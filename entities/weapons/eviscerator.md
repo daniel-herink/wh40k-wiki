@@ -63,4 +63,6 @@ _Source: DH2 Core Rulebook, p. 160_
 
 ## Table notes
 
+- † These weapons require two hands to use (DH1 Blood of Martyrs, p. 117)
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 255)
 - † Weapon is Two-Handed (DH2 Core Rulebook, p. 160)

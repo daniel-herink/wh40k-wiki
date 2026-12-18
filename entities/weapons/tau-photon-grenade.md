@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-18
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-twilight-crusade p114"
 class: ["Thrown"]
@@ -21,4 +21,6 @@ class: ["Thrown"]
 
 ## Description
 
-_No description in source._
+Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape. Anyone caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
+
+_Source: RT Twilight Crusade, p. 114_

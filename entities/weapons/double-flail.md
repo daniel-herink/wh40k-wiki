@@ -26,3 +26,7 @@ class: ["Exotic"]
 Penolpass
 
 _Source: DH1 The Inquisitor's Handbook, p. 97_
+
+## Table notes
+
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 100)

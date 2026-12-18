@@ -103,8 +103,6 @@ Luminen Capacitior (page 183): Replace the first paragraph with “This implante
 
 Medicae Mechadendrite (page 183): Replace the entry with the following: “This model hosts a variety of medical and surgical tools ideal for combat first aid, and grants a +10 bonus to Medicae and Interrogation tests. The mechadendrite houses six injector pistons, each of which may be filled with one dose of a drug. In addition to providing first aid, the mechadendrite’s flesh staplers may be used to staunch Blood Loss as a Half Action. Once per round, the character can utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack action. It counts as a melee weapon with the Balanced quality that inflicts 1d5 Rending damage, Pen 0.”
 
-3 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 4 -->
 
 Glassteed (page 190): Replace the Traits entry with: “Natural Weapons (Dagger Teeth), Quadruped, Resistance (Poisons, Radiation), Size (6)
@@ -219,8 +217,6 @@ Pen 3 Clip 120 Rld 1 Full Wt 2.5 Kg Avl ER
 
 #### Special: Razor Sharp, Reliable
 
-4 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 5 -->
 
 Dire Avenger (page 414): Replace the Avenger shuriken catapult weapon profile with the following:
@@ -333,8 +329,6 @@ Pen 0 Clip — Rld — Wt 6 Kg Avl RA
 
 Special: Balanced, Concussive (2)
 
-5 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 6 -->
 
 ### Enemies Within
@@ -435,8 +429,6 @@ Pen 0 Clip — Rld — Wt 2 Kg Avl SC
 
 Special: Crippling (1), Flexible, Primitive (6)
 
-6 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 7 -->
 
 Provosian Adjucator (page 117): Replace the Poisoned Mono- Stilleto profile with the following:
@@ -495,8 +487,6 @@ Question: Would unarmed attacks, natural weapons that could result from mutation
 
 Question: What happens when an Acolyte gains the same skill mutiple times during character creation, such as the Penal Colony homeworld and the Outcast background both granting the Common Lore (Underworld) skill? Answer: The Acolyte gains that skill, and an additional rank in it for each additional time the same skill is gained during character creation. In this case, the Acolyte would have Common Lore (Underworld) at the Trained (+10) rank.
 
-7 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 8 -->
 
 Question: The Adeptus Arbites background bonus of The Face of the Law (page 48) has two effects. Can these be used separately, or can the second part only be used if the re-roll is done? Answer: They can be used separately. The Arbitrator does not need to do the re-roll to be able to substitute his Willpower bonus for his degree of success on the test.
@@ -526,8 +516,6 @@ Question: Could the Inquisitor talents Jack of All Trades and Master of All Trad
 #### Chapter III: Skills
 
 Question: In general, can Alternate Characteristics (page 96) be used for Skills’ Special Uses, or can only the original Characteristic be used to invoke those special uses? For example, could Intelligence (alternate characteristic for Awareness) allow for the Awareness special use Lip Reading? Answer: It really depends on the situation and the special use, as some of them just would not be sensible. Overall though, the GM should allow the player to make a case for using that alternate characteristic with that special use, and allow it unless there are strong reasons otherwise.
-
-8 Dark Heresy Second Edition Errata and FAQ
 
 <!-- page 9 -->
 
@@ -563,8 +551,6 @@ Question: If a character with the Hard Target talent (page 128) makes a Run acti
 
 Question: How would Inescapable Attack (page 128) work when used with a weapon with the Spray quality? Answer: There is no attack test (such as a Ballistic Skill test) when using such a weapon, so this talent would not have any impact on the attack or attempts to avoid it.
 
-9 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 10 -->
 
 ++++++++
@@ -588,8 +574,6 @@ Question: If a character who has the True Grit talent (page 132) is struck by an
 Question: Can a character with natural weapons (such as from a mutation) use them in conjunction with the Unarmed Specialist talent (page 132)? Answer: Yes. Any natural weapons the character possesses count as Deadly Natural Weapons, and when using them he can re-roll the damage they inflict.
 
 Question: When a character uses the Warp Lock talent (page 133), does this negate the effects of the psychic power as well as allowing the user to ignore the result from rolling on Table 6–2: Psychic Phenomena? Answer: No. As a side note, though, this talent can also be used whenever the character would have to roll on this table, such as a result from outside effects or powers.
-
-10 Dark Heresy Second Edition Errata and FAQ
 
 <!-- page 11 -->
 
@@ -626,8 +610,6 @@ Question: Could an Auxiliary Grenade Launcher (page 162), Exterminator (page 163
 Question: Is the Max Ag (page 167) value for an armour set an absolute maximum for the wearer’s Agility, or can this be altered through modifiers? For example, a character with an Agility characteristic of 50 and three ranks in the Dodge skill (+20 bonus) is wearing Light Power Armour has a Max Ag of 40 imposed from the armour. Would this mean he tries to Dodge an attack, the highest he can treat his Agility value is 40 and his ranks in Dodge do not help him? Answer: The Maximum Agility value is only against the base characteristic, setting an upper limit when the character wants to use that characteristic for a test. Modifiers are then applied as normal based on skills, GM decisions, and other factors as normal. So in the example, the character’s base Agility would be 40, but then he could use his bonus from the Dodge skill.
 
 Question: If a character uses Spook (page 174) and has the Adeptus Astra Telepathic background, can he adjust the resulting roll on Table 6–2: Psychic Phenomena as per The Constant Threat background bonus? Answer: Yes. This is also the case when using the Favoured by the Warp talent (page 127).
-
-11 Dark Heresy Second Edition Errata and FAQ
 
 <!-- page 12 -->
 
@@ -671,8 +653,6 @@ Question: Does the Gate of Infinity power (page 209) require a Focus Power test 
 
 Question: If a character is under outside control via the Dominate power (page 212), can that character still perform actions as normal in his turn? Answer: No. The task he is commanded to perform take up his actions for the turn.
 
-12 Dark Heresy Second Edition Errata and FAQ
-
 <!-- page 13 -->
 
 #### Chapter VII: Combat
@@ -712,5 +692,3 @@ Question: If a character with the Witch Finder talent (page 58) purchased the In
 Question: Does the entry for the Comdemnor Combi-Bolter in Table 2–1: Ranged Weapons (page 43) represent the crossbow or the bolter? Answer: The profile there represents the crossbow side of things (it’s a very good crossbow, hence the lack of Primitive (X)). The bolter uses the regular characteristics for a bolter weapon from the Dark Heresy Core Rulebook page 152. Enemies Without
 
 Question: Could Field Vivisection (page 62) be used on humans? Answer: Technically no; it is more aimed at characters who study aliens. If the GM allowed a player to create a justification for the Forbidden Lore (Humans) skill, then it could be purchased. It would also make for an interesting skill for an alien NPC to take against humans! Enemies Beyond
-
-13 Dark Heresy Second Edition Errata and FAQ

@@ -21,6 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand. Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user. 36 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand. Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user.
 
 _Source: BC Tome of Excess, p. 37_

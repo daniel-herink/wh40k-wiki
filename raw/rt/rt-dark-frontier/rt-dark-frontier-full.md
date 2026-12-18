@@ -57,8 +57,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Game Workshop Limited 2009. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/ devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000–2009, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 Product Code: RTP2
 
 For more information about the Rogue Trader line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
@@ -81,8 +79,6 @@ You do not need a copy of Rogue Trader to play this adventure. It can be run usi
 
 This scenario picks up where Forsaken Bounty left off with the Explorers in possession of both the Emperor’s Bounty and the Halo Device known as the Psycharus Worm. After stripping the ship and deciding what to do with the Worm—keep it, discard it or destroy it—they make a transition into the warp leaving the battlefield behind. At this point things begin to go wrong for them; it seems that whatever powers they quelled aboard the Bounty have infected their own vessel and taken possession of their ship’s systems. Out of control, their vessel is cast into the deep storms of the Maw and swept far off course. When the Explorers finally still the horrors that rage across their ship and return to real space, they find that the Worm has taken them somewhere far inside the Ragged Worlds to a remote system where an ancient alien space station hangs in the void in place of a star. This solar fortress was created long ago by the dark and alien Yu’vath and seems to have complete mastery over the system and a gravity shadow strong
 
-3
-
 <!-- page 4 -->
 
 #### Where is the Worm?
@@ -94,8 +90,6 @@ enough to hold orbiting planetary bodies, snare ships crossing the Koronus Passa
 ## Part One: A Deadly Transition
 
 The adventure begins when the Explorers are preparing to make a transition into the warp, at which time the Worm will become active once more. When exactly this happens is up to the GM. If the adventure follows directly after Forsaken Bounty, then this can be at the point that the Explorers are preparing to leave the Battleground after stripping much of the Bounty. Alternately, any amount of time could go by with the Explorers pursuing other opportunities and adventures, unaware that the Worm slumbers within their ship until at some point, when making a transition into the warp (a common occurrence for Rogue Traders), it stirs to life. If this adventure is used directly after Forsaken Bounty and is being played using the Rogue Trader Core Rulebook, the GM should allow the PCs to spend experience gained from that adventure and to acquire new items (it can be imagined that they are salvaged from the Bounty) before pressing on. As the Explorers’ ship begins its transition, read or paraphrase the following:
-
-4
 
 As it has done countless times before, your ship once again prepares to pierce the fabric of the immaterium and plunge into the warp. Like a sickness rising from the pit of your stomach you feel the warp engines roar to life a dozen decks below your feet and the charge in the ship’s stale air as the Geller Field’s empyreal web envelops the vessel. The ship’s structure shudders and groans as the transition begins and then… Something is wrong. All of a sudden the bridge is plunged into shadow and the ship seems to buck under the weight of some unseen force—the very deck underfoot rippling and bending. All around you servitors cease their mindless tasks and throw their heads back screaming out of ruined mouths. You are struck by the unshakable feeling that something terrible has just happened.
 
@@ -121,8 +115,6 @@ At this point, the Worm will also vanish from wherever it linked into the ship�
 
 The dark star is in fact a Yu’vath Fortress—an alien artefact of unimaginable power forged long ago by a twisted and corrupt xenos race. Equal in size to a medium-sized world, it hangs in the void like a black sun, arcing with power and blotting out the stars behind it. Across its surface, hundreds of small islands form a matrix of power relays and energy webs—their true purpose unknown. What is apparent is that the Fortress emits a tremendous gravity field across the near
 
-5
-
 <!-- page 6 -->
 
 #### The Yu’vath
@@ -130,8 +122,6 @@ The dark star is in fact a Yu’vath Fortress—an alien artefact of unimaginabl
 More than two thousands years ago, during the time of the Lord-Militant Angevin, the Expanse was home to an ancient and alien evil known as the Yu’vath. Twisted servants of the warp, they built an empire on a foundation of dark sorcery, soul slavery and daemon worship. For years the Crusade fought a bloody war against them, slowly pushing them back in the face of massed slave armies and vile warp-technology. Finally Saint Drusus himself struck the final blow and ended their domination over the Calyx Expanse. What was left of their worlds and artefacts were destroyed and their locations purged from Imperial records and over time their existence was slowly forgotten. Whispers persist however that they were never truly defeated and there are Yu’vath worlds still hidden deep within the darkness of the Expanse. GMs can allow any Explorer with the Scholastic Lore (Occult) or (Legend) Skill to make a Difficult (–10) Test to know something of the tales of the Yu’vath. Alternatively some of the NPCs they encounter in this adventure may be able to pass on dark rumours.
 
 void—drawing asteroids, hulks and even rogue moons into its orbit. Its presence is also felt within the warp, where it creates a deep shadow across the immaterium preventing ships from escape. Furthermore, the station is protected by Yu’vath Void Wasps—small crystalline and dark metal needle-like frigates with substantial firepower. These dark vessels constantly patrol within the upper orbit of the station. All of these facts will quickly become apparent to the PCs, either from scans of the systems core, readings from the warp engines, or reports from their astropath concerning the shadow in the warp emanating from the star. This should leave them with the knowledge that they have somehow been brought here by the Worm and trapped for some unknown purpose. From the edge of the system, they will also be able to track a number of celestial bodies orbiting the star—most notably a small moon and broad ring of debris. Closer inspection will reveal that there is some kind of settlement on the moon and the presence of a vast space hulk hidden in the debris ring. They will also begin to pick up vox traffic. Another detail they will quickly realise is that their vessel is locked into orbit around the star. Neither their plasma drives nor their warp engines will operate. It appears they are completely trapped. Luckily, the mysterious force that pins the Sovereign Venture in place has no affect on their smaller guncutter, which they can use to get around the system.
-
-6
 
 #### A Hostile Shore
 
@@ -163,15 +153,11 @@ This section of the adventure has been left open for the GM and players to proce
 
 Both of the factions have something necessary to escape the system. Martek has the plan and the bomb, and Lynara has the shipboard weaponry to blow a hole in the Yu’vath defences. The Explorers have several possible options: • The Explorers can unite the factions through words and diplomacy. This will require the Explorers to speak to each faction in turn, making Challenging (+0) Charm or Intimidate Tests to convince (or coerce) each side to following the Explorers’ orders. Martek’s faction will be especially susceptible to threats of violence in the form of Intimidate Tests, whilst the Brotherhood may be easily persuaded by a member of the Imperial missionary making an Ordinary (+10) Scholastic Lore (Imperial Creed) Test (or a Charm test at the same difficulty) to convince them that their faith allows them to work with unclean mutants, as long as those mutants are used to further the accomplishments of the faithful. • They can ally with one faction, then overcome and take what they need from the other. This will require the Explorers to fight or trick the opposing faction. Trask, for example, can make a Challenging (+0) Deceive Test to trick a faction leader into letting him enter their stronghold with a compliment of armed individuals from his crew or an opposing faction, at which point they can attempt to take it over. Or, if the GM has access to the Rogue Trader Core Rulebook, he can use some of the NPCs and Adversaries and set up a fight that the Explorers must overcome. The GM is encouraged, however, to draw out this section of the adventure and force the Explorers to deal with both factions in order to get information about the fortress and also the resources—ships, men, and a bomb—to take it out.
 
-7
-
 <!-- page 8 -->
 
 ## Part Three: An Alien War
 
 Once the Explorers have the support of either Martek or Palar (or both), they will have the men and ships they need to stage an assault on the fortress. As mentioned above, Martek has a plan to destroy the fortress which involves getting a bomb inside one of the fortress’s energy towers and setting it off— though the PCs can formulate their own plan along these lines once they learn this is the key to breaking the warp-lock. However, a field akin to void-shielding protects the islands from orbital attack, so whatever their alternate plan is, it will have to involve shuttling down to the surface and destroying the tower from the inside. To do this, the Explorers will need to blast a hole in the patrols of defending Void Wasps while they shuttle over to the structure and plant the bomb. This is where Lynara and her ship will come in handy, though the players may feel that they are skilled enough pilots to evade the Void Wasps without her help. The Explorers have two options to get through the Void Wasp patrols. • Lynara’s vessel can begin a long-range bombardment of the planet with her macrobatteries, firing as much ordinance as possible. Meanwhile, the Explorers in their shuttle or gun-cutter use their voxes to direct whoever is firing the ship’s weapons. One of the Explorers should make a Challenging (+0) Ballistic Skill Test. If he succeeds, the gun-cutter’s pilot must make an Easy (+30) Pilot (Space Craft) Test to fly the gun-cutter through the blockade. If the Ballistic Skill Test fails, the Pilot Test is Routine (+20) instead. • If the players want to proceed without the covering fire, the pilot must make two Challenging (+0) Pilot (Space Craft) Tests instead. If any Pilot Tests are failed, everyone inside the gun-cutter will take 1d5 Wounds (ignoring Armour and Toughness), as the gun-cutter is hit and buffeted by fire from the Void Wasps. If there are any NPCs with the Explorers, a few of them should die horribly as stray energy bursts puncture one of the passenger compartments. However, the gun-cutter will still make it to the tower whether the Tests succeed or fail.
-
-8
 
 #### GM Guidance: Space Battle
 
@@ -190,8 +176,6 @@ field surrounding the structure, and will be forced to process on foot toward th
 #### The Mind Maze
 
 To reach the crystal tower at the centre of the island, the Explorers will need to navigate through a maze of closed and open tunnels of veined black diamond. The route is long and winding, and the walls alternate between blank corridors that all look exactly the same and claustrophobic tunnels covered in disquieting pictographs depicting unnatural rites and rituals. The real peril here, however, is not getting lost but in losing their minds. If you are using Rogue Trader, have each Explorer make a Challenging (+0) Willpower Test or suffer 1d10 Insanity Points as their minds are assaulted by the Yu’vath pictographs that cover the tunnel walls, Otherwise, the GM should simply impose a –10 penalty to the Ballistic Skill and Weapon Skill Tests of any Explorer who fails the Willpower Test during the next combat (the Crystal Garden). At the GM’s discretion, if the Explorers are accompanied by Martek or Palar and their followers, they can have some of them go mad and either run off, turn on the group, or even try and set off the bomb. Beyond the maze they will find the crystal garden.
-
-9
 
 <!-- page 10 -->
 
@@ -214,8 +198,6 @@ Movement: 5/10/15/30 Wounds: 10 Skills: Stealth (Ag) Talents: None Traits: Natur
 #### The Keening Tower
 
 The needle-like crystal tower that spears the centre of the island has a single, large and obvious entrance ringed by strange Yu’vath markings. There is not untoward danger here; however, unless the Explorers devise some way of more easily getting to the top, they are in for a long torturous climb. Have each Explorer make an Ordinary (+10) Toughness Test or suffer a –10 penalty to their Toughness for the following battle.
-
-10
 
 #### The Chamber of Bones
 
@@ -243,8 +225,6 @@ The Warden is a powerful adversary and should be difficult to defeat for the Exp
 
 When the Explorers do leave the island with the bomb in place, the GM can read or paraphrase the following:
 
-11
-
 <!-- page 12 -->
 
 As your gun-cutter lifts off in a plume of exhaust, you feel a shudder pass through the cabin. Turning your gaze to the image of the dwindling alien tower, your vision is suddenly filled with a flash of dazzling white light. For a heartbeat there is silence and then suddenly the shock wave hits the gun-cutter and it is tossed wildly in the air. As the light fades, you can see the crackling blue sphere of the vortex detonation hanging above the island hungrily drawing in energy ribbons from across the dark fortress. In the distance, you can see other relay towers flaring bright and burning out as the vortex robs them of their energy. And then you are beyond the pressure curtain and into the void once more—just in time to witness the monolithic alien structure start to implode.
@@ -252,8 +232,6 @@ As your gun-cutter lifts off in a plume of exhaust, you feel a shudder pass thro
 ## Conclusion and Rewards
 
 With the crystal tower destroyed, the Yu’vath Fortress’ guardian Void Wasps will explode, and its warp-lock will fail, allowing the Explorers to escape the system. The rest of the surviving humans will be eager to hitch a ride back to the Imperium and willing to pay for the privilege. This is the point where the Explorers can pillage the system and perhaps pick up some more lasting allies. Certainly if Lynara is still about, she will be willing make some kind of arrangements with them. Finally, if they are very bold indeed (and have not had enough trouble from xeno tech), they can attempt to plunder the ruins of the fortress. What exactly they find is up
-
-12
 
 to the GM—however it should almost certainly be trouble, perhaps even more Bone Wardens... Finally there only remains the question of the Pyscharus Worm and what to do with it. With the destruction of the fortress’s energy field, it is now truly inert and will no longer phase or cause more mischief. This means the Explorers are free to keep it, destroy it, or try and sell it as they see fit—of course even inert it might cause problems for them as rumours leak out of their involvement with it to shadowy organisations and interested parties.
 

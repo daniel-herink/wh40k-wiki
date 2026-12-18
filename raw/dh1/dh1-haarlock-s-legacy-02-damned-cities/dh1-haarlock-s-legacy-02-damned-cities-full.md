@@ -111,8 +111,6 @@ Printed in China
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-2
-
 <!-- page 4 -->
 
 Introduction.............................................................4 Game Master’s Briefing...........................................4 The Structure of the Adventure.............................5 Plot Overview..........................................................5 Mystery, Murder, and the GM...............................6 The Path of the Adventure.....................................6 Game Mastering Damned Cities............................7 Vital Leads and Useful Clues ................................7
@@ -139,8 +137,6 @@ State of Turmoil—Mayhem ................................52 Endgame............
 
 Major NPCs...........................................................58 Spectre Cell 17......................................................61 The Masses ............................................................63 Appendix II: Player Handout...............................67 Appendix IIIA: Map of Haarlock’s Folly............68 Appendix IIIB: Map of Haarlock’s folly Cellars.69 The Haarlock Legacy Campaign.........................70 A Legacy of Terror................................................70 The Haarlock Legacy Campaign.........................70 A Legacy of Terror................................................70
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -154,8 +150,6 @@ amned Cities is part of the Haarlock Legacy Campaign for the Dark Heresy rolepla
 #### Game Master’s Briefing D
 
 amned Cities is a murder-mystery adventure set against the darkness of the blighted world of Sinophia and in the decaying and corrupt city of Sinophia Magna amidst its viperous rivalries and festering hatreds. It brings the Acolytes face to face with murder, spite, greed, treachery, and warp-spawned horror, and ultimately reveals the lengths that the late Erasmus Haarlock was willing to go to achieve his terrible ends. In format, the adventure itself is not precisely linear, but rather unfolding events depend on the course the Acolytes take against a backdrop of a steady escalation of the intrigues transpiring on Sinophia. Set against an increasing civil unrest
-
-4
 
 and infighting caused by long-simmering tensions and brought almost to the boiling point by the very mysterious murders they are investigating, the Acolytes are free to pursue their own investigations based on the clues they uncover and the suspicions they form. Because of this fluid situation, the GM is required to respond to the players’ decisions and shape the unfolding story and its outcomes accordingly. Damned Cities in no small part has been designed with this in mind, and also features a detailed gazetteer of the city and world where the action is set, detailed background and character descriptions to help in this regard, as well as advice on running mysteries and open-ended investigations in your games.
 
@@ -189,8 +183,6 @@ Damned Cities is intended to take four to six play sessions to complete, and whi
 
 • Centuries ago, at the outset of his fratricidal campaign to murder his kinfolk, the infamous Rogue Trader Erasmus Haarlock summoned and bound a daemon in a pair of mirrors in Sinophia Magna (the capital city of the planet Sinophia) in order to question it. • When he was done, Haarlock shattered one of the mirrors, imprisoning the daemon in torment to await his return. • After Haarlock disappeared, the Folly (the tower in which the mirrors were held) fell into disuse and was looted, and the pieces of the shattered mirror were dispersed into other hands throughout Sinophia Magna in ignorance of their true nature. The artifacts entered into legend as arcane trinkets said to be able to foretell the future. • Within the last year, the tower of the Folly was taken over by the beleaguered Adeptus Arbites detachment on Sinophia as their headquarters. • At an ill-omened hour (see sidebar on page 21), all across the Calixis sector, domains and forgotten sins of the Haarlock line stirred in their slumbers. The daemon, its trapped soul and consciousness inhabiting the second un-broken mirror within a hidden chamber of the tower, awoke. • Unable to leave the mirror or wield its full power, the daemon was, however, able to work on the vengeful dreams and deep-seated bitterness of Colchis Skarmen, the Arbites precinct marshal. The daemon slowly crushed his will into serving as the its malefic agent.
 
-5
-
 <!-- page 7 -->
 
 • From this point onward, the daemon and Skarmen have plotted to retrieve the broken shards of the shattered mirror, so that by re-assembling it, the daemon could free itself and escape before Haarlock returns from the void beyond. • Using the warp-animated corpses of murder victims as their agents, Skarmen and the daemon have located and reclaimed many of the missing pieces of the shattered mirror, brutally slaughtering their former owners and any witnesses to conceal the theft and its true motives. • As many of those who held mirror fragments were either members of Sinophia’s decadent and jaded ruling class or powerful members of its criminal underworld, their unexpected and savage murders have upset the delicate balance of power between the two groups, leading the city to the precipice of civil war between the dissolute nobility and the powerful criminal underworld. • As Skarmen schemes to recover the final pieces of the mirror and the city reaches boiling point, the Acolytes arrive. The Acolytes are called to investigate the savage murders and become an unexpected complication for all those involved. Events after this point depend largely on how the Acolytes’ actions and investigations proceed. On arriving in Sinophia Magna, the Acolytes are thrust quite literally into the middle of things, and although they have official sanction to conduct their inquiries, they receive little active help from the authorities and short shrift from everyone else. Depending on how they choose to proceed, the Acolytes encounter the various factions in contest for control of the city, each with their own vested interests and desires; whether these groups become allies or enemies entirely depends on what the Acolytes themselves do. At the root of it all is a concealed chain of evidence that points back to the shards of mirror and ultimately to Skarmen and the daemon. It is the Acolytes’ task to discover this and thwart Skarmen before it is too late.
@@ -198,8 +190,6 @@ Damned Cities is intended to take four to six play sessions to complete, and whi
 #### Action and Reaction
 
 Because Skarmen (the head of the Arbites) is in fact the culprit behind the killings, the villain of this adventure is in a unique position to gauge the success of his opposition. Should the Acolytes prove rapidly successful in discovering what is really going on, Skarmen can and should try to throw them off the scent with false leads, slow down or deny them official assistance, or set one or more of the city’s factions against them. However, he is mindful of exposing his guilt, and he must be circumspect and always weigh the risk of discovery. His ultimate sanction is to act directly against them via the warp-tainted Risen, although he only does this when sorely pressed or when the unfolding events of the adventure reach a fever pitch (as represented in Part III).
-
-6
 
 ## Mystery, Murder, and the GM
 
@@ -245,8 +235,6 @@ Initial facts suggest that the assailants are phenomenally strong and are able t
 
 The attackers were after pieces of mirror possessed by or linked to the victims. The involvement of the pieces of mirror leads the Acolytes to further discoveries about the mirror itself. This lead may be discovered at the murder scene of Bal Grey, by persuading the Undertow to talk about the death of Callisto, from Yantra’s testimony, or from the attack on the Judiciary (see The Corpse of Bal Grey on page 40, The Friends of Bal Grey on page 44, Death in the Clockwork Court on page 46, and On the Run on page 46).
 
-7
-
 <!-- page 9 -->
 
 #### The Fragments of The Mirror Are Tainted by A Daemonic Entity
@@ -264,8 +252,6 @@ This lead tells players who know that there is something trapped in the mirror j
 #### Useful Additional Clues They May Discover
 
 • The uneasy truce between the Undertow and the Nobility is being threatened by increasing tensions thanks to the recent murders. Vox traffic is being jammed, random raids by the Enforcers are increasing, and cargo and assets belonging to the nobles are being attacked and stolen. • The animated corpses of the attackers have autopsy scars as well as sorcerous marks cut into their dead flesh. • A few weeks ago, Haarlock’s Folly was struck thirteen times by lightening during a great storm; strange lights and sounds were heard from the tower. • If identified, an attacker may appear on the official record as a recent murder victim gunned down in the current troubles and taken to the Arbites mortuary. • Neither the Sanctum Enforcers nor the Undertow are commanding the dead; it is a third, hidden force. • The risen dead (should they be identified or their remains recovered) have all already been killed, their bodies passing previously through the Arbites Mortuary. • Certain information on the murders has been lost or obscured by the Adeptus Arbites.
-
-8
 
 #### For the GM: A Few Words of Advice on Running Mysteries
 
@@ -296,8 +282,6 @@ Setting the Scene
 #### Planetary Data
 
 Population: No reliable estimate (estimated to be fewer than 150 Million, from a recorded previous height of 2 billion). Tithe Grade: Exactus Minoris (planet unable to maintain regular tithe and placed under special measures as of 017.M41) Geography/Demography: Temperate but unstable climate, remaining habitation centred on northern continent (Sinophia Magna: capital/starport, Karib City: lesser hive and industrial zone; population levels failing, Hive Argopolis: abandoned/unsafe). Sinophia also possesses extensive fertile wetlands and plains formerly cultivated but fallen to wilderness, lawlessness and widespread disuse. Sinophia’s southern continents are currently evidencing extensive volcanism and seismic activity, leading to a planetwide increase in precipitation over the last several centuries. Governmental Type: Oligarchy (Quorum of Noble Families) Planetary Governor: The Judiciary Evandus Idrani, Seventh of his Name Adept Presence: Adeptus Administratum, Adeptus Ministorum, Adeptus Arbites—All Minor (presence much reduced from former levels) Military: The Provost Defence Army (Organized as a PDF or Planetary Defence Force, low/medium, declining, not considered fit for purpose under most recent sector strategic review), private armed cadres of the noble houses (small/medium) Trade/Economy/Addendum: Legitimate off-world trade with Sinophia is limited. There is a long-standing boycott of the world by the Calixis Chartist Captains, although dealings with minor cartels and independents are frequent, if erratic. Thanks in part to its dwindling population, Sinophia is largely self-sufficient in terms of food and industry, particularly in scavenging resources of its former sizable infrastructure, although the heavy tax burden imposed on the population by the local government has led to rampant criminality and corruption, further undermining civil and economic stability.
-
-10
 
 ## Chapter I: The Sinophia Gazetteer A
 
@@ -331,8 +315,6 @@ The Loyal Enforcers of the Edicts of the Judiciary’s Court are the law keepers
 
 The Mandato are a division of Sinophia’s Enforcers that function as a secret police force under the direct control of Enforcer General Xiabius Khan. Few in number, the Mandato enjoy a position of unquestioned authority and the ability to indulge any viciousness they please so long as it does not conflict with the agendas of Enforcer General Khan or the ruling nobility. Khan was given a mandate to form this division by unanimous agreement of the Quorum, who leaped at his suggestion to form a division to root out disloyalty and those who might threaten the stable government of Sinophia. As with all under his control, however, Khan has bent the Mandato to suit his own purposes, and they function as his own authorised cadre of vicious and ruthless monsters.
 
-11
-
 <!-- page 13 -->
 
 #### The Imperial Authorities
@@ -350,8 +332,6 @@ Sinophia’s diminishing population means that it can tithe a very few troops to
 #### The Ministorum
 
 Sinophia is an old world, older indeed as a colony that the Calixis Sector itself, and the Imperial Creed holds a strong sway over its population, but its cathedrals and chapels echo with congregations that are but a fraction of the great throngs that once filled their vast interiors. The priests of Sinophia tend towards weakness and lack much of the fire of the faith they profess.
-
-12
 
 #### The Inquisition
 
@@ -385,11 +365,9 @@ Sinophia’s remaining trading houses, reclaimator yards, merchant costers, and 
 
 This district is better maintained and better policed than most in the city. It houses what passes for Magna’s infrastructure and its professional classes—adepts and the like—and the businesses serving them, as well as a few Templum and alms houses, and the blackened and shattered wreckage of what was until recently the Adeptus Arbites Precinct fortress. The areas around the Sabbatine Bridge in this district also feature many of the more respectable diversions and entertainments available in the city. Many of Magna’s largely untouched statuary colonnades and forums persist here, giving the district its more common name.
 
-13
-
 <!-- page 15 -->
 
-14
+
 
 <!-- page 16 -->
 
@@ -405,8 +383,6 @@ By design, this area is most affected by the tidal influx from the Saint’s Mou
 
 These districts hold the worst slums the city has to offer. The Sinks—so named because of the amount of dilapidation, flooding, and subsidence that has occurred there—are a virtually lawless maze of crumbling tenements, flooded habblocks, labyrinthine canals, bridges, shanties, and open sewers
 
-15
-
 <!-- page 17 -->
 
 where few venture in from the outside. Here, the lords and ladies of the Undertow rule largely uncontested, and a man’s life is worth less than a good meal in the commercia. Of the two areas, District V holds what remains of Sinophia Magna’s working population, most eking out a toxic living gleaning scrap or taking on day labours for a pittance between long bouts of want. District XIII, however, is a different matter. Although little worse in appearance and easy to stray into unknowingly, it is truly a sinister and bloody locale, equal in danger to the worst underhives of major worlds, with many of its half-flooded and partially collapsed structures death to enter for the unwary. On Sinophia, a human has no further to fall than to be consigned to the Sinks of ‘thirteen,’ and it is said that anything can be bought and sold here—if you are powerful or dangerous enough to survive the sale.
@@ -418,8 +394,6 @@ The city’s starport remains active and in relatively good condition, although 
 ## The Clockwork Court
 
 Beneath a dome of brass-latticed crystal at the centre of the Judiciary’s palace is the Clockwork Court—a gracefully stepped open pavilion eighty paces in breadth. The Quorum, (Sinophia’s elective council of nobles) meets here every ten years to select the world’s ruler, as well as for one weeklong session each month to debate, bicker, conduct spiteful politicking, and wrangle over courses of action seldom resolved. It is also here that the Judiciary, Sinophia’s Planetary Governor (although truthfully little more than a figurehead) receives rare emissaries and petitioners. To enter into the Clockwork Court, one must pass through one of the four grand entrance passages from the Judiciary’s hall and loop through a maze of archive vaults, private chambers, meeting rooms, galleries, and cogitator stations. Many of these are now dusty and disused, and some areas are tellingly stripped of their former finery and equipment. One thing that Sinophia’s decay has not changed, however, is the paranoid and thorough security demanded by its nobility. At each point, visitors are watched by armed guards and deathly still men with optical augmetics and high collared flak-robes. Those who enter the court are waited on by clockwork creatures fashioned in the form of angels and heroes from Imperial history. There are thirty-seven ‘servants’ in the court. When not attending to visitors, they stand all but motionless, silently watching those who enter, following them with jewelled eyes. Legendary on Sinophia, these are
-
-16
 
 #### The True Origins of the Clockwork Court
 
@@ -445,8 +419,6 @@ salons. Gossip and rumours run though the Turning Hand like a river; most are hi
 
 Upstream from the mouth of Drusus’ Flow is a stagnant side spur sluggishly flowing through the city’s notorious District XIII. The spur was long ago shaped and constrained into a dead-end canal for unloading river barges. This strip of foulfilmed water is shadowed by the close press of warehouses, from which loading spars spill their rusting chains to water
 
-17
-
 <!-- page 19 -->
 
 #### Setting the Scene in Sinophia Magna
@@ -458,8 +430,6 @@ Malaise, melancholy, and corruption (in both the mundane and esoteric senses) ar
 As an example of how these qualities can be used, here is an example of a description of meeting a Sinophian noble in his private library. As a scene-setter, the description here is somewhat heavy-handed, but GMs will appreciate the attention to detail: The room is dark. Weak light enters through the dusty panes of an ill-repaired grand window, through which can just be seen the rain-wetted roofs of the city. Bowing wooden shelves line the walls from floor to smoke-yellowed ceiling. The shelves are a jumble of mildewed books with cracked leather covers. A scattering of aged portraits and busts, dusty and cobwebbed, can be seen in a few of the niches in the book shelves, whilst the room’s few other furnishings are concealed under stained covers. The smell of must is thick in the air, and the floor is covered in threadbare carpets which send up small plumes of dust with each step you take. You see the nobleman seated as still and pale as a corpse by a cold fireplace. His elaborate drape jacket might once have been a rich red velvet, but now has stained and faded to the colour of dry blood. Dark jewels and gold rings adorn his gloved hands, and his face is painted in the thick white courtly makeup of centuries past. He studies you with almost feverishly bright eyes and as he speaks the paint cracks and flakes around his mouth, giving the disturbing impression that his face is splitting open.
 
 at high tide. It is said that when it was built, the merchants commissioned a statue of the blessed Saint Celestine by the finest craftsman and sunk it to the depths of the canal so that she could watch over the waters and bring them fortune. The dock is long unused, and its bays are crammed with rusted cargo barges, whilst its warehouses are the haunts of dregs and gangs. Riddled with connections to the half-flooded sewage system beneath the city and canals, the Undertow may pass here unseen, and many warehouses surrounding the docks are utterly in their control. Various Rag-kings use them as places to store contraband or host illegal slave fights and beast games. The dock waters are a notorious place to be ‘sent to meet the saint” by weighting one’s feet and throwing them alive into the waters. The statue itself is enormous, pitted and overgrown with algae. However, its shape is still faintly discernible. Its position (lying in the channel just off the docks and wharfs) means that most traffic over the dock passes over the statue. It is considered fortunate to gain “the blessings of the Saint” by taking this route.
-
-18
 
 ## Haarlock’s Folly
 
@@ -513,8 +483,6 @@ The world of Sinophia is a troubled backwater world, only nominally part of the 
 
 The balance of power on Sinophia is a delicate one, and for offworlders (such as the Acolytes are likely to be), the situation here is likely to seem frighteningly unstable compared to a long-established Imperial world. To an outsider’s point of
 
-20
-
 view, the bloody-handed grip of Sinophia’s decaying nobility seems shockingly precarious on close inspection, whilst the power of its criminal underclasses (most clearly in the shape the highly organised Undertow who govern the slums and part-flooded alleyways of Magna itself ) seems rampant. Both sides of this precarious balance despise and distrust the other, but stop short of mutual destruction by common need. They avoid all-out conflict by using tangled webs of debt, vendetta, and fear. The recent spate of murders of powerful players on both sides of Sinophia’s divide has threatened to end this status quo and plunge Magna into bloodshed and anarchy. The power of the Imperium’s own organisations on Sinophia are in a similarly perilous state. The Arbiters are too few in number and are all but sidelined by the political manoeuvrings around them, whilst the Adepta have long used this outcast world as a dumping ground for their least favoured and most lacklustre servants. Thus, the Imperium’s own institutions on Sinophia have withered over the years to their present condition as vain, self-absorbed, and all but powerless shadows of what they might have been. As a result of generations of incompetence, malignancy, and bitterness on the part of those who rule over their lives, the common Sinophians themselves have borne the brunt of their world’s slide into slow death and have become a maudlin and often macabre breed, prone to despair, faithlessness, and (when pushed too far) revolt. They are, however, little deserving of the suffering they must endure daily.
 
 <!-- page 22 -->
@@ -537,8 +505,6 @@ The mysterious events in Haarlock’s Folly and the awakening of the daemon are 
 
 Erasmus Haarlock found only more questions and other doors to open in his quest for the impossible. Thus, in contempt, he discarded the bound daemon to seek his answers elsewhere. Haarlock broke one of the pair of arcanely fashioned mirrors, shredding the daemon’s form and fixing its malefic essence helpless in place in the remaining intact mirror. The daemon screamed silently in vain from its slivered prison, cursing and at the same time fearing the return of its tormentor. Decades later, Haarlock disappeared beyond the edge of what was known and passed into legend. On Sinophia (where the Haarlock line had long been the subject of resentment and fear), the nobles conspired to use pawns to break open Haarlock’s tower. Although the defensive measures within the structure (known afterwards as Haarlock’s Folly) claimed the lives of many of their first agents, the tower was soon ransacked and looted in a free-for-all by the dissolute and avaricious nobles and the criminal masters of Sinophia’s underworld. The shards of the broken mirror were taken by thieves and changed hands over the years afterwards as wondrous and forbidden things able to afford glimpses of the future and other such blasphemous tricks. The daemon’s essence, however, remained bound to the intact mirror that hung draped in black cloth in a secret chamber in the Folly. Thus, both mirror and daemon were undiscovered by the robbers and brooded in malevolent silence for many years.
 
-21
-
 <!-- page 23 -->
 
 #### The Empty Men
@@ -548,8 +514,6 @@ The Empty Men of Sinophia Magna was a Logiciansponsored project that sought to c
 In Damned Cities, the Empty Men incident plays no direct part. It is part of the setting of Sinophia Magna that is intended to make it feel more exiting and real to the players. It is the reason why the Arbites are housed in Haarlock’s Folly, undermanned and disconsolate. It also informs why the events of the adventure cause panic to the city; in that many may believe that it is the Empty Men incident literally happening all over again.
 
 Over the years that followed, the tower of the Folly remained empty and disused, a far from uncommon occurrence on decaying Sinophia. It rapidly drew a reputation as being haunted or accursed, and not even the Undertow’s members would countenance the idea of using it. Then (a little less than a year ago), as if sent by a malign providence, Haarlock’s folly was commandeered by the Adeptus Arbites in the aftermath of the affair that became known as the Empty Men incident. During this episode, the heretical experiments of the recidivist tech-cult known as the Logicians resulted in a terrorist attack
-
-22
 
 which destroyed the former Arbites Precinct House, and along with it many of the planet’s small Arbites detachment. The remaining Arbiters found themselves manipulated into occupying the accursed Folly by the ruling Quorum as a temporary measure to replace their lost headquarters. The nobles slyly congratulated themselves at what they saw as a calculated insult to meddling Imperial authority, little guessing that the barb would later come to cost them all dearly. On a dark and storm-lashed night, Haarlock’s Folly seemed to come alive; baleful lights crackled across the tower’s upper reaches and Arbiters rose to arms against what they thought was a sudden attack, as noises like the screaming of a tormented souls were heard on the wind. Throughout the city, thousands awoke choked by fearful nightmares they could not remember. That night, the Folly was struck thirteen times by lightning, and ancient gears and clockwork frozen for decades began to shift and move. Within the sealed chamber, the shrouding black drape fell partly away, and the daemon stared out from within. As the storms across Magna raged for a dozen nights, Precinct Marshal Colchis Skarmen found his dreams troubled. In them, he found himself following up a spiral stair through a secret door to a shuttered chamber, where he would awake screaming at the reflection he would find in a great dark mirror there. However, one night, his nightmare became reality. He awoke to find himself standing in a dusty and cobwebbed chamber before a partly draped mirror. As if compelled, he removed its velvet covering—and looked into the eyes of the daemon. The effort of crushing Colchis Skarmen’s will and fanning the darkness in his heart was as much as the trapped daemon could do whilst still bound to the mirror. However, it now had a servant in the material world and a means of finding the shards of the second mirror to break free of its prison. Many of these pieces had been taken by Sinophia Magna’s criminals and nobles and changed hands numerous times over the years, for the mirror shards were wondrous things that could show incredible sights to those who gazed into them. The daemon was linked to the shards, which contained slivers of its slumbering warp-spawned power, but it could not sense or influence them directly thanks to its imprisonment. To recover them purely through guile and in secrecy would require time that the daemon did not have, as it knew that the powers that had awoken it meant only one thing—Haarlock was returning. Forced into direct action (but hamstrung by its prison and left vulnerable), the daemon has mangled Skarmen’s soul with whispers of sorcery and revenge against those on Sinophia who had long defied judgement in order to carry out its plans. The daemon used the half-corrupted, half-enslaved Precinct Marshal as its eyes and hands, using the Arbiters’ own datacores in conjunction with its own half-blinded, esoteric senses to isolate and track down the remaining shards or those who might have knowledge of them. As the shards were slowly uncovered, it used Skarmen to create a force of animate dead from the corpses held in the Arbites Precinct mortuaries. With these risen cadavers, it began secretly hunting down those who might have fragments of the second mirror. Such brutal methods risked discovery of its thrall, but the daemon
 
@@ -569,8 +533,6 @@ Fihad Constantine is a young and idealistic Arbitrator whose family hails from t
 
 The daemon that Haarlock bound is a powerful warp entity of great knowledge and infinite malice that has spun lies and misery for countless ages that cannot be measured in terms understood by mortals. No mindless predator of the warp, its chief power and domain is knowledge of the possible and potential end of things that are hidden to the linear perceptions of those bound by realspace. These hollow secrets have tempted mortals to ruin and garnered many souls in the daemon’s long and unnatural existence. It has been known by countless names and titles over the years, and obscure references can be found to it in Sinophian lore going back to the world’s founding as both the Shade of Misrule and the Beggar of Truth. Its true name is known only to Erasmus Haarlock and to itself. Here and now, to Skarmen and those it has touched, it is simply known as the Mirror Daemon. The daemon woefully underestimated Erasmus Haarlock, considering him a “mere mortal.” Haarlock tricked and bound the daemon, and forced it to answer Haarlock’s questions about events that may be undone. The daemon was paid in torment when its answers failed to please him. The daemon fears him almost as much as it hates him and is desperate to be free before Haarlock, or more accurately the thing it fears Haarlock has become, returns from the outer void. Therefore, escape is the dominant motivation for the daemon in the mirror, and it uses any means and tools it can to achieve its
 
-23
-
 <!-- page 25 -->
 
 ends. Its direct power is sharply curtailed by its capturing glass, but in its agent Colchis Skarmen it has invested its will, and via the lore of whispered sorceries it has been able (through him) to create other servants to aid its escape. Given its nature, it would also be willing to exchange its freedom for knowledge; particularly, it gladly gives up knowledge that might hurt Erasmus Haarlock—should anyone in a position to set it free desire such knowledge, that is. Should it break free, its instinct is (perhaps surprisingly) not be to linger and wreak havoc on Sinophia, but to make good its escape back to the depths of the warp, pausing only to lash out at any to hand that tries to prevent its escape.
@@ -578,8 +540,6 @@ ends. Its direct power is sharply curtailed by its capturing glass, but in its a
 ## Colchis Skarmen— Senior Adeptus Arbites Precinct Marshal
 
 Colchis Skarmen was once a loyal, hard-working, and experienced Arbites Officer in his late middle years (who would have risen higher in the ranks of the Adeptus Arbites were it not for some long-distant slight or political mistake) which has meant that his career has been one of blighted mediocrity. His recent posting to Sinophia Magna as Precinct Marshal and nominal head of the Adeptus Arbites on the planet occurred after his predecessor’s death in the Empty Men incident. It should have been considered an honourable promotion, were it not for Sinophia’s status as an outcast backwater and dumping ground for unwanted members of the Adepta. Despite the ignominy of his posting, the galling disregard the Sinophians hold his office, the ingrained criminality of the planet’s society, and the endless petty machinations, slights, and indignities heaped upon the Adeptus Arbites by the local authorities, Precinct Marshal Skarmen has for more than a year persevered and attended to his duties with care and diligence. All this changed from the moment Colchis Skarmen found the mirror and stared into the daemon reflection looking back at him. From this moment, the old Skarmen was no more; his will was broken, and his slumbering hatred and prejudices were fanned white hot. He became the Mirror Daemon’s physical agent in its plan to escape from its prison. Colchis Skarmen is effectively the daemon’s will bound in flesh and has been using sorcery and warp-craft to create enslaved killers from the corpses of the dead. He wields his influence as Precinct Marshal to conceal the true nature of the crimes he himself has initiated and to exacerbate the dangerously unstable situation in Sinophia Magna. Skarmen, however, is becoming increasingly unstable and volatile in response to the steady corruption of his body and soul. Skarmen’s chief concern is discovering and retrieving the thirteen shards of the broken mirror to free the daemon, whilst keeping knowledge of what he is doing from others— most especially his subordinates in the Arbites. In return, the daemon has promised him the power to revenge himself on the whole corrupt edifice of Sinophia and those who have long slighted him. In his task, he has been aided by his ruling daemon’s cunning. He has occasionally risked the use of
-
-24
 
 sorcery to cloud the minds of those Arbiters directly under his command who might question his judgement or inquire why the Precinct Marshal spends so long in the mortuary…
 
@@ -605,15 +565,11 @@ who rules Sinophia—up to and including the use of nerve gas on the slums and w
 
 Eupheme Tassel is a minor noblewoman barely in her thirties who inherited the hereditary position of Keeper of the Rolls some years ago on the death of her father and grandfather— ‘the Sagacity’ is a seemingly ill-fitting honorific associated with the position. As Keeper of the Rolls, she is nominally in charge of the Quorum’s heavily edited official records of government. However, in practice, this is managed by a faceless morass of grey adepts and withered lexicographic servitors, and she has very little to do except sit it her official chambers in the Clockwork Court. There, she expends her time stamping her seal on archives occasionally, slowly cracking the ciphers on her grandfather’s private archives, dabbling in the fragments of forbidden lore she has found there, and passing the evenings with pinches of Night Dust. Eupheme is withdrawn and sullen, but she is also well aware of her rank and station and is not afraid to act every inch the aristocrat when she needs to. She is also far more intelligent than she lets on and has—thanks to her privileged position— absorbed much of Sinophia’s history, myth, and politics (both real and fabricated). As a result, she can potentially provide a wealth of information the Acolytes can use on the city, and its past, the factions, and what’s going on. A large shard of the broken mirror rests in a lacquerwood box forgotten on a shelf in the Keeper’s chambers. This shard was used by her grandfather as a scrying device, but its presence is quite unknown to Eupheme—unfortunately for her chances of survival.
 
-25
-
 <!-- page 27 -->
 
 ## The Masters of the Undertow— Hesul, Tiber, and Scorn
 
 Criminality in Sinophia Magna and its environs is controlled by the Undertow, a pervasive and organized confederation of smugglers, scrap gleaners, raconteurs, extortionists, robbers, murderers, and thieves. The Undertow itself is ruled at any one time by powerful underworld bosses called Rag-Kings and Queens. Three of the most powerful of these make up the Rag Court, a ruling council which maintains the peace between rival factions of the Undertow, decides policy, and metes out punishment to those who cross the organisation. The current Rag Court is made up of Hesul, Tiber, and Scorn. Without exception, the Rag Court dislikes and distrusts each other. Indeed, past conflicts have led to bloodshed between the vassals of the Rag-Kings. The Rag Court has recently been shaken by the death of one of its own and a number of senior members of the Undertow. Mutterings and rumours lay the blame either with a group of disaffected nobles, or that these deaths are the beginning of an attempt by Enforcer General Khan to take over their criminal empire for himself. Their differences for the time forgotten in the face of possible extinction, the Rag Court is willing to preserve its criminal empire at any cost, including large scale bloodshed. It has the arms and manpower to pose a very serious threat to Sinophia’s rulers if its members have the will to do so.
-
-26
 
 #### Hesul
 
@@ -641,8 +597,6 @@ Aged to the point of decrepitude, Talanis’s useful days as a member of the Cul
 
 In the case of very experienced Acolyte teams playing this adventure, ones with considerable resources at their disposal, or who have already experienced the other adventures of the Haarlock Legacy up to this point, GMs may wish to add another, potentially lethal faction into this adventure in the shape of Spectre Cell 17. The Spectre Cells are hand-picked Inquisitorial kill-teams that serve the hidden Tenebrae Collegium, the ultra-secret conspiracy at the heart of the Tyrantine Cabal. The Tenebrae Collegium is dedicated to gathering dangerous knowledge of the Tyrant Star into its own hands and preventing it from being discovered by others who might misuse it—which, as far as many within the Collegium are concerned, is just about anybody, including rivals within the Inquisition. The Spectre Cells are small teams of combat-oriented and highly indoctrinated Acolytes who are used by the secret masters of the Collegium to clean up any circumstances that could lead to dangerous knowledge or artefacts passing into the hands of others in extremis. In unleashing such a cell, the primary intent of the Collegium is to remove rivals and witnesses with deadly force. Spectre Cell 17 is made up of four highly trained and ruthlessly efficient operatives who are all products of the Collegium’s training programs that produce unbreakable secret operatives. Spectre Cell 17 has been sent to Sinophia to shadow the Acolytes; they are here in secret because the murders conform to certain patterns that have troubled the Collegium in the past. There are also those in the Collegium who suspect that Erasmus Haarlock, should the connection be known or guessed, possessed dangerous knowledge of the Tyrantine Star and Propheticum Hereticus Tenebrae which the Acolytes may discover. If the Acolytes have already taken part in the dark events depicted in either The House of Dust and Ash or Tattered Fates, they may already know too much.
 
-27
-
 <!-- page 29 -->
 
 Cell 17 has been tasked with first observing, then if necessary, eliminating the Acolytes and anyone else who may be involved with the Collegium’s concern. In pursuit of these goals they will not be deterred, although they may wish to surreptitiously aid the Acolytes whilst their investigations are progressing if it serves their ultimate ends. Bound by oath and cerebral conditioning, the members of Spectre Cell 17 cannot be turned, bribed, or bargained with, though they may engage in discussion with the Acolytes to discover what they know before executing them. The individual members of this team are dealt with in the NPCs and Antagonists chapter on page 58.
@@ -650,8 +604,6 @@ Cell 17 has been tasked with first observing, then if necessary, eliminating the
 #### The Shattered Mirror T
 
 he thirteen fragments of shattered mirror together make up the whole, and if re-assembled facing its twin, the artefact will free the daemon trapped there by Erasmus Haarlock. These thirteen fragments were taken from Haarlock’s Folly after the disappearance of Haarlock himself when the tower was looted at the behest of the Sinophian nobility. Valued for the “wondrous things they reflect,” these warp-touched fragments have changed hands amongst the criminal class and dissolute aristocracy of Sinophia for many years, and in some cases they are now merely regarded as precious and rare objects. Others treat them rightly as blasphemous artefacts, and hide them away f r o m prying eyes.
-
-28
 
 ## Who Has the Mirror Fragments?
 
@@ -674,8 +626,6 @@ Judiciary Evandus Idrani: The ruler of Sinophia Magna, at least in title, this j
 #### Rumours in Sinophia Magna
 
 Sinophia Magna is rife with rumours, and even a brief time in the city will expose an Acolyte to one or other of them. The GM should invent and spin rumours to fit the circumstance, but selections are presented in each State of Turmoil entry for more specific applications. Some are utterly false, some have distorted undercurrents of truth, and some are absolutely on the money—not that many of the people saying them know that for a fact! • “The Quorum has been taken over by House Krin minions with over half the council in the pay of off-worlders.” • “The Imperial military has secret bases on the planet to stockpile bio-weapons.” • “There have been two attempts in the last week by kill squads to eliminate two prominent Rag-Kings. “ • “The Enforcer General has secretly taken psykers into the Mandato; they are going to know what we are thinking!” • “Three people have died in the last week in horrible circumstances that defy imagination—apparently the last fellow ripped himself apart, and the Adeptus Arbites are trying to cover it up.” • “People keep hearing screaming around the Cathedral at night.” • “The world has been selected as an outer base for Battlefleet Calixis—Sinophia is going to enjoy the golden times again.” • “Several Quorum families have had their markers bought by the dreaded Iron Eye Syndicate; and they only way they can pay up now is to sell their workers into slavery.” • “People have seen lights around the old haunted tower out on the headland. Perhaps doom has come to us all!”
-
-29
 
 <!-- page 31 -->
 
@@ -705,8 +655,6 @@ The viewer sees a terrible gaunt face with burning dark eyes raising his hand to
 
 91-95
 
-30
-
 <!-- page 32 -->
 
 ## The Bloody Tide of Disorder
@@ -727,8 +675,6 @@ to rise more slowly, creating a sense of unfolding doom. Each of the states of t
 
 Whilst the Acolytes are carrying out their investigations, events continue to unfold around them as Skarmen’s plan moves closer to fruition—perhaps because of their own direct intervention. If an event occurs with the power to cause significant terror to the general population or incite anger or fear in a particular faction, matters are more likely to take a turn for the worse. Several such events have been presented in the course of the adventure, such as the potential death of the Judiciary, that should (at the GM’s discretion) trigger an immediate increase in the State of Turmoil, thereby beginning the next phase of the adventure and furthering Magna’s slid into anarchy. If the Acolytes succeed in stopping such trigger events from happening, or perhaps succeed in mollifying the faction leaders (or at least casting a shadow of doubt over their suspicions) by presenting them with evidence that suggest other powers are involved in the murders, they can attempt to stabilise the situation in the city. Although it’s not realistic to expect a single foiled murder to return Magna to a state of normality, the Acolytes can make a difference by convincing those capable of maintaining order in the Quorum, the Enforcers, and the Undertow that they should hold off from a conflict that will assuredly harm themselves as well as their enemies. Just how they do this, and whether Skarmen can stop them, is in the hands of the Acolytes.
 
-31
-
 <!-- page 33 -->
 
 ## Adventure Prologue T
@@ -742,8 +688,6 @@ If the Acolytes have no prior connection with the Haarlock Legacy, either becaus
 #### Haarlock Connection
 
 If the Acolytes are embroiled in the Haarlock Legacy, they are coming to Sinophia Magna because their masters in the Inquisition have learned of baleful occurrences on Sinophia, a world known in the sealed archives of the Tricorn Palace as also possessing former domains belonging to the Haarlock bloodline. This fact is simply too much of a coincidence for those interested in the Legacy to ignore, and so their own Inquisitor’s faction, perhaps at the request of Lord Inquisitor Marr (see The House of Dust and Ash), has made sure that the Acolytes are the ones who receive the task of the investigation— giving them, in effect, a double-agenda to both uncover the heresy and learn what they can about any connection to the events of the Legacy. In this case, they are diverted from a cover mission on Cyclopea to Sinophia, a fact that should lead astute Acolytes to deduce that the Haarlock angle to the affair is being concealed from others in the Inquisition itself… The Acolytes receive a communiqué via regular channels from their own Inquisitor or another they have done recent work for (see Appendix II: Player Handout on page 67).
-
-32
 
 ## A Sudden Change of Orders
 
@@ -783,11 +727,9 @@ The small shuttle bucks and vibrates as it descends through layers of gun-grey c
 
 On disembarking, the Acolytes are not met by anyone, and the shuttle departs immediately after the Acolytes remove themselves from the interior. The shuttle roars off and leaves the Acolytes completely alone in a cold drizzle on a seemingly deserted landing platform atop a twenty metre rockcrete column partly covered with mildew and moss—merely one of a dozen such platforms they can see clustered around. After a short time, a junior Administratum official called Charon makes his way out to the Acolytes; robed and hooded in grey, he is utterly soaked beneath a wide umbrella riddled with holes. Charon is quite ignorant of the Acolyte’s scheduled arrival, even if details were signalled ahead, but once he knows who the Acolytes are, he is torn between fear and deference to their authority and his innate unwillingness to take responsibly
 
-33
-
 <!-- page 35 -->
 
-34
+
 
 <!-- page 36 -->
 
@@ -807,15 +749,11 @@ Twisting and turning through the tangled waterways around a smoke-belching, thun
 
 The Acolytes have the immediate option to either try to intervene in the attack, or turn tail and flee. If they dither for more than a minute or so, one of the raider motor skiffs turns and make a run at them, opening fire with a Volg crank cannon mounted on its deck (see page 121 of The Inquisitor’s Handbook). Alternatively, the Game Master can replace this weapon with a heavy stubber from page 130 in the Dark Heresy Rulebook instead. Successful Challenging (+0) Perception Tests reveal that the crew on the barge are wearing some sort of uniform (faded powder-blue flak vests) whilst their attackers are a ramshackle lot festooned in tattoos, crude cobbled-together body armour and mismatched weapons. At the GM’s option, the mist and heavy rain inflicts a –10 penalty to all Ballistic Skill Tests. There are four attacking raider skiffs, each carrying five raiders (use the Killer profile on page 65) wearing AP 2 primitive armour and carrying axes, stub automatics, and pump shotguns. Additionally, two of the skiffs have crank cannons, and the other two have boxes with a dozen firebombs each. Also, dotted in cover around the rooftops are a further four raiders armed with hunting rifles. It is suggested that the GM should abstract the portions of the combat that do not directly involve the Acolytes, reducing the amount of NPC’s he needs to manage. There are seven defenders left alive as the Acolytes arrive, four having already perished in the attack (use the Denizen’s profile on page 66) wearing flak vests and carrying lasguns and clubs. If more than half the raiders are killed or taken out of action, they flee. Should the Acolytes give battle and prove victorious, the still somewhat suspicious crew of the barge thank them guardedly. Shortly afterward, an Enforcer air-shuttle arrives with a squad of troops. When confronted with Inquisitorial authority, the Enforcers ask to take a statement from the Acolytes. The Enforcers treat with the Acolytes with brusque respect. The Enforcers make a show of summarily executing any prisoners on the spot and looting the bodies, deploying troops to guard the barge on its journey. If the barge crew or the Enforcers are questioned, they happily tell their own one-sided interpretation of the current tensions in Sinophia Magna.
 
-35
-
 <!-- page 37 -->
 
 ## Haarlock’s Folly H
 
 aarlock’s Folly is a tall spire-topped tower that sits on the edge of the city of Sinophia Magna. Built by the infamous Haarlock Rogue Trader line, it has been deserted since Erasmus Haarlock disappeared. It has since been taken over by the Adeptus Arbites as a temporary headquarters following the destruction of the precinct fortress. It had previously been thoroughly looted, and its grand rooms, cellars, and internal spaces have been subject to conversion to the small Arbitrator force’s basic needs. Haarlock’s Folly is at the heart of all of the mysterious events that are taking place in Sinophia Magna and appears many times during the course of the adventure. The tower fulfills many roles as events progress. Should the Acolytes begin the adventure following the trail of Haarlock’s Legacy begun in adventures such as The House of Dust and Ash or Tattered Fates, then Haarlock’s Folly is likely one of the first locations that the Acolytes investigate, as it has the most obvious Haarlock association. Likewise, if this is their first adventure within the Haarlock’s Legacy adventure arc, they are likely to be drawn to Haarlock’s Folly, as it is the temporary precinct of the Adeptus Arbites. Thus, it is an obvious potential source of information and allies.
-
-36
 
 #### The Shadow of the Folly
 
@@ -853,8 +791,6 @@ Heresy Rulebook) at all times. Only Skarmen and the Arbites armourer (an officer
 
 The second level contains a number of separate suites of rooms, chambers, and what were clearly once libraries and private quarters. Although much of this level remains disused or sealed off, one former library has being converted into a makeshift control room and is crammed with bulky voxapparatus and cogitator cells, auto-scribes, pict-viewers and plotters powered by portable generators. A large map of the city is weighed down on a circular stone table at the centre of the room. This control room is manned and guarded at all times, and several servo-skulls hover in its shadowy upper reaches. Opening off the control room are several private chambers and offices for the senior Adeptus Arbites officers—including Constantine, who has his own set of rooms. Up a brief spiral stair are the offices of Marshal Skarmen, housed in what appears to have been formerly an observatory, judging by the rich web of astronomical and astropathic imagery contained in the murals that cover the walls of the circular chamber. At the centre of the office sits a large, battered steel desk obviously salvaged from elsewhere. Apart from a single chair, a gun rack, and a large Imperial flag placed on the wall, the room is otherwise empty.
 
-37
-
 <!-- page 39 -->
 
 #### The Secret Chamber in the Spire
@@ -876,8 +812,6 @@ This lower level is all but dark and deserted, given over to the maintenance of 
 #### Sub-Cellar 3: Cold Store and Mortuary
 
 The deepest level of the Folly is a vast, echoing, cathedrallike space. Its wall is braced with great iron buttresses and ornamented with the shapes of screaming beasts and wrathful angels jutting forth, as if they had somehow been fused alive with the metalwork around them. This huge and sinister chamber is cold enough to make breath frost in the still and silent air, a fact that has been exploited by the Folly’s new residents for its use as cold storage and a mortuary. Set at some distance away from the coffin-like rows of the
-
-38
 
 storage area, a large area perhaps 20 metres square has been partitioned off with metal framework dividers hung with frosty, semi-transparent plasteel sheeting open to the air. This is the mortuary. Inside, a veritable maze of hanging partitions— some marked with arcane bio-hazard symbols—separate a series of meat lockers, examination equipment bays, surgical facilities, and dozens of autopsy gurneys. The mortuary is the domain of the Biologis-Adept Talanis, and he is attended by several servo-skulls and servitors. Talanis has been mentally subjugated by Skarmen and the Mirror Daemon, and his mortuary has served as the source of Skarmen’s Risen servants. A detailed account of Talanis’s personality and motivations can be found in the Dramatis Personae section on page 27. For Talanis, use the Tech-adept profile on page 345 of the Dark Heresy Rulebook.
 
@@ -913,8 +847,6 @@ The Acolyte’s may demand a meeting with Marshal Skarmen, which is swiftly arra
 
 Acolytes paying close attention to the minutia of the investigation may (with suitable Intelligence or Security Tests) begin to notice minor but nagging discrepancies with the official investigation records held by the Adeptus Arbites. Certain forensic files will be incomplete or filled with partially corrupted data; the official record may reflect delays in answering alerts from the murder victim’s homes, evidence misplaced, and so on. Such faults are quite believable without malign cause, particularly given how hard-pressed the Arbites are, but taken together, they are enough to raise suspicion. This will particularly be the case if the Acolytes compare the official reports with eyewitness testimony, or discover that without the personal diligence of Constantine, who issued the Astropathic alert to the Holy Ordos as regulations dictated given the crimes’ nature and potential repercussions, the murders on Sinophia would not have been reported at all…
 
-39
-
 <!-- page 41 -->
 
 Skarmen offers his belief that they are likely merely extreme elements of Sinophia Magna’s major factions showing the depths to which they will sink. Finally, he voices his concern that the Acolytes, as servants of the Ordos, are better placed to ultimately judge the matter. A detailed account of Skarmen’s personality and motivations can be found in the Dramatis Personae section on page 24 and his profile on page 58. Note that one option for Damned Cities is for Marshal Skarmen to remain distant and mysterious, which helps maintain the noir mood of the adventure. One way to keep this feeling going is to keep the Acolytes from contacting or meeting with Skarmen. They can just miss him at the headquarters, he can be busy in a meeting in some remote location, or they can only get the occasional secondhand message passed on from other Arbitrators. This method can add to the atmosphere of tension and suspicion in this adventure.
@@ -926,8 +858,6 @@ The Acolytes may wish to see the bodies of the victims firsthand, in which case 
 ## Encounter: The Corpse of Bal Grey
 
 Bal Grey is the latest victim of the mysterious attackers, slain only hours before the Acolytes’ arrival in orbit. Bal Grey was trusted muscle and a reliable fence for the Undertow. He was killed because he had in his possession a fragment of wondrous mirror once recently given him by a slaver and Rag-King called Juvinal Priator (see The Shattered Mirror on page 28). He lived and died in a rundown hab at the edge of the infamous District XIII of Sinophia Magna. See pages 15-16 for more information on this area. As Bal Grey was murdered only a few hours before the Acolytes arrived in Sinophia Magna, Constantine has ordered the scene to be preserved for them, and the Acolytes may well decide to go and look at the scene of this latest attack and gather information firsthand as one of their first ports of call. This encounter is intended to be visited early on in the adventure and to act as a means of both setting the scene for players in terms of the nature of the city and its denizens and introducing the involvement of the Undertow. The location as
-
-40
 
 detailed assumes that the Acolytes go to examine the scene using their Inquisitorial authority to move around, question people, and therefore not be shot by the Arbites!
 
@@ -959,8 +889,6 @@ Once the Acolytes have been in the hab for five or more minutes (or if the GM fe
 
 The recent murder of Bal Grey and the other leads and clues that spin off it are fully detailed in the following section. However, a number of other possible avenues and tangents exist for the Acolytes to follow. Rather than simply ‘railroad’ them down this line, the GM should to let them follow their leads until they naturally play out, or give up such information in a logical manner. These might include: Off-World Cults, New Arrivals to Sinophia, and the Trail of Money: A convenient location to gather this info is the Turning Hand (see the Sinophia Gazetteer on page 17). The Turning Hand is also an excellent place to gather rumours from unbiased outsiders about the spiteful intrigues and factionalism of the Sinophians themselves. It also rents out secure rooms if lodging at Haarlock’s Folly holds no appeal (which is quite likely, particularly if there is a Psyker in the Acolyte team), and is also a good place to hire extra muscle and make arms deals at decent rates. The Nobility: Directly approaching Sinophia’s nobility is unlikely to be helpful, as they have too many simmering resentments and too much to hide to make small talk with agents of the Throne. Persistence, however, will get the Acolytes an interview with Margrave Cal Sur’Maywroth (see the Dramatis Personae on page 25) whose primary interests will be in blaming the Undertow and the incompetency of the Adeptus Arbites. He may well try to bribe or manipulate the Acolytes into killing off the Undertow Rag Court, or perhaps praise them for protecting one of his barges from attack (see Dead in the Water on page 35). The Haarlock Connection, the Strange Phenomena at the Folly, Myths and Legends of Sinophia: The Arbites themselves are entirely ignorant of this, whilst the Sinophians themselves have an almost maniacal talent for self-deception and selective memory when it comes to their world’s past. Inquiries might lead the Acolytes to the Tarot Tellers at the Turning Hand. The Tarot Tellers presage disaster, and spin cryptic portents about a broken tower, a traitor king and prisoners freed. Any efforts to enlist the aid of the blessed Ministorum find the cathedral in District I (see the Sinophian Gazetteer on page 13) dominated by the worst sort of worldly, venial and insular priests—sure to enrage any pious cleric among the Acolytes’ ranks. Persistent and clever inquiry, however, leads the Acolytes to the chambers of Eupheme Tassel (see Dramatis Personae on page 25 and Unvarnished Truth on page 50). This young woman knows a great deal about Sinophia’s real history, and is not afraid to speak of it if correctly approached.
 
-41
-
 <!-- page 43 -->
 
 #### Talking to the Residents
@@ -978,8 +906,6 @@ Four figures in cloaks and hoods were seen in the street going up the stairs sho
 #### Additional Information
 
 Three or more Degrees of Success on an Inquiry Test results in an old man in the hab underneath Grey’s talking about someone called Juvinal Priator who: “Was another of them you know? A Rag-King and a bad one; a buyer and seller of meat if you catch my drift. There was bad blood between them there, but they did some deal and Bal got paid off with something flat all wrapped up in red cloth. Used to be some real tension between the two of them; a few of Bal’s lads cut up one of Priator’s, and Priator’s skinners gave one of his Bal’s best girls to the Saint—but all that was sorted out, best of friends now, everyone was talking about it.”
-
-42
 
 ## Optional Encounter: Investigating the Sinks
 
@@ -1011,8 +937,6 @@ If the Acolytes ask questions about the previous murder victims and their relati
 
 • “The Enforcers did it! They killed the Judiciary. He refused to pay them and they killed him. Now Khan is in charge, and there’ll be blood in the streets.” • “The Quorum has been infiltrated by the Malfians with over half the council in the pay of off-worlders. The rest is just a cover-up to mask their takeover.” • “The Rag-Kings have made a deal with the wreckers from the stone lands for reinforcements. They are arming the cannibals and have promised the Quorum will be filled with the gnawed bones of its former masters before long!” • “They’re rounding up prisoners and massacring them out at the old abandoned arena on the stonelands arteria; some say hundreds were gunned down just to slake the Enforcers’ bloodlust.” • “A skimmer carriage belonging to old Lord Gualoa was knocked out of the air with a missile over the Prime. It crashed into the Cathedral, I heard.” • “The Enforcer General has unleashed caged witches from beneath the Sanctum; they are going to rip the souls from the Judiciary’s killers to question them and will do the same to anyone else who gets in their way.” • “The Empty Men have returned! We’re all going to die, I tell you!”
 
-43
-
 <!-- page 45 -->
 
 ## The Friends of Bal Grey
@@ -1022,8 +946,6 @@ If the Acolytes are successful in their investigations around the death of Bal G
 ## Optional Encounter: The Late Juvinal Priator
 
 Should the Acolytes learn the name of Bal Grey’s former rival and sometime business partner, Juvinal Priator, they might naturally wish to track him down. He is a somewhat infamous figure with a reputation as a slaver, killer, and warp dabbler known to both the Enforcers and the Adeptus Arbites. Inquiries in the Sinks that succeed through violence, intimidation, or bribery (see Optional Encounter: Investigating the Sinks on page 42 for guidance on handling these interactions) reveal the popular rumour that he is dead or gone to ground. The location of his most likely hideout, a nameless, disused fish-gutting plant on the Celestine Wharf (see pages 17-18), is known to many in the Sinks. The Sanctum Enforcers have records of this hideout, but the Adeptus Arbites do not.
-
-44
 
 #### Priator’s Hideout
 
@@ -1051,8 +973,6 @@ Hesul asks the most questions, but holds back her own opinions. Hesul is the one
 
 Although they had not made the connection themselves, the Rag Court between them can make several concrete assertions about the mirror fragments if the Acolytes raise the matter. You may use some, or all of these statements: • [Tiber] “Callisto, he was my old boss, he had a ‘truth glass’ he claimed. I saw it, pretty thing, but I thought it was just a lie to frighten the dregs and the other witless filth.” • [Hesul] “Praitor was a petty warp dabbler and would-be daemon bait, not much use at it though. I’d have gutted him for it if he had been. But he collected all sorts of odds and ends, most of it junk. The fool was no true sorcerer, but I wouldn’t have put him past running afoul of the real thing sooner or later.” • [Scorn] “Throne shine on me. That off-worlder money broker, that perfumed high and mighty Sen-har Dole, he had taken it. What was it he called it? A ‘witch-mirror’ from some bankrupt noble as collateral for a debt. He tried to sell it to me once, but I have no use for such things. Ha! If I had bought it, why it might be me now lying on the cold slab!” Scorn also knows the story of the looting of Haarlock’s Folly and is clever enough to make the connection having had the tale passed down from his predecessors in the Undertow. He also knows that two of the shards were given to the Judiciary as a payment by the original thieves and said to have been fashioned into hand mirrors so the Judiciary could ‘look upon what Haarlock had prized.’ Despite the evidence and connection the mirror fragments and Haarlock’s Folly, the Rag Court cannot simply call off hostilities even if they can be convinced that others are to blame. If the meeting ends amicably, they give the Acolytes free passage through their domains—which, whilst not an ironclad guarantee of safety, is better than nothing. This dubious blessing also adds +10 to any Inquiry Tests made with the Undertow’s wider membership. If the meeting goes particularly well, the Undertow Rag Court also leave an open avenue of communication to the Acolytes and may provide assistance if called on in the adventure’s final stages.
 
-45
-
 <!-- page 47 -->
 
 ## Optional Encounter: On the Run
@@ -1064,8 +984,6 @@ Five days before the Acolytes arrival on Sinophia, the Worm’s End, a run-down 
 Should the Acolytes get Yantra to tell them what he knows, he gladly tells them—just not very coherently. Read aloud or paraphrase the following statements:
 
 “It was old Sokken they came for! I used to see him sometimes down by the wharf, shouting that he was ‘returning from the dark cold’ and ‘the sun will burn black’ and such nonsense. He was mad you see, mad or that’s what I always thought. Not so sure now, no, no…” “There was three of them; they just piled into the Worm, one from each side, just killing people! Snapping and mangling them in their bare hands, tearing them to bits! But it was old Sokken they were after, his name they called in those awful dry voices, but he wouldn’t give it to them, no he wouldn’t. No, he wouldn’t give that wrapped-up thing of his willingly, even when they crushed his hands bloody for him to let go!” “I ducked under the table, saw it all, crawled off before they could catch me and hid, been hiding since. You’ll help me won’t you? They weren’t natural, not at all, I saw one of their faces, there was a hole in his head you see, gunshot, not then but before. You understand they were all dead, they were already dead!”
-
-46
 
 Yantra’s subsequent fate is left up to the Acolytes. If they leave him to his own devices, word may get out (depending on the Acolytes’ actions) that the Inquisition is involved. This may prompt Skarmen to accelerate his production of Risen, and it can make things more difficult when dealing with Khan’s Enforcers. Alternatively, Yantra is no fool, and if the Acolytes’ tell him to keep his mouth shut, he complies.
 
@@ -1091,11 +1009,7 @@ When the Acolytes arrive to answer the summons, they are met at the outer halls 
 
 Lights flicker, die, and then pulse back on at half strength as explosions rumble throughout the building and smoke billows out of the passageway to the inner Court. The Sanctum guards panic and generally get in the way. Skarmen shouts, “With me! Protect the Judiciary!” and disappears into the smoke. How the Acolytes handle what follows is up to them. Within the Clockwork Court, three of the Risen are playing havoc, killing at random and hurling grenades in an effort to cause as much carnage and confusion as possible. Meanwhile, thanks to sabotage devices planted in the Court’s power relays and the psychic static produced by the Risen, the mechanical Clockwork servants have gone haywire. No help is coming for the short term, and all communications and scanner systems have been cut off. This part of the adventure is a chance for combat- and command-oriented Acolytes to shine in defeating the Risen, as they are the only ones in the vicinity who are able to stop them from conducting a general massacre. This task is made considerably easier if they manage to rally the panicked enforcers into a cohesive fighting force. Towards the end of the battle, Skarmen reappears, smoking bolt pistol in his hand, bruised and bloody from a wound to the head, claiming to have “Killed one of the damned things” in a side corridor, and there is the evidence of a burning corpse to back this up. As soon as the fighting stops, he departs hurriedly after he has made his role in the battle publicly known. If the Acolytes manage to avert great loss of life, they have earned some measure of respect and gratitude from both the Sanctum Enforcers and the Quorum, a factor that may weigh
 
-47
-
 <!-- page 49 -->
-
-48
 
 well in their favour later in the adventure. They cannot, however, stop the murder of the Judiciary and his private entourage during the confusion—and the theft of the mirror fragment. Their bodies are found in a private chamber nearby, each killed with a single las-round to the head without a single shot being fired in return—facts from which the Acolytes can deduce what they will. Note: If the GM has taken the option where Marshal Skarmen is remote and aloof (see page 40), this encounter provides a great opportunity to introduce him to the Acolytes. If this dramatic moment is their first meeting with the Marshal, he may end up impressing them with his aplomb and obvious martial prowess.
 
@@ -1129,8 +1043,6 @@ The Acolytes may wish to return to Haarlock’s Folly at this point to re-group 
 
 Depending on how things have transpired up to this point, the Acolytes are likely to be summoned before the Enforcer General to explain what they believe is occurring and their actions during the attack on the Clockwork Court. This meeting takes place at the very centre of the Sanctum in the headquarters of the feared Mandato, and how matters progress between the volatile and psychopathic Enforcer General should very much depend on what has gone before. If the Acolytes have cultivated a relationship that favours the Enforcers or the nobility, or did well in the attack at the court, then Khan is likely to be better disposed toward them. In this case, he warns them that the city is going to descend into a war he intends to start, fight, and win on his own terms
 
-49
-
 <!-- page 51 -->
 
 rather than wait for the next treacherous blow to land. As for the Acolytes, they can either be part of his plans or stay out of the way…. If the Acolytes have clashed directly with the Enforcers before this, (including unknowingly killing any of their tailing agents), or if they are known to Khan to have had peaceful negotiations with the Undertow bosses, the interview consists of hard questions, veiled threats, and Khan sizing them up personally. If the Enforcer General ends this interview believing that the Acolytes pose a threat to his plans, he marks them for death. Although far too sensible to kill agents of the Inquisition on his own turf, he spares the time to send his disposable and untraceable agents after them in the shape of plainclothes Mandato kill squads at the first opportunity. The Acolytes may also notice that one of Khan’s medals contains a brightly reflective shard of curious glass at its centre; what they do with this knowledge at this stage is up to them.
@@ -1142,8 +1054,6 @@ The following optional encounter is something of a information dump, and based o
 #### Eupheme’s Revelation
 
 Subsequent to the attack on the Judiciary (including the theft of his mirror) and an attack on her own chambers, Eupheme made a connection that previously had escaped her. She has since researched and translated secret papers belonging to her grandfather, who himself had obtained a mirror fragment and used it for scrying and seeing glimpses of the ancient past and distant worlds reflected in its surface. As his mastery of the fragment increased, he came to understand that the mirror fragments were cursed and held in them daemonic forces that Haarlock alone could control. Her grandfather believed that the fragments were part of a pair of identical mirrors fashioned to bind and control a summoned entity of the warp between them, and that daemon was imprisoned there still, whispering to him in his dreams so long as he used the mirror. Fearing for his sanity and soul, he put aside his shard and sealed it
-
-50
 
 within a laquerwood box guarded with secret wards. He did not touch it again once he suspected its true nature. His papers also indicated Eupheme’s grandfather knew of the locations of three other fragments, including two incorporated into paired gilded hand mirrors in possession of the Judiciary’s office. One of these mirrors is still kept as part of the accoutrements of state, and the other was given to Lady Amorite by one of the previous Judiciaries some fifty years ago. The third fragment he saw once at a private ball given by the now-murdered Viscount Hiram Sur’Seculo and recognised it for what it was immediately.
 
@@ -1173,8 +1083,6 @@ The attackers are the Risen (see pages 63-64 in Appendix I: NPCs and Antagonists
 
 Lady Amorite is utterly terrified, but her already fragile mind refuses to let go of the one joy in her life—her mirror. She fights to the death for it, and more than likely, she is killed before the Acolytes can do anything about it unless they are particularly swift in coming to her defence. If necessary, use the Ruined Noble entry on page 66 in Appendix I: NPCs and Antagonists to represent Lady Amorite. Should she survive the attack, she falls into a catatonic state from which she does not recover.
 
-51
-
 <!-- page 53 -->
 
 #### Burning Down the House
@@ -1193,8 +1101,6 @@ Should the Acolytes require further spurring into action or if Skarmen has only 
 
 Skarmen makes sure the Acolytes and the bulk of the Arbiters are distracted elsewhere before using sorcery to slaughter the Arbiters left in the Folly and animates their corpses to serve as his troops for a final battle. If the Acolytes possess some of the mirror fragments, this is his opportunity to try and draw them into his trap, where he can slay them and pick the shards from their corpses at his leisure. Garbled reports start to come through on the vox of an attack on an Enforcer column moving through the Commercia ambushed by unknown forces. Rapidly, things worsen; some reports claim that Khan himself has been killed in the attack, others suggest that he is critically injured or even taken captive. Tense minutes elapse, and slowly, certain facts begin to become clear: A Chimera carrying the Enforcer General to oversee the purging of District XIII by Sanctum Forces was struck and disabled by a missile, and the Enforcers guarding the column were gunned down in droves by heavy weapons fire.
 
-52
-
 The trickle of vox-traffic becomes a flood of contradictory reports on the Enforcer channels; some claim that the Undertow was responsible, whilst others say that the Adeptus Arbites themselves led the attack. Still others claim that the attackers are walking dead men. Shortly afterwards, loud explosions can be heard and plumes of smoke rise up from the Sinks and the Shadow Manses, whilst reports flood in of rioting, looting, and Enforcer teams going on berserk rampages among the people. A great storm gathers over the city, and baleful green lightning flickers overhead. A final “recall to base” code flashes on the Acolytes’ vox before all signals are drowned out by the what sounds like continuous, triumphant howling. Note: The storm raging over Sinphia Magna is an unnatural tempest that blocks all astro-telepathic signals and interferes with long-range vox communication. Essentially, the city is now cut off completely from any help.
 
 #### Part III: Through the Shattered Mirror W
@@ -1207,7 +1113,7 @@ The demise of Enforcer General Khan at the hands of Skarmen’s unnatural minion
 
 <!-- page 54 -->
 
-53
+
 
 <!-- page 55 -->
 
@@ -1226,8 +1132,6 @@ Unless the Acolytes have managed to solve the mystery and move against Skarmen e
 ## Optional Encounter: A Final Betrayal
 
 If the Acolytes have reached this stage and still do not realise who is behind the murders, or alternately, if they are still in possession of a mirror fragment, then a final betrayal is dealt to them by Skarmen. They receive a signal to rendezvous with Adeptus Arbites forces at a road junction near the Celestine Wharf. If Constantine is not with them, he is also signaled to the location. They are met by a black Arbites Rhino APC which has clearly recently been in combat. Unless met by violence, the Rhino pulls up and four armoured and armed Arbitrators disembark, visors down and weapons at the ready. After spreading out and marking their targets, they open fire, looking to gun down Constantine first, then the Acolytes. These are Skarmen’s Arbites Corpse Minions (see page 64).
-
-54
 
 ## Encounter: The Broken Tower
 
@@ -1267,15 +1171,11 @@ Should the Acolytes agree to its bargain, it might provide them with the followi
 
 It’s possible that the Acolytes have worked out that the Adeptus Arbites are suspect and that Skarmen is behind it all long before he can attack Xiabius or even perhaps kill the Judiciary, although this is unlikely. This early resolution will be rewarded by the fact that Skarmen will not have had time to slaughter the remaining Arbiters at the Folly and re-animate their bodies, greatly reducing the number of Risen he can mobilize against the Acolytes—although more Risen are hiding in the catacombs to call on if he has not yet expended them. Matters may also be clouded by the fact that without irrefutable evidence of corruption, many of the surviving Arbites will remain loyal, and a number are already too far gone to turn, meaning that it will still be a deadly battle to stop Skarmen.
 
-55
-
 <!-- page 57 -->
 
 ## Resolution
 
 If the Acolytes are successful (whether nor not the daemon is freed or the mirror is shattered), the storm breaks and washes away the blood from the streets for now. Constantine (if he lives) takes over what remains of the Adeptus Arbites force, calling in his scant reinforcements from Karib City and sending a distress call to his subsector command. After learning of the daemon’s plot and Skarmen’s infamy—even if the common people never do—the Undertow and the Enforcers alike rein in their forces for the time being. It is made known some days later that Xiabius Khan yet lives, although he is now a wrecked man, broken in body and spirit. The Acolytes will see him again before they depart Sinophia on an Inquisitorial transport, as they receive ceremonial golden maces in gratitude for their services to Sinophia before a closed session of the newly restored Quorum. The awards are presented with some delight by the smiling new Judiciary, the honoured Cal Sur’Maywroth. In addition, each Acolyte is granted 1,000 throne gelt and is given the Sinophian Bloodlaurel, a special commendation medal that is the highest that Sinophia has to offer.
-
-56
 
 #### Rewards
 
@@ -1320,8 +1220,6 @@ Precinct Marshal Skarmen is an imposing and distinguished figure whose grey hair
 43 48 48 48 35 40 50 70 36
 
 Movement: 3/6/9/18 Wounds: 22 Skills: Athletics (S), Awareness (Per) +10, Command (Fel) +10, Common Lore (Adeptus Arbites) (Int) +10, Common Lore (Underworld) (Int) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology, Heresy, Warp) (Int) +20, Interrogation (WP) +10, Inquiry (Fel), Intimidate (S) +10, Invocation (Wp) +10, Literacy (Int), Psyniscience (Per) +20, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per) +10, Speak Language (Low Gothic) (Int), Speak Language (High Gothic) (Int). Talents: Basic Weapon Training (Bolt, SP), Disarm, Melee Weapon Training (Primitive, Shock), Psy Rating 4, Pistol Training (Bolt, SP, Las), Takedown. Sorcery: Boil Blood (21), Compel (19), Distort Vision
-
-58
 
 (10), Fearful Aura (9), Sense Presence (9), See Me Not (16), Suggestion (11). Mask of Seeming: See page 243 of the Dark Heresy rulebook. Armour: Carapace (Arms 6, Body 6, Legs 6). Weapons: Bolt pistol (30m; S/2/—; 1d10+5 X; Pen 4; Clip 8; Reload Full, Tearing), shock maul (1d10+34 I; Shocking). Gear: Micro-bead, photo visor, respirator, 2 bolt pistol clips, frag grenade, Arbites ward accessor, encrypted data-slate.
 
@@ -1377,8 +1275,6 @@ Movement: 4/8/12/24 Wounds: 17 Skills: Awareness (Per) +10, Common Lore (Imperiu
 
 The so-called ‘Kings in Rags’ are Sinophia’s brutal criminal underworld masters. One does not run into one of the Kings unless they wish it—and if you do, no doubt they mean to turn you to their favour, or lead you to an early grave. Each has a kingdom of drinking dens, lost warehouses of smuggled goods, brothels, and streets which owe them protection. All constantly move from place to place in their kingdoms accompanied by their most trusted muscle and clad in muddy and tattered remnants. The three most powerful Rag-Kings are Hesul, Tibre, and Scorn, who together make up the ruling Rag Court which holds sway over the lesser kings and their criminal vassals.
 
-59
-
 <!-- page 61 -->
 
 #### Hesul
@@ -1404,8 +1300,6 @@ Tiber is a hugely muscled killer with a fearful temper and a loose mouth from wh
 38 22 45 40 30 23 30 25 20
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Carouse (T), Common Lore (Underworld) (Int) +20, Common Lore (Imperium) (Int), Command (Fel) +10, Deceive (Fel), Intimidate (S) +20, Secret Tongue (Undertow) (Int) +20, Speak Language (Low Gothic) (Int), Trade (Tanner) (S). Armour: Patched carapace (Arms 4, Body 5, Legs 4). Talents: Iron Jaw, Melee Weapon Training (Chain, Primitive). Weapons: Brass knuckles (1d5+3 I; Primitive, Unbalanced), chainaxe (1d10+8 R; Pen 2; Tearing), hand cannon (35m; S/—/—; 1d10+4 I; Pen 2; Clip 5; Reload Full). Gear: Flayed skin cloak.
-
-60
 
 #### Scorn
 
@@ -1473,8 +1367,6 @@ Hellos is a former Arbitrator and the principal agent within Spectre Cell 17. Gr
 
 Movement: 3/6/9/18 Wounds: 16 Skills: Athletics (S), Awareness (Per) +10, Ciphers (Tenebrae Collegium) (Int) +10, Deceive (Fel) +20, Dodge (Ag) +10, Common Lore (Underworld) (Int) +10, Forbidden Lore (the Inquisition) (Int) +10, Interrogation (WP) +10, Inquiry (Fel) +20, Literacy (Int), Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per) +20, Secret Tongue (Tenebrae Collegium) (Int) +20, Speak Language (High Gothic) (Int), Speak Language (Low Gothic) (Int). Talents: Ambidextrous, Basic Weapon Training (Bolt, SP), Disarm, Labyrinth Conditioning, Melee Weapon Training
 
-61
-
 <!-- page 63 -->
 
 (Primitive, Power, Shock), Pistol Training (Bolt, SP), Quick Draw, Takedown, Two-Weapon Wielder (Ballistic and Melee). Armour: Enforcer light carapace (Arms 5, Body 5, Legs 5). Weapons: Bolt pistol (30m; S/2/—; 1d10+5 X; Pen 4; Clip 8; Reload Full, Tearing), power sword (1d10+8 E, Pen 6, Balanced, Power Field). Gear: Storm coat, photo-contacts, respirator, micro-bead, stunner, 2 reloads for bolt pistol.
@@ -1494,8 +1386,6 @@ Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Carouse (T), Ciphers (Ten
 #### Arkadia Flavion
 
 Arkadia Flavion is an assassin who learnt her deadly art from the Sons of Dispater before being recruited into the service of the Tenebrae Collegium. Athletic and highly skilled, Arkadia Flavion can disappear into the tangle of rooftops and blow the back of a target’s skull out without him even realising she is there.
-
-62
 
 #### Arkadia Flavion Profile
 
@@ -1533,8 +1423,6 @@ his section details rules for the unnamed masses that form a crucial part of Dam
 
 These animate cadavers used by Skarmen are the corpses of murder victims who were held in the precinct mortuary in the cellars of Haarlock’s Folly. Animated and controlled by sorcery, these unhallowed things are walking corpses, filled with malignant energy, their dead flesh and rotting eyes hidden by the ubiquitous hooded cloaks of Sinophia Magna. Skarmen has been using these minions to recover the pieces of mirror and eliminate any obstacles to his plan to free the daemon. Unlike some foul creatures the Acolytes may have encountered in the past, these creations are extremely potent, extraordinarily strong, and resilient to injury thanks to the powers bound within them. They are also intelligent and possessed of daemonic cunning.
 
-63
-
 <!-- page 65 -->
 
 #### Risen Profile
@@ -1566,8 +1454,6 @@ Death Scream: Instead of attacking normally, the Risen may unleash a terrifying 
 Dark Fire: The Risen’s empty eye sockets and mouth burn with coruscating dark energies. The character counts as being equipped with a hand flamer with unlimited ammunition.
 
 91-00
-
-64
 
 Unhallowed: Blessed and Holy weapons inflict double Damage after the effects of armour are taken into account. *Psychic Static: The daemon’s influence creates a perpetual field of psychic white noise around the character. This functions in exactly the same way as the White Noise minor Psychic Power (see page 168 of the Dark Heresy rulebook) but is always in place and requires no Psychic Test. The power always has a range of 50m. It can also be ended and started again without a psychic test. **The Risen’s Fear Trait only comes into play if it is obvious that the Risen are the walking dead. This Trait has no effect if the Risen are disguised, hidden, or otherwise do not appear out of the ordinary. Mutated: The chaotic energy bound within the dead flesh of these creatures begins to manifest itself as twisted alternations to their cadaverous bodies over time. If one of the Risen is listed as being Mutated, roll on Table 3–1 and apply the effects listed to its profile.
 
@@ -1611,8 +1497,6 @@ Family members of Sinophia’s nobility rarely deal directly with outsiders exce
 
 The Undertow is omnipresent in Sinophia Magna’s lower districts. The so-called Rag-Kings enjoy employing ex-PDF thugs who have fallen on hard times after discharge. Such men are usually tough and willing to do the Rag-King’s dirty work for their next hit of obscura or simply to avoid the hopelessness of their lives. Cloaked and hooded in tattered green, they blend into the rain-soaked streets and watch quietly from broken windows and shadowed doorways. Though often poorly equipped, they are hardened killers and stubborn fighters. Characteristics: As Killer.
 
-65
-
 <!-- page 67 -->
 
 Skills: As Killer, plus Athletics (S), and Deceive (Fel) +10. Talents: As Killer, plus Basic Weapons Training (Flamer). Weapons: Knife (3m, 1d5+2 R; Primitive) and either barbed iron cudgel (1d10+4 I; Primitive) or stub revolver (30m; S/—/—; 1d10+3 I; Pen 0; Clip 6; Reload 2 Full; Reliable) or pump shotgun (30m; S/—/—; 1d10+4 I; Pen 0; Clip 8; Reload 2 Full; Scatter) or improvised flamer (10m; S/—/—; 1d10+3 E; Pen 2; Clip 4; Reload 2 Full; Flame, Unreliable). Armour: Rag-tag body armour (Body 2, Legs 2, Primitive). Gear: Green cloak with gang patches, 1d5 thrones.
@@ -1628,8 +1512,6 @@ Sinophia Magna’s population is as numerous and diverse as any other long-settl
 20 20 30 30 30 35 30 30 30
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Speak Language (Low Gothic) (Int). Talents: None.
-
-66
 
 #### Drunk
 
@@ -1651,19 +1533,13 @@ CLASSIFICATION: DARK OMEGA DATE: 5301815.M41 SUBJECT: Recent Occurrences in Sino
 
 +++ Arbites Summation Reports Source: Sinophia Magna, Sinophia Subject: Murder of Viscount Hiram Sur’Seculo Summary of occurrence: Viscount Hiram Sur’Seculo was the head of House Seculo, a worthy and renowned house of Sinophia. The Viscount and his party had returned home to his manse in District VII just after nightfall, when it appears they were attacked without warning. From the destruction at the scene, it is clear that the attackers ripped through the doorway with force and it is possible they may have sustained some damage in doing so, though no blood from the attackers could be found at the scene. There were no surviving witnesses, though it can be deduced that there were at least four to eight attackers in the murders. Psychic auto-séances confirm this. The Viscount, his bodyguard, and five servants were killed by being beaten and/or torn apart, evidencing a level of physical force greater than that of normal human limits. The attackers also looted the personal rooms of the Viscount. The destruction was considerable, and it was unclear what the attackers were seeking, nor whether they succeeded in finding what they sought. Many valuables were left scattered in disarray in the premises, some of considerably high value. Various security devices and recording equipment at the Viscount’s manse inexplicably failed during the attack, only to resume working the attack had passed. Tech-adept examination can offer no explanation for this. Cross reference addendum to report: There have been at least two further attacks on members of the Sinophian noble and mercantile class. In both cases, the victims were beaten and rent apart, and in at least one other, there has been an attendant robbery. We are asking for the Holy Ordos’ investigations in this matter, and I am sending this report per regulation regarding such matters. Upon arrival on Sinophia, agents of the Conclave need only seek me out at our newly-acquired precinct hall at the tower known locally as Haarlock’s Folly. I await your guidance in this matter. I remain a loyal servant of the Imperium and the God-Emperor, Arbitrator Adjutant Fihad Constantine ++++
 
-67
-
 <!-- page 69 -->
 
 ## Appendix IIIA: Map of Haarlock’s Folly
 
-68
-
 <!-- page 70 -->
 
 ## Appendix IIIB: Map of Haarlock’s folly Cellars
-
-69
 
 <!-- page 71 -->
 
@@ -1678,8 +1554,6 @@ The Rogue Trader House of Haarlock is an ancient one, far predating the Calixis 
 #### Dark Patterns
 
 In the Haarlock Legacy campaign, certain stylistic themes have been employed that link it and the other parts of the campaign together. GMs, when adding their own encounters and adventures to the campaign, are encouraged to include their own take on these themes and symbols: • Countdowns, clockwork, and the manipulation of time • The number 13 • Bereavement and loss • Bloodlines and the sins of the past haunting the present • The mastery of flesh and matter—ancient dark science • Bitter vengeance and insane obsession • That which was long buried, forgotten, or hidden now awakening • Servants fearing their master’s return • The dark traveller
-
-70
 
 #### The Blind Tesseract and the Climax of the Campaign
 

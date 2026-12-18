@@ -95,8 +95,6 @@ Overview .......................................................................
 
 The Iron Pit ........................................................................104 Into The Heart of Darkness ..............................................105 Irradial Forge Slums ...........................................................106 The Shipyards .....................................................................111 The Soul Alembic ...............................................................114 The Irradial Forge ..............................................................116 The Manufactorum ............................................................116 The Outer Forge Wall ........................................................120 Beyond the Wall .................................................................121 Optional Encounter: Servitor Nursery ............................124 Optional Encounter: Orbital Battery Controls ...............124 The Forge’s Iron Heart ......................................................125 Escaping the Corrupted Forge .........................................131 No Rest for the Weary .......................................................131 Aftershocks on Erioch .......................................................132 The Unending Watch ........................................................132 Appendix: NPCs ................................................................133 Appendix I: Encounter Circumstances Quick Reference Tables .......................................................................................141 Appendix II: Tomb Map 143
 
-3
-
 <!-- page 5 -->
 
 ## The Emperor Protects
@@ -114,8 +112,6 @@ the emperor protects takes the form of three adventures, each linked together by
 ## BAcKGROUND
 
 The events of the emperor protects begin with the Chaos Sorcerer Dahzak—a man who is consumed by ambition and has a lust for power. His quest for knowledge brought him to the Cellebos Warzone along with so many other splinters of the various Traitor Legions. Gleaning dark secrets in the ruins of the Charon Stars, he conceived a plan to twist the Jericho Reach’s mysterious warp gate to his own ends.
-
-4
 
 Dahzak’s plans begin with an arcane piece of technology called a thaumagramm diode. The diodes are devices that can be used to manipulate space–time to open a breach into the Immaterium. Dahzak came across the plans for these warp– altering devices in his unending quest for forbidden lore. As he came to understand what the diodes were capable of, he saw his opportunity. He also saw that he would never be capable of constructing and attuning the diodes on his own. To that end, he sought out allies skilled not just in technology, but used to integrating it with warp energies. He found that ally in a group called the Vinculum Proselytes. This order of corrupt Magi on Samech has delved into the forbidden mysteries of tech–heresy for centuries, and the “improvements” Chaos can bring to it. Within their Forge, Dahzak and the Vinculum Proselytes began to construct the thaumagramm diodes. It quickly became apparent that their understanding of special manipulation was insufficient for the task. They rectified this problem by seeking the aid of the Alpha Legion. With their subtle and well–planned tactics, they have helped the Irradial Forge acquire many important inputs to the diodes. Dahzak and the Irradial Forge have another obstacle aside from the difficulty of constructing the diodes. Even if a ship could penetrate the Iron Collar and reach the warp gate in the Well of Night, it would still have a patrolling Adeptus Mechanicus cruiser to deal with. A scout ship, which would be ideal for sneaking past the blockade, would not be able to stand up to the punishment that can be meted out by one of these vessels. Thus, the group must find some way to get a larger ship to the warp gate without being destroyed in the process of trying to penetrate the Iron Collar. To that end, Magos Vayze, leader of the Vinculum Proselytes, has hit upon the solution: Antisonate plating. This special and unique plating is typically used to cloak some of the best stealth craft in the Reach. However, in addition to being rare and costly, it is ineffective on large vessels. To allow the plating to maintain its stealth properties over a larger surface area, Vayze has combined the Antisonate with rare Decavane crystals. The Vinculum Proselytes have gone to great lengths to establish a secret mining operation on an out of the way planet, where they slowly accumulate the necessary quantities of Decavane. At the Irradial Forge, construction of their stealth warship, the Ruin Bringer, is nearly complete; and Vayze and Dahzak have almost perfected the thaumagramm diodes. Dahzak however, has no army, as he operates with only his apprentice, Sethahar, to aid him. His plans for the warp gate are too grand a scheme to carry out without additional support and Dahzak knows that his sorcerous knowledge will not be enough. To bolster his numbers and execute the many infiltrations required, Dahzak has allied with a cell of Alpha Legion operating in the Jericho Reach, led by Lamdus Rize. Combined with the corrupt techno–magi of the Proselytes, what terrible ambition could bring these three forces together? Dahzak has spun a vision of the gate transformed into an open breach to the warp, both cutting off further support for the Achilus Crusade and flooding the reach with the creatures of Chaos. Should they manage to succeed, the entire Jericho Reach may be turned over to the flood of Chaos.
 
@@ -147,8 +143,6 @@ the emperor protects reflects the culmination of a plot measured in decades. The
 
 Space Marines make important decisions; their presence can tip the scales of power. Sometimes they may not even realise the profound effect they have on the events around them until later. As the Kill–Team progresses through the first two adventures, many choices come before them. Several of these have ramifications in the sworD of Vigilance, which is the climax Mission. the sworD of Vigilance opens with a summary of what those choices and consequences are. It’s strongly recommended that the GM track what the Kill–Team decides for each choice throughout the emperor protects.
 
-5
-
 <!-- page 7 -->
 
 #### optional and Conditional enCounterS
@@ -166,8 +160,6 @@ Below are the central antagonists of the overall plot. Their profiles can be fou
 #### Dahzak
 
 Dahzak is a powerful sorcerer, and especially gifted in seeing the future. This ability has served him well in his quest to improve his knowledge and power. In Dahzak’s many years he has commanded armies, and he has roamed dead stars alone. Recently, until needing the Vinculum Proselytes, he had but a single apprentice. Dahzak’s charisma comes from his certainty. His claims that he knows every possibility are quite compelling. They are also quite false. Dahzak is certainly an exceptional diviner, but that art is fickle even for the best master. He overplays his confidence in predictions (and sometimes fabricates them entirely) when it serves his purpose.
-
-6
 
 #### Lamdus Rize
 
@@ -217,8 +209,6 @@ o ght int be brou m will r, Auru the othe ay or One w iance. compl
 
 ist itor Qu –Inquis
 
-8
-
 <!-- page 10 -->
 
 ## The Price of Hubris
@@ -233,8 +223,6 @@ n the face of war, murderous xenos, the vengeful agents of Chaos, and the many o
 
 Diaz Lan is a Rogue Trader and liaison between the Deathwatch and the Achilus Crusade. He comes to Erioch requesting the Battle-Brothers’ aid with the uncooperative Aurans. If the Space Marines cannot convince the natives to trust the Imperium, they can at least seek out and purge whatever foe the planet hides. Lan transports the Kill-team on his ship, where they may contend with secrets and sabotage before reaching the planet. Rylus Darkscourge is the Caele of Aurum; his title commands loyalty from the planet’s many tribes and nascent cities. He rules from the cliff-top settlement of Haistand, where the Battle-Brothers arrive, and which the Caele’s laws confine them to. The Battle-Brothers can choose to investigate matters in the city and meet with Rylus, who offers them a chance to win answers diplomatically through a proving called the Divested Hunt. At the opposite end of this spectrum, they may ignore the Aurans’ dictates entirely and follow their investigation into the wilds of Aurum—although this brings the planet to the brink of war. Whether they spark hostilities or soothe them, the Killteam eventually learns what the Aurans are trying so hard to hide. The canyon settlement of Grensvayl is infected with Genestealers, and the Aurans’ pride will not let them ask for help even as they slowly lose the battle to keep the aliens contained. The Battle-Brothers enter the ruined city to do what the Aurans could not.
 
-9
-
 <!-- page 11 -->
 
 However, the Broodlord, the fearsome master of the Genestealer brood, has already escaped its prison. The Adeptus Astartes must summon all their battle prowess to keep this xenos horror from decimating both friend and foe—and from escaping Aurum to infect another unsuspecting world.
@@ -242,8 +230,6 @@ However, the Broodlord, the fearsome master of the Genestealer brood, has alread
 ## cHOIcE, cONSEqUENcE, AND HUBRIS
 
 The overarching theme of this Mission is pride. The Aurans have spurned many Imperial offers of help with their problems because they consider themselves better than the Imperium. Their stubborm arrogance reflects what an Adeptus Astartes who falls prey to hubris might become. Fittingly, the Battle-Brothers may find themselves receiving a good deal less respect than they are used to, and as a result the Battle- Brothers’ own pride could jeopardise their mission as surely as the Caele’s could doom his planet. Although they are proud, the Aurans have many virtues such as courage, honesty, and strength at arms. They should be portrayed in a balanced manner, as the Mission has more impact if the Kill-team feels some connection to these warrior people. The Auran leader, Rylus, is a noble figure who the Space Marines hopefully view as a rival worthy of making peace with. That is certainly how he perceives them at the Mission’s beginning. Since the situation on Aurum is very politically charged, the Battle-Brothers’ choices will drastically affect the way The Price of Hubris plays out. They have the opportunity to win a great prize for the Imperium and be lauded as the heroes of a planet. However, they could also spark a bloody war that costs many lives. Every GM knows that you can never predict what your players will do. This adventure presents the encounters most likely to happen if the Battle-Brothers achieve all their objectives, and provides guidance on what may occur if they decide to bring war instead of peace to Aurum. The Mission comprises a set of components, which may occur in a variety of orders, or may need to be skipped or altered depending on the Kill-team’s choices. The key to running a componentised adventure is to balance the effects of the players’ choices with telling an interesting story. When plausible, take the opportunity to use some form of the given encounters to extend conflicts and create an engaging story. However, don’t force encounters on your players if they worked to anticipate or avoid them, lest they feel herded into one outcome regardless of their actions. Use the following guide posts for how events unfold: • Rylus does not assent to the Space Marines going to Grensvayl without a Proving, no matter how compelling their argument. They may go anyway, either through stealth or open defiance. • Rylus is driven by tradition. He celebrates the purge of Grensvayl even if the Kill-team did not gain his approval and even if they refuse to attend the celebration, as long as they are not at war from openly defying him.
-
-10
 
 • If war breaks out, the focus of the story may shift to that conflict for a time, but the Battle-Brothers can still achieve the Objective of purging the xenos even in the midst of war. They also have numerous opportunities to pull the planet back from war if they choose to do so. In this adventure, the Primary Objectives are clear from the onset of the Mission, and it is important to make sure the players are clear on what they are, and remember them. This adventure will take most gaming groups multiple sessions; it is a good idea to review the Primary Objectives at the beginning of each session.
 
@@ -271,8 +257,6 @@ Lan answers their questions to the best of his ability. If the Battle-Brothers a
 
 “Since the Imperium has been unable to survey beyond Haistand, some sort of xenos could easily occupy other regions of the planet. Perhaps the Aurans even know. I shudder to think that they may even be thrall to some alien presence we know nothing about. It could be why they are so insistent not to let us go beyond the single city. Whatever is behind this, I’d say there is more than the Imperium bargained for on Aurum.”
 
-11
-
 <!-- page 13 -->
 
 Because of the Caele’s restrictions on travel, planetary data on Aurum is limited. Sensorium scans from orbit suggest a dry climate, fertile despite its low rainfall. The terrain is mainly vegetation-rich mesas and sweeping, uncultivated expanses of grassland. Wildlife tends towards reptilian creatures, and the population is fairly evenly dispersed in small settlements across the main continents. Lan is accustomed to having to persuade the Deathwatch to perform deeds slightly outside their mandate. He answers the Battle-Brothers’ questions with infinite patience, continuing to emphasise the need for better relations with the Aurans. When the Kill-team communicates their assent (in as short or long a time period as they desire), he thanks them graciously. The Crusade has tasked him with transporting them, and he informs them that his ship, the Horizon’s Pride, awaits their departure.
@@ -284,8 +268,6 @@ Most of this Mission’s Primary Objectives are clear from the beginning. The Wa
 ## THE HORIzON’S PRIDE
 
 The Horizon’s Pride is a glimmering light cruiser. Over the centuries, the Lan dynasty covered its many battle scars with copper laurels. The burnished leaves now virtually encrust the ship; the metal garden testifies to the ship’s endurance. The Horizon’s interior is equally elaborate, although its ornamentation has not fared as well in the weathering effects of a shipboard atmosphere recycled for centuries. The Lan family crest—a rapier and a broken quill—features prominently in the engravings. The crew wear uniforms strongly reminiscent of the Imperial Navy, and move with an uncanny symmetry that can almost be explained by long hours of formation drilling. The grand scale of the vaulted corridors and ceilings easily accommodates armoured Battle-Brothers. Lan offers each Battle-Brother a lavishly appointed state room for the duration of the journey. If they inquire about something less luxuriant, Lan replies that the barracks are all occupied by his crew, and that while more grandiose accommodations are available, the only remaining quarters are cells in the brig.
-
-12
 
 #### proMinent loCationS
 
@@ -333,8 +315,6 @@ Brigadier Archibal Heth is not a part of the Horizon’s crew. He is also a pass
 
 Kohl Bennex’s term of service aboard Lan’s ship was shortlived. He stands accused of slaying an Enginseer in the servitor bay. While Lan would be well within his rights to execute Bennex, he opted to hold him until he could rendezvous with representatives of the Adeptus Mechanicus and turn the criminal over. Bennex has good reason to fear the Machine Cult’s justice, and takes any opportunity to convince the Battle-Brothers to plead his case. According to Bennex, he did kill Enginseer Kreth, but it was in self defence. The young crewman encountered a scullion servitor behaving erratically and repeating nonsense phrases. He brought it to the Enginseer for examination. When he explained the situation, Kreth suddenly attempted to impale him with his utility mechadrendite. Bennex managed to dodge the strike, and in a panic, knocked the tech-adept into an open vat of caustic engine waste. If the Battle-Brothers meet and believe Bennex, they could react in numerous ways. Lan did not look deeply into the matter, too worried about a potential Machine Cult reprisal for the death of one of their own. However, he places great weight on the opinions of the Battle-Brothers, and heeds any reasonable advice they give. Should the Kill-team choose to investigate the servitors, the defiled automatons erupt into violence, launching the corrupted servitors encounter (see page 14).
 
-13
-
 <!-- page 15 -->
 
 #### the SeCret life of diaz lan
@@ -348,8 +328,6 @@ Lan generally gives the Kill-team space, although he makes a point to cross thei
 #### optional enCounter: Corrupted ServitorS
 
 If the group is one that enjoys action, some players might be ready to deal a little of the Emperor’s vengeance before their journey on the Horizon is over. Kohl Bennex’s story is indeed true. Enginseer Kreth was an infiltrator from Samech, sent to sabotage the next intervention on Aurum to give the apostate magi more time for their endeavours. Kreth spent several months working dark rituals and incorporating tainted circuitry into any servitor he could get hold of. The subtle tech-sorcery sleeps inert until activated, which allowed Kreth to infect a great number without detection. He had planned to unleash them on the delegation mid-journey. Even though the saboteur is dead, the malicious programs he wrote will not lie dormant much longer. If Battle-Brothers do not discover the servitors first, the creatures wake and attack on their own. If the GM decides to use this encounter, he can drop hints of the impending danger in addition to the plight of Bennex. While describing general activity on the ship, mention that the
-
-14
 
 servitors seem in poor repair. Their movement is twitchy; their flesh is marred by un-sutured wounds; they may occasionally wander the corridors to no apparent purpose as though their command programming has become corrupt. Unless the Battle-Brothers have pressed the matter to an early conclusion, the servitor attack comes when the Kill-team is separated, such as when they rest. A pair of the deranged automatons attacks each Battle-Brother. It is immediately obvious that something is very wrong with the creatures the instant they come into view. Their dead pores seep a brackish, foul-smelling liquid, and a faint orange glow shines in their eye sockets. The servitors mutter a constant stream of blasphemous syllables (which continues for some minutes even after they are put down unless all vocal capability is destroyed). Equally disturbing is the mutated state of their limbs. Whether their appendages previously ended in hands or tools, each one is now a deadly spray of razor-like metal fragments. These jagged bouquets dance with baleful energy. Brigadier Heth has his stateroom in the same area as those offered to the Kill-team. Anyone nearby may hear the sounds of las fire coming from his room, and realise that he too is under attack. As the combat winds down, Diaz Lan comes barreling down the corridor, silk robe spattered with blood and lubricant and his fine bolt pistols smoking. “Never a dull moment with the Deathwatch!” Lan exclaims, surveying the area for any lingering monstrosities. Satisfied, he starts to make his habitual gesture of holstering his pistols, only to realise that he is hardly dressed for the occasion. He sighs in disgust at his ruined robe. “Well, I suppose I’d better have the rest of the servitor pool checked. I’m sure you gentlemen can take care of yourselves. Pardon me.” The crew spend the duration of the voyage herding servitors in for detailed diagnostics by the ship’s most senior and trusted tech-priests.
 
@@ -385,8 +363,6 @@ How can words describe the soul-freezing dread of suddenly stumbling upon a horr
 
 From whence did they come? I have never heard so much as a rumour of their kind in the Koronus Expanse before now. They seemed to be searching for something upon the Anomaly. Let them have it. Emperor preserve anyone who hopes to prevent them from taking it.
 
-15
-
 <!-- page 17 -->
 
 The shuttle sets down in a wide circle where the rich brown soil is exposed. This primitive landing pad at the edge of town is the only accommodation made for off-worlders. Two other crafts with Imperial markings also sit here, empty. Above them, the bustling city awaits.
@@ -394,8 +370,6 @@ The shuttle sets down in a wide circle where the rich brown soil is exposed. Thi
 ## THE cITY OF HAISTAND
 
 Haistand was founded far back in the planet’s history as a place for trade between the nomadic tribes of the savannah and the tribes living permanently in the green canyons. As the tribes began to unite into larger groups, Haistand turned into a centre of trade and politics. Millennia later, Aurans still look every inch the part of a warrior people. They stand taller than average humans by nearly a head, and their bronze-skinned bodies are lean and fit. They mastered agriculture several centuries ago, but combat prowess is still essential for survival and is a skill that their culture values highly. Similarly, their goods and clothing still follow the traditions of their predatory ancestors. Common Auran garments are cut from skins and hides, while interlaced reptile scales form the common basis for armour; their implements of crafting and war are largely bone. Most of the planet’s fauna is reptilian, including the unusual saurian strain dubbed midasaurs. These creatures have incredibly resilient scales that glitter with streaks of gold in Aurum’s sunlight. The primary herd animal is the argrax, a slightly less temperamental strain of grox whose larger relatives remain wild on the plains, and are often hunted for food. The primary mount and beast of burden is a sleek bipedal lizard called a theratryx.
-
-16
 
 The Auran reaction to the Space Marines varies. Here their iconic power armour is not a legendary profile, but a point of curiosity. Natives of all ages and genders show an obvious interest in this new breed of off-worlder, but no fear. Haistand’s buildings are mostly of primitive but sturdy masonry, and their ceilings are high enough to accommodate most Space Marines because of the natives’ natural height. Residences and shops crowd each other and the busy streets, which throng with carts, livestock, and pedestrians.
 
@@ -419,8 +393,6 @@ For their part, the Aurans attribute their planet’s benevolence to the “Soul
 
 Combat is an Auran way of life, encompassing all ages and genders. In the planet’s past, scattered tribes warred for dominance. The tribes have been united for several centuries, but the planet’s predators ensure that martial prowess remains a necessity. As a result, while the Aurans do farm the fertile land and raise herd animals, traditional hunts remains a staple of their culture. The society has not yet developed currency; they rely on a barter system. The traditional Auran greeting is to touch one’s weapon’s hilt to the other party’s shoulder. Non-lethal martial challenges are used to solve nearly any disagreement, from domestic quarrels to trade disputes. If a matter escalates to a serious grudge, the natives have a tradition called “splitting the rock of grievance.” (See page 27 for more details on this combat ritual). Aurum’s plains make wood an uncommon commodity, and it is unclear if metal ore even exists on the planet. The natives show a relatively advanced understanding of farming and medicine, but their implements tend to be made of rock and bone.
 
-17
-
 <!-- page 19 -->
 
 #### the overlook
@@ -434,8 +406,6 @@ The Word of Faith is the first and only Imperial mission on Aurum. The dead Sist
 A gaunt, balding man in worn Ecclesiarchy robes stands outside the mission. He holds a worn copy of the Imperial Creed in one hand as three Aurans tower over him wearing mocking expressions. One of the young men makes a half-hearted grab for the book. “Why would a real god need his stories saved in your see-speak?” The missionary narrowly avoids the first Auran but almost backs into another. The second one leans in “Why does he use frail old men to spread his name? If your Emperor is so mighty, why don’t real warriors follow him?” It is at that moment the missionary catches sight of you. His eyes alight with hope, as though the Emperor himself has just answered his prayers. He straightens his posture and points defiantly towards you. “Here, here is your answer! I have told your disbelieving ears that the Emperor protects, and the proof stands before you. These men are his holy champions, and the mightiest warriors in the galaxy.”
 
 The sudden appearance of such imposing off-worlders combined with Father Marius’s speech is enough to startle even the bold natives into a lapse of silence. The Battle-Brothers are free to try to help Marius correct the Aurans’ views with the appropriate Interaction Tests, or ignore them altogether. (In the latter case, they quickly leave.) Marius has been in Haistand for many years, and can offer a great deal of insight into the city, the people, and their leader—Rylus Darkscourge. He can also relate the details of Sister Rachayel’s death. He was the one who found the sister’s body here in the Word of Faith, by an altar to Saint Dominica. The body has since been returned to her order for final rites. Rachayel bore great suspicion towards the faithless of Aurum. Towards the end of her life, she had begun to suspect that they were hiding a dark secret. She confided to Father Marius that she sometimes saw flames dancing on the western horizon and small convoys of men setting out from Haistand through its back gates in the dead of night—always heading north.
-
-18
 
 #### auran arMS and arMour
 
@@ -475,8 +445,6 @@ The Hall is the largest building in Haistand, and one of the few made entirely o
 
 These haphazard rows of carts and baskets are the heart of Haistand. The city evolved as a place for the barter society to meet and trade. The goods exchanging hands are representative of the feral worlder’s day-to-day life. Baskets of produce and grain from the agricultural mesas crowd the narrow walkways. Bladed weapons are displayed plentifully beside ornaments of bone and glittering gold crystal. Perhaps the most interesting sight is the hanging carcasses of giant, predatory lizards several times the size of a man. The skins
 
-19
-
 <!-- page 21 -->
 
 and freshly butchered meat of various midasaur strains fills the nearby air with the scent of blood. One particular merchant, a relatively short man by the name of Beyrr, takes an extreme interest in the Kill-team’s power armour if he catches sight of this off-world technology marvel. He waves his hands excitedly to flag them over, and if that fails goes as far as to chase after them through the streets. He pleads and bargains for them to trade him their “fabulous thinstone armour” (naturally completely ignorant of the personal bond between an Adeptus Astartes and his armour and their lack of interest in material goods). He offers such exchanges as a herd of the local lizard livestock, his own personal residence in the overlook, and axes edged with the diamond-hard fangs of a Diablodon. When all else fails, he makes a more desperate bid. He surreptitiously produces a wrapped object from under his vest. Within the leather folds is a very unusual knife. Its handle is common carved stone, but the blade is a large, curving talon of sleek charcoal black chitin. A successful Challenging (+0) Forbidden Lore (Xenos) Test identifies it as Tyranid in origin. The merchant swears the blade is extremely rare and can cut through anything. He promises four in exchange for one of their suits of armour. If questioned, he is not immediately forthcoming to the source of the weapons. Successful Interaction Tests or roleplayed persuasion may convince him to reveal that a man named Heydal traded the set of talons to him. However, this was many months ago and Heydal does not live in Haistand. He has presumably moved on.
@@ -488,8 +456,6 @@ While homes can be found on nearly every street of Haistand, they are most conce
 #### the Caele’S hoMeStead
 
 The Caele’s residence sprawls along one of the cliff edges. The main structure is three stories high and ancient, dating beyond the memory of any living Auran. It has a flat roof and striking granite columns at the entrance. Time and the elements have eroded the columns, but large swathes of their original inscriptions remain visible. They portray overlapping ellipses, angles, and vectors. An Ordinary (+10) Scholastic Lore (Astromancy) or Navigation (Stellar) Test recognises the images as star charts of the systems closest to Holy Terra. Smaller stone annexes connect to the large house by gravel paths. The complex includes a small pen for theratryx mounts, and a large garden of hanging plants. A few warriors come and go from the main building, but they seem to be on errands more than patrol.
-
-20
 
 #### zayr
 
@@ -525,8 +491,6 @@ Caele Rylus Darkscourge enters from the door opposite the one you came through. 
 
 Presumably the Battle-Brothers broach the subject of the suspected xenos presence, and possibly the Imperium’s attempts to return Aurum to humanity’s fold. Rylus is dismissive of the Crusade’s overtures of alliance, saying that the Imperium has yet to prove they have either the capacity or the worth to govern the Auran people. If the Kill-team brings up the promethium pits (see the Black Depths encounter below) he becomes defensive. “Does its crude nature offend you? We cannot all have your technological marvels.” Any remarks about the volume of promethium being drawn in comparison to the small amount seen in Haistand only earns a reply like: “We are quite new to the practices of draining the blood of our land. I supposed we are simply not as efficient at it as your people.” When the topic of the unexplained deaths comes up, Rylus at least does them the courtesy of not blaming local predators. Instead, he asks them what they think is the cause.
 
-21
-
 <!-- page 23 -->
 
 No matter the theory they present—even if they paint the vivid possibility of a planet overrun with Genestealers or devoured by the following Hive Fleet—Rylus remains firm in his edict that outsiders may not venture beyond Haistand. He makes it clear that if they attempt to defy this interdiction, he will respond with force—an incident that could quickly escalate to war and unfortunate consequences for the Imperials presently in Haistand.
@@ -538,8 +502,6 @@ This is the best Rylus can offer. No amount of debate can persuade him to give m
 #### feral worldS
 
 In keeping with the Administratum’s need to document and quantify, standard terminology has evolved to broadly classify the many types of worlds encountered in the Imperium. The designation feral world indicates a planet with a primitive technology base. While other traits are common with such cultures, such as physiques evolved for survival and savage traditions, these are not universal (or unique) to feral worlds. Even the measure of technology can be subjective, as Imperial-controlled feral worlds may often have acquired tools and weapons through trade. However, their understanding and treatment of such items would make most tech-priests shudder to witness. (Hence the lifespan of a machine spirit on a feral world tends to be as short as that of the planet’s inhabitants.)
-
-22
 
 #### the MaliSSeCtorS
 
@@ -571,8 +533,6 @@ If the Kill-team plans to get any closer to the large operation in the pits, the
 
 The black, bubbling wells of promethium swelter in random pools between the rocks. Sulphur, methane, and other heady gases waft invisibly into the air, although between their power armour and their multi-lungs the Battle-Brothers should have no trouble with the air. However, if they wish to progress further into the lowland, they need to navigate the pitted terrain. The Aurans seem to move from one dry rock bed to the next via improvised bridges of wooden planks. It is obvious to the eye that these bridges are too fragile to hold a Space Marine, much less one in power armour. Some options for getting through include: • Make the appropriate Strength or Acrobatics Tests to Leap (see page 207 of the Deathwatch Rulebook) across the gaps. The widest distance is 12 metres. • The distances can easily be bridged with a Routine (+20) Piloting: Personal Test by anyone equipped with a jump pack. • The pools vary widely in temperature, ranging from simply warm to scalding lakes that can cook a man alive. A Challenging (+0) Tech-Use Test with an auspex or equivalent augurs can determine which pools are safe to wade through in power armour and which ones would cook them like the blast of a meltagun. Falling into or erroneously entering a harmful promethium pit causes 1d10+4 points of Damage, ignoring armour but not Toughness. Additionally, roll 1d10–4 on the Power Armour Critical Effects Table (on page 163 of the Deathwatch Rulebook) to see if the extreme conditions damage the Battle- Brother’s power armour. These effects continue each Round one is in the pool, although most of them are small and shallow enough that a Battle-Brother should be able to wade out in a single Round.
 
-23
-
 <!-- page 25 -->
 
 #### penal BarraCkS
@@ -586,8 +546,6 @@ If the Battle-Brothers choose to converse with (or follow up later with) the Aur
 #### flooded CaveS
 
 Submerged caves border some of the open promethium pools, rock chambers that are mostly flooded by the black crude and have only a few feet of clearance between the black liquid and the stone ceiling. The new brood of Genestealers lurk here and grow their numbers, doubly cautious after their brush with exposure from the Adepta Sororitas’s investigation. The creatures only stay in the caverns with promethium lakes of tolerable temperatures, providing an easy place to hide for short periods. The Genestealers are smart enough not to reveal themselves to an armoured Deathwatch Kill-team, at least not yet, when they have nothing to gain from battle. If the Battle-Brothers take an interest in exploring any of the submerged caves, the xenos hide in the black depths of the promethium lakes. While it would take a Hellish (–60) Awareness Test to confirm that something is lurking in the thick, fluctuating liquid, the Battle-Brothers may still get an uneasy sense that something is watching them.
-
-24
 
 #### the fate of SiSter raChayel
 
@@ -619,8 +577,6 @@ Rylus urges the Kill-team to return to the capital. His own laws forbid off-worl
 
 One of the great joys of roleplaying is the players’ ability to make any choice they can imagine, with the Game Master able to ensure that the world reacts in appropriate and compelling way. The GM should never forbid them from choosing a certain path, but he also has a responsibility to make sure the players understand their situation with the same clarity as their characters would. The Kill-team has the very real possibility of failing a Primary Objective, causing the death of dozens of Imperial citizens and starting a war. If this is the Kill-team’s choice, let them make it. However, it can be easy for players to forget all the details of an adventure, particularly if a Mission is broken up over several weeks of real time. If the players seem about to make a detrimental choice, a generous GM will at least make sure they remember that one of their Primary Objectives is to settle the matter of Aurum peacefully. If they are clear on this fact, then anything goes!
 
-25
-
 <!-- page 27 -->
 
 Rylus leads a formidable number of Auran warriors against the Battle-Brothers on the open plain. The war party rode after the Kill-team on theratryx, and thus the majority of the warriors are mounted. Use the Mounted Combatants rules and the warrior and theratryx profiles in the appendix to represent a Horde of mounted Auran warriors at a Magnitude of 45. Rylus (who counts as an Elite enemy and should not be combined with his soldiers) fights on foot. If the Battle- Brothers win the fight, nothing is stopping them from finishing the remaining 150 kilometres of the trek to Grensvayl. The settlement’s sentries do not receive them well, but should be easily dispatched by Space Marines (see The Tainted City). Attacking the Caele is an act of war with far more serious implications than the skirmish on the plains. Rylus has the Touched by Fates Trait, so in all likelihood he survives the battle to return to Haistand. (Even if he did not, Alkedre is still there to succeed him.) See At War with the Golden People.
@@ -632,8 +588,6 @@ Should the Battle-Brothers fight and lose to the Auran warriors on the way to Gr
 #### at war with the golden people
 
 The Aurans strike the Imperium where it is the most vulnerable: by attacking the civilians and isolated representatives inside the capital. Auran warriors quickly cut down the handful of Missionaries, scribes, and traders in Haistand as soon as the word of war is given. The Battle-Brothers encounter their bloody corpses on the streets and in the Overlook when they re-enter the city. Archibal Heth and his handful of guardsmen prove more difficult, barricading themselves inside the Aspirance and raining las fire down any foe that gets close to
-
-26
 
 #### duty unto death
 
@@ -662,8 +616,6 @@ If the Battle-Brothers ask her about the history of her armour, she confirms tha
 ## THE REAVING cANYONS
 
 When the Battle-Brothers are ready, Rylus, Alkedre, and scores of curious Aurans make the trek through the winding farmland to the Reaving Canyons. The entrance fissure is clearly marked by talismans of protection and splayed human skeletons that warn of the danger. The onlookers are silent to a man when the Battle-Brothers cross into the Canyons. Rylus solemnly wishes them luck. Just past the threshold stands a weathered stone plinth with a selection of worn but reliable Auran weapons: the implements of the hunt. Assume at least three of each weapon type is available in the primitive arsenal. The profiles for the implements are given in Table 1–1 on page 28. The terraced path is narrow as the Battle-Brothers enter the network of canyons. Aurum’s lauded virility is obvious as they proceed. Grasses grow on sheer slabs of stone; climbing plants flourish as they cling to the rocky walls. A canopy of trees lining canyons’ summit mostly blocks the amber sky. Within that shade the vegetation is not tall but dense, and it rustles constantly with the movement of unseen creatures through it. Not long after the entrance disappears, muffled reptilian shrieks begin to echo through the lush maze, the calls of its many inhabitants. Even as the passage widens, it is still only wide enough to accommodate two Battle-Brothers at a time.
-
-27
 
 <!-- page 29 -->
 
@@ -695,17 +647,13 @@ This red gorge stands out on the golden-green surface of Aurum like an inflamed 
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|
-| Fang-Tipped Spear | Melee | – | – | 1d10+1 R | 2 | – | N/A | – | 2 |
-| Auran Gyrblade | Melee | – | – | 1d10 R | 0 | – | N/A | Primitive, Special* | 3 |
-| Talon Blade | Melee | – | – | 1d10 R | 0 | – | N/A | – | 1 |
-| Bone Sword | Melee | – | – | 1d10+1 R | 0 | – | N/A | Primitive, Balanced | 2 |
-| Bow & Arrows | Basic | 15m | S/–/– | 1d10+2 R | 1 | 1 | 1/2 | Primitive | 4 |
-
-*A gyrblade does an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of
+| Fang-Tipped Spear | Melee | – | – | 1d10+1 R | 2 | – | N/A | – | 2 kg |
+| Auran Gyrblade | Melee | – | – | 1d10 R | 0 | – | N/A | Primitive, Special* | 3 kg |
+| Talon Blade | Melee | – | – | 1d10 R | 0 | – | N/A | – | 1 kg |
+| Bone Sword | Melee | – | – | 1d10+1 R | 0 | – | N/A | Primitive, Balanced | 2 kg |
+| Bow & Arrows | Basic | 15m | S/–/– | 1d10+2 R | 1 | 1 | 1/2 | Primitive | 4 kg |
 
 *A gyrblade does an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of gyrblades, they instead do 2 additional points of Damage per degree of success.
-
-28
 
 <!-- page 30 -->
 
@@ -735,8 +683,6 @@ As presented here, the Battle-Brothers should have relatively little trouble loc
 
 When the Battle-Brothers emerge from the Canyons, a pair of Auran youths sit outside the threshold, waiting for them. They leap up when they see the Kill-team. At first they stare, and then they grin. One of them races to a tethered theratryx and then rides off in the direction of Haistand to announce the news. The other leads the Battle-Brothers back to Haistand. By the time they reach the city, word has obviously spread. The Divested Hunt is a rare occurrence, and the locals pay a great deal more attention to the Battle-Brothers when they return than when they arrived (particularly if they are displaying the head or similar trophy of a Diablodon). That is not to say that the reception is warm; the Aurans still keep their distance, and seem generally undecided whether they should attack or cheer. Rylus awaits them at his homestead. He welcomes them back with sincere praise and congratulations. He indicates that they now have serious matters to discuss, once they are recovered and re-armed.
 
-29
-
 <!-- page 31 -->
 
 ## The Tainted City
@@ -751,8 +697,6 @@ nce the Space Marines have retrieved their equipment and taken whatever rest the
 
 Rylus at last lays bare all that he knows of the Malissectors. He tells the Kill-team how Grensvayl withdrew further from contact and became more isolationist year after year. At the last harvest, they sent no crops at all, where once the Commerce Aisles had spilled over with red pears and handfruit from their orchards. Rylus sent a war party to the settlement to see what had happened. Only a handful of his warriors returned, and those who did had barely escaped with their lives. They spoke of Aurans enslaved to a six-limbed race of monstrosities, and of horrible cross-breeds between human and beast. Rylus has kept the city quarantined ever since and ensured that no one—Auran or off-worlder—visits the blighted city. He admits that some of his motivation was pride; he was ashamed to acknowledge that the bodies and spirits of his people had become so impure. However, he had other motivations for his constant denial of the Imperium; sooner or later either he or the Battle-Brothers broach the topic of Tyranids or Genestealers. When this happens, read aloud or paraphrase his commentary:
 
-30
-
 “Your Crusade has talked of these devouring mantises that bear down on all of us from the edge of what is known. If I did not believe them once I certainly cannot deny it now. In truth, it was never a matter of disbelief. Aurum is a world of many beauties and many dangers. Why should the galaxy be any different? The real choice before me has always been one of the lesser enemy. I have learned all that I can of your Imperium. Are they truly a kinder master to their slaves than the Malissectors?” He shakes his head. “But do not let my musings distract you from your duty. Whatever I may think of the other men of the Eagle, you are undoubtedly worthy. I grant you leave to go where you will on Aurum. These Malissectors, these Gene Stealers, are a plague on all of us. Is there any aid you require in purging them?”
 
 Rylus provides them with directions to the settlement, which is about 150 kilometres west from Haistand. If they make any other requests, he grants them to the best of his ability. He is reluctant—but not unwilling—to send Auran warriors if they request it, for he knows any he sends are unlikely to return.
@@ -765,8 +709,6 @@ Grensvayl was once no different from the hundreds of other agricultural settleme
 
 ## Map of Grensvayl and Environs
 
-31
-
 <!-- page 33 -->
 
 #### the ring of fire
@@ -778,8 +720,6 @@ The settlement finally ceases to be a flicker of balefire on the horizon and mat
 #### heydal
 
 Heydal has command of the fire perimeter. He is lanky and (like most of the men here) streaked with soot. It is difficult to tell whether his braided hair was always black or has just permanently taken on the colour. Heydal meets the Battle- Brothers if they have any requests or questions for the perimeter guard. He is laconic and grim from years of this hellish duty, but he is also extremely receptive to the possibility the Killteam presents of finally seeing this matter concluded. Note that Heydal is the man who sold Beyrr the Genestealer claw during his last visit to Haistand; the Battle-Brothers may wish to follow up with him on this subject (see page 20). The Battle-Brothers can enter Grensvayl from any point they choose. Options include: • A stealth drop via Deathwatch Thunderhawk into the middle of town. (A less discreet drop via drop pod is also possible, but it draws a Horde of Genestealers from the orchard). • Using melta torches or similarly powerful implements to unseal the recent cavern breach. However, this does present the possibility of enemies sneaking out behind the Adeptus Astartes if they are not careful. • A heavy coat of flame-retardant allows an armoured Battle-Brother to remain safely in the promethium-fuelled fire for approximately two minutes, long enough to climb down the flaming part of the cliff.
-
-32
 
 #### A Tireless Foe
 
@@ -827,8 +767,6 @@ If the Battle-Brothers pursue other large-scale tactics, they may be able to obt
 
 In more peaceful times, these large buildings stored fruit and other crops harvested from the surrounding farmlands. Now, they are vast, dark caverns to shelter Grensvayl’s twisted denizens from the inferno above. The primary residents of the storehouses are Infected Warriors, who form a Horde of Magnitude 25 when the Kill-team encounters them. The battle may take place in the dark open expanse of barren holds, in the subterranean cellars, or both. The thick stone walls provide good insulation not only from the unpleasant environment outside, but also for sound. Unless the GM deems that the Kill-team is making an excessive volume of noise, the Arrival Counter does not apply here.
 
-33
-
 <!-- page 35 -->
 
 #### exterMinate!
@@ -838,8 +776,6 @@ The Kill-team’s Objective in Grensvayl is straight forward: eliminate the xeno
 Individual Genestealers are fearsome enough in close combat—even to a Space Marine. However, they become truly deadly in large numbers. Much of this encounter focuses on the tactical need to engage the creatures in small groups rather than draw the entire population on the Kill-team’s heads at once. The GM should be sure the players understand (as much as their characters should, at any rate) the magnitude of threat presented by a full Horde of Genestealers. keeping a SenSe of danger
 
 Every outdoor combat in Grensvayl has higher stakes than just the battle at hand. The noise, blood, and activity of a fight draws Genestealers towards the fray. The longer a fight drags on and the more explosions emanate from it, the greater the risk. Use the rules below to add to the sense of urgency: Arrival Counter: The Kill-team begins each encounter with 2 Rounds before Genestealers notice their presence. Therefore, every combat starts with the Arrival Counter set to 2 Rounds. Silent Death: As long as the Arrival Counter is not at 0, at the end of each Round in which no one fires a bolter or other weapon with a report, the Leader may make a Silent Move Test. If he succeeds, add 1 to the Arrival Counter. Drawn to the Kill: Every Round of Combat after the Arrival Counter hits 0 (so beginning on the 3rd Round in most circumstances) 1d5 Genestealers arrive on the scene, beginning 50 metres away from the centre of the combat. (This means they spend their first Round closing.) When the total number of active Genestealers present surpasses 15, they have reached a critical mass and become a Horde of Magnitude 10. From this point, their brood telepathy summons more of their kind at an accelerated rate, increasing the Horde’s Magnitude by 1d5+1 each Round after the Horde forms. The maximum number of Genestealers that join in one combat is 30 or a Horde of Magnitude 30. This counts towards the total number of Kill-Markers needed to complete the Mission Objective, and the total number of Genestealers in the settlement never exceeds 120 Kill-Markers’ worth.
-
-34
 
 #### StaBle
 
@@ -881,8 +817,6 @@ All Aurans must be warriors in order to survive, but nearly all of them have a s
 
 The Battle-Brothers now must decide what to do with the Aurans. Do they leave them here until the settlement is cleansed? Do they purge them? As Gorus points out, they could be hosts for Genestealers. Whether one or more of the warriors are actually hosts is up to the GM’s discretion. To avoid overcomplicating the rest of the settlement purge with a retinue of NPC’s, the GM should choose a scenario that avoids dragging the entire survivor party through Grensvayl. Options include: • One of the warriors is under Genestealer dominion. The next time the party faces a combat with the brood, the infected warrior’s first act is to turn on the party—starting with the easiest targets: the other Auran warriors. • At least one of the warriors is infected and makes a strong plea to stay fortified in the lodge until the Battle-Brothers have cleansed the city. In reality, this is a contingency plan by the brood to spread their influence in Haistand even if the colony here is eliminated. • All of the warriors are infected. They insist on reinforcing the Battle-Brothers, and take the next opportunity to lead them into an ambush. • None of the warriors are infected, but one or more have been driven insane by the constant state of fear and paranoia. They turn on their allies the instant someone tries to convince them to leave the lodge. If at least one of the survivors is not under the influence of the Genestealers, he is likely to tell the story of how Karthas led the warriors into the orchards. The Genestealers descended upon the war party, and paid no attention to Karthas as he calmly walked away, leaving his men to their doom.
 
-35
-
 <!-- page 37 -->
 
 #### BarriCadeS
@@ -902,8 +836,6 @@ Originally built for secrecy, the entrance to the caverns now stands out starkly
 #### the Mining ChaMBer
 
 Those who assume Genestealers are merely animals often find it is the last mistake they ever make. The creatures are quite intelligent, particularly Broodlords. Furthermore, they pass a sort of racial memory to their offspring. In the case of Grensvayl, even though recent generations of Genestealers have been born in an isolated feral settlement with none but their own alien kin to learn from, some of the recent infected warriors still have a loose grasp of technology. They know that the Tech-priests’ possessions hold some kind of power, but do not understand how to use them. A small group of infected warriors has taken up residence in the mining chamber, determined to discover the secrets of the mysterious machines. The mining chamber is by far the largest section of the caves. Dormant drilling lasers, extraction bits, and complex storage arrays line the walls of the large room. The complex structure of a Decavane crystal is notoriously fragile, and it must be removed from its natural environment with great
-
-36
 
 #### the Shape of thingS to CoMe
 
@@ -939,8 +871,6 @@ The GM may also want to reward anyone who takes the trouble to scan or climb dow
 
 The apostates used the cave south of the entrance as their living quarters. It contains overturned cots and a scattered pile of broken cogs, all liberally stained with old blood. The cogs’ arrangement suggests the echo of the grotesque machine they once formed, leaving little doubt that the chamber is better off in its damaged state. Several of the ruined components are etched with the symbol of a cog inside an eight-pointed chaos star. (The Radial of Chaos, which is not a known symbol.) Two of the slaughtered machine cultists have been dragged away, but the body of the most mechanised of the cabal was left behind. It takes a moment to recognise the pile of tubes,
 
-37
-
 <!-- page 39 -->
 
 coils, and manipulators as the remains of a living being. He was too much metal and not enough flesh to be of interest to the Genestealers, and so they picked what little sustenance they could from his frame and left the rest to rust. A successful Ordinary (+10) Common Lore: Jericho Reach Test recognises the characteristics of one of Samech’s apostate Mechanicus Magi.
@@ -960,8 +890,6 @@ A Routine (+20) Forbidden Lore (Warp) Test can identify the runes as the marking
 #### viCtory
 
 When the Kill-team has cleared the town, their easiest exit strategy is to vox the Thunderhawk for extraction from the ring of fire. However, they are certainly free to make more dramatic exits such as blasting open the rubble sealing the ravine, sending the dammed river cascading back through Grensvayl.
-
-38
 
 #### where iS the Broodlord?
 
@@ -997,8 +925,6 @@ Depending on whether they spoke with the war party survivors in Grensvayl and ot
 
 Depending on the Battle-Brothers’ actions, Zayr has any number of reasons to feel that they have trampled his pride. They may have dishonoured him by uncovering the promethium pits, or the Auran culture by refusing the Divested Hunt, or just shamed him personally by succeeding in Grensvayl where Zayr’s men had failed. If Zayr feels sufficiently humiliated, he challenges the Battle-Brothers by splitting the rock of grievance. Splitting the Rock of Grievance: This ritual begins by presenting the other party with two pieces of a quartered stone. Each man then uses their pieces to delineate two corners of the boundary in which they will fight. Most combats are to the first blood (a hit that does 3 or more Wounds), but the victor always has the option to shatter the loser’s skull. The skull is then also quartered and left by each of the stone markers for one week.
 
-39
-
 <!-- page 41 -->
 
 #### following up in the BlaCk depthS
@@ -1010,8 +936,6 @@ The encounter opens when Zayr approaches the Battle- Brothers and wordlessly dro
 “These are the most noble warriors of the off-worlders?! So great that they run from a challenge? Truly your people are cowards with no sense of honour. You may have Rylus fooled, but you show your true face now.”
 
 Unless one of the Battle-Brothers makes a speech which sways the crowd in their favour (a difficult task), refusing the challenge lowers the Kill-team’s standing in the eyes of the natives considerably. They are a far less enthusiastic audience at any ensuing public events, and the Battle-Brothers are likely to hear murmurs of “coward” in nearby crowds for the duration of their stay in Haistand. If they do accept, the combat must be one on one. The Killteam needs to select a participant (it does not necessarily have to be the Leader). The only stipulation is that he may not use ranged weapons. Unlike the Divested Hunt, no one pressures him to remove his armour or advanced weapons. However, he might choose to do so of his own accord, given that his opponent has only scale armour and primitive bone gyrblades. The crowd is respectfully silent during the ritual and shows no favouritism. After the rocks are placed, everyone makes room and the combat begins. Power armour or no, the odds are incredibly stacked against Zayr. This combat is more about how the Battle- Brother chooses to treat his stubborn and outmatched opponent. Does he wear his power armour? Does he pull his strikes—which might otherwise kill the Auran outright? Does he opt to finish Zayr off? If by some fluke Zayr does win, his pride is sated and he does not make good on the option to quarter his opponent’s skull. (This is probably fortunate for him, as he would have a hard time cracking a Space Marine’s skull.)
-
-40
 
 #### the viCtory feaSt
 
@@ -1043,15 +967,11 @@ The Hall is large, but it cannot possibly hold the entire city’s population. A
 
 • Have they ever fought anything more fearsome than the Genestealers, and what was it? • How do the Space Marines move in such heavy armour? Depending on how it is explained, one of the Aurans may follow the explanation with a request to try the armour on. • Why are the Space Marines so much bigger than the other Imperials? Heth and Alkedre’s Table: The Brigadier and the Sinsir are discussing life in the Imperial Guard. Heth gives a glory-filled recruitment speech straight out of the Imperial Infantryman’s Uplifting Primer. Alkedre seems quite impressed by the vision presented. However, in parallel with their discussion, the two Guardsman who accompanied Heth appear to be growing enamoured with the Auran warriors’ description of their tribal life.
 
-41
-
 <!-- page 43 -->
 
 Father Marius’s Table: The Missionary is telling the story of how the Emperor re-gathered the scattered Primarchs to him. He is on the three challenges of Leman Russ if a Battle-Brother approaches, and it looks like the Aurans might be considering re-enacting one or more of the tests. Unless egged on they settle for emulating one or both of the first two challenges; eating or drinking (as opposed to a combat challenge).
 
 • If any of the Battle-Brothers participate in a drinking challenge, it can be represented by opposed Carouse Tests. Battle-Brothers gain a +10 to this Test from their Preomnor. • Eating competitions can be represented by opposed Toughness Tests. Space Marines gain no additional benefits beyond their Unnatural Toughness. Heydal and Lan’s Table: Heydal has finally been relieved of his trying sentry duty. The Rogue Trader coaxes information about the Genestealers out of him, while Heydal seems perplexed and fascinated by the concept of currency, something foreign to their barter economy. The Last Table: The occupants of the last table depend on the actions the Battle-Brothers have taken. If they saved any of the warriors in the lodge, then they occupy the table, recounting their tale of survival in Grensvayl. Otherwise, if they have not dealt with Karthas, he and three recently infected warriors sit in a cluster of unsuspecting Aurans. After sufficient roleplaying to establish what everyone is doing at the feast, have each character make an Ordinary (+10) Awareness Test. Those who pass hear a distinctive shrieking hiss over the clamour of the hall, and may act
-
-42
 
 immediately. (Those who failed are sure to notice the resulting activity and can act on the following round.) Read or paraphrase the following:
 
@@ -1093,8 +1013,6 @@ Because NPC’s are present (at least to begin with) at most of the other tables
 
 Toughness Test or become infected as per the Genestealer’s Kiss mechanic. Any character fighting at this combat site or who spends an Action that includes observing it can make a Challenging (+0) Scrutiny Test. If he succeeds, he notices that the Genestealers seem to be attacking with less fury here and are centring their efforts on Lan. If Karthas and his warriors are present to give the illusion of a greater struggle, this test becomes Difficult (–10), but if passed also reveals the warriors who are only feigning combat.
 
-43
-
 <!-- page 45 -->
 
 ## wHAT REMAINS?
@@ -1104,8 +1022,6 @@ At last the flames receded, and I saw the ruin of all that I had once treasured.
 –Author Unknown, from document fragments recovered in the Black Reef
 
 When the combat finally subsides, the Hall of Victory is strewn with alien corpses and dead Aurans. The GM assesses the final outcomes of any sideline combats, and determines who is still standing. In addition to the specific case of Lan, he should also decide how many Aurans have become infected and if this fate befell any other important NPC’s. Brigadier Heth knows enough to report if he has been bitten, and Lan knows enough to hide it, but all of the other NPC’s have no notion that a stray bite is even of concern unless the Battle- Brothers tell them. Lan’s ship has the medical facilities to treat one person infected by a Genestealer, but no medicae skilled in doing so (which means this is only a viable option if the Kill-team has an Apothecary). It also has no stasis tubes large enough to hold a person, although a Battle-Brother might think to retrieve and repair the tube in the Apostate Caverns (requiring an Ordinary (+10) Tech-Use Test). Unless they can come up with further options, the group faces the unpleasant task of locating and dealing with any other infected victims before it is too late.
-
-44
 
 Hopefully Rylus survived intact and can carry out whatever course of action the Battle-Brothers convinced him to follow with regard to the Imperium. If he did not, then Alkedre inherits the title of Caele and immediately begins to use this incident as a rallying point for the Aurans’ need to unite with the Imperium. Although deeply saddened by the turn of events, both Rylus and Alkedre support the Kill-team in whatever must be done to cleanse the recently infected. At some point during the follow-up, Heth, (assuming he survived) comments that all this might have been avoided if the Aurans had trusted the Imperium to help with their problem from the beginning. It is up to the GM to determine the success of the Killteam’s approach to cleansing this last Genestealer taint—both in truth as well as in appearance. If Karthas has survived undetected until now, he does his best to avoid any tests or scans that might reveal him now. Of course, if he is not stealthy enough that might finally be his undoing. Once the Deathwatch has closed matters to their satisfaction, Lan returns with them to the Horizon’s Pride. Their choices will have long-lasting ramifications for the fate of the golden planet.
 
@@ -1141,8 +1057,6 @@ Combat Site Caele Rylus Heth and Alkedre Father Marius Heydal and Lan Number of 
 
 *Does not include the Broodlord **Does not include the infected warriors ***Add an extra degree of success to any contest won by Father Marius and his allies thanks to the potency of Flame attacks. Also assume if Marius uses The Emperor Protects, he does so when one or more Battle-Brothers are present in his combat.
 
-45
-
 <!-- page 47 -->
 
 ## Appendix: NPCs
@@ -1170,8 +1084,6 @@ These temperamental herd lizards are a cousin of the ubiquitous grox.
 25 — 65 68 12 12 42 35 14
 
 Movement: 4/8/12/24 Wounds: 22 Skills: Awareness (Per). Traits: Bestial, Brutal Charge, Size (Hulking), Natural Armour (Scales) 4 (All), Natural Weapons (Clawed Hooves), Quadruped, Stampede. Armour: Scaly Hide (All 4). Weapons: Clawed Hooves (1d10+6 I; Pen 0; Primitive). Gear: None.
-
-46
 
 #### auran Broodlord
 
@@ -1227,8 +1139,6 @@ Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per), Climb (S), Concealment (
 
 Rylus is as exceptional among his people as his people are among the specimens of humanity. Truly, it is difficult for most who look upon him to deny that he has earned some sort of favour in the eyes of a greater power. The question is, what? For complete information on Rylus Darkscourge see page 21.
 
-47
-
 <!-- page 49 -->
 
 #### caele Rylus Darkscourge Profile
@@ -1238,8 +1148,6 @@ Rylus is as exceptional among his people as his people are among the specimens o
 68 48 66 65 55 48 45 52 50
 
 Movement: 5/10/15/30 Wounds: 35 Skills: Awareness (Per) +10, Climb (S), Command (Fel) +20, Concealment (Ag) +10, Dodge (Ag) +20, Intimidate (S) +20, Scrutiny (Per) +10, Silent Move (Ag), Survival (Int) +20, Swim (S) +10, Tactics (Int), Tracking (Int) +10, Wrangling (Int) +10. Talents: Air of Authority, Ambidextrous, Blademaster, Basic Weapon Training (Primitive),Combat Master, Counter Attack, Crippling Strike, Crushing Blow, Duty Unto Death, Furious Assault, Iron Jaw, Leap Up, Lightning Attack, Lighting Reflexes, Melee Weapon Training (Primitive), Preternatural Speed, Step Aside, Sure Strike, Swift Attack, Wall of Steel. Traits: Touched by the Fates (3). Armour: Golden Saurian Scale Armour (All 6). Weapons: Ancient Serrated Talon Blade (1d10+10 R; Pen 4; Balanced, Tearing), Bone Dagger (1d10+8 R; Pen 0; Primitive). Gear: Bone Circlet; Tribal tokens and trophies.
-
-48
 
 #### Corrupted Servitor
 
@@ -1293,8 +1201,6 @@ Father Marius is a cleric of the God-Emperor of Mankind. He has spent decades tr
 
 Movement: 4/8/12/24 Wounds: 22 Skills: Awareness (Per), Charm (Fel), Common Lore (Imperial Creed, Imperium) (Int) +10, Dodge (Ag), Forbidden Lore (Heresy) (Int), Literacy (Int), Medicae (Int), Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Basic Weapon Training (Universal), Cleanse and Purify, Melee Weapon Training (Universal), The Emperor Protects**, Unshakeable Faith. Traits: Touched by the Fates (2) **The Emperor Protects: By spending a Fate Point, Marius grants himself and a number of allies equal to his Willpower Bonus immunity to the effects of Fear and Pinning. Additionally all ranged or close combat attacks made against him and his designated allies are at a –10 modifier. These benefits last for the duration of an encounter. By burning a Fate Point, Marius may allow an ally (never himself ) to resist the effects of any single attack, effectively allowing the ally to emerge unscathed as if by a miracle. The Fate Point must be burnt once the attack has hit but before Damage has been rolled. Armour: Flak Armour (All 4). Weapons: Chainsword (1d10+6 R; Pen 2; Tearing, Balanced), Flamer (1d10+4 E; Pen 2; Range 20m; S/–/–; Clip 6; Rld 2 Full, Flame). Gear: Ecclesiarchal robes, aquila pendant, sepulchre, censer and incense, micro-bead, 1 fuel reload for Flamer.
 
-49
-
 <!-- page 51 -->
 
 #### infeCted auran warrior
@@ -1320,8 +1226,6 @@ These avian reptiles hunt in large flocks.
 30 — 35 42 55 15 45 35 10
 
 Movement: 5/10/15/30 Wounds: 10 Skills: Awareness (Per) +20, Concealment (Ag), Silent Move (Ag) +10, Tracking (Int) +20. Talents: Heightened Senses (Hearing, Sight, Smell). Traits: Bestial, Trait: Flyer (8), Improved Natural Weapons, Natural Armour (Scales) 3 (All), Natural Weapons (Talons), Cloud of Talons.* Armour: Scales (All 2). Weapons: Talons (1d10+3 R; Pen 0). Gear: None *Cloud of Talons: A single Sky Reaver is not a great threat, particularly to an Adeptus Astartes. However, in large numbers they descend from the sky like a bladed storm. When Sky Reavers form a Horde of Magnitude 15 they gain the following advantages: Attacks on the Horde are at –10 as their malleable cloud easily disperses and reforms around incoming blows. Their Attacks gain the Tearing Quality, and they gain the Swift Attack Talent. They lose these bonuses once the Horde breaks or drops below the required Magnitude.
-
-50
 
 #### theratryx
 
@@ -1361,8 +1265,6 @@ Beneath Man’s glories that rose and fell, they slumber. Beneath the shadow tha
 
 arlack is the lynchpin of the Achilus Crusade’s military might and central to the defences of the Iron Collar which guards the Well of Night. The natives of the once-green planet maintained their Imperial traditions through the Age of Shadow, and welcomed the Crusade as long-lost allies. Their reward was a planet quickly leeched of resources and transformed day by day into a teeming hive of soldiers and bureaucrats working to keep the Crusade moving forwards. The dwindling local population have forgotten why they ever welcomed the Imperium, and their complacency has turned to a festering resentment as they choke on their poisoned air and are forced to scrounge for the very crops they have been forcibly recruited to grow. Yet something older than mankind and its petty feuds sleeps beneath the surface of Karlack. In an age long before man began to count the years, it became the resting place of an ancient alien race with technology far beyond human understanding. Some senior members of the Ordo Xenos have tracked the remnants of this civilisation not just to the Jericho Reach, but to lost worlds and ancient ruins across the galaxy. They see the signs of a race whose reach was seemingly unlimited. What only a few of these scholars suspect is that the tombs hold not corpses, but an diabolical force that waits to one day rise again. These ancient xenos possessed many secrets of mastery over space and time that Dahzak must rediscover in order to perfect his thaumagramm diodes. The sorcerer and Magos Vayze seek a piece of technology called a vector amplifier. However, retrieving one from the tombs on Karlack required infiltrating the most highly protected Imperial planet in the Jericho Reach. To carry out such a daunting mission, the Vinculum Proselytes turned to the Alpha Legion—Chaos Space Marines who excel in such strikes behind enemy lines. For years the Alpha Legion on Karlack has sabotaged Imperial forces and incited native rebellions to misdirect and weaken Imperial resistance while they search for their objective. During those same years, Inquisitor Zaer Vincent of the Ordo Xenos also delved into the mysteries of Karlack. This brought him into competition with the Alpha Legion, and they kidnapped him to learn what he knew and to keep him off their trail. However, when an Inquisitor disappears, eventually someone is going to notice. And that someone is about to recruit the aid of the Deathwatch.
 
-52
-
 ## OVERVIEw
 
 The Alpha Legion’s influence has slowly permeated Karlack like the tendrils of an insidious infection. Even before Alpha Legion cell leader Lamdus Rize allied with Dahzak and the Vinculum Proselytes, the planet’s xenos legacy was of interest to him as a tool in his efforts to raise anti-Imperial sentiment among the population. His most successful anti-Imperial cult feeds on the fallacy of a benign master race that once inhabited Karlack. This group calls itself the Reborn; Yale Ivaris—handpicked by Rize to grow the group’s size and capabilities—leads the xeno-cult in rebellion and recruitment. Although the evidence of a past civilisation cannot be denied, the rest of this xeno-cult’s creed is entirely contrived by the Alpha Legion to create unwitting servants. Since committing to aiding Dahzak’s assault on the warp gate, Rize has turned the xeno-cult’s attentions towards unearthing their deities’ legacy. Inquisitor Vincent’s investigations into the same subject made him a danger and an opportunity. After capturing him, the Alpha Legion masqueraded as Black Templars to infiltrate his quarters in an Imperial fortress, plundered his research, and left a deadly trap for whoever might try to investigate his disappearance. Although he managed to kill several of the Chaos Space Marines, Vincent ultimately failed to stop the Alpha Legion from extracting his secrets.
@@ -1391,8 +1293,6 @@ Every Mission in the emperor protects includes a return to Watch Fortress Erioch
 
 A large portion of this Mission takes place in an oceanic region. While no encounters were explicitly written to take place in the water, any number of circumstances might cause the GM to need rules for combat in this environment. For underwater combat, Weapon Skill and Ballistics Skill Tests are at –20 while submerged. A Swim Test is required to move effectively during aquatic combat. If the Test is passed by two more degrees, the difficulty of Attack Tests are reduced by –10. For further information, Chapter VII: Playing the Game in the Deathwatch Rulebook provides extensive information about swimming and water terrain.
 
-53
-
 <!-- page 55 -->
 
 ## A Missing Inquisitor I
@@ -1406,8 +1306,6 @@ The Inquisitor exchanges brief, cursory greetings with the Kill-team before cont
 As soon as you have all entered the room, she speaks. “I will be brief, as time is of the essence. Too much has already been wasted by the careless and the idle. I do not believe any of you ever made the acquaintance of my colleague, Inquisitor Zaer Vincent. He was—is—a fine man with a nose for secrets. It may have finally been his end. He has been investigating an increasing number of harmful incidents and rumours of a xenos presence in Karlack’s less tamed southern hemisphere. I’m sure I do not need to elaborate on the ramifications if such rumours should prove true on the Crusade’s key fortress world. Yet no one has heard from Vincent in many months.” She holds up a folded letter. “Until now.”
 
 Quist goes on to tell the Kill-team that she received the letter, written in Vincent’s hand, only hours ago. It is dated 816.M41. The perils and inefficiencies of war on an unclaimed frontier kept it from her hands for almost a year.
-
-54
 
 Now, long after his disappearance his last communication has finally reached the Ordo Xenos. Quist has a close personal history with Vincent, and his hand-written letter was sent because of that history more than any official reason. She does not elaborate on their background; she simply presents the Kill-team with the letter (see page 55). When they are done reading it, she says:
 
@@ -1447,8 +1345,6 @@ I know that our last conversation was less than civil, but as I prayed for guida
 
 The Emperor Protects, –Zaer
 
-55
-
 <!-- page 57 -->
 
 ## The Fortress World
@@ -1462,8 +1358,6 @@ he approach to Karlack is unique within the Jericho Reach. Read aloud or paraphr
 At the heart of the Crusade’s military power and the centre of the Iron Collar that defends Imperial possession of the warp gate, the fortress world’s perimeter is littered with defences. The first layer of fortified space is a sphere of mechanised battle stations, their augur arrays constantly scanning the void. A few track the Angelus Invictus with their plasma batteries as it passes. Next, on the outskirts of the occupied ring, are the massive space docks where Adeptus Mechanicus adepts repair and slowly construct new ships for the Imperial Navy. These jagged spires and gargantuan platforms berth everything from gleaming new fighters to the war-ravaged skeletons of cruisers who survived battles their crews did not. Supply stations, more advanced sensorium arrays, and voidfaring troop barracks orbit closer to the faded greyish-green planet. Karlack’s sky and atmosphere are thick with the smoke of industry and clouds of dirt thrown up by the ongoing construction. Once you clear the brackish cloud layer, the landmasses are patchworks of bare earth, dull armoured fortifications, and the occasional stretch of green farmland where fast-growing crop strains are continually planted and harvested for processing into rations.
 
 Tens of thousands of troops and transports stage from Karlack at any one time, regiment upon regiment preparing to replace the losses of an especially bloody battle in one of the Crusade salients. However, in addition to the many bases and emplacements in its orbit, the planet also requires a large permanent garrison for defence and maintaining order. Such troops occupy hundreds stations across Karlack, but the largest, first, and most important of these is Citadel Primaris. Citadel Primaris towers like a mountain above a plain of levelled earth. Observation decks and weapon emplacements jut from the sloping walls at regular intervals. The Angelus Invictus lands on one of the immense duracrete pads between a Valkyrie transport and a huge Marauder bomber. Inquisitor Quist presents her rosette to the straight-backed guards at the main gate, and the Kill-team proceeds inside. A large gravel yard lies beyond the high walls, where several squads are drilling under the watchful eye of a Commissar. Before Quist and the Battle-Brothers can even cross the yard, a man in a
-
-56
 
 General’s dress uniform emerges from one of the tall bastions, flanked by a dozen guards in black flak armour. The man is Lord General Castus Iacton. He briskly but courteously greets the team before ushering them into his ready room. Recognition sparks in the Lord General’s eyes as Quist explains who she is and why she has come. When she finishes, Iacton replies:
 
@@ -1497,8 +1391,6 @@ If Quist never gets near the box (or wears her gloves that day), the GM should c
 
 In addition to the missing Inquisitor Vincent, the Kill-team now has a (hopefully) near-assassination to contend with. If Quist lives, she is at best severely weakened and must remain under the care of the Citadel’s medicae staff. Nihl Zee remains at her side to stand guard. She charges the Kill-team with finishing her Mission, and discovering who made the attack. At this point the Citadel is open to them.
 
-57
-
 <!-- page 59 -->
 
 #### the ready rooM
@@ -1528,8 +1420,6 @@ As above. Also, the cult activity in the south has been on the rise. In particul
 2
 
 3+
-
-58
 
 As above. Also, The Reborn used to be a fairly minor operation, no greater than the rest of the insurgent rabble. Their transformation into a serious threat began when a man calling himself Feynir Surbryte became their leader. Their operations are not isolated to the south, and they have hidden cells all across the planet.
 
@@ -1565,8 +1455,6 @@ Restless Machine Spirits—False augury readings, engine failings, rebellious we
 
 Spectres of Death—Of all the images conjured by the native tales, this is the one which haunts my dreams. The most common purpose of these dark, ghostly apparitions is as collectors of lost souls. These black, shrouded beings rise from the sea to drag men down to oblivion. Afterlives aside, what concerns me is that if any truth lies in this particular legend, then whatever lies beneath the sea may not be quite dead after all.
 
-59
-
 <!-- page 61 -->
 
 He listens intently to whatever information they reveal, making noises of consternation and sympathy at all the appropriate moments. The Prince has two primary assets at his disposal: the Planetary Defence Force and a vast network of eyes and ears across the planet. Once he has assembled an idea of what he might be able to offer the Battle-Brothers based on his resources, he gets to his own agenda. The relationship between Allewis and Lord General Iacton is strained at best. Allewis’s desire to maintain some security and standard of living on his planet (at least for himself ) is not in accord with the Crusade’s great need for manpower, materials, and food. Their latest bone of contention is over the re-building of the Karlack 1st. Iacton has his eyes on the royal guard to provide a core of men with combat training to this rebuilt regiment. Allewis on the other hand believes that the Planetary Defence Force is already far understrength, and does not want to give away a single man. He asks them to speak to Iacton on his behalf, and persuade him to leave the royal guard here. Allewis is confident that the opinions of the Adeptus Astartes would carry strong weight with the Lord General. In exchange, he offers whatever aid he has surmised might be helpful. This might include supplies, sightings of the Black Templars, or the simple promise of a favour depending on what the Kill-team told him of their mission. If they refuse his offer, he is gracious, but provides no useful information aside from small talk of dreadful riots in the south.
@@ -1597,8 +1485,6 @@ Your faithful servant,
 
 Prince-Prefect Allewis LXXXIII
 
-60
-
 <!-- page 62 -->
 
 #### the ill-fated karlaCk 1St
@@ -1617,8 +1503,6 @@ Camouflaged Enemy: On the first Round a Space Marine enters this combat, and eve
 
 When the “other Space Marines” left the fortress, their next destination was the Cenotaph of Achilus. In addition to Vincent’s plundered notes, other possibilities exist for putting the Kill-team on the trail to Kar’thir. • An enterprising Techmarine may filter through the data banks from the Citadel’s sensor logs. A Challenging (+0) Logic Test can extrapolate their exact vector. • The Prince-Prefect may not personally step much outside the Citadel these days, but his eyes and ears are another matter. His informants in Kar’thir heard of black-clad Space Marines in the city last week. Allewis expects a reciprocal favour for sharing this information, although he may find himself disappointed.
 
-61
-
 <!-- page 63 -->
 
 • Mediator Dyne hears about the follow up on his master’s disappearance and sends a message (intended for Quist) to the Citadel asking for a meeting in Kar’thir. Once in the city, the Kill-team hears of the Black Templars’ recent presence. (See Stories from Kar’thir on page 63.)
@@ -1634,8 +1518,6 @@ The Cenotaph was anticipated to become a popular pilgrimage for the newly devout
 ## THE cITY OF KAR’THIR
 
 Before the Crusade’s arrival, Kar’thir was a prospering centre of art and commerce under the rule of Baron Taeg. Now, it has seen better days. The population has slowly atrophied from sickness and emigration. The Baron, the most visible member of Karlack’s nobility after the Prince moved to his new office inside Citadel Primaris, was executed for supporting rebellion several years ago—an Imperial verdict many natives question. With its last advocate gone, the city is a desolate, grimy jumble of half-finished construction, abandoned feudal shops, and the roaring machines of progress. A large majority of the settlement’s denizens are Karlack’s natives, still eking out a living in the diminishing city. The people of Kar’thir generally have one of two reactions to the Battle-Brothers. Either they treat them with deferential respect, or they avoid them with the same distance they give all representatives of the Imperium. These mixed reactions are partly caused by the citizens’ limited recognition of the Space Marines for what they are. The Adeptus Astartes are a subject only depicted in oral tradition and extrapolated imagery. If the Battle-Brothers make their nature clear to a native, they are more likely (though not guaranteed) to garner respect.
-
-62
 
 #### taeg Manor
 
@@ -1675,8 +1557,6 @@ The Obsidian Pavilion is the easiest place to interact with the natives, althoug
 
 The Crusade’s first Lord Militant is memorialised in a tomb whose grandeur is derived from brute size. There is nothing ornate or intricate about the towering black monolith; it is just a soaring pillar of stone engraved with an ever-growing tally of the lost. Before the Age of Shadow fell across the Jericho Sector, Kar’thir’ centred around a fabulous church of the God-Emperor built on the top of a rolling hill. That temple of Imperial faith toppled long ago, but the Cenotaph is built of magnificent black plinths excavated from its foundations. On the western side of the monument there are tall doors which lead into the crypt’s interior. These doors are supposed to be sealed, and the fact that they stand damaged is an immediate sign that something amiss. A large breach exists in these panels, easily wide enough for a Space Marine
 
-63
-
 <!-- page 65 -->
 
 to enter. When the Battle-Brothers cross the threshold, the tomb’s interior is a drastically different environment from the outside. The unexposed sides of the black marble retain strange golden markings that glitter in the low light. A giant white likeness of the lost Tiber Achilus stands in the monument’s hollow heart, equally empty. The original Lord Militant was lost to the warp, and the stone effigy serves the place of a coffin. The path of the intruders is immediately obvious; a gaping hole in the floor leads down into the ruins beneath the tomb. The opening drops into the nave of a crumbling Imperial cathedral. The wooden pews have long since rotted, and any ornamentation been stripped by scavengers, but statue fragments and faded patches of murals remain. The Battle- Brothers find themselves facing fragments of their own likenesses: Space Marines in old marks of armour carved into the support pillars. However, the tunnels continue. The walls of multiple altar niches and the apse gape open, revealing that an even more ancient site exists behind the Imperial construction. All of the chambers beyond are walled in the same sleek black material that forms the Cenotaph itself.
@@ -1692,8 +1572,6 @@ This section of the ancient structure is in the worst state of disrepair. The co
 As you come around a crumbled pillar, you see three men in local clothes. They use shovels and spades to dig underneath the rubble. You catch the last fragment of a conversation: “Don’t you think if they’ve spent all this time down here they must know the place better than us?” Another voice replies, “Didn’t say they don’t. Just saying I don’t want to gamble they’re the types to share.”
 
 The men’s names are Stephan, Weyr, and Kall. They freeze for a moment at the sight of hulking men in power armour and then react in uncoordinated panic. Roll Initiative and treat the ensuing Rounds as a combat to determine if the grave robbers get a chance to act. They are not thinking rationally, and take the following actions unless Very Hard (–30) Interaction
-
-64
 
 Tests are made. Stephan lobs his shovel in the Battle-Brothers’ direction and tries to run deeper into the rubble to hide. Weyr brandishes his pick and does his best to look menacing with it. He attacks with it if anyone draws near. Kall, the only one to apparently recognise them, drops to his knees and begins praying to the Emperor for forgiveness. When the “combat” is over, presumably the Battle-Brothers have custody of at least one prisoner, along with their plunder. The results of the men’s toil lie in a nearby burlap sack. It contains a dozen chipped pieces of marble identical to the “Eternity Charms” and a strange green orb. Obviously outclassed, the grave robbers are forthcoming with any information the Battle-Brothers ask for. At this juncture they just hope not to be turned over to the local PDF officers. They offer at least one of the Stories from Karthir (See page 63), and may also provide the following facts depending on the conversation:
 
@@ -1727,8 +1605,6 @@ Figures gather below, dressed in the simple wools and cotton weaves of Kar’thi
 
 Further down, their Auto-senses begin to pick out the words spoken below them. Their leader (the tanner who owns the shop with the passage in it) is sharing vibrant stories of the generosity and benign deeds performed by beings called the Undying. The Battle-Brothers catch the end of a parable:
 
-65
-
 <!-- page 67 -->
 
 “And then the Undying said to the farmer: ‘I see that you have learned well the lessons we have taught. Your crops flourish in the drought while those of your neighbours wilt. I shall grant your request.’ The farmer fell to his knees in thanks as the Undying floated gracefully to his ailing child. The Undying laid his cool hand upon the boy’s brow. The sickness left his body, and he was whole again.”
@@ -1738,8 +1614,6 @@ The xeno-cultists then spend several minutes offering their praise and devotion 
 #### the lightning projeCtor
 
 Each ledge holds a sleek silver array with three curving prongs. These devices are all that remain of the impressive weapons that once fortified this alien tomb. Over time (and many grisly deaths), the Reborn puzzled out how to operate the projectors. When activated, the two nodes form a crackling arc of electricity that can be directed by pivoting the arrays. Once per Round, in addition to their normal attacks, the Reborn can make a Ballistic Skill Test as an attack against every Battle-Brother standing on the chamber floor (but not on the walls or ledges). This attack may be Dodged as normal. The lightning arc does 2d10+5 E Damage with AP 8 and has the Shocking Quality. The projector only works so long as both nodes are active. However, the mass of xeno-cultists prevents the Battle-Brothers from assaulting a node directly until the Horde around it has been reduced by at least 50% of its Magnitude. The xeno-cultists also occasionally shock their own members with stray hits. This does not happen frequently enough to incur significant Magnitude Damage, but does leave a string of charred corpses on the floor.
-
-66
 
 a Round later on the concealed ledges. Each of these Hordes is Magnitude 20, and the two groups collectively control the lightning projector (as detailed in the sidebar). The elevated Hordes gain the Fearless Talent as they have nowhere to go and are guarding sacred relics of the Undying, but the main group breaks normally. The passage back to the surface is clearly visible from ground level (and in fact is where the main Horde of cultists flees if broken). Once the Kill-team has taken care of the Reborn, unless they want to make the long climb back up the chamber walls, they are likely to take this exit back into Kar’thir. The passage slopes gently upwards. For a few hundred metres the walls are smooth, as though cut with the same technology that built the ruins. However, after that the walls become uneven, braced by rotting wooden struts and frequently twisting around rock formations. It would have taken generations to tunnel this far at Karlack’s current technology level. The Battle-Brothers finally emerge in the tannery. Read aloud or paraphrase the following:
 
@@ -1753,7 +1627,7 @@ If the Battle-Brothers spend time examining Oldreg’s possessions, they come to
 
 <!-- page 68 -->
 
-67
+
 
 <!-- page 69 -->
 
@@ -1774,8 +1648,6 @@ Melee (per Round) Routine (+20) Half Move or Dodging Ordinary (+10) Full Move Ch
 † Activating the magnetised boot soles of Astartes power armour
 
 negates the need for these tests but has the usual effect on Movement.
-
-68
 
 #### the tranSpired CirCle
 
@@ -1805,8 +1677,6 @@ have what could be called an interior support surprisingly lush vegetation. The 
 
 Although the Battle-Brothers may not know it yet, getting into the city requires a little more than just finding out where it is. What the Battle-Brothers need from the monitoring bulwarks depends on how much they know by this point. The prerequisites equate to the following Secondary Objectives: Objective 1: Determine the city’s exact location. The Battle-Brothers should already be aware they need this information. Objective 2: Acquire transport capable of operating in extreme ocean depths. The deepest parts of the ocean apply pressure far greater than being crushed beneath the foot of a titan. The vacuum pressure differentials that spacecraft must withstand come nowhere close to rivalling those in the depths of Karlack’s oceans. Reaching the city requires a submersible vehicle specifically built to withstand extreme pressure.
 
-69
-
 <!-- page 71 -->
 
 Objective 3: Find a way to enter the tomb city. Inquisitor Vincent’s box originally contained a sigil that unlocks the city’s outer doors. Since that is now in the possession of the Alpha Legion, the Battle-Brothers need an alternate means of entry. Hopefully they already have this information from Vincent’s note or Dyne, but if they do not, another opportunity to learn lies in the archipelago. The monitoring bulwarks below present possible avenues for fulfilling these Objectives, although the GM and his players may devise other options.
@@ -1818,8 +1688,6 @@ Kal’thane Island is also called Mount Kal’thane, as it is actually a dormant
 “Tautology: I would take readings if I could. The erratic seismic phenomenon exceed this facility’s structural limits. They also disrupt the machine spirits’ concentration. Their augur readings will be inaccurate as long as the activity continues to measure above sixty point four on the vibration index. The activity is currently four times this limit, and I calculate that it will continue to escalate.”
 
 Quezalt explains that the seismic activity has been growing in intensity for the last few days. The volcano sits on a fault line, and all the Magos’s analysis indicates that it will soon collapse in on his location. He does not spend long on other topics before getting to the mutually beneficial option:
-
-70
 
 “Both our problems arrive at the same solution. I have isolated the main fault line through the island. The local plates can be stabilized for a period of two years by large magnitude applications of opposing force. Such as—” The Magos is interrupted by a thunderous rumbling. Several loud impacts clang against the side of the facility. Quezalt rushes to his cogitators and pours over a ticker stream of binary. He looks up from the thin print out as it continues to spew from the machine, and resumes his sentence calmly. “Such as explosives. I have already placed sixteen of the twenty necessary devices. However, the last four seismic pivots remain beyond my physical capacity to reach. Were individuals such as you able to place the four charges, I can initiate the stabilisation. Consider in your timing: a seismic wave is about to reach us that will submerge this island in eight minutes.”
 
@@ -1863,8 +1731,6 @@ chunks of falling rubble, he is constantly buffeted and knocked down, greatly im
 
 Kal’dir is one of the largest islands in the archipelago, and offers plenty of thick jungle for the Reborn rebels to hide within. The xeno-cultist fighting force has maintained their siege of this modest coastal bulwark for months on end. Their vox transmitters were destroyed early in the conflict. Since that time, the station’s most senior officer, Lieutenant Tiron, has learned precisely why Kal’dir is such a priority target. They sit directly above a small trove of Undying technology. Tiron has sealed the heretical cache, so he does not understand its true value. The contents are not weapons, but marble tablets and icons of worship. Most significantly, the cache contains an inscribed octahedron identical to the one in
 
-71
-
 <!-- page 73 -->
 
 Vincent’s notes—another sigil key. This artefact is a key in both a literal and metaphoric sense. In addition to opening the tomb city, the runes on its exterior unlock the cipher from the carved tunnels under Kar’thir. If any of the Battle-Brothers detected the mathematical theme in those reliefs and recorded the images, he can use the key to determine the sunken city’s location without further information by making a Difficult (–10) Ciphers (Xenos Markings) Test. Of course getting into the bulwark means the Battle-Brothers first need to get past the force laying siege to it. The Kal’dir xenocultists are far better organised than their brethren in Kar’thir, and possess heavy weapons for breaching the fortified facility. (See the Militant Rebel profile on page 90, and use it to form a Horde.) If the Battle-Brothers break the cultists’ siege, Tiron gladly rids himself of the materials that made his installation such a target. If the Kill-team managed to get inside while the assault still continues, Tiron is not so cooperative. The bulwark is running low on supplies, and he knows he and his men are dead without intervention. Driven by desperation, he draws his pistol and shakily demands that the Battle-Brothers deal with the xeno-cult at his doors before he opens the seal (which truthfully poses little barrier to the Adeptus Astartes warriors).
@@ -1876,8 +1742,6 @@ The Kal’vex bulwark takes up every centimetre of its small island and extends 
 #### The castaway
 
 The Battle-Brothers are led to a small but neat room furnished with a cot and chest. The nameless refugee inside washed up on the bulwark a few months ago, terribly injured and mostly insane with starvation and exposure. He has said enough in his ramblings for the station’s men to glean that he survived a shipwreck far out to sea. Over time, he began to speak of a city beneath the ocean with fervent certainty. He has demanded to be taken there several times. Through all of this, he has never given his name. The PDF officers apologetically suggest that maybe he can tell them something about their objectives.
-
-72
 
 Read aloud or paraphrase the following:
 
@@ -1923,8 +1787,6 @@ Making the repairs requires 15 hours minus the Degrees of Success on a Tech-Use 
 
 The Kal’tran bulwark is not immediately visible on approach to the mid-sized island. Most of the complex is built into the submerged rock of the island, with several docking bays and glassteel observation ports. A small, square building on the mainland contains the hatch which leads into the installation. A tall, lean man called Senior Docktender Orvel meets the Kill-team. He makes a clumsy salute as he tries to imitate what he has seen the Crusade forces do. When the Battle- Brothers bring up the bulwark’s deep sea transport, his face seems to grow slightly green. Reluctantly, he informs them of the situation. Kal’tran is supposed to be home to the most advanced deep sea vessel on the planet, the Jericho Cathurian class submersible. However, it is also home to the largest force of Reborn insurgents on the planet—and they have stolen the Cathurian. Submersibles are not common vehicles in the Imperial armoury, and the Cathurian is rare even among submersibles. If the city is located in a deep part of the ocean (and the Battle-Brothers know it is if they have already obtained the location coordinates), Senior Docktender Orvel certainly knows of no other methods to transport them there. The theft happened only a few days ago. Much to the PDF’s shame, a Reborn cultist had existed in their midst, and he allowed his fellows to gain access to the submersible. By the time Orvel and his men realised what happened, the Cathurian was already headed out to sea. The Senior Docktender admits that he suspects where the rebels have the submersible, but does not have the men or firepower to reclaim it. The Reborn have several holdings on the island, but only one that borders the water. If the Battle-Brothers can retrieve the Cathurian or simply secure the area where it is being kept, Orvel will gratefully provide a trained crew to take them wherever they want to go.
 
-73
-
 <!-- page 75 -->
 
 #### The Reborn Encampment
@@ -1934,8 +1796,6 @@ The costal encampment of the Reborn militants is on the other side of the island
 #### Battling the Reborn
 
 The camp is a wide, open stretch of sand dotted with tents. Each tent is 2 metres wide and tall; the tents obscure sight, but do not provide any significant AP if used as cover. If a Battle with the Reborn breaks out, it has two distinct sets of Adversaries. The first is a Magnitude 36 Horde of militant cultists. The second is Feynir Surbryte and the other senior members of the Reborn. The senior xeno-cultists number 1 less than the number of Battle-Brothers. Use the Militant Rebel Cultist profile on page 90 to construct the Horde, and individual Militant Rebel Cultists equipped with Cult Weapons for the senior members. The Horde forms a protective ring around their leaders, shielding their enlightened leaders with their bodies. Assume this ring is 8 metres from the outer edge to the inner edge. Until this mass of xeno-cultists breaks, the Kill-team cannot advance on the leaders in the centre, and all ranged attacks on them incur a –30 Penalty.
-
-74
 
 #### feynir SurBryte
 
@@ -1975,8 +1835,6 @@ Dated three weeks ago:
 
 The picter zooms in very close in on the Inquisitor’s face, which is drawn in pain and drenched with sweat. Out of sight, something makes a strange buzzing whine—like the hybrid of a shrieking animal and a bone saw. “No more...” his hoarse voice is like gravel. “There is... There is another key.” The noise stops, giving way to expectant silence. “It’s at the Citadel—in my chambers.” The view remains fixed, but off-screen the Alpha Legion warrior speaks. “Then we shall go and acquire it. Then you will take us to the tombs.”
 
-75
-
 <!-- page 77 -->
 
 #### Alpha Legion Dreadclaw
@@ -1990,8 +1848,6 @@ The submersible lies stationary several meters out from shore. Its adamantite-gr
 #### a hero’S naMe
 
 The stolen armour provides an opportunity for the GM to plant his own campaign history or hooks for future Missions. Many suits of power armour bear the name of their owner, and those of particularly venerable Adeptus Astartes display identifying heraldry. The Kill-team may find a set of such armour. It could be the property of a hero whose fate was heretofore unknown, and perhaps provides a link to a duty unfinished that the Battle-Brothers must follow up on. Alternatively, perhaps one suit of artificer armour stands out from the others. It obviously belonged to a great hero, but no one has ever heard his name. Who was this Battle-Brother and why have all records of his deeds disappeared?
-
-76
 
 one of them is not only a master of machines, but a twisted chimera of logical order and its antithesis. Despite being formidable combatants, their task on Karlack is to transport the sacrificial lambs to the sunken tombs and aid in finding a vector amplifier. Battling Space Marines is an unnecessary risk to those priorities. When the Battle-Brothers enter the Cathurian they find the dark Tech-Priests scrambling to make the vehicle ready for a departure. However, a single Alpha Legion Chaos Space Marine oversees the operation. Unlike the Magi, the Chaos Space Marine is ready and waiting for his nemeses to arrive.
 
@@ -2029,8 +1885,6 @@ This octagonal structure has murder slits on the sides which do not have attache
 
 The secondary building contains the gunnery station for the autocannon emplacements on its lowest level, and the Command Observatory (where Isiaah Faln is located) at the top. Moving between stories takes one Round to traverse the stairs. The west side of the ground floor has an escape exit that is not as well secured as the main entrance, but is also concealed from the outside. It can be spotted by anyone on
 
-77
-
 <!-- page 79 -->
 
 that side of the complex with a Challenging (+0) Awareness Test, and opened with an Ordinary (+10) Security Test. While most of the base is constructed from materials too strong for personal arms fire to break through, the mirrored glassteel panels lining the third story are a weak point, and shatter if a single attack does more than 25 points of Damage to them.
@@ -2046,8 +1900,6 @@ The landing pad is currently empty, and the two control consoles are unmanned. I
 #### what SluMBerS Beneath karlaCk
 
 Warhammer 40,000 fans have almost certainly recognised the architecture and other telltale facets of the aliens entombed beneath Karlack. They are an ancient race that will one day be dubbed the Necrons, and they are anything but the benign entities the “Undying” myths paint them as. Before the rise of man, this technologically advanced civilisation began to worship the C’tan, star gods, who eventually transformed them into a race of living metal hungry for the life force of other beings. The Necrons and their C’tan masters submitted themselves to stasis-sleep millions of years ago, waiting for a fertile time to rise and once again harvest the life of the galaxy. The Necrons do not become known to the Warhammer 40,000 universe at large until 897. M41 when they begin to wake in force. That is decades later than the current Deathwatch setting. As always the GM can make his own choices about his campaign, but be aware that any happenings which introduce the Necrons as a tangible enemy force earlier deviates from the official Warhammer 40,000 timeline.
-
-78
 
 #### inSide the BaSe
 
@@ -2077,8 +1929,6 @@ The Battle-Brothers have reached their destination. The sigil begins to emit a b
 
 By all appearances, when the Kill-team first arrives in the tomb city, they have no way to leave. Of course it wouldn’t be a very enjoyable adventure if the characters were forced into a situation with no way out but death. Your players probably have a sense that you wouldn’t be this unfair, but that doesn’t mean the characters are in on the secret. There are great roleplaying opportunities in the Kill-team believing that they face certain death here in the alien structure. You can encourage those opportunities by highlighting how grim their situation looks.
 
-79
-
 <!-- page 81 -->
 
 Read aloud or paraphrase the following:
@@ -2092,8 +1942,6 @@ Ahead, giant doors stand parted. They are as tall as drawings depict the entranc
 ## THE ALIEN TOMB cITY
 
 The city beneath the sea is not a ruin. It is a great tomb, and however wrong about these aliens the Reborn cult may have been, they were right about thing: this ancient race is immortal. They do not rot here; they only wait to re-awaken. The Traitor Legions behind the entire scheme intend to see that happen. While their primary objective may be retrieving the technology sample for Dahzak’s cabal, they are not about to pass up the opportunity to strike at the Achilus Crusade. Karlack is the very lynchpin of the Iron Collar, and if such a powerful enemy were to assault the planet from within, the Crusade might never recover. The complex where the action takes place is only one small fragment of the huge tomb city, but it is still massive. The smallest corridors are wide enough to fit two Rhinos abreast; the stone chambers are tall enough to hold a Titan. Within these xenos crypts, Lamdus Rize learns the peril of attempting to deceive a seer. Dahzak had divined that the Alpha Legion would betray him, and gave Sethahar orders to strike pre-emptively. Once they had obtained a vector amplifier and begun opening the tombs, Rize’s use to the cabal was at an end. The Chaos Space Marines detect the Battle-Brothers’ arrival. Sethahar allows Rize to deploy his men to buy more time. However, as Sethahar and Lamdus reach the departure circle, it becomes clear that the sorcerer has no intention of waiting for the Alpha Legion before leaving. The two Chaos
-
-80
 
 #### left Behind
 
@@ -2135,8 +1983,6 @@ Like all of these aliens’ technological remnants, this smooth, angular mechani
 
 This alcove is covered with carvings. However, before the Battle- Brothers can examine them closely, they have xeno-cultists to deal with. A handful of the Reborn fled the Chaos Space Marines and alien construction rather than be herded onto the pillars. While they came to their senses in time to avoid becoming sacrifices to the awakening, they are still trapped in the tomb city. Roughly a dozen people huddle together beneath the alien carvings. They gasp at the first heavy tread of a Space Marine boot, but their fear turns to relief when they see the symbols of the Inquisition and loyal Adeptus Astartes Chapters. They erupt into a cacophony of pleas for salvation and forgiveness. If the Kill-team does look closer at the depictions on the walls, they are part navigational and part worship. Similar to the reliefs at the Cenotaph but far more elaborate, these
 
-81
-
 <!-- page 83 -->
 
 designs track the movement of the galaxy’s eastern fringe. Glittering gold lines weave among the stars and nebula; these unlabelled courses seem like the focus of the pieces more than the stars themselves. Correlating any of the objects on the wall to the Jericho Reach is only possible with the encryption key, and even then it is not easy. The chart depicts many dead stars and planetary bodies that no longer exist, and lacks many that have been born since its creation. Gleaning meaningful information from the charts on the spot requires a Challenging (+0) Navigation (Stellar) or Scholastic Lore (Astromancy) Test. However, it is possible to capture picts of the relief and compare them to standard charts later. Findings might include:
@@ -2150,8 +1996,6 @@ This alcove mirrors the position of the other. It does not contain carvings, but
 #### a ruined portal
 
 The various structures of the massive tomb city connect via a series of portals. When power returned to the tomb, the dormant stacks of metal blocks once again framed gateways of swirling emerald light. This is what the Chaos Space Marines had been waiting for. They sundered the closest portal and stripped it of its vector amplifier. If the Kill-team encounters the portal’s remains, it lies in a heap of polyhedral shapes with the last flickers of energy quickly fading from it.
-
-82
 
 #### the Monolith field
 
@@ -2184,8 +2028,6 @@ When the Kill-team enters this long corridor, have each member make an Ordinary 
 #### the weStern paSSage
 
 This dark corridor ends in a wall of collapsed stone; the tombs have not perfectly survived the years and the seismic activity of their own opening. The passage leads deeper into the necropolis, but it would take some time to move the fallen stone. An Easy (+30) Tracking Test confirms that nothing tangible has passed this way in centuries.
-
-83
 
 <!-- page 85 -->
 
@@ -2223,8 +2065,6 @@ Dahzak fell strangely silent shortly after the arrival of the Achilus Crusade. W
 
 Three (or more)
 
-84
-
 <!-- page 86 -->
 
 The Battle-Brothers are now in double jeopardy of running out of time. The aliens are close to waking, and even if the Kill-team avoids the arcing energy, they stand a slim chance of survival once the monoliths get into range. They need to devise some method of shutting down the core, and quickly! If the players continue to repeatedly Attack the power matrix with their usual methods, the GM should drop a hint that a direct assault might not be the best approach. For example: “Once again your plasma blast spatters harmlessly on the deflection barrier. Nothing you have done seems to have scratched the device. You’re beginning to think you might need another way to shut it down.” Ideally the Kill-team comes up with a plan that uses their individual abilities to overcome this challenge. The easiest way to represent it is with the Assistance rules on page 204 of the Deathwatch Rulebook. For this task, ignore the limit on the number of characters that can assist, but set a Difficulty that is at least Very Hard (–30) for the base Test. Based on their plan, decide which action (and therefore whose Test) will be the main Test. Then allow each assisting character to describe what aid they are giving, using either a Trained Skill, Talent, Special Ability, Psychic Power, Squad/Solo Mode Ability, or a piece of equipment. Possible examples include:
@@ -2245,8 +2085,6 @@ If they are outside at the power core, the Battle-Brothers must get inside and q
 
 The Battle-Brothers have a few hours to get their bearings, treat their injuries, and discuss what just happened before the Cathurian limps back to dock at Kal’tran. Oddly, any technology the Battle-Brothers may have taken off the Reborn xeno-cultists has vanished without a trace. However, the sigil key remains.
 
-85
-
 <!-- page 87 -->
 
 Table 2–4: Mission Experience Rewards
@@ -2264,8 +2102,6 @@ field Emitter This small device bears a passing resemblance to force fields and 
 Metal Carapace This curious metal shell is at once smooth and angular. Less than a metre long, it appears as though some sort of appendages once connected to both sides of the shell. Its underside displays remnants of gravitational projectors.
 
 Broken halberd There is very little left of this weapon. The composition of its handle is similar to the sceptre, although the circuitry is less complex. Its weighting and broken joints suggest some form of double-bladed melee weapon.
-
-86
 
 By THE AuTHorITy of InQuISITor ZAEr VInCEnT, orDo XEnoS
 
@@ -2301,8 +2137,6 @@ Table 2–4 Mission Experience Rewards (see page 86) shows the value of completi
 
 The starscape in the submerged temple might have raised or answered any number of questions. The GM could easily add one or half a dozen sites marked upon it that the Deathwatch must now examine. One can only hope that all traces of the tomb city were crushed by the sea. However, Karlack’s southern oceans are infamous for washing strange objects up to shore. Even as the Battle-Brothers return home, inhabitants of the archipelagos might be hauling a shimmering metal idol out of the sea.
 
-87
-
 <!-- page 89 -->
 
 ## Appendix: NPCs
@@ -2332,8 +2166,6 @@ This rich merchant is secretly a member of the Transpired Circle. Like his dark 
 Movement: 4/8/12/24 Wounds: 38 Skills: Awareness (Per), Carouse (T), Charm (Fel), Command (Fel) +20, Common Lore (Underworld) (Int +10, )Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Xenos) (Int) +10, Intimidate (S) +10, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic, High Gothic) (Int). Talents: Ambidextrous, Basic Weapon Training (Universal), Concealed Cavity, Heightened Senses (All), Lightning Attack, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Preternatural Speed, Swift Attack, Unnatural Agility (x2), Unnatural Strength (x2), Unnatural Toughness (x2). Traits: Dark Sight, From Beyond, Regeneration (3), The † Stuff of Nightmares, Transpired Alteration.
 
 Armour: Armoured Bodyglove (AP 3). Weapons: Custom Ryza-Pattern Plasma Pistol (30m; S/2/–; 1d10+7 E; Pen 7; Clip 10; Rld 3 Full, Overheats, Reliable), Xenocrafted Power Sword (1d10+16 R; Pen 6; Balanced,
-
-88
 
 Power Field), Xeno-Filament Grenades (Thrown; SBx3m; S/–/–; 4d10+4 R; Pen 6; Blast (1); Tearing). Gear: Expensive yet practical clothing; Personal encrypted vox, chrono, 3 Xeno-filament grenades. † Transpired Alteration: Some members of the Transpired Circle can control their bodies at a structural level that rivals psychic biomancers. Once per Round, as a Free Action, Drahj can make a Willpower Test. If he succeeds, he may add +10 to one Characteristic until the next time he uses this ability.
 
@@ -2391,8 +2223,6 @@ For more information on the Alpha Legion see page 75.
 
 Movement: 6/12/18/36 Wounds: 25 Skills: Awareness (Per), Charm, (Fel), Ciphers (Chapter Runes, Underworld) (Int), Command (Fel) +10, Common Lore (Adeptus Astartes, Imperium) (Int), Concealment (Ag) +20, Demolitions (Int), Deceive (Fel) +10, Dodge (Ag) +20, Drive (Ground Vehicles, Skimmer), Forbidden Lore (Heresy, Traitor Legions, Warp) (Int)+10, Interrogation (Fel), Literacy (Int), Pilot (Spacecraft) (Ag), Scholastic Lore (Occult) (Int), Scrutiny (Per) +10, Security (Int) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, High Gothic) (Int), Survival (Int) +10, Tactics (Int) +10, Tracking (Int). Talents: Ambidextrous, Astartes Weapon Training, Bolter Drill, Die Hard, Fearless, Heightened Senses (Hearing, Sight), † Hip Shooting, Insidious Infiltration, Jaded, Quick Draw, Rapid Reload, Swift Attack, True Grit. Traits: Size (Hulking), Space Marine Implants, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8).
 
-89
-
 <!-- page 91 -->
 
 Weapons: Astartes Bolt Pistol (30m; S/3/–; 2d10+5 X; Pen 5; Clip 14; Rld Full, Tearing), Astartes Bolter (100m; S/2/4; 2d10+5 X; Pen 5; Clip 28; Rld Full, Tearing), Astartes Combat Knife (1d10+14 R; Pen 2), Chainsword (1d10+15 R; Pen 4; Balanced, Tearing). Gear: Bolt pistol and Bolter reloads, Multikey, Stummer. Insidious Infiltration: The Alpha Legion are masters of sowing dissent and often recruit members of the native populace to act as agents and spies. They gain a +20 to Skill Tests involving the coercion of others (excluding fellow Astartes) to their cause. Additionally, they gain a +10 modifier to all Concealment and Silent Move Tests.
@@ -2406,8 +2236,6 @@ Feynir Surbryte is simply the latest pseudonym of Yale Ilvaris. He is a cunning 
 #### wS BS S T Ag Int Per wP Fel
 
 46 45 38 40 42 38 35 45 48
-
-90
 
 Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per) +10, Carousing (T), Charm (Fel) +10, Climb (S), Command (Fel), Dodge (Ag) +10, Forbidden Lore (Xenos, Heresy) (Int), Scholastic Lore (Occult) (Int) +10, Speak Language (High Gothic, Low Gothic), Survival (Int), Swim (S), Tech Use (Int) +10. Talents: Basic Weapon Training (Las, SP), Exotic Weapon Training (Cult Artefacts), Melee Weapon Training (Universal), Pistol Training (Las, SP). Traits: Touched by the Fates (1). Armour: Custom Xeno Mesh Armour (All 5); Refractor Field (PR 30, Overload 01–10). Weapons: Mono-edged Ritual Knife (1d5+3 R; Pen 2), Flayer Rifle (200m S/2/–; 2d10+5 E; Pen 8; Clip Unlimited; † Recharge, Volatile, Special); Wraithblade (1d10+8 R, Pen †† Special ; Tearing). † In addition to normal damage, a target who takes one or more points of damage (after Amour and Toughness) from a Flayer rifle suffers 1d10 points of Toughness damage. †† Attacks from a Wraithblade have the Warp Weapon Trait. ††† Gear: Temporal Distorter, Cult paraphernalia, elaborate clothing, minor curios of bizarre and alien design. ††† Temporal Distorter: This arcane piece of xenotech allows the user to manipulate the passage of time, permitting him to move out of phase with his opponents. The artefact may be activated as a free action and requires a Challenging (+0) Tech Use Test. If successful, the user gains an additional full action during his turn. All normal limits to taking actions during a turn apply, with the exception that he may make an additional attack action with this extra full action.
 
@@ -2465,8 +2293,6 @@ Inquisitor Vincent is a pale shadow of his former self. Weakened by torture, nea
 
 28 34 22 30 25 51 22 20 18
 
-91
-
 <!-- page 93 -->
 
 Movement: 2/4/6/12 Wounds: 10 Skills: Awareness (Per), Ciphers (Inquisition) (Int) +20, Charm (Fel), Command (Fel) +10, Common Lore (All) (Int), Deceive (Fel) +10, Dodge (Ag+10), Forbidden Lore (All) (Int), Inquiry (Fel) +20, Literacy (Int), Logic (Int) +10, Medicae (Int), Scholastic Lore (All) +10, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Tau) (Int), Tech- Use (Int) +10. Talents: Ambidextrous, Logis Implant, Master Orator, Melee Weapon Training (Universal), Peer (Inquisition), Pistol Weapon Training (Universal), Quick Draw, Two-Weapon Wielder (Ballistic). † Traits: Touched by the Fates (0).
@@ -2484,8 +2310,6 @@ For more information on this Vindicare Assassin, see page 55.
 (8) (8) (10) 60 75 45 45 51 33 58 55 25
 
 Movement: 5/10/15/30 Wounds: 22 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Ciphers (Officio Assassinorum) (Int) +10, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Tactica Imperialis) +20, Scrutiny (Per), +20, Search (Per) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Tracking (Int) +10. Talents: Ambidextrous, Basic Weapon Training (Universal), Catfall, Crack Shot, Deadeye Shot, Duty Unto Death, Fearless, Hard Target, Heightened Senses (sight), Hip Shooting, Independent Targeting, Lightning Reflexes, Marksman, Melee Weapon Training (Universal), Mighty Shot, Pistol Weapon Training (Universal), Quick Draw, Rapid Reaction, Rapid Reload, Sharpshooter, Step Aside, Swift Attack, Talented (Shadowing, Silent Move), Two Weapon Wielder (Ballistic), Unnatural Agility. † Traits: Dark Sight, Temple Assassin. Armour: Stealth Suit (All 3). Weapons: Exitus Rifle (200m; S/–/–; 2d10+4 I; Pen 9; Clip 10; Rld 1 Full, Accurate), Exitus pistol (30m; S/3/–; 2d10+4 I; Pen 9; Clip 5; Rld 1 Full, Accurate). Gear: Vindicare Stealth Suit and Spy Mask (Provides Motion Predictor and Preysense sights, adds +10 to Dodge Tests and +20 to Concealment and Silent Move Tests). Telescopic and Red-Dot Laser Sights for both Exitus weapons, 5 spare clips each (note the Exitus weapons may be reloaded with single shots as a reaction), fire selectors. Special Ammunition: Nihl Zee has one each of the following rounds:
-
-92
 
 • Shield Breaker Round: Ignores the Daemonic Trait, any protection from a Psychic Power, and any protection from a Field item. When targeting a Psychic Power and/or Field the power/item ceases to function for 1 Round. • Hellfire Round: Inflicts +1d10 damage and may inflict Righteous Fury on a damage die roll of 9 or 10. The attack also has the Tearing Quality. • Turbo-penetrator Round: Inflicts +2d10 damage and adds +5 to the Penetration and adds the Felling (2) Quality. † Temple Assassin: His advanced training affords him two main benefits. The first is physical perfection that grants him a re-roll on any Acrobatics, Climb, Contortionist and Swim Tests. The second is preternatural grace which allows him to take a number of extra Reactions equal to his Agility Bonus. These bonus Reactions can only be used to make Dodge or Parry Tests. Nihl Zee may still only attempt a single Dodge or Parry against each attack made against him. Additionally he may attempt to Dodge any attack, including attacks that are not normally eligible for a Dodge Test (such as massive explosions or an invisible psychic attack).
 
@@ -2541,8 +2365,6 @@ These Imperial citizens have abandoned their loyalty to Mankind and the Emperor 
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Dodge (Ag), Survival (Int), Swim (S). Talents: Basic Weapon Training (Primitive), Melee Weapon Training (Primitive). Armour: None. Weapons: Ritual Knife (1d5+6 R; Primitive), Flintlock Musket (30m; S/–/– 1d10+2 I; Pen 0; Clip 1; Rld 5 Full; Primitive). Gear: Cult paraphernalia, ragged clothing, strange icons of unknown origin.
 
-93
-
 <!-- page 95 -->
 
 #### guardian of the toMB
@@ -2556,8 +2378,6 @@ This spider-like automaton has guarded the xenos tombs for ages uncounted. It li
 (15) (15) 35 35 55 58 26 20 35 45 –-
 
 Movement: 4/8/12/24 Wounds: 75 Skills: Awareness (Per) +10, Climb (S), Dodge (Ag), Tech- Use (Int) +20. Talents: Combat Master, Swift Attack, Talented (Tech-Use). Traits: Auto-stabilised, Dark Sight, Fear (2), Hoverer (4), Improved Natural Weapons, Multiple Limbs, Natural Armour (Metallic Shell), Natural Weapons (Bladed Claws), Size (Enormous), Strange Physiology, The Stuff of Nightmares, Unnatural Strength (x3), Unnatural Toughness (x3). Armour: Metallic Shell (All 10). Weapons: Bladed Claws (2d10+15 R; Pen 8), Particle Emitter (45m S/2/5; 3d10+8 E; Pen 12; Clip Unlimited; Recharge, Tearing). Gear: None.
-
-94
 
 #### SpeCtral harBinger
 
@@ -2593,8 +2413,6 @@ The Deathwatch eventually deciphers the meanings of their findings on Karlack an
 
 This Mission sends the Battle-Brothers into a hostile environment to accomplish an Objective of the utmost importance. It’s the kind of high-stakes adventure that Space Marines—and their players—live for. As one would expect on a planet full of enemies, opportunities for combat are everywhere. The Kill-team encounters many injustices that heroes may have a difficult time looking past, and the environment is especially offensive to Techmarines. If the players stop to battle every patrol and destroy every twisted machine, you are in for a lot of fighting. If your group enjoys that kind of game, no problem. However, those who don’t want to spend the entire night rolling dice should remember (and help the players remember) that the Kill-team has a job to do—and it is not fighting in the streets. Ideally the group
 
-96
-
 wants to balance a focus on the Primary Objective with doing some “collateral good.” You should decide ahead of time which Optional Encounters you want to present to the Killteam as possible Tertiary Objectives so that you can bring them to the team’s attention. The Kill-team’s task is monumental. This adventure allows them to make certain choices or complete additional Objectives to make their Primary Objective easier. Stress the difficulty of accomplishing their goal if they do not go out of their way to help others and gain allies. Few of the options offered to the Kill-team are savoury, but some are certainly lesser evils than others. If your group is unwilling to sacrifice anything— the slightest of their precepts or a single civilian life—it is up to you whether they stand a reasonable chance of success. Another factor that can help (or hinder) the Battle-Brothers is the choices they have made in the Missions leading up to this one. In addition to the summary table of consequences below, each event where the consequence is relevant carries the label Mission Consequence. This should help you easily spot them during the narrative. If you want to use this Mission without building on the previous two adventures in the Emperor Protects, the realisations that lead to the Kill-team’s deployment can come entirely from the Deathwatch’s information network. You should pick a balance of assets and obstacles to give the Killteam from Table 3–1: Mission Consequences (see pages 98- 99). Rather than being the result of their actions, these events are just the beginning state of the Mission.
 
 <!-- page 98 -->
@@ -2624,8 +2442,6 @@ egin with an overview of recent events in the Jericho Reach. Hive Fleet Dagon co
 I cannot have you believing that my boasts of helpful ears were idle, particularly now that I owe you my life. As you can imagine, we have spent a good deal of time trying to crush the remnants of the conspiracy you uncovered. During this time, Lord General Iacton encountered a stray member of the apostate Tech-Priests who had a hand in recent events. Our prisoner knew precious little that you did not already uncover. However, we did persuade him to share some information about his home on Samech. Our Lexographers have sketched a map based on that intelligence. A copy is included. May it benefit your illustrious organisation.
 
 Your faithful servant, Prince-Prefect Allewis LXXXIII
-
-97
 
 <!-- page 99 -->
 
@@ -2690,8 +2506,6 @@ Hearing Lamdus’s warning and warding themselves with the Emperor’s blessings
 Arming / Irradial Forge
 
 Karlack
-
-98
 
 Consequence Timing Story Effect Statistical Effect
 
@@ -2815,8 +2629,6 @@ An NPC deciphers the schematic or a warning is recieved from the Crucible Resolv
 
 Watch Station reports, informants, or findings from another Kill-team’s operations
 
-99
-
 <!-- page 101 -->
 
 #### optional enCounter: perSuading
@@ -2826,8 +2638,6 @@ Watch Station reports, informants, or findings from another Kill-team’s operat
 The senior Deathwatch members form the Chamber of Vigilance, which meets in the very heart of the Watch Fortress. When it convenes to discuss the discoveries around Samech, its attendees include Watch Commander Mordigael, Inquisitor Carmillus, Epistolary Axineton, Forge Master Greyweaver, Battle-Brother Pellas, and all present Watch Captains. When the Kill-team enters the Chamber, read aloud or paraphrase the following:
 
 “You enter the domed Chamber of Vigilance. Beneath your feet, scriptures of the Codex Astartes are set in the black stone floor as you move to join the circle of watch keepers in the room’s centre. They stand round the engraved Deathwatch symbol, with the waning light of Erioch glinting off its metal surfaces and casting the Chamber’s membership in the star’s pale, dying colours. Antique servo-skulls slowly orbit the room, stirring the trails of scented smoke which waft from the ceremonial braziers. The circle parts to afford you a space within it; then Watch Commander Mordigael speaks. “Keepers of the Watch, do you stand your vigil?” The ritual opening is short; the Chamber seldom has time to waste when it convenes. You chorus back the traditional response with those beside you: “I stand vigilant. The Watch never ends.”
-
-100
 
 “The Watch Commander lets the echo of that vow die before he says, “Like the pieces of a terrible puzzle, events are conjoining in the Reach to suggest a picture greater than any single occurrence. Who will speak to this threat?”
 
@@ -2851,8 +2661,6 @@ The following information and rumours may be available about Samech and the Irra
 
 If you do want to run an adventure where you reveal the final piece of the Terrible Puzzle, here is an example set of components that could be used to build such a Mission: • Background: On the asteroid ring around Dakinor, the Imperial Guard fight an un-ending battle against a death cult called the Torment. The battle for Dakinor has taken a sudden turn for the worst. The Torment have pushed the Imperial Guard back from several key positions in rapid succession. This would be a concern for only the Crusade and not the Deathwatch, if the Torment’s sudden victory streak was not built upon a powerful assortment of alien technology. The source of their new armaments is a deal with the Irradial Forge on Samech. Antisonate plating is refined from rare, wave-absorbing ore, and the Torment have located a supply on the nearby planet Veren. • Location: Dakinor’s barely-habitable asteroids circle the gas giant, and it is upon these satellites that the Mission is waged. The visible starscape evokes a sense of being exposed directly to the void. • Objective: The Primary Objective is to uncover the source of the Torment’s new armaments. • Enemies: In addition to the Torment, the Velk’Han Sept are present at Dakinor when the Kill-team arrives. The Tau are notoriously protective of Veren, and they launch a brutal assault on the Torment for violating the planet. • Assets: The Velk’Han Sept’s main target is the Torment, not the Deathwatch. This means the cult is weakened and distracted. Furthermore, the Space Marines’ power armour means the thin atmosphere and extreme temperatures of the asteroids trouble them far less than most of their opponents. • Obstacles: Despite the Battle-Brothers’ equipment, they do not know the peculiarities of the celestial bodies like the local foes. The asteroids could present all sorts of challenges related to unstable terrain, gravity, and other celestial objects. There is also no love lost between the Tau and the Deathwatch, and in this case the enemy of my enemy is still my enemy. Lastly, if the Velk’Han Sept does its job too efficiently, then the Deathwatch may never learn if the cultists had uncovered some alien artefact cache. • Choices: Do the Battle-Brothers risk that the Tau assault might destroy all answers to the Deathwatch’s questions, or do they fight to protect (at least temporarily) a heretical cult? During the Mission, the Kill-team locates the main armoury where the Torment stores their ill-gotten xeno-tech. They have a fleeting opportunity to detonate the entire asteroid, but the Imperial Guard is embroiled in conflict on it. Do they sacrifice the guardsmen to destroy the alien tech? It is a good idea to hold the reveal about the Antisonate trade deal until the end of the adventure, lest its big picture meaning distract from the Mission at hand.
 
-101
-
 <!-- page 103 -->
 
 • The forges of Samech trade their barbaric technology to anyone who can meet their price. They are crucial to keeping the enemy fleets of the Acheros Salient supplied. • The dark forges’ minions stray far across the Jericho Reach. More than one Battle-Brother has died trying to prevent them from capturing forbidden xenos technology and furthering their power base. • Samech’s leadership is fractured. It does not have one ruling body. Instead, each of the great forges is an independent district with dictatorship over the affairs around their territory. Internecine conflict is common over commerce or secret lore. However, every forge contributes ships and weapons to Samech’s fleet. In defence of their spoils they are united, and no planet in the Reach can boast a stronger armada in its orbit. • Samech turned against the Imperium and the Adeptus Mechanicus long before the Hadex Anomaly formed. Immersion in the warp breach was just fuel on the flame of their depravity. The Jericho Reach has as many legends about the formation of the Anomaly as it has lost worlds. One such tale refers to a forge district that comported with the ruinous powers and revered the mutant even before the birth of the malign rift. The legend implies the forge may have been what summoned the Hadex Anomaly. • Particular if the communications relays are still functional, information on some of the possible targets of opportunity (Tertiary Objectives) may be available.
@@ -2860,8 +2668,6 @@ If you do want to run an adventure where you reveal the final piece of the Terri
 #### epiStolary axineton
 
 The White Consul Librarian is exacting and unsubtle. If you have no NPC with a better reason to oppose launching a Mission to Samech, Axineton can be used as he is usually quick to find fault. Some objections to the proposed Mission may include: • The Alpha Legion is renowned for Misdirection: The Battle-Brothers’ reports cite Alpha Legion involvement in this plot. This Traitor Legion is known for spreading false information. This is probably an elaborate ruse to divert the Deathwatch’s attention from a real threat. • The Orpheus Salient is more pressing: The Deathwatch does not have time to chase theories. Every day Hive Fleet Dagon draws closer to consuming another planet. The Deathwatch should focus on seeing that the Jericho Reach does not suffer the same fate as Prandium did. (If using a different NPC, substitute their pet cause.) • The powers of the Charon Stars do not make alliances easily: If a Chaos Space Marine sorcerer and some faction of Samech really do have a tentative alliance, their true aim has to be grander than simply building a ship. The Kill-team should seek out the enemy’s real plan, not chase rumours into the Iron Pit. More details on Epistolary Axineton can be found on page 336 of the Deathwatch Rulebook.
-
-102
 
 ## ARMING AND OATH- TAKING
 
@@ -2891,8 +2697,6 @@ assaulted the Thunder’s Word as the foe threw their entire force at the Deathw
 
 As indicated on Table 3–1, if the Kill-team did not end the proscribed trading activities of Alexei Drahj, the Frozen Tear soon came into conflict with the Thunder’s Word. If this happened, the Thunder’s Word is still obviously healing from that fierce battle. The hull shows many temporary patches over long lance fissures, and the plasma drives occasionally produce energy spikes that ripple through the ship. During the journey to Samech, the Techmarines obviously strive
 
-103
-
 <!-- page 105 -->
 
 to continue the repairs. The ship’s crew recounts how they encountered the Tear by chance outside the Quarantined Worlds, and their cogitators reported it as a known violator of the sanctions against xeno-trafficking from Polyphemos. When they attempted to board the vessel to assess its purity, it opened fire. The Iron Pit
@@ -2902,8 +2706,6 @@ to continue the repairs. The ship’s crew recounts how they encountered the Tea
 –From the Fabricator General’s declaration of Samech’s apostasy E
 
 ven before its Magi turned traitor, before being consumed and expelled by the Hadex Anomaly, the hungry forges of the Adeptus Mechanicus had stripped Samech of resources. It is a land of poisonous waters, soil that cannot support life, and strip-mining scars that plunge kilometres into the planet’s crust. These trenches and craters made natural sites to build manufactorum and hab clusters. Consequently, while Samech has its share of towers and spires, the majority of its forges burrow into the ground rather than climbing skyward. The planet has been plundered to such a degree that the remaining ferrous metals of Samech’s outer core are unevenly distributed and shift frequently. This creates strange magnetic currents and fierce electric storms. Synthetic protein supports most of the planet’s inhabitants, but the lack of biological material cannot be fully overcome. Most of Samech’s genatoriums and vehicles use atomic energy. However, promethium is a vital component in certain ancient devices and maintenance rituals that the planet’s Magi have corrupted, but not foresworn. Given its status in the Charon Stars, there is little Samech cannot acquire through trade—but the magi were never content to depend on others for anything so vital, and so they devised the Carbon Transmuter. This machine’s twisting maws of pistons and bubbling alchemical vats can take any organic matter and convert it into glistening black promethium. The most common and easily obtained organic resource is of course human menials. Moreover, the Transmuter is not the only horror with a taste for human flesh in the Irradial Forge district. The mutant elite grow more abominable and further removed from humanity with each passing generation. Many consider themselves above manufactured protein rations; this leaves only one plentiful source of meat for their refined palates. Between such hunger and the taxing conditions under which the menials labour, Samech consumes life at a voracious pace. The Magi rely on a combination of the slave trade and breeding to keep their stock of labour from depleting. Even the warp has spawned only the weakest parodies of life in this barren ecosystem. After a warp intrusion, tainted worlds often emerge overrun with daemons and mutated life forms. While Samech has its share of both, the warp’s influence took root most deeply in the technology for which the planet is renowned. The forges must constantly use sonic emitters to repel rust decapods— fist-sized parasites that feed on metal. Their swarms have had a
-
-104
 
 profound effect on the already ravaged planet’s surface. Millennia of industry stripped kilometres off the planet’s crust; in some cases it came close to reaching Samech’s upper mantle. When the rust decapods evolved, they sought these weak points like boreworms seeking exposed flesh. The creatures are impervious to heat, and therefore capable of feasting on the planet’s metalrich mantle without harm. The resulting breaches frequently erupt in geysers of molten minerals. These volcano-like fissures cool into irregular ore masses, which are immediately beset by the parasites until they breach the crust again. Samech sometimes trades rust decapods with the vile forces they favour. All that stops them from being a menace to the entire Acheros Salient is that the forces of Chaos are little better at controlling the parasites than the Crusade. Several of the Salient’s early battlefields are now quarantine zones full of the destructive creatures that neither side can enter without quickly finding their vehicles and armaments devoured by ravenous decapod swarms. Another strange but less overtly harmful type of fauna are the simuloptera, which are virtually unknown beyond the planet. The original purpose of these nanotech colonies can only be speculated, but they changed drastically once Samech entered the Hadex Anomaly. With chroma-simulator shells, they are the perfect chameleon. A hive can range from the mass of a bolter to a Thunderhawk, and mimic the appearance of anything with equivalent size. When the Thunder’s Word arrives, read aloud or paraphrase the following:
 
@@ -2945,8 +2747,6 @@ A smooth, glassy rail lies nearby, running roughly north and south. It is perfec
 
 You spot the phalanx of machine-beasts several dozen metres out. The heavy brutes are neither quiet nor agile as they lumber over the jagged terrain. It is as though someone took the most Chaosdeformed mutants they could find, and then covered them with crude augmetics and corroded armour plating. Over time, the foul essence of the creatures beneath have warped the machines as well as the flesh.
 
-105
-
 <!-- page 107 -->
 
 The mutated servitors have no ranged weapons and move slowly. The Battle-Brothers have no trouble picking several of them off with ranged weapons before they get into close combat. The number of the twisted creatures that actually get near the Kill-team should outnumber them roughly 3 to 2. As with most of Samech’s lava wastes, the ground is rough and broken. Deep crevices and rocky teeth cover the ground. You should emphasise this fact to the players when setting up the combat. If anyone wants to get creative with the terrain, it is a fair assumption that a pit and/or extrusion is never more than Run distance away. Mission Consequence: If the Battle-Brothers completed the Divested Hunt they may use the terrain to provide cover with AP 2 as a Free Action.
@@ -2958,8 +2758,6 @@ Only a few minutes after dealing with the mutated servitors, the Irradial Forge 
 As you proceed, the colossal forge grows on the horizon like a rising, malignant sun. Its outline ripples, and you cannot tell if it the effect of the planet’s constant heat, or some shifting property of the structure. It is as large as any hive, a twisting complex of pipes and chimneys and panels. Some portions are meticulously ordered while others look more like the result of an accident than a design. Eventually a secondary structure emerges in the distance, a few kilometres away from the forge itself: the two spiky pillars of the shipyard. Not until you are nearly at the end of the rail do the ramshackle slums come into view. They are a sad, sprawling clutter of metal boxes. In the shadow of the Irradial Forge the flimsy, stunted buildings look more like the forge’s rejected offal than the homes of millions. The closer you draw, the more oppressive the heat becomes.
 
 Here in these slums, the enslaved human menials eke out a meagre existence during the precious few hours they do not labour for the Forge. The Vinculum Proselytes place an emphasis on breeding volume, so the majority of the Irradial Forge’s menials are born, live, and die on the tainted planet. However, a steady infusion of slaves keeps the gene pool varied and viable. A life of privation and toil quickly grinds down the spirit no matter where the slave was born. The menials are as a rule too downtrodden and effectively conditioned to do more than what their masters demand and scratch in the dirt to survive. They wear loose mass-produced coveralls and keep their hair closely cropped. While Samech is relatively distant from its corrupted red sun, the man-made thinness of the planet’s crust has increased the temperature drastically over the years. Furthermore, the miasma of gases in the atmosphere traps radiant heat. Like an insect under a magnifier, wood, parchment, clothing, and other flammable materials are subject to combustion when the sun is at its peak. Large pails of inert mineral powder fill every corner of the slums, for dousing an unfortunate building or menial who cooks too long under the red sun. Prominent slums locations are detailed on page 107.
-
-106
 
 #### the BlaCk engine
 
@@ -2987,8 +2785,6 @@ an Opposed Strength Test against Unnatural Strength (x3) of 60. However, equipme
 
 As the Battle-Brothers are sure to discover, the Irradial Forge has developed a sudden thirst for the souls of psykers. In times past, the Vinculum Proselytes only paid attention to those with strong psychic potential, putting them down before they could cause harm among the menials. All that changed when they allied with Dahzak. Now they comb the population as meticulously as any Governor extracts tithes for the Black Ships. Anyone found to have the slightest connection to the warp is whisked away to the ominous Soul Alembic. The Magi razed several dwellings to form an open space near the plaza where they can sift the population for psychic energies. A large mutant named Cyluk is in charge of the sorting. One by one he brings that day’s candidates before a Magos with a psy-tracker. A contingent of Skitarii stand around the perimeter of the facility, discouraging onlookers and corralling the unfortunates for the next trip on the Black Engine.
 
-107
-
 <!-- page 109 -->
 
 #### the organS of devotion
@@ -2998,8 +2794,6 @@ This barbaric initiation practice is common on Samech, although the particulars 
 #### the iMperial SyMpathiSerS
 
 Seeking out the “sympathisers” is not strictly necessary, but their knowledge and occupations on Samech can aid the Battle-Brothers considerably. On many forge worlds the traditional Imperial cult is eclipsed by the creed of the Omnissiah. For those labouring on a planet whose Magi abandoned even the faith of Mars, the Emperor is not even a distant memory. Generations of Samech’s downtrodden human population have lived and died scarcely understanding that anything dwells beyond their choked red sky. It is only through slaves from off-world that any memory lives of the Imperium, or the stars. The nature of the sympathisers has fluctuated drastically throughout their existence, depending on the vision of the members at the time. At the time of the Deathwatch’s last information, the sympathisers had a more concrete understanding of the outside and the Imperium than they do today. The current incarnation has no name for the salvation that they whisper lies in “the Beyond,” but they do believe in that which they cannot name. Bartered slaves still speak of stars, and a Golden Man who helps humans move between them. For those seeking some form of hope in amidst the drudgery, those vague ideas are enough to cling to. It is that hope—an emotion which has abandoned most of Samech—that unites the sympathisers. They do not even have a name for their own organisation; they are a kinship of faith, not words. At
-
-108
 
 #### patrolS in the forge SluMS
 
@@ -3039,8 +2833,6 @@ The other sympathisers include 3 forge workers named Altus, Syrik, and Humour, w
 
 None of the menials have ever been inside the Irradial Forge itself, but they give whatever aid they can to these agents of The Beyond. First and foremost, the sympathisers know a great deal about the forge district. They can describe the slums, the shipyards, current happenings, and the most common forces serving the Magi. An overview from them provides the Kill-team with a +10 bonus to any Tests where a lay of the land would be beneficial, such as Silent Move Tests to sneak through the city while avoiding patrols, or Tactics Tests to choose a defensible position. They can also offer advice on some of the Kill-team’s objectives, which might include: • There is no doubt that activity in the shipyards has increased of late. The number of menials assigned to labour there has easily tripled in recent years, and vehicles constantly run between the yards and the forge. The perimeter is not guarded, but none of the sympathisers have ever been inside. One of the manufactorum workers offers to slip into a shipyard work crew and report what he sees if the Battle-Brothers so wish. • Arcus Dyre could be a powerful ally, scapegoat, or distraction if the Kill-team wants to use him. Dyre is a powerful psyker. On a planet with little exposure to the Imperial Creed, this carries no stigma in the menial population. The Vinculum Proselytes’ practice of harvesting them means that they have caused few accidental warp incursions. For many years Dyre was the source of great damage to the Irradial Forge. He was a one-man resistance army, and the only open freedom fighter the district has ever known. (There is not a small
 
-109
-
 <!-- page 111 -->
 
 amount of admiration in the sympathisers’ voices when they speak of him.) A short time ago, his rebellion finally ended in capture. He was only recently taken to the Soul Alembic. If the Kill-team could free him, he has nothing but malice for the Forge and its masters. • Rij trucks corpses up to the very gates of the Forge itself. If the Battle-Brothers wanted to masquerade as recently deceased, their size would be unusual but not problematic. The Proselytes favour physically capable templates drawn from the planet’s mutants. However, they would need to take off their armour to blend in, which poses obvious drawbacks.
@@ -3052,8 +2844,6 @@ With no flora and no organic fauna to speak of, the menials are utterly reliant 
 #### the paragelle’S SanCtuM
 
 To be sure, the heretical leanings of Samech meant that immersion in the Hadex Anomaly was a less drastic change than it was for many neighbours. Still, nothing escapes the warp without unwanted side effects. The daemonic entity known as the Paragelle is one such example. Since the swollen corona of the Anomaly first receded, this creature has quietly festered in the Irradial Forge. It provides no end of fear and anger for her to manipulate, and it has a numerical symmetry which pleases her. Magos Vayze is well aware of her existence, but by his calculations it is easier to keep her sated on blood and violence than to risk provoking her into wreaking havoc. The Paragelle feeds on murder and bloodlust. In such a down-trodden population, these emotions take little effort to kindle. Once they ignite, a lifetime of pain and oppression quickly turns the Paragelle’s victims into a blaze of hatred and aggression—a banquet that she savours until it grows stale, when her current protégé is sacrificed to nurture her next work. The daemon takes the form of a voluptuous copper-
-
-110
 
 #### the legend of lady Mira BraChelva
 
@@ -3087,8 +2877,6 @@ Your eyes are drawn immediately to the blocky, bipedal war machine between the t
 
 Any character with the Lore: Common (War) Skill should make an Easy (+30) Test. Success identifies the Titan as a Mars-pattern Warlord class. Success by three or more Degrees identifies its heraldry as the lost Astrum Conflagro, which disappeared from the pages of history when this region of space was still the Jericho Sector. The god-machine deserved a better end than its humiliation here in the Charon Stars. Unlike many of the other slave labourers in the forge district, the humans in the shipyard have equipment that could almost be used as weapons. They carry plasma torches and similar advanced cutting implements necessary to build warships. They might be swayed to rise up by a convincing speaker—although the cost in their lives would be great. The Servitors are not combat models. During any fighting, they are at worst obstacles and at best cover. A ring of Skitarii surrounds the yard, spaced roughly twenty metres apart from one another. Before the Battle-Brothers can enter the yards, they have to get through the guards. Should this be accomplished via combat, there are 12 Skitarii here.
 
-111
-
 <!-- page 113 -->
 
 #### titanS
@@ -3106,8 +2894,6 @@ This platform is clearly the oldest part of the yard; it is encrusted with ornam
 A small mountain of glassy black stone sits on the centre of the platform. Torches, smelters, bellows, and metal presses surround it. Each tool is covered by dozens of sensors and gauges, tracking pressure and temperature in what is obviously an arduous production process. Nearby lay a few sheets of the finished antisonate material. The thin panels are light-consuming black. Nothing that touches them reflects, not light or sound or Samech’s implacable heat. They strike the senses more like voids in reality than tangible objects.
 
 The Space Marines may startle several menials and have to push aside servitors, but nothing on the platform protests whatever the Battle-Brothers choose to do there.
-
-112
 
 #### report froM inSide
 
@@ -3169,10 +2955,6 @@ The docking tower crashes to the west. The slums and manufactorum suffer catastr
 
 Forge and its outer wall take damage. The problem of crossing the outer wall is solved, and the gatekeeper forces are reduced by 25% as they deal with the ensuing chaos.
 
-0
-
-113
-
 <!-- page 115 -->
 
 The other party refuses to answer any return transmissions. If the Battle-Brothers go to the indicated location, read aloud or paraphrase the following:
@@ -3201,11 +2983,11 @@ The quickest option—although far from the safest— for reaching the Soul Alem
 
 | Name | Class | Dam | Pen | Special | Wt |
 |---|---|---|---|---|---|
-| Energy Prod | Melee | 1d10+1 E | 12 | Shocking, Special† | 4 |
+| Energy Prod | Melee | 1d10+1 E | 12 | Shocking, Special† | 4 kg |
+
+† These energy prods are specially attuned to the strange alloys of the Black Engine. If the murderous machine is struck by an energy prod, it automatically
 
 † These energy prods are specially attuned to the strange alloys of the Black Engine. If the murderous machine is struck by an energy prod, it automatically counts as Stunned for 1 Round. Multiple hits in a Round are not cumulative. This weapon’s Damage is not based on the force behind it. Therefore the wielder does not add his Strength Bonus to Damage. The Energy Prod requires two hands to use.
-
-114
 
 <!-- page 116 -->
 
@@ -3227,8 +3009,6 @@ The Soul Alembic is an interlocking mishmash of giant gears, like a ruined clock
 
 On the other side from the extraction area is the transmutation altar, where Sethahar creates the circuits. He stands there at present, watching some indicator of progress on when he has collected enough energy to begin. Arcus Dyre stands out, both on psychic and visual inspection. Of the three men connected to the Alembic, he is the only one who does not look pale and close to death. His psychic power far surpasses the nascent sparks of potential the machine was designed to extract. A ring of mutated servitors surrounds the Soul Alembic, keeping watch over the operation and the null pens below where the fodder is stored. The polluted river continues to flow that direction after powering the Soul Alembic. A rotting layer of body parts drifts on the foul surface. In fact if the Battle-Brothers observe for long, they see the sorcerer issue a command to one of the servitors, which messily plucks a spent psyker’s husk from the machine and
 
-115
-
 <!-- page 117 -->
 
 #### arCuS dyre
@@ -3236,8 +3016,6 @@ On the other side from the extraction area is the transmutation altar, where Set
 Most of the ambition in Samech’s menials dies early on the altars of proving. There are exceptions; Arcus Dyre is one of them. Born as a powerful psyker, he rejected the planet’s creed of mechanical superiority in favour of his own abilities. Had these powers not manifested at a prodigiously early age, he surely would have met a grisly fate in the augmetic hands of the Vinculum Proselytes. Instead, he shook off the reins of servitude and began a one-man campaign against the mutants and magi that held him down. For over a decade Dyre has wrought his own form of bitter revenge on Samech’s masters. However, Dahzak tired of the psyker’s interference, and used his knowledge of the warp to counter Dyre’s only real advantage. The proud rebel is finally in null-chains and awaiting death beneath the gears of the Alembic. He has no special regard for the Adeptus Astartes, although he is keenly interested in the knowledge held by any Librarian he encounters. Gratitude for his rescue tempers his characteristic arrogance, and he is pragmatic and respectful with anyone who reciprocates with courtesy. Like most of Samech’s population, Dyre has little exposure to the Imperial Creed. He is aware of the Emperor only as the enemy of his enemy. However, he is neither a sorcerer nor a devotee of the ruinous powers. If he lives through the assault on the forge, he presents an unusual variant of the rogue psyker conundrum that the Battle-Brothers (particularly any Black Templars) may want to address.
 
 tosses him into the runoff. A moment later, a slick appendage of weeping flesh and serrated teeth erupts from beneath the water and pulls the fresh corpse down. Oblivious, the servitor shambles down the winding path to retrieve the next energy source. The lower pens and the Soul Alembic are separated by a vertical distance of about 10 metres, and the path between takes a Round to traverse. Only four servitors guard the pens. Freeing a group of terrified, untrained psykers is a risky proposition, but should any of the characters wish to do so, opening the gate is a Half Action, as is de-activating the nullification field it projects. Above, 6 mutated servitors reinforce Sethahar. Any of the psykers can be pulled from the machine as a Half Action. However, those less powerful than Dyre must pass a Challenging (+0) Toughness Test or die. Dyre, on the other hand, only counts as Stunned until he can pass a Toughness Test. Mission Consequence: If the Battle-Brothers completed the Divested Hunt they may use the terrain to provide cover with AP 2 as a Free Action. The toxic river runs along the left side of both areas, its surface occasionally disturbed by the terrible things that lurk in its depths. Anyone, Space Marine or hostile, who gets too close finds themselves having to make an Opposed Grapple Test to avoid being pulled in by a toxic dweller. The profile for the toxic dweller can be found on page 137. Anyone
-
-116
 
 who makes flesh contact with the river’s water must make an Ordinary +10 Toughness Test or take 1d10 Wounds ignoring armour and TB. (Sealed armour is enough to protect a Space Marine.) The beast may stay within the water, or the noise and bloodshed may lure it onto the bank. After being rescued, Dyre ransacks the corpses of his former guards for weapons and armour. He is understandably curious to learn about his unexpected benefactors. He is quite willing to aid the Kill-team either by joining them or rallying the surviving psychic rabble to follow him on a campaign of revenge. The Forge forces used a treaded, open-topped transport coated in trialkaline to reach the Soul Alembic. It is parked near the lower pens, and the Battle-Brothers may use it to return.
 
@@ -3273,8 +3051,6 @@ This vast assembly sty houses thousands of menials in six by four cells. The wor
 
 The Skitarii guard largely stay in the manufactorum zone, close to the forge’s wall. Several of these drab, hardened bunkers exist in a rough crescent around the perimeter. A few hundred men sleep and drill in each one. Unless the Battle-Brothers are seeking random slaughter and to loudly announce their presence, these bunkers are best avoided.
 
-117
-
 <!-- page 119 -->
 
 #### the CarBon tranSMuter
@@ -3288,8 +3064,6 @@ A Magnitude 10 Horde of Skitarii guard this important piece of equipment. A Skit
 #### optional enCounter: defiler foundry
 
 While no Imperial war machine can compare with the might of Titans, the daemon-possessed engines known as Defilers are some of the most rightly feared weapons in the Chaos Space Marines’ debased arsenal. The process of actually binding the furious daemon into a Defiler requires a skilled sorcerer and is beyond the arts of the Irradial Forge alone. However, each one of the possessed war engines requires a metal hull upon which runes are later etched, ceremonies performed, and ultimately the terrible daemonic machine is formed. The Vinculum Proselytes are a major producer of these chassis. The Defiler foundry lies on the northern crest of the manufactorum zone. It is built into the side of a deep crag and uses the intense heat of Samech’s cracked crust to smelt the alloys in production. Very few menials survive long in this facility. Not only does the intense heat take its toll, but the foundry has more lethal accidents than any other location in the manufactorum zone. Some factions of Samech whisper that the Irradial Forge is attempting to replicate the daemonic binding processes themselves, so that over time the whole foundry has become infused with a malicious will. However, there is no proof.
-
-118
 
 #### the tiMe for SuBtlety haS paSSed
 
@@ -3323,8 +3097,6 @@ Here, menials machine the hundreds of small moving parts that make up a Defiler.
 
 The Reaper autocannon is manufactured here, beginning with smaller, lava-heated moulds all the way through the final finishing and fire-testing. Unfortunately each finished gun can only be tested on a special trigger assembly, which does not pivot. Unless the Battle-Brothers are kind enough to stand right in front of the guns, the autocannons pose little threat to them.
 
-119
-
 <!-- page 121 -->
 
 #### Charge!
@@ -3336,8 +3108,8 @@ If, codex tactics to the contrary, the Battle-Brothers decide to make a frontal 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|
 | **SaMeCh pattern weaponS** |  |  |  |  |  |  |  |  |  |
-| Assault Cannon (Samech Pattern) | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† 2 Full† |  | Tearing | 70 |
-| Missile Launcher (Samech Pattern)†† | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full |  | 40 |
+| Assault Cannon (Samech Pattern) | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† 2 Full† |  | Tearing | 70 kg |
+| Missile Launcher (Samech Pattern)†† | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full |  | 40 kg |
 
 †Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively
 
@@ -3352,8 +3124,6 @@ The other weapons for these war machines: twin-linked flamers, huge close combat
 ## THE OUTER FORGE wALL
 
 Beyond the manufactorum pits lies the forge, but an open approach over the cracked earth and a tall iron wall separate it from where the menials may tread. Heavy gun emplacements top the walls, and each fortified gate is heavily guarded. The Battle-Brothers have several options for making it across this firing range: • Accept Rij’s offer to pose as servitor material or devise some other method of hiding in a vehicle that can approach the gate. • Try to blast through or climb over the gate. These approaches bypass some of the more interesting roleplaying opportunities, so the GM can set the exact Difficulty of these tasks depending on how feasible he wants the options to be. • Have some of the Kill-team’s allies create a distraction. Any of the potential sources of aid on Samech can launch an attack near a gate, drawing the attention of its guards and guns. For each of the gun emplacements, make an Opposed Test between the Leader’s Concealment and the emplacement’s awareness of 30. The Kill-team gains a +20 Bonus to this Test because the gunners’ attention is elsewhere. As with other violent endeavours, if the sympathisers participate, they take heavy casualties. • Take a cue from the Alpha Legion’s infiltration on Karlack. The Battle-Brothers have the opportunity to acquire a Chimera transport at the carbon transmuter. At the very least they are able to approach the wall in the vehicle. Depending on their ability to bluff and the alertness of the guards, they may be able to make it through to the other side.
-
-120
 
 #### optional enCounter: the BeSt laid planS
 
@@ -3384,8 +3154,6 @@ The Obliterators emerge from the metal debris when the Killteam is about 20 metr
 #### oBliteratorS
 
 A blasphemous melding of flesh and metal, these hulking abominations bristle with weaponry formed from the stuff of their own tainted bodies. Metal plates overlap twisted sinews and plasma runs through cable-like veins. The fluid transformations of these bizarre cyborgs speaks of a techno-arcana that is only possible through the intercession of the Ruinous Powers. Whatever their origin, these daemonkin bring thundering death with salvo after salvo of their hell-forged armaments. Obliterators can be found in the service of anyone with the technology and forbidden knowledge to further the hybrids’ personal power and weapons.
-
-121
 
 <!-- page 123 -->
 
@@ -3447,8 +3215,6 @@ The Magi Graveyard is practically in the shadow of the Irradial 11 1d5 hours +6 
 
 12 or more The Kill-team finally reach the Inner Forge. 1d5 hours N/A
 
-122
-
 <!-- page 124 -->
 
 The mag-rail cars are grey, windowless boxes. If the Killteam takes one for transport to their next Location, they may subtract 2 hours from the time it takes them to reach it (to a minimum of 1 hour).
@@ -3465,8 +3231,6 @@ Nothing moves in this dead basin of pitted and weathered statues. At first glanc
 
 If the characters have the map Allewis provided, it appears more like a warp navigation chart than any land map. It is marked not with distances and fixed objects, but with currents, vectors, shifting landmarks, and tenuous equations. It suggests a region where space and possibly even time are malleable.
 
-123
-
 <!-- page 125 -->
 
 #### perpetual ManufaCtoruM
@@ -3480,8 +3244,6 @@ Here stands an artificial cliff, dozens of metres high. Its face is not stone, b
 ## OPTIONAL ENcOUNTER: SERVITOR NURSERY
 
 The Vinculum Proselytes are not particular about the inputs for their combat servitors. The mutated and the untainted, the dead and the living—all become fodder for their mindless warriors. This facility (which Rij supplies) in the outer forge is responsible for the majority of combat servitors in the Irradial Forge district. The district’s obsession with the dark gods and their powers means that an unusual number of mutants, living and dead, are available to build upon. However, this number still does not approach the quantity needed to defend the forge’s many holdings and launch their campaigns of conquest and exploration. Therefore, they add to the available number of mutants by altering healthy subjects. The facility’s largest room is devoted to this purpose, where living men are subjected to the first steps of the mechanisation and mutation processes simultaneously. Nimble surgical arms graft artificial muscle onto their frames as their blood is pumped full of repugnant chemicals.
-
-124
 
 If the Battle-Brothers enter the servitor nursery, the presiding Tech-priests do not number enough to be a threat. As presented, the location does not include any noteworthy combat. However, if your pacing calls for a fight, the mutated servitors produced here make an obvious choice of foe. Several hundred menials are currently held for transformation. Their dispositions are as follows:
 
@@ -3515,8 +3277,6 @@ The Irradial Forge is just as vexing to navigate at its heart as it was in its o
 
 The central column of the upper forge is filled with the cacophonic din of clanging metal. Here, magnetic turbines churn in Samech’s gravitic tides. Thick, wormlike cables lead from the generators into the walls. They writhe and buzz like a cascade of gleaming maggots. The power genatorium was not built to withstand attacks from within, although effectively demolishing it takes several minutes and is likely to draw the fleshless magi from their quarters (below). Destroying the generators powers down most of the upper level except the cogitator banks, and activates the sinister red auxiliary lighting.
 
-125
-
 <!-- page 127 -->
 
 #### MagoS quarterS (upper level)
@@ -3526,8 +3286,6 @@ The transformed magi reside on the upper level. They have cleansed their cells o
 #### the iriS (upper level)
 
 This segmented diaphragm connects the upper and lower levels of the Forge. Only the Vinculum Proselytes and their allies are permitted to enter the lower level, where they safeguard their most prized lore and technology. Magos Vayze has implemented a lock more secure and unbreakable than any crude key or code. The malign cogitators control the Iris. Their daemonic inhabitants know who is permitted through the gateway, and who is not. Even the most powerful melta bombs seem unable of scratching the surface of this mighty gate. Nothing short of a Titan’s grip is likely to open the Iris with brute force. To cross into the lower level, the Kill-team must find some way of bypassing the Iris. Their options include: • Like most spirits of the warp bound to mortal masters, the cogitators obey, but they have no love for the Vinculum Proselytes. They may be persuaded, tricked, or threatened into opening the Iris. (See below.) • Directly interfacing with the daemonic cogitators imperils the soul of any rash enough to attempt it. However, a Challenging (+0) Scrutiny Test by anyone trained in Tech-Use notices an exposed patch of circuitry that might be used to override the machines’ control. Creating this manual bypass requires a Challenging +0 Tech-Use Test. However, that only keeps the cogitators from holding the Iris shut; it does not open it. Manually prying the hatch open still requires an Arduous (–40) Strength Test.
-
-126
 
 From the Data-vault of Magos Vayze: All attempts to research the devices designated ‘thaumagramm diode’ (Note: See cross reference file) origin have failed. 53 textual sources found for the diodes. 53 sources cross reference older events. Earliest recording found: M36 on Corulsiem. Thaumagramm diodes used during civil war to control (detonate?) enemy weapons. These accounts refer to “unearthing” the designs. Conclusion: thaumagramm diode origin earlier than Corulsiem. The sorcerer’s vision is limited. Note: diviner. Limited vision. Irony? His scope is fixed to the warp gate. The diodes can be applied to the control and alteration of any technology. Priority test subject: Astrum Conflagro.
 
@@ -3571,8 +3329,6 @@ If they approach, he continues:
 
 An Ordinary (+10) Lore: Forbidden (Xenos) Test recognises the Eldar as a Harlequin. His goal is simple: make sure the Space Marines stop Dahzak from breaching the webway. However, he has no faith that the xenocidal warriors would do this if they knew he wanted them to. Instead, he does his best to lead them to making the conclusion themselves. Eldar dealings with Mankind have always gone better if they keep their true motivations secret. The Harlequin is clearly in no condition to fight. If the Space Marines condemn him for the crime of his race, he makes no attempt to defend himself.
 
-127
-
 <!-- page 129 -->
 
 #### harlequinS
@@ -3590,8 +3346,6 @@ Not all of Inquisitor Vincent’s Acolytes died on the archipelagos of Karlack. 
 A dissection table sits in one corner. A patchwork of alien parts with a human face lies upon it. The shape suggests a female, though it is impossible to be sure. You can see her yellow heart beating through her translucent skin.
 
 She stirs under the scrutiny of the Battle-Brothers. The woman is clearly beyond saving, but she does not accept death gracefully, weeping and pleading for her life until silenced.
-
-128
 
 She lifts one veined, miscoloured talon towards you. “Please, help me,” she croaks in a voice both wet and echoing. “I don’t want to die. Help me.”
 
@@ -3631,8 +3385,6 @@ In times past this room held daemons and other entities enslaved to the will of 
 
 For years this workshop was the site of Vayze and Dahzak’s collaboration, where all manner of experiments have succeeded and failed. The accoutrements of technology and sorcery sit side by side here. A data-slate lies inside a summoning circle. The embalmed bodies of two naked humans hold a vox between them. The alchemical cabinet contains pouches of sulphur and vials of machine oil and thick unguents that resemble those from tech-rites, except they flicker with unnatural light. The workshop also contains active Praetorian servitors guarding the next set of doors; their number is equal to that of the Battle-Brothers. If Magos Vayze is still present in the Forge, he is at the head of this force. The Vinculum Proselytes attack. Pitched combat in this relatively small room is likely to result in many broken artefacts, documents set alight, and any other peripheral specifics the GM wishes to invent. The heavy doors between the antechamber and the main Diode chamber are sealed. Opening them requires a Challenging (+0) Security Test or strong explosives. This would only be a minor obstacle if the Kill-team didn’t also have to contend with the Praetorians. Furthermore, Dahzak’s farseeing abilities allow him to direct his psychic powers that require line of sight at the Battle-Brothers from behind the closed doors. Mission Consequence: If the Kill-team is warded against Dahzak’s sorcerous sight, then he cannot see them through the doors and thus cannot affect them with his sorcery until they enter the Diode Chamber.
 
-129
-
 <!-- page 131 -->
 
 #### the diode ChaMBer (lower level)
@@ -3671,8 +3423,6 @@ Warp energies infuse the item. It radiates an unstable aura. Any psychic power u
 
 The armour or weapon turns on its bearer. Power armour attempts to crush the person inside; weapons overheat or jam 0 explosively. The bearer takes 1d10+5 Damage, ignoring AP but not TB.
 
-130
-
 <!-- page 132 -->
 
 ## EScAPING THE cORRUPTED FORGE
@@ -3694,8 +3444,6 @@ Injured but victorious, the Kill-team and the Thunder’s Word put the Iron Pit 
 #### heroiC SaCrifiCe
 
 If it hasn’t happened already, this is certainly a key moment during which one of your players may ask about the Heroic Sacrifice rules in the Combat Chapter of the Deathwatch Rulebook. If a Battle-Brother chooses to sell his life in such a way (or perhaps throw himself at certain doom and survive anyway if he still has Fate Points), the event will be most memorable if the player and the GM collaborate to create the most dramatic circumstances. Some possible scenarios in this fight for fearless heroics include: • Shedding his armour and weapons as they betray him to attack the sorcerer bare-handed, the Battle-Brother grapples Dahzak into the wall of thaumagramm diodes and they are both consumed in a blast of orange lightning and flames. • The Battle-Brother sees the warp energies welling from the thaumagramm diodes as the Chaos sorcerer dies. He throws himself atop the altar of crystals, and cancels out the foul shockwave with the strength of his soul and the purity of the wards on his armour. His power armour is warped; his body singed and blackened, but he has saved his brothers from the hell about to be unleashed below the Forge.
-
-131
 
 <!-- page 133 -->
 
@@ -3724,8 +3472,6 @@ The threat from Dahzak and the Vinculum Proselytes may have been averted, but th
 The twisted nightmare forge of Samech leaves its mark. Many men have lost their sanity when exposed to the depravity of the Charon Stars. However, in the case of a Space Marine, it may serve to harden his courage and resolve. He has faced the horrifying machines of the enemy and emerged victorious. After the award ceremony, any character who survived the final Mission may purchase the Distinction “Vindicator of the Iron Pit” for 1000 Experience Points. From this point forward, the Battle-Brother halves any Insanity Points received (round down) and is completely immune to the effects of Fear. He also gains the Skill Lore: Forbidden (Archeotech). Further information on Distinctions and how to create your own can be found in future Deathwatch supplements.
 
 Objective Experience Awarded Stopping the assault on the warp gate 400 XP Preventing the forces of Chaos from making more diodes to try again later 250 XP Destroying the Ruin Bringer 200 XP Defeating Dahzak 200 XP Destroying the Paragelle 150 XP Rescuing the Imperial Sympathisers 100 XP Destroying the Defiler Foundry 100 XP Destroying the Servitor Nursery 75 XP Defeating Sethahar 100 XP Identifying the trade in tainted cogitators 100 XP
-
-132
 
 <!-- page 134 -->
 
@@ -3765,8 +3511,6 @@ The majority of psykers on Samech barely even realise they can touch the warp be
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Samech) (Int) +10, Common Lore (Technology) (Int), Psyniscience (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int),
 
-133
-
 <!-- page 135 -->
 
 Talents: Psy Rating (1), Resistance (Heat). Armour: None. Weapons: Scavenged Samech-Pattern Lasgun (100m; S/3/–; 1d10+3 E; Pen 1; Clip 60; Rld Full; Reliable); Tool (1d10+1 I; Primitive, Unbalanced). † Psychic Powers: Luck Gear: Tattered Clothing.
@@ -3784,8 +3528,6 @@ Action: Full Action Range: Psyker Sustained: No Description: The psyker alters t
 (10) (8) 40 35 50 40 10 10 30 45 ––
 
 Movement: 1/2/3/6 Wounds: 25 Skills: Awareness (Per), Trade (any one) +10, Trade (Technomat) +10. Talents: Melee Weapon Training (Universal), Two-Weapon Wielder (Melee). Traits: Armour Plating, Dark Sight, Fear (1), Machine (4), † Mutations, Natural Weapons (Servo Fist), Sturdy, Unnatural Strength, Unnatural Toughness. Armour: None (All 6) Weapons: Servo-Fist (1d10+10 I, Pen 6) and Chainblade (1d10+14 R; Pen 2; Tearing) or Decapitator Blades (2d10+12 R; Razor Sharp, Tearing, Unwieldy) or Power Scythes (1d10+18 E; Pen 6; Power Field, Unbalanced). Gear: Internal vox (to receive/relay instructions only). † Mutations: Each servitor has 2 of the following • Blood Substitution (Molten Metal): +10 T; Any injury to the mutant causes a vent of hot molten metal to spray on its melee attackers. The damage is 2d10 E, Pen 5. If the mutant is killed it explodes as Blast (5), spraying its blood in all directions. • Iron Hard Skin: What little flesh remains on the mutant has transmuted into a mesh of metallic scales. It gains Natural Armour (5). • Multiple Appendages: The mutant gains the Ambidextrous talent and the Multiple Arms Trait. These additional limbs are often equipped with implanted weapons as well. • Regeneration: The tainted flesh of the mutant knits itself together with unnatural speed. It gains Regeneration (5). • Scorpion Tail: A sharp-barbed tail dripping with caustic venom protrudes from the mutant’s back. It may be used to attack as a Reaction. Its profile is (1d10+5 R, Pen 2; Toxic, Unwieldy)
-
-134
 
 • Skeletal Form: A bony and macabre exoskeleton has formed around the mutant. It is lined with gristle and gore. This gives the mutant Natural Armour (2) and Fear (2). • Weapon-Beast: The corrupted tools built into the mutant’s flesh are imbued with a malice of their own and a desire to taste living flesh. The mutant has +20 WS.
 
@@ -3849,8 +3591,6 @@ The sympathisers are little different from the other slaves to the Irradial Forg
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Samech) (Int) +10, Common Lore (Technology) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (any one) (varies). Talents: Resistance (Heat). Armour: Protective Gear (4 All, –10 to Agility) or None. Weapons: Tool (1d10+1 I; Primitive, Unbalanced). Gear: Work clothes, cognomen, multi-tool, trade tools.
 
-135
-
 <!-- page 137 -->
 
 #### Myrlaine
@@ -3874,8 +3614,6 @@ The Black Engine is not a servitor nor is it daemon-possessed. Its only spirit i
 (18) (18) 38 — 65 65 10 15 25 50 ––
 
 Movement: 8/16/24/48 Wounds: 300 Skills: None. Talents: None. Traits: Armour Plating, Dark Sight, Fear (2), Improved Natural Weapons, Machine (5), Natural Weapons (Blades & Spikes), Phase, Size (Massive), Unnatural Speed, Unnatural † Strength (x3), Unnatural Toughness (x3), Unstoppable. Armour: None (All 7). Weapons: Ramming Blades & Spikes (1d10+18 R, Pen 5; Concussive, Tearing,); Crush (4d10+18 I, Pen 10, Concussive, Devastating). Gear: None. † Unstoppable: The Black Engine is a massive, pounding piece of metallic death. Its attacks cannot be Parried, only Dodged. Conversely, it cannot Dodge or Parry. Any target unfortunate enough to be in front of the Black Engine as it moves forward must pass a Challenging (+0) Agility Test to avoid it or suffer its Crush attack. The Black Engine cannot be Grappled nor slowed by any mortal force that does not destroy it.
-
-136
 
 #### the paragelle
 
@@ -3929,8 +3667,6 @@ The combination of chaotic energy, toxic chemicals, and the occasional escaped a
 
 Movement: 4/8/12/24 Wounds: 50 Skills: Awareness (Per), Climb (S), Dodge (Ag). Talents: Ambidextrous. † Traits: Bestial, Crawler, Grasping Tentacles, Multiple Arms, Natural Armour 1 (All), Size(Enormous), Sonar Sense, Unnatural Strength (x2). Armour: Thick Slimy Skin (All 1). Weapons: Grasping Tentacles (1d10+1 I; Pen 0, Flexible), Toothy Maw (1d10+10 R Pen 2). Gear: None. † Grasping Tentacles: This creature’s suckered tentacles are designed to entrap its prey and drag them to the beast’s maw. The toxic dweller may Grapple 1d5 opponents each Round, and may do so from up to 6 metres away. It gains +10 to Grapple Tests, which is cumulative with the effects of Snare.
 
-137
-
 <!-- page 139 -->
 
 #### fleShleSS MagoS
@@ -3944,8 +3680,6 @@ The high-ranking priests of the Vinculum Proselytes have completely abandoned th
 (10) (12) 45 55 50 65 15 55 45 45 ––
 
 Movement: 1/2/3/6 Wounds: 30 Skills: Ciphers (Apostate Machine Cult) (Int), Common Lore (Imperium, Machine Cult) (Int) +20, Dodge (Ag) +10, Forbidden Lore (Archeotech, Adeptus Mechanicus, Daemonology, Warp) (Int) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Cryptology, Occult) +20, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Techna- Lingua, Unholy Tongue) (Int) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Basic Weapon Training (Universal), Binary Chatter, Disturbing Voice, Electrical Succour, Electro Graft Use, Enhanced Bionic Frame, Fearless, Feedback Screech, Infused Knowledge, Logis Implant, Luminen Blast, Luminen Charge, Machinator Array, Mechadendrite Use (servo-arm), Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Paranoia, Rite of Fear, Swift Attack, Talented (Tech-Use). † Traits: All is Dust, Armour Plated, Fear (2), Machine (5), Mechanicus Implants, Strange Physiology, The Stuff of Nightmares, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: None (All 7). Weapons: Locke-Pattern Bolt Gun (90m; S/2/4; 1d10+5 X; Pen 4; Clip 24; Rld Full; Tearing); Omnissian Axe (2d10+16 R; pen 6; Power Field, Unbalanced), Hellpistol (35m; S/–/–; 1d10+4 E; Pen 7; Clip 40; Rld 2Full), Wickedly Clawed Servo-arm (2d10+16, Pen 10; +10 to Grapple Tests). Gear: Dark robes inscribed with blasphemous sigils, numerous fleshless cybernetics. † All is Dust: The Fleshless Magi are sentient spirits animating the mechanical remains of their heavily augmetic former bodies. This imparts the Traits Strange Physiology and The Stuff of Nightmares. In addition, the largely metaphysical nature of these beings makes them highly resistant to conventional injury. All damage with the I or R type is halved after reductions for Toughness and armour.
-
-138
 
 MagoS vayze For more information on Magos Vayze see page 6.
 
@@ -3985,8 +3719,6 @@ Floating on throbbing gas-bladders and writhing with venomous tendrils, this spe
 
 Movement: 6/12/18/36 Wounds: 36 Skills: Awareness (Per), Climb (S), Dodge (Ag) +10 Talents: Ambidextrous, Swift Attack. Traits: Dark Sight, Fear (3), Hoverer (6), Instinctive Behaviour (Feed), Multiple Arms, Natural Armour (Reinforced Chitin) †† (4), Spore Cloud, Unnatural Strength (x2), Unnatural † Toughness (x2), Toxic Miasma, Tyranid. Armour: Reinforced Chitin (All 6).
 
-139
-
 <!-- page 141 -->
 
 Weapons: Lash Whips (1d10+13 R; Pen 3, Flexible, Snare). Gear: None. † Toxic Miasma: The Venomthrope is an exceedingly toxic creature, its flesh and flailing tendrils dripping with the most virulent haemotoxins, neurotoxins, and deadly phage organisms. It counts as having the Toxic trait, but the damage is 2d10 ignoring Toughness and armour. The Toughness Test to resist the poison is Very Hard (–30). †† Spore Cloud: Additionally, the Venomthrope emits a thick and choking spore cloud from gas bladders and vents in its carapace that cause all non-Tyranid beings within 10m of the creature to suffer from the Toxic Miasma as well. This cloying vapour partially obscures the Venomthrope, imposing a –30 penalty to all shooting attacks made against it.
@@ -4002,8 +3734,6 @@ Dahzak’s psychic powers are tainted sorcery with similar effects to the Librar
 (12) (15) 55 58 65 50 53 60 55 65 45
 
 Movement: 6/12/18/36 Wounds: 32 Skills: Awareness (Per) +10, Ciphers (Chapter Runes) (Int) +10, Command (Fel) +20, Common Lore (Adeptus Astartes, Imperium) (Int) +20, Deceive (Fel) +20, Dodge (Ag) +20, Drive (Ground Vehicles, Skimmer), Forbidden Lore (Daemonology, Heresy, Psykers, Traitor Legions, Warp) (Int)+20, Interrogation (Fel) +10, Invocation (WP) +20, Literacy (Int) +20, Pilot (Spacecraft) (Ag), Psyniscience (Per) +20, Scholastic Lore (Cryptology, Occult) (Int) +20, Scrutiny (Per) +20, Security (Int), Silent Move (Ag), Speak Language (Low Gothic, High Gothic, Unholy Tongue) (Int). +20, Survival (Int), Tactics (Int) +10, Tracking (Int). Talents: Ambidextrous, Astartes Weapon Training, Bolter Drill, Die Hard, Favoured by the Warp, Fearless, Heightened Senses (Hearing, Sight), Hip Shooting, Improved Warp Sense, Infused Knowledge, Psy Rating (10), Warp Conduit, Warp Sense, Quick Draw, Rapid Reload, Resistance (Heat), Swift Attack, True Grit. Traits: Daemonic, Mark of Tzeentch, Size (Hulking), Touched by the Fates (3), Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Willpower (x2). †† Psychic Powers: Bolt of Change , Augury, Avenger, Compel, Divination, Force Dome, Lifting the Veil, Mind Wrack, Mind Worm, Possibility Shield, Smite, Psychometry, Reading, Veil of Time. Armour: Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8). † Weapons: Astartes Bolt Pistol w/ Inferno Bolts (30m; S/3/–; 2d10+5 X; Pen 10; Clip 14; Rld Full, Tearing, Volatile) Astartes Force Staff (1d10+23 I; Pen 11; Balanced, Special).
-
-140
 
 Gear: 2 Inferno bolt reloads † Inferno Bolts: These ritually inscribed bolt rounds writhe with sorcerous energy. A bolt weapon using Inferno bolts has a Pen 10 and the Volatile quality.
 
@@ -4133,8 +3863,6 @@ The Kill-team can come up with another approach by
 
 combining their abilities using the Assistance rules.
 
-141
-
 <!-- page 143 -->
 
 ## Appendix i: encounter circumstAnces Quick reference tAbles (cont.)
@@ -4159,8 +3887,6 @@ The Diode Chamber
 
 Dahzak has control of the corrupting power of the thaumagramm diodes.
 
-142
-
 Magi can change locations in 1 Round; Battle-Brothers need 2 to change locations. Any time a Magos and Battle-Brothers are in the same location, Test Opposed Concealment vs. AwarenessMagos must spend 3 Full Rounds and succeed on a Challenging (+0) Tech-Use Test to call for help.
 
 Obliterators begin at 1 less than the number of Space Marines. Increase number of Obliterators by 25% if the Battle- Brothers were not subtle. Increase number of Obliterators by 25% if the Battle- Brothers are not warded. Reduce the number of Obliterators by 25% if Arcus Dyre or the Alpha Legion assist. Reduce by 50% if both assist.
@@ -4184,8 +3910,6 @@ Writhing Corridor
 Transport Circle
 
 Control Device
-
-143
 
 <!-- page 145 -->
 

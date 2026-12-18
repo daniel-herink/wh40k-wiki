@@ -50,7 +50,7 @@
   {
    "table": 0,
    "row": 5,
-   "name": "Astartes Storm Bolter For additional weapons beyond standard issue†",
+   "name": "Astartes Storm Bolter",
    "kind": "weapon-ranged",
    "table_page": 10,
    "section": "Bolt Weapons",
@@ -221,7 +221,7 @@
   {
    "table": 1,
    "row": 12,
-   "name": "Auxiliary Grenade Launcher Varies with ammunition†††",
+   "name": "Auxiliary Grenade Launcher",
    "kind": "weapon-ranged",
    "table_page": 11,
    "section": "Launchers",
@@ -293,7 +293,7 @@
   {
    "table": 2,
    "row": 7,
-   "name": "Omnissian Axe (Astartes-Pattern)†",
+   "name": "Omnissian Axe (Astartes-Pattern)",
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Power Weapons",
@@ -356,7 +356,7 @@
   {
    "table": 2,
    "row": 14,
-   "name": "Improvised For additional weapons beyond standard issue†††",
+   "name": "Improvised",
    "kind": "weapon-melee",
    "table_page": 11,
    "section": "Other Melee Weapons",
@@ -491,7 +491,7 @@
   {
    "table": 3,
    "row": 14,
-   "name": "Vortex Grenade†",
+   "name": "Vortex Grenade",
    "kind": "weapon-ranged",
    "table_page": 12,
    "section": null,

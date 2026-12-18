@@ -1,8 +1,8 @@
 {
  "slug": "rt-hostileacquisitions",
  "pages": 147,
- "chars": 676906,
- "avg_chars": 4604,
+ "chars": 676360,
+ "avg_chars": 4601,
  "empty_pages": [
   1,
   113,
@@ -13,9 +13,10 @@
  "dup_dropped": 24281,
  "rotated_dropped": 42341,
  "table_dropped": 4681,
+ "running_dropped": 138,
  "tables_rendered": 15,
  "lig_joins": 6,
  "dup_ratio": 0.0352,
- "seconds": 51.3,
+ "seconds": 45.0,
  "error": null
 }

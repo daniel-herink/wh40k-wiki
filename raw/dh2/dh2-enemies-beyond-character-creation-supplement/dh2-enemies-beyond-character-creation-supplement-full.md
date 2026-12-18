@@ -149,8 +149,6 @@ Saint Lifer Fossil 81–90 (32+1d10) (40+2d10) (35+1d10)
 
 Saint Lifer Fossil 91–100 (32+1d10) (40+2d10) (35+1d10)
 
-3 Enemies Beyond Character Creation Supplement
-
 <!-- page 4 -->
 
 ### Colouration
@@ -233,8 +231,6 @@ Nervous 91–96 Odd Odour Watery Eyes Tic
 
 97–100 Roll twice on the chart, applying both results
 
-4 Enemies Beyond Character Creation Supplement
-
 <!-- page 5 -->
 
 ### Home World Superstitions
@@ -264,8 +260,6 @@ Never Forget: Those who forget the past might repeat it, but those who cannot fo
 Pressing Throngs: There are few hells worse than those that come from being surrounded by maddening crowds. Find 81–90 solace in solitude instead, for in the end we are all alone save for the Emperor’s grace.
 
 Persistent Dreams: The fantasies of sleep can make the night pass more easily, but dreams that refuse to fade away in 91–100 waking hours only reinforce the horrid nature of life. Better to forget your dreams and live in the world around you.
-
-5 Enemies Beyond Character Creation Supplement
 
 <!-- page 6 -->
 
@@ -316,8 +310,6 @@ Observe the Others: The greatest dangers can be those around you, even those you
 Sanctity of the Meal: Sustenance is essential for survival, so any opportunity to safely gather and eat together should 81–90 be grasped and cherished. Every meal could be your last, so give thanks to the Emperor for both food and friendship.
 
 Paranoia is Not Enough: Anything, at any moment, could be the cause of your death. Always check your gear before 91–100 travel, double-check your weaponry before combat, and triple-check your so-called allies before turning your back.
-
-6 Enemies Beyond Character Creation Supplement
 
 <!-- page 7 -->
 
@@ -371,8 +363,6 @@ d100 Roll Daemon World Penal Colony Quarantine World
 
 96–100 Hand-Carved Wooden Aquila Expired Handmeal Brick Acid-Burned Hat
 
-7 Enemies Beyond Character Creation Supplement
-
 <!-- page 8 -->
 
 ### Background Mementos
@@ -422,8 +412,6 @@ d100 Roll Exorcised
 91–95 Broken Metal Lock
 
 96–100 Cracked Aquila
-
-8
 
 ### Perfect Reflection
 

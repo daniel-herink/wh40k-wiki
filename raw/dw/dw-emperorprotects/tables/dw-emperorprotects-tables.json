@@ -30,7 +30,7 @@
       "Clip": "–",
       "Rld": "N/A",
       "Special": "–",
-      "Wt": "2"
+      "Wt": "2 kg"
      },
      "section": null,
      "y": 642.5
@@ -46,7 +46,7 @@
       "Clip": "–",
       "Rld": "N/A",
       "Special": "Primitive, Special*",
-      "Wt": "3"
+      "Wt": "3 kg"
      },
      "section": null,
      "y": 655.0
@@ -62,7 +62,7 @@
       "Clip": "–",
       "Rld": "N/A",
       "Special": "–",
-      "Wt": "1"
+      "Wt": "1 kg"
      },
      "section": null,
      "y": 667.0
@@ -78,7 +78,7 @@
       "Clip": "–",
       "Rld": "N/A",
       "Special": "Primitive, Balanced",
-      "Wt": "2"
+      "Wt": "2 kg"
      },
      "section": null,
      "y": 679.5
@@ -94,7 +94,7 @@
       "Clip": "1",
       "Rld": "1/2",
       "Special": "Primitive",
-      "Wt": "4"
+      "Wt": "4 kg"
      },
      "section": null,
      "y": 692.0
@@ -113,9 +113,7 @@
     538.9
    ],
    "y": 630.0,
-   "footnotes": [
-    "*A gyrblade does an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of"
-   ],
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 90.0,
     "x1": 603.8,
@@ -148,7 +146,7 @@
       "Dam": "1d10+1 E",
       "Pen": "12",
       "Special": "Shocking, Special†",
-      "Wt": "4"
+      "Wt": "4 kg"
      },
      "section": null,
      "y": 699.5
@@ -163,6 +161,10 @@
     498.5
    ],
    "y": 687.0,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "† These energy prods are specially attuned to the strange alloys of the Black Engine. If the murderous machine is struck by an energy prod, it automatically"
+   ],
    "zone": {
     "x0": 91.4,
     "x1": 603.8,
@@ -200,7 +202,7 @@
       "Clip": "200† 2 Full†",
       "Rld": "",
       "Special": "Tearing",
-      "Wt": "70"
+      "Wt": "70 kg"
      },
      "section": "SaMeCh pattern weaponS",
      "y": 151.5
@@ -216,7 +218,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "",
-      "Wt": "40"
+      "Wt": "40 kg"
      },
      "section": "SaMeCh pattern weaponS",
      "y": 175.0
@@ -235,6 +237,7 @@
     538.0
    ],
    "y": 134.0,
+   "wt_unit_in_header": true,
    "footnotes": [
     "†Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively",
     "††Using Krak Missiles"

@@ -1,15 +1,18 @@
 {
  "slug": "rt-converted-dark-heresy-psychic-powers",
  "pages": 13,
- "chars": 47608,
- "avg_chars": 3662,
+ "chars": 47565,
+ "avg_chars": 3658,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 46387,
  "dup_dropped": 0,
  "rotated_dropped": 221,
+ "table_dropped": 0,
+ "running_dropped": 13,
+ "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 4.2,
+ "seconds": 2.5,
  "error": null
 }

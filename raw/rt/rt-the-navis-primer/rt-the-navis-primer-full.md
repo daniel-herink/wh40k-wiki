@@ -1585,8 +1585,6 @@ Kaboom!: The Weirdboy’s head detonates with a lo ud boo m and a small gr een m
 
 ‘Ead A’splode!: The Weirdboy’s head explodes wi th the force of the ps ychic energy surging within his skull. The Weirdboy is slain instantly and all other Greenskins within 10m must immediately pass a Challenging (+0) Toughness Test or suffer the same fate. The Weirdboy’s headless corpse (and any other Ork corpses) continue to mill around at random for 1d5 Rounds.
 
-100
-
 &*
 
 <!-- page 61 -->
@@ -2522,8 +2520,6 @@ Anticlimactic Fizzle! The Waaagh! manifests as a nothing more than a shower of s
 1–5
 
 Waaagh! Overload! Choose any other result from this table and roll once on Table 3–3: ‘Eadbang (see page 59) after it resolves!
-
-100
 
 <!-- page 106 -->
 

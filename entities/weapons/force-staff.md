@@ -55,4 +55,5 @@ _Source: DH2 Core Rulebook, p. 161_
 
 ## Table notes
 
+- † Requires two hands to use. (DH1 The Inquisitor's Handbook, p. 189)
 - † Weapon is Two-Handed (DH2 Core Rulebook, p. 160)

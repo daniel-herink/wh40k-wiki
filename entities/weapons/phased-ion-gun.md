@@ -27,6 +27,12 @@ Phased ion guns represent an attempt to downscale the vehiclemounted ion cannon 
 
 _Source: RT taucharacterguide, p. 37_
 
+### Rogue Trader
+
+This weapon represents an attempt to downscale the vehicle-mounted Ion Cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These double-barrelled guns are usually underslung from the XV9’s arms, and can be extremely deadly against armoured infantry and vehicles alike.
+
+_Source: RT Twilight Crusade, p. 93_
+
 ## Table notes
 
 - †See the Tau NPC’s sidebar on page 112. (RT Twilight Crusade, p. 93)

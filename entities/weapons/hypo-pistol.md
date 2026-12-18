@@ -28,3 +28,7 @@ _No description in source._
 ## Category notes
 
 **Exotics** (DH1 The Inquisitor's Handbook, p. 111): “Rest you well my pretty one, and keep you safe the long night through. Stray you not from the light, to crooked stair and darkened door, For the Sleepers wait there empty eyed, my child, With a clockwork kiss to still your heart.” — Lullaby fragment translated from the local dialect, Hive Gloriana, Solomon.
+
+## Table notes
+
+- † On a successful hit with a hypo pistol, roll for Damage as normal. Any Damage in excess of the target’s TB and AP is reduced to 1. (DH1 The Inquisitor's Handbook, p. 121)

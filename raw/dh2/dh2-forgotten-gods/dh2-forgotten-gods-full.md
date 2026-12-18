@@ -15,7 +15,7 @@ body_font_size: 10.0
 
 <!-- page 2 -->
 
-1
+
 
 <!-- page 3 -->
 
@@ -121,13 +121,7 @@ www.FantasyFlightGames.com
 
 <!-- page 4 -->
 
-
-
 ## Contents
-
-
-
-3
 
 <!-- page 5 -->
 
@@ -152,8 +146,6 @@ L
 The first visions had started when their vessel departed Aquila. Oddsight had surrounded her; she could see gigantic structures, bigger than the cathedrals from her childhood. Nonhuman shapes lived in the structures, worshipping deities so powerful that reality bled. And they were all...old. Ancient. Stars had ignited and died since then. She often had to push hard to get these to fade away.
 
 Nothing could be seen now but shadows of something ratlike scuttling away at the end of the hall. Satisfied, she pulled up the rolled layers of featureless synthskin along her neck to form
-
-4
 
 her false face and held a small metallic disc to the door’s scanner. There was a long delay, and just before Lewin began to seriously worry, the heavy door slid apart in a grinding moan.
 
@@ -257,8 +249,6 @@ however, he gains 1d5 Insanity Points.
 
 The Trade Sable is an organisation of smugglers and their ilk who dealer in the forbidden, from dismal texts to xenos relics. These goods are far more than simply illegal; they are heretical and accursed. Sable Traders, therefore, are a merciless and wicked lot, perfectly content to see worlds engulfed in the fires of perdition, so long as they receive their payment. The events of Forgotten Gods concern themselves specifically with the trade of ancient xenos artefacts unearthed beneath the countless cemeteries on Thaur. For years, these objects have trickled out from Thaur to be dispersed across the sector. In particular, the dissolute nobles and heretical covens of Desoleum have frequently acquired these artefacts, as the massive amounts of interstellar commerce between the two worlds make it a prime hub for smuggling.
 
-7 Chapter I: Standing in the Shadow
-
 <!-- page 9 -->
 
 While its activities require members to operate throughout Askellon, the Trade Sable is based on Desoleum, which acts as a hub for nearly all of its business. It is one of many groups involved in the sector’s so-called Faceless Trade—a loosely-affiliated network of smuggling organisations who move proscribed objects such as xenos devices and Warp-tainted artefacts. The Faceless Trade is a step beyond smugglers of arms, chems, or other wares that contravene Imperial law—it deals in the objects that damn souls and bring entire worlds crashing down in heresy.
@@ -272,8 +262,6 @@ More information about the Callers of Sorrow can be found in Chapter XII: NPCs a
 ### In the Name of the Immortal Emperor...
 
 Forgotten Gods assumes that the Player Characters comprise a warband operating under orders from an Inquisitor. However, it is possible that the warband is in fact led by a Player Character Inquisitor. In this case, the GM might wish to make certain adjustments to the adventure to reflect the presence of an Inquisitor within the warband. Though an Inquisitor holds ultimate power, the realities of Imperial power structures and the burden of his duty should be enough to deter him from the most extreme actions. Often, all it takes is for the GM to ask “Are you sure that’s what you want to do?” to sway a player away from a decision that abuses his power or could derail the adventure.
-
-8 Chapter I: Standing in the Shadow
 
 ### (Un)Familiar
 
@@ -319,10 +307,6 @@ If Nils is not already known to the Acolytes, they can instead receive a briefin
 
 If Oath-Captain Nils is dead or otherwise unavailable due to the events of Desolation of the Dead, the GM should substitute the newly promoted Oath-Captain Baltazar Wei. Wei uses the same profile as Oath-Captain Nils, but the GM should play up his unfamiliarity with the Acolytes (either as a positive or negative effect) as he did not participate in their earlier shared adventure with Nils.
 
-9
-
-Chapter I: Standing in the Shadow
-
 <!-- page 11 -->
 
 ### Bodies and Questions
@@ -354,8 +338,6 @@ What happens next is up to the Acolytes. Oath-Captain Nils and Sanctionary Kleyn
 #### Alien Keys
 
 If any of the Acolytes are carrying a xenos artefact such as the mummified hand or black orb from Dark Pursuits, or Ferrue Fayne’s artefact from Desolation of the Dead, the object reacts to the lingering traces of the artefacts which the smugglers took from the warehouse. These reactions are subtle, and unless the Acolytes think to examine the artefacts in their possession, call for an Challenging (+0) Awareness test to determine if the Acolytes notice. If the desiccated alien hand is present, it twitches slightly,
-
-10 Chapter I: Standing in the Shadow
 
 <!-- page 12 -->
 
@@ -393,8 +375,6 @@ Once the Acolytes finish examining the crime scene, they should have several pot
 
 It should be clear to the Acolytes that at least one person survived the fight, and that this person can provide answers. It should also be clear that xenos artefacts were a factor in the fight. If the Acolytes decide to contact their Inquisitor, he can tell them that the trade of xenos materials in Hive Desoleum is a dire problem, and tracing the artefacts here should be their top priority.
 
-11 Chapter I: Standing in the Shadow
-
 <!-- page 13 -->
 
 ### The Mortuarium
@@ -424,8 +404,6 @@ The smugglers had the following gear: two laspistols, one autopistol, two lasgun
 Before beginning the autopsy, Tomas dons a respirator and goggles, offering the same to the Acolytes. Immediately upon pulling back the shroud to reveal the corpse, Tomas notes that the degree of the body’s decay is inconsistent with the elapsed time since death, pointing out several facets of advanced putrefaction. Acolytes with any ranks in the Medicae skill can see this as well, without a test required. The apparent cause of death is readily identifiable as burnt las-wounds in the corpse’s chest. Also of note is a strange set of disturbing growths on the corpse’s upper torso, consisting of three rounded buboes in a triangular formation similar to the talisman described above.
 
 As Tomas concludes his initial observations, he picks up an auto-saw and begins to open the body’s chest cavity. Immediately upon slicing into the dead cultist’s flesh, a host of wriggling maggots spill out, prompting the Sanctionary-Medicae to jump in surprise. Before Tomas can recover his wits, the corpse’s eyes open and it bolts upright, immediately attacking the closest person— most likely the Sanctionary-Medicae. All characters who witness the sight of the maggot-filled corpse springing to life must test against Fear (1). To represent the “corpse,” use the Necrophage profile on page 408 of the Dark Heresy Core Rulebook. The mutant
-
-12 Chapter I: Standing in the Shadow
 
 <!-- page 14 -->
 
@@ -479,8 +457,6 @@ Acolytes try an unexpected approach, take a moment to consider its feasibility.
 
 This is not to say that things should be too easy, and if the players insist on a course of action with no potential for success, GMs should not feel compelled to stretch the bounds of reason to make sure the next clue falls into the Acolytes’ lap. However, even if the Acolytes go wildly off-course, there are ways to keep the adventure’s plot moving.
 
-13 Chapter I: Standing in the Shadow
-
 <!-- page 15 -->
 
 The simplest is to have the Acolytes attacked by a group of cultists of the Callers of Sorrow (see Unexpected Callers on page 19). Similarly, if the Acolytes’ investigation seems to be going nowhere, that is the perfect time for Vornas Crimson to appear and offer his services, particularly if the they have previously met him in the events of Desolation of the Dead.
@@ -500,8 +476,6 @@ During their examination of the crime scene, the Acolytes might have discovered 
 The xenos artefacts originating on Thaur share a deep connection, drawn together by the invisible skeins of the Warp and reacting visibly in the presence of one another. This is easier for the Acolytes to discover if they already possess one or more artefacts from the earlier adventures. However, even if they did encounter related artefacts previously, it does not necessarily follow that they currently have the objects in their possession, or kept them at all. Particularly for those Acolytes of a more puritanical bent, the obvious thing to do with such artefacts is simply to destroy them. If the Acolytes did choose to leave the artefacts intact, or were unable to destroy them, they might be in a secure—and inconvenient— location. However, if the Acolytes do possess one or more of the artefacts, including the fragment that Oath-Captain Nils recovered from the scene, they can use the connection between the artefacts to track those in the possession of the fleeing smugglers. Doing so is laborious work, requiring a great deal of patience; an Acolyte must move slowly, carefully observing the artefact’s reactions. If the effect intensifies, he is on the right track, and must continue moving to see if the reaction increases, subsides, or remains constant. Thus, the Acolytes are better served by using this method in conjunction with another, referencing their artefact to confirm that they are on the right track.
 
 If the Acolytes do choose to use this approach as their primary method of tracking, the GM should call for occasional tests, with degrees of success determining if the Acolytes progress swiftly or waste a great deal of time with constant ineffectual course corrections. There are a few possibilities for which skill to use, depending on how the players describe their approach. It is even possible that Acolytes might trade off, each using a different method and corresponding skill. The Acolytes could use Navigate to stay on course, Logic to determine the most likely location, Psyniscience to detect the artefacts, or another appropriate skill at the GM’s discretion. The base difficulty for such a test is Ordinary (+10), and the Acolytes suffer a cumulative –10 penalty to the test
-
-14 Chapter I: Standing in the Shadow
 
 <!-- page 16 -->
 
@@ -530,8 +504,6 @@ Even if the warband does not seek to contact the smugglers directly, an Acolyte 
 The Acolytes might wish to seek out witnesses to the fight or its aftermath, and this is certainly a legitimate approach. No witnesses have come forward in the aftermath of the event, so it is up to the Acolytes to find them. The inhabitants of the Gallowsway and surrounding environs know better than to intrude into matters that are not their concern, and this philosophy extends to crimes, including violence and murder. Most denizens of the region are aware of the numerous gangs that from time to time pass through their shanty-like hovels. Knowledge of cults, such as those within the Callers of Sorrow, is less widespread. Imperial citizens are taught from birth to refrain from asking questions, and so tend to look at their feet and simply ignore the mysterious goings-on around them. They are also taught to report signs of unorthodox behaviour and heresy, but such desires often take second place to that of survival. Ultimately, what this means is that very few inhabitants of the Gallowsway are likely to even know of the cult’s existence, unless they are directly involved in the Callers of Sorrow themselves. They might have heard rumours and whispers, which they most likely try to place out of mind, lest such knowledge lead to their own downfall.
 
 Even in a desolate place like the Gallowsway, Hive Desoleum is crowded. Between street dregs, workers passing by, and nearby habs, hundreds or more citizens were close enough to hear sounds of gunfire or to see suspects fleeing the scene. Most assumed that what they heard or witnessed was just another gang fight, and therefore was none of their business; reporting it to the Sanctionaries could only mean trouble for themselves and their kin. However, such an event provides a spot of excitement in an otherwise bleak day like so many others, so it becomes the talk of the day in obscura dens and taverns. Acolytes who hit the streets to pick up rumours are sure to find some, though whether they are accurate is another question.
-
-15 Chapter I: Standing in the Shadow
 
 <!-- page 17 -->
 
@@ -573,8 +545,6 @@ If the Acolytes achieve additional degrees of success on the test, they can obta
 
 If the PCs fail a test by three degrees or more, they might have attracted attention. Make a Subtlety test; on a failure, the Acolytes are soon approached by representatives of either the Callers or one of the local gangs, depending on what kind of questions they were asking. See Unexpected Callers on page 19.
 
-16 Chapter I: Standing in the Shadow
-
 <!-- page 18 -->
 
 #### Cutting a Deal
@@ -607,8 +577,6 @@ If pressed for a name, the dreg identifies himself as “Krumb” (see page 43).
 
 Krumb knows much more than he possibly should; he knows about the mortal conflict between the smugglers and the cult, and that the Acolytes are hunting the survivors. He also knows about the involvement of the xenos artefacts. Krumb even knows that the smugglers’ intended destination is Lift-Plat Delta-3-9-9 (see page 20). He would prefer for the Acolytes to discover this on their own, though, and only reveals this if they are truly floundering (of course, he realises they are also unlikely to believe him).
 
-17 Chapter I: Standing in the Shadow
-
 <!-- page 19 -->
 
 Krumb extends whatever support he can, but he requests that the Acolytes take a small unadorned ring with them when they leave, and deposit it on a specific landing pad at Port Gyre. The ring yields none of its secrets to the Acolytes no matter what they attempt, and should they abandon it or keep it, nothing will happen to them—for the time being. The exact nature of this ring, and the consequences for keeping it or discarding it are left to the Game Master’s discretion.
@@ -638,8 +606,6 @@ If the players seem unsure of what to do, the GM could recommend skill tests, su
 ### Casualties of the Shadow War
 
 If Vornas Crimson is dead or otherwise unavailable after the events of Desolation of the Dead, the GM should substitute his replacement in the Red Walk leadership, Doran Kaltro. Kaltro uses the same profile as a Red Walk lieutenant, but wields the bolt pistol and power sword of his predecessor. See page 44 for more on Kalto.
-
-18 Chapter I: Standing in the Shadow
 
 <!-- page 20 -->
 
@@ -693,10 +659,6 @@ removing the Sable Traders who
 
 have been such a thorn in his side. It is for this reason that Tormus has both held back his full power in his war with Vornas Crimson, and purposefully fed Crimson the information about the Trade Sable. Tormus hopes that the Acolytes will be in contact with Crimson and act on this intelligence. Of course, Tormus holds no illusions about the danger the Acolytes pose, and plans to deal with them should they succeed in halting the smugglers.
 
-19
-
-Chapter I: Standing in the Shadow
-
 <!-- page 21 -->
 
 Not all of the cultists are privy to his plots and strategies, however. One such group, ignorant of their master’s plans, seeks vengeance for Ferrue Fayne’s demise. Once the Acolytes’ investigation is well underway, the GM should make a Subtlety test. If the warband fails this test, it indicates that the cultists have learned of the Acolytes’ presence in the vicinity of the Gallowsway, and they move to strike at them. At an appropriate point during the Acolytes’ investigation between major encounters, these cultists attempt to ambush the Acolytes. The group consists of two Strain Infectors and one Strain Initiate per PC (see pages 406-407 of the Dark Heresy Core Rulebook), a number that the GM can adjust to fit his Acolytes’ combat ability using the threat threshold rules.
@@ -721,8 +683,6 @@ When the Acolytes come into view of the lift, approximately 50 metres ahead, the
 
 In addition to Tyrnel (see page 53), the group includes two Trade Sable Smugglers and two Trade Sable Adherents. One of the Smugglers is clutching his left arm to his chest, while one of the Adherents is pale with a growing crimson stain on his tunic.
 
-20 Chapter I: Standing in the Shadow
-
 <!-- page 22 -->
 
 If the PCs choose to continue following the smugglers without revealing their presence, they can conceal themselves and wait until the smugglers ascend using the lift. This approach does cost a good deal of time, though, due to the lift’s slow speed. The smugglers are wary for signs of pursuers, and at least once during the wait for the lift, the GM should roll an Opposed Challenging (+0) Awareness test for the smugglers against the Stealth of the Acolytes. Acolytes could attempt to approach the smugglers and calmly board the lift alongside them. In order for this plan to have any hope of success, the Acolytes must have been extraordinarily subtle up to this point. If the smugglers have any suspicion that they are being followed, they refuse to share the lift and draw their weapons if the would-be passengers press the point. Of course, the Acolytes could decide to attack the smugglers or order them to surrender. Tyrnel has no thought of surrendering and chooses to fight to the death, although this is not necessarily true of the other smugglers. If the players do not immediately decide on a course of action, ratchet up the tension by describing the sounds of machinery and the sight of the platform slowly lowering from the darkness above. See page 53 for the Trade Sable Adherent profile, and use the Skulker profile from page 388 of the Dark Heresy Core Rulebook for the Trade Sable Smugglers.
@@ -744,8 +704,6 @@ Acolytes exposed to Lans Guljian’s dark orb in Dark Pursuits are probably fami
 Once one of the Acolytes has carried any of these items for a few hours—even if it is stored in a pack—the character experiences a brief but incredibly vivid vision. Like a waking dream, he sees impossible scenes of a vast and barren alien landscape studded with cyclopean obelisks. In game terms, the experience requires any Acolyte involved to test against Fear (1). For increased effect, have this occur at an inopportune time, such as while questioning an NPC or even when engaged in combat. This experience repeats at irregular intervals, perhaps hours or days apart. Handing the orb over to another Acolyte is not enough to end the visions, which continue so long as the character remains in regular proximity to the artefact.
 
 When a psyker first comes into close proximity with any of these artefacts, he must attempt a Routine (+20) Psyniscience test; if he is touching the artefact, it becomes Easy (+30). If he succeeds, he senses the stink of the Warp clinging to the object. If the psyker has training in the Forbidden Lore (Daemonology) skill, he automatically realises a daemonic presence lingering around the artefact, but that there is something else, too, which he cannot identify. If the psyker succeeds with three or more degrees of success on the test, he immediately experiences a vision as described above.
-
-21 Chapter I: Standing in the Shadow
 
 <!-- page 23 -->
 
@@ -770,8 +728,6 @@ Whether the Acolytes are continuing to pursue the smugglers or following their m
 After overcoming these obstacles, the Acolytes eventually reach the smugglers’ camp, situated atop a roiling lake of acid. Again, the PCs must decide whether to observe and follow their enemies, or visit harsh retribution upon them without delay.
 
 These encounters are partially modular; the Acolytes can avoid some by being clever, and the GM might choose not to use others at his discretion. Depending on the players’ actions and the GM’s judgement, some can be avoided or simply left out. If the GM and players prefer, this section can be handled narratively, becoming a simple affair to follow the smugglers. On the other hand, if the players are enjoying the excitement and challenge of the wastes, this section of the adventure could encompass a great deal of play time. The GM could even place the smugglers’ camp further from the hive, requiring a longer journey of several days to reach. This situation could require the Acolytes to ration food and drink, and set up nightly encampments, complete with watch shifts to ensure they are not caught unawares by nomad raiders or wild animals. Before making such a decision, the GM should consider the fitness and health of the Acolyte. After all, even after they engage any foes here, they must still contend with the smuggler encampments—the greatest challenge yet.
-
-22 Chapter I: Standing in the Shadow
 
 <!-- page 24 -->
 
@@ -801,8 +757,6 @@ This is a good decision, as travelling the wastes on foot is an exhausting endea
 
 If the Acolytes are not confident in their ability to operate a vehicle or simply want to free up their own attention for weightier matters, a pilot is available in the form of “Captain” D’layne Travers. If the Acolytes inquire as to a driver for hire, Travers comes highly recommended for his track record, though with warnings of his personal eccentricities. Alternatively, he could approach the Acolytes while they are surveying their options and possibly gathering provisions and water for the desert travel.
 
-23 Chapter I: Standing in the Shadow
-
 <!-- page 25 -->
 
 Travers has a Clever Personality and a Disposition of 65 when dealing with prospective clients; his complete profile is on page 46. One of Travers’ favourite approaches is to wait until potential customers stop to look at his gaudy and outlandishly customised vehicle, the Sand Lynx, at which point he approaches them gregariously, praising their appreciation for his vehicle and noting its speed and other fine traits. Indeed, the heavily-modified black-and-yellow Hectin autocarriage (see page 46) does have a reputation for speed and reliability throughout the surrounding environs; this can be discovered via an Ordinary (+10) Inquiry test from asking others in this area.
@@ -827,8 +781,6 @@ Faster vehicles add a bonus to this test. Compare the Cruising Speeds of the veh
 
 High-speed chases are usually anything but safe. Besides exchanges of gunfire (which should take place following normal combat and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making Operate tests during a highspeed chase, any result of 99–100 means that the vehicle flips out of control or crashes into an obstacle and explodes (see the 10+ result on Table 7–34: Hull Critical Hit Effects, page 259 of the Dark Heresy Core Rulebook). The “danger zone” can be increased depending on the circumstances of the chase. Chases along a crowded habways may mean that crashes occur on a result of 97–100, while chases proceeding against traffic may modify that to 92–100. As always, the GM is the final arbiter in such matters.
 
-24 Chapter I: Standing in the Shadow
-
 <!-- page 26 -->
 
 ### Optional Encounter: Live-Fire
@@ -848,8 +800,6 @@ As the Acolytes try to explain the situation, Horne belligerently interrupts the
 Oath-magister Hiethen Prass is overseeing the training from his own command Chimera tank approximately 5 kilometres away, and the Acolytes are unlikely to come face-to-face with him unless they make a particular effort to do so. However, any of the assembled platoons can contact the Oath-magister using the heavy, backpack-mounted voxcaster carried by each vox operator. Prass is unwilling to suspend operations for the safety of ordinary citizens, and only by exerting their Influence can the Acolytes make the proud officer budge.
 
 Enterprising PCs might attempt commandeering or capturing a Taurox (see page 46) for their own use; this could result in an interesting trip if none of the Acolytes are skilled in operating one. If one of the Oathsmen Troopers accompanies the warband to act as driver, use the profile from page 394 of the Dark Heresy Core Rulebook as needed for him. Prass is quite upset if one of his vehicles is taken however, no matter the reasons, and orders artillery barrages “accidentally” in their path. This should only slow the Acolytes’ pursuit of the smugglers, but should damage their vehicle enough to prevent it from being used to easily overpower any future threats.
-
-25 Chapter I: Standing in the Shadow
 
 <!-- page 27 -->
 
@@ -875,8 +825,6 @@ One item in particular which the GM might wish to have amongst Trels’ offering
 
 More important than his merchandise is the information Trels can offer the Acolytes, should they provide adequate recompense. Information is a resource, after all, and no good merchant gives a resource away for free. If the Acolytes are still in pursuit of the smugglers, then they could rightly surmise that Trels, coming from the opposite direction, must have already passed the smugglers. In addition to confirming that he did pass them, he can offer additional information about the smugglers’ current status based on what, if any, deals they struck or attempted. This is left to the GM’s discretion, and depends entirely on the events of the adventure thus far. If the smugglers have suffered considerable damage at the hands of the Acolytes, they are likely in desperate need of medical supplies. It is even possible that, if the smugglers suspected they were being followed, they left a message or threat to be passed along.
 
-26 Chapter I: Standing in the Shadow
-
 <!-- page 28 -->
 
 Trels can also offer general advice and information about the wastes and potential hazards. The GM can use Trels’s cryptic messages to foreshadow other encounters during this section of the adventure. He can offer advice on surviving a glass storm, perhaps with the warning that one is soon coming (he can feel it in his bad knee), or caution the Acolytes of raiders in the area, even mentioning Frohrn the Slayer by name. He displays a Submissive Personality with a Disposition of 65 where needed.
@@ -896,8 +844,6 @@ Even if he is successful, the sloped dunes and rocks on the sides of the roadway
 Finally, if he wishes to make this encounter even more challenging for the Acolytes, the GM can employ the Kreaytex’s signature tactic of digging a pit trap. This is most plausible if the Acolytes have left the main roadway for any reason, although, because even the primary road on which the Acolytes are travelling is little more than compacted sand, it is possible the creature chose to prepare its trap on the road, or just off to the side. In either case, noticing the pit requires a Hard (–20) Awareness test, with an additional –20 penalty for a character mounted on a swiftlymoving vehicle or if attempted at night. Raiders
 
 The wastes are dangerous for a multitude of reasons, as the Acolytes doubtless have come to realise by now. Perhaps the most dangerous aspect of the wastes surrounding Hive Desoleum is the band of nomads led by Frohrn the Slayer. Though perhaps not the most powerful or influential warlord to be found in the wastes covering Desoleum, Frohrn is certainly one of the most successful within this area. From his station atop his heavily-converted Viator, Frohrn leads his band of barbaric raiders known as the Gwydrae in search of prey and plunder.
-
-27 Chapter I: Standing in the Shadow
 
 <!-- page 29 -->
 
@@ -945,8 +891,6 @@ odds. Miraculously, however,
 
 help is coming, as if sent by the Emperor Himself.
 
-28 Chapter I: Standing in the Shadow
-
 <!-- page 30 -->
 
 #### Divine Retribution
@@ -966,8 +910,6 @@ If he succeeds and realises the Acolytes are being deceptive, he assumes the wor
 Should they choose, the Acolytes could convince D’Harn to accompany them in their mission, for the firebrand is always ready to strike against the heretics that pollute his would-be flocks. If the Acolytes are injured, D’Harn is carrying adequate medical supplies, which he graciously provides to the warband if the Acolytes have gained his trust.
 
 D’Harn has spent many months in the wastes, and in fact this is not his first mission to the areas surrounding the hive. If the Acolytes befriend him, or simply convince him of their dedication to the Emperor’s service, he can offer some advice and warnings about the surrounding locales. If the Acolytes request it and explain something of their business, D’Harn could even act as a guide, accompanying them through the wastes. After all, he is eager for any opportunity to cleanse the wastes of heretics.
-
-29 Chapter I: Standing in the Shadow
 
 <!-- page 31 -->
 
@@ -999,8 +941,6 @@ Under normal conditions, four guards patrol the walls at a time, two moving cloc
 
 There are roughly eighteen Sable Traders in the camp. These include those assigned to the watch (a rotating schedule, which all smugglers take at some time or another), but not including Tyrnel and the men accompanying him, or Golsken Hresk, the camp leader (see page 36). Four members of the Children of the Inheritance (see the sidebar on page 37) are also present. These numbers would be higher if a group had not recently left for Port Gyre with a stash of xenos artefacts. An Acolyte who surveys the camp’s layout can attempt an Ordinary (+10) Awareness test can determine these numbers, but requires three or more degrees of success to differentiate the Children from the smugglers.
 
-30 Chapter I: Standing in the Shadow
-
 <!-- page 32 -->
 
 ### Important Locations
@@ -1014,8 +954,6 @@ The following are the major elements of the camp. Some of the locations include 
 #### The Lake
 
 Surrounding the smugglers’ camp is a lake of acidic chemicals. Such lakes are common throughout the wastes; this one is a soup of noxious waters, further bolstered by ancient irradiated glass debris lying at the bottom. The liquid is highly acidic, and even passing nearby is dangerous for someone not wearing protective gear. A character within five metres of the lake’s surface must attempt an Ordinary (+10) Toughness test after three rounds and each round thereafter. On a failure, he suffers 1d5 Impact damage that ignores armour, and suffers 1 level of Fatigue. A character that comes into brief contact with the liquid, such as being splashed by it, suffers 1d10 Energy damage to that location with the Toxic (2) quality. A character submersed in the liquid suffers 1d5 hits dealing Energy damage to the body location as above but also with the Corrosive quality, representing the acid clinging to his body and continuing to dissolve.
-
-31 Chapter I: Standing in the Shadow
 
 <!-- page 33 -->
 
@@ -1038,8 +976,6 @@ A guard tower is built into the wall on the right side of the gate. This structu
 For members who must know more information, it is common for a group to take additional precautions to ensure that they do not reveal it should they be captured by the enemy. After all, losing an important leader is a harmful enough blow without his loose lips bringing down the rest of the organisation. There are a number of methods that a group might employ, depending on its resources, modus operandi, beliefs, and purpose. The GM should think about these various factors when dealing with a captive and the Acolytes’ interrogation of him. For instance, a group with access to powerful psykers might place a mental ward or branded hypnoath on its knowledgeable members, ensuring that they are unable to speak certain secrets even should they desire to. In the most extreme cases, such wards might trigger a cerebral haemorrhage when the bearer’s will is finally broken, or cast his soul from his body. Groups employing the services of hereteks might utilise similar tools, albeit of a technological nature. Volitor implants, meme-walls, and engrammic blocks can all similarly restrict access to the information in a person’s mind, and again, could feature a failsafe that is fatal.
 
 On a more mundane level, members might be trained or conditioned to end their own lives before divulging information. Poison pills are a time-honoured method, and st the technology of the 41 millennium offers a number of alterations on this age-old method, some of which can also prove harmful to others in the vicinity. These can include such things as mind-activated toxic glands, poison gas canisters concealed in false teeth, hidden micro-grenades, and chemsacs embedded in the individual’s flesh that flood him with frenzon, turning him into a rampaging killing machine and allowing him to either escape his bonds and overpower his captors—or die trying.
-
-32 Chapter I: Standing in the Shadow
 
 <!-- page 34 -->
 
@@ -1074,8 +1010,6 @@ There are six to eight smugglers in the barracks, cleaning and maintaining their
 Hresk keeps his quarters separate from the other Sable Traders, a perk that comes with his authority. The building that houses his office also houses his bunk in a separate room. His office includes several trunks and cabinets containing papers, cargo manifests, contracts, false shipping documents and identification, and other sundry documents. Hresk can usually be found here when he is not occupied with some matter of camp maintenance. A small portable generator sits outside this building, thrumming loudly and puffing out clouds of black smoke. In addition to glow-globes and a ventilation fan, the generator powers a portable cogitator and a vox-caster set up inside. The vox-caster is a military-grade model, taking up the entire surface of a worktable, and features encryption and a signal booster capable of reaching craft high in orbit. The cogitator rests on the surface of a desk, along with papers, a half-full bottle of cheap amasec, and a pitted drinking glass. The cogitator’s machine spirit only cooperates with authorised users; convincing it to yield data requires a Difficult (–10) Tech-Use test. It contains several documents pertaining to the recent shipment, including a message confirming that the smugglers have secured passage on a ship from Port Gyre, and the estimated departure date—today (see Handout 1: The Smuggler’s Note on page 42). Scattered throughout the documents are references to “the Inheritors,” with context indicating them either as customers or as partners in operations. Several messages discuss working with the Inheritors to attack the Mournful Song’s stores of “merchandise.”
 
 Among Hresk’s effects is a pict recorder with vid-caps of the exterior of the warehouse where the dead cultists and smugglers were found, as well as pictures of several other structures within the hive. Some of the images show robed figures coming or going, carrying chests or packages.
-
-33 Chapter I: Standing in the Shadow
 
 <!-- page 35 -->
 
@@ -1118,8 +1052,6 @@ Acolytes who search the medicae tent can find a medi-kit, drug supplies and inje
 The smugglers have constructed a small, crude prison, although this is rarely used as most captives are simply killed. Converted from a cargo trailer, steel bars divide the interior into two cells, separated by a small walkway from where the gaoler can open the gates or slip rations in. Only one of the cells is currently occupied, by a man with the tell-tale red robes and cybernetics of a Mechanicum adept.
 
 This is where the Acolytes find Tech-Priest Iyathson; see page 55 for his profile. Captured by the Sable Traders while following the trail of a missing technological relic, Iyathson is wounded and drained, mentally and physically. Nonetheless, he can be of some help to the Acolytes, as he is eager to see the smugglers brought to justice for their crimes against the Omnissiah. Upon first seeing the Acolytes, Iyathson is cautious and suspicious; he is Submissive and begins with a Disposition of 30. Increase this by +10 if a clear member of the Adeptus Mechanicus is with the warband. Similarly, any characters from an Adeptus Mechanicus background receive a +10 bonus to interaction tests with Iyathson.
-
-34 Chapter I: Standing in the Shadow
 
 <!-- page 36 -->
 
@@ -1179,8 +1111,6 @@ tests and the smugglers’ Scrutiny
 
 skills, as appropriate.
 
-35 Chapter I: Standing in the Shadow
-
 <!-- page 37 -->
 
 Acolytes with some knowledge of the Trade Sable could attempt to pass as members. This is difficult, but can potentially work if the Acolytes know enough and succeed at the requisite skill tests. One problem comes from the formalised facial scars with which Sable Traders identify themselves. The Acolytes could get around this by posing as apprentice traders, but they are unlikely to be admitted to the camp without at least one (apparent) fullfledged Sable Trader to vouch for them. If the Acolytes have not figured out the importance of the Sable Traders’ facial scars, this could prove their undoing, for even lowly apprentices have some knowledge of the scars, even if they lack a full understanding of the significance of a scar’s size, shape, and position. Acolytes skilled in Deceive and with the proper supplies (make-up, prosthetics, etc.) could attempt to recreate the scars on one or more of their number. Unless the Acolyte possesses an appropriate Forbidden Lore skill or Peer talent, or has a smuggler’s face available to study, this requires a successful Very Hard (–30) Awareness test if the character is to have any hope of accurately recreating the scars (assuming, of course, the Acolyte has seen and recognised a Sable Trader’s facial scars in the past).
@@ -1205,8 +1135,6 @@ If Jarrik Tyrnel made it back the camp alive, he can be found in Hresk’s prese
 
 It is during this part of the adventure that Acolyte should receive their first real inkling that another group is involved beyond the cultists under the Callers of Sorrow and the Trade Sable. The Acolytes should not learn the true nature of this third group or its full name—the Children of the Inheritance—although they can find some clues and come across the name “the Inheritors,” an informal shorthand that the Sable Traders often employ. For more obvious reasons, the smugglers also call them “bonefolk” when the cultists are out of earshot.
 
-36 Chapter I: Standing in the Shadow
-
 <!-- page 38 -->
 
 There are several ways the Acolytes could become aware of the Inheritors. The appearance of the cult’s section of the camp offers one clue. Whereas the rest is rather sparse and utilitarian, the Inheritors have decorated their area with elaborate sculptures and symbolic arrangements of bone. Even more obvious is the shrine contained within their makeshift temple. Combing through the records in Hresk’s office also turns up notes and documents referencing the smugglers’ employers. Simply observing the camp activities should also make clear that these strange, sombre individuals are not smugglers.
@@ -1228,8 +1156,6 @@ Over the millennia of their service the Eulogus Askelline has evolved and fractu
 The Children, known also simply as the Inheritors, believe that they worship a barely-understood xenos race that once called Thaur its home. The cult is utterly certain that humanity is an intruder upon the sacred dust of Thaur, and will, with the help of the Inheritors, be swept from the surface of the world when their long-dead xenos patrons return. The cult is certain that by gathering a vast collection of artefacts believed to have originated with their xenos forebears, and conducting a ritual they believe will cleanse the planet of all unbelievers, these ancient masters will return to claim Thaur, and transform the Children into members of this superior race.
 
 Much of the deeper belief system of the Children of the Inheritance is unknown to the Trade Sable and their other smuggler allies. However, it is well known that these true believers serve some dark and mysterious interest that is far removed from the Blessed Emperor, and so taint everything they do and everyone who helps them in their work. This knowledge is a constant source of unease to the uppermost members of the Trade Sable. The Children, through the raiding of the human tombs of Thaur, are blessed with nearly unlimited funds—just the thing to keep the smugglers happy enough to remain complacent and helpful.
-
-37 Chapter I: Standing in the Shadow
 
 <!-- page 39 -->
 
@@ -1261,8 +1187,6 @@ If the Acolytes have continued to covertly observe Tyrnel without revealing thei
 
 Port Gyre is the primary spaceport for the world of Desoleum, and for Hive Desoleum in particular. Shuttle and lighter traffic constantly streams between Gyre and Kappex Orbital in geosynchronous high anchor above, while dozens of Warp-capable interstellar craft sit silently in orbit or cradled in the docking arms of the spacestation for refuelling and resupply. Vacuum travel tubes branch off from the port, leading to Hive Desoleum and the other nearby hives. As the Acolytes near the port, they also discover a wide, paved road which leads from it out through the wastes, which might come as a surprise after their time spent on the unpaved roads that traverse most of the desolation outside the hives.
 
-38 Chapter I: Standing in the Shadow
-
 <!-- page 40 -->
 
 As the Acolytes approach Port Gyre, read or paraphrase the following aloud:
@@ -1292,8 +1216,6 @@ Port Gyre is a city unto itself, encompassing many cubic kilometres of landing p
 #### The Deep Tunnels
 
 Below the much-used service tunnels through which goods are offloaded and transported to the hive or a Port Gyre warehouse are the deep tunnels. These corridors are no longer used by any legitimate traders or workers, and are shunned even by most criminals and thieves. Large stretches of the deep tunnels are completely without power, and some areas are bone-chillingly cold, while others a mere few rooms away are blazing hot for no apparent cause. It is usually eerily quiet in the deep tunnels, save for the dripping of liquids. Water, fuel spills, waste runoff, and sewage from above seep down into the ill-lit depths, sometimes taking years to reach the bottom. In some areas, rivers of unidentifiable effluent cascade over tumbled ruins; in others, small lakes of promethium or brackish water lay dark and quiet.
-
-39 Chapter I: Standing in the Shadow
 
 <!-- page 41 -->
 
@@ -1331,8 +1253,6 @@ While traversing the deep tunnels, the Acolytes reach a vertical shaft ascending
 
 The Acolytes can reach the landing platforms atop Port Gyre with much less danger by using one of the large Long-Haul lift platforms. The work camps congregate close to the lifts, making it all but impossible to avoid them. Most of the camp inhabitants pay little interest to the Acolytes, however, assuming them to be just another group of travellers. After passing several lifts already in use—the Acolytes can see the elevators high above, rising into the sky or ponderously descending—they reach one just in time to board before it begins its ascent.
 
-40 Chapter I: Standing in the Shadow
-
 <!-- page 42 -->
 
 The platform is already crowded with labourers in heavy coveralls, wasters in sand-blasted robes, and itinerant merchants in gaudy dress. Several servo-skulls hover about the platform. Once the Acolytes are aboard, one of the port workers pulls a lever, and, with a hiss of steam and a series of loud grating and clanking sounds, the lift begins to move.
@@ -1353,8 +1273,6 @@ Omicron 7-2a is accessible from the loading tunnels. If the Acolytes came up thr
 
 If the Acolytes pursued Jarrik Tyrnel’s group to the platform, a confrontation is finally unavoidable. The shuttle is not anywhere near large enough for the Acolytes to enter without notice. When the Acolytes reach the platform, Jarrik (see page 53) is speaking with the shuttle’s pilot while his men board the shuttle. As soon as they detect the Acolytes, the smugglers open fire. Regardless of who shoots first, the pilot is alarmed, but he ducks down in his cockpit blister and takes no action until the fight is over. Alternatively, if the Acolytes are stealthy enough to board the craft without being detected, the fight could occur as the ship lifts off. The journey to the ship in orbit takes approximately fifteen minutes, so any combat should be done long before the craft reaches its destination shuttle bay. The shuttle’s cargo compartment is approximately 10 metres by 20 metres, and is crowded with shipping crates that shift somewhat alarmingly during ascent. Should the Acolytes pry them open, they find only Desoleum ration bars, fresh and still moist with foul organic paste.
 
-41 Chapter I: Standing in the Shadow
-
 <!-- page 43 -->
 
 ### Conclusion and Rewards
@@ -1374,8 +1292,6 @@ The wastelands of Desoleum are unforgiving, and not all Acolytes may have surviv
 We have secured p assage ab oard the ship, w hich is o nce again making its journ ey to the Inheritors ’ world. As usual, o ur arrang ements with th e cargo st eward are unknown to the ve ssel’s capt ain and t here will be no reco rd of our passage.
 
 Have Tyr nel and t he Inherit ors bring the mer chandise and meet us at Gyre pla tform Om icron-7- 2a. The shuttle is set to dep art before the next day is o ut, so ma ke sure th ey don’t waste tim e.
-
-42
 
 #### Adventure Seeds
 
@@ -1557,8 +1473,6 @@ In fact, to the very discerning eye, Krumb becomes a much deeper, more puzzling 
 
 If questioned about the crime scene, or in fact any of the Acolytes’ deeper suspicions, it quickly becomes apparent that not only does he pay careful attention to everything around him, but he is quite aware of the latest gossip and current events in the upper hive as well. Krumb is, himself, an agent—though who he is actually working for something the Acolytes should never discover. He might be a fellow Acolyte working for their Inquisitor, a deserter hiding from his masters amongst Gallowsway’s scum population, or anything the GM desires to best fit his campaign. Krumb could perhaps even appear in other adventures in a totally different guise, this time perhaps hindering the Acolytes under orders from those opposing their Inquisitor.
 
-43 Chapter I: Standing in the Shadow
-
 <!-- page 45 -->
 
 Krumb, Dreg Informant (Elite) 12
@@ -1706,8 +1620,6 @@ Skills: Athletics (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Un
 #### Red Walk Lieutenant
 
 No operation as extensive as the Red Walk can be successfully run by a single man. Vornas Crimson relies upon a small cadre of trusted minions to keep the rest of his gang in line, keep the protection money from local businesses flowing, and extend his influence out into the wastes beyond Gantry. These are the roughest and most violent men and women the Red Walk has to offer, and every one of them is eager to prove his or her value to the undisputed ruler of the gang. Until, that is, the opportunity presents itself to seize the reins of power from him.
-
-44 Chapter I: Standing in the Shadow
 
 <!-- page 46 -->
 
@@ -1907,8 +1819,6 @@ Pen 2 Clip — Rld — Wt 8 Kg Avl RA Special: Unwieldy
 
 Skills: Athletics (S) +10, Intimidate (S) +10. Talents: Bulging Biceps, Crushing Blow (included in profile) Gear: Castoff finery, old flak armour, various knives and blades Artists of the Arena: As long as there is a lieutenant, a leader, or an expectant audience watching, a Red Walk Heavy inflicts an additional 2 damage in his attacks.
 
-45 Chapter I: Standing in the Shadow
-
 <!-- page 47 -->
 
 #### D’Layne Travers
@@ -2022,8 +1932,6 @@ Carrying Capacity: 10 Integrity: 30 Threat: 25 Crew: Commander (Turret), Driver,
 Vehicle Traits: Enclosed, Rugged, Tracked
 
 All-Terrain: The vehicle ignores negative modifiers up to –15 for operation across difficult terrain.
-
-46 Chapter I: Standing in the Shadow
 
 <!-- page 48 -->
 
@@ -2162,8 +2070,6 @@ determination as to what items
 Trels has on hand, however,
 
 and their Availability.
-
-47 Chapter I: Standing in the Shadow
 
 <!-- page 49 -->
 
@@ -2319,8 +2225,6 @@ Pen 2 Clip — Rld — Wt 4 Kg Avl VR
 
 Special: Balanced, Felling (3)
 
-48 Chapter I: Standing in the Shadow
-
 <!-- page 50 -->
 
 Skills: Acrobatics (Ag) +10, Athletics (S) +10, Charm (Fel), Command (Fel) +20, Dodge (Ag) +20, Intimidate (S) +20, Survival (Per) +20 Talents: Combat Master, Iron Jaw, Swift Attack, Take Down Traits: Touched by the Fates (1) Gear: Splendid barbarian finery, modified leather and flak armour, fetishes of feather, bone, and hair, and a necklace incorporating the rings of several itinerant priests of the Ecclesiarchy Lead by Example: Such is the inspirational nature of Frohrn’s showmanship in battle that his tribe rallies around each and every success he achieves in battle. Whenever Frohrn succeeds on an attack test, each of his allies within 10 metres gains a +10 bonus to Weapon Skill and Ballistic Skill tests until the beginning of Frohrn’s next turn.
@@ -2471,8 +2375,6 @@ Pen 1 Clip — Rld — Wt 3 Kg Avl RA Special: Balanced, Felling (1)
 
 Skills: Acrobatics (Ag), Charm (Fel) +10, Deceive (Fel) +10, Logic (Int) +0, Parry (WS) +10, Survival (Per) +10 Talents: Counter Attack, Disarm, Resistance (Psychic Powers) Gear: Robes of bestial hides, crystal phials containing the mixed ashes of the most powerful ancestors of the tribe Communing with the Ancients: Once per encounter a Shaman of the Gwydrae may spend a Full Action to use the rules for the Pyromancy psychic power Inferno, as if successfully cast with an effective psy rating of 5.
 
-49 Chapter I: Standing in the Shadow
-
 <!-- page 51 -->
 
 #### Gwydrae Nomad
@@ -2589,8 +2491,6 @@ Pen 3 Clip 80 Rld 2 full Wt 30 Kg Avl RA
 
 Special:
 
-50 Chapter I: Standing in the Shadow
-
 <!-- page 52 -->
 
 Balthios D’Harn, Temple Revelationist Balthios D’Harn spent most of his early life ministering to the downhivers of Desoleum, until a mission into the Wastes revealed to him the many societies there that existed without the Emperor’s Word. Shocked and appalled, Balthios felt a divine calling to the barren wastes, to bring the light to those who wandered in darkness. Ever since his epiphany, he has crisscrossed the barren sand and rock in an attempt to bring the Truth to the scattered peoples of this desolate realm.
@@ -2683,8 +2583,6 @@ If he succeeds, each ally within
 
 10 metres gains the Hatred (Heretics) talent until the end of the encounter.
 
-51 Chapter I: Standing in the Shadow
-
 <!-- page 53 -->
 
 Golsken Hresk, Trade Sable Master Smuggler One of the most prominent smugglers within the Trade Sable is Golsken Hresk. He began life among the lowly dregs of Desoleum Prime, digging through the slag pits for cast-off uphive treasures. Every oath-credit he earned was hoarded until he could fund his own small expedition into the Wastes, sneaking his way into a series of xenos ruins and returning with items strange enough to catch the attention of local Sable Traders. His rise in the trade has been meteoric, but nothing has slaked his desires, and he has taken greater and greater risks in recent years. Working with the cult members of the Children of the Inheritance was just the latest desperate act of a man incapable of denying himself any opportunity to accrue more money and power. Unfortunately, this might have proven to be a step too far, and Hresk has allowed his love of wealth and his life in the grey region between law and damnation to colour his perspective, pushing him past the point of no return.
@@ -2762,8 +2660,6 @@ Pen 1 Clip — Rld — Wt 6 Kg Avl AV
 #### Special: Balanced, Tearing
 
 Skills: Athletics (S), Charm (Fel) +20, Command (Fel) +10, Commerce (Int) +10, Deceive (Fel) +10, Navigate (Surface) (Int) +20, Parry (WS) +20 Talents: Combat Master, Jaded, Quick Draw, Rapid Reload Traits: Touched by the Fates (2) Gear: Fur-trimmed fine clothing over light carapace armour, expensive jewellery A Step Too Far: The Acolytes gain a +10 bonus to any Opposed social tests they make against Hresk. If a character fails one of these tests, however, Hresk’s Disposition is reduced by 10 and his Personality shifts to Aggressive.
-
-52 Chapter I: Standing in the Shadow
 
 <!-- page 54 -->
 
@@ -2915,8 +2811,6 @@ Pen 0 Clip — Rld — Wt 2.5 Kg Avl SC
 
 Skills: Athletics (S), Awareness (Per), Navigate (Surface) (Int) +10 Talents: Quick Draw, Double Team Gear: Impressive, dark clothing over light flak armour, smattering of expensive jewellery or an abundance of cheaper gems Courage in Numbers: So long as there is an trusted ally within 5 metres, the Adherent gains the Jaded and Iron Jaw talents.
 
-53 Chapter I: Standing in the Shadow
-
 <!-- page 55 -->
 
 #### Viator Desert Crawler
@@ -3035,8 +2929,6 @@ Special: Toxic (0)
 
 Skills: Linguistics (High Gothic) (Int), Stealth (Ag) Talents: Double Team, Hard Target Gear: Robes, sacred texts written in unbreakable code, jewellery made from bits and pieces of clearly xenos items, small neck-bags containing 1d5 round bone chips of various sizes Martyrs to the Cause: When a Child of the Inheritance is reduced to zero wounds, he immediately makes a single Standard Attack at the closest enemy target but with a –20 penalty on the relevant attack test. After this is resolved, he then collapses dead.
 
-54 Chapter I: Standing in the Shadow
-
 <!-- page 56 -->
 
 #### Tech-Priest Iyathson
@@ -3125,8 +3017,6 @@ Gear: Combi-tool, portable vox (disabled), one dose of sacred unguents, heavy ro
 
 weapons, are locked in Hresk’s office Expert Aid: Tech-Priest Iyathson excells at instructing others, and grants a +30 bonus when Assisting on Tech-Use tests.
 
-55 Chapter I: Standing in the Shadow
-
 <!-- page 57 -->
 
 ## Chapter II: To the World of Bone I
@@ -3191,8 +3081,6 @@ The wounds of this violent conflict are still too fresh for detached analysis, a
 
 Both the Surena and Anzaforr dynasties attribute the start of the war to a particular hostile action taken by the other, casting themselves as the defender. Behind such incidents and raids, however, the true catalyst for the war was a waning of the Pandaemonium. Prior to this, the great Warp storm front had not receded for many years, and had in fact been growing, swallowing more and more worlds far from the major Warp routes and leading to a scarcity of targets for Rogue Traders to plunder.
 
-57 Chapter II: To the World of Bone
-
 <!-- page 59 -->
 
 The great dynasties of Anzaforr and Surena were especially vulnerable to this; unlike lesser houses and merchant conglomerations, who conduct business within the relative safety of the sector, Rogue Trader dynasties make their fortunes—and continue to expand them—by bringing in plunder and the spoils of war from Wilderness Space. Both dynasties further suspected the other of possessing secret routes through the Pandaemonium front, jealously guarding this information and using it to their advantage. When the Warp storms began to subside, exposing the long-shrouded systems of Thedor and Flostos, both dynasties leapt at the opportunity to claim them, racing forth to dredge up the resources, relics, and treasures these worlds might hold before they were swallowed up by the Pandaemonium again. Which faction arrived first is a hotly debated subject, and it might never be known which side fired the opening salvo, but it is clear that both dynasties had caught the scent of coin and would not be dissuaded by the presence of the other. As such, terrible violence ensued.
@@ -3204,8 +3092,6 @@ One of the more infamous attacks occurred when the Surena’s Dauntless-class cr
 #### The Penance
 
 Eventually, the damage the incessant violence inflicted on Askellon became too much to ignore. Under pressure from the Priesthood of Mars and the lords of the sector, the Sector Praefect issued an ultimatum to the Anzaforr and Surena houses: end their war, or suffer retribution as enemies of the Askellon Sector. While Rogue Traders are a law unto themselves when outside the bounds of the Imperium, within its sectors they are subject to the stipulations and rule of the Lex Imperialis. Like other peers of the Imperium, Rogue Traders must weigh
-
-58 Chapter II: To the World of Bone
 
 the costs of their actions politically; denunciation would effectively end all remotely legitimate business cooperation. Moreover, at this same time, the Pandaemonium was already waxing again, raising the stakes and making the continuation of the war a highly selfdestructive prospect for both houses. Some have questioned the Sector Praefect’s timing for precisely this latter reason.
 
@@ -3223,8 +3109,6 @@ Aristide has never been known as a particularly pious man, though, of course, he
 
 Aristide has made the pilgrimage business as profitable as could be expected. Many pilgrims give up their last possessions to pay for the trip; after all, most visitors to Thaur never intend to leave. Moreover, in the course of his ceaseless transits, he looks for any opportunity to turn a profit. Nobles, Consortium representatives, and other such worthies invariably dine with the Lord-Captain. During these solemn meals, talk often turns to business, and the Rogue Trader has struck many deals in this way.
 
-59 Chapter II: To the World of Bone
-
 <!-- page 61 -->
 
 ### Shipboard Society
@@ -3240,8 +3124,6 @@ Desoleum and Thaur, and
 Thaur is not a world that
 
 yields up life and vitality.
-
-60 Chapter II: To the World of Bone
 
 Workers hoping to escape the drudgery of life under Desoleum’s oath system might be disappointed to learn that life is no easier serving aboard the Oath Unspoken. Though the social structure is different, it is no less demanding on the labourers. Ratings, galley-serfs, and pressgangs toil ceaselessly under the watchful eyes of officers. Blind obedience is drilled endlessly into the crew’s minds, with patrols of armsmen to reinforce the lessons when necessary.
 
@@ -3309,8 +3191,6 @@ Of course, Aristide cannot be present at all times, and his many experienced off
 
 The bridge is a multi-level chamber approximately 45 metres across at its widest point. The apex of its domed ceiling is 20 metres high, with the Navigator’s seclusion blister hanging amidst a tangle of thousands of data-cables and wires like a cocoon at the centre of a web. The bridge is tiered, with the most important crew stationed just beneath the Lord-Captain’s throne, and the lowliest servitors at the fourth and lowest tier. This arrangement allows the Rogue Trader a clear view of the massive, panelled vista port that dominates the fore end of the chamber.
 
-61 Chapter II: To the World of Bone
-
 <!-- page 63 -->
 
 First Officer Flavion Borgias can usually be found here, even when the Lord-Captain has taken the command baton for the bridge. Borgias is a man of refined middle age and noble bearing, with a haughty air about him that puts off even some of the other officers. The first officer takes his duties quite seriously, and hopes that Aristide will one day grant him the captaincy of one of the other vessels of his fleet. To this end, he constantly attempts to impress the Rogue Trader, even taking what some might consider foolish risks in combat in order to prove his heroism.
@@ -3322,8 +3202,6 @@ The Navigator’s Sanctum lies just off of the bridge. This area functions as th
 #### The Astropathic Choir
 
 The chamber of the Astropathic choir is massive, meant to shelter many Astropaths and their attendants. Yet today, the great vaulted chamber is largely empty, the whispers of its remaining inhabitants echoing across the darkness. With the rising Pandaemonium, fresh arrivals of Astropaths to the Askellon Sector have diminished, and the mighty Anzaforr dynasty has not escaped the consequences. At the sector’s height, over a score of Astropaths of varying ranks attended here, assisting the Astropath Primus and ready to assume his duties should he succumb to the demands of his station. Currently, only two Astropaths serve the Oath Unspoken. Kyrel Johannus is the younger of the two, having come into Aristide’s service some five years hence through savvy political manoeuvring, for to obtain a fresh Astropath in these times is a great coup. The other Astropath, Severus Craine, has served the Anzaforr for over five decades—an almost inconceivable feat for an Astropath, whose duties are so draining that even the juvenat treatments available to the Imperium’s elite and their servants can do nothing to delay the accelerated ravages of time. Severus has been a loyal servant, but these days he sends messages only in the direst of circumstances.
-
-62 Chapter II: To the World of Bone
 
 ### Sights and Sounds of the Ship
 
@@ -3395,8 +3273,6 @@ of blessed Imperial and Askellian saints performing their best-known miracles. T
 
 receives guests here, which most consider to be a great honour. Delicate matters find often discussion here as well, and grand bargains that decide the fate of worlds are struck in these quarters.
 
-63 Chapter II: To the World of Bone
-
 <!-- page 65 -->
 
 #### Passenger Compartments
@@ -3404,8 +3280,6 @@ receives guests here, which most consider to be a great honour. Delicate matters
 As one of its primary functions in recent years has been the transportation of pilgrims, the Oath Unspoken’s passenger quarters are extensive, to say the least. However, the living space given over to the pilgrims is less than extravagant. Most pilgrims equate comfort with sinfulness, and so are quite content (if such can really be called contentment) to sleep on a rough bedroll on the floor of a hold alongside hundreds of fellow travellers. Many of the passenger compartments are, in truth, nothing more than cargo holds with some minor alterations.
 
 Not all of the Oath Unspoken’s passengers are pilgrims of this sort, however. Some individuals of greater means make the holy voyage to Thaur to visit the tombs of Askellon’s heroes and saints. Others intend to visit the sepulchres of their own ancestors. These nobles, merchants, and mighties of the Imperium demand more pleasing accommodations, which the Oath Unspoken provides. These range from comfortable but plain bunks for groups of travellers to lavish staterooms for wealthy nobles and dignitaries. These cabins are located toward the fore of the vessel, in the upper decks. Symbolically, this places them in a position of greater importance, closer to the Lord-Captain. Anzaforr also finds it easier to visit his guests located here, when he desires.
-
-64 Chapter II: To the World of Bone
 
 #### Crew Compartments
 
@@ -3457,8 +3331,6 @@ This adventure assumes that the brig will not play a major role; there are a few
 
 Another possibility is that the Acolytes might visit this location to meet or interrogate a prisoner. This is not part of the normal order of events, but the GM could spice up certain encounters by moving them to the brig. For instance, if the Acolytes learn of the narco-smuggler Jarrad Cincayde, perhaps they arrive at his rented hovel only to discover that he was recently arrested by the armsmen. This leaves the Acolytes with the option of either cooperating with the armsmen (likely if they have already made contact with the Lord-Captain) or perhaps breaking their would-be informant out. The Acolytes might also decide to make use of the brig for holding and interrogating prisoners, once they have established their working relationship with Anzaforr.
 
-65 Chapter II: To the World of Bone
-
 <!-- page 67 -->
 
 ## Chapter Overview
@@ -3476,8 +3348,6 @@ In this chapter, the Acolytes continue on the trail of the smugglers and cultist
 This search for the smugglers’ whereabouts is the focus of the first part of Chapter II, as the Acolytes continue gathering clues about both the nature and current location of the heretics. The Oath Unspoken is a massive vessel, as are all Warp-faring craft, and the search for a small group of heretics amidst the many thousands of crew is no simple task. The Acolytes must conduct their investigation aboard the ship and deal with its Lord-Captain, the Rogue Trader Aristide Anzaforr, who both helps and hinders their efforts to find the smuggled relics.
 
 Even as the Acolytes investigate the heretics, the Inheritors continue to enact their own plots, but without the knowledge of their erstwhile allies in the Trade Sable. Parathas Hayne, leader of the group of Inheritors aboard the ship, makes arrangements to obtain additional weapons and gunhands for his intended takeover of the Oath Unspoken. Meanwhile, a small group of cultists of the Mournful Song monitor the activities aboard, in hopes of steering the Acolytes to destroy their rival cult.
-
-66 Chapter II: To the World of Bone
 
 As these events unfold out of sight, the Acolytes must carry out their investigations. In addition to the crew, the Oath Unspoken is currently carrying several thousand pilgrims on the journey to Thaur. The Acolytes encounter these pilgrims early on, and these seemingly innocuous passengers have the potential to strongly influence the other events in the chapter, which could work to the Acolytes’ advantage or harm.
 
@@ -3525,8 +3395,6 @@ newcomers with thinly veiled contempt.
 
 Depending on the Acolytes’ backgrounds, they might be seasoned space travellers, or still new to the experience. If any of the characters are Desoleum natives, it is even possible that this is their first time aboard a ship as it traverses the Warp. No matter how many times one has experienced Warp travel, though, it never becomes routine. Even a lifelong voidsman must struggle with the fear that accompanies such a journey. In fact, those with little experience are likely to be less afraid, though the sheer physical sensation is enough to make them uneasy. This is one reason why the true danger of Warp travel is kept secret from the populace at large. After many journeys, however, most voidsmen come to realise that there are dread entities outside the closed shutters, malevolent intelligences that follows in their vessel’s wake like schools of sharks.
 
-67 Chapter II: To the World of Bone
-
 <!-- page 69 -->
 
 Different people experience Warp travel in unique ways, but it is invariably an unsettling experience at best. Many individuals feel a constant and vague sense of unease during such a journey, perhaps as if unknown observers are watching them. Some hear faint, inhuman voices at the edge of their perception. For some, these are a constant, barely-perceptible background sound. Others hear, occasionally, a clearer voice, though the words are likely in an incomprehensible language, and might even respond, mistaking the voice for a nearby fellow traveller. Some people glimpse movement from the corner of their eyes, or half-formed shapes in the shadows cast by tangles of wire and cable hanging from ceilings. It is common for travellers in the Sea of Souls to experience strange and vivid nightmares, which leave lingering impressions upon waking.
@@ -3538,8 +3406,6 @@ Through interrogating a captured Sable Trader with whom they previously did busi
 The group consists of three Strain Initiates led by one Strain Infector (see pages 406–407 of the Dark Heresy Core Rulebook). This group is far too small to pose a threat to the Children of the Inheritance on their own, and thus attempt to avoid detection while observing the Acolytes, the Inheritors, and Sable Traders. The Strain Initiates can gather information by talking with the crew and other passengers, much as the Acolytes do. Depending on how this chapter unfolds, the Acolytes might not even become aware of the Mournful Song’s presence. However, there are a few ways the GM can utilise the Strain members throughout this chapter.
 
 If the Acolytes miss clues, ignore leads, or otherwise need assistance locating the Inheritors and Sable Traders, the GM can use the Mournful Song cultists to pass on information without exposing their presence. This could take the form of hand-written notes, rusty data-slates, messages communicated by intermediaries, or discreet markings on bulkheads. In any case, the GM should allow Acolytes who are familiar with Desoleum cults to attempt
-
-68 Chapter II: To the World of Bone
 
 Awareness or Logic tests to recognise the hand of the Callers of Sorrow at work. Successful tests detect such clues as inexplicable rust or tarnish on devices, cult symbology included in hidden messages, or descriptions of the cultists from witnesses or intermediaries. Any information the cultists pass on should help the Acolytes to get back on track, but should not eliminate the need for them to do their own footwork. Even if the information is complete, the Acolytes would do well to distrust it until verifying it for themselves. Additionally, the GM should remember that the cultists are also operating on incomplete information. If he does not think it would prove frustrating for the players, the GM could insert some inaccuracies in the information that the cult supplies. This leaves the Acolytes to determine whether their source is simply mistaken or is purposefully misleading them.
 
@@ -3567,8 +3433,6 @@ The first time a character taking cover is struck in a location behind cover, th
 
 • Power conduit: This cover provides an armour value of 4. Once its armour value is reduced to 0, the surrounding area loses power. The most common result of this is that the area becomes dark, with all the combat modifiers that entails, though the GM might also have stray sparks or electrical arcs leap from a damaged conduit. • Promethium storage: These tanks or pipes are rare aboard the Oath Unspoken, and found primarily in the Enginarium and surrounding area. They have an armour value of 10. Each time an attack damages this cover, it spurts a stream of ignited gas; any adjacent characters must pass a Challenging (+0) Agility test or catch on fire (see page 243 of the Dark Heresy Core Rulebook). If an attack reduces the armour value 0 or deals damage in excess of three times its current armour value, the item explodes and deals 3d10 Energy damage with the Flame and Blast (2d10) qualities. • Steam pipe or coolant line: This cover has an armour value of 6. Each time an attack reduces its armour value, adjacent characters must pass an Ordinary (+10) Dodge test or suffer 1d10+1 Energy damage. • Water main: A water main has an armour value of 8. If its armour value is reduced, it begins leaking, with the speed of the leak increasing for each additional point of armour it loses. While not necessarily dangerous, this could interfere with the character’s actions, providing penalties at the GM’s discretion. Once the pipe’s armour value is reduced to 4, the amount of water is a serious hazard, and characters moving through the area must pass an Ordinary (+10) Agility test or fall Prone. • Weight-bearing strut: This could be an obvious strut, a buttress, or a seemingly decorative column or statue. It has an armour value of 15, and there is no ill-effect unless its armour is reduced to 5 or is struck by an attack that deals double its current armour points. In either of these cases, the support gives out, and a section of ceiling directly overhead buckles inward, causing steel plating, tiles, and other debris to come crashing down on anyone under or within 1d5 metres. It deals 2d10 Impact damage, and if any pipes or conduits are adjacent to the character, the collapsing wall section causes these to rupture as well.
 
-69 Chapter II: To the World of Bone
-
 <!-- page 71 -->
 
 ### The Crew
@@ -3578,8 +3442,6 @@ The experience of dealing with the crew of the Oath Unspoken is very much depend
 If the Acolytes have reason to speak with such crew, the GM should require a Challenging (+0) Linguistics (Low Gothic) test for the Acolytes to successfully communicate. If an Acolyte fails this test, he has trouble in both making himself understood and in comprehending the crew. While these are likely to be minor setbacks, a failure by more than three degrees could indicate a serious breach of custom or potentially disastrous misunderstanding, at the GM’s discretion.
 
 In general, even those crew experienced dealing with outsiders are tight-lipped about ship business. In the Drunnels, crew tend to relax this attitude, making it the most advantageous place to obtain information from crew. Of course, even outside of the Drunnels, tactics such as bribes or successful use of Interaction skill tests can meet with some success. See Whispers and Lies on page 79 for more about speaking with the crew and what information Acolytes can obtain in this way.
-
-70 Chapter II: To the World of Bone
 
 ## Amongst the Pilgrims
 
@@ -3671,8 +3533,6 @@ Preacher Lazarun (see page 72) and Confessor Graves (page
 
 74). If an Acolyte is present whose garb marks him out as a member of the Adeptus Ministorum, pilgrims flock around him, following him throughout the ship, asking questions of theology, and begging for blessings and prayers. This can be a problem for Acolytes attempting to act without drawing undue attention, and can generally obstruct and hinder the warband.
 
-71 Chapter II: To the World of Bone
-
 <!-- page 73 -->
 
 The Ecclesiarchal Player Character might try ordering or politely asking the pilgrims to leave him alone, and if he succeeds on a Routine (+20) Command or Charm test, they do for a time. It does not take long, however, for a new group of pilgrims to gather, either ignorant of the fact that the Acolyte desires to be left alone, or hoping he changes his mind.
@@ -3692,8 +3552,6 @@ Once the Acolytes determine this, it might lead them to take their investigation
 The de-facto leader of the pilgrims is Preacher Nessiah Lazarun of the Temple Sacramentum Sacrosanctus. Having spent his entire life in Hive Desoleum, Lazarun is now a very old man, and he wishes to see more of the Emperor’s domain before he dies. The ancient preacher is ready to face his death, believing that he has completed his service to the Emperor. As his final act of devotion, he plans to be interred alive in a tomb on Thaur. Even now, custodians are preparing his waiting tomb, and Lazarun hopes only to live long enough to enter his grave.
 
 Lazarun’s body is frail, and his mind is not as sharp as it once was (see page 106 for his profile). Nonetheless, the preacher is as dedicated a servant of the Emperor as ever, and could be of use to the Acolytes. The pilgrims are deeply devoted to Lazarun, whose sacrifice they see as a shining example of devotion. If the Acolytes can gain the trust of Preacher Lazarun, they also gain the cooperation of the pilgrims.
-
-72 Chapter II: To the World of Bone
 
 Unlike most of the pilgrims, Lazarun understands the need for discretion, and does not necessarily raise the alarm should he become aware that heretics are aboard the ship. If the Acolytes do explain something of the situation, Lazarun is willing to assist them by retrieving information from the pilgrims or passing it on to them, without whipping them into a righteous and possibly uncontrollable frenzy.
 
@@ -3747,8 +3605,6 @@ blindly forward, providing cover to the Acolytes’ enemies and inflicting a –
 
 pressed in around them.
 
-73 Chapter II: To the World of Bone
-
 <!-- page 75 -->
 
 #### Confessor Graves
@@ -3764,8 +3620,6 @@ Graves has an Aggressive Personality with a Disposition of 50 (his complete prof
 Should the frantic pilgrims begin to rampage through the Oath Unspoken in search of heretics, it does not take long for the armsmen to get involved. From there, word quickly reaches the Rogue Trader, who tasks his men with uncovering the cause.
 
 There are three likely outcomes for this. The first is that the armsmen and Anzaforr’s other servants are unable to discover the cause of the witch-hunt. If the Acolytes attempt to conceal their involvement, the GM should make a Subtlety test, modified depending on what actions (or lack thereof) the Acolytes have taken. If successful, the Acolytes escape blame for the incident. If the test fails, however, the armsmen do manage to track down the Acolytes. What happens at this point is very different depending on whether or not the armsmen treat the Acolytes as common rabble-rousers, and stowaways to boot, or as noteworthy guests. This depends largely on the Acolytes’ actions. If they cooperate and state their importance or request (or demand) to speak with the Lord-Captain, the armsmen might contact Anzaforr, or even bring the Acolytes directly to him. If, on the contrary, the Acolytes are belligerent or do not present themselves as noteworthy individuals (whether using their actual identities, or cover stories), the armsmen deal with them the way they deal with other troublemakers—throwing them in the brig, or shooting them down if they resist. See page 104 for the profile of a typical armsman.
-
-74 Chapter II: To the World of Bone
 
 The armsmen are used to hearing lies and excuses from recalcitrant crew and stowaways, and do not simply trust the Acolytes, even should they tell the truth about their identities. The Acolytes must succeed at Social skill tests to convince the armsmen to grant them an audience with the Lord-Captain. Note that the armsmen are extremely unlikely to simply let the Acolytes go after confronting them, regardless of the story they present.
 
@@ -3793,8 +3647,6 @@ Jolmas and his fellow servants had no direct interaction with this group, but si
 
 The information Jolmas volunteers is certainly helpful, but the Game Master should remember that in this situation (the Acolytes’ business and intentions are public), the Sable Traders are also most likely aware of the Acolytes (see Fervour, on page 72). Consequently, the smugglers have moved to another location by the time the Acolytes reach the Corpse-Holds. The Acolytes can still locate important clues by searching those cold halls, though, making the trip worthwhile.
 
-75 Chapter II: To the World of Bone
-
 <!-- page 77 -->
 
 ## Market Day
@@ -3812,8 +3664,6 @@ When the Acolytes first enter the Drunnels, read or paraphrase the following alo
 Ahead of you, the corridor opens up into a massive chamber, its ceiling lost amidst shadow, mist, and tangles of steel wire and heavy cablings. The chamber is given over to a huge, open market. The roar of voices echoes across the room as thousands of individuals push past one another in a huge crowd, surveying the goods offered at stalls and haphazard shop fronts. A tangle of freestanding structures erected from scrap metal and flak board are built atop one another, rising almost to the ceiling. Gantries, ladders, and rope bridges connect the many entrances and platforms, and a number of acrobats perform their art amidst the ropes and beams that hold the upper levels aloft, to the entertainment of the crowd below.
 
 While a number of encounters await them, it is certainly possible that the Acolytes simply wish to do some shopping of their own. With the race to catch the smugglers in Chapter I, this might be the Acolytes’ first opportunity to acquire new and replacement weaponry or other items. The GM should allow the Acolytes to shop for whatever they might desire, following the normal rules for obtaining equipment.
-
-76 Chapter II: To the World of Bone
 
 ### The Right Price
 
@@ -3847,8 +3697,6 @@ Harlaus attempts to pickpocket an item he saw on the character during his previo
 
 If Harlaus succeeds in his theft, he almost immediately goes to trade the item to one of the Drunnels’ many merchants. At some point during the Acolytes visit to the Drunnels, they should then see their stolen item on display in a cart or shop display. Of course, the merchant insists that he obtains all his wares legitimately, leaving the Acolytes with the choice of either haggling over the price of their own possession, calling for armsmen to protest the theft, or resulting to intimidation or use of Influence to rectify the situation. In the latter case, the shopkeep is able to identify the thief, should the Acolytes seek vengeance.
 
-77 Chapter II: To the World of Bone
-
 <!-- page 79 -->
 
 #### Optional Encounter: Make a Deal
@@ -3858,8 +3706,6 @@ For the merchants and traders of the Drunnels, haggling is an art and often an e
 ### Investigating the Drunnels
 
 The way in which events unfold in the Drunnels is very much dependent on the Acolytes’ actions and choices, as is much of the action throughout this chapter. A number of notable NPCs are presented throughout this section who can provide the Acolytes with information and clues, as well as events that the GM can insert where he deems appropriate. There is no single path through this section, and it is very possible that the Acolytes might not encounter all of the NPCs detailed here. For instance, Acolytes who decide to hire their own extra muscle could meet Ternace Del directly, bypassing the information broker Calvan Sterr. These NPCs are only a minuscule sample of the denizens to be found in the Drunnels. If the Acolytes’ own style dictates a drastically different approach, the GM might prefer to introduce additional NPCs to provide the same information. Ultimately, the Acolytes should find clues pointing them in the direction of the Corpse-Holds. Whether this takes a good deal of gameplay or a brief visit to the Drunnels depends on the preference of the GM and on the actions and success of the Acolytes.
-
-78 Chapter II: To the World of Bone
 
 ### The Cirque Commercia
 
@@ -3917,8 +3763,6 @@ If the GM wishes, he can allow the Acolytes to pick up these same rumours in oth
 
 In addition to picking up rumours, any successful Interaction skill tests should garner the Acolytes the name of Calvan Sterr, the information broker (see page 80). Sterr makes it his business to keep up with events occurring aboard the ship, even those that are not well known. If the Acolytes are not inclined to deal with Sterr, the GM can also directly provide the names of Jarrad Cincayde (see The Narco-Smuggler, on page 83) and Ternace Del (see The Hired Gun, on page 81).
 
-79 Chapter II: To the World of Bone
-
 <!-- page 81 -->
 
 #### The Information Broker
@@ -3934,8 +3778,6 @@ Sterr has an unsettling habit of grinning broadly even when delivering the most 
 Calvan Sterr can provide the Acolytes with the following information via successful Inquiry, Charm, or other Social tests at the GM’s discretion, as well as any of the rumours from earlier in this section:
 
 • A well-known smuggler named Jarrad Cincayde is travelling aboard the Oath Unspoken (see The Narco-Smuggler on page 83). • Someone has been hiring as many mercenaries and gunhands as possible. Sterr can direct the Acolytes to one in particular who he knows turned down the offer, Ternace Del (see The Hired Gun on page 81). • Not long ago, a strange, dark, stonelike object came into the possession of one of the local merchants, Ghorace Malk (see The Merchant on this page). • A higher than normal number of crew have recently gone missing from the lower decks.
-
-80 Chapter II: To the World of Bone
 
 #### The Merchant
 
@@ -3995,8 +3837,6 @@ activities. In this case, the Inheritors disguise themselves
 
 in plain brown robes or coats, easily blending in with the masses of pilgrims and other itinerants, and actively look for the Acolytes’ presence.
 
-81 Chapter II: To the World of Bone
-
 <!-- page 83 -->
 
 After the Acolytes have spent some time in the Drunnels, the GM should call for each of them to make a Challenging (+0) Awareness test. For best effect, the GM should have this occur when the Acolytes are otherwise engaged in a conversation or trade, imposing an additional –10 penalty to the test due to this distraction. Acolytes who succeed notice a suspicious individual nearby, haggling with a merchant over an assortment of lasguns and stubbers. If the Acolytes have remained subtle, the Inheritor is wearing the dark and bone-ornamented robes of his order. Acolytes can recognise this (either from the original Desoleum crime scene or from the Trade Sable encampment in the wastes) on a successful Ordinary (+10) Awareness or Logic test. However, if the Acolytes failed the prior Subtlety test, the Inheritor is wearing plain robes, not unlike those of thousands of others aboard the ship. In this case, the Acolytes’ tests suffer a –30 penalty.
@@ -4010,8 +3850,6 @@ If the Acolytes’ presence is known to the Children of the Inheritance, then th
 The Inheritor cultist watching the crowd makes an Opposed Ordinary (+10) Awareness test against the Acolytes’ Stealth or Deceive tests, depending on how they are attempting to remain undetected and with modifiers based on what specifics methods they are using. If the PCs are taking no actions of this nature, the GM can instead use a Subtlety test to oppose the Inheritor’s Awareness test.
 
 If the Inheritor cultist on watch wins the Opposed test, he recognises the Player Characters based on their appearance or behaviour. He signals to the back-up, and goes to alert the Inheritor conducting business. The Inheritors do not wish to confront the Acolytes at this time, thereby giving away their numbers and potentially their plans. The cultists’ intention is to quickly withdraw from the Drunnels, without confronting the Acolytes. However, if the Acolytes intercept the cultists (from winning the Opposed test and remaining undetected), the additional Inheritors waiting in the wings reveal themselves. The cultists attack the Acolytes in an attempt primarily to drive them back and allow for a retreat, or alternatively to try to kill them if the Acolytes do not fall back.
-
-82 Chapter II: To the World of Bone
 
 #### Collateral Damage
 
@@ -4069,8 +3907,6 @@ When a user injects a dose, he feels an immense sense of detachment for 1d5 hour
 
 Though this fact is far from common knowledge, requiring a Very Hard (–20) Common Lore (Askellon Sector) or Challenging (+0) Scholastic Lore (Beasts) test, mindshade can be made only from the excretions of corpse-crawlers, horrific and dangerous creatures native to Thaur. The drug is addictive, and has an Availability of Common in Hive Desoleum (it is instead Very Rare elsewhere).
 
-83 Chapter II: To the World of Bone
-
 <!-- page 85 -->
 
 ### Other Encounters aboard the Oath Unspoken
@@ -4088,8 +3924,6 @@ Most of these can occur at any time during the voyage, and be intertwined with t
 #### Deck Collapse!
 
 Millennia-old ship construction finally gives out, possibly from overloading or some esoteric failure of the grav-plating. The oncesolid flooring underfoot shakes and screams before crumbling into a tangle of pylons and broken metal. The collapse triggers the destruction of the deck below, and wide areas of the ship might become impossible to traverse. Pilgrims loudly cry that the end day has arrived, and the Emperor’s gripping hand is upon them in final judgement. The Acolytes might be caught in the collapse and struggle to escape, or aid in rescue efforts to help support their cover identities and gain allies in battles to come.
-
-84 Chapter II: To the World of Bone
 
 #### Food Riot
 
@@ -4165,8 +3999,6 @@ eager for the fire to bring death to a hated mutant, and the entire area soon fa
 
 The wyrd could be a poor unfortunate caught up by the fearful mob, or an actual psyker if desired. In the latter case, the Warp- Caller profile from page 409 of the Dark Heresy Core Rulebook can be used. If rescued, he could become a valuable ally; alternatively, if the Acolytes execute him themselves they could gain respect from the crowds as well as from the armsmen for cleanly dealing with the situation.
 
-85 Chapter II: To the World of Bone
-
 <!-- page 87 -->
 
 ## A Dinner with the Lord-Captain
@@ -4182,8 +4014,6 @@ In either case, the Rogue Trader arranges for the Acolytes to meet with him at a
 There are a number of possibilities for how the Acolytes might receive the invitation to dine with the Lord-Captain. Should the Acolytes seek out the Rogue Trader, they encounter only his servants, who explain that he is unavailable, and that they will pass on the message. A time later, a servant finds the Acolytes to formally invite them to dine with the Lord-Captain. If the Acolytes’ actions reveal their presence aboard the ship, the Rogue Trader likewise sends a servant to deliver his invitation.
 
 Assuming the Acolytes act in such a way as to potentially reveal their presence and their importance (whether as Acolytes of an Inquisitor, important servants of the Imperium in their own right, or under whatever cover story they have assumed), the GM should make a Subtlety test. If the warband fails the test, word of their presence has reached Anzaforr. If the test succeeds, then the Acolytes have not yet caught Anzaforr’s attention, and the GM should test again after additional time passes or events occur. The time to make the first such test is left to the GM’s discretion; it is recommended that it wait until the Acolytes have had some time to explore the ship, unless they immediately take actions to draw attention to themselves. If the Acolytes’ Subtlety falls below 30, though, the Rogue Trader automatically becomes aware of their presence and sends an invitation. Anzaforr employs numerous spies and informants throughout his domain, ensuring that he can maintain a tight grip on his vessel.
-
-86 Chapter II: To the World of Bone
 
 A third way the Rogue Trader could become aware of the Acolytes has already been discussed under The Lord-Captain’s Law, on page 74. Whether through raising the fervour of the pilgrims or through some other act, if the Acolytes come to the attention of Anzaforr’s armsmen, it might lead to a dinner invitation—if the Acolytes reveal something of their purpose or identity and show that they are not merely troublemakers for the armsmen to deal with, that is. The Banquet
 
@@ -4213,8 +4043,6 @@ assist the Acolytes, but only so long as he feels he can benefit. Anzaforr has f
 
 Anzaforr is also willing to talk about himself and his dynasty. He freely says that the open war with the Surena Dynasty was a mistake, and makes a great show of expressing his remorse. In truth, Anzaforr sees it as yet another business venture, one with mixed results, and he relishes his own success in it. Acolytes who succeed at an Opposed Hard (–20) Scrutiny test against his Challenging (+0) Willpower test doubt the Rogue Trader’s sincerity on this matter. If the topic of conversation turns to the Lord-Captain’s own part in the battles against the Surena, his pride is difficult to conceal and they gain a +20 bonus to their test. If pressed on the matter, Anzaforr insists that he regrets the overall war, yet does feel a sense of pride in his personal accomplishments. He then goes on to say that such pride is surely a sin, and that he will perform proper penance. If the Acolytes ask him about the Surena, he speaks at some length about his battles against them, his grudging respect for their former patriarch, Rostam Surena. He lingers wistfully on his one defeat during the war, at the hands of Banu Surena, their current leader.
 
-87 Chapter II: To the World of Bone
-
 <!-- page 89 -->
 
 In his telling of the tale, Banu’s daring ambush in the midst of the Kashen Wrecks cost him his chance to win the war decisively and his leg, which he has now replaced with a sturdier cybernetic limb. He only escaped, he describes with considerable relish, by banking his own vessel off of a piece of large debris, allowing it to turn more quickly (at the cost of several expendable decks) and slip out of her trap. Despite his cutting words for her unexpected, underhanded attack upon his vessel years ago, any Acolyte who succeeds at an Ordinary (+10) Scrutiny test can see that Aristide clearly admires his counterpart’s boldness and audacity. If the Acolytes have had contact with Banu Surena, Aristide quickly inquires how she chose to recount the story of their encounter (and whatever else she might have said of her old nemesis).
@@ -4226,8 +4054,6 @@ For his part, Gaivius Heln says little unless the Acolytes or Anzaforr directly 
 The Acolytes might be quite surprised to find a xenos aboard the Oath Unspoken, and apparently as a trusted member of the crew, at that. Acolytes can perform an Challenging (+0) Common Lore (Rogue Traders or Askellon Sector) test to remember the concept of xenos serving with Rogue Traders, and of the “sanctioned xenos,” a rare circumstance in which the Adeptus Terra permits a xenos’ presence within the Imperium’s borders and even on the surfaces of its worlds while under the eye of an individual of sufficient influence. Such arrangements are extremely rare, and limited primarily to Rogue Traders, since few others have the opportunity to engage with aliens. It is not unheard of for some Inquisitors to make such arrangements and alliances with xenos when they are necessary to the protection of humanity.
 
 If the Acolytes question Anzaforr about the Eldar, he uses it as an opportunity to point out that he has nothing to hide from them. If the Acolytes ask, Anzaforr explains that he first encountered Morrinoe several years ago, and that her intervention saved him from the predation of Eldar pirates. In the aftermath of the incident, she stayed aboard his ship for a time, and was of great assistance in numerous matters, several times averting crises aboard the vessel that would have taken a terrible toll upon its passengers and crew. To cement their business arrangement once it became clear that it would be semi-permanent, Anzaforr sought sanctioning for her. The Acolytes might have many more questions about this, as well they should, but information is less than forthcoming. In fact, Anzaforr does not know Morrinoe’s true reasons for serving alongside him. He suspects, as he does of everyone, that she has her own reasons, but as long as she continues to provide him with able assistance, he does not wish to jeopardise matters by prying into her own affairs.
-
-88 Chapter II: To the World of Bone
 
 Morrinoe secretly originally hails from Craftworld Miandrothe; this craftworld’s existence is known to only a handful of humans within the sector and this fact is guarded extremely well. As with all Rangers, she is truly beholden only to her own wanderlust. However, she maintains contact with her Craftworld and monitors Thaur—and Lord Pyre—to guarantee that he continues to maintain the ancient bargain as discussed on page 121. Her position aboard Rogue Trader Anzaforr’s Oath Unspoken provides a convenient manner of visiting Thaur with some regularity—and also allows to pursue her Craftworld’s other agendas as related to the sector. Under no circumstances does Morrinoe reveal anything of her true reasons for serving with Lord-Captain Anzaforr, or even allow a discussion about her origins to begin. See page 105 for her complete profile.
 
@@ -4269,8 +4095,6 @@ In addition to his legitimate attempts to help the Acolytes, Anzaforr makes an e
 
 Anzaforr is happy to offer the assistance of his armsmen, and to arrange a meeting with their commander Jyrgan Hessiial, if they have not already met him. To an extent, the Acolytes can offer direction and guidance to the armsmen. However, the armsmen, and Hessiial, perform their own operations based on whatever information the Acolytes provide. If Hessiial believes there to be members of a dangerous cult or of the Trade Sable aboard the vessel, he does whatever he deems necessary to deal with the problem. In essence, if the Acolytes intend to continue with a discreet operation, the armsmen make this difficult as they begin going deck-to-deck, scouring the ship for signs of cultists and smugglers, thus forcing the Acolytes’ targets deeper into hiding.
 
-89 Chapter II: To the World of Bone
-
 <!-- page 91 -->
 
 ### Amongst the Elite
@@ -4280,8 +4104,6 @@ The Oath Unspoken’s banquet hall is located near the cabins and staterooms set
 The accommodations are indeed luxurious, and the cabins are adorned with opulent decorations. Comfortable beds, spacious wash basins, and lounging areas complete with upholstered divans are all provided, should the Acolytes accept the invitation. In addition, servants of the Anzaforr Dynasty wait at the Acolytes’ every whim.
 
 The Acolytes might take the opportunity before or after their meeting with Anzaforr to inquire amongst the nobility and other important guests. Although the Acolytes should not necessarily know this at first, the nobles are even further removed from the activities of the Inheritors aboard the ship than the other guests or the crew, and consequently have less information to offer. At the GM’s discretion, the nobles, artisans, and wealthy merchants might be able to provide some of the same rumours (see Whispers and Lies on page 79). In addition, the GM can use these NPCs to provide additional information about Desoleum, Thaur, and even about the Anzaforr Dynasty.
-
-90 Chapter II: To the World of Bone
 
 Ultimately, this section should take as much or as little time as the players and GMs choose. While no plot-critical events occur here, it provides an opportunity to glean some information and to hobnob amongst some of Askellon’s elite. Savvy Acolytes looking for an opportunity to increase their own influence might benefit from this opportunity. In addition, it provides an opportunity for roleplaying and for the GM to further immerse the players in the world of Dark Heresy. While refined manners and golden decorations present a facade of civilisation, the halls of the nobility conceal just as much barbarity as any low-hive slum.
 
@@ -4337,8 +4159,6 @@ Crew members in the Corpse-Holds might have spotted the Sable Traders or Inherit
 
 If the Acolytes have in their possession one of the xenos artefacts, they can use its reaction in the vicinity of other artefacts to help pinpoint their enemies as per page 14 in Chapter I.
 
-91 Chapter II: To the World of Bone
-
 <!-- page 93 -->
 
 The Acolytes might decide to simply search the Corpse- Holds for signs of their quarry. The GM can resolve this with one or more extended tests. The most likely skills are Awareness or Survival, to look for signs of life or of clues that individuals have recently passed a certain area. While the Corpse-Holds are crowded with bodies, there are few living ones to found other than vermin. If the Acolytes have an auspex or other scanner, they can use it to scan for signs of biological life in the vicinity. The base modifier for using any of the preceding skill uses, or any others the players suggest and the GM deems appropriate, is Difficult (–10). Once the Acolytes score a cumulative total of 6 degrees of success on these tests, they find the Sable Traders’ location. The GM should keep track of the degrees of success, so that he can interrupt the skill tests to resolve the various encounters detailed under Encounters in the Corpse-Holds.
@@ -4354,8 +4174,6 @@ The Inheritors’ plan to take control of the Oath Unspoken requires more than j
 As the Acolytes search the holds, they come across one such group, responding to the requests for assistance and promise of rewards and vengeance that the Inheritors have circulated throughout the deep holds. It numbers roughly half again as many as the warband’s members, and is made up of vile wretches. They do not attack the Acolytes on sight, but respond poorly to inquiries or displays of authority.
 
 The group consists of one mutant or outcast per Acolyte (adjusted as necessary using the threat threshold rules); use the Fleshbent and Thug profiles from pages 408 and 387 of the Dark Heresy Core Rulebook, respectively. They are led by a spiteful and insane rogue psyker known as Ripken. He was born to one of the work-clans aboard the Oath Unspoken and forced to flee into hiding at a young age when his psychic abilities began to manifest. Consequently, Ripken hates the Oath Unspoken and all those aboard with an all-consuming passion, and is ready to give his own life in support of the Inheritors’ plan to destroy them all. To represent Ripken, use the Warp-Caller profile on page 409 of the Dark Heresy Core Rulebook.
-
-92 Chapter II: To the World of Bone
 
 ### Setting the Scene: The Corpse-Holds
 
@@ -4407,8 +4225,6 @@ Fighting in the Corpse-Holds is potentially an extremely gruesome scenario. Stac
 
 The GM might wish to include other effects in response to failed attack tests or just to keep things interesting, such as vermin bursting forth from body piles and running across the floor, or blasts of frosty air from overhead vents. Such unexpected events can inflict a penalty to tests during that round, or even cause characters who fail an Agility test to be limited to a Half Action as they deal with the distractions.
 
-93 Chapter II: To the World of Bone
-
 <!-- page 95 -->
 
 ## Darker Than Sable
@@ -4428,8 +4244,6 @@ For additional information on the cult, see The Children of the Inheritance on p
 While the Acolytes can discover much about the cult after tracking down their hiding spot, there are also opportunities to uncover bits of information throughout this chapter, some of which might not seem relevant except in hindsight. Acolytes who specifically look for information and ask questions about the cult throughout their time aboard the Oath Unspoken can learn some of the following from various sources aboard the ship, at the GM’s discretion. However, it is impossible to discover much concrete intelligence from anyone not directly in the cult.
 
 Acolytes who ask questions about Thaur can learn about the Eulogus Askelline (see page 111) from crew and passengers. Some individuals might be brazen enough to speak of the factional divisions rumoured to exist within the Eulogus. Additionally, whispered rumours speak of walking dead seen in Thaur’s dark forests. GMs should allow Acolytes who survived Desolation of the Dead to make the connection between these rumours and the events of that adventure using a Challenging (+0) Logic test.
-
-94 Chapter II: To the World of Bone
 
 ### Betrayed
 
@@ -4467,8 +4281,6 @@ The Acolytes can learn much of the same information by interrogating a captured 
 
 Whether or not the Acolytes arrive in time to stop them, the Children of the Inheritors leave some of their possessions behind, intending to retrieve them before their final attack. These include several minor xenos artefacts similar to those the Acolytes have already seen, three more vials of the viscous, purple fluid described on page 21, and a pouch containing several score of Thaurian bone-chip coins.
 
-95 Chapter II: To the World of Bone
-
 <!-- page 97 -->
 
 ## Fiery Heavens
@@ -4488,8 +4300,6 @@ Parathas Hayne and his followers attack shortly after the Oath Unspoken exits th
 The bridge of the Oath Unspoken is a large chamber, approximately 45 metres across at its widest point, and its roof rising to a height of 20 metres from the primary deck. Additionally, the terraced crew stations descend another five metres. The dominant features of the bridge are the Lord-Captain’s command throne, the Navigator’s seclusion blister, the ornate arches and which support the domed ceiling, and the massive vista panels at the front of the room. Statues depicting winged, robed figures grasping swords adorn the walls and several of the larger console banks. Numerous other features crowd the bridge, including many console terminals, cogitator banks, viewscreens on articulated brass armatures, and thousands of wires, cables, pipes, and data-bundles linking the various tech-devices, as well as many members of the crew.
 
 Excluding the Navigator’s blister, there are two entrances to the bridge, both located on the rear wall. One bulkhead door exits to the corridor beyond, and another door leads to the Lord- Captain’s ready room. See the map on page 99 for a representation of the main locations and their arrangement.
-
-96 Chapter II: To the World of Bone
 
 #### Proper Precautions
 
@@ -4523,8 +4333,6 @@ The forces available to Parathas Hayne depend in part on previous encounters wit
 
 During the voyage to their blessed home world of Thaur, the Inheritors have acquired additional armaments from the Oath Unspoken’s thriving black market, both for themselves and their hirelings. Approximately half of the attacking forces carry either an autogun, or an autopistol and chainblade. Hayne and three of his most favoured Proselytes each carry a specially consecrated krak grenade, which they intend to use as part of their destructive ritual once they control the bridge. Some of the others, especially the hired mercenaries, can also carry a single frag grenade or other weapons at the GM’s discretion, to better balance the encounter as well as to make for a thrilling conclusion to this chapter.
 
-97 Chapter II: To the World of Bone
-
 <!-- page 99 -->
 
 ### The Battle for the Oath Unspoken
@@ -4544,8 +4352,6 @@ In addition to the combatants, upwards of a hundred crew and servitors man the s
 #### Battle Events
 
 The final, desperate battle of the chapter is a complex encounter involving numerous NPCs and other concerns. For general advice on handling such a large combat, see the GM Guidance: Running Large Combats sidebar on this page. Several important events during the battle are outlined in the following pages; these serve to provide some structure to the combat. The GM can use these events to steer the encounter, preventing it from collapsing into a chaotic brawl. However, he should aim for controlled chaos in this battle—while it is important for him and the players to understand what is happening, the players should also understand
-
-98 Chapter II: To the World of Bone
 
 ### GM Guidance: Running Large
 
@@ -4589,8 +4395,6 @@ Amongst the mutant scum storming the bridge, one towering bulk of muscle wields 
 
 The rogue psyker Ripken, though not as powerful as Parathas Hayne, nonetheless greatly bolsters the attackers with his unnatural powers. If the Acolytes can stop him, it is sure to improve their odds. He is well-defended by the mutants and outcasts under his sway, and uses his powers from a distance while his minions provide him with cover.
 
-99
-
 <!-- page 101 -->
 
 #### Save the Navigator
@@ -4626,8 +4430,6 @@ a surprise assault against the Inheritor forces.
 Another method is to keep track of pivotal events throughout the battle, concluding it once the Acolytes have successfully dealt with a number the GM secretly sets in advance. For more granularity, the GM can use the threat level for each adversary and tally them as each is defeated, and use a predetermined number of cumulative threat levels for the Acolytes to secure victory.
 
 A simple way to resolve the battle while ensuring that the players get to experience all the events is to simply resolve each event and then conclude the battle in the defenders’ favour narratively, with the exact outcome based on the Acolytes’ success. If the Acolytes overcame the challenges, the battle concludes with a solid victory and acceptable losses, while a poor showing by the Acolytes means the defenders barely scrape by only through outside aid, and with terrible casualties.
-
-100 Chapter II: To the World of Bone
 
 <!-- page 102 -->
 
@@ -4665,8 +4467,6 @@ effectively calls for as many living sacrifices as possible, in order to “nour
 
 Alongside the scroll is map, torn from a larger atlas, showing a section of a planet’s surface. While unmarked, the map is of a region of Thaur, as an Acolyte who passes an Ordinary (+10) Common Lore (Askellon Sector) or Navigate (Surface) test can confirm. A spot on the map is circled, though it is not annotated or labelled. This spot is the location of the statue of Saint Merusaad, which the Acolytes can discover by comparing the map portion to a more complete, labelled map and passing an Ordinary (+10) Navigate (Surface) test, or conferring with an individual knowledgeable about Thaur and its geography (such as Anzaforr or Cincayde.). If the Acolytes show the map to Morrinoe, it concerns her greatly, as she recognises the spot as being above one of the forbidden locations on the charts she has previously brought to Lord Pyre (see A Secret Arrangement on page 121). Though her unknowable vows and alien psychology prevent her from plainly explaining this to the Acolytes, she can emphasise again the importance of stopping the Inheritors. In addition, she can tell the Acolytes not to look at the surface of the marked location, but beneath it.
 
-101 Chapter II: To the World of Bone
-
 <!-- page 103 -->
 
 #### A Message from the Arch-Heretek
@@ -4696,8 +4496,6 @@ It is very possible that not all Acolytes survived their voyage on the Oath Unsp
 The following are some of the possible other adventures the Acolytes might pursue during or after the events in this chapter:
 
 • Faroval Tesorri is actually the leader of a Slaanesh sensory-cult, one devoted to excesses of gastronomic pleasures. A disciple of the depraved gourmaster Kellum Lim, who appeared in Desoleum seemingly from nowhere to take the hive’s culinary senses by storm, Tesorri seeks to further his master’s efforts on Thaur. The Acolytes might encounter him planetside after resolving the adventure and be forced to stop him before he seduces Lord Pyre to his corpulent side. • Within the Corpse-Holds are bodies that are no longer whole. Revealed during the combats within, many are missing limbs or organs. All show the signs of precise surgical work, which could mean a group eager for illicit ingredients for chems is at work or some more sinister cult is eager for sacrificial items. The Acolytes might even begin to worry about the dishes served at the Lord-Captain’s table. • One of the “cultists” participating in the battle for the bridge is in fact a Surena Dynasty saboteur. This might be revealed through examining the dead, or careful questioning from Anzaforr (who might even recognise a distinct accent or speech pattern). Such a discovery could rock the carefully maintained peace between the two dynasties, and plunge the sector into a new war. The Acolytes might be called upon (especially if they owe the Rogue Trader any favours) to aid him in seeking a secretive but effective retribution.
-
-102 Chapter II: To the World of Bone
 
 <!-- page 104 -->
 
@@ -4790,8 +4588,6 @@ Skills: Charm (Fel) +30, Command (Fel) +30, Commerce
 Talents: Blademaster, Combat Master, Disarm, Halo
 
 of Command, Hip Shooting, Lightning Attack, Peer (Rogue Traders), Quick Draw, Step Aside, Swift Attack, Two-Weapon Wielder (Melee, Ranged) Traits: Touched by the Fates (3), Unnatural Fellowship (2) Gear: Refractor field, bionic leg (left, +2 Toughness bonus included above in left leg Hit Location), stylish recoil gloves, flamboyant and expensive clothing, rare trinkets and jewellery, heirloom carapace armour Web of Favours and Oaths: Aristide Anzaforr has travelled constantly across the Askellon Sector for many decades, and has worked hard to establish an incredible web of contacts in that time. While aboard his vessel and in his good graces, an Acolyte may use Aristide Anzaforr’s Influence characteristic for any Influence test he would make. If an Acolyte fails one of these tests, however, the Lord-Captain asks some favour of the Acolyte (be this information, the name of a contact, or perhaps something more dangerous) before he allows the Acolyte to use the name of the Anzaforr Dynasty again.
-
-103 Chapter II: To the World of Bone
 
 <!-- page 105 -->
 
@@ -4943,8 +4739,6 @@ Special: Blast (3), Concussive (2)
 
 Skills: Athletics (S), Tech-Use (Int) +10 Talents: Double Team, Rapid Reload Gear: Liveried uniform, Anzaforr flak armour
 
-104 Chapter II: To the World of Bone
-
 <!-- page 106 -->
 
 #### Morrinoe, Eldar Ranger
@@ -5054,8 +4848,6 @@ scores two extra degrees
 of success on successful
 
 Stealth tests.
-
-105 Chapter II: To the World of Bone
 
 <!-- page 107 -->
 
@@ -5206,8 +4998,6 @@ Skills: Charm (Fel) +20, Command (Fel), Linguistics (High Gothic) (Int) +20, Sch
 #### Confessor Graves
 
 The Confessor is a marked contrast to his elderly colleague, and is a firebrand noted for preaching the eternal damnation of all enemies of the Emperor. Moving amongst the pilgrims since the Oath Unspoken left Desoleum, Graves has lashed them ceaselessly with sermons ranging from sacrifice and mortification to ceaseless vigilance and the persecution of all blasphemers. Subtlety is not in his arsenal; if the Acolytes do enlist his aid, they might soon come to regret it, as Graves unleashes a mindless and directionless pogrom, inciting the pilgrims to acts of wrath and cleansing.
-
-106 Chapter II: To the World of Bone
 
 <!-- page 108 -->
 
@@ -5421,8 +5211,6 @@ Pen 2 Clip — Rld — Wt 6 Kg Avl SC
 
 Skills: Command (Fel), Deceive (Fel) +10, Dodge (Ag) +10, Intimidate (S) Talents: Double Team, Takedown Gear: Robes, unholy icons, 1d10 Thaurian bone-chips Directed Action: If there are one or more other Inheritors within 10 metres, this character gains a +10 bonus to Weapon Skill and Ballistic Skill tests.
 
-107 Chapter II: To the World of Bone
-
 <!-- page 109 -->
 
 ## Chapter III: Nightmares Remembered I
@@ -5499,8 +5287,6 @@ Thaur is home to many elaborate and unusual crypts, tombs, and sepulchres across
 
 The crypts and tombs of the Great Ossuaria descend for some distance below ground. Over the millennia, many of these structures have delved deeper and deeper as succeeding generations of the sector’s wealthiest noble families come to their final rest. As a result, the ossuarian crypts have run up against or broken through into the truly ancient catacombs of Thaur, some many millennia old.
 
-109 Chapter III: Nightmares Remembered
-
 <!-- page 111 -->
 
 #### The Catacombs
@@ -5518,8 +5304,6 @@ Thaur has seemingly been a holy world as long as humans have lived upon it or ev
 #### Unrecorded History
 
 As with other worlds of Askellon, the true history of Thaur’s pre- Imperial past is known to only a few of those individuals most steeped in forbidden lore, and even then only a fraction of the truth is known. When Mankind first settled Thaur, it was already a tomb. Perhaps not an intentional one, but nonetheless it was the resting place of an ancient xenos culture that had fallen to the veneration of Ruinous Powers and destroyed itself. Perhaps something of this solemn tragedy spoke to the early colonists, but generations of subtle manipulation by elegant alien hands guided the human inhabitants to make it a burial world. Thaur became a place for the nearby planets of what would one day become the Askellon Sector to bury their treasured dead.
-
-110 Chapter III: Nightmares Remembered
 
 <!-- page 112 -->
 
@@ -5553,8 +5337,6 @@ The head of the Eulogus Askelline is the Lord of the Wake, an office currently h
 
 Pyre spends very little time and effort in his official capacity as governor of the living, spending most of his time observing the rituals and ceremonies of the dead. He often travels considerable distances for them, and columns of horse-drawn carriages protected by numerous Mournful Guard are a common sight across Thaur. Most of the day-to-day ruling is left to a variety of councillors and bureaucrats who have been essentially running the planet now for decades while Pyre focuses on the needs of the dead.
 
-111 Chapter III: Nightmares Remembered
-
 <!-- page 113 -->
 
 Because so much of his attention is on otherworldly matters, there are vast swathes of business on Thaur that Lord Pyre knows nothing about. He is very nearly oblivious to the rampant illicit cult activity that makes up so much of the duty roster of the Mournful Guard, and due to the nature of bureaucracy, very little about such things is brought to his attention. One aspect of his world’s business is of primary concern to him, however, and that is the smuggling of relics and artefacts. Touching directly upon the sanctity of his deceased charges, Pyre spends a great deal of time and effort trying to curtail smuggling interests on Thaur, and arrests nearly anyone, regardless of credentials, if he suspects that person of smuggling. It is in no small part because of this concern that he has been able to stomach his long association with a mysterious Eldar Ranger who, rumour has it, assists him against these vermin from time to time.
@@ -5581,8 +5363,6 @@ The Children of the Inheritance, sometimes known simply as the Inheritors, are a
 
 Known to only a few, and perhaps not even to the current Lord of the Wake himself, the Eulogus Askelline was originally founded with a more dire purpose than merely seeing to the proper caretaking of the dead. The sect’s secondary purpose also called for them to protect against something from Thaur’s distant past. This has been shrouded by the veil of ages, forgotten over the millennia by all but the most fanatical and devoted members of the Eulogus. Even then, the majority of those with any knowledge dismiss it as legend. Ironically, this knowledge was the genesis of the Children of the Inheritance. This small kernel of knowledge of Thaur’s earlier inhabitants grew into a profane worship of forgotten xenos deities, under the leadership of Arch-Rector Legatarius Carolus Renthear, himself a powerful and highly placed member of the Eulogus.
 
-112 Chapter III: Nightmares Remembered
-
 <!-- page 114 -->
 
 The primary source of the cult’s knowledge of the ancient xenos comes from direct contact with the artefacts that remain. Proximity with many of these objects produces terrifying visions of a time long before the origins of Mankind. These visions are particularly vivid for psykers and can be utterly mind-shattering; unsurprisingly, many of the cultists are completely insane. Most, however, are able to conceal their madness well enough to continue in their duties as members of the Eulogus Askelline. The lower echelons of the cult have only minimal, if any, direct exposure to the artefacts, and so are in a better state to interact with others.
@@ -5594,8 +5374,6 @@ The impossibly ancient artefacts are vital to the ceremonies and worship practic
 Thaur hides many secrets. On a more mundane level, tomb robbing is a serious problem that keeps the Eulogus Askelline constantly busy. Many of the wealthy and important who find their final rest on Thaur are interred with treasured belongings, and the mausoleums and tombs of the wealthy are commonly decorated with precious metals and gems as well as artwork. The xenos artefacts of Thaur were originally discovered by chance, during the pursuits of more conventional treasures.
 
 The deepest ruins beneath the surface contain many artefacts and relics of a lost xenos race, whose age makes a mockery of Mankind’s concept of elder time. Beings utterly alien in every way moved through wide passageways and within structures that can only be guessed at by the last pitiful remnants left behind after millennia of human presence. Many of the disturbing relics feature a mysterious shape, only vaguely humanoid, always shrouded in impenetrable shadow. Centuries of illicit study and painstaking translation revealed the name of this figure decades ago: Izumat the Awakened. Izumat’s nature has long eluded the proscribed scholars who have sought it, but those in the highest levels of the Children of the Inheritance believe with all their hearts that it is the god of the ancient xenos of Thaur.
-
-113 Chapter III: Nightmares Remembered
 
 <!-- page 115 -->
 
@@ -5617,8 +5395,6 @@ By the end of their civilisation, they had fallen to the worship of Chaos. Among
 
 Suvfaeras has a connection to these profane objects, which are somehow psychically attuned to his daemonic essence, perhaps as a result of intense worship and ceremony as the ancient xenos bathed in the sickly light of Chaos. As such, these objects can invoke Suvfaeras from the Warp and into the Materium. Thus, through dreams, visions, and omens, the mighty Daemon has instructed its followers to gather these items and prepare for its awakening. The process it revealed to them is to create the so-called Blood of Izumat, an unspeakable ritual that uses the artefacts to create a Warp-tainted liquid. They do this with eager obedience, blind all the while to the true nature of their supposed god. Suvfaeras’ contempt for these eager slaves knows no bounds, and once free, it desires nothing more than to consume their souls and enrich itself for the glory of the God of Fate.
 
-114 Chapter III: Nightmares Remembered
-
 <!-- page 116 -->
 
 ## Chapter Overview
@@ -5636,8 +5412,6 @@ After escaping Pyre’s custody one way or another, the Acolytes must push throu
 Having finally gained ingress to the winding and nightmarish catacombs that descend deep into Thaur’s crust, the Acolytes must make their way through the maze-like tunnels while evading the agents of the Children of the Inheritance, and potentially also the servants of Lord Pyre. Further complicating matters is the fact that the Inheritors have members throughout the Eulogus Askelline, including the Ossuarian Custodians who relentlessly patrol the catacombs. These hidden cultists work to deter or kill the Acolytes, and put them in the difficult position of being unable to trust any of the locals.
 
 When they reach the site of the ritual, the Acolytes discover that they are too late, arriving in time to witness the final intonations that commence of the dark rite and the manifestation of the Daemon Prince Suvfaeras. However, the ritual is not yet complete. The Daemon is not yet at its full strength, and the ritual culminates with the mass sacrifice of the thousands of worshipers attending the celebration of Saint Merusaad far above, on the planet’s surface. The Acolytes must stop the nascent Daemon from gorging itself on the unsuspecting pilgrims above, lest it become unstoppable.
-
-115 Chapter III: Nightmares Remembered
 
 <!-- page 117 -->
 
@@ -5664,8 +5438,6 @@ Port Restful is one of Thaur’s primary spaceports. Nonetheless, it is minuscul
 Port Restful consists of a clearing in the otherwise forested area, approximately three kilometres across. A four-metre high wall of human bones held together with mortar surrounds the port. Compared to the spaceport the Acolytes travelled through to reach the Oath Unspoken, Port Restful is almost shockingly primitive. It consists of a handful of levels, with basic, functional landing platforms of cracked and blackened plascrete struts rising off the ground. Most are poorly maintained or showing signs of neglect. A few pads consist simply of patches of compacted, scorched dirt.
 
 Numerous labourers from nearby villages attend the port, offering manual labour and some semi-skilled services for travellers. The official staff similarly come from the nearby villages, although there are minimal prefabricated lodgings on-site for use by members of the Adeptus Terra. Even for a port of its small size, the Adeptus Mechanicus presence is limited and its shrine to the Omnissiah barely noticeable.
-
-116 Chapter III: Nightmares Remembered
 
 <!-- page 118 -->
 
@@ -5702,8 +5474,6 @@ Once the Acolytes do surrender, or are forcibly subdued, the Mournful Guard sear
 #### Prisoners
 
 If the Mournful Guard have to forcibly restrain the Acolytes, they securely bind them with manacles and thoroughly search them. Once the Acolytes have made any sort of violent overtures toward the Mournful Guard, they must subject to this treatment, even if they voluntarily surrender after exchanging gunfire or blows. The Mournful Guard are trained enforcers, and automatically find all items that the Acolytes did not purposefully conceal. To determine if the Mournful Guard find any concealed items, the Mournful Guard make an Opposed Awareness test against the Acolyte’s Stealth for each item, with the difficulty of each test modified based on the size and shape of the item, as well as any special rules (such as a concealed holster). Weapons and other personal effects are separated and placed in locked cabinets in the oubliette once they reach the Palace of the Wake.
-
-117 Chapter III: Nightmares Remembered
 
 <!-- page 119 -->
 
@@ -5747,8 +5517,6 @@ The dungeons of the Palace of the Wake are substantial and very, very old, possi
 
 The Grand Cathedral of the Wake is where the Lord of the Wake holds regular services, and where Thaur’s most esteemed guests receive their final rites. Though it stands apart from the palace, the two monumental structures adjoin, to ease the Lord of the Wake’s travel. The cathedral is a massive structure in the High Gothic style, built much later than the palace itself. It is home to numerous relics and houses a number of high-ranking priests of the Eulogus Askelline, and thus is under constant guard.
 
-118 Chapter III: Nightmares Remembered
-
 <!-- page 120 -->
 
 #### The Caserne
@@ -5787,8 +5555,6 @@ The meeting with Lord Pyre is best run as a social encounter taking full advanta
 
 His primary goal in meeting with the Acolytes, whether formally in his guest hall or as they suffer interrogation at the hands of one of his excruciators, is to discover more information about the smuggling that plagues his world. The avenue by which he approaches this goal depends on what he knows, or believes, about the Acolytes. If he thinks them smugglers, he approaches it as an interrogation. However, if the Acolytes reveal that they are also in pursuit of smugglers, and convinces Lord Pyre of the truth of this, he changes his attitude significantly. In this case, he is also willing to put his own resources at the Acolytes’ disposal toward the end of stopping the smugglers.
 
-119 Chapter III: Nightmares Remembered
-
 <!-- page 121 -->
 
 #### Guilty Until Proven Otherwise
@@ -5818,8 +5584,6 @@ If, however, the Acolytes are forthcoming with Lord Pyre, he can fill in gaps in
 If the Acolytes are carrying the map fragment recovered from Parathas Hayne and show it to Lord Pyre, he immediately recognises the marked location as the tomb of Saint Merusaad, and makes the connection to the recently-begun celebration of the saint’s martyrdom. If the Mournful Guard discovered the map while searching the Acolytes, they show it to Pyre prior to his meeting with the PCs. In this case, he brings the map out at an appropriate time to inquire about it. If Pyre still believes the Acolytes to be enemies at this time, he accuses them of planning some disruption or attack on the celebration.
 
 If it somehow comes to pass that Lord Pyre learns of the ritual from the Acolytes but still does not trust them enough to release them, he arranges to have a group of Mournful Guard march to the ritual site and stop it. Of course, the Guard are not up to the task of banishing a Daemon, and they will fail without the Acolytes’ support. Once the Acolytes escape and arrive at the site, they might encounter and join forces with this very same group—or arrive only to find their torn corpses.
-
-120 Chapter III: Nightmares Remembered
 
 <!-- page 122 -->
 
@@ -5855,8 +5619,6 @@ Deciphering any meaning from the unfamiliar charts requires an Ordinary (+10) Li
 
 The charts found in Lord Pyre’s chambers date to a previous visitation of the Eldar Ranger. During the Oath Unspoken’s current journey to Thaur, Morrinoe has once again brought along a set of charts. Depending on events thus far, these charts could already be in Lord Pyre’s possession, in which case he carries them on his person, or they might still be with Morrinoe. This is left to the GM’s judgement based on previous events and the Acolytes relationship with the Ranger. If the Acolytes requested Morrinoe accompany them to Thaur’s surface, she might take the opportunity to deliver the charts personally. It is possible that she could elude the Mournful Guard when they take the Acolytes prisoner, only to reappear later at the palace, in which case she might also help the Acolytes to escape. However, the Eldar has a strange and inscrutable sense of humour, and it is equally likely that she would allow herself to be captured, counting on her arrangement with the Lord of the Wake to release her.
 
-121 Chapter III: Nightmares Remembered
-
 <!-- page 123 -->
 
 ### Taking Leave
@@ -5881,8 +5643,6 @@ The Acolytes’ equipment is stored in storage cabinets near the stairs leading 
 
 Should the Acolytes contemplate violence against Lord Pyre due to a desire for vengeance or any other reason, it is worth reminding the players out-of-character that murdering an Imperial Commander—and highly ranked member of the Ecclesiarchy—is a dangerous move that is sure to invite retribution, and might negatively impact their Influence. If this is insufficient and the Acolytes insist on following through with their murderous intentions, the GM should possibly have Lord Pyre burn a point of Fate Threshold to survive. The GM should follow through with appropriate consequences in-game. At the very least, the Mournful Guard take offence at the murder of their leader, and bend their full power to pursuing and punishing the Acolytes, which is sure to make the remainder of the adventure more challenging. Such an action should also have repercussions to their Inquisitor’s Influence and his view towards his Acolytes, especially if he is particularly devout or has attachments to the Ecclesiarchy.
 
-122 Chapter III: Nightmares Remembered
-
 <!-- page 124 -->
 
 ## Into the Forest
@@ -5902,8 +5662,6 @@ This encounter can occur at any time as the Acolytes traverse the forest, or eve
 As you make haste through the forest, a human figure shambles into the road not far ahead. As you approach, you realise the figure shows clear signs of decay, its flesh hanging in rotten tatters and putrid juices issuing from its many ruptures. As the horror of this sets in, crashing branches announce the arrival of more walking corpses.
 
 Facing the warband are a number of corpse-crawlers (see page 400 of the Dark Heresy Core Rulebook) equal to the number of Acolytes (though the GM can use the threat threshold system to add more if he wants to create a serious threat). The corpse-crawlers are already occupying host bodies, in which they remain until destroyed. If the Acolytes are supported by Anzaforr’s armsmen or the Mournful Guard, increase the number accordingly so that the Acolytes still face a challenge while their armed backup fight the rest of the monsters narratively. Depending on the GM’s desires, these crawlers can also have the Fear (1) trait to create an especially horrific encounter.
-
-123 Chapter III: Nightmares Remembered
 
 <!-- page 125 -->
 
@@ -5934,8 +5692,6 @@ The village includes a single store that caters to visitors. Though the shopkeep
 The villagers of Afterlife live out their days in a chemically induced dream-state. How long this state of affairs has been the norm is impossible to say, but most likely the majority of the villagers have never known any other existence. Perhaps as a result of this bizarre state of being on the cemetery world, or perhaps due to half-remembered memories of a time when their minds were clear, they believe that they are, in fact, dead and exist in the afterlife. Strangely, this does not prevent them from providing useful information to the Acolytes, nor is their behaviour particularly strange. For them, it is simply the way of things.
 
 Convincing the villagers of their mistake is no easy task. For their part, they assume the Acolytes are recently deceased, having not yet accepted their new condition. Any Acolytes who earnestly attempt to convince the villagers of the truth should attempt an Opposed Difficult (–10) Charm test, or even a Logic test if they resort to carefully reasoned arguments, against their Willpower. An Acolyte who succeeds can convince any villagers affected by his test that they are, in fact, alive. However, it is questionable if this accomplishes anything other than turning those individuals’ worldviews upside down, as the Acolytes do not have time to correct the misconceptions of the entire village. Convincing the villagers does nothing to counteract the effects of the chemicals influencing their behaviour, and they accept the news with the same detachment that accompanies all their other activities. A Difficult (–10) Logic test can link their odd behaviour, the normal effects of mindshade, and the native corpse-crawlers, together to arrive at the reason for their behaviour assuming the Acolyte already knows the connection between the creatures and the drug.
-
-124 Chapter III: Nightmares Remembered
 
 <!-- page 126 -->
 
@@ -5981,8 +5737,6 @@ The Acolytes might try to find an entrance on their own. This is most feasible i
 
 If the Acolytes spent some time in the village of Afterlife, they possibly picked up rumours about certain members of the Eulogus Askelline barring entrance to the catacombs. They might have also used the villagers’ tales to craft a workable map from their descriptions. With a successful Charm, Command, or other appropriate skill test at the GM’s discretion, the Acolytes could have also persuaded villagers to take them to the entrance in question, where they find it under guard.
 
-125 Chapter III: Nightmares Remembered
-
 <!-- page 127 -->
 
 Whichever method the Acolytes employ, they should eventually arrive at a small tomb away from the main road through the Great Ossuaria. The process of entering the tomb is described under Entering the Catacombs later on this page.
@@ -5996,8 +5750,6 @@ If the Acolytes follow the Inheritors, they arrive at a small ossuary tomb, the 
 #### Entering the Catacombs
 
 Whatever method they choose, the Acolytes eventually come to a small crypt set a ways off from the main road carrying the pilgrims to the shrine of Saint Merusaad. The small crypt is a single-level building of rectangular shape, approximately six metres by eight metres and constructed almost entirely from human bones, now overgrown with vines and moss. A wrought-iron gate set in the bone doorframe is the only entrance. Though it is far from the only entrance to the catacombs, this crypt provides the most direct access to the portion of the catacombs that the Inheritors are using for their dark ritual.
-
-126 Chapter III: Nightmares Remembered
 
 <!-- page 128 -->
 
@@ -6045,8 +5797,6 @@ On a world of graves, it is inevitable that stories of hauntings arise. Even bef
 
 As the Acolytes explore the catacombs, the GM should describe periodic strange events, increasing in frequency as time passes, indicating the direness of the situation. Many of these events should evoke the long-dead xenos that once inhabited the catacombs, although the Acolytes might or might not make this connection. The phenomena include the sound of strange voices chanting in an unknown language drifting through the tunnels, flickering lights with no cause, strange patterns that appear on the walls only to shift or vanish when one looks away, and glimpses of inhuman figures on the edge of perception. In addition to these, the GM can generate results from Table 6–2: Psychic Phenomena on page 196 of the Dark Heresy Core Rulebook. Results that specifically affect “the psyker” can either be ignored, or applied to a psyker amongst the warband, as these individuals are particularly susceptible to the reality-rending effects of the Inheritors’ ritual.
 
-127 Chapter III: Nightmares Remembered
-
 <!-- page 129 -->
 
 ### Navigating the Catacombs
@@ -6079,8 +5829,6 @@ For the most part, the catacombs receive very little traffic. The catacombs cove
 
 The Acolytes can, once again, use any Thaurian xenos artefacts recovered from the Inheritors to guide their path. Because the artefacts in the Acolytes’ possession are linked to the Daemon Suvfaeras, they react to the ritual currently in progress (which is using a vast number of the artefacts, refined into the substance known as the Blood of Izumat). However, the catacombs are home to many such artefacts as-yet undiscovered, particularly the lower one travels, limiting their use. While it is not feasible to use the artefacts as a sole means of locating the cult’s ritual site, their use can enhance other methods. Acolytes using the artefacts’ responses to gauge their proximity to the ritual gain a +10 bonus to any tests to find their way. If the Acolytes have discovered the secrets of the Blood of Izumat, or possess a sample of this vile, purple fluid, they gain an additional +10 bonus to these tests (to a total of +20). Alternatively, the GM can allow Acolytes to reference the artefacts with a Hard (–20) Awareness test, counting all degrees of success toward the target total.
 
-128 Chapter III: Nightmares Remembered
-
 <!-- page 130 -->
 
 #### The Psyker’s Sense
@@ -6104,8 +5852,6 @@ As the Acolytes search for the location of the Inheritors’ ritual site, they m
 The group of Inheritors includes a number of Proselytes equal to the Acolytes’ number, led by two Disciples. The Game Master should adjust this as needed to create a enemy force slightly below an average threat threshold value for the warband, including any allies the Acolytes might have at this stage. The Inheritors know the tunnels well, and attempt to use this to their advantage by setting an ambush, concealing themselves behind piles of bones, stalagmites, or xenos statuary. The GM should secretly make Awareness tests for each Acolytes (with a +10 bonus for any who state they are actively watching for an ambush), opposed by a single Stealth test by one of the Disciples. Acolytes who win the Opposed test spot the ambush in time; those who fail are Surprised during the first round of combat.
 
 If the Acolytes are in disguise, the GM should first call for one of the Acolytes to make a Deceive test, opposing one of the Disciple’s Scrutiny test. If the Acolytes are wearing actual Inheritor robes, give them a +20 bonus to the test. If the Acolytes win this Opposed test, the cultists approach them and ask questions in an attempt to verify their identities first. If the Acolytes win by three or more degrees of success, the Inheritors briefly acknowledge their presence (mistaking them for loyal cult members) as the cultists pass by to continue searching elsewhere.
-
-129 Chapter III: Nightmares Remembered
 
 <!-- page 131 -->
 
@@ -6155,8 +5901,6 @@ guidance of Carolus Renthear. If the Acolytes
 
 begin attacking the cultists, a small number of them (one per Acolyte, or a group with a threat threshold slightly lower than the Acolytes’ potency should dictate) disengage from the ritual and fight back, holding the Acolytes off as the rest continue to chant and pour more and more of the vile Blood of Izumat into the writhing pool of purple liquid.
 
-130 Chapter III: Nightmares Remembered
-
 <!-- page 132 -->
 
 ## The Remembered God
@@ -6185,8 +5929,6 @@ Though all Daemons of the Warp exhibit unique characteristics, their unholy pres
 
 In addition, Acolytes who completed the adventure Dark Pursuits faced this same Daemon before. Even for Acolytes who do not possess the psyker’s gift, its aura of wrongness and terror is distinctive. Acolytes who faced it in the form of a Daemonhost earlier can make a Routine (+20) Psyniscience test to recognise the Daemon’s familiar presence, despite its different form.
 
-131 Chapter III: Nightmares Remembered
-
 <!-- page 133 -->
 
 If Suvfaeras (as a Daemonhost) previously encountered the Acolytes, it immediately sees through any disguises they might wear and recognises them. Its reaction depends on how their previous meeting unfolded, but presuming the Acolytes destroyed its host form, it is likely to thank them for releasing it from that fleshy prison—though this mocking appreciation will not stay its fell hand in exacting revenge for the humiliation of defeat. If the Acolytes did not manage to destroy its Daemonhost form during the adventure, they can rightly assume that it eventually overcame its bindings to reform its immortal form within the bosom of the Warp. Alternatively, the GM might have it emerge from the pool still as a Daemonhost, taunting the Acolytes to goad them into destroying its fleshy prison.
@@ -6201,8 +5943,6 @@ Once Suvfaeras collects the five artefacts from cultists (at the rate of one eac
 
 If the Acolytes have not already made the decision, they must now choose whether to pursue the Daemon Prince or the cult leader. For the activities of Suvfaeras as he seeks to anchor himself to reality see The Collection (page 133), and The Harvest (page 134) for details on following and confronting Renthear. The Daemon Prince’s full profile can be found on page 141.
 
-132 Chapter III: Nightmares Remembered
-
 <!-- page 134 -->
 
 ### The Collection
@@ -6214,8 +5954,6 @@ Destroying Suvfaeras’ physical form is an important step to banishing it to th
 The additional artefacts are concealed in hidden chambers and lost passageways. The doors to these chambers are utterly invisible to human eyes, seeming to simply open at the Daemon’s presence. Each time Suvfaeras reclaims an artefact, it converts it into the purple fluid, which flows into its injuries and restores its unnatural flesh. Any Acolyte who witnesses Suvfaeras mending itself with an artefact should be able to discern roughly what the Daemon is doing (and the obvious problem it poses to the Acolytes if they wish to banish Suvfaeras by destroying its body). The Acolytes can also destroy an artefact before Suvfaeras reaches it by simply inflicting more than 7 points of damage against it.
 
 Suvfaeras begins the encounter ignoring the Acolytes, moving toward the nearest artefact (unless it happens to be in their possession). Suvfaeras continues doing so until such time as the Acolytes manage to inflect damage on it. At that point, its ire boils to the surface, and the Daemon moves to strike down the Acolytes (focusing first upon those who possess one of the artefacts, which it takes back, then on any Acolyte who successfully damages it). Whenever Suvfaeras is suffering 10 or more wounds (or Critical damage), it shifts its priorities to restoring itself by reclaiming the nearest artefact. Any Acolyte who says he is watching as the Daemon reclaims one of the artefacts into itself notices the creature’s eye grow brighter and its damaged flesh healing (an Ordinary (+10) Awareness test), but suffers 1 Insanity point as mortal eyes were not meant to witness such sights. If the Acolytes destroy all of the nearby artefacts (or Suvfaeras absorbs them all), the Daemon puts its full attention on obliterating the Acolytes.
-
-133
 
 <!-- page 135 -->
 
@@ -6236,8 +5974,6 @@ If the Acolytes defeat Suvfaeras prior to confronting Renthear, they might belie
 When the Acolytes confront Renthear, the Daemon Prince emerges from below, bursting up through the bone-wrought floor of the shrine and attacking them. If the Acolytes already defeated Suvfaeras, it is in a weakened state, with all of its characteristics reduced to half their normal value. However, if the Acolytes chose to pursue Renthear first, the Daemon uses its normal profile.
 
 If the Acolytes defeat the Daemon, its shadowy form blasts apart, only to reform over the next 1d5 rounds around the artefacts Renthear carries (the GM should freely adjust this to provide an exciting climax). In order to truly banish the Daemon Prince, the Acolytes must slay Renthear and destroy the last artefact—the unholy alien skull. This unnatural object is protected by swirling sorceries, and has a defence value of 15. The character who destroys this powerful xenos relic feels something pull at his soul, tearing away a part of it as it slips back into the Immaterium. He immediately suffers 1d10 Corruption points to represent this terrible loss even at the moment of his triumph.
-
-134 Chapter III: Nightmares Remembered
 
 <!-- page 136 -->
 
@@ -6262,8 +5998,6 @@ Game Masters can use these and other actions as springboards for short adventure
 Should the Acolytes decide it is the only way to stop the Daemon, they might choose to destroy the worshipers rather than allow Suvfaeras to claim their souls. Normally, executing such a large number of individuals would be an impossible feat—but the Acolytes could very well have an ally above with a powerful ship, fully capable of destroying the area through orbital bombardment. Of course, aside from the matter of consigning thousands of innocent pilgrims to death, there is the matter of wreaking untold destruction on the Great Ossuaria, something which is sure to earn the enmity of the Eulogus Askelline and of Lord Pyre in particular, regardless of the reasons.
 
 For the Acolytes to even have a chance of convincing Rogue Trader Anzaforr to go through with such a dire task, the Acolytes must have already established a strong alliance with him. Even so, the Acolytes must succeed at a Hard (–20) Charm test, or a Very Hard (–30) Command or Intimidate test. If successful, and if the Acolytes act in time, the bombardment does kill the pilgrims and prevent Suvfaeras from claiming their souls. However, the consequences should be dire. At the minimum, the Acolytes all gain the Enemy (Thaur) talent and lose 2d10 Subtlety. Other effects might include additional Enemy talents, the loss of Peer (Anzaforr Dynasty) if they previously gained this talent, and even a loss of Influence (and for their Inquisitor as well), depending on how the Acolytes comport themselves both leading up to and in the aftermath of the event.
-
-135 Chapter III: Nightmares Remembered
 
 <!-- page 137 -->
 
@@ -6291,8 +6025,6 @@ The following are some of the possible other adventures the Acolytes might pursu
 
 • Amongst the villages of Afterlife is a Vestal who deserted his post after witnessing a horrific event. Now as dreamaddled as the others, he can be identified from his frayed yet recognisable dress and higher-class manner of speech. Any questions about why he is here only results in catatonic stares while his arms wildly gesture as if to say the things his mind cannot. He might have seen a blood-sacrifice or a minor daemonic summoning, or perhaps even led the event himself. Only weaning him off the mindshade influence might restore his sanity and allow the Acolytes to uncover the mystery. • Deep within the catacombs, the Acolytes find a collapsed passage with blood spatters along the floor and walls. Plasma burns and advanced shell casings, including a crushed graviton gun power canister, litter the area. Further examination of reveals a hidden passageway that leads to a chamber filled with a bizarre range of items. Within are treasures including xenos weaponry, heretically modified servo skulls, unnatural flora not native to Thaur, and even several other vials of the unholy blood. Investigation is needed to determine if these belonged to the Inheritors or some other cult, perhaps even more dangerous than the one the Acolytes just defeated.
 
-136 Chapter III: Nightmares Remembered
-
 <!-- page 138 -->
 
 ## Adventure Aftermath
@@ -6318,8 +6050,6 @@ Rogue Trader Anzaforr has seen a violent clash aboard his ship that might have s
 There is also Morrinoe, the Eldar Ranger. It is possible there are other slumbering gods on Thaur, making her work there even more vital. She has many other tasks across the sector, though, in order to help ensure her people survive the future struggles of which the Craftworld Miandrothe’s Farseers have spoken. There are terrible things coming for Askellon that she fears to contemplate, and only through the actions of herself and the many others who act across the sector will her race endure. It is very possible the Acolytes will encounter her again in the course of her inscrutable duties; given what happened on Thaur, she might choose to explain her actions instead of simply killing them if they unwittingly interfere.
 
 Lastly there is the Daemon Prince Suvfaeras. Impossibly ancient, made immortal long before humanity became a species, the creature bides its time in the Sea of Souls. It has noticed these Acolytes, and will enjoy twisting fate about them for the amusement of Tzeentch. Perhaps foul luck might bedevil them in the future, or extraordinary coincidence spoil their attempts at subtlety. Minor daemonic manifestations could occur more frequently, and iridescent feathers might be found strewn inside locked quarters. Attempts to use psychic powers are now likely to draw unwelcome attentions from the God of Fate. More worrisome, when Suvfaeras emerges back into reality, the Acolytes are sure to be the focus of its intricate and damnable schemes.
-
-137 Chapter III: Nightmares Remembered
 
 <!-- page 139 -->
 
@@ -6402,8 +6132,6 @@ Pen 3 Clip — Rld — Wt 3 Kg Avl NU
 #### Special: Balanced, Power Field
 
 Skills: Charm (Fel), Command (Fel) +20, Forbidden Lore (Thaur) (Int) +30, Linguistics (High Gothic) (Int) Talents: Halo of Command Traits: Touched by the Fates (2) Gear: Heavy and elaborate armoured robes, ceremonial headgear, chains of office, religious and mourning pins, Censer of Mourning Censer of Mourning: One of the most powerful talismans of office the Lord of the Wake is entrusted with is the most holy Censer of Mourning, a small, ancient device worn as a heavy necklace. It is an important religious symbol for the world, and grants a +20 to any Social skill tests towards loyal Thaur natives. It also contains an force field generator that acts as a Best quality conversion field (see page 168 of the Dark Heresy Core Rulebook).
-
-138 Chapter III: Nightmares Remembered
 
 <!-- page 140 -->
 
@@ -6571,8 +6299,6 @@ Special: Blast (3), Concussive (2)
 
 Skills: Athletics (S) +10, Awareness (Per) +10, Intimidate (S) Talents: Double Team Gear: Manacles, micro-bead, respirator, flak armour uniform, 1d5 bone-chip coins Knowledge of the Beat: Guardians seldom wander far from their assigned beats during their regular duty schedule. Because of this they are usually well-known to all in their area of responsibility. As long as a Guardian is in the pursuit of his lawful duty in his assigned area, he may re-roll one failed Awareness or Investigate test per encounter.
 
-139 Chapter III: Nightmares Remembered
-
 <!-- page 141 -->
 
 #### Ossuarian Custodian
@@ -6725,8 +6451,6 @@ F o r c e S w o r d Class Melee
 
 Skills: Awareness (Per) +10, Charm (Fel), Command (Fel) +20, Deceive (Fel) +20, Psyniscience (Per) +20, Stealth (Ag) +10 Talents: Bastion of Iron Will, Resistance (Psychic Powers), Strong Minded, Warp Sense Traits: Psy Rating (5), Touched by the Fates (2) Psychic Powers: Crush, Flame Breath, Fire Shield, Foreboding, Spontaneous Combustion Gear: Gorgeous ceremonial robes inlaid with optic-dazzling unholy symbols, blasphemous icons, profane texts, and an array of xenos artefacts Arsenal of Fate: Carolus Renthear holds the lion’s share of the Inheritor’s portable relics. He bears upon his person a pouch containing the dust of an ancient xenos king, a diadem with a single purple gem carved into the likeness of an eye, and a vial of the Blood of Izumat. While he has these items, he can chose to gain an additional Half Action that must be used in that turn to perform a Focus Power test or sustain an existing psychic power. Each time he does this, roll 1d10 and add any degrees of failure he scored on tests in that turn. If the result is 9 or higher, one of the items bursts into an obscene light and is destroyed.
 
-140 Chapter III: Nightmares Remembered
-
 <!-- page 142 -->
 
 #### Daemon Prince Suvfaeras (Izumat Unveiled)
@@ -6796,8 +6520,6 @@ Half 6 Full 12 Charge 18 Run 36 Threat 53 W a r p T a l o n s Class Melee
 Pen 2 Clip — Rld — Wt — Avl — Special: Lance
 
 Skills: Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +30, Command (Fel) +30, Deceive (Fel) +20, Dodge (Ag) +20, Psyniscience (Per) +30 Talents: Combat Master, Warp Sense Traits: Baleful Presence (20), Daemonic (3), Dark sight, Fear (4), Flyer (9), From Beyond, Psyker (PR 6), Size (6), Unnatural Strength (2), Unnatural Toughness (4), Unnatural Willpower (2) Psychic Powers: Assail, Haemorrhage, Molten Beam, Puppet Master, Smite, Telekine Shield, Warp Speed Gear: Warp-infused bone armour Prince of the Immaterium: Suvfaeras is a creature of the deepest pits of the Warp, its very flesh anathema to the fabric of reality. The effect this has on human minds nearby is different from person to person, but as reality wears thin around them, none are completely free from its hellish influence. Whenever a character within 15 metres fails a Willpower test, he suffers 1 Corruption point. Flood of Unreality: No mortal being can hope to manipulate the raw stuff of the Warp with the skill of a creature who has bathed in its orphic light for millennia. The Daemon Prince gains an extra Half Action each turn, which it can use in that turn either to maintain its Flying altitude or manifest a psychic power. Dark Reclamation: Suvfaeras can spend a Half Action on its turn to reclaim one of the corrupted artefacts with which it has physical contact. This process melds the artefact back into its daemonic flesh, or destroys the artefact to release its energies, but in doing so heals the Daemon of 1d10 damage.
-
-141 Chapter III: Nightmares Remembered
 
 <!-- page 143 -->
 

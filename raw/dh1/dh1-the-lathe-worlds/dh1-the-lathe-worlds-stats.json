@@ -1,7 +1,7 @@
 {
  "slug": "dh1-the-lathe-worlds",
  "pages": 146,
- "chars": 665713,
+ "chars": 665624,
  "avg_chars": 4559,
  "empty_pages": [
   145
@@ -10,10 +10,11 @@
  "glyphs": 891558,
  "dup_dropped": 230527,
  "rotated_dropped": 3652,
- "table_dropped": 1989,
+ "table_dropped": 1900,
+ "running_dropped": 0,
  "tables_rendered": 7,
  "lig_joins": 0,
  "dup_ratio": 0.2586,
- "seconds": 89.7,
+ "seconds": 50.2,
  "error": null
 }

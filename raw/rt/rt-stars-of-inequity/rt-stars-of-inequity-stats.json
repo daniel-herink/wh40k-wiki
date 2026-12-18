@@ -1,8 +1,8 @@
 {
  "slug": "rt-stars-of-inequity",
  "pages": 146,
- "chars": 660990,
- "avg_chars": 4527,
+ "chars": 660366,
+ "avg_chars": 4523,
  "empty_pages": [
   142
  ],
@@ -11,9 +11,10 @@
  "dup_dropped": 30512,
  "rotated_dropped": 11866,
  "table_dropped": 0,
+ "running_dropped": 148,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0447,
- "seconds": 33.2,
+ "seconds": 41.3,
  "error": null
 }

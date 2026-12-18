@@ -53,8 +53,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Game Workshop Limited 2009. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/ devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000–2009, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 Product Code: RTP5
 
 For more information about the Rogue Trader line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
@@ -70,8 +68,6 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 In ROGUE TRADER, the party’s starship is more than a mere means of transportation. It is intended to be an additional member of the party, with a design that is unique to its Rogue Trader and his crew. More than that, a starship also has its own quirks, idiosyncrasies, and personality traits. Sometimes these make sense, like the cruiser that bristles with martial pride and eagerly engages its foes. However, sometimes the strangest combinations—a skittish warship or a wrothful transport with a death cult in Hold 24— can make for the most interesting background stories and roleplaying opportunities. This supplement is intended to aid the players and GM in the starship creation process, by breaking it down into a stepby-step process. Charts detail the available choices at every
 
 step, and page references are included to refer back to the core rulebook. However, creating the ship is really only the first step. Once all the nuts and bolts are in place, the GM should sit down with his players and the entire group should determine their ship’s history. The easiest place to start devising its history is the result the group rolled on Table 8–2: Past Histories. Obviously, if a ship was wrested from a space hulk, or contains strange and exotic xenos technology, it will factor greatly into the ship’s story. However, other aspects of the starship’s construction can be just as important. For example, a starship’s Machine Spirit Oddity can prove an excellent story point. What adventures resulted in a frigate having a nose for trouble, and what travails did the stoic light cruiser have to endure? Beyond that, even a starship’s Components can provide story hooks, especially if those Components are xenostech or archeotech in origin. What dark deals did the ship’s former captain make to outfit his vessel with a ghost field, and could it be a source of trouble if the Inquisition suddenly takes an interest? A good background story helps bring a ship and its crew to life, and also provides the GM with any number of plot hooks and building blocks for further adventures. On the last page, this supplement has a “cheat sheet” for starship combat, for quick references in the heat of battle. Note: A copy of the ROGUE TRADER Core Rulebook is required to use this supplement.
-
-3
 
 <!-- page 4 -->
 
@@ -107,8 +103,6 @@ Lunar-class cruiser Cruiser 75 60
 
 When selecting the hull, make sure it costs less Ship Points than the Explorers have available. To properly outfit their vessel, the Explorers will likely need at least five or more extra Ship Points after they have selected their Hull. Once the hull has been selected, take note of how much Space the hull provides for the starship’s Components.
 
-4
-
 ## STEP 3: DEVELOPING PERSONALITY
 
 Roll once on Table 8–1: Machine Spirit Oddities (ROGUE TRADER page 197) and once on Table 8–2: Past Histories (ROGUE TRADER page 198). Be sure to record each on the starship character sheet, and make note of the affects they will have during the starship’s construction, as well as the affects they will have on the end result.
@@ -139,8 +133,6 @@ When adding Components to a starship, the Explorers must be aware of their stars
 
 Essential Components Appropriate Hull Types Power Space SP Drives Jovian Pattern Class 1 Drive Transports 35 Generated 8 - Lathe Pattern Class 1 Drive Transports 40 Generated 12 +1 Jovian Pattern Class 2 Drive Raiders, Frigates 45 Generated 10 - Jovian Pattern Class 3 Drive Light Cruisers 60 Generated 12 - Jovian Pattern Class 4 Drive Cruisers 75 Generated 14 - Warp Engines Strelov 1 Warp Engine Transports, Raiders, Frigates 10 10 - Strelov 2 Warp Engine Light Cruisers, Cruisers 12 12 - Gellar Field Geller Field All Ships 1 0 - Warpsbane Hull All Ships 1 0 +2 Void Shields Single Void Shield Array All Ships 5 1 - Multiple Void Shield Array Cruisers 7 2 - Ship’s Bridge Combat Bridge Transports, Raiders, Frigates 1 1 - Light Cruisers, Cruisers 2 2 - Command Bridge Raiders, Frigates 2 1 +1 Light Cruisers, Cruisers 3 2 +1 Commerce Bridge Transports 1 1 - Armoured Command Bridge Raiders, Frigates 2 2 - Light Cruisers, Cruisers 3 2 - Ship Master’s Bridge Cruisers 4 3 - Life Sustainers M–1.r Life Sustainer Transports, Raiders, Frigates 3 1 - M–1.r Life Sustainer Light Cruisers, Cruisers 4 2 - Vitae Pattern Life Sustainer Transports, Raiders, Frigates 4 2 - Vitae Pattern Life Sustainer Light Cruisers, Cruisers 5 3 - Crew Quarters Pressed-crew Quarters Transports, Raiders, Frigates 1 2 - Pressed-crew Quarters Light Cruisers, Cruisers 2 3 - Voidsmen Quarters Transports, Raiders, Frigates 1 3 - Voidsmen Quarters Light Cruisers, Cruisers 2 4 - Auger Arrays M–100 Auger Array All Ships 3 0 - M–201.b Auger Array All Ships 5 0 - R–50 Auspex Multi-band All Ships 4 0 - Deep Void Auger Array All Ships 7 0 +1
 
-5
-
 <!-- page 6 -->
 
 ## STEP 5: SELECTING SUPPLEMENTAL COMPONENTS
@@ -152,8 +144,6 @@ Table 1-4: Supplemental Components
 Once Components are selected, tally their required power and space, add that to the required power and space of the Essential Components, and make sure the total is less than or equal to the starship’s available power and space. Lastly, redeem any remaining Ship Points for Profit Factor.
 
 Supplemental Components Appropriate Hull Types Power Space SP Macrobatteries Thunderstrike Macrocannons All Ships 2 2 1 Mars Pattern Macrocannons All Ships 4 2 1 Mars Pattern Macrocannon Broadside Light Cruisers, Cruisers 4 5 1 Sunsear Laser Battery All Ships 6 4 1 Ryza Pattern Plasma Battery All Ships 8 4 2 Lances Starbreaker Lance Weapon All Ships 6 4 2 Titanforge Lance Weapon All Ships 9 4 2 Titanforge Lance Battery All Ships 13 6 2 Cargo and Passenger Quarters Cargo Hold and Lighter Bay Raiders, Frigates, Light Cruisers, Cruisers 1 2 1 Compartmentalized Cargo Hold Raiders, Frigates, Light Cruisers, Cruisers 2 5 1 Main Cargo Hold Transports 2 4 1 Luxury Passenger Quarters All Ships 2 1 1 Barracks All Ships 2 4 2 Augments and Enhancements Augmented Retro-thrusters Raiders, Frigates 3 0 2 Augmented Retro-thrusters Transports, Light Cruisers 4 0 2 Augmented Retro-thrusters Cruisers 5 0 2 Reinforced Interior Bulkheads Transports, Raiders, Frigates 0 2 2 Reinforced Interior Bulkheads Light Cruisers, Cruisers 0 3 2 Armour Plating* Transports, Raiders, Frigates 0 1 2 Light Cruisers, Cruisers 0 2 2 Armoured Prow* Cruisers 0 4 2 Tenebro-Maze* Transports, Raiders, Frigates 1 2 2 Light Cruisers, Cruisers 2 3 2 Additional Facilities Extended Supply Vaults All Ships 1 4 2 Crew Reclamation Facility All Ships 1 1 1 Munitorium Transports, Raiders, Frigates 2 3 2 Munitorium Light Cruisers, Cruisers 3 4 2 Temple-shrine to the God Emperor All Ships 1 1 1 Librarium Vault All Ships 1 1 1 Trophy Room All Ships 1 1 1 Observation Dome All Ships 0 1 1 Murder-Servitors All Ships 1 1 2 *This component may not be selected more than once per vessel.
-
-6
 
 <!-- page 7 -->
 
@@ -178,5 +168,3 @@ During a starship’s Shooting Action, one crewmember may direct the firing of a
 #### EXTENDED ACTIONS
 
 Any crewmember who did not make a Manoeuvre Action or Shooting Action can take an Extended Action at any point during their ship’s turn: • Active Augury: Scans for hidden enemies. • Aid the Machine Spirit: Temporarily boosts the vessel’s attributes. • Disinformation: Calculated lies encourage the crew to fight harder. • Emergency Repairs: Quickly repair damaged parts of the ship. • Flank Speed: Overpowers the ship’s engines, sometimes with dangerous consequences. • Focused Augury: Scan a particular vessel to learn its secrets. • Hail the Enemy: Contact an enemy vessel to intimidate, mock, or make deals. • Hit and Run: Send raiding parties to an enemy vessel to cripple it. • Hold Fast!: Inspire the crew to reduce their lost Morale. • Jam Communications: Stop an enemy ship from using long range communications. • Lock on Target: Use scanners to improve the accuracy of weapons. • Prepare to Repel Boarders!: Rally the crew to fight against impending enemy boarding actions. • Put your Backs into It!: Inspire (or terrify) the crew to work harder. • Triage: Reduce the number of dead crew from combat.
-
-7

@@ -51,8 +51,8 @@
    "match": "exact",
    "page": 37,
    "heading": "Ghibelline Hyperwave Clarion Cannon",
-   "text": "A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand. Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user. 36 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8",
-   "chars": 425
+   "text": "A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand. Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user.",
+   "chars": 373
   },
   {
    "table": 1,
@@ -177,8 +177,8 @@
    "match": "exact",
    "page": 40,
    "heading": "Blasphemous Texts",
-   "text": "These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used. 39 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8",
-   "chars": 578
+   "text": "These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used.",
+   "chars": 526
   },
   {
    "table": 2,
@@ -255,8 +255,8 @@
    "match": "exact",
    "page": 41,
    "heading": "Shrieking Soul",
-   "text": "This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul- 40 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8 energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.",
-   "chars": 1164
+   "text": "This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul- energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.",
+   "chars": 1112
   },
   {
    "table": 3,
@@ -361,11 +361,11 @@
    "match": "exact",
    "page": 42,
    "heading": "Satrophine (Drug)",
-   "text": "Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose. 41 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8",
-   "chars": 615,
+   "text": "Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose.",
+   "chars": 563,
    "category_heading": "Satrophine (Drug)",
    "category_page": 42,
-   "category_text": "Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose. 41 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8"
+   "category_text": "Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose."
   },
   {
    "table": 3,

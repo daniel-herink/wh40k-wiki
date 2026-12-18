@@ -77,8 +77,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2012. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, The Soul Reaver, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-61661-455-3 Product Code: RT12 Print ID: 1360JUN12
 
 Printed in China
@@ -97,8 +95,6 @@ Who Are The Dark Eldar? .....................................................4 D
 
 Escape! ................................................................................... 74 Uprising ................................................................................. 78 Flight from the Shadowspine Pits ..................................... 80 War of Vengeance ................................................................ 81 Return to The Soul Reaver ..................................................... 84 The Renegade Fleet Strikes at Last .................................... 87 War in the Void .................................................................... 89 Assaulting the Reaver ............................................................ 90 Conclusion ............................................................................ 93 Profit and Achievement ....................................................... 94 Chapter IV: The Treacherous Path Dark Eldar............................................................................. 96 Traits and Abilities............................................................ 97 Dark Eldar Characteristics .............................................. 99 Skills and Talents ...............................................................100 Kabalite Warrior Career Path ...........................................102 Dark Eldar Armoury ..........................................................108 Armour and Force Fields ...................................................114 Drugs and Poisons .............................................................116 NPCs and Adversaries .......................................................119 Major Characters ............................................................119 Denizens of The Nexus .................................................122 Slaves of the Cult ............................................................128 Beasts of the Arena .........................................................132 Voidships of the Dark Eldar .............................................135 Vehicles ................................................................................138
 
-3
-
 <!-- page 5 -->
 
 ## Introduction O
@@ -113,8 +109,6 @@ fall the many xenos that inhabit the Koronus Expanse, the Dark Eldar are the mos
 
 he tale of the Dark Eldar is the tale of the decline of the Eldar race. For uncounted millennia, the Eldar dominated the galaxy, their might unchallenged by any other species. However, without anything to threaten them for so long, the Eldar turned their attentions inwards. With every passing generation, the taboos and restrictions of the past fell away in the wake of unconstrained exploration of lore and sensation, until no act was beyond comprehension. Over thousands of years, the potent psychic echoes of generations of depraved acts coalesced within the Warp, growing steadily more potent. Even amidst this, certain places were havens of debauchery within a civilisation that revelled in its own lust for experience. Foremost amongst these places was the city of Commorragh, which grew from a mere port within the webway to the centre of the hedonistic culture that had come to dominate Eldar society. Cults of Sensation thrived within the labyrinthine realm of the webway, hidden from prying eyes and the lingering, puritanical elements of Eldar society. As the psychic mass of coalesced decadence gathered, horrific Warp storms wracked the galaxy. Preferring to use the webway, the Eldar scarcely noticed the oncoming storm. Those few who did perceive the danger fled the homeworlds to try to escape the unknowable doom that was to come. Most, however, remained willfully oblivious to this burgeoning terror, the slumbering god created in the image of the darkest part of the Eldar psyche. The cataclysm that followed was the awakening of that god, a moment when the collective debauchery of the Eldar race emerged as an entity in its own right, and devoured its creators with its first breath.
 
-4
-
 In a matter of moments, the psychic vortex annihilated vast majority of the Eldar species, wrenching their souls from their bodies and subjecting them to an eternity of torments in the maw of a newly-born Chaos god. The few who remained, scattered across the galaxy, were the last survivors of a species on the verge of extinction, and would forever face the inescapable peril of She Who Thirsts, the Ruinous Power known as Slaanesh and the doom of all Eldar.
 
 ## THE DARK CITY
@@ -127,11 +121,7 @@ death of their immortal souls. For the ten millennia since the Fall of the Eldar
 
 members are gladiators extraordinaire, masters of the savage spectacle, creatures both beautiful and deadly and adored by the common populace for their bloodthirsty performances. The Covens of the Haemonculi are ancient and terrible circles of depraved geniuses, masters of impossible sciences and keepers of the secrets of immortality. Beneath these are numerous smaller groups, lower in prestige but no less significant. Reckless gangs of Hellions haunt the skies between the spires, descending to murder and torment any that catch their attention. Enigmatic, deadly Incubi sell their lethal craft to the highest bidder. Winged Scourges flit from their barbed eyries and soar amongst the courts of the Kabals, serving as messengers for the paranoid Archons. In the depths, savage Mandrakes skulk between the shadows, rending the flesh of the unwary with ice-cold talons. The majority of Dark Eldar are born artificially, grown rapidly in vitae wombs and amniotic tubes. Only those with power and wealth have the luxury of raising children naturally, and these Trueborn are raised to rule, taught from a young age the secrets of vicious courtly intrigue, and truly believe themselves to be superior to all those half-born around them. These mighty few are beyond even death, for the wealth and infamy of those who rule in the shadows allows them to secure the services of the Haemonculi, whose vile sciences allow them to resurrect the dead from scraps of flesh and the agony of the tortured.
 
-5
-
 <!-- page 7 -->
-
-6
 
 ## DARK ELDAR IN THE CALIXIS-KORONUS REGION
 
@@ -161,8 +151,6 @@ Throughout this adventure there are numerous GM Guidance sidebars offering the G
 
 THE SOUL REAVER takes place over three distinct chapters, each one following on from the events in the preceding section. The adventure begins when the Explorers meet Salaine Morn, Archon of the Shadowed Thorns and an exile from Commorragh and now the Nexus of Shadows in the wake of treachery of a former comrade. Forming an alliance with her, the Explorers must then infiltrate the Dark Eldar city and steal the core of its power, an ancient alien ship known as The Soul Reaver. Unfortunately, Salaine’s plan is flawed in a way even her devious alien mind cannot predict, and her miscalculation costs the Explorers their freedom, as they are captured and dragged into the Shadowspine Pits to serve as slave gladiators. In the second chapter, the Explorers must rally the slaves of the pit to their cause and start a full-blown uprising to escape. Finally, in the third chapter, the Explorers must make their way across the war-torn Nexus of Shadows to
 
-7
-
 <!-- page 9 -->
 
 reach The Soul Reaver once again, steal the mighty vessel, and then fend off enemies seeking to claim their prize even as a dark intelligence begins to stir aboard the cursed ship.
@@ -174,8 +162,6 @@ The first part of the adventure deals with the Explorers’ first encounter with
 #### Chapter II: Blood, Steel, and Sand
 
 The second part of the adventure follows the Explorers’ trials as slave gladiators of the Withered Blade Wych Cult, the second most powerful faction in the Nexus, and close allies of the Splintered Talon. Even as slaves, the PCs still have a chance to see Salaine’s plans through and complete their lofty goal of conquering the Nexus of Shadows. As gladiators, they need to work their way towards freedom by earning favour and prestige within the dark society surrounding the cult and win battles in the arena so that they can engineer an escape. The slave pits are also a place to make new allies: humans and aliens captured by the Dark Eldar and forced to fight in their endless, sadistic games. Along with these allies, the Explorers must make plans to win their liberty, gathering the resources and support they need. However, what begins as a simple bid for freedom by the PCs quickly escalates into a full-scale uprising, and with the aid of the Explorers, the gladiators and slaves of the Nexus cast off their bonds and turn on their wicked masters.
-
-8
 
 #### Chapter III: Maelstrom of Souls
 
@@ -197,8 +183,6 @@ he Nexus of Shadows is a dark and dangerous artificial world the Dark Eldar cont
 
 in Commorragh largely avoid it. This very danger makes the Nexus an ideal destination for the outcast, however, and exiles from Commorragh such as the Kabal of the Shadowed Thorns find it an excellent based of operations. After all, what is the risk of reality itself falling to pieces at a moment’s notice compared to the agony that the great Archons of Commorragh promise to those who have offended them? Quite apart from its secrecy and the difficulty required to reach its gates, the Nexus is heavily defended against attack from orbit. Even if a fleet reached the Nexus, it would find itself facing a complex network of defence towers and shadow fields with the ability to utterly disorient attacking vessels and scour the sky clear of enemies in a blaze of light and ordnance. For centuries, this network has defended the Nexus and repelled would-be invasions from other Dark Eldar Kabals and xenos raiders alike. Control of the network remains the mark of the master of the Nexus, and the faction that holds the keys to its activation controls every vessel that wishes to land—or to leave. Combined, these factors have kept the Nexus of Shadows hidden for centuries on the doorstep of the Imperium; a shadowed secret from which the Dark Eldar might plunder the worlds of man for their own dark pleasure.
 
-9
-
 <!-- page 11 -->
 
 #### THE GAELAN SPHERE
@@ -208,8 +192,6 @@ The Gaelan Sphere, upon which the Nexus of Shadows was built, is an ancient reli
 #### DISCOVERY BY THE KABAL OF THE SHADOWED THORNS
 
 It was Salaine Morn and her Kabal that first rediscovered the Gaelan Sphere and decided to put it to use. After being exiled from Commorragh, the Archon spent years wandering the webway with her fleet, raiding worlds and looking for a place to claim as her own. The sphere, with its well-hidden location and ancient technology, presented the perfect place for a new home. Unfortunately for Salaine, the sphere’s defences and legions of servitor guardians were too numerous and powerful for her Kabal alone to overcome. Thus, Salaine forged an alliance with Zaergarn Kul and his Kabal of the Splintered Talon, and together they purged the city of its ancient human defences, destroying that which they could not control and sealing away the areas that they could not inhabit. Even though their forces had secured a landing zone and deactivated the aging orbital defences, it was to take years for the Dark Eldar to carve out the areas where they would build their city. As more Dark Eldar came to the Nexus,
-
-10
 
 new sections would be cleared of their ancient automated defences. Often the Dark Eldar would drive thousands of slaves into an area to identify these dangers, or simply to exhaust a turret’s ammunition so it could be destroyed. Other xenos races were also allowed to settle in the Nexus as part of trading missions, though these aliens had to clear their own areas for inhabitation. The lasting result of this wanton conquest by the Dark Eldar and their allies is that many areas of the Nexus still show signs of battle, and the stripped remains of the combat machinery of the sphere is a common sight along its shadowed streets. Occasionally, the Nexus’ old defenders rear their heads once again, but the Dark Eldar usually put them down swiftly.
 
@@ -241,8 +223,6 @@ Zaergarn’s absolute orders are handed down to his Kabal from within his ziggur
 
 Standing in the shadow of the Kabal of the Splintered Talon is the Cult of the Withered Blade and its Succubus, Anyalra. This Wych Cult forms the backbone of the slave trade, and has seen its rise and prosperity since being brought into alliance with Salaine and Zaergarn in the early years of their settlement on the Nexus. Though less numerous and influential than the Kabal of the Splintered Talon, the Cult of the Withered Blade is no less vital to the running of the city, and it is the games of the Shadowspine Pits, along with the beasts and slaves that they keep, that draw much of the trade that keeps the Nexus alive and keep the wicked
 
-11
-
 <!-- page 13 -->
 
 urges of the Dark Eldar residents of the Nexus sated. Unlike Zaergarn and his Kabal, the Cult of the Withered Blade does not overly concern itself with what occurs outside the walls of its arenas, and is interested only in traders and the acquisition and preparation of slaves for combat. Part of this is offering the sadistic entertainment that the Dark Eldar find so vital to their existence, and which other inhabitants of the Expanse are also drawn to out of morbid curiosity. Anyalra has no true appetite for the politics that drove a wedge between Zaergarn and Salaine (though at the time she did find herself caught up between the two warring Archons), and is now more than content that Zaergarn chooses not to leave the ziggurat and that the Kabal of the Splintered Talon takes no active role in her affairs. What does interest the Salaine and her Cult of the Withered Blade is the blood sport that the Cult hosts within the Shadowspine Pits, and the acquisition of suitable slaves and beasts for these games. The Cult is more than happy to trade with the Explorers if they can offer such fighting stock, and invites them to witness their goods in action if the Explorers engage in business with the Cult. However, Anyalra is generally unreceptive to the idea of Salaine returning, or any ambitions to depose the Zaergarn, simply because it would be a change in the status quo. As with many Dark Eldar leaders, Anyalra prefers to wait and see who is near to triumph before casting her lot with anyone hoping to command the Nexus, and does not make a play herself as long as her slave trade and precious games are left undisturbed.
@@ -254,8 +234,6 @@ urges of the Dark Eldar residents of the Nexus sated. Unlike Zaergarn and his Ka
 –Salaine Morn, Archon of the Kabal of the Shadowed Thorns
 
 Zaergarn took most of the Dark Eldar of the Kabal of the Shadowed Thorns and added them to his own forces after Salaine’s defeat and her escape into the void. However, there still a few lurking within the city who have the remnants of allegiance to the Shadowed Thorns and would still hold fealty to Salaine should she return. Whether or not these elements come into play during the course of the adventure is up to the GM, and he can use these lingering sentiments of loyalty, in both Dark Eldar or the other inhabitants of the Nexus, to aid the Explorers if they are in need, or if they seek them out for help. Such loyalists will usually be individuals, some in the service of the Splintered Talon, keeping quiet and hiding their true
-
-12
 
 feelings about the rule of the nexus. Such individuals will also be unlikely to go out of their way or put their lives at risk (they would not have survived this long with such noble ideals, which are anathema to the treacherous Dark Eldar anyway) but could provide information or subtle assistance (such as opening portals within the ziggurat or sneaking the Explorers weapons if they are captured) if offered the right incentives.
 
@@ -279,8 +257,6 @@ While the Kabal of the Splintered Talon is the dominant power in the Nexus, cove
 
 The trade in alien artefacts and forbidden tech is a very profitable one, and there are numerous individuals and organisations within the Expanse that ferry these items into the Imperium, usually via the Calixis Sector. In the Nexus, these powers are collectively known as the Consorvana Ring, as they are led by a woman named Sirissa Consorvana, an ex-Imperial Navy master of ordinance and a veteran pirate. In conjunction with contacts in Footfall, Sirissa has been living in the Nexus of Shadows for several months, after following the slave trail to its location and realising the wealth in alien technology and ancient artefacts that it offers. In this short time, she organised the various scavengers and other traders into a loose alliance and began the shipping of goods back to Footfall while also eliminating several Cold Traders peddling goods from the Nexus who have refused to join her “association of friends.” Although Sirissa has been able to strip out technology from the sphere and trade with the Dark Eldar, she has yet to make a really big score, and has been looking for something to make the hardships of living in the Nexus worthwhile. Recently she learned about The Soul Reaver and the stories of its power, though she does not know it is a ship, only that it is hidden somewhere in the ziggurat. She has set her sights on stealing The Soul Reaver as an end game to her time in the Nexus, once she has plundered what wealth she can from the ruins of the sphere and its Dark Eldar inhabitants. With such an artefact, she believes she could set herself up for life, buying a moon or a ship for herself, and has no interest in the item itself, only the coin it offers. The arrival of the Explorers prompt her to advance her plans if she learns they are also after The Soul Reaver. Out of all the denizens of the Nexus, she is the most likely to recognise the Explorers if they have visited Footfall
 
-13
-
 <!-- page 15 -->
 
 before or made any kind of name for themselves in the Koronus Expanse. Even if she does not know them, it is likely, given her long list of contacts, that they share friends (or enemies). Goals: The Consorvana Ring is after wealth, plain and simple, and Sirissa wants the payday that The Soul Reaver can bring. If things go badly and she is unable to take sole control of the alien vessel, she will settle for a piece of the reward for taking The Soul Reaver. Sirissa also wishes to help liberate her colleague in the Cold Trade, Anja Shen, from the Shadowspine Pits to clear an old debt she owes Captain Shen. Of course, she would prefer to do this without angering the Dark Eldar of the Nexus (at least until such time as she decides to make her final departure from the Nexus with as much of their treasure as her ships can carry). As Allies: Sirissa only has limited information on the Nexus to offer the PCs, given her short time living there. However, her resources are quite considerable given her connections to the Koronus Expanse, and she can offer much in the way of outside support. As an ally, she can get things for the PCs from beyond the Nexus or help them to move about the city undetected aboard the transports and ships of the Consorvana Ring Agents—for a price, of course. Sirissa offers information freely enough, but winning her support enough for her to commit real resources requires passing a Difficult (–10) Charm Test. If the Explorers fail this Test (or their other social interactions with her), Sirissa offers her support anyway, but merely sees the Explorers as another set of marks to trade with and then rob at her convenience. As Enemies: The Consorvana Ring values the chance to make profit above all else, and if it looks like they can make more thrones turning the Explorers in or betraying them, then this is the course they will take. They are averse to excessive risk, however, and usually retreat in the face of substantial force. Assets: Sirissa uses the profile for a Void Pirate Captain from page 373 of the ROGUE TRADER Core Rulebook. At her disposal, she has two Sword-class Frigates and a single Jericho-class Pilgrim Vessel (profiles for these vessels can be found on 194-195 of the ROGUE TRADER Core Rulebook). She also has two squads of five Oathsworn Bodyguards who protect her person and carry out her tasks across the Nexus of Shadows (the Oathsworn Bodyguard profile is on page 372 of the ROGUE TRADER Core Rulebook).
@@ -288,8 +264,6 @@ before or made any kind of name for themselves in the Koronus Expanse. Even if s
 ## THE REAVERS’ MOON
 
 The Nexus of Shadows is a completely fabricated planetoid, its surface a complex web of structures, towers, and supports reaching down to a core of churning machines and grinding engines. Designed by forgotten architects, its once ordered surface and chambers, purposeful towers and sensor farms, and its symbiotic collection of manufacturing facilities have fallen into decay and disarray over the long ages it spent floating alone in the void. In this time, it has strayed from its ancient purpose, whole sections of the artificial world going dark and falling into ruin or becoming twisted and warped by machines gone mad or the flawed programs of cogitators that endlessly fabricate and assemble unnecessary sections with no purpose but to add to the maze of chambers and towers already cluttering up their sectors. On top of the sphere’s own damaged systems and
-
-14
 
 the cancer of time that steadily eats away at its structures and systems, it has sustained damage during its long and lonely voyage through the void. Impacts from asteroids and debris have punched holes in its surface or toppled its towers, radiation and celestial energies have scoured areas clean of life making them deadly to any who stray into them, and in some areas the sphere has picked up alien passengers, creatures that arrived on floating debris or drifting hulks and have since multiplied and flourished in the dark corners of the sphere. The greatest change to the Gaelan Sphere has been, of course, the arrival of the Dark Eldar. Before these sadistic xenos arrived to make the moon their own, it was little more than a ghost ship of ponderous size, adrift in the void and haunted by mindless beasts and half-mad machines. It was Salaine and her Dark Eldar who saw the potential of the cursed world, and so they overcame its initial defences, carved out a place for themselves in the most intact region of the sphere, and thus created what was to become the Nexus of Shadows. They then took over the numerous towers and other structures, adding to them and building their own until they had planted the first seeds of a city. From there, they moved outwards and downwards through the disused and empty spaces of the sphere, driving the aimless machines and alien predators before them. Where they encountered strong resistance or came into contact with a zone toxic to life or too heavily defended by automated defences, they turned in another direction. After all, the sphere contained thousands upon thousands of kilometres of chambers, corridors, and levels to explore and claim, and there was no need to expend unnecessary resources on overcoming a particular area or zone. The result of years of this expansion has been a strange meshing of the Dark Eldar city into the ruins of the Gaelan Sphere. The Dark Eldar twist many existing structures and systems for their own ends while completely ignoring others, leaving many untouched and abandoned even in the heart of their settlements. The arrival of other alien races further expanded the borders of the Nexus, and these new species and factions claimed their own areas amongst the ruins, frequently far from the Dark Eldar city, in remote regions that provide better protection and, above all, privacy. Even with the decades of expansion and settlement by the Dark Eldar, the majority of the sphere remains unexplored and ignored, especially the lower levels, where the ancient machines still hold sway and only the foolish delve too deep.
 
@@ -303,13 +277,9 @@ The palace of Zaergarn Kul is a terrible sight, and is as much a mark of his dom
 
 defensible part of the Nexus, almost impregnable to any form of external attack. The outer layers of the ziggurat, as well as its lower levels, form the Splintered Talon’s garrison and are a vast collection of training pits, living quarters, slave pens, and weapon stores. Tightly controlled and well-patrolled, intruders and interlopers are generally attacked on sight. Even slaves who become lost trying to complete their master’s wishes are shot should they encounter a patrol, as the Dark Eldar do not wait for an explanation and are usually happy for some target practise. In these areas, Drecarus has also reactivated and augmented many of the sphere’s original defences, especially in the lower levels where the Kabal’s minions do not deign to spend too much time. These range from turrets to caches of creatures modified by Drecarus’ mad art to cover many blind spots in the ziggurat’s defence. Even without defences and patrols, the outer skin and lower levels of the ziggurat are a confusing maze to those not familiar with their layout. In addition to the new corridors and chambers added by the Dark Eldar, many others have been sealed up or were destroyed during the initial fighting to take the structure and have never been repaired. The only sure way to find a way to the inner chambers is to follow a patrol or somehow tap into the ziggurat’s ancient control systems, which still slumbers in some of its damaged consoles. The upper levels of the ziggurat were once a collection of sensor arrays and vox towers that guided the sphere though the void. Since the arrival of the Dark Eldar, most of these towers and viewing domes have been turned into mansions for the Archon’s favoured nobles or garrisons for his airborne troops. The Dark Eldar have built their own signature spires, as well
 
-15
-
 <!-- page 17 -->
 
 as a complex network of bridges across the entire crown of the ziggurat, giving it the appearance of a skeletal claw wrapped in a spider’s web reaching for the inky sky. The towers are also where the ziggurat’s defences are strongest. In addition to the sky-borne troops that garrison them, there are dozens of turrets and gundomes armed with weapons capable of hitting ships in orbit. For the Dark Eldar, the towers and their mansions are a playground where the Kabal of the Splintered Talon entertains important visitors and holds special private games high above the city. The largest central tower is also home to the Deathworld Gardens, a collection of some of the most dangerous and aggressive plants from a dozen worlds all carefully selected to create a beautifully fatal arboretum and tended to by Drecarus and others from his Coven. From gantries above the gardens, guests of the Kabal watch the fearsome flora in action as they devour, poison, or dissolve terrified slaves set loose in the elegant hellscape. Other towers house countless other grim collections, including both an extensive menagerie and grotesquery gathered over many years of raiding and experimentation by Drecarus. The deep chambers beneath the ziggurat are the most difficult to access and are protected with numerous checkpoints and defence layers The Sutured Helix installed. There are few slaves in these chambers except those of the Haemonculi’s making, and those unfortunates sent to serve there inevitably end up on the Haemonculi’s experimentation tables. Zaergarn’s inner chambers sit in the heart of the ziggurat, several kilometres above the shadowy domain that the Kabal of the Splintered Talon cedes to The Sutured Helix. The Soul Reaver, the greatest prize of the Kabal of the Splintered Talon and the
-
-16
 
 key to their dominance over the Nexus of Shadows, also rests here. Long ago, Zaergarn tore a hole in the ziggurat and built around the ship, sealing it into the city and hiding it away. It was The Soul Reaver that gave Zaergarn the edge to defeat Salaine (see A Mournful Tale on page 31) and it provides the ziggurat with the power it needs to run its extensive network of defences. The Soul Reaver powers the Razor’s Web, without which the Nexus would be largely defenceless. Almost seven kilometres in length and several kilometres across, The Soul Reaver takes up a large portion of the inner chambers, the corridors connecting to the ship and its prow forming the foundation of Zaergarn’s central tower that reaches up above all the others. The transition from the ziggurat into the vessel is distinct and unmistakable. Cold, grey plasteel walls with blunt pressure doors and heavy bulkheads covered with Dark Eldar accoutrements and spires give way to blackened, rotting arches, fluted supports pock-marked by twisted carvings, and jewelled fixtures that pulse with a sickening glow, marking the shift from one nightmare domain into another. It is here in the heart of this alien ship that Zaergarn is said to reside, where the sound of whispers permeates the air and a strange sense of disquiet lies heavy on the ground. Only the most favoured of his followers may set foot upon The Soul Reaver, and Drecarus’ loyal Wracks guard every entrance, standing vigil with orders to kill any who might disturb the Archon. As a result, there are few who know what the interior of the ship holds, and fewer still who have seen more than a fraction of its chambers and rooms. Those who dwell in the ziggurat’s inner chambers do, however, know that there is a power in the ship that any who must live near it can feel. It is even whispered that the ancient vessel somehow it has a hold on the Archon himself.
 
@@ -327,8 +297,6 @@ Beyond the great ziggurat from which the Kabal of the Splintered Talon rules the
 
 that the sphere once consumed would vary dramatically in size from only a few hundred metres across to more than a kilometre or two in diameter, the gravity-maw is not constructed as a single gate covering the tunnel into the sphere’s interior. Instead it consists of dozens of gates, each able to open independently, with even more gates at lower levels all the way down into the heart of the Gaelan Sphere. The gates are all set into the superstructure of the sphere with steep sloped sides (often surrounded with teeth to catch debris) making each gate a natural pit and perfect for arena combat. The Cult of the Withered Blade makes extensive use of these gates and levels to create dozens of a arenas, including a single central arena (known as the Bloodgate) that can be opened, closed, and otherwise manipulated at will. The ancient systems that allowed the sphere to trap and devour asteroids and other huge space debris are still largely intact, and over the years the Withered Blade has learn to use these systems to control the gravity within the arena. This allows them to move objects from lower levels to upper levels without the need to transfer them through internal corridors and chambers. This function has proven especially useful for the transportation of wild beasts, allowing the Dark Eldar to literally levitate them into the midst of gladiatorial combats. It also allows the Withered Blade to stage unique matches where gravity is either increased or decreased. This can mean fighters struggling around the arena as the weight of their bodies increases to the breaking point or allowing them to leap across its surface in long, slow arcs as they hack at each other midair In some of the “events,” slaves are simply hurled into the arena to be battered by rapidly changing gravity conditions, flying about and crashing into each other and anything else the Dark Eldar choose to throw into the maelstrom of bodies and debris. Bets are then placed on which slave will live the longest or whether a vicious beast can catch a preset number of slaves as it flails about in near weightlessness, trying to close with its equally disoriented prey. As with the Archon’s ziggurat, the spires surrounding the gravity-maw and the levels beneath its many gates are filled with Dark Eldar warriors. In this case, it is the Wyches and beasts of the Withered Blade that fill its halls, training and patrolling their domain. Unlike the Archon’s palace, the arenas are filled with huge numbers of slaves, far more than anywhere else in the Nexus. The Shadowspine Pits are often the first place slaves are brought when they arrive in the Nexus, and the pits are the location of much of the slave trade
 
-17
-
 <!-- page 19 -->
 
 between the Dark Eldar and other xenos. Anyalra oversees much of this, and certain levels and gates are reserved for the trading of slaves, with places for buyers to spectate as the Dark Eldar display their wares and take them through their paces. The most dangerous of the slaves or beasts are kept to the lower levels to keep them away from the Dark Eldar and the business of the arena until they are ready. Being held in the lower gates also means that should Anyalra decide a slave or beast is too much trouble, she can always open the gate and drop it into the blazing heart of the sphere.
@@ -336,8 +304,6 @@ between the Dark Eldar and other xenos. Anyalra oversees much of this, and certa
 #### THE BONESPIRES
 
 The Dark Eldar city has spread across a significant portion of the sphere and the aliens have turned the designers’ original works to their own advantage. Among these modifications are the Bonespires, so named by the Dark Eldar on account of their broken and ruined appearance, like the rotted bones of a beast poking up through a carcass of desiccated flesh and decaying skin. Once part of the huge array of sensor towers, vox relays, and pict arrays that allowed the Gaelan Sphere to study the void around it, the Bonespires are now the domain of the most powerful and prosperous of the Dark Eldar. Those that have not yet earned the honour of joining the Archon in his ziggurat must make do with residing high above the shadow streets of Nexus in gardens and manors purpose-built to suit their own dark designs. Like the towers above the ziggurat, the Bonespires have a dark and hateful appearance, covered in bladed balconies and twisted spikes and needles jutting from their black plasteel stems. Bridges like strands of glittering razor wire reach out between the Bonespires, linking them together, and some towers rise up in tight knit clusters; these are the domains of powerful lords and traders, cut off from the rest of the city below. Many important visitors to the Nexus never see more than the tower gardens of a given lord, making their contracts and securing their goods without ever descending into its depths or setting foot in the Archon’s ziggurat. The Bonespires are not without their dangers, and though the lords of the towers might not play for the fate of the Nexus itself, they can be just as vicious as any Archon when it comes to trade or control of the best spires. Given that the effort to clear out and refit a tower is extensive and costly, many lords prefer to take towers from their rivals to expand their holdings. For the most part, there is little open war between lords, as the Kabal of the Splintered Talon is quick to respond to anything that would cause too much disruption to his city, but any and all other means are accepted. Thus, a lord may spend years undermining a rival with assassination, trade disruption, and sabotage before he is in a position to subjugate his foes without excessive overt violence or damage to the Nexus.
-
-18
 
 #### SPIRES OF DEATH
 
@@ -357,8 +323,6 @@ controlled by different factions, and crude borders established. Much of the pla
 
 The majority of the surface of the Gaelan Sphere and the vast artificial caverns below remain outside the control of the Dark Eldar. These dark zones stretch out from the alien city on all sides for hundreds of kilometres and comprise vast areas where no living soul has wandered for thousands of years. While some visitors to the sphere have led expeditions into these ancient wilds, the Dark Eldar have largely ignored them, expanding out from the edges of their domain as needed and focusing on the protection and trade of their city. As a result, what lies out in these dark regions is unknown, though it can be surmised that there are areas where the ancient systems of the sphere still hold sway and their archaic machines continue to clank and grind away at their endless tasks. It is also likely that solar damage, strong radiation, or virulent toxins have rendered some zones completely impassable to any living thing. Likewise, some areas have become overrun with parasites, collected by the sphere during its millennia of drifting through the void and can be just as deadly to casual trespassers as an area bathed in poisonous vapours or corrosive lakes. The result is a dark wilderness in which the Nexus stands out as a guttering flame of civilisation, albeit of the most twisted variety. Visitors to the Nexus seldom have need to venture into the outlands, as any chance of profit that might be found in long-forgotten halls or vaults are outweighed by the dangers which plague such regions. However, there can be many reasons to leave the city, either to escape the Dark Eldar or find a secret path that requires using old tunnels or hidden chambers. Occasionally individuals might be exiled into the outlands as a punishment, though this is usually reserved for Dark Eldar, and only if the lord or noble passing the sentence would find it amusing to see their kin cast out. Most transgressors are simply killed, and the exile of slaves is considered a waste when their death will occur unseen and unheard by the Dark Eldar. It is also possible to stray into the outlands by accident, as the Nexus has no clear boundaries or walls (especially in the depths of the Shadow
 
-19
-
 <!-- page 21 -->
 
 Arteries). A traveller might well become lost and wander for days, meandering far from the city if luck is against him and only realising his error when he stumbles into an irradiated zone or falls prey to some deep, dark predator. A trip into the outlands, intentional or otherwise, could easily provide material for an entire (if highly dangerous) separate Endeavour, and any sort of xenos horrors that the GM chooses could be present, waiting within the wastes.
@@ -366,8 +330,6 @@ Arteries). A traveller might well become lost and wander for days, meandering fa
 #### THE SUB-LEVELS
 
 The majority of the Gaelan Sphere’s workings sit below its surface, and hundreds of levels of tunnels and chambers reach down deep into the core. Many of these are completely inaccessible to travellers, and exist only to keep the sphere’s great machines working, while others are incomplete, still yet to be finished by the armies of fabricator-engines that fill the sub-levels. Of those shafts that remain, though, there are still countless of kilometres of rooms and corridors stretching all across the sphere and connecting all of its major components and regions. The greatest concentration of these sub-levels exists around the three great command ziggurats, and each is connected by a subterranean highway with central corridors large enough to fly a ship through. Connected to these are thousands of additional junctions and tunnels, which link the ziggurats to other regions and zones, making it possible for a person to get to almost any point on the sphere from one of the great command pyramids, given enough time. Time and age have taken their toll on the sub-levels, and many have collapsed or become sealed, ancient protocols closing heavy blast doors or purging sections to the void to protect the ziggurats against infection, radiation or infiltration by parasites. This has made what was already a confusing maze of tunnels and crossroads even more of a labyrinth, and almost impassable without at least some idea of the network’s original layout. Once, the ancient builders may have used the sphere’s systems to guide them through the tunnel system, the sphere’s great engine governing all transit between the ziggurats and beyond, but now only the most skilled can coax the wizened systems to life and get it to point the way. Even then the machine’s functionality has degraded and is largely incomplete. Like the mind of an old man, it remembers some things but has forgotten others, and using it as a guide comes with its own perils, such as the risk of being sent into a zone without air or gravity or one where the tunnel no longer exists at all. In addition to the confusing layout and vast distances found in the sub-levels, the chambers and tunnels are also filled with other dangers. While a traveller might be misled into thinking they are deserted, it is only their size which makes them appear so, and they can prove just as deadly as the crowded streets of the Shadow Arteries or the courts of the Dark Eldar lords. The primary peril of the sub-levels is the sphere’s own ancient defences, which its builders put in place to protect the sphere against invasion and infiltration. Though they have fallen into disrepair and the systems are but a shadow of their former strength, there remain many zones where deadly machines still lurk in sealed compartments or gun turrets still
-
-20
 
 scan corridors for foes. Alien parasites and predators have also come to call the sphere their home over the centuries. Some of these have claimed hunting grounds where they prey on each other or subsist on the detritus cast down from the Nexus of Shadows. These beasts and vermin vary wildly in size and shape, having drifted in on space debris or in the holds of hulks that have crashed into the sphere’s surface, but all are dangerous to the unwary traveller.
 
@@ -401,8 +363,6 @@ Nexus of Shadows Encounters
 
 Beyond the reaches of the city, the Gaelan Sphere has extensive defences against intrusion, many of these still perfectly operational. If the Explorers are on the alert for traps, they detect them by passing a Challenging (+0) Awareness Test, and can disable them with a Challenging (+0) Tech- Use Test. If the Explorers do not act quickly to disable the defences, they open fire with a number of guns equal to the number of Explorers. Each automated gun uses a Ballistic Skill of 30, and ceases to function when hit by an attack from one of the Explorers. The guns use the following profile: (Heavy; 90m; –/–/5; 1d10+7 I; Pen 2; Clip 50; Reload 2 Full).
 
-21
-
 <!-- page 23 -->
 
 #### SCAVENGERS
@@ -420,8 +380,6 @@ There are places in the Nexus where the Dark Eldar pile the butchered remains of
 #### DARK ELDAR PATROL
 
 A cadre of Splintered Talon Kabalite Warriors (see page 122 for the Kabalite Warrior profile) is either patrolling an area for the Archon or on its way to another part of the city. There should be twice as many Kabalite Warriors as there are Explorers, or three times as many if the Explorers are Rank 4 or above. For especially powerful groups of Explorers, the GM can add heavy weapons and vehicles to the patrol. These Dark Eldar are not inherently hostile to the Explorers unless they have been told to look for such a group, but question the presence of any aliens on the Nexus. The Explorers must pass an Ordinary (+10) Charm, Deceive, or Blather Test to avert the scrutiny of the patrol or else make an Opposed Silent Move or Concealment Test versus the Awareness of the Dark Eldar to avoid their notice. If the Explorers fail either Test by more than 3 Degrees of Failure, the Kabalite Warriors open fire.
-
-22
 
 #### DARK ELDAR HUNTERS
 
@@ -471,11 +429,9 @@ Many areas in the sphere are toxic to life and dangerous even to enter. When the
 
 The Explorers run across a cadre of Dark Eldar Wyches (see page 124 for the Wych profile), marauding through the lower depths of the city, which may or may not attack on sight depending on the actions of the Explorers. These Dark Eldar are not inherently hostile to the Explorers unless they have been told to look for such a group, but question the presence of any aliens on the Nexus. The Explorers must pass a Difficult (–10) Charm, Deceive, or Blather Test to avert the scrutiny of the patrol or else make an Opposed Silent Move or Concealment Test versus the Awareness of the Dark Eldar to avoid their notice. If the Explorers fail either Test by more than 3 Degrees of Failure, the Wyches immediately initiate hostilities. The patrol numbers twice as many Wyches as there are Explorers, or three times as many if the Explorers are Rank 4 or above. For especially powerful groups of Explorers, the GM can add additional exotic weapons.
 
-23
-
 <!-- page 25 -->
 
-24
+
 
 <!-- page 26 -->
 
@@ -490,8 +446,6 @@ The Explorers run across a cadre of Dark Eldar Wyches (see page 124 for the Wych
 –Salaine Morn, Archon of the Shadowed Thorns Kabal T
 
 he Soul Reaver centres on Archon Salaine Morn’s plan to take back the Nexus of Shadows and destroy her rivals for control of this Dark Eldar outpost. For the GM, this means that how the Explorers meet Salaine, their relationship with her, and the kind of deal they strike with her and her Kabal have an overarching effect on the plot and its final outcome. The first part of the adventure therefore focuses on the PCs’ meeting with Salaine, the formulation of a plan to take back her city, and the creation of some kind of accord between the Explorers and the Dark Eldar Archon. The GM can then use this foundation to influence other aspects of the adventure and the reactions of Salaine and other important NPCs, not to mention the final outcome of the adventure and any rewards the Explorers might garner for themselves. There are numerous ways in which the Explorers can encounter Salaine Morn and her Kabal, and the GM should choose one that suits the nature of his group and plays to their ambitions and the desires of their characters, whether they are driven by the need for wealth, vengeance, or faith in the God-Emperor. Because Salaine is an alien, and a dangerous one at that, some groups of Explorers might have trouble dealing with her or find it difficult to trust her enough to even entertain anything she has to say, preferring instead to shoot first and praise the God-Emperor for their handiwork later. Therefore before the adventure begins, the GM should consider the best way for Salaine to meet the group and how a measure of accord, if not true trust, might be fostered between the Archon and the Explorers that can lead to them helping her further her plans and thus launch the adventure.
-
-26
 
 ## The Thorns of Commorragh
 
@@ -519,8 +473,6 @@ Every Rogue Trader has a reputation either for good or ill, and it trails him li
 
 to a seedy local establishment to find out if they are suited to this task. The Explorers have the chance impress Skallag, and can do this by succeeding at a Challenging (+0) Charm Test to win him over with their words or an Arduous (–40) Carouse Test to prove their mettle otherwise. If they succeed on one of these Tests, the Explorers convince Skallag of their worthiness. If they fail, he insists upon inspecting their vessel first, and the Explorers must demonstrate its power to him in a suitable fashion. Once Skallag has been convinced, one way or the other, he brings them to Salaine to discuss the specifics of the job. Skallag does not volunteer the fact that Salaine is a Dark Eldar Archon, but makes no particular secret of it if asked once the Explorers are in his good graces. The GM can also use this method of introduction to link the Endeavours within THE SOUL REAVER to another adventure. It could be that one of the Explorers’ previous Endeavours was in fact a task set for them by Salaine (in which case, she might approach them more directly). Alternatively, she might ask an intermediary like Skallag to observe the Explorers while they complete a short Endeavour (either created by the GM and Explorers or as part of another adventure entirely). At the end of the adventure, the intermediary then tells the Explorers of an interested party who has observed their skill and wants to meet with them.
 
-27
-
 <!-- page 29 -->
 
 #### BROTHERHOOD OF BLOOD
@@ -530,8 +482,6 @@ The Explorers’ encounter with Salaine might not have anything to do with the A
 #### THREATS AND TREATIES
 
 While Salaine is more inclined to coax the Explorers into an alliance with offers of wealth and power, in certain circumstances she might decide to get their aid through coercion. The GM should only consider this path if making any kind of
-
-28
 
 alliance with the Dark Eldar would be completely against the motivations of the group. If for instance the Explorers have close ties to the Ministorum or Puritan elements of the Inquisition, they might never consider willingly working for a xenos, and certainly not one as dangerous and repulsive as a Dark Eldar Archon. In this instance, the GM can present a situation in which the players must do the Archon’s bidding because it represents the lesser of two evils. The means of coercion should be such that it prompts the Explorers to action but also does not simply provoke them to attack Salaine directly. No group of players likes being told what to do or feeling that they are powerless to alter their fate, and so the GM should go to lengths to engineer a situation in which they believe that doing Salaine’s bidding will led them to a chance to both achieve a tangible goal for themselves or a greater good. The GM can achieve this in a number of ways: Salaine might know the location of something of value to the Explorers that they have lost and refuses to reveal it until they have stolen The Soul Reaver. This should be something of immense value to them (like their Warrant of Trade, a lost loved one, or a holy relic of St. Drusus, for example) and it should also be essentially out of their reach without the Archon’s help. She could alternatively hint at a future attack by the Kabal of the Splintered Talon upon one of their worlds, which threatens to massively impact their Profit Factor, but again withhold the key information until the Explorers assist her. Whatever it is, the GM should maintain the impression that if the Explorers travel to the Nexus and try to steal The Soul Reaver, they eventually get their chance to both get what they want and repay Salaine for her manipulation. Particularly zealous Explorers might also be tempted with the chance to destroy the Nexus of Shadows, or at least disrupt the Dark Eldar’s trade networks.
 
@@ -555,8 +505,6 @@ Salaine Morn has dealt with dozens of alien races, including humans, and has a k
 
 The most straightforward way to entice the Explorers into a deal with Salaine is profit. By taking over the Nexus and destroying the Kabal of the Splintered Talon, Salaine will be able to offer the PCs a substantial amount of wealth (provided they are not too picky about its source). For many crews, this is probably enough, and she need not go much further, and even if she does need to convince them to aid her in a different way, money is still likely to be a part of any deal. Exactly how much and what form this profit takes is up to the GM (see Profit and Achievement on page 94 for more guidance on Profit Factor rewards for stealing The Soul Reaver and helping Salaine take power), though it will most likely be rooted in the lucrative slave trade of the Nexus.
 
-29
-
 <!-- page 31 -->
 
 #### A FEAST OF VENGEANCE
@@ -570,8 +518,6 @@ Dark Eldar do not have the same restrictions on their use and understanding on t
 #### WORLDS UNCHARTED
 
 Salaine has travelled far and wide across the Koronus Expanse and beyond, visiting places no human ship has ever seen. During this time she has gathered hundreds of star charts and secret routes through the webway. She might offer some of these charts to the Explorers if they are not overly concerned with wealth or are averse to profiting from the slavery of the Nexus. What these charts show and where they lead is up to the GM, though they could conceivably mark out many unsettled worlds ripe for profit or the location of ancient and forgotten treasures. The charts might also shed light on the webway within the Expanse, and with the right Eldar technology alongside the maps, might even allow the Explorers to use the webway to reach certain far-flung destinations, cutting down their transit time and even reducing their exposure (and therefore danger) from the warp.
-
-30
 
 ## AN ALIEN ALLIANCE
 
@@ -595,15 +541,11 @@ Archon Salaine Morn of the Kabal of the Shadowed Thorns was cast out from Commor
 
 With The Soul Reaver, Zaergarn was able to channel energy from every death that occurred in or near the Nexus and turn it into raw power for his Kabal and, more importantly, the defence network he had been building. Unaware of this development, Salaine made her move and ordered her fleet to attack the Kabal of the Splintered Talon, assuming that the two Archons still shared control of the defence network. She also took the further precaution of using her elite soldiers to disable the generators that powered it. She made alliance with the Cult of the Withered Blade, and, as a final measure, dispatched a vile Mandrake to enter Zaergarn’s palace and kill him. Somehow, despite the thoroughness of her attack from all angles upon her rival Archon, the plan collapsed around her. When Salaine began her attack, the towers which her lieutenants and Wych Cult allies had told her were inactive suddenly sprang to life and carved a bloody swathe through her fleet. Worse still, somehow Zaergarn had seemingly survived her assassin, issuing his orders through the Haemonculus Drecarus. As the finely wrought plan fell to pieces, the Cult of the Withered Blade chose to change sides and made parley with the Kabal of the Shadowed Thorns before retreating to their own sections of the city. Outmatched and with no aid coming, Salaine was forced to retreat, leaving the Kabal of the Splintered Talon in command of the city. Even as she drew the remaining fragments of her host back into the shadows, Salaine Morn swore she would return to reclaim the Nexus, and to exact her bitter toll of revenge.
 
-31
-
 <!-- page 33 -->
 
 #### THE PLAN
 
 Salaine’s plan is to retake the Nexus and kill Zaergarn Kul, though while he controls The Soul Reaver, the city and his fortress remain nigh impregnable. Salaine knows that if she were to launch an assault on the city with The Soul Reaver still active, Zaergarn could use it to not only power but also boost the output of the Razor’s Web, and her fleet would be hardpressed to make a landing, let alone win the ensuing battle. On top of the problem presented by the defence network, Zaergarn can use The Soul Reaver to awaken the Gaelan Sphere’s own defences and power the weapons of his Kabal. Worse, as she has learned from her spies in the city after her first defeat, the more of Salaine’s army that is killed and the more of Zaergarn’s troops who die in the defence of the city, the more energy the Archon will have to use for his weapons as The Soul Reaver funnels the essence of the dead into raw power. Because of the critical importance of The Soul Reaver, Salaine has devised a plan to take it out of the equation before she launches her attack, and thus swing the odds back into her favour. While it might be possible to destroy The Soul Reaver, Salaine has no idea what effects this might have, and regardless, she covets the power of the alien artefact for herself. Therefore, she wants to steal it, drag it away from the city, and turn it to her own ends once she understands how Zaergarn uses it to absorb the power of the dead. This is an audacious plan, as it amounts to nothing less than tearing a voidship free of its place built into the heart of Zaergarn’s ziggurat, dragging it out of the city, and then out of the webway to guarantee that its connection to the sphere is entirely severed. Once it is removed, Salaine’s fleet can strike—it must still contend with the voidships of the Splintered Talon, of course, but with surprise on her side, victory would be within her grasp. To achieve this, Salaine tells the Explorers that they need to infiltrate the Nexus and find a way into the Archon’s palace. The Soul Reaver stands at the centre of the palace, its hull secured amidst the towers that sprout from the ziggurat and make up the core of the Archon’s palace. Charges must be set around the base and sides of the vessel to destroy the supports and web of walkways holding it in place and sever
-
-32
 
 it from the grid that powers the Razor’s Web. The Explorers must also enter the lonely halls of the cursed ship itself to place a device that Salaine provides, which she claims can both scramble any automated defences the vessel may possess and give her critical information about The Soul Reaver. Salaine warns the Explorers from personal experience that the ship’s twisting corridors and vast, empty chambers are both difficult to navigate and unsettling in the extreme, and asks may even openly question whether or not the Explorers are suited to the task, especially if she thinks they need an extra push to agree to the mission. Once they agree, she tells them to seek out a jeweled pedestal within a main chamber to which all routes should eventually lead, and place the device there. Once the device and the charges are in place, the Explorers’ vessel must make a run on the palace, slide through the Archon’s defences, and grapple massive tow-cables onto The Soul Reaver’s prow. Then it must tear the ship free and drag it away, robbing the Kabal of the Splintered Talon of the artefact’s near endless power. At the same time that the Explorers are making their escape in their vessel, Salaine’s renegade fleet can commence its attack. Salaine has chosen the Explorers for such a daring and bold plan for two reasons: firstly they are among the only individuals with the power and skill to reach the Archon’s palace and place the charges. Secondly, their ship is among the best in the renegade fleet, and the only one with the brute strength to successfully drag The Soul Reaver into the void. Salaine and some of her finest warriors accompany the Explorers to the surface of the Nexus, and though they cannot help them sneak into the palace, they can assist the Explorers in the city if needed before Salaine goes off to complete other tasks, such as trying to manipulate the Cult of the Withered Blade into staying out of the ensuing battle and disabling the back-up power sources for the Razor’s Web. However, if the Explorers draw too much attention to themselves, or become involved in any protracted combat encounters, especially against the forces of the Kabal of the Splintered Talon, Salaine and her warriors might simply vanish into the shadows at the GM’s discretion.
 
@@ -627,11 +569,9 @@ Like a grain of grey sand on a beach of darkness, the Nexus of Shadows hangs in 
 
 How the adventure proceeds from here depends on the tactics chosen by the PCs, and whether they want to stride in as merchants looking to trade, sneak in as quietly as possible, or simply try and blast their way to the palace. All three of these are viable options, as are any number of other possibilities that the Explorers may wish to attempt. More Than One Way to Steal a Ship on page 35 describes some ways in which the Explorers might use social cunning, stealth, or force to reach their destination, but the GM should not feel constrained to these options if the players have other ideas.
 
-33
-
 <!-- page 35 -->
 
-34
+
 
 <!-- page 36 -->
 
@@ -657,8 +597,6 @@ ziggurat, lacking either the favour of the Dark Eldar or the strength of arms or
 
 While Drecarus himself is not personally aware of the presence of the Explorers, their arrival and actions in the city being beneath his concern, there are those that might regard the PCs’ demise as a favour to their master. The landing of the Explorers is likely to be noticed, no matter how careful the PCs are. Sensors detect the Explorers’ ship and keen minds make connections as to why a Rogue Trader might come to the Nexus, and what old powers he might be in league with. One such mind is that of Ravyr Dysk, a Dark Eldar noble once allied to Salaine but now firmly on the side of Zaergarn (and thus Drecarus by default, even though he is unaware of his Archon’s untimely replacement). Always eager to curry favour with his master, and to wipe away the stain of any past associations with Salaine, Ravyr has become a cruel and cunning opportunist. The arrival of the Explorers prompts him to action and he makes a habit of seeking them out soon after their arrival. Though not as wealthy or powerful as many of the other nobles of the Bonespires, Ravyr does have his means and uses them to make the Explorers’ mission more difficult. The Explorers have already aroused Ravyr’s suspicions,
 
-36
-
 and should have to succeed on at least a Hard (–20) Charm or Deceive Test to convince him that they are not affiliated with Salaine Morn (obviously, if he encounters them with Salaine, this Test should be considerably harder). If Ravyr comes away from his encounter with the Explorers with a positive outlook on the group, he invites them to join him at one of the soirees held by the nobles of the Kabal of the Splintered Talon in the Deathworld Gardens (see Banquet of Pain on page 41). If they decline, or if he develops an unfavourable impression of the Explorers for another reason, Ravyr decides to claim their heads for his Archon and ask questions later, if at all. To this end, he employs a particularly ill-tempered and modified Ariadne Helspider that he calls Fleshflayer. Bought at significant expense from the Cult of the Withered Blade, Fleshflayer is a cunning killer, and has been outfitted with an experimental device created by the insane science of The Sutured Helix that compels it to doggedly hunt certain individuals. Not just a horror in combat, with the strength to pierce carapace armour like paper or the speed to dodge bullets, the beast is also an excellent tracker and extremely stealthy for its size. Ravyr unleashes it into the Nexus to hunt down the Explorers, planting their psychic signature in its mind before setting it to its task. The beast then vanishes into the city, descending down into the Shadow Arteries and the sub-levels to seek out the Explorers and complete its master’s wishes. At the direction of Ravyr, this shall be no quick kill, though, as gathering the lives of the Explorers is only part of his gift to the Archon, and he wishes the beast to toy with the these victims first, causing them pain, running them to ground, and terrifying them before finally moving in for the deathblow. The GM can use the beast to dog the Explorers’ journey from their landing to the ziggurat, and even into the palace’s chambers if they have not resolved the game of cat and mouse by then. Initially the beast (which uses the profile for an Ariadne Helspider, found on page 133, but with a +30 bonus to Weapon Skill, Toughness, and Strength, and an additional 20 Wounds) will only strike once and then retreat, picking on lone Explorers or those who have strayed from the group, trying to inflict wounds with a sudden bite before vanishing as quickly as it arrived. The beast is both exceptionally swift and stealthy, and does its best to fade after striking. The presence of the beast is more to disrupt the Explorers’ plans rather than pose a significant danger to them, forcing them to travel more slowly or try to hunt it down before it strikes again. To this end, the GM should use the beast largely in the background, its skittering gait heard from afar, its shadow glimpsed at the end of the tunnels before quickly vanishing, and its large webs blocking potential routes forward. Only if the Explorers have been seriously wounded fighting the Dark Eldar or some of the other denizens of the Nexus should the beast pose a real threat, attacking as they try to reach safety.
 
 A t
@@ -677,8 +615,6 @@ the Nexus of Shadows gazetteer to create challenges for their journey. The time 
 
 It is possible, and likely for some groups, that the Explorers might resort to force to reach the palace, blasting their way through opposition and blazing a path across the city before smashing down the Archon’s door. Salaine strongly advises against a serious frontal assault, for after all, if her fleet was smashed by the Razor’s Web, what chance would the Explorers’ lone vessel have? Still, she accepts that a certain level of force could be used without attracting undue attention (at least until it is too late for the defenders to do anything about it). Provided the Explorers do not start an open war, and if they are clever about where and when they strike, they could get away with forcing their way to the palace gates. If the Explorers choose to use some amount of overt force at any point to reach the palace (such as killing any Dark Eldar patrols they encounter in open environments, or without efforts to conceal the combat or its messy results) the GM can use any or all of the encounters set out below to handle the escalation of violence. Only serious attacks on the Nexus draw the Kabal’s direct attention, and fighting in the Shadowed Arteries and the Bonespires does not prompt a direct reaction from the Splintered Talon unless it spills over into the arenas or ziggurat. In fact, the nobles of the Bonespires routinely fight each other and often use mercenaries to make raids on other towers. That said, attacks by voidships will obviously draw notice and a more direct reprisal, as lances and macrobatteries pose a danger to the whole city and, more importantly, the palace housing the Kabal of the Splintered Talon and The Soul Reaver. If ever the Explorers’ vessel (or any other ship) draws the fire of the Razor’s Web, it must dodge fire from the towers (see The Razor’s Web on page 39).
 
-37
-
 <!-- page 39 -->
 
 #### ARMED RESPONSE
@@ -688,8 +624,6 @@ If the Explorers start throwing their weight around and using substantial firepo
 #### KICKING IN THE DOOR
 
 The main gate of the ziggurat is a massive edifice accessible from the Shadow Arteries, just below the surface of the Gaelan Sphere. Though it is rarely used by the forces of the Kabal (who prefer to fly from spire to spire instead of deigning to soil their feet on the surface), it is guarded by no less than four gun emplacements, each with six Splintered Talon Kabalite Trueborn equipped with heavy weapons (see page 123 for the profile for Kabalite Trueborn). These nests overlook a flat courtyard, largely devoid of cover. On top of that, the door is multi-layered, and each of the three layers must be destroyed or breached individually (with a Challenging (+0) Demolition Test and appropriate equipment, or some other cleverness on the part of the Explorers). A group of five Grotesques is kept chained behind the doors to stymie any intruders (see page 127 for the profile for Grotesques). Finally, every 5 Rounds after the Explorers begin their assault, a Raider carrying 10 Kabalite Trueborn arrives from the garrisons to defend the entrance or expunge any intruders (see page 138 for the profile for Raiders). These warriors pursue the intruders into the fortress, abandoning their transports as necessary to chase the Explorers through the fortress.
-
-38
 
 amount of heavy weapons and ordinance), the GM should make the ambushers into Splintered Talon Trueborn Warriors or Hekatrix Bloodbrides (see pages 123-124 for the profile for Kabalite Trueborn and Hekatrix Bloodbrides). The ambushing force of Dark Eldar choose their ground carefully, blocking off exits and setting up a crossfire or pincer manoeuvre with positions on either side of the Explorers. If the Explorers are defeated in this or any other encounter with a Dark Eldar patrol, the Dark Eldar need not kill them, but should instead drag them before Drecarus for a brief questioning and a chance for the Explorers—and the players—to learn that the Haemonculus is now secretly the true lord of the Nexus. After this encounter, the GM can advance the plot to A Dark Twist of Fate on page 44. If they slay the Dark Eldar or escape the trap, then every Dark Eldar patrol that they encounter is extremely suspicious of them by default, and they will be hunted mercilessly all the way into the heart of the ziggurat.
 
@@ -715,15 +649,11 @@ Soul Reaver as the Archon’s forces gather strength and more and more warriors 
 
 The Explorers can always try to reach the palace using their cunning and guile, talking their way into the areas of the city controlled by the Dark Eldar and petitioning for an audience with the Archon. Dark Eldar do not respect the Warrant of Trade as the Imperium does, nor do they recognise the rights of a Rogue Trader, and so the Explorers need to prove they are powerful individuals worthy of the aliens’ time and attention before they are given leave to enter the palace. Even then, they will be under guard most of the time, and may even be asked to relinquish their weapons when entering the ziggurat. With a skilled tongue and brazen confidence, the Explorers can use this tactic to get all the way to The Soul Reaver, though it is likely at some point they must resort to stealth or force to achieve their true goals. If the PCs choose to try talking their way past the Dark Eldar to get into the palace at any point, the GM can use any or all of these encounters. Even if they announce themselves on arrival as grand and glorious Rogue Traders, Drecarus will not immediately take an interest in them (it takes a great deal to pull the Haemonculus away from his foul “artistic expression”). Instead, they have to earn the favour of a noble before they are invited into the palace, which means dipping their toes in the fetid pool that is Dark Eldar politics. A grand ship and a profitable cargo, though, can get them started along this path.
 
-39
-
 <!-- page 41 -->
 
 #### CRUEL SPORT
 
 Within the Kabal of the Splintered Talon, there are dozens of nobles with their own retinues and interests, all allied with Zaergarn and keeping watch over his city as directed by Drecarus, who they believe to be the trusted right hand of their Archon. From their fortresses in the Bonespires, they look down upon the city and profit from its slave trade while largely ignoring the non-Dark Eldar elements and the goingson of the Shadow Arteries. Like lords anywhere, however, they are always interested in increasing their power and wealth, and the right words from the right people can open their doors to the Explorers to share in the promise of profit or a chance to expand their influence across the Nexus or beyond. As soon as the Explorers arrive, they can try to open negotiations with the Dark Eldar nobility, and if they ask for an audience with the Archon, are directed to his underlings. The GM should have the Explorers deal with one of Zaergarn’s nobles if they choose to try charming their way into the ziggurat to steal The Soul Reaver. The GM can use Dyrac Nyr, or he can create his own Dark Eldar noble as a first point of contact (see page 70). This is a chance for the GM to immerse the Explorers in the decadent lifestyle of the Dark Eldar, as well as to illustrate just how alien and completely devoid of any recognisable human morals these xenos truly are. To impress the Nexus’ Dark Eldar aristocracy, the PCs must offer them something that they want, whether it is information, trade, slaves, or monsters for the arena. Making an offering of slaves is the most straightforward way to earn an audience, but may be morally objectionable to many Explorers. This is where clever negotiators come to the fore, and the GM should allow the Explorers to use social Skills to make a more favourable deal, or offer up something else interesting to gain entrance into the Bonespires if the players can come up with compelling tribute for their hosts (for example, promising the location of worlds ripe for raiding, information about Imperial defences in the Calixis Sector, a particularly rare and deadly xenos beast to fight in the pits or be kept as a lethal pet, or the location of Eldar ruins and webway portals). Once they have made a suitable offering of tribute, the Explorers are invited to a trip to the Bloodgate in the Shadowspine Pits to witness combat between slaves, gladiators, and beasts. This is a brutal and horrific spectacle during which the Explorers can place bets or try and squeeze more information from their Dark Eldar hosts. The events conclude with the Dark Eldar setting a match between a Bloodbride and a champion chosen by the Explorers from their crew or from amongst the group. The purpose of the match is to seal their deal in the blood and pain of their champions; a long and vicious fight is considered an auspicious accompaniment to such negotiations. The GM should have the PCs play out the combat with their champion while they sit in the stands, and have the Dark Eldar nobles appear to place great weight
-
-40
 
 on the outcome and every blow which is landed or missed. If the Explorers’ champion is able to defeat the Bloodbride, they gain a +10 bonus to any social Tests made during the bargaining stage. Profit-minded Explorers may also use this as an opportunity to pursue trade agreements as they see fit, and each promise of co-operative profit that they are able to secure while at the arena provides a +10 bonus to the final Test to worm their way into the dark heart of the Nexus’ high society. During this event, the Explorers may also make one Hard (–20) Inquiry Test for every hour they attend to learn a secret of the Nexus of Shadows or the Dark Eldar lords who rule it. At the conclusion of the dealings, the Explorers can try to win an invitation to one of Drecarus’ events or into the Bonespires. To do so, they must make a single Hard (–20) Charm Test with appropriate bonuses based on deals they have secured, the outcome of the fight, and the worthiness of their initial gift. If they fail, they may attempt this Test again after securing another gift that catches their hosts’ soulless eyes.
 
@@ -739,8 +669,6 @@ proof of the Dark Eldar’s subterfuge. If the Explorers succeed and also manage
 
 Once the Explorers have made some inroads into their dealings with the Dark Eldar, either by currying favour with the nobles of the Bonespires or bringing trade to increase the wealth of the city, word of their presence reaches the aristocrats and individuals of rank within the Kabal of the Splintered Talon. Given their Archon’s reclusive ways, these lords and ladies have taken to hosting elaborate events on their own, at which they can scheme, deal, and betray, all while taking in the suffering of their slaves and their rivals alike. The Explorers have been invited to an event in the Deathworld Gardens atop the ziggurat and is a grand affair involving numerous Dark Eldar nobles as well as any other powerful individuals from the city who the GM wishes to be in attendance (especially those who might already have ties to the PCs or the lesser factions). Each noble hopes to use the Explorers to his or her own ends, and can do this in a number of ways, including slipping the Explorers secrets or advice that might lead them into conflict with a rival. The encounter begins with a meal, but after it concludes, the true feast of suffering begins. The nobles make their way over to the balcony overlooking the gardens and begin the evening’s entertainment. Tokens have been hidden throughout the garden and slaves are sent in to find them. Each Dark Eldar noble has provided a slave, and the one whose slave can find the most tokens before the plants kill them all is the winner. The Explorers are invited to join in the contest, though they must offer up their own slaves or retainers. If they play the game, the nobles are suitably impressed, and may deem the Explorers worthy pawns in their labyrinthine schemes against one another, entrusting them with secrets that they hope may bring about the downfall of their rivals in the deadly court. The Explorers can gain extra favour by winning the game (even weighting the odds in their favour by sneaking their retainer a weapon or auspex to assist him in the gardens, using psychic powers to help him survive, or coming up with some other subtle method of offering their aid). The Explorers can try to talk their way out of putting up one of their own for this task, but it should require a suitably good reason backed by a successful Ordinary (+10) Charm, Blather or Deceive Skill Test to convince their hosts that their reasons are not mere sentimentality, loyalty, or softheartedness. During this time, the Explorers may also make one Challenging (+0) Inquiry Test each to attempt to dig secrets out of their wicked hosts. For each successful Test, the Explorers earn a scrap of information about the Nexus of Shadows, ranging from a particular lord’s dark indulgence of choice to the location of a secret passage.
 
-41
-
 <!-- page 43 -->
 
 If the Explorers are aware of the secret entrance into the ziggurat hidden in the Deathworld Gardens (or become aware of it during the event), they might even talk their way into participating personally, though this requires some persuasion on the part of the Explorers, as their hosts are suspicious of all newcomers (and, indeed, even more suspicious of everyone else), and wonder why they would place themselves at personal risk. The Explorers must offer a compelling reason and make a Hard (–20) Charm or Deceive Test to convince an NPC such as Ravyr Dysk, if he is present (and not openly hostile to them) to let them into the Deathworld Gardens, though they receive a +20 bonus on this Test if they have managed to fit in with the moral degenerates at the party, and have not drawn undue attention to themselves or balked at the obscene cruelty of their Dark Eldar hosts. In either case, see Garden of Death section on page 42-43 for details on navigating this perilous greenhouse.
@@ -752,8 +680,6 @@ Whether they walk through the grand front gates of Zaergarn’s ziggurat or skul
 #### LABYRINTH OF PAIN
 
 The outer chambers of the ziggurat have been extensively modified by the Dark Eldar and bear little resemblance to their original design, the xenos covering the walls with dark steel and twisted architecture. In addition to the chance of the PCs encountering Dark Eldar patrols or slaves who might give away their presence, whole sections of these outer regions have been turned into madness-mazes and pain-traps. The GM can use both of these obstacles to make it harder for the Explorers to reach The Soul Reaver, especially if they are moving with haste and blunder into them while making reckless progress towards their goal.
-
-42
 
 #### Madness-Mazes
 
@@ -777,8 +703,6 @@ To enter by stealth, the Explorers must first find a way into one of the adjacen
 
 and insects crawl and fly everywhere. The GM can treat the garden as a single dynamic challenge that must be overcome for the Explorers to find a way through. In this case, each Round that the Explorers are in the garden, each one should make a Challenging (+0) Awareness, Search, or Survival Test to see if he can navigate its dangers. Any Explorers who fail this Test suffer 1d10+6 Rending Damage from aggressive and toxic plants, fungi, and insects that become hostile or predatory to the interlopers. Once the party has accrued a cumulative number of Degrees of Success on the Awareness, Search, or Survival Tests equal to twice the number of Explorers, they discover the secret entrance to The Soul Reaver and escape the deadly garden. If the GM does not feel that this is enough of a challenge, he can also add specific plants to attack the Explorers or use those already detailed in other ROGUE TRADER supplements such as THE KORONUS BESTIARY. The greenhouse contains a vast number of plants, and so the Explorers might run across any suitably horrible flora from the Koronus Expanse and even possibly beyond. After the Explorers depart the Deathworld Gardens through the hidden shaft, they can descend into the ziggurat and climb down to the chamber that contains their target—The Soul Reaver.
 
-43
-
 <!-- page 45 -->
 
 ## A Dark Twist of Fate A
@@ -788,8 +712,6 @@ fter navigating the ziggurat, the Explorers at last come to The Soul Reaver, whi
 Like a blade thrust into the heart of the ziggurat, The Soul Reaver rises from the darkness below up to the pointed apex of the palace. It ancient alien hull is pitted and scarred from untold aeons drifting in the void, though the smooth lines and curved architecture is unmistakable, even beneath so many ages of corruption and decay. Easily six kilometres in length and several across, the vessel sits cocooned in a web of gantries and supports, several of which lead to rents and open portals in its hull that allow access to the ship. There is also a strange disquiet here, like the subtle murmur of a thousand voices babbling to each other but hidden from sight.
 
 All the Explorers feel uncomfortable in the presence of The Soul Reaver, though those with the Psyniscience Skill should become acutely aware of the vessel’s potent psychic aura and the raw power rolling off it. From this point, any resistance or Dark Eldar patrols seem to vanish, and once they step onto The Soul Reaver itself, there seem to be no guards at all. This is because it is a trap. Unknown to the Explorers, and to almost every inhabitant of the Nexus, Zaergarn has been dead for decades, slain by Salaine’s hired Mandrake, his soul held trapped in The Soul Reaver. Drecarus has been controlling the Kabal of the Splintered Talon since the demise of his master, and is one of the few who knows that the tormented spirit of the Archon still lingers. Insane and barely sentient, Zaergarn still whispers to Drecarus, making plots and issuing warnings. Drecarus largely ignores the spirit’s ravings, but he has long studied what he calls the “Reaver Device” that has trapped the Archon’s twisted echo, and has numerous specialised machines that constantly monitor the power output by The Soul Reaver’s mysterious core. The Explorers must set their charges in three places in the inner complex to physically break The Soul Reaver free, and then board the ship itself to plant a mysterious “severing device” given to them by Salaine Morn that, supposedly, will cut off the power flow from The Soul Reaver to the Razor’s Web. To find each site for the three charges, the Explorers must pass a Challenging (+0) Navigation (Surface) Test. If they fail this Test, they encounter a madness-maze or a pain trap (see Labyrinth of Pain on page 42). Once they have reached the location, the Explorers must pass a Difficult (–10) Demolition Test to rig the charge to explode upon a remote command; if they fail this Test, the Explorers spend too long on the preparations, and while they do place the explosives properly, the Explorers are discovered by a group of Kabalite Warriors equal to their party in number. The Explorers must dispatch these foes swiftly and stealthily, lest they attract the attention of other Splintered Talon defenders.
-
-44
 
 After placing the charges, the Explorers must take the final step and board The Soul Reaver to plant Salaine’s severing device. Read or paraphrase the following aloud when the Explorers enter The Soul Reaver.
 
@@ -808,8 +730,6 @@ Before you lies the corpse of a Dark Eldar, wearing the colours of the Kabal of 
 In this combat, the Explorers are outmatched and outgunned by the forces of the Kabal of the Splintered Talon, and Drecarus has ordered his soldiers to take these brazen interlopers alive rather than killing them, that they might suffer for their impertinence. Further, the presence of the Explorers or the integration of Salaine’s device has roused the slumbering heart of The Soul Reaver, which saps their vitality rapidly so long as they remain in its presence. As a final complication, the only entrance to the chamber is the one that the Dark Eldar are using to enter—any others that exist are sealed by disrepair. The Dark Eldar soldiers arrive in waves at the beginning of each Round, starting with the first, and continue to arrive indefinitely until the Explorers are defeated. The GM can use the waves in the order they are presented and then begin random rolls should they survive past five Rounds, or just randomise the sequence from the start by rolling on Table 1–1: Splintered Talon Forces on page 46. Further, The Soul Reaver’s stirrings put a vast mental strain on the ones who woke it—namely, the Explorers. To reflect this drain, each Explorer gains one level of Fatigue at the end of each Round. See Capturing the Explorers for suggestions on running this combat encounter.
 
 The conclusion of this chapter calls for the Explorers to be captured by the Dark Eldar and given to the Cult of the Withered Blade. The second chapter hinges on the capture of the Explorers, and revolves around their efforts to liberate themselves and return to their mission. However, the GM should consider his particular group when deciding on the exact circumstances of the Explorers’ (temporary) defeat. Some players may prefer simply being told that the odds are overwhelming once the hallway fills with the warriors of the Splintered Talon, while others may wish to struggle on to the bitter end, and only accept defeat when the last die has been cast and they lie drenched in the blood of countless foes, only beaten after climbing to the top of a mountain of broken corpses. Others still might seek—and even find—a clever solution to the dire predicament, such as a path to escape. Indeed, this endless range of possibilities is why roleplaying games need a GM. For this section, the GM should keep in mind that he is giving the players a bitter pill to swallow, and try to be flexible in delivering this setback in a way suitable for his specific group. The GM should run the final combat with several key points in mind. First, he should avoid killing the PCs outright, and try to have their foes take them alive. Conveniently, this is highly justifiable in this battle; Dark Eldar prefer to capture their prey alive, so that they might draw the most possible sustenance from them. In the battle around The Soul Reaver, as the ship drains their essence and Drecarus and his warriors attack, the GM can have warriors coming from the sole entrance and cutting off escape, making it plain this is a fight the PCs cannot win, no matter how many warriors they send screaming to their deaths (though some groups may wish to try, and should be allowed to do so). If one or more of the Explorers is slain during this final battle, it is also reasonable that the Dark Eldar would use their technology to bring them back from the edge of death, so they might suffer further torments, and if a PC does die the GM should allow that Explorer to survive the battle without the need to burn a Fate Point (and, if necessary, any inherently fatal results of Critical Damage, such a decapitation, should be undone by the dark sciences of the Haemonculi, albeit with possible consequences). Such capture can act as a sort of safety net for the first chapter, if the GM so chooses—at any point when the entire group would suffer defeat or death during their journey to The Soul Reaver, the Dark Eldar can drag them back to Drecarus. This could cause the second chapter to start earlier than intended, but that should not cause any major problems in the overarching plot of the adventure in this book. While the adventure as written assumes that one way or another the Explorers will end up in captivity by the end of the Chapter 1: The Queen of Shadows, this does not always have to be the case. Stealing The Soul Reaver is impractical at this juncture, but it is still possible that they might escape the trap or somehow come up with a cunning plan that allows them to avoid their capture. The GM should allow the PCs to escape if they do come up with an especially good plan (such as if they send powerful minions into the ziggurat in their stead or if they plan out an escape route beforehand and ensure it is not compromised), bearing in mind that the strength of the Splintered Talon is considerable and Drecarus becomes aware of them as soon as they activate Salaine’s device. If the players manage to overcome the odds, the GM will need to modify the events of Chapter II accordingly (see GM Guidance: Free Men on page 49 for more details).
-
-45
 
 <!-- page 47 -->
 
@@ -841,8 +761,6 @@ One Cronos Temporal Parasite (see page 127 5 for profile)
 
 The Explorers have gone through a great deal to get here, and they will undergo more trials before they are finished. Here is a set of events the Explorers may have overcome, and the appropriate experience values to reflect their difficulty: • Secured a deal with Salaine Morn: 50 xp • Reached the Nexus of Shadows: 50 xp • Overcame a challenge presented on Table 0–1: Nexus of Shadows Encounters: 100 xp (to a maximum of 500 for 5 encounters) • Entered the Bonespires by trickery, stealth, or bravado: 50 xp • Attended a match at the Shadowspine Pits: 100 xp • Defeated a Dark Eldar Champion in the pits: 50 xp • Performed a favour for a Dark Eldar Noble: 100 xp • Attended the Banquet of Pain: 100 xp • Passed through the Labyrinth of Pain: 100 xp • Passed through the Deathworld Gardens: 100 xp • Reached The Soul Reaver: 200 xp • Negotiated a “peaceful” surrender inside The Soul Reaver: 100 xp • Defeated at least ten Kabalite or Trueborn Warriors during the ambush at The Soul Reaver: 100 xp • Defeated at least one Grotesque before being overwhelmed: 100 xp • Defeated at least one Cronos Temporal Parasite before being overwhelmed: 100xp
 
-46
-
 <!-- page 48 -->
 
 SLAVES OF THE WITHERED BLADE • THOSE WHO ARE ABOUT TO SUFFER • BROTHERS IN BLOOD • THE SHADOWSPINE PITS
@@ -856,8 +774,6 @@ SLAVES OF THE WITHERED BLADE • THOSE WHO ARE ABOUT TO SUFFER • BROTHERS IN B
 –Ludvos Tarn, Battle-Brother of the Imperial Fists T
 
 he curtain on Chapter II: Blood, Sand, and Steel rises with the Explorers in captivity, having been captured by the Kabal of the Splintered Talon in their interrupted attempted to steal The Soul Reaver. There are numerous ways in which the PCs can have run afoul of the Dark Eldar, though whether it is the result of falling in battle or walking into a trap, the end result is largely the same: they are stripped of their possessions and gifted by Zaergarn Kul (or rather, Drecarus acting in his name) to the Cult of the Withered Blade to begin their new lives as slaves. This section charts their efforts to escape from their new captors, and also provides the Explorers with a different and decidedly unpleasant perspective on the Dark Eldar, giving them a chance to see first-hand how their twisted society works and how it relies on slaves and the agony of others to function. It is also a chance to meet others who have suffered a similar fate to the Explorers and have borne harsh misfortune in the Nexus, either as travellers turned prisoners who came to the city with different ambitions or as cargo taken during a raid from the surrounding regions and sectors from a world far away across the void. These fellow captives can prove useful to the Explorers and offer them critical assistance when the time comes to make their break for freedom. Despite the Explorers’ new goal of escaping from slavery, their mission and reason for coming to the Nexus of Shadows remains the same. Escaping allows them another chance at stealing The Soul Reaver. Even as they languish in bondage, trying to find a path to freedom or using this new twist of fate to their advantage, events continue to unfold around them and outside of the Pits. Salaine, and her renegade fleet, continue to prepare for their invasion as they await the signal to attack. Coupled with the Explorer’s natural desire to escape and the obvious ill effects a long tenure in the arena may have upon their health, Salaine’s continued machinations and their integral role in her plan should be enough to spur the PCs into action.
-
-48
 
 ## Slaves of the Withered Blade T
 
@@ -877,8 +793,6 @@ deactivate it remotely, and acquiring the key or a pass-phrase for the warp shac
 
 This chapter is designed around the premise that the Explorers have been captured by the Dark Eldar during their first abortive attempt to steal The Soul Reaver. There are many way in which this can happen during the first chapter, and any point at which the PCs are defeated in combat or fail to reach the ziggurat of Splintered Talon can result in them becoming slaves. It is a measure of the Dark Eldar’s contempt for all humans that they do not consider the Explorers a real danger (even if they manage to reach The Soul Reaver and come close to stealing it), and upon their capture send them to the arena with all the other newly captured slaves instead of treating them as a credible threat. Depending on the GM and his group, and if he wants to explore alternatives to capturing the PCs, he can make changes to this section to reflect an outcome in which the Explorers either evade capture in the first chapter or otherwise manage to free themselves from the Dark Eldar before they are brought to the arena. This can play out in one of two ways: the first is that the GM can deviate from the majority of Chapter II: Blood, Sand, and Steel, allowing the Explorers to flee from the Archon’s ambush and return to hiding in the city to formulate a new plan. The second way is to have the Explorers infiltrate the Cult of the Withered Blade by posing as slaves as part of a plan to take The Soul Reaver. In the first instance the Explorers will need to formulate a new way to reach The Soul Reaver, no small feat against the legions of the Splintered Talon and the fully functional Razor’s Web. This task will be made even more difficult because after the ambush in the ziggurat, the Dark Eldar will be on alert and actively searching for them. The PCs will also miss out on the aid from those they could recruit from the arenas and the distraction caused by the uprising they can start at the end of this chapter, and will need to gather allies and resources elsewhere. The GM can allow the players to pursue this path if they choose, formulating a new way to get to The Soul Reaver. Some, though obviously not all, of the NPCs detailed in this chapter could be repurposed to be members of the masses who eke out a living in the Shadow Arteries or the lower depths, and might be just as willing to rise up against the capricious and oppressive Dark Eldar as any slave gladiator. The second outcome will play out in almost the same way as if the Explorers had been taken by force, except that they will have the advantage of entering captivity on their own terms, and with their own plans in place. Salaine Morn, or another NPC, might suggest this path to create a vital distraction for claiming The Soul Reaver. If the Explorers do decide to infiltrate the Cult of the Withered Blade as slaves, they should receive some advantage for this—concealed weapons delivered to them for the uprising, a contact loyal to Salaine Morn within the Cult, or any number of other small edges can help make it clear that the Explorers are masters of their own fate even as they endure the lash of the wicked Cult.
 
-49
-
 <!-- page 51 -->
 
 ## INTRODUCTION TO PAIN
@@ -888,8 +802,6 @@ Once the Explorers have been captured by the Dark Eldar, they are sent to the Sh
 You have been stripped of your weapons and other possessions, manacled, and dragged along with dozens of other humans and xenos into a vast open pit surrounded by a crown of rusty bloody spikes. Still bearing the scars of your battle with Drecarus and his warriors, you are for the moment at least in the thrall of the Dark Eldar Wych Cult of the Withered Blade. As the crowd of prisoners moves and mutters restlessly to itself, some of the other humans cast furtive glances in your direction, noting the symbols and regalia of your dynasty. A dark shadow suddenly moves against the edge of the pit. Standing over you is the ethereal figure of a female Dark Eldar, her alabaster skin contrasting with the brass, teal, and black of her armour and the cold dark of her soulless eyes. Eyes which even as you watch scan the cowering mass of slaves before finally settling on you and your companions.
 
 Before she decides what to do with the Explorers, Anyalra wants to test their abilities to see if they will make a good show in the arena, or if they have other talents that the Cult of the Withered Blade might exploit. The Explorers stand out and are quickly separated from the rest of the slaves for their potential and skills—the bulk of those brought into the Shadowspine Pits are good for little more than menial physical labour (of the kind which the Dark Eldar would never lower themselves to undertake) or as scream-bags to die bleeding in the Pits. In spite of the obvious flaws possessed by humans, Anyalra has a good eye for talent and those with the potential to put on a good spectacle in the arena; qualities that she sees and wants to test in the Explorers. When Anyalra meets the Explorers, she is solely interested in their ability to perform in the games to serve her Cult. She has no interest in any plots they might have been hatching and is only
-
-50
 
 #### GM GUIDANCE: ROLEPLAYING ANYALRA
 
@@ -911,15 +823,11 @@ After they have been subjected to fighting the other slaves, the Explorers are t
 
 once been some type of fluids reclamation facility for the sphere, its machines, funnels, and turbines twisted by the Dark Eldar for their own terrible purposes. Here, the Explorers are subjected to mental and physical torment to test their limits and gauge their worth to the Withered Blade. The test takes two forms: the Trial of Agony, a test of endurance and suffering, and the Trial of Terror, a test of mental fortitude and sanity in the face of fear. The Trial of Agony involves subjecting the victim to the various common tortures carried out by the Dark Eldar. The Explorers are held underwater, subjected to electrical pulses, and scorched by heat and flame; their anguish is carefully noted by the Cult each step of the way. The GM should probably refrain into the specifics of these trials, and the PCs’ exact reactions and tactics to overcome them should remain equally obscured; simply making a single Very Hard (–30) Willpower or Toughness Test to see how the Explorers fare is enough. As with the simplified version of the Trial of Blood, the Explorers can gain appropriate bonuses to this Test if they have any Talents that make them harder to kill, harm, or break, even if those Talents do not normally grant specific bonuses to enduring torture (some such Talents include the Die Hard, Unshakeable Faith, Duty Unto Death, and Hardy Talents). Those who pass remained conscious, and showed a measure of strength in the face of agony, while those who have failed have marked themselves out as limited in their uses to the Dark Eldar. Each Explorer who succeeds in the Trial of Agony earns one Favour for the group, but may also find himself singled out for ever-increasing torments in the arena (see page 56 for rules regarding Favour).
 
-51
-
 <!-- page 53 -->
 
 ## MIND-KILLER
 
 After the trials of physical anguish, the Dark Eldar captors move the Explorers to the Trial of Terror. This test was created by the Dark Eldar to measure the mental strength of their slaves, and see how far they can bend their captives’ minds without shattering them entirely. It is a test of primal fear, in which the Explorers are exposed to something truly terrible. This torment can take any form the GM chooses, and if the Dark Eldar know anything about the Explorers (perhaps from their efforts to infiltrate the Nexus’ twisted nobility) they use it against them. Common examples of the Trial of Terror include dropping slaves down one of the gravity chutes to hang suspended by an arcane field above the fusion core or forcing them to witness the gruesome death of another slave. Equally, they might be dropped into a pit with a terrifying foe such as a Genestealer or Khymera, unaware that the creature is held on an invisible leash by its masters. The end result is that the Explorers must make a Fear Test (see page 294 of the ROGUE
-
-52
 
 TRADER Core Rulebook) against a creature or event with a Fear Rating of 1. All bonuses from Talents or Traits that the Explorer would normally gain to Fear Tests apply to this Test, and bonuses and penalties should be applied based on the specifics of the Explorer and the object of horror. An Explorer who passes this Trial proves that even if his body is weak (if, for instance, he failed the Trial of Agony), his mind remains unclouded by fear. Explorers who succeed in the Trial of Terror earn one Favour for the group, but may find themselves thrown against increasingly horrific creatures, as the Dark Eldar watch with bated breath to see their vaunted courage shatter before some overwhelming source of fear (see page 56 for rules regarding Favour).
 
@@ -929,7 +837,7 @@ After the horrors of the converted production facility, the Explorers are given 
 
 <!-- page 54 -->
 
-53
+
 
 <!-- page 55 -->
 
@@ -944,8 +852,6 @@ ith the Trials and introductory battle concluded, the Explorers’ true life of 
 ## A DREAM OF FREEDOM
 
 The Explorers will almost certainly begin thinking of ways to escape as soon as they realise that they have fallen into the hands of the Dark Eldar. Their overarching mission for the adventure, however, remains the same: they must still “liberate” The Soul Reaver from the Splintered Talon’s ziggurat before the renegade fleet can arrive and launch its assault. Without their success, Salaine’s machinations cannot move forward, and they
-
-54
 
 risk losing any deal or profit to be reaped from their situation (to say nothing of recouping the losses they have suffered to get this far). The GM should be careful in this section to make clear that the players have not failed even though their first attempt was thwarted. This should be seen as a mere setback, a chance to attack the problem from a different angle and just another obstacle to overcome. Giving the Explorers opportunities to meet new allies, make new inroads, and form new plans to steal The Soul Reaver will help remind them that they are masters of their own fate even though they have fallen upon hard times. One of the first steps on the road to freedom is meeting Domos Agnelain. Once the Explorers have become acquainted with the venerable Tech-Priest, they can seriously start to consider their escape, as he can offer them a wealth of information about the Withered Blade and present them with a number of decent plans. He also makes it clear to them that the sealed doors and high pits, not to mention the patrols of Wyches and Kabalite Warriors, make a frontal assault by unarmed slaves tantamount to suicide, and that they must prepare and find the right moment to strike. Domos explains to the Explorers that he has long dreamed of freedom, especially the freedom to explore the Gaelan Sphere and its many techno-arcane mysteries, and has cogitated long upon a vast number of alternative paths to escape despite lacking the power to enact any of them. He tells the Explorers that to make any serious break for freedom they require weapons, the support of other capable slaves, and a large distraction.
 
@@ -967,8 +873,6 @@ information on the layout and organisation of the Shadowspine Pits, any codes to
 
 After being captured by the Dark Eldar, the Explorers might rightly wonder where Salaine is now, and why she does not immediately rush to their aid. Of course, savvy Explorers may correctly guess that such heroics are anathema the Dark Eldar way, but those less knowledgeable of the devious nature of these xenos may wish to know why she is not rendering assistance to the Explorers, who are if nothing else critical to her plan’s success. Through the machine they planted on The Soul Reaver, Salaine observed their defeat and capture, and she has begun adjusting her plans to deal with this new development. The GM can use her to give the Explorers aid while they are in captivity, sending tools or information to help them escape, though she is very careful not to put herself in direct danger. The GM can alternatively have Salaine go silent. They might spot her in the stands of the arena, trying to win over the support of one of the factions represented there, or they might not see her at all—either outcome could easily inflame their suspicions about her possible betrayal.
 
-55
-
 <!-- page 57 -->
 
 ## Favour of the Withered Blade
@@ -988,8 +892,6 @@ If the Explorers can put on a vicious show in the arena, defeat powerful foes, a
 #### Victory or Death
 
 Winning a fight in the pits grants the Explorers at least one Favour, even if only one of their number remains conscious (or alive) to walk away, provided they have vanquished all their enemies.
-
-56
 
 #### Close Quarters
 
@@ -1063,8 +965,6 @@ The Explorers use Favour to tap into what is perhaps the greatest and most unset
 
 5
 
-57
-
 <!-- page 59 -->
 
 Table 2—2: Gifts of the Coven
@@ -1095,8 +995,6 @@ T
 
 he Explorers’ chances of escape are significantly greater if they manage to recruit some allies from among the slaves of the Withered Blade. These NPCs come from a variety of backgrounds, some staunch servants of the God- Emperor with faith in the Imperium, others servants of the Dark Powers plucked from the Screaming Vortex or aliens captured from the Koronus Expanse by Dark Eldar raiders. As slaves of the Withered Blade, the Explorers can be called upon to fight alongside this motley group of prisoners, or fight against them, forcing them to deal with their own ingrained hatreds or alliances regarding elements of the Imperium and its many enemies. Every one of these fellow slaves can help the Explorers, both to escape the Shadowspine Pits and also steal The Soul Reaver, if they can win them over. In many cases, the only common point the Explorers share with an alien or renegade NPC is a mutual desire to be free from slavery and exact some kind of vengeance on the hated Dark Eldar of the Cult of the Withered Blade or the Kabal of the Splintered Talon.
 
-58
-
 The NPCs detailed below form a pool of potential allies and enemies who can either help the Explorers escape or complicate their plans. Once they meet Domos and he calculates the odds, he decides that the Explorers are his optimal chance to escape. To this end, he suggests to them that they try to recruit some of the other slaves to their cause, and offers a list of those he believes to be the most able and skilled individuals who would increase their probability of victory. The GM can use Domos as a font of information about the slaves and their motivations, even making introductions (since Domos has been here longer than any other the slaves), though it is up to the Explorers to win them to their cause. Gaining the support of a slave can involve a number of different things, as each slave has his or her own agendas beyond just escaping. Each slave also brings specialist skills and access to different tools to aid in the escape, as well as additional support later to help with the theft of The Soul Reaver. For better or for worse, each slave has brought his own hatreds and beliefs with him into captivity. This means that while the Explorers gather together allies and foment an uprising, they must contend with some slaves refusing to deal with others or even turning to the Dark Eldar if they feel they are being left out of the Explorers’ plans. If the Explorers do not tread carefully, they may find themselves ostracised by the allies they have already made, or trapped between old grudges brought into the arena by stubborn individuals. This means that for every ally the Explorers make, they may also make a foe, who can turn out to be deadly to their plans for any number of reasons. These foes can be dealt with a number of ways, but often require a direct and permanent solution on the sands of the arena.
 
 <!-- page 60 -->
@@ -1117,8 +1015,6 @@ GMs who make use of Ludvos Tarn should make sure that, while his presence is wor
 
 The Explorers and their ship are not the only vessel to have fallen afoul of the treachery of the Dark Eldar based on the promise of easy profit. Among those enslaved by the Withered Blade is Captain Anja Shen, of The Hostile Transaction, along with a good proportion of her crew. Captain Shen is a stout, middle-aged woman with rough manners, little tolerance for fools, and an eye for great profit. Like the Explorers, she was lured to the Nexus after hearing dark tales of the wealth that would be made trading with its aliens, and she has never held any reservations about involving herself in the Cold Trade. Setting out from Footfall, The Hostile Transaction followed the webway using ancient maps bought at great expense by Shen, eventually leading the captain and her crew to the Dark Eldar outpost. In spite of the dangers the Nexus presents, Shen might have made away with a fortune in xenos tech or slaves if she hadn’t succumbed to her weakness for gambling. Much to her chagrin, Anyalra cut her champion down in the arena and cost her both her ship and her crew, the shadow of the Razor’s Web preventing any thoughts of backing out of the wager. Since that day, Shen has been struggling to survive in the Withered Blade’s slave pens as her crew slowly dwindles around her. She dreams of her chance to be free, to reclaim her vessel, and exact her revenge on Anyalra. She is interested in joining with the Explorers, and it is even possible that they already share contacts in the Koronus Expanse or Calixis Sector. Once
 
-59
-
 <!-- page 61 -->
 
 they escape, Shen can also prove to be a valuable ally in later adventures, even creating a lasting alliance with the Explorers’ dynasty in the interests of mutual profit. Captain Anja Shen’s profile can be found on pages 129-130.
@@ -1128,8 +1024,6 @@ they escape, Shen can also prove to be a valuable ally in later adventures, even
 #### NASHRIK HAKH, SAVAGE KROOT
 
 Among those enslaved by the Withered Blade, there are also numerous aliens, not least of which are several Kroot. The most prominent of these is Nashrik Hakh, a veteran of battles in the Jericho Reach and one of the few survivors of her clan after it fell into the grips of the Dark Eldar. Like all Kroot, Hakh cuts an imposing figure, but she has not escaped the pits without its scars: her green flesh is mottled by discolouration, her beak has a long chip cut from it, and she suffers from periodic twitches when she is not in battle. Hakh has adapted fairly well to her life of slavery and combat, though she suffers from the lingering physiological and psychological effects of consuming flesh ridden with vile cocktails of Dark Eldar chemical enhancements. Hakh’s Shaper was also killed during the raid that saw her enslaved, and she feels the lack of direction and guidance she once had. An able warrior and a vicious foe, Hakh can be of use to the Explorers in their escape and in winning battles in the arena, though they must find a way to communicate with her, as she speaks only her native tongue and the language of the Tau. If they can bring her to their side, Nashrik Hakh also brings with her a half-dozen other Kroot (the remains of her clan). Her clan can become a staunch ally to the Explorers even beyond the environs of the Nexus, provided that the Explorers treat them well and allow them to sup upon the flesh of many fallen foes. Nashrik Hakh’s profile can be found on page 131. Hakh’s surviving kin use the Kroot Mercenary profile from page 377 of the ROGUE TRADER Core Rulebook, but use the same equipment list as Nashrik Hakh.
-
-60
 
 • Recruitment: Nashrik Hakh wants to eat her fill from the corpse of a powerful foe and complete the rituals of her people. Normally the dead are swiftly removed from the pits after a match and the gladiators are not allowed to linger. As such, the Kroot can only glut themselves on what flesh they have ripped away during combat, and this is often polluted by the various drugs the Dark Eldar employ. If the Explorers can kill or otherwise secure such a corpse for Hakh, and allow her the time to feed properly, she considers herself in their debt and throws herself behind their cause. • Support: Hakh and her fellow Kroot add much needed muscle to any escape attempt, their savagery unmatched by any of the human slaves once battle is joined. The Kroot are also able to aid the Explorers later in their battles for the Nexus and The Soul Reaver, their loyalty is beyond question once they have been bought. • Allies and Enemies: The Kroot do not have any ideological problem with any of the other NPCs the Explorers might recruit, unburdened as they are by excessive morals or religious dogma. They eye their allies (including the Explorers) with unmasked hunger from time to time, though, and should a worthy warrior die in battle, they may ask if they can honour the fallen by feeding on his flesh—much to the discomfort of many of the other NPCs.
 
@@ -1153,8 +1047,6 @@ Talon. He can also use some of the systems aboard The Soul Reaver, aiding them i
 
 In addition to the NPC gladiators presented in detail in this section, the GM can add extra gladiators for the Explorers to fight against or recruit for their cause. Most slaves are human, and can hail from almost anywhere within the Koronus Expanse or the Calixis Sector, originating from any world or representing any faction, Imperial or otherwise. There are sundry aliens enslaved by the Withered Blade, including but not restricted to Eldar (of all varieties), Tau, Kroot, and Orks, all of which can make for interesting allies drawn together by the common foe of their oppressors. See page 128 for the profiles for each of the NPC slaves of the Withered Blade.
 
-61
-
 <!-- page 63 -->
 
 ## The Shadowspine Pits T
@@ -1164,8 +1056,6 @@ he pits exist for a single purpose: the spilling of blood and the delivering of 
 ## ORGANISING A FIGHT
 
 When the Explorers are first taken into captivity and they meet with Domos, it should be made clear to them by the Tech-Priest that to escape they need to gain Favour, so that they can acquire the means to make their break for freedom. Part of this is completing fights in the arena, which draws the attention of the Withered Blade and the crowd and allows the PCs more privileges as gladiators. While the nature of a given fight is out of the direct control of the Explorers (as it is determined by the GM), they can influence it in certain ways if they so choose, via social interaction, the expenditure of Favour, or a bit of both. The GM should create a number of set fights,
-
-62
 
 either randomly generating them using the tables below or basing them on the abilities of the Explorers. Before a fight is to commence, the GM can allow the Explorers to engage in some amount of skulduggery to shift the results to their advantage. They might try to sway the decisions of the Dark Eldar or secretly change them by stealth (altering records or switching the contents of a beasts cage, etc.). This sort of activity should require appropriate Skill Tests (the Explorers might make a Charm Skill Test to convince Unarlan that an alternative match-up would be more exciting, or a Sleight of Hand Skill Test to rearrange the lots unnoticed), and have logical consequences for failure. Success on such a Test allows the Explorers a re-roll on either Table 2–3: Arena Foes or Table 2–6: Arena Hazards. Whether or not the Explorers manipulate the composition of the arena combats, there are usually two major elements to a given battle in the pits: the foes the Explorers must fight, and the hazards that the arena itself presents. The foes that the Dark Eldar throw at the Explorers come from an extensive array of other slaves, captured beasts, machines, and Dark Eldar warriors such as Wyches. There is no concept of fairness or any great design by the Dark Eldar when it comes to these fights, as they keep no scores. While other aliens may gamble on the outcome and the Dark Eldar might occasionally engage in such activities, they are largely uninterested in who wins and who dies, so long as someone suffers. There is a horrifying purity to the reason that the Dark Eldar stage their games: their sadistic need to witness the pain which the gladiators inflict and which they suffer in turn. As such, the Withered Blade Cult tries to throw opponents into the pit together with this in mind. Many times, though, the selection process is random, and as long as the fight lasts for a decent amount of time, each side suffering wounds and spilling blood, the Dark Eldar find it satisfying. The perils of the arena are a way for the Dark Eldar to further enhance the carnage of the arena and draw out the agony of the fighters. Without exception, all perils are included to make it more difficult or dangerous for fighters, forcing them to deal with the environment as much as they are dealing with their opponents. This can include a vast number of terrible contraptions, such as spiked pits and deadfalls, charged fields, walls of flames, spinning bladed flails, and spear traps. The Dark Eldar also enjoy altering the nature of the environment of the pits to make combats more deadly, adding knee deep water, manipulating the gravity (through the Gaelan Sphere’s ancient mechanisms), or covering the floor in burning, corrosive sand.
 
@@ -1207,8 +1097,6 @@ One Clawed Fiend (and one additional Clawed Fiend if any Explorer is Rank 5 or h
 
 One Fleshwrought Drake (and one additional Fleshwrought Drake if any Explorer is Rank 5 or higher). 10 See page 133 for the Fleshwrought Drake profile.
 
-63
-
 <!-- page 65 -->
 
 Table 2—5: Dark Eldar Opponents
@@ -1237,8 +1125,6 @@ Not content to merely watch, the Dark Eldar are often participants in their own 
 
 At least one of the Explorers is likely to have to face one or more of the other slave gladiators from the Withered Blade slave pens. The GM can use these combats to either settle scores (giving the PCs a chance to kill off NPCs who are causing them problems with their escape) or as part of the machinations for the Dark Eldar and the other slaves (jealous or hateful NPCs or cunning Dark Eldar might pit them against newfound allies). These fights do not need to be to the death, however, and the Explorers can make plans with Domos to resuscitate or repair NPCs after such combats. Whether or not the Explorers want to fight to the NPCs they have been set against, these can be some of the most dangerous duels they undertake, as many of the NPCs possess skills on par with their own. When selecting NPCs to engage the PCs, the GM should consider the Explorers’ escape plans, the alliances they have already made with the other slaves, and whether or not they have made enemies within the Withered Blade who might work against them. Most NPCs should be accompanied by several appropriate nameless
 
-64
-
 NPCs, though powerhouses like Ludvos Tarn could likely face most groups of Explorers without help. Details on the skills and fighting style of each of the major NPC captives of the Withered Blade can be found above in the Brothers in Blood section, while their profiles and additional information can be found on page 58.
 
 #### PC Opponent
@@ -1263,8 +1149,6 @@ aid them in their escape. Further, the GM can use access (or the lack of access)
 
 In addition to selecting one or more foes for the Explorers to fight, the GM can also create the arena environment. While it is not mandatory that every arena have hazards, and some can be fought on the simple steel and sand at the bottom of the pit, using the perils makes the fights more memorable and keeps them interesting as the PCs gradually gain the Favour they need to escape. The GM can either roll on Table 2–6: Arena Hazards or choose one of the results from those presented below. Arena perils affect the whole arena and impede the PCs and their foes as described in their entries, usually indiscriminately. The GM can also add multiple perils to an arena in the same way as he can add multiple foes. Unlike foes, however, perils are relatively predictable in their effects, and though they increase the difficulty of a combat in some ways, they also create new opportunities for the Explorers that may make an unlikely victory against an overwhelming foe possible. Some perils are designed to work together and can creating interesting effects when combined. The Dark Eldar are well aware of this fact and are happy to exploit it. Individual descriptions handle the effects of combined hazards.
 
-65
-
 <!-- page 67 -->
 
 Table 2—6: Arena Hazards
@@ -1274,8 +1158,6 @@ Table 2—6: Arena Hazards
 #### Burning Sand
 
 The floor of most of the fighting pits used by the Withered Blade is cold, stained steel covered in silt to disguise the crisscrossed folds and hatches where the hidden mechanisms of the Gaelan Sphere can open and close to the main shafts which led down deeper into the core of the artificial world. Sometime, to make the combats between their fighters more interesting, the Dark Eldar spread oils and chemicals across the pit, which slowly rot, burn, or melt their way through the feet of the gladiators, forcing them to down their foes more quickly or die a horrible death. When mixed with the sand, these chemicals are difficult to detect—until the fighters smell the burning soles of their boots (or feet). An arena (or some portions of it, depending on the whim of the Dark Eldar) with the Burning Sand hazard is corrosive to walk on, either because of its temperature or some toxic element which eats through the combatants’ boots. After spending two consecutive Rounds of combat in a Burning Sand area, a combatant must make a Challenging (+0) Toughness Test or suffer one point of Energy Damage without reduction for Armour or Toughness to any body part that is in contact with the searing sand. Those wearing armoured boots (i.e. those who have Armour Points on their legs) gain a +10 to this Test for every AP their Armour provides, but also lose a point off the Armour on their legs even if they pass the Test. After another two Rounds of combat (four Rounds after entering the area), the Test becomes a Very Hard (–30) Toughness Test as the combatants’ footwear is burned away by the blistering heat or chemicals. Combatants who are knocked down on a patch of Burning Sand must make an immediate Toughness Test or suffer 1d5 Energy Damage without reduction for Armour or Toughness, and lose a point of Armour on every location on their body. If there are patches of Burning Sand mixed into a largely normal arena, combatants may make a Very Hard (–30) Perception Test to detect if a specific area is caustic or not (this Test becomes Routine (+20) if the Explorer is already standing in the area in question. Burning Sands does not work in conjunction with Liquid Hazard (the liquids quench the chemicals in the sand), but when combined with Gravity Flux or Skyfall, fill
-
-66
 
 the air with clouds of corrosive dust, making sections of the arena extremely hazardous (combatants entering these clouded areas count as if they had been knocked down in the Burning Sands for the turn they are in them). The GM can either have these dust clouds stationary, marking them out for the PCs, or have them move about, randomly checking each turn to see if one descends on an Explorer (this can be resolved by randomly selecting a combatant, and then allowing him a Dodge Test to avoid the cloud).
 
@@ -1305,8 +1187,6 @@ by the deadly charge. The GM should divide the arena up into a grid, or a simila
 
 Filling a pit with liquid, either water or some similar fluid, is another favoured trick of the Dark Eldar. Knee or waist deep water impedes movement, and makes Charging and Running impossible. It also grants concealment to waterborne creatures. Water also brings with it the danger of drowning, something that the Explorers and their opponents can use against each other if they choose. The GM can choose to have the liquid be shallow (in which case it counts as a Treacherous Environment, as described on Table 9–32: Agility Modifiers for Running Through Treacherous Environments on page 266 of the ROGUE TRADER Core Rulebook), or as waist or chest deep water (in which case he can use the rules for Swimming from page 267 of the ROGUE TRADER Core Rulebook). If it is deep water, then there are likely islands (possibly peaks of junk from a Scrap Yard) on which fighters can try to defend themselves, though as the fight progresses the water may rise, especially if there is some aquatic horror the gladiators must fight, perched on their islands and watching its fangs and tentacles getting closer and closer. The GM can also have the water be dangerous in its own right, whether it is deep or shallow, and it can represent sewage, putrefied corpses or noxious chemicals. In addition to the normal rules, a Liquid Hazard with this unpleasant addition makes all attacks count as having the Toxic Quality as wounds burn with its vile fluids. For a truly surreal encounter, the GM can combine a Liquid Hazard with Skyfall to create a vortex of water spheres wobbling and drifting around the pit. Explorers must fly or swim their way from one side to the other and some water spheres might contain aquatic beasts, lashing out against those who come too close.
 
-67
-
 <!-- page 69 -->
 
 #### Maze of Shadows
@@ -1316,8 +1196,6 @@ Dark Eldar enjoy tormenting their slaves not just with physical pain, but also b
 #### Scrap Yard
 
 The Nexus of Shadows has no shortage of junk and debris scattered across its surface and filling its chambers and tunnels. This is the result of centuries of neglect and decay as well as the battles fought by the Dark Eldar against its automated defences. The Withered Blade Cult sometimes uses this junk to create unstable and dangerous platforms for their arena battles, covering the floor of a pit with twisted metal and broken rubble. Fighting in such conditions means clambering over bent girders and crawling through rusted tunnels of scrap to get to foes, or hiding in among the rubble to set off ambushes. The Scrap Yard counts as Rubble (see page 266 of the ROGUE TRADER Core Rulebook) and also provides 8 Armour Points of cover against ranged attacks due to its numerous barricades and wrecks. The GM can also allow an Explorer to try to scavenge from the Scrap Yard as a Full Action, making a Search Skill Test to find an something of use. What the Explorers find is up to the GM, but they can dig up almost anything, such as examples of Imperial personal weaponry, partially functioning servitors, or components that can be turned into arms or explosives with the Tech-Use Skill. If the Dark Eldar combine the Burning Sands and Scrap Yard hazards, the Explorers gains a +20 bonus to any Toughness Tests made to avoid being seared by the chemicals in the sands in anywhere the two overlap.
-
-68
 
 #### Skyfall
 
@@ -1355,8 +1233,6 @@ Scarred and bitter, Fyst has been a slave of the Withered Blade for many years a
 
 A close ally of the Kasballica crime bosses of Footfall, Coronnia has been trading slaves and xenos artefacts as part of the Cold Trade for many years, though only recently has she started visiting the Nexus. It is possible that the Explorers might know something of Coronnia, or have allies and enemies in common with her, and she might well know them. Regardless, she has taken to the life of the Dark Eldar and enjoys the pleasures they can offer, along with the cold hard coin in slaves she makes for each trip. She might well recognise the worth of the Explorers and want to buy them, ransoming them back to their dynasty, or removing them from the picture on behalf of their enemies. She is smug and arrogant, and enjoys seeing the Explorers suffer, having suffered at the hands of Rogue Traders in the past. Coronnia uses the profile given for a Void Pirate Captain on page 373 of the ROGUE TRADER Core Rulebook.
 
-69
-
 <!-- page 71 -->
 
 #### Dyrac Nyr (Dark Eldar)
@@ -1370,8 +1246,6 @@ Among the customers of the Withered Blade is Hobhyoos Gies, a Stryxis merchant a
 #### Unarlan (Dark Eldar)
 
 Unarlan is a Hekatrix Bloodbride in the service of Anyalra, and oversees most of the Cult of the Withered Blade’s daily affairs, from keeping the slaves in line to seeing that the guests of the house are kept comfortable (and monitored). Unarlan wears the customary armour of the Withered Blade’s Hekatrix Bloodbrides, but can easily be spotted from a distance by her shock of white hair, which stands in contrast to dark tones of her armour. If the Explorers want to get access to control arrays to aid their escape, then they likely need to deal with Unarlan, though she has little time for slaves and is quick to use her favoured agoniser lash. Her first and foremost duty is to her Succubus, and this is where the Explorers might gain some leverage. If they can convince her that Anyalra would favour an action or that the mistress of the Withered Blade might punish a lapse of duty, they might find an opening to get information from her. Unarlan can never be openly threatened or blackmailed by a mere slave (her response is swift and
-
-70
 
 violent), so if the Explorers wish to pursue a plan involving her, they need to be subtle. Unarian uses the profile given for a Hekatrix Bloodbride in Chapter IV: The Treacherous Path on page 124, but her Weapon Skill and Strength Characteristics are increased by +15. She is equipped with a Best Quality agoniser lash and a Common Quality mindphase gauntlet (see pages 112-114).
 
@@ -1413,8 +1287,6 @@ The systems that once controlled the Gaelan Sphere’s operations within the Sha
 
 One of the Explorers has a special skill which Anyalra wants to use, and so she calls the group to her personal chambers because of some specialised knowledge, information, or experience, or a skill, or simply because of a quirk of his physiology or race. This is a chance for the Explorer to gain access to Anyalra and her quarters, though it might also place them in harm’s way if the task is dangerous (such as trying to decipher a Chaos tome or conduct a vivisection of an especially ornery Genestealer). Because of the specialised nature of this challenge, the Skills and abilities needed to complete it vary based on the Explorer who catches Anyalra’s dark gaze. The Explorer, likely with the aid of his companions, must try to work his own agenda into the task he has been given, completing it to Anyalra’s satisfaction while getting what he needs to escape. All of this needs to done without making Anyalra overly suspicious or annoying her, lest she turn her ire on the Explorer. If the group can fulfil Anyalra’s request and complete her task, they gain three Favour, but if they fail or provoke her wrath, they lose two Favour and may even find themselves on a direct trip to an especially cruel bout in the arena.
 
-71
-
 <!-- page 73 -->
 
 ## Slipping the Shackles O
@@ -1429,8 +1301,6 @@ nce the Explorers have gathered weapons, made some allies, and concocted an esca
 
 As the Explorers end their time in the pits, they have likely had enough practice in battle to last a lifetime, though this hardly marks the end of their travails in this adventure. Below is a list of experience values the ordeals they may undergo in the Shadowspine Pits: • A fight in the pits is worth 50 xp by default, even if the Explorers are defeated, and an additional 50 xp if they are victorious. Further, each group of enemies beyond the first and each peril from Table 2–6: Arena Hazards added to an encounter grant the Explorers an additional 50 xp for fighting in the battle. Finally, a battle is worth an additional 100 xp if it includes at least one named enemy NPC or monstrous creature (Grotesques, Fleshwrought Drakes, or Cronos Parasite Engines). • Secured the aid of an NPC from the Brothers in Blood section : 50 xp (to a maximum of 150 xp) • Performed a service for a member or guest of the Withered Blade to gain Favour: 50 xp (to a maximum of 200 xp) • Discredited or slew one foe from Finding an Enemy: 100 xp
 
-72
-
 <!-- page 74 -->
 
 UPRISING • SHADOWS AND FLAMES • RETURN TO THE ZIGGURAT • BATTLE FOR THE NEXUS • REAPING THE REWARDS
@@ -1444,8 +1314,6 @@ UPRISING • SHADOWS AND FLAMES • RETURN TO THE ZIGGURAT • BATTLE FOR THE NE
 –Archon Salaine Morn T
 
 he third and final chapter of the adventure follows the Explorers’ escape from their captivity at the hands of the Cult of the Withered Blade, the slave uprising they help incite, and their second attempt to steal The Soul Reaver, and the consequences of the heist. From this point, events begin to move rapidly, and Salaine begins her attack on the Nexus. Whether or not the Razor’s Web is completely disabled, the renegade fleet attacks and Drecarus and the Splintered Talon respond by throwing everything they have at Salaine’s forces. Amidst the chaos, the Explorers play a pivotal role in determining the victor and have the opportunity to help numerous minor organisations and individuals of the Nexus realise their goals. This is the time to call in any favours they have left, as the Explorers are also hard pressed to survive Drecarus’ wrath. When he finally realises the extent to which they have contributed to Salaine’s return, he singles them out for special attention and destruction by his warriors. Finally, the PCs have to deal with The Soul Reaver itself, and the ancient vessel becomes as much a peril to Drecarus and the Kabal he controls as to any of the other hapless inhabitants of the Nexus. Depending on the actions of the Explorers up to this point, there are several different ways in which the battle for the Nexus of Shadows can take place, and a variety of antagonists who can complicate the PCs’ ambitions or help them to realise their victory. By this point, the Explorers may have fallen out with Salaine, their deal gone sour or their suspicions running rampant after their capture and time as “guests” of the Withered Blade. The GM should feel free to change the major players and those who come to the aid of the Explorers during this final battle to reflect the group’s particular allies and enemies within the Nexus of Shadows. Ultimately, the factions fall into three groups: those that have allied themselves with the Explorers, those that have allied themselves with Drecarus and the Kabal of the Splintered Talon, and those that favour no side, and may change their allegiances even during the final conflict. Complicating this is the unleashed The Soul Reaver, powered by Zaergarn’s vengeful spirit, which is beyond such mortal concerns as alliance and merely wishes to see the Gaelan Sphere and everyone present burn. Even at this late stage of the adventure, the Explorers may yet gain support for their cause from strange places.
-
-74
 
 Hated foes can become allies of necessity if the situation grows desperate enough, and if the Explorers make an effort to win them over. Details on the motivations and roles each of these enemies and allies play in the battle for the Nexus, and how the actions of the Explorers can change the battle’s outcome, can be found in each section of this chapter.
 
@@ -1473,8 +1341,6 @@ suspensor fields, either by tapping into the Gaelan Sphere’s systems from with
 
 The Explorers can use the escape attempt to try to eliminate the Dark Eldar associated with the Cult of the Withered Blade, killing or disabling some of the Dark Eldar leadership in a single surprise attack. The most likely place for this to
 
-75
-
 <!-- page 77 -->
 
 #### GM GUIDANCE: SETTLING SCORES
@@ -1486,8 +1352,6 @@ happen is at one of the gatherings within the house, at which the Dark Eldar ent
 #### NO ONE LEFT BEHIND
 
 While the Explorers can fairly easily gather together before their escape attempt, it might be that one of their new allies, or even a member of the party, is locked away for punishment (for some transgression in the previous chapter, or due to poor luck) and must be freed. This can either be the spark that begins the escape, or be dealt with as part of their breakout. The Explorers can use stealth, guile, force, or some combination of the three to find their way down into the deepest cells of the Shadowspine Pits, where they have to overcome numerous guards to open up the cells and find their friend. The deep cells that hold the most important or dangerous prisoners are guarded by an elite cadre of Hekatrix Bloodbrides equal in number to the Explorers (see page 124
-
-76
 
 for the profile for Hekatrix Bloodbrides). Further, there are no less than three barriers that the Explorers must overcome, either with codes obtained through Favour, a Hard (–20) Tech-Use Test, or brute force (such as explosives). Obviously, openly breaching the barriers brings down the wrath of the Cult of the Withered Blade, and the Explorers may find their revolution starting ahead of schedule if they are not careful.
 
@@ -1507,8 +1371,6 @@ Before you stands Anyalra, flanked by several of her elite Hekatrix Bloodbrides.
 
 Anyalra attempts to engage the Explorers in melee combat one at a time, using her Bloodbrides to separate the Explorers and prevent those who might interfere with her duels from getting too close. Although Anyalra usually prefers not to take great risks, now that the Explorers have engaged her in personal combat, she feels the joy of bloodshed close at hand and seeks the thrill of the fight. She first targets the PC who she considers to be the most worthy melee opponent (the one who made the most impressive melee kill or kills in the pits). She focuses exclusively on her chosen target until she has either incapacitated or slain that foe, before moving on to the next most potent fighter. Her Bloodbrides work in concert to provide her the opportunities to fight these one-on-one battles, harassing and separating the Explorers, and all focusing on different targets unless there is no other option. Anyalra accepts a request for her to surrender if she loses to a PC opponent in hand-to-hand combat, and her Bloodbrides stand down as well, allowing the army to pass, though she fights to the bitter end if she does not believe that the Explorers will (or even can, given the angry army of former slaves) spare her life. Once the Explorers are united, with their allies in tow and Domos spurring them on towards a full-blown uprising, they can try to escape the Shadowspine Pits. At this point the escape and uprising are contained to the Withered Blade, and Drecarus and the Splintered Talon do not play a part, nor do the other factions of the Nexus of Shadows. As the Explorers enter the city proper, Salaine also makes her move, summoning her renegade fleet and plunging the city into open warfare as the Dark Eldar attack each other in the skies above and on the streets below.
 
-77
-
 <!-- page 79 -->
 
 ## Uprising P
@@ -1518,10 +1380,6 @@ arallel to the Explorers’ own escape attempt is the slave uprising, and the as
 ## THE SLAVE ARMY
 
 Throughout this chapter, there is a steadily rising tide of slaves tearing the Nexus apart, growing in number as Domos and the slave gladiators break into new sections of the city and liberate those enslaved there. The Explorers can involve themselves as heavily as they wish in the uprising, or they can focus completely on their own goals. At least in its first stages, help from the Explorers allows the uprising to escalate faster, spreading more disorder and giving the PCs a better chance at stealing The Soul Reaver. Once in full swing, it rages out of control until it is eventually put down, or until the Explorers make a real effort to restrain it so that the Nexus
-
-78
-
-78
 
 of Shadows—and the profits they might extract from it—do not burn to ash around them. The slave army can consist of pretty much any human or xenos slaves the GM chooses, risen up from the countless houses and pits controlled by the Dark Eldar as their fellow slaves free them. There are many, many more slaves in the Nexus than there are Dark Eldar or free men (or free xenos), and though they are under-equipped, they are highly motivated and, with the guidance of Domos and other leaders, able and willing to fight to the bitter end. For the GM, the slave army represents a way to plunge the Nexus of Shadows into chaos, having mobs of freed slaves running rampant in the tunnels and towers of the city, attacking Dark Eldar and tearing down the aliens’ defences. In combination with the attack by Salaine and the renegade fleet, it adds to the general carnage and sense that the Nexus is fighting for its life. Slaves can be used to help the Explorers by distracting the Dark Eldar or covering their attack on The Soul Reaver, and make a useful tool which the PCs can, if they so choose, exploit. The slave army also presents the PCs with a choice that raises moral and practical questions, about whether or not they help the slaves in their bid for freedom, or simply focus on their own goals.
 
@@ -1541,8 +1399,6 @@ Throughout the uprising, during the Explorers’ final attempt to recover The So
 
 It is possible and within the Explorers’ power that once they escape the Shadowspine Pits, they might decide to cut their losses and leave both Domos and Salaine to their fates, simply making for their vessel and trying to escape the Nexus of Shadows. Even if they choose to do this, giving up the chance for profit and whatever promises Salaine has made to them, they still need to fight their way free of the city and take back their ship. Before they flee, the GM can use Salaine, Domos, or any other NPC to make a final offer of spoils or plea for help, perhaps even improving the terms of the deal if they complete their mission. If the GM doesn’t want them to leave just yet, he can always have the power of the Razor’s Web remain too strong for them to overcome, trapping them in orbit for fear of being destroyed if they make a break for the void, and forcing their hand to take care of the Soul Reaver so as to allow them to escape. The forces of the Splintered Talon can also play a part in motivating them to finish what they have begun, threatening the Explorers and promising carnage and death upon their dynasty as long as the Kabal survives.
 
-79
-
 <!-- page 81 -->
 
 ## Shadows and Flames
@@ -1552,8 +1408,6 @@ It is possible and within the Explorers’ power that once they escape the Shado
 –Reaver Captain Banras Kaz E
 
 scaping the Shadowspine Pits is only the first stage of the Explorers’ exodus, as they now have to cross a city awakening to the threat of the slave uprising and penetrate Zaergarn’s ziggurat once more. Getting from the pits to The Soul Reaver can be broken down into three parts: their flight from the Shadowspine Pits into the Nexus of Shadows, their journey across the city avoiding or confronting the Dark Eldar defenders, and finally their assault on Zaergarn’s ziggurat and their fight to reach The Soul Reaver. To successfully stealing the vessel, they also need to have their vessel on standby to
-
-80
 
 anchor onto The Soul Reaver and tear it free of its moorings. This means taking it back and moving it into position beyond the reach of the Razor’s Web before making their run. Once they are free of the Shadowspine Pits, Salaine gets in contact with them again, and depending on their feelings towards her (whether or not they think she has betrayed them and resent her for it), she may join with them again. If Salaine’s promises and urging is not enough to prompt the PCs to try for The Soul Reaver again then Domos also tries to convince them of its importance. The Explorers should be aware that everything still hinges on removing The Soul Reaver from the ziggurat and ejecting it from the webway, thereby cutting off the Razor’s Web from its power source and opening up the skies over the Nexus for either the renegade fleet or the slaves to conquer the city. At this stage the Explorers should decide just how they are going to remove The Soul Reaver, as they can do so either by stealth or by force, though with the slaves rising up against the Dark Eldar, there is likely to be a bit of both involved. The Explorers also need to figure out how to contact their vessel to have it ready to tear out The Soul Reaver. Their best options are to fly it through the Razor’s Web to The Soul Reaver, or to find a way to hail it before infiltrating on foot to The Soul Reaver and disabling the Razor’s Web so their ship can move in safely. In either instance, their flight from the Shadowspine Pits and journey across the city remains the same, as whether they are aiming for the ziggurat or their vessel, they must first get past the growing number of Dark Eldar opposing them.
 
@@ -1591,8 +1445,6 @@ Domos and the slaves need to get heavy weapons if they are to challenge the Dark
 
 Even though the slaves are hungry for vengeance, they are generally poorly led and poorly trained, the majority taken from remote worlds along the edges of the Calixis Sector. The Explorers can help them by giving them suitable leadership and inspiration. The Explorers must score a combined 5 Degrees of Success on any number of Challenging (+0) Command or Scholastic Lore (Tactica Imperialis) Tests, modified by bonuses from Talents, equipment, and knowledge as appropriate (however, each Explorer may only make each kind of Test once during this challenge). If the Explorers score more than three Degrees of Failure on any two of these Tests before accumulating the required Degrees of Success, however, order breaks down and the Explorers have wasted their efforts.
 
-81
-
 <!-- page 83 -->
 
 #### THE BEASTS OF WAR
@@ -1602,8 +1454,6 @@ During the fighting, scores of beasts escape from the arena, most of which are n
 #### TOPPLING THE TOWERS
 
 Before the slaves can defeat the Dark Eldar in the city, they need to capture the Bonespires, the centre for the Splintered Talon’s resistance outside of the ziggurat. Some of the towers can be taken by force, though others are nigh impossible for the slaves to breach as they are protected by potent shadow fields and other alien tech. Domos comes upon the idea that a large cluster of these towers can be destroyed by venting gases and waste from the fusion core through their foundations, melting away their support and bringing them down. While the Magos must remain in the city to direct the uprising, he asks the Explorers to delve down into the core of the sphere to set this plan in motion. This is the deepest the Explorers
-
-82
 
 have descended and the most dangerous journey they have made into the sub-levels. Navigating the sub-levels is dangerous work, and successfully reaching each of the three ducts that must be opened requires a Challenging (+0) Navigation (Surface) or guidance by a local of the Nexus of Shadows. On the way to each vent, the Explorers are also put at risk by the perils that await in the lower depths. For each Degree of Failure on a given Navigation Test, the Explorers run across one encounter from Table 0–1: Nexus of Shadows Encounters (see page 21). If the Explorers open all three vents, they destroy several of the strongest towers within the Bonespires and greatly increase the slaves’ chances of claiming the Nexus.
 
@@ -1635,8 +1485,6 @@ trying to ram the enemy jetbikes into obstacles, attempting to lose them through
 
 While the Explorers are crossing the city, they might also have the chance to help out the uprising by hitting some targets of opportunity. These consist of Raiders and other vehicles carrying Kabalite Warriors from the ziggurat to the Shadow Arteries. The GM can blend these targets into the chase across the city, possibly having Domos prompting the PCs from afar for help if they come near an area of the fighting. These should only be brief encounters, each a Round or two in length, as the PCs scream past, unleashing dark lance or splinter cannon fire, and suffering a Round or two of return fire. The GM should keep track of these attacks, and they can add to the overall success of the slaves’ uprising, and can improve the aid that Domos might be willing to offer later. Alternatively, they can become full-blown engagements if the Explorers choose, as they abandon their journey to the ziggurat for a moment to give a group of slaves close air support. Each Raider carries 10 Kabalite Warriors (or 10 Kabalite Trueborn if the Explorers are of Rank 5 or higher). See page 139 for the profile for a Raider and pages 122-123 for the profiles for Kabalite Warriors and Kabalite Trueborn.
 
-83
-
 <!-- page 85 -->
 
 #### GM GUIDANCE: GETTING A BIGGER BOAT
@@ -1654,8 +1502,6 @@ There are still a number of ways in and out of the ziggurat (such as those used 
 #### SECRET IN THE GARDEN
 
 Provided the Explorers do not get shot down crossing the city and have to proceed on foot, the easiest and quickest way into the ziggurat is through the Deathworld Gardens at the top of its central spire. Abandoned by the guards as they respond to the uprising, the Explorers find the gardens deserted, though no less deadly. If they did not use this route the first time, and were unaware of its existence, Salaine might offer it as an option to break into the palace. The GM can use the guidelines found on page 43 of Chapter I: The Queen of Shadows to play out the Explorers navigating the gardens and
-
-84
 
 finding their way down into The Soul Reaver chamber. If the Explorers passed through the Deathworld Gardens during their first, ill-fated trip to The Soul Reaver, the GM should add additional elements like Dark Eldar pursuers landing just after them and following them in. Having visited the gardens before, however, the Explorers now have the edge in the deadly maze. They should receive a +10 bonus to any Tests to navigate or survive the hazards of the Deathworld Gardens, and should be able to use their past experience to take advantage of the terrain to overcome their pursuers.
 
@@ -1681,8 +1527,6 @@ Once again the great curved hull of The Soul Reaver rises before you, its faded 
 
 Once the charges have been detonated, the Razor’s Web falls silent and the Explorers’ vessel can move in. Unfortunately, the destruction of the supports alerts the Splintered Talon’s forces to the presence of the Explorers, and the full might of the Kabal descends upon them once again. After the Explorers’ vessel moves into position and fires its grappling cables onto The Soul Reaver, the PCs need to take a position from which they can keep the lines attached. The GM should draw this encounter out over 10+1d5 Rounds, plus an additional
 
-85
-
 <!-- page 87 -->
 
 Round for each Explorer, during which time they must face the Splintered Talon’s defenders. A new wave of enemies from Table 1–1: Splintered Talon Forces (see Chapter I: The Queen of Shadows, page 46) appears every third Round, starting with the first. The purpose of this battle is not for the Explorers to defeat all their enemies (a staggering task, given the size of the Splintered Talon’s forces), but to survive until the grapnels are completely set and then get aboard a lander from their ship to escape. If Drecarus is still alive, he should also appear at this battle accompanying the second wave of enemies (see page 120 for Drecarus’ profile). During this time, the GM can throw any or all of the complications detailed below at the Explorers in addition to successive waves of Dark Eldar enemies:
@@ -1694,8 +1538,6 @@ The battle for The Soul Reaver is also a good place for any treacherous NPCs to 
 #### RISING STORM
 
 Throughout the battle for The Soul Reaver, the alien vessel draws in more and more power from the hundreds of deaths occurring in the city and the ziggurat. Those with the Psyniscience Skill can see souls torn from the bodies of the dead to be consumed by the vessel. This creates an area of highly unstable energy, as the veil between reality and the warp becomes thin to the point of breaking. All those fighting within sight of The Soul Reaver suffer a –10 penalty to any Willpower Characteristic and Skill Tests as the psychic energy saps their will and chills their souls. Psykers may only use their powers at the Push Psychic Strength. In addition, at the beginning of each Round, the GM rolls on Table 6–2: Psychic Phenomena (see page 160 of the ROGUE TRADER Core Rulebook) and applies the result to the entire chamber surrounding The Soul Reaver. Where the table indicates the psyker as the centre of the effect, or suffering the effect, every living creature in
-
-86
 
 the area counts as being the psyker who triggered the effect. These effects cannot trigger Perils of the Warp, and if a result indicates rolling on Table 6–3: Perils of the Warp, then there are no psychic effects that Round.
 
@@ -1731,8 +1573,6 @@ Reaver against her fleet. The run to the exit from the webway requires the Explo
 
 The Explorers can engage any of the Dark Eldar vessels as they break through to head for the portal out of the webway. The Kabal of the Splintered Talon’s fleet is substantial, but it is also unprepared for the Explorers’ vessel swooping in from behind with its prize. To break through the enemy lines, the Explorers travel 45 VUs, during which time they must deal with two Torture-class cruisers and two Corsair-class escorts. One of the Explorers can make a Challenging (+0) Scholastic Lore: Tactic Imperialis (or Imperial Navy) Test to pinpoint a weak spot in the enemy fleet; on a success, the Explorers may choose whether they wish to contend with to one Tortureclass cruiser and three Corsair-class escorts or two Torture-class cruisers and one Corsair-class escort instead. The Explorers need only escape these vessels by surviving to travel 45 VUs towards Salaine’s fleet, but the vessels become hostile as soon as the they detect the Explorers and their dark prize. As they pass through the Dark Eldar fleet, Drecarus targets the Explorers’ vessel with a boarding action if he is still alive, and he directs the attack himself (see page 120 for Drecarus’ profile). The boarding party consists of Drecarus, one Wrack per Explorer, and one Grotesque for every two Explorers, plus one Cronos Parasite Engine if any Explorers are Rank 5 or higher (see pages 126-127 for these profiles). This boarding
 
-87
-
 <!-- page 89 -->
 
 action has two objectives: first to claim the bridge of the Explorers’ vessel, and then to detach The Soul Reaver from their ship by destroying the grapnel array. The PCs have to personally fight the raiding party; if they are not aboard their ship, the raid automatically succeeds. If more than half of his minions are defeated trying to achieve one objective, Drecarus withdraws and attempts to complete the second objective or wreak some other havoc aboard the Explorers’ vessel before trying to escape back to his own craft. If the Explorers fail to stop the raiding party from succeeding at either objective, The Soul Reaver crashes down into a random part of the city, and then shortly thereafter reawakens the Razor’s Web targeting the renegade vessels in orbit as Drecarus uses his arcane science to bring the twisted ship under his control.
@@ -1744,8 +1584,6 @@ Once beyond the Dark Eldar fleet, the Explorers need to close with their “alli
 #### THE MIRROR CRACKS
 
 When the Explorers have cleared the city and the space battle, there is a very brief moment of calm as it looks like they might actually make it away. The Soul Reaver suddenly and inexplicably grows dim and quiet, the light fading from its hull, the chattering of its maddened spirits dying down. Suddenly, there is an explosion of warp
-
-88
 
 energy as Zaergarn exerts what remains of his will to unleash the spirits trapped within The Soul Reaver. The GM should read or paraphrase the following:
 
@@ -1769,15 +1607,11 @@ During the fighting, Salaine’s own Torture-class cruiser, the Promise of Agony
 
 for their assistance, they can come to her aid by driving off the boarding vessels or boarding her ship themselves and fighting their way to her side. Salaine’s vessel is under attack by a pair of Corsair-class escorts (see page 137 for Corsair-class escort Profile). The elite squad of killers consists of a group of Wracks twice the number of the Explorers and a Cronos Parasite Engine (see pages 126-127 for the profile for these creatures). The GM should allow the Explorers to resolve this encounter in a number of ways, perhaps by using their own vessel to scatter the boarding ships, leading a counter-assault to stop the boarders, or conducting boarding attacks against the enemy escorts to try to set off their reactors or disable their weapons. If the Explorers do not come to Salaine’s aide, her own forces drive off the attack, but not before her ship is crippled and removed from the battle for the Nexus. Further, if the Explorers do assist Salaine and drive off the attackers, they have a chance to show her their effectiveness firsthand. While few Dark Eldar honour their debts, Salaine is no fool either, and does not making a habit of lightly betraying allies who she does not believe she can dispatch easily. The Explorers gain a +10 bonus to all social interactions with Salaine Morn for the remainder of the adventure if they win something vaguely resembling her grudging respect in this encounter.
 
-89
-
 <!-- page 91 -->
 
 #### A CROOKED HAND
 
 Among the allies of the Dark Eldar is The Crooked Hand, a human slaver ship that aids the Splintered Talon against Salaine and the Explorers. A powerful converted Lunar-class cruiser, the Hand is a serious thorn in Salaine’s side until it can be neutralised (the profile for the Lunar-class cruiser can be found on page 196 of the ROGUE TRADER Core Rulebook). The Explorers can help the renegade fleet by dealing with it, either taking it on with their own vessel or trying to board and destroy it. As a human vessel, there is also a chance they might turn it to their cause, and persuasive PCs might try reasoning with its captain, Maranor Fel (a distant relation of the Fel Dynasty). Maranor hails the Explorers’ vessel when his ship enters the scene, and offers to turn his coat for the PCs if they offer him a suitable tribute. Maranor tells the Explorers that if they promise him a significant portion of the escaped slaves (once the uprising has been put down), he could be convinced to switch sides. It falls to the Explorers, however, to offer the merciless captain an explanation of how
-
-90
 
 they can get any NPCs they have sold out in this way across to Maranor and back into slavery, and then to execute this plan or risk retribution from Maranor and his mighty vessel.
 
@@ -1805,13 +1639,9 @@ Aboard The Soul Reaver, the air is filled with the semi-sentient remains of thou
 
 In addition to the random storm of souls and animated debris, the Explorers come face to face with the remains of those they killed early in the adventure (and consequently were devoured by The Soul Reaver). These are not whole spirits or even recognisable in any real way, but rather the impression of the dead as part of the Warp storm, only brought to the fore by their thirst for vengeance against the Explorers. During the Animated and Deadborn challenge, a shade of one of these fallen NPCs assaults an Explorer. Only the Explorer under attack is aware of the Warp echo trying to invade his mind. This attack should be resolved with an Opposed Willpower Test between the Explorer and the NPC (using the NPC’s Willpower characteristic). The character who loses the
 
-91
-
 <!-- page 93 -->
 
 Opposed Test suffers 1d10 E Damage (with no reduction for Armour) for each Degree of Success that the winner scores. This continues once per Round until either the PC is slain (his soul sucked into The Soul Reaver) or the NPC suffers 25 points of Damage. Only the PC being attacked is aware of the assault, and only he immediately senses it is the shade of an old enemy. Other Explorers with the Psyniscience Skill may make a Difficult (–10) Psyniscience Test to determine what is happening. Explorers with True Faith Talents or the Psyniscience Skill can assist the affected Explorer’s Willpower Test, but also suffer any Damage that the affected Explorer suffers from the Tests.
-
-92
 
 #### THE UNLIVING ARCHON
 
@@ -1835,8 +1665,6 @@ prominent Dark Eldar nobles who have been introduced, at the very least), then t
 
 • 200 Achievement Points for sparing Anyalra’s life, leaving her in the Explorers’ debt. • 200 Achievement Points for stealing The Soul Reaver. • 300 Achievement Points for helping bring about the defeat of the Kabal of the Splintered Talon. • 300 Achievement Points for helping a single faction to gain full control of the Nexus of Shadows. • 300 Achievement Points for disabling The Soul Reaver without destroying it. • 150 Achievement Points for maintaining an alliance with Salaine Morn. •3 00 Achievement Points for selling their stake in the Nexus of Shadows to Salaine Morn or another interested buyer. • 150 Achievement Points for helping to return Brother Ludvos Tarn to the Imperial Fists. • 100 Achievement Points for helping Captain Anja Shen to reclaim her voidship. • 100 Achievement Points for securing themselves a position in the Nexus of Shadows Cold Trade. • 50 Achievement Points for securing trade channels with the Cult of the False Dawn. • 100 Achievement Points for helping Magos Domos to remain and study the Gaelan Sphere as a free man. • 50 Achievement Points for returning Magos Domos to the Adeptus Mechanicus (in lieu of allowing him to stay). • 50 Achievement Points for each other surviving ally of consequence (any of those not listed above) who remains loyal at the end of the Endeavour (to a maximum of 250). • 500 Achievement Points for claiming sole mastery of the Nexus of Shadows for themselves or their dynasty.
 
-93
-
 <!-- page 95 -->
 
 ## PROFIT AND ACHIEVEMENT
@@ -1850,8 +1678,6 @@ The Explorers have faced daunting challenges and terrible foes, but if they have
 #### AN UNEASY PEACE
 
 It is possible that both the slave uprising and the Kabal of the Shadowed Thorns under Salaine Morn achieved their primary objectives during this adventure. However, these two groups hold some goals that are mutually exclusive; first and foremost, the former slaves wish to remain free and most of them wish to find passage off of the Nexus of Shadows, while Salaine would prefer to see them return to captivity so that she may profit by their servitude and suffering. Convincing Salaine to let the freed captives leave is no easy task, and neither is gathering the ships required to move them off of the Nexus. Further, some factions amongst the former slaves may see the city that they helped claim as theirs by right, but no Dark Eldar, least of all Salaine Morn in her ascendency, would share rule with a group of aliens. The entire situation is complicated and dangerous—allies of opportunity, such as the Cold Traders, captains amongst the renegade fleet, and even the Kabal of the Shadowed Thorns and Salaine Morn might betray the Explorers if it is to their advantage, and most of the liberated slaves would die in battle long before they went back to their chains quietly. Mediating between these two factions is a grand opportunity for the Explorers, but also a great risk, for it is impossible to completely please everyone. Negotiations, wheeling and dealing, and treachery as the political war for the Nexus progresses could provide material for Endeavours far beyond the scope of this adventure. As a general rule, however, the more that each faction owes the Explorers, the more likely it is that they are able to convince (or strong-arm) their way to a solution favourable to themselves and to their dynasty.
-
-94
 
 <!-- page 96 -->
 
@@ -1872,8 +1698,6 @@ ark Eldar are swift, perceptive, cruel, and accustomed to violence. Each of them
 –Attributed to Asdrubael Vect B
 
 ecause of their cruel nature and strange biology, Dark Eldar characters are recommended for experienced players familiar with the Warhammer 40,000 universe, and do not follow the normal rules for character generation described in the ROGUE TRADER Core Rulebook. In order to create a Dark Eldar character, a player must obtain the GM’s permission. GMs should consider carefully the kind of campaign and adventures they intend to run before allowing players to use Dark Eldar characters. This is because, quite aside from their inhuman agility and unnatural hunger, Dark Eldar characters are habitually cruel, violent individuals who seldom regard other species as anything other than tools or prey, and thus may not be well suited to particular types of campaigns. Furthermore, being aliens, their presence might not be tolerated by more puritanical characters within the crew, creating complications and conflicts that might be interesting in some campaigns but simply disruptive in others. The adventure contained within THE SOUL REAVER is designed with opportunities to include a Dark Eldar character, and with their particular strengths and foibles in mind.
-
-96
 
 ## ALIEN BIOLOGY
 
@@ -1916,8 +1740,6 @@ This character was not raised amongst humans, and knows little about the culture
 #### SOUL S NEMESIS
 
 Slaanesh is the bane and doom of the Eldar. Known to the Eldar as She Who Thirsts, this Chaos God is their greatest enemy and the greatest terror the universe holds for all Eldar. To the Dark Eldar, She Who Thirsts is the constant leech upon their souls. Because of Slaanesh, sensation, most especially the suffering of others, tantalises the Dark Eldar, but never truly fills their hollowed spirits. Compared to the threat of oblivion and the horrors their own souls have created, little holds any dread for the Dark Eldar; the destruction of their souls in the maw of the deity they created is a greater peril than any mortal danger. Dark Eldar begin play with the Jaded and Dark Soul Talents.
-
-97
 
 <!-- page 99 -->
 
@@ -1979,8 +1801,6 @@ Characteristic Weapon Skill Ballistic Skill Strength Toughness Agility Intellige
 
 2d10+ 25 25 25 20 30 25 30 25 20
 
-99
-
 <!-- page 101 -->
 
 ## Skills and Talents
@@ -2004,8 +1824,6 @@ Intelligence, Skill Group: Webway Forbidden Lore Skills represent knowledge usua
 #### NAVIGATION (ADVANCED, EXPLORATION)
 
 Intelligence, Skill Group: Webway The Explorer uses the Navigation Skill to plot a course between two points. The following additional Skill Group has been added to those available. The manner in which this Skill functions is unchanged. Webway: This Skill permits an Explorer to determine the safest and quickest route to a location using the myriad passages and pathways between worlds known as the webway. As many routes through the webway are blocked, sealed or simply closely guarded secrets, and because the webway itself does not connect to every world, there may be many destinations that simply cannot be reached in a single trip, if at all.
-
-100
 
 #### SPEAK LANGUAGE (ADVANCED)
 
@@ -2073,8 +1891,6 @@ Prerequisites: Power Through Pain The Dark Eldar, when fuelled by pain, finds hi
 
 Prerequisites: Dark Eldar The Dark Eldar was born to power and prestige, and raised to a life of refined cruelty and vicious politics. Unlike the teeming masses of the Dark City, the character was born naturally, and regards himself as superior to the half-born wretches grown in amniotic tanks and vitae wombs who he will strive to rule over. This Talent may only be purchased at character creation, and cannot be obtained at any later point. The character may purchase Fellowship characteristic advances at the lowest rate, with Simple advances costing 100 xp, Intermediate advances costing 250 xp, Trained advances costing 500 xp and Expert advances costing 1,000 xp.
 
-101
-
 <!-- page 103 -->
 
 ## Kabalite Warrior Career Path
@@ -2084,8 +1900,6 @@ Prerequisites: Dark Eldar The Dark Eldar was born to power and prestige, and rai
 –Anshir Kaelath, of the Kabal of the Shadowed Thorns T
 
 he Kabal of the Shadowed Thorns are one of a number of Kabals who are known to sell their services to the wealthy and powerful of other species. Willing to raid and murder for raw materials, slaves, or any number of more esoteric “prices,” their services are at once remorselessly vicious and wreathed in guile and secrecy, performed swiftly and with little or no trace of their passage but the carnage they have wrought. The scale of these services varies immensely, from singular raids at a particular time and place, to massive campaigns of terror and bloodshed, to the protracted assistance of a small group of warriors. At times, single agents of the Kabal will be loaned to aid in the endeavours of a client. These solitary warriors are deadly examples of their kind, and though they loathe mixing with lesser creatures, they are willing to put aside their revulsion for the sake of their mission. Even then, many refuse to lower themselves to the level of conversing with their erstwhile employers in their own language, favouring sophisticated translator devices that convert their complex, harsh argot into the crude tongue of their employers. All Eldar live for centuries if allowed to carry out a natural lifespan. Though most Dark Eldar lives are abruptly ended by the blades, projectiles, or venoms of enemies or rivals, the strong and the cunning can endure for millennia, and even slip through the grasp of mortal wounds, thanks to the dark secrets of the Haemonculi. Dark Eldar who survive and ascend to such heights are ageless terrors, swifter than human thought and capable of feats of appalling prowess when fuelled by the agonies of their many victims. They can dance through the fleeting gaps in deadly bursts of automatic fire and shear through foes at a tremendous rate in close combat or with vicious and exotic firearms, their power and dread majesty growing with each act of unspeakable violence that they inflict. Such is the puissance of this dark legacy that even the rank and file, half-born shock troops of the Dark Eldar share in a measure of this might, and can use it to their own ends on their relentless quest to claw their way up into the ranks of the great lords and masters of fear.
-
-102
 
 #### STARTING SKILLS, TALENTS, TRAITS, & GEAR
 
@@ -2105,8 +1919,6 @@ Rank 2 Kabalite Warrior Advances
 
 Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Climb 100 Skill Trade (Chymist) 100 Skill Trade (Voidfarer) 100 Skill Common Lore (Dark Eldar) +10 200 Skill Common Lore (Dark Eldar) Deceive +10 200 Skill Deceive Command 200 Skill Drive (Skimmer) 200 Skill Interrogation 200 Skill Intimidate +10 200 Skill Intimidate Literacy 200 Skill Deadeye Shot 200 Talent BS 30 Leap Up 200 Talent Ag 30 Nerves of Steel 200 Talent Rapid Reaction 200 Talent Ag 40 Resistance (Cold) 200 Talent Sure Strike 200 Talent WS 30 Exotic Weapon Training (Any Dark Eldar) 300 Talent Combat Master 500 Talent WS 30 Hard Target 500 Talent Ag 40
 
-103
-
 <!-- page 105 -->
 
 Rank 3 Kabalite Warrior Advances
@@ -2116,8 +1928,6 @@ Advance Cost Type Prerequisites Acrobatics +10 200 Skill Acrobatics Awareness +2
 Rank 4 Kabalite Warrior Advances
 
 Advance Cost Type Prerequisites Carouse +10 100 Skill Carouse Common Lore (War) +10 200 Skill Common Lore (War) Common Lore (Koronus Expanse) 200 Skill Common Lore (Imperium) 200 Skill Inquiry 200 Skill Deceive +20 200 Skill Deceive +10 Drive (Skimmer) +10 200 Skill Drive (Skimmer) Navigation (Stellar) 200 Skill Pilot (Flyer) 200 Skill Pilot (Spacecraft) 200 Skill Disarm 200 Talent Ag 30 Pity the Weak 200 Talent S 35, WP 35 Resistance (Psychic Techniques) 200 Talent Two-Weapon Wielder (Melee) 200 Talent Charm 300 Skill Forbidden Lore (Webway) 300 Skill Exotic Weapon Training (Any Dark Eldar) 300 Talent Sound Constitution 300 Talent Bloodtracker 500 Talent Crack Shot 500 Talent BS 50 Lightning Reflexes 500 Talent Tormentor’s Will 500 Talent Power Through Pain Siphon Pain 500 Talent Power Through Pain, Corruption 10+
-
-104
 
 <!-- page 106 -->
 
@@ -2131,8 +1941,6 @@ Advance Cost Type Prerequisites Common Lore (Koronus Expanse) +10 200 Skill Comm
 
 Common Lore (Imperium) +10 200 Skill Common Lore (Imperium) Forbidden Lore (Pirates) +20 200 Skill Forbidden Lore (Pirates) +10 Forbidden Lore (Psykers) 200 Skill Forbidden Lore (The Warp) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Inquiry +10 200 Skill Inquiry Navigation (Surface) +10 200 Skill Navigation (Surface) Pilot (Flyer) +10 200 Skill Pilot (Flyer) Scholastic Lore (Beasts) +10 200 Skill Scholastic Lore (Beasts) Scholastic Lore (Chymistry) +10 200 Skill Scholastic Lore (Chymistry) Tech-Use +10 200 Skill Tech-Use Charm +10 300 Skill Charm Interrogate +20 300 Skill Interrogate +10 Medicae +20 300 Skill Medicae +10 Blademaster 300 Talent Weapon Skill 30, Melee Weapon Training Agony From Afar 500 Talent Deadeye Shot, Per 45, Power From Pain Counter- Attack 500 Talent WS 40 Crushing Blow 500 Talent S 40 Exotic Weapon Training (Any Dark Eldar) 500 Talent Furious Assault 500 Talent WS 35 Independent Targeting 500 Talent BS 40 Tormentor’s Majesty 500 Talent Power Through Pain
 
-105
-
 <!-- page 107 -->
 
 Rank 7 Kabalite Warrior Advances
@@ -2144,8 +1952,6 @@ Rank 8 Kabalite Warrior Advances
 Advance Cost Type Prerequisites Trade (Chymist) +20 100 Skill Trade (Chymist) +10 Trade (Voidfarer) +20 100 Skill Trade (Voidfarer) +10 Common Lore (Imperium) +20 200 Skill Common Lore (Imperium) +10
 
 Common Lore (Koronus Expanse) +20 200 Skill Common Lore (Koronus Expanse) +10 Forbidden Lore (Psykers) +10 200 Skill Forbidden Lore (Psykers) Forbidden Lore (The Warp) +10 200 Skill Forbidden Lore (The Warp) Pilot (Flyer) +20 200 Skill Pilot (Flyer) +10 Pilot (Spacecraft) +20 200 Skill Pilot (Spacecraft) +10 Talented (Acrobatics) 200 Skill Sound Constitution 200 Talent Charm +20 300 Skill Charm +10 Inquiry +20 300 Skill Inquiry +10 Scholastic Lore (Chymistry) +20 300 Skill Scholastic Lore (Chymistry) +10 Disciple of Shiamesh 500 Talent Chem-Use +20, Scholastic Lore (Chymistry) +20 Exotic Weapon Training (Any Dark Eldar) 500 Talent Hotshot Pilot 500 Talent Pilot Skill, Ag 40 Unarmed Master 500 Talent WS 45, Ag 40, Unarmed Warrior Wall of Steel 500 Talent Ag 35 Lightning Attack 1000 Talent Swift Attack Tormentor’s Supremacy 1000 Talent Power Through Pain, Tormentor’s Vigour Unnatural Agility (x3) 1000 Trait WS 45, Ag 40, Unarmed Warrior
-
-106
 
 <!-- page 108 -->
 
@@ -2176,8 +1982,6 @@ Designed to puncture and to mangle, Felling weapons are capable of toppling even
 Weapons with the Proven Quality always inflict significant injuries and treat any die roll for Damage lower than the value in parenthesis as if it were that number instead. For instance, a Proven (3) weapon treats any die roll of 1 or 2 as 3 for the purposes of calculating Damage. RAZOR-SHARP
 
 The shearing edge of this weapon can glide through the most advanced armour as though it were primitive tin. When rolling to attack with this weapon, if the attack roll results in two or more Degrees of Success, double the weapon’s Penetration for that attack.
-
-108
 
 <!-- page 110 -->
 
@@ -2222,8 +2026,6 @@ Splinter weapons fire shards of splintered crystal using a powerful magnetic pul
 
 The Eldar long ago refined the use of plasma in weaponry, creating devices that are stable and safe to use while still proving effective against the enemy. Their plasma grenades are a case in point— where human-made plasma warheads rely on the unstable and destructive nature of uncontained plasma, Eldar plasma grenades unleash a precise pulse of heat and electromagnetic force that not only burns, but also leaves foes disoriented.
 
-109
-
 <!-- page 111 -->
 
 Table 4—3: Exotic Dark Eldar Ranged Weapons
@@ -2246,7 +2048,7 @@ Table 4—3: Exotic Dark Eldar Ranged Weapons
 | Disintegrator Cannon | Heavy | 140m | –/–/5 | 1d10+12 E | 12 | 30 | 4 Full | – | 30 kg | Very Rare |
 | Heat Lance† | Basic | 50m | S/–/– | 1d10+15 E | 15 | 10 | 2 Full | Accurate | 6 kg | Very Rare |
 | Hexrifle† | Basic | 180m | S/–/– | 1d10+1 I | 2 | 1 | 3 Full | Accurate, Felling (2) | 5 kg | Unique |
-| Liquifier Gun† | Basic | 20m | S/–/– | 2d10+2 I | Special 2 |  | 2 Full | Flame, Toxic | 4 kg | Extremely Rare |
+| Liquifier Gun† | Basic | 20m | S/–/– | 2d10+2 I | Special | 2 | 2 Full | Flame, Toxic | 4 kg | Extremely Rare |
 | Phantasm Grenade Launcher† | Basic | 30m | S/2/– | – | – | 6 | 6 Full | – | 4 kg | Rare |
 | Shredder | Basic | 60m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (3), Tearing | 2 kg | Rare |
 | Stinger Pistol | Pistol | 30m | S/–/– | 1d10+2 R | 3 | 18 | 2 Full | Felling (1), Toxic | 1 kg | Extremely Rare |
@@ -2260,8 +2062,6 @@ Table 4—3: Exotic Dark Eldar Ranged Weapons
 #### DARKLIGHT WEAPONS
 
 Never to be hindered by what lesser beings consider natural law, the Dark Eldar employ high-powered weapons that produce a stream of coherent, ravening unlight, drawn from the hearts of black holes and other deadly celestial phenomena. Darklight reacts explosively with the true matter of the universe, leaving only smouldering desolation where the beam touches. So volatile is this substance that the tiniest fractions of a microgram are employed with every shot, for any greater quantities could enact untold devastation, and each containment cell holds only the tiniest mote of Darklight, locked within powerful wards and fields. To even look upon Darklight unprotected is to scar the eyes forever with its impossible radiance, a vile luminescence that is painful to behold caused by the corrupting influence of the Darklight upon the true light surrounding. The Dark Eldar employ numerous forms of Darklight weaponry, including colossal torpedoes of horrific power, but the most common are portable devices capable of savage and precise devastation: the blast pistol, the blaster, and the dark lance. Any of these can shred through the toughest of armour and inflict horrific wounds upon the flesh of the living as tiny specks of Darklight create powerful detonations within the matter they touch.
-
-110
 
 #### DISINTEGRATOR CANNON
 
@@ -2303,8 +2103,6 @@ A wicked weapon with a cruel purpose, a stinger pistol delivers horrifyingly dea
 
 o look an enemy in the eyes as they die is highly regarded amongst the Dark Eldar, and though all manner of subterfuge and trickery may be employed to reach the moment itself, the act of murder is regarded as amongst the most intimate things two individuals can share. To face an enemy in close combat is viewed by most Dark Eldar as the simplest way to feed well, and the streets of Commorragh run crimson with the blood of those too weak to maintain the cruel stalemate between paranoid awareness and sadistic hunger. For the wealthy and powerful Dark Eldar, however, simple blades are the toys of children. Envenomed blades dripping with necrolixirs and vitriolic ointments, talons and lashes that spark with a malicious energy, and devices more esoteric still are beloved implements of murder and dominance, symbols of prestige and personal might.
 
-111
-
 <!-- page 113 -->
 
 #### AGONISER
@@ -2344,8 +2142,6 @@ A clawed glove fitted with far too many syringe-like spines and serum-filled via
 
 †These weapons have additional rules as described in their entries.
 
-112
-
 <!-- page 114 -->
 
 #### HELLGLAIVE
@@ -2376,8 +2172,6 @@ The defining tool of the Lacerai, razorflails are lightweight swords composed of
 
 The nobles of the Bonespires believe that there is a perfect insult to accompany each death, and a perfect poison to cause it. Reaver’s fangs’ triple-pronged blades are designed to suit the latter need.
 
-113
-
 <!-- page 115 -->
 
 A reaver’s fang may be loaded with up to three toxins that replace its Toxic Quality instead of just one, as described in The Toxic Spectrum on page 117. However, only one venom can do its dark work at a time, and so the weapon’s user must choose only one venom to be in effect before each attack he makes.
@@ -2393,8 +2187,6 @@ This weapon is a common sign of wealth and power amongst the Dark Eldar aristocr
 #### WYCH KNIFE
 
 At first glance, there is little to distinguish these blades from a commoner’s knife or a Kabalite Warrior’s flaying blade. However, subtle details of their construction, such as the pattern of serrations, the precise curvature of the blade, or the placement of perforations, influence their balance and the cuts they inflict so that in the hands of an expert they can inflict grievous wounds and find the weaknesses in all but the toughest armour. A character not proficient in the use of a wych knife counts the weapon as a mono-knife in all respects (see page 131 of the ROGUE TRADER Core Rulebook for Primitive Melee Weapons), rather than using the listed profile, but suffers no penalties for using it this way so long as he has the Melee Weapons Training (Primitive) Talent.
-
-114
 
 ## Armour and Force Fields
 
@@ -2448,8 +2240,6 @@ A shadow field is an arcane Dark Eldar device that creates a defence that is vir
 
 In place of coherent fields of energy, a clone field projects holographic duplicates of the wearer, all identical in aspect and moving in perfect and lifelike synchrony. Only through trial and error can the true wearer be identified, and few combatants have the time to find the real threat amidst a swarm of falsehoods. Due to the shifting duplicates surrounding the wearer, he may re-roll one failed Dodge Test per Round while the clone field is active, and he may make a single additional Dodge Test each round that does not expend one of his available Reactions. Further, the wearer doubles all Degrees of Success on successful Dodge Tests. A clone field cannot be used to evade the attacks of creatures that do not rely on sight as a primary sense. Clone fields do provide direct protection, and thus do not overload.
 
-115
-
 <!-- page 117 -->
 
 ## Drugs and Poisons
@@ -2483,8 +2273,6 @@ Table 4—6: Drugs and Poisons
 ## COMBAT DRUGS
 
 Though they drastically shorten the life expectancy of those who take them, drugs and stimulants are in widespread use throughout Dark Eldar society. The fashions and the vagaries of supply and demand commonly influence which ones are used during a given battle or realspace raid, but certain drugs remain popular amongst the inhabitants of the Nexus of Shadows. Dark Eldar combat drugs are designed to enhance Eldar physiology, and do not function in the bodies of any other creature. Any non-Eldar who takes a dose of any of the combat drugs listed below must pass a Hard (–20) Toughness Test or be immediately Stunned for 1d5 Rounds as the chemicals course painfully through a physiology they are not designed to augment. Should this Test result in four or more Degrees of Failure, the character also suffers 1d10 Damage, ignoring Armour and Toughness Bonus, as he suffers a particularly adverse reaction. These drugs are not designed to be used in combination, and an Eldar character attempting to take a second dose of any combat drug while the first is still in effect must also take the Test listed above, regardless of whether it is a second dose of the same drug, or a dose of
-
-116
 
 a new drug. Whether he passes or fails, the character only gains the benefits of the most recent dose of drugs he has taken. All the drugs listed below remain in effect for 50+2d10 minutes unless otherwise noted. Every dose taken inflicts physical and spiritual stress on a character, ageing him and more rapidly thinning his already-hollow soul. Each dose causes 1d5 Corruption Points upon consumption.
 
@@ -2534,8 +2322,6 @@ Perfect Vitriol is the universal solvent, a corrosive agent capable of dissolvin
 
 A targeted paralytic agent that is derived from a plant native to Burnscour and brought to the Nexus of Shadows accidentally along with several beasts for the pits, Final Breath causes rapid respiratory shutdown, swiftly making it impossible for the target to breathe. The Dark Eldar first discovered the effect of the plant when a number of slaves tasked with cleaning the pen of a Clawed Fiend were discovered dying after inhaling its deadly pollen. The Dark Eldar of the Nexus of Shadows were most impressed by the agonising death that this humble plant had
 
-117
-
 <!-- page 119 -->
 
 inflicted upon their slaves, and so they immediately set about finding a way to turn the plant’s toxic pollen into a weapon. A failed Toughness Test to resist Final Breath causes the target to immediately begin suffocating, as per the rules on page 261 of the ROGUE TRADER Core Rulebook. Unless the target is aware of the poison in advance and knows to take a deep breath before its effects kick in, he counts his Toughness Bonus as half (rounding up) its normal value for determining how long he may hold his breath. The toxin remains in effect for 1d10+15 minutes or until the victim is treated, such as with De-Tox (see page 141 of the ROGUE TRADER Core Rulebook).
@@ -2547,8 +2333,6 @@ Heartfire is a substance produced by the razor-spined fungi that inhabit certain
 #### LIQUID AGONY
 
 Popular amongst nobles of the Kabal of the Splintered Talon involved in realspace raids against particularly valuable targets and those fighting rivals at home alike, Liquid Agony is a potent neurotoxin that amplifies nerve conductivity to extreme levels, turning even the weight of clothing and the caress of the air into torturous sensations. Liquid Agony is based upon the viscous bodily fluids of the Sandsnapper of Vaporious, a rare, segmented serpent that inhabits the deep deserts. Some within the depths of the Nexus of Shadows imbibe tiny quantities of Liquid Agony to heighten the impact of sensations, but overdoses are all too common and leave the wretched beings in a state of perpetual agony just long enough for a hungry soul to find the source of the screams and drink deep of the self-inflicted pain. A failed Toughness Test to resist Liquid Agony causes the target to be Stunned for a number of Rounds equal to his own Perception Bonus. Liquid Agony has no effect on targets that are already Stunned.
-
-118
 
 #### NIGHTMARE PHILTRE
 
@@ -2588,15 +2372,11 @@ words as it is to ignore. Appearing at once menacing and tempting, the Archon ca
 
 Movement: 6/12/18/36 Wounds: 22 Armour: Ghostplate armour (All 6). Total TB: 3 Fate Points: 3 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Chem-Use (Int) +10, Command (Fel) +20, Common Lore (Dark Eldar) (Int) +20, Dodge (Ag) +10, Intimidate (S) +20, Silent Move (Ag), Sleight of Hand (Ag). Talents: Air of Authority, Catfall, Combat Master, Crippling Strike, Crushing Blow, Dark Soul, Die Hard, Disturbing Voice, Exotic Weapon Training (Agoniser, Husk Blade, Blast Pistol), Hard Target, Heightened Senses (Hearing, Sight), Into the Jaws of Hell, Iron Discipline, Jaded, Kabalite Weapon Training, Lightning Attack, Lightning Reflexes, Master Orator, Mighty Shot, Paranoia, Quick Draw, Rapid Reaction, Resistance (Poison, Psychic Techniques), Sprint, Step Aside, Strong Minded, Swift Attack, Total Recall. Traits: Dark Sight, Power Through Pain, Touched by the Fates, Unnatural Agility (x3). Weapons: Blast pistol (Pistol; 20m; S/–/–; 2d10+7 X; Pen 20; Clip 8; Rld 2 Full; Felling [1], Proven [2]), Best Craftsmanship agoniser lash (Melee; 3m; 1d10+10 E; Pen 6; Flexible, Shocking, Tearing), husk blade (Melee;1d10+8 R; Pen 7; Balanced, Felling [1]), 3 Eldar plasma grenades (Thrown; 12m; 1d10+8 E; Pen 4; Blast [3], Shocking). Gear: Shadow field (Protection 80, Overloads upon failure), 3 doses of Corpse Obmulen, soul trap†. †Soul Trap: A soul trap is a terrifying device that captures the souls of worthy enemies in vampiric runes cut into its jewelled surface, and turns these into raw power for its master. Each time a Dark Eldar character with a soul trap slays an enemy with Fate Points, the bearer may make a Challenging (+0) Willpower Test to gain the Unnatural Strength (2) Trait or increase an existing Unnatural Strength Trait by 1.
 
-119
-
 <!-- page 121 -->
 
 #### DRECARUS, THE ARCH-AGONIST OF T SAEVOYM, HAEMONCULUS
 
 Drecarus is the master of the Sutured Helix Coven, the Arch- Agonist of T’saevoym, a title whose meaning is long-forgotten but instils dread in even the most jaded of Dark Eldar nobles of the Nexus of Shadows to this day nonetheless. What is known about Drecarus is that he is an incalculably ancient being, and that as long as anyone can remember he has been sole master of his coven, the Sutured Helix. Though his coven once held a position of some prominence in the twisted dens of Commorragh, Drecarus grew weary of the bickering of Archons and even fellow Haemonculi, and so he lead his coven into the webway that they might focus on their twisted work. During its aeons of sojourning, The Sutured Helix ran afoul of a group of Rak’Gol marauders while travelling the Koronus Expanse. Their damaged vessel was saved by the raiding fleet of Zaergarn Kul. Eager to have a Haemonculi Coven on the Nexus of Shadows, Zaergarn offered the crippled vessel an offer it could not refuse, and Drecarus grudgingly assented to become Zaergarn’s ally and advisor. Over time, Zaergarn trusted Drecarus with more and more of his rule, and the Haemonculus’ power over the
-
-120
 
 Nexus of Shadows grew. Drecarus worked to accelerate the war between the two Archons, and it was he who provided Salaine Morn with the means to acquire the Mandrake who slew Zaergarn. When the dust settled, the Haemonculus was victorious. With Salaine banished and Zaergarn’s spirit trapped inside The Soul Reaver, Drecarus is now master of the Nexus of Shadows, and rules through subtle manipulation of Zaergarn’s Kabal of the Splintered Talon, which does not even yet suspect its true lord’s death.
 
@@ -2628,8 +2408,6 @@ as having the Crippling (5) Quality. In addition, her unarmed attacks deal Rendi
 
 Even the least of Archons, Succubi, and Haemonculi are powerful individuals indeed, with wealth, power, and influence unimaginable to nearly any in the Koronus Expanse but a Rogue Trader. Each is a ruler of countless thousands, if not millions, of other beings, and possessed of vast resources the likes of which even most Rogue Traders would envy. Even those exiled from the Dark City, such as Salaine Morn, are still potent and wealthy individuals. No such being is limited merely to the items listed within his or her entry. Such individuals are likely to have access any item deemed “mundane” by the decadent Dark Eldar nobility.
 
-121
-
 <!-- page 123 -->
 
 #### TOUCHED BY THE FATES (TALENT)
@@ -2647,8 +2425,6 @@ Zaergarn Kul is the master of the Nexus of Shadows in name, but in name only. Fo
 (18) 68 61 49 38 66 52 50 59 14
 
 Movement: 6/12/18/36 Wounds: 22 Armour: Kabalite armour (All 4). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Intimidate (S) +20. Talents: Combat Master, Crippling Strike, Crushing Blow, Dark Soul, Die Hard, Disturbing Voice, Exotic Weapon Training (Blast Pistol, Agoniser Talon), Hard Target, Heightened Senses (Hearing, Sight), Iron Discipline, Jaded, Kabalite Weapon Training, Lightning Attack, Lightning Reflexes, Mighty Shot, Paranoia, Rapid Reaction, Resistance (Poison, Psychic Techniques), Sprint, Strong Minded, Swift Attack. Traits: Dark Sight, From Beyond Power Through Pain, Unnatural Agility (x3).
-
-122
 
 Weapons: Blast pistol (Pistol; 20m; S/–/–; 2d10+7 X; Pen 20; Clip 8; Rld 2 Full; Felling [1], Proven [2]), Best Craftsmanship agoniser talon (Melee; 1d10+9 R; Pen 7; Shocking, Tearing).
 
@@ -2700,8 +2476,6 @@ Sometimes the Reavers who fly above the Shadowspine Pits descend to slaughter co
 
 Movement: 6/12/18/36 Wounds: 9 Armour: Wychsuit (All 2). Total TB: 3 Skills: Awareness (Per) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag) +10, Drive (Skimmer) (Ag) +10, Intimidate (S) +10, Pilot (Flyers) (Ag) +10. Talents: Catfall, Crippling Strike, Dark Soul, Exotic Weapon Training (Splinter Pistol, Splinter Rifle), Heightened Senses (Hearing, Sight), Lightning Reflexes, Melee Weapon Training (Primitive), Paranoia, Step Aside. Traits: Dark Sight, Power Through Pain, Unnatural Agility (x2). Weapons: Splinter pistol (Pistol; 30m; S/3/–; 1d10+2 R; Pen 3; Clip 120; Rld 2 Full; Toxic) or (Melee; 1d5+3 R; Pen 2), mono-knife (Melee; 1d5+3 R; Pen 2). Gear: Grisly prizes wrested from their prey, combat drugs (see page 116), Reaver jetbike (see page 139).
 
-123
-
 <!-- page 125 -->
 
 #### WYCH OF THE WITHERED BLADE CULT
@@ -2727,8 +2501,6 @@ Anyalra’s favoured handmaidens, the Bloodbrides are gladiators at the height o
 (12) 53 41 51 36 61 33 45 36 36
 
 Movement: 6/12/18/36 Wounds: 13 Armour: Wychsuit (All 2). Total TB: 3 Skills: Acrobatics (Ag) +20, Awareness (Per), Charm (Fel), Chem-Use (Int), Common Lore (Dark Eldar) (Int), Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag), Sleight of Hand (Ag).
-
-124
 
 Talents: Assassin Strike, Ambidextrous, Catfall, Combat Master, Dark Soul, Exotic Weapon Training (Splinter Pistol, Hydra Gauntlet, Razorflail, Wych Knife), Hard Target, Heightened Senses (Hearing, Sight), Lightning Reflexes, Pity the Weak, Precise Blow, Sprint, Step Aside, Sure Strike, Swift Attack, Two-Weapon Wielder (Ballistic, Melee), Unarmed Master, Unarmed Warrior. Traits: Dark Sight, Power Through Pain, Unnatural Agility (x2). Weapons: Splinter pistol (Pistol; 30m; S/3/–; 1d10+2 R; Pen 3; Clip 120; Rld 2 Full; Toxic) or (Melee; 1d5+5 R; Pen 2), wych knife (Melee; 1d10+5 R; Pen 3, Razor-Sharp), unarmed attacks (Melee; 1d10+5 R; Pen 0). Gear: 1 dose of combat drugs (see page 116).
 
@@ -2768,8 +2540,6 @@ Movement: 6/12/18/36 Wounds: 11 Armour: Wychsuit and skyboard (All 4). Total TB:
 
 These single-pilot anti-gravity craft are prized by Hellions as symbols of independence. Each one is heavily personalised, and many have been won in fights or claimed as the spoils of war. Skyboards are sensitive to the slightest pressure, and react to the tiniest of movements on the part of the rider, requiring exceptional skill and reflexes to control effectively. A character riding a skyboard counts as having the Flyer (15) Trait, and gains +2 AP to all locations from the board’s armoured surfaces and its unpredictable movements. Due to the necessity of absolute control over the board, a character riding a skyboard must make Pilot (Personal) Tests in place of Acrobatics or Dodge Tests whenever he would make one of these. Finally, each skyboard is fitted with underslung splinter pods, with the following profile: Skyboard-mounted splinter pods (Heavy; 50m; S/3/–; 1d10+2 R; Pen 3; Clip 500; Rld –; Storm, Toxic). Skyboards are of Scarce Availability.
 
-125
-
 <!-- page 127 -->
 
 #### SCOURGE
@@ -2783,8 +2553,6 @@ Flitting between the towering spires of Kabals, the arena complexes of Wyches, a
 (10) 42 48 46 30 55 33 48 36 32
 
 Movement (Walking: 5/10/15/30 Wounds: 10 Movement (Flying): 12/24/36/72 Armour: Ghostplate (All 6, PR 20). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Common Lore (Dark Eldar) (Int) +10, Dodge (Ag) +10, Intimidate (S) +10, Silent Move (Ag) +10, Sleight of Hand (Ag). Talents: Bulging Biceps, Catfall, Dark Soul, Deadeye Shot, Hard Target, Heightened Senses (Hearing, Sight), Hip Shooting, Kabalite Weapon Training, Lightning Reflexes, Mighty Shot, Pity the Weak, Sprint. Traits: Dark Sight, Flyer (12), Power Through Pain, Unnatural Agility (x2). Weapons: Shardcarbine (Basic; 60m; S/3/5; 1d10+4 R; Pen 3; Clip 200; Rld 2 Full; Storm, Toxic), mono-blade (Melee; 1d5+4 R; Pen 2), 3 Eldar plasma grenades (Thrown; 12m; 1d10+8 E; Pen 4; Blast [3], Shocking). Gear: Assorted grisly trophies, 2 clips of shardcarbine rounds.
-
-126
 
 #### WRACK
 
@@ -2828,8 +2596,6 @@ Cronos Parasite Engines are terrible creatures built by the insane, arcane scien
 
 Movement (Walking): 3/6/9/18 Movement (Hovering): 4/8/12/24 Wounds: 60 Armour: Armoured carapace (All 10) Total TB: 15 Skills: Awareness (Per), Dodge (Ag), Intimidate (S). Talents: Crushing Blow, Die Hard, Fearless, Frenzy, Iron Jaw, Melee Weapon Training (Primitive), Pity the Weak, Swift Attack, Two-Weapon Wielder (Ballistic, Melee). Traits: Brutal Charge, Dark Sight, Fear (2), Hoverer (4), Multiple Arms, Power Through Pain, Size (Massive), Strange Physiology, Unnatural Strength (x3), Unnatural Toughness (x3). Weapons: Spirit Probes (Melee; 1d10+12, Pen 4; Shocking, Temporal Leech†), Spirit Siphon (Basic; 20m; 1d10+8; Pen 4; Spray††, Temporal Leech†), Spirit Vortex (Basic; 30m; 1d10+6, Pen 4; Blast [5], Temporal Leech†). †Temporal Leech: Whenever the Cronos Parasite Engine deals Damage (after reductions for Toughness Bonus and Armour have been applied) to a living being in excess of that creature’s Willpower Bonus, that character must make a Very Hard (–30) Test with a Characteristic of its choice. For every Degree of Failure on the Test, that creature suffers 1d10 Characteristic Damage to that Characteristic. At the end of any Round in which a creature suffered Damage in this way, every creature with the Power Through Pain Trait that the Cronos Parasite Engine did not attack within 20 metres of it gains a Pain Token. ††Spray: The Spirit Siphon fires as if it was a weapon with the Flame Quality in all respects except that it does not count as being heat-based and it does not ignite targets that it hits.
 
-127
-
 <!-- page 129 -->
 
 ## SLAVES OF THE CULT
@@ -2851,8 +2617,6 @@ Movement: 5/10/15/30 Wounds: 10 Armour: Rough leathers (Arms 2, Body 2). Total T
 #### BRUTALISED TAU FIRE WARRIOR
 
 Although an impossibly rare sight within the Koronus Expanse, little is beyond the reach of the realspace raids of the Dark Eldar, and the
-
-128
 
 distant Tau Empire is no exception. Regarded as little more than animals for sport and sustenance in the same ways as humans, Tau are sometimes captured in raids by the Dark Eldar of the Nexus of Shadows, more as a curiosity than for their actual worth, for the souls of Tau are pale, flickering things, meagre even compared to the sputtering light of the human spirit. The Withered Blade has several dozen grey-skinned Tau warriors remaining within its dungeons, more as fodder for the beasts than for any real sport. Nonetheless, their efforts in the ring amuse Anyalra, who has watched with idle interest as these disciplined warriors have been whittled down to a bare few, surviving by wits and ferocity uncharacteristic of their kind in the circle’s bloody conflicts.
 
@@ -2896,8 +2660,6 @@ Movement: 2/4/6/12 Wounds: 12 Armour: Rusty cyber-mantle (All 4). Total TB: 3 Sk
 
 One of numerous voidborn pirates who ply the routes around Footfall, Captain Shen gained name for herself and her vessel until it vanished without a trace, like so many other ships in the Koronus Expanse. The Hostile Transaction was captured and dragged away by vessels belonging to the Kabal of the Splintered Talon, one more prize for the Archon’s trophy vaults and another haul of slaves to fill the Withered Blade’s arena for a short span of time. Being condemned to the arena is perhaps a kinder fate for Shen and her crew than any other that could have awaited them. At least within the arena they are offered the chance—albeit a slim chance—to survive long enough to determine a method
 
-129
-
 <!-- page 131 -->
 
 of escape. Having eluded Imperial Navy patrols and avoided the reprisals of rivals and victims alike, Anja Shen prides herself on being able to slip out of unpleasant situations, though this current predicament is taking longer than usual to crack. Nonetheless, she is not without a trick or two—a digital laser is concealed within a compartment within her bionic arm. That she has not been forced to give it up is more due to the amusement of the Dark Eldar at this human’s attempts to cheat death than because of her own talent for subterfuge, but her captors may have allowed her to keep just the advantage she needs to escape.
@@ -2913,8 +2675,6 @@ Movement: 4/8/12/24 Wounds: 15 Armour: Rough leathers (Arms 2, Body 2). Total TB
 #### LUDVOS TARN, BROTHER-SERGEANT OF THE IMPERIAL FISTS
 
 Captured over a decade ago by a Splintered Talon raid, Ludvos Tarn was the senior squad sergeant of Strike Force Falchion, a small Imperial Fists battle group operating from a squadron of rapid strike vessels, intended to quell a campaign of Eldar raids within the Calixis Sector. While the raids eventually ceased due to the Imperial Fists’ counter-assaults, several Battle-Brothers were taken captive. Ludvos Tarn is the only survivor of those brought back to the Nexus of Shadows.
-
-130
 
 Long ago stripped of his war gear, Tarn still holds true to the Emperor and is a figure of awe and devotion for the human captives imprisoned alongside him, both because he is a member of the Adeptus Astartes and because he is one of the few enduring figures of leadership they have. Tarn’s history amongst the Dark Eldar is well-known amongst the humans, though perhaps somewhat exaggerated—it is claimed that he was given as a gift of patronage to Drecarus, so that the Haemonculus could break the warrior’s iron will and unmake his superhuman flesh. Drecarus, to his ire, was unable to achieve either, for the fortitude of the Imperial Fist was too great for even the Arch-Agonist to overcome, and out of spite he was given to the Withered Blade to die within their arenas. Clearly, Tarn did not die, though when questioned about his past, his response is typically a grim smile and three simple words: “The Emperor Protects.” Testing the limits of his Chapter’s vaunted resistance to pain and despair has occupied the Cult of the Withered Blade for years, and their best efforts have not yet revealed any results besides the broken corpses of his foes. In battle, he is as mighty as the reputation of his brethren would suggest.
 
@@ -2954,8 +2714,6 @@ Movement: 3/6/9/18 Wounds: 13 Armour: Rough leathers (Arms 2, Body 2). Total TB:
 
 RELHADHAR ANTARIEL, THE HAWK AT SHADOW S EDGE A noteworthy corsair and pirate within the Koronus Expanse, Relhadhar once served aboard the Memory of Lament under the renowned Pirate Prince Caeluthin Baharrudor, before parting ways with the Twilight Swords to seek his own destiny. For over a century, the Corsair band known as Antariel’s Hawks grew increasingly bloodthirsty and vicious in their raids, and even sold their services to the Shadowed Thorns, being shunned by the Twilight Swords and the Kaelor Craftworld in the process. Disaster struck, however, when their activities drew the wrath of the Splintered Talon, who ambushed Antariel’s forces within the webway and dragged the bounty of Eldar captives away. For decades, Antariel was the favoured plaything of the Lord of the Splintered Talon, but even so valuable a prize can become tiresome in time, and with every passing year, the Corsair grew increasingly bitter, his passion soured by the torture of his existence. When he tore out the throat of the Splintered Talon’s foremost Lhamaean with his own teeth, and cut down the remainder of the Talonlord’s court
 
-131
-
 <!-- page 133 -->
 
 with the poisoner’s knives, Antariel was cast aside, gifted to Anyalra to die in the arena. Against the odds, Antariel has survived even there, where his viciousness is met with applause from crowds, who regard him as something of a favoured adversary for the Withered Blade’s Wyches.
@@ -2971,8 +2729,6 @@ Movement: 6/12/18/36 Wounds: 13 Armour: Rough leathers (Arms 2, Body 2). Total T
 ## BEASTS OF THE ARENA
 
 The Shadowspine Pits play host to countless horrors from across the Koronus Expanse and beyond. This section includes a list of some—but hardly all—of the terrible creatures the Explorers might face on the sands of the arena.
-
-132
 
 #### CHRONO-GLADIATOR
 
@@ -3014,8 +2770,6 @@ their habit of manipulating the web of fate to slip past the normally impenetrab
 
 Movement: 16/32/48/96 Wounds: 9 Armour: Chitinous carapace (All 3). Total TB: 3 Skills: Acrobatic (Ag), Awareness (Per) +10, Concealment (Ag), Climb (S) +20, Dodge (Ag), Psyniscience (Per), Silent Move (Ag). Talents: Assassin Strike, Heightened Senses (Sight), Improved Warp Sense, Rapid Reaction, Sure Strike, Talented (Climb), Step Aside, Warp Sense. Traits: Bestial, Dark Sight, Deadly Natural Weapons, From Beyond, Multiple Arms, Natural Armour (Chitinous Carapace), Quadruped (8 legs), Regeneration, Scrawny, Strange Physiology, Unnatural Agility (x3), Unnatural Senses (20m), Temporal Predator†, Warp Weapon. †Temporal Predator: An Ariadne Helspider seems capable of re-weaving time as it hunts, finding futures in which it struck true and was not harmed in return. Each turn, an Ariadne Helspider may re-roll a single missed attack roll or Dodge Test. Those who encounter a Helspider in battle find themselves becoming confused by conflicting memories as time alters around them, and at the end of any combat involving Ariadne Helspiders, a character must pass an Ordinary (+10) Willpower Test or a Difficult (–10) Intelligence Test. Any sentient creature that fails this Test gains 1 Insanity Point, plus one additional Insanity Point per Degree of Failure. Weapons: Time-rending mandibles† (Melee; 10m; 1d10+4 R; Stasis Venom††), webbing (Basic; 20m; S/–/–; Snare). †Time-Rending Mandibles: Thanks to the anachronistic quirks of its physiology, the Ariadne Helspider’s grasp sometimes exceeds its reach. It can make melee attacks against foes up to 10 metres away as if it was adjacent to them. Due to the paradoxical nature of these strikes, attempts to Dodge or Parry them suffer a –10 penalty. ††Stasis Venom: This potent and unusual venom works by holding a victim within a singular moment of existence until their metabolism overcomes it. The Haemonculi of the Sutured Helix prize the creature’s venom, as it preserves its victims perfectly. A creature wounded by an Ariadne Helspider’s mandibles must pass a Toughness Test with a –5 penalty for each wound inflicted by the attack. Failure causes the creature to be Stunned for a number of Rounds equal to 1d5+2 minus the victim’s Toughness Bonus, to a minimum of 1. While Stunned by stasis venom, a creature cannot be harmed in any way by any source—the creature is frozen in time.
 
-133
-
 <!-- page 135 -->
 
 #### CLAWED FIEND
@@ -3033,8 +2787,6 @@ Movement: 5/10/15/30 Wounds: 38 Armour: Toughened Skin (All 4) Total TB: 8 Skill
 #### KHYMERA
 
 Spawned in fractured corners of the Warp where mortal dreams twist, grow, and burst forth into living creatures of nightmare, Khymerae are savage, feline hunters kept in realspace through the copious efforts of Dark Eldar Beastmasters. Despite the difficulty of keeping these creatures in the materium, to say nothing of keeping them under control once there, Khymerae resonate with the sadistic psyche of the Dark Eldar in a way that natural beasts cannot, and Beastmasters are often found trailing packs of these hulking, ethereal beasts, driving them ever onward to greater and greater heights of slaughter.
-
-134
 
 In the pits of the Nexus of Shadows, there are few sights more outwardly unnatural and horrifying than a pack of Khymerae phase-shifting through a solid wall to rend the flesh of a group of slaves with their claws and lashing tendrils of knotted flesh. These wretches serve as fodder for the warp-spawned Khymerae, and the Dark Eldar drink deep of their terror. More information on Khymerae in the Koronus Expanse is available in THE KORONUS BESTIARY.
 
@@ -3086,13 +2838,9 @@ In addition to the real pace raids that venture directly from the webway to the 
 
 All Dark Eldar ships are subject to the special rules detailed below. Note that, while similarities in design do exist between the vessels of the Dark Eldar and those of their Craftworld cousins, the Dark Eldar do not use or benefit from the special rules for Eldar vessels in other ROGUE TRADER books such as LURE OF THE EXPANSE and BATTLEFLEET KORONUS unless noted. Any rules that these disparate factions have in common are listed here in full. Master Starfarers: Like their Craftworld kin, the Dark Eldar are some of the most accomplished starfarers in the galaxy, and their ships are designed to make the best use of their talents. Any Dark Eldar aboard a Dark Eldar vessel may re-roll any Piloting Tests for Manoeuvre Actions. Slave-takers: The warriors who serve aboard Dark Eldar vessels are vicious, cruel, and bloodthirsty beings, and are made deadlier by the agony of their prey. They will often drag away scores of crew during their raids and boarding actions. During Boarding Actions, Dark Eldar vessels add +10 to any Command Tests, and inflict 1d5+2 Crew Population and
 
-135
-
 <!-- page 137 -->
 
 1d5+2 Morale Damage. During Hit and Run Attacks, Dark Eldar vessels add +20 to Command Tests and may choose to inflict 1d10 Crew Population and 1d10 Morale Damage instead of dealing a Critical Hit as they round up enemy crew and drag them away. A Dark Eldar vessel regains lost Crew Population and Morale equal to the amount of Damage that it inflicts to Crew Population and Morale during any Boarding Action or Hit and Run Attack, as the agony of the victims and slaves restores and invigorates the Dark Eldar crew. Sharks of the Void: Dark Eldar vessels are impelled by all manner of exotic technologies, ranging from rows of aethersails that capture the spectral winds of the webway, to plasma drives that burn with the chained fury of enslaved stars, to gravitic impulse engines that bend the potent energies of a captured black hole to the crew’s will. In all cases, Dark Eldar vessels are swift and agile, able to easily outpace and outmanoeuvre their prey. Dark Eldar ships gain a +20 bonus on the Flank Speed Extended Action (or, if using the NPC Starship Actions rules in BATTLEFLEET KORONUS, roll an additional 1d5 and discard the lowest when determining additional Speed), and do not have to move at least half their speed before turning. All Dark Eldar vessels, regardless of type or class, may turn up to 90 degrees. Shadowfields: Rather than the brutish void shields employed by humans, the Dark Eldar wreath their vessels in an inky blackness that makes them almost invisible against the cold, dark void. These fields confound even the electromantic scrying of starship augurs, concealing the vessel’s heat and emissions from prying eyes. All attacks against a vessel with a functioning shadowfield suffer a –40 penalty on any Test to hit the vessel in addition to other penalties. Macrobatteries, which operate by filling the void with ordinance, suffer only a –20 penalty to hit. Ships also suffer a –30 to any attempts to use any Extended Actions against a ship protected by shadowfields that involve Detection (such as Lock On or Focussed Augury). Finally, a vessel with shadowfields may travel at full speed and adds +10 on all Manoeuvre Tests made while on Silent Running. Mimic Engines: Many Dark Eldar ships are equipped with strange devices that can be used to project false emissions during their approach, tricking their enemies into thinking that an ally approaches, not an enemy. Each Dark Eldar vessel employing mimic engines must be operating on Silent Running (to better hide behind the falsehood they are projecting), and may nominate a single class of vessel to appear as. This class of vessel must be of similar size to the Dark Eldar vessel—Raiders may appear as transports, raiders or frigates, while cruisers can appear as light cruisers, cruisers, battlecruisers, or grand cruisers. Vessels may attempt a Challenging (+0) Scrutiny+Detection Test to spot the inconsistencies in the illusion and detect the Dark Eldar vessel behind it, though crews which have encountered Dark Eldar before gain a +20 on this Test as they know the subtle telltale signs of a mimic engine. Arrogance and Spite: Dark Eldar vessels have no void shields and always have their shadowfields active unless these systems have been disabled or destroyed.
-
-136
 
 #### DARK ELDAR WEAPONRY
 
@@ -3124,8 +2872,6 @@ Hull: Raider Class: Corsair-class Escort Dimensions: Varies; 1.2 km long approx.
 
 Unidentified Xenos Propulsion System, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Crew Quarters, Sensor Array
 
-137
-
 <!-- page 139 -->
 
 #### SUPPLEMENTAL COMPONENTS
@@ -3137,8 +2883,6 @@ Shadow Field Generator Torture Holds: These labyrinthine complexes contain all m
 #### THE SOUL REAVER
 
 Hull: Cruiser Class: Unknown Dimensions: 6.6 km long approx., 1.6 km approx. abeam Mass: 30 megatonnes approx. Crew: unknown Accel: 7 gravities max sustainable acceleration The Soul Reaver is a massive ship made of a psychically resonant material and inhabited by countless thousands of raging spirits, corrupted by its time adrift in the Warp and its tenure as the dark centrepiece of the Nexus of Shadows. Guided, if not truly controlled, by the furious essence of the fallen Archon Zaergarn Kul, The Soul Reaver lashes out at all vessels around it indiscriminately. It is not truly a Dark Eldar vessel, but it has been modified to incorporate some of their techonologies and the blasts of materialised hate that it fires count as Phantom Lances. Speed: 7 Manoeuvrability: +20 Detection: +35 Hull Integrity: 100 Armour: 23 Turret Rating: 3 Void Shields: – Crew Rating: Veteran (50) Weapon Capacity: Prow 6 Morale: 100† Crew Population: 100† †Crew of the Dead: Because The Soul Reaver is animated by a mass of screaming spectres, it does not truly have a crew. However, as it suffers damage in battle, more and more of the spirits trapped within begin to tear their way loose, and parts of the Reaver grow dark. As such, its Crew Population and Morale are always equal to its Hull Integrity. It may still make (and repel) boarding actions as normal, and uses Zaergarn Kul’s statistics when called upon to make Tests that require an individual (see page 122 for the profile for Zaergarn Kul).
-
-138
 
 #### ESSENTIAL COMPONENTS
 
@@ -3200,8 +2944,6 @@ Pilot-operated splinter rifle (Facing Front; 80m; S/3/5; 1d10+2 R; Pen 3; Clip 2
 
 Skimmer: See above. Bladevanes: A Reaver jetbike is a weapon in its own right, and in the hands of a skilled rider can be deadly indeed. When attempting a Ram Action against a creature, a Reaver jetbike deals 1d10+5 R Damage, Pen 4, increasing to 2d10+5 R Damage if travelling at least twice its tactical speed. It may continue to move, using any remaining movement, after hitting such a
 
-139
-
 <!-- page 141 -->
 
 creature. If the pilot chooses to take an additional –20 penalty on the Drive (Skimmers) Test to perform this Ram Action, he may choose the location struck, as if the attack were a Called Shot. Note that this means that a Reaver can potentially strike down the passengers and crew of open-topped vehicles. Exposed: Enemies may target the pilot of a Reaver jetbike with a Called Shot Attack Action. In addition, when an enemy makes a Fully Automatic Attack Action against a Reaver jetbike, every third hit strikes the pilot instead of the vehicle itself. Availability: Rare
@@ -3217,8 +2959,6 @@ Pilot-operated twin-linked splinter rifles (Facing Front; 80m; S/3/5; 1d10+2 R; 
 #### Special Rules
 
 Flyer: In Flyer mode, this vehicle uses aerodynamic principles to stay aloft. When airborne, it must move at least half of its cruising speed at all times, lest it crash into the ground. If it ever becomes completely immobilised due to damage, it will plummet to the ground and be destroyed upon impact. Mastery of Gravity: To Eldar of all kinds, gravity is something to be manipulated and turned to their ends by advanced technology. At any time, the Razorwing jetfighter may operate as a Skimmer (following all the rules for a Skimmer, noted above) rather than a as Flyer. Linked Pilot-Operated Weaponry: Weapons classified as “pilot-operated” may all be fired by the pilot, as one Standard Attack Action, at any number of targets within range and no more than one AU (roughly 100m) apart from one another. Roll Attack Rolls and Damage Rolls separately for each weapon. Monoscythe Missiles: These exotic devices detonate above the ground with a pulse of force that extends in a flat plane parallel with the ground. This pulse, infinitely thin, can shear through flesh and armour like the finest blade, leaving
-
-140
 
 dismembered corpses behind. A monoscythe missile has the following profile: Heavy; 250m; S/–/–; 3d10+5 R; Pen 4; Clip 1; Rld –; Blast (8). A monoscythe missile cannot affect anything above or below the targets, and always hits the Body of all targets within the blast unless the attack roll succeeds by two or more Degrees of Success, in which case it hits the Head location of all targets within the blast. Necrotoxin Missiles: These missiles contain a large quantity of virulent poison. When the missile detonates, the casing shatters into thousands of toxin-coated razor shards. A necrotoxin missile has the following profile: Heavy; 250m; S/–/–; 2d10 R; Pen 4; Clip 1; Rld –; Blast (8), Felling (1), Tearing, Toxic. Shatterfield Missiles: These missiles contain two systems that work in sequence, detonating in a carefully timed manner for greatest effect. The first blast rips all the heat from the surrounding area, leaving frozen statues in the place of any unfortunate enough to be in its radius. A split-second later, a shockwave of kinetic force erupts from the missile, shattering those statues. A shatterfield missile has the following profile: Heavy; 250m; S/–/–; 3d10 I; Clip 1; Rld –; Blast (8). Any creature hit by a shatterfield missile must make a Challenging (+0) Toughness Test before Damage is rolled; if it fails, then it is frozen solid, and is rendered immobile 1d5 Rounds. Targets that have been frozen are also more vulnerable to heavy impacts, and count their Toughness Bonus as 0 when hit by attacks that deal Impact Damage. Availability: Near Unique
 
@@ -3294,8 +3034,6 @@ XP to Spend Total XP Spent
 
 Starting_________________ Current _________________ Misfortunes ______________
 
-141
-
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2012. Character sheet also available for download at www.FantasyFlightGames. com
 
 <!-- page 143 -->
@@ -3351,8 +3089,6 @@ Total Current
 Required for Fate Point Current
 
 Pain Tokens
-
-142
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 

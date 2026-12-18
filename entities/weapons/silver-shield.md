@@ -21,10 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-Coated with a rare variant of the peculiar substance used to make Vouxian mirrorcloth fabric, this elegant shield has a perfect mirror finish that turns away energy attacks in the same way that mirrorcloth reflects light. Its defensive qualities were discovered by accident, and analysis from many within the Askellian Tech-Priesthood has still not revealed how it achieves this without the aid of any actual field technology. Some of Vouxis Prime’s Ivory Guard modify their shields to incorporate small braziers, to better light their way when patrolling the endless tunnels beneath the surface. 43 Chapter II: To Scorn the Alien
+Coated with a rare variant of the peculiar substance used to make Vouxian mirrorcloth fabric, this elegant shield has a perfect mirror finish that turns away energy attacks in the same way that mirrorcloth reflects light. Its defensive qualities were discovered by accident, and analysis from many within the Askellian Tech-Priesthood has still not revealed how it achieves this without the aid of any actual field technology. Some of Vouxis Prime’s Ivory Guard modify their shields to incorporate small braziers, to better light their way when patrolling the endless tunnels beneath the surface.
 
 _Source: DH2 Enemies Without, p. 45_
-
-## Table notes
-
-- †† Provides 4 AP to the Body and Arm wielding the shield (this is doubled to 8 AP against weapons that cause Energy damage), which (DH2 Enemies Without, p. 46)

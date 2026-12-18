@@ -39,8 +39,6 @@ Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry 
 
 Table 2–6: Additional Standard Kit Items (page 69): The Item or Upgrade entry that reads “Add one Favoured Heavy Weapon” should read “Add one Favoured Heavy Weapon to the list of the Regiment’s Favoured Weapons.”
 
-34
-
 ## CHAPTER III: CHARACTER CREATION
 
 Ammunition and Specialist Equipment (page 33): Under Choose Speciality on page 75, the following sidebar should be included:
@@ -93,8 +91,6 @@ Failing the Fear Test (page 305): The final sentence of this section reads “In
 
 Khymera (page 358): The value of the Khymera’s Multiple Arms Trait should be 4.
 
-35
-
 <!-- page 4 -->
 
 ## Hammer of the Emperor
@@ -108,8 +104,6 @@ Regimental Rules (Attilan Rough Riders) (page 13): The Attilan Rough Riders Star
 Fealty (Feudal World) (page 38): The Fealty ability for Feudal World characters ends with the sentence “Feudal world characters gain the Champion or Double Team Talent.” This sentence should instead read “Feudal world characters gain the Double Team or Duelist Talent.” The Duelist Talent is found on page 98.
 
 Equipment of the 442nd Valhallan Ice Warriors Regiment (Sidebar) (page 34): The description of the thermal-insulated flak greatcoat and Helmet should end with the sentence: “The thermal-insulated flak greatcoat and helmet use the profiles for the flak coat and flak helmet (see page 195 of the Only War Core Rulebook) with the above-listed modifications.”
-
-36
 
 Standard Regimental Kit (Vanguard Doctrine) (page 43): The Standard Regimental Kit for this Doctrine lists the “1 siege auspex per Squad.” This particular entry on the list should instead read “1 siege auspex (a Best Craftsmanship auspex with a range of 100m that can penetrate walls up to 100cm thick with its scans) per Squad.”
 
@@ -148,8 +142,6 @@ Question: Does a targeter (see page 189 of the Only War Core Rulebook) reduce ea
 Question: Can a Sanctioned Psyker use both Favoured of the Warp and Ultimate Sanction when he rolls on Table 7–2: Psychic Phenomena? In what order do these abilities resolve? Answer: Yes, a psyker can use both of these abilities to reroll a result on Table 7–2: Psychic Phenomena, and they resolve in the order that he chooses to activate them. Note that he can even spend a Fate Point to re-roll a result after using both of these abilities (although to re-roll the maximum number of times, he would have to use the Fate Point last, as the result of a re-roll from a Fate Point is always final).
 
 Question: How does the Felling Weapon Quality (page 169 of the Only War Core Rulebook) interact with the True Grit Talent (page 152 of the Only War Core Rulebook)? Answer: A stated on page 169, the Felling Quality’s “reduction occurs for calculating Damage only and does not persist.” This includes the calculation of Critical Damage (which the True Grit Talent reduces). Thus, an attack with the Felling Quality decreases the target’s Unnatural Toughness for the purposes of the Critical Damage reduction the True Grit Talent applies.
-
-37
 
 <!-- page 6 -->
 
@@ -192,8 +184,6 @@ under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG
 Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted
 
 in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
-
-38
 
 Product Code: IGP03
 

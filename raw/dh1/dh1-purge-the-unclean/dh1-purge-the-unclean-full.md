@@ -159,8 +159,6 @@ ISBN 978-1-58994-456-5 Product Code DH03
 
 For details of the whole Dark Heresy range, an ever-growing selection of free downloads, answers to rule queries, or just to pass on greetings, visit us online at
 
-2
-
 www.FantasyFlightGames.com
 
 <!-- page 4 -->
@@ -176,8 +174,6 @@ A Legendary Blade 53 Ordo Involvement 54 The Heart of the Hulk 55 Timeline 56 Br
 Splinters in the Dark 67 Ketserar 68 Soldevan’s Team 72 Enginseer Molochan 72 Calculus-Logi Tremean 72 Sergeant Forden 73 Lady D 73 Wards 74 That Which Remains 75 The Girl 75 The Imperial Creed and Spirits of the Immaterium 76 Crovus 77 Ishtan Vogel 78 Vox Code 79 The Luminous Reproach 80 The Liber Daemonica 80 In the Dark 82 The Strike Force of the Kabal of Crimson Woes 82 The Black Ship (Map) 83 We’ll Be Back Mon-Keigh! 84 Acolytes We Are Leaving! 85 Experience Awards 85 NPCs 86 Corsair Weapons 89 Player Handout 2.1: Twilight Hulk Map 90 CHAPTER III – BARON HOPES
 
 Links in a Chain 93 The Slow Creep of Fear 93 Ordo Involvement 94 The Late Baron 95 Timeline 95 Baron Havalir Saerton Ulbrexis 99 Captain Kobal Aizdar 100 Proctor Noles Rotlan 103 Arbites Op-Centre (Map) 104 The Harrow 105 Facts & Speculation 106 Captain Movern 106 A Priest’s Lot 109 Mutant Thugs 114 Olion, Mutant Negotiator 116 Talking to Mutants 117 Wrong Place, Right Time 119 The Personal Touch 119 Hazael’s Cross (Map) 120 A Blueprint for Madness 121 The Broken Chains 122 Throgel 122 Assod Morirr, Mutant Cultist 122 Raze 123 Mutant Terrorists 123 Saint Ulbrexus 124 Warp Zombies 124 Running the Battle 126 Aftermath 128 Experience Awards 128 NPCs 129 Player Handout 3.1: The Sepheris Secundus Transcript 130 APPENDIX – THE SERRATED QUERY 134 APPENDIX – THE FACELESS ONE 136
-
-3
 
 <!-- page 5 -->
 
@@ -196,8 +192,6 @@ urge the Unclean is an adventure anthology for Warhammer 40,000 Roleplay: Dark H
 Each of the adventures within this book stands alone, yet they are also linked; a GM may use them as a springboard for an entire campaign. Each of the adventures also has an “Ordos” sidebar for GMs that wish to explore more of the interplay and rivalries of the various Ordos of the Inquisition. One of the terrible but unseen villains of the Calixis Sector is whispered of within the pages of this august tome. What place he (or is that a she, or an it?) plays in each GM’s campaign, if any, is up to them.
 
 While all three adventures within this anthology involve investigations of some sort, they are each thematically geared towards a different mode of gaming: action, horror and intrigue. Sidebars throughout provide useful advice for GMs (new and experienced), on how to run the various styles in an effective manner.
-
-4
 
 The three adventures are:
 
@@ -281,8 +275,6 @@ cintilla—ancient, vast, powerful, corrupt. The capital of the Calixis Sector e
 
 This quaint viewpoint is not so different from a thousand other variants of the Imperial Creed—what’s interesting is that members of
 
-6
-
 — Inquisitor Globus Vaarak, informal address to retinue.
 
 the sect have undeniably prospered. Membership in the Joyous Choir has become a fad among the younger members of the noble houses of Scintilla and it’s swiftly catching on among the middle-hivers as well. Cynics declare that the Joyous Choir is nothing more than the newest fad, sure to be gone within a few seasons. These sceptics point out an obvious reason why the cult’s members are prospering: all of the rich young nobles with money to burn are bankrolling the differing projects and schemes of their fellow Choir members—nothing at all mystical about that. The Inquisition would normally be inclined to agree with the detractors, however, evidence has recently been discovered that is not so easily dismissed.
@@ -335,8 +327,6 @@ The Imperial Navy has recently apprehended a group of smugglers with contraband 
 
 ejoice For You Are True is the “intrigue” adventure, placing your players’ Acolytes undercover in order to investigate an outwardly harmless group, which hides a number of dangerous and illegal practices. The adventure starts with the Acolytes being summoned by their Inquisitor, who has recently received a very unusual piece of information from an old contact, nobleman Laurent Strophes, a scion of the Maechenko. Strophes, worried about his missing niece, had decided to quietly investigate the Joyous Choir, the cult that she was a member of. His investigations have turned up a harmony meter built using xenos technology—not enough to automatically condemn, but surely very suspicious. The sample that Strophes supplied to the Inquisition immediately painted a far more interesting picture: the xenos circuitry within the meter is identical to that of the tainted Emperor’s Tarot card that survived at the climax of Illumination— see Dark Heresy page 387.
 
-8
-
 Strophes and his daughter Julia will assist the Acolytes in taking on the roles of “visiting cousins” and a “group of retainers” suitable for minor nobles, so that they may better infiltrate the upper echelons of the Joyous Choir in Hive Sibellus on Scintilla. This will be an adventure in itself, as the ostentatious ways of Sibellus’s nobles will take some getting used to. While some of the Acolytes are mingling with the nobility, others will be hitting the vast streets of the middle hive in order to build a better picture of the Choir. All of the Acolytes will soon uncover more than they bargained for, though, as a number of dangerous individuals with widely varying agendas are also interested or involved in the Choir’s activities. The characters will soon encounter a most unusual drug, farcosia, which the Choir is directly involved in supplying. Clever Acolytes will eventually manipulate their way into an invitation to the Alabaster Court, Caros Shoal’s personal congregation. Bloodshed may possibly ensue.
 
 A trail of hints and rumour will lead the Acolytes out to the deserts of Scintilla, to the artefact beetle-machine city known as Ambulon. Upon arriving at the “restless city” and consulting a most unusual oracle, the Acolytes will have to confront members of the Serrated Query to finally discover what exactly has been happening to the missing psykers and, hopefully, put an end to it.
@@ -364,8 +354,6 @@ For further information about Globus Vaarak see page 320 in Dark Heresy.
 This adventure presumes that the Acolytes triumphed against the Dancer at the Threshold and turned such evidence as they could gather, including the last surviving card of the Emperor’s Tarot deck used by Aristarchus, over to the Inquisition along with their reports of the incident. GMs that didn’t run Illumination previously, who are bringing Acolytes in from their own adventures, or are running this adventure as a one-off game, can look to the Ordos Involvement (see opposite) for suggestions on other ways to bring their PCs into the events of this adventure. You can just as easily, if you wish, narrate the PCs Inquisitor discussing how the xenoscorrupted card came to be in his hands, what it means and how the same circuitry has since been found within a harmony meter.
 
 The information that follows should be tailored for your group and their Inquisitor’s individual style. However, for simplicity, instead of continually referring to a “generic Inquisitor”, Globus Vaarak
-
-9
 
 <!-- page 11 -->
 
@@ -398,8 +386,6 @@ Day 6: Acolytes travel to Ambulon seeking answers. The final confrontation with 
 Vaarak reaches forward with his heavily augmented metal left arm and taps a control panel. A holographic display showing the twisted blank visage of the Magus—the Emperor’s Tarot card that you acquired at the Black Cathedral on Iocanthos, flickers into view over the table and begins slowly rotating.
 
 “I’m certain you all recognise your souvenir. Aristarchus was a good man and a trusted ally for many years. I want to know what happened to him. I think the seer’s fall was orchestrated, but to what purpose I cannot say. I turned many of my resources towards this gift of yours. Extensive crosschecking turned up nothing and I all but killed three of my autosavants at the task, when a very old friend of mine contacted
-
-10
 
 me early last month. Laurent Strophes, ex- Imperial navy, retired with honour, noble family connected to the Maechenko. First met him back in the days when I had a svelte physique. One of his nieces has gone missing. It happens, especially on Scintilla where he berths these days… but usually not in Hive Sibellus. Still, he wouldn’t have contacted me over such a matter. He set some skilled locals to quietly searching. The only reliable link they came up with connected to a small new creed called the Joyous Choir.”
 
@@ -461,8 +447,6 @@ Your Next Step To Inner Joy We only want the best for all Imperial citizens. Com
 
 for you.
 
-11
-
 <!-- page 13 -->
 
 ## In the Hoouse of Strophes
@@ -482,8 +466,6 @@ As you draw closer, more details emerge. Thousands upon thousands of scaffolds a
 As your group emerges from the lander to a lightly drizzling rain that smells faintly of gunmetal, a short woman with fiery-red hair awaits you on the landing pad with a big smile. She immediately sweeps forward, throwing her arms about the neck of the least scruffy looking member of your group with a squeal and a “Welcome to Sibellus, Cousin!”
 
 She gestures and a black-clad servant brings forward a series of parcels that she immediately distributes. They prove to be soft-grey hooded cloaks. She looks about and states pointedly, “There’ll be time for talking later, inside. A bit too drafty and wet out here I think. Make certain you all cover up, you could catch a chill.” She links her arm with one of you. “So, how was your journey?”
-
-12
 
 As the Acolytes leave the landing platform, they immediately enter an ornately decorated corridor, with no surface untouched by artifice of some variety or another. Bas-reliefs cover the walls and ceiling, darkly sombre cracked tile mosaics cover the floor. Some of the artwork depicts recognizably Imperial figures, but the majority are worn away by the passage of time. The group soon passes through a massive archway that opens into a 100’ high geodesic dome. A large tree, easily three-quarters the size of the room, dominates the centre of the open space. A hundred or more balconies look out onto the tree. Have the Acolytes make an Easy (+30) Awareness Test. Any level of success indicates that they are being watched by a fair number of people—though no one in specific if they state they want to know “who” is watching them. The answer is “everyone”—grey-robed servants that are passing by down the corridors of the hive, the gaily attired entourage of a feather-clad matron that sweeps past their party, the armed men swathed in dark green robes that stand about the base of the tree: everyone. In point of fact, whenever the Acolytes go abroad in the noble districts of Hive Sibellus, they should all receive the distinct impression that they are been constantly studied, as if everyone around them is evaluating them at all times.
 
@@ -507,8 +489,6 @@ Nobleman Strophes is a broad man, resembling a large stump with legs. His left a
 
 Both the Strophes’s profiles can be found on page 48.
 
-13
-
 <!-- page 15 -->
 
 #### Intrigue and the Telepath
@@ -526,8 +506,6 @@ Laurent Strophes smoothly enters the room nodding to the Acolytes as he does so.
 Strophes introduces himself by shaking hands with the various Acolytes. He is deeply respectful of any religious figures, making a special point of welcoming them, for example: “We are honoured that you grace our house, Father.”
 
 After he’s shaken everyone’s hand, Strophes asks after Inquisitor Vaarak, “How is the old war dog, eh?” Finally, he situates himself in a big chair and launches into a speech—read aloud or paraphrase the following:
-
-14
 
 “My niece, Saia, was an even-tempered girl, easy to manage—unlike others here present. Always given over to melancholy though. Last year she came upon this group, this so called ‘Joyous Choir’ and joined soon after. I thought it harmless enough. Julia went with her once or twice, declared them simpleminded as I recall, right dear? Well Saia continued going, said that she finally felt that she was becoming ‘true’ whatever that may entail. Then one day, she vanished. No traces. The Magistratum could find nothing. There was no sign of struggle in her dwelling; none of her friends knew where she’d gone. Happens every day in the underhive, not in the spire. We’ve since heard of others going quietly missing. I set an old associate of mine to looking into the Choir’s affairs. He came up with those meters I passed on to your master. I want to find out what happened to my niece. I suspect she’s gone to the Emperor, but I would know for certain. The House of Strophes is at your disposal. Julia and I will help you however we can.”
 
@@ -567,8 +545,6 @@ If the Acolytes go around looking like walking arsenals, they will be harassed o
 
 Bodyguards are well regarded in Sibellus as, in addition to their obvious normal duties, Scintilla’s practice of trial by combat leads many skilled bodyguards to be asked to stand in for their noble patrons. Either way, it generally isn’t considered wise to insult the man or woman who may be called upon to save your life. Bodyguards never speak unless first spoken to or a security matter arises, and they are never to offer an opinion on anything unless they’ve specifically been asked to do so first. Bodyguards are also allowed to carry heavier weaponry in public than most citizens. Laurent has the right connections to be able to get any of the Acolytes that requests it a bodyguard licence within a day or so, but notes that any of those licensed are required to register their
 
-15
-
 <!-- page 17 -->
 
 weapons and give a tissue sample. While the tissue sample could easily be faked, a gun’s owner and registration is put on file with the Magistratum, who check such records frequently.
@@ -576,8 +552,6 @@ weapons and give a tissue sample. While the tissue sample could easily be faked,
 Acolytes that are part of a noble’s entourage for “colour” purposes are expected to have some exotic skill or talent that they can display upon request, be exceptionally witty, or be incredibly fun to look at. If they are intelligent and good conversationalists, they are allowed to contribute to the discussion of the nobles around them, but they’re expected to defer to their patron. Entourage members can freely speak with the retinue members of other nobles, which, Julia notes, is a great way to pick up and spread gossip. It’s also the manner by which many nobles set up illicit encounters, romantic and otherwise, as they use their followers to act as go-betweens.
 
 Those playing nobles have the far more difficult role ahead of them, as insulting a “fellow noble” can lead directly to a trip to the Bloodsquares and a duel on Scintilla. In Hive Sibellus, the must important rule to remember is never to slight another’s ancestors or lineage, unless one is spoiling for a fight. Since the noble houses of
-
-16
 
 Sibellus greatly value their artefact collections, the next biggest faux pas is either to insult a given possession or call its authenticity into question. Finally, the nobles of Scintilla place little value on the lives of middle-hivers and assess underhivers as worthless trash—this last trait may sit poorly with an honourably inclined Acolyte. Julia notes that such concerns seldom arise, but the Acolytes being “from Fenksworld” can explain away any differences on that score.
 
@@ -613,8 +587,6 @@ It takes more than an hour to travel from the Strophes’s estate to the nearest
 
 The stairwell soon levels off, eventually opening up onto a small courtyard filled with grey-robed workers, hawkers offering various stick-impaled meats of dubious origin, children with badges signifying which comm-service they work for dashing about carrying messages and a priest wearing flame emblazoned robes spraying spittle on those about him as he exhorts them all to give up their licentious ways. The floor shudders with the constant activity of the middlehive’s factoria and stone dust continually filters down from the countless tonnes of compacted broken masonry above your heads. What little light there is emanates from guttering tallow candles set in a wide variety of twisted and ancient metal fixtures coated in millennia of wax. The scent of loam is heavy in the still air and the shadows are long.
 
-17
-
 <!-- page 19 -->
 
 While the middle layers of Hive Sibellus hold many secrets, few of them are directly relevant to this particular adventure, though the PCs obviously wont know that at first. The Acolytes can find recruiters for the Joyous Choir with little effort by successfully making any suitable Interaction Test at a Routine (+20) level. The recruiters are, inevitably, stationed near the more well-to-do cults in the middle-hive. After first inspecting how well the Acolytes are dressed, they will be pleasant enough, giving them a copy of their standard brochure (Player Handout 1.1: Joyous Choir Pamphlet) if the PCs specifically request it. They know little of any real value to the Acolytes. A PC that wishes to can attend a ceremony in one of the small chapels dedicated to the Joyous Choir—it will seem pretty much like every other Imperial Creed experience the Acolyte has had, although preachers for the Choir do tend to emphasise the more “pleasant” aspects of the faith, leaving the Acolytes with the impression that the cult, at least outwardly, presents a positive and uplifting experience to its congregation.
@@ -628,8 +600,6 @@ One of the keys to running an intrigue adventure is making the atmosphere reflec
 Acolytes wishing to locate additional equipment may make appropriate Inquiry Tests to find items of Scarce Availability or lower (see page 126 of Dark Heresy). There are many possible sources and people willing to sell to the “undercover” Acolytes; whether it be a street market vendor, a clothing store or an agent for a Rogue Trader recently returned with a cargo of weapon upgrades fresh from the Malfian sub.
 
 When describing the various portions of Hive Sibellus to your players, emphasise the sumptuous wealth of the nobles versus the working class poor of the middle-hive. Give a few choice details about the opulence of the Strophes’s house and the richness of their furnishings. Note to the players that while the Acolytes are staying at the spire, they can on a whim, take a short stroll to an ob (continued opposite)
-
-18
 
 ## T THE A ARKING AINT B S A
 
@@ -659,7 +629,7 @@ The man behind the bar is the Barking Saint’s owner (and Silas’s father) Vog
 
 <!-- page 21 -->
 
-20
+
 
 <!-- page 22 -->
 
@@ -680,8 +650,6 @@ Orday’s profile can be found on page 48.
 “All right, you all win, but no saying later on I didn’t sound a claxon, eh? ’Sides, Strophes has always paid on time, an unusual trait in nobles. Sadly, vindictiveness among their sort is not similarly rare. A couple of the high and haughty have somehow found out about my acquisition of their little toys along with some data they’d rather I not have. Seems the Joyous Choir has some well-placed allies in the Magistratum. That’s not the real problem though. Have any of you heard of farcosia? Nasty stuff. Nasty enough that word is the Arbites are getting interested… It’s a potent narcotic and very addictive. I found out that Strophes’s niece was hooked on it, though I don’t think he knew. I suspect a lot of Choir members are. I think the Joy Boys are distributing it. It’s expensive, real expensive, way beyond the means of most down here. But who does the Joyous Choir usually cater to, eh?”
 
 Even as a young thug, Orday had a knack for finding people. His skills at both tracking and gunplay eventually earned him a way out of Gunmetal City, the place of his birth. Orday met Strophes years ago when he tracked down a group of thieves who had robbed one of Laurent’s collections. Orday is a rough man, who has lived a hard life, and it’s very difficult to impress or intimidate him. He realises, however, that this last little job might have angered the “wrong sort”. His desire to move on, though, is more due to a well-honed survivor’s instinct than any sense of fear. He’s gruff, but honest.
-
-21
 
 <!-- page 23 -->
 
@@ -704,8 +672,6 @@ What he doesn’t know is that he also has a list of adept contacts, undercover 
 The Acolytes will doubtless want the dataslate, which Orday will not just give over, but he can be talked into selling for the right price. The Acolytes potentially have very deep pockets due to the Strophes’s involvement and the Inquisition accounts that their patron set up for them, making them capable of meeting just about any price that Orday requests. He’ll eye them speculatively, but say nothing about his suspicions. He doesn’t have it on him (he’s way to cautious for that) but he will offer to arrange a meeting three days hence, the day he’s leaving Hive Sibellus forever in fact, to turn it over. He indicates that he’ll send a time and a place to Strophes. He shakes his head and ruefully grins. “I hope you all are very good at whatever it is you do.” With this, Orday gets up from the table, gives a casual wave goodbye and swaggers out of the Barking Saint.
 
 At this point you can move onto the next scene. However, this is also a perfect point to throw in a bar fight if you feel the players either need a change of pace or are just itching to roll some dice. Starting a bar fight should be pretty easy, as there are always drunken fools looking to spill their blood. Don’t forget, however, the rules of “first drawn”. Use the statistics for Scum from page 344 of Dark Heresy to represent the brawlers. One for each Acolyte should be plenty. Be careful, though, not to rough any of them up too badly. After all, they will be facing “real” foes soon enough and will need to be fighting fit.
-
-22
 
 ## Lady Borella’s
 
@@ -749,8 +715,6 @@ An individual of somewhat indeterminate gender, Siprit is one of Lady Borella’
 
 Siprit’s profile can be found on page 48.
 
-23
-
 <!-- page 25 -->
 
 #### Lady Tanae Borella
@@ -760,8 +724,6 @@ Quite pleased with herself as her party is going so well, Lady Borella is in a f
 #### Counsellor Cort Abroag
 
 One of Lady Borella’s guests plays a significant part in the Joyous Choir. Abroag introduces new prospective members to the
-
-24
 
 Choir’s ranks and helps determine what course of treatments will best suit their needs. He’ll readily discuss various points of dogma with any that care to ask. See page 31 for more information on the Alabaster Court and its beliefs. Abroag is unlikely to invite unknown nobles he has just met to participate in the affairs of the Alabaster Court. However, an Acolyte that manages to bring up their “great wealth” in conversation may make a Routine (+20) Interaction Test in order to manipulate the Counsellor into revealing some of the Choir’s inner workings by the implication that the Acolyte’s status (money) will result in him being invited into the higher ranks should he choose to join.
 
@@ -815,8 +777,6 @@ What follows is a running gun battle through the Hustle as Theodosia attempts to
 
 Catching Theodosia consists of making a series of Opposed Agility Tests between the Acolytes and the fleeing assassin. Theodosia’s augmentations effectively allow him to take two Full Actions each Round. He may make a Full
 
-26
-
 Move Action (he would be running if it was not for the dense crowds in the Hustle) while continuing to take ranged Attack Actions with his guns. Theodosia has an Agility Bonus of 5; since he uses a Full Move Action each Round, he consistently moves 10 metres. Acolytes chasing after Theodosia will have to decide at what speed they’ll follow him. Remember that characters who Run or Charge take their Agility Test at a –20 penalty due to the dense crowd of people filling the Hustle. On the first Round, he starts ten metres away from the PCs. If he ever manages to get thirty metres or more away from the nearest Acolyte in the teeming Hustle, he succeeds in losing the party.
 
 ## Acolyte Tactics
@@ -849,15 +809,11 @@ Theodosia is a cold and ruthless opponent. His augmentations allow him to fight 
 
 Proflies for Theodosia and his hired guns can be found on pages 48–49.
 
-27
-
 <!-- page 29 -->
 
 ## Theododia’s
 
 ## Tactics
-
-28
 
 <!-- page 30 -->
 
@@ -911,8 +867,6 @@ There has not yet been any direct correlation between the strange xenos tech of 
 
 While investigating the Alabaster Court is an obvious next step, clever players may try something unexpected, like trying to score some
 
-30
-
 farcosia, or some other equally clever idea such as contacting the local organised crime elements to see how they feel about this new drug on the market and the people behind it. If it makes sense, go with it as this can be an opportunity to provide the players with some of the clues they may have missed from those mentioned above. The various outlets for farcosia within the Joyous Choir are wary of anyone they don’t know asking questions about their product. Even very forceful persuasion will not get much out of any farcosia dealer other than that they know a guy, who knows a guy who gets them the stuff. However, many of them will name low-ranking members of the Alabaster Court as key contacts for matters related to farcosia. In other words, all the trails eventually lead to one place…
 
 <!-- page 32 -->
@@ -945,7 +899,7 @@ When investigating a cult, however benign, all roads eventually lead to the top.
 
 <!-- page 33 -->
 
-32
+
 
 <!-- page 34 -->
 
@@ -979,8 +933,6 @@ One or more of the Acolytes may now have a telling choice before them as Elsergi
 
 Presuming an Acolyte decides to insult Elsergi, he immediately yells for a duel. “To the Bloodsquare, at once!” The surrounding nobles enthusiastically cheer this prospect for entertainment. If the Acolytes made a good
 
-34
-
 impression on Sorkat Authwaite at Borella’s soiree, the old nobleman steps forward declaring, “I will Second,” which gets a roar of approval. If not, Siprit Daneen makes another amusing choice for a Second—though if one of the Acolytes is actually a noble, they may wish to act as the Second. The traditional role of the Second is to look out for cheating from the other side and inspect the weapons to be used. The Seconds also typically determine the exact details of the duel and what the stakes are. Whoever the Second is explains that the challenged Acolyte cannot refuse to give Elsergi satisfaction in such a matter, nor can he have a champion stand in since only a minor insult is involved. The Acolyte’s Second steps forward to confer with Elsergi’s and after a brief consultation, they return saying:
 
 “The duel is to the first wound and will be fought with unpowered blades; neither armour nor shields are allowed. If Elsergi wins, you’ll have to apologise and declare his play flawless. If you win, he has to publicly admit to needing more acting lessons or some other such acceptance of your assertion.”
@@ -1007,8 +959,6 @@ A charismatic young protégé of the rich noble House Krin, Elsergi is used to h
 
 Elsergi’s profile can be found on page 49.
 
-35
-
 <!-- page 37 -->
 
 ## Conversations
@@ -1024,8 +974,6 @@ fter the duel has concluded and the crowd is busy dissecting it blow-byblow or t
 Shoal is a smooth talker, but he largely resembles an upright weasel in appearance. He favours white robes with golden highlights as befits his role in the Choir. His knack for setting up successful moneymaking ventures, generally of the dubious variety, has taken him far in life. Unfortunately for Shoal, he’s almost too good at parting fools from their money. The success of the Joyous Choir is so great that it is pulling the wrong sort of attention. Caros suspects this and it worries him greatly. His desire to take what he can and run constantly pulls against his love of the good life that he’s carved for himself. While not necessarily a “bad” man, Shoal is extremely selfish. The suffering of others, while regrettable, is a small price to pay for his daily luxuries. Theodosia makes Shoal very nervous (with good reason) and he is uncomfortable with what little he knows of the Serrated Query’s methods. More of Shoal’s history can be found in Faith is a Potent Narcotic on page 7.
 
 Caros’s profile can be found on page 49.
-
-36
 
 Shoal will soon move on and the Acolytes will be left to their own devices. At this point, they may decide to do something a little on the grim side, such as choosing a Counsellor to drag off for interrogation. They may even be bold enough to wish to do so with Shoal, though note that there are a fair number of armed guards in the wings of the Court’s main chamber that would make such a confrontation foolhardy. However, if they found the psyker cell, even if they didn’t open it, their suspicions will legitimately be in overdrive. There are a number of relatively soundproof bedrooms throughout the Alabaster Court. It will not be that hard for one or more of the Acolytes to seduce a counsellor into talking with them using appropriate Interaction Tests. The counsellors operating the harmony meters at the entrance are called Thiery and Colva. Picking one of them is a good idea as they are both “in the know” about some of the Choir’s practices. The rest of the counsellors are, in the main, legitimate followers of Shoal’s teachings and know nothing about the more unsavoury practices of their faith. If you need statistics for them, use either the Cult Initiate or Cult Fanatic profiles from Dark Heresy on page 337.
 
@@ -1077,8 +1025,6 @@ It’s also possible that your Acolytes may have entirely managed to cleverly av
 
 Regardless, the Acolytes will now know where to look next for answers—the mobile city called Ambulon. Let the Acolytes discuss what they’ve learned for a bit before winding the Joyous Choir party down and moving onto the next scene.
 
-38
-
 ## Strike Against Strophes I
 
 ## TRIKE S GAINST A TROPHES S I
@@ -1089,15 +1035,13 @@ The Acolytes are in for a rough night. The mercenaries are professionals that ha
 
 <!-- page 40 -->
 
-39
+
 
 <!-- page 41 -->
 
 series of power lines so that if the power was cut off from one part of the Hive, House Strophes could still be supplied from another. What that means is that some twenty seconds after the power goes off, it will kick back on, much to the mercenaries’ surprise. Strophes also had a series of communication and signal bafflers installed, which leads to the mercenaries getting spotty readings on their auspexes. While they will have a fair idea of how many people are in the house, they will not be able to pin-point their exact locations, meaning they’ll enter the house searching as they come.
 
 The mercenaries strike about an hour and a half before first light. Have all the Acolytes present in House Strophes (presumably all of them) make Difficult (–10) Perception Tests (hearing). Those that succeed hear a muffled thump (the reinforced front door succumbing to a focused tube-charge). Any Acolyte that failed the Test will have to be forcibly wakened (though any unsilenced gunfire will also do the trick) which will take another
-
-40
 
 Acolyte a Round to do so. All of the Acolytes are presumably in their bed clothing, or perhaps nothing at all.
 
@@ -1148,8 +1092,6 @@ After a day or two of preparation, the Acolytes’ last glimpse of Laurent Strop
 Five hours after you leave the towering spires of Hive Sibellus behind, a staggering sight greets your eyes: a mountain smoothly lumbers over the desert floor below you, leaving a vast trail of fractured earth in its wake. Dozens of long legs slowly lift and fall as the vast beetle-like Ambulon slowly makes its way over the surface of Scintilla. Already ancient when the Imperium first conquered the Calixis Sector, the Adeptus Mechanicus believes Ambulon to be a holy construct, a god-machine on par with their colossal Titans. Ambulon is never at rest and its constant movement dictates the life of every one of its inhabitants. The nobles of the Ever-Walking City live in low-slung elegant buildings along the Spine, where the swaying of Ambulon’s gait is least likely to affect them. The industrious worker caste live in crowded tenements that stretch across the vast, shield-like back of the great machine, where they must constantly deal with the threat of hivequakes. All citizens of Ambulon have to justify their presence on the machine, for space is at a premium. Failure to be able to state the function one serves or the industry one is employed in when questioned by Ambulon’s authorities results in banishment to the wretched dwellings of the Underbelly; there, the poor live clustered in makeshift settlements slung beneath the Ambulon, whose constant movement continually threatens to send them plummeting to their deaths on the desert below.
 
 Your ornithopter cruises in for a landing on a small platform near the centre rear of the machine-city. Before you’ve even settled, you can feel a great slow thrumming shuddering through your body as the mechanisms of the machine shake the world about you with its ponderous movement. Welcome to Ambulon.
-
-42
 
 ## The Red-Gold
 
@@ -1207,7 +1149,7 @@ The tunnel is humid, the floor slick with the residue of oil and the remains of 
 
 <!-- page 45 -->
 
-44
+
 
 <!-- page 46 -->
 
@@ -1335,8 +1277,6 @@ The temple appears to be a basic two-storey affair with a simple construction si
 
 How the Acolytes have interacted with Theodosia will doubtless colour what they do now. His presence is the give-away that what they’re looking for is probably nearby. If the Acolytes prefer stealth, they may decide to wait till Theodosia leaves and investigate the temple after hours. If they have realised that he is the black-clad assassin of Orday, they’ll know how dangerous he is and may wish to plan an ambush.
 
-46
-
 If the Acolytes take Theodosia on, remember his augmentations and play him to the hilt. He shucks off his boots and runs along walls, spinning his body with guns or blades outstretched as he goes. He won’t run far this time though as he is responsible for the security of the lab, and won’t leave it in anything less than a body bag. If you’re a fan of comedic irony and the Acolytes have fought Theodosia enough that they all know one another on sight, you can have Theodosia walk right up to them as they’re investigating the temple, thinking them nothing more than Joyous Choir members until he gets close…
 
 ## Impossible
@@ -1375,8 +1315,6 @@ The legitimate adherents of the Joyous Choir petition the Ecclesiarchy to acknow
 
 The Acolytes will probably file away the existence of the Oracle Ocular as a potential future resource. The Strophes are excellent longterm friends and allies, ones that the Acolytes will doubtless rely upon again in the future, which will allow you to one day do something completely horrible to them, making the Acolytes (and their players) yearn for terrible vengeance…
 
-47
-
 <!-- page 49 -->
 
 ## NPCs I
@@ -1406,8 +1344,6 @@ Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per), Common Lore (Imperial Cre
 #### WS BS S T Ag Int Per WP Fel 43 43 35 35 45 30 33 35 25
 
 Movement: 4/8/12/24 Wounds: 15
-
-48
 
 Skills: Awareness (Per) +10, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicle) (Ag), Inquiry (Fel), Interrogation (WP), Intimidate (S) +10, Medicae (Int), Security (Ag), Shadowing (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int), Tracking (Int). Talents: Basic Weapon Training (Las, SP), Disarm, Hip Shooting, Melee Weapon Training (Primitive, Shock), Nerves of Steel, Pistol Training (Bolt, Las, SP), Rapid Reaction. Armour: Flak jacket (Arms 3, Body 3, Legs 3). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full), hand cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2Full), shock maul (1d10+3 I; Shocking). Gear: Rugged clothing, 2 bolt pistol clips, 15 rounds for the hand cannon, photo-visor, respirator, manacles, 15 Thrones.
 
@@ -1485,8 +1421,6 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Common Lore (I
 
 Player Handout 1.1: Joyous Choir Pamphlet
 
-50
-
 <!-- page 52 -->
 
 ## hades S on wilight T
@@ -1543,8 +1477,6 @@ hall I sing to you of ancient ships and the brave warriors that died upon them? 
 
 Space hulks frequently skim in and out of the warp as the result of spatial corruption caused by long exposure to the immaterium, or the weird interplay of still functioning warp engines throughout the hulk’s mass. Space hulks are dangerous to visit, as their existence in realspace is tenuous at best, to say nothing of the dangers they frequently hold, for who is to say how a given ship came to be part of a hulk? Was it abandoned and if so why? Do the security systems of an ancient vessel still function? Could plague still survive, waiting to infect others in the holds of an ancient ship? So why risk the perils of a space hulk? In a word: profit. Space hulks often have ancient vessels buried
 
-52
-
 within them, with artefacts stretching back to the Heresy or even earlier into the Dark Age of Technology itself. The prizes to be wrested from old hulks are frequently worth many risks, as the Adeptus Mechanicus will offer obscene amounts of credits for them. Indeed, while the occurrence is rare, whole ships have occasionally been salvaged, retrofitted and put back into the service of the Emperor.
 
 There is often little time for questions when attempting to salvage from a space hulk, for should a hulk disappear back into the immaterium it is unlikely to resurface in realspace anytime soon, if ever again. When the hulk stands a very real chance of carrying a legendary artefact, there truly is no debate—a space hulk code-named Twilight exited the warp on a direct trajectory for the capital of the Calixis Sector approximately 36 hours before impact. The fact that the hulk has exited the immaterium so close to a planetary body is already a cause for wonder and concern—the Imperial Navy would have already done their level best to utterly eradicate the Twilight had it not been for a signal coming somewhere from within the hulk’s mass which caused the Inquisition to call for an immediate temporary stand down of Battlefleet Calixis. The encoded sign was positively identified by the Bastion Serpentis’s codifiers as the signal beacon and call-sign of the legendary Daemonhunter Adorjin.
@@ -1573,8 +1505,6 @@ In 139.M41 at the very beginning of Abaddon the Despoiler’s Ninth Black Crusad
 
 Adorjin’s entire career, her path across the Imperium, was not the rambling wanderings of a vagrant Inquisitor, but a grim and determined quest for vengeance against the entity that had plagued her life and first brought her into the fold of the Inquisition. Adorjin was once a young
 
-53
-
 <!-- page 55 -->
 
 #### Ordo Involvement
@@ -1594,8 +1524,6 @@ The Ordo Malleus knows far more about Adorjin’s disappearance than it has ever
 The Ordo Herecticus are also well aware of the Black Ship and Adorjin’s last mission. In fact, they may well retain information on the psykers that the Black Ship carried. Whether or not this is the case, they are very interested in any psykers or their remains that may have somehow endured on the Twilight, aware that, given such a long time in the warp, such individuals could have developed truly horrifying powers.
 
 and powerful psyker claimed by one of the Black Ships of the Inquisition. Through a series of terrible lapses in the Inquisition’s security, a vicious warp entity known as Nekaybraianon had managed to possess the young Adorjin and slip unnoticed within her onto the Black Ship where it used her to commit terrible deeds upon her fellow passengers as they journeyed towards Terra. With the help of Inquisitor Mardaine, who was eventually to become her master, Adorjin eventually managed the near impossible act of will of driving away Nekaybraianon. Mardaine took the young woman as an acolyte and trained her in the ways of the Ordo Malleus until Adorjin was ready to hunt down the entity that had violated her. Her quest took her over two centuries as she followed leads that took her across half the galaxy, but at last, her unflagging pursuit caused her enemy to make a mistake. Nekaybraianon had journeyed in realspace for some time, using the stolen flesh
-
-54
 
 of psykers as it journeyed from world to world. Feeling Adorjin’s swift approach, the daemon took refuge in a young psyker, hoping to slip past the Inquisitor by escaping on a Black Ship. Adorjin had foretold such a possibility within the Emperor’s Tarot though and was not fooled. Reinforcing the hexagrammic wards of the ship with pentagrammic wards etched with her own blood, she took passage on the sealed Inquisitorial craft intending, at long last, to confront the entity that had cast its shadow over all the days of her life. Their final battle slew them both; Nekaybraianon’s psychic death throws killed the unwilling passengers and the crew of the vessel, leaving it adrift in the warp. The Black Ship that serves as the final resting place of Adorjin and the Luminous Reproach now sits at the heart of a space hulk, occupied by the ghosts of its slain psyker passengers, a space hulk that has but recently exited the immaterium on a collision course for Scintilla…
 
@@ -1620,8 +1548,6 @@ as the Kabal of Crimson Woes are also seeking something of Adorjin’s. Led by a
 ## MAGNUS ECTHELION
 
 The events of Shades on Twilight should occur after those of Rejoice For You Are True but otherwise, they are not designed to happen at any specific time. The emergence of the Twilight from the warp can therefore transpire whenever you wish it too. Barring any adventures of your own devising, the space hulk should probably enter the realspace of the Golgenna Reach about two months after your Acolytes eliminated the farcosia drug facility on Ambulon (presuming, of course, that they actually did so). Note that if your Acolyte band have proven themselves to be
-
-55
 
 <!-- page 57 -->
 
@@ -1655,8 +1581,6 @@ Wherever they happen to be, whatever they happen to be doing, a squad of soldier
 
 Zero hour: The Dark Eldar attack during which the bombarbment of the Twilight begins, at which point the Acolytes (hopefully) make their escape.
 
-56
-
 I am not authorised to know why only that it must be done without delay by order of the Inquisition. They are here to ensure your safe arrival.” While the storm troopers will allow the Acolytes to dress, they otherwise expect the Acolytes to leave with them immediately.
 
 The Acolytes are all swiftly transported via one or more naval transfer landers to rendezvous with an Imperial Dominator Class Cruiser, the Magnus Ecthelion. For anyone that has never seen an Imperial ship of the line up close, the cruiser is an impressive sight. Barely less than a kilometre in length, it is armed with a massive series of laser cannon batteries that stretch more than half the span of its hull to both port and starboard. The forward prow of the ship has been shaped to resemble a magnificent armoured warrior, its raised sword the barrel of a massive nova cannon. The landers are but small insects when compared against the great ship and they easily disappear into its vast hanger bays as they smoothly touch down for their landings. The Acolytes are reunited, if they were apart, and swiftly led down a series of corridors past armoured naval guards. They are continually treated with deference, but hustled all the same. Any Acolyte with military experience will note that the ship seems to be on high alert, as if preparing for an engagement. After several minutes of walking down the length of the massive vessel, they are finally deposited in a large and lavishly appointed ready room. One of their naval liaisons notes: “The Captain will make his presence felt shortly. I will have refreshments brought at once.” Even the most uninformed Acolyte will know this announcement to be a statement of significance—Imperial Naval captains do not routinely speak to passengers on their ships, much less ones more or less dragged aboard at gunpoint.
@@ -1683,15 +1607,11 @@ Brother-Sergeant Agamorr nods to the Captain’s hologram and each of you in tur
 
 “Thank you, Captain. Gentlemen. Approximately three days ago, a cadre of sanctioned Inquisitorial psykers registered an unusually strong disturbance of the aethyr about the Golgenna Reach. We were unable to verify what their senses were detecting until naval telemetry confirmed the emergence of a space hulk which we have code-named, ‘Twilight’. The Twilight has entered realspace on a trajectory that will take it directly into Scintilla’s upper atmosphere in a little over half a sidereal day. While there is no standard procedure for an incident like this, the recommended course of action when dealing with a hulk that is too near a planetary system is to eliminate it, which is exactly what Battlefleet Calixis was preparing to do. However, soon after its detection, a transponder signal emerged from the heart of this hulk, an encoded signal that the codifiers of the Inquisition have identified as carrying the call sign of the legendary Inquisitor Adorjin. Adorjin has been missing for over six centuries, her fate unknown. The signal has repeated twice since, at odd intervals. The dense material of the Twilight in conjunction with the unusual spatial anomalies that you can clearly see on the view screen has made an exact sensor reading of the interior of the hulk impossible. Correspondingly, the Inquisition has ordered the Battlefleet Calixis to give their agents as much time as possible to determine Adorjin’s fate and retrieve the holy weapon that she once carried, the Luminous Reproach. Which brings us to you. You have been granted the honour of entering the Twilight. You have just over fifteen hours to determine the source of the signal, secure the blade if possible and depart before the Navy destroys the hulk.”
 
-57
-
 <!-- page 59 -->
 
 #### Brother-Sergeant Agamorr
 
 The Space Marine finishes his speech and looks about the room expectantly, one eyebrow slightly raised in a comfortingly human gesture. Captain Sepheyr notes that the Navy will not be able to delay the hulk’s destruction—as much time as possible has already been given for the mission, hence the continual hurrying that the Acolytes have experienced. Agamorr pauses for an instant then states, “I was given to understand by your master that you hold your positions by choice. He does not order you to do this, he asks. What say you? Will you accept this burden?” Agamorr lets the Acolytes answer. Obviously if one or more of them says no, the adventure ends pretty quickly for them (Inquisitor Vaarak will definitely have some “interesting” thoughts on their on-going membership of his retinue too). Presuming they all have the right “spirit” though, they’ll agree to the mission. Brother-Sergeant Agamorr nods once, decisively. “I will not standby as you walk into the dark alone. I will go with you.”
-
-58
 
 One of the near mythical augmented warriors of the Imperium, Agamorr is just short of two centuries in age, though the few beings he meets without his helmet on would never guess this by his appearance alone. Agamorr has served in the Deathwatch for just over three decades; his standard original ten-year tour of duty was extended when it was discovered that he had a knack for eliminating unusual xenoforms. Agamorr’s black power armour is clearly ancient with carefully
 
@@ -1765,8 +1685,6 @@ What is the Luminous Reproach? “It is the final masterpiece of the weapon smit
 
 Have you ever heard of the Serrated Query? [This brings a sharp look from Agamorr.] “Aye. A ruthless band of war profiteers dealing in black market goods. They regularly employ xenos-scum mercenaries, which is how I first encountered them. My squad and I once tracked what we suspected were a band of xenos cultists, but before we could catch them, the Serrated Query eliminated their group. Further investigation proved that several of them were, in fact, members of that fraternity. They killed their own men.”
 
-59
-
 <!-- page 61 -->
 
 vectors—effectively, the best guesses of the Imperial savants as to where Adorjin’s signal might have originated from within the hulk’s mass—which appears to be close to the centre of the space hulk. See Player Handout 2.1: Map of the Twilight.
@@ -1781,8 +1699,6 @@ At this point, one or more of the Acolytes may be asking, “Why us?” Especial
 
 The Acolytes have been granted the use of an assault boat named Helios, a small vessel capable of latching onto the side of the space hulk with a series of magnetic clamps, then blasting through its hull with melta charges. If none of the Acolytes is capable of piloting the craft, Brother-Sergeant Agamorr can manage it reasonably well, though if this is the case, he brings a few special pieces of equipment that will allow him to handle controls far smaller than his hands could normally manage. Agamorr lays out the Naval maps and a few of the picts of the hulk over an internally lit chart table to discuss what approach their ship should take with the Acolytes. Agamorr (unsurprisingly) favours a direct approach, trying to latch onto the Twilight as close to the centre of its mass as possible, though he’ll listen to whatever the Acolytes have to say. The Navy has noted that the space hulk has slowly been rotating in a clockwise/ corkscrew fashion as it nears Scintilla. Acolytes successfully making a Routine (+20) Scholastic Lore (Astronomy) Test
 
-60
-
 realise that regardless of gravity conditions, it would therefore be wise to approach the underside of the hulk, as its rotation will carry them up and eventually over during the first few hours after they enter it.
 
 Since time is of the essence, the Acolytes will doubtless want to be on their way as soon as possible. Still, they have to wait ten minutes or so for Tech-Priest Volwyr of the Adeptus Mechanicus to chant the Litany of the Sleeping Leviathan, a benediction for those about to enter a space hulk, as he blesses their boat and anoints each of the Acolytes with drops of sacred oils. The engines of the Helios easily ignite and the Acolytes are on their way. As their ship leaves the hold of the Magnus Ecthelion, the Acolytes will see other Imperial capital ships in the distance, but over the next forty-five minutes the immense shape that looms ahead of them will dwarf all others as the Helios comes up and around to head towards the Twilight:
@@ -1793,7 +1709,7 @@ As the Helios approaches the Twilight, have all the Acolytes make a Hard (–20)
 
 <!-- page 62 -->
 
-61
+
 
 <!-- page 63 -->
 
@@ -1819,8 +1735,6 @@ Space hulks, at the best of times, are strange and dangerous places that only th
 
 When the Helios is several thousand kilometres out from the Twilight, a vox message comes in from the Imperial Navy indicating that several ships have detected energy fluctuations within the space hulk. While the Acolytes are digesting that particular piece of information, one of the vessels that make-up the bulk of the Twilight opens up on them with a series of energy batteries. Even at that vast (though rapidly shrinking) distance, the pilot of the Helios has very little time to compensate before long blasts of blue-green energy begin sizzling past the craft. If the pilot is Brother- Captain Agamorr, he yells, “Strap yourselves in!” Before pushing the Helios’s engines as far into “the red” as they’ll go, rocketing the small ship towards the space hulk in an effort to swiftly pass inside the cannon’s range. Make some die rolls for the effect it will have on your players—a particularly bad roll will herald a shot skimming the side of
 
-62
-
 the Helios and a pronouncement that their oxygen levels are now rapidly dropping. If one of the Acolytes is the pilot, now is his time to shine. Have him make a Challenging Pilot Test. No successes on the Test indicate that their craft gets hit as above and starts losing air. Success means that the pilot has managed to avoid the initial barrage.
 
 As the Helios brings them closer to the slowly rotating Twilight, the shots briefly intensify as the Acolytes try to find the correct entry point amidst the blasts of destructive energy. Have everyone but the pilot (who will be distracted by efforts to keep them all alive) make a Hard (–20) Awareness Test. Success means that they notice what looks to be another ship silhouetted against the barrages of the Twilight (this is actually the rival team’s vessel) which they swiftly lose sight of unless they achieved one or more degrees of success, in which case, they can see that the other ship also appears to be
@@ -1838,8 +1752,6 @@ suits indicate that the atmosphere within the Twilight is, amazingly enough, bre
 Secretly make a Challenging Psyniscience Test for any psyker brought aboard the Twilight. Any level of success indicates the unconscious muttering of the phrase, “It’s watching us.” The psyker will not remember doing so. Failure has no effect. A more purposeful use of the Skill will indicate that the immaterium is flowing unimpeded through the space hulk—so much so that realspace make be partially disrupted within its mass.
 
 Any Acolyte that thinks to do so can check their vox-channels with the Navy. As long as they’re standing within a few paces of the Helios, their equipment works fine. The deeper they go into the Twilight’s corridors, the more fragmented communication becomes. Within a hundred paces, they can no longer discern vox communication from outside the space hulk. The good news is that the advanced vox-caster that the Naval enginseers have entrusted to the Acolytes allows them to communicate with one another from various sections of the Twilight. Give 25 xp on the spot to the first Acolyte who remarks something along the lines of, “Wait a minute, how is Adorjin’s signal being broadcast then?”
-
-63
 
 <!-- page 65 -->
 
@@ -1861,8 +1773,6 @@ The Warp Beasts attack the largest Acolytes first, each one picking a separate t
 
 Profiles for the Warp Beasts can be found on page 86.
 
-64
-
 Brother-Sergeant Agamorr roars out “For the Emperor!”, as the Warp Beast first lunges at him. He unlimbers his thunderhammer so fast it almost seems to teleport into his hand. You can play out his fight if you wish—otherwise, assume it takes three Rounds. During the first two Rounds, the beast attempts to rip into the Space Marine’s armour while the Brother- Sergeant manoeuvres to get the creature into the position that he wants it. On the third Round, Agamorr boots the predator back and follows with a two-handed swing with his hammer that staves in its head and knocks its corpse ten metres across the room to lie in a smoking ruin in a far corner. The Brother-Sergeant then immediately moves to help the Acolytes with the other two beasts.
 
 After the fight, have all present make a sight based Difficult (–10) Perception Test. Those that succeed notice a blade-lined collar wrapped around the neck of the largest Warp Beast. The collar is etched with xenos markings of some kind. Acolytes with appropriate Scholastic Lore Skills will recognize them as being similar to Eldar runes, but somehow sharper in appearance.
@@ -1873,7 +1783,7 @@ If the Acolytes all fail to notice the beast’s collar, the Brother-Sergeant re
 
 <!-- page 66 -->
 
-65
+
 
 <!-- page 67 -->
 
@@ -1890,8 +1800,6 @@ Groups alerted to the possible presence of the Dark Eldar will likely wish to mo
 As you step into this cavern, frost suddenly forms icy patterns on your clothing and equipment. A frail shape flickers and materialises out of one of the walls. The thin figure appears to be a young human girl, no more than seven, dressed in tattered black rags with limp dirty brown hair that hangs in front of her eyes. She has no survival or breathing apparatus of any kind. Her feet are bare, but leave no prints in the ice as she stumbles silently towards you. Her skin is deathly pale and her form is translucent, allowing you to see right through her to the bulkhead beyond.
 
 The girl halts a few metres away and studies you and the Brother-Sergeant. Her voice is very soft, but clearly audible as she states: “You’re in big trouble now.”
-
-66
 
 This will no doubt take the Acolytes aback. If any of the Acolytes uses their auspexes on the girl, a successful Ordinary (+10) Tech-Use Test will indicate that there is nothing there unless the character achieves two or more degrees of success‘ in which case, he detects an unidentifiable bioenergy pattern. If the Acolytes look to the Space Marine, Brother-Sergeant Agamorr looks at the most senior of the Acolytes quietly, stating on a closed vox-channel, “I have never seen anything like this before.” He will also gently slide his bolt pistol from its holster.
 
@@ -1927,8 +1835,6 @@ When the Dark Eldar realises the magnitude of the force he is fighting, he takes
 
 The Dark Eldar scout’s body will likely cause more questions than it answers. Ketserar has recognisable exploratory gear, such as tightly coiled ropes and pinions, meaning he knew that he was going to be exploring or perhaps
 
-67
-
 <!-- page 69 -->
 
 salvaging aboard the space hulk. How the Dark Eldar knew about the Twilight will certainly become a relevant question in the Acolytes’ minds, but even more prevalent will be how the xenos got on board. Brother-Sergeant Agamorr considers this and states his opinion. “They are ancient and cunning. They are rumoured to know far more secrets of the warp than is wise for those who would remain sane. Perhaps they learned of the Twilight’s coming in the shifting tides of the aethyr. It matters not. However they arrived, they are here now. I doubt this one travelled alone.” The rest of Ketserar’s equipment consists of light armour, various knick-knacks and runic pendants, along with his weapons. Acolytes searching the body carefully will automatically notice that one of the Dark Eldar scout’s pendants is identical to the symbol of the Serrated Query.
@@ -1940,8 +1846,6 @@ There is also, of course, the device. The strange apparatus appears to be made o
 Like his entire corrupt race, Ketserar lives for the moments in which he can inflict misery and death upon others, the more acute or exquisite, the better. He is particularly fond of watching Warp Beasts rip screaming innocents to pieces. Ketserar is sworn to the service of the Kabal of Crimson Woes, a group of Dark Eldar who regularly commit piracy within the Calixis Sector. As a scout, he has more patience than most of his kind; enabling him to wait comparatively longer in order to bring about more satisfying kills. He doesn’t speak the language of the Mon-keigh and wouldn’t bother to do so even if he could. On the off-chance that one or more of the Acolytes can speak his tongue, his fear of Akirvas prevents him from speaking out anything more than dire insults, even under the most grievous of tortures.
 
 Ketserar’s profile can be found on page 86.
-
-68
 
 success notes the similarities between the device and some of the machines that Astropaths use to boost their psychically projected messages through the immaterium. This may well lead to the Acolytes swiftly becoming paranoid of whatever’s likely coming for them now. The Dark Eldar’s device is, as mentioned above, an extra-dimensional whistle capable of clearly sounding in both realspace and the warp for massive distances. Ketserar’s final call was all too successful—which the Acolytes will eventually discover for themselves.
 
@@ -1971,11 +1875,9 @@ Have all of the Acolytes make a Disturbing Fear (Willpower) Test. Regardless of 
 
 The Brother-Sergeant turns towards the centre of the hold, directly across from the corridor where the Warp Beasts are coming from. A series of muffled explosions shake the hulk as the Space Marine calmly empties his bolt pistol into the oncoming mass of xenos creatures. Acolytes, with more courage than brains, may stay long enough to see several of the horrific canine-things pulverized by one mighty sweep of Agamorr’s thunderhammer before he is lost to sight as the mass of Warp Beasts engulf him.
 
-69
-
 <!-- page 71 -->
 
-70
+
 
 <!-- page 72 -->
 
@@ -1995,8 +1897,6 @@ If the Acolytes have already stated that they are “moving with stealth” thro
 
 The Acolytes have met their rivals and the bulk of the rest of this adventure is based on what they choose to do in the next few moments. The other team is a group of Acolytes not unlike the PCs, though slightly more experienced, sent by another Inquisitor to retrieve Adorjin’s effects. This adventure presumes that Inquisitor Soldevan of Ordo Hereticus sent them to retrieve the Luminous Reproach for himself—but any rival Inquisitor will do. The point is that the rival team wants what the characters are after… Like the PCs, the majority of Soldevan’s Acolytes were not informed that there were going to be any other teams aboard (see individual descriptions on pages 72–73 for details). The only reason they don’t immediately open fire is that they see that the Acolytes are human. Their first presumption (and quite likely that of the PCs as well) is that the other group is composed of pirates eager to plunder the hulk.
 
-71
-
 <!-- page 73 -->
 
 ## Soldevan’s
@@ -2010,8 +1910,6 @@ The Acolytes have met their rivals and the bulk of the rest of this adventure is
 #### Enginseer Molochan
 
 A once promising young Tech-priest, Molochan strayed into areas of research deemed heretical by the Adeptus Mechanicus and was found guilty of blasphemous studies; in his case, this was primarily due to the investigation of practical applications for various xenos technologies. Saved from “deletion” by the Inquisition, Molochan’s pardon is only in effect as long as he works for his new masters—a fact he is bitterly aware of. Still, the enginseer doesn’t entirely regret his lot; his new patron regularly lets him study xenos artefacts without comment. Molochan has been trying, unsuccessfully, to convince his companions that the various effects they’re encountering on the Twilight are “normal” for a space hulk. Though somewhat scrawny of appearance, the enginseer hails from the Lathes and is far stronger than he looks. Molochan desperately wishes to study the Luminous Reproach, but his priority is personal survival and he’ll encourage his team to make any deal with the rival party that will help achieve that end.
-
-72
 
 #### Calculus-Logi Trempan
 
@@ -2028,8 +1926,6 @@ An ex-Imperial Guard soldier, Forden comes from the infamously vicious feral wor
 An ex-hive ganger with a wicked sense of humour and a strong taste for adventure, Lady D loves her life. Well aware that the Inquisition has given her an existence she could have never had on her own, she takes her job very seriously, but that doesn’t mean she can’t have fun killing heretics, now does it? Lady D is an adrenaline junkie who lives for the excitement to be found in the midst of a violent melee. She dyes her hair brilliant colours (presently dark pink with golden tips) and wears a riot of colours on her person. Lady D trusts no one completely—she will follow Trempan’s lead within reason, but regardless of how well her “boys” get along with the PCs, she’ll keep an eye on them at all times.
 
 Profiles for all of Soldevan’s team can be found on page 87.
-
-73
 
 <!-- page 75 -->
 
@@ -2048,8 +1944,6 @@ Presuming that the two groups come to some sort of arrangement, the Warp Beasts 
 Pe n t ag r a m m i c wards exist to defend humanity against Daemons and the corrupt energies they wield. Since the knowledge of Daemons is proscribed, the existence of pentagrammic wards is a secret known to few outside of the Inquisition, with the exception of those at the highest levels of the Adeptus Ministorum and the Tech-Priests of the
 
 Machine God.
-
-74
 
 down the corridors about them. The doors of the Black Ship bear crudely marked runes that seem to have been seared into the metal of the ship itself—Adorjin’s original pentagrammic wards, which she sealed with her own blood, were made permanent by the spirits of the Twilight. A Savant with the appropriate Forbidden Lore(s) may realise that the pentagrammic wards are still very much intact, even though the hexagrammic wards have all been destroyed. They’ll certainly be aided in this by the fact that as the Warp Beast howls draw nearer, a soft energy begins to flicker over the sigils on the Black Ship’s doors. Acolytes can pass into the interior of the Black Ship without any problem, though they may feel a tingle of energy that makes the hairs on the backs of their necks rise. Several long-limbed, swifter Warp Beasts enter the cavern of the Black Ship, their opalescent eyes burning into the darkness beyond the ship. They begin to charge the Acolytes, but the foremost pull up and stop with fearful yelps as they draw near the vessel. The Warp Beasts are incapable of entering the Black Ship—even being in proximity to it clearly hurts and disorients them. After milling about for a time, many of them will return the way they came and a few will simply fade from vision.
 
@@ -2095,8 +1989,6 @@ The figures are all dressed similarly to the girl, wearing the stained and tatte
 
 You can if you like at this point give the PCs a few moments to decide what to do. However, at least for the moment it doesn’t seem like they are in any danger. After a second or so, the sea of ghosts will open and others will arrive.
 
-75
-
 <!-- page 77 -->
 
 The ghosts part before you, revealing the end of the chamber and a ghostly man wrapped in a dark robe comes forward. His eyes seem to glow as he regards the Acolytes, “I was Crovus and these were those the Black Ship kept. Who were you?”
@@ -2121,8 +2013,6 @@ The official position of the Ecclesiarchy on the spirits of the deceased is that
 
 Just because the Acolytes are likely to believe in the existence of spirits doesn’t make meeting a large group of them any less frightening.
 
-76
-
 <!-- page 78 -->
 
 Have the Acolytes make Ordinary (+10) Perception Tests. Any level of success means they easily notice how the spirits of the Twilight carefully draw back from Vogel, with traces of a strange mixture of respect, fear and concern in their pale eyes.
@@ -2145,8 +2035,6 @@ His expression grows distance. “I know I am dead, and yet not dead. I know the
 
 As a Warp Ghost, Crovus has no profile. However, the GM can feel free to give him Skills and Talents that would seem appropriate should the need arise.
 
-77
-
 <!-- page 79 -->
 
 #### Ishtan Vogel
@@ -2160,8 +2048,6 @@ As a Warp Ghost, Vogel has no profile however, the GM can feel free to give him 
 Vogel will explain the bulk of Adorjin’s story to the PCs, noting that she was attacked while a young girl and possessed by the Daemonic entity Nekaybraianon, which she finally managed to kill after a lifetime spent hunting it, though it slew her in turn. The Daemon’s psychic death throes killed the psyker cargo and crew of the ship as well as throwing it out of realspace. Some time after, warp entities found the remaining survivors and began picking them off. They learned to fight, after a fashion, but then the xenos shadow raiders came—Dark Eldar.
 
 “Our numbers have dwindled since then as they have hunted us for sport; I literally watched them tear a girl apart once and feast upon her spirit. The shadow raiders terrified the others and Crovus used that fear to manipulate them, telling them that they are being punished for the sin of being psychic and that their faith in the Emperor is being tested. He has used his influence to drag us all back towards Scintilla, the world from which so many of them came, promising them that they will at last be free of their tormentors. The corsairs have grown bolder, their attacks more probing as if they’re searching for something. I know they are. I know what they’re searching for and the others will no longer fight to stop them. That’s why I sent the signal, using Adorjin’s call sign. I can’t defeat them alone and they must not have it… If the Navy will soon destroy this hulk, then mark my words—they are coming. I would guess they know you’re here, which means none of you will be allowed to leave alive.”
-
-78
 
 Vogel falls silent, shaking his head. If one of the Acolytes asks if Vogel was referring to the Luminous Reproach (as the reason for “shadow raiders” being on-board the Twilight), Vogel will look at them in surprise saying:
 
@@ -2259,8 +2145,6 @@ small hope, but bet
 
 ter than none at all.
 
-79
-
 <!-- page 81 -->
 
 ## The True Heart of the Twilight
@@ -2278,8 +2162,6 @@ The Luminous Reproach is an elegantly engraved power sword crafted by a brillian
 As you walk into the sombre darkness of the hold, you can see a single point of light shining in the distance, hovering some fifteen feet in the air. As you slowly approach, the light gathers in strength, a solitary star burning in the darkness. A scent wafts over you, noticeable even in the chilled air, a hint of musk, tinged with putrescence, like a perfume that’s decayed. And then your lights fall upon it and it takes all of your will not to run screaming from the hold. The thing stretches out across the floor, its true dimensions thankfully lost under layers of hoarfrost. You see tentacles and scales, eyeballs and gaping mouths lined with jagged fangs. It is an abomination. At the centre of the mass, lifted up above the grotesque body, a woman encased in power armour holds the burning star in a two fisted grip, thrusting her sword downward into the heart of the Daemon. Even in death, the Daemonhunter is still grappling with her foe. Adorjin, too, is coated in ice, but you can see a defiant snarl frozen across her countenance that time has never touched.
 
 Having finally arrived at their goal, one or more of the Acolytes may very well be loath to take the Luminous Reproach—which can make for some fine roleplay as the characters argue about duty versus desecration. If any of Trempan’s group is present, they’ll join in with their own views on the subject. Some of the Acolytes present may also suspect that the daemon is not truly dead and that removing the blade may be a very, very bad idea. It is exceedingly unlikely that any present has the Forbidden Lore (Daemonology) skill but if they do, taking a Challenging Test can tell them about the probable repercussions of removing the blade. Failure indicates deep uncertainty, but any level of success will tell them that Nekaybraianon is dead—the force of the psychic blast that killed
-
-80
 
 the entire crew and cargo of the Black Ship could not have been generated by anything less. Psychic characters will feel nothing from either corpse, as if the strength of their deaths has completely blasted the area clean of warp residue. The only anomaly is a distinct psychic void near Adorjin’s body…
 
@@ -2310,8 +2192,6 @@ the warp itself. This is just the area where they can most easily breach realspa
 As the Acolytes lay their traps within the sixth and seventh holds, a light rain begins to fall, as the ice that coats the hull begins to evaporate. Vogel doesn’t know what is causing the ice to melt but assumes it has something to do with the Dark Eldar’s disturbance of the warp. The escape pods that the Acolytes will need are along the upper decks, near the front cabin. After the PCs have an idea of the layout of the ship and what they intend to do, Vogel will call their attention to a small device that appears from the shadows in a far corner of one of the holds. With a gesture, Vogel telekinetically yanks it out of the darkness and smashes the small crystalline thing to the floor of the hold. He looks about at the Acolytes and grimly states, “They’re coming.”
 
 If the Acolytes take the time to have a closer look at the small crystalline device, they will see that it is of obvious xenos design. It appears to be a small oval-shaped object, with short spines juttingout in random directions. A successful Routine (+20) Tech-Use Test will note that the internal workings bear no resemblance to those employed by Serrated Query technology. A Challenging Forbidden Lore (Xenos) Test will confirm that the device is known to be used by the Dark Eldar.
-
-81
 
 <!-- page 83 -->
 
@@ -2349,11 +2229,9 @@ These Dark Eldar foot troops are clad in light armour and wield splinter rifles.
 
 Profiles for all of the strike force can be found on pages 87–88.
 
-82
-
 <!-- page 84 -->
 
-83
+
 
 <!-- page 85 -->
 
@@ -2370,8 +2248,6 @@ The adventure presumes that Akirvas escapes, returning to torment your Acolytes 
 Since the Acolytes have had time to get ready, encourage your players to come up with various traps to help defend against or defeat the Dark Eldar. The exact contents of the ship have been left vague in order to let their imaginations (and yours) fill in the area. For example, the Acolytes can make deadfalls by prying up the decking and then replacing the floor so it will cave-in (an Opposed Test between the Acolyte’s Intelligence and the Dark Eldar’s Awareness to determine if they are successful). Alternatively a Tech-priest Acolyte could electrify a section of bulkhead by re-wiring ancient wires (successful Tech-Use Test) and then manoeuvre their foe into contact, leaving them to dance and convulse as they are cooked. Always err on the side of entertainment and cool, imaginative ideas should always be rewarded.
 
 If the Dark Eldar corsairs ever manage to specifically locate the Liber Daemonica, they will immediately turn all their efforts towards capturing it. Should they succeed, their troops immediately begin a fighting withdrawal. Vogel assists the characters by using his Psychic Powers on a few of the raiders, snapping bones and pulping flesh, though he makes a point of staying far away from the Haemonculus for fear of being consumed. Trempan’s team fights alongside the PCs,
-
-84
 
 living or dying at your whim—though if he is still alive, Sergeant Forden will have made a point of fighting near the Acolyte carrying the Liber Daemonica. At a crucial moment in the battle, he will attempt to seize the book and run towards the Haemonculus. As he does so, he will pull the hidden symbol of the Serrated Query from his clothes to show the corsair leader. Akirvas will immediately seize Forden’s arm and flee to the webway with him. It will take no more than two Rounds for them to reach the nearest portal.
 
@@ -2417,8 +2293,6 @@ Acolytes that participated in the death of the Dark Eldar Akirvas should receive
 
 The characters have acquired a new enemy in the form of the Kabal of Crimson Woes. They will have also, at this point, well and truly drawn the attention of the Serrated Query when word of what has occurred gets back to them. If the Liber Daemonica escaped with the corsairs (or Forden), it will turn up once again in Baron Hopes, the final adventure in this book, otherwise, it returns to the secretive order of Adeptus Astartes from whence it came.
 
-85
-
 <!-- page 87 -->
 
 ## NPCs
@@ -2446,8 +2320,6 @@ Movement: 5/10/15/30 Wounds: 25 Skills: Awareness (Per), Common Lore (Imperium) 
 #### WS BS S T Ag Int Per WP Fel 42 10 41 43 45 15 34 33 10
 
 Movement: 8/16/24/48 Wounds: 14 Skills: Concealment (Ag) +20, Silent Move (Ag) +20. Talents: Berserk Charge. Traits: Dark Sight, Daemonic, Fear 2 (Frightening), † Daemonic Presence, Natural Weapons (Claws and Fangs), Warp Weapons, Quadruped, From Beyond, Warp Instability. Armour: None. Weapons: Claws and fangs (1d10+4; Warp Weapon). Gear: None. † Daemonic Presence: all those within a 30 metre area of a Warp Beast will hear the sounds of faint whimpering and crying; shadows will grow and deepen, and the smell of ozone will be palpable. Everyone within this area is will suffer –10 to Willpower Tests.
-
-86
 
 Special Rule: Out of the Corner of Your Eye: every time a Warp Beast is in a position to be seen by a character (other than when they are in close combat with it), they must make a Routine (+10) Willpower Test or only catch a “fleeting glimpse” of it—rendering the creature effectively invisible. Note: the Warp Beast’s Daemonic Presence will modify a character’s Willpower for this Test.
 
@@ -2515,8 +2387,6 @@ Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per), Climb (S), Common Lore (I
 
 Movement: 5/10/15/30; Wounds: 16 Skills: Awareness (Per), Forbidden Lore (Dark Eldar) (Int) +10, Interrogation (WP) +20, Scrutiny (Per), Speak Language (Low Gothic, Dark Eldar) (Int), Concealment (Ag), Silent Move (Ag), Chem-Use (Int), Deceive (Fel), Tech-Use (Int). Talents: Ambidextrous, Basic Weapon Training (Las, SP, Exotic), Blademaster, Crippling Strike, Disarm, Fearless, Melee Weapon Training (Primitive, Power, Exotic), Pistol Training (Las, SP, Exotic), Two-Weapon Wielder (Melee, Ballistic), Iron Discipline, Unnatural Agility (×2). Armour: Full xeno mesh (Head 4, Arms 4, Body 4, Legs 4). Weapons: Mono blade (1d10+3 R; Pen 2, Balanced), destructor (10m; S/–/–; 1d10+4 E; Pen 1d10; Clip 1; Rld 3Full; Flame, Toxic (see Corsair Weapons on page 89). Gear: Various despicable implements of torture.
 
-87
-
 <!-- page 89 -->
 
 #### Lithorg & Marbrosa
@@ -2532,8 +2402,6 @@ Movement: 5/10/15/30; Wounds: 16 Skills: Awareness (Per), Forbidden Lore (Dark E
 #### WS BS S T Ag Int Per WP Fel 28 18 48 45 25 15 24 23 10
 
 Movement: 2/4/6/12 Wounds: 18 Skills: None. Talents: Fearless. Traits: Natural Weapons (Claws), Unnatural Toughness (×2). Armour: None. Weapons: Claws (1d10+4; Primitive). Gear: None.
-
-88
 
 Movement: 4/8/12/24 Wounds: 12 Skills: Concealment (Ag), Silent Move (Ag), Common Lore (Dark Eldar) (Int) +10, Speak Language (Dark Eldar) (Int). Talents: Basic Weapon Training (Las, SP, Exotic), Melee Weapon Training (Primitive), Pistol Training (Las, SP, Exotic), Unnatural Agility (×2). Armour: Xeno mesh (Arms 4, Body 4, Legs 4). Weapons: Splinter rifle (80m; S/3/10; 1d10+1 R; Pen 3; Clip 200; Rld 2Full; Hail of Splinters), mono blade (1d10+3 R; Pen 2, Balanced). Gear: 2 spare splinter rifle clips.
 
@@ -2574,13 +2442,11 @@ A baroque-looking alien handgun, the destructor shoots a high-pressure jet of co
 |---|---|---|---|---|---|---|---|---|---|
 | Destructor | Exotic | 10m | S/–/– | 1D10+4 E | 1d10 | 1 | 3 Full | Flame, Toxic† | 3kg |
 
+† Phage-Toxins: the toxic cocktail of acids and poisons is designed to eat through flesh and creating a necrophagic cascade
+
 Special Rules: Variable Penetration: the Pen of a destructor is 1d10; this should be rolled for each hit individually. Unless the victim has a sealed helmet or the equivalent, Critical injury caused by a destructor permanently blinds their targets as well as any other Damage or effects they inflict. † Phage-Toxins: the toxic cocktail of acids and poisons is designed to eat through flesh and creating a necrophagic cascade through cells, destroying organic matter utterly. A living creature wounded by the destructor’s effect must pass a Hard (–20) Toughness Test or immediately suffer an additional 2d10 Wounds.
 
-89
-
 <!-- page 91 -->
-
-90
 
 Player Handout 2.1: The Twilight Hulk Map Data Slate
 
@@ -2636,8 +2502,6 @@ W
 
 hat is the price of freedom? How does one measure the cost of a single world’s oppression when weighed against the safety and prosperity of a dozen worlds? A hundred worlds? Thousands? The adepts of the Imperium have long since stopped asking such questions, for they invite only madness and corruption by doing so. The cold equations say that some must suffer that the majority may survive, and suffer they do. While the worlds of the Imperium are near countless in number and endless in variation, you would have to look long and hard to find another habitable world as hellishly oppressive as Sepheris Secundus, the mineral powerhouse of the Calixis Sector. The serfs of Sepheris Secundus lead short wretched lives, with each eking out a miserable existence toiling in the innumerable mines of their home world in order that the Segmentum Obscurus be constantly supplied with the rare ores it needs. The majority of the nobles of Sepheris Secundus, who enjoy a relatively luxurious existence, see nothing wrong with working their serfs to death; that is after all what serfs are for. The serfs’ condition is enforced by the traditions of a thousand years, which are continuously reinforced by a twisted version of the Imperial Creed, and serfs are an unfortunate necessity on a world that lacks significant Imperial technology.
 
-92
-
 As bad as the lot of the serfs of Sepheris Secundus is, that of the mutants is worse. The many chemicals and pollutants dredged up by the mine works have resulted in an exceptionally high number of mutations among the planet’s populace, but this has never made being a mutant more acceptable. Mutants that aren’t killed outright are exiled into the deepest mines and most inhospitable conditions on the planet. There they band with other mutants to quarry such ore as they can while avoiding the many dangers of the deep shafts, in order to exchange the minerals for foodstuffs with less scrupulous serfs. This is the way it has been for untold generations, but there was once a nobleman who believed that it could be otherwise.
 
 His name was Baron Havalir Saerton Ulbrexis, a name that is known throughout the Calixis Sector as belonging to one of the greatest deviants in its recent history. Described as a persuasive orator and ruthless heretic by Imperial scribes, Baron Ulbrexis led a massive serf rebellion supported by countless mutants which killed millions of serfs, thousands of nobles and all but brought mining to a halt across Sepheris Secundus. At last, he was hunted down by the Adeptus Arbites and executed for his crimes.
@@ -2673,8 +2537,6 @@ Have you ever watched a horror film and silently yelled at the foolish protagoni
 The Royal Scourges swiftly moved to enact the Queen’s command, but Baron Ulbrexis had received more than just mining equipment from the follows of the Omnissiah. The first wave of royal troops was all but obliterated by Ulbrexis’s well-armed serfs. Knowing the day he had long foreseen had come at last, Ulbrexis ordered a chosen few of his people to scatter across the face of Sepheris Secundus as best they could, hiding in the mines of other Barons, some of whom were secretly sympathetic to Ulbrexis’s aims, while the rest were to stay behind and feign ignorance. The Baron himself went underground with a group of his most loyal followers in order to found an organisation that would eventually come to be known as the Broken Chains. The aim of the Broken Chains was to disrupt the mines of Sepheris Secundus in order to bring harsh Imperial scrutiny to the abusive practices of the planet. While Ulbrexis was under no illusions about the mercy of the Imperium, he hoped that when enough eyes were turned towards Sepheris Secundus, something would have to be done at last. The Broken Chains also made a point of circulating Ulbrexis’s successful mining program amongst his fellow Barons as well as ensuring that the Imperium had a transcript of everything he had accomplished, specifically highlighting how much more productive all of his fief ’s mines had been before their destruction. The Broken Chains’ activities were an unmitigated success. Using a combination of advanced technology and cunning planning, they crippled or destroyed dozens of sites, all the while ensuring that their attacks physically harmed no one.
 
 The Broken Chains eluded the efforts of the Barons and the Royal Scourges to stop them for more than a year. Stories were being whispered across the planet of the righteous Baron and his war against the heartless Queen. With the grim reality that they were falling short of their mine quotas looming over their heads, the nobles of Sepheris Secundus grew increasingly desperate.
-
-93
 
 <!-- page 95 -->
 
@@ -2717,8 +2579,6 @@ acces to xenos technology. Mutants who are being backed by some unknown xenos th
 will not be allowed to continue.
 
 Realizing that they had no choice, they reluctantly turned to the local Adeptus Arbites in the hopes that the Arbitrators could succeed where all others had failed. Even had the Arbitrators not turned their attentions towards the Broken Chains, the rebel group was poised for a fall. Baron Ulbrexis’s bloodless revolution did not sit well with all of his followers, especially one Assod Morirr. Morirr was a passionate and well-spoken mutant leader who had joined the Broken Chains in order to fight against his oppressors. Morirr’s ongoing belligerent opposition to Ulbrexis’s subtle plans created a growing rift within the Broken Chains, as Ulbrexis tolerated him for a time, since he believed that every voice should be heard. Every voice, that is, which wasn’t a pawn of the Ruinous Powers. Morirr fell under the sway of the Chaos Gods and entered into a dark pact with a Daemonic entity. In Ulbrexis’s name, he enacted a lethal plan that caused a half a dozen mines to collapse during the midst of a workday, killing countless serfs and a fair number of nobles. Ulbrexis hunted Morirr through a series of deep shafts until he brought him to heel at last within a series of
-
-94
 
 mines known as the Harrow—Ulbrexis’s former fief. Their epic final duel ended in the depths of the Harrow with Ulbrexis maimed and Morirr lifeless due to an energy blast through his skull. The Arbitrators captured the mortally wounded Ulbrexis soon after and publicly proclaimed his execution for crimes against the Imperium.
 
@@ -2776,8 +2636,6 @@ Baron Hopes opens with the Acolytes each reading a copy of a transcript within a
 
 • Morirr summons Warp Zombies in a mass attack. With the help of the Baron, the Acolytes hopefully defeat Morirr and put the Zombies to rest.
 
-95
-
 <!-- page 97 -->
 
 /BI 045678499 Ref: Inq/ ment orded Docu t of Pict-Rec rbal Transcrip Subject: Ve .M41 Date: 791 ndus, pheris Secu Location: Se rrow”) n as “the Ha ocally know ex HA96E (l ssing Compl Ore Proce llan Sub) alixis (Scinti Sector: C ding, Hol antine Cabal ereticus, Tyr ner, Ordo H Savant Trok anscription: Original Tr .M41 erpentis, 792 Bastion S 1 , 02.792.M4 o Hereticus nt Essar, Ord Notes: Sava Additional
@@ -2795,8 +2653,6 @@ S] DING END >[RECOR
 in s. Wanted oken Chain as the Br oup known with a gr ist affiliated tant terror Morirr. Mu overed late nk Assod t status disc ctor 5th Ra us. Mutan *Ore Colle of Sepheris Secund works in the mine otage with ases of sab re than 50 c ead. n with mo resumed d connectio n as the Shatters. P ow ine area kn to deep m n by fleeing ry executio ed summa in life, avoid
 
 order 89.M41 in ains circa 7 Broken Ch ounded the Ulbrexis f alir Saerton . Baron Hav ites s Secundus eptus Arb of Sepheri ured by Ad retic Baron enda. Capt **The He cal democratic ag reti ance his he s and adv ris Secundu s of Sephe e authoritie to defy th PURGED++ see ++EX 793.M41— Executed in 792.M41. agents in
-
-96
 
 <!-- page 98 -->
 
@@ -2818,8 +2674,6 @@ Inquisitor Vaarak sets down the dataslate and looks at each of you. “There is 
 
 Your Acolytes may ask questions regarding the nature of the unnatural sounding bombs, Vaarak will only reply with nothing more reassuring than, “Indeed, a mystery.”
 
-97
-
 <!-- page 99 -->
 
 If any of the Acolytes are curious as to why Ulbrexis wasn’t executed, Vaarak states that he believes the Imperium has long been wary of Lachryma’s line—thus the Baron’s gene codes remain useful. He may also comment that it was deemed the Baron’s services might be needed in the future and hence his life was spared. What those services might be, however, he will not say.
@@ -2827,8 +2681,6 @@ If any of the Acolytes are curious as to why Ulbrexis wasn’t executed, Vaarak 
 Vaarak believes that Ulbrexis’s hatred of Morirr, coupled with his long association with the serfs of the Harrow, will convince him to accept the deal, even if the Baron doesn’t think the Imperium will hold up their end of the bargain. The Inquisitor wishes to send the Acolytes to negotiate though, as a sort of “peace offering” to the Baron. “He has never been willing to speak with a Bearer of the Seal. It would seem he has a… distaste for Inquisitors… We have decided not to risk his refusal, therefore I wish you to speak with him and represent the Inquisition as it were.” Vaarak hands the most senior Acolyte a small pendant, which resembles a rosette. “This will take you through the doors below.”
 
 A pair of Inquisitorial storm troopers escorts you down into the lower levels of Bastion Serpentis. What follows is a bewildering array of doors, chambers and hallways all of which seem deliberately designed to disorientate and confuse. While the Bastion is, in the main, formed of black stone, the seemingly natural cave area that you enter in the bowels of the edifice clearly appears to be as old as the upper levels. The storm troopers stay with you the entire time, guiding you past several wrought iron doors. At last you
-
-98
 
 are brought before an unprepossessing door, clearly not as reinforced as many of the others you have passed. The storm troopers indicate that this door is the correct one, stating, “Call if our presence is required, sirs,” before withdrawing some distance away.
 
@@ -2860,8 +2712,6 @@ anything with a Scarce (or above) Availability will be one-step harder to find�
 
 The journey to Sepheris Secundus will take approximately three months, give or take several weeks due to the vagaries of the warp. Inquisitor Vaarak has arranged passage for the group with a Chartist Captain named Kobal Aizdar aboard his vessel, the Pax Behemoth, an Imperial transport licensed to take routes throughout the Calixis Sector. The Inquisitor intends to follow a month or so behind the Acolytes, having unspecified “other business” to attend to first. The Pax Behemoth is a merchant vessel meant for cargo hauling, but Captain Aizdar is not above earning some extra thrones by ferrying members of the Inquisition about. Compared to some of the grand ships (and perhaps the space hulk) that the Acolytes have been aboard, the Pax Behemoth may not seem much like its namesake. However, Captain Aizdar looks like he would have a fair chance of beating a Grox in a wrestling contest and his bellowing laughter is seldom lacking down the corridors of his ship. Aizdar’s crew are well turned out and his ship seems a model of efficiency.
 
-99
-
 <!-- page 101 -->
 
 #### Captain Kobal Aizdar
@@ -2871,8 +2721,6 @@ Captain Aizdar is a roaring giant of a man, quick to curse but quicker to laugh.
 The captain’s profile can be found on page 128.
 
 The trip should provide the Acolytes with adequate time to familiarise themselves with the unpleasant basics of life on Sepheris Secundus. You may wish to relate to them, or have them read the section on the planet from pages 303 to 307 of Dark Heresy. The extended journey will also give them a chance to interact with both the Baron and Captain Aizdar. In the captain’s case, it is often useful for members of the Inquisition to be on good terms with a Rogue Trader and he may well prove to be a future ally. Captain Aizdar will chat about a good number of subjects, as well as the many worlds he has seen throughout the Calixis Sector and beyond, which could serve as an excellent way for you to introduce future plot hooks. Aizdar claims to have seen a Void Kraken once, a legendary beast of the Outer Dark that swims through the cold of space, preying on ships. He also claims to know nothing of the Serrated Query as he is a little wary of saying anything incriminating to a member of the Inquisition, so he keeps some of his more illegal stories to himself unless one or more of the Acolytes makes a concerted effort to become friends with him. If they do, he’ll reveal that he once did some smuggling for them:
-
-100
 
 “In my youth, mind you, in my youth decades and decades ago, I met a man who offered me a sweet haul. A cache of goods to be moved from one port to another, no questions asked. He had an ill look about him. A series of ritualised cuts on his arms formed patterns that I wasn’t too keen to look upon and he wore a pendant, a blade shaped like a question mark it was, on a chain about his neck. I was young and I needed the gelt, so I took the deal. What he didn’t tell me was that the goods were xenos weapons and, what’s worse, biologicals. We were well underway when I discovered the blasphemy the bastard had brought aboard my ship. I told him I’d void him and his whole cargo, but he doubled the money… Years later, I heard tell of the Serrated Query. If I’d known then what I’ve learned since, I’d have sent him on an airless walk, money or no. Ruthless scum they are, would knife a man for his boots. Start wars they do, conflicts dealt out to the highest bidder or so the rumours go. Some say they worship the Dark Powers, but I cannot speak to that. They’re a bad lot though and no mistake.”
 
@@ -2890,8 +2738,6 @@ On mutants: “They did not ask to be as they are. Punishing them merely for bei
 
 On Assod Morirr: “A passionate man. He was a serf who taught himself to read and write, long before his mutant status was uncovered. He was ever bloodthirsty, though. If Morirr is truly still alive, I fear our little expedition will not end well.”
 
-101
-
 <!-- page 103 -->
 
 ## Sepheris Secundus: An Unpleasant Place to Visit
@@ -2903,8 +2749,6 @@ On Assod Morirr: “A passionate man. He was a serf who taught himself to read a
 The Pax Behemoth exits the immaterium on schedule and soon moves into high orbit above Sepheris Secundus. Sepheris Secundus is an ugly world, a blizzard-covered ice ball dominated by a single super continent. There are long gashes in the land visible from space between the masses of swirling clouds, which Ulbrexis notes as being some of the larger mining developments on the surface. A number of tugs move back and forth from the planet to a large orbital dock that constantly collects the mineral wealth of Sepheris Secundus, as the world’s tithe is never-ending.
 
 Captain Aizdar’s crew transmit a series of encrypted vox-codes that the captain was entrusted with for the mission and he soon declares that he has the coordinates for the meeting with their local contact. Captain Aizdar walks with the Acolyte’s crew to one of the Pax Behemoth’s forward holds where a shuttle awaits them. The Acolytes and Ulbrexis may be surprised when Aizdar announces that he’ll pilot them down personally, “Ha. Inquisitor Vaarak would have my hide if I couldn’t swear I’d delivered you safely.” The ride down is not nearly as vicious
-
-102
 
 as some of the re-entry drops the Acolytes have experienced in the past.
 
@@ -2932,11 +2776,9 @@ Have the players make a Routine (+20) Perception Test. Those that succeed hear o
 
 Proctor Rotlan leads the Acolytes to a small odd shaped building suspended beneath a
 
-103
-
 <!-- page 105 -->
 
-104
+
 
 <!-- page 106 -->
 
@@ -2956,8 +2798,6 @@ mechanical drawing instruments. A large map of the Harrow dominates one wall wit
 
 The bulk of the room falls quiet as the Acolytes enter, leaving only the sounds of the servitors’ ceaseless toil to fill the silence. Several of the officers’ present salute Rotlan, but most stare at the PCs with undisguised awe. Even though the Adeptus Arbites are one of the few groups that ever gets to deal with Inquisition members on a friendly basis, they are still a little shocked to actually meet members of the legendary left hand of the Emperor. Noise swiftly picks up again as the officers return to their work.
 
-105
-
 <!-- page 107 -->
 
 ## Facts & Speculation
@@ -2975,8 +2815,6 @@ The (presumably) newly reformed Broken Chains destroyed their first mine close t
 Movern seldom shaves and bathes only when it occurs to him to do so, which is infrequently. He is heavy-set and walks with a pronounced swagger. A thug who likes to hurt people, Movern is happy to have found the perfect career in which to do so. He acts simple-minded at times and is inclined to go about his duties without much thought, but he is no fool. Movern is fairly corrupt; accepting bribes to turn a blind eye on certain activities, such as the smuggling that goes on at different mines across Sepheris Secundus. The entire terrorist business with the Broken Chains has brought too much royal scrutiny into his affairs of late, something he isn’t happy about. As long as the Acolytes stick to the task at hand and do their job quickly, Captain Movern will have few problems with them. Should they start to stray into matters that he thinks they shouldn’t, though, he may arrange for them to have an accident. After all, the mines of the Harrow can be a dangerous place for off-worlders. If the Acolytes announce who they work for, Movern becomes immediately convinced from then on that, regardless of whatever other reasons they may have for coming to Sepheris Secundus, they’re also on the planet in order to investigate his misdeeds. This makes him very cautious and polite as he can manage—but all the more inclined to kill them if matters can be arranged in order to hide his involvement.
 
 Movern’s profile can be found on page 128.
-
-106
 
 go out of phase with each another, resulting in gruesome damage when realspace “re-aligns” itself, to the detriment of those caught within the effect radius of the bomb. The Adeptus Arbites have recovered a few large fragments of the devices that the terrorists used, several of which bear engraved markings of some kind. Members of the Adeptus Mechanicus have already examined them to no avail other than noting that they are made from a highgrade alloy of steel and an unidentified xenos metal. Proctor Rotlan brings in a small sealed receptacle holding various bomb fragments. All of the Acolytes that played through the events of Rejoice For You Are True can make a Routine (+20) Intelligence Test to recognise that they’ve seen such metal before—it looks exactly like the support beams from the Serrated Query’s processing lab on Ambulon. The engravings have been altered into illegibility by the device’s detonation though.
 
@@ -3000,8 +2838,6 @@ Armed with this knowledge, Acolytes may make a Routine (+20) Test against either
 
 The arbitrators answer all of the Acolytes’ questions to the best of their ability, but the bulk of what they know is listed above. Neither Rotlan nor Mallier is willing to speak too much about what they witnessed in the aftermath of the recent attacks. They are both clearly uneasy about what they saw, “God-Emperor will it not, but I fear you’ll see it for yourselves soon enough.”
 
-107
-
 <!-- page 109 -->
 
 The Adeptus Arbites were brought into the case when it became evident that the Broken Chains’ attacks were going to interfere with the planet’s tithe quotas. Rotlan states that tomorrow he is supposed to introduce the Acolytes to the local liaison for the Royal Scourges, one Captain Movern. The arbitrator is clearly not particularly thrilled at the prospect. He notes, if asked, that he finds Captain Movern to be a brutal thug, not an officer of the law. Rotlan recommends that they tell nothing to the locals that they don’t deem it absolutely necessary for them to know.
@@ -3015,8 +2851,6 @@ Ulbrexis suddenly whispers, “Oh, clever. Very, very clever you damned wretch.�
 Give the Acolytes as much time as they wish to discuss matters after the above revelation. Ulbrexis believes he can find several of the original Broken Chains’ hideaways and he is convinced that one of them is till in use, as it is located between several of the destroyed mine shafts.
 
 If the Acolytes inform Proctor Rotlan of their deductions, he will listen with extreme interest. Rotlan will not presume to ask what the Acolytes think, as he doesn’t presume to ask anything of the Inquisition that the Inquisition isn’t ready to reveal. However, the more the Acolytes take Rotlan into their confidence, the more he grows to trust and respect them.
-
-108
 
 ## Getting Started
 
@@ -3058,8 +2892,6 @@ Captain Movern states that Baron Alswere is presently occupied with important bu
 
 After the Royal Scourges departure, Rotlan and Mallier ask what they can do for the Acolytes, basically putting all the resources the arbitrators can muster at their disposal. The data-stacks and codifiers within the op-centre hold enough information to
 
-109
-
 <!-- page 111 -->
 
 allow Acolytes to use the following Scholastic Lores for the duration of their investigation: Chymistry, Cryptology, Imperial Creed, Judgement, Occult and Tactica Imperialis—even if they do not have these Skills. The arbitrators give the Acolytes permits that allow them to travel about the Harrow as they see fit, though anyone wishing to follow the procedure of asking about for local gossip will need to modify their normal procedures to account for the grim realities of Sepheris Secundus’ culture. Rotlan and Mallier will volunteer to take the Acolytes to any place they wish to inspect firsthand.
@@ -3067,8 +2899,6 @@ allow Acolytes to use the following Scholastic Lores for the duration of their i
 #### Serfing Undercover
 
 Foraging for information in local “bars” is a bit difficult on Sepheris Secundus. There are indeed “drinking rooms” (as they are known), as drinking to drown one’s sorrows is a pastime even the wretchedly poor serfs enjoy on occasion, but such establishments are few and frequently monitored by serfs loyal to the barons who swiftly pass along rumours of any seditious talk. Acolytes may find more success if they manage to ingratiate themselves with one of the numerous worker camps where large extended families’ gather to eat, sleep and share tales. Such camps are semi-permanent as whole families regularly move around in order to follow the work—as one pit face runs “dry” another becomes “wet”.
-
-110
 
 Clearly, an Acolyte who wishes to uncover more than the Adeptus Arbites have is going to have to go undercover. Finding rags that will serve as serf clothing isn’t difficult— learning to emulate the downcast eyes and subservient movements of the denizens of the Harrow is. Acolytes will be at a –10 to Disguise Tests to appear as a serf unless they come from a very similar background. PCs will also have to get used to the local economy, which consists of a wide range of chips and lumps from a variety of different ores, whose value a native of Sepheris Secundus can identify at a glance.
 
@@ -3108,15 +2938,11 @@ It is the second mine though, that holds the most gruesome evidence of how twist
 
 At this point, all Acolytes who wish to venture deeper into the mine must make a Willpower Test against Disturbing Fear. Those that succeed and who continue further, see a woman some twenty metres down the corridor who’s left arm and part of her torso are also fused within the rock. Her right arm waves frantically, gesticulating to the
 
-111
-
 <!-- page 113 -->
 
 Acolytes. She tries to mouth words, but can barely speak as she attempts to convey something to any Acolyte nearby. The woman is trying to say, “Words on the face”. It will take a Hard (–20) Perception Test to grasp the dying serf ’s message, though an Acolyte with Lip Reading instead takes the Test as Challenging. A psyker with the appropriate abilities may be able to glean a clearer message from the serf or surroundings. The Broken Chains, specifically Morirr, had carved eldritch runes into the mine face before levelling it with his warptouched demolition devices. The serfs in the shaft saw the markings flare into brilliance moments before the bomb went off. A Psyniscience Test will indicate that the area around the damaged mines has been somehow “twisted” by the warp. Acolytes with occult experience may strongly suspect that the bombing wasn’t an act of terror, but a sacrifice of some sort to the Ruinous Powers— they’re correct.
 
 The Adeptus Arbites soon take charge of the mines, ordering all serfs to remove themselves.
-
-112
 
 Rotlan notes that experience has shown them that forcing serfs to clear the bodies from the mine leads to serious morale problems. Their standard procedure now is to use servitors to clear what remains can be readily removed, then to call in members of the Disassemblers Guild to wipe out any traces of a compromised mine. Eventually, Mallier notes that they want to bring in priests to bless and consecrate the tainted mines before their reopening is approved.
 
@@ -3147,8 +2973,6 @@ Acolytes from hive worlds have no trouble following the baron; in fact, they pro
 The journey is uneventful, though quite disturbing for most Acolytes. Dust Crabs abound, filling the darkness with disquieting clicking sounds. The shored-up walls of the shaft creak and shed dust occasionally. A few corridors vibrate with the resonance of mines being worked on above. Ulbrexis seems sure of his course, only pausing briefly to get his bearings whenever the group reaches one of the several junctions along the way. After forty minutes or so have passed, Ulbrexis stops within a small natural cavern with several branching corridors. Instead of heading down one of the corridors, though, he walks to a large support strut that appears to have been reinforced with metal shielding. Ulbrexis knocks on the metal several times, winks at the Acolytes and then places several fingers into what appears to be a crack within the support; part of the shielding slides up and away smoothly as he does so, revealing a large shaft with a metal ladder leading upwards.
 
 Ulbrexis states that the ladder should lead them up some 40 meters, terminating in a small room with a maintenance hatch that leads to one of the Broken Chains’ concealed bases. “It doesn’t look like it has been used in a long time. But then again, I’m one of the few that ever knew about this particular back door. Unfortunately, there’s only enough space for three in the room above.” After the Acolytes work out who is going to ascend the shaft, they’ll find the hatch to the room above. The old baron notes that the door above only needs to be unlatched from this side, so he doesn’t necessarily have to be the one to do it, though he is willing to do so. He suggests that whoever opens the door should do so carefully, just in case his old bolt-hole has occupants (which it does). At this point have PCs take a Hard (–20) Perception Test to hear the music the mutants are listening to—that, however, is
-
-113
 
 <!-- page 115 -->
 
@@ -3208,8 +3032,6 @@ The support structures lining the eastern walls of the room have clearly been al
 
 The hatch is only big enough for the Acolytes to enter the room two abreast—if the mutants are not alerted to the Acolytes’ presence, they suffer from the effects of Surprise for the first Round of the fight. There are a number of mutants equal to the number of Acolytes in the party plus four (unless the Acolytes have brought along the arbitrators as backup—in which case increase their numbers proportionately). Note that the mutants all suffer –5 to their Weapon and Ballistic Skills and –5 to their Initiative rolls due to their inebriation.
 
-114
-
 If the Acolytes manage to capture a live prisoner, they will only gain useful information if they succeed with an Intimidate Test. If the mutant prisoner is scared enough, he will say that the group had been given orders to guard this particular base until called upon to assist in a Broken Chains “liberation” operation— although, he has no idea about what was going to be “liberated”. The prisoner knows that there are other hidden bases, but not how to find them. Any surviving mutant will proudly declare that Assod Morirr is his leader, as well as making rambling statements about how the dominion of humanity is at an end upon Sepheris Secundus—though the details of this statement are somewhat hazy about how exactly such a thing is to be accomplished. If questioned about the distortions and impossible geometry of the base, the prisoner will declare that it has “always been this way”. From looking at the mutant’s provisions, there appears to be enough to have sustained the group for about a month. The mutant prisoner does not know much else of any value except how to get out of the base. An astute Acolyte will have noticed at some point that there doesn’t seem to be any means of exiting the cavern. While there are a few twists and turns about the indistinct cavern walls, none of them suggests an opening. When questioned, the mutant indicates that there is a door on one side of the cavern. Walking through it a person will come out in a small alcove about three yards across, situated in the roof of an abandoned deep shaft mine at one of the Harrow’s mid-levels. The mutants have a few cables and some metal pins fashioned into the wall to facilitate coming and going.
 
 A psyker can make a Psyniscience Test to discern the general location of the door, or the exact location if they succeed by two or more degrees of success. Otherwise, the Acolytes will have to fumble about for 1d10 minutes until one of them finds an area of rock where their hand appears to passes straight through it. A successful Routine (+20) Willpower Test will allow an Acolyte to walk through a “solid” wall. A PC that fails the Test cannot go through the wall without gaining 1 Insanity Point. Traversing the wall gives one the sensation of swimming through thick mud or sludge for a few seconds. Acolytes that manage to make it through the wall find that it is exactly as the mutants have said. The small alcove that serves as the base’s porch appears to be an abandoned shaft when observed from the floor of the mine. The sounds of serfs scraping the rock-face in the distance become audible to any character that walks through the wall. It would take Ulbrexis, or someone else familiar with the Harrow, less
@@ -3223,8 +3045,6 @@ Ulbrexis barely recognises his old base. The entirety has been transformed since
 beams if they wish. It takes an Ordinary (+10) Forbidden Lore (Warp) Test to glean any meaning from the intricate glyphs. Any level of success will indicate that the markings are not associated with any of the Chaos powers, only the immaterium itself. The mining operations around the wall have clearly been used to break up the materials utilised in producing the spatial distortion effect. It doesn’t take much of a leap of logic to suspect that the missing metal is somehow being incorporated into the Broken Chains’ new explosive devices, though how or why such technology was brought to Sepheris Secundus in the first place is still a mystery.
 
 Whether they walk all the way back around or quickly traverse their way back to the Harrow via the Broken Chains door, there is nothing else for them to do here.
-
-115
 
 <!-- page 117 -->
 
@@ -3241,8 +3061,6 @@ Acolytes familiar with some of the more unsavoury practices of the Imperium, suc
 Olion was born a mutant and has spent the majority of his life in the Hard Vaults, though his position as a liaison to the outside world has given him a breadth of experience that his otherwise somewhat “sheltered” compatriots lack. Olion also came into his own during the days of “Saint Ulbrexis” who secretly encouraged literacy among both the serfs and the mutant populace of the Harrow. Olion, like many of the denizens of the Hard Vaults, is a devout believer in the God-Emperor and, as unbelievable as it may seem, loyal to the Imperium. Olion puts on a tough front, but he is actually somewhat frightened of outsiders as his experience is that they will hurt or betray mutants without a second thought. This has made him cautious in his dealings with others. Olion has functional clusters of eyes on either side of his face, making him somewhat difficult to look at and near impossible to Surprise.
 
 Olion’s profile can be found on page 128.
-
-116
 
 hunted down and forcefully questioned about their involvement in the Broken Chains’ recent activities. Though he found it difficult to believe, the mutants eventually convinced the Proctor that they were innocent, though several had to die first. The Adeptus Arbites consider the matter ongoing but, without further information, a low priority. Mallier will indicate that they still have their suspicions that some radical elements within the Hard Vaults are aiding the Broken Chains, but no solid evidence. The arbitrators are (politely) unwilling to expend any further resources on dealing with the mutants without new facts coming to light. Their reluctance is also tinged by the simple fact that it takes many difficult and dangerous hours of travel deep into the most hazardous parts of the Harrow’s underway in order to find the series of caverns that serves as the central hub of the Hard Vaults.
 
@@ -3320,15 +3138,11 @@ the PCs accordingly.
 
 Olion will now go into far greater detail in his answers to the Acolytes’ questions. He states that after Ulbrexis was taken, Morirr didn’t reappear for several years, during which time he had apparently taken up with a group of shady mercenary off-worlders. Olion doesn’t know the name “Serrated Query” but showing him a picture of their symbol, the questioning mark that cuts, will get instant recognition from him, “Yes, that is their sigil.” Recently, within the last year, Morirr had a falling out of some kind
 
-117
-
 <!-- page 119 -->
 
 with the mercenaries and apparently betrayed them in some fashion. Apparently, Morirr has taken up an active interest in the occult and begun practicing unnatural rituals that may help explain the mutant’s inability to kill him. Olion states that one of his mates cut Morirr’s arm off in a tunnel fight and a week later, Morirr was seen with his arm intact. Ulbrexis questions the mutant thoroughly on this point, asking several times in different fashion, “Are you sure that it is Assod Morirr?” Olion knows all this because he has managed to place a spy amidst the ranks of the Broken Chains.
 
 Olion is desperately curious about why Ulbrexis has returned and what it portends for the Harrow, as well as the identities of his compatriots. Ulbrexis says that he cannot discuss what his plans are, but tells the mutant that he and the Acolytes, “Have come to stop Morirr.” Olion, who is skilled at reading between the lines, puts it all
-
-118
 
 together, realises what this truly means and turns visibly pale even by the wan light of the single moon as he regards the PCs with his many-globed eyes. He collapses to the ground facing the Acolytes, hands folded together in supplicatory fashion and says, “I know who you are Lords, or at least, what you represent. Please, we are loyal to the Emperor, we stay below as ordered. We only make deals above for supplies and medicines. We will do whatever we can to assist you in stopping the Broken Chains. Have mercy on us.” Thus, the Acolytes may have just found themselves some unexpected allies, which could come in handy very soon. Olion once again emphasizes that a large attack is sure to be coming and will readily agree to pass on anything relevant that he manages to uncover via vox to Ulbrexis. He also notes in an emotional voice, “Your return will bring hope to many who have long lived without it, my Lord Baron.”
 
@@ -3438,11 +3252,9 @@ lyte sits up awake in
 
 a cold sweat.
 
-119
-
 <!-- page 121 -->
 
-120
+
 
 <!-- page 122 -->
 
@@ -3466,8 +3278,6 @@ The fight will continue either until Morirr is absolutely certain that he will n
 
 Successful in setting of his bomb or not, Morirr gazes back towards Ulbrexis in shock and anger as he flees…
 
-121
-
 <!-- page 123 -->
 
 ## The Broken
@@ -3481,8 +3291,6 @@ Successful in setting of his bomb or not, Morirr gazes back towards Ulbrexis in 
 #### Throgel
 
 Throgel is a hulking monster of a mutant, with skin resembling pitted steel. He once was a famed forge worker, famous among his fellow serfs for his ability to withstand incredible amounts of heat. His famous immunity led to him being ordered to investigate a deep mine shaft for rare ores that was too hot for others to navigate. Some property of the mine, or perhaps something that dwelled within it, changed Throgel. Soon after, as he sat working a forge, he caught on fire. The fire didn’t harm him, but it did burn away his clothing and skin, revealing the metal man beneath. He fled to the Hard Vaults, who took him in for a time, but his bitterness eventually led him to accepting an offer from Morirr to enlist with the Broken Chains. Throgel is highly resistant to most forms of damage and virtually immune to heat and fire-based weapons.
-
-122
 
 Assod Morirr, Mutant Cultist Much has been said of Morirr elsewhere. Suffice to say that whatever he once was, Morirr has since become a ruthless psychotic and devout cultist of the warp. The corruption caused by his dark pact and worship of the Chaos Powers has altered his mind to the point that he is no longer certain why he wants to accomplish the destruction of realspace within the Harrow, only that he must do so. His Dark Pact grants him invulnerability to harm of any sort. He suffers no pain and regenerates all Damage. However, the terms of his pact state that he is vulnerable to the blood of the one that first sent him across, meaning Baron Havalir Saerton Ulbrexis. Since Ulbrexis was “executed” without any heirs, Morirr has been convinced for over a decade that there is nothing in the universe that can stop his eventual victory—hence his terror at the appearance of Ulbrexis. Morirr will be convinced that the Acolytes have been sent by his former master to kill him, which will lead to him deciding to proceed with a dire ritual which he has thus far been unwilling to use.
 
@@ -3499,8 +3307,6 @@ Raze knew from an early age that she was special, certainly more special than th
 Scum of the worst sort, the only mutants who still work for Morirr are truly degenerate in mind, body and spirit. They are ruthless killers, many of which sport particularly ghastly, major mutations.
 
 Profiles for all the Broken Chains can be found on page 129.
-
-123
 
 <!-- page 125 -->
 
@@ -3522,8 +3328,6 @@ The Warp Zombies come in all shapes and sizes, reanimated by the foul power of t
 
 The profiles for Warp Zombies can be found on page 130.
 
-124
-
 immediately attempt to kill Ulbrexis the second his identity is confirmed. If the Royal Scourges didn’t participate in the fight with the Broken Chains, then Movern is incensed that he wasn’t informed and will also have a full squad often men. If Movern is aware that the Acolytes are with the Inquisition, he starts by demanding that they hand the former baron over first, followed by gunplay if they refuse. If not, his men simply open up on Ulbrexis after the characters emerge from the mine. They only get in two Rounds of fighting before the surrounding serfs tear the Royal Scourges to pieces. In either case Ulbrexis should survive, though he may be wounded.
 
 The Acolytes will then have to choose what they’re going to do, as they have a lot of options before them. If their relations with the Adeptus Arbites are still good, they can probably force their way through the cheering crowds to return to the op-centre. If not, they may choose to enter the commons, taking their chances with the masses of fanatical serfs. Ironically enough, if they have nowhere else to turn to, they may try to retreat to the Broken Chains’ hidden base. It’s worth noting that if their relations with Ulbrexis haven’t been good, he may decide that the time has come to “lose” the Acolytes at this point. Whatever they choose, they’ll probably have a big discussion about what they wish to do next. Let them— whatever they decide to do, they’re unlikely to get a chance to carry it out.
@@ -3537,8 +3341,6 @@ The Acolytes will then have to choose what they’re going to do, as they have a
 As evening falls on the Harrow, a big commotion stirs the masses of serfs hoping to get a glimpse of Saint Ulbrexis returned from the dead. A lay-priest, a woman named Grisha, accompanied by a number of serfs, comes to Ulbrexis (presumably at the op-centre) seeking an audience with him and declaring that a miracle has occurred. Ulbrexis indicates that he remembers Grisha and asks after her children. After responding, Grisha will drops to the floor before Ulbrexis declaring, “Oh, my Lord Baron, you have returned to us.” He asks what has brought her to him. She declares that a miracle has occurred, a young man who had been dying of a fever was cured when the news of the baron’s return was brought to him. The boy’s mother and the boy are out in the commons waiting for them.
 
 Ulbrexis asks the Acolytes to accompany him as he goes to see the mother and her son. If they seem reluctant, he notes how religious the serfs of Sepheris Secundus are, which requires some response out of him otherwise the situation could become volatile. He also adds that whilst he does remember Grisha as an honest woman, he expects it may be a trap. Presuming one or more Acolytes accompany him, the serfs make way in order for the party to get near to the mother and son. The serf woman is beside herself with joy declaring, “My boy has been healed thanks to the baron’s grace.” She tells her son to thank the saint. In the light of the torches, the teenager looks pale. While his mother hugs him, the young man slowly repeats the name, “Ul… brex… is.” He looks at Ulbrexis and his eyes shimmer green with the twisted light of the warp. With a casual tug, he rips his mother’s head off and gore sprays about the assembled crowd. The boy considers his mother’s cranium for a moment before tossing it aside and advancing towards the former baron. The majority of the serfs in the immediate area begin yelling and trying to flee, while those, that can’t see what’s just happened, hold them in place as they press forward to find out what’s going on. The Acolytes and Ulbrexis will easily blow the stumbling warp-possessed boy apart, as he counts as Surprised for 1d5+1 Rounds. As the corpse hits the ground, the sounds of screaming start erupting through out the Harrow, echoing from the many mine shafts that make up the complex. All of the Acolytes need to make a Frightening (–10) Fear Test as they slowly realise just how much trouble they are in.
-
-125
 
 <!-- page 127 -->
 
@@ -3572,11 +3374,9 @@ Presumably the PCs will want to concentrate their attacks on the Broken Chains. 
 
 Use this time to build to the final climax. Just as the Acolytes realise what they have to do in order to kill Morirr, have the Warp Zombies assault en masse—far too many for the arbitrators to handle. Just as the Broken Chains and the Warp Zombies appear to have won, the Acolytes take that last swing or shot at Morirr…
 
-126
-
 <!-- page 128 -->
 
-127
+
 
 <!-- page 129 -->
 
@@ -3605,8 +3405,6 @@ Finally, figuring out how to destroy Assod Morirr and doing the deed is worth an
 With Ulbrexis wounded and fallen to the ground, Morirr taunts the Acolytes by saying, “Send my regards to your master Eloeholth.” If the Acolytes still haven’t figured it out, the wounded Ulbrexis can help by muttering, “My blood wounds him… use it…” before slipping into unconsciousness.
 
 Morirr, with Ulbrexis unconscious on the floor, believes he is invincible and that none can now harm him. This over confidence
-
-128
 
 should prove his undoing. Whilst the remaining arbitrators take care of the rest of the Warp Zombies, the Acolytes can hopefully put an end to Morirr by coating their weapons and bullets with Ulbrexis’s blood. Since the mutant terrorist believes he cannot be hurt, he makes no attempt to Dodge or Parry, therefore any attacks are likely to take him down.
 
@@ -3678,8 +3476,6 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Climb (S), Common Lore (I
 
 Movement: 3/6/9/18 Wounds: 13 Skills: Climb (S), Common Lore (Local) (Int), Common Lore (Imperial Creed) (Int), Speak Language (Low Gothic) (Int), Survival (Int). Talents: Basic Weapon Training (Primitive), Melee Weapon Training (Primitive).
 
-129
-
 <!-- page 131 -->
 
 Traits: (Mutation) Extra Eyes (Olion gains a +10 to any Perception Tests, or Skills based on Perception (involving sight). In addition, he may re-roll any failed Tests to avoid Surprise. Weapons: Club (1d10+3 I; Primitive). Gear: Tattered clothing.
@@ -3705,8 +3501,6 @@ Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Ciphers (Occult), Common 
 (8)
 
 Movement: 2/4/6/12 Wounds: 18 Skills: Climb (S), Common Lore (Local) (Int), Speak Language (Low Gothic) (Int), Survival (Int). Talents: Berserk Charge, Swift Attack, Furious Assault. Traits: Natural Weapons (Fists), Fear 1 (Disturbing), (Mutation) Steel Skinned (Throgel has 6 Armour Points on all Locations—this protection is doubled against Energy attacks (i.e. AP 12), Unnatural Strength (×2). Weapons: Fists (1d10+8 I; Primitive). Gear: None.
-
-130
 
 #### Raze
 
@@ -3748,8 +3542,6 @@ See page 334 in Dark Heresy for a full list of other possible mutations. Weapons
 
 Movement: 1/2/3/6 Wounds: 18 Skills: None. Talents: Frenzy. Traits: Unnatural Toughness (×2), From Beyond, Fear 2, Dark Sight, Natural Weapons (hands and teeth). Armour: None Weapons: Hand and teeth (1d10+4 I; Primitive). Gear: Rotted and gore-soaked tatters. Special Rule: Walking Dead An animated corpse, propelled into life by dark forces is, as might be imagined, quite difficult to “kill”. These creatures do not need to breathe; they do not tire and are immune to poisons and diseases, as well as, many environmental hazards. They do not suffer the effects of being Stunned or penalties for being injured. In addition, only Critical Wounds suffered to the Head or Body can destroy them— any Damage suffered to an Arm or Leg simply renders that limb useless.
 
-131
-
 <!-- page 133 -->
 
 Ref: Inq/045678499/BI Subject: Verbal Transcript of Pict-Recorded Document Date: 791.M41 Location: Sepheris Secundus, Ore Processing Complex HA96E (locally known as “the Harrow”) Sector: Calixis (Scintillan Sub) Original Transcription: Savant Trokner, Ordo Hereticus, Tyrantine Cabal Holding, Bastion Serpentis, 792.M41 Additional Notes: Savant Essar, Ordo Hereticus, 02.792.M41
@@ -3768,8 +3560,6 @@ VOICE (II): How many did you kill? How many children? [Subject II] wears grey co
 
 **The Heretic Baron of Sepheris Secundus. Baron Havalir Saerton Ulbrexis founded the Broken Chains circa 789.M41 in order to defy the authorities of Sepheris Secundus and advance his heretical democratic agenda. Captured by Adeptus Arbites agents in 792.M41. Executed in 793.M41—see ++EXPURGED++
 
-132
-
 Player Handout 3.1: The Sepheris Secundus Transcript Data Slate
 
 <!-- page 134 -->
@@ -3781,8 +3571,6 @@ Appendix I: The Serrated Query
 •
 
 Appendix II: The Faceless One
-
-133
 
 <!-- page 135 -->
 
@@ -3811,8 +3599,6 @@ T
 hose that search after the Serrated Query’s history do not find a lack of information, but rather an overabundance of conflicting stories ranging from the plausible to the completely outlandish. All stories agree that the group is very, very old with a history that stretches back further than most are prepared to believe. The Inquisition regards three different versions of the Serrated Query’s history as being the most plausible:
 
 The first account holds that the Serrated Query was founded not long after the Horus Heresy, in the turbulent times that followed the internment of the Emperor into the Golden Throne. Supposedly, the success of the Great Crusade grossly cut into the profits of a considerable number of criminal cartels throughout the galaxy. Realising that universal peace was not in their best interests, the various organisations formed an alliance in order to perpetuate uncertain times and steady revenue. The second version states that the Serrated Query was already in existence during the Great
-
-134
 
 ## The Serrated
 
@@ -3848,8 +3634,6 @@ The most dangerous aspect of the Serrated Query is a subtle one: its members’ 
 
 The Calixian Conclave has long been aware of the existence of the Serrated Query within their sector, though there is little they can do about it other than root out one cell at a time as they come to light. Many believe that various cells of the Query in fact serve members of the Inquisition in one capacity or another. Several members of the Tyrantine Cabal, however, have far darker suspicions about the activities of the Serrated Query within Calixis. They believe that the shadowy being known as Eloeholth the Faceless either created or suborned the Serrated Query within Calixis as an extended informationgathering tool in order to further its agenda—an agenda somehow tied to the Tyrant Star. None knows Eloeholth’s whole history, though there are a few who suspect parts of it—then again, like the Query itself, the Faceless seems to have a long history shrouded with lies. The Inquisition deduced the connection, though, because the Serrated Query within the Calixis Sector almost exclusively uses the symbol of the “question mark that cuts” as their own—a symbol also associated with the Faceless One.
 
-135
-
 <!-- page 137 -->
 
 ## Appendix II: TheFaceless One
@@ -3866,8 +3650,6 @@ d. n hundre at an eve es stood t Wayston ount of li ros, my c om Haeth twelve fr
 
 ed ad struggl m that I h ?” I told hi ow many l silent. “H d they fel fellows an ed to his He motion “One previous. ve years ting twel our mee nes since ndred sto ired a hu t last acqu for and a ral of his . Seve I nodded ecenad?” dred carr on a hun for and w e fought You hav hundred? with the to tell ’s difficult hought, it ungest I t d (the yo nly gaspe d one ope iffened an fellows st ke of, the ou spo e oracle y me to th tly. “Guide sked quie me?” he a u wish of hat do yo Eldar). “W Oyranar ision.” es for his v the ston freely give est. I will on my qu help me aid could seer you s , another ended is path is o be it. Th himself. “S d, as if to en nodde e, and th e for a tim studied m and back ellows tonished f t at his as ked abou llaur.” I loo arseer Isti u to the F ill take yo begins. I w an I have tion th ore emo showed m urn gaze ranar’s ret ugh?” Oy it be eno ger. “Will to the ran ng in this nothi n there is is not, the . But if it , human on’t know Eldar. “I d from an ever seen ld be.” hich wou ould do w hat you c universe t
 
-136
-
 <!-- page 138 -->
 
 We trav elled tog ether for t he next e ight mon ths, Oyra nar and I . Our jour ney dese more sp rves ace than this letter affords, for it is a t ale worth the heari ng. Not o nce did O attem yranar pt to tak e the Wa ystones fr om me, though a t first I ha d suspec ted he m on ight. Afte e particu r larly harro wing inc ident in w hich he saved my life, I ask ed him w hy he ha let me d dn’t ie and ta ken the s tones fo r himself. He shoo k his hea d and re plied, “Th your ey are burden, a s you are mine.” A t the en d of our j ourney to gether w e came t lis o a plane ted on no t Imperial map and stepped through a portal d esigned b y the Eld ar to trav the very erse warp itse lf.
@@ -3878,8 +3660,6 @@ I do not know wh ere we w ere trans ported to , though some com ments m y host m
 
 The old s eer laid a hand up on my s houlder a nd gestu red for m e to wa lk with h Oyranar l im. ooked as if he was uncertain whether he shoul d follow o r not. Th e seer spo him as ke to we pass ed by say ing, “You r burden passes t o me. W e will spe ak later.” cau Oyranar ght my e ye and ga ve me th e slightes t of bows as the El dar seer l ed me aw g ay from t arden. W he e passe d through a pair o f incredib ly detail ed staine d glass d oors dep an orn icting ately arm oured Eld ar warrio r grappli ng with a many-te ntacled b east. “As the urmen,” seer whi spered as we pass ed throug h the po rtal. The vaulted c hamber b a eyond he series of ld odd scul ptures cr afted from the bon e-like ma terial tha t the Elda r favour. A centre t the of the ro om, on a slightly r aised dai s, stood a group o f the mo st brightl Elda y garbed r I’ve ev er seen. E ach one was a rio t of shifti ng colour s, with co mplex p atterns th at
 
-137
-
 <!-- page 139 -->
 
 or another. masks of one sort iption and all had defy easy descr
@@ -3889,8 +3669,6 @@ de before to stand at his si motioned for me onto the dais and The seer led me G
 seer and I oupe while the Far eparation by the tr s were spent in pr The next few hour n as Harlequins, avelling folk know he players were tr eth told me that t dined. Anguarin t. I asked if they else on the subjec t would say little ed on my own, bu a fact I’d deduc find his answer e? I think you will y didn’t just tell m I sought, why the knew the name for long years adows and veiled been bound to sh hat you seek has of interest: “W iend. The name wer, my young fr ar. Names have po koning of the Eld even by the rec y to simply tell to do so. Were the n and the power ason to stay hidde you seek has re d minutes later. lip from your min it may very well s f your adversary, you the name o n...” He faltered so easily forgotte , however, are not the Laughing God The masques of w why, now. e last; I think I kno when he said th
 
 he Farseer ar young and old. T atre filled with Eld e drew near, the the As the performanc small amount off the hall, with no our in the centre o ded a place in hon and I were affor oing throughout h a simple tune ech masque began wit irected at me. The curious glances d s the stage. The ame leaping acros single figure that c g the motions of a the hall, followin perience all the ardin, eager to ex Eldar named Deth ung and impatient figure was a yo ws who moved conservative fello by other far more offer, soon joined universe had to ever delves the The youngster for uth’s wild leaping. s, ignoring the yo to stately dance
-
-138
 
 <!-- page 140 -->
 
@@ -3908,8 +3686,6 @@ You hav e your e nemy’s n ame. Use it well.
 
 Post No te: Interr ogator Fe lspar wa s interred in a sm all asylum upon S cintilla in M41 848. . He cont inuously hummed a tune o f unknow n, presum ably xen os origin be and had come in capable o f any oth er meani ngful inte raction. T wo of hi s nurses went insa while te ne nding hi m, one a ttempting to bore out her ear cana l with an industria There l awl. after, his only atte ndants w ere servit ors lackin g auditor y equipm ent until in his death 878.M41 .
 
-139
-
 <!-- page 141 -->
 
 aidin quisitor C To: Lord In intra .642 triple ave 97~d ia meme-w (Scintilla) v ropathica : Guild Ast Carried by l: Path detai 3.M41 : 2.836.81 origin date rge World b—AM Fo , Aurus Su rigin: Ryza O raphur) lcha—Hyd amor—Co ect Gathal elayed: dir (R 1 34.814.M4 on date: 5 06 recepti na Sub 79 ao, Golgen ceived: Xi Re ies erased. ao—all cop tropath Xi Senior As elivered by rsonally d anscript pe mbling. Tr of the Vault Disse s, Keeper s Lexicanu Archmago s Mortarn, ist Etibulu and Archiv Author: Gr quisitor. ou, Lord In h I greet y Omnissia such ame of the eed since In the n en a long time ind . It has be ath, Caidin many a p t us down est has sen even usual requ arkness. S Your un antiquity, lost in d name of e Vaults. A ethren of th fore the br en laid be onds nge has be ixteen sec a challe ve minutes and s ours, twel ty-seven h days, thir eeks, four s, three w ine month years, n turn: wer we re e, this ans your charg ivist accepted oung Arch after we achine God. A y d by the M ght, guide at you sou vered wh ly we disco and ce and fol tfold Seal By chan ked with the Eigh a hold loc ened up search, op ted in the ter, frustra his ew no bet e, but now who kn once had promis rners. He lesser lea ered of to ts unwhisp r datacryp d in siniste ght. searche rth what you sou brought fo is sacrifice er—but h kness forev lost in dar onal shattered, as the pers mind is it is: Eloeholth w ch a name pero and su dead Pros mes from he name co gner , Caidin, t atest desi Prospero e Star Forger. Gre s called th ith, oftime e Silversm Palidius th r Architect self. the Maste yclops him name of utor of the Red C osedly a t e was supp chitects, h gendary ar n for its le orld know n: from a w t to data corruptio st was los over, the re ld we unc d tale cou fragmente ingle badly Only a s rger, the Star Fo nus… of opean Mag at he, Cycl …And s de, pace outsi and the s ed in runes acquaint n, st his visio reams, va rystalline d crafter of c f angles… breaker o his song… sweeping … ps: the Cyclo e one, did hem all sav , surpass t had many rs Magnus …teache g… ng his son ro, sweepi of Prospe ilversmith Palidius, S Eloeholth … ] — Mortarn e, Caidin. issing her ection is m [A large s … he rayal was t tars… bet between s that Lope he Wolves …Came t ch… ision stret id the… v et farther d s charge, y n Magnus’ Cyclopea another. esigns of ch… the d t… one ar n rested no t his visio …ter’s fee rinning nger of…g w the Cha deep…sa face of the looked… …Palidius … lash…duel e’s petty ated by tim te unmitig then…spi engeance back at…V enge. act his rev of Stars en the Forger ut so would atabanks, b decided… quest from my d nd your re rase you a ou. I shall e n do for y that we ca thing else There is no ou. pray for y first I shall
@@ -3918,8 +3694,6 @@ alk, urs must w ou and yo es where y dark plac teps in the your foots or shadow 
 
 sitor. Lord Inqui rchmagos Mortarn, A
 
-140
-
 <!-- page 142 -->
 
-141
+

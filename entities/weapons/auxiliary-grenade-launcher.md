@@ -1,6 +1,6 @@
 ---
-title: "Auxiliary Grenade Launcher Varies with ammunition"
-slug: auxiliary-grenade-launcher-varies-with-ammunition
+title: "Auxiliary Grenade Launcher"
+slug: auxiliary-grenade-launcher
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -11,7 +11,7 @@ sources:
 class: ["n/a"]
 ---
 
-# Auxiliary Grenade Launcher Varies with ammunition
+# Auxiliary Grenade Launcher
 
 ## Stats by game line
 
@@ -22,3 +22,7 @@ class: ["n/a"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- ††† Varies with ammunition (DW Living Errata v1-1, p. 11)

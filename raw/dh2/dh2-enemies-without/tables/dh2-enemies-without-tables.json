@@ -291,8 +291,7 @@
    ],
    "y": 82.0,
    "footnotes": [
-    "† These attributes and additional special qualities are dependent on ammunition type.",
-    "†† Provides 4 AP to the Body and Arm wielding the shield (this is doubled to 8 AP against weapons that cause Energy damage), which"
+    "† These attributes and additional special qualities are dependent on ammunition type."
    ],
    "zone": {
     "x0": 57.5,
@@ -743,7 +742,7 @@
      "cells": {
       "Name": "Rokkit Launcha",
       "Class": "Basic",
-      "Range": "150",
+      "Range": "150m",
       "RoF": "S/–/–",
       "Dam": "2d10+5 X",
       "Pen": "6",
@@ -754,7 +753,10 @@
       "Availability": "Very Rare"
      },
      "section": null,
-     "y": 595.0
+     "y": 595.0,
+     "corrected": {
+      "Range": "150"
+     }
     },
     {
      "cells": {
@@ -1261,7 +1263,7 @@
      "cells": {
       "Name": "Guldaniri Bile Projector",
       "Class": "Basic",
-      "Range": "60",
+      "Range": "60m",
       "RoF": "S/–/–",
       "Dam": "3d10 E",
       "Pen": "–",
@@ -1272,7 +1274,10 @@
       "Availability": "Very Rare"
      },
      "section": null,
-     "y": 475.0
+     "y": 475.0,
+     "corrected": {
+      "Range": "60"
+     }
     },
     {
      "cells": {

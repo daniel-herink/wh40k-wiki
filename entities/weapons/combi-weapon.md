@@ -24,7 +24,3 @@ class: ["Basic"]
 Combi-weapons usually consist of a bolter and another basic weapon with limited ammunition. The secondary weapon has a profile identical to a regular version of that weapon, except its Clip is reduced to 1. The wielder may fire the bolter or the secondary weapon during his Turn, but not both at the same time.
 
 _Source: BC Tome of Blood, p. 37_
-
-## Table notes
-
-- ††Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the combi-weapon’s secondary weapon entry (BC Tome of Blood, p. 38)

@@ -103,8 +103,6 @@ registered in the UK and other countries around the world. This edition publishe
 
 form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 Product Code: RTP7
 
 For more information about the Rogue Trader line, free downloads, answers
@@ -153,8 +151,6 @@ Unknown to the Imperium, a small human population exists on Sabrine. This popula
 
 These humans are Imperial Guard mutineers. The regiment, the 37th Kommitzar (raised on the penal world Kommitzar in the Calixis Sector), was originally an asset gifted to one of Calligos Winterscale’s expeditions. Far from port, the regiment took control of its troop transport vessel, evaded the remaining ships in the expedition, and made for the nearest system. There they found Sabrine. There they crash-landed their transport in the swamps of one of the largest craters, recovering what equipment they could before the vessel sunk into the muck. Although the skeletal frame of the vessel’s upper deck is
 
-3
-
 <!-- page 4 -->
 
 still visible in the swamps, it is infested with mire-zombies and everything aboard has corroded to complete worthlessness.
@@ -172,8 +168,6 @@ The individual who rules the Sanctuary, and by extension the whole planet, style
 King Kommitzar rules the Sanctuary from his court, which occupies a wide wooden platform at the settlement’s peak. Beneath awnings made of woven mire-vines, the King and his concubines lounge, nibbling upon the fruits of the mirelands farmed by his subjects and sipping distilled homebrew rotgut. The king and his harem imagine this existence to be the very height of nobility, as none have ever experienced anything other than a prison cell or the Sanctuary. King Kommitzar is perfectly content to maintain his indolent existence, but every now and then some seemingly trivial matter angers him, and then his people quail before his savage ire. During such periods, the King is wont to make entirely illogical pronouncements, often detrimental to the lives and safety of his subjects.
 
 It is not only the force of the King’s personality and his formidable martial prowess that have kept him in power for so long, though certainly it is a very foolish underling who dares question his word. Around the King’s neck is a glittering jewel. The jewel is in fact a part of the Sabrine Nexus, ripped from its structure by King Kommitzar when he discovered the nexus soon after the mutineers’ planetfall. The jewel has granted the King a degree of latent psychic power, which has
-
-4
 
 granted him the ability to cow the weak-minded. Without the jewel, the despotic rule of King Kommitzar would have been overthrown many years ago.
 
@@ -225,8 +219,6 @@ Profiles for the Mire-Zombies are found at the back fo this supplement.
 
 In this adventure, the Explorers are assailed by putrid mirezombies—the unfortunate victims of the Curse of Sabrine. Just as the odds seem insurmountable, an odd individual intervenes, and the vile creatures are driven off. Nothing, however, is what it seems on the cursed world of Sabrine:
 
-5
-
 <!-- page 6 -->
 
 The thick, stinking mists all about resound with a terrible, low moaning, followed by the sound of dozens of feet splashing clumsily through the shallow waters. The mists make it hard to tell exactly which direction the sounds are coming from, but soon you realise that you are surrounded. Minutes crawl by and the sounds grow closer all the while, until dozens of grey silhouettes resolve themselves through the mists. All about you stands the shambling, rank, decayed forms of walking dead. The eyes of each zombie implore you for mercy, even as their arms reach out to grasp you in a decaying embrace of death!
@@ -254,8 +246,6 @@ burning passion, because Yoke is one of the few
 who is not cowed by the aura given off by the
 
 king’s jewel. Any player can make a Hard
-
-6
 
 (–20) Logic Test to determine that the description of the jewel sounds similar to the one missing from the Nexus.
 
@@ -297,8 +287,6 @@ The profile for King Kommitzar can be found at the end of this supplement. His g
 
 • 25 Achievement Points for obtaining the Jewel from King Kommitzar. • 10 Achievement Points if any members of the Sanctuary can be convinced to work for the Explorers. • –25 Achievement Points if significant military force (such as several companies of troops or more) is used to obtain the Jewel.
 
-7
-
 <!-- page 8 -->
 
 #### Objective 2: Repair the Sabrine Nexus
@@ -312,8 +300,6 @@ Eventually, the Explorers arrive back at the Sabrine Nexus. Before the reading c
 #### Rewards
 
 • 50 Achievement Points for repairing the Sabrine Nexus. • –10 Achievement Points if 10 or more friendly NPCs are lost to mire-zombie attacks. (The crew doesn’t trust a leader who can’t look after them.)
-
-8
 
 #### Objective 3: Conduct the Reading
 
@@ -370,5 +356,3 @@ The mutinous penal legion soldiers have lost most of their equipment and forgott
 35 35 30 30 30 20 40 25 25
 
 Movement: 3/6/9/18 Wounds: 8 Skills: Awareness (Per), Dodge (Ag), Common Lore (Imperium, Underworld) (Int), Concealment (Ag), Silent Move (Ag). Talents: Basic Weapon Training (Las, Primitive, SP), Jaded, Melee Weapon Training (Primitive), Pistol Weapon Training (Las, Primitive, SP). Armour: Old Guard Flak (Torso 4). Weapons: Worn-down lasgun (60m; S/3/–; 1d10+3 E; Pen 0; Clip 30; Reload Full) or compound bow (Basic, 30m; S/–/–; 1d10 R; Pen 0; Clip 1; Reload Half; Accurate, Reliable), and improvised hand weapon (1d5+3 R; Pen 0). Gear: Rotting uniforms and useless tech-bits. Swamp Inhabitants: Mutinous soldiers gain a +20 bonus to Concealment and Silent Move when within the swamps of Sabrine.
-
-9

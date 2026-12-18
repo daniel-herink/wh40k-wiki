@@ -26,3 +26,7 @@ class: ["Exotic", "Exotic 10m"]
 Class: Exotic (Fedrid Razor Disk) The hunters of Fedrid employ an unusual thrown weapon on their expeditions, the razor disk. About the side of a standard dinner plate, the weapon features a sharpened edge all around its outer surface. Numerous holes, made at 45 degree angles, pierce the disk’s surface so that when thrown the air passing through creates a low humming sound, allowing the hunter to follow the disc by sound as it disappears into the dense Fedrid undergrowth.
 
 _Source: DH1 The Inquisitor's Handbook, p. 94_
+
+## Table notes
+
+- † Plus user’s Strength Bonus. (DH1 The Inquisitor's Handbook, p. 96)

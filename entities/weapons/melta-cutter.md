@@ -34,3 +34,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 114_
 Shorter-ranged but more potent than most melta weapons, this is more a tool than a weapon, designed to overcome obstacles rather than slay enemies. Using it as a weapon imposes a –20 penalty on Ballistic Skill Tests. A melta cutter may use any meltagun ammunition.
 
 _Source: RT hostileacquisitions, p. 52_
+
+## Table notes
+
+- † The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range. (DH1 The Inquisitor's Handbook, p. 121)

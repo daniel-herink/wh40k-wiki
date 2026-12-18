@@ -207,7 +207,7 @@ _Source: OW Core Rulebook, p. 206_
 
 ### Table notes
 
-- † Some cybernetic systems are only provided to tech-adepts of the (OW Core Rulebook, p. 205)
+- † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
 ## Bionic Arm
 
@@ -428,10 +428,6 @@ _Source: OW Core Rulebook, p. 207_
 This augmentation covers or replaces most of the skull with layers of plasteel and gel padding to better prevent concussion and other brain injuries. This implant adds +1 Armour point to the Head, and stacks with any worn armour on that location.
 
 _Source: DH2 Core Rulebook, p. 183_
-
-### Table notes
-
-- †Item uses Archeotech special rules for Cost and Availability. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11)
 
 ## Cybernetic Senses
 
@@ -696,7 +692,7 @@ _Source: OW Core Rulebook, p. 208_
 
 ### Table notes
 
-- † Some cybernetic systems are only provided to tech-adepts of the (OW Core Rulebook, p. 205)
+- † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
 ## Mechadendrite
 
@@ -732,7 +728,7 @@ Same text in: RT Core Rulebook p. 151; OW Core Rulebook p. 209.
 
 ### Table notes
 
-- † Some cybernetic systems are only provided to tech-adepts of the (OW Core Rulebook, p. 205)
+- † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
 ## Memorance Implant
 
@@ -837,7 +833,7 @@ _Source: OW Core Rulebook, p. 209_
 
 ### Table notes
 
-- † Some cybernetic systems are only provided to tech-adepts of the (OW Core Rulebook, p. 205)
+- † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
 ## Pain Ward
 
@@ -981,10 +977,6 @@ This dense vat-grown muscle tissue is augmented with flakweave and once implante
 
 _Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11_
 
-### Table notes
-
-- †Item uses Archeotech special rules for Cost and Availability. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 11)
-
 ## Thief 's Light
 
 | Source | Page | Availability |
@@ -1033,7 +1025,7 @@ _Source: RT Core Rulebook, p. 152_
 
 ### Table notes
 
-- † Some cybernetic systems are only provided to tech-adepts of the (OW Core Rulebook, p. 205)
+- † Some cybernetic systems are only provided to tech-tdepts of the (RT Core Rulebook, p. 153)
 
 ## Vitae Supplement
 

@@ -13,8 +13,6 @@ body_font_size: 10.0
 
 ™
 
-1
-
 <!-- page 2 -->
 
 ## Dark Heresy
@@ -73,8 +71,6 @@ A Brain Leaf Thrall, described on page 346, should have the same Strength as the
 
 The Beast of Burden on page 349 should have the Natural Weapon trait, and its bite or hoof damage should be 1d10+6 R or I.
 
-2
-
 <!-- page 3 -->
 
 Flying Creature and Walking Creature on page 349 should not include the word “Special” in their damage descriptions, and both should have the Natural Weapon trait.
@@ -110,8 +106,6 @@ CLERIC (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Common Lore 
 GUARDSMAN (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Drive (Ground Vehicle) (Ag) or Swim (S) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (Primitive) or Pistol Training (Las) Basic Weapon Training (Las) Basic Weapon Training (Primitive) or Basic Weapon Training (SP)
 
 IMPERIAL PSYKER (Page 26) Starting Skills: Speak Language (Low Gothic) (Int) Psyniscience (Per) Invocation (WP) Trade (Merchant) (Fel) or Trade (Soothsayer) (Fel) Literacy (Int) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (SP) or Pistol Training (Las) Psy Rating 1
-
-3
 
 <!-- page 4 -->
 
@@ -160,8 +154,6 @@ Regulator Advances on page 52 should include the Awareness +10 skill at a cost o
 Investigator Advances on page 52 should include the Secret Tongue (Acolyte) +10 skill at a cost of 200 xp.
 
 Arbitrator Advances on page 53 should include the Awareness +20 skill at a cost of 100 xp, and the Common Lore (Underworld) +10 skill at a cost of 100 xp.
-
-4
 
 <!-- page 5 -->
 
@@ -216,8 +208,6 @@ Captain Advances on page 72 should include the Common Lore (Imperial Guard) +20 
 Marksman Advances on page 72 should include the Marksman talent at a cost of 200 xp.
 
 Storm Trooper Advances on page 73 should include the Battle Rage talent at a cost of 100 xp, and the Deflect Shot talent at a cost of 200 xp.
-
-5
 
 <!-- page 6 -->
 
@@ -275,8 +265,6 @@ Electro-Priest Advances on page 90 should include the Forbidden Lore (Adeptus Me
 
 Enginseer Advances on page 91 should include the Security +10 skill at a cost of 100 xp, and the Trade (Armourer) +10 skill at a cost of 100 xp.
 
-6
-
 <!-- page 7 -->
 
 Tech-Priest Advances on page 91 should include the Common Lore (Tech) +20 skill at a cost of 100 xp, the Forbidden Lore (Adeptus Mechanicus) +20 skill at a cost of 100 xp, and the Trade (Armourer) +20 skill at a cost of 100 xp.
@@ -304,8 +292,6 @@ Under Gunslinger on page 116: “…reduce the penalty for fighting with two wea
 The Heightened Senses talent on page 117 should include the addition: “Note that Heightened Senses (Sight) does not add its bonus to Ballistic Skill tests.”
 
 Iron Discipline on page 117 should include the addition: “Iron Discipline can affect a number of targets equal to your Willpower Bonus, who must be under your command. PCs can benefit from Iron Discipline if the character with this Talent is the official group leader.”
-
-7
 
 <!-- page 8 -->
 
@@ -346,8 +332,6 @@ The Extra Grip upgrade on page 141 should include the addition: “You may choos
 The Mono upgrade on page 142 should read “Upgrades: Any primitive close combat weapon.”
 
 The Mono upgrade on page 142 should include the addition “The Mono upgrade can be applied to a power weapon, but it has no effect when the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply.”
-
-8
 
 <!-- page 9 -->
 
@@ -391,8 +375,6 @@ Distort Vision on page 166 should have its description changed to: “With this 
 
 The description of Sense Presence on page 167 should have the following addition inserted between the second and third sentences: “You are aware of the direction of each life-form, but not their exact distance or location. You can distinguish between different sizes (eg. miniscule, puny…enormous, massive) but you cannot determine exact species or race.”
 
-9
-
 <!-- page 10 -->
 
 Touch of Madness on page 168 should have the first sentence of its description replaced with: “You reach into the mind of a target within range and force the target to experience images of utter insanity.”
@@ -428,8 +410,6 @@ The Using Fate Points section on page 185 should include the addition: “A fate
 The Actions section starting on page 190 should include a special note concerning combining semi-auto and full-auto fire with the Scatter quality, which reads “When firing a semi- or fullauto burst at point blank range with a weapon that has the Scatter quality, the extra hits for rate of fire and scatter are worked out separately and both applied. For example, Horatius Kane fires his combat shotgun at Heretic X. Kane is at point-blank range and fires a semi-automatic burst. Kane rolls 01 with his modified Ballistic Skill of 70 (30 BS, +30 for point-blank range, +10 for firing semi-auto) and hits by an amazing six degrees of success. He gets one hit at 70, one hit for semi-automatic at 50, and a third hit for semi-auto at 30 (he does not get a fourth hit at 10, because the combat shotgun’s rate of fire is 3). He would get additional hits for scatter at 50, 30 and 10, for a total of 6 hits on Heretic X, most likely shredding the cultist to bits in the Emperor’s name.”
 
 Suppressing Fire on page 191 should include the addition: “Note that Suppressing Fire is a separate Full Action from Full Auto Burst, and does not benefit from the normal +20 modifier for Full Auto.”
-
-10
 
 <!-- page 11 -->
 
@@ -479,8 +459,6 @@ The Swift Attack talent allows you to make two melee attacks with the same weapo
 
 If you have Swift Attack and Two Weapon Wielder (Melee), you get
 
-11
-
 <!-- page 12 -->
 
 the second attack with only one of your melee weapons, so you will get two attacks with one weapon and a single attack with the other. This is a Full Action.
@@ -508,8 +486,6 @@ If you have the Hip Shooting talent you can make a single attack with a pistol w
 If you have the Hip Shooting and Two Weapon Wielder talents and are armed with two pistols, you may make single attacks with each weapon while also making a Full Move action.
 
 If you make the Charge action, you make a single melee attack at the end of the charge. You cannot gain the benefit of any talents that allow extra attacks when making a charge. © Games Workshop Limited 2009. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Dark Heresy, the foregoing marks’ respective logos, (Knowledge is Power) and all associated marks, from the Warhammer 40,000 universe and Dark Heresy game setting are either ®, TM and/or © Games Workshop Ltd 2000-2009, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners.
-
-12
 
 <!-- page 13 -->
 
@@ -579,8 +555,6 @@ The table of Advances for the Cult of the Red Redemption elite advance package o
 
 The last sentence on page 89 which describes the effect of the Cult of the Red Redemption elite advance package should read: “Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.”
 
-13
-
 <!-- page 14 -->
 
 In the Feral and Feudal Consumables and Services table on page 106, the correct cost for Styger Milk is 75 and the correct cost for a Guide is 15 per standard week.
@@ -630,8 +604,6 @@ The Eviscerator described on page 188 and in the Collected Melee Weapons table o
 The table on page 191 should be named Table 7-4: Holy Ordos Gear, Tools and Ammunition.
 
 The Elohiem Advance Table on page 48 should not have Pure Faith listed as a prerequisite for Silent Move, instead there should be no prerequisite.
-
-14
 
 <!-- page 15 -->
 
@@ -684,5 +656,3 @@ The description of the Toxin Wand on page 184 should have the line which ends �
 The entry for the Mars Pattern Mark III Sunfury Assault Plasma Gun on page 251 should have a range of 80m.
 
 The Flick Bow on page 252 should have a price of 30 Thrones.
-
-15

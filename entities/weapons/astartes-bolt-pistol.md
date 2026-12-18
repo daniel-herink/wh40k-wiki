@@ -22,3 +22,7 @@ class: ["Pistol"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † For additional weapons beyond standard issue (DW Living Errata v1-1, p. 10)

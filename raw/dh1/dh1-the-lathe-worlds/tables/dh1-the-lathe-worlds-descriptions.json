@@ -174,11 +174,28 @@
   {
    "table": 4,
    "row": 2,
-   "name": "Name Core-Gel — Scatter-Caster",
+   "name": "Core-Gel —",
    "kind": "weapon-ranged",
    "table_page": 66,
    "section": "ARGEAR AND EQUIPMENT",
-   "match": null
+   "match": "exact",
+   "page": 66,
+   "heading": "Core-Gel",
+   "text": "Although the more stringent members of the Mechanicus Priesthood consider it heretical, this transparent material is fast becoming a necessary part of the day-to-day operations within the Lathe Worlds. Viscous and highly conductive, core-gel acts as a surrogate for Electoo-inducers and MIU links, giving those who lack these forms of implants access to cogitators and datacrypts. It is most often found on Lathe-Het, where the gel has become almost mandatory to access the older and more decrepit data-crypts with no longer supported interface technologies. A character can use an application of Core-Gel to access machinery that would otherwise require an Electro-Graft or MIU interface, even if he does not possess these implants. Core-Gel decays quickly, and must be cleaned away and reapplied every hour. Each canister of core-gel contains enough for two applications.",
+   "chars": 873
+  },
+  {
+   "table": 4,
+   "row": 3,
+   "name": "Scatter-Caster",
+   "kind": "weapon-ranged",
+   "table_page": 66,
+   "section": "ARGEAR AND EQUIPMENT",
+   "match": "exact",
+   "page": 66,
+   "heading": "Scatter-Caster",
+   "text": "The Scatter-Caster is an exceptionally heretical device, that the Tech-Priests of the Lathe Worlds despise for the way it disrupts their control over servitors and Servo-Skulls. Also known as binary bombs or cant grenades throughout the low echelons of Enginseers, these heavy generators pump out discordant frequencies, lingua technis gibberish, and invalid scrapcode, blanketing a wide area in disruptive white noise that sounds like static to most people, but is unbearable to those of the Mechanicum. A Scatter-Caster has a range of 25 metres, and anyone with Mechanicus Implants suffers a –10 to all Tests whilst they remain within this area. Giving orders to servitors, Servo-Skulls and other familiars becomes next to impossible, imposing a –50 penalty to all Tests to control them. Good Quality scatter-casters have a range of 50 metres, and Best- Quality scatter-casters have a range of 100 metres.",
+   "chars": 907
   },
   {
    "table": 5,
@@ -190,8 +207,8 @@
    "match": "exact",
    "page": 66,
    "heading": "Alatus-Pattern Jump Pack",
-   "text": "Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the '&",
-   "chars": 1019
+   "text": "Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. '&",
+   "chars": 1080
   },
   {
    "table": 5,

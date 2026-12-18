@@ -109,8 +109,6 @@ published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games a
 
 system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without prior permission.
 
-2
-
 Product Code: PIG14
 
 For more information about the Only War line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at
@@ -157,8 +155,6 @@ Binding Contracts, Falling Star, and Shedding Light each include a full adventur
 
 Using all four of these adventures, a GM can create a cohesive event that tells the story of the Fall of Solace. Because these adventures were originally written for use at a convention, each one includes certain notes on the time that should be devoted to given sections. If the GM wishes to run one of these adventures in a typical four to six hour convention timeslot, these notes can be useful; if the GM is not under any time restrictions, however, he should feel free to pace the adventure as he sees fit based on the group and other circumstances.
 
-3
-
 <!-- page 4 -->
 
 ## Salvaging
@@ -182,8 +178,6 @@ should feel free to amend (or ignore) these suggestions
 about time allotment and the pacing of encounters to
 
 best accommodate his particular group and schedule.
-
-4
 
 ## Adventure
 
@@ -227,8 +221,6 @@ The Ardent Crown is on a direct course to strike the hive where the Player Chara
 
 At the same time, a violent riot has erupted within Hive Solace, the twisted denizens of the underhive rising up from the depths as the falling star descends. They see it as an omen—the harbinger of the will of wicked gods.
 
-5
-
 <!-- page 6 -->
 
 ## Gazetteer:
@@ -256,8 +248,6 @@ Oral histories, passed down through the generations,
 say that there were xenos dwelling far beneath the
 
 surface. These tales indicate that the dark things
-
-6
 
 were only banished after the blessed Drusus visited the world and expunged them in the name of the God-Emperor. There are no official records of St. Drusus ever having visited Solace, but the population still reveres him as the man who cleansed their world and liberated them from terror and death at the hands of shadows and nightmares.
 
@@ -293,8 +283,6 @@ Outside of the all-protective enclosures built to house the miners, Solace is li
 
 When people leave the relative safety of the hives, they must contend with a dangerous atmosphere and predators who are far better evolved to deal with the dangerous conditions. Much of the world’s surface is little more than barren rock that offers no shelter from the planet’s scorching daytime heat. As a consequence, travel between the hives most commonly takes place via subterranean tunnels that were adapted to that purpose from the world’s ancient mines.
 
-7
-
 <!-- page 8 -->
 
 ## THE SPINWARD FRONT
@@ -316,8 +304,6 @@ This excess of useful materials has drawn the attention of some less pious and l
 Imperium. At least one Rogue Trader has taken advantage of
 
 this overflow to fill his holds with undocumented supplies.
-
-8
 
 As word spreads of this manufacturing and storage capacity, it is likely that elements from beyond the Imperium might take an interest. This could include both xenos and heretical threats. Just as this wealth of equipment and supplies can contribute in a meaningful way to the war that the Imperium wages, they could also be used against it. While enlistment in the Castus Levy is high, Solace’s defensive plans are not designed for a world as desirable as it has suddenly become. If a wellorganised attack plan were implemented, it could be vulnerable. This would place many extraordinarily useful assets at a level of tremendous risk. Currently, the Calixis Sector can ill afford a loss of this magnitude, but it also lacks the available resources to reallocate for improving the planet’s defences.
 
@@ -351,8 +337,6 @@ Any hit, regardless of whether or not it inflicts Damage, counts as a “tag” 
 
 The trainees (who use the profile for an Imperial Guardsman on page 372 of the Only War Core Rulebook) come in waves often, entering the room 50 metres from the PCs’ position and attempting to make their way through the intervening cover to reach the bunker. The first wave uses the Run Action to approach the PCs at full tilt, only firing once they get within 10 metres. The second is
 
-9
-
 <!-- page 10 -->
 
 more hesitant, advancing and then clinging to a patch of cover 15 metres from the PCs (which provides 3 APs of cover) and firing. The third lays down covering fire and attempts to use its photon flash grenades to blind the PCs, and then it closes the gap as quickly as possible while they are Blinded. Any “tagged” PC can return between waves, hopefully to salve his wounded pride at being shot by a rookie by avenging himself upon the next wave. A GM who requires more waves to fill the allotted time is encouraged to be creative, giving the trainees new tactics suitable for such an exercise.
@@ -373,8 +357,6 @@ Signal the transition with an abrupt and sharp noise. This could come from dropp
 
 You hear and simultaneously feel a cataclysmic bang that seems to stretch on for hours. The floor shakes like a crashing lander, as walls buckle and ceiling tiles avalanche from above. A rent in the floor opens, and you smell the faint odour of Solace’s noxious atmosphere wafting into the room. The lights flicker, and conduits and cables that should be hidden by bulkheads are suddenly visible. Sparks and fluids shower everywhere. When the floor finally stops shaking—or at least seems to slow—it seems uneven, as though the entire level is tilted to the side. Emergency lights have kicked on, granting a surreal contrast of light and shadow as cables and pipes begin to sway in what had been a secure environment until moments earlier. Emergency klaxons blare intermittently as they gain and lose power.
 
-10
-
 Have each of the Player Characters make a Difficult (–10) Strength or Agility Test. If he succeeds, the character manages to avoid all of the falling debris and keep his feet without issue. A character who fails loses balance and is hurled to the ground, suffering 1 Wound (ignoring Armour and Toughness bonus). Any character who suffers four or more Degrees of Failure on the Test also suffers some form of narrative complication. These are subject to Game Master discretion, but could involve having portions of their wargear lost or damaged, suffering 1 Level of Fatigue, misplacing their much-needed lho-sticks in the confusion, or suffering some other unpleasant but not debilitating setback. Miraculously, the PCs’ other weaponry in the storage locker survives, and they can retrieve it without a Test.
 
 No matter how poorly the Player Characters fare, the recruits suffer an uglier fate. Where the PCs were positioned in a relatively stable place, the recruits were running all out. When the flooring tilted and shifted, many of them took serious tumbles. Further, much of the obstacle course completely collapsed. Obstacles that were poorly secured have been hurled about the large room. Mud and water traps have made the floor dangerously slippery. Razor wire is now dangling in far more treacherous and unexpected places. Between the poor lighting, tilted flooring, and the treacherous conditions, simply moving around is a challenge. Unless the Guardsmen are equipped to deal with low-light conditions, keep those in mind when assigning Test difficulties for the remainder of the scene.
@@ -392,8 +374,6 @@ The Guardsmen have basic survival gear and the vox, which represents the only co
 Give the Player Characters a few moments to take the initiative on this situation. There are clearly other wounded members of their regiment as well as many wounded recruits. Set the scene and give the Guardsmen a chance to act upon it. If they demonstrate a clear recognition of their duty and responsibility, they may begin to aid the helpless. Alternatively, they might begin to try and search out the cause of the problem. If they start to try and help the wounded, give this a bit to play out. This is a great opportunity for the Player Characters to roleplay a vignette that gives them the opportunity for compassion. Depending upon the Game Master’s judgement, this could also involve dispatching the Emperor’s Mercy to some of the more seriously injured.
 
 If the Player Characters show little initiative or are more focused on their own survival than helping others, then just permit this scene to play out briefly. If they are more concerned with the desperate conditions of others, give this up to twenty minutes, accompanying it with descriptions of the badly wounded and the disastrous conditions. When the characters seem ready to proceed or the available time has passed, proceed to Security (see page 12).
-
-11
 
 <!-- page 12 -->
 
@@ -416,8 +396,6 @@ then have another make a Routine (+20) Tech-Use Test
 to set up a working barricade. Simple description can
 
 enable the Guardsmen to quickly restore some degree of
-
-12
 
 discipline and establish order among the hive’s inhabitants— at least those who are nearby. Alternatively, sifting through the rubble, issuing orders to the green recruits, and calming the panicked residents is a terrific opportunity for good roleplaying. If the PCs have an Operator amidst their number, the GM might wish to offer the squad the opportunity to salvage the one functional Chimera APC trapped in the rubble near them. Freeing it requires a Challenging (+0) Tech-Use Test or another appropriate Test. Though there is little room to manoeuvre, having the APC can prove a great boon once the assault begins.
 
@@ -453,8 +431,6 @@ The journey to the vast ship is not an easy one. If the Player Characters have r
 
 Entering the broken Imperial cruiser is surprisingly easy. Its outer hull was shattered in the collision that devastated Hive Solace. One important caveat is that the kilometre-long vessel is wedged at an angle relative to the Hive. The portions of it that survived the impact are not level. Fortunately, the vessel’s artificial gravity mechanisms are functioning well enough to counter this problem for everyone inside of the ruined ship. The craft—interior signs indicate it was the Ardent Crown— looks decrepit and neglected. First impressions suggest that it has been centuries since anyone travelled these corridors. Its layout seems fairly unremarkable for such a vessel. All of the characters have a sufficiently solid idea of how to reach the engine room, based upon their previous journeys aboard such craft. Unfortunately, their Chimera cannot pass into the corridors (if they have brought it along), and they must leave it behind once they enter the Ardent Crown.
 
-13
-
 <!-- page 14 -->
 
 The requisite bad news is that the vessel is not abandoned. In fact, it is inhabited by a significant number of Tyranids. Give the Player Characters a few minutes to devise a plan for entering and exploring the vessel. Once they have entered it, play up the lack of functioning power, the stale and musty smell to the air, and the general state of corrosion and neglect.
@@ -462,8 +438,6 @@ The requisite bad news is that the vessel is not abandoned. In fact, it is inhab
 After a few minutes of passing through corridors, the unit moves into a larger, more open area. This was once one of the craft’s countless massive cargo holds. It is littered with the remains of thousands of storage containers, many stacked several metres high, though there are vast open areas without cover as well. After they enter, have all of the characters make a Challenging (+0) Opposed Awareness Test. Remember to apply penalties for the limited lighting conditions as appropriate. If they succeed, the PCs detect a lurking swarm of twenty Termagants led by a Tyranid Warrior (see pages 17–18), who move in to assault the Guardsmen. They have been hiding among the storage containers, listening for the humans to come closer.
 
 If the Guardsmen survive that conflict, their journey through the vessel runs into another snag before reaching the engine room. A swarm of five Genestealers (see page 17) detects the Guardsmen travelling through the corridors. They also attempt to use stealth, dim lighting, and their ability to travel along the ceiling and in ventilation shafts to surprise the Guardsmen. If the Guardsmen dispatch them too easily, another group of five Genestealers attacks them in the aftermath of the first encounter.
-
-14
 
 Finally, any survivors who reach the engine room can attempt the ritual to shut down the plasma engines. This is a complicated process that requires some familiarity with the massive systems. Performing the shutdown requires success on a Hard (–20) Extended Tech-Use Test. The Player Characters must accrue a total of six Degrees of Success, and each Test takes five minutes to complete. If the characters suffer twelve Degrees of Failure prior to reaching the goal, the engines instead detonate dramatically, destroying the vessel and the hive. Every fifteen minutes that the characters struggle with the engines, a swarm of five Genestealers or a lone Tyranid Warrior (see page 17) arrives to try to consume the squad.
 
@@ -521,8 +495,6 @@ If the PCs manage to save Solace, they are honoured by Colonel Arkat with an hei
 | **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Traitor’s Penance | Basic | 120m | S/–/3 | 1d10+3 E | 0 | 20 | Half | Accurate, Proven (6) |  | Near Unique |
 
-15
-
 <!-- page 16 -->
 
 ## NPC Enemies
@@ -560,8 +532,6 @@ A Tyranid creature with this Trait is a node from which the controlling and unif
 The creature is a species of Tyranid; the all-consuming alien race ruled by the will of the Hive Mind that links and controls all Tyranids. Tyranids are immune to all of the effects of the following: Pinning, mind-affecting Psychic Powers, Warpbased powers that affect the mind, cold, heat, diseases, and poisons, including the effects of weapons with the Toxic Quality. Living Ammunition (New Weapon Quality)
 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. Weapons with this Quality have no Clip value (it is considered to be infinite), do not need to be Reloaded, and never Jam.
-
-16
 
 <!-- page 17 -->
 
@@ -617,8 +587,6 @@ Clip —; Reload
 
 —; Living Ammunition, Tearing).
 
-17
-
 <!-- page 18 -->
 
 Squad D esignat ion:
@@ -630,8 +598,6 @@ Regime nt Name : Cadia n 99th
 Informa tion:
 
 Name Status Demean our Cause of Dea th
-
-18
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 

@@ -113,8 +113,6 @@ in the UK and other countries around the world. This edition published under lic
 
 form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-58994-779-5 Product Code: DW02 Print ID: 821AUG10
 
 Printed in China
@@ -143,8 +141,6 @@ to rule queries, or just to pass on greetings, visit us online at
 
 • t
 
-3
-
 <!-- page 4 -->
 
 ## Shadow of
@@ -162,8 +158,6 @@ ss explores what unfathomed forces may have cursed the planet, and raises questi
 ## The TruTh oF BaraBan
 
 The true nature of Baraban’s apparitions is not rooted in spirits, but in the mind. Long before its region of space was dubbed the Canis Salient, in the height of the Jericho Sector’s glory, the planet was a prosperous centre of agriculture and learning. Its fate was not dissimilar to many of the sector’s other worlds: an malevolent unknown enemy destroyed the population with dark, forbidden technology.
-
-4
 
 Perhaps intending to preserve the planet’s ecosystem for their own use, the enemy planted Delirium Trellises to infect the population with visions of death and insanity. The tormented inhabitants tore one another apart, becoming just one more casualty of the Age of Shadow. While the Trellises’ potency diminished over the millennia, they still taint Baraban with echoes of madness that manifest in the planet’s infamous visions.
 
@@ -223,8 +217,6 @@ could not handle the inundation of images they processed over the last few days.
 
 Inquisitor Quist (see the NPC Profiles on pages 24-28) sits at the central command dais. As the Killteam arrives, read or paraphrase the following:
 
-5
-
 <!-- page 6 -->
 
 Inquisitor Quist lifts her haggard gaze from a sprawl of handinked maps as you approach. Her weary posture suggests that force of will alone allows her to stand as she nods a respectful greeting to you all. “Forgive us for taking over your surveillance theatre. A few days ago we received a strange report from the Canis Salient.” She pauses to survey the room’s kaleidoscope of screens, which do indeed flicker through a preponderance of the Tau forces and their sympathisers which dominate the Canis Salient. “The account describes ‘a hail of dark daggers’ that fell in the middle of a battle. The local Imperial Guard tried to send us a sample of one, but the box arrived empty .Of even more significance, however, is that the Omega Vault revealed another sub-chamber immediately after this report was uploaded to the Fortress’s central cogitator.”
@@ -246,8 +238,6 @@ Inquisitor Quist answers any questions the Kill-team has to the best of her abil
 Most Kill-Teams operate under a single Watch Captain, but that does not mean he should always initiate their Mission. A briefing presents the opportunity to introduce NPC’s outside the normal circles of the Deathwatch. Good information is often in short supply in the Imperium, but Battle-Brothers are among the elite few trusted with more or less full access to whatever is known. Brother Space Marines, military officers, adepts, and many other personages may come to together to arm the Kill-team with the most accurate intelligence possible.
 
 Additionally, the briefing is usually the players’ first glimpse of the Mission, setting the tone of what is to come. The firsthand account of a planet’s devastation from a haggard survivor sets very different expectations from a military overview of troop deployments in the same battle zone. The authority who actually requested the Mission also presents possibilities for intrigue. Does the authority seem to be holding something back? Is their Watch Captain pleased about this Mission? Why is this Mission important enough to warrant Deathwatch attention in the first place? A savvy GM can use even the traditional kick off of a Mission to convey more than just the Objectives, should he so choose.
-
-6
 
 <!-- page 7 -->
 
@@ -283,8 +273,6 @@ The journey passes uneventfully, but provides the Killteam time for any strategi
 
 The war-torn Jericho Reach needs the Spear of Fury far too greatly for it to idle waiting in orbit. Jaresh gives the Killteam a vox beacon to signal when they are ready for retrieval. Brother Dane pilots the Battle-Brothers to Epsilon Outpost 420 in a Thunderhawk. He has explicit orders to drop them and return so his ship can depart. Once they are set down and any immediate trouble in their landing zone cleared, it would take extremely strong persuasion to convince him to anything except return to the Spear.
 
-7
-
 <!-- page 8 -->
 
 ## Baraban
@@ -306,8 +294,6 @@ Through the obscuring web of branches and dead leaves, the Battle-Brothers can g
 Brother Dane follows their direction if they choose to participate in the battle below, but is unable to bring the Thunderhawk lower than 15 metres because of the dense forest. If they bring the gunship’s weapons to bear, it provides a decisive advantage in firepower, but creates a large degree of collateral damage. The Kroot and Guardsmen ranks intertwine as the lanky aliens attack with pulse charges and the wicked blades of their rifles. The close combat and the obscuring tree canopy make firing into the melee (with the ship’s guns or from its deck) Very Hard (–30). Any misses or Blast weapons are sure to catch a few Guardsmen.
 
 Fortunately for those without jump packs, the ship’s storage lockers contain a stash of single-use Astartes grav chutes that can be equipped in a Round. Alternatively, a particularly
-
-8
 
 eager or nimble Battle-Brother can attempt to jump directly onto one of the massive tree trunks with a Challenging (+0) Agility or Acrobatics Test. Failure by one degree or less indicates that he successfully landed on a branch, but it could not support his power-armoured bulk. Tumbling through the cracking foliage counts as a fall of only 3 metres (see page 261 in the Deathwatch Rulebook), while a greater failure causes Damage from the full 15 metres.
 
@@ -345,8 +331,6 @@ intervention. Even if the Battle-Brothers didn’t fight the Kroot, he remains c
 
 “We’d been pushing back a sky full of Stingwings all morning. We were making progress, but that doesn’t count for much here. We’ve had more skirmishes than I can count turn on us when the ghosts come out. So I deliberately forced the line towards the glade. There’s something about that place seems the ghosts don’t seem to like. Keeps them away. We thought we had the enemy routed, but then this Hammerhead burst out of the trees. We were still firing up at the Stingwings and it opened up on us with an ion cannon. And then—then that’s when it happened. For just a second instead of sky there was this black wall, and I could see something moving in it. All these black spikes rained down on us; just the memory of them makes my skin crawl. Then it disappeared. It must have spooked the enemy too, because I’ve never seen Vespid retreat so fast and so suddenly.”
 
-9
-
 <!-- page 10 -->
 
 He can immediately direct them to the location. The shadow stands only a few kilometres from the Outpost, and the spot is remarkable not just for the unusual terrain feature, but as a place of sanctuary—not from death, but from madness.
@@ -360,8 +344,6 @@ The Kill-team’s briefing was accurate about enemy activity: a Tau force has la
 Despite its mysterious past and unending forests, Baraban is first and foremost a warzone. In addition to possible trouble from the Tau, the GM may wish to use one or more of the following encounters to emphasise the dangerous and exotic surroundings as the Killteam travels the planet:
 
 • Hungry for Death: The Kill-team encounters the aftermath of another—even more massive— battle between Kroot and Imperial Guard forces. Hundreds of corpses from both sides litter the forest floor, but the birdlike aliens appear to have won by ever so small a small margin. However, the dozen victors quickly abandon their meal of human flesh to awkwardly turn the heavy weapons of a Leman Russ or Hellhound tank against the encroachers. • Scorched Earth: The Kill-team encounters an expansive radius of ash and blackened, dead trees. Bones crunch beneath their boot treads as they cross through this war scar. Unbeknownst to the Battle-Brothers, this marks an enemy-controlled zone. A mass of sentry Gun Drones (found on page 367 of the Deathwatch Rulebook) rise out of the ashes to defend the perimeter. • Legacy of Madness: The Delirium could strike anyone, at any time. The GM should feel free to throw in additional Delirium Tests (See the Delirium sidebar) of varying Difficulties whenever he deems appropriate. • Fallen to Ruin: The Battle-Brothers find a maze of rubble, and fragments of human statues tangled in the roots of giant trees. GM’s who favour occasional comic relief might have a mass of small, angry rodents leap from their den in the ruins and tenaciously dog the Kill-team, scrabbling at their power armour with tiny teeth and fangs.
-
-10
 
 the thoughtless, hungry biomorph tide as the greater threat. If humanity deserved indoctrination, they should embrace an ally who could unite with them against that evil. Shas’El Keyl arrived on Baraban believing that the gue’la were testing a new weapon. However, he has since come to understand that he has found a technology that may be turned against them.
 
@@ -413,8 +395,6 @@ Thunderhawk †† Gunship
 
 † The Land Speeder Storm is largely open. It covers the legs of the driver and gunner. Whether it affords any cover to the 4 passengers depends on their position and angle in the extended rear section. †† See page 23 for the profiles of the Thunderhawk weapons.
 
-11
-
 <!-- page 12 -->
 
 Table 1-2: Distance Between Important Baraban Locations
@@ -434,8 +414,6 @@ The mind of a Space Marine is laced with the history of his Chapter, and indeed 
 While not necessarily sorcerous, the technology behind the Delirium Trellises involves at least a small amount of immaterium manipulation. Its effect on the warp-removed Tau is therefore diminished, but not absent. Tau receive +10 to resist the Delirium. Any who fail to resist do not experience fear, but rather the pleasant delusion of having achieved their driving goal: universal acceptance of the Tau’va, the Greater Good. A Tau so afflicted treats anyone he encounters as a trusted member of the Tau empire (since in his mind all races are now one with them). This is not to say that his perception of an individual cannot be altered by that person’s words or deeds (particularly hostile ones), only that he assumes all people, including humans and Space Marines, follow the Greater Good until given reason to doubt. rETurn To ThE wilds
 
 The Kroot are not so far removed from the savage world and mindset in which the Tau found them. Kroot under the delirium revert to a savage and animalistic state. All other life forms become simply a source of food in their eyes. The Greater Good and the Tau Empire are no longer even a distant memory in this feral state.
-
-12
 
 <!-- page 13 -->
 
@@ -469,15 +447,11 @@ A Space Wolf may hear the call of his lupine pack in the distance, or perceive h
 
 After they determine the approximate locations of the other Delirium Trellises, the Kill-team can deal with them in any order (although some paths are more efficient than others). The table below gives distances between each of the relevant locations, and travel time at the Land Speeder’s maximum cruising velocity. The GM should slightly expand the series of events at whichever location is visited last, as described in the Final Conflict section.
 
-13
-
 <!-- page 14 -->
 
 #### ThE FisT oF ThE EmPEror
 
 The Kill-team may choose a course of action that requires translators, manpower and/or equipment from the Imperial Guard stationed on the planet. There are four large installations of the Imperial military on Baraban. Epsilon Garrison on the northeast continent is the closest installation to where the Kill-team lands, as Outpost 420 is one of its satellites. Morale is low since the disappearance of General Caroses, and Colonel Afton has his hands full trying to restore order. He is receptive to any requests that do not overly tax his time and resources, just to get the Kill-team out of his thinning hair. Fort Avernus is also on the northeast continent, albeit its most southern peninsula. Its powerful las emplacements and easily defended position make it the most secure installation. From here, Lord General Sarenus commands the overall struggle for Baraban. He is an even-tempered veteran who has worked with enough Space Marines in his long career to no longer be intimidated by them. However, he does understand the strategic value of unravelling the planet’s ghosts. Fort Dorn is a battered foothold on the enemy-dominated southeast continent. Waves of enemy forces almost never stop assailing the underground installation. Thousands of soldiers no longer mentally fit for the front labour in its lower levels to repel and repair constant tunnelling by the Vespids. General Kire is more than a little touched by the planet himself, and has trouble distinguishing his living troops from apparitions of the dead ones.
-
-14
 
 Faithspyre Station is the smallest of the four major installations. Built into the side of one of the range’s tallest mountain, it overlooks hundreds of kilometres of the western continent. Much of the interior is given over to docking platforms and vehicle bays, as the majority of space traffic lands here due to the lower density of combat on the this continent. Faithspyre also sees the fastest turnover in command, due in no small part to the hub’s easy access to off-world channels for requesting re-assignment. Its current authority is Captain Martex of the Imperial Navy.
 
@@ -523,8 +497,6 @@ If any of the Kill-team decides to take a closer look at the detritus, a Challen
 
 One particular patch of ground is thick with the alien exoskeletons, like the piles of dead insects that might pour from a poisoned pest hive. If the Battle-Brothers sift through this mound of rough wings and chitin, beneath it they find a sunken pit containing a heavily secured metal locker.
 
-15
-
 <!-- page 16 -->
 
 Opening the locker requires a Routine (+10) Security Test. Inside lies a stock of the crystals unique to the Vespid homeworld. These crystals power the Vespids’ signature weapons, modulated to the proper energy frequencies by their wings. The Delirium creates a fatal cycle of attraction to the energised mineral in Vespid. They swarm the crystals, beating their wings at unnatural frequencies that create a low, sustained energy field. The field and its ultrasonic signature is like drug, drawing the Vespid closer while poisoning their bodies with its emissions.
@@ -542,8 +514,6 @@ The area holding the Delirium Trellis is similar to the rest of the continent. T
 t
 
 Although the Delirium Trellises do not affect alien races in the same way as humans, the unfortunate repercussions of exposure cannot be denied. Across Baraban, many Kroot have regressed to a feral mentality under the planet’s malign influence. Forgetting their alliance with the Tau Empire, these victims of the Delirium live in isolated nests in the dense forests. They seem like little more than animals now, although they have evolved a deadly hunting style suited to their arboreal nature.
-
-16
 
 S
 
@@ -589,8 +559,6 @@ We may be the last survivors of this planet. Others live, but they are naught mo
 
 Even though I doubt these words will ever be found, I feel compelled to lay down some memory of the home that was. Perhaps it is my own need to occupy my mind, lest loneliness and loss do to it what the enemy’s horrible weapon could not. I should also leave warning about these cursed fiends, for their darkness will surely return to
 
-17
-
 <!-- page 18 -->
 
 ## The Western
@@ -606,8 +574,6 @@ t
 The deserter company spends most of their time inside the mountain, but cooking, recharging las power packs, heating stones for warmth, and other task requiring fire must all be performed outside to avoid flooding the tunnels with smoke. Fires of various sizes burn in the cleared circle. Smaller blazes flicker in upturned helmets and small troughs dug in the frozen ground, while the largest fire—used to roast animal carcasses—roars in the remains of an Imperial Sentinel cockpit. A dozen men mill in this area. Their military flak is still visible beneath a patchwork of animal skins and furs.
 
 The saner members of the company are easy to spot as they are the ones who quickly retreat into the cave network at the sight of the Kill-team. Two of the men simply stay where they are, gutting the las-riddled corpses of mountain rams. A trio of the most far-gone guards, however, leap up and launched a crazed (and almost certainly suicidal) assault on the Battle-Brothers. The profile for Imperial Guardsmen can be found on page 376 of the Deathwatch rulebook.
-
-18
 
 The two remaining men react little to whatever transpires with their fellows and the Kill-team. Their own minds have conjured far stranger visions since they came to Baraban. In fact, if the Battle-Brothers attempt to speak with the men, it requires deft persuasion to convince them that they are not just more of the planet’s ghosts. Either through roleplaying or Interaction Tests, the Kill-team may convince the remaining soldiers to answer questions about who they are or what lies in the caves beyond. The men raise no objection if the Angels of Death go past them into the mountain.
 
@@ -641,8 +607,6 @@ Modify the Guardsman profile as follows for Samsael Orlos: add an empty bolt pis
 
 • Orlos is a strong believer in the divinity of the Emperor’s Chosen. As long as their message supports his delusion that he is meant to lead the deserters to a better place, he is receptive to what they have to say. • If hostilities erupt, the Guardsmen form one or more Hordes totalling a Magnitude of 40. • Intimidation is less effective with the deserters than other forms of persuasion due to their volatile psyches. If a Battle-Brother makes a successful Intimidation Test against the deserters, half of them back down. However, the other half immediately attack (with a total Magnitude of 20 instead of 40).
 
-19
-
 <!-- page 20 -->
 
 ## The Final
@@ -666,8 +630,6 @@ Regardless of his location, the Tau is affected by the Delirium and regards the 
 “Thank you Kai’El. I am most fortunate that you found me. However, I must ask for your aid again. I had not intended to be gone this long. An important gue’la General waits there for us to show him the wisdom of the Greater Good. It won’t be long before the others of my caste assume me lost to this strange backwater of strife and depart with him. I believe I will make a much faster and safer return in your company. Will you escort me back?”
 
 The Tau base sits in a lowland basin, its circular structure panelled in smooth, white shielding. The tree line has been cleared for 100 metres in all directions, making anyone who approaches visible and an easy target. Eight recessed oblongs ring the building at even intervals, evidencing retractable support weapons. Two railguns cover each of the four entrances. A squad of Fire Warriors (see page 368 of the Deathwatch Rulebook) also patrols the circumference of the base.
-
-20
 
 As Kor’Ui Arsheth (assuming he is with them) leads the Battle-Brothers down the gently sloping valley walls, they have a clear view of the activity below. The base is 40 metres high and topped with a flat landing pad for spacecraft. As the Battle- Brothers approach, an Orca dropship sits atop the structure, and two Fire Warriors escort a man in Imperial military dress towards it. Anyone who uses vision magnification to get a better look at the exchange sees that the General’s expression is stubborn, but fearful.
 
@@ -713,8 +675,6 @@ Covered Facings
 
 Front: 1 Front: 2 Front: 6 Front: 1
 
-21
-
 <!-- page 22 -->
 
 Table 1-4: Off-Screen Operations
@@ -742,8 +702,6 @@ Table 1-4: Off-Screen Operations
 Once their long-range vox beacon is activated, The Spear of Fury takes a day or two to return from its own battles to retrieve the Kill-team. Space Marines are not known for sitting idle, and the Battle-Brothers are likely to want to use this time to further the war effort. The GM should give them an opportunity to outline the particular battles or activities the team intends to participate in, provided they stay as a unit so that whenever the Spear does arrive they can be speedily extracted. Use the provided rules for Off-Screen Operations to summarise these events.
 
 Inquisitor Quist meets with the Battle-Brothers upon their return. She listens to their debrief and identifies the devices as Delirium Trellises if they have not already done so. She also fills them in with what she knows of the Trellises (as detailed in the beginning of the adventure). She is exceptionally pleased if they have managed to bring back a sample for study, but issues general commendations as long as the technology did not fall into the Tau’s hands. Quist exhibits mild interest in the feral Kroot and the Tau, but little concern for the fate of the Imperial Guard regiments on the planet no matter the choices the Kill-team made.
-
-22
 
 Catastrophic: The involved characters nearly die, jeopardise the Mission, or otherwise make a complete mockery of themselves. Subtract 1 Renown from the overall Mission Rewards.
 
@@ -803,8 +761,6 @@ Lascannons (2): (300m, S/–/–, 6d10+10 E, Pen 10, Clip 40, Reload 2Full) Turb
 
 Movement: 4/8/16/32 Wounds: 15 Skills: Acrobatics (Ag), Awareness (Per), Dodge (Ag) +10, Speak Language (Tau, Vespid) (Int), Survival (Int) Talents: Basic Weapon Training (SP, Primitive), Lightning Reflexes, Melee Weapon Training (Primitive), Traits: Flyer (10), Improved Natural Weapon (Claws), Unnatural Toughness (x2). Armour Natural Chitin Armour (3 AP in all Locations) † Weapons: Neutron Blaster (45m; S/2/–; 2d10+3 E; Pen 6; Clip 24; Reload Full), claws (1d10+3 R) Gear: Communion helm (includes vox) † A neutron blaster only functions when used by a Vespid
 
-23
-
 <!-- page 24 -->
 
 ## Appendix T
@@ -818,8 +774,6 @@ he Non-Player Characters (NPCs) presented in this section represent a selection 
 –Watch Captain Tarran Cearr
 
 Like many Storm Wardens, Tarran is regarded equally as exceptionally brave or dangerously reckless depending on who gives the opinion. His shaved head is a canvas of tattoos in the patterns common on Sacris. Each intricate knotwork tells the story of a great battle—to anyone who can interpret the symbols of his native tribe. Cearr is an outgoing man whose brand of camaraderie involves scathing wit that spares no one, and he has challenged nearly every Battle-Brother
-
-24
 
 on Erioch to a friendly duel at least once. The exception to his good nature is Watch Captain Servais. The two have conflicted time and again on matters of strategy, philosophy, and personality. The diametric opposition of their approaches to combat has been a wedge between the two ever since the Raven Guard warrior arrived.
 
@@ -883,15 +837,11 @@ from their Missions far less laborious.
 
 This Iron Priest has been the Forge Master of Erioch since his predecessor answered a summons to serve the Achilus Crusade a decade ago. While the influence of Greyweaver’s time in the unorthodox halls of the Deathwatch shows in his servoharness and other small deviations from the traditions of the Isles of Iron, he is not nearly close enough to the teaching of Mars as many of the Techmarines who serve under him wish. The Iron Priest has adorned most of the Fortress’s major workshops with icons of the Iron Wolf, and rivers of molten metal flow through his domain deep in the heart of Erioch. He is notoriously intolerant of other Chapter’s brands of tech-craft, but his efficacy in conjuring the tools of war is so great that no one has yet been able to oust him. His fervent hatred of alien technology puts him at frequent odds with the Crucible Resolviate and Inquisitor Quist. Every piece of xenotech adopted into the Deathwatch arsenal since his arrival has been so grudgingly.
 
-25
-
 <!-- page 26 -->
 
 #### advEnTurE sEEds
 
 • It is a bitter moment of loss on Erioch. A Kill-team of five Battle-Brothers equipped in terminator armour recently died terrible deaths on Castobel. Their failure to halt the latest assault on one of the planet’s standing hives and the loss of an entire team is a grave blow. Its magnitude is heightened by an accusation that the machine spirits of their armour betrayed them. The Battle-Brothers must both complete their fallen brethren’s Mission, and recover evidence from the wreckage of whether the Forge Master failed in his calling. Greyweaver is not a popular man; he has many enemies who may have conspired against him. • The apostate tech-magi of Samech have unleashed a new weapon in their corrupt arsenal: a warship that requires no crew. It is controlled by intricate cogitators and the sacrifice of thousands of souls to its hunger. The Thunder’s Word managed to down this blasphemous creation above the planet Ries. However, the ship’s engine core survived its crash through the atmosphere and festers on the frontier world. The Forge Master himself accompanies the Kill-team to see this sacrilegious tech-daemon put to rest. Unfortunately, the natives found it first, and many take to worshipping the newly fallen god.
-
-26
 
 ## waTCh CaPTain servais
 
@@ -961,8 +911,6 @@ In truth, Lan is quite tired of his position, though he masks it well. He had co
 
 • One of Lan’s explorer teams that ranged far from the war lines recently returned to him with news from the Orpheus Salient: the Hive Fleet bears down on a new planetary target. The small colony could be easily evacuated and perhaps a trap laid for the oncoming horde. Lan cannot report this to the Crusade as it would raise too many questions, so he informs the Deathwatch. Furthermore, he insists on accompanying the Kill-team as one of his own is still on the planet. • After a series of devastating losses in the Canis Salient, morale is perilously low. The stagnant war aboard the Execution Eternal has become symbolic of the entire Salient’s struggle. The Crusade sends Lan to request the Deathwatch’s aide in bringing that struggle to a decisive conclusion. However, unknown to them, the Tau have just deployed the famed Commander Scornfoe to settle matters in the Tau Empire’s favour. • Lan arrives with a small group of Crusade officers. Almost immediately after, a failed assassination attempt on Watch Commander Mordigael puts all of Erioch on edge. The Watch Fortress is a carefully guarded location. The possibility of a traitor and the certainty of an enemy in the walls are both intolerable notions. The Battle- Brothers must determine if Lan or one of his passengers brought the assassin, as well as locate the would-be killer before he does real damage to the Deathwatch fortress.
 
-27
-
 <!-- page 28 -->
 
 ## Mission Building
@@ -978,8 +926,6 @@ he Deathwatch Rulebook lists several Mission Archetypes for Kill-teams. This sec
 ## loCaTion
 
 The backdrop for a Mission can drastically change its feel. Even the simplest seek and destroy mission plays out quite differently in a towering Hive city than it does in an arctic wasteland. Location includes the terrain, as well as the inhabitants and political climate of the setting. Because of the Adeptus Astartes’ relative isolation from humanity, they are unlikely to be drawn into local politics and conflicts, making events of great significance to the common citizenry just one more element of the background for a Mission. A civil revolt or even an outright war can be extraneous to a Killteam’s Mission, but it is important colour to the Location where the Mission takes place. Chapter XIII of the Deathwatch Rulebook details many locations with interesting geography, cultures, and background events. The Location suggestions presented here are general enough to place on established Jericho Reach locations or your own.
-
-28
 
 #### using locaTion
 
@@ -1023,8 +969,6 @@ Enemies are not the only factor that a Kill-team might have to overcome. Less di
 
 Obstacles are a key ingredient of memorable stories. Without them, the story can quickly become a parade of fights with a few sentences of exposition to link them. Obstacles present a chance to control pacing, to allow players to flex their problem-solving abilities, and to vary the challenge level of a Mission without necessarily adjusting the enemy profiles. Obstacles often yield some of the more interesting roleplaying scenarios. Choose obstacles that showcase the interests of your players, the abilities of their characters, and the themes of your story.
 
-29
-
 <!-- page 30 -->
 
 #### oBsTaclE Building BlocKs
@@ -1042,8 +986,6 @@ Assets are another tool for differentiating one Mission from another. Assets tha
 #### assET Building BlocKs
 
 • The Kill-team is fortunate enough to be accompanied by allies who are not a liability such as Ordo Xenos agents or veteran soldiers. • The Astartes-worship on this Mission is present but subdued. The local populace is polite and helpful, running errands, performing research, and offering information that may aid the Kill-team.
-
-30
 
 • The enemy or location has been dealt with before. The Kill-team has extensive and accurate information on the Mission to properly plan and equip. • The Mission Authority opts to provide the Kill-team additional Requisition, or specialised equipment beyond the threat rating. • Not one, but two threats or enemies plague the Mission. However, they are as opposed to one another as to the Space Marines. The enemy spends valuable time and resources in a war that has nothing to do with the Space Marines, but leaves them ample opportunities to take advantage of the situation. • The terrain does not favour the enemy—perhaps the foe is a flying strain but the planet is full of blustery winds, or a cold-blooded race on a freezing planet. • The Kill-team encounters an unexpected ally on the Mission: units of guardsmen willing to follow their commands, fellow Battle-Brothers on their own Mission, or a Rogue Trader’s crew whose profits the xenos threat is eating into.
 
@@ -1072,8 +1014,6 @@ Start small. Choose one or two building blocks that interest you to start with, 
 Be conscious of themes. Pick a particular mood or message for your adventure and select components that emphasise that theme.
 
 Balance your components. Too many enemies leads to a bloodfest. Too many choices and obstacles in a row can cause the pace to drag. Vary the degree and order in which your components come up to suit your group’s play style and your desired pace for the Mission.
-
-31
 
 <!-- page 32 -->
 
@@ -1214,22 +1154,25 @@ Weapon Jams
 | Astartes Lightning Claw | Melee | 1d10+6 E | 8 | +20 BS, for every degree of success gain another hit, as indicated on Power Field, Special, Tearing Only one-handed weapons. Either make a single |
 | Astartes Power Axe | Melee | 1d10+8 E | 6 | Multiple Hits Table (page 239), or can be allocated to another target within Power Field, Unbalanced attack with either weapon (–20 for off-hand), or if |
 | Astartes Power Fist | Melee | 2d10 E† | 9 | 2m. Result of 94–00 on BS Test indicates weapon has Jammed. Power Field, Unwieldy you have the Two Weapon Wielder Talent, spend |
-| Astartes Power Sword Astartes Thunder Hammer Melee | Melee | 1d10+6 E 2d10+5 E | 6 8 | a Full Action to attack with both weapons, but Balanced, Power Field at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing |
-| Omnissian Axe (Astartes-Pattern)†† | Melee | 2d10+6 E | 6 | Talent). If shooting with a gun in each hand, your Unwieldy and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets |
-| Astartes Combat Knife | Melee | 1d10+2 R | 2 | the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to – |
+| Astartes Power Sword | Melee | 1d10+6 E | 6 | a Full Action to attack with both weapons, but Balanced, Power Field |
+| Astartes Thunder Hammer | Melee | 2d10+5 E | 8 | at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing Talent). If shooting with a gun in each hand, your Unwieldy |
+| Omnissian Axe (Astartes-Pattern)†† | Melee | 2d10+6 E | 6 | and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or |
+| Astartes Combat Knife | Melee | 1d10+2 R | 2 | become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to – |
 | Ceremonial Sword††† | Melee | 1d10+3 R | 2 | avoid being hit. Balanced Suppressive Fire |
 | Sacris Claymore††† | Melee | 2d10+2 R | 2 | Unbalanced You can suppress an area 45-degrees from your facing and up to half the |
 | Astartes Force Staff | Melee | 1d10+1 I | 0 | WS to hit, inflicts 1d5–3 I+SB. Armour Points Willpower Test or become Pinned. Make a Hard (–20) Ballistic Skill Test to Balanced, Special count as double. In addition, inflicting damage |
 | Astartes Force Sword | Melee | 1d10+2 R | 2 | determine if anyone in area has been hit, GM assigns hit to random target. Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on |
 | **Other Melee Weapons** |  |  |  |  |
 | Primitive Weapons | Melee | 1d10 I | 0 | Bonus also inflicts 1 level of Fatigue. BS test indicates weapon has Jammed. Primitive |
-| Improvised††† | Melee | 1d10–2 I | 0 | Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep |
+| Improvised | Melee | 1d10–2 I | 0 | Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep |
 
 † Full Automatic Weapons
 
 † Using Weapons without Talent
 
-Note: Characters using melee weapons add their SB to the Damage they inflict. Damage
+†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes
+
+††† See Page 170 for description
 
 <!-- table: armour (structured; see tables/*-tables.json) -->
 
@@ -1249,7 +1192,9 @@ Note: Characters using melee weapons add their SB to the Damage they inflict. Da
 
 † Using Weapons without Talent
 
-Note: Characters using melee weapons add their SB to the Damage they inflict. Damage
+†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes
+
+††† See Page 170 for description
 
 †
 
@@ -1260,8 +1205,6 @@ Note: Characters using melee weapons add their SB to the Damage they inflict. Da
 Two-Weapon Fighting
 
 ### Overwatch
-
-entering the zone, targets must make a Hard (–20) Willpower Test or become Pinned. Overwatch may be maintained up to your WP Bonus in
 
 † Artificer armour is not available on a per-mission basis; it must be obtained as Signature Gear.
 

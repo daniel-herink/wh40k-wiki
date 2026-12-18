@@ -17,7 +17,9 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Basic | 50m | 1/–/5 | 1d10+3 E | 0 | 120 | 2 Full | Reliable | 4.5 kg | Average |
+| RT intothestorm | 114 | Basic | 50m | S/–/5 ※ | 1d10+3 E | 0 | 120 | 2 Full | Reliable | 4.5 kg | Average |
+
+_※ RT intothestorm p. 114: RoF printed as “1/–/5”, corrected to “S/–/5” (printing error)._
 
 ## Description
 

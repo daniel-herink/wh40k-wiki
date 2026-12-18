@@ -17,7 +17,9 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT hostileacquisitions | 50 | Basic | 90m | S–/– | 1d10+3 E | 0 | 10 | Full | Accurate | 4 kg | Very Rare |
+| RT hostileacquisitions | 50 | Basic | 90m | S/–/– ※ | 1d10+3 E | 0 | 10 | Full | Accurate | 4 kg | Very Rare |
+
+_※ RT hostileacquisitions p. 50: RoF printed as “S–/–”, corrected to “S/–/–” (printing error)._
 
 ## Description
 

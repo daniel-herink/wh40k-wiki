@@ -24,3 +24,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † These weapons require two hands to use (DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10)

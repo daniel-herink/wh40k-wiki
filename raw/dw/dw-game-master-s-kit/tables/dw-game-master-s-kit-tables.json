@@ -71,17 +71,25 @@
     },
     {
      "cells": {
-      "Name": "Astartes Power Sword Astartes Thunder Hammer Melee",
+      "Name": "Astartes Power Sword",
       "Class": "Melee",
-      "Dam": "1d10+6 E 2d10+5 E",
-      "Pen": "6 8",
-      "Special": "a Full Action to attack with both weapons, but Balanced, Power Field at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing"
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Special": "a Full Action to attack with both weapons, but Balanced, Power Field"
      },
      "section": "Power Weapons",
-     "y": 161.0,
-     "issues": [
-      "two damage values: probably two rows merged"
-     ]
+     "y": 161.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Thunder Hammer",
+      "Class": "Melee",
+      "Dam": "2d10+5 E",
+      "Pen": "8",
+      "Special": "at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing Talent). If shooting with a gun in each hand, your Unwieldy"
+     },
+     "section": "Power Weapons",
+     "y": 178.5
     },
     {
      "cells": {
@@ -89,7 +97,7 @@
       "Class": "Melee",
       "Dam": "2d10+6 E",
       "Pen": "6",
-      "Special": "Talent). If shooting with a gun in each hand, your Unwieldy and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets"
+      "Special": "and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or"
      },
      "section": "Power Weapons",
      "y": 202.5
@@ -100,7 +108,7 @@
       "Class": "Melee",
       "Dam": "1d10+2 R",
       "Pen": "2",
-      "Special": "the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to –"
+      "Special": "become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to –"
      },
      "section": "Power Weapons",
      "y": 257.0
@@ -162,7 +170,7 @@
     },
     {
      "cells": {
-      "Name": "Improvised†††",
+      "Name": "Improvised",
       "Class": "Melee",
       "Dam": "1d10–2 I",
       "Pen": "0",
@@ -183,7 +191,8 @@
    "footnotes": [
     "† Full Automatic Weapons",
     "† Using Weapons without Talent",
-    "Note: Characters using melee weapons add their SB to the Damage they inflict. Damage"
+    "†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes",
+    "††† See Page 170 for description"
    ],
    "zone": {
     "x0": 1239.4,
@@ -221,6 +230,8 @@
      205.0,
      207.0,
      213.5,
+     224.5,
+     236.0,
      242.5,
      247.0,
      253.5,
@@ -243,7 +254,6 @@
      338.5,
      345.0,
      357.5,
-     365.5,
      374.5
     ]
    }
@@ -348,7 +358,8 @@
    "footnotes": [
     "† Full Automatic Weapons",
     "† Using Weapons without Talent",
-    "Note: Characters using melee weapons add their SB to the Damage they inflict. Damage"
+    "†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes",
+    "††† See Page 170 for description"
    ],
    "zone": {
     "x0": 2122.7,

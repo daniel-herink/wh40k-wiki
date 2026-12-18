@@ -419,6 +419,60 @@ def standalone_label(b: dict, text: str, book_body_font: str | None) -> bool:
     return not re.search(r"\d", text) and text != text.upper()
 
 
+def running_key(text: str) -> str:
+    """Folio/running-title key: digits, roman page numbers and spacing removed ("43 Chapter II: The War for
+    Souls" and "45 Chapter II: The War for Souls" share a key; a bare folio "43" has key "")."""
+    return re.sub(r"\s+", " ", re.sub(r"\d+", "", text)).strip(" .|-–—").lower()
+
+
+def drop_running_heads(all_blocks: list) -> int:
+    """Remove page folios and running headers/footers: short blocks in the top or bottom margin whose text,
+    digits removed, repeats on at least 4 pages (or is a bare number). They otherwise end up glued onto the
+    end of whatever paragraph ran across the page break ("...a two-handed weapon. 43 Chapter II: The War for
+    Souls"). Returns the number of blocks removed."""
+    def margin_blocks():
+        for p, blocks, _ in all_blocks:
+            h = p.rect.height
+            for b in blocks:
+                if "table" in b or not b["lines"] or len(b["lines"]) > 2:
+                    continue
+                y0, y1 = b["bbox"][1], b["bbox"][3]
+                if y1 < h * 0.08 or y0 > h * 0.90:
+                    text = " ".join(b["lines"])
+                    # a bare number is a folio only when it is one number of at most 3 digits; "9 9 18 27 54" (a
+                    # movement table row), "86-100" (hit locations) and "M31" (a timeline date) are content
+                    if len(text) <= 80 and not (running_key(text) == "" and not re.fullmatch(r"\s*\d{1,3}\s*", text)):
+                        yield blocks, b, running_key(text)
+
+    pages_by_key: dict[str, set[int]] = {}
+    nums: dict[str, list[str]] = {}
+    for blocks, b, key in margin_blocks():
+        pages_by_key.setdefault(key, set()).add(id(blocks))
+        m = re.match(r"^\s*(\d{1,3})\b|.*\b(\d{1,3})\s*$", " ".join(b["lines"]))
+        if m:
+            nums.setdefault(key, []).append(m.group(1) or m.group(2))
+
+    def is_folio_key(k: str) -> bool:
+        # a folio sits at the start or end of the line and changes from page to page ("43 Chapter II: ...",
+        # "Chapter V: Armoury 117"); "AP: 6" (same number every page) and "Rank 2 Fire Warrior Advances" (number
+        # mid-line) are not folios
+        ns = nums.get(k, [])
+        return len(ns) >= 4 and len(set(ns)) >= 0.75 * len(ns)
+
+    # only folios ("43"), running footers carrying the folio and running chapter titles. Margin text that repeats
+    # without a varying page number (talent footnotes "† You may take this talent...", table titles, character-sheet
+    # labels "Left Leg") is content and stays.
+    drop = {k for k, v in pages_by_key.items()
+            if k == "" or (len(v) >= 4 and len(k) >= 4 and (is_folio_key(k) or re.match(r"chapter [ivxl]+\s*:", k))
+                           and not k.startswith(("†", "‡", "*")))}
+    n = 0
+    for blocks, b, key in list(margin_blocks()):
+        if key in drop:
+            blocks.remove(b)
+            n += 1
+    return n
+
+
 def runin_heading(lead: dict | None, line: str, body_size: float, prev: str | None) -> str | None:
     """Accept a line's leading different-font run as a run-in heading when it is
        - set larger than body text (display face, or small caps with an enlarged initial),
@@ -487,6 +541,8 @@ def extract_book(job: dict) -> dict:
                     for f in fs:
                         fweight[f] = fweight.get(f, 0) + len(ln)
         body_font = max(fweight, key=lambda f: fweight[f]) if fweight else None
+        dropped_running = drop_running_heads(all_blocks)
+        totals["running_dropped"] = dropped_running
         page_texts = []
         for i, (p, blocks, page_tables) in enumerate(all_blocks, 1):
             ordered = reading_order(blocks, p.rect.width)
@@ -552,6 +608,22 @@ def main() -> int:
                 print(f"  ok   {st['slug']:50} {st['pages']:4}p {st['avg_chars']:5}c/p "
                       f"dup={st['dup_ratio']:.1%} empty={len(st['empty_pages'])} {st['seconds']}s", flush=True)
     print(f"done: {len(jobs) - failures} ok, {failures} failed", flush=True)
+    # books whose PDF text layer lacks ligature glyphs ("ligature_repair": true in the manifest, decided with the
+    # user): restore them by corpus dictionary after all books are extracted (the vocabulary is the other books)
+    lig_books = [j["slug"] for j in jobs if next((r for r in manifest if r["slug"] == j["slug"]), {}).get(
+        "ligature_repair")]
+    if lig_books:
+        import repair_ligatures
+        vocab = repair_ligatures.vocabulary(args.output_dir, set(lig_books))
+        for j in jobs:
+            if j["slug"] in lig_books and Path(j["out_md"]).exists():
+                p = Path(j["out_md"])
+                text, fixed, _ = repair_ligatures.repair_text(p.read_text(), vocab)
+                p.write_text(text)
+                st = json.loads(Path(j["out_stats"]).read_text())
+                st["ligature_repairs"] = sum(fixed.values())
+                Path(j["out_stats"]).write_text(json.dumps(st, indent=1) + "\n")
+                print(f"  ligature repair {j['slug']}: {sum(fixed.values())} words", flush=True)
     return 1 if failures else 0
 
 

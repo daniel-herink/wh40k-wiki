@@ -1,8 +1,8 @@
 {
  "slug": "dh1-edge-of-darkness",
  "pages": 48,
- "chars": 152292,
- "avg_chars": 3172,
+ "chars": 152122,
+ "avg_chars": 3169,
  "empty_pages": [
   1,
   24,
@@ -13,8 +13,11 @@
  "glyphs": 159081,
  "dup_dropped": 8491,
  "rotated_dropped": 1460,
+ "table_dropped": 0,
+ "running_dropped": 46,
+ "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0534,
- "seconds": 11.7,
+ "seconds": 8.3,
  "error": null
 }

@@ -101,8 +101,6 @@ published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games a
 
 system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without prior permission.
 
-2
-
 Product Code: PBC08
 
 For more information about the Black Crusade line, free downloads,
@@ -153,8 +151,6 @@ Using all four of these adventures, a GM can create a cohesive event that tells 
 
 Because these adventures were originally written for use at a convention, each one includes certain notes on the time that should be devoted to given sections. If the GM wishes to run one of these adventures in a typical four to six hour convention timeslot, these notes can be useful; if the GM is not under any time restrictions, however, he should feel free to pace the adventure as he sees fit based on the group and other circumstances.
 
-3
-
 <!-- page 4 -->
 
 ## Binding Contracts
@@ -178,8 +174,6 @@ he Heretics are assembled because fate itself—speaking through the twisted mou
 A long-lost Imperial voidcraft is fated to crash into Hive Solace. In a catastrophic instant, hundreds of thousands will die. Large portions of the massive structure will immediately collapse, sowing even greater death, fear, and confusion. Power, water, and ventilation systems shut down. Many who do not die will be trapped in a state of agony as they suffer with injuries induced by the crash or at the hands of their panicked fellows. Ravenous xenos will descend upon the desperate, causing even greater strife among the panicked mortals.
 
 This magnificent catastrophe presents the perfect opportunity to call upon the Ruinous Powers. By enacting a ritual that offers all of this suffering as a sacrifice to glorify the dark gods, a mortal could reap the hideous rewards these capricious and wicked forces bestow upon their vilest followers. To succeed in their goal, the Heretics must assemble a unified force of mutants to overcome the limited defences of the crippled Hive Solace. With these allies, they can then ascend to the top of the hive, where their rival is enacting a dark ritual. Keying in on the ritual, they can use their assembled might to steal control of the ritual from their rival, so that they can instead be the ones to make the offering to their unspeakable deities.
-
-4
 
 ## Adventure Background
 
@@ -223,8 +217,6 @@ Solace has also gladly tithed full regiments to the Imperial Guard upon fourteen
 
 Even among the Imperial Guard, the Castus Levy often exhibit an exceptional level of devotion to the Imperial Creed. Those who interact with them often consider them particularly pious. Some argue that this reaction may be a consequence of their uniforms as much as anything else. This is because those of the Castus Levy invariably wear a chasuble over their armour and kit, proudly displaying the iconography of their devotion upon a field of purest white.
 
-5
-
 <!-- page 6 -->
 
 ## THE FIRST HIVES
@@ -240,8 +232,6 @@ Eventually, what began as a barren mining world became the home of six fully fun
 The leadership of Solace treads a dangerously narrow path. In what some factions in the Calixis Sector revile as a violation of Imperial regulations, the Planetary Governor of Solace has always been, since the early days of the colonies there, an Ecclesiarchal Cardinal. While this is not strictly in violation of the Decree Passive, the Planetary Governor is the supreme commander of the defence forces of any given world, and the Cardinal who governs Solace has always been eyed with suspicion as a result. The argument has been made, by some, that as neither the sector Lord nor an Inquisitor has chosen to take action upon this matter, the governance of Solace must be divinely ordained.
 
 Because of the piety of its rulers, the populace of Solace has shown few deviances from the Imperial Creed over the centuries. There are remarkably few known incidents of heresy on Solace—at least until the Heretics arrive.
-
-6
 
 ## BEYOND THE HIVES
 
@@ -273,8 +263,6 @@ As word spreads of this manufacturing and storage capacity, it is likely that el
 
 Currently, the Calixis Sector can ill afford a loss of this magnitude, but it also lacks the available resources to reallocate for improving the planet’s modest defences. Vulnerable but crucial to the stability of the region, Solace lies in easy grasp of the Heretics’ dark ambitions. By crippling it, they could strike a devastating blow against the hated Imperium of Man.
 
-7
-
 <!-- page 8 -->
 
 ## Divination
@@ -292,8 +280,6 @@ The oracle explains that she has been granted a vision of dark portents fulfille
 The oracle answers their questions, though some of her answers might seem nonsensical. Still, it is obvious to even the densest Heretic that the oracle has been granted a true vision. Her shrouded eyes have gazed into the divine, and the Heretics’ dark masters silently but undeniably demand that they heed her words. For her part, the oracle offers them transport to Solace and asks for nothing in return. If they question her, she simply responds that she is moved by the will of the Immaterium. This is her role in the twisted webs the Chaos Gods weave, and she must obey the vision. The oracle is helpful, if obviously mad (even by the warped standards of Chaos worshippers!).
 
 If the characters agree to the oracle’s terms, she presents them with information on the planet Solace (See Gazetteer: Solace on pages 5–7) as well as the upcoming disaster. She has foreseen the arrival of a dread comet striking the planet. With its coming, a swarm of xenos could potentially sweep through the Imperium’s citadel, sowing death and destruction in its wake. At the same time, this devastation presents the
-
-8
 
 perfect opportunity for a ritual to call upon the unholy. The Sorcerer Nereus, a fellow worshipper of the Ruinous Ones, seeks to exploit this chaos, and they must steal his ritual out from beneath him. If they question why they must overcome Nereus and thwart his schemes, the oracle merely laughs. Such things are not for her to contemplate, merely to know.
 
@@ -337,8 +323,6 @@ If the characters are to have any hope of fighting their way into the upper spir
 
 When the Heretics enter the mines, they find the signs of violence between three groups of mutants and other scum. Expended ammunition, bloody stains, eviscerated corpses, and the occasional mark of the Warp unbound are strewn about the dank caverns, which are barely lit by ancient glowglobes embedded in the ceilings and the occasional brazier burning acrid tallow. Any Heretic may make a Routine (+20) Survival Test to determine that there are three distinct groups within these tunnels. Whether or not any Heretic passes this Test, the Heretics can follow the trails of broken weaponry, disembowelled bodies with runes of warning carved into them, and ramshackle fortifications to each nest of iniquity (they simply have less information about their situation).
 
-9
-
 <!-- page 10 -->
 
 ## POTENTIAL RECRUITS
@@ -352,8 +336,6 @@ A bloodthirsty maniac, Grens is the biggest, most violent, and most vile of the 
 Grens lives in the sewage pools fed from Hive Solace, great festering tracts of sludge that provide much of the water within the otherwise arid mines. To reach his foetid lair, the Heretics must trudge in darkness through the slime. Each Heretic must make a Routine (+20) Athletics Test or a Challenging (+0) Toughness Test or gain 1 Level of Fatigue from the arduous and vile slog. Finally, even as they slosh through the shallow slime, the Heretics see a light shining in the distance. They have reached the lair of Grens.
 
 Grens is surrounded by a gang of mutants, and is standing waist-deep in the midst of a lake that has formed at the centre of his domain. He is currently engaged in drowning a traitorous lieutenant who challenged him to a duel for supremacy, utterly bored by the banality of this well-worn violence. Grens brightens upon the arrival of the Heretics, however, even as his more pathetic minions scuttle out of their way. He asks the nature of their visit. Once they declare their intentions, informs them that they have obviously been sent to amuse him. He invites them to enter his so-called “Drowning Circle,” and offers them simple terms: defeat him and prove their worth, or perish most ignobly, vanishing into the subterranean swamp like his lieutenant.
-
-10
 
 The “Drowning Circle” has a 20-metre radius and is filled with foul, brackish water. There are also numerous piles of corpses, each of which provides 4 APs of cover and allows the combatants to slink through the murk while avoiding each other’s notice. Grens uses the profile for the Disciple of Crox (see pages 390–391 of the Black Crusade Core Rulebook) but has 35 Wounds instead of 20 and is accompanied by one Mutant Devotee (see page 360 of the Black Crusade Core Rulebook) for each Heretic who chooses to engage him. Once battle is joined, Grens’ wretched minions spread out, hiding behind the piles of skulls and viscera and attempting to ambush the Heretics in melee or firing their ranged weapons. Grens, for his part, moves in a straight line toward the Heretic who he believes to be the strongest and attempts to butcher him with extreme prejudice.
 
@@ -431,8 +413,6 @@ If the Heretics win Vorrenius’ assistance, they gain access to his considerabl
 
 After the Heretics have assembled their followers, proceed to Ascension (see page 12).
 
-11
-
 <!-- page 12 -->
 
 ## Ascension
@@ -446,8 +426,6 @@ he oracle has already told the Heretics when to expect the arrival of the comet.
 Game Masters are encouraged to be liberal in providing information regarding the specifics of the catastrophe. The Heretics can certainly know that the disaster is likely to cause millions of deaths, that it is certain to knock out power and basic services to the hive, and that a large portion of Hive Solace is fated to be utterly annihilated in the event. This combination of facts should make it clear that infiltrating the upper levels prior to the comet’s strike is largely pointless. In fact, such a strategy would be inexcusably dangerous. The characters should also realise that their plan must depend upon climbing through stairs, ladders, and maintenance shafts, or potentially even using climbing equipment to scale certain sections. Without power, the hive’s internal locomotion systems are effectively useless. Their plans must work around this additional challenge.
 
 Fortunately, the characters should also recognise that this catastrophe is certain to take most of the hive’s automated defences offline as well (though servo-skulls and other independently powered devices remain operable). However, door locks keyed to certain individuals are unlikely to operate, as they depend upon the hive’s automated systems. The Heretics and their followers should expect that they can brute-force their way through much of the ascent. With communications presumably compromised as well, concentrated attacks should be adequate to overwhelm the defenders—reinforcements are unlikely to know when and where they need to deploy.
-
-12
 
 The natives are undoubtedly already familiar with much of the hive’s architecture. The mutants have certainly studied the lowest levels of the hive thoroughly, and already mapped out paths that are largely effective for avoiding detection while committing acts of espionage, thievery, or destruction. The upper levels are less well known, particularly those inhabited by the hive’s governing bodies. If the Heretics wish to obtain information about this portion of Hive Solace, Game Masters must use their discretion in devising the mechanisms involved. The Heretics are certain to face significant dangers in the process. This area is essentially secured and occupied largely by religious zealots. They are unlikely to readily turn this information over to anyone who could be associated with agents of the Ruinous Powers. Of course, Nereus is believed to have already infiltrated the area, which only suggests that anyone who has allied with the Warp might already be loyal to his cause and opposed to the Heretics.
 
@@ -479,8 +457,6 @@ If time remains after these two encounters, additional encounters with both fact
 
 The GM should keep an eye on the clock at this stage, budgeting at least an hour for the search and the final encounter with the sorcerer Nereus.
 
-13
-
 <!-- page 14 -->
 
 ## Completion
@@ -492,8 +468,6 @@ The GM should keep an eye on the clock at this stage, budgeting at least an hour
 his portion of the adventure represents the final challenge for the Heretics. They must seize control of the Sorcerer Nereus’ scheme, lest they become some of its first victims. Before they can reach this stage, they must identify his location within the upper levels of the spire. After finding him, overpowering him is comparatively easy, as his focus is entirely devoted to maintaining the delicate ritual that he is conducting. Of course, if they do overpower him they must seize control of the ritual for themselves, for without guidance it will surely run wildly out of control.
 
 The defenders of the upper level of the spire are significantly better equipped and trained than those working the lower levels. However, they are more focused on protecting their benefactors than they are in attempting to secure Hive Solace. In essence, at this stage, all of the nobles who inhabit the most elite and secure spires of the hive are desperately attempting to escape its confines. As a consequence, the security forces are simply trying to escort their wards to freedom. They readily take token shots at the Heretics, but they try to avoid sustained firefights.
-
-14
 
 Game Masters should describe small groups dressed in expensive clothing attempting to flee the spire by a variety of methods. Some may have winged devices, parachutes, or other toys of the nobility that they attempt to use to flee through windows. Others try to descend the stairs and maintenance shafts under the cover of their guards. A few may even try to rappel down the lengthy shafts of the tube system or the ventilation ducts. Every group is accompanied by at least two guards. If statistics for the guards are necessary, use the profiles for Storm Troopers (see page 374 of the Black Crusade Core Rulebook). However, this is largely token resistance.
 
@@ -520,8 +494,6 @@ If they gain control of the ritual (without being killed by Nereus or the danger
 Should they fail to gain control of the ritual (and survive!), the Heretics can slink down into the depths of Hive Solace to lick their wounds. Alternatively, they could make other plans to escape the bedlam of the surface and live to ruin the works of humanity another day. Remaining in Solace is a dangerous proposition, but if the Heretics wish to attempt to seize control of a portion of it in the ensuing chaos (and the GM is willing to entertain their megalomaniacal schemes), they could also try to create a lasting foothold for the dark gods on
 
 this shattered world.
-
-15
 
 <!-- page 16 -->
 
@@ -562,8 +534,6 @@ Each Heretic who takes part in a successful attempt to secure the ritual from Ne
 | Shard of Twisted Ambition | Melee | — | — | 1d5+1 | 6 | — | — | Crippling (6), Tainted | 3kg | Unique |
 | Scroll of Unutterable Names | — | — | — | — | — | — | — | — | 0.9kg | Unique |
 
-16
-
 <!-- page 17 -->
 
 ## NPC Enemies
@@ -600,8 +570,6 @@ The creature is a species of Tyranid, the all-consuming alien race ruled by the 
 
 The ranged weapons of the Tyranids use ammunition that is grown, gestated, or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (it is considered to be infinite) and do not need to be Reloaded. These weapons also never Jam.
 
-17
-
 <!-- page 18 -->
 
 ## TYRANID WARRIOR
@@ -615,8 +583,6 @@ WS BS S T Ag Int Per WP Fel Inf
 11 55 30 60 50 44 20 35 50 01 – –
 
 Movement: 6/12/18/36 Wounds: 48 Armour: Chitin (All 8) Total TB: 18 Skills: Athletics (S) +10, Awareness (Per). Talents: Fearless, Swift Attack. Traits: Dark-sight, Fear (3), Improved Natural Weapons (Scything Talons), Multiple Arms (4), Natural Armour (8), Shadow in the Warp, Size (6), Synapse Creature, Tyranid, Unnatural Strength (5), Unnatural Toughness (5). Weapons: Scything Talons (Melee; 1d10+14 R; Pen 3), Bone Sword (Melee; 1d10+12 R; Pen 6; Felling [4]), Lash Whip (Melee; 1d10+14 R; Pen 3; Flexible, Snare [2]).
-
-18
 
 #### Using Tyranid Warriors
 

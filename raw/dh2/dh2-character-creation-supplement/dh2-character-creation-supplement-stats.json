@@ -1,8 +1,8 @@
 {
  "slug": "dh2-character-creation-supplement",
  "pages": 15,
- "chars": 27623,
- "avg_chars": 1841,
+ "chars": 27188,
+ "avg_chars": 1812,
  "empty_pages": [
   1
  ],
@@ -10,8 +10,11 @@
  "glyphs": 26249,
  "dup_dropped": 0,
  "rotated_dropped": 0,
+ "table_dropped": 0,
+ "running_dropped": 13,
+ "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 2.3,
+ "seconds": 1.9,
  "error": null
 }

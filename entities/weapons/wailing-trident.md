@@ -21,7 +21,7 @@ class: ["Melee/ Thrown"]
 
 ## Description
 
-A weapon used against the largest of daemonic entities, a wailing trident is a sanctified rod of steel coated in Truesilver etchings. It is used in melee combat but also can be hurled at foes, the trident screaming as air rushes across its engraved surface. Once imbedded in a Daemon’s flesh, the sanctified metal excruciates the unholy creature and makes it vulnerable to close-ranged attackers. A wailing trident is a two-handed weapon. 43 Chapter II: The War for Souls
+A weapon used against the largest of daemonic entities, a wailing trident is a sanctified rod of steel coated in Truesilver etchings. It is used in melee combat but also can be hurled at foes, the trident screaming as air rushes across its engraved surface. Once imbedded in a Daemon’s flesh, the sanctified metal excruciates the unholy creature and makes it vulnerable to close-ranged attackers. A wailing trident is a two-handed weapon.
 
 _Source: DH2 Enemies Beyond, p. 44_
 

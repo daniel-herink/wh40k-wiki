@@ -29,7 +29,7 @@ _Source: DH1 Ascension, p. 141_
 
 ### Dark Heresy (2nd ed.)
 
-A mix of a crossbow and a shotgun, the Purgatus is an ancient pattern unique to the Ordo Hereticus. Designed to launch handcrafted wooden stakes inlaid with puriied silver runes that disrupt psykers and Daemons alike, the Purgatus is a precision weapon and symbol of Inquisitorial supremacy. The Purgatus can use any type of shotgun and crossbow ammunition, as well as its own Purgatus Stakes (see page 47).
+A mix of a crossbow and a shotgun, the Purgatus is an ancient pattern unique to the Ordo Hereticus. Designed to launch handcrafted wooden stakes inlaid with purified silver runes that disrupt psykers and Daemons alike, the Purgatus is a precision weapon and symbol of Inquisitorial supremacy. The Purgatus can use any type of shotgun and crossbow ammunition, as well as its own Purgatus Stakes (see page 47).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 

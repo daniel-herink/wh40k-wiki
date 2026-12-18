@@ -24,7 +24,3 @@ class: ["Heavy"]
 The Daemon Prince channels his rage and hatred into a searing lance of crimson Warpfire. The Daemon Prince gains a weapon with the listed profile (see page 73). Hellfire Gaze never Jams, cannot be Disarmed or destroyed, and requires no hands to use.
 
 _Source: BC Tome of Decay, p. 72_
-
-## Table notes
-
-- †These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of (BC Tome of Decay, p. 74)

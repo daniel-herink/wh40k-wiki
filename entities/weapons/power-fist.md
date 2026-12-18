@@ -47,4 +47,5 @@ _Source: DH2 Core Rulebook, p. 162_
 
 ## Table notes
 
-- † Power Fists add the user’s SB×2 to the Damage. (OW Core Rulebook, p. 186)
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 255)
+- †† Power Fists add user’s SB×2 to Damage. (DH1 The Inquisitor's Handbook, p. 255)

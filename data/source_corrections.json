@@ -1,0 +1,20 @@
+[
+  {"slug": "dh2-enemies-without", "page": 49, "name": "Rokkit Launcha", "column": "Range", "printed": "150", "corrected": "150m",
+   "reason": "printing error: unit missing"},
+  {"slug": "dh2-enemies-without", "page": 53, "name": "Guldaniri Bile Projector", "column": "Range", "printed": "60", "corrected": "60m",
+   "reason": "printing error: unit missing"},
+  {"slug": "rt-intothestorm", "page": 114, "name": "Assault Lasgun", "column": "RoF", "printed": "1/–/5", "corrected": "S/–/5",
+   "reason": "printing error: '1' for 'S'"},
+  {"slug": "rt-intothestorm", "page": 114, "name": "Clovis Plasma Gun", "column": "RoF", "printed": "1/3/5", "corrected": "S/3/5",
+   "reason": "printing error: '1' for 'S'"},
+  {"slug": "rt-intothestorm", "page": 114, "name": "Wrath Plasma Pistol", "column": "RoF", "printed": "1/–/–", "corrected": "S/–/–",
+   "reason": "printing error: '1' for 'S'"},
+  {"slug": "rt-intothestorm", "page": 145, "name": "Grabba Stikk", "column": "Range", "printed": "2", "corrected": "2m",
+   "reason": "printing error: unit missing"},
+  {"slug": "rt-intothestorm", "page": 145, "name": "Grotwhip", "column": "Range", "printed": "3", "corrected": "3m",
+   "reason": "printing error: unit missing"},
+  {"slug": "rt-hostileacquisitions", "page": 50, "name": "Retribution", "column": "RoF", "printed": "S–/–", "corrected": "S/–/–",
+   "reason": "printing error: '/' missing"},
+  {"slug": "ow-hammer-of-the-emperor", "page": 120, "name": "Flail", "column": "Dam", "printed": "1d10 I+1", "corrected": "1d10+1 I",
+   "reason": "printing error: damage type printed before the bonus"}
+]

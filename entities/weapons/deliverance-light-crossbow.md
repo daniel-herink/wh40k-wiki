@@ -21,7 +21,7 @@ class: ["Pistol"]
 
 ## Description
 
-Manufactured in small quantities across a number of Askellian feudal worlds, the Deliverance is a peculiar weapon that sacriices the punch of regular crossbows for a faster reload time. Usable in one hand or even as a wrist-mount, the Deliverance is a quiet and easily-concealed weapon. If given a forearm weapon mounting, the Deliverance’s range is not reduced. Tests to ind a concealed Deliverance sufer a –20 penalty, and it counts as having a built-in silencer (see page 164 of the DARK HERESY Core Rulebook).
+Manufactured in small quantities across a number of Askellian feudal worlds, the Deliverance is a peculiar weapon that sacrifices the punch of regular crossbows for a faster reload time. Usable in one hand or even as a wrist-mount, the Deliverance is a quiet and easily-concealed weapon. If given a forearm weapon mounting, the Deliverance’s range is not reduced. Tests to ind a concealed Deliverance suffer a –20 penalty, and it counts as having a built-in silencer (see page 164 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43_
 

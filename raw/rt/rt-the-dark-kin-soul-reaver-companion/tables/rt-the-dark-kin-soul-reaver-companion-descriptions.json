@@ -23,6 +23,15 @@
   {
    "table": 0,
    "row": 2,
+   "name": "††Linked Demiklaives†",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Incubus Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 3,
    "name": "Bloodstone",
    "kind": "weapon-ranged",
    "table_page": 13,

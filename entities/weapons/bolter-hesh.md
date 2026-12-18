@@ -24,7 +24,3 @@ class: ["Basic"]
 Assault (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Furious Charge (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Holy Vengeance (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Fury of Sanguinius (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Lightning Strike (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Sustained Supression (page 222): Add the following sentence to the end of the Effects section: “The attacks made while using this ability may include single shot and semi-auto fire, but not full-auto bursts.” Regroup (page 223): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Feel No Pain (page 224): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.
 
 _Source: DW Living Errata v1-1, p. 5 (described under “Bolter”)_
-
-## Table notes
-
-- †† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines (DW Living Errata v1-1, p. 13)

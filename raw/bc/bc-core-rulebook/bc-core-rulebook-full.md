@@ -89,8 +89,6 @@ Copyright © Game Workshop Limited 2011. Games Workshop, Warhammer 40,000, Warha
 
 ISBN: 978-1-61661-143-9 Product Code: BC01 Print ID: 1075JUN11 Printed in China For more information about the BLACK CRUSADE line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-2
-
 <!-- page 4 -->
 
 ## Contents
@@ -99,13 +97,9 @@ It is the 41st Millennium... ...................................................
 
 Movement ............................................................................. 38 Structured and Narrative Time ........................................... 39 Climbing ............................................................................... 40 Jumping and Leaping .......................................................... 40 Swimming ............................................................................. 41 Carrying, Lifting, and Pushing Objects ............................ 41 Lighting ................................................................................. 42 Flying..................................................................................... 43 The Effects of Gravity ......................................................... 43 Glory, Goals, and Epic Destinies ........................................ 44 Epic Destinies ....................................................................... 44 Chapter II: Character Creation Creating a Heretic ................................................................ 46 Stage 1: Choose a Race ....................................................... 48 Stage 2: Generate Characteristics ....................................... 51 Stage 3: Select an Archetype .............................................. 53 Champion ............................................................................. 54 Chosen................................................................................... 56 Forsaken ................................................................................ 58 Sorcerer ................................................................................. 60 Apostate ................................................................................. 62 Heretek .................................................................................. 64 Renegade ............................................................................... 66 Psyker .................................................................................... 68 Stage 4: Explore the Passions ............................................ 70 Stage 5: Spend Experience Points ...................................... 74 Stage 6: Equipment and Corruption .................................. 82 Stage 7: Embrace the Dark Gods ....................................... 83 Chapter III: Skills Using Skills ........................................................................... 90 Skill Tests .............................................................................. 90 Specialist Skills ..................................................................... 91 Skill Descriptors ................................................................... 91 Gaining Skills ....................................................................... 92 Skill Ranks ............................................................................ 93 Skill Descriptions ................................................................. 93 Chapter IV: Talents and Traits Using Talents ......................................................................114 Gaining Talents ..................................................................114 Talent Descriptions ............................................................118 Minions ...............................................................................135 Creating Minions ...............................................................135 Examples of Minions .........................................................139 Traits ....................................................................................139 Trait Descriptions ...............................................................139 Chapter V: Armoury Acquiring Equipment ........................................................146 Craftsmanship .....................................................................146 Weapons ..............................................................................147 Weapon Special Qualities ..................................................148 Las Weapons .......................................................................153 Solid Projectile Weapons ..................................................153 Bolt Weapons ......................................................................156 Melta Weapons ...................................................................157 Plasma Weapons .................................................................158 Flame Weapons ...................................................................158 Launchers ............................................................................159 Grenades and Missiles .......................................................159
 
-3
-
 <!-- page 5 -->
 
 Exotic Weapons ..................................................................160 Chain Weapons ..................................................................162 Power Weapons ..................................................................162 Exotic Melee Weapons ......................................................165 Force Weapons....................................................................167 Shock Weapons ..................................................................167 Primary Weapons ...............................................................167 Modifying Weapons ..........................................................168 Weapon Upgrades ..............................................................169 Weapon Downgrades ........................................................170 Standard Ammunition .......................................................172 Special Ammunition ...........................................................172 Armour ................................................................................173 Armour Upgrades ...............................................................177 Force Fields .........................................................................178 Gear .....................................................................................179 Clothing and Worn Gear ..................................................179 Drugs and Consumables....................................................181 Tools ....................................................................................184 Wargear ...............................................................................187 Cybernetics .........................................................................188 Bionics Replacement Limbs and Body Parts ..................189 Implant Systems .................................................................189 Daemon Weapons ..............................................................194 Using Daemon Weapons ...................................................194 Daemon Weapon Attributes ..............................................195 Creating Daemon Weapons ..............................................199 Example Daemon Weapons ..............................................201 Chapter VI: Psychic Powers Psykers in the 41st Millennium .......................................204 Psychic Powers in Black Crusade ....................................205 Psy Ratings .........................................................................205 Using Psychic Powers ........................................................206 Psychic Strength .................................................................206 Focus Power Test ................................................................208 Psychic Bolts .......................................................................209 Corruption ..........................................................................209 Psychic Phenomena ...........................................................209 Unaligned Powers ..............................................................213 Nurgle Powers ....................................................................215 Slaanesh Powers .................................................................217 Tzeentch Powers ................................................................218 Exalted Powers ...................................................................220 Telepathy .............................................................................223 Telekinesis ...........................................................................225 Divination ...........................................................................226 Rites and Rituals ................................................................228 Performing Chaos Rituals .................................................228 Using Rituals in Games .....................................................229 The Daemonic Mastery Test .............................................229 Example Chaos Rituals .....................................................229 Chapter VII: Combat Narrative Time vs. Structured Time .................................232 Narrative Time ....................................................................232 Structured Time ..................................................................232 Combat Overview ..............................................................232 Using Actions .....................................................................234 The Attack ..........................................................................240 Unarmed Combat ...............................................................243
-
-4
 
 Two-Weapon Fighting ......................................................243 Combat Circumstances ......................................................245 Injury ...................................................................................247 Wounds ................................................................................247 Fatigue .................................................................................256 Characteristic Damage .......................................................256 Critical Hit Charts .............................................................248 Conditions and Special Damage ......................................256 Fire .......................................................................................257 Falling ..................................................................................257 Stunned ...............................................................................257 Suffocation ..........................................................................256 Unconsciousness .................................................................256 Vacuum ................................................................................256 Healing ................................................................................258 Chapter VIII: The Game Master The Role of the GM ..........................................................260 The Basics ...........................................................................261 Embracing Chaos: Evoking the Setting ..........................262 Themes in BLACK CRUSADE ..............................................262 How to Run a BLACK CRUSADE Campaign.....................263 Styles of Play ......................................................................263 Non-Player Characters ......................................................264 Rewards ...............................................................................266 Experience Points ...............................................................266 Infamy .................................................................................266 An Epic Destiny .................................................................267 Motivations .........................................................................267 Ultimate Destiny: Lead a Black Crusade.........................268 Compacts ............................................................................269 Compacts Overview ..........................................................270 Preparing a Compact .........................................................270 Execution of a Compact ....................................................272 Objectives............................................................................272 Complications .....................................................................273 Completing a Compact .....................................................274 Balance in the Game ..........................................................274 Interaction ...........................................................................276 Interaction Skills ................................................................276 Terror and Madness ...........................................................277 Fear ......................................................................................277 Insanity ................................................................................278 Using BLACK CRUSADE with other Games ......................280 Chapter IX: Corruption and Infamy Corruption ..........................................................................288 Corruption Points ..............................................................288 The Corruption Track .......................................................289 Services to Chaos ...............................................................289 The Price of Failure ...........................................................290 Gifts of the Gods ................................................................290 Rewards of Slaanesh ..........................................................299 Rewards of Nurgle .............................................................300 Rewards of Khorne ............................................................301 Rewards of Tzeentch .........................................................302 Infamy .................................................................................304 Gaining Infamy .................................................................304 Benefits of Infamy ..............................................................304
 
@@ -119,15 +113,11 @@ The Hated Imperium .........................................................311 
 
 The Temple of Lies ............................................................376 Temple layout ....................................................................376 The GM’s Brief ...................................................................378 The Story Thus Far... .........................................................378 Adventure Plot ....................................................................379 Plot Hooks: Beginning the Adventure ............................381 Arrival: Carrion Corpse ....................................................383 To the Temple of Lies ........................................................384 Arrival ..................................................................................385 The Descent ........................................................................389 To Copax’s Surprise… ......................................................389 Escape to Carrion Corpse .................................................390 Off Planet ...........................................................................390 NPC Appendix ...................................................................391 Index ....................................................................................393 Character Sheet ..................................................................397
 
-5
-
 <!-- page 7 -->
 
 ## Foreword I
 
 n January, 2008, Warhammer 40,000 fans received something many of them had been waiting for decades—a roleplaying game set in the grim darkness of the 41st Millennium. Soon after, what would become the Warhammer 40,000 Roleplay development team here at Fantasy Flight Games received three books, a Game Master’s kit, and a box. The books were the first three books of the DARK HERESY line; the Core Rulebook, the Inquisitor’s Handbook, and the adventure Purge the Unclean. Inside the box were more than 500 sheets of printouts—the manuscript for the next book in the line, DISCIPLES OF THE DARK GODS. Now, more than three and a half years later, those four books have grown into four game lines (and more than thirty books and other products), each exploring a different facet of the Warhammer 40,000 universe. DARK HERESY, the first of the lines, introduced fans to Warhammer 40,000 Roleplay through service to the secretive Inquisition of the Imperium of Man. DARK HERESY presented the Imperium of Man at “street level,” with the players experiencing the life of an Imperial citizen amongst the cyclopean hive cities and towering monuments to mankind. In DARK HERESY, life is gritty, brutal, and all too often short. ROGUE TRADER, the second line, took Warhammer 40,000 Roleplay a step further. As Rogue Traders, players were handed a ship, a Warrant of Trade, and most importantly, the freedom to go off and use it. Players could explore, fight, and even steal whatever they can find in the dark void beyond the known stars, bound only by the limits of their own ambition. Of course, that selfsame ambition can often lead them into dangerous situations, when they encounter ancient secrets best left undisturbed. In ROGUE TRADER, the tone shifts between high adventure and Lovecraftian horror, often without warning. The third line, DEATHWATCH, upped the stakes yet again. One of the most iconic aspects of Warhammer 40,000 are the Adeptus Astartes, the mighty Space Marines. As a member of the alien hunting Deathwatch, the players could take on
-
-6
 
 the role of an Adeptus Astartes. Now, with players becoming warriors deadly enough to laugh at the dangers of the last two game lines, DEATHWATCH took some of the greatest threats in the Warhammer 40,000 universe and threw them at the players. Tyranid Hive Tyrants, Tau battlesuits, entire armies of lesser foes, and even the Greater Daemons of Chaos. In DEATHWATCH, the action is fast, deadly, and non-stop in the fight against Mankind’s most deadly foes. So now, Fantasy Flight Games is taking the next step in Warhammer 40,000 Roleplay, in allowing players to take on the role of those self-same foes. In each of the previous game lines, gamers have been playing as servants, allies, and even champions of the Imperium. Now, for the first time, you can play its mortal enemies, the servants of the Ruinous Powers and the disciples of the Dark Gods. We wanted BLACK CRUSADE to complement the work we’ve done on previous game lines, while taking Warhammer 40,000 Roleplay in a bold new direction. To that end we didn’t rest on our laurels. We’ve added in new means of character generation, new and re-imagined mechanics, and new experiences, bundling that all up with a fascinating and frightening new setting nestled amongst the sectors, expanses, and war zones of our other lines. Our goal was to create a game that not only offered a new way to play Warhammer 40,000 Roleplay, but also would prove an invaluable resource to anyone playing one of our other games. After all, Chaos is so often the arch nemesis in Warhammer 40,000, so what better source for the ultimate villains than a book devoted to the Ruinous Powers? In the end, we feel we’ve created a book that remains true to the game that so many love, while at the same time giving players exciting new adventures and experiences. BLACK CRUSADE promises to be the next step in a bright and thrilling future for Warhammer 40,000 Roleplay. So grab some D10s and pencils, find some friends, and crack open this book and start playing BLACK CRUSADE! Oh, and death to the False Emperor!
 
@@ -139,15 +129,11 @@ Happy gaming, The Warhammer 40,000 Roleplay Team
 
 the Golden s the Emperor has sat immobile on or more than a hundred centurie the gods, and master of mankind by the will of Throne of Earth. He is the . He is a e might of his inexhaustible armies master of a million worlds by th Technology. He is the th power from the Dark Age of rotting carcass writhing invisibly wi ced every day, so that he r whom a thousand souls are sacrifi Carrion Lord of the Imperium fo may never truly die. ance. Mighty battlefleets mperor continues his eternal vigil Yet in his deathless state, the E between distant stars, ma of the warp, the only route cross the Daemon-infested mias the Emperor’s will. con, the psychic manifestation of their way lit by the Astronomi t amongst e on uncounted worlds. Greates Vast armies give battle in his nam rines, deptus Astartes, the Space Ma his soldiers are the A are rriors. Their comrades in arms bio-engineered super-wa fence uard and countless planetary de legion: the Imperial G s Inquisition and the Tech-Priest forces, the ever-vigilant icus, to name but a few. But of the Adeptus Mechan they are barely enough to for all their multitudes, threat from aliens, heretics, hold off the ever-present mutants—and worse. to be one amongst To be a man in such times is live in the cruellest and most untold billions. It is to These are the tales of those bloody regime imaginable. er of technology and science, times. Forget the pow otten, never to be re-learned. for so much has been forg rogress and understanding, for Forget, the promise of p here is only war. There is no in the grim dark future t nly an eternity of carnage and peace amongst the stars, o of thirsting gods. slaughter, and the laughter the teeming masses, Yet there are those who rise above and servility of mankind. The rejecting the conformity heretics, lost, and damned—but they ignorant call them traitors, isciples of the Dark Gods. know themselves as the D
 
-7
-
 <!-- page 9 -->
 
 ## Embrace the Power of Chaos W
 
 elcome to BLACK CRUSADE, a roleplaying game of personal power, betrayal, and forging an epic destiny with one’s own hands. You take on the roles of heretics, worshippers of the Dark Gods of Chaos fighting against the crumbling monolith that is the Imperium of Man. The Imperium is the massive empire of humanity, stretching from one end of the galaxy to the other. However, it is beset on all sides by threats; both human and alien. It is also a harsh, cold regime, enforcing its rule with the iron fist of its mighty armies. The Imperial Guard, the Imperial Navy, and above all, the genetically enhanced superhuman warriors of the Adeptus Astartes, the mighty Space Marines. Though the galaxy of the Imperium is vast, there is another realm, alongside which the Imperium is nothing in comparison. The Realms of Chaos, the warp, the immaterium, all are names humanity has given this parallel dimension. None, however, can hope to encompass it, for the warp is a realm of infinite size, infinite possibilities, and infinite madness. Humanity makes use of the warp. Starships travel through it to reach the far ends of the galaxy, astropaths send messages through it that would take centuries to travel across realspace, and those blessed (or cursed) with psychic potential can manipulate the warp’s energy to do miraculous and terrible things. However, the immaterium is far from a resource to be harvested, or even an ally to be trusted. The warp is a realm of swirling emotions, of thought made manifest, and of the purest chaos. Deep in the darkest corners of the immaterium, vast, unknowable intelligences move like sharks beneath the surface of the ocean. They speak to mankind, offering power at a price. And though the price may be steep, it is one many gladly pay. As a disciple of the Ruinous Powers, you have turned your back on the Imperium. You
-
-8
 
 have abandoned the oppressive society of mankind, and turned to those unknowable entities within the warp: the Dark Gods of Chaos. Now you fight for your new masters, or only for yourself, to gain plunder, glory, and infamy. Perhaps you will gain enough power to lead your own armies, rising up to command your own Black Crusade! BLACK CRUSADE centres around a small group of powerful individuals, the warband. You, the players, take on the role of members of that warband, either as Traitor Legionnaires (Space Marines who have turned from the Imperium and embraced Chaos) or powerful human renegade and heretic Disciples of the Dark Gods. Though you have only yourselves to rely on, you are some of the most formidable warriors and dangerous adversaries in the galaxy, and there is much you can accomplish with your own hands. The game focuses on your warband’s rise to power and glory. Your characters must be resourceful, powerful, and bold to succeed. As you accomplish great deeds and defeat powerful foes you accrue more infamy and fortune. Meanwhile, you are constantly being infused with the attentions of the Ruinous Powers, attentions which can have very real effects and corrupt you in body and mind even as they give you greater abilities and powers. You must earn enough renown and infamy to impress the gods and be elevated to immortal daemonhood upon your end. Perhaps you may even be one of the very few skilled enough to earn the infamy required to lead your own Black Crusade before your apotheosis.
 
@@ -213,8 +199,6 @@ From the deadly Harlequins to the servants of the hated Imperium, this chapter p
 
 This book includes an adventure optimized for starting characters. A mysterious invitation provides the spring-board for intrigue, chaos, and the introduction of larger adventures.
 
-9
-
 <!-- page 11 -->
 
 ## The Galaxy
@@ -239,15 +223,11 @@ nsane savants argue that the material universe experienced by mortals represents
 
 Be proud on this day of your ascension to manhood. Now that you have seen two hands of winters pass you are children no more. Breathe deep of the dream smoke and listen. On this, your first trip into the men’s yurt, I impart to you a great mystery of our people (the tale of our origins) so that you might know your place in the universe. In the beginning there was the void, and only the void, and the gods moved across the face of the void and they were made wholly of it. Some will tell you that a void is a nullity, a nothingness. They are fools. The void is everything; its infinitude encompasses all possibilities and their ultimate annihilation. It pleased the gods to shape the void as they passed through it, giving it form at their fancy for a time before their makings collapsed back into primordial sea. When the gods met they battled and coupled in equal measure, their shapeless offspring sleeting into the void to lie forgotten in the shadows. So it was for an eternity, with only the void lit by the fire and lightning of the gods at sport. Eventually tiring of the vastness the gods at last laid aside their differences and determined to create a Reality for their mutual pleasure. They took turns naming the laws they would make for the place: The Warrior ruled that the strong would always dominate the weak. He did this because he knew his followers would triumph as they were mighty and warlike. The Prince decreed that the heart would always rule over the head. He did this because he knew that the honeyed tongues of his followers would be able to sway their enemies through desire. The Deacon demanded that all beings should be mortal, so that which lived must inevitably die. He did this because he knew that then all would ultimately come to rest within the narrow houses of his domain.” The Magus forbore to name any single rule of his own and instead reserved the right to make exceptions later as he saw fit, with much grumbling from his fellows. The gods were satisfied that they had shaped the crude frame upon which mortal life would be borne, each taking a part of it eternally as their own. They went on to shape the universe as they saw fit. They made a thousand times a thousand laws; that things fall down and not up, that fire needs air to burn, that rock should be solid, that water should flow, on and on they went, now trying to outdo one another in the many ways to bring restriction upon the formless void. Their laws crystallised inside the primordial ocean and became the skein that we know as the loom of fate, and upon that skein the detritus that we know as Reality began to gather. So it was that our miserable, mortal realm was made and life stumbled forth, a plaything for the god’s sport woven from the dross of primordial Chaos by their passing whimsy. So think not to call upon the gods and have them hear your prayers, they gave us the gift of all that we are and they care nothing for it. Less than the dust beneath their feet are we. - Three Wolf, truth-talker of the Red Hunters drill-clan, Messia.
 
-10
-
 <!-- page 12 -->
 
 and infuse the tiny chips of physicality that are planets and suns to mortal eyes. They declare that what humanity sees as “reality” is only a mask, a cloak of normality over the vast and swirling ocean known as the Immaterium, the warp, or the Realm of Chaos. The raw, unfocused energy of the Realm of Chaos forms a parallel dimension to the material universe, a place of infinite possibilities where emotion and symbolism hold sway. The Realm changes constantly, ebbing and flowing in different locales as it does so. The flows, swirls, and eddies that it creates can form patterns and designs, drawing similar energies into themselves until they achieve a level of consciousness and purpose. When they find the courage to acknowledge the existence of such powers men call them the Chaos gods. Many nameless gods have been cast up by the warp only to be swept away again by the slow beat of aeons, but four great powers of Chaos seem eternal; Khorne the Blood God, Slaanesh the Prince of Pleasures, Nurgle the Lord of Decay, and Tzeentch the Changer of the Ways. In primitive cultures countless creation myths are told of the formless void before the coming of the gods. In some tales the gods are said to have shaped the world from parts of themselves, in others they slay a great beast and use its bones to lay the foundation of creation, in others the mortal realm is formed from the debris left by their great battles with one another. Seers and magicians of more studious societies make complex arguments for the material universe having given birth to the Chaos Powers rather than vice-versa. They hold that the ocean of primordial essence that we now see as the seething Realm of Chaos was calm and undisturbed until it began to be altered by mortal passions and desires.
 
 Materially it matters little what came first. The Chaos Powers are real, tangible forces in both the Realm of Chaos and the material universe. They absorb the energies of countless souls in turmoil, waxing ever stronger on the hopes and fears of mortals until they have become truly god-like entities. If mortals truly gave birth to the entities that have become the Ruinous Powers no hint of mortal frailty remains. The gods of Chaos represent absolutes completely unsullied by indecision or mercy. Even beyond the Realm of Chaos there are some that give their fealty to the Ruinous Powers. Those that proclaim themselves followers of the Chaos gods must cleave their own path, and soon learn to fear the “blessings” of their deities. Countless gibbering madmen have declared that they have seen the true face of Chaos and received messages from the gods. Physical corruption, mutation and stigmata are apt to sprout from the followers of Chaos like unholy fruit. Even so many that lust for power disregard such risks, thinking they can evade the consequences of meddling with powers beyond comprehension. The gods care nothing for their followers or their machinations, granting them unimaginable power or withdrawing it from them just as quickly as their fickle whims decree. Mortals are mere playthings to them, to be used and cast aside at will, at best the objects of momentary fascination. Perhaps they know that once the process of a soul’s corruption has begun it becomes inevitable, and that the taint of Chaos will bring living souls to the gods whether they declare themselves devout or not. It is more likely the Ruinous Powers are simply unaware of the mass of mortality in any conscious sense because their state of existence and motivations are too vast and alien to comprehend. The gods of Chaos are such remote and terrifying entities that most mortals only hope only to escape their notice.
-
-11
 
 <!-- page 13 -->
 
@@ -258,8 +238,6 @@ Materially it matters little what came first. The Chaos Powers are real, tangibl
 –The Lost and the Damned
 
 One of the four great Chaos powers is Nurgle. He is most commonly called the Lord of the Decay but he is known many names; the Fly Lord, the Great Corruptor, the Master of Pestilence. The power of Nurgle is embodied in entropy, morbidity, disease and physical corruption. Of the four great powers Nurgle is said to be the one most involved with the plight of mortals. Through the gifts of raging fevers and shaking chills Nurgle’s hand is upon them from cradle to grave. Few escape the touch of Nurgle in their lives. He is sometimes called the Lord of All because all things, no matter how strong and secure, fall to physical corruption in the end. Every Chaos power embodies the hopes, fears and other strong emotions generated by mortal beings. In the case of Nurgle, their fear of death and disease is the source of his greatest power. The mortal’s unconscious response to that fear— the desperation to cling to life no matter what the cost—gives Nurgle an opening into their souls. The whispered prayer of a parent over a fever-struck child, the anguished pleas of the dying man for one more day of life; these are meat and drink to Nurgle. Nurgle is typically depicted as an immense, bloated humanoid, his body swollen with putrefaction. His skin is shown as leathery and necrotic, his surface pocked with
-
-12
 
 running sores, swelling buboes and oozing wounds. Internal organs bulging with decay spill through splits in the ruptured skin to hang like bunches of scrofulous grapes around his vast girth. Nurgle is often illustrated with hordes of tiny daemons bursting forth from its pustules and suckling upon foulness. The deranged worshippers of the Lord of Pestilence say that he concocts diverse contagions to inflict on the material universe for his amusement, and many of the most infectious and horrible diseases are Nurgle’s proudest creations. It is their belief that those who die caught in the grip of one of Nurgle’s terrible poxes are swept directly to his realm. Those that sing the praises of Nurgle loud enough are sometimes spared so that they can spread his blessings further, for the church of the Fly Lord is always open to all. Nurgle has many supplicants but there are few with the fortitude to declare themselves as his champions. The few that can survive Great Corruptor’s manifold blessings exhibit a feverish, morbid energy and a preternatural resistance to physical damage. The power of Nurgle waxes and wanes as his pandemics sweep across the galaxy. When untold billions fall prey to the newest plagues his strength can overshadow that of any of the other Chaos powers for a period. At other times the power of Nurgle withers away to lie quiescent until circumstances are ripe for it to erupt forth once more. Those that fashion themselves Champions of Nurgle represent a dire threat to densely populated worlds, where close-packed populations are vulnerable to a single contagion. Ships in the void are particularly vulnerable to disease and many dying crews have beseeched the Lord of Decay for his intercession. Such was the fate of the Death Guard Legion when it became marooned in the warp on the long journey to Earth during the Horus Heresy.
 
@@ -277,8 +255,6 @@ DLinschoten 6.567.544.M41 ae. rgeon in the port’s largest mercy-house, the Alb
 
 I have found r ecords that Dr. L inschoten travel led widely on Aog before his even he spread tual death. In hi rots and agues s travels without number th rough the pricki ng of patients wi dis th infected inst pensing of contam ruments and the inated potions. His notions of tr eatment through exposure exceeded where he culti sanity to the p vated the disease oint s of those in hi s charge as a far mer tends his cr distemper ops, more solicit s themselves tha ous of the n the mortal fles h that bore them . - Interrogator Jorgan Malpire, during his inves tigations of the Aog Port-Moon
 
-13
-
 <!-- page 15 -->
 
 ## KHORNE
@@ -288,8 +264,6 @@ I have found r ecords that Dr. L inschoten travel led widely on Aog before his e
 –The Tome of Blood
 
 Khorne is the Blood God, the angry and murderous lord of battle. He is said to be the warrior god whose bellows of insatiable rage echo through time and space back to the first act of violence ever committed. Devotees of the Ruinous Powers have debated forcefully about the primogenesis of the Blood God for millennia. Some hold that it was the will of Khorne that first impelled a primitive to seize a rock and brain one of his fellows in a fit of murderous rage, thereby triggering the spiral of violence that fed the Chaos Power into the formidable force it has become. Others declare that it was the first mortal impulses of fury that breathed life into Khorne, and that he represents the primitive lust for violence lurking in every mortal heart. However, the true disciples of Khorne care nothing for such debates as they are fully engaged with slaying all that come to hand. Khorne’s followers are the most ferocious warriors in the universe, and the Blood God abhors magic, sorcery and other unworthy tricks. The blood of magi is said to make a particularly welcome sacrifice to Khorne’s unquenchable thirst.
-
-14
 
 Some justify their slaughter through honour, bravery or pride but the most fanatical know that only the bloodshed matters. Khorne’s disciples believe that His great throne of brass sits upon a mountain of skulls in the midst of a sea of blood, evidence the sacrifice of his countless followers slain in battle and the multitudes killed in his name. They hold that Khorne is the Chaos Power that embodies mindless and absolute violence, the wild blood lust that, once unleashed, yearns to destroy everyone within reach whether they be friend or foe. Such true believers are few in number and they grow fewer all the time as his devoted followers gleefully send one another into his embrace, knowing that Khorne cares not from where the blood flows. Depictions of Khorne often show him as a titanic, armoured figure covered from head to foot in plates of strange and alien design. The figure’s armour is usually elaborately carved and worked with a repeating skull motif while his head is covered by a great winged helm showing a bestial, snarling face beneath. In most images, Khorne bears a rune-covered sword or axe, though in more primitive cultures he is often shown only with fists or claw-like hands. In spite his apparently self-destructive aspects Khorne is overtly the most potent and active of all the Chaos Powers. Endless wars and bloodshed in the mortal realm fuel it with the skulls of the slain, constantly drawn into its raging depths. Khorne needs no honeyed promises or convoluted plots to draw mortals into his realm; the anger and fury lurking just below their civilised demeanour is often more than enough. The path to Khorne’s domain can be just as slippery as any represented by the other, more subtle Ruinous Powers. The instinct to violence is a necessary one in a hostile universe, and is lauded in protectors or liberators. Many societies must
 
@@ -305,8 +279,6 @@ for whatever they face. Their immense pride in their fighting abilities rarely p
 
 ce, e trees gibber with rage, the earth writhes at his presen ome in the full panoply of battle. At his passing th “And lo’ we beheld a Daemon Lord c ortal flesh and his wine mortal blood. e hunts the enemies of his Master, for his meat is m and the stones shout their hate to the uncaring sky. H fill the sky with a wailing that stirs pe of an axe. Its songs of blood and hatred echo forth, and At his left hand moans a Daemon, bound in the sha hey chomp upon the shades and spirits untsmen all, straining at the leashes of the hounds. T the dead. At his right hand stand lesser Daemons, h . other, so that all may sample the sweetest of meats they have harried, throwing morsels of innocence to each and darker than midnight. Each holds a rmour fluted and chased with gold, brighter than the sun Behind him wait the Legions of his Master, arrayed in a han death for those who hear it.” lade. Each joins the chorus of Chaos, a promise worse t shrieking sword, and each shrieks in disharmony with his b
 
-15
-
 <!-- page 17 -->
 
 ## SLAANESH
@@ -316,8 +288,6 @@ ce, e trees gibber with rage, the earth writhes at his presen ome in the full pa
 –Tyrell, Renegade Lord of Arden IX
 
 Slaanesh is also known as the Lord of Pleasure, or the Prince of Chaos. It is the Ruinous Power dedicated to the pursuit of hedonistic pleasures and the overthrow of constraints. It is said that Slaanesh is the youngest of all the Chaos gods, and was brought into being by the decadence of the galaxyspanning Eldar civilisation. Slowly, over many centuries, the projected lusts and desires of the highly-psychic Eldar coalesced in the warp to create the new power. As the entity grew, the Eldar themselves were increasingly affected by its influence, driven to new heights of depravity in pursuit of their jaded lusts. The spiral became tighter as the increasingly frenzied activities of the Eldar spurred Slaanesh towards full wakefulness, even as its dreams stirred their darkest desires. The Eldar race became trapped by its own dark nature, one that asserted itself more and more as Slaanesh’s influence grew. The more it drove them into moral, social and artistic decadence the more the Eldar fought against it, but it was a hopeless struggle. Slaanesh was like an expanding balloon, straining outwards as pressure built inside, and it was only a matter of time before it burst. In the moment of Slaanesh’s birth the golden empire of the Eldar was irrevocably shattered. The terrible psychic scream of the newborn god shattered heaven
-
-16
 
 and earth, its shock-wave spreading outward through the warp to deal a numbing blow to the soul of every living thing. It was too much for the psychically attuned Eldar to endure. Their souls were drawn into the growing Power of Slaanesh and their bodies evaporated as Chaos boiled into their minds. The warp energy unleashed by Slaanesh’s birth tore out the heart of the old Eldar empire and transformed into it the vast region of warp overlap now called the Eye of Terror. Wherever Eldar populations were densest, the warp literally spilled through their minds and into realspace, creating new areas of warp overlap all over the galaxy. The once-proud Eldar were left a broken, hunted people scattered through space, bitter with the knowledge that if not for them, Slaanesh—the Depraved One, the Great Serpent, She Who Thirsts—would never have been born. Slaanesh represents the locus of the fallen Eldar race’s deepest desires; the yearning for luxury and hedonistic over-indulgence, the exercise of cruel and unnatural passions, the pursuit of forbidden vices and unspeakable carnality. The Pleasure Lord always holds open the thrilling promise of the forbidden and the exotic beyond the boundaries of moral and societal laws. The siren call of its illicit pleasures draws everything from jaded planetary governors to mass pleasure cults onto Slaanesh’s paths. Of all the Chaos Powers the Prince of Pleasure can offer the greatest temptations to the common man, those without any desire to be conquering warriors or clever sorcerers. The first weavings of Slaanesh’s subtle influence can be as humble as a desire for rest or as simple as an end to hunger and he is said to capture many souls both willing and unwilling in his nets. The followers of the Prince of Chaos pursue ever-greater heights of experience, seeking pleasure in increasingly extreme and outrageous fashion. Slaanesh’s influence often
 
@@ -333,8 +303,6 @@ Their physical forms are both beguiling and monstrous, fairness and foulness int
 
 Servants of Slaanesh, by their i ncantations, conjuration and accursed crafts , have seduced, depraved and corrupted both Man and Beast, bringing them low in the sight of others. Numberless are their enormit ies and horrid offences; heinous and wicked their every action. Revelling in perversity and debasement, twisted in min d and body, these insidious servitors of the Pleasure Lord take delight in a ll manner of abominable and unclean deeds. The denizens of Slaanesh spread the depravi ty of Chaos to the unwary and uncaring with heretica l crimes that cry out against nature and the t rue order of the world. Amassed on the field of battle , the electric colours of their contorted form s offend the eye as their diseased lewdness offends the mind. Half-bared torsos of pink and blue b oast of unreined lust; others display limbs of glistening greens and yellows—pale shades of corruption which belie the darkness t hey hide inside. They have abandoned the last vestiges of true decency and sacrificed their h umanity to serve the Dark Power of the Master of Carnal Joys and spread his corrup tion among the innocent.
 
-17
-
 <!-- page 19 -->
 
 ## TZEENTCH
@@ -344,8 +312,6 @@ Servants of Slaanesh, by their i ncantations, conjuration and accursed crafts , 
 –De’Lanishel, Eldar Warlock
 
 The enigmatic Chaos Power Tzeentch is known by many titles including the Changer of the Ways, the Master of Fortune, the Great Conspirator, and the Architect of Fate. These titles reflect its masterly comprehension of the twisting paths of destiny, history, intrigue, and plots. The hopes and plans of every man and every nation whisper through its many-chambered mind. Its all-seeing eye watches as plots unfold and intrigues alter the course of history. Although far from the first to exhibit such traits, mankind is a notably volatile and ambitious species. Tzeentch feeds upon the need and desire for change that is so much a part of human nature. All men dream of wealth, freedom and a better tomorrow. The confluence of these desires creates a powerful impetus for change, just as the ambitions of leaders create a force that can change history. Tzeentch is the embodiment of that force. Tzeentch is not content to merely observe the fulfilment and disappointments brought by the passage of time. It works its own schemes, plans so complex and convoluted that they touch upon the lives of every mortal, whether they know it or not. Tzeentch’s true intentions are hidden behind layer upon layer of interweaving plots so convoluted and so long-term that no mortal can hope to understand them. Perhaps Tzeentch
-
-18
 
 plans to overthrow the other Chaos Powers, or to extend his dominion across mortal realms, or to achieve some unguessable apotheosis. Perhaps Tzeentch plots endlessly because that is its driving force, and its schemes can never achieve fruition as they twist constantly into new plans and conspiracies. Whatever Tzeentch’s ultimate purpose, he pursues it by manipulating individual lives and thereby altering the course of history. The aura of magic and power around the god Tzeentch commonly draws influential people into its orbit; leaders, generals, and merchant princes looking for a way to pursue their ambitions or overcome their enemies. A glimpse of the future can be all that it takes to win a political conflict or close a deal, a simple spell might bury evidence of wrongdoing where no investigator would ever find it. All of these possibilities make irresistible temptations for those that dare to follow the path of Tzeentch. A subtle nudge here or there and these influential individuals can in turn enmesh millions of lives in Tzeentch’s grand schemes, lending it a disproportionate amount of power in comparison to its number of followers. However, few of Tzeentch’s plots are straightforward, and many at first appear contradictory or even seem to act against its own interests. Only the Changer of the Ways can see all the threads of potential futures weaving on the loom of fate. Of all the Chaos Powers, Tzeentch is said to be the most accomplished magician. Warp-magic is one of the most potent of all the agents of change and wielding it requires matchless ambition and hunger for power. Those who style themselves Champions of Tzeentch are often sorcerers of the most powerful kind. Any individual that pursues the learning of warp lore eventually discovers Tzeentch and feel the subtle tug of the rewards it can offer. Of all the Chaos Powers, Tzeentch
 
@@ -361,8 +327,6 @@ Empyrean, briefly whirling into existence where the winds of magic blow strongly
 
 haoticians of Chaos. There I beheld the C e drunk so deeply of the winds se corrupted spheres that hav s of the Screaming Vortex, tho at I saw the Gloaming World And let it be noted th g that their oice spoke in my vision, sayin trolled their entire world. A v urge the mind’s eye, and con anifold blasphemies apt to sco s sorcerers wielded magic in m of Q’sal. These Chao iah. righteous paths of the Omniss many a foul reflection of the aw that they did indeed make equal measure. As it spoke I s rom magic and technology in society is one forged f d soared aloft in vessels impelle master’s command. Sorcerers animating cold metal at their spirits would in other worlds, appeared to serve as machine On Q’sal, bound daemons ted worlds ves across the void. On benigh heir world and carry themsel e Immaterium surrounding t even the turbulent tides of th owerful that they could pierce by warp-magics so p ium. oe to the citizens of the Imper ents destined to bring great w ng souls for ships and armam that bought their wares, tithi e from pirates and renegades they made great trad d ontemptuous of mysticism an o gods. I saw that they were c os power, and acknowledge n profess to follow no single cha told me that the Chaoticians The voice spoke again and rlds were it a more dire threat to other wo aoticians of Q’sal would pose all else. I saw also that the Ch knowledge is revered above eir pursuits a science in which mummery, calling th eir schemes te rivals that it was rare for th the downfall of their immedia so fully absorbed in plotting other. Their great power was y for scheming against one an not for their proclivit could never be permitted. re portent that its culmination her power and was of such di eir scheming served some hig itself. I perceived then that th extend beyond Q’sal r. ed by the Great Conspirato f Q’sal have become enmesh inion that the Chaoticians o s have offered me the firm op those who study such matter On hearing of this vision Architect of Fate. superstition—Tzeentch, the er that they dismiss as mere ition are nurtured by a pow e that their hubris and amb Little do they realis eretica Delirium r Melkam Rang’s Librus H – Excerpt from Inquisito
 
-19
-
 <!-- page 21 -->
 
 ## The Age of the Imperium
@@ -372,8 +336,6 @@ haoticians of Chaos. There I beheld the C e drunk so deeply of the winds se corr
 –Inquisitor Czevak’s address to the council of Ryanti O
 
 ver one hundred centuries ago the all-powerful Emperor of Mankind was interred in a huge stasis crypt called the Golden Throne in the bowels of the Imperial palace on Ancient Terra. He has not moved or spoken in thousands of years, but his legacy lives on in the vast Imperium he helped to forge through an era of violence and conquest. In the intervening span the Imperium has slowly crumbled, battered by wars from without and dissension from within, but it remains unbelievably powerful. A million worlds united in the name of Humanity; monotheistic, xenophobic, paranoiac, and fuelled by war. With its vast fleets and uncounted armies the Imperium remains probably the single most powerful entity in the galaxy. The Adepts of Terra cling to power ferociously, ruling on in the name of the corpse on the Golden Throne despite the Emperor’s millennia-long silence. They hold the worlds of the Imperium in a constant state of terror, proselytising their zealotry and feeding the fears of the populace to keep them cowed and malleable. An Imperial citizen is raised from birth to believe that unseen forces are gathering to attack them and that their way of life could be destroyed at any moment, and that only the Emperor stands between them and damnation. Under the guise of protection whole populations are held hostage to authoritarian controls; searches, seizures and summary executions are routinely justified under the banner of omnipresent threat. The Imperium thrives on war and oppression. Its weapon factories and shipyards run night and day, arming its forces, and faceless conscripts by the billion are hurled into conflicts they cannot win. Imperial citizens are indoctrinated from birth to hate and fear outsiders, and at any given time the Imperium is fighting dozens of genocidal conflicts. This perpetual state of war and fear has served the Imperium well over its many centuries of existence, reinforcing its self-righteous declaration of itself as defender of humanity while driving a wedge between itself and other races. The Imperium’s ponderous, gargantuan military grinds relentlessly forward seeking new wars to embroil itself in, driven by its own momentum and blind arrogance. Some joke that an outbreak of peace would be the greatest disaster that could ever befall the Imperium, but in truth the Adepts of Terra are quite able to find enemies in their own ranks. Planets groaning too loudly beneath Imperial tithes are quickly branded as “traitors” or “heretics” and just as quickly feel the iron heel of the Imperial military on their necks. On loyalist Imperial worlds witch hunts are actively promoted by the authorities, in particular mutants and psykers are mercilessly singled out and hunted down. Mutants are killed out of hand
-
-20
 
 on many planets amidst calls for ‘genetic purity’, but in places where they are too numerous and too vital to the economy wipe out they are pushed into an underclass despised and feared by “normals.” Psykers have the crueller fate by far. The Imperium lays claim to any individual showing the slightest psychic ability. Periodically, often decades apart, the ominous Black Ships and the agents of the the dreaded Inquisition come to each Imperial world to demand its crop of psykers for processing on distant Terra. The slightest flicker of potential is enough for the Inquisitors, and their holds are filled with thousands, young and old. All but the tiniest fraction of those who enter the Black Ships are never heard from again. Legends abound of their eventual fate; some say that their souls are fed to the Emperor and that a thousand are sacrificed every day just to keep his guttering life-spark vital. Others say the psykers are blinded and castrated in both their bodies and powers, and that once diminished they are joined to a great choir that endlessly chants mindless praises to the God-Emperor into the uncaring void. Whatever the fate of the psykers may be, the coming of the Black Ships is a great terror for any world, and their appearance frequently triggers rioting and rebellions from peoples unwilling to give up their own family members to feed the Imperium’s voracious appetite. Such resistance is ruthlessly crushed by whatever means necessary. The Imperium is said to encompass a million worlds but accurate numbers are impossible to gauge. In the time taken for reports to cross the galaxy conquered worlds are regained and new ones are lost more quickly than Administratum scriveners can update their ponderous data stacks. The worlds of the Imperium include every conceivable type, from isolated colonies to thriving hive worlds, from mono-culture agri-worlds and vast
 
@@ -395,8 +357,6 @@ not prevent billions of them being swept up in endless wars or liquidated in the
 
 The Adeptus Terra is divided and sub-divided into countless subordinate departments and divisions large and small. The whole is so vast that no one can enumerate with certainty the exact number and purpose of all the parts of it. For example the innumerable scribes, assayers, clerks, and functionaries of the Adeptus Terra are known as the Administratum. Each sub-department of the Administratum has their own writs, legislation, authorisations and areas of responsibility painstakingly preserved and passed down from generation to generation of its membership. In some cases sub-departments exist that are still supposed to report to senior echelons that have long since been abolished, others exist for the express purpose of destroying data collected before it can be seen by anyone. In the Administratum, a hundred centuries of toil has erected a massive edifice to mediocrity and rote, with positions handed over from father to son and dogma completely replacing logic. Under its auspices superstition and ritual have become enshrined as unbreakable law. The monumental structure of the Adeptus Terra drives deep into the heart of human existence for those living beneath the Imperium’s shadow. Facts, censuses, and tithes are taken and gathered with mechanical regularity. On Ancient Terra, mountainous cogitator banks absorb input and spit out projections, robed priests dutifully record the results, and pass them along to others with no understanding of their contents. Policy is made and orders are issued with little thought or consideration of the outcome, the interlocking wheels of bureaucracy grinding slowly forward like the mechanism of an ancient and ponderous clock. Armies may be dispatched to wars long finished, or tithes of food taken from famine-struck peoples, but the Adeptus Terra is too vast and monolithic to even perceive, let alone correct, such oversights. Legend has it that the priesthood of Earth has expanded its bureaucracy across so much of the planet’s surface that grass and water have long since become forgotten memories buried under kilometres of rockcrete and plasteel. It’s said that miles-long queues of supplicants snake through the grey, faceless wastelands of administration blocks awaiting to see someone in authority. To undertake a journey to Terra is far beyond the means of most citizens, but millions do so each year only to become caught in a labyrinth of centuries-old bureaucracy. In some cases petitioners are born of parents waiting in line, grow old, and eventually die giving their place to their own offspring. “Queue wars” are frequent occurrences when ragged hordes of desperate citizens reach their breaking point and must be brought to bay with the shock mauls and shotcannon of the Adeptus Arbites.
 
-21
-
 <!-- page 23 -->
 
 #### THE ADEPTUS MECHANICUS
@@ -406,8 +366,6 @@ One huge agency of particular note is the Adeptus Mechanicus, sometimes called t
 #### THE PLANETARY GOVERNORS
 
 Only a handful of planets are administered directly by the Adeptus Terra, the Ministorum or the Imperial Space Marines. Beyond the precincts of Earth, the Adeptus Terra generally exercises its control of other worlds through its appointment of their Planetary Governors. These are local rulers lent Imperial support in exchange for their unquestioning loyalty. A Planetary Governor holds the nominal rank of Imperial Commander within the Adeptus Terra and is in turn held directly responsible for the order and productivity of their world. If they are successful, the Administratum is content to take no further interest in their world beyond collecting its tithes, leaving the governor free to rule as he sees fit. Withholding tithes and failure to keep order or execute Imperial decrees in a timely fashion are grounds for summary execution. The Planetary Governor’s role is a critical one; he or she must continually walk on a knife’s edge between the wants of their own society and the requirements of the Imperium. The exchange with the Imperium is not always entirely one-sided; the trade and technology gained may improve a world, and Imperial forces backed up by more rigorous laws make it a safer place. However, with so many worlds living under a continual state of martial law, the populations they control are often opposed Imperial rule, and their higher echelons especially so. It falls to the Planetary Governor to enforce unpopular new laws and extract additional taxation while placating a dizzying plethora of Imperial authorities, departments, and offices with their own demands. Some Planetary Governors try to balance the needs of their society against the demands of the Imperium with varying degrees of success, although liberal agendas are frowned upon by those in high office. Most Planetary Governors take the
-
-22
 
 easy route and dedicate themselves only to appeasing their Imperial masters no matter what the cost to their homeworld. Indentured servitude, strip mining, and mass industrialisation become common practices on such “civilised” worlds. Rebels and dissenters can always be crushed with the ready and often uninvited assistance of a number of Imperial agencies. In the cycle of oppression that develops the Planetary governor increasingly comes to rely on the Imperium for their support to keep his or her position, the Imperium in turn calls for higher tithes to justify their support and the Planetary Governor becomes less popular still. The stronger the grip the Imperium gains on a world the less likely the Planetary Governor is to rebel.
 
@@ -431,13 +389,9 @@ By far the most shadowy and frightening organisation of the Imperium is the drea
 
 Humankind spread across the stars far before the rise of the Imperium. Long ago in a forgotten golden age innumerable worlds were settled by humans, and dozens of different cultures flourished across the great wheel of the galaxy. Within the Imperium this first great expansion by humanity is known as the Dark Age of Technology. That Age is believed to have begun slowly, as multi-generational colony ships crawled across the void at sub-light speeds. However, as mankind discovered the secrets of warp travel their expansion accelerated rapidly. Whole worlds were terraformed by these first waves of colonists, and their handiwork is still apparent thousands of years later. Many of the scientific wonders of that age are unparalleled in modern times, and most of the greatest creations made by the ancients are reckoned irretrievably lost during the ensuing Age of Strife. Tech-scholars and autosavants of the Adeptus Mechanicus obsessively seek out traces of technology left from the Dark Age of Technology,
 
-23
-
 <!-- page 25 -->
 
 as its sophistication far exceeds anything built later. Some few artefacts are found from time to time, objects that have endured down the millennia due to the craftsmanship and forethought of their makers. On occasion a ship that has lain trapped in the tides of the warp for aeons is cast out into the material universe and brings with it a treasure house of Dark Age technology for those bold enough to seize it. Whatever the source might be, the adherents of the Cult Mechanicus descend on Dark Age technology like a pack of jackals. Their Explorator fleets comb the stars constantly, and are always alert for the slightest rumour. One discovery that has been key to the rise of the Imperium is Standard Template Construction technology—the STC system, as it has become known. It appears that the technomancers of the earliest times created a robust automated factory program to support their emerging colony worlds, complex systems that could be adapted to local conditions and use a variety of raw materials. Templates have been found for everything from gigantic plasma reactors to steam-driven traction engines that were created to fulfil the needs of the colonists. However, most of the templates from the Dark Age of Technology are lost, and as such, the even a single template is a treasure beyond compare. Each new discovery is dutifully filed and hidden away in the archives of the Adeptus Mechanicus. Knowledge is power in the Imperium, and in many ways the STC system embodies the highest knowledge mankind can now achieve. The Dark Age of Technology exists only in myth in modern times, and the causes of its ending are poorly understood. Many cultures share similar stories of a breakdown of the golden age, of entire regions becoming isolated by raging warp storms and turning against themselves in crippling wars. Others tell of a time of apotheosis for mankind, when mutations and psychic powers became increasingly prevalent, and predatory beings from warp space used such open conduits to feast on the living. Worshippers of the Ruinous Powers maintain that these times were the triumph of Chaos, when mankind’s first fumbling attempts to rule over the mortal realm were cast down into anarchy by cackling daemons from the warp. Whatever the cause, the Dark Age of Technology gave way to the Age of Strife. The patchwork remnants of human civilisation fought against each other as well as the hordes of aliens now swarming in to sack their worlds. Many human civilisations were enslaved or completely wiped out; others reverted to barbarism as order crumbled. Only worlds where the rising tide of psykers was rigorously repressed evaded the plummet into nightmare and madness. Earth itself became completely isolated by warp storms for several thousand years, collapsing into a state of total anarchy, with savage gangs of tech-pirates roving the ruins of its ravaged continents. Followers of the Emperor claim that he first appeared on Earth during the Age of Strife, and that his true name and origins were obscure even then. The nameless Emperor fought his way to the top of the tribes, conquering them one after another. The Emperor emerged as a saviour, they say, leading armies across Terra in his efforts to re-unify it. The ranks of his armies swelled with eager followers and conquered tribes forced to pledge fealty alike. The Emperor united them all with a vision of humanity made whole once more, free from slavery and the chains of barbaric ignorance.
-
-24
 
 He foresaw a day when his followers would leave Earth and strike out across the heavens to cleanse the scattered worlds of humanity of both aliens and daemons. Some speculate that the Emperor must have had some precognitive sense of the approaching emergence of Slaanesh and the effects of that event on the warp. His psychic acuity is the stuff of legend and undoubtedly it was sensitive enough to sense the coming cataclysm. While Earth remained isolated by warp storms the Emperor was able to ascend to Mars and there he found the Tech-Priests of the Cult Mechanicus still enumerating among the rusting machinery of their predecessors. In perhaps his greatest coup before the creation of the Imperium itself the Emperor convinced the Tech- Priests of Mars that he was the living embodiment of their deity, the Omnissiah, and so won their fealty. The Emperor’s followers like to portray this joining with the Cult Mechanicus as a joyous occasion, the rejoining of two parts of a whole. Despite their propaganda the link was not an entirely comfortable one and, as would be proven later, a large number of the Tech-Priests did not truly accept the Emperor as their living god. Nonetheless, with the Tech-Priests’ help the Emperor set about his final preparation for the coming crusade across the stars. Fearing that the power of Chaos would eventually corrupt all of humanity at some point in the future, the Emperor set about creating mankind’s replacement: the Primarchs. The Primarchs were genetically engineered super-humans with god-like powers, bred for strength and loyalty. The Emperor’s intention was to create an entire race of super-humans from the genetic template of the first Primarchs. He hoped that his efforts would create a laboratory-bred purity completely immune to the influences of Chaos. Followers of the Emperor maintain that the Primarchs were never intended to truly replace mankind, rather that they were to be shining examples of humans free from the taint of corruption. However, the Chaos Powers perceived the Emperor’s schemes and seized the foetal Primarchs before they could reach maturity. Seeing the potential value of the Primarchs the Ruinous Powers did not deign to destroy them, instead scattering them far and wide across the galaxy. The Primarchs developed independently beyond the Emperor’s reach, only being rediscovered later as the Great Crusade advanced. Hence the Emperor lost his first battle with Chaos before he even left Earth. The Emperor was unable to re-create the Primarchs in the time left to him, and even now the birthpangs of Slaanesh were becoming louder and louder as the godling came to full wakefulness. Instead the Emperor evolved a new plan. Using genetic material that had been imprinted from the Primarchs into laboratory golems, he reproduced some of their qualities as discrete biological organs. By implanting these organs into young, growing bodies some of the qualities of the Primarchs could be recreated albeit in a lessened form. In this way the first Space Marines were created, and soon entire legions were created utilising vat-grown genetic material from the Primarchs. Loyalists also portray this event as a source of great rejoicing among the Emperor’s followers, although the reaction of the veterans that had fought for his cause being supplanted in this manner can be imagined to be less than effusive. Nonetheless
 
@@ -451,8 +405,6 @@ The Emperor first directed his forces in pursuit of his lost Primarchs, no doubt
 
 the Primarch’s court and performing one or more impossible deeds—usually including defeating the Primarch himself in combat—before the revealing his true identity as the Emperor. In the legends the awestruck Primarch pledges lifelong allegiance to the Emperor and happily joins his entourage immediately. It’s certain that such stories are used to mask the ugly truth that several of the lost Primarchs had to be physically subdued before they would agree to join the Emperor. The Emperor showed great indulgence to his foundlings. As each Primarch was won over they were given command over a Legion of Space Marines raised from their own genetic material. With their Primarch leading them a Space Marine Legion became utterly unstoppable, a fearless army of super-humans that would conquer or perish no matter the odds. Some felt that the love the Space Marines exhibited toward their primogenitors exceeded even their conditioned loyalty to the Emperor. With the Emperor at its head and the Primarchs at his side, the Great Crusade swept all before it. It’s likely that no greater armada has ever been seen in the galaxy before or since. The Emperor’s forces certainly did not lack opposition, and heavy fighting marked their progress. Wherever the silver ships landed the flames of war followed. The Emperor’s followers found many strange and terrible worlds where humans and aliens coexisted, or Chaos reigned triumphant—these they purged most mercilessly of all. Alien empires were driven back and defeated by the Great Crusade; enslaved populations of captive humans were set free. Psykers and mutants were ruthlessly massacred and the followers of the Chaos gods forced into hiding. Many aliens learned to hate and fear the Imperium during the Great Crusade, and the rabid xenophobia of those times has been attributed to all humans ever since.
 
-25
-
 <!-- page 27 -->
 
 In some places coalitions of human worlds had survived the Age of Strife and many of these attempted to resist the Imperialist onslaught from Ancient Terra. Untold billions were killed by the Space Marine Legions and much precious technology was lost when the Emperor’s forces resorted to brute force to overwhelm more advanced worlds. The Crusade’s indiscriminate use of virus bombs and cyclonic torpedoes obliterated secrets that had been preserved for millennia. Increasingly the Space Marine Legions began to find themselves deployed against human populations whose only crime was an unwillingness to join them. The Emperor’s message of unification had changed to one of domination, and those that did not submit were branded enemies to be righteously purged. The Great Crusade rolled onward relentlessly, sustained now by its own momentum as it swept outward to the very fringes of the galaxy. In the wake of the crusading forces the future infrastructure of empire moved into place on the conquered worlds; governments and nobility became subject to the Administratum, the Adeptus Arbites replaced judges and lawmakers, over time even mechanicians and technologists became supplanted by the Adeptus Mechanicus. Planetary Governors took control, providing they met their tithes. Decrees from distant Terra imposed rigorous conformity on wildly divergent peoples and cultures, establishing a pattern of oppression and drudgery that became the norm for life in the Imperium. Despite the warning signs, the majority of humanity rose to the challenge of rebuilding its ancient heritage in exchange for the promise of a better future. For a time the unity and strength of the Imperium seemed unstoppable, and the Powers of Chaos appeared to have retreated to their own realms. It was not so.
@@ -460,8 +412,6 @@ In some places coalitions of human worlds had survived the Age of Strife and man
 ## THE HORUS HERESY
 
 The Primarchs had not escaped their brush with Chaos entirely untouched. As the Great Crusade wore on their dreams became disturbed by the insidious whispers of the Ruinous Powers. Each Primarch’s character was severely tested by the unspoken urgings, each of them thinking that they alone bore such flaws. The future promise of power became a temptation for some; in others their pride or martial prowess opened a path of corruption. Little by little their flaws deepened into obsessions. Fully half of the Primarchs eventually failed the test and were seduced by the Ruinous Powers, their corruption occurring in ways so subtle that they never even suspected that their own loyalties were changing until it was too late. Horus, the greatest Primarch of them all, was utterly convinced of the virtue of the martial ideals for which he fought. He enjoyed the Emperor’s greatest trust and the admiration of the other Primarchs, gaining the title of Warmaster. He had stood at the Emperor’s side from the earliest days of the Great Crusade and through the many long years that followed. Legends say that they fought back-to-back at the siege of Reillis and the Emperor saved Horus’ life. At the battle of Gorro, Horus is said to have repaid the debt by hacking the arm from a frenzied Ork that was intent on choking out the Emperor’s life. As the crusade advanced the Emperor eventually returned to Terra to administer his rapidly growing domain. He entrusted Horus with leading the crusade along the eastern fringes, little realising that by doing so he was planting the seeds of his own betrayal.
-
-26
 
 As the Great Crusade pushed outward Horus had begun to perceive the Emperor’s actions as craven and dishonourable. All too often compromises were made that he felt were weak and unworthy of the Master of Mankind while wanton destruction was unleashed on other worlds on the slimmest pretext. The Emperor abandoning the Crusade forces in favour of returning to the administrative centre of the now-vast Imperium confirmed Horus’ worst fears. The coming age of enlightenment and understanding preached by the Emperor was nothing but a mask for his own pusillanimous greed. Surely the warriors that had fought so hard to conquer deserved some say in how their conquests were ruled? What kind of man seeks to become sole ruler of the galaxy? So, perhaps, the worms of doubt began to squirm in the brilliant mind of Horus. Perhaps he even foresaw a time when the Emperor would have to be rid of him—the mighty warrior with no worthy opponents left to fight. Horus began to quietly lay plans for rebellion. He subtly sounded out the some of the other Primarchs and began the slow process of gathering his far-flung forces. Horus’ Space Marine legions were gradually seduced by their sense of pride and loyalty to their Primarchs into serving the Warmaster above the Emperor. Initially, the Space Marines had little idea that they were being led astray. The taint spread slowly and subtly, and only later when they reached the point of outright rebellion did their veneer of reason fall away to reveal that Chaos had invaded their hearts. In the midst of Horus’ preparations, the Imperial Commander of Istvaan III declared the whole of the Istvaan system an independent principality. The Emperor, ignorant of Horus’ plans, ordered him to move to pacify the rebellious system. The Warmaster was unwilling to be drawn into a planetary campaign just as his schemes were coming to fruition and chose instead to virus bomb Istvaan III from orbit. Twelve billion souls died in a matter of minutes, their rapidly rotting carcasses consumed by a firestorm that enveloped the entire planet for days afterwards. During the bombardment a group of loyalist Space Marines discovered signs of corruption in Horus’ followers. They succeeded in seizing control of the frigate Eisenstein and fled into warp space to warn the Emperor. Horus withdrew to Istvaan V to marshal his forces for the confrontation to come. The Emperor hesitated, shocked by the betrayal of his Warmaster and unable to believe that his friend and general was really marshalling forces against him. However, even as he learned of the betrayal, dissent and rebellion spread throughout the Imperial Army. Meanwhile, on Mars those who had denounced the Emperor as a False Omnissiah saw that their time had come. The Adeptus Mechanicus’ own Fabricator-General, the most powerful Magos of Mars, unleashed ancient, forbidden weapons on the surface of the red planet as Tech-Priests and hereteks fought for dominance. The fragile Imperium tore itself apart as recently-conquered systems declared independence, and newly-appointed planetary leaders seized their chance to declare for the Warmaster. Confusion reigned and at first many failed to recognise the resurgence of the Ruinous Powers, seeing the conflict as a purely political one between Horus and the Emperor. The rot of Chaos spread quickly, passing from the Warmaster’s forces to their allies and even their enemies with shocking speed. Loyalists and rebels clashed on hundreds of worlds across the galaxy. After an almost fatal delay the
 
@@ -483,8 +433,6 @@ into warbands across the galaxy. However, any member of the World Eaters is like
 
 The Death guard followed Horus into heresy, their sense of loyalty to their Warmaster and their Primarch, Mortarion triumphing over their duty to the Emperor on distant Terra. The rebel Death Guard Legion was marooned in the warp during the long journey to Earth to join the attack on the Imperial Palace. A mysterious, unstoppable contagion spread through the trapped fleet, putrefying all it touched. Mortarion himself became infected and in his delirium he called upon the Powers of Chaos to aid his Space Marines. Mortarion’s fevered ravings were answered by Nurgle, and Mortarion became Nurgle’s Champion. The Death Guard survived but they continue to bear the marks of Nurgle’s first blessings upon them. Their once-white armour became stained and cracked where the bubbling foulness of their mortal bodies has erupted to the surface. They bear the three-lobed mark of Nurgle rendered as flies or rotting heads upon banners and shoulder guards. Their bolt guns and chainswords are caked with filth and rust but are no less deadly. Plague and contagion have become the Death Guard’s primary weapons and they can be found anywhere in the galaxy spreading Nurgle’s blessings.
 
-27
-
 <!-- page 29 -->
 
 #### The Thousand Sons
@@ -498,8 +446,6 @@ The Emperor’s Children were one of the legions assigned to crush Horus and his
 #### The Night Lords
 
 Led by their saturnine Primarch, Konrad Curze (also known the Night Haunter) the Night Lords were greatly feared even before the Heresy. Curze believed in the use of terror as a weapon and his foes quickly learned to fear the night. The Night Lords were one of the first legions to join Horus’ rebellion, turning on what they saw as a weak-willed Emperor incapable of having the strength to lead. Even after Horus’ defeat the Night Lords have continued to wage an unremitting campaign of terror against the Imperium. The Night Lords refuse to follow any of the Chaos Gods, and have become cynical, hard-bitten, and frighteningly ruthless warriors. They fight for the pleasure of it, and for the material rewards it can bring, and not for the worship of some deity. They look down upon their more dedicated brethren, whether they are fanatical Chaos Space Marines like the World Eaters, or zealous loyalist Space Marines like the Dark Angels.
-
-28
 
 #### The Alpha Legion
 
@@ -525,8 +471,6 @@ The fighting continued for years, and shook the nascent Imperium to its foundati
 
 hope of knowing the real truth of events. Loyalists hold that at the eleventh hour, the Emperor perceived a weakness in the shields protecting Horus’ orbiting Battle Barge. According to their holy books the Emperor, along with his two remaining loyal Primarchs Sanguinius and Rogal Dorn, teleported aboard the battle barge to confront Horus. Other sources strongly imply that the Warmaster permitted the Emperor to come aboard, perhaps in an effort to bring an end to the bloodshed. A battle was certainly fought, and by all accounts Horus slew his brother Primarch Sanguinius before himself falling prey to the Emperor. The Emperor was mortally wounded in the battle with Horus, and his physical body all but destroyed. Rogal Dorn is said to have retrieved the Emperor’s body and returned it to Earth. There it was interred within the Golden Throne where it has remained, unspeaking and unmoving, for ten thousand years. Pious followers of the Imperial Creed believe that the spirit of the Emperor still resides within the corpse on the Golden Throne, but many doubtful souls have risked charges of heresy by questioning that supposition. The Warmaster’s body was retrieved by his own legionaries and they fled Earth shortly afterwards. Without the key figure of Horus to hold his followers together the rebellion began to fall apart. Recent converts to the Warmaster’s cause switched their loyalties back to the Emperor. The Space Marine Legions turned against on one another, servants now of the Ruinous Powers rather than any overall strategy. As the loyalists rallied rebel forces were crushed on world after world and the corrupted Space Marine Legions, the Traitor Legions as they had become known, were eventually pushed out of Imperial space. Across the Imperium, the cult of the God-Emperor was born. In following centuries it would evolve into the Adeptus Ministorum and the puritanical cult of the Imperial creed. The Imperium itself evolved into an entity built on the foundations of fear and betrayal laid in what became known as the Horus Heresy. A hundred centuries later Horus’ actions are painted in the blackest terms and his turning against the Emperor an unthinkable act of villainy. However, outside Imperial space some remember Horus differently, as a proud warrior who was unafraid to stand against the machinations of the Emperor and whose vision for humanity extended beyond autocratic rulership of Earth.
 
-29
-
 <!-- page 31 -->
 
 ## the Servants of Chaos
@@ -538,8 +482,6 @@ he Imperium is mighty and its reach is long, but the infinite Realm of Chaos is 
 ## THOSE WHO LIVE WITHOUT
 
 The first group of those the Imperium brand as “heretics” are those who live beyond Imperial control by living outside the Imperium. Though the Imperium is vast, its authority stretching from rim to rim of the galaxy, in reality there are vast swaths of space unknown to the Imperium of Man. These regions have many names, including but by no means restricted to, the “outlands,” “wilderness space,” and “The Halo Stars.” Within them, whole civilisations can rise, prosper, and fall, without once knowing of the wider Imperium that surrounds them. Just as the Imperium is vast beyond proper comprehension, so too are the renegade warbands too many and diverse to ever properly catalogue or define. Some may be feral tribes existing on worlds deemed too insignificant to warrant an Imperial presence, their only contact limited to ambitious missionaries and periodic orbital surveys by passing patrols. Others may be independent ships, mining operations, and whole colonies
-
-30
 
 existing in regions too difficult for Imperial ships to reach. On occasion entire star systems that have been isolated by warp storms for centuries re-establish contact with the universe and sensibly opt to keep themselves hidden from the Imperium. The Calixis Sector exists amongst the edges of the galaxy, an established bastion of Imperial control amongst the hazy borders. Thus, it is surrounded by regions of space not under Imperial control. The most prominent is the Koronus Expanse in the Halo Stars, linked to the Calixis Sector by a fluctuating warp passage. Beyond this passage, Imperial rule ends, and all manner of human civilisations exist unknown and undiscovered. However, there are other outlands around the Calixis Sector as well, including the Hazeroth Abyss, the fringes of the Drusus Marches, and the nomad space between the Calixis and bordering Ixaniad Sector. These renegades are as varied as the regions of space they occupy. Some come from the savage worlds of the Koronus Expanse such as Naduesh and Vaporius. Others hail from nomad or heretical clans such as the Meratech Pirate Clans that waged war against the Calixis Sector and were exterminated for their pains many centuries ago. Many of the outlander clans that populate these regions hold that they have survived because they learned to honour the Ruinous Powers, firmly believing that their sacrifices to the gods bring bounty into their otherwise barren existence. Powerful psyker-dynasties dominate some of these groups, and others claim to be parties to daemonic pacts forged by their ancestors when the Emperor still walked among the living. Frequently these peoples take the form of extended clans that share their knowledge only through their blood relatives, maintaining a level of knowhow about ancient technologies or local warp space conditions that astounds outsiders. The Adeptus Mechanicus is particularly sensitive to the existence of such hereteks (of which those in the Meratech clans are a particularly egregious example) and press other Imperial authorities to mobilise and capture or kill them as a matter of priority. Even though some of these groups can trace an unbroken chain of antecedents reaching all the way back to the Age of Strife Imperial authorities view them all as smugglers, pirates ,and renegades. Battlefleet Calixis and other detachments of the Imperial Navy (such as Battlefleet Ixaniad) destroy unregistered ships as a matter of course, and eliminate known “pirate haunts” whenever they can. In consequence many renegade clans have learned to be extremely wary of taking actions that reveal their existence to the Imperium, and when they must do so they often use elaborate measures to disguise their activities. The ranks of the renegades are constantly being swelled by those driven out by the Imperium’s policies; deposed nobles, defeated warriors, disillusioned theocrats, failing merchants, mutants, and psykers all find refuge in wilderness space. It is a savage existence. Many seize anything its owner can’t protect as a matter of course, although they respect armed strength and they understand how to deal for mutual profit. A clever and well-armed renegade can soon establish himself as a king on a feral world with connections to local pirate clans, and from there his ambitions might take him back into Imperial space to burn and plunder. Renegades like these are
 
@@ -557,13 +499,9 @@ Fear of the Inquisition quickly drives these diverse groups underground to form 
 
 A well-established cult has the potential to tip an entire world into Chaos in a very literal sense. Their greatest works of sorcery can open the gates of hell itself and unleash the daemonic legions of the Ruinous Powers. As the mutating power of Chaos saturates the world it becomes a realm not entirely of the material universe and not entirely of the warp: a Daemon World where the laws of nature and reason have been completely usurped by the whims of the Chaos Powers. Here daemons roam freely and are constantly nourished by
 
-31
-
 <!-- page 33 -->
 
 twisting winds of magic and mortals become their playthings with a value only as champions or slaves. Daemon Worlds are a sanctuary for the worshippers of Chaos with the means and courage to flee to them. The Inquisition never rests in its efforts to eliminate the devotees of the Ruinous Powers, but a Daemon World defies even their shadowy reach. No one knows the exact number of Daemon Worlds in the galaxy, nor whether all of them could truly be said to even exist within the galaxy any more. Imperial Navigators have reported worlds in the deep tides of the Immaterium light years away from any star systems and severe warp storms are said to have shifted entire planets across time and space. Certainly the greatest concentration of Daemon Worlds appears to be in the region called the Eye of Terror, the birthing grounds of the Chaos Power Slaanesh, but many other Daemon Worlds are spoken of in myth and legend in different parts of the galaxy. Some hold that every major warp storm has one or more Daemon Worlds at its heart, the source of all the dangerous torrents of warp energy that sustain it. Untold billions of mortals exist on Daemon Worlds, their lives utterly subject to the Ruinous Powers and their bodies marked by Chaos. Many are destined to form warbands battling for the amusement of their masters, hurling themselves against one another while screaming praises to their dark gods. Others are arranged into shuffling prayer gangs that trace the path of vast runes visible only from space; others might sift, weigh, and catalogue grains of sand in vast deserts or endlessly build and then destroy monuments that defy sanity and science. The activities pursued with such vitality and fervour on Daemon Worlds are often nonsensical and contradictory by nature—and apt to change at a moment’s notice.
-
-32
 
 A few Daemon Worlds are dominated by the remnants of the Traitor Legions that once followed Horus. They have become training grounds, forges, and armouries for the Legions’ continuing prosecution of the Long War. Entire regiments are raised and destroyed under their brutal regimes, the veteran survivors reformed and hurled into battle again and again to forge them in the crucible of war. On these hellish worlds anyone is capable climbing up from slave cannon fodder through hardened veteran to valued elite with sufficient skill and élan. The hardiest and most dedicated may some day win a place in the Legion and have their body broken by dark chirurgeons to be remade as something greater than human. The Traitor Legions teach their slaves to hate the Imperium and to despise the Emperor with an unholy passion. Time runs differently on Demon Worlds and veteran Space Marines that stood beside Horus still live on a hundred centuries later in the Eye of Terror and other benighted places. They bitterly remember their defeat before the Imperial palace and have sworn to have their vengeance against the False Emperor on the Golden Throne. Incalculable woe has been unleashed on the Imperium by the Traitor Legions over the millennia since the Horus Heresy. These so-called “Black Crusades” have ravaged the regions around the Eye of Terror and destabilised huge areas elsewhere in the Imperium. Even once the Imperium rallies its vast resources to reconquer territory lost to a Black Crusade, the indelible taint of Chaos is left behind. On recaptured worlds the incidence of psykers and mutations in the liberated populations leaps sharply and cultist cells are always particularly active. The Traitor Legions attempt to erode Imperial power whenever they can and some specialise in utilising renegade and underground elements as parts of a larger conspiracy. Imperial Inquisitors are particularly alert for signs that cult or pirate activity may presage a larger invasion by the Traitor Legions, but with a million worlds to protect their task is a nigh impossible one.
 
@@ -588,8 +526,6 @@ For ease of play, BLACK CRUSADE uses only ten-sided polyhedral dice for its core
 Table 1–1: Percentile Roll Examples
 
 “Tens” Die “Ones” Die Result 7 3 73 4 2 42 0 1 1 0 0 100
-
-34
 
 #### EXAMPLE
 
@@ -669,8 +605,6 @@ he test is the basic mechanic by which success or failure is determined in BLACK
 
 To make a Test, follow these steps. • Determine the Skill or Characteristic being tested. Each Test identifies one Characteristic or a Skill (which is a Characteristic modified by circumstances) to be Tested. • Once the Skill or Characteristic is identified, take the value of the Skill or Characteristic. This is a number between 1 and 99. Once you have that number, identify any modifiers that may affect the Test, either positive or negative. Easier Tests may grant bonuses (such as +10 or +20) to the Skill or Characteristic being Tested for the duration of the Test, while more difficult Tests may impose penalties (such as –10 or –20). In addition, actions and environmental conditions may impose further modifiers. Aiming a gun before firing it may grant a bonus to a Ballistic Skill Test, while running through deep snow may impose a penalty to an Athletics Test.
 
-35
-
 <!-- page 37 -->
 
 #### AUTOMATIC SUCCESS AND FAILURE
@@ -682,8 +616,6 @@ Although technically all actions require Tests, in practice, this would greatly 
 ## SKILL TESTS
 
 The Skill Test is the most common test performed in BLACK CRUSADE. Each Skill is governed by a corresponding Characteristic, which sets the base level of the skill on a scale of 1-100. For example, Dodge is governed by the Agility Characteristic and Scrutiny is governed by the Perception Characteristic. To make a Skill Test, the player first adds all relevant positive and negative modifiers determined by the Game Master to the governing Characteristic. Once the final result is tallied, the player then makes a percentile roll. A Skill Test succeeds if the result of the percentile roll is equal to or less than the final target number after all modifiers are applied. A Skill Test fails if the result of the percentile roll is higher than the final target number after all modifiers are applied. Succeeding at a Skill Test is always easier if a character has training in the Skill being Tested. A character can attempt to use any Skill untrained, but does so at a heavy disadvantage. Any attempt to Test an untrained Skill suffers a –20 penalty in addition to any other penalties. For more about Skill Tests and their penalties and benefits see page 90.
-
-36
 
 #### EXAMPLE
 
@@ -741,8 +673,6 @@ There are times when a character needs to test himself against a foe, and times 
 
 Haargoth is attempting to wrest the Chapter banner from an Iron Hands Standard Bearer, and the GM calls for an opposed Strength Test. Haargoth’s player rolls against his character’s Strength of 48 while the GM rolls against the Standard Bearer’s strength of 50. Haargoth’s player rolls a 47, a success but only just. The GM rolls a 19 and succeeds with three levels of success, a much better roll than Haargoth’s. The Iron Hands Standard Bearer maintains his grip on the sacred colours and proceeds to smash Haargoth across the face with the heavy staff upon which the standard is mounted.
 
-37
-
 <!-- page 39 -->
 
 ## TEST DIFFICULTY
@@ -760,8 +690,6 @@ While going it alone certainly allows a character to reap a greater part of the 
 #### LIMITS ON ASSISTANCE
 
 While characters can assist each other in most tasks, there are some restrictions and conditions that must be met. • To give assistance on a Skill Test, a character must have training in that skill. • The assisting character must be adjacent to the character performing the test. • Assistance cannot be given in performing Reactions or Free Actions. • Assistance cannot be given on Tests made to resist disease, poison, Fear, or anything else the Game Master
-
-38
 
 Table 1–3: Test Difficulty
 
@@ -813,8 +741,6 @@ Table 1–5: Narrative Time Movement
 
 AB Per Minute Per Hour Per Day 0 12m 0.75km 7km 1 24m 1.5km 15km 2 48m 3km 30km 3 72m 4km 40km 4 96m 6km 60km 5 120m 7km 70km 6 144m 9km 90km 7 168m 10km 100km 8 192m 12km 120km 9 216m 13km 130km 10 240m 14km 140km
 
-39
-
 <!-- page 41 -->
 
 Structured Time Movement Rate is halved. If a character runs or charges he must succeed at a Ordinary (+10) Agility Test or fall prone. Of course, the difficulty of this test can be further modified at the Game Master’s discretion based on any number of factors. See Table 1–6: Treacherous Environment Agility Modifiers for suggestions.
@@ -834,8 +760,6 @@ Many surfaces are beyond the means of ordinary characters to climb, and often re
 Table 1–6: Treacherous Environment Agility Modifiers
 
 Condition Difficulty Fog or Smoke Ordinary (+10) Mud Challenging (+0) Shallow Water Challenging (+0) Darkness Difficult (–10) Thick Snow Difficult (–10) Underbrush Difficult (–10) Dense Crowds Hard (–20) Zero Gravity Hard (–20) Rubble Hard (–20) Tremors Hard (–20)
-
-40
 
 climb like this requires a Difficult (–10) Athletics Test. With one Degree of Success, the character completes his climb at a rate of one-half his Half Move speed. For each further Degree of Success, the character climbs an additional metre. If the Test is failed, the character falls from his starting climbing position. Specialised tools such as grapnels and clip harnesses add bonuses to Climb Tests, and are discussed further in Chapter 5: Armoury.
 
@@ -879,8 +803,6 @@ Prolonged swimming, no matter the circumstances, is exhausting and potentially d
 
 Under normal circumstances, it’s not necessary know exactly how much a character can carry, and common sense can serve as a guide in most instances . In general, an average character can reasonably carry a primary weapon, such as a bolter, lasgun, or flamer, plus one or two secondary weapons like a pistol or melee weapon, along with a few clips of extra ammunition and several pieces of miscellaneous equipment in a rucksack, satchel, or similar container. It is not at all reasonable however, for a
 
-41
-
 <!-- page 43 -->
 
 character, even a very strong one, to be walking around with three heavy weapons and several thousand rounds of ammo for each, or for the character to have a backpack with one of everything from the equipment section of Chapter 5: Armoury. There are, however, times when just how much a character can lift or carry is crucial information. The amount of weight a character can move is dependant on the sum of his Strength and Toughness Bonus. Compare the total to Table 1–7: Carrying, Pushing, and Lifting to find out the limits of a character’s might. It is important to note that certain Traits and Talents may increase these values.
@@ -906,8 +828,6 @@ Max Pushing Weight 0 0.9kg 2.25kg 4.5kg 1 2.25kg 4.5kg 9kg 2 4.5kg 9kg 18kg 3 9k
 Max Carrying Weight
 
 Max Lifting Weight
-
-42
 
 polished stone floor of a dark temple. Difficult terrain can make pushing objects difficult or even impossible. Pushing an object is treated as a Full Round Action, and pushing weight up to his limit requires no Test. A character may push weight that exceeds the sum of his Toughness Bonus and Strength Bonus by making a Challenging (+0) Strength Test. Each Degree of Success adds +1 to the sum of the character’s Strength Bonus and Toughness Bonus for the purpose of determining limits. If the character gains two or more Degrees of Failure, he immediately suffers one level of Fatigue.
 
@@ -967,15 +887,11 @@ On worlds with High Gravity, all characters see their Agility Bonus decreased by
 
 Characters in BLACK CRUSADE are most likely to encounter Zero Gravity in space when there has been a significant technological failure. Zero Gravity is considered Difficult Terrain for determining movement, and making a Charge or Run action requires a Hard (–20) Agility Test to avoid drifting off in a random direction. Characters who fail the
 
-43
-
 <!-- page 45 -->
 
 Agility Test are considered prone. Additionally, a character starting a Move Action in zero gravity must be adjacent to a floor, wall, ceiling, deck, or other secure object so that he has something to push off from. Glory, Goals, and Epic Destinies T
 
 he Heretics in BLACK CRUSADE are, ultimately, running a race against both the corrupting nature of Chaos and time itself. They steadily and constantly accrue Infamy and Corruption. Most fall—either to the blades and bolters of their enemies or twisted and mutated by the Corruption that fills their bodies and souls. However, a few may transcend this fate, accumulating enough Infamy that their reputation spreads across the Screaming Vortex and the Dark Gods reward them for their accomplishments by raising them to become Daemon Princes. A very few may become so renowned, so feared, and so respected that warbands and warriors across the Vortex fight to serve under their banner, hungry for the plunder and glory that follows such an individual. These select few, chosen champions of the Ruinous Powers can control the Screaming Vortex and forge it into a mighty horde of destruction. With that, they can grasp the ultimate accomplishment—leading their armies on a BLACK CRUSADE against the very Imperium they warred against. There are, generally speaking, two final destinies for BLACK CRUSADE characters. Apotheosis, becoming an all-powerful Daemon Prince, is the more positive of the two outcomes, and is tied to the accumulation of Infamy. As an alternative to becoming a Daemon Prince, some Heretics have their own personal Epic Destinies that they prefer to work toward. These, too, are reached through the accumulation of Infamy and are some variant of the ascension to daemonhood. The second—and most horrible—destiny is that the player is consumed by Corruption, mutating into a barely sentient creature known as Chaos Spawn. The Chaos Spawn serve Chaos until their (hopefully quick) death as nothing more than a monster. However, there is a third possibility. Some individuals may acquire so much Infamy through their glorious exploits that before the tide of Corruption overcomes them, they are able to rally the support and allies necessary to lead a Black Crusade. Though these individuals will likely eventually reach Apotheosis as well (when they obtain the prerequisite amount of Corruption), they have also obtained a truly impressive amount of Infamy beforehand, and risen to the ranks of the most prominent Champions of Chaos. More information on Infamy, Corruption, how they relate to one another and what they mean to the Player Characters is discussed further in Chapter 9: Corruption and Infamy.
-
-44
 
 ## EPIC DESTINIES
 
@@ -1006,8 +922,6 @@ Those Heretics who manage to survive the dangers of a hostile universe and find 
 —The Book of Magnus I
 
 n BLACK CRUSADE, players take on the role of someone who has devoted himself to the Ruinous Powers—a human or Chaos Space Marine who has turned against the ways of the Imperium. Through this character, the players may corrupt civilisations, incite religious wars, and sow havoc throughout the galaxy. Each character has chosen to ally with the unknowable entities that exist beyond the physical realm within the eddies of the warp. This exposure has undoubtedly cost some portion of the character’s sanity, but it has also granted the character new insights into the nature of the universe. With this knowledge comes a proportionate degree of unnatural power. That power serves these characters well as they embark upon a path of unmitigated gluttony through the galaxy. A dark acolyte of Chaos is granted the opportunity to indulge every whim in the service of Chaos. Each character is expected to leave a swathe of destruction through the worlds
-
-46
 
 of the Screaming Vortex, the Calixis Sector, and the Jericho Reach. Every vice that can be indulged must be undertaken to promote the influence of the Immaterium. The lives of a Chaos devotee are often short, though the time dilation of the warp may obfuscate this. Most heroes of Chaos aspire to the immeasurable power of a daemon prince, but few obtain that ultimate prize. The path of Chaos is a hard one, and the Ruinous Powers have little patience for those who fail them. These poor wretches may be fortunate to know the sweet release of death rather than the demeaning punishment of eternal life as a Chaos Spawn. Throughout a character’s career, the promise of power and the threat of damnation are ever-present companions. As a follower of this unholy path, each character has a duty to spread the warp’s influence throughout the galaxy. The Dark Gods have granted these Heretics their blessings, but these gifts come at a price. The Dark Gods constantly seek to add to their followers. Their devotees are expected to fulfil this responsibility just as they spread the beliefs and ways of the unknowable powers through their words and deeds. The forces of the vast Imperium of Man are most commonly a potent foe, but they may also become allies. Any loyalist is just another person who has not yet known the unholy corruption of the Dark Gods. At the same time, the enemy’s foe is not necessarily an ally. Xenos may be targets for corruption, or they may be targets for elimination, due to their resistance to the divine word of Chaos. Even other servants of the Dark Gods may work at odds with the focal characters, as the mandates of Chaos are all too often indecipherable and inconsistent. To successfully navigate the paths of Chaos, each character must know whom to trust but always have a plan that accounts for betrayal.
 
@@ -1055,8 +969,6 @@ The four Chaos gods each offer their own distinct paths to their followers. At t
 
 With all of this complete, players are now ready to play BLACK CRUSADE!
 
-47
-
 <!-- page 49 -->
 
 ## Stage 1: Choose a Race
@@ -1070,8 +982,6 @@ efore doing anything else, the player must select a race for his character. The 
 ## CHAOS SPACE MARINES
 
 Ten thousand years ago, nine of the Primarchs and their attendant Space Marine Legions saw through the lies that the Emperor told as he undertook his Great Crusade. They realised that his disavowal of the psyker and the entities of the Immaterium were little more than the mewling of a frightened kitten. They disagreed with his unwillingness to pry too deeply into the lost secrets of mankind’s ancient past. Most importantly, they viewed his abandonment of the Great Crusade and return to Terra—leaving Horus and his fellow Primarchs to prosecute the Crusade—as the actions of an uncaring father, abandoning his dutiful sons. Angered, hurt, and betrayed, they took up arms against their father, and tore the Imperium asunder with civil war. Though the Emperor’s vast armies were triumphant in the end, the Dark Gods rewarded those who followed Horus. They, the Traitor Legions, have been devoted followers of the Ruinous Powers ever since, constantly striving to bring the influence of the Immaterium to all those who might embrace its ways. Those who have met with success
-
-48
 
 #### CHAOS SPACE MARINE STARTING ABILITIES
 
@@ -1137,8 +1047,6 @@ Impla nted in a regular hu man, thes e glands m ay change may o his body verwhel
 
 arapace: T his implan t gives the Chaos Spa ce Marine exceptiona Mari l control o ne in powe ver his pow r armour h er armour as the Size . Although (Hulking) a Space Trait, his e nemies ga in no bonu s to hit him thanks to the Black Carapace.
 
-49
-
 <!-- page 51 -->
 
 worlds trapped in the Screaming Vortex, many Chaos Space Marines find the opportunity to put their formidable powers to use in furthering their own ambitions—perhaps even leading their own Black Crusade one day. Chaos Space Marines still bear the superhuman strength and resilience—the gift imparted with the implantation of the geneseed that creates all Space Marines. Thus, Chaos Space Marines are more resistant to the mutating effects of Chaos and better able to survive the capricious attentions of the Warp. A Chaos Space Marine character in BLACK CRUSADE could even be a Traitor Legionnaire from one of the nine original Traitor Legions in the Horus Heresy, having survived 10,000 years in the warp. Over the millennia (which, due to the time dilation effects of the warp, may seem like a mere hundred years to him) he could have made his way to the Screaming Vortex. Alternatively, he could be a more recent traitor who fled his kin into the Vortex. He could even be from the Space Marine Chapter who makes their home in the Calixis Sector, the Storm Wardens, or any other Chapter of Note. The core skills and talents possessed by each Chaos Space Marine are due to the implants and rigorous training that transformed him into a superhuman entity. The nature of Space Marine creation dictates that characters of this race began life as a male human, though gifts of the Chaos gods may have rendered that distinction meaningless. A Chaos Space Marine may have additional traits and talents associated with his superhuman existence beyond the ones listed here, including ones that were Characteristic of the Legion into which he was originally inducted. Of particular note are those acquired due to devotion to one or more of the Chaos gods. These additional abilities may be selected during Stage 5: Spend Experience Points.
@@ -1146,8 +1054,6 @@ worlds trapped in the Screaming Vortex, many Chaos Space Marines find the opport
 ## DISCIPLES OF CHAOS
 
 Throughout the worlds of the Imperium of Man, untold millions of humans live their wretched lives under the eternal vigilance of their deathless tyrant. For many, there is little to distinguish one day from another. Their quiet lives of hopeless drudgery under the taskmasters of the Administratum offer little in the way of goals. Many embrace the Ecclesiarchy’s direction to worship their Emperor as a false god, under the pretext of a chance at salvation. Those mortals who embrace Chaos instead are sometimes referred to as Disciples of Chaos. As a human character, the Heretic may be someone who has seen through the lies perpetrated by those who conspire with the Imperium of Man. He ignored the threat of punishment imposed by the totalitarian regime for the sake of refuting these untruths. Instead, he embraced
-
-50
 
 #### HUMAN STARTING ABILITIES
 
@@ -1191,8 +1097,6 @@ Toughness defines how easily the character can shrug off injury as well as how e
 
 Agility (Ag) Agility measures a character’s quickness, reflexes, and poise.
 
-51
-
 <!-- page 53 -->
 
 #### Intelligence (Int)
@@ -1226,8 +1130,6 @@ Characteristics are generated one at a time. For each, roll 2d10 and add the res
 #### ALLOCATING POINTS
 
 An alternative method for generating Characteristic scores is to give each player a number of Characteristic points that he may assign as he wishes. In this case, a Heretic begins with a score of 30 in each Characteristic if he is a Chaos Space Marine and 25 in each Characteristic if he is a human. A player may allocate a total of 100 additional points to his character’s Characteristics, adding no more than 20 to any one Characteristic. This method generally creates characters with slightly higher than average scores. When using this method, characters must still generate their Infamy characteristic by rolling.
-
-52
 
 Follow this procedure once for each of the Characteristics until results are compiled for all nine and then fill them in on the character sheet. When recording each Characteristic on the character sheet, remember to write the first digit of the number in the circle. Writing those digits in the circles allows anyone to see the Characteristic Bonus values are at a glance. Note that one or more Characteristics might be further modified by choices that the player chooses to make during the later stages of character creation. Because these characters have been blessed by the Dark Gods, each player may re-roll any one result of their choosing. Should a player choose to do this, he must keep the new result, even if it is worse than the old one. The only exception to this is Infamy. Instead of rolling 2d10 and adding 30, characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to reroll. This is covered in more detail on page 304.
 
@@ -1279,8 +1181,6 @@ situations that spotlight the character during game play. Each character must se
 
 The Champion (Chaos Space Marine): A warrior and commander, leader of soldiers by either fear or devotion. The Chosen (Chaos Space Marine): A consumate soldier and hard bitten veteran. The Forsaken (Chaos Space Marine): An outcast from his former allegiance, a lone wanderer who joins other warbands out of neccessity. The Sorcerer (Chaos Space Marine): A Chaos Space Marine who has mastered the art of the psyker. The Apostate (Human): An infiltrator and silver-tongued serpent, a powerful leader of the masses. The Renegade (Human): A warrior who survives on skill of arms rather than brute force. The Heretek (Human): One initiated into the mysteries of technology, a rebel from the cult of the Adeptus Mechanicus. The Psyker (Human): An unsanctioned and chaos-turned psyker, extremely powerful and infused by the warp.
 
-53
-
 <!-- page 55 -->
 
 ## Champion
@@ -1290,8 +1190,6 @@ The Champion (Chaos Space Marine): A warrior and commander, leader of soldiers b
 – Skyrar, Master of the Thirst for Vengeance T
 
 he Space Marines are superhuman in almost every way, and this holds true for their treasonous brethren as well. Amongst the Traitor Legions, however, there are those who stand apart. These Traitor Legionnaires show the traits of true leadership, honed keen by the constant struggle to maintain control over warbands of fallen Adeptus Astartes. Though they are known by many names, in BLACK CRUSADE these individuals are known as Champions. Much of the formal structure and military organisation of the Traitor Legions has disappeared over the long millennia. Instead of squads following appointed sergeants, bands of Chaos Space Marines tend to form around the strongest, boldest, and most dangerous of their fellows. These Aspiring Champions are leaders in the making, adorning their amour with trophies from the slain and wielding ancient and
-
-54
 
 #### SKILLS, TALENTS & GEAR
 
@@ -1313,8 +1211,6 @@ patronage. The rewards are great—granted the knowledge and strength of the Rui
 
 The Screaming Vortex is host to numerous warbands of Chaos Space Marines, which in turn have many Champions amongst their ranks. However, the Traitor Legionnaires in the Screaming Vortex are scattered and factional, fighting amongst each other for supremacy and dominance. Also, the warbands in the Screaming Vortex are often made up of a motley mix of humans and Chaos Space Marines, and thus a Chaos Space Marine Champion may find himself a part of a warband comprised entirely or mostly of humans with only a few fellow Chaos Space Marines at his side. Over the last ten millennia, members of all nine of the original Traitor Legions have found their way into the Screaming Vortex, along with many renegade Chaos Space Marines from later chapters. The many years have done much to blur their histories, though some may still retain recognisable traits of their former Legion or Chapter. The following are some examples of Chaos Space Marine Champions found within the Screaming Vortex. Dark Apostle of the Word Bearers: Members of the Word Bearers Legion are known for their devotion to Chaos and the Ruinous Powers as a religion. It is said their Primarch, Lorgar, was one of the first to embrace devotion to Chaos, and that his influence led to the fall of Horus. Their Dark Apostles are twisted reflections of Space Marine Chaplains and are able to command obedience and faith with the power of their words. It is believed several such individuals reside within the Screaming Vortex. Member of the Alpha Legion: Members of the Alpha Legion are known for utilizing complex strategies of infiltration and sabotage to achieve their goals and are well-suited to tactical planning. They also show a willingness to work alongside non-Space Marines to achieve their goals. An Alpha Legion Champion in the Screaming Vortex is uniquely suited to lead a mixed warband of human renegades and Traitor Legionnaires, and indeed some have stepped forward to fill that role. Fallen From Grace: There are those Champions in the Screaming Vortex who have fled there, not out of choice, but out of necessity. Some used to be part of larger warbands. However, when they attempted to rise to leadership and challenge those in command, they failed. Facing death, they fled to the Vortex, where they can amass power anew, and one day have their vengeance. Warlord of the Gloaming Worlds: Then there are those Champions who have occupied the Vortex for countless Millennia, riding the cyclical wave of glory and failure. At times they may have led other warbands, or ruled entire worlds in the Vortex before losing that power to the tides of Fate and the warp. Now they join a new warband to once again ascend within the Vortex.
 
-55
-
 <!-- page 57 -->
 
 ## Chosen
@@ -1324,8 +1220,6 @@ The Screaming Vortex is host to numerous warbands of Chaos Space Marines, which 
 – Adrastus, Bodyguard of Captain Fenrix the Fated A
 
 mong the damned members of the Chaos Space Marine Legions, some members have a seemingly innate ability to thrive through even the most hostile of conditions. These most experienced and dedicated Chaos Space Marines become the Chosen, and other Chaos Space Marines see them as being particularly favoured by the Ruinous Powers. Chosen are even more hard-bitten, callous, and deadly than other Chaos Space Marines and think nothing of sacrificing the lives of their comrades to increase their own standing with the gods. Squads of Chosen Chaos Space Marines have decades, often centuries, of combat experience and have learnt how to best survive the battlefields of the 41st Millennium. These highly experienced and ferocious warriors are typically in the vanguard of any attack, fighting from the front where they can earn the most glory and take the greatest spoils. Sometimes the Chosen will use their battle skills to infiltrate enemy lines and set up ambushes, or
-
-56
 
 #### STARTING SKILLS, TALENTS & GEAR
 
@@ -1347,8 +1241,6 @@ ahead to the next conflict. Though they may acknowledge the Dark Gods with rites
 
 A Chosen in BLACK CRUSADE may have come from any of the original nine Traitor Legions or may be a more recent renegade. He may even still share an affiliation with his original Legion. However, in the Screaming Vortex, no Legion holds sway and no Chaos Lord currently dominates the warp storm. Consequentially, many Chosen who find themselves in the Vortex attach themselves to pirate wolfpacks or Chaos warbands in hope of conflict. Some attempt to journey to the Jericho Reach to join the ongoing war there. However, with the power vacuum amongst the Vortex, more are staying in anticipation of bloody wars fought amongst would-be leaders. Reapers of the Extinction Angels: These cold killers are the most veteran warriors of the Extinction Angels warband. They have focused their studies to master the arts of melee combat, particularly working in conjunction against hardened targets. To overcome such opposition, a band of these proven souls attempts to surround and overpower their foes, using cooperation, misdirection, and crushing blows with power weapons. In cases where opponents are more numerous, the Reapers continue their pack-like approach, often herding foes to one another through cover during the melee. Novae Armae: These brazen Chaos Space Marines tread a path of domination through constant innovation. Never content with their existing tactics, skills, or armaments, they vigilantly quest to discover new weapons and techniques. In many instances, these Chosen journey to uncover rumours of xenos or daemonic armaments they might employ in combat. Other times, they pledge their loyalty to a warband in exchange for knowledge of a fighting style or strategy. Many seek cybernetic or warp-spawned mutations. While they care little of the technology or rituals responsible for this gear, they often work closely with Hereteks or Sorcerers so that they may quickly learn how to use the artefacts they uncover. Mercenaries: Loyalty in the Screaming Vortex is reserved for those who can provide for their own. Some small bands of Chosen make a business of selling their loyalty in exchange for the resources needed to continue in their constant battles and training. These heartless warriors fight mercilessly so that they can live to fight endlessly. They care little for any cause. Rather, they are only concerned that they are kept well supplied with the tools of warfare.
 
-57
-
 <!-- page 59 -->
 
 ## Forsaken
@@ -1362,8 +1254,6 @@ fter the Horus Heresy, as the leaderless armies of the now-dead Horus retreated 
 #### PLAYING A BLACK CRUSADE FORSAKEN
 
 The following are some of the ways a player can play and portray a Forsaken in BLACK CRUSADE. Of course, these should be considered guidelines and suggestions, not directives nor canon. If a player comes up with their own backstory and character personalities, they should feel free to explore them. The Forsaken has parted ways with other Chaos Space Marines and seeks to complete his own goals. Generally, these Heretics are loners, distrustful of others, and reliant only on themselves. They never lack the confidence necessary to complete a task, even if they lack the manpower. To compensate, a Forsaken must be clever and resourceful, able to thoroughly research a target and ensure his precise actions succeed. This isn’t to say Forsaken refuse to join with other groups—in fact, they are often working in warbands of Heretics, and are among the Chaos Space Marines most likely to be found working within non-Chaos Space Marine
-
-58
 
 #### STARTING SKILLS, TALENTS & GEAR
 
@@ -1381,8 +1271,6 @@ Chaos gods, it could also be a rogue daemon or even a conceptual issue. While th
 
 Forsaken, more than any other Chaos Space Marine Archetype in BLACK CRUSADE, are individualists and loners. Consequentially, it may matter little what their origins are, as they are now consumed with their own goals and desires. However, it is also possible that a Forsaken is still defined by his former allegiance, even if he has renounced his prior ties long ago. The following are some examples of Chaos Space Marine Forsaken found within the Screaming Vortex. Chaos Bikers of the Outer Wastes: The freedom and mobility of a Legion war bike, with its powerful engines and impressive operating range, has an appeal to many Forsaken. Many of the worlds in the Screaming Vortex see lone Chaos Space Marine bikers roaming their most desolate wastelands. These solitary warriors roam these wastes exploring, raiding for supplies, and searching for new foes to challenge their skills. Eventually, they might join a warband in order to travel to a new world with new vistas and fresh foes to vanquish. In turn, many powerful warband leaders seek out these bikers. The ability to range far ahead of the main force on their war bikes, combined with their ingrained independence, makes them invaluable scouts and raiders. Raptors of the Ragged Helix: Raptor is a name given to Chaos Space Marine assault troops, vicious hunters who can strike anywhere, falling on their foes like a shrieking gale via their powerful back-mounted jump packs. Such individuals often modify their armour to give themselves a more terrifying appearance, such as the stylised appearance of a bird of prey, and often add amplifiers and voxcasters to emit piercing wails and screams. Raptors see themselves as elite troops, while other Chaos Space Marines often view them as self-indulgent egotists. Neither is entirely wrong, and it is not unlikely for one “self-indulgent egotist’s” pride to result in him becoming an outcast. Amongst the Screaming Vortex, the Raptors who haunt the asteroid belts of the Ragged Helix are legend. Here are countless miniature worlds reachable with a single thrust from a jump pack. The Raptors range from world to world, striking anywhere they desire within the Helix. Legion Exile: Many forsaken Chaos Space Marines have left their fellows because they ran afoul of their fellows or superiors in some way and found themselves forced to flee the warband or army for some haven. The Screaming Vortex is such a place, as it offers a haven away from the remnants of the Traitor Legions that is nonetheless situated at the intersection of several vital regions of space. Here they are able to pursue their plans and launch their raids, while still having a place to fall back and regroup.
 
-59
-
 <!-- page 61 -->
 
 ## Sorcerer
@@ -1396,8 +1284,6 @@ Space Marine Librarian who pledges his soul to Chaos becomes a Sorcerer and is g
 #### PLAYING A BLACK CRUSADE SORCERER
 
 The following are some of the ways a player can play and portray a Sorcerer of Chaos. Of course, these should be considered guidelines and suggestions, not directives nor canon. If players come up with their own backstory and character personalities, they should feel free to explore them. The promise of virtually limitless power often wakes a dark thirst for ever-greater power in the Sorcerer’s soul. Now, the Heretic enthusiastically makes virtually any sacrifice for the satisfaction of feeding this newfound addiction. Knowledge, artefacts, sorcerous spells—all may be vehicles to feed his desire. Such a character has no hope, or
-
-60
 
 #### STARTING SKILLS, TALENTS & GEAR
 
@@ -1413,8 +1299,6 @@ wish, for redemption. Rather, they live for the purpose of satisfying their dark
 
 Sorcerers within the Screaming Vortex show their devotions to the Ruinous Powers in a variety of different ways. Some travel beyond its boundaries to aggressively recruit new followers to the ways of Chaos, thus granting their cruel sponsors more followers. Others choose a path of devotion to a particular deity, embracing everything that lord offers. Yet others devote every moment of their time to uncovering lost secrets and discovering new information. For these Heretics, the source of the lore is far less important than the knowledge and the power it represents. Plague Priest of Mire: These Heretics are dedicated to spreading the influence of their dark sponsors through the gift of his pestilence, making their home on the pestilential world of Mire deep within the Vortex. Through their link to the Immaterium, these potent psykers invoke the glories of the Lord of Decay upon their unwitting opponents. As the Dark God’s diseases take hold, the Plague Priest’s foes often become the latest additions to his army. As these new followers embrace the ways of Chaos, the Sorcerer’s potency grows with additional blessings from his dark sponsor. Sorcerer King: In some cases, a Sorcerer seeks to hold worldly power in conjunction with his stores of arcane knowledge and ability. For these Heretics, an army of followers offer more direct solutions to obtain hidden knowledge—and protection from others who might seek to take the treasures that they have acquired. Sorcerers who follow this path often maintain a holding within the Screaming Vortex, where they can store their arcane resources and mentor their disciples. These rulers may then venture forth from their holdings to retrieve artefacts and components for their rituals that they undertake in the names of the Ruinous Powers. Unholy Curator: A rare few Heretics are more concerned with acquiring knowledge of any kind, so that they might offer it in supplication to their Dark Gods. These potent Sorcerers use their talents to strip knowledge and secrets from the minds of any prey they encounter. This information is then carefully archived in the hopes that it might be used to garner a boon from their unholy sponsors. Heretics of this path often travel extensively, constantly in search of any new information so that it might be provided to the Chaos Gods.
 
-61
-
 <!-- page 63 -->
 
 ## Apostate
@@ -1424,8 +1308,6 @@ Sorcerers within the Screaming Vortex show their devotions to the Ruinous Powers
 –Archdeacon Gabriel Huang of the Holy Oath T
 
 he forces of the Imperium maintain a stalwart barrier against Chaos intrusions within the worlds and organizations of their monolithic realm. Between the incessant speeches of the Ecclesiarchy and the ruthless enforcement of the Inquisition and the Adeptus Arbites, the Imperial Creed is effectively reinforced. Through the ministrations of the Adeptus Administratum and the legions of Imperial bureaucracy, the rule of Imperial law is brutally maintained. However, every so often one of those within that vast bureaucracy falls from grace. When this happens, the consequences can be disastrous. Those who served within the Imperium’s inner workings can be ideally placed and equipped to destabilise the very structures they spent a lifetime creating and supporting. Some Apostates may be
-
-62
 
 #### STARTING SKILLS, TALENTS & GEAR
 
@@ -1445,8 +1327,6 @@ The following are some of the ways a player can play and portray an Apostate. Of
 
 The Archetype of Apostate presents a broad concept, which may apply to any number of individuals across the galaxy. Any character who has garnered the opportunity to spread the word of Chaos among potential recruits and used it could be an Apostate. The examples who have established a presence within the Screaming Vortex commonly follow one of these paths: Former Member of the Calixian Ecclesiarchy: The Ecclesiarchy in the Calixis Sector is rife with hidden intrigues, cults, and undiscovered corruption. The Inquisition works tirelessly to purge it, but there are always those who slip through the cracks. A former priest, confessor, or cardinal in the Ecclesiarchy is a charismatic and charming individual, able to convince those that not only is he a trusted ally, but things they may have believed all their lives are incorrect. His knowledge of the Imperial Creed and the particulars of faith in the Calixis Sector allow him to twist that faith in others, so that without realising it, he can tempt them on the path to Chaos. Disenfranchised Member of the Jericho Adeptus Munitorum: An Apostate in the Munitorum would be ideally placed to see the futile waste of men and supplies in the Crusade to conquer the Jericho Reach. Through this he may have realised the impotence of the Imperium, and this stoked the fires of revolution in his heart. Such individuals have an unparalleled knowledge of the Imperial war machine, and may be able to develop a rapport with unsuspecting members of the Imperial Guard. Such a Heretic might see actions against the Imperial War Machine as the ultimate way to save the lives of untold human soldiers who would otherwise be fed into the meat grinder of the Jericho Reach. Interloper within Sector Governor Hax’s Lucid Court: An Apostate in the Lucid Court of the Calixis Sector Governor Marius Hax would be ideally placed to see the waste and corruption of the Imperial and planetary nobility and inspire him to prey on that corruption. These individuals may be able to worm their way into the highest strata of Imperial society, able to bring it down from within. As his influence spreads, such a Heretic could draw the nobility of an ever-broader region to the ways of the Ruinous Powers. Corrupted Rogue Trader of the Koronus Expanse: In the role of a travelling merchant and diplomat, a Rogue Trader is uniquely suited to establish contact with the governments of many Imperial worlds in a relatively short time frame. From this position, an Apostate could establish an interplanetary network dedicated to the promulgation of heretical beliefs. This could quickly enable the heretic to assemble a potent and diverse force with a broad range of resources.
 
-63
-
 <!-- page 65 -->
 
 ## Heretek
@@ -1456,8 +1336,6 @@ The Archetype of Apostate presents a broad concept, which may apply to any numbe
 – Magos Caine of the Five-Fold Path L
 
 ong ago, during the darkest hours of the Horus Heresy, the Legions of the Adeptus Astartes turned against each other. However, they were not the only organisation subjected to schism. The Mechanicum, the Tech-priests of Mars and keepers of the secrets of technology, dissolved into war. The renegades sided with the Warmaster Horus, unleashing dark technologies and dabbling in warp heresy, before finally being driven from Mars by the resurgent loyalists. Those renegades fled the Imperium into the far corners of the galaxy. There they became the first Hereteks, a dark mechanicus, corrupted Tech- Priests enthralled to the warp and heretical technologies. As these technophiles embraced their new masters and the ways of the warp, they ignored all of the strictures that the Adeptus
-
-64
 
 Mechanicus chose to embrace. Consequently, their research often extends specifically towards areas that are forbidden to loyalist Tech-Priests. These include sapient technological artefacts, the physiology of the psyker, the ways of the Immaterium, and the vast array of xenos technologies. Because of the nature of their split, these fallen Tech- Magos lack a central authority or consistent belief structure. Because of this, their ideology is far more diverse than that of their former brethren within the Adeptus Mechanicus. Hereteks may shun the Omnissiah as a false god, worship him as a part of the Ruinous Powers, or simply ignore their former beliefs to focus on their research.
 
@@ -1479,8 +1357,6 @@ these inventors mindlessly hew to the idea that new information is always better
 
 There are countless Hereteks or their equivalent scattered across the galaxy. Those encountered in the Screaming Vortex are most likely to hail from the regions surrounding it. A BLACK CRUSADE Heretek’s career may have begun on one of these worlds. The Lathes: The Lathe Worlds are the principle Forge Worlds in the Calixis Sector. Though they stringently work to apply their dogmatic principles to all things they do, there are those Tech-Priests who reject such hidebound thinking and rebel. A Heretek who hailed from the Lathes comes from a dogmatic background and may well have succumbed to the lure of Chaos while researching sequestered knowledge from the dark days of the Horus Heresy and the schism in the Mechanicus, or even forbidden research from the Dark Age of Technology. These characters are likely to focus on accruing additional artefacts and data necessary to expand upon the research which led to their banishment. The Explorator Fleets: The Adeptus Mechanicus sends Explorator Fleets deep into the Koronus Expanse, seeking lost knowledge. The Explorator Magos are already predisposed to curiosity and easily tempted into exploring secrets they should not. Warptainted or xenos technology may hold an unhealthy fascination to them and it is entirely possible for one to discover something that sets him firmly on the path to damnation. Hereteks who follow this path are likely to be dominated by their curiosity. The Forgotten Worlds: There are worlds within the Koronus Expanse, such as the war-world of Zayth, where humanity has been out of touch from the Imperium for millennia, and the Tech-priest orders have been corrupted by innovation and unrestricted thought. Such experimentation may lead entire schools of these technologists to the path of Chaos. Individuals subjected to these beliefs might also beseech the Ruinous Powers for protection when their heretical ways are discovered by the Imperium and persecuted. The Dark Forges: There are Forges that have long fallen to Chaos, feudal bastions of dark engineering and damned craftsmanship, such as Forges Castir and Polix on the Hollows and the war-forges of Sammech in the Hadex Anomaly. A Heretek from these forges may have never trained under the stifling strictures of the Adeptus Mechanicus and may have startling and radical viewpoints on the nature of the Machine God and its interaction with Chaos. They are likely to be the strangest and most terrifying of their brethren, to the point of barely being recognisable as human. Their research may be completely esoteric or it might be so focused on the paths of the Ruinous Powers that all who viewed it could be overwhelmed by its malevolence.
 
-65
-
 <!-- page 67 -->
 
 ## Renegade
@@ -1494,8 +1370,6 @@ he Imperium is a brutal, totalitarian regime, an iron monolith of vast bureaucra
 #### PLAYING A BLACK CRUSADE RENEGADE
 
 The following are some of the ways a player can play and portray a Renegade in BLACK CRUSADE. Of course, these should be considered guidelines and suggestions, not directives nor canon. If a player comes up their own backstory and character personalities, they should feel free to explore them. Once a loyal soldier of the Imperium, the Renegade has lost faith in the crumbling monolith. Now he fights against it, believing he is capable of defeating the titanic, but rotting, foe. He might belong to a cell of several traitors within a small portion of
-
-66
 
 an Imperial Hive or he might command a fleet of warpcapable ships attempting to liberate multiple systems from the Imperium’s influence. The difference between these is a matter of scope, but the Renegade’s philosophical stance holds true in either situation. Most Renegades believe the only way for any change in the Imperium to occur is through the rigorous application of military force. Negotiation is not an option; the time has come for action. Whether his motives are revenge on the institution that wronged him, power and glory, or freedom against an unjust system, most Renegades conclude their opponents are even more objectionable than the Ruinous Powers. At least the Chaos Gods are admittedly amoral and self-serving. In contrast, servants of the Imperium pretend to perform their destructive actions in the name of their deathless God- Emperor. This hypocrisy has sickened them and they firmly believe that they must be eliminated for the good of humanity and his own personal glory. These characters are not necessarily strongly devoted to the cause of Chaos. Instead, many have chosen their new allegiance because it was the only alternative option available. These devotees might see the price of their soul and eternal torment as the price that must be paid so that others might live in freedom. Renegades with this outlook may be shocked to discover that they are unable to separate ways from Chaos or be stunned to discover that there are heinous costs to pay for the blessings that they have received. Alternatively, these characters might be powermad despots who seek nothing more than their own personal fiefdoms. It may be that they revel in the slaughter. Perhaps the strictures of the Imperium were shackles that they have thrown aside. Now, they can freely exert their martial ways for their own personal glories. A Renegade almost always has a strong military background and a selection of allies that assist him in exploiting those talents. Though he lacks the raw physical capabilities of a Chaos Space Marine, he is far more capable of inconspicuously infiltrating Imperial society. He can comfortably blend in among mundane human populations so that he might conduct acts of sabotage, incite revolution, or perform covert assassinations. Unfortunately, a Renegade is also less likely to have been exposed to the full horrors of the warp. Though he has doubtless been unhinged as part of his initiations into the dark pacts, his exposure has been comparatively limited. It is likely that his mind lacks the necessary resiliency to truly survive comprehensive interactions with
 
@@ -1513,8 +1387,6 @@ the Ruinous Powers. Because of this, the Renegade may have a less complete under
 
 Most of the Renegades found in the Screaming Vortex are former Imperial servants, often from the Imperium’s militant arms. However, some may have grown up amongst the savage and heathen tribes in the Screaming Vortex, earning their infamy in the most vicious bloodletting imaginable. However, these denizens of the Screaming Vortex have taken up arms in defiance against the Imperium, and in the eyes of the Adeptus Terra, this makes them renegades, traitors, and heretics. This is whether they are a former Imperial Guardsman from the Jericho Reach or a heathen warrior on a planet deep within the Vortex who never heard of the Imperium until he joined a passing Chaos warband. Under Imperial law, death is all these men and women in the Screaming Vortex have to look forward to, and that simply makes them fight all the harder in return. The following are some examples of human Renegades found within the Screaming Vortex: Former Imperial Guardsman of the Achilus Crusade: Far more soldiers of the Imperial Guard fall prey to Chaos than the Imperium would admit. Many of these end up as cannon-fodder in the warbands of the Ruinous Powers or slain on the bayonets of their still-loyal former comrades. However, some rise to possess power amongst the constant conflict between warbands and win respect. These individuals have a particularly martial background and are usually consummate soldiers. They may hail from the Imperial Guard regiments found in the Calixis Sector or the multitude of soldiers in the Crusade for the Jericho Reach. The Crusade may have even driven them to rebel, as multitudes of soldiers are thrown into the meat-grinder of Tyranids, Tau, and the Chaos worlds. Former Battlefleet Calixis Officer: The Imperial Navy is ever on the watch for officers who may turn traitor. Those who do are in the unique position of starting a mutiny that may take control of an entire voidship, a priceless prize. Therefore, those who do succeed are charismatic and shrewd leaders, with a firm grasp of naval tactics and the principles of starship navigation. A former Navy officer may come from Battlefleet Calixis or the Crusade Fleet in the Jericho Reach. Former Calixian Conclave Inquisitor: By far, some of the most dangerous Renegades in the Screaming Vortex are those rare former members of the Ordo Calixis Inquisition. Whether Acolytes who succumbed to Chaos or fully fledged Radical Inquisitors who delved to deeply into forbidden powers, a fallen member of the Inquisition is a valuable ally and implacable enemy, for their knowledge of the Imperium’s innermost workings is second to none.
 
-67
-
 <!-- page 69 -->
 
 ## Psyker
@@ -1524,8 +1396,6 @@ Most of the Renegades found in the Screaming Vortex are former Imperial servants
 – Kataria Skol, Scrying-Wyrd of Blasted Station I
 
 n the Imperium of Man, the Adeptus Astra Telepathica oversees the recruitment and training of psykers for use throughout the Adeptus Terra (and the Imperium as a whole). The Adeptus deliberately ensures these sanctioned psykers are unquestioningly loyal and meticulously trained, as well as both hidebound by nature and inflexible in their approach to the powers they wield. This is no error on the part of the Imperium, instead it is a deliberate defence cultivated by the psykers’ tutors. The souls of humans burn in the warp and those of psykers more brightly than most. The entities of that alien realm are drawn to those souls like moths to flames, eager to devour and consume them. However, a dullard’s mind is far less appetising to a Daemon and likely to be passed over in favour for sweeter meats. However, there are those psykers who have not been trained by the Adeptus Astra Telepathica. These may be quick-witted and self-taught wyrds whose intstincts and intuition have been honed by a lifestyle spent as a fugitive from the Black Ships and Inquisition who gather their brethren for deliverance unto the Adeptus Astra Telepathica. Alternatively, they may be feral mystics and shamans on backwater planets with no inkling of the source of their power, individuals whose powers have only just awakened, or those who have simply slipped through the cracks of the Imperium’s monstrous bureaucracy. There are even those psykers who are entirely black-hearted and dangerous individuals, and even those who willingly embrace the seductive power of the Dark Gods of the Warp. Collectively, the Imperium knows these individuals as rogue psykers. Not all rogue psykers are heretics, ne’er-do-wells, or traitors. However, the psykers in the Screaming Vortex are exactly that. Be they the warp-dabblers from Calthion V, the Scrying-Wyrds of the Ragged Helix, part of the Cabals of Q’Sal, or one of countless others, those psykers in the Screaming Vortex have recognised the powers of the warp and accepted the gifts of the Dark Gods. The psykers of the Screaming Vortex, for their part, can truly be numbered amongst the Disciples of the Dark Gods.
-
-68
 
 #### PLAYING A BLACK CRUSADE PSYKER
 
@@ -1545,8 +1415,6 @@ However, the purity of his motivations mattered naught. Ultimately, his conversi
 
 The path to becoming a rogue psyker, wyrd, or witch are as varied as the psykers who tread them— which is to say infinitely so. Within the Screaming Vortex there are countless psykers, each different from the next, with wildly different origins and backgrounds. A Psyker could have come from any number of locations and backgrounds in and around the Screaming Vortex, from a wild shaman on a feral world to a powerful warp-witch on a Reaver warship. Escapee of the Black Ships: The rogue psyker may be a former citizen of the Calixis Sector (or an Imperial world in the Jericho Reach) who manifested psychic powers. Doomed to be captured by the Imperium’s security forces and placed on a Black Ship to be transported to Terra, he managed to escape. Such individuals are hunted by the Imperium and fear and hate it with equal measure. They are also the most familiar with Imperial society—and likely view their powers as a mutation. Wyrd of the Koronus Expanse: On worlds far from the Imperium, psykers are born without knowledge or understanding of the warp. To such individuals, these powers are magic or sorcery and, thus, those who wield them are known as wyrds, witches, and sorcerers. These rogue psykers may believe they must use their powers with charms, rituals, gestures, or words, and because belief shapes abilities, in a way they do. Such individuals are likely obsessed with occult lore and superstition. Fallen Sanctioned Psyker of the Imperium: Almost any sanctioned Imperial psyker, from Astropaths to the Primaris Psykers of the Imperial Guard, is constantly tempted by the power offered through the warp. Sometimes, that temptation proves too hard to resist and they tap into powers they should not. Though they started life as a Sanctioned Psyker, the Imperium still regards them as gone rogue and hunts them as vigorously as they would any other. Sometimes more so, infact—often an Imperial Psyker knows full well the peril of what he’s done, and done so willingly anyway. Warp-witch of the Vortex: It likely comes as no surprise that the Screaming Vortex harbours more than its fair share of mutants and psykers, what with its constant exposure to the warp. Though most of the warp-dabblers on the Vortex’s many worlds spend their too-short lives dabbling with powers beyond their comprehension before it inevitably consumes them, some manage to master the tides of warp energy seething within. These psykers may rise above their petty upbringings and join one of the many warbands that roam the Vortex. There they lend their considerable abilities in exchange for promises of aid and further power.
 
-69
-
 <!-- page 71 -->
 
 #### HEIGHT AND WEIGHT
@@ -1564,8 +1432,6 @@ rior to this point in the character creation process, all effort has been focuse
 #### GENDER AND APPEARANCE
 
 For humans, a Heretic’s sexual identity and appearance are entirely of the player’s own choosing. There are many common stereotypes based upon their archetypes and path of Devotion: psykers are often gaunt, followers of Nurgle often dishevelled, and so forth. However, players need not feel bound by these. It is entirely possible that the character blends in well in order to better spread his dark master’s influence. Alternatively, he may be a living embodiment of his god’s dark vision. For Chaos Space Marines, their sex and gender must be male, due to the requirements of the geneseed (although millennia of mutation and the influence of the warp may render this distinction meaningless). His power armour is likely painted in a scheme consistent with his warband and divine sponsor. However, his appearance beneath his helmet and any modifications to the armour’s appearance are entirely up to each player’s discretion. Players should keep in mind as they make these decisions that all of this is subject to change through game play. The
-
-70
 
 blessings of the Ruinous Powers may cause a character’s appearance to change radically. Decisions made during character creation are unlikely to last for the character’s entire adventuring career.
 
@@ -1629,8 +1495,6 @@ The Heretic is proud of his grace and speed, so much so that he disdains the vul
 
 The character has defined himself entirely by his possessions. Others must look upon the grandeur and seethe with jealousy. Starting Equipment: The character makes an extra Acquisition Test with a +20 bonus prior to beginning play. Characteristic modifier: –3 Willpower.
 
-71
-
 <!-- page 73 -->
 
 why the character feels this thirst and how he is likely to choose to slake it. Alternatively, a character could simply despise a particular race or organisation. His anger might be expended at moments of opportunity rather than as a central focus of his life’s work. Even if this approach is taken, knowing his methods and justifications are crucial to understanding his psyche.
@@ -1670,8 +1534,6 @@ Something in the Heretic’s past haunts him; a fear that dominates his life. Th
 9 Waste
 
 10 Wrath
-
-72
 
 Defeating a foe is never sufficient. Opponents must be utterly annihilated, their works destroyed, and their reputations laid waste. Opportunities to spread suffering, by any means, must be fully embraced; as mortal suffering may benefit the Ruinous Powers. Characteristic modifier: +2 Infamy, –4 Fellowship.
 
@@ -1741,8 +1603,6 @@ For some, violence is not a means to an end but an end in itself. This character
 
 subjected to a lifetime’s worth of lessons about the dangers of Heresy and the Daemonic. Even those who lived on feral worlds were undoubtedly warned of the risks of tampering with the unknown. In spite of these warnings, the Heretic deliberately chose to embrace the risks associated with a life in service to the Ruinous Powers. Accepting these risks is a sure sign that the character believed that he was above them; a clear sign of enormous pride and hubris. The reverse side of that coin is the notion of Disgrace. Just as a character is immensely proud of some acts, other acts leave him with a deep sense of shame. In embracing Chaos, at least some small portion of his pride was proven false. He needed to make an unexpected sacrifice. To this day, he regrets having made that decision. This regret eats away at his soul and causes him to sometimes act in ways to make up for his past failings. Pride and Disgrace represent a character’s greatest Failings. These facets of his persona allow the character to become a
 
-73
-
 <!-- page 75 -->
 
 more compelling agent in the stories that players craft with their game group. They form the critical basis for the character’s decision to embrace the Dark Gods. Just as these aspects were key to his rebirth as a servant of Chaos, they are also vital to his continued decline into the ways of raucous corruption. Players must choose one Pride and one Disgrace from Tables 2–1 and 2–2. If they like, they may roll randomly for them, however, this is not required. As a result of these rolls, the Heretic’s Characteristics may change. Modifications from Failings do not count as Advancements for purposes of determining Alignment.
@@ -1754,8 +1614,6 @@ In addition to the modifiers received from their Failings, characters may also r
 ## MOTIVATIONS
 
 Every character who follows the path of the Chaos continues along that path because of their passion and drive. This drive is represented by their Motivation. A character’s short-term goals may change from adventure to adventure, but his Motivation is unlikely to change. These unholy drives are lifelong objectives, which may not even be achievable within a mortal lifetime. Players must choose one Motivation from Table 2–3. If they like, they may roll randomly for them, however, this is not required.
-
-74
 
 ## Stage 5: Spend Experience Points
 
@@ -1795,8 +1653,6 @@ A Characteristic Advance is an increase to a character’s raw abilities. When p
 
 Path Khorne Nurgle Slaanesh Tzeentch Unaligned Khorne True Allied Opposed Opposed Allied Nurgle Allied True Opposed Opposed Allied Slaanesh Opposed Opposed True Allied Allied Tzeentch Opposed Opposed Allied True Allied Unaligned Allied Allied Allied Allied Allied
 
-75
-
 <!-- page 77 -->
 
 Table 2-5: Advances by Alignment
@@ -1830,8 +1686,6 @@ Unaligned
 † Navigation
 
 Scholastic Lore Security Tech-Use Trade Awareness
-
-76
 
 Street Fighting Storm of Iron Swift Attack Thunder Charge Unarmed Master Unarmed Warrior Whirlwind of Death
 
@@ -1907,8 +1761,6 @@ Talents are enhancements that permit a Character to use his natural abilities in
 
 Patron Status Known Trained Experienced Veteran True 100 xp 200 xp 400 xp 600 xp Allied 200 xp 350 xp 500 xp 750 xp Opposed 250 xp 500 xp 750 xp 1000 xp
 
-77
-
 <!-- page 79 -->
 
 Table 2-8: Skills and Associations
@@ -1939,8 +1791,6 @@ Those characters who are deeply ingrained upon the path of Alignment to a deity 
 
 Patron Status Tier One Tier Two Tier Three True 200 xp 300 xp 400 xp Allied 250 xp 500 xp 750 xp Opposed 500 xp 750 xp 1000 xp
 
-78
-
 <!-- page 80 -->
 
 Table 2-10: Tier One Talents
@@ -1966,8 +1816,6 @@ Frenzy — Enter psychotic rage to gain combat bonuses. Khorne 124 Pity the Weak
 Psy Rating, Psyniscience, Warp Sense Allows Psyniscience Test as Free Action. Tzeentch 133 Per 30
 
 †Talent group.
-
-79
 
 <!-- page 81 -->
 
@@ -2020,8 +1868,6 @@ May re-roll failed WP Tests to resist psychic Tzeentch 131 powers.
 Psy Rating, Strong Minded, Warp Conduit Spend Infamy Point to get +1d5 to Psy Rating. Tzeentch 133 WP 50
 
 Wisdom of the Ancients Int 40 Spend Infamy Point to gain insight into situation. Tzeentch 133 †Talent group.
-
-80
 
 <!-- page 82 -->
 
@@ -2085,8 +1931,6 @@ Eye of Vengeance BS 50 Increase chances of Zealous Hatred. Tzeentch 124 Favoured
 
 Psy Rating, Strong Minded, Warp Lock Ignore Psychic Phenomenon once per session. Tzeentch 133 Willpower 50
 
-81
-
 <!-- page 83 -->
 
 they earn the mark of their respective Chaos God. Once a Mark is earned, it is kept for as long as they remain true to their Devotion. No expenditure of xp is required to receive a Mark of Chaos. It is instead a reward from the Ruinous Powers directly to those servants who are most true to their ways. Note that Marks may also be received via Gifts of the Gods on pages 299–303. If a character ever leaves a path of Devotion that has earned them a Mark of Chaos, they immediately lose the Mark and all associated benefits. In addition, they incur the wrath of their former sponsor. At the time they leave the path that garnered them the Mark, they must immediately roll twice upon Table 9–1: Gifts of the Gods (see page 291) and pick the worse result (the GM is the final arbitrator whether a result is bad or not). Note that there is no Mark for being unaligned.
@@ -2102,8 +1946,6 @@ Heretics with the Mark of Nurgle are marked by the Plague Father, either as a ph
 #### Mark of Slaanesh
 
 Recipients of Slaanesh’s mark are marked by the Lord of Pleasure, either as a perfectly formed mark upon their body or a more secretive but no less permanent mark upon one’s soul. Characters who bear this Mark must attempt to seduce those they encounter to the paths of lust and greed. Benefits: The character gains the Heightened Senses (All) Talent and the Unnatural Fellowship (+2) Trait. In addition, the Mark may grant further bonuses as determined by the GM, and may be a prerequisite when performing rituals and interacting with various beings of the warp, etc.
-
-82
 
 #### Mark of Tzeentch
 
@@ -2147,8 +1989,6 @@ to Tzeentch finds it far more challenging to master the arts of melee combat tha
 
 At this stage of creation, players do not need to spend any points or roll any dice. Instead, it is recommended that they consider the different paths and select one that seems most appropriate for their character. During the later stages, each player can then purchase the necessary abilities so that his character can best fulfil the yearnings of his dark sponsor. It is only during the character creation steps that follow—and his continuing adventures—that a Heretic can fully embrace his patron deity.
 
-83
-
 <!-- page 85 -->
 
 During the later stages of character creation, and as players develop their characters, they choose the character’s path of Devotion when purchasing Advances. Many of the available talents have an affiliation in their description that associates them with one of the Chaos gods. If a character ever has three more Advances that are associated with a specific Ruinous Power than any other, then they are said to be Devoted to that Dark God. If a character’s selected Talents and Traits do not favour a particular deity in this fashion, then they are followers of unaligned.
@@ -2166,8 +2006,6 @@ For more information regarding Talent selection, see Stage 5: Spend Experience P
 —Battlecry of the Berserkers of Khorne
 
 Devotees of Khorne have a boundless passion for violence in their Blood God’s name. They journey through the warp all across the galaxy to commit acts of violence wherever they may. Often bearing his iconography and wearing his colours of blood red and bronze, they spread Khorne’s influence through the fear his name represents. Heretics who choose this path choose the path of the bloodthirsty killer and peerless warrior alike. Khorne desires bloodshed, war, and destruction. Those who provide this receive his gifts—strength, skill at arms, and boundless rage—in return. Some followers of Khorne are crazed killers, infused with his wrath and empowered by rage. They seek out wanton slaughter, with the simple logic that one foe’s blood is as good as the next and each kill provides another skull for Khorne’s throne. Other devotees of Khorne are martial paragons, driven to self improvement so that they might seek out worthy and dangerous foes on the field of battle. The notion of offering up the skull of a skilled opponent appeals to them and they feel Khorne looks favourably on their efforts. Neither follower of Khorne has use for mercy or compassion, though martial honour can be a common trait amongst certain groups of his devotees. Interestingly, a Khornate warrior is not necessarily a cruel individual. Though cruelty amongst his followers certainly exists, many feel their god does not care how one’s blood is spilled, so long as it is through violence. Simply put, acts of sadism waste time.
-
-84
 
 The path of Khorne is a lethal one, both to their foes and, on some occasions, to their companions. When devotees of Khorne are in the heights of an ecstatic battle fever, they can be overcome by bloodlust and even attack their allies as they rejoice in the act of the slaughter. Again, many believe their god cares not from whence his skulls come. The most common view of a Khornate warband is one who is indiscriminate and reckless, desiring only to commit violence with abandon and seldom discriminating in their target selection. At times, even victory is of a lesser concern when weighed against their desire for slaughter. While this is true in many cases, especially the infamous World Eaters Traitor Legion whose Berserkers are known for their brutality and violence, there are those Khornate warbands who do not fit this mould. Though no less dedicated to the Blood God, they plan their violence with methodical precision and careful strategy and scorn reckless rage as less effective than sharply focused anger. In effect, anyone who channels anger into acts of brutality becomes a follower of Khorne, though many would not be aware of their brief devotion. As the resultant violence spreads through the galaxy, Khorne’s influence and power travels with it. While Khorne spreads his influence through all acts of brutality, he is most drawn to those acts committed in close quarters and by strength of arm alone. Because of this, his influence drives his devotees to strongly favour melee combat. Some may even depend solely upon weapons that require them to close within arm’s reach. In this way, they can be certain to smell and taste the blood that they spill in Khorne’s name. Of course, for those followers who fall in battle, Khorne
 
@@ -2193,8 +2031,6 @@ desire to endure and survive. For, as paradoxical as it might seem, Nurgle encom
 
 Not all Heretics are equally well suited to follow the path of the Lord of Decay. As his followers often bear distinctive signs of his handiwork, they are virtually incapable of intermingling with Imperial society. Between the stench of disease and their malformations, they may be easily detected. Characters that intend to follow a path of social manipulation may be better served by following another of the Dark Gods. During the latter stages of character creation, and throughout their career progression, Heretics connected to
 
-85
-
 <!-- page 87 -->
 
 Nurgle need to choose Talents and Traits that are specifically focused upon survival, resisting death, and spreading disease. As the number and potency of these abilities increase, the character may draw the full attention of the Lord of Decay. Those who manage to achieve his notice are granted the Mark of Nurgle. This mark permeates their very being with the most virulent of plagues and the ability to spread them. Talents that are tied to the Lord of Decay are indicated by the fact that they have the keyword “Nurgle.” These include Hardy, Sound Constitution, Resistance, and others which are specifically tied to healing and enhanced physical toughness.
@@ -2206,8 +2042,6 @@ Nurgle need to choose Talents and Traits that are specifically focused upon surv
 —Sanctifer LeVay, Cult of the Sacred Union
 
 Followers of the Prince of Pleasure are devoted to excess and indulgence. They eagerly indulge their desires, no matter how dark or debased. As these Heretics travel through the galaxy, they constantly strive to experience new excesses, and if that seduces new victims, then so much the better. Those who taste of Slaanesh’s rites and survive are invariably drawn to ever more indulgences, and thus start down the track of devotion to Slaanesh. Devotees of Slaanesh revel in self indulgence and hedonism. They are interested in pleasing themselves and notions of restraint or sacrifice are foreign and unwanted. However, the nature of that excess varies wildly. Not all devotees of Slaanesh are devoted to physical debauchery. Gastronomic delights, novel sounds and smells, one’s own appearance, or even the thrill of victory in battle are all pleasures pursued by Slaanesh’s devotees. In the service of Slaanesh, physical punishment has no meaning—it is a perverse form of pleasure in and of itself. Rather, the only thing analogous to a punishment might be the endless repetition of a tedious act or the complete isolation from the world of sensation. Some Heretics can only draw pleasure from carnal experiences. They are masters of seduction, wielding both pleasure and pain as their tools. Inhuman beauty often characterises these Heretics. Frequently, their besotted prey are only too willing to comply with the unholy requests of these unearthly beauties. Other Heretics prefer to engage the mind and emotions as they engage the body. For them, their seduction may proceed from works of art or philosophy. They present aweinspiring pieces as bait to entrap those who are drawn to their magnificence. Some of these Heretics even seed the galaxy with artefacts they have crafted, specifically to draw upon their prey’s greed to compel them into worship of Slaanesh. These masterpieces invariably bear the taint of the warp. A painting may bear a spectacularly rendered malformation, or a poem or symphony might have an unnatural rhythm that corrupts the mind, and twists it towards the ways of Slaanesh. Similarly, philosophical texts could alter the mind of the reader as he engages it, twisting him to the ways of this Ruinous Power. Slannesh’s devotees constantly strive to seduce new allies to their cause, as the seduction and corruption of each new
-
-86
 
 victim offers a completely novel experience. Slaanesh’s followers are often incredibly persuasive beings, able to seduce with words, gestures, or lies. Of course, their methods of seduction and their goals as they corrupt their prey may vary substantially, but the ability to persuade is very common. In some ways, the addiction to experience that Slaanesh grants these devotees is a blessing that overcomes many of the punishments that he might mete out. For just as these devotees crave the pleasures of the flesh and mind, they also crave the most severe of agonies. On those occasions when a devotee of Slaanesh is tortured to death, the Heretic’s last words might be wails of ecstasy and devotion to the Prince of Chaos. Because of this, those who follow the path of Slaanesh are sometimes more prone to attempt riskier undertakings than those who follow the other Chaos gods.
 
@@ -2239,13 +2073,9 @@ Some characters may find that the Master of Fortune’s ways are not suited to t
 
 Chaos represents the primal force of destruction throughout the universe. Without its influence, the universe would remain a statically consistent place, with no hope for change or development. Only through the fires of change can evolution and progress occur. That which is must be broken down so that it might be supplanted by that which has yet to come. Those who are “unaligned” do not dedicate themselves to a single Ruinous Power. Instead, they may offer homage to all, one, or none as the situation demands. Describing characters as followers of a “path” of unaligned is often a bit of an exaggeration. Characters with this devotion are simply those who have not chosen to embrace the path of a specific Dark God. Some of these Heretics may call upon a specific Dark God as appropriate to a situation at hand. Others may vocally endorse a specific god, but not hew to that entity’s path.
 
-87
-
 <!-- page 89 -->
 
 Others might eschew the whole notion of unholy metaphysics, instead pursuing their own personal goals and desires. Generally speaking, however, these characters despise the Imperium and desire its destruction, whether this is because of a personal vendetta, the belief that it is an unchanging monolith dedicated only to self preservation, or some other reason entirely. These agents of Chaos believe that in order for humanity to complete their conquest of the galaxy, they must first rebuild themselves. Only after this has been accomplished can mankind begin to come to grips with their ascendancy to embrace the ways of the Immaterium. Keep in mind that unaligned characters are not necessarily heroic revolutionaries. While there are exceptions, they do not fight for justice, liberty, or to establish a civilisation dedicated to peace and higher learning. These Heretics fight because of their own pride, ambition, anger, or any number of other selfserving reasons. They have no qualms about instituting their own systems of oppression, nor do they object to spreading grief, tragedy, and injustice by their very actions. Their paths are not dedicated to the good of the population as a whole. Instead, they embrace the ways of the Immaterium, often so that they can simply revel in the destruction that their unholy power can inflict. These Heretics are also not beyond the notice of the Chaos gods, or the notice of other entities that travel the depths of the Warp. While they do not directly serve any specific Ruinous Power, neither do they escape their notice or enjoy their protection. Any of the four Dark Gods may attempt to garner influence with an unaligned character, both by granting blessings and making requests for service. In this way, these followers may gain blessings associated with any of those powers. In turn, an unaligned Heretic often has no problem with calling on any of the Dark Gods to aid him in a particular task—usually the one most suitable depending on the situation. Similarly, other lesser powers may also make contact with these Heretics. Some of these daemons, though far weaker in power than the Dark Gods, command far more influence and arcane majesty than any human mind could hope to comprehend. At times, these entities might set tasks before Heretics who follow this path. Through their influence, they may receive tremendous blessings, or they may be damned to a life of hideous transformation within the confines of the Warp. While this path offers the broadest variety of opportunities to its followers, it also provides the least security and direction. Those who work with the lesser powers of the warp may not fully appreciate the nature of those entities with whom they deal. A daemonic power might make promises to the character that it is incapable of fulfilling. Similarly, if a Heretic upon this path angers one of the Dark Gods, he has no patron to turn to for protection. These characters must carefully consider their decisions and remain conservative in the risks they accept. Otherwise, a dark power might simply overwhelm their meagre resources and consign the Heretic and his followers to their cause permanently.
-
-88
 
 #### KEEPING A CHARACTER UNALIGNED
 
@@ -2264,8 +2094,6 @@ While some poor damned, deluded souls may think they can follow the path of the 
 –Zygthu Hel, Anointed Sorcerer of the Burning Path C
 
 unning and strength alone are not enough to walk the path to glory; a true servant of the Dark Powers must also be knowledgeable, insightful, and skilled. After all, what use are the tools of destruction if one does not know how to use them? And what use is the will to fight a foe without the knowledge of how best to defeat him? A true champion of the gods uses this kind of knowledge like a blade, cutting down those that oppose him or carving away the dead meat of his own retinue in his endless quest to gain favour with his dark masters. Knowledge and skill also often mark the difference between those that draw the eye of the gods and those that are destined to fall at their feet writhing in agony as their flesh twists, their bones snap, and they end their days as gibbering spawn. IN BLACK CRUSADE these abilities are represented by Skills and are the basis for a character’s capabilities and the ways in which he can interact with the Warhammer 40,000 universe. Whether a character wants to use Survival to track a wounded beast, Athletics to swim across a filth choked canal, or Operator to drive an Imperial battle tank, Skills form an integral part of all characters in measuring their ability and competence at tasks and allowing them unique options during
-
-90
 
 game play. More often than not when the GM asks a player to complete a task or overcome a challenge the player’s character will need to pass a Skill Test to determine the outcome.
 
@@ -2325,8 +2153,6 @@ A list of the individual specialities within each Specialist Skill can be found 
 
 Some Skills fall into broad categories that use common rules. These descriptors allow both players and GMs to instantly identify the appropriate rules section from Chapter I: Playing the Game for their resolution. These categories include: Crafting, Interaction, Investigation, and Movement.
 
-91
-
 <!-- page 93 -->
 
 #### USING ALTERNATIVE CHARACTERISTICS
@@ -2340,8 +2166,6 @@ Azlyon is attempting to camouflage his dust-skiff while he travels off on foot. 
 #### CRAFTING SKILLS
 
 Crafting Skills allow characters to create things from parts or raw materials. These creations can vary from exotic drugs and custom weapons to disturbing works of art and fiendish traps. The GM sets up an appropriate Extended Test for the task, and its resolution follows the guidelines in the Crafting sidebar.
-
-92
 
 #### INTERACTION SKILLS AND CROWDS
 
@@ -2393,8 +2217,6 @@ he following are a series of in-depth descriptions of the Skills in BLACK CRUSAD
 
 Acrobatics covers feats of agile movement, graceful motion, and mastery of balance and form. With this Skill characters can leap nimbly across yawing chasms, maintain their balance on the pitching ship deck or fall gracefully to the ground without snapping their limbs. In combat a skilled acrobat can summersault, flip or cartwheel away from foes, twisting his body out of reach of their enemy or slipping past them in a blur of motion. The GM may call on players to use the Acrobatics Skill when: • They must avoid falling over on unstable ground. • They wish to jump down from a height and land well. • They want to move over or around a foe or obstacle in their path without breaking their stride.
 
-93
-
 <!-- page 95 -->
 
 #### CRAFTING
@@ -2410,8 +2232,6 @@ Creating an item takes time and is always an Extended Test set by the GM. The le
 Type of Item Time Extended Test Successes Chem Use Items Natural Drugs/Poisons 1d5 hours 4 Synthetic Drugs/Poisons 2d10 hours 8 Survival Items Weapons 1d5 hours 5 Armour 1d10 hours 6 Gear 1d5 Hours 3 Tech-Use Items† Weapons 1d5 Days 8 Armour 1d10 Days 12 Gear 1d5 Days 8
 
 †Note in the case of Tech-Use, characters cannot create items they would not have access to designs for. The GM can also modify Crafting tests depending on factors such as the presence of assistants, the workshop or lab available or an excess of funding or materials. Some example modifiers for crafting can be found in the individual Skill descriptions for Chem-Use, Survival, and Tech-Use.
-
-94
 
 <!-- page 96 -->
 
@@ -2467,8 +2287,6 @@ Skill Use: Full Action unless otherwise noted.
 
 Awareness is a character’s ability to understand and be aware of his surroundings and is vital to all characters who wish to see danger coming. A character skilled in Awareness is able to notice small details, sounds or smells before others and interpret what they might be and where they might be coming from. Awareness is most often used when trying to spot hidden foes or ambushes, though it can also be used to find hidden objects.
 
-95
-
 <!-- page 97 -->
 
 #### SPECIAL USES FOR ATHLETICS
@@ -2494,8 +2312,6 @@ Detecting a well-laid ambush or searching a building –10 for a specific docume
 Noticing an assassin in a darkened room or searching –30 through planetary records for a shipping manifest.
 
 Skill Use: Free Action made in reaction to something.
-
-96
 
 ## CHARM (FELLOWSHIP)
 
@@ -2563,8 +2379,6 @@ Skill Use: Half Action for simple commands, Full Action for more involved direct
 
 Commerce is an understanding of wealth, value, and exchange and how to use it to either make coin or procure goods and services for the best price possible. This Skill covers everything to do with deal making and business from bartering over chickens in a Feral world market to engineering interstellar trade agreements and ensuring a
 
-97
-
 <!-- page 99 -->
 
 #### SPECIAL USES FOR COMMERCE
@@ -2594,8 +2408,6 @@ Skill Use: One minute on average, longer for complex deals.
 ## COMMON LORE (INTELLIGENCE)
 
 All Common Lore Skills represent the common knowledge an individual might know about general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs
-
-98
 
 from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike other Skills, Common Lore has multiple Specialisations. See page 91 for more information on how these Specialisations work. The Specialisations for this Skill are as follows: Adeptus Arbites: Knowledge of the various arms and sub-sects of the Arbites, including details of rank structure, common procedures, and the basic tenets of Imperial Justice. Adeptus Astra Telepathica: Knowledge of how psykers are recruited and trained for the Adeptus Terra, including how Astropaths are used throughout the Imperium, and the basics of sending and receiving astro-telepathic messages. Adeptus Mechanicus: A general understanding of the symbols and practices of the Adeptus Mechanicus. For Heretics, this also includes a general understanding of those who left the hidebound strictures of the Mechanicus to strike out on their own. Administratum: Broad knowledge of the labyrinthine workings, rules, traditions, and dictates of the Adeptus Administratum. Ecclesiarchy: Understanding of the structure of the Adeptus Ministorum and its role in the worship of the Emperor. Imperial Creed: Knowledge of the rites, practices, and personages of the Imperial Cult, the most common observances, festivals, and holidays in honour of the Emperor. Imperial Guard: Basic information about the ranking system, logistics, structure, and basic tactical and strategic practices of the Imperial Guard, as well as particularly famed regiments. Imperial Navy: Basic information about the ranks, customs, uniforms, and particular traditions of the Imperial Navy, as well as famous admirals and ships. Imperium: Knowledge of the segmenta, sectors, and well
 
@@ -2645,8 +2457,6 @@ Skill Use: One minute, longer for complex deceptions.
 
 Dodge is the ability to avoid blows in melee, duck incoming fire or leap out of the way of falling debris. It combines nimbleness of movement with trained reflexes and an awareness of all kinds of danger. A character can use his Dodge Skill to dodge either melee attacks or ranged attacks. Dodging attacks is a made in response to a foe’s successful attack. A success indicates that the attack has been avoided and it does not hit the character. In the case of attacks which cause multiple hits (such as automatic fire) each Degree of Success a character achieves on his Dodge Test discounts one hit from the attack. Any excess hits not discounted by dodging are then applied to the character as normal. The GM may call on a player to use the Dodge Skill when: • They are attacked in melee. • They are attacked with a ranged weapon. • They need to avoid hazards such as falling wreckage or leap from a collapsing bridge.
 
-99
-
 <!-- page 101 -->
 
 #### EXAMPLE MODIFIERS
@@ -2660,8 +2470,6 @@ Skill Use: Reaction.
 ## FORBIDDEN LORE (INTELLIGENCE)
 
 All Forbidden Lore Skills represent knowledge forbidden or hidden to the average citizen of the Imperium of Man. In many cases, it is a heinous crime to even possess such knowledge. Though a Heretic in BLACK CRUSADE has nothing but contempt for the Imperium’s restrictions, such knowledge is forbidden for a reason, and is often highly dangerous. In other cases, those within the group in question wish to keep such knowledge secret, and may go great lengths to ensure this. Forbidden Lore has several different Specialisations. Specialisations are described in greater detail on page 91. The Specialisations are as follows: Adeptus Mechanicus: An in-depth understanding of followers of the Machine God, including such things as their rituals, observances, common beliefs, core philosophies, and specific knowledge of the Universal Laws. Adeptus Astartes: Knowledge of the practices, organisation, and homeworlds of the Imperial Space Marines and their Chapters including blasphemous knowledge of their rites, rituals, and beliefs. Codex Astartes: Understanding and interpreting the Codex Astartes and how it relates to the organisation, deployment, and tactics of the Space Marine Chapters. Archeotech: Knowledge of the great, lost tech devices of past times and clues to their mysterious functions and purposes. Daemonology: Lore about some of the most infamous warp entities and their twisted physical manifestations. Heresy: Wisdom concerning acts and practices deemed heretical by the Imperium, the most contemptible heretics of history, and their acts. The Horus Heresy and Long War: The origins and history of the 10,000-year-long war between the forces of the Ruinous Powers and the Imperium of Man. The Inquisition: Understanding the secretive organisation of the Imperium, its common tenets, and famous Inquisitors. Mutants: The study of stable and unstable mutations within humanity, their cancerous influence and mutagenic development over time, and some of the studies and books on the topic. Navigators: Secret knowledge about the Navis Nobilite families, their breeding programs, common mutations, and prominent patriarchs.
-
-100
 
 Pirates: Knowledge of the scourge of the warp lanes, their tactics, infamous vessels, and inhuman captains. Psykers: Skill in identifying psykers, the physical effects of their powers, the danger they cause, and the general extent of their capabilities. The Warp: An understanding of the energy of the warp, its interaction and interrelation with realspace, and how its tides and eddies affect travel between the stars. Xenos: Knowledge of the minor and major alien species known to the Imperium, the threat they pose, and their general appearance. A successful Forbidden Lore Test imparts information from the GM to the player. The GM may impart more information if the Test scores additional Degrees of Success. The GM can require a player to make a Forbidden Lore Test when he: • Seeks information about potential cults active on an Imperial world. • Wishes to learn about the dangers the Inquisition may pose to a potential undertaking. • Wishes to learn more about the mysterious monoliths on a desert world. • Seeks information on the operations of the dreaded Eldar or their dark kin. • Desires to learn the True Name of a powerful daemon. • Seeks the proper procedure to summon a warp-spawn. • Wishes to know more about psykers and psychic abilities, or the powers they can bring to bear. • Must recall information about the Traitor Legions and their ongoing war against the Imperium.
 
@@ -2737,8 +2545,6 @@ Opponent is considerably more powerful than the –30 character, such as a plane
 
 Skill Use: Full Action.
 
-101
-
 <!-- page 103 -->
 
 ## LINGUISTICS (INTELLIGENCE)
@@ -2764,8 +2570,6 @@ Skill Use: Free Action.
 ## LOGIC (INTELLIGENCE)
 
 Logic is the ability to think logically, solve puzzles and dissect information rationally and quickly. A character skilled in Logic can detect patterns where others cannot, see how
-
-102
 
 #### SPECIAL USES FOR LOGIC
 
@@ -2813,8 +2617,6 @@ Healing a critical wound in the midst of a combat –30 or battle.
 
 SKILL USE: Full Action.
 
-103
-
 <!-- page 105 -->
 
 #### SPECIAL USES FOR MEDICAE
@@ -2834,8 +2636,6 @@ DIAGNOSE
 The Medicae Skill can also be used to diagnose disease and other ailments, both on one’s fellow characters and also on large groups. On individuals, a successful Skill test yields the name of the ailment and basic treatments. When used on groups, a successful Skill test can prevents the spread of disease or mitigate the effects of malnutrition as determined by the GM and dependant on the nature (and virulence) of the disease. CHEM USE
 
 The Medicae Skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A skilled chymist can both create and identify such compounds as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons or finding antidotes to treat them. Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals may require a Medicae Test to administer or apply to a weapon. This Test is usually Challenging, and failure by four or more degrees may indicate that something has gone seriously wrong with the dosage or application and the applicant suffers the adverse affects of the chemical or poison. Crafting: Medicae can be used to make all kinds of drugs and poisons from animal venom and healing unguents to Stimm and Spook. The time, difficulty, and materials it takes to create these items is greatly dependant on their complexity, the kind of lab the character has and their access to recipes or assistance. See the Crafting sidebar on page 94 for the kinds of things which can be created using Medicae. Antidotes: A chymist may manufacture an antidote if they can identify the poison or toxin and have the right material to hand. To create an antidote the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medkit. He then makes an Extended Test requiring a number of Degrees of Success set by the GM depending on the strength of the poison; as a guideline this can be four for weak poisons, seven for average poisons and 10 for strong poisons. Success nets 2d10 doses of antidote for that specific poison. Creating an antidote takes 1d10 hours. The GM can modify these tests depending on the materials available (granting bonuses for labs and assistants).
-
-104
 
 <!-- page 106 -->
 
@@ -2889,8 +2689,6 @@ Skill Use: One minute for simple location; 1d5 hours for plotting courses or rou
 
 Operate encompasses the ability to control and direct all manner of vehicles and heavy equipment. This can include everything from void ships the size of cities or macro batteries to land speeders or jump packs. A character with this Skill is adept at piloting, driving, or operating a particular type
 
-105
-
 <!-- page 107 -->
 
 #### DIFFERENT VEHICLE TYPES
@@ -2912,8 +2710,6 @@ Skill Use: Half Action.
 ## OPERATE (AERONAUTICA) (AGILITY)
 
 Operate encompasses the ability to control and direct all manner of vehicles and heavy equipment. This can include everything from void ships the size of cities or macro batteries to land speeders or jump packs. A character with this Skill is adept at piloting, driving or operating a particular type of vehicle or machine. No test is normally required to pilot or drive a vehicle unless it is in a combat
-
-106
 
 situation or other unusual circumstances (i.e. extremely rough terrain, high speed, etc.). Operate (Aeronautica) covers the ability to pilot any vehicle that operates in three dimensions. This primarily covers atmospheric fliers such as the Imperial Navy Thunderbolt or Chaos Hell Blade and Hell Talon, but also includes small manoeuvrable voidcraft such as landers, shuttles, starfighters, and bombers. Piloting jump packs is also covered by this ability. The GM may call on players to use the Operate Skill when: • They are piloting a vehicle in combat situation. • They wish to push their vehicle or machine beyond its normal limits.
 
@@ -2997,15 +2793,11 @@ Detecting the presence of a daemon somewhere in –30 the midst of a hive city.
 
 Skill Use: Full Action
 
-107
-
 <!-- page 109 -->
 
 ## SCHOLASTIC LORE (INTELLIGENCE)
 
 All Scholastic Lore Skills represent information that a Heretic would need to learn in a formal setting or institution of learning, whether from a knowledgeable mentor, an organisation, or even the careful study of rare tomes. Unlike Common Lore, this information is not readily available to the average inhabitant of a planet, but unlike Forbidden Lore, it is not forbidden or proscribed. Scholastic Lore has several Specialisations (see page 91). These Specialisations are as follows: Astromancy: A knowledge of stars, singularities, and the worlds around them, as well as theoretical understanding of how to use telescopes, astrolithic charts, and the like. Beasts: An understanding of the genus and families of animals and familiarity with the characteristics and appearance of many semi-sentient creatures. Bureaucracy: A familiarity with the rules and regulations involved with governments, particularly the Adeptus Administratum and their many and varied departments, bureaus, and policies. Chymistry: A knowledge of chemicals, their alchemical applications in a number of uses, and their prevalence or scarcity throughout the Imperium. Cryptology: An understanding of codes, ciphers, cryptographs, secret languages, and numerical keys. This may be used to either create or decipher encryption. Heraldry: A grasp of the principles and devices of Heraldry, as well as a knowledge of the most common seals and heraldic devices used by the Imperium’s most noble houses and families. Imperial Warrants: Information concerning the establishment, legal scope, and use of the warrants used to by Rogue Traders, as well as the most well known and dynastic warrants of the Imperium. Imperial Creed: An understanding of the specific rituals and practices of the Ecclesiarchy, from the traditional construction of their temples to specific points from its texts. This information may be used to conduct the rituals for others. Judgement: Knowledge of the proper punishments for the myriad of crimes and heresies punishable by Imperial law. Legend: Going beyond archaic knowledge, this encompasses most secretive portions of Imperial history, such as the Dark Age of Technology, the Age of Strife, the Great Crusade, and the Horus Heresy. Navis Nobilite: Lore concerning the family trees, contracts, and histories of the great houses of the Navigators. Numerology: An understanding of the mysterious link between numbers and the physical universe, from Catastrophe theory to the Sadleirian litany. Occult: An understanding of occult rituals and theories, as well as the better-known mystical uses of occult items. Philosophy: Knowledge concerning the theories of thought, belief, existence, and other intangibles. As it also includes logic and debate, it may be used for argument or creating philosophical works. Tactica Imperialis: The theories of the Tactica Imperialis, as well as other systems of troop deployment and battle techniques used by the Imperium. This knowledge may be
-
-108
 
 used to devise a battle plan or deduce the likely flow of war fought by Imperial forces. The GM may call on a player to make a Scholastic Lore (History) Test when: • He wishes to recount legends from mankind’s past. • He wishes to know what a Standard Template Construct is. • He wishes to understand an obscure ruling made by a Judge of the Adeptus Arbites. • Decipher the complex legal relationship between an Imperial Governor and the local Administratum representative. • Decipher the workings of a complex piece of technology. • He seeks to identify a rare beast. • He is making a philosophical argument.
 
@@ -3065,8 +2857,6 @@ A character with the Security Skill can fashion and set traps given enough time 
 
 Azlyon is fleeing from an Imperial bounty hunter in the ruins of an ancient hive city. To slow down his pursuer, he decides to quickly rig a grenade in a doorway. The GM decides that the trap is simple enough that it should work if the bounty hunter fails to spot it. Azlyon then makes an Opposed Security Test against the bounty hunter’s Awareness, which he manages to win. The trap works and the grenade goes off at the bounty hunter’s feet... boom!
 
-109
-
 <!-- page 111 -->
 
 ## STEALTH (AGILITY)
@@ -3094,8 +2884,6 @@ Survival is the mastery of ones environment away from the protection of dwelling
 The following is a special use for Stealth. SHADOWING
 
 Stealth can be used to shadow others and follow them unseen, either on foot, in vehicles or even in shuttles and starships. On foot it might involve using physical cover or the press of bodies coming off mid-shift; in a vehicle techniques might include false turns or using a Cargo-8 as cover; aboard ships it can entail the use of asteroids or other stellar objects or busy space lanes around major systems. Stealth Skill Tests for shadowing are always Opposed Tests against the opponent’s Awareness. A single Stealth Skill Test is sufficient to follow the opponent unseen for five minutes for each Degrees of Success.
-
-110
 
 basic clothing. Survival is also used to track prey (human or otherwise) across all kinds of terrain by following the telltale signs they leave on the environment around them. The GM may call on a player to use the Survival Skill when: • They want to find food or water in a hostile environment. • They wish to start a fire with no tools. • They are trying to track a foe through the underhive.
 
@@ -3147,8 +2935,6 @@ Skill Use: One minute, or more for more complex systems.
 
 Trade Skills allow the Heretics to create things, from contracts to starships. At the GM’s discretion, Explorers with this Skill can earn additional Profit Factor plying a trade. They can identify the work of particularly famous or infamous craftsmen, or recall information concerning items of their trade. Trade Tests can represent the work of hours, weeks, or months depending on the complexity of the task at hand. However, Tests that involve the examination of an item to recall information require a Full Action. Archaeologist: Used to locate, examine, and analyze ancient ruins and artefacts. Armourer: Used to design, upgrade, and forge weaponry, from personal arms to starship batteries. Astrographer: Used to create two and three-dimensional representations of stellar locations and warp routes. Chymist: Used to create poisons, drugs, and a wide variety of other compounds. Cryptographer: Used to create or decode ciphers, codes and other puzzles. Explorator: Used in the exploration of unknown stellar regions, knowledge of procedures, supplies needed, and so-forth. Linguist: Used to learn or decipher new languages, both spoken and written. Remembrancer: Used to recount events in a variety of art forms, from sculpture to poetry. Scrimshawer: Used to inscribe patterns, text, and art onto a variety of materials.
 
-111
-
 <!-- page 113 -->
 
 #### SPECIAL USES FOR TECH-USE
@@ -3173,8 +2959,6 @@ Constructing or working on ancient tech-relics, such –30 as Terminator armour.
 
 Skill Use: Variable depending on task and complexity.
 
-112
-
 <!-- page 114 -->
 
 ### USING AND GAINING TALENTS • TALENT LIST • MINIONS • TRAITS
@@ -3188,8 +2972,6 @@ Skill Use: Variable depending on task and complexity.
 –Ardent Grey, Master of Bladed Spire T
 
 hose who seek the attention of the gods must be exceptional individuals; men and women who stand head and shoulders above their peers and who are capable of feats of arms, sorcery, and sophistry to make lesser beings weep with terror. It is not enough to merely know how to wield a weapon or sway a crowd with honeyed words—a true champion must go beyond this kind of mundane mastery and learn ancient secrets and hidden techniques to best his foes, becoming unique and powerful in his own right. This is the place Talents hold within the building blocks of a BLACK CRUSADE character, and more than any other factor mark him as an individual amongst the screaming hordes of supplicants to the might of the Ruinous Powers. Talents are special abilities and proficiencies that a character possesses either through their intrinsic nature or through the application of well-practised experience. This is in contrast to Skills which represent abilities gained by learning or training.
-
-114
 
 A Talent is an ability which a character is either capable of or is not, whereas a skill is something that they can be better at by degrees. When a character deflects an impossible blow with his powersword, falls from an extreme height without taking harm and predicts the future using cold hard logic he is using Talents. On the path to glory the right Talents can make the difference between magnificent success in the eyes of the gods or dismal failure and an ignominious end.
 
@@ -3219,8 +3001,6 @@ Weapon-Tech Tech Use +10, Int 40 Increase potency of advanced weaponry. † Weap
 
 †Denotes Spe cialis t Tale nt.
 
-115
-
 <!-- page 117 -->
 
 Table 4-2: Tier 2 Talents
@@ -3236,8 +3016,6 @@ Black Blood (Autosanguine), Mechanicus Prosanguine Test to heal 1d5 Damage. Impl
 Rapid Reaction Ag 40 Test Ag to ignore surprise. Sacrifice Psy Rating Kill sentient beings to augment rituals. Sharpshooter BS 40, Deadeye Shot Decrease penalty for ranged called shots. Strong Minded WP 30, Resistance (Psychic Techniques) May reroll failed WP Tests to resist psychic powers. Storm of Iron BS 45, Weapon Training (any one ranged) Adds half WS to Damage against Hordes. Swift Attack WS 30 May make multiple melee attacks. Two-Weapon Wielder† — May fight with two weapons. Unarmed Master WS 45, Ag 40, Unarmed Warrior Deadly fighter while unarmed. Unshakeable Will WP 35 May reroll failed Fear Tests. Warp Conduit Psy Rating, Strong Minded, WP 50 Spend Infamy Point to get +1d5 to Psy Rating. Whirlwind of Death WS 40 Make one attack for each melee opponent. Wisdom of the Ancients Int 40 Spend Infamy Point to gain insight into situation.
 
 †Denotes Specialist Talent.
-
-116
 
 <!-- page 118 -->
 
@@ -3275,8 +3053,6 @@ some Talents have Prerequisites. A character must meet the prerequisites before 
 
 Several Talents require the Heretic to possess a prerequisite before their selection. This represents a certain innate ability level required to employ specific Talents, or a Skill or other Talent necessary to access more advanced capabilities. These prerequisites may take the form of Skills, Talents, Characteristic scores, or even special abilities.
 
-117
-
 <!-- page 119 -->
 
 #### SPECIALIST TALENTS
@@ -3298,8 +3074,6 @@ Tier: 1 Prerequisite: Agility 30 This talent does not represent true ambidexteri
 #### ANCIENT WARRIOR
 
 Tier: 1 Prerequisite: Fellowship 35, Willpower 35 The character is either a veteran of the Long War or has served with those that have fought in its many wars down the centuries. Though the character does not need to be a
-
-118
 
 Chaos Space Marine to take this talent it is rare for those outside their ranks to possess it. This Talent must be taken at Character Creation. The character can command special respect from other veterans of the Long War and gains a +10 to all Fellowship Tests and Skill Tests based on Fellowship when dealing with such NPCs. In addition, Chaos Space Marine Minions of the character increase their loyalty by +10. Long War weaponry is also easier for him to obtain and all weapons with the word “Legion” in the title count as one Availability category easier than normal (i.e. Rare becomes Scarce, Scarce becomes Average, etc.). Finally, veterans of the Long War are despised by the Imperium and the Adeptus Astartes especially, and should the character’s past become known by these powers it is likely to end in blood...
 
@@ -3349,8 +3123,6 @@ Tier: 3 Prerequisite: Weapon Skill 40, Two-Weapon Wielder (Melee) The character 
 
 Tier: 3 Prerequisite: Psy Rating As a realm of coherent thought and tangible emotion, the warp is influenced by the minds of mortals. Using complex formulae and ritualistic incantations to focus and direct thoughts, a mortal mind can exert influence over the Immaterium more easily. However, the tiniest slip in focus and concentration, the slightest mispronunciation in the incantation, can result in the warp being unleashed in a dangerous and destructive manner. Using a power with an incantation increases the Focus Power Test by a Half Action, as the psyker requires a few moments to speak the required words. Powers for which the Focus Power Test takes a Reaction cannot be used with an invocation. Using a power with an invocation grants the psyker a +1 bonus to his
 
-119
-
 <!-- page 121 -->
 
 Psy Rating, after determining Psychic Strength. This bonus to PR does not influence the Psychic Strength in any way; their benefit is applied after determining whether a power is used at the Unfettered, Fettered or Push level. However, the psyker must add +20 to any roll on the Psychic Phenomena table. Finally, any result of 91 or higher on the Focus Power Test is an automatic failure that results in Perils of the Warp.
@@ -3366,8 +3138,6 @@ Tier: 3 Prerequisite: Frenzy, Willpower 40 The character spends the time before 
 #### BOLTER DRILL
 
 Tier: 3 Prerequisite: Weapon Training (Bolter), BS 40 The character is a master of the boltgun, either because of his training in the Space Marine Legions or because of long years of practise and copious amounts of ammo. The character can use bolters of all types to unleash devastating volleys of
-
-120
 
 disciplined fire that can cut down his enemies like the sweep of a scythe. When firing any class of Bolt weapon on full or semi-auto the character may score one additional Degree of Success (provided the Test is successful) if he does not take a Move Action in his turn.
 
@@ -3449,8 +3219,6 @@ Tier: 3 Prerequisite: Weapon Skill 40 The character can channel the kinetic ener
 
 Tier: 1 Prerequisite: None Passed down through the ages, the character has come into possession of an ancient ancestral heirloom. The character may choose any weapon (melee or ranged) or armour from Chapter V: Armoury with an Availability of Very Rare or less without the need to make an Acquisition Test. He must, however, roll
 
-121
-
 <!-- page 123 -->
 
 Table 4-5: Cursed Heirloom
@@ -3486,8 +3254,6 @@ Tier: 1 Prerequisite: Ballistic Skill 30 The character’s rock-steady hand and 
 #### DEFLECT SHOT
 
 Tier: 2 Prerequisite: Agility 50
-
-122
 
 The character’s weapons move with such speed that they can deflect thrown weapons and shots fired from primitive weapons. When the character is armed with a readied melee weapon they add his Weapon Skill Bonus to his armour points on all locations (even unarmed locations) when calculating Damage from hits from ranged weapons with the Primitive Special Quality or Thrown weapons.
 
@@ -3527,8 +3293,6 @@ The opposite of Peer; the character is particularly despised and possibly hunted
 
 Tier: 1 Prerequisite: Infamy 40 For whatever reason the character has more resources and hard currency than normal, perhaps because he have been granted a large boon by his secret masters, have found a cache of hidden supplies in the wastes of the Vortex, or he have simply stolen it.
 
-123
-
 <!-- page 125 -->
 
 The character gains a +10 bonus to his Infamy whenever he makes an Acquisition Test representing his increased ability to buy goods.
@@ -3556,8 +3320,6 @@ Tier: 1 Prerequisite: Ferric Lure Implants, Mechanicus Implants The Heretic can 
 #### FLESH RENDER
 
 Tier: 1 Prerequisite: Weapon Training (Chain) The character has a taste for the massive damage that can be inflicted with chain weapons and other melee weapons that
-
-124
 
 rip apart the flesh of his enemies. When inflicting Damage with a melee weapon that has the Tearing Quality, the character rolls two additional die for Damage, rather than the normal one for using a Tearing weapon, and discards the lowest two Damage dice results.
 
@@ -3611,8 +3373,6 @@ Tier: 1 Prerequisite: None Specialisations: Sight, Sound, Smell, Taste, Touch Ei
 
 Tier: 2 Prerequisite: Ballistic Skill 40, Agility 40 The character’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, the character may both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot and may not be a semi or full automatic
 
-125
-
 <!-- page 127 -->
 
 ranged attack. Characters with the Two-Weapon Fighting talent may use this talent with Hip Shooting to make two single shots if he is armed with a ranged weapon in either hand.
@@ -3632,8 +3392,6 @@ Tier: 2 Prerequisite: Ballistic Skill 40 The character has developed his periphe
 #### INSPIRE WRATH
 
 Tier: 2 Prerequisite: Air of Authority The character’s personal vitriol and bitter hatred is so ingrained in his being that the character can inspire the same hate in others. As a Full Action, the character can make a Charm Test to grant the effects of the Hatred Talent to any people in his immediate vicinity. Success on the test grants the Hatred Talent to the listeners (with the object of hate chosen by the character) for the duration of an encounter. Listeners can resist the effects of the characters speech (and therefore not be burdened with his chosen hatred) by passing an Opposed Willpower Test against the character’s Charm Skill Test. Inspire Wrath affects up to 10 times the character’s Fellowship, which can be increased with the use of the Demagogue Talent as normal. Both players and GMs should bear in mind, however, that once a crowd has been inspired to hatred or mindless anger the effects can be unpredictable...
-
-126
 
 #### INTO THE JAWS OF HELL
 
@@ -3707,8 +3465,6 @@ Tier: 3 Prerequisite: Medicae +10 The character’s advanced medical skills enab
 
 Tier: 3 Prerequisite: Tech Use +20, Mechanicus Implants The character’s knowledge of engines and their machine spirits
 
-127
-
 <!-- page 129 -->
 
 surpasses that of the hidebound savants of the Omnissiah and their blinkered thinking. The character can almost feel the plasma pulsing through a reactor’s conduits as if it were his own veins. The character gains a +10 bonus on Tech-Use Skill Tests. The Heretic may spend an Infamy Point to automatically succeed on a Tech-Use Skill Test for enhancement, repair, or upgrade of a machine’s system, taking the minimum amount of time possible on the task. In addition at the GM’s discretion the character may repair objects without all the parts at hand, jury-rigging a working device as good as the original.
@@ -3728,8 +3484,6 @@ Tier: 1 Prerequisite: None The character has mastered his body and its reactions
 #### MIGHTY SHOT
 
 Tier: 3 Prerequisite: Ballistic Skill 40 The character knows the weak points in every armour and material, and has the skill to ensure that his shots land exactly
-
-128
 
 where they do the most damage. The character adds half his Ballistic Skill Bonus to Damage the character inflict with a ranged weapon.
 
@@ -3789,8 +3543,6 @@ Tier: 2 Prerequisite: Black Blood (Autosanguine) Implants, Mechanicus Implants T
 
 Tier: 3 Prerequisite: Psyker The character is a psyker, his power in game terms rated on a scale of 1 to 10, where Psy Rating 1 is the lowest to warrant the attentions of the gods and tap into the warp, and a rating of 10 represents one of the most powerful sorcerers or daemon princes in existence. See Chapter VI: The Powers of the Warp for detailed rules on the game mechanics of this ability. Increasing a character’s Psy Rating represents that character unlocking more of his psychic potential and becoming more and more powerful. A character may take this talent multiples times. Each time this talent is taken the character’s Psy Rating is increased
 
-129
-
 <!-- page 131 -->
 
 by 1, to a maximum of 10. An increase in Psy Ratings in BLACK CRUSADE does not give additional Psychic Powers. Characters must have the Psyker Trait to take this Talent. This means that only Sorcerers or Wyrds can take Psy Rating, unless a character gains the Psyker Trait by some other means. A character may not purchase a higher Psy Rating than his Willpower Bonus plus his Corruption Bonus. If Heretics start play with a higher Psy Rating (or gain a higher Psy Rating through some other means), this simply means he cannot make further purchases until their combined bonuses increases.
@@ -3798,8 +3550,6 @@ by 1, to a maximum of 10. An increase in Psy Ratings in BLACK CRUSADE does not g
 #### PSYCHIC POWER
 
 Tier: 1 Prerequisite: Psyker Either through training or natural development, the character has learned an additional Psychic Power. This power must be selected from one of the powers presented in Chapter VI: Psychic Powers. The experience cost and requirements for psychic powers are not the same as other Talents (as detailed on page 77) and can instead be found in Chapter VI: Psychic Powers. Characters must have the Psyker trait to take this talent.
-
-130
 
 #### QUICK DRAW
 
@@ -3863,8 +3613,6 @@ Tier: 1 Prerequisite: Weapon Skill 30 The character is adept at close and dirty 
 
 Tier: 2 Prerequisite: Willpower 30, Resistance (Psychic Techniques) The Heretic’s mind acts as a fortress against psychic attacks. He
 
-131
-
 <!-- page 133 -->
 
 may reroll failed Willpower Tests to resist any Psychic Powers that affect his mind. Psychic Powers that have a physical effect, such as Doombolt, are unaffected by this Talent.
@@ -3884,8 +3632,6 @@ Tier: 1 Prerequisite: None As a Half Action or when making a Charge Attack the c
 #### TARGET SELECTION
 
 Tier: 3 Prerequisite: Ballistic Skill 50 The character’s dread gaze marks out his chosen victim, and not even the riotous confusion of close combat interferes. The character may shoot into melee with no penalty. If he aims beforehand, he can avoid any chance of hitting friendly targets.
-
-132
 
 #### TECHNICAL KNOCK
 
@@ -3947,8 +3693,6 @@ Tier: 3 Prerequisite: Psy Rating, Strong Minded, Willpower 50 The character has 
 
 Tier: 1 Prerequisite: Psy Rating, Psyniscience, Perception 30 The character’s senses have evolved to perceive the Warp in parallel with the physical world. After gaining this talent, using the Psyniscience Skill requires a Free Action instead of
 
-133
-
 <!-- page 135 -->
 
 a Half Action. In addition, the character can passively detect psychic effects and entities without the need to actively seek them out. Whenever the character could detect such warp signature or creature the GM may allow him to make a Psyniscience Skill Test to detect it, in the same way he might use Awareness to spot an ambush without knowing it is there.
@@ -3960,8 +3704,6 @@ Tier: 1 Prerequisite: Tech Use +10, Intelligence 40 The character has developed 
 #### WEAPON TRAINING
 
 Tier: 1 Prerequisite: None Specialisations: Bolt, Chain, Heavy, Las, Launcher, Melta, Plasma, Power, Primary, Shock, Solid Projectile and Throwing The character can employ some of the most devastating weapons of the battlefield. The character can use all weapons with Class: Pistol, Basic, Heavy, Throwing, and Melee within the group he has selected with this talent. When a character attempts to use a weapon he does not have the correct Weapon
-
-134
 
 Training Talent for, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. This talent may be taken more than once, each time with a different specialisation.
 
@@ -4001,8 +3743,6 @@ All Minions have a set of characteristics just like PCs and NPCs representing th
 
 Nick has acquired a Minion for his character, a combat servitor salvaged from a space hulk and tainted by long exposure to the warp. Because he wants his Minion to be a bit more powerful than an ordinary servitor he takes the Minion of Chaos Talent making his Minion Normal in power. The first step is creating the servitor’s characteristics. As it is Normal he has 175 points to create its characteristics, though no one characteristic can exceed 35. He decides that it is strong and tough, with reasonable speed and senses, and skilled in close combat. He therefore chooses the following set of characteristics: Weapon Skill 35, Ballistic Skill 01, Strength 35, Toughness 35, Agility 24, Intelligence 10, Perception 24, Willpower 10 and Fellowship 01.
 
-135
-
 <!-- page 137 -->
 
 #### THEY’RE NOT LIKE US
@@ -4028,8 +3768,6 @@ Nick now selects Skills for his tainted servitor. As it is a Normal Minion he ca
 #### TALENTS
 
 A Minion’s abilities can be further enhanced by the addition of Talents giving it greater abilities with which to aid its master. Talents are a vital part of a Minion and like Traits
-
-136
 
 really define its nature and whether it is a skill orator, bookish scholar or expert assassin. The number and types of Talents a Minion can take is dependent on its level of power. When selecting Talents Minions must select their Talents following all the normal prerequisite rules, such as having the Psyker Trait for psychic Talents. GMs may also restrict access to certain Talents for Minions if it does not fit with their background. Finally, unless the GM specially determines otherwise, Minions cannot take any of the Minion Talents. • Lesser: The Minion may choose 5 Talents none of which can be greater than Tier 1. • Normal: The Minion may choose 7 Talents none of which can be greater than Tier 2. • Greater: The Minion may choose 11 Talents up to and including Tier 3.
 
@@ -4091,8 +3829,6 @@ Nick’s character has a Fellowship of 32, giving his tainted servitor a Loyalty
 
 Characters can if they choose take more than one Minion by taking the various Minion Talents more than once. As a guideline characters cannot have more Minions that their Fellowship Bonus, though these Minions can be of any level of power (i.e. Lesser, Normal or Greater). Players should
 
-137
-
 <!-- page 139 -->
 
 keep in mind that there is a difference between Minions and friendly NPCs, and while they may only have three or four Minions they may still command an army of NPC warriors and servants.
@@ -4108,8 +3844,6 @@ Nick’s tainted servitor has been sent to kill an informant in the underhive wh
 #### IMPROVING MINIONS
 
 Unlike Heretics, Minions do not improve as the character gains experience, and are set at the level at which they entered play, based on the Talent taken to acquire them. With the GM’s permission, however, players may upgrade their Minions by upgrading the Talent associated with them. For instance, a Lesser Minion, acquired with the Lesser Minion of Chaos Talent, could become a Normal Minion if the player took the Minion of Chaos Talent. In this case the old Talent is either discarded (and its experience goes toward the new Talent) or the character can acquire a new Minion for it. In both cases characters must still follow all the Normal prerequisites for acquiring Talents. When this occurs the player goes back through Minion creation with his Minion and adds Characteristic Points, Skills, Talents, Traits and gear to make up the difference between its current level and its new level. For instance a
-
-138
 
 #### TAINTED SERVITOR
 
@@ -4189,8 +3923,6 @@ A creature with this trait is animalistic, tending to behave instinctively rathe
 
 Blind creatures automatically fail all tests based on vision and automatically fail all Ballistic Skill Tests. Such creatures
 
-139
-
 <!-- page 141 -->
 
 Table 4-6: Traits
@@ -4236,8 +3968,6 @@ The creature is immune to many Undying environmental and natural dangers. Unnatu
 Preceive surroundings by uncanny Unnatural Senses means.
 
 Creature must deal damage if damaged, Warp Instability or be cast back to the warp. Warp Weapon Attacks ignore armour entirely.
-
-140
 
 take a –30 penalty to Weapon Skill Tests and most other tests that ordinarily involve or are benefited by vision. Note that this Trait indicates not only that the creature cannot see but that it also has no other senses which would provide the same benefit as eyes. The Blind Fighting Talent reduces the penalties to Weapon Skill Tests as normal for Blind creatures, reducing it from –30 to –15.
 
@@ -4301,8 +4031,6 @@ A creature with the Machine trait is fashioned from inorganic materials and is g
 
 This creature has more than one pair of arms. The exact number of arms is indicated in parenthesis (X), so a Genestealer with Multiple Arms (4) has four arms total. It gains a +10 bonus on Athletics Tests involving climbing and swimming. In addition, for each pair of arms it has—the Multiple Arms value divided by 2—it may make an additional attack as if wielding multiple melee weapons (the creature must either have natural weapons or actual melee weapons to wield for this to take effect). Note, that a creature still requires Two Weapon Wielder (Melee) to make multiple attacks in the same turn.
 
-141
-
 <!-- page 143 -->
 
 Table 4-8: Size
@@ -4328,8 +4056,6 @@ Whether due to unnatural influences, the study of forbidden lore, or simply shee
 #### POSSESSION
 
 Certain spirit-beings and denizens of the warp have the ability to possess mortal bodies. This is a far more insidious and damaging
-
-142
 
 process than most forms of mental control, or even the power of the strongest psykers to “wear” the bodies of others, as the very fabric of the assaulting warp being is merged with the victim’s living body on a fundamental level so as to allow it to remain in our reality. The mechanisms by which these possessions occur in the game are detailed below, although circumstance and the nature of the entity itself may vary. Note that Daemonhosts, being extraordinary powerful examples of deliberate, ritualistic possessions, designed to bind and control daemons in living vessels, are a special case and dealt with separately.
 
@@ -4393,8 +4119,6 @@ The creature or NPC has a number of Fate Points shown in parenthesis (X). It may
 
 A creature with this trait is poisonous Some weapons rely on toxins and poisons to do their damage. Anyone that successfully deals damage to a Toxic creature must make a Toughness Test with a penalty equal to 10 times the number in parenthesis (X) or suffer 1d10 points of Damage (of the same type as the weapon which inflicted the hit) not reduced by armour or Toughness. For example a creature with Toxic (4) would impose a –40 on Toughness Tests. Some creatures may carry additional effects with their toxins or inflict more Damage as indicated in their individual descriptions.
 
-143
-
 <!-- page 145 -->
 
 #### TRAIT: MECHANICUS IMPLANTS
@@ -4425,8 +4149,6 @@ One or more of the creature’s Characteristics is unnatural. This is indicated 
 
 The creature can perceive its surroundings using senses other than sight or hearing, using special organs, fine hairs, or some other disturbing trait to make itself aware of what’s around it. This trait always includes a range in metres indicated by the number in parenthesis (X).
 
-144
-
 #### WARP INSTABILITY
 
 Most warp-entities have a tenuous hold on our reality, often maintained only by horror and bloodshed, and may be disrupted if sufficient harm can be done to their manifested forms. If a creature with this trait takes Damage and does not deal Damage or Insanity Points on other creatures by the end of its next turn, it must make a Willpower Test. The creature takes 1d5 Damage for failure, plus 1 Damage for each Degree of Failure. This Damage cannot be prevented by any means including armour and Toughness. If this would deal Damage equal to or in excess of the creature’s Wounds, it is cast back into the warp.
@@ -4448,8 +4170,6 @@ RANGED WEAPONS • MELEE WEAPONS • ARMOUR • DRUGS, CONSUMABLES, TOOLS, AND G
 –Seventh Tenant of the Blood Child V
 
 iolence is the currency of the Vortex. The visceral tearing of the chainsword or the satisfying thump of the bolter are music to the ears of the servants of the Dark Gods, who revel in the destruction and death they can bring. From the hated Imperium which surrounds them, the inhabitants of the Vortex are armed and armoured largely by the forges of their foes; weapons produced in the billions and scattered across the void until they find their way into the waiting hands of heretics and renegades. Unbound by the restraints of the Ordos and the Adepta, the followers of the gods often modify, subvert, or alter their weapons, sometimes even passing on the taint of Chaos to them. Weapons, armour and equipment are vital to a character’s survival and his chances of overcoming his foes. A character becomes much more effective when carrying the right gun or wearing a good suit of armour, improving his chances of winning fights and continuing his existence to bring glory to the gods. This chapter covers all manner of equipment available to characters in BLACK CRUSADE, from humble laspistols and auspexes up to potent suits of power armour and plasma cannons.
-
-146
 
 ## ACQUIRING EQUIPMENT
 
@@ -4485,8 +4205,6 @@ Poor: Badly fitted, designed or damaged, Poor armour is difficult to wear. Chara
 
 eapons are divided into several groups covering a wide variety of armaments, including everything from crossbows and plasma cannons to all manner of close combat weaponry. Unless they are of Poor Craftsmanship, all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them: Name: The weapon’s title. Class: What type of weapon, whether a melee, thrown, pistol, basic or heavy weapon. • Melee weapons can be used in close combat. When using a melee weapon a character adds his SB to the Damage he inflicts. • Thrown weapons cover anything propelled by muscle power alone and includes knives, axes, spears, and the like. Unless they are also classed as melee, thrown weapons cannot be used in close combat (or if they do, they count as improvised weapons). When using a thrown weapon a character adds his SB to the Damage he inflicts (with the exception of explosives such as grenades). • Pistol weapons are fired one-handed and can be used in close combat. However, when a pistol is used in close combat, the firer gains no bonuses or penalties to hit for range or targeting equipment. Pistols with the Scatter Quality fired in melee are considered to be firing at Point-Blank range. However, they do not gain a +30 bonus for being at Point-Blank range. • Basic weapons normally require two hands but can be used one-handed with a –20 penalty to hit. • Heavy weapons always require two hands and must be braced in some way, usually either on a bipod or tripod but possibly on a windowsill or sandbag (or the firer’s shoulder in the case of missile launchers), to be fired without penalties. Firing a heavy weapon without bracing incurs a –30 penalty to hit and prohibits Semi- Auto and Full Auto fire. Range: This number is used to determine how far the weapon can be accurately fired in metres. A weapon’s Short Range is half this number while its Long Range is double this number (for ranged bonuses and penalties see Chapter VII: Combat, pages 245-246). Weapons cannot be fired at targets more than four times their range distance. RoF (Rate of Fire): This indicates whether a weapon can be fired either on Semi-Auto or Full Auto and how many rounds/charges it expends when doing so. A weapon’s RoF has three entries to indicate the modes in which it can be fired. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether a weapon can be fired semi-automatically, and the number listed describes the shots fired. Finally, the third entry describes if the weapon can be fired on full automatic. Any
 
-147
-
 <!-- page 149 -->
 
 mode in which the weapon cannot be fired is indicated with a “—,” though some weapons can be fired in more than one mode. If this is the case each of its different rates of fire will be listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack. Dam (Damage): The Damage the weapon does and the type of Damage it inflicts, for the purpose of Critical Hits (as shown in brackets): (E) Energy, (X) Explosive, (R) Rending, (I) Impact. Pen (Penetration): Reflects how good the weapon is at cutting through armour. When a shot or blow from this weapon hits a target, reduce the target’s Armour Points by the weapon’s Penetration, with results of less than 0 counting as 0 (i.e., the armour provides no protection at all). Then calculate Damage as normal. For example, if a weapon with a Penetration of 3 hits a target with 5 Armour Points, the target will only count as having 2 Armour Points against any Damage the hit causes. Note that Penetration has no effect on fields, but it does affect cover. Clip: How many rounds/charges the weapon holds when fully loaded. Rld (Reload): How many Actions the weapon takes to reload. This is generally Half (for a Half Action) or Full (for a Full Action). Some weapons can take a number of Actions over several Rounds. The number of Rounds is given as a number, for example 2Full means that reloading takes two Full Rounds. Special: This indicates if the weapon has any special qualities, such as creating a blast when fired or needing to recharge between shots. Wt (Weight): Represents how much the weapon weighs in kg (kilograms). Availability: This identifies the weapon’s Availability and is used when making Acquisition Tests to buy the weapon (see page 306).
@@ -4498,8 +4216,6 @@ Some weapons possess special qualities to represent such factors as special Dama
 #### ACCURATE
 
 Some weapons are designed with precision in mind and respond superbly to skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, in addition to the bonus granted from Aiming. When firing a single shot from a single Basic Weapon with the Accurate Quality benefiting from the Aim action, the attack gains an extra 1d10 Damage for every two Degrees of Success to a maximum of two extra 1d10. These extra d10s cannot generate Zealous Hatred.
-
-148
 
 #### USING WEAPONS UNTRAINED
 
@@ -4571,8 +4287,6 @@ Inaccurate weapons are either far too cumbersome to aim properly or lack any kin
 
 Maximal weapons have two fire settings allowing the wielder to either use the weapon at its lower setting to conserve ammo and allow a higher rate of fire, or make single powerful blasts requiring the weapon to recharge between shots. Before making an attack the user can choose to either fire the weapon normally, in which case it uses the profile detailed on Table 5-3: Ranged Weapons, or to fire it on Maximal. When the weapon is fired on Maximal it adds 10 to its range, adds 1d10 to its Damage and +2 to its Penetration. If it has the Blast Quality then this is improved by +2, i.e., a weapon with Blast (3) become Blast (5).
 
-149
-
 <!-- page 151 -->
 
 Table 5-1: Hallucinogenic Effects
@@ -4624,8 +4338,6 @@ Certain weapons are prone to overheating, either because of poor design or becau
 #### POWER FIELD
 
 A field of power flickers around weapons with this Quality, increasing its Damage and Penetration. Such modifiers are already included in the weapon’s profile. When a character successfully uses this weapon to Parry an attack (or his own
-
-150
 
 attack is parried) by a weapon without the Power Field, Natural Weapon, or Warp Weapon Quality or Trait, he has a 75% chance of destroying his attacker’s weapon.
 
@@ -4705,8 +4417,6 @@ A weapon with the Storm Quality unleashes shots at rapid speed, often through us
 
 Tearing weapons are vicious devices, often using multitudes of fast-moving jagged teeth to rip into flesh and bone or simply blasting massive wounds in flesh. These weapons roll one extra die for Damage, discarding the lowest die rolled.
 
-151
-
 <!-- page 153 -->
 
 #### CURRENCIES WITHIN THE VORTEX
@@ -4724,8 +4434,6 @@ These weapons are infused with the power of Chaos, and manifest the corruption i
 #### TWIN-LINKED
 
 A simple way to increase the firepower of a weapon is to strap two of them together! Twin-linked weapons represent two of the same kind of weapon fixed together and rigged to fire simultaneously with a single squeeze of the trigger. When firing a Twin-Linked weapon the wielder can choose to either gain a +10 to hit or an additional hit if they score at least one successful hit. Twin-Linked weapons expend twice their RoF in ammunition with each shot.
-
-152
 
 #### UNBALANCED
 
@@ -4780,8 +4488,6 @@ Commonly known as slug-throwers, these weapons are exceedingly common throughout
 #### AUTOGUN
 
 Autoguns are cheap and easy to produce weapons, popular when lasguns are not available. A typical weapon may not be incredibly accurate or as reliable as a lasgun, but will make up for it with a high rate of fire and cheap ammunition. Most autoguns fire solid low-calibre slugs from standardised clips, and the design is ubiquitous enough that many xenos have their own variants.
-
-153
 
 <!-- page 155 -->
 
@@ -4846,8 +4552,6 @@ Table 5-3: Ranged Weapons
 | Meltagun | Basic | 20m | S/–/– | 2d10+10E | 12 | 5 | 2 Full | Melta | 15kg | Very Rare |
 | Multi-melta | Heavy | 60m | S/–/– | 2d10+16E | 12 | 12 | 2 Full | Melta, Blast (1) | 40kg | Very Rare |
 
-154
-
 <!-- page 156 -->
 
 Table 5-3: Ranged Weapons (Cont)
@@ -4910,8 +4614,6 @@ Flintlock weapons are precursors to modern firearms, muzzle-loading single-shot 
 
 A heavier version of the stub gun, hand cannons are popular with those who have the arm strength to wield them. They fire massive slugs that can turn unfortunates into chunks of meat, but generally have a low rate of fire and small ammo capacity. A hand cannon has a massive recoil, and imposes a –10 penalty to hit with it. This penalty is negated if the wielder uses two hands, has compensation equipment such as recoil gloves, or a Strength Bonus of 5 or higher (with or without Unnatural Strength).
 
-155
-
 <!-- page 157 -->
 
 #### HARPOON GUN
@@ -4929,8 +4631,6 @@ An autocannon is a crew-served heavy weapon, a selfloading high calibre cannon t
 #### REAPER AUTOCANNON
 
 The Reaper Autocannon is a particular type of doublebarrelled autocannon, no longer employed by the forces of the Emperor. It is often seen amongst the ranks of Chaos Terminators, who use the heavy volume of fire it lays down to great effect, giving warbands an ability to take out heavy troops and light armour at range.
-
-156
 
 #### SHOTGUN (HUMAN AND LEGION)
 
@@ -4994,8 +4694,6 @@ The multi-melta is a much larger version of the meltagun that can project its de
 
 The Chaos Space Marines make good use of meltaguns, though they favour a larger version that can put more heat on a target, dealing greater Damage. Legion meltaguns count as Legion weapons, and thus follow the rules concerning non- Legionaires wielding Traitor Legion weapons.
 
-157
-
 <!-- page 159 -->
 
 ## PLASMA WEAPONS
@@ -5017,8 +4715,6 @@ The plasma pistol packs most of the power of a plasma gun into a smaller package
 #### LEGION PLASMA WEAPONS
 
 The Traitor Legions have long made use of larger plasma weapons containing hydrogen fuel in a higher quantum state, making them both more powerful and more dangerous to wield. The Legion plasma gun and Legion plasma pistol are simply more potent versions of the plasma gun and plasma pistol, thus both count as Legion weapons, and follow the rules concerning non-Legionnaires wielding Traitor Legion weapons.
-
-158
 
 ## FLAME WEAPONS
 
@@ -5088,8 +4784,6 @@ Most commonly created using radioactive or biological waste, a Blight Grenade is
 
 Fragmentation or Frag grenades and missiles are filled with shot, heavy wire, or metallic shards to create high-velocity shrapnel fragments when they explode, making them deadly when used against infantry.
 
-159
-
 <!-- page 161 -->
 
 #### HALLUCINOGEN
@@ -5129,8 +4823,6 @@ Some weapons defy classification or are rare enough to only be found occasionall
 #### NOISE MARINE BLASTMASTER
 
 The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture
-
-160
 
 #### THROWING GRENADES
 
@@ -5195,8 +4887,6 @@ This ancient weapon of unknown origin has been recovered from the surface of the
 
 Forge Castir has long experimented with weaponry and items powered through warp-tainted means, and this brutal device is one of their triumphs. This weapon is massive, built around a black and unstable core that can destabilise reality, opening brief portals to the Warp within a target, to spectacular effect.
 
-161
-
 <!-- page 163 -->
 
 ## CHAIN WEAPONS
@@ -5218,8 +4908,6 @@ A rare variation more widely seen in underhive forces within the Calixis Sector,
 #### CHAINSWORD (LEGION AND HUMAN VARIANT)
 
 As the name suggests, chainswords are roughly sword-like in shape with a large flat housing containing the chain. Chainsword variants often used by Chaos followers often have the entire blade chassis opened to expose the chained teeth. This makes the weapon more dangerous to both user and victim, but for a truly dedicated warrior this is of little
-
-162
 
 concern. Like all their weapons, the chainswords used by Legion forces are longer and heavier, fit only to be carried by these mightiest of warriors. The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons. This is a one-handed melee weapon.
 
@@ -5266,8 +4954,6 @@ Power fists are the ultimate in crushing force, amplifying the user’s strength
 #### POWER MACE
 
 Developed early in the Crusades, the power mace was a simple adoption of the newly rediscovered power field technologies. Each is a relatively straightforward construction with a thumb activator in the haft to energise the weapon; once powered the mace can strike blows of impressive force. Many variants such as the Deimospattern Virge weapon included symmetrical flanges of spiked adamantium to better penetrate armour. This is a one-handed melee weapon. However, when used with two hands, it gains the Concussive (0) Quality.
-
-163
 
 <!-- page 165 -->
 
@@ -5351,8 +5037,6 @@ Table 5–6: Melee Weapons
 
 † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed.
 
-164
-
 <!-- page 166 -->
 
 Table 5–6: Melee Weapons (Cont)
@@ -5401,8 +5085,6 @@ A common weapon of the feral tribes on The Writhing World, each dull grey bone m
 
 Taken from some great unknown beast in the Vortex, these daggers are roughly 30cm in length with a slight arc to their smooth dark grey shape. The tips of these daggers are near adamantium sharp, making many wonder what predator they may have come from, and what prey they must have hunted
 
-165
-
 <!-- page 167 -->
 
 that demanded such powerful teeth. Some have noted that each is also imbued with faint Warp energies and at microscopic examination the tip appears indistinct as if it were blurred, making them wonder if they even came from this reality. These rare weapons are often possessed as signs of power and coveted by the warlords and Chaos pirates that prowl the Vortex. Fang Daggers inflict one Corruption Point on the wielder and target each time they inflict Zealous Hatred. This is a one-handed melee weapon.
@@ -5418,8 +5100,6 @@ Glass daggers are crystalline blades, beloved by the sorcerortechnocrats of Q’
 #### HELLBLADE
 
 The feared Bloodletters, warrior-daemons of Khorne, wield these powerful Warp-forged blades. On very rare occasions a mortal has bested one of these Daemons and claimed this potent weapon. A jagged metal sword, blackened but edged with glowing red embers, a hellblade is the physical manifestation of the sheer bloodlust of the user. Few mortals have the strength of will to wield such a weapon. However, the more blood it sheds the more powerful it becomes, glowing with ever-stronger crimson hues as blood flows. Hellblades inflict more Damage with every kill, and add +2 to their base Damage for every death caused during a combat (this resets after every combat encounter). The sword is infested with a malign spirit, however, and never wishes to be put away. The user must take a Very Hard (–30) Willpower Test in order to remove it from his hand or place it in a scabbard. This is a one-handed melee weapon.
-
-166
 
 #### NON-CHAOS SPACE MARINES
 
@@ -5485,8 +5165,6 @@ Neural whips are more often used to kill opponents via painful lacerations. Each
 
 Weapons such as spears, axes, and knives were perhaps the first tools invented and still remain brutally effective at dispatching denizens of the corpse-god. Even the most technologically adept warrior will still carry a simple but effective weapon like these with them at all times, as will any prudent individual no matter how “civilised” their planet may claim to be. For those acting to
 
-167
-
 <!-- page 169 -->
 
 discard the corrupt Imperium, weapons like these are essential, for there can be no telling when the next power recharge might come or mechanical repair facility may be found. To use primary weapons effectively the user must have the Weapon Training (Primary) Talent. Certain Primary weapons may also be thrown as a ranged weapon, in which case they are labelled as Thrown weapons.
@@ -5514,8 +5192,6 @@ Hammers are larger versions of the regular hand tool, using a massive weighted e
 #### IMPROVISED
 
 As the name suggests, improvised weapons are any heavily weighted object a Heretic finds themselves using when there is nothing else available. They can range from broken table legs to heavy rocks to severed limbs; using the butt end of a ranged weapon such as an autogun will also count as an improvised weapon. This also includes drive chains, lengths of wire used as a garrotte, and in general any item not
-
-168
 
 designed to be a weapon but used in combat. This is a onehanded melee weapon (although at the GM’s discretion some may require two hands instead).
 
@@ -5609,8 +5285,6 @@ A magnetic plate attached to the character’s body allows him to holster a mele
 
 Bayonets, chain blades, and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat.
 
-169
-
 <!-- page 171 -->
 
 #### MONO
@@ -5636,8 +5310,6 @@ This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the 
 #### SILENCER
 
 Silencers lower the noise (and flash to a degree) from a weapon’s discharge, preventing detection of the shot.
-
-170
 
 Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance for detecting gunshots.
 
@@ -5723,8 +5395,6 @@ Quite often the easiest way to make a weapon easier and cheaper to manufacture i
 
 Poor power supply or damaged conduits means the weapon fires slower than it normally would as it needs time between shots to build back up its power. The weapon gains the Recharge Special Quality.
 
-171
-
 <!-- page 173 -->
 
 ## Ammunition A
@@ -5746,8 +5416,6 @@ A variety of specialised ammo exists for most weapons, from armour piercing man-
 #### AMPUTATOR SHELLS
 
 Explosive and filled with micro-shrapnel, these bullets are designed to shear flesh and shatter bone, shredding bodies and blowing limbs away. Amputator Shells add +2 to Damage rolls. When used in any weapon with the Scatter Quality, the weapon loses the Scatter Quality.
-
-172
 
 Table 5–9: Special Ammunition
 
@@ -5853,8 +5521,6 @@ While not always of primitive manufacture, these armours are all basic and suite
 
 Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality.
 
-173
-
 <!-- page 175 -->
 
 Table 5–10: Armour
@@ -5935,8 +5601,6 @@ Mesh armour is made of thousands of linked thermoplas cells forming a fabric lik
 
 Made of layered plates of armaplas, ceramite or other highly durable material, carapace armour is effective but generally heavy to wear. The stiff plates cannot easily cover flexible areas such as joints but offer significantly better protection than lighter kinds of armour.
 
-174
-
 #### POWER ARMOUR (LEGION AND HUMAN)
 
 Power armour is the standard by which all forms of human protection are measured. The first forms of power armour were constructed in humanity’s distant past. However, during the time of the Great Crusade, the Emperor ensured to equip his Legions with power armour. When the Warmaster Horus rebelled and half the Legions joined him, they took their power armour with them. Power armour protects the wearer with massive ceramite plates, and offers not only superior defence, it also augments the user’s strength from electrically motivated micro-fibre bundles running along the ceramite plates.
@@ -5958,8 +5622,6 @@ The following sub-systems can be a part of any suit of power armour: • Auto-se
 #### Legion Power Armour Sub-systems
 
 The following sub-systems can be a part of Legion suits of power armour only: • Enhanced Ceramite Plating: This armour has AP 10 on the Body, instead of AP 8. • Bio-monitor and injectors: More extensive than stiminjectors, if the internal cogitator detects a problem with
-
-175
 
 <!-- page 177 -->
 
@@ -5999,8 +5661,6 @@ The Black Legion’s Armour: This armour once belonged to a member of the Black 
 
 the wearer’s vital signs, it can administer pain suppressors, combat stimms, and anti-toxins. This provides the following benefits: The wearer gains a +10 bonus to all tests to resist the Toxic Quality, toxins, or other poisons. The armour has 6 doses of pain suppressors, each of which allows the wearer to ignore Characteristic Damage or Characteristic penalties from Critical Effects for 1d10 rounds per dose. Finally, if the wearer is Stunned, the effect lasts for one round before being negated by the armour. • Nutrient Recycling: Filters in the armour capture and purify body waste, re-constituting it into a nutrient solution that is intravenously returned to the body. This can sustain the wearer for some time, but not indefinitely. For every two weeks without any other source of nourishment, make a Difficult (–10) Toughness Test or suffer one level of Fatigue that cannot be eliminated until nourishment is consumed. • Recoil Suppression: The wearer may fire Basic ranged weapons one-handed. Ranged weapons not classed as Pistols still may not be used in close combat.
 
-176
-
 #### TERMINATOR ARMOUR (LEGION AND HUMAN)
 
 Tactical Dreadnought or Terminator armour is the ultimate in personal armour. Originally designed for close quarters combat on board space hulks and other tight areas, Terminator armour is much more resilient than the more traditional power armour worn by Chaos Space Marines. A single suit of Terminator armour can turn an already formidable combatant into an unstoppable juggernauts of destruction. Terminator armour, like power armour, can be designed for Humans and Chaos Space Marines. Like power armour, both variants have certain intrinsic benefits and penalties: • Terminator armour has powerful micro-fibre bundles that grant +30 to the wearer’s Strength characteristic. • The massive bulk of the armour increases the wearer’s size by one step (so for example a human who is average size would become hulking). In the case of Chaos Space Marines, the Black Carapace does not provide its standard bonus (Terminator armour is just too big!) so they also count as Hulking.
@@ -6032,8 +5692,6 @@ Ablative is constructed from thin layers of material designed to burn or break o
 #### CERAMITE
 
 This popular heat-resistant coating offers excellent resistance to heat-based weapons such as flamers or melta-weapons. Ceramite coatings add 3 points of Armour Protection against any such thermal weapons or heat-based attacks to that location.
-
-177
 
 <!-- page 179 -->
 
@@ -6068,8 +5726,6 @@ These extra layers of cloth or electrically-powered heaters fitted under regular
 #### VAC-SEALED
 
 This armour has been modified with seals around joints, and has a helmet rebreather and self-contained air supply. Heretics with Vac-Sealed upgrades to their armour can survive in vacuum (or other environments with a hostile atmosphere) for 6 hours without suffering adverse affects. After that time, they run out of oxygen and suffocate.
-
-178
 
 ## Force Fields
 
@@ -6141,8 +5797,6 @@ Cameleoline material is made up of mimic fibres that blend the coloration of the
 
 These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a
 
-179
-
 <!-- page 181 -->
 
 #### THE CLOTHING OF A HERETIC
@@ -6166,8 +5820,6 @@ Each of these devices can limit high-volume sonic disturbances such as explosion
 #### EXPLOSIVE COLLAR & CONTROLLER
 
 Worn by too many of those unjustly imprisoned by their Imperium, these collars serve to keep the so-called “penal legionnaires” in check before they are allowed to die for their corpse-god’s amusement. They come with a remote controller that can detonate the collar at ranges up to one kilometre, killing the wearer instantly and inflicting 1d10 Explosive Damage to anyone within three meters. The control unit can also remove the collar but removing the collar without the controller requires a Hard (–20) Tech-Use Test. A failure of three or more Degrees indicates the collar explodes.
-
-180
 
 #### FILTRATION PLUGS
 
@@ -6248,8 +5900,6 @@ Alcohol is perhaps the oldest drug used by mankind and perhaps the most diverse 
 
 Also known as Cerulean Flames to the nobility and other social elites and simply Blue to hive gangers, blue fire comes as small crystals that shine as if they had absorbed the sky on a perfectly clear day. When dropped in a vessel of water they dissolve, releasing a heatless flame of an even stronger hue. Users quickly breathe the cold fire into their lungs, where it rapidly travels in shivering tingles through the nerveways to the brain, lighting their eyes into glowing sapphires and igniting psychic consciousness. Blue fire lasts for 1d10 rounds and allows the user to reroll any Focus Power Test attempts made during that time. His
 
-181
-
 <!-- page 183 -->
 
 soul burns brighter than normal during this time, however, and even Fettered power levels can trigger Psychic Phenomena as if they were Unfettered. The user must also make a Difficult (–10) Willpower Test or gain +1 Corruption Point when using this. This counts as gaining Corruption through a failing.
@@ -6269,8 +5919,6 @@ The generic name for a variety of combat drugs often used within penal legion un
 #### LHO STICKS
 
 A commonly-used mild narcotic, lho is made from dried plant leaves, which when set alight produce a smoke that carries the addictive drug into the lungs. The leaves are wrapped with special papers or whole leaves to create a stick, easy to carry and easy to use. Some users make their own (perhaps not trusting others in this matter) while most use the massproduced sticks. Higher-end versions may be made from
-
-182
 
 #### EXCESSIVE DRUG USE AND ADDICTION
 
@@ -6334,8 +5982,6 @@ Spur is a powerful stimulant that increases overall stamina, ideal for nasty fir
 
 Stimm provides short-term energy and stamina to users, allowing them overcome pain and bodily harm in order to keep fighting no matter what. Each dose of lasts 3d10 rounds and during this time a character ignores any negative effects
 
-183
-
 <!-- page 185 -->
 
 to their characteristics from Damage or Critical Damage and cannot be stunned. When it wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour as their body recovers from the cumulative Damage.
@@ -6363,8 +6009,6 @@ Most combi-tools are small compact devices, filled with foldout and extending pr
 #### COMM LEACH
 
 A heretical item unless properly consecrated by Mechanicus lackeys, a comm leach allows a Heretic to tap into vox signals or data transmissions. Advanced versions can copy broadcasts, allowing them to be hidden for later retrieval.
-
-184
 
 #### DATA-SLATE
 
@@ -6434,8 +6078,6 @@ A multikey is the perfect accompaniment for any Heretic seeking entrance to lock
 
 Imperial psykers are perhaps the saddest examples of how the Imperium denigrates its slaves; beings who should be unfettered to best realise their powers are shackled and bound to become lapdogs for their lessers. Still, they represent a threat until they can be swayed to the true path, and a null rod allows those unblessed with psychic defences to keep their powers in check. Most often appearing as obsidian cylinders of roughly 30cm crawling with arcane energies, a null rod can negate the powers of any psykers within 2d10 meters, causing them to take all tests to use any psychic powers with a –30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod also has such furious energy that it acts as a power weapon when used as a club or truncheon (use the profile for a power sword without the Balanced Quality).
 
-185
-
 <!-- page 187 -->
 
 #### PICT RECORDER
@@ -6461,8 +6103,6 @@ Highly dangerous to possess, this mechanism is tech-heresy of the most wondrous 
 #### SCREAMER
 
 Relatively easy to operate, these proximity alarms alert their users to incoming dangers by setting off a horrendous noise.
-
-186
 
 Table 5—16: Tools
 
@@ -6558,8 +6198,6 @@ These huge backpacks contain powerful turbofans or even rocket engines; users ca
 
 Perhaps the most powerful portable explosive in existence, melta-bombs use mango-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing instead allow the user to heft the bomb and slap it into place against the target surface but are impractical to throw (especially should the explosive side be facing the
 
-187
-
 <!-- page 189 -->
 
 Table 5–17: Wargear
@@ -6577,8 +6215,6 @@ Psychic Hoods are ancient and arcane devices that allow a psyker protection agai
 —Glomar Rho, Brassmeister of Aleph Nine M
 
 ankind has been replacing defective or destroyed body parts for countless ages, so it is no surprise that in these dark millennia that mechanical augmentations and bionic replacements are relatively commonplace. Depending on the individual’s wealth, social status, or role in the vast oppressiveness of Imperial authority, these may range from simple and obvious replacements to sophisticated designs that are not only indistinguishable from the real thing but actually improve performance. For the Heretic, cybernetics represent another tool to use against their hated foes. For many, no matter how much of the corpus becomes brass and plasteel, it is worth the price if it means becoming closer to their grand goal. The Machine Cult venerates such augmentations; it is difficult to find any member of that pedantic organisation
-
-188
 
 without several bionic limbs or mechanical implantations in their misguided quest to attain closeness to their sham Omnissiah. Those who have broken from the sect retain many of their augmentations, and most continue these upgrades— but now with clearer eyes (or reprogrammed bionic versions). For other Heretics, the violence of the struggle means bionic replacements are an inevitability, else they permanently lose use of the limb or other body part forever. The violence also makes replacements and augmentations attractive for superior combat or espionage skills as well. Across Imperial space, the levels of availability for such devices vary with local superstitions and technological levels, as will the reaction to the more overt bionics (which can often be used to a Heretic’s advantage when dealing with backward savages). Each different cybernetic system grants the user different benefits (and sometimes penalties) depending on its Craftsmanship (see Craftsmanship, page 146). The exception to this is Best Craftsmanship cybernetics. Unless otherwise noted, these provide no additional benefits beyond those of Good Craftsmanship, but are more impressive in the construction and design. The availability listed below represents Common cybernetics. All mechadendrites are considered to be of Good Craftsmanship unless otherwise noted.
 
@@ -6614,8 +6250,6 @@ This process is used either by the truly fanatical or the devastatingly injured,
 
 The human body is merely the first stage, a canvas upon which a Heretic can not only create new artistic improvements but also fashion new tools to aid them in the Long War. Below are some of the more frequently used artificial implants available, granting new abilities and allowing for further mechanical upgrades.
 
-189
-
 <!-- page 191 -->
 
 #### BALLISTIC MECHADENDRITE
@@ -6633,8 +6267,6 @@ A combination of microtech from the Dark Ages and obscene xenos biotech flows th
 #### CEREBRAL IMPLANTS
 
 Commonly used to repair a severely damaged brain or hopefully augment its abilities, these often risky implant systems represent a major step from simply replacing a limb to altering a Heretic from human to mechanism. Common-level implants can restore paralysed and braindamaged users to a semblance of normality, but with a permanent loss of 1d10 points from the character’s Weapon
-
-190
 
 Skill, Ballistic Skill, Agility, Intelligence and Fellowship. Poor versions restore brain function but destroy the personality and memories of the subject, rendering them no better than a servitor, and as such are unsuitable for player characters (though a Heretic may encounter many an unfortunate fellow Chaos worshipper who has suffered such a fate). Good cerebral implants are very rare even among the elite and powerful, and are exceedingly difficult to arrange, becoming Near Unique in availability. These bestow Unnatural Intelligence (+2) (see page 144) and grants +20 bonuses to Logic and Lore Tests for the superior mental capabilities they now enjoy.
 
@@ -6676,8 +6308,6 @@ The Heretic now has a mechanical port implanted in his body, commonly in the rea
 
 The Heretic’s internal energies, either through biological or artificial sources, are channelled into capacitors buried into the flesh where they can be tapped to recharge items or even released in devastating attacks. With a successful Toughness Test, the character may recharge or power machinery. This requires one minute of mental focus and meditation. The difficulty of the Toughness
 
-191
-
 <!-- page 193 -->
 
 Table 5-18: Cybernetics
@@ -6689,8 +6319,6 @@ Test varies depending on the nature of the powered system. • Ordinary (+10): S
 #### MAGLEV COILS
 
 Archeotech systems of powerful gravimetric coils are implanted in the body, allowing the user to become unshackled from gravity’s grasp for short periods. Using a Half Action, the user may hover 20-30 centimetres off the ground for a number of minutes equal to 1d10 plus the character’s Toughness
-
-192
 
 Bonus. The character must employ a Half Action each round to concentrate operating this implant and may use the other action to move normally. The character can slow their rate of descent when falling so long as this implant is active when the character reaches the ground, reducing all falling Damage to 1d10+3 Impact. Each time the character activates the coils, it drains the stored power and cannot be used again until recharged (taking one day).
 
@@ -6742,8 +6370,6 @@ Ropey strands of vat-grown muscle tissue, thick with slurried nutrients and lace
 
 This 2m mechadendrite incorporates a selection of useful tools and attachments, counting as a combi-tool and granting a +10 bonus to all Tech-Use Tests. It also contains six injector pistons each filled with one dose of Ligature Oil; these must be supplied and replaced separately. The limb is fitted with a Censer (see page 169), allowing it to billow fumes every 15 minutes with effects depending on the acquired ingredients. This can alternatively belch smoke clouds that may be employed in melee combat to distract and choke, imposing a –5 penalty to Weapon Skill Tests made by all living creatures within a two-metre radius for one round. This is a Half Action. Unless the censer is deactivated, all Perception Tests relying on a sense of smell made to detect the Heretic gain a +10 bonus. Also useful in combat is the cutting blade found at the end of one tip, counting as a knife with the Defensive Quality and Mono upgrade. A Heretic must have the appropriate Mechadendrite Use Talent to operate this implant.
 
-193
-
 <!-- page 195 -->
 
 ## Daemon Weapons
@@ -6755,8 +6381,6 @@ fall the tools employed to slay those who oppose the glory of Chaos, daemon weap
 ## USING DAEMON WEAPONS
 
 Amongst the most deadly and terrifying of all the tools of the arch-enemy, daemon weapons vary immensely in appearance, in construction, and in effect, but all share a few similarities: all are indisputably lethal, all are unnaturally durable, and all contain a savage monstrosity that desires nothing more than the freedom to wreak havoc upon the material world. The greatest proportion of daemon weapons are simple devices—blades, mauls, axes, and the like. However, a small portion of them, often wrought by more creative and cunning artisans, are created from guns or other advanced weaponry. Regardless of their nature, however, all daemon weapons share the following basic qualities: Lethality: In addition to any other powers and abilities they grant, daemon weapons are unnatural, hungering things that delight in slaughter and destruction. Daemon weapons with the Primitive Quality lose it, and all daemon weapons add the bound entity’s Willpower Bonus to their Damage and penetration values. In addition, due to their blasphemous nature, any weapon which originally had the Sanctified Quality loses it when it is turned into a daemon weapon. Finally, any ranged daemon weapons lose their original clip size and reload time—the daemon within produces the ammunition, and consequently the weapon need never be
-
-194
 
 reloaded again, though it also can only use a single standard type of ammunition. Uncanny Resilience: Regardless of their appearance and apparent construction, daemon weapons are extraordinarily difficult to damage. They count as having a natural armour of 20, and will not be destroyed if used to Parry or are Parried by weapons with Power Fields or similar effects. If a daemon weapon is somehow destroyed, roll immediately on Table 6–3: Perils of the Warp (see page 211). On any result which indicates a daemonic manifestation, it is the daemon within the weapon which is released, at which point it will likely attempt to slaughter every living creature it can find. The Beast Within: All daemon weapons, as is their nature, contain within them a bound and enslaved warp entity, subjugated to the will of its wielder. In most daemon weapons, this creature will be relatively weak, incapable of anything but instinctive fury and unending bloodlust. However, more ambitious artisans have been known to try to bind more powerful entities into weapons, and some of the greatest gifts of the Dark Gods are legendary and terrifying weapons containing powerful daemons. The more powerful the bound daemon, the more powerful the weapon, and the greater the risk to the wielder. In order to wield a daemon weapon, the user must first succeed in a Daemonic Mastery Test (see page 229), with the daemon suffering a penalty equal to –5 x the Binding Strength determined when the weapon was created. Success cows the weapon into obedience. After this point, should the wielder’s concentration slip—should he be stunned or rendered unconscious, or should his Willpower fall below
 
@@ -6804,8 +6428,6 @@ The daemon bound within this weapon is content to sit out its imprisonment with 
 
 Dark splinters mar the edge of this weapon, or form from its ammunition, or otherwise find their way into the wounds this weapon inflicts, working their way deep into the flesh of the enemy, driven by the bound daemon’s spite. These slivers of hate do little alone, but can cause agonising pain if the victim moves too swiftly. Effects: A weapon with this attribute gains the Crippling Quality, with a value equal to the bound daemon’s Willpower Bonus.
 
-195
-
 <!-- page 197 -->
 
 KHORNE WEAPON ATTRIBUTES The following are attributes for Khorne Daemon Weapons.
@@ -6829,8 +6451,6 @@ Khorne’s loathing of wizards and witchcraft knows no limits, and many of the B
 #### Rampage
 
 Many of Khorne’s servant creatures are monstrosities of brass and bone and blood, creatures for whom slaughter is not the murder of one creature at a time, but rather a bloodbath of gouged and trampled bodies, a maelstrom of carnage. When bound into a weapon, these creatures leave nothing but destruction in their wake. Effects: When making a Charge Attack using a weapon with this attribute, the weapon’s wielder may instead make a Furious Impact. When using Furious Impact, the wielder moves its normal charge distance in a straight line towards a single
-
-196
 
 target. If the weapon’s wielder engages the target, that target and any other creatures, friend or foe, within 1 metre of the original target, suffer the weapon’s Damage. The target and any other struck creatures hit by this attack may make Reactions as normal to avoid the Damage. The weapon’s wielder does not need to roll to hit in order to use Furious Impact. Furious Impact may only be used once every other round.
 
@@ -6886,8 +6506,6 @@ Unaligned Weapon Attributes D100 Roll Attribute 01-20 Voidchill 21-40 Vicious 41
 
 The weapon, bloated and distended by the daemon’s presence, drips with black bile and diseased blood. Upon depressing a bony stud near the weapon’s grip, it expels a spray of vile, polluted fluids towards the enemy, coating them in rancid, corrosive filth.
 
-197
-
 <!-- page 199 -->
 
 Effects: A weapon with this attribute gains an additional form of attack, which may be used instead of the weapon’s normal attack – the weapon may not be used to attack using both the Stream of Corruption and its normal method in the same turn. It is considered to be a Basic Weapon with a range of 30m, and deals 2d10 plus the daemon’s Willpower Bonus in Impact Damage, with the Felling (2), Spray, Stream, Toxic (3) and Warp Weapon qualities.
@@ -6913,8 +6531,6 @@ The daemon cannot help but entice and enthral, and its essence causes the weapon
 #### Lashing
 
 The weapon, like the daemon within it, has an ophidian Quality to it, writhing and shifting with sinuous grace in the wielder’s hands. When it attacks, it lashes out, extending far further than it should be able to reach. Effects: A melee weapon with this attribute gains the Flexible Quality, cannot be parried and can attack from up to the daemon’s Willpower Bonus in metres away, in a similar manner to a whip. A ranged weapon with this Quality, due to the way it shifts and elongates, gains the Gyro-stabilised Quality.
-
-198
 
 #### Shrieking
 
@@ -6976,8 +6592,6 @@ The first and most crucial step involved in creating a daemon weapon is obtainin
 
 These weapons are carefully crafted, in a manner defined by ancient and bizarre rituals. Surfaces are inlaid with microetched runes, too small for the eye to see, while the weapon’s form is carefully crafted into shapes reminiscent of the daemon that the weapon is being created to contain. The most carefully-wrought examples cunningly conceal the truename of the daemon within their construction, or mimic the patron deity of the intended inhabitant. To craft a weapon for the purpose of creating a daemon weapon requires a Tech-Use Test, modified by the weapon’s availability and Craftsmanship (see Table 5–20: Difficulty and Time by Availability)—rarer weapons are more difficult to craft in the first place. Additional embellishments, such as creating the weapon as an item of devotion for a particular Chaos God, or working the intended daemon’s true name into the design, each impose an additional –10 penalty. If the penalty would be greater than –60, the task is impossibly complex, beyond the ability of mortal craftsmen to achieve. Designing and creating a weapon in this way takes an amount of time determined by the weapon’s availability
 
-199
-
 <!-- page 201 -->
 
 Table 5–20: Difficulty and Time by Availability
@@ -6997,8 +6611,6 @@ As an alternative to creating a weapon from scratch, an artisan may seek out a w
 #### SUMMONING
 
 A key element of creating a daemon weapon is, unsurprisingly, the daemon itself. Few daemons desire to be bound into a small inanimate object and given little to no freedom to slake
-
-200
 
 their savage desires. (binding a daemon into a vehicle or a mortal host is far easier by comparison, as the daemon retains mobility and freedom of action), and consequently few daemons will willingly comply with a summoner’s demands if he intends to create a daemon weapon. Summoning a daemon for this purpose requires a ritual, as described on pages 228, in Chapter VI: Psychic Powers, which also provides a few sample summoning rituals. However, if the daemon becomes aware of a character’s intent to bind it into a weapon, it gains a +20 bonus on its Willpower Test to resist any Daemonic Mastery Tests the character attempts until it is successfully bound. Daemons have long memories for such things, and do not easily forget those to attempt to enslave them.
 
@@ -7052,8 +6664,6 @@ Daemons loathe the bondage and enslavement that a daemon weapon represents, rega
 
 Across the Screaming Vortex, and in parts beyond, many weapons and the beasts within them have gained as much infamy as the champions that have borne them. Beasts of this nature are seldom powerful enough to forge such a reputation alone, but in the hands of the servants of the dark gods, the least of daemons can be a fearsome blade against the vassals of the corpse-god.
 
-201
-
 <!-- page 203 -->
 
 Each of these weapons is Unique, and should never be available simply through testing Infamy, as gaining such treasured items is never as simple as rolling dice.
@@ -7094,8 +6704,6 @@ The final prison of the Daemon Prince Nach’ra’ael, this sword was crafted sp
 | Krz’at’tchal the Soulburner | Basic | 30m | S/–/– | 1d10+8 E | 8 | Flame, Reliable, Spray, Warp Weapon | 6 kg |
 | Nach’ra’ael the Hungering | Melee | – | – | 2d10+7 R | 7 | Balanced, Felling (4), Tearing, Warp Weapon | 3 kg |
 
-202
-
 <!-- page 204 -->
 
 USING PSYCHIC POWERS • UNALIGNED POWERS • GOD-SPECIFIC POWERS • EXALTED POWERS • ADDITIONAL POWERS • RITUALS
@@ -7117,8 +6725,6 @@ Psykers take many forms and fill many roles across the galaxy, employed by many 
 #### WITCHES AND WYRDS
 
 While many psykers do not survive the first manifestation of their powers, those who do—and manage to avoid being
-
-204
 
 abducted or murdered by the agents of the Imperium—can learn to harness great power. Most of these are born to isolated or outlaw communities, or upon worlds completely beyond the reach of the Imperium, but a few can be found deep within the heart of the corpse-emperor’s domain, eluding the persecution of the authorities. These psykers rarely have the stability of those who have been enslaved and subjected to the “Sanctioning” of the Imperium, but can attain frightening degrees of power, their minds unconstrained by the dogmatic training that characterises the Sanctioned. Such wyrds are highly sought after by those of nefarious intent, and many find sanctuary in the service of the Ruinous Powers, gaining peers who have suffered the same persecution and peril, and finding routes to previously unimaginable power.
 
@@ -7154,8 +6760,6 @@ sychic powers are the physical manifestation of a psyker’s abilities, and mark
 
 Psy Rating (PR) is a raw measure of a psyker’s power and his ability to draw power from the warp. The higher a psyker’s PR, the more powerful he will be. PR usually ranges from 1 (a petty warp-witch or thrall psyker) to 10 (a monstrous Greater Daemon of Tzeentch or manipulative Eldar Farseer), though in some extremely special cases, it may go higher still. PR is used to determine the potency of all Psychic Powers, such as range, area effect, or Damage. To have any access to Psychic Powers, a character must have a PR of at least 1. A starting Sorcerer has a Psy Rating of 2, while a starting Psyker has a Psy Rating of 3. Unlike other characteristics, however, Psy Rating is increased by spending Experience Points in a similar manner to gaining Talents. This represents the character’s natural potential, his training, and the powers he has bargained for (see Chapter II: Character Creation). Characters may not purchase a Psy Rating higher than their Corruption Point Bonus (the tens digit of their Corruption Point Total) plus their Willpower Bonus. Although Heretics may start with a higher Psy Rating, this simply means they cannot make further purchases until their Corruption Point Total increases.
 
-205
-
 <!-- page 207 -->
 
 ## USING PSYCHIC POWERS
@@ -7187,8 +6791,6 @@ Unbound: Wyrds, renegade psykers and mortal sorcerers
 Daemonic: psychic daemons, Daemonhosts, and daemon princes
 
 May not use powers at the fettered level.
-
-206
 
 If the psyker rolls doubles during a Focus Power Test, roll on the Psychic Phenomena Table (see page 160).
 
@@ -7232,8 +6834,6 @@ Urulek is a Daemonic Sorcerer with a Willpower of 52 and a Psy Rating of 7, who 
 
 To the truly dedicated sorcerer, the flesh is a fleeting inconvenience, a transitory shell to contain his glory until he ascends to something greater. Such beings, whether truly blessed by the Dark Gods, or merely insane, are willing to burn their flesh in exchange for power, gathering the corrosive power of the warp and holding it within muscle, bone, sinew and hair until the time comes to unleash it. A psyker with the Corpus Conversion Talent gains access to this Path to Power, and may elect to use it before he attempts his Focus Power Test. The psyker may gain a number of bonus Degrees of Success no greater than his Toughness Bonus on his Focus Power Test. However, for every Degree of Success gained in this way, the psyker suffers 1d10 Toughness Damage as the energies of the Immaterium poison his body from within.
 
-207
-
 <!-- page 209 -->
 
 Traitor Adeptus Astartes characters may not benefit from Corpus Conversion; the taint-resistant metabolism of the Chaos Space Marines makes them incapable of burning away their flesh to fuel warp-based powers.
@@ -7249,8 +6849,6 @@ Sorcerers have many ways to draw upon and unleash their power, but one that is f
 #### SACRIFICE
 
 The Chaos Gods are said to demand blood and sacrifice from their followers, and those on the path to glory are always eager to offer such things in exchange for greater power. For sorcerers in particular, the offering of blood and life allow more ambitious use of their powers. A psyker with the Ritual Slaughterer Talent may ritually prepare and slay a sacrificial victim (which must be a human or intelligent xenos). It takes a Difficult (–10) Forbidden Lore (The Warp) Test, taking 2d5 minutes to prepare and anoint a bound and helpless sacrificial victim. Once prepared, it takes a Full Round action to slay the victim. In the subsequent turn, the psyker gains a +5 bonus to his Focus Power Test for every Degree of Success scored on the Forbidden Lore (The Warp) Test. In addition, should any
-
-208
 
 Psychic Phenomena or Perils of the Warp occur, the effects will be focussed through the dying victim. Any effects which normally would affect the psyker instead cause the body to burn to ash in a blaze of iridescent warp-flame, dealing 1d10 Energy Damage to anyone within three metres of the victim (gaining the Warp Weapon trait and increasing the area to a five-metre radius if it was caused by Perils of the Warp).
 
@@ -7291,8 +6889,6 @@ A number of powers are less a matter of reaching into the warp and bending its e
 #### DETECTING PSYCHIC POWERS
 
 Psykers are attuned to the warp around them, as are daemons and other warp entities, able to sense the currents and eddies caused by other psykers dipping into the flow of the Immaterium. When psychic powers are in effect in a psyker’s presence, he can make a Psyniscience Test in order to determine their source (see page 107 for details on the Psyniscience Skill and its uses).
-
-209
 
 <!-- page 211 -->
 
@@ -7347,8 +6943,6 @@ Tech Scorn: The machine spirits reject your unnatural ways. All un-warded techno
 69-71
 
 Warp Madness: A violent ripple of tainted discord causes all creatures within 2d10 metres (with the exception of the Psyker) to 72-74 become Frenzied for a Round and suffer 1d5 Corruption Points unless they can pass a Difficult (–10) Willpower Test. 75+ Perils of the Warp: The warp opens in a maelstrom of energy. Roll on Table 6–3: Perils of the Warp, page 211 instead.
-
-210
 
 <!-- page 212 -->
 
@@ -7416,8 +7010,6 @@ Annihilation: The psyker is immediately and irrevocably destroyed, burned to not
 
 00
 
-211
-
 <!-- page 213 -->
 
 ## Psychic Powers
@@ -7443,8 +7035,6 @@ The Prince of Pleasure grants powers that ravage the mind and reach deeply into 
 #### TZEENTCH POWERS
 
 The Lord of Deceit and Sorcery blesses and patronises many sorcerers, granting them great powers of change and desolation. Tzeentch sorcerers revel in the death they create, for the change from alive to dead is amongst the greatest of changes a mortal being can cause or suffer.
-
-212
 
 #### EXALTED POWERS
 
@@ -7490,8 +7080,6 @@ Alternate Names: Shards of Malice, Fist of Ruin Value: 200xp Prerequisites: None
 
 Alternate Names: Chains of Torment, Bonds of Flesh Value: 300xp Prerequisites: Psy Rating 4 Action: Full Action Focus Power: Opposed Challenging (+0) Willpower Test Range: 25 metres x Psy Rating Sustained: Half Action
 
-213
-
 <!-- page 215 -->
 
 #### PSY RATING IN PSYCHIC POWERS
@@ -7507,8 +7095,6 @@ Alternate Names: Fleshy Curse, Indigo Fire of Change, Festus’ Transfiguration 
 #### HATESTORM
 
 Alternate Names: Dream of Rage, Deluge of Fury Value: 400xp Prerequisites: Psy Rating 4, Frenzy, Hatred (Any One) Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack Description: The Sorcerer calls upon the dark gods to gift him with a portion of their own hatred, and becomes the crackling focus of an aura of dark energy. Anyone caught within this explosion of unholy power finds himself with a psychotic hatred of all living things, hurling themselves at their foes at the first opportunity. The hellish psychic echoes
-
-214
 
 of the warp are easy for a Sorcerer to find, though a challenge to control, often proving overwhelming for the unsuspecting. While this power remains in effect, the Sorcerer, and all creatures within the power’s radius immediately enter a Frenzied state, as if they had the Frenzy Talent. They will remain in this state for as long as they remain within the power’s radius. The Sorcerer may continue to manifest psychic powers even while Frenzied.
 
@@ -7544,8 +7130,6 @@ Alternate Names: Effluent Form, Vigour Mortis Value: 200xp Prerequisites: Aligne
 
 Alternate Names: Dessicant Word, Thousandth Necrotic Invocation, The Final Curse Value: 400xp Prerequisites: Mark of Nurgle, Psy Rating 5 Action: Half Action Focus Power: Challenging (+0) Willpower Test
 
-215
-
 <!-- page 217 -->
 
 Range: 5 metres x Psy Rating Sustained: None Subtype: Attack, Concentration Description: Whispering an incantation taught to him by a Plaguebearer, the Sorcerer focuses a stream of decay into one of his victim’s body parts. At this foul command, the victim’s flesh and bone wither away in a display of glorious atrophy, leaving shrivelled ruin in the spell’s wake. Some sorcerers know this as the Thousandth Necrotic Invocation, one in a long list of vile syllables beloved of the Grandfather of Pestilence and capable of inflicting terrible afflictions upon their victims. This power is a Psychic Bolt that causes the target to suffer a single Rending Critical Effect equal to 1d10. Leper’s Curse does not do Damage to Wounds, but can cause limb loss, blood loss, or even death, depending on the Critical Effect.An opponent can only be targeted by the Leper’s Curse once per combat.
@@ -7557,8 +7141,6 @@ Alternate Names: The Destroyer Hive, Heart of Contagion, Pandemic’s Herald Val
 #### FIELD OF PESTILENCE
 
 Alternate Names: Pestilent Earth, The Plaguefather’s Quagmire Value: 300xp Prerequisites: Aligned Nurgle Action: Full Action Focus Power: Hard (–20) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Free Action
-
-216
 
 Subtype: Concentration Description: While touching the ground beneath his feet, the Sorcerer conjures forth a wave of pestilence and decay, turning hardened soil into a morass of greenish-grey sludge. Many sorcerers invoke litanies of infertility or speak prayers of desecration, while others trace abhorrent runes in the dirt or pour jars of diseased blood onto the ground. Many sorcerers believe that this power was granted to mortals by one of the most renowned of Nurgle’s daemons. While this power remains in effect, the ground around the Sorcerer, which moves as he does (centred on him at all times), becomes swamp-like. Any creature—with the exception of the Sorcerer himself—within the power’s radius must pass a Challenging (+0) Agility Test or fall whenever attempting to move faster than a normal Half Action movement rate.
 
@@ -7594,8 +7176,6 @@ Description: The Sorcerer reaches deep into the warp and produces a soul-shatter
 
 Alternate Names: Bond of Dominion, Beam of Slaanesh Value: 400xp Prerequisites: Aligned Slaanesh, Willpower 50+, Psy Rating 4 Action: Half Action Focus Power: Challenging Opposed (+0) Willpower Test Range: Psy Rating metres Sustained: No Subtype: Attack, Concentration Description: The Sorcerer projects a lurid, glowing cord of energy that wraps itself around his enemies, worming itself into their minds and overwhelming their will for a few brief moments. Many sorcerers take a perverse pleasure in making others dance like puppets for them, becoming enthralled by
 
-217
-
 <!-- page 219 -->
 
 the power and dominance they can exert and delighting in the horrific acts they can make others perform. The Sorcerer nominates a single creature within range and line of sight, which may resist the power using a Willpower Test. If the test is failed, then the creature’s actions, for a number of turns equal to the Sorcerer’s Psy Rating, are chosen by the Sorcerer instead. The victim may only perform a single half action each turn he is controlled, and may not perform any action with the Concentration subtype.
@@ -7607,8 +7187,6 @@ Alternate Names: Mastery of the Soul, The Dark Prince’s Whisper, Insidious Utt
 #### SYMPHONY OF PAIN
 
 Alternate Names: N’Kari’s Concerto, Malignant Song Value: 300xp Prerequisites: Mark of Slaanesh, Toughness 40+, Psy Rating 4 Action: Full Action Focus Power: Hard (–20) Willpower Test Range: 5 metres x Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The Sorcerer casts his arms wide, as if conducting a great orchestra of cavorting daemons that howl and dance around his echo within the Immaterium. Their siren call warps the minds of those nearby, causing blinding sheets of pain. This power emanates from the Sorcerer in all directions, out to the listed radius. All creatures within that range—excepting those Devoted to Slaanesh—while the power remains in effect, are stunned for one turn and gain a number of levels of Fatigue equal to the Sorcerer’s Psy Rating if they roll a double on any Test they make for any Action they attempt.
-
-218
 
 ## TZEENTCH POWERS
 
@@ -7640,8 +7218,6 @@ Alternate Names: Changeling, Veil of Illusion Value: 200xp Prerequisites: Aligne
 
 Alternate Names: Death of Thought Value: 300xp Prerequisites: Aligned Tzeentch, Hatred (any), Psy Rating 5 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 25 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: At first, all the victim feels is a sharp stabbing pain in his head. However, the Sorcerer has placed a sliver of psychic energy in the victim’s mind, which will inflict debilitating pain as it moves through the victim’s psyche, leaving him ultimately comatose. This power is a Psychic Bolt which deals 1d10 + Psy Rating Energy Damage with the Warp Weapon and Shocking Qualities. After suffering Damage from this power, the target suffers 1d5 Damage to Intelligence, Willpower and Fellowship every turn for a number of turns equal to the Degrees of Success on the Focus Power Test. This power can only affect creatures with a mind, so non-Heretics with the Machine Trait, plant life, and other creatures at the GM’s discretion may be unaffected.
 
-219
-
 <!-- page 221 -->
 
 #### PROTEAN FORM [CORRUPTION]
@@ -7651,8 +7227,6 @@ Alternate Names: Flesh of Clay, Chimeric Transmutation, Blue Fire of Transformat
 #### PSYPHON
 
 Alternate Names: Thoughtleech, Violet Flame of Deprivation Value: 200xp Prerequisites: Aligned Tzeentch, Willpower 40+, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 5 metres x Psy Rating Sustained: Free Action Subtype: Attack, Concentration Description: The Sorcerer locks his gaze with a victim, drawing away his will and using that stolen mental strength to bolster his own. Frequent use of this power has been known to result in a coma or braindeath for the victim, and leave fleeting echoes of memory in the Sorcerer. The Sorcerer nominates a single enemy within range and line of sight, who may resist this power with a Willpower Test. If the target fails to resist, he suffers 2d10 Willpower Damage, and the Sorcerer gains Unnatural Willpower (1), +1 for every full 5
-
-220
 
 points of Willpower Damage the power inflicts. This Unnatural Willpower remains for as long as the power’s effects persist.
 
@@ -7694,11 +7268,9 @@ Alternate Names: Sunder the Clock, Defile Time Value: 400xp Prerequisites: Psy R
 
 Alternate Names: The Calling, Summoning the Horde Value: 500xp Prerequisites: Psy Rating 5, Forbidden Lore (Warp) +20 Action: Full Action Focus Power: Arduous (–40) Willpower Test Range: 10 metres per Psy Rating radius Sustained: Half Action Subtype: Attack, Concentration Description: The veil between reality and the warp is breached, allowing daemons to pour through and wreak havoc upon the material universe for a brief time. To be able to tear open the veil with a thought is considered by many sorcerers to be the pinnacle of arcane might. The Sorcerer creates an area of the listed radius, within which the barrier between warpspace and reality is broken. Within this area, all psychic powers must be used at the Push power level, and +20 is added to all rolls on the Psychic Phenomena table. Further, for every Degree of Success on the Focus Power Test, a single lesser daemon of the Sorcerer’s choice will manifest within the area, each remaining for a number of rounds equal to the Sorcerer’s Psy Rating before it vanishes back into the warp. This power may not be re-used until its effects have ended.
 
-221
-
 <!-- page 223 -->
 
-222
+
 
 <!-- page 224 -->
 
@@ -7738,8 +7310,6 @@ The psyker gains detailed knowledge of people, places and/or objects that the ta
 
 The psyker may plunder the target’s mind at will. Any information contained in the target’s psyche is an Five – Broken Mind open book for the psyker. The psyker can also identify implanted memories or personalities.
 
-223
-
 <!-- page 225 -->
 
 Description: The psyker can bolster the resolve of his comrades with waves of emotion that drive away fears and heighten righteous spite. Eldar Warlocks and Imperial Savants alike employ powers of this sort to strengthen the wills of their allies against impossible odds and terrifying adversaries. A number of allies within range equal to the psyker’s Psy Rating, plus the psyker himself, may immediately overcome the effects of pinning, and gain a +10 bonus to all Willpower Tests to resist the effects of Fear while this power remains in effect. Allies affected by this power lose its benefits as soon as they move out of range.
@@ -7751,8 +7321,6 @@ Alternate Names: Warp Whisper, Silent Voice Value: 200xp Prerequisites: Thought 
 #### MIND PROBE
 
 Alternate Names: Thoughtworm, Deep Interrogation, Thief of Memory Value: 200xp Prerequisites: Thought Sending Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 1 metre per Psy Rating Sustained: Full Action Subtype: Attack, Concentration Description: The psyker reaches into the mind of a single creature, unravelling the layers and defences within it to uncover thoughts both obvious and hidden. The servants of the Inquisition frequently employ such methods to interrogate particularly resistant suspects, and it is for this reason that they are so feared by enemies of the Imperium, but they are far from the only group who employ psykers to steal secrets from the minds of their foes. It takes five rounds of sustained effort to completely probe the mind of an individual. It requires a Focus Power Test, opposed by the target’s Willpower Test, each round the power is sustained, with the same modifiers as the initial test to use the power (though there is no chance of Psychic Phenomena for any round after the first). If the psyker wins the Focus Power
-
-224
 
 Test, he gleans information from the target’s mind, depending on how long he has successfully maintained the power. If the psyker fails the Focus Power Test, he is ejected from the target’s mind, unable to dig any deeper, and the power’s effects end. However, the psyker retains any knowledge he has already gained from the power’s use up until that point. A psyker can attempt to perform this power subtly, preventing the target from knowing that his mind has been infiltrated. This changes the Focus Power Test to a Hard (–20) Opposed Willpower Test, and the power may only be used at the Fettered power level.
 
@@ -7784,8 +7352,6 @@ Alternate Names: The Maiden’s Scorn, Witch-Barrage, Telekinetic Onslaught Valu
 
 Alternate Names: Spectral Hands, Ethereal Motion Value: 100xp Prerequisites: None Action: Half Action Focus Power: Willpower Test; Special – See Below Range: 5 metres per Psy Rating Sustained: Half Action Subtype: Attack (if used to throw target), Concentration Description: The basic talent of telekinesis is a versatile and immensely useful tool in any psyker’s arsenal, a valuable means of exerting his will upon his immediate surroundings. Human psykers, whether sanctioned by the Imperium or lurking in the shadows beneath so-called civilisation, speak of reaching out with hands of spectral presence, or imbuing objects with motion or inertia that should otherwise not exist. A psyker with this power may use it in one of three ways: constant motion, rapid push or forceful throw. When using constant motion, the Focus Power Test is Routine (+20), and the psyker may move any object within range and line of sight that weighs no more than 10kg x Psy Rating. Objects moved in this way can only be moved too slowly to be used to attack, and when released the object drifts slowly to the ground. When using a rapid push, the Focus Power Test is Ordinary (+10), and Opposed by a Strength Test from a single target within range and line of sight. If the target fails the test, he is thrown backwards Psy Rating metres, plus an additional metre for every Degree of Success on the Focus Power Test. When using a forceful throw, the Focus Power Test is Challenging (+0), and allows the psyker to lift an object weighing no more than 5kg x Psy Rating and thrown at an enemy within range, hitting them to deal 1d10 Impact Damage +1 for every 5kg of the object’s weight.
 
-225
-
 <!-- page 227 -->
 
 #### PRECISION TELEKINESIS
@@ -7799,8 +7365,6 @@ Alternate Names: Bulwark, Kineshield, Bunker of Will Value: 200xp Prerequisites:
 #### TELEKINETIC WEAPON
 
 Alternate Names: Keenest Edge, Wyrd-knife, Ephemeral Razor Value: 200xp Prerequisites: Mind over Matter Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: Self Sustained: Free Action Subtype: Attack, Concentration Description: The psyker’s mind cuts deeper than any mortal blade, manifesting as an impossibly sharp blade of psychic force that shears through flesh and armour with contemptuous ease. Rumours abound of psychic murder-cults in the depths of hive-worlds that employ these powers as tools of assassination, slaying without any tangible weapon.
-
-226
 
 Table 6 –5 : Personal Augury Results
 
@@ -7878,8 +7442,6 @@ attempts to overthrow his mind. If the ritual was to summon a daemon, then that 
 
 Devoured:Reality is sundered as the Heretic is sucked screaming into the warp or devolved into a mindless, mewling 121+ puddle of twisted flesh. The character is worse than dead.
 
-227
-
 <!-- page 229 -->
 
 uncanny proficiency in a vast range of tasks due as much to prophetic talent as to any mundane skill. The psyker gains a bonus equal to five times his Psy Rating on the first non-Evasion Skill Test he performs before the end of his next turn.
@@ -7895,8 +7457,6 @@ Alternate Names: Khaine’s Ruthless Blade, Templar’s Foresight Value: 300xp P
 – Vandar Herroth, the Architect of Blasphemy S
 
 orcery, warpcraft, magic, call it what you will, it is a real and deadly force in the 41st Millennium. The Imperium regard this “dark magic” as a great evil, a dire peril that awaits any who delve into knowledge of the forbidden. The truth of the matter is far more complex, a mess of paradox and contradiction. What is known for certain is that through the use of certain mimetic formulae and esoteric equations, expressed variously as simple verbal or somatic patterns or through complex rituals of murder and discord, the stuff of the warp can be drawn through the fabric of reality. This warpcraft can be made to alter and corrupt physical matter, imbue objects with unnatural power, mutate flesh, summon forth entities from the Immaterium, and even create deliberate breaches or rifts in the structure of the universe. To undertake such vile rites or even to
-
-228
 
 search out the means to do so within the Imperium is a crime punishable by death and excommunication. The malefic arts must either be independently researched, experimented with and honed with practice—a process fraught with peril—or be gleaned through the equally treacherous process of tutelage under a master occultist or even a daemonic entity. As such, knowledge of these dark rituals is typically fragmentary and paradoxical, for what one sorcerer can accomplish with a gesture and an incantation, another will require sigils painted on the floor and the blood of the murdered. “Chaos ritual” is a catchall term that covers the diverse rites, occult formulae, and strange ceremonies by which the warp can be called upon to alter reality or its denizens summoned forth to erupt into the physical universe. Chaos rituals can take a potentially endless variety of forms and are often inconsistent, malign and irrational things, employing insane formula and centred on damaging reality in some way. Such a ritual acts like a flare unleashed into the endless dark tides of the warp beyond in order to attract the attention of daemons and ease their passage through the veil or perhaps used to create a specifically desired buckling of physical laws and a release of occult energies that can be controlled and channelled by the ritual’s conductor for his own ends. Warp rituals are horrifically dangerous things whose potential scope is limited only by the depraved imagination of mankind and the ageless malevolence of the Ruinous Powers.
 
@@ -7950,8 +7510,6 @@ Below is a selection of commonly used rituals, known by many of those who truck 
 
 While Khorne employs no sorcerers, he is nevertheless frequently reliant upon the acts of mortals to bring his daemons into the material universe. Employed by cultists intent upon murder, this
 
-229
-
 <!-- page 231 -->
 
 ritual summons a Bloodletter, one of the daemonic footsoldiers of Khorne, to do their bidding and slaughter their enemies. Requirements: The ritual must take place at the site of battle or murder and requires an inscribed summoning circle marked out with invocations and sigils sacred to the Blood God. Braziers of boiling blood and burning coals must be placed at the cardinal points of the circle, and an adult human who has killed another during his life or a predatory beast must be ritually killed and bled to summon the daemon as the correct prayers to the Lord of Skulls are roared with bestial fervour. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it. Effects: A Bloodletter (see page 352) appears at the centre of the summoning circle. Duration: Once summoned, the Bloodletter remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further (this last is up to the GM, however he should keep in mind that daemons are often empowered by death and bloodshed, and may remain in the material realm longer because of it.) At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena. Further, the mindless rage that accompanies a ritual to Khorne forces all participants to make a Challenging (+0) Willpower Test or enter a frenzied state, as per the Frenzy Talent (see page 124), lashing out at all those nearby. This may prevent the Daemonic Mastery Test being attempted. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Summoning Ritual Modifiers), modified by +10 for every Degree of Failure after the first.
@@ -7959,8 +7517,6 @@ ritual summons a Bloodletter, one of the daemonic footsoldiers of Khorne, to do 
 #### SUMMON SLAANESH’S HANDMAIDEN
 
 The servants of the Prince of Torments are many and varied, but most numerous amongst them are the Daemonettes, handmaidens and courtiers to their master and creator. Cultists of excess draw Daemonettes into the material world to partake of mortal sensation or to engage in orgies of destruction. Requirements: The ritual must take place in a location where great debauchery and excess has taken place, and requires an inscribed summoning circle marked out with invocations and symbols sacred to the Dark Prince. Braziers of hallucinogenic incense and vast quantities of intoxicating elixirs are spread around the ritual site. Six adult humans made delirious by blessed narcotics must be slashed with anointed knives, marked with daemonic runes, and then murdered. A Hard (–20) Lore (Daemonology) Test is required to successfully conduct the ritual, modified by Table 6–7: Summoning Ritual Modifiers. If the daemon is successfully summoned, then a Daemonic Mastery Test must immediately be taken in order to control it.
-
-230
 
 Effects: A Daemonette (see page 353) appears at the centre of the summoning circle. Duration: Once summoned, the Daemonette remains corporeal for 1d5+5 rounds, plus an additional round for every Degree of Success on the test to complete the ritual. This duration may be extended further by areas where the veil between reality and the warp is thin, or if the daemon slays enough living creatures to empower it further. At the GM’s Discretion, the ritual may be enacted to summon a daemon for a specific task. In that case, the daemon may remain corporeal long enough to accomplish this. Cost: Whether successful or not, the ritual causes an immediate roll on Table 6–2: Psychic Phenomena. Further, the overwhelming ecstasy that accompanies a ritual to Slaanesh forces all participants to make a Challenging (+0) Willpower Test or become Stunned as they writhe in joy and agony. This may prevent the Daemonic Mastery Test being attempted. The Price of Failure: Failure results in a Test for the Contempt of the Warp (see Table 6–6: Summoning Ritual Modifiers), modified by +10 for every Degree of Failure after the first.
 
@@ -8001,8 +7557,6 @@ A Round consists of every character participating in the Encounter taking one Tu
 #### TURNS
 
 Each character in an Encounter gets one Turn each Round. During a character’s Turn, he can perform one or more Actions. While
-
-232
 
 characters’ Turns overlap each other slightly, Turns are resolved in a specific order known as Initiative Order (see page 233).
 
@@ -8066,8 +7620,6 @@ A Full Action requires a character’s complete attention to accomplish. A chara
 
 A Half Action is fairly simple; it requires some effort or concentration, but not so much that it consumes a character’s entire Turn. A character can take two different Half Actions on his Turn instead of taking one Full Action. Readying a weapon or making a Standard Attack are both examples of Half Actions.
 
-233
-
 <!-- page 235 -->
 
 #### Reactions
@@ -8089,8 +7641,6 @@ Into addition to its type, every Action is also categorised into one or more sub
 ## USING ACTIONS
 
 During his Turn, a character may perform one Full Action or two different Half Actions. A character could, for example, make a charge attack (Full Action) or aim and shoot (two Half Actions). It’s important to remember that a Round is only a few seconds long, so the character’s Turn within that Round is but a few moments. Any Action can be combined with talking, banter, battle cries and other short verbal expressions—these are considered Free Actions. It is left to the GM to decide what a player might be able to say in that amount of time. A wry aside to a companion or a terse insult of an enemy is always reasonable, but recounting the intimate details of one’s seven duels-tothe-death between swings of a power sword should probably count as something more than just a Free Action. Most Actions are started and completed within the active character’s same Turn. For example, a character does not begin a Charge on one Turn and finish it on a later Turn or a later Round; he performs the entire Charge (which is a Full Action) at once on his Turn. However, there are two broad exceptions: reactions are always performed when it is not the reacting character’s Turn, and Extended Actions always take more than one Round to complete. In addition, characters in Black Crusade may only take one action with the Attack subtype and one action with the Concentration subtype during their turn. They may still take Reactions with the Concentration or Attack subtype during the same round, since this does not happen during their Turn. Note that sustaining psychic powers (most of which have the Concentration subtype) does not count as taking actions.
-
-234
 
 ACTION DESCRIPTIONS These Actions provide players with options in combat.
 
@@ -8142,8 +7692,6 @@ Some attacks—such as those made with grenades, flamers, or guns firing semi-au
 
 Type: Half Action Subtype: Melee The character attempts to use guile and combat training to trick his opponent into a mistake. The character and his target make an Opposed Challenging (+0) Weapon Skill Test. If the active character wins, his next melee attack against that same target during this turn
 
-235
-
 <!-- page 237 -->
 
 Table 7–1: Combat Actions
@@ -8175,8 +7723,6 @@ Type: Varies by Power Subtype: Varies by Power This Action is used to manifest P
 #### Full Auto Burst
 
 Type: Half Action Subtype: Attack, Ranged The character hurls a roaring burst of fully-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. If the character has a pistol in each hand, both capable of fully automatic fire, he may fire both with this action (see Two-Weapon Fighting, page 242).
-
-236
 
 The attacker makes a Ballistic Skill Test with a –10 bonus to his attack. If he succeeds, he scores one hit with his weapon per Degree of Success. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack, page 240).
 
@@ -8220,8 +7766,6 @@ Type: Full Action Subtype: Movement The character can Jump vertically, or Leap h
 
 Type: Half Action Subtype: Attack, Melee The attacker smashes his opponent in the hopes of knocking him off his feet. Make an Opposed Strength Test. If the attacker wins, the target is knocked prone and must use a Stand Action on his Turn to regain his feet. If the attacker
 
-237
-
 <!-- page 239 -->
 
 succeeds by two or more Degrees of Success, he may choose to inflict 1d5–3+SB Damage and one level of Fatigue on the target. If the target wins the Opposed Strength Test, he keeps his footing. If the target wins by two or more Degrees of Success, the attacker is knocked prone instead. If the attacker spent a Half Action to move before performing the Knock Down Attack, he gains a +10 bonus to the test.
@@ -8237,8 +7781,6 @@ Type: Half Action Subtype: Melee, Movement By using superior footwork and aggres
 #### Move
 
 Type: Half or Full Action Subtype: Movement The active character can spend a Half Action to move a number of metres equal to his Agility Bonus. As a Full Action, he may move twice that distance. If the Active character ends his movement adjacent to an opponent, he may engage that opponent in melee. If the active character moves away from an opponent with whom his in engaged, that opponent may make a free Standard Attack against the active character.
-
-238
 
 #### Overwatch
 
@@ -8286,8 +7828,6 @@ Type: Full Action Subtype: Attack, Ranged The active character unleashes a devas
 
 Type: Half Action Subtype: Attack, Melee This action may only be taken if the attacker has the Swift Attack Talent. With fury and precision the attacker strikes his target multiple times in close combat. The attacker must be armed with a melee weapon or be able to make unarmed attacks to take this Action. If he is armed with two melee weapons, he may attack with both as per the rules for Two Weapon Fighting. The attacker makes a Weapon Skill Test with a +0 bonus. Success indicates he has hit his target with his melee weapon once for the initial Degree of Success, plus once for every two additional Degrees of Success. The number of hits scored cannot exceed the attacker’s Weapon Skill Bonus. Extra hits can either be allocated to the original target or any other targets the character is in melee with, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack below).
 
-239
-
 <!-- page 241 -->
 
 Table 7–2: Multiple Hits
@@ -8303,8 +7843,6 @@ Type: Full Action Subtype: Concentration, Movement The active character moves fr
 #### Use a Skill
 
 Type: Half, Full, or Extended Action (Varies by circumstance) Subtypes: Concentration, Miscellaneous The active character may use a Skill. This usually involves making a Skill Test. This can be an Extended Action, depending on the Skill and the circumstances.
-
-240
 
 #### Other Actions
 
@@ -8362,8 +7900,6 @@ Azar’s Ballistic Skill Test to hit the Guardsman resulted in a percentile dice
 
 After the hit location has been determined, the attacker determines the Damage dealt by his attack. Each weapon has a Damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total. For all attack rolls, count the Degrees of Success. The attacker may choose to replace the result on a single Damage die with the number of Degrees of Success from his attack roll. If the attack inflicts more than one die of Damage, the attacker may replace the result on one die of his choice with the Degrees of Success from the attack roll. If a natural 10 is rolled on any Damage die, there is a chance of Zealous Hatred.
 
-241
-
 <!-- page 243 -->
 
 #### TACTICAL COMBAT MAPS (OPTIONAL)
@@ -8377,8 +7913,6 @@ When rolling Damage after a successful attack, if any die rolled results in a na
 #### Zealous Hatred for Heretics and NPCs
 
 In BLACK CRUSADE, Zealous Hatred is something that both Heretics and NPCs can inflict and suffer from. This means if a Imperial Guardsman shoots a player character and rolls a 10 for Damage, then the player character suffers a 1d5 Critical result. This makes combat gritty, dangerous, and more dynamic, as Heretics can now suffer from flavourful
-
-242
 
 (and often awful) Critical effects, and may leave combat with interesting new scars. However, in order to ensure that combat does not bog down too much, when a low level NPC (a faceless soldier or minion, usually an unnamed NPC not central to the story plot) suffers Zealous Hatred, he is simply slain instead. This allows for faster paced combat, and also “lucky shots” on the part of the Heretics. Finally, if the GM desires, he can choose to reserve Zealous Hatred for Heretics and high level NPCs only (so only named, important NPCs can inflict it on the characters). This makes for a faster-paced, more “epic” game as the Heretics may easily shrug off most attacks. It also ensures that combat moves more quickly. However, the GM should probably refrain from doing this unless he finds his combat bogging down excessively. After all, it’s not Warhammer 40,000 Roleplay if the player characters don’t suffer a few scars along the way!
 
@@ -8416,8 +7950,6 @@ Cover Type Armour Points Armour-glas, Generatoria Pipes, thin 4 metal
 
 Flakboard, storage crate, sandbags, ice 8 Cogitator Bank, Stasis Pod 12 Rockcrete, hatchway, thick iron, stone 16 Armaplas, bulkhead, Plasteel 32
 
-243
-
 <!-- page 245 -->
 
 Table 7–5: Combat Difficulty Summary
@@ -8433,8 +7965,6 @@ Melee attacks against a foe Ordinary +10 who is outnumbered two to one. Attackin
 Shooting into melee Hard –20 combat. Dodging whilst Prone. Making an unarmed attack against an armed opponent. Melee attacks in darkness. Shooting at a target in fog, mist or shadow. Shooting a Puny target. Using a weapon without the correct Talent.
 
 Attacking or Dodging in Very Hard –30 deep snow. Firing a heavy weapon that has not been Braced. Shooting a Minuscule target. Shooting a target at Extreme range. Shooting at a completely concealed target. Shooting at a target in darkness.
-
-244
 
 #### STRAY SHOTS (OPTIONAL RULE)
 
@@ -8504,8 +8034,6 @@ Targets that are at a distance of more than double the range of a character’s 
 
 Sometimes, when flinging a thrown weapon, it’s important to know where the weapon lands should the attacker fail his Ballistic Skill Test. On a failed roll, the GM rolls 1d10 and consults the following Scatter Diagram. Roll 1d5 to determine the number of metres the weapon travels in the indicated direction. This is also used with weapons with the Blast Quality—they affect a wide enough area that if the shot goes awry, it may still Damage something, even if it’s not the original target.
 
-245
-
 <!-- page 247 -->
 
 #### SCATTERING IN ZERO GRAVITY
@@ -8533,8 +8061,6 @@ A Pinned character may only take Half Actions. Additionally, he suffers a –20 
 When a character makes a ranged attack against a target that is two metres away or closer, that target is at Point-Blank Range. Ballistic Skill Tests made to attack a target at Point Blank Range are Easy (+30). This bonus does not apply when the attacker and the target are engaged in melee combat with each other. For weapons with a short range of less than 3 metres, Point- Blank Range is 1 metre less than the weapon’s short range.
 
 #### PRONE
-
-246
 
 A character is considered Prone any time he is lying on the ground. Weapon Skill Tests made to attack Prone targets are Ordinary (+10), but Ballistic Skill Tests made to hit Prone targets are Difficult (–10) unless the attacker is at Point Blank Range. A character who is Prone suffers a –10 penalty to Weapon Skill Tests and a –20 penalty to Evasion Tests. Unless a character is engaged in a Grapple, he can drop Prone as a Free Action.
 
@@ -8589,8 +8115,6 @@ Characters automatically remove Damage (both ordinary and Critical Damage) over 
 ## FATIGUE
 
 Not all injuries in BLACK CRUSADE are lethal. Exhaustion, combat trauma, or swapping licks with bare fists can all leave a character battered, but more or less intact. Fatigue measures the amount of non-lethal injury a character can take over the
-
-247
 
 <!-- page 249 -->
 
@@ -8655,8 +8179,6 @@ As above, except in addition, if the target is carrying any ammunition, there is
 10+
 
 where the target’s body lies with the normal effects.
-
-248
 
 <!-- page 250 -->
 
@@ -8758,8 +8280,6 @@ Challenging (+0) Toughness Test or die from shock. The leg is utterly lost.
 
 In a terrifying display of power, the leg immolates and fire consumes the target completely. The target dies in 10 a matter of agonising seconds
 
-249
-
 <!-- page 251 -->
 
 Table 7–11: Explosive Critical Effects - Arm
@@ -8823,8 +8343,6 @@ Pieces of the target’s body fly in all directions as he is torn into bloody go
 9
 
 As above, except anyone within 1d10 metres of the target is drenched in gore and must make a Challenging (+0) 10 Agility Test or suffer a –10 penalty to Weapon Skill and Ballistic Skill Tests for 1 Round as blood fouls their sight.
-
-250
 
 <!-- page 252 -->
 
@@ -8916,10 +8434,6 @@ As above, except in addition, if the target is carrying any ammunition, it explo
 
 Impact Damage to anyone within 1d10 metres. If the target is carrying any grenades or missiles, these too detonate on the target’s person.
 
-10
-
-251
-
 <!-- page 253 -->
 
 Table 7–15: Impact Critical Effects - Arm
@@ -8975,8 +8489,6 @@ The force of the attack ruptures several of the target’s organs and knocks him
 The target jerks back from the force of the attack, throwing back his head and spewing out a jet of blood 9 before crumpling to the ground dead.
 
 As above, except the target is thrown 1d10 metres away from the attack. Anyone in the target’s path must 10 make a Challenging (+0) Agility Test or be knocked Prone.
-
-252
 
 <!-- page 254 -->
 
@@ -9037,8 +8549,6 @@ The force of the attack rips the lower half of the leg away in a stream of blood
 The hit rips apart the flesh of the leg, causing blood to spray out in all directions. Even as the target tries 9 futilely to stop the sudden flood of vital fluid, he falls to the ground and dies in a spreading pool of gore.
 
 As above, but such is the agony of the target’s death that his piteous screams drowns out all conversation 10 within 2d10 metres for the rest of the Round.
-
-253
 
 <!-- page 255 -->
 
@@ -9101,8 +8611,6 @@ With a vile tearing noise, the skin on the target’s chest comes away revealing
 The powerful blow cleaves the target from gullet to groin, revealing his internal organs and spilling them on 9 to the ground before him. The target is now quite dead.
 
 As above, except that the area and the target are awash with gore. For the rest of the fight, anyone moving 10 within four metres of the target’s corpse must make make a Challenging (+0) Agility Test or fall Prone.
-
-254
 
 <!-- page 256 -->
 
@@ -9168,8 +8676,6 @@ In a single bloody hack the leg is lopped off the target, spurting its vital flu
 
 As above, except that the tide of blood is so intense that, for the remainder of the battle, anyone making a Run or 10 Charge Action within six metres of the target this Turn must make a Challenging (+0) Agility Test or fall over.
 
-255
-
 <!-- page 257 -->
 
 course of game play. Characters gain Fatigue from certain types of attacks, Grappling, some Critical Effects, and other Actions that push them beyond safe limits. Fatigue is measured in levels. A character can take a number of levels of Fatigue equal to his Toughness Bonus and still function, albeit with some side-effects. Should a character take a number of levels of Fatigue in excess of his Toughness Bonus, he collapses, unconscious for 10–TB minutes; after the character awakens, his levels of Fatigue revert to a number equal to his Toughness Bonus. Characters suffering from any level of Fatigue suffer a –10 penalty to all Tests.
@@ -9211,8 +8717,6 @@ The character collapses into a Zero Willpower nightmare-filled sleep.
 The character withdraws into a catatonic state. He may not speak or take Tests based on this Characteristic.
 
 Zero Fellowship
-
-256
 
 ## DAMAGE
 
@@ -9280,8 +8784,6 @@ Unconsciousness is usually a temporary state that typically results from excessi
 
 Certain Critical Effects indicate a risk of permanently losing the use of a limb unless the affected character succeeds at a Challenging (+0) Toughness Test. Should a character with the Medicae Skill assist the injured character, the victim gains a +20 bonus to such a test. Even if the test is successful, the limb must be held in a sling for 1d5+1 weeks and is useless during this time. Should the Toughness Test fail, the limb must be removed, requiring a character with the Medicae Skill to succeed at a Difficult (–10) Medicae Test. Should this fail, the limb still comes off, but the surgery inflicts 1d10 Damage to the limb— almost always Critical Damage. Should the amputee live, the limb comes off, but he suffers Blood Loss and must be treated for it. Once this has been dealt with, the chirurgeon must treat the wound as if it were an amputated limb (see above).
 
-257
-
 <!-- page 259 -->
 
 #### VACUUM
@@ -9303,8 +8805,6 @@ A character is Heavily Damaged whenever he has taken more Damage than twice his 
 #### CRITICALLY DAMAGED
 
 A character is Critically Damaged whenever he has taken Damage in excess of his Wounds.
-
-258
 
 Critical Damage does not heal on its own—it requires medical attention. With rest and medical attention, a character removes one point of Critical Damage per week. After all Critical Damage has been removed, a character becomes Heavily Damaged instead.
 
@@ -9330,8 +8830,6 @@ ROLE OF THE GM • EVOKING THE SETTING • EXPERIENCE AND GOALS • COMPACTS •
 
 n BLACK CRUSADE, players assume the roles of men and women who have, for any of a number of reasons, fallen out with the Imperium and left the light of the God-Emperor behind. Hereteks, Traitor Legionnaires, deeply corrupt Imperial officials, and all manner of apostates, renegades, mutants, and outcasts make up the ranks of the Followers of Chaos. While their personal motivations and short-term goals are as varied as the individual players themselves, they generally share the same long-term goal, the utter destruction of the Imperium of Man. In BLACK CRUSADE, the characters seek to accomplish this by beginning a Black Crusade of their own. They seek to either tear down the worlds in the Calixis Sector, Koronus Expanse, or Jericho Reach in violent bloodshed, or unite the squabbling and disparate factions of the Screaming Vortex. Whatever they choose, they then must build a vast army from this base and launch it into the unprotected Imperium.
 
-260
-
 To this end they plot and scheme, wage bloody wars, steal, loot, corrupt, and destroy the works of the God-Emperor with unrelenting zeal. While the players are responsible for breathing life into their characters, it is the Game Master’s responsibility to bring their bloody, desperate existence to reality.
 
 ## THE ROLE OF THE GM
@@ -9356,8 +8854,6 @@ Know the Plot: In a BLACK CRUSADE game, the players and their characters are, es
 
 There is little doubt that the lion’s share of the work of running a roleplaying game falls to the Game Master. He does not need to go it alone, however, when it comes to organising the adventure and gathering the ingredients for a successful game. This is where players can help out, doing things like bringing miniatures, dice, pencils and paper, snacks, and handling any of the other little details that make a night of gaming truly enjoyable. One of the most important contributions a player can make to a game is in helping the GM add detail and depth to his setting. For example, rather than the GM creating the details of Cardinal Castille, an important part of a PC’s background, the GM can ask the player to write up a brief description of this background. This means that the player is adding to the world, and gives the GM some extra detail that he can work into the story at a later date. By allowing players to create these kinds of background details, they become more invested in the story while making the GM’s job easier and the group’s playing experience richer.
 
-261
-
 <!-- page 263 -->
 
 #### RULE ZERO
@@ -9369,8 +8865,6 @@ important NPCs at inopportune times, ignoring plot altogether, and generally run
 ## EMBRACING CHAOS: EVOKING THE SETTING
 
 BLACK CRUSADE takes place in the Warhammer 40,000 universe, a grim and deadly place where the mindless and fanatical followers of an ancient, irrelevant corpse-god slowly grind the galaxy beneath an armoured boot heel. The average citizen of the million worlds of the Imperium of Man is a slave, bound not by chains but by ignorance, superstition, and fear. The Imperium of Man is at its final end, beset from without by vile xenos and crumbling from within thanks to mutation, entropy, and sheer inertia. Throughout all of these threats weaves the maddening dream of Chaos, its agents forever whispering from the shadows their message of truth, freedom, power, and everlasting glory. The players are these messengers, insurgents, malcontents, apostates, heretics, and free thinkers from the worlds of the Calixis Sector, the Koronus Expanse, the Jericho Reach, and even beyond. They strive endlessly against one another and against the monolithic machine of the Imperium. They seek to uncover knowledge hidden away in the dark places of the galaxy for aeons, to deliver untold pain and suffering to their enemies, or to wade across the countless battlefields of the galaxy bathed in the blood of their foes. They have fled from Imperial tyranny, running to the one place of sanctuary they can find—the Screaming Vortex, a rift in reality itself. The Screaming Vortex is full of disunited factions, waiting for a strong leader to emerge and unite them under one banner. The Heretics must strive to grasp power and prestige amongst these myriad factions of the Vortex, unite them, forge them into a cohesive army, and lead a massive Black Crusade against the Imperium they despise.
-
-262
 
 It is ultimately the job of the Game Master to bring the players’ world to life and allow them the opportunity to reach their final destiny. Part of achieving this, and of adding life and immersion to the BLACK CRUSADE game, is in understanding the underlying themes of this unique setting.
 
@@ -9420,8 +8914,6 @@ Armed conflict is a constant in the Warhammer 40,000 universe. Ork Waaaghs! cons
 
 While the sowing of terror and despair through force of arms is certainly the most expedient way of pursuing the goals of Chaos, there are times when assassinations or wholesale slaughter simply will not serve. There are situations that call for subtlety and guile, when a silver tongue and a dubious promise will do more damage than a dozen Traitor Legionnaires. The Lords of the Imperium of Man have become as neglectful parents, and they have abdicated their responsibility to care for and nurture their peoples. The galaxy is a place where even the most basic requests for food, shelter, and protection
 
-263
-
 <!-- page 265 -->
 
 #### KEEPING BLACK CRUSADE ON TRACK
@@ -9439,8 +8931,6 @@ are met by either an uncaring, byzantine bureaucracy or by the iron fist of the 
 #### SEEKERS OF PROSCRIBED KNOWLEDGE
 
 There are many who claim that power, true power, comes from knowledge. No one is more acutely aware of this than the Lords of Terra. They have carefully ingrained in their populace not only a blinding ignorance, but a fierce pride in that ignorance. Whole branches of mankind’s knowledge have been cut off or shut away by the thought police of the Imperium because it was considered “blasphemous” or “too dangerous” for the common populace to possess. Countless schools of political and philosophical thought have been erased. The sciences have either been lost totally or their understanding so diminished that they are reduced to little more than technological dogma and require baroque rituals to perform even the simplest of
-
-264
 
 tasks. Soon, if the Imperium has its way, mankind will fully regress to benighted barbarism as the last vestiges of his great intellectual legacy are wiped away by fearful, small-minded fools. Heretics in BLACK CRUSADE live in a galaxy in which a closed mind is a cherished thing, and those who would think for themselves are regularly betrayed to the authorities by their friends, families, and neighbours. They have cast off the chains of their ignorance, however. They have removed their blinders and have rejected the lies that they were fed for so long. Many seek proscribed knowledge in the dark places of the galaxy so that it may be disseminated, shared among the peoples of the Imperium in an effort to enlighten them, to lead them from their darkness. Others are interested in knowledge for its own sake, and are content to simply collect secrets and facts as others would collect art or Ecclesiarchcal trinkets. Still more seek out hidden and forgotten secrets to further their power.
 
@@ -9472,8 +8962,6 @@ It is important to remember that the players are the stars of the story, not the
 
 Having a list of generic names on hand can be of great help to a GM during a game session. Any game world is populated with countless secondary and lesser NPCs with which players may come in contact. Having a name for, say, a shopkeeper of middling importance or the commander of the local constabulary on hand is yet another way for the GM to keep the interest of his players and get them more fully immersed in the story.
 
-265
-
 <!-- page 267 -->
 
 ## Rewards
@@ -9495,8 +8983,6 @@ The Abstract Method is the easiest method of awarding xp, and therefore highly r
 #### DETAILED METHOD
 
 A more complex method of awarding Experience Points is also available for those GMs who prefer a more hands-on and detail oriented approach to player awards. In the Detailed Method, each reward is broken down on a case-by-case basis, and players gain Experience Points for completing specific tasks.
-
-266
 
 Table 8–1: Encounter Difficulty
 
@@ -9548,8 +9034,6 @@ The Heretic seeks to become nothing less than a legend throughout the galaxy. Pe
 
 echanically, a Heretic’s career is limited by the amount of Corruption Points he accumulates. Corruption Points are discussed in more detail in Chapter IX. However, it is important to note that a Heretic starts with 0 Corruption Points (though he may generate some during character creation). The chances for decreasing a Heretic’s Corruption are few to none, and in general his Corruption Point total only increases. Once he accumulates 100 Corruption Points, his character retires. How the character retires is up to the amount of Infamy he’s
 
-267
-
 <!-- page 269 -->
 
 accumulated during his career. If he gains a certain amount of Infamy, the Heretic’s end is a glorious apotheosis. If he has not, it is ignoble spawndom. In general, there are four fates that await each character. The three first and most likely fates are as follows: • Death: The universe is a dangerous place, and many would-be Disciples of the Dark Gods will die in the attempt. If the character dies and this death reduces his Infamy total to 0 or lower (see page 307), he dies permanently. The player must begin a new character. • Spawndom: If the character gains 100 Corruption Points before gaining the required total of Infamy, he is too infused with the Gifts and attentions of the Gods, and his flesh succumbs to their malign influence. His body mutates into something horrible and bestial, a Chaos Spawn. A Chaos Spawn is a disgusting, mindless mass of oozing flesh, mouths, tentacles, and eyes. In essence, the character is now dead (certainly he is unplayable). The player must begin a new character. • Apotheosis: If the character does reach the required amount of Infamy by the time he obtains 100 Corruption Points, then his fame and glory have become so great that the Gods favour him with the ultimate reward. He becomes a Daemon Prince, an immortal daemonic dweller of the Realms of Chaos. Although he still exists, he is now more than mortal, with whims and goals far different from those within his fleshy, mortal form. Though some groups may want to continue playing their character as a daemon prince (and if the GM likes, he can certainly go down this path), in the standard game his character is now unplayable. The player should start a new character. Some players might wonder if all the NPCs in BLACK CRUSADE (indeed, in the Warhammer 40,000 universe) are on this same track, and all can look forward to the same fates. In short, yes. Eventually one of these three fates comes to all, Disciples of the Dark Gods and Traitor Legionaries alike. However, most minor characters in BLACK CRUSADE continue their minor lives without attracting too many attentions from the Ruinous Powers, and without earning Infamy amongst their peers. Eventually they die, unknown and unnoticed. Other famous characters, such as Abaddon the Despoiler and Huron Blackheart of the Red Corsairs, are more fixtures in the setting than NPCs. Though they will indeed suffer some final fate, that is beyond the scope of this game. This is different for the Player Characters, however. As the heroes (or villains, depending on your point of view) in BLACK CRUSADE, their path is vastly accelerated. That is why their characters may meet their final fate within the course of a few short campaigns.
@@ -9557,8 +9041,6 @@ accumulated during his career. If he gains a certain amount of Infamy, the Heret
 ## INFAMY GOALS
 
 The amount of Infamy a character must obtain before they reach their Corruption Point threshold is set by the GM. Before a campaign begins, a GM should set the threshold of Infamy he wants his players to reach. This is a set amount of Infamy they must earn before their characters max out on Corruption. The threshold set determines how easy it will be for the characters to gain Apotheosis, instead of death or spawndom.
-
-268
 
 In effect, this is setting the game’s Difficulty level. Though the GM can select any amount of Infamy he likes, here are some suggestions for levels. • 75 Infamy or higher: This is a fairly easy threshold for most characters to reach, and easy to maintain as well. Players should have little difficulty Ascending their characters to Apotheosis. • 90 Infamy or higher: This is a more difficult threshold for characters to reach, and also more difficult to maintain once there. Characters are just as likely to fail and become Spawn as they are to reach Apotheosis. • 100 Infamy or higher: This is a difficult threshold to reach. Just as importantly, this is a difficult threshold to maintain, as characters may lose Infamy as easily as they gain it. Only the strongest will reach Apotheosis in this game.
 
@@ -9584,8 +9066,6 @@ Needless to say, earning this Infamy does not automatically grant a character a 
 
 hen dealing with fiercely independent agents such as those portrayed in BLACK CRUSADE, it can sometimes be difficult for a group of player characters to reach consensus on a course of action. Therefore, in BLACK CRUSADE when the player characters assemble to form a group, one of the processes by which the group forms a concensus and a common plot for their game is the Compact. Compacts are game aids, not necessarily actual “in-game” documents, created by the GM and the players to guide and shape the game they are planning. As a game mechanic, Compacts serve dual roles, both vitally important to a BLACK CRUSADE game. First, they provide a framework within which the players can undertake to pursue their final destinies. Second, they provide clear goals and a defined end point, giving every BLACK CRUSADE game convenient start, middle, and end points that allow a Game Master to suspend or end a game at appropriate times. Compacts are drawn up for everything from a simple assassination to the full scale invasion and corruption of a large Imperial-held star cluster, and the Game Master can string together as many as he sees fit to serve the needs of his story.
 
-269
-
 <!-- page 271 -->
 
 #### COMPACTS AND SCOPE
@@ -9603,8 +9083,6 @@ The initial step in creating a Compact typically happens in the downtime before 
 #### EXECUTING A COMPACT
 
 Once the planning has been done, the Compact is Executed and gameplay begins. Compacts have a Primary Objective and a number of Secondary and Tertiary Objectives that are set by the players during the planning stages. Once each Objective is met, then the Compact is complete. Objectives are successful when the Game Master says so.
-
-270
 
 Primary Objective: This is the main thrust of the Compact, and can be something as simple as an assassination or the theft of an artefact up to the complete corruption of an entire star system. The Primary Objective is largely an end result, and is realised by completing a number of Secondary Objectives. Secondary Objectives: The Compact will state a number of Secondary Objectives that will need to be completed for the group to succeed at the Primary Objective. Each Secondary Objective should be designed in such a way as to let each player have a hand in the completion of the Compact. For Example: The Primary Objective is to destabilise an Imperial Planet and turn it to Chaos. The Secondary Objectives could be Sabotage the Infrastructure (Hereteks), Foment Political Upheaval (Fallen Imperial Officials), Spread Terror through attacks/riots/ invasions (Traitor Legionnaires/Fallen Imperial Officials). Personal or Tertiary Objectives: Each player will choose a Tertiary or Personal Objective that is related to the completion of the Primary Objective and known only to themselves and the GM. This may or may not conflict with those of other players, and sets the stage for inter-party conflict and role-playing opportunities. Complications: Complications reflect the fickle nature of Chaos. Each Compact will have one Complication that can either be chosen by the GM or determined randomly. Typical Complications include treachery, interference, and bad intelligence.
 
@@ -9642,8 +9120,6 @@ Even the simplest and smallest of Compacts requires resources and effort to brin
 
 The role of Anointed is one that brings great power but also a fair amount of worry and responsibility to the Heretic who has been chosen for it. He is the leader of the group in all matters regarding the execution of the current Compact, and is largely answerable for its success or failure. In his capacity as the leader and responsible party, the Anointed has the following responsibilities related to the Compact: • If at any point the Heretics are at loggerheads as to the best course of action, it falls to the Anointed to make the final decision. When deciding on a course of action, he should carefully weigh input from all the characters, as well as the current circumstances and any other information that the GM sees fit to provide. As stated earlier, it is important to remember that the Anointed isn’t there to order the other players around; instead he is there to make sure that the Compact is executed successfully at all costs. • Responsibility for successful completion of the Compact and the majority of contact with any and all superiors, employers, major allies, and Daemons falls squarely on the shoulders of the Anointed. It is up to him to keep any important NPCs apprised of the ongoing situation regarding the Compact, and he acts as the face of the group when it comes to negotiating and making new contacts within the auspices of the Compact.
 
-271
-
 <!-- page 273 -->
 
 Anything needed for the execution of the Compact that cannot or will not be provided by the signatories is the responsibility of the Anointed. Once a resource is pledged to the Compact, the Heretic who promised it is under strict obligation to deliver on his promise. Failure to provide the promised resource or a sufficient replacement results in the individual in question suffering –1 Infamy and gaining a general reputation among one’s peers and superiors as unreliable.
@@ -9667,8 +9143,6 @@ Slaanesh is the ultimate hedonist, and enjoys all pleasures great and small. Any
 #### BLASPHEMOUS CONSPIRACY
 
 Tzeentch watches over those Heretics who fashion themselves as agents of change, and will sanctify any acts that deal with conspiracy, revolution, social upheaval, forced mutation, or sorcery. Any Compact dedicated to the Lord of Change grants a temporary +5 to either the Intelligence or Willpower Bonus of all Heretics involved for the duration of the Compact.
-
-272
 
 ## Execution of a Compact O
 
@@ -9720,8 +9194,6 @@ At some point during the planning stages of the Compact, the Heretics come into 
 
 Someone, either a traitor in the Heretics’ organisation or a rival cell of Chaos adherents, has tipped off the Imperial authorities to the players’ plans. Imperial presence will be increased wherever the characters plan on going, they will be hounded by the Inquisition and the Adeptus Arbites (and perhaps even the Adeptus Astartes), and anything they declared as a target will be heavily guarded. The Heretics will need to quickly re-evaluate the situation, and not only deal with the increased difficulty of their endeavours, but also root out the source of the treachery and neutralise it.
 
-273
-
 <!-- page 275 -->
 
 ## Completing a Compact A
@@ -9743,8 +9215,6 @@ Infamy is the primary reward for completing Compacts, and the main motivation fo
 #### SECONDARY REWARDS
 
 Aside from Experience Points and Infamy, players have the opportunity to acquire many more tangible awards through the execution of a Compact. These rewards could be anything from a Daemon weapon or the favour or a Mechanicus forge full of technology to the pure geneseed of a loyalist Space Marine or the favour of a Daemon Prince. Like Experience and Infamy, any secondary rewards gained by the players are at the discretion of the Game Master, and should come about through involvement in the game and good roleplaying.
-
-274
 
 ## Balance in the Game
 
@@ -9775,8 +9245,6 @@ Outside of combat, Chaos Space Marines may seem better, because of their +5 bonu
 #### SINGLE TYPE WARBANDS
 
 A final option for the GMs and the players is to play BLACK CRUSADE entirely as Chaos Space Marines or human Disciples of Chaos. Though this limits the choices of the players, it also may allow for some very thematic games, such as an all-human warband infiltrating an Imperial hive and starting a cult, or a group of Traitor Legionnaires fighting on the front lines of the Jericho Reach.
-
-275
 
 <!-- page 277 -->
 
@@ -9811,8 +9279,6 @@ When making an Interaction Skill Test, there are a number of variables that dict
 When a player uses an Interaction Skill against a group, such as when commanding a ship’s crew or Traitor Legion warband, he resolves the test as described earlier with the disposition of the group set by the GM based on the group’s overall attitude toward the players. The player makes the Test as normal, and with one Degree of Success he affects a number of individuals in the group equal to his Fellowship Bonus. Note that certain Talents can increase the number of individual targets a player can affect.
 
 Difficulty Modifier Charm Command Deception Intimidate Easy +30 Infatuated Fanatical Gullible Terrified Routine +20 Affectionate Devoted Trusting Frightened Ordinary +10 Favourable Loyal Accepting Startled Challenging +0 Indifferent Indifferent Indifferent Indifferent Difficult -10 Disdainful Resentful Suspicious Brave Hard -20 Contemptuous Disloyal Sceptical Courageous Very Hard -30 Disgusted Mutinous Disbelieving Foolhardy
-
-276
 
 <!-- page 278 -->
 
@@ -9864,8 +9330,6 @@ The creature or character slumps helplessly to the ground where he can do nothin
 
 The character is so overcome with fear that his heart stops and he must make a Challenging (+0) Toughness Test. If he 171’+ succeeds on the test he falls catatonic for 1d5 hours and cannot be roused. If he fails the Toughness Test he dies.
 
-277
-
 <!-- page 279 -->
 
 #### FEAR GUIDELINES
@@ -9907,8 +9371,6 @@ Dark Magiks: The character is convinced that he is a powerful sorcerer. While th
 Self Improvement: The character is driven to constantly change and improve himself. His clothing, his speech, even his loyalties are in flux. He is forever scarring, branding, tattooing, or modifying his body through cybernetics or forced mutation. Due to his constant and rapid evolution, the character suffers –5 to all Interaction tests, as those around him are unsure who they deal with on a day to day basis.
 
 81–100
-
-278
 
 <!-- page 280 -->
 
@@ -9980,8 +9442,6 @@ Dead Inside: This character has seen things on the battlefield, unspeakable thin
 
 81–100
 
-279
-
 <!-- page 281 -->
 
 ## Using Black Crusade with other Games
@@ -10002,8 +9462,6 @@ DARK HERESY deals with the servants of the Inquisition, a common foe for the for
 
 The psychic powers rules presented in this book offer a different interpretation to the rules for psychic powers and sorcery found in DARK HERESY, and the differences between the two are considerable. Below are a number of notes and guidelines for transferring powers between the two systems. Psy Rating is Psy Rating, regardless of the system. Anything that increases a power threshold in DARK HERESY increases the difficulty of the Focus Power Test in BLACK CRUSADE. A rough guideline is that every 5 points of increase in threshold worsens the difficulty of the Focus Power Test by one step (so from Challenging to Difficult, or from Hard to Very Hard). Talents or other abilities that grant a bonus to Power Rolls (such as Discipline Focus) instead add to Focus Power Tests. Each +1 bonus to a Power Roll translates to a +5 to the Focus Power Test. To use the Psychic Strength listed here, simply determine whether a given psyker is Bound, Unbound or Daemonic (the matter should, in most cases, be fairly simple to determine) and use the rules here accordingly. Those wishing to convert material over from the DARK HERESY line will find that any of the psychic powers found there can be represented by taking a themed psychic discipline and its ancillary powers as appropriate psychic techniques centred on it. The Minor and Major Arcana in DISCIPLES OF THE DARK GODS and THE RADICAL’S HANDBOOK should, as Sorcery powers, all be considered Unaligned Psychic Powers in BLACK CRUSADE. • Untouchables: An Untouchable reduces the Psy Rating of any psyker (within 5 metres) by 5. All other rules for Untouchables are unchanged. • Sorcerers: The servants of Chaos have transcended such petty notions as the division between psychic power and sorcerous might; the techniques embodied by sorcery are covered by the normal Psychic Power rules in BLACK CRUSADE. Any DARK HERESY (or ROGUE TRADER) character with the Sorcery talent are treated as an Unbound Psyker of equivalent Psy Rating, with the Blasphemous Invocations talent. • Daemons and Warp Entities: Such creatures are far more commonly encountered in BLACK CRUSADE, and their natures are already accounted for by the psychic power rules. All creatures with the Daemonic or Stuff of Nightmares Trait are, naturally, considered to be Daemonic Psykers. As a final recommendation, any power converted from DARK HERESY to BLACK CRUSADE should, in the interests of scaling the effects properly, count any effect based on the psyker’s Willpower Bonus as being based on Psy Rating instead.
 
-280
-
 <!-- page 282 -->
 
 to a group of Heretics both because of their personal prowess and because of the resources they have at their disposal. In some cases, the blind fools who serve the Imperium dabble in the powers of the Ruinous Powers, believing that they can turn the tools of Chaos against it. The supplement THE RADICAL’S HANDBOOK details such individuals. More importantly, since a Radical in the Inquisition is often willing to use the tools of Chaos to fight Chaos, the goals of a Radical Inquisitor and a Chaos warband may be very similar, whether they be to obtain proscribed knowledge, summon fell powers, or defeat more Puritan forces of the Imperium. THE RADICAL’S HANDBOOK can prove to be a valuable collection of cults, proscribed knowledge, daemonic weapons, and so-forth. This is merely the tip of the iceberg, with other DARK HERESY supplements providing a range of other characters to encounter and overcome. The servants of the Imperium aside, the other major consideration when drawing upon DARK HERESY material is the setting. The Calixis Sector has long been a cesspit
@@ -10018,8 +9476,6 @@ Eliminating dangerous heretics is a common part of DARK HERESY campaigns, and BL
 
 BLACK CRUSADE characters technically start at zero Corruption, but this is simply done for ease of bookkeeping. In fact, their Corruption Track begins where the other 40,000 Roleplay Games’ end. So, when a character gains 100 Corruption Points in one of the other games, he can transfer over to BLACK CRUSADE. To transfer a character, use the following steps: • Reduce Corruption to 0, resetting to use the Black Crusade Corruption Track. This does not represent the character losing Corruption, simply starting afresh on the new Track. • Remove any Malignancies and Mutations. For every three Malignancies or Mutations removed (rounding up), generate one Gift of the Gods by rolling once on Table 9–1: Gifts of the Gods. • Insanity Points are no longer tracked and can be disregarded. Mental Disorders, however, can be maintained so long as they are thematic to the character in question. • Characteristics remain the same. Each character generates an Infamy Characteristic by rolling 1d5 and adding 19. This is the character’s new Infamy score. • The character keeps one Skill at the the Trained level, and one Talent for which he has the necessary pre-requisites, for every 1000 Experience the character possessed when he reached 100 Corruption Points. He discards all remaining Talents and Skills. If he possesses a Psy Rating, he keeps it, as well as up to three Psychic Powers he already possessed. • The character selects one Archetype. He does not gain the Skills, Talents, or Traits associated with that Archetype, but he does gain the Special Ability. A character may not select a Chaos Marine only Archetype unless his character was previously a Space Marine, and vise versa. Likewise, a character may not select the Psyker or Sorcerer Archetype unless he was already a character with Psy Rating, in which case he also maintains his current Psy Rating instead of adopting the one listed. The new character then proceeds as normal.
 
-281
-
 <!-- page 283 -->
 
 For those of a more radical bent, BLACK CRUSADE provides an assortment of blasphemous tools to turn against the Dark Gods and their servants—sorcerous powers, daemonic and warp-touched weaponry, and profane rituals can be found within this book, and can as easily be used by dabblers in the vile arts as the true chosen of Chaos. Finally, however, ambitious players and GMs can attempt to bring together a grand campaign, following the progression of a band of Acolytes as they become more and more Radical in nature. Eventually, they embrace the powers of Chaos, perhaps even unknowingly, and fall from grace to join the ranks of the damned. The key to running this campaign is Corruption. All of the Warhammer 40,000 games track the Corruption Points a character obtains, and except in some very rare circumstances, Corruption can only be gained, it cannot be lost. In DARK HERESY (as well as ROGUE TRADER and DEATHWATCH), once a character reaches 100 Corruption Points he is retired, lost to join the Disciples of the Dark Gods and effectively unplayable. However, when merging DARK HERESY and BLACK CRUSADE, his career may have just begun. See the “Transferring Characters” sidebar.
@@ -10027,8 +9483,6 @@ For those of a more radical bent, BLACK CRUSADE provides an assortment of blasph
 ## BRINGING ROGUE TRADER INTO BLACK CRUSADE
 
 ROGUE TRADER characters are swashbuckling explorers as much as anything else, but people who reach too far or delve too deeply can frequently encounter the influences of the Ruinous Powers. Warp-tainted cultures, and their dead remnants, can be found in the depths of the void, and the
-
-282
 
 servants of Chaos are as likely to see out their lore, their treasures and their wealth as those explorers driven by greed and ambition. ROGUE TRADER’s biggest difference from the other WARHAMMER 40,000 ROLEPLAY games is the presence of rules for ship-to-ship combat. The addition of these rules can add extensively to a BLACK CRUSADE game, granting powerful starships to savage and cruel Heretics and giving them the means to terrorise worlds and drown the stars themselves in blood. However, those who wage war amongst the stars may add the might of the Imperial Navy to the adversaries they may face. The Koronus Expanse is a vast and haunted realm, filled with renegades, traitors, monsters and the ruins of warpcursed civilisations. The slumbering power that can be found in the Expanse and the vulnerable colonies founded by the lackeys of the Emperor can both serve as a great incentive for Heretics to begin raiding and plundering the Koronus Expanse. What follows are a number of adventure seeds for BLACK CRUSADE groups adventuring within the Expanse: • The cursed world of Iniquity calls to the black hearts of those touched by Chaos, piercing the veil and whispering secrets to their souls. What horrors lie beneath this foul world remain unknown, in spite of the great numbers of reavers, renegades and pirates that have flocked there, but whatever it is, it has power… and power exists to be claimed by the strong and the cunning. • Port Wander, the last stronghold between the Koronus Expanse and the Calixis Sector, is a place filled with power struggles and squabbling factions. With traffic
 
@@ -10072,8 +9526,6 @@ DEATHWATCH characters are deadly combatants armed with the finest wargear, deadl
 
 Pistol Weapon Training, Basic Weapon Training, Heavy Weapon Training; individual Weapon Training talents in BLACK CRUSADE cover a different range of weapons than those in previous games.
 
-283
-
 <!-- page 285 -->
 
 Table 8–11: Trait Changes
@@ -10107,8 +9559,6 @@ worlds ripe for slaughter. Against so massive a force as a Crusade, the forces o
 #### GENERATE NPCS
 
 Another way to use BLACK CRUSADE is as a source book to generate the ultimate villains and nemesis for other Warhammer 40,000 Roleplay games. Using the Character Creation rules in Chapter 2, GMs can build villains that will challenge and defy their groups, villains they could not create using standard sourcebooks. If a GM wishes to make an especially unique and notable villain, he should be sure to use the Infamy rules, and probably give said villain some Gifts of the Gods from Chapter 9. He can even provide him with some of the unique psychic powers from Chapter 6.
-
-284
 
 in devotion to the warp rift that dominates the skies above. From time to time, the leaders of this legion of devotees summon new Champions of Chaos to perform some foul and seemingly pointless task as part of some grand and vile plan.
 
@@ -10178,13 +9628,9 @@ Some of the most common mechanical questions for integrating characters from dif
 
 with regard to BLACK CRUSADE, as many Skills, Talents, Traits and Weapon Qualities have changed in small but significant ways from the versions found in previous games. The remainder of this section covers in broad and simple terms some the biggest differences that may affect characters created from games other than BLACK CRUSADE. Playing the Game: Two significant elements of note are the inclusion of Infamy, and a change to the way Degrees of Success and Degrees of Failure are calculated. • Infamy represents the character’s reputation, the fear that accompanies his name, and the attention of the Chaos Gods. While Infamy is an appropriate characteristic for BLACK CRUSADE characters, it doesn’t as easily translate to the other, more Imperial-centric games, where characters instead have Fate Points, to represent the favour of the God-Emperor. In BLACK CRUSADE terms, characters not devoted to the Dark Gods have the Touched By the Fates trait, which grants them a number of Infamy Points, representing boons equivalent to Fate Points, luck, divine favour or other, similar advantages. If BLACK CRUSADE characters are used in other games, they should similarly be given the Touched by the Fates trait in place of their Infamy. • Degrees of Success and Failure in the previous games begin at 0, for succeeding or failing by less than 10, with a single degree for every 10 by which the test was passed or failed. BLACK CRUSADE instead begins at 1 degree for the most basic level of success, adding an additional degree for every 10 as above. The overall difference is of
 
-285
-
 <!-- page 287 -->
 
 one degree in either direction, and elements converted across from other games should be adjusted to account for this change. Skills: A number of skills present in previous games have been consolidated into a smaller number of broad skills in BLACK CRUSADE. In addition, the system for Skill Mastery has changed slightly, adding an additional level of mastery that didn’t exist prior to Black Crusade. Table 8–9: Skill Changes summarizes these changes. In addition, the Invocation skill has been removed. With regards to Skill Mastery, any character with a +20 in a given skill and the Talented talent for that skill should be considered to have at the Veteran Skill Rank in BLACK CRUSADE terms. Players should notice that, in turn, there is no longer a “Talented” Skill that provides +10 to a chosen Skill. Talents: A number of talents presented in previous games have been changed or renamed in BLACK CRUSADE, the main details of which have been summarised in Table 8–10: Talent Changes. In addition, a number of abilities that were previously talents have now been redefined as bionic implants augmented by Talents, though the effects have largely remained the same. Traits: A number of traits presented in previous games have been changed or renamed in BLACK CRUSADE, the main details of which have been summarised in Table 8–11: Trait Changes.
-
-286
 
 The change to Unnatural Characteristics is particularly significant when dealing with player characters, specifically Ascension-level DARK HERESY characters, all DEATHWATCH characters, and Xenos characters from ROGUE TRADER. The characteristic bonuses of all such characters should be recalculated when transferring them into BLACK CRUSADE. Weapon Qualities: A number of weapon qualities presented in previous games have been changed or renamed in BLACK CRUSADE, the main details of which have been summarised in Table 8–12: Weapon Quality Changes. In addition, the matter of Astartes and Legion equipment should be addressed; such items are not for the hands of mortals, and are essentially equivalent in background terms. For the purposes of compatibility, any item (especially weapons) denoted as being Legion or Astartes should function identically to its equivalent from the primary game – so a DEATHWATCH character in BLACK CRUSADE would use the rules for a Legion Bolter for his Astartes Bolter, while a Traitor Legionnaire in DEATHWATCH would use the rules for an Astartes Bolter when wielding his Legion Bolter.
 
@@ -10207,8 +9653,6 @@ he central theme of BLACK CRUSADE is the journey the Heretics tread as they prog
 –Algar the Blessed C
 
 orruption is a measure of the favour the Ruinous Powers have bestowed upon a character, or how steeped in the dark energies of the warp his soul has become. For characters in the DARK HERESY, ROGUE TRADER, and DEATHWATCH games, Corruption is a bad thing. Once they reach a certain threshold of it, their souls are lost and who they are is destroyed, leaving the campaign to answer a new calling steeped in Chaos. But BLACK CRUSADE characters know the truth of it, for they have already crossed that invisible line. Their eyes are open to the truth of the universe. Where the deluded Acolytes, Explorers, and Battle-Brothers who serve the weakling Imperium see corruption, those who tread the Path to Glory see favour, power, and opportunity. In effect, a BLACK CRUSADE character has already crossed the line so feared by mere mortals and is now master of his own destiny. He will rise or fall, gain eternal power or damnation, become a mindless Chaos Spawn,
-
-288
 
 or ascend to daemonhood, all by the power of his will, the strength of his arm, and the favour of the Ruinous Powers.
 
@@ -10254,8 +9698,6 @@ Killing a powerful foe (at least as dangerous as the PC) with poison, disease, o
 
 Slaying a powerful enemy (one at least as dangerous as the PC) using a psychic power is worth 1 Corruption Point. Killing a Champion of Chaos that is Aligned with Nurgle earns the character 1d5 Corruption Points and 2 Infamy. Seeding insanity and falsehood amongst the ranks of the foe with masterful deceptions earns the character between 1 and 3 Infamy depending on the deception (GM’s discretion).
 
-289
-
 <!-- page 291 -->
 
 #### EXCESSIVE INFAMY
@@ -10269,8 +9711,6 @@ Just as it is possible to gain power by furthering the fell ends of the Ruinous 
 #### FAILING THE CHAOS POWERS
 
 Characters that have embraced one of the Dark Gods gain many advantages by doing so, but they also run greater risks. Failing in the service of one of the four Chaos Powers results is a Failing resulting in the gain of Corruption Points, as detailed below. Aligned to Khorne: Being defeated in a one-on-one duel in close combat is a Failing that causes the character to gain 1 Corruption Point. Aligned to Slaanesh: Denying a desired excess or ignoring a unique chance to corrupt or desecrate a foe is a Failing that causes the character to gain 1 Corruption Point. Aligned to Nurgle: Failing a Characteristic Test resulting from a Critical Injury or passing out due to Fatigue is a Failing that causes the character to gain 1 Corruption Point. Aligned to Tzeentch: Being defeated by an enemy psyker or being incapacitated by psychic phenomena or Perils of the Warp is a Failing that causes the character to gain 1 Corruption Point.
-
-290
 
 ## Gifts of the Gods
 
@@ -10306,8 +9746,6 @@ Khorne: The character takes on the characteristics of a feral bull, his face elo
 
 D100 Roll Gift Received D100 Roll Gift Received 1-2 Addiction 51-52 Infernal Will 3-6 Animal Hybrid 53-54 Inside Out 7-9 Bestial 55-56 Pseudo-daemonhood 10-11 Blood Substitution 57-59 Intelligent Cyst 12-13 Blasted Senses 60-61 Warp-Eater 14-16 Winged 62-63 Limb Loss 17 Blessed Fits 64-67 Magnificent Horns 18-19 Steel-hearted 68-69 Warped Appearance 20-21 Boneless 70 Mechanoid 22-23 Burning Body 71 Nerveless Ennui 24-26 Chaos Organ 72-73 Pervasive Miasma 27 Cyclops 74-75 Projectile Attack 28-30 Darksoul 76-77 Grossly Fat 31 Dimensional Instability 78 Slayer Limb 32-33 Emaciated 79-80 Strange Voice 34-35 Eye of Chaos 81-84 Additional Limb 36-37 Eye-stalks 85-86 Strange Walk 38-39 Centauroid 87-89 Tail 40-42 Featureless Face 90-94 Tentacle 43-45 Illusion of Normalcy 95 Vampiric Addiction 46 Flaming Skull 96-97 Warp-touched 47-48 Headless 98-99 Warpsight 49-50 Icon of Blasphemy 100 Wreathed in Chaos
 
-291
-
 <!-- page 293 -->
 
 #### BESTIAL
@@ -10340,8 +9778,6 @@ The character’s body is wreathed in empyreal flames. While his own body is una
 
 It is possible, indeed quite likely, that PCs will be bestowed with mutations they would rather not have. In some ways this is the price of walking the path to glory, but particular combinations of mutations might really inconvenience a character, while others might simply run counter to the vision the player had for how he wanted his character to develop. The GM is responsible for keeping his players entertained and engaged, and may have to take this into account as the campaign progresses. So, what to do if a player is truly unhappy with the mutations his character has received? Here are a couple of suggestions. Firstly, the character could petition the Ruinous Powers to rid him of some curse they have sent down upon him. This should take the form of a ritual of some sort, perhaps with the character trading something of value to him or performing some deed in the name of the Dark Gods. An Infamy test would be appropriate, modified according to how convincing the player’s case is and by whatever offerings he has made. Of course, failing the test might result gaining additional Corruption as a Failing; the Ruinous Powers have taken exception to the character’s presumption and ingratitude. Another solution is to allow Gifts of the Gods attained later in the campaign to replace mutations gained earlier on. Thus, a player whose character has gained a less than desirable mutation can find some solace in the fact that it may be overcome later on, and he can work towards doing so. In fact, this should result in a far more engaging gaming experience as the character’s long-term goals evolve over the course of the campaign.
 
-292
-
 <!-- page 294 -->
 
 make it all but impossible for the character to hide in any way (as is appropriate for a champion of the Lord of Battles!). Slaanesh: Slaanesh has gifted the character with a wreath of invisible flames. They will not betray the character’s presence, and unless an enemy is forewarned or has a special ability, he will not know of them until it is too late. In addition, the flames no longer count as a light source. Nurgle: Corpse-gas flames release a choking scent. Instead of their normal effects, all living creatures in melee with the Heretic must pass an Ordinary (+10) Toughness Test or take 1d5 Toughness Damage. Tzeentch: Writhing multi-hued flames scar the soul as well as the body. In addition to the regular effects, enemies who take Damage from this ability also receive 1 Corruption Point.
@@ -10364,8 +9800,6 @@ The character has been cursed by the fickle will of Chaos. In return for one of 
 
 The character radiates the power of the warp and his soul glows darkly with the blessings of the Ruinous Powers. His eyes flicker with the lambent energies of the warp and the air chills with his passing. The character gains the Fear 1 (Disturbing) Trait or, if he already causes Fear, increases the level by +1, up to a maximum of 4 (Terrifying).
 
-293
-
 <!-- page 295 -->
 
 Khorne: Enemy warriors know that they are facing a champion of the Lord of Battles himself, and tremble in fear. Enemy warriors (Imperial Guardsmen, planetary defence force troops, Space Marines, etc.) count the character’s Fear rating as one level higher. Slaanesh: The character strikes especial terror into the hearts of those who worship the False Emperor of Mankind, for they know that no extreme of sacrilege is beyond him. Enemies such as Adepta Sororitas, Inquisitors, and members of the Ecclesiarchy count the character’s Fear rating as one level higher. Nurgle: The character is especially horrifying to those who consider themselves lost or abandoned. When facing renegades, lost colonists, or anyone else beyond the Imperium’s boundaries, the character’s Fear rating is counted as one level higher. Tzeentch: Enemy psykers find the character especially disturbing, instinctively knowing that they are in the presence of a servant of the Architect of Fate. Enemies with psychic powers count the character’s Fear rating as one level higher.
@@ -10381,8 +9815,6 @@ The character’s frame withers until he is all but skeletal and he becomes weak
 #### EYE OF CHAOS
 
 If the eyes are the window to the soul, then what gazes out from behind the character’s gaze is something far from mortal. His fell gaze is imbued with the weirdling light of the empyrean, and to fall under it is to have one’s soul desiccated as if looking into the warp itself.
-
-294
 
 The character gains the Psyniscience Skill or, if he already possesses the Skill, advances it by +10. Khorne: The rage of the Blood God himself radiates from the champion’s eyes. The character gains the Intimidation Skill or, if he already possesses the Skill, advances it by +10. Slaanesh: The character sees into the soul of his victim, recognising lies and deceit. The character gains the Interrogation Skill, or, if he already possesses the Skill, advances it by +10. Nurgle: Nurgle promises deliverance from pain and suffering. The character gains the Charm Skill, or, if he already possesses the Skill, advances it by +10. Tzeentch: The character’s eyes shine with the multihued gaze of the Lord of Lies. The character gains the Deceive Skill, or, if he already possesses the Skill, advances it by +10.
 
@@ -10430,8 +9862,6 @@ Occasionally, the dark things that lurk within the warp cause a man’s innards 
 
 A new, cyst-like organ grows inside the character’s body, developing a mind and will of its own. Periodically, the cyst attempts to gain control of the character’s body and, when it does so, it pursues its own ends, which may be entirely different from those of the character.
 
-295
-
 <!-- page 297 -->
 
 The cyst gains brief control whenever the host’s concentration slips. Should the character ever fail an Interaction Skill Test, he fails it by two additional Degrees of Failure, as the Cyst momentarily causes him to do or say something contrary to his interests.
@@ -10451,8 +9881,6 @@ The recipient’s body is fused with the machine, his bone replaced with metal a
 #### NERVELESS ENNUI
 
 The character is incapable of feeling physical stimuli, caring for neither the kiss of lips nor the caress of the blade. The character’s physical senses are so dulled that he feels little in the way of pain. The character ignores the –10 penalty when suffering Fatigue. However, any Awareness Tests based on sensing by touch are counted as one level of difficulty harder.
-
-296
 
 Khorne: Whenever the character suffers Critical Damage (after reduction for Armour and Toughness) reduce the amount by his Corruption Bonus (to a minimum of 1). Slaanesh: The character may reroll any failed attempts to resist the effects of torture or seduction based on the application of physical stimuli. Nurgle: The character’s resistance is heightened even more. He must suffer a number of levels of Fatigue equal to 2 + his Toughness Bonus before he is knocked unconscious. Tzeentch: While the character’s physical senses are dulled, his supernatural ones are greatly heightened. He adds +20 to the result of all Psyniscience Skill Tests.
 
@@ -10494,8 +9922,6 @@ Any number of afflictions could result in the character suffering from a strange
 
 The powers of the warp have granted the character the gift of an impressive tail. More than a mere status symbol, the tail makes a formidable weapon too. The character gains an additional attack, made using the tail and counting as a normal, unarmed attack. Khorne: The gift takes the form of a scorpion’s tail and has the Toxic Quality. Slaanesh: The tail takes the form of a writhing, darting tentacle, and attacks made with it add +20 to the character’s Weapon Skill.
 
-297
-
 <!-- page 299 -->
 
 Nurgle: The tail resembles the gristly abdomen of a huge fly, the tip of which seeps a noxious gruel of vile liquid. The effect is to reduce the Initiative of all enemies within 20 metres by 20. Tzeentch: The tail is prehensile and dextrous, and may be used to carry and operate a weapon, just like a normal arm.
@@ -10511,8 +9937,6 @@ The character is infused with a burning desire to partake of a particular substa
 #### WARP-EATER
 
 Physical sustenance tastes as ashes to the character and, instead of imbibing normal food and drink, he must derive nourishment from the infinite fount of the warp. Doing so carries certain risks, however. The character need never eat or drink, and so may survive for extended periods while others wither away and die. However, once per month he must take a Challenging (+0) Toughness Test. If he fails, he gains 1d5+1 Corruption as if from a Failing. Khorne: Followers of Khorne may assuage their warp hunger by slaying the foes of the Blood God. For every foe slain throughout the month, the character gains a +5 bonus to the Toughness Test. Slaanesh: Those who serve the Dark Prince of Chaos may slake their thirst through acts of blasphemy and excess. For every such deed committed, the character gains a +10 bonus to the Toughness Test. Nurgle: By gifting mortals with the delights of Nurgle, the character may keep his hunger at bay. For every victim he infects with disease, or kills with an attack with the Toxic Quality, the character gains a +5 bonus to the Toughness Test. Tzeentch: To the followers of the Great Schemer, lies and deceit are more delicious than the finest wine. For every lie
-
-298
 
 of consequence told to further one’s own goals, the character gains a +10 bonus to the Toughness Test.
 
@@ -10584,8 +10008,6 @@ The character is gifted with one of the most cherished blessings a servants of t
 
 The visage of the Dark Prince of Chaos is, to most mere mortals at least, both utterly horrifying and achingly beautiful to behold. Neither male nor female, human nor alien, it transfixes the soul and obliterates all other desires. Having looked upon such a face, all others are mere empty husks. The character’s face assumes the merest fraction of Slaanesh’s countenance and all who look upon him are utterly enslaved by his dark allure. The character gains the Fear 2 (Frightening) Trait (or increases his Fear Rating by +1 to a maximum of 4 if he already has it) plus the Peer (Mortal Followers of Slaanesh) Talent.
 
-299
-
 <!-- page 301 -->
 
 #### HERMAPHRODITE
@@ -10605,8 +10027,6 @@ Table 9-5: Rewards of Slaanesh
 D100 Roll Reward Received
 
 01-16 Daemonic Name 17-32 Daemon Weapon 33-48 Face of Slaanesh 49-64 Hermaphrodite 65-84 Mark of Slaanesh 85-100 One Thousand and One Senses
-
-300
 
 #### MUTATIONS AND TIME
 
@@ -10658,8 +10078,6 @@ Few indeed are the warriors who gain any notice from the Lord of Battles, but th
 
 A brass collar, cruelly spiked and engraved with the sigils of the Blood God, materialises around the character’s neck. Forged in Khorne’s weapons-foundries, it may never be removed, but its blessings will protect the recipient from enemy sorcerers. This gift works in the same manner as the Blood God’s Contempt Talent (see page 120), except no Willpower Test is required to resist psychic powers.
 
-301
-
 <!-- page 303 -->
 
 #### DAEMONIC NAME
@@ -10685,8 +10103,6 @@ One of the character’s hands swells to two or three times its former size and 
 Table 9-7: Rewards of Khorne
 
 D100 Roll Reward Received 01-12 Collar of Khorne 13-24 Daemonic Name 25-36 Daemon Weapon 37-48 Face of Khorne 49-60 Flesh-Fused Weapon 61-72 Hand of Khorne 73-88 Mark of Khorne 89-100 Purity of Aggression
-
-302
 
 Attacks made with the Hand of Khorne do not count as Unarmed and deal 2d10 plus Strength Bonus Damage with a Penetration of 8. (see page 243).
 
@@ -10748,8 +10164,6 @@ Table 9-8: Rewards of Tzeentch
 
 D100 Roll Reward Received 01-11 Changing of the Ways 12-22 Daemonic Name 23-33 Daemon Weapon 34-44 Ecstatic Duplication 45-55 Face of Tzeentch 56-66 Flaming Arm 67-78 Mark of Tzeentch 79-89 Massive Intellect 90-100 Warpsmith
 
-303
-
 <!-- page 305 -->
 
 ## Infamy
@@ -10767,8 +10181,6 @@ Infamy can be gained in several ways, and gaining Infamy is one of the principle
 #### PURCHASE AS AN ADVANCE
 
 The first way to gain Infamy is the most typical for Characteristics. Heretics can spend experience points to purchase advancements in Infamy (see page 77). This follows all the rules for purchasing Characteristic advancements, with two differences. The first is that Infamy has a single experience
-
-304
 
 point cost for each +5 advancement purchase, which is more expensive than most Characteristic advancement costs. The cost to purchase +5 Infamy is always 500 experience. In addition, so long as a character’s Infamy is 40 or higher, the character cannot purchase Infamy via experience points. The second difference is there is no limit to the number of times one may purchase an Infamy advancement (so long as his Infamy is below 40). This represents a Heretic gaining Infamy (renown and reputation) through his actions, he is literally leveraging his experiences to gain fame. This is the easiest way to gain Infamy, but it’s also the most expensive. A Heretic who spends all his experience to gain Infamy may find himself without other Skills.
 
@@ -10840,8 +10252,6 @@ The Heretic may not spend Infamy Points to recover from being Stunned.
 
 The Heretic may not spend Infamy Points to gain a +10 bonus to a Characteristic Test.
 
-305
-
 <!-- page 307 -->
 
 is available based on their location. Essentially, certain locations are less likely to have certain items than other locations—a world of feudal tribes is unlikely to have lasguns and plasma weapons may be completely unheard of, while a corrupted Forge run by a Dark Mechanicus Magos may provide such tech-relics with ease. The second step is to make the Test to acquire the item. The Infamy Test is modified based on the rarity of the item, the craftsmanship of the item, and the number of items the Heretic wishes. The following examines both of these steps in detail.
@@ -10853,8 +10263,6 @@ Before obtaining an item or service, the Heretic must determine if the item or s
 #### Acquisition Test
 
 To obtain the item or service, the Heretic makes an Infamy Test. The difficulty of the Test is modified by four factors, and all modifiers (positive and negative) should be included before the Test is made. The four factors are as follows: • The Availability Rating of the item or service. • The quantity of the item(s) or service(s). • The Craftsmanship of the item or service. • The rarity modifiers based on the current location. • Each of these modifiers can be found on Table 9-11 Infamy Test Modifiers. Once all modifiers have been determined, the Heretic makes the modified Infamy Test. If he succeeds, he obtains the item or service. If he fails, he does not. He may not try to obtain that item or service again unless his circumstances change—i.e., his Infamy increases, he travels to a different location, or he accomplishes something in game that would make obtaining the item or service he was looking for more likely. If the total modifiers add up to more than 100, the Heretic obtains the item without having to roll. Clearly, such a trivial item is almost beneath such a powerful individual’s notice. However, if the total modifiers add up to less than 0, then the item is completely unavailable and the Heretic may not roll for it at all. Players and GMs should both note, however, that these are simply the bare mechanics for obtaining items and services. In the course of playing BLACK CRUSADE, this process should never be as simple (and frankly, boring) as a series of dice rolls. Instead, the GM and player should collaborate to narrate the process. At its core, Acquisition Tests are a Heretic using his reputation to obtain what he wants. Therefore, one of the first things the GM should consider is where and whom this item might be
-
-306
 
 Table 9-11 Acquisition Test Modifiers
 
@@ -10916,8 +10324,6 @@ Supreme Commander of a Black Crusade 130-139 into Imperial space.
 
 A powerful and near-immortal agent of a 140-149 Dark God such as Kharne the Betrayer. 150+ Abbadon the Despoiler
 
-307
-
 <!-- page 309 -->
 
 #### TRADE
@@ -10942,8 +10348,6 @@ Penalty equal to Availability of equipment +10. Hiring a thug as hired muscle. U
 
 Having damaged equipment repaired.
 
-308
-
 <!-- page 310 -->
 
 THE HATED IMPERIUM • THE SCREAMING VORTEX • THE GLOAMING WORLDS • THE INNER RING • THE LOWER VORTEX • INHABITANTS OF THE VORTEX
@@ -10957,8 +10361,6 @@ THE HATED IMPERIUM • THE SCREAMING VORTEX • THE GLOAMING WORLDS • THE INNE
 —Warmaster Horus. G
 
 ames of BLACK CRUSADE take place not in a single locale, but in several, depending upon the type of campaign the Games Master and the players are looking for. In essence, the type of game the group wants to pursue determines which setting is used, but of course games can change setting, and therefore tone, as a campaign progresses. The core location for the BLACK CRUSADE game is the interior of the vast warp storm known as the Screaming Vortex. Here, reality and the beyond merge together and the characters interact with gods and daemons. They fight for power and glory, seeking to impose their will upon their surroundings and to gain dominance over their rivals. The Screaming Vortex has a host of shattered empires and squabbling warlords, each attempting to dominate their rivals in short-sighted struggle. Though there are powerful individuals at work within the Vortex, they have not yet emerged from the shadows to take control. Some are waiting to see if a rival might emerge, while others still work to amass power. Whatever the reason, however, this leaves a power
-
-310
 
 vacuum within the Vortex. This, combined with the churning warp currents that surround the edges of the Vortex, are what keeps those within isolated and unnoticed from the galaxy at large. However, were someone able to unite the scattered forces within the Vortex, forging them into a cohesive fighting force, then they would have a force to be reckoned with. A force worthy of being called a Black Crusade. Heretics in BLACK CRUSADE find themselves working amongst these scattered warlords and shattered worlds. Though they have few resources beyond their own ambition, they stand as good a chance as any other in rising to the heady heights of power within the Vortex—and then using that power to realise their ultimate ambitions in the greater galaxy beyond. Outside of the Screaming Vortex is to be found three other settings, each of which are described in brief later on in this chapter, and in great detail in their own, dedicated line of rule books (more on this in the sidebar on page 311). The Calixis Sector is a region of space rigidly controlled by the Imperium, yet seething with conspiracy and heresy. Whether infiltrating the courts of noble houses or rallying an army of disaffected mutant slave labourers, the player characters will be opposed by the agents of the Imperial Inquisition, and may even be confronted with one of the mighty Inquisitor Lords of the Ordo Malleus. Beyond the Calixis Sector lies the Koronus Expanse, a region only recently opened up to exploration. As such, the Imperium holds no more power here than can be imposed by lance and broadside, and numerous petty empires and pirate kingdoms exist in the vastness beyond the Koronus Passage. However, other powers haunt the Expanse and countless dark secrets await discovery. Campaigns set in the Koronus Expanse see the player characters seeking out forbidden relics with the
 
@@ -10990,8 +10392,6 @@ The deluded servants of the Emperor segregate and categorise themselves based on
 
 Largest by far of all the institutions is the Administratum, a galaxyspanning order of scribes, assessors, archivists, and administrators who seek, in their hubris, to impose order on the anarchic workings of the Imperium. Their task is an utterly impossible one, for the systems built up over ten thousand years and more teeter on the brink of total failure. The entire administration is rotting away from its hollow innards, countless millions of scribes engaged in entirely pointless tasks for their entire lives. Tithe assessors greedily collate the punitive charges they will levy for tithes unpaid for centuries, ignorant or uncaring of the fact that the worlds from which such demands are made have long ago fallen to invasion, rebellion, or decay. Bloodlines of archivists spend generations hunting down long lost documents, simply to complete an index that no one will ever have any reason to consult. Strategic-prognosticators pronounce what resources a given region will require in decades or centuries to come, and entire armies are raised to garrison fortress-cities long ago reduced to rubble. All such endeavours are pursued because they always
 
-311
-
 <!-- page 313 -->
 
 have been, and to consider otherwise is heresy of the very worst kind. The Administratum seeks order, but those who walk the path to glory know that only in Chaos is freedom truly found.
@@ -11003,8 +10403,6 @@ Like many of the Imperium’s institutions, the Adeptus Astra Telepathica is vit
 #### THE ADEPTUS ARBITES
 
 The Adeptus Arbites represents the face of Imperial justice upon countless worlds, the black-armoured “Judges” responsible for enforcing the tyranny that is the Pax Imperium. While planetary laws are the responsibility of local Enforcers, the Judges seek out heresy and rebellion, their spy-lens studded Precinct-Fortresses a hated symbol of oppression and often the first target of an uprising. These bastions of despotism are charged with standing long enough for an Astropathic plea for aid to be transmitted in
-
-312
 
 the event of invasion or uprising, and so are often high priority targets of those seeking power of their own.
 
@@ -11045,8 +10443,6 @@ The Navigator Houses of the Navis Nobilite are a race apart from the bulk of hum
 #### ROGUE TRADER HOUSES
 
 For the vast majority of the Imperium, life is ceaseless toil and death the only release. Most labour every waking hour and many are forced to sleep beneath, or within a stone’s throw, of the workstation they will attend for their entire lives. Many men never see beyond the labour hall in which they live and work, and the notion of leisure is entirely anathema. Those born into the Rogue Trader Houses are one of the few exceptions to this rule, for they represent an ultra-privileged class of explorers and merchant princes who, uniquely, are granted the right of conquest of worlds beyond the Imperium’s control. Rogue Traders are often scoundrels or merciless warlords, their official Warrant of Trade granting them writ to deal with long lost human worlds and newly contacted xenos species however they see fit.
-
-313
 
 <!-- page 315 -->
 
@@ -11108,8 +10504,6 @@ G A R O N N E B U L A
 
 Imperial World Inquisition Stronghold Space Marine Homeworld Cardinal World
 
-314
-
 <!-- page 316 -->
 
 Dimmamar
@@ -11162,8 +10556,6 @@ Gryphone IV
 
 Imperial Navy Imperial Guard Forge World Renegade World Daemon World
 
-315
-
 <!-- page 317 -->
 
 While beyond the power of the Imperium, Rogue Traders are, quite literally, a law unto themselves, and many have difficulty acquiescing to the rule of the Adeptus Terra when they return to Imperial space. Through contact with strange cultures and alien empires, many Rogue Traders have a unique perspective on the universe, and many harbour doctrines they dare not speak of with outsiders. Many are epicureans and dilettantes of exquisitely refined tastes, having seen and experienced things out in the trackless void that very few others ever will. Through contact with the dark things that lurk in the black void, Chaos often creeps into a Rogue Trader’s heart, who may believe themselves able to wield its power without paying the price. They are wrong, but few realise it before their soul is lost.
@@ -11179,8 +10571,6 @@ Few are the enemies of the Imperium who gain such renown and infamy that they ea
 —Lord Ingus Fell, Bringer of Decay. T
 
 he Imperium represents a vast swathe of space, all of it claimed by mankind in the name of its withered corpse-god, but in truth, only an infinitesimal fraction of systems are controlled, let alone settled, by the Imperium or even by humans. Since mankind first set out to dominate the stars, he has claimed small clusters of systems, and around these stable warp routes have been charted, so that each cluster is as a chain of islands in the midst of a vast ocean. The million or so worlds directly controlled by the Imperium are, therefore, to be found in fairly dense groupings called sectors, and the gulfs between each is known as Wilderness Space. Even amongst the two hundred or so settled worlds within the average sector, space is a deeply horrifying place and most of the Emperor’s subjects turn their faces away from the dark night sky for fear of what horrors may descend to consume them body and soul.
-
-316
 
 The Calixis Sector is one such conglomeration of worlds cleaving to one another for warmth in the frozen depths of the void. A relatively young sector, Calixis was founded a little over a millennia ago by the Lord Militant Angevin, a celebrated Warmaster who conquered vast swathes of what was previously known as the Calyx Expanse in the name of the Imperium. Calixis is located far from the Imperium’s centres of power, out towards the halo zones of the galactic north. Like so many other sectors, it is vulnerable to attack from both within and without, but unlike the older sectors nearer to the Terran Marches and other heartlands, it does not have innumerable armies or fleets to call upon, nor are its worlds the fortified bastions of regions such as the Cadian Gate. Calixis is comprised of over two hundred worlds, ranging in character from little more than frontier colonies to teeming hive worlds with populations in the billions. The sector is host to lethal Death Worlds on which every native life form is determined to consume any invader and the polluted, ironclad Forge Worlds of the Adeptus Mechanicus. Planetary populations exist in a staggering range of circumstances; some are feral barbarians capable of constructing no tools more advanced than sharp sticks, while some live out their entire lives in the artificial gravity of orbital space stations the size of cities. The capital of the sector is the hive world of Scintilla, its rulers meeting at the so-called Lucid Palace. Along with the war torn world of Iocanthos and the hellish mining world of Sepheris Secundus, Scintilla completes the triumvirate of worlds upon which the sector’s fortunes are founded. Though a warzone over which the armies of numerous petty warlords continuously clash, Iocanthos
 
@@ -11202,8 +10592,6 @@ While the conclave seeks to battle the myriad foes that assail the Calixis Secto
 
 The Calixis Sector appears to those with the perspective to perceive such things to be seething with cult activity, each of its worlds tainted with countless heretical and blasphemous bodies. Some point to the spectral haunting of the Tyrant Star as the cause of this endemic corruption, while others have come to believe that the star might represent some form of stellar executioner drawn to the concentration of sin and ready to enact the final judgement upon the guilty. Some suspect that the entire region has always been tainted, even before it was settled by mankind. They hold that Lord Militant Angevin fought long and bitter wars against an empire of debased aliens whose name has been struck from all records and that some taint of them remains to poison the soul of man. Of late, those who tread the path to glory have begun to flock to the spinward marches of the sector, drawn there by a new war that, if allowed to do so, might one day engulf the entire sub-sector. Warp-worshipping cults and heretic warbands are mustering on the verges, and some even claim to have sighted the Tyrant Star, its ghostly black halo shimmering in the void. Most of those who tread the path to glory are to be found operating within the existing structure of the Calixis Sector’s institutions. They exist at every level, from the Inquisitor who has strayed too far into heretical doctrine to the data-loom operator who harbours a murderous hatred for the overseer who denies him an hour away from his workstation to attend a loved one’s funeral. A lay-tech denied access to the inner workings of the machine he operates may turn to the Logicians, an outcast splinter of the Cult Mechanicus, for knowledge otherwise forbidden to him. Idle nobles the sector over collect illicit xenos curios, any one of which might harbour some taint that poisons the soul and leads to damnation. Those born bearing the mark of the mutant might not have been created inherently evil, but many experience such brutal oppression that the Ruinous Powers offer the only means of survival in the galaxy of bloodshed and hardship. Nowhere within the Calixis Sector is beyond the reach of the Ruinous Powers, from the sanctums of the Abbey of the Dawn on Iocanthos to the secret cloisters of the daemonhunting Inquisitors of the Ordo Malleus. No planetary governor is immune to the whispers of daemons that haunt him by night, promising undreamed-of power in return for just a few “favours.” No Judge enforcing the Emperor’s laws on the cruel streets of the hive bottom is so zealous as to be able to ignore the desire to simply burn the entire city down, purging the guilty and the innocent at once. Chaos is everywhere, but a thought and a promise away, ever ready to consume the souls of the weak and empower those of the strong beyond mortal imagining.
 
-317
-
 <!-- page 319 -->
 
 ## The Koronus Expanse
@@ -11213,8 +10601,6 @@ The Calixis Sector appears to those with the perspective to perceive such things
 – Duke Lassarack Hass, reaver-seer of the outer Expanse. W
 
 ith each sector in the Imperium representing little more than a cluster of settled worlds adrift and all but alone in the vast depths of the void, the majority of the galaxy is uncharted and unexplored. The star charts refer to those regions not directly controlled by the Imperium as “Wilderness Space,” and such places are the subject of numerous voidfarers tales. Some are said to be haunted by the ghosts of long dead xenos species, others to be in thrall to dark alien empires. Many are no doubt strewn with human worlds colonised in lost ages and long since fallen to savagery. Most Wilderness Space zones are entirely uncharted, while some are slowly opening up to exploration, some previously legendary warp routes having been discovered or forged. Such regions form the ragged frontiers of the Imperium, where humanity vies with the xenos, the outcast, and worse for control of the stars. The laws of the Imperium do not apply in such places, except where they can be imposed by force of arms or force of will. To the galactic northeast of the Calixis Sector lies such a region. Beset by the awe-inspiring Great Warp Storms, the area has been the subject of voidfarers myth and legend for millennia, since before the Calixis Sector was founded, in fact. Many have attempted to penetrate its mysteries over the years, following after whispered prophecies of a region of riches undreamed of tantalisingly close on the far side of the storms. Tales abound of “golden shores”—worlds where the treasures of long dead civilisations lay scattered all about just waiting to be gathered up by those with the wit and the courage to seek them out. For centuries, the region beyond the Great Warp Storms was written off by many as a dream never to be fulfilled. Yet, despite the risks, there were ever those insane enough to attempt the voyage. Eventually, the Rogue Trader Purity Lathimon broke through the storms into the expanse beyond. The warp passage she discovered became known as the Koronus Passage, or “the Maw,” and the region beyond the “Koronus Expanse.” A flood of explorers followed in her wake. Many perished, their souls cast adrift in the ethereal currents of the Great Warp Storms. Cautious explorers established a number of waypoints along its length, the “Stations of Passage” that formed a string of stepping-stones through the raging tides. In time, Navigators serving the great Rogue Trader Houses learned something of the capricious nature of the Maw and plotted routes through it that could be made in a handful of warp jumps, or even a single, well-plotted leap. At the Calixis Sector end of the Maw is Port Wander, a void station that represents the last bastion of Imperial rule before the traveller passes beyond the Imperium and into the lawless reaches beyond. Having made the perilous run through the Maw, the next stop is the void colony of Footfall. This vast space
-
-318
 
 station is a conglomeration of structures and a den of recidivism and anarchy where the laws of the Imperium do not apply. At Footfall, aliens who would be shot on sight on most Imperial worlds coexist with cold traders, mercenaries, slavers, and pirates. An Inquisitor might hold no more power there than a beggar and the only rules that apply are favour and firepower. With the charting of the Maw and the establishment of Footfall, the Koronus Expanse was opened up for exploitation, yet for every treasure it yields a thousand lives are sacrificed upon the altar of hubris and ambition. The systems closest to Footfall are relatively well charted, yet the further one travels from the Maw the less trustworthy the charts become. No one has ever charted the full extent of the Koronus Expanse. The furthest systems exist as little more than names and associated legends, and beyond these lie the Rifts of Hecaton. What might lie within and beyond the rifts is a mystery for a future age, for far less than a tenth part of the Koronus Expanse itself has yet been charted.
 
@@ -11242,8 +10628,6 @@ The common factor linking the Calixis Sector, the Koronus Expanse, and the Jeric
 
 While the existence of the Jericho-Maw Warp Gate is known only to a select few within the upper echelons of the Imperium’s ruling institutions, other secrets yet await within the churning passage. One such place is the legendary 13th Station of Passage, a location within the Maw known only to those who walk the path to glory. Who discovered it remains a mystery, though surely it must have been some mad renegade Navigator or perhaps a warp-lorn Rogue Trader whose soul he had sold in return for such terrible knowledge. Some link the discovery to both the Haarlock and the Winterscale lines, though no solid evidence exists for either assertion. The exact location of the station is unknowable to non-sorcerers, for it takes the form of an empty region in the void several hundred kilometres in diameter. Over the centuries, this empty space has come to be orbited by a dark halo of debris, countless frozen corpses from sacrifices dedicated to the Ruinous Powers. The 13th Station of Passage represents a point of confluence, where the raging tides of the Maw and the tendrils of the Screaming Vortex meet. It is, in effect, a branch of the Koronus Passage, and the only route into and out of the Screaming Vortex its denizens routinely utilise (though there are certainly others). Other routes are too dangerous for most, and the 13th Station of Passage is only attempted after due obeisance and sacrifice has been made, as is born witness by the halo of twisted, bloodless corpses slowly orbiting it. In fact, so dense is the cloud of offerings that vessels moving into the confluence to make warp jumps must push through it while the frozen bodies thud against the outer hull. Via the 13th Station of Passage, the denizens of the Screaming Vortex can access both the Calixis Sector and the Koronus Expanse. Furthermore, they can, if they are extremely cautious, pass through the Jericho-Maw Warp Gate, though most prefer secreting themselves on Imperial transports to sneak through the powerful Navy blockade.
 
-319
-
 <!-- page 321 -->
 
 Mechanicus and the Ordo Xenos. What is known of the Rak’Gol is that they appear to have some connection with the Yu’Vath, for they seek out and capture signs of the Yu’Vath wherever they may be found. Perhaps they are seeking to uncover long lost Yu’Vath weapons, or perhaps they share something of their dark, warp-worshipping character. Perhaps Chaos has touched the hearts of the Rak’Gol, and in their own way they are serving the Ruinous Powers as surely as any Traitor Legionnaire.
@@ -11251,8 +10635,6 @@ Mechanicus and the Ordo Xenos. What is known of the Rak’Gol is that they appea
 #### CHAOS AND THE KORONUS EXPANSE
 
 The Koronus Expanse is the hunting ground of many enemies of the Imperium, from the barbarous Orks to bitter Imperial exiles, but greatest of these voidfaring predators are the Chaos Reavers. Pirates and slavers pledged to the glory of the Dark Gods, Chaos Reavers prowl the warp routes, eager for the blood of the foolish and the unwary. Agile and well-armed reaver vessels wait in ambush amongst the outer clouds of those systems that draw explorers, pouncing savagely before the prey can react. The reavers cripple their targets in short order and board them before repelling crews can be mustered. Once on board, the reavers unleash an orgy of bloodshed as they slaughter all resistance, working their way towards the bridge and the final confrontation with the vessel’s master and his guards. Having gained control of the ship, the reavers put it and its crew to a range of uses. Useful vessels are captured as prizes and converted to pirate ships, while the best the captured crew can hope for is a quick death. Most are enslaved, to be sold into a cruel life of misery to one of the petty empires to be found in the expanse. Others are slaughtered in the name of the Ruinous Powers, or forced to serve in the pirate hordes, or press-ganged as crew. Many different reaver groups prowl the Expanse. One such group are the damned hosts of Iniquity, under the control of Karrad Vall, the Faceless Lord. These debased brigands have, as their home, a world many believe to host beneath its blasted surface something utterly malign and born of the warp. It is not only in the hearts of hunters and reavers that the touch of the Ruinous Powers is to be found in the Koronus Expanse, for like many regions of its type, the area is host to countless worlds settled countless millennia ago and subsequently lost to humanity. Such worlds are entirely ignorant of the greater galaxy, their ancestors having lost contact with mankind long before the birth of the Emperor and the rise of the Imperium. Yet, Chaos lurks in the hearts of men despite the specifics of their existence, and even the most isolated colonist is not deaf to its whispers. Indeed, the populations of many such worlds exist in such abject misery and ignorance that the Dark Gods are their only succour. Wilderness Space is strewn with worlds entirely in the thrall of the Ruinous Powers, some so steeped in the power of the warp that they are the hunting ground of daemons. For those who tread the path to glory, the Koronus Expanse represents an opportunity to forge his own destiny according to his own vision. He might attempt to build an empire, or simply to satiate his bloodlust in endless attacks upon those who would stray beyond the borders of the Imperium. Others seek to uncover ancient secrets and, in so doing, gain immeasurable power. These are the most dangerous, for should they ever gain the power they seek they will plunge once more through the Maw and visit upon the Imperium of Mankind doom that it has not known in ten thousand years.
-
-320
 
 ## The Jericho Reach
 
@@ -11284,8 +10666,6 @@ the alien-hunting Ordo Xenos of the Inquisition and comprise Battle-Brothers hig
 
 The Jericho Reach is a region steeped in the fell energies of the warp, a place where the ambitious and the bold can earn true glory and power unheard of. A man could raise a millions-strong army dedicated to the Ruinous Powers and lead it in person against a similar number of the Emperor’s deluded lapdogs. Few other regions offer such glory, for here the Imperium is the aggressor, rather than the defender, and its armies are being held at bay as ever-greater numbers are fed into the eternal meat grinder of war. Entire planets have been transformed into blasted battlefields, tattered banners bearing the fell runes of the Dark Gods fluttering proudly overhead. Death stalks such places in a myriad of forms and the servants of Chaos are manifold. Crazed cultists bellow their praises to the roiling skies while Chaos Titans make the earth tremble with their passing. The mighty Traitor Legionnaires fight side by side with renegades and mutants and the most powerful of sorcerers open gateways to hell through which the daemonic legions swarm. The stars around the Hadex Anomaly truly belong to the Ruinous Powers and their mortal servants are dedicated to holding them against any enemies. .
 
-321
-
 <!-- page 323 -->
 
 ## The Fall of the Eldar
@@ -11295,8 +10675,6 @@ The Jericho Reach is a region steeped in the fell energies of the warp, a place 
 —Andrada, the Gore-Diva A
 
 ncient and mysterious, the Eldar are enigmatic aliens who never speak openly of their terrible past. Before mankind, their empire spanned the galaxy. Their whims decided the fate of worlds and quenched the fiercest suns. Now, they are all but extinct—the last fragments of a shattered civilisation plunged into constant warfare. They have been reduced to a scattered and nomadic race, as those who had retained enough sanity to flee before the Fall did so on mighty vessels called Craftworlds. It is on these worldships that the last remnants of the Eldar civilisation drift amongst the stars. The Eldar will not describe their downfall to any member of a “lesser race,” but much of the story can be gleaned from fragmented sources. The Eldar succumbed to extremes of experience, their senses so finely attuned they perceived the heights and depths of agony and ecstasy. Throughout a long period of decline, the intensity of emotion generated by the Eldar’s excess began to
-
-322
 
 coalesce within the warp. A new power was being formed, growing stronger with every indulgence. This entity dozed fitfully, its dreams fed by the Eldar’s deeds. These dreams leaked back to the Eldar psyche and the race plunged into further extremes. In time, the Eldar people sank to the lowest depths of depravity and the sleeping power awoke. The Chaos god Slaanesh was born and its birth cries decimated the race, drawing the spirits of billions of Eldar into the warp to be consumed by the newborn god. The worst destruction occurred at the heart of their galaxyspanning empire, where the warp erupted into real space. An area almost twenty thousand light years across was engulfed in the very stuff of Chaos, known today as the Eye of Terror. The Eye is an area of warp/real space interface—a vast, open wound upon the very fabric of reality constantly weeping filth and corruption. The Eye of Terror is known to be home to the darkest evils of the galaxy. At the height of the Horus Heresy the Traitor Legions were driven from Terra and naturally sought shelter within the Realm of Chaos. Some legions claimed new home worlds, moulding each to their own perverse designs. The followers of the different Chaos Powers fight one another in an eternal struggle for supremacy for the resources to be found within the Eye of Terror, but they are at their most deadly on the very rare occasions when they cease fighting one another and turn their attentions to the material universe outside the Eye. Few have managed to unite the disparate factions in this manner, but Abaddon the Despoiler, once the chosen lieutenant of Horus, is such a being, moulding the Traitor Legions, mutant armies, and daemon hordes into Black Crusades that pillage and destroy the sectors around the Eye. The Eye of Terror provides the means by which the Traitor Legions terrorise the Imperium for ten thousand years, as time within that impossible realm is as distorted as it is within the warp itself. Ten millennia after the events of the Horus Heresy, the very same traitors who fled from the armies of the Imperium still embark upon their Black Crusades.
 
@@ -11319,8 +10697,6 @@ he Screaming Vortex is one of the zones within the region known as the Great War
 The Screaming Vortex has existed in its present form for at least ten thousand years, though the use of the standard measure is of little relevance to such a region. Some places within its borders appear to have existed in their eternal torment since the very beginning of time, while others have endured aeons of pain in what to an outside witness might appear only the blink of an eye. Despite the difficulty in quantifying such a phenomena, some accounts of its beginnings do, in fact, exist. No single, definitive record describes the entire truth, and such accounts range from the jealously guarded heirloom data-dumps of the very oldest Navigator Houses to the mad gibberings of warp-touched hell-
 
 seers. Given the nature of these scattered sources, there is scant chance of any one scholar ever collating them into something resembling even a portion of the truth, unless some very highly placed agent of the Inquisition were to turn to the path to glory. What follows then is but one possible account, of one possible truth. Those who believe such accounts are to be pitied, for their souls are already lost to the dread powers of Chaos. The zone now known as the Screaming Vortex was once, so one tale recounts, a bountiful region strewn with paradise worlds. These realms were so perfect in form and placement that they could only have been created by the deliberate will of beings as powerful as gods, perhaps as havens for the Eldar and the other beatific child-species that dwelled there. For aeons, the Eldar and others existed in a state of perfection and glory, at one with their creators and all of the dimensions of this universe and others. Then came what some called a plague and others a war, but may have been both at once. The perfect worlds were scoured and, while the creator-beings that had wrought them battled valiantly to protect them, all were lost. Those few that survived the war that had destroyed their heaven knew misery and deprivation. It is said that most of the survivors left in a great exodus, each of the species dispersing to a different corner of the galaxy. In time, they would forget the place of their birth and war upon one another until barely one one- hundredth of their number remained, all others slain by the hands of those with whom they had once shared heaven. But some Eldar stayed behind, resolved to rebuild their paradise by their own hands, though their creators had long ago disappeared from the galaxy. How long the survivors toiled to rebuild their heaven-worlds cannot be measured by any constant of the physical universe. Generation after generation gave their all in their labours, that children they would never know might one day dwell in heaven. Eventually, so it is told, these ancients stood ready to place the last stone, resplendent on the very brink of eternity. Then the universe descended into a new hell, one that was an order of magnitude worse than the plague that had cast down the Heaven-worlds. The galaxy-spanning civilisation of the Eldar fell and, in a single moment, Slaanesh, the Dark Prince of Chaos, was born. The new god’s birthing-cries resounded throughout eternity, and civilisations the universe over were cast down. The warp erupted as it never had before and the homeworlds of the Eldar were consumed. The epicentre of this cataclysm was the Eye of Terror, a seething warp storm of immense proportions occupying the former realms of the Eldar. Other worlds were consumed as well and other warp storms sprung into being around them. At the very instant of heaven’s reconstitution, the entire region was consumed in a seething cauldron of Chaos. The warp erupted into the material universe, creating a wholly unnatural storm as the stuff of reality and anti-reality flowed together. Those who had laboured to rebuild their heaven were obliterated body and soul, yet something of them remained, and would do so for all eternity. The cries of anguish they voiced at the very instant of their destruction would echo through the storm for all of eternity, cries born of unbounded torment at seeing all their works cast down by the sins of the greater Eldar civilisation. Thus was born the Screaming Vortex. The storms unleashed at the moment of the Fall of the Eldar rage as
-
-323
 
 <!-- page 325 -->
 
@@ -11426,8 +10802,6 @@ wildly as ever, and the cries of those lost within resound just as loudly. Thoug
 
 The Screaming Vortex encompasses a vast region of the void, a far larger area than was originally occupied by the Heaven-worlds, if even the smallest part of that legend is to be taken as truth. As its currents wax and wane, so other worlds have been dragged into its depths and many still exist in a damned state, beyond the knowledge of the Imperium. The peoples of many of these
 
-326
-
 worlds have never known the Emperor, their lands having been sucked into the Vortex long before the coming of the Imperium. More importantly, the dimensions of the physical universe cease to apply within the Vortex. It’s said that the outer storms that form the boundaries of the Vortex are “as thin as a curtain and as thick as a thousand generations,” and that is the best description to be found of this region. Truly the worlds of the Screaming Vortex may be so close that a Heretic can jump from one to another, yet so far that such a leap may take a hundred years to complete. No form of unified government can possibly exist amongst the denizens of the Vortex and, even if it could, very few would ascent to be ruled in such a manner. In the Vortex, men are either slave or master, for any other existence is anathema to a region ruled according to the whims of Chaos.
 
 ## THE EMPYREAL REALMS
@@ -11446,13 +10820,9 @@ The Gloaming Worlds represent the outer fringe of the Screaming Vortex—a shell
 
 Xurunt is one of the more stable and populous worlds to be found in the Screaming Vortex. It takes the form of an extremely large, rocky planet orbiting the star Canares in the layer of seventh fluvial transgression. Despite the massive size of the world, the gravity on Xurunt exists within normal parameters due to its allegedly hollow core. The surface of Xurunt is dominated by several great landmasses separated by small seas too acidic to support any but the most hardy and truculent forms of life. At some point the landmasses of Xurunt were civilized; the marks of ancient roadways cross the land, and faint traces of ruined cities still exist in some areas. Some great cataclysm evidently overtook the inhabitants of Xurunt—perhaps at the moment of being drawn into the Screaming Vortex, or more likely later as order broke down and terror stalked the streets. The current inhabitants of Xurunt do not speak of such times and regard the virtually obliterated ruins of cities with superstitious fear. The population of Xurunt is made up of numerous fierce nomadic tribes, the Xur, that move ceaselessly over the wide prairies of the interior. In the long summer months when different tribes meet, they fight; each attempting to kill and enslave the other without any thought of parley. The way of the Xur is dominance and a powerful tribe can quickly amass a mighty thrall-train and great herds of Xurunsh, the Grox-like beast that the Xur use for mounts, food, and transportation. However, a tribe too overburdened with plunder soon has every other tribe attempting to steal any Xurunsh and slaves it can’t protect in an endless cycle of conflict. During the short, hard Xurunt winter the nomads studiously ignore one another unless provoked, some tribes withdrawing to fortified camps on mesas while others migrate to warmer climes in the world’s equatorial belt. On a few celebrated occasions a warlord has emerged that was known for being especially formidable as he would campaign through the winter, being given the acclamation of Sacanta or “Frost Father.” Xur warriors admire flamboyant bravery in battle above all else and treasure the polished skulls of their enemies more than gold or jewels. The Xur are unruly and hard to command but make for skilled and fearless opponents. Xur combat is fast and furious, a swift exchange of missiles followed by a thunderous charge into close combat. Clever warlords try to fix their opponent’s attention and then catch them with an unexpected charge from
 
-327
-
 <!-- page 329 -->
 
 flanks or rear. Such tactics are so well-worn that few Xur will fall for them, the fight devolving into a series of skirmishes as the flanking forces clash. Outlanders expecting only a primitive frontal charge can, and do, get caught out, however, as the burned wrecks of several ships on Xurunt’s surface mutely testify. In most tribes both sexes are trained to fight from the moment they are old enough to sit on a Xurunsh. They must become proficient with the three-meter long lance-goad used to control the hulking creature, as well as lead-weighted javelins and the powerful horn recurve bows favoured by the Xur. Lethal as they are in the hands of Xur warrior, all of these weapons are secondary to the deadly power of the Xurunsh itself, a veritable moving mountain of muscle, scale, and horn. What little love Xur warriors have is reserved for their mounts. Especially quick and powerful beasts are lauded and pampered, bedecked with precious stones and finely woven cloth. Metal armour is more often seen worn by Xurunsh than by their riders—slitted eye plates, neck and belly armour being most common. Claw sheathes and impaling spikes add to the Xurunsh’s already imposing profile. The most renowned Xurunsh are often remembered in legend and song long after their rider’s legacy has faded. Across the whole of the vast surface of Xurunt only eight structures remain that are greater than knee-high stumps. These are huge, pot-bellied idols to a bull-headed deity the Xur call Baphtar. These gigantic bronze constructions are several hundreds metres tall and of unknown origin, said by the tribesmen to be gifts of the gods. Each is different in details, but all portray the same figure squatting back on its hooves with fists clenched and head tipped back with jaws agape as if caught in a moment of bellowing rage. By ancient law, any combat that takes place within sight of one of the towering idols is dedicated to Baphtar’s honour and no slaves or Xurunsh are permitted to be taken alive. Each winter a tribe under a mighty warlord that has waxed powerful in the summer months will encamp themselves around an idol of Baphtar. The very fiercest battles will occur where two or more tribes arrive to claim the honour. Afterwards, in a succession of long, frenzied ceremonies, the warlord makes numerous sacrifices and dedicates his victories to Baphtar’s name. Ritual combats occur between the tribes’ warriors and adolescents are tested most stringently at this time. To become an adult within Baphtar’s sight is felt to be an especially portentous sign and is marked with branding of the celebrants. Any show of weakness is met with immediate bloodshed to expunge the sin before Baphtar becomes wrathful. By the arrival of spring the tribes that return from the idols can be reduced to just a handful of warriors. The Xur fear these ‘chosen of Baphtar’ for their battle fury and the legends that tell of chosen returning armed weapons of lightning or unstoppable brazen Xurunsh that neither ate nor drank. According to Xur myth the most worthy warriors are carried up by Baphtar himself to join his iron hosts and fight in the Long War. Often no one at all returns from an idol, and each is surrounded by a parched white plain made of the skulls of the unworthy supplicants. The Xur have few metal working skills and hold labours like mining in contempt as a task fit only for slaves. The main source of their worked metal comes from hunting the great clanking creatures
-
-328
 
 they call Onir, or dragons. The Onir burrow up periodically from beneath the surface of Xurunt, huge multi-limbed metal beasts covered in wheels and rods that are more reminiscent of crabs than reptiles. The Xur have learned how to hunt the lumbering constructs by vaulting on their backs and blinding them, a daring feat that wins high renown among the tribes for the survivors. The Onir retaliate with gouts of flames and rotating blades but can seldom escape the tribesmen for long; once immobilised the great beast is stripped to its gleaming metal skeleton. Hull plates are beaten into blades and Xurunsh armour, rods are reshaped into lance-goads, wires made into halters, lariats, and garrottes. Every part of the Onir is used, with even the bones being dragged away by teams of Xurunsh to be incorporated in the tribe’s winter camp. The Xur understand that Onir are not real creatures and maintain that they are made by beings that live in the hollow center of their world that they call Svartlings—a troglodytic race, possible the mutated survivors of the first city-builders or some other strange beings deposited on Xurunt by the caprices of the Screaming Vortex. Most Xur view Svartlings with fear and mistrust but some among their number are said to have dealings with them by going deep beneath the earth into caves or fissures. Such Xur risk becoming sorcerers and outcasts in the eyes of their fellows if they are discovered, although the magical gifts to be won have tempted many. A Xur sorcerer is said to predict the weather and speak over limitless distances, summon lightning, and blind their enemies with a gesture.
 
@@ -11466,15 +10836,11 @@ outworlders with disdain and, for the most part, view them as errant slaves to b
 
 balanced by pacts stating that overt hostility by one of their number will be met forcefully by the other two together. The sorcerer-technocrats still find loopholes and exceptions in plenty to prosecute their schemes, but reality-cracking magics are kept in check. The city of Surgub is built on an island in the bay of the great river Crelix and claims to be the oldest settlement of Q’sal—a claim hotly refuted by Tarnor and Velklir. Surgub is ruled over by fourteen Factors with palaces in the highest steeples of the city. They meet in a strict pattern according to lunar phases. By their decree, any action that might distract them from their deliberations at such times is punishable by death, banishment, or reward according to their whimsy-a decision ordinarily made according to the manner of business they were attending to. In the past, infractions have been recorded for a multitude of activities including whistling, not whistling, riotous public assembly, incontinent verbosity, unwelcome eruptions, and snark. The measure of a Sorcerer’s worth in Surgub is determined by the height of his tower, a law that has caused the city to grow vertically into a crown of crystalline spikes many kilometers high. The highest ranked sorcerers seldom descend from the heights, living out their lives in the clouds far beyond the grip of common mire beneath. The sorcerers of Surgub often weave warpenchantments to levitate them several inches above the ground when they must go abroad, in keeping with a belief of their city that a sorcerer setting foot upon the earth loses his powers. The city of Velklir lies at the southern extremities of a chain of mountains far to the north. Velklir is ruled over by a tyrant elected every forty-nine years and, by tradition, the features of past tyrants are carved into the rocks surrounding Velklir. Over the centuries this practice has covered the flanks of the
 
-329
-
 <!-- page 331 -->
 
 #### THE ISLANDS OF THE RAGGED HELIX
 
 At the very edge of the Gloaming Worlds, where reality bleeds away on the approach to the Inner Ring, is to be found a region known as the Ragged Helix. Entrapped within the impossible energies that mark the convergence of the two regions is what appears to be a chain of asteroids many millions of miles in length. Each asteroid has its own atmosphere—some breathable, others instantly deadly. Each rock, which can vary in size from a planetoid to a tiny island, is linked to the next by an invisible anchor and a tendril of atmosphere, allowing mortals to step from one to the next. While some of these wild islands of rock are mere metres apart, others are many miles, forcing travellers to cross unseen bridges through the void, never quite knowing what might await them on the next island. The larger of the islands of the Ragged Helix are fought over bitterly, and many host mighty fortresses. A number have been turned over to the production of weapons and warships, attended by the fell minions of the Dark Mechanicus. These islands are an awesome sight indeed, mighty ships of war tethered to the slowly dancing rock islands in preparation for battle against their masters’ foes, or the servants of the corpse-god of the Imperium.
-
-330
 
 mountains with hundreds of stern, hollow-eyed patrician faces, giving Velklir its more common name of “The City of Faces.” Velklir’s towers are squat, round-bodied structures of green glass often broader than they are tall. Velklir’s sorcerers show a great passion for astronomy and the tops of many of the towers are given to arcane observatories and gigantic astrolabes. The astronomer-scientists of Velklir strive to carefully track every heavenly movement and astral conjunction in the Screaming Vortex. They obsessively make complex calculations, plot horoscopes, and predict the flux of the warp to discover the most auspicious periods for their undertakings. It’s said that a sorcerer from Velklir can guide a vessel through the Immaterium with astounding accuracy, rivalling even the mutant Navigators of the Imperium, and that the greatest warbands repay Velklir for their assistance with a great tithe of souls. Even a Velklir star-chart is a great aid. The city of Tarnor occupies a region of irrigated desert west of Velklir. Seen from afar it appears as a mass of domes and spheres tinted a thousand scintillating colours; whorls of amber, vermillion, carmine shot through with bubbles of cobalt, puce, lavender, and sienna. The sight of Tarnor gleaming beneath the desert sun can strike the unprotected blind. At sunset, the innumerable hues of cityscape merge to make colours unnamed in ordinary reality. The shadows cast are not those of Tarnor, but other cities in other times and places, making a grotesque shadowplay of the future. The sorcerers of Tarnor wear a variety of placid-seeming masks whenever in public, changing them several times daily in correspondence to chimes rung throughout the city. The spoken word is frowned upon and a complex system of ritualized gestures is used to undertake most transactions. A visitor that abides by
 
@@ -11488,8 +10854,6 @@ The worlds of Berin and Asphodel orbit the poisonous star Velaj on the very frin
 
 are gnarled and tough, their green hides burned almost black by the poisonous star Vejin and scoured by the relentless winds. Each tribe guards its own watering hole ferociously and makes constant attempts to seize others so that it can expand its numbers. With typical Ork ingenuity, all manner of vehicles are used to cross the waterless deserts and come to blows with one another—everything from stitched-hide airships to rocket sleds. Many of the tribes are notably proficient at mining the sands for chemicals to make crude explosives and exhibit a love of rockets that far exceeds all reason. Others tribes produce large numbers of the wild psykers known as Weirdboyz capable of unleashing unpredictable but deadly powers in battle. When one tribe does succeed in conquering another and taking a second watering hole, the victorious Warboss can rarely keep both places under control thanks to the overweening ambitions of his underlings. The limitations imposed by Berin’s harsh geography and climate make building a great empire impossible. At their worst, the deadly dust storms circling the planet can rage for weeks at a time and reach strengths that strip an Ork to the bone in minutes. Even tribal strongholds can be obliterated by the largest storms, like the great permanent tempests the Orks call Ulg, Bur, and Zzuk. These thousand kilometre wide circular storms sweep randomly across the surface of Berin, sometimes clashing and destroying all in their path. The Orks believe demons stalk the hearts of these great maelstroms, tearing Orks to shreds and etching their bones with curious, spiralling script. On both Berin and Asphodel, only one event takes precedence over the eternal cycles of blood-debt and vendetta—the time when their sister-planet looms large in the sky. Then every Shaper or Warboss turns their thoughts to migrating to a new world. The erratic orbits of Berin and Asphodel bring them within just a few million kilometres of one another. From Asphodel, countless moon moths and aether wurms take flight, migrating across the void to the orange ball of Berin. Heavily adapted Kroot cling to their backs for the crossing, surviving the passage by burrowing into their flesh to suckle like giant ticks. From Berin, swarms of rockets blast skyward towards the grey circle of Asphodel in reply, and huge rocks tear free from the desert sands— propelled aloft by gangs of chanting Weirdboys to carry mobs of ecstatic warriors to battle. The two streams of invaders meet and intermingle, the ferocity of both sides often driving them to do battle in the empty fastness between their worlds. Such battles usually mean death for victor and vanquished alike, with any survivors doomed to be taken by the ever-hungry void. War erupts across the face of both worlds when the skies fill with enemies from the other world. Only a handful survive the crossing and the subsequent (often disastrous) landfalls, but they are enough to make great gains at first. The bravest and strongest fighters from both worlds are so busy trying to invade the other that they leave their home defences woefully weak. However, to date no force of invaders seems to have survived long enough to be found alive in a subsequent alignment. As their sister-planet wanes in the sky all of the tribes left behind invariably turn against any aliens to be found on their own world. In a quite exemplary display of unity, they prosecute a genocidal campaign against the interlopers, only returning
 
-331
-
 <!-- page 333 -->
 
 to the normal business of killing their own kind when every invading Ork or Kroot on the planet has been destroyed. Pirates find Berin and Asphodel to be excellent recruiting grounds for bands of ferocious savages. The cult of travelling to the stars is so firmly embedded in both the Kroot and the Orks that they willingly serve anyone with a starship, crowning the captain of any passing tramp vessel as king, emperor, or god as takes their fancy. The buccaneer Clavis Moreff is said have employed entire squadrons of Kroot riding aether wurms in his attack on the living gardens of Endhriesh and much woe came upon the Arch-horticultralist thereby. The sixth Shadow-Margrave of Sacgrave had a company of Orks recruited from Berin much feared for their cannibalistic proclivities. Most captains limit themselves to a few bravoes recruited from either Berin or Asphodel (the two species fight incessantly if placed in the same crew). They make excellent first mates and boarding party leaders, with exceptional hand-to-hand combat skills and senses honed to perfection by life on their deadly homeworlds. However, dealing with the natives is not entirely without its risks. A few ships have found themselves overrun by overenthusiastic Orks from Berin and promptly crashed into the surface of their world with disastrous results. The Kroot of Asphodel can be apt to assail passing vessels and try to force their way aboard to demand passage from their unwilling hosts.
@@ -11497,8 +10861,6 @@ to the normal business of killing their own kind when every invading Ork or Kroo
 #### THE HOLLOWS
 
 Within the Screaming Vortex lies a peculiar world that could not otherwise exist, taking advantage of the Vortex’s unusual eddies and tides of warp matter. This world is known as the Hollows, and the name aptly describes its bizarre nature—from afar, the Hollows resembles a half-eaten fruit, little more than a single hemisphere with a thick stem of rock extending beneath it. Once, the Hollows was a relatively normal planet, but the rivalry between two Dark Magi has stripped enormous amounts of the planet’s once-abundant resources until nearly half of it was fully consumed by massive-scale deep core mining. The planet’s molten heart cooled and congealed long ago—were it not suspended in the reality-bending realm of the Screaming Vortex, the Hollows would have long since broken apart into asteroids. On one side of the Hollows’ remaining hemisphere lies Forge Castir. This is one of two Dark Mechanicus installations on the planet that constructs twisted devices that are often possessed by daemonic entities or are designed to manipulate warp energy as both weapon and power source. The undisputed lord of Forge Castir is a Dark Magos known only as the Exospectre, a towering creature of slithering mechadendrites wrapped in mouldering, ragged robes. Some claim that the Exospectre was once a trusted Archmagos, possibly one of the near-mythical Lords Dragon who police the Mechanicus from within. Forge Castir is ever at war with its twin, a sprawling complex on the other side of the hemisphere known as Forge Polix. Designed and controlled by Magos Onuris, Forge Polix is a frenzied centre of heavy industry, creating finely-crafted suits of protective power armour, lumbering war engines, and various voidship components that are traded to numerous warbands and warp-entities alike. No one is certain what began the conflict between the two forges, but the Hollows are constantly beset by battles
-
-332
 
 erupting across its remaining hemisphere. Orbital strikes, techassassins, and teeming hordes of tech-renegades are among the most mundane of weapons wielded in this struggle for supremacy. For the last decade, the Exospectre has held the upper hand, and Magos Onuris grows ever more desperate to secure a gambit that will achieve victory over his rival.
 
@@ -11524,13 +10886,9 @@ fully catalogued. Some of the more well-known creatures include the bloated sabr
 
 From realspace, Sacgrave appears to be a fist-shaped gnarl of black rock barely the size of a small moon. Sacgrave’s warpshadow, however, is out of all proportion to its physical presence. It stands athwart the third fluvial extension where its anomalous presence breaks that comparatively calm channel into the raging fifth and sixth interstices. From this position Sacgrave dominates a large part of the Screaming Vortex as many vessels are pushed close by it as they battle the raging currents. The dense rock of Sacgrave has been seared across every inch of its surface by raging warp storms, leaving it black as soot and twisted into a thousand fantastically faceted pillars. No one knows who originally settled on Sacgrave and built the first fortifications there, but they are constructed on a truly monumental scale. Thickly buttressed towers of basalt and onyx rise across its angular landscape, crowned with jagged battlements of adamantium and unbreakable crystal. In many places, the towers are clustered so thickly that they interlink, forming bastions and strongholds according to no logical pattern. A maze of vaults and tunnels are driven deep into the rock beneath them, so deep their furthest reaches have never been explored. The place was clearly not made for humans: its doorways gape wide enough for six men to walk abreast, its steps are knee high and its lofty ceilings disappear into shadows high above. Later inhabitants adapted Sacgrave to their own purposes; studding the towers with weapon pits and augury systems, adding landing pads and docking booms, emplacing plasma furnaces and void shield generators in dark, silent vaults. For centuries, a succession of robber tyrants and pirate kings held sway over Sacgrave and its walls are soaked with the blood of innocents. The last claimant of the fortress were the enigmatic Shadow-Margraves who sought to clone a dynasty through the dark arts of gene-manipulation and heretek science. Some reckoned the original Shadow-Margrave of Sacgrave to be a renegade from the Imperium. According to different tales, he was a Rogue Trader that became trapped in the Vortex, or a radical Inquisitor fleeing Puritanical opposition, or a rebellious nobleman avoiding Imperial justice. Others hold to darker tales, that the Margrave emerged from the depths of the Lower Vortex, and that he was a thing neither daemon nor mortal. It is a certainty that the Shadow-Margrave ruled Sacgrave with a rod of iron and extorted a heavy tithe from passing ships to pay for his obsession. Over time and after a great deal of bloodshed, the Shadow-Margraves succeeded in bringing order to the fractious pirate clans and bending them to his will.
 
-333
-
 <!-- page 335 -->
 
 Under the Shadow-Margraves’ reign, the pirate fleets of Sacgrave swelled from a handful of ships to vast armadas. Bloodthirsty crews from all over the Vortex flocked to their banners for the promise of plunder and wanton slaughter they offered. Their raids escalated until whole worlds were ravaged by red-handed reavers, their miserable inhabitants enslaved or butchered out of hand. Some whispered that the Shadow- Margrave had pretensions of taking over the Gloaming Worlds and forging an empire, or even taking their armadas beyond the Screaming Vortex to confront the Imperium itself. Perhaps that vow held the seeds of the Shadow-Margraves’ destruction, their wishes being granted by some precocious daemon lord when a fleet arrived unexpectedly in the vicinity of Sacgrave. The pirates attacked without hesitation, squadrons of shark-nosed raiders blasting into space to assault the fleet while their heavier vessels hurriedly readied themselves for battle. As the raiders closed, they were shocked to see that the vessels were not reavers. They were not even human. Instead, the sweeping solar sails of an Eldar battlefleet eclipsed the stars. A mighty Eldar warhost of the Craftworld Kaelor and a dozen corsair fleets bore down on Sacgrave. Against them, the hardbitten renegades threw themselves into a fight to the death. The Eldar blasted the first wave of pirates from the skies with mercilessly accurate gunnery even as they closed to bring their own weapons to bear. The darkness around Sacgrave lit with the dying agonies of countless vessels, falling to the terrible brightness of the Eldar macro-lasers. The immense Dragon ship Un’Alash Denasal—The Fury of Dawn—led the vanguard, its powerful pulsar lances burning a half-dozen raiders to cinders. Finally, the larger pirate cruisers rose to engage and the battle became less one-sided. The Slaughter-class cruiser Benediction of Vax led the charge, its captain Indolous the Gorger directing a ferocious hail of fire against the Wraithship Fate of Eternity. Though his augurs were fooled by ghost-shapes, Indolous simply closed until he could see the vessel with his own eyes. Fiery explosions enveloped his prey, the elegant lines of the Eternity crumpling and burning under a terrible bombardment. Indolous had little time to enjoy his victory as moments later the Benediction of Vax was sliced in two by a spread of torpedoes from the Shadow-class Cruiser Forgotten Twilight. As the Benediction disintegrated in a violent burst of plasma, the Eldar Corsairs hit the Chaos Reavers from the side, pummelling their ships with salvos of torpedoes. The pirate captains that escaped the battle swore afterwards that it was lost in that moment, as first one ship then another turned away to escape the infernal cauldron of fire, their great armada unequal to the test of fighting opposing warships on even terms. The Eldar harried them relentlessly, releasing clouds of fast-moving attack craft to chase down the fleeing ships. Sacgrave provided no protection for those that fled to it. The Eldar swept in to pound the fortress like the fists of an angry god. Mighty towers shuddered under the impacts of torpedoes and pulsar lances until they cracked, toppled and melted into lakes of slag. Elegant craft descended to the surface, disgorging troupes of brightly hued warriors whose grinning masks mocked those they slew. None could stand against the warrior dancers, or their allies. It is said that amongst the warriors strode four knights clad in silver armour. Even the most hardened Chaos Reaver crumpled against the fury of their bolt-rounds, or died
-
-334
 
 #### THE ANATHEMA
 
@@ -11550,8 +10908,6 @@ Messia is a blasted, rocky world in the outer reaches of the Gloaming Worlds cho
 
 white star, Xoson, burns its away through the pollutant streams in the air to scorch the earth. Acid-storms and storm-force winds scour the surface at regular intervals, forcing its hardy inhabitants to shelter below ground for extended periods. Messia’s only slight redeeming feature is that it spins very slowly, taking more than a year to complete one rotation. Conditions on the cooler night side offer some relief from the burning glare of Xoson. On the nightside of Messia, chill mists cover a landscape that is rapidly overgrown with slimes and fungi growing from hardy spores lodged in the blasted rock. Larger creatures start to break out of their underground burrows to take advantage of Messia’s long night to hunt and procreate before fleeing back beneath the rocks at the coming of the dawn. Two great anular cities exist on Messia; Mekonta and Zanok, at the north and south poles respectively. In each place half, of the city is ruined through the long Messia day while its inhabitants remain in the other nighttime half of the city feverishly repairing damage on the dusk edge even as they are abandoning structures along the dawn edge. This gives both cities a decrepit, patchwork appearance, made up of conical roofs of iron plating covering rough walls of acid-eaten rock. Higher sciences are long lost on Messia, but the polyglot inhabitants of the cities still work with metal, building engines, vehicles, and firearms with passable skill. The demand for promethium to drive their engines and heat the cities during the long Messia night forces them to send frequent expeditions out into the wastes. Semi-nomadic “drill-barons” take their giant rigs out into the morass on the nightside or the blazing desert of the dayside. Such expeditions are well armed and escorted with a variety of armour-plated land cruisers and stubber-armed attack bikes. In the wastes they might meet all manner of aggressive wildlife from swarms of hairless mole-rats to giant acid-spitting leeches. Clashes between the rival drill-barons over particularly choice sumps are not uncommon. Two of the hundred-meter-long drill rigs in battle is a sight to behold as they clash like prehistoric beasts, monstrous drill bits rending into one another as their outriders circle like dervishes. The stakes are high and the fighting desperate. The gang of a losing rig will be reduced to scavenging and piracy, desperately seeking another rig to capture before their own fuel runs out. These skirmishes pale in comparison to the danger posed by Messia’s ever-present mutant hordes. Whatever catastrophe originally blotted out Messia left horrifying contagions that create vast populations of feral wasteland mutants. On the cool night side the mutants walk slowly with a shambling gait. As the night wears on, they bulk out and mutate monstrously, soon banding together to hunt for blood and warm red flesh to feed their unspeakable hunger. A moving rig is relatively safe, crushing its way through the mindless crowds, but when the rig stops to drill, the outriders must form a constantlymoving protective ring to keep the mutants at bay. Curiously, the mutant hordes seem to be most drawn towards the dawn edge of Messia and undergo a strange transformation as they emerge into Xoson’s unrelenting glare. Their bloated flesh hisses and sizzles as the mutants wither into mummy-like scuttling things. Mutants found on the day-side are fast and ferocious, capable of using weapons and planning ambushes, and even of turning captured vehicles against their
 
-335
-
 <!-- page 337 -->
 
 former owners. On the day-side, a rig is most vulnerable while moving, and its escorting vehicles probe ahead constantly looking for traps or deadfalls set by the devious mutants. The mutants migrate constantly towards the dusk edge where the fall of night drops. The day-side mutants must flee as chilling mists enwrap the land. After lying putrefying and insensible in the muck for a time their withered bodies rise again and the cycle continues as they begin their shuffling march towards the dawn.
@@ -11563,8 +10919,6 @@ The Tyrant Star is a baneful phenomenon that appears randomly throughout the Vor
 #### THE CAT’S CRADLE
 
 The Cat’s Cradle lies at the innermost reaches of the Gloaming Worlds, a tortured region of space heavily influenced by warps, currents raging at the boundary of the Inner Ring. The laws of the physical universe break down completely so close to the worlds of the Inner Ring and are usurped by daemonically-driven whimsy. The region is rife with worlds, some orbiting stars, some drifting alone in space. Many of them are illusory, others bear glittering civilisations that rise, expand, and disappear like soap bubbles, and most are mired
-
-336
 
 in a fey, superstitious medievalism and completely unaware of the existence of anything beyond their own realm. Interstitial paths exist between worlds so its possible to literally walk from one to another. Possibly they are remnants of older paths rent from the webway in the Fall of the Eldar, or perhaps more naturally occurring fractures in reality that can be exploited to move from place to place. Some Aethermancers have speculated that the Cat’s Cradle was formed by the collision of two star systems as they were drawn into the Screaming Vortex. They believe the death agonies of their inhabitants mired the area in its own complex set of reefs, calms and crosscurrents within the Vortex. Strange, daemon-inspired enclaves of various sorts exist in the cradle, moving in some unknowable pattern from place to place. A few sorcerers of great power choose to make their homes in the region and are greatly feared by its inhabitants. Those seeking the Inner Ring must pass through the Cat’s Cradle and the sorcerers try to entrap any such petitioners out of sheer spite and petty malice. Unable to muster the courage to seek the deeper truths of the Vortex, the sorcerers bar the route to others with webs of trickery and deceit.
 
@@ -11598,8 +10952,6 @@ into two opposed factions, each coveting what riches the other has managed to am
 
 Furia is a world of black skies above even blacker, depthless oceans, the preternaturally calm waters haunted by creatures that most believe to be some vile hybrid of beast and daemon. The populace clings to existence on ramshackle floating shanty-skiffs made from the flotsam and jetsam of
 
-337
-
 <!-- page 339 -->
 
 the galaxy’s countless wars. How such debris washes up on Furia none can rationally explain. The people of Furia are adept at fashioning everything from junker warships to shelter-arks from the shells of burned out tanks and the hulls of the wrecked starships that continuously bubble up from the depths. The people of Furia exist on the knife-edge of oblivion, fighting a battle for survival against the vile daemonleviathans that rise without warning from the glass-calm seas to drag entire floating towns to their deaths. Thousands of sucker-clad tentacles rear up from the waters and diamondsharp beaks snap and rend. Only those floating communities that have managed to salvage and repair functional ranged weaponry have a chance of surviving such attacks, using rusted old heavy stubbers and guttering lascannons to keep the beasts at bay another day longer.
@@ -11611,8 +10963,6 @@ Beyond Furia, the boiling energies of the storm intensify on the approach to the
 #### THE FORBIDDEN PORTAL
 
 Upon the sides of a black and blasted mountain torn from the surface of some long extinct world lies an imposing gate, wrought in psychoplastic pseudo-bone by the fair hands of long dead artisans and sealed from within so that none may pass. Numerous are the warlords who have raised millions-strong armies of deluded mortals, and expended them upon that unbreakable gate inflicting no more than a scratch. What lies beyond the gate can only be guessed at, but there are tales that it periodically opens to allow the passage of small troupes of warriors utterly dedicated to the defeat of Chaos in all its forms.
-
-338
 
 ## THE LOWER VORTEX
 
@@ -11640,8 +10990,6 @@ realm exists as a daemonic city, its structure continuously cast down and rebuil
 
 At the very centre of the Screaming Vortex lies the Daemon World legend names the Frozen Heart. If Crucible and Contrition are beyond mortal experience, then the Frozen Heart is entirely unknown, though numerous, and often contradictory myths and visions make mention of its nature. Some say it is a realm populated by the shades of the most vile of traitors, once mighty heroes whose souls have been blasted by their fell deeds and who now exist as insubstantial and ever-fading remnants of all they once were. Others say that in the Frozen Heart the eternal struggle between the Dark Gods is in perfect balance, and as such the warp itself is eternally motionless. Some have even claimed the Frozen Heart is the graveyard of ancient gods, consecrated ground upon which none but the immortal may tread. In truth, all of these things and none of them may be true; and besides, mortal minds could never comprehend the truth and stay sane. There is a legend concerning the Frozen Heart. It is said that within the centre of the world is the unknowable dynamo that keeps the Vortex in its perpetual raging state. It is even said that if someone could master this power, they could calm portions of the Vortex, allowing fleets and armies to escape its grasp and burst forth to conquer and plunder.
 
-339
-
 <!-- page 341 -->
 
 ## Those who Live Within
@@ -11655,8 +11003,6 @@ hough it may seem impossible to the scribes and savants of the Imperium, there a
 ## THE MYRIAD WARBANDS OF THE VORTEX
 
 The warbands of the Screaming Vortex are a disparate and varied bunch, ragged warriors brought together by fate or chance, fighting together to further common goals or advance their own, private agendas. Just as the Vortex itself has no defined size, there is no counting the number of warbands that wander it. There is no defining a warband, no archetypical mould that a warband springs from. However, there are several similar characteristics. Warbands are often small, ranging from several to several dozen members. Though a warband could easily become larger, this has seldom happened in the Screaming Vortex of late. This is because most warbands are brought together because the members share similar goals or ambitions, or see the warband as a chance to further their own goals. Such individuals are often prideful and independent. When their goals are met, the warband may well splinter and fracture, its members leaving according to their whims.
-
-340
 
 Just as the warbands of the Screaming Vortex are infinitely varied, so are those who join them. Beyond their shared status as outcasts and renegades from the Imperium, the members may be anyone from a powerful Chaos Space Marine of one of the Traitor Legions to a feral chieftain of a barbarian planet. However, the one trait they all share is that they are exceedingly competent individuals. The cutthroat and dangerous life in a wandering warband sees anyone who cannot look out for themselves torn to bits (sometimes literally) by their peers. However, on occasion an individual or select few will rise to lead a warband through force of arms or force of will. Such individuals must be charismatic leaders or dread warriors, but if they succeed, they may well see more warriors flock to join their warband. Eventually, entire warbands may pledge themselves to their cause, or even entire worlds and pirate fleets. Finally, should their power and reputation grow far enough, these leaders may have entire armies under their command, primed for bloody, full-scale war. Thus, a Black Crusade can be born.
 
@@ -11678,8 +11024,6 @@ hundreds of elite warriors that report to him and thousands of lesser soldiers w
 
 Reaper of the Gloaming Worlds, Champion of the Dark Pits, The Shadow Duellist, The World-Reaver, Captain Korgin is known by many names, all feared throughout the Vortex. The dread pirate commands a squadron of warships that roam from world to world, warring and pillaging with whomever crosses his path. Thus far, his successes have been many and his riches have swelled accordingly. However, each victory only increases his thirst for conquest. Korgin leads his squadron from the bridge of his Slaughterclass cruiser, the Adversarius Aeternam. However, the backbone of his fleet are a pair of Hellbringer light cruisers, specialist planetary assault vessels manufactured in Chaos-controlled worlds like Iniquity and the shipyards of the Ragged Helix. The Rapere and the Praedus are both well equipped for assaulting and plundering worlds, with powerful prow bombardment cannons, launch bays full of Swiftdeath fighters, and spinal mounted Dreadclaw drop pod bays full of howling berserker hordes of pirate reavers. When the warlord arrives over a world, he offers one chance to surrender unconditionally. Should the cowering populace accept, Korgin honours their surrender. Though a devotee to the Blood God, he believes only the skulls of worthy adversaries should be sent to the throne of his master. Those who surrender are certainly not that, and he and his band merely plunder valuables, supplies, and slaves to fill their hold and leave. However, Korgin makes it a point to take something of great value from the world he plunders, whether an ancient artefact, a beloved leader as a slave, or even a famous document held in high regard. He does this in hopes of goading that world to fight the next time he arrives. If a world does resist, Korgin unleashes the full forces at his disposal. With ruthless cunning he demolishes his opposition with quick, savage strikes to defences, then swarms across the world with his reavers. He grants his foes the highest honour in his eyes, a fighting chance and a noble death in combat. Often, that death is delivered at the point of his own blade. However,
 
-341
-
 <!-- page 343 -->
 
 at times Korgin comes across an especially accomplished warrior and offers him a chance to join his warband. Korgin ceases raiding only to return to the Ragged Helix, where he has several fastnesses amongst the rocks. Ancient and terrible oaths bind him from plundering the Helix, so he enjoys a wary truce with most of its denizens. However, within his fortress-asteroids, he has the stockpiled wealth of many worlds. Korgin imagines amassing enough wealth to draw a vast army to his cause within the Screaming Vortex, with which he can conquer anyone within who still defies him. With the unified Vortex at his back, he wishes to carve out his own dark empire amongst the vulnerable worlds of the Calixis Sector—the Empire of Korgin the World Reaver.
@@ -11691,8 +11035,6 @@ A refugee of the Imperium, Soloria manifested her psychic powers at a young age.
 #### VORXEC CALVARIUS
 
 Within the ranks of the loyalist Adeptus Astartes, it is the Chaplain’s duty to not only tend the souls of his chapter brothers, but to walk among them as a living reminder that they are the Angels of Death, that they are destruction made manifest. To stir the hearts of his fellow Space Marines a Chaplain recites the Catechisms of Hate, prayers and proverbs extolling the space marine and his role as death incarnate.
-
-342
 
 For most members of the Adeptus Astartes, these directives are but a means to an end, their particular method of safeguarding the Imperium of Man against the manifold threats of Xenos, Heretic, and Daemon. For Vorxec Calvarius, former Chaplain of the Silver Skulls Chapter, death and destruction are the ends for which he was made the means. When he was but a Battle-Brother, Calvarius was a man dedicated to not only thwart the enemies of man, but to annihilate them wholly. His fervor made him a sure candidate for the Reclusiam and within the span of a few decades he was made Chaplain. However, during his second century of service, Calvarius participated in the purging of the Plague World of Horestis, commanding a half-company of Silver Skulls. Horestis was a world infused by Chaos, dedicated wholly to the Lord of Decay. Fighting across the fungal-ridden Rot Fields, and purging the corroded spires of Hive Tortentus, Calvarius watched his fellow Space Marines drop around him, consumed by the virulent plagues. When the warp rifts opened, and the legions of Nurgle spewed forth, Calvarius fought them with Crosius and bolter, even as his brothers fell to the corroded blades of the foe. Finally, Calvarius stood alone, surrounded by masses of Nurgle’s horde. As the chuckling bulk of a Great Unclean One approached, Calvarius finally went down on one knee. If the Daemon thought Calvarius was submitting, it was mistaken, for the Chaplain knelt to contact the warships in orbit. The cloud-wracked sky shattered, sundered by a ferocious barrage of missiles. Each missile’s warhead contained the tools of Exterminatus, the dreaded Life Eater Virus, and the epicentre of the strike centred on Calvarius and the Great Unclean One. The virus consumed all life on the world, releasing so much oxygen into the atmosphere that the very air caught fire and burned out. The Imperial warships left Horestis, secure in the knowledge that nothing had survived. But they were wrong. Alone amongst an entire world, even amongst the daemonic legions that asailled it, Vorxec Calvarius somehow survived. He lay crippled and near death for forty-nine days, sustained by his own formidable will and by something else, some dark force that would not let him pass. As he lay there, the Reclusiarch was overcome by a glorious revelation. The Imperium and all life in the galaxy ultimately served the Lord of Decay. All life died, and if bringing death was his sacred calling, why should he not do so in the name of he who was responsible for the ultimate death of all? Vorxec Calvarius knew from that moment onward that his loyalty lay not with the God-Emperor, crumbling on his Golden Throne, but with the Lord of Flies, Father Nurgle himself. At that moment he rose from where he lay, his body miraculously healed but a new fever burning within his mind. As if guided by fate, a renegade reaver vessel had recently arrived in orbit, hoping to salvage what they could from the dead world. Vorxec killed the landing party, then returned to their ship, demanding passage on pain of death. For several decades he wandered the galaxy, from one outbreak of pestilence to the next, collecting a multitude of plagues that he might spread their contagion throughout the realms of men and alien. Vorxec has now gathered to him a small band of able warriors, each a host to innumerable afflictions. He has returned to his place as spiritual leader and his liturgies of pestilence and catechisms of infection stir in the zealous hearts of his followers. With his
 
@@ -11712,15 +11054,11 @@ escape, running on foot to the nearest town. He expires from fear after deliveri
 
 could be defeated... or even bargained with.
 
-343
-
 <!-- page 345 -->
 
 ## THE DARK ELDAR
 
 The dark paths of the Eldar webway wind from one end of the galaxy to the other. While vast tracts of space are sealed behind runebound portals not even a god may pass through, other zones forbidden to the bulk of the galaxy are accessible by those with the means to do so. The Screaming Vortex is one such place, few Craftworld Eldar or Exodites would consider setting foot within its churning depths unless perhaps the fate of his entire species hung in the balance. However, there are other Eldar who have no compulsions about entering such places. The Dark Eldar of Commorragh, a cruelly beautiful people who exist in a time and place outside of reality, slip through the ragged weft and weave of reality to emerge wherever their vile whims draw them. The Screaming Vortex is one such place. While no mere human has ever witnessed the process, it is surmised by the hell-seers of the Vortex that the Dark Eldar gain entry to the region not via the 13th Station of Passage, but by way of the place called the Forbidden Portal. Plenty of humans, as well as other sentient beings, have witnessed the process of the Dark Eldar passing from the Screaming Vortex—for they come to scour the worlds for slaves. The feral peoples on many worlds in the Vortex are hearty, hale, and often competent and dangerous combatants. Those the Dark Eldar can enslave are dragged through the Forbidden Portal and back to the dark city of Commorragh. There, the lucky few gain a quick death. The majority are condemned to fuel the Dark Eldar’s eternal thirst for pain and suffering, or thrust into the fighting arenas of the Wyches as entertainment for the wicked masses. However, the Dark Eldar see the Screaming Vortex as far more than a fertile supply of slaves. To many of the decadent, jaded, and often incredibly ancient Dark Eldar, nothing thrills their withered souls quite like a challenge. The warbands of the Screaming Vortex contain skilled and dangerous warriors (and devious plotters), and hunting them down and bringing them to battle is likely guaranteed to thrill the rotting heart of the most decadent Archon.
-
-344
 
 Those Dark Eldar groups that routinely pass through the Forbidden Portal can be split into two main bodies. The first is the Kabal of Crimson Woe, a Kabal engaged in the ceaseless battle for power within the dark city. Outwardly, the Kabal swears fealty to Asdrubael Vest, the supremely cruel master of Commorragh, yet some have questioned their objectives in coming to the Screaming Vortex. Perhaps they seek more than the slaves the primitive feral worlds can provide. Perhaps, silvered tongues whisper while coal-dark eyes glint, the Crimson Woe seeks some weapon to wield against Vect. To date, the master of Commorragh has been content to watch the Kabal of the Crimson Woe from afar, infiltrating several of his agents into their midst to report back should any sign of treachery rear its head. The leaders of the Kabal are, of course, well aware that their ranks are compromised in this manner, for such is the norm in the deadly courts of the Dark Eldar. The Kabal of the Crimson Woe is known to the servants of the hated Emperor, for they have ranged far and wide, including several realspace raids into the Calixis Sector. To date, these raids have been comparatively small scale, and certainly not anywhere as calamitous as those ordered by Asdrubael Vect and involving the forces of numerous Kabals. In their incursions into the Screaming Vortex and the Calixis Sector both, the Kabal has earned itself a cruel reputation and many bitter enemies, though none so dangerous as their own ultimate lord and master, Asdrubael Vect. The second group calls itself the Children of Thorns, and r e p r e s e n t s a Kabal of outcast Wyches, Hellions, Reaver gangs and disgraced nobles. Instead of surrendering to the inevitable doom that Commorragh normally visits upon such dregs, the Children of Thorns have determined to reclaim their fate and strike back against their oppressors. The group aims to replicate the fete of Asdrubael Vect himself, who rose from the lowest station to topple the old noble order of Commorragh and take control of the dark city for himself. The Children of Thorns range far and wide in their activities, collecting slaves and weapons and taking them back to Commorragh, where they arm their followers lurking in the deepest, darkest sub-reality sinks of the city. While the Crimson Woe desires the overthrow of Vect so that they themselves may replace him, the Children of Thorns seek to raze the entire edifice to the ground, tearing down the
 
@@ -11737,8 +11075,6 @@ old order and replacing it with their own. It is not known if Vect is yet aware 
 The regions of the Screaming Vortex present a unique challenge to space travel, for many regions and realms within it exist half-within the warp, and half-without. These twilight zones are merely one hazard, for the nature of the Screaming Vortex itself makes navigating a voidship through the region using conventional means sheer madness, a difficult proposition even under the best circumstances. However, those who tread the path of glory and have the favour of the dark gods may often find their path through the treacherous tides of the Screaming Vortex. Some make pacts with creatures of the warp, guided by the seductive whispers of a daemon. Others employ crude witchcraft, reading the tides of the warp in the entrails of a ritual sacrifice. The truly desperate or insane trust entirely to fate and chart their course
 
 almost at random, believing that a safe passage indicates the dark gods have judged them worthy. For those who prefer the mundane, if (mostly) reliable method of a starship, many warbands prefer to capture an Imperial vessel during a raid upon a nearby region such as the Calixis Sector or the Koronus Expanse (or claim one of the locally constructed vessels in the Vortex or the Koronus Expanse, such as the Iconoclast raider). Particularly aggressive or ambitious warbands often prey upon rival groups closer to their home ground, plundering the ship of those who dare to threaten their own rise to greatness. However, voidships are not the only method to slake one’s wanderlust within the Screaming Vortex. Treacherous warp portals exist that connect a number of regions in the Vortex, a most treacherous method that is nonetheless popular with many sorcerers and psykers. Additionally, one may make a pact with a creature of the warp, bargaining for a daemon to use some of its eldritch powers to whisk one away to another place in the blink of an eye. There are also bizarre machines constructed by the Hereteks of Forge Castir that tunnel through the warp via dangerously unstable technology created under the reality-bending properties of the Vortex. These examples are but a few of the means that disciples of the dark gods have wielded to traverse the materium. This is not to say that all warbands have a burning desire to travel far; some are perfectly content to limit themselves to uncontested rule of a single world, or prefer the plentiful opportunities for glory such as those found in realms like the Ragged Helix.
-
-345
 
 <!-- page 347 -->
 
@@ -11764,8 +11100,6 @@ The constant shriek that gives the Screaming Vortex its name is heard most clear
 
 hecy, held an obscure prop alleus lore is e canon of M ound within th Vortex to be f the Screaming w mentions of One of the fe describes a “Second ecy ter. This proph reacher’s Clois s facility of T Ordo Malleu h the Calixian mb deep beneat in a stasis to the hated armies of by orlds assailed arrowing, its w subject to a h Vortex will be he Screaming n,” in which t War in Heave Malleus, the scroll rdo the Calixian O faction within of an outcast in the hands ter is currently eacher’s Clois order. As Tr act words lost until s ex ld study it, it those who wou the reach of itten is beyond arrowing is wr Prophecy of H on which the reclaimed. the cloister is
 
-346
-
 <!-- page 348 -->
 
 ### HORDES • DAEMONS AND WARP ENTITIES • HERETICS • FORCES OF THE IMPERIUM • XENOS
@@ -11779,8 +11113,6 @@ hecy, held an obscure prop alleus lore is e canon of M ound within th Vortex to 
 –Darvenorax, Champion of the Word Bearers Legion T
 
 he way of Chaos is fraught with conflict and violence. Even the lowliest acolyte faces death with each passing moment. This is the way of things within the warp, where ambition runs high and power is the currency of trade. To survive the mutating eddies and rampant hostility of the warp is to embrace conflict for one’s own gain. For beings of such unchecked aggression and rapacious greed, the vast expanse of real space offers little better conditions. Hunted as heretics and usurpers by the forces of mankind, the controlled space of the Imperium offers little succor to the hated devotees of Chaos. Likewise, though they are less numerous, the myriad cultures of the xenos races present an equally hostile opposition to the servants of the Dark Gods. In BLACK CRUSADE, adversaries can be divided into three broad types: Troops, Elites, and Masters. • Troops are basic soldiers and minor combatants. Alone they are not incredibly dangerous, but in large groups they are a threat. A human Disciple of Chaos can usually handle two Troops without a problem, and Troops generally only threaten a Traitor Legionnaire when in a Horde. Consequentially, Troops are the most common type of adversary to be formed into Hordes.
-
-348
 
 • Elites are more powerful foes, dangerous adversaries who can be a real threat to a warband member. An Elite is roughly an equal adversary for a Traitor Legionnaire, and it should take two human Disciples of Chaos to kill one unless they are particularly well armed or skilled combatants. Elites should only be formed into Hordes on rare occasions, and never against a warband that’s primarily made up of humans. Some particularly dangerous Elites may require two or more Traitor Legionnaires to slay. • Masters are incredibly dangerous individuals, powerful foes for an entire warband. They are either incredibly formidable combatants, consummate leaders who enhance the abilities of their minions, or in some cases both. A Master should require the attentions of an entire warband to defeat, and should never be formed into a Horde. Hordes
 
@@ -11842,8 +11174,6 @@ Zealous Hatred has no additional effect on Hordes. This is because each hit is o
 
 Psychic Powers that do direct damage inflict damage against a Horde in the same manner as ranged weapons (particularly
 
-349
-
 <!-- page 351 -->
 
 powers with the Psychic Storm and Psychic Blast qualities). At the GM’s discretion, certain psychic powers (such as Compel) that do not damage may still inflict “hits,” meaning that portions of the Horde have been convinced not to attack, and so forth. In this case, the number of hits inflicted should equal the Degrees of Success on the Focus Power Test. Furthermore, the GM should take care to adjudicate the effects of certain psychic powers (such as Rain of Corruption) in specific situations against Hordes (such as a Horde tightly packed into a small space).
@@ -11859,8 +11189,6 @@ A Horde can make both melee attacks against enemies in close proximity and range
 #### DAMAGE CAUSED BY HORDES
 
 Any attack from a Horde that hits has the damage it causes increased by a number of d10s equal to the Horde’s Magnitude divided by ten, with a maximum bonus of +2d10. This is in addition to the normal damage dealt by the weapon that the Horde is armed with. It will also include the Strength Bonus added to damage caused by melee weapons. The damage is reduced by the target’s Toughness bonus and armour as normal. Thus, a Magnitude 25 Horde of heretics armed with axes will add 2d10 to the normal damage that a heretic would do with its
-
-350
 
 #### NPC WEAPON TRAINING
 
@@ -11908,8 +11236,6 @@ Movement: 5/10/15/30 Wounds: 60 Armour: None Total TB: 3 Skills: Awareness (Per)
 
 Bloodletters are the lesser servants of the Blood God, forming the core of his vast Daemonic Legions. Peerless and deadly warriors, they are amongst the most skilled warriors in the galaxy. Armed with dreaded Hellblades, great two-handed weapons said to be as sharp as Khorne’s own hatred, the can hew apart the stroutest adversary in a shower of steaming gore. The body of a Bloodletter is a deep gore-red and their humanoid bodies are topped with bestial snarling faces, burning pupil-less eyes, and horned elongated craniums that seem reminiscent of great war-helms. Their long, sinewy limbs possess an infamous strength, as renowned as the
 
-351
-
 <!-- page 353 -->
 
 ferocity of their charges and the grim battle lust with which they tear apart anyone who opposes them. Everywhere they go, they are surrounded by the stench of blood. Unlike other Daemons, Bloodletters march to war in regimented formations, for their creator is the Lord of Battle. Lines of the Daemons manoeuvre in ranks with supernatural precision, advancing in disciplined maniples. However, these echelons quickly break up after contact with the enemy, as each Bloodletter competes to slay as many of the foe as possible.
@@ -11921,8 +11247,6 @@ WS BS S T Ag Int Per WP Fel Inf
 7 8 50 12 42 42 40 30 30 34 1 4 - -
 
 Movement: 4/8/12/24 Wounds: 22 Armour: None Total TB: 8 Skills: Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per). Talents: Battle Rage, Berserk Charge, Blademaster, Combat Master, Crippling Strike, Crushing Blow, Frenzy, Furious Assault, Swift Attack. Traits: Daemonic (4), Fear (2), From Beyond, Size (Hulking), Unnatural Strength (+3), Warp Instability. Weapons: Hellblade (1d10 + 13 R; Pen 10; Balanced, Power Field, weapon deals +2 damage for every foe it kills). Daemonic Presence: All enemies within 10 metres of a Bloodletter suffer –10 penalty to Willpower Tests. Blood for the Blood God: Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
-
-352
 
 #### BRAZEN MYRMIDON
 
@@ -11956,8 +11280,6 @@ Traits: Daemonic (+5), Dark Sight, Deadly Natural Weapons, Fear (3), From Beyond
 
 Desire is universal. Desire is the single thing which drives every soul in the Galaxy—desire for position, for favour, for power, for glory, for physical gratification, for slaughter. The Lord of Dark Delights knows this and his power is bolstered by each and every greedy soul. Slaanesh is made stronger by each gluttonous excess, by each narcissistic perfection, by every pleasure experienced at the expense of one’s soul. To this end, the Prince of Pleasure created the Daemonettes, beings of pure desire and temptation. Daemonettes are twisted mockeries of both male and female forms, combined into a hermaphroditic whole which is both alluring and revolting. Their large, opaline eyes burn with malicious lust and their cruel, fanged mouths water at the thought of another corrupted soul. Despite their obviously daemonic visage, mortals cannot help but be drawn to Daemonettes, whose unearthly features always appear irresistibly attractive to the viewer. Clouded by the heady musk which these beguiling daemons exude, mortals find themselves enthralled and driven mad by desire and passion. Such is the allure of the Daemonettes that their victims find themselves overcome with longing, even in the midst of combat. Beings of Chaos and violence as much as passion and seduction, the Daemonettes fight with otherworldly grace and murderous bloodlust. The daemonic nature of these creatures becomes unmistakable when provoked, as their faces twist into terrifying snarls and cackling grins, their arms form wicked claws and their enticing voices become shrieks of sadistic glee. Dancing from foe to foe, packs of Daemonettes scythe through the battlefield, their enemies defenceless as stalks of wheat, entranced by their seductive movements and intoxicating musk.
 
-353
-
 <!-- page 355 -->
 
 #### Daemonette (Elite)
@@ -11971,8 +11293,6 @@ Movement: 5/10/15/30 Wounds: 18 Armour: None Total TB: 8 Skills: Acrobatics (Ag)
 #### HORROR
 
 Horrors are possibly the most bizarre of all Daemons. They have stubby, pink bodies with long, gangly arms and legs, and no head. Though their leering faces normally appear in the middle of their chest, they can vanish at any moment and reappear on some random part of their anatomy. They band together on the battlefield in cheerful, colourful mobs, dancing and cavorting erratically across the battlefield to the rhythm of their own cacophonous humming. As they cackle and laugh, they casually hurl a barrage of arcane missiles of ever-changing hues to pummel their foes.
-
-354
 
 Even though they are nearly useless at fighting in melee, Horrors are difficult to eliminate. They surround themselves with arcane protections and can regenerate missing limbs with nonchalant ease. When they are cleaved with a wellplaced blow, they reveal a truly unique and bizarre defence. The Daemon simply splits into two halves, which reshape themselves into smaller, blue-hued copies of the original. These two new Daemons change personalities as well as colours, becoming petty and morose, constantly whining and squabbling amongst each other about whose fault it was that they ended up Blue Horrors instead of Pink. However, they are just as dangerous as in their original form.
 
@@ -12006,8 +11326,6 @@ Movement: 6/12/18/36 Wounds: 20 Armour: Natural Armour (6 All) Total TB: 10 Skil
 
 For some, the greatest terror is the failure of the mortal shell. Decay, pestilence, and rot are constants in a galaxy populated with an uncountable number of living souls. Life begets filth and plague, and in a twisted mockery of this fact, it is human life which begets the lesser daemons of the Lord of Flies. When Nurgle’s ubiquitous Rot consumes the body of a human victim, the soul is likewise consumed. This process brings into being the wretched Plaguebearers. These one-eyed daemons appear as frail, wasted human bodies with bloated stomachs, long gangling arms, and broad mouths full of broken fangs and dripping with infectious spittle. Their foreheads are peaked with a single ivory horn, crusted with dried blood, mucus and pus. In their gnarled hands, they carry thick, rusty cleavers and broad slashing blades which they use on the battlefield to spread their virulent infections. Surrounded by a thick cloud of enormous black flies,
 
-355
-
 <!-- page 357 -->
 
 they are a horrific foe, even from across the field of battle, as their host buzzes with the wings of the flies and rumbling with a dolorous dirge. The body of a Plaguebearer appears weak and fragile, but their constant exposure to the vilest concoctions of Nurgle’s cauldron has made them unnaturally resilient. Inured to pain, ignorant of the idea of injury, they fight on, even laughing at the sight of their own dismemberment. The attitude of a Plaguebearer is often more frightening to mortals than their appearance. They solemnly drudge along, steady in the suffering and despair they cause. This is not some sadistic pleasure, like that of Slaanesh, but rather a determined appreciation of Nurgle’s genius, a devotion of his art and an acknowledgment of eventual disintegration of all things. Their wish to spread disease is driven by their wish to share their Father’s gifts with the galaxy. As they march, they chant out the list of poxes, plagues, and pestilence their Father has created, ever certain in their growing number and increasing virulence.
@@ -12019,8 +11337,6 @@ WS BS S T Ag Int Per WP Fel Inf
 5 10 35 21 43 56 30 28 31 35 1 1 - -
 
 Movement: 3/6/9/18 Wounds: 20 Armour: None Total TB: 10 Skills: Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one) (Int). Talents: Crippling Strike. Traits: Daemonic (+5), Dark Sight, Fear 3, From Beyond, Natural Weapons, Unnatural Strength (+1), Warp Instability. Weapons: Claws and teeth (1d10+7 R; Primitive (6), Tearing, Toxic ) or Plague Sword (1d10+8 R, Pen 4, Balanced, Toxic [2]). Infected Wounds: Whenever a target fails the Toxic Test from a Plaguebearer’s attacks they also suffer 1d5 Toughness
-
-356
 
 Damage. This takes into account the Plague Sword’s rules. Vomit: As a Half Action, a Plaguebearer can vomit on one victim within five metres. It must succeed on a Ballistic Skill Test to hit its foe. The target may Dodge the spew but may not Parry it. On a successful hit, the vomit deals 1d10+5 Damage. If the attack would deal Critical Damage, the vomit deals 2d10 points of Toughness Damage. Daemonic Presence: All enemies within 10 metres of a Juggernaut suffer –10 penalty to Willpower Tests.
 
@@ -12054,8 +11370,6 @@ Movement: 6/12/18/32 Wounds: 232 Armour: None Total TB: 22 Skills: Awareness (Pe
 
 Constant change, mutation, and evolution are the physical hallmarks of the servants of Tzeentch. These beings, beholden to the God of ambition, magic and knowledge, rarely rest in any single form for long. They exist in an eternal struggle for perfection through change. For most, it is a material perfection they seek. For those truly devoted to the ways of Tzeentch, physical perfection comes as a distant second to mental and metaphysical perfection. Among all his servants, the Lords of Change have most closely attained this wholly unattainable notion of perfection. Beings of overwhelming mental acumen, commanding awe-inspiring magical powers and possessed of peerless skills of manipulation and deceit, the Lords of Change are rightly feared throughout the galaxy. Their reputation for twisting the ambitions of men and alien into contorted monuments of perversion is enough to drive even the most humble agent to paranoia and suspicion. In realspace, these creatures appear as towering beings with gangling limbs, vast feathered wings, and a hook-beaked head resting on a long, crooked neck. Their hunched shoulders are often draped with what looks like the robes of a high priest or a court wizard from ages long-past. Their bent, bird-like legs are scaly and end in vicious talons; their lank arms terminate in broad, clawed hands. Their enormous wings sprout from their shoulders and are of an indeterminate colour, seeming to change their hue and tone with each passing second. Most Lords of Change carry long ceremonial staves, which they use to channel their considerable psychic power. These powerful daemonic
 
-357
-
 <!-- page 359 -->
 
 servants of Tzeentch carry themselves with a regal grace, though when driven to action their savagery is remarkable. Few beings in the galaxy can claim to possess greater stores of knowledge than a Lord of Change, and this holds true on the battlefield as well. The greater daemons of Tzeentch craft strategies and tactics as though battles were game-boards and their forces were merely pieces. They utilise their great magic to steer the flow of battle and bolster their own forces as well as to annihilate their enemies. The battle plans of these beings of supernatural genius seem to script the engagements as much as anticipate possible events. Should a Lord of Change be confronted with a being with psychic powers comparable to its own, it is not unheard of for the greater daemons of Tzeentch to wade into close-quarters combat. Their incredible reach and sharp talons are the match of most mortals should these powerful ps ykers ever resort to such a confrontation.
@@ -12067,8 +11381,6 @@ WS BS S T Ag Int Per WP Fel Inf
 16 16 54 63 45 63 54 99 72 81 4 5 5 0
 
 Movement: 5/10/15/30 Wounds: 180 Armour: None Total TB: 16 Skills: Awareness (Per), Command (Fel)+20, Commerce (Int), Common Lore (All) (Int) +20, Deceive (Fel)+20, Dodge (Ag), Forbidden Lore (All) (Int)+20, Inquiry (Fel)+10, Interrogation (WP)+10, Intimidate (S), Logic (Int)+20, Linguistics (Int)+20, Medicae (Int), Parry (WS), Psyniscience (Per), Scholastic Lore (All) (Int)+20, Scrutiny (Per)+20. Talents: Combat Master, Resistance (Psychic Powers) Swift Attack, Strong Minded. Traits: Daemonic (+5), Dark-sight, Fear (4), Flyer (5), From Beyond, Sturdy, Unnatural Strength (+12), Unnatural Toughness (+5), The Stuff of Nightmares. Master of Plotters: All Daemons of Tzeentch are master schemers, their very essence a primal form of deceit and treachery, and the Lords of Change are the greatest masterminds of all. No matter the circumstances, a Lord of Change always has a plan. Once per session, the Lord of Change may add a number of Degrees of Success equal to his Intelligence Bonus to any one Test. Supreme Sorcerer: The Lord of Change may activate any Tzeentch or Unaligned Power; he passes the Focus Power Test automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 9. Weaver of Fates: Lord of Change can turn its gaze upon a mortal and alter their fate. Once per round, as a Reaction, the Lord of Change may force a target to pass a Challenging (+0) Agility or Challenging (+0) Willpower Test. If the target fails, it must immediately spend an Infamy Point as the Lord of Change sees fit. The target may be forced to heal themselves, reroll a failed Test or any other use they could normally make. Daemonic Presence: All enemies within 20 metres of a Great Unclean One suffer –20 penalty to Willpower Tests.
-
-358
 
 ## DAEMON PRINCES
 
@@ -12090,8 +11402,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 14/28/56/112 Wounds: 105 Armour: Flesh-fused Power Armour (8 All but Head) Total TB: 14 Skills: Athletics (S), Dodge (Ag) +10, Intimidate (S) +10, Parry (WS), Survival (Per). Talents: Ambidextrous, Combat Master, Die Hard, Disturbing Voice, Hard Target, Iron Jaw, Leap Up, Lightning Attack, Lightning Reflexes, Preternatural Speed, Psy Rating (6), Swift Attack. Traits: Daemonic (+3), Dark Sight, Deadly Natural Weapons, Fear (3), Size (6), Unnatural Agility (+4), Unnatural Strength (+6), Unnatural Toughness (+5), Warp Instability. Weapons: Claws (2d10+8 R, Pen 0; Tearing), Whip of Perverse † Agony (1d10+8 R; Pen 3; Flexible, Razor Sharp, Special). Favoured by Slaanesh: Ax’senaea has access to any Slaanesh psychic power, and may use them as a Daemonic psyker. Subjugation at First Sight: Anyone who looks upon Ax’senaea is so taken with her majesty that they must defend her. Anyone who looks upon her must make an Easy (+20) Willpower Test or be unable to move as they stare upon Ax’senaea in dumbstruck awe. If they fail by more than two degrees of failure, they immediately move to defend Ax’senaea against any attackers. When attempting to fight Ax’senaea, it is advisable that one keep their eyes closed. †The Whip of Perverse Agony makes Lightning Attacks at a +10 bonus, rather than a –10 penalty. Ax’senaea may make melee attacks against anyone within 3 meters using the whip.
 
-359
-
 <!-- page 361 -->
 
 ## HERETICS
@@ -12109,8 +11419,6 @@ WS BS S T Ag Int Per WP Fel Inf
 26 24 28 31 27 22 31 24 2 2 - -
 
 Movement: 2/4/6/12 Wounds: 8 Armour: Flak Vest (3 Chest) Total TB: 3 Skills: Deceive (Fel), Forbidden Lore (Daemonology) (Int), Forbidden Lore (Heresy) (Int), Intimidate (S). Talents: Double Team, Unremarkable. Weapons: Makeshift Sword (1d10+2 R; Pen 0; Unbalanced), Stub Automatic (Psitol; 30m; 1d10+3 I, Pen 0, S/3/-, Clip 9, Reload Full). Gear: Small Charm, cheap clothes or unwashed robes, 2 clips.
-
-360
 
 #### MUTANT DEVOTEE
 
@@ -12168,8 +11476,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement:4/8/12/24 Wounds: 35 Armour: Light Power Armour (7 All) Total TB: 5
 
-361
-
 <!-- page 363 -->
 
 Skills: Athletics (S), Awareness (Per), Charm (Fel), Command (Fel) +30, Dodge (Ag), Intimidate (S) +20, Parry (WS) +20, Survival (Per). Talents: Blademaster, Combat Master, Crippling Strike, Crushing Blow, Swift Attack. Traits: Unnatural Strength (2), Unnatural Toughness (1), Unnatural Weapon Skill (2) Weapons: Chainglaive (1d10+12 R, Pen 5, Tearing), Bolter (Basic; 100m; S/3/–; 1d10+5 X; Pen 4; Clip 24; Reload Full; Tearing) Gear: 5 bolter clips, any items of Extremely Rare scarcity or lower, as appropriate to the character. May possess a voidship.
@@ -12177,8 +11483,6 @@ Skills: Athletics (S), Awareness (Per), Charm (Fel), Command (Fel) +30, Dodge (A
 #### TECH-ASSASSINS
 
 The tools of war crafted by the Adeptus Mechanicus vary wildly, including such extremes as tiny weapons the size of a single finger to massive Ordinatus engines capable of levelling entire mountains. Those Magi who have turned their backs upon the orthodox Cult Mechanicus are often even more inventive. The designs of these traitor techheretics often create bizarre fusions of technology and the corruptive energies of the warp. In the Screaming Vortex, one such invention is the Tech-Assassin. No two Tech-Assassins are alike; each one is an individual hand-crafted masterpiece, tuned and optimized for a particular style of murder. Because of their specialised nature, Tech-Assassins are subtle but significant factors on the battlefield. They scout ahead of the main force, ghosting into an enemy position to remove an important leader or sabotage a vital resource. On the half-world of the Hollows, the Dark Magos known only as the Exospectre has spent centuries perfecting his preferred weapon of choice: the Maestro pattern Tech-Assassin. These swift and lethal servants are his most fiendish designs and are armed with all manner of unspeakably lethal weapons. Maestro pattern Tech-Assassins are gaunt, spindly creatures, swathed in ragged robes and notable for the cruel gleam of their tripartite hunter-optics from beneath their hoods. Far more autonomous and capable than any servitor, Tech- Assassins ceaselessly hunt their prey once on the trail of their assigned target. A Tech-Assassin may lie in wait for weeks at a time, patiently motionless, until the chosen enemy is detected by inbuilt augur arrays. Only then does the creature explode into motion, its robes flaring like the wings of a raptor as it stoops to the strike. Gravity plates allow the Tech-Assassin to move effortlessly over nearly any terrain. Its torso contains a powerful quantum field generator that shrouds the creature from detection, confounding tech-sensors and confusing the naked eye with shifting patterns that blend with its surroundings. The Maestro pattern’s hands contain a series of serrated, retractable power-blades and it is usually equipped with an MIU- linked shoulder-mounted hellgun. However, the most dangerous weapon employed by the Maestro pattern is the tesseract bomb. When activated, this devastating weapon shunts a portion of its surroundings into a pocket dimension, violently disrupting the molecular structure of anything caught in the blast. In addition, the Exospectre commonly installs a command circuit into the Maestro pattern and accompanies it with a pack of hell-constructs named Velocireapers. These beast-like creatures are a form of lobo-chipped servitor, built around
-
-362
 
 a sophisticated sentinel array and armed with razor-sharp fangs and claws. Savage and feral, the Velocireapers must be precisely controlled by the Tech-Assassin’s command circuit lest they frenzy and attack anyone nearby.
 
@@ -12228,8 +11532,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 2/4/6/12 Wounds: 5 Armour: None Total TB: 3 Skills: Awareness (Per), Common Lore (Imperium) (Int), Linguistics (Int)+10, Trade (any one). Talents: None. Weapons: Unarmed (1d5–1 I; Pen 0). Gear: Robes, data-slate, 1d5 Thrones, auto-quill, parchment.
 
-363
-
 <!-- page 365 -->
 
 #### IMPERIAL GUARDSMAN
@@ -12247,8 +11549,6 @@ Movement: 3/6/9/18 Wounds: 10 Armour: Guard Flak Armour (4 All) Total TB: 3 Skil
 #### BOUNTY HUNTER
 
 The members of the Inquisition guard their secrets jealously for fear that the knowledge of what horrors they face may corrupt the hearts and distort the minds of lesser men. Despite this, there are those who have seen the darkness and faced corruption willingly and come out the other side unscathed. The threats faced by the Calixian Inquisition are beyond counting and there are vast stretches of void where the official agents of the Inquisition hold no sway. There comes a time when the services of such men is needed for the safety of the masses. When a rogue psyker or fugitive heretic flees the bounds of Imperial space into the frontier regions of the galaxy, the agents of the Calixian Inquisition, few as they are, are likely to employ an experienced bounty hunter to retrieve them.
-
-364
 
 There are a near-infinite variety of Bounty Hunters in the galaxy, from cold-hearted individuals who work only for Thrones and kill anyone who stands in their way, to doughty and reliable veterans who behave according to their own code of honour. They work for an equally varied assortment of clients, from the Imperial Adeptus and planetary nobles to merchant factors and even xenos agents. However, to be successful in a dangerous profession, each must have proven themselves capable of dangerous and potentially fatal tasks. The bounty hunters employed by the Ordo Calixis are often reliable and resolute, willing to use whatever means, methods, and tactics necessary to recover their prey and bring them to the fearsome punishments of their Inquisitorial masters within the Tricorn Palace on Scintilla. Existing on the fringes of Imperial law, bounty hunters of this sort may possess strange and fantastic technology, sometimes even of xenos origin. It is for this reason that the services of such men are typically employed by those Inquisitors of a more radical bent.
 
@@ -12278,8 +11578,6 @@ Movement: 3/6/9/18 Wounds: 25 Armour: Terminator Armour (14 All) Total TB: 8 Fat
 
 Talents: Ambidextrous, Bulging Biceps, Hatred (Daemons), Hatred (Chaos Space Marines), Heightened Senses (Hearing, Sight), Nerves of Steel, Quick Draw, Resistance (Cold, Heat, Poisons, Psychic Powers), Psy Rating 2, Swift Attack, True Grit, Unarmed Warrior. Traits: Amphibious, Unnatural Strength (4), Unnatural Toughness (4). Weapons: Astartes Storm Bolter (100m, S/2/4, 1d10+9 X, Pen 4, Clip 60, Rld Full, Reliable, Tearing, Storm), Nemesis Force Sword (1d10+13 R, Pen 8, Balanced, Force, Sanctified). Gear: 5 Bolter Clips, Force Field (Field Rating 35). Astartes Enhancements: Space Marines have all the organs and other enhancements of Chaos Space Marines found on page 49. Grey Knight Psyker: Grey Knights are psykers, and have access to Psychic Powers from the Divination and Telepathy Disciplines as the GM sees fit. In general they do not use offensive Psychic Powers from these Disciplines, relying on their Force Weapons and Nemesis Hammer Hand. Nemesis Hammer Hand: The Pysker hardens his muscles and brings down the wrath of the God-Emperor of Mankind in powerful strikes with his melee weapon. This is a Psychic Power that requires a Challenging (+0) Willpower Test, requires a Half Action to manifest and is a Free Action to Sustain. While active, this power adds 4 to the Unnatural Strength trait of any Grey Knight allies within 10 metres. †The Grey Knight’s Strength includes the +30 Strength from the Grey Knight’s Terminator Armour.
 
-365
-
 <!-- page 367 -->
 
 #### MINISTORUM CLERIC
@@ -12297,8 +11595,6 @@ Movement: 2/4/6/12 Wounds: 14 Armour: Chain Reinforced Robes (3 All except Head)
 #### Confessor
 
 On the field of battle, the soldiers of the Imperium are faced with horrors which can drive a jaded mind mad, twist a courageous heart to cowardice and wrench a faithful man to heresy. To guard against such terrors, the servants of the corpse-emperor employ men and women whose devotion to the Ecclesiarchy is fanatical in the extreme. Though they are also clerics of the Adeptus Ministorum, these champions of the faith inspire their charges to acts of incredible daring and fervour, their righteousness acting as a beacon of hope to those around them. Their prayers gird their followers against physical harm from the creatures of the warp and the psychic lashing of errant witches. As a sign of their courage and faith, these spiritual soldiers of the Imperium wield powerful melee weaponry, rushing headlong into the enemy, firm in their belief that the Emperor
-
-366
 
 will guard them from harm. Indeed, the prayers and rites of these blessed warriors spell doom for the daemons of the warp, their blades wreathed in holy flames and their souls armoured with words of faith. Believing battle to be an act of true faith, these faithful servants anoint their weapons with the shed blood of the enemies of mankind and lay low those who would harm the men and women in their care. Confessors are Elite foes that use the Ministorum Cleric Profile, with the following changes: • Increase WS and S by +10. • Add Dodge (Ag) +20 to their Skill List. • Add Blademaster, Crushing Blow, Frenzy, Iron Jaw and Resistance (Psychic Powers) to their Talent List. The bonus for Crushing Blow is included in their weapon profile. • Replace their weapons with a Chain Greatsword (2d10+8 R; Pen 3; Sanctified, Tearing, Unwieldy). In addition, Confessors gain the following special ability: Litany of Hate: The Confessor’s loud condemnation of all things Anti-Imperial allow him to share his Hatred with those around him. So long as he is able to speak, all allies within earshot count as possessing all of his Hatred Talents.
 
@@ -12330,8 +11626,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 3/6/9/18 Wounds: 35 Armour: Concealed Mesh (5 All) Total TB: 4 Fate Points: 4 Skills: Athletics (S), Awareness (Per)+10, Command (Fel) +20, Common Lore (War, Imperium, Ecclesiarchy) (Int), Dodge (Ag)+20, Forbidden Lore (Warp, Daemons, Psykers) (Int), Interrogation (WP) +20, Linguistics (Int), Parry (WS)+30, Psyniscience (Per) +20.
 
-367
-
 <!-- page 369 -->
 
 Talents: Air of Authority, Crippling Strike, Crushing Blow, Hatred (Daemons), Iron Discipline, Into the Jaws of Hell, Lightning Attack, Nerves of Steel, Resistance (Psychic Powers), Psy Rating 4, Swift Attack, True Grit. Weapons: Anointed Plasma Pistol (Pistol; 40m; S/2/—, 1d10+8; Pen 8; Clip 20; Rld 4 Full; Proven 4, Maximal, Sanctified, Never Overheats), The Twice-Blessed Spear (1d10+10 R, Pen 12, Balanced, Force, Sanctified). Gear: 2 Plasma Pistol Clips, Sanctified Field (Field Rating 50, Overloads on a 01), Inquisitorial Rosette Psychic Powers: Victoria Aldrich possess all of the psychic powers from the Telekinesis Discipline (see page 225). In addition, she possess the Nemesis Hammer Hand Psychic Power. Nemesis Hammer Hand: The Pysker hardens her muscles and brings down the wrath of the God-Emperor of Mankind in powerful strikes with her melee weapon. This is a Psychic Power that requires a Challenging (+0) Willpower Test, requires a Half Action to manifest and is a Free Action to Sustain. While active, this power adds 4 to the Unnatural Strength trait of any ally within 10 metres. Inquisitorial Mandate: Harsh and powerful is the Inquisition, and Victoria Aldrich wields that power as deftly as she wields her spear. As a Free Action or Reaction she may spend one Fate Point to allow all allies benefiting from her Into the Jaws of Hell Talent to make an additional Attack Action during their turn (they may still only make two Half Actions or one Full Action). Xenos
@@ -12345,8 +11639,6 @@ he galaxy is vast, and filled with far more life than simply humans. Strange rac
 ## NECRONS
 
 The Necrons are an immortal legion of metal soldiers, the result of the vilest betrayal and a force of unmitigated destruction. The Imperium as a whole is still ignorant to the threat that looms beneath the surface of worlds dotting the galaxy. These abominations have existed since before mankind and even before the Eldar Empire; it is possible that the Necrons predate any race living today. It is thought that these metal soldiers act under the guidance of more powerful forces and vague reports and pict-recordings have shown enormous ethereal beings of godlike power or tall, stern Necrons bearing long staffs or wearing ragged cloaks.
-
-368
 
 Stories tell of an ancient race, desperate and dying, which made pacts with these god-beings to ensure their immortality. It is said that among the god-beings there was a peerless trickster, and through his machinations the dying people were trapped in their immortal shells. Since that time, the race lay dormant on their tomb worlds, awaiting a time when they might once again rise to eminence. The few reports which have circulated of attacks by these grave-silent legions depict a foe entirely without mercy or morality. They kill without hesitation and few know the fate of the unfortunate victims who are taken alive. The Disciples of Chaos have long suspected a forgotten force slumbered beneath the surface of worlds scattered throughout the galaxy. To gain command over the secrets of these ancient terrors, some Champions have delved into the silent tombs. None of these ambitious warriors have ever returned.
 
@@ -12398,8 +11690,6 @@ Movement: 5/10/15/30 Wounds: 30 Armour: Machine Trait (8 All) Total TB: 10 Skill
 
 The glinting metal skull and skeletal chassis of a Necron Warrior is a bone-chilling sight on the battlefield. The basic trooper of the Necron legions, these warrior-machines are the most ubiquitous Necron form. They are simple in function, but the technology to which they owe their existence is beyond even
 
-369
-
 <!-- page 371 -->
 
 the most skilled tech-savant. It has been reported that each individual Warrior is shaped from some sort of self-repairing metallic substance. This material, dubbed “living metal” in official records, is entirely unknown outside the Necrons themselves. This substance is capable of repairing even the most grievous damage, given enough time, and it is not unknown for disabled Necron soldiers to return to a functioning state several times over the course of a single engagement. If entirely disabled, the remains of a Necron construct phase from reality using some sort of powerful teleportation technology. It is postulated that these remains return to a safe location aboard a Necron Tomb Ship for repairs. It is for this reason that no actual remains of Necron technology have ever been found for study. Another aspect of Necron technology that has been heavily speculated upon is their gauss weaponry. The mainstay weapons technology of the Necrons, the gauss flayer and its derivatives, use arcane sciences to magnetically strip their target of its armour, flesh, and bone, one atom at a time. These horrific devices leave no trace of their victims, literally vaporising them, and work as well on the thick armour of vehicles, buildings, and even bunkers as they do on human flesh—devastating weapons against which there is little protection.
@@ -12409,8 +11699,6 @@ the most skilled tech-savant. It has been reported that each individual Warrior 
 WS BS S T Ag Int Per WP Fel Inf
 
 8 8 30 45 45 45 25 25 30 40 15 - -
-
-370
 
 Movement: 3/6/9/18 Wounds: 20 Armour: Machine Trait (6 All) Total TB: 8 Skills: Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20. Talents: Crack Shot. Traits: Size (5), Machine (6), Unnatural Strength (+4), Unnatural Toughness (+4), Regeneration 5. Weapons: Gauss Flayer (Basic; 100m; 1d10+8 E; Pen 3; S/2/—; Clip —; Reload —; Gauss), Weapon Blade (1d10+8 R; Pen 2; Unwieldy).
 
@@ -12448,8 +11736,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 8/16/24/48 Wounds: 15 Armour: Xenos Mesh (3 All) Total TB: 3 Skills: Acrobatics (Ag)+30, Athletics (S)+20, Awareness (Per) +20, Charm (Fel)+10, Command (Fel), Deceive (Fel)+20, Dodge (Ag)+20, Forbidden Lore (Daemonology) (Int), Parry
 
-371
-
 <!-- page 373 -->
 
 (WS) +20, Scrutiny (Per), Slight of Hand (Ag)+10, Stealth (Ag)+20. Talents: Ambidextrous, Blade Dancer, Combat Master, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Sidearms, Step Aside, Swift Attack, Two-Weapon Wielder (Ranged, Melee). Traits: Unnatural Agility (+3). Weapons: Harlequin’s Kiss (1d10+8 R; Pen 10; Tearing), Shuriken Pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Reload 2 Full; Razor Sharp; Reliable). Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed Dodge Tests. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a field rating of 35 that cannot be overloaded.
@@ -12465,8 +11751,6 @@ WS BS S T Ag Int Per WP Fel Inf
 9 62 47 42 41 59 55 59 62 61 - -
 
 Movement: 9/18/27/52 Wounds: 28 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: Acrobatics (Ag)+20, Athletics (S)+10, Awareness (Per), Charm (Fel)+10, Command (Fel), Deceive (Fel)+20, Dodge (Ag)+20, Forbidden Lore (Daemonology) (Int)+20, Parry (WS),
-
-372
 
 Scrutiny (Per), Slight of Hand (Ag)+20, Stealth (Ag)+20. Talents: Talents: Ambidextrous, Blade Dancer, Blademaster, Combat Master, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Psy Rating 8, Sidearms, Step Aside, Swift Attack, Two-Weapon Wielder (Ranged, Melee), Warp Lock † Traits: Fear (2), Unnatural Agility (+4). Weapons: Witchblade (1d10+14; Pen 8; Power Field, Balanced, gains Pen equal to Shadowseer’s base Psy Rating), 4 Creidann (Thrown; 12m; S/—/—; —; Pen 0; Clip 1; Blast [5], Hallucinogenic [4]). Equipment: Rune stones. Psychic Powers: The Shadowseer is a prodigious psyker and knows all powers from the Telepathy, Divination, and Telekinesis Powers found on pages 223-228. In addition, the Shadowseer knows the Veil of Tears Psychic Power as noted below. Veil of Tears: This is a psychic power with the subtype of Concentration. It requires an Ordinary (+10) Willpower Test to manifest, and may be manifested and sustained as a Free Action. While this power is active, any enemies wishing to make a ranged attack or ranged Psychic Attack at the Shadowseer or any ally within a radius equal to the power’s Psy Rating must pass a Very Hard (–30) Awareness Test. If they fail, they must still attack but their shots go wild and miss completely (they cannot hit no matter what they roll). This power may not be Pushed, but using it never generates Psychic Phenomena. Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can reroll failed Dodge Tests. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a field rating of 35 that cannot be overloaded. †The Fear Trait only affects those in melee with the Shadowseer, and does not take affect if for some reason the target cannot see.
 
@@ -12494,8 +11778,6 @@ Movement: 8/16/24/48 Wounds: 12 Armour: Kabalite Armour (4 All) Total TB: 3 Skil
 
 Few beings inspire fear among a race so cruel and perverse as the Dark Eldar, but there is a creature whose black soul frightens even the most jaded Archon, and it is one with which the fallen Eldar are intimately familiar. The Mandrake is a creature of pure hatred and shadow, come from another dimension to slake their avarice for souls and the intangible manifestations of pain and suffering. Beings of inky blackness, their vaguely humanoid forms are mantled with swirls of cold light, which seem to burn brighter as they gorge on misery and pain. While Mandrakes appear mostly humanoid, their movements belie their unnatural nature and those who see them find them u n s e t t l i n g in the
 
-373
-
 <!-- page 375 -->
 
 extreme. When viewed up close, the face of a Mandrake is a smooth slate, which only occasionally manifests a pair of eyes or a mouth, each burning with cold light from within. Wreathed in a rime of frost, the otherworldly creatures are able to channel this cold fire to wrack their foes with icy blasts. In battle, these beings of darkness wield hellish cleavers, serrated blades, and sickles, the rusty armaments of a daemonic butcher. These beings of ineffable darkness work alongside the Dark Eldar under pacts of loyalty and service sworn between themselves and the Kabal’s Archon, in exchange for payments of slaves or other, more esoteric costs. A Mandrake may ask for a shadow, a heartbeat, or a true name as payment. While they are notorious liars and betrayers, few Archons fail to honour their pacts with the Mandrakes, as it is believed that the tattered skins the Mandrakes wear about their legs are the flayed flesh of those who have broken faith with them. The Dark Eldar tell tales of Mandrakes clawing their way through the shadows of the living to enter reality and drag their victims back to their dark hell.
@@ -12511,8 +11793,6 @@ Movement: 8/16/24/48 Wounds: 18 Armour: None Total TB: 3 Skills: Acrobatics (Ag)
 #### INCUBUS
 
 Among the Dark Eldar, an Archon holds his position only by his ability to defend it; loyalty and trust are entirely alien concepts. The only sure way to ascend the ranks of the Dark Eldar hierarchy is to assassinate the one who holds the position above you. As such, no Archon
-
-374
 
 would dare trust his own followers to guard him in battle. For those in power, there is only one recourse for protection beyond their own personal skill: the peerless warriors known as Incubi. Loyal only to their own caste, these cold killers have no need for political manoeuvring and advancement. The Incubi are paragons of martial skill, trained in every possible form of melee weapon, though unwavering in their preference of the klaive, a brutal weapon of perfect form and balance. Only the Klaivex, the most skilled members of their caste, deviate from their dedication to the klaive, and even these wield a variation of the exemplar blade. These demi-klaives are a matched pair of blades, which can be used separately or linked together to form a truly massive blade. The Klaivex may also carry a bloodstone, an artefact forged from the shattered soulstone of an Eldar Exarch, brutally stripped from a vanquished foe. Incubi master the art of death for one simple reason: killing. Murder is the only thing that drives the Incubi, as their lust for death has overcome all other thirsts, even their need for pain and misery. Their dedication to martial excellence is only a means to an end, and they have no reverence or respect for it as an ideal; it is merely the tool with which they harvest their crop of fallen adversaries.
 
@@ -12538,8 +11818,6 @@ Movement: 8/16/24/48 Wounds: 23 Armour: Incubus Warsuit (8 All) Total TB: 4 Skil
 
 alse Prophets is a short adventure to unify a newly formed group of Heretics and bring them together. Within the Screaming Vortex is the world of Kymerus. A veritable wasteland, Kymerus is known for its intense temperatures, continent-sized, wind-scoured plateaux, and lifeless landscapes. Besides the breathable air, Kymerus contains few features that encourage life. Here, many years ago, the vessel Light of Ascension came to its final rest after being battered by the storms of the Halo Margins. Why it escaped from certain destruction in the grips of the storms, none can say. Those corpses found in the wreckage displayed visages of such pain and despair that the Acolytes of Tzeentch who live on Kymerus named the place defiled and erected a temple upon the ruins—the Temple of Lies. In False Prophets, the Heretics arrive at the temple, on invitation, to receive a reading of their destiny from the temple’s Mendacious Oracle, the infamous Renkard Copax. After ascending the labyrinthine central tower (perhaps taking a moment to explore a lore-filled chamber on the way), Renkard receives them. He asks strange questions of the Heretics to ensure that his predictions are correct and concern them directly. When satisfied, rather than dispensing his prophetic visions to the Heretics, he instead delivers them into the hands of a detachment of deadly warriors and psykers—his invitation to the temple is a trap. If they survive, the Heretics must escape the Temple and find Copax, confronting him as he meets with powers more deadly than even him. Should they defeat Copax, they can make their way to Carrion Corpse, the planet’s one space port and the Heretic’s only hope to escape Kymerus, before making way toward new adventures. This short adventure provides Game Masters with a means to unify—if tenuously—an otherwise disparate group of individuals through a shared destiny of galaxy-shaking importance. Additionally, False Prophets has leading material for future adventures ideal for a long running campaign but that can be easily modified or outright changed to suit other ideas GMs might have. Before running False Prophets, GMs should prepare with an eye toward certain factors. The design of this particular adventure leaves abundant space for Heretics of every kind to shine as individuals. GMs should get to know the backgrounds of each of the Heretics and their past as a group (if they have one) in order to fill in what the Torestus has to say about their destiny.
 
-376
-
 ## The Temple of Lies S
 
 ince its founding, the Temple of Lies serves as a repository of truths, a site for supplicants seeking favour from the God of Change and Master of Sorcery, and a bastion for those in search of knowledge beyond mundane grasp. The land encompassing the base of the Temple embraces its sacred sights: the warped metal holds of the destroyed Light of Ascension scattered across miles of foothills and the preserved remains of the unfortunate crew, both of which serve as shrines and occasional living quarters for temple functionaries. Built upon the largest portion of the wreckage are the main halls of the temple itself, a structure of twisting metal encircled by Screamer-drawn chariots. Within, vast stores of knowledge fill shelf after shelf in cold, voluminous chambers, lightly populated with studious devotees and servitor caretakers. Tomes and data slates on various and sundry topics enlighten scholars within the labyrinthine tower, organised in such an unintelligible way that it requires an experienced guide to find anything. Of note is the Akrinus Chamber, named for the founder of the temple itself, where the most valuable texts are stored. Among them are tomes of stories, few with any reference to historical context, that are thought to have prophetic value and are only ever examined by special guests and the temple’s masters. As a rule, the higher a chamber is positioned within the temple, the more important the content hoarded therein and therefore the more tightly it is secured. Beyond the lowest sections of the Temple, special permissions must be granted for explorers to gain access to the vast stores of information.
@@ -12557,8 +11835,6 @@ rooms of lore still manage to fill every metre of space between the Chamber of S
 #### THE TEMPLE’S PURPOSE
 
 In the centuries after its construction, the temple has come to serve a rare oracular purpose. Those men whose futures enter the prophetic visions of the temple’s High Oracle, whether noted for their great deeds or those events yet unseen, have on rare
-
-377
 
 <!-- page 379 -->
 
@@ -12582,8 +11858,6 @@ he following is a brief summary of the plot of False Prophets, plus the plot and
 
 High Oracle Renkard Copax administers the temple’s business indirectly through a legion of functionaries and underlings. His chief ceremonial duty is to dispense prophetic proclamations as they come to him in his studies of the texts within the Akrinus Chamber. These proclamations are few and far between at best; his arcane studies require forging connections between the content of seemingly unrelated
 
-378
-
 tomes and painstaking research to distinguish which texts are purely fictional and which contain enough truth to be useful. While channelling the warp with psychic power and anchoring his mind in these texts, visions present themselves as portals to the future. These visions contain both direct images of real people and events as well as metaphors drawn from the anchoring texts themselves. Copax recently sent missives to the Heretics. An ancient tome, once discarded as mere fiction, came to Copax’s attention and upon considering it, he received a vision: he foresaw an event of revolutionary but cataclysmic proportions. Unknown to the Heretics, he has summoned them, not to divulge their place in the future of the Screaming Vortex, but instead to alter the course of history by destroying them before this prophecy can be fulfilled. Wishing to prevent any mishap by sending assassins and potentially losing track of his marks, he has chosen to summon them directly into the temple where he can be sure they are properly taken care of. Though renowned for his wisdom, Copax may have underestimated the Heretics. Now, his overreaching hubris may prove his downfall. The tome from which this prophecy was derived is called the Torestus, an epic saga detailing the life of Tor, a half-god hero, and his trials to save his people. Tor’s adventures lead to political upheaval and revolutionary change. Analogous events relevant to the Screaming Vortex and the mystical visions it inspired set the Mendacious Oracle on edge. He believes that the current era is drawing to an end and that the Heretics have a place in the coming times of change and upheaval. Additionally, his prophecy has shown his own
 
 <!-- page 380 -->
@@ -12600,8 +11874,6 @@ powerful that he should threaten their sovereignty, they forged in him a seed of
 
 The primary objective of False Prophets is straightforward— escape the Temple of Lies after securing the Torestus. The adventure begins with the Heretics travelling to Kymerus and arriving on the planet’s surface. There they must journey to the Temple, receiving the opportunity to explore it. During this time, they are also ambushed by a rival warband—petty warriors angered that the Heretics are receiving this prophecy instead of them. Prior to the main action, Heretics have ample opportunities to further their individual or selfish goals while developing relationships with one another. Some individual goals can cause conflict within the group. GMs should play this up, making the most of character development while keeping the importance of the main plot at the forefront so that potential conflicts do not get out of hand. After getting a chance to explore the temple, Mendacious Oracle Renkard Copax invites them to the Akrinus Chamber under the pretence of discussing his visions. He uses this meeting to ensure his guests are indeed those the prophecy refers to. Once satisfied that they are who they claim to be, he closes the Torestus, leaves it on a table, and exits the room as guards and renegade psykers enter the chamber and attempt to finish the Heretics off. Only Renkard and the few guards present in the Akrinus Chamber are aware of the clandestine operation to destroy the Heretics. Renkard wants no hint of his plans to be made available to anyone who might bleed them out. However, before he springs his trap, the Word Bearers Chaos Space Marines of the Prophets of the Blighted Path arrive at the Temple. Copax cannot afford to ignore such powerful allies, and thus when he springs his ambush he must leave the chamber to meet with them, trusting in his henchmen to finish the Heretics off. Assuming they survive the betrayal, the Heretics take the Torestus from the table and begin their escape. They have to navigate their way down the stairs (avoiding or engaging Inevitable Guards on the way), then arrive at the Temple
 
-379
-
 <!-- page 381 -->
 
 #### THE ORACLE’S VISIONS AND TOR’S ADVENTURES
@@ -12609,8 +11881,6 @@ The primary objective of False Prophets is straightforward— escape the Temple 
 The specific contents of the Mendacious Oracle’s visions and the adventures of Tor and the Darisians are up to the GM to decide based on the backgrounds and goals of the Heretics in his group. These visions should both tie the Heretics together and involve them in such a way as to make this adventure of personal interest to each of them. For players who have not come up with goals for their Heretic, use the Torestus to plant some suggestions. After all, this is their grand destiny. GMs should invent city-states in the Torestus narrative that serve as analogies to places of interest in the Screaming Vortex and the Imperium beyond. Such analogies should never be clean and direct but require some interpretation on the part of the Heretics. Use these analogies as sources of potential exploits, making the Heretics feel as though the Torestus is an analogy of their own adventures. The Torestus should mainly foreshadow events and provide vague clues but never directly state how an objective should be achieved. Additionally, the connection between a story in the Torestus and an event in the Screaming Vortex may remain far from obvious before the event starts taking place. This means GMs don’t need to come up with every story at once but instead can come up with a story when, in game, it becomes apparent that there is a relation. The details of the revolutionary change the Heretics are supposed to undertake are left intentionally vague so that GMs can put together grand plans for the Heretics in their games. However, an obvious place to start concerns the current power vacuum and struggles for supremacy between the rival warbands in the Screaming Vortex and could play into the concept of organizing and leading a Black Crusade. Players may also come up with interesting interpretations of stories that do not fit perfectly with a GMs plans. When that is the case, it does not hurt to reward them by changing the story a bit to fit their interpretation. This gives players a more direct role in a major aspect of a roleplaying game—collaborative storytelling. Another interesting aspect of the Torestus is that it’s incomplete. Great chunks of it are missing and the GM can have his players discover sections throughout their adventures. This way, the GM does not have to introduce the entire Torestus at once, but can dole it out as needed to further the adventures of the players. SAMPLE STORY: THE BARBARIANS OF MAUL
 
 Tor came upon a haphazard collection of shacks and hovels after completing a long journey, desperate for food and shelter. He discovered, to his dismay, that the thieves and wretches that settled here were in as poor a shape as he. As it turned out, the band had experienced regular visitations from its own dead—walking corpses from a battle that took place on the land many years ago. They haunted the countryside and attacked travellers, forcing travellers to seek shelter within the settlement’s walls. Tor agreed to rescue them in exchange for nothing more than shelter and food—and a promise of fealty should he become king of Daris later. They agreed to his demands. After he discovered that the dead could not rest because the rival band’s ancestors had recently been restored to power and controlled the very lands the deceased once protected, Tor challenged the ruling descendant to mortal combat. Though he nearly died after being tricked into giving the ruler the upper hand, Tor finally won the battle. The victory came with a cost, however: the defeated rival became an enemy that challenged him, even after he became the ruler of Daris. An adventure based on this section of the epic poem might involve the Heretics when times are hard, wandering into a war between rival warbands. They join up with the one and make some demands in exchange for their help. The true reason the opposing warband is encroaching on the others turf is because of a local despot, recently returned to power, who desires the conflict for his own ends. The canny villain realises that the Heretics are a threat and leads them into a trap, but eventually they win the battle. As a consequence, they gain respect but also make an enemy of the rival warband.
-
-380
 
 <!-- page 382 -->
 
@@ -12630,8 +11900,6 @@ For an established group of Heretics, this hook provides a hook for the entire g
 
 She then hands the Heretics their invitations (page 392) and explains the details concerning the Covenant X’s transportation methods and other arrangements. It is not unlikely that they have heard of the Temple, as it has a place in the history of the Vortex as either a site of great religious significance or as a player of political games. In any case, the Temple is a famous store of texts both ancient and recent. Rarely do folk of common birth have the opportunity to peruse the shelves of lore. Given the breadth of knowledge to be gained from a visit, provide the Heretics with the following tertiary objective. Tertiary Goal: The Temple of Lies provides an opportunity for Heretics to delve into lore normally too arcane or rare to access otherwise. Anyone willing to do some digging and spend some time in research during their brief visit may purchase one Common, Forbidden, or Scholastic Lore Skill at half the current cost.
 
-381
-
 <!-- page 383 -->
 
 #### FIND DAMON’S THIRD TREATISE ON MATTERS RARE (PSYKER, SORCERER, OR APOSTATE CHARACTER HOOK)
@@ -12647,8 +11915,6 @@ Tertiary Goal: Steal the remains of Damon’s Third Treatise. A Heretic who succ
 The Heretic receives the invitation from a lowly coward of a demagogue, Tristam Denieri. He fears the recipient of the missive and would prefer to move on as quickly as possible. He uses contempt and sarcasm as a means to cover his insecurity in the Heretic’s presence. Once the invitation is delivered and the Heretic’s questions have been answered, Denieri arranges for the trip to Kymerus. Read the following:
 
 A short, snivelling man with a nose not unlike a swine’s approaches you. He looks hardly up to the task to speak with you in the way he gathers his robes in sweaty palms and grits his teeth. “It is to my dismay that my station in life leads me to the task of errand boy but as I am sure a person like you must understand, I have little choice,” he sneers. “The master of the Temple of Lies bids me give you this,” he hands you a missive sealed in dark red, crusted wax.
-
-382
 
 Either the Heretic himself remembers (or perhaps an ally informs him) that the temple houses a number of artefacts, some of significant value. One such artefact, Damon’s Third Treatise on Matters Rare, would surely win the Heretic a name in history as well as strike a blow against the cowardly, weakling followers of Tzeentch. Tertiary Goal: Destroy the treatise. This objective may take longer than the adventure itself, especially if another Heretic has taken it for himself. Once successful however, the Heretic receives 2 Infamy and 250 Experience.
 
@@ -12672,8 +11938,6 @@ The port provides a place for the Heretics to assemble, and, also, to wait if th
 
 surrounds himself with youth as best he can and shows an obvious discomfort with the aged. In fact, he is seriously deranged and has a pathological loathing of those his senior that on occasion has led him to commit debauched and clandestine murders against aged patrons. Any Heretics who appear old are likely to receive little warmth from Theon, though they are safe enough as they have arrived under the Temple’s protection. Still, if not friendly, he at least treats patrons in a businesslike fashion and leaves them to their own devices. Private rooms have been reserved for the Heretics to help avoid possible intrusions from any who may plot against the Mendacious Oracle’s guests. In the port, the Heretics may search for information related to the temple, Kymerus, and the local gossip with little effort. With a Routine (+20) Inquiry Test, the Heretics can secure any piece of the following information. The more successes on the Test, the more information the GM can reveal: • Carrion Corpse, composed of no more than 200 occupants at any time, subsists off of modest importation from other worlds in order to feed and maintain its inhabitants. These include preservative-laden and non-perishable foodstuffs, water rations (since most of the water on Kymerus is in its atmosphere), and basic supplies to support the world’s few functioning corpse-starch vats. In exchange, most settlements on the planet mine ores to be exported. More costly imports come in the form of delicacies and finery for the Temple, delivered via ancient compacts with nearby worlds. • The port exchanges services with the Temple for its main source of income, but makes little profit after importation costs. Renkard Copax, though formally only in power over the temple, has significant influence over the port, which is “run” by a loose and shifting alliance of several port elders. • The same families have populated the port and served the temple for generations—birth defects and peculiar behaviour abound, as do minor and disturbing mutations brought on by the Vortex itself. In most cases, they cannot afford to hire a ship to take them off of Kymerus and find that there are worse trappings than living in the temple’s shadow. Even still, Mendacious Oracle Renkard Copax is known for his excesses and though ports interact with him personally only on rare occasions—he disappears for months at a time when exploring texts of lore and other curiosities—when he demands entertainment, death, dismemberment, and humiliation follow. If it were not for his tremendous power in the Screaming Vortex and his considerable defences—at least compared to the capabilities of the port’s inhabitants themselves—they would do away with him post haste. • Many villagers distrust Theron, but none are willing to say why. This information is inferred from observation rather than carousing with the locals. His small staff is youthful, and many seem unnaturally so. His guests range in ages,
 
-383
-
 <!-- page 385 -->
 
 however, though he shows a preference for the younger among them and treats the others with outright disdain when he knows he can get away with it. The port offers no other accommodations and, given the extreme nature of the environment, most elect to stick it out at the lift barge regardless of the way they are treated.
@@ -12685,8 +11949,6 @@ The Heretics’ arrival in the Carrion Corpse does not go unnoticed and, once th
 From outside of the barge, you hear a roaring bellow, echoing around Carrion Corpse. “I am the Disciple of Crox,” a deep voice shouts. “Who will challenge a champion of the Lord of Skulls?” Looking outside, you see a massive giant of a man, clad in plates of ceramite armour heavily caked in blood and dust. His face is hidden behind a steel mask, worked into the snarling visage of a dog. He carries one weapon: a long, two-handed chainaxe. After a long moment, the giant shouts again. “I am the Disciple of Crox! Who will challenge a champion of the Lord of Skulls?”
 
 The Disciple remains outside the tavern for the entire night, shouting his challenge. If none answer by that point, he gives up and wanders away (the tavern’s patrons inform the Heretics of this). However, the Heretics may decide to answer the Disciple’s challenge. The guidelines of the challenge are simple. Single combat, melee weapons only, and no quarter given. The profile for the Disciple is provided on page 390: If a devotee of Khorne, Nurgle, or an unaligned Heretic challenges and defeats the Disciple, they gain +1 Infamy. The Disciple is well known on Kymerus and beyond (via the supply ships that regularly stop here) and such a feat earns respect. If a devotee of Slaanesh or Tzeentch challenges and defeats the Disciple, they gain +1 Infamy and +2 Corruption Points, as their dark patron delights in the slaying of a rival’s champion. However, if the Heretics attack the Disciple en masse, or try to kill him with ranged weaponry or offensive psychic powers, the Disciple goes berserk and tries to kill as many of them as possible before falling. The Heretics gain no Infamy and, in fact, gain +2 Corruption Points due to Khorne’s disfavour. This counts as earning Corruption Points through a Failing.
-
-384
 
 ## To the Temple of Lies U
 
@@ -12712,8 +11974,6 @@ Members of the Inevitable Guard escort the Heretics on their visit to the garden
 
 Once the Heretics have had their fill of the various sites about the gardens, Orick brings them to the temple tower and directs them to the gate. He remains outside but keeps a vox bead set to a channel to receive messages from the Heretics should they decide to communicate with him or require assistance. Just inside, guides await to assist the guests and prevent uninvited individuals from entering the tower at all. Heretics may take personal guides or go as a group, depending on their goals, and may request access to almost all tower libraries. As a rule, the rarer the knowledge, the greater the ascent up the stairs is to reach it. Heretics who climb to any significant height and show an interest in the architecture or the possibility
 
-385
-
 <!-- page 387 -->
 
 #### SECURING A SAMPLE
@@ -12721,8 +11981,6 @@ Once the Heretics have had their fill of the various sites about the gardens, Or
 A mission during daytime to attain a sample of the perverse flesh is likely impossible. Still, with all the crowds and guards present, a Heretic could examine the space to determine how thorough the preservatories’ security systems are. A successful Ordinary (+10) Awareness Test reveals patterns in the guard’s movements as well as areas occluded from their view. A series of obstacles must be overcome to gain a sample of the crew’s flesh. First, the Heretic must get through the gates or over the fence and into the gardens themselves. The gates are closed during the evening dark. A canny Heretic might hide until that time, making an Opposed Stealth Test against the guards Awareness (assume the guards have a 45 on this Test). If he tries to get in by climbing the fence, he has to make a Challenging (+0) Athletics Test to climb up the bars and a Difficult (–10) Acrobatics Test to get over the bars without suffering any damage from the spikes while doing so. The Athletics Test is straightforward—if he passes it, he climbs the fence. If not, he must try again and, if he fails by three or more degrees, he draws the attention of a guard. Success on the Acrobatics Test results in the Heretic climbing over the fence without harm. For each degree of failure on the Acrobatics Test, the Heretic suffers 1 damage not reduced by armour or Toughness bonus from the spikes above the gate. The spikes are ensorcelled and twist to dig cruelly into the Heretic’s flesh—if he takes damage he counts as being damaged by a Crippling (2) weapon until he can find medical attention and the wounds strangely refuse to heal. Finally, he may decide to attack the guards at the gates, but this obviously means altering his relationship with the temple in a significant way. The guards let no one into the temple grounds under any circumstances in the late hours of the night unless they belong to the temple in some official way, and such an occurrence is a rarity. The guards hold a key to the gate which may be won by either killing or incapacitating one of them. Should this happen, unless the Heretic can conceal his tracks and keep his antics a secret, the Inevitable Guards capture him as soon as they are able. It is possible the Mendacious Oracle may take this opportunity to dispose of the Heretic secretly, but only if he feels his companions will not learn of his treachery. Otherwise, the Seer leads the Heretic into the Temple and summons a floating disk. She offers them a stark choice. Step onto the disk and await the Prophecy or die. She explains the Oracle does not want them dead, but if they resist they have no choice. Should the Heretics accept the disk, they will not be harmed, but will not be able to take any actions until the Prophecy. In reality, Copax would love to kill off the Heretics, but is afraid of arousing the suspicions of any companions and would rather kill them all at the same time. Once inside the gardens, the Heretic must then sneak into one of the preservatories, again making a Challenging (+0) Stealth Test opposed by a Challenging (+0) Awareness Test made by a single guard patrolling the garden. If he fails, the guard attempts to arrest the Heretic and, if he resists, calls for help from the two guards at the gate (assuming they are not yet slain). Once successfully in one of the preservatories, the Heretic must then succeed on a Challenging (+0) Security Test or, if not trained in the Security Skill, a Hard (–20) Tech-Use Test to deactivate a casket and gain a sample of the flesh.
 
 of having to navigate the labyrinthine stairs themselves may make a Very Hard (–30) Awareness or a Difficult (–10) Navigation Ground Test. Success allows them to navigate the Chamber without a guide, getting where they want to go. Furthermore, Heretics trained in the Psyniscience skill may make an Ordinary (+10) Psyniscience Test to reveal infrequent attempts to probe visitors’ minds for ill intent. If the Heretic is attempting to take something or destroy something in the libraries, he should make a Hard (–20) Willpower Test, opposed by a Challenging (+0) Psyniscience Test by the Temple Psyker. If he is aware of the psyker’s intrusion (i.e., via a successful Psyniscience Test of his own) the Willpower Test becomes Ordinary (+10) instead. If the Heretic wins, his thoughts and intentions are hidden from the psyker. If he loses, his plots are revealed. Guards follow the Heretic and noticeably hold him in suspicion. This is done to dissuade him from causing trouble whilst not discouraging him from remaining long enough to meet with the Mendacious Oracle. If the Heretic attempts to vandalise, steal, or otherwise harm the temple’s property, the Inevitable Guards interfere and kill (or at least imprison) him. Successfully detecting the mental probes allows the Heretic to subvert them and, if he wishes, subvert attempts to probe the minds of his allies as well. Only one success is necessary, even when crossing the path of other temple psykers—the probes are neither potent nor subtle, and their prevention is
-
-386
 
 quite easy as long as one is aware they are at work. Each individual chamber is a repository of forbidden and lost knowledge dedicated to a specific set of topics ranging from bestiaries and medicae libraries to asteroid geology, daemonology, and Imperial history. Knowledge concerning most any subject lurks here on a shelf or left on one of the various crystalline plinths that strech across the centre of the room. Each room is guarded, two armed men at the door, and attended by at least one temple official. No space is spared and walls are covered from floor to ceiling with texts and more; floor space equally well covered with tables, chairs, carts, and servitors who perform menial tasks. Depending on the nature of the room, more than tomes may be found. For instance, there are rooms full of voidmaps and anatomical specimens alongside tomes on geography and anatomy. Though the rooms are arranged in some arcane order, their portals bear no marks to distinguish them. The rooms also shift and warp subtly, and if one tarries on a room too long, they may look up to find the layout completely different than before. THE SUMMONS
 
@@ -12742,8 +12000,6 @@ from one another. Renkard Copax’s goal here is to ensure that the Heretics are
 
 Working on his own, a Heretic who knows of the text must spend several hours or even days to locate it in the upper reaches of the temple tower. GMs should allow the Heretic sufficient time to access the tome and attempt to steal or destroy it, whatever his goal might be. This search requires a series of Awareness Tests, each followed by a Logic Test to process the strange system of organisation used to arrange the temple’s libraries. A successful Difficult (–10) Awareness Test shows that after five hours of careful searching, some headway has been made and the Heretic may attempt a Challenging (+0) Logic Test to locate the text itself. Failing this Awareness Test means that his searching has been frustrated by dead ends, wrong turns, and five hours lost. Once access has been gained to the Chamber that holds it, some sleight of hand and stealth—represented by a Challenging (+0) Stealth Test—is required to take a look at or even steal it. If, on the other hand, the Heretic asks a guide to take him to the text, the guide leads him to the librarian specifically in charge of the text who then supervises the Heretic until he completes his viewing—even if that should take several hours or several visits. Stealing or destroying the text under these circumstances proves to be quite difficult without attracting a direct confrontation with a number of Inevitable Guards. Some very careful social manoeuvring is required and even then, the librarian knows that losing the text means significant consequences, perhaps even death, and is unlikely to let it out of his sight.
 
-387
-
 <!-- page 389 -->
 
 Of course, these “other guests” are actually the Prophets of the Blighted Path. Copax now knows his time has run out— he must spring his trap and dispose of the Heretics, while he goes to deal with the Word Bearers.
@@ -12755,8 +12011,6 @@ The Mendacious Oracle smiles upon deciding that the information he gathered suff
 The Mendacious Oracle gathers stray hairs behind his ear with a fungus infected fingernail and begins to laugh, at first a chuckle and then uproariously. “Fools!” he laughs at you, and thrusts his open hands into the air, gesturing toward the storm-ridden sky. The glass ceiling shatters, sending shards out into the wind as chariots pulled by ray-like monstrosities wheel overhead. In the same instance, Copax makes a vicious swiping motion downwards with his outstretched finger, drawing a glowing line in mid-air. He steps behind the line, vanishing as if the line represents some invisible corner. In his wake, a complete, unnatural silence blankets the room.
 
 From overhead, a number of men leap into the room as the Screamer chariots pass close by. The five guards and two psykers (plus one additional guard per Heretic in the group) intend this battle to go quickly and smoothly without attracting the attention of others in the tower. Regardless of what they intend, the guards do not get the massacre they are looking
-
-388
 
 for, but give the Heretics a good fight. Using his sorcery, the Mendacious Oracle puts a barrier against sound up, deadening all noise within the Akrinus Chamber. The chamber is thirty metres in diameter, leaving plenty of space for everyone to manoeuvre. The periphery is lined with tome-shelves that extend out sideways into the room like the spokes on a wheel. Tables can be flipped for cover and offer some protection as they are heavy and made of twisted metal (a more common element on a world nearly bereft of wood). The GM should use the Cursed Oracle profile on page 360 for the Temple Psyker. The Inevitable Guard profiles are provided on page 391. As the battle rages, wind whips around the exposed room, tossing tomes and knocking people about. However, the battle is completely silent. Copax’s charm against sound stills any noise generated within the room. The Screamers continue to fly overhead, letting out terrifying screeches, but these are the only sounds audible. The silence imposes a –20 penalty to all Awareness Tests and, at the GM’s discretion, Talents like Heightened Senses (Hearing) do not provide their usual benefits. In addition, if the GM feels it will not unduly frustrate his players, he can require them to abstain from planning any strategy during the battle, instead only announcing what their characters do during their turns. (Although if a Heretic has a means of communicating other than words, such as telepathy, this is a perfect opportunity to use it!) Halfway through the battle (if half or more of the assailants are eliminated), Copax’s final insurance against the Heretics strikes. A phase-assassin, a silent killer imbued with warp-sigils that grant her exceptional stealth and strength, attacks from behind the Heretics. Copax has one of these fiendish killers on retainer from the Sorcerers of Q’Sal. She attacks the closest
 
@@ -12782,8 +12036,6 @@ The Oracle, with his back to you, is triumphantly discussing something with a gr
 
 At this, Copax realizes he has nothing to lose. He slams his staff to the ground and, as one, the guards fall on the Word Bearers, striving to kill them. With them distracted, he turns on the Heretics, attempting to finish them off himself. Copax has one final trick up his sleeve, and it is possibly his most deadly. Long ago, he acquired a Tesseract Box from the infamous Hereteks of Forge Polux. Inside the labyrinthine twists of the pocket dimension, he trapped a Cackling Abomination traded from a Dark Eldar Haemonculus. His first action in combat is to draw and throw the Tesseract Box to the floor, where it breaks open and the Abomination bounds forth, diving on the Heretics. The combat proceeds with the Heretics fighting Copax and the Abomination, and the Word Bearers fighting the Guards.
 
-389
-
 <!-- page 391 -->
 
 #### USING COPAX
@@ -12799,8 +12051,6 @@ Though they are likely not needed, if a GM requires stats for the Word Bearers h
 ## ESCAPE THE PLANET
 
 Having successfully escaped death at the hands of a murderous oracle, the Heretics must find a way to the Carrion Corpse before being hounded by forces from the Temple of Lies. The Temple is full of guards, psykers, and seers, all of whom wish the Heretics dead once the Mendacious Oracle falls. There are two ways for the Heretics to get to the port (unless they either want to walk or get creative, such as hijacking one of the Screamer Chariots). If they allied with the Word Bearers, they have their own transportation: a Chaos Rhino APC waiting outside. The Word Bearers and the Heretics mount the vehicle (one of the Word Bearers as the driver) and drive off. One of the Heretics can even man the pintle-mounted combi-bolter up top, spraying down the Inevitable Guard in the Gardens around the Temple. This shouldn’t be run as a full combat, just as a harrowing escape.
-
-390
 
 Once in Carrion Corpse, the Word Bearers have a shuttle waiting in the mountain landing bays. (The Word Bearers could not summon the shuttle to pick them up, as only the four of them travelled here and none wished to stay with the spacecraft). The shuttle takes them into orbit, and rendezvous with a slave-ship passing by Kymerus on the way to Q’Sal (or wherever the GM needs the ship to go to further the Heretics’ adventures.) If the Heretics did not ally with the Word Bearers, the GM can have Orick waiting in the Gardens with his transport. Unless the Heretics are bluntly diabolical and outwardly offensive, they should have little difficulty in swaying him toward their own ends. The second that Orick suspects that the Heretics are at odds with the temple, he lets on that they can negotiate with him for help, with no love lost for the Mendacious Oracle.
 
@@ -12868,8 +12118,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 3/6/9/18 Wounds: 40 Armour: None Total TB: 3 Infamy Points: 3 Skills: Common Lore (Imperium, Koronus Expanse, Screaming Vortex) +20, Deceive (Fel) (+20), Forbidden Lore (Int) (Daemonology, Heresy, Mutants, Psykers, the Warp, Xenos) +30,
 
-391
-
 <!-- page 393 -->
 
 Inquiry (Fel), Linguistics (Int), Logic (Int) +30, Psyniscience (Int) (+30), Scholastic Lore (Int) (Legend, Occult, Philosophy) +20. Talents: Air of Authority, Cold Hearted, Foresight, Paranoia, Psy Rating 6, Sacrifice, Strong Minded, Warp Lock. Psychic Powers: Bolt of Change, Foul Cage, Flicker, Gholam Curse, Precognitive Dodge, any number of divinatory powers not applicable in combat. Armour: None Weapons: Staff of Office: (1d10+2 E; Pen 0; Balanced, Primitive (7)) † Gear: Ornate Robes, trinkets, charms, ensorcelled ward
@@ -12894,8 +12142,6 @@ TEMPLE PSYKER Use the Cursed Oracle on page 360.
 
 Invitation to The Temple of Lies I am pleased to inform you that a mysterious and rare event has recently occurred and though it is not yet apparent, it is an event which involves you directly. I am the Mendacious Oracle of the Temple of Lies. My forbearers and I have, for many centuries, foretold the destinies of a great many fortunate souls-and some unfortunate ones. It is our responsibility to receive visions from the Dark Gods and dispense them to those worthy of the knowledge the gods have chosen to impart. Consider yourself one such individual. A vision, unlike any other I have received in my great years, has been given me and cannot be ignored. I would even go to so great a length as to demand you come to me on Kymerus, rather than merely extend my invitation. I say this because to fail to impart my vision would be to damn the both of us in the eyes of the great Master of Magic and Fate, Tzeentch, and the other Ruinous Powers as well. Were I able to tell you on this parchment what I have to say, you would readily understand, but it is only safe to speak to you here. Your transportation and living expenses have been arranged for. Furthermore, you will be granted access to the entirety of the temple’s services and vast libraries after you arrive and forever after. Be assured, what you will learn from me greatly outweighs any concerns you may possess. I look forward to making your acquaintance. ‘Til we meet, Renkard Copax
 
-392
-
 <!-- page 394 -->
 
 ## Index
@@ -12904,13 +12150,9 @@ A Acheros Salient ..............................................................
 
 C Cackling Abomination .................................................................................. 353 Calixis Sector .................................................................................................. 316 Carrion Corpse ............................................................................................... 383 Carrying ............................................................................................................ 41 Catfall (Talent) ................................................................................................ 120 Centauroid (Gift) ............................................................................................ 293 Champion ......................................................................................................... 54 Chaos Organ (Gift) ........................................................................................ 293 Chaos Space Marine ........................................................................................ 48 Character Creation ........................................................................................... 46 Characteristics .................................................................................................. 34 Generating Characteristics .......................................................................... 56 Charm (Skill) .................................................................................................... 96 Child of the Warp (Talent)............................................................................ 120 Children of Thorns ........................................................................................ 344 Chosen .............................................................................................................. 56 Climbing ........................................................................................................... 40 Cold Hearted (Talent).................................................................................... 121 Combat ............................................................................................................ 232 The Attack .................................................................................................. 240 Combat Formation (Talent) .......................................................................... 121 Combat Master (Talent) ................................................................................ 121 Combat Sense (Talent)................................................................................... 121 Command (Skill) .............................................................................................. 97 Commerce (Skill).............................................................................................. 97 Common Lore (Skill) ....................................................................................... 98 Compacts ........................................................................................................ 269 Completing a Compact ............................................................................. 274 Executing a Compact ................................................................................ 272 Preparing a Compact ................................................................................. 270 Contrition ....................................................................................................... 339 Corpus Conversion (Talent) .......................................................................... 121 Corruption ...................................................................................................... 288 Starting .......................................................................................................... 83 Counter Attack (Talent) ................................................................................. 121 Covenant X ..................................................................................................... 346 Crack Shot (Talent) ........................................................................................ 121 Craftsmanship ................................................................................................. 146 Crawler (Trait) ................................................................................................ 140 Crippling Strike (Talent) ............................................................................... 121 Critical Damage .......................................................................... 247, 248–255 Cult Zealot ...................................................................................................... 360 Crushing Blow (Talent) ................................................................................. 121 Cursed Heirloom (Talent) ............................................................................. 121 Cursed Oracle ................................................................................................. 360 Cybernetics ..................................................................................................... 188 Cyclops (Gift) ................................................................................................. 293 D Daemonettes of Slaanesh .............................................................................. 353 Daemonic (X) (Trait) ...................................................................................... 140 Daemon Princes ............................................................................................. 358 Daemons ......................................................................................................... 351 Daemon Weapons .......................................................................................... 194 Attributes ..................................................................................................... 195 Creating ....................................................................................................... 199 Daemon Worlds ...................................................................................... 32, 326 Dark Eldar ............................................................................................ 344, 373 Dark Heresy .................................................................................................... 280 Dark-sight (Trait) ........................................................................................... 140 Darksoul (Gift)................................................................................................ 293 Deadeye Shot (Talent) ................................................................................... 122 Deadly Natural Weapons (Trait) ................................................................... 141 Death Guard ..................................................................................................... 27 Deathwatch ............................................................................................ 283, 320 Deceive (Skill) ................................................................................................... 99 Deflect Shot (Talent) ...................................................................................... 122 Demagogue (Talent) ....................................................................................... 122 Dice .................................................................................................................... 34 Die Hard (Talent) ........................................................................................... 122 Dimensional Instability (Gift) ....................................................................... 294 Disarm (Talent) ............................................................................................... 122 Disciple of Chaos ............................................................................................. 50 Disgraces ........................................................................................................... 72
 
-393
-
 <!-- page 395 -->
 
 Dodge (Skill) .................................................................................................... 99 Disorders ......................................................................................................... 278 E Egarian Dominion ......................................................................................... 319 Eldar ............................................................................................. 322, 323, 371 Emaciated (Gift) ............................................................................................. 294 Emperor’s Children .......................................................................................... 28 Enemy (Talent) ............................................................................................... 123 Epic Destinies .......................................................................................... 44, 267 Excessive Wealth (Talent) .............................................................................. 123 Exotic Weapon Training (Talent) ................................................................... 75 Experience ............................................................................................... 74, 266 Alignment ..................................................................................................... 75 Characteristics .............................................................................................. 77 Skills .............................................................................................................. 77 Starting .......................................................................................................... 74 Talents ........................................................................................................... 78 Eye of Chaos (Gift) ........................................................................................ 294 Eye of Vengeance (Talent) ............................................................................. 124 Eye-stalks (Gift) .............................................................................................. 294 F Fallen Demagogue ......................................................................................... 361 Falling.............................................................................................................. 257 Favoured by the Warp (Talent) ..................................................................... 124 Fear .................................................................................................................. 277 Fearless (Talent) .............................................................................................. 124 Fear (X) (Trait) ................................................................................................ 140 Featureless Face (Gift) .................................................................................... 294 Ferric Summons (Talent) ............................................................................... 124 Fire ................................................................................................................... 257 Flaming Skull (Gift) ....................................................................................... 295 Flaming Tomb ................................................................................................ 338 Flayed One ...................................................................................................... 369 Flesh Render (Talent)..................................................................................... 124 Flyer (X) (Trait) ............................................................................................... 141 Flying ................................................................................................................ 43 Forbidden Lore (Skill) ................................................................................... 100 Forbidden Portal ............................................................................................ 338 Force Fields ..................................................................................................... 178 Foresight (Talent) ........................................................................................... 124 Forsaken ............................................................................................................ 56 Frenzy (Talent) ............................................................................................... 124 From Beyond (Trait) ...................................................................................... 141 Frozen Heart ................................................................................................... 339 Furia ................................................................................................................. 337 Furious Assault ............................................................................................... 125 G Game Balance ................................................................................................. 274 Game Master................................................................................................... 260 Gates of Moment ........................................................................................... 339 Gear ................................................................................................................. 179 Clothing and Worn Gear .......................................................................... 179 Drugs and Consumables ........................................................................... 181 Tools ............................................................................................................ 184 Wargear ....................................................................................................... 187 Gifts of the Gods ........................................................................................... 290 Golden Ships .................................................................................................. 346 Grapple ................................................................................................... 237, 243 Gravity ............................................................................................................... 43 Great Crusade ................................................................................................... 25 Greater Minion of Chaos (Talent) ................................................................ 125 Great Unclean One ........................................................................................ 357 Grey Knight .................................................................................................... 365 Grossly Fat (Gift) ............................................................................................ 295 H Hadex Anomaly ................................................................................... 320, 339 Hard Target (Talent) ...................................................................................... 125 Hardy (Talent) ................................................................................................ 125 Harlequins ....................................................................................................... 371 Shadowseer ................................................................................................. 372 Harrowed Space ............................................................................................. 329 Hatred (Talent) ............................................................................................... 125
-
-394
 
 Headless (Gift) ................................................................................................ 295 Heightened Senses (Talent) .......................................................................... 125 Heretek .............................................................................................................. 64 Hip Shooting (Talent) ................................................................................... 125 Hollows ........................................................................................................... 332 Hordes .................................................................................................... 274, 348 Horror.............................................................................................................. 354 Horus Heresy .................................................................................................... 26 Hotshot Pilot (Talent) .................................................................................... 126 Hoverer (X) (Talent) ....................................................................................... 141 I Icon of Blasphemy (Gift) .............................................................................. 295 Illusion of Normality (Gift)........................................................................... 295 Immortal .......................................................................................................... 369 Imperial Guard ............................................................................................... 313 Imperial Guardsman ...................................................................................... 364 Imperial Navy ................................................................................................. 312 Imperium .................................................................................................. 20, 311 Implants ............................................................................................................. 49 Incorporeal (Trait) .......................................................................................... 141 Incubus ............................................................................................................ 374 Independent Targeting (Talent).................................................................... 126 Infamy .................................................................................................... 289, 304 Attaining Items ........................................................................................... 305 Death and Consequences .......................................................................... 307 Exceptional Abilities .................................................................................. 305 Purchasing .................................................................................................. 304 Infernal Will (Gift) ......................................................................................... 295 Infused Knowledge (Talent) ......................................................................... 126 Inquiry ............................................................................................................. 100 Inquisition ....................................................................................... 23, 312, 317 Inquisitor Victoria Aldrich ............................................................................ 367 Insanity ............................................................................................................ 278 Inside Out (Gift) ............................................................................................. 295 Inspire Wrath (Talent) .................................................................................... 126 Intelligent Cyst (Gift) .................................................................................... 295 Interrogation (Skill)........................................................................................ 101 Intimidate (Skill) ............................................................................................ 101 Into the Jaws of Hell (Talent) ....................................................................... 126 Iron Discipline (Talent) ................................................................................. 126 Iron Jaw (Talent)............................................................................................. 126 Iron Warriors .................................................................................................... 28 J Jaded (Talent) .................................................................................................. 126 Jericho Reach .................................................................................................. 320 Juggernaut ....................................................................................................... 355 Jumping ............................................................................................................. 40 K Kabalite Warrior ............................................................................................. 373 Kabal of Crimson Woe .................................................................................. 344 Kasserkratch........................................................................................... 334, 335 Khorne .............................................................................................................. 14 Rewards ....................................................................................................... 301 Killing Strike (Talent) .................................................................................... 126 Korgin, The World Reaver ............................................................................ 341 Koronus Expanse ........................................................................................... 318 Kurse ................................................................................................................ 332 Kymerus .......................................................................................................... 376 L Leap Up (Talent)............................................................................................. 126 Legion Weapon Training (Talent) ................................................................ 127 Lesser Minion of Chaos (Talent) .................................................................. 127 Lifting ................................................................................................................ 41 Lighting........................................................................................................... 102 Lightning Attack (Talent).............................................................................. 127 Lightning Reflexes (Talent) ........................................................................... 127 Light Sleeper (Talent) .................................................................................... 127 Limb Loss (Gift) ............................................................................................. 296 Linguistics (Skill) ............................................................................................ 102 Logic (Skill) .................................................................................................... 127 Lord of Change .............................................................................................. 357 Lower Vortex .................................................................................................. 338 Luminen Blast (Talent) .................................................................................. 127 Luminen Shock (Talent) ................................................................................ 127
 
@@ -12919,8 +12161,6 @@ Headless (Gift) ................................................................
 M Machine (X) (Trait) ........................................................................................ 141 Maglev Transcendence (Talent) .................................................................... 127 Magnificent Horns (Gift) ............................................................................... 296 Malignia .......................................................................................................... 333 Mammon ......................................................................................................... 337 Mandrake ........................................................................................................ 373 Marksman (Talent) ......................................................................................... 127 Marks of Chaos ................................................................................................ 82 Master Chirurgeon (Talent) .......................................................................... 127 Master Enginseer (Talent) ............................................................................. 128 Mastery (Talent) ............................................................................................. 128 Mechadendrite Use (Talent) .......................................................................... 128 Mechanicus Implants (Trait) ......................................................................... 144 Mechanoid (Gift) ............................................................................................ 296 Medicae (Skill) ................................................................................................ 103 Meditation (Talent) ........................................................................................ 128 Melancholia .................................................................................................... 337 Messia .............................................................................................................. 335 Mighty Shot (Talent) ..................................................................................... 128 Mimic (Talent) ................................................................................................ 128 Minion of Chaos (Talent).............................................................................. 128 Minions ........................................................................................................... 135 Creating ....................................................................................................... 135 Examples ..................................................................................................... 139 Improving ................................................................................................... 138 Replacing .................................................................................................... 138 Using ........................................................................................................... 138 Ministorum Cleric .......................................................................................... 366 Mire ................................................................................................................. 337 Motivations ....................................................................................................... 73 Movement ....................................................................................................... 141 Mutant Devotee .............................................................................................. 360 N Natural Armour (X) (Trait) ............................................................................ 142 Natural Weapons (Trait) ................................................................................ 142 Navigation (Skill) Stellar ........................................................................................................... 105 Surface ......................................................................................................... 105 Warp .............................................................................................................. 12 Navigator Houses ........................................................................................... 313 Necrons ................................................................................................. 343, 368 Necron Warrior .............................................................................................. 369 Nerveless Ennui (Gift) ................................................................................... 296 Nerves of Steel (Talent) ................................................................................. 128 Nether Swarm ................................................................................................. 351 Never Die (Talent) ......................................................................................... 128 Night Lords ...................................................................................................... 28 Non-Player Characters .................................................................................. 264 Nurgle ................................................................................................................ 12 Rewards ....................................................................................................... 300 O Officio Assassinorum ..................................................................................... 316 Operate (Skill) Aeronautica ................................................................................................. 105 Surface ......................................................................................................... 106 Voidship ...................................................................................................... 106 Orthoproxy (Talent) ....................................................................................... 129 P Paranoia (Talent) ............................................................................................ 129 Parry (Skill) ..................................................................................................... 107 Peer (Talent) .................................................................................................... 129 Perils of the Warp .......................................................................................... 211 Pervasive Miasma (Gift) ................................................................................. 296 Phase Assassin ................................................................................................ 392 Phase (Trait) .................................................................................................... 142 Pity the Weak (Talent) ................................................................................... 129 Plaguebearer ................................................................................................... 355 Polyglot (Talent) ............................................................................................. 129 Possession (Trait) ............................................................................................ 142 Precise Blow (Talent) ..................................................................................... 129 Preternatural Speed (Talent) ......................................................................... 129 Prides ................................................................................................................. 71
 
 Projectile Attack (Gift) .................................................................................. 296 Prosanguine (Talent) ...................................................................................... 129 Pseudo-Daemonhood (Gift) ......................................................................... 296 Psychic Phenomena ....................................................................................... 210 Psychic Powers Divination ................................................................................................... 226 Exalted......................................................................................................... 220 Focus Power Test ....................................................................................... 208 Nurgle .......................................................................................................... 215 Psychic Strength......................................................................................... 206 Rituals.......................................................................................................... 228 Slaanesh ....................................................................................................... 217 Telekinesis ................................................................................................... 225 Telepathy ..................................................................................................... 223 Tzeentch ...................................................................................................... 218 Unaligned ................................................................................................... 213 Using Psychic Powers................................................................................ 206 Psychic Power (Talent) .................................................................................. 129 Psyker ................................................................................................................ 68 Psyker (Trait) .................................................................................................. 142 Psykers ............................................................................................................ 204 Psyniscience (Skill) ........................................................................................ 107 Psy Rating.............................................................................................. 129, 205 Psy Rating (Talent) ........................................................................................ 129 Pushing ............................................................................................................. 41 Q Q’Sal ................................................................................................................ 328 Quadruped (Trait) .......................................................................................... 143 Quick Draw (Talent) ...................................................................................... 130 R Radiant Presence (Talent) ............................................................................. 130 Ragged Helix .................................................................................................. 330 Rak-Gol .......................................................................................................... 319 Rapid Reaction (Talent) ................................................................................ 130 Rapid Reload (Talent).................................................................................... 130 Raptor (Talent) ............................................................................................... 130 Realm of Chaos ................................................................................................ 10 Regeneration (X) (Trait)................................................................................. 143 Renegade ........................................................................................................... 66 Resistance (Talent) ......................................................................................... 131 Rogue Trader .................................................................................................. 282 Rogue Trader Houses .................................................................................... 313 S Sacgrave .......................................................................................................... 333 Sacrifice (Talent) ............................................................................................. 131 Scarab .............................................................................................................. 368 Scholastic Lore (Skill) .................................................................................... 108 Screamer of Tzeentch .................................................................................... 356 Screaming Vortex ........................................................................................... 323 Scrutiny (Skill) ................................................................................................ 108 Security (Skill) ................................................................................................ 109 Sektoth ............................................................................................................ 341 Sharpshooter (Talent) .................................................................................... 131 Sidearm (Talent) ............................................................................................. 131 Size (X) (Trait) ................................................................................................ 143 Skills .................................................................................................................. 90 Crafting ......................................................................................................... 94 Descriptors .................................................................................................... 92 Interaction ............................................................................................ 92, 276 Specialists ...................................................................................................... 91 Tests ............................................................................................................... 90 Untrained ...................................................................................................... 91 Skra’kalichaust the Schemer ......................................................................... 346 Slaanesh ............................................................................................................. 16 Rewards ....................................................................................................... 299 Slayer Limb (Gift) .......................................................................................... 297 Sleight of Hand (Skill) .................................................................................. 109 Solaria Half-Blind .......................................................................................... 342 Sonar Sense (Trait) ......................................................................................... 143 Sorcerer ............................................................................................................. 60 Soul-bound (Trait) ......................................................................................... 143 Sound Constitution (Talent) ......................................................................... 131 Space Marine .................................................................................................. 366 Sprint (Talent) ................................................................................................. 131
-
-395
 
 <!-- page 397 -->
 
@@ -12931,8 +12171,6 @@ Stampede (Trait) ...............................................................
 U Unarmed Combat ........................................................................................... 243 Unarmed Master (Talent) .............................................................................. 133 Unarmed Warrior (Talent) ............................................................................. 133 Unconciousness .............................................................................................. 256 Undying (Trait)............................................................................................... 144 Unholy Devotion (Talent) ............................................................................. 133 Unnatural Characteristics (X) (Trait) ............................................................ 144 Unnatural Senses (X) (Trait) .......................................................................... 144 Unremarkable (Talent) ................................................................................... 133 Unshakeable Will (Talent) ............................................................................. 133 V Vacuum ............................................................................................................ 256 Vampiric Addiction (Gift) ............................................................................. 298 Velocireaper .................................................................................................... 363 Vorxec Calvarius............................................................................................. 342 W Warbands ..................................................................................... 263, 270, 340 War Cry (Talent) ............................................................................................ 133 Warp Conduit (Talent)................................................................................... 133 Warp-Eater (Gift) ............................................................................................ 298 Warped Appearance (Gift) ............................................................................. 298 Warp Instability (Trait) .................................................................................. 144 Warp Lock (Talent) ........................................................................................ 133 Warp Sense (Talent) ....................................................................................... 133 Warpsight (Gift) ............................................................................................. 298 Warp-Touched (Gift) ...................................................................................... 298 Warp Weapons (Trait) .................................................................................... 144 Weapons .......................................................................................................... 147 Bolt .............................................................................................................. 156 Chain ........................................................................................................... 162 Downgrades................................................................................................ 170 Exotic (Melee) ............................................................................................. 165 Exotic (Ranged) .......................................................................................... 160 Flame ........................................................................................................... 158 Force ............................................................................................................ 167 Grenades and Missiles ............................................................................... 159 Las ................................................................................................................ 153 Launchers .................................................................................................... 159 Melta ............................................................................................................ 157 Plasma ......................................................................................................... 158 Power ........................................................................................................... 162 Primary ........................................................................................................ 167 Qualities ...................................................................................................... 148 Shock ........................................................................................................... 167 Solid Projectiles .......................................................................................... 153 Upgrades ..................................................................................................... 169 Weapon-Tech (Talent) ................................................................................... 134 Weapon Training (Talent) ............................................................................. 134 Whirlwind of Death (Talent) ........................................................................ 134 Winged (Gift) .................................................................................................. 298 Wisdom of the Ancients (Talent) ................................................................. 134 Word Bearers .................................................................................................... 28 World Eaters ..................................................................................................... 27 Wounds............................................................................................................ 247 Healing ..................................................................................................... 258w Wreathed in Chaos (Gift) .............................................................................. 298 Writhing World .............................................................................................. 332
 
 Fantasy Flight Games would like to thank the following for their hard work playtesting BLACK CRUSADE: Playtest Coordinator Ronald DeValk. “Roll Perils...” Matthew ‘H.B.M.C’ Eustace with Sean Kelly, Rob Lord, Stuart Lord, and Mike ‘Rosie’s Husband’ Madani. “No Guts, No Glory!” Sean Connor with Adam Lloyd, Aaron Mcmanus-wood, Stephen Pitson, and Simon Tierney. “You Bid Babies?!?” Jordan “MILLANDSON” Millward with Keri Harthoorn, Kyle Harthoorn, Julia Smith, and Kieren Smith. “Unrepentant” Lachlan “Raith” Conley with Jordan Dixon, Mark McLaughlin, and Brad Twaddell. “Bolter and Chainsword Group” Ryan Powell with Matt Bogart, Jon Cox, Max Hardenbrook, Matt Hunt, Steve Koelzer, Anders Lang, and Richard Sanders. “Not Designed for Reentry” Sam Stewart with Justin Baller, Deb Beck, Tim Flanders, Mack Martin, Thaadd Powell, Rex Vogen, and Ross Watson.
-
-396
 
 <!-- page 398 -->
 
@@ -12961,8 +12199,6 @@ Medicae (Int)     Navigation (Surface) (Int)     Navigat
 Sus-an Membrane: You may enter suspended animation. Oolotic Kidney: You may re-roll any failed Toughness Test ro resist poisons and toxins, including attacks with the Toxic Quality. Neuroglottis: You may detect any poison or toxin by taste with a successful Awareness Test. You gain a +10 to Tracking Tests against a target you have tasted. Mucranoid: You may re-roll any failed Toughness Tests caused by temperature extremes. Betcher’s Gland: You may spit acid as a ranged weapon with the following profile: Range: 3m; Damage: 1d5; Pen 4; Toxic. If you hit your target by 3 or more degrees of success, you have blinded him for 1d5 Rounds. Progenoids: These may be retrieved with a successful Medicae Test. Black Carapace: While wearing Power Armour, enemies do not gain a bonus to hit you due to your size.
 
 TM
-
-397
 
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2011. Character sheet also available for download at www.FantasyFlightGames.com
 
@@ -13050,8 +12286,6 @@ CHARGE 〔 〕 RUN〔 〕
 
 Psy Rating: 〔 _____ 〕 ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
-398
-
 TOTAL 〔 〕 INFAMY POINTS: CURRENT〔 〕
 
 #### CORRUPTION POINTS: TOTAL 〔 〕
@@ -13110,8 +12344,6 @@ __________ __________ __________ __________ __________ __________ __________ ___
 
 TM
 
-399
-
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2011. Character sheet also available for download at www.FantasyFlightGames.com
 
 <!-- page 401 -->
@@ -13123,8 +12355,6 @@ Permission granted to photocopy for personal use. © Games Workshop Ltd 2011. Ch
 Copyright © Games Workshop Limited 2011. All rights reserved. Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Daemon Hunter, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2011, variably registered in the UK and other countries around the world. All rights reserved. Published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners.
 
 TM
-
-400
 
 From beyond reality, Daemons scrabble and claw at the minds of mortal men. The evil bubbling forth in the souls of the heretical constantly strains at the seams of the very fabric of space and time. From one breach, enough foul beasts may pour forth to consume and damn billions of Imperial souls. Are you prepared?
 

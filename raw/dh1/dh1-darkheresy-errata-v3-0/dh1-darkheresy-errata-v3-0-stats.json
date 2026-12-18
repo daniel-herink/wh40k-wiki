@@ -1,8 +1,8 @@
 {
  "slug": "dh1-darkheresy-errata-v3-0",
  "pages": 15,
- "chars": 61733,
- "avg_chars": 4115,
+ "chars": 61682,
+ "avg_chars": 4112,
  "empty_pages": [
   1
  ],
@@ -10,8 +10,11 @@
  "glyphs": 61025,
  "dup_dropped": 12,
  "rotated_dropped": 0,
+ "table_dropped": 0,
+ "running_dropped": 15,
+ "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0002,
- "seconds": 3.9,
+ "seconds": 2.1,
  "error": null
 }

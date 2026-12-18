@@ -131,8 +131,6 @@ the UK and other countries around the world. This edition published under licens
 
 form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-61661-655-7 Product Code: IG04 Print ID: 1619MAR13
 
 Printed in China
@@ -148,8 +146,6 @@ rule queries, or just to pass on greetings, visit us online at
 ## Contents
 
 Introduction
-
-3
 
 <!-- page 5 -->
 
@@ -178,8 +174,6 @@ The second chapter introduces Advanced Specialities, new Specialities for experi
 each of which has access to different Comrade Advances,
 
 Aptitudes, and tools of the trade.
-
-4
 
 #### Chapter III: Rules of War
 
@@ -211,8 +205,6 @@ n the Only War Core Rulebook, a number of pregenerated Imperial Guard regiments 
 
 The new pre-generated regiments include Rough Rider regiments, fast-striking units mounted on sturdy beasts, and represented by the savage Attilan Rough Riders and the implacable Death Riders of Krieg. These regiments (and the option to build your own Rough Rider regiments) are complemented by the rules for Mounted Combat presented in Chapter III: Rules of War (see page 132). Other noteworthy regiments and organisations introduced in this volume include the Armageddon Steel Legion, the Valhallan Ice Warriors, the Tanith First-and-Only, the “Last Chancers,” and the elite of Cadia, the Kasrkin. Finally, it contains two regiments local to the Calixis Sector serving in the Spinward Front: the Brontian Longknives, renowned for their deadly skill with the blade and harsh code of honour, and the Scintillan Fusiliers, an elite regiment from the Calixis Sector’s major hive world, who first appeared in the adventure supplement Eleventh Hour.
 
-6
-
 Along with these regiments are more regimental creation options, including new Home World options such as forge worlds, frontier worlds, and mining colonies, and new Regiment Types provide support for creating Rough Rider regiments, powerful artillery regiments, and deadly guerilla regiments. New Training and Equipment Doctrines allow for even further customisation and specialisation. Options such as Anti-Armor and Vanguard Doctrines grant access to a plethora of new abilities, equipment, and storytelling options. This section also contains rules for Regimental Drawbacks. These are penalties that players and Game Masters creating a new regiment can choose to take on in exchange for extra points toward regimental options. These Drawbacks can add an extra layer of depth and open up new roleplaying options for playing members of these blighted or unfortunate regiments, those who have disgraced themselves on the battlefield to warriors who hold themselves to an unrelenting code of conduct to Guardsmen who have lost their home world to the enemies of Mankind.
 
 Finally, this chapter contains rules for creating Mixed Regiment formations, allowing players and Game Masters to create groups of characters from diverse backgrounds united under a single banner to serve the Imperium. These rules can be used to create numerous different formations, from “mongrel” regiments formed from the tattered survivors of multiple regiments to squads formed from various specialists pulled from across a battlefront to perform a specific task. Mixed Regiments open up a number of new options for Game Masters and players alike, allowing for new configurations and new stories of soldiers with diverse ideologies and methods serving the same cause on the brutal battlefields of the 41st Millennium.
@@ -235,8 +227,6 @@ Today, I have been greatly honoured by the Departmento Munitorum. I have been pr
 
 -Cellivar Gehan, Secondary Chronicler of Calixis Supply Route 4754a to the Imperial Guard forces in the Spinward Front
 
-7
-
 <!-- page 9 -->
 
 ## Armageddon
@@ -252,8 +242,6 @@ egiments of the Imperial Guard vary widely from one world to the next. Civilizat
 The reason for this rarity is because the resources required to equip and maintain vast numbers of armoured vehicles are difficult to acquire, even for such personages as Imperial Commanders and Planetary Governors. Typically, gathering so many war machines also requires a pact or agreement with the Adeptus Mechanicus, for it is the Tech- Priests and Enginseers of Mars who ensure that these vehicles can operate (and be repaired should they suffer damage) in the heat of battle.
 
 The most well-known and renowned of the rare few mechanised infantry regiments in the Imperium are those founded upon the Hive World of Armageddon. Whilst some Imperial Guard formations rely upon horses or other such conventional steeds, the Steel Legions of Armageddon ride into battle as mounted infantry within the hulls of their trusted Chimera Armoured Transports. The high numbers of Chimeras amongst the Steel Legion regiments is due to the highly industrialised nature of their home world.
-
-8
 
 Armageddon is one of the foremost manufacturing planets for Chimeras and produces vast numbers of this vehicle for use across the Imperium of Man. So great is Armageddon’s output of Chimeras that an extremely high proportion of regiments raised from that world are mechanised infantry. These highly mobile forces are skilled at rapidly redeploying convoys of vehicles to engage the enemy. Often, the Steel Legion’s vehicles simply overrun the enemy’s front lines, allowing the infantry to dismount and sweep the area clear of aggressors.
 
@@ -323,8 +311,6 @@ The foul Daemons of Chaos were defeated only at great cost by heroes such as Log
 
 Warboss Ghazghkull Mag Uruk Thraka, quite possibly one of the most charismatic and dangerous Ork warlords in the galaxy, led a massive Waaagh! of Orks to invade Armageddon, starting the Second War for that planet. Warp storms prevented Imperial reinforcements from reaching the embattled world, forcing Armageddon’s defenders to fight alone against the green onslaught. Making things exceptionally worse for the defenders was the incredibly dangerous incompetence displayed by the planet’s Imperial Commander, Overlord Herman von Strab. The war was costly, causing enormous casualties amongst the planet’s population, and it was only due to the heroic efforts of the legendary Commissar Yarrick at Hive Hades that the forces of Armageddon were able to hold the line. Fortunately, other valiant forces were eventually able to make planetfall and support Commissar Yarrick and the Steel Legions. Space Marines from the Blood Angels, Salamanders, and Ultramarines Chapters threw back the Orks in several engagements, and the Titans of the Legio Metallica fought bitterly with Ork Gargants across Armageddon’s surface. In the end, the Warp distortions blocking access to Armageddon abated, and fresh reinforcements arrived to help secure the planet’s warzones. Warboss Ghazghkull left Armageddon to gather his strength and plan a new invasion, vowing revenge against Commissar Yarrick.
 
-9
-
 <!-- page 11 -->
 
 #### Timelines and the Steel Legion
@@ -334,8 +320,6 @@ Only War takes place in 817.M41, well before the second or third wars for Armage
 #### The Third War for Armageddon (998.M41)
 
 More than fifty years after the second war for Armageddon, Ghazghkull Mag Uruk Thraka launched a new onslaught against the planet. This time, Ghazghkull had made alliances with other notable Orks, such as the fierce Nazdreg Ug Urdgrub and the diabolically clever Mekboy, Orkimedes. An enormous Ork fleet soon arrived in the sector, smashing into the heroic but hideously outnumbered ships comprising Battlefleet Armageddon of the Imperial Navy. While the Ork fleet arrived in the Armageddon system, Commissar Yarrick had taken command of the Imperial forces on Armageddon itself and hastily organised a plan to prepare for the coming invasion. The Imperium was not without its defenders—Titan Legions, Space Marines, and the Sisters of Battle reinforced Armageddon’s existing defences alongside the forces of the Imperial Guard. Ork Roks (hollowed-out asteroids with crude steering mechanisms) smashed into Armageddon’s
-
-10
 
 surface and disgorged massive hordes of Orks. Meanwhile, alien forces and heavy equipment—including many Ork Gargants and other massive war machines—arrived directly on the planet via the Orks’ “tellyporta” technology. After the initial assault, the Third War for Armageddon bogged down into a large number of individual clashes between the Orks and the Imperials. Frustrated by the growing stalemate result of the war, Ghazghull left the planet to seek other, greater battles, closely pursued by Commissar Yarrick. Battles still rage upon the surface of Armageddon, with no end in sight.
 
@@ -373,8 +357,6 @@ recovered from their losses and proved more successful in later engagements, swe
 
 The 808th recently saw action in a bizarre engagement on the planet of Sisk. Originally meant as a training exercise, a Steel Legion convoy of Chimeras was on patrol in the outer fringes of the northern continent when they encountered a band of rogue psykers and mutants led by a hulking figure in spiked power armour. The battle that followed was nightmarish— dramatic seismic upheavals rendered many of the Chimeras useless, and the Steel Legion was forced to dismount. The Armageddon troopers fought through the enemy’s psychic projections, crossing trenches of living fire and enduring assaults by ambulatory slime. The mutants and the warband’s commander inflicted severe casualties on the Steel Legion, but the regiments’ ability to withstand toxic environments enabled them to survive the onslaught and press on to claim a pyrrhic victory. Few other Guardsmen could have accomplished such a feat, and the banner of the 808th received a blessing from Sisk’s high cleric in honour of their bravery.
 
-11
-
 <!-- page 13 -->
 
 ## Attilan Rough Riders
@@ -386,8 +368,6 @@ The 808th recently saw action in a bizarre engagement on the planet of Sisk. Ori
 ailing from the feudal world of Attila, an ancient colony located in Ultima Segmentum, the Attilan Rough Riders are one of the most famous Imperial Guard regiments, alongside the likes of the doughty Cadians, the intractable Valhallans, and the stoic Krieg. Attila’s society was once composed of fractured, scattered nomadic tribes who spent their lives herding their animals and warring with one another for food, land, horses, and dominance. For centuries they existed like this, perfecting both their ways of war and the breeding of their unique horses, until the Imperium rediscovered them and began bringing them back into the Emperor’s fold.
 
 Attila is a rugged and striking world, slightly smaller than Terra, dominated by broad, arid steppes. Its single continent spans nearly half of the planet, with the rest being deep, impenetrable seas. At the centre of Attila’s single continent is a vast desert. Brutally extreme in its temperature variations and weather patterns, it is a baking desert during the summer season and a howling, icy expanse of sand, snow, and wind in the winter. The steppes and savannah for which the planet is known ring this central desert, and are home to nearly all of the planet’s population.
-
-12
 
 This scant habitable area is defined by a stunning array of rolling plains, soaring mountain ranges, deep inland seas, and powerful, rushing rivers. At the very extremes of the continent, all along its long coastline, are dense forests of tall evergreens. There is only one city on Attila, the bustling metropolis of Khanasan. It is here that the Attilans have their government, their main trading centres, and the small, barely tolerated Imperial and Ecclesiarchy missions.
 
@@ -413,8 +393,6 @@ The Attilans excel at raiding and skirmishing, and are used by the Imperial Guar
 
 The rules listed for the Attilan 264th “Swift Lances” have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Feudal World, but with the addition of the unique Sanguinary Bond Trait listed in the Regiment Rules above. Commanding Officer: Sanguine Regiment Type: Rough Rider Doctrines: Hardened Fighters, Skirmishers Drawback: Honour Bound Total Cost: 12
 
-13
-
 <!-- page 15 -->
 
 ## GEAR AND TRAINING
@@ -430,8 +408,6 @@ fast attack anti-armour tactics where their speed, agility, and
 pinpoint accuracy with the hunting lance can disable all
 
 but the most powerful armoured vehicles.
-
-14
 
 #### The Attilan Rough Riders in the Spinward Front
 
@@ -461,8 +437,6 @@ n st equipment to bring dow lasguns. We need speciali We did not request more �
 
 ke mistakes.” Munitorum does not ma “The Departmento of oment that the rough peals d laughed. I feared for a m ander cast her head back an At this, the comm an e a blow on the back that I c thed her knife and stuck m y death knell. But she shea her laughter might be m ing the wind from me. to be friendly despite knock only hope was intended
 
-15
-
 <!-- page 17 -->
 
 ## Brontian Longknives
@@ -476,8 +450,6 @@ he hive world of Bront, located within the Golgenna Reach sub-sector, is known t
 Bront’s populace was formed from the descendants of countless thousands of Imperial Guardsmen and their families from dozens of worlds, who had been brought together by the shared experience of conflict. As such, the population of Bront have strong traditions of military discipline and ancestral ties, with old regimental affiliations forming a system of clan-houses. These clans form the heart of Brontian society, maintaining ancient traditions from distant worlds and instilling a deep sense of loyalty and duty in its people. However, the military tradition that defines Brontian culture also ensures that the clans work tirelessly to be ready to defend the Imperium as their ancestors once did. Disputes between clans are resolved through ritualised mass battles, favouring an assortment of blades over pistols, rifles,
 
 and other ranged weapons.
-
-16
 
 These ritual battles typically leave little more than scars, which are worn openly where possible to display a warrior’s victories and losses, and every warrior knows and can recount the history of every one of his scars. While most scars are regarded as a sign of experience and honour, a few are viewed with scorn: scars upon a warrior’s back are universally regarded as dishonourable, whether from the bite of a lash to punish a criminal, or from the edge of a blade when fleeing from battle. Ne’er-do-wells and cowards are ill-favoured in Brontian society, and seldom rise to achieve any worthy status once marked as such.
 
@@ -551,8 +523,6 @@ The soldiers of the Brontian 5th, informally called the “Scar-Sowers,” are p
 
 The rules listed for the Brontian Longknives 5th “Scar-Sowers” have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Hive World Regiment Type: Line Infantry Doctrines: Hardened Fighters, Well-Provisioned Commanding Officer: Sanguine Total Cost: 10 points
 
-17
-
 <!-- page 19 -->
 
 ## Death Riders
@@ -564,8 +534,6 @@ The rules listed for the Brontian Longknives 5th “Scar-Sowers” have been cre
 –Scrivener Cellivar Gehan T
 
 he Death Riders of Krieg are a famous and unique formation within the Death Korps of Krieg. As the hugely destructive war raged across the face of Krieg, it became increasingly more difficult for the loyalists and their traitorous enemies to field tanks and fighting vehicles. Supplies of parts and fuel quickly became scarce, the knowledge and manpower needed to pilot the vehicles and keep them operational dwindled as the war deaths mounted, and the very land itself became so blasted and broken that not even tracked vehicles could cross it with any ease. As vehicles succumbed to supply shortages, battle damage, and lack of crewmen, the loyalist Krieg turned to the ancient tactics of mounted cavalry to give them a competitive edge over their enemies. Breeding and genetically modifying the hardy local equines as warhorses and raising specially trained cavalry companies to ride them into battle, the loyalist forces unleashed these new mounted warriors on their unsuspecting foes with great results.
-
-18
 
 For nearly three centuries the Death Riders have been a staple of first the loyalist forces and then, once the rebellion was finally quashed and Krieg was brought back into the Imperial fold, of the Death Korps. Despite the fact that the Death Korps is now equipped with Leman Russ tanks, Chimeras in all of their variety, and sufficient fuel, parts, and ammunition, the Death Riders still make up an important part of Krieg’s tithe to the Imperial Guard. Every bit as dour and fatalistic as their infantry brethren, the Death Riders are, if anything, more eager to sacrifice themselves for the God-Emperor and the greater good of his Imperium. Faceless and nameless like the rest of the Death Korps—even their Krieg Steeds wear heavy armoured respirators over their eyes and mouths, obscuring their strange equine faces—the Death Riders throw themselves and their mounts into the midst of their enemies without a thought, typically at the culmination of a thunderous charge with fixed hunting lances. The grim solace they take in riding down the God-Emperor’s enemies, along with the typical Krieg martyrdom complex, makes the Death Riders a very effective and dangerous unit.
 
@@ -635,8 +603,6 @@ Recognising the usefulness of the Uhlans, the Lord Marshal has pushed them hard,
 
 The rules listed for the Death Riders of Krieg 9th “Uhlans” have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Penitent, but with the Untempered Zeal Trait replaced with the unique Faceless, Nameless, and Selfless Trait described in the Regiment Rules. Commanding Officer: Phlegmatic Regiment Type: Rough Riders Doctrines: Iron Discipline, Heavy Lancers Drawback: The Few Total Cost: 12
 
-19
-
 <!-- page 21 -->
 
 ## Kasrkin
@@ -652,8 +618,6 @@ The Cadian Shock Troops are already known throughout the Imperium as a highly sk
 To serve in the Kasrkin is a great honour, for they are amongst the finest troops in the Imperium. However, much is expected of such warriors—the Kasrkin are constantly placed in the fiercest fighting, sent into battle against deadly foes, and relied upon to act above
 
 and beyond the call of
-
-20
 
 duty in the Emperor’s name. The roll of valour for the Kasrkin is long and well-respected, for they are warriors of exceptional courage. Many times, the tide of battle has been turned by the precise firepower and iron discipline of the Kasrkin.
 
@@ -731,8 +695,6 @@ The few survivors of Lorn V tell a grim tale. According to these after-action re
 
 The rules listed for the Kasrkin have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Fortress World Commanding Officer: Fixed Regiment Type: Grenadiers Doctrines: Iron Discipline, Vanguard Drawback: The Few Total Cost: 12
 
-21
-
 <!-- page 23 -->
 
 ## Last Chancers
@@ -750,8 +712,6 @@ Perhaps the most famous of such groups of desperate “Last Chancers” are Colo
 covert strikes, assassinations,
 
 and other underhanded
-
-22
 
 tactics that more conventional regiments would never even attempt, the weapons they carry often pack an incredible punch in a small package, and are well suited to their stealthy and clandestine assignments.
 
@@ -839,8 +799,6 @@ An oddity among the numerous Penal Legions serving the Imperial Guard, the 13th 
 
 Upon accepting Schaeffer’s offer, each new recruit is whisked off to a private, secret penal colony administered by Schaeffer for the sole purpose of raising his 13th Penal Legion. Once there, the recruits spend months training for every kind of mission in every kind of environment imaginable. If the recruit survives with body and wits intact, he is assigned to one of the many small clandestine units organised under the 13th Penal Legion’s aegis. These small units are deployed across the galaxy to fight a shadowy war rarely seen by the average Imperial Guardsman. Colonel Schaeffer has worked hard to hone the surviving Last Chancers into a deadly spear with which he can stab at the hearts of the enemies of humanity unopposed, when and where they least expect it.
 
-23
-
 <!-- page 25 -->
 
 ## Scintillan
@@ -856,8 +814,6 @@ Scintillan Fusiliers 17th T
 he Scintillan Fusiliers is the name given to the combined arms groups hailing from the capitol world of Scintilla. Composed largely of mechanised and line infantry regiments with a handful of armoured formations and Grenadier units, the men and women of the Scintillan Fusiliers are drawn from the best and brightest that the Scintillan nobility has to offer. The Scintillan 17th, called the “Spireborn” for obvious reasons, are a particularly famous regiment, largely for being the chosen regiment of the powerful Commander-General Pailus of the Scintillan 4th Army Group. Favoured by the Commander-General thanks to their shared heritage as scions of powerful Scintillan noble houses and the political and business ties the Commander-General maintains among the Scintillan nobility, the 17th Regiment is known throughout the Imperial Guard regiments operating in the Calixis Sector
 
 as a “Golden Regiment.”
-
-24
 
 The Scintillan 17th is the most archetypical of the Scintillan Fusiliers regiments acting in the Spinward Front. These pampered sons and daughters of idle nobility receive the finest training, are equipped with the highest quality wargear, and are assigned to the most prestigious billets in the Spinward Front. These facts, along with the habit of those in the 17th and the Scintillan Fusiliers at large of looking down upon and condescending anyone of lesser breeding has given this regiment a decidedly unsavoury reputation among the Imperial Guard at large.
 
@@ -913,8 +869,6 @@ It is of some note that aside from the aforementioned infantry and armour compan
 
 The rules listed for the Scintillan 17th “Spireborn” have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Highborn, but with the Abundant Resources Trait included in Extremely Abundant Resources Trait described in the Regiment Rules. Commanding Officer: Fixed Regiment Type: Armoured Regiment Doctrines: Well-Provisioned (included in the Extremely Abundant Resources Trait in the Regiment Rules) Total Cost: 11
 
-25
-
 <!-- page 27 -->
 
 ## GEAR AND TRAINING
@@ -922,8 +876,6 @@ The rules listed for the Scintillan 17th “Spireborn” have been created using
 The magazines, hangars, and armouries of the entire Departmento Munitorum are open to the Scintillan Fusiliers to use as they please, when they please—or so they believe, at least. With his not insignificant influence within the Imperial Guard and the Calixian military-industrial complex, Commander-General Pailus has seen to it that the regiments form his home world—especially his favoured Scintillan 17th—only the finest wargear for their service in the Spinward Front. Through political wrangling, arm twisting, spreading around copious amounts of Throne Gelt, and even tampering with and re-routing shipments slated for other regiments in need, the Commander-General has ensured that these regiments are well-stocked. The most obvious evidence of Pailus’ favour and influence is the fully equipped complement of Valkyrie troop transports that are often called in to support the 17th and many other Scintillan regiments. These aircraft allow the regiment to deploy fully airborne companies, especially those composed of veteran strike units, giving them the ability to perform deep strikes into enemy territory and the flexibility to respond to the fluid tactical situations found in the Spinward Front. Though other regiments of Scintillan Fusiliers operate in different manners depending on their role, the Scintillan 17th stand as a strong archetype, defining the tone of the soldiers from that world if not all of their battlefield specificities.
 
 Despite their pedigree and overflowing armouries, the Scintillan 17th is as straight-forward a regiment as can be found in the Imperial Guard. The regiment’s commander, an unimaginative and blaggardly Colonel by the name of Eli Hamsha, is a strict literalist when it comes to military orthodoxy. He hews closely to the letter of both his orders and well-worn tactical doctrine showing little initiative and a distinct inability to interpret the nuance of the battlefield. Though the soldiers of the regiment are quite competent, their training extends only to what is laid down in the Uplifting Primer. Further, their training consists mostly of deep-underhive hunts targeting the wretched creatures in the depths of Scintilla’s forgotten pits, and their experience has largely been in low-intensity conflicts where the regiment could bathe themselves in the greatest amount of glory for the least amount of risk. The amount of commendations, accolades, and medals garnered by the regiment is, while certainly impressive, not commensurate with the amount of actual combat the regiment has seen. This has led many in the Spinward Front to look askance at the so-called achievements of Pailus’ pet regiment.
-
-26
 
 Of course, certain individual formations within the regiment are better-run than others. The leader of the several armoured companies, Major Eldin de Mole has largely disregarded Colonel Hamsha’s ideas that the intimidation factor of an armoured column and the inherent grit of the Imperial armour crews rather than intensive training in gunnery and armoured assault tactics, are all that is needed to defeat the enemies of the Imperium. In fact, Major de Mole is a staunch believer in a scientific approach to battle, and trains his tank crews thoroughly in gunnery, piloting, movement, and efficient armour tactics. He has even been accused of being an innovator, a charge bordering on heresy to some of the more orthodox Imperial Guard commanders in the Spinward Front, but his results speak for themselves and the accolades won by the 17th Regiment’s armoured companies are both hard won and well deserved. De Mole’s armoured companies, including the decimated 53rd Company that suffered so cruelly on Aeyras, are equipped with the common patterns of Leman Russ battle tanks, but they do count among their number a small number of Leman Russ Executioners and Vanquishers. They even possess two Baneblade super-heavy tanks, but these precious relics rarely leave the 17th’s home base on Scintilla, and they have not been seen in the Spinward Front.
 
@@ -948,8 +900,6 @@ oute 4754a to the r of Calixis Supply R , Secondary Chronicle -Cellivar Gehan Ri
 ## THE SCINTILLAN FUSILIERS 17TH “SPIREBORN”
 
 Despite their reputation for avoiding the most brutal of conflicts in favour of more “sophisticated” encounters, the Scintillan Fusiliers 17th recently suffered a stinging defeat at the hands of the Orks during the assault on the planet Aeyras. The regiment is currently standing down at Firebase Long-Tooth for reinforcements and resupply. Once their downtime is at an end, the regiment is set to be redeployed in the Spinward Front to push against the Dark Eldar. It is here that Commander-General Pailus believes that the skills and abilities of his chosen regiment can be put to best use, fighting a cunning and sophisticated enemy rather than grubbing around on backwater planets squabbling with Ork rabble. Whether this will be the case or not remains to be seen. While the 17th is competent despite the meddling and political wrangling of its powerful patron, the Dark Eldar are a challenge the likes of which they have never faced.
-
-27
 
 <!-- page 29 -->
 
@@ -980,8 +930,6 @@ as Colonel-Commissar Ibram
 Gaunt, Colonel Colm Corbec,
 
 and Major Elim Rawne.
-
-28
 
 Of their many engagements during the Sabbat Crusade, Menazoid Episilon and Verghast stand in particular note in the Ghosts’ battle records. On the former, the regiment contended with a plot devised by a rogue Inquisitor and a Lord-General to seize control of the Crusade, facing a corrupted horror from the Dark Age of Technology in the process. On Verghast, the Tanith helped defend the manufactorums of Vervunhive, and in the wake of the battle, drew a large group of reinforcements from the ruined hive. Later in the campaign, the Tanith First-and-Only received more external recruits, this time from the Belladon 81st Reconnaissance Regiment, which had also suffered losses that put it beneath optimal strength. Over time, the three elements grew into a single, cohesive regiment not only in spite of their diversity, but because it.
 
@@ -1019,8 +967,6 @@ The ongoing campaign in which “Gaunt’s Ghosts” served was the Sabbat World
 
 The rules listed for the Tanith 1st Light Infantry, “Gaunt’s Ghosts” have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Frontier World, but with the Independent Operation Trait replaced with the unique Ghosts in Name and Action Trait described in the Regiment Rules. Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Survivalists (Forest) Drawback: Lost Home World Total Cost: 12
 
-29
-
 <!-- page 31 -->
 
 #### Colonel-Commissar Ibram Gaunt
@@ -1034,8 +980,6 @@ In the following years, Gaunt performed incredible feats and received the extrem
 The overall organisation of the Tanith First-and-Only is flexible, as its numbers have shifted drastically over hits history. However, the regiment is typically divided into several Companies and further subdivided into individual squads.
 
 Unlike some other regiments, much of the responsibility for battlefield decisions falls onto the Sergeant of a given squad, and his or her second-in-command Corporal. The exact make-up of the squad can vary given the mission, but
-
-30
 
 Tanith squads often feature troopers with roles and titles such as Scout, dedicated Marksman, Heavy Weapons team (such as missile launcher or heavy stubber), Corpsman, Flamer, Voxsman. As squads reconsolidate after losses, this makeup alters depending on availability. In general, however, the Tanith attempt to maintain balanced squads that can handle the diverse threats the galaxy has to offer.
 
@@ -1065,8 +1009,6 @@ Unlike the other two elements of the Ghosts, the Belladon are not united by a sh
 
 The simplest mechanical option is to treat members of the former Belladon 81st as members of the Tanith First-and- Only, using all of its rules. However, if the players and the Game Master wish to do so, they can instead treat the Belladon 81st as part of a Mixed Regiment (see page 48) with the Tanith First-and-Only and the Verhastites. In that case, the Tanith count as the Core Regiment and the Belladon use the rules below: Home World: Imperial World Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Survivalists (Forest) Drawback: Scarred of Loss Total Cost: 12
 
-31
-
 <!-- page 33 -->
 
 ## Valhallan Ice Warriors
@@ -1084,8 +1026,6 @@ The comet’s impact was only the beginning of Valhalla’s troubles, however. N
 until the Valhallans stood upon the
 
 brink of annihilation.
-
-32
 
 Other worlds would have stumbled, their people’s morale crumbling in the face of doom. Other worlds would have surrendered rather than face the bestial nightmare of Ork conquest. Other worlds would have failed. Valhalla, however, fought back. Priests of the Ministorum chanted paeans to the Emperor side by side with the embattled Valhallans. Lasguns were fired until their capacitors melted. Officer’s swords were broken, bent, dropped from slack hands only to be picked up and wielded anew. The legendary determination of the Valhallans was forged in that bloody crucible. The Valhallans’ righteous wrath threw back the Orks, grinding down them against the unyielding will of the Ice Warriors. In the end, the broken bodies of the Orks were cast into depthless crevasses to feed the planet’s core.
 
@@ -1133,8 +1073,6 @@ Over the millennia, the Guardsmen of Valhalla have fought for the Emperor across
 
 The rules for the 442nd Valhallan Ice Warriors Regiment were created using the Regiment Creation Rules in Chapter 2 of the Only War Core Rulebook. The following options were selected: Home World: Penitent, but with the Only One Life to Give Trait replaced with the unique Intractable Trait described in the Regiment Rules. Commanding Officer: Melancholic Regiment Type: Line Infantry Doctrines: Favoured Foe (Orks), Survivalists (Tundra) Drawback: Poorly Provisioned Total Cost: 10
 
-33
-
 <!-- page 35 -->
 
 #### Equipment of the 442nd Valhallan Ice Warriors Regiment
@@ -1148,8 +1086,6 @@ Each Guardsman raised from Valhalla is equipped with a thermally-insulated great
 The Ice Warrior regiments are renowned for their ability to survive and fight even in harsh extremes of climate. Each Valhallan warrior is issued a thermally-insulated greatcoat and helmet, gear that is absolutely necessary to survive the harsh arctic surface of their home world. From canteens to extra articles of clothing (such as socks and scarves), the Valhallan Guardsman is expected to carry into battle every last item he may need to survive. The Departmento Munitorum has kept the Valhallan Ice Warriors regiments well-supplied with such wargear, and it is very rare for Valhallan troops to face an environment for which they are not at least marginally prepared.
 
 Additionally, the Valhallan battle tanks and artillery units commonly use camouflage patterns suited to the frozen tundra their home planet to paint the hulls of their vehicles. The Valhallan regiments’ pride does not end there, either— the name of their home world is placed reverently onto the surface of each vehicle to identify its origin.
-
-34
 
 On the attack, Valhallan regiments often combine furious barrages of artillery with wave after wave of stoically advancing infantry. Many Valhallan officers—such as the famous Commander Chenkov—have expertly used these tactics to grind the enemy down and wrest victory from even the most hardened of objectives. In defence, Ice Warrior regiments are known for stubbornly fighting to the last man. Many Valhallan regiments incorporate Ministorum Priests into their order of battle, relying upon pre-combat blessings and exhortations of valour in the Emperor’s name to bolster their righteous hatred of the foe.
 
@@ -1173,8 +1109,6 @@ After this narrowly-averted catastrophe, the Valhallan 442nd found a chance to r
 
 The Valhallans relished the opportunity to spill the blood their ancient foes, but the bloody reunion was cut short when several marauding pirate vessels disabled the transports used to deliver the Valhallans. Without immediate extraction available, the Valhallans dug in to weather the storm of both Chaos pirates and Orks. To the credit of their commanders, when several Imperial Navy frigates arrived to dispatch the renegades and search for any survivors, they found the Valhallan forces largely intact, slowly but surely grinding away at their enemies through the artificial trenches and corridors of Death’s Door. Somewhat reluctantly, Colonel Rusk agreed to abandon the defensive position they had established and have his forces extracted that they might serve the God-Emperor elsewhere in the Spinward Front.
 
-35
-
 <!-- page 37 -->
 
 ## New Regimental
@@ -1196,8 +1130,6 @@ Like those presented in the Core Rulebook, the following home worlds provide two
 Table 1–1: Home Worlds and Origins
 
 Home World or Origin Cost Agri-World 3 Feral World 4 Feudal World 3 Forge World 4 Frontier World 4 Mining Colony 3
-
-36
 
 #### Agri-World
 
@@ -1225,8 +1157,6 @@ Feral world characters suffer an additional –10 penalty on Common Lore (Tech),
 
 Woefully primitive by Imperial standards, feudal worlds are home to low-technology, largely pre-gun powder societies with a population made up largely of peasants and serfs ruled over by warrior aristocracies. While nominally part of the Imperium, they are generally of little use to the Adeptus Terra due to their lack of technical acumen, their isolation, and their often heterodox beliefs. They do, however, pay tithes to the Imperium, and due to their largely agricultural society they are often converted into agri-worlds. Despite the fact that the sword, the spear, and the crossbow are considered state of the art weapons on most feudal worlds, regiments are occasionally raised on these worlds. In fact, one of the best known feudal worlds, Attila, is home to the vaunted Attilan Rough Riders. Guardsmen hailing from feudal worlds are known for their honour, their courage in
 
-37
-
 <!-- page 39 -->
 
 battle, and their tendency to challenge others to bloody duels at the slightest provocation, a trait that the Departmento Munitorum has been unable to train out of them. Cost: 3 Characteristic Modifiers: +3 to any two of the following Characteristics—Weapon Skill, Strength, Toughness. Skills: All feudal world characters start with Athletics and Common Lore (War). Fluency: Few feudal worlders take the time to learn to read and write, consumed as their lives are by toil and warfare, with written language largely the domain of scribes and other specialists. Because of this, feudal world characters do not start with the Linguistics (Low Gothic) Skill at character creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test. Fealty: The majority of feudal world troopers are brought up in a society with a very clear separation between nobles and the commoners. These societies have strict rules of etiquette surrounding how the aristocracy interacts with their inferiors and vice versa. Regiments raised from feudal worlds are led by officers drawn from the local nobility and the common men and women in the enlisted ranks tend to revere their officers as not just their leaders but as their betters. Nobles and their chosen favourites often reinforce this belief with impressive skills in single combat, while most enlisted warriors hone their ability to fight in groups, spurred on by the prowess of their lords. Feudal world characters gain the Champion or Double Team Talent. Suspicious of Machine Spirits: The beliefs and general understanding of the galaxy possessed by the average feudal worlder seems woefully backward and benighted to many other Guardsmen. While most believe in the God-Emperor as the saviour of Man and his church as the one true religion, especially those that have been visited by Ecclesiarchy missionaries, many have other, more esoteric beliefs that are tolerated only thanks to their battlefield prowess. In addition, feudal worlds are by their nature millennia behind many worlds that provide soldiers to the Imperial Guard when it comes to technological advancement, and their wars are still fought with sword and shield, longbow and catapult. Feudal world characters suffer an additional –10 penalty to Common Lore (Tech), Medicae, and Tech-Use Skill Tests unless they are trained in that Skill. Starting Wounds: Feudal world characters begin play with +1 starting Wound.
@@ -1246,8 +1176,6 @@ Imperial Guard’s equipment and war machines. They
 pilot the tanks and infantry fighting vehicles,
 
 they raise fortifications, dig trenches, build
-
-38
 
 and destroy infrastructure, and even bring the devastating power of the ancient Titans to bear on the enemies of the Imperium. While such regiments are certainly not revered by their counterparts in other Imperial Guard regiments, they are unparalleled in their ability to keeping the weapons working and the tanks running. However, their ties with the Cult of the Machine God make many outsiders, especially the more pious among the rank and file of the Imperial Guard, look upon their strange ways with suspicion. Cost: 4 Characteristic Modifiers: +3 to any two of the following Characteristics–Intelligence, Perception, Toughness. Skills: All forge world characters start with Common Lore (Adeptus Mechanicus), Common Lore (Tech), Linguistics (Low Gothic), Linguistics (Techna Lingua), and Logic. Blessed of the Omnissiah: The Omnissiah grants many blessings upon his favoured subjects, and many mysteries of technology are revealed to those so blessed. Forge world characters start with the Peer (Adeptus Mechanicus) Talent. Rites of Rewiring: Where most Imperial citizens see a machine as a singular and mysterious entity, those from a forge world view machines as a collection of discreet, sacred components, each with a uniquely important purpose. They are highly prized by armoured, mechanised, and siege regiments for their ability to both keep friendly machines running in the worst conditions and to efficiently dismantle enemy equipment. Forge world characters can choose to start with one of the following Talents: Technical Knock or Weapons Tech. Isolated by Machines: Life on an Imperial forge world is an experience unlike that of any other world in the galaxy. Forge worlders are surrounded by the wonders of the Machine God and the teachings of the Priesthood of Mars from birth, and the mysteries and wonders of technology are as common to them as a herd of Grox to an agri-worlder. While this makes these relatively tech-savvy Guardsmen well suited for more technological occupations in the Imperial Guard, such as Operators and Tech-Priest Enginseers, it also has a tendency to produce insular, awkward troopers not fit for polite company. Forge world natives often relate to machines and servitors more readily than their flesh and blood counterparts, and have a sad tendency toward jargon and filling their conversations of long strings of Techna Lingua that are nearly unintelligible to the average trooper. Forge world characters suffer a –10 penalty to any Interaction Tests made to interact with characters who are not also from a forge world or initiates of the Adeptus Mechanicus. Starting Wounds: Forge world characters begin play with –1 starting Wounds.
 
@@ -1271,8 +1199,6 @@ Mining colony characters can choose to start with one of the following Talents: 
 
 Mining colony characters gain a +10 to Awareness and Navigation (Surface) when underground. Unaccustomed to Light: Unfortunately, their subterranean lifestyle makes them incredibly sensitive to bright light, and they suffer a –10 penalty to all Perception and Awareness Tests made in full daylight or bright artificial light. This penalty can be mitigated with goggles or other types of eye protection at the Game Master’s discretion. Starting Wounds: Mining colony characters begin play with +1 starting Wound.
 
-39
-
 <!-- page 41 -->
 
 ## NEW TRAINING AND DOCTRINES
@@ -1290,8 +1216,6 @@ Regiment Type Cost Artillery Regiment 4 Guerrilla Regiment 4 Grenadiers 4 Heavy 
 #### Artillery Regiment
 
 Artillerymen operate the numerous towed and self-propelled artillery pieces fielded by the Imperial Guard such as the Basilisk, the Medusa Siege Gun, and the Griffon Heavy Mortar Platform. Whether stationed well behind the front lines in a Basilisk battalion or operating in a mortar section in support of an offensive push, Imperial artillery supplies precision, medium and long-range indirect fire in support of infantry and armoured regiments. Artillery units also operate the Guard’s anti-aircraft weapons, including the Hydra flak tank and the Deathstrike missile launcher vehicle. Infantry regiments tend to have somewhat adversarial but nonetheless codependent relationships with the artillery regiments who support them. Even if indirect fire has a tendency to be whimsically inaccurate at times, despite the presence of forward observers and orbital telemetry, most Guardsmen owe their lives at least once to a well timed artillery barrage, and thus treat artillerymen with grudging respect. Cost: 4 points Characteristics: +3 Ballistic Skill, –3 Toughness Starting Skills: Operate (Surface) Starting Talents: Bombardier Standard Kit: 1 lascarbine (Main Weapon) and four charge packs per Player Character, 1 Basilisk per Squad or 1 mortar per every two Player Characters, 1 pair of magnoculars per Player Character, 1 vox-caster per Squad.
-
-40
 
 #### Guerrilla Regiment
 
@@ -1329,8 +1253,6 @@ Training Doctrine Cost Anti-Aircraft 4 Anti-Armour 4 Close Quarters Battle 5 Hea
 
 Using man-portable surface to air launchers, dedicated antiaircraft emplacements, and armoured vehicles like the Hydra flak tank, these eagle eyed Guardsmen keep the skies clear of enemy aerospace craft and flying beasts of all varieties. Whether assigned to a static anti-air battery protecting a field command centre or aboard a Hydra protecting an infantry regiment from the wanton depredations of Ork fightas, antiaircraft regiments are a very important part of the Imperial Guard’s order of battle. Cost: 4 Starting Aptitude: Ballistic Skill Starting Talent: Storm of Iron Special: Members of Anti-Aircraft regiments gain an additional +10 bonus to their Ballistic Skill to hit airborne targets such as aircraft, ships, and flying creatures.
 
-41
-
 <!-- page 43 -->
 
 #### Anti-Armour
@@ -1340,8 +1262,6 @@ This regiment specialises in disabling and destroying enemy armoured vehicles. T
 #### Close-Quarters Battle
 
 The deadly, winding underhive of Scintilla, endless mine shafts and tunnels deep below a planet’s surface, and the narrow corridors of a towering hab block: these are just a few examples of the environs where a close quarters battle regiment shines. Lightly armoured and armed with carbines, bullpups, and other short-barrelled weapons along with numerous deadly melee weapons, close quarters specialists are trained to move and fight effectively in confined spaces. These Guardsmen tend to be reckless enough to fight the vicious enemies of the Imperium up close, and perceptive and skilled enough to survive doing so—until their luck runs out, at least. Cost: 5 Starting Talent: Double Team or Combat Master Standard Regimental Kit: 1 lascarbine (Main Weapon) with four charge packs and the Compact modification per Player Character, 1 mono knife per Player Character, 1 suit of light carapace armour per Player Character. Special: Members of regiments that specialise in Close Quarters Battle gain an additional +10 bonus to all Ballistic Skill Tests made at Point-Blank Range.
-
-42
 
 #### Heavy Lancers
 
@@ -1385,8 +1305,6 @@ Forward Observers use stealth, speed, and knowledge of navigation and survival t
 
 Considered elite among siege regiments, these regiments combine the deadly combat prowess of elite infantry with the cunning and technical acumen of siege engineers. Where the average siege engineer’s mission is more defensive, digging trenches, breaching walls, and building fortifications, a vanguard unit’s mission is more focused on offence and mayhem. These Guardsmen travel deep behind enemy lines, either on foot or mounted in well-equipped Chimeras, to destroy infrastructure, sabotage logistical and communication lines, and cause as many problems for the enemy as they can. Many of their missions are highly classified, and are often carried out in cooperation with Storm Trooper units. Cost: 6 Standard Regimental Kit: 1 lascarbine (Main Weapon) with four charge packs or 1 combat shotgun (Main Weapon) with four clips per Player Character, 1 combi-tool per Player Character, 1 data-slate per Player Character, 1 9-70 entrenching tool per Player Character, 1 anointed toolkit per Player Character, 1 lascutter per Squad, 6 demolitions charges per Squad, 1 siege auspex per Squad, and a single Chimera armoured transport per Squad armed with a turretmounted autocannon, a hull-mounted heavy flamer, and a pintle-mounted heavy stubber, as well as a dozer blade and camouflage netting.
 
-43
-
 <!-- page 45 -->
 
 ## REGIMENTAL DRAWBACKS
@@ -1414,8 +1332,6 @@ Regiment Points: 3
 Talents: Enemy (Adeptus Arbites) or Enemy
 
 (Inquisition) or Enemy (Other), Paranoia.
-
-44
 
 Untimely Inquiries: Whenever this regiment fails in an operation or the Squad fails to complete a mission or achieve a critical objective, the power with a worrisome interest in the regiment rears its ugly head, at the Game Master’s discretion. When such an investigation takes place, even on a regimental level, every member of the regiment suffers a –5 penalty to Willpower Tests until the interference concludes due to the stress that it causes.
 
@@ -1449,8 +1365,6 @@ A man or woman’s honour is every bit as important to the members of this regim
 
 This regiment is a disaster from the top down, affecting the regiment’s morale and causing an excess of grief and frustration among the enlisted men. Incompetent leadership could take the form of ignorant and
 
-45
-
 <!-- page 47 -->
 
 inexperienced field officers, general officers more interested in their own personal political goals, indolent, permissive, or particularly savage squad leaders, thieving logistics officers, or any combination thereof. No matter its root cause, or causes as is often the case, the end result is always the same—loss of efficiency and combat effectiveness, muddled orders, poor communications, higher than usual casualties, and even mutiny and desertion. Regiment Points: 5 Orders of Fools: Members of this regiment suffer a –10 penalty to Command Tests made during combat, either due to they themselves being incompetent or, in the case of most Player Characters, because they are saddled with unruly and sullen subordinates who have grown embittered by the poor decisions raining down from the ranks above. Further, members of this regiment must make a Routine (+20) Command or Intimidate Test as part of any Comrade Order that does not already require a Command Test; if the character fails the Test, the Comrade refuses the order due to a learned distrust for authority or fouls it up. Finally, the foolishness of this regiment’s leaders should have a noticeable effect upon the lives of the Player Characters (hurling them needlessly into danger, deploying unwise tactics against the enemy, falling for obvious traps, mistaking enemies for allies or allies for enemies, and other such blunders) at the Game Master’s discretion.
@@ -1464,8 +1378,6 @@ grief, loss, and stress-related maladies that complicate the
 already stressful life of an Imperial Guardsman. Members
 
 of this regiment begin play with 2d10 Insanity Points.
-
-46
 
 Last Survivors: Whenever a member of this regiment falls, it represents an irreplaceable loss to the group, which can no longer pull reinforcements from its annihilated place of origin. The Departmento Munitorum often assigns members of other devastated regiments to join the survivors to bring the regiment back to strength, which can create considerable friction between two groups embittered by loss—of course, this assumes that there are reinforcements to be had at all in the battlefront, and sometimes there are simply no more soldiers to join regiments devastated by such loss.
 
@@ -1497,8 +1409,6 @@ This regiment has suffered extreme casualty rates in recent memory, and a large 
 
 This regiment is surprisingly small, whether because of its specialist doctrines, its harsh training methods, a dearth of potential soldiers on its founding world, or grievous battlefield losses. Whatever the reason, it continues to operate despite having far fewer soldiers than many other regiments, and thus cannot rely on the brute force tactics for which many great regiments are so renowned. Instead of assaulting in massive, overwhelming waves of soldiers, this regiment’s troopers must strike in smaller units. Each soldier must rely on the competence of close squad mates rather than the raw might of the regiment itself. Regiment Points: 5 Limited Numbers: When a Squad from this regiment requests reinforcements (to replace fallen Comrades), it must make a Hard (–20) Logistics Test if most of the regiment is actively deployed or an Ordinary (+10) Logistics Test if a significant portion of the regiment is not currently in the field (these Tests already include situational modifiers except those added at the GM’s discretion). If it fails, the regiment simply has no reinforcements it can spare for the Squad, and its members must soldier on until its members can put in another request for troop support.
 
-47
-
 <!-- page 49 -->
 
 ## Mixed Regiments
@@ -1528,8 +1438,6 @@ The second case covers regiments that are merged over the course of a campaign. 
 regiment might suffer terrible losses and, when
 
 reduced below fighting capacity, be pushed
-
-48
 
 together with another under-strength regiment by the quill of a Departmento Munitorum bureaucrat—whether or not the two (or more) regiments have complementary cultures and practices or even fill similar roles on the battlefield. In this case, the Mixed Regiment rules can be used to add a regiment to another of a very different character, bringing in new soldiers who have different and potentially conflicting views on warfare, social values, and the nature of one’s duty to the God-Emperor.
 
@@ -1583,8 +1491,6 @@ Each Component Regiment selects its own Standard Regimental Guardsman Kit, but a
 
 Optionally, especially for Mixed Regiments that recently been merged in the field, the Game Master might at his discretion choose to have members of the Component Regiments retain some or all items of their Standard Issue Equipment.
 
-49
-
 <!-- page 51 -->
 
 #### Example of Mixed Regiment
@@ -1598,8 +1504,6 @@ The first Component Regiment (the Attilan Regiment, which is the Core Regiment) 
 The second Component Regiment is a Rough Rider regiment with a Phlegmatic Commanding Officer from a penitent world with the Iron Discipline and Heavy Lancers Doctrines and The Few as a Drawback, using its full 12 points.
 
 Players can create characters from either Component Regiment when creating an initial character from this Mixed Regiment. Squads and troopers from both elements are assigned the Standard Regimental Kit of the Attilan Rough Riders (since it is the Core Regiment).
-
-50
 
 ## CLXXXI og (Inscribed) stigation Data-L Daily Inve
 
@@ -1657,8 +1561,6 @@ Player Characters, based on their personalities,
 
 preferences, and the roles they fill in the squad.
 
-52
-
 ## REGIMENTAL VARIATIONS
 
 No two regiments in the Imperial Guard are wholly alike. Even different regiments from the same world can vary immensely based on their doctrines, commanders, and individual histories. This section sheds some light on how certain regiments tend to employ soldiers who fit into Advanced Specialities on the battlefield.
@@ -1713,8 +1615,6 @@ d- Rough Ri Attilan 4a to the Route 475 s Supply of Calixi hronicler econdary C 
 
 Cepyrsk 81st on of Krieg th Riders and Dea ers 264th
 
-53
-
 <!-- page 55 -->
 
 ## Brawler
@@ -1734,8 +1634,6 @@ to fix bayonets and engage the
 enemy in the bloody maelstrom
 
 of hand-to-hand combat.
-
-54
 
 #### Aptitudes and Equipment
 
@@ -1805,8 +1703,6 @@ hat the 301st Trooper Arden t example set by of the bloody It was because an the
 
 t other major n at least eigh have served i is confirmed to Trooper Arden Ork n assault on an nishing during a n 301st before va with the Catacha encounters wer ace him in no fe in the 301st pl sistent rumours mp. However, per Warboss’ ca ther appearance. Whe his supposed dis campaigns after en other major than thirte ll of the Godention by the wi ers or an interv ll tales of soldi these are the ta matter to rest hope to put the nverified, but I to this point u Emperor has been of this report. h the remainder nies found throug with the testimo
 
-55
-
 <!-- page 57 -->
 
 ## BRAWLER TRAINING
@@ -1814,8 +1710,6 @@ t other major n at least eigh have served i is confirmed to Trooper Arden Ork n 
 Most brawlers neither require nor receive training in hand-to-hand combat, and many are so naturally surly in disposition they would reject such teachings anyway. Such troopers tower over their comrades and while not always the brightest intellects are more than capable of exerting themselves by way of their sheer physical presence. Many of these have grown up in the most destitute and desperate of living conditions, forced to dominate their peers or starve. This is especially true of the Imperium’s numerous hive worlds, where countless millions exist between the cracks, fighting rivals for whatever scraps of food is discarded as waste from the towering hive above. When the Munitorum tithes a regiment from the teeming multitudes of such cities, the vast majority of troops might be swept up from the ranks of those that tend the lathes and the processing plants, but invariably, some of the street vermin subsisting further down the food chain get caught in the nets. Such individuals often make ideal brawlers, being predisposed, even enamoured to a life of violence and hardship.
 
 Not all brawlers have such unfortunate origins, however. The worlds of the Imperium are steeped in death and war and so countless numbers of the Emperor’s faithful exist at the edge of complete homicidal breakdown. It is only by the eternal vigilance of the enforcers that such individuals are kept from venting their madness on their workmates, but when tithed into the Imperial Guard they find an ideal
-
-56
 
 outlet for their pent up violent urges. Those who might have indulged their taste for blood without being caught are likely to be quite skilled in the arts of killing and to require little or no additional training. Those who are allowing their rage out for the first time might be overwhelmed by it and throw themselves headlong at the foe, falling with a bellow of rage unleashed upon blood-flecked lips.
 
@@ -1857,8 +1751,6 @@ to opponents in melee. Most squads have in their ranks one trooper who fits the 
 
 Many Tallarn regiments are known to make use of skilled melee fighters. For the warriors from this desert world, however, these close-combat killers tend to favour subtle precision over brute strength and agile cuts over hammering blows. Tallarn brawlers often carry a wickedly curved knives with which to cut the throats of enemy sentries, ensuring the Desert Raiders force infiltrates unseen deep behind enemy lines.
 
-57
-
 <!-- page 59 -->
 
 ## Breacher
@@ -1872,8 +1764,6 @@ reachers are troopers with a particularly valuable (and volatile) set of skills 
 These troopers are frequently to be found leading the charge against enemy positions, an explosive clutched in each hand and a terrifying grimace on their faces. Such soldiers often have a particular knack for locating and bypassing booby traps, cutting through razorwire, fording ditches, climbing over high obstacles and blowing holes in walls, doors, fortifications, and enemy soldiers unfortunate enough to be in their path. To this end, these troopers often carry a range of specialised equipment to assist with any such tasks they might be assigned. Depending on the equipment available, these can range from the most basic tools such as axes, wire cutters, and collapsible ladders to hand held scanners, helmet-mounted hazard-sense prognosticators and null-vox jammers that disable command operated mines, point defences, and other security measures.
 
 When their squad has need of their particular unique skills, such troopers are frequently called upon
-
-58
 
 #### Aptitudes and Equipment
 
@@ -1933,8 +1823,6 @@ Since the 221st was dispatched to the Spinward Front, Trooper Nolan has well and
 
 Of her many battle honours, however, Nolan’s most recent and greatest accomplishment is the breaching of the wall of the Temple of Ebon, a Severan Dominate fortress that had, before Trooper Nolan’s attack, never been successfully assaulted. Having breached the outer walls of the fortress, Trooper Nolan’s squad penetrated deep into the foundations and in doing so encountered the nucleonic core that powered the fort’s void shield. Placing a demolition charge that blew out the reactor’s cooling circuits, Nolan caused the largest explosion of her career to date, estimated analogous to a nucleonic detonation with a yield of approximately seven kilotons. Miraculously, most of Nolan’s squad escaped the explosion that consumed the Temple of Ebon, though all sustained substantial radiation poisoning which was only cured thanks to the ministrations of the medicae staff attached to the 221st.
 
-59
-
 <!-- page 61 -->
 
 ## BREACHER TRAINING
@@ -1961,8 +1849,6 @@ a fortified enemy position, one of the most perilous
 
 types of battle most Imperial Guardsmen ever
 
-60
-
 undertake. Those with the experience to do so must lead their units through areas seeded with every type of mine, from tanglefoot to stasis bursts, as well as locations protected by las-trips, screamer nodes and all manner of disruptive field effects. They must evade, defeat or simply push through all manner of detection systems. Thanks to their experience with explosives, these individuals must also frequently blow their way through all manner of obstacles, including mile after mile of deadly razorwire, tank traps, and barricades—though many seem to take to this destructive work with a concerning relish. Having survived the advance, they often place and operate whatever explosives are necessary to break into the enemy position, using anything from a bandolier of frag grenades to a heavy, industrial-grade las cutter.
 
 There are generally two ways of spotting a foe with a knowledge of explosives and bringing down fortifications. The first is to observe how the unit manoeuvres and the jobs each trooper is performing within it. While soldiers with demolitions expertise do not always take the point position for the entire advance, they are likely to take the lead during specific phases. The other means of identifying a soldier dedicated to the art of explosives is by the wargear he carries and uses. Though most simply carry their standard kit, many have specialised tools to help arm and disarm explosives—to say nothing of the explosive devices themselves. Of course, many of humanity’s enemies are entirely incapable of distinguishing one human from another, regarding them all as equally faceless prey.
@@ -1987,8 +1873,6 @@ The Catachan Jungle Fighters make extensive use of troopers armed with demolitio
 
 The Scintillan Fusiliers also make significant use of soldiers trained in demolitions techniques. Clever traps, such as buildings rigged to collapse upon entry and vast mine fields, suit the spire-born nobles. These deadly ruses allow them to watch their foolish and unworthy enemies burn from afar without even sullying their hands to fire a shot.
 
-61
-
 <!-- page 63 -->
 
 ## Commander
@@ -2004,8 +1888,6 @@ tempered by loss and hardship upon the fields of war. The presence of a beloved 
 Given the ubiquity of conflict in the 41st Millennium, it is perhaps inevitable that leaders rise from the teeming masses, individuals seemingly blessed by the Emperor or the gods of war able to perform the most valorous of deeds and earn the most incredible of victories. These heroes are men and women drawn from the ranks who find themselves standing at
 
 the very epicentre of war.
-
-62
 
 #### Aptitudes and Equipment
 
@@ -2069,8 +1951,6 @@ A Player Character who has multiple Comrades can issue Orders to each one, but c
 
 Attacks with the Spray and Blast Qualities affect groups of Comrades normally—all Comrades within the area of effect are hit, and those outside are not (see Comrades Being Attacked on page 271 of the Only War Core Rulebook). If an attack is assigned to the Comrades of a Player Character with more than one Comrade because of a roll of doubles (11, 22, 33, etc), randomly determine which Comrade suffers the hit. As usual, the attack should only be assigned to Comrades who could logically be targeted by it (see page 271 of the Only War Core Rulebook).
 
-63
-
 <!-- page 65 -->
 
 ## COMMANDER TRAINING
@@ -2098,8 +1978,6 @@ often uncaring or even resentful of the
 multitudinous layers in
 
 between. While the
-
-64
 
 exemplar might know his regiment’s commanding officer by name he is unlikely to have spoken to him before, until that is the mantle of leadership is conferred, formally or otherwise. Then, the unwilling hero might find himself required to attend parades where he must carry the regimental banner at the head of rank upon rank of his fellow troopers. He might be expected to attend the officer’s mess as a guest of honour, to dine upon delicacies the likes of which he has never tasted and to sip wines so rare he could never hope to purchase a single bottle. They are decorated with glittering medals and flowing ribbons, most of which they were unaware of before earning them and have no wish to wear in front of their comrades. In short, most such heroes are unwilling ones, their status often used to the advantage of the commanding officers as just another tool to manipulate the troops’ morale. Only in those regiments drawn from cultures where matters of class and status are entirely irrelevant are these leaders allowed to continue their existence as before, and such regiments are often few and far between.
 
@@ -2161,8 +2039,6 @@ The greatest of these might even be granted the status of Saint, but rarely with
 
 In the Cadian Shock Trooper regiments, individuals granted heroic status are notable by the medals they wear, for Cadia is a supremely militaristic culture and maintains decorations for countless deeds. By way of contrast, the Catachans both value and reward those who exhibit archetypical heroic qualities, but at the same time they rarely accept any official honours that might be bestowed upon them. Thus, a mighty and charismatic leader who has won many victories, slaughtered many foes, or rescued many of his comrades might decline every promotion offered to him, remaining with his unit where he himself believes he can best serve. The warriors of the Death Korps of Krieg are notorious for their lack of individual identity, and this carries forward the regard they show to those that in any other regiment would be regarded as born leaders of their fellow soldiers. It is left to the ranks to recognise and reward their own. Even if the officers refuse to recognised their deeds, the troopers themselves certainly do, honouring with stoic dignity those in their midst who have performed great service to the regiment and to the Emperor.
 
-65
-
 <!-- page 67 -->
 
 ## Field Chirurgeon
@@ -2176,8 +2052,6 @@ field chirurgeon is first and foremost a line trooper, but one who has received 
 Highly experienced Imperial Guard regiments, those that have been operational for many years and whose members are considered veterans, are likely to field a great number of field chirurgeons in their ranks. While some have assuredly received specific training under the tutelage of the regiment’s medics or external Medicae Field Units, others might have simply picked up their skills throughout years of exposure to the horrors of war. Those Imperial Guardsmen who survive their first few battles are all but guaranteed to have sustained a number of wounds, and someone must step forward to treat the injured with whatever skills they possess and whatever supplies are available on hand. Over time, and through loss and strife, some of these impromptu practitioners become knowledgeable enough to be considered qualified menders—by their squads, at least, if not by outsiders. Almost all veteran Imperial Guardsmen owe their lives to the swift intervention of their comrades several times over, and skilled field chirurgeons command the undeniable respect of their comrades, even
 
 if they cannot preserve all of their lives.
-
-66
 
 #### Aptitudes and Equipment
 
@@ -2200,8 +2074,6 @@ These are the Advances that the Field Chirurgeon can purchase to enhance the abi
 Type: Order (Half Action) Cost: 300 xp Effect: The Field Chirurgeon sends his Comrade to keep an individual stable until he can reach the patient. The Field Chirurgeon must make a Routine (+20) Medicae Test as a part of this Order. If he succeeds, so long as his Comrade remains with the patient and the patient does not move, take any strenuous actions, or suffer further harm, the patient need not roll for Blood Loss and his condition does not otherwise worsen. The Field Chirurgeon’s Comrade must be within communication range for him to enact this Order. It’s Not As Bad As All That...
 
 Type: Order (Full Action) Cost: 600 xp Effect: With a reassuring word, the Field Chirurgeon and his Comrade set about stitching up lacerations, splinting broken bones, and shovelling intestines back into their proper place. The Field Chirurgeon chooses a character currently suffering from Critical Damage and makes a Challenging (+0) Medicae Test to as a part of this Order. If he succeeds, the character gains a number of temporary Wounds equal to the Field Chirurgeon’s Intelligence Bonus, plus one additional temporary Wound for every Degree of Success he scores on the Test. These temporary Wounds are separate from the character’s normal Wounds. Gaining these temporary Wounds does not remove Critical Damage or any Critical Effects the character is currently suffering. However, when the character suffers Damage, these temporary Wounds are removed before Damage is applied to the character’s normal Wounds. This Order cannot be used on the patient again until he has removed all Critical Damage (and then subsequently suffered Critical Damage once again). The Field Chirurgeon’s Comrade must be within Cohesion for him to enact this Order.
-
-67
 
 <!-- page 69 -->
 
@@ -2226,8 +2098,6 @@ even the most wounded man up and charging at the
 enemy, though he will invariably die from system
 
 shock not long after the battle is concluded.
-
-68
 
 ## FIELD CHIRURGEON TACTICS
 
@@ -2259,8 +2129,6 @@ Other regiments are far more practical in their approach. Some, the Catachans an
 
 Far closer to standard practice—at least as far as such a thing can be defined in a interstellar empire of a million worlds and more—are the Cadian Shock Troopers and the Mordian Iron Guard. Many of these regiments hold it as a matter of tradition and doctrine that every sub unit should have within its ranks a number of designated field chirurgeons. Should one fall in battle another trooper must undergo the necessary training to take his place.
 
-69
-
 <!-- page 71 -->
 
 ## Master of
@@ -2276,8 +2144,6 @@ nlike many of the Imperial Guard’s numerous roles that Guardsmen can fill over
 The role of the Master of Ordnance is an unusual one in that unlike many others, it relies on the individual interacting with units outside of his regiment on a regular basis. After all, most Imperial Guard regiments consist almost entirely of the same general type of sub units. If an infantry regiment requires artillery support it must obtain it from an artillery regiment, which itself may be positioned many miles behind the front lines. Communication between regiments can be very difficult, and facilitating this communication is the role of the Master of Ordnance.
 
 Given that many Imperial Guard regiments speak dialects that are all but unintelligible to others, the scope for confusion is enormous. The Master of Ordnance is therefore trained to communicate rapidly and clearly regarding abstract concepts such as trajectory, yields, vectors, and the like, and can thus converse in a common language of high explosives. In addition to the necessity to converse with other regiments, the Master of Ordnance might also be required to coordinate with members of the Imperial Navy as vessels in low orbit offer super heavy fire support to the “ground pounders” or with the servants of the Adeptus Mechanicus, the custodians of all manner of arcane war machines from mighty Titans to arrays of exotic city-razing archeotech weaponry.
-
-70
 
 #### Aptitudes and Equipment
 
@@ -2305,8 +2171,6 @@ Upon entry into the base, adva nce operatives e ncountered Serge ant Raddon, who
 
 Confirmed “red emption” of Gene ral Pharthis pers onally. Possible status as a witc h remains unverifie d. Sergeant Raddo n has been taken i nto custody of ad vance operatives and recommen ded for “posthum ous” promotion for his service t o the God-Empero r. Sergeant Raddon to be assessed as a potential co ntinuing asset.
 
-71
-
 <!-- page 73 -->
 
 ## MASTER OF ORDNANCE TRAINING
@@ -2316,8 +2180,6 @@ While almost every world in the Imperium is required to render its tithes of men
 The position of Master of Ordnance requires mental acuity of a sort, if not always raw power, and a strong situational awareness. It also requires the ability to learn, as few regiments train the troopers of the line in the techniques and rituals incumbent in this position. A few regiments do maintain their own regimental programs and practices to train these artillery experts. A number of these are specialised regiments, those whose primary role is to provide artillery support for other units in the field. For these regiments where artillery weapons are common, the troopers are taught to calculate the landing point of high-impact shells alongside proper maintenance and use of their lasguns. Though most such regiments do not teach their troopers of the line to truly understand the mechanics behind firing their indirect weapons, some troopers nonetheless grow to excel through raw practice and innate spacial awareness, becoming incredibly accurate and deadly with their artillery weapons.
 
 There are certain other regiments, especially those that draw a large portion of their troops from worlds where one’s primary education is raw survival and all other concerns are secondary, that subject promising troopers to extensive and often highly invasive processes designed to implant the necessary skills for calculating artillery trajectories directly into the minds of the recipients. This process is most often carried out soon after a regiment is tithed into the Imperial Guard. Some of these troopers are volunteers who wish to better serve their comrades and the Emperor by enhancing their skills with indirect fire weapons. Others undergo the process less of their own volition and more by order of their regimental commander. Sometimes, the trooper rejoins his fellows with no knowledge of what happened whilst he was unconscious, while in others the trooper recalls every last excruciating procedure in painful detail and has extensive scarring or obvious bionic augmentation to show for it. Either way, the individual is granted the skills and knowledge needed to order complex fire support missions from allied artillery units, Imperial Navy orbital units, or other similar formations.
-
-72
 
 ## MASTER OF ORDNANCE TACTICS
 
@@ -2349,8 +2211,6 @@ Many regiments of the Elysian Drop Troopers make extensive use of large-scale fi
 
 Cadian Shock Trooper regiments make extensive use of Masters of Ordnance. So militarised is the fortress world of Cadia, and so dedicated to all forms of warfare are its regiments, that almost every type of unit possible is represented amongst its forces. There exists an almost unique relationship between the different Cadian regiments, the officers of many regiments having trained together or served together in the Cadian Youth Army before being tithed into the Imperial Guard. Because there are so many Cadian regiments in service, it is not unusual for entire armies to be made up of units from that same world, and for there to exist an especially close relationship between commanders. These ties simplify the process of mutual support enormously, making Cadian forces far more effective than their sum of their parts.
 
-73
-
 <!-- page 75 -->
 
 ## Scout
@@ -2376,8 +2236,6 @@ knowledge of every last threat the environment
 might pose to his comrades. In a galaxy that is
 
 host to an unimaginable number of planets
-
-74
 
 #### Aptitudes and Equipment
 
@@ -2439,8 +2297,6 @@ Unfortunately, the sandstorm was the least of their problems, and from the other
 
 Unbeknownst to the wicked xenos, two of the scouts had broken off in the storm, their squad mates having elected for a few to return to base and bring news of the raiders plaguing the sands of Kalf while the rest gave their lives in the diversion. A day later, the full fury of the Tallarn 97th swept across the desert, a furious storm in its own right, driving the xenos back from whence they came and purging Kalf of their taint.
 
-75
-
 <!-- page 77 -->
 
 ## SCOUT TRAINING
@@ -2448,8 +2304,6 @@ Unbeknownst to the wicked xenos, two of the scouts had broken off in the storm, 
 Like most of the advanced roles a Guardsman might assume, the position of Scout is often one that individual troopers are born into. The regiments of the Imperial Guard are drawn from a staggering range of planet types and so every founding has amongst its number those unusually attuned to a specific environment. Regiments tithed from the natives of dense hive worlds are invariably adept at fighting through the cramped environs of any similar type of terrain, while those native to forested planets are often highly skilled at fighting in similar types of environment. Beyond the easily classified planet types are those troops raised from the staggering range of highly exotic environments to be found all over the Imperium. Such environments range from settlements adrift upon endless oceans of caustic sludge to cities slung beneath island-sized airships drifting through the upper reaches of the atmospheres of resource rich gas giants. When possible, regiments are despatched to fight in warzones suited to their particular speciality, but in practice there are so many different types that this is rarely possible. However, regiments are frequently deployed to worlds beyond their expertise, and in those cases, they must trust such individuals to quickly assimilate the specifics of the terrain they are deployed to and to learn its unique features and dangers as rapidly as possible.
 
 When there is the time and resources to do so, some regiment’s scouts are given special instruction on the terrain of a warzone the unit is soon to deploy into. This is only possible when the regiment’s commanders have reasonably current intelligence, and otherwise risks backfiring. For example, a regiment despatched to reclaim a verdant agriworld from the clutches of a marauding Ork invasion might make planetfall only to discover the entire surface blasted to ashes and choked with the poisonous effluvium of the barbarous aliens’ ramshackle industries. In such a case, any training they had done to study the tactics and camouflage appropriate for the agri-world would be wasted. Nevertheless, any reliable information about the terrain of an upcoming battlefront is incredibly valuable to a regiment’s scouts, whose skills rest particularly heavily on turning the terrain from a hazard into an advantage. Generally, this level of preparation is only possible when vast numbers of troops are being mustered and prepared for long-planned campaigns. In many cases, the regiments are pitched into unfamiliar warzones with little or no warning of what to expect, forcing the scouts to adapt once on the ground.
-
-76
 
 ## SCOUT TACTICS
 
@@ -2491,8 +2345,6 @@ individuals highly adept in the art of cityfighting having served in the militia
 
 Regardless of the terrain in which they were raised, scouts are primarily experts in adaptation, their core skill being the ability to transpose their expertise from one warzone to the next. In so doing, they not only keep their comrades alive for longer, but ensure the regiment becomes a veteran, even elite formation capable of facing any foe the galaxy can throw at it.
 
-77
-
 <!-- page 79 -->
 
 ## Sentry
@@ -2504,8 +2356,6 @@ Regardless of the terrain in which they were raised, scouts are primarily expert
 early all regiments post sentries to guard their camps, cover their advances, and defend their flanks as they reposition, but some soldiers truly excel at these tasks, their gazes unblinking and their nerves cool as steel. Capable of holding a target in their gaze across a blood-soaked, burning field of war, the soldiers who are truly gifted at using defensive fire to suppress enemy snipers and shatter charging hordes before they can gain momentum are invaluable to their comrades in arms and feared (or at least respected) by those foes with the good sense not to have already died in an unrelenting hail of munitions.
 
 Masters of strategic fire, some of these troopers are silent killers who respond to their comrades with only the subtle movements of their eyes; others are calmly affable or even boisterous, heaving massive weapons about without tripods and slamming squad mates into the ground with overly enthusiastic claps on the back. But regardless of their sundry personalities, all of these soldiers share a common spark—an innate awareness of their surroundings that transcends circumstance and situation, allowing them to select targets methodically even from behind the roar of an autocannon, as it discharges its massive shells at breakneck pace and tears massive clods of dirt from the ground, launching its hapless targets into the air.
-
-78
 
 #### Aptitudes and Equipment
 
@@ -2557,8 +2407,6 @@ Type: Order (Full Action) Cost: 500 xp Effect: Coordinating their shots to tear 
 
 Brief:
 
-79
-
 <!-- page 81 -->
 
 ## SENTRY TRAINING
@@ -2574,8 +2422,6 @@ express his talents in a way that others can understand or
 not varies, but any squad benefits from his presence if he
 
 can teach his skills to the other members or not.
-
-80
 
 ## SENTRY TACTICS
 
@@ -2601,8 +2447,6 @@ In contrast, the Scintillan Fusiliers prefer to use their soldiers talented in t
 
 Finally, the Maccabian Janissaries frequently use soldiers with this unique set of skills to bring down armoured targets. Though their favoured grenade launchers can perform this task admirably at times, particularly heavy vehicles can prove too resilient even for their explosive onslaught. By luring the vehicle into an established position and coordinating the fire of several sentries on a single target, however, the sheer volume of projectiles striking the target can wear through even the hardest armour and tear open a rent in the metal carapace, into which the Janissaries can deliver their volatile weapons, finishing off the tanks from within.
 
-81
-
 <!-- page 83 -->
 
 ## Sharpshooter
@@ -2622,8 +2466,6 @@ The expertise that sharpshooters hold is hardly limited to their conventional we
 hit, they usually extend to
 
 other weapon
-
-82
 
 #### Aptitudes and Equipment
 
@@ -2697,8 +2539,6 @@ ck to go ba u want ough, yo river, th it the d u can’t h it. If yo ho shot he 
 
 ### s, but ing part he smok two of t at least between usually line It’s th fuel fidi
 
-83
-
 <!-- page 85 -->
 
 ## SHARPSHOOTER TRAINING
@@ -2720,8 +2560,6 @@ never even seen before as if he had been using them
 his entire life, the implanted memories imposing
 
 themselves upon his mind when required.
-
-84
 
 Many guardsmen who become skilled with precision weapons receive no formal training whatsoever, instead learning the use of a wide range of weapons as necessity dictates. Some are forced to take up the weapon of a fallen comrade, and in so doing discover a previously unknown talent. Others are assigned training drills as a form of punishment for some minor disciplinary infraction, the regimental provosts noting the latent skill and ensuring it is exploited, regardless of the trooper’s wishes.
 
@@ -2759,8 +2597,6 @@ More rugged regiments, by contrast, often do things entirely differently. These 
 
 Sharpshooters provide critical support in regiments of all sorts. Some are issued specialist equipment, while others are merely better with the precision weapons that the regiment already fields. If the regiment specialises in close-quarters combat, then its particularly gifted snipers might often be assigned to operate in the rear of the formation. In contrast, if the regiment is designed around long-range bombardments, its sharpshoooters are often assigned to its forward elements, cutting down enemy soldiers from unexpected angles before they can reach the artillery or mortars that the regiment uses to do the Emperor’s violent work. Regiments particularly dedicated to reconnaissance and stealth tend to rely particularly heavily on sharpshooters. Such soldiers can silence a sentry at the exact opportune moment for an infiltration team or slay a patrolling guard and his comrades before they can raise the alarm, and so the success of a mission often rests on the skill of sharpshooters.
 
-85
-
 <!-- page 87 -->
 
 ## Tank Ace
@@ -2776,8 +2612,6 @@ Regardless of what they are called, tank aces exist throughout the Imperial Guar
 as the ubiquitous Leman Russ
 
 and its numerous sub-types.
-
-86
 
 #### Aptitudes and Equipment
 
@@ -2847,8 +2681,6 @@ Despite the terrible losses, the Krieg pressed on, utterly committed to their go
 
 Perhaps it is no coincidence that the next vehicle to bear the designation 878/332, a Leman Russ Demolisher, has already begun to earn an impressive record in combat against other armoured vehicles in the Spinward Front.
 
-87
-
 <!-- page 89 -->
 
 ## TANK ACE TRAINING
@@ -2860,8 +2692,6 @@ Whether or not already skilled operators are singled out for additional training
 ## TANK ACE TACTICS
 
 In many regiments, those designated Aces are assigned to especially vital roles. One such role is that of long-range patrol, whereby small groups of vehicles, often pairs, are sent forward of the main body, deep into enemy territory. Their task is to seek out and identify enemy positions and to report their finding back to the regiment’s commander. Having located the enemy, some long-range patrol vehicles are expected to engage them too, so as to fix the foe in position so that other forces can be brought in to engage and destroy them. Other long-range units exist purely to observe the enemy and are
-
-88
 
 armed only for self-defence. Even when under strict orders to remain hidden and to withdraw should the enemy detect them, many tank aces are of an especially maverick nature and take any opportunity to exploit any weakness they discover, often to the chagrin of their commanding officers.
 
@@ -2893,13 +2723,9 @@ any special knacks and talents they have, and those adept in the operation of he
 
 Conversely, some regiments from Krieg and Valhalla are notorious for assigning new recruits to armoured formations with little or no training or preparation and throwing them at the enemy in wave after wave. Charging forward like the armoured cavalry of the Imperium’s feudal worlds, gunners firing weapons they are barely able to operate, these waves are intended to crush any enemy that stands before them. Behind these waves are often to be found entire companies of tanks painted in the ominous black of the Commissariat. These ensure that no vehicles attempt to turn back and that those crews forced to bail out of crippled vehicles replace fallen crew on still functioning vehicles rather than attempt to flee for the rear. Those vehicles and crews that survive such battles very quickly become masters of armoured warfare and are often hailed as heroes of their home world, examples to which the populace can aspire when they themselves are tithed to serve the Emperor. Those that fall are equally venerated, as nameless martyrs to the eternal wars of the God-Emperor’s glorious and eternal dominion.
 
-89
-
 <!-- page 91 -->
 
 ## Daily Investigation Data-Log (Inscribed) CCXXVI
-
-90
 
 Today, Commander Khutulun declared victory within our grasp. Thanks to the final heroics of Major Krahe and most of the former members of the Death Riders of Krieg 81st, the air fields are vulnerable to our strike. The Major insisted that this was necessary to guarantee victory, and Commander Khutulun agreed or relented, though I do not know which In either case, his efforts to lure out the renegade aircraft with his cavalry were successful. The Commander tells me she is sure that he and his troops ride proudly to the God-Emperor’s side, their masks of shame finally removed.
 
@@ -2942,8 +2768,6 @@ few hours alive, you better do exactly as I say and exactly as I do.”
 he Only War Core Rulebook provides a wealth of character options. From an array of possible Home Worlds, to twelve available Specialities, to an extensive list of equipment, players have large variety of options for making their characters and regiment unique. Hammer of the Emperor introduces even more options for players and Game Masters, reflecting the dizzying diversity seen amongst the countless and highly varied regiments of the Imperial Guard.
 
 The first and second chapters of this volume provide players with many new options for character creation, including new Regiment Types and Specialities. Chapter III: Rules of War complements these rules by providing new options for character progression and for outfitting the Squad. As such, the majority
-
-92
 
 of the rules in this chapter can be easily incorporated into an ongoing campaign with an established regiment and characters, but can also be used in the creation of a new regiment.
 
@@ -2990,8 +2814,6 @@ End Blood Loss condition when Swift Suture Medicae Finesse Intelligence performi
 Use Perception instead of Agility Vigilant Per 35 Offence Perception for Overwatch.
 
 Use Athletics Skill instead of Strength Wrestler S 30, Athletics Strength General Characteristic while Grappling.
-
-93
 
 <!-- page 95 -->
 
@@ -3052,8 +2874,6 @@ Reload as a Free Action after successfully clearing a Jammed Solid Projectile we
 Chance to remain hidden after Stealth Sniper Stealth +10 Ballistic Skill Fieldcraft making a ranged attack.
 
 Add BS Bonus to weapon Penetration Tank Hunter BS 40 Ballistic Skill Finesse against vehicles. Tireless T 40, WP 35 Toughness Willpower Ignore Fatigue penalty. Unstoppable Improve Charge Action and Crushing WS 40, Survival +10 Fieldcraft Weapon Skill Charge Charge Mounted Special Action.
-
-94
 
 <!-- page 96 -->
 
@@ -3135,8 +2955,6 @@ Gain the full benefit of the Accurate Quality on Pistol, Heavy, and Vehicle Weap
 
 Character Speciality with at One Comrade grants extra bonuses Veteran Comrade General Leadership least one Comrade and can participate in Veteran Orders.
 
-95
-
 <!-- page 97 -->
 
 ## New Talents
@@ -3152,8 +2970,6 @@ his section of Hammer of the Emperor introduces new Talents for Only War Charact
 Tier: 3 Prerequisite: Toughness 40 Aptitudes: Toughness, Defence Whether driven by hatred for his enemies, loyalty to his allies, or sheer pride, the character refuses to die until a job is finished.
 
 When this character expends a Fate Point to regain Wounds (see page 33 of the Only War Core Rulebook), he regains a number of Wounds equal to 1d5 + his Toughness Bonus (instead of 1d5 Wounds as normal) and removes 1 level of Fatigue.
-
-96
 
 #### Ace Operator
 
@@ -3211,8 +3027,6 @@ Tier: 3 Prerequisite: Two or more Cybernetics, Tech-Use +10, Cybernetic Boost Ap
 
 All of this character’s Cybernetics count as being one level of Craftsmanship higher than their base Craftsmanship (so, for instance, a Poor Craftsmanship bionic arm would become Common Craftsmanship, or a Good Craftsmanship limb would become Best Craftsmanship).
 
-97
-
 <!-- page 99 -->
 
 #### Death Serves the Righteous
@@ -3232,8 +3046,6 @@ Whenever an ally dies from Blood Loss or due to a failed Characteristic Test, th
 Tier: 1 Prerequisite: Operate (Aeronautica) Aptitudes: Agility, Tech The character is a veteran of many low altitude combat drops, accomplishing the death-defying feat almost by rote.
 
 This character treats the default Operate (Aeronautica) Test to use a grav chute as Simple (+40) instead of Routine (+20) (see page 201 of the Only War Core Rulebook). Additionally, on a Failed Test, the character counts as having fallen only 1 metre per Degree of Failure on the Test.
-
-98
 
 #### Duelist
 
@@ -3273,8 +3085,6 @@ Tier: 1 Prerequisite: Fellowship 35, Command Aptitudes: Leadership, Social This 
 
 Once per Turn, this character can use the Inspire Special Use of the Command Skill as a Half Action instead of a Full Action (see page 119 of the Only War Core Rulebook).
 
-99
-
 <!-- page 101 -->
 
 #### Lasgun Volley
@@ -3302,8 +3112,6 @@ Tier: 3 Prerequisite: Perception 40, Vigilant Aptitudes: Offence, Perception Thi
 The character may make Dodge Reactions while maintaining an Aim Action or Overwatch Action without
 
 losing the benefits of the Action.
-
-100
 
 #### Melta Weapon Expertise
 
@@ -3355,8 +3163,6 @@ Tier: 2 Prerequisite: Ballistic Skill 40, Weapon Training (Plasma) Aptitudes: Ba
 
 Whenever this character wields a plasma weapon (such as a plasma pistol, plasma gun, or plasma cannon) with the Overheats Quality, that weapon only Overheats on a roll of 96 or higher or on a Jam.
 
-101
-
 <!-- page 103 -->
 
 #### Plasma Weapon Mastery
@@ -3392,8 +3198,6 @@ lethal with a certain, specific kind of arm. His
 experience with this weapon is so expansive that
 
 he treats it less as a separate object and more as a
-
-102
 
 part of his own body. As such, he can be extremely accurate with it, taking careful aim even under the worst stresses that the battlefield can throw at him.
 
@@ -3445,8 +3249,6 @@ Tier: 2 Prerequisite: Stealth +10 Aptitudes: Ballistic Skill, Fieldcraft This ch
 
 Whenever this character makes a Standard Ranged Attack Action or Ranged Called Shot Action against an enemy while he is in Cover or otherwise Concealed, he may make a Challenging (+0) Opposed Stealth Test, opposed by the Awareness Skill of any foes who might hear or see the shot. If he succeeds, he remains hidden from his enemies. The GM should adjust the Difficulty of the character’s Stealth Test or the enemy’s Awareness Test depending on the noise made by the weapon the character uses and any other environmental factors.
 
-103
-
 <!-- page 105 -->
 
 #### Stirring Rhetoric
@@ -3466,8 +3268,6 @@ Whenever this character succeeds on a Test to use the First Aid Special Use of t
 Tier: 2 Prerequisite: Ballistic Skill 40 Aptitudes: Ballistic Skill, Finesse The character has faced enemy war machines on numerous occasions, whether the corrupted battle tanks of rebels and traitors or the strange grav vehicles of the xenos. From these experiences, the character has learned where to place his shots to inflict the most damage, targeting fuel reserves, weak points in armour, or firing slits.
 
 Making a ranged attack against a vehicle, the character adds his Ballistic Skill Bonus to the Penetration value of his weapon.
-
-104
 
 #### The Flesh is Weak
 
@@ -3525,8 +3325,6 @@ Tier: 1 Prerequisite: Strength 30, Athletics Aptitudes: Strength, General The ch
 
 The character use his Athletics Skill in place of his Strength Characteristic for any Strength Test he is called to make as part of a Grapple. When he successfully uses the Damage Opponent Grapple Option, he deals additional Damage equal to the number of Degrees of Success by which he won the Opposed Test (see Controller Grapple Options on page 245–246 of the Only War Core Rulebook).
 
-105
-
 <!-- page 107 -->
 
 ## New Orders
@@ -3540,8 +3338,6 @@ ver the course of a campaign, soldiers inevitably develop new tricks to survive 
 Table 3-4: Order Costs
 
 Matching Aptitudes Basic Veteran Two 300 400 One 450 600 Zero 900 1,200
-
-106
 
 Any Player Character who meets the listed Prerequisites can purchase these Orders, Guardsman Player Characters and Support Specialities alike. There are two categories: Basic Orders, which reflect Orders that can be issued to any Comrade assigned to the Player Character, and Veteran Orders, which can only be issued to Veteran Comrades (see the Veteran Comrade Talent on page 105). The Orders in this section are not considered Generic Orders (see pages 270–271 of the Only War Core Rulebook).
 
@@ -3605,8 +3401,6 @@ Type: Order (Full Action) Order: Veteran Prerequisite: Deadeye Shot, Veteran Com
 
 As a part of this Order, the character issuing it must choose a target of Size Hulking (5) or larger within line of sight and make a Challenging (+0) Perception Test to direct his Comrade to hit the right spot. If he succeeds on the Test, for his next attack with a ranged weapon against the chosen target, he may either increase the Penetration of his weapon by X or give his weapon the Felling (X) Quality, where X is equal to the Degrees of Success he scores on the Perception Test. This character’s Comrade must be in communication range to enact this Order.
 
-107
-
 <!-- page 109 -->
 
 #### Draw Away
@@ -3626,8 +3420,6 @@ This character may make a Feint Action at a –10 penalty as a Free Action befor
 Type: Sweeping Order (Free Action) Order: Sweeping Prerequisite: Combat Sense Aptitudes: Fieldcraft, Perception Effect: This character is ever alert for the signs of the enemy, sweeping the battlefield for telltale signs of ambushers lurking in the foliage, darkened corners, or shadowy rubble. When he spots a foe, he quickly relays this to the squad, relying on them to alert one another to the danger as quickly as possible.
 
 At the beginning of a Combat Encounter, this character may make a Challenging (+0) Perception Test so long as he is not Surprised. If he succeeds, all Player Characters with their Comrade in Cohesion gain a +2 bonus to their Initiative and do not count as being Surprised during the first Round of combat, even if they normally would be Surprised.
-
-108
 
 #### Fight Through The Pain!
 
@@ -3683,8 +3475,6 @@ Type: Sweeping Order (Free Action) Order: Sweeping Prerequisite: Combat Formatio
 
 As part of this Order, the character issuing it must make a Challenging (+0) Command Test. Each character with a Comrade in Cohesion may immediately make a Disengage Action as a Free Action. However, each character who does so loses one Half Action on his next Turn.
 
-109
-
 <!-- page 111 -->
 
 ## Extended
@@ -3698,8 +3488,6 @@ As part of this Order, the character issuing it must make a Challenging (+0) Com
 he innumerable regiments of the Imperial Guard employ a staggering array of weapons and other equipment. Despite the Departmento Munitorum’s best efforts to enforce standardisation, the sheer size of the fighting forces it must equip, combined with pattern deviations amongst the forge worlds and hive manufactorums that fabricate the tools of war, inevitably result in considerable variation, even amongst the ubiquitous lasgun. Chapter VI: Armoury of the Only War Core Rulebook provides a wealth of options with which the player characters can equip themselves, or which may be found in the hands of their enemies. This section provides new equipment options for players and GMs, covering both equipment used by famous regiments and weapons local to the Spinward Front.
 
 The following gear can be used alongside the rules for Pattern Generation on page 127 of this book, and might serve as a source of inspiration for players designing unique patterns of equipment for their own regiment.
-
-110
 
 #### Incorporating the Extended Armoury
 
@@ -3762,8 +3550,6 @@ A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of 
 | Naval Pistol | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing | 3 kg | Rare |
 | Ripper Pistol | Pistol | 30m | S/2/– | 1d10+3 I | 5 | 8 | Full | Tearing, Toxic (2) | 4 kg | Extremely Rare |
 
-111
-
 <!-- page 113 -->
 
 ## SOLID PROJECTILE WEAPONS
@@ -3807,8 +3593,6 @@ A Hesh-pattern Bolt Pistol gains the Unreliable Quality when fired as part of a 
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Hades Assault Flamer | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
-
-112
 
 <!-- page 114 -->
 
@@ -3856,8 +3640,6 @@ In a pinch, a throwing knife can be used in melee. It counts as a knife with the
 | Signalling Device | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 1 | Full | Flame, Inaccurate, Reliable | 2 kg | Common |
 | Throwing Knife | Thrown | SBx2m | S/2/– | 1d5+3 R | 0 | — | — | Accurate | 0.5 kg | Common |
 
-113
-
 <!-- page 115 -->
 
 Table 3–9: Launcher Weapons
@@ -3873,8 +3655,6 @@ Table 3–9: Launcher Weapons
 
 †The Damage, Penetration, and Special Qualities of Launcher Weapons with variable ammunition are dependent upon the grenade or missile used.
 
-†The Damage, Penetration, and Special Qualities of Launcher Weapons with variable ammunition are dependent upon the grenade or missile used.
-
 ## LAUNCHERS
 
 Launchers allow Imperial Guard troopers lob explosives at targets outside of their throwing range and sometimes even outside of their line of sight, firing grenades, missiles, and rounds much farther and with a vastly greater degree of accuracy than most Guardsmen could hurl such explosives. These weapons are extremely versatile, and can be loaded with a number of different kinds of ammunition for different situations and targets. Of course, a Guardsman must first procure this appropriate ammunition, which can sometimes be as difficult as securing the launcher itself. To use the various launcher weapons listed here, a character must have the Weapon Training (Launchers) Talent.
@@ -3882,8 +3662,6 @@ Launchers allow Imperial Guard troopers lob explosives at targets outside of the
 #### Achillan MkIII “Tread Fether” Missile Tube
 
 The Achillan MkIII is representative of a category of light, highly portable missile launchers that many regiments colloquially refer to as “tread fethers.” So-called for their utility against tanks and other armoured vehicles, tread fethers are more portable and less encumbering than other missile launchers, while sacrificing none of the destructive potential. This added mobility makes tread fethers a favourite amongst light infantry regiments, for whom the reduced range and accuracy of the missile tube are of small concern.
-
-114
 
 #### Accatran MkIX Automatic Mortar
 
@@ -3935,8 +3713,6 @@ A standard tube charge is armed by ripping off a small patch, which leaves about
 
 Setting tube charge requires a Routine (+10) Tech-Use Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the Blast Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.
 
-115
-
 <!-- page 117 -->
 
 ## Melee Weapons
@@ -3982,8 +3758,6 @@ The smallest chain weapon available, at the size of a heavy combat knife, the ch
 | Chainflail | Melee | — | 1d10+4 R | 2 | Flexible, Tearing, Unwieldy | 14 kg | Very Rare |
 | Chain Glaive | Melee | — | 1d10+3 R | 2 | Razor-Sharp, Tearing, Unbalanced | 12 kg | Very Rare |
 | Chain Knife | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | Rare |
-
-116
 
 <!-- page 118 -->
 
@@ -4034,8 +3808,6 @@ Even rarer than the force staves and swords that are sometimes granted to Primar
 
 Force daggers operate on much the same principle as all force blades, but on a smaller scale. Though they lack the reach of a sword, axe, or spear, they are preferable for certain kinds of close-quarters encounters in which swinging weapons with wider arcs becomes difficult. Force daggers are also more concealable, thanks to their shorter blades. This is a onehanded melee weapon.
 
-117
-
 <!-- page 119 -->
 
 Table 3–13: Shock Weapons
@@ -4066,8 +3838,6 @@ A shock glove is a one-handed weapon. A character can use a hand wearing a shock
 hold items, but cannot hold anything in that hand while
 
 attacking with the shock glove.
-
-118
 
 #### Suppression Shield
 
@@ -4105,7 +3875,7 @@ Table 3–14: Low-Tech Weapons
 | Axe | Melee | — | 1d10+1 R | 0 | Unbalanced | 4 kg | Common |
 | Cavalry Spear | Melee | — | 1d10 R | 0 | Proven (2), Unbalanced | 7 kg | Scarce |
 | Warknife | Melee | — | 1d5+3 R | 0 |  | 2 kg | Average |
-| Flail | Melee | — | 1d10 I+1 | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | Scarce |
+| Flail | Melee | — | 1d10+1 I | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | Scarce |
 
 #### Axe
 
@@ -4138,8 +3908,6 @@ The hunting lance inferno tip consists of a broad, blunt head, designed to impac
 #### Krak Tip
 
 Consisting of a shaped charge similar to that of a krak grenade, a hunting lance krak tip explodes with even more devastating effect than the standard hunting lance charge, making its use preferable against resilient enemies such as Orks. The additional weight of the dense explosives and the irregular, rounded shape make a hunting lance armed with a krak tip somewhat less well-balanced than one equipped with a standard charge. Consequently, some of the more traditional Rough Rider regiments look down on their use.
-
-119
 
 <!-- page 121 -->
 
@@ -4180,8 +3948,6 @@ charge. The risk is deemed acceptable due to the plasma
 tip’s effectiveness against targets so tough or heavily
 
 armoured that even the krak tip is insufficient.
-
-120
 
 #### Poison Tip
 
@@ -4252,8 +4018,6 @@ Heavy weapons teams are often integral to a commander’s battle plans, as outsi
 
 A gun shield provides 4 APs of Cover to the gunner and up to one other individual entrenched behind it. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.
 
-121
-
 <!-- page 123 -->
 
 #### Spoor Targeter
@@ -4269,8 +4033,6 @@ Attaching a spoor targeter to a weapon takes one hour and requires a Difficult (
 This upgrade covers various adornments made to show deference to the Omnissiah, in the hopes that the weapon’s machine spirit might repay the respect it has been shown with its loyalty in times of need and darkness. These marks of reverence range from small, blinking devices to inscribed prayers to wax seals bearing the cogwheel of the Machine Cult. Some Enginseers in the Spinward Front give these to Guardsmen who frequently find themselves in conflict with their firearms, assuring them that the Omnissiah watches over the machine spirits of weapons with his mark.
 
 The first time that a weapon with a symbol of sanctity Jams during a game session, its wielder can immediately attempt to clear that Jam as a Free Action. Upgrades: Any ranged weapon.
-
-122
 
 ## WEAPON CUSTOMISATIONS
 
@@ -4330,8 +4092,6 @@ Solid slug rounds replace the scattershot of standard shotgun cartridges with a 
 
 Tracer rounds are anointed with a pyrotechnic alchemical compound during construction, so that they burn brightly and visibly in flight, to allow for aiming corrections. Tracer rounds are usually interspersed with regular ammo, with every fourth or fifth round being a tracer. As a side effect of its luminescence, a tracer round can ignite highly combustible materials, and so certain precautions should be observed when firing them. Effect: When making a Full-Auto Attack, the character scores an additional number of Degrees of Success equal to one half of the initial Degrees of Success, rounding up. If a Player Character’s Comrade is equipped with tracer rounds, he adds an additional +5 to Ballistic Skill Tests when using the Ranged Volley Order (for a total of +10). At Point Blank Range, tracer rounds gain the Flame Quality. At the GM’s discretion, tracers may have a chance of igniting inflammable materials at longer ranges, as well. Used with: Any Solid Projectile weapon.
 
-123
-
 <!-- page 125 -->
 
 ## Wargear and
@@ -4371,8 +4131,6 @@ collar without the trigger requires a Hard (–20) Tech-
 Use Test; if the character attempting to remove it fails by
 
 three or more Degrees of Failure, the collar explodes.
-
-124
 
 Table 3–18: Clothing and Worn Gear
 
@@ -4443,8 +4201,6 @@ Placing a snare mine requires a Routine (+20) Tech- Use Test and requires one gr
 
 Detecting a planted snare mine (before triggering it) requires a Challenging (+0) Awareness Test with a –10 penalty for every Degree of Success the user scored on his Tech-Use Test to plant it.
 
-125
-
 <!-- page 127 -->
 
 ## Cybernetics
@@ -4494,8 +4250,6 @@ body, allowing him to achieve such feats without
 
 harming himself in the process.
 
-126
-
 A servo-arm can extend up to 1.5 m from its shoulder or back mounting and has a fixed Strength value of 75 with the Unnatural Strength (7) Trait—the servo-arm always uses this value, regardless of the character’s Strength Characteristic or Talents. Though incapable of fine manipulation, the servoarm’s powerful claw can be used to lift heavy objects or tether the user to a suitable anchor as a Free Action. In combat, the character can use the servo-arm to make a Standard Attack Action or strike with it as his Reaction for the Round (so long as he only uses it once per Round). A servo-arm has the following profile: Melee; 2d10+14 I; Pen 10; Unwieldy.
 
 Best Craftsmanship servo-arms have a Strength of 85 with the Unnatural Strength (7) Trait (increasing Damage to 2d10+15).
@@ -4544,8 +4298,6 @@ The variations in a pattern most likely reflect some aspect of the regiment’s 
 
 Even the largest modifications in this section are fairly minor compared to the complexity of the patterns themselves; after all, while some elements are adjusted based on region and intended function, there are some venerable and sacred mysteries within even the simplest of objects that few would have the gall to tamper with, lest the machine spirits within grow restless, wrathful, or corrupted.
 
-127
-
 <!-- page 129 -->
 
 #### Using Variant Equipment Patterns
@@ -4559,8 +4311,6 @@ Table 3–21: Number of Changes
 #### Step 1: Choose the Item
 
 The process begins by selecting the item to be modified. This can be any piece of manufactured equipment. While pattern variations are most common among ranged weapons, they also exist for melee weapons and many other types of equipment. Note that for this system to truly be representative of the regiment’s home world, it should reflect some item that is manufactured on that world. Not every Imperial planet capable of raising a regiment also has the manufactorums necessary to provide all of its equipment. Many worlds import heavy weapons and other large-scale equipment. Consider the world’s manufacturing resources before deciding to design a characteristic pattern.
-
-128
 
 #### Step 2: Determine the Number of Changes
 
@@ -4610,8 +4360,6 @@ Capricious: Any time a character uses this item for a Test, roll 1d10; on a resu
 
 5
 
-129
-
 <!-- page 131 -->
 
 Table 3–24: Ranged Weapon Pattern Positive
@@ -4655,10 +4403,6 @@ Diffuse Spread: Apply a –4 modifier to the weapon’s Penetration when it is f
 Recharge Cycle: This weapon gains the Recharge Quality. If it has this Quality already, it loses the 9 Reliable Quality if it has it.
 
 Delicate: Whenever this weapon Jams, roll 1d10. On a result of 1, the weapon’s internal mechanisms seize up or snap, and it must be repaired with a Hard (–20) Tech-Use Test that requires at least several minutes before it can be fired again.
-
-10
-
-130
 
 <!-- page 132 -->
 
@@ -4718,8 +4462,6 @@ Awkward: If this weapon has the Balanced Quality, it loses it. Otherwise, it gai
 
 Brittle: Whenever the attacker fails a Weapon Skill Test by a number of Degrees of Failure greater than 10 his Weapon Skill Bonus, roll 1d10. On a result of 1, the weapon shatters.
 
-131
-
 <!-- page 133 -->
 
 ## Mounted
@@ -4755,8 +4497,6 @@ Passengers are treated exactly like riders, except that they
 cannot take any of the Mounted Special Actions other
 
 than the Mount/Dismount Mounted Special Action.
-
-132
 
 ## MOUNTED SPECIAL ACTIONS
 
@@ -4806,8 +4546,6 @@ Type: Reaction Subtype: Movement The riders spots an incoming attack and jerks t
 
 The rider makes an Arduous (–40) Survival Test with a bonus equal to his Mount’s Agility Characteristic. If he succeeds, he and his Mount avoid one hit for every Degree of Success he scores, as with an Evasion Reaction. If he fails the Test by a number of Degrees of Failure greater than his Agility Bonus, he is thrown from the saddle (see Thrown on page 135).
 
-133
-
 <!-- page 135 -->
 
 #### Soaring Leap
@@ -4821,8 +4559,6 @@ The rider makes a Hard (–20) Survival Test with a bonus equal to his Mount’s
 Type: Full Action Subtype: Attack, Melee, Movement The rider has his steed swing close to an enemy so that he can make a melee attack as he passes his target.
 
 The Mount’s rider has it sweep up to any target within its Half Move (see Table 1–4: Structured Time Movement on page 33 of the Only War Core Rulebook). After reaching the target, the rider makes a Difficult (–10) Weapon Skill Test; if he succeeds, he scores a single hit with an appropriate melee weapon that upon his target. After making the attack (whether or not it hits), the rider may immediately have his Mount make another Half Move as a Free Action. As long as the rider’s attack hits, the target of the attack cannot make a free attack against the Mount or its rider as the pair slips out of range.
-
-134
 
 ## MOUNTED FIGHTING
 
@@ -4900,8 +4636,6 @@ The attack kills the Mount in an extremely violent manner, rent apart in a spray
 
 10+
 
-135
-
 <!-- page 137 -->
 
 #### Conditions and Critical Effects
@@ -4937,8 +4671,6 @@ would be little for the Mount to eat (be that in the form of
 grazing or catching and devouring smaller creatures)—
 
 the supplies of rations for Mounts might become
-
-136
 
 relevant. If the players are unable to feed their Mounts for long enough that malnutrition becomes a problem, then the Mount is said to be suffering from Starvation and must pass a Challenging (+0) Toughness Test or gain 1 Level of Fatigue at the end of each full day it goes without eating and drinking. Further, it cannot remove Fatigue by resting until it finds something to eat (or its rider finds something to feed it).
 
@@ -4990,8 +4722,6 @@ This Creature has large padded feet, widely splayed toes, doublejointed legs or 
 
 Thin-limbed and nimble, the steed is mostly made up of tightly bound muscle groups and cartilage. This usually makes such creatures strong combatants and fast runners, but limits their endurance and ability to carry large amounts of equipment. This Mount can only carry its rider plus the rider’s basic equipment and weapons. It cannot carry passengers or any additional equipment, but it counts its Agility Bonus as being two higher for the purposes of movement. A Mount with this Trait cannot be given the Enduring Trait.
 
-137
-
 <!-- page 139 -->
 
 ## Mount Profiles
@@ -5027,8 +4757,6 @@ Weapons: Shredding claws and teeth (Melee;
 1d10+7 R; Tearing).
 
 Availability: Rare.
-
-138
 
 ## GROX
 
@@ -5074,8 +4802,6 @@ Movement: 8/16/24/48 Wounds: 18 Armour: Armour plating (All 3). Total TB: 6 Skil
 
 re Herbivo Diet: steeds e-bred purpos These Notes: Safety ocation. id prov ve. Avo ggressi ighly a are h
 
-139
-
 <!-- page 141 -->
 
 ## MARRU
@@ -5097,8 +4823,6 @@ The Mukaali is a creature perfectly adapted to a life of stifling heat and shift
 Mukaali are particularly useful as mounts because of their sheer stamina, which allows them to cross vast swaths of inhospitable environments without rest. These hardy beasts can go for long periods of time without food or water. This makes them an attractive proposition for long campaigns where re-supply is difficult. In fact, Mukaali are usually much more resilient than their riders, and so their ability to endure is rarely put to anything resembling a true test.
 
 Those Tallarn Rough Rider regiments that employ Mukaali use the beasts to strategically outmanoeuvre their foes, using the tireless creatures to ride for days so that they can strike from angles unexpected.
-
-140
 
 #### Mukaali (Minion)
 
@@ -5150,8 +4874,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 8/16/24/48 Wounds: 18 Armour: Scaly skin (3) Total TB: 8 Skills: Awareness (Per). Talents: Hardy, Iron Jaw. Traits: Bestial, Irritable, Size (6), Enduring, Natural Armour (3), Quadruped, Unnatural Toughness (2). Weapons: Headbutt (Melee; 1d10+6 I; Pen 0). Availability: Very Rare.
 
-141
-
 <!-- page 143 -->
 
 ## CREATING NEW MOUNTS
@@ -5190,8 +4912,6 @@ following list for 1 point each (note that some of these are
 
 new Traits are found under Mount Traits on page 137).
 
-142
-
 Trait Options: Amphibious, Blind, Bred for War, Brutal Charge (3), Crawler, Dark-Sight, Deadly Natural Weapons, Enduring, Fear (1), Flyer (8), Loyal, Machine (2), Natural Armour (3), Paralytic Venom, Placid, Quadruped, Regeneration (1), Size (6), Skittish, Sonar Sense, Stampede, Sturdy, Terrain Master, Undying, Unnatural Characteristic (Any One) (2), Wiry.
 
 #### Mount Weapons
@@ -5220,8 +4940,6 @@ FANTASY FLIGHT GAMES ®
 
 w w w . F a n t a s y F l i g h t g a m e s . c o m
 
-143
-
 <!-- page 145 -->
 
 Black Crusade is a groundbreaking Warhammer 40,000 roleplaying game that offers the unprecedented opportunity to play as a Disciple of the Dark Gods. This remarkable tome allows players to explore the depth of this universe in a unique new way, and it gives Game Masters of all four Warhammer 40,000 Roleplay titles the ultimate toolkit to create engaging new villains. Why resist? Wealth, power, and glory await those who serve the Ruinous Powers, and the only price is your humanity.
@@ -5233,8 +4951,6 @@ Black Crusade is a groundbreaking Warhammer 40,000 roleplaying game that offers 
 © Games Workshop Limited 2013. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Black Crusade, the foregoing marks’ respective logos, Rogue Trader, Dark Heresy, Deathwatch, Black Crusade, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Black Crusade game setting are either ®, TM and/or © Games Workshop Ltd 2000–2013, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are TM and/or ® of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners.
 
 ®
-
-144
 
 TM
 

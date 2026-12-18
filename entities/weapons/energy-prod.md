@@ -22,3 +22,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † These energy prods are specially attuned to the strange alloys of the Black Engine. If the murderous machine is struck by an energy prod, it automatically (DW emperorprotects, p. 115)

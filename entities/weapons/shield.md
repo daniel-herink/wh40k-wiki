@@ -64,6 +64,5 @@ _Source: DH2 Core Rulebook, p. 161_
 
 ## Table notes
 
-- †† Provides Armour 2 to the Body and Arm wielding the Shield. (OW Core Rulebook, p. 186)
-- †† Provides Armour 2 to the Body and Arm wielding the Shield. type of Damage (Energy, Impact, Rending (OW Game Master's Kit, p. 39)
+- ††† Provides Armour 2 to the Body and Arm wielding the Shield. (RT Core Rulebook, p. 132)
 - †† Provides 2 AP to the Body and Arm wielding the shield, which stacks with existing armour. (DH2 Core Rulebook, p. 160)

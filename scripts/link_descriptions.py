@@ -135,6 +135,27 @@ def split_embedded(blk: str, known: set) -> list[str]:
     return [blk[a:b].strip() for a, b in zip(cuts, cuts[1:]) if blk[a:b].strip()]
 
 
+def split_labelled(blk: str, known: set) -> list[str]:
+    """Split a block at run-in "Name:" labels of known items (RT Twilight Crusade p77-78, p93: "The XV88 battlesuit
+    is equipped with the following weapons: Twin-linked Heavy Rail Rifle: The larger and more brutal cousin ...
+    Twin-linked Smart Missile System: Utilising missiles ..."). Each piece starts "Name: text"; split_heading then
+    takes the name as the heading. Only labels whose name (case-insensitive) is a table item in this book count, so
+    rules labels ("Blacksun Filtration Systems:") stay in place."""
+    cuts = [0]
+    for m in re.finditer(r"(?:^|(?<=[.:!?”\"])\s+)((?:[A-Z][\w'’-]*\s+){0,5}[A-Z][\w'’-]*):\s+(?=[A-Z])", blk):
+        name = m.group(1)
+        # "Weapon Systems One suit is equipped ...: Burst Cannon:" - the label is the last 1-5 words before ':'
+        toks = name.split()
+        for n in range(len(toks)):
+            if compact(" ".join(toks[n:])) in known:
+                start = m.start(1) + len(" ".join(toks[:n])) + (1 if n else 0)
+                if start > 0:
+                    cuts.append(start)
+                break
+    cuts.append(len(blk))
+    return [blk[a:b].strip() for a, b in zip(cuts, cuts[1:]) if blk[a:b].strip()]
+
+
 def load_paragraphs(md: Path, lowercase_heads_ok: bool = False, known: set | None = None) -> list[dict]:
     body = md.read_text(errors="replace").split("\n---\n", 1)[-1]
     parts = PAGE_RE.split(body)[1:]
@@ -152,6 +173,9 @@ def load_paragraphs(md: Path, lowercase_heads_ok: bool = False, known: set | Non
             m = re.match(r"^(#+)\s+(.*)$", blk)
             if m:
                 h = m.group(2)
+                # "New Weapon: Ion Rifle" / "NEW WEAPON: Pulse Weapons" (RT Twilight Crusade p114): the label names
+                # the kind of rule; the item is after the colon. Talent/trait labels are left for later phases.
+                h = re.sub(r"(?i)^new\s+(weapon|armour|armor|gear|grenade|item|equipment)\s*:\s*", "", h)
                 # DH1 doubles some headings ("Las Weapons LAS WEAPONS"; "Long Las Solid Projectile Weapons" where
                 # the next section title merged in). Keep the known item name if the heading starts with one.
                 if known:
@@ -177,8 +201,13 @@ def load_paragraphs(md: Path, lowercase_heads_ok: bool = False, known: set | Non
             # DH2 sometimes flows several items into one block: "... crowd clearly. magboots Heavy and bulky ...".
             # Split before an embedded known item name that follows sentence-ending punctuation.
             for piece in split_embedded(blk, known) if known else [blk]:
-                head, rest = split_heading(piece, lowercase_heads_ok, known)
-                paras.append({"page": page, "head": head, "body": rest, "block": False})
+                for sub in split_labelled(piece, known) if known else [piece]:
+                    m_lab = re.match(r"^((?:[A-Z][\w'’-]*\s+){0,5}[A-Z][\w'’-]*):\s+(.*)$", sub, re.S)
+                    if known and m_lab and compact(m_lab.group(1)) in known:
+                        paras.append({"page": page, "head": m_lab.group(1), "body": m_lab.group(2), "block": False})
+                        continue
+                    head, rest = split_heading(sub, lowercase_heads_ok, known)
+                    paras.append({"page": page, "head": head, "body": rest, "block": False})
     merged = []
     for p in paras:
         if merged and p.get("block") and merged[-1].get("block") and not merged[-1]["body"] and \

@@ -35,4 +35,5 @@ _Source: DH2 Enemies Without, p. 47_
 
 ## Table notes
 
+- †† Unlike other melee weapons, do not add the wielder’s Strength bonus to the damage inflicted by a Harlequin’s Kiss. (RT Core Rulebook, p. 132)
 - † The wielder’s Strength bonus is not added to the damage inflicted by a Harlequin’s Kiss. (DH2 Enemies Without, p. 48)

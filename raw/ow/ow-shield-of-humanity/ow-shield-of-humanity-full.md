@@ -151,8 +151,6 @@ www.FantasyFlightGames.com
 
 Introduction
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -217,8 +215,6 @@ Alongside Priests and Enginseers, abhumans are the next most common group found 
 
 Whether Enginseer, Priest, or abhuman, the auxiliary forces of the Spinward Front are a vital part of the efforts to cleanse the sector of alien filth and heretic worlds, and their stories and achievements are just as glorious as any within the armies of the Emperor.
 
-5
-
 <!-- page 7 -->
 
 ## ADEPTUS MECHANICUS
@@ -250,8 +246,6 @@ The Adeptus Mechanicus remains aloof from the armies of the Imperium, even thoug
 The presence of the Adeptus Mechanicus in our ranks has never sat well with me, and though I understand the need for Enginseers as part of the Imperial Guard, their soulless demeanour and hidden agendas always keep me on edge. I feel my mistrust is well-founded as on numerous occasions their double dealing have left a bad taste in my mouth; my most recent deployment yet another mark against them in my book. It was during the recent xenos purge on Ganf Magna, where my regiment was deployed to the upper workings of the Hidris Mine to combat infiltration by feral Orks. Tunnel fighting is a bloody business, especially against such a vile and bestial foe as the Orks, and this was no exception. Though we were pushing the Orks back, every day we suffered higher casualties and numerous platoons were dropping to almost ineffective levels while others had to be folded into single formations of odds and ends to keep fighting. What at first alarmed me was not the loss of life, a part of service in the Imperial Guard and our due to the Emperor, but rather that the mine’s Tech-Priests were taking control of dealing with the dead. Claiming contaminants in the mines, and the need to stop the spread of disease, the followers of the Machine God rebuffed my investigations. The guardsmen would shudder at the sight of the Tech-Priests and their servitors, their arrival heralding the loading of suspensor-carts with bodies. Regardless I continued to investigate the Mechanicus’ role on Gnaf Magna, especially when my own superiors seemed so supremely disinterested. It seems that my fears were somewhat founded when I by chance encountered a servitor in the depths of the Hidris Mine, its face strangely familiar. Only when I examined the creature and saw the faded lines of Imperial Guard regimental tattoos on his pallid flesh did I realise just from where.
 
 What is most galling for Imperial officers, though, is not the secrecy the Magos Biologis surround themselves with, or even the disregard they tend to display toward anyone not of the Mechanicum, but rather the fact that they will sequester Imperial Guard units for their own ends. While the Imperial Guard regiments of the Spinward Front have no formal obligation to aid the Adeptus Mechanicus, they are still beholden to the orders of the Lord Marshal, and unfortunately, the Primaris Expedition has great influence with Sector Lord Hax and, by extension, Ghanzorik. This all means that Magos often carry the Lord Marshal’s seal and can demand support from available Imperial Guard assets. Guardsmen that are drawn into one of the Primaris’ expeditions always returned changed, if they return at all, whispering tales of terrible beasts, strange tombs, or mind breaking artefacts. It is certain that the Magos Biologis have a secret agenda in the Periphery, and though they may lend aid to the Imperial Guard from time to time, their motives remain their own.
-
-7
 
 <!-- page 9 -->
 
@@ -333,8 +327,6 @@ Even in battle, over the crack of las-fire or the hammering of bolter rounds, th
 
 While a single priest of the Voice can stir the faith of a single Guardsman or rally a routing unit, they are most impressive when gathered together in choirs. Hundreds and sometimes even thousands of priests will gather their voices in a single booming prayer. Such is the power of this incantation that it has been known to inspire men to acts of insane valour and bravery, hurling themselves into the teeth of enemy fire, or fighting on with their bodies mangled by terrible wounds. It is even rumoured that such a vast gathering of the Voice of the Emperor can nullify enemy psykers, and stories tell of Ork Weirdboyz being robbed of power or Eldar warlocks having their magicks fail. Most impressive of all the tales of the power of these priests is that, in great enough numbers, they can even banish Daemons, the righteous fury of the holy Word casting the hell-spawn howling back into the Warp.
 
-9
-
 <!-- page 11 -->
 
 ## OGRYNS
@@ -388,8 +380,6 @@ Ratlings are rightly renowned for their talent with long rifles and sniper weapo
 A veteran of the first battles of Kulth, Bigby made his first kill within ten minutes of stepping off his lander. No sooner had he been handed his weapon than he spied a secessionist scout observing the mustering. Snapping off a shot at some 800 metres and dropping the scout, he reportedly remarked that the weapon was pulling a little to the left, and set about adjusting the sight.
 
 Since his time on Kulth, Bigby has travelled to many of the warzones of the Front, racking up an impressive number of kills including numerous high ranking members of the Severan Dominate and several Ork bosses. He has also aided in the support of specialist forces, such as the Storm Trooper regiment, providing vital covering fire for incursions into enemy territory. This has earned him the nickname of “Quickfinger” for his lightning reflexes and feather touch on the trigger. This skilled sniper always knows just when to squeeze off the shot to bring down his prey.
-
-11
 
 <!-- page 13 -->
 
@@ -479,8 +469,6 @@ When the forces of the Imperial Guard go to war, the Enginseers and other Tech-P
 
 While it is commonly professed that the Adeptus Mechanicus pays worship to the Emperor in his aspect as the source of all knowledge, the Omnissiah, the drastic differences in their religious beliefs often put the Ecclesiarchy and Adeptus Mechanicus at odds. On a local scale, the differing responsibilities of the representatives of both organisations tend to keep them apart, as Tech-Priests tend to the vehicles and machines and Adeptus Ministorum priests tend to the spiritual needs of the Guardsmen. Sometimes, however, particularly in armoured or mechanised regiments or those with strong ties to the Mechanicus, the agents of the Ecclesiarchy can cause some tension.
 
-15
-
 <!-- page 17 -->
 
 ## The Cyprian
@@ -536,8 +524,6 @@ The nobility of the nascent Calixis Sector quickly claimed Cyprian’s Gate as t
 #### Creating the Cyprian Huntsmen
 
 The rules listed for the Cyprian 5th light infantry have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Ratling World Commanding Officer: Circumspect Regiment Type: Light Infantry Doctrines: Chameleoline, Snipers Total Cost: 12 points
-
-17
 
 <!-- page 19 -->
 
@@ -600,8 +586,6 @@ regiment take some offence at this attitude, subsequently
 assigning the Huntsmen squad or squads to even more
 
 dangerous tasks.
-
-19
 
 <!-- page 21 -->
 
@@ -697,8 +681,6 @@ Orcan regiments are equipped with extremely heavy and thick flak armour incorpor
 
 The rules listed for the Orcusian 97th have been created using the Regiment Creation rules included in this chapter and on page 58 of the Only War Core Rulebook. Home World: Ogryn world Commanding Officer: Sanguine Regiment Type: Close Assault Regiment Doctrines: Ogryn Weapons Total Cost: 11 points
 
-21
-
 <!-- page 23 -->
 
 Orcan regiments is the ripper gun, a massive automatic combat shotgun, far too large and unwieldy for use by a normal human. While the recoil alone could tear a man’s arms from the sockets, the Ogryns of Orcus seem completely oblivious to the kick, happily blasting away at their foes with burst after burst of fire. Drawing on their primitive instincts and talent for brutal melee combat, the Departmento Munitorum has also seen fit to grant many Orcan regiments with additional melee weapons. While ripper guns are built to withstand use as clubs in hand-to-hand combat, many Orcans prefer weapons with the feel and effect of the crude stone great-axes, hammers, and mauls of their home world. Similarly, simplistic weapons crafted of more advanced materials are significantly more effective in battle, and their shiny surfaces seem to please the Ogryns greatly.
@@ -746,8 +728,6 @@ guns upon sight of the enemy, whether or not they are within effective range, an
 On paper, the highest ranked member of the Orcan 97th, and by default its commanding officer, is Bone ’ead 1st class Yurp Clandek. However, even the most intelligent of Ogryns is unfit to lead any organisational unit larger than a single squad. Because the Orcan 97th, as most Ogryn regiments, is divided up and spread across numerous fronts, where individual platoons or squads are seconded to other regiments or formations, the question of commanding officer is a moot point. In practice, the abhumans of the Orcan 97th are at the command of whatever officer leads the force to which they are assigned. Lacking any sort of grasp of strategy above that of an ordinary human child, Clandek is completely incapable of coordinating efforts across the vast distances between squads, even were he to possess an understanding of the logistics of long-range communication. Consequently, once split away, Orcan 97th squads are completely isolated from the rest of their regiment, often permanently. In cases where squads of the 97th serve long-term with a particular regiment, they sometimes adopt certain elements of that regiment. However, adaptation is not a strong point for the Ogryns, and most squads of the Orcan 97th remain unchanged, regardless of the time elapsed since they last saw others of their kind.
 
 The Orcan 97th is one of the regiments raised in the aftermath of the Imperium’s retaking of Orcus from the Severan Dominate. Consequently, its squads are almost invariably watched closely by Commissars, who frequently even accompany the squad into battle. These Commissars refrain from integrating too closely with their charges, both due to the unsavoury nature of the Orcans’ personal hygiene and other personal customs, and so as to remain wary for any signs of lingering treachery. For their part, the Orcan 97th crave the approval of the Commissars and other representatives of the Imperium, desiring only to prove their loyalty to the Emperor. To this end, they fight bravely and ferociously against the traitors of the Severan Dominate, and strive to follow orders to the letter—no matter how confusing the instructions might be to the dim-witted, yet well-intentioned Ogryns.
-
-23
 
 <!-- page 25 -->
 
@@ -802,8 +782,6 @@ undergo such training and extensive augmentation as to often leave them more mac
 Upon the Lathe Worlds, nothing short of perfection is good enough, be that for their technological marvels or the conditioning of their troops. The Venatorii, however, are first among these “perfect” warriors. Training for a soldier of the Crimson Guard takes decades. Of course, during this time the aspirant undergoes significant cybernetic enhancement, as well as rigorous training in matters of combat, military
 
 strategy, and techno-theology. After this period, the newly made Venatorius is ready to join the lowest ranks of the Crimson Guard. As the soldiers of the Crimson Guard rise in experience and rank, they almost invariably gain additional cybernetic implants and replacements, as do all Tech-Priests. In the case of the Venatorii, these augmentations are made to enhance the bearer’s combat potential. For Venatorii officers, of course, this often includes enhancements to their cognitive abilities. Experienced Venatorii utilise all manner of arcane and rare technology, including Alatus-pattern jump packs, Het-pattern targeters, graviton weapons, and more.
-
-25
 
 <!-- page 27 -->
 
@@ -861,8 +839,6 @@ Like those presented in the Only War Core Rulebook, the following home worlds pr
 
 While home worlds and origins normally provide bonuses to two Characteristics that players choose from three options, two of the following home worlds are exceptions to this. Ogryn World and Ratling World characters are fundamentally different physiologically and genetically than ordinary humans, and so their differences are much more pronounced than the results of mere cultural or environmental upbringing. Consequently, these origins provide more extensive modifiers, both positive and negative, to characters’ starting Characteristics.
 
-27
-
 <!-- page 29 -->
 
 Table 1–1: Home Worlds and Origins
@@ -905,8 +881,6 @@ Across the length and breadth of the Imperium, many worlds lie in ruins, testify
 
 Characters from these worlds tend to utilise technology, but lack any capacity for manufacture, instead maintaining and repairing the equipment left over from the time before. Because such worlds lack infrastructure and are usually too irradiated to even provide foodstuffs, their only meaningful tithe to the Imperium is in manpower, although even this is a limited resource. In some cases, only a single founding is made from such a world, its entire remaining population drafted into the Imperial Guard, leaving only an empty and dead world behind. For the individuals drafted in such events, leaving their birth world behind to fight the Emperor’s wars is likely seen as a blessing.
 
-29
-
 <!-- page 31 -->
 
 Cost: 3 points Characteristic Modifiers: +3 to any two of the following Characteristics: Ballistic Skill, Weapon Skill, Perception Starting Skills: Post-cataclysmic world characters start with Awareness, Linguistics (Low Gothic), and Survival. Resourceful: Characters from post-cataclysmic worlds are used to getting by with whatever is at hand—scavenging food, equipment, and whatever else they might need. Postcataclysmic world Characters gain a +10 bonus to Survival Tests to obtain potable food and water, and to Tech-Use Tests to jury-rig or repair equipment that is not overly advanced, as determined by the GM. Horrors of the Past: Whether it occurred in living memory or far in the distant past, all post-cataclysmic world characters are scarred mentally, and perhaps physically, by the event that scoured their planet; yet those who survive in such an environment gain strength from this adversity. Post-cataclysmic world Characters start with 1d5 Insanity Points and either the Resistance (Cold), Resistance (Radiation), or Resistance (Fear) Talent. Wounds: Post-cataclysmic world characters generate their starting Wounds normally.
@@ -938,8 +912,6 @@ In the Imperium of Man, entire worlds are often given over to a single purpose: 
 #### Void Born
 
 Many worlds in the Imperium feature orbital stations that fulfil a variety of purposes, from agri-domes and trading hubs to defence stations. Considering how heavily regimented and structured life is for most Imperial subjects, it is no surprise that many individuals born to serve aboard such facilities spend their entire lives space-bound, never setting foot on a world’s surface, unless, that is, they are chosen to serve in the Imperial Guard. Because regiments are most often raised from the ranks of planetary defence forces, most such void born regiments spent time serving aboard a defence orbital. Such troopers have trained extensively in artificial and even zero-gravity environments, becoming especially adept at operating in such environments under normal conditions and in emergency situations. Void born regiments are relatively rare, and are often highly valued by the general staff for their unique skills in what are often some of the most vital and hard-fought warzones. Cost: 3 points Characteristic Modifiers: +3 to Willpower and +3 to either Agility or Perception Starting Skills: All void born characters start with Common Lore (Tech), Linguistics (Low Gothic), Navigate (Stellar), Operate (Aeronautica), and Tech-Use. Charmed: It is said that the void born, even those confined to a stationary orbital station, are touched by their proximity to the stars and to the Warp. Such tales attribute unnatural luck to the void born, and misfortune for others. Whenever a void born character spends a Fate Point (but not burns a Fate Point), he rolls 1d10. On a roll of 9 or 10, the Fate Point does not count as being spent, even though the character gains the chosen benefit. Ill-Omened: Characters born aboard void stations often seem unusual to those from the firm ground of a planet. Life amongst the machinery and cramped corridors of a void station is quite different to life beneath an open sky, and is confining even by the standards of a hive world. Additionally, void born characters are often appear unnaturally pale and gaunt. This unwholesome air, combined with the insular, clannish ways of many void born, often causes difficulties when interacting with non-void born regiments. Void born characters suffer a –10 penalty to Interaction Tests made to interact with characters who are not also void born. Void Accustomed: Void born characters have experience moving about in zero-gravity environments, whether by dint of special training, mechanical failures, or the simple necessities of life on an orbital station. Void born characters do not treat zero gravity as Difficult Terrain. In addition, the Agility Test to stay on-target when making a Charge or Run Action in zero gravity is only Difficult (–10) for void born characters. Wounds: Void born characters begin play with –1 starting Wound.
-
-31
 
 <!-- page 33 -->
 
@@ -1027,8 +999,6 @@ This regiment is closely tied to the Adeptus Ministorum, the galaxy-spanning Ecc
 
 This regiment is closely associated with the Adeptus Mechanicus. It might hail from a technologically advanced hive world or orbital station, or even one of the Lathe Worlds of the Calixis sector. Due to their lifelong exposure, soldiers from this regiment are much more comfortable with technology than most regiments would consider healthy, and quickly adapt to new technologies given the opportunity. Cost: 3 points Starting Aptitude: Tech
 
-33
-
 <!-- page 35 -->
 
 #### Demolitionists
@@ -1078,8 +1048,6 @@ A variety of specialised equipment is available for use by siege regiments and o
 #### Ogryn Weapons
 
 For regiments raised from Ogryn home worlds, or regiments that include a sizeable contingent of Ogryn auxilia amongst their number, it is vital that these hulking abhumans have access to appropriate weapons. Such regiments often attempt to reach a special understanding with the Departmento Munitorum so as to assure the availability of weapons suitable for use by Ogryns. Cost: 1 point Standard Regimental Kit: The regiment gains an additional +10 on all Logistics Tests to obtain items with the Ogryn- Proof Weapon Quality. In addition, Ogryn characters in the regiment may add a Common Craftsmanship ripper gun and two clips (Main Weapon) to their kit, if it does not already include one.
-
-35
 
 <!-- page 37 -->
 
@@ -1157,8 +1125,6 @@ a vehicle in its Standard
 
 Regimental Kit.
 
-37
-
 <!-- page 39 -->
 
 #### Tainted
@@ -1200,8 +1166,6 @@ There are a number of ways that GMs and players might introduce and use such for
 Truly, the battles of the Imperial Guard never end, and so the possibilities for Only War adventures and campaigns are also endless. For players seeking a change of pace, however, games in which all or most of the Player Characters are Support Specialists allow for very different styles of play. This is possible using the new regiments introduced previously in this chapter, the 5th Cyprian Huntsmen, 97th Orcan Stonecrushers, and the Crimson Guard. However, with some creative use of the new regiment creation options, players can form Squads consisting entirely of such characters. Such a group might operate on semi-permanent assignment to a traditional Imperial Guard regiment, or might operate outside the regimental structure, moving from regiment to regiment and battlefront to battlefront at the behest of the Departmento Munitorum general staff or the group’s superiors within their Imperial organisation of origin. For instance, using the Shrine World origin and Defenders of the Faith doctrine, the players might create a detachment from the Ministorum, consisting of Priests, Confessors, and other specialists. While such a Squad would be possible by simply having all players select the Ministorum Priest Speciality, using the regiment creation rules allows for a wider degree of individuality between each character. Such a group might be concerned as much or more with ensuring the spiritual purity of their assigned regiment than battling the enemy, allowing for unique and interesting roleplaying opportunities. Similarly, the Shrine World origin and Crusaders doctrine would be an excellent start for a Frateris Militia force—the unofficial, volunteer fighting forces of the Ecclesiarchy. Such a force would operate at the behest of the Adeptus Ministorum rather than the Departmento Munitorum, and thus guided more by faith and belief than by strategic planning.
 
 A Squad from an Ogryn, Ratling, or Crimson Guard regiment is very different than one from an ordinary regiment. In a way, the Squad can be thought of as consisting entirely of support specialists—after all, that’s what Ogryns and Ratlings are in a “normal” regiment, and the Crimson Guard, while unique, are more akin to Tech-Priest Enginseers than any other type of character. However, in an auxiliaryonly regiment, the Ogryns, Ratlings, Crimson Guard,
-
-39
 
 <!-- page 41 -->
 
@@ -1301,8 +1265,6 @@ The soldiers of the Imperial Guard are drawn from the furthest corners of the Im
 
 Each of the descriptions of the new Advanced Specialities includes advice for Game Masters looking to integrate them into their campaigns, as well as more specific gaming ideas in the form of Adventure Seeds. Of course, the GM need not tailor entire encounters to appeal to the skills and play style of individual Specialists, but shining the spotlight on one particular player, even if only for a single session, can often make the game that much more engaging. Over the course of a campaign, the Game Master can focus on all of the players in turn, ensuring each has a chance to shine. These attentions can also serve to further highlight the unique abilities of the Specialist, and demonstrate his usefulness to his squad mates, despite his appearance and origins. Such experiences often serve to solidify the bond between members of a unit and the outsiders who support them, their valiant deeds forever ensuring the Specialist a place of honour within the chronicles of the regiments they join.
 
-43
-
 <!-- page 45 -->
 
 ++Authorisation Code Accepted++ ++Retrieving Data Spool 9583XM9I++ ++Data Spool Selection Begins++
@@ -1385,8 +1347,6 @@ a close watch on his
 
 interests—and the Architectus Magna.
 
-45
-
 <!-- page 47 -->
 
 #### Specialist Advances
@@ -1448,8 +1408,6 @@ saw the hatch. I on entering ed short up early stopp last, and I n he Crassus o 
 owering our nic parts p his own bio return trip, during the ved an inch d, never mo never stirre ver Tahomus uldn’t hear clearly o I co uard base. Imperial G towards the inexorably sus ground as the Cras x salvation the Tech-Priest’s vo om emitting fr sts of static ard soft bur I think I he unded, but s of the wo in. the moan ever know for certa ill no way I w but there is achine God, rs to the M were praye erhaps they unit… p
 
 uddenly, lt. Just as s tiffly to a ha nd ground s n shudder a ave a sudde he base, it g sus entered t ive. As the Cras tics were unrespons gme Even his au Tech-Priest. within the sign of life e ground, no mped to th on. Tahomus slu maged war engine e da fe to urge th spent his li iest. He had machine-pr r lives to the d I owed ou My men an
-
-47
 
 <!-- page 49 -->
 
@@ -1555,8 +1513,6 @@ play out less smoothly due to inter-
 
 regimental distrust.
 
-49
-
 <!-- page 51 -->
 
 #### Specialist Advances
@@ -1608,8 +1564,6 @@ Less so even than other attached forces, the Crimson Guard do not assimilate int
 Given their flexibility and martial resilience, Crimson Exemplars find themselves in all manner of particularly dangerous situations during their time with the Imperial Guard. Oft-times deployed to warzones that promise the fiercest fighting and most desperate odds, the soldiers of the Lathes frequently face threats that other regiments survive only through providence. Indeed for these same reasons, Crimson Exemplars are utilised as independent squads more often than most Imperial Guard regiments, working on their own to reliably achieve their mission objectives while separated from any logistical or tactical support. Of course, this is not to say that they do not fight alongside the rank and file of the Imperial Guard and, indeed, many a battle has been turned to victory by the inexorable advance and withering firepower of a unit of Crimson Exemplars.
 
 It is of some note that while the Crimson Guard often supplement Imperial Guard regiments on the battlefield, they remain, in fact, soldiers of the Adeptus Mechanicus. It is a rare occurrence, though not entirely unheard of, that a Crimson Exemplar receives conflicting orders from his masters in the Cult Mechanicus and his commanding officers in the Imperial Guard. In such instances, the oaths of service and loyalty sworn by the Exemplar can be greatly strained.
-
-51
 
 <!-- page 53 -->
 
@@ -1666,8 +1620,6 @@ machine spirits around him function efficiently, all the while using the weapons
 Many commanders in the Spinward Front, including Lord General Ghanzorik, have praised the efforts of Enginseers Prime in keeping their regiments moving forward even in the thick of the fiercest fighting. The Enginseer Prime, of course, is not alone in his duties—he is often accompanied by a group of servitors specially designed and modified to better fulfil his own parameters. Many groups of servitors belonging to an Enginseer Prime have been in service for years if not decades, patched and repaired, their biological parts worn and scarred. Such familiar tools fit well into the Enginseer Prime’s duties, helping him repair damaged
 
 vehicles, bolster faltering machine
-
-53
 
 <!-- page 55 -->
 
@@ -1737,8 +1689,6 @@ Any missions building or maintaining a defensive fortification lies directly in 
 
 Indeed, barring rare instance in which the character works only with members of the Adeptus Mechanicus, Enginseers Prime make excellent emissaries from the Martian priesthood to the Imperial Guard. Each Enginseer Prime stands as the lay-person’s most recognisable example of what the Tech- Priests stands for. A lone figure, nearly unrecognisable as human beneath the crimson robes of his order and heavily worked in arcane augmetics, controlling dozens of servitorslaves with flawless precision, this is the face of the Adeptus Mechanicus that many citizens and soldiers of the Imperium of Man expect from the Red Priesthood. As such, diplomatic missions from the perspective of the Adeptus Mechanicus are also great fuel for adventures involving an Enginseer Prime.
 
-55
-
 <!-- page 57 -->
 
 ++Query Initiated++ [Transcript Fragment 79215RCV-MXIV] ++Authority Verified++ ++Security Clearance Cobalt++ Data Scrub Complete [G7383HL92] ++Apostasy Rating Minimus++ ++To Seek Enlightenment is to Invite Corruption++
@@ -1792,8 +1742,6 @@ Upon entering the mine, the Player Characters encounter some very unusual mutant
 The GM should use his discretion to keep the adventure moving at a good pace. Roughly halfway through the exploration of the mine, the Player Characters encounter a makeshift prison cell containing a bedraggled, one-armed Tech- Priest. The prisoner explains that his name is Antiquis, and he was an Enginseer Prime assigned to one of the regiments hit by the mutant raids. Thought dead by his comrades, Antiquis was captured and has been forced by the mutant leader to implant the crude bionics onto the other mutants. Antiquis has a plan, however; if the Player Characters can help him reach the mine’s main offices, he can use the mine’s main transmitter to broadcast a signal to the servitors and use them to launch a counterattack against the mutants. While the mutants have their hands full, the Player Characters can then remove a keystone from one of the mine’s main supports and begin a controlled collapse that should eliminate the mutants once and for all.
 
 If the Player Characters succeed in the first part of the plan, all goes well—the servitors surprise the mutants by turning mining tools into improvised weapons. The second half of the plan, however, has a twist—the mine has suffered damage from the mutant uprising, not to mention years of neglect, and removing the keystone means that the mine’s collapse happens much faster than Antiquis anticipated. The Player Characters must race against time to escape the mine, rescue Antiquis, and report back with news of their success.
-
-57
 
 <!-- page 59 -->
 
@@ -1877,8 +1825,6 @@ Bone ‘eads are very eager to please when it comes to their fellow officers, th
 
 Many Bone ’eads are proficient at understanding the basics of Imperial Gothic, meaning they tend to understand more of what they hear than other Ogryn. However, even the simplest exchanges frequently require much practice on the Ogryn’s part before real conversations can take place. Yet, to their credit Bone ’eads are quite willing to learn, frequently questioning their human comrades about anything they don’t understand, a practice that can become quite tortuous.
 
-59
-
 <!-- page 61 -->
 
 Bone ’eads take their rank very seriously and are eager to prove themselves time and again, undertaking even the most dangerous and unpleasant tasks to earn the praise of their superiors. Before deployment, they are frequently heard reciting their orders over and over to themselves to make sure they get them right, or repeating them to anyone who happens to be nearby unless they also remember they are supposed to be discreet.
@@ -1920,8 +1866,6 @@ Bone ‘eads are often given jobs as guards or escorts, a practice a Game Master
 #### Combat Training
 
 Every unit within the Imperial Guard undergoes regular training in order to experience the rigours of combat and ensure they are prepared to withstand the enemy when the time comes. In the same way, this Adventure Seed may be a useful way to introduce a newly improved Bone ‘ead back to his comrades and demonstrate his newfound capacity for leadership. This exercise may take place at any time during a campaign; including while the unit is being resupplied behind lines or in transit to a new warzone. The object is simple: the Bone ’ead must lead his unit through a live fire exercise designed to break-in newly promoted officers and force them to adapt to their new role. The course will take the Bone ’ead and his unit through a series of basic physical obstacles before culminating in an assault on a fixed enemy position manned by modified combat servitors. The nature of the obstacles is up to the Game Master and should require the use of simple tactics to traverse unscathed. However, due to the robust nature of Ogryn, the gun servitors are equipped with combat-grade weapons, making them a far more lethal foe than those used to train newly founded regiments. The Bone ’ead must discover a way to overcome this deadly, prearranged threat and prove that the faith his superiors have in his abilities is not misplaced.
-
-61
 
 <!-- page 63 -->
 
@@ -1993,8 +1937,6 @@ This primitive behaviour usually means a Bulwark has a difficult time effectivel
 
 As with all Ogryns who accompany their human companions into battle, Bulwarks are frontline soldiers entirely unsuited for any combat role involving subtlety or finesse. They are blunt instruments of warfare, at their most useful when applied with the utmost force and directness. As such they are generally herded right into the heart of the enemy where their massive size and resilience allows them to punch through all but the toughest resistance. It is here, surrounded by their foes, that the Bulwark’s abilities come to the fore as he smashes to the ground all who stand before him.
 
-63
-
 <!-- page 65 -->
 
 #### Fighting Fire with Fire
@@ -2048,8 +1990,6 @@ Enemy raids are common occurrences during the many battles undertaken in the ser
 #### Mailed Fist
 
 Bulwark’s are often used as blunt instruments in combat; weapons to be thrown against the enemy with devastating effect. The Bulwark’s leaders know this and have decided to deploy him in just such a manner, using his unit as part of a diversion to draw enemy troops away from another vital objective. Yet as the battle is joined and the conflict rages about the Bulwark and his comrades, they suddenly find themselves cut off deep behind enemy lines and without support from the bulk of their regiment. As the squad tries to find its way back to its allies, the players begin to discover evidence of previously unknown and disturbing enemy activity that may change the course of the conflict. It is up to the Bulwark and his unit to fight their way back through the enemy rear and save their comrades from the insidious machinations of their most hated enemy.
-
-65
 
 <!-- page 67 -->
 
@@ -2129,8 +2069,6 @@ In combat, the Gun Lugger’s immense strength allows him to effortlessly brandi
 
 When more than one such Ogryn is present in the regiment they often become fiercely competitive, each individual striving to outperform his rivals by earning the most destructive reputation or achieving the greatest number of confirmed kills. Among Ogryns tasked with destroying light tanks and other armoured vehicles, such affinities are often even more pronounced, as individual Ogryns waste untold shots in their attempts to bring down the largest and most impressive kill.
 
-67
-
 <!-- page 69 -->
 
 ## REGIMENTAL VARIATIONS
@@ -2168,8 +2106,6 @@ The battlefields of the 41st Millennium are host to a wide variety of tanks and 
 #### Rearguard
 
 This Adventure Seed takes advantage of the Gun Lugger’s penchant for unleashing a torrent of fire on his enemies while acting as a mobile support platform. In this scenario the Gun Lugger and his unit must infiltrate a key enemy fortification or stronghold, and destroy it from within by placing demolition charges at key points within the structure. However, the facility is rather large and the unit will need time to identify and place their destructive payloads where they will do the most damage. While the rest of his comrades are so engaged, the Gun Lugger is assigned to cover the squad’s escape route. However, enemy forces within the structure managed to get off a distress signal to a nearby enemy formation, which has mobilised to mount a counter-attack on the Imperial forces and entomb them within their objective. Now the Gun Lugger must hold off increasing numbers of enemy soldiers as his comrades race against time to finish their mission before their window of escape closes for good. To make matters worse, a few enemy defenders have survived the initial onslaught. Confident that friendly units will soon arrive in force, these surviving enemies are committed to ensuring that none of the loyalist soldiers make it out of the structure alive.
-
-69
 
 <!-- page 71 -->
 
@@ -2261,8 +2197,6 @@ Ratlings are a shrewd and cunning people, and those that rise to a position of i
 
 Some such Ratlings form intricate networks of contacts and go-betweens in their affairs, running both their legitimate and clandestine operations casually and efficiently. Others prefer to employ a more personal touch when it comes
 
-71
-
 <!-- page 73 -->
 
 to their various dealings, ensuring the outcomes they wish through the application of tact, subtlety, and manipulation, all masked by a seemingly charming and expansive nature. Yet this kindly demeanour often belies the callous ruthlessness with which these individuals ensure the safety and security of their unit from all manner of threats, both on and off the battlefield.
@@ -2304,8 +2238,6 @@ The struggle for dominance within the Spinward Front is marked with stalemate an
 #### City of the Damned
 
 Support specialists’ unique talents and skills often mark them as candidates for a variety of covert missions within the many warzones and contested planets of the Spinward Front. For Ratling units, their predilection for stealth and renowned marksmanship capabilities make them ideal for infiltration missions, scouting patrols, and the elimination of targets within seemingly impregnable positions. The following Adventure Seed is one possible setting that incorporates all of these and more, as the Fixer and his unit must infiltrate a city that has long since fallen to the heretical forces of the Severan Dominate and is now a vital staging area for its traitorous legions. The Fixer’s mission is to gather intelligence on the mysterious commandant of this city and, if possible, remove this deadly threat to the region permanently. In order to accomplish his mission, the Fixer and his squad will be forced to navigate the ruins of the fallen city, encountering many difficult tactical decisions in order to accomplish their goal. In addition to the physical well-being of his comrades, he must also safeguard the spiritual and moral health of the other members of his unit after his squad discovers a band of supposed “faithful loyalists” residing within the ruins. Now comes the true test of the Fixer’s abilities as he struggles to accomplish his mission while surrounded by allies whose very survival raises serious questions regarding their true allegiance.
-
-73
 
 <!-- page 75 -->
 
@@ -2364,8 +2296,6 @@ Yet, no matter their individual circumstances, all Longshooters are incredibly d
 ## LONGSHOOTER TACTICS
 
 As with most snipers, Longshooters tend to operate independently of their comrades, marching of into the unknown in order to locate the most suitable vantage from which to accomplish their mission. Once set up for his shot, a Longshooter may have to endure hours or even days of silent, motionless observation as the slightest gesture may betray his position to watching enemy spotters and jeopardise his entire mission. Like many other snipers within the Imperial Guard, they often have spotters that accompany them during missions and help
-
-75
 
 <!-- page 77 -->
 
@@ -2439,8 +2369,6 @@ Given the size and the scope of the military actions undertaken by the Imperial 
 
 What’s more, the rival squad’s sniper has a special interest in the Longshooter and seeks to prove his superiority by any means necessary. It is up to the Longshooter and his squad to survive the mission intact, ultimately deciding whether enacting personal vengeance on their rivals or upholding their own honour is worth resorting to their rival’s underhanded actions.
 
-77
-
 <!-- page 79 -->
 
 ## Trailblazer
@@ -2513,8 +2441,6 @@ It is unknown exactly how Trailblazers manage to maintain their bearings no matt
 
 Trailblazers usually rely on covert tactics and deception to accomplish their missions, preferring to keep their enemies off balance as opposed to facing them in a fair fight. They are not cowards by any means, and each is more than willing to lay down his life for his unit and the Emperor. Rather, most Trailblazers have learned the value of attacking only when prepared to do so as well as the advantages of catching the enemy unprepared. Though such tactics are possibly a genetic predisposition resulting from their small size, more than likely they are the product of a combination of practicality and survival instincts. Despite such strategies they are still highly determined and deadly fighters, and their remarkable skills as a marksman make them more than a match for most opponents in a direct confrontation. Yet by disengaging and reengaging their targets, deploying various feints
 
-79
-
 <!-- page 81 -->
 
 and flank marches, they are often able to take on targets many times their own number and give their fellow soldiers a distinct advantage in combat.
@@ -2566,8 +2492,6 @@ A miracle! How he did I can’t say, but he was right! We have discovered the en
 Not all adventures require contact with the enemy, particularly when strong inter-regimental rivalries can set the stage for thrilling espionage and secret vengeance. In this Adventure Seed another regiment with a reputation for hostility towards the Trailblazer’s unit has acquired something from them that the players want or need in order to continue their campaign. However, as the item or data was obtained illicitly in the first place, the Player Characters have no choice but to steal it back. Further, as full-fledged feuding is strictly prohibited within the ranks of the Imperial Guard, the Trailblazer must utilise his stealth skills while working with his squad mates to liberate their objective from their rivals without discovery or noticeable bloodshed. Nonlethal
 
 takedowns, elaborate ruses, and bait and switch schemes are all examples of possible tactics for the players to use, and GM’s should encourage creativity and planning throughout the course of the session. However, the other regiment has a long and proud tradition of outstanding valour and relentless determination on the field of battle. They are highly trained and despise the members of the player’s unit, and Ratlings in particular. In fact, if made aware of the party’s intentions, many wouldn’t think twice about disposing of what they see as unworthy pests. However, if the Trailblazer and his allies can retrieve their objective without raising the alarm, the rival regiment wouldn’t dare report the incident for fear of the stain on their reputation that would result from such seemingly petty squabbling.
-
-81
 
 <!-- page 83 -->
 
@@ -2634,8 +2558,6 @@ nurtured at every turn. Given ostentatious accoutrements as a display of both th
 Incinerant Priests tend towards shockingly overt displays of offensive firepower. Most firmly believe that the Emperor does not swoop in to rescue those in need, instead that mankind is the Emperor’s weapon against the darkness that would consume them. As a result, many such priests take their fate and the fate of the men and women around them into their own hands, eschewing wait-and-see strategies in favour of aggressive, even reckless assaults. Their penchant for fire and flame weaponry serves them well in such actions, and they use it to great effect.
 
 Nearly every creature in the galaxy with the capacity for self-awareness—and most that don’t—fears fire, and rightfully so. Incinerant Priests use this fear to panic their foes and disrupt any semblance of order amongst their ranks. With his comrade flushed with the thrill of facing a broken and disordered enemy, their blows land with greater surety and purpose. Needless to say, Incinerant Priests tend to favour close-quarters combat, where their pyromaniacal tendencies can cause the most damage and disruption to the enemies of the God-Emperor.
-
-83
 
 <!-- page 85 -->
 
@@ -2708,8 +2630,6 @@ We ended up taking a diffe rent route to g et to the Valha llan encampm ent, and
 The Emper or Protects,
 
 –Commande r Ivarr, 15th B rontian Longk nives
-
-85
 
 <!-- page 87 -->
 
@@ -2785,8 +2705,6 @@ As the souls shepherded by a Praecentor of Penance seek only to return to the Em
 
 Amongst the more independent-minded regiments like the Catachans and the Elysian Drop Troops, Praecentor’s of Penance find little purchase. Such regiments do not harbour a strong notion of guilt and penitence and rarely do the rank-and-file of these regiments seek to redeem themselves for dishonour in such a manner as a Praecentor of Penance would deem necessary. Other, more strictly ordered regiments, such as the Mordian Iron Guard, the Scintillan Fusiliers, and the Vostroyan Firstborn, place a great deal of value on the honour and nobility of the each and every Guardsmen of the regiment, from the lowliest recruit, to the highest level of command. In such regiments dereliction of duty, failure to achieve one’s objectives, and any number of other offences carry with them a harsh sentence. For this reason, the absolution offered by a Praecentor of Penance is beyond all measurable value. It should be of no surprise that the regiment that most frequently makes use of Praecentors of Penance are the Penal Legions. Amongst the prisoner-soldiers of the Penal Legions, a Praecentor of Penance offers the only salvation an ignominious death by giving them the chance to redeem themselves in through their actions. Of course, the one thing a Praecentor cannot offer them is redemption from their crimes. But while their lives are forfeit, their souls are not.
 
-87
-
 <!-- page 89 -->
 
 ## ADVENTURE SEEDS
@@ -2844,8 +2762,6 @@ When the Player Characters catch up to the forward sentries, the guardsmen’s f
 The Player Characters have a choice—they can either accept the forward sentries at their word, or they can arrest the acolytes and pass them on to their superiors at the Imperial Guard Depot for judgement.
 
 As to whether the guardsmen are truly acolytes of the Inquisition and whether their mission on Sleef is real or just a ruse—that is left to the Game Master’s discretion.
-
-89
 
 <!-- page 91 -->
 
@@ -2927,8 +2843,6 @@ Prelates-at-Arms are straightforward, forthright individuals who favour straight
 
 Many Imperial commanders deploy Prelates-at- Arms where they expect their lines are weakest. In these positions, the headstrong priests are able to bolster morale, while lending their not-inconsiderable personal strength to the fight. On more than a few occasions, a particularly zealous priest has driven men in secondary and tertiary fighting ranks to abandon their positions and counter charge bodily at the enemy moments before the front line was about to collapse. While such an action might smack of hubris at the least and direct disobedience at the worst, many an Imperial officer has been glad of such a glorious sallying of his troops.
 
-91
-
 <!-- page 93 -->
 
 ## REGIMENTAL VARIATIONS
@@ -2994,8 +2908,6 @@ While on patrol of the warzones on the planet of Sinophia, the Player Characters
 Castus asks the Player Characters’ to escort him back to a Ministorum shuttle at a nearby Munitorum supply point. He explains that the shuttle is only going to be on-station for a few more hours before it returns to a vessel bound for the Piety of Seth. Castus hopes that surrounded by relics of the faith, he may yet recover and eventually return to the Spinward Front to fight once again.
 
 However, the Severan Dominate has patrols in the area as well, and the Player Characters are going to be slowed down by taking Castus with them—the priest won’t survive a speedy transit. The Player Characters must race against time, evade Severan Dominate Sentinels and other scouting parties, and fight their way out of at least one ambush on the way back to the Munitorum supply point. If the Player Characters are successful in delivering Castus to the shuttle alive, the Ministorum officials aboard the shuttle award the Player Character’s squad with a special blessing (restoring any spent Fate Points or possibly adding a new one at the GM’s discretion).
-
-93
 
 <!-- page 95 -->
 
@@ -3085,8 +2997,6 @@ The learned priests of the Spinward Front spend years, if not decades, amongst t
 
 Within an Imperial Guard regiment to which they have been seconded, a Rector Erudite is likely the most learned man on any given subject. Even standing next to mighty generals and Imperial commanders, a Rector Erudite’ education concerning military tactics and strategy often remains without peer. For this reason, such priests often act as adviser and military counsel to all ranks of Imperial Guard officers, providing their vast storehouses of learning and experience to those who would see the enemies of mankind laid low. Their knowledge of such nemeses and the tactics used to defeat them is such that the advice of a Rector Erudite has meant the difference between victory and defeat more times than history has recorded. These learned men and women always seem to know an anecdote or possess knowledge of a specific theory of military philosophy that applies to any given situation on the battlefield.
 
-95
-
 <!-- page 97 -->
 
 ## REGIMENTAL VARIATIONS
@@ -3115,7 +3025,7 @@ Once the Rector Erudite and his platoon are free from the battle, he can transla
 
 <!-- page 98 -->
 
-97
+
 
 <!-- page 99 -->
 
@@ -3216,8 +3126,6 @@ Rabbit Punch Agility 35, Weapon Skill 35 Agility Finesse Use AB for unarmed Dama
 Ministorum Priest or 10+ Invoke the Imperial Creed for Strength in the Creed Willpower Offence Insanity Points inspiration on an attack. Unusual Companion Fel 30 General Social Gain a non-standard Comrade.
 
 Command +10, Scholastic Benefit when re-rolling Tests with Urge the Penitent Fellowship Social Lore (Imperial Creed) Fate Points.
-
-101
 
 <!-- page 103 -->
 
@@ -3325,8 +3233,6 @@ Tier: 2 Prerequisites: Fellowship 35, Willpower 35, Ministorum Priest Aptitudes:
 
 The character may hear the confessions of his squad mates between missions, and grant them a reprieve from their concerns. Whenever a character in the Squad spends XP to remove Insanity Points, he may remove an additional Insanity Point for each 100 XP spent. Characters in the Squad still cannot reduce any Degrees of Madness gained prior to spending XP—such trauma has already become too much a part of them for remedy.
 
-103
-
 <!-- page 105 -->
 
 #### Desperate Strength
@@ -3399,8 +3305,6 @@ Tier: 1 Prerequisites: Fellowship 30, Non-Ogryn Aptitudes: Fellowship, General B
 
 This character scores an additional two Degrees of Success whenever he succeeds on a Fellowship-based Test directed at an Ogryn. Furthermore, he is able to inspire a fierce loyalty in the large abhumans, who may re-rolled any failed Tests to resist coercion or other inducement to betray or turn against him.
 
-105
-
 <!-- page 107 -->
 
 #### Loyal Demeanour
@@ -3470,8 +3374,6 @@ Tier: 3 Prerequisites: Hatred (any one), Ministorum Priest or 20+ Insanity Point
 When attacking an enemy for whom he possesses an appropriate Hatred Talent, or a vehicle, structure or object crafted by such an enemy, he increases the Penetration of all attacks by an amount equal to his Willpower Bonus.
 
 If the character possesses the Inspire Wrath Talent from the Only War Core Rulebook, he passes this benefit along with any Hatred Talents when using it. Characters so affected gain benefits based on the Willpower Bonus of the character who inspired them.
-
-107
 
 <!-- page 109 -->
 
@@ -3548,8 +3450,6 @@ The character has learned to feed additional power to his potentia coil through 
 Tier: 2 Prerequisites: Strength 45, Berserk Charge Aptitudes: Strength, Offence The great bulk of an Ogryn makes for intimidating charges upon enemy battle lines, as blazing ripper guns and huge combat blades tear into the foe. These assaults are rarely anything approaching disciplined, but the frenzy of a massive abhuman soldier bearing down on his target often exceeds the value of a more coordinated assault. While Ogryns are not the only ones who can attack with such ferocity, few normal humans can match the brute might that their size grants them.
 
 Whenever this character makes a Charge Action against a target with a Size Trait with a value smaller than his own, he may make a Challenging (+0) Opposed Strength Test against the target as a Free Action. If he wins the Opposed Test, his target suffers a –30 penalty to Tests to Dodge or Parry his attack.
-
-109
 
 <!-- page 111 -->
 
@@ -3638,8 +3538,6 @@ Intelligence Tech
 Type: Order (Full Action) Prerequisites: Adeptus Mechanicus, Common Lore (Adeptus Mechanicus) +20, Forbidden Lore (Archeotech) Aptitudes: Intelligence, Tech Effect: In the 41st Millennium, technology is ill-understood, and even familiar devices often contain functions unknown to all but the initiates of the Omnissiah.
 
 This Order can be used whenever the character interacts with a new piece of archeotech, xenotech, or other unfamiliar machinery. So long as the Comrade is within communication range, the character can command him to assist in unwinding the complex metal riddle that conceals the device’s purpose; he may make a Routine (+20) Forbidden Lore (Archeotech) Test to discover the machine’s function. If he succeeds on this Test, he not only determines the device’s purpose, but also gains a +20 bonus on any Tech-Uses Tests he makes involving the device until the end of the encounter. This Order is usable with a Servitor Comrade.
-
-111
 
 <!-- page 113 -->
 
@@ -3753,8 +3651,6 @@ Order Thump ‘em! (Half Action)
 
 Ogryn, Ogryn Weapon Skill Offence Comrade assists Player Character’s attack. Comrade, Frenzy
 
-113
-
 <!-- page 115 -->
 
 ## RATLING ORDERS
@@ -3830,8 +3726,6 @@ As part of this Order, the character’s Comrade makes a Standard Melee Attack A
 #### Attack Pattern Pugnis Furioso
 
 Type: Order (Half Action) Prerequisites: Pugnis-class Combat Servitor Comrade Aptitudes: None Effect: The Pugnis-class Combat Servitor is a common sight on battlefields throughout the galaxy, as are the torn and battered corpses left crushed by its heavy servo-fists. Tech- Priests assigned to combat duties quickly learn how best to coordinate their attacks with the massive strength behind these blows. Those with the resources and training to control several such servitors find some basic adjustments to the servitors’ default attack patterns provide even more impressive results
-
-115
 
 <!-- page 117 -->
 
@@ -3941,8 +3835,6 @@ Type: Attack Order (Full Action) Prerequisites: Jovian-pattern Gun Servitor Comr
 
 This Order can only be issued to Servitor Comrades outfitted with a weapon capable of semi- or fully automatic fire. As part of this Order, the character designates a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 45 degree arc in the direction the Comrade is facing. Then, as part of the Order, the Comrade unleashes Suppressing Fire as detailed on page 248 of the Only War Core Rulebook.
 
-117
-
 <!-- page 119 -->
 
 #### Interdiction Manoeuvre Pattern
@@ -4016,8 +3908,6 @@ Recalcitrant: Although Ogryns have a reputation for unquestioning dedication and
 Single-minded: The character has an impressive stubborn streak, even for an Ogryn. His dense skull does not seem to have room for more than one idea at a time, and changing his course away from whatever currently fixates him requires incredible patience. Even the threat of punishment might not deter him, as the character often fails to pick up on such outside details. 10 He’s a Clever ‘un!: Roll again on Table 3–21: Demeanours in the Only War Core Rulebook.
 
 9
-
-119
 
 <!-- page 121 -->
 
@@ -4095,8 +3985,6 @@ The Praetorian Servitor Chassis can be applied as an upgrade to any Pattern note
 
 • Praetorian Servitor Comrades are extremely robust, and have an additional Wound State. They can be Healthy, Lightly Wounded, Heavily Wounded, or Dead. Furthermore, they suffer no penalties for being Lightly Wounded, although they suffer the effects of being Heavily Wounded as normal. • Praetorian Servitor Comrades based on a Servitor Pattern designated as a Combat Servitor grant their controlling Player Character an additional +10 bonus to Weapon Skill Tests when using the Close Quarters Generic Order. • Praetorian Servitor Comrades based on a Servitor Pattern designated as a Gun Servitor grant their controlling Player Character an additional +10 bonus to Ballistic Skill Tests when using the Ranged Volley Generic Order. • Should the Game Master or a Player require a profile for a Servitor Comrade, refer to the Servitor Profile on page 373 of the Only War Core Rulebook, and apply the following adjustments: +15 WS, +15 BS, +15 S, +10 T, and add the Size (5) Trait.
 
-121
-
 <!-- page 123 -->
 
 Table 3–12: Servitor Quirks
@@ -4170,8 +4058,6 @@ require a greater minimum Logistics rating to acquire the appropriate upgrades.
 Minimum Logistics Rating: 15 Default Servitor Directive: Barrier Removal Process Servitor Directive Advances: Armour Negation Protocols Details: Although most commonly deployed to mining colonies, the Lathe-pattern Breacher Servitor also sees considerable combat use among sappers and siege regiments. The adamantium-tipped drills replacing its hands serve just as well in forcing entry to enemy strongholds as they do in unearthing ore deposits far from the front lines. Tech-Priests well-versed in the rites of servitor cogitation mechanisms sometimes find it appropriate to develop protocols for applying the drills to smaller-scale clashes as well, allowing them to direct the piercing bite of the drills at heavily armoured enemies. By this means, a Breacher Servitor can be the bane of not only a fortress wall, but the elite troops guarding it.
 
 This Servitor pattern is equipped with diamond-tipped breaching drills used in it’s Barrier Removal Process Directive detailed on page 116.
-
-123
 
 <!-- page 125 -->
 
@@ -4254,8 +4140,6 @@ Table 3-13: Weapon Upgrades
 | **coil starts to wear them down.** |  |  |
 | Integrated Weapon Components | +0.5 kg | Extremely Rare |
 
-125
-
 <!-- page 127 -->
 
 Table 3-14: Ranged Weapons
@@ -4337,8 +4221,6 @@ The weight of the pyrophoric vambrace includes the ammunition backpack. A pyroph
 In the realm of ground-based warfare there are few weapons larger and more powerful than the volcano cannon. Measuring over 13 metres in length, the volcano cannon’s range and firepower make it one of the most feared and destructive weapons available to the Imperial Guard. More commonly seen on the massive God-machines of the Titan Legions, volcano cannons are also found on the Shadowsword super-heavy tank, a variant of the Baneblade chassis. The Shadowsword must remain stationary when the volcano cannon fires and recharges, but the effects are unmistakable; virtually nothing short of an Ork Gargant or Reaver Titan can stand up to the firepower of such an immense weapon.
 
 The destructive force of the volcano cannon against regular infantry is nearly incalculable, and as such anything anything with a Size Trait with a value of 5 or below that suffers even a single point of Damage is instantly obliterated in a torrent of ravening flame. Against larger targets, or any vehicle with the Super-Heavy Vehicle Trait, roll Damage as normal. If it is not a Titan, the platform for the volcano cannon cannot move in the same Turn it fires, or whilst it is recharging.
-
-127
 
 <!-- page 129 -->
 
@@ -4466,8 +4348,6 @@ Much like the heavy frag shell, the infernus mortar shell lacks the punch of sta
 
 A shell unique to the griffon, the siege shell contains a specialised fuse that detonates only after it has punctured the hard exterior of an enemy fortification or building. This makes the round excellent at destroying bunkers, but limits its use against standard targets. When fired at buildings or other fortifications the siege shell increases its Penetration to 20 and inflicts an extra 2d10 Damage.
 
-129
-
 <!-- page 131 -->
 
 Table 3-17: Armour & Force Fields
@@ -4555,8 +4435,6 @@ It is rare to see two Imperial Guard tanks that are exactly alike, even within t
 
 There are two types of vehicle upgrades—Standard and Integral. Standard vehicle upgrades are optional additions that Guardsmen can requisition just like other equipment. If no one is on hand to install the upgrade then the Guardsmen can do it themselves just as if they were Repairing the vehicle (see Damage & Repair on page 281 of the Only War Core Rulebook). Integral vehicle upgrades cannot be added to a vehicle; the vehicle must come with that upgrade from the start. The GM has final say on what Integral Vehicle Upgrades the players might have when they are assigned a vehicle, and Regiments with access to higher quality equipment should generally have access to better upgrades. All vehicle upgrades have an associated Difficulty Rating with the base Difficulty of the Test to repair them;for Standard Vehicle Upgrades, this Difficulty Rating the base Difficulty for installation. A vehicle can only have one instance of any given upgrade at a time.
 
-131
-
 <!-- page 133 -->
 
 #### Ablative Armour
@@ -4638,8 +4516,6 @@ A vehicle with superior plating gains +2 Armour to all locations and gains the R
 Type: Standard Upgrades: Any Vehicle with the Tracked Trait Install/Repair Base Difficulty: +0 Often the most vulnerable point on any armoured vehicle, damaged tracks spell the doom of most tanks. Unable to turn, move or retreat, an immobile tank is an easy target. The Imperial Guard sometimes issues track guards to both its transports and its main battle tanks in an effort to limit track vulnerability. Similar to ablative armour, track guards can be the difference between life and death on the battlefield.
 
 A vehicle with track guards gains +5 Armour against any hits that strike its Motive Systems. Any Critical Damage (including Critical Damage caused by Righteous Fury) to that vehicle’s Motive Systems destroys the track guard in that location. Track guards cannot be repaired and must be replaced.
-
-133
 
 <!-- page 135 -->
 
@@ -4725,8 +4601,6 @@ The Executioner may take two sponson-mounted weapons (choose one of the followin
 
 • Heavy stubber (100m; –/–/8; 1d10+4 I; Pen 3; Clip 75; Reload 2 Full) • Storm bolter (90m; S/2/4; 1d10+5 X; Pen 4; Clip 60; Reload Full; Storm, Tearing)
 
-135
-
 <!-- page 137 -->
 
 ## HYDRA FLAK TANK
@@ -4786,8 +4660,6 @@ Driver, 1 Gunner (Hull Weapon), 1
 Loader (main gun)
 
 Carrying Capacity: None
-
-137
 
 <!-- page 139 -->
 
@@ -4851,8 +4723,6 @@ Fixed autocannon (Front Facing; 300m; S/3/–; 3d10+8 I; Pen 6; Clip 200; Reload
 
 • Heavy bolter (Front Facing; 150m; –/–/6; 1D10+8 X; Pen 5; Clip 60; Reload Full; Tearing) • Heavy flamer (Front Facing; 30m; S/–/–; 1d10+5 E; Pen 4; Clip 20; Reload 2 Full; Flame, Spray)
 
-139
-
 <!-- page 141 -->
 
 ## SALAMANDER COMMAND VEHICLE
@@ -4904,8 +4774,6 @@ The Venator follows the same special rules for its motive systems as the Tauros 
 ## ATLAS RECOVERY VEHICLE
 
 The Atlas is a heavily stripped down variant of the Leman Russ used for towing immobilised or damaged vehicles to safety. The Atlas’ engine is powerful enough to tow a fully-loaded Leman Russ, and can even tow something as large as a Baneblade when matched with three or four other recovery vehicles. The Atlas performs its tasks by means of its heavy duty winch and hydraulic spade, both of which allow the Atlas to stay steady during recovery operations and pull even the most crippled vehicles from ditches or craters. Atlas Recovery Vehicles also assist with field repairs as their ability to lift stricken vehicles gives Enginseers the chance to restore what would normally require a full repair facility. With no turret and little armour to speak of, the Atlas is extremely vulnerable to enemy attack and thus tends to wait in reserve until called upon. Type: Tracked Vehicle Tactical Speed: 14 m Cruising Speed: 40 kph Manoeuvrability: –10 Structural Integrity: 35 Size: Massive Armour: Front 28, Side 18, Rear 16 Vehicle Traits: Enclosed, Rugged, Tracked Vehicle Crew: 1 Commander (Hull Weapon), 1 Driver, 1 Operator (heavy duty winch) Carrying Capacity: None
-
-141
 
 <!-- page 143 -->
 
@@ -4976,8 +4844,6 @@ Additionally the Tarantula has one
 turret mounted weapon (choose
 
 one of the following):
-
-143
 
 <!-- page 145 -->
 

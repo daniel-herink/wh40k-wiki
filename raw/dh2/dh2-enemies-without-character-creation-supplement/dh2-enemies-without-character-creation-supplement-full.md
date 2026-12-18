@@ -149,8 +149,6 @@ Immortal Exemplar Conviction 81–90 (30+1d10) (40+1d10) (45+2d10)
 
 Immortal Exemplar Conviction 91–100 (30+1d10) (40+1d10) (45+2d10)
 
-3 Enemies Without Character Creation Supplement
-
 <!-- page 4 -->
 
 ### Colouration
@@ -237,8 +235,6 @@ Swampy Bloodshot 91–96 Tiny Feet Odour Eyes
 
 97–100 Roll twice on the chart, applying both results
 
-4 Enemies Without Character Creation Supplement
-
 <!-- page 5 -->
 
 ### Home World Superstitions
@@ -268,8 +264,6 @@ The More Dead, the More Worthy: There is only one important thing about dying, a
 Create the Legend: Each death should become a heroic story that becomes tales of wonder, to grow with each telling 81–90 around firepits at night. Strive for an end that can be made into epic myth, as legend inspires better than mere fact.
 
 When the Emperor Calls: Death can come at any moment, so any attempt to prepare for it is futile—even thinking about 91–100 the end is a waste of precious time. Live for the moment, for only the Emperor can know when you are needed.
-
-5 Enemies Without Character Creation Supplement
 
 <!-- page 6 -->
 
@@ -320,8 +314,6 @@ Ever Vigilant: Data not recorded is data that is lost forever. There is no telli
 Question Not the Cause: It is not for those who gather the data to understand the goal or purpose behind the effort. 81–90 Directives from those above you should be faithfully followed and trust the Emperor’s Judgement in their station.
 
 Not Real Unless Recorded: Events that are not preserved to parchment or dataslate for the ages do not exist except in 91–100 error-prone memories. Always seek to document every deed, lest it be forgotten and consigned to dust.
-
-6 Enemies Without Character Creation Supplement
 
 <!-- page 7 -->
 
@@ -375,8 +367,6 @@ d100 Roll Death World Garden World Research Station
 
 96–100 Worn Leather Vest Long Iridescent Feather Section of Burnt Cable (5cm)
 
-7 Enemies Without Character Creation Supplement
-
 <!-- page 8 -->
 
 ### Background Mementos
@@ -428,5 +418,3 @@ d100 Roll Heretek Imperial Navy Rogue Trader Fleet
 91–95 Galvanic Pump Casing Large Ale Stein Fine Hat
 
 96–100 Polarised Goggles (cracked) Greasy Rag Corner of Faded Warp Map
-
-8 Enemies Without Character Creation Supplement

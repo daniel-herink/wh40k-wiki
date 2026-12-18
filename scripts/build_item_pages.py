@@ -221,7 +221,7 @@ def collect(manifest, raw_dir: Path, only, aliases):
                     "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
                     "priority": rec["priority"], "book_type": rec["book_type"], "page": t["page"],
                     "table_title": title, "section": r.get("section"), "cells": norm_cells(r["cells"], t["header"]),
-                    "name_in_book": name, "footnotes": t.get("footnotes", []),
+                    "name_in_book": name, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
                     "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),
                     "cat_text": e.get("category_text"), "cat_heading": e.get("category_heading"),
@@ -258,11 +258,22 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
             not re.fullmatch(r"[–—\-\s]*", a["cells"].get(c) or "") for a in item["appearances"])]
     head = ["Source", "Page"] + used
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+    corr_notes = []
     for a in sorted(item["appearances"], key=order_key):
         src = source_label(a, book_meta)
         if norm_key(a["name_in_book"]) != norm_key(item["name"]):
             src += f" (as “{a['name_in_book']}”)"
-        out.append("| " + " | ".join([src, str(a["page"])] + [md_cell(a["cells"].get(c, "")) for c in used]) + " |")
+        vals = []
+        for c in used:
+            v = md_cell(a["cells"].get(c, ""))
+            if c in a.get("corrected", {}):
+                v += " ※"
+                corr_notes.append(f"※ {src} p. {a['page']}: {c} printed as “{a['corrected'][c]}”, corrected to "
+                                  f"“{a['cells'][c]}” (printing error).")
+            vals.append(v)
+        out.append("| " + " | ".join([src, str(a["page"])] + vals) + " |")
+    if corr_notes:
+        out += [""] + [f"_{n}_" for n in corr_notes]
     return out
 
 

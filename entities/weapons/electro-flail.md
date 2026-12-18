@@ -47,6 +47,10 @@ _Source: BC Core Rulebook, p. 168_
 
 ### Dark Heresy (2nd ed.)
 
-An electro-lail uses groups of long, electrically-charged wire lashes, each attached to a short staf or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electrolail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.
+An electro-flail uses groups of long, electrically-charged wire lashes, each attached to a short staff or handle. While lacking the reach of a whip, it can hit with greater impact. A popular weapon when lethal force is not desired, an electrolail has brought down many heretics and witches for further interrogation before their eventual fate is decreed.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Table notes
+
+- † This weapon requires two hands to use. (DH1 Core Rulebook, p. 140)

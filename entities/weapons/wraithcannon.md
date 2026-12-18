@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Clip | Rld | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|
-| RT Lure of the Expanse | 133 | Heavy | 30m | S/-/- | Special Special | 1 | Special | - | 40 kg |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT Lure of the Expanse | 133 | Heavy | 30m | S/-/- | Special | Special | 1 | Special | - | 40 kg |
 
 ## Description
 

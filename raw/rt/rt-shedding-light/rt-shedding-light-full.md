@@ -103,8 +103,6 @@ published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games a
 
 system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without prior permission.
 
-2
-
 Product Code: PRT18
 
 For more information about the Rogue Trader line, free downloads,
@@ -157,8 +155,6 @@ Using all four of these adventures, a GM can create a cohesive event that tells 
 
 Because these adventures were originally written for use at a convention, each one includes certain notes on the time that should be devoted to given sections. If the GM wishes to run one of these adventures in a typical four to six hour convention timeslot, these notes can be useful; if the GM is not under any time restrictions, however, he should feel free to pace the adventure as he sees fit based on the group and other circumstances.
 
-3
-
 <!-- page 4 -->
 
 ## Shedding
@@ -182,8 +178,6 @@ the premade characters on pages 21–32 or create
 their own unique Explorers using the rules in
 
 Rogue Trader Core Rulebook.
-
-4
 
 ## Adventure
 
@@ -237,8 +231,6 @@ effective way to exploit the risk. After all, making arrangements to be a
 
 primary arms dealer to a human population besieged by xenos could be almost incalculably profitable for a Rogue Trader and his crew.
 
-5
-
 <!-- page 6 -->
 
 ## Gazetteer:
@@ -266,8 +258,6 @@ facilities on Solace was a death sentence. Few, if
 any, of the tens of thousands of colonists sent
 
 into these facilities ever returned. Official
-
-6
 
 Imperial records indicate that this was due to toxic elements present in the mines and a lack of faith amongst the workers.
 
@@ -305,8 +295,6 @@ Outside of the all-protective enclosures built to house the miners, Solace is li
 
 When people leave the relative safety of the hives, they must contend with a dangerous atmosphere and predators who are far better evolved to deal with the dangerous conditions. Much of the world’s surface is little more than barren rock that offers no shelter from the planet’s scorching daytime heat. As a consequence, travel between the hives most commonly takes place via subterranean tunnels that were adapted to that purpose from the world’s ancient mines.
 
-7
-
 <!-- page 8 -->
 
 ## THE SPINWARD FRONT
@@ -324,8 +312,6 @@ significantly improved, as the populace feels that they
 are acting directly in the service of the Imperium
 
 and contributing to the war against the xenos.
-
-8
 
 Such is the fervour among the Castus Levy that many of the planet’s youth have even been reluctant to end their enlistment after the mandatory five years. Enough of the recruits have zealously sustained their service to the extent that the world has already contacted the Adeptus Administratum about raising a regiment, even before their next tithe is due. The wheels have already been set in motion to see that this happens quickly, ostensibly to help with the effort in the Spinward Front.
 
@@ -363,15 +349,11 @@ During their discussion with the traffic controller, she asks for their vessel�
 
 Cardinal Heilgrave, Solace’s secular and spiritual leader, is unable to speak with the Explorers over the vox. However, his adjutant—a snivelling man who identifies himself as Deacon Coleridge—is more than happy to set up a meeting. He offers to have them meet at the Cardinal’s earliest open appointment. This is, by default, three months from the time of the conversation. Of course, the vessel is expected to wait in orbit until after such a discussion could take place, as the Cardinal might need its assistance. Craft controlled by the Imperial Navy or Chartist Captains are not subject to such requests. Negotiating an earlier appointment or less stringent conditions requires a Challenging (+0) Opposed Interaction Skill Test. Once more, the Skill involved is subject to the approach the characters take. Clear signs of religious devotion or respect do provide a +10 bonus to this Test. Disregard for the Cardinal’s authority imposes a penalty (ranging from –10 to –30 depending on how blatantly insulting the Explorers are). Whatever the Skill they use, the deacon’s opposing Skill should be 40. If the characters succeed on the Test, they manage to accomplish their primary goal in the negotiations, gaining unfettered access to the surface. If they score three or more Degrees of Success, they also manage to gain an audience with the Cardinal in the next few days (although, given that the hive is about to be destroyed by a crashing warship, this is mostly a moral victory—just don’t tell the players that!).
 
-9
-
 <!-- page 10 -->
 
 If the Explorers do not succeed in getting permission to land on the surface of the planet, they can still make the journey. This just requires a Challenging (+0) Pilot (Voidcraft) Test as the group takes their Aquila (or other) lander to the planet’s surface, flying stealthily enough to avoid the orbital augur scans. If the group fails the Test, they attract the attention of a pair of Imperial Navy Fury interceptors, who shadow them and demand identification. The pilot can lose the Furies with some inspired manoeuvres and an Opposed Challenging (+0) Pilot (Voidcraft) Test against the Fury pilots’ Pilot (Voidcraft) Skill of 48. The GM should give the pilot two chances to evade the Furies; if the Explorers fail both Tests, the Furies lock on to the Aquila lander and shoot it down in a barrage of lascannon fire. The Aquila lander crash-lands in the wastes of Solace, but the Explorers survive the wreck and (at the GM’s discretion) can make a Routine (+20) Survival Test to track down the ruins or taking other appropriate measures to rectify their situation. This should generally not be excessively difficult—after all, the core of the adventure is the Explorers skulking around a xenos tomb, not meandering through the irradiated desert chasing mirages of water. Still, a short, memorable scene wandering the wastes can add ambiance and show how vast and empty most of Solace’s surface truly is. They also must contact their ship for a new shuttle (which, due to the enhanced scrutiny after they attempted to sneak down to the planet the first time, should wait until the cruiser crashes into Solace and everyone is somewhat distracted).
 
 When the Explorers decide to dock with a warehouse to begin transferring cargo or to visit the planet’s surface, proceed to Landing.
-
-10
 
 ## Landing
 
@@ -407,8 +389,6 @@ That justification is, most likely, little more than a smokescreen. This is the 
 
 The warehouse representative is Evaine Litmoss. She presents herself as a rigid and by-the-books personality, but this is only until she is appropriately bribed and receives a commensurate level of obsequiousness. As long as the Explorers treat her with respect and offer compensation, she is more than willing to aid them with some graft. Arrangements can be made to obtain essentially any Imperial manufactured good that could justifiably be present in a vast voidstation warehouse. The question is, of course, the cost. Litmoss is unwilling to put herself at risk without some payment in return. Making the arrangements requires a Challenging (+0) Opposed Commerce Test against Litmoss’s Commerce Skill of 35. The Game Master should apply modifiers to the difficulty based upon what goods are offered to the representative as well as the calibre of and attitudes involved in the roleplaying of the scene. As long as the characters achieve at least one Degree of Success, they get what they desire. With one or two Degrees of Failure, the representative must substitute a comparable, but less desirable good. With three or more Degrees of Failure, she initially agrees but later reports their intentions to Cardinal Heilgrave (the specific consequences of which are left to the Game Master’s discretion).
 
-11
-
 <!-- page 12 -->
 
 ## Exploration
@@ -428,8 +408,6 @@ Search as obvious Skills, although cases could be made
 for using Logic or even Tech-Use), or he can have
 
 them uncover it narratively.
-
-12
 
 ## MUTANT SQUATTERS
 
@@ -477,8 +455,6 @@ The four statues are, of course, Necron Warriors (see page 19) that come to life
 
 Once the Scarabs and Warriors are dead, the Explorers might decide to press on into the tomb, or they could attempt to turn back. Unfortunately, the way out is sealed by a cavein. They can attempt to dig, but this will take hours, if not days. Or they can press onward to find a way out.
 
-13
-
 <!-- page 14 -->
 
 ## Escape
@@ -508,8 +484,6 @@ Maze a Taxing (6 Degrees of
 Success required) Exploration
 
 Challenge. The primary Skills
-
-14
 
 for this challenge should be Logic, Navigation, Tech-Use (if the Explorers have an auspex or other scanning device), and Forbidden Lore (Xenos). The GM can allow other Skills if the players come up with a good reason to justify using them but can impose a –10 or –20 penalty on these substitutes.
 
@@ -565,8 +539,6 @@ Once most of the Explorers are across, however, they hear the unmistakable rustl
 
 Anyone on the bridge must make an Ordinary (+10) Acrobatics Test to get over to the far side quickly, and everyone must make a Routine (+20) Concealment Test to hide amongst a series of discharge pylons on the far side. As long as there are more total Degrees of Success in the group than Degrees of Failures, the group manages to hide successfully (the more agile members pulling their clumsy fellows into concealment) just before millions of Scarabs erupt out of the chasm, whir past the Explorers, and then disappear back into the chasm above. If they get more Degrees of Failure than Degrees of Success, a swarm breaks off from the main pack and attacks them.
 
-15
-
 <!-- page 16 -->
 
 ## THE PRIZE
@@ -580,8 +552,6 @@ This Necron is a Cryptek, a Necron craftsperson capable of fiendish genius and i
 The gem is obviously worth incredible amounts of wealth. If the Explorers decide to go for it, anyone with Forbidden Lore (Xenos) or Logic automatically knows that this individual, as frail as it appears, might be protected by some larger power, and it might be best to take it by surprise. Any attempts to sneak up on the Cryptek should be Opposed by the Cryptek’s Awareness.
 
 If the Explorers manage to surprise the Cryptek, they must kill it before its Turn. During its first Turn, as a Free Action it activates the Tomb Stalker behind it and then lashes out at the Explorers with all its fury.
-
-16
 
 #### Cryptek
 
@@ -635,8 +605,6 @@ You scramble onto your lander, just as the Tomb Stalker erupts out of the ground
 
 Of course, such a strike is certain to draw an immediate inquiry from the planetary government, possibly directly involving Cardinal Heilgrave. How the characters respond to this contact could frame their long-term relations with Solace— as well as their overall potential for profit. In the end, the tomb could be utterly destroyed by their orbital bombardment, or this attack might awaken additional defenders, drawing the ire of a much larger force of Necrons against Solace’s human inhabitants. The GM could use this as the seed for a much larger adventure beyond the scope of this initial endeavour.
 
-17
-
 <!-- page 18 -->
 
 ## Wrap up
@@ -656,8 +624,6 @@ Explorers who successfully uncovered the Necron tomb and lived to tell about it 
 The GM should award the Explorers Experience Points (xp) based on their efforts and actions. The GM should feel free to reward the players with additional xp for actions done outside the adventure’s framework. These rewards are explained more completely in the Rogue Trader Core Rulebook.
 
 • Secured quick and premium access to one of the voidstations for offloading their cargo: 50 xp • Successfully negotiated an early appointment with Cardinal Heilgrave: 25 xp • Identified valuable goods that they can sell elsewhere for profit: 50 xp • Found the site of the xenos cache without drawing the attention of the local authorities: 25 xp • Survived the encounter with xenos: 200 xp • Alerted the local authorities about the danger that the cache represents: 50 xp
-
-18
 
 ## SPECIAL REWARDS
 
@@ -701,8 +667,6 @@ Necron Warriors are implacable and utterly deadly. They march forward toward the
 
 Movement: 3/6/9/18 Wounds: 20 Armour: Machine Trait (All 6) Total TB: 6 Skills: Intimidate (S) +10, Logic (Int) +20, Tech-Use (Int) +20. Talents: Crack Shot. Traits: Machine (6), Regeneration, Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Weapons: Gauss Flayer (Basic; 100m; 1d10+6 E; Pen 3; S/2/–; Clip —; Reload —; Gauss), Weapon Blade (Melee; 1d10+6 R; Pen 2; Unwieldy).
 
-19
-
 <!-- page 20 -->
 
 #### New Traits and Weapon Qualities
@@ -724,8 +688,6 @@ A massive guardian construct designed to obliterate any intruders who pass upon 
 (12) (12) 55 30 60 60 55 30 30 30 05
 
 Movement: 4/8/16/32 Wounds: 90 Armour: Machine Trait (All 8) Total TB: 12 Skills: Logic (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Gunslinger, Independent Targeting, Lightning Attack, Swift Attack, Two-Weapon Wielder (Ballistic, Melee). Traits: A Thousand Legs†, Crawler, Dark-sight, Fear (3), Machine (8), Multi- Target Protocols††, Phase Tunnelling†††, Size (Enormous), Regeneration (5), Sturdy, Unnatural Senses (15), Unnatural Strength (x2), Unnatural Toughness (x2).
-
-20
 
 Weapons: Brutal Blades (Melee; 2d10+12 R; Pen 12), Crushing Legs (Melee; 1d10+12 I; Pen 6), Two Gauss Flayers (Basic; 100m; 1d10+8 E; Pen 3; S/2/–; Clip —; Reload —; Gauss). †A Thousand Legs: As a Half Action, a Tomb Stalker may make a Challenging (+0) Weapon Skill Test to inflict a single hit against each foe in melee range using its Crushing Legs. ††Multi-Target Protocols: The Tomb Stalker can use both Gauss Flayers with its Two-Weapon Wielder (Ballistic) Talent as if they were Pistol weapons. †††Phase Tunnelling: Tomb Stalkers can move through solid, inert (inanimate) matter at their regular speed, burrowing
 
@@ -819,8 +781,6 @@ Starting_________________ Current_ ________________ Misfortunes_ _____________ _
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
-21
-
 <!-- page 22 -->
 
 Movement
@@ -878,10 +838,6 @@ Lifting Lift Carry Push
 Fate Points
 
 Total Current
-
-3
-
-22
 
 Agility (Ag)
 
@@ -1135,8 +1091,6 @@ Fate Points
 
 Total Current
 
-4
-
 Intelligence (Int)
 
 Perception (Per)
@@ -1313,8 +1267,6 @@ Starting_________________ Current_ ________________ Misfortunes_ _____________ _
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
-25
-
 <!-- page 26 -->
 
 Movement
@@ -1372,10 +1324,6 @@ Lifting Lift Carry Push
 Fate Points
 
 Total Current
-
-3
-
-26
 
 Intelligence (Int)
 
@@ -1615,8 +1563,6 @@ Fate Points
 
 Total Current
 
-4
-
 Intelligence (Int)
 
 Perception (Per)
@@ -1855,8 +1801,6 @@ Fate Points
 
 Total Current
 
-4
-
 Intelligence (Int)
 
 Perception (Per)
@@ -2094,8 +2038,6 @@ Lifting Lift Carry Push
 Fate Points
 
 Total Current
-
-3
 
 Intelligence (Int)
 

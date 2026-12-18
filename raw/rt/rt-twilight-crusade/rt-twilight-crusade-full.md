@@ -111,8 +111,6 @@ units and unit insignia, characters, products and illustrations from the Warhamm
 
 under license to Fantasy Flight Publishing, Inc. Fantasy Flight Games and the Fantasy Flight Games logo are registered trademarks of Fantasy Flight Publishing, Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 Product Code: PRT16
 
 For more information about the Rogue Trader line, free downloads, answers
@@ -128,8 +126,6 @@ to rule queries, or just to pass on greetings, visit us online at
 Introduction
 
 #### Chapter III: A Dynasty Falls
-
-3
 
 <!-- page 4 -->
 
@@ -164,8 +160,6 @@ In addition, this adventure gives GMs the perfect opportunity to incorporate the
 Character Guide, as the warriors of that xenos
 
 race are featured extensively throughout.
-
-4
 
 ## CHAPTER I: INTO ENDLESS NIGHT
 
@@ -219,8 +213,6 @@ Chapter I of Twilight Crusade thrusts a new Endeavour upon the Explorers without
 
 The Inquisitor had pressed the Valorous Charge into his service while within the Jericho Reach, pursuing the agents
 
-6
-
 of a renegade Rogue Trader named Vir Modren. While in the Jericho Reach, the Rogue Trader’s servants encountered the xenos species known as the Tau and, along with a considerable amount of dangerous xenos technology, they absconded with a member of the Tau’s leader caste, an Ethereal. This would be dangerous enough for any individual to possess, but Inquisitor Silberthorne knows Modren to be a traitor to humanity in the worst sense, having aligned himself with the Ruinous Powers for his own personal gain. Silberthorne’s aim is to locate the outcast Rogue Trader’s hidden realm, which he knows to be somewhere beyond the charted regions of the Koronus Expanse, and to stop him from unlocking the Tau’s secrets. Silberthorne fears that should Modren gain insight into the technology of the Tau or the mysterious Ethereals who control that xenos race, it could pose a dire threat to the future of Mankind. For even if Modren is content to remain in his private empire amongst the far stars of the galaxy, the forces of the Archenemy of Mankind are already working through him. If not Modren himself, then another scion of Chaos will surely use this potent knowledge against the Imperium.
 
 Silberthorne is a circumspect individual, and shares information about his mission and true objectives only as necessary (see the Roleplaying Inquisitor Silberthorne sidebar on page 8). He does whatever it takes to gain the aid of the Explorers, for without the Valorous Charge, he needs their assistance to reach Vir Modren’s realm. After striking whatever bargain is necessary, the Explorers provide aid and transport for Silberthorne and his Tau allies (see More than Mere Coin on page 17 for more guidance on narrative motives Silberthorne might offer). It is only with the strange technology of the Tau that the Explorers can hope to find the distant and hidden realm of Vir Modren. As they journey beyond even the scantly charted reaches of the Koronus Expanse, the Explorers encounter a number of dangers that threaten to end their mission. Some of these take the form of individuals in service to the outcast Rogue Trader himself. For more information on Silberthorne, see his profile in the NPC Appendix on page 90.
@@ -241,8 +233,6 @@ Years passed and Modren’s fleet did not return, although several wrecked hulks
 
 For more information on Modren’s realm, see page 29; for details on the wicked Rogue Trader himself and his personal history, see his profile in the NPC Appendix on page 94.
 
-7
-
 <!-- page 8 -->
 
 ## Distress Call
@@ -256,8 +246,6 @@ wilight Crusade begins with the Explorers unexpectedly encountering Silberthorne
 #### GM Guidance: Roleplaying Inquisitor Silberthorne
 
 Silberthorne is an enigmatic figure, and the GM should attempt to reinforce this through his portrayal of the Inquisitor. One key thing to keep in mind is that Silberthorne does not broadcast his status as an Inquisitor; to do so would not be in keeping with his philosophy and preferred method of operation. Silberthorne prefers to act with subtlety, often performing his operations entirely through his agents and Acolytes, without ever becoming personally involved. Silberthorne presents an air of wisdom and authority, speaking softly but with certainty. He speaks only as necessary, taking care not to waste any words, and is as likely to answer a question with a raised eyebrow as a verbal response. In his interactions with the Explorers, Silberthorne does not reveal any information before he deems it necessary, providing the Explorers with only the bare minimum knowledge they need to fulfil their roles in his mission. This means that the rate at which Silberthorne reveals information depends on the Explorers; if they ask more questions or refuse to cooperate without knowing more, Silberthorne reveals more than he otherwise would.
-
-8
 
 ## A CALL TO ADVENTURE
 
@@ -299,8 +287,6 @@ Assuming the Explorers do nothing, the following sequence of events plays out ov
 
 • First Strategic Round: The Valorous Charge is struck dead-on by the macrocannons of one of the raiders, and suffers an Internal Damage Critical Hit result. • Second Strategic Round: The Valorous Charge suffers no substantial damage this round, as its void shields absorb incoming fire. • Third Strategic Round: The Valorous Charge suffers another volley from its attackers’ macrocannons. The damage is severe, and the vessel is now Crippled. • Fourth Strategic Round: The Valorous Charge suffers a Decapitation Critical Hit result. Captain Hesteron is slain almost instantly, but Silberthorne and his Acolytes withdraw from the bridge just prior to the deadly hit. If the Explorers are in vox contact with the Valorous Charge when this occurs, they hear the horrific sounds of shearing metal and exploding terminals, and the screams of the bridge crew, as Captain Hesteron is cut off mid-sentence. • Fifth Strategic Round: The Valorous Charge is caught between the guns of two of the raiders and its void shields are overpowered. In a cascade of explosions, the Valorous Charge is all but destroyed. It counts as suffering a Catastrophic Damage Critical Hit result, leaving it as a smouldering hulk. Fortunately, its plasma drives or Warp engine do not detonate.
 
-9
-
 <!-- page 10 -->
 
 If the Explorers involve themselves in the battle, they have the potential to offset the damage to the Valorous Charge and potentially save it. By damaging enemy vessels or absorbing firepower that otherwise would have struck the Valorous Charge, the Explorers can buy additional time for the Navy ship. Each time the Explorers’ vessel destroys one of the raiders, or suffers a Critical Hit, or loses Structural Integrity, it delays the next effect on the Valorous Charge by one Strategic Round. For instance, without interference, a raider’s attack destroyed the bridge of the Valorous Charge on the fourth Strategic Round after the Explorers arrive. If the Explorers’ vessel suffers a Critical Hit during the third Strategic Round, the Valorous Charge does not suffer any ill effects during the fourth round, but loses its bridge in the fifth round, unless the Explorers inflict or suffer additional damage before that time (then it is not destroyed until the sixth round).
@@ -308,8 +294,6 @@ If the Explorers involve themselves in the battle, they have the potential to of
 During the battle, the Explorers can, of course, communicate via the vox with Captain Hesteron and/or Silberthorne, discussing tactics and generally benefitting from their alliance and cooperation. At the GM’s discretion, particularly clever plans might also prolong the Valorous Charge’s life, in the same way as the Explorers’ vessel suffering or inflicting damage.
 
 The raiders are under orders to destroy the Valorous Charge, not the Explorers’ vessel, and consequently focus their attacks on the Valorous Charge unless the Explorers prove themselves a significant threat. If the Explorers damage or destroy one of the raiders, the remaining renegade vessels respond appropriately. If the Valorous Charge is significantly damaged, the raiders might turn their attention fully to the Explorers’
-
-10
 
 vessel, intending to finish off the crippled Navy cruiser after dealing with the immediate threat the Explorers pose. If the Valorous Charge still poses a threat, the raiders might continue to focus fire on it, hoping to neutralise one target as quickly as possible, rather than split their fire. If the Explorers destroy at least one of the raiders and it becomes obvious that they will lose the battle, the remaining renegades attempt to flee.
 
@@ -334,8 +318,6 @@ In terms of opposition, use the Renegade profile on page 373 of the Rogue Trader
 defeat double their number in renegades, although the GM should increase this number for particularly combatcapable groups or if the average Rank of the Explorers is 4 or higher. In addition to those the Explorers must deal with personally are a number of renegades roughly equal to the number of NPCs assisting the Explorers. Rather than rolling attacks and damage for each friendly and enemy NPC, which would bog down the game unnecessarily, the GM should simply narrate the combat occurring around them as the Explorers cut down the enemies attacking them personally. Unless some exceptional circumstances dictate otherwise, the friendly NPCs should defeat those opposing them, while suffering casualties of approximately half their number. If the supporting NPCs include Tau Fire Warriors or Crisis Suits, they should do significantly better, as the Tau’s advanced weaponry scythes down the poorly armoured renegades.
 
 If the GM chooses to have the Explorers fight aboard the ship as a major component of the ongoing battle, he can throw several waves of renegades at them. These could occur in a single locale that the Explorers are attempting to hold, or in several areas as the Explorers fight to cleanse the ship. If handling the void battle between the ships narratively, the Explorers should face three waves of renegades, with a renegade officer leading the final wave (use the Void Pirate Captain profile on page 373 of the Rogue Trader Core Rulebook).
-
-11
 
 <!-- page 12 -->
 
@@ -362,8 +344,6 @@ also explains at this time that the Valorous Charge was
 escorting him to his destination and that with the
 
 damage it suffered in battle, he now requires the
-
-12
 
 Explorers to do so. Silberthorne is adamant that further details must be discussed in person. If the Explorers prove resistant or overly inquisitive, Silberthorne states that he needs their assistance in dealing with a traitor to the Imperium, and that the rewards will be great.
 
@@ -395,8 +375,6 @@ For their part, the Tau hold no particular resentment or enmity toward the Explo
 
 For more information on introducing the Tau to the Explorers, see Meeting Silberthorne, on page 16.
 
-13
-
 <!-- page 14 -->
 
 ## KEY DRAMATIS PERSONAE
@@ -406,8 +384,6 @@ The following NPCs play an important role in this part of Chapter I.
 #### Silberthorne
 
 At this stage in the adventure, the man known as Silberthorne takes every measure to avoid revealing his identity as an Inquisitor, doing so only if it becomes necessary to ensure the success of his mission. Silberthorne is cordial in his interactions with the Explorers, seeing them as a potential boon to his mission (and a necessity, once the Valorous Charge sustains extensive damage). However, Silberthorne is as cautious as he is pragmatic, and attempts to gain the measure of the Explorers prior to entrusting them with the success of his mission. To this end he observes their behaviour, from how they respond to his cryptic promises to how they deal with the renegade ships. Although it adds difficulty to his efforts to remain circumspect, Silberthorne grudgingly admires Explorers who question his role aboard a Navy ship or other incongruous aspects of the situation. Such lateral thinking and questioning, while seen as dangerous throughout the Imperium at large, is exactly what Silberthorne anticipates needing once within Modren’s realm.
-
-14
 
 #### GM Guidance: Silberthorne’s Identity
 
@@ -461,8 +437,6 @@ As to the most prominent aliens aboard the vessel (humans, obviously), Ja’Vra 
 
 Note also that this is a good opportunity to introduce any Tau Explorers, if any of the players wish to use the rules for Tau Explorers presented in the Tau Character Supplement and the GM allows it. Tau Explorers might share some of their Shas’o’s sentiments regarding aliens (such as Orks, Kroot, Eldar, and humans) or might be more open-minded (and some might say naïve) than their Commander, as their players see fit.
 
-15
-
 <!-- page 16 -->
 
 ## MEETING SILBERTHORNE
@@ -472,8 +446,6 @@ If the Explorers have not already met Silberthorne during the battle on board th
 Many Inquisitors surround themselves with trusted servants and operatives. Silberthorne is no exception, though he keeps his warrior band small, in fitting with his preference for discrete, covert work. When the Explorers meet Silberthorne, he is accompanied by two retainers with the appearance of a bodyguard and an aged scribe, respectively. The first, a man named Diamnas Char, does indeed fulfil the role of bodyguard, although he is much more besides. Char cuts an imposing figure—tall, broadshouldered, and heavily muscled, with his hair cropped close in a military cut. Silberthorne’s other agent, Gulette Anhd, also includes the protection of her master amongst her duties, although she accomplishes this in a more esoteric fashion. Anhd’s scholarly, even frail, appearance belies her abilities as a powerful psyker. Both acolytes stay close to Silberthorne at all times, unless he finds reason to dismiss them. While they respect their master’s wishes, the fiercely loyal pair are never happy about leaving the Inquisitor unprotected. The profiles for Diamnas Char and Gulette Anhd can be found on pages 104 and 105, respectively.
 
 Assuming the Explorers have not already encountered the Tau, the GM must decide whether Shas’o Ja’vra and her bodyguards accompany Silberthorne, or if he summons them after first meeting with the Explorers alone. If the Explorers have shown a tendency in the past to be suspicious or hostile toward xenos (as all good Imperial citizens are taught), it might keep things running smoothly if Silberthorne introduces the idea before presenting the Tau in the flesh. If the Explorers have a reputation either way in regards to tolerating xenos, Silberthorne is likely to be aware of it, and act accordingly. If the Explorers include any xenos amongst their number or in their employ, this also leads Silberthorne to introduce the Tau sooner, rather than later. If the Explorers have not made a reputation for their treatment of aliens, Silberthorne bases his decision instead on the relationship he has thus far forged with the Explorers. If the Explorers have shown a willingness to follow Silberthorne’s lead with minimal questioning, he has the Shas’o accompany him, whereas if the dealings have been more strained, he holds back on introducing the Tau until he has gotten the Explorers accustomed to the concept.
-
-16
 
 Once introductions are complete, Silberthorne explains the basic details of his proposition for the Explorers. Read aloud or paraphrase the following:
 
@@ -505,8 +477,6 @@ When personalising motivations, one place to start is with the Origin Path. Any 
 
 Of course, if the Explorers’ group already includes a Tau Explorer, for this character, rescuing Ethereal Aun’Roh should be more than enough reward in itself. Still, Tau are not utterly without ambition, and any Fire Warrior involved in the rescue of an Ethereal could expect accolades and promotions in addition to the satisfaction of serving the Greater Good.
 
-17
-
 <!-- page 18 -->
 
 #### The Jericho Reach
@@ -526,8 +496,6 @@ Should the Explorers question the Tau’s motivations for assisting Silberthorne
 depending on how well the Explorers and Tau
 
 are getting on, explains that the Tau seek to
-
-18
 
 reclaim an object that Modren’s servants stole from them. This is not entirely true, however. While Modren’s agents did steal numerous items of Tau technology, the motivation for the Cadre to travel so far and risk so much is to rescue a kidnapped Ethereal, one of the mysterious leader caste that steers the Tau Empire and which all other Tau follow unquestioningly. If any of the players express scepticism, or if the GM wishes to increase the tension between the parties, relevant Explorers can attempt an Opposed Scrutiny Test against either Silberthorne or Ja’Vra’s Deceive Skill. If the Explorer wins the Opposed Test, he detects that the other is not being completely forthright about the Tau’s motivation.
 
@@ -569,8 +537,6 @@ Gulette Anhd presents herself as Silberthorne’s scribe, her true abilities con
 
 Shas’o Ja’Vra is an experienced commander of the Tau Fire Caste, having led numerous missions in the area of space known to the Imperium as the Jericho Reach. In Ja’Vra’s mind, this mission to rescue Aun’Roh represents a chance to redeem herself for a recent failure, a defeat at the hands of a Deathwatch Kill-Team. So determined is she to rescue the Ethereal and return triumphant with him to the Jericho Reach that she is willing not only to work with humans, but to tolerate, albeit grudgingly, Silberthorne’s shadow games. As a warrior, Ja’Vra prefers a more direct approach, to encounter her enemies on the battlefield according to the Fire Caste’s doctrines of war. Being in the position of passenger aboard the human vessels makes her quite uneasy. If anything, leaving the regimented Navy vessel for the ship of a Rogue Trader (a concept which, admittedly, she only partially understands) deepens her discomfort.
 
-19
-
 <!-- page 20 -->
 
 ## Into Uncharted
@@ -584,8 +550,6 @@ Shas’o Ja’Vra is an experienced commander of the Tau Fire Caste, having led 
 aving accepted Silberthorne’s offer and met their new Tau allies, the Explorers must set off on a long and dangerous journey through uncharted territory to reach Modren’s domain beyond the Koronus Expanse. Without any charts to guide them or clues as to its location, other than that it lies to the galactic South of the Koronus Expanse, the Explorers must rely on the guidance of the Tau. Even for Explorers with a tolerance of xenos, trusting aliens they have just met to guide them in such a way is likely to be an uncomfortable idea. Potentially compounding this unease is the fact that the Tau are either unwilling or unable to explain how they know the location of Modren’s realm. Silberthorne eases any doubts the Explorers might have with a reminder that the Tau are their only way of finding Modren’s domain—though this might be slim comfort.
 
 With the Tau’s guidance, the Explorers begin the journey to Modren’s realm. The distance is considerable, and there is no stable Warp route available to them. Making matters even more complicated is the fact that the Explorers must exit the Warp frequently in order to allow the Tau to observe the ship’s position in realspace and confirm they are on the right course, or make adjustments, as necessary. The process can be lengthy, leaving the Explorers waiting. Fortunately, or not, depending on the Explorer’s view, several of these stopovers find them in the vicinity of either a potential hazard or potential source of profit. The GM can use these encounters in any order, as well as take the opportunity to drop in encounters of his own devising.
-
-20
 
 ## NAVIGATING THE UNCHARTED
 
@@ -619,8 +583,6 @@ The Hippomanes is a Carrack-class transport ship that spent the last few years f
 
 Seasoned Explorers look for danger everywhere, and might suspect that the derelict Hippomanes is intended as a lure for unwary victims, left by whomever raided the vessel to begin with. Although the encounter is not written with that assumption, GMs can easily combine this encounter with Orthos Korrell’s ambush (see Reavers, on page 25), creating just such a trap. Some GMs might prefer to wait and see if their players suspect a trap, and either reward their cautious thinking, or undermine their expectations, accordingly.
 
-21
-
 <!-- page 22 -->
 
 #### Exploring the Hippomanes
@@ -636,8 +598,6 @@ The primary points of interest when exploring the Hippomanes, and likely the fir
 The bridge of the Hippomanes spreads out before a tall command throne, with a domed ceiling rising to a height often metres. Many of the cogitator terminal screens are cracked or shattered, and torn or cut cranial cables dangle from numerous crew stations. Other signs of violence include las-burns and bullet impacts on surfaces, and a particularly troubling dried blood stain on the backrest of the command throne.
 
 While exploring the bridge of the Hippomanes, the Explorers should have the opportunity to find evidence of Vir Modren’s involvement, for the raiders responsible are indeed allies of the apostate Rogue Trader. An Ordinary (+10) Search Test reveals a discarded, damaged lasgun marked with a noble crest. A Challenging (+0) Scholastic Lore (Heraldry or Rogue Traders) identifies the crest as that of the Modren Dynasty.
-
-22
 
 The Explorers can find some information about the Hippomanes here, but only after restoring power to the bridge systems, which can only be done from the enginarium. However, should they do so, the Explorers can access the cogitator terminals on the bridge. The data suffered damage because the systems lost power abruptly, without performance of the proper rites and rituals. However, the Explorers can discover the ship’s identity, its departure point, and intended destination. These details are left to the GM, so that he can connect the ship to a location with some significance for the Explorers, be it one of their own colonies, or a world claimed by an ally or enemy.
 
@@ -665,8 +625,6 @@ While the raiders inflicted significant damage to the engines when they ransacke
 
 of its original power. However, with the plasma engines having suffered such damage and missing numerous components, activating them could be extremely dangerous. Stoking life into the plasma furnaces requires a character to achieve three Degrees of Success on an extended Very Hard (–30) Tech-Use Test, and takes at least one hour. Awakening the plasma engines without assistance is all but impossible, as numerous subsidiary systems must initialise at key times, some simultaneously. If the character does not have assistants whom he can direct, the difficulty of the Test increases to Punishing (–50) and takes a minimum of six hours. If successful, the character can restore minimum power to the enginarium and one additional component or area of the ship, such as the bridge, cargo bays, or the corridor of a particular section of a deck. If the character fails the Test by one Degree of Failure, the engines suffer additional damage, and must receive extensive repairs to have any hope of functioning again. If the character fails the test by four or more Degrees of Failure, the weakened containment systems fail, explosively venting plasma throughout the enginarium and, if bulkheads are unsealed, into the surrounding area. In this incidence, all characters in the enginarium suffer 3d10 Energy Damage, ignoring Armour. Characters can attempt a Hard (–20) Dodge Test to shield themselves behind a cogitator bank, inside an alcove, or behind some other form of cover, reducing the Damage to 1d10.
 
-23
-
 <!-- page 24 -->
 
 ## ANCIENT WEAPONS
@@ -678,8 +636,6 @@ After the Explorers emerge from the Warp, they find themselves dangerously close
 Drifting ominously in the void ahead of your vessel, a field of debris fills the vista-port. Glittering shards of metal and ruined hulks of voidcraft point to some battle or calamity in the distant past. The debris field stretches over hundreds of kilometres, and while it is impossible to say what lies further within it, from the visible wreckage, it is clear that the ships are of xenos origin. Who the builders were, you cannot say.
 
 The promise of salvaging xenos technology might be enough in itself to lure the Explorers into the debris field; however, upon further observation, they have no choice, as it surrounds their vessel on all sides. Further, due to the visual obstruction of the debris field, the Tau are unable to determine the ship’s current position and the route to Modren’s realm. Without this information, and with the ship beyond the light of the Astronomican, attempting to reenter the Warp would be reckless—without knowing their location, they risk ending up dangerously off course. While it is possible to enter the Warp for a brief period in order to clear the debris field, Warp travel is always dangerous, and doing so could be more hazardous than simply traversing the debris field. Additionally, in uncharted regions, even the briefest of time in the Warp could carry the ship vast distances; to do so without a sense of direction could leave the Explorers hopelessly lost. As such, simply attempting to move through the field to a better vantage point is most likely the safest option. This should be apparent to the Explorers, and the GM should feel free to explain the relative dangers of Warp entry as opposed to moving through the debris field. Of course, this assumes the Explorers are unaware of the mines lurking within the region.
-
-24
 
 #### Composition of the Field
 
@@ -715,8 +671,6 @@ If the Kroot are following specific orders from Modren to hunt down those respon
 
 In an attack, the Kroot Warsphere attempts to close with the Explorers’ vessel while unleashing as much firepower as it can before initiating a boarding action. As powerful as the Kroot Warsphere is, the Kindred’s strengths lie in closequarters combat, and so they attempt to end ship battles with a brutal and overwhelming boarding action.
 
-25
-
 <!-- page 26 -->
 
 #### The Greater Good
@@ -726,8 +680,6 @@ While the Kroot are seemingly inseparable from their mercenary ways, there is a 
 How quickly the Kroot become aware of the Tau presence depends on how much the Explorers allow the Tau’s involvement in the affairs of running the ship. Particularly if the Explorers’ crew are made uneasy by xenos, Shas’o Ja’Vra is understanding of requests for the Tau to stay clear of the bridge. Even in this case, she desires to be kept aware of the vessel’s progress, and of any potentially dangerous circumstances that might arise. If the Explorers choose not to respect her wishes, though, the Shas’o is limited in her responses. Silberthorne acts, as he often does, as a peacekeeper and intermediary between the Explorers and Shas’o Ja’Vra, if necessary. For his own part, Silberthorne likewise prefers to remain informed of all important happenings related to the ship’s journey; it is, after all, his mission. If the Explorers take efforts of any kind to exclude Silberthorne, however, he responds with characteristic subtlety. Rather than try to force the Explorers to accommodate him, if they do not meet his requests, Silberthorne draws on the expertise of Diamnas Char to obtain intelligence through more covert means, such as recruiting spies from amongst the Explorers’ crew—whether the crew members realise their new job or not.
 
 Background information and the game profile for Shaper T’naak can be found on page 106.
-
-26
 
 ## EXODUS
 
@@ -759,8 +711,6 @@ longer than necessary, and insists in departing as soon as the Pious Servant’s
 
 If the Explorers have not already dealt with Orthos Korrell’s renegades, the GM might wish to have them arrive and attack as the Explorers are meeting the refugees. After learning of the refugees’ flight from his domain, Modren sent word via Warp-witch to Korell, tasking the Chaos reaver with ensuring that the expatriates never return to the Imperium, or even to its outposts in the Koronus Expanse. Modren gave his blessing for Korell to deal with the “traitors” however he sees fit.
 
-27
-
 <!-- page 28 -->
 
 ## KEY DRAMATIS PERSONAE
@@ -774,8 +724,6 @@ As Shaper, T’naak puts the needs of his kindred above all others. T’naak has
 #### Alistar Merinel
 
 Lord Alistar Merinel is the de facto leader of the refugees fleeing Modren’s domain aboard the Pious Servant. Merinel was once, many years ago, a promising scion of his family amongst the nobility of Landunder in the Calixis Sector.
-
-28
 
 Ambition and impatience drove a wedge between the young Alistar and his house, forcing him to undertake a period of travelling across the sector, before he was eventually seduced by Vir Modren’s promises of power and freedom in a new land beyond the bounds of the Imperium. In recent years, Merinel became disgusted and horrified as he began to learn more and more of the depths of Modren’s heresy, eventually banding together with like-minded individuals and resolving to flee, hoping that the Imperium would accept its wayward children upon their return.
 
@@ -811,8 +759,6 @@ Depending on whether the Explorers have a plan ready and intend to announce thei
 
 Ultimately, Silberthorne wishes to infiltrate Modren’s realm peaceably in order to accomplish his mission objectives. The forces under Modren’s command far surpass those available to the Explorers. Consequently, it is unlikely that the Explorers engage in combat with the patrol ship, as doing so would jeopardise this plan. However, if the Explorers are unable to evade or deceive the patrol, they might decide the best plan is to destroy it before it can warn Modren’s other forces as to their presence or intentions.
 
-29
-
 <!-- page 30 -->
 
 ## REWARDS
@@ -820,8 +766,6 @@ Ultimately, Silberthorne wishes to infiltrate Modren’s realm peaceably in orde
 The Explorers receive the following rewards depending on the outcomes of their actions and decisions throughout this chapter:
 
 • 150 Achievement Points for rescuing Silberthorne and the Tau Cadre. • 250 Achievement Points for preventing the destruction of the Valorous Charge. • 100 Achievement Points for salvaging the wreckage of the Valorous Charge. • 200 Achievement Points for successfully navigating the way to Modren’s realm. • 100 Achievement Points for each encounter completed on the way to Modren’s realm (Derelict, Eaters of the Dead, Reavers, etc.). • 100 Achievement Points for successfully passing through the Sensoria Network and reaching Modren’s Realm.
-
-30
 
 #### Experience
 
@@ -851,8 +795,6 @@ the spire nobility of Scintilla I
 
 n the second chapter of Twilight Crusade, the Explorers enter the star system that the heretical Rogue Trader Vir Modren has claimed as his sovereign domain. In order to accomplish their mission of dealing with Modren and retrieving the Tau Ethereal, the Explorers must present themselves as wouldbe vassals and win their way into Modren’s good graces, to ensure both the opportunity to end the heretic’s life and to determine the location of the Ethereal. In order to accomplish this feat, they must navigate the political stage of Modren’s realm, jockeying for position alongside heretics, renegades, and xenos simply to gain a personal audience with the self-proclaimed lord. The Explorers must deal with the most dangerous threats to themselves and their success, in the form of Modren’s most trusted and powerful retainers. To do so, they must dispatch these rivals or else turn them against Modren, winning them to the Explorers’ cause.
 
-32
-
 ## GM’S BRIEFING AND CHAPTER SYNOPSIS
 
 Modren’s self-styled domain functions on a feudal system, with myriad vassals, retainers, and lesser “lords” sworn to his service. While the Modren Dynasty itself commanded considerable resources, as one would expect of a Rogue Trader Dynasty, colonising an entire system in the wildest reaches of wilderness space requires resources, manpower, and defences beyond even those considerable means. Consequently, Modren expands his resources primarily through the acquisition of new vassals, who put their own resources at Modren’s disposal, either directly or indirectly. These range from outcast nobles from the Calixis Sector who arrive with nothing more than a purse of coins, nearly valueless so far from the law of the Imperium, up to mighty pirate kings and alien warlords, commanding entire armies and flotillas of powerful voidcraft. It is these latter with whom the Explorers must primarily concern themselves, as these powerful individuals have the means to bring the Explorers’ plans, and ship, crashing down. Together, these powerful servants and allies of Modren command overwhelming force that the Explorers cannot hope to overcome; only by defeating them individually, or turning them against Modren, can the Explorers complete their task.
@@ -872,8 +814,6 @@ Freebooter Kaptin Gargoff ‘Eadbreaka: The Freebooter Kaptin Gargoff ‘Eadbrea
 Eldar Corsair Alasiel Belanir: The Eldar corsair captain known as Alasiel Belanir is certainly the least loyal of Modren’s allies, as he exhibits barely concealed contempt for the outcast Rogue Trader. Belanir’s sole motivation for aiding Modren is the return of a number of spirit stones in the Rogue Trader’s possession, which he is slowly ransoming back to the Eldar captain in exchange for his services. Belanir despises and distrusts all humans, so that despite his hatred for Modren, dealing with him is a considerable challenge in itself.
 
 Further complicating matters is the involvement of the fanatically puritanical Inquisitor Jyrano Kaison, who has pursued Silberthorne from beyond the Expanse in order to deliver his vision of justice. Kaison represents a dangerous enemy with the potential to completely destabilise all of the Explorers’, and Silberthorne’s, efforts. As such, the GM should consider his inclusion optional, and might choose to delay his introduction until Chapter III.
-
-33
 
 <!-- page 34 -->
 
@@ -904,8 +844,6 @@ slaves toil doing everything from staffing the kitchens
 of Modren’s palace-fortress to extracting resources
 
 from the inhospitable worlds of his domain.
-
-34
 
 ## THE WORLDS OF MODREN’S REALM
 
@@ -951,8 +889,6 @@ Expansive oceans and forests of petrified wood dominate the surface of the world
 
 A frozen ball of rock on the very outskirts of the system, tentative probing has thus far found little of interest on Pylar. Due to its frozen surface and near-lack of atmosphere, harvesting the moderate mineral resources has thus far proven more difficult than to be worthwhile for Modren. With no prying eyes to monitor his activity, the Eldar corsair captain Alasiel Belanir has found Pylar and its three small moons to be an ideal location to conceal his ship, the Shadow’s Edge, remaining at comfortable distance from Modren’s seat of power on Scathe.
 
-35
-
 <!-- page 36 -->
 
 ## The Den of
@@ -970,8 +906,6 @@ aving followed the Tau’s route for many weeks or months, the Explorers finally
 If the Explorers encountered a patrol prior to defining their plan, it could require some quick thinking and action to establish and maintain the ruse. Any story they provide to the patrol captain, they can expand on in order to provide a believable cover for entering Modren’s realm. If the Explorers destroyed a patrol ship, the GM should assume that the Explorers acted quickly enough to prevent the ship from reporting its findings. Modren (or his subordinates) are likely to find the timing of the ship’s destruction suspicious, which could present additional difficulty for the Explorers.
 
 Exactly how and when the Explorers become known to Modren and first encounter his forces depends largely on their own actions. Unless the Explorers act brazenly to draw attention to themselves, the GM should allow this to occur at the Explorers’ leisure. This gives the Explorers some time to finalise their plans, at least as much as is possible. However, if the Explorers seem hesitant to take the next step and make contact, Silberthorne suggests that they do so. If this is still insufficient to galvanise the Explorers to action, the GM should present an encounter with a patrol ship, just as if the Explorers were detected by the sensoria buoys (see pages 29-30). This can happen as a result of the Explorers moving in proximity to an inhabited world or the sensoria observatoria of the asteroid belt, or simply by chance.
-
-36
 
 ## SILBERTHORNE’S PLAN
 
@@ -1009,8 +943,6 @@ Expansive oceans and forests of petrified wood dominate the surface of the world
 
 A frozen ball of rock on the very outskirts of the system, tentative probing has thus far found little of interest on Pylar. Due to its frozen surface and near-lack of atmosphere, harvesting the moderate mineral resources has thus far proven more difficult than to be worthwhile for Modren. With no prying eyes to monitor his activity, the Eldar corsair captain Alasiel Belanir has found Pylar and its three small moons to be an ideal location to conceal his ship, the Shadow’s Edge, remaining at comfortable distance from Modren’s seat of power on Scathe.
 
-35
-
 <!-- page 38 -->
 
 ## GUESTS OF THE HERETIC
@@ -1032,8 +964,6 @@ respectfully informs the Explorers as to the limits
 of what and where they can travel. Most notably,
 
 only those whom Modren grants access are
-
-38
 
 #### GM Guidance: Employing Silberthorne’s Acolytes
 
@@ -1075,8 +1005,6 @@ A trusted servant of Vir Modren, tasked with vetting new arrivals and potential 
 
 When it comes time to approach the five rivals, it certainly pays off if the Explorers take time first to strategise. Of course, no plan survives contact with the enemy, but going in without a good plan risks failure or worse— exposing their plot to Modren prematurely. Fortunately, the Explorers have valuable advisors on hand in the forms of Inquisitor Silberthorne and Shas’o Ja’Vra, who are both ready to offer their often contradictory views. In addition, Silberthorne’s servant Diamnas Char is an expert in infiltration and covert operations. If the Explorers think such an approach could be advantageous, Char is available to offer his expertise, or even accompany them on such a mission. The GM can use Silberthorne and Ja’Vra to guide his players on the best path or to introduce additional challenge, as the Explorers must weigh the advice of one against the other and make their own decision. In any case, these interactions with Silberthorne and Ja’Vra should provide interesting opportunities for roleplaying, as both the shadow games the Inquisitor favours and the militaristic tactics of the xenos commander are likely outside of the Explorers’ typical methods of operation.
 
-39
-
 <!-- page 40 -->
 
 ## Trial by Flame
@@ -1102,8 +1030,6 @@ the apostate Rogue Trader
 realising the latter until it is
 
 too late.
-
-40
 
 There are five prominent rivals in Modren’s realm with whom the Explorers must concern themselves: the heretek Magos Forcyz, Fleet Mistress Sabina Alsunet, the pirate captain Makara De’Soth, the Ork Freebooter Kaptin Gargoff ‘Eadbreaka, and the Eldar Corsair Captain Alasiel Belanir. Each of these individuals commands great resources in the form of voidships and numerous subjects, from the treacherous Navy crew serving Sabina Alsunet to the thousands of barbarous Boyz following ‘Eadbreaka.
 
@@ -1197,8 +1123,6 @@ Unlike other rivals the Explorers must contend with, Forcyz is uninterested in p
 
 Forcyz is guilty of tech-heresy of the worst kind, employing the dark forces of the Warp in his pursuit of knowledge and ever-more unique and bizarre inventions. It is entirely possible that, were it not for Forcyz’s influence, Modren’s ambition and treachery might have stopped short of communing with the Ruinous Powers.
 
-41
-
 <!-- page 42 -->
 
 #### Additional Insight
@@ -1222,8 +1146,6 @@ research is of interest to Modren, it is secondary in his
 eyes to the potential of the Tau technology. For the
 
 heretek, however, it has become an obsession.
-
-42
 
 #### Encountering the Heretek
 
@@ -1251,8 +1173,6 @@ Attempts to eliminate Forcyz should be extremely difficult, and his considerable
 
 Forcyz plays an important part in the events of Chapter III, so it is important that he survives this portion of the adventure. If the Explorers do decide to attempt to kill Forcyz at this stage, it might be that he Burns one of the Fate Points provided by his Touched by the Fates Trait. In this case, the Explorers might believe Forcyz to be dead, only encountering him again one they reach Scathe. In any case, the Explorers receive the opportunity to deal with the heretek permanently in Chapter III. Further information and the NPC profile for Magos Forcyz can be found on page 95 of the NPC Appendix
 
-43
-
 <!-- page 44 -->
 
 ## MASTER OF THE FLEET
@@ -1266,8 +1186,6 @@ Alsunet commands great resources and influence within Modren’s realm, making h
 Modren’s fleet, and therefore its master, Sabina Alsunet, is based out of the orbital station above the world of Pax. The facility is heavily defended, presenting a formidable challenge for the Explorers. A frontal assault on the orbital is unlikely to succeed, due to its own defences and the numerous ships docked there at any given time. Further, such an assault is sure to provoke Modren’s wrath, marking the Explorers out as enemies prematurely.
 
 Further background information and the game profile for Sabina Alsunet can be found in the NPC Appendix, on page 97.
-
-44
 
 #### Additional Insight
 
@@ -1309,8 +1227,6 @@ Should the Explorers attempt to bring their vessel close to the Pax orbital with
 
 Once aboard the orbital, the Explorers are assigned a security detail “for their own protection.” If the Explorers hope to pursue whatever plan they have to defeat Alsunet, they must either eliminate or lose these guards. The number of armsmen in the security assignment should roughly be equal to those in the Explorer’s party. These guards are straightforward and unimaginative, and it is likely that the Explorers can evade them through some clever thinking, such as splitting the group, inviting along additional servants of their own, or any number of other ruses.
 
-45
-
 <!-- page 46 -->
 
 #### Neutralising the Threat
@@ -1322,8 +1238,6 @@ There are three likely methods for dealing with Sabina Alsunet, although the GM 
 With a frontal assault ill-advised, the Explorers could decide to eliminate Alsunet by assassinating her. To do so requires the would-be assassins to sneak past guards, evade automated defences, and then escape without being caught once the deed is done. Such a task is by no means guaranteed to succeed, and the Explorers would do well to plan carefully for this. Failure not only leaves Alsunet for the Explorers to contend with later, but risks exposing their intentions.
 
 There is first the matter of slipping onto the Pax orbital. One way to do so is to obtain an invitation, as described under Encountering the Fleet Mistress, on page 45. If the Explorers are unable to do so, or prefer to remain at a distance, it is also possible to board the orbital with a long-range shuttle. Doing so requires a Challenging (+0) Pilot (Space Craft) Test. The defence protocols of the Pax orbital owe much to Sabina Alsunet’s Navy background, and familiarity with these procedures is helpful for a pilot attempting to duck patrols and bluff observers. If the pilot of the shuttle possesses the
-
-46
 
 Common Lore (Imperial Navy) Skill, the difficulty of the Pilot (Space Craft) Test is Easy (+20), instead.
 
@@ -1353,8 +1267,6 @@ In spite of the misgivings Alsunet feels about Forcyz’s continued descent into
 
 The specifics of framing Alsunet as a traitor to Modren are dependent on the Explorers’ plans, and could vary drastically. Such a plan is also likely to involve multiple stages, if it is to be successful. Simply spreading rumours is not, in itself, enough to ensure Alsunet’s swift removal from power, but could be an effective basis for later expansion with falsified documents, sworn testimony by false witnesses, and other items of false evidence. Additionally, ambitious subordinates provide a potentially useful resource for the Explorers to draw on. Many captains, commodores, and sub-admirals would gladly lie through their teeth in order to see Alsunet’s position become available and themselves move up the hierarchy. Ironically, this is exactly the sort of underhanded dealings that helped to sour Alsunet against her fellow officers in the Imperial Navy many years ago.
 
-47
-
 <!-- page 48 -->
 
 ## THE PIRATE PRINCE
@@ -1376,8 +1288,6 @@ would doubtless provoke the full extent of his rage.
 Background information and the game profile for Captain Makara De’Soth can be found on
 
 page 99 of the NPC Appendix.
-
-48
 
 #### Additional Insight
 
@@ -1419,8 +1329,6 @@ De’Soth’s primary motivation is greed, and the key to securing his assistanc
 
 Alternatively, the Explorers might reveal the tenuousness of De’Soth’s loyalty to Modren, placing him as a traitor. This method is similar to framing Fleet Mistress Alsunet (see page 47), but with the added advantage of being based on fact, for De’Soth is indeed only a hair’s breadth away from turning on Modren. Although this course of action eliminates De’Soth as a potential ally for the Explorers, it garners them a great deal of appreciation on Modren’s part, and dissipates any suspicions he might already hold against them.
 
-49
-
 <!-- page 50 -->
 
 #### An Alliance with the Pirate
@@ -1428,8 +1336,6 @@ Alternatively, the Explorers might reveal the tenuousness of De’Soth’s loyal
 Forging an alliance with Makara De’Soth requires circumspection and discretion on the Explorers’ part, and on De’Soth’s as well. Whoever proposes an alliance against Modren must, of course, reveal their intention to betray the Rogue Trader, an act which could sign their death warrant if they have misjudged their potential co-conspirator. As such, this course should begin with both parties trying to gain the measure of the other and feel out their intentions and attitudes toward Modren.
 
 After making initial contact (see Encountering the Pirate, on page 49), the Explorers might already harbour strong suspicions that De’Soth is liable to turn against Modren. However, they should also know the dangers in revealing their intentions before being sure of De’Soth’s amenability to them; if the Explorers do not seem aware of this on their own, Silberthorne should caution them against acting rashly. Initial discussions with De’Soth could take a number of forms. For his part, De’Soth is likely to fall into familiar form patterned after the behaviour of nobility at court; this could include a variety of seemingly mundane subjects such as vintage amasec, the virtues of different patterns of duelling pistols, or even the politics of the Calixis Sector. Explorers who succeed at an Opposed Scrutiny Test against De’Soth’s Deceive Skill realise that De’Soth’s cultured conversation and mannerisms are forced, the result of intentioned study rather than lifelong exposure. Explorers with the Peer (Nobility) Talent gain a +10 bonus to this test. Explorers who reveal this information gain some additional insight into De’Soth’s motivations, and gain a
-
-50
 
 +10 bonus on future Interaction Skill Tests targeting De’Soth. De’Soth has cultivated his noble mannerisms to feed his own pride, and any compliments the Explorers offer De’Soth, or humility on their own part, further inclines him to assist them.
 
@@ -1453,8 +1359,6 @@ examining derelict vessels or in other explorations of unknown environments. If 
 
 Simply exposing De’Soth is not enough, however. After revealing De’Soth’s disloyalty, the Explorers must defeat the pirate, either in a ship battle or in-person. There are two ways this might come about, depending on how the Explorers exposed the pirate. The first is that Modren asks the Explorers to eliminate the treasonous pirate. The second is for De’Soth to come after the Explorers, seeking revenge. Alternatively, if De’Soth learns of the Explorers intent before they can pull the trigger on their plan, he attempts to intercept them, either in the halls of Modren’s citadel, or in the void, as appropriate. Although he prefers to fight from the bridge of his flagship, De’Soth is not afraid to engage in personal combat, assisted by his subordinates. Except while in Modren’s court, De’Soth is nearly always accompanied by at least three of his fellow pirates. When attending a meeting with the Explorers aboard their ship or on neutral ground, De’Soth should have with him a number of pirates equal to that of the Explorers. If the Explorers meet with De’Soth aboard his own ship, he meets with them privately, trusting that they would not dare to strike against him when there are thousands of his followers aboard. To represent De’Soth’s pirates, use the Renegade profile on page 373 of the Rogue Trader Core Rulebook.
 
-51
-
 <!-- page 52 -->
 
 ## THE GREENSKIN
@@ -1462,8 +1366,6 @@ Simply exposing De’Soth is not enough, however. After revealing De’Soth’s 
 While Sabina Alsunet commands Modren’s naval forces and holds responsibility for the defence of his realm, the Ork Freebooter Kaptin Gargoff ‘Eadbreaka leads the single largest contingent of warriors in the system, as well as a sizeable fleet of ramshackle Ork ships. In fact, no one realises the true number of Orks under ‘Eadbreaka’s command, as the number has grown exponentially since the greenskins first settled the Cingula asteroid belt. Modren would likely be quite surprised, and not in a positive way, were he to learn of the rapid growth in his domain’s Ork population.
 
 Modren is well aware that he can never trust ‘Eadbreaka’s loyalty. Even more so than his other vassals and servants, Modren views the Ork Kaptin as a tool to be used so long as its benefits outweigh the dangers. In his overconfidence, however, Modren has not monitored ‘Eadbreaka’s activities as well as he should. In addition to the massive increase in the number of Orks infesting the Cingula asteroid belt, Ork Meks in ‘Eadbreaka’s forces have been about the task of converting several of the large asteroids into Roks. A Rok is little more than an asteroid to which the Orks have added engines, thrusters, and weapon systems, hollowing it out to provide room for these systems and for the thousands of Orks to crew the it. Fortunately for the Koronus Expanse, Gargoff ‘Eadbreaka’s Roks are not Warp-capable. Consequently, they largely pose a threat only to Modren’s realm. Although the Roks could conceivably serve as an additional, potent means of defence of the realm, it is more likely that boredom on the Boyz’ part or a command from ‘Eadbreaka will see the Roks turned against Modren.
-
-52
 
 Gargoff ‘Eadbreaka is less of a vassal to Modren and more of an uneasy ally. Modren’s strength, enhanced by the dark arts of Magos Forcyz, won ‘Eadbreaka’s respect, but it is the promise of plunder and combat that keeps him serving at Modren’s whim. And Modren does deliver on these promises, providing the Freebooters with ample targets to devastate, and even supplementing their loot when necessary with gifts of weapons, vehicles, and other tech, which the Orks happily go about “improving.” Modren fails to realise, however, that despite his best efforts, the growing Ork population will eventually reach a tipping point. When that point arrives, the greenskins will vent their savage fury on the worlds of Modrennia. If Gargoff ‘Eadbreaka is not the one to lead the Orks on this inevitable rampage, then another Kaptin will replace him as “Boss,” one who is willing to do so.
 
@@ -1509,8 +1411,6 @@ Once the Explorers enter the asteroid belt, they should have a chance to detect 
 
 Obtaining a position to speak with ‘Eadbreaka is a challenge in itself, for it requires travelling into the chaotic and dangerous domain of the Orks. Although ‘Eadbreaka commands his Boyz to “not smash da ‘umies” while within Modren’s domain, Orks do not typically do well with orders, especially orders that contradict their violent nature. As the Explorers approach and enter the asteroid belt, they should feel the constant threat looming over them, as Ork ships scan them and even follow them at an uncomfortably close distance. If the GM wants to add additional challenge at this point, he might choose to throw one or even more than one combat at the Explorers. Once within the asteroid belt, the Explorers are fundamentally on their own; even if Modren’s fleet became aware of their plight, they would be unwilling to risk entering the asteroid belt and intervene against the Orks. The benefit of engaging in space combat with the Ork forces is that it brings ‘Eadbreaka to the Explorers. Any significant violence within his territory attracts ‘Eadbreaka’s interest,
 
-53
-
 <!-- page 54 -->
 
 doubly so if it involves Modren’s forces. After a suitable amount of time has passed, or once it becomes apparent that the combat is going to end poorly for the Explorers, ‘Eadbreaka’s flagship Deffstorm makes its appearance, ordering the other Ork vessels to stand down. Backing down from a fight does not come naturally to Orks, and not all of the Ork ships involved in the fight immediately cease their hostilities on command. If the GM desires to underscore the chaotic and violent methods of the Ork chain of command, Deffstorm begins to attack any Ork ships that continued their assault on the Explorers’ vessel. After one to two further Strategic Rounds, if the assailant ship is not destroyed, it is at least heavily damaged, and limps away from the combat.
@@ -1532,8 +1432,6 @@ would had they earned his allegiance through a proper show
 of strength. The Explorers do still gain the advantages of the
 
 Orks’ assistance in Chapter III, however.
-
-54
 
 #### Might Makes Right
 
@@ -1561,8 +1459,6 @@ Gaining the opportunity to kill ‘Eadbreaka presents a challenge in itself. An 
 
 The real challenge might not be killing ‘Eadbreaka, but escaping alive after doing so. Should the Explorers slay ‘Eadbreaka in a direct confrontation, the other Orks view this as a challenge for authority, and therefore see the Explorers as a threat to their own dominance. In this case, the Explorers must fight their way past whatever Ork forces are present or nearby in order to escape. One positive side to this is that ‘Eadbreaka is the only Ork who truly communicates with Modren’s forces, so it is unlikely that Modren will learn the Explorers were responsible for his death. While Modren might realise that the Orks are fighting amongst themselves, he cannot know the Explorers are to blame, and probably assumes ‘Eadbreaka was killed by one of his fellow Orks. Even once another Ork does emerge triumphant, there is no reason for him to honour ‘Eadbreaka’s agreement with Modren. Thus, killing ‘Eadbreaka, whether in a direct assault or through covert assassination, effectively ends the Orks’ alliance with Modren.
 
-55
-
 <!-- page 56 -->
 
 ## THE ENIGMA
@@ -1576,8 +1472,6 @@ Unlike the other rivals presented in this chapter, Belanir does not command a fl
 As usual, Silberthorne is available to offer information and advice to the Explorers for dealing with the Eldar corsair. Likewise, Silberthorne seems to possess a great deal of information about this rival, although he is vague at best as to how he has come to possess such information. If the Explorers come to Silberthorne for advice, or when the GM decides to have Silberthorne approach them, read aloud or paraphrase the following:
 
 Silberthorne straightens his robe and thinks for a moment before speaking. “You may not realise this, but it is quite... unusual for an Eldar corsair to ally with a human, let alone serve one. There must be some exceptional reason for Alasiel Belanir to serve Modren in this manner. The most likely explanation seems to be that Modren holds some leverage over Belanir. If you can discover the nature of this leverage, then perhaps you can sway the Eldar captain to assist us against Modren, or at least remove it so that we have one less potential enemy to contend with.”
-
-56
 
 It should be clear to the Explorers that Ja’Vra tires of the games and back-stabbing of Modren’s realm, and, as always, prefers a more direct solution. However, she knows to respect the military competency of the Eldar, and believes that picking a fight with Belanir could end up being a foolish waste of resources.
 
@@ -1599,8 +1493,6 @@ With some creative thinking, the Explorers might come up with other ways to obta
 
 Explorers who are familiar with the ways of the Eldar, including Dark Eldar Explorers (created using the rules found in The Soul Reaver) have the best chance at contacting Belanir without going through Modren’s channels. Characters who have established experience with the Eldar in their background can attempt a Hard (–20) Forbidden Lore (Xenos) Test. If the Explorers also possesses the Tech-Use Skill, the difficulty is instead Challenging (+0). If successful, the Explorer knows how to configure their vessel’s vox systems to broadcast a signal tailored to draw the attention of any Eldar ships in the area. Depending on the distance involved, it could take hours or days for Belanir to detect the signal, but once he does, he contacts the Explorers.
 
-57
-
 <!-- page 58 -->
 
 #### The Enemy of My Enemy
@@ -1612,8 +1504,6 @@ If the Explorers do arrange to meet with Belanir prior to learning of the spirit
 The Explorers can also potentially learn about the spirit stones from those select few of Modren’s servants privy to the information. Notably, these include Auberon Sheol and Magos Forcyz. As well, Makara De’Soth has learned of the spirit stones through his own intrigues in Modren’s court, and gladly provides the information if he and the Explorers have already struck an alliance. Obtaining the information from Forcyz or Sheol requires the Explorers to either present a very convincing reason to share the information, or somehow deceive the character into revealing it. In addition to a reasonable plan and good roleplaying, the Explorers must succeed at an appropriate Interaction Skill Test, with a difficulty based on their previous interactions with the NPC in question and the effectiveness of their plan.
 
 Belanir despises humans, and so will only choose to ally with the Explorers over Modren if they can promise a swifter return (and the safety) of the spirit stones. Even then, he is perfectly willing to betray them if it means obtaining the stones sooner, or if he perceives the Explorers to be using the spirit stones as leverage in the same manner.
-
-58
 
 #### Guaranteeing the Ransom
 
@@ -1627,7 +1517,7 @@ Whether or not the Explorers are sincere in their promise to recover the spirit 
 
 <!-- page 59 -->
 
-59
+
 
 <!-- page 60 -->
 
@@ -1640,8 +1530,6 @@ It is possible to turn Kaison’s wrath against Modren, as the Inquisitor would 
 Kaison’s brash approach stands to severely foul up all of the Explorers carefully laid plans and work thus far. As such, the GM should consider the inclusion of Kaison as an optional encounter. If the GM chooses to include Kaison, he can insert the event at a number of points. In the final stages of Chapter II is one possibility, but the GM could conceivably stage Kaison’s arrival at almost any point, including after the Explorers have dealt with Modren and believe their Endeavour accomplished. In this latter case, Kaison’s arrival does not stand to throw the Explorers’ carefully laid work off the rails, but instead poses one final, and unexpected, challenge before they can claim their rewards.
 
 The GM should decide how best to use Kaison in his own game, or whether the Explorers have enough to deal with without also facing the firebrand Inquisitor. There are a number of factors and potential complications to consider when introducing Inquisitor Kaison, and the GM should consider the fact that the militant Inquisitor faces the same challenges when entering the system that the Explorers did. Kaison is unlikely to try to evade the sensoria buoys, and thus it is possible that he might encounter Modren’s forces before catching up to the Explorers. If the Explorers have already plunged Modren’s fleet into disorder by removing Sabina Alsunet from her position, however, the GM should assume that the now-disorganised patrols are too slow to intercept Kaison before he reaches the Explorers. Should Modren’s forces confront Inquisitor Kaison, however, he does not hesitate to state his authority as an Imperial Inquisitor, or the fact that he is hunting a heretic who recently arrived. Unless given evidence to the contrary, Kaison assumes Modren’s realm to be an ordinary Rogue Trader colony, and so expects the cooperation of the inhabitants.
-
-60
 
 #### Encountering Inquisitor Kaison
 
@@ -1679,8 +1567,6 @@ Sabina Alsunet is amongst the most loyal of Modren’s servants because he saved
 
 Captain De’Soth’s alleged loyalty to Modren hangs by a thread, as he desires only wealth and survival. He could be led to betray Modren or even join the Explorers if it seems more profitable or advantageous. De’Soth presents a sophisticated and even foppish appearance, despite his violent and ruthless nature. Yet amongst the aliens, heretics, and Chaos worshipers who populate Modren’s realm, De’Soth might be amongst those most hospitable to the Explorers.
 
-61
-
 <!-- page 62 -->
 
 #### Gargoff ‘Eadbreaka
@@ -1700,8 +1586,6 @@ Jyrano Kaison is no servant of Modren’s, and his appearance in Modren’s real
 The Explorers earn Achievement Points toward completion of their Endeavours for the following accomplishments:
 
 • 25 Achievement Points for concocting a plan with Silberthorne. • 50 Achievement Points for meeting with Auberon Sheol. • 100 Achievement Points for each rival dispatched, turned, or deceived. • 25 Achievement Points for each rival dealt with in a definitive fashion. • 50 Achievement Points for eliminating the threat posed by Inquisitor Jyrano Kaison.
-
-62
 
 #### Experience
 
@@ -1741,8 +1625,6 @@ n the final chapter of Twilight Crusade, the Explorers finally make their way to
 
 In Chapter III: A Dynasty Falls, the Explorers enact the final parts of their plan in order to accomplish Silberthorne’s goal of halting Modren’s heresy permanently. The Explorers finally receive their invitation to attend Modren’s court on his fortress world of Scathe. If everything has gone according to plan so far, this affords them with safe access to Modren’s citadel, where they must slip away from the courtiers and make their way to Forcyz’s laboratoria to rescue Aun’Roh. However, if Modren has become aware of the Explorers’ perfidy, this invitation is in fact a trap from which they must escape. In either case, the Explorers find themselves face-to-face with the insane Modren, a dark reflection of the ambition all Rogue Traders possess. From Modren’s throne room, they must either fight their way or sneak into the sub-levels, ancient tunnels of xenos construction, that are home to Forcyz’s many laboratoria, workshops, and soul-forges. Here, they find the tortured Ethereal Aun’Roh, who has been subject to countless horrors at Forcyz’s cold, steel hands.
 
-64
-
 After rescuing the Ethereal and slaying the arch-heretek Forcyz, the Explorers must contend with the most unholy and deadly of the Magos’ creations—dread Daemon Engines, impossible fusions of machine and Daemonflesh. Pursued by these indefatigable monstrosities, the Explorers must fight their way across the surface of Scathe to a second facility, a vox-shield emitter that prevents them from contacting their vessel awaiting in orbit. Once they deactivate or destroy the vox-shield emitter, the Explorers learn that Modren is fleeing aboard his flagship, the Ardent Bane, and that Silberthorne is aboard it. If they hope to claim the rewards he promised them, the Explorers must rescue Silberthorne. This is the time for the Explorers to call in any allies they made in Chapter II. The Explorers must either cripple Modren’s ship before he escapes, or board it and deal with him personally. With Modren’s defeat, the Explorers fulfil their bargain with Silberthorne. The Inquisitor makes good on his promises, delivering the rewards for which the Explorers risked so much.
 
 <!-- page 65 -->
@@ -1773,8 +1655,6 @@ What the Explorers find when they enter Modren’s citadel depends on previous e
 
 However, a very different situation awaits the Explorers if Modren is suspicious of their motivations and goals. In dealing with their rivals, there are a number of ways the Explorers’ actions might have betrayed them to Modren. Any rival that the Explorers failed to deal with appropriately presents a potential exposure. Even if the Explorers successfully defeated a rival, if they were careless about it or failed to adequately hide their actions, it might have tipped off Modren. This is ultimately down to the GM’s discretion, but unless the Explorers’ actions were quite blatant, it is preferable to allow the Explorers to visit Modren’s court. The GM should also consider the preferences of his players; if he predicts that an ambush would be more exciting and satisfying for them, he might go that route, whereas if the players might feel frustrated to find that their previous hard-won victories were for nought, it might be best to overlook small errors, assuming that, in his pride, Modren did not heed the warning signs. If the GM decides that the events of Chapter II were sufficient to alert Modren, the resulting encounter is described under The Trap is Sprung, on page 67.
 
-65
-
 <!-- page 66 -->
 
 ## A COURT OF HERETICS
@@ -1798,8 +1678,6 @@ Modren’s court, the GM is encouraged to use this
 as an opportunity to introduce the seeds of future
 
 plots and adventures. The Explorers might also
-
-66
 
 encounter familiar faces of NPCs, whether erstwhile allies or sworn enemies, potentially adding further complication to the Explorers’ mission, especially if the Explorers are operating under assumed identities and come face to face with someone who recognises them for who they actually are.
 
@@ -1833,8 +1711,6 @@ Modren’s throne room is a rectangular chamber roughly 40 metres across by 70 l
 
 Unless the Explorers move to attack, Modren’s guards do not immediately engage in combat. Instead, Modren takes the time to speak with the Explorers, both to gloat over their predicament and to determine what their motivations and goals are. This conversation can go on as long as the Explorers cooperate, but when Modren decides he has learned enough, or they anger him, he gives the order for his guards to attack. However, if the Explorers are cooperative, the conversation can play out not terribly unlike it would have under more pleasant circumstances (see Eye to Eye with the Traitor.
 
-67
-
 <!-- page 68 -->
 
 #### The Rivals
@@ -1856,8 +1732,6 @@ Gargoff ‘Eadbreaka is not usually a welcome guest in Modren’s court, for obv
 If the Explorers recruited ‘Eadbreaka to their cause, he and his Orks can provide a great boon to the Explorers in the latter events of this chapter, battling both in the void and on the ground of Scathe against Modren’s forces. Alasiel Belanir
 
 Alasiel Belanir has been a guest at Modren’s court on only a few occasions, when the Rogue Trader found it amusing to subject the proud Eldar to the experience. Belanir could travel to Scathe, however, as part of a plan agreed to with the Explorers, perhaps in order to recover the spirit stones personally while the Explorers deal with Modren and Forcyz.
-
-68
 
 <!-- page 69 -->
 
@@ -1889,8 +1763,6 @@ While the Explorers might have finally won their way to the heart of Modren’s 
 
 Within the palace, the Explorers find a strange combination of architecture in the high Imperial style, although bereft of common symbols of Imperial loyalty such as the Aquila, and ancient xenos construction that is remarkably well-preserved. The older construction is more prevalent the closer one comes to the surface level, and this ancient masonry dominates once beneath the planet’s surface. The upper levels of the palace proper are adorned with displays of opulence, from lavish carpets hand-stitched by the slaves and vassals of Modrennia, to tapestries, clayware, and various artworks imported from across the Koronus Expanse and beyond. Amidst these shows of wealth are monuments to Vir Modren’s ego, from idealised portraits of the Rogue Trader to statues depicting him in a deified manner, alongside trophies of his many conquests, from strange xenos weapons and skulls to the sceptres of feudal kings and uniforms of Imperial Navy officers, held in crystal cases or, for his most valued possessions, protected behind shimmering stasis fields.
 
-69
-
 <!-- page 70 -->
 
 The environs surrounding the palace are barren and largely artificial, although this is not necessarily immediately obvious. Although partially concealed by layers of shifting silicate, the area surrounding Modren’s palace is made up of the same ancient xenos building materials as the lower palace levels and sub-levels. Scattered amidst the sands are crumbling obelisks and even a few concealed entrances to the tunnel systems below.
@@ -1918,8 +1790,6 @@ malefic knowledge sitting proudly in display cabinets,
 their open pages marked with runes and sigils that
 
 pain the eye to look upon.
-
-70
 
 #### Modren’s Chambers
 
@@ -1955,8 +1825,6 @@ Unless circumstances dictate otherwise, the Explorers should become aware of the
 
 For more information on the vox-shield emitter, see page 82.
 
-71
-
 <!-- page 72 -->
 
 #### Rival Interference
@@ -1972,8 +1840,6 @@ Makara De’Soth is almost certainly present at Modren’s court when the Explor
 The monstrous Ork Kaptin is generally unwelcome in the palace, and Gargoff ‘Eadbreaka is unlikely to be present unless the Explorers have enlisted his aid and specifically requested it. Depending on the arrangement struck between the Explorers and ‘Eadbreaka, the Ork could be assisting elsewhere while they conduct their extraction of the Ethereal. ‘Eadbreaka’s sizeable Ork fleet is a serious contender for Alsunet’s fleet, and as events come into motion, the Freebooters could make their attack against Modren’s own fleet, catching it off-guard. This might be according to the Explorers’ plan, or it might be the Orks getting overly excited at the prospect of battle and launching the assault prematurely. Alasiel Belanir
 
 His contempt for Rogue Trader Modren ensures that the Eldar Alasiel Belanir sets foot on Scathe only when the terms of their arrangement compel him to. However, should the Explorers invite Belanir to accompany them in their mission to infiltrate Modrens’s palace, the corsair captain is certainly eager to personally ensure the recovery of the spirit stones, so long as he and the Explorers can prepare a plan that ensures a good chance of doing so before Modren becomes aware and has the opportunity to destroy the stones. Belanir’s presence on Scathe is likely to arouse Modren’s suspicions, unless the Eldar presents a convincing reason or can slip in undetected, perhaps stowing away aboard the Explorers’ landing craft.
-
-72
 
 <!-- page 73 -->
 
@@ -1996,8 +1862,6 @@ As the Explorers enter the sub-levels of the palace, where Forcyz conducts his d
 As is often the case when facing potentially overwhelming forces in personal combat, the Explorers are faced with the decision of whether to rely on their own wits and weapons, or call in the support of their armsmen and other servants to assault Modren’s palace. In addition, the Explorers currently have another potent resource upon which they can call, Shas’o Ja’Vra’s Hunter Cadre. Ja’Vra always prefers the direct route and is desperate to see Aun’Roh rescued. Consequently, she is more than willing to commit the entire Hunter Cadre to the task. In fact, she volunteers to do so most insistently, even if the Explorers do not broach the topic. Silberthorne is more cautious, advising the Explorers to infiltrate Modren’s palace covertly and retrieve the Ethereal. Ultimately, the question is left to the Explorers themselves. Bringing in the Hunter Cadre at the outset of the Explorers’ descent to Scathe undoes any progress they have made in earning Modren’s trust, ensuring that what might have been a cordial reception at his court becomes a bloodbath. A more promising plan is to arrange for the Tau to descend, either in their own landing craft or those of the Explorers, at a set time or upon a prearranged signal, intervening to support the Explorers as they breach Forcyz’s sanctum.
 
 Depending on the nature of the Explorers plan, a potential complication arises should Modren learn of the Explorers’ treachery and activate the vox-shield emitter, rendering communication with the Explorers’ ship, and the waiting Tau, impossible. However, should the ship lose contact with the Explorers, Ja’Vra assumes the worst and decides to launch her assault. While it is possible that Silberthorne or the Explorers’ crew could dissuade her from this course of action, the GM should probably proceed with Ja’Vra’s assault unless it obviously contravenes the previously stated wishes of the Explorers. An ideal time for the Hunter Cadre to make its appearance is just as the Explorers seem set to be overwhelmed by Modren or Forcyz’s forces, arriving just in time to turn the tide of battle.
-
-73
 
 <!-- page 74 -->
 
@@ -2026,8 +1890,6 @@ sub-levels, the following encounters
 can occur in whatever order the
 
 GM sees fit.
-
-74
 
 #### Soulless Killers
 
@@ -2089,8 +1951,6 @@ Fire-control: This event should occur when the Explorers are within one of Forcy
 
 Bio-Purge: Designed for swiftly ending the lives of Forcyz’s more ill-gotten experiments, this system exposes a chamber to a powerful acid calibrated to destroy organic tissue while leaving other matter unharmed. This feature should be encountered in one of Forcyz’s labs, most suitably one of the genetis labs (see page 76). After the doors to the chamber seal, a number of nozzles within the ceiling begin to shower the area in this acid. Every Round a character is exposed to the acid, he suffers 1d10 Energy Damage with the Toxic Quality. Characters with the Machine (5) Trait or higher suffer no damage. Characters can avoid exposure to the acid by seeking cover beneath operating tables or within supply cabinets. The acid does not accumulate, as it escapes, along with dissolved biological matter, through drains set in the floor.
 
-75
-
 <!-- page 76 -->
 
 #### Disciples of the Heretek
@@ -2104,8 +1964,6 @@ As they draw closer to their goal, the Explorers come upon a massive armoury cha
 Opening the thick, plasteel doors, you see a massive chamber, rising to a height of three storeys, containing numerous ammunition crates and racks upon racks of weapons and armour. Among the familiar sights of lasguns, autoguns, and bolters is a massive arsenal of xenos equipment, which you instantly recognise as Tau in origin, identical to the armaments and armour of Shas’o Ja’Vra’s Cadre. As you step into the room, your eyes are drawn to the most impressive contents of the armoury, located at the very far wall of the chamber—Tau Battlesuits resting in specially fabricated armour-cradles.
 
 Although they might not possess the relevant talents to properly use the Tau technology, the Explorers are nonetheless likely to want to make use of them. After all, the Tau weapons are devastating enough that the players might be willing to deal with the –20 penalty to attack tests for using a weapon without the proper talent. If there are any Tau Fire Warriors amongst the Explorers, this is an ideal opportunity to resupply and even reequip with more potent weaponry for the coming battles.
-
-76
 
 While the exact contents of the armoury are subject to the GM’s discretion, the Explorers could potentially find all manner of Tau equipment. At a minimum, the armoury includes ten pulse rifles, ten pulse carbines, three rail rifles, ten pulse pistols, three ion rifles, several dozen Tau photon grenades and plentiful ammunition for any of these weapons (see the Tau Weaponry sidebar on page 114 of the NPC Appendix for full details of these weapons). In addition, there are two XV8 Crisis Battlesuits (see page 77) and a single XV88 Broadside Battlesuit (see page 78) in proper working condition. As well as the Tau equipment, the Explorers can also find ammunition for any human weapons they are carrying.
 
@@ -2141,8 +1999,6 @@ Battlesuits are, above all, a very advanced form of armour. A battlesuit behaves
 
 While piloting a XV8 Crisis Battlesuit, an Explorer gains the following benefits: Blacksun Filtration Systems: This system gives the Explorer the benefits of a blacksun filter (see page 112). Enhanced Motive Systems: While piloting the battlesuit, an Explorer’s Strength Characteristic counts as 55 and he gains the Size (Enormous) and the Auto-Stabilised Trait. If for any reason this Primary System becomes disabled, the battlesuit cannot move until it is repaired. Environmental Seal: So long as the suit’s power source is viable and the seal remains intact, the XV8 Crisis Battlesuit provides the Explorer piloting it with breathable air and full protection from the elements. Jet Pack: An Explorer can make a Routine (+20) Pilot (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. The Explorer can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time). Multi-tracker: The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand. Vectored Retro-Thrusters: The Explorer may make a Disengage Action as a Half Action.
 
-77
-
 <!-- page 78 -->
 
 ## XV88 BROADSIDE BATTLESUIT
@@ -2168,8 +2024,6 @@ So long as an Explorer wielding a Smart Missile System knows his opponent’s lo
 
 While piloting a XV88 Broadside Battlesuit an Explorer gains the following benefits: Blacksun Filtration Systems: This system gives the Explorer the benefits of a blacksun filter (see page 112). Enhanced Motive Systems: While piloting the battlesuit, an Explorer’s Strength Characteristic counts as 65 and he gains the Size (Enormous) Trait and the Auto-Stabilised Trait. If for any reason this Primary System becomes disabled, the battlesuit cannot move until it is repaired. Environmental Seal: So long as the suit’s power source is viable and the seal remains intact, the XV88 Broadside Battlesuit provides the Explorer piloting it with breathable air and full protection from the elements.
 
-78
-
 Multi-tracker: The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.
 
 <!-- page 79 -->
@@ -2194,8 +2048,6 @@ If the Explorers do not already understand the nature of the precious “treasur
 
 Opening the Ethereal’s cell requires a Challenging (+0) Security Test or a Very Hard (–30) Strength Test.
 
-79
-
 <!-- page 80 -->
 
 #### The Heretek Attacks
@@ -2207,8 +2059,6 @@ When Forcyz makes his approach, read aloud or paraphrase the following:
 Flanked by hulking combat servitors, their flesh traced with malefic symbols, the arch-heretek Forcyz approaches you. Clad in the red robes of a Tech-Priest, but defaced with profane sigils and marks of the Dark Powers, the largely cybernetic Forcyz is a fearsome sight. Mechadendrites waving in anger, Forcyz’s harsh, mechanical voice issues forth from his vox-grille. “You are quite resourceful to have come this far, your initiative is impressive. Perhaps you could have been useful servants; it is unfortunate that you chose this path. Regardless, perhaps I can find use for you yet.”
 
 After the trouble the Explorers have caused him, Forcyz has no interest in striking any sort of a deal, although he suspects the Explorers could make for interesting test subjects if they are left in suitable condition. One thing that Forcyz is unwilling to risk is the Ethereal. Forcyz has made some progress in his research, and he requires the Ethereal alive in order to continue. As such, Forcyz and his servants do not take any actions that might endanger the Ethereal. The Explorers might realise this and use it to their advantage, although any Tau characters present refuse to allow Aun’Roh to be used as a hostage or shield, or otherwise endanger him.
-
-80
 
 #### Secret Weapons
 
@@ -2252,8 +2102,6 @@ Upon exiting to the surface, any doubts that the Explorers’ are being purposef
 
 Reaching the vox facility is further complicated by the pursuing Daemon Engines. The Explorers can buy themselves some time by using corridors too small for the Daemon Engines to traverse or even by stationing allies or servants to hold them off, but there are far too many, and Daemon Engines quickly erupt onto the surface, emerging from hidden entrances to the sub-levels and bursting forth from the palace itself, driving waves of panicked courtiers and servants before them. As Maulerfiends and Forgefiends
 
-81
-
 <!-- page 82 -->
 
 rampage across the ground, Heldrakes perch on the parapets of Modren’s palace, circling the towers and attacking any who draw their attention.
@@ -2261,8 +2109,6 @@ rampage across the ground, Heldrakes perch on the parapets of Modren’s palace,
 Travelling to the vox-shield emitter on foot is a difficult prospect, as the Explorers are unlikely to be able to outrun the Daemon Engines, and certainly not the Heldrakes that now soar overhead. The area surrounding Modren’s palace consists of a thin layer of sand over ancient xenos streets, with tumbling ruins projecting forth that can provide some measure of cover. Travelling on foot sees the Explorers fighting back the pursuing Daemon Engines while making use of cover.
 
 Another option is to commandeer a vehicle from Modren’s palace, or even take the shuttle in which the Explorers originally travelled to the surface. In the case of a shuttle, the Explorers might be tempted to attempt to reconvene with their ship directly. However, in the current situation, the palacefortress’s anti-aircraft turrets are prepared to shoot down any unauthorised craft, and without communication with their ship, they cannot rely on it for assistance. If the Explorers pursue this route anyway, the GM should make it clear that the firepower directed at them is too much, and they can only survive by assuming a lower altitude. If this does not deter them, a series of hits cripples the shuttle, forcing the pilot to make a Difficult (–10) Pilot (Flyers) Test to achieve a crash landing. As the Explorers remove themselves from the wrecked shuttle, they see that they have, fortuitously, crashed near the vox-shield facility.
-
-82
 
 ## THE VOX-SHIELD EMITTER
 
@@ -2292,8 +2138,6 @@ The roof is accessible from the exterior stairs and from a ladder leading to a h
 
 This task is not so simple as it might at first appear, for as soon as the Explorers reach the roof, they are met with a blood-curdling shriek-roar, as a Heldrake (see the Heldrake profile on page 111) descends from the sky to attack them. The rest of the Explorers must fend off the flying Daemon Engine as one of them disables the vox-shield, or they must first destroy the horrid creature.
 
-83
-
 <!-- page 84 -->
 
 ## COMMUNICATION RESTORED
@@ -2303,8 +2147,6 @@ With the vox-shield emitter disabled, the Explorers can restore communication wi
 As the Explorers emerge from the vox facility, they see the remaining Daemon Engines converging on their location, presenting an utterly overwhelming force. The Explorers’ best chance for survival is to call upon their ship either to destroy the Daemon Engines with a lance strike or bombardment, or to retrieve the Explorers with a shuttle or lighter.
 
 With the Daemon Engines destroyed, or at least left behind, the Explorers have one more unpleasant surprise in store. A number of events have transpired while the Explorers were conducting their mission in Forcyz’s lair and dealing with the Daemon Engines. As it became clear that Scathe was no longer safe from attack, Vir Modren teleported aboard his flagship, the Ardent Bane, using a teleportarium located in the upper levels of his palacefortress. The vessel is now attempting to flee to ensure Modren’s safety while his servants and remaining allies fight against the attackers. Further complicating matters, Silberthorne is aboard the Ardent Bane, having boarded it with his servants Gulette Anhd and Diamnas Char in order to complete his investigation into Modren’s heresy. The Explorers can learn of these events from a trusted servant or ally, or from Silberthorne himself. In the latter case, the Explorers receive a garbled vox transmission from Silberthorne, who requests that they stop Modren’s ship from escaping.
-
-84
 
 ## A Reckoning
 
@@ -2342,8 +2184,6 @@ If the Explorers did not recruit ‘Eadbreaka to their cause, they must contend 
 
 Although the Eldar corsair captain commands only a single vessel, it is amongst the most dangerous ships within the system, and can single-handedly tip the battle. If the Explorers have not yet dealt with Belanir, the Shadow’s Edge attacks their own ship, seeking to cripple it before the Explorers’ meddling results in the destruction of the precious spirit stones. However, if the Explorers have made good on a promise to help Belanir retrieve the spirit stones, the Shadow’s Edge instead intercepts the Ardent Bane, Belanir seeking to enact his vengeance upon Vir Modren.
 
-85
-
 <!-- page 86 -->
 
 combat, Modren no longer attempts to flee, even against his better judgment, instead seeking to vent his rage on the Explorers, whom he perceives as the reason for his downfall. As such, the encounter swiftly becomes a fight to the finish, with Modren even attempting to pursue the Explorers should they retreat.
@@ -2357,8 +2197,6 @@ The profile for the Ardent Bane can be found on page 116.
 ## DUEL WITH DAMNATION
 
 The most direct route to board the Ardent Bane is the same method Modren used, the teleportarium located near to the throne room in his fortress-palace. Depending on how events are unfolding, the Explorers might be able to make their way without difficulty to the teleportarium, passing groups of fleeing and panicked courtiers, or they might have to contend with more of Modren’s guard. Once they reach the teleportarium—a high-domed chamber smelling of incense and ozone—the Explorers must activate the arcane and ancient machinery of the teleportarium. Doing so requires several minutes of preparation and a Difficult (–10) Tech- Use Test. An Explorer with the Forbidden Lore (Archeotech) Skill receives a +30 bonus to this Test. The teleportarium is linked to a corresponding chamber just off of the bridge of the Ardent Bane, allowing the Explorers to bypass the ship’s defences and to teleport there directly even as the Ardent Bane speeds away from Scathe.
-
-86
 
 #### All-Out War
 
@@ -2404,8 +2242,6 @@ either directly or even by
 
 sabotaging the Ardent Bane.
 
-87
-
 <!-- page 88 -->
 
 ## CONCLUSION
@@ -2419,8 +2255,6 @@ In the aftermath of the battle, a small, sleek Tau spacecraft arrives to retriev
 #### Silberthorne’s Promise
 
 Once more pressing concerns such as hostile forces have been dealt with, Silberthorne approaches the Explorers and fulfils his word as to the invaluable rewards he promised at the outset of the adventure (see the More Than Mere Coin sidebar on page 17). Depending on the nature of the rewards, this might be as simple as privately meeting with an Explorer to answer some profound questions or providing a data-slate with information pertaining to a verdant world ripe for conquest. Some rewards might not be immediately effective, such as Silberthorne using his authority to purge Calixis Sector records of some crime an Explorer previously committed, or drawing on his extensive network of informants and contacts to track down an old foe or ally. Depending on the nature of the promised rewards and the GM’s preference, Silberthorne might part ways with the Explorers upon their return to civilisation, never to be seen again, or he might become a semi-regular contact, and even a source for future Endeavours.
-
-88
 
 If it has not already come to light, Silberthorne also finally reveals his true identity as an Inquisitor, thanking the Explorers for their service to humanity. Although, as always, he declines to share information unless strictly necessary, Silberthorne believes that Modren and Forcyz represented a dire threat to Mankind. While he might hint at this, Silberthorne does not share the details of his true thoughts, although the Explorers should certainly get the impression that their actions might have averted a true catastrophe.
 
@@ -2447,8 +2281,6 @@ In addition to these rewards, the Explorers might claim a number of tangible rew
 If the Explorers have survived the events of Twilight Crusade, they have likely won great renown and learned a great deal—perhaps at a terrible cost indeed, perhaps without having to sacrifice anything irreplaceable. The following xp values are associated with completing particular feats throughout this chapter:
 
 • Surviving the collapse of Modren’s realm: 200 xp • Slaying Heretek Forcyz: 150 xp • Personally defeating any other rival who survived Chapter II: 100 xp • Defeating Modren personally or in a ship battle: 200 xp • Rescuing Ethereal Aun’Roh: 100 xp • Vanquishing a Daemon Engine personally: 100 xp (to a maximum of 500 xp for 5 Daemon Engines)
-
-89
 
 <!-- page 90 -->
 
@@ -2485,8 +2317,6 @@ House Karskt. He emerged in possession of some
 terrible new knowledge, but with his ambitions
 
 untempered.
-
-90
 
 #### Force Fields
 
@@ -2552,8 +2382,6 @@ Hatred (Heretics), Jaded, Light Sleeper,
 
 Melee Weapon Training (Power, Shock, Primitive), Paranoia, Pistol Weapon Training (Universal), Unremarkable Traits: None Weapons: Best Craftsmanship plasma pistol (Pistol; 30m; S/2/–; 1d10+6 E; Pen 6; Clip 10; Reload 3 Full; Overheat), Best Craftsmanship power sword (Melee; 1d10+9 E; Pen 5; Power Field, Balanced), digi-laser (Pistol; 3m; S/–/–; 1d10+3 E; Pen 7; Clip 1; Reload Full; Reliable) Gear: Well-made clothes, reload for plasma pistol
 
-91
-
 <!-- page 92 -->
 
 #### Shas’o Ja’Vra
@@ -2577,8 +2405,6 @@ enemy, Ja’Vra gave the command for a Mont’ka, or
 attack against the Imperials. She determined that
 
 her force’s greater range, superior numbers, and
-
-92
 
 greater mobility would win the day with fewer casualties then a long, drawn-out series of guerrilla strikes or an attempt at drawing the enemy from their fortifications. She was wrong. A Deathwatch Kill-Team had been observing her tactics, and knew that a frontal attack was the most likely course of action they would take when faced with a force of this disposition. A squad of deadly veteran xenos hunters in drop pods deployed behind them. Trapped between the unstoppable killing power of the warriors of the Adeptus Astartes at close quarters and artillery of the Guardsmen, Ja’Vra’s forces were devastated. The attack was over before it began. Furious at her impending defeat, but unwilling to let her warriors die in vain, Ja’Vra assaulted the Kill-Team herself to buy her retreating forces time to withdraw, intending to stop them at the cost of her life. Only at the personal order of the Ethereal Aun’Roh did Commander Skyroar break off her assault, limping her badly damaged XV9 Hazard Battlesuit away from the Angels of Death before she suffered a mortal blow.
 
@@ -2614,7 +2440,7 @@ Commander Skyroar’s XV9 battlesuit is equipped with the following weapon syste
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Phased Ion Gun | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 | Near Unique |
+| Phased Ion Gun | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
 
 †See the Tau NPC’s sidebar on page 112.
 
@@ -2627,8 +2453,6 @@ While piloting her Customised XV9 Hazard Suit, Commander Skyroar gains the follo
 Traits: Exemplar of Unity†, For the Greater Good!† Weapons: Pulse carbine (Basic; 60m; S/–/3; 2d10+2 E; Pen 4; Clip 24, Reload Full; Gyro-Stabilised†), pulse pistol (Pistol; 40m; S/–/–; 2d10+2 E; Pen 4; Clip 16; Reload Half; Gyro- Stabilised†), combat knife (Melee; 1d5+3 R; Pen 0; Primitive) Gear: 2 reloads for pulse carbine, 2 reloads for pulse pistol, 6 Tau photon grenades†, blacksun filter†, bonding knife†, field rations, Customised XV9 Hazard Battlesuit††
 
 †See the Tau sidebars on pages 112-114. ††Customised XV9 Hazard Battlesuit: When the situation allows, Commander Skyroar prefers to take the field in her Customised XV9 Hazard Battlesuit (see sidebar above), thundering in to meet her foes personally at closer range and blinding them with her battlesuit’s photon casters so her cadre can tear them apart with sustained fire.
-
-93
 
 <!-- page 94 -->
 
@@ -2655,8 +2479,6 @@ of surprise, Modren’s fleet swept
 down on them in a maelstrom of
 
 lance batteries, plasma fire, and
-
-94
 
 vicious boarding actions. The action cost him many men and ships, but Modren secured victory and, more importantly, more of the relics the Chaos vessels were carrying.
 
@@ -2736,8 +2558,6 @@ The first few years aboard the fleet gave Forcyz several new avenues to explore 
 
 It was during a seismic survey of a series of particularly dense moons that Forcyz and Vir Modren crossed paths for the first time. Forcyz and a skeleton crew of servitors and indentures had been left aboard the great Explorator vessels while the survey teams and senior Tech-Priests conducted their assessment of the moons. Alerted to the presence of a second group of vessels approaching his position, Forcyz at first dismissed the incoming group of ships as little more than a band of pirates. He believed they would soon move on once they realised the scope of the force they faced. Instead of giving the order to form a defensive position, Forcyz idly began a detailed scan of the arriving ships in order to log their classifications and report their whereabouts. Something about the design of these vessels gave him pause. These were not stock hulls, nor were they simple modifications and upgrades on a recognisable class. At first, Forcyz assumed
 
-95
-
 <!-- page 96 -->
 
 they were a small Rogue Trader fleet. He knew the wildly flamboyant and independent Rogue Traders loved their unique ship designs, but there was something more, something he couldn’t place. His cogitations were soon interrupted by the first volley of weapons fire. Throughout the engagement, Forcyz remained rooted to the sensorium, absorbing every detail of the attacking craft. He noted their unorthodox tactics and their reliance on agility over armour. He saw their use of non-standard weapons batteries and marvelled at their seamless integration of Imperial and heretical technologies. The desire to learn how this symbiosis had been achieved overcame all thoughts of organising a battle plan or even issuing orders to flee. The Mechanicus fleet was swiftly overwhelmed, despite their greater numbers and superior firepower.
@@ -2751,8 +2571,6 @@ withholding information about
 the relics from him. The truth
 
 is far worse.
-
-96
 
 Forcyz has become utterly corrupted by the relics gifted to him for study. Unbeknownst to Modren, Forcyz has successfully captured Warp Entities in his terrible machines and has begun to build an army of his own. An army that, when unleashed, may well spell doom for Modren’s entire domain.
 
@@ -2820,15 +2638,11 @@ Dozens of sleek, black craft slid silently from the void. They came at the stric
 
 The order was given for the Sacrament of Judgement and a handful of other vessels to engage the raiders, thus buying the remainder of the fleet time to get underway and make Warp. Sabina’s life and the lives of countless crew were to be sacrificed so the pompous and pointless senior officers could escape. Determined that this would not be her end, Sabina contacted Vir Modren and asked for his assistance. The Rogue Trader’s ships were already some distance away when they received Sabina’s distress call. Despite the risks, Modren came about and moved to engage the raiders hounding the limping Sacrament of Judgment. The surprise counter attack took the raiders off guard, buying Sabina and her attending escort ships enough time to disengage. Together with the Rogue Traders’ ships they conducted a fighting retreat. More concerned with the ships they had already crippled and the plunder to be found therein, the raiders did not pursue.
 
-97
-
 <!-- page 98 -->
 
 Following their successful flight from the ambush, Sabina discovered that she was the highest-ranking officer on board to have survived. She assumed command of the ship and began a bloody cull of the weak and ineffectual officers beneath her. Shortly after completing her coup she was contacted by Vir Modren. The scion had lost a great many of his ships in his rescue effort and was interested in forming an alliance with the newly minted captain. Sabina laid down her terms of acceptance. She was to be given free rein to command her ships as she saw fit, appointing only those officers who proved their worth and ignoring all conditions of birth or bloodline. Modren eagerly agreed. At that moment, Sabina Alsunet turned her back on the Imperium forever.
 
 Since their agreement, Sabina has proven her loyalty and commitment to Modren time and time again. She was there when he cast down his father and seized the Warrant of Trade, she stood by him during the retreat to the uncharted zones of the Expanse, and she supported him when he began to amass his court of killers and aliens. In return, Modren has made her his Fleet Master, giving her command of his entire fleet, a job that she performs with admirable skill. Lately, the arrival of the Tech-Priest Forcyz and the nature of his experiments have given her a deeply unsettling feeling in the pit of her stomach, but she will stand by Modren no matter what the cost. After all, she owes him her command and her life.
-
-98
 
 #### Fleet Master Alsunet
 
@@ -2906,8 +2720,6 @@ surrounded and butchered. Makara
 
 left none alive.
 
-99
-
 <!-- page 100 -->
 
 Following his victory, Makara set about establishing command of the slavers’ ship. Many of the vital crew members were slaves themselves and eagerly joined Makara when he offered them their freedom. Of the remaining pilgrims, dozens tried to sway Makara to return to Maccabeus Quintus so they could continue their holy trek. The newly established ship’s captain flushed them from the airlocks, watching their writhing bodies twist silently in the aching cold of the void.
@@ -2925,8 +2737,6 @@ Movement: 4/8/12/24 Wounds: 19 Armour: Blood-stained armoured uniform (4 All)
 Total TB: 3
 
 Skills: Awareness (Per), Carouse (T), Command (Fel), Concealment (Ag), Dodge +10 (Ag), Intimidate +10 (S), Pilot (Voidship) (Ag), Scrutiny (Per), Shadowing (Ag), Silent Move (Ag) Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Universal), Battle Rage, Berserk Charge, Blade Master, Crushing Blow, Jaded, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Swift Attack, Two Weapon Wielder (Melee), Wall of Steel Traits: None Weapons: Chainaxe (Melee; 1d10+8 R; Pen 2; Tearing), pitaxe (Melee; 1d10+5 R; Pen 0; Toxic), shot-raker gun (Basic; 20m; S/–/2; 2d10 I; Pen 1; Clip 10; Reload Full; Scatter) Equipment: Trophies, stolen command sceptre, torn fine coat, flask of rum
-
-100
 
 #### Gargoff ‘Eadbreaka
 
@@ -2951,8 +2761,6 @@ Although unhappy he was defeated by a mere human, Gargoff serves Modren well. Th
 (8) 61 19 52 49 33 28 31 35 20
 
 Movement: 3/6/9/18 Wounds: 19 Armour: Scavenged plates (5 Body, 3 Arms, Legs) Total TB: 8 Skills: Awareness (Per), Barter (Fel), Carouse (T) +20, Command (Fel), Common Lore (Koronus Expanse, Ork), (Int), Intimidate (S) +20, Navigation (Surface, Stellar) (Int), Survival (Int) +20 Talents: Basic Weapon Training (Primitive, SP), Berserk Charge, Counter Attack, Crippling Strike, Crushing Blow, Dual Strike, Furious Assault, Hardy, Iron Jaw, Melee Weapon Training (Universal), Pistol Weapon Training (Primitive, SP), Resistance (Cold, Heat), Speak Language (Low Gothic, Ork) (Int), Swift Attack, True Grit, Two-Weapon Wielder (Melee), Unarmed Master, Unarmed Warrior Traits: Brutal Charge, Mob Rule†, Sturdy, Unnatural Toughness (x2) Weapons: Choppa (Melee; 1d10+6 R; Pen 2; Tearing; Unbalanced), power klaw (Melee; 2d10+5 E, Pen 10; Power Field, Tearing, Unwieldy) Equipment: Grisly trophies, shiny medals, battered “uniform” †Mob Rule: Orks grow in confidence and brutality in the company of their own kind. For every additional ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning.
-
-101
 
 <!-- page 102 -->
 
@@ -2981,8 +2789,6 @@ They were shaped like Eldar but lacked all refinement
 and grace. Dressed in odd scraps of armour and
 
 possessing weapons of murderous power, there
-
-102
 
 was little doubt these must be the creatures responsible for the attack of his world. As he explored, a sudden, utter terror gripped Alasiel’s heart and he began to run. His crew called after him, chasing him through the ruined streets until eventually they found him in the wraithbone gardens. Alasiel stood, motionless amidst the ruins of his once beloved gardens, surrounded by the remains of the devastated infinity circuit. Dozens of spirit stones lay strewn about him, many of them cracked and broken, their light forever snuffed. As Alasiel stood and wept, he realised that many, perhaps most, of the stones were missing; taken by the hateful creatures who had wrought this carnage. Slowly, the sorrow that consumed him was replaced by anger, a righteous fury that burned with the heat of a star.
 
@@ -3024,8 +2830,6 @@ Despite his oaths to the Inquisitor, Hesteron is deeply unsettled by the presenc
 
 Movement: 2/4/6/12 Wounds: 14 Armour: Flak coat (3 Arms, Body, Legs) Total TB: 3 Skills: Awareness (Per), Barter (Fel), Carouse (T), Command (Fel) +10, Common Lore (Imperial Creed, Imperial Navy, Imperium Jericho Reach), Dodge (Ag), Literacy (Int), Navigation (Stellar) (Int) +10, Pilot (Space Craft) (Ag), Scholastic Lore (Heraldry, Tactica Imperialis) (Int), Secret Tongue (Military), Speak Language (Low Gothic) (Int), Trade (Voidfarer) (Ag) Talents: Basic Weapon Training (Universal), Die Hard, Iron Discipline, Master & Commander, Melee Weapon Training (Universal), Peer (Imperial Navy), Pistol Weapon Training (Universal) Traits: None Weapons: Naval pistol (Pistol; 20m; S/3/–; 1d10+4 I; Pen 0; Clip 6; Reload Full; Tearing), officer’s cutlass (Melee; 1d10+3 R; Pen 0; Shocking) Equipment: 4 reloads for naval pistol, ceremonial dress uniform, respirator
 
-103
-
 <!-- page 104 -->
 
 #### Diamnas Char
@@ -3049,8 +2853,6 @@ a vital weapon from
 the enemy’s arsenal,
 
 one that none of Diamnas’
-
-104
 
 superiors knew existed. It would therefore be better for Diamnas’ long-term survival if he were thought to have perished along with his team in a failed recon mission. Still reeling from the shock of what he had witnessed, Diamnas agreed to leave with the Inquisitor and entered into his service.
 
@@ -3140,8 +2942,6 @@ Scream, Delude, Compel, Force Bolt, Telekinetic
 
 Weapon, Storm of Force
 
-105
-
 <!-- page 106 -->
 
 #### Shaper T’naak
@@ -3153,8 +2953,6 @@ Caring little for the human culture and knowing even less about Modren’s true 
 T’naak’s loyalty to Modren is adequate for now. As long as the Rogue Trader continues to allow his Kroot to vent their battle lust as they see fit and to take their fill of the plunder, in both goods and sustenance, he sees no reason to alter their arrangement.
 
 Although born and raised far from Pech, T’naak, like all Kroot, feels a deep spiritual connection to the world of his species’ birth and has led his kindred to revere this connection and the oaths they swore to the Tau Empire.
-
-106
 
 #### T’naak
 
@@ -3196,8 +2994,6 @@ Total TB: 4
 
 Skills: Awareness (Per), Barter (Fel), Dodge (Ag) +10, Forbidden Lore (Ruinous Powers), Intimidate (S) +20, Speak Language (Low Gothic) (Int) Talents: Basic Weapon Training (Bolt, SP), Battle Rage, Berserk Charge, Chem Geld, Counter Attack, Crippling Strike, Crushing Blow, Fearless, Frenzy, Furious Assault, Hatred (Servants of the Imperium), Iron Jaw, Last Man Standing, Lightning Attack, Resistance (Psychic Techniques), Swift Attack, True Grit Traits: Brutal Charge Weapons: Chainaxe (Melee; 2d10+8 R; Pen 2; Tearing; Unwieldy) Equipment: Skull trophies, respirator
 
-107
-
 <!-- page 108 -->
 
 #### Auberon Sheol
@@ -3211,8 +3007,6 @@ Savant Jarvik Koskic had watched Sheol’s ascent with great interest and knew t
 His money ran out shortly after his arrival in the Expanse, and he was unceremoniously given to a slave ship to pay off his debt. The slavers were bound for Vir Modren’s burgeoning domain, and Sheol quickly ascertained the power structure of his new home. He began to make himself irreplaceable to the taskmasters, spying on his fellow slaves and selling information for better treatment. When he uncovered a plot concerning a riot and possible assault on the holdings of Modren himself, the price he claimed was his freedom and a place in Modren’s court.
 
 Sheol currently acts as Modren’s seneschal, running the day to day affairs of the Rogue Trader’s household, all the while building his own power base and spying on his master’s courtiers. Several potential coups have been stopped before they even began thanks to Sheol’s skills.
-
-108
 
 Auberon Sheol hides his true nature under a clever disguise. Fawning and obsequious to Modren and his inner circle while haughty and imperious to the lesser members of Modren’s court, few suspect the true extent of his knowledge.
 
@@ -3260,8 +3054,6 @@ His impenetrable resolve is a constant frustration to his captors, and he believ
 
 Movement: 1/2/3/6 Wounds: 9 Armour: None Total TB: 2 Skills: Awareness (Per) +20, Common Lore (Tau Empire) Charm (Fel) +20, Dodge (Ag), Inquiry (Fel) +20, Logic (Int) +10, Medicae (Int), Scrutiny (Per) +20, Speak Language (Tau, Low Gothic) (Int), Tech-Use (Int) Talents: Master Orator, Resistance (Fear, Psychic Techniques) Traits: None Weapons: None Equipment: None
 
-109
-
 <!-- page 110 -->
 
 ## SUPPORTING CAST
@@ -3287,8 +3079,6 @@ Movement: 3/6/9/18 Wounds: 15 Armour: Enforcer light carapace (5 All) Total TB: 
 #### Servitor
 
 Magos Forcyz has constructed a number of gun and combat servitors to aid the defence of his laboratory and manufactorum complex. These servitors serve as Forcyz’s bodyguards and will fight fearlessly and to the death. GMs can use the rules for Battle Servitors on pages 374–375 of the Rogue Trader Core Rulebook.
-
-110
 
 #### Heretek Disciple
 
@@ -3352,8 +3142,6 @@ Heldrakes are massive and incredibly destructive Daemon Engines with a draconic 
 
 Move: 12/24/36/72 (6/12/18/36) Wounds: 48 Armour: Machine (12 All) Total TB: 12 Skills: None Talents: None Traits: Auto-Stabilised, Daemonforge, Daemon Engine (6), Flyer (12), Hoverer (6), Machine (12), Size (Enormous) Weapons: Hades autocannon (Heavy; 300m; 3/6/12; 3d10+8 I; Pen 6; Storm) or baleflamer (Heavy; 45m; S/–/–; 2d10+3 E; Pen 6; Flame), talons (Melee; 2d10+10 R; Pen 6; Tearing), wings (Melee; 3d10+5 R; Pen 6)
 
-111
-
 <!-- page 112 -->
 
 ## TAU NPCS
@@ -3383,8 +3171,6 @@ Type: Half Action Subtypes: Concentration Until the beginning of his next Turn, 
 #### For The Greater Good!
 
 The Tau value the group over the self, and trust their comrades and commanders to always choose the best course of action. This enables every Tau to follow orders without hesitation or doubt. Once per encounter, a Tau NPC may gain a +10 bonus to a Test made while directly following an order from another Tau character. Additionally, if this order places the Tau NPC into substantial danger to benefit the group as a whole, this bonus increases to +30 (GM’s discretion).
-
-112
 
 #### Tau Technology
 
@@ -3442,8 +3228,6 @@ Prerequisites: None Tau prefer ranged combat over barbaric melee, and seek to cu
 
 Prerequisites: None Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion. Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
 
-113
-
 <!-- page 114 -->
 
 #### Tau Weaponry
@@ -3476,12 +3260,12 @@ Anyone caught within the blast radius of a Photon Grenade must make a Challengin
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ion Rifle | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 | Near Unique |
-| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 | Very Rare |
-| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 | Very Rare |
-| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 | Very Rare |
-| Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 | Near Unique |
-| Tau Photon Grenade | Thrown | SBx3m | S/–/– | — | — | — | — | Blast (12) | 0.5 | Rare |
+| Ion Rifle | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
+| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
+| Tau Photon Grenade | Thrown | SBx3m | S/–/– | — | — | — | — | Blast (12) | 0.5 kg | Rare |
 
 #### New Weapon Quality: Felling
 
@@ -3490,8 +3274,6 @@ To kill powerful foes often requires fearsome weapons or special rounds with the
 #### New Weapon Quality: Proven (X)
 
 Weapons with a Proven Quality always inflict massive trauma and treat any Damage die result lower than the value of the Proven Quality (X) as if it were X instead. Thus, a Proven (3) weapon would treat any die result for Damage of 1 or 2 as a 3.
-
-114
 
 #### New Weapon Quality: Overcharge (X)
 
@@ -3523,8 +3305,6 @@ Movement: 2/4/6/12 Wounds: 13 Armour: Tau combat armour (6 All) Total TB: 3 Skil
 
 Movement: 2/4/6/12 Wounds: 15 Armour: Tau Combat Armour. (6 All) Total TB: 3 Skills: Awareness (Per), Command (Fel) +10, Common Lore (Tau Empire) (Int)†, Dodge (Ag), Medicae (Int), Pilot (Battlesuit) (Ag)†, Scholastic Lore (Tau War Doctrine) (Int) +20† Talents: Bonding Ritual†, Combat Formation, Fire Caste Weapon Training†, Greater than the Sum†, Strength Through Unity†, Supporting Fire†, Tactical Flexibility† Traits: Exemplar of Unity, For the Greater Good! Weapons: Pulse rifle (Basic; 150m; S/2/4; 2d10+3 E; Pen 4; Clip 36; Reload Half; Gyro-Stabilised†) or Pulse Carbine (Basic; 60m; S/–/3; 2d10+2 E; Pen 4; Clip: 24; Reload Half; Gyro-stabilised†) or Rail Rifle (Basic; 150m; S/–/–; 2d10+3 I; Pen 4; Clip 12; Reload Full; Felling†; Proven [3]†) Equipment: 2 reloads for primary weapon, micro-bead, 2 Tau photon grenades, target lock
 
-115
-
 <!-- page 116 -->
 
 ## IMPORTANT VESSELS
@@ -3549,8 +3329,6 @@ Special Rules and Modifier Summary The following modifiers apply to the Ardent B
 
 • All piloting and Navigation Tests made gain a +5 bonus. • Ballistic Skill Tests to fire the ship’s weaponry gain a +10 bonus.
 
-116
-
 <!-- page 117 -->
 
 #### Sacrament of Judgement
@@ -3572,8 +3350,6 @@ Port and Starboard Mars Pattern Macrocannon Broadsides: (Macrobattery; Strength 
 Special Rules and Modifier Summary The following rules and modifiers apply to the Sacrament of Justice:
 
 • As long as the bridge remains undamaged, all Command Tests made by the captain gain +5 and all Ballistic Skill Tests to fire shipboard weapons gain +5. • Once per engagement the Sacrament of Judgement may apply a –20 penalty to all Ballistic Skill Tests made to attack it for the next 1d5+1 strategic turns. Torpedoes suffer –30 penalty instead.
-
-117
 
 <!-- page 118 -->
 
@@ -3597,8 +3373,6 @@ Special Rules and Modifier Summary The following rules and modifiers apply to th
 
 • When effecting long term repairs, this ship may repair an additional +2 Hull Integrity if the repairs succeed. • When calculating the damage caused by the Gilded Claw’s disruption macro cannon weapon, for every five damage that exceeds the target’s Void Shields, one randomly determined Component becomes Unpowered. Additionally the macrobattery’s damage is not affected by Armour, however, this damage cannot cause critical hits nor deal damage to Hull Integrity. The disruption macro cannon may only be combined into a salvo with other disruption macro cannon weapons.
 
-118
-
 <!-- page 119 -->
 
 #### Deffstorm
@@ -3616,8 +3390,6 @@ Prow Kannonz: (Macrobattery; Strength 1d5+2; Damage 1d10+3; Crit Rating 5; Range
 Modifier Summary The following modifiers apply to the Deffstorm:
 
 • +10 bonus on all Command Tests involving boarding actions and Hit and Run Attacks. • +10 bonus on all Pilot Tests to increase speed. • +1d5 Speed during any manoeuvre action when the ship does not turn. • –10 penalty on all tests made when on silent running.
-
-119
 
 <!-- page 120 -->
 
@@ -3638,5 +3410,3 @@ Essential Components Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life
 Modifier Summery The following modifiers and rules apply to the Shadow’s Edge:
 
 • –1 Movement if heading towards the nearest sun, +1 Movement if at a right angle, no effect if moving away. • Add 1 to Crew Population loss suffered. • Subtract 1 from Morale Loss suffered (to minimum of 1). • –40 on any test to hit the Shadow’s Edge with lances, torpedoes, attack craft or by ramming. –20 to hit the Shadow’s Edge with macrobatteries. • –30 on any extended Action involving Detection. • Torpedoes negate Turret Rating bonuses and use Seeking Rules.
-
-120

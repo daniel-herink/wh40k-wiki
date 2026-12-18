@@ -1,6 +1,6 @@
 ---
-title: "Astartes Storm Bolter For additional weapons beyond standard issue"
-slug: astartes-storm-bolter-for-additional-weapons-beyond-standard-issue
+title: "Astartes Storm Bolter"
+slug: astartes-storm-bolter
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -11,7 +11,7 @@ sources:
 class: ["Basic"]
 ---
 
-# Astartes Storm Bolter For additional weapons beyond standard issue
+# Astartes Storm Bolter
 
 ## Stats by game line
 

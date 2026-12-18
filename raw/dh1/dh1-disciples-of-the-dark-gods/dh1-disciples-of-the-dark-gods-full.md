@@ -23,8 +23,6 @@ body_font_size: 10.0
 
 ST 41 DARKNESS OF THE MILLENNIUM
 
-1
-
 <!-- page 3 -->
 
 D
@@ -127,8 +125,6 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 #### INTRODUCTION
 
-3
-
 <!-- page 5 -->
 
 . d it down e swallowe cent as h h sweet s nose wit filled his mouth but r in his was bitte he poison he dais alice on t drained ch aced the and repl he thought he dead, T truly amongst t am Now I ne. e iron cro before th
@@ -138,8 +134,6 @@ n o show a ced arm t alliper-bra raised a c said and he crone errod,” t sitor 
 astion of the B nd courts hambers a he upper c r below t to pass fa permitted had been He earer save a b here none wyrm w over the ’s triumph Emperor l of the great sea , past the Serpentis secrets he lesser e where t ter archiv of the ou catacombs into the far below ter, and l might en of the sea f e tread o les and th gun-muzz ollowed by ps were f ls, his ste outer leve in those . Even were kept res uch measu igilant. S forever v protocols execution nsors and -tuned se heir witch ervitors, t sentinel s by their perturbed e was not os and h oly Ord of the H fortress within a uncommon were not e alcove d saw th ubliette an deepest o rs to this ramed doo e torch f roached th e had app Yet as h presence. ind: -trained m his well ad rise in tomed dre n unaccus had felt a er it, he atched ov ne who w of the cro ledge? uch know n, after s what the ond, and its me bey What awa
 
 glasses. ound hour wo iron-b -turning t crone, up said the runs out,” the sand ime until ave the t “You h chalice. tied poison o the emp is next t on the da the other , placing Herrod d one to one hande The cr dead,” the ngst the emain amo wish to r do not ght if you econd drau ink my s n and dr must retur “You . She her eyes old blue of ing the c er reflect of the tim e crystals relish, th ith some xplained w crone e . far worse ar older, mething f is one, so servitor th no mere smiled,
-
-4
 
 <!-- page 6 -->
 
@@ -161,8 +155,6 @@ Herro d stepped out and t he cage a scended in to the da rkness ab ove. Alon e n
 
 ### “You w ill find w hat you s eek, H errod! Y ou are h ere. You have alw ays been h ere.”
 
-5
-
 <!-- page 7 -->
 
 ## Introduction T
@@ -180,8 +172,6 @@ Mutants, Heretics, and Psykers threaten the Imperium from amongst its people. Th
 The alien is the enemy lurking amongst the cold, bleak expanses of space where mankind is either slaves, pawns, or prey. This chapter exposes some of the remorseless inhuman antagonists who lurk within the Calixis Sector and plot the downfall of the Imperium of Man. Chapter IV: Malleus
 
 No more malicious and persistent opponent of the Emperor’s will exists than the powers of the Warp. Herein you will find some of the daemons and warp-spawned abominations who corrupt and consume the human soul. Many residents of the Calixis Sector are tempted by the dark forces of sorcery or join the madness of Chaos cults detailed within this chapter.
-
-6
 
 #### Chapter V: The Enemy Within
 
@@ -221,8 +211,6 @@ Glimpses of the Truth
 
 n this chapter you will find fragments of material relating to the Propheticum Hereticus Tenebrae, the Prophecies of the Tyrant Star. Long ago, deep within the heart of the region of space that would one day become known as Calixis, whispers foretold a baleful black sun, drifting on aetheric winds, that would appear without warning and bring terror to all. Over time such myths gave form to prophecies concerning a nightmare star. These prophecies predict calamitous events and the coming of universal ruin, warning of a threat that once was and shall be again, of the death of nations and of worlds laid waste. The prophecies are fragmentary, puzzling things that talk of events yet to come to pass, of a widening shadow of terror, destruction, and misrule. Yet the precise meaning of what is to come eludes even those scholars who have spent their lives devoted to the lore of the unknown. The Hereticus Tenebrae is a thing that hovers maddeningly close to revelation and understanding, and yet eludes the grasp of the sane and insane alike. Of course, the most troubling aspect of this mystery is that whatever the “thing” is that men have come to know as the Tyrant Star, it is in some measure terrifyingly real, a s the planets it has laid to ruin can testify. What follows contains no definitive answers to the riddle of the Hereticus Tenebrae. However, you may catch a glimpse of the great and terrible truth, and your insights may act as a springboard to games of terror and star spanning campaigns designed to thwart the rise of darkness, horror, and blood.
 
-8
-
 #### Guidance for the Game Master
 
 Throughout this book are sidebars filled with information that may be of particular interest to Game Masters (GMs) running Dark Heresy campaigns. Content ranging from advice on incorporating a particular heretical organisation into an existing campaign to tips on roleplaying various traitors and villains can all be found within these sidebars. Naturally, it is up to each individual GM to determine how best to use such information. Using the Hereticus Tenebrae
@@ -259,8 +247,6 @@ The astropathic staff attached to the expedition inform me that the obelisk broa
 
 ///This preliminary report was the only one to be transmitted prior to the loss of the entire expedition—Reasons unknown.///
 
-9
-
 <!-- page 11 -->
 
 Last night I dreamt of the tower again. I stood on its pinnacle and I felt the wind on my face. I watched the darkness spreading as the storm rose. My face was turned to the oncoming storm and I could not look away. The world shook and the stars were lost as the lightning struck. I saw in that flash that the world was turned into a pale thing over which clammy shapes crawled, their eyes lidless and black, but they cried out with the voices I knew. The world grew darker with every peal of thunder. As always, I first saw him in the distance- a far away silhouette of a man unmoving, cut out of the sky, made bright by the lightning flash. The thunderclaps came faster, like measured and monstrous steps, and with every flash of lightning the still man was nearer. With the pace of a beating heart he drew closer and I could see his eyes. They were dark and filled with the stars stolen from the sky. Each night I wake later and he is nearer to me than when I woke on the previous night. Last night he advanced to the foot of the tower.
@@ -272,8 +258,6 @@ Last night I dreamt of the tower again. I stood on its pinnacle and I felt the w
 #### When the Tyrant Star Rises
 
 The Tyrant Star can be used as a catastrophic event that can have profound repercussions for Player Characters and your campaign. Presented here are a few guidelines for how such an event can be represented. Foreshadowed: The rise of the Tyrant Star is always foreshadowed by events that grow in severity. These omens could be in dreams and visions, in the ravings of madmen, or in strange and inexplicable events. There may also be other signs, such as palpable fluctuations in the warp that may be sensed by characters with the Psyniscience skill. Social unrest, panic, and the worst of human nature coming to the fore also precede the rise of the star. Whatever signs you chose to foreshadow the arrival of the Tyrant Star, the players should feel the tension and air of doom mount, day by day, hour by hour, and minute by minute. Apocalyptic: When the star does rise, the effect should be apocalyptic. Mass riots, hallucinations, reality fracturing, daemons manifesting, and ordinary people filled with a lust for murder, as well as fires, eruptions of lava, and earthquakes, are but a few of the possibilities. Of course the actual rising of the star can have any or all of these effects; the most important thing is that it should feel like the end of all things for those caught up in it. Lasting: Worlds do survive the coming of the Tyrant Star, but they never do so unchanged. Cults who focus worship around the “dawn of darkness” or adore light as a saving grace may spring up in the wake of the Tyrant Star. As the coming of the Tyrant Star is an apocalyptic event, the society and infrastructure of a world visited by it is bound to be profoundly scarred, with prosperity and optimism likely in short supply. There may also be subtler, long-term effects such as an upsurge in the number of psykers, children born with the same strange mark on their flesh, or greater instances of mutation and madness. These long-term effects can form the basis for investigations if you want to include the Tyrant Star in your campaign but do not want to have the Acolytes present at the actual rising of the star.
-
-10
 
 <!-- page 12 -->
 
@@ -301,8 +285,6 @@ Interrogation by Explicator Brehan of the members of the Bearers of the Mirrored
 
 [cont.]
 
-11
-
 <!-- page 13 -->
 
 [edited interrogation transcript begins]
@@ -324,8 +306,6 @@ At this point the subject dissolved into oaths, curses, and eventual continual s
 #### Statement of Colony Governor Braygan
 
 Formally dictated to Investigator Legates Syranus and Tesson prior to the Governor’s official execution by quartering 389.M40, Locara colony, Drusus Marches, Calixis Sector.
-
-12
 
 I am Calid Braygan, formerly Governor Braygan of the Locara colony. I am a heretic. I make this confession before the servants of the Emperor in the hope of gaining absolution for my soul and the soul of my child.
 
@@ -363,8 +343,6 @@ I remain, as ever, your most faithful servant.
 
 *** NAME CLASSIFIED ***
 
-13
-
 <!-- page 15 -->
 
 ///The following text was recovered from a sealed scroll case found clutched to the chest of a desiccated corpse on the hulk Lost Pilgrim, found drifting in the Hazeroth Abyss. The identity of the corpse could not be ascertained. ++ADM8567///
@@ -401,8 +379,6 @@ The enforcers have declared a curfew and forbidden all travel. I hope my master 
 
 I must record what is happening. I was awake in the half-light of the morn and watched the sun rise. It rose, Emperor save me, but it rose black. At the moment of its rising, the city screamed. Things roam the streets and I see the claw mark on them all. They are changing. I do not know what they are becoming. I saw my master, his skin pale and stretching, eat the corpse of a servant. I have barred the door. The house is burning. I seal this record and someone must find it, someone must know. I dared to look in the mirror. I have the mark on my skin and I am not sure that it was my reflection looking back at me.
 
-14
-
 /// The above events described as taking place in Sinophia Magna correspond to no record of past events. ++ADM2190///
 
 <!-- page 16 -->
@@ -421,8 +397,6 @@ SIFIED ++ ++ CLAS
 
 72-4811B OM-9741-2
 
-15
-
 <!-- page 17 -->
 
 CLASSIFICATION: DARK RHO DATE: 128.811.M41 AUTHOR: *** NAME CLASSIFIED *** SUBJECT: Partial Account//Attrib. Unknown//ZD//KOMUS RECIPIENT: Inquisitor Shakletarn
@@ -432,8 +406,6 @@ I know not the value of the following towards your principal direction of invest
 Prime: The account is alleged to have originated on Zillman’s Domain (designate Feudal - Josian Reach), author unknown, and I believe it remains amongst the most viable accounts of the manifestation of Komus. Efforts to confirm its veracity have continued to remain elusive. I leave it to your judgement and discretion.
 
 [TRANSLATED INTO LOW GOTHIC FROM DIALECT LOCAL TO ZILLMAN’S DOMAIN]
-
-16
 
 Within mine own heart a blackness festers and no dawn shall radiate its clean wash over me. I script this missive in trust that mine own soul shall be taken into the arms of the most Holy Emperor regardless of the sins of mine eyes, tongue, and inked fingers. Forgive me.
 
@@ -463,8 +435,6 @@ The final refe rence I found is r elatively recent ( from the time of Lord Milit
 
 ### Chief Curato r Obscuro of the Tricorn Palace
 
-17
-
 <!-- page 19 -->
 
 essel, the lander v unknown age of an the wreck vered in ment reco aracan tout frag plicator L ///Prin ommand of Ex nder c te team u 1 by acoly 201.m4 ps, Dusk ine Swam Ghrendal 0/// .317 . ++ADM unknown d origin nation an aft desig Wolfe. Cr
@@ -478,8 +448,6 @@ y Hardcopy Auxiliar estroy Transmit/D Encrypt/ ve: Prol X urity Archi High Sec e
 tted+++ Not Permi Inquiry Is +++Further
 
 E+++ Y AFTER US Y HARDCOP +++DESTRO
-
-18
 
 <!-- page 20 -->
 
@@ -537,8 +505,6 @@ His wi fe crept in from the dark, he r grey can vas shaw l drawn u p around her 
 
 ### The tags slid from his grasp and shatt ered, ice-b rittle on t he hard floor.
 
-20
-
 <!-- page 22 -->
 
 ## Chapter II: Hereticus
@@ -561,15 +527,11 @@ eresy, false belief, political corruption, the danger of religious schism, treac
 
 “True heresy” as it concerns the Ordo Hereticus is crudely defined as: adhering to, promulgating, or acting on a theological or political doctrine contrary to the orthodoxy of the Ministorum Creed or Lex Imperialis (which is itself considered of divine impute, being based upon the word and gift of the Emperor). In practical terms, the crime of heresy covers a multitude of sins ranging from the denial of the Emperor’s divinity and direct rebellion against the rule and rights of the Adepta to all manner of blasphemies and irreligious practice. In broader use, heresy, as expounded from the pulpit by Imperial confessors, is coined as a pejorative term to define any crime, sin, or deviancy of thought that the Imperium’s moral guardians find objectionable. However, the Imperium is a truly vast place with countless variations of culture and doctrine, not all of which fit together comfortably. The extent of the fervour with which heresy in this sense is treated and just what is considered “heretical” by the fanatics and extremists of a given world over another can vary enormously.
 
-21
-
 <!-- page 23 -->
 
 ## The Crimes of Bodily Corruption and Witchcraft
 
 The fundamental nature of what it is to be human is under constant threat by the mutant and the psyker. Corrupted in flesh, to the Ordo Hereticus the mutant represents deviation from the physical norm and a potential taint of Chaos. With mutation, it is commonly believed that spiritual corruption and depravity often follows as naturally as carrion draws vermin. Under Lex Imperialis and the pronouncements of the Ministorum Creed, to be a mutant is to be removed from humanity. It is to be accursed and become the enemy simply by virtue of existing. Many mutants, who are more rightly classed as abhuman because their bodies have been deformed by generations of industrial pollution or exposure to alien biospheres and are thus utterly blameless of warp taint, are still rendered suspect and are often the victims of the zealot’s wrath. However, more measured and reasoning factions within the Ordo Hereticus do see and make the distinction, preferring not to waste their time rounding up a few chem-dregs when real deviants may be hiding behind a wealthy façade. These elements favour a pragmatic approach of brutal enforcement and vigilance. Others of a more Puritan mind favour the simpler solution of simply destroying them all…just to be safe. This latter course of action meets stiff resistance and can make such Inquisitors powerful enemies on worlds whose entire economies rely on an underclass of abhuman labour to survive and prosper. On the whole and for the good of the wider Imperium, the pragmatist’s approach of the control and repression of mutants wins out. However, when warp taint or rebellion rears its head, the powers of the Holy Ordos let slip the Emperor’s hounds and whole worlds may be heaped high with pyres as a result. The witch, by comparison, poses a danger far greater than any other traitor or heretic, embodying a constant threat to the souls and lives of all those around them. Not only are such individuals potential avenues by which the horrors of the warp may be unleashed on the unsuspecting mass of humanity, but their unrestrained and often untrained psychic powers make each and every one of them a potential cataclysm waiting to happen. Each is capable of crimes and atrocities (by accident or design) unimaginable to the average citizen, from causing spontaneous fires and waves of nightmares, to the wilful enslavement of others as living puppets and the slaughter of innocents by no more than a stray thought. The persecution of the witch and the rogue psyker is the central goal of many within the Ordo Hereticus and it is a dangerous task indeed. It calls for the utmost guile, ruthlessness, and savvy, for few prey are more dangerous.
-
-22
 
 ##ORDO HERETICUS 1.5839.117.40## Logged In ---------------------------------------- >>CLEARANCE LEVEL: Crimson-Five >>Cults Targeted/Purged >>Sector Calixis: Malfian Sub >>Time Ref: 107.3-107.71.M41 +The Ghost Heart (Endrite/Malfi) +The Epicures of Kos (Malfi) +The Raknun Clan (Void) +The Adrodyne Iconoclasm (Malfi) +The Glorious Workers Unity (Synford) +The Sightless Gaze (Malfi/Sleef/Dusk) +The Lament of Charity (Aunuath) +The Sorrowful Brethren (Landunder) +Goarca Sul (Kenov III) +The Broken Wheel (Lind/Clove) +Shard 12-4-57+ (Void) +The Balthus Apostasy (Sub-Sector) +Guardians of the Opal Fountain (Lacusta) >>Cogitation Interrupted >>Machina Interdictus ***137 Records Yet to Display*** +INITIATE PROTOCOL “APOSTASY GAMBIT”+
 
@@ -589,8 +551,6 @@ Charismatic cults are the simplest in structure, as their organisation is based 
 
 Mystery cults are centred, as their name implies, on secrets. These secrets may concern a hidden network of power, a cache of forbidden lore, access to ancient prophecies, or other esoteric truths and important information. These secrets are held by a select group, forming an inner circle or oligarchy (often with several sub-tiers of rank), and are the foundation
 
-23
-
 <!-- page 25 -->
 
 of their power and authority. The cult’s members must submit to this group’s leadership and direction if they are also to gain access to the hidden secrets, and perhaps one day wield the cult’s power for themselves. Many mystical cults, religious sects, and those focused on occult lore follow this pattern, as do a surprising number of institutions who hide their inner workings with elaborate ritual and labyrinthine secrecy. Within the Imperium, arguably the largest single mystery cult is the Adeptus Mechanicus. The Priesthood of Mars hides their secrets well, even from their own numbers.
@@ -598,8 +558,6 @@ of their power and authority. The cult’s members must submit to this group’s
 #### Cellular Cults
 
 Perhaps the most efficient structure for a cult carrying out activities that risk regular exposure and persecution is the “cellular structure.” This kind of cult’s structure breaks down its membership into a series of small sub-groups, the cult’s cells. Cells, which range from a handful of individuals up to perhaps hundreds of members, are each devoted to carrying out a particular specialisation or a certain task or goal. Other than the select few, or an individual, who control the cell, none of the cell’s other members has any direct contact with the wider cult or even other cultists outside of his immediate circle and cell. This structure has the profound advantage that if any of its rank and file are captured or compromised, they may betray nothing that does not concern their own immediate cell, keeping the wider cult safe and its dealings and purposes secret. Indeed, this shell game may be carried further, with a particular cell’s leadership forming the rank and file of another,
-
-24
 
 smaller cell senior in authority, and that cell’s leadership part of another and so on. This can prove a phenomenally hard structure to successfully track and destroy and by its nature is highly adept at covert and independent operations. Many of the most dangerous cults and heretical groups who are sufficiently well organised operate a cell structure or at least organise their field agents into cells for this reason, as does, ironically enough, the Inquisition.
 
@@ -621,8 +579,6 @@ Necrophagic cults are the most blatantly heretical and terrible of all death cul
 
 Rarely encountered but insidious in nature, resurrectionist cults ultimately seek to conquer the secrets of life and death itself. Some resurrectionist cults preach a doctrine of the Emperor’s triumph over death and the conquest of human weakness, while others entreat darker masters, pursue utterly forbidden sciences, or hide baleful xenos or warp-spawned influences at their hearts. Often they espouse the goal of attaining physical immortality for the faithful and will go to unspeakable lengths to obtain their ends. More so than even the sanguinary cults, these groups attract insane and desperate individuals to their ranks, those who have lost everything, become the most degenerate heretics or follow the wildest of deviant creeds.. Some resurrectionists even practice ritual revivification to indoctrinate their members. The most extreme examples of such sects believe that the Emperor’s plan is for mankind to follow him into a blessed “immortality of the flesh.” They even claim that it is possible through the use of utterly forbidden archeaotech to free the Emperor from the Golden Throne to walk among his people, “dead-but-alive-everlasting” to quote the darkly renowned Credo Mortifex. Such cults are hated by both the Ministorum and the Adeptus Mechanicus and must throw up a murderous veil of secrecy and superstition in order to survive.
 
-25
-
 <!-- page 27 -->
 
 ## Psykana Obscura
@@ -630,8 +586,6 @@ Rarely encountered but insidious in nature, resurrectionist cults ultimately see
 “The light that burns brightest, burns briefest of all.” —Ancient proverb T
 
 he following section details a number of psyker Talents and powers that manifest themselves more rarely than those found in core rules in the Dark Heresy rulebook. Such abilities are uncommon, even among psykers, and are often the providence of the witch and the renegade whose powers have developed in isolation without the guidance of Imperial Sanctioning. These abilities often take a particularly macabre or sinister turn or represent the heights of mental power few can hope to reach. This section also contains information and rules for individuals with the equally rare “Pariah Gene,” more commonly referred to as Untouchables. These abilities are primarily intended for use with villains and NPC antagonists (and are found used in the various cult and character entries in this book), but GMs are free to also make them available to Acolytes if they wish, as Elite Advances.
-
-26
 
 ## New Psyker Talents
 
@@ -675,8 +629,6 @@ Difficult (–10) Toughness Test or suffer 1d5 R Damage, bypassing their Toughne
 
 Threshold: 11 Focus Time: Half Action Sustain: No Range: You You push yourself through the edge of the warp, slipping out of reality for a brief instant and reappearing in a different nearby location. A powerful trick, but dangerous and unpredictable in its effect. If this power is successfully manifested, the psyker is immediately moved to a point 1d5 or 1d10+2 metres away (chosen before rolling) from his starting location in a direction of his choice without regards to any intervening matter. However, he may not bypass warded barriers, void shields, Geller Fields, or the like. Special: If the use of this power means that the psyker would appear inside solid matter, he must pass a further Challenging (+0) Toughness Test. If this Test is successful, he is thrown backwards 1d5 metres away from the offending object and is Stunned for 1d5 Rounds. If this Test is failed, he is still hurled back and Stunned as previously described, but also take 1d10 X Damage (Body Location), which is not reduced by Toughness Bonus or armour. If the solid object encountered is another living thing, it too must pass a Challenging (+0) Toughness Test or become Stunned.
 
-27
-
 <!-- page 29 -->
 
 #### Suggestion
@@ -686,8 +638,6 @@ Threshold: 9 Focus Time: Half Action Sustained: No Range: 6m You introduce a sin
 #### Time Fade
 
 Threshold: 13 Focus Time: Full Action Sustained: No Range: You You remove yourself briefly from the normal flow of space and time, flickering briefly out of existence like a failing holo-lantern slide. You immediately disappear…and return to exactly the same spot 1d5 Rounds later. If this location is now occupied, a repulsion effect occurs identical to the Space Slip power. Special: This power can have a profoundly disturbing and dislocating effect on the psyker. If successfully used, he must make a Challenging (+0) Willpower Test in order to be able to act in the Round that he returns. If this Test is failed by more than three degrees, the psyker must roll on the Table 8-4: The Shock Table (see page 233 of Dark Heresy) as if this had been a failed Fear Test. Advice to GM: If it is possible, one way of handling this is to get the player of the Acolyte to leave the room you are playing in until their character reappears. This gives him a genuine gap in his knowledge of what has occurred during the time that he has been away.
-
-28
 
 #### Untouchable (Special Trait)
 
@@ -725,8 +675,6 @@ Threshold: 27 Focus Time: Full Action Sustained: Yes Range: You You become a thi
 
 Threshold: 12 Focus Time: Half Action Sustained: Yes Range: 10 Metre Radius from the Psyker. This power manifests an uncontrolled storm of unleashed psychokinetic potential around the psyker, raising a tumult of squalling winds from nowhere and causing small objects to jump and topple, glass to shatter, electrical contacts to short out and spark, flames to leap, cogitators to spit gibberish, and other distracting phenomena. Everyone within the radius of the power other than the manifesting psyker suffers a –10 penalty to all physical actions while the power is in effect, in addition to any damaging effects the Psychokinetic Storm has on the surrounding environment. Overbleed: For every 10 points by which the power’s Threshold is exceeded, the radius of the storm is doubled.
 
-29
-
 <!-- page 31 -->
 
 #### New Telepathy Powers
@@ -736,8 +684,6 @@ Threshold: 12 Focus Time: Half Action Sustained: Yes Range: 10 Metre Radius from
 Threshold: 26 Focus Time: Extended Action Sustained: No Range: Touch This power allows you to subvert the minds of others by planting a seed of influence within a person’s mind; a psychic keyhole that you can use in the future to unlock their psyche and enslave their will to your own. The psyker must be in contact with the target of this power for the length entire process of using this power. If contact is broken before the psyker or the target has won the contest of wills the power must be used again from scratch. Every round the psyker and the target must make opposed Willpower Tests. This continues until either the psyker or the target has achieved a cumulative total of five degrees of success. If the target is the first to achieve five degrees of success then the process has failed and their mind is locked off from the psyker who may not use this power on the target again. If the psyker achieves five degrees of success, they have seeded the target’s mind with their influence and the target will now automatically be effected by the Psychic Powers: Compel, Dominate, Suggestion and Zone of Compulsion when successfully manifested by the psyker, with no rolls allowed for resistance. Overbleed: For every 10 points by which the Threshold is exceeded, you gain an additional +10 bonus on your Opposed Willpower Test.
 
 #### Soul Killer
-
-30
 
 Threshold: 25 Focus Time: Full Action Sustained: No Range: 5 Metres x Willpower Bonus This baleful power slays the psyker’s enemies with an invisible splinter of annihilating psychic force. The attack inflicts 1d10 X Damage plus double the psyker’s Willpower Bonus. This attack ignores armour unless the armor is warded (see page 120 in Chapter 4: Malleus). Any Critical Hits scored are applied simultaneously to the victim’s Body and Head Locations, though Critical Damage is not doubled. This power has no effect on inanimate matter but may be used against warp entities. Overbleed: For every 10 points by which the power’s Threshold is exceeded, another splinter of force is created which may be directed at the same or a different target.
 
@@ -769,8 +715,6 @@ Those who maintain the ways of the Temple of the Saviour Emperor are few in numb
 
 The Temple Tendency’s central aim is to return the control of political and military might to the hands of the pure and the true. Such a grand goal could only be truly achieved by the overthrowing of the Imperium as it currently exists. Therefore the Tendency works towards gathering military and political power to its service through the placement of its members and manipulation of the organs of Imperial power through infiltration, blackmail, and bribery. It slowly erodes, where it can, the influence of the Ministorum and the cohesion of the Adepta.
 
-31
-
 <!-- page 33 -->
 
 #### The Return of the Temple of the Saviour Emperor
@@ -780,8 +724,6 @@ Ultimately, all of the Temple Tendency’s energies are channelled to one end—
 ## A Secret History of the Temple Tendency
 
 The story of the Temple Tendency is the story of faith in the God-Emperor and its forging by the most bloody times of an age when war was rife across the stars. Its roots are in the birth of the Imperium itself, and its downfall is the consequence of its own domination of humanity. To understand the Temple Tendency is to walk through a story of apotheosis and apostasy and see mankind in both its glory and in its ruin.
-
-32
 
 #### The Foundation of The Emperor
 
@@ -806,8 +748,6 @@ The Temple Tendency is so called because of the lingering elements of the Temple
 House Verence is one of the preeminent noble houses of Scintilla with extensive holdings in Hive Tarsus and Gunmetal City. Lord Verence is a member of the inner circle of Lord Sector Hax’s court and has grown in Hax’s favour for his insights into dealing with the politics of Scintilla’s other hives. Lord Verence appears a juvinat–softened, gaudy degenerate with a taste for epicurean pleasure that is well known amongst the upper echelons of Scintillan society. The truth is somewhat at odds with the mask. House Verence is one of the oldest noble houses of the sector, able to trace its blood back to an aide of Angevin during the early stages of his crusade. They are and always have been faithful to the pure and true faith of the Temple of the Saviour Emperor, and Lord Verence is not a slowly decaying libertine, but a skilled and dangerous manipulator who has used his position to further the ends of his faith and shield those who share the faith of his house.
 
 Ecclesiarchy rose to its position of near supreme power, it was in constant struggle with the Adeptus Administratum—the galaxy-spanning bureaucracy that administered the Emperor’s realm. The balance of power shifted several times between the two great organs of the Imperium but neither achieved decisive control over the other. However, as the Imperium began to pull itself apart, one man would break the deadlock. That man’s name lives on in infamy down even to the current age. He became master of both the Ministorum and Administratum, a tyrant whose rule would be called the Reign of Blood in an age already mired in conflict. The name of the man who came as close as Horus to destroying the Imperium was Goge Vandire. His dark reign was a time of absolute authority executed without restraint or sanity, where worlds were virus–bombed at whim and vast armies mustered to destroy Imperial subjects for suspected or imagined sedition. At the last, it took the forces of the Mechanicus, Astartes, and the rise of one of the greatest saints ever known to bring down Vandire. The man who broke Vandire’s power and later became Ecclesiarch, reformer of law, and after death was declared foremost among Imperial saints was Sebastian Thor. Thor was the leader of The Confederation of Light, a faith cult declared heretical by the Temple of the Saviour Emperor. He was imbued with great charisma and vision but was also supremely humble and, if the current creed is to be believed, performed miracles by the God-Emperor’s grace. High Lord Goge Vandire was to die under the sword of his once most loyal servants and thereby be immortalised in infamy. Usurper and corrupt though he may have been, Goge Vandire was the last Ecclesiarch of the Temple of the Saviour Emperor. With his end also came the end of the Temple’s dominance of faith in the Imperium.
-
-33
 
 <!-- page 35 -->
 
@@ -843,8 +783,6 @@ Four or more
 
 Six thousand years of religious rule by the Temple of the Saviour Emperor came to an end with the fall of Goge Vandire and the Reformation that took place in the wake of Sebastian Thor’s ascension to Ecclesiarch. Many things changed within the Imperium as a whole, but most importantly to the Adeptus Ministorum, Thor brought with him the penitent teachings of the Confederation of Light. In an ironic reversal of positions, the followers of the teachings of the Temple of the Saviour Emperor found themselves heretics. Though the old ways of the Temple of the Saviour Emperor were not completely supplanted, the excesses of power and wealth, untempered by sacrifice and humbleness, were the subject of the most brutal change. So it was that the Reformation brought the end of the military might of the Ministorum fleets and the Frateris Templar. The political and spiritual power of the Ecclesiarchy was split between Ophelia
 
-34
-
 VII and Terra, and the power of individual Cardinals was diminished. The message was clear—the old ways were gone and the power of the Ecclesiarchy was now a part of the Imperium rather than its sole regent. The Ecclesiarchy had been born anew, and it was not a bloodless birth. The tales the Calixian Temple Tendency tell to themselves claim that key pillars of the old order slipped away to be lost in the vastness of the Imperium, or had their lives ended in its darker corners. The reformers were ruthless and subtle; however, they could not excise all those who had been part of the Temple of the Saviour Emperor. So it was that an enemy was cowed and humiliated but ultimately allowed to survive and nurse its malice. A few of the followers of the Temple of the Saviour Emperor who survived the Reformation kept their “faith” alive as an outlawed sect. They endured mostly in places where the Temple of the Saviour Emperor had previously held great sway. Today, this sect is known as the Temple Tendency.
 
 <!-- page 36 -->
@@ -869,8 +807,6 @@ The Inquisition’s archives call them the Vandiran Apostates or Shade Priests, 
 
 Hidden beneath the manses of powerful Tendency members or concealed in the bowels of trading vessels are the Chantries of the Temple of the Saviour Emperor. These are the sacred places where members worship the Emperor as was once done throughout the Imperium in ages long past. Surfaces covered in gilt glimmer in the light of candles and crystal lamps, while from all around the Emperor looks down, His gaze frozen in precious metal. The Chantry represents not only a place of true and pure worship to the Tendency but also a reminder of what once was, and which the cult prays, will be again. Huge wealth is poured into the construction of these hidden places, and to keep them hidden and safe. Each chantry is guarded by cloisters of mute Chantry Guards, a long distant echo of the lost elite of the Frateris Templars. These devoted warriors have the finest muscle grafting, weapons, and training lavished on them, and they will guard their Chantry with their dying breath.
 
-35
-
 <!-- page 37 -->
 
 #### The Hidden Pontifices
@@ -884,8 +820,6 @@ At any one time in the Calixis Sector, members of the Temple Tendency may be pur
 Vengeance and Loathing The Temple Tendency and the Adepta Sororitas
 
 Of all arms of the Ecclesiarchy, the Temple Tendency nurtures a special malice towards the Sisters of the Adepta Sororitas. The holy sisters were once called the Brides of the Emperor and served as Goge Vandire’s personal shock troops and bodyguards in the last bloody decades before the Reformation re-forged the Ecclesiarchy. Consisting of many Orders, each following a different calling, the Adepta Sororitas have been the pure heart of the Ecclesiarchy for over five millennia. Most famed of the holy Sisters are the Battle Sisters, the military arm of the Ecclesiarchy and Chamber Militant of the Ordo Hereticus; they are manifestations of the Emperor’s judgement. No matter what their Order, all sisters of the Adepta Sororitas are despised by the Temple Tendency. To this day, the Tendency will take any opportunity to revenge themselves on the sisterhood, even acting with uncharacteristic recklessness to inflict harm and suffering upon them. The poisoning of the Sister Famulous adviser to Lord Sector Hax two years ago and the “accidental” unleashing of reprogrammed arco-flagellants on a Sister Hospitaller medical facility on Tranch are but the most recent manifestations of the Temple Tendency’s vendetta against the Adepta Sororitas.
-
-36
 
 currently manifested, it cannot afford to see it fall to outside forces, for that too would be a betrayal of the Emperor. The Tendency is as firm in its hatred of the witch, the alien, and the tainted as the most hardline Puritan and its faithful act accordingly. Currently, the Holy Ordos are ignorant of the Temple Tendency’s entrenched presence in the Calixis Sector. This is a state that has been maintained by the sect at the cost of the lives of several Inquisitorial Acolytes and numerous cell members. This ignorance on the part of the Calixian Conclave is in part due to the fact that the sector is young in terms of the Imperium and the fact that the Tendency is often found tied to places where the Temple of the Saviour Emperor was once powerful—an age long passed by the time Calixis was born. This fact has hidden the Temple Tendency, and while the Inquisition is aware of certain incidents, it does not suspect a single heresy or group to be behind them, much less that the heresy is the Temple Tendency.
 
@@ -915,8 +849,6 @@ The Temple Tendency is a known heretical movement, under millennia old standing 
 
 The Tendency can call upon almost all Imperial organizations at a low level thanks to the diverse roles its adherents play in the Imperium. The Tendency has a number of priests and allied family members who are reasonably senior members of the Administratum, Ecclesiarchy, and the Imperial nobility. It also has extensive contacts with merchants, smugglers, and the criminal underworld, often through false identities and intermediaries. The Cult Fanatic and Cult Initiate in Dark Heresy can be used to represent low-level members of the sect. The Dissolute Noble and Merchant Magnate can represent members of the powerful and wealthy families who follow the ways of the Temple.
 
-37
-
 <!-- page 39 -->
 
 #### Temple Tendency Assassination Cell Package
@@ -926,8 +858,6 @@ To create cell members from the Dramatis Personae from the Dark Heresy rulebook,
 #### Temple Tendency Assassination Cell
 
 The assassination cells of the Temple Tendency are small groups of seemingly ordinary people who are in fact highly trained covert agents and fanatic adherents to the cult. They operate as semi-autonomous executioners of the enemies of the Temple Tendency (both perceived and real) and engage in the cult’s plots. To represent a Tendency assassination cell, take a number of suitable Dramatis Personae from Chapter XII: Aliens, Heretics and Antagonists in the Dark Heresy rulebook and apply the Assassin Cell Package presented here. Assassination cells normally consist of between four to six people drawn from several walks of ordinary life. Dramatis Personae to consider are Citizen, Enforcer, Entertainer, Merchant Magnate, Ministorum Preacher, and Scribe.
-
-38
 
 #### Shade Priest
 
@@ -975,11 +905,7 @@ Movement: 3/6/9/18 Wounds: 12 Skills: None. Talents: Fearless. 1 Traits: Dark Si
 
 Movement: 6/12/18/36 Wounds: 25 Skills: Awareness (Per) +10. Talents: Berserk Charge, Combat Master, Fearless, Heightened Senses (Vision), Iron Jaw, Lightning Attack, Lightning Reflexes, Melee Weapon Training (Chain, Primitive, Power, Shock), Swift Attack, Unnatural Strength (×2), Unnatural Agility (×2), Unnatural Speed. 1 Traits: Dark Sight, Fear 1 (Disturbing), Kill Programming, 2 3 Machine 2, Physical Overload, Trigger Word, Unstoppable. 1 Kill Programming: An arco-flagellant must always charge into combat when it can (utilizing its Berserk Charge talent), and when in combat, it must take a Multiple Attack option when it can (using its Lightning Attack talent). 2 Physical Overload: Every combat Round, after the arcoflagellant has acted, a 1d10 should be rolled, and on a roll of “9” the arco-flagellant suffers 2d10 Damage (ignoring armour and Toughness Bonus). 3 Unstoppable: An active arco-flagellant is immune to the effects of Critical Hits (except those resulting in the destruction of limbs or death), Fatigue, or Stunning and must be reduced to –10 Wounds or be completely dismembered in order to be destroyed. Armour: Machine plating (Head 2, Arms 2, Body 3, Legs 2). † Weapons: Implanted chain axes (1d10+12 R; Pen 2; Tearing) † or implanted power blades (1d10+11 E; Pen 6; Power Field) or † implanted electro-flails (1d10+10 I; Pen 0; Flexible, Shocking). † Includes Strength Bonus for active mode. Gear: Internal micro-bead (to receive/relay instructions only). Threat Rating: Hereticus Minoris.
 
-39
-
 <!-- page 41 -->
-
-40
 
 ## The Logicians
 
@@ -1001,8 +927,6 @@ The doctrines and arguments contained within the work expound the need for utter
 
 Like many widespread and successful cults, the Logicians operate a largely cellular structure to their organisation and are bound largely by doctrine and shared goals rather than a rigid hierarchical structure. Some in the Holy Ordos argue that the cult’s only true members are the oligarchs that govern and fund its many independent cells; however, for such an organised and well-funded group, additional manpower is seldom a problem. Theses cell directors, or “techtrarchs” as the Logicians call themselves, are often mercantile lords, trade officials, guild masters, and in rare instances, rogue members of the Adeptus Mechanicus who have allowed themselves to be blinded by their own lust for power and profit. Due to their high standing in society, the Logicians are very circumspect in their activities and highly organised, often acting far removed from the cult’s activities on the ground. They prefer instead to operate through small units of highly trained agents, specialists, and mercenaries to carry out their plans and protect their interests. The cult’s activities are principally centred on the acquisition of power. Power to them is political influence, the might of such forbidden arts as science and technology, and, of course, wealth. To this last end, the Logicians secretly nurture and fund coteries of hereteks and renegade tech-priests who have the purpose of developing advanced tools and weaponry with which to fight their battles, boost their wealth, and ultimately make them powerful enough to overcome the Imperium from within. The Logicians provide these renegades and recidivists with the backing, manpower, and resources (regardless of how unethical or abhorrent in nature) to pursue their projects, insane theories, and dark desires—just so long as the Logicians profit from the results of their labours. As a part of this doctrine of power through technological superiority, they are also heavily involved in the study and replication of captured xenos-tech and in particular the pursuit of archeaotech—the ancient relics of humanity’s advanced science in millennia past. They have no love of the alien and follow a recognisably Monodominant perspective. They simply have no compunction in taking whatever the
 
-41
-
 <!-- page 43 -->
 
 xenos might have of value and using it to their own ends. The cult strives to maintain a widespread and efficient intelligence gathering network in order both to shield it from outside intervention and to keep it informed of matters and discoveries of interest. Likewise the cult’s suspected links to local planetary organised crime groups, archeopirate factions, and the more disreputable of Rogue Traders are also noteworthy, as the Logicians see these outsider groups as perfect avenues by which their goals can be reached, as well as eminently disposable lackeys to be used and abandoned as the need arises.
@@ -1014,8 +938,6 @@ Over recent decades one particular faction within the Logicians of the Calixis S
 #### HERETEKS, PROGRESSIVES, AND RENEGADES
 
 Arguably the real power base of the cult is the diverse number of hereteks, scholars and even renegade tech-priests within its ranks. This relatively small but potent group carries out much of the cult’s real activities, and each serves in its own way to contribute to the Logicians’ power and knowledge. They are a diverse group, often operating in cells either as individuals or small cabals on a single project, usually being quite ignorant of each other and their activities, and answering only (to a greater or lesser extent) to the Techtrarch that has sponsored them. They vary a great deal in power, knowledge,
-
-42
 
 #### THE DARK AGE OF TECHNOLOGY
 
@@ -1057,8 +979,6 @@ Reports have begun to circulate in recent years of the cult’s return to power 
 
 Four or more
 
-43
-
 <!-- page 45 -->
 
 The Silica Animus: An artificial mind (rather than a simple cogitator) created from forbidden technologies, tradition holds that such unholy constructs are inherently evil and a perverted abomination in the sight of Omnissiah. Mechanicus doctrine states that the machine spirit of a Silica Animus is a twisted mockery of the soul of man, treacherous and insane. Ancient texts tell apocryphal stories, shrouded in metaphor, of such murderous and powerful creations during the Dark Age, and the legions of iron men that served them, blaming them in part for many of the terrible wars that laid humanity low in that lost time. Malifica: Perhaps the darkest and most arcane of all sciences is the technology created to manipulate the energies of the warp or psychic force. A necessary evil for the Imperium and a cornerstone of its existence, it is a dangerous and volatile field of study. At the outer regions of the accepted uses and patterns of this tech lie terrible devices and desires, and the melding of daemonic spirits with machinery and the channelling of the raw power of the empyrean through technology has long been a thing forbidden by the Mechanicus. For those reckless or insane enough, the temptation to pursue such dark experiements is great, offering the possibility of creativity and function unfettered by reason or the surly bonds of the universe’s physical laws. The Proteus Protocol: Considered little more than a myth by many but the ultimate goal of an obsessed few, the Proteus Protocol is an ancient and heretical technology for transferring not only the engramatic knowledge and memory of an organic brain, but also the personality and will, granting in effect complete mental and spiritual immortality in an artificial physical form. Of the few legends that surround this tech, some state that the abominations created are soulless beings with dark desires and alien hungers that can never be satiated. However, these warnings often fail to deter the Protocol’s most ardent seekers.
@@ -1066,8 +986,6 @@ The Silica Animus: An artificial mind (rather than a simple cogitator) created f
 #### Cult Agents
 
 Where possible, the Logician cult prides itself on directly employing only the best as its agents, and beneath the Techtrarchs the cult cells are made up of skilled organisers and administrators, as well as specialists such as pilots, scribes, financiers, and information-brokers. Most of these operate under a variety of cover identities to ensure their Techtrarch’s bidding is carried out. The ranks of the Logician cells are rounded out by a hard core of professionally trained killers and soldiers, all of the highest calibre and thoroughly tested for competency, ruthlessness, and loyalty to the cause. These militant agents are one of the most marked features of the tech cult, as their skill and efficiency sets them above many of the foes that the Imperial forces must face when dealing with petty insurrectionists, criminal gangs, or fanatic cult zealots. Highly motivated, tactically skilled, and well equipped, Logician cult agents have repeatedly proven to be the bane of unsuspecting enforcer groups and ill-prepared Acolytes when the cult has been encountered.
-
-44
 
 #### Using the Logicians in
 
@@ -1085,15 +1003,11 @@ In the last several decades the Logician cult in the Calixis Sector has been rep
 
 Although its threat has by no means been a constant one, the Logician cult in several incarnations has long been a foe of the authorities in the Calixis Sector. Some of the oldest case files in the Tricorn Palace archives deal with plots and incidents connected to the Logicians, dating back as far as the Angevin Crusade itself, including the exploitation and theft of several sophisticated relics recovered during the wars that forged the sector into being. The Inquisition is not the cult’s only foes. It is rumoured that within the oubliettes of Mechanicus Panopticon orbital in the Lathe System there exists an entire vault of castigation, furnished and equipped using only materials crafted from the bones and re-tooled implants of Logicians and their apostate renegades taken by the tech-priests over the years. As can be imagined, the roll of crimes and blasphemies that the Logicians have tallied in the two millennia since the sector’s founding is a long one, ranging from simple thefts, murders, abductions, and political intrigues to forbidden experimentation causing the deaths of tens of thousands, and even the fomentation of a full scale rebellion that for a time threatened the stability of both the Ixaniad and Calixis Sectors. After several centuries of near silence, the Logicians have returned in force, and although their wider goals remain undefined, their doctrine is as unchanged as their heresy.
 
-45
-
 <!-- page 47 -->
 
 #### The Meritech Wars
 
 Without contest, the greatest danger that the Logicians posed to the Calixis Sector was during the Meritech wars that threatened to destabilise both Calixis and the bordering Ixaniad Sector some six centuries ago. The Merates Cluster is a grouping of a dozen barely habitable worlds caught in the empty void of space between the two Imperial sectors, claimed fully by neither and largely considered more trouble than it is worth. The cluster was dominated by the scavenging Meritech clans, void-born families who maintained ramshackle caravan fleets that plied the space between the sectors, mining, trading, salvaging, and fighting off attacks by corsairs and marauding Ork vessels as best as they were able. Over the years the clans grew stronger and began to monopolise much of the border trade between the two sectors, and the size and sophistication of their fleets grew to be a serious concern to the local authorities. Unfortunately, other crises and events pressed and the matter was left to fester. It finally came to a head when a Battlefleet Calixis patrol squadron of frigates pursuing suspected pirate activity in the cluster were ambushed. All but one frigate was destroyed by clan warships—the Merates Uprising had begun as the clans seceded from Imperial rule. The Meritech clans quickly took an aggressive stance and launched scores of raids and strikes deep into both sectors, causing widespread panic and discord. Their vessels were small, but their advanced jamming systems and compact
-
-46
 
 yet powerful weaponry made them more than a match for their Imperial Navy counterparts. In addition, their boarding parties were made up of heavily cyber-augmented shock troopers that smashed through the Imperial opposition with ease. For a time the whole Calixis Sector reeled with the shock of the Meritech assault and several worlds threatened to fall into civil war as rumours of the rebellion spread. While the powers of Ixaniad bickered and withdrew to defend their own borders, a newly enthroned Sector Governess took charge in Calixis. With the backing of the Calixian Conclave, she rallied the defence with merciless intent, purging the Lucid Court of dissenters and rivals in a single bloody night. Her plan, rather than fruitlessly chasing a hundred smaller threats, was to simply and mercilessly strike a blow from which the enemy could not recover. Regis Sectora Myram Harvala, in what is remembered to this day as the Proclamation of Scant Mercy, ordered the Sector Battlefleet to mass into an “armoured fist” and smash directly into the heart of the Merates Cluster. With the might of her armies pouring in behind, no pity, quarter, or mercy were given to any found there. As the seventeen year purge of the cluster went on, Inquisitorial investigations revealed that the Logicians had been both the instigators of the crisis and the source of the clans’ newfound technological might. It appeared they viewed the war that had cost millions of lives as little more than a massive series of field tests. The Logicians had
 
@@ -1113,8 +1027,6 @@ One of the most notorious incidents of tech-heresy in living memory, known popul
 
 Just what lies behind the Logician conspiracy, what force or alliance motivates the wider cult’s actions, has been deliberately left for your own invention. There are, of course, several prime candidates, from a secretive cabal of merchants and nobles plotting to bring about their own rulership and aggrandisement to a renegade faction within the Adeptus Mechanicus or a shadowy conspiracy that leads back to some secret conspiracy in the Inquisition itself. This last possibility offers perhaps the most interesting plot, and the Logicians, as an organisation, would very definitely appeal to Radicals of the Recongregator and Xanthite persuasions, offering a very radical avenue by which the Imperium can be broken and perhaps remade stronger. The structure of the Logician cult makes its very easily manipulated from on high by those with the resources and knowledge of how to do so. The truth, of course, may lie somewhere between these options and several others— even the Logicians themselves may remain blithely ignorant of the powers that are ultimately pulling their strings.
 
-47
-
 <!-- page 49 -->
 
 #### The Coscarla Incident
@@ -1132,8 +1044,6 @@ Used to conduct covert murder and dispose of test subjects, this easily conceale
 #### Grav-Flux Harness
 
 These highly advanced suspensor systems are no larger or encumbering than a webbing belt. They allow their operators to move with blinding speed and defy gravity, leaping, climbing, and bounding with unnatural ease and facility. The materials and technological lore used to construct such harnesses are extremely rare, and their use is restricted to the finest assassins of the Ashen Tear and other senior killers employed by the cult. In order to successfully use the harness, the wearer must have Pilot (Grav Harness)—a new Skill that works identically to the Pilot skill and has a prerequisite of Ag 35. While the harness is worn and active, the air visibly ripples around the user, and he counts as having the Unnatural Speed (×2) trait and a +10 bonus to his Dodge skill. Additionally, by passing a Pilot (Grav Harness) Test, with a Difficulty determined by what he is attempting, the user counts as
-
-48
 
 having Unnatural Strength/Agility (×2) for the purposes of leaping, climbing and tumbling only. The harness contains a somewhat unstable integrated high capacity power-cell that lasts for about an hour of continuous use. If the wearer suffers Critical Damage from an energy (E) source to the Body Location while wearing an active harness, there is a 50% chance that the harness will short out, destroying itself and inflicting 1d10 E Damage (with the Shock Quality) to the user.
 
@@ -1157,8 +1067,6 @@ Look at the fluting on this energy chamber. It’s so elegant! Each piece fits i
 
 The Logician cult and its attendant heresies of technology and doctrine are a clear and present danger to the stability of the Calixis Sector, the faith of the masses, and sacred auspices of the Priesthood of Mars. To be found guilty of being part of the cult, in its service, or even to have unlicensed possession of a copy of the Logical Discourse is enough to warrant a death sentence under Imperial law—a fate marginally more merciful than what the Adeptus Mechanicus prescribes for the crime in its own holdings. Within the Holy Ordos, the direct persecution of the Logician cult is the chief responsibility of the Ordo Hereticus, and it is a task they shoulder gladly, as its anti-Imperial, secularist, and subversive agendas provoke the most profound loathing and antipathy in the Witch Hunter’s ranks. Owing to the cult’s tendency to delve into the forbidden lores of alien science, unrestricted progress, and the ancient past, both the Ordo Xenos and the authorities of the Adeptus Mechanicus are also bitterly opposed to the cult’s activities. Finally, since the days of the Proclamation of Scant Mercy, both the Adeptus Arbites and sector enforcer cadres have the stated duty to take extreme measures against the cult whenever it is encountered. Given the power and breadth of the forces ranged against the cult, it is perhaps surprising that the cult is not only still present within the sector, but seems to be increasing steadily in power and reach. It is a testament to both the highly resourced and focused nature of the Logicians’ conspiracies and their sheer ruthlessness in maintaining their covert activities that they continue to operate despite such opposition. However, some fear privately that the cult may have secret backing from some renegade factions within the Adepta or the Inquisition itself. All Inquisitorial forces in the field are briefed to expect a highly proficient and skilled enemy in the Logicians, one that will flee if not cornered, often inflicting huge death tolls while doing so in order to cover its operatives’ escape. Accordingly, (and with perhaps uncharacteristic subtlety) the Ordo Hereticus’s standing orders, issued at the vociferous petitioning of Inquisitor Srax-Rhame, is to match the Logicians’ intrigues with intrigues of the Inquisition’s own. Already on Scintilla and other worlds, the threads of a vast web of covert actions, espionage, and lies is being woven to ensnare the wider cult. However, when this web draws tight, the Ordo Hereticus will stay its hand no longer, and the Logicians will burn.
 
-49
-
 <!-- page 51 -->
 
 #### Logician Cult Agent (Elite Package)
@@ -1168,8 +1076,6 @@ For agents of the Logician cells and espionage networks, add the following to th
 ## Harbingers of Nightmares Past
 
 The Logicians are something of an elite force as cults go, made up of professional agents and adherents chosen for their high degree of ability, ruthlessness, and loyalty above other factors. The Logicians’ doctrines place their faith in the superiority of technology and skill and favour specialisation in their servants. A wide variety of NPCs might be used by the tech cult in its various experimental projects, infrastructure, and intelligence networks, as well as the substantial bodies of trained killers it employs to guard its activities and enforce its will. From the Dramatis Personae section of Dark Heresy, several entries make suitable cell members, including the Heretek, Kill Squad Trooper, Merchant Magnate, Recidivist, Scribe, Skulker, and Tech Adept (for Mechanicus renegades in service to the cult, these are also likely to have several Forbidden Lore skills). In each of these cases, apply the Logician Agent Elite Package to indicate the level of training and human excellence expected by the cult. Additionally, the cult seeks to increase its forces with a variety of “disposable” lackeys who may be entirely unaware of who they truly work for and makes extensive use of servitors (including combat types and cyber creatures) where appropriate to its needs and resources. Beyond this, depending on the nature of the Logicians’ activities when encountered and the machinations of their renegade technologists, far more deadly agents and techno-arcane servants may be in evidence. Several of these are detailed here. The free downloadable adventure Edge of Darkness found at www.FantasyFlightGames.com details a particularly disturbing Logician plot and the villains behind it, complete with the profiles of several Logician Agents, the insane arch–heretek known as the Churgeon, and her horrific bio-constructs.
-
-50
 
 #### Logician Crucible Agents
 
@@ -1209,8 +1115,6 @@ The Logicians count among their ranks a small number of renegade tech-priests. T
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Chem-Use (Int), Ciphers (Heretek, Logician) (Int) +10, Common Lore (Imperium, Machine Cult, Tech) (Int) +10, Deceive (Fel) +10, Drive (Ground Vehicle, Walker) (Ag), Forbidden Lore (Adeptus Mechanicus, Archeaotech, Xenos) (Int), Inquiry (Fel), Logic (Int) +10, Pilot (Civilian, Spacecraft) (Ag), Scholastic Lore (Archaic, Chymistry, Numerology) (Int), Secret Tongue (Techno-Cant) (Int) +10, Speak Language (Low Gothic) (Int), Security (Ag) +10, Tech-Use (Int) +20. Talents: Autosanguine, Binary Chatter, Concealed Cavity, Electrical Succour, Electro–Graft Use, Energy Cache, Ferric Lure, Gun Blessing, Iron Jaw, Luminen Charge, Luminen Shock, Jaded, Maglev Grace, Mechadendrite Use (Gun, Manipulator, Utility), Meditation, Melee Weapon Training (Chain, Power, Primitive), Orthoproxy, Pistol Training (Bolt, Las, Plasma, Primitive, SP), Rite of Pure Thought. Implants: Auger Arrays (Good Quality), Bionic Arms (Good Quality), Bionic Locomotion (Average Quality), Bionic Respiratory System (Good Quality), Ballistic Mechadendrite, Manipulator Mechadendrite, Utility Mechadendrite, Cybernetic Senses (all, Good Quality, incorporating Dark Sight, Photo-Visor, Recording Capacity, Sonar Sense and a full vox system), MIU interface (Good Quality). Armour: Augmetic implanted armour (All 6). Weapons: Ballistic mechadendrite (15m; 1d10+1 E; S/–/–; † Pen 0; Unlimited; Reliable), chain axe (1d10+9 R; Pen 2; Tearing), plasma pistol (30m; 1d10+6 E; S/–/–; Pen 6; Clip 10; Rld 4 Full; Recharge, Overheats), mechanised hands † (1d5+4 I Primitive). † Includes Strength and Augmetic Bonus. Gear: Data-slates, power-cells, spare clip for plasma pistol, cipher keys, various spares, instruments and other paraphernalia, will often be accompanied by servitors, cult Even a will forged by the Emperor may be undone. agents, and possibly other examples of their “work.” Threat Rating: Hereticus Majoris.
 
-51
-
 <!-- page 53 -->
 
 ## The Pale Throng
@@ -1218,8 +1122,6 @@ Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Chem-Use (Int), Ciphers (
 “Humanity has reached a dead end! It no longer has the means to sustain itself in the stars. Blind to its own limitations it kills the children that hold the key to its future. We are those children and the future is ours!” —Broadcast to loyalist relief forces by the rebels during the Tranch War R
 
 ightly regarded as the cause of one of the most dangerous threats to the stability of the Calixis Sector in recent years, the Pale Throng is a mutant cult whose origins lay on the bleak and oppressive world of Tranch. There it led the wave of bloody uprisings that ignited the infamous Tranch War, whose aftermath still lingers to plague many worlds in the Malfian and Adrantian sub-sectors to the present day. No subtle cult or hidden conspiracy, the Pale Throng is a crazed and degenerate congregation of shambling horrors and decayed and sickening witch–breeds guided by sinister mutant overlords. Its only goal is to throw off the shackles of its oppression and visit bloody vengeance in an apocalyptic rebellion to destroy the Imperium and ultimately seize control of the future of mankind. Born on a world now made infamous for war and suffering, the Pale Throng has since created and inspired revolts on dozens of worlds across the Calixis Sector
-
-52
 
 and beyond. But perhaps greater than the danger that this amorphous army of monstrosities possesses—in terms of the threat to civil order—is the fact that the Pale Throng and what it represents has become a blasphemous rallying cry for the twisted and disaffected. It has grown to become something of a heretical ideology that offers easy answers to the weak and feeds on the resentment and anger of the oppressed—a rebellious whisper far harder to stamp out that any mere physical foe.
 
@@ -1242,8 +1144,6 @@ From the beginning, one of the Pale Throng’s greatest vulnerabilities has been
 #### Using the Pale Throng
 
 The Pale Throng represents the paradigm of a bloody revolt—a rebellion of the twisted and damned by-products of the Imperium’s own hidden sins and oppression rearing up to have their revenge. The Throng embodies everything that Imperial culture hates and fears in the mutant and the witch—horror unleashed and the whipped dog turning to bite the hand that feeds it. It can also be used as a template for any number of other mutant or witch cults of your own devising or simply as the wolf at the door in an adventure set around survival and horror. One of the ways the Pale Throng can feature in an adventure or campaign is as the motivating force behind trouble brewing on a hive world, industrial outpost, or city. Increasing civil disorder and labour trouble, and incursions from the deep places of an underhive, rad zone, or scav enclave, combined with rumours of an unseen hand guiding these increasingly violent and dangerous events, make for a perilous investigation into the dark and rotting underbelly of the Imperium. The scope and intentions of the rebellion can emerge slowly in this setup and set the stage for a desperate race to behead the rebellion before its apocalyptic designs can be made reality. Another way of using the Pale Throng is as an outstanding enemy in a war zone or ongoing rebellion into which the Acolytes are thrust, either to confront directly (perhaps they have been charged with taking out a powerful rogue psyker or recovering something or someone from behind enemy lines), or simply as part of a hazardous environment acting as a dangerous backdrop to other intrigues, threats, or investigations. The Pale Throng, with its attendant hate and violence, can also make for excellent dupes and “stalking horses” for more sinister and ultimately far more dangerous threats. The Shroud Masters behind the rebellion may not be what they seem; perhaps they are little more than pawns in some wider scheme and a heretic of another hue is using the rebellion as a cover for some greater atrocity or grand and infernal design. The Logicians in this chapter, and the Pilgrims of Hayte or the Menagerie from Chapter IV: Malleus, fit this role perfectly, as does a Radical faction of the Inquisition itself. All are powerful enough to manipulate a Pale Throng (or similar) uprising in this way for their own dark ends.
-
-53
 
 <!-- page 55 -->
 
@@ -1283,8 +1183,6 @@ The leading Shroud Council of the original Pale Throng that plunged Tranch into 
 
 Four or more
 
-54
-
 <!-- page 56 -->
 
 Unknown to the Oligarchs, a group who called themselves the Shroud Masters sprang up amongst the mutant population. It remains unknown whether they were newborn in the sweltering blackness of the Soot Warrens or if they slipped in unnoticed from elsewhere, but swiftly their power grew and they began to make preparations to bring down Imperial rule on Tranch and bathe the Oligarchs’ realm in blood. Those the “Shrouds” recruited to their cause they called the “Pale Throng”—an apt description for the numberless ranks of those that toiled in the sunless depths of Tranch’s hives. The rebellion began with a sudden ferocity, as if a lit fuse had reached a powder keg, and the forces of order were beaten back, surrounded, and slaughtered. Hordes of twisted freaks, including powerful witches and horrors, rose up to overwhelm and butcher the hive’s population, carving a bloody path through the upper hives. Within weeks, a hive world of billions spun out of the Imperium’s control and saw millions dead. A full scale counter-insurgency operation was launched by forces drawn from across the sector, ultimately crushing the Pale Throng’s rebellion in a conflict that would become renowned for its savagery and cost in lives. The progress of the war on Tranch and the Imperium’s largely pyrrhic victory is a matter of recent history, as are the ongoing policing actions trying to bring the now largely ruined hive world back fully into the fold of Imperial rule. As for the Oligarchs and their tyranny, they have been consigned to bitter history, as those that did not fall in the rebellion were purged by the Imperium for their evident dereliction of rule. These facts of the Pale Throng’s existence and the Tranch War’s horrors are widely known. What has remained secret is the extent to which these shifts in the tide of violence on Tranch were the product of the great intellect, skill, and sickening use of warp power wielded by the Shroud Masters that allowed them to control their forces as if they were part of a single body, as well as divine their enemies’ purposes and so bring the Imperial forces to near collapse. Were it not for the implosion of the Shroud Council and the subsequent fragmentation of the rebel forces, Tranch may well have fallen before the Imperium could respond fully. Ultimately the loss of their overlords crippled but did not destroy the mutant forces, and the years of horror and bloodshed ground on, leaving Tranch the scarred and violated place it is to this day.
@@ -1292,8 +1190,6 @@ Unknown to the Oligarchs, a group who called themselves the Shroud Masters spran
 #### The Influence of Chaos
 
 The possibility as to whether there was any direct involvement of the taint of Chaos or a wider occult conspiracy within the Pale Throng during the Tranch War remains a mixed and contradictory picture, open to much debate among the Holy Ordos. What seems clear is that during the initial uprisings on Tranch, several of the smaller witch-cults drawn into the Pale Throng did have daemonic taint in their ranks. In addition, at least one malefic cult concealed among the Oligarchs took the uprisings as an opportunity to work its own ills. But, the conclusion that has been drawn is that there was no systematic warp-worship or widespread use of daemonic ritual encountered in the war, simply reckless hatred, unremitting savagery, and the horrors of the mutant and the witch unleashed.
-
-55
 
 <!-- page 57 -->
 
@@ -1325,8 +1221,6 @@ Mergeant: The Shroud Master is saturated in the energy of the warp and is not wh
 
 Operation Bellerophon was an ultra-secret operation mounted by elements of the Ordo Calixis at the outset of the Tranch War. The aim of the operation was, by means both subtle and violent, to decapitate the uprising and break the unity of the Pale Throng. After the first disastrous phase of fighting, it became clear that the rebels were led by a group of shadowy overlords called the Shroud Council. There were also indications that several, possibly all, of the Shroud Council were rogue psykers of considerable power. The elimination of the Shroud Council was deemed a high priority, and agents chosen by a number of Inquisitors were deployed to locate, infiltrate, and destroy the Shroud Council in order to decisively weaken the rebels’ unity. Just how this objective was accomplished remains a secret and the cause of some murmurs of discontent and controversy within the Holy Ordos. Rumours persist of radical doctrines of engagement and the use of proscribed weapons, unstable psykers, and even mutant “cat’s-paws” by the Inquisitors involved. Regardless of the truth of such scurrilous tales, Operation Bellerophon was a guarded success, the Shroud
 
-56
-
 Council disintegrated with several of its members assassinated, while the rest ripped the council apart in a paranoid rage of recrimination and savage attempts to seize control. Thus the Shroud Masters crippled the very rebellion that they had started. It was reported at the time that all the Shroud Masters had died in the culmination of Operation Bellerophon; however, subsequent events have shown this report to be inaccurate. After the war, Shroud Masters (or at least wouldbe successors to that title) have been reported working their malice still in the depths of Tranch’s Soot Warrens or masterminding revolts on other worlds, although never in such numbers or concentrated power. More details on the course of the Tranch conflict and the bloody ongoing situation there can be found in The Inquisitor’s Handbook.
 
 <!-- page 58 -->
@@ -1353,13 +1247,9 @@ While some rogues and witches revert to a solitary, almost bestial state, many m
 
 In rarer cases (and if the psyker is subtle and powerful enough), the most dangerous will infiltrate the hive above. Although often small in number and limited in scope, witch cults can prove extraordinarily dangerous if left to fester unchecked, adding power to a mutant uprising or becoming doorways to horrors from beyond.
 
-57
-
 <!-- page 59 -->
 
 tactics and methodologies developed and honed in the nightmare conflict on Tranch. Chief amongst their tactics is the “sudden onslaught” where they simply unleash all of their fury at once, including psychic atrocities, rampaging hulks, waves of abominations, suicide attacks, bombings, and unrestrained bloodletting. Such attacks often serve to conceal and divert forces away from the Shroud Master’s true targets. The destruction generated by these tactics can be immense, especially if the Pale Throng is swollen by large numbers of high-grade rogue psykers. If this initial phase is successful, the Pale Throng rapidly attempts to consolidate its gains by fortifying and defending the areas it has seized, using them as the basis to fight a wider guerrilla war. If large swathes of territory fall to the Throng’s hands, an orgy of looting and reprisals will often follow, with unfocused acts of barbarism and the enslavement of such unfortunates who do not carry the mutant’s mark often being the norm. However, the Pale Throng has a very poor track record in holding ground, due in the main to its own lack of cohesion. The clashing egos of its commanders and the fact that most of the Throng’s rank and file are little more than ill-conditioned, ignorant rabble serves to tear apart what victories that it may gain. When faced with superior Imperial forces, the Pale Throng’s defeat in any particular theatre of conflict is largely inevitable, particularly if its leaders and rogue psykers can be neutralised. However, this can present its own dangers. If defeated but not annihilated, the Pale Throng will often fragment into small packs of rebels and marauders fighting their own petty wars. Thus the rebellion can prove hard to finally put down, short of exterminating every twist, sub, and dreg in evidence—a solution favoured by many Inquisitors and Adeptus Arbites marshals of a Puritan bent.
-
-58
 
 ## INQUISITORIAL THREAT BRIEFING
 
@@ -1397,8 +1287,6 @@ The Witch-kin are a horrific, grey-fleshed mutant breed, originally from the dep
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Climb (S), Concealment (Ag), Psyniscience (Per), Silent Move (Ag) +10, Speak Language (Low Gothic, Muto dialect) (Int), Survival (Int) +10. Talents: Heightened Senses (Hearing, Sight), Melee Weapon Training (Primitive), Psy Rating 1. Psychic Powers: Distort Vision, Sense Presence. Traits: Dark Sight, Fear 1 (Disturbing)—when their true nature is revealed. False Aura: The Witch-kin exude a strange psychic aura that conceals the true horror of their nature until they are standing right in front of you. Any character looking at a Witch-kin must make a Difficult (–10) Willpower Test or simply see a person of a non-descript type, commonly a refugee or similar. This effect is classed as a Psychic Effect and GMs may wish to roll secretly for their players to maintain the suspense. This
 
-59
-
 <!-- page 61 -->
 
 effect is lost once the Witch-kin comes within 2 metres of the viewer or it springs to the attack. Characters with the Psyniscience skill may make a separate Test to detect the effects of a perception-altering aura when looking at Witch-kin. Nightsider: The Witch-kin has the Dark Sight trait but suffers a –10 to all Tests in bright light conditions and despises fire. † Weapons: Needle Teeth (1d10+2 R, Tearing, Primitive). † Includes Strength Bonus. Gear: Tattered clothing, often including a hood, heavy scarf or cowl. Threat Rating: Hereticus Minoris.
@@ -1414,8 +1302,6 @@ Twist hulks are a catch-all term for the largest and most brutally powerful muta
 (8) 38 10 41 56 20 12 22 25 05
 
 Movement: 2/4/6/12 Wounds: 22 Skills: Climb (S), Survival (Int) +10. Talents: Berserk Charge, Fearless, Swift Attack. Traits: 2 Minor Mutations (see page 334 of Dark Heresy), Natural Weapons (sledgehammer fists etc), Size (Hulking), Sturdy, Unnatural Strength (×2). Armour: Filthy leathers and crude metal plates (All 6, Primitive). † Weapons: Sledgehammer fists (1d10+8 R or I; Primitive). † Includes Strength Bonus. Gear: None. Threat Rating: Hereticus Minoris.
-
-60
 
 #### Psychic Abomination
 
@@ -1447,8 +1333,6 @@ to lead mankind to a new golden age. The worst of such resurrectionist cults are
 
 Within the Calixis Sector, the worship of the Emperor Revenant has always had a solid following in doctrine and practice. Many of the Calixis Sector’s major local cultures have strong aspects of funerary worship, mystical theurgy, and the reverence and remembrance of the dead, which may vary widely in practice even on the same world. On the sector capital Scintilla, the Tarsines are obsessed with ossuaries and all manner of blessed bone trinkets and supposed saint’s relics, and the Sibellans go to great lengths to enshrine and preserve their ancestor’s remains and honour their memories (sometimes simply to bask in their reflected glory). Meanwhile, the people of Ambulon practise excarnation, to the horror of their fellow Scintillans. The Transfiguration of Saint Drusus—the legendary moment during the Angevin Crusade on Maccabeus Quintus
 
-61
-
 <!-- page 63 -->
 
 where he was struck down but restored to life by the Emperor’s grace—is a cornerstone of the cult of his sainthood and further acts to cement the belief in rebirth among the faithful. The sector also features several funerary worlds such as Granithor and Pilgrim’s Pause, which some traditions believe to be particularly auspicious and sacred burial sites for the dead and are given over almost wholly to act as vast cemeteries. On these worlds, the influence of the Cult of the Emperor Revenant is at its strongest. With so many morbid and macabre practices and strange superstitions the norm, it is easy for death cults, mystical sects, and other such heresies to breed unnoticed and slowly gain grip.
@@ -1456,8 +1340,6 @@ where he was struck down but restored to life by the Emperor’s grace—is a co
 ## The Legend of the Night Cult
 
 There exists on many worlds in the Calixis Sector legends surrounding hauntings, the spirits of the dead walking, vengeance from beyond the grave, wraiths preying on those who disturbed the dead, or spectres who exact a terrible revenge on the living who have wronged them. Such superstitions are only natural, and they may be no more than an attempt to explain the unknown. However, in a universe where the things of the warp prowl and hunger beyond the veil of physical reality, the truth behind such tales may indeed have a cause rooted in otherworldly evil. One of the oldest of these tales found throughout the Calixis Sector is that of the Night Cult. It is said to be a spectral congregation, the damned souls of false priests, traitors, and sinners doomed to make repentance to the Golden Throne in death. These lost souls, the myth claims, stand guard over the graves of the just who have fallen in the God-Emperor’s service, protect the pure of heart, and wreak dreadful vengeance against those who would prey on the faithful or disturb the rest of forgotten martyrs. The legend is not one approved of by the Ministorum, as it reeks of the worship of unclean spirits and warpcraft, but it has persisted with some local variation for as long as records go back. From Scintilla to Dusk, from Solomon to Reshia, the stories can be found, but the oldest and perhaps most dangerous spring from the shrine world of Maccabeus Quintus. On Maccabeus the story is considered blasphemous enough to merit the pyre for professing, and here the Night Cult also carries another, older name—the Temple of the True Resurrection. Here it is linked to the time that Drusus, before his sainthood, was struck down by the enemy and rose again by the God-Emperor’s grace. In this tale, a cleric swathed in midnight black robes and bearing a fireblacked staff appeared in the councils of Drusus’s stricken army, shaming them for their cowardice and scorning them for their lack of faith. The legend states that it was through this dark stranger’s intercession that Drusus was restored. In return, the general who would one day be venerated as an Imperial Saint bid the stranger build a new temple to the true resurrection—a cult to guard the souls of men from the great enemy, enslave the false, and punish the corrupt until the last days, when the dead would rise once more with the Emperor for the final battle.
-
-62
 
 #### The Anima Chorus
 
@@ -1485,8 +1367,6 @@ drawn to the poor, lawless city of Vanitas. With the help of local mercenaries, 
 
 During the dark times that followed the Age of Apostasy, an Imperial death cult calling itself the Brethren of the Risen came to power on the western fringes of the Segmentum Pacificus in the Sarcosan subsector. Located on the western fringe in a swathe of Imperial space that had become isolated during the civil wars that had wracked the Imperium, the Brethren stood firm against the enemies of the undying God-Emperor of Mankind. The price the cult had borne and the heresies it embraced, however, proved too much for the Imperium to countenance when several centuries later a Crusade fleet sent to retake the worlds of the western fringe encountered it. The war that followed is still a subject of great secrecy to this day, entering into the dim mythic histories of the Holy Ordos, Cult Mechanicus, and several Astartes Chapters who fought in this dark and bitter struggle. Since that time, dark legends have cropped up in scores of sectors across the western Segmentum that speak of the children of dread Sarcos who fled into the shadows and their dark and terrible arts. To this day, this ancient heresy is said to inspire Imperial cults obsessed with the resurrection of the dead and to be the source of strange rites conducted in ancient cemeteries that echo some dark shadow of the Ministorum. It is said the Credo Mortifex, dread Sarcos’s heretical interpretation of the Imperial Creed, and the lost arts of the cult’s forbidden technology are rare and terrible prizes for which the darkest sects will pay any price. They are, however, perilous to possess—for stories say the curse of Sarcos comes for any “heathen” that would obtain them.
 
-63
-
 <!-- page 65 -->
 
 Nonoro, unable to immediately depart, sent out a general emergency call to the Holy Ordos and other neighbouring authorities placed to respond more rapidly. It was not long before a Naval destroyer carrying Witch Hunter Sennacherib and his retinue and the Rogue Trader vessel Rake’s Progress, operating under bond to the Acolytes of Inquisitor Marr, had arrived at the planet. What occurred next is a matter of some controversy and wild speculation among the Ordos. The official report, submitted by Sennacherib, states that he and his forces purged Vanitas. He said he found nothing more than a single witch who possessed powers to animate shambling corpses for a limited time—a very rare but hardly unknown “gift” possessed by some rogue psykers—who was being used by a local criminal gang to terrify their rivals. The witch hunter left much of the city a smoking ruin and its people scattered. However, what the natives had taken to calling the “dance of the dead” became rooted firmly in to the local psyche. Sennacherib’s report goes on to vilify the “panicked exaggeration” of Nonoro’s Acolyte Haek (who was reported dead at the time of the Witch Hunter’s arrival), the “superstitious hysteria of the Kalf natives,” and the “interference” of Marr’s Acolytes, although this last criticism was written in more guarded terms than his other accusations. Since this time, stories have begun to circulate that the Rake’s Progress broke orbit from Kalf suddenly and was fired upon by Sennacherib’s destroyer. The vessel escaped unscathed, and in the aftermath, an official protest was lodged by Nonoro with the Conclave against Sennacherib’s handling of the matter.
@@ -1498,8 +1378,6 @@ Without evidence for any challenge to its validity, Sennacherib’s judgement an
 ## Inquisitorial Threat Briefing
 
 There is no attested evidence in the Calixian Conclave Archives referencing an organisation, cult, or doctrine of the name “The Children of the True Resurrection,” while the phrase “The Night Cult” references certain unfounded myths and superstitions not considered threatening to the acceptance of the True Faith.
-
-64
 
 #### Using the Night Cult
 
@@ -1541,8 +1419,6 @@ The following profile represents a human body brought back to unhallowed life th
 
 Movement: 2/4/6/8 Wounds: 20 Skills: Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (SP), Resistance (Psychic), Melee Weapon Training (Chain, Primitive), Pistol Training (Las, SP). Traits: From Beyond, Fear 1 (Disturbing), Dark Sight, Natural Weapons (Dead hands) inflicting 1d10+SB I Damage, Unnatural 1 2 Toughness (×2), Walking Dead. Also, either Sarcos Wave or 3 Unhallowed as appropriate to their method of creation. 1 Walking Dead: These creatures do not tire, do not need to breathe, and are immune to poisons, diseases, and many environmental hazards. They do not suffer the effects of being Stunned nor the penalties for being injured. Only Critical Wounds suffered to the Head or Body can destroy them—any suffered to an Arm or Leg simply renders that limb useless. 2 The Sarcosan Wave (Creation Option 1): Risen created with a Sarcosan implant gain the Regeneration trait when they are within the effect radius of an Anima Chorus. The effect radius of an Anima Chorus ranges from a hundred metres (for a portable unit) to several kilometres (for a large reactor-powered installation). Such Risen also possess a receptor implant—a large spider-like device clamped to their backs or chests. Destroying or ripping out this device with a Called Shot immediately destroys the Risen creature. The implant has a defensive value of 5 Armour Points and can sustain 2 points of Damage before failing. 3 Unhallowed (Creation Option 2): The Risen created by warp-sorcery are vulnerable to Blessed and Holy weapons, which inflict double Damage. Such Risen must be controlled by their creator in the manner of a daemon (see Chapter IV: Malleus for details) and often possess an unquenchable hunger for murder. Armour: Light flak vest (Body 2). † Weapons: Dead hands (1d10+5 I; Primitive), either a great † weapon (2d10+5 R; Pen 2; Primitive, Unwieldy) or pump shotgun (30m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Rld 2Full; Scatter). † Includes Strength Bonus. Gear: Heavy black hooded robes or swathes of concealing clothing, either a death mask and great weapon or pump shotgun and two spare clips. Threat Rating: Hereticus Minoris.
 
-65
-
 <!-- page 67 -->
 
 +++Astropathic Intercept+++ +++Commence+++ Restricted Access: Special Briefing Limited to the Atropos Group Originating: Inquisitor Calith Nonoro: Ordo Hereticus Destination: Inquisitor Silas Marr: Ordo +CENSORED FORBIDDEN+ Encryption: Vermilion—Invert Noctis Date: +++ERROR+++
@@ -1550,8 +1426,6 @@ Movement: 2/4/6/8 Wounds: 20 Skills: Awareness (Per), Common Lore (Imperium) (In
 +++ERROR+++!WER%##^&*()_P}{:”_)(*&^%$%^9#&(TJ{|}+++ERROR+++{:<>?> <)#(*&^%$#pattern of evidence now forming I feel almost beggars belief, just how long has this heresy been allowed to fester in our midst? From the tales of the White Maiden Death Cult on Fervious, to rumours of fell cargo from the Halo Zone, to stories of ravening Pit Things on Fenksworld, to the recent reports of dead Guardsman stalking the soot warrens of Tranch, these facts have been evident for years. Now these fell congregations springing up somewhere in the bowels of Hive Tarsus and reports of insane hereteks raising the dead from the Infernis. The strangest, and the one I fear confirms my suspicions as to the long damned author of these crimes, is the Carver’s Gate incident. It seems these resurrectionists went so far as to openly attack the Pilgrims of Hayte cabal concealed within the Old City. The dead fighting the damned, it can scarcely be believed!
 
 The breadth of it is staggering, the patience! Yet the Inquisition has not reacted, has not disseminated the information, why? Only one answer holds weight, a conspiracy of silence within my own Ordos and by more than that blundering bombast Sennacherib—he’s no more than an ill-trained dog on some master’s leash. There’s a black web of secrets out there, I am certain. I’ve come across evidence destroyed, records purged, and witnesses gone. In truth, I have nothing solid to work with save the dying words of a man I trusted, a few scattered reports of damned legacies and shadow forces moving in secret, and dark legends from a war four thousand years dead! I have allies of my own within the Ordo, men and women whom I trust, and more that would act if the evidence were greater I am sure. So, I have entrusted this all to you Marr, though I know some say you are more dangerous than a thousand conspiracies combined, for I know you have no fear of the Conclave and resources I could not dream to match. I only hO/ +++ERROR+++!4##{}|}”:L:?><24@#X/%^&*()|}{:”:<>?>)(*&^%X// +++Signal Interrupted: Aetheric Stream Lost+++ +++Copy; Re—Encrypt; Redirect; Heterodyne; Redirect; Haddrack+++ +++Omnissiah Vult+++
-
-66
 
 <!-- page 68 -->
 
@@ -1609,8 +1483,6 @@ Tallow com posed himse lf and put some steel i nto his voic e. “Trust? Desper 
 
 The air in front o f them rippl ed like wat er disturbed by a ston e, and a w oman appea red as if fr om nowher was e. She dressed in elegant but reserved b usiness atti re, but wor e no insign ia or mark er. She se emed more suited to a courtroom or guild c hamber tha n an encoun ter in the interior in dustrial zon es. Her face was p ale and un h readable but er eyes we re as hard as any T allow had e ver seen.
 
-68
-
 <!-- page 70 -->
 
 e of our your acceptanc stands only on ouse Tallow ur offer to H e Syndicate. O he Amaranthin “I represent t tly most importan uildmasters, and st your rival g ssistance again r money, our a now clear. “Ou aid, her voice terms,” she s esses to your idence, no witn e will be no ev scandal. Ther ngoing Tulvash u have to the o f any links yo our erasure o involvement.”
@@ -1645,8 +1517,6 @@ and her eyes k from behind e woman’s nec ened around th ey maggots tight huge 
 
 sly orking soundles s, his mouth w new-found allie he face of his low looked on t rose and Tal head behind her The cowled es. bled to his kne as he stum
 
-69
-
 <!-- page 71 -->
 
 ## Chapter III: Xenos
@@ -1654,8 +1524,6 @@ sly orking soundles s, his mouth w new-found allie he face of his low looked on 
 “The void is an unutterably vast and inhuman place, a place of ancient dangers and unknown perils. In this cold darkness have bred things as obscene, terrible, and dangerous as any daemon of the warp… In the face of such dire knowledge, you must hold onto this single truth: it is mankind’s destiny to rule the stars and rule them alone.” —Lord Inquisitor Knael, A Discursive Primer for Initiates of the Ordo Xenos, Vol. I T
 
 he primary remit of the Ordo Xenos is to defend the Imperium against the threat of the alien, a duty that goes far beyond merely confronting non-human creatures in open conflict alongside the Imperial Guard or Astartes. In order to oppose the xenos threat, the Ordo Xenos must undertake the dangerous task of investigating and studying alien races with a mind to destroying any that is deemed to be a threat to humanity. It must learn the nature of its inhuman foes, seek out their weaknesses and learn how to counter their strengths. More than this, it must be ever watchful, not only against what lies in the void beyond, but against other, often more subtle and insidious threats that arise much closer to home. Such threats are often posed by renegade humans, some corrupt, others merely opportunistic. Such individuals are known to trade in alien technology, or seek to hide alien species within the Imperium’s midst—often for the purposes of experimentation, profit, or bloody entertainment.
-
-70
 
 ## The acute Threat of the Alien
 
@@ -1691,8 +1559,6 @@ Some xeno-forms have dark powers to dominate and control humanity by psychic or 
 
 Some aliens seek to invade, conquer, and destroy by overt means, from the murderous swathes cut by great Ork Waaaghs to the invasions of the enigmatic Thyrrus. Likewise, some non-sentient species, be they dangerous predators like the feared Void-Cacaradon or ecology destroying vermin such as the Xothic Blood Locust, are simply too hazardous to be allowed to live whenever encountered.
 
-71
-
 <!-- page 73 -->
 
 ## The Cold Trade
@@ -1704,8 +1570,6 @@ ontact with xenos races is strictly forbidden to the Imperial citizen, and the a
 #### Using this Chapter
 
 This chapter focuses on the xenos threat within the Calixis Sector. These are not vast marauding alien fleets or world-burning xenos armies, instead you will find a sampling of more subtle, but no less dangerous, threats. You will find aliens hiding among the Imperium’s masses, and you will find conspiracy and covert invasion. You will find the terrible lure of forbidden science whose price is the humanity of those that seek out its poisoned promises, terror turned into superstitious worship, and perhaps worst of all, you will find the alien bringing human greed, bloodlust, and evil to a dark apotheosis. You will also find monsters aplenty of both the human and the alien kind. This chapter only scratches the surface of the potential xenos threats to the Calixis Sector, for the night between the stars is vast and holds many horrors indeed. Hopefully, what you read here will also serve as a springboard for creating xenos threats of your own.
-
-72
 
 it simply impossible to categorise and ban every item, device, or object that may or may not have been made by nonhuman hands. The waters of legality and control are further muddied by the fact that certain individuals and agencies have had their right to exploit xenos races, conduct commerce outside Imperial space, or profit from alien plunder enshrined in law since the Imperium’s founding. Foremost among these are the Rogue Traders, be they of great and ancient dynasties or the holders of lesser charters. In some cases, they have spent millennia questing beyond the borders of the Imperium. But they are not alone. The explorators of the Adeptus Mechanicus, the Imperial Crusades, and innumerable lesser merchants, renegades, and frontier worlds all have had the potential for contact with the alien and are avenues by which alien plunder and alien devices can make their way onto the worlds and markets of the Imperium’s heartland. The problem of unregulated trade in xeno-artefacts is particularly prevalent in the Calixis Sector, standing as it does on the edge of Imperial space. Before the sector’s founding, many of its inhabited worlds were once were home to alien occupation—a legacy which has left many secrets buried. Local laws vary widely on just what is and is not illegal to transport, import, and own, and a number of independent commercial vessels that ply the sector dabble in the Cold Trade to some degree, usually as an adjunct to their more regular activities. The Cold Trade is further catered to by numerous merchants on wealthy worlds such as Scintilla and Malfi, serving the tastes of collectors among the nobility and mercantile elite. All of these traders claim legal provenance for their goods (the risk of doing otherwise is just too great, no matter how influential their clientele might be). In practice, it is only the extremely rich and powerful who can afford to own such items, and because of their status they are able to avoid being denounced as “xenophiles” and subjected to the suspicion and wrath of the masses indoctrinated to hate and fear the alien. Of course, it is in part the thrill of the forbidden and the excitement of risk that make such collections appealing to jaded guilders and dissolute nobles in the first place. This, however, is a dangerous game, and quite apart from the potential risk to body and soul inherent in the things they crave, even the most highborn noble walks a tightrope collecting xeno-artefacts. The closer to the forbidden their tastes err, the more they risk censure, criminal investigation, or, worse still, the attention of the Holy Ordos or even the Redemptionists’ flames should their activities draw notice.
 
@@ -1765,8 +1629,6 @@ Inaccurate, Hrud Fusil Basic 100m S/–/– 2d10 E 5 3 3Full Overheats, 4kg Warp
 
 Glass Knife Melee — — 1d5+2 R 4 — — Toxic (1d10) 1.5kg
 
-73
-
 <!-- page 75 -->
 
 #### Nightweave Silk
@@ -1780,8 +1642,6 @@ Named after the legendary Rogue Trader bloodline of Zamarkand who brought this p
 #### Xeno Weapons
 
 Of all the artefacts of alien origin, few are more sought after than xeno-weaponry, and in nearly all cases their possession is highly illegal. Some such weapons are highly desired for their unique destructive qualities, but often people want them simply for the pleasure of the forbidden. Some more radical of the Ordo Xenos agents also favour such strange and lethal devices to aid their work (turning the weapons of the alien against them), while on the dark frontier of the sector’s edge some desperate or corrupt humans will happily trade with
-
-74
 
 xenos renegades for their potent weaponry regardless of its often heavy and macabre price.
 
@@ -1811,8 +1671,6 @@ What the Ordo Xenos does not know is that the Amaranthine Syndicate is merely th
 
 The Amaranthine Syndicate represents an alien invasion by conspiracy and slow infiltration. As such, it is the perfect foe for an ongoing campaign where the Acolytes must not only uncover how the conspiracy operates and how far it has spread, but also confront the horror that is behind it. Such Acolytes may even struggle to be believed, having a hard time convincing their own masters of the subtle danger on their doorstep. Such a campaign might be tightly focused on the covert infiltration of a single civilized world, featuring suspicion, paranoia, and cold war style intrigue where the Acolytes don’t know who to trust or where to turn. It could also take place on a frontier world that has already become infiltrated and now is falling to the Slaugth desire to feed, as such it could emphasise action and horror elements as the Acolytes are forced to rally a resistance and face the Slaugth in the flesh. Alternately, such a campaign might move from world to world as different elements of the Amaranthine conspiracy (or its goals) come to light, involving interaction with the void born clans, star travel, boarding actions, isolated outpost stations and even a Rogue Trader or two. GMs may, of course, divorce the Syndicate from the Slaugth (or vice versa) as the Syndicate makes for an excellent organised crime outfit, illicit trade network, or front for void pirates; while the Slaugth make for some very nasty “straight” monsters when unleashed directly at the Acolytes. Be careful with this latter option, though, as these aliens are unashamedly brutal opponents, particularly for those unprepared for just how hard they are to put down—an Acolyte massacre for the unwary is possible!
 
-75
-
 <!-- page 77 -->
 
 ## The Syndicate by Reputation
@@ -1839,8 +1697,6 @@ Three “They’ve a dark reputation as a power not to cross; the Cold Guild won
 
 Four or more “They can get you what you want, anything you want—that’s what I’ve heard, well, overheard at any rate. But that’s not all; they’re hooked up to something bad behind them and that’s certain. Something to make the guilders sweat and the free captains vanish when their agents are about. Most fear its pirates or rogues from out in the deep black and that’s bad enough, but I’m not sure it isn’t something worse.”
 
-76
-
 <!-- page 78 -->
 
 The Syndicate’s ruling body, known within the organisation as the “Principals,” also provides resources, financing, and armed force and punitive measures at its members’ request. These Principals demand that members give them a (surprisingly moderate) cut of their profits, that potentially useful information be reported back to them, and that when they do make a direct request of their members, it is carried out promptly, expediently, and without question. In terms of structure, the Syndicate follows a simple pyramid layout. The largest, lowest tier of the pyramid is the Syndicate’s production base and markets—local planetbound individuals, such as nobles, guild bosses, traders, prospectors, specialist artisans, and the like. These individuals might be quite powerful locally and control large bodies of men and material; indeed, their own organisations might know nothing of the master’s affiliation to the Syndicate. The middle tier is composed of the Syndicate’s agents and a number of groups with direct Syndicate affiliation. This tier is primarily made up of starship trader captains, their crews, and associated void born clans. However, it also includes a number of mercenary groups and a small dedicated body of scribes, emissaries, and logisters who negotiate for the Syndicate in more formal settings as a legitimate trade body. This tier of operation also incorporates a less legitimate “shadow” made up of smugglers, outlaws, hereteks, and assassins who also serve the Syndicate. The upper tier controls the Syndicate. It is composed of the Principals—a rarely encountered group who deliberately hide behind layers of secrecy. Outsiders and many within the organisation believe that the Principals are simply taking prudent means to protect themselves. Some believe they may be powers already present within the sector (such as a great house who wishes to keep its involvement under cover) or one or more Rogue Traders seeking to expand their power within the Imperium’s bounds. Others believe the Principals are renegades from outside the Imperium—pirates, noncompliants, and outlaws—and that the Syndicate is backed by blood money taken in raids and destroyed shipping. This would be bad enough, but the truth is far worse.
@@ -1858,8 +1714,6 @@ The Amaranthine Syndicate first appears as a friend to those in need, offering a
 ## The Dark Design
 
 The ultimate power behind the works of the Amaranthine Syndicate is a covenant of xenos known as the Slaugth. The Slaugth are an ageless and patient race, and their plans and schemes are tangled and largely incomprehensible to the human mind. However, they share one motivation that humans can understand, that of an addictive hunger. To feed this hunger, the Slaugth have undertaken to destabilise the Calixis Sector in order to see it unravel in civil war, anarchy, and terror so that they might feed on the fractious masses of mankind with little or no opposition. To this end they infiltrated the Amaranthine Syndicate when it was a fledging trade cartel, overcoming all opposition until they controlled it completely. The Syndicate is their pawn in a wider game that may take generations of human lives to see fruition. Their plan is elegant in its simplicity. The Slaugth understand mankind very well. Their weapons are human greed and desire, and their plan is to effectively
-
-77
 
 <!-- page 79 -->
 
@@ -1884,8 +1738,6 @@ destroy humanity by giving it what it wants—wealth, power, weapons, drugs, and
 “The worm that walks has come for us all…” —Found carved into a bulkhead, Watchpost Hazeroth/ Sentry-17. All Hands Lost: attacker unknown, 123.M40
 
 The Slaugth are terrible and monstrous beings whose minds and bodies are utterly alien and who are rightly feared and reviled by mankind. The Slaugth (known in some cases as the “maggot men,” the “dream eaters,” or the “carrion lords”) are regarded by most that have heard of them as little more than a nightmarish myth—void born tales or the dark fancy of some mad Rogue Trader. The Inquisition, for its part, knows the race to be all too real, but have suppressed all knowledge under a blanket of secrecy for millennia. The Inquisition also knows what terrible desire motivates the Slaugth’s contact with humanity—the desire to feed.
-
-78
 
 They are carrion eaters and crave the flesh of dead intelligent beings above all others, savouring in particular the cranial matter from which they seem to derive an almost narcotic and addictive pleasure in consuming. Some tales even go so far as to say that the maggot men somehow consume the memories and knowledge of their victims this way. The history of mankind’s involvement with them is uncertain, but if some sources are to be believed, the species may have been encountered at the edges of Imperial space as far back as the Age of Strife. Most encounters follow a similar pattern: black, tenebrous vessels slipping into Imperial space to wreak havoc, isolated outposts or shipping attacked without warning by a vastly superior and horrific foe, bodies left mutilated or missing all together, and vile technologies and blasphemous creations traded to depraved human renegades in return for slaves and captives. Aside from what little can be gleaned from the historical record, the true nature and dangers the Slaugth represent are largely unknown to the Imperium, as are their origin and numbers. Some xeno-savants and Rogue Traders believe that their home system (and perhaps even a great hellish Slaugth empire), lies far out into the Trailing Halo Stars beyond the Imperium’s borders. Sealed inquisitorial archives speculate that several frontier worlds in the Segmentum Obscurus have, over the millennia, been purposefully destabilised and tipped into civil war by the Slaugth in order to give them free reign in which to feed. However, these have been rare occurrences and in any such encounter the number of Slaugth involved has been mercifully few, for the creatures themselves are savagely powerful combatants and nearly impossible to slay. The Holy Ordos remains unaware of the Slaugth’s involvement with the Amaranthine Syndicate and the threat it represents, although encounters with the Slaugth in the
 
@@ -1915,8 +1767,6 @@ The Syndicate conducts its more important deals through skilled agents, usually 
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Barter (Fel) +10, Blather (Fel), Charm (Fel), Chem-Use (Fel), Common Lore (Imperium, Mercantile) (Int) +10, Deceive (Fel) +10, Intimidate (S), Literacy (Int) +10, Security (Ag), Speak Language (High Gothic, Low Gothic, Trade Cant) (Int), Trade (Negotiator) (Int) +10. Talents: Pistol Training (SP), Jaded, Resistance (Interrogation). Armour: Concealed mesh vest (Body 3). Weapons: Compact autopistol with man-stopper rounds (15m; S/–/6; 1d10+2 I; Pen 3; Clip 9; Rld Full). Gear: Formal clothing, 2 man-stopper clips, 1d10 Thrones, personal vox, data-slate. Threat Rating: Hereticus Minima.
 
-79
-
 <!-- page 81 -->
 
 #### Amaranthine Captain
@@ -1934,8 +1784,6 @@ Movement: 3/6/9/18 Wounds: 17 Skills: Awareness (Per) +10, Barter (Fel) +10, Com
 #### The Slaugth
 
 In appearance, the Slaugth are truly horrific to look upon, taking the form of a vague humanoid shape composed of seemingly hundreds of writhing, half-melded maggotlike worms covered in viscous, necrotic mucus. Capable of stretching and reforming their body-mass at will, they move with an obscene, boneless fluidity and are capable of regenerating injury with startling speed. They are impervious to age, poison, diseases, and all but the most extreme injury. Their minds are as alien as any encountered by mankind— coldly savage, psychic voids filled with a monstrous hunger for the dead.
-
-80
 
 Slaugth science and technology is likewise nightmarish and powerful, seamlessly melding the organic and inorganic to achieve its ends in a blasphemous symbiosis of form and function. The Slaugth seem capable of manufacturing strange techno-organic construct creatures of a bewildering variety, carrying out their master’s wishes as need be. Slaugth weapons and artefacts are indeed so advanced and strange as to appear to be the products of warp craft to the uninitiated­—a fact that, coupled with their hideous appearance, has mislead some into believing them daemonic in nature.
 
@@ -1969,8 +1817,6 @@ Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per) +20, Concealment (Ag), Sil
 
 with a shroud cloak and enhanced senses, etc. Threat Rating: Xenos Majoris.
 
-81
-
 <!-- page 83 -->
 
 ## The Beast House
@@ -1978,8 +1824,6 @@ with a shroud cloak and enhanced senses, etc. Threat Rating: Xenos Majoris.
 “There is no need to dissemble here, I know why you have come. You have come for something real, something unique, something to drown your boredom in spilled blood and deafen you with the wild beating of your own living heart. You have come to find the Beast House. Now tell me, what’s your pleasure?” —Ryrin Night Eye, Mistress of Beasts H
 
 umanity hates and fears the alien. For millennia this attitude has been taught and ingrained in each successive generation. Indeed, the very word “xenos” conjures up deep-seated feelings of horror and revulsion within the heart of the average Imperial citizen. However, there is a flip side to this ingrained loathing, a terrified fascination with the alien, and in the dark sub-levels of blood sport arenas and fighting pits, this dreadful attraction is played out for those that can afford the spectacle. In its most common form, such bloody entertainment and the arenas that provide it are quite legal. Bull thornox battle to the death in Iocanthos barter-kraals, and carnosaurs rampage against teams of human gladiators upon Scintilla’s many Red Circuses nightly. Yet, removed from the garish lights of such public entertainment, the rich and the jaded, not to mention
-
-82
 
 the lowest of the low, crave more desperate, darker, and forbidden pleasures. Their preferred games feature unwilling fighters, innocents stalked for sport, and creatures so vile and dangerous that the Imperial authority forbids their use on pain of death. Within the Calixis Sector, the most widespread and powerful network of such illicit arenas have but a single, whispered name—the Beast House. As long as there has been a Calixis Sector, it seems as if there has been a Beast House. It is not in any true sense a cult, rather it is closer to a criminal network. However, behind this façade worse things lurk than can be found at the heart of any narco-gang or underhive clan. So insidious has the Beast House become that the name and the role of this secretive organisation has become ingrained upon the psyche of Calixian civilisation—the Beast House and the horrors it secretly contains go unobserved and unlooked for, hiding almost in plain sight. While local enforcers may raid an unlicensed arena linked to the group here or the Adeptus Arbites may break up a xenos-creature smuggling ring there, the Beast House goes on undiminished. Indeed, it is actually strengthened by the removal of those in its employ “weak enough” to fall foul of the authorities. Today there are Beast Houses on many worlds, but few realise just how far the Beast House has spread through the criminal underbelly of the Golgenna Reach and how far its tendrils stretch into the dim stars beyond the sector. The Beast House is more than a set of physical locations, a trade, or even a loose guild of hunters and dealers in proscribed creatures.
 
@@ -2015,8 +1859,6 @@ the rounds, high and low, for so long most believe that the name itself is littl
 
 The Ordo and the Sector Arbites are slowly recognising that there is a dark thread connecting those who run the blood arenas and those who deal in xenos beasts. In the last few decades, encounters and reports of dangerous and proscribed xenos-predators appearing in illegal arenas or the hands of depraved recidivists have steadily increased in the sector’s core worlds and on Scintilla in particular. Subsequent investigations into these occurrences pointed time after time to the so-called Beast House. Further investigation also turned up rashes of disappearances among the poor and the
 
-83
-
 <!-- page 85 -->
 
 underclass in the areas where a particular Beast House was said to exist, rumoured links to smuggling rings, murder for hire, strange sightings of creatures, and other peculiarities. Yet nothing was concrete enough to show an overarching threat. It was only when Inquisitor Layvan and his retinue disappeared while investigating the Beast House on Fenksworld that the full attention of the Ordo Xenos came to bear on the organisation, and it has not liked what it has begun to uncover. Currently, Inquisition backed elements are conducting a widespread series of covert investigations into the Beast Houses on several worlds, but they have met with little success in penetrating its higher echelons. However, alarm at their discoveries to date is spreading due to the Beast House’s links to many of the wealthy houses and criminal gangs across the Golgenna Reach and Markayan Marches and the suspicion that extreme and dangerous alien corruption lies at the Beast House’s heart. In direct response to ongoing
@@ -2024,8 +1866,6 @@ underclass in the areas where a particular Beast House was said to exist, rumour
 #### Blood Sports and Fighting Arenas in the Imperium
 
 Aside from more sedate or spiritually worthy pleasures, the common Imperial citizen, particularly if he lives in the crowded and heavily regulated societies found on most hive worlds, favours his public entertainments in the form of visceral and often violent spectacle. Fighting contests, from simple bare-knuckle brawls and displays of martial skill right up to the rare extreme of prisoners condemned to battle as augmetic gladiators, are all popular in the low hives. Meanwhile, attending duelling schools, sponsoring champions for battle, and hunting dangerous prey are all common pastimes of the elite. Beast shows and games at the circus or carnivora are somewhat rarer than the more mundane human fighting attractions. However, they are a long-standing tradition on some worlds whose own hazardous life-forms make for suitable opponents, or whose wealth allows such beasts to be imported from afar. In the Calixis Sector, Hive Sibellus has by far the greatest number of such arenas, as the hive’s position as capitol and trade nexus has long afforded it the ability to pack its circuses with a bewildering variety of beasts and creatures from across the sector. But without doubt, the pale pits of Hive Volg on Fenksworld have the undisputed crowning reputation as the most horrific, dragging up “things” from the polluted depths below to fight against human combatants. Despite public demand for ever more exotic and ferocious battles, certain xenos creatures are forbidden or have their trafficking proscribed by Imperial law. Some are simply judged too alien or too dangerous for public exposure, while others represent a threat that goes far beyond that of a mere loosed beast should they escape. This proscription, of course, does not prevent the desire to see such terrors for those willing to flout the law, and in the underhives and black markets of many worlds, all kinds of forbidden creatures and deadly games can be enjoyed by those with the money and stomach to do so.
-
-84
 
 events and with characteristic subtlety, the Ordo is doing its best to uncover the full extent of this xeno-crime before it takes overt and decisive action, rather than attempting a premature strike risking the Beast House’s fragmenting and scattering only to resurface latter. This strategy, while sound and based on past experience, is not without the wider risk that the alien corruption may spread further before it is checked and thus is the cause of some contention within the Ordos.
 
@@ -2057,8 +1897,6 @@ that many again operating to acquire savage livestock on numerous far flung worl
 
 The outer circle of the Beast House is made up of hired muscle, local criminal groups, and contacts developed through bribery and coercion to serve the Beast House’s interests, acting as a legitimate cover (such as licensed arena or trader operations), keeping it safe from the authorities, or simply buying its services. Made up of largely ignorant intermediaries or individuals bribed or scared enough to keep their suspicions to themselves, the Beast House at this level appears to be no more or less than a criminal enterprise dealing in xenoscreatures and illegal blood sports with extensive off-world contacts. Such intermediaries may work for the Beast House without ever knowing they have done so. Others looking to enhance their reputation (and wealth) may well pick up numerous, often contradictory, rumours and dark tales that they are more than happy to spread. Of these hirelings and go-betweens, only those who show the uncommon bloodlust and particular talents the organisation favours will be chosen by the Beast House to be drawn further into its ranks.
 
-85
-
 <!-- page 87 -->
 
 #### The Inner Circle
@@ -2068,8 +1906,6 @@ The Beast House’s inner circle is made up of those who directly control outwar
 #### The Heart of Darkness
 
 Very few know or dare suspect what lies at the Beast House’s dark heart, and the Inquisition has never been able to glean anything more than a few scattered after-action reports by shocked Adeptus Arbites strike teams. Therefore, the Holy Ordos have not yet come to realise just how dangerous or powerful the Beast House is. Behind the scenes, the Beast House is steeped in blood and unimaginable savagery. Aside from trafficking in forbidden creatures, Solkarn Senk’s true disciples conduct their own awful games and bloody entertainments, as well as creating utterly illegal fleshworks to satiate their lust for violence and sport. These include capturing alien beasts so terrible their mere presence threatens thousands of lives, fabricating murder gholams from living victims, and creating “forced” mutants and other transgenic blasphemies to serve their sick needs for spectacle and the hunt. Senk’s inner circle are the true Beast House, and each one is a monster easily as terrible and deserving of death as any pure alien threat. Should this dark truth be fully uncovered, the Holy Ordos will be forced to strike immediately and resolutely to destroy the Beast House, but such is the widespread infiltration of Senk’s followers into the underworlds and dark recesses of the Golgenna Reach that they are more than likely to survive to work their evils again.
-
-86
 
 #### Who is Solkarn Senk?
 
@@ -2103,15 +1939,11 @@ The Beast House, perhaps understandably, has its claws sunk deep into these quas
 
 The hive world of Solomon is a dark place, much given to legends and myths. One such story speaks of the Hell House. It is a myth that seems intimately linked with the shadowy operations of the Beast House, which operates here almost entirely in the shadows of the underhives with no official recognition of its existence at all. The so-called Hell House is said to be a vast decrepit spiremansion whose wealthy owners retreated from their polluted world and sealed themselves up within, using their resources to turn their home’s lower vaults into a museum for their collection of forbidden xenos beasts and mutated creatures. Legend has it that, as the years passed, the family grew ever more corrupt and insane and that they drank alien blood and conducted unspeakable experiments to keep themselves young and grant them unnatural powers. They grew increasingly obsessed with furthering their collection and obtaining the most deadly and strange xenos creatures, so that they in turn could feast on them and grow ever more powerful. It is said that in order to further their terrible ends, they gathered feral world killers and murderous beast hunters to provide them with new specimens, eventually leading them to create terrible living gholams to abduct victims to feed their awful collection. The myth of Hell House is but one of a dozen such stories along the lines of the Sleepers, the Resurrected, the great Beast of Solomon, the night-heeled ripper and many more that intertwine and point to some dark truth beneath the world’s façade of civilisation. Stories of the Hell House have been whispered for countless years and are particularly persistent in the smoke-levels of Hive Gloriana, where sudden spates of disappearances and the discovery of mutilated bodies are blamed on it. The local enforcers dismiss such assertions as foolish dreg nightmare stories and wanton scaremongering, but it is a telling fact that the stories are told and re-told in the gynsinks and Lyceums near where the Beast House organisation is rumoured to have links to the pit fights and gambling halls. For those investigators with an interest in hive folklore, it is noteworthy that in the oldest versions of the fable, the Hell House is sometimes called the “the House of Cages” and the name of the head of the decaying family at its heart is Sire Kor Sank, the beast father.
 
-87
-
 <!-- page 89 -->
 
 ## Inquisitorial Threat Briefing
 
 Although long believed to be little more than a habitual name given to illegal blood arena operations and xenos-creature smuggling, the Beast House now has been revealed at least in part to be a widespread, unified, and dangerous organisation, whose dealings with the alien warrant its destruction and the extinction of its members. Much of it remains hidden behind layers of secrecy and more mundane criminality, but what seems certain is that vile inhuman practices and abominable xenos fleshworks lie at its heart. The whole of the Beast House is believed to be under the control of a single arch-recidivist known as Solkarn Senk. Senk is, to put it bluntly, a monster who has forfeited his life in the Inquisition’s eyes, a human who has thrived and built a petty empire out of the vices and suffering of others and the hunting of alien and human prey. Senk’s organisation has a front in quasi-legal fighting arenas and the criminal underworld dealing in the provision and breeding of dangerous beasts with sidelines in running hunts and blood sports for the wealthy. Its connections and clientele are extensive and powerfully situated— from doomsday cults and narco-gangs to powerful factions of the sector elite and Rogue Traders with dealings beyond the writ of Imperial law. The Beast House organisation is the current subject of widespread covert and overt Ordo Xenos investigations whose outcomes will determine a more comprehensive and final action by the Inquisition. The Beast House and its activities should be treated with the direst suspicion and the utmost caution.
-
-88
 
 ## Inside the Cages: Beasts of the Beast House
 
@@ -2147,8 +1979,6 @@ Movement: 2/4/6/12 Wounds: 30 Skills: Climb (S), Intimidate (S), Speak Language 
 
 A popular creature in the arena, the Ripsaw is a man-sized arachnid creature native to the ill-famed swamps of the world of Dusk. Covered in bladelike quills, the scuttler has a vicious temper and is capable of shredding creatures far greater in size when it is threatened. The Beast House manages these creatures through the implantation of drug injector rigs to stimulate their aggression or render them unconscious when needed and usually replaces their natural chitin-blades with mono-edged implants.
 
-89
-
 <!-- page 91 -->
 
 #### Ripsaw Scuttler Profile
@@ -2166,8 +1996,6 @@ Behind layers of secrecy and bloodshed, the Beast House’s true terrors hide—
 #### The Beast House Murder Gholam
 
 Murder Gholams are horrific biological constructs, each crafted from a unique and nightmarish mix of genetically mutilated living human victim, xeno-implants, vat grown tissue, and bio-grafted alien flesh. Products of the Beast House’s secret flesh-craft, there can be few more terrible examples of forbidden bio-alchemy and the blasphemous bodily fusion of human and alien. These dreadful creatures are twisted and horrific killers driven utterly insane by the tormented agony of their own existence, with loyalty to their masters hardwired into what remains of their tortured minds.
-
-90
 
 #### Beast House Murder Gholam Profile
 
@@ -2192,8 +2020,6 @@ he strange and sinister xenos race known to the Inquisition as the Cryptos comes
 The Cryptos dominate and control humans, using them with a callousness that is as cold as the void from whence they came. They have no lust for dominion over the weak and fleshy realm of mankind; instead their infiltration of human communities offers them protection. None can guess at the terror from which they flee and perhaps even they can no longer recall its nature (except for a crawling dread imbedded in their racial memory), but to this end secrecy and security are their overriding goals. Regardless of the cause of their fear, the fundamental motivation of the Cryptos has remained unknown to the Inquisition, though some subtle-minded savants serving more Radical masters have begun to conjecture along the correct lines. Once they have taken human hosts, the Cryptos need to guard against mankind itself and keep their presence utterly secret, as they know full well the lengths that the Inquisition will go to in order to root them out if discovered. Simply appearing to be the people they have taken as hosts does not suffice, and though they can mimic the knowledge, reactions and personalities of their hosts to an almost perfect degree, their need for safety drives them to build sanctuaries in isolated corners of human society for their long-term protection. The Cryptos are not a numerous race and operate in small groups ranging from a handful to perhaps as many as 20 individuals. When taking hosts, they seek to migrate to obscure and overlooked locations where any side effects of their infiltration will be easiest to control and where they can exert influence over normal humans by taking influential
 
 The Cryptos represent a kind of threat that is usually the domain of psykers, daemonic powers, or Chaos cultists. This is the threat of an enemy that is imbedded and hidden amongst what seem to be normal people. As a result, the Cryptos make a good alternative to these kinds of adversaries, replacing the menace of the warp with the insidious nature of the alien. They also offer an additional twist to events, as rather than conquer or sow destruction they want to remain hidden and maintain the unassuming stability of their situation. They also appear completely human and are almost undetectable except when they communicate telepathically. These qualities make them ideal for encounters focused on an isolated location such as a small pilgrim ship, mining colony, or remote monastery, for example. In portraying the location of a Cryptos infiltration, it should be disturbingly ordinary, with everything appearing as it should be and no signs that a terrible secret lies beneath the seemingly normal surface. The Cryptos will use their outward humanity to deflect the Acolytes in order to confuse their investigations; they do not want to be discovered and know that killing Inquisitorial Acolytes is the best way to draw attention and will avoid it (or at least make any murders seem accidental). Once the Acolytes discover the truth, the gloves come off and the Acolytes will be faced with aliens that care nothing about the survival of their hosts or the survival of those around them. Their focus will be on destroying the Acolytes using the befuddled minds of those who have lived close to them as automaton-like cannon fodder. Ultimately, if all else fails they will try to escape by jumping from body to body—possibly even the body of an Acolyte. The Cryptos are consummate deceivers and will play their roles right through to the end, appearing reasonable and even helpful to others. Once the gloves come off, however, it’s a different story. They should be portrayed as utterly callous creatures, lacking in all emotions except distain and cold mockery for the “meat” (as they refer to humans), with an arrogance born of what they feel themselves to be—higher beings treading the earth under sufferance. They will not care how many lives they expend to keep themselves in power and secret, and if all else fails, they will cut their losses and run, usually covering their escape with as much collateral damage as possible.
-
-91
 
 <!-- page 93 -->
 
@@ -2229,8 +2055,6 @@ When a Cryptos possesses a human, it has access to all of the host’s memories 
 
 Four or more
 
-92
-
 <!-- page 94 -->
 
 and are (unless destroyed by violence) effectively immortal. Usually these drifting groups are small, rarely numbering more than a dozen. The utterly alien preoccupations of the Cryptos prior to their contact with mankind are not open to the human understanding. Born in the deep void between star systems, they do not possess intelligence or emotions as humans understand them. However, they know and understand the human mind with an alien objectiveness gleaned from the minds of those they have possessed over the years. How long the Cryptos have existed is completely unknown, but what can be guessed at is when the Cryptos first began to infiltrate mankind. This moment can only have taken place during the ages in which man has moved amongst the stars, as the remote existence of the Cryptos beyond the warmth of suns would have kept them away from the planet-bound beginnings of humanity. Dwelling in the lightless margins of star systems or in the deep void, the Cryptos must have met with mankind and learned its weaknesses, its flesh-bound desires, its fears, and its ignorance. They must have seen a possibility in the fleshy race they could so easily possess, the possibility of domination and concealment, because for all their utterly alien nature the Cryptos have one thing that can at least be approximated to a human emotion—fear. The unknown object of their fear may even have driven the Cryptos into their bodiless existence, hiding in the emptiness, perhaps drifting away from some ancient enemy or star now long dead. However, it seems to them that the human Imperium represents their greatest chance of successfully hiding from whatever it is they flee. How long ago the process of infiltration and control began and how many Cryptos there are can not be estimated with
@@ -2240,8 +2064,6 @@ any accuracy. However, infestations have been uncovered on scattered Imperial wo
 #### The Incident at Fall Narrow
 
 The Calixis Sector has had only a single formally identified instance of a Cryptos infiltration being discovered and destroyed since its foundation, although several more are suspected. This single verified infestation occurred at the mining community of Fall Narrow on 88 Tanstar nearly two centuries ago. Numbering under a thousand inhabitants, the settlement of Fall Narrow was relatively efficient and quite unremarkable; it met its quotas, people were born, worked, and died without unusual incident, and various officials passing through did not find any cause for concern. So things might have continued were it not for a mining accident that was witnessed by a travelling Administratum scribe detailed to carry out a local census. Dozens died during this mishap, and the scribe, to his horror, saw the settlement overseer impaled by a fallen joist. As he died, the overseer’s body thrashed about and a green cloud billowed out of his eyes and mouth. The scribe recorded the unwholesome sight on his ocular augmetic before fleeing. In response, the panicking regional governor deployed enforcer units that attempted to storm the settlement and conduct an investigation.
-
-93
 
 <!-- page 95 -->
 
@@ -2254,8 +2076,6 @@ Little is known of the Cryptos, and what is known is often confused with informa
 ## Inquisitorial Threat Briefing
 
 Within the Calixis Sector, the current threat posed by the Cryptos is unknown. There have been no recent indications of a hidden infestation and no reports that an infestation might
-
-94
 
 exist. On such evidence, there can be only one conclusion by the Ordo Xenos: the threat is most severe. The few instances of Cryptos activity within the sector indicates that this region of space is not unknown to them. Silence can only mean that out amongst the scattered worlds of the sector there lurk what seem to be men and women, who work, talk, and eat, blending in with their fellows, but inside them is nothing but a cold intelligence, born of the void and driven by terror.
 
@@ -2297,11 +2117,9 @@ The following is an example of a Ministorum Preacher (see page 342 of Dark Heres
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Charm (Fel), Common Lore (Imperial Creed) (Int), Deceive (Fel) +10, Forbidden Lore (Int) (Xenos) +10, Literacy (Int), Psyniscience (Per) +10, Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int), other (Int) Skills as Basic Skills. Talents: Air of Authority, Master Orator. Traits: Cryptos Possession, From Beyond, Unnatural Senses. Powers (Psy Rating 2): Compel, Fearful Aura, Forget Me, Inspiring Aura, Sense Presence, Telepathy. Gear: Ecclesiastical robes, prayer book, numerous small devotional items.
 
-95
-
 <!-- page 97 -->
 
-96
+
 
 <!-- page 98 -->
 
@@ -2324,8 +2142,6 @@ Usually found buried in the decayed basalt biers and shattered cyclopean ruins o
 ## Forbidden History: The Halo Devices and the Calixis Sector
 
 As far as can be ascertained, the first discovery of a Halo Device on the edges of what would one day be called the Calixis Sector was made by the Explorator Archmagos Khronus in the late years of the 36th Millennium, although apocryphal tales of dangerous and accursed xenos artefacts of a similar vein originated in the area millennia before. Despite analysis, the terrible properties of the seemingly mundane relics discovered by Khronus remained undiscovered.
-
-97
 
 <!-- page 99 -->
 
@@ -2359,8 +2175,6 @@ Halo Devices have a more profound effect on those they bond with as time passes.
 
 Four or more
 
-98
-
 <!-- page 100 -->
 
 #### Illicit Trade
@@ -2379,15 +2193,11 @@ Halo Devices come in many forms, but most are small and easily confused with odd
 
 Halo Devices will begin to bond with and change any person who has prolonged contact (over several days or weeks) with them; this contact may be as simple as wearing the device as a piece of jewellery or keeping it in a pocket. However, embedding the device in an open wound may well speed up this process dramatically. Once the device bonds with the user, it begins to alter them. This process of change moves through three phases: primary, secondary, and tertiary. Once a person is into the primary phase there is no turning back, and they will eventually pass to the secondary and tertiary phases unless they are destroyed. Halo Devices require the flesh of a host, and if kept in contact with flesh, they will bond with it and, over time, change that flesh to suit their purposes. Halo Devices do have a purpose, corrupted by eons as it might be, and it is to transform the mind and body of those they bond with towards some dark and terrible configuration. As a person bonded to a Halo Device moves through each phase, various Traits and other effects are applied to him as detailed below.
 
-99
-
 <!-- page 101 -->
 
 #### Primary Phase (Once Bonded to the device)
 
 Within a short span of time, ranging from a few weeks to a matter of hours in rare instances, the device becomes fully physically bonded with the user’s flesh. The user rejuvenates so that he is in the peak of youth and health. Any physical diseases, deformities, minor mutations, or other long-term medical conditions that he was suffering from are negated. Any part of the user’s body that has been lost re-grows during this phase (albeit slowly and painfully), his senses become superbly attuned, he moves with an unnatural grace, and he shrugs off all but the most grievous wounds. Even as his body changes, the user’s mind begins to break; he increasingly discovers that he finds no pleasure in normal sensory stimuli (food will taste ashen, etc.) and he suffers from violent mood swings. As time progresses, he learns that he no longer requires sleep—except for a few comatose hours every few days during which he suffers f ierce phantasmagorical dreams of alien vistas and strange cities beneath mysterious stars. The following modif ications apply at this stage. • Gain +10 Wounds. • The user no longer suffers the effects of Fatigue. • The user regains the peak of his physical prime and ceases to age. • Gain 2d10 Insanity Points. • Gain Heightened Senses (Sight, Sound, Smell, Taste, Touch), Unnatural Agility (×2) and Unnatural Toughness (×2).
-
-100
 
 #### secondary Phase (After several Years of contact)
 
@@ -2403,8 +2213,6 @@ There is no longer any separation between the user and the Halo Device whatsoeve
 
 long dead tongues and brood on all too human desires with inhuman patience. The following special rules apply at this stage in addition to those from the primary and secondary stages. • Gain +10 Wounds. • Reduce Fellowship by –15 (05 minimum), increase Willpower by +10. • The user is now driven irrevocably insane and is removed from play if a Player Character. • Gain Fear 2 (Frightening), From Beyond, Natural Weapons (Claws;1d10 + SB I or R), Natural Armour (All 2d5), Strange Physiology, Stuff of Nightmares, Sonar Sense, and Unnatural Strength (×3) traits. • Gain Forbidden Lore (Xenos) +20. • Resurrection (Trait): A human in the tertiary phase of bonding to a Halo Device can return from death. If the user is killed but his body is not destroyed, he reanimates in a matter of days and is very, very hungry. Even if he is rendered down to mangled bones or burned to ash, should the remains be immersed in human blood and flesh and exposed to high electrical current or radiation, there is a chance he will be resurrected, his body reforming in minutes from a maelstrom of blood and unnatural energies. Note: the Inquisition has no concrete knowledge of this capability at present. Its only knowledge of this ability is from ancient tales, and many within the Ordo Xenos dismiss it as fanciful invention.
 
-101
-
 <!-- page 103 -->
 
 ## Inquisitorial Threat Briefing
@@ -2418,8 +2226,6 @@ Presented here to demonstrate the effects of a Halo Device over time are three r
 #### Primary Stage
 
 Titus Nefandiel, the aging and morally bankrupt scion of a noble house of immense wealth, has obtained his true desire—the key to eternal youth via a Halo Device. Capricious and cruel, he has now returned to the vitality and looks of his youth. He leads a double life now, both as master of his house and as murderous rakehell, impersonating a minor relative he murdered to maintain his new identity. Devilishly fast, fit, and strong, he is able to indulge in any vice with little side effects, and a lethal knife wound taken in an underhive brawl barely makes him break stride. His mind, however, has begun to slowly crumble, and one by one his pleasures lose their lustre. Paranoia and violent mood swings set in, and he hears strange voices whisper to him in the dark. Soon his excesses force him to act only in the shadows, and he begins to keep a guard of cruel paid killers around him.
-
-102
 
 #### Titus Nefandiel Primary Stage Profile
 
@@ -2459,13 +2265,9 @@ however, as the thing he has become is powerful and terrible far beyond any mort
 
 Movement: 9/18/27/54 Wounds: 40 Skills: Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) +20 (Int), Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant). Talents: Melee Weapon Training (Power, Primitive, Shock), Pistol Training (Las, SP), Quick Draw, Street Fighting, Heightened Senses (Sight, Sound, Smell, Taste, Touch). Traits: Dark Sight, Fear 2 (Frightening), From Beyond, Natural Weapons (Clawed hands), Natural Armour (5), Regeneration, Resurrection, Sonar Sense, Strange Physiology, Stuff of Nightmares, Unnatural Agility (×3), Unnatural Strength (×3), Unnatural Toughness (×3). Armour: None (All 5). † Weapons: Clawed hands (1d10+9 I or R). † Includes Strength Bonus. Threat Rating: Obscuro Extremis.
 
-103
-
 <!-- page 105 -->
 
 Payment in blood and bone is the only coin the Beast will accept. We must offer one of our own if the rest are to survive. Now, we shall draw lots, and he with the black stone must comment his soul to the Emperor.
-
-104
 
 ## The Curse of Solomon
 
@@ -2489,8 +2291,6 @@ Those not living their brief years cursed with poverty, disease, and fear in Sol
 
 Around the areas considered to be the Beast’s hunting grounds, even those who do not seek to placate the Curse with sacrifice know of the practice and keep their mouths firmly shut on the matter to outsiders. Thus they are to some degree complicit. Though some may believe firmly in the God-Emperor, they also know that they are accursed and that they must offer sacrifice to appease the Curse. Those sacrificed are often outsiders who find themselves in the wrong place at the wrong time, so it is that offerings tend to be roving scum, minor officials, and those unfortunates who have been forcibly “relocated” to the Interior to keep up the work quotas. It may even be the case, where fear of the Beast has grown so strong that an entire community has fallen into sacrifice, that the community’s leaders may lure outsiders into their deadly web so that they can be offered to the “Beast in the Dark.” However, given the danger this posses, the situation will be desperate indeed for this to occur. In other cases, sacrifices will be taken from amongst the local populace, the victims being selected by lottery or some other dubious means of divination. At the agreed time, the bound victim is taken by a throng bearing bright torches to keep the Beast and the dark away, their faces hidden by crude (yet sometimes elaborate) cloth masks. In a place where the tangle of pipes is thickest, the sacrifice is chained and left in complete darkness to await his fate.
 
-105
-
 <!-- page 107 -->
 
 ## Inquisitorial Threat Briefing
@@ -2504,8 +2304,6 @@ Nobody really knows what the Beast is. To the spire nobles and guildmasters, it 
 #### The Beast is This Place
 
 The most popular theory amongst the Ordo Calixis, (especially with those adepts who have never had the misfortune of visiting Solomon) is that the Beast does not exist in any literal sense. It is rather a figment of the imaginations of the ignorant and susperstitious lower classes on Solomon invented to explain the bleak hopeless nature of the lives they lead. A mythical “Beast” lets these people blame their troubles on something they can regard as concrete and tangible. More importantly, their belief in a literal Beast gives them the misplaced hope that they save themselves through the act of sacrificing. A small subset of researchers have suggested that although the stories of the Beast may be myths, something more than the polluted enviroment and harsh conditions is responsible for hunting those who live in Solomon’s Interior. They theorise that some arcane or even xenos mechanism from the ancient past may be responsible. Those theories are roundly ignored in the Ordo Calixis. However, if either case is true, then the Beast cannot be appeased, hunted, or stopped. It would likely be a selfperpetuating fear caused by the blight and slow death of this world. Alternatively, the Beast may be some strange,
-
-106
 
 unknown, external force—all around and possessing reasons and purposes either too inhuman to comprehend or too mechanistic to placate. It takes people in the dark, and as long as people are there, they will disappear. As for those sacrificed to the Beast, some may be taken but most likely starve to death or are eaten by rats. No matter how they end, their deaths are futile attempts to control something that does not understand the gifts or wishes of men.
 
@@ -2547,11 +2345,9 @@ Movement: 5/10/15/30 Wounds: 36 Skills: Awareness (Per) +20, Concealment (Ag) +2
 
 armoured “soft underbelly” between its carapace plates that is only exposed when it rears up. This area can only be noticed with a successful Difficult (–10) Awareness Skill Test and can only be hit by a Called Shot (–20). If the hit is successful, the Damage is applied to the body and is not reduced by the Beast’s armour or Toughness Bonus. Bodily Elasticity: Despite its great size, the Beast can force itself bonelessly through far smaller spaces than might be imagined, seeming to ooze and writhe through shattered piping, elevator shafts, and ducting at will. It may pass through apertures as if human sized, it suffers no impediment for rough terrain, and it may climb vertically and cling to any surface it can find purchase on. Integrated Senses: In the absence of sight, all of the Beast’s heightened senses work together seamlessly to give it an awareness of its environment. The Beast suffers no penalties for being blind, nor does it suffer penalties for darkness or poor visual conditions, and it can detect the presence of heat and movement within 40 metres at all times. Armour: None (All 6). † Weapons: Talons and jaws (1d10+12 R; Tearing). † Includes Strength Bonus. Gear: None. Threat Rating: Xenos Majoris.
 
-107
-
 <!-- page 109 -->
 
-108
+
 
 <!-- page 110 -->
 
@@ -2611,8 +2407,6 @@ To Eli the room seemed inor dinately lar ge, but his head was spinning ag ain an
 
 “Oh, it comes from under a st ranger’s su n and tak es a carefu l hand to d istill it,” h is host replied.
 
-110
-
 <!-- page 112 -->
 
 Eli loo ked aroun d afresh. The spa ce was fil led with o rnate old furniture and shelv es brimming with a ju mble of bo oks, loose parchment leaves, a rchaic look ing dataslates, an d stacked packets se aled with ribbons. Many of the totter ing piles of paper w ere weig hed down in place by small bras s cages of birds an d fluid fill ed jars.
@@ -2635,8 +2429,6 @@ Dryi ng spittle coated E li’s lips and he w himpered a s they st opped befor e
 
 ### “Now y ou see. N ow you s ee!”
 
-111
-
 <!-- page 113 -->
 
 ## Chapter IV: Malleus
@@ -2644,8 +2436,6 @@ Dryi ng spittle coated E li’s lips and he w himpered a s they st opped befor e
 “Know this first. The daemon is a liar.” —Daemonhunter Mazerahan T
 
 he ever-present threat of Chaos—the taint of the warp, and its corruption gnawing at the fabric of reality and luring the souls of the weak and unwary to damnation— is one of the great themes of Dark Heresy. The warp is quite literally everywhere. It is a parallel realm that mirrors everyday reality, permeating and echoing it, and where the veil is thin, sometimes breaking through with catastrophic results. The warp is also necessary to humanity. Quite beyond any spiritual debate over its nature or esoteric purpose, it has very practical uses without which the Imperium would falter and die. The first and greatest of these is interstellar travel and the second, nearly as vital, is interstellar communication. There are other, less well known but still necessary technologies and arts that employ the warp to mankind’s advantage, but many remain hidden from common knowledge.
-
-112
 
 The caveat to these vital benefits is the fact that the warp’s dangers are appallingly great, and the slightest error in dealing with it can lead to disaster. If the warp’s perils were merely a matter of treacherously unstable energies, the risks would be bad enough. However, the truth is far worse—the warp hungers, the warp watches, and the warp hates. Some claim that the warp itself is alive, like a vast sea of insane and alien consciousness, but what is certain is that dark things move within its depths. The entities that inhabit the warp range from mindless predators and malevolent, scheming intelligences to the implacable and seemingly abstract cosmic forces that some refer to as the Gods of Chaos. All, if given reign or licence, would destroy and rupture physical reality to feed their hunger, and when the seething protean stuff of the warp bleeds through, it corrupts and destroys all that it touches. For thousands of years, it has been the sacred duty of the Ordo Malleus, the Daemonhunters, to stand guard against the horrors from beyond, cast out the unclean spirit, battle the daemon, and maintain the mass of the Imperium’s people in blessed ignorance of what constantly gnaws at the edges of their existence. This ignorance is of great importance, because the Ordo Malleus knows well that the greatest dangers grow from the involvement of mankind with the warp’s malignancy. Whether through madness, evil, accident, or misguided stupidity, it is most often humanity that draws these daemonhorrors forth like sharks to bloodied water.
 
@@ -2668,8 +2458,6 @@ knowledge of them carries an immediate death sentence in the eyes of the Ordo Ma
 #### Performing Chaos Rituals
 
 In game terms, Chaos rituals are there to achieve specific effects. A particular ritual might exist to summon a daemon, possess an unwilling victim, contact an entity in order to forge a Dark Pact, taint an area with unholy forces, foretell the future, animate the dead, or simply rip open reality and let the daemons have their way…the list is potentially endless. As a general rule of thumb, the more complex and potent the effect to be achieved, the more difficult the ritual will be to accomplish. Rituals require time and preparation to perform, and there are many difficulties in successfully carrying them out. These are either owing to the requirement of particular components (rare substances, sacrificial victims, and the like) or other more arcane needs such as a particular astrological alignment,
-
-113
 
 <!-- page 115 -->
 
@@ -2702,8 +2490,6 @@ Possessed: Chaos replays your arrogance by making you its plaything and you are 
 Devoured: Reality is sundered and you are sucked screaming into the warp or devolved into a 121+ mindless, mewling Chaos Spawn. Your character is destroyed.
 
 the fact that a particular locale must be used, etc. Another difficulty worth mentioning is, of course, the action of hostile forces, namely the Imperial authorities and the Holy Ordos. Attracting their attention can make life very difficult for the malefic cultist indeed! Subject to such an endless variety of uses, Chaos rituals seldom have much consistency. However, human suffering and death are an integral part of most (as the release of emotional and psychic energy is as meat and drink to the things of the warp), and what magi sometimes call the “Rule of Sympathy” often applies. That is to say, sympathetic objects and rites are used to help create the desired effect. So for example, a ritual to summon a daemon of the Lord of Decay might well involve the use of rancid offal, rusted implements, and diseased and contaminated sacrificial victims—all objects of sympathy to the nature of the creature being called on. Alternatively, the ritual might be structured to help weaken
-
-114
 
 the barriers between reality and the warp. In such cases, during the rites, hallucinogenic drugs, tortuous incantations, and numbing trances might be employed to attune the minds of the celebrants to visions of the beyond that may crawl their way through the rupturing synapses of the onlookers to take physical form.
 
@@ -2741,15 +2527,11 @@ Table 4-2: Summoning Ritual Modifiers, by Daemonic Presence, and by any other pe
 
 Daemons are alien-minded and untrustworthy things at the best of times, and it is always wise to simply summon them to do what they are best at—killing. If the daemon is forced to go against its fundamental nature in some way, it may attempt to break the summoner’s control, forcing a second Mastery Test with a negative modifier for the controller of –30.
 
-115
-
 <!-- page 117 -->
 
 ## The Dark Art of Sorcery
 
 Sorcery, viewed in an objective and abstract way, can be seen as the application of warpcraft, occult formulae, and the exercise of will in order to achieve immediate physical and mental effects much like those of psychic abilities. But unlike the usual psyker’s disciplines, all that is required to perform such baleful miracles is an understanding of the secret and sanity-twisting knowledge of how to do so and the conviction and stomach to put such knowledge into practice. This malign and erratic sphere of human knowledge is ultimately based on the power of the daemon, either through channelling the powers of warp entities directly (or accidentally) or using the warp to imbue the summoner with psychic power. Some sorcerers claim their powers are a gift of their gods, but many are apt to delude themselves that they practice what is simply a little understood art or science—perilous, yes, but unjustly maligned. Regardless, sorcery is playing with fire, as the warp is a fickle, uncertain, and utterly dangerous thing with its own inertia and its own diabolical intent. As a result, “true sorcerers” of great power (individuals who began their quest for esoteric power with no innate psychic ability, but who owe their dark arts purely to forbidden learning and pacts with the horrors beyond), are rare indeed, even among
-
-116
 
 malefic cults and the servants of the Ruinous Powers. However, such obsessed, driven, and malignantly intelligent individuals are among the most dangerous enemies the Holy Ordos can face.
 
@@ -2793,8 +2575,6 @@ There are limitless possibilities to which the reality-twisting powers of the wa
 
 Threshold: 13 Focus Time: Full Action Sustain: Special Range: You You call upon the powers of the warp to alter your flesh and change your physical identity. This is no mere illusion but an actual physical metamorphosis able to change your facial structure, eye and hair colour, voice, and skin tone, and may even alter your build, apparent age, etc. By using this power in combination with the Disguise skill, specific individuals may be imitated. The effects of the transformation last up to the user’s Willpower bonus in hours or can be dismissed at any time, at which point he reverts to his natural form. As soon as the sorcerer changes back, he must pass a Challenging (+0) Toughness Test or suffer 1d5 levels of Fatigue from the immense pain and physical strain involved. Overbleed: For every 5 points that the power’s Threshold is exceeded, greater changes can be effected (by 5 points, detailed cosmetic changes—gang tattoos, brands, etc.; by 10 points, mass may be varied by up to 50% or cosmetic mutations imitated; by 15+ points, gender and apparent humanoid species may be altered. However, these changes are merely imitations and offer no biological function, i.e. the sorcerer could appear to be an Ork but would gain no associated Orkoid Traits). Special: If the Sorcerer suffers a Perils of the Warp event while using this power, he gains a random permanent Minor Mutation in addition any other effect (see page 334 of Dark Heresy).
 
-117
-
 <!-- page 119 -->
 
 #### Death’s Messenger
@@ -2808,8 +2588,6 @@ Threshold: 11 Focus Time: Half Action Sustain: Yes Range: Earshot The echoing wh
 #### Malediction
 
 Certain antithetical forces and energies, such as a starship’s Gellar Field, a pentagramatic ward, or some sorcerous attacks can have a powerful antithetical effect on creatures wholly or in part comprised of matter drawn from the warp, unravelling and disrupting them on a fundamental level. This destructive effect is called Malediction. An entity suffering Malediction suffers 1d10 Wounds as it occurs and each Round of exposure. Such Damage is not reduced by armour, incorporeality, or Toughness Bonus. Additionally it suffers a –10 to all Characteristic Tests and double the adverse effects of Warp Instability for 2d5 Rounds afterward. Further, having suffered Malediction, a daemon must pass a Difficult (–10) Willpower Test to directly attack or closely approach the source of the Malediction. Malediction can only affect beings with either the Daemonic or Warp Instability traits.
-
-118
 
 #### The Major Arcana
 
@@ -2860,8 +2638,6 @@ Warp amulets can take many forms, but most often they are a peculiarly engraved 
 
 Designed to channel a sorcerer or witch’s dark power, these horrible dolls may be created from wax, flesh, clockwork, bio-plasm, debris, or other unsavoury materials. However, they must include within them blood, hair, or other tissue from their user and their intended victim, and may only be used to affect this specific victim. Mind-effecting powers, rituals, and malefic curses may be cast at the doll rather than directly at the victim (who may be kilometres distant from the event), although the victim may resist the effects of any such malefic attack normally. If the user of the doll suffers Psychic Phenomena while attempting to use the doll, the doll is destroyed. If the doll is destroyed while being used to channel a power, the user suffers a powerful psychic backlash, inflicting upon him either the effects of the power he was attempting to channel or 1d5 R Damage (ignoring armour and Toughness Bonus) as appropriate.
 
-119
-
 <!-- page 121 -->
 
 #### Malefic Codex
@@ -2879,8 +2655,6 @@ A ward creates a barrier that a daemon or warp entity finds difficult to breach.
 #### Creating a Pentagramatic Ward
 
 Creating wards requires access to time and ritual materials (sacred inks, blood, silver dust, etc.), as well as the knowledge of how to do so—which in game terms means that a character must possess the skill Forbidden Lore (Daemonology) at +10 or better.
-
-120
 
 Creating a ward requires passing a Hard (–20) Forbidden Lore (Daemonology) Test. Success indicates that the character has created a ward with a modifier of +0. For each two additional levels of success gained, the ward’s modifier is increased by –10. A failure by five degrees or more when trying to create a ward can have disastrous effects, requiring a roll on Table 6-2: Psychic Phenomena (see page 162 of Dark Heresy). Temporary Wards: A temporary ward takes 1d10 minutes to create, although attempting to ward a large area (such as a house) takes considerably longer. Temporary wards last for 1d5 hours plus a number of hours equal to the number of successes achieved during creation. Temporary wards are also vulnerable to being physically damaged, which may diminish or destroy their effects. Permanent Wards: These wards must be made a part of the very fabric of the area or object to be warded and effectively double the amount of time taken to create that object, building, etc. These wards, as their name suggests, are permanent until overcome, desecrated, or physically destroyed. Warded Weapons: Close combat weapons (other than Power, Daemon or Force types) may also have wards inscribed onto them. Such weapons deal Holy damage, and any daemon suffering a Critical Hit also suffers Malediction (see page 118). However, temporary wards on weapons quickly become eroded in heavy combat, typically failing after a single Combat encounter (the GM has the final say-so on this).
 
@@ -2918,8 +2692,6 @@ Wounding hits can kill outright as per a Force Weapon (see page 187 of The Inqui
 
 The weapon bypasses armour, psychic defences, and fields when it strikes; all living creatures 00 Aetheric Render must pass a Challenging (+0) Toughness Test or die when wounded.
 
-121
-
 <!-- page 123 -->
 
 ## ayte H at of Thre The
@@ -2932,8 +2704,6 @@ st, for their mid aemon in the D Fear wake as in their haos follow en of C the c
 
 of men oreal flesh the corp made from creatures mutilated —twisted, Dybuk also the Beware o titched int p-realm s f the war he stuff o nd with t Chaos a touch of ed by the sts, afflict and bea ible most terr ts of the ts, produc aemonhos great D e are the mong thes oremost a ins. F their sk h a o face suc s ruin. T the warp’ ments of ate embodi d incarn , bound an emous lore ret blasph and sec tself. ce death i e is to fa creatur
 
-122
-
 <!-- page 124 -->
 
 ## The Pilgrims of Hayte
@@ -2945,8 +2715,6 @@ n apocalyptic murder cult as insidious as it is cruel, the Pilgrims of Hayte hav
 ## Tenets, Goals, and Heretical Beliefs
 
 At the core of the true beliefs of the Pilgrims of Hayte is nihilism of the spirit, utter hopelessness, and despair for humanity’s true place in the universe as they perceive it—that of a squalling, blind creature utterly at the mercy of a deadly cosmos and a hungering warp. To them, civilisation, reason, faith, love, family, morality, hope, pleasure, and honour are all lies and stillborn dreams, strangled at birth by uncaring and implacable reality. The answer, as far as they are concerned, is total destruction—the violent self-immolation of mankind’s carefully wrought web of lies and deceit. It is to embrace the madness, suffering, and despair that are humanity’s only real truth. It is to hate and kill and tear down, until nothing remains. Those brought into the cult are selected chiefly for a seed of bitterness or resentment that they carry within them, some remembered slight or injustice—incidents only too common in the oppressive crush of Imperial society. The cult works on this flaw to erode the recruit’s inhibitions, morality, and conscience to the point where his hatred and sense of outrage and betrayal consumes him. As he progresses through the cult’s outer layers of lies and deceit, the initiate is granted hideous revelations and subjected to horrific suffering and daemonic rituals designed to further strip away his sanity and damn him completely, leaving him most likely either dead, murderously deranged, or irrevocably tainted by the corrupting influence of the warp. Those few cultists that survive long enough, or show particular promise, are taken under the wing of a False
-
-123
 
 <!-- page 125 -->
 
@@ -2964,8 +2732,6 @@ The Pilgrims of Hayte represent an archetype of the apocalyptic Chaos cult, that
 
 In terms of NPCs and adversaries, the Pilgrims of Hayte are in many ways an archetypal Chaos cult. The body of the cult’s rank and file is drawn from the poor, the destitute, the criminal, and the abandoned of Imperial society, while its upper echelons are filled out by the personal disciples of the cult’s False Prophets, many of whom are skilled in warpcraft and sorcery. Summoned daemons, mutants, and other horrors serve as the cult’s shock troops. At the cult’s apex of power is the False Prophet who controls all like a puppet master. False Prophets are extraordinarily dangerous individuals with great personal power and any Acolytes who underestimate this fact will soon regret having done so. The Cult Initiate, Heavy, Cult fanatic, and Dreg NPCs from the adversaries found in Dark Heresy can be used to accurately represent the body of the cult’s membership, while the Cult Magus, a twisted version of the Ministorum Preacher and the Recidivist NPCs can serve as mid-ranking leaders. A new Talent called Consumed by Spite, unique to the Pilgrims of Hayte, is given here (see sidebar) to help reflect the sheer malice and insanity these cultists exhibit and should be added to any cult NPC you use. Additionally, Mutant Abominations can also be used to represent failed experiments in the arts of binding daemons to flesh and will likely be kept shackled until they are needed in one of the cult’s hidden lairs. All of the Daemons found within the Adversaries section of Dark Heresy are within the False Prophet’s ability to raise and master as they see fit. However, most prefer the creation of Dybuk and daemonhosts for their durability in the physical world, meaning that the summoning of a daemon will usually be sort lived and geared to fulfilling a particular task.
 
-124
-
 <!-- page 126 -->
 
 behind levels of secrecy while chosen converts continue to expand the cult by drawing new followers to the cause. Protected by this outer ring, the False Prophet directs matters from behind the scenes while he begins his true work—the establishment of a temple to the warp where he can work his sorceries and summon foul entities from beyond to do his bidding. The False Prophet orchestrates this descent into madness, thriving off this destructive spiral of Chaos worship and channelling the cult’s hatred and violence at targets of his choosing. It is then that the nightmare for the wider world begins in earnest. What may have been disquieting rumours and a rash of mysterious disappearances and suspicious events erupt into a campaign of terror the likes of which few can imagine. Wanton slaughter, foul murder, and atrocities of every type imaginable are loosed on the world. Often suicidal attacks by insane cult zealots coincide with terrorist incidents and, worse still, the unleashing of daemonic forces against faith and state. Geared to cause indiscriminate carnage as well as destabilise any counter-attack by the authorities, this storm of violence quickly becomes uncontrollable, even for the False Prophet at its centre. Like a pack of rabid beasts, the Pilgrims of Hayte savage and attack all they encounter. Now acting entirely on its own murderous drive to destroy and sow terror, the cult neither relents nor flees even if confronted with superior forces, and indeed will seemingly revel in its self-destruction, content to damage, terrify, and kill as much as it can before it is finally purged. It is at the end of this final explosion of carnage that, unless the Holy Ordos can find and kill the architect of this terror, the False Prophet will discard his insane and corrupted flock and slip away to begin the whole process again elsewhere.
@@ -2980,13 +2746,9 @@ foe, and they have claimed the lives of several Inquisitors and thousands of Imp
 
 The first major incident attributed to the cult, the events surrounding the “Bloody Solstice,” set the pattern for much of the cult’s later activities and can be seen as emblematic of its worst excesses and black-hearted passions. In the years immediately following the destruction of House Koba on Malfi, order had been restored to all but the most desolate areas of the upper hives, and an uneasy truce forced upon the fractious ruling houses and guilds.This fragile peace, however, was rocked by a series of dreadful murders. Members of the Ecclesiarchy, ranging from lowly mendicant preachers serving in the poorest hab-stacks to senior cannns who tended the high altar of the Seven-Spired Basilica, were being slaughtered. Some died in what at first seemed accidents, others were attacked almost at random by screaming madmen, and more were torn apart by unknown forces behind locked and barred doors. As the death toll rose, the enforcers and arbiters could find no link or common cause between them other than their faith, and seemed powerless to stop the ever-spiralling number of killings. The targeting of the faithful in this manner caused a serious threat to the faith of the populace and resulted in copy-cat killings, the vandalism of shrines, open unbelief, and public panic reaching epidemic proportions. Eventually, the Holy Ordos were called in despite the misgiving of the Malfian elite. With three full Inquisitors heading the task force, a brutal crackdown into suspected cult activity was carried out. It was discovered that a powerful group calling itself the Pilgrims of Hayte lay behind the attacks. The Ordo learned that from a stronghold in a deserted industrial hive sector known as the Rustblight scav-zone, they had infiltrated numerous refugee camps, low hive hab communities, and even some isolated shrines, replacing the clergy entirely. The cult preyed on the weak, the desperate, and those that Malfi’s decades of near anarchy had abused and made destitute, turning them against Imperial law and Imperial faith. What the Inquisition had not guessed at, however, were the daemonic powers the masters of the cult possessed. When a 400 strong force of Adeptus Arbites and inducted Imperial Guard closed in on the cult’s stronghold on the fateful eve of the Solstice of the Winter Martyr, they were expected. No sooner had the Inquisition penetrated the interior of the zone, attacks began from waves of crazed cult zealots more than willing to die if they could take the loyalists with them. As the task force forged slowly ahead through the maze of rusted works, it was hard pressed when horrific mutants and
 
-125
-
 <!-- page 127 -->
 
 terrible slavering beasts, clearly twisted and bound with the energies of the warp, entered the fray. The inducted troopers began to fail and rout in the face of the enemy, only to be mercilessly hunted down and destroyed by the insane cultists. The hardier Imperials, such as Arbites kill teams, soon found themselves isolated, outnumbered, and overwhelmed as their ammunition ran dry and shimmering daemons rippled out from the shadows to tear them apart. The three Inquisitors, finding their fighters spread out and overcome, moved to rally and concentrate their forces. However, they underestimated the dark motivator behind the cult. He called himself Karcist, Prophet of Truth, and he presented himself to the embattled Ordo forces with no less terrible allies than a pair of bound daemonhosts at his side. A massacre followed, and although the resolute Inquisitors managed to destroy one of Karcist’s daemonhosts, only Inquisitor Corina, his right arm withered to the bone by the touch of a daemonhost’s scabrous claw, managed to escape. News of the Holy Ordos’s defeat, no doubt disseminated by carefully placed cultists and traitors, spread like wildfire though Malfi’s upper echelons of power. The nobility isolated themselves, abandoning the people to fend for themselves. For a brief time the whole planet seemed to cower in terror, and a great world tottered on the brink of the abyss—the Bloody Solstice had begun. Madmen and warp-tainted freaks erupted onto the streets killing and burning with wild abandon, seemingly without pattern or purpose. Temples were attacked and their congregations massacred, and within the central Adeptus Arbites Precinct Fortress, a Charnel Daemon was unleashed, killing scores of loyal arbitrators before it was finally destroyed by concentrated cannon fire. As riot and panic broke out and killed thousands more of Malfi’s people, PDF detachments and local enforcers were overwhelmed, power was cut and fires raged out of control. The whole structure of Malfi’s continent spanning hive network neared collapse. Invoking his full authority, the maimed Inquisitor Corina called together a meeting of Malfi’s Great Houses, presenting an impassioned demand for them to lend their weight to the fight or loose everything. He appealed to their faith and their duty first, but it is recorded that it was not until he mocked their injured pride and stupidity for allowing such heresy to fester in their midst that they sided with him. With the leadership, private armies, and even the secretive assassin cadres of the Great Houses to back them, the loyalists fought the rising tide of anarchy and the suicidal fury of the Pilgrims of Hayte head on. For week after week of gruelling and bloody fighting, they held their ground. As further aid poured in from the Holy Ordos and the Battlefleet Calixis, they gained the upper hand, order was restored, and the last remnants of the cult battered itself to extinction against the Imperial forces. Karcist and several of his subordinate sorcerers were never found during the great Malfian purge that followed, but were sighted leading cults and atrocities in later decades all across the sector. The arch-heretic Karcist finally met his end, not at the hands of the Inquisition, but in the power-fisted grip of the Rogue Trader Harriman Vale nearly a century later. In the final analysis, the “Bloody Solstice” of Malfiprovided
-
-126
 
 a deadly exclamation point at the end of seven decades of misrule, discord, unrest, and bloodshed for Malfi. It has since entered the myths and history of that world as the direst moment of a dark age.
 
@@ -3008,8 +2770,6 @@ The location, pursuit, and destruction of the Pilgrims of Hayte’s cells are re
 
 Threshold: 28 Focus Time: Full Action Sustain: Yes Range: 10 metre radius extending from the Maiden of Pain The agony and despair felt moment-by-moment by the victim of a Maiden of Pain (see page 131) is unimaginable—held in undying torment between life and death, between the gnawing of daemons at his soul and the ravages of a bodily extinction that does not end. Echoed and amplified by the warp, he can inflict this unbearable torture on others with shattering effect, rupturing reality around them and smashing aside solid matter, flesh, and mind alike. Anything caught in the blast suffers 2d10 R Damage that will bypass any armour other than Field effects or wards and is hurled backwards with great force (treat as the Fling Psychic Power). Anything that survives this attack must pass a Hard (–20) Fear Test or also suffer Warp Shock. Overbleed: For every 10 points that the power’s Threshold is exceeded, increase the effect radius by 10 metres.
 
-127
-
 <!-- page 129 -->
 
 #### Creating a Dybuk
@@ -3019,8 +2779,6 @@ In game terms, a Dybuk is created by modifying a base creature, human or animal,
 #### The Dybuk
 
 The binding of Daemonhosts is an arcane and dangerous practice far beyond the reach of all but the most malign and knowledgeable sorcerers, and a single error along the way will lead to disaster. So, rather than risk an untried or unperfected ritual, many summoners attempt to master their craft by binding far lesser and more easily controlled entities first, condemning the soul and flesh of some unfortunate victim or even animal to become the corrupt vessel of the warp. This process creates a form of lesser daemonhost slaved to the summoner’s will, a being known in some proscribed texts as a Dybuk—literally “a vessel of the unclean.” The creation of a Dybuk is still extremely dangerous and usually a rare occurrence. However, many False Prophets and their inner circle of disciples seem to revel in making these horrific monsters, and the cult favours them as guardians and shock troops. A Dybuk is a grotesque fusion of living flesh and daemon bound together in a bloody and depraved ritual summoning. This takes many hours of sustained observance by the sorcerer and torment inflicted on the living victim. If the ritual fails or the victim dies through simple stress, the summoning misfires and the daemon may be loosed uncontrolled or the subject’s flesh devolved into a ravening and mindless Chaos Spawn. If it succeeds and the bindings carved into the flesh hold, the result is a living vessel for a
-
-128
 
 daemon’s malignant hungers and a portion of its unnatural power. As time passes the body will writhe and warp under the strain of the vile presence within, ultimately destroying itself.
 
@@ -3064,8 +2822,6 @@ Auros Varashev and an Imperial Callidus Assassin, as well as plunging an entire 
 
 Movement: 3/6/9/18 Wounds: 25 Skills: Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, Deceive (Fel) +20, Disguise (Fel) +20, Dodge (Ag), Forbidden Lore (Cults, Daemonology, Heresy) (Int) +20, Forbidden Lore (Inquisition, Mutants, Warp) (Int) +10, Invocation (WP) +20, Medicae (Int), Psyniscience (Per) +10, Scrutiny (Per), Secret Signs (Occult) (Int) +10, Secret Tongue (Malfian Dark Tongue, Pilgrims of Hayte) +20, Speak Language (High Gothic, Low Gothic) (Int) +10, Trade (Merchant) (Int). Talents: Air of Authority, Corpus Conversion, Melee Weapon Training (Primitive), Pistol Training (Las, SP), Fearless, Favoured of the Warp, Decadence, Hatred (Inquisition, Ecclesiarchy), Touched by the Fates (6 Fate Points), Resistance (Psychic), Strong-minded, Consumed by Spite, Sublime Arts, Master Sorcerer (effective Psy Rating 4), Minor Arcana (×3), Major Arcana (×5). Traits: Immunity (Aging, Poisons, Disease), Regeneration, Unnatural Willpower (×2). Armour: Gown of Sweet Despair (Unholy item—counts as being Hexagramatically Warded, see page 189 of The Inquisitor’s Handbook, and confers 6 Armour Points on all Locations). † Weapons: The Maiming Gris (1d10+7 R; Daemon Weapon, see description), digital laser concealed in signet ring (10m; S/–/–; 1d10+2 E; Pen 0; Clip 20; Rld –). † Includes Strength Bonus. Gear: Hell Heart (see Unhallowed Relics), as a False Prophet she has access to any mundane gear she requires and may
 
-129
-
 <!-- page 131 -->
 
 create or acquire occult and daemon-bound items as she needs. The Maiming Gris: This is a daemon weapon (see page @@) with WP 46 that takes the shape of a fire-blackened, curved butcher blade and has the attributes Heart Seeker (+10 WS when wielded) and Warp Touched (giving it the Warp Weapon Quality). Solace has complete mastery over the weapon. Sorcery (Minor Arcana): Death’s Messenger (15), Déjà vu (10), Endure Flames (10), Fearful Aura (9), Inflict Pain (10), Mask of Flesh (13), Sense Presence (7), Suggestion (11), Time Fade (15), Touch of Madness (13), Whisper of the Warp (11), Weaken Veil (11), White Noise (10). Sorcery (Major Arcana): Black Channelling (25), Blood Boil (21), Call Flame (10), Catch Projectiles (18), Compel (21), Daemon Wrack (23), Far Sight (21), Hellish Blast (22), Incinerate (21), Push (15), Malefic Curse [(Blindness) (20), Death (23), Hex (16)], Mind Scan (25), Projection (23), See Me Not (16), Seed Mind (28), Soul Sight (25), Storm of Malignancy (18), Telekinesis (13). Note: When manifesting her Sorcery, Lady Solace may roll up to 4d10+12 to beat the Arcana Threshold without the use of the Invocation skill. Threat Rating: Malleus Extremis.
@@ -3083,8 +2839,6 @@ Created in mockery of the great books of the Imperial Creed, these blasphemous t
 #### The Bloody Libation
 
 This vile drug is ritually created from tainted blood and the tears of the betrayed, and a few drops it have terrifying results when dissolved into drink. The libation is created by the False Prophets for use by their more “disposable” cultists in suicide attacks and on captive victims for sport. Imbibing the drug inflicts 1d5 Corruption Points, and the user receives a bonus of +1d10 Strength, +1d10 Agility
-
-130
 
 #### Dark Sorcery of the Pilgrims
 
@@ -3116,11 +2870,7 @@ A terrible new development in the Pilgrims’ arsenal of horrors, this blasphemo
 
 In game terms, the Maiden of Pain acts not unlike an Elite Package (although not one any character would willingly take), which may be applied to any victim with a Psy Rating of 3 or higher. The Maiden effectively kills the character and robs him of free will, binding his soul and rendering what’s left of his consciousness utterly insane. Characteristics: All except Toughness, Willpower, and Wounds are halved. Skills: Any based on Agility or Strength are lost. Talents: Any based on Agility or Strength are lost. Traits: Gains Daemonic, Fear 2 (Frightening), From Beyond, Natural Armour 10 (All—this counts as permanently pentagramatically warded), The Stuff of Nightmares. Psychic Powers: Psy Rating is increased by 1. The victim retains any previous Psychic Abilities he posseses and gain the following additional abilities: Holocaust of Torment (see page 127), Telepathy, Warp Howl, and Weaken Veil. However, in order to use his abilities, the Maiden’s mask-plate must be opened, meaning that Called Shots to his head from the front bypass his armour. Caged Psyker: The victim of a Maiden of Pain is bound in agony and servitude, and unless propelled by his own Psychic Powers or shunted around by cult members, he is effectively immobile. Enslaved to follow his master’s will, he cannot act against his master. Left to his own device,s however, he is a raving killer whose only brief relief from torment is to inflict it on others. Should the Maiden of Pain’s bindings be undone by specifically targeted Damage (a Hard (–20) Forbidden Lore (Daemonology) Test would be needed to work out how) the tormented soul inside would be released (losing its armour, but gaining the Incorporeal and Warp Instability traits). The freed insane soul is uncontrollable, but will more than likely seek out its tormentor for revenge if able.
 
-131
-
 <!-- page 133 -->
-
-132
 
 ## Ateanism
 
@@ -3147,8 +2897,6 @@ dark watches of the night. In his quest, Ateanos crossed the boundary of necessa
 Unfortunately, Ateanos had stumbled upon a truth, though not the truth that he expected. As he poured himself into his work, exploring obscure areas of knowledge and diverse disciplines, he was spurred on by glimpsed snatches of his
 
 glorious goal. Long after the departure of his underlings from the library, Ateanos laboured by failing lights, furtively musing over hidden works. He became a haggard figure, his eyes hooded by fatigue, his sight ruined by long secret hours of work. Finally, his labour was done and he basked in the warmth of a man close to having his life’s work vindicated. The product of his long labour was a strange formula written in symbols almost lost to human understanding. It was his key to the magnificence of things created by art and contemplation, for he was sure that the strange formulae would reveal the hidden property behind all truth and beauty. Perhaps, buried deep beneath his obsession, he knew what he had formulated in the symbols of dead men was something terrible, for he delayed the final proof of his work. Instead he laid out all he had done in a secret journal and he laboured over rendering the Eris Transform, as he dubbed it, and the theoretical method of its applications onto the finest Terran vellum. Each page was a wonder of the illuminator’s craft that gleamed with golf leaf, fractal-etched adamantine, and the deep hues of rare inks. Once all embellishment was done came a moment when Ateanos could delay the proof of his work no more. He began the first application of the Eris Transform. What Ateanos chose to first apply the Transform to remains unrecorded, but whether it was a renowned sculpture or the work of a long dead poet, it had an effect more wondrous and terrible than Ateanos could have dreamed. As the final stroke of the Transform’s application was completed, the world changed around and within Julius Ateanos. A feeling of infinite doors of possibility opened to him, smothering his mind, and his being ran with an understanding of the untapped beauty of all things. He heard beautiful yet discordant sounds that made the soul ache and weep at their impossibility. He felt transported to a higher, more refined realm where things worked in different ways, and where experience of any kind was like gazing into a kaleidoscope in space and time from which he could not look away. However, even as he reached this peak of rapture he felt the lie to his bliss and the cold greasy feeling of touching something monstrous and mocking. His surroundings blurred and flowed like wax, lithe faces leered from the corners of his sight, and the air became thick with the smell of sweet corruption overlaid with a thousand cloying scents. Ateanos records his final experiences in his journal in a crazed, shaking hand, writing at the last that something was coming for his soul. The fate of this foolish genius is not known. A whispered tale exists amongst servants of the Ordos who chase the fragments of Ateanos’s legacy that if one were to find the original manuscript of the Eris Transform, he would find in the illuminated margins a tiny robed figure, screaming. After Ateanos vanished, the manuscript of his rendered work was first recorded in his successor’s papers and then swiftly disappeared amid scandal and a spate of mysterious deaths. Meanwhile, his journal was discovered and seized by the Holy Ordos. Since then, the manuscript has spread in often-incomplete copies and fragments between the hands of warp dabblers, jaded artists, and overweening scholars. The original has long been lost, and its damning power has been
-
-133
 
 <!-- page 135 -->
 
@@ -3194,8 +2942,6 @@ Three
 
 Darkness Wears Their Face: Something takes the flesh of the Ateanist. He becomes an unbound Four (or more)Daemonhost (see the Daemonhost generator entry on page 355 of Dark Heresy). There is also a 60% chance of a Daemonic Incursion occurring as well.
 
-134
-
 <!-- page 136 -->
 
 weakened by errors and omissions in inferior successors, but to those with sufficient faculties and learning, its application represents a blissful release from drudgery and mundane toil. To a scribe who labours over the copying of a book that will never be read or to the artist who’s imaginative reach goes beyond the grasp of their talent, Ateanism represents the possibility of beauty, bliss, and rapture. Ateanists are often desperate or jaded people who seek out and apply its proscribed formulae compulsively to all manner of subjects in the hope of being granted a moment of pure perfection. Many never experience what they crave, their application or copy of the Eris Transform being in some way imperfect or incomplete. Some unfortunately do receive what they desire, and from that moment forward they are compelled to repeat the process by an infernal addiction more powerful than that inflicted by any chemical.
@@ -3210,8 +2956,6 @@ object of intellect or creativity to apply it to. Attempting an application take
 
 The Library of Knowing is one of the greatest repositories of record, scholarship, and wisdom in the Calixis Sector. A vast assemblage of works acquired by Lord Militant Angevin’s coterie of scholars, scribes, and advisers during the Crusade and from his private collections, the Library of Knowing is an enduring relic of the foundation of the sector. It was one of the liberator’s dying indulgences that gave the Library of Knowing its unique status that has seen it remain to this day under the authority and care of House Vaahkon, the ruling house of Fenksworld. Angevin’s ink-stained minions assembled a wondrous collection of tomes, data-cores, and art from across the Imperium, including illuminated works from distant Terra, loose parchments by forgotten authors, and curled scrolls of ancient lore plundered from vaults and renegade worlds. It is this collection that forms the core of works held in the Library, though a great deal more has been added over the centuries by the Vaahkon and by numerous private donors, state seizures, and bequests. It is open to any who can bribe, intrigue, or inherit his way onto its exclusive list of readers. The library building itself is a vast vertical drum of worn metal that juts from the spires of Nova Castillia. Its internal spaces are divided by pillars and walls of stone, and its open galleries crossed by gantries and walkways of tarnished brass. Some within the Inquisition are certain that the Library holds proscribed works in its secret stacks despite repeated searches that have turned up nothing of overly heretical note. This supposition is made all the more likely as it is the known birthplace of the tainted Ateanist philosophy. Curiously, the library has remained largely untouched in the face of Inquisitorial disapproval in spite of its dubious association with this proscribed, daemoninfluenced tradition, leading many to believe the library has powerful patrons beyond just the mercurial House Vaahkon. Perhaps there is even someone within the Holy Ordos itself.
 
-135
-
 <!-- page 137 -->
 
 ## Inquisitorial Threat Briefing
@@ -3221,8 +2965,6 @@ The Inquisition knows of Ateanism, it knows its threat, and it knows how it spre
 ## The Pawns of the Dark Prince
 
 Ateanists have a tendency to be a mix of bookish scholars, tortured artists, and disenchanted scribes (the Scribe, Citizen and Entertainer NPCs from Dark Heresy cover these with a little modification). Occasionally their ranks will be joined by art obsessed nobles and magnates as well as other deluded visionaries. Unfortunately, the troubles they can let loose run to a variety of hellish and depraved monstrosities, one particular example of which is the Fiend of Rapture.
-
-136
 
 #### Fiend of Rapture
 
@@ -3246,8 +2988,6 @@ he Brotherhood of the Horned Darkness is a dangerous and highly organised malefi
 
 Appealing to the nobility and the ruling elite who tend toward ambition and megalomania rather than jaded excess or forbidden pleasure, Balphomael’s supplicants are often austere, driven, and dangerous individuals who obey their master’s teachings and feed his hungry demand for sacrifice and suffering. In the past, multiple groups worshipping the daemon have been in existence at the same time, either kept in ignorance of each other or set up as rivals to prove their worth, depending on their daemonic master’s whim. Historically, cults worshipping the Horned Darkness have been discovered as far afield as Landunder, Malfi, and Sepheris Secundus. However, the cult’s greatest stronghold in the past, and the place where it has reared its head time and again is mighty Scintilla itself. Here at the heart of Calixis, the heresy once became so powerful and widespread as to threaten to corrupt the seat of sector government. Some scholars of the forbidden believe that the daemon has some particular connection to this world, which, if it could be somehow broken, may cast it out more permanently and end its malign influence on the sector once and for all. Unfortunately, the past has proven that the threat of the Horned Darkness is not so easily destroyed.
 
-137
-
 <!-- page 139 -->
 
 ## The D aemo n B alpho mael
@@ -3255,8 +2995,6 @@ Appealing to the nobility and the ruling elite who tend toward ambition and mega
 alphomael, the H orned B Darkne ss, is a d aemonic p ower that ha s seemed to lurk in the shad ows of the C alixis Sec tor since it was fo unded, and is doubtless far older than this. Over the yea rs the I nquisition has acquir ed consider able lore and anecd otal eviden ce about th is being w hose pow er is at l east that of a daemon prince, if not cons iderably greater. Seeming ly owing no direct fealty or allegianc e to any other of its kind, it has the char acteristics and nat ure of a power broker. It is a being who demands worship and obe isance and sacrifice, who in return grants patronage and power .
 
 Legends and scra ps of lore describe Balpho mael as a towering figure of unholy fire and billowing darkness , a horne d shadow that can be summon ed from a bonfire piled hig h with bu rning hea rts given in offerin g. The t estimony o f cult mem bers brou ght to que stion by the H oly Ordo s claims t hat the d aemon may also tak e the sha pe of a sa turnine m an or str iking woman of imperiou s manner —a dealma ker whos e honeyed tongue mi ght corrup t a saint , but whos e eyes burn lik e embers and whose shadow is cast in the terri ble flicker ing shape of its tru e nature. The daemon is a powe rful and d angerous entity, an d one tha t cannot be comman ded or co ntrolled, b y even the most powerful sorcerer. Some sc holars wit hin the O rdo Ma lleus specul ate that i ts “appear ances” in corpor eal realit y (includin g on one occasion when a p owerful av atar of th e beast w as battled by the Holy Ordos an d the G rey Kni ghts) are actually l ittle more than war p-projectio ns, the m eanest portion o f a far g reater wh ole that c oils in th e empyrea n beyond.
-
-138
 
 <!-- page 140 -->
 
@@ -3275,8 +3013,6 @@ If one motivation lies behind everything that the cult does, it is overriding am
 #### The Rule of the Brotherhood
 
 To many who are attracted to the cult, involvement can seem a rational and even sensible choice, an alliance with a powerful force that can grant them their desires, protect them from their enemies, and see them triumph over their rivals. They may rationalise it as a simple act of commerce and fealty, no different in essence than swearing loyalty to a guild or siding with a great house. For many, the fact that recognisable strictures such as binding contracts, strict hierarchy, and demanded obedience are all cornerstones of the Brotherhood’s structure make the cult merely a continuation of what their lives already demand. The cult fosters this lie by taking on the trappings of a secret society dedicated to furthering its members’ interests. Often it only reveals its true nature to aspirants once they have been fully tested, compromised, and tempted by the power and influence the cult offers. Such sane and civilised
-
-139
 
 <!-- page 141 -->
 
@@ -3303,8 +3039,6 @@ trappings are, of course, ultimately a deceit, and one willingly embraced by the
 #### The Myth of Khorazin
 
 On a more than a dozen occasions through the years, the cult has been discovered spreading corruption at the heart of several commercial empires and noble houses on Scintilla. It has also spread its tendrils into the apparatus of state, the Administratum, and even the Ecclesiarchy. Only through the eternal vigilance of the Inquisition, and with much destruction and bloodletting has the Brotherhood been excised. In the most perilous of these cases, the Brotherhood, through the front of the Tellurian Combine, almost managed to co-opt and corrupt the Lord Sector’s government before it was found out and destroyed.
-
-140
 
 This has led some within the Ordo Malleus to search for some focus for the daemon on this world over and above its worth as the sector capital. Some believe there is some hidden warp-rift, tainted relic, or phenomenon on Sibellus, which if it could be uncovered and destroyed, might provide a more permanent solution to the problem. The Daemonhunter Orpheus uncovered a potential name for this focus in the secret ciphers of the cult, that of “Khorazin.” Just what this Khorazin is—a place, artefact, allegory, or individual— remains unproven, but evidence suggests that it is somewhere in Scintilla’s barren wastelands.
 
@@ -3342,8 +3076,6 @@ Although the population is quite ignorant of the existence of the Brotherhood, i
 
 The cult has threatened scores of worlds at various points in the sector’s history, and individual Brotherhoods have ranged greatly in power and dominion, from a dozen individuals in a single guild to grand malefic conspiracies encompassing a chain of worlds with thousands of cultists bound to Balphomael’s service. Without doubt though, the most potent danger the cult ever posed was to the very heart of the sector itself some 440 years ago.
 
-141
-
 <!-- page 143 -->
 
 #### Using the Brotherhood in Your Games
@@ -3351,8 +3083,6 @@ The cult has threatened scores of worlds at various points in the sector’s his
 In many ways, the Brotherhood offers GMs a fairly traditional interpretation of a secret society or cult conspiracy for use with your games, albeit one with a foul entity from the warp at its heart. As such, wider literature and media is replete with elements and plots that can be easily reworked to incorporate into adventures using the Brotherhood, from classic horror conspiracies to “cold war” style paranoia and spy thrillers with an occult twist. The motivations of the cult’s principal members (greed, ambition, and the lust for power) are, while morally reprehensible, at least understandable and relatively sane compared to, say, those of the Pilgrims of Hayte. The cult is capable of fully rounded and quite devious plots and of using more subtle tactics than most (not to mention raising a few daemons to wreak its vengeance when crossed). The Brotherhood makes for a good long-term enemy for a campaign centred on uncovering and destroying its secret empire. It can also act as a foil and hidden enemy for other cults and dangerous groups in your games, manipulating the Imperial authorities into doing its dirty work for it and wiping out its rivals. Alternatively, the Brotherhood is just as good as the villain of shorter adventures involving the consequences of daemonic bargains or the uncovering of corrupt aristocrats or guildmasters presiding over dark rituals and the like. One particularly fun aspect (in gaming terms at any rate!) of the Brotherhood is it prefers to corrupt rather than destroy, and it is fully capable of offering an Acolyte a deal to look the other way (or do some dirty work for it). These deals are an excellent way of introducing Dark Pacts and simmering corruption, and working for the “other side” into your games.
 
 During those days, the Brotherhood had become imbedded in the sector’s infrastructure and even within the Lucid Court. Meanwhile, its figurehead organisation, the Tellurian Combine, rose to become the dominant economic force in the sector. Faced with the dire truth when uncovered, the Holy Ordos had a difficult choice to make. To denounce and attack the Combine directly would have tempted anarchy in the highest echelons of government and perhaps even risk open civil war within the sector. Instead, the entire resources and wiles of the Ordos Calixis—Malleus, Hereticus, Xenos, and others—were brought to bear in a true shadow war. Within a decade, the whole edifice of the Combine was mercilessly brought down, its cabals isolated and destroyed by covert raids, exorcistdeath squads, and contract assassinations. At the same time, the cult’s workings and secret pawns were forced into the light and slaughtered in what is believed to have been the largest deployment of Officio Assassinorum agents in the history of the Calixis Sector. Much of what the Inquisition knows of the Brotherhood and its dark patron harkens back to this great and secret purge. It was the famed Daemonhunter Orpheus himself, at
-
-142
 
 the head of an intercession force of Grey Knight Terminators, that finally vanquished the avatar of the Horned Darkness in a hidden temple in catacombs deep under the Tellurian Chancellery in Hive Sibellus. Although the power of the cult was broken and thousands of unclean heretics and their duped lackeys were slain, the Brotherhood did not die. Time and again, signs of the Brotherhood stirring has come to light, although it has never managed to attain even a fraction of its former power and glory—or so the Inquisition believes. Others, however, believe this relative silence simply means that it has become even more subtle and adept at hiding its tracks. They fear that unless the true root of the daemon-incursion is found, it is only a matter of time before the Brotherhood rises once again to corrupt the Calixis Sector from within.
 
@@ -3388,8 +3118,6 @@ Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Barter (Fel) +10, Charm (
 
 “In the shedding of blood do we find our salvation. The crimson river points the way. Savor each red ribbon, for it is that essence that sustains us.”
 
-143
-
 <!-- page 145 -->
 
 #### Malessence, Dark Familiar
@@ -3404,8 +3132,6 @@ The powerful daemon familiar Malessence is a servitor creature of Balphomael, co
 
 Movement: 4/8/12/24 Wounds: 25 Skills: Awareness (Per) +10, Concealment (Ag) +10, Deceive (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Daemonology, Warp) (Int) +10, Psyniscience (WP) +10, Secret Tongue (Horned Darkness) (Int) +10, Scrutiny (per) +10, Silent Move (Ag) +10, Speak Language (all) (Int), Trade (Valet, Scribe) (Int). Talents: Hard Target, Melee Weapon Training (Primitive), Swift Attack. Traits: Changeling, Daemonic (TB 8), Dark Sight, From Beyond, Innate Psyker, Soul Joined, Warp Shadow. Changeling: A shape-shifter, the daemon may take the form of a black felid, a small onyx statue of a weeping maiden, a fire blackened servo-skull, or a slight, pale young woman with darkly shadowed eyes and a subtly mocking, sardonic
 
-144
-
 manner. Regardless of her shape, all of her forms smell faintly of cinders and ash. She may change shapes at will as a Full Action. In these alternate forms, she gains Talents, physical Traits, and Characteristics as appropriate, but her Wounds and her other abilities and Traits are not effected (she retains the Daemonic Trait, her Intelligence Characteristic, Psychic Powers, and so forth.) True Form: If violence threatens, she may shift to her “true” form, a charred, rune-branded, half-human carcass with smoky insubstantial wings and bloody, empty eye sockets. In this form, her Characteristics remain unchanged and she gains Fear 2 (Frightening), Daemonic Presence, Flyer 16, Regeneration, and Natural Weapons in the form of long- † nailed, blackened claws that inflict 1d5+5 R Damage and have the Warp Weapon Quality. In this form, she also is immune to the effects of fire and flame weapons. † Includes Strength Bonus. Innate Psyker: Malessence has an effective Psy Rating of 3 and the powers Call Flame (8), Far Sight (17), Fire Bolt (11), See Me Not (14), Sense Presence (7), Suggestion (7), Telepathy (11), Weaken Veil (9) and Whispers of the Warp (13). She is never subject to Psychic Phenomena while using these powers. Soul Joined: By concentrating and passing a Routine (+10) Willpower Test, Cyran mentally communicates with Malessence and may see and hear what she sees and hears with an unlimited range. Likewise, if her master is harmed in any way, Malessence will immediately know, and she may unerringly locate him at will. Warp Shadow: She is partially concealed from the prying arts of the psyker or by technological means of scanning and all attempts to locate her or discover her true nature (by Sense Presence, Psyniscience, auspex, etc.) suffer a –30 penalty. Weapons and Gear: Well-tailored scribes’ attire of fine quality, personal vox, encrypted data-slate, writing kit. Threat Rating: Malleus Majoris.
 
 <!-- page 146 -->
@@ -3417,8 +3143,6 @@ manner. Regardless of her shape, all of her forms smell faintly of cinders and a
 he Vile Savants are a warp-spawned disease made flesh, sent to wrack worlds with suffering and drag them into festering ruin. There are no followers to their cause, no fanatics, and no deluded fools worshipping a false god, only the restless dead claimed by their plagues marching to the will of the daemon. Legend among the worshipers of the Ruinous Powers has it that they were born of an unholy union of contagions unleashed centuries ago in a forgotten war. It said that in the distant past a great hospital ship was sent to tend the outbreaks of sickness and plague occurring as a result of the constant wars around the Eye of Terror. However, as well as alms and healers, it secretly carried another deadly cargo, an arsenal of dreadful weapons—biological agents, necrotic poisons, and alien fevers collected from a hundred worlds. Legend has it that this great ark of salvation, whose name
 
 has been lost to myth, suffered a breach in its Geller Field while traversing the warp close to the Eye. In the moments that followed, the powers of the warp shattered the protective stasis of the deathly vault and sank into the viral samples aboard, filling them with unholy life and consciousness. The horrors that were unleashed quickly overwhelmed most onboard and sent a thousand screaming souls into oblivion. The medicae personnel trapped aboard faced a far darker fate indeed, as a daemon virus possessed them and made them its own flesh. With this, the Vile Savants were born, embodiments of unfeeling, indiscriminate death unleashed by the warp to wage a silent, implacable war against all life. The Savants themselves are hideous to behold, reeking and defiled bio-containment suits filled with bubbling rot that stumble on, boneless and implacable, silent as death itself. These foul entities are possessed of the skills and knowledge of their long dead occupants coupled with a malign warpintelligence and the occult might of the daemons of rot and pestilence. They are consumed by hatred for all that live and breathe and have the most horrific means of enacting their war of annihilation. The contagion that animates them is their dark harbinger, spilling out through the warp and infecting a single individual whose despair and morbidity attracts it from worlds away. From there, it spreads as plague, the infection runnning rampant and preparing the way for the Vile Savants to emerge, wreaking their vengeance and showering mankind with the gifts bestowed on them by the Lord of Decay.
-
-145
 
 <!-- page 147 -->
 
@@ -3433,8 +3157,6 @@ Outbreaks of various strains of zombie plague or incidents where the dead have b
 #### Carrionates and Warp Zombies
 
 Although far from the most common of the Holy Ordos’s foes, the walking dead have long been known as a blasphemous foe of the Inquisition. Animated at the behest of fell sorcery or creations of the darkest of the psyker’s arts, such creatures
-
-146
 
 can make for powerful and loyal servants. Forbidden science can also bring a twitching carcass to a semblance of hungry life. To represent such unnatural abominations, use the Plague Zombie shown here, but remove the references to the Fydae Strain infection and modify them to suit your needs. For example, ravenous daemon-bound corpses with a taste for human flesh might have the Berserk Charge talent and +10 Strength and Agility but will be subject to Warp Instability. Alternatively, shambling creatures created from a baleful chemical spill or forbidden bio-weapon might have the Toxic quality to their attacks and lack the Unhallowed special rule, but have a fear of bright light or fire and continue to rot until they finally collapse.
 
@@ -3461,8 +3183,6 @@ and malice that it resonates in the warp and calls the disease like a moth to a 
 #### The Second Stage: The Colonisation and Spread of Contagion
 
 Once Subject Zero has unwittingly begun to spread the contagion, as time progresses, so will the spread of the plague at an ever-accelerating rate. Unlike mundane diseases, the contagion spread by Subject Zero can take weeks or hours to claim its first lives, dependant on its fickle daemonic nature. It is as if the disease itself is patient and willing to wait to spread to as much of the populace of a locale as possible before it begins the next fatal stage of its cycle. However, if tempted by a particularly choice group of victims (such as medicae personnel) or the threat of discovery, it will suddenly erupt with full force. Its hunger to kill may drive it to full outbreak sooner rather than later as the daemon will not be denied its feast. Once the disease begins to manifest fully, it presents as a wild and vicious mixture of symptoms ranging from bloody flux, vomiting, and murderous fever, blooming strange green marks on the skin and the rapid necrotizing of flesh, all finally resulting in a spasm-wracked death usually within hours of the disease’s first symptoms manifesting. Once the first lives have been claimed, matters accelerate and worsen rapidly. Hundreds, even thousands may die within hours causing mass panic and civil disorder and straining any authority’s ability to cope to the breaking point.
-
-147
 
 <!-- page 149 -->
 
@@ -3495,8 +3215,6 @@ Addendum: At this point two interstellar cargo vessels fled the station: one, th
 2028 hours since infection of Subject Zero: Dauntless class cruiser The Fifth Hammer of Drusus dispatches boarding parties of armsmen in sealed combat armour accompanied by agents of the Inquisition to Sutter’s Rock. Atmosphere in Sutter’s Rock is found to be highly contaminated. Enforcer security and station control logs recovered. Vast quantities of decomposed human remains are found; however, no survivors, warp entities, or walking dead are encountered. AEtheric scans indicate severe and dangerous weakening of warp/real space boundaries in the area. Recovered data indicates one salvation pod launch at Z+1,007 hours, occupants or cause unknown. Destination of salvation pod is unknown.
 
 2037–50 hours since infection of Subject Zero: Boarding parties are withdrawn, station reactors set to overload, and subsequent bombardment is commenced by The Fifth Hammer of Drusus to complete the destruction of Sutter’s Rock.
-
-148
 
 <!-- page 150 -->
 
@@ -3532,8 +3250,6 @@ Fydae Strain Zombies first appear to be no more than gaunt, dead-eyed plague vic
 
 Movement: 1/2/3/— Wounds: 10 Skills: None. Talents: None. Traits: Dark Sight, Diseased (Fydae Strain), Fear 1 (Disturbing) (but may increase to 2 for particularly horrifically decomposed examples), From Beyond, Natural Weapons (Dead Hands and Teeth), Unhallowed, Unnatural Toughness (×2), Walking Dead. Walking Dead: An animate corpse propelled into life by dark forces is, as might be imagined, quite difficult to “kill.” These creatures do not need to breathe, they do not tire, and they are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being Stunned or the penalties for being injured. In addition, only Critical Wounds suffered to the head or body can destroy them, any suffered to an arm or leg simply renders that
 
-149
-
 <!-- page 151 -->
 
 limb useless. Unhallowed: Blessed and Holy weapons inflict double Damage to Plague Zombies. † Weapons: Dead hands and teeth (1d5+4 R; Primitive, plus infection). † Includes Strength Bonus. Gear: None (Zombies are able to use basic tools and weapons if directed to so by a Vile Savant, although firearms and other complex devices are largely beyond them). Threat Rating: Malleus Minima.
@@ -3549,8 +3265,6 @@ The Vile Savants are horrific manifestations of the daemonic diseases that claim
 (6) 28 28 35 35 30 40 35 38 30
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Chem-Use (Int), Climb (S), Common
-
-150
 
 Lore (Tech) (Int), Deceive (Fel), Evaluate (Int), Forbidden Lore (Warp) (Int) +20, Medicae (Int) +20, Psyniscience (Per), Speak Language (any needed) (Int), Tech-Use (Int) +10. Talents: Melee Weapon Training (Chain, Primitive). †† Traits: Daemonic (TB 6), Dark Sight, Diseased , Fear 3 (Horrifying), From Beyond, Strange Physiology, The Horror Within, The Stuff of Nightmares. Daemonic Presence: All those within 20 meters hear snatches of technical medicae chatter, weeping noises, and pleading screams, all overlaid with the buzzing of insects, while colours appear to fade, paint to blister, and metal to rust. All creatures within this area take a –10 penalty to Willpower Tests. The Horror Within: A Vile Savant may peel away its containment suit to release the daemonic essence within. This takes a Full Action, and once complete, the Vile Savant is replaced by a Plague Swarm. If the Vile Savant is destroyed by mundane weaponry, this also has a 50% of occurring, rather than the daemon being slain outright. †† Diseased: Vile Savants carry the Fydae Strain and are infectious at will (as per a Plague Zombie), additionally all their attacks carry the Toxic quality, as Wounds caused by them instantly become infected and rot. Telepathy: The Vile Savants have no mouths to speak but can use the Telepathy Psychic Power automatically and with no possibility of Psychic Phenomena or Perils of the Warp. When heard inside a person’s head, a Vile Savant’s voice sounds like a buzzing swarm of insects crawling in one’s mind. Hearing this voice automatically inflicts 1d5 Insanity Points unless a Challenging (+0) Willpower Test can be made to resist the horror. This power is treated as a Psychic Power in all other respects. Zombie Mastery: Fydae Strain Plague Zombies are an extension of the disease contained within the Vile Savants. This connection allows them to have complete control of all Fydae Strain Plague Zombies within 300 meters, and they are able to perceive and act through them. Controlling the zombies within this area is a Free Action. This power works automatically but is treated as a Psychic Power in all other respects. Armour: Soiled containment suits (All 2). † Weapons: Filthy surgical blade (3m; 1d5+3 R; Pen 3; † Toxic), bone severer (1d10+4 R; Pen 2; Toxic, Unwieldy, Tearing) or contaminated corrosive spray from its suit (10m; S/–/–; 1d10+2 E; Pen 6; Toxic, Infectious, Flame). † Includes Strength Bonus. Gear: None other than rusted and contaminated medical equipment. Threat Rating: Malleus Majoris.
 
@@ -3574,8 +3288,6 @@ is counted as being destroyed once all its Wounds are lost. The swarm’s attack
 
 They come, in the depths of the starless dark. They come, with pestilence and plague. They come, faceless and shambling and hungry. They come, bidden by the Grandfather. They come, to share their gifts with all they meet.
 
-151
-
 <!-- page 153 -->
 
 ## The Menagerie
@@ -3583,8 +3295,6 @@ They come, in the depths of the starless dark. They come, with pestilence and pl
 “Come and see, you must come and see.” —Last broadcast of Eldred Krane, Acolyte Aventine District, Malfi O
 
 fall the threats facing the Ordo Malleus in the Calixis Sector, few are more dangerous, stranger, or as little understood as that posed by the cult known as the Menagerie. There are even those within the Inquisition that insist the cult is a phantom—a paper threat, a thing without substance, a conjecture woven from half truths and overactive fear. This, in turn, has led to fears by some that even the Holy Ordos has not been beyond the cult’s corrupting reach, and a few Daemonhunters have engaged in unsanctioned operations in order to destroy it. The horrific truth is far worse. The Menagerie is very real, and its threat goes far beyond that of a few hundred lost lives, or a thousand or a billion. It seeks to undermine the very nature of reality itself with its revelations and to pitch the Calixis Sector into an abyss of Chaos from which none shall escape. The Menagerie has such sights to show, and all are invited to come and see.
-
-152
 
 ## The Path of the Revelator
 
@@ -3606,15 +3316,11 @@ them in between, is ignored. Each act of inflicted madness is but one part of a 
 
 It cannot be said with certainty when or how the Menagerie first came into being, but its earliest recorded activities hail from within the dark recesses and opulent courts of the world of Malfi. The first mentions occur in the years of relative peace that followed the disastrous Reign of Terror and the destruction created by the birth of another deadly cult, the Pilgrims of Hayte. Forced out on the margins of power was House Orsini, a once great and powerful family who had had a stranglehold on the senate and whose influence ranged wide across the sector, The civil anarchy caused by the Pilgrims of Hayte‘s Red Solstice had seen them vacillate and their rule found wanting. Unable to sustain such a loss of face, their powerbase crumbled and they barely survived the intervening decades. With the house a crippled and failing shadow of its former glory, the Orsini would have done anything to regain their prestige and power. So it was that when an enigmatic stranger came to them, offering glories
 
-153
-
 <!-- page 155 -->
 
 The Cour t of t he R adian t Ki ng ny attemp t to discer n or und erstand A the cosmol ogy of the Menage rie’s belie fs is doomed to failur e, as to c omprehend its truth is to beco me part o f it, and to become part of i t is to be destroyed by it. Th is aside, fragments of its lor e and nat ure have filtered ou t into the hands of occult ists and t he Inquis ition via the garble d ranting s of lunat ics, dark allegory, ancient le gend, and the after math of i ts terrors . One such fragment concerns the Cou rt of the Radiant King, k nown else where as the King in Rags and Tat ters, or t he Empt y Lord’s Revels. This maca bre and frightening legend is found in myths on Malfist retching b ack far beyond th e birth of the secto r into tha t world’s dim and ancient hi story, but now is in extricably linked wi th the cul t.
 
 Abiding in an an cient city, under st range sun s that ca nnot be n amed, the court is a mythic place, a r ealm of w ondrous po ssibility a nd revelat ion, vision s of whic h are at the same time a foreshadow ing of di saster, en tropy, and destructi on. Like wise a pa radoxical figure, the Radiant King is at the sa me time a thing of awe and terror, ill umination and death . He is describe d as a patie nt and im placable fo rce whose footstep brings cha os and m adness eve rlasting for those w ho look upon his counte nance. I t is said by some o ccult sourc es and in the whis pers of d aemons th at the Men agerie ser ves this s trange fig ure and t hat they are its ha rbingers and messe ngers. Ot hers state that the Kin g is only a mask, a shell for some sh apeless for ce of boun dless insa nity and change fro m the dep ths of th e warp be yond, poin ting to th e entity r eferred t o in forbid den texts as Tchar or Tzeentch , the Ch anger of Ways and the Ren der of Ve ils.
-
-154
 
 <!-- page 156 -->
 
@@ -3634,8 +3340,6 @@ One emblematic example of an existing cult that was seemingly absorbed or suborn
 
 The Menagerie is intended to be a dark conspiracy, a thing of madness and broken reality. It represents the power of the warp in its most literal sense, in its shocking ability to inflict nightmarish changes on body and mind. Unlike the Pilgrims of Hayte who wish only to destroy or the Horned Darkness who wish to tempt the just, the Menagerie has other, darker plans in mind. It wishes to change you, to shatter your mind and make you one of its number—the damned. It is the insane thing lurking at the end of the forgotten alleyway, the chattering monster in the darkened library, and the secret behind the midnight show. It is the hidden truth that destroys your mind just by tasting its sickly knowledge. It is a carnival of horrors, and it would like you to join the show. For GMs who wish to focus on the influence of Chaos as a corrupting madness and something that poisons reality by its very presence, the Menagerie makes a first rate antagonist. It is also intended to work well as the power behind grand and far reaching conspiracies—a long term antagonist that can be portrayed somewhat differently each time as another layer of mystery is exposed and another baleful change takes place. An investigation into strange goings on, reported psychic phenomena, unexplained madness, or even reports of an escaped beast could quite soon lead to a Menagerie front or plot which, once uncovered, might mean that only the Acolytes have a chance of stopping it before the cult drowns the world around it in the madness of the warp. The cult is so powerful and unrelenting that the Menagerie can be the perfect foil to throw up against other cults and conspiracies or rival Inquisitorial investigations— with your Acolytes caught in the middle. What does the Inquisition’s deliberate blindness to the cult’s true threat mean? Perhaps it is up to your Acolytes to find out.
 
-155
-
 <!-- page 157 -->
 
 The Carnival, currently the subject of an open hunting warrant by the Ordo Malleus edict, now operates within the various carnivora, circus camps, entertainment zones, and festivals on several worlds and has been sighted across the Malfian sub and as far afield as Iocanthos and allegedly in Hive Tarsus on Scintilla. Offering “wonders, revelations, and horrors abounding” for those that dare to enter within, the Carnival seemingly appears from nowhere to stage its “shadow shows,” only to vanish, leaving madness and many missing in its wake.
@@ -3649,8 +3353,6 @@ Threshold: 13 Focus Time: Half Action Sustain: Yes Range: 20 metre radius The so
 Time Distortion (Major Arcana)
 
 Threshold: 20 Focus Time: Full Action Sustain: Yes Range: Self The sorcerer sets himself fractionally out of phase with the flow of reality and time around him, appearing to blur and shift with shadowy double images of his possible past and future actions flowing around him like ghosts. It is extremely difficult to strike the sorcerer while this power is in effect. Attackers suffer a –20 to hit him, and any successful hit will be negated entirely if the sorcerer can roll an “odd” result on 1d10 (i.e., a 1, 3, 5, 7, or 9), unless the attack uses psychic energy, is from a Blessed or Holy weapon, or has the Warp Weapon Quality. Overbleed: For each 5 points by which the Threshold is beaten, the power’s effect lasts for an additional Round after the sorcerer fails to sustain it. Special: If the sorcerer suffers a Perils of the Warp effect, the temporal backlash tears into him instead, inflicting 3d10 E Damage.
-
-156
 
 ## Inquisitorial Threat Briefing
 
@@ -3698,8 +3400,6 @@ Daemonic forces of raw Chaos unleashed, these strange entities are endlessly whi
 
 Movement: 3/6/9/– Wounds: 13 Skills: Awareness (Per), Psyniscience (WP) +10. Talents: None. Traits: Daemonic (TB 6), Fear 3 (Horrifying), Flyer 15, From † Beyond, Incorporeal, Psychic Storm, Warp Instability. Daemonic Presence: All creatures within 20 metres of the blinding unwholesome light and hideous psychic
 
-157
-
 <!-- page 159 -->
 
 screaming produced by the entity take a –10 penalty to Willpower Tests. † Incorporeal: Strong consecrated barriers and energy fields designed to hold back the warp (such as a starship’s Geller Field) block the passage of a Warp Spectre, and they are vulnerable to psychically charged or Holy attacks and powers. While incorporeal, the entity may still attack through the use of its lightning and engulfing abilities. Psychic Storm: Reality flexes and buckles at the entity’s passage, the air is whipped up into vortex winds, time shudders, cogitators spit gibberish, and power fluctuates, while psychic energy itself coils and rebels. Within 20 metres of the entity, all rolled Psychic Phenomena are increased by +10 to the rolled result. Engulf: Rather than strike in a normal manner, the Warp Spectre may try to physically engulf a victim in its coruscating mass, counting as a Grapple attack (see page 197 of Dark Heresy). However, instead of causing the usual effects of a Grapple, the Warp Spectre may leach the life force from its victim, leaving him a brittle husk (see Weapons below). Weapons: Ætheric lightning (30m; –/2/–; 2d10 E; Pen 6; Unlimited), engulf (inflicts 1d10+5 permanent Toughness Damage per round while the Grapple is maintained). Gear: None. Threat Rating: Malleus Majoris.
@@ -3736,8 +3436,6 @@ Warp Ghost: The beast gains the Incorporeal Trait (as per the Warp Spectre on pa
 
 Mutating Touch: Any victim injured by the Spawn must pass a Challenging (+0) Willpower Test or suffer an 00 immediate random Minor Mutation and 1d10 Corruption Points. This Willpower Test is modified by the victim’s Corruption Point total just as for a Malignancy Test (see page 238 of Dark Heresy).
 
-158
-
 <!-- page 160 -->
 
 ## The Murder Room
@@ -3750,8 +3448,6 @@ he story of the Murder Room is a myth whispered by murderers and madmen to each 
 
 The stories speak of a terrifying and secret place, a room drenched in the blood of countless victims, a place where a thousand screams linger and the air is heavy with the scent of acrid copper and as sharp as a razor’s kiss. It is said that every room there has ever been where blood has drenched the walls, every home whose safety was shattered by terror in the night, or defiled by murder from within—all are caught forever, remembered in this one red room, the Murder Room. It is a place built from betrayal and malice, fed by blood and death, furnished by unreasoning slaughter, and echoing with the unheeded pleas of the lost. More terrible yet, this Murder Room lives, it thirsts, and it waits. Open a door, any door, and you might find yourself in the Murder Room. The tale says it does not matter where. Open any door and you might set your foot in a room that should not be there, a room with red-soaked walls and the reek of the charnel house. No sooner will you have stepped within, the door will close behind you with the finality of a tomb-lid slamming shut. The lowly grey scribe who meekly attends his workstation each day but whose home is filled with the bloody trophies
 
-159
-
 <!-- page 161 -->
 
 he has taken from his secret victims, the loving family man that returns home to his hab as he has a thousand times before, only to slaughter those that wait for him with open arms, the killers the enforcers can’t catch, that seem to simply vanish into thin air, perhaps one day they opened a familiar door and found themselves lost. When something walked out again from that very same door, it may have looked the same, but beneath the skin was unholy murder, dying of a bloody thirst it could never quench—or so the storytellers claim.
@@ -3759,8 +3455,6 @@ he has taken from his secret victims, the loving family man that returns home to
 #### The Evidence
 
 It is the business of whole divisions of Ordos savants and adepts to collect and shift data. They consider and collate reports on everything from the political manoeuvrings of the great houses on Malfiand the price of the season’s grain from Regulus, to scattered reports of strange phenomena, bizarre murders, lost or overdue vessels in the warp, and countless other factors. It is from the study and assessment of such data that many Inquisitorial investigations first originate, looking into either specific incidents which display signs of special note or evidence of some troubling pattern that deserves more direct attention. Approximately 11 years ago, a pattern began to emerge concerning numbers of previously unconnected and often seemingly motiveless serial murders, spree killings, and massacres on dozens of worlds. Commonalities of victim, the details of the suspected perpetrator, the method of murder, and often the simple savagery of the killings themselves were striking. In many cases, the murders sowed fear and terror in areas usually all but untouched by such horrors, and the killers (or suspected killers) had often led blameless, uneventful pasts before their murders began. Most telling was that on investigation, the killers often evidenced a period of disappearance or “dead time” in the record of their whereabouts before the killings started. Rarely were the killers in these cases apprehended and never were they caught alive. Most, after a protracted bout of killing, would simply seem to disappear without a trace, leaving authorities baffled and a bloody legend in their wake. Some within the Inquisition saw the pattern as too defuse, too spurious. They suspected it to be a “false-positive,” a phantom thrown up by the idiosyncrasies of the lexmechanics’ cogitator engines. Inquisitor Hydris Bloch, however, was of a different mind. Not aligned to any single Ordo, Bloch was a wanderer who operated largely outside of the Conclave’s control, and was considered something of a Radical by some. He and his network of Acolytes made the killings their primary investigation and for several years journeyed to worlds prominently featured in the pattern data, building a huge catalogue of fragmentary and circumstantial evidence. For the first time, they linked the “Murder Room” myth to the matter. Frustrated by the lack of hard fact, when a report reached Bloch of a spate of murders in progress that fit the Murder Room pattern perfectly, he dropped his painstaking investigations and made all speed to the impoverished and ill-famed world of Sinophia. In the city of Harrow Ridge, he made a decision that would later prove to cost him dearly.
-
-160
 
 #### Using the Murder Room
 
@@ -3800,8 +3494,6 @@ There are places where the barrier between corporeal reality and the warp wear t
 
 There could of course be far darker things at work than mere human evil or twisted ruptures in the fabric of reality. There may be a daemonic intelligence, thirsting for blood, at the centre of the Murder Room. If this is the case, then stepping across the threshold to the Murder Room is crossing into hell in a literal sense—it is travelling into a sinkhole of murder immemorial and becoming the plaything of the bloody denizens that dwell in this red abyss. What returns from such a fate will no longer be human. It will either be corrupted beyond reason, fused with utter wickedness, or no less than a daemon wearing the mask of earthly flesh. The servants of the Red God will walk the world with the sole purpose to do murder, but particular piquancy will be had by the Red God from the deaths of the innocent and the betrayed, as it revels in the terror left in their wake.
 
-161
-
 <!-- page 163 -->
 
 What actually causes the murderous rampage of those caught in the Murder Room’s clutches could be one of many things and has been left entirely for the GM to decide. The Daemonic Blood Wraith presented here is one such option.
@@ -3817,8 +3509,6 @@ A Blood Wraith is a murderous parasitic entity formed from the fusion of a daemo
 (8) (6) 53 20 36 43 33 44 50 58 15
 
 Movement: 3/6/9/18 Wounds: 25 Skills: Awareness (Per), Common Lore (Imperium) (Int), Concealment (Ag) +20, Deceive (Fel) +10, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Any) (Int), Trade (Manufactory Worker) (Int). Talents: Hard Target, Lightning Reflexes, Melee Weapon Training (Primitive), Resistance (Psychic), Swift Attack. Traits: Dark Sight, Fear 2 (Frightening), From Beyond, The Stuff of Nightmares, Unnatural Agility (×2), Unnatural Strength (×2), Unnatural Toughness (×2). Blood Walker: As a Full Action, the Blood Wraith can slip in and out of the warp using any sufficiently large pool or stain of freshly spilled blood (including a blood-daubed symbol of its daemonic master as a gateway to the beyond). Each time it does so, however, it loses 1d5 Wounds (with no deduction for Toughness Bonus or armour) as it damages what mortal flesh remains in its bodily form. Daemonic Presence: Everyone within 25 metres of the Blood Wraith is filled with cold dread and the feeling that at any moment a sharp blade will be drawn across their yielding skin. All characters take a –10 penalty to Willpower Tests while in the area. Fuelled by Slaughter: When the Blood Wraith kills an intelligent living creature by spilling its blood, it heals 1d5 Wounds. Mask of Lies: The Blood Wraith may sustain a humanseeming form, suppressing its Daemonic Presence and Fear Rating. However, when it attacks its eyes become swollen,
-
-162
 
 bloody orbs and its flesh pales as the horror of what lurks within its skin radiates forth. Murderous: All Critical Wounds inflicted by a Blood Wraith in combat are increased by +3, and its attacks may inflict Righteous Fury. Unhallowed: The Blood Wraith suffers double Damage from Holy and Blessed weapons and effects. † Weapons: Mono bladed butcher knife (1d5+7 R; Pen 2). † Includes Strength Bonus. Gear: Drab citizen’s garb stained with blood.
 
@@ -3864,8 +3554,6 @@ Inquisitor Antonia
 
 <!-- page 165 -->
 
-164
-
 ## Chapter V: The Enemy Within W
 
 hilst the threats faced by mankind are manifold, perhaps the greatest danger of all is that the various organs of the Imperial Adepta will rip each other and themselves apart. Even within the most ancient and mighty pillars of the Imperium, the potential for strife is always present, and across a million stars, differences of opinion can lead to spilt blood or threaten the stability of governance across the Emperor’s realm. Factionalism, rivalry, and millennia old feuds constantly eat at the fabric of the Imperium, weakening it to the attacks of the heretic, the predations of the alien, and the lure of the warp. Possibly the worst aspects of this cancer gnawing at the heart of the Imperium are territorialism and self-interest. The great and powerful scheme to increase their power and forward their agendas, while those charged with governance become divided by interpretation and corrupted by fractured dogma. The truth is that the real enemy within is mankind’s disposition for discord—for if the Imperium cannot be at peace with itself, how can it survive in an age where there is only war and the laughter of dark gods? This chapter provides an overview of the causes of conflict, dispute, and factionalism within the authorities and powers that govern the Imperium. It gives an overview of the most common and lamentable failings of the Adepta and the Ministorum and the troubles that can be caused by local corruption and misrule. In particular, the final section of this chapter details factionalism and conflict within the Holy Ordos of the Inquisition itself, both in terms of Radical and Puritan philosophies, and also secret societies and conspiracies at work within. In discussing the inner divisions of the Inquisition, two example Inquisitors from opposite poles of the Radical- Puritan divide are provided, complete with Characteristics and equipment. These are intended to act as examples to guide GMs in creating their own Inquisitors and to add a context to the powers and abilities of the Acolytes who might serve at these opposite ends of this spectrum.
@@ -3894,8 +3582,6 @@ The Administratum is the vast galaxyspanning bureaucracy by which the Imperium i
 
 at all. By virtue of wider necessity, even at the sector scale the Administratum enacts collective decisions that will affect millions, even billions every day. Such actions are arrived at by a simple and utterly impersonal process of procedure, precedent, tradition, and cold calculation based on long-established criteria—heedless of the level of suffering or upheaval that they will cause at a local level. Likewise, the absolute importance it places on the minutiae of its nightmarishly complex bureaucratic system and the strict adherence to regulations, forms, protocols, and due process, can itself be the source of great friction and dissatisfaction at all levels of Imperial society. Worse still can occur when error creeps into the system, such as when the consequences of inaccuracy, lost data, or simple incompetence manifest themselves. Though exceedingly rare, it is quite possible for the Administratum to simply “lose a world” thanks to administrational error, condemning it to isolation and privation, or wrongly apply a tithe and thus render a world an asset-stripped wasteland. It might even misfile a request for emergency aid, which consequently arrives years, even centuries, too late. The trouble that such errors can inflict on a personal level are not hard to imagine; indeed, many individuals have had their records mangled, lost, or misregistered. For such unfortunates, unless very powerful, the consequences can be as shattering as they are impossible to rectify. Of course, the lack of personal enmity involved in the Administratum’s actions means little to those who may find their lives turned upside down, their families suddenly displaced or shunted wholesale to a strange world, their protections removed, their property seized, or themselves simply left to starve. As a result, the Administratum is both hated and feared by all strata of Imperial society. Many, even in the other Adepta, find them hidebound, petty, and obstructive. It is quite possible that through its work, the Administratum will breed bitterness and discontent that can explode into outright rebellion or provide an opening for darker forces to gain purchase. The Administratum is also a shockingly parochial organisation, its adepts blindly ignorant of the nature of the world around them and naive of its many pitfalls and dangers. This naiveness in itself can leave the Administratum’s myriad local offices and workers vulnerable to individual canker, deception, and infiltration, and in any organisation where greed, ambition, vanity, and hubris may be found, worse still can bloom. Ironically, the organisation’s greatest defence against corruption is its own vast complexity and inertia. This makes it woefully difficult to derail or subvert in any
 
-165
-
 <!-- page 167 -->
 
 widespread or meaningful way. If a thousand adepts have to be purged simply to ensure the accuracy of a particular titherepository’s records, so be it. For the Administratum, nothing, not even the lives of its servants, is personal.
@@ -3914,8 +3600,6 @@ The Adeptus Arbites are the chief enforcers of the Emperor’s law. On the count
 
 Situated in the Markayn Marches, the planetary system of Prol, known colloquially as the “Scrivener’s Star,” is the site of perhaps the most widely known strife within the Administratum of the Calixis Sector. Based around ten minor planetoids, barely habitable and of no economic worth, the system was ceded to the Administratum in the sector’s early days as a vast depository and data store. Now, at last, it is running out of space for its countless volumes of information (much of it long since utterly useless, hopelessly out of date, or never once used or referred to). For decades trouble has been brewing among Prol’s hereditary adept class, the Decatalogues, as to the resolution of their chronic storage problems as the currently inhabited and active world Prol IX reaches capacity. Now the Decatalogues, split between the Centurists who wish to relocate to the forbidden world of Prol X and the Pyratics who wish to start anew on the immolated remains of Prol I, have come to the precipice of genuine civil war. While the disagreement began as little more than a war of words, tedious treatise, and lengthy written arguments, now sporadic killings, sabotage, and even deliberately withheld food and resource shipments have become commonplace on Prol IX. Additionally, this preoccupation and strife has meant that the servile classes, condemned to labour under the Decatalogues, are becoming increasingly restless and unruly. The spectre of a worker’s revolt is only made worse by certain factions seeking to arm their menials for use against their enemies. Several cult groups have already sprung up in recent years, intent on exploiting the misrule and uncertainty on Prol IX. Many in the Inquisition consider the entire system now nothing more than a tinderbox awaiting the right spark to ignite a fatal conflagration that will doom the 60 million souls that inhabit the worlds of the Scrivener’s Star.
 
-166
-
 <!-- page 168 -->
 
 #### The Chancellery Court on Solomon
@@ -3930,8 +3614,6 @@ The Judges of the Adeptus Arbites are mighty lords, clad in the raiment and trad
 
 Although extremely rare, abstractionism is considered by some to be the oldest sin those empowered to enforce Imperial law may commit. For all of the wisdom accumulated by venerable Judges, the shadow of abstraction clings to their office like a leech. Abstractionism is a term applied to a condition of criminal deviancy in Arbitrators who come to see the letter of the law inadequate to the task of executing their duties in an expedient manner. Instead, they come to rely on summary judgement over evidence and due process. The worst stray into vigilantism, meeting out punishment and death for perceived or even potential crimes rather than real ones. This creed is considered a vile heresy, a breaking of the Arbites oath, and a crime punishable by death if discovered. Of course, those who do fall into this heresy, feel they are on the side of the righteous and that their own sense of the law and moral imperative are a guide to truth and judgement in an uncaring universe. In the worst of cases, such as the long-suppressed Cerpicia Precinct incident on Hredrin, unauthorised and unmarked kill teams were sent to execute criminals at the behest of an illegal “star chamber” of judgement. Venerable Marshals used their subordinates to assassinate members of other Imperial agencies who they felt “must” be heretics. In such rare and dangerous cases, the slide from persecuting the enemies of the Imperium to becoming one can be a swift journey indeed.
 
-167
-
 <!-- page 169 -->
 
 #### The Corpus Presidium Calixis
@@ -3943,8 +3625,6 @@ Tragically it is often the most intelligent, faithful, and dedicated among the J
 #### Disputes of Jurisdiction
 
 Conflict between the Adeptus Arbites and other Imperial agencies most commonly occurs because of disputes over which of them has authority to enforce Imperial law, and which law applies in a given case. Many Judges see the letter of Imperial law not only as absolutely unbending, but also without boundary or limitation. It has been known for zealous Arbitrators to seize and execute agents of the Ministorum because they have executed heretics without recourse to the law, or bullishly intervene on the discovery of some cult or secret agency only to later discover that they have jeopardised a covert Inquisitorial investigation. To some foolish or fanatic Judges, such distinctions as the sanctity of a Navigator’s ancient privileges or a noble’s rights and title are subservient to the requirements of the law. To them, the greater weight of the law outweighs other considerations in any and all cases. Most often such activities are reined in by the Arbitrator’s high command before conflict can turn to violence or even
-
-168
 
 open warfare. On rare occasions, a senior Marshal or Judge (knowing full well the risks of doing so), might start a secret investigation against an agency whose immunity from the law he cannot accept. Whether he is right or wrong in his suspicions, bloodshed is the often inevitable result.
 
@@ -3962,8 +3642,6 @@ The Adeptus Ministorum, or Ecclesiarchy, is the priesthood of the cult of the Go
 
 The Imperium is pervaded and dominated by faith. It is unsurprising that the Ecclesiarchy often bristles at the presumption of other Imperial organisations, taking easy offence to slights to its position and pride. As many in the Adeptus Ministorum see themselves the keepers of the faith that unites humanity, they often stray into the presumption of a divine right of authority that extends further than that of other Imperial organisations. Chief amongst those who come into open and occasionally bloody conflict with the Ministorum’s more excessive members are the Tech Priests of Mars, and more rarely the Space Marines of the Adeptus Astartes. The openly deviant faith of both these organisations has nagged at the suspicions of the pious for millennia. Some in their pride and zeal feel that it is their right and duty to see the faith of these bodies brought into line and bound to the authority of the Ministorum. Often the result is disastrous, as both the Astartes and the Mechanicus are fiercely independent and wield great powers of their own. More subtly, the Ministorum constantly flexes its secular influence over other branches of the Adeptus Terra to varying degrees. Certainly in the past, certain cardinals and prelates have gone so far as to use blackmail, assassination, and even full-blown conflict to enact what they consider the Emperor’s holy design. However, any who would see the return to domination of an all-powerful cult must also fear the Ordo Hereticus and its answer to such hubris and presumption.
 
-169
-
 <!-- page 171 -->
 
 The Da ughte r of M alfiome four c enturies a go, during a trouble d time for the Ca lixis Sect or when central au thority S was weak and the Holy O rdos dist racted, the powerful hive worl d of Ma lfisuffered under the most tyrannical and blood y-handed regime it has ever seen—the dominion of Hous e Koba. Known as the R eign of T error, dur ing this t ime Koba rose to ultimate po wer unde r its favou red son Syva s Koba.
@@ -3973,8 +3651,6 @@ Syvas was a ma n of mer ciless inte llect and l abyrinthin e mind, w ho in a few
 Though h e had his own legi timate chi ldren mur dered, he was know n to fav our more than a score of his basta rd progen y at court . He raised the m to plot and schem e against each othe r in orde r to gain his favour , often “ dealing” w ith them when the y became troublesom e. One w as particula rly malign , treacher ous, and cruel, a y oung woma n named Hyathe . On her seventee nth birthday Syvas t ook H aythe out on a star vessel de ep into sp ace. What happened there re mains unknow n, but she returned to court. ..changed. Although she rema ined beaut iful and r egal, dire madness burned in her ey es and he r heart w as filled with the conviction that ever yone and everything was fit only to be des troyed. H er power soon incre ased and she creat ed a shad owy court of brutes , sadists and killer s, becomin g even mo re feared than her father. S he work ed intrigu es of stag gering guile an d ruthless ness, dest roying any one at a whim, an d the fea rful and w eakened noble hous es took to callin g her “H ayte” behi nd her ba ck.
 
 As the aging S yvas Kob a finally began to l ose his gr ip on san ity and po wer, “H ayte” and her supporters took over complete control of Malfii n a brief and bloody storm of excess a nd destructio n. The n oble houses rose aga inst her, and in th e blood-dr enched w ar that fo llowed, H ouse Koba wa s utterly destroyed. Civil st rife acros s the plan et left ov er a billio n dead an d destabil ised the sub-s ector. It is said th at it wa s Alizbet Belasco, a former ally of H ouse Koba , who fin ally succeeded in slaying Hayt e, and in so doing, elevated h er house to the hig h rank i t now hol ds on Malfi. How ever, legen d persists that ma ny from H ayte’s in ner circle of protégé es survive d the savag ery. What fate awa ited these vicious ex iles rema ins unkno wn, but h er name certainly h as continued, attached to one of the most infamous cults in t he sector.
-
-170
 
 <!-- page 172 -->
 
@@ -3990,8 +3666,6 @@ Although not part of the Adepta proper, the intrigues and manoeuvrings of the gr
 
 The constant conflict and interplay involved in the intrigues and machinations of the powerful are one thing, but open warfare and rebellion because of them is quite another. In these cases, the reaction must be brutal and swift, but taking such action is not without difficulties and consequences. Wise indeed is the mind that can perceive all of the outcomes from such an event. Even the Inquisition is leery of acting in haste against such powerful forces where the fates of whole worlds may be at stake. An overt and armed solution might provoke a string of other conflicts, perhaps even set off a full-scale war.
 
-171
-
 <!-- page 173 -->
 
 After all, a surgery that kills the patient is no cure at all… Because of the greater risks involved, many Inquisitors prefer a subtle (but no less deadly) approach to the solution of ambitious Imperial Commanders who overstep their bounds, noble houses who fall into depravity and heresy, and corrupt guilds who place the pursuit of power and profit over the needs of the Imperium. In such cases, the Holy Ordos prefer to wield their power carefully, favouring the assassin and the sudden, decapitation raid targeting those at the centre of the trouble. However, sometimes a mass purge is the only recourse. In these cases, the act of massive attack is applied without relent and with unremitting fury. It is these actions, which in truth represent only a fraction of the Inquisition’s activities, that strike the most dread and live longest in the minds of citizen and noble alike. As a result, stories of hive spires smashed from orbit, thousands taken in the night and summarily executed, and wars of chastisement launched like thunderbolts from a clear sky are all are the stuff of legend on many worlds.
@@ -3999,8 +3673,6 @@ After all, a surgery that kills the patient is no cure at all… Because of the 
 #### Drusianism
 
 Besides the Emperor, the figure most revered by the faithful of Calixis is Saint Drusus—the warrior turned saint who fought for the birth of the sector. So-called “Drusianism” pervades much of the Cult Imperialis in the Calixian worlds, particularly those that are distant from Scintilla. Drusianism is a hard and uncompromising reading of the Imperial Creed, emphasising the purifying quality of suffering, the power of holy relics, and the endurance of hardship. An ascetic and largely mystical tradition for the main part, it is somewhat at odds with the cult authorities on Scintilla, who hold to more traditionalist modes of worship but also claim the sector’s saint as their own. Importantly, Drusianism also has a strong “Calendite” influence and so holds the Emperor to be a complete and eternally divine being who predates even the birth of man. At a deep level, the uncompromising scholars and priests of the sect (in particular those trained for office on the bleak shrine world of Maccabeus Quintus) maintain that the Emperor’s order is the natural order of all things without exception. To them, spiritual truth is the only truth, as it supersedes mundane physical reality and locally imposed temporal laws—although they do hold that the basis of the Dictates Imperialis as “his word” is indeed divine. This belief often leads the sect’s adherents into conflict with the forces of authority, such as the nobility and the Combine Commercia, whose power lies outside of the cult or the core of the Adepta. Many hard-line Drusians consider the noble and mercantile classes to be fundamentally venial and corrupt by nature, and hold little regard for any power or supposed rights such individuals possess.
-
-172
 
 ## The Keys to the Stars: The Navis Nobilite
 
@@ -4022,8 +3694,6 @@ The most common conflict involving the Navis Nobilite are the conflicts between 
 
 Within the Calixis Sector, the dominant Navigator houses are those who came with the conquering and colonising forces of Angevin’s Crusade. The most powerful form the triumvirate of House Modar, House Yeshar, and House Rey’a’Nor. Between them, these families hold the rights, bonds, and contracts for the supply of Navigators for Battlefleet Calixis, as well as for the vessels belonging to other branches of the Calixian Adepta and the sector’s commercial powers. However, over the centuries, the sector’s needs have outstripped the manpower that these great houses can provide. A dozen lesser houses and a few outcast bloodlines from distant sectors have subsequently established themselves in the area. These lesser houses range in importance from House Xan’Tai who exclusively serve the powerful Machenko Dynasty, and the “pauper house” of Cedd whose Navigators are known to barter their services to the highest bidder with few questions asked, to the legendary, insane bloodline of Nostromo who served the Rogue Trader clan of Haarlock. The three great houses constantly vie with one another for dominance, but wary of entering into protracted conflict (lest it weaken them and give an advantage to a lesser house), they usually prefer to use intermediaries to fight their petty wars by proxy.
 
-173
-
 <!-- page 175 -->
 
 ## Discord and Conflict within the Inquisition
@@ -4037,8 +3707,6 @@ ike the hydra of ancient legend, the Inquisition is a beast with many heads, eac
 #### Acolytes and Factions
 
 Factions are more philosophies than clearly defined divisions of the Inquisition; as such, they can often play a larger role in the life of an Acolyte than Ordo, Conclave, or Cabal. It is natural for Inquisitors to seek out Acolytes whom they think share their fundamental beliefs. However, it is almost inevitable that at some point while in an Inquisitor’s service, Acolytes find themselves confronted with a specific doctrine of their master’s faction that conflicts with their own personal morality. It remains up to each Acolyte how to deal with such incongruity, though only the foolish would dare to challenge his Inquisitor openly.
-
-174
 
 ## Ordos, Conclaves, Cabals, and Factions
 
@@ -4068,8 +3736,6 @@ It is the Thorians’ goal to seek out places and individuals that they believe 
 
 The Calixian Conclave contains numerous advocates of the Thorians’ faction. Perhaps the most influential of these is Inquisitor Orannon Helgaer, who often speaks for the Calixian members of Ordo Malleus and is said to have the ear of the Lord Inquisitor as well. Orannon is an old man who has given long service to the Imperium and, in the eyes of many, has earned his place within the upper echelons of the Conclave. He uses this power shamelessly to further the Thorians’ cause. Though he seldom leaves his estates on Quaddis, there is little that the Inquisition does within the sector that escapes his notice, especially if Thorians are involved—and all Thorians know (or soon learn) that the favour of Orannon is a very valuable thing. Also counted among the Thorians of the Calixis Sector is the newly risen Inquisitor Maganon. Recently of the Ministorum, Maganon is an example of how far reaching and
 
-175
-
 <!-- page 177 -->
 
 persuasive the teachings of the faction can be. Turning from the strictures of the Imperial Cult after becoming disillusioned with its prodigious bureaucracy and hypocritical practices, he was taken by the Thorians’ purity of purpose and their belief of the divinity within mankind. Having gathered a cadre of like-minded acolytes, he is currently striving tirelessly to make a name for himself within the faction, often coming to the aid of other Inquisitors in the hopes of passing on the Thorians’ message. Maganon is an intensely driven man, which can often be off-putting to those that first meet him. However, beneath the fervour and rhetoric lies an honest soul and a true servant of the Emperor. Given time, Maganon’s star may well rise very high.
@@ -4081,8 +3747,6 @@ While rumours persist of the Thorians locating individuals touched by the Empero
 #### Amalathians
 
 The Amalathians believe that the Emperor’s will is unfolding constantly across the Imperium and that He has a plan known only to Him. A strict Puritan faction, they believe in maintaining the laws and governance of the Imperium above all considerations, convinced that in keeping the status quo they are in fact fulfilling the Emperor’s great vision for His domain. They are also counted among the oldest of the factions, their tenets first being laid down millennia ago on the sacred slopes of Mount Amalath—from which they take their name. The Amalathians enjoy close ties with many Imperial organisations, providing assistance, overt and otherwise, in order to maintain their control. Thus they ensure a balance within the power of the Adeptus and in the operational fabric of the Imperium. In the Calixis Sector, the Amalathians enjoy a special relationship with the Adeptus Arbites, routinely supporting them in investigations and operations, whilst also providing access to “hard to reach” information and informants.
-
-176
 
 #### Amalathian Domains
 
@@ -4116,15 +3780,11 @@ The areas controlled by the Xanthites are less apparent than those of many of th
 
 Xanthites are primarily concerned with the garnering of forbidden lore and schooling themselves in its use. They are also, despite the views of most Inquisitors, some of the most zealous opponents to the Ruinous Powers. Of particular interest to the Xanthites are fallen Inquisitors and corrupted acolytes, who they seek out not for retribution and punishment but to better learn how to tread the path of Chaos untouched. However, by its very essence, Chaos is an unpredictable and dangerous power to harness, and many who seek out such fallen agents of the Throne end up joining their ranks. This, of course, does not stop the Xanthites from their pursuit of proscribed texts and forbidden lore, which they consider paramount to their cause. In recent times, the Xanthites have been gathering lore on the nature of the Tyrant Star and how its terrible power might be harnessed for the Imperium. Whenever Xanthites meet, they exchange small pieces of such information, slowly building up an extensive amount of data on the so-called “threat” rivalled only by the Amalathians in its breadth and accuracy. In fact, it is probably only a matter of time before they learn of the Amalathians’ secret, and when they do, they will doubtless be far less conservative with such knowledge.
 
-177
-
 <!-- page 179 -->
 
 #### Xanthite Inquisitors
 
 Records of Xanthite Inquisitors are sketchy at best, many being surrounded in myth and rumour as much as actual fact. Ordo Malleus Inquisitor Felroth Gelt is a good example of this. A bold Monodominant and a Puritan, it is said that he was once ranked high in the Conclave and the favoured of Lord Inquisitor Caidin. However, sometime during his third century of life, after years of struggle and bloody conflict with the Emperor’s foes, he became disillusioned. The strict tenets of his faction and the hollow victories over his enemies began to lose all of their meaning. During his time suppressing the Rebellion of the False on Kasha he first met Inquisitor Draven and witnessed the true power of Chaos turned upon the Emperor’s foes. Over the next few decades Gelt and Draven travelled together, until
-
-178
 
 Felroth’s eyes were finally opened to the teaching of the Xanthites. Now Gelt travels the sector and beyond, seeking out the tools with which to fight the Imperium’s foes, his aging frame invigorated by the power of the warp. Of course, whether or not Felroth Gelt truly exists is unclear, and only the oldest and highest ranking members of the Conclave would know for sure. His story could equally be a cautionary tale about the perils of Chaos or a message to potential Xanthites about the true path to man’s salvation. In either case, from time to time rumours surface of Gelt’s activities, causing a stir among both the Xanthites and their enemies.
 
@@ -4166,8 +3826,6 @@ Like much of the Imperium, the Calixis Sector is no stranger to war, and it is t
 
 Across the sector, Isstvanians and their agents seek to stir up conflict and tear down weak leaders and regimes. In the process, they have been known to invite invasions and cover up small, benign problems until they mutate into large, malignant ones. Isstvanians also work covertly within the networks of the Recongregators, ostensibly appearing to aid them in their efforts, only to send carefully engineered events spinning out of control at the eleventh hour. This has earned them a dire reputation among both the Recongregators and the Amalathians, who both have, intentionally and unintentionally, ended up working on the same side against the “unpredictable” Isstvanians.
 
-179
-
 <!-- page 181 -->
 
 #### Isstvanian Inquisitors
@@ -4185,8 +3843,6 @@ Next to the Thorians, the Monodominants are counted among the most powerful of t
 #### Monodominant Domains
 
 Wherever the shadow of the Inquisition falls, Monodominants can be found. More than any of the other major factions, they have a presence and a power that spans both the Conclave and the Holy Ordos. In many ways, they are the heart of the Inquisition’s beliefs and core structure and, as a result, can be
-
-180
 
 found throughout the Calixis Sector where the Imperium’s presence is strong. Scintilla is often a meeting place for the faction simply because it is the sector’s seat of power. Monodominants also have a special interest in the Misericord, which they use as a convenient platform to monitor the core worlds of the sector. However, Monodominants can equally be found at the forefront of the Imperium’s struggle against its enemies, fighting aliens on the fringe or purging heresy from within.
 
@@ -4228,8 +3884,6 @@ faction as adherents believe that mankind’s understanding of the universe is i
 
 Among the alien scholars of the Xeno Hybris is Inquisitor Arcturos, an ancient and enigmatic individual of considerable intellect. Arcturos was a diligent and focused member of the Ordo Xenos for many years, initially drawn to the Calixis Sector in his study of the eldar and their influence within the Segmentum Obscurus. However, his first true step toward understanding began, when he was rescued by eldar corsairs after his ship had been crippled in a skirmish with an unidentified xenos vessel. For reasons Arcturos has never revealed, he was invited to spend time aboard a craftworld.
 
-181
-
 <!-- page 183 -->
 
 Exactly what transpired there and which craftworld it was is known only to Arcturos. What is known is that when Arcturos returned, he was a changed man and has since become one of the faction’s most valued and active members. Arcturos is also reputed to count a number of xenos, including an eldar, among his acolytes, though this may be pure fabrication.
@@ -4249,8 +3903,6 @@ For many years, members of the Seculos Attendous have been spreading their influ
 #### Seculos Attendous Operations
 
 The operations of the faction are twofold. First they seek to twist the Ecclesarchy’s power from within, making small alterations in its operation that will ultimately help to weaken its power
-
-182
 
 over the masses, while still maintaining the populace’s firm faith in the Emperor and His glory. The second is managing the cult’s contact with new worlds and remote frontiers, places where a freer, more natural worship of the Emperor is easier to perform. In both cases, the faction must tread very lightly, as the power of the cult is not to be casually trifled with and should even the barest hint of its subversion come to light retribution would be swift and final.
 
@@ -4288,8 +3940,6 @@ The Polypsykana has developed and successfully tested a drug known as “vision.
 
 Glavius Wroth is a staunch Amalathian, an outspoken champion of order and unity in the face of the manifold threats that the Imperium faces. Unaligned to a specific Ordo, Wroth is a powerful and experienced operator within the Ordos Calixis, well-connected to the pillars of Imperial order across the sector. However, he has arguably as many enemies as he has allies within the Holy Ordos and must maintain a careful balance in order to survive—chiefly through knowing far too many secrets to easily move against. Wroth is a tough and robust figure with a subtle mind and a blunt tongue. His bearing and manner give the impression of a no-nonsense Arbites Investigator, and this bluff exterior conceals much of his true depth and intellect. Little is known of Wroth’s distant past or apprenticeship within the Inquisition, a state that he undoubtedly deliberately maintains, but his present reputation rests in no small part on the excoriation and execution for heresy of his fellow Inquisitor Eustis Ionfell and his network.
 
-183
-
 <!-- page 185 -->
 
 #### Glavius Wroth
@@ -4305,8 +3955,6 @@ Movement: 3/6/9/18 Wounds: 16 Skills: Awareness (Per)+10, Barter (Fel), +10, Cha
 #### In the service of Glavius Wroth
 
 Wroth is usually concerned with multiple investigations at any one time, relying on a large network of acolytes. Most of these retainers he controls from a distance via intermediaries and go-betweens, while his personal entourage is constantly changing to suit the needs of his current operations. These operations tend to focus on threats emerging within the body of the Imperium, particularly the divisions of the Adeptus Terra, though he does not limit his concern simply to a particular source of threat. Wroth rarely intervenes personally in an investigation, preferring to use the skills of his acolytes save where only the weight of his personal presence will do. Among his acolytes, Wroth values those that are autonomous and who share both his outlook and fearless devotion to their high callings. Above all, Wroth looks for loyalty and rewards that loyalty in equal measure. Wroth personally vets his acolytes with paramount care and diligence, and as a result trusts them to act without his direct guidance, essentially offering them a free rein under his authority. To those that have met him personally, Wroth seems to be the Inquisition personified, a direct and charismatic leader who inspires devotion and fear with unshakeable purpose and faith, whose gaze misses nothing, and whose only mercy is a swiftly granted demise.
-
-184
 
 #### Secret Agendas and Hidden Truths
 
@@ -4332,8 +3980,6 @@ and hirelings. Mesmeron has good reason for this extreme level of secrecy—her 
 
 Though Mesmeron and her trusted acolytes go to some lengths to keep her activities and existence hidden, a slew of dead cultists, murdered noble families, and gutted organizations cannot go unnoticed by the Holy Ordos. Other Inquisitors operating within Calixis have begun to suspect that something or someone is at work. Linking several such bloodbaths together, they have concluded that there is more than just a murder cult or freelance enterprise behind these activities.
 
-185
-
 <!-- page 187 -->
 
 #### Antonia Mesmeron
@@ -4345,8 +3991,6 @@ Antonia Mesmeron Profile
 52 42 38 37 37 43 42 53 51
 
 Movement: 3/6/9/18 Wounds: 17 Skills: Awareness (Per), Barter (Fel) +20, Chem-Use (Int) +20, Ciphers (Acolyte, Occult, Underworld) (Int) +20, Command (Fel), Common Lore (Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +20, Common Lore (Adeptus Arbites, Administratum) (Int) +10, Common Lore (War) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Drive (Ground Vehicle) (Ag), Evaluate (Int) +20, Forbidden Lore (Cults, Daemonology, Heresy, Inquisition, Psykers, Warp) (Int) +20, Forbidden Lore (Archeotech, Mutants, Ordos, Xenos) (Int) +10, Interrogation (Fel) +20, Intimidate (S) +20, Invocation (WP) +20, Literacy (Int) +20, Logic (Int) +20, Medicae (Int), Psyniscience (Per) +10, Scholastic Lore (Archaic, Chymistry, Cryptology, Imperial Creed, Legend, Numerology, Occult, Philosophy) (Int) +20, Scholastic Lore (Astromancy) (Int) +10, Scholastic Lore (Beasts, Bureaucracy) (Int), Scrutiny (Per), Search (Per) +20, Secret Tongue (Acolyte, Ecclesiarchy) (Int) +20, Security (Ag), Speak Language (High Gothic, Low Gothic) (Int) +20, Swim (S), Tech-Use (Int), Trade (Apothecary, Copyist, Embalmer) (Int). Talents: Armour of Contempt, Basic Weapon Training (Bolt, Las, SP), Blademaster, Combat Master, Dark Soul, Disturbing † Voice, Fearless, Furious Assault, Hatred (Daemons, Heretics, Mutants, Psykers ), Master Sorcerer (Psy Rating 4), Melee Weapon †† Training (Chain, Power, Primitive), Pistol Training (Bolt, Las, SP), Sorcerer, Swift Attack, Touched by the Fates (3 Fate Points). † See Page 116 for details of Sorcery. †† See Page 188 for details of this new Talent. Sorcery (Minor Arcana): Call Item (7), Deaths Messenger (15), Fearful Aura (9), Precognition (8), Resist Possession (8), Sense Presence (9), Whispers of the Warp (11). Sorcery (Major Arcana): Bio-lightning (16), Compel (19) Constrict (15), Daemon Wrack (23), Dominate (26), Fire Bolt (13), Seed Mind (28). Armour: Light flak coat (Arms 2, Legs 2), carapace breast plate (Body 5) ††† Weapons: Daemon sword (1d10+6 E ; WP 31, Aetheric Render, Balanced, Dark Fire, The Beast Within, Uncanny Resilience, Warp Touched). For full details of Daemonic weapons see page 120 of Chapter IV: Malleus. Bolt pistol fitted with a red-dot laser sight (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full) loaded with inferno shells, 1 spare clip of inferno rounds, Fra’al glass ††† knife (1d5+5 R; Pen 4; Toxic (1d10) see page 73). ††† Includes Strength Bonus. Gear: Greater Malefic Codex, good quality cybernetic eyes (includes Dark Sight system), respirator, writing kit.
-
-186
 
 <!-- page 188 -->
 
@@ -4394,8 +4038,6 @@ Touched by The Fates (Talent)
 
 Prerequisites: Non Player Characters only, they must have free will, and may not be applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half his Willpower Bonus (rounding up). He may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” If in any given situation the NPC would be defeated and the scenario resolved in the Acolytes’ favour, the NPC will return another day (probably for revenge!). In addition, the rules for Righteous Fury also apply to this NPC.
 
-188
-
 <!-- page 190 -->
 
 ## The Noble Art of Villain Design
@@ -4404,15 +4046,11 @@ One of the best things about roleplaying games from both a player’s and a GM�
 
 However, the best guide to creating a villain is simply to pick a well defined idea of what you want him to be. One of the best tricks to the creating a cool villain is to give him a good narrative, a backstory, a personality, a style of his own, and his own motivations. You can even go so far as to give him a “signature” in the shape of a recognisable modus operandi, a visual style, or an exclusive goal. It is these things that make for a first rate villain, not simply a set of Characteristic scores, Talents, and game mechanics. Once you have an idea for “what” and “who” your villain is to be, then it’s time to pick up a rule book and lend him some definition, not the other way around!
 
-189
-
 <!-- page 191 -->
 
 #### Ferran Ghast
 
 Ferran Ghast is a heretic and renegade from the Inquisition. Acolyte, Explicator, and personal pupil of Cassilda Cognos, he was one of the finest servants of the Ordos Calixis, and his history of service had been both valourous and renowned. A breath away from ascension to full Inquisitorial rank and becoming a leading force in the Conclave, he was sent into the Adrantis Nebula following intelligence indicating the presence of the renegade Coriolanus Vestra. Ghast, and a team of acolytes sent with him, disappeared without a trace. In later years, many would wonder whether Vestra was responsible for corrupting Ghast or whether his soul had begun to rot long before his disappearance. Seven years later, Ghast resurfaced on Solomon under a near-perfect false identity, only being detected and recognised by chance. An Ordos-backed Arbitrator execution team was sent after him and were killed with ruthless efficiency for their trouble. Following this atrocity, Ghast once more disappeared, and the Inquisition declared him Excommunicate Traitoris. Since then, he has been reportedly involved in numerous heresies, assassinations, and even the loss of an Imperial Spite class cruiser through sabotage in dry-dock. The Inquisition has confirmed that Ghast uses highly capable and dangerous vassals to support his considerable abilities. He is also suspected of forming a highly dangerous organisation of infiltrators and assassins that answers personally to him. Every Acolyte and Ordos vassal has a standing order to pursue Ferran Ghast to his death should any lead or clue to his whereabouts be discovered. Ghast’s goals, beyond mayhem and murder, remain unclear. Current opinion is divided. The majority believe Ghast to be a genius madman who serves only his own petty spite, whilst a minority suspect that there is some other hidden agenda or other grand design at work.
-
-190
 
 <!-- page 192 -->
 
@@ -4420,15 +4058,11 @@ Ferran Ghast is a heretic and renegade from the Inquisition. Acolyte, Explicator
 
 Lady Myrchella Sinderfell is one of the most ellusive and destructive heretics active in the Calixis Sector. Intelligent, resourceful, and cruel, over the centuries Myrchella Sinderfell has sampled blasphemous pleasures, dallied with diverse heresies, and committed atrocities of the most vile nature for no other reason than her own gratification. Born into the high Sinderfell family of Scintilla, Myrchella Sinderfell was raised as part of a lineage whose wealth and holdings spanned the Calixis Sector. It is said that in her younger years she showed exceptional promises in all areas of education, with no sign of the madness to come in the first decades of her life. When she came of age, Myrchella used the Sinderfell wealth to assemble a vile court of sorcerers, xenophiles, flesh crafters, and corrupt savants in the seclusion of the Sinderfell manse on Quaddis, collecting them and their knowledge like a true dilettante of the vile. The corruption of Lady Sinderfell was finally betrayed to the Inquisition by one of her mistreated servants.. The Holy Ordos razed the Sinderfell manse in a single night—it is said that the fury of the assault could be seen from the balconies of far Xacarph. Lady Sinderfell escaped the wrath of the Imperium to recreate her blood-soaked court of blasphemy over and over again. On Malfi she suborned the leadership of a sanguinary cult and bathed in blood every day for a year. On Kalf she and her entourage burned town after town, hunted the survivors through the night, and unleashed unclean spirits to plague any who remained. Myrchella Sinderfell is known to draw around her a court comprised of heretics. These heretics have included rogue psykers, warp dabblers, xenophiles, hereteks, dissolute nobles, corrupt Navigators, scholars of the proscribed, and dealers with daemons. These courts are rarely enduring and are often discarded in flight or destroyed for diversion by Lady Sinderfell herself. Sinderfell prefers to assume the identity of others and corrupt families, cults, and organisations to her own ends (usually including murder and wanton infliction of pain). She is known to favour numerous devices of forbidden technology, some of xenos design, to further her proclivities. Though reported as killed on board the Phoenix’s Ransom by Judge Uzzriah, and again in the Castigation of the Red Vaults of Luggnum, Lady Myrchella Sinderfell is still believed at large in the Calixis Sector. Myrchella Sinderfell’s avarice, spite, narcissism and sadism are obvious and reflected in every part of the heresies that have made her notorious. She has wallowed in gore, inflicted pain, and darkened her fractured soul not for an ideal but simply because it makes her “happy.”
 
-191
-
 <!-- page 193 -->
 
 #### Magos Vathek
 
 The facts of Magos Vathek’s career, before he was cast out from the Adeptus Mechanicus and became a hunted renegade are entirely unknown, and the tech-priest authorities have been singularly unforthcoming in this regard. It is thought that he was attached to the Explorator fleets of Archmagos Thule before some incident or event drove him mad, turning him into a renegade hunted equally by the Inquisition and the forces of the Machine Cult. Vathek is obsessed with acquiring and perfecting dark technological lore. In particular, he desires the technological means to restore full life to dead tissue, although he is also known to have created forbidden weaponry, crafted flesh gholams, and experimented with a variety of prohibited alchemical and energy systems. His forbidden experiments are already reckoned to have cost upwards of 3,000 lives, most notably in a mass casualty event known as the “Morningside Incident” on Solomon, and on a smaller scale during the “dockside ripper” murders on Dreah. At the end of the latter, Vathek slew a Mechanicus force sent to destroy him and escaped offworld. He is also known to have attacked a previously unknown resurrectionist cult on the cemetery world of Pilgrim’s Pause and left great slaughter in his wake, plundering the cult’s own dark secrets. Vathek’s current whereabouts and activities remain unknown. In appearance, Vathek looks to be a heavily augmented tech-priest, habitually robed in tattered black, surrounded by a multitude of black-iron and brass mechadendrites fitted with surgical tools, callipers, and energy coils. He is known to have incorporated the forbidden technology of a Sarkossan wave generator into his own carapace, and his face is covered by a silver skull mask grafted onto necrotic muscle and bone. He is believed to be no longer “alive” in any meaningful sense, but propelled by the power of his own dark technology. He has proven extremely difficult to slow or destroy with conventional weapons fire, and extreme measures are to be advised when confronting him. Aside from his drive for dark scientific lore, Vathek appears to have no known goals or plans. He also does not cooperate with or serve others, fashioning only unliving servitors as his needs arise. Some theorise that Vathak’s true obsession is somehow discovering a means to restore biological life to his own decaying flesh.
-
-192
 
 <!-- page 194 -->
 
@@ -4436,15 +4070,11 @@ The facts of Magos Vathek’s career, before he was cast out from the Adeptus Me
 
 The life and true nature of this appallingly powerful rogue psyker, known by rumour and dark repute over the last few years (since her first recorded appearance during an uprising on Pellucida IX) as the “Burning Princess,” remains a mystery to the Holy Ordos. It is a mystery made all the more poignant and galling by the clear presence of a witch hunter’s brand on her cheek. The Burning Princess is an alpha-plus level rogue psyker and by some estimates the most powerful currently at large in the Calixis Sector. She still appears to be a young woman in her late teens, and if this is true, it may be possible that her powers will only increase with maturity should she survive. Already a pyrokinetic of extraordinary ability, she can transform herself seemingly without effort or risk into a walking holocaust of flames, able to focus her abilities with pinpoint accuracy to char a hole through warship armour. A wanderer, she has been encountered working alongside several renegade and mutant groups, and even for a time upon a pirate raider vessel operating out of the Hazeroth Abyss. Such is her threat that a specially equipped taskforce under the noted Witch Hunter Fhendahl was founded to trace and apprehend her. It successfully tracked her to an abandoned settlement on the ill-reputed world of Dusk, where she prevailed and everyone in Fhendahl’s mission burned. She is still at liberty, and her current whereabouts remain unknown. This witch’s motivations remain as mysterious as her identity and true origins. After-action reports by traumatised survivors have claimed her both to be a dead-eyed marionette, seemingly uninterested in the horrors she inflicts, while others paint her as a laughing devil, filled with malice and sadistic glee. The truth remains unproven.
 
-193
-
 <!-- page 195 -->
 
 #### Coriolanus Vestra
 
 Brother Missionary Coriolanus Vestra was a loyal, even revered, Imperial Missionary who fought to bring the light of the Emperor to those who knew it not. His zeal was marked by his superiors—Cardinal Fortis noted on several occasions how Vestra undertook missions in totally uncharted regions of space, always returning to bring news of thousands of new followers of the Imperial Creed. The final mission undertaken by Coriolanus Vestra records that he ventured into the Halo Stars in search of human communities lost for millennia. He did not return and was presumed to have perished. What exactly occurred to Vestra on his journey into the Halo Stars is not known, but it can be easily inferred that something occurred that caused him to break his faith and turn him against the Imperium that he had so devoutly served. The fact that Vestra uses the phrase “bathed in the light of the black sun” in some of his blasphemous addresses, has been the focus of much analysis and may pertain to some dark revelation that turned Vestra into the arch-heretic he is today. Fifty years after his disappearance, Coriolanus Vestra secretly returned to Imperial space. He slipped onto the world of Lassiv in distant Hecuba, a dishevelled shadow among many. Two years of meticulous and brutal endeavour saw Vestra dedicating Lassiv and the souls of its people to the ruination of the Emperor’s realm from beneath a banner topped with the planetary governor’s severed head. It was not, however, until after ten more years, three befouled worlds, and countless acts of heresy that the true identity of this arch-corruptor was uncovered. The anger and shame of the Ecclesiarchy has not abated in the eight decades that have passed since that revelation. Coriolanus Vestra’s chief treachery is his association with a great number of cults and heretical organisations, including the Serrated Query, the Brotherhood of the Horned Darkness, the Pale Throng, and the Masqued of Malfiamongst many more. He is, however, only ever a peripheral figure and an intermediary who prefers to work alone as a freelance agent of sorts for the duration of a particular task or objective. He often incites rebellion through demagoguery and acts as a gobetween and facilitator for different heretical and malefic cults in order to create a larger force of disorder. Coriolanus Vestra’s spite and zeal in persecuting his personal war against the Imperium cannot be doubted. It is unknown if Vestra, beyond a desire to simply bring anarchy and destruction, has any discernable grand scheme.
-
-194
 
 <!-- page 196 -->
 
@@ -4452,15 +4082,11 @@ Brother Missionary Coriolanus Vestra was a loyal, even revered, Imperial Mission
 
 Tobias Belasco was born the third son to an impoverished wing of the powerful House Belasco on Malfiand is another example of the ability of certain noble lines to breed unpardonable monsters. Reportedly a sly and deceitful glutton from an early age, Tobias railed against the gentle poverty in which he was raised and the fallen status of his line. As he grew, he put his remarkable intellect and cunning to work and quickly displaced or murdered his way to control of his family’s line, restoring its fortunes in the process. He was quickly taken into the service of the Belasco Great House, where he acted as a dealer in rare antiquities and brokered many profitable deals for his clan. This elevation appears not to have been enough for him. Soon he took to seeking thrills by dalliances with petty cult groups, fellow epicures, and jaded wantons, living far beyond even his prodigious means. Rather than risk embezzling funds from his notorious clan, he took to blackmail, murder, and the Cold Trade to fund his notorious life of excesses, eventually leading him to dealing in slavery. However, as the years passed, not even this was enough to alleviate his boredom. By what means he finally descended into complete criminal insanity is unknown, although a lifetime of immorality and substance abuse no doubt played some part in it. Not satisfied with killing his enemies, he instead took to abducting them in secret and eating them slowly, one piece at a time. When these shocking crimes finally came to light, it proved too much for his infamous noble house to stand. Tobias fled Malfivia his Cold Trade connections with a portion of his wealth and his family’s assassin cadre at his heels. For more than 50 years he has been on the run, turning up on dozens of worlds and using many aliases to stay one step ahead of his former clan. He is also a fugitive of the Ordo Xenos, whose ire he provoked when he killed and ate several of Inquisitor Van Vuygens’ acolytes who were investigating a xenos-slavery ring that he had instigated on Snowden’s World. Torn between his desire to remain hidden and a desire to continue his opulent lifestyle through black marketeering, deception, and murder, Tobias has managed to remain one step ahead of his many hunters over the years thanks to his quick wits, formidable intelligence, and a thoroughly nasty imagination. Now in his late nineties, his past is catching up with him—his obscenely fat bulk must be held up by a suspensor chair and he is rapidly reaching the limits of how long his wrecked constitution can be kept alive through black market implants and chem treatments. Despite his debased and corpulent exterior, Tobias Belasco is a genius-level intellect who has a talent for deception, commerce, and murder that borders on the supernatural. He is marked for death not only by the Inquisition but also by his former family, and attempts to maintain a veil of secrecy at all times. Tobias Belasco’s only motivation is to continue his life of wickedness and feed his dread addictions. Rumours have reached the Inquisition that Tobias is searching for a more radical solution to his problems in the shape of a forbidden Halo Device.
 
-195
-
 <!-- page 197 -->
 
 #### The Unknown Heretic
 
 Lord Inquisitor Caidin has taken the unusual step of releasing and confirming a capture/termination warrant against a party whose true name, nature, and activities remain unconfirmed. The existence of this “unknown heretic” has never been definitively proven, except perhaps by a telling absence of perpetrator, evidence, or motive in certain cases of great concern to the Inquisition. Like a dark void hiding amid the blackness of night, his existence can be inferred from instances of mystery and apparent coincidence linking together a telling string of mysterious deaths and disappearances over the last decade and a half. These deaths have uniformly occurred among the contacts or affiliates of Inquisitors, and, as a result, operations have been repeatedly compromised or crippled through the termination of vital agents, data-sabotage, theft, and entire covert operation cells simply vanishing. Forensic examinations reveal nothing. Alone, each incident could be dismissed as coincidence, but together they form a web that darkly hints that there is a traitor in the Inquisition’s midst. This unknown individual appears able to move and kill at will within the Imperium, leaving no trace behind. Recently, the deaths of Inquisitors Chalan and Severon are believed to be the work of the faceless traitor—both died when pursuing operations based on intelligence thought to have originated from within the ranks of the Ordos Calixis. In both cases, the method of killing took the form of ambushes that appeared to mimic the methods of well known heretical or blasphemous organisations. This alone indicates that the unknown heretic has access to the highest quality information and materiel. For example, the psychic wracking of Inquisitor Severon was carefully hallmarked to replicate the horrors perpetrated by the Pilgrims of Hayte, a subterfuge that could only be orchestrated by one who is intimate with the details of the Pilgrims of Hayte’s modus operandi. Worryingly, Inquisitor Chalan was notoriously circumspect, to the degree that he could only have been drawn-out by someone that he trusted. Recently at Lord Caidan’s express arrangement, a more esoteric investigation has been undertaken. Auguries and divinations by the most potent seers have revealed an empty and impenetrable void around events surrounding the suspected activities of the unknown heretic—as if the whole incident has been simply ripped from history, leaving a rent in the fabric of things in its place. This void has consequently added an even darker dimension to the investigation. The heretic’s motivations and goals are unknown, but it seems the foundations of the Holy Ordos are the direct target.
-
-196
 
 <!-- page 198 -->
 
@@ -4516,8 +4142,6 @@ he House of Dust and Ash is an adventure intended for use with experienced Acoly
 
 As the adventure begins the Player Characters are transferred temporarily into the service of a shadowy and notorious figure in the Holy Ordos, Inquisitor Silas Marr, on the bleak and poisonous industrialised hive world of Solomon. Marr has in mind to use the Acolytes to perform a covert investigation and observation mission by having them attend, under false identities, the auction of several artefacts belonging to the estate of Erasmus Haarlock, a Rogue Trader long believed lost. The auction, one of several to disperse his goods from properties across the sector, is being held at the House of Dust and Ash—a huge and ancient crematoria and tomb complex that dominates a volcanic promontory set amid Solomon’s toxic Balemire Sea known as the Burning Isle. Thanks to Marr’s intervention, the long hand of Inquisitorial authority has covertly held back the auction with legal wrangling until a small team of Throne agents (the Acolytes) could be planted at the sale. Their job is to observe events and look for wanted heretics and potential conspirators among the bidders— dangerous individuals and groups who might be drawn by the promise of forbidden items among the Rogue Trader’s belongings. This, at least, is what Marr has informed the Holy Ordos and the Acolytes’ Inquisitor. However, it is not the whole truth. Marr has a secret agenda. Marr believes that Erasmus Haarlock (see Player Handout 3 on page 230) is neither dead nor lost, and that he has arranged the auction to draw out his enemies and entrap them. This suspicion
 
-198
-
 #### Using this Adventure
 
 This adventure is intended for a group of three to six Acolytes, who should be somewhere around Ranks 4 to 6. The group should preferably represent a good mix of Career Paths, with those suited for investigation and interaction as well as combative types needed for success. The adventure also comfortably accommodates more powerful characters, as the plot and its resolution are a challenging one. As part of the adventure’s narrative, the Acolytes are inducted into the temporary service of another Inquisitor, and so the adventure can be easily slotted into an ongoing campaign. Alternatively, The House of Dust and Ash is suitable as a continuation of the arc of previously published adventures such as Edge of Darkness, Illumination, and those within Purge the Unclean. This adventure is also intended in no small part as an introduction to the darker forces and intra-Inquisition politics that the Acolytes might encounter as they progress in power, possibly providing a springboard to further conspiracies and campaigns. The House of Dust and Ash is also deliberately laced with hooks and leads that can be later used by the GM for adventures yet to come.
@@ -4564,8 +4188,6 @@ as view the auction lots on offer and the potential bidders involved before the 
 
 The auction commences and Haarlock’s trap is sprung, ensnaring all within its deadly embrace. From this point onwards, the Acolytes have 13 hours to live as the great crematoria counts down to destruction. They must uncover the secret of Haarlock’s trap and survive the attentions of their fellow attendees if they are to escape with their life intact.
 
-199
-
 <!-- page 201 -->
 
 ## Part One: The Master of Chamber XIII T
@@ -4600,8 +4222,6 @@ One or Two Degrees
 
 Three or More Degrees
 
-200
-
 <!-- page 202 -->
 
 ## The Halls of the Chancellery Court
@@ -4620,8 +4240,6 @@ A large set of doors concealed within one bookcasewall swings open and a hunched
 
 Marr is an unashamed grotesque. He is bitter, sardonic, and leering, and has nothing but apparent scorn for the solemnity of protocol, or in fact the rest of the Calixis Conclave. But he is neither stupid nor does he wish to entirely alienate the Acolytes. He presents his seal if asked, and will meet any
 
-201
-
 <!-- page 203 -->
 
 challenges to his authority or attempts at levity or banter with rasping amusement as long as they do not go too far. The woman at his side is an appallingly powerful psyker and will meet any attempts to use psychic powers by the Acolytes, no matter how subtle, with a painful telepathic intrusion that will leave them in no doubt of the consequences involved. Marr is a consummate deceiver, and the persona he is presenting the Acolytes is no more nor less than just what he wishes them to see. Any attempt to discern any hidden purpose behind his façade (through the Scrutiny Skill, etc.) must make an Opposed Test versus his Deceive Skill of 78, and even then the Acolytes will learn no more than that he is withholding facts from them.
@@ -4635,8 +4253,6 @@ Once Marr has dealt with the matter of the Acolyte’s service he will move dire
 #### The Arrangements
 
 Time is pressing. Since having discovered word of the private auction, Marr has ma naged to stall matters with some legal wrangling from the Administratum, but now the auction will go ahead in three days time. Marr, operating under the guise of a minor Rogue Trader called Ezekiel Sunder, has successfully petitioned the Haarlock estate for entry into the auction. The Acolytes will work under cover as Sunder’s chosen agents and bid in his stead. Marr will suggest that they
-
-202
 
 select one from their number to serve as a “principal” in this and that the others should act the parts of experts, advisors, or bodyguards as most appropriate to their talents. Marr provides the Acolytes with the relevant identity documents: an auction invitation, respirators, corrosion resistant vapour cloaks, a medi-pack, and formal livery for the auction. He also gives them a data-slate detailing numerous wanted heretics suspected to be in the sub-sector, a thousand Thrones each in petty cash, and a credit block drawn on the Chancellery Bank valid for sums up to one million Thrones. The credit block may only be accessed by code from a valid Chancellery matriculation engine, such as the ones used at the auction. This gear (and any other personal items they may have left elsewhere) is inside a speeder-carriage waiting to take them to the skyport, where the vessel Cygnan Martyr has been chartered to take them (and others) to the auction by the Haarlock estate. Time is of the essence, and they should leave within the hour.
 
@@ -4674,8 +4290,6 @@ The Acolytes are expected to gather intelligence, bid at the auction, monitor wh
 
 Just who and what Inquisitor Silas Marr is, is a matter not closely dealt with by this adventure. Suffice to say, he is a powerful and shadowy figure in the Inquisition seemingly beholden to no single Ordo, nor is he under the direct control of the Conclave itself (to any meaningful degree). From his base of operations on Solomon, Marr’s information gathering network spins out across the Calixis Sector and beyond. None but he knows just how far his power extends. The fate of the ancient Rogue Trader clan of Haarlock is one of the many matters that interest him. He believes that the last page in the history of their deeds, both bloody and great, has not yet been written—and he is not wrong.
 
-203
-
 <!-- page 205 -->
 
 ## Part Two: A Voyage Over a Poisoned Sea A
@@ -4687,8 +4301,6 @@ Dawn is rapidly approaching as the speeder touches down on the landing pad of th
 ## The Flight of the Cygnan Martyr
 
 The Cygnan Martyr is a privately owned skyship transport, one of several that have been chartered by the Haarlock estate to ferry interested parties to the auction. Having taken aboard its passengers, it expects to make relatively good time traversing the Balemire Sea southwards to the Burning Isle, a journey its captain estimates will take around thirty hours at cruising speed. In addition to the Acolytes’ party, there are around a dozen other passengers on board, as well as the skyship’s crew, their luggage, and supplies. During the voyage, they will see other traffic moving distantly, encounter occasional flybys by patrolling Munitorium gunships (checking their clearance), and even see towering columns of flame reaching into the seething storm layer far above from a bulk tanker landing station on the horizon. Gradually the traffic will dwindle until they are alone save for the black poisonous seas below
-
-204
 
 #### The Skyships of Solomon
 
@@ -4738,11 +4350,9 @@ Woefully out of his depth and actually every bit as innocent as he appears, Cist
 
 These are two middle-aged, largely nondescript men, well armed and dressed in rugged, well worn clothes. They watch everything, reply with bland civility if questioned, and give next to nothing away. They state their names and describe themselves as “bonded agents representing a party who wishes to remain anonymous,” if asked, and astute observes will detect a hint of Malfiin their otherwise neutral accents (a Routine (+30) Scrutiny Test). They will not start any trouble, except
 
-205
-
 <!-- page 207 -->
 
-206
+
 
 <!-- page 208 -->
 
@@ -4765,8 +4375,6 @@ The remaining crew of the Cygnan Martyr are tough, hardy professionals, many of 
 ## All Aboard for the Burning Isle
 
 It is up to the GM how much detail and how many events go into making up the Acolytes, journey to the House of Dust and Ash. He may wish to cut “straight to the chase” and only deal in cursory terms with the Acolytes’ fellow passengers and the voyage itself—perhaps throwing in a little bad weather to keep everyone in their cabins for the length of the voyage. However, it is recommended that you try to make the journey something of an adventure in and of itself, spicing things up with a few encounters to foreshadow the trouble ahead, as well as convey that they are travelled to a distant and dangerous place far removed from Solomon’s more civilised heartlands. With this longer, more in-depth approach, you can spend one or two sessions of play on the voyage, using it to build tension, seed plot information, and have the Acolytes interact with their fellow passengers and discover more about the auction and Haarlock himself. By starting the intrigues and dangers here in a more confined way, it will prepare the
-
-207
 
 <!-- page 209 -->
 
@@ -4808,8 +4416,6 @@ Two
 
 Three
 
-208
-
 <!-- page 210 -->
 
 #### The Boarding Action
@@ -4820,11 +4426,9 @@ The wrecker skyship closes with the Martyr, and the captain issues the order for
 
 When running the boarding action, there is no need to roll for every blow struck by both sides, just the parts that directly affect the PCs. This should not be a battle of attrition, but a frenzied, confused melee. The wreckers board in waves over the balcony in an all-or-nothing attempt to overwhelm the defenders. They come in fast and hard with guns blazing. Good use of cover and “smart” fighting by the Acolytes is needed if they are to prevail. The wrecker’s assault should leave the Martyr badly damaged and several crewman, and possibly passengers, dead. Left to chance, the skyship will be overwhelmed.The Acolytes’ actions are needed to tip the balance, and the better they perform, the fewer defenders should die. As for the other passengers, it is suggested that the abbot and his followers hole themselves up below deck and take no part, Cistan likely gets injured trying to help, and Vymer should be knocked out by an initial rocket-propelled grenade strike on the hull, taking him out of the fight. Finally, Quill (after pulling his companion to safety) and Nile’s bodyguards fight defensively from cover. If all appears lost and one or more of the Acolytes are down, a generous GM might choose this as the right time to unveil the true nature of Octavia Nile’s “adept” who will butcher the remaining wreckers. This will, of course, shift the balance of power onboard the Cygnan Martyr considerably…
 
-209
-
 <!-- page 211 -->
 
-210
+
 
 <!-- page 212 -->
 
@@ -4849,8 +4453,6 @@ Upon checking their particulars, Bland gives them a dataslate containing a map o
 “You have the run of the place, except where you’ll find a locked door. The main gate is always open… Sadly it is not as accurate a map as we would like…so try not to stray too far… the complex is surprising large, and er…very old. “Feel free to ask assistance of any of my…adepts, or the troopers who guard us here. We are not many and confine ourselves to the auction area marked on your map. There are others of course…the ones in the black shrouds, they are the Sorrowful Guild…the caretakers of this place I suppose, but I doubt you’ll get much out of them…and their servitors… A few others about the place…visitors, pilgrims and such…but I can’t answer to that.”
 
 Bland will answer any other reasonable questions the Acolytes may have about the auction, the attendees (he knows names but nothing else), the staff, the timetable of events, and the House itself. He is clearly nervous and keen to be back in his offices. As soon as politely possible, he will break away from them and leave them to their own devices.
-
-211
 
 <!-- page 213 -->
 
@@ -4881,8 +4483,6 @@ The entrance doors of the House of Dust and Ash are broad enough to drive a supe
 #### The Administratum Cells
 
 A chain of rooms immediately to the left of the entryway have been taken over by the Administratum to oversee its business on the island, overseeing dispositions and struggling to archive the Great Crematoria’s files for the Chancellery Court. The cells are packed with copyist desks, cogitators, eithographs, and stacks upon stacks of documents. There is also a vox room, a vault, a small armoury (containing weapons and ammunition for the PDF troopers), and separate offices for the provost and several senior advocates. Day or night, these cells are guarded by shifts of four PDF troopers.
-
-212
 
 #### The Receiving Rooms
 
@@ -4920,8 +4520,6 @@ At the very centre of the Garden of Lost Saints is a circular, tiered auditorium
 
 The House of Dust and Ash is a vast and maze-like structure. Beyond the private chambers, reception rooms, and high vaulted doors of its interior is what seems another world of endless, curving white marble corridors that wind and snake along, lit by a dim, omnipresent white radiance. Stretching out seamlessly from the rest of the complex and disappearing into the rock below, without rhyme or reason within this white labyrinth are living chambers, crematoria, mortuaries, tombs, reliquaries, and sepulchres, many of widely differing forms, decor, and function. Some are covered in dust and others are spotless as if newly furnished. Hidden here are the ancient vaults of Solomon’s great families, most long gone now to dust with none but the Sorrowful Guild to mourn or remember them. The effects of these blankly curving white corridors and the unfailing steady light and silence can be extremely disorienting, Acolytes must make a Challenging (+0) Awareness or Tracking Test to find their way around down here, and the adepts and troopers have learned to stay in the easily accessed chain of staterooms and chambers set aside for them near the main entrance. Here, before the funerary complex proper begins, the walls are plain stone and the rooms lit with standard luiminem lamps, and it is easier to believe that you have walked straight into some purgatorial realm of the dead.
 
-213
-
 <!-- page 215 -->
 
 ## Locutor Mayweather
@@ -4935,8 +4533,6 @@ Mayweather will carry on screaming and break down sobbing unless the Acolytes ca
 “That’s not all, in the last few days, there have been disappearances…deaths… Yesterday, a trooper was found dead in the atrium, his head ripped open and his brain gone…gone! And that fool, Bland, he doesn’t know what else to do but carry on as if nothing was happening! All of a sudden the mourners are everywhere, watching, silent and patient, with their white faces and their black tears…waiting for something. We have to get out, do you understand? We have to get out!”
 
 Communications: He can no longer raise Marr on his private vox because of the storm fronts closing in, nor to his knowledge can anyone else on the island. The Missing and the Dead: There are two adepts, one trooper, and four indentures that have gone missing without trace in the last five days plus two confirmed deaths. The first is the trepanned trooper he spoke of and the second an indenture who was crushed when a statue (an auction exhibit) slipped unexpectedly. The Auction: He can also give his impressions of the other attendees and staff (see the Dramatis Personae) but knows nothing of any of their hidden natures. He is able to broadly describe the new “greater exhibits,” but again knows nothing of what they truly are, save for the fact that he was terrified when he saw the Gilded Widow.
-
-214
 
 ## The Events as they Unfold
 
@@ -4980,8 +4576,6 @@ players are happy to spend their time digging around the place and uncovering se
 
 About a kilometre around the volcanic cliffs of the Burning Island is a small settlement known colloquially as Deadtown. Set back in a series of caverns along the shoreline, the settlement is a ramshackle place and home to various scavengers and dregs. Primarily Deadtown is used as a black market trading post for the local area, with many wrecker crews, reclaimators, skyship crews, and even off-duty troopers to be found drowning their sorrows here. It is a dangerous and largely lawless place; however, its dangers are more of an obvious kind as opposed to the ones that the Acolytes will face in the House of Dust and Ash. The folk of Deadtown have little to do with “the house” and roundly think it accursed, believing the Sorrowful Guild (with whom they sometimes grudgingly trade) unnatural and cursed as well. The locals do keep a weather eye on the comings and goings of the place, however, peddling tales and stories of strange comings and goings if a little coin is spread around. The best information and the best trade can be gleaned from Chenshan, the proprietor of the settlement’s only drinking hall and its unofficial boss. Chenshan is a stocky, weathered looking man with a sour demeanour and eyes like chips of flint. He wears a faded frock coat over a reclamator’s worn coveralls, and one would think him just another scavenger but for the wary respect others give him and his trailing bodyguard of silent, slabmuscled and iron-masked heavies. In fact, Chenshan is the undisputed master of Deadtown, with a score of stone killers
 
-215
-
 <!-- page 217 -->
 
 at his disposal. He sees his cut from every scavenger deal, vice payment, and illicit transaction that goes on here, and is not a man to be crossed. If approached for trade or information he is amenable to hard currency but precious little else, and any attempt to threaten or harm him will be met with immediate lethal violence.
@@ -4999,8 +4593,6 @@ In addition to the many parties that survived the journey to the auction onboard
 #### Captain Rubio of the “Ozmandius”
 
 A tall handsome man, whose looks and appearance have much to do with surgery and a great deal of money, Rubio is dressed as the very epitome of what he imagines a Rogue Trader to be. He wears an ornate silvered breastplate, high saurianskin boots, a demi-cape of crimson silk, a rakish hat, and a sheathed powerblade at his side. He has an annoying tendency to preen and an appalling ego. If engaged in conversation, he makes various heavy hints about being a far-travelled voyager, having a number of far-fetched tales up his sleeve to back-up
-
-216
 
 his claims. In truth, he is the spoiled third son of a Chartist Captain, the Ozmandius is his private yacht-launch, and he has never seen any stars but those of his family’s lucrative trade route. He is constantly surrounded by “loyal” crew and various hangers-on—who are loyal only to his coin. He is a coward but has a braggart’s pride, and if he finds offence, he will order one of his lackeys to provoke a fight with the individual involved. Rubio has begun to actually believe his own lies and coming to the auction is, in all certainty, a step too far. Rubio is unlikely to survive his folly. Captain Rubio and the crew of the Ozmandius’s profiles can be found on page 225.
 
@@ -5040,8 +4632,6 @@ The lesser items from Haarlock’s estate include all manner of relics and curio
 
 An apparently leather folio filled with loose parchment pages. The leather is, in fact, xenos-hide, and the loose leaves inside contain fragments of various archaic and proscribed works, interspersed with fragments of a personal journal. Effects: The contents of the folio, if put into some order, will grant the reader +10 to Forbidden Lore (Xenos) with regards to the arts of the eldar corsairs and the forgotten inhabitants of the Halo Stars. The folio also contains unrelated lore and partial instructions on the creation of Dybuk. The first time that anyone reads more than a small portion of the folio, he gains 1 Corruption Point. Anyone who reads all of the contents of the folio gains 1d5+1 Corruption Points , which includes the 1 Corruption Point for reading a small portion.
 
-217
-
 <!-- page 219 -->
 
 #### Bloody Seal
@@ -5063,8 +4653,6 @@ An Adeptus Astartes shoulder plate, torn and badly damaged. It is crimson in col
 #### A Xenoflesh Mask
 
 A vile looking hood-like mask of withered grey-green flesh, featureless but for a wide, circular, lamprey-like mouth. Marked: Xenotype Unknown. Effect: None, except that psychic senses directed at it will generate a queasy feeling of crawling horror and dank forgotten places. It is, in fact, the skinned face of one of the creatures Haarlock named “the Children of the Kingdom,” of which more active examples will later be encountered.
-
-218
 
 #### An Onyx Statute
 
@@ -5104,8 +4692,6 @@ Q: What Are You? A: “I am she who my father froze in her beauty and her grief;
 
 At this last pronouncement, the Mourners fall to their knees wailing and screaming as the whole structure starts to shake and a roar echoes up from the bowels of the earth. The lights flicker and distant explosions can be heard, servo-skulls drop from the air, and servitors collapse lifeless. After a few moments, the complex stops shaking and the roar steadies down to a continuous low rumble. Read aloud or paraphrase the following as the Gilded Widow speaks:
 
-219
-
 <!-- page 221 -->
 
 “Know this, the traveller has set our course and the ship cannot be turned. Thirteen hours you have, thirteen hours until his wrath drowns you all in fire and ash, sealed here in the tomb that has been prepared. Fitting punishment for you who would take from him what is his. Never do you learn the lessons of the past, doomed to repeat history’s sins. But first you will suffer, first you will be shriven! “You have but one chance and one chance alone to placate the traveller. One gift will assuage his just fury: Give me the blood of the scion of Haarlock, let it flow to fill this chalice and you shall live, but if my cup remains empty the Children of the Kingdom will gnaw your flesh and darkness will bury your bones.”
@@ -5123,8 +4709,6 @@ From this point forward, the adventure turns suddenly into a death trap, as the 
 #### Murder in the Halls
 
 It is a desperate race against time for the Acolytes to stay alive and work out how to escape Haarlock’s death trap. Meanwhile anarchy and death stalk the House of Dusk and Ash as the Acolytes’ fellow bidders also attempt to do the same, while
-
-220
 
 letting their own true colours show. The Acolytes may be able to forge impromptu alliances or rally help—it all depends upon what they have done previously and how they choose to handle the ensuing chaos. It is not just the predations of their fellow auction attendees they have to fear, but Haarlock’s trap as well, as it has a few more surprises in store.
 
@@ -5162,8 +4746,6 @@ The House of Dust and Ash is a particularly challenging adventure, and for its s
 
 The GM is free to spin no end of further adventures from the ashes of this one, and there are a great many leads to follow: What of the other auction attendees and the powers they represented? What of the fate of the Gilded Widow? What shadowy forces helped Haarlock arrange the auction in the first place? What secrets do the relics salvaged from the auction hold? Perhaps the most worrying—what of Haarlock’s legacy on other worlds, and what of his return?
 
-221
-
 <!-- page 223 -->
 
 ## NPCs and Antagonists
@@ -5189,8 +4771,6 @@ Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Carouse (T), Ciphers (War
 37 35 35 35 30 37 37 31 36
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per), Barter (Fel) +10, Carouse (T), Command (Fel), Common Lore (Imperium, Underworld), Deceive (Fel) +10, Dodge (Ag), Evaluate (+10), Intimidate (S) +10, Speak Language (Dreg Cant, Low Gothic) (Int), Trade (Crewman, Merchant) (Int). Talents: Basic Weapon Training (Las, SP), Melee Weapon
-
-222
 
 Training (Primitive), Pistol Training (Las, SP), Nerves of Steel, Street Fighting. Armour: Reinforced coveralls (Body 2, Arms 2, Legs 2, Primitive—keeps value against corrosives). † Weapons: Mono knife (3m; 1d5+3 R; Pen 2), hand cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2Full), pump shotgun (30m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Rld 2Full; Scatter). † Includes Strength Bonus. Gear: Respirator, tool belt, cargo manifest, spare clip for hand cannon, 20 Thrones, lucky charm.
 
@@ -5268,8 +4848,6 @@ Nile’s Adept is actually an Ashen Tear Assassin (see Page 51).
 
 35 28 40 40 22 38 33 45 23
 
-223
-
 <!-- page 225 -->
 
 Movement: 2/4/8/16 Wounds: 23 Skills: Awareness (Per), Blather (Fel), Carouse (T), Ciphers (Occult) (Int), Command (Fel), Common Lore (Imperial Creed, Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Cults, Daemonology) (Int) +10, Intimidate (S) +10, Invocation (WP) +10, Psyniscience (Per), Secret Tongue (Crowfather) (Int), Speak Language (Low Gothic) (Int), Trade (Skinner, Seer) (Int). Talents: Melee Weapon Training (Primitive), Pistol Training (SP), Resistance (Disease, Poisons, Psychic), Sorcery (effective Psy Rating 2) Strong Minded, Unshakeable Faith. Traits: Dark Pact, Mutation (Corpulent Flesh). Dark Rituals: Tamas knows several dark rituals, including ones to receive messages via dream sending from his master and to summon Unclean Spirits. Crow-Belly: Should Tamas be killed, his corpulent flesh will splits open and a flock of murderous Shale Crows pours forth (see page 391 of Dark Heresy). Sorcery: Compel (19), Fearful Aura (9), Inflict Pain (10), Psychic Crush (18), Weaken Veil (11), Whispers of the Warp (11). Armour: Natural armour (All 4). † Weapons: Sacrificial blade (3m; 1d5+4 R; Primitive), stub automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Rld Full). † Includes Strength Bonus. Gear: Lavish Ministorum robes, Malefic Codex, 30 Thrones, credit block for 800,000 Thrones.
@@ -5287,8 +4865,6 @@ Tamas’s followers are Cult Initiates (see page 337 of the Dark Heresy Core Rul
 35 28 35 30 33 20 30 30 20
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Chem-Use (Int), Common Lore (Imperium, Underworld) (Int), Deceive (Fel), Dodge (Ag), Intimidate (S), Speak Language (Dreg Cant, Low Gothic) (Int), Trade (Scavenger). Talents: Basic Weapon Training (SP), Melee Weapon Training (Primitive), Pistol Training (Las, SP), Nerves of Steel. Armour: Patchwork chem-robes (All 2, Primitive—keeps value against corrosives and flame). † Weapons: Blade (1d5+3; Primitive), crude stub revolver (20m; S/–/–; 1d10+3; Pen 0; Clip 6; Rld 2Full) and either a † boarding axe (1d10+4 R; Primitive, Unbalanced) or autogun (90m; S/3/10; 1d10+3 I; Pen 0; Clip 30; Rld Full). † Includes Strength Bonus. Gear: Filtration mask, grapnel and line, trophies and trinkets, spare clip for each weapon.
-
-224
 
 ## The House of Dust and Ash
 
@@ -5370,8 +4946,6 @@ Master Nonesuch’s assistants are harvested human bodies piloted by Slaugth bio
 
 Movement: 3/6/9/18 Wounds: 30 Skills: Awareness (Per), Common Lore (Imperium, Tech) (Int), Speak Language (Low Gothic) (Int), Trade (any one) (Int). Talents: Pistol Training (Las, SP), Resistance (Psychic). Traits: Fear 1 (Disturbing)–only when their bodies have become damaged, From Beyond, The Stuff of Nightmares, Unnatural Toughness (×3). † Weapons: Unarmed (1d5+1 I; Primitive), stub automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Rld Full). † Includes Strength Bonus. Gear: Sombre clothing, mirco-bead, respirator, data-slate, 2 spare clips.
 
-225
-
 <!-- page 227 -->
 
 #### Greel, the Head Mourner
@@ -5391,8 +4965,6 @@ The Mourners of the Sorrowful Guild can be represented by the profile of the Cul
 #### The House Servitors
 
 The House is served by numerous servitors of the standard types listed in the Dark Heresy Core Rulebook and The Inquisitor’s Handbook; however, the House’s Gun Servitors are equipped with cut-down heavy stubbers (80m; –/–/10; 1d10+4 I; Pen 3; Clip 200) and, in a handful of cases, melta guns (20m; S/–/–; 2d10+4 E; Pen 12; Clip 15).
-
-226
 
 #### The Children of the Kingdom
 
@@ -5415,8 +4987,6 @@ Movement: 2/4/6/12 Wounds: 12 Skills: Awareness (Per), Climb (S) +10, Silent Mov
 Loyal Acolytes, You are requested and required forthwith under the authority of the God-Emperor of Mankind to submit to this writ and order and serve the most Holy Ordos of His Inquisition. I bind you over at His requirement to the service of Inquisitor Silas Marr on the world of Solomon for so long as he sees fit to the particulars of this task. Obey him as you would me, lest your lives be forfeit and shame be brought on my name. On that planet you are to attend incognito an auction of goods from the estate of the lost Rogue Trader Erasmus Haarlock. Over the course of the aforesaid auction you are to monitor events as they unfold and observe the nature and intent of those who would disport for the relics and curios of this man’s life. Your goal is to identify among them any that might have fallen from the Emperor’s light or any that may be in service to factions and powers of interest to the Conclave. Further knowledge of this world and your duties should be obtained from my esteemed colleague Inquisitor Marr, from whose hands this order has been delivered to you. Remember, as related to me, this is foremost a mission of observation and guile, but do not hesitate to defend yourselves with utmost vigour and strike where your duty to the Emperor determines you have no other choice. Go in the Light of the Golden Throne with my prayers for your safe passage, and my certain faith that you will serve honourably and that I will see you all once more.
 
 ## _________________ Inquisitor Conclave of Calixis
-
-227
 
 <!-- page 229 -->
 
@@ -5442,8 +5012,6 @@ Military: Munitorium Security Forces, Parliamentary Guard (local PDF), numerous 
 
 Description: By Lord Militant Angevin’s Sector Edict A-87635.597, Solomon was declared a client-state of the Departmento Munitorium, with the majority of Solomon’s industrial output tithed directly to that arm of the Adepta. Fulfilling this tithe is the duty of the planet’s guilds, who comprise Solomon’s upper classes. This responsibility gives the guilds the second highest level of political power on Solomon, beneath the Departmento Munitorium. This is in contrast to most planets within the Calixis Sector, where industrial-feudal and hereditary governments are the norm.
 
-228
-
 The high tithe rating has resulted in Solomon’s natural resources being almost completely consumed. Centuries of extreme manufacturing processes have destroyed the planet’s biosphere, killing most native life-forms and limiting the majority of human habitation to protected hive cities.
 
 There are five hive-citadels that cover the majority of Solomon’s main continent and house most of the planetary population: Gloriana, Atropos, Morrigan, Albia, and Wrath. Between the hives, much of the landscape is occupied by industrial infastructure: pipe-farms, refinery complexes, chem-processing works, pyro-vent towers, foundries, and storage facilities. Although some of this is still in use, much has been abandoned due to decay. The rest is deserted wasteland, toxic seas, and abandoned urban zones and cities, much of which is classified as unsuitable for long-term human survival. These areas, which cover tens of thousands of square kilometres, are officially designated as the Interior Industrialized and Infastructural Zones by the Departmento Munitorium [See Section 23/u: Topographical and Zoning Maps of the Planetary Surface]. Local parlance refers to them as the “Interior.”
@@ -5468,8 +5036,6 @@ The general hopelessness, resentment, and morbidity of the general population al
 
 Relics of the Ancient History: Human habitation on Solomon predates the Angevin Crusade that founded the Calixis Sector. The planet’s current name is believed to be attributed to the Rogue Trader Solomon Haarlock, who some sources accredit with using the world as a base of operations during his explorations of the sector in late M36. The pre-Imperial human habitation of the planet is often thought to have attributed to certain anomalies of culture and technology evident on Solomon and not present on other worlds in the sector, and consequently the cause of occasional finds of previously unknown archeaotech on the planet [See Section 789/w: Void Abacus].
 
-229
-
 <!-- page 231 -->
 
 ## Player Handout IV: Erasmus Haarlock
@@ -5480,17 +5046,11 @@ ogue Traders are all but unique in Imperial culture in that they are given licen
 
 The Haarlock warrant goes further, charging the Haarlocks to ”Bring the truth of the God-Emperor of Mankind and punish the foes of man in the darkness beyond.” It authorizes the raising and maintenance of a private fleet and army, going so far as to grant (with certain caveats) title to request arms, vessels, and support from the ”Emperor’s Servants.” In Imperial terms, this degree of power in the hands of a single individual is staggeringly rare. The value of the Haarlock warrant is almost incalculable, and many would do any deed to possess it. Much of the four millennia history of the Haarlock line is lost, and what does remain shows a repeated wax and wane of their power as they fade in and out of Imperial history. Recently, however, Albrach Haarlock was slain at the Battle of Bitter Reach, casting his bloodline into conflict. During this, an unusual scion rose to prominence. A nephew of Albrach Haarlock by his long-dead sister, Erasmus is recorded in the Abulon Chronicles as being without ambition, remarkable only for a sharp wit and a valuable talent for the mysteries of technoarcana and xeno-lore. He was granted the captaincy of a scout frigate, The Spear of Destiny. During the conflict, Erasmus was lured into a trap by Mathias Haarlock, an outcast family member who turned to the Ruinous Powers for aid. Assailed by warp fiends, Erasmus was terribly injured in the attack and lost his beloved wife and daughter. Certain sources believe this incident drove Erasmus insane. Ten standard years passed before Erasmus appeared again, and he had become a changed man, gaunt and terrible, possessing dire weapons and incomprehensible knowledge. In less than three years, Erasmus Haarlock succeeded in hunting down and systematically destroying every rival claimant to the Haarlock Warrant. Familiy members, allies, contacts, and anyone that stood between him and his vengeance were all considered forfeit by Erasmus. With his rivals destroyed, Erasmus was declared the Haarlock by a convocation of Imperial authorities from Solomon, Scintilla, and Ophelia VII. In the year 703.M41, Erasmus vanished without a trace.
 
-230
-
 <!-- page 232 -->
 
 ## GM Aid I: Map of the Reading Room
 
-231
-
 <!-- page 233 -->
-
-232
 
 ## GM Aid II: Map of the Crematorium
 
@@ -5518,8 +5078,6 @@ Known Motivations and Goals: Myrchella Sinderfell’s avarice, spite, narcissism
 
 ble. ke her unpredicta enough, but ma ations are simple Her motiv he strike next? Where will s -M.
 
-233
-
 <!-- page 235 -->
 
 Name: Lottie—(rumoured, surname unknown). Known Aliases: The Burning Princess.
@@ -5539,8 +5097,6 @@ A pyrokentic of extraordinary ability, she can transform herself seemingly witho
 Such is her threat that a specially equipped taskforce under the noted Witch Hunter Fhendahl was founded to trace and apprehend her. It successfully tracked her to an abandoned settlement on the ill-reputed world of Dusk, where she prevailed and everyone in Fhendahl’s mission burned. She is still at liberty, and her current whereabouts remain unknown.
 
 Known Motivations and Goals: This witch’s motivations remain as mysterious as her identity and true origins. After-action reports by traumatised survivors have claimed her as a dead-eyed marionette, seemingly uninterested in the horrors she inflicts, while others paint her as a laughing devil, filled with malice and sadistic glee. The truth remains unproven.
-
-234
 
 <!-- page 236 -->
 
@@ -5566,8 +5122,6 @@ Known Motivations and Goals: Coriolanus Vestra’s spite and zeal in persecuting
 
 +SS++ e sure. + ome, to b Loaths
 
-235
-
 <!-- page 237 -->
 
 Name: Ferran Ghast. Known Aliases: Numerous and unknown.
@@ -5588,8 +5142,6 @@ Seven years later, Ghast resurfaced on Solomon under a near perfect false identi
 
 Every Acolyte and Ordos vassal has a standing order to pursue Ferran Ghast to his death should any lead or clue to his whereabouts be discovered. Known Motivations and Goals: Ghast’s goals, beyond mayhem and murder, remain unclear. Current opinion is divided, the majority believe Ghast to be a genius madman who serves only his own petty spite, whilst a minority suspect that there is some other hidden agenda or other grand design at work.
 
-236
-
 <!-- page 238 -->
 
 #### Tricorn Inquisitorial Archive: Scintilla
@@ -5609,8 +5161,6 @@ The facts of Magos Vathek’s career before he was cast out from the Adeptus Mec
 In appearance, Vathek looks to be a heavily augmented tech-priest robed in tattered black, surrounded by a multitude of black-iron and brass mechadendrites fitted with surgical tools, callipers, and energy coils. He is known to have incorporated the forbidden technology of a Sarkossan wave generator into his own carapace and is believed to be no longer “alive” in any meaningful sense, but propelled by the power of his own dark technology. He has proven extremely difficult to slow or destroy with conventional weapons fire, and extreme measures are advised when confronting him.
 
 Known Motivations and Goals: Aside from his drive for dark scientific lore, he appears to have no known goals or plans. He also does not cooperate or serve others, fashioning only unliving servitors as his needs arise. Some theorise that Vathak’s true obsession is somehow discovering a means to restore biological life to this own decaying flesh.
-
-237
 
 <!-- page 239 -->
 
@@ -5635,8 +5185,6 @@ When these shocking crimes finally came to light, it proved too much for his inf
 Torn between his desire to remain hidden and a desire to continue his opulent lifestyle through black marketeering, deception, and murder, Tobias has managed to remain one step ahead of his many hunters over the years thanks to his quick wits, formidable intelligence, and a thoroughly nasty imagination. Now in his late nineties, his past is catching up with him—his obscenely fat bulk must be held up by a suspensor chair and he is rapidly reaching the limits of how long his wrecked constitution can be kept alive through implants and chem treatments.
 
 Known Motivations and Goals: Tobias Belasco’s only motivation is to continue his life of wickedness and feed his dread addictions. Rumours have reached the ears of the Inquisition that Tobias is searching for a more radical solution to his problems in the shape of a forbidden Halo Device.
-
-238
 
 ### < Horrible prospect, but possible line of investigation? -M.
 
@@ -5663,8 +5211,6 @@ Recently, the deaths of Inquisitors Chalan and Severon are thought to be the wor
 Recently at Lord Caidan’s express arrangement, a more esoteric investigation has been undertaken. Auguries and divinations by the most potent seers have revealed an empty and impenetrable void around events surrounding the suspected activities of the unknown heretic—as if the whole incident has been simply ripped from history, leaving a rent in the fabric of things in its place. This void has consequently added an even darker dimension to the investigation.
 
 Known Motivations and Goals: Unknown, but it seems the foundations of the Holy Ordos are the direct target.
-
-239
 
 <!-- page 241 -->
 

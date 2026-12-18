@@ -22,3 +22,7 @@ class: ["Basic"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- †† Neutron Blasters only function when wielded by a Vespid. (DW markofthexenos, p. 11)

@@ -25,7 +25,7 @@
       "Name": "Retribution",
       "Class": "Basic",
       "Range": "90m",
-      "RoF": "S–/–",
+      "RoF": "S/–/–",
       "Dam": "1d10+3 E",
       "Pen": "0",
       "Clip": "10",
@@ -35,7 +35,10 @@
       "Availability": "Very Rare"
      },
      "section": "Las Weapons",
-     "y": 95.5
+     "y": 95.5,
+     "corrected": {
+      "RoF": "S–/–"
+     }
     },
     {
      "cells": {
@@ -668,7 +671,7 @@
       "Clip": "60",
       "Rld": "6 Full",
       "Special": "Scatter, Tearing",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -685,7 +688,7 @@
       "Clip": "20",
       "Rld": "4 Full",
       "Special": "Reliable",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Unique"
      },
      "section": null,
@@ -702,7 +705,7 @@
       "Clip": "10",
       "Rld": "2 Full",
       "Special": "Reliable",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -719,7 +722,7 @@
       "Clip": "60",
       "Rld": "Full",
       "Special": "Reliable",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Unique"
      },
      "section": null,
@@ -753,7 +756,7 @@
       "Clip": "12",
       "Rld": "2 Full",
       "Special": "Reliable, Blast (4), Tearing",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -770,7 +773,7 @@
       "Clip": "200",
       "Rld": "3 Full",
       "Special": "Reliable",
-      "Wt": "25",
+      "Wt": "25 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -787,7 +790,7 @@
       "Clip": "1",
       "Rld": "Half",
       "Special": "Accurate, Tearing",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Unique"
      },
      "section": null,
@@ -804,7 +807,7 @@
       "Clip": "300",
       "Rld": "3 Full",
       "Special": "Toxic",
-      "Wt": "10",
+      "Wt": "10 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -821,7 +824,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "–",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -838,7 +841,7 @@
       "Clip": "–",
       "Rld": "–",
       "Special": "Recharge, Shocking, Toxic",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -855,7 +858,7 @@
       "Clip": "7",
       "Rld": "4 Full",
       "Special": "Inaccurate, Overheats, Unreliable, Unstable",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -872,7 +875,7 @@
       "Clip": "15",
       "Rld": "Full",
       "Special": "Reliable, Tearing",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -889,7 +892,7 @@
       "Clip": "6",
       "Rld": "Full",
       "Special": "Overheats",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -910,6 +913,7 @@
     457.6
    ],
    "y": 507.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 49.6,
     "x1": 610.3,

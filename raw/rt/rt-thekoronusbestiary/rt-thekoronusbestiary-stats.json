@@ -14,9 +14,10 @@
  "dup_dropped": 22,
  "rotated_dropped": 0,
  "table_dropped": 0,
+ "running_dropped": 0,
  "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0,
- "seconds": 33.8,
+ "seconds": 35.7,
  "error": null
 }

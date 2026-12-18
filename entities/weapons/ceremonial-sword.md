@@ -24,3 +24,8 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- ††† See Page 170 for description (DW Game Master's Kit, p. 34)
+- ††† For additional weapons beyond standard issue (DW Living Errata v1-1, p. 11)

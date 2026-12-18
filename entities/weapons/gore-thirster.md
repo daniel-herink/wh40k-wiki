@@ -24,3 +24,7 @@ class: ["Melee"]
 Gore Thirster is a monstrous cleaver of dark metal whose pitted and stained surface sweats beads of blood. Within Gore Thirster’s crudely forged metal is bound a daemon of rage and slaughter whose hunger for blood is without limit. Those who wield this tool of atrocity find their senses overlaid with the red rage of the thing bound within. Those who would master Gore Thirster must overcome a fearsome will focused upon murder and destruction.
 
 _Source: DH1 The Radical's Handbook, p. 181_
+
+## Table notes
+
+- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

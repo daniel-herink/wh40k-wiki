@@ -49,8 +49,6 @@ Licensing and Development Coordinators
 
 Deb Freytag and Amanda Greenhart
 
-2
-
 ## CREDITS
 
 Executive Game Designer
@@ -95,8 +93,6 @@ For The Greater Good
 
 #### Tau Armoury
 
-3
-
 <!-- page 4 -->
 
 ## For The Greater Good
@@ -114,8 +110,6 @@ A relatively recent addition to the galactic tapestry, the Tau have only just be
 In their distant past, the Tau were divided into rival clans that had descended into an unending war that threatened to consume the planet. The seemingly miraculous appearance of the Ethereal caste, bringing with them the concept of the Tau’va, finally ended the generational feuds and united all Tau under a common cause. Rather than intermingling the clans, the Ethereal instead chose to keep them separate and assign each to tasks that utilised their strengths. The fierce and physically strong plainswalkers became the Fire caste, warriors for the growing empire. The sturdy valley dwellers excelled at building and innovation, and became the Earth caste. The winged mountain people used their superior mobility as messengers and eventually pilots, and received the name Air caste. The final group, gifted with great verbal skills, lent themselves to positions of business, bureaucracy, and diplomacy, earning the title of the Water caste. And ever did the Ethereal class remain in positions of authority, dispensing wisdom and guidance and ensuring all strove towards universal prosperity.
 
 The tenet of finding the best use for a given group’s skills and talents burned strong as the Tau developed the ability to reach the stars, and in their travels met other races and worlds
-
-4
 
 #### What is the Tau Character Guide?
 
@@ -155,8 +149,6 @@ The Second Sphere Expansion’s beginning was heralded by extraordinary advances
 
 The end of the Second Sphere Expansion marks perhaps the most tumultuous time in the empire’s history. After crossing the Damocles Gulf, the Tau came into contact with the Imperium of Man for the first time. Their gentle encroachment into Imperial space was met with the fierce and militaristic response typical of humanity, and the Tau experienced warfare on a scale and brutality unlike any they had previously encountered. Forced into a major retreat for the first time in the history of the Spheres of Expansion, the Fire caste was forced to reconsider its tactical strategies and adapt to this new foe. A plan developed by Ethereal Aun’Va and executed by Commander Farsight enabled the Tau to quickly retake their lost worlds. Victory was all but complete until two major setbacks: Farsight’s sudden and unexplained disappearance into what would be named the Farsight Enclave, and an immense Waaagh! by Ork forces crashing into Tau space.
 
-5
-
 <!-- page 6 -->
 
 The dynamic Commander Shadowsun quickly filled the void left vacant by Farsight, and repelled the fiendish Orks. Bolstered by the victory and new advances in technology, Aun’Va announced the beginning of the Third Sphere Expansion, aiming far further and wider than either of the previous endeavours. Armed with both tactical insight into the Imperium and armed with the latest and greatest in Tau weaponry, Shadowsun rapidly smashed through every defence the Imperium was able to throw at her. With multiple former Imperial worlds now under Tau control, the ponderous machine that is the Imperium has yet to react, but thus far the Tau see little reason to expect anything less than the extraordinary success they have enjoyed in their previous expansions.
@@ -188,8 +180,6 @@ The Tau are not affected by the presence of the Warp in the same way as humans a
 #### Tau and Insanity
 
 Like most sentient species, Tau can become increasingly unhinged due to the psychological traumas inherent in living in the 41st Millennium. Tau Explorers suffer Insanity Points as normal. The GM should carefully consider the specific applications and manifestations of various disorders on Tau characters, and modify them as necessary. A Tau mind works differently than that of a human, and a Tau’s cultural values are extremely far-removed from those held by most human Explorers.
-
-6
 
 <!-- page 7 -->
 
@@ -241,8 +231,6 @@ A Tau Explorer who chooses this Classified Competence may make the Expose Weakne
 
 Type: Full Action Subtypes: Attack, Concentration, Ranged The Explorer makes a Challenging (+0) Ballistic Skill Test. If he succeeds, he chooses a Hit Location on his target (e.g. Head, Body, Left Arm, Right Arm, Left Leg, or Right Leg). Each allied Tau character who attacks the target may skip the Determine Hit Location Step of the attack and hit the declared Hit Location instead. Attacks against the target’s Declared Hit Location gain +2 to Penetration, and an additional +1 to Penetration for each Degree of Success the Precise Hunter scored on his Ballistic Skill Test.
 
-7
-
 <!-- page 8 -->
 
 #### Windstrider
@@ -278,8 +266,6 @@ feared. Characters who prove themselves worthy in this way should be allowed to 
 #### Honour Guard
 
 Such is the renown and importance of the Tau Explorer that a permanent bodyguard has been issued to continually stand by his side. The Explorer gains an honour guard of one or possibly more Fire Warriors who follow his every command, even to the death. If they are killed or otherwise lost, they are replaced at an appropriate moment as determined by the GM. Movement: 2/4/6/12 Wounds: 13 Armour: Tau combat armour (6 All) Total TB: 3 Skills: Awareness (Per), Command (Fel), Common Lore (Tau Empire) (Int), Dodge (Ag), Medicae (Int), Scholastic Lore (Tau War Doctrine) (Int) +10 Talents: Bonding Ritual, Combat Formation, Fire Caste Weapon Training, Greater than the Sum, Supporting Fire Traits: For the Greater Good! Weapons: Pulse rifle (Basic; 150m; S/2/4; 2d10+3 E; Pen 4; Clip 36; Reload Half; Gyro-Stabilised) or pulse carbine (Basic; 60m; S/–/3; 2d10+2 E; Pen 4; Clip: 24; Reload Half; Gyro-stabilised) or rail rifle (Basic; 150m; S/–/–; 2d10+3 I; Pen 4; Clip 12; Reload Full; Felling; Proven [3]) Equipment: 2 reloads for primary weapon, micro-bead, 2 Tau photon grenades
-
-8
 
 <!-- page 9 -->
 
@@ -337,8 +323,6 @@ A Tau Explorer with this Talent is skilled at acting as the bait in this tactic,
 
 Type: Full Action Subtype: Movement, Fellowship The Explorer makes a Challenging (+0) Fellowship Test. If he succeeds, one enemy within 30 metres gains a +10 bonus to Weapon Skill and Ballistic Skill Tests to strike the Explorer and suffers a –30 penalty Weapon Skill and Ballistic Skill Tests for attacks made against the Explorer’s allies. For every Degree of Success he scores on the Test, he can affect one additional foe within range this way.
 
-9
-
 <!-- page 10 -->
 
 #### Disciple of Mont’ka
@@ -380,8 +364,6 @@ a minimum of 1 round), a Seeker missile strikes the
 target dealing 3d10+5 Explosive damage with a
 
 Penetration of 10.
-
-10
 
 #### Furious Fusillade
 
@@ -471,8 +453,6 @@ Prerequisites: Ballistic Skill 45, Furious Fusillade, Command +20 A wise Tau com
 
 An Explorer with this Talent may spend a Fate Point and make a Challenging (+0) Ballistic Skill Test as a Full Action. If he succeeds, he chooses a single target within range; that target is Marked for one round, plus one additional Round for every Degree of Success he scored on the Test. As long as the target is Marked, allied Tau characters who hit it with ranged attacks may roll twice for Damage, taking the higher result.
 
-11
-
 <!-- page 12 -->
 
 ## Fire Warrior
@@ -500,8 +480,6 @@ employ Fire caste pilots, air and
 space superiority comes from
 
 allies in the Air caste.
-
-12
 
 #### Starting Skills, Talents, Traits, and Gear
 
@@ -549,8 +527,6 @@ a Fire Warrior. He will seek to tactically analyse a situation rather than charg
 
 Advance Cost Type Prerequisites Awareness 100 Skill Ciphers 100 Skill Common Lore (War) 100 Skill Literacy +10 100 Skill Literacy Scholastic Lore (Tau Empire) 100 Skill Speak Language (Kroot) 100 Skill Speak Language (Low Gothic) 100 Skill Charm 200 Skill Command 200 Skill Concealment 200 Skill Drive (Skimmer) 200 Skill Logic +10 200 Skill Logic Medicae 200 Skill Navigate (Surface) 200 Skill Silent Move 200 Skill Tech-Use +10 300 Skill Tech-Use New Allies 300 Talent Fel 30 Nerves of Steel 300 Talent Sprint 300 Talent Ambidextrous 500 Talent Melee Weapon Training (Primitive) 500 Talent Bonding Ritual 500 Talent WP 35
 
-13
-
 <!-- page 14 -->
 
 Rank 2 Fire Warrior Advances
@@ -565,8 +541,6 @@ Advance Cost Type Prerequisites Common Lore (War) +10 100 Skill Common Lore (War
 
 Scholastic Lore (Tau Empire), Master of Technology 500 Talent Common Lore (War) Polyglot 500 Talent Int 30, Fel 30 Two-Weapon Wielder 500 Talent WS 35 or BS 35, Ag 35
 
-14
-
 <!-- page 15 -->
 
 Rank 4 Fire Warrior Advances
@@ -578,8 +552,6 @@ Rank 5 Fire Warrior Advances
 Advance Cost Type Prerequisites Catfall 100 Talent Ag 30 Leap Up 100 Talent Ag 30 Charm +20 200 Skill Charm +10 Concealment +10 200 Skill Concealment Silent Move +20 200 Skill Silent Move +10 Survival +10 200 Skill Survival Swim +10 200 Skill Swim Demolition +10 300 Skill Demolition Dodge +20 300 Skill Dodge +10 Intimidate +10 300 Skill Intimidate Medicae +20 300 Skill Medicae +10 Pilot (Flyers) +20 300 Skill Pilot (Flyers) +10 Shadowing 300 Skill Die Hard 300 Talent Rapid Reaction 300 Talent Ag 40 Sharpshooter 300 Talent BS 40, Deadeye Shot Technical Knock 400 Talent Int 30 Disciple of Kauyon 500 Talent Bonding Ritual Dual Shot 500 Talent Ag 40, Two-Weapon Wielder Exemplar of the Selfless Cause 500 Talent Bonding Ritual, Command +10 Exotic Weapons Training (Choose 500 Talent One)
 
 Talented (Drive) 500 Talent Takedown 750 Talent
-
-15
 
 <!-- page 16 -->
 
@@ -593,15 +565,11 @@ Rank 7 Fire Warrior Advances
 
 Advance Cost Type Prerequisites Climb +10 200 Skill Climb Survival +20 200 Skill Survival +10 Swim +20 200 Skill Swim +10 Tracking +20 200 Skill Tracking +10 Interrogation +10 300 Skill Interrogation Intimidate +20 300 Skill Intimidate +10 Security +10 300 Skill Security Shadowing +10 300 Skill Shadowing Gunslinger 300 Talent BS 40, Two-Weapon Wielder Iron Discipline 300 Talent WP 30, Command Total Recall 300 Talent Int 30 Concealment +20 500 Skill Concealment +10 Demolition +20 500 Skill Demolition +10 Exotic Weapons Training (Choose One) 500 Talent Hotshot Pilot 500 Talent Ag 40, Pilot (Any One) Independent Targeting 500 Talent BS 40 Master Orator 500 Talent Fel 30 Precise Blow 500 Talent WS 40, Sure Strike Step Aside 500 Talent Ag 40, Dodge Talented (Command) 500 Talent Disciple of Mont’ka 750 Talent Ag 40, Silent Move +10 Technology Triumphant 1000 Talent Scholastic Lore (Tau Empire) +10, Tech-Use +20,
 
-16
-
 <!-- page 17 -->
 
 Rank 8 Fire Warrior Advances
 
 Advance Cost Type Prerequisites Climb +20 200 Skill Climb +10 Interrogation +20 300 Skill Interrogation +10 Security +20 300 Skill Security +10 Shadowing +20 300 Skill Shadowing +10 Swift Attack 400 Talent WS 35 Exotic Weapons Training (Choose One) x2 500 Talent Into the Jaws of Hell 500 Talent Iron Discipline Master & Commander 500 Talent Int 35, Fel 35 Master Chirurgeon 500 Talent Medicae +10 Sound Constitution 500 Talent Talented (Any One) 500 Talent Wall of Steel 500 Talent WS 40, Parry Greater than the Sum 750 Talent Fel 45 , New Allies Last Man Standing 750 Talent Nerves of Steel Through Unity, Devastation 1000 Talent BS 45, Furious Fusillade, Command +20
-
-17
 
 <!-- page 18 -->
 
@@ -624,8 +592,6 @@ Alternate Career Ranks might look very appealing, and not just because they repr
 Each Alternate Career Rank has several Prerequisites that an Explorer must meet before selecting it. Many of these Prerequisites are Talents, Skills, or Characteristic thresholds, and an Explorer must fulfil all of the listed Prerequisites for an Alternate Career Rank before selecting it.
 
 In addition, some Alternate Career Ranks are only available to Explorers from certain Careers—the Drone Controller Alternate Career Rank is available only to Rogue Traders, Explorators, Missionaries, Seneschals, and Void-Masters. Other Alternate Career Ranks have various restrictions in this regard; the Battlesuit Pilot Alternate Career Rank is not available to any Explorer who is a psyker (such as an Astropath Transcendent), but any other Explorer
-
-18
 
 can select it provided that he meets the other Prerequisites. Lastly, each Alternate Career Rank has a set of Ranks at which it can be selected. Typically, this is a minimum Rank within a Career Path that the Alternate Career Rank can replace (such as Rank 3 or higher).
 
@@ -653,8 +619,6 @@ Advancing to a character’s next Rank is done normally once the character has a
 
 After a particularly hard-won battle against the Rak’Gol, Bah’tho the Battlesuit Pilot has realised his calling as a battlefield commander. As such, he wishes to purchase the Air of Authority Talent that would have been available from Fire Warrior Rank 3. To this end, his GM allows him to take the Advance, but only as long as Bah’tho spends time pursuing such a role among the armsmen of his home vessel. He must then pay 600 xp to purchase the Talent instead of 300 xp, twice the base cost, as recommended under the rules for purchasing Elite Advances.
 
-19
-
 <!-- page 20 -->
 
 ## Pathfinder
@@ -668,8 +632,6 @@ hough the Tau Empire relies on technology for many battlefield tasks, including 
 Members of the Fire caste chosen for this advance battlefield role are usually adept at the art of stealth, able to use the environment to their advantage and move between enemy patrols without attracting attention. This can be to gather intelligence, or to place and activate homing beacons, positional relays, or other equipment that helps their force to gain a crucial edge when the battle begins in earnest. Once the shots begin to fly, Pathfinders are frequently tasked with suppressing or identifying specific enemy forces for obliteration by Crisis Teams or Broadsides, or eliminating infantry targets with their pulse carbines. Some Pathfinders are entrusted with the newly developed ion rifle instead, a deadly but unstable weapon that gives Pathfinder teams the ability to bring down heavier foes, including armoured infantry and light vehicles. Though operating this weapon can be extremely dangerous, it is a risk most Pathfinders are happy to take in the name of the Greater Good. Such is the way of the guiding philosophy of the Tau Empire, and thus the way of its Pathfinders.
 
 Often, Pathfinders are used as the bait in the Tau philosophy of war, drawing the enemies of the Tau Empire out of position so that others can strike them down. This dangerous role epitomises the philosophy of the Greater Good, risking one life to safeguard many lives. Pathfinder teams have notoriously high attrition rates, for should they be discovered infiltrating into enemy territory, they are usually cut off from the bulk of their cadre. Their light arms and armour, though ideal for their stealth role, offer them far less protection than the combat armour and heavier weapons of a group of Fire
-
-20
 
 Warriors. Deep behind enemy lines, Pathfinders can expect little direct support from the rest of their cadre, and any error can be fatal for the entire group. A team’s coordination must be perfect, and the skills if each member sharp. As such, many Pathfinders are selfless almost to a fault, gladly willing to lay down their lives so that their comrades can step over their fallen corpses to victory.
 
@@ -699,8 +661,6 @@ Prerequisites: Agility 45, Hard Target Pathfinders are skilled at creating openi
 
 Whenever this Explorer succeeds on a Dodge or Parry Test to avoid an attack made by an enemy within 20 metres, his allies gain a +20 bonus to Weapon Skill and Ballistic Skill Tests made against that foe until the beginning of this Explorer’s next Turn.
 
-21
-
 <!-- page 22 -->
 
 ## Drone Handler
@@ -716,8 +676,6 @@ Some members of the Fire caste with a particular aptitude for technology are ass
 Battlesuit pilots also sometimes use drones for support, controlling the roving machines from within their armoured suits and using gun drones to bolster their already considerable firepower. Others are assigned shield drones, which project powerful energy fields that protect the pilot from the worst oncoming fire. Thanks to their anti-gravitic motors and jet-thrusters, drones can easily match the pace of a warrior wearing a battlesuit. This impressive mobility makes drones ideal support units for fast-moving XV8 Crisis Teams and XV9 Hazard Teams. Some Tau pilots have even been known to take command of entire squads of drones, leading droves of the flitting, saucer-shaped machines personally from within their battlesuits.
 
 In addition to the most common types of drone seen on the battlefield, the Earth caste has crafted numerous experimental offshoots, from the command-link drone that accompanies Commander Shadowsun to the terrain-altering grav-inhibitor
-
-22
 
 drone used by some Pathfinder teams. These purpose-built drones allow the Tau Empire to explore new configurations and technologies, and the Earth caste’s innovative engineers are constantly developing new prototypes to test in the furnace of war. The warriors tasked with managing these and other drones are a critical part of the Tau doctrine of war, and must learn to direct their AI charges with the utmost precision. Required Careers: Tau Fire Warrior Alternate Rank: Rank 3 or higher (10,000 xp) Requirements: Int 40, Tech-Use +10 Other Requirements: To become a Drone Handler, a member of the Fire caste must display an aptitude for technology and undergo the proper training to guide and coordinate the actions of one or more drones on the battlefield.
 
@@ -736,8 +694,6 @@ Once per Round, as a Half Action or Reaction, this Explorer may have one Drone u
 Prerequisites: Intelligence 45, Trade (Technomat) A truly skilful Drone Controller can direct his charges with such finesse and keen perception that they appear to act on their own, reacting to their own battlefield conditions and circumstances, yet with a unity of purpose that transcends squads of even the most seasoned veterans.
 
 Whenever this Explorer takes an Action that gives directions to one or more of his drones, he may have it affect a number of drones up to his Intelligence Bonus instead.
-
-23
 
 <!-- page 24 -->
 
@@ -758,8 +714,6 @@ The secondary numerical designation, such as the “5” within the XV15 and XV2
 Finally, some suits of armour seem to possess a tertiary numerical designation, reflecting that the machine is a particularly purpose-driven variant of a common pattern. For instance, the XV8-05 “Enforcer” Crisis Suit piloted by Sub- Commander Nightfire is larger than the standard XV8, likely to denote the Sub-Commander’s rank and status.
 
 Incomprehensibly, they show a strong preference toward more recently produced armour. Even stranger, their poor equivalent to Enginseers speak often of future “innovations” to “improve” upon the existing templates rather than properly venerating the ancient machines that served them in aeons past. I cannot see how such foolish actions could lead to anything less than the total and utter ruin of their species, but it is not my place to question the Lord-Captain’s choice of allies...
-
-32
 
 <!-- page 25 -->
 
@@ -786,8 +740,6 @@ assigned to the
 sort of battlesuit
 
 with which
-
-24
 
 they can best serve the Greater Good, and then modifications are made to the base chassis to help them perform their tasks. As a pilot grows in prestige and honour, however, he is often granted more advanced wargear to help him achieve even more incredible deeds in the name of the Greater Good. Should a battlesuit pilot be assigned to his Commander’s saz’nami, or bodyguard complement, he is likely a veteran of many battles, extremely experienced in the way of mobile warfare, and equipped with a set of wargear perfectly suited to support his preferred style of combat.
 
@@ -823,8 +775,6 @@ Prerequisites: Agility 45, Talented (Pilot) The greatest Tau battlesuit pilots c
 
 This Explorer may use his Pilot (Personal) Skill in place of his Acrobatics, Dodge, and Parry Skills for any Test he is called upon to make while piloting a battlesuit.
 
-25
-
 <!-- page 27 -->
 
 ## Tau Armoury
@@ -854,8 +804,6 @@ To activate a drone controller, a character must make a Challenging (+0) Tech-Us
 to the user until he stops using it; if given to another user,
 
 however, the new user must recalibrate the device.
-
-26
 
 #### Availability
 
@@ -941,8 +889,6 @@ Recon amrour is a lighter version of the combat armour. The reduced weight dimin
 
 A character wearing Tau recon armour gains a +10 bonus to Concealment and Silent Move Tests.
 
-27
-
 <!-- page 29 -->
 
 ## TAU WEAPONS
@@ -985,15 +931,13 @@ Tau Photon Grenade Thrown SBx3m S/–/– – – – – Blast (12) 0.5 Rare
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ion Rifle | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 | Near Unique |
-| Kroot Hunting Rifle | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 | Extremely Rare |
-| Longshot Pulse Rifle | Basic | 200m | S/2/– | 2d10+3 E | 4 | 12 | 2 Full | Accurate, Tearing | 8 | Near Unique |
-| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 | Very Rare |
-| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 | Very Rare |
-| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 | Very Rare |
-| Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 | Near Unique |
-
-28
+| Ion Rifle | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 kg | Near Unique |
+| Kroot Hunting Rifle | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 kg | Extremely Rare |
+| Longshot Pulse Rifle | Basic | 200m | S/2/– | 2d10+3 E | 4 | 12 | 2 Full | Accurate, Tearing | 8 kg | Near Unique |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
+| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
 
 <!-- page 30 -->
 
@@ -1029,8 +973,6 @@ Drones possess only a simple programmed response system and, although capable of
 
 Movement: 6/12/18/36 Wounds: 12 Armour: Machine (4 all) Total TB: 4 Skills: Awareness (Per), Dodge (Ag) +10 Talents: Exotic Weapon Training (Tau), Fearless, Guardian Traits: Dark Sight, Hoverer (6), Machine (4), Size (Scrawny) Weapons: Twin-linked pulse carbine (Basic; 60m; S/–/3; 2d0+2 E; Pen 4; Clip 24; Reload Full; Gyro-Stabilised, Twin-linked) or longshot pulse rifle (Basic; 200m; S/2/–; 2d10+3 E; Pen 4; Clip 12; Reload 2 Full; Accurate, Tearing) Gear: If the drone is not equipped with a weapon, it may instead carry a markerlight or a shield generator. Programmed Intelligence: A drone operating outside the range of a friendly drone controller (50 metres) can only perform one Half Action on each of its Turns and cannot make Reactions.
 
-29
-
 <!-- page 31 -->
 
 ## Tau Battlesuits
@@ -1042,8 +984,6 @@ Movement: 6/12/18/36 Wounds: 12 Armour: Machine (4 all) Total TB: 4 Skills: Awar
 he Tau philosophy of warfare might revolve around ancient, timeless principles, but its practice is firmly rooted in recent innovations. The most striking and iconic of these creations is the battlesuit, and it is these humanoid machines that levels the battlefield between the Tau and the other species of the brutal 41st Millennium. The Tau might lack the brute force of the Orks, the grace of the Eldar, or humanity’s savage tendency towards the overzealous application of power, but a battlesuit can allow a single warrior to compensate for these disadvantages and overcome physically superior foes through the power of technological innovation.
 
 The Tau first began developing battlesuit technology during the First Sphere Expansion. The first generations of battlesuits, the T-series, saw use during this period of explosive growth of the Tau Empire. Though lumbering and inefficient when compared to their descendants, the T-series allowed the Fire caste to engage foes otherwise beyond their abilities—and also gave the Earth caste a critical opportunity to pioneer and field test many technologies that would be crucial to the development of later models.
-
-30
 
 #### Hard Points
 
@@ -1103,8 +1043,6 @@ The shot strikes the fuel core, destabilising it and causing it to overload cata
 
 100 or higher
 
-31
-
 <!-- page 33 -->
 
 #### Enhanced Motive Systems
@@ -1161,8 +1099,6 @@ Similar in construction and use to the counterfire defence system, the early war
 
 Once per Encounter, an Explorer using a battlesuit with this Support System may make an Overwatch Action as a Reaction.
 
-33
-
 <!-- page 34 -->
 
 #### Positional Relay System
@@ -1190,8 +1126,6 @@ An Explorer using a battlesuit equipped with this Support System gains a Force F
 When a character wearing an active Force Field is hit by an attack, roll 1d100. If the result is lower than or equal to the field’s Protection Rating, the attack is nullified and has no effect on the protected character. Fields can also Overload. Compare the 1d100 roll to deflect the attack to Table 1–6: Field Craftsmanship. If the result is lower than or equal to the listed number, the field Overloads—it deflects the hit, but then ceases to function until it is recharged or repaired (which requires a successful Very Hard (–30) Tech-Use Test, the use of the Luminen Charge Talent, or another appropriate action). Table 1–6: Field Craftsmanship
 
 Field Craftsmanship Overload Roll Poor 01–20 Common 01–10 Good 01–05 Best 1
-
-34
 
 #### Target Lock System
 
@@ -1237,8 +1171,6 @@ Like the command and control node, the multi-spectrum sensor suite is a set of s
 
 An Explorer using a battlesuit with a multi-spectrum sensor suite may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he and each ally within 20 metres ignore a number of APs of Cover until the beginning of the Explorer’s next Turn. This number is equal to his Perception Bonus, plus 1 per Degree of Success he scored on the Test.
 
-35
-
 <!-- page 36 -->
 
 Table 1–7: Tau Battlesuit Weapons Systems
@@ -1247,29 +1179,27 @@ Table 1–7: Tau Battlesuit Weapons Systems
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Airbursting Fragmentation Projector | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 | Near Unique |
-| Burst Cannon | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full |  | 15 | Very Rare |
-| Heavy Burst Cannon | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 | Very Rare |
-| Cyclic Ion Blaster | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 | Near Unique |
-| Phased Ion Gun | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 | Near Unique |
-| Ion Accelerator | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 | Near Unique |
-| Fusion Blaster | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full |  | 7.5 | Very Rare |
-| Fusion Cascade | Heavy | 16m | –/3/6 | 1d10+12 E | 12 | 16 | 2 Full |  | 20 | Near Unique |
-| Fusion Blade | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 | Unique |
-| High Yield Missile Pod | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 | Near Unique |
-| Missile Pod | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 | Extremely Rare |
-| Plasma Rifle | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full |  | 15 | Extremely Rare |
-| Heavy Rail Rifle | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing | 60 | Near Unique |
-| Onager Gauntlet | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 | Unique |
-| Smart Missile System | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full |  | 30 | Very Rare |
+| Airbursting Fragmentation Projector | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
+| Burst Cannon | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full |  | 15 kg | Very Rare |
+| Heavy Burst Cannon | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 kg | Very Rare |
+| Cyclic Ion Blaster | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 kg | Near Unique |
+| Phased Ion Gun | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
+| Ion Accelerator | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
+| Fusion Blaster | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full |  | 7.5 kg | Very Rare |
+| Fusion Cascade | Heavy | 16m | –/3/6 | 1d10+12 E | 12 | 16 | 2 Full |  | 20 kg | Near Unique |
+| Fusion Blade | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
+| High Yield Missile Pod | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 kg | Near Unique |
+| Missile Pod | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
+| Plasma Rifle | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full |  | 15 kg | Extremely Rare |
+| Heavy Rail Rifle | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing | 60 kg | Near Unique |
+| Onager Gauntlet | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 kg | Unique |
+| Smart Missile System | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full |  | 30 kg | Very Rare |
 
 #### Neuroweb System Jammer
 
 The Tau understand the power of a technological advantage as well as any force in the galaxy. The Earth caste labours not only to create new technological wonders for the Tau Empire, but also to use this superiority to widen the gap over their foes. To this end, the neuroweb system jammer is a prototype device capable of shorting out enemy weapons and machinery with a complex jamming field, denying enemies a chance to even fire before they are cut down.
 
 An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–10) Tech-Use Test as a Half Action. If he succeeds, one powered device within 15 metres overloads and fails, plus one additional device per Degree of Success he scored on the Test. If that device is a weapon, it gains the Overheats Quality instead.
-
-36
 
 #### Repulsor Impact Field
 
@@ -1325,8 +1255,6 @@ very dangerous. Capable of rapid fire, they can shred infantry
 
 transports, skimmers, and other light vehicles with ease.
 
-37
-
 <!-- page 38 -->
 
 #### High-Yield Missile Pod
@@ -1354,8 +1282,6 @@ Test with a Fusion Blade with a number of Degrees of
 Failure greater than his Weapon Skill Bonus, it ceases
 
 to function and cannot be used until repaired.
-
-38
 
 #### Fusion Cascade
 
@@ -1403,8 +1329,6 @@ Stealth battlesuits are equipped with integral stealth field generators that gra
 
 An Explorer wearing an XV25 Stealth battlesuit suffers no penalty to Concealment Tests from his Size Trait. Additionally, he scores an additional two Degree of Success on successful Concealment, Dodge, Shadowing, and Stealth Tests thanks to the armour’s chameleonic properties.
 
-39
-
 <!-- page 40 -->
 
 ## XV8 CRISIS BATTLESUIT
@@ -1425,8 +1349,6 @@ These knee-mounted defensive weapons discharge bursts of light that dazzle the p
 
 As a Half Action or Reaction, the pilot of an XV9 Hazard Battlesuit may make a Routine (+20) Ballistic Skill Test to use the photon casters to blind his foes. If he succeeds, the battlesuit fires a charge that explodes with the effects of a Tau photon grenade (see page 27), centred on itself.
 
-40
-
 <!-- page 41 -->
 
 ## XV8–05 “ENFORCER” CRISIS BATTLESUIT
@@ -1439,8 +1361,6 @@ Yet another variant of the redoubtable XV8 Crisis Battlesuit, the XV8–05 “En
 
 An incredibly rare variant of the XV8 Crisis Suit, the XV8–02 “Iridium” Crisis Suit is shielded with a prototype iridium alloy that grants it unparalleled protection. These suits are often given to particularly valuable leaders, to prevent attempts at assassination by the enemy. Armour Points: 15 All Hard Points: 3 Size: Enormous Strength: 55 Primary Systems: Blacksun filters, enhanced motive systems, environmental seal, jet pack, multi-tracker Recommended Loadout: Twin-linked fusion blaster or twin-linked plasma rifle, burst cannon or flamer, shield generator or stimulant injectors Availability: Unique
 
-41
-
 <!-- page 42 -->
 
 ## XV88 BROADSIDE BATTLESUIT
@@ -1450,8 +1370,6 @@ Built to mount massive weapons such as the heavy rail rifle and high-yield missi
 ## XV104 RIPTIDE
 
 The largest and most recently deployed battlesuit in use by the Tau Empire, the XV104 Riptide made its shocking debut at Mu’gulath Bay during the Third Sphere Expansion. There, twelve of these massive prototypes were sent against an Imperial fortress world by Commander Shadowsun, who used their overwhelming power to carry the day against superior numbers and an entrenched position. Thanks to its experimental and sometimes unpredictable Nova reactor, the XV104 is capable of overcharging most of its main systems, from its brutal weapons to its shield generator to its engines. Though using the nova reactor can be dangerous to the pilot, it can often give the warrior within the edge needed to carry the day in the name of the Greater Good. Armour Points: 14 All Hard Points: 3 Size: Massive Strength: 80 Primary Systems: Blacksun filters, enhanced motive systems, environmental seal, jet pack, multi-tracker Recommended Loadout: Heavy burst cannon or ion accelerator, twin-linked smart missile system or twin-linked plasma rifle or twin-linked fusion blaster, shield generator Availability: Unique
-
-42
 
 <!-- page 43 -->
 
@@ -1466,8 +1384,6 @@ Each XV104 Riptide contains a dangerous and experimental drive called a nova rea
 Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may overload the nova reactor and make a Difficult (–10) Tech-Use Test. If he fails the Test, he suffers 1 Damage ignoring Armour and Toughness Bonus as the reactor violently overheats, plus 1 additional Damage per Degree of Failure he scored on the Test. If he succeeds, the Explorer applies one of the following benefits to the Riptide until the end of his next Turn:
 
 • The Riptide gains a Force Field with a Protection Rating of 10, plus 10 per Degree of Success the Explorer scored on the Test (to a maximum of 95). This Field does not Overload. • One of the Riptide’s weapons gains the Storm Quality. • One of the Riptide’s weapons gains the Overcharge (5) Quality or increases its Overcharge Quality’s value by 5. • The Riptide increases the value of its Flyer Trait by 1, plus 1 per Degree of Success the Explorer scored on the Test.
-
-43
 
 <!-- page 44 -->
 

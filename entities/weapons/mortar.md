@@ -24,7 +24,3 @@ class: ["Heavy"]
 While relatively simple in construction, this weapon provides a medium-range attack capability, particularly against targets behind cover or out of sight, as it fires its explosive rounds in a high, indirect arc. Mortar shells explode with a strong blast effect and also suppress enemy fire as the targets are forced to dive for protective cover. Many are operated in teams, with one manning the weapon whilst the other acts as a spotter to provide targeting information and often communicating the data via voxlink.
 
 _Source: OW Core Rulebook, p. 183_
-
-## Table notes
-
-- †The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used. (OW Core Rulebook, p. 176)

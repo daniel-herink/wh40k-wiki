@@ -41,8 +41,6 @@ BlackVolta Studio, Matt Bradbury, Victor Corbella, Wayne England, Zach Graves, D
 
 Art Direction Zoë Robinson
 
-2
-
 ## Credits
 
 Production Manager Gabe Laulunen
@@ -89,8 +87,6 @@ Calligos Winterscale ..........................................................1
 
 The Setting .........................................................................118 GM’s Brief ...........................................................................118 Egaria Omega .....................................................................121 Part 1: Secrets of Egaria ....................................................122 Part 2: Into the Maze ........................................................132 Part 3: At the Heart of the Maze .....................................136 Conclusion ..........................................................................139 Rewards ...............................................................................141 Further Endeavours ............................................................141 Antagonists and NPCs .......................................................141
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -115,13 +111,9 @@ EDGE OF THE ABYSS is divided into five chapters. Chapter I provides information 
 
 95.799.M41 of Mallachai Stern, 0 -From the Journals recordings of what I e, and these are my he God-Emperor’s nam r and missionary in t achai Stern, confesso My name is Mall oronus Expanse. any travels of the K have seen in my m e. r the flag of de Kan the Holy Word, unde this mighty vessel, as Confessor aboard th foray I have made This is the ten ort ring our resupply at P in has brought on du in the crew my capta but I have less faith d fit for the journey, She is sure an , however. I pray to e’ll know soon enough Koronus Expanse? W aits a man inside the ady for that which aw Wander. Are they re s home again. Faith, d that she will bear u l have been heard, an s to our mighty vesse he proper supplication the Emperor that t ly. ays, is in short supp amid these dark d of our port to the y us from the space on point that will carr s we near the transiti at hang in the void a I look to the stars th t us on our journey ay the Emperor protec tly-named “Maw.” M ronus Expanse-the ap the entrance to the Ko vast storms guarding oss into the abyss? e may find once we cr t wonders-or horrors-w gates. Who know wha um as we approach the through the Immateri
 
-4
-
 <!-- page 6 -->
 
 ### THINGS THAT MAN SHOULD NOT KNOW • SHADOWS OF EVENTS
-
-5
 
 <!-- page 7 -->
 
@@ -132,8 +124,6 @@ EDGE OF THE ABYSS is divided into five chapters. Chapter I provides information 
 –Excerpt from the Journal of Parsimus Dewain T
 
 here are no absolute truths for those exploring the Expanse, merely the whispers and misconceptions of men, the legends and fragmented histories of things that should, by all rights, be impossible, or at the very least, highly improbable. That is, at the core of it, the nature of the Koronus Expanse—a place of impossible things, some wondrous and others terrible, a graveyard of dead gods and the resting place of slumbering horrors amidst unimaginable treasures and limitless opportunities for glory. Great men and women have given their lives to see what the Expanse holds, while others have found their sanity shattered or once-noble intentions twisted by what they find. The lucky and daring few who have come back more or less intact bring with them tales that do nothing but inspire the next generation of daring explorers. And so the cycle continues, and will continue, as long as people exist who see danger as merely the cost of opportunity. A great many things are afoot within the Expanse, from the politics of Port Wander and Footfall, to the fates of distant colonies that shudder beneath the light of tainted stars and dread storms, to the things that lingered in the darkness before Mankind ever ventured beyond the Maw, and the other forces that have come to exploit the wonders and horrors that lay in wait. Presented here is a small selection of those things, legends ranging from the epic and world-shattering, to the tall tales of voidsmen told in dank taverns over cups of dubious liquor, and the footnotes of ancient historians whose works gather dust for generations.
-
-6
 
 #### THINGS THAT MAN SHOULD NOT KNOW
 
@@ -162,8 +152,6 @@ Alpha Shift: 5 hours, 33 minutes – Lord-Captain Gideon Herain. “My Enginseer
 Alpha Shift: 5 hours, 35 minutes – Enginseer-Prime Arviland Maegallask. “The omens are clear, yet the conclusions confusing. The vessel’s emissions are not indicative of an Imperial vessel, nor of any known xenos species’ technology. My initial hypothesis was that the vessel belonged to an unknown xenos species, but the vessel does seem to demonstrate qualities similar to certain Standard Template Construct designs I have encountered. I would hesitate to define my present emotive state as one of eagerness, but there is a certain anticipation that muddles the flesh-remnants of my brain.” Unfortunately, the Augury logs were not recoverable from the message, so we cannot analyse the findings. The ship’s log became partially unrecoverable at this point.
 
 Alpha Shift: 8 hours, 13 minutes – Flight Lieutenant Kristof Tobar, remote log from Shuttle via Vox-Link. “Boarding team departing from Glorious Aegis, estimated time to arrival: 24 minutes.”
-
-7
 
 <!-- page 9 -->
 
@@ -198,8 +186,6 @@ Beta Shift: 2 hours, 40 minutes – Lord-Captain Gideon Herain. “No effect. I�
 End Log Excerpt.
 
 Nothing more was ever heard of the Glorious Aegis. We are unaware if the vessel ever managed to translate into the Warp or not. Certainly, it never arrived anywhere that we have been able to determine. We have not had any other confirmed reports of this “Praecursor” either, though there have been many unsubstantiated rumours.
-
-8
 
 <!-- page 10 -->
 
@@ -240,8 +226,6 @@ Date Lost, Approximate Vessel Name Vessel Classification
 9.956.815.M41 Price of Ambition Raider
 
 9.962.815.M41 Armoured in Faith Frigate
-
-9
 
 <!-- page 11 -->
 
@@ -287,8 +271,6 @@ ved by boarding h. Two survivors retrie wn from Gaunt Triump arding parties with
 
 authority of the of target sealed under parties and auguries reports from boarding f Port Wander: All 4,112 Hours out o ge. urse for Koronus Passa o-thirds full, setting co g orbit of Tertius at tw aced in stasis. Departin captain. Survivors pl cintilla, under he Tricorn on S ed directly to t ordered to proce a’s Gaze was The Aquill rusade. Ship in the Margin C gned to operations ubsequently reassi ndate, and was s Inquisitorial Ma .M41. richo Reach, 804 hands in the Je lost with all
 
-10
-
 But w ho gave t he order s for re-
 
 assignm ent?
@@ -299,15 +281,11 @@ R. W .
 
 +++Sealed under Security Level Vermillion+++ +++Tricorn Inquisitorial Archives, Scintilla+++ +++Vox and Pict Fragment received during boarding of target Gaunt Triumph, System Designate 702-0X0-2H+++ [Image shows grainy footage of corridor illuminated by several stab-lights. Image appears to be taken from helmet pict-corder.] [Voice Designated: Subject 1]...this is boarding team Beta, approaching the starboard companion-ways on Deck 31. If I’m right, this should take us into the enginarium... [Image focuses on bulkheads. Weapon scarring apparent, consistent with las-strikes and impacts from shotcannon] [Subject 1] This area is really shot up. Las, shot-pattern, scorching from boarding flamers... [Voice Designated: Subject 2] Someone was putting up one damned strong fight. [Voice Designated: Subject 3] But Chief, if that’s what happened, where’s the bodies? Haven’t seen one yet. [Subject 2] Yeah...that’s what scares me. [Subject 1] Stow the commentary, boys... [Pause, image loses focus, refocuses on bulkhead door. Individual in void suit consistent with Naval armsman moves towards door.] [Voice Designated: Subject 4] Appears like someone welded her shut, sir. [Subject 1] Probably for a reason...let’s figure out why. Chief, get it open. [Second suited figure moves to door. Glare, intermittent flashes consistent with thermal lance.] [Image lost for 349 seconds. Resumes, new corridor. Bulkhead walls appear warped, as if subjected to intense heat.] [Subject 3: registering heightened stress levels] Don’t like this at all... [Subject 2] Stow it! Did you hear that? [Recording does not indicate any sound.] [Subject 4] Sounds like someone...crying? [Subject 1] Through there. Let’s check it...carefully now, boys... [Vid image lost. Sound continues intermittently.] [Subject 1]...we’re not going to hurt you, mamselle...just come out from there... [Subject 2: registering disgust] Look at her fingers. The tips, they’re down to the bone. What was she doing? [Subject 3]...what she saying...can’t make it out... [Sound interference begins to gradually increase] [Subject 2]...wait, ‘the echoes singing’? What the Emperor does she mean by that? [Subject 4: registering extreme stress levels] Oh, Celestine’s blessed bones. Look at her eyes— [High pitched scream cuts off comments. Indistinct shouting registering panic and high stress, punctuated by rapid shotcannon fire.] [Subject 1: shouting] Kill it! Kill it! Kil— [Recording ends]
 
-11
-
 <!-- page 13 -->
 
 It was vast, so vast it blotted out the stars. Drowned them out with its glow. It came up upon us, we didn’t even see it. The augurs all went dead at once, the servitors going mad in their stations. Had to put them down. Blind, our ship was, but we could all see it with our eyes...pale carcass like some leviathan picked clean by sharpfanged creatures, so only the bones are left. The captain, damn his soul, was just calling for boarding parties when the power to the bridge went out. All at once, the only light was that sickly glow, coming through the viewports. I felt cold, could see my breath on the air. I could see frost travelling up the bulkhead walls, as I watched! Then, out of the corner of my eye, I saw Captain Dowen. He didn’t say a word, he just pulled out his boot knife and slit the helmsman’s throat. The man didn’t shout or scream, just slumped to the deck, blood pumping from the wound. I just watched as Dowen wiped his blade clean and calmly stepped over to First Officer Tirga, and slit her throat as well. I remember pulling out my pistol...telling the captain to stop, pointing it at the back of his head. Everyone turned to look at me, I heard them whispering to me, scratching at the back of my head with their voices. The captain turned around...I saw his eyes...I remember shooting, shooting, shooting! Running through the ship...voices wailing in my ears, in my mind. Hanger deck...assault boat. Climbing aboard, the pilot is already inside. Only it’s not him anymore. Have to shoot him. Don’t touch the body...don’t touch it. Space, empty space. Except it’s not empty. All around the glow, fills space, fills the cockpit...fills me. It’s ahead, that thing in space. Somehow...I docked. Somehow, I got aboard. I remember shouting, my echo singing back. I remember...trees? Silver trees? But why do trees weep blood?
 
 +++Transcript Entrusted Aboard Dues Ex Omnissiah, Departing Altar–Templum–Calixis–Est– 17 for Altar–Templum–Calixis–Est–3. Sent 34.786.M41+++ From: Magos Koro-Om 89 To: Magos Iranis Trosk Unable to dispatch reading set 28.2338423.687B due to failure of astropathic communications. All astropaths on station lost due to Scholastica Psykana conditioned self-suicide within 1 hour period of 01.786.M41. Unable to obtain replacements from other Mechanicus ships in Furibundus system, as Deus Ex Omnissiah and Templum Praetor’s astropaths lost in same manner. Operatives on Footfall report rumours of “disturbances” in area of station known colloquially as “Pit of Voices,” known astropath congregation site. Dispatch additional astropaths at once to resume transmission of reading sets. Message Ends
-
-12
 
 <!-- page 14 -->
 
@@ -326,8 +304,6 @@ of planet in the middle place, a frozen rogue vigator speaks of a of myself. My 
 r, s charts with no othe ed; he has shared hi re this place is locat ws the details of whe Only Althadé kno ident were I not so conf d fear for his sanity king moment. I woul ntently with every wa and studies them i of his success.
 
 nd. missive soon, my frie I shall send another -Menken Alessaunder Vier
-
-13
 
 <!-- page 15 -->
 
@@ -349,13 +325,9 @@ Reportedly, this tale comes from a single, solitary lifeboat that emerged from t
 
 Utter nonsense if you ask me, but the men seem to like that sort of thing.
 
-14
-
 <!-- page 16 -->
 
 LUCIN’S BREATH • THE DOMINION OF MAZES • THE STATIONS OF PASSAGE • NADUESH • THE BREAKING YARDS OF SR-561 • THE RAGGED WORLDS • THE SIREN STAR • SOMNIUM VIII • ILLISK • THE SERPENT’S CRADLE
-
-15
 
 <!-- page 17 -->
 
@@ -366,8 +338,6 @@ LUCIN’S BREATH • THE DOMINION OF MAZES • THE STATIONS OF PASSAGE • NADUE
 –Caeluthin Baharrudor, the Stormchaser T
 
 here are a countless worlds in the Koronus Expanse. Some have felt the tread of humans for millennia, while others wait in the dark of space to be discovered. Though the Koronus Expanse has been open to the Imperium for a millennia, and known humanity for countless millennia before, it is still ill-explored and largely-undiscovered. Even the worlds charted by explorers still hold many secrets closely. This chapter describes some of the myriad worlds of the Expanse. Some are famous., such as the conflict-torn and resource-rich world of Lucin’s Breath. Others, such as the Serpent’s Cradle, are unknown to all but the most accomplished Rogue Traders. All, however, have opportunities for enterprising Explorers, and dangers waiting to spring upon the unwary.
-
-16
 
 ## Lucin’s Breath
 
@@ -397,8 +367,6 @@ Each city is clustered around a sinkhole where the bubbling pools of nephium can
 
 For the better part of a century, stories have filtered back to the seedy taverns, bars, and underworld of the Calixis Sector that Lucin’s Breath is a cursed world. Workers who manage to complete their contracts with their patron Rogue Traders and cartels (and those who spend any appreciable amount of time on the world) speak about the strange writhing shadows that can be seen moving within the glassy walls of the crumbling xenos ruins. The stories say that the shadows appear as wraiths that undulate and flow with a humanoid appearance. Others state that the shadows sometimes appear in the form of other, far stranger shapes that have no human attributes at all. None of the shadows appear consistently, and only seem to appear when the planet’s single moon passes overhead—reflecting the pale white light from the system’s star.
 
-17
-
 <!-- page 19 -->
 
 What these shadows are or why they constantly appear is totally unknown; most do not investigate the matter as long as the precious nephium shipments continue uninterrupted. While they seem to be nothing more than moving patterns in the icy material of the walls (which some attest to either the light of the moon or the influence of various mind-altering chemicals employed by the mining prods), they can be quite unsettling. Recently, however, rumours have emerged from Aspyce Chorda’s camp that workers have been going missing. No one knows what happens to them, and there are no signs left behind of their passing. Even the various gang-bosses are at a loss to explain how able-bodied workers simply vanish from sealed camps without a trace.
@@ -406,8 +374,6 @@ What these shadows are or why they constantly appear is totally unknown; most do
 ## NEPHIUM—FROZEN TREASURE
 
 Nephium is a highly flammable substance that has a number of useful and unusual properties. While its most common use is as an additive greatly enhancing promethium, nephium has other properties that are little understood by the techno-magi of the Adeptus Mechanicus. For one thing, nephium reacts violently to organic tissues—to touch unrefined nephium with bare skin usually results in eventual, painful death. On Lucin’s Breath, the greenish-black, tar-like nephium is staggeringly pure. The entire planet is dotted with sinkholes where the goo seeps to the surface. These sinkholes lead into the depths of the planet and are thought to be a product of the world’s unstable mantle. Why nephium is so prevalent on this world is anyone’s guess, and if there’s any correlation between the abundance of the semi-solid material and the shattered cities of the missing xenos civilisation, no one has yet found it. These days, the nephium is available for the taking by any who are prepared to risk the lethal cold, toxic environment, tremors, bandits, and Rogue Traders who have already staked claims on the world. However, only those with the resources to protect their claims can truly hold on to them. Sinkholes are mostly found within the city ruins. Most of them are now lost beneath tracts of vast Imperial machinery, thermally shielded habconstructs, and gargantuan storage tanks. These sites are often surrounded by a miasma of sickly smog, pollution fumes and wastes produced by the mining and extraction processes of the cold-wracked machine plants. The equatorial regions of Lucin’s Breath are scattered with the frozen ruins of miscellaneous construction machines and storage tanks that were either abandoned or destroyed during the Claimant Wars of 785.M41. The most productive of the nephium mining operations are those sinkholes that have been capped with the prefabricated standard template extraction vaults, which are heated by oversized plasma generators, and have been dropped into place from orbit by the Rogue Trader Aspyce Chorda. The various systems and extractors are worked mainly by captured pirates, renegades, and servants of rival claimants to the wealth of this world.
-
-18
 
 ## PLACES OF INTEREST
 
@@ -435,8 +401,6 @@ Roughly two years ago, in 814.M41, all contact with the site ceased. It was thou
 
 When the most recent Claimant War began, both Chorda and Winterscale brought massive military assets to bear against one another. The site of one of the largest clashes in that war is now the largest junkyard on the planet. Simply called “the Wrecks,” this area near the lower equatorial region is home to hundreds of wrecked and ruined mining vehicles, troop transports, aircraft, and more. All of them are covered in centimetres of methane ice and snow, scavenged over and over in the years that following the great battle. A small group of nomadic scavengers, called Shrivs by the locals, crawl over the frozen metal beasts like parasites, removing anything of value from them and then selling them back to the respective Rogue Traders or their agents. The Shrivs and the Wrecks can prove a valuable resource for a Rogue Trader and his crew, although getting in touch with them can prove problematic. Neither of the factions that controls Lucin’s Breath appreciate a third faction living off their losses, and both occasionally send purge-teams into the Wrecks to hunt down the nomads. In turn, the Shrivs have begun relying on representatives who live in Victory Station or amongst Chorda’s mining encampments. These representatives remain anonymous, but approach those looking for supplies or items with an offer to meet their demands. If interested, they are supplied with a vox-frequency to arrange a meeting with the Shrivs. Though the items they can provide are not particularly rare or exotic, the Shrivs know their bargaining position is weak and do not ask much in return. The Shrivs can provide items with a rarity of Average or lower, and all Acquisition Tests made to obtain items through them gain a +5 bonus due to the Shriv’s discount. If the GM wishes, he can have the Shrivs provide rarer items, though in those cases, the Shrivs might ask more in return.
 
-19
-
 <!-- page 21 -->
 
 #### ADVENTURING ON LUCIN’S BREATH
@@ -450,8 +414,6 @@ Lucin’s Breath is an avaricious Rogue Trader’s dream come true. If he handle
 –Calligos Winterscale, on Lucin’s Breath
 
 Not only is pure nephium a valuable resource, it’s also the key to gaining the favour of many forge worlds within the nearby Calixis Sector and elsewhere. The tech-priests of the Adeptus Mechanicus value nephium not only for its efficacy as a fuel additive, but also for the other properties it exhibits. From the time the world was claimed by Sebastian Winterscale, his Dynasty enjoyed unrivalled control of this world and the prestigious and lucrative trade that went with it. For centuries, House Winterscale had been able to hold their claim to Lucin’s Breath because of the power they possess. Recently, however, Aspyce Chorda challenged House Winterscale’s claim to this world by simply invading it. Because Lady Chorda possessed the resources and power to hold on to the territory she claimed, there was little House Winterscale could legally do. Thus, the result of Chorda’s invasion was a series of Claimant Wars fought for total possession of this world. These wars have been highly lucrative to Rogue Traders outside of this conflict, as they have been able to negotiate contracts transporting and guarding the precious nephium shipments for both sides of the war. The most recent of these bloody and vicious battles was fought between the forces of Calligos Winterscale, the current head of House Winterscale, and the Rogue Trader Aspyce Chorda in 785.M41. This was thought to be the bloodiest Claimant War fought to date, with countless dead on
-
-20
 
 both sides and tonnes of machines lost; scattered across the great equatorial region of the planet.
 
@@ -473,15 +435,11 @@ he dry, desert worlds that comprise the systems of the Egarian Dominion were onc
 
 of these systems are covered with numerous hive-like structures and ruins. Everywhere he looked, Sebastian found evidence that some nameless and terrible apocalypse had consumed the xenos population living on these worlds. So complete was the destruction of their civilisation that almost nothing remained of their works or culture, aside from their dormant dwellings. Who or what this faceless doom was remains a mystery to this day. In fact, Sebastian Winterscale only ever discovered a partial translation of the ancient xenos pictographs left behind, from which he learned the name of these worlds: The Egarian Dominion. The ruins on these worlds are all generally composed of the same material, and none of it appears to be native to any planet within the Dominion. The material is a luminous pale stone, cool and smooth to the touch no matter what the outside temperature. Somehow, this material is also able to channel light from outside; even the deepest regions of these places are lit by the soft white shifting glow. During the daylight hours, the walls appear to glisten with a rainbow hue to them, much like oil slicked on water. Four primary star systems have been identified as being part of the Egarian Dominion: Egaria Alpha sits in the centre of this cluster of systems, and has only one habitable world. The other three systems, Egaria Gamma, Egaria Epsilon, and Egaria Omega surround Alpha. Each of these systems has at least one semi-habitable world circling its ancient and bloated star. All of these worlds share similar characteristics: they are dry and cool deserts comprised mostly of endless dunes and rocky outcroppings, and are dotted by sparse, shallow bodies of brackish water.
 
-21
-
 <!-- page 23 -->
 
 ## THE XENOS MAZES
 
 Explorers and traders who have visited the Egarian Dominion have noted that the extinct xenos species built massive cities formed of intricate, elaborate, and maddening mazes that were left behind when their builders mysteriously vanished. These massive, cyclopean edifices dominate most of the Egarian landscape; many are large enough to rival even the massive hives of Imperial worlds such as Necromunda and others. They rise high above the desert dunes and desiccated scrub, vast walls and towers covered in strange protrusions and riddled with countless passages and corridors. The mazes seem to be organised without any logical reason behind them, but that has not stopped explorers and xenosarcheologists from making the attempt. In a somewhat futile attempt to comprehend the maze-cities, a few scholars have attempted to quantify and analyse their structure. Any attempts to map the cities have universally failed—no matter how detailed the augur arrays or how exacting the surveys, the maps generated inevitably do not match the maze city structure when used. However, the studies have managed to categorise certain types of locations within the cities. Curtain walls: The exterior walls of the maze cities stretch as high as 500 metres, covered with boxy protrusions, beams, and any number of other strange constructions that gives the curtain walls a half-finished appearance. The
-
-22
 
 curtain walls are constructed of the same pale stone as the rest of the maze-cities, though they are almost universally scored and pitted by blowing sand. Despite their unfinished appearance, the curtain walls are incredibly dense, making cutting through them impossible without massive military breaching drills or ship-grade plasma cutters. Ward-gates: There are surprisingly few entrances to the maze cities. Access seems to be reserved for massive portals at least 30 metres tall, randomly scattered along the curtain walls. Each ward-gate has gigantic doors up to a metre thick, with no obvious mechanism for opening or shutting them. If a ward-gate is sealed, xenosarcheologists have no way to open it. However, many were left partially or completely open, granting explorers access to the interior. Galleries: The main passages of the maze-cities—the “galleries”—are towering vaulted passageways. The galleries are usually level. If they rise or descend, they do so with gentle slopes, and are often as wide as 50 metres and up to three times as high. They split and turn at sharp, abrupt angles, dividing into new galleries, or merging into single passageways. Although they are enclosed, they are consistently illuminated by the strange luminescence from the walls, a light that seems to vary with the planets’ sun. All along the gallery walls, at all heights, are countless two metre high openings, leading to the cramped and claustrophobic corridors within. Many of these openings are high up on the walls, far out of reach of even the most adept climbers. Imperial xenosarcheologists do not know how the Egarians accessed them. Inner Corridors: Splitting from the main galleries, the corridors are their opposite—cramped, claustrophobic passageways usually no more than two metres wide by two metres high. The corridors turn abruptly in every direction, sometimes even going completely vertical. There are never any curved passageways; all turns are made at abrupt angles. Sometimes the corridors lead to rooms buried deep in the maze cities, or open abruptly into new galleries. It is possible many of the rooms were used by the xenos in their daily existence, and if the inner corridors are anything to go by, the Egarians were much shorter than the average human. When walking through the claustrophobic halls and passageways, explorers often have to stoop in order to make their way through the crumbling structures. Explorers who have ventured deep into the cities report finding more items of interest the further down one goes. Certain “rooms” have massive geode pillars that seem to grow out of the floor or hang from the ceiling, while some galleries are lined by shards of diamantine glass geode the size of a Mechanicus titan. Sometimes these geodes glow with a flickering inner luminescence, a light that fades if the geodes are cut and brought out of the city. Other rooms have items of uncertain use in alcoves on the walls or set on pillars. The infamous “geode grenades” are one such example, although xenosarcheologists are still unsure whether the items were even intended to be weapons. Many of the inner corridors (and sometimes the main galleries) are constructed in three dimensions, with twisting passages not only set across the surface, but also rising upwards as well (and in some cases, descending deep into the earth). Due to the complex nature and design of the mazes themselves, some explorers see their minds tortured and even fractured
 
@@ -511,8 +469,6 @@ made of channels light. Others claim that they are simply a byproduct of the xen
 
 On the outpost of Footfall there is a shadowy organisation who calls itself the Kasballica Mission. They are a shadowconclave of crime barons from the Drusus Marches subsector of the nearby Calixis Sector. From Footfall, these shady individuals organise a great share of the Koronus Expanse’s Cold Trade. The Kasballica Mission has a special interest in the worlds of the Egarian Dominion, paying a great number of Thrones for even something as innocuous and mundane as pieces from the crumbling walls and ruins. Additionally, they are willing to pay for any xenos artefacts found on these worlds, or fund any expedition that has a reasonable chance of unearthing or locating any lost treasures within the Egarian Dominion.
 
-23
-
 <!-- page 25 -->
 
 The majority of the artefacts found come from the central Dominion world of Egaria Alpha, as one can find pieces of walls simply lying about. Additionally, other strange and unique items have been found here; most being found with a minimum amount of effort. One of the most famous items found was a massive sapphire said to be a large as a full-grown man. The tale says that the gem was etched with intricate mazelike patterns that seem to be ubiquitous to Egarian culture. It should also be no surprise to learn that many of the artefacts and curios acquired by the Kasballica Mission eventually find their way back into the Drusus Marches. This has caused no end of concern for the Holy Ordos, and the Ordo Xenos in particular, as they strive to find ways to cut off the lines of supply. So far, they have been unsuccessful in stopping this, and many within the Conclave Calixis speculate that perhaps someone within the ranks of the Holy Ordos might be working for the Kasballica Mission, funnelling information and resources to them in order to remain one step ahead of the authorities. In addition to locating and transporting xenos artefacts out of the Dominion, the Kasballica Mission and several enterprising Rogue Traders and renegade hereteks have managed to fashion instruments of destruction from the various pieces of xenos ruins sent to them. Among these items is the well-known Egarian Geode Grenade that sends razor-sharp slivers of crystal in all directions after detonation. Creative weaponsmiths have also been able to fashion a variety of other items made from Egarian crystal, some of which are unique creations and others which have found their uses amongst other Rogue Trader crews.
@@ -528,8 +484,6 @@ Obviously, of main interest to the Imperium and Rogue Traders are the xenos citi
 #### THE FORSAKEN TOWER
 
 On the solitary world of the Egaria Alpha system, there exists a single tower located far away from the massive city ruins dotting the rest of the world. This tower is constructed from the same material as the rest of the xenos structures and stands some two hundred and twenty metres tall. Within the tower there appears to be no way to reach the top, save flight or a jump-pack, as no stairs or lifts exist within the structure. Instead, hanging in the centre of the tower, directly beneath the upper floor, is a diamantine crystal of immense size that slowly pulsates with a
-
-24
 
 faint glow. A faint buzzing noise can also be heard within the massive chamber; a sound that is somewhat louder than the wind that constantly blows across this dry region. The history and purpose of this tower is a mystery. However, there have been rumours from visiting Rogue Traders, who say that members of their crew reported having strange nightmares and visions shortly after visiting it. These dreams are extremely vivid and prescient, yet none can fully recall what exactly it was they dreamt about. The only image they can clearly recall is that of a cityscape in silhouette, illuminated by a single moon, and the sky filled with black, cloud-like tendrils. Another, more disturbing tale concerning the investigation of the tower, speaks of an expedition sent out by the Adeptus Astra Telepathica. The story changes with the teller, yet they all end the same way: once the psykers entered their trances, they immediately drew their psykana blades and killed themselves—as if compelled by their conditioning to do so.
 
@@ -559,8 +513,6 @@ At the very outskirts of the Great Warp Storms, closest to Port Wander, the stat
 
 -From the Jour nals of Mallach ai Stern , 200.80 3.M41 Captain deKane has retu rned to the Ega rian Do minion a t the re study quest of ing a si some m te they h embers o ad recen f the A tly uncov deptus ered. W Mechan e have be icus, wh en to the o were se world sample s several s of ore times t and other o take on mundan supplies e sundr of the ies. I as ubiquitou ked to ac s crystal company and the Capt benighted ain to th world. e surfac e and kee p watch for the m en’s spi rits on t his Upon ar rival, I was imm ediately struck b y the she er size o f the mon spir strous t es of th ower that e cathedr dominat als on H ed the s ydraphur ite. Certa , but an inly, not incredib like the le feat of massive enginee was a ring non flawless etheless. crystal Within, that app support eared to ed withou glow wit t suspen h an inne sors or r flame. beams, It seem into a s ed to pul tate of c se to a s alm. Sh oothing r aking off hythm an the torp d I soon or and c found hastisin myself lu g myself lled M for suc echani cumbing cus emis to the w sary, Or orks of n, a dec the wretc ent enoug hed xen h fellow os, I spo if rather ke with humour the less. Orn told me of how his team had been di ligently s earching for the obvio mystery us power of how sources the cryst and no al was b supports eing sus to show pended, how it co as there uld simp were no ly float Omnis in the ai siah for r. He sa clarity, id that t but so f hey have ar, the m made ma ystery el ny supp uded the lications m. to the Natural ly, we w ere collec ted by th e Captai n as prom ised, an d put th each e world night m behind us y dream . Howev s have be er, I am en haunt disturbe ed by th d that f at crysta or the pa l. I mus st week, t ask th e others if they’v e experie nced any thing si milar.
 
-25
-
 <!-- page 27 -->
 
 USING THE TEMPLE
@@ -576,8 +528,6 @@ No one is certain who or what created the nearly perfect rock spheres that orbit
 #### TEMPLE—THE EMPEROR’S TAROT
 
 The Temple’s name is associated with the Emperor’s Tarot of the Transubstantiates, a derivative of the Emperor’s Tarot. The Temple signifies the commencement of a blessed endeavour, and voidfarers often hold up within the Temple station when the Maw begins to grow restless, rather than making the relatively short return trip to Port Wander. Some Rogue Traders even go out of their way to spend a day within the borders of the Temple station, regardless if a storm has swelled or not in the hopes of gaining some sort of blessing for their ventures. A superstitious few even go so far as to have their senior Astropaths (or some other psyker on board) conduct a casting of the Emperor’s Tarot just to see if the Temple card appears to them while they are within the boundaries of the Temple. Should this happen, then the captain considers his endeavour to be doubly blessed by the God-Emperor Himself.
-
-26
 
 ## THE WITCH-CURSED WORLD
 
@@ -613,8 +563,6 @@ the installation still broadcasts its astropathic beacon-signal, detectable up t
 
 One of the most well-known (and tragic) Stations of Passage, the Battleground is a vast area of becalmed space over 300,000 kilometres in diameter, filled with floating wreckage, junk, and detritus of war in orbit around a young star. According to ancient legend, this area was the site of a great space battle between the Rogue Trader brothers Trame and Ettimus Lathimon, who fought to mutual destruction. However, other tales maintain that this field of ship wreckage was ancient before the brothers’ arrival. These theories are supported by the wreckage found in the
 
-27
-
 <!-- page 29 -->
 
 USING THE BATTLEGROUND: SALVAGE ENDEAVOUR
@@ -634,8 +582,6 @@ chose the Battleground to be their field. Massive munitions were launched, and s
 There is some value to be found within the detritus of space debris floating in the region. For centuries, Rogue Traders have taken up cover within the cloud to affect repairs on their ships that were damaged, or to simply wait out the storms so they can continue their journey across the Maw. One wonders then why these great worthies haven’t sought to salvage what they could from this massive field of materials. The truth is that many have tried, and indeed some have found great success in doing so. However, the wealth that can be exploited from the Koronus Expanse makes the paltry debris in the Battleground pale in comparison. It’s far more profitable to set up mining operations within the Expanse than it is to simply pick over the dead bones of Rogue Traders past. Yet, this doesn’t stop new Rogue Traders from trying—thinking that they can recover more wealth in these parts than they would be able to elsewhere. Usually, they end up becoming part of the cloud themselves, either through carelessness or the predations of other Battleground scavengers.
 
 -From the J ournals of Malla chai Stern, 45381 6.M41 My first vi sit to the Battlefield was almost m y last. We had ven tured into the out er rings of the d ebris field on the Captain’s whim, seeking “items of value” amongst the drifting wreckage. O ur efforts yielded little of worth, however, and we h ad just received the ord er to turn aroun d when our ship suddenly came u nder fire. The at tacker was hidde n behind crudely -welded bulkheads and ot her junk collecte d around a stillfunctioning plasm a battery. The v ox crackled to li fe with raving th reats, accusing us of heresy, theft, and worse crimes . The Captain att empted to respond , but his words had no effect. F ortunately, the at tacker’s aim was poor and our dam age was light, but it was clear that to remain in the a rea would be to in vite disaster. A focused augur s can of the region revealed that numerous o ther energy sourc es had powered u p after the first barrage, and the Captain had no wish to fight ove r scrap when we had imp ortant business e lsewhere. To this day I wonder what exa ctly it was that w e had found in the Battlefield. W as it some kind of automated de fence array? The v ox transmissions sounded human , so it could hav e been some surv ivors of a previ ous battle. Perhap s it was descendents of the followers or retainers of the a ncient Lathimon Brothers, still no t realising that t he battle has been over for decades. I doub t I shall ever kn ow the truth.
-
-28
 
 <!-- page 30 -->
 
@@ -661,8 +607,6 @@ Imperium. It is here that negotiating parties typically stand when they broker t
 
 The Hermitage is also well known by Rogue Traders as a place to leave messages for their peers who visit from time to time. These messages are hidden within the walls of the void station, usually in pre-arranged locations throughout the outer reaches of the station’s perimeter. In order to avoid interception, messages are written in special ciphers that can only be decoded when the reader uses the key given to him by the sender. Without the key, these cryptic missives appear to consist of nothing but gibberish—an additional insurance against prying eyes.
 
-29
-
 <!-- page 31 -->
 
 ## Naduesh
@@ -676,8 +620,6 @@ aduesh, the lone habitable planet in a small, empty star system, is a feral worl
 and there is a complacency in their ignorance of these ancestors that suggests a distinct lack of interest in the subject. Those who have explored the abandoned cities report they are covered by massive, powerfully constructed domes towering three kilometres high, built of reinforced plascrete and parchment-thin glass that is harder than diamond. The shattered domes are supported by rusted buttresses a kilometre high mounted in armoured bulwarks forty metres thick. The buildings are square-shouldered, unlovely things more suited to a military base than a soaring metropolis, and indeed they all have a martial, fortress-like air about them. The few who have braved the deadly, crumbling underhives report even greater discoveries—huge arcane arrays of machinery, vast banks of slumbering cogitator arrays, underground caverns a kilometre
 
 -From the Journals of Mallachai Stern, 12 8.807.M41 I recently received a intriguing communicatio n from a fellow missiona ry operating on Naduesh. He describes it as a wor ld covered with vast empty r uins-crumbling domed hiv es many kilometres across -and peopled by a degene rate race of men. During his time, he has wandered among the vast ruined cities. What he claims to have found is quite astonishing. He writes that the cities themselves are a s ort of facade, a massive mock-up like a grand craf tsman’s model. Some bui ldings are mere soundly buil t and thickly reinforced s hells, never designed fo r human habitation. Inste ad, they house endless co llections of huge, slumbering machinery of unknown p urpose. Other structures contain either powerful auger arrays or retractabl e weapons batteries which he states dwarf those on I mperial battleships. Duri ng the few days he had, he found that some of th e machines were still powered, but h ow and to what end they were unable to ascertain . They also gained acces s to a series of undergr ound tunnels and compartm ents, possibly extending across the entire city, or even further. Sadly, th ey were unable to fully m ap the tunnel systems due t o their apparent size. My colleague claimed he felt like Naduesh is no t a planet at all, but a con struct like the Mechanic us would build. He offer s no definitive answ ers as to its purpose, but states that the whole pla ce put him in mind of so me kind of defensive emp lacement or fortress. While I would usually write such stories off as nonsense or the ram bling tales of simple void men, the source compels m e to believe otherwise. I have known my colleague for ye ars, and know him to be a level-headed, contemplativ e individual. And yet, th e very idea is absurd.
-
-30
 
 <!-- page 32 -->
 
@@ -693,15 +635,11 @@ For centuries now pirates, renegades, and Rogue Traders alike have been stopping
 
 is edible, and vast herds of wild herbivorous beasts a million strong wander the plains and make for excellent eating. Some voidmen have witnessed this bounty and stated that it’s almost as if everything about the planet was designed with the comfort and convenience of men in mind. There is also a brisk trade here among the native Nadueshi and the “Sky Men” as they call the visiting voidmen. Voidships bring slaves, high-tech weapons, ammunition, tools and trinkets to trade for conscripts, women, foodstuffs and ancient Nadueshi artefacts. The Nadueshi also produce and trade ornate metal jewellery, and a small but fervent market for their tribal finery has sprung up among the neighbouring systems. There is great money-making potential here for a keen Rogue Trader. The ancient, abandoned hives are doubtless still full of archeotech artefacts, and most of the labyrinthine underhives remain uncharted and unexploited. The native herbivores are hardy and would make an excellent trade commodity, especially with nearby systems such as Zayth (which has little ability to raise its own foodstuffs). There are also millions of heathen souls on Naduesh who need to be brought into the fold and shown the righteous light and power of the God-Emperor. These are but a few of the opportunities to be found on Naduesh, and it would be an unimaginative Rogue Trader indeed who couldn’t make at least a small fortune exploiting the planet and its natural resources.
 
-31
-
 <!-- page 33 -->
 
 #### USING NADUESH
 
 Naduesh provides Explorers with a location to rest and provision during their adventures amongst the Expanse, and the Heathen Stars in particular. The world is habitable and has a native human population, which means a Rogue Trader could use it to reprovision his ship’s food stocks, or restore his crew’s Morale (see pages 226-227 of ROGUE TRADER). In particular, the inhabitants of Naduesh have domesticated a beast similar to the Mukaali of Tallarn that can be used either as a beast of burden or a food source. On occasion, enterprising Rogue Traders have traded these animals across the Heathen Stars. Naduesh can also be used to replenish Crew Population if the Explorers are willing to recruit from amongst the tribes. Of course, the Nadueshi are a feral people, unused to living amongst the stars and unfamiliar with even the most basic Imperial technologies, so most would only be good as lowdecks crew. In general, obtaining crew means an Acquisition Test with a Scarce modifier (see pages 226 of ROGUE TRADER), and a successful test will only restore 12 points of Crew Population on vessels smaller than a light cruiser, and 6 on ships of light cruiser size and larger. In addition, there are several potential endeavours possible on Naduesh, as suggested above. Each of these would likely be lesser Endeavours, except for converting the inhabitants to worship the God-Emperor. This would be a Greater Endeavour, if a Rogue Trader could convince the Ministorum of its value.
-
-32
 
 ## The Breaking Yards at SR-651
 
@@ -729,8 +667,6 @@ surprising number decided to take Agamar up on his offer and stayed. They spent 
 
 In the decades since their founding, the Breaking Yards haven’t changed much. The complex is comprised of two main areas, the Receiving Yard and the Breaking Yards. The Receiving Yard is a massive, spindle-shaped space station thirty kilometres long that orbits the Breaking Yards. It is here that incoming
 
-33
-
 <!-- page 35 -->
 
 ships, many of which are completely unrepairable, are processed and inspected before being sent into the Breaking Yards for salvaging. The spindle contains the old administrative offices, along with living quarters for the clerks along with the yard foremen and their enforcers. A bustling marketplace dominates the central decks of the station, where ship components from the Breaking Yards are sold to anyone with the Thrones to purchase them. Everything from auspex array lenses to warp drives and Gellar Field generators can be had, in varying condition. Even whole ship hulls can be purchased at the yards, although these are a much rarer commodity. These are bare hulls, typically stripped to the gunwales and lacking even engines and generators, perfect for the Rogue Trader who wants to assemble a ship from the keel up. The Breaking Yards are built on and throughout a clump of asteroids and planetary fragments roughly 3,500 kilometres in diameter, loosely bound together by one of SR-651’s errant gravitational anomalies. Massive chains and hundreds of kilometres of flexible, semi-rigid pressure corridors connect the disparate pieces of the complex. Each asteroid in the clump is studded with a multitude of slapdash hangars, slips and workshops bashed together from hull plates and other random detritus. Leaky, unshielded pressure domes and temporary emergency habitats make up the living quarters for those workers lucky enough to have them. Even with their foetid, poorly recycled atmospheres and tendency to de-pressurise or implode without warning, they are still preferable to sleeping aboard one of the space hulks in a vacsuit or in a makeshift hovel built from the scavenged cockpit of a gun cutter—as so many do. The entire place is full of wretched, hollow-eyed people and has the look and feel of a huge, dangerous slum. It’s dominated by the hulking shapes of derelict voidships and always lit by glaring floodlights and the glittering sparks of cutting torches.
@@ -738,8 +674,6 @@ ships, many of which are completely unrepairable, are processed and inspected be
 #### DEFENCE OF THE YARDS
 
 With its wealth of voidship salvage, the Breaking Yards seem a prime target for raiders and pirates. However, while there have been occasional shipment hijackings or daring cuttingout expeditions led against the Yards’ fleet of marketable hulls, large-scale attacks are rare. This is due to a number of factors, the first being the Yards’ location. Navigating SR- 651’s shifting asteroid belts is a dangerous proposition unless the pilot follows one of the charted passages, and the Yards’ have broken the hulks of numerous pirates who have tried. Those who do follow the passages must contend with the Yards’ not inconsiderable defences. The facilities of the Yards mount hundreds of salvaged, dismounted macrobatteries and lances, along with thousands of close defence turrets, bristling from the rocks and asteroids. These are manned at all times by a rotation of trained gun crews and co-ordinated from a salvaged ship’s bridge used as a command and communications centre. This allows the Yards to defend themselves and the Receiving Yard at both short and long ranges. The Yards also maintain a small, ragged fleet of fast defence monitors and intersystem ships for interception and interdiction. While mostly made from spare parts and thinly crewed with poorly trained pressed men, these ships still provide a decent defence force, and have
-
-34
 
 driven off more than one raiding fleet. In addition, any number of powerful and expertly crewed Rogue Trader or pirate vessels can be found in the Yards at any given time. These ships are typically unhappy to be bothered in the middle of their business, and are more than happy to punish any interlopers. More than anything else, the power of the Yards’ macro-batteries and the goodwill of its trading partners have kept the Orks of the nearby Undred-Undred Teef, clearly the greatest threat to the Yards, from completely overrunning the place. Of course, some Rogue Traders have succeeded in taking over the Yards—through force or dealmaking—over the years. However, ownership of the Yards proved to be the ruination of each, driving them to poverty, shame, and financial collapse. Whether poor luck or simply that the Yards are an ill-conceived venture, the facility seems destined to survive on its own, running on momentum and directed anarchy.
 
@@ -771,8 +705,6 @@ While there are myriad unremarkable worlds within the region and possibly thousa
 
 Located on the far rimward side of the region, Aubray’s Anvil is one of the dead worlds recently discovered among the Ragged Worlds. Long bereft of human habitation and given over completely to beasts and plants, the Anvil more closely resembles an abandoned forge world than a typical hive. The face of the planet is covered with obscure laboratories and sprawling factories hundreds of kilometres long. Its great hives are a twisting maze of steel and stone and unidentifiable composites under crystalline domes thousands of metres high. Endless piles of rusted machinery and drifts of scrap materials clog the streets, where the bones of men lie tangled in snarls of wire or the limbs of long destroyed walking machines. Above it all orbit silent stations whose corridors are choked with dust and shrivelled remains, and empty shipyards, some still with keels laid in their slips, waiting for shipwrights who will never come.
 
-35
-
 <!-- page 37 -->
 
 While seemingly of human design, there are precious few hints as to the identity or fate of the previous inhabitants or the nature and purpose of their industries. A few antediluvian vox systems broadcasting repeated messages in an indecipherable language through the echoing ruins and the sun bleached bones piled in the streets are the only evidence that humans lived here at all. A relative newcomer named Cort Saldanus—praised by his peers as a master navigator and voidman—discovered (and named) Aubray’s Anvil. Rumours abound that he forced an unknown rival to battle in orbit at this planet, his foe driven into the atmosphere by the force of Saldanus’s guns.
@@ -788,8 +720,6 @@ The sheer vastness of the ruins on Aubray’s Anvil presents a number of potenti
 –Sergeant Erist Holk
 
 Among the numerous reasons man has found to justify the pursuit of war and the wholesale slaughter of his fellow man, the love of a woman seems to be more justifiable than most. Once a pleasant planet known as Pastorus, this blighted, war ravaged world was relatively unknown until its discovery by the capricious Rogue Trader Marrus Seldon. On Pastorus, Seldon found an extremely advanced human society seemingly descended from an Imperial colony. They had a rudimentary knowledge of the God-Emperor, a wealth of ancient technologies, and even a small but well-trained navy of intersystem ships. Seldon, a devout follower of the God-Emperor and shrewd businessman, saw great potential for both conversion and archeotech trade. He brokered negotiations between the planetary governor, his dynasty, and the Ecclesiarchy that were extremely beneficial to all sides. It was during these long meetings that he met the governor’s young wife, and they began a long and passionate intrigue. Upon its
-
-36
 
 inevitable discovery, the governor furiously and forcibly ejected Seldon, his retinue, and the Ecclesiarchy delegation. In his leaving, Seldon raided the gubernatorial palace, taking his mistress with him and doing incredible damage. However, the planetary navy intercepted his ship, and a massive battle took place in low orbit. During the battle, Seldon’s mistress was killed and, maddened with rage, he declared war on Pastorus. He brought his not-inconsiderable martial assets to bear and invaded the planet, causing millions of deaths and untold destruction. Not long after the invasion, Seldon was killed when his ship was destroyed by saboteurs, and his forces bogged down fighting the well-equipped and highly trained professional armies of Pastorus. Now, decades later, the remains of Seldon’s armies are still entrenched on the planet they’ve renamed Seldon’s Folly, forever fighting the dwindling planetary defence forces. Unable to stop and unwilling to surrender, these armies have reduced the once-beautiful world to a smouldering, crater-filled warzone. Where the land is not poisoned it is radioactive, and the skies are clouded with chemical weapons and blackened by the smoke of charnel fires. Eventually, all life will be destroyed on Seldon’s Folly, and it will forever stand as a monument to one man’s jealousy and madness.
 
@@ -821,8 +751,6 @@ unknown, whether lost to time or suppressed by the Imperium, but the Inquisition
 
 from the nearby warp storms and makes everything the colour of a day old bruise. Beneath the broad marble avenues and numerous funerary buildings is a warren of thousands of kilometres of tunnels augered deep into the heart of the moon. These seemingly endless tunnels link colossal, city-sized ossuaries and great underground temples. Inside, the bones of countless billions lie stacked in these catacombs, marked with what appear to be purity seals and covered in painted tapestries. Where
 
-37
-
 <!-- page 39 -->
 
 there are not bones or the statues of saints, huge stone vaults with doors as strong and thick as a voidship’s armour are bored into the living stone. These vaults are locked with arcane locks of blasphemous technology and sealed with more of the cult’s purity seals. What they hide is anyone’s guess, and the Ecclesiarchy refuses to disclose any of its findings. To ensure that Redemption remains sacrosanct, the Ecclesiarchy has retained the services of a particularly pious and zealous Rogue Trader named Alessaunder Godwinne. With neither the manpower nor the ships to maintain a blockade in a backwater system in the far off Expanse, the Ecclesiarchy has contracted Godwinne to keep trespassers away from the moon. Godwinne, always eager to serve the Ecclesiarchy and the God-Emperor, has dedicated a small number of his ships and ground forces to the blockade, and has been given free reign to destroy any ships that do not heed his warnings to stay away. Attempting a landing on the moon is tantamount to suicide, and numerous brave or foolhardy treasure hunters who have made the attempt have been destroyed by Godwinne’s naval and ground forces. Redemption remains shrouded in mystery to this day, with the identities and crimes of its people hidden away in librarium vaults by the Ecclesiarchy. The Siren Star
@@ -832,8 +760,6 @@ there are not bones or the statues of saints, huge stone vaults with doors as st
 –Able Voidman Jak Plaice, former Gunner’s Mate of the Avarice. R
 
 umours abound throughout the Koronus Expanse of a lone star in an empty system that mourns for its lost children, the long-dead inhabitants of the worlds it holds in orbit. It’s said that this star sings a sad and deeply compelling song that can be heard through a ship’s vox systems throughout the system. This song calls out to voidfarers, promising them peace and leisure and protection in the loving embrace of the star. It causes pressed men and Rogue Traders alike to throw aside all caution and run straight to the heart of the system in search of the source of this song. Those that succumb to the Song disappear into the void, never to be seen again. Some say that the star itself swallows ships and crews whole. Others say vile xenos live in the system, and they use the Song to lure in unsuspecting ships for their unspeakable designs. Others say it’s daemons or spirits or one of a hundred other horrors cooked up by the over active imaginations of voidmen. No matter the cause, some version of this story can be heard in every tavern, public house and ship’s mess in the Expanse. While none agree on where this star lies and what danger it hides, they all agree
-
-38
 
 on one point. The only voidmen known to have seen the star and lived to tell the tale were among the crew of the doomed tradeship Avarice. Avarice, an extravagantly appointed Dauntless-class light cruiser formerly of the Imperial Navy, was the pride of a shipping fleet owned by a Rogue Trader named Graydon Gekkonidae. She disappeared with all hands, including her dashing captain, somewhere in the Heathen Stars region. A few years later, voidmen claiming to be the sole survivors of the Avarice began turning up in Port Wander and Footfall, spinning tales of a system where the star sang a song full of promise and hope. A song that drew their ship in and caused them to be dashed apart in an asteroid field by a violent warp storm. Being common deck hands, none could accurately describe where they’d been shipwrecked, but they all agreed that they were in or around the Heathen Stars region, and what they heard coming over the ship’s vox was irresistible to even the most jaded and stalwart voidman. Rumours spread, and eventually the story passed into legend.
 
@@ -853,8 +779,6 @@ hazards, the only detail included in the report of any interest is the notation 
 
 unknown and obvious xenos origin, some ruins on a few of the outer planets, and a strange, lingering radiation that disrupts auger arrays. The most notable thing about this system, aside from its desolation, is the “celestial anomaly,” a sharp, keening wail that seems to emanate from Devia Sirenum itself. The star emits a jumble of frequencies that are picked up on nearly every wireless system used in shipboard and in-system communication. What causes this star to sing and broadcast its songs to passing ships is unknown; it could be a natural phenomenon, or the work of some daemon or even some ancient xenos technology. Whatever the cause, it is this noise that gives Devia Sirenum its more common nickname, the Siren Star. The star’s song drives men to distraction or madness, and compels them to make all possible speed toward the centre of the system and the embrace of the star’s fierce glow.
 
-39
-
 <!-- page 41 -->
 
 Aside from the star and its song, there are a multitude of other threats within the system that make travelling through it a dangerous proposition. Dense asteroid fields, dangerous gravitational tides, and vicious solar storms that can blow up without a moment’s notice present constant navigation hazards. Pirates lurk among the asteroid fields close to the centre of the system, preying on the unfortunates who are lured in by the mysterious star.
@@ -870,8 +794,6 @@ The pirates are a group of human predators from somewhere in the Expanse. Whethe
 #### Xenos
 
 Vile xenos pirates have set up shop in Devia Sirenum and are preying on the unfortunate, misguided victims of the star’s Song. They could be Eldar Corsairs, Ork Freebooters or even some home-grown xenos terror that the Game Master would like to unleash on the players. Whomever they are and wherever they come from, due to their alien nature they are immune to the song of the Siren Star. Game Masters should use the stats for Eldar Corsairs and Ork Freebooters from pages 376-377 of Rogue Trader, or feel free to create some new race using the rules and stats found on pages 364-369 of Rogue Trader. Their ships will typically be Eldar light cruisers like the Memory of Lament from page 62, or the Onslaught Ork Raider from pages 209-210 of ROGUE TRADER. For campaign specific xenos created by the Game Master, their ships should be based on the Wolfpack Raiders as described on page 209 of ROGUE TRADER.
-
-40
 
 ## Somnium VIII
 
@@ -895,8 +817,6 @@ Somnium VIII lay undiscovered and unmolested for centuries, spinning in its anci
 
 one by one to some unspeakable madness. The remaining survey teams were immediately recalled to their ships, some of their number already slowly drifting into madness. Numerous stopgap solutions were proposed. First, the controlling parties attempted a series of rotations in which personnel would spend limited amounts of time on the surface before being rotated back to their ships. This turned out to be a logistical nightmare—some could withstand the madness for weeks, while others succumbed after a single night. They brought in hired psykers to help shield their workers, which worked until the psykers succumbed or were destroyed by their powers due to the strain. One Rogue Trader sent down a survey team escorted by an Untouchable, one of those strangely gifted individuals with no warp presence, and he reported being completely unaffected by the madness...until the Untouchable was killed in an accident. It seemed that no matter what was tried, luck or fickle fate would conspire against them. It became increasingly difficult to operate on the planet. The surveying and construction of facilities staggered and lurched along. Work constantly stopped and restarted as people went mad and equipment was destroyed. Eventually, with the entire operation haemorrhaging gelt and the dates for starting production constantly pushed back, the largest of the interests cut their losses and left. This started a failure cascade that saw the confederation dissolved as each investor took what they could and ran. Eventually,
 
-41
-
 <!-- page 43 -->
 
 #### THE MADNESS OF SOMNIUM VIII
@@ -910,8 +830,6 @@ the half-built outposts, camps and mines collapsed into ruin and Somnium VIII fe
 #### THE LURE OF RICHES
 
 Everyone who knows the history of Somnium VIII knows that operating there spells almost certain doom. The draw of its wealth outweighs the risks however, at least in the minds of some, and over the years everyone from powerful Rogue Traders and Imperial organisations to small-time strip mining outfits has attempted to exploit the riches of this God-Emperor forsaken world. The
-
-42
 
 failures of the past are well known and well documented, and every fool who makes the gamble is convinced that they have the answer and the ability to keep an operation running. So far, no one has managed it. Somnium VIII has ruined more fortunes and killed more men than can be easily counted.
 
@@ -931,8 +849,6 @@ citadels built of a curiously unknown black metal jut out from the sands and roc
 
 The Disciples of Thule discovered Illisk after following up on log entries regarding contact between xenos worlds and the Imperium, found within the famous Dolorium Vaults in 745.M41. After collating the data from hundreds of servitor-manned probes, they located what they thought was the location of a possible lost Explorator colony: the planet Illisk. Months of searching and research led the team to the conclusion that Illisk may have been visited by the Adeptus Mechanicus millennia ago, but for whatever reason they chose to not establish any settlements here. It was while probing the polar citadels that the Thuleans made one of the largest discoveries within the Koronus Expanse. Magos Egan Vaughn, a devout disciple of Magos Solus Kanceme, and his team were exploring the ruins of the Arctic citadel in an attempt to discover what power sources were being used to keep the citadels’ systems operational, when they discovered a shaft leading down deep beneath
 
-43
-
 <!-- page 45 -->
 
 the planetary surface. Taking a lift that ran the length of the shaft, they descended into a cavernous chamber with dimensions exceeding the limits of their hand-held auspex scanners. So immense was this chamber that it had its very own ecosystem, complete with weather and unique life forms. While this was noteworthy, it certainly wasn’t remarkable. As the team pressed on they soon discovered other rooms packed with cogitator arrays and logic-engines. Soon, they uncovered more chambers filled with an array of computation devices and monitors. In fact, beneath the planet’s surface rested billions upon billions of computation and calculating systems of xenos design.
@@ -948,8 +864,6 @@ As work progressed into understanding the scope and function of this machine wor
 #### PICKET SHIPS
 
 Once the significance of Illisk was discovered, the Thuleans wasted no time in bringing in ships to protect this world from scavengers and exploitation by those with interests contrary to their own. With the exception of the handful of Rogue Traders who have entered in a compact to assist the Disciples of Thule with their project, no one else has set foot upon Illisk.
-
-44
 
 Although the Thuleans maintain an exploration outpost on the world and have done so for years, there is still scant evidence of human habitation. Every so often an Explorator ship visits the system, but it seldom remains in orbit long. So far, the system’s relative obscurity and secrecy have kept it out of the way of Rogue Traders pushing their way into the interior of the Expanse, but on more than one occasion that peace has been disturbed by the arrival of pirates, raiders, or the frightening Rak’Gol. None of these incursions has managed to disrupt investigations, but the Thuleans are cautious all the same.
 
@@ -979,8 +893,6 @@ A world of lost and forbidden technology, Illisk is rich for exploration. The Ga
 
 Those Captains lucky enough to find work with the Disciples of Thule can expect to transport goods and cargo to and from Illisk, ferry disciples into and out of the Koronus Expanse, and other jobs of a clandestine nature. The Disciples of Thule are very careful about who they select to enter into a compact with, and typically choose ships with crews who have a large number of worshippers of the Omnissiah. This not only ensures that there will be little difficulty in communication between the two parties, but also makes sure that their interests are protected. There is one tale, told in hushed whispers, of the Rogue Trader Allandra Abaddos, who attempted to betray the Disciples of Thule to the Holy Inquisition. The luckless captain was ambushed by Explorator vessels at the entrance to the Maw, her ship crippled, boarded, and subsequently destroyed before anyone could come to her aid. The Inquisition lodged protests with the Lathes, and some more militant Inquisitors are said to have begun bloody investigations into the Disciples. As for Abaddos, the more apocryphal tales say she still serves those she betrayed as a servitor on Illisk.
 
-45
-
 <!-- page 47 -->
 
 ## The Serpent’s Cradle
@@ -990,8 +902,6 @@ Those Captains lucky enough to find work with the Disciples of Thule can expect 
 –Haspshur Gray, Hive Sibellus Scum W
 
 ithin Winterscale’s Realm there is a mysterious clutch of worlds orbiting a pair of ancient stars. Not much is known about these worlds, aside from rumours overheard in the dens of inequity and dark whispering corridors of Footfall and Port Wander. These tales speak of the planets of the Serpent’s Cradle; where the air is pure and the water sweet, worlds that can heal any ailment. They also speak of gems the size of a human’s hand that can easily be plucked from the ground—virtual paradises, according to the storytellers. However, they also add a dark shadow to these stories. They say that those who attempt to visit these worlds never return. They either waste away from hunger and thirst as they live on; drooling in ultimate peace and contentment, or some sinister protector of these worlds murders them before they can leave. Though they claim to speak from experience, none of the tale-tellers can explain how it is these stories are known if no one ever leaves these worlds alive, leaving most of what’s known about these worlds open to speculation. The system known as the Serpent’s Cradle is an unusual arrangement of worlds orbiting the Serpentis Stars. These twin stars, Serpentis Alpha and Serpentis Beta, are ancient blue stars—resembling dazzling sapphires burning in the void. The planets of this system orbit the stars in a unique double-helix pattern. Every world in the Serpent’s Cradle eventually passes between the binary stars, what’s referred to as the ‘Cradle,’ and in the process they are exposed to massive amounts of severe radiation. Despite this fact, the habitable worlds remain green and lush with their own ecosystems and unique flora and fauna. The high number of worlds that can support life in this system is another unusual property. This has led those few adepts and savants who think they know about this system to postulate that the system was somehow engineered. However, until some credible data turns up, this will never be confirmed. It is often speculated that Sebastian Winterscale visited theses worlds and was the only one to ever escape them unharmed. His crew often spoke of a meticulously kept journal detailing his journeys and encounters. If this information is true, then perhaps there’s some information to be found about the Serpent’s Cradle and the worlds within it. Yet, if he or his crew did indeed visit these worlds, none of them ever spoke of it publicly, and Winterscale’s journal has
-
-46
 
 never been found. Other Rogue Traders and members of the Disciples of Thule have tried to explore the worlds of the Serpent’s Cradle, but most were either lost or have found nothing to corroborate the spacer tales about this system. There are twelve planets that orbit the ancient binary stars, and the system is surrounded by a massive asteroid belt that likely formed as a result of the tremendous gravimetric stresses the stars placed on the belt when the system was first formed aeons ago. An ancient log purported to have been recovered from an automated servitor-piloted drone have reported that the habitable worlds appear to be in a state of evolutionary suspension—that is, the planet’s ecology has been the same for the past several thousand millennia! The purpose for this can only be guessed at, however, this type of stagnation is only commonly found on Eldar Maiden and Exodite worlds to speed up the growth of the planet’s vegetation in order to support future colonies. Given the distinct lack of Eldar presence in the system (aside from the occasional pirate and corsair fleet), it would appear that this practise is no longer limited to their worlds alone.
 
@@ -1011,8 +921,6 @@ of Eldar craft. They say that these reavers and pirates show no mercy, and that 
 
 While the exact nature of the system remains to be explored, over the past 800 years since the opening of the Maw Passage from the Calixis Sector, many have passed by (or through) the system. Explorator fleets of the Disciples of Thule have attempted to make forays into the system for their own obscure purposes, and they have been willing to share at least part of their findings—however meagre they are. At least twelve bodies, not including the massive Serpent’s Belt of asteroids, orbit the twin stars of the Serpent’s Cradle. Of these, three worlds, documented and surveyed by long range auspex scans, appear to support life, although the Adeptus Mechanicus and the Navis Nobilite suggest that there may be more hidden from their augur arrays. The star system is very large, and the augur scans of the Mechanicus have only covered a small faction of it at a long distance. Each of these worlds supports an abundance of lush plant life that thrives in the strange radiation and electro-magnetic fields of the Cradle. It’s thought that primitive animal life may also exist on these worlds as well, although only a landed expedition could confirm this. Naturally, spacers tell tales of giant armoured lizards as big a hab block and herds of herbivores wandering the plains. None of these stories can be confirmed, however. Closest to the twin stars, on the inner reaches of the socalled “life zone,” a lush tropical world has been discovered. Blanketed in thick jungles and craggy mountains, this world is thought to hold untold secrets deep beneath its canopy of verdant vegetation. Long range arrays have found images of strange structures on the surface, but nothing to show that anything beyond the primitive jungle fauna exists—nothing to show who built them without getting a closer look. The second world, perhaps the most Terra-like world in the system, is covered in a wide variety of vegetation and stable tectonics. In the last century, Magos Paulius Strennus of the Adeptus Geologica, has taken on the task of compiling the scattered and fragmented reports from voidsmen and various other “reliable” sources. Magos Strennus postulates this world to be millions of years old, though it appears to be held in a state of geological stasis. What is causing this or why is unknown, but the planet does show tell-tale signs of being engineered. Thick forests of evergreen plants and whispering plains can be seen from the preliminary surveys taken. Additionally, structures similar to the other two worlds have also been noted here as well.
 
-47
-
 <!-- page 49 -->
 
 #### THE NATURE OF THE SERPENT’S CRADLE
@@ -1021,8 +929,6 @@ The nature of the Serpent’s Cradle and the threat it presents has been deliber
 
 The last world identified is one that is dominated by deep oceans. Small chains of islands are scattered across the water in groups of archipelagos. Some of these islands have been identified as being ecosystems unto themselves—self contained worlds within a world. Naturally, like the other worlds located, this third planet also has structures and ruins on several of the islands. However, unlike the other two worlds, many of these structures and buildings appear to be tribal and occupied. That the probes and scans can reveal no more detail about the inhabitants has proven very disconcerting for the magos of the Adeptus Biologis aboard Altar-Templum-Calixis-Ext-17.
 
-48
-
 #### PSYCHIC PHENOMENON
 
 Aside from the other strange phenomena concerning the Serpent’s Cradle, many of the psykers and diviners of the Koronus Expanse and the Imperium have noted that there is something psychically “unnatural” about this system. Astropathic communication within the reaches of the Serpent’s Cradle seem to be muted somehow, as if there is some kind of background noise interfering with the sending of messages. Castings of the Emperor’s Tarot, both within and without the system, all point to some ancient force waiting and watching over the system.
@@ -1030,8 +936,6 @@ Aside from the other strange phenomena concerning the Serpent’s Cradle, many o
 <!-- page 50 -->
 
 THE ORKS OF UNDRED-UNDRED TEEF • THE ELDAR • THE KROOT • THE RAK’GOL • THE STRYXIS • CHAOS REAVERS • IMPERIAL ORGANIZATIONS
-
-49
 
 <!-- page 51 -->
 
@@ -1042,8 +946,6 @@ THE ORKS OF UNDRED-UNDRED TEEF • THE ELDAR • THE KROOT • THE RAK’GOL •
 –Rogue Trader Hadarak Fell B
 
 eyond the Imperium’s borders, the untamed wilds of space hold myriad threats and infinite dangers. Few are more treacherous and more resilient, however, than the threat of the xenos. Long forgotten alien empires lurk trapped within the darkest reaches of the Koronus Expanse, waiting to for some unlucky Rogue Trader to stumble across them. Deadly as they are, however, they can at least be conquered by humanity’s superior knowledge of star travel, righteous hatred, and nigh-infinite resources. Worse are the races who have mastered the secrets of interstellar travel. The destructive Ork hordes, the mercenary Kroot, the capricious Eldar, and the ravenous marauding Rak’Gol are all threats within the Expanse that wise Rogue Traders heed. Of course, they are not the only dangers one may face. Myriad human interests h a v e travelled into the Expanse in the wake of Rogue Traders, and many are just as likely to become an Explorer’s foe as an alien warship.
-
-50
 
 #### TOUCHED BY THE FATES
 
@@ -1073,8 +975,6 @@ discouraged from acts of brutality and senseless violence. By the early eighth c
 
 Undred-Undred Teef consists of a dozen systems within the Accursed Demesne. Four of these are reasonably well-known to humanity through the recollections of Ork Freebooterz hired by unscrupulous Rogue Traders, and survivors’ tales of those who have passed nearby: barren Krakskull, smokewreathed Snagruz, the broken moons of Stompgit, and the iron desolation of Tusk. Perhaps fittingly in a place where Ork pirates are the dominant variety of greenskin, Undred- Undred Teef has little in the way of a permanent population. Freebooterz travel
 
-51
-
 <!-- page 53 -->
 
 to and from Undred-Undred Teef with regularity, with Kaptins and Oddboyz using their time amongst other Orks to trade and repair, while the common hordes clash on the worlds below in pointless battle solely for the sake of fighting. The workshops and mines and other lingering traces of civilisation change hands frequently, often abandoned when an Ork seeks to see the stars again, to be taken over by another some weeks or months later.
@@ -1082,8 +982,6 @@ to and from Undred-Undred Teef with regularity, with Kaptins and Oddboyz using t
 #### KRAKSKULL
 
 A vast and barren world beneath a searing white star, Krakskull only barely supports life. A complete lack of native life has allowed Orkoid flora and fauna to spring up in places, though the general lack of moisture and the blistering heat make this difficult at the best of times. Surrounded by a dense asteroid field, only the smallest vessels can reach Krakskull safely, and few non-Orks are reckless enough to make the attempt. These asteroids hang closely enough to the world that, on occasion, orbital collisions (often between two asteroids, but sometimes between a ship and an asteroid) knock them deeper into Krakskull’s gravity, causing them to plummet and cause vast devastation. For the most part, however, the dense clouds of asteroids, dust and debris cause fleeting, faint patches of almost-shade, diffusing the harsh light of Krakskull’s star. Much of the life on Krakskull is migratory, following these patches of respite and sheltering in the deepest craters to avoid the worst of the sunlight.
-
-52
 
 The settlement of Skulltown is the only lingering presence of civilisation anywhere on Krakskull. Located on the walls of a long, deep crater-canyon, the lower tiers of the town are equal parts scrap pile, mineworks and refuse dump, all tended by hordes of Gretchin who work “Da Drops” for salvageable materials, edible fungus and Squigs, and useful minerals. Further up are the rough workshops of Mekboyz and other Oddboyz, and the huts of the common boyz who frequently roam out across the surface on ramshackle vehicles to do battle with one another or to carve up the wreckage of a ship that didn’t survive passage through the asteroid field.
 
@@ -1109,8 +1007,6 @@ Though no longer functional, the colossal bulk of this derelict vessel still han
 
 The number of Orks within Undred-Undred Teef is growing more rapidly with every passing year. As the months pass, new Orks are spawned, while at the same time, new ships full of grizzled Freebooterz burst from the Warp to see Stompgit’s reflected glow, knowing that they’ve come to the right place. The Orks do not speak of it openly, for there is no need to speak of things that everyone knows. A Waaagh! is forming. Though not fully formed yet, it is only a matter of time. Still the Orks fight amongst themselves, raging against one another for a place of dominance within the glorious times to come, and the remaining few Kaptins not already subordinate to a greater Ork engage in vicious battles and cunning raids to see who will lead an army of billions of Orks. Waaaghs! have been encountered by the Imperium countless times, and they are seldom easily halted. Aside from the obvious orky pull of an immense green tide of destruction, one thing seems to unite many of the Waaaghs! on record: the presence of Gargants. Waaagh! Gulgrog was different, and it appears that its successor will follow suit; originating from a region where piratical raids and ship-to-ship combat is the norm, the Orks of Undred-Undred Teef are primarily Freebooterz, concerned with looting and stealing as much as they are with butchery and war. No Gargants were sighted amongst their forces; indeed, their forces never made any actual landings upon inhabited worlds before they hit Port Wander, and during the siege, the conditions allowed for large scale boarding actions at most.
 
-53
-
 <!-- page 55 -->
 
 #### GATHERING FREEBOOTERZ
@@ -1118,8 +1014,6 @@ The number of Orks within Undred-Undred Teef is growing more rapidly with every 
 Though many Orks flock to the coming Waaagh! that is building in Undred-Undred Teef, there are still countless Freebooterz across the myriad systems of the Expanse, searching for loot and plunder. Some of these Freebooter Kaptins see the gathering Waaagh! as an opportunity, and are struggling to amass as much power and resources as they can grasp before it begins, to improve their own standing in the coming storm. Others simply can’t stand waiting around, and every so often Undred-Undred Teef vomits forth streams of Ork ships filled with excited and impatient boyz. No small number of Orks, however, have turned away from Undred-Undred Teef and its building Waaagh! Many do so out of a naturally rebellious or contrary streak, the feeling that no Ork’s going to tell them “wot’s wot.” A handful of ambitious Orks simply think they could do a better job of piracy and mayhem on their own, rather than under the claw of some Warboss. Then, there are those who made their own bid for power, failed, and survived the wrath of the three rival Freebooter Kaptins long enough to flee. Those Orks who have left Undred- Undred Teef (on their own or as part of a small band) are most likely to end up working with a Rogue Trader.
 
 In place of Gargants, then, it seems that the Orks of Undred-Undred Teef are more inclined to build starships than terrestrial war engines. Even amongst the smaller gatherings of Freebooterz, the Ork vessels encountered tend to be more ambitiously designed, constructed with better components (whether stolen or manufactured) and built more solidly than might be expected, as if the Mekboyz are lavishing greater care and attention upon their creations for some unknown reason. In one case, which has plagued human efforts to exploit the Expanse intermittently over the centuries, is this particularly evident— the infamous “battlekroozer” known as Da Wurldbreaka. At the heart of the Ork fleet that besieged Port Wander was a colossal Ork vessel, identified through unclear and poorlytranslated Vox-transmissions as Da Wurldbreaka. The same ship had been seen for decades, maybe even centuries before that, always slightly different than it had been before, always larger than its previous sighting. As the Ork hordes have grown again since Waaagh Gulgrog’s
-
-54
 
 defeat, sightings of a ship tentatively identified as Da Wurldbreaka have increased also, and rumours suggest that it is commanded by a powerful, cunning and ruthless Ork who cannot be stopped. Scholars of the Adeptus Mechanicus and the Inquisition have theorised that this Ork society, so predicated upon combat between starships, has focused its religious fervour onto a starship, where other Ork empires revere Gargants. The only obvious conclusion, then, is that Da Wurldbreaka is this iconic vessel, the creation that represents the Ork gods. Consequently, a vast bounty exists upon Da Wurldbreaka, offered by the Inquisition and Imperial Navy to any who can bring back proof of its destruction, in the hope that without this vessel, the Waaagh! may stall.
 
@@ -1151,8 +1045,6 @@ Movement: 5/10/15/30 Wounds: 56 Fate Points: 2 Skills: Awareness +10 (Per), Bart
 
 powerful enough to kill him outright, such as poison, disease, extreme temperatures, or even suffocation. Any environmental condition he cannot ignore, such as drowning and vacuum, he gains a +30 bonus to any Toughness Tests to resist, instead. ††Make It Work: Unreliable Ork weapons are not Unreliable in an Ork’s hands. †††Might Makes Right: Amongst Orks, Morgash can use Intimidate whenever he must make a Command Test. ††††Mob Rule: Morgash adds +10 to his Willpower for each Ork within 10 metres. Armour: Kustom ‘Eavy Armour (Body 7, Head 4, Arms 3, Legs 3). Weapons: Da Rippa (2d10+20 R; Pen 5; Tearing, Unbalanced), Morgaash’s Kustom Blasta (Basic; 100m; S/2/–; 2d10+7 E; Pen 8; Clip 13; Reload 3 Full; Blast (2) Inaccurate, Overheat, Recharge, Unstable), Skatta Kannon (Pistol; 30m; S/–/–; 1d10+6 I; Pen 0; Clip 6; Reload 2 Full; Inaccurate, Scatter, Tearing). Gear: 4d10 Ork teeth (“Teef ”), shiny bitz, scavenged machine components and trophies, 3 spare clips for the Kustom Blasta, 2 spare clips for the Skatta Kannon, crude hand vox, fancy hat, Da Wurldbreaka, dozens of Gretchin. WAAAGH!: When Morgaash charges, he may make his three attacks from Lightning Attack, rather than one—all three attacks gaining the charge bonus. In addition, the first time he charges in a combat, all other Orks who charge that turn may make one additional melee attack.
 
-55
-
 <!-- page 57 -->
 
 #### DA WURLDBREAKA
@@ -1166,8 +1058,6 @@ Looted Drive, Warp Engines, Multiple Void Shield Arrays, Air Pumps, Boyz Barrack
 #### Supplemental Components
 
 Prow ‘Eavy Gunz Battery (Macrobattery; Strength 6; Damage 2d10; Crit Rating 4; Range 3) Prow Zzap Kannonz (Lance, Strength 2; Damage 1d10+5; Crit Rating 3; Range 9) Port ‘Eavy Gunz Battery (Macrobattery; Strength 6, Damage 2d10; Crit Rating 4; Range 3) Port Gunz Battery (Macrobattery, Strength 1d5+4; Damage 1d10+2; Crit Rating 5; Range 10) Starboard ‘Eavy Gunz Battery (Macrobattery; Strength 6; Damage 2d10; Crit Rating 4; Range 3) Starboard Gunz Battery (Macrobattery; Strength 1d5+4; Damage 1d10+2; Crit Rating 5; Range 10) Dorsal Pulsa Rokkitz Battery: Too small and short-ranged to act like true torpedoes, these bizarre rockets generate concussive shockwaves, gravity pulses and magnetic fields that disrupt enemy vessels (Macrobattery, Strength 1d5+2, No damage, but target suffers a –5 per hit to Manoeuvre during the next turn, Crit Rating N/A, Range 5) Dorsal Weirdboy Towerz (Strength 1d5, Damage 2d10, Crit Rating 4, Range 3, May be fired as either a Macrobattery or a Lance, choose each time the weapon fires before rolling any dice. If fired as a lance and any single hit rolls an 18 or higher for damage, this Component is immediately destroyed from a backlash of WAAAGH! energy.) Da Face of Gork: A huge Ork-like visage dominates the ship’s prow. In addition to being heavily armoured, (already totalled into the prow armour) and dealing a total of 4d10+24 damage when ramming, the immense maw of the face is hinged and can be opened as Da Wurldbreaka approaches a victim, only to close down over it, allowing for boarding parties to swarm over in vast numbers through the boarding tunnels within the face. When attempting to Board an enemy vessel, if Da Wurldbreaka passes its Pilot (Starships) + Manoeuvrability Test by two or more degrees, then the jaws will latch on, dealing 1d5 damage to hull integrity, and granting the Orks an additional +20 bonus on the opposed Command Test to win the subsequent boarding action. Loot Hole: A vast and cavernous chamber where piles of loot can be found. Often the site of vicious battles as different ship-board factions fight over particularly good bits of loot. Capturing Da Wurldbreaka—a difficult prospect to say the least—with this component intact grants the captors 300 Achievement Points from the sheer quantity of plunder contained within. Trakta Beams: Da Wurldbreaka’s Trakta Beams impose a –20 penalty to all Pilot (Space Craft) + Manoeuvrability Tests made by a single enemy vessel within 4 VU, chosen during Da Wurldbreaka’s Shooting Action.
-
-56
 
 <!-- page 58 -->
 
@@ -1199,8 +1089,6 @@ Keywords: Military Locating such a hard-to-reach target is one thing, but destro
 
 Keywords: Exploration, Military An enemy that retreats shall return to avenge himself. An enemy crushed utterly vanishes from all but memory. Survivors from an assault upon a pirate base will tend to scatter deeper into
 
-57
-
 <!-- page 59 -->
 
 their labyrinthine domain aboard whatever ships they can muster, ready to regroup and re-establish their operation again elsewhere. Orks, being particularly persistent, have even been known to return to old bases and reclaim them rather than moving elsewhere. It typically takes some weeks to track down and wipe out those scattered survivors.
@@ -1208,8 +1096,6 @@ their labyrinthine domain aboard whatever ships they can muster, ready to regrou
 #### MISFORTUNE: ORK RAIDERS
 
 Whether raiding and extorting tribute from settled worlds, assaulting ships for salvage and slaves, or simply picking a fight for the sake of fighting, a number of Orks have set upon the Explorers’ holdings or interests, or even the Explorers themselves. Leaving them to raid and battle until they tire of it will be costly, but it will take a concerted effort to drive them off. This Misfortune can be used whenever the players suffer a Misfortune during their Endeavours. Nuisance Misfortune: The Orks are few, thankfully, numbering only a raider or two. At this stage, they are more of an inconvenience than a menace, but where Orks do battle, more Orks are sure to follow behind in time. This Misfortune, if not dealt with, causes the Explorers to lose 1 point of Profit Factor. Grim Misfortune: A squadron of raiders—five or six ships in total—represent difficult times and a significant threat to the Explorers’ efforts. This Misfortune, if not dealt with, causes the Explorers to lose 2 points of Profit Factor. Calamitous Misfortune: Under the leadership of a feared Kaptin, several squadrons of Ork raiders and a kroozer set about plundering and ransacking the Explorers’ interests. It will take considerable effort, time and bloodshed to end this menace. If not dealt with, this causes the loss of 4 points of Profit Factor.
-
-58
 
 ## The Eldar
 
@@ -1247,8 +1133,6 @@ The Eldar of Craftworld Kaelor are more aware than most of the consequences of s
 
 -From the Journals of Mallachai Stern, 097.816.M41 I have heard the xenos, the effete and decadent Eldar, are a shattered and sundered people, a shadow of their former power in the galaxy. I can certainly believe it-I have seen worlds with their ruins, worn down by time and neglect. I have also heard that the Eldar worship many gods, an entire pantheon as if they were primitive savages. Ha! If it is true, that they pray to a host of weak deities and buttress their faltering faith behind a mob of gods, it’s no wonder they are in decline while humanity’s fortunes ascend. After all, we have one god, the God-Emperor, and in His light, all lesser gods are less than nothing.
 
-59
-
 <!-- page 61 -->
 
 mislead such Imperial forces that they encounter. When forced into battle, however, the Kaelor warhost attacks without mercy. Unlike some other Eldar Craftworlds, who may see a host of equal threats in a hostile galaxy, Kaelor regards the Chaos powers as the most dire. The Farseers of Kaelor actively oppose the forces of Chaos, and they often guide the dragonships and Aspect Warriors of their kin to skirmishes and assaults that serve to hinder the servants of the Dark Gods.
@@ -1256,8 +1140,6 @@ mislead such Imperial forces that they encounter. When forced into battle, howev
 #### THE CHILDREN OF THORNS
 
 Perhaps unusually, the Eldar pirates known as the Children of Thorns seem completely oblivious to whatever it is that has the other Eldar factions so concerned—oblivious, or entirely uncaring. This faction seems to stand aloof from other Eldar, not deigning to involve itself in their business. However, even they seem to be arriving in the Expanse with greater frequency in the last century—or are simply becoming bolder in their attacks and raids. Vicious and sadistic even by the standards of their kind, the Children of Thorns are said to prize stealth and surprise over all other strategies, ensuring that attacks can rarely be defended against as fleets of lightning-fast black-hulled raiders appear from nowhere bearing hosts of shrieking, darkly graceful beings who seem to desire only to inflict bloodshed and pain. Few humans have faced the Children of Thorns and lived, but those lucky survivors report seeing tall, gaunt figures, enclosed fully in black armour covered in barbs and blades. They whimper about the capricious maliciousness of their foe, how they vanish as quickly as they appear, and how many of their victims seem to vanish with them. Disturbingly, the Children of Thorns appear to have grown bolder in recent years, appearing more frequently and hiring out their services to unscrupulous humans, promising ruination
-
-60
 
 to their erstwhile ally’s enemies in exchange for... something. Nobody is entirely certain what it is that the Children of Thorns accept in payment, for no man will admit to hiring them, but more than a few colonists have been redirected from their intended destinations, never to be seen again.
 
@@ -1283,8 +1165,6 @@ Techniques), Sprint, Swift Attack, Touched by the Fates, Two Weapon Wielder (Bal
 
 †Eldar Forceshield: Appearing as little more than a gemstudded fin protruding from Caeluthin’s left vambrace, this arcane device projects a powerful force field capable of turning aside even the deadliest attacks. A Forceshield has a Protection Rating of 50. When hit while the device is active, roll d100. If the roll is equal to or less than the Protection Rating, the hit’s effects are ignored—though the attack may still have an effect upon other creatures in the vicinity, such as weapons with the Blast quality (roll separately for multiple hits). If this roll is also a natural 1, then the field has overloaded, and will not function until repaired. Weapons: Shuriken Pistol (30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Rld 2 Full; Reliable), Eldar Power Sword (1d10+8 E; Pen 6; Power Field, Balanced). Gear: Three clips of shuriken pistol ammunition, waystone gem, xenos-crafted medikit, xenos-crafted void-sealed armour (grants full life support, long-range encrypted vox, auspex and Dark Sight, and contains inbuilt void impellor units which grant Flyer 12 in null gravity), Webway Key, collection of runic talismans (charms), the Memory of Lament.
 
-61
-
 <!-- page 63 -->
 
 #### MEMORY OF LAMENT
@@ -1303,8 +1183,6 @@ Prow Pulsar Lance Battery x2: (Lance; Strength 1; Damage 1d10+3; Crit Rating 3; 
 
 • Master Starfarers: The Eldar are some of the most skilled voidfarers in existence, and their ships are designed to make the most of their talents. Any Eldar aboard an Eldar vessel may re-roll any Piloting Tests for Manoeuvre Actions. • Starcannon Accuracy: The accuracy of Eldar gunners grants a +10 to Ballistic Skill Tests made to fire a starcannon cluster batteries. This bonus does not apply to the Pulsar Lance.
 
-62
-
 <!-- page 64 -->
 
 #### USING BAHARRUDOR AND THE MEMORY OF LAMENT
@@ -1319,15 +1197,11 @@ Alongside the Twilight Swords, the Crow Spirits have been a constant presence in
 
 so inexplicable an origin, none have ruled out that they may originate from somewhere else. Interestingly, the most well-thought out suggestion as to the Crow Spirit’s base of operations comes from the Imperial Navy squadrons assigned to guard Port Wander. In their long years fighting Eldar Corsairs, some Navy officers have encountered large Eldar void-stations. One of these “Haven-class spires” could serve as a base for extended periods of time, and be hidden in almost any star system or vast nebula. As with both the forces of the Craftworld Kaelor and the Twilight Swords Corsairs, the Crow Spirits have become even more active in the last few decades, as if some part of their unknown plan was approaching a crucial point, or perhaps as if some event had spurred them to greater action. However, many of their recent actions have been just as perplexing as the pattern of their attacks. On a dozen occasions within the last thirty years, Crow Spirits ships have been sighted in direct and vicious conflict with ships of other Eldar, most frequently those of the Children of Thorns, but occasionally those of the Twilight Swords or Kaelor as well. While such violence between different factions of Eldar is not unknown, the frequency and brutality of these battles is unsettling; what could drive the Eldar to turn on their own kind so aggressively? Extensive divination, including several hundred readings of the Emperor’s Tarot by Inquisitorial seers and the Astropaths of paranoid Rogue Traders have proved to be of little benefit. The majority simply produce no result whatsoever, while a few predict what a handful of others have foreseen: an unholy green light, worlds stripped of inhabitants, a great pale horror, a cataclysm given form and substance, and the screaming of the ghosts of those slain long ago. Worse still, something unspeakable plagues the dreams of psykers across the Expanse, passing from memory upon waking but leaving the impression of some vast and dreadful presence moving slowly through the void, leaving only silence and death in its wake.
 
-63
-
 <!-- page 65 -->
 
 #### AMONGST THE CROWS
 
 The Eldar have long been a spacefaring race, and many ancient traditions have built up over the ages. The complex nature of Eldar culture, and the mingling and evolving of cultures since The Fall, means that no two fleets of Eldar vessels are structured in quite the same way, and though there are common themes and shared elements, there are as many differences—particularly where groups of Eldar are isolated from their kin. Within the Crow Spirits, the following is true. At their head, leading each and every ship, is a Craftmaster, or Athkion as it is known within the Crow Spirits’ traditions. As a spacefaring culture, the role of a Craftmaster is not entirely dissimilar to that of a Rogue Trader or pirate captain. Subservient to the Craftmaster are several individuals of significance. The two chief advisors of a ship’s Craftmaster are known as the Bloody Hand, or Kaelamen, a deadly warrior and bodyguard—who advises in all matters of warfare, and the Silent Hand, or Istaurmen, who is a skilled intelligence-gatherer, spy, and diplomat. Depending on the inclinations of their Craftmaster, either or both may also have skill as assassins and saboteurs. Alongside the Hands, are Voidspeakers, powerful psykers who communicate with other parts of the fleet and foretell the future to better guide the Crow Spirits. Finally, are the Bonesingers, who are artisans responsible for growing and shaping all kinds of Eldar technology, and in the case of those aboard a starship, are responsible for repairing it in battle as well. Above and beyond all these, however, are the Infinity Circuits of each ship. Containing the bound and conscious souls of past crew, each Infinity Circuit, like the far larger versions
-
-64
 
 which form the hearts of Craftworlds, communes with the living to guide and advise them, adding the experiences of past generations to aid those who live now. With the Crow Spirits, this organisational structure is mirrored to the very highest levels, with the shadowy Lords of Crows ruling above all the captains and advised by the seniormost Craftmaster, Bloody Hand, Silent Hand, and Voidspeaker within the fleet. However, it is said that the Lords of Crows and their Council are not simply Craftmasters elevated amongst their peers. It is said they are powerful Eldar psykers, Farseers and Warlocks who guide the path of the Crow Spirits.
 
@@ -1375,8 +1249,6 @@ Keywords: Trade Merely finding a contact is not enough; the Children of Thorns d
 
 Keywords: Criminal, Military, Trade With a price determined, the Children of Thorns allow their clients the opportunity to obtain the agreedupon payment. The Children are uninterested in the normal forms of wealth, and sometimes ask for things of no obvious value, but one thing remains constant: no price the Children of
 
-65
-
 <!-- page 67 -->
 
 Thorns ask can ever be paid without bloodshed. Quantities of specific, well-guarded resources, obscure artefacts, slaves or secrets are all common demands, though the reasons behind these demands are never given. The details of these payments are always exact, demonstrating extraordinarily precise knowledge of the Koronus Expanse. Those few who dare to speculate on such things have suggested that the price they charge for service is part of some long and intricate scheme. These few claim that each payment secured is merely one part of a larger puzzle, leading them to the next part, to be obtained by some unwitting accomplice in exchange for the horrors they will inflict.
@@ -1388,8 +1260,6 @@ Grim Misfortune: As if from nowhere, the Eldar appear, heralded only by flickeri
 #### MISFORTUNE: WHISPER OF ANARIS
 
 Calamitous Misfortune: None can predict when or why this infamous ghost-ship will appear, or its intentions upon arrival, but even if its acts are benevolent— driving away pirates or raiders, or changing the course of a costly battle, for example— i t is an ill-omen that this deathless vessel appears at all. Misfortune seems to follow in its wake even when it lends its aid to others; woe betide those who must defend themselves against it. This Misfortune, if not stopped, causes the Explorers to lose 1d5 points of Profit Factor. Stopping the Whisper of Anaris may be impossible (as it is likely to vanish long before the Explorers arrive), so the Explorers must find a way to correct the results, instead.
-
-66
 
 ## The Kroot
 
@@ -1421,8 +1291,6 @@ of that ability, in a young Kroot whose parents had consumed Ork psykers early i
 
 Movement: 5/10/15/30 Wounds: 15 Fate Points: 2 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +20, Concealment (Ag) +20, Dodge (Ag) +10, Intimidate (S), Silent Move (Ag) +20, Scrutiny (Per) +10, Speak Language (Low Gothic, Kroot, Tau), Tracking (Int) +10, Survival (Int) +20, Swim (S) +10. Talents: Assassin Strike, Basic Weapon Training (SP, Primitive), Combat Sense, Crushing Blow, Exotic Weapon Training (Kroot Rifle, Krootbow), Furious Assault, Kroot Leap, Leap Up, Lightning Reflexes, Melee Weapon Training (Universal), Resistance (Fear), Sprint, Swift Attack, Touched by the Fates. Kroot Leap: When taking the Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 266 of Rogue Trader). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for
 
-67
-
 <!-- page 69 -->
 
 the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action (see page 241 of Rogue Trader) against the target as a Free Action. Traits: Fieldcraft†, Natural Weapons (Beak)††, Phase, Unnatural Perception (x2), Unnatural Strength (x2). †Fieldcraft: Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as open terrain. ††A Kroot’s beak follows all rules for natural weapons, except that it inflicts 1d5 damage instead of 1d10 †††Ashak Kor’s ability to phase in and out of reality is imperfect and requires great force of will. When Ashak Kor spends a half action to become Incorporeal (as per the Phase Trait), he must make a Challenging (+0) Willpower Test. Failure means he does not become Incorporeal. Ashak Kor may only remain Incorporeal for a number of Rounds equal to his Willpower Bonus. Armour: Knarloc-hide Robes and Mask (Body 3, Head 2, Arms 2, Legs 2). Weapons: Krootbow (Basic; 40m; S/4/8; 1d10+3 R; Pen 3; Clip 20; Reload 2 Full; Tearing, Toxic), Mono-Edged Groxwhip (3m; 1d10+13 R; Pen 2; Flexible, Tearing), assortment of long mono-edged knives (5m; 1d5+10 R; Pen 2), Beak (1d5+10 R; Primitive). Gear: Pouches of fetishes and talismans, the skull of a Navigator, 3 clips of ammunition for Repeating Krootbow.
@@ -1436,8 +1304,6 @@ Not friendly by most accounts but effective, this Kroot mercenary group takes co
 for work destroying the Orks of the Undred-Undred Teef. Their animosity towards the Orks goes back to a conflict many years ago during which a battle broke out between a contingent of Orks and the Kroot warsphere Shek. The Kroot were victorious but their warsphere was crippled, and they were left to fend for themselves amongst the dark stars of the Accursed Demesne. These times of conflict have since come to be known as the Darkening. Not a forgiving people, the Kindred approached their Shaper Kangak and held council to plot revenge against the Orks of the Undred-Undred Teef. Through the use of cunning eugenics and by assigning them the responsibility of completing a decades-long spirit quest called the Great Ordeal, the Shaper answered the kindred’s pleas to form a war party. The arduous and all-consuming journey from ruin
 
 Rogue Traders often have a great deal of leeway in their dealings beyond the Imperium, and one of these is the opportunity to hire xenos mercenaries such as the Kroot. When hiring Kroot Mercenaries, the first step is to locate them. Kroot do not maintain offices or have representatives on human worlds—even outside the Imperium ingrained prejudices and suspicion mean xenos and humans do not typically co-exist. A Rogue Trader should find someone who has worked with or hired Kroot in the past, and find out how to contact them. Often, this turns out to be a far-flung system in the Expanse, with perhaps a coded vox-frequency. Payment is relatively straightforward, although Kroot mercenaries in the Expanse tend to prefer barter to coin they do have a concept of worth and value. Supplies and provisions are often welcome, as are military arms and equipment, or small high-value items such as precious metals and gems that can be traded in turn. In return, the Kroot provide skilled light infantry—highly proficient in tracking, wilderness combat, and guerilla warfare. They are at their best performing hit-and-fade attacks and raids, but are not equipped or trained in siege warfare or armoured combat. In fact, Kroot are likely to turn down employment if it involves a great deal of either. Typically, Kroot count as Good Craftsmanship infantry. Kroot do not generally have problems with working with non-Kroot, though human soldiers and mercenaries may not feel the same. The numbers and quality of the Kroot mercenaries that an Explorer can hire should be left up to the GM, although more than a few thousand is fairly uncommon. As mercenaries, most Kroot in the Expanse also require the terms and length of their employment to be presented and negotiated before any contracts are signed. It is usually the Shapers who handle negotiations.
-
-68
 
 <!-- page 70 -->
 
@@ -1457,8 +1323,6 @@ Only small numbers of Tuskbreakers remain on the warsphere at any given time and
 
 services. Instead, the Tuskbreakers determine a price in Throne Gelt or in trade—based on the job’s difficulty, the strengths to gain from the flesh of their marks, and the relevance it has to their conflict with the Orks of the Undred-Undred Teef. A potential employer has on more than one occasion left disappointed when the Tuskbreakers decided to charge an unacceptable fee. They have higher aspirations than material gain, and make sure that employers with goals divergent from their own pay dearly for the Tuskbreaker’s services. The key to negotiating a successful contract: know the desires of all parties involved. There is one exception to this—should the task involve attacking or preying on Orks, the Tuskbreakers will take almost any pains to be contracted for the work. They will attempt to hide this eagerness from potential employers (and will still negotiate for the highest commission possible), but passing a Hard (–20) Forbidden Lore (Xenos) Test reveals their negotiating weakness. In game terms, this should grant any attempts to Acquire the services of a group of Tuskbreakers a +10 bonus—and the GM can grant larger bonuses if he believes the task would be particularly appealing to the Tuskbreakers. In game terms, Tuskbreakers can be Acquired in groups as small as a four Kroot squad, up to a 300 Kroot cadre, and always count as Best quality (or “Craftsmanship”) mercenary soldiers. They will not fight against other Kroot, will not work willingly with Orks, and generally are disinterested in jobs lasting longer than six months. They are also highly skilled at their job—they are disinterested in suicide missions, and take great pains to hunt down anyone who betrays them. Like all Kroot mercenaries, they are exceptionally good at tracking, scouting, and stealth. If the GM needs a profile, use the Kroot Mercenary on page 377 of ROGUE TRADER, increasing WS and BS by 10, and adding the Hatred (Orks) Talent.
 
-69
-
 <!-- page 71 -->
 
 ## The Rak’Gol
@@ -1472,8 +1336,6 @@ cross the Expanse, there is one race that is known to all, but seldom spoken of�
 ## THE ALENIC DEPTHS
 
 Beyond the God-Emperor’s Scourge, deep within the Unbeholden Reaches, lies a region of clouded space— the Alenic Depths. Dust clouds and shadowed nebula choke the region of light, wrapping a few frail stars in thick black cloaks. Navigation is next to impossible in this part of space, where even
-
-70
 
 the light of the Astronomicon grows dim and nebulous, and astropathic communications seemed muffled and indistinct. The outward appearance of the Depths discourages most from venturing there—even the ships of the Disciples of Thule avoid that section of space. Those few who journeyed within the Depths (most in the early centuries after the Maw was opened) were inevitably well-armed and well-provisioned. They spoke of star systems cluttered with debris and half-formed planets, asteroid rings, rock fields, and dust clouds. Those few worlds capable of supporting human life were often dry and cold, cloaked in the omnipresent whips of dust. By day, their feeble suns scarcely illuminated the surface, while the nights were completely dark—no stars can pierce the shroud of the Depths. Little was discovered that encouraged expeditions into the Depths, and in later centuries, most Rogue Traders ventured into more profitable regions such as Winterscale’s Realm and the Heathen Stars. Only a few desperate or visionary individuals journeyed to the Alenic Depths before the Rak’Gol appeared on the edges of the Koronus Expanse. Now, only the insane venture within the shrouded nebulae.
 
@@ -1503,8 +1365,6 @@ The Rak’Gol are savage and brutal. They are likened to primal beasts instead o
 
 The Rak’Gol are pack hunters. Within their society there is nothing more important than the kill, and much of their society revolves around slaughter. From a young age, the brood are taught to work together, meshing their strengths with others’ weaknesses so the pack as a whole succeeds where the
 
-71
-
 <!-- page 73 -->
 
 #### ABOMINATIONS AND THE YU’VATH
@@ -1520,8 +1380,6 @@ Marauders are the ‘foot troops’ of the Rak’Gol. Most of these wretched xen
 ## RAK’GOL BROODMASTERS
 
 The Broodmasters are the commanders of the Marauders. These vicious creatures follow the directives of the leadership-caste Abominations and lead the numerous raids against the other races of the Expanse. The Broodmasters are also the ones who captain the larger ships of the Rak’Gol forces, and they tend to do most of the tactical planning with input from the Abominations above them. They are typically distinguished by the
-
-72
 
 amount of bionics and cybernetics their bodies support, and by the fact that they inspire the loyalty of the other Rak’Gol (especially the Marauders). These horrid xenos organise packs into frenzied mobs, and work them into a wild fury, foaming at the mouth in anticipation of the kill. Some of the tactics employed by the Broodmasters resemble those of bestial predators, yet there are some that are distinctly Rak’Gol in nature. One of the most common methods employed involves a single Rak’Gol ship laying in wait along a known warp route. When the ships travelling that route transition from the warp to change course or get a navigation fix, the Rak’Gol strike, attempting to disable the other vessel. Once disabled, the Rak’Gol board the vessel and kill any they find left alive, except for a chosen few. These they leave alive, shocked and horrified, to summon rescue through vox or astropathic signal. In the meantime, the Rak’Gol reinforce their position with a host of other ships, laying in ambush until the rescue ship gets within range. It has even been reported that the Rak’Gol leave behind a few of their own brood aboard the damaged ship, lying in wait for any potential rescuers. Once the leaders determine the proper moment to strike, the entire mob attacks in a frenzy of blood and gore; storming ships, tearing through bulkheads, and leaving barren vessels open to the void in their wake. There is also a sub-class of Rak’Gol leaders called Clutchmasters. These are the lesser leaders of the caste, often acting as “lieutenants” or mob-enforcers during combat. Typical packs of Rak’Gol are almost always led by a Clutchmaster, who takes direction from either the Broodmasters, or the Abominations above them. Clutchmasters also captain the lesser Marauder ships of the Rak’Gol broods. It should also be noted that there is little to distinguish a Broodmaster from a Clutchmaster in close combat.
 
@@ -1557,8 +1415,6 @@ Movement: 5/10/15/30 Wounds: 25 Skills: Climb (S), Demolition (Int), Dodge (Ag).
 
 Rak’Gol Broodmasters act as lieutenants to the Abominations; carrying out their will. It is their responsibility to lead the packs of Marauders to slaughter and victory. To represent the Broodmaster, use the Marauder profile, making the following changes, and add the following Skills and Talents to the profile: • WS/BS+5; S +5; Int +7; Per +7; WP +5; Fel +8; Wounds +5. • Skills: Awareness (Per), Climb +10 (S), Demolition +10 (Int), Dodge +10 (Ag). • Talents: Combat Master, Hard Target. • Traits: Fear (2).
 
-73
-
 <!-- page 75 -->
 
 ## RAK’GOL WAR VESSELS
@@ -1576,8 +1432,6 @@ Hull: Raider Class: Xenos Pirate Vessel Dimensions: approx. 1.5 km long; approx.
 #### Supplemental Components
 
 Dorsal, Prow, and Keel Howler Cannons: (Macrobattery; Strength 5; Damage 1d5+1; Crit Rating 5; Range 4) So-called because survivors of Rak’Gol attacks described the sound of the shells impacting their hull as an “unrelenting howl,” Howler Cannons fire swarms of high-velocity shells to overwhelm targets with sheer volume. When firing a Howler Cannon, each additional Degree of Success on the Ballistic Skill Test results in two additional hits instead of one. †”Stutter” class Fission-pulse drives are inferior the standard plasma drives employed by vessels of the Imperium; relying on explosive ‘pulsed’ fission reactions to move their ships through the void. In general, they can accelerate to great speeds, but fall short on manoeuvrability. A ship using this drive suffers a –10 penalty to Manoeuvrability, already applied to its profile.
-
-74
 
 <!-- page 76 -->
 
@@ -1603,8 +1457,6 @@ from buying and selling whatever strikes their fancy across the Koronus Expanse,
 
 To humanity, the Stryxis appear truly hideous. They are often described as gangling, multi-eyed creatures that resemble a human-sized, skinned dog embryo— an evocative, if somewhat inaccurate, portrayal. All Stryxis encountered seem to have the same general appearance. One of the oddities of the race is that there appears to be no gender variations and no young have been encountered by outsiders. No one outside the race itself knows how they continue to breed, and the Stryxis avoid discussing the topic. Stryxis have a pugnacious face, with an upturned nose faintly reminiscent of a Terran bulldog and four small, beady eyes. Imperial xenobiologists theorise the Stryxis have a terrible sense of
 
-75
-
 <!-- page 77 -->
 
 smell, but make up for this with greater visual and spatial acuity. The Stryxis have two arms ending in three-clawed grasping appendages, and two canine-like feet. They have a stooped posture and a bobbing gait when they walk, meaning they often seem shorter than their 1.8 metres. A Stryxis is able to fully rotate its hands and arms, swivelling its joints within their sockets. However, their physical anatomy is not readily apparent, as the aliens almost always swathe themselves in stinking, ragged clothes and voluminous robes. An adult Stryxis often adorns himself with all manner of trinkets it finds appealing—often without regard for the ornament’s actual meaning (or previous owner).
@@ -1616,8 +1468,6 @@ The Stryxis are wanderers and nomads who skirt across the Koronus Expanse in ric
 #### DEALING WITH ROGUE TRADERS
 
 There are some canny Rogue Traders who see these nefarious merchants for what they are: collectors. The Stryxis do not seem to be overly scrupulous in what they collect. However, there are often gems to be found amongst the dross they horde, in the form of weapons, valuable items, and even information. It’s something of an open secret among Rogue Traders—at least those who don’t mind dealing with them—that the Stryxis are virtual treasure troves of legends, information, and dark lore concerning the Koronus Expanse. Sebastian Winterscale even said on occasion that if a Stryxis merchant could not obtain an item, it didn’t exist. That colloquialism is just as true for baubles and trinkets as it is for the secrets they sell. Naturally, brokering a deal with the Stryxis is different than setting up a buy from any other merchant-trader. These xenos have different outlooks and apply different values to items than humans do. A Stryxis may ask for a seemingly worthless bauble in exchange for valuable information, or demand vast sums for trivial items. However, they are always willing to bargain.
-
-76
 
 #### SLAVERY AND PIRACY
 
@@ -1643,8 +1493,6 @@ tend to utilise better-armed and armoured caravan-ships and attack targets of op
 
 Stryxis, known void-nomads, are not thought to possess any type of advanced technology—instead it’s believed that they simply scavenge and take nearly everything they own. For the most part this is true. However, they are quite content to take advantage of other species’ ignorance of their true technology. The appearance of the Stryxis and their ramshackle fleets belie the sinister and complex nature of their technology. As flesh– crafters, the Stryxis combine technology and biology together to shape creations that are both functional and extremely elegant, at least to those with an eye for such things. The Stryxis tend to favour energy weapons. Their long-range armaments primarily consist of ornate and archaic-looking las weapons, similar in many ways to the las-weapons of the Imperium. However, Stryxis melee weaponry follows
 
-77
-
 <!-- page 79 -->
 
 a very different path. Stryxis blades, called æther blades, have an ethereal-like quality to them; they are able to pass through the solid material and directly attack the living being beneath. However, they are highly vulnerable to psychic shields and wards, and almost useless against the daemons and other warpspawn. In the Imperium, they are also known as “ghost blades,” and the Inquisition is very eager to apprehend anyone who possesses one. In addition to their unique weapons and fields, the Stryxis flesh-crafters are able to grow and create virtually any manner to biological creature they need. Using the term “meat” to refer to the hordes of slaves and other non-Stryxis in their custody, these vile xenos will gladly trade and sell them to the highest bidder; they also far outnumber the Stryxis aboard many of their vessels. The Stryxis are not above taking custom orders for their fleshworks, and are supposedly even capable of growing small armies for those who can meet their price.
@@ -1660,8 +1508,6 @@ The merchants of the Stryxis race are the ones who are mainly encountered by the
 (6) 35 35 32 39 46 60 37 40 46
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Barter +20 (Fel), Commerce (Fel), Deceive +30 (Fel), Evaluate (Int) +10, Common Lore (choice of two) (Int), Forbidden Lore (choice of one), Inquiry (Fel) +20, Scrutiny (Per)+20, Tech Use (Int), Trade (Merchant) (Int). Talents: Ambidextrous, Basic Weapon Training (Las, SP), Exotic Weapon Training (Stryxis Æther weapons), Hard Target, Hatred (Eldar), Jaded, Paranoia, Pistol Training (Las, SP), Polyglot, Total Recall. Traits: Dark Sight, Unnatural Perception (x2). † Armour: Stryxis Ghost-field and robes (3 All). Weapons: Æther blade (1d5+2 E; Pen 0; Special), xenos Light-pistol (30m; S/–/–; 1d10+5 E; Pen 0; Clip 30; Full; Reliable, Accurate) or xenos Light-rifle (60m; S/–/–; 1d10+6 E; Pen 3; Clip 15; Reload Full; Reliable, Accurate), concealed mono-blade (1d5+4 R; Pen 2). Gear: various trinkets and charms, smelly robes, spare energy cell for pistol. †Stryxis Ghost-field: Stryxis merchants often equip themselves with subtle devices that often appear as bionics to the uninitiated. In fact, these devices can project a barrier of force that saps the strength of attacks. The Ghost-Field’s Armour Points cannot be reduced by the penetration of any weapons except those with the Blast or Flame Qualities, Æther weapons, or attacks generated by psychic techniques.
-
-78
 
 ## STRYXIS VAT-BRUTE
 
@@ -1708,8 +1554,6 @@ Xenos warp engine, Phase-reality field (counts as a Gellar Field), Scavenged Lat
 
 Multiple Cargo Holds: The Stryxis make use of the holds on all their scavenged hulls. Although unlikely, should this ship be involved in working towards a Trade objective, it earns an additional 100 Achievement Points towards completing that objective. If this ship is attacked and looted while this Component is undamaged, it grants an additional 1d10x10 Achievement Points towards any one of the Explorers’ current Objectives. Dorsal and Prow Ghost-light Macroweapon: (Macrobattery: Strength 4, Damage 1d10+2, Crit 6, Range 5) Whenever a hit from a ghost-light macroweapon hits a ship and is not absorbed by void shields—even if it does not do damage to Hull Integrity—it does 1 damage to Crew Population. In salvos, each individual hit still does 1 damage to Crew Population. This damage is in addition to all normal effects from macrobatteries. Augmented Retro-thrusters: The bonuses for this Component have already been factored into this ship’s profile. Slave and Brute Barracks: Although unlikely, should this ship be involved in working towards a Military or Trade objective, it earns an additional 50 Achievement Points towards completing that objective.
 
-79
-
 <!-- page 81 -->
 
 ## Chaos Reavers
@@ -1723,8 +1567,6 @@ he lure of Chaos is one that tempts many, but which is seldom understood by thos
 ## THE LOST AND THE DAMNED
 
 Chaos Reavers are a diverse group, to say the least. A great many are simply otherwise-mundane pirates who pay lip service to the Dark Gods, seldom possessing any true knowledge of the beings they claim to worship. A significant proportion of these foolish pirates find themselves forced to serve more powerful masters—those who actually do worship the Chaos Gods. For these damned individuals, atrocities are a way of life, their leaders, and their gods encouraging even greater displays of depravity, violence and excess, explorations of forbidden warp-lore, and the summoning of daemons. Great numbers of slaves are taken by these
-
-80
 
 Reavers with every raid, claiming hundreds or thousands of lives to be offered up in tribute to the Ruinous Powers. Within the Koronus Expanse, several major groups of Reavers exist. Each of these gatherings operates with its own distinct motives. Others, independent of these major factions, spring up from time to time, but seldom remain independent for long.
 
@@ -1748,8 +1590,6 @@ One of the three most prominent Chaos Reavers within the Koronus Expanse is a ma
 
 harboured there during the daring attack that heralded his arrival in the Expanse. While much of the man remains an enigma, his voice is well-known—his fleet projects his taunts and mocking laughter across a wide range of vox channels during their attacks and the Inquisition has matched his name and voice to a heretic who plagued the Ixaniad sector a millennium ago. In all other ways, the Faceless Lord is a mystery, and a dangerous mystery at that. His first attack upon the Koronus Expanse was his assault of Footfall, and the fleet of Calligos Winterscale that was harboured there, yet nobody can confirm where he came from. All reports from Astropaths and Navigators in Winterscale’s fleet state that he emerged from the Maw, yet nobody in Port Wander reports ever having seen his fleet pass through from the Calixis Sector. In the wake of his attack, his fleet seemed to vanish from Augurs, with even the most skilled of Navigators present unable to discern his route or follow his trail—not that any present at Footfall was in a fit state to pursue. Aside from terrible rumours and reports of missing ships, nobody heard from him again for a decade, until an astropathic message echoed out across the void, proclaiming that Vall was willing to pay handsomely for an abundance of slaves and sacrifices to “build and consecrate a new kingdom of slaughter.” The world upon which Vall’s empire will begin remains unknown and unnamed—though many suspect it to be Iniquity—yet dozens of pious Rogue Traders shave sworn to locate and burn it, and the sermons and diatribes of preachers and missionaries across the Expanse call for Vall’s blood. Amidst all this, the Inquisition watches carefully, using its spies and agents upon vessels all across the Expanse to gather intelligence that may lead them to this Faceless Lord. In the years since he sent his message from this new stronghold, his Wolfpack has been seen scattered across the Expanse, raiding ships for slaves and supplies, and even converts to the cause—more than a few crews have surrendered rather than be captured or have their vessels destroyed. With every passing year, the numbers of Reavers who claim allegiance to Karrad Vall has increased, seemingly drawn not only from the Expanse, but from far-flung places all over the Segmentum Obscuras. All are utterly loyal to, and utterly terrified of, Vall, and hold only the Ruinous Powers themselves higher than their Faceless Lord. He has, so rumour suggests, been extremely vicious and creative in his punishments for disloyalty. A handful of sightings of vessels once associated with Vall, peeled open like a paper wrapper with nothing inside but the blood and bones of the dead and the ichor of daemons, have been a more than adequate demonstration of his power. However, Vall is rumoured to have far more sinister powers at his disposal. Amongst the mines of Iniquity and the ships that hang in orbit, fearful underlings whisper of hulking, faceless warriors in ornate, rune and sigil encrusted armour that accompany Vall wherever he goes. Nobody knows who they are or what dark relationship they have to Vall. If he can command their loyalty, it speaks to the depths of his power. However, if they are agents of some higher power that directs Vall in turn, how formidable must their masters be?
 
-81
-
 <!-- page 83 -->
 
 Amidst it all, and for all his claims of building a kingdom, the Inquisition has found only one answer that satisfies every question about Vall’s motives: he is looking for something. As yet, nobody has been able to determine what, exactly, he is searching for. On rare occasions where Reavers have been captured and interrogated, they have been unable to identify the object of Vall’s apparent obsession. Only scattered and inconsistent prophecies, such as the Footfall Lamentation, which caused the deaths of thirteen Astropaths as they bled to share their revelations, provide any clue, and even then, their words are cryptic as prophecies are wont to be. They screamed and spoke of the “deathly pale light,” and something ominous “spat forth from the rifts on the edge of sight.” Whatever it is, whatever grand horror or dark power Karrad Vall seeks, all can agree that if he finds it and survives the process—and none are so naive to hope that he will perish in its discovery—the Koronus Expanse will become a far more dangerous place than it already is. Those amongst the Koronus Cabal shudder at the revelations their seers and auto-séances produce; a great darkness clouds all but the most fragmentary of visions, which reveal an unholy green light, worlds stripped of inhabitants, and a great pale horror, a cataclysm given form and substance, and the screaming of ghosts. Chaos Powers
@@ -1759,8 +1599,6 @@ Amidst it all, and for all his claims of building a kingdom, the Inquisition has
 –Astropath Soronis to an apprentice T
 
 he forces of Chaos are a constant and eternal foe for humanity. Though Chaos followers are debased and corrupted by the dark forces they worship, those forces also empower them with fell might and arcane abilities. Not only does this create extremely dangerous foes, it also is a seductive path that can lead even the most righteous individuals to fall. The following section addresses some of the dark abilities of Chaos worshipers, from sorcery to fell psychic powers.
-
-82
 
 ## PSYKANA MALIFICA
 
@@ -1796,8 +1634,6 @@ Value: 500 xp Prerequisites: Warp Secrets Focus Power Test: Opposed Willpower Ra
 
 41 n, 001.816.M allachai Ster Journals of M From the day. It scourge to this e to fight its , and I continu e to combating edicated my lif rsion I have d haos is a perve The taint of C ave seen e increase. I h heir foul scourg ave only seen t e, however, I h in the Expans ver my years ke up gladly. O is a task I ta ture Vall. f that foul crea barbed ships o e burned by the peror, only to b ight of the Em turned to the l savage worlds far too many are slain. eror when they reach the Emp rey their souls guess, and p uity I can only rvivors on Iniq s await the su What horror ders of the he Rogue Tra rock, and if t d world to bed rn that tainte a host and bu I would raise in my power, If it was rds fall Sadly, my wo do this deed. the strength to y would have ng enough, the eir squabbles lo put aside th Expanse could on deaf ears.
 
-83
-
 <!-- page 85 -->
 
 Table 3–3: Psykana Malifica
@@ -1813,8 +1649,6 @@ Value: 200 xp Prerequisites: None Focus Power Test: Willpower Range: 5m x Psy Ra
 #### WARP SECRETS
 
 Value: 100 xp Prerequisites: None Focus Power Test: Willpower Range: Self The psyker listens to the whispers of the denizens of the warp, learning secrets and gaining hits of things yet to come. If the psyker succeeds on his Focus Power Test, he gains a +10 bonus to one WS, BS, or Skill Test every round for one round, plus one additional round for every degree of success. The bonus takes effect at the start of the psyker’s next turn. Alternatively, the psyker can learn one secret about one target within line of sight. The GM determines what secret to reveal, and should moderate how important the secret is based on how many degrees of success the psyker scores on his Focus Power Test. However, before revealing the secret,
-
-84
 
 the GM should roll secretly to see if the secret is true or not— the warp is fickle and often deceitful. On an 80 or higher, the warp lies to the psyker, and the GM should make up a falsehood to reveal instead. Decrease the threshold by 10 for every degree of success the psyker scored on his Focus Power Test (the more important the secret, the less likely it’s true).
 
@@ -1850,8 +1684,6 @@ Prerequisites: Sorcerer The Explorer has mastered another forbidden sorcerous po
 
 Sorcery Talents are available to anyone to take, with the exception of player characters who are Untouchables or otherwise completely isolated from the Warp (if there is some question as to who may qualify this, the final determination is up to the GM). Anyone may take these Talents, even psykers, provided they meet the prerequisites listed before each Talent, and the prerequisites listed below. A source of learning. All sorcerers must have access to some source of knowledge from which they can learn the sorcerous arts. What form this source takes is a matter of roleplaying more than rules, and should be determined by the GM and the player. Some likely sources include: • Ancient tomes and grimoires containing information on the Daemonic and malefic, preferably written by other sorcerers. • Another sorcerer willing to take on an apprentice. • A dark pact through a fell power of the warp, such as a daemon or another warp entity. It is up for the GM to determine whether the source is authentic or truthful enough to provide actual information, or if it will simply lead the player’s character astray and teach him nothing of value. Time for study. Each time a sorcerer takes a new sorcery Talent, he must spend a great deal of time learning to use his abilities. Before he can utilise his Talent, he must spend time equal to 2d10 weeks minus his Intelligence bonus—to a minimum of one week—studying his source of learning. Spend Experience Points. Each sorcery Talent should always cost a certain amount of Experience Points. Since these are essentially Elite Advances, the GM is the final arbitrator of how much these cost. However, provided here are several guidelines, and unless the GM has a very good reason, the xp cost should never be less than what is listed here. • Sorcerer: 750 xp • Master Sorcerer: 1000 xp • Sorcerous Power: The xp cost of the psychic power +250 additional xp.
 
-85
-
 <!-- page 87 -->
 
 xp cost listed in the technique plus any additional costs (see the sidebar Becoming a Sorcerer) as the cost of the Talent. However, he must follow any prerequisites for the Psychic Technique. The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
@@ -1863,8 +1695,6 @@ Sorcerers are not psykers. Abilities and powers that affect or benefit psykers h
 ## SAYNAY SORCERER
 
 The sorcerers of the Saynay Clan are among the vilest practitioners of the sorcerous arts. Their rituals involve sacrifice, blood, and cannibal consumption, preferably while the victim is still alive to witness the feast. A sorcerer usually serves the Saynay clan in the role of advisor and enforcer both. They use their warp-divination to plot courses for their masters, and consume their masters’ foes in hellfire. If a member of the Saynay Clan is to become a shipmaster, he must have the allegiance of at least one sorcerer, and the more successful one of those wretches is, the more foul conjurors flock to his banner. Sorcerers are also known to infiltrate the worlds and stations of the Koronus Expanse. There they lurk in the darkest corners of society, sacrificing and bleeding their victims for the pleasure of their masters. More than one ship-master has discovered a gore-splattered abattoir in the lowest decks of their vessel, just as the planetary authorities find sewers and alleys drenched in blood. Sometimes, the Saynay sorcerer may summon fell warp-creatures to do their bidding, preferring to do so in packed marketplaces and other locations where helpless folk tend to congregate. What this accomplishes beyond slaughter is unknown, but whispered tales
-
-86
 
 told of the Saynay Clan say no sorcerer is allowed a position of leadership—they must always advise. Whether or not this is because the gore-caked masters of the Clan do not trust the sorcerers, or because the leaders of the clan are powerful enough to compel total obedience from the wretches, none can say.
 
@@ -1904,8 +1734,6 @@ Of all the dark fates that can befall a ship is the Warp should its Gellar field
 
 Movement: 3/6/9/18 Wounds: 80 Skills: Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, the Warp, plus any other two) (Int) +20, Psyniscience (WP) +20, Secret Tongue (Daemonic) (Int) +20, Speak Language (all) (Int) +20 Talents: Ambidextrous, Furious Assault, Swift Attack, Two Weapon Wielder (Melee). Traits: Daemonic (TB 10), Dark Sight, Fear 4, Flyer 8, From † Beyond, Size (Enormous), Unholy Aura, Unnatural Strength †† ††† (x3), Vortex of the Abyss , Warp Fire , Warp Instability. Daemonic Presence: All creatures within 35 metres take a –10 penalty to Willpower Tests as the walls weep blood, metal corrodes, vox systems scream with static and nightmarish visions plague the waking world. Weapons: Claws and fangs (2d10+15 R; Pen 0; Counts as two weapons) †Unholy Aura: The Daemon is not protected by armour, but shields itself from attacks using the raw power of the Warp. ††Vortex of the Abyss: Any Psychic power used within 35 metres of the Daemon automatically causes Psychic Phenomena (see ROGUE TRADER, page 160). The Daemon may vomit forth 1d5 Warp Predators as a full action, but if it does so, it immediately loses a number of wounds equal to twice the number of Warp Predators generated, not reduced by Armour or Toughness Bonus. †††Warp Fire: As a Full Action the Daemon may choose to hurl a blast of warp fire. This is a ranged attack and the daemon must roll to hit normally. The attack inflicts 2d10+3 E damage with a Blast (2) and the Warp Weapon quality.
 
-87
-
 <!-- page 89 -->
 
 ## SENDAK VOLTRASSE
@@ -1919,8 +1747,6 @@ A spiteful vassal of Karrad Vall, Sendak Voltrasse—whose original name is now 
 52 18 51 58 44 41 61 51 38
 
 Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per) +20, Chem-Use (Int), Command (Fel) +20, Common Lore (Imperium) (Int) +10, Common Lore (Koronus Expanse) (Int) +10, Common Lore (War) (Int) +10, Contortionist (Ag), Deceive (Fel) +10, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Forbidden Lore (Pirates) (Int), Forbidden Lore (The Warp) (Int) +20, Interrogation (WP) +10, Intimidate (S) +20, Literacy (Int), Navigation (Warp) (Int) +20, Psyniscience (Per) +20, Secret Tongue (Dark Speech), Speak Language (Low Gothic) (Int). Talents: Berserk Charge, Blind Fighting, Combat Master, Combat Sense, Crushing Blow, Die Hard, Disturbing Voice, Favoured by the Warp, Frenzy, Furious Assault, Hardy, Heightened Senses (Sound, Taste, Smell, Touch), Improved Warp Sense, Jaded, Lightning Attack, Melee Weapon Training (Universal), Pistol Training (Las, SP), Peer (Renegades), Psy † Rating 6, Swift Attack, True Grit, Two-Weapon Wielder (Melee), Unarmed Master, Unarmed Warrior, Wall of Steel, Warp Conduit, Warp Sense. †As Voltrasse is a renegade psyker, he uses the Renegade Psykers and Sorcerers row of Table 6–1: Psychic Strength in Rogue Trader.
-
-88
 
 Traits: Blind (penalty negated by Unnatural Senses), Fear (1), From Beyond, Regeneration, Unnatural Senses (122m). Prowl the Warp: Sendak Voltrasse has been gifted with the ability to see into the Warp clearly, allowing him to steer his ship through the Warp as a Navigator does. Disciplines: Telepathy, Telekinesis. Psychic Techniques: Agonizing Grasp, Mind’s Eye, Mind Link, Mind Probe, Mind Scan, Precision Telekinesis, Psychic Scream, Telekinetic Shield, Warpfire, Warp Secrets Armour: Corrupted Armoured Voidsuit (Body 3, Head 3, Arms 3, Legs 3). Weapons: Dual gore-caked Chainswords (1d10+7 R; Pen 2; Tearing, Balanced). Gear: Obsidian sphere, Lord-Captain’s Baton, Stolen and annotated Best-Craftsmanship Navis Prima, The Promise of Sedition.
 
@@ -1944,8 +1770,6 @@ Sendak Voltrasse and his ship, the Promise of Sedition are a cunning and dangero
 
 Reaver Crew: The Promise of Sedition is an ancient and corrupt vessel, commanded by heretics and crewed by irredeemable traitors. Such is their eagerness to kill and despoil that they gain a +10 bonus on all Command Tests in Boarding Actions. They Carry The Tempest: The Promise of Sedition is wreathed in unnatural clouds of vapour that crackle with lightning, trailing behind it as it moves. This storm is actually a psychic phenomenon, a sign of the universe and the Immaterium alike reacting to the corrupted ship’s presence. With the exception of beings who have sworn themselves to Chaos, any creature within 5 VUs of the Promise of Sedition suffers a –10 penalty to Willpower Tests and Psyniscience Tests.
 
-89
-
 <!-- page 91 -->
 
 ## Imperial Organisations
@@ -1964,8 +1788,6 @@ For many long centuries, the Explorator Fleet of Magos Paracelsus Thule has push
 
 From the Journals of Mallachai Stern, 095.816.M41 Paracelsus Thule is a madman, his theories and postulations even more distasteful than the usual writings of the Machine Cult. I have read some of his works (though against my better judgement, as I prefer not to expose myself to the rantings of deviant faiths), and from what I can tell, his work is radical even to those in the Mechanicus. Amongst his less favourable qualities, I note a distinct disdain for the works of the Imperium, and a particular loathing for what he claims is the “enslavement of the machine by superstitious flesh-bound fools.” His students and followers so often demonstrate an unpleasant antagonism towards those not initiated into the blessed secrets of the machine. Were I to meet him, I would be pleased to demonstrate my antagonism in turn.
 
-90
-
 <!-- page 92 -->
 
 Mortigen Hale. One of Thule’s oldest students and a prominent member of the Disciples of Thule, Hale claims to know for certain that his old mentor is still alive. More importantly, he claims to know his location. Hale recently returned to the Calixis Sector to repair and resupply, and brings with him news of Paracelsus Thule’s greatest triumph—the supposed discovery of an intact STC database, deep within the Koronus Expanse. Thule, Hale claims, has spent the last few decades unlocking its secrets and will soon return with the knowledge he has discovered. The uproar this claim has caused is considerable, with many condemning Thule of heresy for presuming to delve so deeply into sacred STC lore. Others claim that Thule and his followers are all insane, tainted by long exposure to the wilderness of the Expanse, and that this talk of an intact STC database is nonsense. A few say that perhaps Thule’s followers have found something far worse, something vile and destructive beyond the imaginations of men. Thule himself is not present to answer these accusations, and his last words before departing into the Koronus Expanse in the 7th century M41 provide little in the way of understanding as to what he sought: “I am driven to seek it, this ageless artifice. It is power and knowledge beyond any I have encountered, and it calls to me more strongly than anything I have ever known.” The most recent rumours of his whereabouts say that his flagship is twisted and deformed, a mockery of its former glory. This does not bode well for Thule, if he even still lives to command the Revelation.
@@ -1982,8 +1804,6 @@ In this section are a number of sections listed as Endeavour Components. These a
 
 As one of the oldest and wealthiest of the Great Houses of the Calixis Sector, House Krin are an influential force in Sector politics, to put it mildly. Noble families, commercial concerns, even religious factions, local branches of the military and the Administratum and the Imperial Commanders of dozens of worlds all owe at least some of their prosperity and power to the support and financial backing of House Krin. Rare amongst its contemporaries as being one of the few remaining noble bloodlines of the Sector to have remained true to its familial roots rather than becoming a corporation hidden behind the façade of nobility, House Krin remain quietly content in their position. With the discovery of the Koronus Passage, the eyes of the Calixis Sector’s nobility turned towards the Expanse, expectant of the wealth and prestige that could emerge from it. It was at their insistence that the Lord Sector Calixis petitioned the Adeptus Terra for the right to issue Warrants of Trade to explore the region, suddenly granting all manner of individuals the right to venture into uncharted reaches and bring back riches. House Krin moved subtly and slowly with this development, not wanting to appear as eager and desperate as other noble houses. However, since many of the newly-established Rogue Traders knew of House Krin’s wealth, the banking house soon invested money in a succession of Rogue Traders, and established itself within Port Wander to deal with these would-be explorers. The Expanse is a dangerous place, however, and many who invested in Rogue Traders found their money wasted as their chosen explorers simply failed to return, ruining a great many families and institutions in the process. House Krin was no different, finding fully half of its investments into the Koronus Expanse rendered worthless by death and disaster. Those that triumphed, however, brought back incredible wealth; by some accounts, many of those who returned were able to pay back ten times what had been invested in them.
 
-91
-
 <!-- page 93 -->
 
 #### AGENTS OF HOUSE KRIN
@@ -1995,8 +1815,6 @@ The following template is designed to be applied to the Colonist NPC on page 370
 The Quaestors of House Krin are a humourless and serious group, charged with ensuring that the investments of House Krin are spent wisely. This is a relatively major employee of House Krin, likely assigned to a specific Rogue Trader and accompanied by two Oathsworn Bodyguards at all times. Char: Int 53, Per 48, WP 50, Fel 40. Skills: Awareness (Per), Barter (Fel) +10, Commerce (Fel) +20, Common Lore (Imperium, Koronus Expanse, Rogue Traders) (Int) +10, Evaluate (Int) +10, Inquiry (Fel) +20, Literacy (Int) +10, Logic (Int), Scrutiny (Per) +10, Scholastic Lore (Bureaucracy, Cryptology, Heraldry, Imperial Warrants) (Int) +10, Secret Tongue (House Krin) (Int) +10, Speak Language (Trader’s Cant) (Int) +10. Gear: Compact Laspistol (15m; S/–/–; 1d10+1 E; Pen 0; Rld Full; Reliable), Two Auto-quills, numerous data-slates, micro-bead, vox-recorder.
 
 The opening of the Koronus Expanse shattered as many fortunes as it made, however, and many soon backed out of such ventures, leaving House Krin all but alone in their willingness to back Rogue Traders—few had the means to support ventures that could as easily bring ruin as it could immense wealth. In the centuries that followed, House Krin’s fortunes increased further, the roll of years giving their agents in Port Wander the experience needed to better judge who to back and who to refuse until almost eight in every ten of the expeditions they invested in return with their holds overflowing. When Waaagh! Gulgrog struck Port Wander, it was Istain Vanerre- Krin, who operated the Port Wander offices, who opened his coffers and secured the services of every mercenary present— some hundred thousand men in total—for the port’s defence, even as he boarded the trader that would take him to safety. The years have not always been prosperous, however. After successfully backing the Rogue Trader Soldon Vex for many decades, an ill-fated attempt to break into the nephium trade on Lucin’s Breath saw him ruined at the hands of Aspyce Chorda. Even as Vex attempted to wage war, Krin issued privateer commissions to hunt him down and claim his ship in the House’s name. The threat of repossession—not to mention House Krin’s political leverage—was sufficient to convince Vex to capitulate. Soldon Vex was bound to their service for twenty years before his debts were considered repaid. The cost to House Krin for his recklessness was enormous; they were forced to sell their stake in dozens of their least-profitable ventures across the Calixis Sector, loosening the House’s hold on Calixis for the first time in two millennia.
-
-92
 
 Their position weakened, House Krin worked hard to reclaim what it had lost, turning its gaze back to the Calixis Sector for several decades, while leaving their ventures in the Koronus Expanse under the watchful eye of Justinian Krin, an eager and ruthless man who accumulated enemies as quickly as he did wealth. After nearly forty years of prosperous but unpopular decisions, Justinian’s life was brutally ended a little under a decade ago by an assassin who appeared only as a “shining phantom,” reducing Justinian’s body to nothing more than a slick of toxic slime in the process. The assassin has never been identified, let alone caught, and House Krin offers vast sums for any certain information about the assassin or those who ordered the killing. The man currently overseeing the Koronus ventures, Anastis Oroday Krin, is paranoid about his own fate, cautious to the extreme and seldom appears in person without a platoon of handpicked armed men at his side. Even so, House Krin is working ruthlessly to reestablish themselves within the Expanse, and is always looking for promising ventures to invest in.
 
@@ -2022,8 +1840,6 @@ Unfettered by the laws of the Imperium, and able to exert its power across the b
 
 Requirement: Must either have the Peer (Underworld) Talent, or have dealt with the Kasballica Mission before. The Kasballica Mission is always attempting to deal more closely and more effectively with Rogue Traders, and a few of the more unscrupulous Rogue Traders have seen the advantages this sort of arrangement could have. With greater access
 
-93
-
 <!-- page 95 -->
 
 to the web of contacts, influence and favours the Kasballica have amassed, a Rogue Trader can more effectively engage in criminal pursuits. The Kasballica, however, always demand their cut of the profits when their resources are utilised. Arranging a deal with the Kasballica Mission is not too difficult, although some may find negotiating with such criminal types unpalatable. Once an appropriate deal is struck, the Explorers can use their contacts in the Kasballica—so long as they have some way of contacting Footfall at the time – to earn an additional 100 Achievement Points when working towards a Criminal objective. However, the Kasballica demand their share of the profits: halve the number of excess Achievement Points gained during any Endeavour in which Kasballican contacts were used, to represent the significant cost of their services. Failure to do this should typically result in some form of unpleasant confrontation—and maybe a Misfortune—the next time the Explorers stop at Footfall...
@@ -2031,8 +1847,6 @@ to the web of contacts, influence and favours the Kasballica have amassed, a Rog
 ## THE BLESSED APOSTLES OF SAINT ASCELINE
 
 During the Angevin Crusade, which founded the Calixis Sector, several Rogue Traders were called to serve the Crusade fleet, helping to pave the way for the Imperial Navy and Adeptus Astartes forces that comprised the bulk of the fleet. Amongst these was Ephranin Toba, a pious man who was already renowned for having set in motion the conversion of several non-Imperial human cultures, allowing for their swift integration into the Imperium. The Calyx Expanse, as the region was known at the time, was reputed to be an ill-favoured and unholy place, and thus the Inquisition laid down a specific mandate, that all Rogue Traders serving the Crusade be subject to additional moral oversight, in the form of a Mission of the Adepta Sororitas from the Order of the Opening Eye, one of the Orders Famulous, whose numbers would be spread about the fleet. Upon the success of the Crusade, the Sisters would then be given leave to establish themselves within the new sector, to advise the new government. Per this mandate, Toba was assigned Sister Palatine Kalendra Asceline, who was the overall commander of the Sororitas Mission. Much of the history of the Angevin Crusade neglects Asceline’s admittedly-minor part in the campaign, and Toba’s involvement is similarly lacking in noteworthy documentation, but both are featured prominently in Ecclesiarchal lore regarding the Crusade. During the Golgenna Consolidation, many of the attached Rogue Traders were used to locate and prepare worlds for the next stage of the campaign. It was during this period, as Toba’s flotilla entered the Tranch system to survey it, that disaster struck. Assaulted by construct-vessels of the dread Yu’vath, the flotilla was all but destroyed before the Yu’vath forces retreated for no discernable reason. Toba’s flagship, the Stern Voice, was badly damaged in the battle, leaving the vessel without its captain, Navigator or most of its senior crew. With little chance to survive alone, Asceline took command, sending the vessel back into the Immaterium so
-
-94
 
 it could return to Malfifor repairs. With no Navigator, the decision was foolhardy, but miraculously, Asceline succeeded in steering the protesting cruiser to a safe harbour, attributing her success to the providence of the Emperor. It took a century and a half for Asceline to be canonised as a saint, but from the moment of her divinely-inspired voyage through the Warp, Asceline had been regarded with reverence by members of the Missionaria Galaxia, who moved amongst the Crusade fleet and the new worlds it had founded, ever since her return to Malfi . Even so, her faith and resolve were rewarded by Lord-Militant Angevin, who transferred Toba’s Warrant of Trade to Asceline, much to the protests of Toba’s prospective heirs. Some five centuries after her canonisation, veneration of Saint Asceline gained new life as Purity Lathimon—a self-confessed Ascelinite—charted a course through the Great Warp Storms of the Halo Margins and discovered what is now known as the Koronus Passage. With a new and unknown territory opened up, Missionaries from several sectors surrounding Calixis flocked to Port Wander. In the process, the veneration of Saint Asceline became increasingly common amongst these Missionaries, and soon a number of shrines were established within Port Wander, leading to even more widespread knowledge and the formation of a pilgrim movement. Ascelinites believe that the Emperor guides those who travel into the unknown and allows the pious to prosper there. Many Ascelinites seek to embark upon pilgrimages into uncharted regions, and most of those do not actually care where they pilgrimage to—indeed, voyaging into unknown places is actually preferred. Unfortunately, the abundance of Ascelinite Pilgrims is becoming increasingly dangerous. With many gathering to travel as passengers aboard a variety of Rogue Trader’s vessels, groups of pilgrims can
 
@@ -2058,8 +1872,6 @@ The various threats and conspiracies that lurk within the Calixis Sector alone a
 
 Requirements: None The Inquisition or its agents have contacted a Rogue Trader, demanding his cooperation and aid in a secret matter. This may range from simply transporting a team of Throne Agents to a far-flung location to aiding in a full-scale military campaign. Often, the Rogue Trader may not even know the point of what he has been contracted to do, simply the requirements he must complete. This Endeavour Component is unique in that the Rogue Trader does not seek it out. The Inquisition chooses the Rogue Trader, based on their own unknowable criteria. They will request some sort of service. If the service is performed satisfactorily, the Rogue Trader receives 100 Achievement Points towards any objective he is working towards. If the task is performed especially well, he and his crew also receive the Peer (Inquisition) Talent. However, the consequences of failing the Inquisition are always dire.
 
-95
-
 <!-- page 97 -->
 
 ## THE CORTELAX CONFEDERACY
@@ -2073,8 +1885,6 @@ Many a free spirited individual—if such an individual can truly be said to exi
 #### GOALS OF THE CONTESSAS
 
 To supply a fleet of ships while remaining outside the jurisdiction of the Imperium requires talent and resourcefulness. They may have to rend the hulls of those unfortunates they come across, salvaging whatever possible from the wreckage. On the other hand, if they believe they can cripple the will of an enemy and make him their slave, all the better. When fully supplied, the Confederacy turns its sights to xenos technology in an attempt to transcend the human condition. Mortality, the threat of corruption, xenos invasions, backbreaking labour, and a nameless existence of toil among billions characterise life as a human. These facts repel the Contessas, launching them to the stars in exploration of forbidden artefacts and knowledge, anything that might provide an escape from the fate so many succumb to under the Creed of the God-Emperor. This laughable cause finds no purchase among the denizens of the Koronus Expanse. However, the violence the Contessas dole out overshadows any amusement those denizens may possess and leaves Rogue Traders and Naval Commanders alike in a state of dread. It is rumoured that the Contessas have recently uncovered powerful artefacts from the world of Illisk, snatching them from under the noses of the Disciples of Thule who zealously guard the machine-planet. Voidfarers whisper secrets of illicit cogitator tech, and strange perversions affecting the very hearts of their vessels.
-
-96
 
 ## THE CONFEDERACY’S FOUNDATION
 
@@ -2110,8 +1920,6 @@ cultural imperialism like a science and sparing even those who refuse to bend. F
 
 Sophi Adrianis learned too late the folly of this renegade sect. Rumours tell of the head missionary aboard her ship, destined for the uncharted segments of Winterscale’s Realm. After making berth upon a forgotten world bearing a small population of feral humans, the missionary made contact and attempted an initial conversion of heathens to the rightminded thinking of the Imperial faith. Hearing reports that the inhabitants seemed not only unresponsive but violent, Adrianis determined them to lie far beyond redemption and commanded them wiped from the land’s surface to make room for the extraction of precious raw materials by more amiable, hard-working folk. The missionary requested more time with the indigenous, which Adrianis granted. In return for this patience, the daft missionary brought a large tribe to meet with dignitaries from the voyage to show their willingness not only to co-operate but also to defer to the God-Emperor and the Imperium of Man. Instead, they killed the unsuspecting Adrianis and a portion of her crew in an ambush of the missionary’s design. Later, an investigation ascertained that the missionary chose to drive off Adrianis, believing her unlikely to salvage the lives of the planet’s inhabitants and in hopes that a future mission might have more success. Meanwhile, the survivors took Adrianis’s ship and fled back to Port Wander with their tale. The Rogue Traders at the port reacted with expected outrage at the news. The Rogue Trader Bastille the Seventh has gone so far as to declare a substantial reward for anyone willing to take the time to journey to this heathen planet and provide the missionary and his charges with much-needed retribution.
 
-97
-
 <!-- page 99 -->
 
 #### THE MISSION OF JUVIAL ROSEN
@@ -2121,8 +1929,6 @@ Common knowledge to every member of the Salvatorum Laborus, the legend of Juvial
 ## MISSIONARIES IN THE EXPANSE
 
 No Salvatorum missionaries advertise their affiliation with the sect except to other members. Rumours suggest that they convene on Footfall more often than anywhere else but the loose structure of the organisation prevents any regular meetings. Each member interprets the “Mission of Juvial Rosen” independently and though strategies vary, all Salvatorum missionaries must see martyrdom as a tool to further his cause. Once a missionary has decided to end her life in this way, she makes a confession to mark the act as that of the Salvatorum. Confessions might include notes left for others to find posthumously or public declarations during the martyring act. This way of introducing the mission certainly makes an impact and one spoken of throughout the Expanse.
-
-98
 
 #### ENDEAVOUR COMPONENT: HUNT OR
 
@@ -2134,8 +1940,6 @@ Requirement: Must either have the Peer (Ecclesiarchy) Talent, Peer (Rogue Trader
 
 CALLIGOS WINTERSCALE • ASPYCE CHORDA • JONQUIN SAUL • AOIFE ARMENGARDE • SARVUS TRASK • WRATH UMBOLDT
 
-99
-
 <!-- page 101 -->
 
 ## Chapter IV: Famous Rogue Traders
@@ -2145,8 +1949,6 @@ CALLIGOS WINTERSCALE • ASPYCE CHORDA • JONQUIN SAUL • AOIFE ARMENGARDE •
 –Able Voidman Jak Plaice T
 
 he taming of the Koronus Expanse has always required a particular kind of vision, a certain strength of will and character above and beyond that of the normal Imperial citizen. It has needed men and women unafraid of—indeed, drawn to—the baleful light of distant stars that no human has laid eyes on. It has needed individuals who could face down a horde of ravening xenos or hold fast to a pitching, burning deck or even withstand the horrors of a Gellar Field failure, all in the name of profit and for the glory of the God-Emperor. The Koronus Expanse has needed the Rogue Trader and his most holy Warrant of Trade. Only the Rogue Trader, unfettered by orthodoxy and convention and compelled by the writ of the God-Emperor to go forth and claim all he can find has the will and the vision needed to bring the Expanse into the Imperium. For uncounted centuries, Rogue Traders have prowled the regions of the dreaded Halo Stars with their powerful flotillas. They’ve pursued riches, waged war on xenos (and each other), and brought the Light of the God-Emperor to benighted heathens everywhere. They have performed great heroic deeds, led vast mercantile empires and witnessed horrors—as often perpetrated by their fellows as by heretics or xenos—that would drive most men mad. They come from all walks of life, from the halls of the Administratum to the vaunted heights of the Imperial Navy. Noblemen and hivers, adherents of the Omnissiah and the strange, clannish children of the Void, all have heard the call and come to make their fortune. Some are brilliant tacticians, canny merchants, or pious evangelists while others are scoundrels, little better than pirates who would walk over the bones of their closest companions for a handful of gelt. They have names that are heavy with portent and ring with expectant fortune; Dallactarius, Lee, Yefremova, Kim. Some, like the legendary Sebastian Winterscale, have whole regions of space named for them. Others have committed acts so heinous, so heretical that their names were stricken from history and they and their families hounded to the ends of the cosmos.
-
-100
 
 #### THESE ARE YOUR PEERS: USING THIS SECTION
 
@@ -2168,8 +1970,6 @@ Calligos Winterscale is known and feared throughout the Expanse. Stories of his 
 
 For example, although nearly everyone has heard of the man, few claim to accurately have his measure. It is well known that the man is a giant, tall and broad with terrifying physical strength, just as it is common knowledge that he is a man ruled by his passions. Winterscale goes from good-natured joviality to towering fury at a single word, and will tear into a man (often literally) at the slightest provocation. However, neither Winterscale’s success in securing his lineage nor the undeniably effective management of the considerable Winterscale Dynasty match with a man unable to control himself. It’s likely there are hidden depths to the man, but few know him well enough to confirm it. Or perhaps he simply knows his passions well enough to direct his inevitable rage in a useful manner. Likewise, it is well known that Calligos has a unique rapport with hardened crew and scum. While others may command such individuals, Calligos has the singular gift of treating these killers as friends or equals, while still demanding complete and instant obedience. It’s even said that Calligos frequents the fighting pits and gambling halls of low-born scum, where he drinks and wagers like a voidman on leave. However, whether the rumours that Calligos grew up a common pit-fighter in the lowest decks of Footfall are true, is unknown. One fact that is known is that above all else, Winterscale respects strength of will. He has no interest in those who concede or beg mercy; they are simply tools to be used, exhausted, and disposed of. Of course, while he is likely to respect those who stand defiantly against him, his respect will not stay his hand from crushing them should he wish to. Those who wish to deal with Winterscale must walk a very thin line. Even if one is to separate out those stories that must be lies— surely it is impossible for a man of even Winterscale’s strength to subdue a power-armoured adversary with only his axe and bare arms—his list of known deeds are impressive. Since taking control of the Winterscale Dynasty, Calligos has split his time between his established interests in Winterscale’s Realm and exploring amongst the stars of the Cinerus Maeficum and Accursed Demense. He rammed the Kroozer of the dread Freebooter Kaptin Snargrash Da Burna and personally led the boarding parties across to the crippled vessel. When he hewed Snagrash’s head from his hunched shoulders on the Kaptin’s own bridge, the Orks turned tail and fled. He walked the surface of Somnium even as his men grew mad and fell upon each other, and the spirits there shirked from his fearsome wrath. He hunted beasts on Burnscour, swarmed the Eldar corsair vessel Silence of Eternity with ships until the crippled cruiser retreated wholly from the Expanse, and even journeyed to the shattered systems that mark the edge of the Hecaton Rift. Winterscale’s efforts have made him a legend amongst his peers, feared and respected in equal measure, and a man any new Rogue Trader could aspire to become—or defeat.
 
-101
-
 <!-- page 103 -->
 
 #### WINTERSCALE FLEET
@@ -2179,8 +1979,6 @@ Winterscale’s fleet runs the gamut of vessels from seedy tramp freighters and 
 ## CURRENT ENDEAVOURS
 
 Calligos Winterscale’s interests stretch across the Expanse, but they are unsurprisingly focused in Winterscale’s Realm. Perhaps because it bears his name, Calligos does focus his efforts within this region of the Expanse. His interests and assets in this region are myriad and varied; they include arms dealing, dabbling in the Cold Trade, smuggling, piracy, exploration, and even “legal” trade ventures. If one can think of a money-making scheme, it is likely that somewhere a Winterscale agent is doing something similar. It would not be fair to say that Calligos does not serve Imperial interests, he is as loyal to the Imperium of Man as any Rogue Trader. It is more appropriate to say that to Calligos Winterscale, the Winterscale Dynasty is the Imperium, and that monolithic establishment back through the Maw is simply not his concern. Calligos will not rest until the entirety of Winterscale’s Realm bows to his rule—as preposterous as this goal is, he seems to be putting a massive effort behind it. The focus of his effort is the frozen world of Lucien’s Breath. There he is embroiled in a bitter war with the Rogue Trader Aspyce Chorda. In Chorda, Winterscale has found an opponent he can neither cow nor crush, and to his fury he has been forced to split control of the world with her. All know this is only a temporary solution. Already skirmishes and raids break out between the rival sides, and Winterscale is openly gathering his strength and his allies to crush the usurper. It is likely that Chorda’s competence and danger as a worthy adversary appeals to Winterscale’s bloodlust, and only encourages his desire for conflict. The inevitable war between the two promises to be both bloody and massive in scale, and could plunge that entire region of space into conflict. However, the approaching war offers Rogue Traders a singular opportunity. Winterscale is too evenly matched to Chorda to be assured victory. He is willing to hire cut-throats and mercenary Rogue Traders who are eager for war, and reward them well for their service.
-
-102
 
 #### Winterscale Profile
 
@@ -2212,15 +2010,11 @@ Sunsear Las-broadsides (port and starboard): (Str 6; Dam 1d10+3; Crit 4; Range 9
 
 Martial Hubris, Emissary of the Imperator • The Emperor’s Vow gains a total bonus of +15 to fire any shipboard weapons, and a +5 to all Pilot and Navigation Tests—but takes a –15 to any Manoeuvring Tests to escape combat. It usually has a large complement of mercenary soldiers aboard, and gains a +20 to all Command Tests involving boarding actions and hit-andrun actions (+40 when using the teleportarium).
 
-103
-
 <!-- page 105 -->
 
 ## Aspyce Chorda A
 
 spyce Chorda, the third of six children and only daughter of Rogue Trader Hamish Chorda, hails from a long line of influential voidfarers and star captains, to the infamous privateer Esme Chorda, who helped defeat the space hulk Cauldron of Savagery in 673.M40. Her father, a gregarious rake of expansive size, tastes and personality, was the latest scion of the only Chorda family line to carry an Imperial Warrant of Trade. He was a charitable spendthrift and habitual philanderer with dozens of legitimate and illegitimate children on both sides of the Maw, rapidly squandering the dynasty’s wealth. From an early age, young Aspyce was a quiet, brooding child given to fits of mania, melancholy, and cruelty. Her behaviour alarmed her parents. At the age of eleven, her father got her a commission in the Imperial Navy, where it was hoped she would either learn to control her daemons or have them beaten out. Young Midshipman Chorda took to Navy life with alacrity. She quickly gained a reputation among her superiors as a competent and fearless young officer with a keen tactical mind. Her blatant disregard for the well-being of the voidmen in her division and her casual attitude toward wholesale slaughter went largely unnoticed among her peers. Among the voidmen she became known as a brutal tartar, quick with a lash or worse. Her brutality and lack of empathy only served to further her career, and she quickly attained the rank of Lord-Captain, was given a vessel, and dispatched amongst the borders of the Hazeroth Abyss. On the edge of the Abyss she became a demanding officer who kept her passions tightly in check. While on the whole she was the very model of a faithful and pious Imperial officer, her rank and station gave her a taste for power. She pursued larger and more dangerous prizes, tackling pirates and privateers outside her class and jurisdiction. She took to extorting merchantmen, demanding exorbitant sums of “protection money” and turning pirates on them if they refused to pay. She played faster and looser with her commission each day, but as the first investigators of the Fleet Commissariat were dispatched, there came a summons from home. Her father and oldest brother, the anointed inheritor of the Warrant of Trade, had disappeared along with the family’s flagship and were to be declared dead. After gaining tacit permission from her immediate superior, Aspyce travelled to her home on Scintilla. Upon arrival she discovered the shocking state of her family’s fortunes. With the death of the primogeniture and her father’s constant
-
-104
 
 dalliances casting doubt on the legitimacy of all of his children, the Chorda Warrant of Trade was temporarily suspended until the question of a legitimate heir could be ironed out. Realising that the succession question could take a generation to answer, and that she would never wield the power and reap the muchneeded benefits of the Warrant no matter what the outcome, Lord-Captain Chorda devised a bold plan to cement control of the coveted Warrant of Trade. Chorda called on powerful contacts she had cultivated within the Imperial Adeptus. Within six months, overwhelming evidence arose indicating the majority of Hamish Chorda’s heirs—save Aspyce—were criminals and heretics. Aspyce’s siblings either vehemently denied the allegations, fled, or both. In an act of “mercy,” the Lord-Captain was charged with hunting her heretical siblings down and bringing then to justice. One by one she found them and made an offer; they could willingly renounce any claim to the Warrant and be placed in cryovaults, or she would turn them over to the Inquisition. Invariably they chose the former, and within the space of a few short months Lord-Captain Aspyce Chorda found herself holding the Chorda Warrant of Trade. She resigned her commission in the Imperial Navy and immediately set about putting her family’s ailing fortunes to rights. Her first point of order was to reduce the Dynasty’s financial obligations, and to that end she employed mercenaries and assassins to hunt down and eliminate all of her father’s mistresses and bastard children. Then she expanded her operations into the Koronus Expanse. Today, Lord-Captain Aspyce Chorda is one of the wealthier and more influential Rogue Traders operating in the Koronus Expanse. She is a hard and dangerous woman who believes that might makes right, and she will stop at nothing to fulfil her desires for wealth, power and acclaim. Whether standing on the bridge of her cruiser Implacable Flame pouring withering broadsides into a rival’s ship or sitting down to negotiate a profitable trade agreement, she is an intense, driven opponent who brooks no insult and grants no quarter. She is a pale, thin woman of middle age with a queer, lithesome grace that tends to make others ill at ease. Everything about her, from her rare complexion to her odd, graceful bearing, is proof positive of both her wealth and her love of form and finery. While potentially described as handsome, her beauty is marred by her cold, flat grey eyes and her thin, bloodless lips that seem unsuited to any expression save frowning or sneering. Inevitably, she tends towards clothing that is both highly stylised and highly ornate, whether uniforms or formal gowns. Lavishly decorated with medals, ribbons and religious ornaments, her dress is tailored to convey an unmistakable image of power, piety, and wealth: three things to which the Lord-Captain is deeply attached.
 
@@ -2248,8 +2042,6 @@ As with any successful Rogue Trader, it seems that more rumours than truth surro
 
 Movement: 5/10/15/30 Wounds: 20 Fate Points: 3 Profit Factor: 81 Skills: Command +20, Commerce, Charm, Common Lore (Imperium, Koronus Expanse), Deceive +10, Dodge +10, Evaluate, Interrogation +10, Intimidate +20, Literacy, Pilot (Space Craft), Scholastic Lore (Astromancy, Legend, Imperial Warrants), Search, Scrutiny, Secret Tongue (Rogue Trader, Underdeck), Speak Language (High Gothic, Low Gothic, Trader’s Cant). Talents: Air of Authority, Decadence, Disturbing Voice, Exotic Weapon Training (Digital Weapons), Iron Discipline, Leap Up, Melee Weapon Training (Universal), Peer (Nobility, Underworld), Pistol Weapon Training (Universal), Resistance (Fear), Talented (Command), Touched by the Fates. Armour: Best Craftsmanship Integral Mesh-weave (Body 5, Arms 5, Legs, 5) Weapons: Digi-melta (3m; S/–/–; 2d10+4E; Pen 12; Clip 1; Rld Full), Discipline—Best Craftsmanship Power Sword (1d10+9 E; Pen 6; Balanced, Power Field, +5 to Parry). Gear: Micro-bead, voidsuit, wardrobe of fine clothing, dress uniform, working uniform, charm, filtration plugs, auto quill, data-slate, multicompass. Acceptable Losses: During combat, the Lord Captain can spend one Fate Point to make one ally within 3 metres take any attack aimed at her. This could take the form of her using a follower as a human shield or distraction for a sniper. Attacks blocked in this way can be ranged or melee, but the GM should use common sense with this ability—Chorda could not grasp a man who is chained to a pillar and throw him in front of a melta-shot, for example.
 
-105
-
 <!-- page 107 -->
 
 #### IMPLACABLE FLAME—FLAGSHIP OF
@@ -2274,8 +2066,6 @@ Mars Pattern Macrocannon Broadsides (port and starboard): (Str 6; Dam 1d10+3; Cr
 
 Wrothful, Turbulent Past. • The Implacable Flame grants +5 to all Command Tests and +10 to all Ballistic Skill Tests to fire shipboard weapons. • All crew loss in combat is reduced by 3 to a minimum of 1 (out of combat it is reduced by 4 to a minimum of 1). All Morale loss is increased by 1. • When conducting a Hit and Run action, the Implacable Flame grants +20 to the Command Test and may select any result between 1 and 6 for the Critical Hit.
 
-106
-
 <!-- page 108 -->
 
 ## Jonquin Saul O
@@ -2283,8 +2073,6 @@ Wrothful, Turbulent Past. • The Implacable Flame grants +5 to all Command Test
 fall the ways for a Rogue Trader Dynasty to make its fortune in the Expanse, honest trade is possibly the least respected and most derided. The House of Saul, however, holds no such prejudices. The bearers of a Warrant of Trade older than Port Wander, the House of Saul has been pursuing business interests in the Koronus Expanse since the earliest years of the 41st millennium. They have slowly built their immense fortune on a foundation of solid business practices, conservative investing and a fine, detailed understanding of the markets within the Expanse, the Calixis Sector, and beyond. The current head is the dashing, charismatic Rogue Trader Jonquin Saul, who holds the ostentatious and self-ascribed title of Trade-Admiral. Like many of his peers, the Trade-Admiral was born into wealth and luxury. The only child of Aesteban Saul and rightful heir to the House of Saul’s Warrant, he was sailing aboard his father’s flagship before he was weaned, and grew up playing among the decks and being catered to by the voidmen and petty officers in his father’s employ. A precocious and highly intelligent child, he was a natural autodidact and absorbed everything he heard or saw, quickly outpacing his peers and many of his teachers. By his early teens, he had developed a fairly nuanced understanding of both the family business and interstellar trade in general, and was assigned as a Purser’s Mate aboard one of his trade flagships. As a Purser’s Mate, Saul got an inside view of the workings of a massive trade organisation that few of his peers had. He discovered new joy in mathematics and figures, and gained a clear understanding of how the running of a trade ship was a small scale version of running an entire organisation. He enjoyed life aboard ship, the hard work and hard play of the voidmen and the refinement of the officers both appealed to him in equal measure. The captain he sailed under was a firm believer of discipline up front: the idea that having clear rules and high expectations of yourself, your officers and your crew drove men to succeed out of respect for their officers and themselves. Through this example, Jonquin came to understand that a wellfed, well-exercised, and well-paid crew was more efficient and easier to control than a sullen, unruly, dogged mass of men. He took to heart every lesson he learned about voidmanship, mercantilism, and financial responsibility, and when he was finally called upon to take his father’s place as head of the Dynasty, he was more than ready. When old Aesteban abdicated, Jonquin inherited a vast and powerful mercantile empire well into its prime. Never one to take good fortune for granted, the younger Saul jumped straight in to the family business. Applying what he’d learned, he set the Dynasty on a course that would make it one of the wealthiest in the Expanse. While not a risk taker in the physical sense, Jonquin did have a taste for the kind
 
 of risky business ventures that most traders shied away from. He could feel the ebb and flow of markets like a Navigator feels the Warp, and he instinctively knew when to buy in and, more importantly, when to cash out. At first, his practices scandalised the older members of the Dynasty, and gave his father cause to worry. Rarely did his investments fail to yield great returns, however, and soon the family trusted and respected his business and financial skills. Now, after years of guiding his family’s vast commercial empire through both fortune and famine, Trade-Admiral Saul has enviable investments, a long list of impressive achievements, and can count more people among his friends than his enemies. His shrewd business acumen and preternatural abilities at dealmaking and negotiating have not only increased his fortunes, but have done the same for numerous allies and business partners throughout the Expanse. Indeed, more than one Merchant Captain or mercantile-minded Rogue Trader owes at least some portion of their success to a favourable business venture sponsored by the House of Saul. The Trade-Admiral himself is a broad-shouldered and handsome man in late middle age. An affable, good natured man with a vaguely roguish cast to him, he is always ready with a witticism or a compliment for a handsome young woman. Saul cherishes wit and cleverness, both in himself and others, and has a full, round laugh that comes easily and has a shockingly infectious nature. While some may confuse his levity and good nature for frivolity, they could not be more wrong. Many a rival has gone into a negotiation with the Trade-Admiral swaggering and overconfident, only to be blindsided by his ruthless negotiations. All, of course, delivered with a smile and in a self-deprecating, mildly conciliatory tone that leaves most of his competitors completely unaware that they’d played right into the Trade-Admiral’s hand. He is also a deeply spiritual man, a pious and fervent follower of the God-Emperor given to daily prayer and spirited theological conversation with his particular friend, a well respected Missionary named Lucius Yorke. While his faith in the God- Emperor is absolute and total, in recent years he has found his faith in the Ministorum wavering. He has sought the answer to his concerns in books of scripture and the writings of the Saints. Many of the books and scrolls and ancient dataslates he has collected over the years are of incredible antiquity, and some of their lessons and philosophies are shockingly heretical by the current standards of the Ecclesiarchy. His long studies and spiritual searching have only led him to more questions. He is loathe to discuss this with his friend Yorke, and has been quietly searching out more and more ancient texts and scriptures in an attempt to get closer to what he feels may be the true message of the God-Emperor.
-
-107
 
 <!-- page 109 -->
 
@@ -2299,8 +2087,6 @@ The House of Saul is the perfect example of tenacity and courage in the face of 
 #### CURRENT ENDEAVOURS AND RUMOURED ACTIVITIES
 
 Currently, much of the wealth of the Saul Dynasty is tied up in the Trade-Admiral’s plans for expanding into the Heathen Stars region. Seeing vast potential for profit among the teeming millions of benighted souls in that far-off region, he has embarked on an aggressive campaign of investing, trading and proselytizing. Word of this has spread among allies and enemies alike, and for every friendly Rogue Trader or Missionary ready to throw in with the Trade-Admiral, there are two who are travelling all the way to the edge of the Expanse to scuttle these plans, break the House of Saul once and for all and exploit the riches of the Heathen Stars for themselves.
-
-108
 
 Aside from the previously mentioned ancient scriptures that the Trade-Admiral is always in the market for, he has also put a reward on any and all information relating to the fate or current location of the merchantman once known as Exchequer. Jonquin Saul dearly loves his ship. Attracted to her stout construction, ease of maintenance and pleasant sailing, he has scoured both the Expanse and the Calixis Sector collecting her sister ships. He has nearly all of the class accounted for, and owns most of those still in service, but one continues to elude him, the class leader Exchequer. He is paying a premium for even the slightest rumours of her whereabouts, and who knows what he might give for the old girl herself.
 
@@ -2334,15 +2120,11 @@ Mars Pattern Macrocannons (Dorsal): (Str 3; Dam 1d10+2; Crit 5, Range 6) Mars Pa
 
 Resolute, Haunted. • The spirits that haunt the Necessary Expenditure are known to the crew, and do not reduce shipboard Morale. • The ship gains a +10 to all Repair Tests, and imposes a –5 penalty on any Command Tests made to attempt to board or perform hit and run attacks on her. • When making Manoeuvre Tests to avoid Celestial Phenomena, the ship gains +5 to its Manoeuvrability.
 
-109
-
 <!-- page 111 -->
 
 ## Aoife Armengarde T
 
 radition and heritage are something Rogue Traders often value far more than Thrones. They are currencies more powerful (and often more tenuous) than wealth, and for a group of individuals who by nature tread the edges of the Imperium, one of the few means by which they retain legitimacy in humanity’s eyes. The Armengarde Dynasty is no different than its fellows in that regard. Familial lore claims the Dynasty’s Warrant predates the founding of the Calixis Sector, and may even be as ancient as the commissions of Stavos and Haarlock. Armengardes fought alongside the Imperium during the Angevin Crusade, plumbed the depths of the Hazeroth Abyss, traversed the Drusus Marches, and when the Koronus Passage was opened, were amongst the flood of Rogue Traders who set out into the Expanse. For millennia, the Dynasty has been a solid and dependable presence amongst the ranks of Rogue Traders in the Expanse. Armengardes tended to be modestly successful, importing the Expanses’ riches back to the Imperial nobility of the Sector—and in time, becoming nobility themselves. Tradition and heritage, for the Armengardes, was something to be prized and embraced—until Aoife inherited the Warrant. Her actions since adopting the mantle of Rogue Trader would likely have shocked her ancestors just as much as they shock the noble circles her family travels in. However, she is also the first Armengarde since the Crusade to become truly renowned. The Armengardes have a matriarchal tradition, with the oldest female child inheriting the Warrant upon the death of her mother. As first daughter, Aoife grew up on Scintilla with the knowledge that she would one day become a Rogue Trader. Her mother Marcella was away for years at a time (her father died before her birth), and Aoife grew up amongst the Sector’s nobility and grandees. She was expected to learn decorum and etiquette in this environment, and become honed in the realm of political manoeuvring. To the great dismay of her advisors and tutors, she appeared to fail on all three accounts. Whenever she could, Aoife shunned her studies and avoided her tutors. Rather than visit formal galas and banquets, she would vanish into the depths of Hive Sibellus for weeks at a time, ride the landcrawlers across the wastes to Hive Tarsus, duel in the deadly heat of Gunmetal City’s Infernus, and swing from the chains below Ambulon. Even when she did acquiesce to her advisors’ demands and frequent the rarified circles of the noble classes, the results were far from ideal. The spires of Sibellus still hear the story of when Aoife Armengarde first witnessed “spurring”—where members of the
-
-110
 
 nobility abduct underhivers, inject them with the drug spur, then compel them to take part in a play or performance. The lucky victims are only mocked, while others suffer injury or death from the drug or the cruelties of their captors. While at a gala the young scion witnessed such an entertainment, and she swiftly denounced her host—a member of the Machenko Dynasty. The resulting duel was to be to “first wound” only. Unfortunately for the host, Aoife dealt her first wound by lopping off his hand. The resulting feud between their dynasties continues to this day. It was soon decided that the earlier Aoife began training to be a Rogue Trader, the better. Marcella took her aboard the Armengarde’s flagship, the Bansidhe. Both departed for the Expanse, and Aoife would not return until her mother’s death, several decades later. In that time, the carefree and rebellious girl matured into an intelligent and strong-willed Rogue Trader. However, she maintained her stubborn and idealistic core. In the years since, Aoife has elevated the name of Armengarde to new heights. Her exploits are extensive and varied, to the point that it has grown difficult to tell truth from fiction. For instance, it is no secret that Aremngarde avoided an arranged marriage by her mother, and had a child later in life—her daughter and heir Igraine. However if anyone in her dynasty knows the identity of the father, they remain silent. Rumours abound: a low-decks conduit-tender, a tragic romance with a Navy Fury squadron commander, or even a secretive marriage with a full-fledged Inquisitor. This last option is what worries Aoife’s enemies the most—such an alliance would be powerful and dangerous. Her exploits are equally legendary. She is said to have outwitted the Pirate Prince Mordread Drakeholm, descended to the fabled centre of the Dolorous Clouds, and dispatched two Ork Kill Kroozers in the process of claiming a space hulk. It is certainly no secret that she duelled a lieutenant of the Eldar Corsair Ulthyr Ellarion—she carries his power sword at her side as a trophy of her victory. Her apparent willingness to disregard Imperial law and possess proscribed xenos artefacts further demonstrates both her stubbornness and that some unseen powers work to protect her. Aoife Armengarde is now nearing her first century of age, though careful use of rejuvinat drugs and treatments leave her looking young. She is fit and athletic, with a wiry build. It is only when one studies her closer that they can see her true nature: the scars left from decades of conflict and a gaze backed by a hundred years of experience. She is far tougher—physically and mentally—than she appears, and her Eldar sword has claimed the lives of countless foes who have dared to lock blades with Aoife. Unlike many starship captains and Rogue Traders, A o i f e earns the loyalty of her crew through charismatic leadership and a genuine concern for her subordinates. In turn, they respond with a dedication to their Rogue Trader that borders on devotion. She also keeps a close cadre of advisors and allies aboard her ship, some of which have been by her side her entire life. Her Enginseer Prime, the
 
@@ -2368,8 +2150,6 @@ who desire to strike against the Armengarde heir while she is unprotected, as Ig
 
 Movement: 3/6/9/18 Wounds: 22 Fate Points: 3 Profit Factor: 50 Skills: Awareness+10, Barter +10, Blather+10, Carouse+20, Charm +20, Ciphers (Rogue Trader, Nobilite Encoding), Command +20, Commerce, Common Lore (Adeptus Astra Telepathica, Adeptus Mechanicus, Imperium, Imperial Navy, Koronus Expanse, Rogue Traders), Deceive +10, Dodge, Drive (Ground, Skimmer), Evaluate, Forbidden Lore (The Inquisition, Psykers, Xenos), Gamble +20, Inquiry +10, Literacy, Pilot (Flyers, Space Craft)+10, Scholastic Lore (Cryptology, Legend,), Scrutiny, Search, Secret Tongue (Rogue Trader, Underdeck), Speak Language (High Gothic, Low Gothic, Trader’s Cant), Tech Use. Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Universal), Bastion of Iron Will, Blademaster, Combat Master, Counter Attack, Crippling Strike, Disarm, Enemy (Machenko Dynasty), Exotic Weapon Training (The Mourning’s Edge), Flame Weapon Training (Pistol), Good Reputation (Void Born, Workers), Hardy, Into the Jaws of Hell, Iron Discipline, Jaded, Master and Commander, Meditation, Melee Weapon Training (Primitive, Universal), Nerves of Steel, Peer (Adeptus Mechanicus, Inquisition, Middle Classes, Nobility, Void Born, Workers) Pistol Weapon Training (Universal), Quick Draw, Renowned Warrant, Resistance (Psychic Techniques), Strong Minded, Swift Attack, True Grit, Touched by the Fates, Two-Weapon Wielder (Melee, Ballistic), Wall of Steel. Armour: Concealed Xenos-mesh (Arms 4, Body 4, Legs 4). Weapons: The Mourning’s Edge—Unique Eldar Powersword (1d10+10 E; Pen 7; Balanced, Power Field, +20 total to Parry attempts), Hand Flamer (10m; S/–/–; 1d10+4E; Pen 2; Clip 2; Rld 2 Full). Gear: Chrono, micro-bead, Best Craftsmanship uniform, Best Craftsmanship bionic arm, data-slate, multicompass. Best Craftsmanship refractor field (see INTO THE STORM page 130). Inspired by Loyalty: Aoife’s charismatic leadership inspires greater efforts from those who serve beside her. Once per turn, one ally of Aoife’s choice may re-roll any one failed Skill or Characteristic Test.
 
-111
-
 <!-- page 113 -->
 
 #### BANSIDHE—FLAGSHIP AND HOME OF THE ARMENGARDES
@@ -2392,8 +2172,6 @@ Port and Starboard Mars Pattern Macrocannon Broadsides (Port and Starboard): (St
 
 Adventurous, Temperamental Warp Engine • Aoife devotes a great deal of resources into keeping her crew well-provisioned and content, and they repay her with loyalty. All instances of Morale loss are reduced by 1, to a minimum of 1 (included in the total below). • All Command Tests made to defend against boarding and hit-and-run actions gain +5. All hit-and-run attacks against opponents gain +20. • All sources of Morale loss are reduced by 1 to a minimum of 1. • All sources of Crew Population loss are reduced by 3, to a minimum of 1. • All Piloting and Navigation Tests gain +5. • All Ballistic Skill Tests to fire shipboard weapons gain +10. • When making emergency repairs, repair 1 additional Hull Integrity.
 
-112
-
 <!-- page 114 -->
 
 ## Sarvus Trask F
@@ -2409,8 +2187,6 @@ Trask’s Dynasty has risen swiftly upon the back of fortuitous ventures in expl
 #### CURRENT ENDEAVOURS AND RUMOURED ACTIVITIES
 
 Most recently, Trask has been seeking an opportunity to establish a stable Imperial shipyard within the Carros system. However, many of his peers consider this a foolhardy effort, given the difficulty of providing adequate security and protection from Ork Freebooters, given the proximity of Undred-Undred Teef. It is rumoured that Trask has stumbled across a stockpile of ancient Imperial atomic weapons on some world within the Hecaton Rift, and more than a few interested parties have had meetings with Trask to discuss their sale or distribution. So far, nothing more than talk has resulted from these meetings, but there are many on Footfall who are confident that Trask will be making an announcement soon regarding the buyer.
-
-113
 
 <!-- page 115 -->
 
@@ -2429,8 +2205,6 @@ S/4/–; 1d10+4 E; Pen 1; Clip 20; Rld Full; Reliable); Best Craftsmanship plasm
 #### THE CERBERUS—FLAGSHIP IN THE (EVENTUAL) GRAND FLEET OF TRASK
 
 The first ship in Sarvus Trask’s fleet and the ancestral flagship of his dynstasy, the Cerberus is an old ship with a service record spanning centuries. Originally, it served as a pilgrim vessel before being purchased by Rogue Trader Elayna Trask in 402. M41. Since that time, the Cerberus has been heavily modified into a fast and extremely well-armed raider to match the original capabilities of its hull. The ship contains immense and powerful plasma batteries along with some proscribed xenotech grav-sails—the source of which remains a secret held only by the Trask family records. The ship is crewed by a crack group of experienced voidfarers, kept well-motivated by the (so-far) astounding success of Trask’s endeavours amongst the stars. Many of the crew, however, spread stories that the ship itself is haunted by the spirit of Elayna Trask. It is said that she guides her heir through visions and dreams, although many dismiss such tales as mere excuses for Sarvus Trask’s numerous eccentricities.
-
-114
 
 <!-- page 116 -->
 
@@ -2462,8 +2236,6 @@ lost among the myriad husks floating in orbit about the turbulent star. Were the
 
 Umboldt hails from the bustling Calixis Sector hive world, Barsapine. The unlikely heir to his family’s Warrant of Trade, he laboured studiously under the tutelage of his uncle Luthin Umboldt, expecting to inherit a cogitator factorium. When word came that his grandfather, Kaden Umboldt, left the Warrant in Wrath’s name, a number of other relations quickly mobilized to intercept his inheritance through guile and assassination. Wrath outwitted his assailants. Having as little time
 
-115
-
 <!-- page 117 -->
 
 as they to process this winning opportunity he predicted their response, calculated the threats, and made his escape on the Righteous Crusader. He never did return to Barsapine and only inquires cordially when met with an acquaintance recently arrived from the Adrantis Nebula. Since fleeing the hive world, his family has neither attempted contact nor risked attack. Since his escape from Barsapine, Umboldt has travelled the width and breadth of the Koronus Expanse, if only having encountered a small fraction of what it had to offer. He made significant profits in his early years and gathered knowledge that would serve him well during his later trials. However, as time passed he suffered setbacks including dead end missions, heavy crew losses, and a mutiny he barely survived. The discovery of the Processional of the Damned made him famous with the Expanse’s explorers but changed the course of his life dramatically. At that time, Umboldt withdrew to his quarters on the Righteous Crusader and spent more and more time berthed in Port Wander. A crew still mans his ship and enjoys a share of his wealth but they wonder just how long his coffers can support them without going deeper into the Expanse.
@@ -2471,8 +2243,6 @@ as they to process this winning opportunity he predicted their response, calcula
 #### PORT WANDER, TALES OF WARNING
 
 Longingly, Umboldt looks out upon the void. His Warrant afforded him an escape from a life he did not desire administering a hive world factorium, and yet condemns him to a life of misfortunes experienced at a grand scale. The lives of thousands rest in his hands, responsible for manning his ship and carrying out his commands. Though loyal today, they have in the past rebelled, suffered, and only on rare occasion enjoyed rewards for their long years spent in the Expanse. Fortunately for all involved, Umboldt’s few successes have afforded him and his crew a lions share and to date, his mind for fiscal matters has kept them comfortable in their refuge at Port Wander. For now, he tentatively plans future voyages through the Expanse and counsels those who have heard of his mishaps in the Processional of the Damned and elsewhere on their activities. Surprisingly friendly, Umboldt sacrifices a competitive edge to give advice to those in need of it. Though known for his troubles in the Processional, he has committed himself to many ventures and met with varying degrees of success. His experience has enough breadth to provide both advice to those who would seek him out and room for his own machinations in the future. To find Wrath Umboldt, one should start by checking for the Righteous Crusader docked in Port Wander. Once the hands working about the docks ascertain the identity of the interested party and decide that
-
-116
 
 #### USING UMBOLT
 
@@ -2488,8 +2258,6 @@ A peculiar tradition has settled in with the denizens of Port Wander when discus
 
 EGARIA OMEGA • SECRETS OF EGARIA • INTO THE MAZE • AT THE HEART OF THE MAZE • ANTAGONISTS AND NPCS
 
-117
-
 <!-- page 119 -->
 
 ## Chapter V: Vaults of the Forgotten
@@ -2503,8 +2271,6 @@ or many centuries, the curious, the avaricious, and the downright foolish have b
 ## THE SETTING
 
 The adventure is set on the dead world of Egaria Omega, deep in the Egarian Dominion. The planet is known to host at least one Egarian maze city, and the Kasballica Mission has sponsored a xenoarcheological expedition to plunder its riches. But the expedition has thus far failed to pay dividends, and the Mission is pushing its overseer for results. The Explorers have a stake in the expedition (see the “Using this Adventure” sidebar for more on this), but the dig’s overseer resents their presence, for all is not as it seems on Egaria Omega. The reason for this resentment is awful indeed, for the Overseer is concealing a terrible secret. Eight months ago, he discovered a halo artefact, and conspired to keep it for himself. During a confrontation with his deputy, who had discovered the overseer’s duplicity, he plunged it into the other man’s heart and in so doing brought about the unholy birth of a man-xenos hybrid. The monster fled to the nearby maze city, but ever since has preyed on the hapless expedition staff. Not long after the Explorers’ arrival, the marauding Rak’Gol descend upon the dig site, intent on sating their ravening hunger for xenos artefacts and pitching the entire expedition into bloodshed and anarchy.
-
-118
 
 ## GM’S BRIEF
 
@@ -2526,8 +2292,6 @@ Greater, +x Profit Factor, Special Agents of the Kasballica Mission have approac
 
 Whichever of the Adventure Seeds is used, the Explorers are provided with a Letter of Introduction, which they must present to the overseer of the Omega Dig upon arrival at Egaria Omega. The overseer will not be expecting such a visit, and presenting the letter will ensure that the Explorers are accepted for who and what they are—partners with a share in the enterprise who should be treated with respect. Should it occur to any especially sneaky Explorers to attempt to tamper with the letter, there is a chance this will be discovered, for the Mission is not stupid and utilises various ciphers, known to its agents and servants, to guard against such things. Doctoring the Letter of Introduction requires both a Hard (-20) Deceive Test and a Hard (-20) Trade (Scrimshawer) Test. The Game Master should apply further modifiers based on the exact nature of the lies the players dream up, and how likely the overseer is to believe them. If either of the tests are failed the overseer will know that something is wrong and distrust the Explorers from the moment he meets them, with whatever consequences the GM chooses to impose in further Interactions with him.
 
-119
-
 <!-- page 121 -->
 
 Planetary Data-fax: Egaria Omega Population: 0 Tithe Grade: N/A Special Notation: Uncategorized. Geography/Demography: Cold. Abiding climate is arid with constant winds, ranging from low to moderate to storm force. High amounts of airborne particulates scoured from the plains make exploration hazardous, especially using conventional aircraft. Topography is largely uncharted, but no surface seas are known to exist. Small amounts of frozen liquid observed at poles, but no samples are known to have been taken. Equator is ringed by a substantial mountain range, on a plateau of which a single Egarian Maze City has been discovered. Further exploration of the mountains has proven inconclusive. No autochthonic life forms known to exist and no further lifeforms are known to have been introduced. Governmental Type: Subject to the Winterscale Writ of Claim. Planetary Governor: Heirs to the Winterscale Writ hold nominal title (non-ratified, pending nominal exclusion process). Adept Presence: 0 Military: N/A Trade/Economy/Addendum: An estimated total of twelve officially-recognised expeditions have been mounted to chart Egaria Omega, with only limited survey results submitted to the proper authorities. In recent years the Kasballica Mission has sponsored several more expeditions, none with official recognition. A single Egarian Maze City has been discovered, but all attempts to penetrate it have failed. The Mission has sponsored the latest “Omega Dig,” initially confining its activities to plateau surrounding the city. Very little has been discovered and the Mission has ordered the dig staff to begin operations inside the city itself.
@@ -2545,8 +2309,6 @@ The Explorers arrive on Egaria Omega and are introduced to the staff of the Omeg
 #### PART 2: INTO THE MAZE
 
 The Rak’Gol prove unstoppable in their furious assault, and the staff of the Omega Dig have no option but to flee for the (relative) safety of the maze city. The Explorers are pitched into a battle for their very lives, affording them the opportunity to shine as heroes, or to save their own skins.
-
-120
 
 IMAGE NOT AVAILABLE
 
@@ -2572,8 +2334,6 @@ In game terms, there are two main effects of the complex orbits of Abundus/12f a
 
 The remainder have too weak a gravity to sustain their own atmospheres, and any gases exuded from these bodies are soon stolen away by their larger siblings. The sheer unpredictable nature of this system-within-asystem is one of the main reasons its bodies remain all but unknown. Capital vessels are in danger if they linger too long within the Abundus/12f sub-system, meaning that expeditions to any of the satellites must be conducted by long-range reconnaissance in smaller, more nimble vessels. It is unknown how many ships have floundered amongst the complex tides of Abundus/12f, for a vessel can be becalmed in an instant as it is locked in the gravity neutral “Lagrange point” between several bodies, and then expelled violently the next as another mass exerts its capricious influence. Egaria Omega is the only world within the system known to have been the target of sustained exploration, possibly because it is the largest of 12f ’s unruly children and has a breathable atmosphere. In common with most of the dead worlds of the Egarian Dominion, Egaria Omega is an arid, windswept planet, the majority of its surface dominated by wind-scoured plains and twisted mountain ranges. The skies are choked with airborne dust, which gathers in vast storms that make much of the surface perilous to explore at best, and impossible to survive in without a sturdy survival suit at worst. With so many bodies soaring through its skies, there is no easily predicted day/night cycle on Egaria Omega. Even when the system’s star is high in the sky, it is eclipsed several times a day, and when it is not, its light reflects from dozens of the smaller bodies, casting moving shadows across the moonlit night. The world falls under the Writ of Claim of the Winterscale domains, but that has not stopped numerous parties attempting to exploit the riches that many claim lays waiting beneath its wastes to be taken by those bold enough to penetrate its dangers. Over the centuries, countless adventurers have lost their lives on Egaria Omega, drawn there by the lure of the Cold Trade. Few have ever returned, and those that have rant and rave about voices on the storm, their every waking moment haunted by the dreams of a long dead xenos race. Very few descriptions of the world are to be found, and certainly none of them are reliable, meaning that any expedition seeking to gain a foothold on Egaria Omega will be forced to rely upon its own resources, or else heed the words of madmen. Aside from the sheer danger of the place, the only thing that accounts seem to agree upon is the fact that an Egarian maze city is to be found upon the world, situated atop a wide, tall plateau that straddles Egaria Omega’s equator. Descriptions of this place tell of gleaming white slabs of an unknown rock rearing from the dust clouds, with but a single entrance leading inside. Of the city’s interior, no reliable accounts exist at all, for those few to have emerged from that portal have been blasted of their sanity.
 
-121
-
 <!-- page 123 -->
 
 ## Part 1: Secrets of Egaria
@@ -2592,8 +2352,6 @@ The site of the “Omega Dig,” as it is referred to, is an area precariously b
 
 The leader of the Egaria Omega expedition is a man known as Overseer Leerus, a long-serving agent of the Kasballica Mission. Leerus is well known in the circles of the Cold Trade, for he has led a number of expeditions into the Koronus Expanse. Despite his many successes, Leerus remains a relatively small cog in the workings of the Kasballica Mission, for he lacks the personal means to purchase a sizable stake in any of its investments, and must therefore serve, rather than lead. In appearance, Leerus is imposing and large, a powerful man running a bit to fat as the years of administration catch up to him, and tanned from working under dozens of different stars, and accentuates this by wearing impressive-looking military uniforms invented by himself. He affects a haughty and proud demeanour, and truly believes the situation he finds himself in is beneath his talents. Perhaps unsurprisingly, Leerus is a bitter man. He covets the riches that would enable him
 
-122
-
 to rise within the Mission or even establish himself as a rival. Never a man to tolerate failure in his underlings, Leerus has become a downright tyrant of late, pushing the staff of the Omega Dig ever harder in an effort to deliver results. What the Kasballica Mission does not know of its agent is that the dig has, in fact, made one major discovery, which Leerus has not reported to his masters. Eight months ago, the dig unearthed an artefact of black, pulsating crystal with a strange, troglodyte design carved over it, an object that Leerus knew the collectors of the Calixis Sector would pay a fortune for. Leerus sought to withhold this artefact from his masters, but his deputy, a man called Stahk, discovered his plan and confronted him. The two clashed, angry words soon turning to blows, and in a fit of madness Leerus took up the crystal shard and plunged it into the heart of his deputy. Stahk was transfixed through the heart, but to Leerus’ horror, did not die. Instead, a black light arced from his eyes and mouth and he was instantly flooded with preternatural strength and vitality as alien powers rushed through his system. His mind gone, Stahk lashed out at Leerus, knocking him to the ground unconscious. Leerus was only saved from death when one of the dig’s H-Grade Servitors happened on to the scene and Stahk fled, disappearing through the portal of the maze city. In the days and weeks that followed, Stahk was transformed into something hideous and utterly alien. Fortunately for Leerus, the only witness to his crime was a mindless automaton with no ability or inclination to reveal his secret. Though Leerus was able to conceal this event, ever since that time there has been a growing number of unexplainable disappearances amongst his staff. At first, this allowed Leerus to cover up Stahk’s own disappearance, for surely whatever fate
 
 <!-- page 124 -->
@@ -2610,8 +2368,6 @@ unaware of the price on his head, for he has contracted a memevirus that has mad
 
 Leerus employs a force of around a hundred mercenaries, all of whom he has known for some time and trusts implicitly. They have served him throughout many perilous missions and he always insists that the Mission pays them handsomely. The guards are responsible for maintaining the security of the Omega Dig, both internally and externally. To a man, they are highly experienced xenos-fighters, having guarded
 
-123
-
 <!-- page 125 -->
 
 many an expedition against the depredations of Orks, Eldar, Kroot and other, nameless things. In addition to this, the guards serve as wardens of the force of indentured workers that provides the raw manpower such an expedition always needs, and are figures of ruthless suppression to many of the unskilled serfs who find themselves on the Omega Dig. The guards are well armed and equipped, for Leerus has always ensured that the resources of the Kasballica Mission are not wasted. They carry the finest hellguns the Forge Worlds of the Calixis Sector can provide, as well as carapace armour, heavy stubbers, and a range of personal survival equipment. Their dedication to Leerus is beyond doubt, and in common with many of the archaeologists, most of them are as good as outlaws to the Imperium. To date, only one of the guards has fallen prey to the terror of the maze city, disappearing during a routine patrol of the plateau on which the city stands. The remaining guards have since redoubled their watch, deploying a number of man portable heavy weapons around the perimeter of the dig. Captain Bren: Bren is the leader of Leerus’ corps of mercenary guards, and he has served the Overseer and the Kasballica Mission for several decades. A compact, muscular, and scarcovered man, Bren never talks of his past, though the range of skills he exhibits suggests that he must surely have served in a formal military institution such as the Imperial Guard. In truth, Bren has seen and done it all, from service in the Emperor’s armies to rubbing shoulders with the worst recidivist scum the galaxy has ever produced. Bren was raised in war, born of refugees from the horrors of the Jericho Reach, and he has lived in war ever since, selling his services to the highest bidder, from crime boss to Inquisitor. Over the years, Bren has become increasingly withdrawn. He regards those under his command as weapons, with no more or less value than the lasguns they wield. He is loyal to his employer, and sees risking his life for another as the cruel reality of war. He knows that one day war will claim him, and many would say that Bren is simply treading water until that day arrives. Captain Bren’s profile, and the profile for his mercenaries, can be found on page 143.
@@ -2619,8 +2375,6 @@ many an expedition against the depredations of Orks, Eldar, Kroot and other, nam
 #### INDENTURED WORKERS
 
 The last major faction is also the largest, consisting of around three hundred indentured serfs as well as twodozen servitors. Most of the serfs are the down-and-outs of Footfall, tricked or bullied into the service of the Kasballica Mission. Though most were promised remuneration, in truth they will lucky to return at all. They are considered expendable, and treated as such.
-
-124
 
 It is the workers who have suffered the most from the predations of the thing that Stahk has become. Before the disappearances began, the workers were allowed a relatively free reign of the camp and its environs. When people started going missing, however, it was assumed that they had made some foolish attempt to flee and what few freedoms they had were ruthlessly curtailed. It became obvious that some external agency was at work when the first of the guards disappeared, and the workers have become ever more fearful. There are many within the ranks of the workers who would revolt against their brutal masters were they able—but even the most desperate know that without a means of escaping Egaria Omega, an uprising would doom them. Rhiner Gelt: Gelt is a brawny, muscular individual and the most senior of the indentured workers, though his position as leader is due to the respect of his fellows rather than any rank bestowed upon him. Overseer Leerus recognises Gelt’s position when it suits him, using him as an intermediary when passing on orders or threats, to the rest of the indentured workforce. Gelt is a true leader of men, and although few others know it, he once served as a sergeant major in the Barsapine Yeomanry, the planetary defence force of a minor hive world in the Calixis Sector. He saw plenty of action against recidivist elements of the underhive population and was highly regarded by his troops, but not by his superiors. Gelt cares deeply for the fate of his fellow workers, and bitterly resents the conditions they are all forced to work in. In particular, he hates Captain Bren’s guards, and he would not be averse to bumping one or two of them off should he have the chance. In fact, Captain Bren has voiced the opinion, to Leerus in private, that Gelt might be responsible for the recent disappearances, and a mutual hatred is slowly coming to the boil between the workforce leader and the guard captain. Gelt’s responsibility to his fellow workers remain his priority, but if tensions reach boiling point he will not hesitate to confront Bren, and if necessary, Overseer Leerus. The Game Master is encouraged to use Rhiner Gelt first as a potential enemy of the Explorers, but later, should they prove themselves good leaders with the dig staff ’s interests in mind, a very strong ally. Rhiner Gelt’s profile can be found on page 143. For the remainder of the indentured workforce, use the profile for the Colonist given on page 370 of ROGUE TRADER.
 
@@ -2646,8 +2400,6 @@ rim and attended at all times by at least one indentured worker, whose work is r
 
 Not far from the primary excavation site is the heavy gear store. This is a storage depot and repair shop for the Omega Dig’s various vehicles, plant and servitors, and is attended at all times by a Tech-Priest and at least three guards. The store is a solid, prefabricated structure, designed to withstand a harsh environment as well as small-scale attack. The Lay-Tech in charge of the heavy gear store, Klistus, is ill-disposed towards people poking their noses in what he treats as his personal domain. Even should they have genuine and urgent need of any of the items stored within, Klistus is unwilling to issue equipment without the Explorers completing the Rite of Requisition, during which they must sign out the items (in triplicate) and promise to reimburse the Mission for any loss or damage. The store contains the following equipment. • Two Sentinel Power Lifters. These utility walkers are used to transport especially heavy loads, such as when a cargo is being unloaded from a re-supply shuttle. One is
 
-125
-
 <!-- page 127 -->
 
 Shelter Habs
@@ -2657,8 +2409,6 @@ Maze City Entrance
 Artefact Store
 
 Heavy Gear Store
-
-126
 
 Overseer’s Hab
 
@@ -2696,8 +2446,6 @@ The artefacts discovered thus far are stored in a small, windowless shed next to
 
 In the Southeast corner of the Omega Dig site, the landing pad provides facilities for a single small shuttle or gun cutter, including refuelling and basic maintenance. The operation of the
 
-127
-
 <!-- page 129 -->
 
 facility is the responsibility of the Tech-adepts, and they have a small staff of workers and a number of servitors to assist them in this. The Omega Dig does not have a permanent shuttle capacity on station, relying instead on regular supply runs from the agents of the Kasballica Mission.
@@ -2713,8 +2461,6 @@ Before the adventure begins, the Game Master should set out to the players how a
 Egaria Omega is a windswept hellhole of a planet, but no one ever got rich in the Expanse without visiting a few hellholes. The instant you set foot on the world, a cold wind blows right through you. But something more than cold assails you. You instantly feel that you should not be here, as if you are intruding on lands long ago claimed by something far older than the human race. Echoes whisper on the wind, just beyond hearing, sending a chill not just through your body, but through your very soul.
 
 Upon their arrival the Explorers are met by a squad of mercenary guards. The guards know that it is unlikely that anyone wishing the dig ill would simply walk in the front door, but are cautious nonetheless. Unless the Explorers do anything really stupid, the guards assume a neutral stance, standing
-
-128
 
 #### STICKING THEIR NOSES IN
 
@@ -2744,8 +2490,6 @@ Should the Explorers visit the perimeter defences, this is a great opportunity t
 
 If the party includes an Astropath Transcendent, have him make a Very
 
-129
-
 <!-- page 131 -->
 
 Hard (-30) Psyniscience Test. Success indicates a subtle psychic presence nearby, though the exact location cannot be discerned. Passing the test by two or more Degrees of Success brings to the Astropath’s mind visions of the Eldar. This is no more than a background presence, and no more can be ascertained. It provides a foreshadowing of the involvement later in the adventure of an Eldar Corsair from the Crow Spirits (see page 358 of ROGUE TRADER). This could cause the Explorers to prepare the camp for an attack. Even though they would be preparing it against a different enemy than they expect, the GM should reward any cautious thinking on the Explorer’s part.
@@ -2753,8 +2497,6 @@ Hard (-30) Psyniscience Test. Success indicates a subtle psychic presence nearby
 #### DIG SITE EVENT 5: REMNANTS
 
 As the Explorers pass a heavy servitor carrying waste to a large spoil heap, a successful Challenging (+0) Awareness Test reveals something out of place amongst the rubbish. When recovered, the item proves to be some form of crudely constructed and battered augmetics. It was constructed by the Rak’Gol, a fact that will be revealed by a successful Difficult (–10) Forbidden Lore (Xenos) Test or Very Hard (–30) Common Lore (Tech) Test. Should an Explorer fail the test by three or more Degrees, he will draw the (incorrect) conclusion that the item is the work of Orks. Passing the test by two or more Degrees of Success reveals that the item is not old, and that traces of biological material still on it have yet to fully decompose.
-
-130
 
 ## HELL BREAKS LOOSE
 
@@ -2782,8 +2524,6 @@ just keep throwing enemies at them forever. At least one Rak’Gol Broodmaster (
 
 The battle only comes to a (temporary) end when the bulk of the dig staff has been evacuated into the maze city and the portal has been barricaded. There is plenty of material around that can be used to barricade the entrance, including crates, flak board and even a Chimera, and hopefully the players will reach this conclusion themselves. If they don’t, the Rak’Gol keep attacking, and the surviving guards just manage to hold them at the portal, until the workers start building the barricade themselves. Finally, the attack stops as suddenly as it began, and the Explorers can take stock of their surroundings and their situation. Read aloud the following:
 
-131
-
 <!-- page 133 -->
 
 One moment you’re fighting for your life, and the next everything is deathly silent. Without warning the alien horde simply vanishes, the ravening beasts retreating for no reason you can fathom. As the realisation that you are still alive despite the odds strikes home, you can finally draw a breath and take a look at your surroundings. You are in the portal of the maze city, a space so huge it dwarfs even the most impressive of Imperial cathedrals, and this is just the entrance! The walls rise a hundred metres and more towards a ceiling made indistinct by distance, and those walls appear to glow with a hazy white, inner light. Behind you is an irregularly shaped archway, and beyond it what appears to be a space larger even the portal you occupy now. You can see that the space is not a hall, so much as a vast passageway, with dozens more branching off in every direction. With a rising sense of cold dread, you realise that you have entered one of the impossibly ancient Maze Cities of the longextinct Egarian Dominion. Outside, beyond the hastily erected barricades, is a horde of bloodthirsty alien marauders. Inside? Who knows… but there’s only one way to find out…
@@ -2793,8 +2533,6 @@ At this point, the Game Master should make a note of who and how many of the dig
 ## PART 1 ACHIEVEMENT POINTS
 
 • 50 Achievement Points—If the Explorers befriend Adept Zpha in Dig Site Event 1. • 50 Achievement Points—If the Explorers agree to aid the Indentured Workers in Dig Site Event 2. • 50 Achievement Points—If the Explorers infer from the events of Dig Site Event 3 that some form of attack is immanent and prepare for it. • 25 Achievement Points—If the Explorers discern the presence of the Eldar in Dig Site Event 4. • 50 Achievement Points—If the Explorers correctly identify the remains of Rak’Gol bionics in Dig Site Event 5. • 100 Achievement Points—If the Explorers pull the expedition staff back to the maze city in the face of the Rak’Gol attack. • 100 Achievement Points—If the Explorers actively take part in the rearguard action and put themselves at risk to defend the dig staff. • 50 Achievement Points—If the Explorers instigate the building of the barricade across the maze city portal.
-
-132
 
 ## Part 2: Into the Maze
 
@@ -2832,8 +2570,6 @@ At some point, a group often guards decide they are better off going it alone. D
 
 The portal is the only way into the maze city, and that has been barricaded and is guarded constantly. Surely, none of those things could have got through, right? No, during the initial attack, one of the beasts did get through. Only later does this become evident, as the Marauder attacks suddenly from the shadows.
 
-133
-
 <!-- page 135 -->
 
 #### THE MADNESS OF THE MAZE
@@ -2843,8 +2579,6 @@ Finding one’s way around the maze city is a bewildering and disturbing experie
 Degree of Failure Result One The character is spooked, and takes a –10 penalty on the next Skill Test. Two Character must take a Disturbing (0) Fear Test Three Character must make a Frightening (–10) Fear Test Four (or more) Character must make a Horrifying (–20) Fear Test
 
 A single Rak’Gol should not present a major problem for the Explorers in itself, but it can certainly wreak havoc amongst the surviving non-combatants, potentially killing dozens before the Explorers can intervene. The attack should come when least expected, with the Rak’Gol leaping out of the darkness with a savage roar that can be heard from several chambers away. The Explorers will arrive in time to find bodies littered about and staff fleeing in panic. If the Explorers met Adept Zpha in part one, then have them greeted by the sight of her facing off the beast alone, armed with nothing more than a laser-trowel. If they want to save the hapless xenoarchaeologist they had better act fast. Throughout this scene, keep in mind that the Rak’Gol are utterly savage, bloodthirsty killers. Even an Ork knows when it’s beaten and it’s time to run away, but not the Rak’Gol, who will keep fighting until they are victorious or are cut down. If a Rak’Gol know it is going to die, it only redoubles its efforts, in an effort to take as many of its foes down with it as possible. Depending on how well the Explorers did dealing with the intruder, they may have made allies of the xenoarchaeologists, especially if they saved Adept Zpha, or enemies, if they left her to her death. This will prove relevant as the numbers of defenders dwindle and the Explorers must rally those who remain to fight on. • If the Explorers killed the Rak’Gol personally, the xenoarchaeologists increase their Disposition level towards them by +1. If the Explorers saved Adept Zpha as well, this is increased to +2. • If the Explorers took no part in dealing with the Rak’Gol, the xenoarchaeologists decrease their Disposition level towards them by –1.
-
-134
 
 There is one last outcome for this event, which the Explorers may attempt (though they should not be prompted). It is possible that they might stun the Rak’Gol into unconsciousness, with an eye to keeping it prisoner, perhaps to be sold on to Cold Traders or other interested parties (such as the notorious Beast House of the Calixis Sector) later on. If this occurs to the players, they should be rewarded, but not without some work. The Rak’Gol should regain consciousness with alarming regularity, and will have to be restrained lest it escape and wreak havoc all over again. See the Further Endeavours section at the end of the adventure for more details.
 
@@ -2884,8 +2618,6 @@ With that, it is time to move on to the third and final act of the adventure.
 
 • 100 Achievement Points—If the Explorers dissuade the mutinous guards from striking out on their own. • 100 Achievement Points—If Adept Zpha survives the Rak’Gol attacks. • 25 Achievement Points—If the Explorers learn something of the disappearances by way of a successful Interaction Test with Overseer Leerus. • 25 Achievement Points—If the Explorers can rally the workers’ morale after they find their dead comrade. • 50 Achievement Points—If the Explorers increase the disposition of the majority of the survivors to Ordinary. • 50 Achievement Points—If the Explorers discover Badb Ra. If it is on the first Opposed Test (thus not wasting time in an extended hunt), they gain 100 instead.
 
-135
-
 <!-- page 137 -->
 
 ## Part 3: At the Heart of the Maze
@@ -2904,8 +2636,6 @@ Now its time to introduce the Explorers to Overseer Leerus’ unfortunate former
 
 The Eldar Corsair that the Explorers have encountered goes by the name of Badb Ra. She has been sent to Egaria Omega by her masters because they have detected the meddling of human hands in a region they are sworn to keep the “despoilers” away from. Badb came to Egaria Omega alone, not to fight the intruders in the Egarian Dominion but to use an artefact her masters have given her to close the maze so that none may enter again. Getting caught was not in her plan, but Badb is resourceful and utterly determined to complete her mission in any way possible. Badb Ra wants to seal the maze city because in its heart, it contains an artefact called the Hollow Atlas. The Hollow Atlas is a rare and powerful device made by the Egarians in their last days, and could grant great power to those who wield it. In essence, it is a map of the Expanse, but in actuality, it is far more (see page 140). The Crow Spirits know of the Hollow Atlas, and originally sent Badb Ra to seal the maze city so that the Hollow Atlas (and other secrets of the Egarian Dominion) remained undiscovered forever. However, with the possibility of Rak’Gol in the city, Badb Ra is having second thoughts. She knows the Rak’Gol hunger for warp touched artefacts, and fears the thought of them getting their claws on the Hollow Atlas. Depending on events, she may even be agreeable to taking the Hollow Atlas from the city to protect it. The artefact that Badb is carrying takes the form of a pendent made of irregularly formed, jagged white rock, and is in effect a key. Badb keeps the key on a silver chain about her neck, tucked inside her ragged clothes. When the time is right, Badb will use the key to realign the Maze City, and escape in the process. So long as they do not actively attempt to stop her, Badb does not care what happens to the Explorers and their friends. Should they try to cross her, they will find even a single Crow Spirit Corsair a dangerous foe. Throughout this part of the adventure, Badb Ra remains cold and aloof, and it takes a charming Explorer to elicit much in the way of conversation from her. Badb will not allow herself to be taken prisoner, at least not without a major fight, but will not give the Explorers any reason to do so. When running Babd Ra, the Game Master should always keep her mission in mind. To complete it she needs to reach the centre of the Maze City and use the key to activate its ancient mechanisms. She may decide to ally herself with the Explorers if it suits her, or she may decide to slip away into the shadows and pursue her mission alone, depending on circumstances. When things get chaotic, Badb fights side by side with the Explorers, until it is safe to proceed with her task.
 
-136
-
 <!-- page 138 -->
 
 • Leerus orders the guards to redouble their vigilance, but within hours of the first kill, two of the mercenaries are slain—one torn to bits again, and the other vanished expect for bloodstains. A tried and true horror trope could be for the Explorers to hear their screams over the mercenary’s microbeads, and come find the dead bodies. Tensions rise between various groups, with the workers demanding that the Explorers take a hand. • Then one of the most senior xenosarchaeologists is killed. A successful Challenging (+0) Awareness Test reveals that the savant was attended by a Servo Skull, and that its spy-lens may have caught something. A successful Hard (-20) Tech-Use Test is required to extract the recording from the Servo Skull’s machine core. This can be replayed on a standard auspex or similar device, and if the Explorers do not have one then another of the xenoarchaeologists offers his. Though the scene captured by the Servo Skull is dark and blurred, the attacker is revealed as a hulking monstrosity, and obviously not a Rak’Gol. Leerus demands to see the recording, and when he does his face goes pale. Still, he does not reveal his dark secret, but should an Explorer attempt to use an Interaction skill to coerce him to do so, the Explorer will be subject to a –30 modifier. Even should the Explorer succeed, Leerus only lets slip the odd detail—he won’t just spill his guts. By this point, the Explorers should have taken it upon themselves to hunt the murderous beast down, but if they have not then someone, perhaps Savant Zpha begs them to,
@@ -2916,8 +2646,6 @@ offering their own help in the endeavour. Overseer Leerus grows increasingly agi
 
 To confront the monster, the Explorers will first have to find it. This is not easy, because the beast has had many months to become the master of its domain and it knows every twist and turn of the maze city. The Explorers are following trails of long-dried blood, cracked bones and scuff marks on the ground. Hunting the monster should be presented as a tense episode in the adventure, with the possibility that death waits around the next corner hanging over everyone. Don’t forget about the “Madness in the Maze” rule on page 134, as a few failed Awareness Tests and subsequent Fear Tests will really add to the tension and sense of foreboding. The Game Master should play up the sheer “alienness” of the interior of the maze city as the hunt progresses, perhaps hinting at odd whispers echoing down cyclopean halls not trodden in millennia and ghostly movement only ever seen in the corner of the eye. The descriptions of the maze city found on page 21 can flesh out what the Explorers encounter. In order to locate the hybrid, the Explorers must undertake an Difficult (8 Degrees of Success needed) Exploration Challenge (see page 263 of ROGUE TRADER for details of how such
 
-137
-
 <!-- page 139 -->
 
 challenges are handled). Any dig staff accompanying the Explorers may contribute to the effort, with each one adding +5 to the Explorers’ Exploration rolls. However, doing so increases the risk of the monster becoming aware that it is being tracked. Should any of the Exploration Tests be failed, a number of dig staff equal to the degrees of success the test is failed by are dragged screaming into the darkness before the Explorers can react or intervene in any way. The first time this happens the remaining staff must take a Challenging (+0) Willpower Test (use the highest Willpower among the group). For every degree of failure, one staff deserts the Explorers and either heads back to Leerus or makes his own way in the maze (likely dying). Each subsequent test increases by one Difficulty level. Depending on their Disposition towards the Explorers, the dig staff might be Commanded to stay, but otherwise they will desert in increasing numbers. As the Exploration Challenge progresses, the GM should add in some atmospherics to heighten the tension and fear of the situation. Here are some possibilities, which could happen after an Explorer makes an Exploration Skill Test, indicating that they are either getting closer or farther away from their goal. • The Explorers enter a low room containing a massive, lambent crystal that they remember passing through earlier. Obviously they are travelling in circles, but as they move through the room, one notices a bloody handprint on the crystal. A quick head-count reveals one of the indentured workers is missing. • A distant set of screams followed by a roar seems to issue from an entrance to a passage above the Explorer’s heads. • The Explorers’ vox or microbeads crackle to life, hissing static for a few minutes before falling silent. • One of the workers who leaves their party flies out of the darkness to land at the Explorers’ feet, slashed and torn by claws and fangs (and quite obviously dead). • One of the NPCs the Explorers have a rapport with vanishes. When the Explorers look for them, they hear a trailing scream down a distant hall. When the Explorers find the beast, they’ll find the NPC alive and about to be devoured. Finally, having passed the Exploration Challenge, the Explorers locate the monster’s lair. Read aloud or paraphrase the following:
@@ -2925,8 +2653,6 @@ challenges are handled). Any dig staff accompanying the Explorers may contribute
 Turning a final corner, you find yourself in an impossibly tall, bone-strewn chamber, a single shaft of light spearing down from high above and illuminating a massive crystal plinth. In front of the column is a beast from a nightmare, stooped and ready to charge. The thing is over three metres tall, its black limbs twisted masses of knotted muscles, and covered with layers of chitin and horn. Worst of all is its face, which is obviously that of a man. Its eyes are wide and beseeching, as if the soul within is consumed with misery at the knowledge of its own continued existence. The monster utters a soul-wrenching roar of pain and suffering, before throwing itself at you in a storm of rage!
 
 The Explorers must now face or escape the Monster in the Maze. If Overseer Leerus happens to be present the monster will focus its attacks upon him, if it is able. If any of the xenoarchaeologists are still around, they
-
-138
 
 will recognise the monster’s face and exclaim the name “Stahk.” There won’t be time to elaborate while the combat is raging, but more can be explained later on. When running the combat, the Explorers may attempt to rally the remaining workers and guards to fight the beast with a Difficult (–10) Command Test. If they succeed, those with guns open fire, desperately raking the monster with bullets and las-blasts. Don’t worry about rolling for each NPC with a gun. Simply describe their desperate barrage of small arms fire, and subtract 1d5–1 wounds from the Monster per round—not reduced by armour or toughness. The idea is that they can aid, without supplanting the actions of the Explorers. Badb Ra may join in as well, although again her role should not be to supplant or outdo the Explorers. If she attacks the Monster, it loses an additional 1 wound per round. Once during the encounter she can also step in to parry an attack that would kill an Explorer or important NPC, such as Adept Zpha. The GM should keep in mind, however, that Badb Ra should aid the Explorers, not supplant them. In turn, however, the monster should focus most of its attention on the Explorers. Cinematically, if it moves near any minor NPCs such as workers or mercenaries, it can lash out with a tentacle or claw as a Free Action and slay one. This can also reinforce just how dangerous the monster is. However, time runs out for the Explorers in more ways than one. At the exact moment the Explorers are facing the Monster in the Maze, the Rak’Gol launch an all-out assault in the barricades, smashing it apart and bursting through. If the door was sealed by their lander, volleys of high-explosive weaponry blow it open again. If the Explorers are carrying any communications gear, the channels are suddenly filled with desperate, garbled reports as the defenders are overcome. The Rak’Gol know where the chamber with the Hollow Atlas and the Monster are located, and are heading straight towards it—and the survivors within. The GM should make this clear to the players, through frantic vox-calls for help and roars and howls echoing through the maze-city that get ever louder.
 
@@ -2954,13 +2680,9 @@ point means the Explorer has been caught by the crushing walls and almost killed
 
 At the end of the adventure the maze city is sealed off, the Rak’Gol having been locked inside or crushed as the portal closed. However, there are still several loose ends that need tidying up. • Overseer Leerus: It is likely that the overseer died, either during the Rak’Gol final assault or at the claws of the Stahk- Monster. However the GM can have
 
-139
-
 <!-- page 141 -->
 
 him escape the final attack on the barricades if he stays behind, fleeing the city in the heat of the attack. If he survives, the Explorers may well be suspicious of him, and if questioned closely he’ll eventually cave (although maybe an Intimidation Test is in order). At that point the Explorers can kill him, take him back to the Kasaballica Mission (who would pay handsomely for an employee who has “gone astray”), use the fact that he’s in their debt, or simply leave him be. The last two are an option even if they don’t discover his secret, after all without the Explorers Leerus wouldn’t be alive. If they push it, he will agree to be “their man,” in the future, and run any future dig sites for them. • Rhiner Gelt: If the Explorers ignored Gelt, he’ll do the same to them—assuming he survived. However, if they befriended him or impressed him with their care for his fellow workers, the Explorers find themselves with a valuable and loyal retainer. Like Leerus, Gelt might make a fine choice for a new overseer of any future dig-sites. • The Egarian Expedition: Although the Expedition suffered a great deal of damage, if the Explorers managed to preserve the lives of at least half the crucial dig-site employees (the tech-adepts and xenosarcheologists being the most important, with the workers and mercenaries less so), they can set up a new dig or rehabilitate the old one. However, they may want to do it on a different part of the planet, just in case the Rak’Gol weren’t entirely captured. • Badb Ra and the Hollow Atlas: Presuming Badb Ra has survived the adventure, what she does next depends on her relationship with the Explorers thus far. If it has been indifferent, she leaves with the Hollow Atlas, attempting to reach a Vampire flyer hidden in the wastes of Omega and from there to a rendezvous with an Eldar ship in orbit. The Explorers may try and claim the Hollow Atlas for their own, in which case she’ll attempt to flee. If her relationship with the Explorers was good—and especially if the Explorers saved her at any point—she offers the Hollow Atlas to them as a “loan” to reward them, saying only it is an artefact that those in their line of work will find very useful, and that her kind may return for it some day in the future. Finally, if the relationship has been hostile (such as if the Explorers demanded the Hollow Atlas from her), she vanishes into the desert, plotting to return with her kin and reclaim the prize. There are plenty of other courses the Explorers might take once the city is sealed off, and the Game Master is encouraged to allow the players to be creative in this regard. They could simply plunder the place and take the dig staff on as their own retainers, desert them, or stay around to get the expedition back on its feet. Future dealings with the Kasballica Mission will of course be coloured significantly by the Explorers actions here. When finally the Explorers return to Footfall, word of their adventures has preceded them. They are the toast of the drinking dens and flesh joints, and every spacer within earshot wants to hear their tales. There only concern is who else might be listening, for the agents of the Ordo Xenos are everywhere…
-
-140
 
 #### THE HOLLOW ATLAS
 
@@ -3002,8 +2724,6 @@ Some time after the events of Vaults of the Forgotten, the Explorers could exper
 
 he following presents some useful NPCs and antagonists for use with the Vaults of the Forgotten adventure. For save space, descriptions of the individual characters are presented in the main body of the adventure. The profiles for Rak’Gol Broodmasters and Marauders can be found on page 73. That of a Marauder class warship can be found on page 74. If any further characters are needed the standard NPCs listed in the Rogue Trader rulebook should be used, with appropriate minor alterations by the Game Master.
 
-141
-
 <!-- page 143 -->
 
 #### OVERSEER LEERUS
@@ -3029,8 +2749,6 @@ Tech-adept Oddyle is the renegade Tech-Priest working the Dig.
 34 24 33 30 29 41 34 35 20
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), Logic (Int) +10, Forbidden Lore (Adeptus Mechanicus) (Archeotech) (Xenos) (Int), Speak Language (Low Gothic) (Techna-Lingua) (Int), Tech-Use (Int) +20. Talents: Binary Chatter, Chem Geld, Electrical Succour, Energy Cache, Ferric Lure, Foresight, Luminen Charge, Meditation, Melee Weapon Training (Chain, Power, Primitive), Pistol Training (Bolt, Las, Plasma, SP). Traits: Mechanicus Implants. Armour: Flak cloak (Head 3, Arms 3, Body 3, Legs 3). Weapons: Chain axe (1d10+7 R; Pen 2; Tearing), laspistol (30m; S/-/-; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable).
-
-142
 
 Gear: MIU, Cybernetic Senses, Memorance Implant, Locator Matrix, Augur Arrays (all Good Craftsmanship), Odic Accumulator (counts as a Best Craftsmanship Graviton Gun).
 
@@ -3114,8 +2832,6 @@ The mysterious agent of the Crow Spirits in the maze city.
 
 Movement: 5/10/15/30 Wounds: 18 Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Concealment (Ag) +20, Deceive (Fel) +20), Dodge (Ag) +10, Evaluate (Int) +10, Forbidden Lore (Int) (The Black Library, Xenos, The Warp) +10, Gamble (Int), Navigation (Stellar) (Int), Pilot (flyer) (Ag), Medicae (Int), Silent Move (Ag) +20,
 
-143
-
 <!-- page 145 -->
 
 Speak Language (Eldar, Low Gothic, Void Cant) +10. Talents: Basic Weapon Training (Las), Catfall, Exotic Weapons Training (Shuriken Catapult, Shuriken Pistol), Foresight, Hard Target, Leap Up, Melee Weapon Training (Power, Primitive), Pistol Weapon Training (Las), Quick Draw, Rapid Reaction, Resistance (Fear, Psychic Techniques, Sprint. Traits: Unnatural Agility (x2). Armour: Xeno mesh void armour (Body 5, Arms 4, Legs 4). Weapons: Best Quality Shuriken catapult (60m; S/3/10; 1d10+4 R; Pen 6; Clip 100, Reload 2 Full; Reliable), xenocrafted laspistol (30m; S/-/-; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable), xeno-crafted mono-sword (1d10+3 R; Pen 2; Balanced), 1 plasma grenade, 1 blind grenade. Gear: Ragged outer garments adorned with a variety of bone fetishes, 3 spare clips of Shuriken catapult ammunition, waystone gem, xenos-crafted medkit, auspex, the key.
@@ -3131,8 +2847,6 @@ Powerlifter (Facing Front, Melee, 2d10+10, Pen 2, Unwieldly)
 #### Special Rules
 
 Grab and Smash: The Omega Dig site is strewn with heavy objects such as crates and barrels that an Explorer piloting the power lifter could use as weapons, picking them up and smashing them down on the larger Rak’Gol beasts. As a Full Action, the lifter may grab such an item and lift it in its powerlifter. Its next attack inflicts an additional d10 Damage, and the object is smashed apart and another must be found. If the hit misses or is parried by the opponent, there is a 50% chance that it will be smashed, but otherwise the pilot may continue to use it. While laden, the walker’s Manoeuvrability becomes –10. Open-topped: Enemies may target the pilot using a Called Shot Attack Option. Walker: The Sentinel Powerlifter ignores penalties for moving through difficult terrain, and negotiates obstacles such as rock slides and shattered dig machinery without penalty.
-
-144
 
 #### TROJAN SUPPORT VEHICLE (IDUMEA SUB-PATTERN 99X)
 

@@ -24,3 +24,7 @@ class: ["Melee"]
 The weapon called Midnight has had many other names in the time since its forging beneath strange dying stars. The daemon bound within Midnight is a thing that has been imprisoned for so long that all that remains is its hunger; hunger for light, for hope, for life. Light and warmth are drawn to Midnight. Its true shape is a mystery: it is glimpsed only as impressions of razor edges and barbs glimpsed in a pall of darkness.
 
 _Source: DH1 The Radical's Handbook, p. 182_
+
+## Table notes
+
+- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

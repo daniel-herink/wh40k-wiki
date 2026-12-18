@@ -103,8 +103,6 @@ Fantasy Flight Games 1995 West County Road B2 Roseville, MN 55113 USA
 
 © Games Workshop Limited 2014. Dark Heresy, GW, Games Workshop, the Games Workshop logo, Space Marine, 40K, Warhammer, Warhammer 40,000 Role Play, Warhammer 40,000 device, Double-Headed Eagle device, and all associated marks, logos, places, names, creatures, races and race insignia/ devices/logos/ symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Dark Heresy game setting are either ® or TM, and/or © Games Workshop Limited, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are ® of Fantasy Flight Publishing, Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 #### Credits
 
 ISBN: 978-1-61661-694-6 Product Code: DH19 Printed in China
@@ -135,11 +133,9 @@ To be a man in such times is to be one amongst untold billions. It is to live in
 
 ### Prepare to enter the nightmare world of DARK HERESY.
 
-4
-
 <!-- page 6 -->
 
-5
+
 
 <!-- page 7 -->
 
@@ -150,8 +146,6 @@ To be a man in such times is to be one amongst untold billions. It is to live in
 hey had gone out into the Low Worlds, where death was expecting them. Indeed, of all the things out there in the dark hoping to make their acquaintance, death was probably the most hospitable. The dropship shook like a seedcase in the wind. “You see the whole world, yet you see nothing,” remarked Zarn Vertigon. The savant was sitting quietly in an arrestor seat at the back of the dropship cabin. He had unscrewed the lens disks of his left-eye optic to clean them, but the jolt of atmospheric entry was too brutal, so he sat instead with the delicate components cupped patiently between his hands in a piece of cloth, waiting for a landing, or an abrupt high atmosphere death. “What?” asked Alia Kanaed. She was up front, in one of the worn leather helm station seats, beside the hunched beetle shape of the pilot-servitor. She tapped one of its upper manipulator arms, and indicated the dark block of the dropzone that digital chevrons were chasing across a real-time hololith of the landscape far below, a landscape that yawed and turned as the servitor made its course adjustments. The mesh grilles of the servitor’s mouthparts emitted a series of clacks that indicated it had understood. Kanaed turned again and looked back at the savant. “I said what?” she said, “as in what the hell are you on about?” Irritation showed in the slight crease between her eyes. She had never been particularly tolerant of the savant. Then, as Hessk always pointed out, she had never been particularly tolerant of anything. “You see the whole world, yet you see nothing,” Vertigon repeated. “It is a quote. Attributed to Alexis Feroth, the Great Cartographer of the Surena Dynasty. I think it was intended as a commentary on the political naivety of the usurper Kalisto Surena.” “Really?” “But I was applying it specifically to this situation,” Vertigon replied evenly. “Imagine my surprise,” said Kanaed. “Yes,” said Vertigon, cupping the delicate optic rings. “If you’re going to say something, just say it,” said Kanaed. “Don’t dance.” Her tone was mild, but it had been every bit as mild the day she uttered the words, “No more than you deserve,” as she buried her void-dark sword through the heart and spine of the heretic Goran Drakos. “Enough, children,” said Callan Hessk. He lowered his boots from the seat-back in front of him and turned sideways in his seat so he could glance up-cabin at Kanaed and down-cabin at Vertigon. “Alia, don’t look for fights. Zarn...what’s the matter with you? This is a simple business.” “Is it?” asked Vertigon. “Is it really?” Callan Hessk sighed. “We are all sworn servants of Inquisitor Tortane, and answer to his authority willingly. Tortane has told us to come here, and do this thing. It is simple. It is a simple business.”
 
 T
-
-6
 
 Vertigon shrugged, still keeping the parts of his augmetic eye carefully nested between his hands. “Yet...none of us have ever met Inquisitor Tortane. We serve at a distance. He sends us instructions that are simple, I agree. Go here. Do this. Except, when there is such distance involved, and such simplicity of instruction, it is clear that Inquisitor Tortane expects some nuance from us.” “Does it?” asked Hessk. “Of course,” said the savant. He began screwing the lens rings back into his augmetic socket, one by one. “To suggest otherwise would be to assume that the Inquisitor is stupid, and I think we can agree he is not. He expects us to act autonomously, to interpret his simple instruction and sophisticate our plans. He expects us to be his proxies here, to do in person, for him, what he is not here in person to do.” Hessk heard Kanaed groan. Without looking at her, he held up a warning finger. “Vertigon,” he said, “I have field command of this team. The Inquisitor’s instructions were direct: seek passage to this world, examine the site for which he has given us coordinates, and report our findings back to him. What part of that requires sophistication?” Vertigon had finished refitting his optics. He blink-whirred them once, and then released his harness and stood up. With a hand holding the ceiling rail, he edged down the aisle of the bumping dropship. “Below us,” he said, indicating both the hololithic display and the nightside shadow beyond the dropship’s small, thick cockpit ports, “is Epsilon Angel KZ-8, outermost world of the prohibited Angel KZ-8 system. Nothing is known about it. Indeed, virtually nothing is known about the entire system.” “Except for the...” Kanaed paused. “The artefact? The Sleeping Fortress?” Vertigon asked. “Yes, apart from that, and even that is an unsubstantiated myth. But he sends us here, to this remote world, far, far out from the zone where the mythical fortress is said to orbit. We know one mysterious thing about this empty system, and it is not the thing our master the Inquisitor sends us to look at.” Callan Hessk frowned. The savant was voicing uneasy thoughts that had been gnawing at Hessk’s mind since they had left Juno. Vertigon pointed directly at the jumping track of the glowing hololithic display. “We have one set of coordinates. We do not even know if it is a viable landing zone.” “Terrain-reading auspex seems to think–” Kanaed began. “Hmm. Use of the word ‘seems’ there, it bothers me,” said Vertigon. He pointed at the screen again. “You see the whole world, yet you see nothing,” he repeated. “We have virtually no data. Thanks to atmospherics, we don’t even have a reliable auspex return. Yet we treat this as the front door. Would Tortane expect us to be so literal, or would he expect us
 
@@ -169,8 +163,6 @@ E
 
 Hessk pulled a hooded jacket around his shoulders. He had a handheld auspex and a hefty stablight. “This way,” he said, reading offthe auspex display. The little screen underlit his face. The four of them headed down the slope, moving through the rain-swept thickets of fungus trees as they came down the headland. The ground was wet mulch underfoot. Rain beat at them. Their four, jerking stablights were the only light sources apart from the phantom strobe of the lightning. Around them, the curious fungal trees creaked and groaned as they strained in the night wind. The trees were huge. The darkness was infinite. The four of them, and their four small light beams, were tiny. Callan Hessk led the way. Impressively tall in his boots, he was a stone cold killer with a mind like a high-grade cogitator. He wore a long leather coat under his hooded weather-jacket, and heavy deck boots. He had a face like a monolithic statue, and violet eyes. His grey hair had been crop cut with a buzzer. Inquisitor Tortane had recognised Hessk’s talents as a leader and an unscrupulous killer years before, and saved him from a life in Juno’s slum-habs, the short, infamous life of a desperado. In return, he had served Tortane, and served him well, performing as his agent in the field. But they had never met. Tortane had never allowed that to be a possibility. As a consequence, Callan thought it was possible he might not like Faros Tortane. Behind Hessk came the savant, Zarn Vertigon. Vertigon was unusual for a savant. He was reasonably young and very robust. Ex-Guard, he knew how to fight, and knew how to handle the ancient long las he kept slung in its slipcase over his shoulder. Hessk had seen him fight. Zarn did it well. A savant who wasn’t an old fart and could handle himself in combat. Hessk counted that as a plus. Zarn’s story was odd, and only half-told. He’d been with a Havarth regimental unit on one of the interminable Askellian campaigns. The way Zarn told it, they’d been ordered to assault a hill, but the hill wasn’t a hill, it was some kind of structure: A mechanism, an artefact, alien and as old as hell. Zarn’s unit was slaughtered on the way up. Zarn was hit, blinded, half his face burned off. When he woke up, in a medicae station eighteen kilometres from the frontline, he discovered that, in the depths of his pain and injury, the hill had given him something. It had imparted a little of its ancient sentience to him. He understood things, things he had never understood before. He knew things...a lot of things. Zarn Vertigon had instincts that left most men blinking. The worst part was, his ability scared everyone, including Zarn himself. Dayglass, the voidborn psyker, followed Zarn, her long dress bedraggled by the rain. Tall and painfully slender, she carried no weapons, and her exquisitely large black mirror-eyes reflected the storm. Her long black hair hung limp. Alia Kanaed brought up the rear, cradling her hell-rifle. She was muscular, tall and full-figured, her form strapped into a red leather bodyglove. Her face was a sculpture of cheekbones and jawline, forming piercing, pale blue eyes. Her hair was short and white. The djin blade slung between her shoulder blades in a bound scabbard whispered to itself. “This is going to end in tears,” Alia muttered. She didn’t specify whose.
 
-7
-
 <!-- page 9 -->
 
 y the time they reached the floor of the rift valley, the rain had stopped. Night blackness continued to enfold them. Spent rain pattered out of the cupped leaves and fungal folds of the forest canopy far above them. Their lights bobbed. The darkness had lengthened. There was a cold ozone smell, a sense of gloomy, damp space, a sense of the unseen. Vertigon uncased his long las, loaded a cell, and moved ahead, the rifle braced over the crook of his left arm. Dayglass’s mirror eyes searched the surrounding blackness. Alia ignored the irritated tingle of her sheathed sword. “There’s something here,” Dayglass said eventually, her voice as small as a dust mote. “Good, good,” replied Hessk. “Not a wasted journey, then.” “Don’t be flippant,” Dayglass replied. “He wasn’t being flippant,” said Vertigon. “Tortane sent us here. It’s good that there’s something here to warrant our coming.” “You don’t understand,” Dayglass sighed. The voidborn hesitated. “My mistake,” she said. “I mis-spoke. I didn’t give you context. There’s something here. I can feel it. Read it. It’s not something or someone we’ve been sent here to meet. It’s...a state. It’s the way of this place. The something that’s been here, has been here for a very long time.” “How long?” asked Alia Kanaed. “How long is forever?” replied Dayglass. “Can you be more specific?” asked Vertigon. “And less, you know, alarming?” added Hessk. Loose raindrops fell from an invisible leaf cup high above and spattered the marsh soil nearby. Dayglass turned to face the darkness, and raised her arms from her sides as if invoking some kind of blessing. “By the throne,” she said, “it’s old...so, so old. It comes from a time and place where good and evil weren’t defined. It is...it just is what it is.” “And what exactly is it?” Hessk asked. “Itself,” she replied. “And it’s all around us.” She paused. “And it’s watching us.”
@@ -181,8 +173,6 @@ hey paused to swig some fluids from their water-bottles and pick at dried ration
 
 T
 
-8
-
 No words were exchanged. The expressions and intent of Hessk and Dayglass told Kanaed and Vertigon all they needed to know for the time being. Hessk pressed forward, moving between the tall, black trees, almost wading through wet undergrowth and foliage that came up to his waist. The unseen ground was a sucking marsh under his boots. The deep blackness between the grey-black boles of the trees seemed darker than the Great Void. Movement. He swung left, pistol and stablight aimed together. Nothing. Or had there been the merest flash of something red in the dark? Hessk realised he was breathing hard. He blundered on again. Movement again, this time to his right. A definite flash of red. Something soft red had flickered between the trees not twenty metres from his position. It had been the colour of good wine, or blood. Hessk cut right, prowling sideways between the trees, gun aimed steadily, stablight beam sweeping. The light caught grey leaves and made bright white dots out of water droplets falling from the forest canopy. He came around the base of a massive tree. Nothing. If something or someone had been there, it was gone. He played his light across the muddy ground to see if he could see tracks, but the mire gave nothing away. He started to press forward again, but then felt something clutch at the hind-part of his brain. It was a gentle tug, but unpleasant, as though cold, slippery fingers had slipped inside his skull to paw at his brain matter. He stopped and looked back. He hadn’t realised how far he’d moved away from the others. Dayglass’s gentle telekinetic pulse had been a wordless reminder not to stray far. She could remind all she liked. They were moving too slowly, and he was on to something. He began to move down a bank between the semi-exposed root balls of enormous trees. It stank of wet and mildew. A vapourlike steam had begun to rise from the undergrowth after the rain. It fumed like white dust in the darkness where his stablight beam caught it. Cold slippery fingers yanked at his brain again. He grimaced. “Get out of my skull,” he whispered under his breath, “and catch the hell up.” He froze. Something red shimmered in front of him for a moment. It was right in front of him, just half a dozen steps away, a slim figure in a long red robe. Its face was a mask. It had to be. It hesitated for a second, less than a second, staring right at him, and then turned and vanished into the mist. He started to run. He heard Alia call his name from the forest behind. No pretence now. Something was here, and it knew they were here too. Moving fast, he broke through more undergrowth and came out into another clearing. Immediately, he realised that the ground underfoot was different. It was no longer spongy and soft. It was hard, and flat. He looked down. Stones. A stone platform made of perfectly cut slabs. The softening of the edges and the patches of lichen suggested great age.
 
 <!-- page 10 -->
@@ -191,11 +181,7 @@ Yes, great age indeed. He looked around. The platform he was standing on was jus
 
 “A skull?” asked Alia. “It was a mask,” replied Hessk. “I don’t think it was,” said Dayglass. “Reassuring,” said Alia. She looked at Vertigon and the shadowy bulk of the ruin. “Is this what Tortane sent us to find?” she asked. “Is this why we’re here?” Hessk checked his auspex. The displayed coordinates were a precise match. “This is the place,” he said. “Look at this,” said Vertigon from behind them. “This is quite interesting.” Hessk was about to ask what, but he never got the chance. A cold, wet slap of psyche from Dayglass shivered his mind and sent him a last-second warning, just enough of a warning for him to back-step. Something was leaping at him from the roof of the ruin, something humanoid that launched itself offthe stone blocks in a shower of water droplets and strands of leaf. It was about twice his size, but it seemed even more gigantic as it dropped towards him, arms outstretched, legs crooked. It was a half-naked thing, covered in tattered, rudimentary clothing and matted hair. Its belly was distended. Its limbs were muscular but emaciated. Its flesh was dark, as though it had been scorched with a blowtorch. Its fingers were capped with ragged, horny talons. Its head was like a man’s, heavy-browed and whiskered. Like a man’s, except for the mouth and jaw. They were extended and huge, like those of a giant simian, lips stretched back to expose huge canines and incisors. It howled. It screamed like the Warp. Dayglass’s warning had been sufficient to jerk Hessk back a pace or two, just enough for the pouncing creature to miss a full body-slam. It jarred against him, a passing blow, its talons ripping through his weather jacket, causing the down lining to puffinto the air like a tiny blizzard. He felt something bite into the flesh of his hip and he exhaled in pain, staggering backwards from the impact. The creature landed on the platform, and then rolled, still screaming. It was a scream that pierced the soul as much as the ears. It was the scream of the insane, of the inhuman. Rising, in a manner that seemed terribly swift for a thing its size, it lunged at Hessk. Alia Kanaed was in its way. Grim-faced, she delivered a fluid spin-kick to its face that rocked its misshapen head backwards. As it reeled, she rotated and delivered another. This one broke a tooth, a lower canine, and sent blood and spittle flying sideways in a long, viscous spurt from its mouth. The creature howled and swung at her with a long, taloned arm to disembowel her. There was a crack and a wet explosion. The creature’s head detonated like a ripe fruit, and it fell back offthe platform, dead. Las heat smoked the platform space. Vertigon lowered his long-rifle. He began to smile. + More! + Dayglass’s mind-snap lanced into their brains. There were more of the things, a whole lot more.
 
-9
-
 <!-- page 11 -->
-
-10
 
 They came screaming out of the night, leaping offthe ruin’s roof, or clambering up along the edges of the platform, or dropping out of the vast trees. Hessk opened fire. He put three rounds from his Tronsvasse through the chest of the nearest creature, and then two more through the skull of the next. There was so little light. Everything was directional. Their stablights were only illuminating jerking bars in the darkness, and the gunfire was briefly lighting up other splashes, like strobe lights. It was hard to see, hard to pick a target. Just eyes, eyes glinting in the blackness. Eyes and screams. Dayglass had taken time to focus. Dark things rushed her. She reached out with her mind and squeezed, bursting a temporal lobe with a telekine vice. “Show us! Dayglass, show us!” she heard Hessk yell. Of course. Tactically it was much more useful. Concentrating, oblivious to her own safety, she expanded the conscious cone of her mind. It was a risk. Any use of psychic abilities was a risk. Even if your mind was attuned to the Warp, it did not pay to go meddling there. Dayglass felt cramps in her abdomen. Frost settled on the ground around her. Things that were not her made whispers leak out of her mouth. But she persisted. She focused. She expanded her perception. For her, and for her three comrades, the ruin and the platform were now lit up as if by night vision. Their immediate locale was washed in a pallid, luminous green glow. The screaming creatures were visible. Hessk tossed his stablight aside. Though physically blind, he could see now. He pulled his other Tronsvasse pistol and, braced with both, began to pick offthe creatures mobbing over the edge of the platform. Dark, fanged things wailed as they fell back into the forest pit behind them. Blood sprayed, hot white in the mind-view. Zarn Vertigon fired repeatedly, loosing las-rounds at distances far shorter than generally recommended for his sniper weapon. The stopping power was considerable. In the green hue of Dayglass’s mind-view, which to him was distorted slightly on one side by his augmetic optics, he shattered heads and throats, and carved entire torsos into stringy, wet tatters. But they came as fast as he could reload, and his bag of munition cells was not limitless. “Too many!” he shouted above the roar of his weapon. “Hessk, too many!” Hessk didn’t reply. He was busy firing and reloading his twin autopistols. The heavy, long-framed guns punched round after large-calibre round into the faces and chests of the feral attackers clambering onto the platform. Dayglass’s mind-view allowed him to sense and almost see things behind him. Alerted, he swung around, raising his aim, and killed several creatures in mid-leap as they came offthe ruin’s roof. Then he knocked down two more who were poised to leap. When one of his shots grazed the roofline and showered up grit and dirt rather than killing a target, he cursed aloud over wasted ammunition. He heard Vertigon yelling. Yes, there were too many. They had ammo. Hessk prayed to the God-Emperor that they had enough. How many of these things could there be?
 
@@ -204,8 +190,6 @@ They came screaming out of the night, leaping offthe ruin’s roof, or clamberin
 Maybe... Maybe a planet full? Dayglass concentrated. She knew that she could easily reach out and pinch offa spinal cord here, or shut a major blood vessel there, but she didn’t dare waste her power. Her teammates needed the mind view so they could conquer Episilon’s darkness and keep fighting. That was all that mattered. Sustaining the mind-view took all her concentration. The creatures made another mass rush, but Alia Kanaed had drawn her djin blade. It was hungry. It moaned in her hands. Kanaed went into the thick of the charge and struck blows twohanded, right and left, hacking and slashing, sending hunks of meat and body parts flying. Her blade sizzled as it sliced flesh. She ducked a ripping blow, and severed the limb that had tried to deliver it from beneath. A creature reeled away, wailing, squirting blood from its stump. Another came at her. She sliced its face in two. Two more, from the left: a decapitation and an impalement. She had to heel-slam the latter to get it offher sword. The blade sung to her. It liked the blood. It liked the air. It liked to be loosed and free. It sang its love song to her, the love song that had ruined her, the love song she tried so hard not to obey, the love song that only she could hear. To everyone else, it was a fine blade of xenos manufacture. To her, it was....it was something that had singled her out, singled her out from billions of other human souls. She wondered why. She wondered what made her so blessed, or cursed. The sword had almost entirely claimed her sanity. She tried to shut it out, but every time she was forced to use it, it stole a little more. How much longer have I got left, she wondered. How much longer before the sword is me and I am the sword? Deny the thought! Deny the fear! Alia Kanaed put her head down and struck on. She no longer knew where her fingers ended and the sword began. But she was sure that however long it was going to take for the djin blade to claim her, the creatures she was facing had infinitely shorter lives. Alia pivoted. She braced her feet and sliced the sword around, shearing the tops offtwo heads. She ducked a handful of claws, and then sidestepped a charging creature that she reverse-stabbed through the heart the moment it had gone past her. She came up, ready, rotating the blade, letting blood-drops fly away from it. Where? Where next? “Alia?” “Hessk?” “It’s all right. We’re clear.” Alia blinked. There were no more creatures attacking them. The stone platform was littered with corpses and body parts. Blood pooled on the stones, and she could hear it streaming into the darkness below like a rainwater. How many had she killed? How much of a frenzy had the sword put her into? Had Hessk seen? God-Emperor no, please... “We’re clear,” Hessk repeated. He picked up his fallen stablight and scanned her with it. “You did well, Alia. Good kills.” “Thanks.”
 
 She sighed and sagged. “Where have they gone?” asked Vertigon. “There were more of them...a lot more. They retreated.” “Why would they retreat?” asked Hessk. “Because we slaughtered them?” Alia suggested. The air above the platform was wet with blood mist and stank of gunsmoke. The battle had been intense. “No,” said Dayglass. “Something else. Something called them off. It–” She grunted, and then fell, full-length, to the ground. Vertigon rushed to her side. “Dayglass? Dayglass?” The voidborn murmured low and kicked spasmodically in his arms. They looked up. The glow of the mind-view had vanished, but they still had the glow of the stablights. A movement. A flash of red. A figure in a long red robe stepped onto the platform before them. They raised their weapons. It lowered its hood. Its head was a skull, a brass-fitted, fully-functional human skull, beautifully machined... “I thought you’d never get here,” it said, voxing from an implant in its chest. “Who are you?” asked Hessk. “This is where you need to be,” continued the metal skull. “Because of the sentient temple and the mutants, because of the agents of the Ruinous Powers even now closing in, and because of me.” “Who are you?” Hessk repeated. “I’m the reason you’re here,” the skull said. Alia Kanaed glanced at Hessk. “I remember,” she said. “Remember what, Alia?” “That. That’s...Inquisitor Tortane.” Tortane turned his burnished death’s head to look at Hessk with empty sockets. “We meet at last, Callan,” he said. “Now, shall we get on with it? I seldom enter the field in person. That’s why I have Acolytes. My presence here should therefore assure you of the significance of this.” “And how significant might that be, exactly?” asked Hessk. Tortane hesitated. “The fate of the Imperium itself may be in our hands tonight,” he said.
-
-11
 
 <!-- page 13 -->
 
@@ -220,8 +204,6 @@ This new edition updates the original DARK HERESY roleplay game while retaining 
 –Anon I
 
 n the nightmare future of Warhammer 40,000, horrific danger, deadly mystery, and brutal violence are Mankind’s only truths. In this roleplaying game, players act as defenders of humanity and embark on hazardous adventures into the dark heart st of the 41 Millennium. They each take on the role of an Acolyte in service to an Inquisitor, at the front line of a great and secret war to root out the foes that imperil all of humanity. Inquisitors— ruthless agents dedicated to preserving Mankind at any cost—are relentless in the pursuit of these threats, and answer to no one save the lord of the galaxy-spanning Imperium of Man, the Emperor Himself. Yet Inquisitors are but men, and though their purview is limitless, they are far from omnipotent. As such, they employ Acolytes to project their power throughout the Imperium. To be an Acolyte is to possess more power than most men can conceive of. This power must be wielded wisely, though, for misusing it can be as dangerous as not using it at all. Should they fail, entire worlds, systems, or even the Imperium itself may fall to endless night. These desperate times call for desperate measures, and these are the darkest times that humanity has ever known. The Imperium is beset by enemies, both from within and without. It is the Acolytes’ duty to shepherd Mankind from the manifold paths of damnation, with a smoking boltgun or world-burning virus bombs if necessary. Acolytes cannot shirk from their noble calling, harsh as it might be, for the only thing worse than their actions is what might occur if they fail to act.
-
-12
 
 Their investigations take them into deadly combat against twisted mutants, powerful psykers, and other abominations. Acolytes must face the horrors of Daemons and ancient aliens dedicated to the eradication of Mankind as a species, and battle for survival amidst webs of conspiracy and betrayal. Perhaps the greatest threat they face, however, is their fellow man, for the human soul is such fertile ground for corruption. Foul cults and insane heresies permeate all areas of the Imperium, and no one is beyond suspicion. Through their actions, players and the Acolytes they bring to life create epic tales where it is always a minute from eternal midnight, and only their combined efforts can defeat their foes and stave offthe end for one more day. They can never rest, for the multitudes of terrors desiring humanity’s extinction are ever-present. There are always heresies to be uncovered, aliens to be vanquished, and Daemons to be banished. To be an Acolyte is to know these terrors exist, and possess the strength and will to combat them, no matter the sacrifice. Take up bolter and chainsword, and enter the world of DARK HERESY.
 
@@ -311,8 +293,6 @@ In this chapter, Game Masters can find a plethora of NPCs to use to aid or bedev
 
 This book includes an introductory adventure, Dark Pursuits, wherein the Acolytes must track down illicit shipments of deadly relics before disaster falls upon Hive Desoleum. Like the previous two chapters, this section should be for Game Masters only.
 
-14
-
 #### introduCtion
 
 ## the age of the imPerium
@@ -329,8 +309,6 @@ But it was not always thus. Ten thousand years ago, or so the legends say, the E
 
 entirely devoted to steering the soul of Mankind through the subsequent ten millennia of war and calamity. Not a single word has passed his withered lips, and his body is nothing more than a dry, black husk. The Tech-Priests have long ago lost the knowledge to maintain the machine systems of the Golden Throne, if ever they truly had such knowledge. Year by year, one system at a time, the machineries of the Golden Throne fail, yet still the Emperor lives on, a god to the countless teeming billions of subjects cast across the immense void. The Imperium has endured for ten thousand years, despite the depredations of every manner of foe. Rebels and heretics attack from within, like parasites gnawing upon the flesh of a gargantuan host. Aliens rise up from the black voids in an effort to enslave or consume Mankind. The creatures of the Warp slaver endlessly for mortal souls and countless fools have entered into bargains they shall regret for all eternity. The Age of Imperium still grinds inexorably onwards, the weight of millennia and the unimaginable mass of the Imperium’s institutions nigh unstoppable. The entire edifice is rotten to the core, but its foundations are sunk deep, and entire worlds can fall silent and galaxy-spanning institutions fail, their demise going without comment for decades. Many among the teeming billions of humanity exist in a permanent state of dystopian barbarism and superstition, their lives regimented through centuries of dogmatic repetition. Few leave the planet of their birth, and many are completely unaware that their own world is but one amongst a million planets. Most live their entire lives in stagnant duty and work to drive the vast engines of war essential for Mankind’s survival. It is only through this that the bulk of humanity is spared death at the hands of one of the many enemies clamouring to extinguish its existence.
 
-15
-
 <!-- page 17 -->
 
 ## the myriad foes of mankind
@@ -342,8 +320,6 @@ entirely devoted to steering the soul of Mankind through the subsequent ten mill
 he enemies of Mankind are countless in number and form, ranging from creatures that dwell in the depths of interstellar space and can swallow entire worlds, to legions of ravening killers intent upon desecrating humanity’s every achievement. Some are environmental, such as death worlds where every life form in the entire biosphere is dedicated to slaying any intruder. Others come from within, such as when a trusted leader turns his back upon the Emperor and seeks to name himself master of his own domains. The vast majority of threats to the continued existence of Mankind can be assigned to one of three great enemies—the enemy within, the enemy without, and the enemy beyond. the enemy Within
 
 The soul of Mankind is bound to the Emperor not by unconditional reverence, but by the rule of the Imperial Creed. Though it takes as many specific forms as there are planets or even cultures in the Imperium, the one, true faith unites every man, woman, and child, every scribe, worker, and soldier, every noble, planetary governor, and High Lord. Those who would deny their duty—to the Imperium, to the Emperor, or simply to the overseer of their workplace—are deemed “heretic,” the enemy within, and cast out from the beneficence of the Emperor. Heresy takes a myriad of forms, often varying drastically from one culture to another. Expressions of faith made on one world might be condemned as blasphemy on another, and while interplanetary travel is rare, when strangers from such divergent cultures do meet, conflict is not uncommon. When worlds are isolated for prolonged periods, the doctrines of faith are wont to diverge and mutate. Sects rise, and formerly proscribed cults step out from the shadows and preach openly to the masses. Such blasphemy against the Master of Mankind can lead ultimately only to the worship of other, darker entities: Chaos. Those who turn to Chaos are forever damned, and in their damnation they endanger all of humanity. Some believe themselves to be sowing seeds of purity and truth as they denounce the hated corpse-god of Mankind. Others are warriors who find in the service of the Ruinous Powers the means to unleash undreamed-of destruction on their enemies. Most terrible of all those who fight for the glory of the Ruinous Powers are the Chaos Space Marines. Once ranked amongst the mightiest of the Emperor’s champions, these traitors turned against their master and creator ten thousand years ago and continue their Long War even into the current days of the Time of Ending. The more outwardly visible expression of the taint of heresy is that of mutation and deviation from the divine form of Man. While the Imperium tolerates certain genetic divergence—subspecies such as the brutish Ogryns or diminutive Ratlings, and
-
-16
 
 #### introduCtion
 
@@ -387,8 +363,6 @@ There is endless variety to the xenos, each one an abomination to humanity and a
 
 It is the task of the Ordo Malleus to hunt and combat Daemons. They guard against attempts by men to tap into the power of the Warp, and to combat the forces of the Warp when they attempt to break through from the Realm of Chaos. Most men have no idea of the awful truth of the existence of the Warp, never knowing that travel to other stars requires passage through that hellish realm. Preachers in hive parishes warn of the consequences of evil deeds and admonish those who would have truck with evil powers, without any true understanding of the horrors they speak of. Missionaries on pilgrim transports beseech their shipmates to raise their prayers during travel between the stars to assure safe passage, but are ignorant of the denizens outside their vessels hungrily eyeing their souls. The Ordo Malleus knows these truths and more, for they are the Daemonhunters and know what menaces lurk in the Warp as well as how to fight them. To belong to the Ordo Malleus is to bear the same soulshattering, sanity-searing knowledge that is held within the many accursed tomes of those who worship or utilise the unholy power of the Warp. It is to stand against beings that cause the very fabric of reality to bleed in agony at the affront they hold against nature. They must match mortal flesh against Immaterium, against raw emotion spun into nightmares that walk the weeping earth. Light itself shatters on the Daemon, their forms burning retinal scars even through closed eyes. To those with their souls unwarded against the corruption of the Warp, reading the secret name of a Daemon is to rip the thin veil of reality asunder and call that thing into terrible existence, a folly that can only result in the immediate death of the summoner and the subsequent damnation of his soul. Yet the Daemonhunters do this and more; but for their struggle, the Ruinous Powers would surely conquer humanity and feast on its souls for all eternity. When their investigations uncover a threat even they cannot combat, the Daemonhunters of the Ordo Malleus call upon the Grey Knights, a Chapter of the Adeptus Astartes entirely devoted to the battle against the Daemons of Chaos. Every Grey Knight is a peerless warrior, a paladin of supreme martial skill and psychic ability, though their numbers are vanishingly small compared to the daemonic forces against which they stand. Alongside these allies, the Daemonhunters fight an impossible war of terrible stakes. A single nascent psyker can unleash the Ordo Malleus’s foes in a moment of weakness, wiping out entire populations. Using an unearthed manuscript, a cult might open a gateway allowing creatures to pour forth in a tide of corrupting filth, poisoning an entire world. Against these threats and more, the hammer of the Ordo Malleus is raised, prepared to smite the Daemon back to its foul realm.
 
-19
-
 #### introduCtion
 
 <!-- page 21 -->
@@ -396,8 +370,6 @@ It is the task of the Ordo Malleus to hunt and combat Daemons. They guard agains
 n DARK HERESY, players and their characters take part in adventures that the Game Master crafts, together creating a thrilling story as they combat the many perils that face humanity. Within the game the Player Characters, as well as the Non-Player Characters under the control of the Game Master, attempt all manner of tasks; this can be anything from trying to hit a charging grox with a boltgun or deciphering xenos markings to shut down an alien ship’s reactor before it explodes. These can also be tasks where a character pits himself against another character, such as interrogation attempts to force a captured cultist to reveal the meeting locations of other heretics. Players resolve these tests using dice rolls. To determine if a test is successful or not, players compare the results of a dice roll to a target level that the GM sets. The players may add modifiers to a result depending on the character’s proficiency at a task or situational modifiers. A Desoleum bounty hunter, well-schooled in violence, would normally have no problem hitting a fleeing oath-deserter with his trusty laspistol. A deserter running through a crowded hab market while the bounty hunter was standing on an unsteady pile of empty crates, struggling to keep his footing, would make for a much more difficult shot. It is through these tests and results that the players progress through the story they are creating. These tests are not just rolls, though, for the players also should invest roleplaying into task
 
 I
-
-20
 
 ## Chapter I: Playing the Game
 
@@ -459,8 +431,6 @@ This measures a character’s awareness and the acuteness of his senses. A chara
 
 Willpower measures a character’s mental strength and resilience. High Willpower allows a character to exert control over a crowd of near-rioting hab workers or interrogate a captured heretic. It is also often used when wielding and resisting psychic powers.
 
-21 Chapter I: playIng the game
-
 <!-- page 23 -->
 
 #### felloWshiP (fel)
@@ -478,8 +448,6 @@ One of the most important rules of the game is Rule Zero: Listen to the Game Mas
 ### game diCe
 
 Dice rolls in DARK HERESY use only ten-sided polyhedral dice. These are used for three different types of rolls: the d10 roll, the d5 roll, and the percentile (d100) roll. d10 Roll: When required to make a d10 roll, the player or GM rolls a number often-sided dice indicated before the “d” and adds them together to create the final result. For example, a 3d10 roll would consist of three dice rolled and added together (for a total result between 3 and 30). If there is no number before the “d,” it is assumed to be a 1. d5 Roll: This follows the same process as above, but the player or GM divides the result on each ten-sided die by two and rounds up, to create a result between 1 and 5 for each die. Percentile (d100) Roll: When required to make a percentile roll, the player or GM generates a number between 1 and 100 by rolling two ten-sided dice. One (designated before the roll) is the tens digit; the other is the ones digit. Two 0s represents 100. These tests are commonly abbreviated as “d100” in the text.
-
-22
 
 Often the rules can call for a dice roll with a fixed modifier to gain a value, such as 2d10+5 or 1d5–1. In this case, the result from the dice is added or subtracted to the fixed modifier to gain the final result. Note that if the final result is less than zero then it counts as zero (unless a rule particularly states otherwise). Sometimes, a special rule can allow a player to re-roll the dice. When this happens, the second result must be used, even if it is worse than the original result.
 
@@ -500,8 +468,6 @@ The GM identifies any modifiers that affect the test, both positive and negative
 #### roll diCe
 
 The player makes a percentile roll as described under Game Dice. If the result of the percentile roll is less than or equal to the target number, then the test succeeds. Otherwise, the test fails. If the result of the percentile roll is 1, the test automatically succeeds, even if the target number is less than 1. Likewise, if the result is 100, then the test automatically fails, even if the target number is greater than 100.
-
-Chapter I: playIng the game
 
 <!-- page 24 -->
 
@@ -547,8 +513,6 @@ Deceive or charm others, make a good Fellowship impression, inspire confidence.
 
 Requisition new weapons or gear, Influence obtain services or aid.
 
-23 Chapter I: playIng the game
-
 <!-- page 25 -->
 
 ### automatiC suCCess and failure
@@ -563,8 +527,6 @@ EXAMPLE
 
 Rhia has snuck into the outpost, and now is waiting to ambush the cultists with her autogun as they arrive. She fires the moment they appear over a pile of ancient debris, and her player makes a Ballistic Skill test to see how well she did. Rhia has a Ballistic Skill of 51, and her player rolls a 13—a great shot! Rhia gets one degree of success for succeeding the test, plus an additional 4 DoS for the difference between 5 and 1 (the tens digits of 51 and 13). Many of the cultists are sure to be hit and hopefully eradicated, the proper fate for any heretic.
 
-24
-
 ### eXtended tests
 
 Occasionally, a character will attempt a task so complicated that it requires quite a length of time to complete. In cases such as these, the Game Master can require multiple skill tests to complete the task. This is known as an Extended test. In general, each skill states within its description whether it requires an Extended test. However, the GM should adjust the time represented by each test to best suit the situation and the needs of his campaign. oPPosed tests
@@ -578,8 +540,6 @@ A hidden cultist springs up from behind Rhia, and attempts to pull her autogun a
 ### test diffiCulty
 
 No two tests are created equal. Driving an autocarriage across an open field is one thing, while racing through a ruined, debrischoked underhive while under heavy fire is quite another. Both require Operate (Surface) tests, but the latter is demonstrably more difficult than the former. The question, however, is just how much harder is it to drive the autocarriage through the underhive? This is where test difficulty and the GM’s discretion come into play. While the difficulty of a given test is sometimes clearly stated by the rules, often it is left to the GM to determine just how difficult an action is. Once the difficulty of a task has been determined, the GM needs to consult Table 1–2: Test Difficulties on page 25 to find the appropriate modifier. The difficulty modifier is then applied to the governing characteristic associated with the test before the percentile roll is made. Some tests can even require multiple modifiers depending on the various factors involved in the attempt. In these cases, the modifiers are added to create the final bonus or penalty to be applied. Regardless of the source or combined sources, no final bonus can ever exceed +60 and no final penalty can exceed –60. If no modifier is listed when a test is described, the test begins as Challenging (+0).
-
-Chapter I: playIng the game
 
 <!-- page 26 -->
 
@@ -629,23 +589,17 @@ EXAMPLE
 
 Rhia approaches the glowing device, certain it is something important. Her player realises, though, that technology is not Rhia’s forte: while she has training in the Tech-Use skill, this mechanism is clearly beyond her easy understanding. The GM agrees, and decides she must pass an Arduous (–40) Tech-Use test to unravel its mysteries. One of her fellow Acolytes is more learned though, and she is able to contact him on a secure vox channel for aid. Tech-Priest Calto-Zed also has Tech-Use training, and his assistance makes the test only Very Hard (–30); now Rhia has to roll a 12 given her Intelligence of 42. The venerable Tech-Priest’s assistance pays off, as she scores an 08 for 2 degrees of success (1 for succeeding and 1 for the difference between 12 and 08). The GM reveals the device is a powerful explosive that would have torn apart the entire region, probably destroying a nearby voidport and crippling offworld travel. Rhia and her warband cannot rest—they now must race to determine why the cult needed the planet isolated. Perhaps the heretics planned an uprising and wanted to ensure no loyalist reinforcements would be possible, or wanted to keep valuable targets from escaping...
 
-25 Chapter I: playIng the game
-
 <!-- page 27 -->
 
 ### Dark Heresy in aCtion
 
 Below is an example of game play in DARK HERESY, showing how the Game Master sets a scene, and how the players interact with their environment and decide on actions for the GM to resolve. The warband is investigating an outbreak of horrible deaths in a hive-city, following a lead concerning a suspected dealer of a highly illegal drug called spook that temporarily grants psychic abilities. Their Inquisitor is rightfully afraid that if this drug has become stronger and more widespread, it could be behind these deaths; worse yet, it might lead to a daemonic incursion as denizens from the Immaterium devour these unprotected minds. Sam (the GM) guides the four Acolytes (Kate’s highborn bounty hunter Jannasi, Max’s feral world Tech-Priest Isen, Anna’s Administratum rogue psyker Sophronia, and Tim’s voidborn firebrand Lazrus) as they make their way towards a middle-hive hab area where the scum they interrogated said the dealer was last seen. Sam [GM]: You enter a large room, dimly lit as glow-globes along the walls pulse with uncertain light, and a fat candle flickers in a heavy pool of wax. There is a thick door at the far end, shut tightly, and several overturned containers filled with scraps of rough paper. Along a wall are odd markings that resemble cryptic writing. The floor is littered with more scraps, and in one corner is a large pile of rags and blankets, covered with buzzing flies. What do you want to do? Kate [as Jannasi]: I’m drawing both my autopistols and moving to one of the walls, the better to cover the area. Tim [as Lazrus]: Muttering quietly, I ready my shotgun and, trusting in the Emperor to protect me, stride into the room. Anna [as Sophronia]: With the area covered, I move to the other wall and call forth my servo skull to better illuminate the strange markings while I attempt to decipher them. (Anna rolls and passes a Linguistics skill test to make sense of the writings.) Max [as Isen]: “Insectoid life often indicates the failings of the flesh.” I check the pile, pushing the rags aside with my boot. Sam [GM]: Isen, you uncover the rags to reveal a fresh corpse with a huge, gaping chest wound as if the flesh exploded outward. The terror-stricken face matches that of the suspected dealer. Sophronia, your examination reveals the markings indicate locations in the hive and corresponding dates. Kate [Jannasi]: I look at the body. “Certainly not what I’m used to seeing at spire soirées or in my own kills.” I want to try and check it over. (Sam directs Kate to perform a Medicae skill test, which she passes easily.) Tim [Lazrus]: “These blasted sheets of parchment might contain some hint to our quarry’s whereabouts!” I inspect the papers on the floor. (Lazrus makes an Awareness skill test and rolls well with a very low result, succeeding wildly!) Max [Isen]: I activate my auspex, and search the surrounding area for movement. (Max makes an Awareness skill test, but rolls badly; his auspex clearly won’t detect anything this round.) Max [Isen]: “Something has made the spirits of metal surly and unpredictable. This bodes ill.” Anna [Sophronia]: Pulling out a dataslate, I begin comparing the locations on the wall to the known locations of the deaths we investigated earlier. (Anna makes a Logic skill test to correlate the new data with the existing information, and, given the ease of the test, passes without problem.)
 
-26
-
 Sam [GM]: Jannasi, your inspection reveals the wound has no burn marks or other normal signs of weapons fire or an explosive device. You’ve indeed never seen anything like it. Sophronia, the information on the wall matches precisely to the dates and locations of the earlier deaths, and indicates three more to come. Lazrus, you recognise these as stalk-rat wrappers from a stall you passed earlier, not far from here at a habway crossing. Your keen eyes also notice a grey-white residue in several of them—spook! Tim [Lazrus]: With a grin of satisfaction, I pick up one of the wrappers and tuck it away, as it has a clear connection to the deaths. “I suggest we take a closer look at the provisions offered at the stall; the people there might also be involved with this.” Kate [Jannasi]: “I can take lead on that. I’ve left some gangers in that area alive and owing me favours.” Anna [Sophronia]: My attention turns from the wall to the body Jannasi is inspecting. “Emperor preserve us! Given the presence of spook and the strange wounds, I am concerned that the fell powers from the Warp may have been used here.” (Anna performs a Psyniscience skill test on the body to scry for psychic energies, and she passes with several degrees of success.) Max [Isen]: “Omnissiah, calm this spirit.” I perform an Incantation of Iron by tapping the auspex against my mechadendrite three times and offering a binary invocation, then try it again. (Max makes another Awareness skill test for his auspex, and this time manages to succeed.) Sam [GM]: Sophronia, you definitely detect the taint of psychic energies on the corpse, flowing out of the wound like eldritch blood. Isen, your auspex is working perfectly but still isn’t detecting anything...yet suddenly you can all hear wet cries from behind the door. The darkness seems to grow thicker, the air colder, and the candle finally flutters and spits out. The flies annoying the corpse twitch and fall as gravity seems to shift subtly around you. The far door bulges as if it were rubber and not heavy plasteel... What happens next? The Acolytes might face an unhinged spook user, or a hideous Warp manifestation that resulted from the psychic blast unleashed earlier that killed the dealer, or something even worse. They have gathered several important clues that can help them shut down the spook trade before the users unwittingly unleash a daemonic invasion upon the hive. First though, they have to survive the coming fight!
 
 ### a note about reality
 
 DARK HERESY deals with mature themes and concepts. Daemons, insanity, death, violence, corruption, and despair are all integral elements of Warhammer 40,000, and players should expect their characters to face these often in their games. These are all part of the world the Game Master creates, using the rules in this book as tools and guidelines to craft adventures, settings, and opposing characters. All these, including the characters, are imaginary creations designed to enable an enjoyable game for all the players. DARK HERESY takes place in a grim and dark setting, but everyone should keep in mind the goal of the game is to have fun!
-
-Chapter I: playIng the game
 
 <!-- page 28 -->
 
@@ -677,8 +631,6 @@ A character’s home world is the planet or location where he was born and likel
 
 A character’s background represents what the character has done with his life up until this point, including the previous Imperial organisations under which he served. It determines what sort of training the character has received throughout his life, what kind of resources he has access to, and who he knows. Seven backgrounds are included here: the Imperial agencies of the Adeptus Administratum, Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Mechanicus, Adeptus Ministorum, and Imperial Guard, along with Outcasts who have escaped the confines of any group or organisation.
 
-28
-
 ### stage 3: Choose role
 
 While home world and background determine a character’s past, his role determines what he is in the present. Each character views the world around him and his place in it in a certain manner, which is reflected in his role. This broadly defines how he faces dangers, interacts with others, and seeks to resolve problems. His role also dictates what areas of expertise he excels at, and how he grows and learns with experience. This book includes eight roles: Assassin, Chirurgeon, Desperado, Hierophant, Mystic, Sage, Seeker, and Warrior.
@@ -695,8 +647,6 @@ Lastly, it is time for each player to give his character the unique personality 
 
 Many of the character creation options presented in this chapter offer recommendations on what other options fit best with that choice. For example, each home world recommends the backgrounds that fit best with that location, and each background recommends the roles that would fit best with it thematically. Players, especially those new to DARK HERESY, are encouraged to use the recommended options for each stage of character creation. However, if a player feels that there is a reason that a different option would work best for his character’s planned history and narrative, this is perfectly fine. He should, however, discuss the selection with the Game Master to ensure the envisioned character fits with the overall campaign narrative the GM might have planned.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 30 -->
 
 ## stage 1: Choose home World
@@ -709,17 +659,11 @@ he Imperium of Man is spread across the stars, laying claim to huge reaches of s
 
 In an Imperium where only a small fraction ever leave their local environs, let alone the actual planet of their birth, home worlds play a huge part in a character’s development. They impart certain favoured types of clothing, such as the blood-marked leathers of an ex-ganger or the elaborately braided feathers of a feral warrior. Fashion or grooming styles might also stay with a character long after he has left his home world. A highborn might insist on keeping his distinctive diamond-dust facial tattoos that once indicated his familial sect, or a Tech-Priest might continue to wear the forge-lathe’s binary pattern engraved on his first mechadendrite. Home worlds also instil unique religious beliefs, for though the Imperium officially worships the Emperor as the deific Master of Mankind, each world does so in its own manner. Some worlds might venerate Him as a Sun-Father, the bringer of blessed heat to Mankind. On others, the Cult Imperialis has assimilated local beliefs into worshipping the Emperor as the Storm-Fury, showing displeasure through terrible cyclonic devastation whenever His peoples fail in their service. Even the worlds of the Adeptus Mechanicus, which all worship the Emperor as the Omnissiah, might do so in slightly differing fashions from forge to forge.
 
-29 Chapter II: CharaCter CreatIon
-
 <!-- page 31 -->
 
 Home worlds also shape characters physically and mentally. Those from a rough, feral world usually grow up strong and tough—or do not grow up at all. Voidborn that come from artificial habitats of lessened gravity can develop taller but frailer forms. Hivers are used to dense concentrations of people, and might feel uncomfortable in large, open spaces that lack the usual industrial scents. Highborn are often groomed to rule, and develop charm and social skills at early ages in order to navigate the deadly paths to power. Though the home worlds in this chapter represent archetypal settings, players are encouraged to use additional information on a location to be found in this or other DARK HERESY books to add greater distinctiveness to their characters’ previous lives. A character might be from a hive world, but one from Desoleum would place greater value on personal vows, representing that hive’s elaborately binding network of oaths and obligations. An Acolyte from a world gone feral after its pre-Crusade civilisation destroyed itself might view technology as dangerously taboo; one from a violently evolving land could see it instead as useful against the megafauna he battles each day.
 
-30
-
 Each home world presented here includes a description of its setting, along with an example from the Askellon Sector. Each also includes the following special rules that are applied to a character from this home world: Characteristic Modifiers: Modifiers that alter how the player generates the Acolyte’s starting characteristics (see page 31). Fate Threshold: A value representing the starting Fate threshold of a character from this home world (see page 293). A character starts with a threshold equal to the listed value, but has a chance at gaining the “Emperor’s Blessing” and increasing the value by 1. The player rolls 1d10, and compares the result to the Emperor’s Blessing value for his home world. If the result is equal to or higher than the listed value, the player increases his character’s Fate threshold by 1. Home World Bonus: A special ability that a character from this home world gains during character creation. Note that the character does not need to meet the prerequisites for talents (see page 119) granted in this stage. Home World Aptitude: An aptitude (see page 79) that the character gains based on his home world. Wounds: The number of wounds (see page 232) a character possesses at the beginning of the game. This is commonly a static value plus a die roll. Recommended Backgrounds: Several samples representing backgrounds (see page 44) that a character from this type of home world would be likely to follow.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 32 -->
 
@@ -757,8 +701,6 @@ At the GM’s discretion, players can instead use point allocations to determine
 
 When using point allocations, the characteristic modifiers applied from the PC’s home world change the starting score of the respective characteristics: + Characteristic: Starts with a score of 30. – Characteristic: Starts with a score of 20.
 
-31 Chapter II: CharaCter CreatIon
-
 <!-- page 33 -->
 
 ### feral World
@@ -772,8 +714,6 @@ eral worlds are planets where the dominant culture is trapped in a primitive sta
 #### life on a feral World
 
 At first glance, feral worlds might appear backward when compared to more technologically advanced worlds. They are indeed trapped in superstition and ignorance, but no less so than the denizens on any Imperial world, and the concept of progress is as unknown here as anywhere else. Their barbaric nature is as pronounced as on other planets, but here it displays a harsh, personal brutality and dispenses with any veneer of higher civilisation. Feral worlders can view weather conditions as signs from the sky-gods, and the remains of ancient devastated civilisations as relics from ancestors who touched the heavens before hubris brought them low. This is no different, however, than a hive labourer who tills powerful machinery through rote actions and dogmatic chants, or reflexively makes the sign of the Aquila before entering a hab-room for the first time. Both see the world around them through a thick fog of superstition, not even knowing that there is more to know. To live in the Imperium is to live in ignorance, an awful but blissful experience compared to the horrible truths that Inquisitors know.
-
-32
 
 ### feral World rules
 
@@ -801,8 +741,6 @@ Adeptus Arbites, Adeptus Astra Telepathica, Imperial Guard, Outcast
 
 Feral worlds are as important to the Imperium as any of its planets, and each tithes men and materials just like any other world. This means that even if most of the population is ignorant of other planets, often a ruling elite connects to the Imperium and governs the world for it. Populations on feral worlds are often kept in check by their faith in the Imperial Creed, and the Ecclesiarchy ensures that instilling this faith is the first step when incorporating such a world into the Imperium. On many such worlds, the local religions and beliefs have thus been supplanted by the faith in the Emperor, although it could be that He is known by different names, such as the Sky-Father, Master of Storms, or Star Lord by the primitive natives. Even if a feral worlder knows little of the Imperium, it is doubtless that he has heard tell of the Emperor and was raised to revere Him as a god.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 34 -->
 
 There is a near-limitless variety of feral worlds, each different from the next, often mixing ancient cultures and technological levels in a myriad of combinations. For example, one could be little more than an alien wilderness of volcanic tundra, where ignorant tribesmen bow down to effigies of the Emperor, whom they call the Father-of-Lightning. Here they hunt flying lizards across deserts of ash and dust, using weapons of black volcanic glass, until the skymen call them to serve beyond the world’s edge, never to return. Another world could be an endless swamp, covered with complex territories of nomadic tribes who wear the bones and skins of great amphibians, and constantly war with each other for survival. Some show the signs of previously-advanced civilisations, long since blasted to ruins from war or natural catastrophe. Man might live in crude caves nested in crashed orbital towers that could predate the Imperium, or perhaps be of xenos origin. Hunters could use spears tipped with fractal metal shavings to fend offbeasts mutated from domestic pets. Feral worlds are defined only by their limited level of technology, where populations have little choice but to live in a primitive state. Feral worlders may become inured to the appearance of voidships in their skies and mighty armoured warriors in their cities, their people accepting their place in the universe, perhaps even scorning the sky-men for their feeble reliance on metal trickery when the test of a true man can only be measured in muscle and bone. Feral worlders might one day leave their planet, either taken as part of manpower tithes or as part of an Inquisitor’s warband, but still retain the primal essence their upbringing provided.
@@ -817,8 +755,6 @@ Many feral world characters took up arms for the Imperium and later used the ski
 
 Gregorn is a world of violence, where primitives fight each other while struggling to survive against tectonic upheavals and predatory megafauna. The natives favour thick lizard-hides and helms of bone. Their martial societies mask highly nuanced customs, which has led them to butcher more than one expedition to a man for an unknowing insult. Many seem to have an instinctual fear of plasma weaponry, though there are no indications the world ever hosted a developed civilisation. It is possible, however, that volcanic lava and earthquakes long ago eradicated traces of ancient cities.
 
-33 Chapter II: CharaCter CreatIon
-
 <!-- page 35 -->
 
 ### forge World
@@ -832,8 +768,6 @@ orge worlds are the main armouries and assembly lines of the Imperium. On these 
 #### life on a forge World
 
 Forge worlds are a vital part of the Imperium; they are the great factories without which its armies would falter and cease to exist. Because they provide the bulk of its armaments and munitions, forge worlds utilise technology unseen elsewhere in the Imperium. Around them might be tracked cities that continually move lest their toxic clouds dissolve the walls, or orbital elevators reaching from the surface into the depths of space like skeletal fingers. The teeming workforce swells with hordes of servitors fashioned from the bodies of lobotomised humans and mechanical parts.
-
-34
 
 ### forge World rules
 
@@ -859,8 +793,6 @@ Adeptus Administratum, Adeptus Arbites, Adeptus Mechanicus, Imperial Guard
 
 Technology is both embraced and feared within the Imperium, and much of what was once known has been lost. What remains is bound in ignorance, ritual, and mystery. This is the purview of the Adeptus Mechanicus, the keepers of Imperial technological lore and secrets and overseers of forge worlds. For the Machine Cult, and by extension the Imperium, technology has become a complex religion shrouded in mystery and ritual. For most citizens, it is frightening and strange, hidden behind odd rites, prayers, and the dire warnings of their preachers. For a forge worlder, technology is more omnipresent but no less revered. He might have greater familiarity and access to technology, but he has just as little true understanding. For him, the metal and plasteel marvels around him are perhaps less strange but no less sacred.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 36 -->
 
 Everyone born on a forge world has his place, often mere cogs in the huge machines that keep its factories running. Some might rise into positions within the Machine Cult, and take on the mantle of Tech-Priest. Others live out their days as mere drones, mastering their trade until they can pass it down to the next generation.
@@ -875,8 +807,6 @@ Forge worlds also sometimes provide tithed manpower for forces such as the Imper
 
 The Cult of the Machine God has occupied this planet for several thousand years, ever since it was awarded to the Adeptus Mechanicus for its aid in repelling a nearby Ork uprising. Rich in promethium and other useful ores, this once-verdant world has since become layered with plasteel and pollutants. Factories many kilometres tall churn out a wide variety of armaments and munitions. Deep mines weave through the planet’s crust, so invasive that elaborate networks of cyclopean support beams are needed to buttress the immense weight of the manufactorums that cover the surface. Many of the Tech-Priests spend their entire lives underground, feverishly directing legions of servitors to maintain these complex metal webs.
 
-35 Chapter II: CharaCter CreatIon
-
 <!-- page 37 -->
 
 ### highborn
@@ -886,8 +816,6 @@ The elite who rule over the worlds of the Imperium, obsessed with power and the 
 –Leisi IX, Governor of Pallon Secundus H
 
 ighborn are the elite of Imperial worlds, the nobles, princes, and lords of cities, systems, and worlds who rule over boundless populations alongside other equally-privileged scions. To be born into such a setting is to have been given the best the planet has to offer, raised apart from the struggling ranks of Mankind, and destined to take on positions of great import and power. These luxuries might be the finest pelts and grox meat of a feudal world, or the most potent of narcotics and offworld delights on a mainstay hive world. To be a highborn is also to enter into a world of deadly politics and ancient feuds, where children grow up with terrible enemies and sleep knowing there are those that would cut their throats for a taste of their hereditary position. Highborn often live their lives apart from the rest of their world, sometimes never leaving the high castles, spire cities, and sky palaces far above the swarming masses. They are content in the knowledge that they are the instruments of Imperial dominance on their world and the voice of the Emperor to their people, and anything that would disrupt such a state is unthinkable anathema.
-
-36
 
 ### highborn rules
 
@@ -915,8 +843,6 @@ Adeptus Administratum, Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Minis
 
 Highborn exist on nearly all Imperial worlds, from the towering spires of its hive cities to the stone forts and caves of its feral kingdoms. They are the privileged and powerful of their worlds, those fit for governance not by the will of the people but by the providence of their birthright. While their powers and purview might differ from world to world, their function remains the same: to lead their people and control the resources and political might of their planet. Most highborn grow up being groomed for this power, either taught to govern justly by fair and evenhanded peers or, more likely, instilled with a disregard for those below and ingratitude for the influence and position they have been given. Many are so ingrained into their opulent lifestyle that they have little or no notion of how the majority lives. Generations can be spent in supreme—if relative—comfort, be that a heated cavern shielded from perpetual blizzards or an orbiting pleasuresatellite that rides auroral clouds. Here they are content to shield themselves in the trappings of wealth and privilege, while focusing on the real threat to their existence: other highborn.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 38 -->
 
 The scale and size of the Imperium is reflected in the nobility of its worlds. Just as it has endured for millennia and covers the majority of the galaxy, so too are there noble families, sector lords, and planetary governors whose lineage stretches back thousands of years, and whose holdings comprise whole systems or wide regions of space. It is also reflected in its diversity, with each world’s ruler as unique as the world itself. Some worlds are ruled through agencies such as the Adeptus Ministorum or Adeptus Mechanicus, where the rulers are more the result of power plays than hereditary bloodlines or the decree of the Adeptus Administratum. Some rulers flicker and fade, having barely made their presence known. Others form dynasties lasting the entire history of a world. Often a family or lineage can draw great power to itself, slowly but surely acquiring planetary control and resources, seeding its progeny throughout positions of influence and authority until there is no place on a world untouched by its grasp. Being a highborn means more than being born into power and position; it means the lifelong obligations and struggles both to protect the interests of the family or clan, and to try and better them. It is the nature of power that those that do not have it crave it, and those that have it crave more. Noble families thus conduct warfare with each other to garner and defend power, in battles often masked with subtlety, disguise, and innuendo, but no less deadly than open combat. At such levels, mere currency is worthless, and power is traded in favours and debts. In these struggles for power there are few rules, and should a family fall from favour they have little recourse for justice when targeted by blackmail, treachery, or murder, save to respond in kind.
@@ -931,8 +857,6 @@ A highborn character not fortunate enough to have a place of real power could sp
 
 Far atop the main hab-city on Snope’s World lies the glittering Platinal Palace. Formed of fractalised sheets of iridescent metals, it shines like a beacon above the solemn clouds and polluted swamps that cover much of the planet. It is said that the palace’s surface holds a million million angles, each one unique across its conical form. Within are the hive’s ruling families, each as superficially gleaming and beautiful as their dwelling. Here they plot endlessly against each other. None dare openly battle, fearing expulsion from the archaeotechsupported environs, but instead use pain-poisons, rumour plagues, and other soft weapons to cripple their rivals.
 
-37 Chapter II: CharaCter CreatIon
-
 <!-- page 39 -->
 
 ### hive World
@@ -942,8 +866,6 @@ The struggling masses of humanity, one among uncounted billions living out their
 –Etregan “Ganner” Haiyn, Desoleum ganger H
 
 ive worlders exist in cities that reach kilometres into the sky from the wasted surface of toxic, hostile environments, ruined through many centuries of industry. Sealed offfrom the planet outside, they live stacked on hundreds of levels, each one packed with millions of souls working, eating, and dying without ever venturing beyond the steel caverns of their birth. To be a hive worlder is to have grown up among overpopulation and artifice, where the sun is only a myth. Unfortunates know only a desperate existence, barely surviving in the dank depths far below the surface, in underworlds where the very air cannot be counted on from one day to the next. For a hive worlder, his life is but one cog in a gigantic citymachine, living and dying in the same few cubic kilometres in which he was born.
-
-38
 
 ### hive World rules
 
@@ -973,8 +895,6 @@ Adeptus Arbites, Adeptus Mechanicus, Imperial Guard, Outcast
 
 Hive cities are ancient constructions, each century slowly growing wider across the barren ground and higher into the polluted air. A hiver lives out his life never seeing the sky and often never even leaving the city level on which he was born. Most hive worlds have scores of hives, each existing in isolation and rising up from the toxic fog and cursed lands like monuments to its eventual demise. Hivers are often born into a house or family with their vocations decided. Thus they work endlessly at their task in the factorums and industrial habs of their hive, producing goods to be shipped offworld or maintaining the many systems of the hive essential for its survival.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 40 -->
 
 Nearly everything is recycled and reused. The air a hive worlder breathes, the water he drinks, and the food he eats has all passed through the bodies of countless others, endlessly restored to be consumed once again. When a hiver dies, his duty to the hive and house is not done, and most hives reconstitute their dead. All of his possessions, from the hab room where he lives to the clothes on his back, likewise come from those before him. There is a definite class division in most hives, however. Resources become scarcer as one descends from the spires at the hive top, where the rulers enjoy all the wealth the Imperium has to offer, down through the guilds and houses where some live in relative comfort, to the lower levels where workers and dregs exist in crushing poverty. The farther downhive one goes, the more decayed and dangerous it becomes, the detritus of billions drifting down to rest among the darkness. The rule of law breaks down in the depths of these wild and deadly domains. Some come here to escape their lives above, but most find only death and despair among the mutants and violent gangs.
@@ -989,8 +909,6 @@ All of the great Imperial organisations have their place with the maintenance of
 
 Hulee V hosts many hive cities with the largest, Hive Krakex, appearing more like a huge mountain than a building. Generations continually build new outer layers that roll offthe hive’s outer surface like lava dripping down a massive volcano. Each new layer widens its circumference across the surrounding wastelands and consumes kilometres of land from the ragged millions teeming outside the hive shell. Billions more exist inside, transforming bulk-imported raw ores into the plate armour that protects many of the tanks and fortresses across Askellon. Most never see sky or sun, and cannot imagine a life without enclosed roofing, processed air, and immense crowds omnipresent on all sides.
 
-39 Chapter II: CharaCter CreatIon
-
 <!-- page 41 -->
 
 ### shrine World
@@ -1000,8 +918,6 @@ Born in the shadow of great saints, the light of the Emperor blinding and embrac
 –Yantho Carl, Thaur Caretaker S
 
 hrine worlders grow up on worlds that the Imperium has deemed holy places, where the Cult of the Emperor’s power is omnipresent. While their birthplace might range from cluttered, decaying cities to scattered farmlands, or their planet from a green paradise to a forbidding rock, the power of the Emperor saturates it. Perhaps some great deed was committed here, a bold hero turning back the alien tide, or because it is the resting place for a saint with a hallowed grave dominating the surface of the world and drawing pilgrims from far and wide to gaze upon its glory. While all citizens of the Imperium are taught to venerate the glory of the Emperor in one form or another, it is the shrine worlders who perhaps have the greatest understanding and reverence of the teachings of the Imperial Cult.
-
-40
 
 ### shrine World rules
 
@@ -1029,8 +945,6 @@ Adeptus Administratum, Adeptus Arbites, Adeptus Ministorum, Imperial Guard
 
 Religious grace permeates every part of a shrine world, the very spirit of the Cult of the Imperial Creed embodied by the world itself and its citizens, who embrace His divine worship. Shrine worlders live their days with the strength of the Emperor in their hearts, and are exposed to His word in many aspects of their lives. The constant exposure to clerics, priests, and pilgrims impacts upon their lives and gives them greater veneration for the Imperial Creed. Pilgrims also offer a rare glimpse into worlds and sectors beyond a shrine worlder’s home planet, and a taste of the wider Imperium told from the lips of those who have travelled far distances just to visit the shrines.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 42 -->
 
 There is no established norm for a shrine world, only that it was the place where a saint was entombed or committed some great deed, worthy of the Adeptus Ministorum’s attention. It might have been a feral or a hive world with a well-established society before the coming of the saint. Equally, many were only outposts or dead worlds before a saint fought a final battle, or came there to find his final rest. In both cases the presence of the saint and the millions of pilgrims who make the trek have changed the world forever, giving it a new purpose and focus. While the planet exists for the glory of the saint and as a place to worship the might of the Emperor, the constant flow of pilgrims and visitors makes such places a breeding ground for criminals and smugglers. Either selling false relics or using the pilgrim trail to transport illicit goods, a shrine world’s underbelly can be as active and dangerous as any underhive. Many shrine worlders are drawn into this shadow society, either aiding such illegal endeavours or seeing it as a chance to move offworld and make their own fortune. Even so, while some succeed and go on to find a life on the fringes of the Imperium among vile company, they remain shrine worlders at heart. They never forget the teachings of the saint, whether they live by them or not.
@@ -1045,8 +959,6 @@ Service within the Emperor’s fighting forces is also fitting for one born on a
 
 Located in the Pollom System, the Creed of Remembrance rules Ossuar in the name of the Ecclesiarchy. A mausoleum covers much of the main continent, where several of the blessed saints who helped found Askellon are laid to rest in archaeotech stasis chambers. Flocks of attendants labour constantly here, the idea of the saints becoming exposed to time too horrible to contemplate. Many more oil the gleaming statuary and herd the many millions of faithful through the labyrinthine walkways. After spending years to reach the planet, many pilgrims perish in the additional years travelling from the outskirts to the sanctified remains within.
 
-41 Chapter II: CharaCter CreatIon
-
 <!-- page 43 -->
 
 ### voidborn
@@ -1056,8 +968,6 @@ Solar nomads and planetary outcasts living out lives in the inky blackness betwe
 –Unjo Re’Asmulle, after stepping onto the plains of Attila V
 
 oidborn spend their lives in the expanses of space, growing up on ancient orbital stations, generation vessels, merchant freighters, or remote asteroid outposts. They spend much of their lives without the stability of a real world beneath their feet, knowing the cold, deadly grasp of empty space is only a few metres of bulkhead away. This makes them exceptionally skilled when it comes to living on voidships and space stations, more so than any who have spent their lives crawling around in the dirt of a world. It also often makes them strange even amidst other Imperial subjects, tall and willowy, hairless, or with large dark eyes. Living so close to the still blackness of the void also touches their souls. There is something deeply odd about the voidborn, something intangible that lurks below the surface, writhing in the dark like the Warp lurks below space itself, waiting and watching for its moment to surface.
-
-42
 
 ### voidborn rules
 
@@ -1087,8 +997,6 @@ Adeptus Astra Telepathica, Adeptus Mechanicus, Adeptus Ministorum, Outcast
 
 For the Imperium to emerge, Mankind has conquered the stars, and so space travel is a constant across the galaxy. Billions cross the void as they travel from one world to the next or safeguard the shipping lanes. Over the millennia, more and more of the Imperium’s infrastructure and control has extended into the depths of space, until many worlds boast dozens—if not hundreds—of transports, voidships, and orbital stations. Generations are born and die here, never setting foot on the surface of a planet. Even those that spend long periods in space, such as the crew of a Rogue Trader’s ship, cannot compare to the natural affinity the voidborn has with life between worlds.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 44 -->
 
 Much like a hive city or the factories of a forge world, a voidship or space station can become a completely closed society for its inhabitants, and some voidborn might never consider what lies beyond the sealed walls and bulkheads. More than a few might not even know that they are in space, growing up seeing the interior of their ship as the limits of their world and never questioning what lies beyond. It is possible for primitive civilisations to thrive here, living by an intuitive understanding of how the ship’s life support systems function. Even voidborn acquainted with the stars are indoctrinated into the ritual of maintaining their floating home, from an early age made acutely aware of the price that negligence can cost their family. Death is the constant companion of the voidborn, the blackness of space a reminder of its finality. While others might have the comfort of high blue skies to protect them from the dark, the voidborn has only the honest plasteel and sturdy airlocks of their home. Living so close to the cold embrace of space makes men very conscious of their own mortality and the mortality of those around them. All know that a broken seal, fractured bulkhead, or failed radiation shield could wipe out their society in a matter of minutes.
@@ -1103,8 +1011,6 @@ Voidborn often find themselves in spacefaring vocations, such as in the Imperial
 
 Drifting along the sector’s rim and away from regular traffic, this ancient station originally served as a major Adeptus Mechanicus research site. Hundreds of Tech-Priests and servitors worked here to info-scour the surrounding parsecs in a secretive quest. Several centuries ago, a supply vessel arrived to find the station empty and barren. Since then it has become a popular trading post for Rogue Traders and common merchants alike. Thousands live on it, with extended generations working to maintain and expand it, all with occasional concerns over the fate of the previous occupants.
 
-43 Chapter II: CharaCter CreatIon
-
 <!-- page 45 -->
 
 ## stage 2: Choose baCkground
@@ -1115,23 +1021,17 @@ Drifting along the sector’s rim and away from regular traffic, this ancient st
 
 he Imperium operates on the blood and sacrifice of the untold billions who call the Emperor master, yet without organisation and focus, their efforts would be wasted and Mankind would swiftly fall. Where once the Emperor walked amongst men and directed their actions, now impossibly massive bureaucracies administrate in his name. Backgrounds represent these organisations and other groups that Acolytes come from, and just as home worlds represent the birth and development of an Acolyte, backgrounds represent the organisations that drove his training and indoctrinations. While home worlds establish a place of origin, backgrounds indicate an Acolyte’s previous life experience before an Inquisitor noticed the aptitudes and abilities he developed there, found them to be of use, and forever changed the Acolyte’s destiny. Acolytes come into these backgrounds in a variety of ways. Most are simply born into their stations, fulfilling their places as their fathers and forefathers have done for generations. They might be repaying a hereditary debt that stretches back to the founding of their sector, or to when an Imperial organisation established itself on their world. Some might come from families dedicated to a particular function within a voidship or manufactorum, where members spend their entire lives devoutly maintaining a torpedo bay or reactor intake. Similarly, lineages might continue for many generations in pious duty, ensuring that a shrine entrance is properly anointed, or that the censers are always lit with the correct blend of blessed flowers. For nearly all of the Imperium’s teeming billions, this is life. There is not only no other way possible, but no other way imaginable. Some come to their organisation through no action of their own, but due instead to outside circumstances. The Schola Progenium takes in countless children, each the orphaned offspring of those who died well in service to the Imperium. Trained from youth, these can become the most zealous and loyal of the Emperor’s servants. Many go on to join the grim forces of the Adeptus Arbites and other supremely dedicated services, such as the Officio Prefectus or the Militarum Tempestus. For some, there is no choice in their new vocation. They might be conscripted in planet-wide impressment to form new Imperial Guard regiments or to replenish the bloodstained decks of an Imperial Navy vessel. They might have been imprisoned criminals or dissidents, but now they fight and die as the planet fulfils its tithe to the Imperial war engine. Others face a far worse fate as part of the other great tithe, the collection and offering of psykers. Taken aboard the Black Ships, they now face a lifetime in the Adeptus Astra Telepathica. This life might be a very short one, as some do not even survive the journey to Holy Terra. As each world searches and determines suspected psykers in its own unique manner, it is possible many are also falsely captured, never to see their home again.
 
-44
-
 ### Player notes: baCkgrounds
 
 Backgrounds allow a player to flesh out his character’s previous life and experiences, and as such can either complement an established home world or be used to broaden him in unusual ways. At this stage, a player has often formed a mental image of his character and possibly already has a role in mind. Selecting a background that strengthens this image, such as Imperial Guard for a Warrior or Adeptus Astra Telepathica for a Mystic, can lead to iconic Warhammer 40,000 characters. There is certainly nothing wrong with this, and for new players it is often the best way to fight heresy in the Imperium for the first time. Veteran players, or those looking for unusual characters, can use alternative selections to perhaps guide their character into new directions. Almost any background can be matched to a home world; the Adeptus Astra Telepathica for example, can originate in any world or setting, given that the Black Ships visit every habitation across the Imperium. Outcasts can be found everywhere. Selecting a background that deviates from the norm can offer a character skills, talents, and equipment he might not otherwise possess, and create a more wellrounded Acolyte for an Inquisitor. Most backgrounds carry with them distinctive dress, mannerisms, and religious practices, and players should also consider these in their decision. These can offer interesting ways to roleplay a character, such as an Adeptus Mechanicus character who would rather converse with his servo-skull than his fellow Acolytes, or a dour Imperial Guardsman convinced he should have died with the rest of his regiment. There are no incorrect backgrounds as long as the selection further guides the character’s history from his home world to his role.
 
 Like suspected psykers, some rare individuals may become part of an organisation through selection. Those with an affinity for communing with the machine spirits might be taken in as apprentices to the Omnissian priesthood, and those adept at transcription and recitation enfolded into the data-vaults of the Adeptus Administratum. A very small minority chose their occupation, perhaps naively volunteering for the glory of their local Imperial Guard regiment in a new founding, or renouncing their estates and wealth to lead prayers at hive temples. Then there are those who reject being part of any group, and make their own destiny as Outcasts. Not all do this of their own volition; many are forced out of disgrace, impoverishment, or other situations not of their making. Once separated from normal means, their new lives can move in directions never before imagined, for better or worse. While a character occupied this background, his Inquisitor noticed something about him: exceptional skills, impressive competencies, or useful connections. The background also illustrates how the character gained such distinction. For an Inquisitor to notice indicates someone who could be useful in his endless fight. This could come from formal training, practical experience, or most commonly a mix of the two.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 46 -->
 
 Backgrounds are also instrumental in determining a character’s possessions: the weapons, armour, support gear, and other accoutrements an Acolyte has gathered as part of his life and occupation. These could range from a lovingly maintained lasgun used in wars across the sector to a scavenged stubgun that has witnessed many an underhive gang fight. These can also be items such as his normal garb, from gang leathers to Arbitrator armour, primitive hides to perfumed clerical robes. Backgrounds can even guide hairstyle preferences, favourite foods, common speech patterns, and other details that make an Acolyte unique. An Acolyte’s prior lifetime also helps mould how he views the Imperium and other agencies, sometimes reinforcing impressions from his home world or creating new ones. Each world in the Imperium is utterly unique, however, as is each background and even the variations within a background. Given the difficulties of Warp travel and interstellar communication, this is of little wonder. For example, while to an outsider the Adeptus Mechanicus may appear uniform, the priesthood of each forge world possesses subtle but significant differences from its fellows. Factions within a forge are also unique on close inspection, one always wearing crimson tunics a shade precisely 37 Angstroms lower than their rival smelters or canting their prayers to the Omnissiah in a slightly different binary dialect. Each faction encompasses its own background as well, offering myriad possible Mechanicum backgrounds from a single forge. Similarly, almost all worlds are devoted to the Imperial Creed, but how each actually worships the Emperor can be radically different. The background a character selects is essentially singular, as often Acolytes from the same organisation might bear little resemblance to one another. Each background presented in the following pages includes a description of its place in the Imperium and an example from the Askellon Sector. Each includes the following special rules that are applied to a character with this background: Starting Skills: A list of skills (see page 94) that the character starts with at the Known (rank 1) level, due to his previous life in that background. Starting Talents: A list of talents (see page 119) that a character from this background gains at character creation. Note that the character does not need to meet the normal prerequisites for any talents granted during this stage of character creation. Starting Equipment: A list of weapons, gear, and other items from Chapter V: The Armoury (see page 140) that a character from this background gains at character creation. All ranged weapons come with two clips of their standard ammunition.
 
 Background Bonus: A special ability that a character from this background gains. Background Aptitude: A choice of an aptitude (see page 79) that the character gains from this background. Recommended Roles: A list of roles (see page 60) that a character from this background would be likely to follow. Each player chooses one background type for his character and creates his character’s history. He can either draw on the example background for inspiration—creating a new, unique background history—or leave his character’s exact story a mystery for now. After choosing a background, the character gains the appropriate starting skills and talents, acquires his starting equipment, and gains his background aptitude and special ability.
-
-45 Chapter II: CharaCter CreatIon
 
 <!-- page 47 -->
 
@@ -1146,8 +1046,6 @@ uch is the size and scope of the Imperium that it takes an innumerable legion of
 #### role Within the imPerium
 
 The Adeptus Administratum, as the name implies, administers the operation of the Imperium. The Imperium survives on a system of tithes, where each world gives men and resources to the Emperor for the protection of all Mankind. The Administratum decides how to use the tithed goods, whether it is to raise an army, evacuate a world, or eradicate a xenos species, all for the betterment of the Imperium. So closely are the workings of the Administratum woven into the fabric of the Imperium that none can escape its attention, and every world has hundreds, if not thousands, of officials and adepts devoted to overseeing its obligations. In many ways, the Imperium is the Administratum, and more than the stern faces of Imperial Guardsmen or the zealous gaze of Ministorum clerics, it represents the hand of the Emperor and His control over all men throughout the galaxy. The Administratum observes a rigid hierarchy within its ranks to carry out endless tasks. Some adepts are charged with recordkeeping, living out their lives in huge data tombs. Here they might spend their days cataloguing endless new texts, carefully recording everything so that after they are dead, another can catalogue their catalogues, and so on in an eternal cycle. Some may do the reverse, burning records deemed heretical or no longer in compliance with the Imperial truth. Most Administratum adepts spend their time sifting through reams of information or completing endless reports. They pass these on to other adepts, all in small ways contributing to the Administratum’s greater—but still greatly limited—understanding of the Imperium and its status. This is still only a poor glimpse of factual reality, and usually so out of date that it is worthless for practical use. Some lords within the Administratum are acutely aware of this, but still work on as they cannot imagine any other method to maintaining the Imperium. Many others blindly operate the same way, blissfully ignorant of the futility of their work.
-
-46
 
 ### adePtus administratum rules
 
@@ -1175,8 +1073,6 @@ reCommended roles Chirurgeon, Hierophant, Sage, Seeker
 
 Because the Administratum works on all levels of Imperial society, and processes such enormous quantities of information, those within its ranks can sometimes gain understanding of the workings of the Imperium unlike any other. However, this can be as incorrect or antiquated as the data they process. Often possessing talents unknown to others, such as the knowledge of arcane languages, data cyphers, and numerical manipulations, an Administratum adept can detect meaning where others only see random scribblings or base nonsense. This is due in part to the slow decay of knowledge into rote learning on many Imperial worlds, but it is also due to the Administratum’s secretive nature. It jealously guards its holdings, and uses specialised codes, insular lexicons, and technical cant. An Administratum adept is the key to unlocking this secret world of records and information, and bringing its considerable might to bear can be vital to finding a single citizen among millions, clearing important cargo through quarantine, unravelling a strange local weather pattern, or performing any one of a thousand other tasks.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 48 -->
 
 #### adePtus administratum CharaCters
@@ -1188,8 +1084,6 @@ to others. Exceptional adepts like this know how the Imperium functions on a lev
 #### samPle adePtus administratum baCkground: Jovus infoCryPt regimentum
 
 Dwelling deep within the bowels of the world’s main city, this organisation is devoted to maintaining one of the planet’s largest infocrypts. Here information dating back many millennia is stored, some records perhaps originating in the mythical days of the sector’s founding. The loyal workers toil ceaselessly to preserve and organise countless parchments, dataslates, and scrolls. Each day tonnes of information are laid to rest here, but also each day towering mountains of parchment are lost to fire or mould, vermin and invading marauders destroy centuries of records, stacks of dataslates fail or crumble, and tomes are rendered useless as their languages fade and die. Even so, the Regimentum continues its unending battle in the name of the Adeptus Administratum.
-
-47 Chapter II: CharaCter CreatIon
 
 <!-- page 49 -->
 
@@ -1204,8 +1098,6 @@ nly through constant vigilance and the execution of brutal law can the Imperium 
 #### role Within the imPerium
 
 The laws of the Imperium are a complex web of tradition, obligation, and local custom. Thus, they can vary from world to world or sector to sector, with each planetary governor, local prefect, or headman pronouncing his own laws. Arbitrators care little for such trivialities, and enforce the serious crimes against the Imperium while leaving such petty matters to local officials. Murder or theft, for example, are considered inconsequential unless they affect the Imperium directly, are perpetrated against Imperial officials, or somehow fundamentally threaten a world’s security or safety. Arbitrators have little pity or compassion for the transgressions of Imperial citizens. Years of dealing with the scum of the galaxy has made many of them cynical and bitter. Others have become zealots, seeing the Emperor’s hand in the letter of the law and believing anyone who would break it deserves only death. A few might maintain idealistic notions for bringing order to the Imperium, but the realities of endless—sometimes horrific—crimes constantly erode such notions. The arrival of an Arbitrator patrol is seldom welcome, given the brutal way in which they operate during their investigations, arrests, and executions, even though it might mean an end to vicious criminal enterprises. An Arbitrator must deal with ineffectual or corrupt local agencies. These are often an Arbitrator’s greatest foes as he must clean up a local situation, taking over the unfit local law enforcement of a hive city, orbital station, or even entire planet to purge it of crime and corruption in a series of bloody and unforgiving sweeps.
-
-48
 
 ### adePtus arbites rules
 
@@ -1237,8 +1129,6 @@ On Imperial worlds, the Adeptus Arbites is the last, most absolute law, answerin
 
 The Adeptus Arbites faces a monumental task in enforcing the law across countless Imperial worlds. Those that take the oaths, don the carapace armour, and wield the shock maul are often obsessive and pitiless individuals, men and women who see the law as an extension of the Emperor’s will upon His subjects, and its enforcement their sacred duty. Whether they are skilled in combat or possessed of a keen mind, Arbitrators know they face an implacable and remorseless foe, one which they must counter with all the talents at their command. To be part of this agency is
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 50 -->
 
 to be apart from their original surroundings, for after training in the Schola Progenium, Arbitrators are never assigned to the world of their birth. They are beyond local authorities, serving none but higher Imperial law. Once a man puts on the distinctive dark armour he stops being merely a man, and is now a representative of the greater Imperium upon a world, there to ensure planetary compliance with Imperial law. Arbitrators are always engaged in investigation and enforcement, for crime never sleeps. The surrounding populace overwhelmingly outnumbers them, so it is essential to detect and crush crime before it grows too strong. On many worlds, they bring massive firepower to bear at the slightest hint of resistance, often reacting to crimes before they occur, and pre-emptively arresting citizens who are “at risk” of become criminals. Skilled Arbitrators are masters of urban conflict and crowd control, with an instinctive understanding of Imperial societies such as the packed hab-blocks of an overpopulated hive world or the savage villages of a feral world, and the differing tactics needed to police them.
@@ -1248,8 +1138,6 @@ Arbitrators often tap local vox-networks, develop networks of spies and informan
 #### samPle adePtus arbites baCkground: PreCinCt delta, hive desoleum
 
 One of several Adeptus Arbites precincts within this immense hive city, Delta is carefully hidden and even more heavily fortified than usual. Within are the most powerful of weapons, such as mobile lascannon emplacements and plasma cannonades, plus a small cache of priceless archaeotech grenades, normally unnecessary unless the hive faces insurrection or worse. As none of the Arbitrators stationed here are native to the world, let alone this hive, some take time acclimating to the crowded conditions. None of them dare let their guard down an instant, however, knowing the weaponry and other secrets stored behind the heavy plasteel doors of their precinct. This fortress-precinct, as well as one carefully hidden within the hive that houses their Astropathic choir, represents the last line of defence should Hive Desoleum begin to fall.
-
-49 Chapter II: CharaCter CreatIon
 
 <!-- page 51 -->
 
@@ -1264,8 +1152,6 @@ sykers are a vital part of the Imperium, linking its worlds together, aiding its
 #### role Within the imPerium
 
 It is the cruel jest of the psyker that even though he acts to protect the Imperium, his very existence is a threat, and his mere presence draws the attentions of the denizens within the Warp. The Imperium understands the importance of using psykers. They can be found at every level of command and on nearly every world, but psykers forever remain apart from the rest of humanity, no matter how useful they might be. Living with the constant fear of death (often at the hands of one’s allies) or the terror of daemonic possession frays all but the hardest of minds. Thus, their lives are ones of constant stress and ostracism. Only the strongest can hope to survive against years of attack from the Warp each time they attempt to use its powers. To ensure the Imperium’s safety, the Adeptus Astra Telepathica oversees the recruitment of these dangerous individuals. Its fleet of Black Ships travel endlessly from world to world, gathering anyone who shows the taint of psychic talent to take back to Terra for testing. Only a fraction of those taken survive to serve in the Adeptus Astra Telepathica. Most are sacrificed to sustain the Emperor, perhaps the most potent psyker even known. Others fall during their training, their minds or bodies torn asunder by the creatures of the Warp, or executed should their powers prove too uncontrollable or their minds unsuitable. Only after years of rigorous schooling in the Scholastia Psykana, the Adeptus Astra Telepathica’s training facilities, are they deemed fit to serve the Imperium either among its armies or as part of the great network of Astropaths conveying messages across the stars. The cycle often repeats itself, and those psykers that become sanctioned to serve within the ranks of the Adeptus Astra Telepathica sometimes go on to work the Black Ships. Others become instructors, imparting their knowledge to new generations of psykers.
-
-50
 
 ### adePtus astra telePathiCa rules
 
@@ -1299,8 +1185,6 @@ Those who do not serve the Adeptus Astra Telepathica directly find themselves fu
 
 Psykers are in reality mutants, a divergence of the human evolutionary process into something different and often terrifying. They have lived their whole lives with this taint, while the Imperium exploits and uses their unique abilities. As conduits to the Warp, they have also lived in constant fear of possession, or of death at the hands of the terrible denizens of that unholy place. Their earlier lives may have been filled with unexplained accidents or mental breakdowns, and at some point, discovery and capture. Many do
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 52 -->
 
 not live long enough to be discovered, destroying themselves in bursts of uncontrolled power. Untold others are never detected and culled, a constant worry within the Adeptus Astra Telepathica and the Inquisition. On Terra there is the painful process of sanctioning, where they are tested, branded, and broken to serve the will of the Emperor. Most are unfit for continued existence, and their service ends as their energies are used to fuel the Emperor’s life force and the eternal light of the Astronomican. Those remaining are admitted to the ranks of Adeptus Astra Telepathica, deemed safe and strong enough to serve the Imperium. It can be a harsh and thankless life that breeds bitterness, the psykers’ minds in constant stress and surrounded with fear and hatred. Each day can push them further from humanity and closer to the whispering promises of the Ruinous Powers. As part of the Adeptus Astra Telepathica, psykers have numerous areas where, though they might not be welcomed, their gifts are appreciated. Astropaths provide vital services, psychically connecting worlds and voidships and allowing the Imperium to exist. They are often more than just transmitters, and act as accomplished diviners and telepaths as well. Sanctioned psykers are also employed in Imperial Guard regiments or other Imperial forces. Such lives are often short and unforgiving, ending burnt out fighting mental battles no other human can imagine, or executed for displaying any hint of possession or madness. This is the other fate that waits for most psykers, regardless of their role in the Imperium: a slow decay of the mind until the powers of the Warp consume them, and they are turned against those they once fought so hard to protect.
@@ -1310,8 +1194,6 @@ Though psykers dominate the bulk of this agency, there are others. Numerous unbl
 #### samPle adePtus astra telePathiCa baCkground: Primaris Psyker detaChment 14
 
 th Assigned to the Havarth 237 Heavy Infantry, one of Askellon’s larger Imperial Guard regiments, this organisation consists of several dozen battle-ready psykers and their support personnel. Many are veterans of countless combats, and even somewhat skilled in the use of their sidearms. While most are assigned to combat duties to aid troops at the direction of tactical officers, it is customary that a specially-selected psyker is made part of the regimental commander’s staff. This psyker does not provide battlefield power, but instead uses his abilities to divine enemy actions, a practice that has caused some derision amongst other regiments in the sector.
-
-51 Chapter II: CharaCter CreatIon
 
 <!-- page 53 -->
 
@@ -1326,8 +1208,6 @@ uch of Mankind’s mastery over technology has been forgotten, and what remains 
 #### role Within the imPerium
 
 The Adeptus Mechanicus are the custodians of all Imperial technology. From the red planet of Mars, they maintain a parallel empire that venerates the Emperor in His guise of the Omnissiah. Their beliefs grant technology a mystic power that must be respected and maintained with prayer, ritual, and careful rites. In their worship of the Machine God, the Tech-Priests try to become more like their divine master. Their elders are more machine than man, with even the majority of their brains replaced by cold logic circuitry and whirring cogitators. This is the ultimate ambition of any true devotee of the Machine Cult: to rise through the ranks of the Tech-Priesthood to become a Magos of the order, replete with metal skin and an iron heart. The Mechanicum is also the keeper of the greatest weapons known to Mankind. Foremost among these are the war engines of the Adeptus Titanicus, the Titan Legions. Towering humanoid battle engines standing as tall as a hab-block and carrying weapons capable of levelling entire hives, Titans are only deployed against the direst of foes. Each is an ancient and sacred piece of technology, venerated as a walking expression of the Omnissiah’s might. The Mechanicum also controls other deadly weaponry, including virus bombs and vortex torpedoes that can only be fabricated and deployed with its help. To this end, Tech-Priests can be found in all Imperial organisations. Even the otherwise proudly self-sufficient Adeptus Astartes send Battle-Brothers to Mars for training in the secret ways of the machine. These Techmarines then return to their Chapter and use their knowledge to maintain its arsenals. There is little, if any, innovation or progress within the Imperium; the principles of power systems, weapons, and voidships are all based on designs and patterns often thousands of years old. This is in part because of the dangers such rampant technological advancement has brought down upon Mankind in the past, when legends tell of thinking machines and terrible planet-killing weapons that wrought havoc upon the galaxy. It is also because of
-
-52
 
 ### adePtus meChaniCus rules
 
@@ -1359,8 +1239,6 @@ reCommended roles Chirurgeon, Hierophant, Sage, Seeker
 
 the Adeptus Mechanicus itself. Every major Imperial organisation is oath-bound to the Cult Mechanicus, which closely guards the secrets of technology; even the most powerful of rulers must defer to the Mechanicum in matters of technology. Tech-Priests rule over worlds, have their own fleets, and even raise their own military forces to protect their manufactorums and research outposts. Those who serve the Machine Cult are often obsessed with technology, seeing the divine glory of the Omnissiah in every circuit and rivet and treating the operation and care of such devices as a sacred duty. Their very appearance sets them apart; even in an Imperium where cybernetics are not uncommon, their heavily augmented bodies are nearly inhuman. Many even chose to strip away healthy flesh and replace it with bionics to the point where they no longer see themselves as human, but rather as something that has transcended mortal bonds. Their mental processes are also augmented, with emotional responses edited or removed altogether and leaving many incapable of normal human interactions. The result is often a contempt for the bulk of Mankind, seen as the wasteful by-product of evolution and an inefficient component in the divine precision of the Machine God. For the most part, the rest of the Imperium is content to allow the Mechanicum its mastery over their technology, raised to accept that the secrets of the machine are for it and it alone, though this does breed an aura of distrust.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 54 -->
 
 #### adePtus meChaniCus CharaCters
@@ -1370,8 +1248,6 @@ From the depths of the Imperium’s greatest cities to the engine rooms of its g
 #### samPle adePtus meChaniCus baCkground: CeriX magnus regimen affirmator
 
 Cerix Magnus is perhaps the greatest of the many forge worlds within Askellon, and is strict in following only the most sanctified of technology patterns. The Tech-Priests of the Regimen Affirmator work there to ensure no forge strays from the correct dictates of the Omnissiah, and that all proper obeisances are made. This office carefully checks that each offering of holy oil is at the proper temperature and consistency before it is used to anoint a new machine spirit, monitors binaric prayer levels for proper frequency, checks manufacturing liturgies to verify that none have attempted unconsecrated actions, and more. Through these actions it ensures that the taint of tech-heresy never gains a foothold.
-
-53 Chapter II: CharaCter CreatIon
 
 <!-- page 55 -->
 
@@ -1386,8 +1262,6 @@ he Adeptus Ministorum, also known as the Ecclesiarchy, is the religion that vene
 #### role Within the imPerium
 
 According to Imperial belief, ten thousand years ago the Emperor fell after ending the greatest civil war the galaxy has even known. As the Emperor was the unifier of the galaxy and father of the Imperium, it took little time for a cult to rise in worship, idolising Him for saving Mankind and preventing the demise of humanity. This cult spread, maturing to become a religion. As the centuries passed it became the unifying creed of the Imperium, until every citizen could look up at the cold, fearful darkness of the night sky and know it was the Emperor who kept them safe. This religion exists in all levels of Imperial society, though the details of this worship are unique on every world and every society. This is a minor concern to the Ministorum, for so long as a citizen holds the Emperor as his god, then he is indeed a loyal worshipper. Fanatical missionaries, blessed saints, and preachers ensure the propagation of the Imperial Cult to maintain the Ecclesiarchy and its law, binding together the Imperium in devotion to the Emperor. The Ministorum does not exist simply to ensure devotion to the Emperor; it also exists to ensure that His enemies are purged from humanity, and only those of pure spirit and faith survive. This includes maintaining the faith among the Emperor’s soldiers as they fight xenos and other threats. Most Imperial forces have cadres of devout clerics to see to their souls and stir them to righteous fury. The Ministorum also serves to convert newlydiscovered pockets of humanity and transform any native beliefs to the Imperial Creed. It seeks to root out mutants, witches, and other heretics from among every population. These are the true enemies of the Ministorum, those who would hide within, masquerading as humanity when they are anything but. They are stains upon the purity of the Emperor’s domain, and it is the sworn duty of all members of the Ministorum to uncover these unholy deviants and see them burn upon the pyres of holy retribution.
-
-54
 
 ### adePtus ministorum rules
 
@@ -1421,8 +1295,6 @@ The Ministorum enjoys extensive power and influence due to its integration into 
 
 The Ecclesiarchy reaches out into every aspect of life within the Imperium, its presence the face, voice, and hand of Emperor’s divine will on countless worlds and systems. Citizens are taught from birth to fear and respect the might of the Ministorum that keeps them safe, even from themselves. Those of the Ecclesiarchy are filled with even greater faith and zeal, knowing that the Emperor is the salvation of Mankind. Some might have been born into the Adeptus Ministorum, their family line forever melded to holy service. Others may have left behind their old lives and positions to enter local temples as mere novitiates. Imperial worlds commonly feature imposing temples and chapels hosting
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 56 -->
 
 Ecclesiarchy members, each devoted to the Emperor in their own manner. Their faith defines all within the Adeptus Ministorum, and they give themselves over completely to their service, swearing their lives for the betterment of the Imperium, to face the foes of the Emperor wherever they are found. Most who rise within the Ministorum find a place as preachers, overseeing flocks of Imperial citizens and safeguarding their souls against the influence of witches, mutants, and foul xenos cults. They also act as teachers and guides to the future generations that come after. Such a post is not without its dangers; dissidents and unbelievers often target them for attack or assassination as such actions can be seen as a blow against the hated Imperium itself. More often, they find peril within the Ecclesiarchy as the sprawling might of the Ministorum constantly struggles against itself while attempting to control the Imperium’s citizens. In time, a priest or cleric might rise up to command the Ministorum’s interests on an entire world, and become mired in system and sector politics. Others might travel the wilder areas of the galaxy, spreading the word of the Emperor or stoking the fires of faith within those who fight in His name. As firebrands and witch-hunters, some members of the Ecclesiarchy seek out heresy and subversion while their brothers in the priesthood maintain the faith of the populace. These travels can take them from the frontlines of the Imperium’s bloodiest wars to the depths of primitive worlds where they bring word of the Emperor to feral savages. It is a task frequently fraught with danger, but one of little concern to those that travel with the faith of the master of Mankind in their hearts and the glory of the Imperium at their backs.
@@ -1430,8 +1302,6 @@ Ecclesiarchy members, each devoted to the Emperor in their own manner. Their fai
 #### samPle adePtus ministorum baCkground: the blessed Charnaven of thaur
 
 The shrine world of Thaur is the resting place of billions, overflowing with the remains of the powerful and the saintly. Millions more of the humble and poor strive to ensure that their remains also find a place on this holy world, arranging in life for their dead forms to be shipped there. Their untold tonnes arrive at the Blessed Charnaven, where bones are prepared for a final rest. The Osseiates of the Charnaven inscribe a unique prayer onto each bone before it is used to fortify a basilica or pave one of the kilometre-wide walkways that encircle the world. No bone is unused, and each becomes an eternal offering to the Emperor.
-
-55 Chapter II: CharaCter CreatIon
 
 <!-- page 57 -->
 
@@ -1446,8 +1316,6 @@ o protect the Imperium from its many enemies, the Imperium maintains a massive f
 #### role Within the imPerium
 
 The Imperium covers much of the known galaxy, with borders stretching many thousands of light-years across, containing millions of worlds spread across the darkness of space. It struggles for survival against numerous alien foes as well as rebellion and subversion from within. Fighting these wars is the largest army Mankind has ever known: the Imperial Guard, also known more formerly as the Astra Militarum. Not even the Adeptus Administratum knows how many are serving at any given time, though in a single sector alone it can easily reach the billions, thousands dying each day to be replaced with thousands more. These soldiers form the thin line against a violent universe eager to scour the stars clean of all traces of humanity. When alien races and planetary uprising threaten, it is the weight of the Imperial Guard that is wielded like a mighty hammer blow intended to crush all resistance to the Emperor’s rule. Even so, engagements can last for years, decades, and longer in seemingly endless wars of attrition where generations fight and die for the promise of future victory. Service in the Astra Militarum follows many paths, some following in the traditions of their world to join famous regiments like millions before them. Others might enter via lottery, conscription, punishment, or blind chance. Each world is responsible for tithing a percentage of its population to this service, and a world that slackens in this duty often faces the fury of the Imperial Guard bringing it into compliance. Once a man becomes a soldier, he usually never sees his home world again, sent offacross the galaxy to fight wars on far-offworlds for strange peoples and foreign lords. Every Guardsman knows, though, that there is no real escape from service, and only in death is he free of this sacred duty to the Emperor. For their part, the regiments of
-
-56
 
 ### imPerial guard rules
 
@@ -1475,8 +1343,6 @@ reCommended roles Assassin, Desperado, Hierophant, Warrior
 
 the Astra Militarum combine both those dedicated and fanatical to the cause with those that serve only out of fear or penance. Thus, an Imperial Guardsman can be anything from a hero heaped with glory or a zealot ready to spend his life for unseen masters, to a self-serving coward merely trying to survive or a criminal running from his crimes, and all manners of man in between. All have their place in the Imperial Guard’s plan, sometimes serving as mere cannon fodder so that other more valuable assets might be protected. However, even the greatest of soldiers might still be squandered in the hands of a callous commander, of which the Astra Militarum has more than its fair share. The rare veterans that survive to see life beyond the Imperial Guard are hardened fighters, the product of countless wars and engagements. Often trained in a variety of the Imperium’s most deadly weapons and armoured vehicles, their skills are always in demand. Each is unique, but all share the common trait of being survivors, having come through the meat grinder that is Imperial war, and somehow survived where millions have not. This in itself is a valued ability, one that only those that have fought in the Emperor’s service can truly understand. Within some regiments, however, veterans might find little chance of advancement or survival due to incompetent or careless commanders. They inevitably die in battle, their skills, like their blood, spent in another of the Imperium’s endless conflicts to hold onto its fragile empire.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 58 -->
 
 #### imPerial guard CharaCters
@@ -1488,8 +1354,6 @@ Some Guardsmen might rise to a position of command, and learn something of the t
 #### samPle imPerial guard baCkground: hraX 33rd regimental demolitions squad
 
 Part of the vicious Hrax Bloodknives, this unit specialises in infiltration and destruction, and has breached impassable fortifications and forced tank formations to a grinding halt. As in all Hraxian forces, the unit’s lasguns are fitted with chainblades for close-quarters fighting. Accompanied with Tech-Priest Enginseers, the demolitions squads venture deep behind lines to plant explosives and mines, and the 33rd is well known for always finding enemy units to rip apart with their silenced chainblades.
-
-57 Chapter II: CharaCter CreatIon
 
 <!-- page 59 -->
 
@@ -1504,8 +1368,6 @@ ven within the Imperium, where most are born into the same position for life, th
 #### role Within the imPerium
 
 Every society has its margins, its underworld and forgotten peoples. This is the realm of the Outcast, where no true law reigns, where there is no justice other than that of the gun, where only the strong and insane prosper. On hive worlds and those with dense populations, these elements are usually criminal in nature, hiding among the ordinary citizens. On less-populated worlds or those on the fringes of the Imperium, they might simply be trying to maintain their independence from distant Imperial rule. More likely, these places are havens for crime and sedition, filled with illicit organisations and heretical cults pushed to a sector’s remote edges to escape the wrath of Imperial authorities. Though few would admit it, most worlds need Outcasts. They smuggle illegal but sought-after goods, and provide a semblance of order in abandoned and forgotten regions. Many worlds rely on them as their primary workforce, especially for those tasks unfit for even the lowest of citizens. While reviled and hated, Outcast mutants are sometimes enlisted or forced to work in toxic factories, dig radioactive ores, or till continent-spanning agri-fields on worlds with dangerous atmospheres or gravities. Outcasts also make prime recruits for the Imperial Guard, as their harsh lives make them well-suited to the rigours of combat. More commonly, authorities use them as scapegoats for the ills of a world, whether they are responsible or not. While the Ministorum would have the citizens believe that all Outcasts are deviants, renegades, and heretics, in reality many simply dare to exist outside of the Imperium’s dictates. In the eyes of most authorities, however, all who flout the Emperor’s Law are the same. In some cases, Outcasts counter threats to humanity, as xenos hunters holding back the influence of alien powers on
-
-58
 
 ### outCast rules
 
@@ -1539,8 +1401,6 @@ fringe planets, or vigilante executioners bringing a form of justice to lawless 
 
 Outcast characters are not always criminals, though most might view them as such. Many Outcasts, exiled from proper society, find themselves operating in the shadows, often among the very people who exiled them. Such is the fractured nature of Imperial powers and their goals, that the powerful find uses for Outcasts. As they are rarely connected directly to such great agencies, Outcasts can operate beyond normal rules and resolve tasks in manners their masters could never authorise. Most, though, have no masters, and many live freely to act on their own. Hated or hunted, they can do business knowing that at some time or another even the lords they have turned away from might come calling for aid.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 60 -->
 
 Many Outcasts are loners, solitary wanderers existing in the forgotten places of the galaxy. There are groups of Outcasts, though, that form and even prosper on the brutal borders of existence. Many Outcast factions are gangs that live at the bottom of the Imperial society in every sense. These can range from pirates plying merchant lanes and criminal cartels running entire habcities, to thuggish guns for hire strutting around frontier outposts and info-brokers dealing in stolen whispers. Some of these are somewhat tolerated for their useful services. Others are continually opposed, engaged in endless struggles with the forces of law and order. With sufficient wealth and power, many gangs may rise to power and influence rivalling that of highborn princelings. Other groups of Outcasts gather together for survival. Followers of forbidden religions, nomadic tech reclamators, violent seditionists, mutant gangs, xenos-worshipping infestations, and others band together against a universe that would see them dead if they lived alone. The normal routes to power denied to them, or desiring not only just power but the actual downfall of Imperial rule in their hive or planet, these factions are often very dangerous, as they can breed individuals with little concern for the Emperor’s Will. Outcasts of these groups can have access and skills useful for penetrating heresies far greater than mere criminal cartels.
@@ -1550,8 +1410,6 @@ Characters from Outcast backgrounds are in the end a breed apart from most other
 #### samPle outCast baCkground: the Pale league of Port aquila
 
 While the Greater Askellon Trade Combine has a stranglehold on commerce across the asteroids that make up the port, the Pale League operates across the belt as one of the premier smuggling operations in the region. Made up of failed merchants and sometimes even Rogue Traders who saw their fortunes fall due to catastrophic expeditions or piratical raids, it is a relatively recent formation, but is growing in power. As the League begins moving xenos relics and other forbidden treasures, it has made rivals of other Faceless Trade groups such as Desoleum’s Trade Sable.
-
-59 Chapter II: CharaCter CreatIon
 
 <!-- page 61 -->
 
@@ -1563,23 +1421,17 @@ While the Greater Askellon Trade Combine has a stranglehold on commerce across t
 
 oles illuminate an Acolyte’s essence. While a home world establishes where an Acolyte came from, and a background indicates his prior experiences, a role helps reveal who he really is underneath his clothing, armour, and cybernetics. It is an internal quality, a product of both a lifetime of training and his natural talents, and combines a great many things to help define st him and how he fits into life in the 41 Millennium. Each Acolyte has an image of himself that guides his actions, and this is a major aspect of his role. This image also guides how he views his surroundings and those around him, and most importantly how he interacts and resolves the many situations he faces. An Assassin is enraptured with death, and seeks to offer it as often as possible. When faced with recalcitrant hive functionaries, he might simply begin killing them one by one until he earns their cooperation. A Sage who relies on knowledge and research might view the same problem as requiring careful analysis to determine a more effective approach. He might instead suggest targeted bribes against one official he learns is corrupt, or blackmail against another who has a secret obscura addiction. Similarly, when a warband is on the trail of a suspected underhive cult, a Warrior could approach the problem with force and proffer violent questioning with threats of worse to come in order to gain information. A Seeker, however, might rely on stealthy surveillance and infiltration of nearby stickrat taverns in the same quest. Even within each role exists a broad range of styles, and just as each home world and background is unique, even if of the same named type, each role can offer a wide range of approaches though. A Hierophant might approach a newly discovered tribe of humanity with stern words and burning flames, or might insinuate the Imperial Creed into existing beliefs with guile and subtlety. How each Acolyte carries his role is another facet of how he serves his Inquisitor and the Emperor. Roles can come about in many ways, but while home worlds and backgrounds act externally on an Acolyte to form his previous life, roles more commonly emerge from within as mental attitudes and outlooks develop over time. Some might even crystallise in childhood, or come about from life-altering experiences. It is possible that society, lineage, home world, or an organisation might mould an Acolyte into a preordained role, or cause him to seek out certain roles for service. The Imperial Guard needs Warriors, for example, as the Hammer of the Emperor is nothing if not a brutal, violent agency devoted to crushing the foes of the Imperium. Some Guardsmen are likely of a Warrior mindset, but others might view themselves as elite killer Assassins or as Chirurgeons who are primarily healers. Someone born to a shrine world could be strongly guided to a Hierophant role, but could just as easily instead become a Warrior as a missionary for the Imperial Creed. Roles are internally developed, sometimes despite
 
-60
-
 ### Player notes: roles
 
 Deciding on a character’s role is perhaps the single most important stage of character creation for the player, for it determines what type of Acolyte he plays in DARK HERESY. Home world and background contribute a great deal to the character’s history before he became an Acolyte, but his role sets out his days to come and how he operates in the warband. Players who enjoy certain types of roleplaying experiences can use this to help guide their role selection; those who seek out mysteries to solve might favour a Seeker or a Sage role, for example. The role also helps a player determine how his character should react and progress as the adventure unfolds. These are powerful roleplay tools and a player should always remember his role and use it when deciding new courses of action. Roles are also something the players as a group should consider together, as a solid warband is one that encompasses a wide range of roles. A warband filled with Warriors might excel at physical combat, but likely suffers with the investigations needed to find heretics to fight. Developing a good mix of roles makes for a more successful warband, and also allows each player a chance to shine during an adventure. This is not to say a warband dominated by only a few roles cannot be interesting to roleplay, but the players and GM should work together to ensure the characters face adventures that fit into the type of game desired. It is common parlance in the Imperium to mention someone as coming from a feral world, or working for the Adeptus Astra Telepathica. Roles, however, do not actually exist as titles or Imperial designations; they are more a mindset or attitude that any character adopts over his lifetime and operate only within the context of the game. There is no actual “Desperado” or “Seeker” as a real occupation or st title in the 41 Millennium; there are instead Trade Sable smugglers or Hive Desoleum Bondhound Sanctionaries. No character would refer to another using his role; players should use them as aids in roleplaying, but not have their characters use them as names or titles.
 
 an Acolyte’s surroundings or duties, and could come from other sources such as mentors or family members who have personally guided him earlier in life. An Acolyte’s role might be clear on the surface: many Warriors wear heavy armour and hold their weapons proudly, a Mystic could be covered with protective runes and icons to ward offthe Ruinous Powers, and a Sage might carry reams of parchment and autoquill needles on his belt. This may be done without conscious thought; the Warrior mentioned above—who is clearly a fighter—dresses thusly as he is often fighting. His predilection for combat is the result of his often violent approach to challenges, which in turn defines his role. Other Acolytes might not reveal their roles, again either through conscious decision or otherwise. An Assassin might wear drab, unremarkable clothing to aid in his stealthy infiltration before a kill. He might wear the same simply because it is what he enjoys wearing, or because it is the
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 62 -->
 
 clothing people from his background or home world commonly wore, and his all-consuming passion for death is something only his dying victims see in his eyes. Though the Acolyte can grow and change in the course of service to his Inquisitor, even perhaps becoming an Inquisitor himself, his role does not change. He can learn new abilities, acquire new wargear, and make new connections, but this does not change how he uses them. A Desperado might grow in influence and power, guiding a xenos artefact smuggling ring as a front to track down this illicit trade, gaining him enormous status across the sector, but he still watches for new angles to work and new targets to con. A Sage can become as proficient with the bolter and chainsword as the Arbitrator in their warband, but when a new cult is discovered, still acts to ensure this new threat is fully researched and investigated before any other action is taken. Roles are an integral part of each Acolyte’s identity, and, like duty itself, only end with death. Each role presented in the following pages includes a description of the type of character it embodies along with an example of a character of this role from the Askellon Sector. Each includes the following special rules that are applied to a character with this role:
 
 Role Aptitudes: The aptitudes (see page 79) the character gains from this role during character creation. Role Talents: The talents (see page 119) that a character with this role gains at character creation. Note that the character does not need to meet the normal prerequisites for talents granted during this stage of character creation. Role Special Ability: A unique ability that a character with this role gains during character creation. Each role also includes two examples of how a player can develop his chosen role using advancements in characteristics, skills, talents, and even psychic powers to create an evocative DARK HERESY character. Each player chooses one role for his character, and decides his character’s function before and after joining the warband. The example character included with each role offers narrative origins and motivations that a player can use to help develop his own creations, and aid in deciding what kind of role best fits his planned character. After the player chooses his character’s role, the character immediately gains the appropriate role special ability.
-
-61 Chapter II: CharaCter CreatIon
 
 <!-- page 63 -->
 
@@ -1594,8 +1446,6 @@ ven in a universe saturated with blood and death, there are those which turn mur
 #### the role of the assassin
 
 Assassins are often not just masters at killing, but also at closing on their prey and striking without warning. Like the Imperium’s most deadly predators, an Assassin stalks his quarry before he attacks, choosing the precise moment to inflict the maximum amount of damage and the best chance to make the kill. These techniques are the result of his skills in stealth and infiltration, slipping past sentries or guards and finding ways into seemingly impregnable fortresses. Like murderous ghosts, they appear out of nowhere to silently take down their targets before vanishing once again. A truly masterful Assassin can kill without detection, leaving only terror, confusion, and a corpse in his wake. In this capacity, an Assassin makes an excellent scout or skirmisher, gathering information and spreading discord among his enemies, while his fellow Acolytes conduct their mission. Part of an Assassin’s abilities extend to the arts of deception and disguise. When he cannot move about unseen or comes up against a barrier which he cannot breach, he can sometimes hide in plain sight. While not a staple of the role, the finest are often adept chameleons, changing their appearance to match surroundings and mimicking their enemies to hide amongst them. Here they can become talented liars, and learn to match the speech and mannerisms of their foes to slide into their ranks unnoticed. Such methods are excellent ways of getting close to a target, passing freely through security checkpoints and other barriers before attacking an unsuspecting quarry and using the confusion to fade into the background undetected.
-
-62
 
 ### assassin sPeCial rules
 
@@ -1619,8 +1469,6 @@ Assassins are also skilled the application of precision violence, taking out spe
 
 Assassins typically view most problems as solvable through precise and exact application of deadly force, and as such mould their bodies and minds to best execute it. Most delight in such applications and eagerly seek them out, or view them as acts of devotion as part of their veneration to the Emperor. The worlds of the Imperium are home to numerous death cults, murder guilds, lifetaker orders, and other places to train in these arts of murder. Surrounded by such death and destruction, and living in the shadow of constant danger, some sects revere death as a force of nature, a vengeful god, or fickle ally. An Assassin character can hail from any one of these divergent sources, or even have learned his skills alone after long hard years selling his talents as a mercenary.
 
-Chapter II: CharaCter CreatIon
-
 <!-- page 64 -->
 
 Assassins born into a hive or as part of the factories of a forge world often favour guns and technological ways of killing. The death cults on these worlds often advocate training in advanced and exotic weaponry, such as elaborate micro-explosives and electrogarrottes. In contrast, the Assassins of a feral world rely on more primitive means. Even if they later trade a metal sword for a power blade, theirs is a talent for getting in close to cut their foes down. Living in such conditions also grants a greater understanding of the natural environment, and these Assassins may also be adept at the use of native poisons on their home world. Highborn Assassins represent another facet of death, using not only the resources to those born on developed worlds, but also exploiting the subtle ways of social conflict, and mastering the skills of moving unseen by means of disguise and deception. They can also often call upon greater resources than their more humble brethren. The noble houses of the Imperium sometimes foster such men and women so that they might retain the services of trusted killers, tied to the family through bonds of blood. Many death cults venerate Imperial saints, and Assassins from shrine worlds can view their murderous art as an essential part of religious life, reinforcing their faith to the Emperor with each kill. Assassins across the Imperium are bound in their common devotion to death and murder, their varying origins all but of little matter to the dead they leave behind.
@@ -1643,8 +1491,6 @@ Anyone can kill, but for some it is a calling. Here death is not a goal to be ac
 
 Characteristics: Intelligence, Strength, Weapon Skill Skills: Forbidden Lore (Chymistry), Medicae, Trade (Chymistry), Trade (Morticator) Talents: Assassin Strike, Blademaster, Blind Fighting, Deathdealer, Inescapable Attack, Killing Strike, Precision Killer, Unarmed Specialist, Weapon Training (Low Tech)
 
-63 Chapter II: CharaCter CreatIon
-
 <!-- page 65 -->
 
 ### Chirurgeon
@@ -1658,8 +1504,6 @@ he secrets of the flesh are closely-guarded lore within the Imperium. Just as th
 #### the role of the Chirurgeon
 
 The science of the body and the mind are shrouded in mystery within the Imperium, secrets privy to a specialised few. As an Acolyte, the Chirurgeon gains free reign to practise his arts and finds no shortage of subjects, be they for healing or for harm. Principal among the gifts of the Chirurgeon is the ability to mend broken flesh, shattered bones, and twisted minds, either replacing them with augmentations or grafts, or by means of complex surgery, before returning an Acolyte to service. Whereas a battlefield trooper or gang skin-stitcher might know the basics of lasburning to cauterise a wound or binding a bleeding limb, the Chirurgeon transcends these through devotion and skills to preserve and cure. In his hands, flesh can be made better than before. What the Chirurgeon does is often not just medicine but art, manipulating the flesh into new and superior configurations. Healers exist on all worlds, though their form and ability can vary wildly depending on societal factors and local taboos. The Biologis of the Adeptus Mechanicus contain specialised Chirurgeons entrusted with the secrets of the human form. Here they learn the mechanics of the flesh and how to emulate it with blessed technology, though some might heretically seek to better
-
-64
 
 ### Chirurgeon sPeCial rules
 
@@ -1678,8 +1522,6 @@ it where possible. The Imperial Guard perhaps has the greatest numbers through t
 #### Chirurgeon CharaCters
 
 The Adeptus Mechanicus is one source of one that has chosen the path of the Chirurgeon, plucking him from his upbringing to serve the Omnissiah and delve into the secrets of the Biologis. This is especially true should he come from a hive or forge world, working daily beside those that have taken their oaths to the Machine God. By the time a Chirurgeon comes to serve an Inquisitor, the stamp of the Machine Cult is often firmly upon him. Only the shadow of his former life remains, hidden under augmented limbs and artificial organs.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 66 -->
 
@@ -1703,8 +1545,6 @@ Despite their immense power and reputation, Inquisitors often encounter those wh
 
 Characteristics: Intelligence, Strength, Weapon Skill Skills: Athletics, Forbidden Lore (Heresy), Interrogation, Intimidate, Medicae, Scrutiny Talents: Battle Rage, Clues from the Crowds, Coordinated Interrogation, Cover-Up, Delicate Interrogation, Frenzy, Unarmed Specialist
 
-65 Chapter II: CharaCter CreatIon
-
 <!-- page 67 -->
 
 ### desPerado
@@ -1718,8 +1558,6 @@ very world has men and women that live out on its fringes or survive by their sk
 #### the role of the desPerado
 
 Desperados thrive on a level of Imperial society that is harsh and unforgiving, and where a man must survive by his wits as well as his weapons. Most Imperial citizens are born into a place or position, and even those that must suffer the hard labour of toxic factories or the mindless drudgery know that as long as they do their work, they will always have a place and a corner in which to lay their head. Not so for the Desperado, who has slipped away from the castes and classes of his birth to find some semblance of freedom on the fringes of society. This life brings with it skills and talents that can be invaluable for Acolytes, who are often forced to follow their prey into such places or investigate crimes and heresy committed in these shadowy outlands. Unconstrained by petty laws, Desperados can find a way to do most things, be it breaking into a secure building, fencing illegal goods, bribing Enforcers into dropping an investigation, or tapping into contacts and contractors which only exist for those in the know. When skirting the law of a world, as Acolytes are wont to do, these abilities can mean the difference between blundering into a crime lord’s den and being welcomed as potential clients. Beyond the relative safety of Imperial society, Desperados are also adept at survival, having had to live their lives without the help of others. On a densely populated hive world, this can mean knowing how to find the purest water or the tastiest kinds of fungus, or which areas of the underhive are unstable and so must be avoided. On a wilder frontier world, a Desperado quickly
-
-66
 
 ### desPerado sPeCial rules
 
@@ -1738,8 +1576,6 @@ becomes schooled in which towns offer a welcome and which shoot first and then a
 #### desPerado CharaCters
 
 The Imperium is plagued with criminals at every level of its society, from Highborn crooks using legal authorities to crush their foes for a profit, to baseborn scum knifing each other over a handful of meagre belongings. Desperados drift through these worlds surviving as best they can, turning adversity and ill fortune into opportunity and wealth. On developed worlds in the Imperium a Desperado lives in the shadows of society, among the gangs and street thugs, making coin where he can. He is not a man to be crossed, as likely to gun someone down as show his hand in friendship, turned bitter by long years of betrayal and the worst that humanity has to offer. These Desperados from hive, forge, and shrine worlds are familiar with living among the press of humanity and know human nature all too well, becoming skilled at turning it to their advantage. Those that excel can rise high, skipping along social strata through guile and force, using a charming tongue and smoking laspistols every step of the way.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 68 -->
 
@@ -1763,8 +1599,6 @@ Some people have the ability to survive and thrive in any strata of society. Tha
 
 Characteristics: Agility, Fellowship, Perception Skills: Awareness, Charm, Deceive, Inquiry, Scholastic Lore (Underworld), Sleight of Hand, Stealth Talents: Catfall, Clues from the Crowds, Constant Vigilance, Contact Network, Cover-Up, Face in a Crowd, Keen Intuition, Leap Up
 
-67 Chapter II: CharaCter CreatIon
-
 <!-- page 69 -->
 
 ### hieroPhant
@@ -1778,8 +1612,6 @@ he Cult of the Emperor exists throughout the Imperium. The glory of the master o
 #### the role of the hieroPhant
 
 Faith in the Emperor binds the Imperium together and gives it the purpose to move forward against corruption and the reckless aggression of xenos empires. A Hierophant embodies this faith and brings it to his service as an Acolyte. The Emperor is worshipped in endless aspects across the galaxy, and a hierophant might follow any one of the many branches of the Imperial Creed. More than mere words and deeds, the Imperial Creed is a living, breathing thing with the power to inspire and fortify the human soul, as well as protect it from the horrors of the universe. It is the duty of the Hierophant to look after the souls of those around him, to keep them pure and shield them from the corruption of the Warp or the insidious lies of alien emissaries. They are often the only means of thwarting the fear and insanity that lie in wait for Acolytes among the uncaring stars. Against foes whose very existence is unconscionable to the human mind, only faith keeps them alive and gives them the endurance to continue in their sacred duty to the Emperor. To this end, a Hierophant is a beacon of light to those he fights alongside, and his is the word of the Emperor, which exists to give all men grace in their darkest hour. Much like the talents of a psyker or a Tech-Priest, there are foes to which the Hierophant is ideally suited: namely, those that use the Warp as a weapon, or creatures that wither in the Emperor’s burning light. A Hierophant is a weapon of the Emperor in this way, and anathema to all things from the great beyond. His conviction can sear the flesh of Daemon spawn, close rifts between the worlds, and cast down the witch, along with
-
-68
 
 ### hieroPhant sPeCial rules
 
@@ -1798,8 +1630,6 @@ other equally glorious miracles. It is also an ample shield against the fear sow
 #### hieroPhant CharaCters
 
 The worship of the Emperor comes in many forms, and each world reveres His might in a different way. Hierophants represent this diversity across the Imperium, from the primitive holy men of a feral world to the complex priesthoods of a prominent shrine world. As messengers of the word of the Emperor, a Hierophant exists to spread his faith. Provided it is the Emperor and the Imperial Creed that motivates his teachings, the Ministorum is not concerned overly with the presence of local beliefs. Thus, a Hierophant character can have his own complex interpretation of the Imperial Creed, woven into the ancient tenets of his world,
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 70 -->
 
@@ -1823,8 +1653,6 @@ At all turns, mankind risks being plunged into darkness by the alien, the hereti
 
 Characteristics: Fellowship, Strength, Willpower Skills: Command, Intimidate, Linguistics, Scholastic Lore (Imperial Creed), Scrutiny Talents: Battle Rage, Combat Master, Devastating Assault, Frenzy, Halo of Command, Hatred (Heretics), Inescapable Attack, Peer (Adeptus Ministorum), Resistance (Fear, Heat), Thunder Charge, Weapon Training (Flame)
 
-69 Chapter II: CharaCter CreatIon
-
 <!-- page 71 -->
 
 ## mystiC
@@ -1838,8 +1666,6 @@ illennia of human evolution have given rise to whole generations of psykers with
 #### the role of the mystiC
 
 Psykers are a constant within the Imperium, used to communicate across the Warp, fight wars, and probe the minds of its citizens. Mystics understand the nature of these psychic powers better than most, having powers themselves or some other rare insight into the nature of the Warp. Many Inquisitors are psykers themselves or employ them as Acolytes, using their powers to shift though minds in search of information. A Mystic understands that the galaxy is simply not a collection of stars and planets, but rather a skin over another realm of mental energy in which the souls of men burn like the flames of guttering candles. Those that understand such things can learn to see these energies, and eventually manipulate them, until reality becomes a fluid and changeable quantity no more of an obstacle than a dense fog. The aid and support a Mystic can provide is often limited only by his own strength to manipulate the Immaterium. Unfortunately, with such power always comes a price, and Mystics may be as much the victim of their own forbidden knowledge and eldritch power as they are masters of it. In a heartbeat, a Mystic can lose control and become an open portal between reality and the Warp, releasing unfettered energies, rampaging Daemons, or
-
-70
 
 ### mystiC sPeCial rules
 
@@ -1858,8 +1684,6 @@ worse. At best, this manifests as psychic phenomena with ghostly voices, breakin
 #### mystiC CharaCters
 
 The psyker gift is indiscriminate, and a man or woman is often just as likely to develop psychic powers no matter where in the Imperium they reside. Some view it as a mutation, and thus posit that areas with higher mutation rates also lead to greater numbers of those touched by the Warp. In reality it strikes more according to fate or the unfathomable whims of powers beyond the ken of Mankind. Mystics are treated differently depending on the nature
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 72 -->
 
@@ -1883,8 +1707,6 @@ To wield the forces of the Warp is to invite disaster. Yet, there are those who 
 
 Characteristics: Agility, Toughness, Willpower Skills: Awareness, Dodge, Medicae, Psyniscience Talents: Constant Vigilance, Die Hard, Favoured by the Warp, Resistance (Psychic Powers), Strong Minded, Warp Lock Psychic Powers: Endurance, Invigourate, Telekine Dome, Telekine Shield
 
-71 Chapter II: CharaCter CreatIon
-
 <!-- page 73 -->
 
 ### sage
@@ -1898,8 +1720,6 @@ uch is the unimaginable depth of information the Imperium deals with that only A
 #### the role of the sage
 
 Knowledge is power, and a Sage is a repository of much of the Imperium’s knowledge, having spent his life sifting through reams of data and tracing the patterns that link the great organisations and sectors of the Imperium together. While the Hierophant concerns himself with the teachings of the Imperial Creed, and the Mystic looks into the beyond for answers, the Sage knows that truth already exists, one just needs to know where to look for it. There are few Acolytes with minds as keen as that of the Sage, able to process such huge amounts of information and weed out the gems of fact from the torrents of lies. A Sage knows not just how to read and comprehend endless streams of information, but where they came from and where they lead. The result of these talents is sometimes the ability to use logic to unlock enigmas that seemingly have no answers, making leaps of reason to come to new conclusions, whether it is deciphering an alien tongue, or determining an opposing organisation’s next move. To a Sage, everything is a puzzle, a code to be deciphered and defeated piece by piece. He thrives on data, and sees patterns where others only see chaos. A Sage becomes a store of information and a font of knowledge, using his craftiness and intelligence to guide the blunt instruments of those more focused toward combat. Even in open conflict, he can be found directing fire and identifying weaknesses in his enemies, proving that a modicum of knowledge applied at the right time can have devastating consequences. His own battlefield is in dealing with the Administratum, planetary
-
-72
 
 ### sage sPeCial rules
 
@@ -1918,8 +1738,6 @@ governments, and local authorities. Where others become lost or confounded with 
 #### sage CharaCters
 
 Information is everywhere, writ across the many worlds of the Imperium in the movements and structures of its societies and the staggering data stores of the Adeptus Administratum. Sage characters can draw upon this information, whether they are members of the Administratum or another of the Imperium’s great organisations. Sages of the Adeptus Mechanicus on hive and forge worlds are constantly linked to the ebb and flow of figures that crosses their world, gigatonnes of parchment, or even purely
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 74 -->
 
@@ -1943,8 +1761,6 @@ Knowledge is not enough—it must be protected and kept secure, for exposed know
 
 Characteristics: Agility, Intelligence, Perception Skills: Logic, Scholastic Lore (Cryptology), Security, Stealth, Trade (Cryptographer) Talents: Bastion of Iron Will, Contact Network, Cover Up, Face in a Crowd, Resistance (Psychic Powers), Strong Minded
 
-73 Chapter II: CharaCter CreatIon
-
 <!-- page 75 -->
 
 ### seeker
@@ -1958,8 +1774,6 @@ n Acolyte that treads the path of the Seeker is driven by the hunt, relentless i
 #### the role of the seeker
 
 For an Inquisitor to eliminate Mankind’s enemies, he must first find them. A Seeker has a talent for the chase, which give him an edge in these investigations. He can root out the truth behind a secret or uncover the hidden nature of things with skill. A seasoned hunter, he is adept at gauging the strengths and weaknesses of his prey, learning how they think, how they operate, and how best to run them to ground. In all manner of environments, from the spires of a crumbling hive city to an ancient orbital installation, there are few places, if any, his quarry can hide. It is in the nature of the Seeker to adapt and evolve to counter the obstacles in his path, and in this function he makes an excellent guide and scout, sensing the best means of crossing hazardous terrain or finding what the Acolytes seek in an alien environment. Often the Seeker will lead his warband through these darkened places, the lives of his peers resting on his instincts and sense of his surroundings. The Seeker is always aware of his surroundings. He is often the first to find foes and foil ambushes, spotting danger where others see only their mundane surroundings, or making an intuitive leap about the nature of his prey and anticipating an attack. In the wild, this translates into the role of hunter, tracker, and guide, while in urban sprawls the Seeker becomes a detective, investigator, and questor. As the Inquisition deals with investigating possible threats and tracking down wanted enemies, a Seeker’s thirst for the hunt and his knack for uncovering the truth makes him a valued part in any Inquisitor’s work. Many an Inquisitor has grown in influence and power due to the efforts of his Seeker.
-
-74
 
 ### seeker sPeCial rules
 
@@ -1978,8 +1792,6 @@ It is this driving force that can be as much a boon as a curse for a Seeker, and
 #### seeker CharaCters
 
 Where there are criminals, there are those tasked with catching them and bringing them to justice. Whether a Seeker is a hive world hab-block Enforcer or the head huntsman on a feral world, he forms a key part of Imperial society. Highborn Seekers, though some in their social class might frown on their activities, can work their way into positions of power, where they can best use their talents and indulge in their obsessions. As overseers and overlords of hive levels or even entire worlds, they can direct the Enforcers under their command to root out enemies and maintain desired order. More baseborn Seekers on these developed planets take a more frontline position and walk the habways or conduct
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 76 -->
 
@@ -2003,8 +1815,6 @@ Were he not in a warband, this character would likely be wielding his uncanny in
 
 Characteristics: Fellowship, Intelligence, Perception Skills: Awareness, Charm, Deceive, Inquiry, Linguistics (High Gothic), Scrutiny Talents: Clues from the Crowd, Cover-Up, Contact Network, Face in a Crowd, Flash of Insight, Infused Knowledge, Jaded, Keen Intuition, Resistance (Psychic Powers)
 
-75 Chapter II: CharaCter CreatIon
-
 <!-- page 77 -->
 
 ### Warrior
@@ -2018,8 +1828,6 @@ st he one constant of life in the 41 Millennium is war. Ravenous xenos and hosti
 #### the role of the Warrior
 
 An Inquisitor is always in need of strong-arms and soldiers to enforce his judgements or protect his person, and any that offers up his gun in service never wants for work. A Warrior is the hard edge of any combat encounter, using his skill and expertise to put down his enemies in a hail of fire. A good Warrior also understands warfare and can direct others in battle, acting as a commander and providing tactical leadership. When hard calls must be made, the kinds that cost lives, it is the Warrior who can step up and make them. In this capacity, an Inquisitor might defer to his Warrior when dealing with these kinds of violent situations, trusting years of experience to deal with nuances of small unit tactics or battlefield dominance. A Warrior is often a talented pilot, gunner, and driver, having trained with the Imperium’s most deadly weapons and most powerful machines. Whether it is sub-orbital craft, hover-vehicles, or walkers, it is likely a Warrior knows how it functions and how best to push its limits. Even when driving an unfamiliar vehicle, he can probably find his way around, the same sharpened reflexes and natural assurance he uses in combat making him skilled behind the controls of all manner of machines. A veteran from the Imperial Guard especially might be able to operate many heavy weapons, drive battle tanks, or fire self-propelled artillery pieces. A hive ganger may be able to drive or modify industrial vehicles, and usually has experience with many small and improvised weapons
-
-76
 
 ### Warrior sPeCial rules
 
@@ -2038,8 +1846,6 @@ as well as homemade explosives. A fighter on a feral world might only have acces
 #### Warrior CharaCters
 
 Each world of the Imperium has its own unique kinds of conflict, from personal duels and gang skirmishes in otherwise-civilised planets to huge battles between massive armies. A Warrior is shaped as much by the environment in which he fights as by any personal talents or traits he possesses. When a Warrior joins an illustrious organisation like the Imperial Guard or the Adeptus Arbites, he brings with him these specialised skills. These colour his fighting styles and dictate much of his personal combat doctrine, staying with him no matter what additional training he later receives. Feral worlders learn to fight on brutal and primitive worlds as savage tribesmen or nomadic marauders. Favouring melee weapons above all others for reliability and sometimes issues of honour, they respect physical strength and endurance in place of
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 78 -->
 
@@ -2063,8 +1869,6 @@ Virtually anything can be used as a weapon. In this character’s eyes, those wh
 
 Characteristics: Weapon Skill, Ballistic Skill, Intelligence Skills: Dodge, Operate (Surface), Tech-Use, Trade (Armourer, Technomat) Talents: Armour-Monger, Double-Team, Mighty Shot, Nowhere to Hide, Quick Draw, Technical Knock, Weapon- Tech, Weapon Training (Pick One Ranged)
 
-77 Chapter II: CharaCter CreatIon
-
 <!-- page 79 -->
 
 ## stage 4: sPend eXPerienCe Points, equiP aColyte
@@ -2075,13 +1879,9 @@ Characteristics: Weapon Skill, Ballistic Skill, Intelligence Skills: Dodge, Oper
 
 character’s characteristics, home world, background, and role define the core of who that character is, but do not exemplify the unique abilities and proficiencies of the various people who are called to serve the Inquisition. To reflect everything a character has and will learn across his career, each Player Character earns experience points (xp) periodically throughout the game. He can use these to increase his characteristics and skills, purchase new talents, and gain access to character-altering elite advances.
 
-78
-
 When a character earns experience points, they are added to his total. The player can spend them at any point the GM allows, or he can save them to be used at a later time. starting eXPerienCe
 
 Each Player Character starts with 1,000 experience points to spend at character creation. This experience represents everything the Acolyte has learned in his life before service to his Inquisitor, on top of what is granted from his other character creation options. If all players concur, this value can be adjusted upwards for more advanced play with higher-powered Acolytes, or lowered to represent less skilled Acolytes perhaps newly recruited by a novice Inquisitor.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 80 -->
 
@@ -2133,8 +1933,6 @@ Staying alive in the inhospitable environments across the Imperium can be as dif
 
 Social situations can be just as deadly as any fire-fight to those unfamiliar or unskilled with verbal combat. Those with this aptitude easily learn how to best use honeyed words or harsh intimidation to get their way with self-important priests, well-connected Rogue Traders, and others requiring more subtle means of persuasion.
 
-79 Chapter II: CharaCter CreatIon
-
 <!-- page 81 -->
 
 ### Table 2–2: Characteristic Advances
@@ -2164,10 +1962,6 @@ Two 100 xp 200 xp 300 xp 400 xp
 One 200 xp 400 xp 600 xp 800 xp
 
 Zero 300 xp 600 xp 900 xp 1,200 xp
-
-80
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 82 -->
 
@@ -2202,8 +1996,6 @@ Each character starts with certain items based on his background, but can also s
 #### MATCHING APTITUDES TIER ONE TIER TWO TIER THREE
 
 Two 200 xp 300 xp 400 xp One 300 xp 450 xp 600 xp Zero 600 xp 900 xp 1,200 xp
-
-81 Chapter II: CharaCter CreatIon
 
 <!-- page 83 -->
 
@@ -2265,10 +2057,6 @@ D100 ROLL PRIMITIVE LOW GOTHIC HIGH GOTHIC ARCHAIC INFORMAL
 
 100 Roll on Table 2–8: Female Names
 
-82
-
-Chapter II: CharaCter CreatIon
-
 <!-- page 84 -->
 
 be uncomfortable in crowds, but an Outcast might welcome them as new sources of income. These are only suggestions, however, as there is no such thing as a typical character in DARK HERESY. There are commonalities within home worlds, backgrounds, and roles, and players should look to them to guide character creation, but fashioning Acolytes with their own unique details can be very rewarding and make for warbands that stand apart. The Fantasy Flight Games website (www.fantasyflightgames. com) has additional support for players who prefer chance to guide their character’s personalisation, with tables providing appearance details such as build and age, odd physical aspects, personality quirks, mementos from home worlds and backgrounds, and other features. Players can use results from these tables, or simply select things from them to assist in bringing their character to life. name
@@ -2327,8 +2115,6 @@ D100 ROLL PRIMITIVE LOW GOTHIC HIGH GOTHIC ARCHAIC INFORMAL
 
 100 Roll on Table 2–7: Male Names
 
-83 Chapter II: CharaCter CreatIon
-
 <!-- page 85 -->
 
 ### tWist of destiny
@@ -2380,10 +2166,6 @@ Increase this character's Fellowship or Strength characteristic by 3. Reduce his
 A mind without purpose When gaining Mental Disorders (see page 287), the character may choose to gain a 39–43 wanders in dark places. new Disorder instead of increasing the severity of an existing Disorder.
 
 If a job is worth doing, it Increase this character's Toughness or Willpower characteristic by 3. Reduce his 44–49 is worth dying for. Fellowship or Strength characteristic by 3.
-
-84
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 86 -->
 
@@ -2439,8 +2221,6 @@ Do not ask why you serve. 100 Increase this character's Fate threshold by 1. Onl
 
 When this character burns Fate threshold to survive a lethal injury, roll 1d10. On a result of 10, he survives whatever grievous wound would have killed him but does not reduce his Fate threshold.
 
-85 Chapter II: CharaCter CreatIon
-
 <!-- page 87 -->
 
 Along with character creation, players should also create their warband, the grouping of their Acolytes that serves the Inquisitor. This is not strictly as necessary as character creation, but adds greater depth to games and is highly encouraged. It is possible their first adventure is the very first time they have met each other, and this is a newly-forged warband ready to burn its light onto a darkened sector. They may all be new to service to their Inquisitor, or have worked for him in the past but never with each other, and it is the first time they have gathered to fight heresy together. For new players, especially those new to the Warhammer 40,000 setting, this is a recommended approach. Alternatively, this warband may have fought for some time prior to this adventure, and all know and trust each other (or trust each other as much as any Acolyte could trust anyone). If this is the case, the players should decide how long they have been together, perhaps creating a history of past deeds, valued comrades lost in earlier missions, and other details that can bind them together. Some of the Acolytes might be new to the warband, and must prove themselves to the rest, which can make for both friction and good roleplaying. The players should also establish if their warband has a location they make home, or one where they recuperate between assignments. This might be a remote settlement outside a hive city, a familiar
@@ -2455,8 +2235,6 @@ haracters in DARK HERESY are not static: they change and grow over the course of
 
 Elite advances represent large, defining aspects of a character that separate him from his peers. Each elite advance is unique, and can represent various elements of a character’s persona. An elite advance could be an aspect of a character that has been a part of him his entire life, or an ability that emerged due to some sort of
 
-86
-
 ### establishing the Warband and inquisitor
 
 set of habs on a nondescript world, or even their Inquisitor’s own voidship that also serves as their transportation. They may have no such luxuries, living only from mission to mission, knowing the only rest comes with death. Unless one (or more) of the players is an Inquisitor, they should also create their Inquisitor, who functions as the GM’s character. It is possible the GM already has an Inquisitor in mind, complete with personality, methods of contact, and expectations for the warband. If not, such decisions can be made as a group, or the GM can solicit details to aid in this creation. Unless the players are all experienced and agree to it, efforts should be made to match the characters to their newlycrafted Inquisitor to create a smooth gaming experience. Depending on player experience, an Inquisitor with his own unique personality and quirks can greatly enliven play. He might be overly haughty, contacting the Acolytes via dead drops and refusing any actual contact with his minions. He might be secretive, never offering reasons or explanations for his directives, or he may be trusting and gregarious to the point of suspicion as to his actual motives. He might even be forcing them into service, holding deadly blackmail or other threats to coerce their actions, and hoping once they see the real threats that exist they develop true loyalty. With work, the Inquisitor can become more than another NPC and become a full part of the group dynamic.
@@ -2466,8 +2244,6 @@ external stimuli. It could be a special rank bestowed due to great deeds, or one
 #### narrative
 
 The largest component to an elite advance is the effect it has on the nature of a character. An elite advance represents a significant difference that makes him unique from his peers. This could be anything from being promoted to the vaunted rank of Inquisitor, to gaining the power to channel the twisted energies of the Warp. Each elite advance description offers information on its narrative component, and guidance on how the specific advance affects the character. In the end, however, it is up to the player to properly integrate the thematic components of the elite advance into his character concept. Just as each player decides the details of the different choices he makes during character creation, he also chooses how his character changes as he acquires elite advances.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 88 -->
 
@@ -2495,8 +2271,6 @@ Some character creation options grant characters elite advances for “free.” 
 
 There are three elite advances that characters in DARK HERESY most commonly seek out, but also fear: Inquisitor, Psyker, and Untouchable. To become an Inquisitor might be the ultimate path for an Acolyte, but to actually serve in the Inquisition is to shoulder a burden no mortal should endure. Psykers wield terrible powers, but their connection to the Immaterium makes them forever a target of the Ruinous Powers, and suspect to even their closest allies. The soulless Untouchables are puissant weapons against the horrors of the Warp, but they are anathema to normal humans and evoke indefinably unpleasant reactions wherever they go. To take a character along any of these paths can bring greater attention from the Imperium and its enemies alike, and is sure to take his adventures into areas undreamed of when he first started his service to the Emperor.
 
-87 Chapter II: CharaCter CreatIon
-
 <!-- page 89 -->
 
 ### inquisitor
@@ -2514,8 +2288,6 @@ The following talents are available only to characters with the Inquisitor elite
 #### ComPlete Control
 
 The Inquisitor uses his experience in the subtle dance of politics, manoeuvring through social strata and working contacts established across the sector to alter the awareness others have of a group, the better to aid in his goals. Tier: 2 Prerequisite: Perception 45 Aptitudes: Intelligence, Social Effect: The character may spend a Fate point to increase or decrease his warband’s Subtlety value by 1d10 + his Willpower bonus at any time.
-
-88
 
 ### inquisitor sPeCial rules
 
@@ -2544,8 +2316,6 @@ Knowing that failure means a horrible end for Mankind, Inquisitors strive with u
 #### insPired intuition
 
 Having investigated all manner of heresies through the long years, the Inquisitor can gain insight into what might seem insolvable occurrences. Connections others might not consider suddenly leap to the fore, and heresies are laid bare.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 90 -->
 
@@ -2577,8 +2347,6 @@ An Inquisitor is privy to terrible truths, and has been witness to things that w
 
 Perhaps the single most defining mark of an Inquisitor is his strength of will. Often it seems he can bend probabilities or shrug offlethal blows through sheer concentration, without the aid of arcane powers or ancient devices. For those who cannot accept defeat, surely anything is possible. Tier: 3 Prerequisites: Fated, Intelligence 50, Perception 50, Willpower 55 Aptitudes: Knowledge, Willpower Effect: Before rolling the d100 when making a test, the character may spend one Fate point to count as having rolled a result of 01 on that roll.
 
-89 Chapter II: CharaCter CreatIon
-
 <!-- page 91 -->
 
 ### Psyker
@@ -2588,8 +2356,6 @@ Psykers are humans able to access the terrible energies of the Warp and wield po
 #### beComing a Psyker
 
 Some psykers are born amidst clouds of eldritch energies, their inhuman pedigree apparent to all. Others might not manifest their powers until many years later when impossible stress triggers their mutation. Every world in the Imperium must scour its peoples for any sign of psychic activity as part of their tithes—with the Adeptus Arbites stationed there keeping careful watch for compliance—but what each world considers a sign greatly varies. Some might test for corpus buoyancy or resistance to flame, or list tales of odd occurrences in their vicinity, or any one of endless indications the world holds as certainty for psychic taint. That many die from these tests is of little concern, for a world might burn if they are lax in searching. Learning of their own psychic abilities is enough to drive many mad, and without mental defences others quickly fall prey to the Ruinous Powers. Those who survive their sanctioning on Terra might gain protection and stability through a variety of means. Their training serves to strengthen their will, and many are also fitted with limiters or undergo psycho-surgery to help them control their abilities, lest a stray glance ignite a room or odd smell invoke a telekinetic storm. It does not make for an easy life, however, and no matter how or when it came about, a newlyemerged psyker has a lifetime of constant scrutiny and horrific threats ahead of him.
-
-90
 
 ### Psyker sPeCial rules
 
@@ -2610,8 +2376,6 @@ The Psyker elite advance has the following rules:
 #### unloCked advanCes
 
 The character can now purchase psychic powers by spending experience points; see Chapter VI: Psychic Powers for full rules on purchasing and using psychic powers. A character with the Psyker elite advance can also purchase psy rating advances to increase his psy rating. When a character purchases an advance in his psy rating, he increases his psy rating by 1. To do this, the character spends an amount of experience equal to 200 multiplied by his new psy rating value. For example, to increase a character’s psy rating from 2 to 3 would cost 600 xp (3 x 200).
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 92 -->
 
@@ -2649,8 +2413,6 @@ The Untouchable elite advance has the following rules:
 
 An Untouchable character gains access to a special set of talents. These talents available only to an Untouchable character, and are purchased with experience in the same way as regular talents are purchased.
 
-91 Chapter II: CharaCter CreatIon
-
 <!-- page 93 -->
 
 #### untouChable talents
@@ -2673,8 +2435,6 @@ Untouchables of greater power present a stronger aversion to the Immaterium, enc
 
 Psykers rightly fear an Untouchable, for their vaunted powers can fade away against the spiritual abyss that he reflects in the Warp. Even the mightiest arcane blasts can dissipate when they strike a soulless one. Tier: 2 Prerequisite: Willpower 40 Aptitudes: Defence, Willpower Effect: The character gains the Deny the Witch talent. He also gains a +20 bonus when making Evasion tests against psychic attacks and when making Opposed tests to resist psychic powers. This talent stacks with Resistance (Psychic Powers) and can be purchased multiple times; each time a character purchases it, increase the bonus it grants by +5.
 
-92
-
 #### soulless aura
 
 Many feel the Untouchable’s unnatural essence as a subconscious irritation. Those unused to this often find their emotional stability irritated to distraction from his mere presence. Tier: 1 Prerequisite: Willpower 30 Aptitudes: Finesse, Willpower Effect: Enemy characters within WPB metres of the Untouchable suffer a –10 penalty to all Charm and Deceive tests.
@@ -2690,8 +2450,6 @@ The abyss where the Untouchable’s soul should be is unrelenting in its psychic
 #### WarP disruPtion
 
 Often a Psyker can sense that an Untouchable is lurking nearby simply through the lessening of his own Warp-based powers. Feeling his psychic abilities drain away, he knows his own death is perhaps close as well. Tier: 2 Prerequisite: Willpower 45 Aptitudes: Perception, Willpower Effect: All characters with a psy rating within WPB metres of the character reduce their base psy rating by 1 while they remain within range. Characters reduced to a psy rating of 0 cannot use any psychic powers.
-
-Chapter II: CharaCter CreatIon
 
 <!-- page 94 -->
 
@@ -3147,15 +2905,11 @@ Acolyte’s Fatigue threshold and current Fatigue level (see Chapter VII)
 
 If the Acolyte is a psyker, list the powers and psy rating here (see Chapter VI)
 
-93 Chapter II: CharaCter CreatIon
-
 <!-- page 95 -->
 
 ## Chapter III: Skills S
 
 kills are the basis for an Acolyte’s capabilities and the ways in which he can interact with the Warhammer 40,000 universe. They form an integral part of all characters in measuring their ability and competence at tasks, and allowing them unique options during game play. More often than not, when the Game Master asks a player to complete a task or overcome a challenge, the player’s character will need to pass a skill test to determine the outcome. Skills indicate abilities that an Acolyte has learned either through his education or through the more practical applications that are part of service to the Inquisition. Characters in DARK HERESY automatically begin the game with a number of skills as part of their origin. Players can select additional skills during the latter stages of character creation when they spend experience. Over the course of their careers, characters are certain to hone those skills and improve upon them through selecting skill advances with earned experience. These elements represent the accumulation of knowledge and expertise. For some characters, the skills they possess at the beginning of their careers are a strong indication of those they may use throughout their lives. In other instances, an Acolyte’s path might diverge from his origin as he explores new fields of expertise. Characters can be effective pursuing either path, but both are dependent upon players identifying the most opportune ways and times to exploit the skills that their characters have developed.
-
-94
 
 The blood of marTyrs is The seed of The imperium.
 
@@ -3197,8 +2951,6 @@ Skills with this descriptor are used in the heat of battle. They are often made 
 
 Skills with the Crafting descriptor allow Acolytes to fashion things from parts or raw materials. These can vary from exotic drugs and custom weapons to disturbing works of art and fiendish traps. The GM sets up an appropriate Extended test for the task, and its resolution follows the guidelines in the Crafting sidebar on page 97.
 
-95 Chapter III: SkIllS
-
 <!-- page 97 -->
 
 #### interaCtion skills
@@ -3216,8 +2968,6 @@ Most of the skills with the Investigation descriptor allow characters to collect
 #### movement skills
 
 Skills with the Movement descriptor all relate to a character’s mobility, anything from daring leaps across chasms to climbing up sheer cliffs. They involve the ability to move across, through, over, or between elements of a character’s environment. Movement skills are all adversely affected by reductions to the character’s mobility (such as crippling injuries to limbs) or environmental factors as detailed on page 229.
-
-96
 
 ### gaining skills
 
@@ -3242,8 +2992,6 @@ Use the skill without the –20 1 (Known) penalty for being untrained
 † 4 (Veteran) +30 on all tests with this skill
 
 †Characters only use the highest bonus
-
-Chapter III: SkIllS
 
 <!-- page 98 -->
 
@@ -3291,8 +3039,6 @@ expend any resources acquiring them. As a general rule, when creating items usin
 
 Creating an item takes time and is always an Extended test set by the GM. The length of the test and the time it takes depends on the complexity of the item. While both these factors are up to the GM, he can use Table 3–2: Crafting Items as a guideline. The Game Master can also modify Crafting tests depending on factors such as the presence of assistants, the workshop or lab available, the levels of funding or materials available, and the quality of each.
 
-97 Chapter III: SkIllS
-
 <!-- page 99 -->
 
 ## skill desCriPtions
@@ -3321,8 +3067,6 @@ In combat, a character capable of acrobatics can more easily avoid foes or retre
 
 A well-trained acrobat excels at jumping, leaping, and lessening the effect of falls by folding his body as he hits the ground. When jumping or leaping (see page 222), a character may use the Acrobatics skill in the place of Agility and Strength tests. When determining Falling damage, a character can make an Acrobatics skill test to reduce the effective distance fallen by a number of metres equal to his Agility bonus.
 
-98
-
 or cartwheel away from foes, twisting his body out of reach of his enemy or slipping past foes in a blur of motion. Often, characters develop a knack for Acrobatics as part of their training in another field. A courier or thief might learn these knacks as part of travel through densely populated areas. Gladiators, survivalists, and dancers need to be able to perform acrobatic motions as part of their daily routines. Even a Tech- Adept accustomed to working in particularly confined quarters devotes his daily flesh-exhortations to improving flexibility, so that he might more effectively work within narrow ductwork. The GM can call on a player to use the Acrobatics skill when: • He must keep his balance or avoid falling in unstable ground. • He wishes to jump down from a height and land well. • He wants to move over or around a foe or obstacle in his path without breaking his stride.
 
 ACROBATICS EXAMPLE MODIFIERS
@@ -3340,8 +3084,6 @@ Trained athletes are extremely fit and can push themselves far beyond the abilit
 #### heft
 
 Athletes are also known for their strength and can lift great weights for short periods of time. As a Free Action, a character can make a Challenging (+0) Athletics skill test to increase his carrying capability for a single encounter. For every degree of success the character achieves, his Strength is increased by 10 for the purposes of how much weight he can carry, lift, or drag (see page 248), to a maximum modified Strength of 100. Hefting can only be attempted once, and if the character fails the test, he cannot try again until the next encounter.
-
-Chapter III: SkIllS
 
 <!-- page 100 -->
 
@@ -3417,8 +3159,6 @@ ATHLETICS EXAMPLE MODIFIERS
 
 +30: Climbing a ladder in a hurry or staying afloat in very calm water. +20: Climbing across a gantry or swimming in calm water. +10: Climbing a hive or swimming with specialised aquatic gear. +0: Climbing a rough rock wall, or swimming a long distance. –10: Climbing a brick wall or swimming across a slow river. –20: Climbing a ferrocrete wall without climbing aids or swimming against a current. –30: Climbing up a slick plasteel bulkhead or swimming rough waters in a violent storm.
 
-99 Chapter III: SkIllS
-
 <!-- page 101 -->
 
 ### sPeCial use for aWareness
@@ -3433,8 +3173,6 @@ Lip reading allows an Acolyte to effectively understand a conversation even thou
 
 Aptitudes: Perception, Fieldcraft Skill Use: Free Action made in reaction to something. Awareness represents the character’s general awareness of his surroundings and the ability to notice inconsistencies that others might dismiss. It encompasses a basic alertness to any changes that might be detected by the senses, including visual cues, sounds, odours, and even air pressure. A highly-trained observer is just as capable of noticing and identifying the presence of a new factor as they are the absence of a common one. Threats to the Mankind can lurk in the shadows of any location, and often the subtlest of cues can reveal far deeper meanings. In general, Awareness is used when trying to spot items or individuals that are either hidden or not easy to notice. Scrutiny (see page 114) is used to interpret hidden emotions, motivations, or other undercurrents. So while spotting someone hidden would be Awareness, determining whether someone is lying or being deceitful would be Scrutiny. When Awareness is used against an opponent (such as to spot an ambush) it is an Opposed test (see page 24). Awareness opposes and is opposed by Stealth. The GM can call on a player to use the Awareness skill when: • He is walking into an ambush or being spied upon by a hidden foe. • He wants to search an area for clues or find a hidden item. • He is trying to eavesdrop on a conversation or there is a chance of overhearing some pertinent information.
 
-100
-
 AWARENESS EXAMPLE MODIFIERS
 
 +30: Detecting the approach of a rumbling tank or spotting a clearing containing a large heretical shrine from the air. +20: Detecting a large creature’s passage or noticing a vehicle behind a large pile of rubble. +10: Detecting a small item in the open or spying a hidden outpost. +0: Spotting someone in a tavern or searching a hab-room. –10: Detecting a well-laid ambush or searching a building for a specific datafile. –20: Finding a specific spent bolt round on a battlefield, or picking a heretic out of a crowded hive gathering. –30: Noticing an assassin in a darkened room or searching through planetary-wide records for a small voidship’s manifest.
@@ -3446,8 +3184,6 @@ Aptitudes: Fellowship, Social Skill Use: 1 minute. Charm is a measure of a chara
 CHARM EXAMPLE MODIFIERS
 
 +30: Subject is already very friendly or loyal, or the character is obviously harmless. +20: Subject is friendly or the character adds incentive such as a bribe. +10: Subject is naturally talkative or the character is of a favoured gender or social class. +0: Subject is ambivalent to the character, or has no prior reason to do what the character suggests. –10: Subject does not want to be bothered or the character is clearly being rude or aggressive. –20: Subject is suspicious of the character or the character is heavily and visibly armed. –30: Subject is actively hostile or the character has previously wronged the subject.
-
-Chapter III: SkIllS
 
 <!-- page 102 -->
 
@@ -3473,8 +3209,6 @@ COMMAND EXAMPLE MODIFIERS
 
 +30: Allies have high morale or commands are very simple to follow. +20: Followers are performing well-known tasks or the commands issued to them can be accomplished quickly. +10: Allies outnumber their foes or commands are familiar. +0: Commands are complex or the followers have never worked with the character issuing the commands before. –10: Allies are outnumbered by their enemies, or the enemies are markedly powerful. –20: Followers are performing unfamiliar tasks, or the commands issued to them need to be interpreted. –30: Allies have very low morale, are suffering many casualties, or the commands given to them are very complex or hazardous.
 
-101 Chapter III: SkIllS
-
 <!-- page 103 -->
 
 ### sPeCial use for CommerCe
@@ -3493,13 +3227,9 @@ COMMERCE EXAMPLE MODIFIERS
 
 +30: Dealing with a highly-trusted trading partner. +20: Dealing with a trusted market vendor. +10: Dealing with a familiar and friendly merchant or one who owes the character a favour. +0: Dealing with an unknown individual. –10: Dealing with an trader who is suspicious of the character. –20: Dealing with a merchant from a non-Imperial culture. –30: Dealing with an openly hostile trader.
 
-102
-
 ### Common lore (intelligenCe)
 
 Aptitudes: Intelligence, General Skill Use: Free Action. All Common Lore skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. Such information is deeper than mere knowledge of the subject’s existence, and more reflects a degree of familiarity that indicates a measure of dedicated interest in the area. This skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike some other skills, Common Lore has multiple Specialisations (see page 95 for more information on how Specialisations work). The Specialisations for this skill are as follows: Adepta Sororitas: Knowledge of the women of the Adepta Sororitas and their spiritual culture, as well as their highly specialised equipment. Adeptus Arbites: Knowledge of its various arms and sub-sects, including details of rank structure, common procedures, and the basic tenets of Imperial Justice. Adeptus Astartes: Information concerning the physiologically and psychologically modified Space Marines, the Imperium’s most potent defenders. Few outside their ranks gain such knowledge, which can include the culture of a Chapter and its history, wargear, unusual physiology, and battle cants. Adeptus Astra Telepathica: Knowledge of how psykers are gathered and sanctioned, including how Astropaths are used throughout the Imperium, and the basics of astro-telepathy. Adeptus Mechanicus: A general understanding of the symbols and practices that the Cult of the Machine God commonly uses. Administratum: Broad knowledge of the labyrinthine workings, rules, traditions, and dictates of the Adeptus Administratum. Askellon Sector: Information concerning the basic layout and history of the sector, including Juno and the Grand Worlds, plus many of the Tributary Worlds. Chartist Captains: Knowledge of the merchant vessels across Askellon, which complete centuries-long circuits through series of neighbouring worlds as the primary means of Imperial commerce. Collegia Titanicus: Familiarity with those who control the Battle Titans of the Adeptus Mechanicus, some of the most potent planet-bound weapons known to the Imperium. Ecclesiarchy: Understanding of the structure of the Adeptus Ministorum and its role in the worship of the Emperor. Imperial Creed: Knowledge of the rites, practices, and personages of the Imperial Cult, the most common observances and festivals in honour of the Emperor. Imperial Guard: Basic information about the ranking system, logistics, structure, and basic tactical and strategic practices of the Imperial Guard, as well as particularly famed regiments. Imperial Navy: Basic information about the ranks, customs, uniforms, and particular traditions of the Imperial Navy, as well as famous admirals and ships. Imperium: Knowledge of the segmenta, sectors, and best-known worlds of the Imperium.
-
-Chapter III: SkIllS
 
 <!-- page 104 -->
 
@@ -3527,8 +3257,6 @@ DECEIVE EXAMPLE MODIFIERS
 
 +30: Telling a lie that is supported by what a person can see, creating a simple disguise meant to fool a stranger. +20: Telling a lie which is partially true or only very slightly false. +10: Telling a lie to someone who wants to believe it. +0: Telling a lie to someone unknown to the character or creating a complex disguise with the aid of props or kits. –10: Telling a lie to someone who is already suspicious of the character. –20: Telling a lie to someone who the character has deceived before. –30: Telling a lie that contradicts what a person can see or disguising oneself as a close friend or loved one.
 
-103 Chapter III: SkIllS
-
 <!-- page 105 -->
 
 ### dodge (agility)
@@ -3545,8 +3273,6 @@ DODGE EXAMPLE MODIFIERS
 
 Aptitudes: Intelligence, Knowledge Skill Use: Free Action. All Forbidden Lore skills represent information proscribed or hidden from the average Imperial citizen. In many cases, it is a heinous crime to even possess such data and can quickly draw Inquisitorial attention (even if the possessor himself is working for an Inquisitor). Forbidden Lore has several different Specialisations (see page 95) as listed below. These include all Common Lore (page 102) and Scholastic Lore (page 113) Specialisations, as each area also has blasphemous and dangerous knowledge beyond what is generally known, or secrets the group obsessively keeps to itself: Archaeotech: Knowledge of the great, lost tech devices of times past, and clues to their mysterious functions and purposes. Chaos Space Marines: Information concerning those Adeptus Astartes who turned traitor, as well as the paths they embrace and the equipment they use. Criminal Cartels and Smugglers: Information regarding organised groups that flout the Emperor’s Law in Askellon, such as those engaging in the Faceless Trade of proscribed artefacts.
 
-104
-
 ### sPeCial use for dodge
 
 The following is a special use for the Dodge skill:
@@ -3556,8 +3282,6 @@ The following is a special use for the Dodge skill:
 If there is cover with a number of metres equal to the character’s Agility bonus and he is not prone, he can alternatively Dive for Cover as a Reaction against a ranged attack instead of trying to Evade the attack. He makes an Ordinary (+10) Dodge test; if he succeeds, he leaps behind that cover and gains the Prone condition. He is still hit by the attack, but benefits from the additional AP granted by the cover for that attack.
 
 Daemonology: Terrible knowledge about some of the most infamous Warp entities and their twisted physical manifestations. Heresy: Wisdom concerning acts and practices deemed anathema by the Imperium, plus the most contemptible heretics of history and their infamous and deplorable acts. The Horus Heresy and the Long War: The origins and history of the 10,000 year long struggle between the forces of the Ruinous Powers and the Imperium of Man. Inquisition: Though Acolytes exist to serve an Inquisitor, knowing too much about their masters can be dangerous. Those who chose to study the history and nature of the Inquisition’s authority often are exposed to information that can forever ruin their minds. Mutants: The study of stable and unstable mutations within humanity, their cancerous influence and mutagenic development over time, and some of the studies and tomes on the topic.
-
-Chapter III: SkIllS
 
 <!-- page 106 -->
 
@@ -3583,8 +3307,6 @@ INTERROGATION EXAMPLE MODIFIERS
 
 +30: Subject has no reason to resist and actively cooperates. +20: Subject is terrified of interrogator. +10: Subject is frightened of the interrogator. +0: Subject has a good reason to resist or sees himself as the interrogator’s equal. –10: Subject feels he is the interrogator’s better. –20: Subject is confident in an impending rescue. –30: Subject would suffer far worse from answering the questions than what the interrogator threatens.
 
-105 Chapter III: SkIllS
-
 <!-- page 107 -->
 
 ### linguistiCs (intelligenCe)
@@ -3597,13 +3319,9 @@ Aptitudes: Strength, Social Skill Use: Full Action. The Imperium of Man is const
 
 +30: Opponent is obviously inferior to the character, perhaps a lowly dreg or unfortunate slave. +20: Opponent is at a disadvantage to the character, such as being outnumbered or wounded. +10: Opponent is weaker than the character (either in physical stature or social status). +0: Opponent is the physical or social equal of the character. –10: Opponent is stronger than the character (either in physical stature or social status). –20: Opponent has an obvious advantage over the character, such as better weapons or more allies. –30: Opponent is considerably more powerful than the character, such as a planetary ruler or warlord.
 
-106
-
 LINGUISTICS EXAMPLE MODIFIERS
 
 +30: Deciphering a language with the aid of a lexicon. +20: Deciphering a primitive tongue or basic code that is based on a known language. +10: Deciphering a code in Low Gothic. +0: Translating a text in High Gothic. –10: Deciphering a code in a local language. –20: Deciphering a forgotten or nearly dead language (i.e., ancient Terran) or understanding a language unknown to the character, but based on a known language. –30: Deciphering a completely alien language or understanding a language both unknown to the character and without any relationship to known languages.
-
-Chapter III: SkIllS
 
 <!-- page 108 -->
 
@@ -3618,8 +3336,6 @@ Aptitudes: Intelligence, Knowledge Skill Use: 1 minute, or longer for particular
 Imperial Codes: Both the Imperial Navy and the Imperial Guard employ a battle language which comprises mostly numbers and acronyms. Incomprehensible to those who do not know its meaning, it allows them to quickly signal for reinforcements, identify enemies, and call down fire support or artillery barrages. Low Gothic: The common tongue of the Imperium, used by the countless billions of ordinary citizens. Mercenary Cant: Many mercenary companies operate across Askellon, and each has an abbreviated, clipped battle language for orders and commands. Though there are some commonalities, each is essentially unique. Necrontyr: The ancient and mechanical tones that the arisen Necron lords use to communicate with each other and their underlings as part of their reconquest of the galaxy. Ork: More grunts and physical violence than an actual language, it is possible for humans to speak and understand this brutal tongue, though it is doubtful they would be able to survive a conversation. Techna-Lingua: The language of the Adeptus Mechanicus, this binary cant has been optimised for rapid and efficient communication of technical data and servitor commands. Tau: The language of the Tau Empire, spoken by the Tau themselves and understood by their multitude of alien subjects. Underworld: Crime lords have used ciphers for countless millennia, and their sophistication has only increased over time. Each organization, such as the Trade Sable, uses its own unique codes and glyphs to deter competition. Xenos Markings: Many aliens make extensive use of symbolism and icons. Understanding these markings allows a broad understanding of their meaning such as where a race has marked its boundaries or areas marked as “dangerous.”
 
 All characters have some inherent ability to exercise Logic, observing cause and effect and making inferences regarding likely outcomes. In many instances, a character’s ability to comprehend logical phenomena might be impeded by his belief systems, including his faith in the Imperial Creed or the Omnissiah. Characters who frequently need to identify or resolve complex situations can hone this skill through frequent use. The variables involved in any problem determine the inherent difficulty of a Logic test. If a character is provided with all of the necessary background information, a reasonably adept character should be able to successfully solve the problem. If there are too many unknown factors, the problem might only be solved after uncovering additional clues, or through prodigious luck.
-
-107 Chapter III: SkIllS
 
 <!-- page 109 -->
 
@@ -3641,8 +3357,6 @@ LOGIC EXAMPLE MODIFIERS
 
 +30: Puzzle or riddle is very basic with few possible solutions. +20: Puzzle or riddle is already partially complete. +10: Puzzle or riddle is similar to one the character has solved before. +0: A straightforward but new puzzle. –10: Puzzle or riddle is long or buried in meaningless information. –20: Puzzle or riddle is incomplete and requires the character to fill in the blanks. –30: Puzzle or riddle is of alien origin or created by a completely inhuman mind.
 
-108
-
 ### mediCae (intelligenCe)
 
 Aptitudes: Intelligence, Fieldcraft Skill Use: Full Action. Medicae represents the ability to set broken bones, heal wounds, or even perform complicated surgeries such as attaching cybernetics. The techniques involved in treatment may vary substantially based upon the character’s background. A character that learned basic survival skills on a death world might know substantially different treatment methods than one who dwelt within a forge world. Varied backgrounds often lead to changes in the expected outcomes for medical conditions and treatments. A terrible disease that is considered untreatable on a hive world might have a routinely available herbal remedy on a feral world, for example. All characters who face frequent physical trauma achieve some degree of competence in Medicae. This may simply be enough to bind their own wounds in order to avoid an easily-followed trail of blood. Those who specialise in this field may be viewed as saviours by their patients. Alternatively, some may see the healers as blasphemers who have dabbled in treatments that might only be the province of the Emperor or the Omnissiah. The Medicae skill often relies on certain tools (see Chapter V: Armoury) for more complex procedures; even a simple medi-kit can make a significant difference to the effects of this skill. The GM can call on a player to use the Medicae skill when: • He wants to apply first aid to a wounded ally. • He wishes to diagnose an affliction and work out a suitable treatment to treat a fellow member of his warband. • He is trying to perform a surgical procedure such as the careful removal of a limb or organ, or replace the same with cybernetic devices.
@@ -3650,8 +3364,6 @@ Aptitudes: Intelligence, Fieldcraft Skill Use: Full Action. Medicae represents t
 MEDICAE EXAMPLE MODIFIERS
 
 +30: Healing a critical wound in a fully-stocked Surginarium with the aid of medical servitors. +20: Healing a critical wound in well-staffed med-lab. +10: Healing a critical wound in a hab medicae station. +0: Healing a non-critical injury in the field. –10: Healing a critical wound without assistance. –20: Healing a critical wound while exposed to the elements. –30: Healing a critical wound while under fire in the midst of a combat or in a failing voidship.
-
-Chapter III: SkIllS
 
 <!-- page 110 -->
 
@@ -3675,8 +3387,6 @@ An Acolyte can also use the Medicae skill to diagnose disease and other ailments
 
 The Medicae skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A skilled chymist can create and identify such compounds, as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons, or finding antidotes to treat them. Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals might require a Medicae test to administer them to a patient or apply them to a weapon. This test is usually Challenging (+0); failure by four or more degrees may indicate that something has gone seriously wrong with the dosage or application, and the applicant suffers the adverse effects of the chemical or poison. Crafting: Medicae can be used to make all manner of drugs and poisons, from animal venom and healing unguents to complex drugs such as stimm or spook. The time, difficulty, and materials it takes to create these items are greatly dependent on their complexity, the kind of facility and equipment available, and access to formulae or assistance. See the Crafting sidebar on page 97 for the kinds of items that can be created using Medicae. Antidotes: A chymist may manufacture an antidote if he can identify the poison or toxin and has the right materials on hand. To create an antidote, the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medi-kit. He then makes an Extended test requiring a number of degrees of success set by the GM, depending on the strength of the poison; as a guideline this can be 4 for weak poisons, 7 for average poisons, and 10 for strong poisons. Creating an antidote takes 1d10 hours, and success nets 2d10 doses for that specific poison. The Game Master can modify these tests depending on the materials available (granting bonuses for facilities, equipment, and assistants).
 
-109 Chapter III: SkIllS
-
 <!-- page 111 -->
 
 ### navigate (intelligenCe)
@@ -3695,8 +3405,6 @@ NAVIGATE (SURFACE) EXAMPLE MODIFIERS
 
 Navigate (Stellar) is the ability to plot a course across real space using stars, planets, and other celestial phenomena. This ability is primarily used aboard voidships moving through star systems.
 
-110
-
 The Game Master can call on a player to use the Navigate (Stellar) skill when: • He wants to make a journey within a star system. • He finds his ship stranded in an unknown region of space. • He wishes to find the quickest route from one location within a system (such as a planet) to another location in the system.
 
 NAVIGATE (STELLAR) EXAMPLE MODIFIERS
@@ -3714,8 +3422,6 @@ NAVIGATE (WARP) EXAMPLE MODIFIERS
 ### oPerate (agility)
 
 Aptitudes: Agility, Fieldcraft Skill Use: Half Action. The Operate skill represents a character’s aptitude to control and direct all manner of vehicles and heavy equipment. Through the remarkable consistency of Standard Template Construction, the control systems used to operate dramatically different vehicles are extremely similar. In many instances, this may be due to an interaction between the vehicle’s machine spirit and the controlled systems used to direct the craft. In other cases, this is due to a simplification or approximation of controls, intended to reduce the effort required to learn to operate the vehicle.
-
-Chapter III: SkIllS
 
 <!-- page 112 -->
 
@@ -3745,8 +3451,6 @@ OPERATE (AERONAUTICA) EXAMPLE MODIFIERS
 
 These are some of the vehicles that can be piloted by Operate (Aeronautica): Flyers: Atmospheric aircraft such as Marauder bombers or Thunderbolt fighters, also including all manner of nonstandard flyers whether they are driven by propellers, balloons, mechanical wings, or some other more esoteric method. Jump Pack/Grav Chute: The use and operation of personal flight equipment such as jump pack and grav chutes—when to deploy them, how to take offand land with them, and how to fight while wearing them. Spacecraft: Small ships such as fighters or shuttles, which are often also capable of entering a planet’s atmosphere. This also includes boarding craft or man-guided attack torpedoes.
 
-111 Chapter III: SkIllS
-
 <!-- page 113 -->
 
 #### voidshiP
@@ -3767,8 +3471,6 @@ Aptitudes: Weapon skill, Defence Skill Use: Reaction. When engaged in combat, av
 
 The GM can call on a player to use the Parry skill when: • He is attacked in melee and wishes to deflect the blow.
 
-112
-
 PARRY EXAMPLE MODIFIERS
 
 +30: Character can easily detect the attack and has at least a round to avoid it. +20: Character has a large obstruction between him and the attack, such as a dense hedge or barricade. +10: Character has only partial cover between him and the attack. +0: Character is avoiding an attack in the open. Note that this is the default modifier for Parry in combat. –10: Character is on unstable ground, or shallow water. –20: Character is in waist-deep water. –30: Character is unable to see the source of the attack.
@@ -3780,8 +3482,6 @@ Aptitudes: Perception, Psyker Skill Use: Half Action. Those with the Psyniscienc
 PSYNISCIENCE EXAMPLE MODIFIERS
 
 +30: Detecting the presence of a nearby Greater Daemon. +20: Detecting the presence of a major daemonic incursion. +10: Detecting the taint of a minor daemonic incursion. +0: Detecting the presence of a nearby Warp entity. –10: Detecting a daemonic entity among a large group of psykers. –20: Detecting the taint of a Daemon several kilometres away. –30: Detecting a lesser Daemon somewhere within a hive city.
-
-Chapter III: SkIllS
 
 <!-- page 114 -->
 
@@ -3809,15 +3509,11 @@ SCHOLASTIC LORE EXAMPLE MODIFIERS
 
 +30: Studying a broad, “approved” history of the Imperium. +20: Conducting research in a well-stocked librarium. +10: Learning the local particulars of the Imperial Creed. +0: Researching a specific philosophical point. –10: Studying the background for an occult ritual. –20: Analysing a complex chymical formula. –30: Compiling a complete history of the Askellon Sector.
 
-113 Chapter III: SkIllS
-
 <!-- page 115 -->
 
 ### sCrutiny (PerCePtion)
 
 Aptitudes: Perception, General Skill Use: Half Action. The Scrutiny skill helps assess the people or objects an Acolyte encounters. A character can use this skill to determine an individual’s truthfulness, his motives, and appraise his personality and temperament. It can also be used to analyse an object or display in detail, determining information that may be hidden or simply not readily apparent. This test may also be used when methodically searching an area or object for clues or other inconsistencies. It is characteristic of a mental analysis of the person or object in question, to identify any inconsistencies between its appearance, signs of wear, and overall style. Any disparity can be a sign of other dangers; one sewer section lacking the foetid odour of the rest may be just as troubling as a suspicious bulge beneath a suspect’s clothing. In general, Scrutiny is used to interpret hidden emotions, motivations, or details unnoticeable unless subjected to a careful analysis. Awareness is used when trying to spot items or individuals. Thus, while spotting someone hidden would be Awareness (see page 100), and telling when someone is lying would be Scrutiny. Scrutiny is opposed by the Deceive skill.
-
-114
 
 The GM can call on a player to use the Scrutiny skill when: • He wants to tell if someone is lying. • He wants to collate information and conclusions from a complex report. • He is interpreting augur or auspex readings and determining what these results mean.
 
@@ -3855,8 +3551,6 @@ SLEIGHT OF HAND EXAMPLE MODIFIERS
 
 Aptitudes: Agility, Fieldcraft Skill Use: Free Action as part of Movement. Stealth is a measure of a character’s ability to remain unnoticed while moving through the dense crowds of a hive, the open croplands of an agri-world, or the blast craters of a scarred battlefield. In some environments, this requires the character to remain unseen, but in others it is far more important for the character to be inconspicuous. A character that can blend in amongst the massed labourers of a manufactorum might be just as adept at infiltrating a complex as one who might scale the walls in the dead of night. An Acolyte with this skill can move silently or conceal himself from others, either to escape from his foes or take them by surprise. The difficulty for a Stealth test is generally based upon the environment where it is attempted, as well as the character’s outerwear, clothing, and armour. Some gear may assist a character in remaining unseen, though if this equipment is identified, it can often reveal the infiltrator’s true nature. In some instances, defenders might use abilities and equipment that have the potential to offset the character’s own equipment. In these cases, strategy and timing can be crucial to remaining undetected.
 
-115 Chapter III: SkIllS
-
 <!-- page 117 -->
 
 ### sPeCial use for stealth
@@ -3879,8 +3573,6 @@ Survival can be used to make all kinds of primitive devices, from cloaks and sto
 
 A character can use the Survival skill to follow the signs left by his quarry, allowing him to hunt his targets down. Following obvious tracks does not require a skill test, and is considered part of a character’s movement. In instances where the time or elements have eroded the signs or where the very environment makes seeing them difficult, such as darkness or fog, Survival skill tests are required. The modifiers for this test depend on the condition of the traces and the tracker’s surroundings. A cunning or devious quarry
 
-116
-
 STEALTH EXAMPLE MODIFIERS
 
 +30: Sneaking past a sleeping hab worker without waking him. +20: Shadowing an unsuspecting hiver in a busy marketplace. +10: Sneaking past a tired or distracted foe. +0: Sneaking past a guard who has no reason to be overly alert. –10: Sneaking up on an alert guard. –20: Discreetly following someone along a deserted alleyway. –30: Sneaking up on a suspicious foe with no cover in broad daylight.
@@ -3896,8 +3588,6 @@ might attempt to conceal or erase any tracks, for example, and in cases where an
 #### Wrangling
 
 Characters can tame, train, and potentially ride animals they encounter in their travels, from wild grox to noble warhorse breeds. Both taming and training beasts are Extended tests, the duration of which is determined by the nature and temperament of the creature involved. Once an animal has been broken to its master’s will—or at least formed a partnership, for particularly strong-willed beasts—directing it or issuing commands is a Half Action. Wild animals, or those trained for hostility and aggression, can have their Disposition improved by 10 for every two degrees of success (up to a maximum of three levels) by a Full Action use of this skill. GMs should impose modifiers for animals that have been particularly well-trained or those with strong Willpower and Intelligence. Wrangling is of no use against cyber or psy-bonded animals, nor against any creatures with true sentience. See page 250 for additional rules concerning riding living beasts.
-
-Chapter III: SkIllS
 
 <!-- page 118 -->
 
@@ -3933,17 +3623,11 @@ Tech-Use can be used to determine the effectiveness of explosive devices, which 
 
 not know this until the time of activation. In some situations, the GM might desire withhold this information or even give false results based on the degrees of failure. Four or more degrees of failure indicate the character has set the device offprematurely and it explodes while being set! Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended test. The GM should set the difficulty and duration depending on the extent of the undertaking. When placing explosives, make sure to note the total degrees of success and the die roll, as it might be used in an Opposed test if someone attempts to defuse a character’s hard work. Defusing charges also falls under the Tech-Use skill, with an Opposed test against the Tech-Use skill test of the individual who set the explosives. Winning the test indicates that the bomb has been defused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more degrees of failure indicate the character has set offthe device, suffering the consequences of the explosion. Defusing multiple charges or complex trigger mechanisms might require an Extended test, as determined by the GM.
 
-117 Chapter III: SkIllS
-
 <!-- page 119 -->
 
 ### trade (intelligenCe)
 
 Aptitudes: Intelligence, General Skill Use: Variable depending on task and complexity. Trade skills allow Acolytes to practice a craft, from cooking a fine dinner to preserving a corpse. They can identify the work of particularly famous or infamous artisans, or recall information concerning items of their trade. See the Crafting sidebar on page 97 for the kinds of things that can be created using Trade. Trade tests can represent the work of hours, weeks, or months depending on the complexity of the task at hand. However, tests that involve the examination of an item to recall information require a Full Action.
-
-118
-
-Chapter III: SkIllS
 
 The following is a list of common Trade Specialities: Agri: Used to grow, care for, and harvest crops and animals. Archaeologist: Used to locate, examine, and analyse ancient ruins and artefacts. Armourer: Used to design, upgrade, and forge weaponry, from personal arms to starship batteries. Astrographer: Used to create two- and three-dimensional representations of stellar locations and Warp routes. Chymist: Used to create poisons, drugs, and a wide variety of other compounds. Cryptographer: Used to create or decode complicated ciphers, codes, and other puzzles. Cook: Used to cook meals and determine if scavenged food is edible. Explorator: Used in the exploration of unknown stellar regions. Linguist: Used to learn or decipher new languages, both spoken and written, and even create new ones in some cases. Loremancer: Used to recount events in a variety of ways, from dry recitations or texts to epic operas or statuary. Morticator: Used to prepare, preserve, and often render down corpse remains into ingredients for a variety of preparations. Performancer: Used to perform for audiences in a variety of entertaining art forms, often using dance, song, and poetry. Prospector: Used to find and identify valuable minerals. Scrimshawer: Used to inscribe patterns, text, and art onto a variety of materials. Sculptor: Used to create inspiring works of art in stone, metal, and other materials, often as part of Imperial edifices. Shipwright: Used to design, upgrade, and manufacture void-capable vessels. Soothsayer: Used to “foretell” the future by a number of interpretative arts, though its effectiveness is suspect. Technomat: Used to maintain and repair technological devices, but through rote memorization rather than true understanding or comprehension. Voidfarer: Used in the day-to-day operation, logistics, and defence of starships. The GM can call on a player to use the Trade skill when: • He wants to prepare a sumptuous meal for a high-ranking planetary official. • He wishes to carve his sigil on a favoured chainsword. • He seeks to uncover the remains of a lost colony.
 
@@ -4037,10 +3721,6 @@ Not all talents are created equal, and some are unashamedly better than others. 
 
 Several talents are not one talent but many, and require a character to select a specific specialisation when taking the talent. Thus, when selecting the Peer talent, a character would also choose a specific
 
-120
-
-Chapter IV: talents and traIts
-
 group or organization from those listed within the description, such as Peer (Schola Progenium). Each time a character gains the talent, they are in effect taking a new talent, and must choose a different specialisation, so the next time a character selected Peer he might opt for Peer (Adeptus Mechanicus). In many cases, group listings are representative as opposed to all-inclusive, so even though groups like the Desoleum Sanctionaries are not specifically listed in the Peer specialisations, a character could still choose them with the approval of the GM.
 
 #### talent Prerequisites
@@ -4119,8 +3799,6 @@ Psy Rating, Strong Warp Conduit Willpower Psyker Spend Fate point to add 1d5 to 
 
 Whirlwind of Death WS 40 Weapon Skill Finesse Make one attack for each melee opponent. †Denotes Specialist talent.
 
-121 Chapter IV: talents and traIts
-
 <!-- page 123 -->
 
 ### Table 4–3: Tier 3 Talents
@@ -4185,10 +3863,6 @@ Psy Rating, Warp Lock Willpower Psyker Ignore Psychic Phenomenon once per sessio
 
 †Denotes Specialist talent.
 
-122
-
-Chapter IV: talents and traIts
-
 <!-- page 124 -->
 
 ### talent desCriPtions
@@ -4231,8 +3905,6 @@ Tier: 1 Prerequisite: Perception 30 Aptitudes: Perception, Fieldcraft Years of p
 
 Tier: 2 Prerequisite: Strength 45 Aptitudes: Strength, Offence Whereas a weaker man might be sent flying by the recoil of a heavy weapon, this Acolyte’s strong physique allows him to remain standing. He can fire a heavy weapon using Semi- Auto Burst or Full Auto Burst without bracing the weapon, and does not suffer the –30 penalty for failing to brace it. In addition, whenever he uses the Heft special use of the Athletics skill (see page 98) he can add +20 to his Athletics skill test to reflect his powerful musculature.
 
-123 Chapter IV: talents and traIts
-
 <!-- page 125 -->
 
 #### Catfall
@@ -4250,10 +3922,6 @@ Tier: 2 Prerequisite: Weapon Skill 30 Aptitudes: Weapon Skill, Defence The Acoly
 #### Constant vigilanCe
 
 Tier: 2 Prerequisites: Awareness +10, Intelligence 35 or Perception 35 Specialisations: Intelligence, Perception Aptitudes: Perception, Defence From years of surviving ambushes and surprise attacks, the Acolyte is always ready for battle. His subconscious is alert to the slightest footstep or activation of a lasgun pack, and he acts often before he is fully aware of the threat. When this talent is taken, the character selects the Specialisation that matches the prerequisite (Perception or Intelligence) used in purchase. He can use the characteristic that matches that Specialisation when rolling for Initiative instead of his Agility value, and rolls two dice for the roll (picking the highest of the two for his score).
-
-124
-
-Chapter IV: talents and traIts
 
 #### ContaCt netWork
 
@@ -4305,8 +3973,6 @@ Tier: 1 Prerequisite: Agility 30 Aptitudes: Weapon Skill, Defence The Acolyte ca
 
 Tier: 2 Prerequisite: Two-Weapon Wielder Aptitudes: Finesse, Offence The Acolyte is practiced in making dual attacks, and can almost subconsciously tell when his hits strike to best effect. When making a second ranged attack action in the same turn against the same target, he gains a +20 bonus to the attack test if his first attack scored one or more successful hits.
 
-125 Chapter IV: talents and traIts
-
 <!-- page 127 -->
 
 ### the PoWers of askellon
@@ -4320,10 +3986,6 @@ Tier: 1 Prerequisite: None Aptitudes: General, Offence The Acolyte has experienc
 #### enemy
 
 Tier: 1 Prerequisite: None Specialisations: Any listed in the sidebar The Powers of Askellon above, and others at GM’s discretion Aptitudes: General, Social
-
-126
-
-Chapter IV: talents and traIts
 
 The opposite of Peer (see page 130); the Acolyte is particularly despised and possibly hunted by a specific social group or organisation, heretical cult, or xenos race. He suffers an additional –10 penalty to Fellowship and Influence tests when dealing with this group, and the GM can use them to complicate his life from time to time. Unlike other talents, Enemy does not cost any xp to purchase and cannot be taken as an advance. Instead the GM and player can agree to award it when appropriate to the adventure or campaign. It can be removed with the approval of the GM, if the character has redeemed himself with the group in question. The Enemy talent can be awarded multiple times for the same group, in which case it should be listed as Enemy (X), with X equalling the number of times the talent has been awarded. This can be used to represent groups who particularly hate the Acolyte and want to see him dead. In game terms, the penalty to Fellowship tests increases to –10 times X.
 
@@ -4361,8 +4023,6 @@ Tier: 1 Prerequisite: None Aptitudes: Strength, Offence The Acolyte’s temper a
 
 Tier: 3 Prerequisites: Fellowship 40, Willpower 40 Aptitudes: Fellowship, Leadership The Acolyte has trained himself to better to lead and sway others, either motivating or terrifying those around him to greater levels. When targeting friendly NPCs through skills that have either the Social or Leadership Aptitudes (such as Charm, Command, and Intimidate), he can affect those within 100 times his Fellowship bonus in metres rather than 10 times that number.
 
-127 Chapter IV: talents and traIts
-
 <!-- page 129 -->
 
 #### hammer bloW
@@ -4384,10 +4044,6 @@ Tier: 2 Prerequisite: None Specialisations: Chaos Space Marines, Daemons, Mutant
 #### hiP shooting
 
 Tier: 2 Prerequisites: Agility 40, Ballistic Skill 40 Aptitudes: Ballistic Skill, Finesse The Acolyte’s prowess with ranged weapons is such that he can still fire accurately without his eye behind the sights. As a Full Action, he can both move up to his Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot, and so cannot be a semi- or full-automatic ranged attack for example. Characters with the Two-Weapon Fighting talent can use this talent with Hip Shooting to make two single shots, if they are armed with a ranged weapon in each hand.
-
-128
-
-Chapter IV: talents and traIts
 
 #### indePendent targeting
 
@@ -4439,8 +4095,6 @@ Tier: 2 Prerequisites: Luminen Capacitors, Mechanicus Implants Aptitudes: Weapon
 
 Tier: 2 Prerequisites: Maglev Coils, Mechanicus Implants Aptitudes: Intelligence, Tech The Acolyte has learned how to better use his implanted maglev coils, and can hover for a number of minutes equal to 1d10 plus twice his Toughness bonus. He can move his Run speed when making a Half Move action and suffers no damage from falling if the coils are active. Each use drains half the power stored in the coils (therefore he can use the coils twice before recharging them).
 
-129 Chapter IV: talents and traIts
-
 <!-- page 131 -->
 
 #### marksman
@@ -4462,10 +4116,6 @@ Tier: 3 Prerequisite: Ballistic Skill 40 Aptitudes: Ballistic Skill, Offence The
 #### never die
 
 Tier: 3 Prerequisites: Willpower 50, Toughness 50 Aptitudes: Toughness, Defence The Acolyte’s will or devotion to the Emperor can sustain him when his mortal body fails. He may spend one Fate point to ignore the effects of injury (such as those from Critical damage), Fatigue, and Stunning for a single combat, so long as they would not kill him immediately. This talent does not prevent the damage, but allows him to temporarily ignore its effects for the duration of the combat. Once the encounter ends, the effects trigger as normal.
-
-130
-
-Chapter IV: talents and traIts
 
 #### noWhere to hide
 
@@ -4523,8 +4173,6 @@ Tier: 3 Prerequisite: Rank 2 in the Medicae skill Aptitudes: Intelligence, Field
 
 Tier: 2 Prerequisites: Weapon Skill 30 Aptitudes: Weapon Skill, Finesse The Acolyte’s ability with weapons is legendary, allowing him to attack with amazing speed in melee. He can make the Swift Attack action (see page 225).
 
-131 Chapter IV: talents and traIts
-
 <!-- page 133 -->
 
 #### takedoWn
@@ -4546,10 +4194,6 @@ Tier: 3 Prerequisite: Strength 50 Aptitudes: Strength, Offence The Acolyte charg
 #### true grit
 
 Tier: 3 Prerequisite: Toughness 40 Aptitudes: Toughness, Defence The Acolyte is able to shrug offwounds that would fell lesser men. Whenever he suffers Critical damage (after reduction for Armour and Toughness), reduce the amount by his Toughness bonus (to a minimum of 1 damage).
-
-132
-
-Chapter IV: talents and traIts
 
 #### tWo-WeaPon master
 
@@ -4589,8 +4233,6 @@ Tier: 1 Prerequisite: None Specialisations: Bolt, Chain, Flame, Heavy, Las, Laun
 
 Tier: 2 Prerequisite: Weapon Skill 40 Aptitudes: Weapon Skill, Finesse When facing massed opponents in close quarters, the Acolyte becomes a streak of blows, moving, hacking, gutting, and beheading his enemies with ceaseless fury. As a Half Action, the character may make one Standard Attack action (see page 224) with a melee weapon against a foe, plus one additional Standard Attack action with the same weapon targeting each other foe also engaged in melee combat with the character beyond the first (to a maximum number of attacks up to his Weapon Skill bonus).
 
-133 Chapter IV: talents and traIts
-
 <!-- page 135 -->
 
 ## traits
@@ -4612,10 +4254,6 @@ Not every entity is constrained by a rigid skeleton; some organisms possess a ma
 #### amPhibious
 
 The creature can breathe water as well as air and can stay underwater indefinitely without the need to surface. If this trait is taken by a creature with the ability to breathe another substance other than air (i.e., water, ammonia, carbon-dioxide, etc.) then it can breathe air as well as its native atmosphere.
-
-134
-
-Chapter IV: talents and traIts
 
 #### auto-stabilised
 
@@ -4705,8 +4343,6 @@ Some species are sensitive to different wavelengths of light than man, and can d
 
 This creature’s natural attacks are powerful enough to crush plasteel or punch through armour. The creature gains all the benefits of the Natural Weapons trait (see page 137), except that its attacks no longer have the Primitive weapon quality.
 
-135 Chapter IV: talents and traIts
-
 <!-- page 137 -->
 
 ## fear (X)
@@ -4716,10 +4352,6 @@ A creature with this trait has an unnerving appearance. Some prey upon humanity�
 #### flyer (X)
 
 A creature with this trait has the natural ability to fly, whether with broad leathery wings, strange warp energies, or inflatable gas sacs. The number in parentheses (X) indicates its speed when flying. This number replaces the creature’s Agility bonus for movement actions while airborne. For more details on flying, see page 249 of Chapter VII: Combat.
-
-136
-
-Chapter IV: talents and traIts
 
 ### Table 4–5: Fear Rating
 
@@ -4803,8 +4435,6 @@ Cradled within the cyber-mantle is a power unit known as the Potentia Coil. This
 
 Quadrupeds are much quicker over a distance than their bipedal counterparts, and their movement is double that normally indicated by their Agility bonus (see page 245). This trait is intended to cover creatures that travel on their hind legs and forepaws, rapidly crossing surface terrain or tall foliage. Creatures with more than four legs may gain this trait as well, increasing their movement as indicated above but adding an additional 2 (after doubling) to their final movement rate for each set of legs beyond the first two pairs (i.e., +2 for 6 legs, +4 for 8 legs, etc.).
 
-137 Chapter IV: talents and traIts
-
 <!-- page 139 -->
 
 #### regeneration (X)
@@ -4859,10 +4489,6 @@ Monumental (9): Ork Squiggoth, Baneblade super-heavy tank +50 –50 AgB+5
 
 Titanic (10): Reaver Battle Titan, Ordinatus war machine +60 –60 AgB+6
 
-138
-
-Chapter IV: talents and traIts
-
 <!-- page 140 -->
 
 #### sturdy
@@ -4897,15 +4523,11 @@ Most Warp-entities have a tenuous hold on reality, often maintained only by horr
 
 Creatures with this trait have weapons that are partially insubstantial, able to ignore such mundane things as armour or cover. Natural weapons and attacks made by a creature with this trait ignore physical armour, unless the armour is created from psychoactive materials or is somehow warded against the Warp. Force fields still work against these attacks normally.
 
-139 Chapter IV: talents and traIts
-
 <!-- page 141 -->
 
 ## Chapter V: Armoury M
 
 any things define Inquisitors and those who serve them in the defence of Mankind, such as their indomitable will, strength of character, and faith in the Emperor. While the especially devout would insist nothing more is needed, it is rare to find an Acolyte who does not also carry an arsenal of weapons, equipment, protective wear, and other devices. Such additions can allow him to fight more effectively, survive hostile conditions, and conduct better investigations. The nightmarish st worlds of the 41 Millennium and the dangerous voids between them are hostile settings, with even placid agri-worlds or civilised palaces filled with unexpected threats and heresies. An Acolyte unprepared for such hazards becomes yet another who falls in service, mourned and forgotten. Each Acolyte must decide for himself what level and quantity of outfitting is sufficient. One might carry a simple but trusted blade that has served him well throughout his life and ended the lives of many others. Another could prefer to invest in a wide range of lethal devices, perhaps trading offtrue proficiency with any one of them for greater flexibility in battle. Some Acolytes favour only the most puissant of clothing and armour, seeking to intimidate foes with their visage alone. Others care little for appearance, and use the sharp crack of lasguns and tearing scream of chainswords to end unwanted conversations. So long as heresy is detected and eradicated, the Acolyte has chosen wisely and the Emperor is surely pleased.
-
-140
 
 May the OMnissiah bless yOur righteOus endeavOurs.
 
@@ -4975,8 +4597,6 @@ REQUISITION AND CRAFTSMANSHIP LEVEL REPAIR MODIFIER
 
 4 (Best) –30
 
-141 Chapter V: armoury
-
 <!-- page 143 -->
 
 ### blood and gold
@@ -4990,8 +4610,6 @@ Poor: Shoddy and dangerous to use, this weapon has the Unreliable quality. If th
 #### melee WeaPon CraftsmanshiP
 
 Poor: Lax craftsmanship or poorly balanced work means this weapon inflicts a –10 penalty to all Weapon Skill tests made with it. Good: An eye towards balance and design means this weapon grants a +5 bonus to all Weapon Skill tests made with it. Best: Superior materials and superb design means this weapon grants a +10 bonus to all Weapon Skill tests made with it, and increases the damage it deals by +1.
-
-142
 
 #### armour CraftsmanshiP
 
@@ -5009,8 +4627,6 @@ To repair a damaged item, the character makes a Tech-Use test and applies the re
 
 To acquire an item or service, a character must make a Requisition test. To do so, the character makes a test and compare the result to his Influence characteristic. This test is modified by the Availability of the item being acquired, the status of the item being acquired, any items traded, as well as any modifiers decided by the GM due to location-specific conditions. If the character succeeds, he acquires the item or service. Acquired weapons come with two standard ammunition clips, plus one extra clip for every degree of success on the test beyond the first. Successful requisitions for ammo clips yield two clips, plus one extra clip for every degree of success beyond the first, while those for grenades, drugs, and other single-use items garner one item, plus one extra for every degree of success on the test beyond the first. Each time a character makes a Requisition test to acquire an item with a negative Availability modifier, the group’s Subtlety value is decreased by a number equal to the tens digit of that availability modifier. Thus, a Requisition test to acquire an item with the Scarce (–20) availability modifier decreases the group’s Subtlety by 2, even if the attempt was unsuccessful. Other tests can impact Subtlety at the GM’s discretion, such as in highly conspicuous settings or when dealing with infamous merchants. Each test should also take time to conduct, with the Acolyte relating what means he is using and where he is going. The GM can then apply a realistic time for the attempt to prevent the warband from spending undue time acquiring items during their investigations and adventures.
 
-Chapter V: armoury
-
 <!-- page 144 -->
 
 #### loCation modifiers
@@ -5025,8 +4641,6 @@ When attempting to obtain an item or service, any bargaining chip is helpful. Wh
 
 A player might decide that it is in his character’s best interest to focus his skills so that he is better suited for acquiring equipment. In this way, one Acolyte could be the main negotiator for obtaining unusual items for the warband, or for bartering for any extra gear. A character who chooses to develop himself in this way would likely seek to advance his Commerce skill and Fellowship characteristic. Following this path, the warband improves its odds of having access to the most appropriate gear for its investigation, and might even acquire a few luxuries along the way. Any time that a character seeks to obtain an item, he begins by identifying the person or group most likely to provide it. Once he has done so, he can engage in a Challenging (+0) Opposed Commerce test. For every degree of success on the test, the Acolyte receives a +10 bonus to his Requisition test to obtain an item. Three or more degrees of failure, however, imposes a –10 penalty on the test and could possibly impact the warband’s Subtlety.
 
-143
-
 <!-- page 145 -->
 
 ## WeaPons
@@ -5036,10 +4650,6 @@ A player might decide that it is in his character’s best interest to focus his
 –Annaleen Boughkt, Desoleum Bondhound T
 
 st here is no peace in the nightmare galaxy of the 41 Millennium, and on every world, in every sector, there is the constant sound of lasgun cracks, grenade explosions, and countless wounded crying for relief. Weapons are everywhere, ranging from wondrous archaeotech devices from the Dark Age of Technology, to crude bows made from ancestral bone and sinew. Even on highly civilised worlds, few would be without a hidden pistol or sheathed blade. For Imperial citizens, weapons are as much an essential part of normal life as breathing or faith in the immortal Emperor. Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of Poor craftsmanship, all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them: Name: What the weapon is called. Class: Describes the weapon class: Melee, Thrown, Pistol, Basic, Heavy, or Vehicle. • Melee: These weapons can be used in close combat. When using a Melee weapon, the wielder adds his Strength bonus (SB) to the damage inflicted. • Thrown: Propelled by muscle power alone, these weapons include knives, axes, spears, and the like. Unless they are also classed as Melee, they cannot be used in close combat (or if they are, they count as Improvised weapons). When using a Thrown weapon, the wielder adds his SB to the damage inflicted (with the exception of explosives such as grenades). • Pistol: These weapons are fired one-handed and can be used in close combat. However, when a Pistol weapon is used in close combat, the firer gains no bonuses or penalties to hit for range or targeting equipment. Pistols with the Scatter quality fired in melee are considered to be firing at Point-Blank range, but do not gain a +30 bonus for being at Point-Blank range. • Basic: Weapons of this class normally require two hands, but can be used one-handed with a –20 penalty to hit. • Heavy: Such weapons always require two hands and must be braced in some way, usually either on a bipod or tripod, to be fired without penalty. Equally, bracing could be done using a windowsill or sandbag (or the firer’s shoulder in the case of missile launchers). Firing a Heavy weapon without bracing incurs a –30 penalty to hit and prohibits Semi-Auto and Full Auto Burst actions. • Vehicle: These weapons must be mounted either upon a vehicle or as part of a permanent emplacement, and are far too huge to be man-portable. Their complex ammunition feeds, massive scale, and powerful recoil require large support elements, and are therefore often mounted upon a turret.
-
-144
-
-Chapter V: armoury
 
 Range: This number is used to determine how far the weapon can be accurately fired in metres. Weapons can also be fired at Short, Long, and Extreme ranges, as described in Combat Circumstances on page 229. Weapons cannot be fired at targets more than four times their range distance away. RoF (Rate of Fire): This indicates whether the weapon can be fired either on Semi-Auto or Full Auto, and how many rounds or charges it expends when doing so. A weapon’s RoF has three entries to indicate the weapon’s firing modes. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether a weapon can be fired semiautomatically; the number listed describes the number of shots fired when the weapon is used in this manner. Finally, the third entry describes whether the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “–” mark. Some weapons can be fired in more than one mode. If this is the case, each of its different rates of fire is listed in its profile. Characters must choose which mode they are firing their weapon in before making an attack. Dam (Damage): The damage that a hit from the weapon deals, and the type of damage it inflicts for the purpose of Critical damage: • E (Energy): Using electromagnetic energies, photon blasts, or even arcane power fields, these weapons burn and scar with horrible effect. • I (Impact): Blunt force, brute explosions, and concussive strength mark these devices. • R (Rending): Weapons of this type slice and cut with razorsharp edges or use whirring chainteeth to lacerate flesh. • X (Explosive): These items rely on devastating eruptions of energy or metal to blast apart targets. Pen (Penetration): Penetration reflects how good the weapon is at cutting through armour. When a shot or blow hits a target, that hit ignores a number of Armour points on that Hit Location equal to the weapon’s penetration value. If this ignores more Armour points than the Hit Location possesses, the hit ignores all Armour and the additional penetration has no effect. For example, if a weapon with a penetration of 3 hits a target with 5 Armour points, the target only counts as having 2 Armour points against any damage the hit causes. Note that penetration has no effect on force fields (see page 168), but it does affect cover. Clip: How many rounds/charges the weapon holds when it is fully loaded. Should a weapon ever fire more shots than it has remaining ammunition in its loaded clip (for example, from a Full Auto Burst), the excess shots are disregarded. Rld (Reload): How many actions the weapon takes to reload. This is generally Half (for a Half Action) or Full (for a Full Action). Some weapons can take a number of actions over several rounds (an Extended action). The number of rounds is given as a number, for example 2 Full means that reloading takes 2 Full rounds. Special: Any special qualities the weapon might have, such as creating a blast when fired or needing to recharge between shots, are listed here. Wt (Weight): This represents how much the weapon weighs. Unless stated otherwise, this is measured in kg (kilograms). Availability: This identifies the standard difficulty for acquiring the item, and is used when an Acolyte makes a Requisition test (see page 142). Note that the GM can modify this as needed based on local conditions or other factors.
 
@@ -5093,8 +4703,6 @@ These are often made of linked metal, rope, or other non-rigid materials that de
 
 A force weapon relies on the user’s mind to unlock its true potential, suddenly turning a sword or staffinto a device burning with eldritch energies able to reave tanks. Force weapons count as Best craftsmanship Mono variants of the equivalent Low-Tech weapon. In the hands of a psyker, the weapon also deals bonus damage and gains bonus penetration equal to the psyker’s base psy rating (so a psy rating 3 would grant +3 damage and +3 penetration), and the damage type changes to Energy. In addition, whenever a psyker damages an opponent, he may take a Focus Power action (Opposed with Willpower) as a Half Action. If he wins the test, then for every degree of success, the Force weapon’s wielder deals an additional 1d10 Energy damage, ignoring Armour and Toughness bonus. Psykers always use their base psy rating when determining psychic strength for this test, and cannot generate Psychic Phenomena on this test. Force weapons cannot be destroyed by weapons with the Power Field quality.
 
-145 Chapter V: armoury
-
 <!-- page 147 -->
 
 ### Table 5–3: Hallucinogenic Effects
@@ -5128,10 +4736,6 @@ The worms! The character desperately tries to remove a massive fanged worm he th
 #### graviton
 
 Graviton weapons alter the target’s local gravity field, transforming protective armour into crushing force. When a weapon with the Graviton quality hits a target, it inflicts additional damage equal to the target’s Armour points on the struck location. If the target is a vehicle or cover, it instead inflicts additional damage equal to the Armour points of the facing that the attack struck. Vehicles that suffer Critical damage from Graviton weapons always roll on the Motive Systems Critical Effects table, no matter what location was actually hit.
-
-146
-
-Chapter V: armoury
 
 #### halluCinogeniC (X)
 
@@ -5179,8 +4783,6 @@ Lance weapons focus devastating energy, piercing armour with ease. Weapons with 
 
 Many energy weapons have multiple settings, allowing the user greater tactical flexibility in combat. As a Free Action, this weapon can be switched between two modes: Standard (which uses the normal weapon profile) and Maximal. When the weapon is fired on Maximal, it adds 10 metres to its range, 1d10 to its damage, and +2 to its penetration. If it has the Blast quality, then the value of this quality is increased by 2 (i.e., Blast [3] becomes Blast [5]). The weapon also uses three times the normal amount of ammunition per shot and gains the Recharge quality.
 
-147 Chapter V: armoury
-
 <!-- page 149 -->
 
 #### melta
@@ -5210,10 +4812,6 @@ Certain weapons or ammunition types have the ability to slice right through armo
 #### reCharge
 
 Some weapons lack continuous power or ammunition supplies, and each strike drains capacitors or empties fuel reservoirs. When a weapon with this quality is used to make an attack, that weapon cannot be used to attack again until the end of the next round (in effect, it can only be used once every other round).
-
-148
-
-Chapter V: armoury
 
 ### WeaPon noise
 
@@ -5277,8 +4875,6 @@ Spray weapons use large area-effect shots to strike more foes, sacrificing range
 
 Firing with a hail of shots, these weapons strike so rapidly that enemies are filled with metal in an instant. This quality doubles the number of hits the weapon inflicts on the target and the amount of ammunition expended. For example, when firing a weapon with the Storm quality in fully automatic mode, each degree of success yields two additional hits (up to the weapon’s firing rate, as normal).
 
-149 Chapter V: armoury
-
 <!-- page 151 -->
 
 #### tearing
@@ -5288,10 +4884,6 @@ These weapons call on spinning chainblades, serrated claws, burrowing projectile
 #### toXiC (X)
 
 Filled with malignant chemicals and fast acting poisons, toxic weapons bring down enemies through virulence and sickness. At the end of his turn, if a character has suffered damage (after Armour and Toughness bonus) in the last round from a weapon with this quality, he must make a Toughness test with a penalty equal to 10 times the number in parentheses (X) or suffer 1d10 additional damage (of the same type as the first weapon with this quality to damage him that round). For example, a weapon with Toxic (4) imposes a –40 on the tests to resist its effects. Some weapons or creatures carry additional effects with their toxins or inflict more damage, as indicated in their individual descriptions.
-
-150
-
-Chapter V: armoury
 
 ### WeaPons and talents
 
@@ -5347,8 +4939,6 @@ Storm bolters combine the firing power of two boltguns into one compact weapon. 
 
 Combi-weapons combine a bolter with a single other weapon to make one oversized device, allowing the user greater options in combat. Common versions use either a flamer, graviton gun, meltagun, or plasma gun as the secondary weapon, but this comes with a decreased firing capability for this secondary weapon. A combi-weapon can fire its bolter as normal, but its secondary weapon has a clip size of 1, and so can only be fired once before needing a reload. This action reloads the bolter as well. Each combi-weapon has an Availability equal to one level less available than the Availability of the rarer of the two weapons, and weighs 7 kg plus half the weight of the secondary weapon.
 
-151 Chapter V: armoury
-
 <!-- page 153 -->
 
 ### Table 5–6: Ranged Weapons
@@ -5395,10 +4985,6 @@ As the name suggests, flame weapons shoot gouts of fire at their targets. They a
 #### hand flamer
 
 Also known as flame pistols or burners, these small weapons are ideal for close-range fighting, where their very short range and poor accuracy are less important than their furious effect.
-
-152
-
-Chapter V: armoury
 
 #### flamer
 
@@ -5454,8 +5040,6 @@ Lasguns are the basic weapon of Imperial Guard troopers, and as such are the mos
 
 On worlds where the standard power pack pattern has been lost, laslocks are commonly used in place of lasguns. Often found in the hands of desperate and poorly equipped insurgents or renegades, laslocks might be scratch-built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. A laslock’s jury-rigged cells are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun. Laslocks do not benefit from the Las Weapon Variable Setting rules.
 
-153 Chapter V: armoury
-
 <!-- page 155 -->
 
 ### reCharging las PoWer PaCks
@@ -5473,10 +5057,6 @@ Specialised variants of the standard las weapon design, hotshot weapons use stro
 #### launCher WeaPons
 
 Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired.
-
-154
-
-Chapter V: armoury
 
 #### grenade launCher
 
@@ -5550,8 +5130,6 @@ Rapid firing and compact, many veteran Guardsmen carry an autopistol to suppleme
 
 This stub gun variant concentrates on stopping power above all else. It is a huge and brutal weapon, and those who use it generally do not care about the state of their target after the shot. Hand cannons kick like a grox and, unless used with two hands or a Recoil Glove, impose a –10 penalty on Ballistic Skill tests.
 
-155 Chapter V: armoury
-
 <!-- page 157 -->
 
 #### heavy stubber
@@ -5573,10 +5151,6 @@ Unlike the stub revolver, this pistol weapon can fire in rapid semiautomatic mod
 #### stub revolver
 
 Revolvers use a rotary feed for fire single shots, with a small clip that must be manually replenished. Their open design makes it easy to load in custom rounds for special situations, and thus many bounty hunters and trackers find them useful backup weapons.
-
-156
-
-Chapter V: armoury
 
 #### eXotiC ranged WeaPons
 
@@ -5655,8 +5229,6 @@ Melta bombs are unwieldy but extremely powerful explosives that can rip apart ev
 | Fire Bomb | Thrown | SBx3 | S/–/– | 1d10+2 E | 0 | 1 | Blast (2), Flame | 0.5kg | Plentiful |
 | Melta Bomb | — | — | — | 6d10 E | 12 | 1 | Blast (2), Flame, Melta | 12kg | Very Rare |
 
-157 Chapter V: armoury
-
 <!-- page 159 -->
 
 ### throWing grenades
@@ -5682,10 +5254,6 @@ Using a combination of loud noise and brilliant light, these grenades can incapa
 #### Web
 
 Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.
-
-158
-
-Chapter V: armoury
 
 ### melee WeaPons
 
@@ -5766,8 +5334,6 @@ One of the largest chain weapons, the eviscerator is a huge chainsword, often do
 
 Force weapons have no special abilities unless a psyker wields them. In the hands of anyone else, a force weapon is simply another sword or staff, though still extraordinarily rare and valuable beyond compare. When a psyker channels his mental energies through the psychoreactive circuitry and arcane runes covering the weapon, however, it becomes tremendously powerful. His will and rage multiplied into a force that can rend armour and reality alike, a psyker with such a weapon is a warrior to be rightly feared.
 
-159 Chapter V: armoury
-
 <!-- page 161 -->
 
 #### forCe sWord
@@ -5793,10 +5359,6 @@ A mainstay weapon amongst the Rough Riders of the Imperial Guard, hunting lances
 #### imProvised
 
 When proper weapons fail or run out of power, desperate fighters turn to anything nearby that looks suitable: broken table legs, hab duct-pipes, and even severed limbs or rifle butts. None of these would match even the dullest of swords, but when facing a horde of cultists, they are better than nothing at all. Hitting someone with the butt of a Basic ranged weapon (such as a lasgun or boltgun) also counts as using an improvised weapon in combat.
-
-160
-
-Chapter V: armoury
 
 #### knife
 
@@ -5868,8 +5430,6 @@ The signature armament of the Adeptus Arbites, shock mauls come in many designs,
 
 This weapon is common wherever there are workers or slaves requiring additional encouragement to improve their efforts. Though not designed for combat, the extra reach it offers can mean the difference that halts a dark ritual or xenos incursion.
 
-161 Chapter V: armoury
-
 <!-- page 163 -->
 
 ### WeaPon modifiCations
@@ -5887,10 +5447,6 @@ The weapon is fed from a backpack supply, which flows ammunition along fuel line
 #### ComPaCt
 
 This upgrade is ideal in stealth missions, when concealing a weapon is more important than its lethality. This halves the weight of the weapon, but also halves its clip size and range as well as reducing the inflicted damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill test (e.g., Awareness, Scrutiny). If this upgrade is forcibly removed the weapon remains smaller, but its range and clip size are reduced by half again, and its damage is reduced by 2. Upgrades: Any Pistol or any Las, Solid Projectile, Flame, Bolt, or Plasma weapon of the Basic class.
-
-162
-
-Chapter V: armoury
 
 ### aPPlying Personal modifiCations
 
@@ -5954,8 +5510,6 @@ A vastly expensive and rare device normally found only in the hands of legendary
 
 This sight reveals enemies lurking in the night, using wavelengths human eyes cannot detect. A character using a photo sight suffers no penalties due to darkness. Upgrades: Any ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon of the Basic class. A gun can only have one sight.
 
-163 Chapter V: armoury
-
 <!-- page 165 -->
 
 #### Pistol griP
@@ -5981,10 +5535,6 @@ Most combat veterans know that no matter their ranged skill, there are always oc
 #### saCred insCriPtions
 
 The character inscribes a sacred script from the Imperial Creed upon the weapon. These inscriptions are generally etched into the weapon’s surface and might be lavishly illuminated with valuable metals, jewels, and embedded relics, medals, or talismans from members of the Ecclesiarchy. The constant reminder of his faith serves to instil additional courage in the weapon’s wielder when his courage is tested. A character who possesses one or more weapons with this modification gains a +10 bonus to Pinning tests. Upgrades: Any weapon.
-
-164
-
-Chapter V: armoury
 
 ### Table 5–9: Weapon Modifications
 
@@ -6072,8 +5622,6 @@ Heavy and blunted, these bullets tear apart tissue and cause terrible carnage ag
 
 The dense shells shred open after impact to create horrific exit wounds that few survive, and are ideal when there is no care if the target lives or dies. Effect: These rounds add 1 to a weapon’s damage and penetration. Used With: Stub revolvers, stub automatics, sniper rifles, autopistols, and autoguns.
 
-165 Chapter V: armoury
-
 <!-- page 167 -->
 
 #### eXPlosive arroWs/quarrels
@@ -6113,10 +5661,6 @@ Scrambler Rounds Rare
 Tempest Bolt Shells Near Unique
 
 Tox Rounds Scarce
-
-166
-
-Chapter V: armoury
 
 #### man-stoPPer bullets
 
@@ -6186,8 +5730,6 @@ Some kinds of armour also have special properties noted in their description. Ea
 | **Power Armour** |  |  |  |  |  |
 | Light Power Armour | All | 7 | 40 | 40 kg | Very Rare |
 
-167 Chapter V: armoury
-
 <!-- page 169 -->
 
 #### miXing armour
@@ -6209,10 +5751,6 @@ A lesser version of carapace armour, Enforcer armour is part of the uniform for 
 #### flak armour
 
 Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality.
-
-168
-
-Chapter V: armoury
 
 #### mesh armour
 
@@ -6268,8 +5806,6 @@ Displacer fields are powerful, but sometimes as dangerous to use as the actual a
 
 Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee.
 
-169 Chapter V: armoury
-
 <!-- page 171 -->
 
 ## gear
@@ -6301,10 +5837,6 @@ Clothing styles vary greatly across the Imperium, some as basic protection with 
 #### Combat vest
 
 While this outerwear vest offers no additional protection, it does include numerous pouches and straps to keep extra weapon clips, sidearms, and grenades within easy reach. Common styles include hip packs, holsters, bandoliers, and vests and can hold 15 kg comfortably. Items held in the combat vest can be drawn as a Free Action during the character’s turn. Only one backpack or combat vest can be worn at a time.
-
-170
-
-Chapter V: armoury
 
 ### Table 5–14: Clothing and Personal Gear
 
@@ -6406,8 +5938,6 @@ This heavy gauntlet uses interlocking plates laced with memory wire to stiffen i
 
 A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration plugs. A character wearing a respirator gains a +30 bonus to a Toughness test made to resist the effects of gas and can re-roll the test if failed. Good craftsmanship models add another +10 bonus, while Poor models must be replaced after 10 hours of usage as the filter becomes clogged and unusable.
 
-171 Chapter V: armoury
-
 <!-- page 173 -->
 
 #### survival suit
@@ -6419,10 +5949,6 @@ When working in harsh and extreme conditions (especially when it is not known in
 Synskin is a bio-reactive body glove with an inert non-reflective surface that moulds itself to the wearer’s form. It grants 2 Armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth tests. It also renders the wearer invisible to the use of preysense goggles and those with the Dark-sight trait. void suit
 
 These fully-sealed suits are essential for operating in the vacuum of space, but can also be useful in toxic or hostile environments. A Common craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility tests. Poor craftsmanship versions have six hours of air, while Good and Best craftsmanship versions eliminate the Agility penalty.
-
-172
-
-Chapter V: armoury
 
 ### drugs and Consumables
 
@@ -6494,8 +6020,6 @@ Holy lubricating oils that have received the blessings of the Omnissiah, these l
 
 When the same drug is used too often in a short period of time, there is a chance for it to have a diminished effect as the user builds up an immunity or tolerance. A character who uses more than one dose of a given drug in a 24 hour period must make an Ordinary (+10) Toughness test for each use after the first, with a cumulative –10 penalty for each additional dose. If he fails, the drug has no useful effect and further doses do nothing for the next 24 hours. Excessive drug use can also lead to Addiction. Every time the effects of a drug indicated as Addictive wears off, the user must take a Routine (+20) Willpower test with a –5 modifier for every dose taken in the last week. Failure means the user is Addicted and will suffer one level of Fatigue unless he gets another dose within 12 hours (should this dose trigger the Excessive Drug Use test above, he must pass the test to overcome the Fatigue loss). Once per day, the character (should he so choose) can overcome the Addiction by passing Very Hard (–30) tests for both Willpower and Toughness.
 
-173 Chapter V: armoury
-
 <!-- page 175 -->
 
 ### Table 5–16: Spook Effects
@@ -6556,10 +6080,6 @@ D100 ROLL POWER GAINED
 
 This combat drug (also known as onslaught) is frequently taken to heighten awareness and improve reaction time. It literally speeds up the user, but causes neural and physiological damage with prolonged application. Taking a dose increases the user’s Agility bonus and Perception bonus by 3 for 2d10 minutes. Note this does not increase the actual characteristic values. When the drug runs its course, the user must pass a Challenging (+0) Toughness test or suffer a –20 penalty to Agility tests and Perception tests for 1d5 hours. Slaught is Addictive.
 
-174
-
-Chapter V: armoury
-
 #### sPook
 
 A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from Table 5–16: Spook Effects (see descriptions in Chapter VI: Psychic Powers). The power lasts for 1d5 hours, and the user makes all Focus Power tests during this time as if he had a psy rating of 1. If a character with a psy rating of 1 or more uses spook, he must make a Challenging (+0) Willpower test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his psy rating for the next hour. However, add +25 to rolls he makes on Table 6–2: Psychic Phenomena (see page 196). Spook is Addictive, and depending on the setting, its mere possession can incur intense and even lethal punishment from local authorities.
@@ -6614,8 +6134,6 @@ The diagnostor is a sophisticated medical device used across the galaxy. It can 
 
 Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following: • Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character. • Prosthetic appliances: Allow the character to impersonate individuals with different facial structures. • Skin dyes: Allow the character to impersonate individuals with different skin colours. • Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice. • Retina lenses: Allow the character to impersonate individuals with different eye colours. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
-175 Chapter V: armoury
-
 <!-- page 177 -->
 
 #### eXCruCiator kit
@@ -6641,10 +6159,6 @@ Used by the Imperial Guard to drop onto the battlefield from the air, grav chute
 #### hand-held targeter
 
 A hand-held targeter is a small device used in most forces of the Imperium. It is capable of detecting ranges to targets using optical sights for zooming, prediction systems for firing, and so on. It is commonly used by spotters assisting with artillery fire. An Acolyte with a hand-held targeter may spend a Half Action to grant another character +20 bonus to his next Ballistic Skill test when firing a weapon with the Indirect quality.
-
-176
-
-Chapter V: armoury
 
 #### inhaler/inJeCtor
 
@@ -6712,8 +6226,6 @@ A two-player game played across all classes from lowly refresherscrubbers to spi
 
 These proximity alarms set offa piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) Tech-Use test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. Poor craftsmanship models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels).
 
-177 Chapter V: armoury
-
 <!-- page 179 -->
 
 ### Table 5–17: Tools
@@ -6760,10 +6272,6 @@ These proximity alarms set offa piercing wail when they detect intruders. Scream
 | Writing Kit | 2 kg | Plentiful |
 
 Note that some can, at the GM’s discretion, increase or decrease
-
-178
-
-Chapter V: armoury
 
 #### signal Jammer
 
@@ -6859,8 +6367,6 @@ Trained medicae, Int 50, Medicae Good Rare med-servitor skill +10 (rank 2)
 
 Very Int 60, Medicae Excellent Spire Medicae Rare skill +20 (rank 3)
 
-179 Chapter V: armoury
-
 <!-- page 181 -->
 
 ## CybernetiCs
@@ -6870,8 +6376,6 @@ Very Int 60, Medicae Excellent Spire Medicae Rare skill +20 (rank 3)
 –Common Adeptus Mechanicus litany C
 
 ybernetics are a highly visible part of the Imperium. It is rare for the powerful to not have at least one mechanical st implant, given the dangerous nature of life in the 41 Millennium. Age and wear also contribute to the substitution of organs or other body parts. The Adeptus Mechanicus holds that the replacement of flesh with blessed technology acts to move one closer to the purity of the Omnissiah. Many bionics are indeed superior to the organics they replace, though some would argue that with each alteration of flesh to metal there is a price to be paid in humanity, and perhaps also sanity.
-
-180
 
 Due to superstition and the uneven availability of technology across the Imperium, the sophistication and use of bionics varies widely, as does the reaction to those who display augmentations. Each different kind of cybernetic device grants the user different benefits (and sometimes penalties) depending on craftsmanship (see page 141). The exception to this is Best craftsmanship cybernetics, which rarely provide additional benefits beyond those of Good craftsmanship, but are far more impressive in the construction and design. This can be reflected in bonuses to Social tests, Influence, or Subtlety at the GM’s discretion. The Availabilities listed on page 182 represent Common cybernetics. All mechadendrite cybernetics are considered to be of Good craftsmanship unless otherwise noted. bioniC rePlaCements
 
@@ -6914,8 +6418,6 @@ These implanted devices duplicate the effects of sensor systems that go beyond n
 #### autosanguine
 
 This ancient and blessed microscopic technology flows as a metallic liquid within the character’s bloodstream, repairing minor injuries and accelerating healing. It repairs minor injuries and speeds recovery. When applying healing, the character is always considered Lightly Damaged, and heals at an increased rate, removing 2 points of damage per day instead of 1.
-
-181 Chapter V: armoury
 
 <!-- page 183 -->
 
@@ -6964,10 +6466,6 @@ Subskin Armour Very Rare
 #### baleful eye
 
 This legendary archaeotech bionic pattern incorporates a tiny las weapon. Each baleful eye has been passed from recipient to recipient across centuries or millennia, reclaimed by the Machine Cult whenever its owner dies. As might be imagined, it is very intimidating when used as a part of negotiations with primitive societies. A character with this implant has a weapon in his eye that counts as a hot-shot laspistol (see page 154) with a range of 10m. The baleful eye can be fired even if the character’s hands are full. It has no clip size, however a jam result causes the character to lose sight in the eye for a number of rounds equal to the degrees of failure on the attack.
-
-182
-
-Chapter V: armoury
 
 #### CalCulus logi uPgrade
 
@@ -7029,17 +6527,11 @@ This model hosts a variety of medical and surgical tools ideal for combat first 
 
 Often consisting of highly flexible, snake-like tubing, this contains pict-capture and other sensory devices for inspection and detection. It is long for a mechadendrite, extending to 3 metres, and grants a +10 bonus to all vision-based Perception tests. The mounted pictdevices allow it to examine surfaces at a microscopic level or to be used as telescopic sight. It contains an infrared torch and sensors with a range of 40m, and so within this area the user ignores combat or other penalties due to darkness. The mechadendrite is also fitted with a stablight that can be tinted a variety of different colours depending on the controller’s whim.
 
-183 Chapter V: armoury
-
 <!-- page 185 -->
 
 #### utility
 
 The most common type of mechadendrite, these are tipped with a variety of mechanisms for the repair and succour of blessed technologies. It counts as a combi-tool, granting a +10 bonus to all Tech-Use tests. The limb also houses six injector pistons, each of which may be filled with one dose of a sacred unguent. In addition to this, the limb contains an electrically-powered censer, which can gust incense fumes over troublesome faults. Unless the censer is deactivated, all Perception tests made to detect the Tech- Priest that rely on a sense of smell gain a +10 bonus. As a Half Action, the censer can create one “blast” of smoke every fifteen minutes, which imposes a –5 penalty to Weapon Skill tests made by all living creatures within a two-metre radius for one round. Once per round, the character can also utilise this mechadendrite as a weapon by spending a Half Action or a Reaction to make a Standard Attack action. It counts as a melee weapon with the Defensive quality that inflicts 1d5 Rending damage, Pen 2.
-
-184
-
-Chapter V: armoury
 
 ### bioniCs and CraftsmanshiP
 
@@ -7093,8 +6585,6 @@ he investigation and elimination of heresy often requires extensive travel, not 
 
 Within DARK HERESY, there are six types of vehicle and mounts: • Tracked: While wheeled tyres are easy to manufacture and replace, many Imperial war machines make use of massive, grinding treads instead. Tracks allow a vehicle to barrel forward through difficult terrain without losing traction, and are much more resilient to small arms rounds. Unless otherwise noted, vehicles with this trait must remain on the ground at all times while moving. • Wheeled: The wheel is one of humanity’s most versatile inventions, and many vehicles still benefit from the means of transport it provides. Wheeled vehicles are also easier to repair than their more resilient tracked counterparts; replacing a damaged wheel takes far less time and expertise in the ways of the machine spirits than resetting a fouled set of treads. Unless otherwise noted, vehicles with this trait must remain on the ground at all times while moving. • Skimmers: These vehicles hover over the ground, floating from place to place as their whirring engines stir up the dust below. Thanks to their ability to defy gravity, Skimmers can be extremely fast and nimble, though they also tend to be more fragile than ground-based vehicles. • Walkers: This vehicle’s motive systems are not wheels or treads, but legs. Whether these be of steel, grafted synthmuscle, or even natural flesh and blood, this vehicle moves more like a creature than a standard vehicle. Walkers are typically not as fast as Wheeled or Tracked vehicles, but are often more agile and more capable of negotiating difficult terrain. • Aircraft: These use the aerodynamic principles of lift and powerful engines to remain aloft. They can range from exotic flying mounts to air superiority fighters like the Imperial Navy Thunderbolt. • Spacecraft: These vehicles are capable of travelling through the cold vacuum of space. Although this vehicle trait does not include the massive, kilometres-long Imperial starships, it does include various kinds of smaller craft that these mighty vessels employ, including Aquila landers, Arvus lighters, and Fury interceptors.
 
-185 Chapter V: armoury
-
 <!-- page 187 -->
 
 ### vehiCle sPeeds
@@ -7108,10 +6598,6 @@ Much of a vehicle’s manoeuvring depends on the skill of the driver, but some v
 #### CreW and Carrying CaPaCity
 
 Many vehicles are designed primarily to carry passengers, either as civilian worker transports or military armoured personnel carriers used to ferry soldiers into combat. Even non-transport vehicles can have large crew complements; the Leman Russ battle tank can have up to six crew at any given time. Other vehicles, such as the nimble Sentinel scout walker, only have room for one. All vehicles have a crew rating that lists both how many crew a vehicle may have at its maximum, as well as what positions those crew must fill (e.g. driver, gunner, sponson gunner, etc.). Some vehicles also have a Carrying Capacity to represent their ability to transport additional personnel outside of their regular crew complement. Carrying Capacity is always looked at in terms of standard-sized humans, and the GM should be sure to keep the vehicle’s total Carrying Capacity in mind should larger beings (like Ogryn) or smaller constructs (like servo-skulls) find themselves needing transport. The Chimera armoured transport, for example, has a Carrying Capacity of 12, indicating that twelve standardhuman-sized people can be transported within the vehicle along with the crew.
-
-186
-
-Chapter V: armoury
 
 #### faCings and integrity
 
@@ -7141,8 +6627,6 @@ The mount is used to the rigours of combat and the din of battle, and thus autom
 
 Thanks to the bound daemonic essence that drives it, a vehicle with the Daemonic Possession trait does not require a pilot or gunners to function. Instead, the vehicle uses its own characteristics profile on all necessary tests. Essentially, a vehicle with this trait is its own pilot and gunner. This trait allows a vehicle to fire all of its weapons as a part of a single attack action as though each weapon had its own gunner. A vehicle with this trait can make melee attacks if it is armed with a melee weapon and adjacent to a viable target. In addition, a Possessed vehicle that suffers any Critical damage that results in damage to the crew ignores these effects. The vehicle itself can still suffer Critical Effects from these results, but any damage that would be inflicted upon the crew is ignored.
 
-187 Chapter V: armoury
-
 <!-- page 189 -->
 
 #### damage Control
@@ -7164,10 +6648,6 @@ The vehicle is sealed offfrom the outside world completely, allowing it to funct
 #### eXtremely volatile
 
 The vehicle possesses an unstable power plant, large ammunition bays, or great quantities of explosive fuel. Extremely Volatile vehicles double their chance of exploding whenever they catch fire. When an Extremely Volatile vehicle explodes, all those caught in the blast must make a Difficult (–10) Agility test or catch fire (see page 243).
-
-188
-
-Chapter V: armoury
 
 #### immobile
 
@@ -7210,8 +6690,6 @@ The following rules apply to a vehicle with the Walker trait: • It is able to 
 #### Wheeled vehiCle
 
 The following rules apply to a Wheeled vehicle: • It suffers a –20 penalty to all tests involving difficult terrain. • It gains a +10 bonus to all tests involving Manoeuvrability. • Wheeled Vehicles are extremely difficult to control once they suffer serious damage to their motive systems; the loss of even one wheel can make even the most experienced of drivers struggle to keep the vehicle moving in a straight line, especially in the heat of combat. Vehicles with the Wheeled Vehicle trait suffer Motive Systems Critical damage as normal, but once any such damage has been taken, all forms of movement require Operate tests, and all tests related to the vehicle’s Manoeuvrability, are made at a –10 penalty. • Wheeled mechanisms are generally far less complex than those belonging to tracked vehicles. Repairing Critical damage to the vehicle’s Motive Systems, as well as any lasting Motive System damage (such as Motive Systems Damaged, Motive Systems Crippled, etc.) takes half as long as normal (see page 259).
-
-189 Chapter V: armoury
 
 <!-- page 191 -->
 
@@ -7284,10 +6762,6 @@ sB rng — roF — dMg 1d10 + 4 (r)
 pen 1 Clip — rld — WT — avl — speCial: —
 
 Traits: Natural Weapons (Dagger Teeth), Quadruped, Resistance (Poisons, Radiation)
-
-190
-
-Chapter V: armoury
 
 #### heCtin autoCarriage
 
@@ -7427,8 +6901,6 @@ pen 0 Clip 60 rld 1 full WT 4 Kg avl cm
 
 #### speCial: reliaBle
 
-191 Chapter V: armoury
-
 <!-- page 193 -->
 
 ## Chapter VI: Psychic Powers
@@ -7436,8 +6908,6 @@ pen 0 Clip 60 rld 1 full WT 4 Kg avl cm
 ertain humans are born with the innate ability to access the power of the Warp, drawing on it to achieve an array of impossible feats. These individuals, gifted or cursed, might be called witches, shamans, necromancers, wyrds, or any number of terms according to local custom, but are most commonly known as psykers. Most psykers first exhibit their unnatural powers at a young age, but psychic ability can also reveal itself later in life. In many cases, they first manifest powers when under great duress or threat; this is particularly true for those who discover their abilities at a more advanced age. Psykers evince a bewildering array of abilities, for the source of their power is bound to no law or rule. Indeed, the Warp-spawned powers of psykers can break the very laws of physics: defying gravity, creating flame from nothing, and halting bolter rounds in mid-air. This power does not come without a price, however. The Warp is unpredictable, and home to malign intelligences and beings drawn to the soul-light of a psyker, like ravenous moths to a luminous morsel.
 
 C
-
-192
 
 to gaZe into the WarP is to knoW true PoWer and utter damnation.
 
@@ -7489,8 +6959,6 @@ Psy rating (PR) is a raw measure of a psyker’s power and his ability to draw p
 
 A starting psyker has a psy rating of 1. Unlike other characteristics, however, psy rating is increased by spending experience points in a similar manner to gaining talents. Increasing a character’s psy rating represents that character unlocking additional psychic potential, and becoming more and more powerful. The farther along a psyker progresses, the harder it becomes for him to strain his limits and grow in power, however. To increase his psy rating, the Acolyte spends experience points equal to 200x the psy rating to which he wishes to advance. So, if a psyker with a psy rating of 2 wants to increase his psy rating to 3, he must pay 3 x 200 xp, a total of 600 experience points. An Acolyte can advance his psy rating multiple times. Each time this is done, his psy rating increases by 1, to a maximum of 10. Note that an increase in psy rating does not provide additional psychic powers, only more control over them.
 
-193 ChaPter vi: PsyChiC PoWers
-
 <!-- page 195 -->
 
 ### PsyChiC disCiPlines
@@ -7502,10 +6970,6 @@ When a psyker wishes to use a psychic power, he must first choose how much power
 #### steP 1: determine PsyChiC strength
 
 Whenever a psyker uses a power, he is drawing energy from the Warp and channelling it into physical effects. However, opening such a conduit is always dangerous, and the psyker incurs a chance of causing disturbances in the Immaterium that have undesired side-effects. In extreme cases, these disturbances may even lead to the opening of an uncontrolled rift between reality and the Warp, with potentially fatal consequences. By minimising the amount of power he draws, a psyker can reduce the chances of horrible side-effects such as Psychic Phenomena or Perils of the Warp (see page 195). When using a psychic power, the psyker must choose an effective psy rating for the power that is equal to or below his base psy rating. This value must be at least 1. The psyker receives a +10 bonus to his Focus Power test for every point the chosen effective psy rating is below his base psy rating. Additionally, the effective psy rating of a psychic power determines how potent the effects of the power will be when used (see Step 3).
-
-194
-
-Chapter VI: psyChIC powers
 
 #### Pushing
 
@@ -7577,8 +7041,6 @@ Psykers are especially attuned to the Warp around them, able to sense the curren
 
 When a psyker reaches into the Warp, there is always the chance of the Empyrean bleeding into reality. Sometimes this manifestation is unique to the psyker, but in general it is as unpredictable as the Warp itself. Some effects can include a drop in temperature, ghostly voices, feelings of unease, or nearby vegetation shrivelling and dying. In rare instances, even full-scale Warp breaches can occur. The precise effects a vary based on the nature of the psyker: the Sanctioned Psykers of the Imperium, the Librarians of the Adeptus Astartes, and the traitorous Sorcerers of the Chaos Space Marines draw on less power but can use it more safely,. Unsanctioned psykers and mortal wyrds are subject to harsher effects, but can draw more deeply in return. Those who are not mortal (that is, those with the Daemonic trait) remain largely unperturbed by such trivial fluctuations of the Warp, and suffer far less severe phenomena. These varying effects are described on Table 6–1: Psychic Strength. If the psyker rolled doubles (or if the power was pushed, any roll except doubles) during his Focus Power test, a phenomenon occurs and the psyker must roll on Table 6–2: Psychic Phenomena on page 196. Particularly high rolls on this table can result in the psyker having to also roll on Table 6–3: Perils of the Warp on page 197. A few powers, as noted in their descriptions, cause other effects upon the material world when they manifest.
 
-195 Chapter VI: psyChIC powers
-
 <!-- page 197 -->
 
 ### Table 6–2: Psychic Phenomena
@@ -7637,10 +7099,6 @@ Warp Madness: A violent ripple of tainted discord causes all characters (except 
 
 75+ Perils of the Warp: The Warp opens in a wild maelstrom of unnatural energy. Roll on Table 6–3: Perils of the Warp (page 197).
 
-196
-
-Chapter VI: psyChIC powers
-
 <!-- page 198 -->
 
 ### Table 6–3: Perils of the Warp
@@ -7693,8 +7151,6 @@ Annihilation: The psyker is immediately burned to ashes by the screaming fires o
 
 100+
 
-197 Chapter VI: psyChIC powers
-
 <!-- page 199 -->
 
 ### Psy ratings in PsyChiC PoWers
@@ -7708,10 +7164,6 @@ Some psychic powers can be sustained for a prolonged period of time, as noted in
 At the GM’s discretion, PCs and particularly important NPCs can attempt to break free from powers being sustained against them. After a duration determined by the GM, such a character can attempt the same Opposed test to resist the power again; if the character wins the Opposed test, he breaks free of the power. PsyChiC bolts
 
 A number of powers produce blasts or energy bolts that inflict harm in a manner not dissimilar to a weapon. These powers all follow the same basic rules. The psyker must nominate a single target within range and line of sight; if the Focus Power test is successful, then the target is hit. See page 226 to determine the Hit Location, using the Focus Power test as the attack test. There are three further variations on this: Psychic Barrages, Psychic Storms, and Psychic Blasts. Psychic Bolts of all kinds can be dodged as if they were any other kind of ranged attack. A successful Dodge test is sufficient to avoid a normal Psychic Bolt. Dodging a Psychic Storm or Psychic Blast is resolved in the same way as dodging Auto-Fire or Area Effect attacks, respectively (see page 220).
-
-198
-
-Chapter VI: psyChIC powers
 
 #### PsyChiC barrage
 
@@ -7743,8 +7195,6 @@ All psychic powers fall under one of the many psychic disciplines, and are organ
 
 Each psychic power is presented using the following format: Name: The power’s name. Value: This number represents the amount of experience required to learn the power. Psychic powers are purchased with experience points. Prerequisite: Some techniques require the psyker to have first learnt other ways to use his abilities. He must possess the powers (or other prerequisites) listed in order to learn the power. Action: The Focus Power action (see page 221) required to activate the power. This is usually a Free Action, Half Action, Full Action, Reaction, or an Extended Action. Focus Power: This states the characteristic used in Focus Power tests to activate this power (normally Willpower, but occasionally other characteristics are used), and whether the Focus Power test is Opposed. The difficulty of the power is also noted here. Range: The range at which the power can be used is usually expressed in metres or kilometres, multiplied by the PR at which the power was used. If the range is a radius, this is always measured with the psyker at its centre. Radius applies to a sphere around the psyker and so will extend up, down, and in every other direction. Sustained: This states whether the power can be sustained (see page 198), and what action is required to sustain the power. This entry will always be one of the following: No, Free Action, Half Action, or Full Action. Subtype: This denotes the specific action subtypes for the Focus Power test of the power. For more information on action subtypes see page 218. Effect: This details the power’s rules, including variables that the psyker’s effective psy rating, or the degrees of success from the Focus Power test, have on the power’s final strength. Whenever a power’s description refers to the psyker’s psy rating, it means the psyker’s effective psy rating for the power, not his base psy rating. Psychic Phenomena: Some unusual powers cause alternate or additional Psychic Phenomena. If the power uses only the normal Psychic Phenomena rules, this section will be absent.
 
-199 Chapter VI: psyChIC powers
-
 <!-- page 201 -->
 
 ### biomanCy
@@ -7758,10 +7208,6 @@ The psyker lashes at his target with tendrils of Warp energy. The vile power qui
 #### enduranCe
 
 Focussing his mind on the injured bodies of his allies, the psyker energises their biology, initiating rapid cell growth. In moments, shattered bones re-knit, gaping wounds close and heal, and the effects of combat damage disappear. Value: 300 xp Prerequisite: Toughness 30 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 3 metres x psy rating radius Sustained: No Subtype: Concentration Effect: A number of allies in range equal to the psyker’s psy rating, plus the psyker himself, recover wounds equal to half the psyker’s psy rating, rounded up. They can also immediately overcome the effects of Pinning. This power is incredibly taxing and requires at least 12 hours of recovery before it may be used again.
-
-200
-
-Chapter VI: psyChIC powers
 
 #### haemorrhage
 
@@ -7843,8 +7289,6 @@ psy rating 4
 
 Effect: The psyker nominates a single target in range and line of sight who opposes this power with a Toughness test. If the target fails to resist the power, he suffers 1d10 + psy rating Toughness damage, and the psyker gains Unnatural Toughness (1) trait, with its value increased by 1 for every full 5 points of Toughness damage the power inflicts. This Unnatural Toughness trait remains for as long as the power’s effect persists.
 
-201 Chapter VI: psyChIC powers
-
 <!-- page 203 -->
 
 #### shaPe flesh
@@ -7860,10 +7304,6 @@ psyChiC barrage S M I t e
 rng 20m X pr dMg 1d10+pr (E) pen 4
 
 #### speCial: —
-
-202
-
-Chapter VI: psyChIC powers
 
 #### WarP sPeed
 
@@ -7897,8 +7337,6 @@ So accurate are the diviner’s premonitions, that he can predict the exact mome
 
 In one of the most viscerally intense applications of the Divination discipline, the psyker witnesses solid and perfectly lifelike visions of his own future. Peering into moments yet to come, he can use this information to ensure or avoid future fates. Value: 400 xp Prerequisites: Perception 45, Willpower 45 Action: Full Action Focus Power: Hard (–20) Psyniscience test Range: 5 metres x psy rating radius Sustained: No Subtype: Concentration Effect: The psyker gains a number of re-rolls equal to his psy rating that last until the beginning of the his next turn. For the duration of that round, whenever the psyker or an ally in range makes a test or damage roll, the psyker may spend one of the rerolls to allow that ally to re-roll all dice involved in the roll. If the psyker is killed or rendered Unconscious before the beginning of his next turn, all remaining re-rolls are lost.
 
-203 Chapter VI: psyChIC powers
-
 <!-- page 205 -->
 
 ### gm guidanCe: divination
@@ -7908,10 +7346,6 @@ Some Divination powers allow a psyker to see visions of the past or future. Beca
 #### PresCienCe
 
 The psyker sees brief, fuzzy flashes into his immediate future, which he can use to guide the warband’s aim against their enemies. Though the glimpses are short, such foretelling can mean the difference between life and death when in combat. Value: 200 xp Prerequisite: Psyniscience Rank 1 Action: Half Action Focus Power: Challenging (+0) Psyniscience test Range: 3 metres x psy rating radius Sustained: Half Action Subtype: Concentration Effect: For the duration of this power, the psyker and a number of allies equal to his psy rating within range, gain a bonus to their Weapon Skill and Ballistic Skill tests equal to twice the psyker’s psy rating. Allies affected by this power lose its benefit as soon as they move out of range.
-
-204
-
-Chapter VI: psyChIC powers
 
 #### sCrier's gaZe
 
@@ -8015,8 +7449,6 @@ ignore cover when shooting
 
 Focus Power: Difficult (–10) Psyniscience test Range: Self Sustained: No Subtype: Concentration Effect: The vision lasts for a number of seconds equal to the twice the psy rating, and can be from the subject’s future or past a number of days equal to the psy rating. The higher the psy rating, the more the psyker can control what his flashes focus on (at the GM’s discretion).
 
-205 Chapter VI: psyChIC powers
-
 <!-- page 207 -->
 
 ### PyromanCy
@@ -8036,10 +7468,6 @@ psyChiC barrage f l A M e B r e A t h
 rng 20m X pr dMg 1d10+2+2Xpr (E) pen 0
 
 #### speCial: Flame
-
-206
-
-Chapter VI: psyChIC powers
 
 #### fiery form
 
@@ -8151,8 +7579,6 @@ rng 10m X pr dMg 2d10+3Xpr (E) pen 0
 
 #### speCial: Blast (pr), Flame
 
-207 Chapter VI: psyChIC powers
-
 <!-- page 209 -->
 
 #### maniPulate flame
@@ -8178,10 +7604,6 @@ psyChiC bolT S P o n t A n e o u S c o M B u S t I o n
 rng 20m X pr dMg 1d10+2+2Xpr (E) pen 0
 
 #### speCial: Flame
-
-208
-
-Chapter VI: psyChIC powers
 
 #### sunburst
 
@@ -8226,8 +7648,6 @@ Though it offers no physical attack, this power is nonetheless one of the most d
 #### obJuration meChaniCum
 
 With this power, the psyker reaches into and disrupts the inner workings of nearby machines, jamming gears, blowing fuses, and severing power couplings. Those who rely on technology find themselves bereft of their support and helpless. Value: 300 xp Prerequisite: Intelligence 40 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a point anywhere within range and line of sight. This power creates a Haywire Field (see page 147) centred at this point, with a radius in metres equal to the psyker’s psy rating.
-
-209 Chapter VI: psyChIC powers
 
 <!-- page 211 -->
 
@@ -8285,10 +7705,6 @@ Summon a swirling torrent of Warp energy
 
 The psyker uses his unnatural control of the physical world to amplify a sound to impossible levels. From clapping his hands together, stamping on a hab floor, or even shouting, the psyker creates a sound that transforms into a powerful shockwave, bursting eardrums and knocking people offtheir feet. Value: 300 xp Prerequisite: Willpower 50 Action: Half Action Focus Power: Challenging (+0) Willpower test Range: Self
 
-210
-
-Chapter VI: psyChIC powers
-
 400 xp
 
 Sustained: No Subtype: Attack, Concentration Effect: Each character in the area of effect (other than the psyker) suffers the damage below. He is also pushed directly away from the psyker a number of metres equal to the psyker’s psy rating.
@@ -8331,8 +7747,6 @@ rng — dMg 2d10+4Xpr (X) pen †
 
 speCial: Blast (2xpr), †pen=current vortex raDius
 
-211 Chapter VI: psyChIC powers
-
 <!-- page 213 -->
 
 ### telePathy
@@ -8346,10 +7760,6 @@ Demonstrating the superiority of his mutant mind, the telepath subverts his foe�
 #### erasure
 
 With a surgeon’s skill, the psyker opens up his target’s mind and slices away a memory, removing it forever. This power is of immense utility to an Inquisitor’s work, particularly one who wishes to operate discreetly, without the usual mess of an execution. Value: 100 xp Prerequisite: Fellowship 40 Action: Full Action Focus Power: Challenging (+0) Opposed Willpower test Range: 5 metres x psy rating Sustained: No Subtype: Concentration Effect: The psyker chooses a single foe in range and line of sight who opposes this power with a Willpower test. If he fails, the psyker removes a memory of a recent event from the target’s mind. The psyker can only remove an amount of time from the target’s memory up to 10 x PR minutes, and the event removed cannot have occurred more than PR hours prior to the use of this power. The enemy is left with a gap in his memory, with no recollection of what occurred during that time.
-
-212
-
-Chapter VI: psyChIC powers
 
 #### halluCination
 
@@ -8451,17 +7861,11 @@ rng 10m X pr dMg 1d10+2+2Xpr (X) pen 0
 
 speCial: concussive (1)
 
-213 Chapter VI: psyChIC powers
-
 <!-- page 215 -->
 
 #### PuPPet master
 
 In the ultimate expression of telepathic power, the psyker utterly crushes his target’s will, locking him away in a dark corner of his own mind and taking complete control of his body. After recovering their wits, those subjected to this power are often struck with bouts of insecurity, never certain again if their actions are truly their own. Value: 400 xp Prerequisite: Fellowship 55 Action: Full Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: Special Subtype: Concentration Effect: The psyker nominates a single target in range and line of sight with total wounds no greater than 3 times the psyker’s psy rating, who opposes this power with a Willpower test. If the target fails to resist the power, it is controlled by the psyker like a puppet. For the duration of the power, the psyker can divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at –10 due to the crudity of the control. If at any point the psyker would make the target perform a potentially suicidal action, the target can attempt a Challenging (+0) Opposed Willpower test to try to break free of the power. Additionally, the power breaks as soon as the target moves out of range.
-
-214
-
-Chapter VI: psyChIC powers
 
 #### telePathiC link
 
@@ -8507,8 +7911,6 @@ Each character in an encounter gets one turn each round, during which he can per
 
 A character can perform one or more actions during his turn. Actions represent tasks the character might want to undertake, from moving down a corridor or into cover, to firing his gun at the enemy. When performing multiple actions, the character can execute them in any order he chooses. Actions are described in detail on page 217.
 
-216
-
 ### Combat overvieW
 
 Combat is usually resolved using structured time divided into rounds, turn, and actions. Each character (including NPCs), takes one turn each round. Although the action during combat is happening nearly simultaneously in the game world, the different turns during a round are taken in a specific order to keep things organised. The order of these turns is determined by Initiative at the beginning of a combat encounter. When a new combat begins, follow these steps to determine what happens:
@@ -8534,8 +7936,6 @@ Once each character has taken a turn, the round is over. Any lingering effects t
 steP 6: enCounter ends
 
 Continue to repeat Steps 4 and 5 until the combat is finished, or until the non-combat event (the discovery of an explosive ready to detonate, for example) that triggered the switch into structured time is resolved.
-
-Chapter VII: Combat
 
 <!-- page 218 -->
 
@@ -8567,8 +7967,6 @@ A Half Action is fairly simple; it requires some effort or concentration, but no
 
 A Reaction is a special action made in response to some event, such as an attack. A character receives one Reaction each round, which he can only use when it is not his turn. Examples include making an Evasion test to avoid an attack.
 
-217 Chapter VII: Combat
-
 <!-- page 219 -->
 
 #### free aCtions
@@ -8585,8 +7983,6 @@ In addition to its type, every action is also categorised into one or more subty
 
 During his turn, a character may perform one Full Action or two different Half Actions. A character could, for example, make a Charge action (Full Action) or make an Aim action and a Standard Attack action, such as shooting (two Half Actions). It is important to remember that a round is only a few seconds long, so the character’s turn within that round is but a few moments. Any action can be combined with talking, banter, battle cries, and other short verbal expressions—these are considered Free Actions—but it is left to the GM to decide what a player might be able to say in that amount of time. A wry aside to a companion or a terse insult of an enemy is always reasonable, but recounting the intimate details of one’s legendary seven duels to the death between swings of a power sword should probably count as something more than just a Free Action. Most actions are started and completed within the active character’s same turn. For example, a character does not begin a Charge on one turn and finish it on a later turn in a later round; he performs the entire Charge (which is a Full Action) at once during his turn. However, there are two broad exceptions: Reactions can only be performed when it is not the reacting character’s turn, and Extended Actions always take more than one round to complete. Characters can only take one action with the Attack subtype and one action with the Concentration subtype during their turn. They can still take Reactions with the Concentration or Attack subtype during the same round, since this does not happen during their turn. Note that sustaining psychic powers (most of which have the Concentration subtype) does not count as taking actions.
 
-218
-
 aCtion desCriPtions These actions provide players with options in structured time.
 
 #### aim
@@ -8596,8 +7992,6 @@ Type: Half Action or Full Action Subtype: Concentration The active character tak
 #### all out attaCk
 
 Type: Full Action Subtypes: Attack, Melee The character makes a furious melee attack at the expense of personal safety. He attacks by making an Easy (+30) Weapon Skill test, and if he succeeds, the character inflicts 1 hit on his target. However, whether he succeeds or fails, the character cannot attempt Evasion reactions until the beginning of his next turn. A character cannot combine an Aim action with an All Out Attack.
-
-Chapter VII: Combat
 
 <!-- page 220 -->
 
@@ -8631,8 +8025,6 @@ Type: Half Action Subtype: Miscellaneous Heavy weapons must be braced before the
 
 Type: Full Action Subtypes: Attack, Concentration, Melee or Ranged The active character attempts to attack a specific or vulnerable area on his target. The attacker declares a location on his target (e.g. Head, Body, Left Arm, Right Arm, Left Leg, or Right Leg) and makes an attack following all the rules for Standard Attacks, except the test is either a Hard (–20) Weapon Skill or Ballistic Skill test (depending on whether the attack is melee or ranged). If he succeeds, he skips the Determine Hit Location step of the attack and instead inflicts one hit on the declared location. At the GM’s discretion, this attack can be used to aim at specific locations on creatures or within the environment, such as shooting a door lock from across the room or disabling a wall-mounted vid-recorder. This attack does not gain the usual +10 bonus for Standard Attacks.
 
-219 Chapter VII: Combat
-
 <!-- page 221 -->
 
 #### Charge
@@ -8655,8 +8047,6 @@ Type: Full Action Subtype: Movement The character breaks offfrom melee combat an
 
 Type: Reaction Subtype: Movement (Dodge) or Melee (Parry) After a character is hit from an attack, but before damage is rolled, he can attempt to negate the hit by making a Dodge or Parry test. A character must be aware of the attack in order to make the test (and cannot be Surprised). If he succeeds on the test, he gets out of the way at the last moment; the hit is negated and the attack is considered to have missed (and thus no damage is rolled). If the Evasion test fails, the attack connects and deals damage normally.
 
-220
-
 If the attack is a ranged attack, he must test his Dodge skill. If the attack is a melee attack, he may test either his Dodge or his Parry skill. The default difficulty for this test is Challenging (+0) before any applicable modifiers (see pages 104 and 112 for common test modifiers). Reactions cannot be used during the his own turn, so he cannot Dodge/Parry attacks made via Overwatch or when he flees from combat during his own turn, and so on.
 
 evading auto-fire, multiPle attaCks, and area effeCt attaCks Some attacks—such as those made with grenades, flamers, or guns firing semi-automatic or fully-automatic bursts—are especially difficult to avoid. When Dodging an area effect weapon (such as a weapon with the Blast or Spray qualities), a successful Dodge test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility bonus in metres. If the character would need to move further than this to avoid the attack, or is unable to be moved out of the way due to an obstruction of some sort (such as the confines of a tight corridor), then he automatically fails the test. When Evading Swift Attacks, Lightning Attacks, Full Auto Bursts, Semi-Auto Bursts, attacks from weapons with the Twin-Linked quality, or any other attacks that would inflict multiple hits, each degree of success on the Evasion test negates one additional hit. When Evading attacks from weapons with the Storm quality, each degree of success on the test negates two hits. If the character cancels all of the hits an attack would inflict, the attack is considered a miss.
@@ -8673,8 +8063,6 @@ Sometimes the best course of action in combat is to get away from danger by any 
 
 If a character is engaged in melee with one or more opponents and undertakes an action with a Movement subtype to leave combat with them (such as fleeing or moving to another target) other than the Disengage Action, each of his opponents may immediately make a Standard Attack action against him as a Free Action.
 
-Chapter VII: Combat
-
 <!-- page 222 -->
 
 #### foCus PoWer
@@ -8690,8 +8078,6 @@ Type: Half Action Subtypes: Attack, Ranged The character grips his gun tightly a
 Type: Half or Full Action Subtype: Attack, Melee This action is only used when a character is already engaged in a Grapple (see page 228 for full rules on starting a Grapple). If the active character is controlling the Grapple, the first thing he must do on his turn is declare Grapple as a Full Action in order to maintain the Grapple; if he does not declare Grapple as his Full Action, the Grapple immediately ends. After that, he can choose one of the following Controller Grapple Options:
 
 • Damage Opponent: The controller of the Grapple can attempt to damage his opponent with brute force by making an Opposed Strength test with the Grappled opponent. If the active character wins, he inflicts unarmed damage (1d5–3+SB) to his opponent’s Body location and one level of Fatigue. If the grappled opponent wins the Opposed Strength test, no damage is dealt, but he remains Grappled. This test can benefit from Assistance. • Throw Down Opponent: The controller of the Grapple can attempt to wrestle his Grappled opponent to the ground by making an Opposed Strength test. This test can benefit from Assistance. If the active character wins, the Grappled opponent becomes Prone. The controller can choose to end the Grapple at this point as a Free Action, or may continue to Grapple the Prone opponent, gaining a +10 to all further Opposed tests made during this Grapple until the Prone opponent manages to stand (assuming he is able to). This bonus is in addition to the standard +10 gained when attacking Prone opponents. • Push Opponent: The controller can attempt to force his Grappled opponent to move. This is resolved with an Opposed Strength test, which can benefit from Assistance. If the active character succeeds, he pushes his opponent one metre in a direction of his choice, plus one additional metre for each degree of success. This pushed distance cannot exceed the active character’s Half Move distance. The active character must move with his Grappled opponent in order to maintain the Grapple, or he can choose to let go of his opponent as a Free Action, which ends the Grapple, but allows the active character to keep his ground.
-
-221 Chapter VII: Combat
 
 <!-- page 223 -->
 
@@ -8713,8 +8099,6 @@ Type: Half Action Subtypes: Concentration, Melee (Parry), Ranged (Dodge) The cha
 
 Type: Full Action Subtype: Movement The character can Jump vertically, or Leap horizontally. See page 247 for details on jumping and leaping.
 
-222
-
 #### knoCk doWn
 
 Type: Half Action Subtypes: Attack, Melee The attacker smashes his opponent in the hopes of knocking him offhis feet. The active character makes an Opposed Strength test against the target, with a +10 bonus if he is using this action as part of a Charge action or immediately after making a Half Move action. If the attacker wins, the target is knocked Prone and must use a Stand action in his turn to regain his feet. If the attacker succeeds by two or more degrees of success, he can choose to inflict 1d5–3+SB Impact damage and one level of Fatigue on the target. If the target wins the test, he keeps his footing. If the target wins by two or more degrees of success, the attacker is knocked Prone instead.
@@ -8726,8 +8110,6 @@ Type: Half Action Subtypes: Attack, Melee This action can only be taken if the a
 #### manoeuvre
 
 Type: Half Action Subtypes: Melee, Movement By using superior footwork and aggression, the attacker can force his opponent to move by making an Opposed Weapon Skill test with his opponent. If he succeeds, the opponent must move one metre in the direction of the attacker’s choice. If desired, the attacker can advance one metre as well. The opponent cannot be forced into another character or some other obstacle (such as wall), but can be pushed offledges.
-
-Chapter VII: Combat
 
 <!-- page 224 -->
 
@@ -8767,8 +8149,6 @@ Type: Full Action Subtype: Movement The active character runs, covering a distan
 
 Type: Half Action Subtypes: Attack, Ranged With precision and discipline, the active character fires a short, controlled burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semiautomatic fire to take this action. If the character has such a weapon in each hand, both capable of semi-automatic fire, he can fire both with this action (see Two-Weapon Fighting on page 228). If he is wielding a Heavy weapon, it must be braced as normal. The attacker makes a Challenging (+0) Ballistic Skill test. A dice result of 94 or higher indicates the weapon has jammed (see the sidebar on page 224). If he hits, he scores a hit for the initial degree of success plus an additional hit for every two additional degrees of success. The number of total hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 7–2: Multiple Hits above to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the test (see The Attack on page 226). If the character is armed with two weapons, and has the appropriate talents, he can make a secondary attack with his other weapon as part of this action. This follows the standard rules for Two-Weapon Fighting on page 228.
 
-223 Chapter VII: Combat
-
 <!-- page 225 -->
 
 ### sPray and Pray
@@ -8787,8 +8167,6 @@ Type: Half Action Subtypes: Attack, Melee or Ranged The active character makes e
 
 Type: Full Action Subtypes: Attack, Melee If the active character is unarmed or armed with a melee weapon, he can strike to Stun instead of attempting to land a deadly blow. He makes a Hard (–20) Weapon Skill test targeting an enemy with whom he is engaged in melee. If he succeeds, roll 1d10 and add the attacker’s Strength bonus. This result is compared to the target’s total of his Toughness bonus +1 per Armour point protecting his head. If the attacker’s roll is equal to or higher than this value, the target is Stunned for a number of rounds equal to the difference between the two values and gains one level of Fatigue.
 
-224
-
 #### suPPressing fire
 
 Type: Full Action Subtypes: Attack, Ranged The active character unleashes a hail of firepower to force his opponents to take cover. This action requires a weapon capable of semi-automatic or fully automatic fire (see page 144, Rate of Fire). When Suppressing Fire is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 30° (if the weapon is fired in semiautomatic mode) or 45° arc (if full automatic firing is used) in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full Auto and Semi-Auto Burst actions) and expends the appropriate ammo. All targets within the kill zone must make a Difficult (–10) Pinning test or become Pinned as per page 230. If the attacker fired a Full Auto burst, the Pinning test is Hard (–20) instead. The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst actions. Instead the character makes a Hard (–20) Ballistic Skill test to see if his gunfire has hit anything. A roll of 94–100 on the test indicates the weapon has jammed (see Weapon Jams below). If the Ballistic Skill test succeeds, the GM assigns the hit to a random target within the kill zone, with every extra two degrees of success scoring an extra hit against another random victim. The number of hits scored cannot exceed the weapon’s semi-automatic or fully automatic rate of fire, and use Table 7–2: Multiple Hits on page 223 to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill test.
@@ -8796,8 +8174,6 @@ Type: Full Action Subtypes: Attack, Ranged The active character unleashes a hail
 ### WeaPon Jams
 
 Weapons can jam through extreme age, maltreatment of their machine spirit, or just plain poor design. An unmodified result of 96–100 on a Ranged attack indicates the weapon has jammed. This means the attack automatically misses, and the weapon cannot be fired until the jam is cleared. Clearing a jam is a Full Action that requires a Ballistic Skill test. If the character attempting to clear the jam succeeds on the test, then the jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If he fails on the test, the weapon is still jammed, though he can attempt to clear it again next round. Some weapons, such as plasma guns, grenades, and missiles, carry extra risks associated with jamming. For these weapons, refer to their descriptions and weapon special qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of jamming; this is described within the Semi-Auto Burst, Full Auto Burst, and Suppressing Fire actions.
-
-Chapter VII: Combat
 
 <!-- page 226 -->
 
@@ -8817,8 +8193,6 @@ Type: Half, Full, or Extended Action (varies by circumstance) Subtypes: Concentr
 
 If a player wants to do something not covered by the usual actions, the GM should make a judgement call about how long something might take and what type of action it would be. Generally, most actions should be resolved with some sort of test: a characteristic test, skill test, or Opposed test. The GM should keep in mind that a round is only about five seconds long, which is a very limited amount of time to accomplish a task.
 
-225 Chapter VII: Combat
-
 <!-- page 227 -->
 
 ### the attaCk
@@ -8832,8 +8206,6 @@ Arbitrator Kol Merlow wants to use a Standard Attack action to shoot his autogun
 #### steP tWo: attaCker makes a test
 
 After the modified characteristic has been determined, the attacker makes a Weapon Skill test if he is performing a melee attack, or a Ballistic Skill test if performing a ranged attack. Either of these is resolved like any other test. If the roll is equal to or less than the modified characteristic, the attack hits.
-
-226
 
 EXAMPLE
 
@@ -8871,8 +8243,6 @@ D100 ROLL LOCATION
 
 86–100 Left Leg
 
-Chapter VII: Combat
-
 <!-- page 228 -->
 
 #### steP four: attaCker determines damage
@@ -8905,8 +8275,6 @@ EXAMPLE
 
 Merlow’s autogun shot has struck the cultist’s body for 11 total Damage. The GM notes the target’s Toughness bonus is 3 and he is wearing a Mesh Combat Cloak, which provides 4 points of Armour. The autogun has no Pen value, so the cultist can apply 7 total damage reduction to the attack. This means he suffers only 4 damage, and since he has 10 wounds, he could suffer 6 more damage before being in serious danger. Screaming a curse and beseeching his terrible gods, the cultist draws his rune-encrusted axe and charges the Arbitrator, seeking bloody retribution!
 
-227 Chapter VII: Combat
-
 <!-- page 229 -->
 
 ### unarmed Combat
@@ -8919,15 +8287,11 @@ Instead of inflicting damage with an unarmed attack, a character can attempt to 
 
 Many warriors fight with a weapon in either hand, and there are advantages and disadvantages to this style of fighting. While it offers some improved opportunities to make attacks, it also reduces the chances of successfully striking a target. The character can use any melee weapons or ranged weapons that can be reasonably used in one hand. These are generally Pistol class ranged weapons (though some Basic class weapons can have modifications that allow them to be used with one hand, or simply used with a penalty as per page 144), and melee weapons that note they are one-handed weapons in their descriptions. • The character can use either hand to make an attack. • If the character has the Two-Weapon Wielder talent, he can attack with both weapons, but each attack suffers a –20 penalty to the Weapon Skill or Ballistic Skill test. • If the character has the Ambidextrous talent, the penalty to the attack is lessened. His penalty for fighting with two weapons drops to –10, but note that other talents or situational modifiers can possibly further affect these modifiers. • If the character is wielding at least one melee weapon, he may use the Parry skill to perform an Evasion reaction once each round as normal with this weapon, though he still cannot Evade more than once in a round.
 
-228
-
 • If a character with the Two-Weapon Wielder (Melee) talent is armed with two melee weapons, he can perform a melee Attack action (either a Standard Attack, Swift Attack, or Lightning Attack) with one of these weapons. He can then perform a melee Attack action (either a Standard Attack, Swift Attack, or Lightning Attack) with the other weapon, with any applicable modifiers to the test. These attacks can be made against any target in melee. • If a character with the Two-Weapon Wielder (Ballistic) talent is armed with two Pistols (or other ranged weapons that can reasonably be wielded in one hand), he can perform a ranged Attack action (either a Standard Attack, Semi-Auto Burst, or Full-Auto Burst) with one of these weapons. If he does so, he can then perform another ranged Attack action (either a Standard Attack, Semi-Auto Burst, or Full Auto Burst) with his second weapon. • When firing a ranged weapon with each hand, the character may fire each weapon on a different mode, for example, one on full automatic and one on semi-automatic. When firing a full automatic weapon in each hand, the character can only lay down one area of suppressive fire. • If a character with the Two-Weapon Wielder (Melee) and Two Weapon Wielder (Ballistic) talent is armed with a Melee weapon in one hand and a one-handed ranged weapon in the other, he may perform a melee attack action (either a Standard Attack, Swift Attack, or Lightning Attack) or ranged attack action (such as Standard Attack, Semi-Auto Burst, or Full Auto Burst) with one weapon. He may then make a second melee attack action or ranged attack action with his secondary weapon. Any ranged weapon hits must be inflicted upon targets in melee. Resolve each attack separately by testing Weapon Skill for the melee weapon and Ballistic Skill for the ranged weapon. • The character can fire two weapons at different targets, though the targets must be within 10 metres of each other.
 
 ### taCtiCal Combat maPs (oPtional)
 
 During large combats, some players might want visual references to help keep track of enemy positions, as well as their own. The GM can accomplish this by sketching out simple overhead maps on paper, or using pre-made terrain mats that can be drawn on with dry-erase markers. Tactical combat maps can be created in any scale, and some roleplayers like to combine large-scale maps with miniatures where each map square represents one square metre. While tactical maps can be very useful, they are not necessary to play DARK HERESY. Many roleplayers prefer to use rich narrative descriptions to allow fellow players to simply imagine all the action. This requires players to keep a snapshot of the relative positions of all combatants in their heads, but it also allows for greater freedom in detailing the events of a combat. There is no one “right” method, though; any method that works best for the entire group is the best one for that group.
-
-Chapter VII: Combat
 
 <!-- page 230 -->
 
@@ -8989,8 +8353,6 @@ A character has an advantage when he and his allies engage the same foe in melee
 
 Weapon Skill tests made to hit unconscious or otherwise helpless targets automatically succeed with a number of degrees of success equal to the attacker’s Weapon Skill bonus. When rolling damage against such a target, roll the dice for damage twice and add the results. Prone and Stunned targets are not automatically considered Helpless Targets.
 
-229 Chapter VII: Combat
-
 <!-- page 231 -->
 
 #### higher ground
@@ -9016,8 +8378,6 @@ Being shot at is a terrifying experience at the best of times, and even the most
 #### being Pinned
 
 A Pinned character is busy trying to avoid getting shot, so may only take a single Half Action each turn, though he can take Free Actions and Reactions as normal. Additionally, he suffers a –20 penalty to all Ballistic Skill tests. If a Pinned character is in cover relative to the attacker that Pinned him, he may not leave it except to retreat (provided he can remain in cover while doing so). If he is not in cover when Pinned, he must use his next turn to reach cover. If there is no cover nearby, he must move away from the attacker that Pinned him. A character can make a Challenging (+0) Willpower test at the end of his turn to escape Pinning, in which case he may act as normal on his next turn. If the character has not been shot at since his last turn or is under cover, he gains a +30 bonus on this test. A character engaged in melee combat automatically escapes Pinning. Characters cannot initiate melee combat in an attempt to escape Pinning.
-
-230
 
 ### sCatter diagram
 
@@ -9052,8 +8412,6 @@ Size is an important factor when attacking foes because it is usually easier to 
 #### stunned targets
 
 Weapon Skill and Ballistic Skill tests to attack Stunned targets gain a +20 bonus.
-
-Chapter VII: Combat
 
 <!-- page 232 -->
 
@@ -9157,8 +8515,6 @@ Evading an attack whilst unable to see its source.
 
 Weapon Skill and Ballistic Skill tests made to attack whilst enduring harsh weather or unnatural conditions, such as heavy rain, an ash storm, or standing knee-deep in waves of fungus, suffer a –20 penalty unless stated otherwise for that situation.
 
-231 Chapter VII: Combat
-
 <!-- page 233 -->
 
 ## inJury T
@@ -9171,8 +8527,6 @@ Wounds are a measurement of how much punishment a character can take before suff
 
 Damage is physical trauma dealt to a character. Acolytes can suffer damage a number ways, including being shot by an autogun, stabbed by an rusted cultist blade, run over by a tank, exposed to the hard vacuum of space, and so forth. When a Player Character suffers damage, record the amount on his character sheet. That damage remains with the character until it is removed over time by natural healing, or the character receives medical attention (see page 244). Damage is cumulative; each time a character suffers damage, the amount is added to any previous damage he had. Each time a character is dealt damage, there are factors that might allow him to reduce it before it is applied to his total. By default, a character reduces incoming damage from each hit by an amount equal to his Toughness bonus. Armour can also help further reduce damage. If the source of the damage struck a location protected by armour, the incoming damage is reduced by an amount equal to the Armour points provided by the armour. It is important to note that some sources of damage ignore Armour and/ or Toughness; such cases are always detailed in the description of the damage source. As long as a character’s total damage is equal to or less than his wounds, his body still functions normally. If a character’s damage ever exceeds his wounds, he begins to take Critical damage.
 
-232
-
 #### damage tyPes
 
 All damage is divided up into four types: • Energy (lasers, fire, plasma) • Explosive (grenades, bolt rounds) • Impact (clubs, bullets, falling) • Rending (swords, blades, claws) If a source of damage does not specify a type, treat it as Impact. The type of damage inflicted is usually only important for determining Critical Effects resulting from Critical damage.
@@ -9180,8 +8534,6 @@ All damage is divided up into four types: • Energy (lasers, fire, plasma) • 
 #### CritiCal damage
 
 Whenever a character’s total damage exceeds his wounds, he begins to take Critical damage. Each time a character suffers Critical damage, he also suffers one or more Critical Effects. These are determined by consulting the appropriate Critical Effect table based on the affected location (Arm, Body, Head, or Leg) and the damage type (Energy, Explosive, Impact, or Rending). As with normal damage, Critical damage is cumulative and remains with the character until he either heals naturally over time or receives medical attention (see page 244). Each Critical Effect also has its own duration (sometimes permanent). If a Critically damaged character suffers more damage, the amount is added to his existing Critical damage and a new set of Critical Effects are applied based on his total Critical damage (assuming he is still alive). Note that this new Critical damage does not override or negate the previous Critical damage effects unless the two effects are mutually exclusive, in which case, use the most recent Critical damage effect.
-
-Chapter VII: Combat
 
 <!-- page 234 -->
 
@@ -9235,8 +8587,6 @@ Zero Fellowship
 
 In addition to the mechanical effects of receiving a wound, some players might want to play out the narrative effects of some of their character’s more brutal injuries. Perhaps a vicious wound to an Acolyte’s leg from a chainsword leaves him with a slight limp, or a scorching blast of fire to the head burns offhalf of his hair. Adding details like this can add to a character’s personality, and make important encounters much more memorable.
 
-233 Chapter VII: Combat
-
 <!-- page 235 -->
 
 ### Table 7–7: Energy Critical Effects – Arm
@@ -9289,10 +8639,6 @@ The target is completely encased in fire, melting his skin and bursting his eyes
 
 As above, but if the target is carrying any ammunition, roll 1d10: on a result of 6 or higher, it explodes. Each target within 1d5 10+ metres suffers a single hit for 1d10+5 Explosive damage to a randomly determined Hit Location. If the target carried any grenades or missiles, these detonate on the character’s corpse with their normal effects one round after his demise.
 
-234
-
-Chapter VII: Combat
-
 <!-- page 236 -->
 
 ### Table 7–9: Energy Critical Effects – Head
@@ -9344,8 +8690,6 @@ Energy sears through the bone, causing the leg to be severed. The target suffers
 The force of the attack reduces the leg to little more than a chunk of sizzling gristle. The target must make a Challenging (+0) 9 Toughness test or die from shock. He now suffers the Lost Leg condition (see page 243).
 
 In a terrifying display of power, the leg immolates and thick fire consumes the target completely. He dies in a matter of agonising 10+ seconds, his scorched corpse surrounded with smoke and flames.
-
-235 Chapter VII: Combat
 
 <!-- page 237 -->
 
@@ -9401,10 +8745,6 @@ Pieces of the target’s body fly in all directions as he is torn into bloody go
 
 As above, except anyone within 1d10 metres of the target is drenched in gore. Each affected character must make a Challenging 10+ (+0) Agility test or suffer a –10 penalty to Weapon Skill and Ballistic Skill tests for 1 round, as blood fouls his sight.
 
-236
-
-Chapter VII: Combat
-
 <!-- page 238 -->
 
 ### eXPlosive CritiCal effeCts
@@ -9457,8 +8797,6 @@ The leg explodes in an eruption of blood, killing the target immediately and sen
 
 As above, but if the target is carrying any ammunition it detonates, inflicting a single hit for 1d10+5 Impact damage to a randomly 10+ determined Hit Location upon each target within 1d10 metres (in addition to the hit noted above). If the target is carrying any grenades or missiles, these detonate immediately with their normal effects.
 
-237 Chapter VII: Combat
-
 <!-- page 239 -->
 
 ### Table 7–15: Impact Critical Effects – Arm
@@ -9510,10 +8848,6 @@ The force of the attack ruptures several of the target’s organs and knocks him
 The target jerks back from the force of the attack, throwing back his head and spewing out a jet of blood before crumpling to 9 the ground dead.
 
 As per the effect directly above, except the target’s lifeless form is thrown 1d10 metres directly away from the attack. Any target 10+ in the corpse’s path must make a Challenging (+0) Agility test or be knocked Prone.
-
-238
-
-Chapter VII: Combat
 
 <!-- page 240 -->
 
@@ -9569,8 +8903,6 @@ The hit rips apart the flesh of the leg, causing blood to spray out in all direc
 
 As above, but such is the agony of the target’s death that his terrible screams drown out all conversation within 2d10 metres for 10+ the rest of the round.
 
-239 Chapter VII: Combat
-
 <!-- page 241 -->
 
 ### Table 7–19: Rending Critical Effects – Arm
@@ -9622,10 +8954,6 @@ With a vile tearing noise, the skin on the target’s chest comes away revealing
 The powerful blow cleaves the target from gullet to groin, revealing his internal organs and spilling them on to the ground before 9 him. The target is now quite dead.
 
 As above, except that the area and the target are awash with slippery gore. For the rest of the fight, any character who moves 10+ within four metres of the target’s corpse must make a Challenging (+0) Agility test or fall Prone.
-
-240
-
-Chapter VII: Combat
 
 <!-- page 242 -->
 
@@ -9679,8 +9007,6 @@ In a single bloody hack the target’s leg is lopped off, spurting its vital flu
 
 As above, except that the tide of blood is so intense that, for the remainder of the encounter, any character who makes a Run or 10+ Charge action within 6 metres of the corpse must make a Challenging (+0) Agility test or be knocked Prone.
 
-241 Chapter VII: Combat
-
 <!-- page 243 -->
 
 ### Conditions and sPeCial damage
@@ -9690,8 +9016,6 @@ Common injuries are far from the only forms of bodily harm facing those who figh
 #### amPutated limbs
 
 Whenever a character loses a limb (besides his head, as that usually means instant death), he also suffers Blood Loss. If he survives the experience, he (or another character) must treat the stump. This does not require a test, but the character performing it must have training in the Medicae skill. If he succeeds, it heals properly and he is no longer in direct danger. If he does not receive treatment, however, roll 1d10; on a result of 8 or lower, he dies a horrible death from infection over the next 1d10 days. After losing a limb, a character does not remove damage through natural healing for 1d10+2 days.
-
-242
 
 #### lost hand
 
@@ -9704,8 +9028,6 @@ As with a lost hand, but a character cannot strap a shield to the arm since he n
 #### lost eye
 
 Losing one eye permanently reduces a character’s Ballistic Skill by 10. In addition, he suffers a –20 penalty to all skill and characteristics tests that rely on sight. Should a character have the misfortune to lose both eyes, he becomes Blinded.
-
-Chapter VII: Combat
 
 <!-- page 244 -->
 
@@ -9755,8 +9077,6 @@ Unconsciousness is usually a temporary state that typically results from excessi
 
 Though the human form has many vulnerabilities, human limbs can often be snapped, shattered, and shredded before they are lost completely. Limbs can be rendered Useless by certain Critical Effects. While a limb is Useless, its owner suffers all of the penalties associated with having lost that limb (see the Lost Hand, Lost Arm, Lost Eye, Lost Foot, and Lost Leg conditions starting on page 242). The limb is not actually severed, however, so its owner does not suffer Blood Loss and the other effects that accompany an Amputated Limb (as described on page 242).
 
-243 Chapter VII: Combat
-
 <!-- page 245 -->
 
 #### vaCuum
@@ -9768,8 +9088,6 @@ A character inevitably suffers damage during his battles in the name of the Empe
 #### lightly damaged
 
 A character is considered Lightly Damaged if he has taken damage equal to or less than twice his Toughness bonus. A Lightly Damaged character removes 1 point of damage per day through natural healing. If a Lightly Damaged character devotes an entire day to bed rest, he removes an amount of damage equal to his Toughness bonus. Once he removes all damage, a character ceases to be Lightly Damaged.
-
-244
 
 #### heavily damaged
 
@@ -9786,8 +9104,6 @@ Medical attention can range from the application of healing drugs to a successfu
 #### CybernetiC and bioniC rePlaCements
 
 It is possible—and often a good idea—to restore lost limbs with bionic replacements. In fact, sometimes an Acolyte might prefer to lop offa perfectly good arm to gain the benefits of having a cybernetic replacement to better honour the Omnissiah. See Chapter V: Armoury for how cybernetic and bionic replacements work as well as the process for obtaining them.
-
-Chapter VII: Combat
 
 <!-- page 246 -->
 
@@ -9867,8 +9183,6 @@ AGB PER MINUTE PER HOUR PER DAY
 
 10 240m 14km 140km
 
-245 Chapter VII: Combat
-
 <!-- page 247 -->
 
 ### Table 7–25: Treacherous Environment Agility Modifiers
@@ -9903,8 +9217,6 @@ While the standard time for marching is ten hours in a day, nothing is stopping 
 
 The rates as listed in Table 7–23: Structured Time Movement assume a relatively clear and uncluttered setting. This is rarely the case, however, as few combats take place on a clear day in empty hive habways or open fields, and there can be any number of obstacles present to hinder a character’s movement. Refuse strewn corridors, deep snow, thick fog, deep, soft sand, dense underbrush—these are but a few examples of the conditions that can complicate navigation. In such conditions, a character’s structured time Movement rate is halved (rounding up). In structured time, if a character takes a Run or Charge action in a treacherous environment, he must make a Challenging (+0) Agility test. Failure means he falls Prone at a point in his movement determined by the GM and based on the degrees of failure. The difficulty of this test can be further modified at the GM’s discretion based on any number of factors. See Table 7–25: Treacherous Environment Agility Modifier above for guidance.
 
-246
-
 ### Climbing
 
 There are many times in a character’s experience when the best way to reach a destination or bypass an obstacle is by climbing. Clambering over a fence, scaling a city wall, descending into a crevasse, and scaling up a wall to an ideal rooftop sniper position are all instances where climbing is required. Climbing is divided into two general categories depending on nature of the terrain: simple climbs and sheer surfaces.
@@ -9920,8 +9232,6 @@ Many surfaces are beyond the means of ordinary characters to climb, and often re
 #### abseiling
 
 If a character needs to descend a sheer surface quickly, he can attempt abseiling as opposed to climbing down. Abseiling requires climbing gear, a drop harness, or at least a good, stout line, and requires a Challenging (+0) Agility test. With one degree of success, the character descends at a rate of 10 metres per round, plus an additional metre for every additional degree of success. With one degree of failure, the descent rate is reduced to 5 metres per round. Failure by two or more degrees requires the character to make a Challenging (+0) Strength test or lose his grip—and if he is not wearing a drop harness or otherwise secured, he falls from his starting climbing position.
-
-Chapter VII: Combat
 
 <!-- page 248 -->
 
@@ -9947,8 +9257,6 @@ To make a Standing Horizontal Leap, a character must make a Challenging (+0) Agi
 
 As with Running Vertical Jumps, to make a Running Horizontal Leap a character must have a running start of at least four metres in a straight line. At the end of the movement, the character makes a Challenging (+0) Agility test. If he succeeds, he leaps a number of metres equal his Strength bonus, plus another half-metre for each additional degree of success beyond the first. If he fails, the character only leaps a number of metres equal to half of his Strength bonus (rounded up); each additional degree of failure beyond the first reduces the distance leapt by another half metre (to a minimum of one-half metre). For every four additional metres beyond the first four that the character runs before making the leap, he receives a +10 bonus to his Agility test (to a maximum of +30). If it is important, the height attained during a leap is equal to one quarter the distance leapt in metres rounded up.
 
-247 Chapter VII: Combat
-
 <!-- page 249 -->
 
 ### sWimming
@@ -9960,8 +9268,6 @@ Under ideal circumstances a character, does not need to make a tests to swim, bu
 Prolonged swimming, no matter the circumstances, is exhausting and potentially dangerous. A character can swim without consequence for a number of hours equal to his Toughness bonus. After that point, he must make a Challenging (+0) Toughness test at the end of each consecutive hour of swimming with a cumulative –10 penalty on each test beyond the first. If a character fails his Toughness test, he gains a level of Fatigue. If a swimming character falls unconscious due to Fatigue, he immediately slips beneath the surface and begins to Suffocate as per page 243. To determine distance covered for each hour of swimming, use Table 7–24: Narrative Time Movement (page 245) and use the character’s Strength bonus in place of his Agility bonus. Carrying, lifting, and Pushing obJeCts
 
 Under normal circumstances, it is not necessary to know exactly how much a character can carry, and common sense can serve as a guide in most instances. In general, an average character can reasonably carry a main weapon, such as a lasgun, autogun, or flamer, plus one or two secondary weapons like a pistol or melee weapon, along with a few clips of extra ammunition and several pieces of miscellaneous equipment in a rucksack, satchel, or similar container. It is not at all reasonable, however, for a character, even a very strong one, to be walking around with three heavy weapons and several thousand rounds of ammo for each, or for the character to have a backpack with every item from the gear section of the Armoury. There are, however, times when just how much a character can lift or carry is crucial information. The amount of weight a character can move is dependent on the sum of his Strength and Toughness bonuses. Compare that total to Table 7–26: Carrying, Lifting, and Pushing to find out the limits of a character’s might. It is important to note that certain traits and talents can increase these values.
-
-248
 
 ### Table 7–26: Carrying, Lifting, & Pushing
 
@@ -10023,8 +9329,6 @@ A character’s Carrying Weight is how much he can comfortably carry without suf
 
 A character’s Lifting Weight represents the maximum amount of weight he can pick up offthe ground. A character may attempt to move while holding a heavy load, but if that load exceeds his Carrying Weight, he is Encumbered. Lifting a heavy load is considered a Full Action. A character can attempt to lift more than his limit by making a Challenging (+0) Strength test. For every degree of success he scores, the character adds +1 to the sum of his Strength bonus and Toughness bonus for the purpose of determining limits. If the character scores two or more degrees of failure, he immediately suffers one level of Fatigue.
 
-Chapter VII: Combat
-
 <!-- page 250 -->
 
 #### Pushing Weight
@@ -10061,8 +9365,6 @@ A character or creature flying at Low Altitude is beyond normal melee range of l
 
 A character or creature flying at High Altitude is well beyond the reach of any attacks coming from the ground or from Low Altitude. Characters or creatures at High Altitude can only attack or be attacked by others at the same altitude.
 
-249 Chapter VII: Combat
-
 <!-- page 251 -->
 
 #### flying movement
@@ -10083,8 +9385,6 @@ On worlds with high gravity, all characters have their Agility bonus decreased b
 
 Characters in DARK HERESY are most likely to encounter zero gravity in space, especially when there has been a significant technological failure. Zero gravity is considered difficult terrain for determining movement, and making a Charge or Run action requires a Hard (–20) Agility test to avoid drifting offin a random direction. Characters who fail the Agility test are also considered Prone. A character starting a Move action in zero gravity must be adjacent to a floor, wall, ceiling, deck, or other secure object so that he has something to push offfrom.
 
-250
-
 ## vehiCle Combat
 
 “Strap in and ready your weapons; we’re about to ram!”
@@ -10094,8 +9394,6 @@ Characters in DARK HERESY are most likely to encounter zero gravity in space, es
 ombat is not limited to battles between personal opponents. On habways and battlefields alike across the galaxy, vehicles of all manner of sizes and power are part of Mankind’s struggle for survival. This section describes how players use vehicles in combat situations, including firing vehicle weapons, ramming, and resolving vehicle damage. Vehicles in DARK HERESY are designed to be integrated directly into structured time. Characters using vehicles in combat still occupy a normal slot in the Initiative order, still act during their turn, and still take actions via Half Actions, Full Actions, Reactions, and the like. A character embarked in a vehicle can perform many of his normal actions, and can also perform a number of actions exclusive to characters embarked in a vehicle as described on page 251. The actions that pertain to direct control over the vehicle usually require the character to be the vehicle’s operator (the main driver), while other actions such as firing a vehicle weapon can be performed by a passenger. driving a vehiCle
 
 To drive a vehicle, a character must have the relevant Operate skill. PCs might be able to drive simple ground vehicles untrained at the Game Master’s discretion (with a suitable penalty to any required skill tests) but driving a walker or piloting a skimmer would be beyond their expertise. When driving a vehicle, a character with training in the correct skill does not have to make skill tests to perform routine driving. The character is assumed to know how to start the vehicle, steer, and obey any relevant local driving customs or regulations. Skill tests come in when the character is attempting something particularly challenging, or is trying to operate the vehicle during combat or a similar high-stress situation. Running another person’s vehicle offof the road during a high-speed chase would require a skill test, for example. Deftly weaving a captured Eldar jetbike between the falling spires of a crumbling hive as it undergoes an orbital bombardment would require several. These skill tests can be standard or Opposed tests, depending on the situation. For instance, the aggressive driving example above would require an Opposed test against the other drivers involved, whereas the latter example would require several standard skill tests. Just like other forms of skill tests, Operate tests for vehicle use can be modified due to circumstances. Table 7–27: Difficult Terrain and Other Hazards on page 251 sums up some of the different types of conditions a vehicle can travel through, and the penalties such conditions imposes on any Operate tests. These penalties are cumulative with any other penalties or bonuses the vehicle or driver can be subject to, such as the vehicle type or any applicable vehicle traits.
-
-Chapter VII: Combat
 
 <!-- page 252 -->
 
@@ -10128,8 +9426,6 @@ Flowing water approximately 1 metre deep, rocky and unstable terrain, thick fore
 #### hit & run
 
 Type: Full Action Subtypes: Attack, Melee, Movement Some vehicles are small enough that they act more as personal transports. These include ganger bikes and Eldar Jetbikes, but also living steeds ridden into combat. Their drivers can coast past enemies at high speed, slashing their foes with handheld weapons as they move past. The attack is quick and brutal, with the driver often leaving his opponent in bloody ruin behind him. The vehicle’s operator makes a Difficult (–10) Weapon Skill test and the vehicle moves a distance up to its Tactical Speed. If the operator succeeded on his test, he inflicts a single hit upon a target within range with an appropriate melee weapon. If he fails the Weapon Skill test by three or more degrees of failure, the vehicle goes Out of Control (see page 255). Once the attack has been resolved, the operator may move the vehicle up to its Tactical Speed directly away from the target as a part of this action. The attack’s target cannot make a Free Attack against the vehicle or its passengers because of this movement. A character can only use this action if he is operating a vehicle with the Open-Topped trait. It cannot be used with a Walker unless it has the Living trait.
-
-251 Chapter VII: Combat
 
 <!-- page 253 -->
 
@@ -10167,10 +9463,6 @@ Attack, Concentration, Rider makes Hard (–20) Survival test with bonus equal t
 
 Tactical Manoeuvring Varies Movement Move Tactical Speed (Half) or twice Tactical Speed (Full), and turn 90°.
 
-252
-
-Chapter VII: Combat
-
 <!-- page 254 -->
 
 #### taCtiCal manoeuvring
@@ -10198,8 +9490,6 @@ Unlike most standard characters, creatures, and NPCs, the direction a vehicle is
 #### steP three: attaCker makes a test
 
 After the modified characteristic and the facing have been determined, the attacker makes a Weapon Skill test if he is performing a melee attack, or a Ballistic Skill test if performing a ranged attack. If the result of the roll is equal to or less than the modified characteristic, the attack hits.
-
-253 Chapter VII: Combat
 
 <!-- page 255 -->
 
@@ -10239,13 +9529,9 @@ The attack has hit the vehicle’s main hull or body. Powerful hits here could k
 
 81–100 Turret
 
-254
-
 The attack has hit one of the weapons mounted on the vehicle’s hull. It could be a sponson, or a fixed weapon protruding from the vehicle’s front. If there are multiple weapons in this location, the GM should randomise which one is hit. If a vehicle has no weapon on that particular facing, treat it as a hit to the hull. These attacks often destroy the weapon system, but some attacks can translate back to the main hull of the vehicle, causing secondary damage.
 
 The attack has hit the vehicle’s turret. If a vehicle has more than one turret, then the turret closest to the attacker is the turret affected by the attack. If there are multiple weapons in this location, the GM should randomise which one is hit. If a vehicle has no turret, treat it as a hit to the hull. Turret destruction is just as dangerous as hits that penetrate the hull, as volatile ammunition and important crewmen often reside within the turret.
-
-Chapter VII: Combat
 
 <!-- page 256 -->
 
@@ -10282,8 +9568,6 @@ D10 ROLL DIRECTION
 5–6 Straight ahead.
 
 7–10 45° to the vehicle’s right.
-
-255 Chapter VII: Combat
 
 <!-- page 257 -->
 
@@ -10323,11 +9607,7 @@ The force of the attack destroys the weapon and continues through into the vehic
 
 One of the chief drawbacks to skimmers is how fragile their propulsion systems tend to be. An immobilised tank usually grinds to a halt, but a Skimmer can find itself crashing directly into the ground and exploding in a fireball that kills everyone on board. If an effect would ever cause a Skimmer to go Out of Control, it Crashes instead. A crashing Skimmer moving within 10 metres of the ground suffers the following effects: • If the distance the Skimmer moved (or was attempting to move) during that turn was as equal to its Tactical Speed or less, it moves half the distance it was attempting to travel in its current direction. It then comes to a complete stop. Roll 1d5 on the Table 7–34: Hull Critical Effects above; the vehicle suffers that result. Anything it strikes suffers a single hit as if it had performed a Ram! action on it (see page 252), and the vehicle suffers the consequences of that action. • If the distance the Skimmer moved (or was attempting to move) is greater than its Tactical Speed, it travels a number of metres equal to its Tactical Speed in a direction determined by the GM, then swerves 1d10 metres in a random direction (see the Scatter Diagram on page 230) before crashing to a complete stop. Roll 1d10 on Table 7–32 Hull Critical Hit
 
-256
-
 Effects above—it suffers that result. Anything it strikes suffers a single hit as if it had performed a standard Ram! action on it (see page 252). • If a Skimmer crashes while moving at its Tactical Speed or faster, it may also roll on impact. In this case, roll 1d10; on a 6 or higher, it rolls onto its roof (or, if it was moving at high speeds might even cartwheel end over end). When rolling for the Critical Effect, add +4 to the roll. If it survives, it loses half its integrity, and must be repaired before it can be used again. At the GM’s discretion, it might be completely wrecked and unusable instead. If a Skimmer moving more than 10 metres above the ground crashes, the results are far worse. The pilot has time to make a single Very Hard (–30) Operate test. If he succeeds, the vehicle crash-lands. The vehicle is destroyed, and anyone inside suffers 2d10 Impact damage ignoring Armour, and is Stunned for a number of rounds equal to the damage he suffered (after reduction for Toughness bonus). If he fails the test, the vehicle ploughs into the ground and explodes, as per the 10+ result on Table 7–34: Hull Critical Effects on page 259. Individuals can bail out at the last second according to the rules, although they count as falling from whatever altitude the vehicle was at the turn before it Crashed.
-
-Chapter VII: Combat
 
 <!-- page 258 -->
 
@@ -10375,8 +9655,6 @@ Just as injuries take time to heal, vehicles take time to repair. A thrown track
 
 Unlike living beings, vehicles do not heal naturally over time and must be repaired manually. Some repairs are easier than others, some repairs require more time, and sometimes conditions might make repairs next to impossible. The rules below cover the types of vehicle damage a vehicle, what skills are required for repairs, repair difficulty, and their duration.
 
-257 Chapter VII: Combat
-
 <!-- page 259 -->
 
 ### Table 7–33: Turret Critical Hit Effects
@@ -10413,11 +9691,7 @@ A colossal explosion tears the turret away from the vehicle, the twisted wreckag
 
 Repairing any of the different vehicle damage types (see Damage Conditions on page 260) requires a Repair test. This is a standard skill test (see Chapter I: Playing the Game page 23) with the exception that players can use a number of different skills for the test rather than one specific skill (such as Tech-Use). This is conducted in this way to give Acolytes the chance to repair minor damage, yet at the same time requiring significant technical skill, such as Forbidden Lore (Adeptus Mechanicus) and Tech-Use, for more crippling damage. A character must have training in at least one of the following skills to attempt a Repair test: • Common Lore (Adeptus Mechanicus) • Common Lore (Tech) • Forbidden Lore (Adeptus Mechanicus)
 
-258
-
 Collectively these three skills are referred to as Essential Repair skills, and they are the bare minimum required for even the simplest Repair test. A character need not possess all three in order to attempt a Repair test, but he must have at least one at Known (rank 1). A number of Repair tests also require additional skills before they can be attempted; any additional skill prerequisites are listed in each individual damage condition. A successful result reverses the damage condition or repairs the integrity or Critical damage the character attempted to negate. Some Repair tests have skills as prerequisites, but the character need not make the Repair test using that particular skill. For example, repairing a Critically Damaged vehicle requires the character to possess Tech-Use or Trade (Armourer) as a Known (rank 1) or higher skill, but if the character had Forbidden Lore (Adeptus Mechanicus) +20 and it would provide a better chance of succeeding on the test, then he can make the test using that skill instead. This represents the Acolyte using his accumulated knowledge in making the most efficient choices during the repairs.
-
-Chapter VII: Combat
 
 <!-- page 260 -->
 
@@ -10471,8 +9745,6 @@ The PCs can speed up repairs by performing a Rush Job. This halves the required 
 
 Acolytes can also spend more time to perform Careful Repairs. This increases the required time by half (e.g., a normal 12 hour repair will now take 18 hours), but the test gains a +30 bonus.
 
-259 Chapter VII: Combat
-
 <!-- page 261 -->
 
 #### very long rePair times
@@ -10490,8 +9762,6 @@ Skill Requirements: Essential Repair skill Repair Difficulty: Challenging (+0). 
 #### heavily damaged
 
 Skill Requirements: Essential Repair skill Repair Difficulty: Arduous (–40). Hard (–20) if the character has Trade (Technomat). Challenging (+0) if the character has Tech- Use or Trade (Armourer). Repair Time: Varies/4 hour per point of integrity repaired. Heavily Damaged vehicles take a substantial amount of time and effort to repair, and become greater liabilities the longer they go without repairs. If a vehicle has suffered more damage than half its total integrity (rounding up), but has not yet suffered any Critical damage (other than those caused by Righteous Fury), it is said to be Heavily Damaged. Heavily Damaged vehicles suffer a –10 penalty to all Operate tests in addition to any other penalties or bonuses it may already have.
-
-260
 
 ### Table 7–35: Repair Location & Conditions
 
@@ -10522,8 +9792,6 @@ Repairing all the integrity on a Heavily Damaged vehicle requires one Repair tes
 #### CritiCally damaged
 
 Skill Requirements: Tech-Use or Trade (Armourer) Repair Difficulty: Challenging (+0). Ordinary (+10) if the character has both Tech-Use and Trade (Armourer). Repair Time: Varies/1 day per point of Critical Damage repaired. Critically Damaged vehicles take an exceptionally long time to repair, and only rare individuals steeped in the forbidden knowledge of the Omnissiah are truly capable of soothing the machine’s wounded spirit and coaxing life into it once again. If a vehicle has suffered any Critical damage (not including Critical damage caused by Righteous Fury), it is Critically Damaged. It is rare for a commander to send a vehicle so heavily damaged into combat, but if a Critically Damaged vehicle is ever forced to fight, its operator suffers a –20 penalty to all Operate tests in addition to any other penalties or bonuses that might be present. Critical damage must be repaired before any repairs can be made to integrity, and each point of Critical damage on a Critically Damaged vehicle must be repaired individually. Once a Critically Damaged vehicle has had every point of Critical damage repaired, it is said to be Heavily Damaged. Repairing Critical damage does not reverse any lingering damage conditions, such as destroyed weapons or vehicle immobilisation.
-
-Chapter VII: Combat
 
 <!-- page 262 -->
 
@@ -10569,8 +9837,6 @@ Over four weeks and up to 2 months. –4 days +4 days
 
 Over 2 months and up to 4 months. –12 days +12 days
 
-261 Chapter VII: Combat
-
 <!-- page 263 -->
 
 #### reduCed armour
@@ -10585,13 +9851,9 @@ Skill Requirements: Tech-Use or Trade (Armourer), and either Common Lore (Adeptu
 
 Skill Requirements: N/A Repair Difficulty: N/A Repair Time: N/A A number of results on the Vehicle Critical Effects tables indicate that a vehicle has been destroyed without an internal explosion. This condition cannot be repaired, but items from within can still be recovered at the GM’s discretion. Vehicle-mounted weapons mounted that have not been destroyed can be removed; this requires a Repair test as if attempting to repair a Weapon Destroyed result (see page 263). If the character attempting this test succeeds, the weapon is removed and can possibly be refitted onto another vehicle. In all instances, the GM has final say on what can be salvaged and what, if any, special equipment the characters require before they can salvage any extraordinarily heavy or cumbersome weapons.
 
-262
-
 #### WeaPon/turret loCked
 
 Skill Requirements: Trade (Technomat) Repair Difficulty: Challenging (+0) for non-Turret-Mounted weapons. Hard (–20) for Turret-Mounted weapons. If the character has Tech-Use or Trade (Armourer) he gains a +10 bonus. Repair Time: 16 hours for non-Turret-Mounted weapons. 48 hours for Turret-Mounted weapons. Sometimes a weapon’s mounting can be damaged even if the weapon itself remains untouched. Weapons that suffer a Weapon/ Turret Locked result can make ranged attacks, but lose their fire arcs and are treated as Fixed Weapons until the this damage condition has been repaired. If the character fails the Repair test with three or more degrees of failure, something goes terribly wrong and he must reattempt the repair from the start.
-
-Chapter VII: Combat
 
 <!-- page 264 -->
 
@@ -10629,8 +9891,6 @@ Skill Requirements: Essential Repair skill Repair Difficulty: Challenging (+0) f
 
 Skill Requirements: Essential Repair skill Repair Difficulty: Ordinary (+10) for Sponson/Pintle mounted weapons. Hard (–20) for Fixed/Hull/Turret mounted weapons. +10 Bonus if the character has Tech-Use or Trade (Armourer). Repair Time: 4 hours for Sponson/Pintle mounted weapons. 8 hours for Fixed/Hull/Turret mounted weapons. A weapon that suffers a Weapon Disabled result on the Vehicle Critical Effects tables cannot make ranged attacks (or in rare cases, melee attacks for weapons designed for close combat) until it has been repaired via a Repair test. If the character fails the Repair test with three or more degrees of failure, something goes terribly wrong, and the weapon is now too badly damaged to repair and must be replaced (see Weapon Destroyed).
 
-263 Chapter VII: Combat
-
 <!-- page 265 -->
 
 ## Chapter VIII: Narrative Tools W
@@ -10642,8 +9902,6 @@ hile tense, exciting combat is an important component of DARK HERESY, it represe
 –The Verses of Inquisitor Enoch, Canto XLVII I
 
 n the frenetic whirl of combat, each moment can mean life or death for the characters involved. Thus, in combat and during certain other time-sensitive tasks, gameplay is managed in structured time, with events broken down into rounds during which each character receives a turn to act. Outside of combat, this level of structure is unnecessary and would impede, rather than enhance, the game. When the Acolytes are not fighting, DARK HERESY is handled in a more freeform manner. Here the
-
-264
 
 Game Master describes scenes and events, and the players state their reactions and make tests at critical moments to further shape and guide the ongoing story the group is creating. This approach is called narrative time. Narrative time is a broad category that includes almost any events occurring with the Acolytes’ involvement that are not combat. This encompasses a wide range of activity, which can be broken down into encounters. enCounters
 
@@ -10667,15 +9925,11 @@ Exploration encounters occur when the focus of the action moves to the Acolytes�
 
 Travel encounters occur when the Acolytes must move from one location to another. While some journeys are as simple as the players declaring their intended destination, other may consist of encounters in their own right. This is the case when a journey involves some element of risk, whether of bodily harm or simply of becoming lost or delayed. Travel encounters might require the Acolytes to navigate their way through unfamiliar terrain, such as a dense forest or tumbledown underhive. Many skills can be useful during travel encounters. In particular, many travel encounters require Navigate tests in order to read a map, stay on course, and judge direction when there is no reliable trail to follow. Awareness tests may be called for, to determine if the Acolytes are able to spot danger in time, such as hostile creatures or NPCs, traps, or natural hazards. The natures of the challenges in a travel encounter are largely influenced by the environment through which the Acolytes are attempting to travel. Travel encounters are likely to be interrupted by other types of encounters, which the Acolytes must complete before returning to their journey. These could range from asking for directions through the maze-like interior of a hive city, stopping to battle a xenos predator, or halting to explore a particularly interesting location. See Movement on page 245 for the complete rules for movement in both structured and narrative time.
 
-265 Chapter VIII: NarratIVe tools
-
 <!-- page 267 -->
 
 #### navigation and eXPloration
 
 Travel is often more than simply getting from one place to another. For Acolytes in a new environs, this can become difficult even when the destination is known. Simply living long enough to make the journey can be an issue, as many investigations can take them into hostile areas where the environment itself poses dangers. In these situations, characters often have to use skills to successfully traverse a wasteland between hive cities, or orient themselves in the depths of a death world acid-forest. These actions are predominately done in narrative time, though in certain circumstances the GM can move to structured time for especially tense occurrences. Navigation comes into play on many worlds and in many settings, especially for new Acolytes yet to visit many locations outside their home world. Navigate skill tests can allow characters to determine where they are after their Aquila Lander has crashed en route to a desert rendezvous, or when they have successfully eluded an ravenous underhive beast through hours of running in the dark. These also come into play to determine the course across a seemingly endless ocean to a port before emergency rations are depleted, or to establish a route through a winding series of valleys to reach a cache of Faceless Trade xenos relics. This skill can also be used to avoid becoming lost and keeping on the correct path or route once it is established. Unfamiliar settings can often provide deceptive sidetracks or meanderings that would lead characters away from their destination, especially in a densely forested wilderness or the endless ruins of an ancient xenos cityscape. Unfamiliar and challenging environments also often call for tests beyond that which might be used to uncover clues or other objects of an investigation. The Survival skill allows characters to search areas for vital items like potable water and non-irradiated food. This might come from scrounging through the ruins of a huge tank battle for still-edible ration packs, or locating pockets of rainfall in the cavities of sessile carnivorous flora. Like Navigate tests to ensure the warband maintains its course while travelling, this Survival test might come up periodically to ensure the Acolytes maintain health if they do not have their own supplies. If they are actively tracking someone, Awareness can be used to pick up tracks and successfully follow their quarry and again may be required in intervals to ensure they do not lose their target. The Wrangling use of the Survival skill can convert native fauna into beasts for travel, a process that might take days or longer but could result in a very useful means to cross dangerous settings. Such beasts might even be sold or gifted to valued aides after a mission is completed, possibly increasing the Acolyte’s Influence there and forming useful contacts should they return.
-
-266
 
 #### Combat enCounters
 
@@ -10684,8 +9938,6 @@ Combat encounters occur when the Acolytes are involved in timesensitive conflict
 #### doWntime
 
 Players engage in all manner of exciting events during the course of a game of DARK HERESY, but between harrowing combats, dramatic arguments, and intrepid exploration, there are often lulls in the action. Frequently, Acolytes must travel aboard a vehicle or voidship from one location to another in order for the next important encounter to occur. The distinction between this scenario and a travel encounter is that in the case of downtime, the Acolytes are merely passengers, and their actions do not directly or otherwise impact the journey. The story may also require the Acolytes to wait for a period of time, perhaps having arranged a clandestine meeting with an informant, or prepared an ambush for their enemies. Downtime encompasses all such lulls. Most downtime encounters can be completed very quickly, as there are almost never any tests or other rolls needed. The GM simply describes the journey, wait, or events in as much detail as he feels appropriate. The players may also wish to describe the sorts of activities their Acolytes do to keep busy during the interim; this is an excellent opportunity to explore the characters’ personalities by showing how they spend their time when not actively engaged in activities related to an investigation. For Acolytes, this often means poring over information related to the investigation, training with or maintaining weaponry, or otherwise ensuring they are prepared for whatever comes next.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 268 -->
 
@@ -10707,8 +9959,6 @@ After a tense combat encounter with a group of cultists, the players decide to b
 
 In the course of a DARK HERESY session, the Acolytes are sure to face all number of intense and exciting situations, and events can unfold quite rapidly as the GM describes the action occurring around them. As such, it can sometimes be easy to get caught up in the action without stopping to ensure everyone has had a chance to react, if desired. Any time a player sees an opportunity for his Acolyte to act, he should not hesitate to interject with his actions before the opportunity is gone. GMs and players should do their best to accommodate such requests, even if it occasionally means “rewinding” a few seconds’ worth of time.
 
-267 Chapter VIII: NarratIVe tools
-
 <!-- page 269 -->
 
 ## influenCe and subtlety
@@ -10725,15 +9975,11 @@ Influence is a characteristic, and like other characteristics it is measured on 
 
 Whenever an Acolyte attempts to use his reputation or resources within the Imperium, the GM can call for an Influence test. As with other characteristics, there are numerous ways in which a character may utilise his Influence, but some common uses include the following: • Requisition: When an Acolyte attempts to obtain equipment, supplies, or services, it is his Influence that determines if he has the resources, connections, or funds to track down and acquire or purchase the item. This use of Influence represents an Acolyte calling on his contacts, bribing or pressuring merchants, relying on his reputation with the relevant Imperial organisation, or even retrieving the necessary funds from a financier. Full rules for using Influence to requisition equipment can be found on page 141. • Social Interaction: Dropping the right names or invoking a fearsome reputation can go far in convincing others to reveal information or acquiesce to a character’s wishes. Indeed, merely invoking the name of the Inquisition is enough to have many loyal citizens falling over backwards to obey. An Acolyte can use his Influence to manipulate others into doing his bidding, revealing information, or otherwise offering assistance. He can also use this to generate local currencies as needed for bribes or other social actions where monetary
 
-268
-
 lubrication would be beneficial. All this can impact Subtlety if done too overtly, though this can be desirable when the warband desires their presence known in order to flush out their prey, for example. • Investigation: In the course of an investigation, Acolytes often need to access resources and information beyond their personal abilities and assets. Characters can use their Influence to cast a wider net and expedite the investigation. This can include leaning on contacts for information, gaining access to restricted archives, or ensuring cooperation by local authorities. Leveraging Influence can greatly smoothen the investigation, though using it too often can lessen Subtlety.
 
 #### gaining influenCe
 
 Unlike other characteristics, players cannot increase their Acolyte’s Influence by spending xp on advances. Influence can only be increased though an Acolyte’s actions. An Acolyte’s Influence increases as the character succeeds at his duty, or as a result of specific actions the Acolyte takes to increase his reputation and resources. The following are some of the most common reasons for an Acolyte’s Influence to increase: • Connections: Knowing the right people can be instrumental in getting things done. Taking one’s request straight to the best person to act on it, cutting through the layers of bureaucracy and avoiding communication delays, can achieve faster and more effective results. Whether looking at a single hive city or a sub-sector, the Acolytes discover again and again that ties of fealty, responsibility, and authority construct a tangled web and an almost crippling inertia. For an Acolyte to be able to contact the right individual directly can mean the difference between a world’s salvation and its damnation. Connections can come from earlier shared experiences, such as common service in the Imperial Guard or aboard the same voidship, or can occur during investigations as an Acolyte meets new people and establishes relationships. Organisations for which an Acolyte has the Peer talent indicate strong connections as well. It is up to the GM to determine how much Influence a connection is worth. Forming a close bond with a merchant group operating on a single planet may potentially be worth a point or so of Influence, while simply having one’s name known to the Lord Sector may be worth several. • Debts and Favours: Perhaps the most effective way to gain assistance from an individual is by calling in a favour or settling a debt. Doing so provides an immediate incentive for the person or organisation to act in accordance with the Acolyte’s wishes. This is particularly true when it is undesirable or unthinkable to explain the reasons behind the request, a situation in which Acolytes often find themselves. By accomplishing tasks for an individual or organisation, or otherwise benefitting it through their actions, an Acolyte’s Influence can increase. The amount of the increase depends on the power and Influence of the person or organisation, as well as the importance of the task or benefit. • Reputation: Acolytes often achieve their wishes by relying on their reputation. By accomplishing his duties and performing impressive feats, an Acolyte can increase his Influence as his name becomes known to the great and powerful, as well as the toiling masses of Imperial governance. Uncovering and foiling a plot by Chaos cultists, saving a powerful noble from
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 270 -->
 
@@ -10777,15 +10023,11 @@ Declaring Exterminatus on a world without 5 proper cause.
 
 • Sacrifice: In desperate situations, an Acolyte may be forced to sacrifice his resources or reputation to accomplish a goal. This could mean calling in a major favour, requesting an onerous task of, and thereby alienating, an ally, or even sending allies or servants on a suicide mission. When attempting an Influence test, before rolling, an Acolyte may choose to decrease his Influence by 1d5 in order to automatically succeed. If degrees of success are important, the Acolyte is considered to have achieved a number equal to his Fellowship bonus. Note that in situations where no test is possible, this use of Influence cannot be made: the situation is beyond even the Acolyte’s ability, or the item is impossible to acquire. • Atrophy: An Acolyte must continuously attend to his Influence, lest it slip away with the passage of time. If an Acolyte goes long enough without any new achievements to bolster his reputation, he risks his name being forgotten by contacts, his achievements overshadowed by others, and his reputation tarnishing as those who remember his name reflect on his absence from the stage. For each year that passes during which the Acolyte does not perform any work for his Inquisitor, his Influence decreases by 1. • Reinforcement Aid: Influence is also lost when the warband requests a Reinforcement Character fight at its side. This represents the Acolytes calling favours, debts, or other means to have one of these powerful individuals come to their aid. See page 294 for more information concerning the Reinforcement system. The loss of Influence represents actual shifts in attitudes toward the Acolyte, or a loss of resources. While it can serve as a simple setback, the loss of Influence can also act as the impetus for exciting encounters or entire game sessions. If a player wishes to recoup lost Influence through in-game activities, the GM should try to accommodate this. For instance, an Acolyte who loses Influence because he failed to save the life of a respected preacher could go before the Ministorum to seek atonement. This could be represented by an in-depth social encounter, or the GM could use the opportunity as a springboard for a new adventure, giving the Acolyte an opportunity to redeem himself by performing a dangerous task for the deacon.
 
-269 Chapter VIII: NarratIVe tools
-
 <!-- page 271 -->
 
 #### inquisitor influenCe
 
 Powerful though they may be, it is all but impossible for Acolytes to wield Influence even close to that of the Inquisitor who leads them. Much of what marks an Inquisitor worthy of the title are his achievements and ability to get results, but it is a simple fact that to be an Inquisitor is to wield limitless authority. Only the foolhardy, desperate, or treasonous dare to defy an Inquisitor’s will. In the performance of their duties, Acolytes often invoke the authority of their master in order to succeed. Using the Inquisitor’s influence can be of great benefit to an Acolyte, granting him access to resources otherwise far out of reach. Before attempting an Influence test, an Acolyte can choose to reduce the group’s Subtlety by 2 in order to use the Influence value of the Inquisitor in place of his own. The GM should provide this, based on his own determination of the Inquisitor’s Influence. This might be altered based on the warband’s recent successes and failures as well as their Subtlety; the GM can use the guidance on page 361 in this determination. If the test results in loss of Influence, it is the Inquisitor’s Influence that is decreased, rather than the Acolyte’s, with possible consequences to the warband.
-
-270
 
 ### use not lightly thy master's name...
 
@@ -10798,8 +10040,6 @@ Subtlety represents how secretive or overt the Acolytes are in their behaviour a
 #### traCking subtlety
 
 Each warband begins with a Subtlety of 50. During the game, the Acolytes’ actions serve to increase and decrease the group’s Subtlety. The more obvious and direct they are, the lower their Subtlety, while the more cautious and secretive, the higher the value. Subtlety is likely to change throughout the course of an investigation in response to the Acolytes’ decisions and the vicissitudes of fate. Table 8–3: The Subtlety Track on page 271 provides examples of the behaviour of a group at different Subtlety values.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 272 -->
 
@@ -10837,8 +10077,6 @@ Surprise is amongst the Acolytes’ primary weapons. They operate with great ste
 
 91–100 The Acolytes are neither seen nor heard, or are so perfect in their disguises that none suspect their true nature.
 
-271 Chapter VIII: NarratIVe tools
-
 <!-- page 273 -->
 
 #### subtlety test modifiers
@@ -10849,15 +10087,11 @@ Often, the success of an Acolyte’s actions depends on how secretive or overt t
 
 As already stated, a group’s Subtlety is not fixed, and changes based on the Acolytes’ actions. Unlike characteristics, Subtlety often fluctuates, and usually changes numerous times during the course of an adventure in response to the players’ decisions and the course of action taken by the Acolytes. The Acolytes increase their Subtlety by acting in a manner that conceals their presence or misdirects their foes. By using stealth, guile, and generally maintaining a low profile, the Acolytes can ensure a high Subtlety value, and the effects—both beneficial and detrimental—that entails.
 
-272
-
 When the Acolytes gain Subtlety is at the GM’s discretion. Any time an Acolyte acts to conceal his presence or to provide misinformation about the group and its plans, the GM can choose to increase the group’s Subtlety. While Acolytes sometimes act with the specific intent of increasing their Subtlety, it can also occur as a side effect of their actions. When deciding how to go about a task, the Acolytes must consider the potential ramifications for future encounters; concealing their presence and identities could prevent the local authorities from interfering with an investigation, but those same authorities might not believe the Acolytes’ story if they catch them breaking into a corrupt noble’s manse. There are many ways that a group’s Subtlety might increase, such as the following examples: • Deception: Lies, disguises, and false identities can help to conceal the Acolytes’ presence and wrong-foot their enemies. All too often, the Acolytes have little or no knowledge of their true opponents when beginning an investigation, and can gain an advantage by ensuring their enemies are no better off. As all Inquisitors know, information is power. When an Acolyte successfully accomplishes an act of deception, the GM may raise the group’s Subtlety. The amount gained depends on the scale of the deception and who it is being deceived. If the target of the deception is crucial to the investigation, the group’s Subtlety could increase quite a bit. If, on the other hand, the target is only tangentially related to the main thrust of the action, the effect should be fairly minimal. The GM may also wish to consider the personality and reputation of the NPC involved. If the person has a reputation for outrageous exaggerations and falsehoods, perhaps no one believes him when he starts ranting about Acolytes of the Inquisition visiting him.
 
 ### ConJunCtion of subtlety and influenCe
 
 In many ways, Subtlety and Influence are connected. While Influence represents, in part, how well-known each individual Acolyte’s career and achievements are on a sectorwide level, Subtlety represents knowledge of the group’s current activities and whereabouts on a local level. Generally, the effects of Subtlety are short-term, while Influence is longlasting and more permanent. Influence changes more slowly and infrequently, with major changes happening over time, whereas Subtlety can fluctuate quite a bit within a relatively short period. Influence and Subtlety have different effects on the game and usually come into play in different situations. However, sometimes both Subtlety and Influence can be relevant to a single test or encounter. Similarly, there are ways in which Subtlety can affect Influence and vice versa. It is up to the GM to determine when Subtlety and Influence are both relevant, or when one impacts the other. Throughout this section, sidebars such as this one offer examples and suggestions for GMs on handling the combination of Subtlety and Influence.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 274 -->
 
@@ -10873,8 +10107,6 @@ EXAMPLE
 
 The Acolytes are in the Apex of Hive Desoleum investigating signs of unsanctioned psychic activity in the vicinity of the Nellos family estate. Dave decides his character, Lorr, will pose as a distant relative, visiting from another world, with the other Acolytes posing as his servants and bodyguards. When Lorr introduces himself as Garbon Hrave, Dave makes a Deceive test, winning the Opposed test and achieving four degrees of success. The GM decides that Lorr’s disguise and cover story convince the family, leaving them and their neighbours with no suspicions (at least at this time). The GM secretly rolls 1d5+1 and increases the group’s Subtlety by the resulting 3.
 
-273 Chapter VIII: NarratIVe tools
-
 <!-- page 275 -->
 
 ### subtlety and influenCe tests
@@ -10885,8 +10117,6 @@ Effective use of Influence requires an Acolyte to use his name and reputation. W
 
 Just as the Acolytes’ actions can increase Subtlety, so can they reduce it. When the Acolytes act in a way that reveals their presence or intentions, the GM can reduce Subtlety in much the same way that he raises it for their covert actions. It is difficult to maintain high Subtlety if the Acolytes conduct their investigation using direct confrontation, excessive requisitions, brandishing grandiose weaponry and armour, relying on their reputations and authority, and generally broadcasting their presence. Such tactics may be effective in the short term, but the Acolytes must be wary that they do not hinder their ultimate goals. When the Acolytes’ behaviour calls attention to their presence, activities, or plans, the GM secretly lowers their Subtlety value by a random amount appropriate to the situation. The following examples illustrate some of the common actions that decrease Subtlety: • Exercising Authority: From the most primitive feral world to the most populous hive city, word of an Inquisitorial presence spreads swiftly. If the Acolytes use their connections to the Inquisition to open doors, loosen tongues, or detain suspects, it can quickly reveal their presence to the populace and their enemies, even if such uses of power were made in private. The amount of Subtlety lost due to exercising authority is affected by the trustworthiness and discretion of the people they reveal themselves to, as well as how public are the circumstances of the revealing event. • Intimidation: Whether threatening the wrath of the Emperor or just a bloody lip, intimidation tends to get an Acolyte noticed, whether or not the target knows who the Acolyte really is. The amount of Subtlety lost due to intimidation depends on factors such as the severity of the threat, the importance and reputation of the threatened party, and whether the Acolyte follows through, as well as anything else the GM deems relevant. • Combat: Any time the characters engage in conflict, their Subtlety may be reduced. Even if the Acolytes leave no direct witnesses and cannot be tied to the fight, dead bodies and collateral damage lead to people talking, which makes it more difficult to lay low. Again, this holds true whether the locals view the Acolytes as representatives of the Inquisition or merely as no-good outsiders. The amount by which the
 
-274
-
 Acolytes’ Subtlety is reduced depends on the scale of the conflict, as well as how likely any witnesses are to talk. The types of weapons the Acolytes use and their appropriateness to the environment might also contribute. A shoot-out with laspistols and stubbers in the underhive is unremarkable, but one with graviton guns and force swords is not. When the Acolytes lose Subtlety, the amount lost is random, just as with increases to Subtlety. Depending on the importance and scope of the action, the Acolytes’ Subtlety can decrease by either 1d5 or 1d10, modified at the GM’s discretion. As the Acolytes engage in secretive and overt actions, their Subtlety fluctuates. Small steps taken to hide their presence can be undone when a fight breaks out. A warband loudly arriving in the name of the Inquisition, then soon fading into the shadows, might cause their enemies to wrongly believe the Acolytes have given up and moved on. Consequently, Subtlety is fluid and, to an extent, selfdetermining. As Acolytes operate overtly, it becomes more difficult for them to conceal future actions. Likewise, a group that has thusfar behaved furtively or deceptively might have trouble getting noticed, even if they want to.
 
 EXAMPLE
@@ -10896,8 +10126,6 @@ While Lorr subtly questions the patriarch of the Nellos family, the rest of the 
 #### determining subtlety
 
 One element that distinguishes Subtlety from the other characteristics and resources at the players’ disposal is the fact that, once events have modified the group’s starting Subtlety, they are not aware of its exact value. Players are usually aware when their Subtlety changes, and if it increases or decreases, but they do not know by what amount. In some cases, however, the GM can modify the warband’s Subtlety without the players even realising it—for instance, if the Acolytes were unaware that an enemy had intercepted their vox transmissions. As events further modify their Subtlety, it becomes more and more difficult for the players to guess its current value. This reflects the uncertain nature of undercover or otherwise covert investigations, and it helps to reinforce the air of mystery and paranoia that is an important part of DARK HERESY. However, while the Acolytes cannot be certain of exactly how well-known their presence is to enemies and potential allies, this information is nonetheless an important factor in many decisions. For instance, if the Acolytes are deciding whether to approach a cult’s hideout stealthily or in force, it helps to know that the cult is expecting intruders and has heightened security. Acolytes can get a rough idea of how successful their efforts at going undetected have been by asking around, observing the populace, or monitoring enemy communications. In game terms, by taking actions such as these, players can obtain limited information from the GM regarding the group’s current Subtlety.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 276 -->
 
@@ -10935,8 +10163,6 @@ The Acolytes also discover the name of a certain person who is looking for them�
 
 • Inspection: Particularly on more advanced worlds, Acolytes can discern a good deal of information about the relative covertness of their activities by inspecting records and data. This approach covers everything from remotely infiltrating a data-net to examining records at the local Administratum officio. Accessing or understanding such information usually requires specialised skills and knowledge, for the Acolytes must often bypass security measures or decrypt coded information. As such, it calls on an eclectic group of skills such as Tech-Use, Security, or Linguistics. Attempts to determine Subtlety are not to be undertaken lightly. They require the Acolytes to distil information from a number of sources, which generally takes a considerable amount of time. Exactly how long it takes is at the GM’s discretion, but should generally be the better part of a day, or longer. Additionally, the Acolytes must proceed cautiously, lest their efforts to verify the success of their covert attempts actually backfire and tip offtheir enemies to the warband’s presence. Under many circumstances, Acolytes can choose to spend extra time on the attempt, or alternatively to complete it in less than the amount of time the GM states. Taking additional time on the attempt provides a bonus to the skill test, while rushing the attempt provides a penalty. Unless the GM determines otherwise, only a single Acolyte makes the skill test to determine Subtlety, although he can benefit from assistance from other Acolytes if circumstances warrant. Having too many Acolytes working to determine Subtlety can be counter-productive, making it impossible to get an accurate picture as the various efforts create a sort of “echo chamber” in which the Acolytes own inquiries get back around to them, giving a false impression that others are asking around regarding the Acolytes. As a rough guideline, Acolytes can attempt to determine their Subtlety in as little as half of the time that the GM quotes, but with a –30 penalty to relevant tests, while spending twice as long grants a +20 bonus.
 
-275 Chapter VIII: NarratIVe tools
-
 <!-- page 277 -->
 
 ### Changing loCations
@@ -10945,13 +10171,9 @@ The Imperium is a fractured empire, spread thinly across the immensity of the ga
 
 Normally, the Acolytes make a single skill test when attempting to determine Subtlety. Depending on the circumstances and the Acolytes’ plan, however, the GM can require multiple skill tests, perhaps by different Acolytes. Additionally, the attempt might take place through several encounters. For instance, if the Acolytes decide to examine the records at the local Sanctionary precinct to see what the local authorities know about the Acolytes’ activities, they must first gain access to the records without being caught, which would defeat the purpose. This could include multiple encounters, as the Acolytes break into the precinct house, search for the proper documents, avoid a patrol, and attempt to escape undetected. In this way, determining Subtlety can become the focus for a night’s play and make for an exciting adventure in its own right. The Game Master secretly rolls skill tests to determine Subtlety, so that the players do not know the result. If the skill test is successful, the GM describes the results, narratively providing the players with some idea of their Subtlety. In addition, the GM reveals the group’s current Subtlety bonus (the first digit of their Subtlety score).
 
-276
-
 #### the risks of failure
 
 If the skill test fails, the GM still provides a narrative description of the results. If the test fails with less than two degrees, the GM can, at his discretion, declare that the Acolytes’ attempts are simply inconclusive. However, if the test results in two or more degrees of failure, the Acolytes’ attempts garner misleading results, and the GM provides an inaccurate number for the group’s Subtlety bonus. Just how misleading the results are depends on the number of degrees of failure and the specifics of the situation. The number that the GM provides to the Acolytes is different from their actual Subtlety bonus by an amount equal to the degrees of failure scored on the test. The GM decides if the false result is higher or lower than the Acolytes’ actual Subtlety bonus, corresponding to the narrative description he provides. There are many potential outcomes depending on what method the Acolytes used. Table 8–4 Subtlety Determination Examples on page 275 provides some examples based on the result of the test and the circumstances. The GM should describe the results of a failed attempt in the same manner as a successful attempt, so that the players do not become suspicious. This lack of certainty for the players adds an exciting degree of tension to the game, and can make for some very dramatic turns if the Acolytes proceed based on a misunderstanding of the situation.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 278 -->
 
@@ -10980,8 +10202,6 @@ No two people behave in the same way. One person may be a boisterous conversatio
 #### Personalities and soCial skills
 
 The primary function of Personality is to determine the effectiveness of different Interaction skills on an NPC, and their response to the use of those skills. Each sample Personality includes a table with entries for Interaction skills. The Modifier column shows the modifier applied to all uses of that skill on the NPC, in addition to any other situational modifiers. The Effect column shows how use of each skill affects the NPC’s Disposition, as the Acolytes attempt to elicit information or persuade the NPC into a certain course of action. The effect, if any, permanently increases or decreases the NPC’s Disposition by an amount based on the degrees of success (DoS) or degrees of failure (DoF) resulting from the skill test.
-
-277 Chapter VIII: NarratIVe tools
 
 <!-- page 279 -->
 
@@ -11014,8 +10234,6 @@ Scrutiny +20 N/A
 #### Clever
 
 An NPC with this Personality is evasive and misleading, and his speech is often filled with quips and wry asides. Even in the midst of a deathly serious conversation, the character often responds with sarcasm and wit, which he uses to avoid answering unwanted questions. Quick-witted Acolytes garner a positive response from the NPC, while dull conversationalists receive only sharp rebuffs. The Clever NPC succumbs easily to intimidation and brute force, his wall of jocularity collapsing. He generally sees right through lies and deceit. This Personality is appropriate for NPCs with high Intelligence or Fellowship, but low Strength. This is not to say that the character might not be a worthy adversary, but this sort of NPC generally views violence as an undesirable outcome.
-
-278
 
 Zero Disposition: When the NPC’s Disposition reaches zero, he ends the conversation with a curt remark or misdirection, after which he is dismissive of the Acolytes, refusing to give up any useful information or even interact at all. He might even attempt to move to avoid them. He takes effort to avert future interaction with the Acolytes, going to great lengths to evade encounters.
 
@@ -11058,8 +10276,6 @@ Scrutiny +20 N/A
 #### submissive
 
 The NPC speaks softly and uncertainly, always giving the impression that he expects someone else to interrupt him at any moment. He is agreeable to almost anything asked of him, and tries to appease everyone, telling them whatever he thinks they want to hear. The NPC is easily pushed around, but it is difficult to obtain useful information or action from him. This Personality is appropriate for NPCs with low Willpower or Fellowship. Zero Disposition: When the NPC’s Disposition reaches zero, he attempts to flee from the Acolytes, departing with a whimper or other suitably meek behaviour. In future encounters, the character again flees at the sight of them. If cornered, the NPC babbles useless appeals to the Acolytes for mercy, forgiveness, or whatever seems appropriate.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 280 -->
 
@@ -11107,8 +10323,6 @@ Conversation in DARK HERESY is usually very organic, and a game session may seam
 
 Many things can happen in the course of a conversation. In such situations, Acolytes rarely take the time to stop and make small talk—there is almost always a goal in mind with any conversation. As the characters speak, they may attempt to influence, coerce, convince, or trick another character in a significant way. In these cases, the results are determined by Social skill tests. As with other activities, a test is only necessary if there is a chance of failure and the result has some impact on the story. An Acolyte telling a dreg that he has no money to spare does not call for a Deceive test, unless the GM plans for the insane dreg to seek revenge on liars. Before making a Social skill test, the player describes or acts out how he intends to perform his appeal, trick, or threat. If the GM feels that a test is needed to determine the outcome, he and the player work together to determine a skill and characteristic most appropriate for the circumstances (as always, the GM has the final word). The GM then tells the player the difficulty of the test, factoring in both the NPC’s Disposition and any other applicable modifiers for the situation, just as with any other test. There are five Interaction skills primarily used in conversation: Charm, Command, Deceive, Intimidate, and Scrutiny. A character uses Charm when he wants to make a good impression or convince an NPC to assist him, Command to issue orders, Deceive to lie or cheat, and Intimidate to frighten or coerce a target. Scrutiny is usually used as a response to another character’s actions; for instance, to detect if a character is lying, or to subtly study a conversation in order to find some detail he can use to his advantage. The above are just examples of common uses; each of these skills has a variety of different uses based on different characteristics, the situation, and the characters involved. As always, players are encouraged to come up with new and creative uses for skills, and they are not necessarily
 
-279 Chapter VIII: NarratIVe tools
-
 <!-- page 281 -->
 
 restricted to those described here. For instance, in order to impress a hardened gunslinger, an Acolyte might make a Ballistic Skill test to strike a coin tossed into the air or perform some other feat of trick-shooting, with the degrees of success or failure influencing the NPC’s Disposition as the GM feels appropriate. Although Ballistic Skill is normally used in combat, in this case the Acolyte is using it in order to influence an NPC during a social encounter, rather than to injure or kill an enemy. Social skill tests are used during a conversation to represent important turning points and pivotal moments, and should only be called for when there are consequences for success or failure that would serve to advance the narrative in some way. If an Acolyte’s lie, threat, or trick is not capable of having a significant effect, the GM can simply act out the NPC’s response according to his Personality and Disposition, as normal.
@@ -11120,8 +10334,6 @@ Normally, NPCs do not make Social skill tests. Many players do not enjoy having 
 ### interaCtions and grouPs
 
 Often, an Acolyte finds himself in situations where he needs to convince, mislead, or command multiple NPCs simultaneously. When using a Social skill to affect a group, a player resolves the test as normal, with the following changes: • The test is only modified once for Personality. It is rare for an entire group to possess the same Personality, so the GM should choose which to use. This is usually the most vocal or commanding person in the group, but it might also be a quiet but respected elder, or a character holding a position of authority within the group. • The test affects a number of NPCs equal to the Acolyte’s Fellowship bonus. Regardless of which Personality was used to modify the test difficulty, each NPC reacts according to his individual Personality.
-
-280
 
 ## investigation
 
@@ -11137,8 +10349,6 @@ Clues represent all the evidence Acolytes find in the course of an investigation
 
 Clues can be broadly divided into three categories: physical, informational, and correlational. Each clue is described further below, along with possible skill uses to acquire clues of each type. For more information on skill uses and how they can be applied to an investigation, see Chapter III: Skills.
 
-Chapter VIII: NarratIVe tools
-
 <!-- page 282 -->
 
 #### PhysiCal
@@ -11150,8 +10360,6 @@ Physical clues are any tangible evidence found in the course of an investigation
 Informational clues include any knowledge or data acquired in the course of an investigation. Acolytes may obtain informational clues by any number of means, including questioning witnesses, interrogating suspects, and reading musty old tomes. Informational clues are most easily faked, and Acolytes must often authenticate or prove these clues through physical or corroborating evidence before acting upon them.
 
 As with physical clues, the absence of information can be a clue in itself. If a dataslate has been wiped clean, or a person refuses to give certain information, the Acolytes may rightly become suspicious. The knowledge that someone has deliberately concealed or destroyed information can be used to great effect in an investigation, yielding many new leads. The following are some of the skills most commonly used to find informational clues: • Charm: In the course of an investigation, Acolytes often need information from individuals who, while not heretics or actual enemies, are recalcitrant to reveal much. Whether this is due to fear, greed, hostility, or simple disinterest, Acolytes can learn much by simply winning their way into the good graces of these NPCs. • Deceive: For Acolytes acting covertly, interrogation of suspects is often not an option. By posing as a potential or current ally, Acolytes can fool heretics into revealing damning information about themselves and accomplices. For instance, Acolytes may pose as criminal thugs in order to trick a recidivist into revealing his boss’s identity. • Logic: To locate informational clues, Acolytes must often sift through vast amounts of data. Acolytes might use Logic when examining star charts to determine the timing of a celestial conjunction that is prophesied to herald the return of a powerful Daemon Prince, or listening to hours of vox recordings to identify code words.
-
-281 Chapter VIII: NarratIVe tools
 
 <!-- page 283 -->
 
@@ -11165,8 +10373,6 @@ Correlational clues are a special kind of informational clue that are discovered
 
 In addition to the three basic types of clues, there is a fourth, rarer variety of clue: the unnatural clue. Fundamentally a type of information clue, unnatural clues are gained by looking beyond the material world to ascertain information unattainable through normal means. This usually means a psyker drawing on powers of divination, but could also be obtained through means such as reading of the Emperor’s Tarot. Because it often includes harnessing the power of the Warp, unnatural clues can be the most dangerous to pursue.
 
-282
-
 ### leads
 
 Leads are what drive an investigation onward, pointing the Acolytes to various potential paths and solutions. A lead gives the Acolytes guidance on where and how to go about searching for the next clues in their investigation. Each clue that the Acolytes discover reveals one or more new leads. Some leads could be dead ends or irrelevant red herrings, but others reveal new clues, bringing the Acolytes closer to the successful completion of their investigation. Leads can potentially be one of the more difficult aspects of an investigation for the Acolytes to follow. Since a single clue can present multiple leads, the agents could have difficulty deciding which course to pursue. Some clues can produce many leads, only one of which connects back to the investigation, making it easy for the Acolytes to get side-tracked on a course of action that has no chance of resulting in further clues (see the Dead End Leads sidebar on page 283). To steer the investigation back in the right direction, Acolytes can use various skills to determine which leads are the most promising. The following are examples of the many skill uses that can help the Acolytes to determine leads and choose which to pursue: • Awareness: This skill is, of course, invaluable for discovering and following leads. For example, successful use can prompt an Acolyte to take a pocket chrono from the scene of a murder. Asking around amongst the deceased’s acquaintances reveals that the item did not belong to him, from which the Acolyte deduces that it must have been torn away from the murderer during the struggle; if he finds the chrono’s owner, he finds the killer. • Logic: Application of the principles of logic can reveal many leads from a clue, whether physical or informational. For instance, after intercepting a coded message sent by heretics, the Acolytes must utilise this skill to decipher its meaning before they can act on it. If they are unable to crack the code, the Acolytes realise that their enemy is a highly intelligent and educated person, leading their investigation towards the nearby universitariat. • Scrutiny and Commerce: Close observation is often an effective means of prising leads from a physical clue. An Acolyte could use Commerce to determine that a reliquary found in the temple of a murdered cleric is actually a fake. This could prompt the Acolytes to research the cleric’s past— perhaps he was not the honest and pious man he seemed.
@@ -11174,8 +10380,6 @@ Leads are what drive an investigation onward, pointing the Acolytes to various p
 #### tyPes of leads
 
 Leads can take any number of forms, but the following are the most common types which Acolytes may pursue in an investigation. These descriptions are broad, and many clues offer effective leads of more than one type. Indeed, many approaches that the Acolytes can take, whether the GM expects it or not, incorporate several types of leads. Leads are a resource to aid GMs in constructing their own mysteries for Acolytes to solve, and GMs should never feel restricted when it comes to types of leads. Sometimes, a lead can arise due to unforeseen player actions or while the GM unfolds an encounter, and might not fit neatly into a single category. In such instances, it is usually not strictly necessary to classify the lead, so long as the GM knows how it can advance the story.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 284 -->
 
@@ -11203,8 +10407,6 @@ Learning a clue’s history is often an effective way to uncover further informa
 
 Getting inside the head of an investigation’s target to understand his motivation can be a potent, if dangerous, tool. By their very nature, the Acolytes’ foes are heretics or even inhuman, and to ponder overlong on the thought processes of such individuals is to risk corruption and heresy. Nevertheless, stopping the plots of the Acolytes’ enemies often requires some degree of understanding, for if the Acolytes can predict their opponent’s next move, it is that much easier to catch them. By comparing physical clues connected to the target, or informational clues that describe him, a rough profile can be developed, outlining the motivations and goals of the foe. The Acolytes can use this profile to better guide their own efforts, making educated guesses about their target’s next moves and future plans. If such predictions hold true, the Acolytes may be able to stop their foe before his plan comes to fruition.
 
-283 Chapter VIII: NarratIVe tools
-
 <!-- page 285 -->
 
 #### method
@@ -11215,11 +10417,7 @@ Many investigations begin with the Acolytes looking into an event that has alrea
 
 Investigations can come in many forms. Some follow a linear progression, where a clue develops into a lead, which then results in a new clue, continuing in this form until a final confrontation resolves the investigation. This can be expanded where multiple clues direct leads, running in parallel where any one path might point to the same destination. Some have a single major clue, such as a recovered heretical tome, with multiple leads branching out from it, and each lead offering new clues and information, such as the tome’s origin or ways to decipher its mysterious glyphs. Once the original clue is fully unravelled, then the warband might know enough to conclude the investigation. As the Acolytes gather more information, they start to form hypotheses to explain what they have learned, which can then direct their actions to resolve the matter (often violently). They must take care not to act too early, however. A swift raid against a xenos weapon dealer might take him down permanently, but more time observing his actions could lead to uncovering his supplier and tracking down more of the illegal items. Waiting too long could allow them to spread further, and even introduce foul relics that corrupt souls. Timing major actions to greatest benefit is the mark of a veteran warband, but even skilled Acolytes might find their hand forced and thus have to act early. In the same example, if a cult planned a raid on the xenos relic dealer to steal the weapons and launch a major attack, the Acolytes might want to shut down the dealer quickly before the cult became too powerful.
 
-284
-
 Acolytes typically begin an investigation through the direction of their Inquisitor, either from a received message or direct assignment. In such cases, unless they are consumed with a more pressing concern (such as an imminent daemonic incursion or other extraordinary event), this generally decides the focus and direction for their following actions, such as where to start their inquiries. Acolytes often uncover conspiracies and possible heresies in the course of other actions, allowing for other options should they wish to pursue them. This might require their Inquisitor’s approval or at least notification, depending on his personality and how the GM wishes to guide the ongoing campaign. Allowing the Acolytes to choose their investigations can make for interesting new adventures, and GMs are always encouraged to plant the seeds for new adventures in the course of their current storyline to allow for this. This also can make for good roleplaying as the warband, faced with several possible new investigations, might have to determine which to begin. They might go for one that seems more direct, with the fastest resolution but also perhaps with the least actual threat if left unresolved. They could instead go after one that might turn into nothing more than rumours and smoke, but could also be a wide conspiracy that might have tendrils across the sector. Minor, seemingly unrelated investigations might even turn into a large network of connected heresies and introduce a new arch-nemesis who has been guiding them for years. Each warband also generally develops its own investigative style as they work together and develop group and individual strengths. Some might favour an obvious presence, using this to help flush out suspects. Others prefer stealth, perhaps infiltrating suspect groups. Some work with local authorities, using connections and influence to aid their efforts; their opposites might always work alone, distrusting anyone not part of their warband. It is important to note there is no right or wrong style, only what is effective. Above all, the Inquisition prizes results and the ends justify the means.
-
-ChaPter viii: narrative tools
 
 <!-- page 286 -->
 
@@ -11259,8 +10457,6 @@ Fear (4) Terrifying –30
 
 If a character fails a Fear test in a combat situation, he must immediately roll on Table 8–11: Shock on page 287, adding +10 to the result for each degree of failure after the first. The effects listed are applied immediately to the character. At the GM’s discretion, depending on the situation and the cause of the Fear, he may also assign Insanity points to characters who fail a Fear test. If the character fails a Fear test in a non-combat situation, he becomes unnerved and suffers a –10 penalty to any skill or test that requires concentration. This penalty lasts while the character remains in the vicinity of the source of his Fear (simply leaving and coming back again doesn’t stop this). Whenever a character fails a Fear test by 3 or more degrees of failure, he also gains 1d5 Insanity points. In special situations or settings, the Game Master should feel free to also apply alternate or other effects, such as levels of Fatigue.
 
-285 Chapter VIII: NarratIVe tools
-
 <!-- page 287 -->
 
 ### very bad things
@@ -11274,10 +10470,6 @@ Characters can try to shake offsome of the effects of Fear after the initial sho
 #### insanity
 
 Characters in DARK HERESY are at the centre of terrible events: battling indescribable horrors, uncovering shocking truths, and engaging in desperate struggles where countless lives and souls hang in the balance. Such are the stresses and terrors involved that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors st of the 41 Millennium, and Acolytes are no exception. In DARK HERESY these dangers are represented by Insanity points. These represent the strain put on a character’s mind by his experiences; the more Insanity points, the more fragile his mind has become. The cumulative effects of Insanity points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that mark a character’s slide into total madness.
-
-286
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 288 -->
 
@@ -11327,8 +10519,6 @@ Mental disorders reflect the permanent, long-term effects on a character’s min
 
 The effect a mental disorder has on a character is left largely up to the GM, though the descriptions presented below provide some guidelines. If a character finds himself in a situation or encounter where his disorder will be immediately or dangerously detrimental, he can make a Willpower test. Success means that he is able to ignore the effects of the disorder for the remainder of the encounter. All disorders are rated as Minor, Severe, or Acute, in ascending order of effect. • Minor Disorder: The effects of the disorder manifest rarely or exhibit a fairly weak compulsion. Any test to overcome the effects of the disorder gains a +10 bonus. • Severe Disorder: The effects of the disorder are stronger and may manifest regularly. There is no modifier to tests made to overcome the effects of the disorder. • Acute Disorder: The effects of the disorder are very strong and will trigger at the slightest stimulation. Any tests to overcome the effects of the disorder are made a –10 penalty.
 
-287 Chapter VIII: NarratIVe tools
-
 <!-- page 289 -->
 
 ### Table 8–12: The Insanity Track
@@ -11368,8 +10558,6 @@ The character has a deep fear of a particular thing or circumstance. A phobic ch
 #### obsession/ComPulsion
 
 The character has a compulsion to perform a particular action or is obsessed with a particular thing. A character must make a Willpower test not to act in a compulsive way or pursue his obsession when the opportunity arises. Examples of this disorder: Kleptomania: A character compulsively steals small objects if he has the opportunity. Often the character attaches no value to the items, he just feels the need to steal them. Self-Mortification: The character feels the need to scourge and whip his flesh on a regular basis in order to purge away the sin of his actions through pain. This may be tied to a particular event, such as killing or thinking impure thoughts.
-
-288
 
 ### Table 8–13: Mental Traumas
 
@@ -11411,8 +10599,6 @@ The character becomes completely traumatised and virtually unresponsive. He cann
 
 The Flesh is Weak: The character blames the limitations of his own body for his failures and problems. He becomes increasingly obsessed with surgical modification and bionic replacement.
 
-Chapter VIII: NarratIVe tools
-
 <!-- page 290 -->
 
 #### visions and voiCes
@@ -11446,8 +10632,6 @@ Corruption points (CP) operate much like Insanity points, except they are gained
 #### moral threats
 
 The exact level of Corruption points inflicted by a particular event, revelation, or encounter is determined by the GM. The following examples can act as guidelines: Warp Shock: If the character suffers Insanity points resulting from a failed Fear test involving a Warp entity, he suffers a number of Corruption points equal to the being’s Fear rating. Fear (2), for example, would mean the Acolyte gains 2 CP. Rending the Veil: Characters caught in a full-blown intrusion of the Warp into corporeal reality gain Corruption points from the experience. The severity of the Warp breach affects how many Corruption points Acolytes exposed to it suffer (1d5 for a minor Warp intrusion, or 1d10 or more for a larger tear in reality). Sorcery: Practicing sorcery, witnessing dread rituals, or invoking even the least of Daemons are all causes of Corruption. Minor sorcerous rituals inflict 1d5 Corruption points, while larger rituals inflict 1d10 or more. Blasphemous Lore: Knowledge itself can corrupt. The study of certain foul tomes, malignant texts, or ancient pict-logs can cause an Acolyte to gain Corruption points even if he does not comprehend the unholy words or images. Dark Deeds: Evil acts done in the furtherance of a malignancy, in pursuit of forbidden lore, or to appease a Daemon always cause the perpetrator to gain 1d5 or 1d10 Corruption points, depending on the actions or Daemon involved. Profane Relics: Chaos devices and amulets are steeped with terrible energies. Merely handling a rune-encrusted weapon or wearing gore-soaked armour that a servant of the Ruinous Powers once used can corrupt. Minor instances should inflict 1d5 Corruption points, while prolonged use can inflict 1d10 or more. Vile Persuasion: Many Daemons and cult leaders are masters of insidious temptation and of sowing the seeds of doubt in a faithful heart. Their words and arguments can corrupt where force alone would fail. Holding an extended conversation with such a being, or losing Opposed Social tests against him, can inflict 1d5 or more Corruption points on a character, at the GM’s discretion.
-
-289 Chapter VIII: NarratIVe tools
 
 <!-- page 291 -->
 
@@ -11509,10 +10693,6 @@ Bloodlust: Murderous rage is never far from the character’s mind. After suffer
 
 6WUDQJH$GGLFWLRQThe character has a near-uncontrollable craving for some bizarre and unnatural substance (such as rose petals, fresh 94–100 blood, widows’ tears, etc.). This acts like a Minor Disorder for Compulsion (see page 288), but is freakish enough to cause serious suspicion if discovered.
 
-290
-
-Chapter VIII: NarratIVe tools
-
 <!-- page 292 -->
 
 #### mutation
@@ -11526,8 +10706,6 @@ Gaining Corruption should always be a significant event for an Acolyte. While In
 #### removing CorruPtion
 
 The insidious touch of the Ruinous Powers represents a permanent taint on the soul, and is normally impossible to remove. It is this permanence that makes Chaos so difficult to combat, for once it is within someone, it grows and festers like a tainted wound. It is possible though, in very rare situations, for the effects of corruption to be lessened. This is always an extraordinary occurrence, and might happen once in a campaign at most. It could represent a visitation from a Living Saint after her shrine was successfully purged of foul cultists eager to perform a ritual desecration, the blessing from an Arch-Cardinal for the respectful recovery of a holy relic used millennia ago to banish a Greater Daemon, or some similarly powerful and singular event. This can only reduce Corruption by a small measure, usually no more than 1 or 2 points, though the GM can modify this depending on the nature of the event.
-
-291 Chapter VIII: NarratIVe tools
 
 <!-- page 293 -->
 
@@ -11577,10 +10755,6 @@ Warp Regeneration: Corruption seethes through this character’s flesh, sewing h
 
 The Warp Made Manifest: This character becomes a Daemon-like creature, capable of reshaping reality itself at his whim. He gains the 100 Daemonic (CB), Fear (2), From Beyond, and Warp Instability traits. He can also use his Willpower characteristic in place of any other characteristic for any test he is called upon to take.
 
-292
-
-Chapter VIII: NarratIVe tools
-
 <!-- page 294 -->
 
 ## the role of fate
@@ -11613,8 +10787,6 @@ When an Acolyte faces certain death, he can choose to burn Fate in order to surv
 
 There are two primary ways by which an Acolyte can regain spent Fate points. First, at the beginning of each game session, all characters restore Fate points up to their Fate threshold; in other words, Acolytes begin each session with a number of Fate points equal to their Fate threshold. Second, the GM can grant Fate points during game sessions as rewards for excellent roleplaying or achieving a major goal in the adventure. Examples include entertaining in-character dialogue, taking actions appropriate for the Acolyte that are not necessarily in the player’s “best” interests, drawing successful conclusions based on the facts of a case, or an Acolyte risking his life for the sake of the mission or his companions. Such “bonus” Fate points are never guaranteed, and are always solely at the discretion of the GM. An Acolyte cannot gain Fate points in excess of his Fate threshold.
 
-293 Chapter VIII: NarratIVe tools
-
 <!-- page 295 -->
 
 ## reinforCement CharaCters
@@ -11629,8 +10801,6 @@ nquisitorial warbands can often find themselves facing opponents far beyond thei
 
 Each Reinforcement Character has an Influence Minimum and an Influence Cost. The former indicates the minimum Influence score an Acolyte must possess in order to call on the RC’s aid; the latter indicates the total Influence that the Acolyte spends to accomplish this action. Other members of the warband can also contribute Influence to this cost, as per page 295. When an Acolyte calls on an RC, he permanently reduces his Influence score by a number of points equal to the Influence Cost of the RC. The GM can also raise or lower the Influence Cost at his discretion based on other factors as mentioned below. Reinforcement Characters are impressive and powerful beings who quickly draw attention to the warband, and so calling on one reduces the warband’s Subtlety by the RC’s final Influence Cost. Note that a Reinforcement Character is just that—a single character, who for a variety of reasons could be called upon for aid. Each acts on his own in this situation, perhaps even acting without official sanction from his comrades or superiors. Such is the nature of the many types and degrees of favours, debts, and other ties that bind the Imperium together.
 
-294
-
 #### Creating a reinforCement CharaCter
 
 Players have several options when they fashion a Reinforcement Character. The most important factor, however is that all players (especially the GM) are in concordance on aspects of the RC. This is not just the final Influence Minimum and Influence Cost, but also the RC’s background, motivations, and other character details to ensure the RC fits well with both the warband and the GM’s plans for the campaign.
@@ -11643,8 +10813,6 @@ Players can select a preconstructed Reinforcement Character, such as the example
 
 Players can also create their own Reinforcement Characters, such as a Tech-Priest Arch-Magos or Adeptus Arbites High Marshal. These are created exactly like normal Acolyte PCs, but with additional experience, which is spent to increase the RC’s rank. There is no upper limit on how much extra experience these RCs can spend, and in addition to normal starting gear each RC can also Requisition items up to twice his Influence bonus. The Influence Minimum for Reinforcement Characters created in this way is equal to RC’s Influence score or the number of extra experience points spent during its creation divided by 100, whichever is higher. The Influence Cost of RCs created in this way is equal to twice their Influence bonus or the number of extra Experience points spent during its creation divided by 1000, whichever is higher. These are only guidelines, however, and the GM has the final decision as to the values. Like all Reinforcement Characters, the Acolytes must establish a suitable backstory, name, and other details to fully flesh out this new character. Player Characters from other Warhammer 40,000 Roleplay games can also be used as Reinforcement Characters, allowing players to take existing characters from ROGUE TRADER, DEATHWATCH, ONLY WAR, or even BLACK CRUSADE to use in DARK HERESY. The Influence Minimum and Influence Cost of such an Reinforcement Character should be generated from that character’s current spent xp, as described above. Lastly, the warband can create a new Reinforcement Character of their own designs, with backgrounds and motivations tailored to its particular adventures. This could be anything from a renegade xenos stranger aiding the players for his own inscrutable reasons to a captured heretic seeking salvation for his blasphemous past. In these cases, the players and GM must arrive at suitable values for the RC’s Influence Minimum and Influence Cost, using the examples here as guidelines. New Reinforcement Characters could, in these cases, also encompass groups or squads and not just a single individual. A particular Astra Militarum Colonel might always bring his favoured squad of veterans, or powerful debt might call in not just a Rogue Trader but also his elite bridge crew. Such powerful groups should be used very sparingly, perhaps only against extraordinary threats requiring extraordinary resources.
 
-Chapter VIII: NarratIVe tools
-
 <!-- page 296 -->
 
 #### Working a reinforCement CharaCter into the Warband
@@ -11656,8 +10824,6 @@ Just like Player Characters and important NPCs, Reinforcement Characters are uni
 The arrival of a Reinforcement Character should be a pivotal event in the warband’s current adventure, and require the entire warband’s consent. Should the situation demand it, then between games or while in narrative time one player can call upon the RC for support. That player must have an Influence score equal to or higher than the RC’s Influence Minimum. The player then spends Influence equal to the RC’s Influence Cost; this is permanently reduced from his Influence score. Other warband members can contribute Influence as
 
 well towards calling in the RC, but no more than half (rounding up) of the Influence Cost. For example, if an RC has an Influence Cost of 9, then the other members of the warband could spend up to a maximum of 5 Influence towards the cost and the calling player would only need to spend 4 himself. Note that each character who contributes Influence in this way reduces his Influence characteristic by the amount he contributed. The players must also present a narrative rationale and method for the RC to arrive when and where desired. This should include the expected duration of his support; this might be until a certain foe is defeated or some other agreed upon objective, or even simply until the end of the current session. The GM then uses all of this in determining the final Influence Cost. For example, if the rationale is vague, poorly developed, or does not fit with the RC’s pre-established background and motivations, the GM should feel free to impose additional points to the Influence Cost. Similarly, if the expected duration becomes extended, the cost should increase commensurately. The GM can also increase the Influence Cost in situations where the RC would not reasonably be available, or where a particular RC would have difficulty reaching the warband. Examples where additional Influence is required might be if the warband is trapped in the bowels of a forgotten Space Hulk, or requests the aid of a torch-wielding Canoness to furtively infiltrate a proudly loathsome cult. While the Reinforcement Character is in play, the calling player uses the RC as his main Player Character, but also controls his original Acolyte as an additional character. This makes RCs useful for players to call on when their regular Acolyte character is unavailable, such as when undergoing Extended Rest, away being fitted for bionic replacement parts, or even imprisoned. Reinforcement Characters do not gain experience, though the player’s regular character can as normal. If the RC takes Critical damage that is not healed before he departs, or is for other reasons at the GM’s discretion is impacted during his intervention, the GM can decree he is unavailable while recuperating, reporting to his superiors, or otherwise occupied. This period should be at least one gameplay session, though it can be not until the current campaign is completed for extraordinary circumstances. If the RC is killed during play, he can never be summoned again. The warband must “create” a new RC if it wants to call on a similar RC of that type in future sessions, complete with a different background and motivations for aiding the warband.
-
-295 Chapter VIII: NarratIVe tools
 
 <!-- page 297 -->
 
@@ -11737,15 +10903,11 @@ speCial: Blast (3)
 
 Skills: Awareness (Per) +10, Charm (Fel), Command (Fel) +20, Dodge (Ag) +10, Linguistics (High Gothic), (Int), Common Lore (Ecclesiarchy, Imperial Creed) (Int) +20, Forbidden Lore (Heresy) (Int) +10, Lore: Scholastic (Imperial Creed +10), Scrutiny (Per) Talents: Adamantium Faith, Ambidextrous, Faith Talents, Hatred (Heretics, Psykers), Hip Shooting, Halo of Command, Peer (Adepta Sororitas, Ecclesiarchy), Lightning Attack, Mighty Shot, Resistance (Psychic Powers), Strong-Minded, Two-Weapon Wielder (Melee, Ranged), Weapon Training (Bolter, Power) † Traits: Unnatural Strength (1)
 
-296
-
 Gear: 2 Boltgun clips, several books and scrolls of the Imperial Creed, microbead, rebreather, recoil glove, Sororitas power armour Fate Points: 4 †Sororitas power armour grants the Unnatural Strength (1) trait and does not increase the wearer’s Size trait, and Heavy weapons count as braced.
 
 #### sisters of battle faith talents
 
 As a Free Action, a character with a Faith Talent may spend a Fate point to activate that talent until the end of the encounter. Holy Light: The character burns with a bright inner light. Melee and Point Blank attacks against the character suffer a –20 penalty but Long and Extreme range attacks gain a +10 bonus. Creatures with 20 or more Corruption points, Daemons, and psykers within 5 metres of the character suffer 1d10 Energy damage with the Sanctified quality each round to their Head location. Seal of Purity: Instead of a Free Action, the character must spend one hour drawing a blessed seal 3 metres in length. Once completed, the seal lasts for the encounter’s duration, or for 1 hour of narrative time. Daemons and other Warp-spawn can neither cross, nor disturb the seal. Furthermore, psychic powers manifested by such creatures cannot affect anything within or beyond the seal. Wrath of the Righteous: The character chooses a number of allies up to her FelB. She and these allies inflict 1d5 additional damage on Melee attacks, and these attacks gain Vengeful (9) quality. Hand of the Emperor: The character and a number of allies up to her Fellowship bonus gain the Unnatural Strength (3) and Unnatural Agility (2) traits. The Unforgiving Blade: The character’s touch blesses a bladed melee weapon. The blade gains the Sanctified quality and increases its damage by 1d10 and its penetration by 2 for attacks against Daemons, psykers, and creatures with 20 or more Corruption points.
-
-Chapter VIII: NarratIVe tools
 
 <!-- page 298 -->
 
@@ -11830,8 +10992,6 @@ speCial: concussive (0)
 Skills: Athletics (S) +10, Awareness (Per) +10, Common Lore (War) (Int), Dodge (Ag) +10, Forbidden Lore (Adeptus Astartes, Xenos) (Int) +10, Intimidate (S) +10, Linguistics (Chapter Runes, High Gothic) (Int), Navigate (Surface) (Int), Operate (Surface) (Ag), Parry (WS) +10 Talents: Adamantium Faith, Ambidextrous, Bulging Biceps, Deathwatch Training, Hatred (Xenos), Heightened Senses (Hearing, Sight), Peer (Adeptus Astartes, Inquisition), Quick Draw, Resistance (Cold, Heat, Poisons), True Grit, Unarmed Specialist, Two-Weapon Wielder (Melee, Ranged), Weapon Training (Bolter, Chain) † Traits: Amphibious, Size (5), Unnatural Strength (4), Unnatural Toughness (4) Gear: 2 Bolt pistol clips, 2 clips Tempest bolt shells, 2 clips Amputator shells, red-dot laser sight and fire selector on bolt pistol †† (weight included with pistol), Astartes power armour
 
 Fate Points: 3 Deathwatch Training: All members of the Deathwatch receive special training against the many xenos threats facing Mankind. Their weapons gain the Vengeful (9) quality when used against such alien enemies. †Due to the Black Carapace linked to his armour, enemies do not gain any bonus to hit due to his Size trait. ††All characteristic modifiers from power armour included in profile.
-
-297 Chapter VIII: NarratIVe tools
 
 <!-- page 299 -->
 
@@ -11925,10 +11085,6 @@ speCial: Blast (2), Flame, melta
 
 Skills: Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20
 
-298
-
-Chapter VIII: NarratIVe tools
-
 Talents: Deathdealer (Melee), Constant Vigilance, Temple Assassin, Unarmed Specialist, Two-Weapon Master (Melee, Ranged), Two- Weapon Wielder (Melee, Ranged), Weapon Training (Exotic [Executor Pistol], Power) Temple Assassin: An Imperial Assassin has supreme physical and martial training, allowing him to re-roll on any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt Evasion tests when they might not otherwise be possible, letting him Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack. Traits: Fear (2), From Beyond, Unnatural Strength (3), Unnatural Toughness (3) Gear: Eversor helmet (preysense goggles, micro-bead, rebreather, and respirator), 4 reloads for Executor Pistol (two of each ammo † †† type), Eversor combat drugs, sentinel array, magnoculars, personal medi-kit, pict-recorder, vox-caster, synskin bodyglove Fate Points: 2 †Eversor Combat Drugs: The Eversor has autorig injectors filled with potent combat drugs designed to boost his performance. These injectors use minute amounts of extremely potent drugs (meaning he does not run out of drugs unless cut offfrom supplies for months). If he is ever killed, his body explodes from the biotoxins erupting from his metabolism, inflicting 2d10+5 Energy damage with the Blast (5) and Toxic qualities. At the beginning of each of his turns, he may choose one of the following effects: • Hyper-metabolics: The Eversor can perform one additional Full Action (or two additional Half Actions) this turn. He can still only perform one action with the Attack subtype this turn. • Berserker-Slaught: The Eversor gains the Brutal Charge (3) trait until the end of his turn. Until the end of his turn, whenever he uses the Charge action, he inflicts 1 additional hit on a target in range per degree of success after the first on the Weapon Skill test. • Auto-coagulants: He makes a Challenging (+0) Toughness test. If he succeeds, he immediately removes 4 damage. • Shock-stims: The Eversor ignores all penalties from Fatigue, Critical Effects, or being Heavily Damaged until the end of the turn. ††Sentinel Array: This highly advanced sensor pack is tied directly into the Eversor’s brain, and combines motion trackers, heat sensors, and other target acquisition systems. While active, the user gains +30 to Awareness tests and the Unnatural Senses (50m) trait, can “see” in all directions, and can detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the array. The user may also use the array to “lock on” to a specific target as a Half Action (or he may load a specific bio-metric readout into the array beforehand, in which case the array locks on automatically). The array can track that target up to 100m away, and always distinguishes between it and other targets. Due to the mental strain caused by this invasive device, when activated, the user must immediately make an Ordinary (+10) Willpower test. Should he fail, he suffers 1 level of Fatigue.
 
 <!-- page 300 -->
@@ -12007,15 +11163,11 @@ Talents: Adamantium Faith, Bulging Biceps, Hatred (Daemons, Chaos Space Marines)
 
 †Due to the Black Carapace linked to his armour, enemies do not gain any bonus to hit due to his Size trait. ††Characters in Terminator Armour cannot Run or Dodge. This power armour includes a Best quality force field (Field Rating 35). All characteristic modifiers from the armour are included in profile.
 
-299 Chapter VIII: NarratIVe tools
-
 <!-- page 301 -->
 
 ## Chapter IX: The Imperium and the Inquisition T
 
 he Imperium of Man has stood for ten thousand years, but only because of the daily sacrifice of countless souls. Mankind is engaged in a ceaseless war against the universe st itself. The galaxy of the 41 Millennium is a roaring cauldron of slaughter and anarchy, as entire species drive themselves to extinction upon the pyres of war. Few, if any, call for mercy or cooperation, for such concepts are weakness at best and base treachery at worst. On every side are those who would see Mankind eradicated, and the carrion eaters of the galaxy eagerly wait to pick the bones of humanity clean. Xenos species battle man everywhere, seeking to reclaim their fallen empires or carve out new ones from conquered systems. Even the most seemingly benign aliens are threats, no matter their innocuous pretences, for dealings with them mean corruption of flesh and spirit surely follow. The denizens of the Warp are horrific threats whenever they emerge from the Sea of Souls, destroying minds and bodies alike with each abominable visitation. They also harm through their very existence, for if knowledge of the Warp’s nature were allowed to spread, then men would covet its power even as they doom their souls. To allow dabbling in sorcery and all the other fell blessings of the Warp is to invite the tearing down of reality itself, and the transformation of the domains of the Emperor into the feeding ground of Daemons.
-
-300
 
 No world beyoNd His rule; No eNemy beyoNd His wratH.
 
@@ -12038,8 +11190,6 @@ Other wondrous places are to be found within the Sol system, bathed in the same 
 The Imperium is simply too vast for Terra to have any direct control over its million and more worlds. Interstellar travel and communication, relying as it does on the Warp, is so unpredictable as to be an impediment to administration rather than a boon, and travel between even relatively nearby systems is subject to the capricious whims of the Empyrean. When vessels flounder in the Warp, it is rare that they are simply delayed. Rather, the soul of every being aboard is cast to the Daemon-haunted depths to be consumed for all eternity. When an astrotelepathic communiqué becomes garbled, it does not simply lose its meaning. Instead, the denizens of the Warp often twist and alter the message in a myriad of subtle and not so subtle ways, sowing discord, confusion, and outright terror from world to world. Control of the Imperium’s many domains is an intrinsically hopeless task given this, yet there is no other alternative if the Imperium wishes to continue its existence. To impose some small measure of order, the Imperium is divided into five great Segmentae, each of which is centred upon a segmentum fortress. These worlds entered service many millennia ago as fleet bases, but have since evolved into centres of military and administrative power. The segmentum fortresses provide strategic command in times of great need and serve as the mustering point for the great wars, invasions, and crusades launched in the name of the Emperor. seCtors
 
 The million and more worlds of the Imperium are not spread evenly across the galaxy. Rather, they are clustered into sectors, generally of between one hundred and two hundred settled systems. The capital of a sector may represent the very first planet settled in the region by colonists from Terra or some other, long forgotten world of humanity’s dim and distant past. Over many generations, the original colony might have spread its influence, the descendants of the settlers in turn colonising other nearby worlds. Each sector is connected to the next by a web of Warp routes that stretches across the length and breadth of the Imperium and even beyond, each route passing through dozens, hundreds, or even thousands of light years of so-called Wilderness Space. The vast majority of those regions between sectors are unexplored and host to all manner of horrifying threats. Some harbour entire alien empires that are only ever discovered when they boil from the darkness to fall upon the worlds of man, triggering wars of extermination that might rage for generations before the enemy is cast down.
-
-301 Chapter IX: the ImperIum and the InquIsItIon
 
 <!-- page 303 -->
 
@@ -12088,8 +11238,6 @@ Ichabarr
 Ixaniad
 
 Sector
-
-302
 
 Talismans of Vaul
 
@@ -12189,8 +11337,6 @@ San Leor
 
 Imperial Guard Homeworld
 
-303
-
 <!-- page 305 -->
 
 ## Worlds of the imPerium
@@ -12200,8 +11346,6 @@ Imperial Guard Homeworld
 –Anon M
 
 ankind’s planets are impossibly varied, in terms of environment, culture, technology, and countless other factors. The most ancient might have developed populations in the billions, while others are sparsely populated. Some remain technologically regressed, never achieving higher levels or having fallen due to apocalyptic disaster or war. Many crawl their way from primitive, tribal savagery to a pre-industrial state, but there halt their development, content to reject the numerous curses technology might call down upon their heads or simply unable to obtain the more advanced trappings of civilisation. Other populations are only able to exist at all because of technology, such as orbital hive-cities or sub-oceanic agricultural facilities, having no choice but to pray each day for the continued functioning of the machines that sustain them. The Administratum employs an impossibly complex system of categorising the numerous worlds, labelling them according to function, population, technology level, predominant environment, and many other factors. A world’s category serves as little more than a convenient label, for each planet is in reality utterly individual and possessed of countless unique features. One of the more common categories is that of hive world, planets featuring towering, metal cities to maximise the exploitation of natural resources and manpower. Invariably, the surfaces of these worlds are polluted wastelands, lands made barren by generations of mining and used as dumping grounds for the toxic by-products of industry. The populations are densely compacted, their lives a short and miserable toil unless they reject it entirely and throw in their lot with the numerous gangs and other outcasts that feed offsuch places or exist in the cracks. Another label often used is civilised world or simply Imperial world, though the former term is disingenuous in a galaxy entirely consumed by war, insanity, and barbarity. Here, continentspanning cities can feature gigantic Administratum datavaults that fill hollowed-out mountains, or grassy mustering fields where millions gather to raise a new Imperial Guard regiment. All are firmly part of the Imperium, though their technological level can vary so widely that one world might rely upon steam for power while another uses ancient and revered plasma reactors. Agri-worlds are also relatively common, and necessary to feed humanity’s hungry masses, entire worlds devoted to the raising of crops and livestock. While some worlds mine metals and ores, these worlds exist only to produce foodstuffs, and their inhabitants live only for the harvest. There is no standardisation to the foods produced, and they might range from concentrated larva-meal gruel to exotic fruits, or anything in between. Without the agriworlds, other planets would soon starve and the Imperium would crumble into internecine conflict for food.
-
-304
 
 Some planets have never discovered technology, or have regressed to a lowly state, and are categorised as feral worlds. Many are marked by prolonged seclusion from the Imperium due to Warp storm activity, war, natural disaster, or perhaps wilful isolationism. Over many generations, society fails, laws break down, technology grows silent, and coarse brutality claims the world. Invariably, the psyker cull is neglected. Where psykers are allowed to prosper, it is inevitable that possession follows, and in its wake, daemonic incursion. A world overrun by Daemons is lost, and if the incursion is drastic enough it may even be transformed permanently and irrevocably into a Daemon world. Far less common are those planets classed as death worlds. Such planets are possessed of life forms and environments so predatory or otherwise hazardous that only the most foolish or desperate would attempt to explore or settle them. Some, however, are host to such valuable or unique resources that the Imperium still attempts to establish a presence there, seeking to extract or harvest the treasure no matter the cost. Some death worlds appear so inimical to intrusion that it is as if every life form on their surface is driven by a single, indomitable will, its singular intent to expel offworlders. Still more classes exist in the archaic data-archives of the Administratum. Forge worlds are vast planets entirely turned over to the production of technological materials, most destined for the endless wars of Mankind. Many worlds are subsumed into warzones, their original classifications long lost as generations-long battles absorb every facet of their existence. Dead worlds perhaps once thrived, but have long since been scoured of life by war or some other calamity. Shrine worlds are devoted to worship, venerating the many saints and fallen whose blood has ensured the Imperium survives another day. Those designated as quarantined are rarely spoken of; covered with xenos relics or the burnt husks of worlds that have undergone Exterminatus, they are anathema to the Imperium. These and countless other classes of world make up the glorious domains of the Emperor. Each is unique, though the legions of scribes strive yet to impose some order on the riotous variety that is the Imperium of Man. Despite the staggering range of differences, the peoples of each are united in their devotion to the Master of Terra and stand together in the battle for the very soul of humanity.
 
@@ -12231,17 +11375,11 @@ he Imperium of Man endures through the unimaginable weight and mass of its insti
 
 With the Emperor interred in the wondrous life-sustaining machineries of the Golden Throne, His attentions turned towards the defence of humanity’s very soul, others must rule the Imperium in His name. It falls to the Senatorum Imperialis— the High Lords of Terra—to conduct the essential business of governing the galaxy-wide Domains of the Emperor. It is by the order of the High Lords that the mighty armies and fleets of the Imperium are raised, mustered, and sent to war, and theirs is the task of conquering the galaxy according to the manifest destiny of Mankind. By the word of the High Lords, worlds burn and xenos species are exterminated. When the situation demands it, the High Lords appoint the mightiest of leaders to command vast armies to conduct crusades against the enemies of the Imperium, conferring the auspicious, and not always welcome, the title of Warmaster upon men whose name will be etched in history for all time.
 
-305 Chapter IX: the ImperIum and the InquIsItIon
-
 <!-- page 307 -->
 
 ### the adePtus terra
 
 The High Lords of Terra are but twelve men and women, and so they must confine their attentions to the very highest levels of strategy, policy, and war. An individual planetary ruler might occasionally draw their interest, but even then only briefly. The countless tasks that must be carried out simply to ensure the Imperium continues then fall to any one of numberless institutions into which almost all of the servants of the Imperium are divided. The Adeptus Terra is in effect the government of the Imperium, the overall structure that controls and oversees at the very highest level everything from the conduct of decades-long wars of attrition to the exploration of newly discovered worlds. The Adeptus Terra is sometimes referred to as the Priesthood of Terra, or simply the Priesthood, for it has a hand in almost every aspect of life, even it is not a specific department in itself. Rather, the Adeptus Terra is divided into a staggering array of divisions. Some are ubiquitous and known to every world in the Imperium, such as the Adeptus Administratum and its endless adepts and scribes. The Astra Militarum, more commonly known as the Imperial Guard, is also ubiquitous as it raises new regiments and defends the Imperium across the galaxy. Others operate in secret, such as the Officio Assassinorum, its agents moving unseen and visiting death wherever the High Lords will it. Some are figures of legend, such as the Space Marines of the Adeptus Astartes, the greatest of champions, who most men will never be blessed to witness. Still more divisions exist, their purpose so esoteric or anachronistic as to defy reason.
-
-306
-
-Chapter IX: the ImperIum and the InquIsItIon
 
 #### the adePtus administratum
 
@@ -12271,8 +11409,6 @@ When the Emperor set out to re-unite the lost tribes of Mankind at the very dawn
 
 Each planet in the Imperium must look first to its own defence against the numerous foes that assail the Emperor’s domains, and to this end almost all maintain some form of local defence force, whether standing army or irregular militia. When war comes and the world in question cannot contain the enemy on its own, it broadcasts the call for aid, a call that is answered by the raising of Astra Militarum regiments from amongst the defence forces of neighbouring worlds. In addition to these emergency situations, the worlds of the Imperium are all subject to a regular tithe, often a rendering of manpower to serve in the ongoing, relentless wars of the Imperium, in the multitudinous ranks of the Imperial Guard. Drawn as they are from a staggering array of worlds and cultures, some well used to technology and others living in primitive squalor, no two regiments of the Imperial Guard are exactly alike. Even its signature weapon, the ubiquitous, massproduced lasgun, is subject to variation depending on the manufactorum, munitorum pattern, and local forge traditions that guided their creation. Regardless of the specifics, the Imperial Guard represents the hammer that crushes the enemies of the Emperor. Its ranks are unending, for Mankind is blessed in manpower above all other resources. Each and every day, untold thousands of Guardsmen give their lives in the service of the Emperor, a pious battle cry upon their lips and a devoted prayer within their hearts.
 
-307 Chapter IX: the ImperIum and the InquIsItIon
-
 <!-- page 309 -->
 
 #### the imPerial navy
@@ -12286,10 +11422,6 @@ Without the Navigator Houses of the Navis Nobilite, there would be no Warp trave
 #### the offiCio assassinorum
 
 The Imperium has numerous means of making war upon its numerous enemies, from the relentless assault of countless thousands of Imperial Guardsmen to raining virus bombs upon them from orbit. The very subtlest, however, and one only unleashed upon the express word of the High Lords themselves, is the Officio Assassinorum. This secretive order trains and deploys the most deadly assassins alive, each a member of a different Temple. Each Temple specialises in a specific expression of the art of death, from those that deliver it from afar using the pin-point accuracy of a high-powered sniper rifle to those that kill silently by poisoned blade.
-
-308
-
-Chapter IX: the ImperIum and the InquIsItIon
 
 The High Lords of Terra wield the Officio Assassinorum as a precision weapon, wielded only for the furtherance of grand strategy or the most terrible of vengeance. It is well known that a single bullet placed between the eyes of a rogue Planetary Governor as he addresses his followers can forestall an attempt at secession and avert a costly war of suppression. A sufficiently skilled infiltrator might spread such distrust and disorder within the ranks of an enemy army that it is split asunder, making it a far simpler task for the Imperium to defeat. No figure is immune to or safe from the Officio Assassinorum, from the highest ranked general to the most hidden of criminal lords.
 
@@ -12306,8 +11438,6 @@ The Imperium is ever expanding—as one world, system, or region is lost to the 
 ### the adePtus meChaniCus
 
 st With progress a thing of the dim and distant past in the 41 Millennium, what relics of the superior science Mankind once possessed that remain are guarded jealously by the Priesthood of Mars—the Tech-Priests of the Adeptus Mechanicus. The vast majority of the technological wonders that propelled Mankind’s very first wave of expansion into every corner of the galaxy are all but lost, and those that remain are understood by a vanishingly small number. Technological understanding has long ago given way to superstition, and learning to ritual. Much technology has been lost in Mankind’s incessant wars for survival, strewn across the million worlds of the Imperium and the ruins of a million more. Advancement is regarded with supreme distrust and innovation is all but unknown, leaving each world with its own unique mix of surviving technology. Some worlds harbour ancient atmospheric processors that filter out poisonous elements, but the populace employs no tool more advanced that a flint-tipped arrow. On others, advanced weaponry is commonplace, but must be used to hunt local wildlife or else the population starves because of some irreparable failing in food processing systems. The Adeptus Mechanicus is a religious order devoted to technology, and exists as an almost autonomous segment of Imperial society. The servants of the Cult Mechanicus worship the Machine God they designate as the Omnissiah, although many hold that this being is simply one facet of the Emperor Himself. The Adeptus Mechanicus is ruled from Mars, the oldest and greatest of humanity’s many forge worlds, where the Fabricator- General, the titular head of the order, resides. As one of the very first planets settled by Man upon exploring outwards from ancient Terra, the red planet is strewn with the ruins of many thousands of years of industry, and incredible secrets are said to reside beneath its shifting, rust-coloured deserts. Aside from Mars, the Adeptus Mechanicus controls numerous forge worlds as an empire within the Imperium, manufactorums operating on planetary scales. Each churns out an endless stream of technological goods to sustain the Imperium’s endless appetite for materiel, and in return receives a steady stream of raw materials, foodstuffs, and other forms of payment. Though each forge world is—in theory at least—subservient to Mars, many guard their own secrets, and occasionally war breaks out between rivals. Many hold a particular expertise in one or another technology, and most employ their own subtle (yet to the experienced eye, distinctive) variations of common designs, so it is possible to identify a plasma gun as the work of one specific world, for example, or a tank as the work of another. In addition to furnishing the Imperium with the fruits of its forge worlds’ industrial output, the Mechanicum sends its servants to every corner of the Imperium to aid in the operation and maintenance of all forms of technology. The common soldier might be entrusted to change the power pack in a standard-issue lasgun (so long as he recites the correct litanies), but he can scarcely be expected to repair a faulty field-cogitator. Thus, the Tech-Priests of the Cult Mechanicus are to be found wherever Mankind—and more importantly, Mankind’s technology—goes, conducting the rites of operation and repair over the war machines of the Imperium, assisted by legions of cybernetic servitors and lesser menials.
-
-309 Chapter IX: the ImperIum and the InquIsItIon
 
 <!-- page 311 -->
 
@@ -12331,8 +11461,6 @@ While he walked among His people, the Emperor denied His own divinity, yet His m
 
 he Inquisition occupies a unique position amongst the numerous arms of the Imperium, and its mission is just as singular. The role of the Inquisition is to guard the very future of humanity, to ensure that Mankind continues to exist in a galaxy bent upon driving it to extinction. To accomplish this aim, many Inquisitors quite willingly sacrifice the past and the present. Some care nothing for existing structures and institutions, even those that have stood since the dawn of the Age of Imperium, regarding all human achievement as transitory. To them, no sacrifice today is too great if it ensures there is a tomorrow, even if when that tomorrow comes, still more sacrifices must be made. Here lies the heart of the matter, for to make such grave decisions, an Inquisitor must be entirely inured to the suffering of countless innocents, as well as certain that from that anguish some benefit will emerge. Even as he sets in motion acts that will lead to the death of entire worlds, an Inquisitor must know that in doing so he averts some far worse future calamity. What homogeneity does exist within the Inquisition is largely a matter of necessity. The most effective methods become established, while those that fail get no chance to do so. This has helped ensure the continued survival and success of the Inquisition, for otherwise it would surely have fallen to one or other of the countless enemies it has garnered over the millennia. Every Inquisitor pursues his mission according to his own methods and agenda, but they come together enough that some more enduring institutions have risen and survived the passing of their founders. Such structures range from the great Ordos to individual holdings or operations, and are comparatively rare examples of concentrations of effort that have become entrenched over time. Nonetheless, most operations and holdings do not survive the passing of their originator, unless taken up by a disciple ascended to the rank of Inquisitor who deems it worthwhile to do so. Inquisitors are a class apart from humanity in every sense of the word. The Inquisition itself is answerable to no authority other than the Emperor, and even the High Lords of Terra fear an Inquisitor’s scrutiny. The Inquisition does not even exist as an institution, rather as a collection of individuals tasked with a mission and possessed of the will and the authority to see it through. They are independent agents with few practical limitations to their power, and no concern other than the continued existence of Mankind. There are no limits to an Inquisitor’s remit and no boundaries to his jurisdiction. Should he deem it necessary, an Inquisitor could cast his eye across the entire Imperium in search of foes and conduct operations that take him from one end of the galaxy to the other. In practise, the realities of Warp travel and the finite lifespan of even one with access to the most effective juvenat protocols limit the extent of an Inquisitor’s actions. Nonetheless, the names of some longdead Inquisitors are still spoken in hushed tones on hundreds of worlds across the Imperium, their pogroms having turned them into figures of legend for generations to come.
 
-311 Chapter IX: the ImperIum and the InquIsItIon
-
 <!-- page 313 -->
 
 ### beComing an inquisitor
@@ -12340,10 +11468,6 @@ he Inquisition occupies a unique position amongst the numerous arms of the Imper
 The number of Inquisitors operating in the Imperium at any one time cannot be known, but certainly it is vanishingly small compared to the endless masses of humanity spread out across the galaxy. The Inquisition does not propagate itself by any formalised charter or centralised chain of command. It does so in myriad other ways, perhaps the most common by existing Inquisitors gathering together and conferring the same authority they themselves enjoy upon one of their servants. Others are created by direct order from the very highest level, or by other, more esoteric processes. The Inquisition operates according to a complex mass of inherent and often unstated checks and balances, as well as political and strategic realities. Unburdened by any form of constitution, Inquisitors are free to pursue their mission according to the realities of what must be done. If an Inquisitor’s actions are deemed in error, it is the responsibility of his peers to rein him in. The chances of any individual man or woman even being possessed of the characteristics needed of an Inquisitor are miniscule, and the chances of such individuals ever being noticed and selected to serve are still smaller. Those few who do get the opportunity invariably do so because they became involved, at least peripherally, in an Inquisitor’s operation. Through exceptional actions, an individual might become an essential component in an Inquisitor’s mission, and at the conclusion of that operation be selected to take part in another. The few that prove themselves strong enough to survive the arduous missions their master sends them on—as well as useful enough to his cause—sometimes become permanent agents. As a member of his extended household, an Acolyte enters an entirely new existence, passing from his old life into one unimaginable before. Most citizens never leave their own world or even know that such a thing is possible, but in the service of an Inquisitor, an Acolyte may visit dozens of different planets, encountering cultures varying from hyper-violent warriors fighting for domination over the ruins of long-dead xenos civilisations, to penitent monks living in deep space monasteries far from the crowded masses. Acolytes face such foes as would reduce most men to quivering wrecks, and witness the darkest secrets of the universe. They even catch glimpses of the true horror that awaits Mankind should their master fail in his mission, though none other than those chosen to ascend to the rank of Inquisitor can know the full, horrific truths. PoWer of an inquisitor
 
 The vast majority of the Imperium’s subjects know of Inquisitors only as distant figures of dread, if they know of them at all, but such is the power of the Imperium over humanity that all recognise the authority such men and women bear. Some Inquisitors display their power with a seal or icon when they choose to operate openly, which instils all that lay eyes upon it with deep-seated awe and fear. Others bear rosettes, sigils, or fluttering scrolls on which are written the articles of their faith. For many, it is simply their bearing, weaponry, and the puissant nature of those who follow them that ensures cooperation. Be it a physical item or intangible force of will, they indicate the bearer is to be obeyed in all regards, for to disobey him is to invoke the wrath of the Emperor Himself.
-
-312
-
-Chapter IX: the ImperIum and the InquIsItIon
 
 An Inquisitor wields the power to requisition entire armies, to drain the coffers of an entire world, to go anywhere he must, and to uncover any secret he seeks. Even should an Inquisitor come alone and seemingly unarmed before a rebellious planetary governor or traitor general, it would be a foolish opponent who assumed he was powerless. Should anyone deny an Inquisitor his due, they are sure to know wrath beyond their imagining. In truth, whatever symbol the Inquisitor bears is as nothing to the power he carries within himself and amongst his peers. The only practical limit upon an individual Inquisitor’s power is the degree to which his peers approve of his actions. An Inquisitor who acts in such a way as to attract the disapproval of other Inquisitors very quickly finds himself at odds with them, and less able to wield his power. He might be called to account for his actions and even tried by a court of his peers. In the most extreme of cases, such courts might judge a wayward Inquisitor as having overstepped the bounds of his mission in some way, and attempt to punish him. There being no formal structure to the Inquisition, individual members are not required to attend such hearings or accept what punishment they might hand down, the entire process itself being a matter of political reality. An Inquisitor who moves so far beyond the accepted bounds of his power is likely to find himself in direct confrontation with other Inquisitors. Sometimes these escalate into terrible wars in which the combatants use their authority to mobilise the resources of entire sectors to settle the matter, countless thousands of innocent and ignorant subjects falling in a conflict they have no way of understanding.
 
@@ -12357,8 +11481,6 @@ The Inquisition is a topic rarely spoken of amongst those who know of its existe
 
 The most outwardly visible manner in which the Inquisition might be considered to have any form of structure is in the idea of Ordos. It would be a mistake to regard the Ordos as formal divisions within the Inquisition, however, for in reality they are more akin to schools of thought. If each Inquisitor is a nigh unique example of an individual blessed (some would say cursed) with the perspective to see the true threats to the future of Mankind, then each has his own idea of how that future should be guarded and doom averted. Some regard the worst peril to the soul of humanity as traitors within its own ranks, whether heretics, mutants, or witches. Others regard the alien as the single most terrible obstacle to the future of the human race. Many know that the true threat comes from the Warp, for by dabbling in its secrets and courting its denizens mortals threaten the very fabric of reality and one day, the boundaries between the realms of the real and the unreal might collapse entirely. A few perceive other existential threats to humanity’s manifest destiny, though these are generally so esoteric or arcane that individuals adhering to such beliefs are rare or heralded as madmen. It is perhaps inevitable, given the perspective an Inquisitor possesses, that he should come to regard one of these threats as greater than the others. Thus, he comes to devote much of his resources to combating the threat that he himself perceives as most dire. This never precludes an Inquisitor from seeking other foes, for his purview is truly without limit. Sometimes, such threats are interlinked, one enemy of Mankind hiding behind another. A heretical cult might secretly be enthralled of some insidious alien will, which itself utilises the power of the Warp to exert its control across light years of space. In a lifetime of service combating the myriad foes of Mankind, an Inquisitor faces all of these threats and more, and never yields nor fails to stand against them. The three great Ordos are the Ordo Hereticus, the Ordo Xenos, and the Ordo Malleus, the members focusing their efforts against the enemies of Mankind within, without, and beyond. These broad schools of thought as regards the identity of the true enemy of Mankind’s future have, to a degree at least, become somewhat entrenched over the millennia, leading to a certain continuity down the ages. One defining factor of the Ordos, and what sets them apart from mere doctrines, is the threat they perceive in their foes on a far deeper level than the physical. Clearly, an alien species allowed to exist on the borders of a sector presents the risk of invasion and the associated loss of life, territory, and resources. But the true threat is a spiritual one, a matter of how the enemy might eventually win. The heretic brings about the end by undermining the authority of the Emperor himself, turning man against man where all of humanity should be united as one. The alien is an especially fearful prospect to many, as exposure to it risks corruption down to the very genetic level. The Daemon represents a very literal threat to the soul of Mankind, for by possession that soul is destroyed, consumed by the denizens of the Warp.
 
-313 Chapter IX: the ImperIum and the InquIsItIon
-
 <!-- page 315 -->
 
 ### ConClaves
@@ -12366,10 +11488,6 @@ The most outwardly visible manner in which the Inquisition might be considered t
 Inquisitors sometimes convene gatherings known as conclaves. These might be huge affairs of pomp and ceremony with a great many Inquisitors and their servants in attendance, and lasting many days or even years. Conversely, they might be an ad hoc or secret affair between a few solitary Inquisitors in an abandoned hab.. There are numerous reasons for conclaves to be called; a common reason is to scrutinise the deeds of an Inquisitor for correctness or effectiveness of action. These conclaves might take the form of courts, with one Inquisitor acting as judge, others as advocates and prosecutors, and still more as jury. Heated debate might rage back and forth, and should the accused be found guilty by his peers a battle might erupt, for few Inquisitors are likely to walk willingly to the execution block. Another type of conclave is that tasked with watching over a specific region, whether to protect it against some as yet unknown threat, or perhaps in response to specific intelligence. Such conclaves might come to resemble parliaments and take place in grand palaces constructed at the Inquisition’s direct order. As with all such holdings, these facilities are not formally a part of the Inquisition, and they are unlikely to outlive the conclusion of their founding mission. Most likely, when the threat is passed and the conclave dissolved, any holdings built will be left to ruin, a grim reminder of the Inquisition’s mission. Other reasons can be to determine the most effective response to presented evidence of new threats or worrisome trends, or even decide whether such threats warrant their attention. Two or more Inquisitors might find themselves on the trail of the same enemy, for example, and must settle how, or indeed whether, to pool their efforts. Conclaves might also be conducted to declare new Inquisitors, determine areas of operation, or any number of other reasons. No matter their size or scope, their outcomes can send repercussions across the Imperium and down through the ages. Cabals
 
 A cabal is an alliance of Inquisitors come together to pursue some common goal. It might be no more than two Inquisitors, aided by their own followers, or it could see several dozen come together. Small cabals are not uncommon, for Inquisitors are rare individuals and cannot confront all of Mankind’s foes alone. Larger cabals are far less common, as there are so few Inquisitors who would agree to its goals and also be available at any one time. Most cabals are formed on a temporary basis and in response to some emerging threat. It is rare that an Inquisitor is unable to mobilise or requisition sufficient forces to combat an enemy, and so many cabals are formed for more political reasons. Perhaps a former Acolyte ascended to the rank of Inquisitor owes his erstwhile master a debt. Perhaps an ally must prove his devotion to his peers by exposing himself to risk. Perhaps each Inquisitor in the cabal knows a portion of some overall truth, none entirely trusting the others with his own hard-won wisdom. These and a thousand other concerns govern the formation of Inquisitorial cabals, and no two are exactly alike. One thing they have in common is that almost all are temporary in scope, formed for the duration of some mission or operation, and invariably dissolved upon the attainment of that goal.
-
-314
-
-Chapter IX: the ImperIum and the InquIsItIon
 
 ### faCtions
 
@@ -12391,8 +11509,6 @@ The Thorian faction holds sway in the hearts of many Inquisitors and represents 
 
 rd The creed of the Puritan Monodominants has its roots in the 33 Millennium and the writings of an Inquisitor whose experiences fighting numerous xenos species led him to one realisation: if Mankind is ever to realise its manifest destiny to rule the stars it must actively seek and bring about the extinction of all other species. Far from the usual imprecation most subjects of the Imperium are well familiar with, the teachings of Inquisitor Goldo in Monodomination—the Right of Man to Rule the Galaxy in the Emperor’s Holy Name preached fiery doom upon the xenos. Though Goldo died in relative obscurity, his teachings were eventually taken up by others, and the principles he espoused extended to include not just the xenos, but all enemies of Mankind wherever they might lurk. Monodomination became the doctrine of a new breed of Inquisitors who believe that no possible compromise can ever be made, and that all of Mankind’s efforts must be focused on scouring the galaxy of all of its foes. As Inquisitors, and therefore possessed of unique perspective and authority, Monodominants regard it as their absolute right and responsibility to bring such an end into being. Inquisitors of a Monodominant mindset are often highly militaristic in their methods. They regularly use their authority to mobilise (and arm) the faithful, or take command of entire Imperial Guard regiments. Some lead the battles in person, while others remain a concealed power guiding strategy from the shadows. Some deliver bombastic sermons, exhorting the masses to turn upon those in their midst harbouring sin and heresy. Others conduct highly formal trials in which entire populations are forced to account for themselves, often culminating in mass executions of thousands. Many forego the formality of a trial and instigate mass destruction in the name of their creed, certain that in so doing they are taking another step towards Mankind’s ultimate domination of the galaxy.
 
-315 Chapter IX: the ImperIum and the InquIsItIon
-
 <!-- page 317 -->
 
 #### amalathians
@@ -12402,10 +11518,6 @@ st The Amalathian faction has its roots at the opening of the 41 Millennium, whe
 #### radiCal faCtions
 
 Few Inquisitors start out adhering to this faction, as most radical doctrines embody such drastic ideals that a newly ascended Inquisitor would probably denounce them as outright heresy, ignorant as even he is of the full horror of the galaxy. Even if an Inquisitor of a Radical faction has selected one of his own Acolytes to become an Inquisitor, he is unlikely to reveal his true leanings until such time as his disciple has trod the path for himself, though a master might subtly guide his protégé along the way. Though the specifics vary enormously, one point that unites many Radical doctrines is that little, if anything, is held as sacred. A Radical Inquisitor regards himself beyond all law and above reproach, and while this is technically true of all Inquisitors regardless of their leanings, Radicals take it to the extreme. They pursue researches and teachings held as forbidden by other Inquisitors, especially those of a Puritan leaning, in the belief that they and they alone have the strength of will to resist any dangers such pursuits engender. A Puritan might hold that contact with the alien is forbidden and even an Inquisitor should hold no truck with them; a Radical might reason that such small-mindedness denies humanity valuable opportunities, seeking to learn the secrets of the xenos and even to take up alien weapons. Sometimes the Radical seeks to turn those weapons against the alien that provided them, while at other times he seeks knowledge not known to Mankind at all. While ultimately the Radical might seek to scour the very stars of the taint of the xenos, he is quite prepared to bide his time until the time is advantageous.
-
-316
-
-Chapter IX: the ImperIum and the InquIsItIon
 
 At the very extremes of Radicalism are those all but cast out by their peers who act, or at least appear to act, against humanity itself. In all likelihood, such Inquisitors still regard themselves as acting in Mankind’s ultimate interest, even if they appear no different from its most terrible enemies. Some Radicals prove unable to resist the taint of Chaos or whatever other fell powers they court and do in fact turn to the service of Mankind’s enemies. Even these are still Inquisitors; unless moved against by their peers, they are still willing and able to wield the power they were granted when first they ascended to that position.
 
@@ -12429,8 +11541,6 @@ On the surface, the doctrines of the Isstvanians appear similar to those of the 
 
 Inquisitors employ the services o f many and varied indi viduals, a sm all number of whom mig ht eventuall y be drawn into their inner circle and perhaps, if they surviv e long enou gh, serve a t the side o f an Inquis itor themselves . In the ma in, Inquisit ors care ver y little for the beliefs and opinions o f their servan ts, demand ing only tha t they obey their directi ves. Most Acol ytes are ent irely unawa re of their master’s fac tional leanin gs, being igno rant that su ch things even exist amongst th e ranks of the Inquisition. None save another Inq uisitor can judge an Inq uisitor, tho ugh few Inquisi tors would accept any j udgement, e ven from th eir peers. Eventually , however, a n Acolyte m ight come to learn of h is master’s factional b eliefs and t o be drawn into an e ntirely new— and proba bly XQZHOFRPH UHDOPRIUL YDOU\DQGFR QpLFW(YHQ WKHQWKHH[ DFWOR\DOWLHV RI the master might remai n unclear be yond the br oadest categ ory of Puri tan and Radical . It is only when an ind ividual is j udged worth y of ascens ion to the rank of Inquis itor himsel f that the matter bec omes releva nt. It is unlike ly, for exa mple, that a Puritan Inquisitor w ould spon sor the ascensio n of an A colyte who se beliefs might lead him towa rds Radicalism, and neither is he likely to support a peer seek ing to elev ate such a wou ld-be Inquis itor himsel f. Thus, it is likely th at master a nd servant will be in broad concord in matters of factional do ctrine, even if the serva nt is not a ware of the fact for som e time to come.
 
-317 Chapter IX: the ImperIum and the InquIsItIon
-
 <!-- page 319 -->
 
 ### the ruinous PoWers of Chaos
@@ -12446,8 +11556,6 @@ Tzeentch is the God of Fate, the great architect of unending plots and schemes t
 #### khorne, the skull lord
 
 Khorne is the mightiest of the Ruinous Powers, and his powerful minions carry his blood-drenched banners across the galaxy. He is the god of crimson ferocity, of murderous carnage, and of mighty clashes of arms and shouted battle cries. In his name, untold millions are slain each day, their blood and skulls offered up in sacrifice. For his glory, battles without end wage across the galaxy. Even those who fight and kill with no knowledge of the Blood God serve him, some even through his myriad aspects throughout mortal lands. His followers lead armies of rage and ruin that leave nothing but corpses and destruction in their paths. Khorne is also the god of martial prowess, and prizes combat excellence in all, even in his foes. Should his champions fall in worthy battle, his final blessing is to place their fresh skulls high atop his Skull Throne, there to bear witness to the endless wars that fuel his terrible might.
-
-318
 
 #### slaanesh, the dark PrinCe
 
@@ -12483,15 +11591,11 @@ ike the origins of the Imperium itself, historical truths surrounding the beginn
 
 Though the founding of the sector is shrouded with the ashes of history, most of the endlessly copied records indicate it occurred during the ages before the Imperium rose, when humanity seeded itself across the stars. The epic saga Lay of Askellios contains this commonly held recital, though many hold it to be allegory and not a factual accounting. Its most famous copy, a gilded tome many metres tall enshrined in a massive stasis chamber on Juno, relates of a huge fleet arriving after a long, perilous journey to a region of space unmarred by storms. Finding the area peaceful and unsullied, they decided to build a grand civilisation and await other ships to eventually arrive. Stable Warp routes connected a handful of worlds, and the fleet split to settle them.
 
-320
-
 For reasons that many of the tales refuse to codify, one ship refused this scheme and the others turned on it, refusing to allow it to hinder this grand vision. Myths state it was filled with sinners and heretics, and though heavily damaged it managed to get away, never seen again. The settled worlds grew and prospered, though, mastering the space around them into a stable union that managed to weather the terrible Age of Strife. For generations it remained isolated, until the blessed day when the one of the nascent Imperium’s Expeditionary Fleets arrived as part of the Great Crusade. Compliance brought the region, now named Askellon, into the Imperium. Some of the legends of this time consist of nothing but tales of the grand ceremonies that many hold lasted several years and included the unnamed Space Marine Legions accompanying the Imperial fleet. They also relate of scattered worlds attempting to resist the Emperor’s Will, but that they were swiftly crushed. Of them, no more is spoken and none know of their names, though several still-charred planets perhaps give some evidence of their fate. No world living now would ever admit to such unthinkable betrayal in its past, and all are content knowing that none from those planets still live.
 
 #### the rise of the Pandaemonium
 
 The time of peace was brief, as soon civil war on a scale undreamt of erupted. Many tales speak of how the sector’s people fought valiantly during the dark times when the Imperium was nearly split asunder during the Great Heresy. Though much of the region faced horrific damage and many of its main worlds were reduced to ruin, Askellon, like the Imperium, survived. Almost unnoticed amongst these early days of unification and rebellion were the first recordings of terrible Warp storms raging across the once-peaceful region. Twisted legends began that the storms were growing in appetite, and only abated after they had devoured sufficient ships or worlds to sate themselves temporarily. It was not until millennia later that Argo Kappellax, then Arch-Magos of Cerix-Magnus, established they were not legion but instead a singular storm, rising and falling, though no aerythmatical formulae could fully predict its actions. The name the Navis Nobilite Houses of Askellon cursed it with ages ago, Pandaemonium, soon became commonplace amongst those who ply the Warp routes across the sector and beyond. The Infernal Storm continues to ravage the sector to this day, with periods of relative calm only to be followed with times so tumultuous that interstellar travel and communication become nigh impossible. With each generation it appears to grow stronger, though most assume this is more a reflection of Askellon’s earlier, more golden ages than any true measurements. Some scholars believe that the Pandaemonium is once again growing in fury, this time to a level that reality itself might not withstand the storm surge.
-
-Chapter X: the askellon seCtor
 
 <!-- page 322 -->
 
@@ -12504,8 +11608,6 @@ In the ten millennia that have passed since the founding of Askellon, the sector
 The Askellon Sector is presented here as a ready-made setting GMs can use with a minimum of preparation, with each future DARK HERESY supplement expanding on the worlds, denizens, and threats covered here, as well as presenting new ones for Acolytes to explore. This does not mean GMs should feel constrained in using it, as every group essentially plays in their own iteration of Askellon and even the Imperium. Game Masters should therefore feel free to use the information provided however they wish, and to develop it in any way they can imagine. The setting is designed to play to the themes of DARK HERESY, and GMs will no doubt find plenty to draw from when it comes to designing adventures. Especially creative Game Masters might decide to set their adventures in another sector entirely, and of course this is entirely within the spirit of the game. Such bold schemes might range from changing a few names and locations, all the way to introducing entirely new planets or even setting the action at any point in the ten-thousandyear history of the Imperium.
 
 The Pandaemonium has only added to the sense of doom. For several millennia, Navigators and Chartist Captains have considered the region, ever traitorous and poorly charted, as illaspected and in some manner cursed. Instances of vessels cast violently offcourse, barely surviving passage or vanishing entirely, are growing. Already, numerous charts state simply “Access Denied,” where before they listed the details of the cursed sector, a warning that some who enter it might never return. Though it is a period of seeming calm, it grows in rage and hunger, but for what none dare say. Its power is limited not only to Warp travel; entire planets have been engulfed or lost behind its storm front, becoming isolated for generations. Doomsayers cry that the storm is drawn towards those worlds with the greatest populations of psykers, or worse might be itself causing the increasing number of these and other mutants. Heretical texts claim it is a manifestation of ancient sins revisited on the living, or the spirit of betrayed souls screaming for vengeance, and is so deeply entrenched within the stones of the sector’s fortresses and the souls of its people that it may never be excised. Though none would openly countenance such beliefs, few Askellians disagree that it holds the sector in a vice that is ever closing. The pervasive sense of coming doom has led many to turn away from their Emperor to other gods, and heresies grow across the sector. Wherever there is darkness they fester, from within the shadows of tall, gleaming spires or the foetid black of buried ruins, though many operate openly behind façades of the respectable or sanctioned. No world or system is safe from the touch of Chaos, and no soul proof against its many temptations. Only through faith in the Emperor, and the actions of His servants, can the sector survive these apocalyptic times.
-
-321 Chapter X: the askellon seCtor
 
 <!-- page 323 -->
 
@@ -12522,8 +11624,6 @@ rHoDin iv (Forge WorlD)
 terminus prime (port WorlD)
 
 Ferrom (Factory WorlD)
-
-322
 
 aventine (civiliseD WorlD)
 
@@ -12567,8 +11667,6 @@ tHaur (sHrine WorlD)
 
 selvanus Brinary (Forge WorlD) gregorn (Feral WorlD) port aquilla (voiD station)
 
-323
-
 <!-- page 325 -->
 
 ## the domains of askellon
@@ -12605,8 +11703,6 @@ Juno is the pre-eminent world in the Askellon Sector and seat of the Adeptus Ter
 
 of inheritance within the Askellian nobility, but its fulfilment has always been subject to ratification by the Senatorum Imperialis, for it confers on the Sector Praefect a senior rank within the Adeptus Terra—one imbued with great responsibility. The Sector Praefect’s role is to oversee affairs between its worlds, as well as represent the sector in its dealings with external bodies, whether these are neighbouring sectors, Segmentum authorities, or even the High Lords of Terra themselves. The Praefect has no direct power to interfere with the planetary rulers, but in practise exercises enormous influence. Should he deem it necessary, trade routes could be redirected or closed, plunging systems into misery and condemning millions to death. The incumbent is Praefectrix Charlotta Anastasia XX, whom the planetary governors of Askellon fear and adore in equal measure. She rules from the Pellucid Tower, one of the most ancient structures on the surface of Juno, where numerous representatives of the Adeptus Terra’s many divisions are gathered along with countless thousands of officials, scribes, and functionaries to support her rule. Her control is not limited to the wider sector, as she rules Juno itself through a sycophantic coterie led by a handpicked high minister. While she has been in power for several decades, the Praefectrix appears to be slowly withdrawing from public life, her appearances at her own court growing ever more infrequent so that they are now almost entirely limited to the grandest of state functions. Many fear she has become increasingly paranoid and secretive to such an extent that it is rare for any but her most senior counsellors to interact with her in any official capacity. The Praefectrix now resides in a sprawling complex of armoured chambers and crypts deep within the foundations of the Pellucid Tower, chambers that are likely to have been constructed impossibly long ago in the forgotten Dark Age of Technology. From this subterranean sanctuary, the Praefectrix issues declarations and receives reports from her most trusted advisors and underlings, many of them bearing scant resemblance to any sort of reality beyond its armoured doors. What fantasies she now clings to remain a mystery to all but the inner circle, for she has been known to order the raising of entire legions against imaginary foes or order a system long since lost to host a grand visitation. Juno itself has lost her attention. Her advisors feed her a steady stream of lies and half-truths, and jealously guard access to their mistress. Despite this, the Praefectrix does occasionally hold court in closed session with mysterious emissaries her counsellors have failed to bar. Who these emissaries are and what powers they might represent remains a secret known to only a select few.
 
-325 Chapter X: the askellon seCtor
-
 <!-- page 327 -->
 
 ### the blaCk fleets
@@ -12617,13 +11713,9 @@ The Black Ships of the Adeptus As tra Telepathica ply the space lanes of the Imp
 
 The capital city for the last three generations, Vesuna Regis is believed to have been founded soon after the original wave of colonisation over ten millennia ago. It is a sprawling metropolis housing close to a billion souls, though no true census has been taken for many centuries. Vesuna Regis is an assemblage of impossibly ancient constructions, battle-scarred with statues weathered to vague outlines. New structures have been thrown up to replace those that have come crashing down due to the weight of age and the ravages of war, but with each generation the refined forms and masterful techniques of the past are lost to these pale imitations of the originals. It is said that beneath the ancient foundations of Vesuna Regis lie even older chambers sunk deep into the crust by the first wave of colonists, crypts possibly containing all manner of archaeotech and other relics of the Dark Age of Technology. Needless to say, these rumours draw all manner of treasure hunters, as well as worshippers of forbidden powers and hooded agents of the Machine Cult. To reach these subterranean layers, an explorer would have to pass through horrid under-strata populated by countless outcasts and mutants, and there are no records of anyone discovering these supposed riches. Organised expeditions are discouraged, for they often trigger horrific uprisings amongst the feral denizens. The last time this undercity rose up, the city was set aflame, millions were slaughtered or dragged below, and it required a protracted campaign to finally end. The city has not been consumed by war in quite some time, which has only served to increase tensions above and below, and it seems that every hab corner is host to a maniac street-preacher prophesying imminent doom.
 
-326
-
 #### the basiliCa of valerius risen
 
 The centre of the Imperial Creed on Juno, and indeed in the sector, is the Basilica of Valerius Risen, a colossal structure so tall its highest spires pierce the lower atmosphere and only remain intact because they are held aloft by archaeotech anti-gravitic generators. The Basilica’s main nave is spacious enough to accommodate tens of thousands of worshippers at any one time, and its inner walls are lined with tiered gallery-chapels set aside for the use of the ruling classes. The spires are host to the most senior of the Ecclesiarchy’s officers and at its very summit, so high up that its chambers are sealed against the near vacuum beyond, is the Sector Synod. From here, Askellon’s Arch Cardinal Harus rules over the synods, each of which corresponds to one of the region’s subsectors and several other, lesser holdings. He is a devout follower of the cult of the sector’s pre-eminent saint, Valerius, a legendary figure about which very little is actually known, but who appears to have been instrumental in converting the people of the sector to the worship of the Emperor early in its history. Harus believes that the Emperor is on the verge of abandoning Askellon, so tainted are the souls of its people, and he believes that only by following the teachings of Saint Valerius can disaster be averted. Every day, services are held in which Harus and his subordinates preach the oncoming doom to the masses, many of which have been rounded up and herded into the basilica’s grand nave by an army of stave-wielding Ardentii Zealots. The wails of lamentation cast up by the gathered faithful in response to the sermons are broadcast across the city from mighty vox-hailers mounted upon the basilica’s spires. Further afield, countless voxchannels relay the sermons and the cries of those that hear them to the entire planet, sometimes deliberately overloading the voxcasters so the broadcasts bleed into every channel and none can avoid them.
-
-Chapter X: the askellon seCtor
 
 <!-- page 328 -->
 
@@ -12640,8 +11732,6 @@ Most worlds in the Imperium maintain a body responsible for punishing those who 
 #### the grand army
 
 Juno also maintains a local defence force to protect the planet against both external invasion and internal uprising. The Grand Army of the Sovereign, also known simply as the Grand Army or colloquially as the Oldbloods, is imbued with many millennia of tradition, pomp, and grandeur. It has a standing force of several million troops, the majority infantry but including other types from shock cavalry to heavy artillery. Its members are possessed of a fearsome esprit de corps, and many companies are tithed en masse to the world’s Imperial Guard regiments such as the Juno Grand Fusiliers, where they find glory across the sector and beyond. Members wear a distinctive gold-chased cuirass wrought with all manner of ornate texts and traceries, complemented by a spiked helm, tan britches, and sleeves of deepest royal purple. The officers’ uniforms are still more refined, with mantles of rare fur and pelisse jackets, resplendent with gleaming golden buttons and braided fasteners. Though the Oldbloods might be mistaken for mere ceremonial troops intended more for showy displays of power than actual combat, nothing could be further from the truth. The Grand Army is highly experienced, its units bearing the brunt of the near constant purges of the ruined wastes in order to cull the populations of mutants and recidivists that lurk within. Furthermore, because the world has been invaded so many times throughout its long history, the Grand Army has developed a deeply ingrained institutional memory. It has at some point in the past fought against almost every enemy of Mankind, and retains much of the knowledge on how to do so again.
-
-327 Chapter X: the askellon seCtor
 
 <!-- page 329 -->
 
@@ -12675,8 +11765,6 @@ Legend has it that the eponymous and most populous of the three great hives of D
 
 The ultimate masters of the hive city of Desoleum Primus, the Consortium, exist at the apex of a rigid system of fealty and servitude. The hive is ruled by the maintenance of unimaginably strict bonds of obedience, enforced by the implementation of a network of oaths that intertwines every single level of its highly stratified society. This complex web links every possible sphere of life, regulating everything from the subtlest of manners to the span of years a worker-serf can expect to live. All hivers carry a special cogwork device that indicates their work area and their oath of servitude. Those above them hold these oaths in their own oath-cogs, micro-embedded as tiny wheels, each an intricate snowflake of brass and wire. The more dominions under an oathholder, the more elaborate the device. Lady Desoleum’s oath-cog, encompassing the entirety of oaths throughout the hive and across the planet, is supremely ancient and dense, a massive snowstorm of whirling cogs that takes years to alter for new oaths. It is brought out only for affairs of state, as it is far too heavy for normal wear. Entire cloisters of Mechanicum drones exist purely to maintain its proper functioning, and legend says that should it freeze up, the hive would surely collapse.
 
-329 Chapter X: the askellon seCtor
-
 <!-- page 331 -->
 
 ### leum travel in hive deso
@@ -12687,11 +11775,7 @@ VRDWKFRJ/DUJHDQGVORZ DQGWKHUHTXLVLWHPRGLoFDWLRQLV in ome are open, leading to nu
 
 The higher up the pyramid of oaths, the more formalised these oath-bonds become, the most ancient and binding of them set out in charters written millennia ago on parchment so old they are stored within impregnable stasis caskets. At the very bottom of the pile, even the lowliest beggar is bound by the oaths of his station, and any deviation from convention is met with righteous indignation, soon followed by brutal retribution. Strangely, even behaviour outsiders might regard as criminal is regulated by the strict codes, for oath-bonds are far more binding than any rule or law could ever be. To be cast outside of the oath is the ultimate punishment for any hive native, and most would prefer death than to be known as oathless. The hive’s oath-bonds manifest most powerfully in the systems by which its industries are managed, and by extension, how society itself is regulated. At the most seemingly mundane level, the actions of each individual worker-serf are a matter of profound oath, dictating the fulfilment of his work quota and every aspect of his duty to his overseer. That overseer is himself answerable to his own masters by way of a still-more complex web of oaths, and just as easily removed from his position should the terms of those oaths be broken. Higher up still, the numerous industrial and mercantile bodies that rule over entire regions of the hive impose their oaths upon countless millions of subjects, and are bound to one another and to the highest echelons by still more. All of these interests are bound together in the form of the Consortium, from whose ranks is elected the city’s ruler. Of course, the web of oaths that tie society together make universal suffrage entirely unnecessary: the only individuals entitled to vote are the Lords and Ladies of the Consortium themselves.
 
-330
-
 At present, and indeed for much of the world’s history, the pre-eminent ruler of Hive Desoleum has held the office of planetary commander by dint of the sheer weight of power. The other two great hives are reluctant subjects, however, and at times their own leaders have conspired to usurp Primus’ position through subtle assassination or outright war. The Consortium is made up of several hundred mercantile interests of many different types. Some are small dynasties controlling relatively minor concerns; others are mighty indeed, controlling many and diverse segments of Desoleum’s industry. The largest of these are referred to as the Great Houses, and account for around a dozen interests. The most well-known of the Great Houses of the Consortium are Gotha, Rhomana, Kotromahn, Elden, Konstant, Grym-Zollern, and Rosa. All other than Rosa have held their seniority for many generations, while Rosa is a new entry into the ranks of the Great Houses. Exactly how it engineered its meteoric rise is unknown, though vicious but unsubstantiated rumours abound. Many believe that the Consortium is dominated by factions dabbling in things illicit or illegal for the common hiver, far beyond the casual petty cruelty or pleasurable indolence in the clouded heights. There are indeed many shadowed societies amidst the ruling interests, adherents of all manner of debauched and forbidden pursuits. Many in the Cascades and other dark underlevels know of one; named after their prized raptors, the perfumed butchers of the Feathered Pinions are infamous for the savage sport they make upon their human prey.
-
-Chapter X: the askellon seCtor
 
 <!-- page 332 -->
 
@@ -12713,17 +11797,11 @@ the Sanctionaries catch them. Of far greater danger is the threat to their souls
 
 Like many of the Imperium’s great hive cities, Desoleum Primus is formed into a mountain of plasteel resembling a termite mound of impossible proportions. The highest point, known as the Apex, is host to the seat of power of the hive’s, and indeed the world’s, ruler, Lady Aud Killian, the hereditary Lady Desoleum. Most of the actual ruling is conducted through the Consortium, a body concerned with profits and the continuation of business concerns that have stood for countless generations. Though there is much infighting between factions within the Consortium, there is relatively little actual war between the members; most factions instead use proxy forces such as gangs or bribed Sanctionaries when actual violence is required. The uppermost point of the Apex penetrates the edge of the atmosphere itself, with a spike of indestructible metal called the Spine reaching several kilometres into the void. The Spine descends through the middle of the hive into the depths underground, penetrating below even the Underhive and the Dark with no termination that any have found. Many theorise that it is vital to supporting the hive beyond mere structural support; legend even has it that the Spine always existed, and it is the hive that grew around it. The Apex houses the cream of the hive’s nobility along with powerful Imperial representatives, and an exquisite Ministorum Shrine that serves them as well as sufficiently faithful offworld dignitaries. There are several small shuttle pads along the outer skin for the elite, so they do not have to pass down through the squalor and dangers when travelling away from the hive. Beneath the Apex is the Upper Hive, sometimes called the Pinions, where the great houses of the Consortium operate and the majority of the hive gentry live. The worker-serfs living further down-hive can only dream of the luxury even the lower tiers here exist in, the most privileged enjoying actual sunlight filtered through windows affording them grand vistas of the expansive cloudscapes below.
 
-331 Chapter X: the askellon seCtor
-
 <!-- page 333 -->
 
 Despite the unimaginable luxury of these areas, they are atrophied and declining. The ancient, little-understood archaeotech systems that sustain them are slowly falling to disrepair. Growing areas of the upper reaches are now sealed offfrom habitation, though some still find use for secretive meetings or illicit activities. Like their environs, the oath-cogs of those within the Upper Hive are incredibly ornate as befits their high station, but many are becoming tarnished and even inoperable. The great bulk of Desoleum Primus is the Main Hive, often referred to as Desoleum City, an area that accounts for the large majority of its population and industry. Businesses operated by the houses of the Consortium dominate this region, and these oversee almost all facets of life in the hive. Those areas not set aside for hab housing contain enormous factories producing the hive’s main exports. Massive refrigeration systems cool the upper levels of this area, for the factory heat is intense. Many metres of greenish frost often accumulate along the ceilings, making for a thick barrier between the upper and main hive. Huge icicles of frozen, polluted water also form here along the hive’s outer edges. These often break offafter forming into chunks hundreds of metres long, creating terrible scars in the hive’s outer skin as they rip down its length with screaming sounds audible even in the hive interior.
 
-332
-
 This area is host to all classes, and is the highest level that Consortium-affiliated gangs can expect to travel unchallenged, so long as they are about the business of their masters and not intent on overt violence. The line between the Main Hive and the endless reaches below is indistinct and in places highly variable. The lower one goes, the more the air becomes more stale and humid, and the light more dim and unreliable. Rain comes from foetid waters dripping down through the levels, coating all with oily liquids. While there is no firm divisor, there are plenty of guards to prevent Underhive scum from roaming too far above their station; some areas even have huge barricades and fortresses to protect valued areas situated in the lower Main Hive. Along the rough border areas are thriving protection rackets that keep the scum away from the trading posts and habs. The border is defined more by the extent to which the Sanctionaries are willing and able to patrol, the area beyond becoming the domains of gangs, outcasts, and worse. Their main concern is that the scum does not drift up to invade the Main Hive and they have no concerns about who passes downhive or why. The true depths begin at roughly ground level, where a few ill-maintained roads and passages exist leading to the surrounding wastes. The Underhive is home to those who have abandoned their oaths as well as those who know nothing of such things. The gangs here are the worst to be found in the entire hive; names such as the Oath-Breakers and the Hive Worms are used to scare up-hive children to bed and Main Hive merchants to pay up. Most hivers will never hear of such hells as the Cold Reaches or the Red Drippings, let alone visit such vile places, but many have heard of the Cascades or the infamous Gorges, where the inhabitants are said to be ravenous for anything or anyone they can capture. Below the Underhive is an area that makes that region appear organised and law abiding in comparison. This is the Dark, extending so far into the planet’s crust it is impossible to chart, though the Spine is always present no matter how far down one ventures. Huge lakes, created from aeons of effluent draining down from uphive, form in many regions the farther down one descends. Monstrous creatures dwell in these seemingly endless depths, hidden in the black waters until revealed by the ghostly lights flickering on their massive hides when they rise to feed.
-
-Chapter X: the askellon seCtor
 
 <!-- page 334 -->
 
@@ -12751,8 +11829,6 @@ Control and maintenance of manufactorum plants is typically the responsibility o
 
 Although humble compared to the gilded marble edifices patronised by the spire nobility, the Grand Shrine of the Oath is the oldest and most revered of cathedrals used to convey the Imperial Creed to workers on holy days and festivals. Its well-worn pews can seat tens of thousands at a time, but such is its prestige that many times that number seek admittance to its hallowed halls when the work-shifts wind down for religious observances. Even a festival that frees one man in a hundred from his labours sees a hundred thousand petitions to attend the services held in the central Oathroom.
 
-333 Chapter X: the askellon seCtor
-
 <!-- page 335 -->
 
 Naturally, it is quite impossible for the shrine to admit so many, and most petitioners and pilgrims are sent away, redirected to a lesser house of worship. Most workers phlegmatically accept their dashed aspirations, but there are often those who resent being turned away. In the past, riots have sparked from the protests of high-producing shifts being turned away after a record year of production, or from unpopular and brutal foremen being let in ahead of workers seen as more deserving of the honour.
@@ -12768,10 +11844,6 @@ Although crime and gang rule may be the way of life in the Underhive, a more res
 #### minders of the shift
 
 All of Desoleum’s “work brotherhoods” are essentially legalised gangs, but some put more emphasis on legitimacy than others. For many centuries, the Minders of the Shift have been a loyal if ruthless method of maintaining shift discipline. Their enforcers hunt down any labourer who misses a work-period and ensure he reports in properly, as well as ensuring any lost production is paid back. When quotas are high, the Minders hire out as additional foremen in order to put the fear of the God-Emperor into the production lines.
-
-334
-
-Chapter X: the askellon seCtor
 
 Unfortunately for this proud if somewhat distasteful tradition, recent leaders of the work brotherhood have been more concerned with the Minders’ profits than their task. The focus of the Minders has been turned towards collecting the bounty on truant workers instead of towards deterring truancy. Some workers have been lured offshift by promises of bribes or outright deceit only to be turned in as evading work, while some Minders have even turned in random passerby for bounties, pitting their word against their captive in the hope of pay.
 
@@ -12795,8 +11867,6 @@ Although subject to bewildering variety, many of the numerous hive gangs of Deso
 
 Notable gangs: The Bloodlines, Scalpel Kings, The Lacerationfex, Red Lions, Razor Angels As the name suggests, these gangers love knives and almost exclusively use only bladed weapons; knives, swords, or any other weapon with an edge is worthy. Refraining from guns, they delight in using throwing knives as their main ranged weapon. In combat Fleshcutters are aggressive and fast, their primary weapons agility and speed. They are silent stalkers, preferring to sneak up on or ambush their foes; once battle commences, though, they are loud and wild, screaming with each cut they make. Fleshcutters place great value on personal combat, but prefer inflicting severe wounds to killing, for it ensures their enemies always carry the memory of who bested them in combat. Many of their blades are heavily serrated with thick, triangular points for maximum maiming; some coat their blades with pain-inducing toxins or nerve-acids to ensure the cuts are especially memorable. Many Fleshcutters indulge in ritual scarring to mark initiations, memorable fights, significant events, and the like. Battle wounds, if received in personal combat, are often treated with dyes to produce highly visible scars that the gangers elaborate with additional cuts, to better show how they came to be. As in all of Hive Desoleum’s numerous gang factions, new recruits here must undergo a gruelling initiation, in this case one of blade and blood. A long, slow, painful cut is made along one arm, which must at least run from wrist to elbow. Blood and bone dust from dead members is forced into the cut, to make for an impressive scar. Initiation scars that are long and unwavering indicate the recruit bore the ritual without tremor, a high mark of gang respect. Gang myth holds that the Fleshcutters were founded by members of a group of offworld warriors who had come to the planet to quell a hive uprising. In the stories passed down from Blademaster to Blademaster, this unit was accused of looting, and was to be executed but instead escaped into the depths of Desoleum. Their skill with their much-beloved blades made them a powerful force in the lower reaches, and many other gangs took to copying their style.
 
-335 Chapter X: the askellon seCtor
-
 <!-- page 337 -->
 
 At some point soon after its creation, the group split as a still more violent faction, calling itself Fleshmaulers, took to using more extreme chain weapons. These gangers are even more violent and bloodthirsty than their progenitors, and use as standard such weapons as chainswords and chainaxes, many modified with barbs and hooks to produce even more horrific lacerations. They also use smaller chainblades and huge chain-glaives, the more maniacal even wearing chain-knucklers. Fleshcutter gangs are hyper-violent and often gather new recruits ejected from other gangs for being too vicious, eager to fight and in the grip of a constant and unreasoning battle-lust. Some gangs, without even knowing or realising it, slowly fall to Chaos as their lust for blood and pain grows too overpowering. Their scars subtly alter to resemble marks of Khorne or Slaanesh as their practices draw the blessings of these Ruinous Powers.
@@ -12805,8 +11875,6 @@ At some point soon after its creation, the group split as a still more violent f
 
 Notable gangs: False Faces, Skinners, Bonelovers, Deathskins The Death Masks are necro-cultists who worship death in all its many and varied forms. Each ganger crafts and wears a mask made from the skinned face of his first victim, though some replace this with a new mask to mark an especially memorable death. Wellmade masks with few marks or stitches needed are signs of high status, especially if the skin’s original owner is recognisable. The rest of a Death Mask’s grotesque clothing consists mostly of thick leather straps studded with bone and metal, as well as loincloths of shaved skin. They wear totems of carved bone, jaws, and appealing titbits such as fingers and ears. Skulls from cherished deaths or beloved relations are worn on belts or chains. Unlike most gangs, they do not venture into the Main Hive of Desoleum; many there believe them only as dark fables designed to frighten workers from abandoning their oaths. Most Death Masks are meaty and large; unlike most other Underhivers, they invariably eat well, as plenty of flesh remains after the skinning is done. They slather fat and drippings across their bodies, making their skin rancid-smelling and foul. There are no female Death Masks, for their codes forbid anything that can produce life in the ranks. In combat, Death Mask gangers prefer to use oversized hammers and clubs, the better to bludgeon their foes to death. When they do use ranged weapons, these tend towards simple, brutal weapons such as autoguns or heavy stubbers. Whatever his armament, no Death Mask would ever be without a flensing blade or similar short, sharp knife at the ready. One peculiar trait that has been noted of the Death Masks is their habit of witnessing the exact moment of their foes’ deaths. Having mortally wounded an enemy, they become bewitched as they watch the dying foe, staring intently into the fading eyes and ignoring all else. Outside of combat, they conduct elaborate rituals to celebrate when one of their own dies. Some claim these deathrituals grant them increased power over the living, a disputed but worrisome matter given their already impressive deadliness.
 
-336
-
 #### Cloudboys
 
 Notable gangs: Dandy Longlegs, Babyfaces, Style Killers Amongst the vicious gangs of Desoleum, the Cloudboys stand out not only for their deadliness but also for their cruelty. Their members are exclusively from the upper reaches; most are young toughs from noble families, those not in the line of ascension and constantly causing embarrassment to their houses. Some are banished to the lower levels; others leave on their own, eager to get away. Unlike almost everyone else in the hive, they have actually seen not only the sky, but looked down on the noxious clouds below them, just as they view almost everyone else in the hive. Ex-nobles from the upper reaches who were disgraced, ejected, or exiled lead several of these gangs, some escaping before execution or impressment into the Desoleum Oathsmen Grenadiers. Their rough yet stylish demeanours easily attract those new to the lower hive areas, offering protection and the camaraderie of others from their social ranks. Others simply bring their retinues of followers along when they are forced to the lower Underhive regions, but once ensconced, these new gangs quickly carve out territory and control using the powerful weapons they brought with them. Cloudboy gangs are known for their extremes of style and depraved ferocity. Their hair is worn in elaborate wedges and wild forms fashioned using masses of static-gel and glitterfoam. Some gangs sport elaborate masks, while others wear obsidian shades that sheen with fluid patterns of changing colours, all to preserve their identity during their time below, or simply as an affectation. Their clothing is also colourful but lethal, such as padded quilted vests laced with carapace scales, silken capes of monofibre flakweave, and ornate gloves covering metal plating. Many sport elaborate coats, sharpened boots, patterned leggings, and ornate hats, all made of materials unheard of in these lower reaches. Debates over which fashions are indeed the most cutting edge often result in actual cutting, with all colours quickly turning red. Cloudboys delight in always using overly genteel manners as they taunt their foes, relishing in their advanced vocabulary to belittle the scum around them before launching bloodthirsty assaults. It may seem these gangers treat their actions as a lark, but most are quite insane and view everyone else as lower beasts that exist only for their own amusement. Though their behaviour may appear courtly, Cloudboys are sadistic psychopaths amongst the most dangerous denizens even in the Underhive’s deadly environs.
@@ -12814,8 +11882,6 @@ Notable gangs: Dandy Longlegs, Babyfaces, Style Killers Amongst the vicious gang
 #### teCh-gangs
 
 Notable gangs: Ironmongers, Brassmen, Gearlovers, Cogworks Entranced with technology, these gangs worship the machine, with many having strong links to agencies of the Cult Mechanicus in the higher hive levels. Most members have poorly-made and poorly-installed bionics and other mechanical augmentations; not waiting for actual injury to require the artificial replacements, they perform surgery once their hive-made devices are deemed fit for implantation. Their bionics are crude but powerful, and to wear tech a ganger has himself constructed is a sign of honour. Those gangs with an exiled Tech-Priest or heretek leading it can feature truly imaginative bionics, items that would shock Mechanicum followers higher in the hive.
-
-Chapter X: the askellon seCtor
 
 <!-- page 338 -->
 
@@ -12827,23 +11893,17 @@ Notable gangs: Needle Boys, Painted Angels, Blood of Inks, Prettyskins A recent 
 
 Induction involves an elaborate painting, usually across the chest or back, glorifying the gang’s symbol in a unique way. This is done with heavy, thick needles to ensure the result is especially memorable and lasting. Disgraced members have their tattoos peeled away (along with the skin) before being ejected into the Dark, falling down the endless pitfalls until their screams fade into the irregular thrum of the hive’s support machinery. These gangers delight in using explosive shells and frag grenades in combat, viewing mangled flesh as the worst insult possible; many of these gangs brew their own acid-grenades from distilled sumplake waters. They rarely wear armour, as the Throngs value the displayed skin over its protection, but become frenzied should an enemy dare harm their skinart. Their inkwork is their main calling card; when they send a message to rivals, it is usually done with a captured enemy who is marked with their glyphic message, then sending him back (or sending him back in parts, should the message require a lengthy correspondence). Some enemies are simply used as practice canvasses, and especially good results are skinned offand mounted on intricate frames for all of a Throng to admire. These gangs usually dress plainly, for their real clothing is their decorated skin. As their inkwork grows, they wear less and less, enduring any discomfort in order to better show offtheir art. Some sport feathers or other objects pierced through their skin as ornamentation, or as ways to counterpoint their needlework. Throng gang leaders often display sophisticated electoos that shift in design and pattern, xenos blood tattoos that slowly writhe over time, esoteric flesh-inks that react uniquely with each different genetic coding, marks that incorporate embedded gems and precious metals, and other extraordinarily rare artistic efforts. Some have become so renowned that nobles have hired bounty hunters to bring their skins back for display at the next Apex carousal; such is their skinart pride that some Throng leaders have gone willingly to such a fate.
 
-337 Chapter X: the askellon seCtor
-
 <!-- page 339 -->
 
 #### enkidu
 
 Population: Unknown (approx. several million) Tithe Grade: None Geography: Planet-wide forests, cold/frozen swamps at poles Government Type: Remote Protectorate Planetary Governor: Admiral Yukon Dzann (rtd) Adept Presence: None on surface, Adeptus Terra and Adeptus Mechanicus presence in orbit. Military: Interdiction fleet stationed in orbit Trade: None Enkidu is a world of impossibly dense, dark forests and endless swamps. An incredible array of fearsome beasts, most of them defying all categorisation and no two ever seeming to conform to even the broadest genus, roam its surface. So mindlessly hostile are the things of tooth, claw, and tentacle that dominate the benighted lands that the feral human populace must live high in the enormous, twisting, and distorted trees. Warriors daubed in bright paints defend villages made of wood and the metal debris from earlier efforts to subdue the world. Huts of crudely joined armour plating cling precariously to the sides of oversized trees, linked together with rope bridges upon which warrior-sentinels maintain ceaseless vigil against the ravening abominations below. The humans of Enkidu are hardy, for only the strongest survive in such an environment. Yet, despite the danger posed by the beast-things of the forest, these are not the primary cause of death. Rather, their own violent nature ensures that most deaths come from their fellow men in the ceaseless wars within the treetops, the fallen dead feeding the wild things of the forest and perhaps dissuading them from venturing upwards. No village, many thousands of which are scattered across the surface, is untouched by war, though it is rare for the winner to have time to enjoy the spoils of victory. Instead of taking control of the territory of the defeated, the victors take their choice of the vanquished themselves, who are dragged away into slavery. Thus, each of the tribes is divided into two, ever-shifting classes: the tribal rulers who are free and who have taken a prisoner, and those who are not free, having been enslaved. This rank as free or slave can change with the rising and setting of the sun, for while they fight vigorously to defend their villages and avoid enslavement, if defeated and captured they accept their new status with unusual quiescence, given their fierce essence. As part of the tribe, even slaves fight in the next battle; should they themselves take a prisoner they are elevated in the tribe as free. To flee or avoid battle is literally unthinkable; no Enkiduan can even put such concepts into words. Enkidu has been part of the sector’s recorded history for as far back as such things exist, and its key location should have made it one of the great powers of Askellon. Yet, travel to the surface of Enkidu is forbidden, a decree from millennia ago
 
-338
-
 still enforced by a sizeable military presence stationed in orbit. Few know even of the myths surrounding the rationale, only that the order has never been rescinded and thus it must be obeyed, with new ships replenishing the blockading fleet each generation. Below the warships, the world and its natives continue their endless wars, yet it is its peace that gained Imperial notice.
 
 #### eye of the storm
 
 There are no known surviving records of Enkidu’s discovery; it primarily exists as little more than scattered footnotes to more important historical events such as the Fall of Karsis or the shattering of the Libris system. It garnered little space in the system’s many data-vaults, with only two instances of note over the millennia. A minor Administratum adept on Juno began correlating travel across the Thule sub-sector, and noted an abyssal series of data concerning the Enkidu system. There were many records of missionaries venturing to the planet, but no mention of any returning. He found forty-seven instances of impressment landings
-
-Chapter X: the askellon seCtor
 
 <!-- page 340 -->
 
@@ -12859,8 +11919,6 @@ civilians onto bulk cargo vessels on each for delivery to the Enkidu system. All
 
 With Bordo’s death, efforts to invade the feral world ended. The remnants of the Suppression evaporated without his fierce will binding them together, and with them much of the Ecclesiarchy’s power in the Askellon Sector. It would take many centuries for the Ecclesiarchy to regain its strength. In the aftermath of this defeat there followed a period of intense debate and recrimination as the Arch-Cardinal’s successors sought desperately to cling to power. Conspirators amongst the Ecclesiarchy’s ranks manoeuvred themselves into new positions. A quiet but deadly war broke out amongst the highest echelons, assassins and infiltrators slaying dozens of senior prelates. The Ecclesiarchy retains control over the world, and due to Bordo’s final decree it remains forcibly isolated. None dared gainsay his word, fearing his return one day. The Ecclesiarchy drew upon ancient debts with the Imperial Navy fleets of Askellon to quarantine the planet. Such is Bordo’s power—even in absence— and the intransigent nature of the Ecclesiarchial bureaucracy, that it still holds after so many years. Despite the blockade, however, there are tales of expeditions that claimed to have set foot and returned. Surreptitious landings have made vid-captures of the fearsome creatures on the ground, and the warring natives in the trees. Often their recordings are all that remain, showing eldritch arcs of energy before dissolving into static. Taproom tales in Port Aquila say the planet is littered with crashed ships and ruins from primordial colonies, but the dense forests hide details even from orbital auspex scans. One tall story even has huge, silvered hulls half-buried in the lush earth. Some claim that the population of Enkidu is descended from the same stock as the nobility of the Askellon Sector, marking them as descendants of the original colony fleet. Others insist that one of the lost founding vessels, carrying Enkidu’s ancestors, was carrying a fully functional Standard Template Construct system. More still are certain that at some point during the population’s development, a sub-population of psykers emerged, able to repel the attentions of the denizens of the Warp. There are always rumours of Rogue Trader or Mechanicum expeditions attempting to circumvent the quarantine, with no reported success. The only certitude, it appears, is that the world still resists the Pandaemonium’s rage, and possibly might be the only one left sacrosanct should the storm finally devour Askellon.
 
-339 Chapter X: the askellon seCtor
-
 <!-- page 341 -->
 
 ### the tributary Worlds
@@ -12875,15 +11933,11 @@ Other worlds beyond those linked through the Grand Processional wield great powe
 
 The world of Aventine is said to have been colonised soon after humans arrived at Askellon, and certainly its history is a long one indeed. While it has never been counted amongst the great powers, Aventine has always been prosperous, yet never as influential as it would wish. This friction had led to many rivalries with nearby worlds in the Thule sub-sector. The surface of Aventine is dominated by countless thousands of high-sided, flat-topped island-mesas, between which flows a shallow sea teeming with oceanic life. Atop the island-mesas are numerous settlements, each connected to the next via gracefully arching bridges decorated with statues depicting numerous saints and other worthies. Most of the islands are somewhat self-sufficient and able to feed themselves from the bountiful surrounding sea. The largest island is host to the palace of Lord Sarawak, Aventine’s governor, as well as the barracks and parade ground of the Aventine Yeomanry, his personal household guard. The Sarawak line stretches back into Askellon’s dim and distant history, but his ancestors were ever denied the status they thought rightfully theirs. They fought alongside armies, led assaults, and prosecuted sieges. Yet always, Aventine’s leaders needed more, and always bemoaned their lesser power compared to Desoleum or Cerix Magnus. Lord Sarawak is a man of great ability and a ruler much beloved by his people. He takes as sacred the oath he swore when he ascended to the throne of Aventine and regards himself as a true and loyal servant of the Emperor. What he does not regard himself as, however, is a loyal servant of Praefectrix Anastasia XX. Having perceived the sector’s decay, and lack of proper responses to threats such as the rising Pandaemonium, he has come to believe that she, and the sector’s rulers on far Juno, are no longer able to properly govern and protect Askellon. Having withdrawn much of his regular contact with Juno, Sarawak has effectively withdrawn his world from the Imperium. He has not formally seceded, for he knows that to do so would be an enormous gamble. Instead, Sarawak has determined that his world is to face whatever may come about alone, maintaining his own personal honour above all else. As far as the people of Aventine are concerned, their master’s virtual secession has gone largely unnoticed. Of late, he has been refocusing their devotion more to him, strengthening his hold on the world. As he readies his world for independence, he has abandoned many of his normal Imperial duties. One such area is that of the psyker cull.
 
-340
-
 On Aventine, an entire island-mesa is set aside for any suspected psykers, its high cliffs topped by a bleak prison feared across the entire world. Of late, the Black Ships have been less regular in arriving at Aventine, and Sarawak has essentially ignored the area. The prison has been left all but unattended. None can say what horrors fester within the storm-wracked walls, for almost subconsciously the populace has moved as far away from it as possible, creating a huge zone empty of natural life. Across the planet, the cull is ignored, a matter that his people hail and has increased their lord’s stance. While few dare report it, though, there are growing instances of seemingly trivial, but unexplained phenomena, from unexpected hoarfrost to bloody clawmarks across walls. All the while, Lord Sarawak broods in his palace surrounded by his loyal counsellors and bodyguards. He has yet to realise that his pride and determination to avert the doom of the entire sector is in fact serving to hasten his own world’s death. How soon Aventine might have before the breaches burst open and the unstoppable tide of the Warp vomits forth remains to be seen, but it cannot be overlong.
 
 #### Cel
 
 Cel is one of the many agri-worlds that feed Askellon, but it is one of the most renowned for the succulent meat it provides to the wealthy across the sector. Over long millennia, a pyramidal system has come into being that provides much, though not all, of the sector’s needs, with different tiers of agri-worlds in an interstellar food chain and Cel at the top. At the lowest tier of the sector’s agri-worlds are over two dozen planets set aside for the production of crude plankton-like life. Artificial seas of slime cover the surfaces of each world. When the bloom reaches the height of its life cycle, it is siphoned offinto huge fermentation tanks of unimaginable size. Crane-like structures rearing dozens of kilometres into the upper atmosphere pump the processed contents of these vats to waiting tanker vessels, before the contents are shipped to the second tier of agri-worlds. The second tier consists of planets given over to the production of a variety of primitive flora. The material shipped in from the first tier agri-worlds is sprayed across continent-wide fields, where it serves as feed to fuel the growth of these crops. Many of these agriworlds are populated by Ratlings, a diminutive class of abhuman known for their skilful fieldcraft as well as their bucolic indolence. When harvested, the second tier crops are shipped out to feed the third tier, half a dozen planets on which millions-strong herds of grazer beasts are raised for the sole purpose of providing food for the planet at the apex of the pyramid, Cel itself. The surface of Cel is one endless, bone-strewn plain across which wander beasts the size of Warlord Titans known as Mhoxen. These creatures are believed to have been created by Askellon’s founders using technologies long lost to Mankind, and they represent the most bountiful source of protein in the entire sector. Mountains of blubber with enormous, teeth-ringed mouths, Mhoxen are fed on entire herds of the transported grazer beasts. When they achieve their full size, roughly two thousand tonnes, the Mhoxen are herded for slaughter. Squadrons of armoured walkers armed with electro-prod lances drive the gigantic beasts towards the grinder-gates of the yawning meat processing plants situated across the world’s surface. Their meat is rendered into a wide variety of forms, then shipped offto all corners of the sector.
-
-Chapter X: the askellon seCtor
 
 <!-- page 342 -->
 
@@ -12895,23 +11949,17 @@ Askellon is host to many forge worlds of the Adeptus Mechanicus, the greatest of
 
 Machine Cult. Fragmentary records hint at an unnamed treachery during this period, but areas of the three forge worlds’ archives have been deliberately sealed or even destroyed, and the truth may never be known. Echoes of this terrible occurrence, whispered as the Brass Scouring, still ring across the millennia, however. Throughout the Age of Imperium, Cerix Magnus has led the forge worlds of Askellon, entering into a number of reciprocal arrangements with other factions including several nearby Knight worlds. In return for the supply of weapons and other advanced materiel they manufacture, the numerous other worlds serve what needs it cannot meet itself. These range from raw natural resources vital to manufacturing, to Knights and other forces in times of armed conflict, to a supply of sinners to be converted into the many servitors each forge relies upon for its many tasks. Outsiders are not welcome upon Cerix Magnus, nor indeed any Adeptus Mechanicus holding in the sector, but those who do have cause to visit the world report that it is hostile to most forms of non-augmented life. The atmosphere is thin, providing scant protection from the baleful radiation cast upon it by the system’s bloated star, Cerix Tyrannus. So massive and bright is this star that Cerix Magnus is thought to have had its orbit altered at some point in the distant past in order to survive the periodic storms emanating from its photosphere. The planet’s surface is cast in ghostly blue light by its star, which despite its great distance looms threateningly in the polluted sky. No oceans exist, and the world’s mountain ranges have long since been hollowed out to form the core of its factory-hives. The highest point on the surface is Assembly Zero-One-Zero, a mountain hive rearing almost twenty kilometres into the atmosphere, its interior plunging so deep into the crust it is thought to penetrate the mantle below. Assembly Zero-One-Zero is the seat of the ruling council of Cerix Magnus —the Quorum Primus—a body that has absolute power over every servant of the Omnissiah on the planet, and that has nominal command over Selvanus Binary, Core Theta, and the many lesser forge worlds across the sector. Cerix Magnus produces a massive range of weapons and other advanced materiel, but over the millennia has established itself in a number of specialised areas. It is perhaps best known for superior technologies that rely on exotic field effects. These range from plasma containment systems to personal field projectors, but at the more rarefied extremes include teleportation devices and Gellar Field systems based on venerated, ancient templates. In addition to its primary function as a centre of advanced manufacturing, Cerix Magnus sometimes serves as a layover point for Adeptus Mechanicus Explorator Fleets that roam the sector and beyond in search of archaeotech and other treasures. Recent centuries have seen such stopovers grow ever more perilous as the Pandaemonium becomes steadily more severe. Several binaric legends on Cerix Magnus cant that during the mythical Scouring, an entire forge world vanished from record, along with a blessed Adeptus Titanicus force. Many Tech-Priest Questors are certain that somewhere, buried in the devastated wastes of a lost world, lies an entire legion of the most formidable war machines ever to walk the battlefields of Mankind’s wars. Should these Titans be discovered, the sector would surely tremble beneath their metallic feet.
 
-341 Chapter X: the askellon seCtor
-
 <!-- page 343 -->
 
 #### laran 9k
 
 The Laran system is vital to the defence of the entire Askellon Sector, for it serves as mustering ground, depot, and bulwark for the sector’s many ground based defence forces. When Imperial Guard regiments are raised in the sector, they invariably gather at Laran 9k, where they are provided with any equipment and supplies their own world was unable to furnish. The continentspanning grounds of Laran 9k have seen use countless times over the millennia as regiments have gathered there from across the sector, entire army groups parading before the most highly ranked of marshals. A triumphal arch, tall enough to accommodate an Imperator Titan striding beneath it, stands in the centre of a sprawling city of barracks, stores, and bunkers. It is traditional for newly-raised regiments to pass beneath the triumphal arch before boarding the troop ships beyond, the name of each regiment etched into the stone that it might be remembered for all time. Laran 9k is not ruled by an Planetary Governor, but by a Lord Lieutenant of the Departmento Munitorum. This was for many generations a position of great honour, often conferred on a respected war leader past his prime but still of value. The last incumbent, Lord Lieutenant General Vazkho, has been declared too old and infirm to fulfil his duties and his nominated successor, General Ryken Dow III, is believed to have been lost in transit. Without a duly appointed commander, the planet’s authorities have appointed a council to rule in his stead until such time as segmentum high command sees fit to dispatch another replacement. This Council of Proxy has become mired in internecine squabbles and bureaucratic rivalry, and the world’s defences have fallen into a state of desperate unpreparedness. The hundreds of thousands of staffofficers and menials that maintain the stores and training grounds now spend their time maintaining their own personal fiefdoms, all traces of cooperation slowly ebbing away. Those areas of the surface not host to the sprawling mustering facilities are set aside for weapons training of every possible variation. An entire continent is dedicated to armoured manoeuvres, and it is not just the tank commanders who are able to train there using live ammunition. Army groups consisting of dozens of armoured regiments with aerial support have taken part in exercises of unimaginable scale. Thousands of vehicles have swept across the blasted, crater-strewn landscape, the skies black with the smoke of their engines. The last of these exercises, carried out two decades ago, escalated to an actual war as rival generals vied for supremacy. The resulting battle raged for three months before a Munitorum delegation could broker a cessation, though by that point very little of either army remained. Both generals would have normally been executed for such gross misconduct, but both had powerful allies reaching back to Terra itself. They were instead each granted a Warrant of Trade, so that they could continue their personal vendetta elsewhere. Laran 9k is one of Askellon’s strategically vital systems as the central coordination point for most of its military forces. What none on the planet realise is that deep beneath its surface is a strategic command bunker, constructed millennia ago at the order of segmentum high command. Knowledge of this reserve asset is
 
-342
-
 limited to the planet’s Lord Lieutenant, and with this individual struck down by infirmity, its existence is now a lost secret. The Council members snipe and plot against each other, setting off flares of combat, unaware that stocks of cyclonic munitions are stored in a cavernous chamber scant kilometres beneath the northern pole. The power source maintaining that chamber’s stasis field is slowly failing, and when it does, the mad scramble for control over the bunker could tear the planet apart.
 
 #### Port aquila
 
 Port Aquila is not a single world, but a belt of asteroids orbiting the star Diomedea Stella. The largest of the rocks are almost planets in their own right, and many host a wide range of shipyards, docks, and storage facilities. Many smaller asteroids are also inhabited, forming the private fiefdoms of numerous trading concerns, Chartist Captains, shipwrights, and others. While many of these groups compete against one another, they are surprisingly adept at cooperating for the mutual benefit of all. It is common for the different bodies to ally with one another in the defence of Port Aquila, but their cooperation goes much further than selfpreservation. When acting in concert, this Greater Askellon Trade Combine has interests in markets across the length and breadth of the sector, and has of late cast its acquisitive eyes still farther afield. While Port Aquila has existed for many centuries, it has not always been the centre of commerce it is today. In earlier times, when grand Terminus ruled commerce across Askellon, the system served as a den of pirates, slavers, and renegades. Some claim that the stain of recidivism still lurks, and that any who settle there soon succumb to sin and damnation. Certainly, even the many outwardly respectable trade concerns that have sprung up in recent decades are especially brutal in their dealings with those outside of the Combine, employing mercenaries and assassins at whim. Newly-minted merchant princelings along the belt adorn their strongholds with crude grandeur in an effort to emulate how they imagine the palaces of the great houses of Terminus might have appeared in ages past. They amass signifiers of their imagined status, quaffrare amasec vintages, and hunt xenos species to extinction, all to prove their newfound pedigree. Many of Askellon’s noble houses, especially those claiming descent from the original settlers, regard the commerce-lords of Port Aquila with undisguised disgust. They refuse to deal with them openly, though with the decline of the great houses of Terminus, they increasingly have little choice but to do so. It is now said that the majority of vessels plying the trade routes within the sector do so under the flag of the Combine, the power of Port Aquila insinuating itself into ever more markets. Other factions, including the House of Roth, have insinuated themselves into the Combine, joining the numerous princelings who have enjoyed a meteoric rise to wealth and power thanks to membership. Amongst these are several secret pleasure sects and xenos-worshipping cults, as well as a great many individuals willing to use such groups to grow unfathomably wealthy. The latter use their new connections to gain access to the Faceless Trade in smuggled alien artefacts, selling on what they can to those members of the nobility with illicit and unconventional tastes.
-
-Chapter X: the askellon seCtor
 
 <!-- page 344 -->
 
@@ -12927,19 +11975,13 @@ e domains of the Emperor, as Orks are a ubiquitous threat to th everywhere Manki
 
 Terminus is often the first developed system a vessel travelling to Askellon encounters, and is a prosperous centre of trade. The system is host to half a dozen settled worlds, ranging from Terminus Prime, a densely-settled planet home to numerous mercantile concerns, to Terminus Exo, a paradisiacal world given over to the leisure of the most privileged scions of those same trading houses. These worlds are protected by a sizeable system defence fleet, as well as superbly trained and equipped planetary armies, all paid for by the combined profits of the great houses.
 
-343 Chapter X: the askellon seCtor
-
 <!-- page 345 -->
 
 The numerous factions of Terminus, from Rogue Trader dynasties to Navigator Clans, have all gained their staggering wealth by investing in a range of trade and exploitation endeavours, both within the sector and without. For countless centuries they have dominated the internal markets, in particular those relating to the supply of produce from the sector’s agri-worlds to its hive worlds. When Warp conditions have allowed it, these great houses have invested heavily in trans-sector shipping, holding significant interests in many Chartist Captains’ fleets plying these lonely routes. At other times, the great houses have backed Rogue Traders seeking to penetrate the largely uncharted voids beyond the sector’s trailing borders, though these endeavours have become increasingly risky in recent decades. Terminus Prime is a world of gleaming oceans and low, rolling grasslands, many of the latter turned over to the production of an amasec varietal popular amongst the sector’s aristocracy. Its population is spread out between several hundred cities and countless smaller settlements, each the exclusive preserve of one of the great houses. In times long past, it is said that the cities made war upon one another, but did so in a highly ritualised manner according to a massive canon of law. In recent centuries, however, the cities’ rulers fight according to no law but their own, for the golden age of prosperity is long gone, never to return. While outwardly all is well, behind the faded curtains is hidden treachery. Millennia of riches has led to stagnation, and where in the past Terminus daringly backed many ventures of high risk, which often resulted in higher rewards, it now refrains from any but assured prospects. Meanwhile, the aggressive Greater Askellon Trade Combine of Port Aquila has become more powerful and dominates many trade routes and markets. Many Terminus trading houses are now empty shells, their treasure chambers draining away in foppish pursuits. With so much of the planet’s wealth seeped away, a great many of its cities have slid into stately dilapidation. Delicate bridges have collapsed into once pristine canals, and the copper domes of the great palaces are now tarnished and weathered. The houses have begun turning on each other, none risking outright war but eagerly sponsoring poisonings, assassinations, and other less violent means to control what little they can. Many of the gilded cities are ruled over not by the head of a great house, but by whatever lesser relation is left alive after the latest attack. Despite the decline of the great houses, the Ursa Navigator Clan maintains a significant presence, as do several Rogue Traders, including the ancient Anzaforr Dynasty. However, the ebbing of the power of the mercantile interests has allowed others—including the Surena Dynasty, the hated enemies of Anzaforr—the opportunity to prosper. In the wake of their last, devastating war that wracked the sector many years ago, both dynasties have entered a truce of penance, as each repays Juno for its sins. Still, the peace is uneasy, and their balance of power shifts daily as Aristide Anzaforr garners favour with the Ecclesiarchy and Banu Surena’s daring exploits strengthen her ties with Port Lokhart. From the sidelines, the Ursa Clan watches carefully, exploiting the opportunities that both dynasties create while skirting open hostility with either.
 
-344
-
 #### thaur
 
 Thaur is a planetary mausoleum, a shrine world dedicated not only to the veneration of the living Emperor of Man, but of the countless nobility and saints who have passed away over the long millennia. Much of the world’s surface is dominated by endless leagues of low, rolling hills swathed in dense woodlands. It is within the dark shadows beneath the endless canopy that the elite of the aristocracy of Askellon rests its dead. Only the very wealthiest are buried here in the conventional sense, the bones of the less highly ranked used to adorn or even comprise the opulent tombs of their betters—the fate to which many pilgrims aspire. The shrouded forest floor is in effect one single necropolis formed by many millions of crypts, graves, and shrines, all connected via kilometres of wide walkways filled with shuffling pilgrims. Some edifices are so old that the writing carved into the stone is unreadable, the faces of the mourning statues blank and expressionless following centuries of weathering. Many structures are cracked open or sinking into the ground and covered by a dense layer of moss and ivy. The tombs vary in size from individual grave stones to enormous, cathedral-like structures that burst upwards through the canopy to tower above the forests. Entire avenues are formed by kilometre after kilometre of tall statues depicting weeping saints and angelic guardians, some so new the marble gleams in the sunlight filtered down through the trees, others missing limbs or having merged with the trunks of trees. The dead are not the only occupants of Thaur, for the graves, tombs, and shrines must be tended lest they waste away entirely, and new ones must be constructed to accommodate the endless supply of remains. These and similar tasks are carried out by a population known as the Eulogus Askelline, an entire society living in the midst of the dead and entirely devoted to their care. The Eulogus is divided into a bewildering array of classes—at the very bottom are those tasked with scouring the moss and ivy from the oldest of graves, while at the very top are the Vestals, who maintain vigil over the tombs of the senior dead, weeping constantly in quiet devotion as they spend their entire lives in this sacred task. There are also shrine-masons who construct everything from the smallest grave marker to the tallest bell tower, adorning their works with the bones of those not entitled to a full burial. Others tend to the countless eternal flames mounted upon many of the tombs, while more still are responsible for controlling the hordes of vermin inevitably attracted by the presence of so many preserved human bodies. Servitors, however, are not used on Thaur to care for the dead or their remains, even for the most mundane tasks, for such creatures are entirely unable to shed tears. The most senior member of the Eulogus is the impossibly ancient Lord of the Wake, Jeronius Pyre. As Lord of the Wake, Pyre is also the Imperial Commander of Thaur, though he cares little for this role and leaves most of the associated tasks to his numerous underlings. His main duties revolve around the performance of the most important services of remembrance, whether for newly-interred nobles or for those who died many centuries ago. Each day sees Lord Pyre performing a service, some attended by crowds of mourning offworlders, others by no more than a cluster of weeping Vestals. The Lord of the Wake does not discriminate between the age of the deceased, investing a eulogy to a general dead for five thousand years with the same weight and dignity as a merchant prince only just placed in the ground.
-
-Chapter X: the askellon seCtor
 
 <!-- page 346 -->
 
@@ -12948,8 +11990,6 @@ While on the surface, the population of Thaur might appear to rank amongst the m
 #### vanth
 
 On the death world of Vanth, the primary danger comes from the plant life that makes up its trackless jungles and swamps. Almost the entire surface is one enormous, foetid mire from which rise the roots of mangrove-like trees several hundred metres tall. So ancient are the pilings of these trees that they have become interwoven over the millennia, growing together to form a web of bridges across which many arboreal creatures travel over the swamp below. While the enormous trees of Vanth are host to a bewildering array of animal life, the true threat to exploration resides in the viscous swamps. The dark waters are host to some manner of creature or creatures preying upon anything passing over the root bridges, striking up out of the water with one or more coiling, tentacle-like vines. Having ensnared its prey, the organism drags it down into the swamp. Some xenos savants have suggested that the swamps are themselves a single planet-sized digestion system, a theory that is regarded with derision and horror in equal measure. Ordinarily, there would be little reason to travel to Vanth. However, it was discovered several centuries ago that its swamps produce several rare and highly unusual gasses known to have utility in a number of very valuable medical procedures. Most of these relate to juvenat procedures, used by those with sufficient wealth or power to reverse the effects of ageing and greatly extend the span of their years. When Vanth’s priceless natural resource was discovered, the eyes of some of the most highly placed interests in the sector and far beyond it were turned upon the world. The operation to extract the juvenat gasses has always been plagued by misfortune, for there is no way of doing so without drawing the attentions of the threats that lurk beneath the swamps. Countless different methods have been attempted, and while most have met with a measure of success, none have done so without a hefty bill. At present, the most successful operation belongs to a shadowy cartel made up of several noble houses. It pays a huge stipend to the House of Roth, the Rogue Trader dynasty that first discovered the presence of the gas, though not the world itself. The cartel has found considerable success in mining the gasses using a large processing platform held aloft above the swamps. Anti-grav generators procured for the purpose, at staggering expense, support the huge machinery, the trees themselves too fragile to support such weight. A siphon is piloted into position by a crew stationed inside an armoured capsule, and when a pocket of gas is located, as much is pumped offas possible before the swamp’s tentacles can mass sufficiently to tear the whole apparatus apart. Even this most successful of methods has cost the lives of many hundreds, however, for should the siphon remain on station for too long, the swamp tentacles mass with such effect that the rig itself is threatened with being pulled from the sky and dragged into the swamp. It takes scores of heavily armed mercenaries to keep the tentacles at bay long enough for the siphon crew to mine enough gas to make the attempt successful, but casualties of over two-thirds are common. So far, the effort has been profitable, to the backers at least.
-
-345 Chapter X: the askellon seCtor
 
 <!-- page 347 -->
 
@@ -12969,10 +12009,6 @@ Very little is known of the Angel KZ-8 system. The only solid descriptions are t
 
 Far Draconis is a world that exists at the very edge of the sector, and one occupying a precarious Warp route. It is an ocean world orbited by a satellite so dense that it inflicts an incredible tidal effect upon the seas below. As the satellite passes through the sky, the highly toxic seas are drawn towards it. As the acidic waters rise hundreds of metres, so the seabed on the other side of the world is exposed, a process that takes around forty standard hours. What continues to draw curious individuals to Far Draconis is the fact that, when exposed by its satellite’s tidal pull, the ocean floor is revealed to host many kilometres of sunken ruins. None can tell if they are of human or xenos origin, but the ruins are certainly ancient. All are of a uniform white marble, covered in
 
-346
-
-Chapter X: the askellon seCtor
-
 tonnes of seaweed and barnacle-like life. Amongst the massive structures can be found oddly shaped metallic objects known to command high prices amongst those aristocrats with a taste for the forbidden. The true function of these small artefacts is unknown, but many become the basis for fine jewellery or unusual sculptures. Recovering them is a dangerous task, even once a dry area is found. Lurking predators, evolved to the tidal shifts, emerge to attack without warning. Salvagers must fight them offand locate treasures quickly, for the highly toxic seas soon return—and there is no way of halting the lethal waters.
 
 #### gamma euClid 13
@@ -12991,17 +12027,11 @@ A world on the rimward edge of the Stygies sub-sector and far from any useful ro
 
 Their arrival heralds a period of trials, wherein the chosen sons of the numerous tribes set aside their rivalries and compete against one another for the favour of the sky warriors. These contests are waged until only one warrior from each tribe remains. From these, the visitors select those they judge worthy to begin the process of training and transformation that will, in a small fraction of instances, lead to the initiation of a new brother in their ranks. It is a matter of great anticipation amongst the tribes when the foretold time is almost upon them. Many hold that the wait is itself a test of faith, and the tribes must prove themselves worthy by engaging one another in renewed hostilities. As the time of trials approaches, the tension nears a fever pitch that will only be relieved when at last the sky warriors return to Nurn Delta.
 
-347 Chapter X: the askellon seCtor
-
 <!-- page 349 -->
 
 #### the rosenkreuZ Cluster
 
 Along the coreward borders of the Askellon Sector is a string of systems, the stars of which are orbited by numerous barren worlds that are host to what is supposed to be a long-extinct civilisation. These worlds are known for the enormous, black stone dolmens raised by unknown builders at some point in the region’s prehistory. No hint of the identity of the builders remains, but that is not to say they have left nothing behind. These dead worlds are steeped in some form of psychic field, an effect described by those psykers able to bear it as a stain or some manner of underlying resonance. This effect can even be felt by those without any psychic ability, in whom it often manifests as an itching of the skin and trouble focusing the eyes. At times the effect is so pronounced it causes memory lapse or bouts of psychosis, and the effect is still more pronounced in psykers. When caught in these periods of intense mental feedback, psykers have been known to lose their sanity entirely, unleashing their powers on all nearby, whether friend or foe. As a result of this effect, all prudent Navigators and ship’s masters shun the Cluster. Each of its systems is seeded with interdiction buoys that transmit a continuous warning against travelling into the inner systems, although in truth there are scant legitimate reasons for any registered vessel to be passing through the area. There are plenty of illegitimate reasons for doing so, however, making the cluster a natural home to outcasts, pirates, and heretics. Those that reside in the region for too long become permanently altered, their sanity compromised and their souls forfeit to some unnamed power.
-
-348
-
-Chapter X: the askellon seCtor
 
 #### tuChulCha
 
@@ -13049,8 +12079,6 @@ Many players want to see their characters as the focus of the game. They might c
 
 Some players find a thrill in taking on tough enemies in mortal combat, and defeating their character’s opposition in the most visceral way possible. GMs looking to accommodate this desire should make sure to include such foes in their plans, and to develop new tactical challenges in combats. An Acolyte who has mastered close combat can be challenged by elusive and mobile enemies, while a master marksman might be interested by foes who make good use of defensible positions in cover. If this type of challenge does not appeal to the entire group, the GM must both be sure that the tougher enemies do not simply destroy lessspecialised PCs on the way to the best fighter, as well as balance the session between combat and narrative encounters.
 
-350
-
 #### investigation- foCused games
 
 Some players enjoy the thrill of discovery and ferreting out secrets to solve a mystery. Fortunately, this is a style to which DARK HERESY lends itself extremely well. Many of the enemies that Acolytes encounter as servants of the Inquisition prefer to shroud themselves and their machinations in secrecy, and so it can be easy to develop a cunning adversary or devious plot from the existing threats. The GM must take extra care to engage mysteryloving players who are familiar with the Warhammer 40,000 setting, so as not to make things too obvious. On the other hand, not everyone enjoys guesswork or investigation, so the GM needs to ensure there are always a few clear leads to keep other players from getting frustrated, and to move the plot along if they are passing over subtler clues.
@@ -13058,8 +12086,6 @@ Some players enjoy the thrill of discovery and ferreting out secrets to solve a 
 #### intrigue-foCused games
 
 It is not always necessary to present players with an obvious threat in the form of slavering beasts or shrouded cultists. Sometimes the best challenge is one that cannot be met head on, so that the players can match wits with their adversary in a subtler arena. Within the tenuous balance of Imperial politics, even close allies must sometimes be carefully enticed to help. Some players thrive on this sort of challenge, preferring to talk their way out of— or into—trouble. Their foe of choice might be the obstructive bureaucrat, the pompous noble, or the brazen demagogue, as enemies who must be defeated with sharp thinking or persuasive rhetoric. Powerful figures such as planetary governors can also make good social challenges, as their influence is extensive enough to make direct opposition difficult. However, it is important to make sure that such challenges do not simply engage the most talkative player and leave the others bored.
-
-Chapter XI: the Game master
 
 <!-- page 352 -->
 
@@ -13101,8 +12127,6 @@ The creation of the PCs is first and foremost for the job of the players who use
 
 Preparation does not stop once the campaign has started. It is useful to take time before every new session to review past events, go over plans, and come up with new ideas. There is no definitive guideline on how much time to spend on this kind of work, so it is best to start with the basics of preparation and expand outwards as long as this remains interesting and useful. Players often venture into areas the GM had not anticipated, or take an investigation in unexpected directions, so some preparation to cover these instances is essential. The GM should have some new NPCs and locations at the ready, so he can use them to flesh out these situations. Often simply having a list of names for these can aid the GM in populating environments as the Acolytes move into them. Along with these, some pre-made clues and leads are useful to also make unexpected travels rewarding
 
-351 Chapter XI: the Game master
-
 <!-- page 353 -->
 
 for the players. The GM should be flexible on such unplanned diversions; some can be kept isolated from the main plot he has in mind, or they could offer extra layers to an existing conspiracy. Some side encounters could even become the launch of entire new adventures, should the players find them interesting enough. The GM needs to always keep track of what each NPC knows of the many dark secrets in the adventure, especially in these cases with unplanned NPCs. running the game
@@ -13121,15 +12145,11 @@ All situations outside of structured time occur in narrative time, the default g
 
 Structured time occurs in regular increments of rounds, or approximately five seconds of in-game time. During each round, every PC and relevant NPC receives a chance to take actions. Although the primary use of structured time is to handle combat encounters, it can be used for other purposes where events require careful tracking of time passed, a regular cycle of actions from all involved characters, repeated occurrences of an environmental effect, or some combination of the above. Examples of scenes that might use structured time include an aerial chase through the spires of a hive city, the appeasement of the machine-spirit in a timed explosive, or an escape from a burning building. Structured time allows the GM to control the inherent chaos of dangerous scenes while maintaining tension through the limited economy of actions.
 
-352
-
 #### PaCing
 
 Successful pacing of a game session requires the GM to understand how to use both structured time and narrative time. Since most events occur in narrative time, he must know how to keep events moving forward without enforcing a definitive clock. He must also be able to keep the attention of every player, and prevent the scene from focusing too heavily on any one part of the group. He also needs to maintain dramatic tension, allowing it rise and fall during the game as part of the overall narrative. Finally, he must know when it is appropriate to shift into or out of structured time, and to handle these transitions without disrupting gameplay. using tests
 
 Most actions during a session are resolved through tests of characteristics or skills. However, not every action needs to be rolled to determine its outcome. In some cases, using a test makes the game less interesting, or allows a chance of failure at a task that should obviously succeed. Game Masters should only call for a test when the results should be interesting regardless of success or failure, and never for routine tasks performed without pressure. There would be no point to calling for a player to perform an Athletics test for his character to walk down a long hallway, but a test might be appropriate if the Acolyte is running away from pursuing enemies. Tests are often appropriate when under pressure from an outside circumstance, such as trying to quickly decipher a data-grimoire before enemies can breach its storage vault. Some tasks are simple, such as performing basic maintenance rituals on a sturdy vehicle like a Rhino APC. Others require the utmost skill to attempt, such as climbing the outer walls of a high hive spire. In general, a task that is performed in the absence of some external pressure should rarely be more difficult than Challenging (+0), and should more often be Ordinary (+10) or easier. Very difficult tasks or particularly trying circumstances might call for the GM to make tests more arduous. The results of a test are simple to determine in some cases, but there is often room for additional nuance based on degrees of success or failure. Some tests have obvious possibilities for how an overwhelmingly positive or negative result might play out—for example, failing the repairs on a volatile plasma reactor could cause a dangerous energy build-up and subsequent explosion. In other cases, such results might be more subtle—a door being forced open might be burst from its frame, or some additional details might be recalled about an important topic that would otherwise have been left unknown. If the test’s results are easily quantifiable, such as the speed at which a room is searched, consider scaling the results with the degrees of success or failure. If they are not, the Game Master should consider adding more detail to the results of tests that succeed or fail by at least three degrees. Using degrees of success and failure in this way can greatly add to the narrative for the adventure, and even project the collaborative story the players are creating into new directions.
-
-Chapter XI: the Game master
 
 <!-- page 354 -->
 
@@ -13149,8 +12169,6 @@ There are several simple ways to handle this sort of problem. One of the easiest
 
 Although roleplaying games are intended as a fun activity and hobby, matters within a gaming group can sometimes become a little heated. Players might find disagreements over a course of action turning into arguments with a life of their own. An encounter that turns out to be more trying than expected can lead to frustration towards the GM. The important thing in these situations is to keep communicating clearly and calmly. If the conflict is minor, it might be best to put offdealing with it until the session is over, but never let such issues sit unresolved altogether. The GM can serve as an impartial mediator in the case of disputes between players, or can open himself to comment and critique if the players have concerns about the direction of his plot. Airing out such problems is better than leaving them to sour the players’ fun, and it is entirely possible that someone—GM or player—might be unaware of the problems another perceives him to have caused. Both the players and the GM should strive to take responsibility and to avoid laying blame, as it is easier to reach an effective compromise when no one feels as though he is being ostracised or held at sole fault for a problem. Sometimes fixing an issue might be purely external to the events in game, but at other times, it can mean changes to the GM’s plans, or even past events. The GM should not hesitate to make alterations if they are important to keeping the game fun for all involved, although the players should not take the GM’s work for granted, either. Understanding where everyone is coming from is key to keeping a group friendly and the game fun.
 
-353 Chapter XI: the Game master
-
 <!-- page 355 -->
 
 ## Crafting an inquisitor
@@ -13161,13 +12179,9 @@ Although roleplaying games are intended as a fun activity and hobby, matters wit
 
 or groups without a Player Character in the role of Inquisitor, the responsibility of portraying this central character falls to the GM. The role’s narrative weight means that the Inquisitor is likely to be the single most important NPC within the campaign, and should be created with an appropriate level of care and attention to detail. Some important questions to ask about the Inquisitor are listed below, as well as some ideas on how to answer each one. Although Inquisitors sever all ties with their past life upon taking up their duties, no man can fully escape the mark of his origins. Inquisitors rarely dwell on the past, but they are always marked by it. For the GM, this means that it can be important to consider the person the Inquisitor was before his current station. Knowing this can help inform how the Inquisitor is portrayed, and add significant colour and depth to his interactions with the Acolytes. Given that the rigours of Inquisitorial work can shape a man as deeply as the world of his birth, such touches should be relatively subtle, and perhaps filtered by other elements of his character. Care should be taken to make sure the Inquisitor’s past does not become too much of a focus, however—it is the Acolytes and their present deeds that are the focus of the game.
 
-354
-
 ### Where did the inquisitor Come from?
 
 In theory, the office of Inquisitor is open to anyone in the Imperium, from the lowliest factory worker to the wealthiest noble. However, the drive and will to rise to such a position is rare in the extreme, and it is unlikely that one amongst all the population of a teeming hive world would possess it, much less find an opportunity to express it. As such, the Game Master should not feel restricted by the life the Inquisitor led before his current duties. If a particular option seems unlikely, the GM should remember that simply being an Inquisitor at all is unusual enough to eclipse such circumstances. Once the GM has narrowed down the options and determined the background for the Inquisitor, he should consider how this upbringing might influence his current outlook. An Inquisitor is unlikely to have been a typical example of his past office, so the answer might come about from any manner of reasoning. A former Navy officer might pay special attention to the threats lurking in the void, or he might instead focus on corruption among the nobility whose worlds he once protected. Similarly, an erstwhile noble is just as likely to be a deadly swordsman with no patience for double-talk as he is to be a schemer moving unnoticed amongst the Imperium’s elite. Some possible origins for an Inquisitor follow, although these are by no means representative of the full spectrum of options:
-
-Chapter XI: the Game master
 
 <!-- page 356 -->
 
@@ -13181,21 +12195,15 @@ Although the will to act in the face of danger is common among all Inquisitors, 
 
 It is a common assumption that there is nothing that an Inquisitor allows to bar his path, and this is more or less true. Once an Inquisitor sets out on his course, there is very little that can impede him. However, even the most ruthless Inquisitor holds to a few principles to guide himself along the twisted maze he must walk. Any individual sufficiently paranoid to survive as an Inquisitor knows to plan for when his needs and his principles conflict, and to be ready to judge each for its value. More commonly, an Inquisitor struggles with less abstract sacrifices. He should be prepared to sacrifice his own assets, or even his Acolytes, to achieve a goal, even knowing that losing them hinders future operations. Similarly, he must calculate the value of any spent Imperial lives, weapons, and even worlds against those he stands to save by his actions. Some Inquisitors balk at giving up these resources for a single victory, and prefer to preserve their strength for a longer campaign against darkness, while others might gladly condemn a million Imperial citizens to death so that a billion more might live. The GM should also consider whether the Inquisitor is willing to tarnish himself in flesh, honour, or spirit to gain the power he needs to succeed. For some Inquisitors, the price paid for forbidden technology or sorcerous might is too great to ever use such tools, while others freely add any weapon to their arsenal if it leads to the defeat of Mankind's foes. In its most extreme form, the question becomes that of how greatly the Inquisitor values his own soul, and whether he is willing to deal with foul xenos or twisted Daemons in order to thwart others of their kind. The restraints and consequent liberties an Inquisitor might express in his design are many. Below are some possible boundaries an Inquisitor might set for himself, although these are by no means representative of the full spectrum of options: • The Inquisitor is well-aware of the rarity of planets worth inhabiting, and refuses to sanction any action that would ruin a world. However, he might be willing to sacrifice the world’s population if it could later be re-colonised. • Jealously protective of his personal powerbase, the Inquisitor is loath to spend his own resources when he can exact the cost from somewhere else. He might be inclined to redirect Imperial resources from any other cause, no matter its importance, to make sure his own missions succeed. • The Inquisitor is willing to pay terrible prices for victory, and has already done so with his creation of a bound Daemonhost he uses as his terrible, most secret weapon. There is no boundary he would not breach with sufficient motivation.
 
-355 Chapter XI: the Game master
-
 <!-- page 357 -->
 
 ### hoW does the inquisitor use the aColytes?
 
 The relationship between an Inquisitor and the Acolytes serving him is often a complicated one. An Inquisitor can only be in one place at a time, and dealing with threats beyond his immediate reach requires outside help. However, the degree to which Inquisitors trust and value the Acolytes they use to extend their reach varies tremendously. Some might prefer that their Acolytes be given full disclosure on their assignments through a personal briefing, the better to deal with the threat. Others deliver the barest of details through coded dead-drops to protect themselves from betrayal. The degree of trust and closeness of contact an Inquisitor maintains with his Acolytes might even vary over time, with a warband being slowly brought into the Inquisitor’s inner circle of confidants as they prove their worth. This aspect of the Inquisitor has special significance for a GM of DARK HERESY, as the Inquisitor’s inclinations in this regard can lend themselves to different styles of campaigns. An Inquisitor who views his Acolytes as expendable cannon fodder sends them on different missions than one who views his warband as a group of students and potential successors. Likewise, the Acolytes can find their jobs vary in difficulty tremendously depending on whether the Inquisitor trusts them with his secrets and resources. If the Inquisitor is adversarial to the Acolytes, the GM might want to consider allowing them to build up resources independent of their master and potentially succeed him, whether he wishes or no. Some possible methods by which an Inquisitor might deal with his Acolytes are listed below, although these are by no means representative of the full spectrum of options: • The Acolytes never meet with their Inquisitor directly, who instead entrusts a particular contact to deliver his directives. The contact might even be a former Acolyte; no longer capable of active duty, in his new role, he is to be obeyed as if he was the Inquisitor himself. • The Inquisitor maintains an extensive network of contacts and servants on the worlds where he operates, and grants the Acolytes the privilege of accessing it to assist in investigations. He expects them to act upon any significant intelligence gathered by a local network. • The Inquisitor works closely with the Acolytes, travelling with them to whatever secure holding he possesses nearest their sphere of operations and assisting them in planning sessions, though he does not take to the field lightly.
 
-356
-
 ### hoW did he beCome an inquisitor?
 
 The moment when an Inquisitor fully adopts the mantle of his office is a crucible that scours away much of his past and forges him into a new being. For each Inquisitor, this moment is unique, and it has shaped each of them in different ways. Some were invested with honour by their master after a long apprenticeship, while others pried a sacred badge from their master’s still fingers in order to carry on the fight that he could not. The position perhaps was claimed by force after confronting his predecessor for some perfidious treachery to the Imperium. There might even be those who have no claim to the power of Inquisitor, save that all who oppose their ascension have been scourged of such foolish thoughts. The nature of the Inquisitor’s investiture can have an impact on how he treats the Acolytes. One who served a past master loyally might be inclined to respect his Acolytes, but could also hold them to harsh and unflinching standards based on his own master’s demands. If the relationship between the Inquisitor and his former master was antagonistic or mistrustful, he could be watchful for betrayal from his own Acolytes, and even punish them for taking initiative beyond what he deems safe (although the GM should be careful not to discourage the players from taking such charge of their situation). These are but a few of the possible avenues to this ultimate power and responsibility, for the road to becoming an Inquisitor is nearly as twisted and arduous as the one walked after taking up the duties of the Inquisition. Other potential investitures of Inquisitorial office are listed below: • Serving as an Acolyte for many years, the Inquisitor had no ambitions to succeed his master. When his elderly Inquisitor became victim of foul play, though, he was forced to claim his mentor’s authority in search of justice for a great man. • The Inquisitor bears an ancient seal of authority passed down among a succession of Inquisitors beyond counting—or so he claims. The seal is in actuality a masterful forgery he created when he claimed office, and swore to allow no opposition to his crusade to protect the Imperium against itself. • The Inquisitor bears a rosette carved of pure Terran granite, kept in a stasis box, which marks the bearer as a representative of the Emperor’s will. He slew his master and seized the rosette, after discovering that the man he once trusted planned to defile it as part of a ritual to harness the powers of Chaos.
-
-Chapter XI: the Game master
 
 <!-- page 358 -->
 
@@ -13219,8 +12227,6 @@ Combats in DARK HERESY rarely involve cut-and-dried engagements like the front l
 
 For adversaries to have a reasonable chance of ambushing the Acolytes, they must have certain advantages. They must be aware of the warband’s presence or travelling route, and also some means of concealment, whether through dense local terrain, sorcerous occlusion, or advanced technology. If the GM has the Acolytes ambushed in an open field in which the enemy could not have hidden, the game can quickly devolve into feeling forced and unreasonable. For the same reason, ambushes should not be foolproof; Acolytes should always be given a chance to detect or react to hidden enemies. Allowing the Acolytes to make Awareness tests before an ambush is typical, although enemies using more esoteric means might be opposed in other ways—perhaps the Psyniscience skill could warn of an impending teleportation. The GM should also remember that the Acolytes can make use of surprise as well. Just as their foes must seem to do, they must plan appropriately in order to succeed. The GM should not make such planning unduly difficult, however. The GM might be aware of the Acolytes’ plans, but that is no reason for the NPCs he controls to have unreasonable foreknowledge. NPCs should have access to the same means of detecting an ambush as the Acolytes, but not more than that.
 
-357 Chapter XI: the Game master
-
 <!-- page 359 -->
 
 #### initiative
@@ -13233,8 +12239,6 @@ Planning and running a combat encounter can be a difficult experience, but it is
 
 Tracking the status of each combatant generally requires some scratch paper, index cards, or other means of taking notes, as there can be many details that need updating over the course of the encounter. Essential details to note include the Fatigue and damage each combatant suffers, as well any status effects (such as Blood Loss) and changes in their equipment (such as an overheating weapon). It can be helpful to include the Initiative order among these notes as well. It is crucial to organise any notes being kept during the combat, in order to avoid confusion. Players often find it extremely frustrating when their attack meant to finish offan injured foe turns out to land on a healthy one due to the GM’s confusion. Making a table or chart before a combat can help keep details in the right place, and the GM should take care to cross offor otherwise denote when a status effect (or enemy) expires.
 
-358
-
 #### traCking Conditions and damage
 
 In addition to noting and tracking the general status of combatants, the GM must make sure to apply the results of any ongoing conditions or Wounds that have been suffered. Some conditions (such as Blood Loss) require regular attention. Others can have an impact on how new effects are applied. The GM should check for any effects that need to be updated at each Initiative step, as well as whenever a new result is applied. PC conditions and wounds are a special case. The GM should make sure the players do not forget them, and that they keep him updated on any important status changes, but should generally rely on them to track these details. This may vary in groups where the players are less comfortable with the rules (or prone to forgetting such details), in which case the GM might wish to take more active notes on the subject.
@@ -13246,8 +12250,6 @@ Effective use of tactics (or the lack thereof) can serve two positive roles for 
 #### using Combat CirCumstanCes
 
 There are a number of variations in combat that can change how a battle plays out. Fights in zero gravity, complete darkness, or obscuring fog can present an intriguing and dramatic scene. The local terrain might offer advantages to those who can seize the high ground or push their foes offof it, or it might slow the pace of any who try to close over the rough ground. Collectively, these features are called combat circumstances, as described on page 229; the GM should familiarise himself with these, but also be ready to introduce new ones as desired for his combat tempo and narrative plans.
-
-Chapter XI: the Game master
 
 <!-- page 360 -->
 
@@ -13265,8 +12267,6 @@ It is also generally a poor idea to wrap things up in this manner so that events
 
 In addition to the obvious results of any wounds, fatigue, or deaths among those who fought in a combat, the GM should take note of any other results from the conflict. Some of these might be appropriate to note to the players, such as the arrival of local law enforcement or a torch-wielding mob. Others might be less obvious, such as the hidden mastermind behind the enemies learning of his opposition, or a nearby target being alerted from the noise of the fight; Table 5–5: Weapon Volume (on page 148) can be especially useful for the latter. If the fight was especially noticeable, it might be appropriate to reduce the warband’s Subtlety. Not all the results of a combat encounter should be negative. If any enemies were left alive, the Acolytes might now have useful sources of information or even bargaining chips. Foes with powerful weaponry who are defeated may serve to expand the Acolytes’ own armoury (a factor that should always be considered when planning encounters), and any other opponents alerted by the combat might be intimidated as much or more as they are informed, possibly granting bonuses to appropriate tests made against them. Defeating enemies that natives particularly hate could grant increased Influence for the Acolytes in that locale. The GM should also consider that a battle fought with no survivors or notice given can have consequences as well, if the foes ought to have reported in or been found, but were not able to do so due to their deaths. Whether this works out for or against the Acolytes can vary greatly depending on circumstances, but it might serve to raise the Acolytes’ Subtlety just as an overt encounter reduces it. After all, there are no longer living witnesses to their presence, and other enemies might spend resources chasing down phantom leads or lay low in fear of an unknown slayer.
 
-359 Chapter XI: the Game master
-
 <!-- page 361 -->
 
 ## narrative enCounters
@@ -13283,15 +12283,11 @@ The paired resources of Influence and Subtlety available to Acolytes are excelle
 
 A character’s Influence score is more than just a resource to be used in accomplishing a goal. It represents his standing in Imperial society at large, and his pull within major organisations and power blocs throughout Askellon (or potentially, even beyond). A character with a high Influence score is a major mover and shaker that the informed, the cautious, and the powerful recognise whenever he does not take steps to conceal his presence. Conversely, those who see themselves as operating on a higher level might dismiss those with low Influence scores as insignificant pawns. This can colour the reaction an Acolyte receives from NPCs, possibly influencing their initial dispositions, or even making the NPCs more or less likely to interact with them in the first place. The naturally sycophantic may gravitate towards high-Influence characters, just as the independently-minded avoid them as they jealously guard the little freedom they are allowed. Similarly, low- Influence characters might find the rich and powerful have shut many doors to them, or haughty nobles and elite marshals might not take them seriously.
 
-360
-
 The GM can represent this phenomenon either actively or reactively, by having NPCs recognise and respond to the Acolyte’s Influence, or by allowing the players to dictate when they draw on their reputation to awe and impress. In most cases, it is best to use a combination of these methods. The GM should allow the Acolytes to use their Influence as a tool, usually by employing it for tests in social or investigative encounters to influence others, but should also play it up as a factor when not in direct use. The Acolytes do not stop being important figures, though, simply because it would not be convenient at a given moment, perhaps disrupting their planned efforts. Power-hungry nobles, for example, might eagerly seek them out to increase their own local authority and upset undercover operations, or a Faceless Trade operative might decide to make a name for himself through arranging the deaths of well-feared Acolytes.
 
 #### subtlety
 
 The level of Subtlety at which a group operates should have a strong influence on the GM’s presentation of the scenario. Players concerned with keeping their characters hidden from their enemies respond very differently to encounters than those with a more brazen and straightforward approach. As such, the GM could find that certain leads might not be followed by a group concerned with exposure, but might be pounced upon by another that operates loudly. Other scenario aspects can also draw differing levels of player interest based on how their characters conduct themselves. The GM can control this to a degree by choosing to apply modifiers to the group’s Subtlety score with more or less frequency. In allowing more leeway with what qualifies as an overt action, the GM can encourage the players to step forward and face threats directly—or he can caution them about a course of action’s advisability by warning it could impact the warband’s Subtlety. By default, the GM should use Subtlety as a prominent—but not dominant—element. Major actions taken to raise or lower the group’s profile should affect their Subtlety score, but changing it too often might prove confusing or difficult to keep straight. Barring extreme changes in the Acolytes’ fortune or methodology, it might be best to limit changes in Subtlety to no more than three or so shifts per session, or no more than 10 points from the score at the session’s start. Minor changes could result from openly brandishing exotic weaponry, wearing rare armour designs, and other loud displays (especially in more quiet settings such as underworld dens or illicit trading stalls). These changes could be for the good (impressing a crime lord, perhaps), or for ill (frightening away a contact before a meeting). They also do not have to happen immediately; it might take some time for news of a fire-fight to percolate throughout a hive, for example. The results of Subtlety can also be more widespread than the bonuses to subtle or overt actions described on page 271. The GM should feel free to alter the Disposition of NPCs who respond especially poorly or well to the skulduggery or audacity with which a given group operates. Subtlety can even be linked to Influence. High Subtlety can aid in Influence tests for tasks such as acquiring black market goods or forbidden grimoires, while low Subtlety could make it easier to brandish the authority of the Inquisition to rile up a mob.
-
-Chapter XI: the Game master
 
 <!-- page 362 -->
 
@@ -13311,8 +12307,6 @@ general, it should be proportional to changes any Influence changes the Acolytes
 
 in a combat encounter (usually the Acolytes’ heads on a platter), social encounters are not always as direct. The more important and lengthy the Game Master wants a social encounter to be, the more he should control such information and its delivery. For an encounter of little narrative significance, the Game Master should be fine keeping things simple. Buying a lasgun rarely involves complex negotiations or ulterior motives. However, the central conflict of a social encounter can often involve a degree of manipulation or deception if some of the parties involved have opposing desires. If the goals of the Player Characters are in accord with the NPCs with whom they interact, the scene can instead serve to further their solidarity and mutual trust, or to setup a different conflict down the road. However, it is generally not worth giving a great amount of time or attention to a scene where everyone involved spends all their time agreeing on a course of action when they could be pursuing it actively.
 
-361 Chapter XI: the Game master
-
 <!-- page 363 -->
 
 #### Playing nPCs
@@ -13323,15 +12317,11 @@ A given social encounter is usually only as interesting as the characters involv
 
 The personality rules on page 277 can serve several different functions, depending on the NPC in question and the inclinations of the GM. Perhaps the simplest use can be to take the example personalities to flesh out interactions with minor NPCs. This can serve as a variation on the purely narrative details used to differentiate such characters, or it can be used as an additional level of nuance in depicting them. If the GM makes a habit of doing this, he may find it useful to create additional personality profiles to cover more archetypes or situations. For example, switching up some of the modifiers in the Submissive personality could create a Nervous profile for fearful witnesses or cowardly captives. Alternately, the GM could simply apply the Submissive profile and some judicious situational modifiers for such an NPC. Personalities can also serve to add mechanical depth to a more detailed NPC. After spending extensive time preparing a major figure, the last thing the GM wants is to stumble over the presentation of the NPC during the session. Some NPCs might be natural fits for the existing personalities, while more unusual characters, such as aliens or maddened cultists, might merit building new ones from the ground up. Most major NPCs fall somewhere in between, using an existing set of modifiers alongside additional custom tools to represent their particular predilections. Possibilities for further details include modifiers for the social standing of the speaker or even a tie-in to Subtlety with different responses to subtle or overt approaches.
 
-362
-
 The GM should always strive to keep the mechanical results from an NPC’s personality aligned with their narrative portrayal. If the GM has previously established that an Aggressive NPC is susceptible to flattery, he should not apply penalties to Charm tests made for that purpose simply because of the guidelines in that profile. Developing custom personalities or modifier sets can help with this, but the foremost thing that should be remembered is that the personalities are a tool used to assist in an NPC’s portrayal, rather than ironclad laws governing their reactions. They work best when the mechanics are woven in with the narrative. When an Acolyte successfully interrogates a Clever NPC, the GM can represent the bonus gained through having the NPC’s response coloured with a fascination with his own genius, or present it as an outright monologue of admission to the obvious simpletons who dare to question such wisdom. Simply applying modifiers without accounting for them in the narrative can lead to players feeling as though their actions are irrelevant or even nonsensical, and can severely diminish their engagement with the game.
 
 #### using disPosition
 
 An NPC’s disposition allows the GM to measure the degree to which an NPC might be favourably or unfavourably disposed towards the Acolytes. In this respect, the initial Disposition of the NPC can set the opening tone of any social interaction, and any changes in Disposition caused by the use of social skills by the
-
-Chapter XI: the Game master
 
 <!-- page 364 -->
 
@@ -13355,8 +12345,6 @@ As a skill, Command can inspire or direct those with a cause to view the speaker
 
 Deceive can misdirect or confuse the attention or understanding of others. Deceive works best when the target lacks a means of challenging the misleading message. It is not typically possible to use this skill to make someone believe something while they are being presented with direct evidence to the contrary, or for the effects of a Deceive test to survive such a presentation after the fact. For this reason, it is extremely difficult to use Deceive to change someone’s mind on topics with significant opposing evidence, or on which they have considerable experience. In such situations, Deceive tests should be made at severe penalties, if they are possible at all.
 
-363 Chapter XI: the Game master
-
 <!-- page 365 -->
 
 #### intimidate
@@ -13367,8 +12355,6 @@ This skill serves to gain information from others through duress or threats (whe
 
 Scrutiny allows a character to discern the subtleties of an exchange that are not directly spoken. It can note conspicuously avoided topics, unease, mistrust, fear, and similar cues. However, no Scrutiny test can determine what another character is thinking, only how they seem to think or feel based on available evidence. These tests cannot provide proof that someone is or is not lying, or definitively pin down the reason behind a given argument or behaviour. Such a test can only provide actual evidence for things than can be perceived with the senses, although the GM may offer conjecture as to possible causes at his discretion.
 
-364
-
 ### eXPloration enCounters
 
 Not all scenarios should involve the Acolytes facing offagainst NPC opposition. The GM can also make use of unknown and uncatalogued environments to challenge his group. Encounters involving plumbing ancient ruins, searching decaying underhive hovels, or even examining the scene of a foul ritual can serve to advance the plot and engage the players. Exploration encounters are not limited to areas of unmapped wilderness, but can be made out of any situation in which the environment or the unknown is the primary obstacle to the Acolytes.
@@ -13376,8 +12362,6 @@ Not all scenarios should involve the Acolytes facing offagainst NPC opposition. 
 #### eXPloration
 
 Running exploration encounters is very different from running social or combat encounters. The latter pit the warband against an NPC cast, who are able to take actions and respond to them, as directed by the GM. In an exploration encounter, the Acolytes must take the lead and direct the actions taken. The GM’s role in an exploration encounter is largely one of response and reaction, as he evaluates plans, adjudicates test difficulties, and narrates the results of whatever is attempted. In order for an exploration encounter to engage and challenge the players as much as tactical combat or delicate social intrigue, the GM must learn to use indirect tools such as environmental hazards or limited resources. One of the easiest resources to limit in an environmental encounter is time. The GM can provide a challenge that must be overcome in a certain amount of time in order to prevent a negative consequence. This can work as well for a search for evidence before a trial as it can for the need to escape an unstable ruin before it collapses on a valuable piece of archaeotech (or the Acolytes). This sort of limit can be enforced by switching to structured time, although the GM may wish to extend the effective length of a round and the effects of actions if the time provided is beyond a few minutes. Alternately, the GM can remain in narrative time by tracking plans and attempted actions and adding them up in less formal manner. This fluid approach allows the Acolytes to work together or split up more readily.
-
-Chapter XI: the Game master
 
 <!-- page 366 -->
 
@@ -13390,8 +12374,6 @@ Since the foes of the Imperium rarely hide themselves within easy reach of its i
 #### travel
 
 Sometimes, the Acolytes might traverse a huge or even hostile region without it being the focus of the narrative. Any journey aboard a voidship, especially one travelling through the Warp to another system, can be an example of this, as can more limited forms of travelling between important points. While such travel is fully capable of being made into separate adventures, it is more often used as a tool to advance other goals. Avoiding use of long-distance travel limits the scope and kind of stories that can be told, and giving it full attention whenever it is used can disrupt the flow of an ongoing plot or scenario. The most common technique for resolving a trip of much distance, but little narrative significance, is to summarise it. The GM can detail the time and method used to travel, and perhaps through an anecdote from the trip to add colour, before moving on to the destination at which the Acolytes have now arrived. It is also possible for the GM to give the players a chance to detail what each of their characters did over the trip. This allows for a little extra roleplaying depth, and serves as an even better method for adding colour to the journey. Travel in DARK HERESY should rarely be trivialised, however; a journey across a hive world wasteland can easily become a major adventure, and even the least of Warp voyages can be a perilous event. While travel times in the Warp are rarely possible to determine with precision, the GM should set durations between Askellon’s Grand Worlds such as Juno or Desoleum as relatively rapid (a few weeks perhaps) due to the well-established Warp routes of the Processional that connect them. Passage to the Tributary Worlds and especially the Low Worlds should be much longer, where the Warp routes are erratic, poorly charted, and usually hazardous. Travel times of many months are not unusual here, and entire campaigns could occur en route. Furthermore, some activities the players might wish to pursue are best done during periods of downtime, such as gathering rumours or acquiring goods. Most starships are large enough to pass for towns or cities, but even smaller transport options, such as ocean-going vessels, primitive caravans, or grav-rails may offer some kind of useful amenities. It is possible that such a trip can be focused entirely on this purpose. In such cases, travel serves as a useful lull in the action. The GM should give as much or as little time for such activities when travelling as he feels is appropriate to maintain the pacing of the campaign.
-
-365 Chapter XI: the Game master
 
 <!-- page 367 -->
 
@@ -13413,8 +12395,6 @@ If the GM is having difficulty developing his own adventures, whether due to a l
 
 New adventures can also be built around a core of existing material from another source. Sometimes the presentation of a location or character hints at a potential plot in which it could be used. Pre-made adventures, such as the one included in this book, often contain seeds offering a brief premise taken from the possible results of the adventure, ideas that the GM can develop further into new storylines. These adventure seeds and modules provide an effective balance between creative freedom and external inspiration.
 
-366
-
 The purpose of adventure seeds is to provide a foundation from which a new adventure can grow. A given seed usually focuses on providing answers to the basic story-writing questions such as Who, What, Where, or How through the introduction of new or rumoured characters, locations, and events. Modules take these and flesh them out further, allowing them to be used as major branching points for the existing narrative. The GM still needs to do the bulk of the preparatory work when using these, but they can help to take the first step in the process by launching the initial storyline.
 
 #### homemade adventures
@@ -13422,8 +12402,6 @@ The purpose of adventure seeds is to provide a foundation from which a new adven
 Finally, the GM can create a new adventure from scratch using the advice in this chapter. Such an adventure might draw on locales from Chapter X: The Askellon Sector, and on characters from Chapter XII: NPCs and Adversaries, or the GM could create all the relevant materials from the ground up. Producing a homemade adventure can be a great deal of work, but it can also be an extremely rewarding experience. Using homemade adventures provides two chief advantages. Firstly, the GM is not beholden to an outside source for his material. If the players want to do something outside the scope of published material, or to progress the shared narrative faster than the GM can find new adventures, he can turn to a homemade adventure to fill the gap. Secondly, the GM has complete creative freedom in handling the adventure. While this comes with increased responsibility and accountability, it allows for the GM to direct events to whatever end he and his players find most entertaining. If the GM wishes to explore a given facet of the Warhammer 40,000 setting in great depth, introduce new characters and locations, develop his own sector, or push the boundaries of the expected and assumed within DARK HERESY, homemade adventures are his best tool. linking enCounters
 
 Encounters are the building blocks of adventures, akin to scenes in a motion picture. This is as true for a GM running a premade adventure as it is for designing a new adventure. During the course of a game session, he needs to present all of an adventure’s information, from its initial premise to the cast of relevant characters, using encounters as the medium of delivery. Some encounters can be short, consisting of a few words between a PC and an NPC, while others can be extended dramatic episodes that dominate a session. However, all encounters must be linked together in a narrative whole. Successfully linked encounters become more than the sum of their parts, while disjointed encounters end up weakening the impact of each individual element. A good way to make sure everything fits together is to always think about two key concepts: framework and transitions. Thinking about an adventure’s framework means taking a look at an adventure for its most essential elements, such as its beginning, all potential concluding points, and the most important people, places, and things. Identifying a unifying theme such as “the unknown,” “isolation,” or “knowing who to trust” also helps at this stage. Once the GM has identified an adventure’s framework, he should try and make sure that all encounters serve some element of the framework, such as introducing an important character or providing information that leads towards a final showdown.
-
-Chapter XI: the Game master
 
 <!-- page 368 -->
 
@@ -13436,8 +12414,6 @@ backer of the ambush is found, or to a social encounter with the enemy in questi
 An effective game alternates between all types of encounters. Focusing too much on any of the individual encounter types can become tiresome over time. However, a constant rotation causes a similar problem, creating either a predictable rotation of encounters or a chaotic, churning mess. While leaving one type of encounter out altogether denies the GM a valuable part of his toolkit, sparing use of an encounter type can allow it greater impact on the occasions when it is brought to bear. With all this in mind, the GM should seek to develop a sense for how often to use each of combat, social, and exploration encounters. The Game Master might wish to choose one sort of encounter as the kind he plans to use most frequently or as a default. This choice can be made as a general one, based on his style and the preferences of his group, or it can be varied depending on the theme and focus of the current adventure. While doing this is not necessary, establishing this sort of baseline can help manage the expectations of the players and give the GM stable ground from which to work. Whether the GM establishes this choice in advance or leaves such matters to be determined in play, it is likely that a given session or adventure can develop some sort of focus in this respect, although not always to any great degree. Similarly, one type of encounter may end up being marginalised to an extent by the inclinations of the players or the specific nature of the current events in the game. In order to keep things fresh and interesting, the GM should generally avoid a specific type of encounter repeating more than a few times in a row, and should try and fit in at least one of each type of encounter over any two sessions. Even a primarily social plotline like a grand ball for Imperial nobility can benefit from being shaken up with a duel of honour or chasing an audacious thief, just as a brutally combative warzone can include social interaction with allied forces or even the less bloodthirsty foes available. Sometimes it can be appropriate to focus primarily on one or two aspects of the game for a full session (such as the aforementioned ball with only a single duel, chase, or other action sequence), but leaving major game elements out of play for too long can lead to monotony. Keeping a good mix of encounter types not only keeps play exciting, but also keeps players from predicting (or worse, dreading) their next encounter. managing investigations
 
 A common occurrence in many adventures and plots within DARK HERESY is the investigation. In order to combat the shrouded foes and secret corruption that plagues the Imperium, Inquisitors and their Acolytes must first find the hiding places in which these dangers lurk. GMs who wish to make use of investigation as a theme or focus for their adventures should begin by examining the guidelines on page 284 of Chapter VIII: Narrative Tools.
-
-367 Chapter XI: the Game master
 
 <!-- page 369 -->
 
@@ -13457,8 +12433,6 @@ While it might seem that a deadly battle would be an inappropriate place to gath
 
 The most common lead that can be drawn from combat encounters is that of association. Some of the common clues even have associations inherently attached, such as an enemy uniform. For this reason, authentication becomes another important lead in following up on combat encounters, to ensure that the source of the association is genuine, and to avoid being deceived by a false insignia or similarly faked clue. Tactical clues can sometimes suggest the necessity of authentication, such as when a supposedly foolish foe displays a ruthless cunning he should not possess.
 
-368
-
 Knowing or discovering the motivation behind an attack is also a crucial form of lead, not least because it can help guard against further attacks in the future. Every single combat encounter should be approachable from the avenue of understanding its motivation, as no one, from a soldier of the Imperial Guard to a xenos corsair, risks his life in combat without a reason (even if that reason seems incomprehensible to right-thinking servants of the Emperor). The last of the common leads from combat encounters is tracking, as the flight of surviving enemies or the path the enemy took into battle can sometimes indicate the foe’s origin. Note that interrogations of captured foes can reveal many of these leads as well. It is less common to direct the investigation of combatrelated clues towards their history, but this can prove useful when directed at specific elements of the encounter. Further clues can sometimes be dredged from the past of a particular combatant, or the previous owners or uses of a given weapon. Finally, few of the clues from combat encounters lend themselves to a detailed examination of their method, as the preceding struggle usually provides any relevant information on that front.
 
 #### in soCial enCounters
@@ -13472,8 +12446,6 @@ The clues from social encounters are often subtle and easily missed. They are mo
 #### leads
 
 Social encounters are unique in that it is possible to immediately follow discovering a clue or developing a lead with further information when discussing matters with a knowledgeable NPC. It can be possible for a clever player willing to ask multiple direct questions to gain a disproportionate amount of information in this way. While this can be an effective tool at the latter end of an investigation to allow the pieces to fit into place, the GM should keep
-
-Chapter XI: the Game master
 
 <!-- page 370 -->
 
@@ -13493,8 +12465,6 @@ Exploration encounters can be an excellent source of clues. After all, many clas
 
 Tracking is the lead most commonly tied to exploration encounters. Entire exploration encounters can be formed from investigating a lead through tracking its origin or previous locations it has occupied. Furthermore, the question of tracking is intimately tied to specific locations, which can involve challenges of exploration both tied to the investigation and arising from local conditions. Exploration encounters focused on searching an area are also frequently done to investigate associations and to authenticate other information. Searches can often turn up clues that were lost or hidden by an NPC, including evidence that could contradict false testimony or tie an individual to an offence under investigation. In some cases, this hidden evidence can also provide insight into the methods involved in the crime or heresy being pursued. It is considerably less common to find the history of a clue through an exploration encounter. Clues found by exploring the environment are often out of the appropriate place to discover such information, if they were not deliberately removed from it.
 
-369 Chapter XI: the Game master
-
 <!-- page 371 -->
 
 However, this very reason means that an exploration encounter to a specific location can sometimes lead to information on the history of a clue discovered elsewhere. And given that exploration encounters are primarily defined by limited contact with other characters, it is exceedingly rare that they can assist in discovering leads on a motive. It is possible that the discovery of a hidden clue can shed light on this sort of lead, but even this is rarely enough to suffice without further corroboration.
@@ -13503,13 +12473,9 @@ However, this very reason means that an exploration encounter to a specific loca
 
 A good investigation relies on carefully-provided information. The GM must provide enough detail to pique the interest of the players, while leaving out any hidden information upon which the story hinges. When introducing a particular encounter or clue, descriptions that imply or suggest further features rather than revealing them outright work particularly well for this, especially if the insinuated details are open to interpretation. If the GM has specific avenues along which he intends for the Acolytes to conduct their investigation, this can be the point at which he introduces these paths to the players. However, investigation-focused adventures do not function well without player input. In order to truly evoke the feeling of exploration, the Acolytes should be able to blaze their own paths to at least some extent. The GM should focus his attention on the end goal and clues or encounters, but leave the means of reaching the goal and traversing the encounters largely in the hands of the Acolytes. If the players find coming up with ideas difficult, the GM can allow them to discover prompts for potential courses of actions, although he should avoid forcing the issue. If the Acolytes are puzzled about where to begin searching for the dealer for a proscribed text, they could find a note in the margins, or scrawled on paper in the next room. Such a note should not proclaim the dealer’s name and address, but could hint at a meeting place or common associate who might know more. If the players are particularly proactive, the GM could do the opposite and allow their theories to inform the results of the investigation. This technique should be used carefully, as the players might not like the idea that there was not an answer to begin with. However, sometimes an idea passed around among the Acolytes is simply too good to leave unused, and the GM might find it better to improvise a way to include it.
 
-370
-
 #### dealing With snags
 
 Sometimes investigation-focused adventures run into problems that hold matters up and prevent forward progress. Some of these can be avoided when planning the adventure. One such preventative measure to keep in mind is to avoid pinning the success of an investigation purely on the success of a test. Although clues and leads can be tied to the results of tests, the GM should make sure the players can receive any absolutely vital information without them, such as through an initial briefing. If the GM cannot find a way to provide such information, then the adventure should be restructured to avoid the possibility that the players become stuck due to poor luck with their dice. At other times, the problem arises during the session. Sometimes the players repeatedly miss the information inherent in an important clue, regardless of any subtle prompting, or they become fixated on a theory of events completely different from what was intended. If more careful guidance does not get matters moving again, it can be necessary to include more drastic measures. For example, a time-honoured tradition in investigative fiction is to resolve any such slumps through a sudden attack or ambush, during which the attackers can give away crucial information. Using this method or some variation on it can usually start the investigation up again in the intended direction, or redirect attention from any falsely-drawn leads. Alternatively, the GM can let the Acolytes act on incorrect assumptions until they realise their error, but this can lead to the wasting valuable time in a game session. It is possible to mitigate this by having the error lead to additional encounters of a different sort, where the path takes the warband into a beast’s lair, or the victim’s diary leads them to seek information from his close associates. This allows the players to feel vindicated and the GM to keep events consistent without compromising either goal.
-
-Chapter XI: the Game master
 
 <!-- page 372 -->
 
@@ -13559,8 +12525,6 @@ GMs using the detailed method should be careful to only award xp for meaningful 
 
 The GM can also offer xp to players for demonstrating excellent roleplaying during a session. The amount of these awards is up to the GM’s discretion, but should generally be between 100 and 500 xp, and should not exceed the amount earned over the course of the session where it occurred. The GM should be careful to only award these bonuses for particularly exceptional levels of performance, such as when a player risks his character’s death because “it’s what my character would do” or invents a distinctly evocative narrative for his character’s behaviour. For the sake of fairness, judgement should be handled per player rather than over the whole group, so that players who typically do more in-depth roleplaying should be held to a higher standard than their less outgoing comrades. Similarly, roleplaying awards should never be granted to a player whose actions caused the session to be less fun for others, no matter how appropriate it was for their character.
 
-371 Chapter XI: the Game master
-
 <!-- page 373 -->
 
 #### influenCe
@@ -13571,8 +12535,6 @@ While characters might gain in experience simply by the trials presented to them
 
 An increase in a character’s Fate threshold is perhaps the most significant reward the GM can grant. Even possessing a Fate threshold sets a character apart from the majority of the teeming st masses of humanity in the 41 Millennium. Increasing it represents a character’s stepping into a greater destiny that could change the countless lives. In game terms, each increase in Fate threshold not only grants a character increased versatility and power through Fate points, but also effectively grants him an additional life, or at least a respite from death, through the possibility of burning the increased threshold as described on page 293. Awarding Fate threshold should generally be reserved for the most momentous of deeds done in a campaign. It should never happen more than once every few adventures, and should generally acknowledge superlative achievements. Of course, if a GM is too reluctant to provide this sort of reward, it can cause the PCs to become much less effective, as well as more vulnerable to random death, as they burn away the points they have. It can be particularly appropriate to award Fate threshold to a character or to the PCs as a group if they took on a challenge knowing that it was likely to mortally challenge them (and therefore potentially required them to burn Fate threshold to survive).
 
-372
-
 #### equiPment and resourCes
 
 Some rewards can serve to increase a character’s power indirectly. The Game Master can also grant the PCs access to or possession of new weapons, gear, or other material resources as a reward. Such rewards make the most sense when a character has impressed an NPC patron or ally with access to such resources, although seeking these rewards out can sometimes serve as an adventure in its own right. Generally, resources provided as rewards should be different from those that the PCs can acquire using Influence. They could be rarer or of better make than the PCs could currently acquire, or possess histories and associations that make them status symbols. Items such as the sword wielded by a famous Lord Marshal of the Imperial Guard or a flamer blessed by an ancient Ecclesiarch makes the players care more about the reward than simply another blade or gun. The GM can take this opportunity to create unique pieces of equipment beyond those presented in Chapter V: Armoury, such as rare masterpieces, unusual patterns or marks of equipment, or even unheard of devices from the vaults of the Inquisition. The Acolytes can also gain material items from the corpses of their defeated foes. GMs should take care to limit such looting though, and step in where necessary if the Acolytes perhaps take more time stripping bodies than pursuing investigations or crushing heresies. Armour might be destroyed, weapons damaged, and devices rendered useless if the GM feels their possession would hamper the campaign plans. Certain items such as xenos relics or Chaos weapons should impose other penalties to an eager Acolyte who claims one as well, which might become the basis for new adventures. Of course, not all rewards of resources must take the form of gear. Servants or armsmen can be seconded to the PCs’ command, or the Acolytes might find themselves in possession of a fortified base of operations on a given world. Having a cunningly-concealed hideout or palatial spire as a home base can provide options that no equipment can offer. narrative reWards
@@ -13582,8 +12544,6 @@ Some rewards do not fit easily onto a character sheet. In addition to increased 
 #### information
 
 Knowledge is power, and Inquisitors understand this better than almost anyone. Within the course of an adventure, the success or failure of the Acolytes might hinge upon their ability to acquire information. Some information they find has value for its ability to solve the problems at hand, such as the location of a suspect’s hideout. Other information can provide a value entirely beyond such simple applications. The terrible secrets of powerful individuals, the True Names of Daemons, or secrets from the Dark Age of Technology can be more valuable than the entire estates of wealthy nobles. Allowing the PCs to track down or stumble across valuable secrets gives them access to a resource only limited by their ingenuity. A similar effect can be granted by providing them with access to the secret data-vaults and archives of prominent Inquisitors or powerful Imperial institutions.
-
-Chapter XI: the Game master
 
 <!-- page 374 -->
 
@@ -13601,8 +12561,6 @@ Sometimes, it can be appropriate to take away what was previously granted. Obvio
 
 Just as success can draw the attention of allies and the patronage of the powerful or influential, it is possible for a dramatic failure to sour alliances or mark a character as an undesirable element. In its most mild form, this is essentially removing a previous reward, when an ally no longer trusts the PCs with whatever aid he previously provided. More extreme examples can see the PCs hunted by those they have failed, as they seek to exact restitution out of the offenders’ flesh. The GM should be careful, though, about making powerful or vital authorities into enemies. If the PCs truly find themselves on the bad side of certain figures, evading the NPC’s wrath might take more of the game’s focus than executing their duties. In such cases, the GM should give the PCs an avenue with which to redeem themselves and restore their tarnished reputations; it is also rarely a bad idea to offer this opportunity to any NPC who has disappointed the Acolytes. Note that success can also create enemies as well, from jealous rivals to henchmen out for vengeance against those who killed their masters.
 
-373 Chapter XI: the Game master
-
 <!-- page 375 -->
 
 ## themes and CamPaigns
@@ -13619,15 +12577,11 @@ treaChery is everyWhere
 
 A mythic betrayal marked the birth of the Imperium and laid low its architect, and countless more have followed over the millennia. Treacherous acts litter its history, be they from individuals sincerely believing they were acting in the best interests of humanity or those brutally acting only for their own selfish benefit. Factional strife plagues all levels of the Imperium and its many agencies, each certain of its correctness and holding others as suspect. Inquisitors, the final defenders of Mankind, trust no one—especially not each other. Those GMs who wish to emphasise this theme can do so by playing up previous allegiances and also rivalries from the Acolytes’ backgrounds. A fiery arch-deacon of the Ecclesiarchy and a venerated Adeptus Mechanicus Tech- Priest, as a frequently
 
-374
-
 seen example, might constantly clash over religious matters with increasing tension whenever the warband deals with either organisation. NPCs might appeal to the Acolytes’ loyalty to those from their earlier lives, or an Acolyte might seek to gain control over an NPC through displaying devotion to their shared service. All these and more can not only develop strife within the warband, but also open up areas for betrayal and treachery as the Acolytes delve deeper into Imperial factions. A character might find his respected ex-commander is hiding a cabal of xenos-worshippers, or that his birth world is now concealing psykers from the Black Ships. Other unrelated NPCs might profess to loyalty, but actually serve as alien thralls, profane cultists, or simply agents of their own ruthless ambitions. These NPCs should be difficult to spot, with their malice perhaps indistinguishable on the surface from the petty rivalry and obstruction the Acolytes find enclosing them on all sides. By the same token, the Acolytes should be lucky enough to occasionally find an NPC who is worthy of their respect. Without other characters they can value, the Acolytes might find themselves questioning the worthiness of their task. Including characters of integrity amidst the sea of self-interest and treachery goes a long way to keeping the Acolytes on task, but the GM must take care not to undermine the more general themes of the campaign. After all, treachery is most reviled and devastating when it comes from an unexpected quarter. This theme works in plots focused around the Enemy Within, where the opponent works inside the Imperium and undermines it using its own tools. Such plots do not even need to focus on outright treason, but can revolve around internal rivalry or obstruction grown to an unmanageable scale.
 
 #### a light amidst infinite darkness
 
 The Imperium is bloated edifice, stretching over countless stars and worlds across the galaxy. It is also the desperately besieged bastion of a near-doomed species, assaulted on all sides by every manner of enemy imaginable. Even the strongest Imperial holdings are surrounded by countless light-years of Wilderness Space containing an unknowable number of threats and perils, while at the same time being undermined from within by treachery, corruption, and the shirking of duty. It is this hostile, uncaring galaxy against which the PCs pit themselves. Every Acolyte is a candle lit against this tide of darkness, every Inquisitor a burning brand pushing back the endless shadows. The PCs are the Imperium’s last, best line of defence against the final death of Mankind, but they can only do so much, and their fire can only burn for so long. GMs who wish to emphasise this theme should remember that the Imperium is always in dire straits, and that what would be an apocalypse for a lesser civilisation is simply another day under the grinding gears of galactic survival. For every crisis the PCs seek out and thwart, the GM should make them aware of several others that were barely staved offor that breached the Imperium’s crumbling defences. It is important to strike a balance between emphasising the desperate, doomed struggle of the Imperium’s defenders, and making the actions of the PCs feel meaningful. Their efforts might buy the Mankind nothing more than a single day of respite, but the PCs should still feel like avoiding the monstrous alternative was something worth fighting for.
-
-Chapter XI: the Game master
 
 <!-- page 376 -->
 
@@ -13637,15 +12591,11 @@ This theme works well with campaigns concerning the Enemy Without, such as infil
 
 The citizens of the Imperium are largely ignorant of anything that might resemble the truth of the galaxy. Their only instruction on such matters comes from their local preachers, shamans, and other leaders. If the general populace truly understood their precarious position in the galaxy, or the brutal necessities that are required to secure even that much for Mankind, the stability of the Imperium would collapse. However, this same ignorance that protects the Imperium makes it vulnerable. The safe falsehoods that comfort its citizens are easily supplanted with traitorous or heretical lies. Populations could be schooled that xenos are a mythical threat, leaving them ill-prepared for the reality of invasion. Such threats might draw the attention of Inquisitors, but once they are dealt with, the next foe becomes the civilians whose only crime was to bear witness to truths men are not ready to face. Death is a welcome comfort for many, their minds forever destroyed from the sight of a daemonic summoning, though an Inquisitor might obtain a new Acolyte from a soldier who managed to defeat such a foe. GMs who wish to emphasise this theme should strive to include consequences for all the Acolytes’ actions. This is not the same as punishing the Acolytes for making certain decisions, and it most definitely should not involve punishing the players for playing the game in a certain way. Instead, the GM should show that choices are not made in a vacuum. He should consider the alliances built and broken—and the methods used and avoided over the course of each adventure— and incorporate the effects of these choices into future sessions. The consequences the GM provides should follow logically from their causes and engage the players in the game, but they do not need to be the ones the Acolytes intended to bring about. Intentions do not defend the Imperium, for only resolve and action can win the day. This theme matches plots focused around the Enemy Beyond, as Daemons and Warpcraft represent the ultimate in deception. With the power of the Warp, even the stable laws of reality can cease to be true, and perception cannot be trusted. Daemons also find it an easy matter to ensnare and bewitch the ignorant, building a profane and blasphemous cult out of the most innocuous components and unwitting accomplices. The Acolytes must oppose such efforts armed only with the truth and their own will, and hope that both can withstand the terrible and unrelenting power of Chaos.
 
-375 Chapter XI: the Game master
-
 <!-- page 377 -->
 
 ### the inquisition
 
 To be an Inquisitor is both a terrible burden and a mighty privilege. To those outside its shadowy ranks, from common labourers to the governors of whole systems, an Inquisitor’s power is absolute and unquestionable. In theory, the mere presence of an Inquisitor or his chosen Acolytes commands immediate attention and obedience from all loyal citizens of the Imperium, and inspires terror and confusion amongst its foes. In practice, matters can be considerably more complicated. First and foremost is the question of subtlety. For an Inquisitor or his Acolytes to claim the privileges of their station, they must announce their presence and status to those they wish to influence. Their investigations often require a lighter step than this sort of proclamation allows. Whatever could be gained through the obedience of the local authorities must be weighed against that which is lost by operating openly. For this reason, many Acolytes might find it advantageous not to reveal their presence or allegiance. Even once an Inquisitor or Acolyte has revealed himself, the question of his relative power must be considered. Few arrive on a world with entire battlefleets and armies at their disposal, especially warbands of mere Acolytes. Acolytes must use the respect and authority of their Inquisitor, which has both less and more power than massive brute force. While Inquisitorial power is infinite and unquestionable, an Acolyte who acts irresponsibly or recklessly might find resources drying up and local authorities lacking in enthusiastic cooperation. He might also cause embarrassment to his Inquisitor, and find his own Influence lessened, as well as possible punishments from his master. While an Inquisitor has the power to burn a world, one who does this too often might find himself the target of other Inquisitors. Power is a tool, and those who use it improperly can find both themselves and it diminished, no matter their station. However, an Inquisitor or Acolyte cunning enough to bring the power of his office to bear successfully can find no better tool in all the Imperium. Those he calls upon are driven by fear and awe in equal measure, and he finds no gate barred to him. This sort of authority can be a nightmare for the GM if he does not impose subtle limits on such power. For example, a GM must always take the possibility of the Acolytes dragooning up a planet’s worth of aid into account when designing an adventure. Such approaches are rarely effective, except when facing equally blunt foes, and these cases are more suited to the Imperial Guard or Adeptus Astartes. Inquisitors and their Acolytes investigate and determine guilt; they might call on greater forces to defeat the foe unrevealed, but this is more the capstone to an adventure than the basis for one. Calling on such forces each time the Acolytes face a foe can result in desultory responses and lessened respect (and Influence). Matching enemies with appropriate force, or ideally using less force to cleverly defeat puissant enemies, is the mark of the truly powerful and a successful Inquisitorial warband.
-
-376
 
 #### using inquisitors
 
@@ -13654,8 +12604,6 @@ Chapter II: Character Creation reveals there is no “Inquisitor” character ro
 #### no Players as inquisitors
 
 Sometimes, no players wish to take on the role of an Inquisitor, or they may not be able to agree as to who should serve in the role. A new GM might also be uncomfortable with placing such unchecked power in the hands of the players. In such circumstances, the players can all create Acolytes serving an NPC Inquisitor. This approach gives the GM more direct control over how adventures are chosen, as the Acolytes can be sent to investigate or engage threats at the will of their master. Such warbands do not wield the same sort of power and authority as those that are led directly by an Inquisitor, and might not inspire the same fear and awe in NPCs. However, their limited authority should also allow them to keep a lower profile. Adventures for groups without an Inquisitor often focus on investigation or political manoeuvring, as they may lack the clout to go after their enemies directly.
-
-Chapter XI: the Game master
 
 <!-- page 378 -->
 
@@ -13676,8 +12624,6 @@ While the Inquisition is incredibly powerful, its reach is sorely limited by the
 Many different elements can be used to tie adventures together. Common links including recurring allies or enemies, or return visits to the sites of previous adventures. Effective use of such repeating elements relies on keeping them familiar, but also on having them change and grow in response to the Acolytes’ actions and the events of the campaign. When the PCs return to the site where they confronted a terrible threat to a hive city, the GM could include a monument to their battle, if not to them personally. They might have new allies from the NPCs who fought with them as well. This sort of detail adds both verisimilitude and a personal stake, making them very valuable tools. After all, few things motivate player investment in a campaign as much as a threat to a favourite character or location, making these excellent catalysts for adventures. It also allows the GM to introduce new areas for the location, or deepen the details; even the least of hab blocks has enough detail for several encounters, and a hive city could easily sustain multiple campaigns with the billions of possible heretics, conspiracies, and dire threats that populate its endless levels. It can also help to have less obvious links tie a campaign together. A single, shadowy menace can link the lesser villains of several adventures, such as a particular cult, a highly-placed traitor, or even a rival Inquisitor and his warband. A campaign could be devoted to unmasking a single such enemy, or protecting the Imperium from the fallout between two warring menaces. Shadowy figures need not always be enemies, either—a hidden patron can be an excellent source of adventures and information, even if never wholly trusted. Giving signs of a hidden link between adventures can be as subtle as a common architectural motif on the affected worlds, indicating a shared builder, or it can be somewhat plainer, such as similarly coded missives from an anonymous source. ending a CamPaign
 
 It can be tempting to continue a DARK HERESY campaign indefinitely. Such efforts are vulnerable, though, to slowly flagging interest or the demands of life outside the group. It is often better for the GM to plan an eventual ending point for a campaign, to tie things offand provide a feeling of closure. This ending can be planned from the start of the campaign and tied in with the events of the very first adventure, or it can arise from circumstances during later sessions. Even if the GM has no plans for an ending, he might wish to create some if it looks likely that the campaign might end for other reasons, such as a key player moving away. Creating the ending is a chance to make something truly grand and memorable. The warband’s final adventure should draw on their most important past missions and memories, and have them face consequences from their past actions. It should pit them against a past nemesis, or a new one created by a past failure. Acolytes are rarely granted a chance to retire, and so this ending can be a chance for a heroic death against unstoppable odds. It might climax with stunning victory, and the players all becoming Inquisitors themselves, certainly an epic ending and a perfect place for them to retire their existing characters and create new ones. Above all else, the ending of a campaign should be something the players are going to remember and relate in stories long after the campaign is done.
-
-377 Chapter XI: the Game master
 
 <!-- page 379 -->
 
@@ -13708,8 +12654,6 @@ The warband’s Subtlety is tracked along this bar for visual reference.
 Player name CharaCter name home World baCkground role elite advanCes notes
 
 Warband notes:
-
-378
 
 ### eXamPle game master sheet
 
@@ -13813,8 +12757,6 @@ d at www.FantasyFlightGames.com Permission granted to photocopy for personal use
 
 In these spaces, the GM can record any information about the current sessions, warband activities, how the Inquisitor is viewing the warband’s progress, or anything else that can help run the game.
 
-Chapter XI: the Game master
-
 <!-- page 380 -->
 
 n the course of a DARK HERESY game, the Acolytes are sure to encounter a wide variety of Non-Player Characters (NPCs), from lowly hab-scum to powerful planetary rulers. NPCs can also range from inhuman xenos bent on eradicating mankind to unholy Daemons hungering for mortal souls. The responsibility for portraying these multitudes falls to the Game st Master. Breathing life into the various NPCs that populate the 41 Millennium can be a difficult task, but also quite satisfying. The NPCs presented in this chapter include full game profiles as well as background information, to give the Game Master an idea of how he can include them in his own adventures and campaigns. Game Masters should of course also feel free to adapt these for their own unique settings, or use them as the basis for fresh creations. While many of the abilities and gear NPCs possess are primarily relevant during combat, many of these characters can and should be encountered on friendly, or at least non-hostile, terms. In particular, the NPCs detailed in the Imperial Servants and Citizens section can be potential informants, allies, or rivals for the Acolytes, or simply bystanders and incidental characters there to help immerse the players in the world of DARK HERESY. Of course, as all Acolytes soon learn, no one can be trusted, and each scribe or furnace worker is a potential traitor and foe.
@@ -13848,8 +12790,6 @@ NPCs in DARK HERESY are divided into three broad types. An NPC’s type is speci
 #### trooP
 
 Troops are the lowly characters and minor combatants encountered throughout a campaign. Alone, they are unlikely to be a large threat to the PCs and are usually simple pawns in a larger, more sinister plan. Troops operate under the following special rules:
-
-380
 
 • Unimportant: Troops cannot benefit from Righteous Fury in their attacks. If the GM and players also so desire, all hits against them can strike the Body location to speed game play. • Spectacular Demise: Troop characters are instantly killed or incapacitated upon receiving any Critical damage.
 
@@ -13894,8 +12834,6 @@ C
 D
 
 E
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 382 -->
 
@@ -14037,10 +12975,6 @@ Skills: Athletics (S) +20, S urvival (Per) +10 Talents: Crushing Blow, Ir on Jaw
 
 8
 
-9
-
-10
-
 <!-- page 383 -->
 
 ### Creative Wound interPretation
@@ -14058,8 +12992,6 @@ Just as a Player Character’s spent experience reflects his growth and power, a
 #### threat threshold
 
 The threat threshold is a number that offers a guideline for the maximum number and strength of NPCs that should be included in an encounter. To determine the threat threshold for an encounter, use the encounter level on Table 12–1: Threat Threshold above to determine the multiplier (ranging from 4 to 35) to use with the total number of PCs in the warband. The result is the threat threshold value, which should be modified as needed should the Acolytes have NPC allies aiding them or other factors working for or against them.
-
-382
 
 ### Table 12–1: Threat Threshold
 
@@ -14105,8 +13037,6 @@ Creating entertaining, balanced encounters goes far beyond simply choosing NPCs 
 
 The level of an encounter gives a good abstraction of its power level, but what NPCs are chosen (and in what quantities) is what truly determines an encounter’s potency. Additionally, the adversaries chosen can have a large effect on how long it takes the encounter to resolve. The following are several elements GMs should keep in mind when choosing NPCs for an encounter:
 
-Chapter XII: NpCs aNd adversarIes
-
 <!-- page 384 -->
 
 • Variety: Encounters should have a mix of the different NPC types of NPCs. An encounter with all Troops can result in a short and unsatisfying fight, while an encounter with only Elites and Masters can be incredibly challenging for the PCs, and tedious for the GM to track. A typical encounter should have roughly 1-3 Elites and Masters, with the rest of the threat threshold being filled in with Troops. • Appropriate Adversaries: When choosing NPCs for an encounter, the GM should try to use NPCs appropriate for the PCs’ current rank. Pitting a high-threat Master against a low-ranking group or many low-threat Troops against a highranking group can result in frustrating encounters for both the PCs and GM, with neither enjoying the game. • Changing Pace: When creating an encounter, the GM should consider the encounters the warband has already faced, as well as the encounters they will face in the future. Each encounter should be composed a bit differently to change the pace of the adventures and keep the PCs on their toes.
@@ -14129,8 +13059,6 @@ Most characters can only take so much punishment before they are too injured or 
 
 The guidelines for pacing given above are very rough estimates, and can vary greatly from group to group. A GM can also measure how much more punishment his group can take in a day by observing the PCs’ overall health. Damage and levels of Fatigue are good indicators of how much more the PCs can handle before they collapse. If multiple Acolytes are suffering from unhealed injuries or Critical damage effects, for example, the group should not be pitted against any further truly threatening adversaries; certain planned encounters might need also to be weakened or skipped. Conversely, if the warband survives unscathed and unharmed after multiple combats, upcoming encounters might need to be strengthened to provide more of a challenge.
 
-383 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 385 -->
 
 ## hive desoleum
@@ -14152,8 +13080,6 @@ he Askellon Sector is home to billions upon billions of souls. Each Imperial cit
 #### the laW of desoleum
 
 In a hive of billions, the rule of law is of paramount importance. It is law and order that separate the industrious Main Hive from the savage Gorges. Justice must be harsh and unforgiving, for to be otherwise invites the innumerable masses to forsake their oaths, and thereby condemn the hive to death. Numerous laws define various degrees of oath violation and provide guidance on punishment, but the final decision is left to the oath-keeper in many cases. Common citizens have no recourse should their oathholder believe them guilty of a crime against him, hence many accused flee to the anarchic Underhive, despite their innocence.
-
-384
 
 #### adePtus arbites arbitrator
 
@@ -14228,8 +13154,6 @@ Skills: Athletics (S), Awareness (Per) +10, Common Lore (Underworld) (Int) +20, 
 #### desoleum bounty hunter
 
 In Hive Desoleum, bounty hunters do not hunt men—for a man is inconsequential and easily replaced. Rather, they hunt oaths. Fundamentally, the commission of a crime is a violation of a citizen’s oath to hive and master. Should a citizen compound his offence by fleeing justice, he takes with him his yet-unfulfilled oath. It is the job of oath hunters to track and return them to complete their service— possibly as a servitor. Though the practice is highly frowned upon, some oath hunters take the oath-cogs of their most notable hunts as trophies, creating a bureaucratic nightmare for oatherseers.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 386 -->
 
@@ -14349,8 +13273,6 @@ pen 0 Clip 18 rld 1 full WT 1.5 Kg avl AV speCial: —
 
 Skills: Awareness (Per) +20, Common Lore (Underworld) (Int), Inquiry (Fel), Navigate (Int), Scrutiny (Per) +10, Tech-Use (Int) Talents: Disarm, Iron Jaw, Keen Intuition, Takedown Gear: Sanctionary armoured uniform, manacles, micro-bead, respirator, detachable oath-cog (can be used as a truncheon) Dispassionate: All skill tests made to socially interact with the Sanctionary suffer a –20 penalty.
 
-385 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 387 -->
 
 #### the laWless of desoleum
@@ -14419,8 +13341,6 @@ pen 5 Clip — rld — WT 3 Kg avl Vr
 
 #### speCial: BalanceD, poWer FielD
 
-386
-
 Skills: Charm (Fel) +10, Command (Fel) +10, Commerce (Int), Common Lore (Underworld) (Int) +20, Deceive (Fel) +20, Intimidate (S) +10, Scrutiny (Per) +20, Sleight of Hand (Ag) Talents: Halo of Command, Peer (Criminal Cartels), Precision Killer (Ballistic Skill), Resistance (Psychic Powers), Strong Minded Gear: Mesh armour, stylish and expensive clothing Battlefield Coordination: Once per round, as a Half Action, the character may make an Ordinary (+10) Command test to coordinate the efforts of his allies around him. If the he succeeds, a number of allies up to his Intelligence bonus in line of sight and earshot of the character can immediately make an out-of-turn Half Move action.
 
 #### desoleum bondless dealer
@@ -14478,8 +13398,6 @@ rng 30m roF s/2/– dMg 1d10+2 (E)
 pen 0 Clip 18 rld hAlf WT 1.5 Kg avl cm. speCial: reliaBle
 
 Skills: Commerce (Int) +20, Common Lore (Underworld) (Int) +10, Deceive (Fel), Sleight of Hand (Ag), Tech-Use (Int) Talents: Face in a Crowd, Jaded Gear: Light flak armour under subtle clothing, assorted legal and somewhat illegal merchandise, several false oath-cogs Shady Deals: A dealer can use his illicit connections to acquire hard-to-find items for PCs. If a PC uses this, he gains a +10 bonus to his next Requisition test. If the test fails, however, the warband’s Subtlety value decreases by 2d10.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 388 -->
 
@@ -14594,8 +13512,6 @@ halF 3 Full 6 Charge 9 run 18 ThreaT 7 Class mElEE c h A I n A x e
 pen 2 Clip — rld — WT 13 Kg avl sc speCial: tearing
 
 Skills: Athletics (S) +10, Intimidate (S) +10 Talents: Crushing Blow Gear: Flak vest Shove: When the heavy successfully inflicts damage with a melee attack, he can choose to shove his target away in addition to dealing damage. If he does so, the target suffers damage as normal and is moved directly away from the attacking heavy a number of metres equal to half the damage inflicted (after reduction for Armour and Toughness).
-
-387 Chapter XII: NpCs aNd adversarIes
 
 <!-- page 389 -->
 
@@ -14715,8 +13631,6 @@ rng 30m roF s/2/– dMg 1d10+2 (E)
 
 pen 0 Clip 18 rld hAlf WT 1.5 Kg avl cm. speCial: reliaBle
 
-388
-
 Skills: Charm (Fel) +10, Commerce (Int), Common Lore (Underworld) (Int), Deceive (Fel) +10, Sleight of Hand (Ag), Tech-Use (Int) Talents: Constant Vigilance (Per), Face in the Crowd Gear: Robes, chrono, concealed holster, several false oath-cogs Smooth Talker: Once per conversation, the oiler can re-roll one Charm or Deceive test.
 
 #### the faithful of desoleum
@@ -14780,8 +13694,6 @@ sB rng — roF — dMg 1d10+3 (i)
 pen 0 Clip — rld — WT 3 Kg avl plEnT. speCial: BalanceD, primitive (7)
 
 Skills: Awareness (Per), Navigate (Int) +10, Survival (Per) Gear: Well-worn robes, assorted religious trinkets
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 390 -->
 
@@ -14903,8 +13815,6 @@ speCial: Blast (2), Flame
 
 Skills: Athletics (S), Intimidate (S) +10 Talents: Hatred (Everyone), Iron Jaw Gear: Leather scrap armour, converted oath-cog Zealous Speed: The Burdener counts his Agility bonus as 2 higher for the purpose of determining movement distance when performing the Charge action (included in his Movement above).
 
-389 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 391 -->
 
 #### temPle revelationist
@@ -14963,8 +13873,6 @@ pen 2 Clip 6 rld 2 full WT 6 Kg avl sc speCial: Flame, spray
 
 Skills: Charm (Fel) +20, Dodge (Ag), Linguistics (High Gothic) (Int) +10, Scholastic Lore (Ecclesiarchy, Imperial Creed) (Int) +20 Talents: Hatred (Heretics), Peer (Ecclesiarchy), Unshakeable Faith Gear: Partial flack armour, respirator, sacred incense, several large holy books, battered oath-cog Divine Protection: When the Revelationist performs an attack with a weapon with the Spray quality, the attack only strikes foes inside the affected area. All of his allies are unaffected.
 
-390
-
 #### PreaCher
 
 On a million worlds, the preachers of the Adeptus Ministorum speak the Emperor’s word. As with most local dioceses, the Imperial Creed is adapted to local customs. The hive’s many preachers exhort in fiery sermons that life is service, and faith is the repayment of the debt that all Mankind owes to the Emperor for His gifts and sacrifice. Just as all are oath-bound to their superiors, so all Mankind is oath-bound to the Master of Mankind, and this oath can only be fulfilled through a lifetime of dutiful service.
@@ -15020,8 +13928,6 @@ halF 3 Full 6 Charge 9 run 18 ThreaT 6 Class mElEE c h A I n S W o r D
 pen 2 Clip — rld — WT 6 Kg avl AVg speCial: BalanceD, tearing
 
 Skills: Charm (Fel) +10, Command (Fel), Intimidate (S), Linguistics (High Gothic) (Int) +10, Scholastic Lore (Ecclesiarchy, Imperial Creed) (Int) +20 Talents: Halo of Command, Jaded, Resistance (Psychic Powers), Strong Minded Gear: Decorated flack robes, religious icons , ornate oath-cog Holy Oration: Once per encounter, as a Full Action, a preacher may make an Ordinary (+10) Command test to inspire his allies. If he succeeds, a number of allies in line of sight and earshot of the character (up to the character’s Fellowship bonus) immediately gain one temporary Fate point. These points last until the end of the current encounter, and can be spent in the same way as a normal Fate point (see page 293). Characters who normally cannot have Fate points—and those who already have Fate points equal to their thresholds—cannot gain Fate points as a result of this action.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 392 -->
 
@@ -15085,8 +13991,6 @@ pen 0 Clip — rld — WT 3 Kg avl pl speCial: BalanceD, primitive (7)
 
 Skills: Awareness (Per), Linguistics (High Gothic) (Int), Logic (Int), Psyniscience (Per) +10 Talents: Peer (Adeptus Astra Telepathica), Resistance (Psychic Powers), Warp Sense Traits: Psyker (PR 3), Soul-Bound, Unnatural Senses (50) Psychic Powers: Erasure, Psychic Shriek, Telepathic Link Gear: Psy focus, robes
 
-391 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 393 -->
 
 #### CitiZen
@@ -15149,8 +14053,6 @@ Skills: Any one skill Gear: Civilian garb, oath-cog
 
 A rare few citizens operate outside of the oath-bond system, whether from release from service—an almost unheard of occurrence—or fleeing the life of servitude. Many of these escape downhive, but others remain in plain sight, serving as performancers. These acrobats, musicians, and dancers disguise themselves with elaborate facepaint and outlandish clothing. Those who gain patronage live pampered lives uphive or even in the Apex. Others eke out a living through street theatrics across the hive, subsisting on meagre offerings of food or scrip. Once in a great span there are sponsored entertainments that draw performancers from all over the hive. These events run the gamut from Temple passion plays to raucous carnivals and pit-fights. Many skirt the bounds of heresy, such as carnivals that hide mutant performers behind costumed disguises, or secretive pit-fights that features xenos beasts for the delight of select patrons.
 
-392
-
 GilDeD perforManCer (Troop) 9
 
 — h 3
@@ -15202,8 +14104,6 @@ rng 30m roF s/2/– dMg 1d10+2 (E)
 pen 0 Clip 18 rld hAlf WT 1.5 Kg avl cm speCial: reliaBle
 
 Skills: Acrobatics (Ag), Athletics (S), Charm (Fel) +10, Trade (Performancer) (Int) +30 Talents: Catfall, Leap Up Gear: Colourful outfit, 1 dose of obscura, multiple oath-cogs Entertaining: A performancer can re-roll a Charm test.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 394 -->
 
@@ -15327,8 +14227,6 @@ speCial: primitive (7)
 
 Skills: Athletics (S) +10, Tech-Use (Int), Trade (Manufactor) (Int) Talents: Resistance (Heat) Gear: Manufactorum coverall, goggles, respirator, sturdy oath-cog
 
-393 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 395 -->
 
 #### rating
@@ -15386,8 +14284,6 @@ rng 30m roF s/–/6 dMg 1d10+2 (i)
 pen 0 Clip 18 rld 1 full WT 1.5 Kg avl AV speCial: —
 
 Skills: Awareness (Per), Tech-Use (Int), Trade (Any One) +10 Gear: Crew uniform
-
-394
 
 #### dreg
 
@@ -15448,8 +14344,6 @@ Skills: Survival (Per) +10 Gear: Rags, 1d5 human teeth, lice, one pack of cheap 
 #### desoleum involute Cadre trooPer
 
 The Desoleum Involute Cadres see to the world’s defence. They are well-armed and equipped, thanks to the manufacturing capacities of the hives. As the capitol, Hive Desoleum has numerous Cadre battalions stationed in and around the massive structure. The Involute Cadres also garrison Desoleum’s orbital defence systems, including a number of auspex monitors and light warships. For the fortunate, an oath of service in the Involute Cadres is fulfilled when the bondsman falls in battle; otherwise, a family member is conscripted to take the dead soldier’s place.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 396 -->
 
@@ -15579,8 +14473,6 @@ pen 2 Clip — rld — WT 6 Kg avl AV
 
 Skills: Athletics (S), Command (Fel) +20, Navigate (Surface) (Int), Parry (WS) +10 Talents: Counter Attack, Halo of Command Gear: Impressive flak armour uniform, medals, micro-bead, smoking pipe, oath cog Dig In: As a Half Action, the Cadre Officer may make an Ordinary (+10) Command test to instruct his allies to take cover. If he succeeds, a number of allies in line of sight and earshot of the character (up to his Intelligence bonus) increase the armour granted to them by their current cover by 2. This bonus lasts until those characters leave their current cover, and does not stack with multiple uses.
 
-395 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 397 -->
 
 #### teCh-Priest
@@ -15650,8 +14542,6 @@ Skills: Awareness (Per), Common Lore (Adeptus Mechanicus) (Int) +10, Logic (Int)
 #### servitor drone
 
 Ubiquitous throughout the Imperium, servitors are lobotomised cyborgs or vat-grown beings programmed to fulfil a variety of functions. The most common are monotasked drones, slaved to perform simple tasks ranging from operating a noble’s autocarriage to scribing judicial proceedings. Some are so specialised that they are permanently hardwired in place, as in the case of lift-operators and pilot servitors.
-
-396
 
 serViTor Drone (Troop) 10
 
@@ -15772,8 +14662,6 @@ I M P l A n t e D c h A I n A x e Class mElEE
 pen 2 Clip — rld — WT 13 Kg avl sc
 
 #### speCial: tearing
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 398 -->
 
@@ -15907,8 +14795,6 @@ pen 4 Clip 8 rld 1 full WT 3.5 Kg avl Vr speCial: tearing
 
 Skills: Awareness (Per), Charm (Fel) +10, Commerce (Int), Linguistics (High Gothic) (Int), Logic (Int), Medicae (Int) Talents: Peer (Imperial Nobility), Disarm Gear: Ornate mesh vest, ornate oath-cog, stylish and expensive clothing and jewellery Do You Know Who I Am?: The Apex noble can, as a Full Action, make an Ordinary (+10) Charm test. If he succeeds on the test, a number of characters in line of sight and earshot (up to the noble’s Fellowship bonus in metres) suffer one level of temporary Fatigue from his overpowering presence. This lasts for a number of rounds equal to the noble’s Fellowship bonus and does not stack with multiple uses. When used in narrative time, this action can be taken as part of conversation.
 
-397 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 399 -->
 
 #### aPeX PrinCe
@@ -15979,8 +14865,6 @@ Skills: Awareness (Per), Charm (Fel) +20, Command (Fel), Common Lore (Askellon S
 
 Many nobles, especially the youngest offspring, have nigh-limitless resources, yet no responsibility. These dissolute nobles indulge in every vice Desoleum offers. If their fortunes turn sour, the worst find it simple to cross the line from the merely illegal to the forbidden and damning.
 
-398
-
 DissoluTe noBle (eliTe) 16
 
 — h 3
@@ -16044,8 +14928,6 @@ Skills: Acrobatics (Ag), Deceive (Fel) +20, Parry (WS), Sleight of Hand (Ag) +10
 #### Consortium merChant magnate
 
 The merchant magnates of the Consortium wield power comparable to, or in excess of, many Apex lords. In the case of some of the most established Consortium members, their own scions are all but indistinguishable from their counterparts in the Apex. A ruthless and cutthroat atmosphere exists amongst upper echelons of the Consortium, for each magnate knows that his position is only secure so long as his interests remain profitable.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 400 -->
 
@@ -16171,8 +15053,6 @@ Skills: Charm (Fel) +30, Commerce (Int) +20, Command (Fel) +20, Forbidden Lore (
 
 Rogue Trader Hesiah Luftius is a frequent visitor to Hive Desoleum. In expectation of a visitation by th e Lady-Captain, speculation becomes a popular pastime among st the nobility, primarily as to the wondrous artefacts that are a hallmark of Luftius’ return. She maintains a number of holdi ngs in the Apex, and business arrangements with many Consor tium members. Luftius additionally has a number of allies am ongst the Apex nobility, and is no stranger to Lady Desoleum’ s court. Nor is she out of place, for Hesiah Luftius makes eve ry effort in her appearance, always presenting a noble and well -coiffed bearing. Despite the time she spends exploring Wildernes s Space beyond the bounds of the sector, she never fails to d isplay the most incredible and impressive styles on her return. Desoleum is one of the most productive manufacturing worlds in the sector, yet some question that th is is enough to draw such attention from a Rogue Trader. Th ough most are content to point to Desoleum’s age and the L uftius Dynasty’s ancient holdings on the world, some senior Arbitrators and Inquisitors suspect a darker motive, perhaps co nnected to the ancient xenos ruins to be found in the planet’s d esolate wastes.
 
-399
-
 <!-- page 401 -->
 
 ### flora and fauna of askellon
@@ -16190,8 +15070,6 @@ A variety of native animals, indigenes, and beasts can be found across the secto
 #### CorPse-CraWler
 
 Corpse-crawlers are large, worm-like parasites found mainly on the cemetery world of Thaur. They make their way into dead bodies, wrapping their grotesque forms throughout the corpse’s innards and around its spine. Crawlers are able to motivate the invaded body using bio-electric jolts, animating it like a horrid, decaying puppet. For unknown reasons, they seem to prefer the corpses of sentient beings. Instinct drives them to gather and use the host bodies to dig a large pit in the soil, wearing hands down to the bone in the process. Once finished, the creatures then direct their hosts inside, where the crawlers release a caustic acid that putrefies the corpses in minutes. The creatures gestate in this rotten swamp of liquefied flesh and floating bones, growing fat and bloated. Finally, the worms burst, each releasing dozens of spawn to grow until ready to seek their own host corpses, leaving behind nothing but a pile of sticky bones. When a corpse-crawler is obstructed in its instinctual mission, it fights back using its host body, with strange, jerking motions. If threatened, it can also spray its acid, usually from the host’s mouth, to inflict terrible damage. If deprived of corpses, the creatures wrap themselves around skeletons and hibernate until disturbed or they sense decaying flesh. If they cannot find corpses to inhabit, the desperate creatures attack the living, favouring the sick and decrepit, and attacking with lamprey-like mouths filled with dozens of sharp, jagged teeth.
-
-400
 
 Corpse Crawler (Troop) 8
 
@@ -16258,8 +15136,6 @@ Skills: Dodge (Ag) +10 Talents: Resistance (Poison) Traits: Blind, Burrower (3),
 #### groX
 
 Grox are found across the Imperium, raised for food and leather. In addition to being quite palatable, they are able to derive nutrients from nearly anything, and can even live for weeks on nothing save rocks and soil. Consequently, grox are raised on many agri-worlds as a major food source, and are a prized part of many Desoleum meals. They would perhaps be the perfect Imperial beast, were it not for their overly aggressive nature. To overcome this problem, many in Askellon are lobotomised, or kept subdued with chems or shock-units wired directly to their primitive brains. On the agri-world of Hannover, breeding grox are easily identifiable by the control mechanisms bolted to their skulls. Despite these precautions, and their natural mental slowness, herding is still a dangerous occupation. An enraged grox is easily able to toss a man high into the air, or quickly trample him to death. When encountered outside of their enclosures or in the wild, they are best approached with extreme caution. Thanks to their preponderance, “grox” has become a byword for both stupidity and strength across the galaxy.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 402 -->
 
@@ -16385,8 +15261,6 @@ pen 0 Clip — rld — WT — avl —
 
 Skills: Dodge (Ag), Survival (Per) +10 Talents: Assassin Strike, Hard Target, Step Aside Traits: Blind, Deadly Natural Weapons, Flyer (10), Size (3), Unnatural Agility (1), Unnatural Senses (150) Void Predator: Skargauls are immune to the effects of vacuum and can, for all practical purposes, survive indefinitely without oxygen.
 
-401 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 403 -->
 
 #### smelt-rats
@@ -16444,8 +15318,6 @@ sB rng — roF — dMg 1d10+2 (i)
 pen 0 Clip — rld — WT — avl — speCial: tearing
 
 Talents: Resistance (Poison) Traits: Amorphous, Dark-sight, Deadly Natural Weapons, Size (2 as swarm, 1 as single rat), Unnatural Senses (20) Merge: If the smelt-rat swarm is in contact with two other smelt-rat swarms, it can, as a Full Action, merge with them to form a single smelt-rat king. All three swarms are destroyed, and in their place, the king operates on this swarm’s Initiative. Swarm: The smelt-rat swarm reduces damage taken from weapons without either the Blast or Spray qualities by 2.
-
-402
 
 #### smelt-rat king
 
@@ -16505,8 +15377,6 @@ pen 0 Clip — rld — WT — avl — speCial: concussive (0)
 
 Skills: Awareness (Per), Survival (Per) Talents: Crushing Blow, Luminen Charge, Resistance (Poison) Traits: Dark-sight, Deadly Natural Weapons, Multiple Arms (4), Size (4), Unnatural Senses (20), Unnatural Strength (2) Split: As a Full-Action, a smelt-rat king can split into multiple smelt-rat swarms. The king is destroyed, and in its place, three smaller smelt-rat swarms are created. For each full 10 points of damage the smelt-rat king is suffering from, one less swarm is created, to a minimum of 1. The new swarms operate on this king’s Initiative. Tech-Eater: Smelt-rat kings and all smelt-rat swarms within 5m add +3 to all damage inflicted against vehicles, creatures with the Machine trait, or when they inflict a strike on a Hit Location that houses a cybernetic system.
 
-Chapter XII: NpCs aNd adversarIes
-
 <!-- page 404 -->
 
 #### Plantlife
@@ -16520,8 +15390,6 @@ Found primarily on the agri-world of Kalto, this vine takes its name from its ha
 #### mind-mould
 
 Of the many hazards on the frontier world of Temperance, few are as insidious as the strain of parasitic fungus simply known as mind-mould. Aside from some minor respiratory irritation, the first sign of infection after inhaling its spores is a terrible rash, which presages the appearance of tuber-like growths that slowly and painfully tear their way through the skin. The fungus enters the brain, and the infected individual begins to exhibit increasingly erratic behaviour, before his body shuts down. Soon, the mindmould completes its life cycle, when a build-up of gasses causes the victim’s head to burst, scattering new spores everywhere. Psykers seem especially susceptible, and the fungus attacks them more rapidly, disrupting use of their powers with more horrible results should they perish. When a psyker’s brain explodes, it also disperses the mould’s Warp-presence, somehow infecting other psykers far out of range of the physical spores. A character exposed to mind-mould spores must make an Ordinary (+10) Toughness test to withstand infection. Over the next day, an infected character develops a painful rash. After a further 2d10 hours, fungal growths begin to emerge agonisingly from the character’s skin. From this point, the character must make a Toughness test every hour, with a cumulative –10 penalty on each attempt. If he succeeds on any of the tests with three or more degrees of success, he has fought offthe fungus and fully recovers. Those with the Medicae skill can assist, as per page 25. Whenever an infected character fails this test, he suffers 10 points of Toughness damage and 5 points of Intelligence damage, and must roll on Table 5–3: Hallucinogenic Effects on page 146. He continues to test as above every 1d5 hours, but once his Toughness reaches 0, his head detonates, killing him instantly. This scatters a spore cloud over a 5 metre radius. Psykers suffer a –20 penalty to the initial Toughness test to withstand infection. When using psychic powers, an infected psyker must always Push to 2 above his base psy rating. Psykers who perish from mind-mould infection not only emit a spore cloud, but also generates a psychic eruption. Each psyker within a number of kilometres equal to 1d10 times the dead psyker’s Willpower bonus must also pass an Ordinary (+10) Willpower test to avoid infection.
-
-403 Chapter XII: NpCs aNd adversarIes
 
 <!-- page 405 -->
 
@@ -16537,8 +15405,6 @@ fall the threats to humanity’s survival, none are so insidious as the enemy wi
 
 Like a cancer worming its way throughout an unsuspecting body, the Callers of Sorrow spread their corruption unseen amongst the hive populace. They have numerous aid houses under a variety of covers, where they offer assistance to the sick and injured lacking access to medicae support. They also comfort those crushed with despair, carefully hiding the cult’s true nature from all those seeking help. The cult’s flesh savants can tend to the pain of the sick and dying with supernatural efficacy, and can even extend life—for the right price, paid in much more than mere hive-scrip or oath-extensions.
 
-404
-
 Hive Desoleum is sometimes likened to a living thing, a great creature of metal. To the Callers of Sorrow, the hive is all but dead, and their purpose is to hasten its inevitable collapse. They look to the Underhive’s decrepitude as Desoleum’s ultimate fate, and see any attempts to forestall this as futile and foolish. With morose glee, they seek to accelerate the hive’s fall. When first inducted, members are educated on these elements, and they often view it as an act of rebellion against their cruel masters. As they are inducted deeper into the cult’s beliefs, they learn that the decay is not symbolic, but literal, as the higher echelons seek to harness the power of the Warp to bring about their goals. The Callers of Sorrows are organised in a cell structure, each functioning as a complete cult in its own right, each subservient to a charismatic and powerful Preceptor. Only the higher-ranked members even realise there are levels beyond the bounds of their sect. Each cell, known as a Strain within the cult, centres its activities and rites on a different aspect of decay or disease. When a Strain takes action against the hive, it does so in a way that corresponds to its speciality, viewing the hive as a living creature supported by numerous organ systems. A Strain that focuses on diseases of the respiratory system, for instance, might plot to damage the hive’s air-cyclers, or use them to dispense an airborne pathogen. As if in imitation of disease itself, most Strains are content to bide their time before making a move, festering unseen as they lay careful plans, taking pains not to reveal themselves until it is too late for the hive to halt its infection. Sanctionaries and Arbites are often caught unprepared, as when nearly a decade ago the Leech Children slowly introduced a deadly affliction into a major water distillery. The total death count from this pollution of the hive’s lifeblood is unknown, but still rising. To date, five districts have been placed under quarantine.
 
 #### the Profane and heretiCal
@@ -16548,8 +15414,6 @@ These humans have forsaken the Emperor’s Light in the worship of the Pestilent
 #### PreCePtor
 
 It takes a strong personality to lead a cult, along with the capability to twist minds against all that a good citizen of the Imperium believes. The leaders of the Callers of Sorrow are no exception. Preceptors, as they call themselves, often present an aura of morose amusement, rather than the fiery bombast other cult leaders utilise. They allege absurdity in the oath-system, providing an exit for disillusioned hivers unhappy with their lot. Some Preceptors are drawn to the worship of Chaos primarily as a way to further their personal power and influence, while others are fanatically devoted to the tenets of the Callers of Sorrow. All are charismatic and strong-willed, and extremely dangerous foes.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 406 -->
 
@@ -16661,8 +15525,6 @@ halF 3 Full 6 Charge 9 run 18 ThreaT 30 f o r c e S W o r D Class mElEE
 
 Skills: Awareness (Per) +10, Command (Fel) +10, Parry (WS), Forbidden Lore (Daemonology) (Int) +20, Psyniscience (Per) +10 Talents: Bastion of Iron Will, Resistance (Disease, Psychic Powers), Strong Minded, Warp Sense Traits: Psyker (PR 3), Touched by the Fates (1), Unnatural Toughness (2) Psychic Powers: Endurance, Enfeeble, Life Leech, Nurgle’s Rot (see sidebar on page 406) Gear: Flak robes, tomes and scrolls of arcane lore
 
-405 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 407 -->
 
 #### Contagion demagogue
@@ -16731,8 +15593,6 @@ pen 2 Clip — rld — WT 6 Kg avl AV
 
 Skills: Charm (Fel) +10, Command (Fel) +10, Deceive (Fel) +10, Intimidate (S) +10 Talents: Hatred (Everything), Adamantium Faith Traits: Unnatural Fellowship (2) Gear: Cult robes, and religious or blasphemous icons Unholy Oration: As a Half Action, the demagogue may make an Ordinary (+10) Command test to sap the will of those who oppose him. If he succeeds at this test, a number of targets (up to his Fellowship bonus) that are in line of sight and earshot suffer 1 level of Fatigue. Note that a character can only be affected by this action once during an encounter; multiple uses do not stack on the same target.
 
-406
-
 #### strain initiate
 
 New recruits to the Callers are found everywhere in the hive, from sickly dregs in the Gorges to ailing Apex nobles fearing the emptiness of their lives. Regardless of their birth or previous deeds, each has forfeited his soul by turning to the power of Chaos. Most are able to continue in their old lives and occupations as they rise in the cult, their appearance as yet unblemished by Chaos. Many accept or self-inflict ritual wounds and brands, allowing them to fester until few can avoid noticing the stench and filth.
@@ -16792,8 +15652,6 @@ Skills: Medicae (Int) +10 Gear: Dirty robes
 ### nurgle's rot
 
 The psyker focuses his mind on the generosity of Grandfather Nurgle, drawing forth from the Warp a great gift of disease to share with those around him. A noxious and unnatural slime splashes across all those nearby, infecting them with the galaxy’s most perfect disease. Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 2 metres x Psy Rating Sustained: No Subtype: Attack Effect: Each character within range (excluding Daemons of Nurgle and those sufficiently devoted to the Plague God) must make a Toughness test. Each target that fails the test immediately suffers 2 x PR Strength damage and 2 x PR Toughness damage. If this results in a character’s death, the character is reborn after 2d5 rounds as a loathsome Plaguebearer (see page 415).
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 408 -->
 
@@ -16917,8 +15775,6 @@ Skills: Acrobatics (Ag) +10, Intimidate (S) +20 Talents: Devastating Assault Tra
 
 For those afflicted by mutation, hope is a luxury long since cast aside. It is a constant problem in Hive Desoleum, often the result of toxic manufacturing by-products and ancient radiation hazards in the deep hive. Hivers are taught from birth to hate and shun the mutant, a common decree from the pulpit. They know that mutation is an outward sign of an evil nature, a punishment and mark of sin. Indeed, the touch of Chaos and exposure to the Warp cause mutation at least as surely as any toxic hazards. No matter the source, a hiver with a minor mutation might attempt to hide it and go about his life, but always knows even his family would turn on him should they discover the truth. Mutants are common in the Gorges, where dangerous environmental pollutants combine to result in horrifically unstable genes. Entire mutant populations gather and thrive in these dark reaches. Certain manufactorums in the lowest hive levels, collectively denigrated as blighted factories, tolerate mutants among their workforce. Even by hive standards, these labourers are treated brutally. Within the Main Hive, mutants must be cautious, as wandering into the wrong hab might get them attacked and burned alive. It is no surprise that many discard their oaths and flee far downhive. Isolated in the Dark far below Desoleum, they often become the flesh-eating monsters that hivers assume them to be.
 
-407 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 409 -->
 
 #### fleshbent
@@ -16978,8 +15834,6 @@ rng 30m roF s/–/– dMg 1d10+4 (i)
 pen 0 Clip 8 rld 2 full WT 5 Kg avl AV speCial: scatter
 
 Skills: Survival (Per) +10 Traits: Unnatural Strength (1), Unnatural Toughness (1) Gear: Scavenged leather armour, broken trinkets and mementos Fleshbent: These lowly mutants exhibit a wide array of strange and terrible alterations from the blessed form of humanity, and the GM should apply appropriate traits and entries from Table 8–16: Mutations on page 292 to create unique mutants to face the PCs.
-
-408
 
 #### malatant
 
@@ -17090,8 +15944,6 @@ halF 5 Full 10 Charge 15 run 30 ThreaT 10 c l e A v e r Class mElEE
 sB rng — roF — dMg 1d10+4 (r)
 
 pen 1 Clip — rld — WT 3 Kg avl cm speCial: unBalanceD
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 410 -->
 
@@ -17265,8 +16117,6 @@ pr+sB rng — roF — dMg 1d10+8 (E)
 
 Skills: Dodge (Ag) +10, Psyniscience (Per) +30 Talents: Constant Vigilance (Per), Warp Sense Traits: Psyker (PR 4), Unnatural Willpower (1) Psychic Powers: Assail, Fiery Form, Iron Arm, Life Leech, Smite Gear: Robes, false oath-cog Psy Drain: As a Free Action, once per round, the Warp-priest may target one psyker ally within 10 metres who possesses a psy rating lower than his own. The target immediately suffers 1d5+5 Willpower damage and the Warp-priest then increases his psy rating by 1 for the remainder of the round.
 
-409 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 411 -->
 
 #### sPaWn of Chaos
@@ -17347,8 +16197,6 @@ greater extent than humans can comprehend. This extends to the experience of com
 
 Artisans, intellectuals, craftsmen, poets—all Eldar must also be prepared to take up the mantle of Guardian in the defence of their craftworld. Though their abilities are far less than those who tread the Path of the Warrior, Eldar Guardians are nonetheless a deadly force, capable of defeating many times their own number, even when facing the elite soldiery of the lesser races. Their natural speed and grace put them at a great advantage over human warriors. They are commonly armed with shuriken catapults— sophisticated weapons that fire hails of monomolecular-edged discs, scything down numerous foes in moments. Catapults slice discs from a solid ammunition core and launch them with incredible speed through gravitic means that baffle the Adeptus Mechanicus. That they equip their militia with weaponry that defies the understanding of humanity’s greatest minds speaks highly to the sophistication of Eldar technology.
 
-411 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 413 -->
 
 Even compared to other craftworlds, Miandrothe has a small population, and its citizen-warriors are enlisted only in the direst of circumstances. For its Guardians to travel from their home surely indicates a truly grave prediction by Miandrothe’s Seers.
@@ -17410,8 +16258,6 @@ Skills: Acrobatics (Ag) +30, Awareness (Per) +10, Dodge (Ag) +10, Operate (Surfa
 #### dusk viPer Corsair
 
 While the Eldar of Craftworld Miandrothe only take up arms in times of great need, their cousins from the Dusk Vipers Corsair fleet roaming the sector are no strangers to frequent violence. Whether out of need, spite, or the mere thrill, the Dusk Vipers leap from one assault to another, ever eager for spoils and glory. They are more than a thorn in the sector’s side; they are akin more to a blade, one that stabs again and again, and each time from an unexpected quarter. The frontier world of Zasse, the asteroid mining colony of Sulliman’s Ascent, and countless vessels of Askellon’s merchant fleets—all have known the predations of these vicious Eldar raiders.
-
-412
 
 Dusk Viper Corsair (eliTe) 12
 
@@ -17476,8 +16322,6 @@ pen 1 Clip — rld — WT 3 Kg avl Vr
 #### speCial: BalanceD
 
 Skills: Acrobatics (Ag) +30, Awareness (Per) +10, Dodge (Ag) +10, Operate (Aeronautica, Surface, Voidship) +20, Parry (Ag), Stealth (Ag) +20 Talents: Blade Master, Swift Attack, Whirlwind of Death Traits: Unnatural Agility (3), Unnatural Perception (2) Gear: Eldar mesh armour, spirit stone Elusive: After performing a successful Dodge test, the Corsair imposes a –10 penalty on all attacks which target him until the beginning of his next turn.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 414 -->
 
@@ -17597,8 +16441,6 @@ pen 2 Clip 18 rld 1 full WT 4 Kg avl nu speCial: accurate, Felling (2), reliaBle
 
 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Dodge (Ag) +20, Stealth (Ag) +30, Survival (Per) +10 Talents: Keen Intuition, Marksman, Target Selection Traits: Unnatural Agility (3), Unnatural Perception (3) Gear: Light Eldar mesh armour, chameleoline cloak, spirit stone Living Ghost: The Pathfinder scores two extra degrees of success on successful Stealth tests. Uncanny Aim: When the Pathfinder Aims as a Half Action, it counts instead as a Free Action. When he Aims as a Full Action, it counts instead as a Half Action.
 
-413 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 415 -->
 
 #### dire avenger
@@ -17673,8 +16515,6 @@ Skills: Athletics (S) +20, Awareness (Per) +10, Dodge (Ag) +10, Parry (Ag) +10, 
 
 While Farseers are responsible for guiding a craftworld, its Warlocks concern themselves exclusively with the art of war, and how they might bend their powers toward it. Before pursuing the Path of the Seer, they trod the Path of the Warrior. In battle, these battle-mystics combine martial skill and potent psychic ability. They are deadly swordsmen, wielding a powerful weapon known as a Witchblade. Each also exhibits many strange and terrible psychic powers, capable of annihilating his foes with blasts of Warp energy, or quickening the already-superhuman reflexes of his comrades. Taking the Path of the Seer also helps Warlocks to better understand the terrible weight of destiny that the Farseers bear, and aid their efforts. Farseers are too vital to a craftworld’s future to risk
 
-414
-
 in any but the direst circumstances, so Warlocks often carry out their plans beyond the craftworld’s bounds. Mandr’thiel frequently tasks Warlocks with leading strike forces, the battle-psykers helping to better ensure the Farseer’s visions come to pass through their own adjustments to the twisting skeins of fate.
 
 elDar warloCk (MasTer) 22
@@ -17748,8 +16588,6 @@ psyChiC blasT D e S t r u c t o r
 #### speCial: spray
 
 Gear: Rune armour, runic charms, spirit stone Unnatural Speed: At the start of combat, the Warlock rolls Initiative twice. He then gets two separate turns, one at each Initiative rolled. He receives a new allotment of actions during each of his turns, and he can perform one Action with the Attack subtype in each. Each new turn provides him a Reaction, which is lost if unused before his next turn begins (and so he never has more than one Reaction). All effects that would trigger or cause an effect on the character’s turn only activate on his first turn each round.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 416 -->
 
@@ -17837,8 +16675,6 @@ speCial: toxic (2)
 
 Skills: Athletics (S) +30 Talents: Iron Jaw, True Grit Traits: Baneful Presence (10), Daemonic (2), Deadly Natural Weapons, Fear (2), From Beyond, Nauseating (see sidebar), Unnatural Strength (2), Unnatural Toughness (3), Unnatural Willpower (2), Warp Instability Gear: Rot armour
 
-415 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 417 -->
 
 #### nurgling
@@ -17903,8 +16739,6 @@ Traits: Daemonic (2), Deadly Natural Weapons, Fear (1), From Beyond, Nauseating 
 
 Amongst the daemonic legions, there are those that stand out as leaders of their kin and arch-corrupters of mortals. Though they do not possess the dark majesty of the terrifying Greater Daemons, these Heralds nonetheless tower over the ranks of other Daemons and are perhaps possessed of a greater spark of their god’s essence. These entities are often a source of fear and worship, and have a place in the legends of innumerable cultures across the galaxy, both human and otherwise. One such Herald is most commonly known to mortals by the name Putricifex. He is the Maggot King, the Gifter, and the Emissary of Nurgle.
 
-416
-
 Putricifex first manifested over a millennium past, during what is known in the forbidden archives as the Scouring of Jarvin. His presence has been felt on numerous occasions since, as the Daemon reveals itself in the fever-dreams of the sick and dying. It was just such a visitation that first opened the eyes of a lowly servant named Achkovas Spengh to the glory of Nurgle. Putricifex sees it as a duty and pleasure to deliver the gifts of Father Nurgle to those unfortunate mortals who have not felt his touch. He is ever eager to aid Nurgle’s mortal worshippers in their efforts to spread disease and corruption. To this end, he whispers secrets of disease and unholy power to supplicants, damning them in the process. Putricifex’s manifested form is nightmarish to behold. His body is bloated with corruption, even beyond that of the Plaguebearers he superficially resembles. Fat and disgusting maggots wriggle forth from the rents in his decayed flesh, plopping to the ground and wriggling away. These Warp-born insects make their way into water supplies and food stores, and even feed on living flesh. Their noxious saliva narcotises quickly, allowing them to swiftly burrow inside living creatures and rot bodies from the inside out. Victims usually remain alive for much longer than expected, drawing out the excruciating pain and allowing plenty of time to cry out to Nurgle for mercy.
 
 puTriCifex, HeralD of nurGle (MasTer) 35
@@ -17962,8 +16796,6 @@ halF 4 Full 8 Charge 12 run 24 ThreaT 50 r o t g I f t e r S W o r D Class mElEE
 pen 2 Clip — rld — WT 14 Kg avl un speCial: corrosive, toxic (3)
 
 Skills: Athletics (S) +30, Parry (WS) +20, Psyniscience (Per) +20 Talents: Combat Master, Iron Jaw, Killing Strike, True Grit, Thunder Charge Traits: Baneful Presence (20), Daemonic (4), Fear (3), From Beyond, Nauseating (see sidebar on page 415), Psyker (PR 6), Size (5), Unnatural Strength (3), Unnatural Toughness (5), Unnatural Willpower (2) Psychic Powers: Enfeeble, Haemorrhage, Iron Arm, Life Leech, Nurgle’s Rot (see the sidebar on page 406) Gear: Rusted mail Embodiment of Decay: Mere exposure to Putricifex’s presence can rust and degrade even the strongest materials. While within 10 metres of Putricifex, all equipment, weaponry, and armour functions as though it were Poor Craftsmanship, regardless of its actual craftsmanship.
-
-Chapter XII: NpCs aNd adversarIes
 
 <!-- page 418 -->
 
@@ -18033,8 +16865,6 @@ Skills: Acrobatics (Ag) +20, Dodge (Ag) +10 Talents: Assassin Strike Traits: Ban
 
 As immortal creatures that exist outside of space and time, Daemons do not usually possess Fate points. Nevertheless, important Daemons, such as Heralds, can make for excellent recurring foes. When defeated, a Daemon is not truly killed, but rather banished to the Warp. Occult texts and forbidden lore hold that when banished, it cannot return to the material universe until a certain amount of time has passed. Some sources may cite a number such as 1,000 years and a day, while others hold that a number of factors, such as the nature of the Daemon, the method of banishment, and the alignment of the cosmos together determine the duration. Time has little meaning in the Warp, however, and even the wisest of Daemonhunters and the most gifted prognosticators can only provide a rough idea of when a Daemon shall return. In DARK HERESY, a Daemon’s return depends primarily on the needs of the plot. A Daemon can reappear whenever the GM determines appropriate. This could come as an unexpected and shocking twist for the Acolytes, or an entire adventure could revolve around the Acolytes’ efforts to uncover and halt a summoning plot. The reappearance of a Daemon that the Acolytes previously banished should make for a dramatic and frightening event, as the only thing worse than facing a Daemon is facing a Daemon with a grudge.
 
-417 Chapter XII: NpCs aNd adversarIes
-
 <!-- page 419 -->
 
 The Tech-Priest studied the holo-image hovering above his vox console, the translucent figure dissolving into a foam of static as the link terminated. He knew the supplier was not to be trusted, given his predilections for offering items of untold value to Apex dilettantes, items essential for his researches. But what the supplier was offering in this latest offworld delivery was of unmatched worth, yet also of unmatched risk. To possess something so unique though, so powerful, so worthy of his study… Data flowed in the dark meldings of heretical cogitator and spliced neural tissue within his altered skull, and Somnius Halbrel arrived at a decision. The item would be his, even if it meant Hive Desoleum collapsing into a pit of rusted metal and mangled, violated flesh.
@@ -18042,8 +16872,6 @@ The Tech-Priest studied the holo-image hovering above his vox console, the trans
 ark Pursuits is an introductory adventure intended to familiarise players and GMs with the system and themes that define the DARK HERESY roleplaying game. The adventure thrusts the Acolytes into the centre of a complex web of trade in proscribed objects both criminal and outright heretical. Faced with the immediate threat of a particularly dangerous cargo, the Acolytes must stop the prospective buyer from laying his hands on it before they can worry about tracing the source. This adventure has an investigative nature at its core, but there are many opportunities for action and combat, and the challenges that face the Acolytes allow for multiple paths to success. In this way, it can accommodate groups with differing play styles, while giving each Acolyte a chance to showcase his particular aptitudes.
 
 D
-
-418
 
 ## Chapter XIII: Dark Pursuits
 
@@ -18067,8 +16895,6 @@ A Sable Trader by the name of Zax Holthane is currently operating out of Hive De
 
 After the Acolytes receive a briefing on their assignment—to discover the means by which these objects are entering the hive and, if possible, stop it—the adventure begins in earnest with the Acolytes investigating the unusual behaviour of a lesser noble named Lans Guljian, to determine if he is connected in any way to the trade and the deaths. With these suspicions confirmed, the Acolytes must then investigate Guljian’s connection to the Trade Sable. Their search brings them lower into the hive, where they encounter a dangerous Sable Trader named Zax Holthane. Holthane has enlisted the aid of a hive gang of Cloudboys, scions of nobility who get their thrills through violence and criminal behaviour, in distributing his proscribed goods. Clever or sharptongued Acolytes may be able to navigate this part of the adventure without resorting to combat, but the Cloudboys are more than happy to engage in a spot of violence with the slightest provocation. The Acolytes’ investigations lead them to Gyre Voidport, situated outside of Hive Desoleum. The port is massive and hides many secrets—and many dangers—for unwary Acolytes. Through questioning workers and port authorities, the Acolytes uncover a climate of wilful blindness and outright duplicity, with clerks and factotums taking bribes in exchange for doctoring records to hide the activity of smugglers. Amidst this atmosphere of corruption, the Acolytes discover that a Trade Sable shipment is set to arrive soon via orbital transport. Amongst other proscribed cargo, the smugglers are delivering a bound and subdued Daemonhost to the arch-heretek Somnius Halbrel. Whether the Acolytes choose to destroy the lighter in mid-air or confront its crew on arrival, this terrifying, unnatural entity escapes from its stasis prison and into the tunnels beneath the port. The Acolytes must stop the Daemonhost from escaping into the hive, while dealing with the cargo’s intended recipient as he attempts to recapture it.
 
-419 Chapter XIII: Dark pursuIts
-
 <!-- page 421 -->
 
 ### by the authority of the holy inquisition
@@ -18083,8 +16909,6 @@ The Acolytes begin by investigating a possible lead in the form of a lesser nobl
 
 At Gyre, the Acolytes must determine when and where the next shipment is due to arrive. Their investigations reveal corruption within the port authority, where bribes and worse ensure cooperation with the traders. Through careful questioning or harsh interrogation, they discover the details of an incoming shipment, for which they have only a short time to prepare. Whether they stop the inbound lighter by force or observe it covertly, they discover a cargo more terrifying and damning than they knew.
 
-420
-
 #### Part iii: hunting damnation
 
 With a Daemonhost loose in the voidport, the Acolytes must act quickly to contain the threat. They soon discover that they are not the only ones pursuing the unholy creature, and the intended recipient of the shipment is there with his own forces. The Acolytes must contend with the dangers of the underport while hunting down—and surviving against—the Daemonhost, as well as thwarting the efforts of a dangerous arch-heretek named Somnius Halbrel. Ultimately, this game of cat-and-mouse concludes with a final encounter between the Acolytes, the Daemonhost, and the arch-heretek’s forces.
@@ -18098,8 +16922,6 @@ With a Daemonhost loose in the voidport, the Acolytes must act quickly to contai
 ark Pursuits is intended as a starting adventure for new players, but there is no reason it cannot be inserted into an on-going campaign. If the Acolytes are more experienced, the GM might find it necessary to add additional enemies, or even to use the Daemonhost’s “full-strength” profile, rather than its weakened state. The adventure begins with the Acolytes gathered together to receive instructions from their Inquisitor. In the case of a group of new players, the GM might wish to have this as the first time the characters have met together, with the players providing descriptions along with in-character introductions. Depending on the nature of the Acolytes’ master, they could receive instructions from the Inquisitor personally, through an intermediary, or even via a cipher-locked dataslate set to self-destruct after its contents have been revealed. The GM should read the following aloud to the players, adopting it as needed to best fit the Inquisitor’s nature and method of delivery:
 
 Hive Desoleum holds many heresies and horrors, and you are gathered here for but one of them. There are increasing reports of horrible deaths within the hive’s upper levels, with odd items of a possible xenos or archaeotech nature found with each corpse. Fellow nobles have related these were preceded with bouts of erratic and troublesome behaviour, and worry that a hive noble named Lans Guljian has exhibited many of the same behaviours. You are tasked with the Emperor’s Work: to investigate the deaths and possible connections to any illicit artefacts, determine if they are potential dangers of a wider nature, and terminate their distribution. Recover and contain any items uncovered, lest they corrupt others. Carry the Emperor’s Light with you throughout the hive, for there is little proper illumination to be found in this festering, ancient edifice. Desoleum teeters on the blade’s edge of damnation, and one further heresy could topple the entire hive into the abyss.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 422 -->
 
@@ -18131,8 +16953,6 @@ If the Acolytes attempt to open the doors they find that, though thick, the door
 
 After a moment of stunned silence, the servant welcomes the Acolytes to Hesentanz Manor, and politely inquires as to their identities and business. Depending on their skills and attitudes, Acolytes are likely to favour one of two general approaches here: either identifying themselves honestly as servants of the Throne, or relying on a cover story to gain entrance. If the latter, hopefully the Acolytes prepared a suitable cover story in advance, perhaps on the trip to the manse.
 
-421 Chapter XIII: Dark pursuIts
-
 <!-- page 423 -->
 
 Guljian’s servants are by no means ready to lay down their lives for their master, and will flee, cower, or surrender should the Acolytes threaten violence. This is not true of Lans’s bodyguard, Sank Strenwell, who is willing to kill and die to fulfil his oathbond to protect his liege. When the Acolytes first enter, Sank is leaning over the railing on the second floor landing and keeping eye on them. Should they threaten violence, Sank responds in kind; should they draw weapons, he attacks immediately. While unaware of the particulars, the servant knows his master is in no condition to see visitors, and does his best to rebuffthe Acolytes’ attempts to enter the house. If they identify themselves as friends, business associates, or even distant relatives, the servant politely but resolutely informs them that his master is unavailable, thanks them for visiting, and recommends that they return at a later date. Depending on the Acolytes’ chosen approach, the GM should call for appropriate tests, most likely Charm, Deceive, or Intimidate. The servant begins with a Disposition of 30, as he does not wish to deal with visitors. The most promising approaches are to intimidate the servant, or to indicate that his master is in some kind of danger, either to his person or reputation, and that they must see him immediately. Depending on how challenging the GM wants this encounter to be, he could require several tests using different interaction skills, making a Disposition test for the servant each time the Acolytes are successful, to determine if he acquiesces. Alternatively, if the Acolytes present a very convincing case through good roleplaying, the GM might only require a single successful test on their part. Once the Acolytes convince him, the servant grudgingly shows them to a welcome room and asks them to wait while he informs Master Guljian of their arrival, before disappearing down the hall and up a spiral staircase. While the servant is gone, the Acolytes can do some quick looking around. There are no signs of Guljian’s involvement in heretical activities to be found on the first storey, only ageing and ill-kept trappings of finery—dust-covered paintings, verdigriscoated brass sculptures, decorative rugs, tinted lamps, and curios imported from across Askellon. When the servant returns, a successful Ordinary (+10) Awareness test allows an Acolyte to notice that the servant is shaken, as if witness to something disturbing. Moving quickly, even urgently, he informs them that his master is unwell, and attempts to usher them out of the house. If the Acolytes concede and move to leave, as they reach the door a chilling scream sounds out from upstairs. The servant, as well as other ones waiting in the wings, rush up the stairs to their master’s aid, leaving the Acolytes free to follow.
@@ -18145,13 +16965,9 @@ Sank Strenwell is Lans Guljian’s oath-bound bodyguard. Strenwell takes his dut
 
 When they reach the source of the screaming, a study on the third floor of the manse, read or paraphrase the following aloud to the players:
 
-422
-
 The study before you is a scene of chaos: embossed books and fine quills are strewn about haphazardly, while parchment, ink, and a lamp have been knocked from the desk, leaving only a small black orb sitting atop it. Kneeling on the floor, a man in ripped and shredded finery screams and babbles incoherently as he claws at his own face—his lips are ripped to tatters, and blood streams from numerous cuts and tears across his face. Lying near him is a bloody letter opener and two pulped white globs—his eyes.
 
 This scene of horror calls for the Acolytes to test against Fear (1); indeed, the servants who are present are either frozen in terror, fleeing, or voiding the contents of their stomachs on the once-fine carpet. Guljian’s exposure to a xenos artefact he recently acquired has driven him irrevocably insane; the unfathomable visions the orb has placed in his mind have blasted his sanity and caused him to dig out his own eyes in an attempt to stop them—and it was not successful. It is difficult to get much information out of Lans in his current state; in order for him to even react to the Acolytes’ presence, they must restrain him and prevent his further self-mutilation. Lans’s Disposition begins at 25, and in his current state he has the Unhinged Personality. If necessary, use the Dissolute Noble profile on page 398 to represent Guljian. The Acolytes can use the Medicae skill to bind Lans’s wounds before questioning him; most medicae kits include a sedative, which helps to calm him slightly. A success with the First Aid use of the Medicae skill improves Lans’s Disposition by +10. If the Acolytes use the Medicae skill to try and diagnose Lans, a Routine (+20) Medicae test reveals that his wounds are self-inflicted, but not what drove him to do it.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 424 -->
 
@@ -18165,8 +16981,6 @@ The object is a perfectly smooth black orb, heavy and cold to the touch, about t
 
 After questioning Guljian or searching his study, the Acolytes should come away with one very important clue: Guljian obtained the xenos artefact from what he termed “pale children” at the “wailing wheel.” Guljian is referring to the Babyfaces, a gang of Cloudboys who do some of their business out of a cantina in the Main Hive called the Screaming Wheel (see page 424). Guljian’s cryptic words offer several potential leads. The Acolytes might wish to authenticate the madman’s words before acting on them, leading them to question the late nobleman’s servants. Only Guljian’s bodyguard, Sank Strenwell, knows anything about Guljian’s business with the Babyfaces—he was there, though more focused on watching for threats than on the transaction being conducted. If Strenwell is still alive, he might willingly answer the Acolytes’ questions with useful information, depending on how they have conducted themselves in the manor. He can, however, identify the orb as the object Guljian purchased from the Babyfaces. The Acolytes can try to track down either the “pale children” or the “wailing wheel.” Doing so is much easier once they determine what the phrases mean, either from Sank Strenwell or through other means. Acolytes with established knowledge of or experience with Hive Desoleum’s middle levels can connect the phrase with the Screaming Wheel cantina in the Main Hive without the need for a test. Asking around is another possibility, but the nobles of the Apex are unlikely to know of the Screaming Wheel, and even less likely to admit it. This, in itself, might identify to the Acolytes that they should direct their search lower in the hive. The orb is a very important and damning clue. Any of Guljian’s servants, if pressed, recall that the orb came into their late master’s possession about four months ago, concurrent with the dramatic changes in his behaviour. Guljian kept the orb in his study, where he spent the majority of his last weeks of life. He was also fiercely protective of the object, visiting harsh punishments on any servant who drew near it.
 
-423 Chapter XIII: Dark pursuIts
-
 <!-- page 425 -->
 
 ### the Pale Children and the Wheel
@@ -18176,8 +16990,6 @@ Having seen the unfortunate fate of Lans Guljian, the Acolytes have several lead
 #### desoleum City
 
 The Main Hive, commonly known as Desoleum City, is home to the majority of the hive’s known citizens. The sights, sounds, and smells of industry abound, for it is devoted almost entirely to production, controlled at the whims of the Consortium and a few of the more commercially active noble houses. The air is stale and thick with smog, despite the constant whirring of the hive air-cyclers. During shift changes, walkways and thoroughfares are crowded with exhausted, blank-eyed workers, while mag-trains screech past overhead on ill-kept railways. The sounds of the hive’s life-sustaining systems and the machinery of the manufactorums overlap, creating a constant drone of background noise. The harsh light of the flickering chem-lamps and electro-torches cast deep shadows, bursts of flame from manufactorums vents periodically providing illumination, and citizens do well to stick to the main roads, averting their gaze from the dark crevices and alleyways.
-
-424
 
 #### the sCreaming Wheel
 
@@ -18189,15 +17001,11 @@ As you step inside the Screaming Wheel, the odour of stale lhosmoke and obscura,
 
 Three members (or more as desired, through using the threat threshold guidance system on page 382 to provide a suitable encounter) from the Babyfaces gang sit at a wooden table, laughing callously at the pleadings of a manufactorum worker unable to pay his debt. The most senior ganger and de-facto leader of the group is known as “Skinner,” although his real name is Eldric Havofast. Shortly after the Acolytes enter, or as soon as they approach the Babyfaces, the worker’s right knee explodes in a burst of blood, as Skinner shoots him from underneath the table. Other than a few curious glances, the rest of the patrons show no reaction as the man collapses to the ground, wailing in pain and clutching his ruined knee while the Babyfaces chortle. Unless the Acolytes intervene, another of the Babyfaces stands up and crosses to the man, draws a narrow-bladed knife as he kneels down, and then stabs the man rapidly and repeatedly in the gut, leaving him to bleed to death as they laugh and finish their drinks, before shouting for the staffto clean up the mess as they go to leave.
 
-Chapter XIII: Dark pursuIts
-
 <!-- page 426 -->
 
 What happens next depends very much on the Acolytes’ actions. As dangerous as the Babyfaces are, they are (usually) willing to talk first, but respond with violence to any implied threats. The Babyfaces begin with a disposition of 40. As the leader of the group, Skinner does most of the talking, although his comrades may interject from time to time—probably to make a crude jest. Acolytes with the Highborn background have a distinct advantage in dealing with the Babyfaces, who see anyone not of noble birth as beneath them, gaining a +10 bonus to any social interaction skill tests. The gangers are ruthless, cruel, and quite possibly insane. They also tend to view everything as a game—especially matters of life and death. The gangers present a jovial and cultured appearance, belying their bloodlust. The Acolytes should have trouble gauging the Babyfaces, as even when discussing business matters of great import, they treat it as a grand jest. If the Acolytes pose as potential buyers of xenos artefacts, the Babyfaces are initially suspicious, but successful Deceive tests put them in a mind to conduct business. They are not forthcoming with the name of their supplier, but with successful skill tests and good roleplaying, the Acolytes can trick or possibly coerce them into revealing this information. Posing as fellow associates of the supplier, angry customers, and even as servants of a powerful noble house (perhaps that of Havofast; the threat of lost inheritance is a powerful one) are all possible approaches. This is most likely to work if the Acolytes have been subtle in the investigation so far. If the Acolytes have been operating openly, the GM can make a Subtlety test to determine if the Acolytes’ prior investigation has raised the Babyfaces’ suspicions. If the Subtlety test fails, Acolytes receive a –20 penalty on Deceive or Charm tests (see page 271 for more on the effects of Subtlety).
 
 If the Acolytes reveal their true identities, the Babyfaces attempt to flee, knocking over tables and chairs in their wake, having no desire to tangle with the Inquisition. If the Acolytes attack or give chase, the Babyfaces draw their own weapons to fight back. The Babyfaces split up in their attempt to escape, exiting both through the front door and the ceiling hatch in the back room. Pursuing one or more of the gangers up the tall, rusty ladder should be tense and exciting, as the higher they go, the higher the stakes should anyone lose his grip. When an attack hits a character while climbing the ladder, whether or not he suffers an injury, the GM can call for a Challenging (+0) Agility or Strength test. On a failure, the character can only perform a single Half Action on his next turn, as he focus on maintaining his hold, while a failure by three or more degrees indicates the character loses his grip and plummets to the roof of the Screaming Wheel. The other patrons of the Screaming Wheel are no strangers to violence, but also have no desire to be struck by a stray lasround. If a gunfight breaks out, the other patrons attempt to flee the room with all haste, potentially getting in the Acolytes’ way, which the GM can represent with a –10 penalty to combat actions. GMs might decide that in the bustle and confusion, any Ranged Attacks that fail by 4 or more degrees instead strike one of the bystanders, potentially drawing additional hostility to the Acolytes. Whether through deception or interrogation, the Acolytes can learn that the gangers’ supplier is a man named Zax Holthane, who operates out of a decrepit area of the hive called Three Stakes’ Rest. The gangers have been there, and can potentially direct the Acolytes to the location.
-
-425
 
 <!-- page 427 -->
 
@@ -18213,8 +17021,6 @@ Three Stakes’ Rest is the unofficial name given to an ill-delineated area of f
 
 The abandoned manufactorum appears ready to collapse at any moment. With no functioning lights inside, the various rusted equipment and machinery of all shapes and sizes creates something of a maze. Crates, chests, and lockers of various goods are stored here, with the most valuable and illegal goods hidden beneath iron floor grates or inside decaying machinery. Many of the containers are empty, but show signs of recent use. Acolytes searching the room can discover doses of obscura or other drugs,
 
-426
-
 counterfeit artwork, and small xenos statuary that, while disturbing, is not intrinsically dangerous. If any of the Acolytes succeed on a Challenging (+0) Awareness test, they discover a small box of black metal hidden beneath a floor grate, containing what appears to be the mummified hand of an alien, with three clawed fingers. Such a curio is of no use to gangers and recidivists, and clearly links Holthane to the Trade Sable and the trade with dissolute nobles such as Lans Guljian. If any of the Acolytes are carrying the black orb from Guljian’s study, the hand twitches slightly if brought in close proximity (half a metre or so.) Unless a combat with the Acolytes has already drawn them away from their posts, between three and five of Holthane’s men are here at any given time, patrolling around the room on both the floor level and the precarious catwalks that criss-cross it. Several portable lamps are set at various points, casting stark shadows of the dead machinery that dominates the chamber. A fight in the manufactorum allows for plenty of cover, but also danger, as corroded catwalks give way, rusted machinery comes toppling down, and stray shots knock out the lights, plunging the combatants into darkness. GMs can include the following effects, and are encouraged to come up with additional events: • If a character shooting at a target on a catwalk gets a result of doubles on a successful attack roll, he has also damaged the walkway. A three-metre section of the catwalk collapses, dropping the intended target to the floor four metres below, or possibly pitching him into an open machine. • One of the tarnished fuel tanks in the room is filled with promethium, still volatile after many decades (or perhaps because of them). If a character takes cover behind the tank, any hits from a weapon with the Energy damage type that inflict enough damage to penetrate the cover cause it to ignite, exploding and inflicting 2d10 damage with the Flame quality to each character within four metres. At the GM’s discretion, the explosion can collapse catwalks or ignite other volatile chemicals in the vicinity. • The first character to roll a fail a Ballistic Skill test with three or more degrees of failure hits a chest or locker containing a tainted xenos relic, which has been absorbing the emotional discharge of the combatants. Roll on Table 6–2: Psychic Phenomena on page 196, adding +5 for each elapsed combat round, to see what results from the release of energy (the shooter counts as the psyker for these results). The artefact then crumbles to dust.
 
 #### additional Clues
@@ -18224,8 +17030,6 @@ Several of the shipping containers are affixed with labels and manifests stamped
 #### the shooting range
 
 Holthan’s men have converted this corridor into a shooting range. Ancient statues from Desoleum’s past are arranged against the far end of the passageway, but are so riddled with bullet holes that their original subject matter is unrecognisable. Fragments of the statues litter the area around, along with a veritable carpet of stone dust. Near the entrance is a gun rack holding two autoguns, a sniper rifle, and a shotgun. An ammunition locker contains two clips’ worth of ammunition for each weapon.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 428 -->
 
@@ -18240,8 +17044,6 @@ destination is Port Gyre, as he intends to cut his losses and get off-planet as 
 #### holthane’s offiCe
 
 Holthane has set aside one small hab-lodge as his office and archive, where he keeps records pertaining to his dealings and trades. A combat servitor (see page 396) resides in the room, ready to attack anyone who does not speak the proper pacification word. Within the office, papers and a few dataslates sit atop an old and well-worn desk, next to a tarnished filing chest. Old cargo manifests, scribbled names and addresses, and lists hand-written in obtuse ciphers are scattered amongst ancient, brittle parchments that predate Holthane’s arrival. In the top drawer of the desk is a pack of lho-sticks, a loaded stub automatic, and three loose shotgun cartridges. The documents include records of at least half a dozen shuttle landings at different Port Gyre landing pads, as well as names of several nobles and merchants, including Lans Guljian. This is a good opportunity for GMs to plant seeds for their own followup adventures (see Follow-Up Adventures on page 436). If Holthane was not taken alive, the GM can also insert dataslates, notes, and papers here to duplicate the information he would have provided during interrogation.
-
-427 Chapter XIII: Dark pursuIts
 
 <!-- page 429 -->
 
@@ -18263,8 +17065,6 @@ The Acolytes have a few options for getting to the port, each with its own advan
 
 Port Gyre is huge, and the Acolytes could spend days canvassing it. The following are some of the most notable areas Acolytes are likely to explore.
 
-428
-
 #### CheCkPoints
 
 Sanctionaries garrison a checkpoint at each port entrance accessible from the Main Hive. They stop and question any wishing to enter, screening for those attempting to escape their oaths. For hive citizens, this means furnishing their oath-cogs to either prove their debt has been fulfilled—an extraordinarily rare occurrence—or to show that their oath requires travel on behalf of their master. Visitors to Hive Desoleum must register themselves before exiting the port, otherwise Sanctionaries might suspect bond-violation upon attempting to re-enter. At best, this means an inconvenient and unpleasant delay; at worst, incarceration or execution. If desired, the GM can add details of others passing through a checkpoint as the Acolytes venture into the port, using NPCs from Chapter XII: NPCs and Adversaries. Somnius Halbrel, who should appear as yet another Tech-Priest with his retinue, can also pass though to slowly introduce him into the adventure.
@@ -18280,8 +17080,6 @@ Many kilometres of loading tunnels wind and intersect beneath the port’s surfa
 #### the Warehouses
 
 Only the Consortium and the most wealthy and influential of merchants have storage space set aside at the port; others must move their goods into the hive with all haste. Combat servitors and private security forces guard many warehouses. Sanctionaries additionally monitor the Consortium warehouses, passing frequently during their patrols. While some warehouses are more-or-less freestanding structures, many are incorporated into the landing platforms, with the landing pads stationed atop the reinforced structure of the warehouse. Inside, workers must contend with violent shuddering whenever a shuttle lands, leading to frequent accidents.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 430 -->
 
@@ -18303,13 +17101,9 @@ Whether from interrogating Zax Holthane or their investigations around the port,
 
 Some of the staffare genuinely ignorant of the corruption in their midst, while many others simply accept it as the status quo. The criminal oversights and activities of the Auctoriates are innumerable, but the Acolytes’ concerns centre on Prefect Gaius Anteshern. Both Zax Holthane and Somnius Halbrel have bribed him to manipulate records pertaining to shuttle landings, obscuring the true point of origin of an Arvus Lighter designated 341 Beta-Sky, and falsely tying it to various cargo vessels. Were anyone to ever examine and cross-reference the records, they would
 
-429 Chapter XIII: Dark pursuIts
-
 <!-- page 431 -->
 
 easily see something amiss, but with the sheer number of landings at Gyre, Anteshern is likely to be long-dead before this occurs. He is hopelessly addicted to obscura, which Holthane supplies in a rare strain the Prefect especially favours. If the Acolytes are acting undercover, offering the drug to Anteshern gives a +10 bonus on Charm or Deceive tests, although he is willing to accept thick wads of Desoleum scrip as well, if the price is right. He begins with a Disposition of 30 and the Submissive Personality; for his characteristics, use the Scribe profile on page 439. If the Acolytes were extremely successful in dealing with Zax Holthane, they could already know Anteshern’s name. It is more likely, though, that when the reach the Auctoriate they simply know—or suspect—perfidy by one or more of the scribes. Many of the Auctoriate’s staffhave something to hide, whether accepting small bribes or diverting minor tariffs into their own pockets. Even those who are not personally guilty have long been aware of the corruption around them, and fear being accused of complicity. As such, all staffbegin with a Disposition of 30, and are extremely hesitant to discuss bribery or doctored records. Such questions impose a –10 penalty on interaction skill tests. Acolytes might pick up on these deceptions, which could even lead them to suspect staffwho are not actively involved in the crime at hand. Two effective approaches to reaching Anteshern are to instil the fear of the Inquisition and the Emperor in whomever they interview, or to pose as important merchants, ships’ officers, or even a Rogue Trader’s crew, hoping to grease the palms of some amenable scribe. The warband could possibly continue their cover further, perhaps even infiltrating Halbrel’s group when they encounter the arch-heretek, if they keep their Subtlety very high. Holthane last made use of the shuttle over five months ago, but a hooded stranger with the red robes and tell-tale bionics of a Tech-Priest recently contacted Anteshern, offering payment in exchange for obscuring the shuttle’s origin. The shuttle’s next arrival is expected this very day, but exactly how long the Acolytes have until then should depend on how quickly the Acolytes have progressed thus far, and what the GM thinks can make for an exciting story. Probably, they should just barely have enough time to act, but the GM might wish to grant additional time if the warband has made good speed in the investigation to this point. Anteshern has no idea what the cargo is, though he realises it must be illegal, controlled, or—at best—a high-tariffgood. Knowing that Imperial justice will not deal kindly with him, Anteshern responds with his fight-or-flight instincts if backed into a corner. Ultimately, all he can offer the Acolytes is the time of the shuttle’s anticipated landing, and the fact that the shuttle’s point of origin is actually somewhere within the system, with records he doctored to indicate that it arrives with a different Warp-capable voidship each time. As a result, he has no clue as to how the goods—whatever they may be—are actually brought into the system. If Anteshern suspects that his secrets are revealed, he attempts to flee, preferably before the Acolytes enter his officium. When the Acolytes first arrive at the Officio Auctoriate Porteus, the GM should make a Subtlety test; on a failure, Anteshern realises they are inquiring about him, and is anxiously watching for their arrival. Exiting through a soot-stained window, his intended escape route is to make his way about ten metres along the narrow ledge so as to reach a maintenance ladder by which he can descend to the loading area adjacent to the Auctoriate and escape into the tunnels.
-
-430
 
 ### sights and sounds of the Port
 
@@ -18322,8 +17116,6 @@ The smugglers’ plan is for 341 Beta-Sky to make its descent to platform Tertiu
 #### betrayal!
 
 Halbrel has no desire to risk Inquisitorial discovery or capture, and is willing to destroy the shipment if needed. If he suspects that the Acolytes are on his trail, he remotely triggers the lighter’s destruction, with the crew still aboard. Halbrel is observing the scene as the lighter arrives, and if the Acolytes approach immediately after it sets down, he detonates it, intending to destroy the cargo, crew, and Acolytes all in one fiery instant. Otherwise, make a test against the Acolytes’ Subtlety, with a –20 penalty if the Acolytes revealed themselves earlier or were involved in any firefights at the port. If the test fails, he detonates the lighter before the crew has a chance to unload. If the Subtlety test succeeds,
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 432 -->
 
@@ -18339,8 +17131,6 @@ When the Acolytes arrive at the scene of the crash, they find the dead smugglers
 
 Examining the Arvus Lighter reveals important clues, some of which can lead to future adventures. The Acolytes are likely to get a chance to search the shuttle only after it has been severely damaged, either from being shot down or sabotaged by Somnius Halbrel. A handful of xenos relics survived the crash relatively intact, including small talismans of Eldar make, easily identifiable to an Acolyte with the Forbidden Lore (Xenos-Eldar) skill. Cargo also includes three stone tablets engraved with xenos writing— these are shattered into pieces if the shuttle crashes or explodes. If the Arvus was shot down, its cogitator systems are damaged but not completely inoperable. A Difficult (–10) Tech- Use test is required to commune with the shuttle’s machine spirit and convince it to reveal its secrets. If successful, the Acolytes can examine the navigation cogitator’s records to determine that the Beta-Sky’s point of origin was the Kappex Orbital Station. The Acolytes might be able to (correctly) surmise from this that whatever ship brought the cargo into the sector first transferred it to the station in order to confound any attempts to trace it.
 
-431 Chapter XIII: Dark pursuIts
-
 <!-- page 433 -->
 
 If they examine the craft after Halbrel activated its self-destruct mechanism, the systems are in even worse shape. They must first splice an external power source to the ship’s systems before accessing the craft’s cogitators, and so they must make a Very Hard (–30) Tech-Use test instead. Assuming the Acolytes or Halbrel shoot down or destroy the lighter, the corpses left behind are in poor shape, badly burned and lacerated by shrapnel, if the blast does not dismember them outright. Amongst the remains of the crew are four pale, gaunt figures, their flesh branded with runic sigils. A psyker can easily detect the stink of the Warp about the scene, and a successful Routine (+20) Psyniscience test identifies the dead psykers as such. Additionally, an appropriately skilled Acolyte can attempt a Challenging (+0) Forbidden Lore (Daemonology) test to ascertain that the purpose of the brands was to ward the subject against unholy beings. Similar runes engraved in the surface of the stasis pod serve to bind or trap such entities. Silver chains that once bound the stasis pod are shattered, and on close inspection, minuscule runes of binding can be seen etched onto each link. hellish Cargo
@@ -18351,15 +17141,11 @@ If the Acolytes arrive at the scene of the cargo drop too late, the Daemonhost S
 
 Unutterably profane and terrible, a Daemonhost is created when a Daemon is bound into the body of a human being, resulting in an unholy and devastatingly powerful abomination. Daemonhosts can only be created through complex rites and ceremony. The host for the Daemon must be a living human, ritually prepared; this is distinct from possession, and exorcism is not possible. When the Daemonhost is created, the host body’s soul is consigned to eternal torment, and the Daemon is permanently bound within its flesh. The host body alters to reflect the unholy entity within, with these changes becoming more and more apparent the longer the Daemon inhabits this form. Though incredibly rare, there are numerous reasons for the creation of a Daemonhost. Malefic cults sometimes bind Daemonhosts, but despite providing a means to more permanently inhabit the material universe, for most Daemons to be bound in such a way is a hateful imprisonment from which
 
-432
-
 they long to escape. The binding rituals, when performed correctly, ensure obedience to the Daemonhost’s creator, though this does not stop the Daemon from plotting its revenge. Radical Inquisitors sometimes create them, to allow for the interrogation of the Warp entity, or in the most extreme cases, to be used as a weapon against the Inquisitor’s enemies. In the eyes of Inquisitors of a puritan, or even moderate, bent, the creation of a Daemonhost crosses a line from which there is no return, irreversibly damning the creator. Daemonhosts are not only terrifying for their profane nature—they are appallingly powerful. Most exhibit a number of devastating Warp-spawned powers, which they manifest with an ease no human psyker can match. Suvfaeras is as dangerous as any Daemonhost, a tall, pale mockery of a man that twists and bends in unnatural manners as it floats above the ground. Its fingers have become long talons that seem to rip into reality with each grasp, and its eyes are terrible pools of Warp-light. Fortunately for the Acolytes, however, its confinement and the lingering effects of the psychic suppression have left it in a weakened state. Truthfully, this is the only reason the Acolytes can hope to defeat it. Suvfaeras realises this, and so flees into the under-tunnels to hide and recover its strength. Even in its diminished capacity, however, the Daemonhost is a powerful and deadly opponent. If confronted, it fights viciously, calling on its baleful powers. The manner of its creation makes Suvfaeras unique. In addition to the occult rituals and Warpcraft involved in the binding of a Daemonhost, whoever created Suvfaeras incorporated charms and tools of xenos origin. These adorn the monster’s flesh, along with long swaths of ritual cloth and chains. Acolytes with the skill can identify these objects as being out of place by succeeding on an Ordinary (+10) Forbidden Lore (Daemonology) test. It is these xenos items that make this Daemonhost unique, and the object of the heretek’s desire.
 
 ### true names
 
 A Daemon might be known by hundreds of names and titles on thousands of worlds, but it can have only one True Name. These originate within the madness of the Warp, not from any human language. As such, they are extraordinarily difficult to speak, both for the odd sound and structure of the syllables, and for the otherworldly power contained therein. Daemons jealously guard them, for to know a Daemon’s True Name is to have power over it. The discovery of even a minor Daemon’s True Name is a monumental feat for a practitioner of the dark arts, one that he may work many lifetimes to achieve. In the creation and control of a Daemonhost, knowing the Daemon’s True Name is a great advantage, and the knowledge of its True Name is often what marks a Daemon out for binding. Certain dark tomes, heavy with the evil they contain, record rituals and rites specific to a single Daemon, including its True Name. As these tainted manuals pass through the hands of different occultists through the centuries, a Daemonhost might be bound again and again. Though it inhabits a different host body each time, it contains the same malefic intellect, and the same dark changes mark its appearance.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 434 -->
 
@@ -18377,8 +17163,6 @@ Regardless of exactly how previous events played out, the Daemonhost escapes int
 
 rebels at its passing. Hoarfrost on the tunnel walls, the smell of burnt flesh, and the faint echo of inhuman screams are a few of the effects even an Acolyte without the psyker’s gift might notice. If the character possesses the Forbidden Lore (Daemonology) skill, he gains a +10 bonus on the test. Another possibility is to follow the trail of destruction the enraged Daemonhost leaves in its wake. They are far from the only people present in the tunnels, and as they follow the Daemonhost they discover the recent corpses of labourers, the smouldering remains of merchant caravans, and even the disembowelled and scorched remains of armed gangers. In addition to providing a trail to follow, these encounters can be used to reinforce how dangerous the Daemonhost is, even in its weakened condition. The GM can include a few survivors scattered amongst these scenes of devastation. These wounded souls, scarred mentally and spiritually as well as physically, offer a first-hand account of the Daemonhost’s power and fury, and can also point the Acolytes in the right direction if needed. This also leaves the warband to decide whether to offer aid to these survivors, leave them to their fate, or deliver the Emperor’s mercy. To come face to face with a Daemonhost is to invite spiritual corruption and madness, and executing survivors might be both a kindness and a necessity to preserve the safety of others.
 
-433 Chapter XIII: Dark pursuIts
-
 <!-- page 435 -->
 
 #### the deeP tunnels
@@ -18391,11 +17175,7 @@ This is an optional encounter the GM can include at any time once the Acolytes h
 
 Whether the Acolytes realise it or not, Somnius Halbrel is also hunting the Daemonhost. He is equipped with an aetheroscope, an arcane scanner capable of detecting the presence of the Warp. Using this device, the arch-heretek is able to follow the trail of the Daemonhost in much the same way as a psyker, substituting Tech-Use tests for Psyniscience tests. His overriding goal at this point is to capture the Daemonhost, the most valuable commodity involved, and salvage what he can of the deal. As knowledgeable as he is in forbidden lore, Halbrel is no master daemonologist, and binding the Daemonhost is an unexpected challenge for him.
 
-434
-
 His plan for doing so is to have his men attack the Daemonhost and keep it distracted while he recites from the Ex Perditio, a proscribed text. This tome contains the creature’s True Name, as well as the particular rites to bind and control it. Halbrel intends to bind the Daemonhost to his will, thus removing the need for precautions such as the stasis pod and psychic warders. Halbrel’s party includes three combat servitors (see page 396), plus five hired lasguns and a pair of apprenticed Desoleum Cult Mechanicus Adepts (see page 439 for their profiles). This group’s threat threshold should be adjusted accordingly for experienced or particularly combat-capable groups. The knowledge that they are racing against another group is a great way to add tension to this part of the adventure. If the Acolytes are not already aware of Halbrel’s involvement, the GM can have the two groups encounter each other during the search for the Daemonhost, perhaps both groups simultaneously coming upon the monster’s latest victims. The GM could also make a Subtlety test for the group and, on a failure, have Halbrel leave some of his men in a position to ambush the Acolytes. He has no desire to waste time and let his “property” slip further from his grasp, and so is unwilling to be drawn into a protracted fight. If the Acolytes attack or attempt to detain him, the impatient heretek orders a few of his retainers to kill the bothersome Acolytes while he continues the pursuit with his remaining men.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 436 -->
 
@@ -18417,8 +17197,6 @@ After 4–5 rounds, Somnius Halbrel and his surviving force arrive; the Game Mas
 
 uvfaeras is a powerful and cunning opponent, and in the anarchy of the final battle, it is very possible that neither the Acolytes nor Halbrel are able to subdue it. If its foes are all incapacitated, Suvfaeras once again escapes into the depths of the hive. While they can take small solace in the fact that they foiled the arch-heretek’s plans, a loose Daemonhost in the vicinity of Hive Desoleum is a grave concern that requires prompt action on their parts. It is likely, and reasonable, that the Acolytes decide the time for discretion is past; in dealing with the threat of the Daemonhost, they could enlist the aid of other Imperial servants, perhaps requesting that the Adeptus Arbites or Sanctionaries establish a cordon around the port. It is even possible that they decide to take drastic action to contain the Daemonhost, even going so far as to invoke the authority of their Inquisitor in order to destroy Port Gyre through orbital bombardment. Such an action is possible, though extremely dangerous, and is certain to earn the Acolytes a number of new enemies, including the Consortium. Even if Halbrel is denied his prize and the Daemonhost destroyed, the Acolytes have little time to rest; their work is never done.
 
-435 Chapter XIII: Dark pursuIts
-
 <!-- page 437 -->
 
 ### folloW-uP adventures
@@ -18433,8 +17211,6 @@ If Suvfaeras escapes, it is likely to hunt down those who bound it in order to t
 
 Whether he is able to abscond with the Daemonhost or not, it is important that Somnius Halbrel survives the adventure and escapes from the Acolytes. The GM can have him give a suitably irritated farewell to them as he disappears into the darkness, offto plot his next actions. If the Daemonhost is destroyed, it leaves the Acolytes in a difficult position, deciding whether to pursue the heretek or trace the origin of the Daemonhost, beginning with 341 Beta- Sky. If Halbrel achieves his goal of binding Suvfaeras, pursuing him and stopping his plans, whatever they may be, should be the Acolytes’ priority. Halbrel is a highly resourceful opponent, and tracking him is not easy. The Acolytes should encounter numerous challenges, but the search for Halbrel can lead to future published DARK HERESY adventures. On the other hand, if Halbrel burned Fate threshold in order to survive, the Acolytes might believe him dead, making his appearance in future adventures an unexpected twist. He might even try to sway them to his side, having found them to be worthy individuals.
 
-436
-
 #### idle hands
 
 Though Guljian is dead, he was far from the only noble involved in the heresies of the Trade Sable. The Acolytes could return to the Apex to investigate further nobles. Searching his records or interrogating him, the Acolytes can obtain names or other information related to Holthane’s other buyers. Confronting them directly can make for a very different sort of investigation, as the nobles could feign cooperation while hiding evidence, misdirecting the Acolytes, and even arranging for their “disappearance.” Alternatively, they could confront the Babyfaces to find information. Taking on a large hive gang is a risky proposition, even for skilled Acolytes. Rather than relying on force, savvy Acolytes could attempt to infiltrate the gang and possibly learn of their other sins. This could become the start of a series of adventures across all levels of Hive Desoleum, from the uppermost Apex to the depths of the underhive. It could also make for an excellent opportunity to recruit agents within the gang, or those who the Babyfaces encounter in their vicious dealings. New Player Characters could even come from within the gang, to join the ranks of the Acolytes.
@@ -18444,8 +17220,6 @@ Though Guljian is dead, he was far from the only noble involved in the heresies 
 At the end of the adventure, the Acolytes are likely to be in possession of two xenos relics, the black orb recovered from Guljian’s study and the mummified alien hand found amongst Holthane’s merchandise. Holthane and Somnius Halbrel have various and different sources; searching for the source of these objects could lead the Acolytes in an entirely different direction than searching for the source of the Daemonhost. Holthane had many suppliers and contacts within the Sable Trade, and these objects could have come from different sources. Once the Acolytes arrive at Kappex Orbital, they find that 341 Beta-Sky provided transport for goods from many traders, opening up a vast web of smuggling and heresy. Learning more of this Faceless Trade conspiracy and the nature of these ancient, inhuman items can become the basis for many future adventures. reWards
 
 Acolytes should earn between 300 and 450 experience points for each session of play, depending on their actions. Each Acolyte involved in destroying the Daemonhost Suvfaeras gains 3 Influence. Any Acolyte involved in the destruction of Port Gyre gains the Enemy (Consortium) talent. Acolytes who approach the encounter with Lans Guljian in a violent manner can, at the GM’s discretion, gain Enemy (House Guljian), or even Enemy (Apex Nobility) if their actions are especially destructive. Conversely if they are especially discreet and helpful, the GM could grant Peer for either. Acolytes who spend extensive time investigating Port Gyre should gain the Scholastic Lore (Port Gyre) talent. Finally, any Acolyte who inflicts a wound on a Babyface’s head gains Enemy (Cloudboys). The GM should also assess the warband’s actions to determine any additional Subtlety changes from the ones called for earlier. Maintaining their cover throughout the adventure should increase it by at least 1d10. Should it drop below 20 as the result of their overt actions, attempts to operate secretly when they return to the hive could become very difficult.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 438 -->
 
@@ -18575,8 +17349,6 @@ pen 4 Clip — rld — WT 3.5 Kg avl Vr
 
 Skills: Awareness (Per), Logic (Int) +10, Medicae (Int) +20, Forbidden Lore (Adeptus Mechanicus, Daemonology) (Int) +20, Tech-Use (Int) +20 Talents: Die Hard, Luminen Shock, Technical Knock, True Grit Traits: Dark-Sight, Machine (1), Regeneration (1), Touched by the Fates (3) Gear: Mesh-lined robes, aetheroscope, combi-tool, various malefic tomes, portable vox, respirator Cybernetics: Bionic right arm, luminen capacitors implant, Mechanicus implants, medicae mechadendrite, utility mechadendrite Heretek Extremis: When attacking a character with extensive cybernetic parts (such as a servitor or Tech-Priest) or making a Called Shot to a bionic limb, Somnius Halbrel makes a Tech-Use (WS or BS) test in place of the standard Weapon Skill or Ballistic Skill test.
 
-437 Chapter XIII: Dark pursuIts
-
 <!-- page 439 -->
 
 #### ZaX holthane, sable trader
@@ -18647,8 +17419,6 @@ Skills: Awareness (Per), Dodge (Ag) +10 Talents: Independent Targeting, Quick Dr
 
 The youngest son of the ancient and respected House Havofast, Eldric resented his siblings from a young age. After fatally stabbing his elder brother in a duel, he fled to the lower hive, where he joined up with the Babyfaces. Now, going by the name “Skinner,” Eldric freely indulges his violent and sadistic impulses. Even amongst the cruel Babyfaces, Skinner has a reputation for viciousness.
 
-438
-
 elDriC “skinner” HaVofasT (eliTe) 15
 
 — h 3
@@ -18712,8 +17482,6 @@ Skills: Charm (Fel) +10, Dodge (Ag) +10 Talents: Blademaster, Jaded, Quick Draw 
 #### babyfaCes ganger
 
 Unlike other gangers and mid-hive workers, Cloudboys have actually seen the sky, and of course think themselves superior to the masses of hive rabble. The Babyfaces take this sense of superiority to extremes, becoming predatory in their behaviour as they hunt and torture commoners for their amusement. They take extreme pride in their appearance, as do all Cloudboys, but in particular they value their unblemished, youthful faces. To attack a Babyface’s visage is to invite the full wrath he and his compatriots can muster, for anyone who scars a Babyface has an enemy for life.
-
-Chapter XIII: Dark pursuIts
 
 <!-- page 440 -->
 
@@ -18945,8 +17713,6 @@ pen 0 Clip — rld — WT 7 Kg avl sc
 
 Skills: Tech-Use (Int) Talents: Technical Knock Gear: Technoweave robes, combi-tool Cybernetics: Mechanicus implants
 
-439 Chapter XIII: Dark pursuIts
-
 <!-- page 441 -->
 
 A Accurate (Quality) ......................................145 Acrobatics (Skill) .........................................98 Actions ........................................................ 217 Using .........................................................218 Adamantium Faith (Talent) ..................... 123 Adeptus Administratum (Background) ...46 Adeptus Arbites Arbitrator (NPC) ........384 Adeptus Arbites (Background) .................48 Adeptus Astra Telepathica (Background) .................................50 Adeptus Mechanicus (Background) .........52 Adeptus Ministorum (Background) ........54 Aim (Action) ..............................................218 All Out Attack (Action) ............................218 Ambidextrous (Talent) ............................. 123 Amorphous (Trait) ....................................134 Amphibious (Trait) ....................................134 Angel KZ-8 (World) ................................346 Apex Noble (NPC) ..................................397 Apex Prince (NPC) ..................................398 Aptitudes .......................................................79 Armour ........................................................167 Armour-Monger (Talent) ......................... 123 Assassin (Role) ............................................62 Assassin Strike (Talent) ............................ 123 Astropath (NPC) ....................................... 391 Athletics (Skill) ............................................99 Auto-stabilised (Trait) ................................134 Availability ...................................................141 Aventine (World) .......................................340 Awareness (Skill) ....................................... 100
@@ -18954,8 +17720,6 @@ A Accurate (Quality) ......................................145 Acrobatics (Skill
 B Balanced (Trait) ..........................................145 Baneful Presence (Trait) ............................134 Bane of the Daemon (Talent) ...................92 Bastion of Iron Will (Talent) .................. 123 Battle Rage (Talent) .................................. 123 Bestial (Trait) ..............................................134 Biomancy (Discipline) .............................200 Blademaster (Talent) ................................. 123 Blast (Trait) .................................................145 Blind Fighting (Talent) ............................ 123 Blind (Trait) ................................................134 Boneweed (NPC) .....................................403 Brace Heavy Weapon (Action) ............... 219 Brutal Charge (Trait) .................................134 Bulging Biceps (Talent) ........................... 123 Burdener of the True Oath (NPC) ........389 Burrower (Trait) .........................................134
 
 C Called Shot (Action) ................................. 219 Carrying, Lifting, and Pushing ...............248 Catfall (Talent) ...........................................124 Cel (World) ................................................340
-
-440
 
 rest not, lest mankind fall.
 
@@ -19000,8 +17764,6 @@ Necrophage (NPC) ..................................408 Never Die (Talent) ......
 O Obsession/Compulsion (Disorder) ........288 Operate (Skill) ............................................110 Outcast (Background) ................................58 Out of Control, Crashing, and Falling Over ..........................255 Overheats (Trait) ....................................... 148 Overwatch (Action) ..................................223
 
 P Parry (Skill) .................................................112 Peer (Talent) ................................................130 Personality ...................................................277 Aggressive ...............................................278 Clever .......................................................278 Confident .................................................278 Unhinged ................................................279 Pestilentant (NPC) ....................................407 Phase (Trait) ...............................................137 Phobia (Disorder) .....................................288 Pilgrim (NPC) ...........................................388 Plaguebearer (NPC) ................................. 415 Playing NPCs ............................................362 Port Aquila (World) ..................................342 Port Lokhart (World) ...............................343 Power Field (Trait) .................................... 148 Pox Magister (NPC).................................405 Preacher (NPC) .........................................390 Preceptor (NPC) .......................................404 Precision Killer (Talent) ............................130 Preternatural Speed (Talent) .....................130 Primitive (Trait) ......................................... 148 Prosanguine (Talent) .................................131 Proven (Trait)............................................. 148 Psychic Null (Talent) ..................................92 Psychic Powers ........................................... 198 Perils of the Warp .................................. 197 Psychic Bolts ........................................... 198 Psychic Phenomena ................................195 Psychic Strength ......................................195 Sustaining ................................................196 Using ........................................................194 Psyker (Elite Advance) ...............................90 Psykers (NPC) ...........................................409 Psyker (Trait) ..............................................137 Psyniscience (Skill) .....................................112 Psy Ratings (PR)........................................193 Advances ...................................................193 Putricifex, Herald of Nurgle (NPC) ...... 416 Pyromancy (Discipline) ...........................206
-
-442
 
 Skulker (NPC) ...........................................388 Sleight of Hand (Skill) ..............................115 Smelt-Rats & King (NPC) ......................402 Smoke (Quality) ........................................ 149 Snare (Quality) .......................................... 149 Sonar Sense (Trait) ....................................138 Soul Bound (Trait) ....................................138 Soulless Aura (Talent) ................................92 Sound Constitution (Talent) ....................131 Spawn of Chaos (NPC) .......................... 410 Spray (Quality) .......................................... 149 Sprint (Talent) .............................................131 Stampede (Trait) .........................................138 Standard Attack (Action) .........................224 Stand/Mount/Dismount (Action) ...........224 Starvation ....................................................267 Stealth (Skill) ...............................................115 Step Aside (Talent) ....................................131 Storm (Quality) ......................................... 149 Strain Infector (NPC) ..............................407 Strain Initiate (NPC) ................................406 Strength through Conviction (Talent) .....89 Strong Minded (Talent) ............................131 Stuffof Nightmares (Trait) .......................138 Stun (Action) .............................................224 Sturdy (Trait) ..............................................139 Subtlety .......................................................270 Determining ............................................274 Gaining ....................................................272 Losing ......................................................274 Superior Chirurgeon (Talent) ..................131 Suppressing Fire (Action) ........................224 Surprise ....................................................... 217 Survival (Skill).............................................116 Swift Attack (Action) ................................225 Swift Attack (Talent) ..................................131
 

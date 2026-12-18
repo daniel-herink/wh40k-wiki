@@ -1,8 +1,8 @@
 {
  "slug": "ow-game-master-s-kit",
  "pages": 40,
- "chars": 153265,
- "avg_chars": 3831,
+ "chars": 153053,
+ "avg_chars": 3826,
  "empty_pages": [
   1,
   33,
@@ -15,9 +15,10 @@
  "dup_dropped": 0,
  "rotated_dropped": 343,
  "table_dropped": 1482,
+ "running_dropped": 29,
  "tables_rendered": 6,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 7.9,
+ "seconds": 6.9,
  "error": null
 }

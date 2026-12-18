@@ -1,8 +1,8 @@
 {
  "slug": "rt-errata-v-1-4-hq",
  "pages": 13,
- "chars": 52529,
- "avg_chars": 4040,
+ "chars": 52489,
+ "avg_chars": 4037,
  "empty_pages": [
   1
  ],
@@ -11,9 +11,10 @@
  "dup_dropped": 0,
  "rotated_dropped": 144,
  "table_dropped": 0,
+ "running_dropped": 12,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 2.6,
+ "seconds": 2.7,
  "error": null
 }

@@ -49,8 +49,6 @@ Production Management
 
 Eric Knight
 
-2
-
 ## CREDITS
 
 Executive Game Designer
@@ -125,8 +123,6 @@ Using all four of these adventures, a GM can create a cohesive event that tells 
 
 Because these adventures were originally written for use at a convention, each one includes certain notes on the time that should be devoted to given sections. If the GM wishes to run one of these adventures in a typical four to six hour convention timeslot, these notes can be useful; if the GM is not under any time restrictions, however, he should feel free to pace the adventure as he sees fit based on the group and other circumstances.
 
-3
-
 <!-- page 4 -->
 
 ## Falling Star
@@ -152,8 +148,6 @@ After completing a briefing and requisition, the Battle- Brothers travel without
 The Kill-team then enters the vessel and begins the search for the xenos presence and the lost artefact. In the course of their hunt, the Battle-Brothers discover that they face two significant threats. The first are the Eldar, who have boarded the craft for reasons of their own. The second is the fact that the vessel’s original crew and passengers are long dead and Tyranids have infested the craft and devoured all available biomass.
 
 In truth, the Eldar seek the same artefact as the Battle- Brothers, while the Tyranids hope to use the biomass from the Imperial cruiser as the basis to devour an Imperial world. Unless the Space Marines can somehow eliminate both of these threats, they will likely have to face them again sometime in the future, when they have grown in power.
-
-4
 
 ## Adventure Background
 
@@ -201,8 +195,6 @@ Solace has also gladly tithed full regiments to the Imperial Guard upon fourteen
 
 Even among the Imperial Guard, the Castus Levy often exhibit an exceptional level of devotion to the Imperial Creed. Those who interact with them often consider them particularly pious. Some argue that this reaction may be a consequence of their uniforms as much as anything else. This is because those of the Castus Levy invariably wear a chasuble over their armour and kit, proudly displaying the iconography of their devotion upon a field of purest white.
 
-5
-
 <!-- page 6 -->
 
 ## PLANETARY LEADERSHIP
@@ -218,8 +210,6 @@ Even before its great hive spires and the fires of industry blackened the sky, S
 Outside of the all-protective enclosures built to house the miners, Solace is little more than a hellish wasteland. Its atmosphere has become even more polluted from the waste that the hives generate. The mines are no longer actively worked by anything more than a skeleton crew. The population centres are capable of producing a significant percentage of their own foodstuffs through fungal farming in long-depleted mineshafts and nutrient reclamation techniques. Still, imported food and other supplies are crucial to the survival of Solace’s people (and, more importantly, to its ongoing productivity). Without the support of other worlds in the subsector, the hives of Solace would be utterly unsustainable.
 
 When people leave the relative safety of the hives, they must contend with a dangerous atmosphere and predators who are far better evolved to deal with the dangerous conditions. Much of the world’s surface is little more than barren rock that offers no shelter from the planet’s scorching daytime heat. As a consequence, travel between the hives most commonly takes place via subterranean tunnels that were adapted to that purpose from the world’s ancient mines.
-
-6
 
 ## THE SPINWARD FRONT
 
@@ -259,8 +249,6 @@ Centuries before the Astropaths were exposed to this possible future, the seers 
 
 Meanwhile, aboard the remains of the Ardent Crown, another threat silently waits. For the vessel was not trapped in the Warp due to a Navigator’s grave error or some terrible mechanical failure. It was trapped in the Warp when a swarm of Tyranids overran its crew. The origin of this infestation is unclear, but it was sizeable and successful. The foul xenos bred far too quickly and struck too swiftly for even the Deathwatch Kill-team to stop them. Now, these same xenos are awaiting a chance to exit the Warp so that they may once more spread their plague anew.
 
-7
-
 <!-- page 8 -->
 
 ## The Briefing
@@ -276,8 +264,6 @@ Inquisitor Reykholt has recently passed word to us about some information that h
 With this information presented, the Watch-Captain pauses to answer questions. However, he has little information to share. The key element is that a Cobra-class destroyer has been made available to ferry them to the Solace system. The information arrived late, so there is little time to spare. The Kill-team must complete their preparations quickly so that they can reach the system before the Ardent Crown. Game Masters must use their best judgement in presenting information. The Watch-Captain has limited familiarity with Solace, as it is within their current Subsector. However, none of them are particularly familiar with the legend of this missing vessel.
 
 Battle-Brothers from the Chapter associated with the Halo of Providence have heard of the ancient artefact. They may make a Difficult (–10) Lore: Common (Adeptus Astartes) Test. If they succeed, they recall that the device was originally passed down between the Chapter’s senior Librarians. They have no knowledge of its exact abilities, but it is believed to herald tremendous glory for its wielder. Its recovery would be a significant accomplishment.
-
-8
 
 #### Objectives and Requisition
 
@@ -321,8 +307,6 @@ A few moments later, the torpedo is on its way toward the Imperial cruiser, when
 
 If one of the Battle-Brothers has the Pilot (Space Craft) Skill, he may make an Arduous (–40) Pilot (Space Craft) Test. If he succeeds, the craft manages to avoid the Eldar frigate. If he fails (or no Battle-Brother has the Skill) the craft glances off of it before crashing into the Ardent Crown. If they avoid the xenos vessel, it crashes into the Ardent Crown instead, as it swerves to avoid hitting the boarding torpedo. In either case, the crippled Imperial ship’s course is altered ever so slightly. The most important element is one of timing. Game Masters must record which vessel caused the collision, as it has ramifications for a later scene.
 
-9
-
 <!-- page 10 -->
 
 If the Battle-Brothers were the ones to strike the ruined Imperial ship, the nose cone on their torpedo is no longer capable of deploying cleanly. When they collide with the vessel, instead of melta bombs burning through its armour and hull, the torpedo just skids along the surface of the craft. They must scramble to come up with some means of exiting the torpedo and entering the voidcraft, without harming themselves. Game Masters should use their own discretion in determining the consequences for their efforts.
@@ -336,8 +320,6 @@ If the Battle-Brothers choose to not move to a safe distance, each one must make
 #### Inside the Ship
 
 Once the Battle-Brothers enter the vessel, they see the signs of ruin and corrosion. Mercifully, there are no indications that the Gellar field failed. The vessel shows no specific
-
-10
 
 #### Eliminating Support
 
@@ -411,8 +393,6 @@ Tyranids have been active aboard Ardent Crown since before it originally entered
 
 The Battle-Brothers might try to follow this trail or look for additional evidence. They have no difficulty finding evidence, but the trail is hard to follow. This is troubling for two reasons. The first is that, over the centuries, the Genestealers have travelled throughout the vessel countless times—the trails exist throughout the ship. If the Space Marines start to search, they swiftly find overwhelming signs of these xenos. However, it is impossible to tell how many of the creatures are present because the marks were made over such a long time. The second troubling issue is that the markings seem to be everywhere. It is obvious that the xenos have made the Imperial craft their nest.
 
-11
-
 <!-- page 12 -->
 
 ## ON THE TRAIL
@@ -428,8 +408,6 @@ If the Battle-Brothers failed to avoid hitting the Eldar craft in Arrival, then 
 This is an optional encounter that the GM can use or have the Battle-Brothers skip as he sees fit. If the Battle-Brothers are attempting to conceal their presence as they proceed through the Ardent Crown, make an Opposed Challenging (+0) Stealth Test between the Battle-Brothers and a brood of Genestealers (see NPC Enemies on page 16). If the Battle- Brothers succeed on the Test, the Genestealers fail to notice them. At that point, the Kill-team can make a Difficult (–10) Awareness Test to notice a number of Genestealers equal to the number of Battle-Brothers lurking among ducts and pipes on the ceiling of the passage.
 
 The group—the Kill-team or the Genestealers—that achieved the greatest number of Degrees of Success gets a Surprise Round against the loser. After that, combat proceeds as normal. Note that the Genestealers use their Brood Telepathy to notify all of the other Tyranids aboard the vessel of the Space Marine presence. This group fights to the death, and they alert reinforcements even as they fall. After this scene, Game Masters should haunt the Battle-Brothers with faint sounds of breathing, scrabbling, and clicking noises throughout the remainder of the adventure.
-
-12
 
 ## ABANDONED QUARTERS
 
@@ -469,8 +447,6 @@ A large brood of fifteen Genestealers has been following the sounds of the Eldar
 
 If the Eldar reached the vessel’s interior before the Battle- Brothers, then they are already in the fore weapons bay when the Battle-Brothers arrive. In this instance, Farseer Ythaerwe carries the Halo of Providence under one arm. She is fighting alongside a Warp Spider Exarch and his unit often Warp Spiders to hold off the encroaching brood of fifteen Genestealers (see NPC Enemies on pages 16–17 for profiles on all three types of NPCs). The Battle-Brothers might assume that the xenos are so engaged in their combat with one another that they may not take notice of the Space Marines, but the Farseer foresaw this encounter. A moment after the Kill-team arrives, on a signal from the Farseer, the Warp Spider Exarch uses the Withdraw Trait, and all of the Warp Spiders vanish. A moment later, the Farseer looks at the Space Marines and also vanishes. The Kill-team is now faced with a host of fifteen furious Genestealers. The Farseer has the Halo of Providence and must be tracked down and eradicated, but that has to wait until the Space Marines have dealt with the Genestealers. This encounter is covered in Hunting the Hunters (see page 14).
 
-13
-
 <!-- page 14 -->
 
 If the Eldar reached Ardent Crown after the Battle-Brothers, then the Kill-team can reach the fore weapons bay first. They discover the remains of the lost Deathwatch Kill-team, along with the artefact that they sought. As they examine the artefact and the empty power armour, the Farseer, Warp Spider Exarch, and ten Warp Spiders enter the fore weapons bay, making a fighting retreat against fifteen Genestealers. Upon catching sight of the Space Marines, the Farseer commands his Exarch to use his Withdraw Trait and the Eldar vanish as described above. Again, the Space Marines are faced with fifteen voracious Genestealers. Two combat Rounds later, the Eldar reappear and attack the Space Marines from behind, seeking to retrieve the Halo for themselves. Farseer Ythaerwe exclusively targets any Space Marine or Genestealer holding the artefact using her Mind War Psychic Power. She directs the Warp Spiders to protect her from any that threaten her or attempt to escape with the soulstone. If Ythaerwe gets the soulstone in hand, she and her remaining Warp Spiders immediately use the Withdraw Trait—as above—and attempt to make their escape.
@@ -482,8 +458,6 @@ If the Farseer finds herself trapped at the mercy of the Space Marines—a daunt
 Should the Eldar escape with the Halo, it is up to the Kill-team to retrieve it. This is no simple task, as the active Genestealers have become aware of their presence and are now swarming the ship in response. Unfortunately for the Space Marines, the Eldar are masters of misdirection and stealth and have a much easier time avoiding the Genestealers than the Space Marines do. The Eldar use this to their advantage, leading the Battle-Brothers into Tyranid ambushes, or luring them into dead-ends whenever they can. The GM is encouraged to emphasise the confusion and frantic nature of this hunt, beset as the Battle-Brothers are by Genestealers.
 
 To locate the retreating Eldar force, the Battle-Brothers can take a number of routes. First, they can simply attempt to track the fleeing xenos, though their Warp Jump Generators make this uniquely difficult. Unfortunately, though the Farseer has no such device, and would thus provide the Battle-Brothers with a continuous trail, the Warp Spider Exarch uses his mastery over the Warp Jump Generator technology to bring the Farseer with him for brief jumps. To track the Eldar, a Battle-Brother must make a Hard (–20) Awareness or Challenging (+0) Tracking Test. Should he succeed, the Battle- Brother can follow the Eldar until the xenos next use their Warp Jump Generators. Should a Battle-Brother score three Degrees of Success on his Awareness or Tracking Test, he is able to roughly guess where the Eldar intend to reappear. If a Battle-Brother achieves four or more Degrees of Success on such a Test, the Kill-team actually tracks the Eldar down before
-
-14
 
 #### NPC Combat
 
@@ -551,8 +525,6 @@ If the Battle-Brothers distinguish themselves in the battle, bring death to the 
 
 • Xenos-Fang Trophy: An imposing fang rent from the maw of an alien beast of one variety or another, this is a hard-won token of the Watch-Captain’s respect. A Battle-Brother wearing this mark gains a +10 bonus to Intimidate Tests. Additionally, he gains 2 additional Requisition Points for his Kill-team when participating in any mission under the command of Captain Fangtaker. • Rune of the Hunter: Watch-Captain Fangtaker has a Fenrisian’s ingrained respect for the skilled hunter who listens and waits before striking with his full force. This rune marks the bearer as a keen observer, shrewd and ferocious in equal measure. A Battle-Brother wearing this honour may Assist (see page 204 of the Deathwatch Core Rulebook) allies within ten metres with Silent Move and Shadowing Tests they must make by guiding them through the shadows. • Fenrisian Charm: Eldar Farseers are renowned seers and witches, and to vanquish one of their eldritch lineage is no small deed. A Battle-Brother with this Fenrisian ward against sorcerous powers gains a +10 bonus to Willpower Tests to resist the effects of Psychic Powers.
 
-15
-
 <!-- page 16 -->
 
 ## NPC Enemies
@@ -578,8 +550,6 @@ Movement: 8/16/24/48 Wounds: 20 Armour: Reinforced Chitin (All 4) Total TB: 8 Sk
 ## WARP SPIDER ASPECT WARRIOR
 
 Aspect Warriors are Eldar champions who hone themselves in one specific form of warfare. In the case of Warp Spiders, this means becoming adept at rapid ambushes appearing out of the æther with their Warp Jump Generators to deliver a fatal blow before their prey even realises the danger.
-
-16
 
 #### Warp Spider Aspect Warrior (Elite)
 
@@ -609,8 +579,6 @@ doing this, the Exarch and every Warp Spider in his squad (as well as any incapa
 
 The Warp Spider Exarch may move at double his normal Movement rate using the Warp Jump Generator, ignoring all intervening terrain and obstacles in the process. He may optionally try to linger in the Warp for fractions of a second longer to travel 2d10 metres farther, but should the Warp Spider Exarch roll a result of double 1s for this additional distance, he must pass a Hard (–20) Pilot (Warp Jump Generator) Test or fail to return to reality. Should he pass the Test, he can only take a Half Action on his next Turn as he staggers back into the material universe.
 
-17
-
 <!-- page 18 -->
 
 #### Farseer (Master)
@@ -620,8 +588,6 @@ The Warp Spider Exarch may move at double his normal Movement rate using the War
 (10) (11) 50 45 35 40 57 64 76 61 48
 
 Movement: 5/10/15/30 Wounds: 30 Armour: Eldar Rune Armour† (All 6) Total TB: 4 Skills: Acrobatics (Ag), Awareness (Per) +20, Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge (Ag) +10, Lore: Forbidden (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int) +20, Inquiry (Fel) +10, Invocation (WP), Psyniscience (Per) +20, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic) (Int). Talents: Blademaster, Exotic Weapon Training (Shuriken Pistol, Witchblade), Favoured by the Warp, Foresight, Improved Warp Sense, Psy Rating 6, Warp Conduit, Warp Sense. Traits: Unnatural Agility (x2), Unnatural Willpower (x2). Psychic Powers: Mind War, Veil, and all Psychic Powers from the Divination and Telepathy disciplines. Weapons: Shuriken Pistol (30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Rld 2 Full; Reliable), Witchblade (1d10+14; Pen 6; Power Field, Balanced). Gear: Spirit stones††, ghosthelm†††, runes of warding and witnessing††††. †Eldar Rune Armour: Whenever the Farseer suffers a hit, she may make a Very Hard (–30) Focus Power Test as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the numeric result of the Focus Power Test is lower than her PR, she simply negates the hit entirely instead. ††Spirit Stones: Once per Combat Encounter, the Farseer may tap into the power of her fallen predecessors to use a Psychic Power as a Free Action. †††Ghosthelm: Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. While wearing a ghosthelm, the Farseer may take a Challenging (+0) Willpower Test to remain unaffected by Psychic Phenomena or Perils of the Warp. The effects of the result rolled on Table 6–1: Psychic Phenomena or Table 6–2: Perils of the Warp (see pages 188-189 of the Deathwatch Core Rulebook) still occur and may affect others or the environment. ††††Runes of Warding and Witnessing: Farseers carry countless trinkets, esoteric devices, and runes, all designed to enhance their psychic abilities and diminish those of their adversaries. All enemy psykers within 20m must add an additional +10 to all rolls they make on both Table 6–1: Psychic Phenomena and Table 6–2: Perils of the Warp (see pages 188–189 of the Deathwatch Core Rulebook). The Farseer subtracts –10 from all rolls she makes on either Table.
-
-18
 
 #### Eldar Psychic Powers
 
@@ -703,11 +669,7 @@ total 〔 〕 FATE POINTS: current〔 〕
 
 #### current CORRUPTION: 〔 〕
 
-12
-
 TM
-
-19
 
 <!-- page 20 -->
 
@@ -794,8 +756,6 @@ Psy Rating: 〔 _____ 〕 ___________________________ __________________________
 4
 
 Smite Inspire Short Range Telepathy Might of the Ancients Iron Arm
-
-20
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -947,8 +907,6 @@ Increases Strength Bonus, see page 216.
 
 1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
-21
-
 <!-- page 22 -->
 
 #### Brother elyas
@@ -980,8 +938,6 @@ Personal
 Secondary Heart/Ossmodula/Biscopea/ Haemastamen: You gain the Unnatural Strength and Toughness Traits. Larraman’s Organ: You do not suffer from Blood Loss. Catalepsean Node: You suffer no penalties to Perceptionbased Tests when awake for long periods of time. Preomnor: You gain +20 to Toughness Tests against ingested poisons. Omophagea: You may gain a Skill or Skill Group by devouring a portion of an enemy. Multi-Lung: You may re-roll any failed Toughness Test for drowning or asphyxiation. In addition, you gain a +30 to Toughness Tests made to resist gases, and may re-roll failed results. Occulube and Lyman’s Ear: You gain the Heightened Senses (Sight and Hearing) Talents, +10 to relevant Awareness Tests.
 
 Sus-an Membrane: You may enter suspended animation. Oolotic Kidney: You may re-roll any failed Toughness Test ro resist poisons and toxins, including attacks with the Toxic Quality. Neuroglottis: You may detect any poison or toxin by taste with a successful Awareness Test. You gain a +10 to Tracking Tests against a target you have tasted. Mucranoid: You may re-roll any failed Toughness Tests caused by temperature extremes. Betcher’s Gland: You may spit acid as a ranged weapon with the following profile: Range: 3m; Damage: 1d5; Pen 4; Toxic. If you hit your target by 3 or more Degrees of Success, you have blinded him for 1d5 Rounds. Progenoids: These may be retrieved with a successful Medicae Test. Black Carapace: While wearing Power Armour, enemies do not gain a bonus to hit you due to your size.
-
-22
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -1211,8 +1167,6 @@ Mk VII Power Armour Power Fist Jump Pack Bolt Pistol 3 Frag and 3 Krak Grenades 
 
 TM
 
-23
-
 <!-- page 24 -->
 
 Character Name: Rank: Player Name:
@@ -1254,8 +1208,6 @@ Effects: Effects:
 Increases movement, see page 216.
 
 ## OATH:
-
-24
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -1337,11 +1289,7 @@ total 〔 〕 FATE POINTS: current〔 〕
 
 #### current CORRUPTION: 〔 〕
 
-13
-
 TM
-
-25
 
 <!-- page 26 -->
 
@@ -1424,8 +1372,6 @@ Deathwatch Training
 Psy Rating: 〔 _____ 〕 ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 –
-
-26
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -1575,8 +1521,6 @@ Increases Strength Bonus, see page 216.
 
 1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
-27
-
 <!-- page 28 -->
 
 #### Brother lucian
@@ -1604,8 +1548,6 @@ Acrobatics (Ag) o o o o Awareness (Per) n n o o Barter (Fel) n o o o Blather (Fe
 Secondary Heart/Ossmodula/Biscopea/ Haemastamen: You gain the Unnatural Strength and Toughness Traits. Larraman’s Organ: You do not suffer from Blood Loss. Catalepsean Node: You suffer no penalties to Perceptionbased Tests when awake for long periods of time. Preomnor: You gain +20 to Toughness Tests against ingested poisons. Omophagea: You may gain a Skill or Skill Group by devouring a portion of an enemy. Multi-Lung: You may re-roll any failed Toughness Test for drowning or asphyxiation. In addition, you gain a +30 to Toughness Tests made to resist gases, and may re-roll failed results. Occulube and Lyman’s Ear: You gain the Heightened Senses (Sight and Hearing) Talents, +10 to relevant Awareness Tests.
 
 Sus-an Membrane: You may enter suspended animation. Oolotic Kidney: You may re-roll any failed Toughness Test ro resist poisons and toxins, including attacks with the Toxic Quality. Neuroglottis: You may detect any poison or toxin by taste with a successful Awareness Test. You gain a +10 to Tracking Tests against a target you have tasted. Mucranoid: You may re-roll any failed Toughness Tests caused by temperature extremes. Betcher’s Gland: You may spit acid as a ranged weapon with the following profile: Range: 3m; Damage: 1d5; Pen 4; Toxic. If you hit your target by 3 or more Degrees of Success, you have blinded him for 1d5 Rounds. Progenoids: These may be retrieved with a successful Medicae Test. Black Carapace: While wearing Power Armour, enemies do not gain a bonus to hit you due to your size.
-
-28
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -1644,8 +1586,6 @@ total 〔 〕 FATE POINTS: current〔 〕
 3
 
 #### current CORRUPTION: 〔 〕
-
-8
 
 TM
 
@@ -1835,8 +1775,6 @@ Mk VII Power Armour Chainsword Bolt Pistol 3 Frag and 3 Krak Grenades Combat Kni
 
 TM
 
-29
-
 <!-- page 30 -->
 
 Brother Lucian
@@ -1878,8 +1816,6 @@ Effects: Effects:
 Increases movement, see page 216.
 
 ## OATH:
-
-30
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -1954,8 +1890,6 @@ total 〔 〕 FATE POINTS: current〔 〕
 2
 
 #### current CORRUPTION: 〔 〕
-
-9
 
 TM
 
@@ -2046,8 +1980,6 @@ Deathwatch Training
 Psy Rating: 〔 _____ 〕 ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 –
-
-32
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
@@ -2227,8 +2159,6 @@ Secondary Heart/Ossmodula/Biscopea/ Haemastamen: You gain the Unnatural Strength
 
 Sus-an Membrane: You may enter suspended animation. Oolotic Kidney: You may re-roll any failed Toughness Test ro resist poisons and toxins, including attacks with the Toxic Quality. Neuroglottis: You may detect any poison or toxin by taste with a successful Awareness Test. You gain a +10 to Tracking Tests against a target you have tasted. Mucranoid: You may re-roll any failed Toughness Tests caused by temperature extremes. Betcher’s Gland: You may spit acid as a ranged weapon with the following profile: Range: 3m; Damage: 1d5; Pen 4; Toxic. If you hit your target by 3 or more Degrees of Success, you have blinded him for 1d5 Rounds. Progenoids: These may be retrieved with a successful Medicae Test. Black Carapace: While wearing Power Armour, enemies do not gain a bonus to hit you due to your size.
 
-34
-
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 
 Scrutiny (Per) n o o o Search (Per) n o o o † Secret Tongue (Int) o o o o _______________________ o o o o _______________________ o o o o Security (Ag) o o o o Shadowing (Ag) o o o o Silent Move (Ag) n n o o Sleight of Hand (Ag) o o o o † Speak Language (Int) o o o o High Gothic o n o o Low Gothic o n o o _______________________ o o o o Survival (Int) o o o o Swim (S) n o o o † Tactics (Int) o o o o _______________________ o n o o Tech-Use (Int) o o o o Tracking (Int) o n o o † Trade (Int) o o o o _______________________ o o o o Wrangling (Int) o o o o _______________________ o o o o
@@ -2266,8 +2196,6 @@ total 〔 〕 FATE POINTS: current〔 〕
 4
 
 #### current CORRUPTION: 〔 〕
-
-20
 
 TM
 
@@ -2459,8 +2387,6 @@ Mk VII Power Armour Boltgun 3 Clips of Kraken Rounds Chainsword Bolt Pistol 3 Fr
 
 TM
 
-35
-
 <!-- page 36 -->
 
 Brother Skold
@@ -2502,8 +2428,6 @@ Effects: Effects:
 Increases movement, see page 216.
 
 ## OATH:
-
-36
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014.
 

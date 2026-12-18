@@ -215,7 +215,7 @@
     },
     {
      "cells": {
-      "Name": "Vespid Neutron Blaster†††",
+      "Name": "Vespid Neutron Blaster††",
       "Class": "Basic",
       "Range": "30m",
       "RoF": "S/–/–",
@@ -241,6 +241,11 @@
     407.1
    ],
    "y": 457.0,
+   "footnotes": [
+    "† Attacks from the Airbursting Fragmentation Launcher explode immediately above the target. As long as there is at least five metres of",
+    "†† Neutron Blasters only function when wielded by a Vespid.",
+    "‡ The bearer of these weapons need not be able to see his target to use them, but he must be aware of it. He does not suffer from the"
+   ],
    "zone": {
     "x0": 40.4,
     "x1": 603.8,
@@ -267,8 +272,7 @@
      646.5,
      650.0,
      660.5,
-     664.0,
-     673.5
+     664.0
     ]
    }
   },
@@ -346,6 +350,7 @@
    ],
    "y": 68.5,
    "footnotes": [
+    "† A Tyranid creature can fire only single shots from its Spine Fists unless it has the Swift Attack or Lightning Attack talents. Creatures",
     "Note that the rules for dealing with Tyranid psychic"
    ],
    "zone": {
@@ -495,7 +500,7 @@
    ],
    "y": 553.5,
    "footnotes": [
-    "†If the grenade does any Damage, then, each round after the first, check for another target at random (friend or foe) within d5 metres"
+    "†† This weapon follows the rules for the Flame special quality except that it does not set targets on fire."
    ],
    "zone": {
     "x0": 91.4,

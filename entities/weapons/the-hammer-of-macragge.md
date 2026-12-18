@@ -24,7 +24,3 @@ class: ["Melee"]
 A potent and revered relic of the Ultramarines Chapter, the Hammer of Macragge has long remained aboard the Battle Barge of the Ultramarines Second Company in a shrine of honour. The Hammer of Macragge has been wielded against foes of the Imperium for millennia, and it contains powerful ancient technology that is little understood in the 41st millennium.
 
 _Source: DW Ultramarines Extra Characters, p. 3_
-
-## Table notes
-
-- *The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait. (DW Ultramarines Extra Characters, p. 3)

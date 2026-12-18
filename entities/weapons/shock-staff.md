@@ -42,3 +42,8 @@ _Source: DH1 The Inquisitor's Handbook, p. 164_
 These are simple plasteel or wooden lengths with a singlesetting shock emitter housed in a fixture at the far end, often ornamented into an Imperial or naval icon. These are a frequent site in the low-decks, used to encourage indentured slaves and ratings to improve their work. Many press gangs also use shock-staffs to recruit new crewmen for their ship.
 
 _Source: RT Core Rulebook, p. 133_
+
+## Table notes
+
+- † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 256)

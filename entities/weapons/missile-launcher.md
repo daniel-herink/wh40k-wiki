@@ -53,6 +53,7 @@ _Source: DH2 Core Rulebook, p. 155_
 
 ## Table notes
 
+- † Damage, Penetration, and Special Qualities are determined by the ammunition (e.g. the grenade or missile) fired. (DH1 The Inquisitor's Handbook, p. 178)
+- † Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired. (DH1 The Inquisitor's Handbook, p. 252)
 - †The Dam, Pen and Special of Launcher weapons is dependant on the grenade or missile used. (BC Core Rulebook, p. 156)
-- †The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used. (OW Core Rulebook, p. 176)
 - †The damage, penetration, and special qualities of these weapons are dependent upon the grenade or missile used. (DH2 Core Rulebook, p. 153)

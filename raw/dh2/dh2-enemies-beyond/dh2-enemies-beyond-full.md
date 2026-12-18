@@ -15,7 +15,7 @@ body_font_size: 10.0
 
 <!-- page 2 -->
 
-1
+
 
 <!-- page 3 -->
 
@@ -155,8 +155,6 @@ As they moved uphive, each new level revealed new horrors, nightmares of flayed 
 
 “Interesting. So this is her parlour,” Isen noted. They all looked as he indicated the huge portrait dominating one wall. Lady Cassia Kotromahn, infamous first daughter of one of Hive Desoluem’s rulers, as perfect, elegant, and deadly as the xenos blade held in one velvet-gloved hand. Even they had heard the hive tales of her many duels. She never lost, she never repeated the intricate scars she sliced into her opponents, and she always ensured each new scar she left was more memorable than the last.
 
-4
-
 Nasi turned and found herself staring at the silverfall curtain. She hadn’t seen one of these rare archaeotech devices since she’d abandoned her own Apex life here for downhive excitement and then service to Karlzan. It was entrancing as it flowed like soft fabric, and even more so as she thought of the elaborate power fields needed to liquify and guide the metal. Wait a second. Power?
 
 “Power’s dead on this level,” she said worriedly. “How is this silverfall still working?” Her reflection in the liquid mirror stared back at her, then suddenly broken into a smile and shifted into a face Nasi had only seen once before, moments ago. On a portrait.
@@ -261,8 +259,6 @@ The tale of Inquisitor Quixos is the quintess ential tragedy of Inquisition, the
 
 By the time Inq uisitor Gregor Eisenhor n tracked him to his lair, Quixos w as corrupted beyond physical recognition, surrounded by insane psykers and pet abom inations he had bound into Daemon hosts and even into th e sword he carried. He had lost all s ight of his calling, spr eading treachery within the Inquisition and co mmitting atrocities su ch as the Spatian Gate disaster to fu rther his aim of accum ulating psykers and Warp-tainted artefacts. And yet even at the moment of his execution, Quixos in sisted to Inquisitor Eise nhorn that he alone was on the right p ath, able to turn the W arp back on itself and save the Imperium.
 
-7
-
 <!-- page 9 -->
 
 It is bad enough that unrestrained psykers and raw natural disaster can birth a daemonic invasion, but the Ordo Malleus must also combat the most heinous crime against humanity, and against all mortal life: the deliberate conjuration of Daemons. The heretics who indulge in such works take advantage of existing weaknesses, seeking out foul shrines in Warp-haunted places or subjecting psykers to bloody torments to force open their connection with the Immaterium. But there are also ways to create such weaknesses and faults, exploiting the Warp’s ability to be shaped by will and pattern. Carefully ritualised acts honed over millennia of arcane studies focus mundane obscenities and atrocities into a battering ram against reality. A simple murder might cause a brief flurry in the Warp; a homicidal betrayal by a trusted friend, carried out at the culmination of a long period of ritualised torment, including patterns and fetishes that hold meaning for the Ruinous Powers, reverberates through the Warp like a thunderclap.
@@ -272,8 +268,6 @@ Once it manifests in the material realm, a Daemon’s days as a physical entity 
 With lengthy manifestations so hard to maintain, the possession of a living host offers an alternative foothold. Once again, the Daemon exploits the nature of humans as a psychicallygifted species: except for the soulless Untouchables, even the bluntest of human minds generates a small spark in the Warp and so hosts a tiny flicker of soul. In possession, the Daemon overwhelms that spark and replaces it with its own foul light.
 
 Possession offers the Daemon a solid form, one which does not require an exhausting labour of will to continue existing outside of the Warp. Even with such a home, however, its position is still precarious. Human vessels are a fine fit, but the Daemon is still an intruder, and given enough time its power distorts, degrades, and consumes its stolen body. A Daemons relying on possession to remain in reality must take care not to break its vessels and may have to possess human after human to survive. The creators of Daemonhosts, meanwhile, often deliberately restrain their foul creations from using their full power, trying to keep the mortal and daemonic halves of their servant in some kind of equilibrium.
-
-8 Chapter I: Malleus
 
 ## In the Service of the Hammer
 
@@ -303,8 +297,6 @@ After an incursion has been vanquished and all the Warp’s mortal vessels and i
 
 Valued assets such as Space Marines or Officio Assassinorum agents (or possibly novice Acolytes not prepared for such truths) might be mind-wiped, although the fierce debates about how effective this is are unlikely to ever end, for while the mind may not remember, the soul can never forget. Harsh as this is, the archives of the Ordo Malleus record too many times when soft-heartedness undid an Inquisitor, a hive, or an entire world. Whether it is a single round through the skull of a pleading witness, or the Exterminatus of a world of billions, those of the Ordo Malleus must be prepared to drench their hands in blood.
 
-9 Chapter I: Malleus
-
 <!-- page 11 -->
 
 ## Puritans and Radicals
@@ -322,8 +314,6 @@ The work of the Ordo Malleus distils the temptation to Radicalism into an almost
 Few Inquisitors fling themselves headlong into Radicalism at the outset of their careers—neither the Ordo Malleus or the Inquisition as a whole could have survived without learning how to police its new and aspiring members. While some cunning Radicals have succeeded in advancing their equally far-gone protégés to become Inquisitors themselves, by and large the Ordos have kept their new members within stable and orthodox bounds. A taste for Radical thought is more likely to develop as part of the work of the Inquisition itself.
 
 Even setting aside the poor souls who fall victim to daemonic weaponry (such as the tragic and infamous wounding of Inquisitor Quixos), the Daemon is cunning and protean, able by its nature to flow into shape around its adversary’s mind. Anger, pride, ambition, despair, vengeance—all offer cracks through which wonderful enticements are glimpsed. Some see the power to destroy the enemy with its own energies. Others feel the pride saying that those who succumbed and fell were weak, that this time it will be different, that they are only taking a small step and are still in control. The Daemon needs only the slow turn of morality, so that simple knowledge and curiosity seem innocent, free of consequence or moral dimension; even the lure of noble self-sacrifice is a deadly weapon, when fanned into false and selfish fantasies of heroic martyrdom.
-
-10
 
 ### The Taxonomy of Radicalism
 
@@ -351,8 +341,6 @@ After abstract knowledge comes concrete practices and forbidden artefacts. While
 
 Inquisitors easily rationalise the collection of a heretical library, or the addition of an unhallowed device or ritual to an arsenal. Only a few are driven by extremity or drawn by their own dark thoughts into the final descending arc of Radicalism, though—actual trafficking with the creatures of the Warp. There are many known ways to trap and bind a Daemon, and the Radicals who utilise them of course defend such tactics. They point to the power it grants them to battle these enemies, even claiming a sort of symbolic justice in this. They also claim that a bound Daemon is a tiny sliver of strength stolen from the Ruinous Powers, weakening them just that little for as long as it is unable to return to the Warp and reunite with its master. Those straddling the line between Radicalism and outright heresy even say that unbound Daemons are a mixed threat, convincing themselves that Inquisitors can treat with and learn from such entities as though they were simply another kind of mortal principality. Inquisitors who reach this point, no matter how they protest their superior insight and higher goals in defence of humanity, have surely lost the last traces of their kinship to the human race and are walking into the maw of damnation.
 
-11 Chapter I: Malleus
-
 <!-- page 13 -->
 
 ## To be an Acolyte
@@ -370,8 +358,6 @@ Inquisitors who take on skilled Acolytes—in the belief that strong will can be
 To this other side, to those who hope to teach their recruits the necessary skills, the strength to withstand the daemonic is a transcendent thing, granted as a benediction of the Emperor to those humble enough to look outside their flawed and imperfect selves. Their counter-argument holds that every heretic ever to fall to the clutches of the Warp once believed the daemonic was easy to resist, and that optimism about human improvability flies in the face of whole libraries’ worth of evidence going back to the founding of the Inquisition itself. Filling a warband with adept but weak-spirited Acolytes, they say, risks not only defeat but disasters such as daemonic possessions or worse.
 
 An Inquisitor whose primary requirement is ironclad faith might seek recruits from the crucible-like training environments of organisations such as the Adeptus Ministorum, the Adeptus Arbites, and the Astra Militarum Officio Prefectus. Such Acolytes have the aggressive martial skills their Inquisitor so needs, but without careful balancing of recruitment, a warband can become too blunt an instrument, expert at savagery but devoid of finesse.
-
-12 Chapter I: Malleus
 
 Inquisitors who recruit for expertise and train for spiritual fortitude could have more conventionally-balanced warbands capable of combat, scouting, espionage, and political dealing, but such groups might also rely on a solid core of Ecclesiarchy confessors, drill abbots, and indoctrination experts. Their presence is testament to the importance of steeling new Acolytes’ resolve, and sometimes like-minded Inquisitors might even jointly support and share a particularly capable training cadre.
 
@@ -395,8 +381,6 @@ It is against the anarchic, soul-consuming backdrop of the Pandaemonium that the
 
 It is the duty of the Ordo Malleus Inquisitors and their Acolytes within Askellon to resist this threat, a task that has claimed innumerable souls, both courageous and craven, and can never end. While it remains the duty of every servant of the Emperor, the task of combating the daemonic in Askellon falls to those pledged to the service of the Ordo Malleus, a calling that few escape with their mortal souls intact.
 
-13 Chapter I: Malleus
-
 <!-- page 15 -->
 
 ### A Chamber Diabolis
@@ -406,8 +390,6 @@ For as far back as the fragmentary annals of the Askellian histories relate, Inq
 To better interact with the sector rulers and the other nobles of the ancient Askellian lines, millennia ago a group of Ordo Malleus Inquisitors began referring to themselves as the Askellios Vigilant to disguise any hint of their Inquisitorial leanings (or even their true offices in many cases) when dealing with the lords who ruled Askellon. This title often became known in spires and palaces to represent what the lords thought were roving confessors or itinerant exorcists, and many of the Vigilant were respected and welcomed in the highest settings across the sector. Some of the Lords of Askellon even held them in superstitious awe, as if the lords and ladies knew that even they could not escape damnation and only the true servants of the Emperor could save their wretched souls. This only fed the growing suspicions that many of these Inquisitors held concerning the lords and the origins of the sector, and drove them to increase the levels of interaction so as to prize more of the sector’s secret histories from the grip of its elite.
 
 Thus, Ordo Malleus Inquisitors operating under the guise of the Askellios Vigilant worked to penetrate the insular circles of the Lords of Askellon, and in a far more effective manner than other Inquisitors. Those of the Ordo Hereticus often operated too bluntly to ingratiate themselves with the ancient ruling families, and those of the Ordo Xenos had more pressing matters, launching new Wars of Purgation to eradicate newly discovered species or stamp out any resurgence of existing alien empires.
-
-14
 
 As the centuries ground on, this coalesced into something approaching a formal arrangement. Agents of the Askellios Vigilant evolved to fill consular roles in the courts of numerous sector, subsector, and planetary rulers, as well as those of successful mercantile interests. Such roles were never fulfilled by actual Inquisitors but by their Acolytes, though several of the latter went on to attain high rank later in their careers.
 
@@ -439,8 +421,6 @@ Many of the Vigilant long kept any such affiliation a secret, even from their fe
 
 Some hold that Lady Romonav used some manner of alchaemical-based mental domination to force her husband to declare the sector’s secession. In doing so, they say, she brought the costly Inquisition war to a halt before it could lead to the decimation of Askellon’s Inquisitors, albeit at the cost of untold millions of the sector’s finest troops and nearly the entire population of Vaxi itself. Others relate that she engineered the slaughter for other purposes, perhaps to deny dark gods the ritual fodder needed to bring forth a mammoth daemonic incursion on that world, or that she may have been acting under the command of enigmatic aliens who foresaw the need for these human deaths to prevent their own harm in the future. Even more terrible, some dare hint that she was never there at all, having been replaced by a fell power who pulled the hidden strings that led to the massacre for reasons mere mortals could never comprehend. She was never seen again after Lord Romonav’s horrid poisoning a year later. This added more credence to theories that there were forces far darker than imagined behind the Atrocity, buried deeply in layers of conspiracy and deception, and perhaps leading, as is the case for so many horrors, to the Ruinous Powers.
 
-15 Chapter I: Malleus
-
 <!-- page 17 -->
 
 #### Aftermath of the Atrocity
@@ -452,8 +432,6 @@ Prior to the Vaxi Atrocity, the secretive group of Ordo Malleus Inquisitors acti
 That goal was to prove a link between the Lords of Askellon and the Pandaemonium, for these Inquisitors had long suspected that the two were somehow intertwined. The generations of effort that their agents had undertaken as counsellors to the powerful had only grown any initial suspicions; this grindingly slow approach was the only one that would illuminate what millennia of darkness had kept buried and forcibly forgotten. Their Warp-savants seemed to offer proof that the Great Storm appeared to wax and wane in response to the prosperity and power of several of the most ancient of Grand Worlds, as if it had a malefic sentience and was goaded by tortured souls screaming for vengeance, perhaps drawing on the power of the Warp to drive their fury. Other Vigilant sages devoted to the many dark histories of the region suspected that the Lords of Askellon had made some manner of pact with forbidden forces linked to the Pandaemonium, binding themselves and their sector together for all time. These Inquisitors knew that proving any manner of link, though, would be the work of many lifetimes, and the truth of it would only be known long after their own deaths. Nothing, even a solemn vow sworn to another bearer of the Inquisitorial Seal, would divert these Ordo Malleus Inquisitors from their goal.
 
 And so, in the wake of the Vaxi Atrocity, the Inquisitors of the Askellios Vigilant brutally expunged and then painstakingly rebuilt their hidden network in the Askellon Sector. In this they were aided by circumstance, for the sector was plunged into an age of anarchy and uncertainty as numerous, individually insignificant wars and conspiracies blossomed, serving together to mask their activities from otherwise distracted eyes. As so many Inquisitors appeared to abandon the sector, so those of the Ordo Malleus became even more entrenched. Entire networks of perfectly loyal servants and agents were purged so that, over a period of years, the entire structure could be rebuilt without other Inquisitors ever knowing of it. In the last decades, this necessarily brutal process has been completed and now many thousands of contacts, hundreds of Acolytes, and as many as a dozen hidden Inquisitors are insinuated within the sector—all without the slightest hint of their presence.
-
-16 Chapter I: Malleus
 
 The purpose of this sprawling network is to remain secret until such time as its most deeply-insinuated agents finally unlock the last inner chamber of the Lords of Askellon and learn their darkest secrets, and the true nature of the Pandaemonium and what drives it. In all likelihood, this can only take place in the midst of star-spanning bloodshed that might see much of Askellon incinerated to prevent even greater soul-devouring carnage, and so these Inquisitors of the Ordo Malleus prepare for what they have every cause to regard as the war to end all things. For the architects of this great conspiracy, some of whom are said to slumber in protective cold, stasis-shielded crypts at the core of a hidden fortress long thought lost, that is exactly what it represents.
 
@@ -478,8 +456,6 @@ C
 These Space Ma rines of the Ordo Mall eus’ Chamber Militant are amongst the mightiest soldiers, and deadliest psykers, that humanity has produced. So puissant are the Grey Knights that they mo re commonly operate not in companies but in in dividual squads. The Chapter only masses in greater strength to m eet the direst calamity, such as the Daem on Primarch Angron’s manifestation in the F irst Armageddon War. Th e Grey Knights are the swiftest spear and the keenest sword at a n Inquisitor’s call. Alt hough the vainer amon g the Ordo Malleus mig ht tell themselves they h ave this Chapter at their command, the truth is that they are extending invitations to the knights of Ti tan, not issuing summo ns.
 
 The forms that the enemies of the Ordo Malleus of the Askellon Sector take are manifold and their sins as varied and numerous as the Daemons of the Warp. The end result should any of their heresies ever reach fruition is invariably the same, however, and the journey each takes towards such an end depends greatly upon which of the four great powers of the Immaterium the cult chooses to beseech for the power to achieve its invariably deluded goals. While entire forbidden libraries of past, present, and even future heresies exist, their essential characteristics boil down to which of the four Ruinous Powers is the source.
-
-17 Chapter I: Malleus
 
 <!-- page 19 -->
 
@@ -533,8 +509,6 @@ Askellon is plagued with mortals who believe themselves capable of harnessing th
 
 As with so many of Mankind’s interactions with the powers of the beyond, it is rare indeed for those dedicated to Tzeentch to harness the power of Chaos to their own advantage, at least without a terrible price to pay. Invariably, Man’s ambition overreaches his ability and he is destroyed along with all his dreams of power, as the entire edifice of his hubris comes crashing down upon him. Tzeentch has no concern whatsoever for the fate of the Askellon Sector, but should the power of change find an egress point through the Pandaemonium, the entire universe might be transformed into an impossibly complex and anarchic web of power constructed as a dark mirror of the riotous currents of the Warp.
 
-19 Chapter I: Malleus
-
 <!-- page 21 -->
 
 #### Nurgle—The Plague Father
@@ -544,8 +518,6 @@ It is the essential nature of the Ruinous Power known as Nurgle to bring down al
 In the Askellon Sector, Inquisitors have long measured the inexorable ebb and flow of Nurgle’s power. Observations made over many centuries liken the waxing and waning of the power of the Pandaemonium to the cycle of infection, decay, and rebirth for which the Plague God is so well known. As the storms rise, so the taint of the Warp, whether it takes the form of a spiritual or physical malaise, takes root, slowly spreading throughout a population before exploding in an epidemic. All that remains is ruin and corruption, and a period of deceptive calm sets in as unseen life stirs below. Inevitably, disease erupts from the ruins, beginning anew the cycle of life and death.
 
 Those who dedicate themselves to the Plague God seek to sow the seeds of corruption—or, as they see it, bestow the blessings of their beneficent lord—upon their fellow man. Though they court the most hideous forms of decay, they do not necessarily bear the outward signs of their taint; some exist in plain sight, seemingly pure in every way yet seething inside with the blessings of their Grandfather. Others are so hideous in form and appearance that they dare not show their faces at all, lurking in the shadows and living in the cracks until such time as the call to rise up and spread their contagion comes. On each occasion of death and rebirth, the power of Nurgle increases an iota more than it decreases, so that incrementally, throughout the ages, the Plague God’s power grows, all but unseen except by the servants of the Ordo Malleus and by the Plague God’s own hidden worshippers.
-
-20
 
 #### Slaanesh—The Prince of Chaos
 
@@ -591,8 +563,6 @@ The solution was simple, and one which Eldrik is known to have taken some person
 
 Shortly after, all three houses were extinct, their epicurean scions slumped dead at the tables of their great feasting halls.
 
-21 Chapter I: Malleus
-
 <!-- page 23 -->
 
 ### The Catacalixian Heresy
@@ -600,8 +570,6 @@ Shortly after, all three houses were extinct, their epicurean scions slumped dea
 The Catacalixian Heresy appeared in the Askellon Sector soon after the Chialistica, though the two are not believed to be linked in any way beyond the fact that the Vaxi Atrocity paved a way for their emergence in the sector. The Heresy takes the form of a series of coded warnings relating to the imminent collapse of the Imperium’s power across the entire Segmentum Obscurus, warning that such a fate has already befallen several unnamed nearby sectors and shall soon come down upon Askellon. This aberrant philosophy appears to be spreading along the worlds of the region by way of trans-sector shipping, suggesting that travellers coming into the sector from neighbouring regions are preaching their warning to others they encounter along the way.
 
 Of particular concern is the fact that the Catacalixian Heresy appears not to have taken hold of the greater masses, as so many doomsday sects do, but instead has swept through the upper echelons of the region’s adepta. It has found a home of sorts in the hearts of those whose existence or station grants them a perspective denied to most men, such as starfaring Chartist Captains and Rogue Traders, senior adepts of the Adeptus Ministorum and the Adeptus Administratum, and, most disturbingly, some Inquisitors. There are plenty who hold that when such highly-ranked servants of Terra believe that doom is descending upon the Imperium, then surely the end is at last nigh.
-
-22 Chapter I: Malleus
 
 ### The Storm Masters
 
@@ -641,8 +609,6 @@ What gorged itself on such a feast is the cause of much worry within the Ordo Ma
 
 Another series of attacks was traced back to a small core of ancient but lowly houses whose primary holdings were once located in the Lokhart system. Each house was sequentially purged by a single Callidus Assassin over the course of several months, but despite this many more groups have since attempted to infiltrate or even violently ram their ships into the port for reasons unknown. Some Inquisitors theorise there is something linked to the Warp buried within the station that these seemingly unrelated groups are all desperately questing after—or that whatever is lurking within the structure is calling to them in a voice they cannot resist.
 
-23 Chapter I: Malleus
-
 <!-- page 25 -->
 
 #### The Abyssian Fragments
@@ -656,8 +622,6 @@ The oldest of the texts relates a vision that Kecimii received during a very ear
 Later still, Kecimii was granted visions of hideous, malformed creatures stalking the surface of blighted worlds under the baleful light of cursed stars, and of the first storms to emerge from beyond reality. These descriptions fit no beings listed in Imperial bestiaries and no trace remains to prove they ever existed, but the transcribed accounts are so vivid that few who have read them doubt they describe anything other than actual beings from countless aeons in the past.
 
 Later Fragments describe the establishment of numerous starspanning Askellian civilisations across the long millennia, each rising to great heights of power and domination before abruptly disappearing. Some departed for other systems, but most collapsed from within—their hearts cored out by decay, decadence, war, or conspiracy until each species collapsed to dust and ashes, torn down by the weight of their own corruption.
-
-24 Chapter I: Malleus
 
 Ages passed, and at length the generation ships from distant Terra arrived during a long period of calm in Warp storms, and humanity seeded itself across the worlds of what would become the Askellon Sector. Here the transcriptions become all
 
@@ -723,10 +687,6 @@ itizens of the Imperium hail from all manner of dangerous planets and locations,
 
 Most Inquisitorial visits to Daemon worlds are short-lived and matters of dire necessity. This makes useful information regarding how a planet bathed in Warp energies appears or behaves very rare indeed. The few reliable accounts, however, detail that survival comes at a high cost and a portion of one’s soul is almost always the first down payment. Tales of being hunted by Daemons over changing terrain are common, confrontations with one’s worst fears frequent; seeing friends and loved ones die is a prevailing theme. Natural laws cease to be constants. Rocks bleed or cry out when picked up. Some tales speak of mortals having to reassemble their bodies every morning in order to get up. There is no shortage of madness on these worlds.
 
-26
-
-Chapter II: The War for Souls
-
 ### Daemon World Rules
 
 A character from a Daemon world applies the
@@ -775,15 +735,11 @@ Some Daemon worlds are devoted to a single Chaos God, or ruled by a powerful Dae
 
 When a planet is classified as a Daemon world, it is present in realspace or has been at some time. It is in these rare moments that Imperial agencies such as the Adeptus Astartes might be tasked with reconnaissance of the location. Occasionally, along with lost relics and new insights, survivors are found with sanity and souls intact. The blessed individual who has withstood the horrors of a Daemon world offers the Inquisition unique opportunities. Since most others who are still alive are certifiably insane or catatonic, they are a source of somewhat reliable information which is all but impossible to obtain any other way. Though always sequestered after rescue to ensure safety, many of these people have skill sets far too valuable to leave dormant behind locked doors. Those who make it off these accursed worlds often come from backgrounds that lend themselves to withstanding the horrors of the Warp.
 
-Chapter II: The War for Souls
-
 One characteristic that many of these survivors show is a stronger connection to the Warp. They are forever attuned to disturbances and entities from the other side of the veil. While this skill only seems to be active in realspace, this sensitivity allows them to know when daemonic entities or psychic phenomena are nearby. Those few capable of explaining how it works for them indicate that it is an infusion of colour and brilliance in what is largely a grey world. These rare individuals come to an Inquisitor’s service bearing the scars of exposure. Odd compulsions, night terrors, and paranoia are common among these survivors. Many display wills of steel, forged in their daily resistance to their daemonic homeland, or possess humour bitter and dark to reflect the horrors they have lived through. Knowing this, Inquisitors using Acolytes from a Daemon world maintain a short leash on these individuals, for the threat of corruption is always strong.
 
 #### Sample Daemon World: Infractus
 
 Infractus is a small planet close to the far Rimward edge of the Thule Sub-Sector. A former research colony, the equatorial band of the planet is now a single Warp rift that circumnavigates the orb. Vox transmissions coming from the rift have drawn the attention of the Inquisition, as the dating codes on them seem to be from during the Great Expansion and the time of the Heresy. Attempts to research the emissions have proven to be fruitless thus far as the surface of the landmasses seems to be in constant flux near the rift. Inquisitor Rolf Sortjarl maintains his orbiting listening post trying to decipher the meaning of the messages, but refuses to send anyone to the surface. Despite this, multiple individuals have claimed, even under excruciations or psychic probes, to have come from this world. How they escaped, or who (or what) aided them, is still unknown.
-
-27
 
 <!-- page 29 -->
 
@@ -798,10 +754,6 @@ here most world classifications stem from the types of terrain or lifeforms foun
 #### Life on a Penal Colony
 
 Life on many penal colonies is extremely regimented and heavily monitored. Daily menial labour maintaining the grounds—or more rarely, mining or extracting resources—is designed to tax even the heartiest individual’s energy levels, thereby reducing the incidence of violent encounters. Food is largely bland and heavily processed to inhibit muscle growth and dull the senses. Constant lockdown when not working or eating all but eliminates the ability to hope for a better day. These calculated practices break the wills of the inmates, but even with all of that working against them, human nature knows no limit to its baser instincts.
-
-28
-
-Chapter II: The War for Souls
 
 ### Penal Colony Rules
 
@@ -847,8 +799,6 @@ While this represents the majority of these “colonies,” others are so far re
 
 Those hailing from a penal colony fall mostly into one of two camps: either inmates or their progeny. A few others come from the ranks of guards, gaolers, and wardens who oversee these wretches. Regardless of which group they fall into, those living on a penal colony develop survival strategies to inure themselves to the horrors around them. Many prisoners band together in gangs to provide support, protection, and strength; some rely on intimidation or reputation to keep potential threats at bay. Those unable to cope find their way to their graves, or end up more deeply imprisoned by servitude to fellow inmates. The few able to survive and emerge from this environment stronger and more defined are often the kind needed by both Inquisitors and the Imperial Guard.
 
-Chapter II: The War for Souls
-
 Individuals who have skills and talent outside the norm are often noticed by those with a keen eye for such abilities. Wardens are tasked with readying prison recruits for duty in penal legions as required. At times, an Inquisitor might seek out those with the capacity to move in the world of shadows and depravity, and there are few better places to find those with the resolve and ability than in prison. Working for an Inquisitor brings significantly more freedom, but infinitely more danger than even the highly terminal nature of their service in the Imperial Guard. Still, very few reject an offer made by someone who can make a warden cower.
 
 Penal colonies hold all kinds of criminals and therefore also all kinds of hidden talents. While most doomed to such a world are rough thugs or insane killers, some inmates are gifted thinkers, skilled procurers, rousing orators, or budding technomats who were captured and incarcerated for activities that local rulers deemed heretical or revolutionary (or simply bothersome). Once imprisoned with others of their ilk, they might hone their skills or develop new ones. If ever unleashed upon the Imperium, most are eager to share their new abilities with unsuspecting enemies on the direction of their Inquisitorial masters.
@@ -856,8 +806,6 @@ Penal colonies hold all kinds of criminals and therefore also all kinds of hidde
 #### Sample Penal Colony: Jubilus
 
 Toward the Spinward side of the Asphodel Depths lies the prison planet of Jubilus. Originally designated as a barren dumping ground for the worst specimens of humanity, the reclamation of the planet has seen it become a recruiting ground for one of the most infamous penal legions in Askellon: the Jubilan Sandrats. The Sandrats are known for determination and grit, completing any task set before them even at the cost of every man available. This often leads generals to call on Jubilus to muster troops for particularly deadly missions. Colonel Brigit Venskul is the current commander, instilling in her troops the drive to achieve one final deed to right their previous wrongs. Their distinctive discipline collars also provide a filtration mask that covers the nose and mouth, giving rise to the regiment’s name. To this date, the Sandrats have saved more battles single-handedly than any other current penal regiment in the sector.
-
-29
 
 <!-- page 31 -->
 
@@ -870,10 +818,6 @@ Condemned by Holy Imperial Writ and blockaded by the Imperial Navy, though possi
 uarantine worlds are marked as forbidden for visitation, settlement, or contact of any kind. Some might be seemingly benign verdant spheres, others might be foreboding rocks, but the Imperium has determined there is some terrible threat that outweighs any possible usefulness they might contain. Such threats range from biological agents to xenos species infiltration, and even to possible Warp-taint and other unholy threats. Whatever the catastrophe, potential or historical, it is viewed as a far greater risk than any reward it could bring.
 
 Once the edict is given, the Imperial Navy provides the military and defence systems the situation requires, from message buoys at the outskirts of the system to patrolling ships and orbiting weapons platforms. No unauthorised craft is allowed anywhere near the space and any found are generally destroyed without question. In case of extreme risk to the sector, the human population is often annihilated to prevent any potential escape attempts. Regardless of whether anyone survives this culling, no one is allowed to set foot on those planets without proper authorisation. To be discovered breaking a writ of quarantine is a death sentence.
-
-30
-
-Chapter II: The War for Souls
 
 ### Quarantine World Rules
 
@@ -923,8 +867,6 @@ On some quarantine worlds, the remaining inhabitants are perhaps unaware of thei
 
 Escape from a quarantine world, however, is very different. Leaving under one’s own power is usually met with death at the hands of gunners or interceptor pilots. Any craft detected leaving the planet’s surface is hailed once and then eliminated. Stationed forces, however, must conduct reconnaissance themselves, whether by scans from orbit or aerospace drones and aircraft doing more in-depth sensor sweeps and visual checks from within the atmosphere. It is in these instances that the local populations may attempt to commandeer or stow away aboard these craft, seeking a one-way ticket to the larger orbiting ship where they can hopefully disappear within the ship’s crew.
 
-Chapter II: The War for Souls
-
 #### Quarantine World Characters
 
 Characters from worlds marked for quarantine face immeasurable odds in getting off planet and staying free. Whether the individual lived there at the time of the event, was born afterward, or has been to the surface “liberating” inhabitants or scavenging for ancient relics, anyone who has been past the restriction points of the edict lives on borrowed time. Depending on the nature of the quarantine and the amount of ordnance preventing departure, those who flee risk capture and execution, and therefore must remain on the run. It is no surprise that they seldom ally themselves with any singular group for too long.
@@ -934,8 +876,6 @@ Anyone can come from a quarantine world, for it is the nature of the world or th
 #### Sample Quarantine World: Vapaus
 
 In the middle of the main Warp corridor between Juno and Pellenne lies the Vapaus System, a formerly prosperous mining hub and trading post, now a mere husk. It boasted over ten billion people and a bustling starport, and was a stable layover between the two processional worlds until all communications went offline abruptly sixty years ago. Trade ships that ventured into the system found no activity and most of the inhabitants in a lax, vegetative state. Thus far none have awakened, and those who have dared venture to the planet without fully sealed voidsuit protection have suffered similar fates. The Adeptus Administratum on Juno has declared it a quarantined system and has begun the march of ordnance and defence platforms to the system to ward off traffic; this has not stopped Faceless Traders and hereteks alike from attempting to land and learn more of a possible weapon or secretive life form.
-
-31
 
 <!-- page 33 -->
 
@@ -954,8 +894,6 @@ Weakness of spirit, corruption of character, misuse of psychic powers, and befou
 A mortal possessed by a Daemon is torment made flesh. Destruction surrounds this poor soul and misery follows in his wake. Family, loyalty, and even love of the Emperor are cast aside for the amusement of the Daemon. Some Daemons delight in blazing a path of destruction as wide and hot as possible. Others attempt to sow the seeds of sorrow through subtle manipulation. Most possessing Daemons are banished back to the Warp when found, but some face a different fate—exorcism. Even should the soul of one who was possessed be reclaimed from Chaos, the horrific process almost always entails a succession of suffering and pain that ends in the blessed release of death. A few do, however, survive the rituals and must begin to walk a dark new path.
 
 Freed from the shackles of subservience to a Daemonic master, the Exorcised often finds himself bound by lifelong service to a new cause, short though that life may be. A lucky few select this cause for themselves. They may turn their weakness into a new strength by spending their remaining days as a hunter of Daemons and other corrupted souls, or by filling volumes with their knowledge of the malefic so that others might learn to better combat the denizens of the Warp.
-
-32 Chapter II: The War for Souls
 
 ### Exorcised
 
@@ -1011,8 +949,6 @@ Some Exorcised can even draw remnants of the daemonic power that inhabited their
 
 In the end, though, often their sin threatens to consume them. Their spirits desperate for redemption, they throw themselves into service of the Emperor they betrayed. These are the Exorcised who make the best candidates to serve the needs of an Inquisitor, but their fervour can make them unreliable. Their need to cling to even the faintest of praise that lets them deaden their pain also leads them to invent mysteries and relate imagined tales of betrayal. An Inquisitor must discern truth from well-meaning lies. He must be able to pluck the essence from the ravings of an Exorcised and put the knowledge gained to use in the purging of heretics. In the end, he must know when the time has come to utterly sever the lingering connection between mortal shell and otherworldly influence, through hammer, bolter shell, or flame.
 
-Chapter II: The War for Souls
-
 #### Sample Exorcised Background: “The Everdamned”
 
 Its existence a hushed whisper within Askellian Ordo Malleus circles, this group of hardened survivors is bound in service to the Inquisitor who expelled the Daemons that once inhabited their forms. Many Radicals have sought out its numbers to gain personal insight into the Ruinous Powers. For some of the Everdamned, this service is an act of repentance, to seek out the Emperor’s Forgiveness for their weakness. Other members seek out vengeance against denizens of the Warp, every hopeful that they might encounter their own Daemon to inflict as much pain on it as they themselves suffered. For their mistress and saviour, Inquisitor Miranda Blithia, each is merely one more weapon in her arsenal, to be used and expended in her endless battle against the Enemy Beyond.
@@ -1034,8 +970,6 @@ The Crusader protects his allies from the unholy enemy, both with his martial ab
 A Crusader excels in single combat, taking the fight to the foe to neutralise the threat or buy time for his allies to complete their mission. Although heroic single combat is where he shines, a Crusader can also hold the line against the gibbering tide of horrid foes. A Crusader’s strong defence allows him to survive outnumbered where others would fall. However, even if it means sacrificing himself, a Crusader stands firm so that the side of righteousness wins the day. Often, an inspirational death can turn the tide of a battle as surely as any cleaving strike or accurate shot, and the Crusader knows the true importance is the final defeat of his unholy nemeses, for to lose against such foes is more than mere defeat—it can spell the doom of entire world’s worth of souls.
 
 The Crusader lives to battle the unholy enemies of humanity. One serving in a warband is certain to receive numerous opportunities to test his skills against heretics and deadly xenos. Perhaps the greatest calling for a Crusader is to serve an Inquisitor from the Ordo Malleus, pitting his sword against the Archenemies of Mankind. A sanctified blade is a potent weapon against the daemonic, at least in the hands of a skilled warrior. But even the greatest swordsman is of no use against the Daemon, should he succumb to fear or falter in his faith. A Crusader’s resolve is as strong as his sword arm, ensuring the mental and spiritual fortitude to see the fight through and stand against the unholy foe.
-
-34 Chapter II: The War for Souls
 
 ### Crusader Special Rules
 
@@ -1087,8 +1021,6 @@ Some Crusaders view their position in the warband as bulwarks against the daemon
 
 Characteristics: Fellowship, Toughness, Willpower Skills: Athletics, Command, Medicae, Tech-Use, Trade (Armourer) Talents: Bodyguard, Combat Master, Die Hard, Iron Jaw, Shield Wall, Sound Constitution
 
-35 Chapter II: The War for Souls
-
 <!-- page 37 -->
 
 ### New Elite Advance: Astropath
@@ -1108,8 +1040,6 @@ The Astropath’s connection to the Emperor protects him from the dangers of the
 #### Supreme Telepath
 
 The Astropath is a potent psyker and master of mental powers. When turning his psychic gift to the art of telepathy, the Astropath can push his powers beyond their limits, saved from danger by his bond with the Emperor. Tier: 3 Prerequisites: Fellowship 40, Willpower 50 Aptitudes: Fellowship Effect: Before making a Focus Power test to manifest a power from the Telepathy discipline or the Astropath elite advance, the Astropath may spend a Fate point to increase his psy rating by an amount equal to half his Willpower bonus (rounded down) for that test.
-
-36 Chapter II: The War for Souls
 
 ### Astropath Special Rules
 
@@ -1180,8 +1110,6 @@ Exhibiting his full psychic potential, the Astropath strips back the layers of h
 #### Thought Shield
 
 Drawing on the strength of the Emperor Himself, the Astropath summons a shield of Warp power, the better to protect his mind and soul from psychic and daemonic attack. Many Astropaths attribute such an ability to their strength of faith. Value: 300 xp Prerequisite: Strong Minded Action: Reaction Focus Power: Hard (–20) Willpower test Range: Self Sustained: No Subtype: Concentration Effect: The psyker can choose to use this power when he is the target of a rival psyker’s mind-influencing ability, a Daemon’s attempt to possess him, or any creature’s attempt to subvert his control of himself. If the power succeeds, the psyker successfully shields his mind from the influence or possession attempt, which immediately fails.
-
-37 Chapter II: The War for Souls
 
 <!-- page 39 -->
 
@@ -1268,8 +1196,6 @@ sbx3 RoF S/–/– Dmg 1d10 (X)
 Pen 0 Clip 1 Rld — Wt 1 Kg Avl ER
 
 Special: Blast (3), Smoke (3)
-
-38 Chapter II: The War for Souls
 
 Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +20, Dodge (Ag) +20, Intimidate (S) +20, Parry (WS) +10, Survival (Int) +20 Talents: Ambidextrous, Assassin Strike, Catfall, Combat Master, Constant Vigilance, Counter Attack, Deathdealer (Melee), Deny the Witch, Exotic Weapon Training (Animus Speculum), Hatred (Psykers), Inescapable Attack, Killing Strike, Temple Assassin, Unarmed Specialist Life Drain: Damage from a Culexus Assassin’s unarmed melee attack is not reduced by armour; and any successful hit automatically triggers Righteous Fury. If the target has the Psyker or Daemonic trait, this damage is also not reduced by its Toughness bonus. Temple Assassin: A Culexus Assassin has supreme physical and martial training, allowing him to re-roll any Acrobatics or Athletics tests. Additionally, he has a number of additional Reactions each round equal to his Agility bonus (5) that can only be used to make Evasion tests. He can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows him to attempt
 
@@ -1367,8 +1293,6 @@ Pen 4 Clip — Rld — Wt — Avl — Special: Razor Sharp, Tearing
 
 Skills: Awareness (Per) +20, Deceive (Fel) +30, Forbidden Lore (Daemonology, Heresy, the Warp), Psyniscience (Per) +20 Talents: Warp Sense Traits: Baneful Presence (30), Daemonic (3), Dark-sight, Deadly † Natural Weapons (Claws), Fear (2), From Beyond, Hover (4), Size (5), Psyker (PR 4), Unnatural Strength (3) †A Daemonhost is a being of unnatural power, unconcerned with certain laws of physics. It does not need to use any Movement actions in order to remain hovering. Psychic Powers: Assail, Cursed Earth, Flame Breath, Psychic Shriek, Warp Perception Gear: Rune-inscribed flesh armour, numerous binding chains and warding icons Fate Points: 2 Daemonic Origin: The Daemonhost could have additional special rules, weapon qualities, and psychic powers (or lack thereof) depending on its patron god. As such, the GM and players are encouraged to use the Daemonhost creation rules on page 62 to craft a unique Daemonhost Reinforcement Character for the Acolytes to call on, and perhaps to become a recurring campaign Nemesis (as described in the Dark Heresy Game Master’s Kit).
 
-39 Chapter II: The War for Souls
-
 <!-- page 41 -->
 
 ## Daemonifuge
@@ -1394,8 +1318,6 @@ Ordo Malleus agents often use these perfect spheres of gleaming silver against g
 #### Hellrifle
 
 Extremely effective weapons frowned upon by more Puritanical Inquisitors, hellrifles are intricate weapons that fire impossibly sharp shards of an unknown material. Speculated to be daemonic in origin, the true nature of this ammunition remains a mystery to the Adeptus Mechanicus, who have yet to recover even a single example for study.
-
-40 Chapter II: The War for Souls
 
 ### New Weapon
 
@@ -1474,8 +1396,6 @@ A specialist class of weapon designed to subdue and capture Daemons, silverseine
 
 Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round.
 
-41 Chapter II: The War for Souls
-
 <!-- page 43 -->
 
 ### Melee Weapons
@@ -1529,8 +1449,6 @@ Ebenus Also known as the Black Maul, this peculiar weapon has a roughhewn haft o
 †† Only against targets with the Daemonic trait.
 
 † Add the user’s SBx2 to the damage. †† Only against targets with the Daemonic trait.
-
-42 Chapter II: The War for Souls
 
 <!-- page 44 -->
 
@@ -1600,8 +1518,6 @@ A weapon used against the largest of daemonic entities, a wailing trident is a s
 
 A wailing trident is a two-handed weapon.
 
-43 Chapter II: The War for Souls
-
 <!-- page 45 -->
 
 ### Special Ammunition
@@ -1634,8 +1550,6 @@ Manufactured in a similar manner to the fuel that powers the Ordo Malleus incine
 | Nitidus Rounds | Very Rare |
 | Psybolts | Extremely Rare |
 | Psyflame | Very Rare |
-
-44 Chapter II: The War for Souls
 
 ### Armour and Weapon Upgrades
 
@@ -1701,8 +1615,6 @@ Used With: Any armour.
 
 A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer.
 
-45 Chapter II: The War for Souls
-
 <!-- page 47 -->
 
 ### Protective Gear
@@ -1754,8 +1666,6 @@ A character wearing this armour gains the Resistance (Psychic Powers) talent, or
 | Heavy Power Armour | All | 8 | 35 | — | 65 kg | Extremely Rare |
 | Icon of the Just | — | — | — | 55 | 0.5 kg | Extremely Rare |
 | Obsidian Plate | Body | 6 | 35 | — | 35 kg | Very Rare |
-
-46 Chapter II: The War for Souls
 
 <!-- page 48 -->
 
@@ -1810,8 +1720,6 @@ Sanctification of a weapon involves elaborate liturgies performed along with the
 
 Purified Construction is similar to Sanctification, but instead the craftsman completely takes apart the weapon and rebuilds it piece by piece, with complex cleansing rituals along each step of the process. This has an Availability of Near Unique, requiring an Influence of 60 and reducing the character’s Influence by 1d10. This service takes several days or even weeks to complete, and grants the weapon the Daemonbane quality.
 
-47 Chapter II: The War for Souls
-
 <!-- page 49 -->
 
 ### Daemonic Remnants
@@ -1835,8 +1743,6 @@ Any ritual to summon Daemons gains a +30 bonus when enacted within a circle or s
 #### Cursed Carillon
 
 A legendary object said to predate Imperial Compliance, the Cursed Carillon is a herald of woe. Said to appear without warning near towns and cities across the sector, and always shrouded by clouds of green smog, the Carillon’s bells ring gently even in utterly still air. Over time, the noise builds to a nauseating barrage capable of sending the sanest man into a pit of despair and madness.
-
-48 Chapter II: The War for Souls
 
 #### Containing the Corruption
 
@@ -1922,8 +1828,6 @@ opening, corrupting everything nearby. The GM may also have Daemons (especially 
 
 Daemonic Possessions in nearby mortals..
 
-49 Chapter II: The War for Souls
-
 <!-- page 51 -->
 
 ## Daemon Weapons
@@ -1943,8 +1847,6 @@ Daemon weapons display an endless variety of forms, based both on the method of 
 Most Daemon weapons take the form of archaic melee weapons—swords, axes, mauls, and the like. Even a simple steel blade bound with a powerful Daemon is more potent than a power sword. However, some skilled artificers and magisters are capable of binding a Daemon within a more complex device, be it a bolter, plasma gun, or even more esoteric weapon.
 
 Lethality: In addition to any other powers and abilities they grant, these weapons are unnatural, hungering things that delight in slaughter and destruction. Daemon weapons with the Primitive quality lose it, and all add the bound entity’s Willpower bonus to their damage and penetration values. In addition, due to their blasphemous nature, weapons that originally had the Sanctified quality lose it permanently when turned into Daemon weapons. Damage from Daemon weapons negates the benefit of the Daemonic trait. Finally, any ranged Daemon weapons lose their original clip and reload values—the Daemon within produces the ammunition, and consequently the weapon need never be reloaded, although it also cannot use any other type of ammunition.
-
-50 Chapter II: The War for Souls
 
 Uncanny Resilience: Regardless of their appearance and apparent construction, Daemon weapons are extraordinarily difficult to damage. They count as innately having 20 Armour points, and are not destroyed if used to Parry or are Parried by weapons with Power Fields or similar effects. If a Daemon weapon is somehow destroyed, though, roll immediately on Table 6–3: Perils of the Warp on page 197 of the Dark Heresy Core Rulebook. On any result that indicates a daemonic manifestation, it is the Daemon within the weapon that is released, at which point it attempts to slaughter every living creature it can find—starting with the weapon’s bearer.
 
@@ -2016,8 +1918,6 @@ Legacy of Slaughter: Killed 100,000 or more +30
 
 The Daemon’s True Name is known +30
 
-51 Chapter II: The War for Souls
-
 <!-- page 53 -->
 
 ### Daemon Weapon Attributes
@@ -2067,8 +1967,6 @@ Fury: The weapon grants a +10 bonus to all 4 attack tests its user makes with it
 Skulltaker: When making a Called Shot action against the target’s head, the wielder can do so as a Half Action with a difficulty of Challenging (+0). The weapon also counts as having the Vengeful (8) quality when used for the Called Shot action.
 
 5
-
-52 Chapter II: The War for Souls
 
 ### Table 2–10: Tzeentch Attributes
 
@@ -2164,8 +2062,6 @@ Overbearing: Whenever the user would gain 1 or more Insanity points, he gains th
 
 5
 
-53 Chapter II: The War for Souls
-
 <!-- page 55 -->
 
 ## The Daemonology Disciplines
@@ -2185,8 +2081,6 @@ Daemonology is thus divided into these two opposed disciplines, Sanctic and Male
 Practicing Malefic Daemonology and invoking the daemonic leaves an indelible stain on a psyker. A character who uses his full power or pushes consequently opens himself even further to the Warp, while one that holds back minimises the taint on his soul.
 
 Each time a psyker successfully manifests a power from the Malefic Daemonology discipline, he gains Corruption points equal to the psy rating used to manifest the power. This is gained after the power’s effects are resolved.
-
-54 Chapter II: The War for Souls
 
 ### Sanctic Daemonology
 
@@ -2306,8 +2200,6 @@ Holy damage
 
 Imbuing his muscles with psychic force, the psyker brings down the wrath of the Emperor of Mankind in powerful strikes that shatter ceramite and plasteel. Value: 300 xp Prerequisite: Psy rating 3 Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 5 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: The psyker selects a number of allies within range equal to his psy rating (which may include the psyker). While the power persists, the affected characters gain the Unnatural Strength (X) trait where X is equal to the user’s psy rating, or increases their existing trait’s value by 4. This benefit ends if a character moves out of range.
 
-55 Chapter II: The War for Souls
-
 <!-- page 57 -->
 
 #### Holocaust
@@ -2327,8 +2219,6 @@ Establishing a psychic link with his allies, the psyker ensures that they act in
 #### Purge Soul
 
 Using the corruption in his target’s soul as kindling, the psyker ignites an inner fire, burning away the target’s tainted soul. Value: 200 xp Prerequisite: Willpower 35 Action: Half Action Focus Power: Difficult (–10) Opposed Willpower test Range: 10 metres x psy rating Sustained: No Subtype: Attack, Concentration Effect: The psyker chooses a target within range and line of sight, who opposes the power with a Willpower test. If the psyker wins the Opposed test, the target suffers 1 point of Energy damage per degree of success on the test, plus an amount equal to the target’s Corruption bonus, ignoring armour and Toughness bonus.
-
-56 Chapter II: The War for Souls
 
 #### Sanctuary
 
@@ -2372,8 +2262,6 @@ Not content with merely summoning Daemons forth into reality, the psyker bends h
 
 For most psykers, the possibility of a Daemon of the Warp possessing their body is their greatest fear, a fear that they must contend with each time they use their unnatural powers. For some, however, it is merely another path to power. Confident in his own strength of will, the psyker allows a minor Warp beast to temporarily enter his flesh, imbuing him with unholy resilience and strength. Value: 200 xp Prerequisite: 20 Corruption points Action: Full Action Focus Power: Difficult (–10) Willpower test Range: Self Sustained: Free Action Subtype: Concentration Effect: While the power is sustained, the psyker gains the Daemonic (X) and Unnatural Strength (X) traits, where X equals half his psy rating, as well as the Deadly Natural Weapons trait. In addition, the psyker must succeed at a Challenging (+0) Willpower test each round the power is sustained or enter a Frenzied state per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). While Frenzied, the psyker must continue to sustain the power (in a special exception to the prohibition on using psychic powers while Frenzied). Psychic Phenomena: A result of Psychic Phenomena when using this power means that a more powerful Daemon, as chosen by the GM, has taken the psyker’s invitation. The psyker must succeed in an Opposed Willpower test against the Daemon or become possessed (see page 69).
 
-57 Chapter II: The War for Souls
-
 <!-- page 59 -->
 
 ## Malefic Powers
@@ -2407,8 +2295,6 @@ after wounding foes
 #### Sacrifice
 
 The psyker uses the flesh and blood of a willing or unwilling victim to fuel his dark powers. Whether ending a life or merely opening a vein, the sacrifice calls out to the Warp, drawing the attentions of Daemons and bolstering the psyker’s malevolent abilities. Value: 100 xp Prerequisite: Willpower 45 Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: Self Sustained: No Subtype: Concentration Effect: This power can only be used if the psyker has inflicted damage on a target (possibly himself) since the beginning of the previous round. If the Focus Power test succeeds, the psyker gains a +5 bonus to his next Focus Power test for each point of damage inflicted (after reductions for armour and Toughness bonus) with the preceding attack. This bonus must be used within 1 hour.
-
-58 Chapter II: The War for Souls
 
 #### Summoning
 
@@ -2490,8 +2376,6 @@ Name, he receives a +30 bonus to the test. The GM may allow additional bonuses b
 
 If the summoner wins the Opposed test, the Daemon is bound to serve him for one hour per degree of success. At the end of this time, the summoner can attempt another Daemonic Mastery test to extend his control. If at any time the Daemon is ordered to act against its nature, a further Daemonic Mastery test is necessary, with a –30 penalty.
 
-59 Chapter II: The War for Souls
-
 <!-- page 61 -->
 
 ## To Scourge the Daemon
@@ -2517,8 +2401,6 @@ The Acolyte’s faith is both a shield and a weapon. So filled with righteous fe
 #### Daemonhunter
 
 Through years of experience and countless encounters that would blast the sanity and soul of a lesser man, the Acolyte has honed his abilities to uncover and destroy the Daemon wherever it may be found. He knows and recognises the spoor of the Daemon, and his righteous anger ensures that his blows land squarely on the unholy adversary.
-
-60 Chapter II: The War for Souls
 
 Tier: 2 Prerequisites: Forbidden Lore (Daemonology), Willpower 40 Aptitudes: Offence, Willpower Effect: The Acolyte may re-roll failed Awareness and Psyniscience tests to detect the presence of Daemons. In addition, his attacks against Daemons gain the Proven (3) quality.
 
@@ -2600,8 +2482,6 @@ Sanctic Daemonology is often considered the most pure of psychic disciplines. Pr
 
 The Acolyte is a master of the art of weapon-and-shield combat. Forgoing the offensive abilities of a second weapon or the advantages of ranged weaponry, he proves the superiority of this most ancient and honourable of fighting styles. His shield seems to always be in the right position to block his foe’s strike, leaving his target open for the inevitable counter. Tier: 3 Prerequisites: Ambidextrous, Weapon Skill 40 Aptitudes: Defence, Weapon Skill Effect: When armed with a shield, the character can re-roll one failed Evasion test to Parry an attack per round.
 
-61 Chapter II: The War for Souls
-
 <!-- page 63 -->
 
 ## Daemonhosts
@@ -2619,8 +2499,6 @@ A Daemonhost is an almost indescribably foul entity. Here, a Daemon is bound int
 Despite the numerous risks, there are still many reasons to create a Daemonhost. Cults might create a Daemonhost as an act of worship, or to grant the daemonic object of their veneration a method to walk amongst its followers. A cult might bind a Daemonhost as a way for its magister to show his power and favour in the eyes of the gods, or simply as a weapon to use against the servants of righteousness. Inquisitors and their servants could craft a Daemonhost for their own reasons. One Inquisitor might create one as a powerful weapon to wield in his fight against Chaos, believing that only another creature of the Warp can stand against its kind in battle. Another might bind a Daemon purely in order to interrogate the wily creature, plumbing the depths of its impossible knowledge for secrets to aid him in his work, or for insight into the activities of his enemies.
 
 A Daemonhost, like all Daemons, is a liar. Although bound through powerful eldritch rites to serve its creator, a Daemonhost constantly plots and schemes against him and, depending on the strength and nature of its bindings, might cajole and threaten him. A Daemonhost might prefer to play the role of the obsequious servant, for example, biding its time until the opportunity arrives to break its fetters and wreak vengeance on its summoner. Regardless of how it behaves, no Daemon willingly serves a human. Each Daemonhost despises and loathe its binders and masters, and seeks constantly for some way to change the state of affairs.
-
-62 Chapter II: The War for Souls
 
 A Daemonhost is a powerful creature, the walking embodiment of the Warp. With few exceptions, the Daemon bound within a host is potent, on the level of a Heralds and Daemon Prince, because the wards and bindings that enslave a Daemonhost also fetter its power. A lesser Daemon bound to a host is weaker than that Daemon would be otherwise, and seldom worth the risk of summoning and binding in the first place. A Daemon Prince, Herald, or other potent Daemon, however, even when bound, is almost unbelievably powerful. However, one who would create a Daemonhost faces a choice, as the more tightly bound a Daemonhost is, the less powerful, while the more loosely bound, the more free it is to resist its master and the more likely to escape its bindings altogether.
 
@@ -2663,8 +2541,6 @@ The traits a Daemonhost possesses depend on its binding level:
 † Unbound: Baneful Presence (X), Brutal Charge (3), Daemonic (4), Dark- †† sight, Deadly Natural Weapons (Claws), Fear (4), From Beyond, Hoverer ††† (5) , Size (5), Stuff of Nightmares, Unnatural Strength (5)
 
 Once-Bound: Baneful Presence † (X), Brutal Charge (3), Daemonic (4), Dark-sight, Deadly Natural Weapons †† (Claws), Fear (3), From Beyond, ††† Hoverer (4) , Size (5), Stuff of Nightmares, Unnatural Strength (4)
-
-Chapter II: The War for Souls
 
 † Twice-Bound: Baneful Presence (X), Brutal Charge (3), †† Daemonic (4), Dark-sight, Deadly Natural Weapons (Claws), ††† Fear (3), From Beyond, Hoverer (3) , Size (5), Stuff of Nightmares, Unnatural Strength (4)
 
@@ -2752,8 +2628,6 @@ Influence +0 –5 –10 –15
 
 Wounds +5 +0 +0 +0
 
-64 Chapter II: The War for Souls
-
 <!-- page 66 -->
 
 #### Daemonhost Special Rules
@@ -2832,8 +2706,6 @@ Seeming Normality: Discard any other Unholy Changes. Aside from the instruments 
 
 10
 
-65 Chapter II: The War for Souls
-
 <!-- page 67 -->
 
 ### On the Creation of Daemonhosts
@@ -2853,8 +2725,6 @@ Obtaining the knowledge to create a Daemonhost should never be a simple matter o
 The creation of a Daemonhost requires a living human, whose soul is consigned to an eternity of torment upon completion of the ritual. Preparing the host body is gruelling, and agony for the likely-unwilling host. Arcane glyphs and forbidden runes must be applied to the host’s skin. Although temporary measures are possible, to better aid in confining the Daemon and to ensure against damaging the marks before the ritual can be completed, it is better to brand or tattoo the body with the words of binding.
 
 As well as words of power, many rituals call for the use of sanctified pins to pierce the flesh of the host, and warded chains to wrap it. Such objects cow the Daemon within, trapping it and inflicting the equivalent of pain on the Warp beast. Depending
-
-66 Chapter II: The War for Souls
 
 ### Table 2–17: Binding Modifiers
 
@@ -2930,8 +2800,6 @@ A Daemonhost’s Influence minimum and cost are based on its binding strength. H
 
 For guidelines for Influence minimum and cost for Daemonhosts created using the rules in this section, see Table 2–19: Daemonhost Reinforcement Characters above. Unbound Daemonhosts are included, as some characters might enter into a pact with such an entity or otherwise find means to call upon its services. An Unbound Daemonhost is not under the Acolytes’ control: it might be an ally, but never a servant.
 
-67 Chapter II: The War for Souls
-
 <!-- page 69 -->
 
 ## Daemonic Possession and Exorcism
@@ -2947,8 +2815,6 @@ As it poses such a dire threat, possession is a major concern for Acolytes servi
 In Dark Heresy, possession might enter the campaign in a number of ways. Acolytes might find themselves facing a daemonically possessed foe. If this is an important individual, it may be difficult for the Acolytes to act against him or confirm their suspicions. In other cases, strange events may point to a daemonic influence, leaving it up to the Acolytes to uncover the possession and end it before the Daemon’s plan comes to fruition.
 
 Perhaps the greatest ramifications for a campaign occur when an ally or even one of the Acolytes succumbs to possession. A trusted NPC or member of the warband is in a position to do great damage. A possessed Acolyte has important consequences for the campaign, as the character might work to hide his secret while undermining the efforts of the group—if he is even aware of the possession.
-
-68 Chapter II: The War for Souls
 
 Although an Acolyte is most likely to become possessed due to events beyond his control, such a large and far-reaching change to the character should not be beyond the player’s control, and should not occur without the player’s agreement.
 
@@ -3010,8 +2876,6 @@ Possession has immense consequences for an Acolyte, and more likely than not ult
 
 When an Acolyte succumbs to possession, the player and Game Master should work together to determine what Daemon is inhabiting the character. This might be obvious from the situation, or may be left to the vagaries of the Warp. The GM has the final say on the game profile of the Daemon, and should either select a Daemon NPC from this or another Dark Heresy supplement, or generate a profile randomly using Table 2–14: Daemon Characteristics on page 64.
 
-69 Chapter II: The War for Souls
-
 <!-- page 71 -->
 
 #### Effects of Possession
@@ -3057,8 +2921,6 @@ Although most mortals who succumb to Daemonic possession meet their fates heaped
 61–90 Daemonic (3), Unnatural Strength (3) 3 times per session –20
 
 Baneful Presence (10), Daemonic (4), Fear (2), From Beyond, 91–99 No limit –30 Dark-sight, Undying, Unnatural Strength (3)
-
-70 Chapter II: The War for Souls
 
 <!-- page 72 -->
 
@@ -3116,8 +2978,6 @@ If the possessed individual survives the exorcism, there are lasting consequence
 
 A formerly possessed individual experiences several changes. He gains 3d10 Insanity points, the Resistance (Psychic Powers), Resistance (Fear), and Iron Faith talents, and the Forbidden Lore (The Warp), Forbidden Lore (Daemonology), and Psyniscience +10 skills. His Fellowship and Toughness characteristics are permanently reduced by 1d10. Whenever he gains Corruption or Insanity points, he reduces the amount gained by half, and can no longer gain mutations. Finally, having learned the secrets of the entity that once occupied his flesh, he can never again become possessed by that same Daemon again. Note that these rules differ somewhat from the Exorcised background (see page 32), representing that here the character’s primary background was not determined from his earlier, life-changing daemonic encounter.
 
-71 Chapter II: The War for Souls
-
 <!-- page 73 -->
 
 ## Dark Pacts
@@ -3135,8 +2995,6 @@ There are many reasons an Inquisitor or Acolyte might be tempted into a Dark Pac
 In Dark Heresy, a Player Character might enter into just such a Dark Pact during the course of the game. Such an act should be carefully considered by both the player and GM, as it has serious ramifications for the ongoing campaign. A Dark Pact should always grow naturally out of the narrative and the motivations of the PC, and not be used simply as a way to improve the character. While a Dark Pact can indeed grant an Acolyte new strengths and abilities, more importantly, it represents a great narrative opportunity and twist in the character’s ongoing story.
 
 Because a Dark Pact involves a deal with a daemonic NPC, the availability of such is always at the GM’s discretion. A GM should give careful thought before allowing a PC the option of entering into such a bargain, as it can also impact the warband itself. If discovered, it could cause the other Acolytes to turn on the PC who dealt with the Daemon, or result in the character being branded a heretic and hunted down by other servants of the Golden Throne—possibly including the warband’s Inquisitor. Should the GM and players agree on this new direction, though, it could make for interesting new adventures as the Acolytes strike off on their own, fighting the Enemies Beyond without any support and facing Inquisitorial condemnation or worse should they be uncovered.
-
-72 Chapter II: The War for Souls
 
 #### Drawing Attention
 
@@ -3186,8 +3044,6 @@ Foolishly, some individuals are willing to sacrifice their immortal souls in ord
 
 Infernal Vitality: The character is immune to poisons and the effects from the Toxic quality or trait. Leech Life Force: Whenever the character kills an opponent, he recovers 1d10 damage. Timeless: The character slowly returns to the physical appearance and status of his prime, and thereafter does not age. In addition, the character need only spend 2 Fate points, rather than Burn Fate Threshold, in order to survive death. Unsettling Recovery: The character always heals all damage (including critical damage) within 24 hours, although this does not restore lost limbs or restore him to life should he die. Unholy Resilience: The character gains the Unnatural Toughness (2) trait.
 
-73 Chapter II: The War for Souls
-
 <!-- page 75 -->
 
 #### Banes
@@ -3213,8 +3069,6 @@ When a man cries out for revenge, his obsession echoes in the Warp. Such vengean
 #### Boons
 
 Call and I Shall Come: One time, the character may call upon his patron Daemon to appear and wreak terrible vengeance upon his foes. Death by a Single Word: When striking the pact, the character specifies a single individual, who dies within 1d10 days, unless protected by a higher power. Ruin: Upon striking the pact, the character specifies a family or organisation, which suffers utter financial and social ruin.
-
-74 Chapter II: The War for Souls
 
 Slayer: When attacking the target of his vengeance (either a specific individual or a member of a certain group), the character’s attacks
 
@@ -3314,8 +3168,6 @@ The Daemon might require the character to undertake certain rituals and dark rit
 
 A character who enters into a Dark Pact is forever beyond the Emperor’s Light, and could face numerous other consequences at the GM’s discretion. The character might be unable to manifest Sanctic psychic powers, benefit from certain faith-based talents, or remove Insanity points through prayer and pilgrimage.
 
-75 Chapter II: The War for Souls
-
 <!-- page 77 -->
 
 ## Chapter III: Terrors from the Immaterium T
@@ -3357,8 +3209,6 @@ The new home world rules included as part of each location are designed to repla
 #### Investigation Templates
 
 An investigation template is a short adventure outline that features the inhabitants and themes for each of the worlds in this chapter. A Game Master can insert a template into an ongoing campaign to offer a variation on the current investigative focus, or provide an alternate type of adventure as a change of pace for the warband. Each template could also be expanded into a full adventure on its own, or launch a new campaign to more fully immerse the Acolytes into the heresies each world contains.
-
-77 Chapter III: Terrors from the Immaterium
 
 <!-- page 79 -->
 
@@ -3404,8 +3254,6 @@ A hastily-arranged scouting force from Battlefleet Cyclopia investigated and dis
 
 Disquietingly, no survivors could be located in the first sweeps, though anomalous distant fires, unsettling screams in the night, and uneven footprints dogged the footsteps of the Naval ground teams. Bafflingly there were bodies—thousands of them— but they were not of the native Kuln.
 
-78 Chapter III: Terrors from the Immaterium
-
 <!-- page 80 -->
 
 Instead of the expected remains of Kul’s citizens, scouts found the horrifically twisted th corpses of the Jakaan 11, a regiment of the Astra Militarum lost in the Warp centuries previously. Their bodies, some as fresh as the day they died, others mere bleached bones, were alternately left fresh and unmarked, scarred beyond recognition, or melded together in the most nauseating fashion. To see such insanity was enough for the armsmen of the Navy, and they retired in haste to their vessels. Their missives alarmed the Sector Praefect, and grandsounding orders were placed decreeing that the world be sealed eternally against intruders of all stripe, “lest the doom brought upon Kul be brought upon other worlds of our domains.”
@@ -3421,8 +3269,6 @@ The peculiar circumstances of the world’s demise have acted as a siren call to
 The Warp is often likened to a planetary sea, and the comparison is apt if simplistic. The Warp has tides, currents, and predators. Also, like a normal sea, its great tides occasionally give up their treasures, washing up artefacts from within their unknowable depths upon the shores of reality. These “shores” are rare and transitory; where they appear on a permanent basis, they are known as the Eyes of a Warp Gyre. Kul, haunted as it is, is such a place, a tainted tidal pool of the Warp, and great treasures, in the form of ancient Warp-detritus, can be found washed up upon the banks of realspace.
 
 Like an ocean floor littered with the wrecks of ancient maritime vessels, Kul is dotted with artefacts from every era of human Warpfaring history, both large and small: archaeotech, acidic lengths of glistening tentacles, dataslates of ancient texts in languages long forgotten, daemonic remnants foul and obscene, still-smouldering footprints burned into solid rock, gleaming starships sunken into gigantic deserts, and other forbidden treasures. All lie waiting for discovery on the surface of the planet, and for those who risk anything to retrieve them.
-
-79 Chapter III: Terrors from the Immaterium
 
 <!-- page 81 -->
 
@@ -3503,8 +3349,6 @@ Skills: Awareness (Per) +10, Common Lore (Int) (Underworld, Askellon Sector, Cha
 #### Remnants of the Lost Souls
 
 At the time of its descent into the Warp, around fifteen million humans inhabited Kul. As the planet fell into the Warp, many were sundered into scraps of agonised psychic energy, an atrocity that left its echoes in the very fabric of the world. The original armsmen who investigated Kul’s return reported bizarre manifestations of this psychic trauma. Called the Warpwisps by those still sane enough to converse after an encounter, they appear to be the incorporeal embodiments of dying settlers from their final moments. They are described as screaming corpses that emerge from dust devils and sandstorms, burning and blackening with invisible fire. Hooting, lowing, and screeching, they claw at their own sightless eyes and mindlessly attack the hated living with charring, disintegrating hands that can tear flesh despite their insubstantial form.
-
-80 Chapter III: Terrors from the Immaterium
 
 <!-- page 82 -->
 
@@ -3642,8 +3486,6 @@ Skills: Acrobatics (Ag) +30, Athletics (S) +20, Awareness
 
 (Per) +20, Parry (WS) +30, Psyniscience (Per) +30 Talents: Combat Master, Counter Attack, Deathdealer, Hard Target, Whirlwind of Death Traits: Baneful Presence (20), Daemonic (4), Fear (3), From Beyond, Psyker (PR 6), Size (6), Soporofic Musk (see page 121), Unnatural Agility (3), Unnatural Strength (2), Unnatural Toughness (2), Unnatural Willpower (3) Psychic Powers: Dominate, Enfeeble, Hallucination, Terrify Gear: Soul-forged armour Embodiment of Excess: Sss’Elgiagin is a Herald of Slaanesh, and displays the seductive and maddening presence of her liege. Any character without the Daemonic or Machine trait who is within 10 metres of Sss’Elgiagin suffers a –10 penalty to his Willpower tests.
 
-81 Chapter III: Terrors from the Immaterium
-
 <!-- page 83 -->
 
 #### Investigation Template: Flotsam and Jetsam
@@ -3671,8 +3513,6 @@ A beguiling Daemon of Slaanesh emerges from the sands, which the group must defe
 #### Possible Complications
 
 • The Acolytes encounter a small group of survivors, also eager to escape from Kul. They have many artefacts to offer in exchange, as well as knowledge and expertise concerning daemonic foes, but aiding them would violate Askellian decree and possibly allow Warp-tainted souls to be released upon the sector. • The Acolytes’ fevered psyches are tested on the surface by a series of unearthly and enticing visions sent to them by the denizens of the Warp. Hallucinations of peace, glory, fame, and more appear before the Acolytes as powerful temptations, and they must suppress their innermost desires in order to fulfil the mission. • The Acolytes manage to recover an ancient heirloom from Kul, and relay it to its rightful owner (possibly a Space Marine Chapter Master, Adeptus Mechanicus Arch-Magos, or even their Inquisitor). However, unknown to the Acolytes, this relic has been subtly poisoned by contact with the Warp. Within days of delivering the artefact, they receive word that the custodian has fallen to Chaos, and they must travel to confront him and destroy the tainted artefact forever.
-
-82 Chapter III: Terrors from the Immaterium
 
 <!-- page 84 -->
 
@@ -3712,8 +3552,6 @@ There are few structures on the surface of the world. Prior to the arrival of th
 
 The only occupied structures on the planet are the prisons. There are several dozen, each a titanic fortress, typically a gigantic networked system of underground bunkers, mines, and dormitories. These structures cluster around great, hermetically-sealed orbital landing domes prefabricated by the Adeptus Mechanicus. Each prison is utterly dependent on the shuttles which intermittently deliver supplies from Snope’s World. Cast from the local rock, powdered and rendered at great speed into great walls of crude black cement, these prisons are forbidding and deadly locations, epicentres of misery whose psychic emanations reverberate powerfully indeed, given the strange local conditions of the Warp.
 
-83 Chapter III: Terrors from the Immaterium
-
 <!-- page 85 -->
 
 #### A History of Violence
@@ -3727,8 +3565,6 @@ Three centuries ago, a particularly wellconnected group of merchants formed a co
 Naturally, one does not obtain volunteers for such insanely hazardous work; slave labour was the answer. Workers were sourced from a dozen local worlds: bonded serfs, contract-bound timesmen serving periods of indentured servitude to atone for familial sindebts, and the dregs of dozens of prisons and penitentiary camps were quietly purchased and dragged to the planet in chains.
 
 Now the Nexum Combine’s sinister agents comb the surrounding systems within the Asphodel Depths every few months, bargaining cold-heartedly in the currency of human lives with callous and tyrannical planetary governors, who see an opportunity to be rid of disruptive and dangerous elements within their own societies. Innocent and guilty alike are now transported to Nexum, its population growing year on year.
-
-84 Chapter III: Terrors from the Immaterium
 
 <!-- page 86 -->
 
@@ -3759,8 +3595,6 @@ In Camp Takkrid, a Departmento Munitorum-run facility that processes both disgra
 In the medical wing of Nexum’s largest prison, General Population Processing I, a respected physician of over forty years’ service was caught injecting patients with horrid chemicals of his own devising. Subsequent investigations linked him to seventy deaths over the course of his time on the planet.
 
 Many of these peculiar happenings are attributed to “snake,” a sinister prison-brewed narcotic that appears to have its origin on the planet. First encountered three years ago in the Moral Deviant wing of the High Security isolation prison Camp VI, this drug appears, horrifically, to have been created from the harvested adrenal glands of prisoners subjected to bizarre tortures in their final hours by their as-yet-unidentified murderers. It is highly addictive, and its use is known to be gradually spreading across the surface of the planet and even to other worlds.
-
-85 Chapter III: Terrors from the Immaterium
 
 <!-- page 87 -->
 
@@ -3906,8 +3740,6 @@ Pen 1 Clip — Rld — Wt 1.5 Kg Avl RA
 
 Skills: Athletics (S), Awareness (Per) +10, Common Lore (Underworld) (Int) +10, Dodge (Ag), Intimidation (S) +20 Talents: Devastating Attack, Hatred (All) Gear: Customised prisoner garb, improvised body armour, gang markings and colours, poor quality breather suit (respirator), 3 doses of snake Hidden Mutant: The thin barrier to the Warp within some of the lower reaches of the prisons has inflicted mutation on a number of gang members, many of whom wear their disfigurements with pride. Any one gang member in a group can have any one of the following traits: Dark-sight, Deadly Natural Weapons, Sonar Sense, Sturdy, Toxic (1), Unnatural Strength (1), or Unnatural Toughness (1). If desired, the GM can also impart results from Table 8–16: Mutations (see page 292 of the Dark Heresy Core Rulebook) to create very powerful mutant gangers.
 
-86 Chapter III: Terrors from the Immaterium
-
 <!-- page 88 -->
 
 #### Turnkey
@@ -3984,8 +3816,6 @@ Snake is a horrific drug made from the harvested adrenal glands of murdered inma
 
 Snake has an Availability of Very Rare and is Addictive. Upon taking the drug, the user gains the Unnatural Agility (1) and Unnatural Perception (2) traits for 1d5+5 rounds. Afterwards, he becomes pliant and docile, suffering –10 Willpower damage and gaining 1 Corruption point.
 
-87 Chapter III: Terrors from the Immaterium
-
 <!-- page 89 -->
 
 #### Investigation Template: Chains of Supply
@@ -4022,8 +3852,6 @@ The wardens might also care little for stopping the drug operation—perhaps get
 
 • A higher-ranking gang member recognises one or more of the Acolytes from previous activities, either as a fellow criminal from a disguise used to infiltrate a criminal cartel, or as an actual agent of an Inquisitor. The Acolytes could need to recruit the prisoner to their mission, continue any previous disguises used with him, or even ensure his permanent silence—which might set off a gang war if discovered. • The Acolytes discover that one of the wardens has uncovered ancient texts describing how to offer souls to Warp-entities in exchange for powerful favours. When confronted, though, the warden insists his ongoing actions have been necessary to prevent Medea from exploding. • Fleeing into the wilderness areas surrounding the prisons, the Acolytes discover enclaves of escaped prisoners openly displaying psychic abilities and drawing the attention of Daemons. Alternatively, the Acolytes might arrive too late and find one native who allowed himself to become possessed in order to gain revenge against the prisons and the sector that allowed his imprisonment.
 
-88 Chapter III: Terrors from the Immaterium
-
 <!-- page 90 -->
 
 ### Ossuar
@@ -4059,8 +3887,6 @@ having passed it with 1 degree of success, but also
 gains 1 Insanity point.
 
 Each year, millions upon millions of pilgrims travel to Ossuar on routes known across the sector. Such pilgrimage routes are often targets for raiders, but Ossuar’s influence and proximity to Port Lokhart ensure considerable Naval protection. Nonetheless, daring piratical attacks, both human and xenos, are an increasing danger. These pilgrims come from all across the sector, and some spend their entire lives making the journey. So massive are the crowds traveling to see the Grand Cathedral that the journey from landing pad to cathedral takes years. Many pilgrims do not survive this final stage of the journey, succumbing to old age, being trampled underfoot, or even dying of dehydration amidst the press of bodies. Merely to live out their last days on the sacred ground of Ossuar, so close to the saints, is a great blessing worthy of the long journey.
-
-89 Chapter III: Terrors from the Immaterium
 
 <!-- page 91 -->
 
@@ -4116,8 +3942,6 @@ of astropathic communication lead to great delays. Discussions amongst cardinals
 
 individual is worthy of sainthood can easily stretch into the centuries.
 
-Chapter III: Terrors from the Immaterium
-
 <!-- page 92 -->
 
 The reasons behind these discrepancies and questions, however, are much darker than any would dare dream possible. Cardinal Akalrus was an ambitious man who craved power and influence, and his ascension through the ranks of the Creed of Remembrance was nothing less than meteoric. There were whispers and rumours, but none of his fellow priests dared suspect the truth until it was far too late.
@@ -4161,8 +3985,6 @@ surviving preachers, they drove it back, and with holy
 incantations they bound and subdued it long enough
 
 to erect a stasis field, rendering the Daemon trapped and powerless.
-
-91 Chapter III: Terrors from the Immaterium
 
 <!-- page 93 -->
 
@@ -4274,8 +4096,6 @@ blasphemous sermon oppose it with a Challenging
 
 each degree of success on the Daemon’s test.
 
-Chapter III: Terrors from the Immaterium
-
 <!-- page 94 -->
 
 #### Those Who Remember
@@ -4358,8 +4178,6 @@ Blasted Faith: The Recollector’s faith has been shattered and
 
 reforged from their terrible revelations, and now the threat of pain and death is nothing. A Recollector can re-roll Willpower tests to resist threats and physical pain, including uses of the Intimidate and Interrogation skills.
 
-93 Chapter III: Terrors from the Immaterium
-
 <!-- page 95 -->
 
 #### Investigation Template: Awakening Darkness
@@ -4395,8 +4213,6 @@ On the blessed day, a huge number of heavily armed hidden cultists surge forward
 Possible Complications:
 
 • Arch-Cardinal Konseig is a member of the Keepers, and turns Ossuar’s full resources to stopping the Acolytes’ interference—perhaps even deploying a unit of Battle Sisters against them. • A group of pilgrims is somehow infected with Warp-taint, turning several into horrid abominations and unleashing psychic blasts throughout one of minor basilicas. How this occurred amongst such a devout assembly leads the Acolytes to uncover a heretical sect seeking to destroy one of the saints interred on Ossuar, a saint tied to Askellon’s hidden past. • The Recollectors use their dark knowledge to summon Daemons against the Acolytes, or even allow one of their own to become a Daemonhost to guard their main gathering hall.
-
-94 Chapter III: Terrors from the Immaterium
 
 <!-- page 96 -->
 
@@ -4447,8 +4263,6 @@ prestigious order care only for service,
 Greil has deeper ambitions—he wants to rise in power and control as much as possible of the order and the power they wield. His placement here on the fringe at The Emperor’s Song is a setback to the ambitious man, and he is convinced that rivals higher up in the order had him sent here to remove him from influence
 
 on Terra. Taking the placement in stride, though, the master Astropath is convinced that he can win favour from the many Rogue Traders and other movers and shakers here in Askellon. He has worked closely with Magos Sigmun Lornan, leader of the station’s Machine Cult, to form a strong bond between his supporters and the Adeptus Mechanicus. It is only a matter of time before this relationship pays off.
-
-95 Chapter III: Terrors from the Immaterium
 
 <!-- page 97 -->
 
@@ -4530,8 +4344,6 @@ The Warp-intrusion known as the Night Eye appears to be nothing more than a some
 
 Unbeknownst to all, the Night Eye is a much more insidious threat than anyone would suspect. Drawn by the power of the Choir and the Astronomican, the Eye allows the Daemon Prince Suvfaeras, a vile power from Askellon’s history and perhaps also a personal foe of the Acolytes (from the Dark Heresy adventure Forgotten Gods), to observe the activities of the station and its surroundings, furthering some unknown, grand plan. Horrors and other Daemons of Tzeentch serving this dark prince have attempted to enter through the Eye, but so far they have been unable to maintain their coherence outside of the Warp without additional energy. The forthcoming Adeptus Mechanicus probe may provide just what it needs to move its plan to the next stage.
 
-96 Chapter III: Terrors from the Immaterium
-
 <!-- page 98 -->
 
 #### Machine Cultists and the Song
@@ -4543,8 +4355,6 @@ The primary mission of the Adeptus Mechanicus here is to study the nearby stella
 So far their investigation has yielded few tangible results, but a great deal of speculation and conjecture from the Tech Priests. The Magos is planning on sending a probe manned by servitors to the event horizon of the Eye when it next opens, for additional study. Lornan believes that he has acquired all the data possible from their current studies and that only by exploring the actual rift can their understanding be furthered.
 
 In addition to studying the spatial anomalies, the Cult Mechanicus has a second, hidden purpose about The Emperor’s Song. Magos Lornan has long been fascinated by psykers and their powers, and his proximity to such a large group of these gifted individuals allows him to conduct a great deal of unauthorised research. The Magos and his team have set-up a number of æther-auspexes and other devices to try to quantify the abilities of the Choir on the station. In recent months, a small number of Astropaths have gone missing on the station. What has befallen these individuals is unknown.
-
-97 Chapter III: Terrors from the Immaterium
 
 <!-- page 99 -->
 
@@ -4579,8 +4389,6 @@ After the Acolytes enter this area, the monk reappears and psychically imprints 
 #### Possible Complications
 
 • Greil Samak is utterly paranoid, and views all outsiders as possible threats. He unleashes a carefully-groomed sect of death cult psykers (represented using the Warp-caller profile on page 409 of the Dark Heresy Core Rulebook) upon the Acolytes in the midst of their explorations of the station. • The power of the Astronomican is amplified greatly through the work of the Choir, and one of Lornan’s devices accidentally increases the beacon exponentially—drawing the attention of Warp-denizens, and perhaps even a Space Hulk from the Sea of Souls, pulled out of the depths by the shining brilliance. • One of the psykers undergoing experimentation lurches abruptly, clutching his bleeding skull even as he fires powerful psychic bolts at any Tech-Priests fighting the Acolytes. A Daemon is attempting to possess him, but ending his life to prevent this might tip the fight away from the PCs.
-
-98 Chapter III: Terrors from the Immaterium
 
 <!-- page 100 -->
 
@@ -4626,8 +4434,6 @@ The largest of the lost islands above Tuchulcha is Errant Station. Created as a 
 
 Long before Errant Station fell, a treasure was discovered that helped to seal its fate. Today, deep in the heart of the station, an ancient door sits in the centre of a cavernous hall. This artefact was found in early probes of a world deep in the fringes beyond Tuchulcha. It was the last standing remnant of a huge city whose name only dead xenos races would remember, its intricate carvings depicting a garden of beauty and seduction. The explorer who found it, Captain Uless Barr, was so taken with the design that he demanded its excavation and removal from the planet. Barr would spend hours staring at the designs, swearing that the garden called to him, inviting him to enter. No one else ever heard these supposed voices, leading many to believe that Barr was mad. Eventually his obsession with the artefact caused House Roth to remove him from his captaincy. Uless Barr would spend the rest of his days confined to a cell aboard a Hospitaller ship, ranting about the garden and how he had to get to it.
 
-99 Chapter III: Terrors from the Immaterium
-
 <!-- page 101 -->
 
 The Tuchulcha Orbital Shipyards are a less massive object, though they occupy a much larger volume of space. Once the shipyards worked around the clock to produce hundreds of ships and repair components for the exploratory fleet. These factories were prized among the Adeptus Mechanicus for their amazing output, and many Tech-Priests clamoured to be a part of their operation. The ships to come off the lines at Tuchulcha were some of the greatest vessels of the Askellon Sector, such as the gigantic cargo haulers The Eternity of Empire and His Indomitable Will.
@@ -4669,8 +4475,6 @@ Led by a Daemon Prince known as the Lord of Wrath, the minions of Khorne constan
 The Lord of Wrath was once part of a triumvirate of Daemon Princes of Khorne who sought to rule Tuchulcha. Over the timeless aeons, though, the other members—Vae’ora the Eternal Blade and Skalla the Hideous—were banished by the machinations of their arch-foe, the Changer of Ways Guirros, or left for more bloodworthy battlefields. Only Etrell the Furious remains, commanding innumerable legions with one purpose: to bring skulls to the Throne of Khorne, with the skulls of Tzeentch’s servants the most valued.
 
 A master of bloodshed and violence, Etrell is a Daemon Prince of contradictions. Unlike the bellowing Bloodthirsters under his command, this Lord of Battle relies on tactics to reap carnage and crafts elaborate battle plans to achieve the most casualties possible in an engagement. This frequently angers the other Daemons he leads, but Etrell could not be bothered. All that matters is bringing more skulls to Khorne and blood for the Blood God.
-
-101 Chapter III: Terrors from the Immaterium
 
 <!-- page 103 -->
 
@@ -4752,8 +4556,6 @@ Initial scouts sent into this region before the expedition reported worlds unlik
 
 The worlds lying in wait past Tuchulcha are an opportunity for Game Masters to let their creative juices flow. The realms blur the line between the Empyrean and the real world, allowing for truly fantastic planets. Lost alien cities, bizarre physics, and more can all be found here. Due to the effects of the Warp, each planet should hold a hidden darkness, a tarnish lurking beneath a gilded surface. Time and space also flow differently here, allowing PCs to encounter characters from Askellon’s distant past or even from other sectors. Dangerous wonders can also be found, such as a world of lavish vistas and beautiful waterfalls, where the waters have amazing healing properties but might slowly twist any who use them into bestial amphibians. Entire campaigns could consist of journeys into the worlds beyond Tuchulcha, with the Acolytes returning as dark masters at the helms of mighty fleets, ready to carve out their own empires within Askellon.
 
-102 Chapter III: Terrors from the Immaterium
-
 <!-- page 104 -->
 
 #### Investigation Template: A Voice from the Dark
@@ -4802,8 +4604,6 @@ unveils his true, horrid nature. The other survivors are also revealed as mortal
 
 • Some of the original Rogue Trader fleet survivors arrive, complicating Ballearion’s plans. The Acolytes must differentiate true lost humans that need to be saved from servants of the Daemon Herald. • While travelling to the planet, the PCs experience a surge of Warp activity where they see the historic fall of Tuchulcha and the part that Erravan Roth played in it. This information can present problems in the future, as the remnants of House Roth have hidden this dark secret for years and do not take kindly when they discover others also know them. • While on Tuchulcha, the Acolytes find a battered dataslate—a journal of one of the survivors detailing his harrowing life. This device has taken on a great deal of daemonic energy and the item now contains a malevolent intelligence that is out to corrupt any who attempt to read and learn from it.
 
-103 Chapter III: Terrors from the Immaterium
-
 <!-- page 105 -->
 
 ## The Daemonicon Askellios
@@ -4815,8 +4615,6 @@ unveils his true, horrid nature. The other survivors are also revealed as mortal
 he region of space that encompasses the Askellon Sector has long been tied to the Warp. This is also true of those who live under Askellian stars, a link that the Pandaemonium’s unending cry for vengeance rails against with each surge of the Great Storm. Inquisitors of the Ordo Malleus and their Acolytes have made examining any relation of this nature, especially between the founders of Askellon and the Great Storm, a priority in their work within the sector. Though there are many suspicions, there are also countless layers of secrecy. The many centuries have turned any semblance of fact into mythical lore, and the ongoing efforts of the powerful to ensure their histories remain undisturbed, such that even Inquisitors have found themselves stymied when attempting to forcefully wield their authority. Unravelling any hidden connections has thus become a silent war, fought through deceit and cunning.
 
 Perhaps this connection began even before humanity first encountered Askellian worlds, for the Lay of Askellios relates how the original settlers braved many Warp storms and other perils after departing Terra so many millennia ago. Unseen hands seemed to raise up eldritch barricades at every turn along their journey, and many were lost to horrors for which they had no comprehension or defences. Finally, after what seemed like ages of travel, the fleets found a serene area free of storms. It was far from their projected colonisation zone, but after so long in space, its peace projected a sense of welcome that few could refuse. Those who voiced any concerns that there might have been unknown influences guiding their journey were quickly silenced— through violence where necessary.
-
-104
 
 Over the following millennia, the humans of Askellon discovered that this serenity was not common for their stars. During the many Wars of Purgation against the xenos species who dared exist where Mankind was present, almost every alien civilisation encountered had records of the Warp and the entities that crept from that unholy realm. Tales of terrible gods permeated these tales, often as part of the crumbling ruins of long-extinct races. The rise of the Pandaemonium, later traced back to the union of the original colonists under one rule but seemingly to have existed even before those shrouded days, grew with each generation as well. A number of Askellian sages feared the sector would suffer a fate similar to that of civilisations before them, something else that grows with each generation.
 
@@ -4867,8 +4665,6 @@ Once a Bloodletter enters combat, it transforms into a whirlwind of death, spinn
 Each Bloodletter collects skulls for its master through the use of their mighty Hellblades. These terrible swords glow with runes of slaughter and screech like cooling steel when drenched with the blood of the fallen. These blades each harness a small portion of the Blood God’s ceaseless rage, and with each life a Bloodletter takes, the blades grow in power.
 
 As with all of Khorne’s influence, there are very few instances of Bloodletters appearing upon the worlds of Askellon beyond the seven Crimson Incursions. The Askellian Ordo Malleus notes several cults that have had some success summoning singular or small groups of Bloodletters—always to the detriment of the summoners—but for the most part the people of the sector know nothing of their existence. The only story that persists is the “Red Men of Saint Daphon,” apparently a tale of a long-dead preacher who once won a great victory when she called eight red-clad warriors to her side. Some tell the story as if the powerful warriors were members of the Adeptus Astartes, whereas many more believe that Daphon called upon darker powers to ensure her victory. Elements of both the Ordo Malleus and the Adeptus Ministorum have tried to suppress the story, but it persists among many of the Low Worlds, often as a tale to frighten children lest the terrible Red Men reappear again.
-
-105 Chapter III: Terrors from the Immaterium
 
 <!-- page 107 -->
 
@@ -5038,8 +4834,6 @@ Khorne can make a Challenging
 
 (+0) Command test to have all Bloodletters within 8m become Frenzied (as per the Frenzy talent) as a Free Action.
 
-106 Chapter III: Terrors from the Immaterium
-
 <!-- page 108 -->
 
 #### Flesh Hound
@@ -5115,8 +4909,6 @@ Half 8 Full 16 Charge 24 Run 48 Threat 18 T e e t h a n d C l a w s Class Melee
 Pen 2 Clip — Rld — Wt — Avl — Special: Razor Sharp, Tearing
 
 Skills: Awareness (Per) +20, Dodge (Ag) +10, Survival (Per) Talents: Crushing Blow, Devastating Assault, Double Team, Frenzy, Hard Target Traits: Baneful Presence (10), Berserk Charge, Bestial, Blood for the Blood God, Deadly Natural Weapons, Daemonic (4), Fear (2), From Beyond, Natural Armour (4), Quadruped, Size (5), Unnatural Senses (30), Unnatural Strength (4), Unnatural Willpower (1), Warp Instability Gear: Collar of Khorne (see page 131) Blood-scent: Once the Blood God puts a Flesh Hound on the trail of a target, that Flesh Hound gains a +30 bonus to Perceptionbased tests to detect that character, as well as the Unnatural Senses (80) trait.
-
-107 Chapter III: Terrors from the Immaterium
 
 <!-- page 109 -->
 
@@ -5220,8 +5012,6 @@ its turns, it must perform a Charge action towards the nearest character, friend
 
 it through a successful Survival test.
 
-108 Chapter III: Terrors from the Immaterium
-
 <!-- page 110 -->
 
 #### Bloodthirster
@@ -5324,8 +5114,6 @@ Special: Flexible, Snare (3), Tearing
 
 Skills: Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology, The Warp) (Int), Intimidate (S) +20, Parry (WS) +20, Survival (Per) Talents: Ambidextrous, Combat Master, Crushing Blow, Devastating Assault, Frenzy, Halo of Command, Hammer Blow, Killing Strike, Preternatural Speed, Resistance (Psychic Powers), Swift Attack, Thunder Charge, Two-Weapon Wielder (Melee), Whirlwind of Death Traits: Baneful Presence (30), Berserk Charge, Blood for the Blood God, Brutal Charge (4), Daemonic (6), Dark-sight, Fear (4), Flyer (10), From Beyond, Size (7), The Stuff of Nightmares, Touched by the Fates (4), Unnatural Strength (14), Unnatural Toughness (6), Unnatural Willpower (3), Warp Instability Gear: Anointed Brass Armour Weapons for Blood: A Bloodthirster fights with a Great Axe of Khorne wielded in both hands, or uses a single-handed Axe of Khorne with a Bloodflail or Lash of Khorne in the other hand. Great Axe of Khorne: This Daemon Weapon requires two hands to use. Whenever the wielder kills a living opponent using this weapon (characters with the Daemonic or Machine trait do not count) he regains 1d10 wounds. Finally, if the wielder is killed, the GM rolls 1d10; on an 8+ an unarmed Bloodthirster bursts from the weapon and immediately is Frenzied (per the Frenzy talent on page 127 of the Dark Heresy Core Rulebook). Khorne’s Prowess: Once per encounter, a Bloodthirster can make a Difficult (–10) Command test to grant the Inescapable Attack talent to all Bloodletters and Heralds of Khorne within 8m until the start of the Greater Daemon’s next turn.
 
-109 Chapter III: Terrors from the Immaterium
-
 <!-- page 111 -->
 
 #### Investigation Template: New Wounds, Old Blood
@@ -5378,8 +5166,6 @@ At the apex of the ritual, the stalking Flesh Hound emerges from the Warp, eager
 
 • The Lord General’s staff contain several Purple Flower Cultists of Slaanesh who also desire an end to Khorne’s influence, and offer their support to the Acolytes. How long such an alliance might last, though, and how it ends, could be an even larger issue for the warband. • Whilst moving through one of the many motor pools within the complex, the Acolytes are suddenly attacked by 4 servitor drones and 4 combat servitors. All of these bear multiple, horrid mutations they use in their frenzied attacks, and might be tied to the twisted wretches dwelling under the complex. • The Enginseers are fully aware of their actions, and are working to attract the slavering Daemon so they might infuse their mightiest war machine with the Flesh Hound’s bestial nature—thus creating a truly terrifying Daemon Engine.
 
-110 Chapter III: Terrors from the Immaterium
-
 <!-- page 112 -->
 
 ### Weavers of Fate: The Pantheon of Tzeentch
@@ -5407,8 +5193,6 @@ protection rating of 20, and only overloads if either
 die on the protection roll results in an 8.
 
 The Pandaemonium also holds a special place in Tzeentch’s great work, and it uses the storm to great effect in his schemes. Though even the God of Fate cannot fully control or even fathom its nature, Tzeentch and its followers in Askellon have worked to bring about subtle changes in its focus or manoeuvre its path to effect more desirable outcomes. Thus, even the Great Storm can be part of Tzeentch’s plans for Askellon, among the many other plots the Fate Weaver and its minions spread across the sector.
-
-111 Chapter III: Terrors from the Immaterium
 
 <!-- page 113 -->
 
@@ -5449,8 +5233,6 @@ passing the rule of the household to new “heirs” in
 the line of Vox. Today, this conglomerate spans many worlds and vessels, and Xi’Crall’embor has corrupted all of the top captains to the worship of Tzeentch. A great plan is nearing fruition, and all of Askellon may be in
 
 grave danger.
-
-112 Chapter III: Terrors from the Immaterium
 
 <!-- page 114 -->
 
@@ -5595,8 +5377,6 @@ Half 5 Full 10 Charge 15 Run 30 Threat 28 C l a w s Class Melee
 Pen 3 Clip — Rld — Wt — Avl — Special: Razor Sharp
 
 Skills: Athletics (S) +30, Awareness (Per) +10, Command (Fel) +10, Dodge (Ag) +20, Psyniscience (Per) +20 Talents: Warp Sense Traits: Baneful Presence (20), Blessing of Tzeentch, Daemonic (4), Dark-sight, Deadly Natural Weapons, Fear (2), From Beyond, Multiple Arms (1d5), Psyker (PR 5), Two Weapon Wielder (Melee), Unnatural Willpower (3), Warp Instability Psychic Powers: A Herald can use any 5 powers from the Pyromancy or Divination discipline. Gear: Warpscale armour Horrors without End: Once per encounter when a Horror within 9 metres is being split into two, a Herald of Tzeentch can perform a Difficult (–10) Willpower test as a Free Action to allow that Horror to split into 1d5 lesser Horrors instead.
-
-113 Chapter III: Terrors from the Immaterium
 
 <!-- page 115 -->
 
@@ -5760,8 +5540,6 @@ Pen 10 Clip — Rld — Wt — Avl — Special: Razor Sharp, Tearing
 
 Skills: Acrobatics (Ag), Awareness (Per) +20, Dodge (Ag), Psyniscience (Per) Talents: Warp Sense
 
-114 Chapter III: Terrors from the Immaterium
-
 <!-- page 116 -->
 
 Traits: Baneful Presence (10), Blessing of Tzeentch, Daemonic (3), Deadly Natural Weapons, Fear (2), Flyer (8), From Beyond, Size (5), Unnatural Willpower (2), Warp Instability Disc Riders: Horrors, Heralds of Tzeentch, and even mortals who have gained the God of Change's favour may be granted a Screamer to use as a mount, which has been twisted into a disclike form. If the rider ever fails the Wrangling special use of the Survival skill test to control his daemonic steed, the beast automatically becomes Frenzied per the Frenzy talent (see page 127 of the Dark Heresy Core Rulebook). During each of its turns it must perform a Charge action towards the nearest character, friend or foe, until its rider restrains the creature through a successful Survival test.
@@ -5872,8 +5650,6 @@ They find that all the paths they travelled on have changed, though, and Tzeentc
 
 • Lady Hask shows her true nature when the mob attacks outside the Towers, pulling a serrated knife and ripping apart many herself. By spilling blood here, she and the other Khorne worshippers hope to bring the Blood God’s power and topple works of the feathered god—or at least complete a summoning ritual for a Bloodletter. • The Acolytes discover that Lady Hask is not the first Junoan of power to visit the Towers, and must trace down the others to detect if they had been corrupted or possessed during their time on Eiron. • The Acolytes arrive too late, reaching Lady Hask just as she solves the portal’s mysteries and steps inside, falling ito the Warp and a new existence. This newly born Daemon Prince of Tzeentch can serve as a Nemesis (as per the Dark Heresy Game Master's Kit) for the PCs in future adventures, ready to show the Acolytes what wonders await within the Warp for them as well.
 
-116 Chapter III: Terrors from the Immaterium
-
 <!-- page 118 -->
 
 ### Bringers of Decay: The Pantheon of Nurgle
@@ -5903,8 +5679,6 @@ possibly gaining Insanity points. If the character succeeds
 on the Fear test, he suffers one level of Fatigue as he
 
 contends with the bile rising in his throat.
-
-117 Chapter III: Terrors from the Immaterium
 
 <!-- page 119 -->
 
@@ -6054,8 +5828,6 @@ Pen 0 Clip — Rld — Wt 7 Kg Avl UN Special: Toxic (2)
 
 Skills: Athletics (S) +20 Talents: Iron Jaw, True Grit Traits: Baneful Presence (20), Daemonic (3), Dark-sight, Fear (2), Flyer (6), From Beyond, Nauseating, Size (5), Unnatural Strength (2), Unnatural Toughness (3), Unnatural Willpower (2), Warp Instability Gear: Rot Armour Drone Gulp: When fighting an opponent of Size (4) or less in melee combat, should the Plague Drone score more degrees of success than the Weapon Skill bonus of its foe, the Daemon immediately swallows the target whole. The target immediately suffers a result of 1d5 on Table 7–16: Impact Critical Effects – Body on page 238 of the Dark Heresy Core Rulebook. Breaking out requires a Hard (–20) Strength test, or some other challenge at the GM's discretion. Failure on a test to escape means the character immediately suffers a result of 1d5 on Table 7–8: Energy Critical Effects – Body on page 234 of the Dark Heresy Core Rulebook.
 
-118 Chapter III: Terrors from the Immaterium
-
 <!-- page 120 -->
 
 #### Herald of Nurgle
@@ -6192,8 +5964,6 @@ Pen 6 Clip — Rld — Wt 20 Kg Avl UN Special: Corrosive, Power Field, Toxic (4
 
 Skills: Awareness (Per) +10, Command (Fel), Intimidate (S) +20, Parry (WS), Psyniscience (Per) +20, Scrutiny (Per), Survival (Per) Talents: Nowhere to Hide, Thunder Charge Traits: Baneful Presence (40), Daemonic (4), Dark-sight, Fear (4), From Beyond, Nauseating, Psyker (PR 7), Regeneration (5), Size (7), Stuff of Nightmares, Sturdy, Unnatural Strength (5), Unnatural Toughness (9), Unnatural Willpower (4), Warp Instability Psyker: A Great Unclean One can use any 4 powers from the Biomancy discipline, plus the power Nurgle’s Rot (see page 406 of the Dark Heresy Core Rulebook). Gear: Ironrust armour Nurglings!: A Great Unclean One is always covered with Nurglings, who grow and caper amidst the folds of rotting flesh that cover its body. Once per encounter, as a Full Action a Great Unclean One can release 1d5 Nurglings (see page 416 of the Dark Heresy Core Rulebook) to further spread the Grandfather’s blessings. These lesser Daemons fight together as a group starting in the following round. Embodiment of Decay: Proximity to a Great Unclean One’s unnatural corpulence can rust and degrade even the strongest materials. While within 20 metres of this Greater Daemon, all equipment, weaponry, and armour functions as though it were of Poor craftsmanship, regardless of its actual craftsmanship or even if it has the Sanctified quality.
 
-119 Chapter III: Terrors from the Immaterium
-
 <!-- page 121 -->
 
 #### Investigation Template: The Lingering Stench
@@ -6278,8 +6048,6 @@ One of the private garden worlds of the fabulously wealthy Rogue Trader Everest 
 
 Especially eager visitors are allowed to take a single planting, though these offer minor shades of the enthralling scents on Thesselle. These only drive their desire to once again sleep amidst the pastel petals and dream of lean figures of disturbing, yet enticing, grace who tend to the flowers each night and impart a fragment of their essence into each of the countless fragrances. Of late, the dynasty has allowed weary Guardsmen fighting in the endless wars in Myros Kappa to recover on Thesselle. Their officers have delighted in the renewed fanaticism the troops display when returning to battle, though they now contend with the numerous unexplained deaths that have occurred far from the front lines.
 
-121 Chapter III: Terrors from the Immaterium
-
 <!-- page 123 -->
 
 #### The Veiled Swordmistresses of Havarth
@@ -6289,8 +6057,6 @@ Legends abound within the Cyclopia Sub-Sector of these mysterious beings, said t
 Swordmistresses appear without warning, seeking out those who fully worship the blade, from lowly underhive gangers who have scored innumerable scalpings with hab-made chainswords to powerful Rogue Traders who have fought man and alien alike with elegant xenos sabres. Some might even be unknown masters of no renown–yet somehow the Swordmistresses know of them, the pursuit of perfection something that they can hear across the stars. Their arrival is the stuff of myths: emerging from out of flowing silverfall curtains, striding boldly into grand hive spire galas, or even appearing on starships whilst deep within the Warp. Then gleaming swords are drawn and the dance begins.
 
 The outcomes of such clashes are often foreordained, for few can stand against their inhuman grace and perfection. That some witnesses claim that swords shifted at times into a long, elegant claws, or that parted robes revealed amethyst flesh, has only added to the legend. Those who fight well, displaying the desire for the ultimate contest and pushing their bodies beyond any previous limits, are granted a glimpse of a raised veil as their hearts are torn open. Of those who fight to superb extremes nothing is said, for they are never seen again—though some say they may later return, often wearing veils themselves and in search of others whose desire for perfection can never be sated.
-
-122
 
 #### The Legions of Excess
 
@@ -6373,8 +6139,6 @@ sight, Deadly Natural Weapons, Fear (2), From
 Beyond, Soporific Musk, Unnatural Perception
 
 (2), Unnatural Willpower (2), Warp Instability Gear: Warpsilk armour
-
-Chapter III: Terrors from the Immaterium
 
 <!-- page 124 -->
 
@@ -6524,8 +6288,6 @@ Pen 3 Clip — Rld — Wt — Avl — Special: Razor Sharp, Tearing
 
 Skills: Acrobatics (Ag) +20, Deceive (Fel) +20, Dodge (Ag) +20 Talents: Sprint, Step Aside, Swift Attack Traits: Baneful Presence (10), Daemonic (4), Dark-sight, Deadly Natural Weapons, Fear (2), From Beyond, Size (5), Soporific Musk, Unnatural Agility (2), Unnatural Perception (4), Unnatural Senses (100), Unnatural Willpower (2), Warp Instability Gear: Warpsilk armour
 
-123 Chapter III: Terrors from the Immaterium
-
 <!-- page 125 -->
 
 #### Fiend of Slaanesh
@@ -6616,8 +6378,6 @@ Special: Flexible, Hallucinogenic (3), Toxic (2)
 
 Skills: Athletics (S), Awareness(Per), Dodge (Ag) +10 Talents: Hard Target, Swift Attack Traits: Baneful Presence, Daemonic (3), Dark-sight, Deadly Natural Weapons, Fear (3), From Beyond, Natural Armour (3), Quadruped, Size (5), Soporific Musk, Unnatural Agility (2), Unnatural Perception (2), Unnatural Senses (100), Unnatural Willpower (1), Warp Instability Disruptive Song: The constant, atonal dirge the Fiend emits causes pain and confusion in anyone fighting it. A character engaged in close combat with this Daemon must pass a Challenging (+0) Willpower test (with a –10 penalty if he is a psyker) every turn or suffer a penalty of –10 to all attacks directed at the Fiend.
 
-124 Chapter III: Terrors from the Immaterium
-
 <!-- page 126 -->
 
 #### Keeper of Secrets
@@ -6692,8 +6452,6 @@ Skills: Awareness (Per) +20, Command (Fel) +20, Forbidden Lore (Daemonology) (In
 
 Traits: Baneful Presence (20), Daemonic (5), Dark-sight, Deadly Natural Weapons, Fear (4), From Beyond, Multiple Arms (4), Psyker (PR 6), Size (7), Soporific Musk, Stuff of Nightmares, Two-Weapon Wielder (Melee), Unnatural Strength (4), Unnatural Toughness (5), Unnatural Willpower (4), Warp Instability Psychic Powers: A Keeper of Secrets can use any 6 powers from the Telepathy and Biomancy disciplines. Gear: Refined Warpsilk armour Aura of Domination: A Keeper of Secrets inflicts an additional –10 penalty to any Willpower tests taken within 12 metres of this Greater Daemon.
 
-125 Chapter III: Terrors from the Immaterium
-
 <!-- page 127 -->
 
 #### Investigation Template: The Soul Harvest
@@ -6724,8 +6482,6 @@ The Acolytes investigate the source of the incense, discovering that the deep va
 
 • The incense is highly addictive; as the local populace withdraws, they are sent into a rapturous, bloodthirsty frenzy. This spark incites the local gangs to violence, resulting in widespread rioting. An attack on the local warehouses indicates that huge shipments of the plant have been making their way offworld for some time. • The actual temple-serfs who aid the pastor could be led by a furtive psyker, who dominates their thoughts and aids the Daemonettes below in the hope that Slaanesh would bless him with dark gifts. These serfs are heavily armed and devoted to their psychic leader, but worse, they have fully infiltrated the settlement, from local Enforcers or armsmen to the street beggars. • Attempts to petition local officials of the Adeptus Ministorum for information concerning the Sanctum of Our Martyred Scribe or Pastor Szovnia alerts Slaanesh cultists of the situation, and leads to greater forces being brought against the Acolytes.
 
-126 Chapter III: Terrors from the Immaterium
-
 <!-- page 128 -->
 
 ## Daemon Princes
@@ -6741,8 +6497,6 @@ Adding a Daemon Prince to a campaign can make for a memorable series of events, 
 Even after the Daemon Prince manifests, the GM should keep the Acolytes at a distance for a time. This is partially to continue establishing the Daemon Prince as a threat, while it gathers armies of cultists or mutants and reduces the defences of the Imperium to twisted rubble, but also to allow the Acolytes a more even confrontation. The omens surrounding the Daemon’s manifestation might include clues as to the Daemon’s mortal life, which could be used as weapons against the Daemon, or the mounting threat might help the Acolytes mobilise aid against it. The Acolytes might need to journey to the shrine world of the saint who last slew the being to claim her blessed weapon, or they could seek out the long-lost blade that claimed the Daemon Prince’s original mortal life in the hopes that it can serve once more.
 
 Furthermore, the threat of a Daemon Prince need not end once the Acolytes have defeated it. Even if they vanquish the Daemon and drive it back to the Warp, they cannot truly slay a creature of the Immaterium. A defeated Daemon Prince might return later to seek vengeance on the Acolytes, providing the ultimate in recurring villains. The GM should not overuse the Daemon Prince itself, in order to avoid diluting the threat it presents, but the servants of such a foe could hound the Acolytes throughout the rest of the campaign at the bidding of their master. When the Daemon Prince itself finally returns, it might have changed during its banishment, gaining new weapons or powers, or it may have become twisted by its master’s punishment. Finding a means to permanently bind or banish the Daemon Prince could make for an epic finale to a long-running campaign, and would be a fantastic send-off for veteran characters.
-
-127 Chapter III: Terrors from the Immaterium
 
 <!-- page 129 -->
 
@@ -6828,8 +6582,6 @@ Pen 5 Clip — Rld — Wt 15 Kg Avl UN
 
 † Heightening Threat: Add 5 to this daemonic NPC's Threat for each Daemonic gift after the third. Skills: Athletics (S) +30, Command (Fel) +20, Parry (WS) +20, Psyniscience (Per) +20 Talents: Combat Master, Lightning Attack, Thunder Charge, True Grit, Warp Sense Traits: Baneful Presence (20), Daemonic (5), Fear (4), From Beyond, Size (6), Stuff of Nightmares, Touched by the Fates (3), Unnatural Strength (5), Unnatural Toughness (2), Unnatural Willpower (3) Gear: Daemonic armour, twisted remnants of whatever items the Daemon Prince held dear as a mortal Marks of Chaos Each Daemon Prince is elevated by the intervention of the Chaos God that it originally served, as no Daemon Prince is able to rise to such heights without a patron among the Ruinous Powers. This shapes the flesh and essence of the newly ascended Daemon according to the preferences and strengths of its master. The GM should apply the modifications listed below to a Daemon Prince in service to the relevant Chaos God.
 
-128 Chapter III: Terrors from the Immaterium
-
 <!-- page 130 -->
 
 #### Khorne
@@ -6870,8 +6622,6 @@ Unlike the hosts of lesser Daemons serving the powers of Chaos, or even the migh
 
 This unique flexibility is reflected in a Daemon Prince’s Archetype of Power. This Archetype is represented through a collection of additional modifiers and benefits, much like a Mark of Chaos. Unlike a Mark of Chaos, Archetypes of Power may belong to a Daemon Prince serving any Chaos God, although each Archetype is typically associated with a particular Mark. It is possible to have a Tzeentchian Warbringer who wages battles at key crossroads of fate to control the territory of the future, or a Vainglorious Daemon Prince of Nurgle who proselytises the creed of decay with a jovial fervour. Each Daemon Prince has a single Archetype of Power, which reflects aspects of its mortal life and the road it walked towards Daemonhood.
 
-129 Chapter III: Terrors from the Immaterium
-
 <!-- page 131 -->
 
 ### Nemeses in Dark Heresy
@@ -6911,8 +6661,6 @@ A Daemon Prince with this Archetype prefers to amass cults of devoted mortal sla
 #### Daemonic Gifts
 
 A Daemon Prince who can manage to maintain the favour of its patron Ruinous Power is granted numerous strange powers, mutations, and artefacts, collectively referred to as Daemonic Gifts. Even an out-of-favour Daemon Prince typically has one or two Daemonic Gifts, and those in the full favour of their masters have three or more. Some Daemonic Gifts are only granted by a specific Chaos God to their chosen servants, while others are found among Daemon Princes serving any of the Dark Gods. There is no upper limit to the number of Daemonic Gifts a Daemon Prince can have, but the GM should keep in mind that excessive power increases the Daemon's threat value (see page 382 of the Dark Heresy Core Rulebook)—and the odds of an abrupt halt to the campaign when the players confront this mighty foe. However, the exact Gifts a Daemon Prince possesses need not remain constant, as its form can be reshaped by the will of its patron—or pruned of power by the patron’s displeasure.
-
-130 Chapter III: Terrors from the Immaterium
 
 <!-- page 132 -->
 
@@ -6978,8 +6726,6 @@ By far the most common gift of Tzeentch is a mastery of the psyker’s arts. All
 
 The psy rating of a Daemon Prince with this Gift increases to 10, and it increases its Unnatural Willpower trait by 1. In addition, the Daemon Prince may spend its Reaction to make any Focus Power test made by a visible character into an Opposed test against the Daemon Prince’s Willpower. If the Daemon Prince succeeds, it may choose a new target or area of effect for the power within the power’s limits, or cause the power to fail entirely.
 
-131 Chapter III: Terrors from the Immaterium
-
 <!-- page 133 -->
 
 ## Using Daemonic NPCs
@@ -7011,8 +6757,6 @@ Often, the scheming of a Daemon of Tzeentch is bent towards some specific goal, 
 The defining traits of Tzeentch Daemons are deception, change, and a mastery of fate. Any one of these would be a great challenge for a GM to represent well, and all three combined can seem an insurmountable challenge. After all, how does the GM convincingly portray a creature which changes identities and personalities like clothes, sees the future, or pursues goals that only make sense centuries in hindsight? More importantly, this needs to be done while still giving the players a chance to meaningfully oppose the Daemon and achieve some degree of victory in the campaign. These are serious problems, but they can be addressed with some planning and consideration.
 
 The most important thing to keep in mind is that while Daemons of Tzeentch are masters of time and fate, the players are not. Instead, the GM should focus on the “now” of the campaign. It might be the ultimate goal of a Daemon to engulf the sector in civil war centuries down the line, but that is not something that can be easily represented at the table. Instead, the players should be offered a chance to break the links in the chain of events leading up to the end goal. The GM should avoid trying to make the whole picture visible at once—instead, make the PCs piece it together from the disparate events in which the Daemon gets involved. Showing the Acolytes the full scope of the sort of plans powerful Tzeentch Daemons can develop is likely impossible, but the GM can give the PCs pieces of the puzzle. This allows the campaign to stay focused on the PCs and their actions, while giving the GM freedom to develop events elsewhere however they are needed.
-
-132 Chapter III: Terrors from the Immaterium
 
 <!-- page 134 -->
 
@@ -7062,10 +6806,6 @@ Unsurprisingly, Daemons of Slaanesh do not easily suffer opposition. When kept f
 
 goals rarely end up appearing dissimilar in success.
 
-133
-
-Chapter III: Terrors from the Immaterium
-
 <!-- page 135 -->
 
 ### Bound Daemons
@@ -7089,8 +6829,6 @@ The binding rituals used by the Ordo Malleus, even among the most Radical of Inq
 Daemons may adopt a variety of titles, some of which might resemble names, but the true name of a Daemon is unlike that of a mortal being. A Daemon’s true name can be incorporated into rituals of summoning or binding, or be invoked by its servants to call their master’s attention to them. Daemonic names are often very nearly unpronounceable by human tongues, but a trained ritualist learns the intricacies of speaking them exactly as they must be spoken for the power to flow through the strange syllables.
 
 Table 3–1: Daemonic Names on page 135 allows the GM to generate names for Daemonic NPCs with d100 rolls. Each roll on the table provides a single name element. Daemons of greater power have longer, more complex names, while lesser Daemons might have as few as three name elements. For example, a minor Bloodletter of Khorne might be called by invoking the name Dredaruz (composed of the Khorne name elements “dre,” “dar,” and “uz”), while a powerful Keeper of Secrets might jealously guard its true name of Malya’aishui’iel (made up of the Slaaneshi name elements “ma,” “lya,” “ais,” “hui,” and “iel”).
-
-134 Chapter III: Terrors from the Immaterium
 
 <!-- page 136 -->
 
@@ -7160,8 +6898,6 @@ Sacred Number: 7 (and multiples of 7) Effect: Characters dedicated to the Plague
 
 Sacred Number: 6 (and multiples of 6) Effect: Characters dedicated to the Dark Prince who roll a 6 as part of an Opposed Willpower test add their Willpower bonus to the result of their opponent's roll (before calculating success or failure). Characters correctly using the number 6 in any rite, summoning ritual, or other act dedicated to Slaanesh gain a +20 bonus to all relevant tests.
 
-135 Chapter III: Terrors from the Immaterium
-
 <!-- page 137 -->
 
 ## The Warp and Realspace
@@ -7191,8 +6927,6 @@ Where the Warp waxes strong, psykers can more easily access its power to fuel th
 #### Daemons
 
 Daemons find it easier to manifest and sustain their presence in areas where the veil between reality and the Warp is weak. To represent this, Daemons in such a location should receive a bonus of +10 or more to Warp Instability tests. The GM also might grant a bonus to tests made to summon them (see page 59) in an area where the veil is thin. In both cases, the value of the bonus can be increased to represent a stronger Warp presence. For particularly potent wellsprings of Warp energies, Daemons could also gain the Regeneration trait, with a value determined by the GM.
-
-136 Chapter III: Terrors from the Immaterium
 
 <!-- page 138 -->
 
@@ -7256,8 +6990,6 @@ Characters’ reflections are disturbingly and Characters experience memories of
 
 Characters hear the mocking voices of dead Characters hear disturbing voices offering riches 49–50 99–100 friends and family. or power.
 
-137 Chapter III: Terrors from the Immaterium
-
 <!-- page 139 -->
 
 ### Warp Breaches
@@ -7292,8 +7024,6 @@ To better demonstrate the horror and unnaturalness of Daemons, GMs might describ
 
 • People feel somehow drawn to the Daemon. • A sickly sweet scent permeates the region. • People’s senses are heightened.
 
-138 Chapter III: Terrors from the Immaterium
-
 <!-- page 140 -->
 
 ## Malleus Investigations
@@ -7321,8 +7051,6 @@ It is not necessary, however, for a Daemon to manifest in reality in order to th
 #### The Servants of the Enemy
 
 Because of the nature of Daemons, the early stages of Ordo Malleus investigations often deal with mortals in thrall to Daemons. In many cases, a successful mission might mean preventing a cult from summoning a Daemon, or destroying a rogue psyker before he succumbs to possession. In this way, the work of the Ordo Malleus overlaps with that of the Ordo Hereticus. However, while Inquisitors of the Ordo Hereticus focus on the traitors and witches themselves, the servants of the Ordo Malleus concern themselves always with the true threat of the Daemon. Better to prevent that threat from materialising, but if the worst does happen, the warriors of the Ordo Malleus possess the knowledge and tools to fight against the daemonic.
-
-139 Chapter III: Terrors from the Immaterium
 
 <!-- page 141 -->
 
@@ -7362,8 +7090,6 @@ In order to successfully battle Daemons, Acolytes must not only be capable comba
 
 but strong enough of will to maintain their composure. Heavy weapons and sanctified blades are of no use if the warriors fall apart in the presence of the horrific enemy.
 
-Chapter III: Terrors from the Immaterium
-
 <!-- page 142 -->
 
 #### Malleus Themes
@@ -7396,8 +7122,6 @@ The Inquisitors of the Ordo Malleus and their Acolytes face the greatest foe Man
 
 While armour and force fields can preserve a man’s body, only strength of will can safeguard his soul against the threat of the Daemon. Mere exposure to the entities of the Warp can corrupt the unprepared, and so the Inquisitors of the Ordo Malleus and their Acolytes must gird their souls with adamantine resolve. For some, this strength of will stems from faith in the Emperor; for others, from devotion to duty; and for yet others, focussed hatred for the Daemon. Those of Radical leanings trust in their strength of will to protect their souls even as they take up Daemon weapons and foul sorceries in their battle against Chaos. Willpower allows Daemonhunters to overcome the terror that their prey evokes, fighting on where lesser men would collapse in a gibbering heap. Further, resolve protects Inquisitors and their Acolytes from the insidious taint of the Warp; those of sufficient will remain pure where others would succumb to corruption and mutation, and resist the honeyed promises and temptations of Daemons. More than simply a shield, a keen will is as a weapon against the beings of the Warp. When spoken by the resolute of will, prayers of exorcism and hatred can weaken a Daemon’s grip in reality.
 
-141 Chapter III: Terrors from the Immaterium
-
 <!-- page 143 -->
 
 #### Blessed Weaponry and Accursed Knowledge
@@ -7426,8 +7150,6 @@ In most investigations, physical clues are amongst the most useful and vital. Wh
 
 In many cases, the first clues to a daemonic presence are found amongst the mortals who serve them. Chaos cultists and Daemon worshipers often bear physical signs of the corruption in their souls, from ritual scarification and blasphemous electoos to hideous mutations. These heretics always take efforts to conceal their deformities and signs of allegiance, requiring Acolytes to perform careful observation in order to discover them. A warband might rely on stealth to observe suspected heretics unseen, or even attempt to infiltrate their ranks to observe them when their guard is lowered. Alternatively, Acolytes might discover such markers on the bodies of slain opponents. These signs, particularly mutations, could indicate that a Daemon is already present on the physical plane, corrupting its servants through mere exposure to its presence. Physical mutations such as horns, claws, wings and more could point to something even worse—daemonic possession or a Daemonhost. When confronted with such a potent entity, a warband must decide whether to attack immediately or fall back and take additional preparations.
 
-142 Chapter III: Terrors from the Immaterium
-
 <!-- page 144 -->
 
 #### Tainted Artefacts
@@ -7447,8 +7169,6 @@ It is the duty of those serving within the Ordo Malleus to identify mere falseho
 #### Forbidden Lore
 
 The lore of daemonology is integral to the work of the Ordo Malleus. Although Puritan Inquisitors and Acolytes might find it difficult and disturbing, requiring many hours of prayer and penance afterward, consulting dismal texts is sometimes the only way to uncover the nature of a daemonic foe in order to predict where it strikes next or determine how to defeat it. Inquisitors of the Ordo Malleus have spent millennia cataloguing the limitless forms the Daemon takes, and the works of earlier Inquisitors are invaluable. As dangerous as such infernal bestiaries are, they pale in comparison to the works of heretical daemonologists. For some Inquisitors, consulting such profane texts is going too far, but others see it as a necessary step in order to understand and defeat the Archenemies of Mankind.
-
-Chapter III: Terrors from the Immaterium
 
 <!-- page 145 -->
 
@@ -7481,8 +7201,6 @@ Although psykers are more susceptible to the lures and predations of Daemons, th
 #### Whispers from Beyond
 
 Sometimes, clues in Ordo Malleus investigations can even come from the foul creatures that dwell in the Warp. Daemons are spiteful beings that ceaselessly struggle with each other, and it is not unknown for one Daemon to sabotage a rival, particularly one in the service of a different Chaos Power. In this way, a Daemon might enter into an investigation unbidden, perhaps manipulating events behind the scenes to guide the warband, or delivering information directly through dreams, visions, and silent whispers. Some Radical Inquisitors summon and bind Daemons for the purpose of interrogation, for the creatures of the Warp know much of what transpires both in the Warp and physical reality. All Daemons are liars, however, and any “help” a Daemon offers might in some way contribute to even greater calamities in the future, or come at a terrible price.
-
-144 Chapter III: Terrors from the Immaterium
 
 <!-- page 146 -->
 

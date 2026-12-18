@@ -41,8 +41,6 @@ Duplicated Skills and Talents (page 39): The following box should be added to Ch
 
 It is important to note that many Career Paths starting Skills and Talents are duplicated at Rank 1 of the Career’s Advances. This is an intentional duplication, and represents the training that is available to all Careers regardless of their origins. Future expansions for the Rogue Trader line may feature Alternate Career Ranks or backgrounds with different starting Skills, and therefore, this duplication serves a purpose for the overall Rogue Trader line. If a character already possesses such a Skill or Talent from Character Generation, he may not purchase it again at Rank 1.
 
-2
-
 #### Arch-militant Career
 
 Arch-militant Advances (pages 45-47): The Archmilitant has the option of starting with a Best Quality Hunting Rifle. This should be a Best Quality Long-Las. Arch-militant Advances (pages 45-47): The Arch-militant should be able to take the Talent “Two Weapon Wielder (Melee)” at Rank 6, for 500 xp. Arch-militant Advances (pages 45-47): The Thrown Weapon Training Advance in the Rank 2 Advances table should be deleted.
@@ -97,8 +95,6 @@ Mars Melta Gun (page 118): In Table 5-4: Ranged Weapons, the Mars Pattern Meltag
 
 Photon Flash Grenade (page 126): The description for this item should end with the following sentence: “Anyone within 15 metres of a detonating photon flash grenade must make a Challenging (+0) Toughness Test or be Blinded for 1d5 Rounds.”
 
-3
-
 <!-- page 4 -->
 
 Virus Grenades (page 126): The entry for virus grenades should include this addition. “The toxins from virus grenades are often skin-transmitted and inhaled. Virus Grenades ignore armour. However, at the GM’s discretion, fully sealed armour such as sealed storm-trooper carapace with rebreathers or sealed power armour (or void suits) can allow an individual to be immune to the effects of a virus grenade. Virus grenades have no effect on targets with the Machine (3) Trait (or higher).” Knife Availability (page 131): The Knife Availability in Table 5-8: Melee Weapons should be changed to Abundant. Overcharge Pack (134): This should be under Ammunition on page 135.
@@ -108,8 +104,6 @@ Silencer (134): Under Upgrades, it lists “hunting rifle.” Replace this optio
 Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus to Medicae Skill Tests and can be used even if the user does not have the Skill.” It should instead read “This item grants a +20 bonus to Medicae Skill Tests and the user may treat Medicae as a Basic Skill if he lacks training in that Skill.”
 
 Arms Coffer (page 143): The Arms Coffer has enough room for two Basic weapons or four Pistol weapons (or one Basic weapon and up to two Pistol weapons). In addition, there is enough room for up to four clips of Basic weapon ammunition, or eight clips of Pistol weapon ammunition (or any combination thereof, where one clip of Basic weapon ammunition takes up the space of two clips of Pistol weapon ammunition). Navis Prima (page 146): This item should grant its bonuses to both Navigation (Stellar) and Navigation (Warp) Tests.
-
-4
 
 #### Revised Psychic Rules
 
@@ -163,8 +157,6 @@ Puppet Master (page 166): This Technique’s xp cost should be “500” not “
 
 Blessed by the Emperor (page 169): Replace the sentence “If successful, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a
 
-5
-
 <!-- page 6 -->
 
 –30 penalty” with “If successful, the psyker gains a bonus to all Weapon Skill and Ballistic Skill Tests equal to 5 times his effective Psy Rating, and Ballistic Skill Tests against him suffer the same value as a penalty.” In addition, the psyker’s ability to shout warnings takes a Half Action but affects all allies within range. Foreshadow (Page 169): Replace “gains a +30 bonus to one skill roll” with “gains a bonus to one Skill Test equal to 5 times his effective Psy Rating.” Using “Foreshadow” does not count as sustaining a Psychic Technique. Delete the sentence: “This power must be used at the Unfettered Psychic Strength or higher.” In Harm’s Way (page 169): Replace the sentence “Until the end of the next turn, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –30 penalty” with “Until the end of the next turn, the psyker gains a bonus to all Weapon Skill and Ballistic Skill Tests equal to 5 times his effective Psy Rating (to a maximum of +20), and Ballistic Skill Tests against him suffer the same value as a penalty.” Using “In Harm’s Way” does not count as sustaining a Psychic Power. Delete the sentence: “This power must be used at the Unfettered Psychic Strength or higher.” Telekinetic Force Techniques (page 171): In Table 6-15: Telekinetic Force Techniques the Precision Telekinesis and Telekinetic Shield Focus Power Tests should be changed to “Willpower.”
@@ -186,8 +178,6 @@ to “When activated, the psyker brings a number of
 force shards into existence equal to his effective Psy
 
 Rating.” Also, the sentence “The force shards
-
-6
 
 can be launched singly or as a group at ranged targets. The psyker makes a Ballistic Skill Test to hit the target and deals 1d10 Rending Damage with a bonus of +1 per Psy Rating...” should change to “The force shards can be launched at targets as a ranged attack in subsequent turns. The psyker makes a Challenging (+0) Willpower Test to hit the target. On a success he hits with one force shard, plus one additional hit per degree of success, to a maximum number of hits equal to the number of force shards. Each shard deals 1d10 Rending Damage with a bonus of +2 Damage per Psy Rating and a Penetration equal to the Psy Rating used in the Technique. The shards may hit any number of targets within two metres of the primary target. This attack can be dodged in the same manner as any other ranged attack.” Storm of Force (page 172): The sentence saying “The psyker must make a Ballistic Skill Test to hit each of the targets” should change to “the psyker must make a Challenging (+0) Willpower Test to hit each of his targets.” In addition, the following sentence should be added to the end of the description: “This attack can be dodged in the same manner as any other ranged attack.” Further, this Technique deals +3 Damage per point of effective Psy Rating, not +2.
 
@@ -225,8 +215,6 @@ Righteous Fury (page 245): The final sentence of this paragraph reads “If that
 
 Example (page 245): The final three sentences of the following Example should read “Grak now makes a second Damage roll of 1d10 and gets 4. Grak’s Damage total for the attack is 16 (10 + 2 + 4 = 16). The Emperor has truly smiled upon Grak this day.” Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Explosive Critical Effects – Arm and Table 9-14: Energy Critical Effects – Leg respectively. Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8. Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Time Movement (Metres/Round) should instead refer to Table 9-30. Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starships will be available in forthcoming supplements.
 
-7
-
 <!-- page 8 -->
 
 ## CHAPTER 10: THE GAME MASTER
@@ -256,8 +244,6 @@ Excess Void Armour (page 139): Excess Void
 Armour increases a ship’s Armour by +3, and is
 
 cumulative with the Armour Plating component.
-
-8
 
 ## Into the Storm
 
@@ -339,8 +325,6 @@ Arvus Lighter (page 180): The Arvus Lighter has a listed speed of 22 AUs. It sho
 
 Stripping the Husk (p. 191): The first sentence of the Novice level of this power reads “To use this power the Navigator makes an Opposed Willpower Test against the Target.” It should read “To use this power, the Navigator makes an Opposed Willpower Test against a Target in his direct line of sight within 100 metres.”
 
-9
-
 <!-- page 10 -->
 
 ## Battlefleet
@@ -370,8 +354,6 @@ suffers a –5 penalty to all rolls on Table 7–4: Warp
 Travel Encounters (see page 186 of the Rogue
 
 Trader Core Rulebook).”
-
-10
 
 Table 1-9: Starship Weapons (page 35): The Voidsunder Lance Battery should have a listed Strength of 3, not 1.
 
@@ -439,8 +421,6 @@ Research Mission (page 104): The starting Complacency value of this Colony shoul
 
 Mining and Industry (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Mining and Industry Colonies begin with either a Mine or Manufactorum
 
-11
-
 <!-- page 12 -->
 
 Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Industrial Facility Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
@@ -472,8 +452,6 @@ successful Dodge Test dodges two shots, plus
 two additional shots for every Degree of
 
 Success.
-
-12
 
 Question: What is the largest weapon that can be used with an MIU? Answer: This depends on where the weapon is mounted. If on the shoulder, for instance, it is likely that only a Pistol weapon could be used, as anything larger would be too heavy and unwieldy. In general, only Basic and Pistol weapons can be used with MIUs, however if the Explorer found a way to mount a heavy weapon on a mobile platform or vehicle (and didn’t mind being linked to said weapon) he could install an MIU on it.
 
@@ -532,5 +510,3 @@ For more information about the Rogue Trader line, free downloads, answers
 to rule queries, or just to pass on greetings, visit us online at
 
 #### www.FantasyFlightGames.com
-
-13

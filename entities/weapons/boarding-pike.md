@@ -24,3 +24,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)

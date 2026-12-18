@@ -511,7 +511,7 @@
     },
     {
      "cells": {
-      "Name": "Spear of Countless Eyes†",
+      "Name": "Spear of Countless Eyes",
       "Class": "Melee, Thrown",
       "Range": "10m",
       "Dam": "1d10+2 R",
@@ -533,6 +533,9 @@
     519.6
    ],
    "y": 72.0,
+   "footnotes": [
+    "† All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to"
+   ],
    "zone": {
     "x0": 85.7,
     "x1": 603.8,
@@ -574,8 +577,7 @@
      383.5,
      386.5,
      392.5,
-     398.5,
-     413.5
+     398.5
     ]
    }
   },

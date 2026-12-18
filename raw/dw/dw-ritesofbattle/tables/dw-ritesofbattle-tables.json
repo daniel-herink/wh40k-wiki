@@ -20,7 +20,7 @@
       "Name": "De athwatchSco ut Arm our",
       "Locations": "Arms, Bo dy, Legs",
       "AP": "6",
-      "Wt": "30",
+      "Wt": "30 kg",
       "Req": "N/A",
       "Renown": "—"
      },
@@ -32,7 +32,7 @@
       "Name": "Fe nris Pat ternW olf He lm",
       "Locations": "Head",
       "AP": "8",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Req": "N/A",
       "Renown": "Respected"
      },
@@ -44,7 +44,7 @@
       "Name": "Sk ul l Helm",
       "Locations": "He ad",
       "AP": "9",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Req": "N/A",
       "Renown": "—"
      },
@@ -61,6 +61,7 @@
     428.4
    ],
    "y": 492.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 35.8,
     "x1": 602.9,

@@ -42,3 +42,7 @@ _Source: RT intothestorm, p. 116_
 Essentially a spear designed to be thrown instead of wielded as a melee weapon, javelins are used by humans on many worlds across the galaxy. Simple in design yet undeniably effective, anyone with appropriate experience can easily craft one of these hunting weapons in the field. Though they can be used as short spears in melee, javelins are not typically designed for use in close quarters, being shorter and lighter than melee spears and thus less suited to this function. If used as a melee weapon, a javelin counts as a spear with the Primitive (7) Quality.
 
 _Source: OW Hammer of The Emperor, p. 114_
+
+## Table notes
+
+- † Plus user’s Strength Bonus. (DH1 The Inquisitor's Handbook, p. 96)

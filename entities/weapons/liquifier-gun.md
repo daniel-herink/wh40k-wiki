@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT The Soul Reaver | 111 | Basic | 20m | S/–/– | 2d10+2 I | Special 2 | 2 Full | Flame, Toxic | 4 kg | Extremely Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 111 | Basic | 20m | S/–/– | 2d10+2 I | Special | 2 | 2 Full | Flame, Toxic | 4 kg | Extremely Rare |
 
 ## Description
 

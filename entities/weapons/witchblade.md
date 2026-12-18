@@ -19,7 +19,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT The Navis Primer | 124 | Melee | — | — | 1d10+5 R | 0 | — | — | Power Field, Balanced, Witch-Edge | 1. 5 kg | Ne ar Unique |
-| RT Lure of the Expanse | 133 | Melee | - | - | 1d10+5 Special | — | - | - | Power Field, Balanced | 40 kg | — |
+| RT Lure of the Expanse | 133 | Melee | - | - | 1d10+5 | Special | - | - | Power Field, Balanced | 40 kg | — |
 
 ## Description
 

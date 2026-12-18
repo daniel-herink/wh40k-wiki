@@ -24,3 +24,7 @@ class: ["Heavy"]
 Like the grenade launcher, missile launchers fire a variety of explosive rounds at long distances. A missile is fitted with stabilisation and guidance systems to aid in their accuracy, which is excellent at long ranges. Most launchers, like the Locke-pattern, are shoulder mounted tube-like weapons that fire a single round at great accuracy, while the ancient Retobi design holds a huge vertical clip of 5 rounds but is much more awkward to fire and has less precision.
 
 _Source: RT Core Rulebook, p. 126 (described under “Missile Launcher”)_
+
+## Table notes
+
+- † Varies with ammunition (RT Core Rulebook, p. 120)

@@ -127,8 +127,6 @@ either ® or ™, and/or © Games Workshop Ltd 2000–2013, variably registered 
 
 Flight Publishing, Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-61661-690-8 Product Code: IG06 Print ID: 1778SEP13
 
 Printed in China
@@ -146,8 +144,6 @@ rule queries, or just to pass on greetings, visit us online at
 Introduction
 
 #### Chapter II: Something Wicked Lurks
-
-3
 
 <!-- page 5 -->
 
@@ -174,8 +170,6 @@ Their beachhead secured, the Player Characters take part in the action to cordon
 the makeshift base and defend against the single-minded
 
 counter-attack of the star fort’s forces.
-
-4
 
 ## CHAPTER II: SOMETHING WICKED LURKS
 
@@ -225,8 +219,6 @@ Old Soldiers: The adventure packaged with the Only War Game Master’s Kit prese
 
 Final Testament: This standalone set of three adventures introduces the mining world of Hervara, where Ork forces have captured an Imperial Ordinatus. Characters who remained loyal to the Imperium severely damaged both the secessionist and xenos armies. They could have been transferred from the world as heroes. Characters who chose to change their allegiance to the Severan Dominate might also have been desperate to flee. They might now be serving with the forces aboard Lycurgos—playing this adventure from the opposite side.
 
-5
-
 <!-- page 7 -->
 
 worlds? The initial focus became to expand the planet’s cultivated land, so that food production could be dramatically increased. Labourers worked around the clock, some in fields hundreds of miles from their assigned residence. Over the course of the next several harvests, Helena II increased its production enough to offset the newfound demand.
@@ -252,8 +244,6 @@ to their exploratory expeditions towards the systems
 beyond the sub-sector.
 
 This soon revealed that the system’s location was ideally proximal to the Warp route to the Scarus
-
-6
 
 Sector. Vessels travelling to the Calixis Sector or preparing to embark on a voyage the other way would often refit in the system. Within a few decades, the system garnered a reputation as a key Warp junction. Consequently, most vessels travelling through this region of the sub-sector at least make a brief transition into the system prior to continuing their journey. Though hardly well trafficked by the standards of a more civilised region, the number of vessels passing by the planet were uncommonly high for a colonial world.
 
@@ -291,8 +281,6 @@ It was clear to all that successfully recovering the star fort could lead to rap
 
 Rogue Trader Captain Jacoby Meddington of the light cruiser Blind Faith was the first captain to successfully identify the star fort as the Lycurgos. With that knowledge, he committed his craft and crew to a docking attempt with the station. As he approached, he broadcast a claim of authority to the station, stating its name and citing his warrant of trade. His command broadcast was scarcely sent before Howarth Kenningsly, Rear Admiral of Imperial Navy broadcast his battlefleet’s claim to the star fort. Unwilling to relinquish his new, and valuable, acquisition, the Rogue Trader opened fire on the Navy’s vessels.
 
-7
-
 <!-- page 9 -->
 
 The ensuing combat saw the complete destruction of two Imperial Navy cruisers and the crippling of another before the Rear Admiral successfully assumed command of Lycurgos. Fifty of Meddington’s commanding officers and dozens of bridge crew were executed in the aftermath, all found guilty of treason and piracy. Kenningsly requisitioned additional assets from Calixis Sector Naval Command, which were delivered so that the star fort could begin the reconditioning process. After Naval Command asked for their assistance, the Adeptus Mechanicus willingly committed a significant task force to the reconstruction effort, even sending two of their own vessels, fully crewed with anointed tech-magos to aid in the repair effort. Rumours indicated that the Rear Admiral provided the members of the Machine Cult several potent and unusual archeotech artefacts scavenged from the star fort’s holds as a means of repaying their timely service. However, this was never confirmed, nor did the legends describe these devices with any consistency.
@@ -314,8 +302,6 @@ would only be an issue during an extended campaign,
 but it is still a violation of standard Imperial Navy
 
 readiness regulations.
-
-8
 
 The precise functions and capabilities of Lycurgos were slightly modified in its refit. Because the station was located so far from any major battlefronts, it was expected that equipment designed for use during a major crusade could be deprioritised. Similarly, due to the low level of traffic compared to a star fort serving in a major engagement, Rear Admiral Kenningsly decided that it would be necessary for the station to remain self-sufficient. Consequently, many of the systems and storage facilities were redesigned so that the station could make productive use of the space that was initially intended to store components for warships.
 
@@ -353,8 +339,6 @@ To date, the secessionists have done a remarkable job of continuing to hold the 
 
 In response to these failures, the Imperial Navy revised its tactical approach. Rather than attempting to put vessels into orbit, they have begun launching landing shuttles from a significantly further distance. While a star ship is virtually irreplaceable, the Imperial Navy views these landers, their crew, and cargoes as substantially less precious. The landing craft, which must virtually exhaust their fuel supplies to make the safe transits, are much too small to be easily targeted by the station’s systems. Instead,
 
-9
-
 <!-- page 11 -->
 
 Lycurgos must depend upon its limited wings of fighter craft to engage the shuttles. To date, these flights have met with very minor success for the Imperial forces, but they remain far more effective than a direct confrontation between the station and an Imperial Navy cruiser.
@@ -378,8 +362,6 @@ warzone to their enemy. The secessionists have repeatedly
 sent reinforcements from other systems. These craft have
 
 managed to land without issue, as the threat posed
-
-10
 
 by the star fort has to date been sufficient to prevent a significant Imperial Navy presence in the Warzone Epsilon system.
 
@@ -417,8 +399,6 @@ Best estimates currently indicate that the number of Void Shrikes currently avai
 
 If the Void Shrikes, the accompanying regiment, and the Imperial Navy successfully secure the station, it is believed that the battle for Warzone Epsilon will accelerate dramatically. Without the star fort’s ability to repel enemy vessels, the Severan Dominate forces will have no recourse when the Imperial Guard lands a substantial force upon the surface. Further, the propaganda value of overcoming the station will strike a devastating blow to the morale of the secessionist forces. Even though the warriors on Helena II are quite loyal to the Duke’s cause, they recognise the overwhelming opposition of an unrestricted Imperial Guard landing force. Some members of the Spinward Front High Command have even speculated that Helena II might surrender without a battle. If that were to happen, then the world’s assets would be swiftly utilised for Departmento Munitorum purposes.
 
-11
-
 <!-- page 13 -->
 
 ## Factions of Warzone Epsilon
@@ -446,8 +426,6 @@ he remained answerable to Imperial authorities. In his
 twisted mind, this could never be acceptable, for in
 
 the traditions of the Severus line he felt that he
-
-12
 
 owed no debt of allegiance to any higher power. To further his quest, he began the lengthy process of consolidating his holdings and assuring its self-sufficiency. Expanding his contacts within the Periphery sub-sector and the worlds beyond it, he began to exert his influence on those worlds. Production was gradually shifted on many worlds and military enrolment was gradually increased, so that he could carefully create a military force.
 
@@ -495,8 +473,6 @@ While the vast majority of the Vostroyan regiment partakes in sieges and pitched
 
 Desperate times call for desperate measures, so it is said, and the history of the Void Shrikes is proof enough of that. Called upon by the Departmento Munitorum to besiege the fortified void station of the wayward Imperial system lord Korsus Lenx, the 1054th had,
 
-13
-
 <!-- page 15 -->
 
 until that time, fought with ferocity and vigour on numerous hive-worlds. They had partaken in several lengthy campaigns with their boots firmly on the ground of whatever world drew the ire of the Imperial Guard. When the time came for the Hammer of the Emperor to crush Lenx beneath its might, the 1054th was chosen for the job. The bureaucrats of the Departmento Munitorum selected the 1054th on the merits of their classification as a siege regiment, overlooking the inherent differences between sieges in the cold depth of space and grounded planetary assaults.
@@ -510,8 +486,6 @@ Many of the soldiers within the regiment make further personal modifications to 
 flak armour to increase its effectiveness
 
 in such situations. However, those
-
-14
 
 modifications invariably limit the soldier’s manoeuvrability. The regiment’s officers do not officially sanction such adaptations, as the changes are inconsistent with the Void Shrike’s stated doctrines. In spite of this, many of the noncommissioned officers make it a regular practice to overlook the modifications. They recognise that, in many cases, the changes are traditions associated with platoons and companies that have served the regiment for millennia. Attempting to enforce the official doctrines could have serious consequences for overall morale. Some officers turn a blind eye to this practice, while others still attempt to enforce the official strictures, a futile task without the support of their noncommissioned officers.
 
@@ -595,8 +569,6 @@ The Departmento Munitorum is understandably reluctant to withdraw a unit that is
 
 The rules listed for the Vostroyan 1054th Void Shrikes have been created using the Regiment Creation rules in the Only War Core Rulebook, page 58. The following doctrines have been used: Home World: Imperial World, but with the Kill the Mutant Trait replaced with the Void Specialist Trait as described in the Regiment Rules. Commanding Officer: Phlegmatic Regiment Type: Siege Infantry Doctrines: Iron Discipline Standard Regimental Kit: 5 points Total Cost: 12 points
 
-15
-
 <!-- page 17 -->
 
 As a consequence, the practice of deploying the 1054th all but alone has continued unchanged for the majority of its history. Only when the regiment is engaged in a task that proves to exceed their grasp are they provided with the support of another regiment.
@@ -620,8 +592,6 @@ companies into a larger than usual group. Notably, this
 reassembly was made without regard for logistical
 
 concerns or tactical approaches.
-
-16
 
 #### Player Character Void Shrikes
 
@@ -675,8 +645,6 @@ the type of regiment. If the characters are novices,
 
 then their squad is likely to embark upon a
 
-18
-
 #### The Lieutenant
 
 Every group of Player Characters is answerable to a superior officer. For the purposes of this scenario, that officer is designated as a lieutenant, though his actual rank and title may differ based upon their regiment’s cultural background as well as the rank they have achieved. For starting characters, he is the commanding officer of the Player Character’s platoon. If the characters are higher ranking, with greater authority, then he is simply the next officer up in the chain of command. This character’s attitude and style should be consistent with that of the commanding officer created during Regiment Creation (see page 63 of the Only War Core Rulebook). Note that this character is not the person who holds overall control of their regiment. Rather, he is just the next officer above the Player Characters in the chain of command.
@@ -703,8 +671,6 @@ and purged of all atmosphere and artificial gravity. Combat training has focused
 
 As the scene opens, the Player Characters are currently engaged in one of the routine zero-gravity drills. The characters are to traverse the airless, gravity-less hold, to a suspended platform sixty metres from their starting position. Servitors, mounted on the platform, are firing practice lasguns at the soldiers as they traverse the zerogravity hold. These weapons are set only to tag their targets as casualties, not to cause any lasting harm. Player Characters must make Very Hard (–30) Athletics Tests to determine how well they are doing in the drill. Should they succeed, they begin their advance towards the platform, avoiding the incoming fire. Those who achieve three or more Degrees of Success set off strongly and should reach the raft shortly. Should they fail, they have been struck by a simulated lasgun blast. Any who suffer four or more Degrees of Failure have suffered some sort of mechanical failure of their void suits or rebreather mechanisms and suffer the effects of suffocation or depressurisation (see page 267 and 268 of the Only War Core Rulebook).
 
-19
-
 <!-- page 21 -->
 
 TO: All incoming sol diers
@@ -724,8 +690,6 @@ In spite of this, even a parti ally operational star fort of this co nstruction 
 Similarly, there remains the dist inct possibility that the Severan D ominate forces may have the cap ability to make use of the star forts ordna nce and lance batteries. If this is the case, it is reasonable to suspect that some of the Warpcapable Imperial Navy vesse ls may come under fire. Due to the nature of the battles for control o f the Spinward Front, High Command of the Imperi al forces is unwilling to sacrifice any of these craft in the effort to secure the station. Standing orders therefore dictat e that any vessels of frigate class or larger must remain beyond the effective range of those weapons. As a co nsequence, landers have been reco nfigured to sustain an extended tr ansit time to the star fort. Intelligence analysis indic ates that the secessionist crew is unlikely to be able to target a lan ding craft with most of the star fort’s armaments. W hile the threat of a hull breach r emains, it is tremendously unlikel y that the larger scale armaments pose any significan t risk to the smaller craft.
 
 To date, intelligence resources have been unable to determine how well-manned the station is. Best estimates indicate that the majority of th e station’s crew is comprised enti rely of servitors. These should offer only token resistance to a concerted Imperial assa ult. If these are encountered, En ginseers are to override the servit or’s standing orders, so that these assets may be ma intained once the station is restore d to Imperial control. Similarly, w henever possible, any manufactory or defensive insta llations must be captured intact, so that the station can once more serv e the purpose of the Emperor. In the unlikely event th at the secessionists have stationed some of their soldiers aboard the sta r fort, there could be light to moderate lev els of resistance from those forces. As these traitors have already chos en to take up arms against the Emperor, there can be no show of mercy. Unless the foe a ppears willing and capable of offer ing a substantial level of intelligence about the station ’s military assets, all traitors are t o be eliminated with extreme preju dice.
-
-20
 
 <!-- page 22 -->
 
@@ -750,8 +714,6 @@ With objectives and gear covered, the lieutenant then takes any questions from t
 When the characters go to obtain their mission assignment gear from Supply Officer Gaspar (see page 132), they receive a +10 bonus to the Logistics Test, because the supply room is currently well stocked. The supply officer also has access to some of the supplies stored aboard Vox Belli. As these are not officially on her record books, if the Guardsmen can make a reasonable argument for how any of this equipment might benefit the mission, she offers to provide it. Game Masters are encouraged to be relatively generous during this Logistics encounter. For the remainder of this chapter, the characters must rely only on the equipment they acquire at this stage and any gear they can later scavenge. There are no further opportunities to directly access their regiment’s supplies prior to the end of the chapter.
 
 When the Player Characters are issued their void suits, the supply officer also hands them a pamphlet containing the instructions for their use. The directions provide useful schematics, but the clasp and sealing mechanisms do not match the diagrams. Further, the text is written in Techna- Lingua. Some groups may choose to ignore the potential issue, while others become decidedly concerned. The supply officer is of no help in the matter. If the characters have previously used void suits or can translate the directions, then donning the suits becomes a straightforward manner. Alternatively, any Imperial Navy rating can demonstrate how to make the void suits work. Otherwise, the first time a character needs to don the suit, they must make
-
-21
 
 <!-- page 23 -->
 
@@ -845,8 +807,6 @@ n votio r de thei d in ltere er fa nev have They use. s ca rium’ Impe
 
 or. Emper the for fice sacri and
 
-22
-
 <!-- page 24 -->
 
 Table 1–1: Beachhead Mission Rumours
@@ -881,8 +841,6 @@ Throughout this scene, the Player Characters are largely unaware of the events t
 
 • Game Masters could narrate a series of cut scenes, interweaving them with the role play of the Guardsmen. While they sit quietly aboard their lander, waiting for it to launch, wave after wave of Imperial Navy fighters and the landers for the Void Shrikes are utterly annihilated by defensive fire. The Guardsmen in the first wave are gunned down passing through airlocks by dramatically superior numbers of Severan Dominate soldiers. • Alternatively, the Game Master could present the players with character sheets for a squad of Void Shrikes. The players could use these temporary characters to play through the first wave of the assault upon Lycurgos. Game Masters are encouraged to describe the horror as the Guardsmen see landers containing their brethren destroyed as they approach the station. When the badly damaged lander finally reaches the station, the platoon of Void Shrikes discover just how badly they are outnumbered. • Another approach could be to have each of the players take the role of an Imperial Navy fighter pilot or lander pilot within a squadron. Over the course of a brief scene, the pilots and their craft are utterly annihilated by the star fort’s dramatically superior firepower. There is little hope of success, as both Lycurgos’s defensive weapons and the hundreds of fighters it launches engage the small craft.
 
-23
-
 <!-- page 25 -->
 
 As the characters sit in the lander, they can see a chronometer gradually counting down to the time of launch. Their mission briefing indicated that the unit was to be boarded and waiting in their seats twenty minutes prior to their launch window. Just as the countdown ticks over to ten minutes, Vox Belli’s warning chimes ring across the ship’s intercoms. A voice then commands the crew to secure all loose objects and to proceed to battle stations immediately. From the interior of the launch bay, the only sign of activity is when the bay’s servitors move to each lander, manually securing the craft to the bay’s deck with massive mag-clamps. These are in place to prevent the craft from sliding in the event of a gravitational shift.
@@ -908,8 +866,6 @@ On foot, the tubes are certainly more appealing, and
 should be faster. In a vehicle, the difference in time
 
 and effort is less of a concern.
-
-24
 
 After the characters have made their decision and begun to ascend the steps or engaged the lift, crisis strikes. A terrible wrenching sound is heard throughout the ship. The deck begins to turn and toss terribly. A roaring sound, which seems to be growing in volume, is also audible in the distance. Any Imperial Navy crew immediately recognise the sounds and motion as a sign that the vessel has taken severe damage.
 
@@ -971,8 +927,6 @@ accommodate a single vehicle at a
 
 time. This requires an additional
 
-25
-
 <!-- page 27 -->
 
 #### Doom of the Vox Belli
@@ -998,8 +952,6 @@ She is determined to make certain that as many of
 the troopers make it out alive as possible, and has
 
 resigned herself and her fellow crew to the fate
-
-26
 
 that her captain has chosen for them. If necessary, Jorgens can answer any questions that the characters might have about the current situation, though she has bigger concerns on her mind at the moment.
 
@@ -1033,8 +985,6 @@ Gaspar is thrilled beyond words to know that they have finally reached their des
 
 A competent young officer, Jorgens is far more devoted to the letter of the rules than the spirit of the intent. When working with the Guardsmen, she attempts to exert her authority and is fond of reminding them that as long as they are aboard an Imperial Navy vessel, they must heed its officers. She wishes to do anything she can to aid them in their mission, but she wants to make sure that rules and orders are properly followed in the process. As the ship crumples about them, she becomes almost suicidal in her willingness to give her own life to aid them.
 
-27
-
 <!-- page 29 -->
 
 ## The Breach
@@ -1065,8 +1015,6 @@ A work area extends roughly twenty-five metres
 
 forward from the doors, and it is littered with
 
-28
-
 the bodies of Void Shrikes, and the equipment crates that the surviving members have used for cover. Chains descend from the ceiling, ending in hooks, used to manipulate any cargo that might need to be moved through the area. All of these are currently retracted to a height of several metres off the floor.
 
 The inner wall of the docking area has two levels. If the Player Characters are to advance into the station, they must first overcome the resistance forces on at least one of these levels. The upper level is a mezzanine deck roughly ten metres in depth. Two-man teams of Severan Dominate soldiers armed with heavy bolters occupy this area. Stairs lead up to the deck mounted on both outer walls, and they are littered with the bodies of enemies and allies. The Void Shrikes have already cut down many of these heavy weapons teams, but the survivors continue to pepper the docking area with fire. Sealed hatches are visible in the walls behind the heavy weapons teams. At ground level, beneath the upper deck, additional Severan Dominate units are operating behind hastily constructed defensive emplacements. Hallways running along both of the outer walls of the docking arm are visible behind those emplacements.
@@ -1081,7 +1029,7 @@ The other major factor to consider is at what point in the order the characters 
 
 <!-- page 30 -->
 
-29
+
 
 <!-- page 31 -->
 
@@ -1119,8 +1067,6 @@ Demolishers and arm the sentinels with lascannons
 
 instead of multi-lasers.
 
-30
-
 #### Navigating the Battle
 
 Because of the sheer scale of this engagement, Game Masters are encouraged to resolve the conflict using the Battlefield Awareness and Battlefield Manoeuvres rules (see page 301 of the Only War Core Rulebook). The Severan Dominate had not previously committed any officers to this particular docking arm, and this sets the difficulty for any Battlefield Awareness Tests at Challenging (+0). In this case, a Test would be used for the characters to assess the weakest points of the Severan Dominate defences. Should they succeed, they recognise that any advance begins with clearing the tanks blocking one of the side passages, and then advancing along the appropriate wall. A swift advance could move a unit out of the field of fire for the heavy weapons teams on the upper level. The sentinels would also block one another’s line of sight and eliminate the cover that the foot soldiers are currently exploiting.
@@ -1157,8 +1103,6 @@ Anyone on foot needs to take a Difficult (–10) Acrobatics Test to grab onto so
 
 Player Characters who succeed at the initial Test can perform a Half Action during the Round in which they pass the Test. Afterward, they have two Rounds before the atmosphere in the outer third of the docking arm
 
-31
-
 <!-- page 33 -->
 
 is entirely depleted. During this time, they may act freely, but the pressure of the air rushing outwards remains a substantial hindrance. Any who have the wherewithal to immediately use a line to secure themselves to an immobile object are safely secured during these two Rounds—this includes all of the Void Shrikes. Those who do not must succeed at a Difficult (–10) Athletics Test the first Round, and a Challenging (+0) Athletics Test the second Round, to maintain their grip as the air pressure gradually decreases. Those who fail these Tests suffer the same consequences as for failure of the initial Acrobatics Test.
@@ -1182,8 +1126,6 @@ gradual enough that none can sense the subtle shifts.
 Without any atmosphere to conduct noise, the
 
 Guardsmen hear the sounds conducted through
-
-32
 
 #### Life Pods
 
@@ -1223,8 +1165,6 @@ Signs point towards hatches in the floor and ceiling of the corridor, indicating
 
 Beyond the time constraint, the largest issue while travelling along the broad hallways is the lack of gravity. The swaying motion, which is collapsing the deck and ceiling, is not a significant impediment to travel at this stage. The lack of gravity makes walking challenging and driving a vehicle extraordinarily difficult. Refer to Only War Core Rulebook page 38 for information on moving within Zero Gravity. Piloting a vehicle at anything faster than half Tactical Speed requires a Hard (–20) Operate (Surface) Test. If the pilot attempts any Vehicle Movement Actions while under Zero Gravity, those Tests suffer an additional –20 penalty.
 
-33
-
 <!-- page 35 -->
 
 #### The Hatch
@@ -1240,8 +1180,6 @@ The officers also provide the Guardsmen with ample warning of the second complic
 forces, which lacked any officers, are deployed
 
 largely in the open, in a block formation.
-
-34
 
 Unless the Imperial Guard have already suffered extreme losses, they should massively outnumber the defenders at this point. This is intended to be a relatively easy victory for the Guardsmen. It is the last barrier that the company must overcome before it can earn a brief respite. Once through the hatch, they have an opportunity to either close it once more, allowing atmospheric pressure to return, or they could patch it if they cut through or detonated it. In either case, this portion of the station can be made structurally and atmospherically sound.
 
@@ -1305,8 +1243,6 @@ In general, the news on this front should be tolerable. The last engagement shou
 
 Beyond that, the Imperial Guard soldiers must continue to press the battle until they reach the star fort’s core, where the docking bay arm meets the station’s centre. Once there, they can skirt around Lycurgos’s outer edge, where the route is relatively straightforward, rather than attempting to navigate through the many regions in the central core. At this stage, they must decide which docking arm to target. Presumably, that would be either of the adjacent ones, as the arm on the opposite side of the station would be more difficult to reach.
 
-35
-
 <!-- page 37 -->
 
 #### Additional Supplies?
@@ -1330,8 +1266,6 @@ against their lieutenant.
 Unless the Guardsmen choose to set up camp for an extended period of time, the Severan Dominate
 
 do not press an assault at this time. They prefer
-
-36
 
 to use this time to establish effective defences of their own within the inner part of the docking bay arm. However, if the company spends an exceptionally long time preparing to advance—more than twelve hours—the secessionists do take some action. In this case, they seal another set of hatches and terminate the air circulation to the portion of the docking arm where the Imperial Guard forces continue to prepare. Then, they begin to evacuate the atmosphere from that region. As the Imperial Guardsmen should have access to void suits and respirators, this should not represent a lethal action, but it is a clear inconvenience for their advance.
 
@@ -1381,8 +1315,6 @@ The secessionists can be unusually well equipped to respond to an incursion by a
 
 In addition, the defensive forces are better equipped specifically to counter a heavily armoured assault. The defenders begin with thirty two-man heavy weapons teams, each set up within makeshift bunkers
 
-37
-
 <!-- page 39 -->
 
 (8 Armour Points). The teams are all armed with man portable lascannons. Six Devil Dog tanks (see page 134) support these units. Because these tanks are relatively poorly armed compared to a battle tank, they are waiting out of direct line of sight, deeper within the star fort’s central core. They only move into line of site once any enemy tanks have advanced to within firing range. The secessionists consider the melta tanks a precious resource, so they try to keep them moving between cover to minimise their exposure to enemy fire.
@@ -1406,8 +1338,6 @@ The biggest concern for the Imperial forces may be how to deal with any Severan 
 after a victory. If any are allowed to escape,
 
 they are certain to rally additional Severan
-
-38
 
 Dominate forces. With information about the number and composition of the Imperial Guard, the secessionists could assemble a taskforce to prevent the mission from succeeding. Not only do the Imperial forces need to stop the traitors from escaping, they also need to stop them from reporting in via vox. Ideally, a captured prisoner might be interrogated, so that a Guardsman could radio in false data to the traitors, using the communications network to disrupt the star fort’s security.
 
@@ -1445,8 +1375,6 @@ The secessionists at the terminus of the docking arm are likely to hear the soun
 
 In both of these engagements, the Imperial Guardsmen have a significant advantage for the first time since the adventure began. They outnumber their opponents and have a superior tactical position. They may even have the element of surprise on their side. Their opponents lack cover, while they have an opportunity to find their own. These remain large-scale engagements, so it is expected that the Imperial Guard should suffer some casualties
 
-39
-
 <!-- page 41 -->
 
 #### Explosives
@@ -1474,8 +1402,6 @@ vessels had to remain beyond the effective range of the
 star fort’s ordnance. This provides the secessionists
 
 with ample time to retake the arm and recover the
-
-40
 
 massive weapons. During this time, the survivors of the first and second waves must prepare to desperately hold onto the station that they have secured.
 
@@ -1523,8 +1449,6 @@ Once those forces have been assigned, the commander then splits his remaining fo
 
 Another third is stationed at the docking bay area of the station. These forces include the majority of the unit’s mainline troopers. As appropriate, he orders them to don their void suits or at least their respirators. They are to construct temporary cover, and then make certain to tie themselves off to structural elements. He recognises the danger that countless interweaving cables could present, but after prior losses the commander is more concerned about explosive decompression. These soldiers are to hold the area until reinforcements arrive. They must keep the area from coming to harm, so that the remaining members of the regiment can safely land upon the station.
 
-41
-
 <!-- page 43 -->
 
 The remaining third of the forces include the most mobile members of the company. This should include any transports, higher speed tanks, and mounted units. They are stationed at the docking arm’s midpoint. When the enemy assaults, they are expected to respond to the point of greatest threat. The commanding officer intends to be very conservative in sending a response. He is afraid that an initial assault could be a feint, designed to draw his reserves away from their station. As a consequence, he is likely to only send out the full reserve unit once either of the defensive groups has suffered serious casualties.
@@ -1534,8 +1458,6 @@ The remaining third of the forces include the most mobile members of the company
 As soon as he recognised the monitoring systems were out of service, Constantine took action. He dispatched a tenmember squad of Severan Dominate soldiers (see page 120) with orders to scout out the Imperial positions and report back. He also instructed the squad to avoid direct conflict. Blending into the enemy forces and obtaining intelligence information is a far higher priority than actually attacking the foe. Due to time constraints, he gave the squad two hours to scout the arm and report back, limiting their ability to be thorough, but still presenting an opportunity for Constantine to choose his strategy appropriately.
 
 The sergeant leading the squad makes it a point to consider stealth their highest priority. He believes that if discovered, violence is unlikely to solve any issues. He has ordered his
-
-42
 
 soldiers to actively avoid engaging the foe. They are to take direct action only against isolated soldiers. Even then, they must be confident that no one will detect the attacks. The squad’s precise actions are a reaction to the defensive measures that the Imperial Guard have established in the docking bay arm.
 
@@ -1571,8 +1493,6 @@ Two full companies of Severan Dominate soldiers form the core of the general’s
 
 Finally, four support vehicles are attached to the companies. These are used at the discretion of the Severan field commander under General Constantine’s advice. During the advance, they are initially interspersed with the foot soldiers. As tactics and
 
-43
-
 <!-- page 45 -->
 
 space permit, the lighter vehicles may move to flank the Stormlord, providing crossfire with its weapons.
@@ -1590,8 +1510,6 @@ If the Player Characters took a direct hand in coordinating the defences, they m
 account when calculating the difficulty for Battlefield
 
 Manoeuvre Tests.
-
-44
 
 ## FORWARD ELEMENTS
 
@@ -1627,8 +1545,6 @@ In fairness, Imperial Navy officers were cognizant that the star fort was certai
 
 If the fighters are not stopped, they can exploit their advantage to inflict significant damage upon the Imperial forces. Specifically, without some degree of intervention from the Guardsmen aboard the star fort, the regiment suffers twenty percent casualties, as the secessionist fighters eliminate the sluggish landers. In the process, more than a quarter of the fighters are also destroyed. Of course, each fighter holds a single pilot, while each lander holds hundreds of Imperial Guard. The ratio in terms of trained soldiers is hardly comparable.
 
-45
-
 <!-- page 47 -->
 
 The Imperial Guard troops aboard the station are not pilots. At first blush, it seems there is little they can do to aid their brethren aboard the transports. However, they do have a few possible tactics available. Unless the Imperial Guard recognise the imminent threat, all of these options are moot. Identifying the entanglement can happen through one of two possibilities. If the company’s communications officer is listening in on the star fort’s command frequency, he can overhear the order to launch the fighter squadrons. Alternatively, if the Void Shrikes are deployed to the star fort’s exterior, they can see the unusually large launch of fighter wings. Unless the Player Characters have specifically countermanded attempts at intelligence gathering or assigned the Void Shrikes to duty elsewhere, both of these methods can work.
@@ -1646,8 +1562,6 @@ be an effective strategy. Game statistics for the fighters
 are not provided. If the Player Characters wish to
 
 attack the enemy craft, they must make a Very
-
-46
 
 Hard (–30) Ballistic Skill Test utilising the weapon they are currently manning. This Ballistic Skill Test is modified by any bonuses and penalties provided by equipment, Talents, and Traits the Player Characters might possess. If Player Characters succeed on this Test, they disable a single enemy fighter and take it out of the fight. While this is an inefficient method, the Player Characters can repeat this so long as the landing action persists.
 
@@ -1691,8 +1605,6 @@ The secessionist fighters do not yield the attack easily. There are at least for
 
 With the fighters dispersed, some of the landers— those carrying troops and man-portable wargear—begin to travel down the docking bay arm to ancillary airlocks. This increases the rate at which the shuttles can dock and disembark passengers. The use of these airlocks significantly reduces the time required to deliver the entire regiment to the star fort.
 
-47
-
 <!-- page 49 -->
 
 Surprisingly, the Severan Dominate forces do not press a ground assault at this time. With the losses sustained in the previous engagement, they are not currently prepared to try another attack on the docking bay arm. Instead, reinforcements are sent to the other two docking arms to secure them against any secondary invasion attempts. Similarly, forces from the station’s core are moved into the region closest to the captured docking bay. This is meant to be a countermeasure against any unexpected Imperial advance.
@@ -1702,8 +1614,6 @@ The regiment’s overall commander arrives aboard one of the first few shuttles 
 Shortly after that meeting begins, the newly arrived Imperial Guard forces are dispatched to relieve the squads that are currently on watch. In relatively short order, all of the guardsmen that participated in capturing the landing zone are sent back to the docking bay area. New arrivals continue to pour past, carrying additional supplies and hurrying to newly assigned duty stations.
 
 Depending upon their role within the company, the Player Characters may have an opportunity for respite, or they may be tied up in meetings for several hours. If they are company commanders, the regimental commander needs a thorough status update immediately, see Mission Debriefing, below. Otherwise, their responsibility for the moment is to make sure that any soldiers under their authority are relieved of duty. Once that has been accomplished, they are also temporarily relieved.
-
-48
 
 The regiment spends this time consolidating its forces and securing the territory already covered. Perimeter fortifications are constructed and the numbers of guardsmen stationed to
 
@@ -1771,8 +1681,6 @@ Any further down the chain of command, the debriefing is essentially the same. T
 
 Once the characters have answered all of their commanding officers’ questions to the best of their ability, they are expected to return their mission assignment gear to the supply officer. Somehow, Supply Officer Gaspar survived the explosion and the ensuing series of battles. She is very concerned about her precious goods, as she lost so much of her stores aboard the cruiser and is focused on seeing as much equipment as possible restored quickly to the company’s supplies.
 
-49
-
 <!-- page 51 -->
 
 ## NOTABLE CHARACTERS
@@ -1790,8 +1698,6 @@ The company commander is relieved to see that at least some members of the Void 
 ## REWARDS
 
 This chapter of the campaign concludes after the Player Characters have completed their debriefing and returned their mission assignment gear. The regiment has boarded Lycurgos, though not without substantial cost. Lives have been lost and vehicles destroyed. The Severan Dominate forces are obviously committed to defending the facility, recognising its tactical significance for the system and the larger war. The Imperial Guard has a mission to complete, and these traitors cannot be permitted to stop or even delay it. This operation does not appear to be the easy victory that High Command expected. It seems the war for control of the station could be a protracted series of battles against a foe that is prepared for the assault.
-
-50
 
 Depending upon their role in the various battles, the Player Characters had opportunities to commit acts of tremendous heroism. If they did so, then their commanding officer could have recognised the potential of leadership. With the serious casualties that the company suffered, it is very possible that it could either be disbanded—its members transferred to other units—or that supplementary forces could be rolled into the regiment. As recognition for their actions, this reorganisation could present an opportunity for promotion. At the Game Master’s discretion, the Player Characters may be shifted up to a higher level of authority within the company. This could mean leadership of a platoon or an entire company. Unless their company commander was slain in the battles aboard Lycurgos, it is very unlikely that they would be promoted to that level of authority.
 
@@ -1841,8 +1747,6 @@ The Severan Dominate forces within Lycurgos are loath to tolerate the Imperial G
 
 During this chapter, the greater threat to the Imperial Guard is revealed to be the Warpsmith Arkturian. Freed from his imprisonment during the Imperial attack on the star fort, the Chaos Space Marine has wasted no time in enacting his plan to seize the star fort for himself and to convert the massive battle station into a hellish war machine for his warband. The Warpsmith is first introduced to the Player Characters in the last act of this chapter, yet evidence of his presence is seeded throughout the earlier acts. As this evidence is the first hint the Player Characters get as to the true horror behind their actions on the star fort, the Game Master should make sure to play up the tension of the scenes and encounters in this chapter. This serves to make the reveal of the Daemon Engine in the Unplanned Maintenance encounter on page 77 a truly terrifying event and should put the Player Characters in fear for not only their lives, but also for their souls.
 
-52
-
 <!-- page 54 -->
 
 #### A New Command
@@ -1875,8 +1779,6 @@ The Player Characters could become involved in this conflict if they were posted
 
 The regiment’s Enginseers have coordinated the guardsmen in the construction of an expanded defence line, which stretches across the entire width of the docking bay arm. Dozens of the regiment’s heavy weapon teams
 
-53
-
 <!-- page 55 -->
 
 are positioned along this armoured wall (22 Armour Points of cover). Guardsmen are stationed all along its length, with weapons staggered roughly every two metres. The three-metre tall fortification has two interior levels. The first incorporates firing slots at ground level, where roughly half of the weapons teams are stationed. The second incorporates a two-metre wide catwalk, set two metres above ground level. Heavy weapons teams are stationed on platforms attached to the catwalk. Guardsmen equipped with lasguns and special weapons patrol this catwalk. The entire structure requires a full company of 300 men to adequately manage all fifty of the heavy weapon stations and man the ramparts.
@@ -1884,8 +1786,6 @@ are positioned along this armoured wall (22 Armour Points of cover). Guardsmen a
 There is only a single doorway in the wall, located at its centre. From the attackers side, the seams and hinges are functionally concealed. The door can be opened just wide enough to accommodate the largest vehicle in the regiment’s arsenal. If they are entirely on foot, then it is a single metre in width.
 
 The area outside of the wall is littered with razor wire and tank traps. Any time that Imperial forces are sent beyond it, the fortifications are carefully moved aside and replaced as the unit advances. This leads to very slow trips beyond the defences. During this time, the Guardsmen on watch must remain attentive to provide cover fire for the exposed squads.
-
-54
 
 When returning, the time involved in crossing the obstacles is potentially lethal for any units that are under pursuit. The caveat is that this system offers the best possible defences against any intruders.
 
@@ -1965,8 +1865,6 @@ onto the tops of the tanks
 
 and directly charge the
 
-55
-
 <!-- page 57 -->
 
 interior might work. This assumes that those units could avoid the incoming fire from the super-heavy tanks as well as the foot soldiers that eventually move to support them.
@@ -1974,8 +1872,6 @@ interior might work. This assumes that those units could avoid the incoming fire
 The Game Master may decide that the Guardsmen are among the units summoned to reinforce the defensive position. Assume it takes at least two minutes for word to reach them of the attack. Then, track the amount of time it takes for them to acquire their gear and redeploy to the front lines. Refer to Table 2–1: Counter Strike Default Progression to determine the relative progress the Severan Dominate forces have made prior to the Player Characters’ arrival. At this point, they can begin to influence the course of the battle.
 
 In spite of the surprisingly well-equipped offensive force, the Imperial forces are in a good position and may possess many weapons that can effectively repel the attack.
-
-56
 
 This defensive positioning sets the difficulty for Battlefield Awareness and Battlefield Manoeuvre Tests at Challenging (+0). With success on the former Tests, they can recognise weak points in the armour on the Stormlords (reducing it by 5 points per Degree of Success for Called Shot Actions). These exist because the super-heavy tanks were rushed from the manufactorums’ work lines against the advice of the Tech-Priests. The latter Tests can be used to redeploy their forces or to provide a bonus to attacks.
 
@@ -2019,8 +1915,6 @@ If the Player Characters do not intervene, the secessionists succeed in their sc
 
 The Player Characters could intervene when they are assigned to patrol or secure facilities within the docking arm. This could be presented as a routine procedure. In general, the patrols are idle time, as behind the defensive fortifications it seems there is little chance of an enemy insertion. The diligent eyes of the regiment’s Commissars certainly seem more than adequate to dissuade anyone from mischief.
 
-57
-
 <!-- page 59 -->
 
 Alternatively, if the squad has a leadership role within the regiment, they might conduct routine inspections of different facilities. As these individuals would certainly be aware of the importance of the impending delivery, they could have taken additional measures to secure the weapon stations. Squads that do not have such a leadership role might even simply notice something amiss as they went through their daily routine within the encampment. The weapons station that the secessionists target is not in the centre of the Imperial base of operations, but it is located between that base and the defensive structures at the base of the docking arm. That is not a high traffic area, but soldiers certainly have reason to pass by the weapon station regularly.
@@ -2028,8 +1922,6 @@ Alternatively, if the squad has a leadership role within the regiment, they migh
 This scene could be presented as a brief interlude between other missions, or even take place as the squad prepares to embark upon one of their missions. The key element is that they must notice something seems out of place. It should start with an Opposed Difficult (–10) Awareness Test between the Player Characters and the group of five Severan Dominate soldiers who are preparing to capture the weapon station. The enemy are attempting to remain inconspicuous. They wear Imperial uniforms and are discrete in their preparations to use their weapons against the stationed guards.
 
 If the Player Characters recognise the enemy action in time, they can assist the unsuspecting guards in holding the weapon station. Even discharging a weapon could generate enough noise to draw reinforcements and prevent the enemy assault. Conversely, choosing to ignore the attack—or completely failing to notice it—is enough to permit the secessionists to succeed in achieving their objective. The traitors certainly give up their lives in the effort, but they succeed in striking a crucial blow against the Imperial Guard occupation of Lycurgos.
-
-58
 
 ## SABOTAGE THE SUPPLIES
 
@@ -2069,8 +1961,6 @@ storage areas. Rather, the soldiers assigned to patrol are expected to maintain 
 
 There are more than two-dozen Severan Dominate infiltrators assigned to this task. The general fully expects many to give their lives travelling across the star fort’s surface or during their attempts to sneak into the Imperial Guard camp. His hope is that at least a few of the agents could succeed in their mission, compromising a portion of the Imperial Guard soldiers or at least their water supply. If the Player Characters succeed in identifying a traitor and his mission, then guards are posted to prevent any reoccurrence. If they fail to notice any of the traitors in action, then it takes several days and costs thousands of lives before the regimental officers recognise the cause of the poisoning and take measures to test all rations before use.
 
-59
-
 <!-- page 61 -->
 
 ## INTO THE ARMOURY
@@ -2094,8 +1984,6 @@ their lives, even if a tremendous explosion
 could strike a huge blow for the Severan
 
 Dominate cause.
-
-60
 
 The armoury is loaded with secessionist armour, lasguns, and an assortment of heavy weapons and ammunition. These are munitions intended to serve the soldiers stationed aboard the star fort. Nonetheless, they are certainly capable of inflicting incredible amounts of damage if detonated. The squad often soldiers guarding these materials have been completely cut off from any communications with the star fort’s commanding officers. When the docking arm fell to the Imperial Guard, they became trapped in no-man’s land. Since that happened, they have remained uncertain as to what they should do.
 
@@ -2122,8 +2010,6 @@ The Supply Officer is interested in acquiring any additional wargear or supplies
 #### Lieutenant Roderick Kraig
 
 An officer of the Severan Dominate, the lieutenant is the leader of the forces that hold an armoury, which is now behind Imperial lines. He is familiar with the station’s layout as well as the usual disposition of troops. He is not particularly loyal to the secessionist cause, valuing his own life and the lives of his soldiers far more than the Duke’s creed. If the PCs can offer him any reasonable chance of survival, he becomes amenable to turn from the secessionist cause, initially as a prisoner. As long as he and his men are all treated with a bare modicum of respect, the lieutenant willingly provides intelligence on the Severan Dominate forces. Later missions can receive a +10 bonus for any Battlefield Awareness Tests if the Player Characters participated in a successful interrogation of the lieutenant.
-
-61
 
 <!-- page 63 -->
 
@@ -2159,8 +2045,6 @@ Two platoons of Severan Dominate foot soldiers hold the ordnance manufactorum. R
 
 Regiment type should play no significant part in the disposition of this mission. Enemy forces remain the same, regardless of the Imperial force’s composition. For regiments that use tanks or troop transports, those vehicles are not capable of fitting through the four man-sized entrances to the manufactorum. They may, however, be used to block the corridors outside of the manufactorum that connect to those entrances. Such vehicles can also enter the manufactorum through either the raw materials entrance or through the munitions unloading port.
 
-63
-
 <!-- page 65 -->
 
 The construction capability represents a precious jewel to both the Severan Dominate forces and to the Imperium. By controlling it, either side dramatically increases the capabilities of both its naval vessels and its ground-based artillery. Consequently, the commanders on both sides of the conflict wish to hold the manufactorum for their own purposes. Neither force wishes to see the manufactorum destroyed as anything but a last possible measure.
@@ -2174,8 +2058,6 @@ The Player Characters’ lieutenant brings the mission to the them only after th
 Their primary objective is to capture the manufactorum intact, eliminating any Severan Dominate soldiers within the facility. Three secondary objectives are noted. The first is to make certain that the civilians and servitors are captured alive. The second is to try to prevent the traitors from destroying or stealing any additional munitions from the facility. Finally, the unit must hold the location until additional regimental elements can be dispatched to relieve the unit. No additional gear is assigned to them for this mission.
 
 Because of the volatile substances that the ordnance manufactorum constantly uses, any assault upon its facilities must be considered an extraordinarily dangerous challenge. A single stray shot could set off a huge chain reaction. Tech- Priests familiar with the facility offer assurances that the completed ordnance should be stable. Artillery shells are intended to be stable for long-term storage and transport. While nova cannon shells are dangerously unstable, they ought not detonate to usual small arms fire. Unless they are properly armed, a process that requires a complex ritual which is only completed when the shells have exited the barrel of a massive starship-mounted weapon. Of course, even the most ardent Tech-Priest admits under pressure that a stray lascannon blast could have unexpected consequences.
-
-64
 
 #### Location and Opposition
 
@@ -2211,8 +2093,6 @@ The relevant flight deck and landing bay is located within the core portion of t
 
 Prior to securing the flight deck, the company is charged with first finding a secure route to reach the deck. Once that has been accomplished, they are to proceed to the target location with all possible speed. The deck must be captured intact so that Imperial forces can use it as a landing zone. The Player Characters need not seize any enemy soldiers or materiel. Consequently, the Guardsmen are cleared to use area weapons, as long as those weapons are unlikely to do irreparable harm to the star fort.
 
-65
-
 <!-- page 67 -->
 
 Capturing any crew and staff for questioning is considered a secondary objective. Lycurgos may have unknown or unusual security measures in place to secure the flight deck. If this is the case, a thorough interrogation of any crew or pilots might reveal those measures prior to the arrival of the first Imperial Navy craft. Capturing existing craft, consumables, and tools is also considered a secondary objective. It is very possible that any vehicles or supplies could be contaminated or trapped. This risk makes capturing the devices a much lower priority.
@@ -2220,8 +2100,6 @@ Capturing any crew and staff for questioning is considered a secondary objective
 Severan Dominate units should not be permitted to use any of these devices further, if the possibility can be avoided. If any of the craft attempt to launch during the assault, the Guardsmen are expected to prevent successful launches, or to destroy the vessels as they clear the flight deck. The briefing officer reminds the Player Characters at this point that any such destruction must not incur significant damage to the flight deck. Similarly, if any of the secessionists attempt to flee the flight deck with tools, ammunition, or other equipment, they must be stopped, so that the tools cannot be used to further the secessionist agenda.
 
 The lieutenant is not adverse to a strategy that incorporates approaching the flight deck from the outside. The secessionists are unlikely to expect a significant number of soldiers to simultaneously enter the deck from the star fort’s outer hull. However, if this approach is used, the secessionists might be able to quickly move supporting units to the flight deck from the interior of the star fort. Consequently, he advises that such an approach must have measures included to defend the flight deck from such an assault. If they strongly advocate this approach, he makes certain to include void suits as part of their mission assignment gear. Otherwise, there is no special equipment included.
-
-66
 
 Captain Mordecai Horatio (see page 129) is particularly helpful during any discussions regarding the flight deck. He offers his advice about the likely make-up of attack craft present, as well as the support crew and equipment that should be in use. He can also offer insight as regards the expected time required for Imperial Navy craft to reach the flight deck from any of the ships that remain in the region.
 
@@ -2301,8 +2179,6 @@ If the outcome of the attack seems inevitable, the attack craft attempt to scram
 
 If the Player Characters have not gained control of the nearby lift, the Severan Dominate moves to launch a counter attack as soon as the flight deck falls. Six Leman Russ Battle Tanks comprise the attacking force. They try to avoid inflicting structural damage upon the flight deck, but are more than willing to use their battle cannons against the occupying Imperial forces. If the lift is secured or the tank squadron is eliminated, then the secessionists do not have a quick response to the loss of the flight deck.
 
-67
-
 <!-- page 69 -->
 
 ## FINDING A PATH
@@ -2320,8 +2196,6 @@ The lieutenant explains to the Guardsmen that this mission is focused on stealth
 A major concern is that some of the facilities may have been brought off-line. In fact, scouts believe that a portion of the star fort’s perimeter corridor may have been removed from the atmospheric processing system. There is also some concern that the secessionists may have deliberately trapped this region, likely with mines or other explosives. If this is the case, the reconnaissance mission must identify any such threats and eliminate them, prior to sending an attack force
 
 through the section of the star fort.
-
-68
 
 #### Role and Regiment
 
@@ -2353,8 +2227,6 @@ Assorted scrap materials have been placed in a seemingly random fashion througho
 
 To add one final level of complexity, the Severan Dominate commander has had his Tech-Priests insert a kill switch into the station’s systems so that he can shut down gravity within the region. As all of his soldiers are equipped with magnetic boots, he expects them to be able to deal with the issue with only minor difficulties, whereas intruders caught unawares will be seriously impeded. The secessionists hope that their foes could even launch themselves from the deck inadvertently and at inopportune moments. If the Player Characters have Good Craftsmanship or better void suits, then theirs also have magnetic boots to counter the absence of gravity.
 
-69
-
 <!-- page 71 -->
 
 A significant force of Severan Dominate soldiers and vehicles lie in wait in the inner section at all times. The foot soldiers are stationed in the maintenance shafts, awaiting orders to move forward and launch the assault. Vehicles are concealed behind cover, or painted to appear as if they were badly damaged wrecks. The secessionists wait for all of the Guardsmen to pass through the airlock into the inner region before launching their attack. When this happens, read or paraphrase the following:
@@ -2366,8 +2238,6 @@ The sounds of the tanks manoeuvring their turrets to fire and the enemy soldiers
 During the ensuing battle, the secessionist tanks do not attempt to move, due to the complications of null gravity. Moving with confidence due to their magboots, the Severan Dominate infantrymen seek cover and maintain their firing positions. Unless the Imperial forces are well equipped, both the darkness and the zero gravity could pose significant complications for the ensuing battle.
 
 If the secessionists incur more than fifty percent casualties in the fight, before incurring comparable losses upon the Imperial Guard, they retreat from the battle. In this case, note that the traitors abandon their tanks, so that all forces can retreat through the narrow maintenance ducts. Otherwise, they fight on until a conclusion is reached. The Severan Dominate troops try to avoid destroying either the airlock or the pressure wall, but they do attempt to prevent their opponents from escaping through the airlock. If Imperial forces successfully activate the airlock, a ten-man squad of secessionists withdraws from the battle, and moves through maintenance passages to the other side of the pressure wall. They attempt to continue the battle against any isolated forces on the far side of the wall.
-
-70
 
 ## OPTIONAL ENCOUNTERS
 
@@ -2407,8 +2277,6 @@ Due to its relatively insecure location, command wishes to send out a small forc
 
 The primary mission objective is to escort the Tech-Priest to the depot so that he can assess and inventory the munitions present, and then report those data back to regimental command. One secondary objective is to retrieve any readily transportable munitions, which are in higher demand for the regiment. This includes ammunition for both flamers and melta guns. Another secondary objective is to avoid enemy contact, or at least eliminate any enemies encountered before they can report. Regimental command is justifiably concerned that if the Imperial forces attempt to occupy the depot, the Severan Dominate might begin the process of transferring all of the supplies to a more secure storage location. For mission assignment gear, the squad is issued an automated haulercart, which can be used to transport supplies. The cart can accommodate up to a ton of mass. While it is
 
-71
-
 <!-- page 73 -->
 
 largely self-propelled, the hauler’s machine spirit is not capable of determining its own route or orders. The Player Characters must direct the relatively sluggish hauler.
@@ -2420,8 +2288,6 @@ The first complication occurs when the characters safely reach the munitions dep
 tossed into large baskets. Fully
 
 charged packs are
-
-72
 
 interspersed with discharged ones, without consideration for later sorting. In addition, different types of munitions are interspersed with no concern for safety. A collapsed stack could easily trigger a spark from a charge-pack, which could ignite a leaking flamer canister. Any characters that assist the Tech-Priest—who asks for and expects their aid—must be extraordinarily careful.
 
@@ -2477,8 +2343,6 @@ The Player Characters must decide how to deal with the wounded enemies. They can
 
 their orders already allow for
 
-73
-
 <!-- page 75 -->
 
 destroying. Alternatively, they could try to capture any of the patients, with the intentions of interrogating them later. Some psykers might even be able to scan their memories, though the haze of strong sedatives may add a degree of complexity to any such efforts. Even if the patients were captured and brought back to the regiment’s base for questioning, it is not necessarily clear if they would survive the journey or if the regiment would be willing to expend resources to keep the wounded enemies alive.
@@ -2492,8 +2356,6 @@ Ideally, this scene should be inserted into a fire fight, preferably one where t
 This is certain to raise the suspicions of the Player Characters. After all, the opponents appeared to be in a superior tactical position at the time of their surrender. Regardless of the techniques that the Guardsmen use to secure the enemy, the secessionists make no efforts at all to resist. They accept corporal punishment, and even willingly let some of their allies be executed. If questioned, they explain that recent events have suddenly brought into clarity the fallacies of the path they have been following. The leader of the secessionists offers to provide detailed information about the Severan Dominate forces and resources, but is only willing to present this information to a commanding officer—under no conditions does he agree to do this over vox nor does he accept the rank of any of the characters present.
 
 The apparent secessionists are attempting to get at least one member of their group into the Imperial Guard camp. They do not have any unusual gear, nor is it their intention to unleash any sort of direct military action. This is because these soldiers are not, in fact, still devoted to the Severan Dominate. Instead, these are soldiers who have fallen prey to the corruption of the Warpsmith and the Ruinous Powers. They believe that if they can infiltrate the Imperial encampment, they might be able to sow a great deal of chaos and disrupt the Imperial Guard’s headquarters at a time most convenient to their cause.
-
-74
 
 Until that time is reached, the traitors are willing to be as cooperative as necessary in order to assure a successful infiltration. In their minds, there is no unacceptable level of sacrifice to attain their goal. At this point, the traitors do not yet bear any obvious marks of their newfound unholy allegiance. The only way to truly detect their treachery would be with a telepathic scan. In the event that a psyker is on hand to accomplish this feat, the traces of heresy and contamination become obvious. Otherwise, the treachery should be extremely challenging to uncover.
 
@@ -2539,8 +2401,6 @@ If the Player Characters are sufficiently high-ranking members of their regiment
 
 Regiments that are heavily dependent upon vehicles must explore the star fort in a different fashion than those that consist primarily of foot soldiers. Transports, tanks, and even Sentinels cannot fit through the station’s maintenance shafts. Some structures— especially makeshift bridges used to span chasms— are certainly not capable of supporting the weight of a vehicle. For the most part, additional complexities should arise as the Player Characters complete their scouting missions. This is partly because the early resistance should pose little threat to Imperial Guard vehicles, though they offer a meaningful danger to typical dismounted soldiers.
 
-75
-
 <!-- page 77 -->
 
 company commanders were brought into a meeting with regimental command for a high-level briefing on the new orders. This meeting takes more than three hours, as every company commander needs to clarify the precise role played by the soldiers under his authority.
@@ -2558,8 +2418,6 @@ The primary objective for the mission is to identify the current location of Gen
 squads must attempt to constantly monitor his location, lest
 
 he be permitted to escape prior to capture.
-
-76
 
 Enemy engagements are to be avoided whenever possible. Because of the plans to diffuse the regiment throughout the star fort, it is very likely that Imperial Guard units might be outnumbered in any encounter. Unless another target is identified which seems to be an exceptionally high priority, Imperial forces are expected to give ground rather than engage the enemy. In these situations, the locations of massed forces must be identified, so that reconnaissance in force may be conducted at those locations.
 
@@ -2617,8 +2475,6 @@ Large pipes for ventilation connections are visible where ceiling panels have al
 
 Each time a servitor removes a large object, it exits the room, carrying the object with it. Roughly fifteen minutes later, the servitor returns to continue its work. Between the number of servitors and the amount of work, they are constantly cycling through the area disassembling all of its equipment. Smaller pieces—bits of wire, loose bolts, and similar items—are tossed into a bin. Each time this bin is filled, a servitor transports it out the same doorway.
 
-77
-
 <!-- page 79 -->
 
 If the squad patiently watches for long enough, the room is completely stripped bare, including the control panels for the atmospheric and waste recycling systems. Any characters observing may attempt a Routine (+10) Tech-Use Test. Should they succeed, they recognise that the servitors are not specifically removing damaged equipment. They are also not making any effort to repair anything. Instead, the machines and structures that they are disassembling appear to have been completely intact and functional prior to the work. If this process is permitted to continue unabated, the star fort is certain to eventually sustain some degree of damage. As it stands, without this maintenance room, the air recirculation to this region is certain to function much less efficiently. If other servitors are performing similar functions in other parts of Lycurgos, it is possible that the atmospheric processing or waste recycling systems could already be significantly damaged.
@@ -2632,8 +2488,6 @@ is blocked, they use a different exit and an alternative
 path. If all exits are blocked, they wait patiently until
 
 one opens.
-
-78
 
 If the Player Characters ask about their duties, the servitors simply report that they are performing their assignment as ordered, and rattle off the name of a Tech-Priest who assigned the duties. Overriding the servitors’ instructions requires success on a Difficult (–10) Tech-Use Test. The Test represents deciphering the level of authority necessary to countermand the servitor’s current orders. Once this is deciphered, the same command can be issued to any of the servitors. After which, they may be issued a new set of orders.
 
@@ -2663,8 +2517,6 @@ Throughout their explorations of Lycurgos, the Guardsmen frequently encounter se
 
 The servitors should not be an uncommon sight. They are the very backbone of Imperial maintenance efforts. For the most part, the Guardsmen are inured to their presence. Work crews are normally just a part of the typical background operations within every facility. If this encounter takes place after the Unplanned Maintenance (see page 77), the Player Characters may be exceptionally wary. After a battle with a Daemon Engine, such concern could certainly be justified.
 
-79
-
 <!-- page 81 -->
 
 To offset this concern, Game Masters are encouraged to have the squad notice several routine servitor groups in action as they scout. Calls for Routine (+10) Tech-Use and Routine (+10) Awareness Tests are appropriate at this stage. If they should succeed, the characters recognise that the star fort is clearly in need of repair, and it is perfectly reasonable for the units to be undertaking these efforts. Most of the teams number four to eight servitors. In the less important encounters, their actions are clearly recognisable. Some are buffing out weapons damage to bulkheads. Others are replacing conduits that have been destroyed, or support structures that show signs of deterioration. A few could be replacing broken lumen globes, or adjusting ventilation grates and ducts. These are clearly routine maintenance procedures.
@@ -2674,8 +2526,6 @@ The moment of interest occurs when the Guardsmen spot a larger group of fifteen 
 If none of the Guardsmen succeed on the Test, then the murder servitors appear harmless. The group may choose to ignore them, bypassing the automatons. Some squads might even attempt to question them about their current assignment. As soon as the Guardsmen either attempt to interact with the murder servitors or have turned their backs upon them, the machines reveal their true nature and attack. All characters must make a Difficult (–10) Awareness Test. Those who fail are Surprised for the first Round of combat.
 
 The murder servitors are merciless in their attack and have prepared well for the combat. If the Player Characters are on foot, the servitors engage in melee combat immediately. If the Player Characters are mounted in a vehicle, the murder servitors have an ambush in store for them. In this case, during the first combat Round, they trigger a collapse of the corridor’s walls and ceiling. Those piloting vehicles must make a Hard (–20) Operate (Surface) Test to avoid the collapse. Should the pilot succeed, the vehicle avoids damage, reversing at the last moment. Should he fail, the vehicle suffers 3d10+9 Impact Damage to the vehicle’s Rear Armour as the bulkhead collapses onto the top of the vehicle. Should the pilot fail the Test and achieve three or more Degrees of Failure, the vehicle also suffers a Motive Systems Destroyed Damage Condition (see page 285 of the Only War Core Rulebook). In this case, removing the vehicle from the rubble requires another vehicle to tow it free.
-
-80
 
 After the collapse, the murder servitors attempt to quickly eliminate foes. They initially concentrate their attacks and fire against the characters and vehicles that represent the greatest obvious threats. They have no concerns for morale, damage to comrades, or to themselves. Instead, they fight mercilessly to the brutal end, until all are destroyed or their foes are vanquished. If the Guardsmen attempt to flee, the murder servitors pursue to the best of their ability. Their strategies are mindless and unaffected if the soldiers manage to bring reinforcements to the conflict.
 
@@ -2703,8 +2553,6 @@ After five Rounds of combat—or after half of the Militia are slain, whichever 
 
 If the psyker is overcome, the remaining cultists attempt to flee. If his followers suffer more than fifty percent casualties, the psyker attempts to flee the battle, commanding any soldiers still in the catwalk to give him time to escape. If the Chaos Militia seem likely to win, they press their advantage mercilessly, as they have no reason to believe that the Imperial soldiers would join their cause.
 
-81
-
 <!-- page 83 -->
 
 ## THE COMMAND DECK
@@ -2726,8 +2574,6 @@ eliminate the lives of any Imperial or
 Severan Dominate troops that yet
 
 live on the Lycurgos.
-
-82
 
 The command deck is physically located at the heart of the star fort’s central core. The massive octagonal room is more than 150 metres wide. Its arched ceiling extends more than twenty metres from the floor. Innumerable stations line the many levels along the deck’s outer walls. Hundreds of naval serfs and servitors would normally man these stations, tracking every bit of information available to the star fort’s sensors, while directing its weapons, power, and communications systems. The upper sections are made up of interconnecting catwalks, allowing the controllers to quickly move between the different regions. A huge holographic display occupies a central deck. The flickering, threedimensional display is cylindrical in shape and stretches over ten metres high. Normally the general would use this as a
 
@@ -2803,8 +2649,6 @@ Notably, Constantine is unwilling to give up his current location. He feels that
 
 Even if the agents of Chaos are slain, the Severan Dominate forces do not immediately turn their weapons upon the Imperial Guard. They recognise that these soldiers— though they remain enemies—have essentially just saved their lives. They are willing to parlay, at least temporarily, to discuss the current situation. If the Guardsmen have a significantly superior force, the general willingly surrenders, in exchange for preserving the lives of his men. In the event that the secessionists have a superior force at that point in the battle, they instead demand that the Guardsmen surrender. Only if the Guardsmen refuse is battle resumed. Note that regimental command is willing and able to send reinforcements to assist in the capture of Constantine, if the Player Characters use the vox to request support.
 
-83
-
 <!-- page 85 -->
 
 ## NOTABLE CHARACTERS
@@ -2834,8 +2678,6 @@ of the Dark Gods. If successful, this could lead to a
 massive surge in the Chaos presence in the region,
 
 opening an entirely new front in the ongoing war.
-
-84
 
 ## REWARDS
 
@@ -2889,8 +2731,6 @@ defending Lycurgos from the Imperial Guard. Yet
 
 as one enemy is eliminated, another rises—the
 
-86
-
 Warpsmith and his minions pose a much more immediate threat. Through his heresies, the Chaos Space Marine has gained control of many of the star fort’s core systems. Those he has not already dismantled to create Daemon Engines have become his tools to control the star fort. The Guardsmen must determine whether they have the available resources to overcome this new threat and cleanse the star fort of contamination. If this proves impossible, they must destroy the star fort, lest it become a tool of the dark gods.
 
 ## Command
@@ -2933,8 +2773,6 @@ Note that regimental command are hesitant to respond to any queries sent over th
 
 An alternative potential complication must also be considered at this point. If the characters captured the traitors during the previous, optional scene Beg Forgiveness (see page 74), those traitors have now begun to reveal their true nature. One of the prisoners is, in fact, a Renegade Psyker (see page 351 of the Only War Core Rulebook), who has broken the others free. At this time, the traitors make a concerted effort to eliminate as many of the regiment’s leadership elements as possible. At the Game Master’s discretion, this could include the company commander for the Player Characters, or even their regiment commander. With these losses, the chain of command breaks down and communications become even less reliable. This could even result in a situation where the various Imperial Guard located upon Lycurgos are uncertain who is actually in charge of the operation at this time. If the Guardsmen are high ranking officers, they could have to seize control to resolve the situation to the best of their own abilities.
 
-87
-
 <!-- page 89 -->
 
 ## USING RUNNERS
@@ -2956,8 +2794,6 @@ limits their need to act upon their own initiative.
 If the message safely reaches regimental command, the orders are brief and direct. The characters are
 
 to proceed with maximum haste to the secured
-
-88
 
 docking arm. A vox broadcast is also sent out to all soldiers, demanding an immediate recall. Regimental command delays the broadcast of these orders, hoping to provide the Player Characters and their unit adequate time to begin a retreat, before the enemy can become aware of this decision. However, if the message does not safely arrive, then the broadcast would arrive first.
 
@@ -2993,8 +2829,6 @@ Vehicles pose a larger problem, as the grapples are incapable of transporting ta
 
 Naturally, the physical challenge that the gap poses is not the only danger. As the Guardsmen delay to study the chasm—either to construct a bridge or to allow foot soldiers to swing across—the agents of Chaos intrude upon their efforts. With a metallic roar, a newly-created Heldrake (see page 139) emerges from a cross corridor at the bottom of the chasm. It ascends the chasm, wreaking
 
-89
-
 <!-- page 91 -->
 
 havoc and destruction upon any soldiers who happen to be crossing at the moment of its arrival.
@@ -3002,8 +2836,6 @@ havoc and destruction upon any soldiers who happen to be crossing at the moment 
 Game Masters may choose to have this attack take place after a portion of the forces have already crossed the chasm, potentially dividing the unit. Alternatively, if the unit has chosen to construct a bridge, this might take place before construction is complete. Otherwise, the characters would need to find additional components to repair it after the Daemon Engine appeared and—almost certainly—destroyed the structure.
 
 If the characters are part of an exceptionally large or particularly well-equipped unit, Game Masters may choose to add a second newly created Heldrake to the battle. However, given the relatively small size of the chasm relative to the size of the massive Daemon Engine—even in its nascent form— this results in a very awkward fight for the two mechanical horrors. They are unlikely to even be able to manoeuvre around one another within the confines of the chasm. An alternative possibility could be to have a squad of cultists, armed with appropriate heavy weapons, appear upon one of the lower corridors. This unit could create a crossfire, working with the Daemon Engine, to keep the Guardsmen occupied and endangered as they attempt to cross the gap.
-
-90
 
 #### False Reinforcements
 
@@ -3043,8 +2875,6 @@ Even if the General is grabbed, the enemy soldiers do not initially believe that
 
 If there are any Commissar NPCs present among the units, this situation could prove a further point of conflict. The political officers are certain to have voiced their opinion loudly against cooperating with the Severan Dominate forces. During the battle at the command deck, it is likely that there was no direct conflict between the Imperial Guard and secessionist soldiers. At the conclusion of the battle, a key point to any discussions may have been the fact that the secessionists were no longer firing upon the Imperial soldiers. The ambush, however, is a clear sign of direct conflict, which could trigger a huge degree of resentment. Commissars are unlikely to feel any mercy towards these traitors. Depending upon how the regiment’s interactions have already been established, this could potentially even extend the conflict after the ambush, as another combat could erupt between the Guardsmen and their supposed allies.
 
-91
-
 <!-- page 93 -->
 
 Table 3–1: Warpsmith’s Timeline
@@ -3066,8 +2896,6 @@ The Warpsmith has little desire to exterminate the soldiers of the Imperial Guar
 The timeline for the Warpsmith’s plan presented in Table 3–1: Warpsmith’s Timeline covers the actions he undertakes in this scene through the conclusion of the adventure. Game Masters may need to modify the timeline based upon any actions that the Player Characters initiate against him. The timeline begins at the start of the act, when the Player Characters are deciding upon how they should
 
 proceed after capturing the general at the command deck.
-
-92
 
 ## DEBRIEFING
 
@@ -3113,8 +2941,6 @@ critical location. By thoroughly interrogating the
 
 former leader, the commander is certain that the effort to conquer the planet could be simplified. They cannot risk losing the general or the intelligence that he possesses, even if it means not utilising him and his assets in the battle against the Ruinous Powers.
 
-93
-
 <!-- page 95 -->
 
 ## Uncover Corruption
@@ -3128,8 +2954,6 @@ s the Guardsmen who successfully reached the command deck and captured General C
 This degree of familiarity makes them prime candidates to lead the actions against the Warpsmith and his forces. Evidence obtained from the General, his surviving officers, and even a few cultists who could be questioned are all in agreement about the Chaos Space Marine’s current location. He has seized control of the station’s enginarium. Located within the star fort’s central core, deep in its bowels, this facility controls nearly all of the facility’s systems. From this location, the Warpsmith can use his blasphemous knowledge to further his control over Lycurgos, turning its mechanical systems against any who would dare to oppose him.
 
 Regardless of their rank, this degree of expertise is highly regarded by regimental command. Because of this, their unit is assigned a central role in the plan to stop the Warpsmith. If the characters have no authority, then their squad must fight at the very front of the battle. The squad’s past successes indicate that they are capable of recognising threats and clearly responding. Consequently, putting them in a position to repeat those same actions is the best way that they can serve the Imperium.
-
-94
 
 #### A Matter of Time
 
@@ -3177,8 +3001,6 @@ Throughout this scene, the characters must engage in a series of running battles
 
 Because of their unfailing devotion, the enemy is present in significant force along any avenues of approach to the enginarium. To attain their goal, the company must battle through layer after layer of
 
-95
-
 <!-- page 97 -->
 
 96 Rene Line (order #5674501)
@@ -3205,8 +3027,6 @@ The Daemon Engines are aware that the majority of the Imperial assets are based 
 
 The technological horrors have one flaw in their strategy. The units stationed upon the star fort’s exterior recognise the threat within minutes of the Heldrakes exiting the station. Within the docking arm, warning klaxons blare their alarms. Runners rush to inform the command officers of the nature of the threat, and alarms are quickly spread for everyone to immediately don void suits.
 
-97
-
 <!-- page 99 -->
 
 Moving as quickly as possible, regimental and company command officers direct soldiers to pass through airlocks so that they can defend the docking arm from its exterior. Hurried commands direct the soldiers to grab lascannons, as they are the only portable weapons believed to pose a reasonable threat to the fast moving Daemon Engines. The Player Characters and their unit are specifically directed to avoid participation in this stage of the defence. Their role is too critical for them to participate in such a risky manoeuvre at this juncture. The Guardsmen can, of course, choose to disregard these orders, and rush to the nearest airlock to help engage the enemy. Alternatively, they could wait as directed, or prepare to leave the docking bay, so that they might avoid the potential disaster of explosive decompression.
@@ -3226,8 +3046,6 @@ Employing their heavier weapons, these ships are
 able to finally eliminate the Daemon Engines, if the
 
 Guardsmen have been unable to do so.
-
-98
 
 For soldiers within the station, the cacophony from the exterior represents a terrifying backdrop of doom. Based upon the orders that regimental command issued, the Player Characters should be aware of both the presence of the Heldrakes and they should suspect that explosive decompression is the ultimate goal. The Guardsmen are aware of the measures taken by the Tech-Priests to secure the docking arm, but the atmospheric processing units and repair servitors are not intended to overcome the direct actions of a Daemon Engine. The unit must decide how to best respond. This could include taking up firing positions, finding cover, or ultimately fleeing the docking arm. Game Masters must use their discretion to determine how much damage the Heldrakes suffer prior to penetrating the hull, and the damage that the soldiers could suffer. When the hull is penetrated, if the Guardsmen lacked the foresight to secure themselves to bulkheads and structural elements, they must make Hard (–20) Athletics Tests to avoid being hurled into the clutching depths of space, as the star fort’s atmosphere begins to vent.
 
@@ -3259,8 +3077,6 @@ In many cases, battles have been fought between the other Imperial Guard compani
 
 A few, however, are simply too resilient and too powerful to be easily dismissed. This is particularly true for a group of two surviving Stormlord super-heavy tanks (see page 135) that the Chaos cultists still control. These enormous engines of destruction have been possessed through the vile tech-sorcery of the Warpsmith, reducing the Ballistic Skill of the “crew” of the lumbering behemoths to 20. Within the relatively constrained corridors of the star fort, even the most disciplined of Imperial Guardsmen are reluctant to maintain a firing position while one of these massive vehicles bears down upon them. Those few who have the devotion to do so all too often find that their weapons are incapable of penetrating the tanks’ armour.
 
-99
-
 <!-- page 101 -->
 
 The Chaos forces have placed these two tanks in a large passage that leads towards the enginarium. The passage was once a series of interior structures, but it has been disassembled and gutted to create an area more than seventy-five metres wide and more than a hundred metres deep. Servitors removed the structural elements, as they scrounged for components to build Daemon Engines. The massive room is now a key location between the docking arm and the defended location where the Warpsmith conducts his ritual. It is possible for the Player Characters to detour their company around the area, but it adds another hour to the journey. Further, the detour impacts the defensive measures that other Imperial Guard companies have undertaken, leaving the Player Characters’ advance less well defended.
@@ -3284,8 +3100,6 @@ stayed true to this directive. This is largely because
 the first few who disobeyed quickly fell prey to
 
 the star fort’s destructive capabilities. In essence,
-
-100
 
 this portion of the star fort has been reconfigured so that it is lethal to any living thing that attempts to pass through it.
 
@@ -3323,8 +3137,6 @@ At the direction of the Warpsmith, servitors set up the ventilation system in a 
 
 The Player Characters can either destroy the hatches or cut through them with breaching equipment. They can either be broken from range, per the damaging cover rules or they can be cut through with a lascutter. For these purposes, treat them as having 16 Armour Points.
 
-101
-
 <!-- page 103 -->
 
 Deactivating the trap requires that a character succeeds on a Hard (–20) Tech-Use Test. Should they succeed, the character spends fifteen minutes disabling the trigger mechanism from outside the trapped area. Should they fail, fifteen minutes are exhausted, without any progress. With three or more Degrees of Failure, the acting character accidentally triggers the trap.
@@ -3342,8 +3154,6 @@ avoid the trap’s consequences. Those caught in the
 trap must devise some means to return to the star
 
 fort and attempt to re-enter it. Otherwise, they
-
-102
 
 are doomed to die when they run out of air or crash into Warzone Epsilon’s atmosphere.
 
@@ -3379,8 +3189,6 @@ By this point in the adventure, some groups may have already suffered serious lo
 
 Conversely, if the unit seems undaunted by the numbers of Daemon Engines, Game Masters are encouraged to up the ante. The most reasonable way to approach this is either to increase the number of waves of attackers, or to have additional enemies join the battle, prior to the fall of each wave. This turns the battle into an ongoing conflict, which should give it a more unrelenting feel. Such an approach is also much more relevant if the Guardsmen assume a static position, where the enemy could be drawn in than if the unit is actively charging towards their destination.
 
-103
-
 <!-- page 105 -->
 
 ## The Enginarium B
@@ -3396,8 +3204,6 @@ into the enginarium. Warpsmith Arkturian prefers that he has manual
 control over its use. If the
 
 Player Characters decide
-
-104
 
 that they need to destroy either of the doors, treat them as having 16 Armour Points.
 
@@ -3431,8 +3237,6 @@ Characters that chose to assault the enginarium before conferring with regimenta
 
 If the Guardsmen reach the enginarium during the three to six hour time frame, then Warpsmith Arkturian is still coordinating the strategies for his servitors and cultists. All of the Daemon Engines have been created, but they are not necessarily functioning properly or in the correct locations. In this instance, the unit almost certainly avoided the encounter with the Heldrakes in the docking bay arm, for example. Game Masters likely had to reduce the number of cultist encounters substantially as well as
 
-105
-
 <!-- page 107 -->
 
 the severity and number of traps that the company faced. Once more, the enginarium is largely unchanged from the time the Severan Dominate controlled it. Enginseer Didactus recognises that change is coming rapidly—the number of Daemon Engines outside his door are a clear indicator—but he is uncertain how it may impact him and his work. Warpsmith Arkturian has certainly spoken with the Tech-Priest and left him thoroughly intimidated, but physical interrogations and abuse have not yet begun. In this case, with some concerted effort, the Player Characters and their unit could potentially still save the star fort, if they can manage to directly eliminate the Chaos Space Marine.
@@ -3452,8 +3256,6 @@ still be able to bend the Daemon to his will by
 constraining it to the physical structure of the star
 
 fort. In order to attain this goal, the Warpsmith
-
-106
 
 must offer appropriate sacrifices, so that he can draw the attention of the correct Daemonic beings. This begins with transforming some of the devices in the enginarium, so that he might open a portal to the Warp. Once constructed, this blasphemous barrier in the fabric of reality illuminates the entire room with a flickering light that can sunder the souls of any who dare to stare into it. The Warpsmith’s ritual focuses upon sending machine spirits, sacred examples of archeotech, and even unfettered energy into the Warp. It is his belief that he can use these offerings to draw the correct being out of the Empyrean. However, as the process continues, the Chaos Space Marine must fend off Daemons that are incapable of fulfilling his needs. From the perspective of the uninitiated, those who dare to look at him in through the horrific light emanating from the Warp can see that he is in a constant physical and mental conflict as a key portion of his rite.
 
@@ -3489,8 +3291,6 @@ In spite of this change, it is recommended that the Game Master leave the vast a
 
 The most likely first approach is to draw an auspex or make use of a nearby vehicle’s scanners. Either of these instruments would normally be capable of quickly discerning any signs of organic life within the area. However, the power flow of the massive plasma core and its magnetic shielding is intensely disruptive to any scanning devices. They simply are not capable of reliably searching the area. In fact, the devices cannot even pick up signs of life from nearby Guardsmen. If anyone chooses to verify that the devices are working properly, they resume function as soon as the characters exit the enginarium, though they remain incapable of scanning its interior, even from outside of the facility. Shielding within its walls—intended to protect the hyper-plasmatic energy conduction system—prevents the devices from penetrating into the facility.
 
-107
-
 <!-- page 109 -->
 
 #### Clearing an Area
@@ -3508,8 +3308,6 @@ anyone not wearing a respirator.
 Note that few weapons are capable of penetrating the
 
 s h i e l d i n g
-
-108
 
 of the plasma core. Lasgun fire has no effect upon its thick shielding. However, a concentrated effort from heavier weapons can damage the core, causing it to spew high-energy plasma into the enginarium—and eventually the remainder of the star fort. An incident of this magnitude is certain to destroy Lycurgos and everything that dwells within it. This is hardly a fitting end to the adventure, so it only happens at Game Master discretion. If the Player Characters become extremely destructive and thoughtlessly fire heavy weapons or ordnance within the enginarium, then it is reasonable to penetrate the plasma shielding and unleash its fury upon the station. Otherwise, it is best to assume that the core maintains its structural integrity.
 
@@ -3569,11 +3367,7 @@ If the Guardsmen reach the enginarium before the Warpsmith begins his ritual pre
 
 If the unit arrives as he is undertaking his unusual meditative rites, they have the potential to directly confront him. This is the situation in which the Warpsmith is most vulnerable. Accompanied by Enginseer Didactus, the Chaos Space Marine stands upon a catwalk roughly fifteen metres above the entrance level. His goal is to attain the proper mind set to summon the Daemon that could possess Lycurgos. He is incredibly focused upon his efforts, but he is not incredibly oblivious to his surroundings. If the Guardsmen are attempting to be stealthy, the Warpsmith suffers a –20 to any Awareness Tests to discover them. Beyond that, he only directly ceases his preparations in order to stop them if he believes they pose a real threat to his ritual. Otherwise, he directs four Defilers and a Soul Grinder (see page 355 of the Only War Core Rulebook) to deal with them. As the guardsmen attempt to dispatch these foes, the Warpsmith activates a Best Quality, vehicle-scale power field around himself and the area of the ritual. He then immediately begins the process of summoning a Daemon to possess the star fort.
 
-109
-
 <!-- page 111 -->
-
-110
 
 ## Machine Prayer of Auto-Annihilation
 
@@ -3641,8 +3435,6 @@ This provokes a variety of responses within the different factions. Imperial Gua
 
 The Chaos devotees have a mixed reaction. A few
 
-111
-
 <!-- page 113 -->
 
 attempt to denounce their recent change of allegiance, and rush blindly towards any available means to escape Lycurgos. Others commit acts of self-immolation, hoping to find a route to please their dark lords even in death. The remainder move to try to stop any Imperial Guard or secessionist forces from escaping. These present the largest obstacle, as they are content to establish holding actions near any escape craft. The maniacs recognise that if they are to die on the star fort, they could take at least as many guardsmen as possible with them.
@@ -3650,8 +3442,6 @@ attempt to denounce their recent change of allegiance, and rush blindly towards 
 The Daemon Engines—possibly including the star fort— have no interest in self-preservation. Their entire focus is now upon wanton destruction of any humans whose souls have not been pledged to the Ruinous Powers. They wilfully engage overwhelming odds and accept their own destruction if it means slaying their enemies in the process. A few of these blasphemous machines—at least two Forgefiends and four Defilers—remain near the enginarium. Their goal is to exact their vengeance upon those who committed the rite of Auto Annihilation. All others exact their fury upon any humans they can find.
 
 If Warpsmith Arkturian somehow still lives, then he enters a psychotic state as a reaction to seeing his plan for dominance utterly shattered. He can do little but laugh maniacally at everything. He makes no further effort to resist the Imperial Guardsmen, even if it means succumbing to capture. If they attempt to kill him at this point—he does seem helpless—the Chaos Space Marine attempts to flee, instructing the bulkheads and support structures of the star fort to give him passage and block the passage of the Guardsmen. If he is bound, this may not be an adequate escape plan. However, he is simply too incoherent and delusional to effectively engage his opponents in combat at this point.
-
-112
 
 ## NOTABLE CHARACTERS
 
@@ -3705,8 +3495,6 @@ With thirty minutes to escape, the Guardsmen cannot afford to waste any time, tr
 
 Some groups may have shown sufficient foresight to at least discuss the situation with Enginseer Didactus prior to executing the Machine Prayer of Auto Annihilation. While the Tech-Priest has little concern for his own life at this stage, he can at least understand why the company could be concerned for their own survival. He can offer them two potential solutions, though he is less than
 
-113
-
 <!-- page 115 -->
 
 confident that either is still functional. The first possibility is a teleportarium integrated into the enginarium. It is located within the facility at its very lowest level. Throughout the centuries that Enginseer Didactus has dwelt upon Lycurgos, it has never been used or even tested. It has remained upon his itinerary of projects throughout that time; sadly, he can offer no further advice concerning its use. He is willing to help them try to test it and execute any necessary repairs.
@@ -3730,8 +3518,6 @@ kilometre vertically through the star fort, terminating
 at its lowermost ventral point. There are two
 
 significant issues, however, in fitting a company
-
-114
 
 of soldiers through the shaft in the available time. The first is that the maintenance shaft has a single very lengthy ladder— the soldiers must descend the entire distance climbing single file. There are maglev coils implanted in the shaft’s walls, designed to complement cybernetic systems implanted in a Tech-Priest’s body. These are of little use to an unenhanced Guardsman.
 
@@ -3759,8 +3545,6 @@ rearrangements to its overall physical configuration. In the process, many secti
 
 In order for the characters to use this strategy, they must first persuade Captain Horatio to undertake the risk. That requires a successful Difficult (–10) Opposed Charm Test. Appealing to past debts or to his ego could provide bonuses to the attempt, at the Game Master’s discretion. If they succeed, they must then coordinate a mutually agreeable location for the pick-up. This requires success on a Hard (–20) Navigate Surface Test to designate a location that both parties can safely reach, even as the star fort continues the process of reconfiguration. Should they fail, bulkheads must be destroyed, requiring the use of explosives and potentially drawing the star fort’s ire as previously described. With three or more Degrees of Failure, the location is incorrectly chosen, and Captain Horatio and his ship are destroyed as he tries to find them. With success, they can find a mutually agreeable location. In short order, the unit is able to escape the star fort through the captain’s piloting expertise. In the interests of drama, the flight out should be suitably terrifying with Daemon Engines observed en route, and organic looking portals opening and closing along the way.
 
-115
-
 <!-- page 117 -->
 
 ## CONSOLIDATING CONTROL
@@ -3782,8 +3566,6 @@ pledged their allegiance to the Ruinous Powers and
 those who remain loyal to the Severan Dominate.
 
 The temporary alliance between the soldiers
-
-116
 
 under General Constantine only complicates matters. Now, the alliance is no longer necessary. Many of these soldiers are anxious to resume hostilities. Others—including the general—have simply accepted that the battle for Lycurgos is over and they have lost. These hostiles have begun to take guerrilla actions against the Imperial Guard. There are far too few of them to have any chance of long-term success, but their numbers and actions have hampered the Imperial Guard efforts to eliminate the taint of Chaos and proclaim the star fort a secure environment. Compared to the threat posed by the Daemon Engines and servitors, this is an annoyance. However, it has already cost the regiment several hundred lives, and continues to do so until the secessionists are all captured or killed.
 
@@ -3811,8 +3593,6 @@ During their travels to the enginarium, the unit faced a number of different cha
 
 Within the enginarium, the Guardsmen faced Warpsmith Arkturian. If they were able to stop him from completing his unholy ritual, they receive an additional 500 xp bonus. This is a flat award, regardless of the means by which they stopped the ritual. Killing or capturing the
 
-117
-
 <!-- page 119 -->
 
 #### Following Adventures
@@ -3828,8 +3608,6 @@ In the event that Lycurgos survived and General Constantine somehow escaped, the
 Warpsmith adds an additional 200 xp bonus.
 
 At the Game Master’s discretion, he can reduce these rewards if the characters suffered substantial losses to their company during the course of any of these encounters. This should not, however, exceed the bonus xp available. At his discretion, the Game Master can also issue bonus awards for exceptional role play throughout the chapter, but these should not exceed 1,000 xp in total. Game Masters are encouraged to offer additional bonus xp to characters or groups that implemented particularly novel strategies to overcoming the challenges that they faced, though this should not exceed fifty percent of the bonus available for the encounter in question.
-
-118
 
 #### Logistics Awards
 
@@ -3857,8 +3635,6 @@ Only War’s rules for regiment creation allow for an almost limitless variety a
 
 All of these factors make it impossible to provide any but the most perfunctory detail regarding NPCs in the players’ company, as any such information would need to be replaced by the majority of GMs. It is left to individual GMs to detail the appearance, equipment, personality, and name of each important NPC in the Player Characters’ regiment. Table 3–21: Demeanours and the list of Commanding Officer personalities on pages 108 and 63, respectively, of the Only War Core Rulebook can be useful sources of inspiration when detailing these NPCs. They can also make valuable resources for a GM when developing NPCs for adventures of his own devising.
 
-119
-
 <!-- page 121 -->
 
 ## Rank and File
@@ -3874,8 +3650,6 @@ n the action to retake Lycurgos, massed infantry plays a major role, just as it 
 The Severan Dominate has only a miniscule number of soldiers at its command in comparison to the innumerable forces of the Imperial Guard, a number that is comparable to a Departmento Munitorum rounding error. Yet the Imperium faces countless threats and, combined with the realities of logistical needs, this ensures that only a fraction of those Guardsmen within the Calixis Sector are actively embroiled in the battle against the secessionists. Though the rebels lack the resources of the Imperial Guard, their shorter supply lines and familiarity with the environs ensure that the ranks of Severan Dominate troops are a threat to the men and women of the Imperial Guard.
 
 Severan Dominate forces echo the Imperial Guard in their organisation. A typical squad consists of nine soldiers led by a sergeant. One soldier may carry a special weapon, most likely a flamer or grenade launcher. More technologically sophisticated weapons such as plasma guns and meltaguns are not unheard of, but the Severan Dominate’s access to these rare weapons is substantially limited. In addition, two soldiers can work together to operate a heavy weapon, most commonly a heavy flamer, missile launcher, or autocannon.
-
-120
 
 #### Severan Dominate Soldier
 
@@ -3921,15 +3695,11 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 3/6/9/18 Wounds: 16 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Severan Dominate Codes) (Int), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag). Talents: Deadeye Shot, Nerves of Steel, Rapid Reload, Sidearm, Street Fighting, Takedown, Two-Weapon Wielder (Melee, Ranged). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), 3 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Severan Dominate uniform, 3 reloads for bolt pistol, rebreather, basic toolkit, home world memento, Severan Soldier’s Guide to Battle.
 
-121
-
 <!-- page 123 -->
 
 #### Severan Dominate Shock Troopers
 
 Military resources are stretched thin for the Severan Dominate. Nevertheless, certain soldiers who display a high level of ability earn recognition. These veteran soldiers are equipped with the finest weapons and armour within the Severan Dominate’s possession and grouped into squads of shock troopers. Most Severan Dominate soldiers are relatively green, especially by the standards of a typical Imperial Guard regiment. Consequently, shock troopers are quite rare. The Severan Dominate leadership does not waste these elite troops’ talents, and deploys them only under circumstances where other soldiers are insufficient. The loss of each shock trooper is a serious blow to the Severan Dominate’s limited resources, and the decision to risk their lives and equipment is not made lightly. Shock troopers are highly dedicated to the Duke’s cause, and willing to give their lives in the protection of
-
-122
 
 the Severan Dominate. Though typically assigned to special operations missions and lightning raids, shock troopers are sometimes given the duty of protecting an important officer or other official of the Severan Dominate, where their experience and unflinching loyalty can mean all the difference.
 
@@ -3991,8 +3761,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 3/6/9/18 Wounds: 12 Armour: Guard flak armour (4 All) Total TB: 3 Skills: Athletics (S), Awareness (Per), Command (Fel), Common Lore (Imperium, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Imperial Codes) (Int), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int), Stealth (Ag). Talents: Nerves of Steel, Rapid Reload, Takedown, Two- Weapon Wielder (Melee, Ranged). Weapons: Laspistol (Pistol; 30m; S/2/–; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), combat knife (Melee; 1d5+3 R; Pen 0), 4 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Imperial Guard uniform, 4 clips for laspistol, Imperial Infantryman’s Uplifting Primer, standard regimental kit.
 
-123
-
 <!-- page 125 -->
 
 #### Imperial Guard Lieutenant
@@ -4006,8 +3774,6 @@ WS BS S T Ag Int Per WP Fel
 38 42 35 35 32 35 38 38 40
 
 Movement: 3/6/9/18 Wounds: 16 Armour: Guard flak armour (4 All) Total TB: 3 Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Imperium, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Imperial Codes) (Int), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int), Stealth (Ag). Talents: Deadeye Shot, Nerves of Steel, Rapid Reload, Sidearm, Takedown, Two-weapon Wielder (Melee, Ranged). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), combat knife (Melee; 1d5+3 R; Pen 0), 4 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Imperial Guard uniform, 4 clips for bolt pistol, Imperial Infantryman’s Uplifting Primer, standard regimental kit.
-
-124
 
 #### Naval Armsman
 
@@ -4037,8 +3803,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 2/4/6/12 Wounds: 14 Armour: Light carapace (5 All) Total TB: 4 Skills: Athletics (S), Awareness (Per), Common Lore (War) (Int), Common Lore (Tech) (Int) +20, Forbidden Lore (Adeptus Mechanicus) (Int), Linguistics (Low Gothic, Imperial Codes, Techna-lingua) (Int), Operate (Ground) (Ag), Parry (WS), Tech-Use (Int) +20. Talents: Combat Formation, Ferric Summons, Luminen Shock, Mechadendrite Use (Utility, Weapon), Orthoproxy, Technical Knock, Total Recall. Traits: Mechanicus Implants. Cybernetics: Manipulator Mechadendrite, Utility Mechadendrite, Ferric Lure Implants, Luminen Capacitors, 1d5+1 additional cybernetic limbs or implants. Weapons: Laspistol (Pistol; 30m; S/2/–; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable), Omnissian Axe (Melee; 1d10+8 E; Pen 6; Power Field, Unbalanced). Gear: Tech-Priest robes, 4 reloads for laspistol, micro-bead, sacred unguents, dataslate, combi-tool.
 
-125
-
 <!-- page 127 -->
 
 ## 1054TH VOSTROYAN VOID SHRIKES
@@ -4048,8 +3812,6 @@ The 1054th Vostroyan Void Shrikes are similar in overall appearance to other Fir
 #### Void Shrikes Trooper
 
 The troopers of the 1054th Vostroyan Void Shrikes are perfectly suited for the mission to retake Lycurgos, but they are as unprepared as any Imperial Guardsman to deal with the horror of Chaos and the unnatural Daemon Engines brought into being by Warpsmith Arkturian. Nevertheless, the Void Shrikes’ familiarity with unusual gravity and void-station conditions gives them a decided advantage in the battle for Lycurgos. Like all Vostroyan regiments, the Void Shrikes are well-equipped thanks to their home world’s manufacturing capabilities and ties to the Adeptus Mechanicus. This alliance with the Tech-Priesthood is reflected in the red uniforms worn by most Vostroyan regiments.
-
-126
 
 #### Void Shrikes Trooper (Troop)
 
@@ -4097,15 +3859,11 @@ Total TB: 4
 
 Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Imperial Creed, Imperial Guard, Imperium, Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Imperial Codes) (Int), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int), Tech-Use (Int). Talents: Deadeye Shot, Nerves of Steel, Rapid Reload, Sidearm, Takedown, Two-Weapon Wielder (Melee, Ranged). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), combat knife (Melee; 1d5+3 R; Pen 0), 2 photon flash grenades (9m; S/–/–; Blast [10]), 2 smoke grenades (9m; S/–/–; Smoke [6]). Gear: Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 4 bolt pistol clips, 1kg demolition charge, Good Craftsmanship void suit, drop harness, Imperial Infantryman’s Uplifting Primer. Void Specialist: Void Shrikes do not treat zero-gravity environments as Difficult Terrain for determining movement. Additionally, the Agility Test to stay on-target when making a Charge or Run Action is Difficult (–10).
 
-127
-
 <!-- page 129 -->
 
 #### Void Shrikes Veteran
 
 Experienced Guardsmen of the 1054th Vostroyan consider themselves something of an elite amongst an elite. Veterans of numerous boarding actions, ship-to-ship combats, and zerogravity battles, the Void Shrikes veterans are as suited for void warfare as any Imperial Navy force. As with veterans of many regiments, those of the Void Shrikes tend to acquire and utilise non-standard equipment, some of it scavenged from the field of battle. Shotguns are a favourite due to their utility aboard voidcraft, as are a variety of low-velocity stub weapons.
-
-128
 
 #### Void Shrikes Veteran (Troop)
 
@@ -4175,8 +3933,6 @@ Total TB: 3
 
 Skills: Athletics (S), Awareness (Per), Command (Fel), Common Lore (Imperium, Imperial Guard, Imperial Navy, War) (Int), Dodge (Ag), Intimidate (S), Linguistics (Low Gothic, Imperial Codes) (Int), Navigation (Stellar), Operate (Aeronautica) (Ag) +20, Scholastic Lore (Tactica Imperialis). Talents: Deadeye Shot, Hotshot Pilot, Lightning Reflexes, Mighty Shot, Nerves of Steel, Rapid Reaction. Traits: Touched by the Fates (1). Weapons: Laspistol (Pistol; 30m; S/2/–; 1d10+4 E; Pen 0; Clip 30; Reload Full; Reliable), knife (Melee; 1d5+3 R; Pen 0). Gear: Void-sealed flight suit, 4 reloads for pistol, rebreather.
 
-129
-
 <!-- page 131 -->
 
 #### Company Commander Grigory Kulikov
@@ -4196,8 +3952,6 @@ Movement: 3/6/9/18 Wounds: 19 Armour: Void-hardened light carapace armour (5 All
 Total TB: 4
 
 Skills: Athletics (S), Awareness (Per), Command (Fel) +20, Common Lore (Imperial Creed, Imperial Guard, Imperium, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Imperial Codes) (Int), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Tech-Use (Int). Talents: Deadeye Shot, Hatred (Mutants), Nerves of Steel, Rapid Reload, Sharpshooter, Sidearm, Two-Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (2).
-
-130
 
 Weapons: Inferno pistol (Pistol; 10m; S/–/–; 2d10+10 E; Pen 12; Clip 3; Reload Full; Melta), Best Craftsmanship chainsword (Melee; 1d10+6 R; Pen 2; Balanced, Tearing), combat knife (Melee; 1d5+3 R; Pen 0), 2 photon flash grenades (9m; S/–/–; Blast [10]), 2 smoke grenades (9m; S/–/–; Smoke [6]). Gear: Refractor field, Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 3 inferno pistol reloads, 1kg demolition charge, Good Craftsmanship void suit, drop harness, Imperial Infantryman’s Uplifting Primer. Void Specialist: Void Shrikes do not treat zero-gravity environments as Difficult Terrain for determining movement. Additionally, the Agility Test to stay on-target when making a Charge or Run Action is Difficult (–10).
 
@@ -4227,8 +3981,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 2/4/6/12 Wounds: 16 Armour: None Total TB: 4 Skills: Athletics (S), Awareness (Per), Common Lore (War) (Int), Common Lore (Tech) (Int) +20, Forbidden Lore (Adeptus Mechanicus, Archeotech) (Int) +10, Linguistics (Low Gothic, Imperial Codes, Techna-lingua) (Int), Operate (Ground) (Ag), Parry (WS), Tech-Use (Int) +30. Talents: Binary Chatter, Ferric Summons, Luminen Shock, Mechadendrite Use (Utility), Orthoproxy, Technical Knock, Total Recall. Traits: Mechanicus Implants, Touched by the Fates (1). Cybernetics: Manipulator Mechadendrite, Utility Mechadendrite, Ferric Lure Implants, Luminen Capacitors, Bionic Legs, Bionic Right Arm, Bionic Eyes. Weapons: Laspistol (Pistol; 30m; S/2/–; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable). Gear: Tech-Priest robes, 2 reloads for laspistol, micro-bead, sacred unguents, several dataslates, combi-tool.
 
-131
-
 <!-- page 133 -->
 
 #### Lieutenant Sava Nikishin
@@ -4246,8 +3998,6 @@ Movement: 3/6/9/18 Wounds: 17 Armour: Void-hardened Guard flak armour (4 All)
 Total TB: 4
 
 Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Imperial Creed, Imperial Guard, Imperium, Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Imperial Codes) (Int), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int), Tech-Use (Int). Talents: Deadeye Shot, Hatred (Mutants), Iron Jaw, Nerves of Steel, Rapid Reload, Sidearm, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (2). Weapons: Plasma pistol (Pistol; 30m; S/2/–; 1d10+6 E; Pen 6; Clip 10; Reload 3 Full; Maximal, Overheat), Good Craftsmanship chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), combat knife (Melee; 1d5+3 R; Pen 0), 2 photon flash grenades (9m; S/–/–; Blast [10]), 2 smoke grenades (9m; S/–/–; Smoke [6]). Gear: Vostroyan Firstborn officer’s uniform, rebreather, micro-bead, 4 bolt pistol clips, 1kg demolition charge, Good Craftsmanship void suit, drop harness, Imperial Infantryman’s Uplifting Primer. Void Specialist: Void Shrikes do not treat zero-gravity environments as Difficult Terrain for determining movement. Additionally, the Agility Test to stay on-target when making a Charge or Run Action is Difficult (–10).
-
-132
 
 #### Supply Officer Adeline Gaspar
 
@@ -4299,8 +4049,6 @@ Total TB: 4
 
 Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Imperium, Severan Dominate, Spinward Front, War) (Int) +10, Dodge (Ag), Linguistics (Low Gothic, Severan Dominate Codes) (Int), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag). Talents: Die Hard, Lightning Attack, Nerves of Steel, Rapid Reload, Sidearm, Swift Attack, True Grit, Two-Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (3). Weapons: Plasma pistol (Pistol; 30m; S/2/–; 1d10+6 E; Pen 6; Clip 10; Reload 3 Full; Maximal, Overheat), power sword (Melee; 1d10+8 E; Pen 5; Balanced, Power Field), combat knife (Melee; 1d5+3 R; Pen 0), 2 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Refractor field, embellished Severan Dominate officer’s uniform with fur-lined flak cloak, 3 reloads for plasma pistol, micro-bead, rebreather.
 
-133
-
 <!-- page 135 -->
 
 ## Imperial and Severan Dominate
@@ -4329,8 +4077,6 @@ Dog can also feature a pintle-mounted heavy stubber
 
 Pen 4; Clip 60; Reload Full; Storm, Tearing.
 
-134
-
 #### Sentinel Powerlifter
 
 Though typically used in a scouting or mobile heavy weapon support role, some Sentinel variants are designed for non-front line use. The Sentinel Powerlifter has no actual weaponry, but in its place a large and powerful lifting arm, used primarily for moving crates of ammunition, tank shells, and other heavy materiel. A single operator with a Sentinel Powerlifter can do the work of twenty men or ten servitors. Almost uniquely amongst Imperial Guard vehicles, Sentinel Powerlifters are sometimes possessed by the Imperial Navy, which uses them for loading and unloading of shuttles, or hauling heavy supplies about a vessel to assist with maintenance.
@@ -4346,8 +4092,6 @@ A rare super-heavy tank, the Stormlord is notable for its unique weapons configu
 A vehicle of such sophistication and rarity is not a common sight amongst the Severan Dominate forces. However, amongst the many advantages gained by possession of star fort Lycurgos is the manufacturing capacity for these god-like tanks. The process is time consuming, labour-intensive, and requires an inordinate amount of resources, therefore limiting the number of tanks the Severan Dominate can produce. Nonetheless, that they have produced even a single Stormlord is cause for grave concern, and that there might be further of these superheavies already en route to the warzones of the Spinward Front is a serious concern for the Imperium. Depriving the Severan Dominate of the capability to construct further Stormlords is one more reason that the Imperial Guard must deny them the star fort. Conversely, the addition of another facility capable of create these impressive tanks is yet another reason the Imperium must reclaim the star fort intact.
 
 Type: Tracked Vehicle Tactical Speed: 9m Cruising Speed: 30kph Manoeuvrability: –30 Structural Integrity: 120 Size: Monumental Armour: Front 45, Sides 38, Rear 30 Vehicle Traits: Command and Control, Damage Control, Enclosed, Ponderous, Reinforced Armour, Super-Heavy, Tracked Vehicle. Crew: 1 Commander (Raised superstructure), 1 Driver, 5 Gunners (Vulcan mega-bolter/hull heavy bolter/both sponsons). Carrying Capacity: 40 Weapons: Hull-mounted Vulcan mega-bolter (Front facing; 500m; –/–/20; 3d10+5 X; Pen 6; Clip 3,000; Storm, Tearing), Hull-mounted twin-linked heavy bolters (Front facing; 150m; –/–/6; 1d10+8 X; Pen 5; Clip 200; Reload Full; Tearing, Twin-Linked), 2 turret-mounted lascannons (300m; S/–/–; 5d10+10 E; Pen 10; Clip 80; Reload 2 Full; Proven [3]), left and right sponson-mounted twin-linked heavy flamers (Front/Side facing; 30m; S/–/–; 1d10+5 E; Pen 4; Clip 80; Reload 2 Full; Flame, Spray, Twin-Linked), left and right passenger-fired heavy stubbers (Side facing; 100m; –/–/8; 1d10+4 I; Pen 3; Clip 200; Reload 2 Full). A Stormlord can also feature a pintle-mounted heavy stubber (100m; –/–/8; 1d10+4 I; Pen 3; Clip 80; Reload 2 Full) or storm bolter (90m; S/2/4; 1d10+5 X; Pen 4; Clip 60; Reload Full; Storm, Tearing. More Power!: By diverting power from its advanced engines, the Stormlord can overtax its Vulcan mega-bolter, temporarily increasing its rate of fire. During a Turn which the Stormlord does not move, the driver may expend a Full Action to redirect power, requiring an Ordinary (+10) Tech-Use Test. If he succeeds, for one Round the Vulcan mega-bolter’inflicts an additional two hits for every Degree of Success (so, including its Storm Quality every Degree of Success inflicts a total of four hits. Fighting Platform: The fighting platform located directly above the Stormlord’s troop bay is directly accessible by passengers, with room for up to twenty individuals to effectively fire without obstruction. Soldiers on the fighting platform benefit from 30 AP of cover on the Body and Leg locations. Two passengers on the fighting platform can operate the heavy stubbers.
-
-135
 
 <!-- page 137 -->
 
@@ -4368,8 +4112,6 @@ A Chaos Space Marine of the Praetors of Ruin warband, Warpsmith Arkturian is a m
 The Warpsmith’s twisted genius lies far beyond mere sanity, and his thought-processes, both synthetic and biological, are driven by the un-logic of Chaos. His hatred for the Imperium that created him lies behind many of his actions; after all, his creations are exclusively designed for war. However, he sometimes acts based on pure curiosity, for he is not hampered by the restrictions of the Cult Mechanicus.
 
 Arkturian is a deadly foe. He is as powerful and as skilful in battle as any Chaos Space Marine, but his gene-engineered implants have been further enhanced by cybernetics. Infused with the power of the Warp, it is impossible to tell where his flesh ends and the machine begins, if any such distinction can be meaningfully said to exist at all. The Warpsmith’s mechatendrils grant great utility in his dark feats of construction, but are also specifically designed with battle in mind. With them, he can easily combat numerous foes simultaneously. Like all Space Marines, war is in Arkturian’s blood. Nonetheless, he is almost always content to stand aside and watch as his creations butcher his foes.
-
-136
 
 #### Warpsmith Arkturian (Master)
 
@@ -4415,8 +4157,6 @@ Gear: Tattered clothing, profane trinkets,
 
 rebreather, 2 reloads for weapon.
 
-137
-
 <!-- page 139 -->
 
 #### Murder Servitor
@@ -4424,8 +4164,6 @@ rebreather, 2 reloads for weapon.
 The lobotomised cyborgs known as servitors fulfil innumerable functions within the Imperium, and often outnumber sentient humans amongst the domains of the Adeptus Mechanicus. While most servitors are slow and methodical in whatever routine task they exist to perform, the aptly named murder servitors are a breed apart. Their circuit-laced brains inlaid with numerous kill-routines and slaughter-protocols, murder servitors are literal killing machines—all the viciousness of the human brain combined with the ruthless efficiency and durability of cold steel.
 
 Murder servitors are almost exclusively utilised aboard spacecraft and orbital stations for a number of reasons. Boarding actions and similar battles are often decided in brutal melee combat. As deadly as these battles are when Imperial forces clash with traitors, ordinary humans are simply no match in these situations for many xenos. Orks, Genestealers, Eldar Corsairs, and other aliens are a major concern in many areas of space. Armsmen, no matter how wellequipped and trained, can little hope to stand against such horrors within
-
-138
 
 narrow confines. Murder servitors are brutally efficient against pirates or mutineers, whereas gun servitors sport heavy weaponry ill-suited to space combat. Murder servitors could be very effective in other environments, from death world jungles to teeming hive cities. However, as massive as Imperial starships are, they are still contained environments. Murder servitors have been known to devolve or malfunction, locking into a kill-imperative and ignoring further commands to cease. If not contained, such deviant servitors could even escape and go on to cause further slaughter amongst the population.
 
@@ -4473,8 +4211,6 @@ While the other Daemon Engines under Arkturian’s command were assembled from a
 
 Heldrakes are cunning predators, using their mobility to its fullest. Against powerful and resilient foes, Heldrakes utilise rapid hit-and-run strikes, wearing them down before moving in for the kill. Against massed infantry, Heldrakes derive a murderous pleasure from inflicting the greatest casualties they can in a short time, incinerating entire platoons in a single fiery breath, or mowing ranks down in a strafing run. If any foes manage to survive, Heldrakes swoop in to tear them to bloody chunks with it vicious plasteel and bone talons.
 
-139
-
 <!-- page 141 -->
 
 #### Heldrake (Vehicle)
@@ -4488,8 +4224,6 @@ Type: Special Tactical Speed: 25m Cruising Speed: 200kph Manoeuvrability: +10 St
 #### Special Rules
 
 A Heldrake possesses the Two-Weapon Wielder (Melee) and Ambidextrous Talents, and the Brutal Charge (5), Fear (3), and Unnatural Strength (6) Traits. Daemonforge: Once per Round, as a Free Action, the Heldrake can unleash the fury of its Warp-powered engine. Until the beginning of its next turn, it adds +1d10 Damage to its ranged weapons and doubles the value of its Unnatural Strength Trait. Each time the Heldrake uses this ability, it suffers 1d5–1 Damage, not reduced by Armour. Finally, the Heldrake gains the Extremely Volatile Vehicle Trait until the beginning of its next turn.
-
-140
 
 Winged: A Heldrake follows the rules for a vehicle with the Skimmer Vehicle Trait, but moves as if it possesses the Flyer Trait with a value equal to its Cruising Speed, rather than as a creature with the Hover Trait. Like a Walker, a Heldrake cannot take the Ram action, but can Charge. †Soul Blaze: A target set alight by a baleflamer’s Flame Quality reduces the Damage he suffers for being on fire in subsequent Rounds by his Willpower Bonus instead of his Toughness Bonus (this Damage is not reduced by Armour, as usual). Additionally, he suffers a –10 penalty to the Willpower Test to act normally.
 
@@ -4537,8 +4271,6 @@ Type: Walker Tactical Speed: 8m Cruising Speed: 12kph Manoeuvrability: +0 Struct
 
 A newly-created Defiler can make attacks with its ranged weapons in addition to its melee weapons while engaged with an enemy, though it cannot target adjacent creatures with ranged attacks. Additionally, it has the Ambidextrous, Swift Attack and Two-Weapon Wielder (Melee) Talents, as well as the Unnatural Strength (6) and Multiple Arms (4) Traits.
 
-141
-
 <!-- page 143 -->
 
 #### Forgefiend
@@ -4546,8 +4278,6 @@ A newly-created Defiler can make attacks with its ranged weapons in addition to 
 While Maulerfiends seek to rend their foes apart with claw and fang, Forgefiends express their hatred from afar. This does not mean they are any less driven by furious rage, however, as any who have witnessed a Forgefiend unleashing ceaseless salvos of shells can attest. These massive beasts rear up on four powerful hind limbs, held aloft by a combination of Daemonic muscle and hell-forged pistons. As they advance, their powerful techno-Daemonic frames hold their aim steady to unleash torrents of fire, mortals bursting apart under the merciless onslaught. Whether by rapid firing rotary gun clusters or burning plasma, Forgefiends inflict horrendous damage at range. Though their brother Maulerfiends enjoy the satisfaction of ripping their enemies apart in their bonesteel claws, they cannot rival the Forgefiends for the sheer scale of destruction they can unleash in such a short time. The only hope when facing a Forgefiend is to stay out of its weapons’ effective range. And to pray.
 
 That Warpsmith Arkturian is able to forge the fearsome ectoplasma cannons from available weapons speaks to his mastery of his dark craft. The glowing blasts projected from these weapons are as intensely hot and volatile as any plasma weapon, yet they are further enhanced by boiling ectoplasm straight from the Forgefiend’s hellish gut. These plasma bolts destroy souls as readily as they incinerate flesh and melt armour.
-
-142
 
 #### Forgefiend (Vehicle)
 
@@ -4595,8 +4325,6 @@ Overwhelming: A Maulerfiend may attack a Grappled opponent with its magma cutter
 
 Daemonforge: Once per Round, as a Free Action, a Maulerfiend may unleash the full fury of the Warp-
 
-143
-
 <!-- page 145 -->
 
 powered engine at its heart. Until the beginning of its next Turn, the Maulerfiend doubles the value of its Unnatural Strength Trait and causes Righteous Fury whenever any Damage die results in a natural 9 or 10.. Each time the Maulerfiend uses this ability, it suffers 1d5–1 Damage, not reduced by Armour. Finally, the Maulerfiend gains the Extremely Volatile Vehicle Trait until the beginning of its next Turn.
@@ -4616,8 +4344,6 @@ Newly-created Maulerfiends possess the Ambidextrous, Frenzy, Hatred (All), Swift
 #### Soul Grinder
 
 While the smiths of the hell-forges throughout the Immaterium blend mechanical art with arcane science and Daemon-fleshcraft to create horrific engines of war powered by Warp-fire and fuelled by blood, few have ever dared to meld Daemon and machine into a single cohesive whole so completely as did the mad creator of the first Soul Grinder.
-
-144
 
 The utter wrongness of its existence is enough to drive mad those who would stand before them. Six mechanical legs, bent outward from the central body like those of a hell-spawned spider, hold aloft the towering torso of a rampaging Daemon, malevolent and terrible. Where other war engines of Chaos are machines given Daemonic life, the Soul Grinder is truly a Daemon given material form through machinery and artifice. One Daemonic claw terminates in a cluster of vicious cannons, the other combines Daemonic sinew and vice-like pistons. From deep within its muscled belly, the Warp-beast can vomit forth great blasts of consuming, mutating Warp-fire.
 

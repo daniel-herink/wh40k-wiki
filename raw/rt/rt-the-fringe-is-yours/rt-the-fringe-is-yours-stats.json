@@ -1,8 +1,8 @@
 {
  "slug": "rt-the-fringe-is-yours",
  "pages": 162,
- "chars": 389252,
- "avg_chars": 2402,
+ "chars": 388563,
+ "avg_chars": 2398,
  "empty_pages": [
   1,
   4,
@@ -14,8 +14,11 @@
  "glyphs": 386904,
  "dup_dropped": 1,
  "rotated_dropped": 1,
+ "table_dropped": 0,
+ "running_dropped": 161,
+ "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0,
- "seconds": 18.0,
+ "seconds": 13.8,
  "error": null
 }

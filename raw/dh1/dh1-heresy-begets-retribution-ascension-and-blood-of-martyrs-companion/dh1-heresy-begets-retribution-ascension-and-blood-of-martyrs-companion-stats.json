@@ -1,17 +1,18 @@
 {
  "slug": "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion",
  "pages": 10,
- "chars": 30195,
- "avg_chars": 3019,
+ "chars": 30259,
+ "avg_chars": 3025,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 28806,
  "dup_dropped": 0,
  "rotated_dropped": 225,
  "table_dropped": 446,
+ "running_dropped": 9,
  "tables_rendered": 2,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 2.2,
+ "seconds": 1.9,
  "error": null
 }

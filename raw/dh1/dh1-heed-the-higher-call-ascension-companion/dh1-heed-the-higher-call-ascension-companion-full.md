@@ -59,8 +59,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2010. All rights reserved. Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Ascension, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2010, variably registered in the UK and other countries around the world. All rights reserved. Published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers.
 
-2
-
 Product Code DHP3
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
@@ -77,11 +75,9 @@ ou hold in your hands a companion to Ascension, a Dark Heresy supplement. Ascens
 
 An account of the ascension of Inquisitor Starkh gives players and gamemasters a sample Ascension character. This provides a reference for the stories that can be told through Throne Agents as they begin their new journeys into the grim darkness of the 41st millennium. When preparing characters for an Ascension campaign a player must give thought to the background, skills, talents and history for a person who has become a Throne Agent. The Ascension book presents two character creation options. This companion gives a third that is designed for faster character generation, allowing players to jump into a game quickly. Lastly this companion presents a discussion on the process of mind cleansing. Presented in The Inquisitor’s Handbook, mind cleansing is a powerful player and GM tool for telling deep stories that unfold over time. This section presents additional information on how the mind cleansed are viewed by the Inquisition.
 
-3
-
 <!-- page 4 -->
 
-4
+
 
 <!-- page 5 -->
 
@@ -92,8 +88,6 @@ d to the was raise en, I iren’s D dicts of S ulacra-ad f the Sim ul purge o e 
 s named ld, I wa enkswor ega on F gent Om death of A ing the . Follow in status e, I rose In tim y arr. I sa isitor M ith Inqu unicated w hor, comm Granit time since the first and, for Prime, Acolyte s tion y instruc nstead, m years. I her three g for anot ce meetin face-to-fa uld be no there wo icated, for commun uld ealthy, wo ek and st enger, sle ilent mess times, a s iums. At ge of med wide ran way of a rrive by would a he S y throat. knife to m holding a r whilst nto my ea ructions i arr’s inst isper M t, and wh the nigh come in es es, missiv Other tim approach. ayed her ever betr hough it n nd her, t mbine behi t of Islu t the scen always lef I ck. Once, could unlo only I ers, which st of ciph the highe t, bearing hic condui y astropat elivered b would by d m orders fro ceive my ere to re anopus, th ior on C ive Anter wels of H e rank bo d into th to descen was called erder. ient rat-h of an anc ss mouth the toothle
 
 . In las Marr upon Si laid eyes once more that I of Elros vocation hird Con at the T It was his ted light, tain haun on a cer had taken is eyes ntly. H d significa ad change ears, he h rvening y the inte as w ter years, orn in lat he has b s as that s scrofulou ugh not a iment, tho His ra stooped. ad become frame h et him. I had m hen first affected w he had not that certainly
-
-5
 
 <!-- page 6 -->
 
@@ -115,8 +109,6 @@ Orendel’s Tomb. I was to speak for my master, who was otherwise engaged upon a
 
 With the Redemption behind me, I was entrusted with even more important, and vital missions. These were often given to me in person, and I became a frequent visitor to Marr’s quarters at the Halls of the Chancellery Court on Solomon. I even took up residence on Solomon myself, establishing the at this stage in my career, I had little insight into the philosophical leanings of my master—in fact, it was not even apparent to which of the Ordos he owed allegiance, let alone whether he harboured any particular factional leanings.
 
-6
-
 <!-- page 7 -->
 
 would instructions as to Orne’s base of operations, and then ended. Why had I been seconded to the service of another Inquisitor? Had I displeased my master? I had no way of knowing what plots and conspiracies might be in place, and what part I would play within them. In truth, as far as I have come since that time, I still perceive but a fraction of the forces at work with this damned sector.
@@ -131,8 +123,6 @@ I became aware that Master Orne appeared to distance himself from the factional 
 
 I served as Master Orne’s Interrogator for the best part of a decade. The majority of our missions were not overtly militant in nature, but the aforementioned activity of some hidden foe or rival became increasingly obvious. Despite the efforts of our unseen foe, we experienced many successes. Many of our missions appeared to be in pursuance of Orne’s personal agenda, yet plenty were of a nature many would consider the conventional business of the Inquisition. Through this decade of service, I noticed a dramatic physical decline in my master. Orne had appeared ancient when I had first met him, yet still possessed of a vigour that comes from the zeal of duty burning within. I do not know whether that internal flame spluttered or some malaise afflicted him, or perhaps he had simply held back the march of years for too long and could hold them back no longer. As Master Orne’s condition deteriorated, I was entrusted with more and more serious
 
-7
-
 <!-- page 8 -->
 
 with blasphemous energies. Even one such as I, not gifted of psychic talent, could perceive that the Stranger stood at the dead centre of a vortex of unprecedented power. I turned as my colleagues stepped out onto the platform beside me—those who were psykers dropped to their knees clutching their heads in agony, blood seeping from every orifice. I turned back towards the stranger, and as he bellowed sorcerous words in an unintelligible tongue, the arcane storm suddenly ceased. Time stood still. The Stranger and myself stood in the very eye of the storm, facing one another.
@@ -146,8 +136,6 @@ With that, the spell was broken. Time resumed. The winds burst into motion once 
 Whatever had been about to occur in the skies above Barsapine had been averted. I know not with any certainty whether it was the Strangers spell, or my killing of him, that had averted the event. Furthermore, it remains a mystery as to what may have been about to occur, but certainly, many would say that the Tyrant Star had been upon the verge of manifesting. Such a possibility still causes me to awaken at night, screaming, despite the many terrors I have witnessed in my lifetime. he Tricorn Palace T
 
 Soon after, in the midst of an execution
-
-8
 
 mission on Hesiod’s Wake, I received a highlevel summons. I was to make for Scintilla with all haste. I was to attend a hearing at the Tricorn Palace.
 
@@ -178,8 +166,6 @@ not I could e portent, ms, a dir warp stor iven with lla was r to Scinti ’s Wa
 ighter chant fre , the mer xperienced ad ever e ages I h warp voy oughest of ing the r tilla follow at Scin Arriving de us. I ma ive Tars above H in orbit oid yards of the v ed at one ssage dock taken pa ch I had on whi Ten y. thout dela shuttle wi rth on a ning a bi , requisitio e Sibellus to Hiv passage ements for te arrang immedia reer. y ca ime in m he first t alace for t icorn P f the Tr majesty o the dark ng before as standi ater, I w hours l
 
 d me ting behin ttle depar , the shu ding apron n the lan anding upo recall st icorn? I f the Tr I say o What can m Fro witness. uld openly order wo ide of our few outs in a sight to take my neck straining due haste, with un high red They rea e palace. ers of th -sided tow three, slab rose the the hive endour of baroque spl t of the the mids l about. al e buildings s with th ely at odd ure entir manufact ecture and eir archit sprawl, th ing hive e surround above th othing n hat surely pression t by the im as struck and I w e clouds, pierce th high as to rose so ee towers The thr augurs eil- and surv spy-lenses titude of of the mul by one eing noted without b all around leagues nspire for could tra d the an e towers, g the thre connectin y bridges o the man noted to sides. I upon their blisters outed from that spr er. must ent that I and knew of each, t the peak pylons a clustered
-
-9
 
 <!-- page 10 -->
 
@@ -213,13 +199,11 @@ At lengt h, I foun d myself b efore an im possibly ta ll door mad e of wrou ght 
 
 Little did I know that the world I had known as first an Acolyte, and then an
 
-10
-
 ## Pre-Generated
 
 <!-- page 11 -->
 
-11
+
 
 <!-- page 12 -->
 
@@ -236,8 +220,6 @@ dy. Nor do have done so alrea f readers see that I ough the more lucid o will no
 struggle and n. Through constant s far as one man ca he truth of things, a have come to know t Ultimately, I ich it so wounded by that wh has been seared and in return, my soul ed the divine, though strife I have touch we do in the rice, for that which e pay the ultimate p that in our service w eems an inevitability deeply craves. It s Ordos of the we of the Holy of Mankind. Yet, s us all in the name ty ultimately condemn name of Humani en at the cost ne, and we do it, ev it is that must be do rt. We know what ition are a breed apa Emperor’s Inquis of our own souls.
 
 keys and the hear the rattle of pproach even now. I id, for my accusers a price must soon be pa And for me, that destiny. I know now to confront my oor is opened. I go the lock, and the d . The key turns in jangle of chains even those who come ankind. None, not od-Emperor of M the service of the G e done has been in that all I hav e. born to each. ke that away from m for me, can ta
-
-12
 
 <!-- page 13 -->
 
@@ -257,8 +239,6 @@ DeatH cuLt assassin
 
 Former Career: Assassin Characteristics: +20 WS, +10 Strength, +10 Toughness, +20 Agility, +20 Perception, +10 Willpower +7 Wounds Starting Gear: Two best-Craftsmanship power swords, best- Craftsmanship synskin or common-Craftsmanship hardened bodyglove, injector with three doses of Slaught, Badge of Office, micro-bead Starting Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Chem-use (Int) +20, Climb (St) +20, Common Lore (Imperial Creed, Imperium, Underworld) (Int) +10, Concealment (Ag) +20, Contortionist (Ag) +20, Deceive (Fel), Disguise (Fel), Dodge (Ag) +20, Drive (Ground Vehicles, Hover) (Ag), Forbidden Lore (Cults) +10, Intimidate (S) +20, Scrutiny (Per) +10, Search (Per) +10, Secret Tongue (Acolyte), Security (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Slight of Hand (Ag), Swim (Ag), Tracking (Int) Starting Talents: Ambidextrous, Assassin Strike, Berserk Charge, Blademaster, Catfall, Crippling Strike, Dark Soul, Def lect Shot, Disarm, Dual Strike, Fearless, Furious Assault, Hard Target, Heightened Senses, Jaded, Leap Up, Light Sleeper, Lightning Attack, Lightning Ref lexes, Melee Weapon Training (Chain, Power, Primitive, Shock), Precise Blow, Quick Draw, Rapid Reaction, Sprint, Step Aside, Sure Strike, Swift Attack, Thrown Weapon Training (Primitive), Two-weapon Wielder (melee), Unremarkable
 
-13
-
 <!-- page 14 -->
 
 Desperado
@@ -268,8 +248,6 @@ Former Career: Scum Characteristics: +20 BS, +10 WS, +20 Toughness, +15 Agility,
 Hierophant
 
 Former Career: Cleric Characteristics: +20 WS, +10 BS, +10 Strength, +20 Toughness, +20 Willpower, +20 Fellowship, +6 Wounds Starting Gear: Best-Craftsmanship chainsword, flamer or hand flamer, carapace armour or Rosarius, Badge of Office, micro-bead Starting Skills: Awareness (Per) +10, Barter (Fel), Blather (Fel) +10, Carouse (T) +10, Charm (Fel) +20, Command (Fel) +10, Common Lore (Ecclesiarchy, Imperial Creed, Imperium) (Int) +10, Deceive (Fel) +10, Dodge (Ag) +10, Drive (Ground Vehicles) (Ag), Forbidden Lore (Cults, Heresy), Inquiry (Fel) +10, Intimidate (S) +10, Medicae (Int) +20, Scholastic Lore (Imperial Creed, Philosophy) (Int) +10, Scrutiny (Per) +10, Speak Language (Int) (High Gothic) Starting Talents: Air of Authority, Armour of Contempt, Basic Weapon Training (Flame plus any three), Battle Rage, Berserk Charge, Blademaster, Cleanse and Purify, Crippling Strike, Crushing Blow, Fearless, Flagellant, Frenzy, Furious Assault, Hatred (select any three), Heavy Weapon Training (Flame), Insanely Faithful, Into the Jaws of Hell, Iron Discipline, Jaded, Lightning Attack, Litany of Hate, Master Chirurgeon, Master Orator, Melee Weapon Training (Chain, Primitive, Power, Shock), Pistol Training (Flame plus any one), Swift Attack, True Grit, Unshakeable Faith
-
-14
 
 <!-- page 15 -->
 
@@ -287,8 +265,6 @@ Judge
 
 Former Career: Arbitrator Characteristics: +10 WS, +20 BS, +10 Strength, +20 Toughness, +5 Agility, +15 Perception, +10 Willpower, +20 Fellowship, +8 Wounds Starting Gear: Best-Craftsmanship combat shotgun with Executioner rounds, common-Craftsmanship bolt pistol, Common-Craftsmanship Arbites carapace armour, power maul, Badge of Office, Arbites Badge Starting Skills: Awareness (Per) +10, Charm (Fel) +20, Ciphers (Underworld) (Int) +20, Command (Fel) +20, Common Lore (Adeptus Arbites, Imperium, Underworld) (Int) +20, Deceive (Fel) +10, Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Ag) +20, Evaluate (Int), Forbidden Lore (Cults, Mutants) (Int) +10, Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (Fel) +20, Scholastic Lore (Judgement, Tactica Imperialis) +20, Scrutiny (Per) +20, Search (Per) +20, Shadowing (Ag) +20, Speak Language (High Gothic), Tech Use (Int), Tracking (Int) +10 Starting Talents: Air of Authority, Armour of Contempt, Basic Weapon Training (Any four), Crack Shot, Crushing Blow, Deadeye Shot, Die Hard, Disarm, Furious Assault, Hardy, Hip Shooting, Insanely Faithful, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Jaded, Master Orator, Melee Weapon Training (Chain, Primitive, Power, Shock), Mighty Shot, Nerves of Steel, Pistol Training (Any four), Quick Draw, Rapid Reload, Swift Attack, Takedown, True Grit, Unshakeable Faith
 
-15
-
 <!-- page 16 -->
 
 Magos
@@ -298,8 +274,6 @@ Former Career: Tech-Priest Characteristics: +10 WS, +10 BS, +10 Strength, +20 To
 priMaris psYker
 
 Former Career: Imperial Psyker Characteristics: +10 WS, +10 BS, +10 Strength, +10 Toughness, +10 Agility, +20 Willpower, +5 Wounds Starting Gear: Common-craftsmanship force weapon or best-Craftsmanship power weapon, common-Craftsmanship bolt pistol or hellpistol, best-Craftsmanship flak armour, psyfocus, Badge of Office, micro-bead. Starting Skills: Awareness (Per) +10, Chem-use (Int) +10, Ciphers (Any one) (Int) +10, Common Lore (Imperial Guard, Imperium) (Int) +20, Deceive (Fel), Dodge (Ag) +10, Evaluate (Int) +10, Forbidden Lore (Psykers, the Warp) +10, Inquiry (Fel), Invocation (WP) +20, Medicae (Int) +10, Navigation (Surface) (Int), Psyniscience (Per) +20, Scholastic Lore (Chymistry, Occult) +20, Scrutiny (Per) +10, Search (Per) Starting Talents: Blademaster, Corpus Conversion, Dark Soul, Discipline Focus (Any one), Disturbing Voice, Favoured by the Warp, Insanely Faithful, Jaded, Light Sleeper, Meditation, Melee Weapon Training (Chain, Primitive, Power, Shock), Mental Fortress, Minor Psychic Power (Any twelve), Paranoia, Power Well, Psy Rating 5, Pistol Training (Any four), Psychic Power (Any six), Resistance (Psychic Powers), Strong Minded, Swift Attack
-
-16
 
 #### kNoWLeDGe Is poWer
 
@@ -323,8 +297,6 @@ Former Career: Assassin Characteristics: +10 WS, +20 BS, +15 Strength, +15 Tough
 
 The Vindicare Assassin Ascended Career gains the Exotic Weapon Training Talent (Exitus pistol and Exitus rif le) for free at Rank 9.
 
-17
-
 <!-- page 18 -->
 
 ## Mind Cleansing
@@ -338,8 +310,6 @@ ndividual Inquisitors have different opinions on the process of mind cleansing; 
 Forbidden Lore
 
 In the course of serving the Inquisition, an acolyte often encounters many terrible facts, not the least of which is the certain knowledge that the Imperium is under constant threat from heresy, aliens, and daemonic influence. From the Ruinous Powers who lurk within the warp to the numberless hordes
-
-18
 
 of alien fleets on the fringes of the galaxy, there are some things man was simply not meant to understand. Whilst an Inquisitor may trust a chosen few with such knowledge, for many others, it ranges from distraction (at best) to outright panic on a planetary or system-wide scale. High rank, wealth, and authority is little protection from the sanity-twisting horrors the Inquisition keeps at bay, and even such heroes as Imperial Guard Generals and, in rare cases, Space Marines must have their memories expunged to remain a trustworthy servant of the Emperor.
 

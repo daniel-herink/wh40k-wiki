@@ -167,6 +167,7 @@ _Source: DH2 Core Rulebook, p. 173_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Attention Spanner
 
@@ -203,10 +204,6 @@ _Source: RT faithandcoin, p. 97_
 Vast groves of barkweed cover large areas of the Gates of Moment, and the Helwyr tribes use the distilled juice to help perfect their fighting prowess. Outside the Gates, warlords and princes pay ludicrous sums for even the smallest amount. Effects: The Heretic gains Lightning Reflexes, Rapid Reaction, Unnatural Agility (1) and Unnatural Willpower (1) for a number of rounds equal to his base Toughness Bonus. Side Effects: Barkweed Juice is not addictive, but imparts 1d5 temporary Toughness Damage after its effects pass.
 
 _Source: BC Tome of Excess, p. 42_
-
-### Table notes
-
-- †Gates of Moment only, Near Unique elsewhere (BC Tome of Excess, p. 42)
 
 ## Barrage
 
@@ -273,6 +270,10 @@ A variation of synth-skin, cast spray forms a tough rigid coating over broken li
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
+
 ## Clear
 
 | Source | Page | Cost | Availability |
@@ -318,6 +319,10 @@ _Source: RT The Soul Reaver, p. 117_
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
 
 ## Cursewine
 
@@ -365,6 +370,7 @@ _Source: DH2 Core Rulebook, p. 173_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Deadfall
 
@@ -494,6 +500,7 @@ _Source: DH2 Core Rulebook, p. 174_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
 ## Geist
@@ -517,6 +524,10 @@ _Source: RT hostileacquisitions, p. 67_
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
 
 ## Glimmer
 
@@ -553,6 +564,10 @@ _Source: BC Tome of Excess, p. 42_
 Commonly given to Penal Legionnaries, Halo creates a compliant state suitable for combat prisoner indoctrination. Users can be better readied and even made enthusiastic to meet their coming fate on the battlefield. Other heavily stressed troopers use it to forcibly induce a calmer frame of mind. A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by -10, effects lasts for 1d10 hours.
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
+
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
 
 ## Haze
 
@@ -638,6 +653,10 @@ A potent combination of neural accelerants and stimulants, Kick makes the user f
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
+
 ## Leatherwort
 
 | Source | Page | Cost | Availability |
@@ -690,6 +709,7 @@ _Source: DH2 Core Rulebook, p. 174_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Liquid Agony
 
@@ -801,6 +821,7 @@ _Source: DH2 Core Rulebook, p. 174_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
 ## Phetamote
@@ -839,6 +860,10 @@ A somewhat dangerous all-in-one injection covering almost anything that can be w
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
 
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
+
 ## Ration Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -866,6 +891,7 @@ _Source: DH2 Core Rulebook, p. 174_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Recaf
 
@@ -994,7 +1020,7 @@ _Source: RT The Soul Reaver, p. 119_
 
 ### Description
 
-Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose. 41 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose.
 
 _Source: BC Tome of Excess, p. 42_
 
@@ -1084,6 +1110,7 @@ _Source: DH2 Core Rulebook, p. 175_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
 ## Soul Echo
@@ -1146,6 +1173,7 @@ _Source: DH2 Core Rulebook, p. 175_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
 ## Spur
@@ -1188,6 +1216,7 @@ _Source: DH2 Core Rulebook, p. 175_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+- † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
 ## Sweep
@@ -1225,6 +1254,10 @@ _Source: BC Tome of Excess, p. 43_
 A thin foam sprayed over burned flesh wounds to staunch bleeding and promote new skin regeneration, synth-skin is commonly issued to troopers for their own battlefield dressings. An application of synth-skin, a Full Action, stops Blood Loss.
 
 _Source: DH1 The Inquisitor's Handbook, p. 185_
+
+### Table notes
+
+- † Cost indicates 1 dose for drugs. (DH1 The Inquisitor's Handbook, p. 185)
 
 ## Thosophist's Philtre
 

@@ -478,11 +478,15 @@
   {
    "table": 8,
    "row": 11,
-   "name": "Toxin Varies with Launcher used†",
+   "name": "Toxin",
    "kind": "weapon-ranged",
    "table_page": 118,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 118,
+   "heading": "TOXIN",
+   "text": "Deadly and fast acting, toxin grenades use lethal chemicals and viral agents which can permeate skin and even light protective gear. Anyone within 10 metres of a detonating Toxin grenade must succeed on a Difficult (–10) Toughness Test or suffer 2d10+4 damage (this damage also has the Toxic quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade can only be thrown.",
+   "chars": 430
   },
   {
    "table": 9,
@@ -1310,7 +1314,7 @@
   {
    "table": 20,
    "row": 1,
-   "name": "Flexsteel Heavy Power",
+   "name": "Flexsteel",
    "kind": "armour",
    "table_page": 131,
    "section": "Locations",
@@ -1319,11 +1323,24 @@
   {
    "table": 20,
    "row": 2,
-   "name": "Armour Thermal",
+   "name": "Heavy Power Armour",
    "kind": "armour",
    "table_page": 131,
    "section": "Locations",
    "match": null
+  },
+  {
+   "table": 20,
+   "row": 3,
+   "name": "Thermal",
+   "kind": "armour",
+   "table_page": 131,
+   "section": "Locations",
+   "match": "exact",
+   "page": 131,
+   "heading": "Thermal",
+   "text": "Protective Wear (commonly called Frost Armour) was originally developed for work in high-temperature environments such as on inner planets or in reactor heat exchangers. They offer no more protection than a light flak suit, but are specialised to negate the effects of extreme heat. With a combination of slick flame-resistant fabrics and thermally conductive weave, the suits wick away almost all of the intense heat the user might face, and are a favourite in close quarters fighting, where a warrior knows he may face flamers or similar defensive weapons. Frost Armour comes with a re-breather to protect against flame and smoke inhalation.",
+   "chars": 643
   },
   {
    "table": 21,

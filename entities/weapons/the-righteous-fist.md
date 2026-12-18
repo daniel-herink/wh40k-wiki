@@ -22,7 +22,3 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
-
-## Table notes
-
-- †The Righteous Fist is a power fsi t and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook. (DW firstfounding, p. 100)

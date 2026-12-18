@@ -41,8 +41,6 @@ Matt Bradbury, Igor Kieryluk, Karl Kopinski, Jorge Maese, Hector Ortíz, Michael
 
 Art Direction Zoë Robinson
 
-2
-
 ## Credits
 
 Production Manager Gabe Laulunen
@@ -80,8 +78,6 @@ Along with the other players, you form a Kill-team of Deathwatch Space Marines�
 #### Pre-generated Characters
 
 The following sample characters have been specifically designed for the Final Sanction preview adventure that begins on page 22 of this booklet. While four different characters are provided, Final Sanction can easily accomodate larger player groups by adding additional Deathwatch Tactical Marine characters.
-
-3
 
 <!-- page 4 -->
 
@@ -275,8 +271,6 @@ Agility measures a Battle-Brother’s quickness, reflexes, and poise.
 
 Intelligence describes a Battle-Brother’s acumen, reason, education, and general knowledge.
 
-8
-
 #### Perception (Per)
 
 Perception measures the acuteness of a Battle-Brother’s senses and determines how accurately he perceives his surroundings.
@@ -357,8 +351,6 @@ Type: Basic Governing Characteristic: Perception Search is used when a character
 
 Type: Advanced Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
 
-9
-
 <!-- page 10 -->
 
 ## Tests T
@@ -380,8 +372,6 @@ The most common type of Test a Battle-Brother performs during the game are Skill
 ## Characteristic Tests
 
 Sometimes a Battle-Brother wants to attempt something not covered by a Skill. In such cases, a Characteristic Test can be used instead of a Skill Test. The GM determines the most appropriate Characteristic for the Test, then the player makes a percentage roll. If the roll is equal to or less than the Characteristic, the Test succeeds. If the roll is greater than the Characteristic, the Test fails.
-
-10
 
 ## Test Difficulty
 
@@ -447,8 +437,6 @@ During each normal Round, every character gets a Turn to act. On his Turn, a cha
 
 Every Action is categorised into one of the following types.
 
-11
-
 <!-- page 12 -->
 
 Table 1–2: Combat Actions
@@ -482,8 +470,6 @@ A Free Action takes only a moment and requires no real effort by the character. 
 #### Action Subtypes
 
 Into addition to its type, every Action is also categorised into one or more subtypes. Action subtypes don’t do anything in of themselves, but they are used to clarify what a character is and is not allowed to do in a variety of special circumstances. For example, a character who is Immobilised cannot perform any Actions with the Movement subtype.
-
-12
 
 ## Using Actions
 
@@ -539,8 +525,6 @@ Type: Half Action Subtype: Miscellaneous The character draws a weapon or retriev
 
 Type: Half, Full, or Extended Action (Varies by Weapon) Subtype: Miscellaneous Declaring this action allows a character to reload a ranged weapon. The duration of Reload (Half Action, Full Action, etc.) is dictated by the weapon’s description.
 
-13
-
 <!-- page 14 -->
 
 #### Single Shot, Semi-Auto, and Full Auto Fire
@@ -562,8 +546,6 @@ Type: Full Action Subtype: Movement The character runs at full speed, covering a
 #### Use a Skill
 
 Type: Half, Full, or Extended Action (Varies by circumstance) Subtype: Miscellaneous The character uses a skill, which typically involves making a Skill Test.
-
-14
 
 #### Other Actions
 
@@ -637,8 +619,6 @@ As a consequence of fighting, characters take Damage. A combatant can take Damag
 
 The injury rules in this booklet have been simplified due to space restrictions. Deathwatch includes a full array of colourful critical damage effects, including permanent injuries such as limb loss.
 
-15
-
 <!-- page 16 -->
 
 ## Hordes T
@@ -660,8 +640,6 @@ A creature entry may have a trait listed that has (Horde) written next to it. Th
 #### Disciplined (Horde)
 
 The Horde is made up of hardened and well disciplined troops who do not break and flee even after having sustained terrible casualties. The Horde with this trait does not suffer the –10 penalty to Willpower tests to resist breaking if they are bellow 50% of their staring magnitude. Also they do not automatically fail their Willpower Test to break if they are below 25% of their starting Magnitude
-
-16
 
 #### Overwhelming (Horde)
 
@@ -693,8 +671,6 @@ A Horde can make both melee attacks against enemies in close proximity and range
 
 Any attack from a Horde that hits has the damage it causes increased by a number of d10s equal to the Horde’s magnitude divided by ten, with a maximum bonus of +2d10. This is in addition to the normal damage dealt by the weapon that the Horde is armed with. It also includes the Strength Bonus added to damage caused by melee weapons. The damage is reduced by the targets Toughness bonus and armour as normal. Thus, a magnitude 25 Horde of heretics armed with axes adds 2d10 to the normal damage that a heretic would do with its axe (1d10+5), and therefore causes 3d10+5 damage if they hit in combat. Likewise, the same Horde armed with autopistols causes 3d10+2 damage with its ranged attacks. This represents an enemy being mobbed and struck countless times or a stream of bullets hammering a single target.
 
-17
-
 <!-- page 18 -->
 
 ## Demeanours D
@@ -704,8 +680,6 @@ emeanours are specific traits associated with a Space Marine. Some Demeanours ar
 ## Using Demeanours
 
 Part of the fun of a roleplaying game involves selecting unique choices personal to one’s own character, and then gaining the benefits of that choice during the game. In this way, a Demeanour can be both a particular advantage for the Space Marine or portray a challenge he must overcome—and in enduring, grow stronger. The Chapter Demeanour represents the beliefs and traditions of your home Chapter. It may also represent particular quirks or mutations of their gene-seed. Your Chapter Demeanour is part of the bedrock of your character, and as such, the Chapter Demeanour does not change. Your Personal Demeanour represents a strongly-held set of values or facet of your personality. It may be an ideal you strive to live up to or a code of honour. However you choose to describe it, your Personal Demeanour is a powerful part of who you are and helps set you apart from the other Space Marines of your Chapter. During the course of the campaign, part of the GM’s role is to challenge your Personal Demeanour and test your values. Can you hold true to your beliefs in the face of utter evil or seductive temptation? It is natural that your character should grow and change over time, and that should be reflected in your Personal Demeanour. You may choose to change your Personal Demeanour at any time you feel it is appropriate...no one knows your character better than you! So, in short: Chapter Demeanour never changes. Personal Demeanour is intended to change with the character’s growth and development as a character during the campaign. Demeanours can be triggered by the player to gain a bonus in much the same manner as a Fate Point (see page 10). Unlike spending a Fate Point, however, triggering a Demeanour provides a bonus that can then be boosted by roleplaying.
-
-18
 
 #### Triggering a Demeanour
 
@@ -746,8 +720,6 @@ If common Imperial citizens picture power armour when they think of a Space Mari
 #### Astartes Bolt Pistol
 
 As destructive as its full-size counterpart, a bolt pistol’s primary drawbacks are its smaller clip and slower rate of fire. However, they are ideal for Devastator units needing to take down an enemy at close quarters and for Assault specialists needing a vehicle for the Deathwatch’s many special bolt types.
-
-19
 
 <!-- page 20 -->
 
@@ -803,8 +775,6 @@ Some weapons, such as swords and knives, are designed so that the weight of the 
 | Frag Grenade | SB x 3 | — | 2d10 | 0 | — | — | Blast (5) |
 | Krak Grenade | SB x 3 | — | 3d10+4 | 6 | — | — | — |
 
-20
-
 <!-- page 21 -->
 
 ## Blast (X)
@@ -829,8 +799,6 @@ A field of power wreathes weapons with this Quality, increasing their Damage and
 
 Astartes power armour is the high standard against which other forms of Imperial protection are measured. The commanding sight of the God-Emperor’s warriors in their iconic battle gear has routed more than one enemy force without firing a shot. Heavy ceramite plates form the basis for most suits, actuated by electrically motivated fibre bundles that replicate the movements of the wearer and enhance his strength. Not only are Adeptus Astartes patterns the pinnacle of power armour technology, but a Space Marine’s unique interface implants ensure that his armour responds with the speed and precision of his own body. Each Battle-Brother is responsible for the care of his own suit of power armour, the components of which may have served his Chapter for millennia before him. Astartes power armour contains many complex subsystems, and it is the synergy of advanced technology with Space Marine physiology that makes a Battle-Brother in power armour so deadly. This combination yields the following effects: Ceramite Plating: Provides AP 8 to all Locations. Enhanced Strength: Increase the Battle-Brother’s Strength by +20. The effect on SB is calculated after the Unnatural Strength multiplier. Auto-senses: The Space Marine gains +10 to Awareness Tests for Sight and Sound, and can see in total darkness. Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed and can maintain an adequate oxygen supply as long as the unit is powered. Bio-monitor and Injectors: If the internal cogitator detects a problem with the wearer’s bio-signs, it can administer pain suppressors, combat stimms, and anti-toxins. Vox Link: Serves as a standard vox and a channel for any more sophisticated data transmissions the suit or its wearer can access. The bio-monitor feed also transmits through this link, permitting a squad to view each others’ vitals. Magnetized Boot Soles: Can be activated to secure the Space Marine to a metallic surface (such as the hull of a spaceship). Nutrient Recycling: Filters in the armour capture and purify body waste, re-constituting it into a nutrient solution that is intravenously returned to the body. This can sustain a Battle-Brother for long periods of time, but not indefinitely. Poor Manual Dexterity: While protective, armoured gloves are not ideal for fine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed for Space Marines.
 
-21
-
 <!-- page 22 -->
 
 ## Final Sanction
@@ -840,8 +808,6 @@ Astartes power armour is the high standard against which other forms of Imperial
 –Elsharna, Astropath Ascendant in Lordsholm F
 
 inal Sanction is an introductory adventure designed to give both players and GMs a chance to experience the Deathwatch Roleplaying Game. The adventure places the players in the roles of members of a Deathwatch Killteam, hardened elite warriors of the famed Adeptus Astartes, and hurls them into the action against overwhelming odds and fearsome foes. It is their task to win glory for their Chapter, vanquish the foes of the Imperium and survive to complete their sacred duty to the Emperor. This adventure can also act as a starting point for GMs to run further adventures and missions in the war-torn worlds of the 41st millennium.
-
-22
 
 ## Getting Started
 
@@ -873,8 +839,6 @@ nest. The Battle-Brothers begin the adventure in the Portica District, but may t
 
 Once the players have sent their astropathic message (or failed to do so) they are ready to seek out the Broodlord and cleanse his nest. There are numerous ways in which they can find out the location of the nest, either through exploration or clues/information found in other districts. The nest is located in the Sollar and Sons Prometheum Works in the Fabrica District. Depending on their choice of attack, this may play out as either a bug hunt or a pitched battle—it is a dangerous environment to fight in and the Broodlord and Genestealers use it cleverly, performing hit and run attacks, climbing the walls and gantries, and using runoff tunnels too small for the Battle-Brothers. Most likely the Broodlord will try and weaken them, forcing them to use up most of their ammo on his lesser minions before attempting to lure them into the pressure tanks where it lairs and overwhelm them (it is up to the Battle-Brothers, of course, to avoid or survive this!).
 
-23
-
 <!-- page 24 -->
 
 Killing the Broodlord throws the rebels and other Genestealers into confusion temporarily, giving the PDF and the Battle-Brothers a chance to gain the upper hand. Though the battle is still not over, it may now be winnable. In the Broodlord’s lair, they also discover Kalistradi’s corpse, her notes, and the dark truth behind the infestation. The adventure ends with the Battle-Brothers contemplating the ramifications of this truth and looking up to see the descending shadow of the Tyranid hive fleet.
@@ -895,8 +859,6 @@ Even before the Broodlord’s uprising, Lordsholm was an old and decaying city b
 
 Missions provide a framework for the GM to create adventures for his players and capture the military nature at the heart of being a member of the Deathwatch. Missions are divided up into sections, known as Objectives, each one representing a portion of the overall adventure and contributing to its success. There are three kinds of Objectives: Primary Objectives: All of these Objectives must be completed for the Mission to be considered a success. Secondary Objectives: These Objectives are not as vital but materially contribute to the Mission’s success and increase the margin of victory. Tertiary Objectives (also known as Targets of Opportunity): These Objectives are not vital to the Missions success but offer a chance to earn extra glory or renown. Final Sanction is designed around the concept of a Mission to overcome a planetary uprising and uses Objectives to provide the players with a guide to the tasks they must complete to save Lordsholm and purge the Genestealer infestation. GMs should remember, however, that Objectives are a guide and a tool, and can be altered, replaced, or disregarded depending on the flow of the adventure and the development of the plot. They are a useful benchmark of success and a way in which the players, in the role of a Deathwatch Kill-team, can feel they have succeeded or failed in their duty. For the purposes of this introductory adventure, the rules for Missions have been reduced to focus mainly on Objectives, however the Deathwatch rulebook expands the concept extensively adding such things as Oaths (vows to the Emperor, Chapter, or Kill-team taken before embarking on a Mission), Themes (such as Assault, Recon, and Diplomacy), and Complications (such as Misdrops, Traitors, and Bad Intel). Missions, and the completion of Objectives, also play a part in earning a Battle-Brother Experience Points and Renown, which improve their abilities and standing with the Chapter.
 
-24
-
 <!-- page 25 -->
 
 Since the arrival of the Broodlord and its Genestealer infestation, things have only gotten worse. Now much of the city lies in ruins, and the rest has been transformed into a battleground. Bodies lie rotting in the streets while wildfires skip around the city unchecked, burning rebels and loyalists alike. Many buildings and roads have been hastily fortified and throughout the city barricades block off many areas or make passage extremely hazardous. Wherever the players travel in Lordsholm, they are sure to hear the snap of lasguns or the chatter of heavy stubbers echoing off the building around them. Adding to these woes are the city’s murky canals. Lordsholm is crisscrossed with hundreds of them, which divide the districts and turn whole city blocks into islands. Once a thriving part of the city’s infrastructure, they have now become corpse choked barriers over which rebels and loyalists trade shots or hurl grenades. They also present a unique challenge for the players as to move around the city they need to cross canals at numerous points—a task made harder by the fact the majority of the city’s bridges have been destroyed. The canals have also been used by the rebels to seal the city in from the outlying provinces by burning every bridge to the mainland. Through all this chaos and confusion it falls to the Battle- Brothers to explore the city and complete their Mission, during the course of which they will probably visit each of the four districts of Lordsholm at least once.
@@ -909,8 +871,6 @@ Located on the northern reaches of the city atop the cliffs overlooking the bay 
 
 Including the south eastern portion of the city and running along much of its seaward edge is the Portica District. A hub of roads, mag-rails, and docks the district is where goods from all over Avalos enter the city, either destined for the factories of the Fabrica or the spaceport and off-world markets. Its proximity to the sea means it is often cold and damp, shrouded in fog and reeking with the smell of brine. Since the uprising, it has become a bitter battleground between the rebels and the PDF for two reasons: control of the spaceport and control of the PDF base and its arsenal of weapons. So far, the PDF are holding out, having blown many of the bridges and turned mag-cars and warehouses into makeshift strong points—but only barely. Important locations within the Portica District include: •Avalos Spaceport: Small and crude by the standards of the rest of the sector, the spaceport is nonetheless the world’s only solid link to the greater Imperium. During the first hours of the uprising, rebels attacked the spaceport in the hopes of taking it intact. However, strong resistance by the PDF and the heroic actions of a few bold officers has held them off and seen much of it reduced to pitted launch platforms and blazing landers. What remains, however, is still worth fighting for, and it remains a bitterly contested area.
 
-25
-
 <!-- page 26 -->
 
 • Lordsholm PDF Base: The last true stronghold of Imperial rule on Avalos (not counting the manor) is the PDF base. Unfortunately with the bulk of the Lordsholm division drawn away to protect the manor, the remaining regiment is only barely managing to hold its walls as wave after wave of rebels launch increasingly more suicidal attacks from the neighbouring districts. However the uprising plays out, the fall of this base may well be a blow the PDF could not recover from. • Imperial Stores: Due to the district’s location and its infrastructure, a great deal of off-world supplies and equipment are stored here. These include the huge underground Imperial stores, sealed by the PDF at the start of the rebellion and then cut off as the tide of battle shifted. The supplies and ammunition within these stores could aid the PDFs efforts greatly, if only they could be reached. Should the rebels manage to enter the stores instead, the PDF will surely pay a high price in blood.
@@ -918,8 +878,6 @@ Including the south eastern portion of the city and running along much of its se
 #### Calistria District
 
 Filling out the bulk of the western reaches of the city and spilling out across the canals and onto the mainland is the Calistria District. A squalled mass of rotting buildings, crumbling roads, and broken walls, it is an overcrowded hive of humanity. In the wake of the uprising, its countless twisting alleyways and decaying townhouses have become the centre of the rebel efforts to take control of the city. It has become a place where even crossing the street can be fatal as snipers, stubber nests, and booby traps (belonging to both sides) maim, murder, and kill anything in their sights. If the PDF is to have any chance of retaking the city it must include seizing control of this district. Important locations within the Calistria District include: • Rag Markets: The string of large open squares in the centre of the district is known by the citizen of Lordsholm as the Rag Markets. Not so long ago, this was where people would come to buy, sell, and barter for all manner of goods and services. Since the uprising however the squares have become warzones, crisscrossed with barricades and trenches. Sometimes a square changes hands several times in a single hour as both rebels and PDF launch endless successions of counterassaults. • Blind Saint: Not all of the district is in the hands of the rebels, and here and there pockets of resistance hold out. One such place is the Blind Saint, a tavern frequented by enforcers and PDF. When the uprising swept over the district, the customers quickly barricaded themselves in and fought off all attempts to wipe them out. Even now, key PDF officers and skilled enforcers are holed up awaiting support, however slim the chances of it turning up might be.
-
-26
 
 • Pit of Filth: On the western most edge of the district is the slums, the domain of the poor and wretched of Lordsholm. Known to the PDF colloquially as the Pit of Filth, it is here that the rebellion first took hold. The PDF believe the rebel leaders are commanding and controlling the uprising from the Pit, though as yet no one has survived long enough to reach it and find out for sure.
 
@@ -951,8 +909,6 @@ Broodlord and his minions, and when her path finally led her to Lordsholm the an
 
 The sole survivor of Kalistradi’s retinue, Syndalla is a skilled Throne Agent and Assassin of the Callidus Temple. When the uprising began, the rebels assassinated most of the PDF officers, leaving the guardsmen in chaos. Before she left for the nest Kalistradi told Syndalla to use her polymorphine to assume the guise of a PDF officer and hold the regiment together until she could return. That was five days ago. Since then, she has been holding on, hoping help will arrive or Kalistradi will return. She is a fanatically devoted servant of the Emperor and the Inquisition and is willing to die to complete her mistress’s mission on Avalos. Syndalla is the Battle-Brothers’ contact on Avalos (in lieu of Kalistradi) and the closest thing they have to a real ally. The GM should use Syndalla (as a near equal of the Battle- Brothers) to help guide them, provide information on the situation, and point them in the right direction if they are unsure how to proceed. She is, however, in no way in charge of the Kill-team, just as they have no authority to command her. She always allows them to make their own choices on how to handle things. No Profile is provided for Syndalla as she does not directly aid the Battle-Brothers in their combats. The GM can assume however that anything short of the Broodlord or multiple Genestealers presents her with no significant threat. Note: In addition to her role in providing local intelligence and representing the PDF (in the guise of Captain Ascote) Syndalla may also help the Battle-Brothers in infiltration or impersonation if they come up with a good plan. This could include such things as impersonating a key rebel leader or even the Lord-Governor, or infiltrating ahead of the Killteam to provide them with information. However, she is not reckless, and only agrees to help in this way if the Battle- Brothers have sound tactical reasoning behind their actions.
 
-27
-
 <!-- page 28 -->
 
 #### Elsharna, Astropath Ascendant
@@ -966,8 +922,6 @@ Elsharna is Avalos’ Astropath Ascendant and the Battle- Brothers’ only means
 “It’s only a small civil disturbance, just some malcontents rousing the poor or some such. I’m sure it will be over soon...”
 
 Perian Thorsholt is the ruler and planetary governor of Avalos, and while not an evil man or even a particularly incompetent one, he is woefully ill-equipped to deal with the current situation unfolding on his world. When the uprising took hold, he feared (quite rightly) that he would become a target, and so he called the majority of his personal guard and the PDF to the defence of his manor. Cut off from the outside, he has fortified himself and hopes for things to turn out for the best. No Profile is provided for Thorsholt as he is a noncombatant. Note: Thorsholt can either be a potent ally or an irritating enemy depending on how the players choose to handle him. He wields impressive power and is still the rightful planetary governor of Avalos, appointed by the mandate of the nobles and the sufferance of the Administratum. He is, however, stricken with indecision and is jumping at shadows. If the players treat him roughly, he is liable to either flee the manor or be reduced to a quivering wreck and be no use to them at all. However, if they offer him even a spark of respect (pandering to his natural ego) he makes efforts to meet their demands. Thorsholt knows he has no dominion over the Battle-Brothers (and would not want any), but he also considers himself at least their close peer (as ridiculous as this may seem to a member of the Adeptus Astartes).
-
-28
 
 #### Lordsholm Irregulars, PDF Troopers
 
@@ -1041,8 +995,6 @@ The Broodlord is an ancient and powerful Genestealer and master of the Tyranid i
 
 Movement: 6/12/24/36 Wounds: 80 Skills: Awareness (Per), Climb (S), Swim (S). Traits: Unnatural Strength (×2), Unnatural Toughness (×2). Armour: Reinforced Chitin (All 8). Weapons: Rending Claws (2d10+12; Pen 5, Special). Special Rules Stealth: As masters of stalking their prey, Broodlords are hard to spot even in open terrain. If a Broodlord moves at half speed and does not attack, nearby beings must pass a Challenging (+0) Awareness Test to detect its presence. Rending Claws: The claws of a Broodlord are razor sharp and a well placed blow can cut right through even the toughest armours. When rolling to attack with this weapon, if the attack roll results in two or more Degrees of Success, double its Penetration. Lord of the Brood: The Broodlord is father and master of the Genestealer infestation and more powerful than a normal example of his species. The Broodlord may attack three times in a single round with a Full Action. These attacks may be made against separate targets.
 
-29
-
 <!-- page 30 -->
 
 ## Part 1: Baptism by Fire
@@ -1058,8 +1010,6 @@ his first part of the adventure sees the players crashing down upon Avalos into 
 The adventure starts with the Battle-Brothers having just landed on Avalos via an emergency drop from their crippled vessel. However, before the action kicks off, the GM should get the players up to speed and brief them on the events that have led to their arrival on the world of Avalos. This is an important step, as unlike most Imperial troops, Battle-Brothers are typically well-informed and prepared before making a drop, having been briefed by their commanders on the nature of their enemy and the intricacies of their assigned mission. Over six months ago, Inquisitor Kalistradi arrived on Avalos chasing rumours of Genestealer infestation and several reported sightings of a Space Hulk on the edge of the system. After months of secret investigation, she discovered that Genestealers had indeed taken residence on Avalos, concentrated in the world’s primary city—Lordsholm. Without the means to purge the infestation herself, and fearing the local authorities had already been compromised, she sent a coded astropathic communication to Watch Fortress Erioch issuing a formal request for aid from the Deathwatch in exterminating a Genestealer infestation on the world of Avalos. After reviewing the evidence and assessing the threat of a Tyranid presence in the Avalos system, the Watch Captain considered the danger serious enough to dispatch a Kill-team. Once the players are ready and are clear on the nature of their mission, then the GM can read or paraphrase the following:
 
 Your journey to the Avalos system aboard the Imperial Sword Class Frigate Valiant was swift. During the voyage, you remained mostly apart from the rest of the crew, who in turn kept their distance, overawed to have not one, but several members of the legendary Adeptus Astartes aboard their ship. Your only real contact was with its commander, Captain Galrite Haltreme, as he gave you updates on the vessel’s progress and assurances that you would reach Avalos as quickly as his crew could manage.
-
-30
 
 Two hours ago, your vessel entered the Avalos system and began its journey toward the primary bio-sphere. A scan of the system revealed only dust and silence. 47 minutes ago, your vessel came within vox range of Avalos and the captain attempted to raise local Imperial authorities, only to met with static and white noise. 18 minutes ago, the Valiant entered orbit above Avalos. Almost immediately a swarm of Tyranid kraken emerged from behind the world’s primary moon, descending on the frigate and taking its crew by surprise. Even as the Valiant burned under a barrage of bio-plasma and pyro-spores, your Kill-team managed to reach a drop pod and prep for launch. In a final act of duty, Captain Haltreme opened the hanger doors and fired your pod down toward the planet below. Moments later, the frigate’s hull buckled and broke under the jaws of the kraken. 6 minutes ago, your pod screamed down though Avalos’ atmosphere, leaving a trail of fire across the sky while inside you endured the brutal gravity as only your enhanced bodies are capable of. Still kilometres above the surface of the world your pod’s rudimentary guidance locked on to an Astartes transponder and in a brief burst of retro rockets changed direction to follow its pulsing signal. Scant seconds later you made planetfall, and with a deafening crack of thunder your pod slammed into the ground throwing dust and debris high into the air. Almost immediately your harness released and the pod’s doors were flung open. Emerging from your pod, you appear to have landed through the roof of an Imperial chapel, crashing down in the midst of pews, tiles, and statues. Through the hole made by your drop pod, your can see that it is a dark rainy night, water pouring down onto your armoured forms. Through shattered doors, you can see Lordsholm, an ancient and crumbling city, soaked in rain and ablaze with uncontrolled fires, stretching off in all directions. Nearby, the crack of weapons fire and thump of explosions announces a battle in progress.
 
@@ -1085,8 +1035,6 @@ Winning this battle comes down to keeping the rebels at bay and completing a num
 
 The focus of this battle should be on the actions of the players and how they can turn the tide against the rebels. The GM doesn’t need to keep track of exactly how many PDF or rebels are slaughtered, or concern himself with making attacks for them unless they directly affect the Battle-Brothers. Instead, the battle should shift around the players, depending on their completion (or failure) of the Turning Points. At any given moment, scores of men on both sides are firing, charging, or dying amidst the hail of gunfire and the relentless hacking of melee weapons. It may also happen that the Battle-Brothers fail to win any of the Turning Points. This is not a problem. The GM should still end the battle when he feels the players have had enough and have the rebels retreat. Of course, if they do particularly badly, he should make sure to describe the pitiful handful of guardsmen remaining alive and the mounds of loyal dead.
 
-31
-
 <!-- page 32 -->
 
 ## The Dust Settles
@@ -1096,8 +1044,6 @@ Once the rebels have been repelled and the chapel secured the Battle-Brothers ha
 Captain Ascote leads you back into the chapel, still dominated by the wreckage of your drop pod. Once inside and out of sight of the men still holding the walls, a ripple seems to run down the captain’s body and his form distorts and shimmers taking on a new shape. Before you stands a lithe female, clearly a member of the Callidus Assassin Temple—shape shifting killers and favoured tools of the Inquisition. Inclining her head to you she greets your Kill-team: ‘My lords, blessed be the Emperor you are not too late, it seems my mistress’s faith in the Deathwatch was well placed. Would that she were here to greet you herself, but I fear the xenos have her somewhere in the city, and for several days I have worn the guise of the PDF commander simply to hold these men together so that there might be a place for you to land. My name is Syndalla, at least that is what Kalistradi called me, other than this I will not waste words with pleasantries or formalities, for this city is about to fall. The Genestealers have infected much of the population and those that remain are badly demoralized and exist only within a few isolated parts of the city like this one. Added to this, I expect the vanguard of the Tyranid fleet to arrive within a matter of days. Our only hope is to send a message through the world’s astropath before the shadow falls using your Chapter cyphers and request reinforcements. This on its own, however, is not enough. Even with aid on the way, I think Lordsholm will fall before dawn. The only way to stop this is to find the Broodlord which spawned this infestation and kill it. I will give you what help I can but I also need to keep the PDF from completely collapsing. I have prepared some details to aid you in your task and will offer what knowledge I have.’
 
 At this point Syndalla outlines the Mission Objectives (see sidebar) and answers any questions the Battle-Brothers have about the city. The most likely questions are ‘how do we find the astropath?’ and ‘where is the Broodlord?’ She can tell them where to find the astropath (in the House of Echoes near the Manor), but she does not know where the Broodlord can be found (only that he no doubt resides in a district firmly in the hands of the rebels). With their Mission established and the night wearing on, the Battle-Brothers should now be ready to strike out into the city and complete some of their Objectives.
-
-32
 
 ## Part 2: Lordsholm Burns
 
@@ -1139,8 +1085,6 @@ Not far from the chapel where they landed is the city’s PDF base where more PD
 
 • Kill the Roaming Genestealers: For every Roaming Genestealer the Kill-team find and exterminate, they lessen the Broodlord’s hold on the city and reduce the final size of his nest when they track it down. These targets are noted in the text as a Roaming Genestealer. • Kill the Rebel Leaders: There are a number of key rebel leaders leading and directing the uprising. Finding and killing them weakens the rebels’ efforts. These targets when they appear are noted in the text as a Rebel Target, and like the Turning Points, they have an overall effect on the players’ rewards. • Gather PDF Support: Throughout the city there are a number of PDF regiments and companies holding out waiting for orders. If the players break through to them and give them orders they can offer support. These PDF units are noted in the text as PDF Support Units and can be used later in the adventure to counter Rebel Hordes and make the Kill-team’s tasks easier.
 
-33
-
 <!-- page 34 -->
 
 although not which one. The GM can allow the players to come up with whatever means they think necessary to weed out the traitor, although he is adept at hiding (they may even need to call on Syndalla for aid). Killing all the PDF officers also works. Breaking the siege gives the Kill-team a single PDF Support Unit. If they deal with the traitor, then they have complete control over the base and gain an additional two PDF Support Units.
@@ -1156,8 +1100,6 @@ Seat of the Lord-Governor and residence of Lordsholm’s rich, the Magistria dis
 #### GM Guidance: Using Objectives
 
 So the players now have a list of Objectives and a big open city. This can be daunting for both the players and the GM, and they might be wondering where to start. Given Syndalla’s guidance, they will probably go straight for the Primary Objectives, fighting their way to the astropath, sending the message, and then beginning the hunt for the Broodlord. This is fine; especially as completing the Primary Objectives ultimately determines the success of their Mission. However, it is possible in the rush to complete these Objectives that other encounters and locations get overlooked. This is where the GM can try and tempt the Kill-team with Secondary and Tertiary Objectives, reminding the players (perhaps through Syndalla) of the benefits they offer—such as PDF Support and Turning Points—that can aid them in their final confrontation. Completing Secondary and Tertiary Objectives also means more Experience Points and Renown at the end of the adventure.
-
-34
 
 #### GM Guidance: Keeping Battles Interesting
 
@@ -1193,8 +1135,6 @@ The Rag Markets are the rebels’ first line of defence in the district and thei
 
 Whenever the Battle-Brothers complete an encounter which awards them PDF Support Units (as noted in the text) they should make a note of how many PDF Support Units they have available. These units can then be ‘spent’ at any point later in the adventure by sending a vox message to Syndalla and calling in reinforcements. For each PDF Support Unit the players deploy in this way they may negate a single rebel Horde (of any Magnitude), effectively tying it down or destroying it with their PDF allies (at the GM’s discretion, this may count as a Turning Point, and if led by a Rebel General, the players may also get the Rebel Target). Once a unit has been used however its strength is spent, and it can no longer be called upon by the players.
 
-35
-
 <!-- page 36 -->
 
 #### Blind Saint
@@ -1204,8 +1144,6 @@ Not far from the Rag Markets is an ancient stone tavern known as the Blind Saint
 #### Pit of Filth
 
 Deep within the depths of Lordsholm’s slums is the rebel HQ. Heavily defended by three Magnitude 40 Hordes and a dozen Rebel Leaders, it is also well hidden. To find it they need to find a way to track the rebel vox signals, shadow a rebel patrol, or interrogate a Rebel Leader (a difficult task given their fanatical hatred for the Imperium and the mental
-
-36
 
 domination of the Broodlord). Inside the HQ, the Battle- Brothers find three Rebel Generals organising and directing attacks. If they secure the place (i.e., kill everyone) they discover extensive plans of the city and rebel troop positions as well as intelligence indicating the location of the Broodlord’s nest in the Sollar and Sons Promethium Works. Each of the Generals counts as a Rebel Target.
 
@@ -1239,8 +1177,6 @@ An ancient crumbling stone building the promethium works is nestled amongst a ro
 
 sewers if they want a more stealthy option. Once inside, they find the place deserted, without bodies, blood or other signs of battle. All is eerily quiet. In fact, the factory is full of Genestealers as well as a few maddened and emaciated rebels doing their bidding. Any Roaming Genestealers the players have not killed are present here—the GM should subtract the number the players have killed from 20 to find how many remain (the GM may wish to set the maximum number of Genestealers in this encounter to one per Battle-Brother entering the fight—otherwise, this final battle may be overwhelming for the Deathwatch). Once it knows the Kill-team is in the promethium works, the Broodlord’s plan is fairly straight forward. It first wants to weaken the Battle-Brothers, split them up and inflict wounds. Then it wants to lure them into the pressure tanks and finish them personally in the close confines of the pipes where both it and its children have the advantage. Initially, the Genestealers try hit and run attacks against the Battle-Brothers hoping to weaken them and get them to use up their ammo. This entails attacking from gantries overhead, drains below, or the multitude of shadows, fighting in close combat for a round and then disengaging. There are many places in the promethium works where the Genestealers can go which the players cannot because of their size, which (added to the Genestealers’ speed) should make it very hard for the Kill-team to chase them down. If the Space Marines have managed to sneak in undetected, or so swiftly as to take the nest by surprise, the defence is a little less well organised. Initially, only a third of the remaining Genestealers are present and the others take 10 minutes to arrive from other parts of the district (possibly allowing the players to find the entrance to the nest before they return). Once the Kill-team completes a sweep of the factory, it discovers what appears to be the entrance to the nest, a large section of pipe torn open leading into the ground (toward the refineries) splattered with blood and ichor. This is the only way to the nest, as finding and reaching it from the outside is practically impossible. The Kill-team may try, but the GM should make it clear that the pipes stretch for blocks in all directions and they all look the same. Inside, however, there should be a trail to follow. Once inside the pipes, the Kill-team can only advance single file (Genestealers are more agile and can move down them two abreast). The pipes are pitch black and a maze. However the Battle-Brothers’ superior senses should be able to lead them in the right direction (this is a matter of time but the GM may allow the players to make Challenging (+0) Awareness Tests to speed it up). The Genestealers are very familiar with the pipes and try to split up the players using valves to block off the pipe. The GM can have this happen a few times as long as there are Genestealers alive. As the players pass a junction, a rebel in the factory closes a valve, cutting off either the front most or rear most PC. The Genestealers then attack the lone Battle-Brother until the others can force the gate (taking 3 Rounds, or a Challenging (+0) Strength Test, whichever comes first). Making it more difficult to detect the Genestealers is the fact that the pipelines run outside the factory for much of their length and are being pelted with rain creating a deafening drumming (–30 on all Awareness Tests involving hearing).
 
-37
-
 <!-- page 38 -->
 
 #### Rewards
@@ -1254,8 +1190,6 @@ The GM should give the players the following rewards depending on how they have 
 #### The Broodlord’s Lair
 
 The nest is located in a series of pressure tanks, high above the factory. It is a vile place filled with bodies and coated with ichor. It is about 20 metres across and 20 again high with at least a dozen smaller pipes leading in, each with a valve gate. The Broodlord lurks in the shadows near the roof waiting for the Kill-team. Once they are inside its nest, it descends and attacks along with any other Genestealers remaining alive (the GM may wish to set the maximum number of Genestealers in this encounter to one per Battle-Brother entering the fight—otherwise, this final battle may be overwhelming for the Deathwatch). The Broodlord is a cunning and powerful foe and should require the coordinated efforts of the players to defeat. It uses the pipes and its excellent climbing ability to strike and then retreat to disappear into a pipe to strike again from a different location. It also uses its Genestealers to try and gang up on a Battle-Brother and surround them. Initially it targets any Battle-Brothers with heavy weapons or melee weapons; however it may shift its attacks if any of the PCs seem particularly deadly (i.e., they manage to kill one or more Genestealers). The Broodlord knows it fights for its brood and so fights to the death. If the Kill-team retreats, then it pursues them relentlessly to the edge of the district.
-
-38
 
 ## Conclusion
 

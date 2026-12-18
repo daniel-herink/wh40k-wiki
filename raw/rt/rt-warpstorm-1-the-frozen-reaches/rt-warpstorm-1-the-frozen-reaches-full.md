@@ -73,8 +73,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Game Workshop Limited 2010. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, The Frozen Reaches, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2010, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-58994-796-2 Product Code: RT06 Print ID: 877OCT10
 
 Printed in China
@@ -101,8 +99,6 @@ Meeting the Eldar ..............................................................
 
 The Orks ............................................................................... 60 Defenders of Damaris .......................................................... 61 Named Characters ................................................................ 63 Vehicles .................................................................................. 66 Starships ................................................................................ 67 Player Handouts and Aids .................................................. 70
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -125,17 +121,11 @@ THE FROZEN REACHES is an epic adventure intended to be run over several game ses
 
 THE FROZEN REACHES can also be run as a stand–alone adventure. It also allows for different styles of play. The adventure can be run as a loose story, where the Explorers to go where they please within the framework of the story. Alternatively, it can be run in a more strict, linear format—suitable for newer Game Masters and less–experienced players. How the GM chooses to run the adventure is up to him. Like many other published adventures, it’s impossible to cover every aspect and eventuality that may arise. That’s where the Game Master (GM) comes in. The GM should thoroughly read through the adventure—making notes along the way that will help customise the material to the individual group. The second step is to get a feel for the major NPCs that the Explorers will interact with. It may help to make notes on their individual mannerisms and personalities. Because parts of this adventure have no set outcome (i.e. Act I), it demands more from the GM than simply stringing combat encounters together. The players have a great deal of freedom of action, and there are countless paths that can’t be anticipated. This means that the GM needs to think on his feet, and add in extra characters and information as needed to keep the adventure moving along smoothly. The GM will also need to have a clear idea of what the NPCs are doing, along with their backgrounds and motivations. As with all adventures, the more the GM puts into it, the more he and the players get out of it. By ensuring that the adventure has been thoroughly read and notes are made, as well as having a clear idea of the events and how they are going to turn out based on the anticipated actions of the players, the GM makes his job much easier.
 
-4
-
 <!-- page 6 -->
 
 ### DAMARIS • THE CAPITAL CITY • THE BULWARK • THE BURNING ONES • THE FROZEN REACHES
 
-5
-
 <!-- page 7 -->
-
-6
 
 The Forsellis System
 
@@ -157,8 +147,6 @@ ear the Coreward end of the God-Emperor’s Scourge, bathed in the faint, flicke
 
 rarity among the howling desolation of the void, Damaris is a world based on great aspirations and driving ambition. A medium-sized planet of rolling hills, low mountain ranges, and small but incredibly deep seas, Damaris is blessed with numerous valuable resources. Although a colder world with oversized icecaps, the equator has a short but usable growing season when the snow melts and ice retreats, and vast stretches of the equatorial regions are given over to agriculture and the production of foodstuffs. The seas are full of edible creatures that are highly in demand throughout the Expanse as well as the Calixis sector, and many valuable ores and precious gems are ensconced in the world’s ancient, wind-worn mountains. The planet boasts a remarkably modern infrastructure for such a relative backwater, with power and running water more common than not and a generally efficient transit system of roads, ornithopter ports, and maglevs connecting the capital city with the numerous outlying communities, manses, agricombines, and commercial and industrial complexes. Agri-combines concerned with growing food and cultivating livestock dominate commerce and industry on Damaris. However, while many Damarans till the land, the planet also boasts a strong mining industry that produces millions of tons of raw and refined ores for export to other systems. There is also a small but respected ship-building industry centred at the Bulwark, Damaris’ orbital defence station. While Damaran shipwrights lack the skills and technology to produce warp capable ships, their small craft and inter-system ships are sturdy and well-made, adhering to ancient and respected designs. There is also trade between Damaris and nearby worlds, facilitated by Rogue
 
-7
-
 <!-- page 9 -->
 
 Traders. Damaris exports ores, foodstuffs, livestock, and ship components in exchange for luxuries, vehicles, and durable goods from throughout The Cauldron, and levies heavy tariffs on any imported agricultural products. Damarans are a hardy people, still blessed with the fortitude and strength of will so typical of colonists. They are generally friendly and hard working people devoted to their world and the word of the God-Emperor. Thanks to generally pure genetic stock and a minimum of both natural and warp radiation at large in the system, the Damarans are remarkably free from mutation or warp corruption, and psykers or other abhumans are quite rare among their number. The majority of the population is involved in agriculture or a number of skilled trades such as astrography or ship building. They count among their number few artists, remembrancers or scholars, but those who do posses these talents are widely regarded with respect and admiration. The Damarans are also typically a devout people, who follow an orthodox interpretation of the Imperial Creed that meets with the Ecclesiarchy’s approval. The Ecclesiarchy has sent priests and confessors amongst the people for centuries, and now is rewarded with a planetary population who is generally pious and faithful to the God-Emperor of Mankind. The government of Damaris is an entrenched plutocracy, led by a number of powerful and wealthy families tied with the influential agri-combines and industrial concerns. As is typical in Imperial society, there is no social mobility within Damaris’ society, and it is heavily stratified along class lines. The head of government is a hereditary position currently held by the diminishing Kapak family, whose ancestors have led the planet with greater or lesser skill for centuries now. While never officially an Imperial colony, Damaris is run as if it were. The government pays regular tithes to the Administratum, provides an appropriate number of men for the Imperial Guard every annum, and even maintains an important shrine to St. Drusus in the capital city. In exchange, they receive the protection of the Imperium by way of an Imperial Navy garrison and the planet enjoys all the privileges that an actual official colony would.
@@ -170,8 +158,6 @@ The capital and only sizable city (referred to as Damaris City or simply the cap
 #### THE GUBERNATORIAL PALACE
 
 A towering, majestic edifice of delicate gilded arches and imposing red marble towers, the gubernatorial palace is the seat of Damaris’ government. Decorated in a style charitably described as “aggressively Imperial,”, the palace simply drips with aquilas, skulls, stained glass displaying the glory of the God-
-
-8
 
 Emperor and His saints, and all manner of accoutrement designed to impress upon the visitor that they are, in fact, in the presence of Imperial power. While some may say that the original designers were trying too hard in an effort to prove their legitimacy, most see it as a home worthy of an Imperially-sanctioned government. It is here among the glowering statues and constant reminders of servitude to the God-Emperor that the day-to-day business of running a bustling Imperial colony takes place. Members of the plutocracy gather here among flunkies, sycophants, and those looking for favours or hand-outs from the decadent government leaders. There are numerous ballrooms, meeting areas and offices, all centred around a massive amphitheatre that acts as a sort of parliamentary chamber where lengthy debates of important issues drag on for countless hours. The palace is also the home of the wheedling Governor Kapak, the spineless dilettante who is the head of government and the voice of the Administratum of Damaris, at least in theory. The governor lives here in decadent luxury, rarely concerning himself with the business of governing. Instead he’s content to delegate his responsibilities to his ministers and see to his numerous illicit pursuits.
 
@@ -189,7 +175,7 @@ On the far side of the city from the Starport is the Highland Levy Fields, the t
 
 <!-- page 10 -->
 
-9
+
 
 <!-- page 11 -->
 
@@ -206,8 +192,6 @@ Damaris boasts a small but well trained and equipped homedefence force. There ar
 #### DAMARIS HIGHLAND LEVY
 
 Commanded by General Remi Dante, the Levy is responsible for the protection of the planet itself. With tens of thousands of men under arms and equipped with Imperial Guard surplus, the Levy is a respectably modern fighting force comprised of both conscripts and professional volunteers. Headquartered just within Damaris City at the Levy Fields, the Levy strongly resembles the Imperial Guard after which it is structured. Possessing good communications infrastructure and a very competent logistics chain, the Levy can establish a forward operating base anywhere on the planet within two local days. This allows them to stay close to the capital city and still retain the ability to respond quickly to any emergency. Geared mainly toward open warfare, the Levy is, at its heart, an infantry force. The backbone of the ground forces are the 1st and 2nd Highland Levy Regiments. A rough and ready group of straight-leg and mechanised infantry, the regiment has an officer corps made of volunteers, mainly from the houses of Damaris nobility, with enlisted conscripts and non-commissioned officers from the poorer sections of the capital city and the surrounding
-
-10
 
 villages. The average conscript soldier is equipped with a lasgun and flak armour, along with the typical kit of gear and supplies needed by a soldier in the field. The Levy has a strong tradition of squad sergeants directing many of the Levy’s day-to-day operations. Officers equip themselves, typically with the finest quality firearms and heirloom suits of carapace armour adorned with both their family colours and those of their respective units. While they are well trained and kept at a high state of readiness, the Levy is still very green. Throughout the centuries of their existence, they have fought precious few battles, have never faced an off-world threat serious enough to require a mass mobilisation of troops, and the current Levy is unbloodied and untested. Adding heavy armour support to the bloody infantry of the Levy are the Sphinx Heavy Guard’s armoured forces. Bringing some dignity to the otherwise ugly brawl of infantry combat, the Heavy Guard operates the numerous Leman Russ tanks, fighting vehicles, and artillery pieces (organized into a separate unit, the Highland Wardens). Equipped largely like their brothers in the infantry, the Armoured forces prefer lascarbines and autopistols to the bulky lasguns and heavy stubbers of the 1st and 2nd. The men and women of the Heavy Guard tend to be flashy and arrogant and see themselves as elite warriors, certainly better than simple soldiers. A friendly—and occasionally unfriendly—rivalry exists between the two forces which leads to constant attempts to outdo one another as well as the occasional brawl or duel. The rest of the Levy is made up of various auxiliary support groups and transport elements. Damaris’ Levy is also supported by a small air force, mostly Valkyrie Assault Carriers and Vulture gunships for transport, air support, and airborne assaults.
 
@@ -231,8 +215,6 @@ Imperial Navy, as well as the dismissive attitude of a Lord- Captain dealing wit
 
 Nestled in the bosom of a hollowed-out moon in orbit above Damaris, the Bulwark is the centre of Damaris’ Orbital Defence Forces. Mined for centuries by the Damaran colonists, the ore deposits were eventually depleted and the planetary government was left with a seemingly useless hollow shell in an unstable orbit around their world. Unsure what to do with it, Damaris initially used it to store mining ships and the remains of the ancient colony ship used to settle the planet. As the years passed and Damaris’ ship-building industry expanded, the moon slowly became a fully operational space station. The moon was moved to a higher orbit with massive plasma drives. The interior spaces were expanded and sectioned into hangars, dry-docks, slips, housing, and hundreds of kilometres of corridors. Defensive emplacements were erected on the surface, and they slowly accumulated a motley but potent mix of augur arrays, auspex systems, and the sort of macrocannon and lance batteries typically
 
-11
-
 <!-- page 13 -->
 
 #### AN ANCIENT RADIATION
@@ -249,8 +231,6 @@ Orbiting close to Forsellis are the Burning Ones; Ignus, Aestus, and Aduro. Thes
 
 Standing at the edges of the Forsellis System like a wall millions of kilometres thick is the treacherous ice field known as The Frozen Reaches. A dangerous, ship-crushing maze of vicious gravity tides and numerous other navigational hazards, the Reaches are largely unexplored and assumed to be uninhabited. Composed of countless ice boulders ranging in size from a few inches to hundreds of kilometres across, the Reaches stretch to the limit of sight in every
 
-12
-
 direction, the ice glittering in the wan blue light of the distant star like precious stones on black velvet. What lies hidden in that cold fastness remains a mystery, as even the brave sailors of Damaris’ Flotilla refuse to take their patrol ships in for a survey. Those who have entered the Reaches and returned to tell the tale, mainly Rogue Traders, pirates, and madmen, report only one item of interest, the massive gas-giant Skadi.
 
 #### SKADI
@@ -260,8 +240,6 @@ Hidden deep within the ice fields of the Frozen Reaches lies the mysterious plan
 <!-- page 14 -->
 
 ### ACT I: PREPARE FOR WAR • ACT II: INVASION! • ACT III: THE FROZEN REACHES
-
-13
 
 <!-- page 15 -->
 
@@ -280,8 +258,6 @@ Below is a breakdown of this adventure as presented in Chapter 2: The Frozen Rea
 #### ACT I: PREPARE FOR WAR
 
 Act I sees the Explorers answering an Astropathic plea for help from the planet Damaris. The planet has learned that an Ork warband is heading their way. Knowing that they don’t have the resources to stop them, the planet put out a call to any available ship in the area. In exchange, the Planetary Governor agrees to pay handsomely from the planet’s rich supply of precious metals and ores. The Explorers know (or can find out) that Damaris is a very wealthy planet, and can make good on its promises. Arriving on–world, the Explorers are escorted to Damaris City, where the Planetary Defence Forces take them directly to a meeting with the Defence Council—an ad hoc organization of the most powerful individuals contributing to Damaris’ defences. However, upon arrival they find that the Council members are squabbling over how the defences should be handled. The Explorers must take control, unify the divided defenders, and prepare the planet for the coming invasion.
-
-14
 
 #### ACT II: INVASION!
 
@@ -315,8 +291,6 @@ of success can reveal more information about the planet (the GM should use the G
 
 Once the Explorers have had a chance to read the message and gather whatever information they can on Damaris, the GM has several options to motivate them (should they need it). Below are some incentives the GM can use to bring the Explorers into the story: • Wealth: Damaris is a world rich in mineral wealth. Aside from the compensation that Governor Kapak provides, aiding the planet puts the Explorers in an ideal position for future endeavours. Once the invasion is settled, the Explorers can negotiate a trade compact from a position of strength. More than likely, the planet will be so grateful for the help received they will have no problems awarding the compact to the Explorers. Rewards are discussed in greater detail on page 20. • Piety/Religious Zeal: Near what’s now the centre of Damaris City sits the Shrine of St. Drusus. Those who consider themselves to be pious members of the Adeptus Ministorum may feel that the safety of Damaris and the protection of the relic housed at the shrine are important to not only the Imperial Creed, but also to the presence of the Ecclesiarchy within the Expanse. An Ordinary (+10) Common Lore (Imperial Creed or Ecclesiarchy) Test, a Routine (+20) Scholastic Lore (Imperial Creed) Test, or Difficult (–10) Intelligence Test reveals that the shrine contains an important reliquary that is central to the Imperial Creed in this area of the Expanse. The reliquary is contained within a stasis casket, and none have set eyes upon it in more than a millennia. Popular belief is that the relic was bestowed upon the Ministorum
 
-15
-
 <!-- page 17 -->
 
 for safe keeping by St. Drusus so that he might continue the Angevin Crusade. The relic’s true nature has been the source of much speculation over the centuries. Explorers with knowledge of the Imperial Cult know the invasion threatens the relic, and that its loss would strike a severe blow to the Ecclesiarchy here in the Koronus Expanse. • Powerful Friends: Damaris is something of a rarity in the Koronus Expanse: a developed, successful world with access to Imperial technology. Having alliances or ties to such a world could prove very helpful to a Rogue Trader, especially where future Endeavours are concerned. • Other Motives: If the GM is having a difficult time trying to motivate the Explorers to help the beleaguered planet through wealth or piety, he may consider other avenues to bring them into the action. Perhaps they simply enjoy the visceral thrill of combat, or they have a strong hatred of Orks (or xenos in general). It might be that they simply crave glory in any form and seek to make a name for themselves within the Expanse and beyond. Whatever the case may be, the GM should come up with a suitable motivation that is tailored for his group. Regardless of their reasons for aiding the planet, once the Explorers decide to help Damaris, they will need to make all haste for that world if they are to have any impact on the invasion. The time it takes to arrive is up to the GM, but the Warp currents are favourable and the Explorers arrive much sooner than expected (within several days at the most if they are close by). Once they arrive in orbit above the planet, the countdown to the invasion begins (see Table 2–6: Invasion Timeline, page 42).
@@ -324,8 +298,6 @@ for safe keeping by St. Drusus so that he might continue the Angevin Crusade. Th
 ## ARRIVAL AT DAMARIS
 
 As the Explorers’ ship translates from the Warp to real–space, they are on approach to the planet of Damaris. Almost immediately upon their return to real space, the ship’s long–range augur arrays detect several vessels in orbit. Closing in on the world, they are given orbital entry vectors through a vox relay from the Bulwark, a massive moon–station that serves as the hub of the planet’s orbital defence forces. The Bulwark is a massive station built into a small moon in low orbit around the planet. A gigantic central spine, presumably the station’s reactor core and other essential systems, juts out; it is studded with thousands of spine–like sensor masts—each with a twinkling light on the end. Girders and scaffolding are attached to parts of the main body of the station, where ships are slowly being repaired and made ready for combat under the watchful augmetic eyes of the tech– priests of the Adeptus Mechanicus. Gargantuan defence cannons and macrobatteries stud the outer ring of the station. Gliding past the immense station, the vessel’s various augur arrays and sensoria detect several vessels of varying size, in orbit of the planet. One, a lean, sharp–nosed void predator with the signature bladed prow common to Imperial vessels, is clearly a light cruiser belonging to the Imperial Navy. The ship’s name, Aegis, is embellished in mother-of-pearl on her forward hull. The other ships are either system patrol ships or belong to other Rogue Traders who have come to assist the planet in its time of need. However, the Explorers have the opportunity to notice that all is not as peaceful and
-
-16
 
 organized as it appears. An Easy (+30) Scholastic Lore (Tactical Imperialis) or Common Lore (War) Test (or a Challenging (+0) Logic Test) reveals that instead of orbiting in a defensive and mutually supporting formation, the various warships are separated into small squadrons. Each could be easily overwhelmed in an attack. In addition, a Routine (+20) Detection+Scrutiny Test with the ship’s augur arrays reveals that there are at least three different vox-nets in use for orbital communications and coordination, where a single vox-net would be much more useful for coordination of orbital defences. This should give the Explorers the idea that the orbital forces are not cooperating. When the Explorers take up stationary orbit, they are contacted by the commanding officer of the Sphinx Landing Starport, asking the Explorers their business. Assuming the Explorers let the planet know who they are and why they have come, the Explorers are greeted with the protocol and ceremony due their station as Rogue Traders. The starport states that they are welcome to descend to the world at their earliest convenience. The controller voxes coordinates to the ship, showing that they are to land at the Sphinx’s Landing Starport where they will be met by a member of the Planetary Governor’s staff. It is entirely possible that Explorers with a teleportarium wish to teleport to the planet’s surface. There are no issues with this save that the commanding officer requests the Explorers teleport anywhere except the interior of the governor’s palace. Should they decide to arrive at a location other than the spaceport, then the GM will need to modify the following descriptions based on where they end up teleporting to.
 
@@ -339,8 +311,6 @@ The groundcar is richly stocked with all manner of spirits and exotic sweetmeats
 
 Should the Explorers ask about either of these NPCs, he does his best to answer them. However, he is a servant of both, and does not speak ill of his masters willingly. • Why has Damaris asked for our aid? Damaris is under the threat of imminent invasion by an Ork horde that was detected massing at a nearby system. It was the talented scouting of Captain Sylvia Locke of the Imperial Navy that discovered the horde. Governor Kapak petitioned the Imperial Navy for additional ships but was denied by Battlefleet Calixis on the basis that they are preparing their ships for a major exercise. Thus, he sent out a general Astropathic plea for aid. We have no true warships of our own. However, several other Rogue Traders have answered our call and have brought their warships with them. • Why won’t the Battlefleet Calixis help you? I don’t know the details of the message the Governor’s Astropath, Stasys, received, but I do know that word of the denial has spread through the general population. The people are fearful that the Imperium has abandoned them, but Captain Locke assures us they have not. I have heard tell that the Battlefleet Calixis is gearing up for a major offensive of some sort, but no not the details. • What about the Invasion/Orks? According to the intelligence we received from both the Aegis and through our own sources, we have ascertained that the greenskins are preparing to move on our system next. Our best estimates put them at least one to two standard weeks away. I have been told that they are led by some brute who calls himself “Warlord Snokgritz” but beyond that I know little else. Captain Locke and the Council could fill you in better. • Do you have a planetary defence force, and who commands it? General Remi Dante is the military commander of our planetary defence force-the Damaris Highland Levy. He is deeply concerned about the way Governor Kapak is handling the defence and believes the Governor has not taken charge in this time of crisis. His second–in–command, Commander Reynolds, leads the Bulwark Station, and is his closest ally and friend. Dante has made no secret of his displeasure with the Governor, but I think he’s more concerned with the world’s defence than anything else right now. • What type of forces make up your military? I’m no expert, but I do know we have a mixture of infantry, artillery, tanks, and even a couple of air auxiliaries to keep the skies safe. Our Defence Flotilla also falls under the aegis of the Levy. They have a handful of inter–system defence ships that can’t travel beyond the system. • Where is the shrine to St. Drusus? The Shrine was built on the outskirts of the original settlement. Bishop Arint leads the other clerics who tend to the Shrine. As you may know, the Shrine houses the reliquary of Saint Drusus. I have it on good authority that the stasis casket the clergy tend to contains the severed hand of the Holy Saint. Once a year, the priesthood parades the sealed casket before those in attendance, guarded by armoured custodians and battle–servitors. Those who are fortunate enough to be chosen have the rare privilege of basking in the holy radiance that’s released when one of the shutters is cracked open. It’s said that the light heals and blesses those who are exposed to its radiance, but no one can see inside the casket itself. Imagine what would happen were one to actually hold the sacred hand of St. Drusus? [At this he makes the sign of the Aquila] • Who else answered your call for aid? We have been fortunate enough to have had
 
-17
-
 <!-- page 19 -->
 
 several Rogue Traders come to our assistance. Lady Elizabeth Orleans arrived several days ago aboard Starweaver, and a rogue who calls himself Jeremiah Blitz recently arrived with his vessel, the Ordained Destiny. I have also met with Captain Sylvia Locke of the Imperial Naval cruiser Aegis. • What do you know about Lady Orleans? I know that she’s a Rogue Trader of some reputation, and she commands the ship Starweaver. Her crew and ship are regularly seen here, as she has ties to this world through trade. It’s said that she has no love for the Ecclesiarchy. In fact, I heard she even threatened Bishop Arint. • What do you know about Jeremiah Blitz? That fellow claims to be a Rogue Trader, but between you and me he’s more of a rogue and less of a trader. His ship, Ordained Destiny, is a cruiser, I’m told. That’s why the Governor tolerates his presence, I suppose. • What do you know about Captain Locke? Captain Sylvia Locke commands the Aegis, and is an invaluable ally to this world. She was recently sent by the Battlefleet Calixis to help curb the upswing of piracy in this region. She arrived in the Forsellis system several months ago. She’s all but sworn an oath to defend Damaris with her ship and crew, and it’s something we’re grateful for. Captain Locke’s ship is very powerful and she is a formidable tactician and a highly–skilled captain. • What type of defences do you have in place? The “Bulwark,” which you surely saw on your approach, orbits our world and provides a powerful barrier against hostile invaders. However, according to the reports Captain Locke provided Governor Kapak, it will not be sufficient. Thus, General Dante is trying to determine the best way to deploy his troops and other assets. Because of his distrust of the Governor and the Rogue Traders, he’s finding it difficult to do just that. Perhaps with your arrival, a solution can be found. • You mentioned a Defence Council. Who sits on that? Of course Governor Kapak sits on it, as well as Lady Orleans and Lord Blitz, and Captain Locke and General Dante. However, as long as Lady Orleans, Captain Locke, and General Dante fail to get along nothing will get done. Hopefully, something can be done to rally them to the same cause. After all, we’re all in this together.
@@ -348,8 +318,6 @@ several Rogue Traders come to our assistance. Lady Elizabeth Orleans arrived sev
 #### THE GOVERNOR’S PALACE
 
 Situated within the centre of the city, the governor’s palace is a magnificent construction. With its massive colonnades of white marble and bronze-domed towers, the palace stands out from the other, more functional buildings around it. As the groundcar carrying the Explorers arrives, they are escorted inside by Jorun. The interior of the structure is extraordinarily appointed. Rich burgundy carpeting lines the floors and compliments the subtle crème colours used for the walls. Each hallway is decorated in the typically baroque Imperial style common to many core Imperial Worlds. Others are adorned with pictures and murals depicting various events from both the Imperium and, presumably, the planet. Every few metres, the Explorers spy alcoves holding bronze busts of famous Imperial heroes and Saints—their deeds described in flickering hololithic projections under their pedestals. Eventually they are brought before a set of carved wooden doors flanked by two palace guards. As they get closer to the doors, the Explorers can easily hear the sounds of yelling from behind the closed doors. The guards pass surreptitious looks amongst themselves as the argument inside increases in pitch.
-
-18
 
 ## THE COUNCIL CHAMBERS
 
@@ -377,8 +345,6 @@ He beckons and Jorun steps forward, a sheet of parchment in hand. It contains an
 
 “I admit that the situation appears grim. Our best estimates put the Ork horde at least ten days away from our system’s edge. We have made very little headway towards preparing our world’s defence; and we only have the Bulwark and a handful of inter– system ships to defend us from their onslaught. “As you have seen, none of the others whom I have called upon to aid us are willing to cooperate with one another. They argue and bicker like mongrels fighting over scraps, all while the beast gathers at our door.” He pauses for a moment, looking every inch the exhausted older man that he is.
 
-19
-
 <!-- page 21 -->
 
 “I grow tired of this. More than that...I grow angry.” The Governor looks at you, with a new hint of steel in his voice. “I have no stomach for such games at a time when my people need action! If we work together, we could be victorious. However, until Captain Locke, Lady Orleans, and General Dante agree to cooperate instead of trying to decide which of them will be in charge, our world is doomed!”
@@ -388,8 +354,6 @@ The Explorers need to take charge and negotiate an amicable agreement between al
 “On behalf of myself and my people, I am eternally grateful. Truly, the Emperor smiles upon us. I have already promised you a significant wealth that will more than compensate you for your time and efforts here. Your success in leadership, which I anticipate will not be a problem, will see greater rewards for your coffers, I promise. “Now, there only remains the simple matter of convincing the others to follow your lead.”
 
 To that end, Kapak provides the perfect avenue for the Explorers to meet and attempt to persuade the members of the Defence Council: a gala banquet. All the members of the Defence Council will be in attendance, plus others representing the various Departmento and Adepta necessary to the stability of a world such as Damaris, representatives of the various small guilds and agri–combines, and lackeys of the Governor. If the Explorers don’t think about it, the Governor mentions this will be the perfect opportunity for them to begin establishing a rapport with the council members. Obviously, this is a formal event—something the Governor impresses on the Explorers if need be.
-
-20
 
 #### ARRIVING AT THE MANSE
 
@@ -419,13 +383,9 @@ him, notably the Imperial officials, or anyone he needs something from, a trait 
 
 Tall and forbidding with a will like iron and a glance sharp enough to cut the legs out from under even the saltiest voidman, Lord-Captain Locke was once a highly respected and much-lauded officer in Battlefleet Calixis. She distinguished herself as a brilliant but iconoclastic officer with a keen tactical sense. Her rise through the officer ranks was marked by both stunning victories and demotions for insubordination. Despite a list of disciplinary actions and formal complaints, her singular genius at the helm of a warship preserved her career. Despite her reputation she achieved the rank of Lord-Captain and gained a cruiser command. Locke saw her duty as an officer of the Imperial Navy first and foremost as
 
-21
-
 <!-- page 23 -->
 
 serving the people of the Imperium. She consistently disobeyed orders in small ways that allowed her to put the needs of the citizens ahead of the interests of the Imperial Navy. While this gained her many admirers among civilians and free captains, her superiors were not so enthusiastic about her views on public service, and decided to wait for her to make a mistake. All to soon they had their chance. After a long chase and savage battle with an Eldar task force, Locke was forced to abandon her cruiser, which was subsequently destroyed. Seeing their chance, her superiors conducted a detailed inquest. While she was eventually cleared of any wrongdoing, the loss of a powerful ship put a black mark on her service record. She was put ashore on half-pay for nearly five years, shuffled back and forth between shore assignments and generally ignored. Eventually, to rid themselves of Locke, her superiors gave her command of the Aegis and sent her off to the Koronus Expanse. For decades now Lord-Captain Locke has served with distinction in the Expanse. Now a wiser if no less cross-grained officer, the sting of her court-martial and her long years of exile in the outer reaches of the Expanse have left her bitter and prone to fits of melancholy. However, she is still an officer of His Divine Majesty’s Navy, and as such strives to uphold the finest traditions of the service in her diligence and zeal in protecting Damaris. Her orders to abandon Damaris to the Orks and return with Aegis have presented her with a serious crisis of faith. If she remains to defend Damaris, she will uphold what she sees as her duty to Imperial citizens and will exemplify what she considers as the finest traditions of the Imperial Navy. If she follows her orders, she sees the possibility of proving her loyalty to the Navy and getting back into the good graces of the admiralty. She is currently wrestling with her decision, and is at a point where she could go either way. Only time and the involvement of the Explorers will tell if she slips her moorings and disappears into the void or disobeys one last order and stands with Damaris in the face of the Ork onslaught. When the players meet Locke, she is visibly uncomfortable, greeting government officials with a pained and long-suffering air. Used to a thrumming deck beneath her feet and the bustle of shipboard life, she feels constrained ashore, out of her element. She wants nothing more that to return to the familiar comfort of Aegis, and any further interactions with her take place in her quarters aboard that great ship.
-
-22
 
 #### CAPTAIN’S SECRET ORDERS
 
@@ -453,8 +413,6 @@ Blitz has previously appeared in another Rogue Trader adventure, LURE OF THE EXP
 
 licentious rake, and a marginally scrupulous gun for hire, the good captain is a newcomer to the business of intergalactic trade. Until very recently a dealer in artefacts of dubious provenance, Blitz got his step up in the galaxy by winning his Warrant of Trade in a high-stakes card game with a powerful member of the Adeptus Terra. With the ink his warrant barely dry and the largest ship he’d ever captained in his possession, the new Rogue Trader set out on yet another grand adventure. Recently, however, Blitz’s luck seems to be on a downward swing. First, a disastrous failed attempt to recover a priceless treasure called the Dread Pearl cost him dearly in Thrones and
 
-23
-
 <!-- page 25 -->
 
 followers. Then, an excursion as a “privateer” in the Drusus Marches failed when his “prey” turned out to be a wellguarded House Saul convoy. Finally, he was caught sharing the confidences and companionship of a courtesan pledged to a powerful Confessor in the Calixian Ecclesiarchy. Blitz barely escaped death and dismemberment at the hands of a howling mob of Frateris Militia. Now, a diminished but undaunted Jeremiah Blitz has turned up at Damaris. With creditors scouring the galaxy for him, he sees the business on Damaris as a chance to regain some of his lost wealth. He uses his immense charm and silver tongue to convince all and sundry that his first concern is the defence of this sadly underdefended bastion of humanity. Of course, should he be rewarded for any small part he could play in this endeavour, he would most humbly accept. His real feelings, however, are that he’ll do as much as he has to as long as the money keeps coming from Damaris’ coffers, and will run off with anything and everything he can get his hands on if there’s even the merest chance that Damaris will be overrun, unless someone stops him. Blitz has the uncanny ability to keep himself alive against all odds. His instinctual sense of self–preservation has saved his skin more times than he cares to count; something that the Explorers may be all too aware of. For the moment, Blitz stands beside Elizabeth Orleans, and his experiences and contacts have proven useful to her. He knows that Kapak is losing control. However, he wasn’t counting on the Explorers answering the call and their appearance may be a shock to him (especially if he dealt with them in the past). Jeremiah Blitz’ profile can be found on page 63.
@@ -464,8 +422,6 @@ followers. Then, an excursion as a “privateer” in the Drusus Marches failed 
 “My first and only duty is to Damaris, and to protect her I will do what I must. If that means treason, then I accept the burden.”
 
 The commander of Damaris’ planetary defence force, General Dante embodies a new breed of the planet’s military elite. Born to a very powerful noble family with military and political connections, Remi Dante grew up a child of incredible privilege. Educated in the best schola on the planet and given every opportunity available to a child of wealth, Remi was a precocious, long-limbed boy who could run faster, hit harder, and throw with deadlier accuracy than his childhood friends. He preferred the outdoors, and when he was of age, his father used his influence to secure him a billet at Damaris’ military academy. Possessed of vast ambition and a burning desire to constantly test himself, young Remi found life at the academy refreshingly challenging. Graduating with honours, he surprised his family and
-
-24
 
 classmates by requesting infantry duties, and began his military career as the youngest commissioned officer in Damaris’ 1st Regiment. Over the years he grew into a respected leader, and he quickly shot up the officer ranks. Eventually he attained the rank of general, then, by both military prowess and political connections, head of the Damaris planetary defence force. General Dante is incredibly charming and a truly motivational leader. He demands an extremely high level of excellence from himself and everyone around him, and is quick to reward hard work and ingenuity in his officers and men. With the news of an imminent Ork invasion and the obvious impotence of Governor Kapak, Dante has begun recruiting like-minded officers and powerful civilians with plans of overthrowing the Governor and taking the seat of government for himself. He desperately wants to rid his world of Imperial interference, and will use any means necessary to protect his nascent military coup. Dante is trying to figure out how to gain support for his coup, and sees the Rogue Traders as possible allies in that regard. He knows that Lady Orleans’ relationship with Damaris is highly lucrative, and she won’t act to support General Dante unless she’s sure to gain more from Dante than her ties to Kapak already provide. He has sounded out Blitz, but found that the price for Blitz’s loyalty (currently paid by the Governor and Orleans) is too high. The arrival of another Rogue Trader and crew presents him with another avenue to attain his goal. General Dante believes Captain Locke to be incompetent and chained to her duty to the Navy, but has no particular hatred for her. The General also feels that as long as the Imperium believes Damaris to be weak and helpless, his homeworld will never be free of their shackles. He dislikes Elizabeth Orleans, mainly because he is jealous of her relationship with Governor Kapak. His feelings towards the Explorers are cautious (especially after his recent encounter with Blitz). When the Explorers try to negotiate with him for the defence of the planet, he will issue a counter–proposal: in exchange for their help in unseating Kapak after the invasion concludes, he will lend them the support of his military assets. General Dante’s profile can be found on page 64.
 
@@ -493,8 +449,6 @@ Hadron Shard is an ancient, ill-tempered Tech-Priest who lives on the outskirts 
 
 On Damaris, law enforcement duties are handled by the Magistratum, a local organisation modelled after the Adeptus Arbites. Leading this cadre of men and women is Marshal Solaria Thrace. A compact, wiry woman of indeterminate age with a thatch of short brown hair, a blunt manner, and a soldier’s bearing, Thrace’s life on Damaris is largely consumed by affairs of office, which has left her precious little time for socialising outside of official duties at the governor’s palace. Those who meet her describe her as pleasant enough, and professional, sure, but can never seem to remember what they talked about or even exactly what she looks like. A patient
 
-25
-
 <!-- page 27 -->
 
 ASTROPATH
@@ -512,8 +466,6 @@ MARSHAL TECH-PRIEST THRACE SHARD
 BISHOP ARINT
 
 and observant woman, Marshal Thrace has drawn some conclusions about the leadership on Damaris. The Governor is a weakling, a dilettante, and quite possibly a drug addict, the heads of the Levy and Defence Flotilla are up to something, and there is something odd with the bishop. Once she gets her current affairs in order, she will turn her attention to these other matters with utmost scrutiny. During the impending Ork invasion, the Marshal and her Magistratum Enforcers will be able to offer some small help. They are all competent fighters and posses a well-stocked armoury, a handful of cyber-hounds, and half a dozen Rhino personnel carriers. When the fighting starts, she and her Enforcers will take control of any civil defence and police forces available and organise a street-by-street defence of the city in an effort to keep the xenos out of the government district. Marshal Thrace’s profile can be found on page 65.
-
-26
 
 GOV. KAPAK
 
@@ -543,8 +495,6 @@ This part of the adventure is designed to be used with the Social Challenge rule
 
 over it and simply have the Explorers arrange to meet with the other NPCs at various times throughout the next few days. However, it is recommended that the Explorers take some time and roleplay out their interactions with the other members of the Defence Council, even if only briefly. As the Explorers meet with each NPC, they need to gain a favourable response from them in order to arrange further meetings. The Explorers will then have an opportunity to engage them in Social Interaction Challenges later on, allowing them to influence these NPCs. Once that stage is completed, the Explorers and NPCs can then begin the arduous task of planning the planetary defence. The following NPCs have accepted the Governor’s invitation to attend this event: • Governor Belkan Kapak is, of course, present as this is his event. • Rogue Traders Elizabeth Orleans and Jeremiah Blitz are both present. Orleans works the room, conversing pleasantly and politely with officials from Damaris and avoiding Captain Locke. Blitz is present because Orleans suggested he come—he spends the evening impressing those he speaks with of tales of his legendary exploits, before slipping off for an illicit rendezvous with a noble lady. • General Dante and Commander Reynolds are both present in full dress uniforms, with several junior officers and aides. Neither enjoy the party, as it obviously makes them uncomfortable. • Lord-Captain Sylvia Locke is also present in full dress uniform, only accompanied by her XO, Lieutenant Onos Kass. She seems bothered by something, and like Dante and Reynolds, does not enjoy the party. • Bishop Arint is present, and spends most of the night conversing pleasantly with whomever talks to him and acting slightly befuddled. • Tech-Priest Hadron Shard arrives precisely when the event begins, stays for two hours (the minimum time he calculates that
 
-27
-
 <!-- page 29 -->
 
 he must remain for ‘politeness’) then leaves. He addresses anyone who approaches him in Techna-lingua. Though he speaks Low Gothic, he looks on those who speak Technalingua or Explorator Binary with greater respect. • Marshal Solaria Thrace stays most of the night. She abstains from refreshments, but at some point strikes up a genuinely respectful and pleasant conversation with Locke. • Astropath Kevil Stasys stays the entire night and looks miserable the entire time. The partygoers avoid him, and his attention seems torn between Orleans and Locke. These “lesser” NPCs support the major NPCs, as shown on the Interaction Chart (see page 26). Like the characters of the Council, the GM can use these entries to help him roleplay out any interaction between them and the Explorers. In addition to these NPCs, the GM should also consider creating a list of other, lesser, characters that are in attendance. Examples could include leaders of the various guild houses and agri–combines, lesser military officers, and more.
@@ -554,8 +504,6 @@ he must remain for ‘politeness’) then leaves. He addresses anyone who approa
 Meeting with each of the following NPCs constitutes an Interaction Challenge, as described in the supplement INTO
 
 THE STORM. To that end, the GM is free to run each meeting as he sees fit, using those rules as guidelines. Below are suggested Interaction Skills that each NPC is susceptible towards. Using any other Interaction Skill not listed may get the door slammed on the characters. This is left up for the GM to decide. In the event the GM doesn’t have access to INTO THE STORM, he can use the Interaction Rules on page 293 in ROGUE TRADER. To use these rules, each NPC is listed with the Interaction Skills he is most susceptible to, as well as his starting Disposition (which sets the Difficulty of the Test). Explorers can make use of any Interaction Skill they know of. In order to persuade the NPC, the Explorer makes an Interaction Test. Using any Interaction Skill other than what’s listed for each NPC imposes a –10 penalty to the Test. In order to succeed on the Test and persuade the NPC, the Explorer will need to get his Disposition to at least Ordinary (+10) as per Table 10–2: Dispositions on page 293, ROGUE TRADER. If the Explorer manages to raise the NPC’s Disposition to this level, then they will consider supporting the Explorer. The GM can always award additional modifiers to the Test based on the Explorers’ actions (such as the Explorers agreeing to support General Dante in his bid for rulership). Also note that the Disposition of the other two major NPCs—the major NPCs being Orleans, Locke, and Dante—drops by one level the moment the Explorers meet with the first major NPC (whoever that may be). This represents all three major NPCs mistrusting the others. In order to succeed at the Interaction Challenges for each NPC, the Explorers will need to net at least 4 successes. Each NPC has a starting Difficulty level to represent their Disposition towards the Explorers. Succeeding on the Interaction Challenge, or raising the NPC’s disposition to Routine, successfully convinces that person to at least consider
-
-28
 
 the Explorers friends, and means that person is agreeable to further meetings and deal making later on. Any subsequent meetings are where the Explorers can forge alliances. When and where the Explorers meet the NPCs at the gala is entirely up to the GM. The same is true for when the Explorers manage to set up a later meeting. Some suggestions for where the meetings take place, and how the NPC reacts to the Explorers, are listed with the entries below. At these meetings, the GM has the option of running the Explorers through additional Interaction Challenges, requiring them to increase the disposition of the NPC to Routine (+20), or can simply set up an alliance through good roleplaying. The latter option is not something the GM should discount, and he should keep the NPC’s motivations in mind. If the Explorers make arrangements that appeal to their motivations, they will aid them—after all, everyone wants to save Damaris. It’s entirely possible that the Explorers manage to either fail miserably with their Challenge, or be unable to reach any sort of agreement. In this case, the Explorers have another avenue: the two lesser NPCs associated with each major one. The relationships between these NPCs are detailed on the NPC Relationship Chart on page 26. The GM should use this chart to determine the lesser NPC’s disposition with the major NPCs they are associated with. Gaining the trust and support of the lesser NPC allows the Explorers to gain part of the support needed from the major NPC. Should the Explorers manage to secure the trust of both lesser NPCs, then they gain at least grudging support from the major NPC.
 
@@ -581,8 +529,6 @@ to be bothering her. Should the Explorers probe further with a Very Hard (–30)
 
 Starting Disposition/Difficulty: Hard (–20) Suggested Skills: Barter, Charm, Deceive, Intimidate General Dante commands the Damaris Levy and can be found in either his office at the nearby training fields, or conducting inspections at the various garrison posts and stations throughout the region. Dante should be the most difficult of the NPCs to persuade—he has the upper hand with his influence over the Levy and knows it. Any meetings with the General are straight to the point. He wants to know the Explorers’ intentions and where their loyalties lie. He wants to gauge them. Once the Explorers meet or exceed the number of successes needed to complete the Interaction Challenge, General Dante makes a proposal: in exchange for his troops and support, the Explorers act as his patron in his bid for Governorship. This is something he is willing to hold off on until the Ork invasion passes, but he expects the Explorers to hold to their end of the agreement. The consequences of reneging on their end are left to the GM. This is not set in stone, however. Unlike some of the factions feuding over the defence of Damaris, General Dante and the Levy needs the Explorers as much as they need him. Particularly canny
 
-29
-
 <!-- page 31 -->
 
 Explorers may note that the General and his troops have no way of simply packing up and leaving should things go bad. There is no evacuation fleet waiting in orbit to take them to safety; only the Explorers, Captain Locke, and the other Rogue Traders have warp–capable vessels. This knowledge could be used by the Explorers as leverage. They could easily point out that if the General doesn’t work with them, their lives and families are doomed. General Dante is painfully aware of this fact; any Explorer pointing this out to the General receives a +10 bonus to any Interaction Tests made to influence him. It’s his hope that the Explorers don’t realise this, otherwise he has no leverage, and no choice but to acquiesce to them.
@@ -600,8 +546,6 @@ Act 1’s objectives may involve the Criminal, Trade, and Creed themes, at the G
 —Rogue Trader Zacharias deKane D
 
 amaris and the Explorers now prepare for the greenskin onslaught. To assist them in this endeavour, they have (hopefully) managed to persuade at least two of the major NPCs to allow them to lead their forces. Now comes the time to prepare. Once the determined number of days has passed the Ork Warlord Snokgritz begins his attack against what he perceives to be a near–defenceless planet. Act II is where the action of the adventure really begins. Throughout this section, the invasion has been rendered abstractly. The GM can choose to run various battles and
-
-30
 
 encounters as he sees fit, making use of the mass–combat rules found in ROGUE TRADER; along with several narrative interludes. Meanwhile, the main invasion runs through a scripted series of events.
 
@@ -629,8 +573,6 @@ Situated within the city walls, the Fortress of the local Magistratum (Damaris�
 
 The main settlement and capital of the planet, Damaris City is surrounded by thick walls designed to hold off most sieges. Unfortunately they have not been put to the test since their installation, and it’s unknown if they can withstand an all–out Ork assault. Sections of the walls have recessed cannons and batteries imbedded in them, but these haven’t been tested for almost three hundred years. The walls themselves are roughly 30 metres thick and 30 metres high with bunkers and storerooms inside of them—tapering towards the top until they are about 10 metres thick. The walls are lined with battlements and walkways for troops and munitions. The defensive emplacements themselves are spaced out at uneven intervals ranging from a few hundred metres to over a few kilometres. Each emplacement houses a halfdozen heavy bolter and autocannon emplacements, two twinlinked lascannon sentry turrets, and a trio of artillery pieces (either long-range Earthshaker cannons, the shorter-range Medusa siege mortars or Bombard artillery pieces). Should the walls of the city fall, the Orks break into the city and the war becomes a bitter and hard fought city-fight, where attrition wins battles and the Orks’ superior numbers eventually and inevitably win out. The walls are broken into four quadrants, each of which must have troops assigned to it. These are the Northwest Quadrant:
 
-31
-
 <!-- page 33 -->
 
 Plains West, the Northeast Quadrant: Forge North, the Southwest Quadrant: Main South, and the Southeast Quadrant: Sphinx East. Each Quadrant has soldiers permanently assigned to it, and that combined with the wall fortifications gives each Quadrant a static Strength of 10 (see page 35). The Damaris Levy will not allow these troops to be reassigned; they are essentially the minimum required to hold the position.
@@ -642,8 +584,6 @@ This is where the command staff, the members of the Government and other functio
 #### Industrial Infrastructure
 
 The various mines and refinery stations scattered around the countryside and city serve to maintain Damaris’ industrial economy. The majority of the mineral wealth pulled from the ground is sent back to the Imperium, but some of it is distributed throughout the Koronus Expanse with the aid of various Charter Captains and Rogue Traders. While the loss of one mine or refinery location won’t constitute a major catastrophe for the people, losing all of them would capsize the economy. The twin refineries outside the city are also enticing targets for the Orks, as they can convert them for their own nefarious ends. The refineries hold most of the processed ore that is loaded onto the various haulers and shuttles via a complex conveyor system and then taken on board starships waiting in orbit. Moreover, this location produces the majority of the Levy’s munitions. Should this infrastructure fall, a great many ship Captains (including Elizabeth Orleans) will lose significant profit and the Levy will lose their primary source of bullets, bombs, and power packs. This abstract location is used for determining the state of the planet’s industry during the invasion. The GM can determine exactly how many of the various mines, refineries, manufactorums, and other industrial facilities there are, if desired, along with their specific locations. However, for the purposes of distributing the various military forces, the Industrial Infrastructure is considered to be two locations, the Outer Infrastructure (consisting of anything beyond the city walls) and the Inner Infrastructure located within the city proper.
-
-32
 
 #### Sphinx’s Landing Starport
 
@@ -687,8 +627,6 @@ There are several smaller communities scattered all across Damaris’ main conti
 
 Each of the major NPCs, as explained previously, has access to various assets that will help the Explorers defend Damaris. In order to gain
 
-33
-
 <!-- page 35 -->
 
 #### VISIT BY THE BISHOP
@@ -709,8 +647,6 @@ While Elizabeth Orleans and Jeremiah Blitz provide ships and troops, and General
 
 General Dante commands the Damaris planetary defence force. In addition, there are numerous bunkers and outposts that have been established over the centuries to ensure the safety of Damaris City and Kapak Memorial Spaceport; each of which is outfitted with various defences of their own.
 
-34
-
 As the Levy consists of thousands of troops and armour, the amount directed by the Explorers is not the total military strength. The main reason for this is that General Dante needs to ensure that the other settlements across the planet are protected and that his myriad bunkers and outposts are manned. In addition, troops must man and maintain the various anti–aircraft weapons and defence laser stations scattered across the globe, and ensure that supply lines and reserves are maintained. While he knows that the Orks will strike for Damaris City and the surrounding area (since it is both the seat of government and the largest population centre), he has an obligation to protect the lives and families of those living elsewhere on the planet. Dante provides the following units (if he is not allied with the Explorers, he spreads them equally across all defendable locations): • 8 Infantry Battalions (four each from the 1st Damaris Highland Levy Regiment and 2nd Damaris Highland Levy Regiment): Ground Units, Strength 16. Each unit loses 1 less Strength after participating in a battle. Each unit may be split into four companies with Strength 4. • 2 Armoured Tank Companies (from the Sphinx Heavy Guards): Ground Units, Strength 20. These units gain a +10 bonus to their Strength when resolving attacks in the Offensive Operations Location. • 2 Armoured Artillery Companies (from the Highland Wardens): Ground Units, Strength 10. These units gain a +10 bonus to their Strength when resolving attacks so long as the Location they are operating in also has at least one other non-Artillery Company unit. • 4 Damaris System Defence Vessels: Space Units, Strength 4. • The Bulwark: Space Unit, Strength 10.
 
 #### Additional Forces
@@ -728,8 +664,6 @@ Ordained Destiny, Elizabeth uses her ship with cunning and skill. In addition, t
 ## RESOLVING ATTACKS AND FIGHTING THE WAR
 
 Resolving attacks and fighting the war for Darmaris each week follows a series of steps. • Step One: The GM determines the strength of the Ork attacks in each location, keeping the values a secret. Once he has done so, the Explorers assign the troops under their command to defend the locations of their choosing. • Step Two: Begin resolving the week’s combat by determining how the Space Battle goes for the players, and how many Roks make it to the planet’s surface. • Step Three: Resolve the Offensive Operations ground assaults against the Orks, reducing the number of Roks by the
-
-35
 
 <!-- page 37 -->
 
@@ -768,8 +702,6 @@ Defenders’ score is higher by 6 or more.
 Defenders’ score is within 5 of the Orks’ score (either higher or lower).
 
 Defenders’ score is lower by 6 or more.
-
-36
 
 Defenders win, the Orks are hit hard and driven back to their Roks, with many killed. The greenskins retreat in disarray, and pressure on Damaris City is relieved for the moment.
 
@@ -823,8 +755,6 @@ Each defending unit loses 1d5+1 Strength and 2d10+2 Hull Integrity. Four Ork Rok
 
 (+10) Common Lore (Imperial Guard, Imperial Navy, or War), Evaluate, Logic, or Forbidden Lore (Xenos) Test, an Easy (+30) Scholastic Lore (Tacitca Imperialis) Test, or a Challenging (+0) Command Test when planning troop deployments. Success determines roughly the Strength of the forces that will attack any given position, and the Strength of the forces they intend to use to defend it. The GM should consider using Table 2–5: Descriptions of Strength on the following page to describe the Strengths of the attackers and the defenders, rather than saying the strengths outright. If the Explorer gains at least one degree of success, the GM should reveal whether the forces they have committed will be
 
-37
-
 <!-- page 39 -->
 
 Table 2-4: Ork Strength of Attacks at each Location
@@ -836,8 +766,6 @@ just enough to win against the Ork attacks (the two scores are within five of ea
 #### PERSONAL INVOLVEMENT
 
 The Explorers should also be aware that they can personally work to bolster Damaris’ defences. Once during each phase of the war, an Explorer can use his own Skills to bolster the defences of a location. When the Explorer makes the Skill Test, success means he raises the Strength of that region by one, plus one for each degree of success, for that phase of the war. Alternatively, the GM may allow the Explorers to make certain tests (a morale-lifting Charm Test, for example, or a Tech-Use Test to repair the tanks in an armoured company, or working with logistics to replace lost equipment) in order to reduce the losses a unit suffered. In this case, success means one selected unit recovers one Strength, plus one for every degree of success, up to its maximum Strength. The following are some suggestions for Skill Tests the Explorers can make, but the GM should allow any creative ideas on the Explorers part. • Command: Through leadership and personal inspiration, the Explorer takes charge of a location, issuing orders, directing troops, and giving instructions to subordinates. Even when he returns to the Command Bunker, he leaves a well-oiled military machine in his wake. • Charm: The Explorer boosts morale with his charisma, wit, and personal bravery, inspiring those around him to ever-greater feats of bravery. • Common Lore (War): The Explorers’ personal experiences with combat and warfare allow him to impart a veteran’s
-
-38
 
 insight on the coming conflicts, making sure untested soldiers will fight as veteran warriors. • Scholastic Lore (Tactica Imperialis): The Explorer is a brilliant strategic thinker, considering every contingency, coordinating forces and arranging events with such precision that when the greenskins attack, they simply act out the moves in a performance the Explorer directed long before they arrived. • Forbidden Lore (Xenos): Knowing the habits of the vile alien, the Explorer instructs the soldiers under his authority to set traps and ambushes that anticipate their instinctual behaviour, ensuring the Orks’ very nature is their undoing. • Commerce: An army fights on its stomach and by the number of las-clips it possesses. The Explorer sets up clear supply lines, depots, and stockpiles of arms, ammo, and armour, so that when the battle begins, the soldiers present want for nothing. • Tech-Use: The Explorer sets up defences using arcane war-systems such as automated Tarantula sentry turrets, minefields, jamming beacons, and localised void shields. In addition, the Explorers can combine several heavily damaged units to form effective fighting forces. If two units have lost more than half of their strength, the Explorer can make a Challenging (+0) Command Test. Success means the weaker of the two units is removed, and the stronger of the two regains Strength equal to the Strength of the weaker unit, to a maximum of the stronger unit’s original strength. Essentially, the smaller unit is disbanded, and the survivors mustered into the larger unit. Failure means that due to either martial pride or logistical problems, the units could not be merged and they continue as normal. Explorers can only do this with units that are roughly similar in composition. Two units from the Sphinx Heavy Guards or the Rogue Traders’ armsmen could be merged, but a unit of Rogue Trader armsmen and the Sphinx could not. The lightly armed armsmen have no training with armoured vehicles and trying to get tanks to work with untrained light infantry is a waste of time and effort in the short time the Explorers have. The GM is the final arbitrator of what units can and cannot be combined.
 
@@ -891,8 +819,6 @@ The bonus of a rating of 30 is 3 (the tens digit, in the same manner as the bonu
 
 In addition, players can contribute crewmembers to shore up the defences on the ground, in the same manner as the other Rogue Traders on Damaris. The Explorers’ troops can take three different forms, depending on what resources they have available. First, the Explorers can field one or more units of House Troopers (see page 34). These follow the same statline as the other Rogue Traders’ House Troopers. However, such units are not automatically included in a Rogue Trader’s dynasty. The Explorers may only field this unit if they previously commissioned or obtained a light infantry or bodyguard unit of at least 100 soldiers. Secondly, the Explorers can draft some of their crew to form a unit of Armsmen (see page 34). These follow the same statline as the other Rogue Traders’ Armsmen units. To raise these units, the Explorers decrease the Crew Population of their ship by an amount of their choosing. For every two points of Crew Population they reduce, the unit they are creating gains +1 Strength. In addition, each unit they create adds the ship’s Crew Rating to its Strength (see above). Each unit must be at least Strength 5 (before adding crew rating), and follows all the
 
-39
-
 <!-- page 41 -->
 
 special rules for units of Armsmen. However, the Explorers can create as many of these units as they like. If the Explorers’ ship has a crew of greater than 50,000 souls, units they create trade Crew Population for Strength on a one-for-one basis, due the greater numbers of crew that each point of Crew Population represents. Once the war is over, these units can be “changed” back into Crew Population as the Explorers order their crew back to the ship. This follows the same process in reverse: the remaining Strength (discounting the Strength from Crew Rating) is exchanged back to Crew Population. Finally, the Explorers may be carrying a full-fledged military unit on their ship (i.e., if they have a Barracks and have filled it with soldiers). In this case, the GM should consider the size and type of the unit, and use the stats of the most appropriate pre-existing unit to represent it. (The GM can tweak these stats if he feels it necessary.)
@@ -900,8 +826,6 @@ special rules for units of Armsmen. However, the Explorers can create as many of
 #### Profit Factor
 
 In addition to the aforementioned methods of contributing troops and supplies, the Explorers can also utilise the most powerful resource at their disposal—their wealth. The Explorers have several options for investing their Profit Factor to improve the defences of Damaris. These investments may take any number of forms in-game (more on that later), but all work the same way. The Explorers permanently decrease their Profit Factor by a set amount to provide bonuses. If the Explorers end up failing the adventure’s meta-endeavour, this Profit Factor is lost. However, if they succeed in the metaendeavour, they regain the Profit Factor spent in this way. In addition, for every full three points of Profit Factor they spent, they gain an additional point of Profit Factor. After all, if they are willing to invest so much in saving Damaris, the grateful world responds in kind. This could be in the form of trade deals, ownership of key Damaris industries, or even piles of gold, silver, adamantium ingots, and gems. There are several different ways the Explorers can invest Profit Factor listed here. In addition, if the Explorers come up with their own creative ideas, the GM should feel free to adapt and work with them. The only thing the GM should keep in mind is that after a certain point, even vast wealth can only do so much. Once the Explorers have “spent” 15 Profit Factor, any further expenditures do not grant bonuses and cannot be redeemed at the end of the adventure (the GM should warn the Explorers that at some point, their investments meet with diminishing returns—a successful Ordinary (+10) Evaluate Test can determine exactly when that is). • Depending on the cargo they happen to be carrying, the Explorers can open the holds of their ship and make their goods available to Damaris’ military forces. Military equipment and weaponry are most useful, as are munitions and supplies such as promethium and explosives. However, foodstuffs and items like construction materials can be useful to bolster defences and lay in supplies for sieges. So long as the Explorers come up with a logical way to use their supplies, they can spend one Profit Factor to increase the Strengths of four different locations or units by one each. This can be done multiple times,
-
-40
 
 depending on cargo size. • The Explorers put their own considerable wealth behind the calls for aid, summoning additional bands of mercenaries to fight on the planet. What can reach the world in time is up to the GM, but could either increase the Strength of two units by three, or even purchase one Strength 10 “House Troops” unit. This costs two Profit Factor (the costs are substantially increased due to the short notice and danger of the job). • The Explorers spend vast sums of money amongst Damaris’ industrial sector, using the lure of gelt to convert the entirety of the planet’s industry to war-work. For every one point of Profit Factor the Explorers spend, they can increase the Strengths of four different locations or units by one each. • The Explorers invest a great deal of money and resources in a crash-program of orbital mine production. This is a risky investment, as Damaris does not have the facilities for such construction and thus the Explorers will have to spend a great deal of Gelt. However, if they chose to do so, they can increase the Strength in the Space location by one for every one Profit Factor spent.
 
@@ -927,8 +851,6 @@ make additional Skill Tests (see page 37-38). If the situation warrants, he can 
 
 There’s a chance that the Explorers were unable to get the support of the NPCs mentioned above. As stated in Act I, if the Explorers couldn’t deal directly with the NPC, they have an alternate avenue in the form of the supporting NPCs (as seen on the NPC Interaction Chart, page 26). If the Explorers have at least forged a relationship with the supporting NPCs, the GM should give them control of some units as he sees appropriate. For instance, half the ground troops and space forces available from the Rogue Traders are from Blitz, so if he supports them and Orleans does not, the Explorers should still have some forces at their disposal.
 
-41
-
 <!-- page 43 -->
 
 ## The Invasion Begins
@@ -942,8 +864,6 @@ arlord Snokgritz and his Ork horde are on their way to the planet Damaris, as th
 ## MISSIONS
 
 Each aspect of the invasion (space and ground) includes a listing of scenarios called “missions.” The missions are individual actions taking place within the invasion, and serve to both drive the narrative and give players the opportunity to personally effect the course of events. Missions are either Optional or Mandatory, depending on their importance to the overall story. However, the GM should consider these guidelines, rather than unbreakable rules. Even a Mandatory missions can be ignored if the GM has good reason.
-
-42
 
 Table 2–6: Invasion Timeline
 
@@ -977,8 +897,6 @@ The Roks are trying to land on the planet’s surface, and the Explorers are try
 
 The first attacks against the defences of Damaris have shown the Explorers and the other leaders of the Defence Council a great deal about the nature and tactics of the Orks they face. As plans are made to reconfigure the space–based defences to render them more effective, most of the non–essential ships are pulled back to a staging area near the Bulwark and reassigned to
 
-43
-
 <!-- page 45 -->
 
 #### THE CAPTAIN’S ORDERS
@@ -990,8 +908,6 @@ other sectors near the planet. Day 3 sees the Explorers and their ship amongst t
 Commander Reynolds hails your vessel with an emergency message. “Sirs! Our augurs have picked up echoes in the Immaterium, the wakes of several ships. They are close...strangely close...by the Emperor!” As he gasps, space before you heaves and ripples, and great glowing rents appear. Ork ships translate into realspace, right on top of your vessel!
 
 The Orks have staged a sneak–attack raid upon the ships of the staging area. To that effect, they have managed to rig their ships to exit the warp not only near the planet (reportedly a near–suicidal stunt) but within the middle of the small fleet amassed at the staging point. Emerging close to the Explorers’ vessel (and the pair of system defence ships escorting them) are three Ork Onslaught Raiders—aptlynamed ships that are perfectly designed for this type of attack. The ships are all rocked as a fourth raider attempts to exit the warp and explodes, the flare briefly rivalling the sun in intensity. Luckily the explosion is distant enough that no ships are damaged, but this should serve as a graphic reminder of the dangers of using a warp drive too close to a star. The GM is welcome to adjust the number of ships on either side, but the Explorers should have at least one system ship with them. The Ork ships should appear facing whatever vessels the Explorers have, and be 1d5+2 VUs away (roll separately for each). The Ork attack is an almost complete surprise. The Explorers can attempt to make a Difficult (–10) Command Test to rally their ship, otherwise their vessel counts as Surprised
-
-44
 
 during the first Round of combat. Any system ships count as Surprised. The goal of the Orks is to jump in and cause as much damage to the human fleet as possible before they are destroyed. None of the ships attempt to flee unless they are crippled, at which point they will try to disengage. The Ork ships target the system ship or ships preferentially. Obviously, the players lose a system ship (or two) if the Orks are successful, which effects future space defences.
 
@@ -1035,8 +951,6 @@ Listed below are the various ground missions and events that the Explorers encou
 
 As the fighting continues in space, eventually and inevitably a Rok penetrates the defences. When this happens, they can see the Rok plummeting to the surface in a fiery conflagration. Hundreds of Orks die in the process, but not enough to stop them from attacking the settlement below. When the first Rok manages to break through and crash into the surface, read or paraphrase the following:
 
-45
-
 <!-- page 47 -->
 
 #### MASSED COMBAT RULES IN GROUND MISSIONS
@@ -1052,8 +966,6 @@ A GM may notice that even with the massed combat rules, some of the ground missi
 You watch as the first Ork Rok slips past your defences and plummets into Damaris’ atmosphere. Spotters and allies on the ground report they can see the burning contrail of the Rok as it streaks across the heavens. The Rok hurtles towards Damaris City, shrugging off the impact of defence laser fire. Massive braking rockets and plasma drives fire for the last time, slowing it just enough as it crashes into the Damaris plains outside the city.
 
 Once the dust settles, any Explorer on the ground will be able to see (either via pict–feed or some other method) that the Rok is resting in its crater, vast swathes of smoke pouring off its ruined and glowing surface. The Rok is out of range of the gun emplacements on the city walls, and quickly hatches fly open and hordes of howling greenskins spill out onto the plains. The Explorers may want to bombard the Rok with their starship. In this case, the GM can allow them to try, (see page 41 for more information about orbital bombardments), but should remind them that it takes some time to manoeuvre their ship into position. In addition, now that the Rok’s engines are no longer providing thrust, the Meks on board seem to be setting up a series of power fields to protect it. Orbital bombardment may kill plenty of Orks, but may not destroy the Rok. This mission gives the players a taste of mass–combat, and uses a narrative approach to detailing it. As the great battle rages on, the Explorers find that they have their own adversaries to deal with. At various points throughout this encounter, the GM should describe the battle around them and its effect on the troops involved. He is free to embellish as much or little as desired (describing the screams and yells, the smell of cordite assaulting the nostrils, the odour of blood and charred flesh, the hot flash of las bolts streaking by, and more).
-
-46
 
 An emergency meeting between Governor Kapak and General Dante (and any Explorers on the ground) sees both the Governor and Dante pushing for a spoiler assault on the Orks as they marshal their forces on the plains. Dante wants to demonstrate the power of the Levy after a day of watching the space battle unfold, and the Governor simply wants to be seen as “doing something.” Unless the Explorers strenuously disagree, the Damaris Levy musters a small but potent force of tanks and infantry. Dante offers tactical command to the Explorers, if they wish. The attack forces issues out of the West gates, and assaults the Rok. As the Explorers close in on the Rok with their attack force, they run into a hastily assembled Ork force, mustering in the low hills of the plains. The Orks are mostly infantry, with some greenskins riding crude bikes and Gretchen lugging heavy artillery into place. However, the Orks’ biggest gunz aren’t in place yet, giving the Explorers a chance to strike. When the two forces meet, the Explorers are swept up in the middle—battle rages on all around them. There is sparse cover in the form of boulders and snow-covered scrub, but little else. For each Explorer present, they face 2 Orks, plus an additional 1d5 Orks. The Orks encountered are Ork Freebooterz (page 60). The GM is welcome to mix it up a bit by varying the Orks’ weapons and other equipment, or may use Ork stats found in other supplements. The GM is also encouraged to customise this encounter for his group. For example, he could have the Explorers rush to the aid of a hard-pressed group of Levy, target a group of Gretchen before they can bring their artillery to bear, or direct the fire of a Leman Russ tank into a massing group of boyz before jumping in to finish off the survivors. They could even direct (or fly) an air strike in a Fury interceptor, or land heavy weapons on a nearby hill using an Aquila lander. In addition, the Mass Combat rules are a perfect way to make the battle
 
@@ -1079,8 +991,6 @@ it fails, decrease one Damaris Levy unit and one Sphinx Heavy Guard unit by 1 St
 
 At this point, there are likely several Roks on the planet’s surface, depending on how well the war in space and the Offensive Operations have been going. This mission offers the Explorers a chance to destroy one personally. Damaris has a stockpile of powerful seismic charges, which should be enough to destroy one of the Roks. Auspex and geo–scans show the interior of the Rok consists mainly of hollow chambers. It’s presumed that these chambers house Orks, Gretchin, and their various equipment and systems. Should the Explorers decide to take on this mission, they infiltrate the Rok at night and can gain entry through one of the open hatches. The interior of the Rok is littered with dead Orks and Gretchin; many of them having been killed during the initial push to the planet and subsequent descent and crash. The entire place stinks with the smell of unwashed bodies, decaying corpses, grease, and promethium. Various squigs can be seen scurrying about as the Explorers pass. The Explorers have with them a total of four seismic charges (each weighing 15 kilos) that must be placed. The locations have been in–loaded to a dataslate the group carries with them. The GM is free to map out sections of the Rok, places the Explorers can come across as they go about their business. The charges need to be placed in specific locations, and finding them requires passing an Exploration Challenge with eight successes. In this Challenge, Concealment and Silent Move may be used as well as Exploration Skills. Every time the Explorers fail a roll during the Exploration Challenge, they trigger an encounter with the Orks within. Should they trigger an encounter, roll on Table 2–7: Encounters in the Rok. Once they have completed the Challenge, they manage to find their way out of the Rok and detonate the explosives within. Failing the Challenge
 
-47
-
 <!-- page 49 -->
 
 means that the Explorers must take 1d5+2 hours to re–orient themselves. Obviously, this means that there is a greater chance of encountering and fighting more Orks. One bit of luck for the Explorers is that the Rok is an incredibly noisy place, and the sounds of battle do not attract other Orks. Once the Explorers have set the charges they have a limited amount of time to escape before the charges detonate. They can flee out the way they came, or be picked up by a Valkyrie Assault Carrier (a VSTOL military air transport) from the Damaris Levy if they can reach the top of the Rok. As they fly away or flee the scene, the seismic charges detonate. A deep boom shakes the bones of the Explorers, reverberating through everything within several kilometres. For a long moment, the Rok appears unharmed, then a multitude of cracks run across the outer shell. In a matter of minutes, the Rok collapses into a massive pile of rubble, crushing all inside in a long, drawn-out roar. This mission eliminates one of the Roks on the planet.
@@ -1092,8 +1002,6 @@ means that the Explorers must take 1d5+2 hours to re–orient themselves. Obviou
 #### The Governor’s Speech (Day 9—Mandatory Mission)
 
 Governor Kapak rises to the challenges of the invasion far better than anyone expected. While he leaves military tactics and
-
-48
 
 planning to the Explorers and the Defence Council, he spends more and more of his time caring for the plight of Damaris’ civilians. At this point, his waking hours are spent directing civil defence units, organising civilian evacuations of threatened areas, overseeing the distribution of needed food and medical supplies, and to everyone’s surprise (including his own) he’s proven competent to the tasks. On the sixth day of the invasion he even opens the grounds of the governor’s palace to refugees. On Day Nine, Kapak contacts the Explorers. There is a lull in the fighting, and he suggests that a rousing speech to the citizenry might provide a needed morale booster. He would like to give one along with the Explorers. The reason for this is two-fold. Kapak believes such an action will boost morale, but he’s shrewd enough to want to associate himself with the Explorers as well, to boost his own popularity. If the Explorers agree, the Governor arranges a quick tour of some of the refugee centres, four stops each taking roughly thirty minutes. At each stop, a successful Difficult (–10) Charm or Command Test allows the Explorers to give a successful speech (Governor Kapak also gives a speech in turn). If the Explorer has Air of Authority, the test becomes Challenging (+0), and if he has Master Orator, the Test is Routine (+20). However, the real test involves General Dante. Seeing the Governor actually increasing in popularity, Dante decides to make a move against him. What he does depends on his relationship with the Explorers. If Dante and the Explorers are essentially allies (or at least have an amicable relationship), he moves trusted soldiers to the Governor’s Palace and arrests Kapak when he returns from his speech. The troops ask the Explorers not to interfere in “internal matters,” but do not provoke them. This is the most likely action on Dante’s part, as he does not want the Governor dead, just removed from office. However, if the Explorers have made an enemy of Dante, he sends an ambush team of assassins disguised as refugees (use the Levy stats, but replace lasguns with hellguns) to attack them during the speech. (If this attack fails, Dante does not press his coup attempt, but waits for another opportunity. The Explorers must investigate to learn who their attackers were. One promising lead is that each was a former member of the Levy’s 1st Regiment listed as “dead in training exercises.”) If the Explorers know about Dante’s plot and are not actively against it, he informs them beforehand. How this is resolved is up to the Explorers. However, they should keep in mind that removing Dante from command in the middle of a war could prove disastrous. The Levy is very loyal to their commanding officer (in game terms, removing Dante causes each surviving Levy unit to lose 1d5 Strength as soldiers desert and morale plummets). The Explorers can either support Dante’s coup or negotiate with him to abandon his coup attempt. They may even invent some creative way to deal with the problem, and the GM should allow any reasonable and well-planed idea a fair chance for success.
 
@@ -1121,8 +1029,6 @@ A very important shipment of ammunition and supplies is set to be delivered from
 
 INTO THE STORM presents the rules for using vehicles and high–speed chases. However, those rules aren’t necessary to run this mission. For those without access to that supplement, a stripped–down version of the chase rules is presented here. To represent the chase down the 70-kilometre stretch of highway, each driver makes a series of opposed Drive Tests. If the pursuer (the Orks) wins, they decrease the distance between the two vehicles by 10 metres per Degrees of Success. If the pursued wins, they increase the distance between the vehicles by the same amount (10m per Degree of Success). This continues each round until the distance reaches either zero or increases to 300 metres. If the distance reaches zero, the two sides make another Opposed Drive Test. If the pursuer wins, the Orks force the Explorers to pull over and stop. If the Explorers win, they increase the distance as mentioned above. During the Drive Tests, if either side rolls a 95–100, their vehicle careens out of control and flips off the road and crashes into an obstacle. Of course, firing from a vehicle moving at high–speed has challenges of its own, and all shooting from the vehicles (Ork and human) suffers a –20 penalty. When the Explorers arrive to drive the convoy, they are given what amounts to a massive ground truck with multiple (and gigantic) cargo trailers attached to it. To find out what weapons the rig is fitted with, see page 66. Even if not using the vehicle rules, the weapon profiles can be used as normal. Each one can be controlled by an Explorer at the back of the cab. If the group is not using the vehicle rules from INTO THE STORM, the GM can use the following rules instead. The rig can sustain 6 hits from an Ork weapon that inflicts at least 20 points of damage in a single hit. The Ork bikes are destroyed if they take a single hit from a weapon that inflicts at least 20 points of damage in a single hit. Ork buggies can take 2 hits. If this mission succeeds, the Explorers can restore 1d5 Strength to 4 different units of their choice by supplying them with needed supplies. If the mission fails, the GM reduces the Strength of 2 defending units of his choice by 2 as supplies run out.
 
-49
-
 <!-- page 51 -->
 
 #### WRENCH IN THE WORKS
@@ -1138,8 +1044,6 @@ The GM is welcome to come up with additional missions for his players to accompl
 ## THE ELDAR COME
 
 On Day 15, the Explorers come to the turning point in the midst of a gruelling war. Depending on how it has gone, they may be holding onto Damaris with iron determination, repelling each attack as it comes, or they may be pushed back on all fronts, about to be overwhelmed by a ravening horde. Either way, after three weeks it is apparent that
-
-50
 
 the greenskins are going to continue to attack indefinitely, so long as they have Roks to throw at the planet. Whether this leads the Explorers looking for a decisive stroke to end a lingering but persistent Ork threat, or a last ditch attempt to stave off defeat depends on how well the battle has gone. Knowing that the Roks are not Warp–capable, the Explorers will know that they are somewhere within the system, presumably the Frozen Reaches where the supply of Roks is nigh–infinite. However, they may not know exactly where Warlord Snokgritz has positioned himself and his horde. The Explorers can make a Hard (–20) Scholastic Lore (Tactica Imperialis) Test, or a Difficult (–10) Forbidden Lore (Xenos) Test to deduce that the Orks would most likely have set up their operation around a celestial body. Likewise, psykers with the Augury power can make use of that through a casting of the Emperor’s Tarot. The results will point towards the lost gas giant Skadi, somewhere within the dangerous asteroid belt at the system’s edge. Unfortunately, no one knows the current location of the gas giant deep in the outer belts of the system. The ice clouds of the Frozen Reaches mask its position, making its location by conventional means almost useless. As the Explorers are formulating a plan of action, their ship’s Master of Etherics reports an odd profile on their augur arrays. The data suggests that the craft, which is coming in– system, is an Eldar Aconite–class vessel. So far, all their hails have been ignored. Should the Explorers attempt to scan or hail the Eldar ship at this point they initiate communication with the Eldar vessel. Read or paraphrase the following:
 
@@ -1173,8 +1077,6 @@ You follow the coordinates the mysterious Eldar have sent to you, and find yours
 
 Once the Explorers have made their way to the coordinates provided by the Eldar, they find themselves standing near what appear to be ancient ruins—odd arches with strangely rounded and smoothed edges. Large smooth gems adorn the
 
-51
-
 <!-- page 53 -->
 
 archways, but they are as black as night—it’s as if the colour in them was drained away. Once the Explorers have had a few moments to look over the area, read or paraphrase the following:
@@ -1182,8 +1084,6 @@ archways, but they are as black as night—it’s as if the colour in them was d
 The silence is suddenly broken with the arrival of an Eldar male dressed in flowing purple robes, a featureless helm tucked under his arm and long blade strapped to his back. He is accompanied by a pair of Eldar Corsairs unlike any you have ever encountered before. Each of them is dressed in long coats adorned with talismans and trinkets, and each carries a shuriken catapult, deadly weapons that fire mono-filament disks. Following shortly behind this trio is the Eldar Captain you spoke with previously. She wears the robes of an Eldar Ranger, but as she approaches she pulls down her hood to reveal a mane of white hair and stormy grey eyes. There seems to be something almost feral about her, and you feel she is a dangerous foe to face in battle.
 
 Explorers trying to identify what group or factions the Eldar belong to can make a Very Hard (–30) Forbidden Lore: Xenos Test. If the Test succeeds, the Explorer is able to identify the Eldar as possible members of one of the various Corsair groups operating in the Koronus Expanse. If they manage to score at least one Degree of Success, they know the corsairs are from the Twilight Swords, the most prominent Corsair group in the Expanse. Jahanna appears to be one of the Twilight Swords as by her manner and bearing, though the robes she wears bear the runes of Craftworld Kaelor. The Twilight Swords are also known to have strong ties to the Kaelor Craftworld; in fact, many of its members hail from Kaelor. The male dressed in robes introduces himself as Bhaine Dhûn, of the Craftworld Kaelor. He speaks in fluent Low Gothic, with a lilting accent, almost as if he is singing. Bhaine states that he has come a long way to bring the Explorers information he feels is of grave importance. Bhaine explains that several months ago he received a vision concerning this area of space. In the vision he saw two groups going to war with one another: Orks and humans. While this is of little concern to him, he briefly saw premonitions of the future. For some reason, if the Orks won the war, it would herald a greater doom to come, ushering events that could prove disastrous for Craftworld Kaelor, and perhaps even the Eldar race. However, should the humans prevail at Damaris, they might well go on to avert this same doom. Bhaine Dhûn is unwilling to go into great detail e x p l a i n i n g t h i s
-
-52
 
 vision—and the truth is he knows little more than was is described above. In his mind, the humans should be willing to accept his aid because if they do not, the system they worked so hard to save will surely fall. He is certainly arrogant, but not to the point of being openly rude. So long as the Explorers do not unduly anger the Eldar, Bhaine Dhûn gives them the information:
 
@@ -1209,8 +1109,6 @@ The dense rocks and chunks of ice clear away to form a strange pocket of empty s
 
 To find the location of Snokgritz and his Rok facility, the Explorers that are in the craft need to initiate an Exploration Challenge. They will need a total of 6 successes as they search through the Jovian system surrounding Skadi, as detailed on page 263, of the ROGUE TRADER core rulebook. It takes the Explorers 6+1d5 hours to locate the moon in which Snokgritz and his horde are hiding out. Failing the Challenge simply means that the Explorers fail to locate the moon where Snokgritz is hiding. They may try again, but must cease Silent Running, meaning they have no chance of surprising the Orks. Once the Challenge is complete, read or paraphrase the following information:
 
-53
-
 <!-- page 55 -->
 
 As you enter into a high orbit of the gas giant, you see augur echoes on one of the screens. You’re not sure what is causing them and surmise it must signals bouncing off the numerous rocks and asteroids floating around this area. As your vessel silently swims through the void, you see what appears to be a small moon up ahead. However, as the image begins to resolve itself in your viewport, you see this is no moon...
@@ -1226,8 +1124,6 @@ Give the Explorers some time to look over the place and formulate some plan for 
 The massive Ork Kroozer sits in orbit above the moonlet like a silent predator of the deep oceans. It’s one of the largest Ork warships you’ve seen, and knowing Greenskin psychology, this likely means the Warboss is aboard. As you are about to depart the area with the information you and your augurs have gathered, you spot one additional vessel. As the Kroozer moves with the rotation of the moonlet, you get a better look at what is on the other side. A ship of sharp angles, covered in symbols and sigils that make you sick to your stomach just to look upon them. The ship appears to be a vessel of the Chaos Reavers.
 
 At some point, the Explorers can gather no further useful information about the site, and must return to their vessel. If the Orks discover them, an Onslaught pursues them back to the fleet before breaking off. The Explorers need to move fast in this case—if Snokgritz knows he’s been discovered, he recalls his entire fleet from around the system. As the Explorers have already scouted the path, they return without needing to make another Pilot Test.
-
-54
 
 #### PLANNING THE ATTACK
 
@@ -1263,8 +1159,6 @@ You watch as the shots from your ship lash out towards the vile xenos vessels in
 
 The Whisper of Anaris is a ghost ship with an ominous reputation. Its sighting is said to portend fortune or calamity in equal measure, and it fickly chooses to aid stricken vessels on occasion, only to turn and attack them in another encounter. More information on the Whisper of Anaris can be found on page 358 of the ROGUE TRADER core rulebook. The Whisper of Anaris is not here as a deus ex machina, although the GM can use it as such if the Explorers are too heavily outgunned for the battle to be a fair fight. Instead, the ghost ship arrives in the battle for completely different reasons. Its presence will be explained fully in the next two books of the WARPSTORM TRILOGY, but its presence at this point is two-fold. It can aid the Explorers if they are out matched by Snokgritz’s Kroozer, and its presence introduces it as a factor in the adventure trilogy. Be assured, the Explorers see more of the Whisper in the future. The Whisper of Anaris does not have stats, and cannot be killed. Any shots taken at it miss, baffled by the Eldar ship’s holofield. If the Explorers are doing perfectly well for themselves, the ghost ship enters the battlefield near an Ork raider vessel (provided there is one) and destroys it on its first turn with a massive salvo of pulsar lance fire (this should be an Ork ship that has not played a pivotal role in the battle, so the players do not feel cheated out of the kill.) Snokgritz’s Kroozer spends its next turn manoeuvring to engage the Whisper, firing as many weapons as it can at the ghost ship (which, of course, have no noticeable effect). This manoeuvre likely gives the Explorers a respite, and may even leave the Ork ship open to their own counterattack. If the Explorers need additional aid, the Whisper spends one additional turn firing on the Kroozer, dealing a third
 
-55
-
 <!-- page 57 -->
 
 of its remaining Hull Integrity as damage, and giving an automatic “Thrusters Damaged” critical (roll to see whether manoeuvrability is reduced, or if the Kroozer is unable to turn). Then the Whisper disengages and vanishes, leaving the final victory for the Explorers. When moving the ghost ship, the GM shouldn’t worry too much about applying proper Manoeuvre Actions. Just don’t move it more than 12 VUs in a turn, or turn more than twice.
@@ -1280,8 +1174,6 @@ At this point the Explorers can decide to follow–up and send a party over to i
 #### Boarding the Kroozer
 
 The Explorers may also decide that the best way to ensure their foes are dead is to see the life leave their eyes. By boarding the Kroozer, they can haul over melta charges or whatever
-
-56
 
 demolition devices they desire, and destroy the ship from within. This also allows them to make sure Snokgritz is truly dead. The Explorers can attempt to board the ship at any time during the combat, but the time that presents the least risk to them is when the ship has been disabled (0 Hull Integrity). Regardless of when or how they board the Kroozer, read or paraphrase the following once they are aboard:
 
@@ -1319,11 +1211,7 @@ Give the players the information found on Handout 71. The information indicates 
 
 0 (Success without any degrees of Success)
 
-2
-
 The packet of information recovered reveals that Warlord Snokgritz may have been a vanguard for Morgaash Kulgraz and his ship, da Wurldbreaka. If this is true, then a Waaagh! may be building to march across the entire Expanse.
-
-57
 
 <!-- page 59 -->
 
@@ -1336,8 +1224,6 @@ The Explorers also have a mystery to solve. Something on the world of Chorda’s
 ## EXPERIENCE AWARDS
 
 With the conclusion of THE FROZEN REACHES, the GM should award the Explorers the indicated amount of experience points based on the
-
-58
 
 tasks they completed—in addition to the usual experience they would earn for their actions. In addition to the awards suggested below, the GM should also reward each Explorer a Fate Point. After all, they have set foot on a path that will see them change the destiny of the Koronus Expanse, and need the extra edge for the forthcoming instalments of the WARPSTORM TRILOGY.
 
@@ -1364,8 +1250,6 @@ Common Endeavour, +2 Profit Factor, 1,850 Achievement Points Required Themes: Mi
 <!-- page 60 -->
 
 THE ORKS • DEFENDERS OF DAMARIS • NAMED CHARACTERS • VEHICLES • STARSHIPS • PLAYER HANDOUTS • ACHIEVEMENT POINT TRACKER
-
-59
 
 <!-- page 61 -->
 
@@ -1396,8 +1280,6 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Tracking (Int) +20. T
 #### GRETCHIN
 
 Gretchen, also known as Grots, are smaller, more devious greenskins than their Ork relatives, with a cunning mind and strong sense of self preservation. Their deviousness makes them dangerous, although their natural cowardice means they are typically only dangerous when they outnumber opponents. They typically handle the menial tasks Orks can’t be bothered with to avoid becoming an Ork’s next meal. Those on Damaris tend to be fairly good shots with their “grot blastas,” probably because their survival depends on it.
-
-60
 
 #### Gretchin Profile
 
@@ -1461,8 +1343,6 @@ The Damaris Levy is the world’s Planetary Defence Force, patterned loosely off
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Climb (S), Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Land, Walker) (Ag), Search (Per), Silent Move (Ag). Talents: Basic Weapon Training (Flame, Universal), Heavy Weapon Training (Bolt, Las, Launcher, or SP), Melee Weapon Training (Primitive), Nerves of Steel, Pistol Training (Universal). Armour: Guard Flak Armour (all 4). Weapons: Lasgun (100m; S/3/–; 1d10+3 E; Pen 0; Clip 60; Reload Full; Reliable), 3 Frag Grenades (9m; S/–/–; 2d10 X; Pen 0; Blast [4]), mono knife (1d5+3 R; Pen 2). Alternatively, one Levy trooper per every ten has one of the following Basic weapons: • Flamer (20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2Full; Flame) • Grenade Launcher (60m; S/–/–; Fires either Frag or
 
-61
-
 <!-- page 63 -->
 
 Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld Full; Inaccurate) Alternatively, two Levy troopers per every 20 are outfitted as a heavy weapons team (sometimes these are grouped into squads of six or ten weapon teams). They may then have one of the following Heavy weapons: • Man Portable Lascannon (300m; S/–/–; 5d10+10 E; Pen 10; Clip 5; Rld 2Full) • Heavy Stubber (120m; –/–/10; 1d10+5 I; Pen 3; Clip 200; Rld Full) • Missile Launcher (250m; S/–/–; Fires either Frag or Krak Missiles; 2d10 X; Pen 4; Blast (6) or 3d10+10 X; Pen 10; Clip 1 of each type; Rld Full) Gear: 2 spare clips for weapon, vox–bead, Levy uniform, Imperial Infantryman’s Uplifting Primer, 1 week’s worth corpse–starch rations, respirator.
@@ -1478,8 +1358,6 @@ The Skitarii are trained warriors of the Adeptus Mechanicus. Each has been modif
 (5) 40 40 40 40 30 30 35 30 15
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Climb (S), Common Lore (Machine Cult, Tech) (Int), Dodge, Search +10 (Per), Speak Language (Low Gothic, Techna–Lingua) (Int), Tech–Use (Int). Talents: Basic Weapon Training (Universal), Binary Chatter,
-
-62
 
 Bulging Biceps, Chem Geld, Heavy Weapon Training (Flame, Las, Launcher, or SP), Jaded, Lightning Reflexes, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Resistance (Heat, Fear). Armour: Skitarii Flak and Subskin Armour (All 6). Augmentations: Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant Traits: Hulking Weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. Choose: • Augmented Las-weapon (Basic; 75m; S/3/5; 1d10+4 E; Pen 1; Clip 100; Rld 2Full) • Precision Boltgun (Basic; 120m; S/2/–; 1d10+5 X; Pen 4; Clip 30; Rld Full; Accurate, Reliable, Tearing) • Heat Lance (Basic; 30m; S/–/–; 2d10+4 E; Pen 10; Clip 10; Rld 2Full; Recharge) • Rotary Cannon (Heavy; 40m; –/–/6; 1d10+5 I; Pen 3; Clip 240; Rld 3Full; Storm) • Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3Full) In addition, the Skitarii have a personal sidearm—either a Hellpistol (Pistol; 35m; S/2/–; 1d10+4 E; Pen 7; Clip 20; Rld 2Full) or a Shotpistol (Pistol 10m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Rld Full; Reliable, Scatter), and one melee weapon. This is either a Chainblade (1d10+7 R; Pen 2; Tearing, Balanced) or Mono-Great Axe (2d10+5 R; Pen 2; Unbalanced) Gear: Skitarii flak armour and robes, red–dot laser sight, extensive cybernetics, ammunition reloads.
 
@@ -1535,8 +1413,6 @@ More information on Jeremiah Blitz can be found on page 24.
 
 Movement: 5/10/15/30 Wounds: 26 Fate Points: 2 Profit Factor: 32 Skills: Awareness (Per), Charm (Fel) +20, Barter (Fel) +10, Command (Fel) +10, Commerce (Fel), Common Lore (Imperium, Underworld, Merchant) (Int), Deceive (Fel), Dodge (Ag) +20, Evaluate (Int) +10, Inquiry (Fel), Intimidate (Fel), Navigation (Stellar, Surface) (Int) +10, Pilot (Flyers, Space Craft) (Ag) +20, Tech-Use (Int), Speak Language (Low Gothic) (Int). Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Universal), Crack Shot, Deadeye Shot, Dual Shot, Gunslinger, Hip Shooting, Hotshot Pilot, Independent Targeting, Jaded, Last Man Standing, Leap Up, Mighty Shot, Nerves of Steel, Pistol Weapon Training (Universal), Quick Draw, Rapid Reaction, Two Weapon Wielder (Ballistic). Armour: Enforcer light carapace (body, arms, legs 5). Weapons: 2 Best-craftsmanship Bolt Pistols (3m; S/2/–;
 
-63
-
 <!-- page 65 -->
 
 1d10+7 X; Pen 4; Clip 8, Reload Full, Never Jams, Tearing) Gear: 2 pistol clips,1 gold Throne-gelt, lho-sticks, micro-bead. Lightning Shot: Blitz has honed his pistol skills to an amazing degree. Blitz may make Attack Actions (including Full and Semi- Auto Attacks) with pistols as Free Actions, rather than a Half or Full Action. He is still limited to one Attack Action per Round.
@@ -1564,8 +1440,6 @@ More information on Governor Kapak can be found on page 21.
 23 22 25 30 30 43 46 37 50
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Blather (Fel) +10, Carouse (T) +20, Charm (Fel) +20, Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +20, Gamble (Int) +20, Literacy (Int), Scrutiny (Per) +20, Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Decadence, Good Reputation (Administratum), Light Sleeper, Master Orator, Melee Weapon Training (Primitive, Universal), Paranoia, Peer (Administratum, Nobles), Pistol Weapon Training (Universal), Total Recall.
-
-64
 
 Armour: Reinforced robes (all 2). Weapons: Modified Belasco Duelling Pistol (45m; S/–/–; 1d10+5 E; Pen 5; Clip 3; Rld Full; Accurate, Reliable). Gear: Data-slate, fashionable wardrobe, 5 doses of obscura.
 
@@ -1633,8 +1507,6 @@ More information on Thrace can be found on page 26.
 
 Movement: 3/6/9/18 Wounds: 19 Skills: Awareness (Per)+20, Ciphers (Underworld) (Int), Command (Fel) +10, Common Lore (Adeptus Arbites, Imperium, Underworld) (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag), Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (S) +20, Literacy (Int), Scholastic Lore (Bureaucracy, Judgment) (Int) +20, Scrutiny (Per) +10, Shadowing (Ag) Speak Language (Low Gothic) (Int), Tracking (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Combat Sense, Die Hard, Disarm, Duty Unto Death, Enemy (Underworld), Foresight, Hatred (Criminals), Iron Discipline, Melee Weapon Training (Universal), Mighty Shot, Rapid Reaction, Rapid Reload, Sprint, Takedown, True Grit, Total Recall, Unremarkable, Whispers. Armour: Enforcer Carapace (All 5). Weapons: Hand Cannon with Amputator Shells(35m; S/–/–; 1d10+8 I; Pen 2; Clip 8; Rld Full, Tearing), Shock Maul (1d10+3 I; Pen 0; Shocking). Gear: Micro-bead, respirator, chrono, uniforms (dress, undress, working), preysense goggles, hand-held auspex, magnoculars, multi-key, manacles, pict recorder.
 
-65
-
 <!-- page 67 -->
 
 #### ASTROPATH KEVIL STASYS
@@ -1660,8 +1532,6 @@ A massive, twenty-wheeled transport, ore haulers handle much of the bulk transpo
 #### Weapons
 
 1 Gunner–operated Right Autocannon: (Facing Front/ Rear Right, Range 300m, Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 60, Reload 2 Full). 1 Gunner–operated Left Autocannon: (Facing Front/ Rear Left, Range 300m, Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 60, Reload 2 Full).
-
-66
 
 #### Special Rules
 
@@ -1737,8 +1607,6 @@ Port/Starboard/Fore/Aft Macrocannon Broadsides: (Macrobattery; Strength 5; Damag
 
 Space Station: The Bulwark does not have a Manoeuvrability Rating or a Speed, and does not move under its own power, or even rotate. It also does not require warp engines, a Gellar Field, or plasma drives to function. Command and Control Facilities: Every turn it can grant a +5 bonus to Ballistic Skill Tests to fire ship weaponry to all ships within 5 VUs, or to its own weapons.
 
-67
-
 <!-- page 69 -->
 
 #### ORDAINED DESTINY
@@ -1764,8 +1632,6 @@ Gilded Hull: Some captains place opulence and style over substance and protectio
 #### ORK ONSLAUGHT RAIDER
 
 The stats for this ship can be found on page 209 of the ROGUE TRADER core rulebook.
-
-68
 
 #### DA RIPPA’
 
@@ -1847,8 +1713,6 @@ Space Station: The Rok Production Facility does not have a Manoeuvrability Ratin
 
 These are small, non–Warp-capable ships that patrol the Forsellis system for pirates and raiders. Their main role is to support the Bulwark station. Use the stats for the Wolfpack Raider, on page 209 of the ROGUE TRADER core rulebook.
 
-69
-
 <!-- page 71 -->
 
 #### THE REAVER
@@ -1893,8 +1757,6 @@ Martial Pride: The ship itself hungers for glory in war, granting a +5 to all Ba
 
 Transmit? Y/N – Y Re-Route Message? Y/N – N Delete Message? Y/N – N
 
-70
-
 <!-- page 72 -->
 
 >>>>>Emergency Action Message<<<<< TRANSMITTED: Damaris DESTINATION: Wide-projection Astropathic Transmission. DATE: 358.816.M41 TELEPATHIC DUCT: –Astropathic Choir- AUTHOR: Governor of Damaris: Honourable Lord Belkan Kapak, 20th Heir of the Damaris throne, Lion of The Highland Fields. ENCRYPTION LEVEL: Non +++++ BEGIN MESSAGE +++++ To all available Imperial and affiliated Rogue Trader vessels within range. Being a loyal system to his most Holy Majesty the Emperor of Man, Governor Kapak requests the aid and succour from Imperial assets against the Xenos-threat known as the Ork. Damaris is preparing to resist an Impending invasion by the wretched greenskins who are massing outside of the system. We ask for any assistance in the form of ships, supplies, manpower, arms and expertise so that we may protect one of the Emperors worlds from the depredation of this horrid and unclean horde. Govenor Kapak in his most magnanimous foresight promises to reward any such aide with the wealth of his planet. Know that Damaris is a rich planet, and will reward her allies greatly. ++++++ END MESSAGE ++++++ Re-Route Message? Y/N Delete Message? Y/N
@@ -1903,11 +1765,7 @@ The following manuscript was not written in the orkoid glyph language (possibly 
 
 Dis ‘ere is da log of da Great Kaptin Snokgritz, who’z betta’ dan Morgash or any o’ da udder Orks of ‘Undred-’Undred Teef! Dayz Won: We’z leavin’ ‘Undred-’Undred Teef coz I says so! I’z takin’ my boyz an ma kroozas wif me! Morgash or one o’ dem udder Bosses is gonna smash da ‘eads of da rest and take over da ‘ole place! I’z leavin wif my boyz so I can be da Boss! Once I crushed da ‘ole Kosmos, Morgaash an’ da udders will know I’z da biggest and da greenest, and I’z gonna be da Warboss! Dayz Too: We hit da supply wagonz of da dogfaces. Dey tried ta fight, but dey were no match fer da boyz! We set da burnas to der kroozas, took some slaves, and da lootaz got a haul! Dayz Lotz: Da Fleet was attacked by a bunch of toofies! Dey fought ‘ard, dey boarded our kroozas an’ brought da fight to us! Some of da boyz got ripped up by da toofies, but I’z got da boss’s ‘ead wif my choppas! Da boyz all know I’z da Boss now, coz I got’s da toofie’s ‘ead fer my bosspole! Dayz Manyz: We’z found a ‘umie world wif no ‘umies left! We found some kaos freebootas, but couldn’t smash ‘em coz dey knew of anudder ‘umie world wif lots of loot and booty! We made ‘em show us where da world fer plunderin’ is! I don’ trust ‘em, coz I’z cunnin, but I can jus’ smash ‘em if dey make trouble! Da plunderin’ world looks ded ‘ard, and da ‘umies look like dey’z gonna put up a good fight! Da boyz is ready fer fightin, so I’z gonna come up wif a cunnin plan ta crush da ‘umies! Dayz Morez: I’z gots a plan! We’z takin’ a ‘umie outpost an’ I’z busy lootin it. I’z sent my meks ahead ta da ‘umie’s world ta build roks. When I get there, I’z gonna fill da roks wif boz an’ huck dem a da ‘umie’s world! We’z gonna swamp dem wif Orks, an once da boyz get smashin’ an’ choppin’, we’z gonna crack da ‘umies easy! y crew of “Gelt”) with m perhaps means eeth” (“Teeth” The Hundred T undred Upon s known as “H leave the world ave decided to Day 1: I h dominance given time, ly establish his tes will assured other Ork pira haps one of the orgaash or per f battleships. M and my fleet o Orkoid Xenos tes will have to bear other Ork pira rgaash and the gh worlds, Mo I conquer enou omotion. Once for my own pr be little chance and there will a. rmad he entire Ork a nfluence over t ition to exert i ally be in a pos r, and I will fin as a commande y competence witness to m t our military prowess, empted to resis avan. They att ition) trade car xis (best suppos d across a Stry e have stumble great fortune w Day 2: With e in the void. eir ships ablaz eed and left th ned what we n have requisitio he conflict. We nprepared for t but were u in advance of our own ing our vessel esistance, board a competent r ldiers mounted ition). Their so ol (best suppos cked by Rak’G Day ?: Atta fell before my blades. combat and he leader in single but I met their in the conflict, were wounded of my soldiers eir hull. A few breaching of th f leadership. ass to my rod o d his cranial m I have adde ed by “Kaos” (possibly d were influenc s who remaine e. Those human ed for some tim been abandon e now orbit has uman world w Day ?: This h anted them mercy in I gr ally, however, the crew. Fin orale amongst ans to boost m them as a me mplated killing owers. I conte Ruinous P can always return and on is dubious I their informati ile my trust in ith riches. Wh ar more ripe w es of a target f the co-ordinat exchange for ly, well defended. Our s, unfortunate nto our hands i they have put i hy. The world es untrustwort prove themselv ge should they exact my reven s. ance at succes t is to have a ch as possible if i e as aggressive plan must b riest equivalents ahead ed xenos tech-p echnically skill several of the t nd thusly sent f acquisitions a the logistics o distracted with Day ?: I was n the planet. Within upo arby to descend ger asteroids ne veral of the lar will prepare se red world. We st of the treasu for our conque to prepare t of attrition. with the weigh ill bury them ar. My forces w ers armed for w stone but soldi s will find not the defender
 
-71
-
 <!-- page 73 -->
-
-72
 
 TM
 

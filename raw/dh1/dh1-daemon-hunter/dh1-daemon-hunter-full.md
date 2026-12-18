@@ -125,8 +125,6 @@ Printed in China
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-2
-
 <!-- page 4 -->
 
 ## Contents
@@ -153,8 +151,6 @@ The Nature of Daemons ...................................................... 80 
 
 Grey Knights in Your Campaign .....................................104 Origins of the Grey Knights ............................................104 Grey Knights in the Calixis Sector ..................................106 Grey Knights in Dark Heresy ...........................................107 Creating a Grey Knight Character...................................107 Grey Knight Advancements ..............................................110 Space Marine Implants ......................................................111 General Grey Knight Career.............................................112 Grey Knight Career Advances ..........................................112 Grey Knight Psychic Training ..........................................117 Grey Knight Specialisations .............................................121 Strike Squad Grey Knight .................................................122 Purgation Squad Grey Knight ..........................................124 Grey Knight Purif ier ..........................................................126 Grey Knight Psychic Discipline .......................................128 Grey Knight Wargear ........................................................130 Rare and Precious ..............................................................130 Nemesis Force Weapons ....................................................130 Armour ................................................................................133 Other Equipment ...............................................................135 Grey Knights in Campaigns .............................................136 Character Strength .............................................................136 Interludes.............................................................................137 Grey Knight Ascension Campaigns .................................138 Daemon Record Sheet .......................................................141
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -164,8 +160,6 @@ Grey Knights in Your Campaign .....................................104 Origins o
 –Common axiom of the Ordo Malleus F
 
 rom beyond reality, Daemons incessantly scrabble and claw at the minds of mortal men. The evil bubbling forth in the souls of the heretical constantly strains at the seams of the very fabric of space and time. Even the smallest tear can spew pure Chaos into realspace and threaten entire planets with destruction. From one breach, enough foul beasts may pour forth to consume and damn billions of Imperial souls. Through the grace of the God-Emperor, humanity is kept from falling into darkness. His chosen warriors, the Inquisitors of the Ordo Malleus and Space Marines of the Grey Knights, stand at the edge of the abyss. They stare into the maw of Chaos, and yet remain pure, shielded by their faith and sense of duty. They are the light of the Emperor and the hammer of judgment to the impure. The Inquisitors of the Ordo Malleus call upon the greatest weapons of mankind in their never-ending war. Cells of Acolytes risk body and mind to defeat the cultists and heretics who threaten to summon forth Daemons from the Warp. The Inquisitors themselves tirelessly toil to hunt down powerful sorcerers and Daemons. Failure can mean the death of an entire planet’s population, and the corruption may even spread to nearby systems like a plague. If the Inquisition fails, overwhelming force is called for — and none are better at that than the Emperor’s chosen warriors, the Grey Knights Chapter of the Adeptus Astartes.
-
-4
 
 ## What is in this Book? D
 
@@ -235,8 +229,6 @@ Praise The Emperor for His sacrifice, as He endures, so shall we.
 
 We who are Hunters of Daemons, shall strive in His name eternally.
 
-6
-
 ## The Enemy Beyond
 
 “Some have said that the Daemon can be vanquished and overcome with the power of sorcery. Can we believe it? Can you believe that your petty magics will cast down this thing of night, this lordly servant of Chaos? It is the foolish hope of babes and dribbling ancients that their weak cries can rule the world and stand against the cold-hearted Truth. ”
@@ -255,13 +247,9 @@ The history of the Inquisition and its Ordos is a secret kept from all but the m
 
 The Inquisition is held to have its origins in the immediate aftermath of the Horus Heresy. It is said that even when the Emperor bestrode the worlds of Man, there were those who moved in his shadow, ensuring his proclamations were enacted and that those who spoke against him were silenced. Whether, or to what extent, these men and women were sanctioned by the Master of Mankind is likely never to be known. But soon after the Siege of the Emperor’s Palace, when the Father of the Imperium lay wounded unto death and awaiting the construction of the Golden Throne, these secret servants gathered in council. Though none of the words spoken that night were recorded, it is thought that the foundations of what would one day become known as the Holy Ordos of the Emperor’s Inquisition were laid. The conspirators swore terrible oaths, binding their very souls to the future of Mankind, which had so nearly been consumed by the treachery of the fallen ones. Never again, they swore, would the fate of the human race be entrusted to men such as those who had turned to the Ruinous Powers. The Inquisition set itself above all others, recognizing solely the authority of the High Lords of Terra, and then only with certain caveats. By the time these first masters of the Inquisition made themselves off icially known to the High Lords, the tendrils of their influence reached everywhere, inextricably interwoven into the power structures of the nascent Imperium. How these secretive men and women convinced the new leaders of the Imperium, including the surviving Primarchs of the Space Marines, of their self-appointed mission will never be known. Some claim that the early Inquisition deliberately set itself apart from Roboute Guiliman and his fellow Primarchs, viewing these super-beings as just as dangerous to the future as their fallen kin. Others believe that the Inquisition only made itself known to the High Lords once the last of the Primarchs was lost, when by that time there was no choice but to accept its existence.
 
-7
-
 <!-- page 9 -->
 
 Over time, the Inquisition expanded and divided many times over, forming numerous Ordos, each concerned with the war against a particular threat to Humanity’s existence. In the aftermath of the Horus Heresy however, there was but one all-important foe—the Great Enemy, Chaos. Thus, the majority of Inquisitors focused on hunting down those followers of Chaos who still hid and plotted across the ruined Imperium. While the Traitor Legions had f led to the Eye of Terror, their erstwhile allies and followers were everywhere. Some attempted to hold out on citadel-worlds and in pocket empires, while others shrank back into the shadows, hoping to wait out the attentions of the Inquisition and return once it had grown lax. But wherever the armies of Mankind went, there too went the Inquisition, often in secret but occasionally openly. One world at a time, they eradicated the taint of Chaos, so that the gargantuan task of rebuilding the shattered realms of the Emperor could begin. To the Inquisition, simply defeating the foes of Mankind was insuff icient. They insisted that not only should an enemy’s works be cast down, his followers put to death, and his teachings expunged, but also every memory and record that he had ever existed had to be destroyed. The Inquisition understood, as no others at the time could or would, that the true threat of Chaos was spiritual. It was a rot in the soul of Mankind, and the merest heretical thought might be sufficient to summon it into existence. Thus, the Inquisition took it upon itself to purge all memory and knowledge of Chaos from the population. At first they used mind-wiping machines, but too many had faced the servants of Chaos to be processed in such a way. Soon, entire armies that had fought against Chaos were themselves purged; sometimes bombed from orbit by unregistered killships, sometimes falling prey to eff icient, gene-coded viruses. Space Marines and the Titan Legions avoided the worst of the Inquisition’s attentions, though even they were occasionally forced to submit to cerebral scrubbing procedures. With Chaos mostly eliminated from living memory, the nascent Inquisition turned its attentions to historical records. Archives and data-mills were seeded with self-replicating data-killers, keyed to hunt down and destroy all reference
-
-8
 
 to Chaos and its servants. While the cogitation-engines of the Administratum were purged silently from within, entire archives of physical records were put to the torch. A few radical Inquisitors have even claimed that in a single year, ninety percent of the sum total of Mankind’s knowledge burned. Entire libraries were destroyed in order to purge a single tome relating to the Ruinous Powers. Some attempted to spirit away any texts they could, regardless of whether they were tainted by Chaos, clinging to the belief that knowledge and understanding would somehow prove Mankind’s deliverance. These fools were declared heretics and ruthlessly hunted down, their bodies thrown to the pyres that burned across the length and breadth of the Imperium.
 
@@ -285,8 +273,6 @@ the Horus Heresy and the foundation of the Holy Ordos of the Inquisition, the in
 
 As the Age of Redemption passed and the Imperium entered the tumultuous time of Waning, rebellion, anarchy, and Chaos once more threatened to consume the worlds of Man. Chaos is again in ascendance, with more incursions from the Warp occurring with each passing year. The servants of the Ordo Malleus stand against the tide of damnation that is steadily waxing, and alongside them stand the ultimate champions of Mankind—the Grey Knights. At times it seems the Ordo is set to tear itself apart from within, but ultimately, its servants stand united against the servants of Chaos, whoever they are and wherever they may be found.
 
-9
-
 <!-- page 11 -->
 
 ## THE CALIXIAN MALLEUS
@@ -296,8 +282,6 @@ As the Age of Redemption passed and the Imperium entered the tumultuous time of 
 –Engraving over the entryway of the First Cloister T
 
 he Inquisition is a supremely flexible and fluid institution, and although its members maintain impossibly convoluted webs of power and influence that stretch from one end of the Imperium to the other, its actual organisation is purely a matter of circumstance and convenience. In some sectors of the Imperium, an individual Inquisitor might operate for decades without ever hearing of the existence of another Inquisitor working in the same area. In other regions, groups of Inquisitors come together to establish rigid but highly localised power structures, some lasting only the lifetimes of their founders, others enduring for centuries. The structure of the Ordo Calixis, the term by which the Inquisitorial Ordos active in the sector are known, is a response to the nature of Calixis itself. While other sectors are riven by rebellion, invasion, or anarchy, Calixis seethes with intrigue and conspiracy, and so the nature and number of Inquisitors operating there, and the manner in which they organise themselves, ref lects this. Unusually for many sectors, the Ordo Calixis operates visibly, and maintains the imposing and fearful Tricorn Palace on Scintilla as its base of operations. Within the palace, members of the Ordo come together to coordinate and debate their actions in the body known as the High Council of the Calixian Conclave. The chair of this august body is Inquisitor Lord Aegult Caidin, an individual who keeps his true identity secret from everyone, even his closest aides, and is rarely seen outside of the council chamber. Inquisitor Lord Caidin is an enigma, even to the members of an organization known
-
-10
 
 for deceit. It is said that one of the reasons he maintains his secrecy is so that he might walk unseen amongst the peoples of the Imperium and the ranks of the Inquisition. Some say he is everywhere, and that he sees and hears all that transpires within the dark halls of the Tricorn Palace. Veteran Inquisitors might dismiss such a rumour as intended merely to cow the lesser Acolytes, but others are not so sure. Some even whisper (with one eye on the shadows) that Inquisitor Lord Caidin might have multiple identities, and that several notable f igures within the Ordos Calixis could all in fact be him. While he has never publicly stated his allegiance to an Ordo, Inquisitor Lord Caidin is in fact a member of the Ordo Malleus, and a very senior one at that. The Ordo Malleus has always been concerned with monitoring the Inquisition itself for signs of corruption brought about by the very enemy its members seek to defeat. Caidin’s name is linked with a number of very high profile internal purges, in which senior members of the Inquisition have been exposed as traitors, heretics, or worse. The fact that Caidin must surely have made many terrible enemies in the process goes a long way towards explaining his obsession with secrecy. Lord Caidin arrived in the Calixis Sector over two centuries ago, and even then he hid his face and shunned the company of his peers. He carried with him a mandate, to take on the leadership of the Ordo. Though none could deny his claim to authority, many in the High Council bitterly resented Caidin’s assumption of power, since they aspired to the appointment themselves. In the years that followed, many attempts were made to mobilize opposition to Caidin’s rule. Some factions, notably the Phaenonites and the Oblationists, came out against him, while many Inquisitor Lords plotted independently. Attempts were made to learn something of Caidin’s past, and a few found tantalising clues of his involvement in calamitous events elsewhere in the galaxy. Some believed he was the Deliverer of the Perf idian Gap, who led a hundred Imperial Guard regiments to their doom yet returned victorious from the hell-worlds of that region. Some thought he was the power behind the forces barring the Gates of Fire. One rival claimed Caidin had f led to Calixis from a war-torn region on the other side of the galaxy, utilizing the Warp gate known as Van Grothe’s Rapidity, or perhaps some other, as yet undiscovered, gate on the Eastern Fringe to f lee his enemies.
 
@@ -321,15 +305,11 @@ We, the Order of the Hammer, shall delve into the dark shadows.
 
 We shall seek out the Tainted, we shall pursue the vilest evil.
 
-11
-
 <!-- page 13 -->
 
 ## The seVen CloisTers
 
 The Seven Cloisters are the largest of the Ordo’s bases in the Calixis Sector. The details of the construction of the Cloisters are long lost, and not even the senior Masters know who built them or why. Each takes the form of a fortified tower constructed of an inert material so dark that it appears to be as solid shadow. The walls are laced with the same material used in the construction of ‘psyk-out’ weapons, making them utterly impregnable even to the most powerful of psychically gifted minds. Furthermore, every surface is inscribed with potent warding glyphs, ensuring that even the most cunning daemonic entities cannot cross the threshold. All of the Seven Cloisters are filled with endless dark passageways and chambers and their walls are adorned only with warding runes, spidery votive script, and mouldering purity seals. Inquisitors come and go from the Cloisters as they will, using the base for a time before moving on. Only the oldest of Ordo Malleus veterans reside there for any length of time, generally those wounded in body, mind, or soul in the pursuit of their duties and unable to take to the field. Sealed archives and repositories within them hold tomes and artefacts recovered by the Ordo in the course of their duties and deemed both too dangerous to be allowed to fall into any other hands and too potent to destroy. The deepest vaults contain the Ordo’s most holy relics—weapons, armour, and icons wrought in ages past to bring death to daemons. Other areas within the Cloisters contain excoriation chambers where heretics are interrogated and judged, as well as shielded vaults built securely and strongly enough that a bound Daemon could be held within, for a short while at least. The exact location of each of the Seven Cloisters is one of the Ordo’s closest guarded secrets, and even the most senior of Masters knows only of three or four. Most Proctors know of only one or two, while many ordinary Inquisitors may not be aware of their existence at all. If the duties of an Acolyte bring him to one of the Seven Cloisters, he is typically kept ignorant of its true location and purpose, lest the untried servant inadvertently betray one of the Ordo’s greatest secrets. The greatest of the Seven Cloisters, called the First Cloister, is located on the moon of an unnamed world on the outskirts of the forbidden Threnos Zone. The reason for the First Cloister’s location so close to such a dire region is an unknown even to the Masters of the Council. The Wandering Cloister is situated on an empty space hulk drifting in the open void coreward of Fenksworld, technically beyond the border of the Calixis Sector. The Lost Cloister is exactly that—its existence is referred to in various secret tomes, but it has never been located. Many servants of the Ordo Malleus have sought out the Lost Cloister, but to date none have succeeded in their quest. Some now believe the Lost Cloister never actually existed, and that it was created to distract the foolhardy and
-
-12
 
 send them on long, hopeless quests where they could do no real damage to the Ordo’s operations The Forbidden Cloister is located not within the boundaries of the Calixis Sector, but within the depths of the Maw, the passage through the Warp storm that leads to the Koronus Expanse out amongst the Halo Stars. This Cloister was built long before the passage was opened up to exploration. Since travel began through the Maw, it has earned a dark reputation amongst Rogue Traders and other travellers. Passage through the Maw is a perilous enterprise, and many vessels have foundered in its depths. Several have attempted to limp to the dead world which the Forbidden Cloister orbits, and been destroyed without warning by the Cloister’s defences. While no off icial notices have ever been issued, it is generally held amongst voidship captains that this world is to be avoided even in the direst of emergencies. The Screaming Cloister is so called because it has fallen to daemonic incursion. Centuries ago, a Radical daemon hunter attempted to summon and bind a Greater Daemon, believing that within the warded fortif ications of the Cloister he would be able to master it. Sadly, he was wrong, and the daemon and its servants consumed the Inquisitor’s soul and then killed every other person in the Cloister. The final act of the last Acolyte alive was to seal the Cloister from within, setting its wards so that nothing could escape. It is said that the screams of tormented souls can be heard resounding in the Warp for light years around. The location of the Screaming Cloister has been purged from many records, though the task is not yet complete. It is located on a barren planetoid in the empty reaches of the Markayn Marches.
 
@@ -349,8 +329,6 @@ Any holding used exclusively by the Ordo Malleus and smaller than the Seven Cloi
 
 Similar to the majority of Inquisitors, the servants of the Ordo Malleus Calixis maintain extensive private holdings. Even within a single Ordo or Chamber, conf lict can erupt between the adherents of different creeds. Many Inquisitors find it necessary to withhold the details of facilities they have built for themselves in order to improve their chances of weathering the storm of internecine war. These holdings range from sealed habs high atop hive city spires to isolated manses deep in the wilderness. Some are staffed by the Inquisitor’s own household followers, and some host entire private armies. Few Inquisitors are foolish enough to imagine their peers are not aware of at least some of their holdings, but most seek to keep the existence of at least one a secret.
 
-13
-
 <!-- page 15 -->
 
 ## SCHOLARIATE AT ARMS
@@ -360,8 +338,6 @@ Similar to the majority of Inquisitors, the servants of the Ordo Malleus Calixis
 –The Book of Exorcisms, The Verses of Inquisitor Enoch T
 
 he Scholariate at Arms is a Chamber of the Ordo Malleus Calixis, and its members are amongst the most driven and successful of all of the many Inquisitorial cells active in the Calixis Sector. The Scholariate has existed since the foundation of the Calixis Sector. It operates from an extensive complex in the Tricorn Palace on Scintilla, as well as other facilities across the sector. The current Proctor of the Chamber is Inquisitor Lord Ghankus Dhar, a man who has served as a Master of the Council on at least a dozen occasions, and is said to be as close to Inquisitor Lord Caidin as it is possible to be. Lord Dhar is a highly militant Inquisitor and a veteran of numerous battles against the Ruinous Powers; he rules his Chamber with a will as hard and unyielding as granite. Though a renowned servant of the Ordo Malleus, Lord Dhar has never revealed which, if any, of the factions he
-
-14
 
 supports. No outward clues of his allegiance can be discerned, and it is not even clear what side of the Puritan/Radical divide he occupies. Some have suggested that Ghankus Dhar is a member of an otherwise unknown faction, and that he always leads his Chamber in such a way as to advance his creed. In truth, the Scholariate has always been led by men and women such as Dhar: truly rare individuals able to cast off the shackles of factional adherence and place the Ordo above all. What makes Dhar’s Chamber so unusual is that it appears to consist of Inquisitors drawn from many different factions, both Puritan and Radical. Ordinarily, Inquisitorial cells and the Chambers of the Ordo Malleus Calixis are drawn from individuals of the same broad doctrinal leanings, yet this is not the case with the Scholariate at Arms, and never has been since its inception a thousand years ago. While it might appear that such an arrangement could only succeed if Inquisitors of the same mindset as the Master in Chamber can be pooled together, this is not the case. The members of the Scholariate are in fact bitter rivals, ever striving to outdo one another even in the face of impending doom. Some say that this arrangement creates a dynamic tension that is the source of the Scholariate’s strengths. Others believe the Chamber is some bizarre experiment, or even worse a plot to undermine the Ordo by setting the factions against one another in the worst possible way. Whatever the truth, the results are undeniable—the Scholariate at Arms has been counted amongst the most successful Chambers of the Ordo Malleus Calixis since its inception.
 
@@ -381,13 +357,9 @@ duty. Most of the twenty-three Inquisitors are the masters of extended networks 
 
 Each of the twenty-three Inquisitors in the Chamber of the Scholariate at Arms is by ancient tradition granted a title relating to the role he is expected to play within the Chamber. There are in fact off icially two hundred of these roles, but as the Chamber’s membership is f ixed at twentythree, only a portion of them are filled at any one time. These roles include the Armourer in Chamber, Archiver in Chamber, and Exorcist in Chamber, the responsibilities of which are largely self-evident. Many more, far less clear titles exist, including Inquisitor Pursuivant, Recaller, Writer of Names, and Master of Seals. While the holder of each appointment
 
-15
-
 <!-- page 17 -->
 
 bears authority and responsibility in a specific field whilst gathered in Chamber, all members except for the Proctor are equal outside of it. Thus, an Inquisitor may be granted access to the Scholariate’s armoury-vaults by the Armourer in Chamber, only to turn his weapon upon the Armourer later on. It appears that this arrangement is understood and accepted, and the traditions adhered to, regardless of the doctrinal stance taken by the holder of each rank. The holders of many of these titles have particular areas of responsibility. Often their own cadres assist them in their duties, but in many cases the Inquisitors are entirely unaware of their master’s role. The Armourer in Chamber, for example, is responsible for the maintenance of the Scholariate’s most
-
-16
 
 potent relic-weapons (though only the Keeper of the Key is able to grant access to the armoury-vault). Many of the Acolytes serving under the Armourer in Chambers are tasked with assisting him in his work. The Warden of Writs maintains extensive archives on behalf of the Scholariate, and his cadre includes a great many adepts and savants. Conversely, the Writer of Names is a lonely role, the holder responsible for recording the many names of the Warp entities the Scholariate has slain. This task is too dangerous to involve even the most skilled and trusted of Acolytes, and so is always performed in isolation.
 
@@ -400,8 +372,6 @@ The Chamber maintains dozens of holdings across the Calixis Sector, most of them
 get to them, but not so close to densely inhabited centres of population that should the facility be compromised great damage would be done. For example, a Pandaemonia is maintained on Scintilla, the capital world of the Calixis Sector and seat of its government, several hundred kilometres out into the ash wastes and well hidden from prying eyes. Other Pandaemonia are situated in interplanetary space, on otherwise barren worlds, or in the trackless depths of a Death world jungle, all distant and hidden, yet easily accessible to the Scholariate due to their locations along key Warp conduits. Unlike the Seven Cloisters, the locations of the Pandaemonia are an ‘open secret’ within the upper echelons of the Ordos Malleus Calixis, and even within the wider Ordos Calixis. This is because any Inquisitor or Acolyte may be faced with a daemonic incursion, regardless of which Ordo he is a member of, and may therefore have need of the ability to bind the daemon within a Pandaemonia. This is generally achieved by way of a temporary binding, where the daemon is locked within some form of vessel, either an object or a being. The vessel is then transported to one of the Pandaemonia before being interred within the infernal engine. The process utterly destroys the physical body of the vessel, whatever form it took, and the thing within is released into the engine’s arcane binding matrix. The devices are also used to destroy tainted relics such as daemon weapons. The weapon itself is shattered and the fiend within it trapped. The Hall of Canon is another facility maintained by the Ordo Malleus Calixis under the auspices of the Archeaognost in Chamber, an Inquisitor and holder of one of the Chamber’s few permanent appointments. The Hall is located in Hive Ortak on Malf i, though its existence is kept secret from the local government and its subjects. The purpose of the Hall of Canon is to gather any and all possible references to the activities of the archenemy, and to use that information to predict future incursions. Most of the missions that the Inquisitors in Chamber undertake are the result of some vague piece of intelligence from the mighty cogitation stacks of the Hall of Canon. These data-mills are attended by Tech-Priests seconded from the Forge world of JXMA18Z according to ancient and binding pacts, and have by all accounts been continuously active since the facility was built soon after the founding of the Calixis Sector itself. It is also believed that some form of ‘ætheric hyper-scribing’ connects the Hall of Canon with the Administratum archives in the Prol system, somehow allowing the Ordo Malleus to access the Decatalogues’ vaults from light years away. But the systems of the Hall of Canon are far more than cogitation engines—they are actually a hybrid ‘vaticination matrix’, an arcane device built millennia ago by a cult of insane psy-coders long since burned at the stake by the Ordo Hereticus. The matrix allows the Ordo Malleus to introduce elements of foretelling into the predictions of the device, combining data processing and psychic prognostication in a single machine that would be forbidden to anyone but the Inquisition. The Hall of Vestiges is a vast chamber maintained by the Scholariate at Arms in Hive Tarsus on Scintilla. The chamber contains several thousand relics of the
 
 Scholariate’s countless victories over the daemonic. Some are seemingly insignif icant while others are terrifying to gaze upon. The largest are the f lensed and polished skulls of daemons, etched with warding glyphs and exorcised by the most potent Banishers in the segmentum. At the centre of the chamber’s main wall are mounted the skulls of four Greater Daemons, one from each of the Ruinous Powers, sealed within a glittering stasis field. The Hall of Vestiges serves as a temple in which the Scholariate’s members perform their most sacred rites and worship the Emperor. It is also a trophy hall, where the greatest of past Daemon Hunters can be remembered and venerated. Most of the Inquisitors of the Scholariate at Arms hope that one day, one of their own kills will adorn the walls of the Hall of Vestiges. The Crypt of the Nameless is a Scholariate holding known only to the Proctor in Council and his most trusted servants and subordinates. The Crypt is located at the heart of the First Cloister on the outskirts of the Threnos Zone, and it is used to contain those Inquisitors who have been driven beyond the threshold of sanity by what they have seen, but who must, for whatever reason, be kept alive. While most Inquisitors aff licted by such mental wounds are killed mercifully or mind-wiped, the Scholariate at Arms commonly spirits such unfortunates away to be held within the Crypt of the Nameless. The Inquisitor is announced dead, having laid down his life with great honour in the name of the Emperor and the mission of the Scholariate. Yet in reality, he lives still, ranting and raving in irons in one of the crypt’s warded cells. His every word is recorded by psychically dampened servitors and forwarded to the Hall of Canon for processing. Many a Daemon has been banished due to clues sifted from the words of their victims, and so the terrible price is deemed worth paying. It is said that as many as a hundred former Inquisitors are held within the Crypt at one time, as well as several thousand Acolytes. It is even said that several former Proctors in Chamber and at least one former member of the Tyrantine Cabal are locked within the Crypt, kept alive by forced rejuv treatments so that their screams and gibberings might provide weapons for the eternal war against the infernal.
-
-17
 
 <!-- page 19 -->
 
@@ -417,8 +387,6 @@ he work of the Ordo Malleus is never done, and it can truly be said that entire 
 
 At the close of 604.M41, the 92nd Brontian Longknives of the Imperial Guard were dispatched to the feral world of Dwimlicht to suppress a widespread and bloody uprising. A confederacy of over a hundred tribes had formed and launched a series of assaults against the few Imperial facilities on the world. Most of these were simple Administratum census-stations, Ecclesiarchy missions, and the like, but one was an Order Famulous outpost, from which the Adepta Sororitas of the Order of the Shining Path kept watch on the natives’ society and traditions. The last thing the sisters reported before they were overrun was
 
-18
-
 the natives’ involvement in a number of highly suspect ritual practices. Where formerly the tribes had made blood offerings of animals to “He who sits on the Golden Throne,” now they made living human sacrifices to “He who sits on the Brass Throne.” While the distinction might have been lost to many, the sisters saw the practice as Heretical. Through lengthy interrogations they uncovered it as the worship of the Chaos God Khorne, Lord of Battle and Bloodshed. The 92nd Brontian was dispatched to put down the uprising before it spread to the entire world, and its officers ordered to spare none in their purge. The operation to suppress the tribal confederacy was over almost as soon as it had begun, for the tribal warriors were entirely incapable of resisting the superior f irepower of the Imperial Guard. Ordinarily, such an uprising would have been expected to disperse before the Imperial troops, to adopt insurgency tactics, and to make the off-worlders bleed for every day of their occupation. Yet, this did not occur. Instead, the tribal warriors threw themselves at the Brontians’ drop-zone fortif ications, screaming their veneration to their bloodthirsty god as they died on the regiment’s guns. The Officio Tacticae advisors accompanying the operation were at a loss to explain what had happened, but most of the officers and men were relieved the campaign had concluded itself so quickly. Sector command ordered the regiment to form into company-sized groups and hunt down any further sign of the insurgency. It soon became evident that the short, if bloody, battle at the drop zone had been fought against the entirely of the uprising, and no more insurgents were
 
 <!-- page 20 -->
@@ -431,13 +399,9 @@ the gateway to the Maw and the distant Koronus Expanse. The risk to the port was
 
 The House of Ios was an honoured line of chartist captains, its origins pre-dating the founding of the Calixis Sector a thousand years ago. The line’s holdings were spread across five sectors, but the vast majority of the family lived on the ocean world of Spectoris. One day in 797.M41, a scion of the House of Ios returned from an out-sector Cold Trade run with a priceless gift for his daughter Antigone—a glittering gem said to have been born in the fiery heart of the very oldest of stars. The girl had the fantastic stone mounted in a f iligreed headpiece, and wore it upon her brow so that all in the palace and the surrounding islands might see her status, and bow down before her.
 
-19
-
 <!-- page 21 -->
 
 Over the following decades, Antigone rose to become the head of her line, and her father’s island palace expaned to become a marvellous city amidst the islands. In short order, she assumed total power over the House of Ios, and her line’s coffers swelled. Then, something entirely unexpected occurred. Spectoris was ordered by the Munitorum sector command to raise a regiment for the Imperial Guard. A recruitment mission was dispatched to the islands over which the Queen of the House of Ios ruled to ascertain the f itness of its militia. However, upon Munitorum inspection, the population of the island chain was discovered to be entirely unsuitable for induction into the Imperial Guard. The men were listless and effete and the women indolent and soft. All bore expressions of vacant distraction, and appeared disinterested in their surroundings and unresponsive to questions. The recruiting officers escalated their investigation to include the nobles of the House of Ios, and soon, disaster befell them. Upon demanding entry into the palace itself, the officers were unexpectedly attacked by the household guards claiming that they had to protect their mistress at all costs. A slaughter ensued, but before the last of the Munitorum staff was cut down, he managed to transmit a pict-log to the troop transport waiting in orbit. The transmission was intercepted by agents of the Inquisition, and retribution came three months later. An Ordo Malleus strike force led by Inquisitor Lord Dhar of the Scholariate at Arms descended upon the palace of the House of Ios. Nine Inquisitors, three dozen Acolytes, and a hundred storm troopers were inserted directly into the heart of the palace grounds by Valkyrie airborne assault carriers, supported by a wing of Vulture gunships. The corrupted servants of Antigone were ready for the assault and had fortified the palace, mounting air defences upon its delicate minarets, and daubing the entire structure with blasphemous runes. In the months since the household guards had slaughtered the Munitorum staff, they had become mutated, as if the warping power of Chaos had suffused them with dark splendour. The warriors’ hands had twisted into metrelong claws, and razor-sharp horns sprouted from their heads. They had preternatural speed and agility, and they shrieked a song of cacophonous discordance that brought men to their knees as their brains bled out from their ears. Dozens of storm troopers and Acolytes were slain in the first minutes of the assault, but Lord Dhar and his companions steeled their souls and fought through to Antigone’s throne room, and there saw just how close Spectoris was to doom. Queen Antigone sat upon her throne, the gleaming gem mounted at her brow. From the gem shone the raw energy of the Warp, and three of Dhar’s brother-Inquisitors were struck down by ravening beams of light before they could take another step. Dhar himself fought through the Warpenergy and approached the throne, pronouncing his verdict upon the Queen of the House of Ios: she had opened her soul to the Daemon Prince of Chaos, and would die by the Inquisitor’s hand. But before Dhar could carry out his judgment, the gem doubled its infernal luminescence and the air rippled with impossible energies. Its light expanded to fill the entire dais, consuming the body of the Queen. The gem had become
-
-20
 
 a gateway into the very depths of the Warp, and through it came the Daemonic servants of Slaanesh—dozens upon dozens of lithe, deadly Daemonettes. The battle that ensued raged through the night, and by its end Dhar was the only Inquisitor left standing amidst the shattered bodies of hundreds of Daemonettes. At the very last, a Greater Daemon of Slaanesh—a Keeper of Secrets— emerged from the portal, the glittering gemstone set upon its brow. Dhar would have been outmatched and slain, were it not for intervention from an unexpected quarter. A troupe of Eldar Harlequins emerged from a rippling tear in the fabric of reality, and fell upon the daemon, moving too fast for the Inquisitor Lord to follow. The blurred forms of the Harlequins darted in and out, delivering a thousand blows, each of which was too weak to slay the daemon alone, but combined slowly robbed it of its strength and speed. At last, the leader of the troupe delivered the killing blow, skewering the daemon’s gemstone with a lightning fast lunge of his power sword. The Keeper of Secrets was transf ixed upon the Harlequin’s blade. Before the Inquisitor Lord’s eyes, its form collapsed in upon itself, until the body of Antigone of Ios lay upon the wrecked dais. Their work done, the Harlequins departed, and Lord Dhar stood alone in the corpse-strewn throne room. Judgement had been delivered upon the House of Ios. In the months that followed, Lord Dhar led a campaign of retribution against the remaining holdings of the chartist captain line. None escaped his attentions, and even those who f led beyond the borders of Calixis were purged by his farranging operatives. The name of the House of Ios was stricken from all off icial records, and its name never spoken again.
 
@@ -449,15 +413,11 @@ Not all of the servants of the Ruinous Powers lurk mindlessly in the Warp waitin
 
 And then, as Grund sank to his knees upon the last intact tower of his palace, a bright light appeared in the seething skies. The light descended upon a pillar off lame, coming to rest before the uncounted horde. A group of warriors, each armoured in polished silver, emerged from the drop ship, and without pause dove into the heart of the enemy. Fire rained from the skies, and Grund knew that a f leet of vessels must be in orbit, unleashing a fearsome orbital barrage that was tearing the mind-slaved horde apart before his eyes. Grund uttered the laugh of the madmen, for he knew that he was delivered, but that he would soon pay the ultimate price for his treachery. For he knew that had brought about the ruin of his world, and had caused the deaths of millions. But then the barrage abruptly ceased. The Black Ships, battle barges of the Grey Knights Chapter of Space Marines, and cruisers of Battlefleet Calixis were set upon by another f leet belonging to the servants of the Ruinous Powers—the Alpha Legion. The envoy appeared once more at Grund’s back, whispered its thanks for his service, and was gone forever. The two f leets engaged even as the battle continued on the surface below. Millions of tons of ordnance were exchanged in the opening salvoes, and within an hour, dozens of ships were af lame. While the two f leets tore one another apart, the massively outnumbered Grey Knights on the ground fought their way through the horde to reach the quivering gristlegates that the psykers had become, and one by one, destroyed them. When at last the final gate was closed and the last of the Enslavers slain, the horde fell apart, millions of mind-slaves collapsing to the ground in an instant. In orbit, the Alpha Legion war f leet disengaged, but the Imperials were too weak to pursue. Instead, they turned their attentions upon the ruins of Protasia, which in the course of mere days had been reduced to nigh-complete ruin. Lord Malkun Grund the Fifty-First was the only human being left alive in his palace, and he was soon brought before the Ordo Malleus and their Grey Knight allies. Grund was pronounced guilty of the very worst crimes an Imperial Commander can commit, and executed on the spot. Protasia was left a charnel house, its surviving populace reduced to mere shells of their former selves as they wandered an apocalyptic wasteland scattered with uncounted dead. The Inquisition debated scouring the surface with cyclonic torpedoes, in order to remove any trace of xenos or Warp taint. The world received a stay of execution when it was found that the Grey Knights’ intervention had averted a total Warp breach, and all of those enslaved by the xenos were dead. Protasia would rise from the ashes, but only after many decades of rebuilding and constant vigilance for any taint. Years later, the taint of secessionism reappeared, and Protasia announced itself beyond the power of the Adeptus Terra. Perhaps the envoy of Tzeentch whispers from the shadows still, manipulating the weak and bringing about death and destruction in the pursuit of its master’s unfathomable schemes…
 
-21
-
 <!-- page 23 -->
 
 ## The PurgIng oF CaMP 109
 
 The world of 47 Kapella is a war-torn wasteland, every square mile of its surface torn apart by craters and criss-crossed with mile after mile of trench line. When war first came to 47 Kapella, millions were displaced as vast armies clashed against one another, and dozens of huge refugee camps sprung up. Generations later, some of these camps had become cities, vast conurbations of ragged buildings made of the detritus of war and populated by the lost and the damned. It’s no surprise, then, that the Chaos God Nurgle, Lord of Plagues and Despair, reared his scabrous head in one such camp. The malady began when the sick and the desperate of Camp 109 turned their faces from the light of the Emperor and beseeched other, darker powers for deliverance. Deep within the Realm of Chaos, Papa Nurgle heard their pleas and sent forth his myriad gifts to grant them life eternal in his name. The first to receive Nurgle’s gifts were Imperial Guardsmen recovering from wounds sustained at the front line of the war. Their wounds scabbed over and an unnatural vitality f looded through them. Even as their features sloughed into hideous flesh-masks, these converts went forth amongst the populace of Camp 109 and preached to the masses that only by embracing death and despair would they cast off their fear and enter into a new existence. The converts became an order of demagogues, calling themselves the Scourge, and soon they were preaching at every corner, their filth-encrusted robes concealing their faces while their phlegm-ridden voices beseeched any who would listen to follow them into glory. The contagion that the Scourge spread through Camp 109 was not simply one of bodily infection, but of the spirit as well. Those who heeded their sermons found themselves falling ill with dozens of ravenous plagues at once, yet they felt glad to be sick. Soon, established orders were preaching against the Scourge, denouncing them as servants of the archenemy. It was not long before Camp 109 was beset by civil war every bit as destructive as the battles its population had originally f led from. The leaders of each side were the preachers of the various orders. On one side, zealots of a dozen different cults of the Imperial Creed gathered the faithful and led them in assaults against the plague-ridden fanes of the Scourge. On the other, the demagogues of the Scourge rallied their sickly f lock and formed them into a fly-infested wave off ilth that overcame any who stood before it. When the Scourge launched an attack against an Order Hospitaller field hospital, the situation finally came to the attention of the Imperium’s authorities. The Sisters Hospitaller barely escaped with their lives, and the tales they brought to the Imperial Guard high command convinced the generals that something far worse than a refugee camp riot was afoot. Even as the generals were requesting aid from the Tricorn Palace, the situation inside Camp 109 was growing desperate. The last followers of the true creed were overcome, and the Scourge enacted a terrible rite to the glory of their dark patron. The bloated corpses of their victims split asunder, and from within each a daemon of Nurgle—a Plague Bearer— emerged. Camp 109 became in a single night the centre of a stinking web of corruption, which was inexorably seeping across the surface of 47 Kapella.
-
-22
 
 Salvation came to 47 Kapella in the form of Inquisitor Lystug of the Ordo Malleus and his retinue. The Inquisitor’s first thought was to bomb Camp 109 from orbit, ensuring that no trace of its corruption remained. But one of Lystug’s companions, a former member of the Orders Hospitaller, counselled against such a course of action. She advised that the source of the infestation was as much spiritual as it was biological, and would never be purged unless the original host was located and exorcised. Lystug heeded her words, and sought the aid of the Sisters Hospitaller who had fought their way out of the camp before it had been overrun. The sisters agreed to accompany the Inquisitor and his household on a desperate mission: to return to Camp 109, seek out the host, and purge it. The combined force inf iltrated the camp the very next day, but soon reports of unexplained sickness aff licting the front line regiments started to trickle in to high command. Realising that time was short, Lystug abandoned subtlety. Guided by the Sisters Hospitaller, he and his retinue cut their way straight towards the host he knew must reside at the heart of the infestation. The deeper his force penetrated, the more vile the sickness aff licting the camp became. At first, they encountered individual aff licted people, but soon waves of zombie-like followers of the Scourge came at them. While the outer limits of the camp were ragged and stank of corruption, the inner precincts were carpeted with biological matter that reeked with such vile sickness that even the most well-crafted rebreather was incapable of keeping it at bay. It was the Sisters Hospitaller that kept the force moving in such trying conditions, for they exuded a palpable aura of purity that forced back the vile plagues of the enemy, creating a path through which Lystug and his retinue could tread safely. That path led to the very centre of Camp 109, where they found the first host waiting for them atop a mountain of bloated, fly-ridden corpses. The host, the very first of the wounded Imperial Guardsmen to have beseeched the Lord of Plague for aid, had become a Daemon Prince of Nurgle, granted apotheosis for the destruction wrought in his master’s name. Lystug ordered his servants to attack, but his words went unheeded as the Sisters Hospitaller stepped forward as one and formed a circle around the vile daemon. Chanting praises to the saints of their healing order, the Adepta Sororitas crippled the servant of Nurgle, purging its bloated, decaying body of contagion so that only a dried, shrivelled husk remained. Yet still, the power of Nurgle animated the Daemon Prince’s form. It slew the many of the sisters and attempted to f lee. Yet at that moment, Inquisitor Lystug stepped within the circle of purity created by the Sisters Hospitaller and delivered a single, crushing blow. In an instant, the Daemon Prince of Nurgle was struck down and its plagues halted. Only when Lystug and the remaining Sisters were evacuated was Camp 109 destroyed. The cleansing fires of orbital bombardment seared the damned place to ashes, and it remains ruined to this day. Only through the purity of the Sisters Hospitaller and the valor of the Inquisition was 47 Kapella saved from a world-ravaging plague.
 
@@ -473,15 +433,11 @@ ery few Inquisitors work entirely alone, and those of the Ordo Malleus are no di
 
 live. At the opposite end of the scale, eternal damnation awaits after death at a daemon’s hands. A very few are exposed to such dire corruption that their minds snap and they willingly offer themselves to the enemy they once swore to defeat, becoming the servants of Chaos despite their oaths. It is said that the souls of such traitors are the sweetest of meat to the Ruinous Powers, and that the turncoats serve with all the more dedication knowing that they are damned beyond redemption. The ranks of the Inquisition are many and varied, with each servant of the Emperor able to offer the Ordo Malleus a different range of skills in the eternal war against the Ruinous Powers. The rest of this section discusses the role of each of the major types of Acolyte within an Ordo Malleus cell.
 
-23
-
 <!-- page 25 -->
 
 ## adePT
 
 Adepts are experts in gathering and processing knowledge, and as such are always in high demand. The Scholariate at Arms in particular makes use of large numbers of Adepts, each employed within the retinue of a different member of that Chamber. Adepts are masters of lore, and able to recall with utter clarity the most obscure of references. They can not only process such information, but perceive and predict patterns within it, uncovering the activities of the servants of the daemonic wherever they may be found. Adepts serving an Ordo Malleus Inquisitor are granted access to tomes and archives forbidden to all others. Most such texts are destroyed upon discovery, but many are secreted within the sealed vaults of the Inquisition, and a trusted few are allowed to consult them in the course of their duties. These tomes include bestiaries of vile daemonic beasts and servants, books of blasphemous ritual, forbidden histories of long-fallen cultures, detailed accounts of atrocities committed on a planetary scale and, perhaps worst of all, volume after volume of prophecy. Even the strongest-minded Adept is likely to be affected by exposure to such malef ic knowledge, and so it takes a truly exceptional individual to survive, let alone tolerate, the task. The task of an Adept within a cell of Acolytes is to track information that aids the group in its mission, and also to understand all that occurs so that the Ordo’s knowledge of its daemonic foe may be expanded. While many Adepts are ill at ease in combat, their presence in the field can make the difference between survival and damnation. When faced with an infernal servant of the Ruinous Powers, an Adept is often able to recall obscure details of its nature that allows his companions to target an otherwise invisible weakness. He may have read the details of a summoning ritual that an infernal cult is undertaking, and knows the proper means of disrupting it, without causing a catastrophic Warp breach. He might even recognise himself and his companions in a dire prophecy, and glean actions to undertake or avoid to either bring about or avert the prophecized events. To perform all of these tasks in the field, in the heat of combat and faced with the horrifying servants of the Ruinous Powers, an Adept must be a truly remarkable individual. He may not be as skilled with the blade as the Assassin, or able to quell the daemonic with the word of the Emperor like the Cleric, but without his knowledge many missions would have failed before they even began.
-
-24
 
 ## arBITraTor
 
@@ -499,8 +455,6 @@ Assassins are valuable resources for many Inquisitors, for often the most effect
 
 The enemies that the Ordo Malleus must face are a terrible martial threat, able to slay dozens of the Emperor’s most courageous champions with a single blow. But perhaps worse than this, they are a spiritual and moral threat, able to corrupt and subdue any opposition before champions can rally and take up arms against them. Within the Ordo Malleus, it is the task of the Cleric to guard against spiritual corruption and to bolster the souls of his cell. When the envoys of Tzeentch spin their webs of deceit and tempt men with forbidden knowledge and unbridled power, it is the Cleric who reminds his companions that the only power any man requires is that granted him by the Emperor. When the servants of Nurgle offer freedom from the eternal cycle of life and death through the embrace of decay, the Cleric counters that freedom from despair may only be attained when one’s duty is done and the warrior is seated at the right hand of the Emperor. When the seductresses of Slaanesh offer an opportunity to achieve perfection, the Cleric preaches that the Emperor alone represents the exemplar to which all men must aspire. And when the crazed zealots of Khorne offer strength and skill at arms unmatched by any mortal, the Cleric reveals the truth of the hideous ocean of blood that lies at the end of such a path. The faithful heed the Cleric’s words, while the infernal shrink before them. For every lie the servant of the Warp utters, the Cleric has a refutation, gleaned from his years of study of the holy texts. His soul is hardened against infernal temptations, and he is all but incorruptible. Many Clerics are not only masters of words, but also of arms. They take the battle to the foe, engaging daemons in mortal combat and channelling the power of the God- Emperor through themselves to strike the enemy down. Some claim to have witnessed a single Cleric, an aged and stooped veteran well past his prime, standing before the most terrifying of daemons, suffused with the power of the Emperor that he appeared to be surrounded by a blinding halo, striking the beast down with a single, mighty blow. Banishers are a class of Cleric common to the Calixis Sector. They are selected and trained by shadow groups within the Ecclesiarchy and the Holy Ordos. They are taught a unique combination of forbidden knowledge and faith. Only a body as powerful as the Calixian Conclave could have brought together such a seemingly contradictory set of disciplines, and the result is a body of Clerics trained from infancy to seek, fight, and defeat the daemonic servants of Chaos.
 
-25
-
 <!-- page 27 -->
 
 ## guardsMan
@@ -510,8 +464,6 @@ Imperial Guardsmen are employed by all branches of the Inquisition to provide f 
 ## IMPerIal PsYKer
 
 Psykers are used throughout the Inquisition for a myriad of tasks. Many use their supernatural abilities to detect or predict the next plots of the Ruinous Powers while others use their powers to combat heretics and daemons in person, unleashing fearsome blasts of raw aetheric power strong enough to reduce any enemy to ashes. The Ordo Malleus uses Imperial Psykers for similar duties, and for many more besides.
-
-26
 
 Imperial Psykers are in many ways uniquely able to combat the daemonic and the infernal, for their powers are drawn from the same source as those of the enemy—the Warp. If the daemon is the product of the Empyrean, then so too is the psyker. While the daemon is the stuff of the Warp made solid, if only for a time, the Psyker interacts with that impossible realm by opening his mind but a fraction and channelling its power through his body. Many Psykers in the service of the Ordo Malleus develop an uncanny and disturbing sense for the presence of their infernal enemies, detecting the subtle ripples in the stuff of the Warp that presage even the most stealthy of daemonic incursions. Battle Psykers, those gifted with powers useful in combat, are of great utility to the Ordo Malleus, and are often the only weapon able to affect the otherworldly beasts of the Warp. There are some manifestations of the Ruinous Powers that are all but impervious to conventional weapons. Bullets pass straight through their insubstantial forms, or flames are absorbed into a corona off ire around their bodies. When even the massed f irepower of an Inquisitor’s Imperial Guardsmen is ineffective, sometimes the only weapon left is the Imperial Psyker. With arcs of Warp lightning or sheets of unnatural flame, the battle-borne Psyker strikes down foes his companions cannot. Such Psykers often work closely with Acolytes such as Banishers and Clerics, holding the daemon at bay until another can strike the killing blow.
 
@@ -535,8 +487,6 @@ The Orders Famulous also work alongside the Ordo Malleus. These orders provide c
 
 The Tech-Priests of the Adeptus Mechanicus serve alongside Acolyte cells when their objectives converge with those of the Inquisition. It is comparatively rare for a servant of the Machine God to be seconded to an Inquisitor for an extended period of time, but some Inquisitors enter into pacts with the Adeptus Mechanicus to gain their aid in the long term. Most Tech-Priests mix poorly with the bulk of Mankind, for they have a very different perspective on the material universe than the majority of Imperial citizens. They do not even venerate the God-Emperor like other men, worshipping instead their own machine manifestation of him called the Omnissiah. This is the cause of much friction between the Mechanicus and the adherents of the Imperial Creed, the most ardent of which are often found serving the Ordo Malleus. Yet, the Ordo Malleus often has cause to call upon the aid of the Adeptus Mechanicus. Many of the servants of the Ruinous Powers make use of forbidden Warp technologies, using ancient and proscribed science to manipulate the barrier between the material realm and the Empyrean. Some tech-cults have created machines intended to tear the barrier asunder so the Warp and its creatures can spew forth. Other enemies use Warp-spawned weapons, either of their own creation or recovered from ancient crypts. There even exists a faction within the Calixian Inquisition dedicated to the pursuit of such technologies— the fell Oblationists—who make common cause with likeminded, often outcast, Tech-Priests. Many of the Tech-Priests that choose to serve alongside an Acolyte cell harbour some obsession with such technology, whether seeking to destroy it utterly, to study it, or to use it for their own ends. In addition to seeking out or combating the use of Warp technologies by the enemies of Mankind, Tech-Priests serve as custodians of the technologies used by the Ordo Malleus itself. Wargear such as the holy Incinerator or the mighty Daemon Hammer are constructed by the most skilled of Adeptus Mechanicus artif icers, imbued with psychic potential by the most powerful of Psykers, and blessed by the Adeptus Ministorum. Without the constant ministrations of the Tech- Priests, such wargear might fail at the worst possible moment, bringing about the ultimate victory of the servants of the Ruinous Powers. Unlike the servants of the other branches of the Imperium’s government, the Adeptus Mechanicus has access to long-forbidden archives and histories, and have learned well the lessons of the Horus Heresy. Never again, they swear, will the sacred machine be compromised and turned to the service of Chaos.
 
-27
-
 <!-- page 29 -->
 
 ## CALIXIAN DAEMON HUNTERS
@@ -550,8 +500,6 @@ he Calixian Ordo Malleus consists of hundreds of Inquisitors and their servants,
 ## InQuIsITor lord ghanKus dhar
 
 Lord Dhar has served as the Proctor of the Scholariate at Arms for almost three decades, guiding his Chamber through a number of major incursions and saving the sector from several full-scale Warp breaches. He is said to have the ear of Lord Caidin himself, having served in the High Council of the Calixian Conclave and as a Master in Council for the Calixian Ordo Malleus. He is devoted to his Ordo, and has defeated several attempts by rivals to oust him from his position. Several of these rivals claimed that by serving as a Master in Council he was undermining the legitimacy of individual Inquisitors, who had no need to recognize any authority but that of the High Lords. In response, Dhar confronted the disaffected Inquisitors, defeated the ringleaders in battle, and expelled the remainder from the Calixis Sector. Dhar operates within a structure established centuries ago by the mutual consent of the majority of Ordo Malleus Inquisitors in the Calixis Sector, and has no intention of stepping down or dismantling a structure that has seen the Ordo through hundreds of turbulent years. Lord Dhar is a craggy, weather-beaten man with skin the texture of old leather. It is not known whether he has ever undergone rejuv treatment, but if he has, it was out of devotion to duty rather than vanity, for his face bears the lines and scars of many centuries of service. When called upon to take to the field, Lord Dhar wears a suit of mighty terminator armour, the surface of which resembles black marble shot
-
-28
 
 through with crimson veins. It is said that when Lord Dhar dons his blank-faced marble helmet, he takes on the aspect of an immovable mountain or a titanic statue, standing unbowed as wave after wave of daemons crash against him. Lord Dhar carries a Daemon Hammer of great power and obscure pedigree. This weapon is at once both the sign of his status within the Ordo Malleus and a tool by which the infernal enemies of Mankind are banished. The weapon is called formally the “Hammer of Promeus”, but has also been called “Fiend-Hewer”, “Warp-Crusher”, and “Mason’s Hand”. When presiding over the Chamber of the Scholariate at Arms, Dhar keeps his hammer at his side. It has become symbolic of both a judge’s gavel and an executioner’s tool. It is said that this hammer was passed down to Lord Dhar, from generation after generation of predecessors, and that it predates by millennia the foundation of the Calixis Sector. Some have said that the weapon belonged to one of the very first Inquisitors, in particular one who was instrumental in laying the foundations of the Ordo Malleus. The truth about the hammer’s history, however, has been lost to time. Inquisitor Lord Dhar is unusual in two ways. First, he appears not to maintain a retinue of Acolytes, or if he does, they operate in secret and have never been detected. He does however command a household of administrators, serfs, and servitors, who are responsible for maintaining the holdings of the Scholariate at Arms. As the Inquisition operates not as a gestalt entity but an extended alliance of individuals and their servants, this arrangement allows the Scholariate at Arms and the other Chambers of the Calixian Malleus to endure from one generation to the next. Upon the death of the Proctor, the other Inquisitors elect one of their number to replace him, and this new Proctor inherits the household of the last. Second, following in the footsteps of all past Proctors of the Scholariate, he displays no outward signs of any factional allegiance. Within the Chamber of the Scholariate at Arms, none are permitted to discuss factional matters, so it is logical that the Proctor should keep his own loyalties to himself. Furthermore, the rules and traditions of the Scholariate at Arms forbid any of Dhar’s peers from enquiring into the matter of his factional leanings, and none who knew him before he ascended to Proctor appear to have been close enough to have guessed his mind. Dhar keeps most of his fellow Inquisitors at arm’s length, relying only on his own counsel on most matters.
 
@@ -571,8 +519,6 @@ Keramiah Tor is a great character to include in a campaign if the Acolytes bite 
 
 Despite his skill and fortitude, Keramiah Tor is a broken man with very little will or passion for anything other than slaying daemons in the name of the God-Emperor of Mankind. Even that task he takes up with grim determination as he recites litanies against the powers of Chaos. His drive has been sapped from him by the forbidden knowledge locked away in his head, and eroded from him by the sights he has seen. For this reason he is referred to by his peers as the “hollow priest”, for his eyes appear empty, and his soul withered. He rarely speaks, and then only to answer queries with mumbled, esoteric riddles. In the field, he does not take charge, instead relying on those around him to lead the way. It is only when confronted with Daemons of Chaos that he shows any passion at all. Then, the holy invective of his calling comes tumbling from his lips and his formidable powers shine forth to blast the infernal scions of the Ruinous Powers back to the dimension they hailed from. Tor is not a f ighter by nature, though he bears a shouldermounted, mind impulse unit-controlled bolter armed with psybolt ammunition as a weapon of last resort. Despite his lack of social skills and awareness, Karemiah Tor is one of the foremost Banishers in the Calixis Sector, and many Acolytes have been saved from a fate far worse than death by his presence in the midst of a daemonic threat.
 
-29
-
 <!-- page 31 -->
 
 ## MaIa, The BlasTed angel
@@ -582,8 +528,6 @@ Very little is known about the past of Maia Juno, for she appeared in the servic
 ## usinG Juno
 
 Maia Juno is the sort off igure who should provoke admiration and awe amongst the Acolytes, for stories of her battles have circulated extensively throughout every level of the Scholariate at Arms and the wider Calixian Ordo Malleus. Some Acolytes might be so moved in her presence that they come to regard her as a f igure worthy of adoration, a situation that she will seek to avoid at all costs. In all likelihood, the Acolytes will only see her from afar, but even at a distance she is a truly angelic and terrible force of nature. Another way to introduce Juno is to have the Acolytes involved in suppressing accounts of her actions on the battlefield. The Scholariate at Arms does not want her becoming a popular f igure, so perhaps the Acolytes are tasked with tracking down those who might have seen her in combat and ensuring they keep their secret.
-
-30
 
 Juno’s role within the Scholariate at Arms, and her main duty when operating in the field, is that of the avenging angel of the Emperor’s wrath. Since she almost lost her life to the daemon of Tzeentch, she has faced countless others, and bested or routed every one of them. Those who have witnessed her in combat say that Juno appears as a glorious, angelic saint sent from the Emperor’s side. Her silver armour shines with such a ferocious holy light that only those blessed by the Emperor can look upon it without being blinded. She wields her nemesis force halberd with dazzling speed, its every touch inf licting wounds against her foes when other weapons would be useless. Were true accounts of Juno’s battles to reach the ears of the masses of Humanity, the people of the Calixis Sector might think that they were in the presence of a saint of old. Juno does not seek disciples or followers however, and disappears as soon as the battle is over.
 
@@ -603,15 +547,11 @@ confronted or forbidden knowledge sought.
 
 The Daemonhost Kapeth-Shem can be used as either an ally or an adversary, depending on the GM’s needs. The most appealing aspect of the character is that Acolytes will be dealing with Kapeth rather than Shem for much of the time that they interact with the daemonhost, but always with the knowledge that the daemon within will soon take control. The PCs might encounter Kapeth-Shem in the depths of one or the Seven Cloisters or out in the field, as suits the adventure. It can be used to impart information and drive an adventure forward, or as a great enemy and servant of a rival Inquisitor.
 
-31
-
 <!-- page 33 -->
 
 ## InQuIsITor suresYa The ForsaKen
 
 A veteran Daemon Hunter and long-serving member of the Scholariate at Arms, Inquisitor Suresya espouses the Xanthite philosophy, even going so far as to openly wield a known daemon weapon called Kherez’phyr. Suresya’s methods have earned him the condemnation of dozens of fellow Inquisitors, especially Puritans, but so far he has avoided formal censure. This is largely because his methods have always proven highly successful, but also due to the governing principles of the Scholariate at Arms, which enforce an uneasy truce between peers with widely divergent beliefs. Suresya has been instrumental in purging many widespread conspiracies and cults, and has halted several potentially devastating daemonic incursions. He maintains a small, but highly competent, household that includes dozens of oathbound Banishers and Tech-Priests, as well as a large cohort of warded gun-servitors. Suresya rarely undertakes missions alongside other Inquisitors, although he will cooperate in the early stages of an investigation if circumstances dictate. However, the final execution of any mission is always undertaken exclusively by Suresya and his followers. None outside of his household have ever witnessed the methods he uses to such great effect in the banishment of the enemies of Mankind. The true reason that Suresya refuses to work alongside other Inquisitors is that he is not a Xanthite at all. He is in fact a member of a splinter faction of the Xanthites known as the Phaenonites. These individuals are rare indeed, for their philosophies have caused them to be outlawed the length and breadth of the Imperium. The faction was thought wiped out long ago, but has recently reappeared in the Calixis Sector.
-
-32
 
 The faction takes the philosophy of the Xanthites—that Chaos can be used against Chaos—to such an extreme that even their fellow Radical Inquisitors often believe them to have crossed a line. The Phaenonites believe that the Warp and technology can be fused to create an ultimate weapon, which they are fated to wield. But what truly sets them apart from even the most radical of Xanthites is that they believe that anyone who follows a god—whether that god is a Ruinous Power or the Emperor himself—is nothing but a deluded fool. They denounce the worship of all gods and believe themselves the true ultimate power in the universe. It is through their mastery of Warp-technology—known to the Adeptus Mechanicus as “Maletek”—that the Phaenonites hope to become far greater than the gods themselves. Suresya follows this pariah creed and surrounds himself with servants useful to him in the pursuance of its ends. His daemon blade is in fact the least of his heresies, and he wields it to draw attentions away from his true allegiance. In the field, Suresya uses the most wretched of technologies, including Warp-infused armour and infernal engines of destruction. His legion of gun-servitors are in fact heretical parodies of the constructs used by the Adeptus Mechanicus, created through a combination of daemonhost-summoning rites and forbidden technologies. Very few of Suresya’s servants are aware of his true loyalties, for his every word and deed is part of his web of falsehood and deceit. Even the closest of his allies believes that his Xanthite beliefs are his worst excess and are unaware that impossible depths of heresy lurk below that mask. The only Inquisitor in the Calixis Sector seemingly able to exercise any authority over Suresya is Inquisitor Lord Dhar, Proctor of the Scholariate at Arms. Whether or not Dhar is aware of Suresya’s true loyalties remains to be seen, but so long as the false Xanthite maintains his record of success in the eternal battle against the Enemy Beyond, the question is likely to remain unanswered.
 
@@ -631,8 +571,6 @@ incursion, whether deliberately or innocently. Over the decades, he has become h
 
 Octus Enoch is perhaps best used as a background presence in your adventures, one which the PCs will become to appreciate as a source of great wisdom. He can be the author of cryptic messages and dire warnings, channelled through the Acolytes’ master or to them directly. So extensive is Enoch’s network of agents and allies that the PCs might easily become involved in his machinations, even when investigating other matters entirely.
 
-33
-
 <!-- page 35 -->
 
 ## EXTREME MEASURES
@@ -642,8 +580,6 @@ Octus Enoch is perhaps best used as a background presence in your adventures, on
 –Malleus Daemonicus, Ecclessiarch Issus XLVII A
 
 Daemon Hunter’s investigations may take him to any or every world in the sector, from the forbidden Threnos Zone to the tallest spires of Hive Sibellus; from the f ilthiest scum-run outland to the most opulent noble court. The Ruinous Powers twist the lowliest of gang juves to their service just as gladly as they corrupt the scions of noble families. An Inquisitor can expect to face a myriad of enemies in the course of his investigation, and the measures he must take to battle them range from targeted assassination to indiscriminate planetary bombardment. The threat posed by the Enemy Beyond is considered so dire that any action is justif ied in combating it. The threat ranges from individual possession up to full daemonic incursion, and frequently the two are connected. What began as heretical cult activity, for example, might lead to an insane attempt by the members of that cult to open a gate and summon a being they believe to be their saviour. The Inquisitors of the Ordo Malleus employ a wide range of sanctions to curtail the activities of their enemies, but sometimes the threat is so great that extreme measures must be taken. The most common tool used by the Daemon Hunters is execution. The merest rumour that an individual is considering worshipping the forbidden powers is sufficient to damn him, and the Ordo Malleus is swift and brutal in its response. Often, however, a Daemon Hunter may decide to stay his hand, even when a daemonologist or the magister of an infernal cult has been identif ied. In all likelihood, the individual is a small part of a far larger web of deceit and heresy, which must be entirely picked apart in order to ensure that no corruption remains. A single possessed man or heretical sorcerer left undiscovered can bring about a daemonic incursion, and the Inquisitors of the Ordo Malleus go to great lengths to ensure they have identif ied all such threats before they strike. None are exempt from the sanction of execution, not even Sector Lords. Some executions are carried out in total secrecy, while others are very public indeed. Some involve a sniper’s bullet fired from the shadows, while others happen at the hand of the Inquisitor himself. Yet the end result is always the same— the price of consorting with Daemons is death. Heretics are often targeted for assassination when the Ordo Malleus believes that they are likely to spread their influence to the population at large. The charismatic leader of a cult or a sorcerer with access to forbidden knowledge might be a primary target, since such f igures are often the locus of a Warp incursion, and without them the incursion and their cult
-
-34
 
 will wither and die. On occasion, a cryptic prophecy might identify not one but many individuals who are crucial to an incursion, and then a wise Inquisitor must dispatch all his servants to ensure that every single one is eliminated. Cells of Acolytes are tasked to track down all the heretics, however widely scattered they may be, and assassinate them in perfect concert. Generally, assassination is used against the mortal followers of the Ruinous Powers rather than daemons—the supernatural powers of a daemon make them extraordinarily hard targets for a lone sniper or single swordsman to bring down. There are some occasions when an Assassin has been dispatched to hunt down and slay an actual daemonic entity made manifest in the material universe, but such missions are usually suicidal for all but the most accomplished of Acolytes, and are normally left to the master assassins of the Officio Assassinorum. In theory, an Inquisitor of the Ordo Malleus can employ any sanction he believes appropriate to defeat a potential incursion. His Inquisitorial mandate not only gives him that power, but also requires that he use it when needed. In reality however, the power of an individual is often limited by his position within the Inquisition’s web of inf luence and patronage. In many sectors, Inquisitors are all but free agents, travelling from one world to the next and enacting their duties limited only by the bounds of their own consciences. In the Calixis Sector, however, successive generations of Inquisitor Lords have built an arcane and convoluted power structure. Within the Calixian Ordo Malleus, the system of Masters in Chamber has arisen over the last millennia, and the majority of Daemon Hunters operating in the sector acquiesce to their authority for two reasons. First, membership in a Chamber such as the Scholariate at Arms grants the Inquisitor access to many resources he might not otherwise be able to acquire. Some members of the Scholariate maintain vast libraries of otherwise forbidden knowledge, while others stockpile weapons of fearsome potency. Some have built up huge networks of informants while others command the loyalty of Imperial Commanders and Governors. By operating within the agendas of such Chambers, an Inquisitor becomes part of a larger body, which can mobilise all of its resources at a moment’s notice. Second, although organizations like the Scholariate make potent allies, they can be even more terrible foes. An Inquisitor certainly has the power to execute an Imperial Commander at will, but the will of his peers is likely to stay his hand should they decide that killing the Commander would be detrimental to the Chamber’s longterm interests.
 
@@ -655,13 +591,9 @@ While most of the methods of the Ordo Malleus are common to all Inquisitors, the
 
 intervention of even such a small force has proved sufficient to avert disaster on countless occasions. In the Calixis Sector, conventional Space Marine forces are a rare sight, and the Battle-Brothers of the Adeptus Astartes are more f igures of myth and legend than reality. The Grey Knights therefore are all but unknown, even amongst the upper echelons of the Inquisition. In truth, the Grey Knights rarely fight alongside ordinary men and women, for their very presence indicates that an incursion has grown so powerful that none but the Grey Knights are likely to survive it. In the event that a daemonic incursion is turned aside by the Grey Knights, most surviving witnesses are likely to be rounded up and, if they are lucky, relocated to a far-away world where they will be forbidden to tell anyone what they have seen. In all likelihood, only the most trusted servants of the Inquisition will be allowed to live after witnessing the Grey Knights in action, and many of these will be mindcleansed as a precaution. When an Inquisitor or Throne Agent decides that the Grey Knights must be called upon, there are several ways in which they may be contacted, some universal and some unique to individual Inquisitors. One of a myriad of methods requires the Agent or Inquisitor to transmit an Astropathic message via conventional means, but ‘tagged’ with a specific cipher code. If there is a Grey Knight vessel in the region, its own Astropaths will detect the cipher amidst the churning ocean
 
-35
-
 <!-- page 37 -->
 
 of Astropathic communication and decode it. Although the Grey Knights are oath-bound to respond to requests from Ordo Malleus Inquisitors, they are unlikely to be able to dispatch more than a handful of warriors to respond to a crisis in the Calixis Sector, as their forces are scattered far and wide. Nevertheless, even a single Battle-Brother dispatched to aid an Acolyte cell is sufficient to eliminate most threats. If it is not, then the peril is dire indeed, and the Grey Knights will summon more of their brothers to combat it. Another way in which a cell of Acolytes might find themselves serving alongside one or more Grey Knights is in the course of a pre-planned mission. A cell may be accompanied by a single Grey Knight Battle-Brother for the duration of the mission. The Battle-Brother’s sole duty in such cases is to combat the daemon at the climax of the mission, and in this matter his authority over mere Acolytes is total. It is quite likely, in fact, that the Acolytes are entirely expendable, their only task to guide the Grey Knight to the target. Such is the reality of a life serving the Ordo Malleus, but those Acolytes who survive such missions are truly fated to achieve great things.
-
-36
 
 ## eXTerMInaTus
 
@@ -677,25 +609,17 @@ Knowledge of the daemonic is ruthlessly suppressed within the Imperium, although
 
 To m y mos t trus ted friend, These word s I co mmit to the archi ve, for s the s oul. T ake of hese y my im ears morta of ser l vice to the Holy t Ordos o the have rank seen of In me ris quisito e r, an honou r I ha e ve de ncount sired ered since the se I firs rvants t of my m aster. I Throu have ghout witne my ssed servic sights e, that withe red m k y soul nowled , and ge th parta at hau ken o nts m f y ever y wak ing h I our. U realiz pon m ed th y asc at ev ension erythin , g I had s een, d A one, a colyt nd le e was arned as n as an othing comp ared to the u true s acro horror ss the s that star stalk s. It will soon c ome t A ime f colyt or me es of to t my ow ake on n, an d per haps t o cho to ose on beco e from me In their terrog rank ator. T s houg h it p ains m me gr ust n eatly ow re to do call t so, I hings I wo uld p refer w to fo hat k rget, nowled and c ge an ommit d wis dom I have glean ot ed to hers w this t ho sh ome, s all co o that me la ter ma y ben efit. I In wr comm iting it an these even g words reater , sin. For th at I beg f orgiven ess.
 
-37
-
 <!-- page 39 -->
 
 The first lesson I must pass on is the most important and terrible one I learned upon becoming an Inquisitor. As an Acolyte, I foolishly believed myself somehow blessed to serve my master, and elevated above the herd of common Humanity. In short, I thought I was special. It was only later that I saw how utterly wrong I was. Now, I understand the true price of failure. None of us, from the newly recruited Acolyte to the most experienced and venerated Lord, is exempt from the sacrifices our duty demands. We must be ready with but a moment of notice to cast aside our lives and the lives of all our servants. Our Acolytes are expendable, though they need not know his terrible truth. I myself abhor waste in all its forms and would never countenance sacrifice without good cause, but others treat their servants differently. For those who read this who have not faced the Enemy Beyond made manifest, I offer these simple words: Turn back. Turn back now. If you refuse to do so, then perhaps you are strong enough to face that which has claimed the lives and the souls of so many of our kin. I can say nothing of the true horror of facing our greatest foes. To attempt to do so would be folly, and perhaps instil some false hope in the reader. I can instead conjure impressions, which in themselves may prove of some use. The infernal is utterly inimical to all that makes us what we are. To witness even the least of the servants of the Ruinous Powers is to know insanity. I have seen stalwart priests reduced to gibbering shells by the sight of our enemies, a lifetime of faith shattered in an instant. I have seen mighty warriors void their bowels and collapse to the ground upon hearing a single infernal whisper. I have seen one gifted in the psychic arts turn his powers upon himself in the most hideous fashion, unable to resist the voices that screamed for him to do so. I have looked upon reality itself and known that it is an illusion. I have heard the howls of hunger that echo just beyond our hearing, audible only to those touched by the Emperor. How they endure such clamouring I can scarcely imagine, but they do, and for that we must all be eternally grateful. But I digress. I shall describe our foes in the broadest sense, by considering each of the four Great Powers. I shall steel my soul as I write, and I pray that those who read these words will pray for me as they read them. The most powerful of the Ruinous Ones, the Blood God, is known to his followers as Khorne, meaning the Lord of War or the Taker of Skulls or any one of a thousand other grim titles. It is my contention that this being is the oldest of the powers, for he was brought into existence the very first time a man raised his fist in anger at another man, something we have been doing since the very dawn of our species. Khorne is the essence of rage and hatred, and revels in violence and bloodshed for its own sake. His followers claim a certain nobility born of martial honour, and feed upon hubris and pride. Where you see men following martial traditions like a faith, look beyond the pomp and tradition, for there may you find fertile ground for the worship of the Blood God. Beware the Blood Cult that hides the servants of Khorne within its inner circle, the feral shamans who demand blood sacrifices to honour nameless gods of war. But be warned too: do not make rash accusations, for those loyal men and women who devote themselves to war are as honoured in the eyes of the Emperor as any other class of servant. You must
-
-38
 
 <!-- page 40 -->
 
 develop an understanding of them, and learn the difference between a distasteful victory celebration and a genuine ritual in honour of he who sits upon the Throne of Skulls. What words of advice can I give to those who must face the servants of the Blood God? They are warriors of the utmost ferociousness, and in open battle they are equal to all but our most elite forces. The plots of their mortal followers are brutal and simple, and once uncovered, not difficult to shatter. But once manifested, the infernal servants of Khorne are terrible to face. Call upon the Adeptus Astartes, especially the Grey Knights, and pray they reach you in time. Next I shall describe something of the Changer of the Ways, the God of Change and Sorcery, Tzeentch. This most unknowable of the Ruinous Powers is the lord of deceit and insanity. It is said that only the truly insane can look upon the true works of Tzeentch and perceive their true nature, and so to study such works is to invite madness. Indeed, I have witnessed soul-warded savants, Omniscentis of our order, driven mad in a heartbeat by some sliver of forbidden knowledge. One of my psi-seers had his mind shattered upon glimpsing but the smallest part of Tzeentch’s realm during a prognostic rite. While not the most overtly powerful of the Ruinous Powers, the Changer of the Ways is perhaps the most dangerous. In an age when ever more psykers are being born, Tzeentch in his aspect of the mastery of vile sorcery has uncounted souls through which he may manipulate us, move amongst us, and ultimately tear down all that we stand for. Tzeentch is the ultimate manipulator, and his mortal servants are cunning plotters and infiltrators. How many secessionist schemes have been revealed as the work of Tzeentch? How many vainglorious demagogues have been revealed as puppets of the God of Change? How many savants have been seduced by the promise of ultimate knowledge, and how many psykers offered powers beyond that which a mortal could ever hope to wield? When faced with the works of Tzeentch, your greatest weapon is you intellect. Hone it to a keen edge; wield it as a cold blade that slices through the web of deceit with which his servants attempt to ensnare you. Should his infernal servants become manifest, counter them with the purest light of the Emperor; surround yourself with the mightiest of sanctioned psykers and pray that their powers are greater than those of your foes. The next Ruinous Power I shudder to consider, for his works are so vile as to turn the stomach and render spoiled every iota of that which remains pure within my soul. He is Nurgle, the Lord of Decay. To dwell long upon Nurgle is to court utter despair, for he is the begetter of every foul plague and pox that has ever afflicted mankind. He would transform the realms of Men into gardens of putrefaction, swamps of sweet decay through which his servants may wallow in their own filth. Yet, many of our order make the mistake of believing Nurgle to be the lord of all deathly things. This is the ultimate mistake, and one that has led many bold servants of the Emperor to their deaths. The servants of Nurgle bring about death and decay only that new life may be reborn. They extol the eternal cycle of growth and decay, which feeds their vile god and makes each generation stronger than the last. As a bacterium slays the living and produces food on which fungi grow, so Nurgle seeks to bring about the death of the Imperium by
 
-39
-
 <!-- page 41 -->
 
 rottin g it from within . His follo wers may a affli ppear cted b with y the ered a most nd hideou s of p lague s, but all th in tru e stro th the nger f y beco rom t me he gifts of their lord. When face d wit h the morta l foll owers p of N repare urgle, d to f we m ace c ust b orrup e tion o n ever y leve to l imag sprea inabl d co e. The ntagio y seek n on the ve ry air itsel aff. Th flict ey co ed and me up the on th desper e ate a nd offer de ac liveran cept ce, bu are d t tho amned se wh for o all ti me. P ut th th em a e fla nd th me, th eir wo at not rks to even a sin gle ce ll sha fa ll rem ce th ain. I e Da f you emonic must serva nts of Nurg le, ste fo el you ul sig r soul hts y again ou wi st the ll see, and shield your co body rrupti from on by plagu what e and ever m eans you h ave a th t your at to disp acced osal. e to d Know espair is to invite the g th ifts e bene of Nu dictio rgle, s n of o seek the G od-Em peror, and bless go fo ing. rward with his Last ly, I must turn my th ought s tow ards t Ruino he yo us Po ungest wers, of t Slaan he esh, c alled the P rince Lord of C of Pl haos easure and t . Sla he anesh is th e embo dimen all its t of forms tempt . He ation cause in s even the m ost st d oic of uty a souls nd in to ca dulge st asid in the e most selfis h deed t s ima he un ginabl wary, e. He offer seduc ing th es em ev ery pl easure u they ndrea can med-o imagin f rich e, fro es to m the fulfil lment S off laan orbidd esh is en pl often easure mista s. ken for a femal L e bein ord o g, yet f Pl in tr easure uth th is bot e h ma le and fema D le, an aemo d yet nic s neith ervant er. H s ord is inarily take a h m ermap any w hrodit ho lo ic fo ok upo rm, ye n them t see that w hich S they m ome ost se of our cretly Ord desir o mist e. akenly belie ve tha i t the s pure realm ly car ofS nal, y laanes et thi h s is far fr om the t truth he unw . Sla ary a anesh myri offer ad of s tempt ations , looki s ng de oul to ep int draw o the u out t nwar hat w y hich the vic tim m it ost d in re esires turn f and o or his fferin immo g rtal s oul. When figh ting t he mor tal se rvants of S f laane or the sh, be ir tem ever v ptatio igilan ns. S t laanes hi cu lts see of k to mor fulfil tal de the sires, darkes yet if t left unch ecked a soon ny ple becom asure. e dul They led t seek o ever greate r, mor in e inten betw se di een a version ppear s, and unmov ed by every thing d aroun efence d the again m. Th st the e only Dae monic servan ts of to the P shiel rince d your of C soul haos i with s the a rmour of co up ntemp on pu t and rity. to m To sh editate ow th e slig htest weakn D ess in aemon the s of face Slaan of the esh is to lo se you r soul for a ll eter nity. These brief passa ges I offe r tha t tho m se wh ight b o com e gran e aft ted so er me me sli ght g limmer of ho ag pe in ainst the et the e ernal nemy battle beyond . I s hall r eturn ho to m pe, rec y wri ordin ting s g wha oon, I t wis dom t he Em peror th has gr at by anted the e me. I nd of pray my d ays t his to me sh of all be know a mi ledge. ghty l I fe ibrary ar my time numb ered, sta howev lks m er, for e even dam now. nation
-
-40
 
 <!-- page 42 -->
 
@@ -734,8 +658,6 @@ ravery cannot be measured until it is tested. Daemon Hunters are those who seek 
 –Inquisitor Javid Donzon T
 
 he following section presents a variety of optional Background Packages for DARK HERESY characters. These backgrounds offer the Acolytes ways to fill in more details of their past and experiences before joining the Inquisition and provide the characters with a story of their own, complete with story hooks tied into their personalities, beliefs, and goals. All of the Background Packages set out here provide additional insights into the origins of characters with a puritanical or religious outlook. Depending upon the character’s career, the Background Package may involve terrible events of the characters past or deeds that set the character apart from others of his ilk. Each origin describes a turning point in the character’s past that led them to the light of the Emperor. Each Background Package affects the character’s Skills, Talents, or Traits in ways that reflect their unique origin. Not all of these effects are advantageous; sometimes a character’s past has harmed their health, reputation, or sanity.
-
-42
 
 #### using Background Packages
 
@@ -843,8 +765,6 @@ powerful daemon (one that is pertinent to the campaign).
 
 Many Inquisitors of the Ordo Malleus expend considerable effort to make sure that their agents are well protected against the Daemons of the Warp. As such, any character with this Talent ignores the negative modifier to Willpower Tests from the Daemonic Presence Trait. In addition, the character is immune to Warp Shock. The character still gains Insanity as normal, but does not gain Corruption from Warp Shock.
 
-43
-
 <!-- page 45 -->
 
 ## DAEMONIC VANQUISHER
@@ -862,8 +782,6 @@ Career: Any Cost: 400xp The light of the God-Emperor shines upon all of humanity
 #### eFFects
 
 Apply all of the following to your character: Talents: The character gains the Dark Soul Talent. Divination: The character begins play with no Divination. Fate: The character begins with 1 less Fate Point than normal (to a minimum of 1). Consume Fate: Every time the character is involved in the killing of any character with Fate Points, the Touched by the Fates Trait, or who the GM feels is significantly important, the character rolls once on the Divination chart and gains that Divination. Keep track of what Divinations have been applied, as no Fate-Eater can have the same Divination more than once.
-
-44
 
 ## HOST-BOUND
 
@@ -901,8 +819,6 @@ Once a player has accumulated and spent enough xp to advance his character to th
 
 Having taken an Alternate Career means a character has deviated from the regular path experience and training he would have undergone, and while the character will have gained new and often unique abilities from this extracurricular activity, he misses out on what would have been his regular development. In this case, Talents and Skills from the missed rank that can be reasonably obtained by the character (with the GM’s approval) can be gained as Elite Advances for their listed costs in the missed rank plus an addition 50 xp.
 
-45
-
 <!-- page 47 -->
 
 ## Agent of Reliquary 26
@@ -912,8 +828,6 @@ Having taken an Alternate Career means a character has deviated from the regular
 –Marcius Dans, Agent of Reliquary 26 E
 
 ntombed more than twenty-two hundred feet beneath the majestic Tricorn Palace is the Grand Reliquarium, a series of vaults that are home to many artefacts and powerful relics of the Calixis Sector. In these hallowed halls rest hundreds of items of power, from crafted trinkets of the Dark Age of Technology to the blessed weapons of venerable martyrs or even saints. Each of these countless vaults are heavily guarded, monitored, and tended to by the Custodiatrix, a small organization of curator assassins, each charged with the safety of the artefacts and assigned to one of the vaults. Reliquary 26 contains the relics of the Scholariate at Arms. In addition to housing artefacts, Reliquary 26 also employs a great number of Agents, men and women who scour the Calixian worlds in search of more items of renown to add to the vaunted collection. Whether through negotiations with powerful nobles or more violent means, the goal of these Agents is a simple one: ensure the safety and survival of the relics of Man. To do so, they must first identify such items of power, decide whether or not the current ownership is valid, and reclaim the item in question, by force if necessary. Often, Agents act alone or in pairs, though it is not uncommon for an entire cadre of mercenaries to be hired if an acquisition proves particularly difficult. It is rumoured that that the Scholariate at Arms once hired an entire house of assassins to reclaim a shoulder piece from the blessed armour of Saint Drusus, though such rumours have no solid evidence behind them. As one might expect, Agents of Reliquary 26 are very well outfitted. Although they are relatively unknown as an organization, members often find themselves at odds with Calixian nobles, who value their possessions and do not wish to part with them simply because the Inquisition asks. As a result, many Agents have at least one or two enemies in the upper echelons of Imperial society. Though the agency occasionally attempts to reimburse the owners of the relics they acquire, often they have to pry relics from the lifeless fingers of some greedy soul. Reliquary 26 works quite closely with the larger Ordo Malleus as well. Often, Inquisitors find themselves with items of interest left over from an investigation. In exchange for the safe return of any relics or artefacts found by an Inquisitor in the course of his duties, Reliquary 26 will sometimes loan out an item of great power. Inquisitors will often make use of an Agent of Reliquary 26 as a member of their Acolyte cells, trusting in their skills at handling and wielding ancient artefacts.
-
-46
 
 #### BecoMing an agent oF tHe scHolariate reliQuariuM
 
@@ -973,8 +887,6 @@ Intimidate 200 Skill Ttch-Ust 200 Skill Foresight 200 Talent Int 30
 
 lron Disciplint 200 Talent WP 30, Command
 
-47
-
 <!-- page 49 -->
 
 ## Banisher
@@ -984,8 +896,6 @@ lron Disciplint 200 Talent WP 30, Command
 –Banisher proverb I
 
 n the eternal battle against the Enemy Beyond, faith and knowledge are weapons. Few Acolytes wield these weapons with greater prowess than the Banisher. Whether stalking the darkest halls of a hive librarium in search of omens or enacting the Rites of Dispossession in the fields of battle, Daemonic lore is vitally important to the servants of the Collegia Exterminatus. Banishers in the Calixis Sector are a relatively new phenomenon. In 335.M41, a small cabal of Ordo Malleus Inquisitors came to the Calixis Sector on the trail of a prophecy regarding a greater Daemon. Lord Inquisitor Caidan found himself most impressed with their retinue of scholar-priests, who studied a rare copy of a book called the Liber Daemonica to learn their enemy’s tricks. Although the Inquisitors and their tome soon moved on, Caidan's interest in the scholar-priests only grew. The Calixian Conclave decreed that Ecclesiarchal resources could not be adequately spared for the task of researching Daemonic threats in the vast quantities required, while Adepts did not typically have the faith necessary to fortify themselves against the information they might uncover. Thus, the Calixian Ordo Malleus began to formalize the training of the Banishers, a type of holy warrior who would be equally skilled at researching and eradicating Daemonic forces. An Inquisitor would be wise to have several of these individuals among his immediate companions, with many more acting behind the scenes to uncover a Daemons’ dark secrets. Banishers in the Calixis Sector are, like many other agents of the Ecclesiarchy, chosen at a young age from the most pious children. Their training takes a great deal of time as they are armed with the tools to seek out forbidden knowledge while maintaining their faith. As a result, many Banishers are relatively advanced in age by the time they become Acolytes. The intensity of their training often leaves them with scars and augmetic replacements. Their bodies show the sacrifices they have made for their purity. Not all Banishers are trained by the Ministorium. On many Calixis Feudal or Feral worlds, wise men steel themselves to study that which dwells in the dark, seeking wisdom to help them vanquish Warp-spawned entities. While these elders are not usually steeped in the tutelage of the Ecclesiarchy, they are no less devout to the Imperial Creed, and can be quite useful in rooting out long forgotten omens and ancient secrets in Imperial archives. Many Inquisitors have also been known to train Banishers to combat specific daemons.
-
-48
 
 Banishers hold a delicate position in an Acolytes Cell. Experienced Acolytes revere them for their wisdom and temperance in the face of terrible secrets, and often owe their survival and success to the madness the Banisher has interpreted for them. Yet these same Acolytes know that no mind can understand the unknowable and walk away unscathed. Therefore Banishers are seen with a distant respect and watched closely for fear that they may suddenly snap under the weight of their dark knowledge. Though occasionally found within other Ordos, Banishers are usually under the employ and oversight of the Ordo Malleus. A Malleus Inquisitor may employ dozens, or hundreds of Banishers all working diligently to uncover the details of a Daemonic incursion into the materium. Many Banishers work in groups, though not for the sake of efficiency. There have been cases of Banishers using their knowledge to gain personal power or to traffic with daemons. Thanks to their training, however, these instances have been few, and placing them in a larger group allows other Acolytes to keep an eye on them as needed.
 
@@ -1011,8 +921,6 @@ Daemonic entities reel from the Acolyte, their daemonic powers cleansed in his p
 
 This rite is closely guarded, written only in the most sacred texts and taught only to experienced Banishers. With this rite the Daemonic can be banished from the material world. The character chooses a single daemonic entity and spends three Rounds inscribing holy symbols into the floor in up to a 10m radius. The targetted daemon need not be present at the time of the inscribing. While in the area the chosen daemon does not benefit from the Daemonic Trait and may not enter or leave the area unless it passes a Very Hard (–30) Willpower Test.
 
-49
-
 <!-- page 51 -->
 
 ## Cult-Stalker
@@ -1022,8 +930,6 @@ This rite is closely guarded, written only in the most sacred texts and taught o
 –The Verses of Inquisitor Octus Enoch O
 
 ne of the greatest threats facing the Holy Inquisition within the Calixis Sector is that of recidivism. There are cults devoted to the Dark Gods hidden within all levels of society and it is the Inquisition's job to root them out. Each Chaos cult plans its own way to escape detection until it can grow to the point of dominating society. Mere survival is particularly important on Imperial worlds, where Chaos worship is the greatest of heresies and Inquisitors are always vigilant for any taint of Chaos. Extremist political organizations make especially good fronts for cults, since they naturally attract power-hungry and mentally unbalanced individuals, who are often well-suited to becoming cult members. A very successful cult can even gain enough power to become the governing body of its home planet without having to resort to rebellion. Thus, many Calixis Adeptus Arbites precincts keep dedicated squads of Cult-Hunters on hand. The Arbites' Judges prefer to take care of cult problems quickly and quietly as the knowledge of a cult’s ongoing survival within their sphere of influence could lead to further civil unrest, or draw the attention of heavy-handed Inquisitors. Often, cults lair in unsavory parts of cities where no Arbitrator would dare go without formidable backup. As they do not want to call attention to this problem, a “troubleshooter” is occasionally brought in from the local criminal element to assist the Adeptus Arbites by infiltrating the cult. Usually this service comes at the price of a pardon for the troubleshooter's lesser crimes, but some rare street scum are willing to help with an investigation purely out of devotion to the God-Emperor. One notable success took place on Malfiwhen the Adeptus Arbites conscripted several small Hive gangs to infiltrate a suspected blood cult. Judge Chal York coerced a troubled Kestrali noble dynasty to enter into the slave trade, selling his Cult-Stalkers into the pit fights. York was assassinated shortly afterwards. The nobles of the Kestrali dynasty, unable to prove their innocence in the sanctioned operation, were put to death in the wake of the Judge's death. The Cult-Stalkers were forgotten to the Adeptus Arbites.
-
-50
 
 Nearly a decade later, Inquisitor Medina uncovered the blood cult in her investigations. The ex-gang's numbers had dwindled to only a handful, but they were now the elite guard and some of the cults most trusted members. Never failing in their duties or faith, these former criminals had proven that they were loyal to the God-Emperor above all else. They presented their years of meticulously gathered information to the Inquisitor, and on her authority executed over a thousand citizens in one bloody night, and presented themselves for execution. Their sacrifice ended a daemonic incursion before it even began.
 
@@ -1047,8 +953,6 @@ Name Cost Type Prerequisites Blather 100 Skill — Ciphers (Underworld) 100 Skil
 
 The character has undergone indoctrination so that he may blend into a Chaos cult. Depending on the type of cult he has been tasked with infiltrating, he gains the following benefits: Political: The character has spent weeks memorizing the intricate relationships of noble families, powerful local Governors, cabinet advisors and military personnel. The character may treat all Common Lore Skills as Basic Skills. In addition, he is treated as having the Total Recall Talent when attempting to recall someone's name within one world’s political or social elite. Heretek: The character has spent hours alongside Tech-Priests, learning their ways and examining their mannerisms. He has been implanted with a single augmetic designed to appear "questionable" to Mechanicus observers. He is trained in the Tech- Use Skill and gains one of the following Talents: Autosanguine, Logis Implant, Orthoproxy or Technical Knock. Pleasure: Steady doses of poison within controlled environments, chemical treatments, and dozens of surgeries have prepared the character to resist the call of a pleasure cult while simultaneously making them look like a perfect candidate. The character gains +5 Fellowship and chooses either the Chem-Geld or Decadence Talent. Infestation: These cults can be some of the hardest to infiltrate, requiring years of training and surgery to prepare an Acolyte to be a plausible candidate. The character is trained in the Medicae Skill and gains the Hardy Talent. Blood: Endless hours of martial training and physical conditioning have prepared the Acolyte to impress cult members with his martial prowess. The character gains the Melee Weapon Training (any, choose one) and Frenzy Talents. Culture: Hypno-indoctrination and months of linguistic drills have prepared the character to blend seamlessly in with a society alien to his own and work his way into the halls of power. The character chooses one Homeworld other than his own and gains all the Traits associated with that Homeworld (both negative and positive).
 
-51
-
 <!-- page 53 -->
 
 ## Daemonym Seeker
@@ -1058,8 +962,6 @@ The character has undergone indoctrination so that he may blend into a Chaos cul
 –High Banisher Segrin W
 
 ithin the Collegia Exterminatus it is considered a blessing that summoning a powerful Daemon is not easy; it can take a lifetime of devotion and hundreds of years of preparation. Generational cults of worship exist that have secretive agendas hidden behind layers of faithful rhetoric. However, banishing or controlling a Daemon is a far less difficult task if the summoner or banisher possesses the True Name of the Daemon. The True Name of even the most minor Daemon is a closely guarded secret among Warp entities. Knowing the True Name of a Daemon gives one power over that Daemon, any minions of that Daemon, and possibly even its worshippers. Most daemons are known by a variety of pseudonyms, should they desire to be called anything at all. However, among the Banishers, there are some who would seek out the True Name of a Daemon; they are called the Daemonym Seekers. When a Banisher wishes to become a Seeker, there is no training or ceremony; he simply begins to hunt for the name of a specific Warp entity. This may be a Daemon who has given his Inquisitor trouble in the past or simply a beast that caught his attention during the course of his normal studies. Whatever his reasons, the Seeker devotes himself completely to the pursuit of this daemon's True Name. The path of the Daemonym Seeker is rooted in the work of Inquisitor Adorjin. She was a potent psyker, and employed a great number of Banishers. Many of her Banishers considered her one of their own, as she pursued Daemons with zealous determination. Adorjin devoted her life to hunting one vicious and particularly powerful Warp entity. For nearly two centuries, she studied the creature, learning it's True Name and tracking it to the Calixis Sector. She brought with her several Banishers who had studied with her, a small squad of Grey Knights, a powerful relic weapon, and an ancient copy of the Liber Daemonica. Though she fell in the battle, her strategies were adopted by a great many Banishers, and her name was be remembered by all of the Calixis Ordo Malleus. Daemonym Seekers employ every resource they can in their search for the names of daemons, from the study of ancient prophesy to dangerous séances. The majority of Seekers devote their entire careers to the study of one greater Daemon, declaring that Daemon their nemesis and often growing to be obsessed with the target of their study. Daemonym Seekers are rarely trusted by any but the most radical of Inquisitors, and more than a few Seekers have had
-
-52
 
 their quests and lives cut short by puritanical Inquisitors who did not approve of the dark path their Acolyte was travelling. The Puritans’ judgment is not unwarranted; more than a few Seekers have attempted to harness a Daemon for the benefit of the Imperium, but such a noble effort almost always ends in tragedy. Even more dangerous are those who secretly grow to respect or worship the Daemon they obsess over.
 
@@ -1083,8 +985,6 @@ At this stage of his studies, the Seeker understand the True Name of the daemon 
 
 The Acolyte has mastery over his foe's True Name, understanding all its subtle nuances and pronunciation. While many may view this knowledge as heresy, some within the Ordo Malleus know that this gives the Seeker great power against his chosen enemy. Effect: The character is capable of performing the intricate reading of the daemon's True Name from the Liber Daemonic (or similar text) and may banish the daemon with this knowledge. As a Full Action the character makes a Literacy Test opposed by the daemon's Willpower or Toughness (player's choice) dealing 1d10 damage per degree of success that cannot be reduced by armour (but may be reduced by Toughness). The damage counts as Sanctified and is of any type the GM feels is appropriate. The daemon's True Name may require more than a Full Action to recite, but the mere act of doing so deals damage to the daemon every round.
 
-53
-
 <!-- page 55 -->
 
 ## Ordo Sicarius Initiate
@@ -1094,8 +994,6 @@ The Acolyte has mastery over his foe's True Name, understanding all its subtle n
 –Officio Assassinorum F
 
 ollowing the Age of Apostasy and Goge Vandire’s despotic rule came the Wars of Vindication within the Officio Assassinorum. The Officio had become riddled with corruption and the Grand Master of Assassins was forced to kill many of its members in order to fully eliminate the heretics. The Officio’s hierarchy was shattered and needed to be rebuilt from the ground up. Following a thorough investigation, Inquisitor Jaeger deemed that a special order of the Inquisition was needed to monitor and to control the Officio much more closely. His proposal was accepted and the Ordo Sicarius was created to monitor the Officio for signs of corruption. As the Officio Assassinorum is a highly secretive branch of the Imperial hierarchy, the only way to properly monitor them was to plant Assassin-Acolytes and Inquisitors within their ranks. Acolytes of the Ordo Sicarius often find themselves placed within the trusted circles of many high-ranking members of the Imperium or on loan to Inquisitors of other Ordos where their skill set is extremely useful. One notable example dates from the early years of the 39th Millenium. Praetor Golgenna Angevin was raised to the rank of Lord Militant and granted a writ to prosecute a crusade to liberate and dominate the area of space known as the Calyx Expanse. At his side was a man he believed to be his trusted chamberlain. In fact, this servant was Inquisitor Treyus Godan, of the Ordo Sicarius. Inquisitor Godan's purpose was to monitor Angevin's crusade and to determine, on behalf of the Inquisition, whether or not he was faithfully carrying out his duties. If he was not, then it was Godan's duty to eliminate him. As the Crusade entered its third and final stage, Godan personally witnessed Saint Drusus slain by a rogue assassin. Before his life was ended, Godan saw Drusus rise anew, reborn as Saint Drusus. Capitalizing on this, Godan ended his charade as a servant to Lord-Militant Angevin and began impersonating an Inquisitor of the Ordo Malleus. Using the Ordo's resources as his own, he threw his support behind Drusus during his persecution of the turncoats within the crusade forces. At the crusade's glorious end, the Ordo Malleus sent an Inquisitor Lord to serve as Master of the Ordo within the newly named Calixis Sector. Inquisitor Treyus Godan was brought up on charges of impersonating an Inquisitor, but was granted clemency due to the undeniable results of his duplicity. He was stripped of rank and spent the rest of his life as a servitor in service of the Holy Ordos. To this day, the Ordo Malleus of the Calixis Sector often calls upon members of the Ordo Sicarius to assist them with the elimination of Daemonic cults and to provide trained Acolytes for clandestine cells.
-
-54
 
 #### BecoMing an ordo sicarius initiate
 
@@ -1111,8 +1009,6 @@ Name Cost Type Prerequisites Ciphers (Underworld) 100 Skill — Deceive 100 Skil
 
 Each Acolyte receives different training from their Ordo Sicarius contacts before returning to the service of the Ordo Malleus. When this Talent is purchased the Acolyte gains a different benefit depending upon his career, as follows: Adept: The character is forced to memorized a staggering number of reasonable responses to common inquiries, allowing him to craft logical lies quickly. The character may use Intelligence in place of Fellowship for all Deceive Tests. Arbitrator: The character has spent countless hours tracking masters of the arts of stealth, honing an ability to notice even the faintest traces of a target's passing. The character gains the Talented (Shadowing) Talent. Assassin: The character is forced to remain motionless for days a time, his exact position monitored by servitors for even the slightlest twitch. The character gains the Talented (Concealment) Talent. Battle Sister: Learning from some of the most skilled swordsmen the Ordo Sicarius has to offer, the Battle Sister learns to trust the Chainsword as she would her Bolter. The character gains the Swift Attack Talent. Cleric: Months of working alongside the most resolute murderers in the Calixis Sector has taught the character how to unnerve even these hardened men. The character gains the Disturbing Voice Talent. Guardsman: The weapon training of the character is augmented further by experts within the Ordo Sicarius. The character gains an Exotic Weapon Training Talent of his choice. Imperial Psyker: The Ordo tests the physical limitations of the character mercilessly. The character gains one additional Wound. Scum: A myriad of false identities, pulled strings, and brazen lies has created a persona with contacts in a useful orginization. The Acolyte gains a Peer Talent of his choice. Tech-Priest: The character studies hundreds of logistaristic formulae that map out the most successful line of questioning for advantageous results. The character may use Intelligence in place of Fellowship for all Inquiry Tests.
 
-55
-
 <!-- page 57 -->
 
 ## Pyroclast
@@ -1122,8 +1018,6 @@ Each Acolyte receives different training from their Ordo Sicarius contacts befor
 –Lectures to the Ordo, Inquisitor-Historical Galbus Heer W
 
 hat others of the Inquisition do through stealth and guile, the Pyroclast does through the cleansing flame of righteousness. Originally created as a group by Inquisitor Malachai Heritor in 643.M40, the Pyroclasts were intended to be sent in when the only hope of ending a xenos infestation was through the application of holy fire. The success of the Ordo Xenos Pyroclast squads led the Ordo Malleus to apply the same principles to Daemon hunting. Original records of which Inquisitor first attempted this have been lost to time, but the results cannot be overstated. The first recorded use of Pyroclasts happened on the Agri-world of Dreah. Grain that had been tainted by Chaos was planted in the fields of many unsuspecting farmers. During the harvest, the stalks of this grain poisoned the tithe of Dreah. Learning of this tragedy, Inquisitor Helden Karros equipped three full regiments of Imperial Guard to combat this menace. Within a single month, the entire crop of questionable grain had been incinerated under the relentless onslaught of the flamers of the Pyroclasts. To be sure that the taint had been rooted out sufficiently, Inquisitor Karros ordered a cleansing of all vegetation with a thousand kilometre radius of the original planting site. With the Cleansing of Dreah complete, the Calixian Ordo Malleus created a training bastion on the Shrine World of Reshia for Inquisitorial agents specializing in the use of Incinerators. Within this bastion recruits are schooled in the nature of flame and the cleansing power that it holds. Other Inquisitors are known to maintain elite groups of such Guardsmen, either privately trained or sent to Reshia for instruction.
-
-56
 
 #### BecoMing a PYroclast
 
@@ -1145,8 +1039,6 @@ The Acolyte’s faith in both the God-Emperor of Mankind and his trusted weapon 
 
 The t raining regimen for spec ialist G uardsm an cap able of making use of t he psyc hically infuse d prom ethium is neces sarily h arsh. O nly th e most discipli ned and harden ed of veteran s are s uitable for such duties and ev en those who w ould ot herwise be capa ble of survivi ng the o rdeal la ck the honed s ense req uired to succeed in the more d elicate a spects of the program . I have trained nearly a doze n Gua rdsmen successfully in this m anner; m ore tha n any other, to the b est of my know ledge. My m ost rece nt attem pts ha ve met with ne arly a thirty percent success rate, w hich is high be cause of my st rict sele ction of subjec ts. The p rogram begins w ith suc h a sel ection. I observe the rec ommend ed can didate during normal field drills, m aking s ure tha t their Sergean t has t hem w orking w ith hol y fire in the heaviest flamer availab le. If their con trol pro ves sati sfactory I wil l request their transfe r to my facilit ies on I dumea. Next a single limb wi ll be sea red awa y over t he cours e of a s everal w eeks to a month . The chosen limb is typicall y their n on-prim ary arm , but in the cas e of am bidextrou s cand idates, or othe r circum stances , I hav e allow ed a leg to be taken i nstead. Brands give w ay to more d rastic il
 
-57
-
 <!-- page 59 -->
 
 ## Techsorcist
@@ -1156,8 +1048,6 @@ The t raining regimen for spec ialist G uardsm an cap able of making use of t he
 –From the "Book of Five Runes" S
 
 ome Forge world Tech-Priests develop an interest in analyzing corrupted machine spirits. Unusually for Tech-Priests, Techsorcists are capable of intuitive thinking, speculation, and improvisation, and are famous for their lateral and often unorthodox process when strict logic and standard procedures fail. This is an invaluable tool for an Inquisitor trying to understand his foe’s weaknesses. In the service of the Inquisition, a Techsorcist performs all the typical tasks of a Tech-Priest, but has a deeper understanding of how Chaos mutates and adapts technology. Created by Magos Eremor in the latter half of M36 in response to the reappearance from the Warp of the Space Hulk Fatum Posterus, the Techsorcists have long been on the front lines whenever heretical technology has been found. The success of this branch within the Calixis Sector has caused their ranks to swell as the demand for trained Daemon-hunting Tech-Priests has grown. In fact a quiet, but popular, joke within the Ordos Calixian is that there are four Ordos of the Inquisition: Xenos, Hereticus, Malleus, and Mechanicus. This is a view which the Adeptus Mechanicus is more than happy to foster, as it allows their representatives to be the first to deal with any strange technological discoveries found during the course of an investigation. A trained Techsorcist, if not several, are in the employ of nearly every Ordo Malleus Inquisitor in the sector. On the tidally-locked world of Barsapine the Adeptus Mechanicus has over a dozen highly trained Techsorcists poring over the logs and remains of several technological devices of dubious origin. The Ecclesiarchy keeps a close eye on their research after the Macharian Incident. The call for additional assistance is strong, and many Inquisitors investigating the remains of the devices found there have petitioned for the Tech-Priests in their employ to be trained as Techsorcists.
-
-58
 
 #### BecoMing a tecHsorcist
 
@@ -1177,8 +1067,6 @@ The Techsorcist has chosen to alter one of his mechadendrites to assist in his d
 
 It is unknown how long this vessel has been within warp transit, as I suspect the Gellar field is not operating within acceptable parameters but as yet have not had access or opportunity to properly discuss the litanies performed by the ship's Explorator who is kept to his duties by the necessities of such a new ship. We have had to translocate into realspace several times simply to prepare for further travel. Thus it was my interface with the primary cogitator on the "Last Haul" that led me to my discovery. A sub-cogitator had been installed within the primary process of the seventeenth atmosubstation redistribution anex. As this was obviously unnecessary, I tasked Guie with quietly discovering who would perform such a litany without the Explorator’s knowledge, as obviously no true disciple of the Machine-God would perform such a rite under any calculable scenario. The sub-cogitator was indeed infested with a machine spirit whose designation I do not dare commit to data-memory. Had the Explorator attempted to interface with the device his success rate would have approached null as cycles approached seventy-eight, the scrapcode assailing his systems. Only the electro-graft warding of my mechadendrite protected me from such a fate. Indeed it was the source of our Gellar field instability. Further, it has begun to re-route power within the atmosubstation redistribution anex so as to create a graft feedback loop in the heavenward deck hydroporium. I leave it to Inquisitor Octus Enoch to decipher the purpose of such a creation, although trans-warp matter shift is not out of the question. I have since removed the sub-cogitator and informed the Explorator, you should expect his communication shortly.
 
-59
-
 <!-- page 61 -->
 
 ## Theomancer
@@ -1192,8 +1080,6 @@ The Tarot itself is a closely guarded mystery. It is impossible to tell what the
 T
 
 heomancy has its roots in the disciplines of soothsaying common amongst the Feral worlds in the Calixis Sector. Ancient practitioners of this art would use crude objects such as chicken bones and dice in the hope of a glimpse of the future. As the Ecclesiarchy's influence spread with the Angevin Crusade, these practices were more and more seen as counter to the Imperial Creed. Those who attempted to use these skills were hunted down as heretics. The practice was eventually replaced by the reading of the Emperor's Tarot. The Collegiate Exterminatus began training psykers to aid Inquisitors with divination from the Drusian Emperor's Tarot; which includes the Shattered World, the Chalice, and the Tyrant Star among its portents. While the debate on what these symbols represent is ongoing within the Calixian Scholastica Psykana Divinatio, it is generally accepted that the Shattered World represents war when aligned normally and the end of a war when inverted. The Chalice is seen to represent life, but also death, or even the Calixis Sector as a whole. The Tyrant Star is the card that is most often debated within the Calixian sector. Many scholars believe that it was never part of the original design of the Tarot, but nonetheless it appears in the current version. Many Inquisitors employ Theomancers to help them learn about the nature of upcoming threats. When Artemis Thoth, a psyker in the service of Inquisitor Lord Caidin, performed a reading regarding the outcome of the Tranch Insurrection, the seven portents he received included signs that rendered the diviner catatonic for nearly six months. Upon his recovery he could speak only to Inquisitor Caidin. It is unknown what transpired there, but a cell of Caidin's most trusted Acolytes was immediately dispatched to locate Justicar Maligante and beg his assistance on the world of Kulth.
-
-60
 
 <!-- page 62 -->
 
@@ -1211,8 +1097,6 @@ Name Cost Type Prerequisites Deceive 100 Skill — Psyniscience +10 100 Skill Ps
 
 oresgt aent nt Psychic Power (Personal Augury) 200 Talent — Power Well 200 Talent Psy Rating 2
 
-61
-
 <!-- page 63 -->
 
 ## Ordo Malleus Cell Directives
@@ -1222,8 +1106,6 @@ oresgt aent nt Psychic Power (Personal Augury) 200 Talent — Power Well 200 Tal
 –Sister Audra to Inquisitor Laif C
 
 ell Directives represent the communal abilities available to a group of Acolytes who have special training or doctrines of procedure. Similar to Alternate Career Ranks, they give characters additional or different options for training and Talent choices that their Career may not normally allow. Unlike Alternate Career Ranks, Cell Directives are purchased by entire groups of Acolytes. Each player in a group must pay the Induction cost in experience points and the group must meet any other listed requirements to gain access to the Advance Table for the Cell Directive. In addition all members of the group gain any special abilities of the Cell Directive. Cell Directives do not replace a Rank of the player's Career but instead allow them to purchase options from another Advance Table at any time. If the group wishes to add another member to their cell, the new member must simply pay the Induction cost.
-
-62
 
 ## USING CELL DIRECTIVES
 
@@ -1275,8 +1157,6 @@ Reliquary Retrieval Strike Team Advances
 
 Name Cost Type Prerequisites Awareness 100 Skill — Barter 100 Skill — Ciphers (Acolyte) 100 Skill — Evaluate 100 Skill — Awareness +10 200 Skill Awareness Dodge 200 Skill — Security 200 Skill — Trade (Any) 200 Skill — Concealed Cavity 300 Talent — Exotic Weapon Training (Any) 300 Talent —
 
-63
-
 <!-- page 65 -->
 
 ## SCHOLARIATE FATESTALKERS
@@ -1294,8 +1174,6 @@ Ordo Malleus Retinue Advances
 Each of the Holy Ordos of the Inquisition is unique in its purpose and focus. Those who hunt the daemonic have rarified skillsets that allow them, as a group, to cope with the horrors they will face. Inquisitors of the Ordo Malleus often provide additional training and conditioning to those Acolytes who prove themselves useful. While some Inquisitors will tailor the training regimen they place Acolytes into, Ordo Malleus Cells likely have a few traits in common. Induction Cost: 200 xp Requirements: The cell must serve an Ordo Malleus Inquisitor who provides additional training to them. Ordo Malleus Conditioning: The Acolytes gain the Ordo Malleus Conditioning Talent (see page 43).
 
 Name Cost Type Prerequisites Awareness 100 Skill — Ciphers (Acolyte) 100 Skill — Secret Tongue (Acolyte) 100 Skill — Chem Geld 100 Talent — Forbidden Lore (Daemonology) 200 Skill — Forbidden Lore (Warp) 200 Skill — Interrogation 200 Skill — Logic 200 Skill — Forbidden Lore (Daemonology) +10 300 Skill Forbidden Lore (Daemonology) Melee Weapon Training (Power) 300 Talent — Hatred (Daemons) 300 Talent —
-
-64
 
 <!-- page 66 -->
 
@@ -1340,8 +1218,6 @@ Designed to puncture and to mangle, this weapon is capable of toppling even the 
 Any damage inflicted by a Sanctified weapon counts as Holy damage, which has certain effects on some Daemonic and Warp creatures (see page 329 of the DARK HERESY Rulebook). sToRM
 
 A weapon with the Storm Quality doubles the number of hits inflicted on the target. Every degree of success (for Full Auto), or two degrees of success (for Semi- Auto), up to the weapon’s listed rate of fire results in two hits instead of one (including when firing a single shot). A weapon with the Storm Quality uses up ammunition twice as fast as usual (meaning that if a Storm weapon fires on Semi-auto with a rate of fire equal to 2, it uses 4 rounds of ammunition).
-
-66
 
 ## Ranged Weapons
 
@@ -1401,8 +1277,6 @@ Most commonly found throughout the Malfian Sub, Sting- Blunts are popular with M
 
 See Item Entry for details
 
-67
-
 <!-- page 69 -->
 
 #### sYnapse disRupToR
@@ -1412,8 +1286,6 @@ The Terlain Cluster, found trailing from the Hazeroth Abyss, has long been a hub
 #### TYRanicus paTTeRn HeaVY WeBBeR
 
 Found primarily in use by slavers operating in the Periphery, the manufacturing location is rumoured to be in a secret location within the Koronus Expanse. Some Inquisitors have found the weapon useful for capturing larger mutants or groups of cultists for interrogation. It also sees limited use with the Adeptus Arbites riot-suppression squads on Scintilla. A large version of the standard webber gun, the Tyranicus pattern Heavy Webber requires a backpack or vehiclemounted ammunition supply. The Heavy Webber fires a wide spray of filaments which expand in the air to form a web of sticky, nearly unbreakable material. Targets are quickly entangled, and if they attempt to struggle the filaments constrict. In addition to the normal effects of Snare weapons, each time a character ensnared by a Heavy Webber fails a Strength or Agility Test to escape, he suffers a cumulative –10 penalty to future Escape Tests. Should this reach –30, the character takes 1d5+1 Damage for each failed Test. The webbing breaks down on its own and flakes away after 2d5 hours.
-
-68
 
 #### psYKoTRoKe gRenades
 
@@ -1473,8 +1345,6 @@ Reliquary Swords are buried with the bodies of saints and seers, laid across the
 
 Before confronting a Daemonic host, Inquisitors and Acolytes of the Ordo Malleus often fill great iron braziers or swinging bronze censers with holy herbs and sacred spices. When battle is joined, these herbs are lit on fire, and the choking cloud of sweet-smelling smoke they produce over the next hour weakens and disorients daemonkind. Daemons within ten metres of a character bearing Sacred Incense receive a –10 penalty to their Weapon Skill and a –10 penalty to all Warp Instability Tests they are forced to make.
 
-69
-
 <!-- page 71 -->
 
 #### sHocK sTaFF
@@ -1512,8 +1382,6 @@ True Names hold particular dread for daemons. To capitalize on this, the Ordo Ma
 
 † See Item Entry for details
 
-70
-
 <!-- page 72 -->
 
 ## Armour
@@ -1549,8 +1417,6 @@ Termiantor Armour has a sturdy wrist mount that adds the Auto-Stabilised trait t
 | Iron Collar | Head | 3 | 3kg | 20 | Common |
 | Malleus Power Armour | All | 9 | 180kg | 25000 | Near Unique |
 | Malleus Terminator Armour | All | 12 | 400kg | — | Unique |
-
-71
 
 <!-- page 73 -->
 
@@ -1592,8 +1458,6 @@ This common refractor field is often found in the hands of the Officers of the B
 | Refraction Field (Brontian Pattern) | 30 | .4kg | 15,000 | Very Rare |
 | Jokaerian Field | 70 | .5kg | 50,000 | Near Unique |
 
-72
-
 <!-- page 74 -->
 
 ## Gear, Tools, Drugs & Ammunition
@@ -1619,8 +1483,6 @@ Blessed with sacred unguents and illuminated with the tenets and scriptures of t
 #### dReaMJuice
 
 Dreamjuice is a popular recreational drug upon Archaos in the Drusus Marches. Aspiring philosophers often make use of the drug for insight into the universe or to gain an edge in the debates that occur amongst differing schools of thought within the planet’s hives. For psykers of the Ordo Malleus the drug is of far greater use as it dulls its users’ resistance to interrogation. Dreamjuice is a clear, bitter liquid that takes effect within five minutes. A dose of Dreamjuice adds +10 to all Intelligence Tests made by the target for it’s half hour duration. However, all Willpower Tests made under its effects suffer a –20 Penalty. After the effects have worn off, the user has distorted perceptions, suffering a –10 penalty to all Perception Tests. While it is not physically addictive, many users take multiple doses throughout each day, leading to the common description of Archaen philosophers: “dreamed up.”
-
-73
 
 <!-- page 75 -->
 
@@ -1655,8 +1517,6 @@ Commonly given to Brontian Longknives inducted into the service of the Scholaria
 | Ulumeathi Plasma Siphon | 8000 | 10kg | Near Unique |
 | Unguents of Warding | 50 | — | Common |
 
-74
-
 <!-- page 76 -->
 
 of insane courage and have little instinct for self-preservation. After the effects wear off, memories of any events that took place while drugged become hazy. It requires a Hard (–20) Intelligence Test to recall anything that took place while under the effects of the drug, increasing to Very Hard after a month. Each dose of the drug lasts for 24 hours and troopers seconded to the Inquisition’s service are typically drugged with Imperium’s Fervour before any missions.
@@ -1683,11 +1543,7 @@ The promethium used in flamers can be replaced with the psychically charged prom
 
 Commonly called witch-glasses, a Psyocculum grants the wearer a measure of sight into the Immaterium. A Challenging (+10) Awareness Test reveals any psychic individuals or manifested Warp-creatures within the area to the wearer, highlighting them in a corona of white light. Following a successful Test, the wearer has the Dark Sight trait for the purpose of perceiving psykers and gains a +10 bonus to Ballistic Skill Tests when firing single shots at the revealed psyker or Warp-creature. Any other sight-based Awareness Tests made while using a psyocculum suffer a –20 penalty due to the distorted images and traces of the Warp perceived by the wearer. Using a Psyocculum for more than a minute causes the wearer to gain one level of Fatigue and they may not remove this fatigue or otherwise rest while it is worn.
 
-75
-
 <!-- page 77 -->
-
-76
 
 #### souBiRous poWeR pacK
 
@@ -1714,8 +1570,6 @@ nointed weapons are holy relics steeped in lore and legend, bright lights in a d
 ## CREATING ANOINTED WEAPONS
 
 Anointed weapons can serve as the centre of several adventures as part of an ongoing campaign, or can be the focus of an entire campaign themselves. Any weapon can be anointed, although primitive weapons are the most common. In addition to the stats and qualities the weapon normally possesses, all Anointed weapons are Best Craftsmanship and have the Sanctified quality. The weapons do not retain the Primitive quality; Anointed weapons are crafted from the finest materials and are virtually flawless. The GM should feel free to exercise his creativity and create custom weapons of his own design. Ancient Anointed weapons can simply be randomly generated by the GM using the following tables (roll once on each). Acolytes (especially Clerics) may also wish to construct an Anointed weapon. To do so requires such craftsmanship and near unique unguents that creating an Anointed weapon cannot be done with simple Skill Tests. Instead the creation should be the focus of several game sessions. No Skill Tests should be required under normal circumstances, as crafting a new Anointed weapon is so important to the Holy Ordos in the Calixis Sector that the resources of master craftsman would be readily available to an Acolyte who manages to acquire the necessary items and perform the required tasks. At the end of the process the Acolyte creating the weapon must permanently burn one Fate Point. Acolytes who have no remaining Fate Points may still craft Anointed weapons but the cost is ultimately up to the GM and will no doubt be very steep indeed. The appearance and potency of Anointed weapons are not limited to those provided on the sample charts, but should assist GMs in creating the weapons, or building weapons used by NPC’s that the Acolytes might encounter. Anointed weapons are each Unique and no cost could possibly be listed, as the sale of an Anointed weapon would bring the full wrath of the Calixian Holy Ordos as well as the might of the Sector Synod to bear on such a heretic.
-
-77
 
 <!-- page 79 -->
 
@@ -1765,8 +1619,6 @@ Aetherblade: This weapon ignores the physical armour of daemons entirely, slicin
 
 Holy Flame: Daemons struck by this weapon burst into crackling, white-hot flames. Successful hits do an 91-00 additional 1d5 Energy damage that ignores armour and Toughness.
 
-78
-
 <!-- page 80 -->
 
 ## Daemonic Incursion
@@ -1800,8 +1652,6 @@ Daemonic Weapons
 –Last transmission from Havechrys Minoris D
 
 aemons of Chaos are vicious creatures, spawned from the nightmare dimension of the Warp. Daemons feed upon the emotions of mortal creatures and serve the will of the Ruinous Powers, the Dark Gods of Chaos. From time to time, they enter the material world, sometimes as individuals or in small numbers, other times as ravening armies bent on corrupting and destroying everything within reach. This chapter provides a primer on these foul beings for the Game Master, including advice for making memorable Daemonic foes and a variety of options for creating daemons for Acolytes of the Inquisition to face in battle. DARK HERESY campaigns that centre on the Ordo Malleus will undoubtedly involve a number of cultists and daemons, and the creatures in this chapter will help the GM create fresh and interesting encounters.
-
-80
 
 ## THE NATURE OF DAEMONS
 
@@ -1851,8 +1701,6 @@ Daemons present a unique threat to a character’s body and mind. The bizarre en
 
 Each of the descriptions of the daemons of the Ruinous Powers in this section are merely a handful of possible interpretations of such beings' motives and plans. Some daemons possess free will and have ambitions of their own, and all GMs should feel free to create their own unique daemons to serve the needs of their individual campaigns. One of the great themes of the Warhammer 40,000 setting is the laughter of thirsting gods as they watch the galaxy burn for the mere pleasure of doing so. A GM who keeps this in mind will have an easier time working the machinations of warpspawn and daemons into his campaign!
 
-81
-
 <!-- page 83 -->
 
 #### horror
@@ -1866,8 +1714,6 @@ In the eyes of most mortal creatures, daemons are things that simply should not 
 #### VioLeNce
 
 Daemons are cruel and have no concern for mortal life, human or otherwise. Daemonic incursions invariably lead to bloodshed and slaughter, with any human forces struggling just to survive. In a DARK HERESY campaign, the threat of violence is everpresent. The challenge for the GM is to present and emphasize this theme to a higher degree when a Daemonic incursion is involved. Much as with the other themes in this chapter, the GM should consider showing the effects of violence through the story and surroundings. Acolytes should never consider a Daemon easy prey; daemons are all dangerous opponents who will stop at nothing to achieve their foul ambitions.
-
-82
 
 ## DAEMONS OF KHORNE
 
@@ -1909,8 +1755,6 @@ A Daemon of Tzeentch has set into motion a series of events that leads inexorabl
 
 Each Daemonic Presence also has an associated Daemonic Phenomenon. See Table 12-8: Daemonic Phenomena on page 357 of the DARK HERESY Core Rulebook for some sample Daemonic Phenomena that Daemons share with Daemonhosts. Below are some sample Daemonic Phenomena based on a Daemon’s Allegiance: In a Daemon of Khorne's presence... • ...peoples’ blood feels warm and thick in their veins. • ...old wounds and scars begin to itch. • ...all those nearby notice that their peripheral vision slowly begins to shade crimson. • ...bladed weapons start to quiver. In a Daemon of Nurgle's presence... • ...an oppressive stench of certain death and foul decay fills the area. • ...people constantly feel as if they’re on the verge of uncontrollable laughter. • ...memories of dead loved ones come unbidden to people’s thoughts. • ...people feel a gripping and urgent sense of nausea. In a Daemon of Slaanesh’s presence... • ...shivers of alternating pleasure and pain judder up and down people’s spines. • ...colours seem to bleed together, and moving objects and people appear to have faint contrails. • ...the smell of stale perfume fills the air. • ...people feel the sensation that someone behind them is lightly caressing their skin (even through armour). In a Daemon of Tzeentch’s presence... • ...extremely brief glimpses of tragic possible futures flash before people’s eyes. • ...clocks, personal chronos, and other timekeeping devices stop or run backwards. • ...walls appear to shift and meet at impossible angles. • ...people begin to obsessively find patterns in otherwise innocuous shapes or groups of objects, believing that they have hidden meanings or messages.
 
-83
-
 <!-- page 85 -->
 
 ## Daemonic Entity Creation
@@ -1928,8 +1772,6 @@ Creating a Lesser Daemon has six stages as detailed below: Stage One: Choose the
 Table 4-1: Daemon Types
 
 Ruinous Power Lesser Daemon Greater Daemon Slaanesh Daemonette Keeper of Secrets Nurgle Plaguebearer Great Unclean One Khorne Bloodletter Bloodthirster Tzeentch Horror Lord of Change Unaligned Fury —
-
-84
 
 ## STAGE ONE: DAEMON TYPE
 
@@ -2001,8 +1843,6 @@ All Greater Daemons, regardless of their Allegiance, add the following Skills, T
 
 All Daemons gain the Daemonic Presence trait as appropriate to its power level. Daemonic Presence can be found starting on page 350 of DARK HERESY. • Lesser and Herald Daemons: All creatures within 20 metres take a -10 penalty to Willpower Tests. • Greater Daemons: All creatures within 25 metres take a -20 penalty to Willpower Tests.
 
-85
-
 <!-- page 87 -->
 
 ## STAGE FIVE: MANIFESTATIONS
@@ -2053,8 +1893,6 @@ Bizarre Visage: There is something terrifying and wrong about the Daemon’s hea
 
 95-00
 
-86
-
 <!-- page 88 -->
 
 #### DuPLicaTe resuLTs
@@ -2094,8 +1932,6 @@ Warped Physiology: Take one Manifestation and switch its location with another, 
 Guah?: The creature has some truly bizarre traits. Its existence in reality defies the laws of physics and to merely look upon it causes the viewer to glimpse raw madness. Effect: The first time an Acolyte looks at the daemon he must fail a Challenging (+0) Intelligence Test or gain 2d10 Insanity Points. Thereafter the daemons visage is comprehendible, but only as a visual metaphor. Examples: Free Floating Limbs, Can Only Be Seen In Mirrors, Numerous Wormlike Creatures of Various Sizes Wriggle and Writhe Through the Daemon’s Body While Screeching a Haunting Hymn to the Dark Gods Like Some Sort of Blasphemous Choir, A Small Version of the Daemon Grows Out of the Daemon’s Head (with a Smaller Version of the Smaller Daemon Growing Out of that Daemon’s Head), etc.
 
 97-00
-
-87
 
 <!-- page 89 -->
 
@@ -2139,8 +1975,6 @@ Apocalyptic Harvester: The daemon must reap an exponential number of souls every
 
 95-00
 
-88
-
 <!-- page 90 -->
 
 ## The Ruinous Powers
@@ -2159,8 +1993,6 @@ Table 4-7: Patron Gifts
 
 Daemon Type Lesser Gifts Herald Gifts Greater Gifts Lesser Daemon 1 — — Herald Daemon 2 1 — Greater Daemon 3 — 1
 
-89
-
 <!-- page 91 -->
 
 ## Slaanesh
@@ -2170,8 +2002,6 @@ Daemon Type Lesser Gifts Herald Gifts Greater Gifts Lesser Daemon 1 — — Hera
 —Guardsman Gayzon at the Bex Day Landing T
 
 he Prince of Pleasure is the youngest of the Chaos Gods. Slaanesh is divinely beautiful, but his beauty is so bizarre that it cannot be comprehended by mortal minds. He is the great tempter, impossible to look upon without losing one’s soul. Pleasure cults and nobles often turn to daemons of Slaanesh to help them in their quest for increasingly vile depravities. They operate in secret, undermining the fabric of the Imperium's society. The Gifts of Slaanesh can make a loyal servant supernaturally inspiring to his followers and popular even among his rivals. A Daemonette whispers dark thoughts into the minds of those desperately seeking pleasure or pain. Dark rituals involving unspeakable acts can then lead to possession or a Warp incursion. As a worshipper becomes more devoted to Slaanesh, he inevitably finds that mundane pleasures grow stale. He seeks out ever greater sources of pleasure, pain, or intensity in increasingly debased acts of self-fulfilment and greater hedonistic pursuits. In time, the worshipper will seek out acts he cannot hide from the Inquisition, but by then it may already be too late to stop an incursion. On Scintilla the entirety of the noble House of Thrungg was reduced to only three surviving members in M41.622 when the line was purged by Inquisitor Estroz. Only those members living off world were spared the wrath of the Ordo Malleus after the House’s actions led to the summoning of Merthen the Skindancer. The timely intervention of an Acolyte cell saw to the eventual banishment of the Daemon, but not before Sebellus Hive’s manufacturing potential was crippled for months. Descendants of the House Thrungg survivors are found on Scintilla occasionally, trying to corrupt the powerful noble families in retribution for the House’s fall.
-
-90
 
 ## GIFTS OF SLAANESH
 
@@ -2223,8 +2053,6 @@ Roll
 
 9 1-00
 
-91
-
 <!-- page 93 -->
 
 ## Nurgle
@@ -2234,8 +2062,6 @@ Roll
 –The log of Sister Ignitia, location classified T
 
 he Great Lord of Entropy, Nurgle is a lord of death in his own fashion. Disease, putrification, decay, and physical corruption are his domain. His body is bloated and sickly, with leaking pus and, rivulets of necrotic green fluid. His leathery skin is cracked with sores, and his intestines are exposed and constantly spilling forth Nurglings. Infestation cults and the sickly often call upon Nurgle for aid in spreading their plagues. The lives of the Imperium's citizens are threatened by contagion spread throughout a hive or planet, a foe most weapons of war are unprepared to battle. The Gifts of Nurgle can make a servant feel welcome and protected. Warm and caring, he protects his children from death by disease, but not its symptoms, in which they learn to revel. His Daemons, the Plaguebearers, bring new and horrific contagions to cultists to spread among humanity so they can perfect each disease and claim souls for their lord. Plague Zombie outbreaks or Warp incursions often occur if an Infestation cult is allowed to prosper. The Rogue Trader vessel Glorious Repose was lost in the Warp after it left Landunder en route to Ganf Magna in 810.M38. It arrived three years ago, emerging from Warp on a dangerous collision course with the planet. With the Imperial Navy weeks away, Planetary Defence Force Captain Tilanders boarded the vessel with fifty of his veteran Guardsman. The ship's course was diverted, but upon their return to Ganf Magna, Tilanders demanded that he and his men be placed in isolation, where they remain to this day. Many have died of a horrible contagion seemingly contracted without any human contact. Each victim suffers from different symptoms, and the entire company currently awaits Inquisitorial investigation and execution.
-
-92
 
 ## GIFTS OF NURGLE
 
@@ -2301,8 +2127,6 @@ P laguefather's Persistence: No matter how many times the Daemon's guts spill ou
 
 9 1-00
 
-93
-
 <!-- page 95 -->
 
 ## Khorne
@@ -2312,8 +2136,6 @@ P laguefather's Persistence: No matter how many times the Daemon's guts spill ou
 –Commissar Swaitech T
 
 he Blood God, Khorne, is in an endless state of rage. He is often depicted sitting upon a massive brass throne atop a mountain formed from the skulls collected by himself and his worshippers. His followers are barbaric death cults filled with bloodthirsty berserkers willing and able to shed blood in the service of their Dark God. The conquest of a planet by the servants of the Blood God is, unsurprisingly, a violent affair. It is not uncommon for battles in the streets to be presaged by the bodies of enemies raised on spikes. Less common, but no less dangerous, is a population’s subtle conversion to Khorne. When gladiatorial games become too popular, vicious, and depraved, those who are vaunted for their martial prowess can become gladiator kings or elite warrior castes who turn to Khorne to gain the power they need to succeed in battle. Through public reverence for these warriors the entire population can be turned to the gory worship of Khorne. Bloodletters, the Lesser Daemons of Khorne, are embodiments of violence. Armed with a vicious sword or axe, the hunt with tactical focus fueled by their own rage. Bloodletters, however, are not without tact and guile. They may fight alongside other daemons or cultists as they gather skulls for the grim trophy racks beneath the brass throne of Khorne. The world of Kulth was torn apart by bloodlust in the aftermath of a repelled Ork invasion. Minor Ork uprisings still occasionally happened when small bands of barbaric Orks would attack the outskirts of the smaller cities only to be repelled by the well-armed Planetary Defense Force. Young nobles began to try to prove themselves worthy of officership by personally felling an Ork and burning its body in front of witnesses. As the officer corps attempted to defeat Orks in more and more spectacular ways, many began to crave the violence of combat. Small private demonstrations of skill at arms were arranged, beginning with trick shots and stunts in the early years but ending with bloody pit fighting among the highest planetary officials. This escalation of violent one-upsmanship amongst these nobles ended in 813.M41 when Inquisitor Vilane made the difficult decision to eradicate the entire Planetary Defence Force, sparking the 19 Hours War that ended with the neartotal destruction of Kulth's southern continent.
-
-94
 
 ## GIFTS OF KHORNE
 
@@ -2393,8 +2215,6 @@ Psychic Anathema: The Daemon may make a Challenging (+0) Willpower Test to negat
 
 91-00
 
-95
-
 <!-- page 97 -->
 
 ## Tzeentch
@@ -2404,8 +2224,6 @@ Psychic Anathema: The Daemon may make a Challenging (+0) Willpower Test to negat
 –Silacious Osbad as his charred corpse was ground to dust T
 
 he Changer of Ways is the master of sorcery and fortune. His flesh is a mutable canvas of fate that flows chaotically through time. Faces appear and disappear at random on his body, jeering those who look upon him. Should Tzeentch speak, the faces echo every syllable with minor changes in inflection, conveying dozens of possible meanings at once. Machiavellian schemers often form conspiracies of likeminded plotters to achieve their goals. When they begin to crave the power to alter reality, they turn to Tzeentch. The Master of Fortune gifts them with power, but inevitably tricks them into betraying each other in an attempt to push their own personal plans forward. As the cult continues its quest for power, it becomes just another pawn in Tzeentch's infinite maze of plots. Those who attempt to understand the labyrinthine plans of the Great Conspirator tempt insanity, for his plans are beyond the understanding of the mortal mind. The Horror is the embodiment of Tzeentch’s change-based essence, ever mutating in unspeakable and impossible ways. So mutable is a Horror that it can split into two lesser beings and reform into one again. Inquisitor Osbad Teyn was ancient by Imperial standards at nearly four hundred years of service to the Ordo Hereticus. He had witnessed the destruction wrought by the power-hungry within the Calixis Sector for centuries. As he bore witness to their scheming and plans, he discerned a pattern that he could use to thwart Chaos plots. It was subtle and visible only to the longlived, but he knew that the pattern would repeat. He also knew that should he die, this understanding would die with him. In desperation, he turned to the sorcerous arts to unnaturally extend his own life so that he could continue to root out conspiracies within the Ecclesiarchy. Unfortunately, his own greed for life and power got the better of him. Now fully devoted to the worship of Tzeentch, Osbad Teyn has been declared Carta Extremis and is currently pursued by Ordo Malleus Inquisitors.
-
-96
 
 ## GIFTS OF TZEENTCH
 
@@ -2461,8 +2279,6 @@ he will not act again until directly after the Greater Daemon's next action. Any
 
 Supreme Sorcerer: The Daemon is an absolute master of the occult. The Greater Daemon ofTzeentch gains an effective 91-00 Psy Rating of 10 and access to all Psychic Powers and probal:ty some new ones the Daemon creates on a whim He does not need to rucceed on a Focus Power Test to manifest Psychic Powers and never causes Psychic phenomena
 
-97
-
 <!-- page 99 -->
 
 ## Daemonic Beastiary
@@ -2496,8 +2312,6 @@ Graceful and strong, the mounts of Slaanesh are serpentine horses. They have nar
 (8) 30 — 40 45 60 10 35 30 ––
 
 Move: 8/16/24/48 Wounds: 15 Skills: Awareness (Per) +20. Traits: Daemonic (TB 8), Fear 1, From Beyond, Improved Natural Weapon, Natural Weapon (Teeth), Warp Instability. Weapons: Tongue (1d10+5 R, Excruciating). Threat Rating: Malleus Minima.
-
-98
 
 #### NurGLiNGs
 
@@ -2559,8 +2373,6 @@ Virulence Rating: 1 Incubation Period: 1 week Characteristic Damage: Intelligenc
 
 Virulence Rating: 2 Incubation Period: 1 day Characteristic Damage: Agility Effect: This disease causes uncontrollable shaking fits.
 
-99
-
 <!-- page 101 -->
 
 #### JuGGerNauGhTs of KhorNe
@@ -2574,8 +2386,6 @@ Massive Daemonic beasts of brass and iron, Juggernauts are nigh-unstoppable brut
 (10) (10) 45 — 55 55 22 15 15 40 15
 
 Move: 6/12/18/36 Wounds: 20 Skills: Awareness (Per) +20. Talents: Berserk Charge, Frenzy. Traits: Bestial, Blood for the Blood God, Brutal Charge, Daemonic (TB 10), Dark Sight, Fear 3, From Beyond, Furious Impact, Improved Natural Weapons, Natural Armour (All 6), Natural Weapons (Hooves and Horns), Quadruped, Size (Enormous), Unnatural Strength (x2), Warp Instability. Blood for the Blood God: Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne. Furious Impact: Instead of performing a normal charge, the Juggernaut may instead use Furious Impact. When using Furious Impact, the Juggernaut moves its normal charge distance in a straight line towards a single target. If the Juggernaut engages the target, that target and any targets, friend or foe, within 1 metre of the original target suffer 1d10+10 Impact Damage. The target and any other targets hit by this attack may make a Dodge Reactions as normal to avoid the damage. The Juggernaut does not need to roll to hit in order to use Furious Impact. Furious Impact may only be used once every other round. Armour: None (All 6). Weapons: Horn and Hooves (1d10+10 R). Threat Rating: Malleus Majoris.
-
-100
 
 #### fLesh houNDs
 
@@ -2612,8 +2422,6 @@ Threshold: 9 Focus Time: Half Action Sustained: No Range: 30m The Daemon summons
 Threshold: 18 Focus Time: Full Action Sustained: No Range: 5m The power of the Daemon is enough to cause its victim’s body to warp and twist itself apart. The target suffers 1d10 Toughness Damage. If the target is slain it becomes a Lesser Chaos Spawn (see page. 98) under the control of it's new daemonic master. Overbleed: For every 9 points by which the Daemon exceeds the Threshold, increase the damage by 1d10. BoLT of TZeeNTch
 
 Threshold: 27 Focus Time: Full Action Sustained: No Range: 45m This powerful blast of Warp energy manifests as a solid beam of force and swirling light. Anything in its path is burnt in a furnace of pure Warp fire, melting stone and metal, or vaporizing anything else. The target suffers 1d10 per Psy Rating Energy damage. This damage is treated as Unstable (see page 130 of the DARK HERESY Rulebook) and has a Penetration of 4+Psy Rating. Overbleed: For every 9 points by which the Daemon exceeds the Threshold increase the damage by 1d10. If the daemon exceeds the Threshold by 18, the damage gains the Tearing Quality.
-
-101
 
 <!-- page 103 -->
 
@@ -2661,8 +2469,6 @@ This rod of glimmering metal is studded with shining iconography (typically the 
 
 †† This weapon requires two hands to wield.
 
-102
-
 <!-- page 104 -->
 
 ## Grey Knights
@@ -2701,8 +2507,6 @@ umanity has precious little defence against the horrors of the Warp. While Man�
 
 This chapter presents everything a GM needs to introduce Grey Knight characters into Dark Heresy. In addition to an overview and history of the Grey Knights, it covers the rules for creating Grey Knight characters as NPCs or PCs. Guidelines on using these characters in campaigns and reasons a Grey Knight might accompany an Inquisitor, and his Acolytes, are also discussed. Also in this chapter are rules for Grey Knight psychic powers, as each Grey Knight is an accomplished psyker in his own right. Several Grey Knights can also combine their powers to accomplish more impressive feats of psychic carnage. Grey Knights use their own selection of specialized equipment which can be found on page 128. Finally, this chapter examines ways to run Grey Knight campaigns,
 
-104
-
 covering such things as how to centre plots around the deployment or involvement of Grey Knights and (should the GM and players want) how to run a dedicated Grey Knight game where each player takes on the role of one of the legendary warriors of Titan.
 
 ## OriGinS OF tHe GreY KniGHtS
@@ -2725,8 +2529,6 @@ The Adeptus Astartes, more commonly known as the Space Marines, are the finest o
 
 The Grey Knight Chapter is based on Titan, one of Saturn’s moons, in a massive fortress-monastery that sits atop a mountain on the frozen lunar surface. In orbit above Titan, the vast Broadsword Station acts as a launching platform for the Chapter’s f leet and a home for its sleek and deadly Strike Cruisers. Buried in the ice and rock below, the monastery is a training ground for the Chapter’s men and an armoury for its equipment. It is also rumoured that in the dark, sealed depths of the moon, far from the light of Sol and the touch of the stars, the Grey Knights keep vanquished foes and captured daemons locked in hexagrammatic prisons for all eternity. Titan has been the home of the Grey Knights for nearly ten millennia and remains the centre of all their operations against the enemies of Mankind. From this heavily defended base in the very heart of the Imperium, the Grey Knights range out across the galaxy to face the most dire of daemonic incursions and the most dangerous of Warp-spawned enemies. As part of the covenant forged between the Inquisition and the Grey Knights during those dark days in the wake of the Horus Heresy, the Chapter pledged to work for the Inquisition and hunt down those enemies its agents uncovered. As the Chamber Militant of the Ordo Malleus, the Grey Knights have become a legend within a rumour, their existence a secret within even that most secret of orders. It is little wonder that they have maintained such a mythical reputation given the nature of their work. Few, if any, ever survive an "event" for which the Grey Knights are required. There can be no doubt the Grey Knights are the last word and ultimate weapon in the Imperium’s arsenal against daemonic foes. They are bred and trained for the singular purpose of combating this most vile threat to Humanity as dictated by the God-Emperor himself.
 
-105
-
 <!-- page 107 -->
 
 ## GreY KniGHtS in tHe caliXiS SectOr
@@ -2736,8 +2538,6 @@ The Grey Knights are no strangers to the Calixis Sector and more than once since
 #### the spinwarD threat
 
 In more recent times yet another great threat has arisen which demands the attention of the Inquisition and the Grey Knights. A powerful Warp entity is close to breaking the veil between the Materium and the Immaterium. Known as the Lord of Misrule, this greater daemon has only recently come to the full attention of the Inquisition, though its history stretches back centuries in myth and rumour. A number of horrif ic and destructive incursions have been blamed on this daemon’s manipulations, and all sources seem to indicate that its larger plans are just beginning to come to fruition. To combat this threat Titan has dispatched the Strike Cruiser Righteous Dawn and a cadre of Grey Knights under the command of Justicar Maligante. From their swift and heavily armed vessel they have been acting on Ordo Malleus intelligence and striking ‘hot spots’ across the sector, especially along the Periphery. Able to traverse the sector in record time, the Righteous Dawn hunts for the daemon’s trail and tirelessly works to contain incursions triggered in its wake. Maligante was chosen especially for this task as he has been declared the nemesis of the Lord of Misrule, a duty given
-
-106
 
 #### the eye Of the abyss
 
@@ -2795,8 +2595,6 @@ Sacrifice of Millions: The daemon threatens more than just the souls that go wil
 
 Prophecy: A foul Warp-prophet warned of a daemonic summoning that would bring the Calixis sector 5 to its knees. The daemon's name is not unknown to the Chapter... and you are it's named foe.
 
-107
-
 <!-- page 109 -->
 
 #### stage three: grey Knight training
@@ -2835,10 +2633,6 @@ The Symbol of the Inquisition: Many assume that this symbol (or vertical line) r
 
 The Cog: As either a linear pattern or an actual cog shape, this symbol may show a Grey Knight's devotion to honouring the wargear of the Chapter, and reclaiming lost artefacts from the daemonic. The Grey Knight gains +3 Ballistic Skill.
 
-5
-
-108
-
 <!-- page 110 -->
 
 #### grey Knight names
@@ -2863,8 +2657,6 @@ Rank XP Level Rank XP Level 1 13,000–16,999 5 30,000–34,999 2 17,000–20,99
 
 All of a Grey Knight's equipment is provided by his Chapter, but will include his suit of power armour, a nemesis force weapon and a storm bolter. Before each mission a Grey Knight is equipped with (or may request) specific wargear appropriate to the mission or his specialisation. All Grey Knights begin play with; a suite of power armour, an astartes storm bolter, a nemesis force sword, and a copy of the Liber Daemonica (worn in a ceramite case on his chest).
 
-109
-
 <!-- page 111 -->
 
 #### stage eight: bringing yOur CharaCter tO life
@@ -2882,8 +2674,6 @@ Grey Knights are larger than life characters whose dedication and service to the
 Whilst wearing their power armour, an unarmed Grey Knight typically stands slightly over 2.1 metres tall and weighs between 500–1,000 kg. When you visualise your Grey Knight character, you should decide if he is taller or shorter, lighter or heavier. Generally speaking, Grey Knights rarely vary to a large degree in height or weight. Your character, however, may have been one of those unusual few who is the exception to the rule! hanDeDness
 
 Grey Knights are naturally ambidextrous, so it is not important to note which hand is dominant. You may, of course, choose that your Space Marine prefers to use one hand or the other if you wish.
-
-110
 
 #### astartes weapOns training
 
@@ -2955,8 +2745,6 @@ The Space Marine may spit acid at his foes. This acts as a ranged weapon with th
 
 This implant gives the Space Marine exceptional control over his power armour. Although a Space Marine in power armour has the Size (Hulking) Trait, his enemies gain no bonus to hit him thanks to the Black Carapace.
 
-111
-
 <!-- page 113 -->
 
 ## General Grey Knight Career
@@ -2970,8 +2758,6 @@ he life of a Grey Knight is one of sacrif ice and duty as he faces the worst hor
 ## GreY KniGHt career aDVanceS
 
 Given their skill and level of experience, Grey Knight characters start with more experience points and then advance more slowly than Acolytes. In all other respects, however, Grey Knight advances work in exactly the same way as normal advances (see the Dark Heresy Rulebook page 41) and Grey Knight characters can choose to spend their experience on any of the Skills or Talents available to them as indicated by their rank
-
-112
 
 and advance tables. Grey Knights can also increase their Characteristics in the same way as Acolytes by spending experience as detailed in the Grey Knight Characteristic Advances table. Note: Where an advance has a number in brackets after it, such as (x3), this indicates that it may be taken multiple times up to the number indicated, paying the experience point cost each time.
 
@@ -2994,8 +2780,6 @@ Space Marines do not deal with Fear as do other men. They are only marginally af
 A Grey Knight’s training is almost entirely focused on destroying daemonic forces. Because of their intensive training, Grey Knights will always confirm Righteous Fury against a Daemon. In addition, a Grey Knight taking an All Out Attack Action against any target (not just Daemons) may spend a Fate Point to make the attack impossible to Dodge or Parry. hammer blOw
 
 The character strikes a single blow with great focus and force. When the character makes an All Out Attack Action to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the Shocking Quality to represent the concussive force of the blow’s impact.
-
-113
 
 <!-- page 115 -->
 
@@ -3088,8 +2872,6 @@ SUlVival+ 10 800 skill Survival
 Swim +20 200 skill Swim Rapid Reload 1000 Talent
 
 Sound Constitution (x2) 1000 Talent
-
-114
 
 <!-- page 116 -->
 
@@ -3187,8 +2969,6 @@ Hardy 1000 Talent T 40 htr ("<!trIte Ast3ft!':l) 500 Talent Fel 30
 
 Sound Co nstitution (x2) 1000 Talent
 
-115
-
 <!-- page 117 -->
 
 RANK. 6 GREY KNIGHT CAREER ADVANCES
@@ -3206,8 +2986,6 @@ Advance Cost Type Prerequisites Dodge +20 1000 Skill Dodge +10 Interrogation +20
 #### Duty untO Death
 
 The character's will or faith can sustain him when his flesh fails. He ignores the effects of Critical Damage, Fatigue, and Stunning during combat. This Talent does not prevent the damage, but allows the character to ignore its effeects for the duration of the combat. Death still affects him normally.
-
-116
 
 #### stOrm bOlter speCialiZatiOn
 
@@ -3239,8 +3017,6 @@ Grey Knights gain one Psychic ability per Psy Rating (they begin the game with t
 
 The Brotherhood of Psykers Talent (see page 118) does not lend Psy Rating as normal. Instead, every Grey Knight lending his psychic power to the "Focus" adds 1 level of Overbleed to the result (for those powers with Overbleed) and adds +10 to the Focus Power Test. Psychic powers do not normally gain Overbleed effects under the DeaTHWaTCH psychic power rules and this allows them to gain these effects on those Grey Knight powers that use Overbleed to effect their Battle-Brothers. Grey Knights using the DeaTHWaTCH psychic rules should not have access to psychic powers in the Dark Heresy Rulebook. Other Psychic Talents may not function or may have versions of the Talent in DeaTHWaTCH. GMs may wish to convert suitable Psychic Talents for Grey Knights to purchase or may use new Talents presented in DeaTHWaTCH such as Bastion of Iron Will or Warp Conduit in their place. Non-Librarian Grey Knights, however, should be somewhat restricted in their choices, as Psychic mastery is the realm of the Librarian.
 
-117
-
 <!-- page 119 -->
 
 #### the warp
@@ -3250,8 +3026,6 @@ Grey Knights do not trigger multiple Psychic Phenomena when they roll more than 
 #### manifesting psyChiC pOwers
 
 To be a Grey Knight is to constantly face madness, death, and far, far worse. To fuel their supernatural abilities, Grey Knights draw on the limitless potential of the Immaterium. However, the Warp is anathema to humanity, filled with predatory creatures and malign intelligences. Should a Grey Knight drink too deeply from the Warp’s power, he runs the risk of attracting the unpleasant attention of its denizens. A psyker as well-trained and pure as a Grey Knight learns how to mask his presence from the Warp. He can moderate, or fetter, his powers, reducing the amount of Warp energy he channels through his mind. Doing so has the drawback of reducing the sheer power behind his abilities, but his presence does not stand out amongst the Warp’s chaotic, shifting tides of energy. Of course, sometimes caution must be forsaken if the circumstances are dire enough. Just as the Grey Knight can temper the power he taps from the Warp, so can he exceed his limits and gather as much as his psyche can hold, and more. This is known as "pushing," and both the results and the consequences can be truly impressive. When a Grey Knight wishes to use a psychic power, he has the option of using it at a fettered level, an unfettered level, or he can push. This is in addition to the rules for “Using Psychic Abilities” found on page 161 of the Dark Heresy Rulebook. He may attempt to manifest any of his psychic powers at any of these three levels, unless the power specif ically states otherwise (including Minor, Major, and Ascended Powers). When using psychic powers, a psyker rolls a number of d10s based on his Psy Rating, then adds his Willpower Bonus, with the goal of equalling or beating the power’s Psychic Threshold with the final result. If a psyker wants to use his power at a fettered level, he may only roll a number of d10 dice equal to or less than half his Psy Rating (rounding up). However, his roll does not
-
-118
 
 invoke Psychic Phenomena, no matter how many 9s he rolls. Powers that are manifested at the fettered level do not cause Overbleed effects. If a Grey Knight wants to use his power at an unfettered level, he may roll a number of d10 dice equal to or less than his Psy Rating. If the psyker does this, he may manifest Psychic Phenomena normally as described on page 161, except that he will at most manifest only one Psychic Phenomenon regardless of how many 9's he rolls as per 'The Warp'. If a psyker wishes to push when using a power, however, he must roll a number of dice equal to his Psy Rating plus three additional dice. When a psyker pushes to use a psychic power, he automatically invokes Psychic Phenomena and must roll on the Psychic Phenomenon table. In addition, he adds +5 to his roll on this Psychic Phenomenon table for every 9 he rolled to use the power. If his roll results in Perils of the Warp, he does not also add the +5 to his Perils of the Warp roll.
 
@@ -3285,8 +3059,6 @@ Rank 4 Grey Knight Psychic Training Advances
 
 Advance Cost Type Prerequisites Forbidden Lore (Daemonology) +10 400 Skill Forbidden Lore (Daemonology) Forbidden Lore (Psykers) 400 Skill — Invocation +10 400 Skill Invocation Psy Rating 3 1000 Talent Psy Rating 2
 
-119
-
 <!-- page 121 -->
 
 Rank 5 Grey Knight Psychic Training Advances
@@ -3319,8 +3091,6 @@ The Grey Knight is experienced in acting as the Focus for combined psychic power
 
 The character does not falter when acting as a focus for his brothers’ psychic powers. When he is acting as the Focus, only this character's Power Dice are used to determine whether or not the power causes a Psychic Phenomenon. The character must roll at least one Power Dice when activating the psychic power.
 
-120
-
 <!-- page 122 -->
 
 ## Grey Knight Specialisations
@@ -3342,8 +3112,6 @@ Grey Knight Librarians are powerful psykers who have sharpened their psychic pow
 While all Techmarines balance their devotion to the Machine Cult with their faith in the Primarchs and the Emperor, their loyalty lies with the chapter when the two conf lict. Considering the sheer volume of mechanical artefacts the Grey Knights employ, the Techmarines of the chapter often find themselves at the centre of diff iculties between the Grey Knights and the Mechanicus. Grey Knight Techmarines couple powerful pscyhic abilities with technical training in maintaining the ancient weapons of the chapter. Other speCialties
 
 Grey Knights do not have Assault Marines, Tactical Marines or Devastators. Instead the Grey Knights of their Strike Squads and Purgation Squads fill these roles. At the GM's discretion, however, Talents from these specialties can be made available to the Grey Knight as Elite Advances for the cost and requirements listed in the advance tables. This allows the Grey Knight to have a wider variety of options as he advances through the ranks. The GM will need to monitor this to ensure that the player characters remain relatively equal in power.
-
-121
 
 <!-- page 123 -->
 
@@ -3370,8 +3138,6 @@ Grey Knights are often the first to enter the battle, and so they train to enter
 #### rapid assault
 
 A Grey Knight is able to use his Personal Teleporter in the midst of battle with merely a moment’s thought. The character may spend his Reaction to activate a Personal Teleporter and move up to 20 metres but cannot otherwise move afterwards on his turn. In addition the Grey Knight may avoid area attacks (such as a flamer or rocket) with a successful Challenging (+0) Agility Test, appearing up to 20 metres away rather than being limited to his Agility Bonus in metres.
-
-122
 
 <!-- page 124 -->
 
@@ -3527,8 +3293,6 @@ Talent Talent
 
 WS 50
 
-123
-
 <!-- page 125 -->
 
 ## Purgation Squad Grey Knight
@@ -3538,8 +3302,6 @@ WS 50
 –Inquisitor Ordale I
 
 n the Grey Knights, the Purgation Squads fill the traditional heavy weapons role normally carried out by Devastator Squads. Like a Devastator Squad, a Purgation Squad carries heavy weapons into battle and targets powerful enemy adversaries, emplacements, and war machines. However, unlike Devastators, the members of a Purgation Squad are entrusted with weapons far more valuable and specialized than those more commonly brought to war by the Adeptus Astartes. These include weapons specially designed to fight daemonic and psychic foes such as Psycannons and Incinerators, which a Purgation Squad member must know how to use to their greatest effect. They must have both an understanding of daemonic foes as well as an intimate understanding of their weapons’ capabilities and limitations. A Grey Knight must prove both his worthiness and his skill at arms before he is honoured with the right to carry such potent weaponry.
-
-124
 
 #### speCial traits
 
@@ -3599,8 +3361,6 @@ RANK. 8 PURGATION SQUAD GREY KNIGHT ADVANCES
 
 Advance Cost Type Prerequisites Tech-Use + 20 800 skill Tech-Use +10 Prosanguine 100 Talent Autosanguine Talented (Awareness) 500 Talent -
 
-125
-
 <!-- page 127 -->
 
 ## Grey Knight Purifier
@@ -3616,8 +3376,6 @@ i
 #### Cleansing flame
 
 Threshold: 11 Focus Time: Half Action Sustained: No Range: You Purif iers can call on their purity, psychic gifts, and fanatical devotion to duty to create a nimbus off lame around themselves that burns all nearby enemies with white hot soul fire. When this power is manifested the Purif ier bursts with white light and is momentarily surrounded by a corona of consecrated flame. This power inf licts 2d10+5 Energy damage to all enemies (per the Psykers choice) within a radius of 1m x Psy Rating. Those struck by the blast also suffer the effects of a Photon Flash grenade (see Dark Heresy page 137) as if the Purif ier had dropped one at his feet. The Purif ier or his allies do not suffer any ill effects from either the fire or the flash. Overbleed: For every 10 points which the Purif ier exceeds the Threshold, one additional ally within 20 metres also manifests the flame. Each enemy is only struck by the flame once, regardless of how many characters manifest it, but additional enemies may be caught in the fiery explosion.
-
-126
 
 #### speCial traits
 
@@ -3739,8 +3497,6 @@ Medicat +10
 
 Skill
 
-127
-
 <!-- page 129 -->
 
 ## Grey Knight Psychic Discipline
@@ -3771,8 +3527,6 @@ Characters using the DeaTHWaTCH Rulebook to run a Grey Knight campaign should no
 
 Name Threshold Focus Time Sustain Prerequisite DeaTHWaTCH Cost Might of Titan 18 Half Action Yes Nemesis Hammerhand 1000 Mind Blades 19 Half Action Yes Quicksilver, Might of Titan 1000 Quicksilver 18 Half Action Yes Nemesis Hammerhand 1500 Nemesis Hammerhand 20 Free Action No — 500 Sanctuary 17 Full Action Yes — 500 The Shrouding 15 Full Action Yes — 500 The Summoning 24 Full Action No Warp Quake 1000 Warp Quake 15 Half Action Yes — 1500 Warp Rift 26 Half Action No The Summoning 1500
 
-128
-
 <!-- page 130 -->
 
 #### nemesis hammerhanD
@@ -3799,8 +3553,6 @@ Threshold: 15 Focus Time: Half Action Sustained: Yes Range: Special The Grey Kni
 
 Threshold: 26 Focus Time: Half Action Sustained: No Range: Special The Grey Knight tears apart reality with a gesture and opens a rent in to the Warp which can swallow up those nearby. This attack is an Area Effect attack with a range of 20m and deals 2d10 Energy Damage without any reduction from armour. Daemons struck by this attack may not reduce the damage by their Toughness Bonus. Overbleed: For every 5 points by which the Grey Knight exceeds the Threshold, increase the damage by 1d10.
 
-129
-
 <!-- page 131 -->
 
 ## Grey Knight Wargear
@@ -3814,8 +3566,6 @@ rey Knights possess some of the finest weapons and armour known to the Imperium 
 ## rare anD preciOUS
 
 Grey Knight weapons and armour are fabulous artefacts far removed from the common stub guns and combat shotguns that line the racks of weapons dealers everywhere. These are weapons crafted by the best Tech-Magi of Mars, or the Grey Knights’ own Forge Masters and Techmarines, specif ically for the warriors of Titan. For this reason, their profiles do not include either a price or an availability, as such an item should never be for sale, and they are so insanely rare that they are practically never found outside the hands of a Grey Knight. Of course, Grey Knights and other Adeptus Astartes equipment does occasionally find its way into the hands of nefarious individuals and black-marketeers, though such instances are more the realm of game plots and investigations than casual shopping. The standard equipment of a Grey Knight is his power or terminator armour, an astartes storm bolter and a nemesis force weapon. Grey Knight equipment has a Rank requirement listed in each profile. A Grey Knight may exchange his starting gear for any piece of equipment for which he meets the requirement. A Grey Knight may only own and wear one suit of armour at a time, but necessity often requires a Grey Knight to don a different type of armour for a specific mission. He may carry a storm Bolter and nemesis force weapon together or a single heavy weapon (Incenerator, Psilencer or Psycannon) but may not carry a nemesis force weapon with a heavy weapon unless he is wearing terminator Armour. Depending on the nature of his mission and his Specialisation, the GM may grant him additional equipment or even equipment from the Dark Heresy armoury.
-
-130
 
 ## neMeSiS FOrce WeapOnS
 
@@ -3865,8 +3615,6 @@ A variants of the Astartes powerf ists found on Dreadnoughts, the Nemesis Doomf 
 
 Name Class Dam Pen Special Wt Rank Nemesis Force Sword Melee 1d10+2 E 2 Power Field, Sanctified, Balanced 6 1 Nemesis Force Halberd Melee 1d10+3 E 2 Power Field, Sanctified, Tearing 9 3 Nemesis Daemon Hammer Melee 2d10+5 E 8 Power Field, Sanctified, Unwieldy 20 5 Nemesis Falchions Melee 1d10+1 E 2 Power Field, Sanctified 5 (each) 6 Nemesis Warding Stave Melee 1d10+1 I 0 Power Field, Sanctified, Defensive 5 6 Nemesis Greatsword Melee 2d10+5 E 6 Power Field, Sanctified, Balanced 1500 8 Nemesis Doomf ist Melee 2d10+5 E 6 Power Field, Sanctified, Unwieldly 1500 8
 
-131
-
 <!-- page 133 -->
 
 ## ranGeD WeapOnS
@@ -3899,8 +3647,6 @@ An ancient weapon whose manufacturing process has long been lost, the Psycannon 
 
 Name Class Range RoF Dam Pen Clip Rld Special Wt Rank Astartes Storm Bolter Basic 100m S/2/4 1d10+9 X 5 60 2 Full Storm, Tearing 26 1 Astartes Incinerator Basic 30m S/–/– 2d10+6 E 6 10 2 Full Flame, Sanctified 65 3 Astartes Psilencer Heavy 100m –/–/4 1d10+10 E 0 – – Sanctified 60 7 Astartes Psycannon Heavy 120m –/2/5 2d10+15 5 200 2 Full Proven (4) 50 5
 
-132
-
 <!-- page 134 -->
 
 ## arMOUr
@@ -3931,8 +3677,6 @@ Unpowered: The suit completely shuts down. All benefits granted by the armour (b
 
 6+
 
-133
-
 <!-- page 135 -->
 
 #### grey Knight terminatOr armOur
@@ -3954,8 +3698,6 @@ Name Location(s) Covered AP Wt Rank Grey Knight Power Armour All 8 (Body 10) 180
 Table 5-6 Nemesis Dreadknight Ranged Weapons
 
 Name Class Range RoF Dam Pen Clip Rld Special Wt Rank Heavy Incinerator Heavy 60m S/–/– 2d10+6 E 6 20 2 Full Flame, Sanctified 200 8 Gatling Psilencer Heavy 100m –/–/8 1d10+8 E 0 – – Sanctified, Storm 240 8 Heavy Psycannon Heavy 120m S/–/– 2d10+15 5 40 2 Full Proven (4), Blast (6) 190 8
-
-134
 
 <!-- page 136 -->
 
@@ -3985,8 +3727,6 @@ Planet surface to orbiting moon (up to 5 500,000 km) 6 Planet surface to closest
 
 Across an entire solar system (from 8+ one planet to another)
 
-135
-
 <!-- page 137 -->
 
 ## Grey Knights in Campaigns
@@ -4000,8 +3740,6 @@ he most potent of the Emperor’s Servants present a unique storytelling opportu
 ## cHaracter StrenGtH
 
 Acolytes are servants of the Holy Ordos and have many resources and abilities that exceed that of typical Imperial Citizens. They are mortal men and women who act as agents of an Inquisitor’s will. Despite this additional authority and their augmented resources, the typical Acolyte is not personally powerfully. They rely upon their Inquisitor for everything they need to perform their duties. A single Bloodletter is a powerful foe, likely to slay an Acolyte. The destruction of such a beast can be the focus of several adventures. Grey Knights, by comparison, have considerable personal power. A single Bloodletter will present little challenge for a group of Grey Knights, a single Grey Knight may be likely to banish such a creature with little effort. A Bloodletter will challenge a group of Grey Knights, but would certainly end the lives of Acolytes without special circumstances. It is this reason that makes Grey Knights difficult to integrate into a campaign alongside Acolytes. A group of Acolytes would find themselves dwarfed by such a character. It is unlikely that an Inquisitor would ask a single Grey Knight to serve alongside Acolytes, as the Acolytes are disposable, often executed or mind-scrubbed after they witness any proof that the Grey Knights exist. It would be a truly remarkable group of Acolytes, in remarkable need, chosen to serve alongside any Adeptus Astartes, let alone a Grey Knight.
-
-136
 
 #### theme anD mOOD
 
@@ -4043,8 +3781,6 @@ When things go wrong for Acolytes, they go extremely wrong. Worlds will burn in 
 
 Here are some quick adventure ideas for the GM who wishes to include Grey Knights in his campaign: • Having discovered the secrets of House Thrungg, the Acolytes, attempting to destroy an accursed artefact, require a rare mineral found only on a legendary world lost to daemonic forces. The Acolytes must locate the planet (or a manifest recording the ore on a space hulk) and inform their Inquisitor. Can the Grey Knights retrieve the priceless reagent in time? • The Inquisitors of the Ordo Malleus are unsure how the prophecies of Drill-Abbot Bradok were ignored, but it is feared that the time is right for the Lord of Misrule to fully manifest. All is not lost, as a Sister of Battle has received visions of the Lord of Misrule’s defeat, some thousand years ago, giving a small group of Acolytes all the clues they need to prevent the prophecies' dark promise. • An investigation into the daemon weapon “Claws of Gorfathe” has lead the Acolytes to a small Ork warband on Kulth. What began as a routine extermination of the greenskins was interrupted by a massive Rok colliding with the planet. Amidst the devastation, Warboss Kozgrob has arisen to control the Ork hordes. Can the Grey Knights arrive in time to prevent the daemon weapon from falling into Kozgrob's hands?
 
-137
-
 <!-- page 139 -->
 
 ## GreY KniGHt aScenSiOn caMpaiGnS
@@ -4054,8 +3790,6 @@ When the GM wants to allow a player (or players) to take control of Grey Knights
 #### the rOle Of inquisitOrs
 
 In an asCeNsION game where a player has taken on the role of an Inquisitor, it is possible that he has need of a Grey Knight during his investigations. While an Inquisitor more commonly calls upon the chamber militant to act as a military force, it is not unheard of, in the Calixis Sector, for Justicar Maligante to allow one of his Grey Knights to accompany an Inquisitor on his investigation. While this is rare, it has proved prudent in the past, which is the main reason the practice has been allowed. When a Grey Knight does accompany an Inquisitor he refrains from declaring his chapter, often calling himself "An Adeptus Astartes", to prevent the necessity of maintaining the Chapter's secret existence through execution. He may even keep his Chapter reserved from the Throne Agents with whom he serves. He is in service of the Inquisitor and follows his commands, although a wise Inquisitor looks to the Grey Knight not as a servant, but as a trusted ally and bulwark against the daemonic.
-
-138
 
 #### thrOne agent strength
 
@@ -4149,8 +3883,6 @@ FULL
 
 TOTaL 〔 〕 FATE POINTS: CUrreNT 〔 〕
 
-139
-
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2011. Character sheet also available for download at www.FantasyFlightGames.com
 
 <!-- page 141 -->
@@ -4208,8 +3940,6 @@ Ambidextrous Astartes Weapon Training Brotherhood of Psykers Bulging Biceps Hatr
 #### PSYCHIC POWERS
 
 Psy Rating: 〔 _____ 〕 ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
-
-140
 
 #### CHARACTERISTICS
 
@@ -4337,13 +4067,11 @@ Special rUleS
 
 _________________________________________________________________________________ _________________________________________________________________________________ NOTes: _________________________________________________________________________________ _________________________________________________________________________________ _________________________________________________________________________________
 
-141
-
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2011. Character sheet also available for download at www.FantasyFlightGames.com
 
 <!-- page 143 -->
 
-142
+
 
 <!-- page 144 -->
 
@@ -4354,8 +4082,6 @@ Mark of the Xenos, a supplement for Deathwatch, presents a myriad of worthy chal
 #### www.FantasyFlightgames.com
 
 Copyright © Games Workshop Limited 2011. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Deathwatch, the foregoing marks’ respective logos, Mark of the Xenos and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/ symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Deathwatch game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2011, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners.
-
-143
 
 <!-- page 145 -->
 
@@ -4368,8 +4094,6 @@ Rules for NPC starships and squadron operations make space combat easier to run 
 #### www.FantasyFlightgames.com
 
 Copyright © Games Workshop Limited 2011. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, Battlefleet Koronus, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2011, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers. TM
-
-144
 
 <!-- page 146 -->
 

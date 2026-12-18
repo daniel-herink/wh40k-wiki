@@ -22,7 +22,3 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
-
-## Table notes
-
-- *A gyrblade does an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of (DW emperorprotects, p. 29)

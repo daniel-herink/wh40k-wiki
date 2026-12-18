@@ -55,8 +55,6 @@ Michael Hurley
 
 PfblisYec Christian T. Petersen
 
-2
-
 ## CREDITS
 
 #### GAMES WORKSHOP
@@ -126,8 +124,6 @@ gas giant, the human inhabitants of Svard are
 barely surviving in the face of a terrible cult
 
 known as the Whisperers. With the help of
-
-4
 
 Captain Keel and the Crystal Council—Svard’s last vestige of Imperial authority—the Explorers must try and turn to the system’s fortunes around and restore its moons one by one. They must also uncover the power behind the Whisperers and the darker secrets that reach back into their own past.
 
@@ -637,8 +633,6 @@ By the time the Explorers arrive, Svard will have had no contact with the statio
 
 Reaching Installation 23 is a significant challenge in itself. This is in part due to the ferocity of the storm this close to the gas giant and also because the Whisperers have altered its orbit, changing its charted location.
 
-22
-
 ## :nstallation 2$: TYe PcometYifm CeÃnecj
 
 #### A RA INDROP IN THE WIND
@@ -690,8 +684,6 @@ shines through his eyes, and his will has been
 totally dominated by the Whisperer. Should
 
 the Explorers come across him personally,
-
-24
 
 he will be unarmed and will not fight them. He is more than willing to surrender, and speak to the Explorers for the Whisperer.
 

@@ -297,7 +297,7 @@ sources:
 
 ### Description
 
-Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium. To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds). 42 Chapter II: To Scorn the Alien
+Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium. To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds).
 
 _Source: DH2 Enemies Without, p. 44_
 
@@ -322,7 +322,7 @@ _Source: RT Core Rulebook, p. 139_
 
 ### Description
 
-Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the '&
+Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. '&
 
 _Source: DH1 The Lathe Worlds, p. 66_
 
@@ -580,7 +580,7 @@ _Source: RT taucharacterguide, p. 27_
 
 ### Description
 
-These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used. 39 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used.
 
 _Source: BC Tome of Excess, p. 40_
 
@@ -593,6 +593,10 @@ _Source: BC Tome of Excess, p. 40_
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
 
 ## Blurshield
 
@@ -853,6 +857,7 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)
 
 - † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
 - † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)
+- † Clothing and Adornment may have any appropriate Availability. almost as well as in daylight with them. Characters wearing (RT Core Rulebook, p. 141)
 
 ## Combat Gun 2,000 (+weapons)
 
@@ -922,6 +927,10 @@ _Source: DH1 Book of Judgement, p. 76_
 
 _No description in source._
 
+### Table notes
+
+- †† Only appropriate Basic Skills and Talents can be installed in cyber (DH1 The Inquisitor's Handbook, p. 146)
+
 ## Cortex (Talent Implant)
 
 | Source | Page | Cost | Availability |
@@ -932,6 +941,10 @@ _No description in source._
 
 _No description in source._
 
+### Table notes
+
+- †† Only appropriate Basic Skills and Talents can be installed in cyber (DH1 The Inquisitor's Handbook, p. 146)
+
 ## Courier
 
 | Source | Page | Cost | Availability |
@@ -940,7 +953,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+This skull is used as a messenger and comes fitted with a specialised identity scanner as well as extensive programmed maps of the local area and the like. The skull may simply carry a physical message such as a scroll or dataslate, or replay a recording from an internal holo-system.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Crimson Bestiary
 
@@ -973,6 +988,10 @@ _Source: BC Tome of Fate, p. 42_
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † These costs are in addition to procuring the creature and any extra (DH1 The Inquisitor's Handbook, p. 146)
 
 ## Daily Prayers
 
@@ -1352,10 +1371,6 @@ Available only in Velklir and rumoured to be mined from Glimmerwing nests deep w
 
 _Source: BC Tome of Fate, p. 42_
 
-### Table notes
-
-- †Rare in the city of Velklir, Extremely Rare everywhere else. (BC Tome of Fate, p. 42)
-
 ## Golden Eye of Tzeentch
 
 | Source | Page | Wt | Availability |
@@ -1578,7 +1593,9 @@ _Source: BC Tome of Excess, p. 41_
 
 ### Description
 
-_No description in source._
+The skull is fitted with a powerful lamppack or glow-globe, or indeed a burning brazier of coals (a particular favourite with the Ecclesiarchy).
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Infantry Lamp Pack
 
@@ -1794,7 +1811,9 @@ _Source: DH1 Book of Judgement, p. 68_
 
 ### Description
 
-_No description in source._
+The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it. Medicae-Skull: The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Loudener
 
@@ -1944,6 +1963,10 @@ _No description in source._
 This term covers a wide variety of extruded gelatine similar to dental paste, usually bright red or some other strong colour and sticky enough to adhere to most surfaces. Once applied and activated by an electric spark, it rapidly burns through bulkhead plating without the need for oxygen. Ideal for opening up a spacecraft from the outside or working in areas where air has escaped, most repair crews carry several tubes in their kits. A tube of melta gel can cover five metres in a thin line, or a surface area of one metre square. Along this line or area it deals Damage as a melta bomb over the course of about a minute as it burns through whatever it is applied to before becoming inert. 1kg
 
 _Source: DH1 The Inquisitor's Handbook, p. 166_
+
+### Table notes
+
+- † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
 
 ## Merchant's Bolt
 
@@ -2179,6 +2202,10 @@ The ploin is a fruit grown in both the Calixis Sector and Koronus Expanse. It is
 
 _Source: RT intothestorm, p. 135_
 
+### Table notes
+
+- † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
+
 ## Positional Relay
 
 | Source | Page | Wt | Availability |
@@ -2222,6 +2249,10 @@ _No description in source._
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † These costs are in addition to procuring the creature and any extra (DH1 The Inquisitor's Handbook, p. 146)
 
 ## Psyber-Lure (Implant)
 
@@ -2509,7 +2540,7 @@ _Source: RT faithandcoin, p. 101_
 
 ### Description
 
-This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul- 40 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8 energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.
+This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul- energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.
 
 _Source: BC Tome of Excess, p. 41_
 
@@ -2525,7 +2556,7 @@ _No description in source._
 
 ### Category notes
 
-**† Armour:** (DH1 Ascension, p. 207): Gem-studded aspect armour (AP 7). Weapons: Avenger Shuriken Catapult (80m; S/3/10, 1d10+4 R; Pen 4, Clip 30, Reload Full; Reliable, Tearing) and one of the Diresword The diresword is both a weapon and a symbol of the rank and authority of a Dire Avenger Exarch. These wraithbone swords have a small spirit-stone embedded near in the blade near the hilt. When the weapon strikes an enemy, the stone sears their mind as the blade cuts their flesh. When the diresword deals damage to an opponent, that opponent must make a Challenging (+0) Willpower Test or take an additional 2d10 wounds, ignoring armour or Toughness. This weapon is always Best Quality, granting a +10 bonus to the weilder’s Weapon Skill and +1 damage (already included in the weapon’s profile). This weapon is immune to the effects of Power Fields. Shimmershield The eldar shimmershield is a small, innocuous wraithbone device worn on the arm. Used by Exarchs of the eldar Dire Avengers, this device is able to project a shimmering shield around both the individual wearing it, and any nearby, protecting them from both projectile weapons and psychic attacks. The shimmershield works in the same manner as a Field (see page 144) with several exceptions. The first is that due to the astonishing craftsmanship of the eldar, it does not overload. The field is projected over a circular area with a five metre radius, and provides its field save to everyone within it. The field only provides protection against shooting attacks and damage dealing psychic attacks originating outside the field. The Shimmershield has a protection rating of 30 and weighs 1.7 kg. †† following: Additional Avenger Shuriken Catapult, Powersword (1d10+8 E; Pen 5, Balanced, Powerfield) and Shimmershield (See above and page 210), or Diresword (see above and page 210). Bladestorm and Defend: During combat, the Dire Avenger Exarch may perform the following tactics as a Free Action. Each tactic benefits the Dire Avenger Exarch plus a number of Dire Avenger allies equal to twice his Intelligence Bonus. Each tactic may only be performed once per combat. • Bladestorm: Sensing weakness, the Dire Avenger Exarch orders his troops to disregard their usual calm reserve, and pour a hail of shuriken on their enemies. Until the beginning of the Dire Avenger Exarch’s next turn, any affected Dire Avengers firing their shuriken catapults or shuriken pistols on semi-automatic or full automatic who roll a successful Ballistic Skill Test add an additional two successes onto the total. • Defend: The Dire Avenger Exarch orders his troops to counter an enemy charge with swift, harassing strikes in close combat. Until the beginning of the Dire Avenger Exarch’s next turn, anyone who wants to attack an affected Dire Avenger in close combat suffers a –25 penalty to their Weapon Skill. † Dire Avenger Exarchs do not suffer penalties to Concealment and Silent Move when wearing their armour. †† Dire Avenger Exarchs may fire a Shuriken Catapult onehanded and only suffer a –10 penalty to their Ballistic Skill Tests.
+**Armour** (DH1 Ascension, p. 211): Reinforced endo-plates: All 6. Weapons: Bone-blades (1d10+8 R; Pen 3), Necrotic Beam (see page 209). Gear: Strange xeno-tech devices of unknown purposes.
 
 ## Shuriken Catapult
 
@@ -2652,7 +2683,7 @@ _Source: OW Hammer of The Emperor, p. 123_
 
 ### Description
 
-The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. 44 Chapter II: To Scorn the Alien A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
+The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
 
 _Source: DH2 Enemies Without, p. 46_
 
@@ -3028,7 +3059,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+The skull is fitted with a multi-tool, and while it can perform simple programmed maintenance tasks, its real use is via its master operating the skull remotely as an extra pair of hands and to reach areas he could not otherwise access.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Van Heuring's Compendium
 
@@ -3143,6 +3176,10 @@ As most solid projectile weapons rely on a chemical detonation to provide thrust
 
 _Source: RT intothestorm, p. 130_
 
+### Table notes
+
+- † Cost is for a single round, bottle or tube. (DH1 The Inquisitor's Handbook, p. 166)
+
 ## Void Suit (Selenite-pattern)
 
 | Source | Page | Wt | Availability |
@@ -3154,11 +3191,6 @@ _Source: RT intothestorm, p. 130_
 A truly ancient design and a relic of the sacred STC, the Selenite-pattern is perhaps the most common heavy void suit used in the Imperium. Intended for use by voidwalkers, belt miners, and the like, the suit’s insulated ceramic-fibre weave provides much better protection than a simple sealed suit from the hazards of space such as temperature extremes, radiation, and micro-fragment impact. Widely fabricated and hugely durable, some Selenite suits are treasured relics of the void born families and star vessels, and may have served many generations in a particular ship’s crew. The Selenite can sustain life in hard vacuum for up to ten hours before the dual re-breather cells of its life support system must be replaced (which may even be done without removing the suit). A fully functioning suit in good order also contains an internal vox-link, a seal patching kit, a compact grapnel/clasp plus ten metres of line, and a photo-visor. The suit’s reinforced structure provides 3 Armour Points to the Body, Arms and Legs and 4 Armour Points from the helmet to the Head. The suit however is quite bulky and imposes a –10 penalty on all Agility Tests whilst worn. Selenite suits appear in several local variants and are subject to the rules for Armour Quality. Selenite suits common to Port Wander and Footfall are fitted with impellor units, allowing the wearer to propel himself through open space in zero or reduced gravity conditions with a Movement of 6 (they are not powerful enough to use in a normal gravity environment, however).
 
 _Source: RT Core Rulebook, p. 142_
-
-### Table notes
-
-- † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
-- † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)
 
 ## Vortex Pendant
 

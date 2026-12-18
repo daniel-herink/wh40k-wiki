@@ -187,7 +187,7 @@
       "Clip": "24",
       "Rld": "Full",
       "Special": "Overcharge (6)",
-      "Wt": "12",
+      "Wt": "12 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -204,7 +204,7 @@
       "Clip": "8",
       "Rld": "Full",
       "Special": "Accurate",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -221,7 +221,7 @@
       "Clip": "12",
       "Rld": "2 Full",
       "Special": "Accurate, Tearing",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -238,7 +238,7 @@
       "Clip": "24",
       "Rld": "Full",
       "Special": "Gyro-Stabilised",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -255,7 +255,7 @@
       "Clip": "16",
       "Rld": "Half",
       "Special": "Gyro-Stabilised",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -272,7 +272,7 @@
       "Clip": "36",
       "Rld": "Half",
       "Special": "Gyro-Stabilised",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -289,7 +289,7 @@
       "Clip": "12",
       "Rld": "Full",
       "Special": "Felling, Proven (2)",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -310,6 +310,7 @@
     488.1
    ],
    "y": 613.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 82.8,
     "x1": 603.8,
@@ -353,7 +354,7 @@
       "Clip": "12",
       "Rld": "2 Full",
       "Special": "Blast (4)",
-      "Wt": "20",
+      "Wt": "20 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -370,7 +371,7 @@
       "Clip": "40",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -387,7 +388,7 @@
       "Clip": "120",
       "Rld": "4 Full",
       "Special": "Tearing",
-      "Wt": "35",
+      "Wt": "35 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -404,7 +405,7 @@
       "Clip": "100",
       "Rld": "2 Full",
       "Special": "Overcharge (4)",
-      "Wt": "25",
+      "Wt": "25 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -421,7 +422,7 @@
       "Clip": "150",
       "Rld": "2 Full",
       "Special": "Overcharge (6)",
-      "Wt": "35",
+      "Wt": "35 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -438,7 +439,7 @@
       "Clip": "90",
       "Rld": "2 Full",
       "Special": "Overcharge (8)",
-      "Wt": "45",
+      "Wt": "45 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -455,7 +456,7 @@
       "Clip": "8",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "7.5",
+      "Wt": "7.5 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -472,7 +473,7 @@
       "Clip": "16",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "20",
+      "Wt": "20 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -489,7 +490,7 @@
       "Clip": "–",
       "Rld": "–",
       "Special": "Unstable",
-      "Wt": "10",
+      "Wt": "10 kg",
       "Availability": "Unique"
      },
      "section": null,
@@ -506,7 +507,7 @@
       "Clip": "72",
       "Rld": "2 Full",
       "Special": "Blast (3)",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -523,7 +524,7 @@
       "Clip": "36",
       "Rld": "2 Full",
       "Special": "Blast (2)",
-      "Wt": "25",
+      "Wt": "25 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -540,7 +541,7 @@
       "Clip": "16",
       "Rld": "Full",
       "Special": "",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -557,7 +558,7 @@
       "Clip": "12",
       "Rld": "2 Full",
       "Special": "Felling, Proven (3), Tearing",
-      "Wt": "60",
+      "Wt": "60 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -574,7 +575,7 @@
       "Clip": "–",
       "Rld": "–",
       "Special": "Power Field, Unwieldy, Shocking",
-      "Wt": "20",
+      "Wt": "20 kg",
       "Availability": "Unique"
      },
      "section": null,
@@ -591,7 +592,7 @@
       "Clip": "48",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "30",
+      "Wt": "30 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -612,6 +613,7 @@
     489.7
    ],
    "y": 69.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 82.8,
     "x1": 603.8,

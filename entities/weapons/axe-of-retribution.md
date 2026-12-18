@@ -37,10 +37,12 @@ _Source: RT faithandcoin, p. 91_
 
 ### Dark Heresy (2nd ed.)
 
-As much a work of art as it is a weapon, each Axe of Retribution takes its design from the relics of Askellian saints, and features glittering polished metal and beautiful, sharpened jewels. Blessed daily with the rarest of sacred unguents, this mighty weapon cleaves sin from soul as it rends lesh from bone. This is a two-handed melee weapon.
+As much a work of art as it is a weapon, each Axe of Retribution takes its design from the relics of Askellian saints, and features glittering polished metal and beautiful, sharpened jewels. Blessed daily with the rarest of sacred unguents, this mighty weapon cleaves sin from soul as it rends flesh from bone. This is a two-handed melee weapon.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
 ## Table notes
 
+- † These weapons require two hands to use (DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10)
+- †† These weapons are available only to Palatines (DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10)
 - † Weapon is Two-Handed. (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47)

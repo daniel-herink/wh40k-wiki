@@ -24,7 +24,3 @@ class: ["Basic"]
 Legion Combi-Weapons are of a much higher quality and lethality than those designed for mere humans. These count as Legion weapons (and thus follow all the rules concerning non-Space Marines wielding Legion weapons), and are compatible with Legion Terminator Armour.
 
 _Source: BC Tome of Blood, p. 37_
-
-## Table notes
-
-- ††Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the combi-weapon’s secondary weapon entry (BC Tome of Blood, p. 38)

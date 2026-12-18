@@ -25,4 +25,4 @@ _No description in source._
 
 ## Category notes
 
-**“Longflame” Launcher** (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43): The Longlame is a primitive rocket launcher capable of sending a single warhead a signiicant distance, but without a great deal of accuracy. The heavy warhead explodes with considerable force, and leaves a lasting inferno to disrupt enemy movement. This rocket is a single use item and cannot be reloaded.
+**“Longflame” Launcher** (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43): The Longlame is a primitive rocket launcher capable of sending a single warhead a significant distance, but without a great deal of accuracy. The heavy warhead explodes with considerable force, and leaves a lasting inferno to disrupt enemy movement. This rocket is a single use item and cannot be reloaded.

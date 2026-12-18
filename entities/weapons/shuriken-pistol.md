@@ -29,6 +29,6 @@ _Source: RT Core Rulebook, p. 130_
 
 ### Dark Heresy (2nd ed.)
 
-Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices. 45 Chapter II: To Scorn the Alien
+Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices.
 
 _Source: DH2 Enemies Without, p. 47_

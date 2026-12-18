@@ -27,8 +27,6 @@ In ROGUE TRADER, you will assume the roles of a privateering merchant prince, or
 
 The following sample characters have been specifically designed for the FORSAKEN BOUNTY preview adventure that begins on page 14 of this booklet. While only three different characters are provided, FORSAKEN BOUNTY can easily accommodate larger player groups by adding additional Arch-militant characters.
 
-2
-
 <!-- page 3 -->
 
 Character Name: Sarvus Trask Player Name________________________________________ Home World: Port Wander (Void-Born) Career Path: Rogue Trader Rank: 1 Motivation: Renown Quote: “Remember my name. You will soon hear it spoken across the Expanse.” Description: Sarvus Trask is a bold, charismatic man of class and culture; he was born aboard the orbital station of Port Wander and rose to prominence there as a scion of a young and fairly new Rogue Trader dynasty. Founded by Sarvus’ paternal grandfather, Jorvus Trask, the lineage has suffered from hard times and setbacks. Sarvus is determined to bring his family’s warrant of trade back to greatness.
@@ -64,8 +62,6 @@ WOUNDS Total: 12 Current_______________ Fatigue_______________ FATE POINTS Total
 ARMOUR Storm Trooper Carapace Armour Armour Points: 6
 
 MOVEMENT Half Action: 3m Full Action: 6m Charge: 9m Run: 18m
-
-3
 
 <!-- page 4 -->
 
@@ -181,8 +177,6 @@ Agility measures an Explorer’s quickness, reflexes, and poise.
 
 Intelligence describes an Explorer’s acumen, reason, education, and general knowledge.
 
-6
-
 GEAR DEFINITIONS
 
 • A micro-bead is a short-range communications device. • A chrono is a timepiece. • A void-breather is a protective garment worn to ward off the effects of exposure to space. • A data-slate is a small, hand-held computer device.
@@ -233,8 +227,6 @@ Pilot Type: Advanced Governing Characteristic: Agility Skill Group: Personal, Fl
 
 Scholastic Lore Type: Advanced Governing Characteristic: Intelligence Skill Group: Archaic, Astromancy, Beasts, Bureaucracy, Chymistry, Cryptology, Heraldry, Imperial Creed, Judgement, Legend, Numerology, Occult, Philosophy, Tactica Imperialis Scholastic Lore grants special, learned knowledge in a particular discipline or subject. A Scholastic Lore Test used to recall a fact requires no time at all; a character either knows something or he does not. Scholastic Lore Tests can also be
 
-7
-
 <!-- page 8 -->
 
 used once every 1d10 hours to conduct research in a proper environment (a library, for example).
@@ -250,8 +242,6 @@ Tests are the basic way of determining success or failure in a game of ROGUE TRA
 #### DEGREES OF SUCCESS AND FAILURE
 
 For most Tests, it is enough to know whether a character succeeded or failed. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important in certain combat situations, such as firing
-
-8
 
 a gun capable of a semi-automatic or fully automatic burst fire. Measuring degrees of success and failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. For each full 10 points by which the Test succeeded, one degree of success is achieved. Conversely, for each 10 full points by which the Test failed, one degree of failure is gained. Example: Tod’s character is making an attack and has a BS of 44. He rolls a 22 to hit, and has succeeded by two degrees of success.
 
@@ -331,8 +321,6 @@ Play successive Rounds until the combat is complete.
 
 During each normal Round, every character gets a Turn to act. On his Turn, a character can take one or more Actions.
 
-9
-
 <!-- page 10 -->
 
 Table 1-2: Combat Actions
@@ -366,8 +354,6 @@ Reactions A Reaction is a special Action made in response to some event, such as
 Free Actions A Free Action takes only a moment and requires no real effort by the character. Free Actions may be performed in addition to any other Actions on a character’s Turn, and there is no formal limit to the number of Free Actions one character can take. The GM should use common sense to set reasonable limits on what can be done in a few seconds.
 
 Action Subtypes Into addition to its type, every Action is also categorised into one or more subtypes. Action subtypes don’t do anything in and of themselves, but they are used to clarify what
-
-10
 
 a character is and is not allowed to do in a variety of special circumstances. For example, a character who is Immobilised cannot perform any Actions with the Movement subtype.
 
@@ -415,8 +401,6 @@ Type: Half or Full Action SubType: Movement The character can spend a Half Actio
 
 Type: Reaction SubType: Defence Parry is a Reaction that a character can perform if it is not his Turn. If the character is wielding a melee weapon, he can use it to attempt to Parry a melee attack against him, provided he is aware of the attack. To Parry, Test Weapon Skill. If the Test succeeds, the attack is considered to have missed (thus no Damage is rolled). If the Test fails, the attack connects and Damage is rolled normally. Parry can be used against melee attacks but not ranged attacks.
 
-11
-
 <!-- page 12 -->
 
 #### Ready
@@ -442,8 +426,6 @@ Type: Full Action SubType: Movement The character runs at full speed, covering a
 #### Use a Skill
 
 Type: Half, Full, or Extended Action (Varies by circumstance) SubType: Miscellaneous The character uses a Skill, which typically involves making a Skill Test.
-
-12
 
 SINGLE SHOT, SEMI-AUTO, AND FULL AUTO FIRE
 
@@ -527,8 +509,6 @@ As a consequence of fighting, characters take Damage. A combatant can take Damag
 
 The injury rules in this booklet have been simplified due to space restrictions. ROGUE TRADER will include a full array of colourful critical Damage effects, including permanent injuries such as limb loss.
 
-13
-
 <!-- page 14 -->
 
 ## FORSAKEN BOUNTY
@@ -544,8 +524,6 @@ All of the information required to run this adventure has been provided in this 
 #### A SALVAGEABLE SITUATION
 
 The focus of this scenario is the salvage of a vessel known as the Emperor’s Bounty. In ROGUE TRADER, this kind of mission is known as an Endeavour (see box). The GM should explain to the players that their purpose in finding and recovering the Bounty is to successfully complete this Endeavour, thus increasing their wealth and adding to the glory of their dynasty. As well as outlining the Endeavour, the GM should also give the players a bit of background on how they came into the information leading to the wreck and the other requirements they had to fulfil before beginning their mission. In a normal Endeavour, the PCs would be required to secure these requirements themselves during play; however, for the purposes of this adventure they are considered to have already been secured. The requirements for this Endeavour and how the PCs have acquired them are:
-
-14
 
 The Location of the Vessel: Recently an Imperial Naval scout detected the Salvation Beacon of the Emperor’s Bounty in the Battleground, a blighted section of space in the Maw. This information found its way into the lower echelons of the Battlefleet Calixis command staff, where it was disregarded until an enterprising young officer sold it, along with the vox frequency to detect the beacon, to Trask and his crew. A Writ of Claim: On behalf of Trask, Tsanthos made the appropriate supplications and entreaties to the Administratum, receiving (eventually) a Writ of Claim pertaining to the recovery and salvage of the Emperor’s Bounty. Under the conditions of this claim, the Rogue Trader himself must be the first to set foot on board the derelict vessel. Salvage Equipment and Crew: Using a measure of his capital, Trask has taken on a crew of junkers, or salvage men, from Port Wander. For the purposes of this adventure, the final amount of Profit the PCs garner from their actions makes a good benchmark for their overall success or failure. The GM should impress upon the players that, whatever else they achieve, their ultimate goal is the recovery of the Emperor’s Bounty and the Profit its salvage will bring. Read or paraphrase the following:
 
@@ -579,8 +557,6 @@ Through the vista panels of your vessel, you begin to make out a massive glitter
 
 Once in close proximity to the cloud of debris, the ship’s sensors register all manner of hazards, from fluctuating radioactive wrecks to hidden unexploded ordnance. In fact, the Bounty itself seems to have suffered serious damage when it drifted into the field several months ago, and both the PCs’ helmsman and Navigator will warn them that taking the vessel
 
-15
-
 <!-- page 16 -->
 
 into the cloud would be a very bad idea indeed. A smaller craft, however, could make the journey unscathed. Sensor sweeps of the Bounty will also reveal that the ship’s Gellar Field is partially active, though weak and fluctuating—the reason for which the PCs will discover later…
@@ -592,8 +568,6 @@ At this point, the PCs will need to figure out the best way to free the trapped 
 #### THE GUNCUTTER
 
 The term “Guncutter,” refers to a variety of armed and armoured spacecraft that can be used for in-system space travel, orbit-to-ground
-
-16
 
 transport, hostile landings, or even dogfighting. The Explorers’ particular guncutter is crewed by one or two pilots, one or two gunners, and an engineer. The craft has several weapon systems, crew quarters for six, and a cargo hold large enough to transport about 30 people or the equivalent in cargo). There are six void-suits on board.
 
@@ -631,8 +605,6 @@ The Emperor’s Bounty fell afoul of a deadly Halo Device known as a Psycharus W
 
 The bridge of the Bounty is a disquieting sight, littered with bodies and blanketed in dust. Unlike in the rest of the vessel, there are signs of conflict here. Bulkheads bear las burns and bolt shell impacts, corpses are twisted in violent death, and spent casings are scattered across the deck. Exploring the bridge, the PCs will quickly discover the epicentre of the combat. Read or paraphrase the following:
 
-17
-
 <!-- page 18 -->
 
 Stepping over the fallen corpses of the ships crew, you ascend to the command plinth and the foot of the Lord-Captain’s throne. At the base of the throne lies what must be the remains of the captain himself, broken and contorted, wires and tubes roughly severed or torn free from their housings. In his place atop the throne, a man in the robes of a Navigator sits, his head bowed, apparently dead. Curiously, the man’s hood is thrown back, revealing a strange metallic worm-like device attached to his forehead where his third eye would be. Suddenly the Navigator’s head snaps up, and he regards you with empty dead eyes.
@@ -642,8 +614,6 @@ Orden immediately sees the PCs, and their functioning starship, as an opportunit
 #### FIGHTING ORDEN
 
 With the power of the Worm protecting him, it will be almost impossible for the PCs to harm him directly. The GM should make it clear to any PCs that direct attacks against the Navigator that their blows or blasts are being stopped by some kind of shimmering crimson shield. Characters with Scholastic Lore pertaining to legends, the occult, or the Tactica Imperialis can make a Challenging (+0) Test to recognise this as a powerful psy shield. The shield does ficker,
-
-18
 
 #### RUNNING OUT OF AIR
 
@@ -669,8 +639,6 @@ These disgusting parodies of life are animated bodies under the Worm’s control
 
 Wounds: 6 Movement: 1/2/3/6 Skills: None. Talents: Weapon Training (as appropriate). Traits: Meat Puppet (see below). Weapons: Warp-enhanced jagged debris (1d5+6; Pen 2) or laspistol (30m, S/–/–; 1d10+3). Gear: None. Meat Puppet: Neither dead nor alive, the Warp Puppets are just objects animated by the power of the Psycharus Worm. As such, they cannot truly be killed. When they reach 0 Wounds, they will collapse for 5 rounds before rising again with new gaping wounds and missing limbs. Only massive damage inflicting 15 points of Damage in a single hit can put them down for good. The GM should allow PCs to hack up inactive puppets with melee weapons. Warp Puppets only ever use the Charge or Standard Attack actions.
 
-19
-
 <!-- page 20 -->
 
 #### ORDEN, THRALL OF THE PSYCHARUS WORM
@@ -688,8 +656,6 @@ Movement: 4/8/12/24 Wounds: 21 Skills: None. Talents: None. Weapons: Energised F
 #### THE EMPEROR’S GHOSTS
 
 Once the PCs have escaped the bridge, their two main goals will no doubt be to contact their vessel and get back to their guncutter. Unfortunately, they have been cut off from both. Vox signals are only answered with static, and the routes back to the void-seal they entered through have been sealed and purged of atmosphere. Attempts to reach their vessel are met with packs of Warp Puppets (at first a few, but then more) as well as the perils of trying to pass through airless chambers. The GM should play up the fact that the PCs are trapped, allowing them to cut through doors or find alternative paths only to run into impassable obstacles. All the while they will be stumbling into groups of Warp Puppets and be forced to retreat or engage in brief fire fights, possibly using up precious ammunition. After a few attempts to reach their ship, they should come across Erart, one of the few survivors of the Bounty. A bedraggled and filthy man in an ancient shipsuit approaches from the shadows, holding out his hands and asking the PCs not to shoot. If they comply, he approaches and tells them his name is Erart and he knows a safe place they can hide. If the PCs want to question him, he tells them it is not safe to talk where they are and offers to tell them all he knows when they are below decks. If he has to, he pleads with them to follow, but ultimately if they wish to stay, he will leave them alone. If they do follow him, he leads them into a series of code-locked service tunnels and down into the bowels of the ship, explaining that the Worm’s powers are weaker near the reactor. In this disgusting warren of corridors, they come across the other survivors, emaciated scavengers, ironically more horrific looking than the Warp Puppets. Initially distrustful of the PCs, the survivors will need to be convinced the PCs are there to help. This convincing can be roleplayed out with the PCs presenting reasons to the survivors’ leader
-
-20
 
 Erart. Depending on his choice of a method of persuasion a PC can make a Routine (+20) Charm, Deceive, or Intimidate Test, but as long as the PCs agree to try to destroy Orden and get them off the vessel and out of the Battleground, they eventually offer their help. Erart then tells them the Tale of the Emperor’s Bounty (see page 17) and what he knows about the Halo Device (which he calls the Worm). He tells them of the attempt to kill Orden and their ill-fated battle on the bridge. It was during that battle that they realised the true power of the device and its abilities. They also came to the conclusion that the device was somehow drawing its power from Orden and preventing them from killing him. There is hope, however. Before he died, the captain surmised that the device must somehow draw power from the warp, as it only became active in the presence of Orden and his third eye. It also remained inert when the ship was in transit, shielded from the warp by its Gellar Field. Erart believes that if the Gellar Field could be brought to full strength it might sever the device’s power supply and allow them to kill Orden. Of course, this idea remains only a theory as one of the first things Orden did when he killed the crew was deactivate the Core Cogitator and purge its machine spirit, allowing the Worm free reign over the ship’s systems. Without the Cogitator and the machine spirit, the Gellar Field cannot be fully raised. At this point, Erart tries to convince the PCs they should be the ones to travel to the Core and awaken the machine spirit. If the PCs ask him why they have never done this themselves, he tells them that he has never been able to get the Cogitator to respond to him (the truth is, however, that all of the survivors are too terrified to leave the safety of their tunnels and too weak to then try to kill Orden). If the PCs choose not to try to awaken the machine spirit, then they will have to wait for rescue.
 
@@ -716,8 +682,6 @@ Once Orden is dead, the Psycharus Worm once again becomes inert, little more tha
 #### REWARDS
 
 For their efforts aboard the Bounty each character should receive 500xp. They will also have completed the Endeavour to salvage the Emperor’s Bounty, adding a bonus of +10 to the PCs’ Profit as operations slowly strip the vessel down. This bonus is modified depending on the actions of the PCs during the adventure: • If they successfully scanned the debris field: +2 • If their Gun-cutter was damaged: –1 • If they managed to move the vessel outside the cloud, making the salvage easier: +5 • If the Bounty suffered serious damage, from ship to ship weapons or the like: –3 • If the PCs decided to enlist the help of the survivors in the salvage: +2 • If their own vessel tried to enter the cloud: –8
-
-21
 
 <!-- page 22 -->
 
@@ -767,8 +731,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Game Workshop Limited 2009. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/ devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2009, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-22
-
 Product Code RTP1
 
 Printed in the USA
@@ -777,7 +739,7 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 
 <!-- page 23 -->
 
-23
+
 
 <!-- page 24 -->
 

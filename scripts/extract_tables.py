@@ -311,6 +311,16 @@ def repair(cells):
         m = re.match(r"^(.*\b[IREX])\s+(\d+)$", cells["Dam"])
         if m:
             cells["Dam"], cells["Pen"] = m.group(1), m.group(2)
+    # Pen | Clip: "Special 2" with Clip empty (RT Soul Reaver p111 Liquifier Gun: Pen "Special", Clip "2" set close)
+    if "Pen" in cells and "Clip" in cells and not cells["Clip"]:
+        m = re.match(r"^(Special|\d+|—|–)\s+(\d+|N/A|—|–)$", cells["Pen"])
+        if m:
+            cells["Pen"], cells["Clip"] = m.group(1), m.group(2)
+    # Dam | Pen: "Special Special" / "1d10+5 Special" with Pen empty (RT Lure of the Expanse p133 Eldar Weapons)
+    if "Dam" in cells and "Pen" in cells and not cells["Pen"]:
+        m = re.match(r"^(Special|\d*d\d+(?:\s*[+–-]\s*\d+)?(?:\s*[IREX])?)\s+(Special)$", cells["Dam"])
+        if m:
+            cells["Dam"], cells["Pen"] = m.group(1), m.group(2)
     # Wt | Cost: "2.5kg 30" / ".75kg 1,500" with Cost empty (DH1 Book of Judgement: the folio-less cost sits on
     # the weight's baseline closer than the column gap)
     if "Wt" in cells and "Cost" in cells and not cells["Cost"]:
@@ -426,6 +436,9 @@ def row_is_valid(cells, kind):
     """Reject footer/prose rows that leak into a table's x-range."""
     if not cells.get("Name") or re.search(r"chapter [ivx]+:", " ".join(cells.values()), re.I):
         return False
+    # a repeated header line read as a row (DH1 Lathe Worlds p66 "Name" / "Core-Gel —" / ...)
+    if cells["Name"].strip().lower() in ("name", "type", "item"):
+        return False
     # a "row" whose Name is a long run of prose is a prose line that spilled across several columns (DW Emperor's
     # Chosen p58 "tro-telepathic communication, stated that ..."): no item name is that long
     if len(cells["Name"].split()) >= 20:
@@ -502,6 +515,21 @@ def close_table(a: ActiveTable):
             continue
         dedup.append(y)
     anchors = dedup
+    # a row whose data is split over two close baselines, neither full enough alone (RT Into the Storm p131: "Heavy
+    # Power" + "150" + "Extremely" on one line, "All" + "9" 6pt below, so Heavy Power Armour merged into its
+    # neighbours as "Flexsteel Heavy Power" / "Armour Thermal" AP "9 3"). Two lines <= 7pt apart, filling disjoint
+    # stat columns that together reach `need`, both >10pt from every anchor, make one anchor (the fuller line).
+    spare = [(y, cells) for y, cells, *_ in a.raw if all(abs(y - ay) > 10 for ay in anchors)] if anchors else []
+    extra = []
+    for (y1, c1), (y2, c2) in zip(spare, spare[1:]):
+        if not 0 < y2 - y1 <= 7 or any(abs(y1 - e) < 8 for e in extra):
+            continue
+        f1 = {c for c in t["header"][1:] if substantive(c1.get(c))}
+        f2 = {c for c in t["header"][1:] if substantive(c2.get(c))}
+        if f1 and f2 and not f1 & f2 and len(f1 | f2) >= need:
+            extra.append(y1 if len(f1) > len(f2) else y2)
+    if extra:
+        anchors = sorted(anchors + extra)
     if not anchors:
         return
     pitches = sorted(b - a_ for a_, b in zip(anchors, anchors[1:]) if b - a_ > 1)
@@ -594,6 +622,8 @@ def close_table(a: ActiveTable):
                 text = (marks + text) if text.startswith(",") else (text + marks if text else marks)
             merged[c] = text
         r["cells"] = repair(merged)
+        if t.get("wt_unit_in_header") and re.fullmatch(r"[\d.]+", r["cells"].get("Wt") or ""):
+            r["cells"]["Wt"] += " kg"
         if row_is_valid(r["cells"], t["kind"]):
             issues = []
             if len(re.findall(r"\d*d\d+", r["cells"].get("Dam", ""))) > 1:
@@ -625,6 +655,7 @@ def extract_page_tables(page, page_no):
     width = page.rect.width
     pending_section = None    # DH1/RT/BC/OW put the section title ("Las Weapons") on the row above each header
     pending_y = None
+    footnote_mark = None      # a bare footnote mark on its own line under a table; its text is on the next line
 
     def close_all():
         for a in active:
@@ -679,6 +710,10 @@ def extract_page_tables(page, page_no):
             for cols in split_two_up(hdr):
                 t = {"page": page_no, "header": [c for _, c in cols], "kind": kind_of(cols), "rows": [],
                      "header_x": [round(x, 1) for x, _ in cols], "y": round(y, 1)}
+                # "Kg" as the weight column's header word: the unit is in the header, cells are bare numbers
+                # (RT Into the Storm p144-145 Ork weapons); close_table appends " kg"
+                if any(w[2].lower() == "kg" for w in words):
+                    t["wt_unit_in_header"] = True
                 if pending_section and pending_y is not None:
                     t["section_y"] = pending_y
                 tables.append(t)
@@ -701,7 +736,27 @@ def extract_page_tables(page, page_no):
             pending_y = y if pending_section else None
             continue
         # a footnote is prose that starts with a symbol; a row of bare symbols ("† † †") is cell content
-        if FOOTNOTE_RE.match(line) and not re.fullmatch(r"[†‡*\s]+", line):
+        if footnote_mark is not None:
+            # the previous line was a bare mark at the Name column and this line is the footnote's text: FFG sets a
+            # table footnote's leading mark raised, on its own baseline (RT core p132 "††" / "Unlike other melee
+            # weapons ... Harlequin's Kiss."; RT Into the Storm p118 "†" / "Varies with Launcher used"). Read
+            # together they are one footnote; the mark is not part of the row above (it used to be glued onto it:
+            # "Ork Choppa††", "Widower†" - checked against the PDF, those names carry no mark).
+            mark, footnote_mark = footnote_mark, None
+            if not FOOTNOTE_RE.match(line) and words[0][0] <= active[0].cols[0][0] + 12 and len(words) >= 2:
+                for a in active:
+                    a.table.setdefault("footnotes", []).append(f"{mark} {line}")
+                continue
+        if re.fullmatch(r"[†‡*]+", line.strip()) and len(words) == 1 and \
+                abs(words[0][0] - active[0].cols[0][0]) <= 8 and active[0].raw:
+            footnote_mark = line.strip()
+            continue
+        # a footnote mark that starts a real row (RT Dark Kin p13 "††Linked Demiklaives† Melee — — 1d10+12 E ...":
+        # the name carries the mark) is a row, not a footnote: it fills the table's last column
+        starts_row = len(words) >= 6 and len(active[0].cols) >= 3 and \
+            any(w[0] >= active[0].cols[-1][0] - 4 for w in words) and \
+            any(w[0] >= active[0].cols[1][0] - 4 and w[0] < active[0].cols[2][0] for w in words)
+        if FOOTNOTE_RE.match(line) and not re.fullmatch(r"[†‡*\s]+", line) and not starts_row:
             for a in active:
                 a.table.setdefault("footnotes", []).append(line)
             continue
@@ -737,6 +792,31 @@ def parse_pages(spec, n):
     return [p for p in out if 0 <= p < n]
 
 
+def apply_corrections(slug: str, tables: list[dict], corrections: list[dict]) -> list[str]:
+    """Apply data/source_corrections.json (printing errors confirmed by the user) to extracted rows. A row's
+    printed values are kept under row["corrected"] = {column: printed} so pages can note them. An entry whose
+    printed value no longer matches is reported, not applied (the extraction changed; re-check the entry)."""
+    problems = []
+    for c in (c for c in corrections if c["slug"] == slug):
+        hit = False
+        for t in tables:
+            if t["page"] != c["page"]:
+                continue
+            for r in t["rows"]:
+                if r["cells"].get("Name", "").rstrip("†‡*") != c["name"]:
+                    continue
+                v = r["cells"].get(c["column"])
+                if v == c["printed"]:
+                    r["cells"][c["column"]] = c["corrected"]
+                    r.setdefault("corrected", {})[c["column"]] = c["printed"]
+                    hit = True
+                elif v == c["corrected"]:
+                    hit = True
+        if not hit:
+            problems.append(f"{slug} p{c['page']} {c['name']} {c['column']}: printed {c['printed']!r} not found")
+    return problems
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--manifest", type=Path, required=True)
@@ -752,6 +832,8 @@ def main() -> int:
     todo = [r for r in manifest if r["include"] and r.get("text_category") == "TEXT"
             and (not args.only or r["slug"] in args.only)]
     total = 0
+    corr_path = args.manifest.parent / "source_corrections.json"
+    corrections = json.loads(corr_path.read_text()) if corr_path.exists() else []
     for r in sorted(todo, key=lambda r: (r["priority"], r["path"])):
         out = args.output_dir / r["line"] / r["slug"] / "tables" / f"{r['slug']}-tables.json"
         if out.exists() and not args.overwrite and not args.pages:
@@ -760,6 +842,9 @@ def main() -> int:
         tables = []
         for i in parse_pages(args.pages, doc.page_count):
             tables += extract_page_tables(doc[i], i + 1)
+        if not args.pages:
+            for msg in apply_corrections(r["slug"], tables, corrections):
+                print("CORRECTION NOT APPLIED:", msg, file=sys.stderr)
         n_rows = sum(len(t["rows"]) for t in tables)
         total += n_rows
         if not args.pages:

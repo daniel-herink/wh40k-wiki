@@ -43,8 +43,6 @@ Art Direction Zoë Robinson
 
 Art Administration Kyle Hough
 
-2
-
 ## Credits
 
 Production Manager Eric Knight
@@ -89,8 +87,6 @@ The Orks .......................................................................
 
 Squadrons ............................................................................112 NPC Starships ....................................................................114 Actions and Orders ............................................................114 Damage to NPC Ships ......................................................114 Mustering the Fleet ............................................................115 Celestial Phenomena .........................................................117 Waging War ........................................................................118 Ground Wars .......................................................................121 Mustering Troops ...............................................................121 Outfitting Forces ................................................................126 Transporting and Deploying Forces ................................127 Dogs of War .......................................................................128 Large-Scale Warfare ...........................................................130 Orders ..................................................................................131 Attacking Units ..................................................................134 Unit Attrition and Cohesion .............................................134 Warfare Endeavours ...........................................................137 Appendix of Vehicles .........................................................137
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -125,13 +121,9 @@ This final section of the book is for both GMs and players and provides rules an
 
 Fleet Communique Sent: Secondary Astropathic Du ct-201.814.M41 To: Admiral Nathaniel Horne—Metis F leet Base From: Commander Victoria Ho rne, resupplying and rearming at Co pernicus Depot—Tygress II As I write this the landers are returning to pick up their final lo ads of press-ganged crew. With the refits at the Lathes an d now new bodies for the lowdecks, the Hawk is as fit for duty as can be made. Should all go well, I shall meet you soon at Metis. I look forward to seeing you again, brother—and a s for yourself, I don’t know how yo u’ve managed to keep the Expanse under control in my abs ence! Surely it involved a Herculea n effort on your part. I must admit, I am eager to leave T ygress II. I’ve grown to abhor sett ing foot on an Imperial world, and count the hours till I’m at void again. It’s not th e worlds themselves, but I’d prefer to ride between the stars than see what you protect. The sight of those teeming multitudes pressed together beneath a hostile sky, where a minu te of battery fire from my ship’s guns could kill mill ions makes my heart quiver. If only they knew what peril they live in beneath those smiling, deceptive skies… skies that might o pen one day to rain death with tongues of atomic fire. T he responsibility of it all almost u nnerves me. No, I shall be glad when I’ ve finished formalities and turned th e Hawk towards the Koronus Passage. I’ll see you ere t oo long, Nathaniel. Cubicle 7 Entertainment (Order C#1o8m78m1u21n0i)que Ends
 
-4
-
 <!-- page 6 -->
 
 Torpedoes • ATTAck crAfT • NovA cANNoNs • compoNeNT crAfTsmANship • New sTArship hulls • AddiTioNAl compoNeNTs
-
-5
 
 <!-- page 7 -->
 
@@ -148,8 +140,6 @@ he Imperium of Man has waged war amongst the stars for over a hundred centuries 
 —Excerpt from “Treatise on Naval Tactics against the Hated Yu’vath During the Angevin Crusade” T
 
 he Imperial Navy makes extensive use of massive selfpropelled ship-to-ship missiles known collectively as torpedoes, as do many of its enemies. While expensive to maintain, these weapons possess considerable destructive potential, and many captains use an enemy’s tendency to avoid torpedoes to dominate a battle, forcing enemies to move in particular directions. The most common form of torpedo is over 60 metres long and contains both a powerful warhead and a short-lived plasma reactor similar to, but less stable than, those used
-
-6
 
 Fleet Communiqué Sent: Astropath Ternicus-335.814.M41 To: Admiral Nathaniel Horne, Captain of the Gryphon and Officer Commanding of Passage Watch 27 Est. From: Commander Victoria Horne, Captain of the Hawk, on extended operations, the Koronus Expanse I regret to report my patrol has suffered a setback. Recent pirate activity along the Foundling Traverse has intensified in recent weeks, and our investigation put us against a greater concentration of enemy forces than was expected. Based upon our archivists’ analysis, it is likely these are pirate raiders operating out of Iniquity. Though the pirates were driven off, we took several torpedo hits, and lost our port launch bay to an enemy bombing run. I’ve lost good men to these reavers, and will require reinforcement and repair before I resume my patrol. I’ve set course for Damaris, where facilities should exist to effect repairs. I am particularly concerned by the reavers’ use of Fleetquality munitions such as torpedoes, suggesting that Iniquity’s infrastructure is more developed than previously anticipated. Communiqué Ends
 
@@ -173,8 +163,6 @@ Torpedoes are different than macrobatteries, lances, and Nova Cannons, because t
 
 Torpedoes resolve Critical Hits differently than almost every other attack available to a vessel in Rogue Trader. This is for one very obvious reason—accuracy. While macrobatteries, lances and attack craft can all guide their attacks to various degrees, the final approach of a torpedo is largely automated and fairly clumsy by comparison. Consequently, the chance of a torpedo scoring a Critical Hit is determined by damage and random chance rather than operator skill. When a torpedo rolls damage, if at least one of the dice values equals or exceeds the value listed in the Crit Rating of the torpedo’s profile, the torpedo causes a Critical Hit. If the torpedo has not done damage to Hull Integrity, it does 1 point of damage. Then roll 1d5 on Table 8-12: Critical Hits in the Rogue TRadeR core rulebook on page 222 to generate the Critical Hit result.
 
-7
-
 <!-- page 9 -->
 
 Any torpedoes which are not shot down by turret fire and which do not hit the target vessel continue moving as normal until they either strike a vessel or reach their maximum range.
@@ -194,8 +182,6 @@ These explosives are the standard armament for Imperial torpedoes. These systems
 #### Boarding torpedoes
 
 More manned spacecraft than torpedo, these fulfil a comparable role to assault boats. However, boarding torpedoes are less manoeuvrable and less armoured than assault boats. To offset these flaws, they are also much smaller targets. The crews of a boarding torpedo are able to make minor adjustments to the torpedo’s flight path. Consequently, these are always considered Guided torpedoes, though no additional Acquisition cost is required for this feature. Note that boarding torpedoes do not have a Detection rating. No additional guidance systems may be added to boarding torpedoes. When a boarding torpedo successfully hits a target craft, roll the weapon’s damage as normal. If the damage exceeds the target’s armour, the torpedo does not inflict damage to Hull Integrity. Instead, it immediately inflicts a Hit-and-Run attack. Terminal Penetration (2): When rolling damage for this weapon, re-roll any dice results of 2 or lower. The results of the second roll stand.
-
-8
 
 Table 1–1: Torpedoes
 
@@ -239,8 +225,6 @@ Most torpedoes possess these machine spirits, which use augury systems to scan t
 
 Torpedoes Availability Plasma Rare Boarding Very Rare Melta Extremely Rare Virus Near Unique Vortex Unique Guidance Systems Guided Rare Seeking Extremely Rare Short Burn Rare Standard Guidance System –
 
-9
-
 <!-- page 11 -->
 
 ## Attack Craft
@@ -250,8 +234,6 @@ Torpedoes Availability Plasma Rare Boarding Very Rare Melta Extremely Rare Virus
 —Squadron Leader Sinclaire, defence of Port Wander against WAAAGH! Gulgrog O
 
 ften ill-favoured by the command staff of Battlefleet Calixis due to a preference for “true” warships, carrier vessels like the Dictator-class cruiser are nonetheless a valuable strategic asset for the Imperial Navy, simply due to their versatility. The average launch bay on a cruiser—few smaller vessels can spare the internal volume needed to support attack craft operations—carries an assortment of craft, from an abundance of cargo lighters and personnel shuttles, to larger troop dropships, atmospheric craft (sometimes in storage containers, sometimes with limited void-capability for orbital deployment) to anti-ship heavy bombers, assault boats and fighters. This sheer abundance of different craft allows carriers to undertake a wide variety of missions either directly or in support of other vessels. While they are only grudgingly tolerated by many Imperial Navy Battlefleets, numerous Rogue Traders find carriers to be ideal for their purposes, able to as easily serve mercantile interests as military ones. The only factor limiting their spread amongst such eclectic individuals is cost; maintaining dozens of light craft and the skilled crew needed to maintain and operate them is beyond the resources of all but the wealthiest individuals.
-
-10
 
 ## Launch Bay preparaTion
 
@@ -283,8 +265,6 @@ Depending on the fortunes of war, ships may lose attack craft, and be forced to 
 
 Throughout these rules, there is a possibility a squadron may be “eliminated.” This means the squadron has lost some of its
 
-11
-
 <!-- page 13 -->
 
 craft, and others may have been damaged. For game purposes, an “eliminated” squadron cannot operate in the remainder of the Space Combat they were involved in. (At the GM’s discretion and in cases of particularly long combat, this can be changed to a period of two hours, while repairs are made and new craft are activated). Once the combat is over, eliminated squadrons can be restored to active duty (see page 16).
@@ -292,8 +272,6 @@ craft, and others may have been damaged. For game purposes, an “eliminated” 
 ## FighTer operaTions
 
 Often seen as glory-obsessed and reckless, fighter pilots are nonetheless skilled at their profession, putting their relatively light craft into the maelstrom of combat to take down massively destructive torpedoes and lumbering bombers capable of damaging immense starships. In the broadest of terms, fighters are used in three roles during space combat. These are described below: Interception: As an Extended Action, any number of fighter squadrons currently ready within a ship’s launch bays may launch and commence an intercept operation. The fighter squadrons may be grouped up into one or more wings consisting of two or more squadrons, or may operate as independent squadrons, in any combination, as desired. Upon launch and again at the beginning of their parent vessel’s subsequent Strategic Turns, the fighter wings may move freely a number of VUs up to the speed of the slowest squadron in the unit. They may continue to remain away from their carrier in this manner for no more than four Strategic Turns, as fuel and life support supplies begin to run low and the fighters are forced to return to their carrier. Squadrons on intercept operations may attack any enemy torpedoes or attack craft within 1VU of their position (whether they enter this range during their movement or enemies enter range during their own turns). Fighter attacks are described later in this section. Combat Void Patrol: Commonly referred to as CVP, squadrons of fighters patrol the space around a vessel to protect it from enemy attack. As an Extended Action, any number of fighter squadrons currently ready within a ship’s launch bays may commence a CVP operation. A CVP operation may be assigned to the fighters’ own carrier or any friendly vessel within a distance equal to the speed of the slowest squadron in the patrol of the carrier, which must remain within that distance while the patrol continues. A patrol can remain in effect indefinitely, as squadrons return to their carrier to resupply periodically as a normal part of the operation. While the CVP remains in effect, any enemy attack craft or torpedoes that move within 5VUs of the patrolled ship are immediately attacked by half of the squadrons performing the patrol (rounding up). The remaining squadrons are either rearming at the time, or are elsewhere on the patrol route. Unlike intercept operations, attacking does not force squadrons to return to their carrier to rearm; such activities are a normal part of CVP operations, and thus the patrol continues even after it has attempted to repel an attack. Spent fighters return to the carrier, rearm, and re-launch on a continuous basis. Escort: Instead of operating alone, fighters can be assigned to support bombers or assault boats, protecting them from enemy fighters and harassing defensive turrets to allow their larger brethren to deliver their payloads.
-
-12
 
 Fighter escorts are launched as part of normal bombing or assault boat operations, and move at the same speed as the attack craft they escort. Should the bombers/assault boats be attacked by enemy fighters, then the escorting fighters may attack the enemy fighters. The enemy fighters must engage the escort fighters (see “Attacking with Fighters” below). Against defensive turrets, each squadron of escorting fighters impose a –10 penalty on the turrets’ Ballistic Skill Test, and will be shot down before any of the escorted bombers/assault boats.
 
@@ -322,8 +300,6 @@ a +5 bonus for every squadron of friendly bombers after the first. A successful 
 #### Torpedo bombers
 
 Certain rare vessels have been known to carry a variant of normal bombers known collectively as torpedo bombers. Each torpedo bomber forgoes its normal payload in favour of a single comparatively small torpedo, which it can launch at any point. While seldom as destructive as a true bombing run, the technique can allow for torpedo attacks to come from an unexpected angle. Instead of performing bombing runs, Torpedo Bombers may, at the start of any turn instead of their normal movement, launch their torpedoes. The torpedoes immediately move directly forwards in whatever direction the bombers were facing, following all the normal rules for torpedoes. Each torpedo bomber can launch one torpedo. A squadron of torpedo bombers is comprised of three torpedo bombers.
-
-13
 
 <!-- page 15 -->
 
@@ -369,8 +345,6 @@ Multi-purpose craft: The Fighta-bomma is “designed” as both an interceptor a
 
 Fighta- +8 (+5) 8 25 bommerz
 
-14
-
 <!-- page 16 -->
 
 the boarding parties (if an Explorer is piloting an assault boat, he may not also lead the boarding parties) then begins a Hit and Run Action (Rogue TRadeR, page 218) against the target, ignoring the Pilot (Space Craft) Test and gaining a +10 for every assault boat squadron that successfully landed. After delivering their payload, the assault boats withdraw to their carrier with any survivors by the shortest expedient route.
@@ -391,8 +365,6 @@ ova Cannons are a classification of exceptionally powerful weaponry that can onl
 
 Nova Cannons are extremely powerful weapons, easily able to wreak vast destruction upon enemy vessels at great range, but are inaccurate and require a stable vessel to fire effectively. Due to the lethal nature of their warheads, nova cannon shells are not armed for a fraction of a second after firing, allowing them to travel many tens of thousands of kilometres through the void before they become truly deadly. For these reasons and several others, nova cannons follow a number of specific rules when firing which do not apply to other weapons. If a ship performs a Manoeuvre Action with a total modifier of greater than Challenging, it may not fire its Nova Cannon in the same turn. Similarly, a Crippled ship may not fire its nova cannon. Once a Nova Cannon has fired, its crew must spend the subsequent turn reloading and preparing the weapon for a second firing. This means a Nova Cannon may only fire once every other turn. When firing a Nova Cannon, nominate a single point anywhere within the weapon’s maximum range that is more than 6 Void Units from the ship and in the vessel’s Fore firing arc. That is the target point. The difficulty of targeting with a nova cannon is such that all attack rolls with the weapon suffer an additional –20 penalty. Otherwise, the attack roll is resolved normally using a character’s Ballistic Skill during a Shooting Action, including the normal modifiers for range. A successful attack roll means that the shot was on target and detonates at the desired point. A failed attack roll means that the shot was not on target and has instead detonated too soon or too late. However, such is the power of these weapons that even
 
-15
-
 <!-- page 17 -->
 
 #### Torpedoes, NovA cANNoNs, ANd lAuNch bAys: repleNishmeNT
@@ -406,8 +378,6 @@ Like torpedoes, nova cannon shells are difficult to manufacture, and unless one 
 As with torpedoes, starships carry a finite supply of small craft, although they often are equipped with large stocks of spare parts, and may even scavenge damaged and derelict interceptors and bombers after battles to refit and reuse them. However, being an attack craft pilot is an extraordinarily dangerous job. The number of possible ways a pilot may meet his end is considerable, and it is no surprise that the Navy’s pilots are a superstitious lot, adorning their craft in lucky trinkets, holy relics and non-regulation paint-jobs all intended to bring fortune and longevity to their pilots. There are two ways to track the losses in starship squadrons—the Abstract Method and the Detailed Method. Abstract Method: If the GM and players don’t want to track numbers and losses, they can simply elect to make an Upkeep Test for each eliminated attack craft squadron at the end of the battle, using normal Acquisition Test rules. If they fail the Upkeep Test, the squadron counts as half strength. If they fail the Upkeep Test for a half strength squadron, it has been destroyed—the one or two remaining attack craft and their pilots distributed amongst other squadrons to bolster their numbers. Detailed Method: If the GM and players prefer to keep detailed track of their starships, they can use the following method. For every attack craft squadron eliminated, by whatever means, roll 1d10, then subtract the first digit of the squadron’s carrier’s Crew Rating. The result is how many attack craft were destroyed, up to the maximum number in the squadron. The remainder are simply damaged or out of ammunition. For example, if a carrier with a Crew Rating of 30 had one of its squadrons eliminated, the Explorer commanding the wave rolls 1d10. He gets a “5,” then subtracts “3” (the first digit in the carrier’s Crew Rating). The result, “2,” is how many fighters were actually destroyed. The remainder made it back to base safely. Once a squadron has lost half its ships, it counts as half strength. Once all ships are lost, it is destroyed. Losses can be replaced using Acquisition Tests.
 
 an inaccurate shot may still damage the enemy. For every degree by which the attack roll failed, the target point moves 1VU away from the firing ship if the attack roll was an even number (i.e. a number ending in 0, 2, 4, 6 or 8), or 1VU towards the firing ship if the attack roll was an odd number (i.e. a number ending in 1, 3, 5, 7 or 9). In either case, any vessel within 1 VU of the target point will be hit by the shell’s detonation, causing 1d5 hits (which can be negated by void shields as normal) dealing the weapon’s normal damage. Damage from a Nova Cannon shell ignores armour. Any damage dice that roll a 10 cause one Critical Hit. If a Critical Hit is scored, then roll 1d5 on the Critical Hit chart and apply the results as normal. Such is the power of the Nova Cannon that it may cause multiple Critical Hits in this way, rather than a maximum of one as is the case for most weapons.
-
-16
 
 An accurate Nova Cannon shell can potentially deal far more damage. If the attack roll succeeds by two or more degrees, then a single vessel within 1 VU of the target point (chosen by the firer) suffers 1d5+2 hits instead of 1d5. As noted above, damage dice rolling natural 10s cause Critical Hits.
 
@@ -430,8 +400,6 @@ Spacecraft are amongst the most complex machines ever devised by humanity. Encom
 #### crAfTsmANship ANd morAle
 
 A ship runs on more than just plasma and adamantium. It also runs on the crew’s morale, their faith in their ship and those who command her. Much of the morale level at any given time is determined by what the crew see around them—the ship itself. When they see their masters improving the ship with better Components, they feel more confident in their lot. An ancient cogitator, musty with old smells and covered with seals of numistic purity, lifts the spirits of the most downtrodden ratings. Alternatively, a rusting life sustainer dripping vitae-unguents lowers expectations of survival. To represent this, after a Component is installed the ship’s Morale is immediately modified based on the Craftsmanship Level as per Table 1–4. The modifier cannot reduce Morale to below half or take it to above the ship’s maximum level. This is not a permanent loss, and may be regained to the ship’s maximum.
-
-17
 
 <!-- page 19 -->
 
@@ -470,8 +438,6 @@ Craftsmanship Level
 Strength Modifier
 
 Damage Modifier
-
-18
 
 Crit Rating Modifier
 
@@ -557,8 +523,6 @@ Naval Installation
 
 -1 day
 
-19
-
 <!-- page 21 -->
 
 ## New Starship Hulls
@@ -576,8 +540,6 @@ Grand cruisers are vastly powerful and archaic warships, remnants of a more tech
 #### AveNGer-clAss GrANd cruiser
 
 Dimensions: 7.5 km long, 1.8 km abeam at fins approx. Mass: 40 megatonnes approx. Crew: 141,000 crew, approx. Accel: 2.2 gravities max sustainable acceleration. In many ways the archetypal grand cruiser, the Avenger class is a massively potent
-
-20
 
 and brutally simple ship that mounts colossal close-ranged macrobatteries in broadsides that run for kilometres along its flanks. While regarded as unusually reliable and faithful for grand cruisers, the Avengers are now amongst the rarest of their class. The Avenger dates from an earlier period of fleet tactics, when, squadrons of grand cruisers were employed as “line-breakers.” Traditionally, they were thrown into the midst of massive fleet engagements, soaking up enemy fire while racing into the middle of enemy formations, then crushing their opponents at short range with tetrajoules of energy from their oversized broadsides. These unforgiving tactics have taken their toll upon the few surviving Avengers, and they all bear the scars of grim, forgotten battles fought when the Imperium was young. Speed: 5 Manoeuvrability: +5 Detection: +10 Hull Integrity: 90 Armour: 21 Turret Rating: 3 Space: 90 SP: 70 Weapon Capacity: Port 3, Starboard 3 Grand Cruiser: This ship can use “cruiser only” Components repulsive-clAss GrANd cruiser Dimensions: 7.4km long, 1.5km abeam at fins approx. Mass: 39 megatonnes approx. Crew: 134,000 crew, approx. Accel: 2.4 gravities max sustainable acceleration. In the superstitious and hidebound realm of Imperial starship construction, entire classes of vessel can come to be regarded as cursed since the design stage. Spacefarers mutter that these ships are star-crossed, prone to dragging entire crews with them into the warp at a moment’s notice, there to leave them starving or bedevilled, until the ship re-emerges in the eye of terror, ready to serve the twisted lords of Chaos. This dark reputation has followed the grand cruisers of the Repulsive-class since their inception in the Imperium’s early days. A disturbingly large number of the Repulsives (their original names long-lost to antiquity) have turned traitor or been captured into the arch-enemy’s service since the class became operational—so many that some have forgotten the ships were originally constructed in the Emperor’s service. This is a tragedy indeed for the Imperium, for these are graceful and powerful spacecraft, with a radically different weapons fit from all other grand cruisers, fully realising the ancient doctrine of a fast and manoeuvrable heavy warship. Their design cannot be duplicated, as the secrets of constructing powerful enough plasma drives has since been lost. Only a handful of these ship hulls remain uncorrupted, and these are either mothballed, sealed, and guarded in the Reserve Fleets of the various Segmentum Fortresses, or under the command of certain Rogue Traders. Speed: 5 Manoeuvrability: +8 Detection: +10 Hull Integrity: 85 Armour: 19 Turret Rating: 3 Space: 90 SP: 69 Weapon Capacity: Port 2, Starboard 2, Prow 1, Dorsal 1 Grand Cruiser: This ship can use “cruisers only” Components Cursed: The advanced experimental warp drive of the class creates unusual harmonics which can cause the Gellar field to flicker momentarily during warp transit, escalating navigational
 
@@ -601,15 +563,11 @@ for this; however, when the ship is constructed it must be able to provide one P
 
 The battlecruiser concept arose as a result of the perceived failures of the older grand cruiser designs. These had been built around advanced experimental drive systems, which ultimately proved to be unacceptably prone to catastrophic malfunction during warp transit. As a result of these issues, grand cruisers came to be regarded by many as cursed ships. Furthermore, during the internecine conflict of the Age of Apostasy, several of the skills required to safely maintain the arcane technologies of the grand cruisers were lost, rendering them hazardous. Yet there was still a gap in the Imperial armoury for a heavy cruiser, a vessel which straddled the gap between a “classic” cruiser like the Lunar class and a full battleship. Numerous small task forces required a powerful flagship, yet the potent and precious battleships could not be spared for every such engagement. Using the simpler technologies of the latter Imperial cruisers, and the power systems of battleships, the master tech-masons of the Adeptus Mechanicus produced an elegant hybrid, the battlecruiser, during the latter 36th Millennium. Designed to provide the fleet with the long range punch of battleship weaponry in a cruiser-sized hull, battlecruisers are forged purely for heavy engagements between vast capital vessels, and excel in this narrow speciality. They overpower cruisers by virtue of their overcharged weaponry; very few ships can out-shoot a battlecruiser. Typically somewhat smaller and more lightly armoured than their predecessors, the grand cruisers, battlecruisers are nevertheless more economical, safer and more reliable. What they lack in heavy armour and exotic drive systems is more than made up for in raw firepower. Jealously guarded by battlefleet admirals, it is rare for these powerful ships to end up in the ragtag Rogue Trader fleets, but on occasion a particularly influential or devious individual will intrigue his way into the command of a battlecruiser.
 
-21
-
 <!-- page 23 -->
 
 #### overlord-clAss bATTlecruiser
 
 Dimensions: 5.3km long,0.85 km abeam at fins approx. Mass: 31 megatonnes approx. Crew: 100,000 crew, approx. Accel: 2.4 gravities max sustainable acceleration. A successful early illustration of how workable the battlecruiser concept can be, the Overlord is as fine an example of a pure warship as can be found. Most Rogue Traders find the ship is poorly suited to anything other than combat, as its enormous weapons systems place a colossal strain upon the plasma drive. Some Rogue Traders strip out the extensive macrobatteries, freeing up space for other Components, but others regard this as a foolish and blinkered waste of some of the most elegantly designed and lethally effective weapons systems in the galaxy. Manufactured in the vast orbital shipyards of Cypra Mundi (as well as at other shipyards in lesser numbers), the Overlord is a difficult vessel to construct, but faithful and fierce in its service to mankind. It does not waste space on massive attack craft hangers or the temperamental nova cannon. Instead, most designs use powerful long-range macrobatteries and lance turrets, backed by prow torpedo tubes. This simple, proven, and effective weaponry plays to the strengths of Imperial Navy tactics and Imperial technology. The design is an ancient but successful one, and new examples of the class are still commissioned every decade or so. Speed: 5 Manoeuvrability: +10 Detection: +10 Hull Integrity: 70 Armour: 20 Turret Rating: 2 Space: 78 SP: 64 Weapon Capacity: Prow 1, Port 2, Starboard 2, Dorsal 1 Battlecruiser: This ship can use “cruisers only” Components mArs-clAss bATTlecruiser Dimensions: 5.4km long,0.85 km abeam at fins approx. Mass: 33 megatonnes approx. Crew: 107,000 crew, approx. Accel: 2.3 gravities max sustainable acceleration. The Mars class was originally envisioned as an “all rounder” battlecruiser, capable of dealing with virtually any combat scenario. Equipped with powerful weapons batteries, launch bays, dorsal lances, and a Nova Cannon, the Mars had a diverse weapon load. However, it fell foul of changing military philosophies within the Imperial Navy. The Martian shipyards discontinued production of the warships more than two millennia ago, and since then few shipyards continue to build this battlecruiser in limited numbers. However, the Mars remains popular amongst many in the Imperium, particularly in the Calixis Sector. The warship is an extremely versatile combatant, able to handle a wide variety of combat situations. In addition, many captains appreciate the combination of Nova Cannon and attack craft squadrons, as it allows them to pound their foes at range without closing within an opponent’s guns. Several frontier battlefleets make extensive use of the Mars as a squadron command vessel. Despite their scarcity, these ships are in many ways the perfect Rogue Trader vessel, offering withering firepower and extensive launch bays for any operation. Their only drawback is that the
-
-22
 
 design of the Mars precludes many refits—the hanger bays and Nova Cannon mounts are almost impossible to remove without scrapping the entire vessel. Speed: 5 Manoeuvrability: +10 Detection: +10 Hull Integrity: 70 Armour: 20 (24 prow) Turret Rating: 2 Space: 54 SP: 71 Weapon Capacity: Prow 1, Port 2, Starboard 2, Dorsal 1 (of these slots, 1 port, 1 starboard, and 1 prow slot pre-equipped with components) Battlecruiser: This ship can use “cruisers only” Components Carrier: The Mars-class battlecruiser comes pre-equipped with two Jovian-class Launch Bay Components, which occupy a port and starboard weapon capacity slot. These Components may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide one Power to each launch bay Component. Inherent warship: The Mars-class battlecruiser comes preequipped with one Mars-pattern Nova Cannon Component occupying its prow weapon capacity slot, and one Armoured Prow Component. These Components may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide three Power to the Nova Cannon.
 
@@ -643,8 +601,6 @@ These vast ships of the line form the iron backbone of the Imperial battlefleets
 
 Dimensions: 5.1 km long, 0.7 km abeam at fins approx. Mass: 30 megatonnes approx. Crew: 65,000 crew, approx Accel: 2.1 gravities max sustainable acceleration. Star galleons are thought to be treasure ships from the very dawn of the Imperium, commissioned for the very first Rogue Traders on the orders of the Emperor himself. Whether this is true is completely unprovable, but those Star Galleons found in the Koronus Expanse are usually ancient vessels bearing design elements lost to modern shipwrights. Specialist longrange exploration vessels, capable of voyaging for years at a time, they were conceived as heavily armed hybrids of cruiser and transport, with enough firepower to defend themselves and carve apart renegade empires, yet also capable of safely transporting back the spoils of war by the megatonnne.
 
-23
-
 <!-- page 25 -->
 
 Conquest-class Star Galleon
@@ -654,8 +610,6 @@ Few of these ships exist in the Koronus Expanse in the 41st Millennium. They are
 #### AmbiTioN clAss cruiser
 
 Dimensions: 4.9 km long, 2 km abeam at fins approx. Mass: 25 megatonnes approx. Crew: 89,000 crew, approx. Accel: 3 gravities max sustainable acceleration. The Imperial Navy is by far the most important purchaser of warships in the Imperium. The economies of entire sub sectors are devoted to supporting the manufacture and supply of these mighty craft, principally in regions which serve the greater Forge worlds such as Mars or Cypra Mundi. It is extremely rare for private customers to have the resources to purchase a whole new cruiser outright.
-
-24
 
 Ambition-class Cruiser
 
@@ -677,8 +631,6 @@ Dictator’s communications and detection systems expanded its capabilities for 
 
 Speed: 5 Manoeuvrability: +8 Detection: +18 Hull Integrity: 70 Armour: 20 Turret Rating: 3 Space: 65 SP: 63 Weapon Capacity: Prow 1, Port 2, Starboard 2 (of these slots, 1 port and 1 starboard slot pre-equipped with Components) Carrier Vessel: The Dictator comes pre-equipped with two Jovian Pattern Launch Bays that take up a Port and Starboard weapon capacity slot. These are built into the design, and nearly impossible to remove. The hull’s space has already been reduced to account for this, however when the ship is constructed it must be able to provide one Power to each Component.
 
-25
-
 <!-- page 27 -->
 
 Endeavour-class Light Cruiser
@@ -694,8 +646,6 @@ Dimensions:3.8 km long,0.5 km abeam at fins approx. Mass: 22 megatonnes approx. 
 #### defiANT-clAss liGhT cruiser
 
 Dimensions: 3.8 km long, 0.5 km abeam at fins approx. Mass: 22 megatonnes approx. Crew: 61,500 crew, approx, 6,100 pilots and support staff, approx. Accel: 3.8 Gravities max sustainable acceleration A rarer carrier variant of the Endeavour, the Defiant is rarely utilised on its own in the Imperial Navy, as its typical weapons fit leaves it vulnerable to direct attack and totally reliant upon its relatively small number of Furies and Starhawks to defend it. In centuries past, these ships occasionally formed the flagships of long range light recon patrols into the Koronus Expanse, prior to the establishment of the more permanent Passage Watch 27 Est. Even then, some Defiants
-
-26
 
 Defiant-class Light Cruiser
 
@@ -725,8 +675,6 @@ Turbulent-class Heavy Frigate
 
 Few of these ships currently serve in Battlefleet Calixis; they were rewarded for their bravery by almost immediately being relegated to reserve fleets or sold to opportunistic Rogue Traders. The latter appreciate them for what they are; cheap compared to most warships, easily maintained and relatively common. Speed: 8 Manoeuvrability: +18 Detection: +12 Hull Integrity: 30 Armour: 17 Turret Rating: 1 Space: 38 SP: 38 Weapon Capacity: Dorsal 2 TurbuleNT-clAss heAvy friGATe Dimensions: 1.95km long, 0.3 km abeam at fins approx. Mass: 7.5 megatonnes approx. Crew: 25,000 crew, approx. Accel: 4.3 gravities max sustainable acceleration. Imported from the Scarus Sector for use as heavy naval escorts during the early days of the Angevin Crusade, the handful of Turbulent-class heavy frigates surviving in the Calixis Sector never returned, some say because they found the tumultuous Calixian region more to their tastes. Intended to drive ahead of the main fleet and engage rival scouting units when encountered, the history of the Turbulent class has been characterised by aggressive and piratical actions against the Emperor’s foes. Although rare, the Turbulent has gained a reputation as a “lucky” class. Turbulents have participated in many of the most glorious naval actions of the sector, whilst coincidentally either surviving or not being involved at all in the most disastrous. Some armchair admirals dismiss the Turbulent, citing its comparatively inefficient energy weapon transfer systems and deriding its antiquated internal communication network of brass vacuum pipes and electric lights. However such mockery is best done behind closed doors, as several of the senior admirals in Battlefleet Calixis served aboard these feisty ships. Speed: 7 Manoeuvrability: +18 Detection: +15 Hull Integrity: 40 Armour: 20 Turret Rating: 1 Space: 42 SP: 42 Weapon Capacity: Dorsal 2 Fiery Temperament: For some reason, the plasma drives on a Turbulent tend to burn hotter than on comparable vessels. Though this isn’t enough to compensate for the added mass, it does give more power. Any plasma drive installed on a Turbulent has its Power Generated increased by +2. Antiquated Communications: All Command Tests on a Turbulent suffer a –5 penalty.
 
-27
-
 <!-- page 29 -->
 
 ## raider huLLs
@@ -740,8 +688,6 @@ Dimensions: 2 km long, 0.25km abeam at fins approx. Mass: 4.5 megatonnes approx.
 #### icoNoclAsT-clAss desTroyer
 
 Dimensions: 1.3 km long, 0.4km abeam at fins approx. Mass: 6.1 megatonnes approx. Crew: 16,500 crew, approx. Accel: 7.2 gravities max sustainable acceleration. The Iconoclast is a small combat vessel that is widespread across the fringes of the Imperium. Although indelibly associated with the vast Chaos fleets which sporadically sweep from the Eye of Terror, the majority of Iconoclasts are in fact more often used by opportunistic pirates who may have no connection to the Ruinous Powers. The ship’s design is similar to any number of small escort ships turned out by every shipyard. In the wild regions of space near the Calixis
-
-28
 
 Sector, many Iconoclasts are produced in shadow ports and shipyards that lurk beyond the bounds of the Imperium, assembled by tech-heretics and shipwright clans who owe no fealty to Holy Terra. Many Inquisitors in the Calixis Sector have devoted their lives to ascertaining the class’ origins. A handful of investigators have formed paranoid conspiracy theories, Inquisitor Kalladran of the Tricorn on Scintilla famously denouncing the Iconoclast as “an ancient terror-meme, a thought virus spread from heretic to heretic in the form of blueprints stained with the blood of billions.” Others note that Iconoclasts tend to have any number of design variations, and is far more likely an easily duplicated design. Such histrionics aside, the Iconoclast is a simple, compact and easily constructed vessel which can be assembled in even the most primitive shipyard, given time. Well armed for its size, many pirate fleets consist entirely of swarms of Iconoclasts, which in sufficient numbers are capable of bringing down even the mightiest battleship. Rogue Traders with piratical inclinations often possess such vessels, whether through successful boarding actions or outright purchase. Speed: 10 Manoeuvrability: +25 Detection: +10 Hull Integrity: 28 Armour: 14 Turret Rating: 1 Space: 32 SP: 29 Weapon Capacity: Dorsal 2 Easy to Repair: When effecting long term repairs, this ship may repair an additional +2 Hull Integrity if the repairs succeed.
 
@@ -769,8 +715,6 @@ Meritech Shrike-class Raider
 
 Dimensions: 4.9 km long, 0.9 km abeam at fins approx. Mass: 16 megatonnes approx. Crew: 41,000 crew, approx. Accel: 1.5 Gravities max sustainable acceleration. The Goliath-class factory ships are Mechanicus vessels, gigantic energy-processing vessels that harvest the very essence of stars. They devour solar plasma to power their own arcane fuel production techniques, in order to sate the endless hunger of the Imperium’s Hive worlds. Even larger than the Jericho class, they are fragile and potentially explosive craft treated with much respectful caution by other spacefarers, given their propensity to detonate in catastrophic explosions that are capable of scouring the atmosphere from entire worlds. The Goliaths plod slowly through certain traditional trade routes, the principle Calixian route consisting of Sepheris Secundus, Scintilla, and an obscure blue star known only as Delta 7815. The full round trip—which can take up to two years— begins at Sepheris Secundus, where the Goliaths take aboard millions of tons of unrefined ore, hacked from the frozen surface of the ice world by billions of serfs. The ship refines this ore to extract the priceless rare elements contained within, converting them in primal furnaces to their base molecules—suspended in a plasma state and stored within fragile spinning containment fields. These plasmas are highly desired to fuel the most powerful reactors. This hugely demanding process drains the ship’s own enormous power plants, so it plunges from the warp to scoop the plasma of the brilliant blue-giant star Delta 7815, restoring its own power reserves, before slowly propelling itself back to Scintilla to off-load its precious cargo of energy-rich plasma fuel. The Goliaths of the Calixis Sector are an ancient and inelegant class; bulbous and totally utilitarian, they are of interest to Rogue Traders because of their potentially infinite range (subject to finding stars of the correct type to recharge their plasma engines) and their not inconsiderable transport capability. Speed: 3 Manoeuvrability: -10 Detection: +4 Hull Integrity: 50 Armour: 14 Turret Rating: 1 Space: 40 SP: 25 Weapon Capacity: 1 Dorsal, 1 Port, 1 Starboard Cargo Hauler: This vessel was designed for transporting goods and fuel, and no amount of retrofitting can fully change this. This Hull comes pre-equipped with two Main Cargo Hold Components (See page 203 of the Rogue TRadeR core rulebook). The hull’s Space has already been reduced to account for these, however when the ship is constructed it must be able to provide a total of 4 Power to these Components.
 
-29
-
 <!-- page 31 -->
 
 Carrack-class Transport
@@ -782,8 +726,6 @@ Plasma Refinery: This vessel comes pre-equipped with a unique Component, a Plasm
 #### uNiverse-clAss mAss coNveyor
 
 Dimensions: 12 km long, 1.3 km abeam at fins approx. Mass: 60 megatonnes approx. Crew: 60,000 crew, 200,000–500,000 potential passenger capacity. Accel: .5 gravities max sustainable acceleration. Amongst the myriad starships that serve the trade lanes in and around the Calixis Sector, some of the largest are the mass conveyors. Stretching some twelve kilometres from stem to stern, a mass conveyor appears at a distance to be a slim, elegant craft. However, as one slowly approaches it, this misleading impression is replaced with a horrified awe, as what appear to be radio masts resolve into gigantic towers the size of hive stacks. The ship’s true scale manifests itself as an observer realises that entire cities twinkle and shimmer along its flanks. To construct a Universe class mass conveyor is a massive
-
-30
 
 Goliath-class Factory Ship
 
@@ -843,8 +785,6 @@ Warp Drives propel starships through the Immaterium.
 
 Many ancient vessels, particularly cruisers, heavy cruisers and grand cruisers of the early Imperium utilised a variety of highly advanced experimental technologies. Many of these technological advances have since been discredited in the eyes of the adepts of Mars, and are now regarded as unreliable and prone to catastrophic malfunction. The H-616.b warp engine sits on the border of such suspect designs, not quite heretical, but somehow tainted with the scent of the profane. Capable of great speed during warp transits, the engine is notably less secure than later designs,
 
-31
-
 <!-- page 33 -->
 
 more prone to attract hostile warp entities and generate dissonant warp currents capable of swamping the entire ship. Haste of the Damned: Reduce the duration of all warp passages by half. However, roll on the Warp Travel Encounters table (page 186 of Rogue TRadeR) every three days rather than every five days.
@@ -868,8 +808,6 @@ The ancient grand cruisers occasionally still operated by the Imperial Navy and 
 #### Voss “glimmer”-pattern Void shield array
 
 Void shields are an ancient standby of human defensive technology, an almost un-improvable design. Their only real flaw is the great power drain produced. Voss Forge world attempted, more than six millennia ago, to reduce power demand by reducing the phased shield pattern output. While more energy-efficient, this reduced the protective value of the shields. No longer manufactured by Voss, some of these designs are still in use in relatively safe regions where little opposition is expected. Void Shield: This Component counts as a ship’s Void Shield, giving the ship one void shield. Flickering Void Shield: When this Void Shield cancels a hit from any source, roll 1d10. On a 3 or lower the Void Shield suffers a localized overload and does not cancel the hit.
-
-32
 
 #### Voss “glimmer”-pattern Void shield array
 
@@ -927,8 +865,6 @@ External: This Component does not require hull space. Although it is external, i
 
 This system of sensors provides the vessel with a broad spectrum of constant data of all events in the void beyond its hull. This is accomplished through a series of highpowered emitters sending out a huge array of electromagnetic wavelengths and subatomic particles. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a Critical Hit. Active Scanning: The broad array of systems grants +10 to the ship’s Detection, and a +15 to detect vessels on Silent Running when using Active Augury. Signal Beacon: Due to the intense energy signature of the array, vessels targeting a ship equipped with this component gain +5 to all Ballistic Skill Tests to fire their weapons.
 
-33
-
 <!-- page 35 -->
 
 ## suppLeMenTaL coMponenTs
@@ -950,8 +886,6 @@ These larger variants of the Disruption Macrocannon must be mounted on a warship
 #### hecutor-pattern plasma Battery
 
 The Hecutor Pattern plasma battery is an ancient variant of plasma macroweaponry that refocuses the power of the plasma “blast,” concentrating it into a compressed photonic packet that can be fired over extremely long distances. It is rare to see these on any but the oldest vessels, meaning many are found on heretic vessels lost to the forces of Chaos millennia ago.
-
-34
 
 Vapourisation: When this Weapon Component rolls a 1 or 2 on the Critical Hit Chart, it effects two Components instead of one.
 
@@ -1009,8 +943,6 @@ The hybrid lances can also be installed in batteries.
 
 Commonly mounted on the Dauntless-class light cruisers constructed in the Calixis and neighbouring sectors, the Voidsunder Lance Battery sacrifices flexibility for raw power. Mounted in massive housings hanging off a ship’s prow and rear fins, these weapons provide a light cruiser with a ship-breaking punch. However, only grand cruisers are large enough to potentially mount these weapons on dorsal turrets instead, limiting their usefulness. Heavy Weapon: This Component may only be mounted in a Prow Weapon Capacity Slot unless the ship is a grand cruiser or larger, in which case it may be mounted in a Dorsal slot as well. In Prow slots, the weapon may only fire forward.
 
-35
-
 <!-- page 37 -->
 
 #### lANdiNG bAys
@@ -1022,8 +954,6 @@ When acquired, a Landing Bay comes equipped with one squadron per point of stren
 #### Lathe-pattern Landing Bay
 
 Lathe-pattern Landing Bays are characterised by the huge opening that offers an unobstructed
-
-36
 
 view of the void. Only the occasional crackle of an energy field disrupts the view of the yawning black. Prior to entering the warp, a vessel equipped with this Component must engage the huge security hatches to seal off this opening from any view of the warp. Energy Field: The security hatches on this bay must be open during the Strategic Turn when small craft are landing or taking off. If this Component ever loses power when the hatches are open, this Component becomes Depressurised.
 
@@ -1087,8 +1017,6 @@ Though almost any ship has a brig, some vessels have more elaborate facilities. 
 
 When Rogue Traders venture into areas beyond even the forsaken Expanse, especially on longduration exploration voyages, the lack of
 
-37
-
 <!-- page 39 -->
 
 proper repair facilities can become a serious issue. As shipboard systems become damaged beyond repair or outright destroyed, only spare parts can help. If the ship has sufficient storage, a wise crew can stow backup Components for just such emergencies Spare Parts: A Ship’s Stores Component may hold additional Components (acquired separately) up to their combined Space value, allowing the crew to use them as replacements if the Component is Destroyed. Replacing a Component is accomplished in the same manner as making Extended Repairs, except that success also replace any desired Components. In addition, when making Extended Repairs, repair two additional Hull Integrity.
@@ -1108,8 +1036,6 @@ Designed to dump as much ammunition into the space surrounding a vessel as possi
 #### Field Bracing
 
 The ship’s hull and structural supports are ribbed with powerfield generators, which can greatly reinforce the vessel’s structural integrity as long as they are powered. Hull Support: As long as Power is supplied to his Component, the ship’s Hull Integrity is increased by twice the Power supplied, up to +6. Should this Component be Damaged or supplied with less Power, the hull loses this bonus value proportionally. This cannot bring the ship’s Hull Integrity below 0. The amount of power supplied to this Component may be increased with a Challenging (+0) Tech Use Test (this counts as a Free Action in starship combat) and may Unpower other Components at the GM’s discretion.
-
-38
 
 #### Fire suppression systems
 
@@ -1159,8 +1085,6 @@ A life of exploration invariably leads to encounters with unexpected life. This 
 
 For the Rogue Trader who desires only the finest in shipboard accoutrements, a Melodium is ideal. Most are fashioned as grandiose chambers covered with all manner of gilded pipes, horns, and other instruments which can produce an endless variety of musical tunes. The room itself alters shape via clever brass sidings and panels as it plays, the better to accompany the melodies and vox-repeaters throughout the ship carry selected tunes into its farthest depths. A Melodium provides uplifting tones designed to instil feelings of duty and loyalty throughout the vessel, from the lowly ratings and voidmen to the officers. That sometimes this is due to subliminal infra-harmonics lacing the melodies is kept a guarded secret. The hall itself can be configured in a variety of ways to produce the desired internal music and background effects, greatly aiding in many a difficult negotiation. Songs in the Void: Increase Morale permanently by +1 and gain +10 to all social Skill Tests.
 
-39
-
 <!-- page 41 -->
 
 #### plasma scoop
@@ -1176,8 +1100,6 @@ There is a special kind of esprit de corps for those that fly the myriad attack 
 Many Rogue Traders encounter the crippled remnants of starships as they travel through uncharted systems, mighty vessels that once strode across the void but are now only ruined shells of their former
 
 Fleet Co mmuniqué Sent: Ast ropath Ke vil Stasy s-358.814 .M41 To: Adm iral Nath aniel Hor ne, Capta in of the Gry phon and Officer Co mmanding of Passage Watch 27 Est. From: Co mmander V ictoria H orne, Cap tain of the H awk, on e xtended o perations , the Koronus Expanse Damaris has pro ven most amenable to my need s, with their shi pyards at the planet’ s main or bital fa cilities well on their w ay to rep airing ou r launch bays. I have a lso had s everal pr oductive meetings with the heads of local governan ce on the world, i ncluding a Governor Kapak an d the com mander of their ar med force s, a Gene ral Dante . The planet s eems a lo yal Imper ial colon y, though D ante seem s more lo yal to hi s world th an Pax Im perialis. Brother, I do not wish to e xceed my rank in offeri ng advice , but Dam aris seem s ideal con sidering your atti tudes tow ards the Expan se. Is th ere any w ay you co uld convince your supe riors at Port Wrat h to detail su pport for this wor ld? Communi qué Ends Cubicle 7 Entertainment (Order #18781210)
-
-40
 
 glory (and oftentimes, of course, the trader’s vessel itself is the cause of the devastation). Ships fitted with massive Salvage Clamps can anchor to the wreckage and strip away useful hull sections or other Components using colossal mechanical arms, mega melta-beams, and other devices. Those salvaged Components can then be sold for profit or even added to the ship, where they can better enhance to the fame of trader and crew. Salvage Operations: This Component allows a ship to attach itself to vessel which has been reduced to space hulk status. The clamps can strip apart the wreck; for every week spent in salvage the crew may make a Difficult (-10) Tech-Use Test to attempt to safely remove a named Component from the hulk (a Focused Augury Extended Action to scan the wreck is needed to determine Components). If successful, a single working Component can be removed and stored on the host vessel if there is Space for it (or externally secured to hull for towing); if it fails then that Component is lost. Successfully salvaged Components can be sold as part of a constructed Trade Endeavour or even refitted to the ship at a stardock as if it had been acquired normally. Salvage Clamps are gigantic and unwieldy affairs, however, and a vessel equipped with them suffers –5 Manoeuvrability.
 
@@ -1198,8 +1120,6 @@ Archeotech is technology from the Imperium’s distant past. Each piece of arche
 Table 1–10: Supplemental Components
 
 Supplemental Components Appropriate Hull Types Power Space SP Macrobatteries Bombardment Cannon Light Cruisers, Cruisers 5 5 2 Disruption Macrocannons All Ships 4 2 2 Disruption Macrocannon Broadside Light Cruisers, Cruisers 6 5 2 Hecutor-pattern Plasma Battery Light Cruisers, Cruisers 8 3 2 Hecutor-pattern Plasma Broadside Battlecruisers, Grand Cruisers 12 5 2 Stygies-pattern Macrocannons All Ships 4 3 1 Lances Godsbane Lance Battlecruisers, Grand Cruisers 9 4 3 Godsbane Lance Battery Battlecruisers, Grand Cruisers 13 6 3 Las-burner All Ships 7 3 2 Mezoa Lance Weapon All Ships 9 4 3 Mezoa Lance Battery Light Cruisers, Cruisers 13 6 3 Voidsunder Lance Battery Light Cruisers, Cruisers 15 8 3 Nova Cannons Mars-pattern Nova Cannon Cruisers 3 7 3 Ryza-pattern Nova Cannon Cruisers 4 7 4 Torpedo Tubes Fortis-pattern Torpedo Tubes Light Cruisers, Cruisers 2 8 3 Gryphonne-pattern Torpedo Tubes Raiders, Frigates, Light Cruisers, Cruisers 2 6 1 Mars-pattern Torpedo Tubes Light Cruisers, Cruisers 2 8 2 Voss-pattern Torpedo Tubes All Ships 1 5 1 Landing Bays Hold Landing Bay Transports 1 – 2 Jovian-pattern Escort Bay Light Cruisers, Cruisers 1 4 1 Jovian-pattern Landing Bay Cruisers 1 6 2 Lathe-pattern Landing Bay Cruisers 1 5 2 Cargo and Passenger Compartments Brig All Ships 1 1 1 Ship’s Stores Light Cruisers, Cruisers 1 5 2 Transports, Grand Cruisers 1 10 2 Augments and Enhancements † Defensive Countermeasures All Ships 1 1 2 † Flak Turrets All Ships 1 1 1 Field Bracing All Ships 1-3 1 2 † Fire Suppression System Transports, Raiders, Frigates 1 1 2 Light Cruisers, Cruisers 2 2 2 Grand Cruisers 3 3 2 Lux Net All Ships 10 generated 2 2 Minelayer Bay Transports, Light Cruisers, Cruisers 1 4 1 † Power Ram Light Cruisers, Cruisers 2 0 2 Additional Facilities † Cloudmining Facility Transports 3 4 1 † Hydraphuran Jamming System All Ships 4 0 1 † Manufactorum Light Cruisers, Cruisers 2 1 2 † Medicae Deck All Ships 2 1 1 † Melodium All Ships 1 1 1 † Plasma Scoop Raiders, Frigates 2 3 3 Light Cruisers, Cruisers 3 4 3 † Pilo t’s Chamber All Ships 1 1 1 † Salvage Systems Transport, Light Cruiser, Cruiser 5 3 3 † Small Craft Repair Deck Light Cruisers, Cruisers 2 2 1 † Spacedock Piers Transports with 50+ Space, Grand Cruisers 7 14 4 † This Component may not be added to a vessel more than once.
-
-41
 
 <!-- page 43 -->
 
@@ -1237,13 +1157,9 @@ Supplemental Components Appropriate Hull Types Power Space SP Strength Damage Cr
 
 † See page 16 for special rules on Nova Cannon Strength and Critical Hits.
 
-42
-
 <!-- page 44 -->
 
 duTy of The imperiAl NAvy • bATTlefleeT cAlixis • bATTlefleeT koroNus • NoTAble sTArships • rANks iN The bATTlefleeT
-
-43
 
 <!-- page 45 -->
 
@@ -1265,8 +1181,6 @@ Interplanetary craft are ones that can move between planets inside a star system
 
 ué Fleet Communiq rnicus-409.814.M41 Sent: Astropath Te . assage Watch 27 Est fficer Commanding P n of the Gryphon, O niel Horne, Captai To: Admiral Natha anse ns, the Koronus Exp extended operatio aptain of the Hawk, Victoria Horne, C From: Commander imit of its hed the furthest l the Hawk has reac the Forenoon watch As of 2 bells in Scourge. The the God-Emperor’s the ruddy glow of d now sits beneath cruising ground an fest in this is Wrath Made Mani omen, a sign of H sight to be a good crew consider the my crew has had our patrol after in the next leg of The Hawk will beg blighted Expanse. tilising the rp travel. I am u ess of repeated wa erate from the str some time to recup ttle risk of an this time with li ition to give them by our remote pos isolation provided other few weeks. Immaterium for an e we return to the enemy attack befor Ends Fleet Communiqué s to rest but I am know the crew need aiting, Nathan. I w I chafe at this w Postscript: Ho and. you and your comm e all is well with my patrol. I hop nue onwards through eager to conti
 
-44
-
 <!-- page 46 -->
 
 the case in systems where humanity has spread out to occupy various asteroids and moons, giving pirates lots of places to hide and smugglers plentiful venues for their wares. Most systems with interplanetary vessels feature orbital stations of some kind too. At a frontier world these could be limited to a few dour administration and hanger facilities. More populous worlds could boast zero-G factoria, docks and ship yards, planetary defence satellites, and even cathedrals and hab blocks. The oldest of Mankind’s worlds like Mars and Holy Terra have forged entire orbital rings about themselves over the millennia.
@@ -1276,8 +1190,6 @@ the case in systems where humanity has spread out to occupy various asteroids an
 In contrast with interplanetary vessels, interstellar ships are a rare sight in most star systems. Making the crossing between suns means travelling through warp space with all the perils that entails. A jump of more than a few light years is extremely risky without a Navigator to guide the ship, and any ship with a Navigator is effectively controlled by the Imperium. Trade charters between stars are strictly regulated, jealously guarded and often hereditary. Most Chartist Captains spend their entire career piloting a single, well-established route between two stars. Rogue Traders are those exceptional few granted an open Warrant to move beyond the Imperium and establish new routes. The events of the Age of Apostasy and the Horus Heresy led to rigourous decrees forbidding planetary governors control over interstellar ships. Civil war, epidemics and corruption can be strictly contained by controlling access to
 
 interstellar space flight and so this rests firmly, if distantly, in the hands of the High Lords of Terra. In an organisation as monolithic as the Imperium, plenty of things still fall through the cracks and greedy traders are notorious for transporting goods and people that they shouldn’t. Of course, this is exactly the kind of behaviour that tends to draw the attention of the Inquisition or the Adeptus Arbites. The difference between interplanetary and interstellar ships is that interstellar ships are fitted with a warp drive. This is what allows them to push through the thin membrane between the material universe and the warp. While in the warp the Gellar field forms a teardrop of reality around the ship to propel it and prevents the surging energies within the warp from utterly destroying it. Warp drives are large, and proportionate to the vessel they propel, so they are large on a trader or escort, and immense on an Imperial warship. The smallest warp-capable ships tend be at least the size of the largest interplanetary vessels, and are usually much larger. As such, it’s extremely rare to see a warp-capable ship smaller than a raider or good-sized interplanetary merchant hauler, though the Inquisition and Officio Assassinorum are whispered have access to smaller, specialised vessels more suited to their needs. Regardless of its size, the warp drive is always buried in the safest possible location deep in the heart of the ship. The function and operation of warp drives are a closely-guarded secrets of the Adeptus Mechanicus and the Navis Nobilite. A warp drive failure typically signals the doom of the ship, either in quite spectacular fashion or in the form of a long, lingering death adrift in the warp.
-
-45
 
 <!-- page 47 -->
 
@@ -1296,8 +1208,6 @@ A starship mostly likely comes from one of four origins: planetary shipyards, Na
 #### plANeTAry shipyArds
 
 Most void-going vessels are built at “local” shipyards by a planetary authority or commercial concern, perhaps as part of a tithe to the Imperium. The Imperium normally only tithes interstellar ships from major systems capable of building them, but interplanetary types may be called for where system defences need to be bolstered. Building a void-ship from scratch is a massive undertaking; it can take years to complete an escort-class vessel and centuries to build a capital ship. Such a vast effort requires countless numbers of workers and huge amounts of refined materials. A great work like this might not be completed for generations. The eventual departure of its ever-present star from a world’s night sky might be a time of celebration or mourning depending on the demeanour of the people. From the Imperial Commander’s point of view, such effort is well rewarded. A single capital ship or several squadrons of escort ships can satisfy a huge part of a developed world’s tithe burden to Imperial authority. Tithing ships finds particular favour with the Adeptus Terra as it leaves the Administratum only the minimal burden of supplying Navy crews to man the ships and take them anywhere they are needed. By comparison, tithes of manufactured goods, Imperial Guard regiments or, worse still, raw materials only add to the logistical burdens of the Imperium and can sometimes find short shrift with Sector-prefects. In contrast, the construction of commercial void-ships is heavily regulated by Imperial authority and can only proceed with the appropriate charters already in place. A ship is rarely built to be sold
-
-46
 
 outright; the investment it represents is one that can only be recouped by long service trading between the stars.
 
@@ -1325,8 +1235,6 @@ becomes dimensionally unstable. A few days, weeks or hours after emerging into r
 
 Battlefleet Calixis possesses ships accumulated from the fleets of the Angevin Crusade, Segmentum fleet reserves, and vessels tithed since the sector was established. At one time it had been over a hundred years since a ship was assigned to the sector from the Segmentum reserve due to its relatively “quiet” status from a Navy perspective. However, with the increasing exploitation of the Koronus Expanse the fleet has been steadily built up over recent decades. Some grand old ships have been reunited for the first time since the Age of Saint Drusus, while other unknowns have arrived from the more populous sectors coreward. Every ship in the battlefleet is unique in many ways, the product of long labour by artisans and craftsmen under the watchful eye of the Mechanicus. Often vessels of the same class or type have individual flourishes in their construction that set them apart from their sister ships. Even so, Imperial ship design has been handed down by tradition for thousands of years so they can all be said to follow some fundamental strictures.
 
-47
-
 <!-- page 49 -->
 
 The first Component of a ship to be built is its spine or keel. It’s a massive spar of adamantium that the majority of the ships decks are constructed on top of (in the case of a keel) or suspended from (in the case of a spine). Keel-built ships tend to have a flatter aspect to their design with fewer, wider decks while spine-built ships tend to carry more narrow decks stacked vertically and look high-sided. Out of necessity the rearmost part of the ship is given over to its thruster arrays. Engine rooms come next, although some warship designs bury them deeper under armour amidships and route power outward from there. Traditionally the command decks are placed above all others and towards the stern of the vessel and surmounted by the navigation spires. On a warship the majority of the remaining decks are given over to weapon batteries, attack craft launch bays, torpedo tubes, and thick armour plates. Imperial warship designs have favoured an extremely heavily armoured prow since the 37th millennium, but there are plentiful exceptions still to be found, most notably Jovian vessels and ones predating M36. Debate still rages between fleet theoreticians about the merits of prow armour and weaponry, but it has been noted that having thicker prow armour tends to make Imperial captains point their ships at the enemy. That, according to many Lord High Admirals, is precisely what they are supposed to do. Ships ply the void for millennia and they may be refitted many times over their long lives. A void ship’s cavernous decks might carry ranks of glittering macro weaponry for ten generations and then be converted to host pious pilgrims for a dozen more. Each alteration and embellishment builds the character of the ship, forever adding to the mystique that makes it so loved and feared by its teeming occupants. Different deck configurations can be described in some detail, however, as they are slaves to the functions performed there.
@@ -1334,8 +1242,6 @@ The first Component of a ship to be built is its spine or keel. It’s a massive
 #### GuN decks
 
 Engines and reactors of a warship occupy a third of its mass; gun decks usually constitute three quarters of what remains. Even individual macroweapons are giant, housesized affairs covered with gantries, cranes, power lines and pipes with a crew hundreds strong. Lance turrets are even bigger—the size of a city block with a crew numbering in the thousands. Macroweapons of all kinds are hugely labour-intensive to run as few automated systems can be relied upon in battle. Laser, melta and plasma weapons are typically fed from generator stacks inside the gunrooms and multi-tonne reaction cells hoisted up from a magazine below. The random power surges on these decks mean crewmembers often must wear protective suits to avoid getting burned. Much of the crews’ time is occupied reconnecting or replacing components or wrestling sparking power lines back into place with insulated gaff-hooks. Projectile-firing macrocannons require much larger crews to handle and load their enormous shells into the waiting breaches. Macrocannon crews also have to contend with sitting on top of a magazine full of enough munitions to level a city. Many captains still prefer the reliability of macrocannons despite the medieval toil they inflict on the crew.
-
-48
 
 Even after suffering punishing damage, macrocannons can still load and fire long after energy weapons fall silent. Macrocannons tend to be mounted in individual gunrooms to contain the damage if their magazine explodes. Energy weapons are normally mounted in multiples on gun decks for greater accessibility. Either environment is a hot, sweaty and dangerous one for the crew. Crew quarters are usually sparse cells built into the walls or floor of the gun deck and access to other areas of the ship is strictly limited. Press-ganged shipmen are most likely to be put to work on a gun battery at first. Simple hard labour and little required experience are needed to haul and push multi-tonne ammunition into place. Each gun is run by a gun captain and each gun deck by at least one petty officer. An ensign or lieutenant has nominal charge of the gun deck but are seldom be seen off the command decks and heard only as a disembodied voice over the vox casters. The character of the crew and the deck depends on their gun-captain and petty officer. These can be well-respected crew mates that have worked their way up and know how to strike a balance between keeping officers and men happy, or they can be terrifying despots determined to keep discipline at all costs.
 
@@ -1361,8 +1267,6 @@ Although technically part of the engine rooms and commonly positioned close to t
 
 The Navigation spires protrude up as the highest points on the ship. On a capital ship they are fanciful towers of armaplas and steelglass that house the principal Navigator and his kin in opulent finery that would shame a planetary governor. Even on humbler vessels the Navigator’s quarters are the finest available, including at the very least an exceptionally baroque couch in the observation blister. The view from the spires is often breathtaking. Only here is it possible to appreciate the majestic sweep of the ship with its myriad lights glowing brightly against starry fastness beyond. Some Navigators choose to seclude themselves in their spires for the duration of every voyage, even when the ship is not in the warp. This is a policy that finds approval with Navy officers worried about their precious resource getting into trouble. Other Navigators take a perverse pleasure in wandering around the ship whenever they can. They have “adventures,” invite random dinner guests to the Navigation spire, and generally delight in inflicting acute apoplexy on their bodyguards. Regardless of their demeanour, Navigators are treated with almost suffocating levels of deference onboard Navy ships and are subject to censure only by the master of the ship in person. As each cares for the ship in their own way, the captain and the Navigator often forge a strong enough bond that individual idiosyncrasies are apt to be viewed with
 
-49
-
 <!-- page 51 -->
 
 indulgence. The rest of the crew tend to look up to Navigators with superstitious awe and do virtually anything to avoid approaching the haunted spires at the top of their world.
@@ -1374,8 +1278,6 @@ If the engines are the beating heart of a ship, the command decks are its brain.
 #### commuNicATioNs ArrAy
 
 The communications array adjoins the command decks, most commonly via a gallery attached to the bridge proper. Here the scions of the Adeptus Astra Telelpathica eat, work and sleep with virtually no contact with the rest of the ship. They gather in stepped praesidiums to listen for the distant astral songs of their brethren. On occasion they come together to form astropathic choirs to relay such messages as are sent to them by the master of the ship. Servo skulls drift everywhere through the communications array committing every spoken word to trailing vellum scrolls. These are cross-
-
-50
 
 referenced and catalogued lest a single whispered syllable be lost. The high arched cloisters and narrow cells of the array are a calm, sterile and eerily-silent place in comparison to the rest of the ship.
 
@@ -1409,8 +1311,6 @@ interdiction. Instead, automated markers are placed to alert nearby patrols to t
 
 Most Navy captains detest convoy duties. Wallowing along, nurse-maiding a clutch of Chartist vessels does not fit with the glorious traditions of the fleet. Fortunately some gifted
 
-51
-
 <!-- page 53 -->
 
 officers in Battlefleet Calixis see the true value of protecting the lifeblood of the Imperium. Commodore Wake, for example, runs convoys through the Golgenna Reach with the regularity of magrail timetables and only a foolhardy raider gets in his way. Thanks to Commodore Wake’s virtually single-handed efforts, the rich trade triangle between Sepheris Secundus, Iocanthos and Scintilla is the safest in the sector. A typical convoy might comprise as few as a half-dozen merchant ships to twenty or more commanded by an elected senior Chartist-captain. The number of Navy ships allocated to protect them depends on the cargo and the circumstances. If no major enemy warships are known to be prowling the area there may be a single destroyer or frigate for five or six merchantmen—still enough to give many pirates pause. In times of war, escorts need to be stepped up but shortages often lead to larger convoys with the same proportion of escorts instead. Capital ships are spared for convoy duty only for the most vital cargos or breaking through blockades to beleaguered worlds. Capital ships are more commonly deployed to patrol areas where they can reach several convoys quickly if help is needed.
@@ -1422,8 +1322,6 @@ When patrolling or intelligence shows a growing threat, Fleet Doctrine is to agg
 #### fleeT AcTioNs
 
 A fleet action is a major clash generally accepted as needing to be between capital warships to be worthy of the name. Weeks can be spent in the slow, deadly dance of two fleets closing in on each other. The nature of starships means that combat can always be declined, so the enemy must be artfully pinned in place to a world they cannot leave undefended or persuaded to engage by a feigned flaw or weakness before a fleet action can commence. Such skill is the rightful province of the admirals of the fleet and few others would wish to shoulder the burden of commanding so many ships. It is said that only a Lord Admiral can lose an entire sector in an afternoon. Just one mistake can condemn irreplaceable ships and men to fiery carnage and leave untold billions open to merciless attack.
-
-52
 
 In truth, few opponents can muster forces strong enough to challenge the Imperial Navy in a fleet action. Battlefleet Calixis has fought only a handful of fleet actions in the sector over the centuries since the Angevin Crusade. The Koronus Expanse holds the promise of glory for many captains, on the other hand, with rumours of great xenos fleets there to be hunted down and eradicated.
 
@@ -1447,8 +1345,6 @@ The end of warship can come in many ways. It can come quickly; a lucky weapon st
 
 boarding attempts. On occasion, the crews of boarded ships have swarmed across and taken the vessel of their attacker. Such desperate courage is usually fuelled by a need to escape their own dying craft before it expires completely. For most ships, their death is a lingering affair spent adrift with holed compartments slowly leaking air into the void. Sometimes a truly heroic crew can bring a ship back from the brink before hard vacuum takes their lives by jury-rigging repairs or signalling for help. Distress calls can be a two-edged sword, however; there are plenty of scavengers lurking in the depths that happily take over a wreck and enslave or murder any crew they find. These deaths are ones to be found in combat, more or less honourable for a warship for all their violence. However, relatively few ships meet their end in combat. More common by far are losses due to accidents, starvation and disease. These last two fates, in particular, are ancient spectres that await any vessel that becomes trapped for too long by the tides of the warp. Disease can be a terrible peril for a ship weeks or months away from civilisation. Backwater worlds can carry diseases or viruses a ship’s crew has no immunity to. If the ship’s chirurgeon cannot halt the spread of an epidemic the crew wastes away until not enough are left to keep the vessel functioning. Even if a friendly port can be reached in time it may try to turn away plague-ridden ships for fear of contamination. Starvation is a terror that can turn men into redfanged beasts all too quickly. Nightmarish tales of cannibalism and horror awaiting wouldbe rescuers aboard drifting hulks are uncomfortably common in shipman’s
 
-53
-
 <!-- page 55 -->
 
 taverns. Ration shortages test the discipline of a crew like nothing else, and it takes a powerful and charismatic captain indeed to prevent a breakdown into complete anarchy. On vessels with such a vast array of interlinked systems, the failure of any one of which can imperil the crew, accidents can easily have fatal consequences. An overlooked coupling, a botched maintenance rite, unseen wear or corrosion—these are simple mistakes that can trigger a cascade of events that doom the ship. Ironically, however, ships are frequently at more risk from accidents when in port than out in the void. Dangerous tasks like loading magazines and torpedo stores or substantial maintenance to plasma drives, are exacting processes at the best of times and a hurried or slipshod crew can kill the ship with the very weapons meant to defend it. Other “accidents” may be outright sabotage. The enemies of Mankind go to great lengths to cripple or destroy Imperial ships when they are at their most vulnerable. The collateral damage to port facilities and other ships from a plasma overload or magazine explosion can also be devastating. Because of this most captains prefer to keep their ship’s time in port short and well guarded. For every ship whose doom is known a dozen more can only be listed as “lost.” Uncounted ships set out on journeys and simply never arrive because they are swept to oblivion by the tides of the Empyrean.
@@ -1456,8 +1352,6 @@ taverns. Ration shortages test the discipline of a crew like nothing else, and i
 #### escApe
 
 Avoiding death when the ship goes down is as much a matter of luck as anything else. Imperial Navy ships are universally equipped with saviour pods and aether rafts, and every crew member has at least a basic void-suit on hand. All such precautions can serve only to shift imminent death from being a certainty to a distinct possibility for the crew. Whatever violence has been done to the ship also shatters pods, smashes rafts and rends suits with equal abandon. Even getting to them may be impossible with the ways blocked by fire or tonnes of twisted metal. Those lucky few that can desperately scramble to an intact method of escape can only pray the ship doesn’t explode before they get clear. For the truly desperate, a teleportarium may offer a quick route out, but the risks of using such a device with the power failing and systems shorting out on a dying vessel would be phenomenal (only the kind of thing that Explorers burning Fate points could pull off ). Once away from the dying ship, hiding among the debris of battle is comparatively easy if that is what’s desired. Only a well-executed search will have a chance of finding all the survivors of a ship in the aftermath of a battle even if they want to be found. The search can become easier over time as the debris disperses and background radiation drops, but the search volume also expands immeasurably. Most emergency craft have basic facilities for piloting to a nearby planet or moon to await rescue. The odds of anywhere habitable being in range will depend on the system, but castaways have been found that travelled for months in their tiny craft and then spent years at their destination before being discovered.
-
-54
 
 ## Battlefleet Calixis
 
@@ -1491,8 +1385,6 @@ Two heavily protected watch installations were lost within a year in the same re
 
 Beginning in 556.M40, xenos corsairs plagued the Periphery sub-sector with a series of devastating raids. Imperial lexographers knew them only as the Cabal of the White Sorrow, a piratical alliance of Eldar renegades led by a shadowy figure known only as the Butcher Archon. The White Sorrow struck seemingly at will and over nearly two decades they enslaved an estimated two million colonists from the struggling frontier worlds of the Periphery. Despite strenuous efforts, the capital ships of Battlefleet Calixis were unable to bring the Eldar corsairs to battle and suffered a string of stinging defeats in escort clashes in the Sleef, Ganf Magna and Kulth systems. In 570.M40 a cruiser squadron formed near Sinophia for a special mission. It consisted of the light cruisers Intemperate and Intractable along with the Chalice-class battlecruiser Triumph of Saint Drusus. The squadron joined a small fleet of Explorator vessels and Rogue Trader forces under the overall command of Rogue Trader and Imperial agent Kobras Aquairre. Through some unspecified means (many suspected xenos involvement) Aquairre was able to lead his task force into a direct confrontation with the White Sorrow’s fleet at an unnamed star deep in wilderness space. Here beneath the blood-red light of a dying star the old bones of planets formed grinding shoals of rocky debris throughout the system. Jewel-like in the chaos hung a gleaming web-way portal surrounded by sleek Eldar vessels. For once, the xenos corsairs were caught flat-footed and Aquairre’s flagship, the Son of Seth, struck the portal at extreme range with an unknown type of lance weapon. The resulting distortion effect barred the portal temporarily; xenos vessels trying to flee through the portal were seen being hurled back with great force. The White Sorrows suffered a crushing defeat at the hands of Aquairre’s composite Imperial force. Trapped against the rocky shoals and with an unstable warp distortion in their midst, there was little they could do but die to the superior firepower of the capital ships surrounding them. A score of raider-sized vessels attempted escape through the dense asteroid fields, but of these only a handful survived. Aquairre rammed the corsair’s flagship, Altar of Torment, with his own vessel, slaying the Butcher Archon personally in hand to hand combat. The strength of the White Sorrows was utterly broken in the battle and it was subsequently marked as a Victorix Magna in the honours of the ships involved. In the aftermath of the fall of the White Sorrows, Battlefleet Calixis was not to see another major capital ship engagement for almost two hundred years. Pirate and xenos ships fled
 
-55
-
 <!-- page 57 -->
 
 at even the rumour of Navy vessels approaching the area. Several capital ships were withdrawn to reserve status as unsuitable for the patrolling and escort duties that became the norm. However, this outwardly mundane and sensible action laid the seeds of a great conflagration.
@@ -1504,8 +1396,6 @@ Sedition among the Hive worlds of the Gelmiro Cluster erupted into full-blown re
 ## 211-226.M41 The MeriTech Wars
 
 The so-called Meritech Clans, a coalition of voider families driven out of the neighbouring Ixaniad sector some three millennia previously, seceded from Imperial rule in 211. M41. The Merates Cluster had long been a home to renegades and outlaws but the anarchy unleashed by the clans’ extensive raids surprised and then terrified Sector Administratum officials. At their height, Meratech clan raids severely threatened sector stability and came close to provoking internecine warfare with Ixaniad Sector. By good fortune, the rise in power of Sector Governor Myram Harvala spelled the doom of the Meratech clans. Harvala
-
-56
 
 recognized all too well the threat to his new domain and was quick to encourage a vigourous response from the Imperial Navy. Battlefleet Calixis enjoyed a brief but rapid expansion under the governor’s patronage, particularly among its escort squadrons which added scores of vessels to their number. Over the next decade and a half, Battlefleet Calixis methodically hunted down and crushed the Meratech clans in space before pounding their worlds into lifeless rubble. Observers note the escort squadrons of Battlefleet Calixis gained a great deal of confidence and expertise in the Meratech Wars, giving them a fighting reputation that carries through to the current day.
 
@@ -1541,8 +1431,6 @@ This ageing pair of Exorcist-class grand cruisers are variants of the old Vengea
 
 The Chalice-class battlecruiser is a design thought unique to the Calixis sector, along with all other vessels produced in the Lathes Forge worlds. Famed ship-wright Hosiana Joz is said to have been gifted a vision of the Chalice class sent by the Omnissiah. He was inspired to set about crafting a warship that could survive the turbulent tides in the Immaterium so often found close to the rim. Some whisper that the resultant ships possess some of the interior structures and conduit relays of an old Hades-class heavy cruiser. Despite such mutterings the handful of Chalice-class built are acknowledged as fine ships, even if it’s said they possess a bit of a glass jaw. The Triumph of Saint Drusus won fame routing the Emperor’s foes in many engagements, often operating independently to take full advantage of its superior grace and speed. However, an ill star does seem to hang over the history of the class. A disproportionate number have been lost over the centuries in enemy action (or unknown circumstances), while others have fallen and gone over to the Ruinous Powers. Currently, Lord-Captain Laomyr and the Triumph are on detached duty, investigating “disturbances at Sheol VII.”
 
-57
-
 <!-- page 59 -->
 
 ## Battlefleet Koronus
@@ -1552,8 +1440,6 @@ The Chalice-class battlecruiser is a design thought unique to the Calixis sector
 –Admiral Nathaniel Horne, during the pursuit and subsequent capture of the raider Vicious A
 
 t the docks of Port Wander, through the Koronus Passage, and into the Expanse beyond, the greyhulled and crimson-prowed ships of Battlefleet Koronus defend Imperial interests and provide a bulwark for the Calixis Sector against the horrors that lurk in the depths of the Halo Stars. Officially known as Passage Watch 27 Est, this fleet detachment is nominally under Sector Command, but given a great deal of leeway in pursuing its directives— defend Port Wander and other Imperial outposts and void stations along the Halo Margins, patrol the Koronus Passage, and launch expeditions into the Expanse to eliminate potential threats to the Calixis Sector. These actions gave rise to the detachment’s unofficial name amongst Navy personnel and civilians alike— Battlefleet Koronus.
-
-58
 
 ## a hisTory oF passage WaTch 27 esT
 
@@ -1569,13 +1455,9 @@ should be returned to Navy control. For decades prior to the Ork attack, promine
 
 Today, Battlefleet Koronus operates largely independently of the sector’s overview. It is one of the few fleet detachments not to lose forces to the ongoing demands of the “Margin Crusade,” and has even seen a slight growth in strength as exploration and interest in the Koronus Expanse grows. Defending the sector against the predications of the Expanse is one duty that cannot be allowed to lapse, and since one of Battlefleet Koronus’s tasks is to protect Zone 15 (and the warp gate to the Jericho Reach), its ships are so far immune to requisition. Battlefleet Koronus stages from several locations, including Port Wander in the Rubycon II system (more information on Port Wander can be found in InTo The SToRm and the Rogue TRadeR core rulebook), Copernicus Depot at the edge of the Drusus Marches, and Fleet Base Metis in Zone 15. However, with the exception of Fleet Base Metis, few warships may be found at these locations at any one time. The majority of Battlefleet Koronus is on constant patrol, the better to project its power. Battlefleet Koronus consists of a dozen cruisers and several battlecruisers, supported by a number of light cruisers and several squadrons of frigates and destroyers. Due to the nature of its duties and the vast area the detachment must cover, Battlefleet Koronus includes several carrier vessels, and serving aboard these garners a great deal of prestige amongst the detachment. Some of the notable ships are listed below. Gryphon: This venerable Mars-class battlecruiser has served with Battlefleet Koronus since its inception, often as the detachment’s flagship. Many foes have fallen to its powerful and fearsomely accurate Nova Cannon, until the ship is known—and feared by the Imperium’s enemies—throughout the regions of the Expanse near the Maw. Almost as renowned are the Gryphon’s attack craft squadrons, especially the Fury interceptors of Tempest wing and the Starhawk bombers of Absolution wing. Currently, the Gryphon is under the personal command of Admiral Horne, and consequently patrols between the detachment’s staging points. Stormwind: This powerful Overlord class battlecruiser is better suited for full warfare than long-range patrols, and some wonder how it ended up assigned to the Passage Watch at all. In truth, Battlefleet Calixis was loath to lose this vessel to the demands of the “Margin Crusade” and the ongoing war in the Jericho
 
-59
-
 <!-- page 61 -->
 
 Reach, and transferred it to the Passage Watch instead. The Crusade’s masters could hardly protest without raising unwanted attention amongst those who do not know the true nature of the Margin Crusade. Now, the Stormwind spends much of its time commanding the blockade forces around Zone 15, but provides a powerful reserve should the Passage Watch or Battlefleet Calixis find itself in a full-blown war. Sirius: A stalwart Lunar class cruiser with an impressive record of service, the Sirius fought with distinction in the Battle of Gethsemane during the Gothic War of 143-151.M41, helping to throw back Abaddon’s attempted conquest of the Gothic Sector. It was subsequently transferred to Battlefleet Calixis, then to Passage Watch 27 Est. The Sirius’s veterans constantly train new recruits, so that the ship’s crew has earned a reputation as being particularly competent. The Sirius often patrols the Maw entrance in the company of the Gethsemane. Gethsemane: Something of a rarity in a Battlefleet, this Gothic class cruiser is newly constructed, built within the last century at the Drystan Construction Yards. It’s crew is still considered “green,” hence its pairing with the veteran Sirius. It’s rumoured that Fleet Command finds it amusing to partner the ship with a vessel that fought in the battle the Gethsemane is named for. Hand of Redemption: Under the command of Captain Keel, this Lunar class cruiser spent several years on “extended patrol” in Winterscale’s Realm. Upon his return, his familiarity with the Koronus Expanse meant Battlefleet Command felt it was worth transferring him to the Passage Watch. Drake: A Tyrant class cruiser, the Drake recently returned to service after being trapped in the immaterium for five years by the violent warp storms bordering the Maw. That the ship survived either makes it lucky or suspect, depending on whom one asks. Warspite: Like most Dictator class cruisers, the Warspite began life as a Lunar, and was converted into a carrier vessel to better serve the needs of Battlefleet Koronus. Its duties alternate between convey patrols around Port Wander, and showing the flag at outposts beyond the Maw. Swiftsure: Battlefleet Koronus finds light cruisers exceedingly useful in anti-piracy patrols, and the Swiftsure is one of several Dauntless class vessels in the Passage Watch’s ranks. Under a succession of aggressive (and slightly brutal) captains, it has become the bane of Cold Trade smugglers who run the Maw. Hawk: Voss pattern vessels are rare this far from the world of Armageddon, and this Defiance class light cruiser/ carrier is the only one of its kind in Battlefleet Calixis. Light cruisers outfitted as carrier vessels are thought of as an unworkable hybrid vessel by many Navy officers, and Hawk was transferred to the Passage Watch mostly because Sector Command was unsure what to do with her. Under the command of Commander Victoria Horne, however, Hawk consistently patrols deep into the Expanse, and has proven a valuable source of intelligence to the Battlefleet. Triumph and Wrath of Saint Drusus Squadrons: Squadrons of Sword class frigates and Cobra class destroyers, respectively, both are cornerstones of Battlefleet Koronus’s attempts to interdict smuggling and piracy. The destroyers in Wrath of Saint Drusus are noted for destroying the wolfpack reaver warship Blooded Skull in a three day running battle.
-
-60
 
 #### AdmirAl NAThANiel horNe
 
@@ -1603,8 +1485,6 @@ Originally the Fifth Station of Passage through the Maw, within the last century
 
 System Designate 028-3B8-4D is a barren collection of rocks orbiting a guttering red dwarf. Besides several rings of asteroids
 
-61
-
 <!-- page 63 -->
 
 (the innermost being semi-molten), the only worlds in the system are several marginal telluric rocks with thin, dusty atmospheres of inert gas. In fact, its only appealing feature besides the warp gate is it’s near the centre of a relatively large region of space where warp storms do not intrude. Fleet Base Metis does not orbit any of these worlds, instead following an orbit amongst the outmost asteroid ring. Imperial strategists cunningly calculated the placement of the station so the approaches are limited by the surrounding field, and several seemingly accessible approaches are covered by minefields and macrobattery emplacements built into the larger rocks. The shifting orbital paths of the asteroids, coupled with the formidable perimeter defences and Battlefleet warships on station, make simply approaching the Fleet Base an onerous task. Even if a foe could reach Metis, they may well find themselves outclassed by the firepower the station can bring to bear. The base itself is an extremely powerful bastion—a Ramilies-class star fort. Originally designed by Artisan Magos Lian Ramilies from STC components, the Ramilies is as heavily armed as a squadron of warships and can remain self-sufficient for decades if not indefinitely More importantly, a Ramilies can erect a warpbubble over the entire structure, enabling it to enter the warp and be towed by fleets of tugs to different star systems. Originally commissioned for the Crusade into the Jericho Reach, Fleet Base Metis was towed to System 028-3B8-4D in preparation for transport through the warp gate. However, lastminute studies of the gate and its properties by the senior magos of the Adeptus Mechanicus determined it would not survive the journey. Transit through the gate is extremely turbulent, too much so for an unwieldy convoy of tugs and supply ships towing an unwieldy star fort. Unfortunately, just passing through the Maw had proven extremely dangerous for the procession, and the risk of taking Metis back into the Calixis Sector was deemed too great. After the strategists who suggested using Metis in the Crusade had been punished for incompetence, the massive star fort was left in System Designate 028-3B8-4D, where it was reassigned to Passage Watch 27 Est almost by default. Since its accidental arrival, Metis has proved incredibly useful to the Crusade and Battlefleet Koronus. Not only is it a vital resupply and staging point for Horne’s fleet, it also serves as a transit point for a large portion of the supplies still flowing through the warp gate to the Jericho Reach. Although some ships travel directly to the gate, many others off-load their cargos at Metis and depart, never knowing the ultimate destination of their supplies. In turn, other ships make a continuous run through the warp gate to the fortress worlds on the far side.
@@ -1612,8 +1492,6 @@ System Designate 028-3B8-4D is a barren collection of rocks orbiting a guttering
 #### persons of note
 
 Metis and its surrounding installations have a large crew of nearly half a million individuals, the vast majority Navy crewmen. Captain Jaghatai Haxtis: The perpetually overworked commander of Metis (and in fact, the individual responsible for all of Zone 15) Haxtis nonetheless regards it as no less than his sacred duty to keep the ships of the Battlefleet armed and supplied. If a Rogue Trader operates by commission from the Navy, he extends this viewpoint to their vessels as well. Haxtis is an elderly career Navy man, no longer mobile
-
-62
 
 without a complete bionic bracing frame. However, his mind is still sharp, and he’s a rare Navy officer who would rather run a station than command a warship. Commander Atraxia Clarion: Haxtis’ second-in-command, Clarion handles the day-to-day station operations and keeps a weather eye on the station’s personnel as well as those from other ships. She’s canny enough to know when to turn a blind eye to technically illicit but harmless activities, but comes down brutally hard on anything that may endanger the station. While slight in stature, few make the mistake of underestimating this woman twice. Clarion rose from the rank of Petty Officer to her current position–no mean feat– and is as tough as any dock labourer. Lieutenant-Commander Fellig Von Prim: A taciturn and withdrawn man, Von Prim only comes alive in the cockpit of a Fury. The Lieutenant-Commander commands Metis’s extensive fighter and bomber squadrons. As a leader he is unimpressive, doing his duty with little eagerness and less empathy for those under his command. However, his impressive kill-tally of over 100 enemy attack craft ensures that at least for now he retains his position.
 
@@ -1647,8 +1525,6 @@ Command Vessel: The Gryphon is designed as a fleet flagship, and as long as it i
 
 The Gryphon is a fleet flagship, and should be used as such. Although a powerful combatant in its own right, it becomes a truly dangerous foe when accompanied by other ships. The bonuses from Command Vessel mean it can turn a flotilla of individual vessels into a dangerous cohesive whole. As such, it should seldom be encountered alone, and should usually have an escort of at least two frigates in tow, and potentially be in command of a flotilla of several cruisers. GMs should be cautious about putting their Explorers up against the Gryphon. It is one of the most dangerous Imperial Navy warship in the Koronus Expanse, and should either be used as a challenge for high-level Explorers with an equivalent ship of their own, or as a foil Explorers must overcome using unorthodox and creative methods. In combat, the Gryphon attempts to remain at long range from its opponents, keeping its allied ships between itself and its targets. From that position, it batters its targets with long range Nova Cannon and lance fire, then finishes them with bomber attacks. Depending on the situation, it attempts to disengage if reduced to 10 Hull Integrity or less.
 
-63
-
 <!-- page 65 -->
 
 ## The sirius
@@ -1678,8 +1554,6 @@ Hull: Cruiser Class: Gothic-class Cruiser Dimensions: 5km long,0.8 km abeam at f
 #### essential components
 
 Jovian Pattern “Warcruiser” Drive, Good Craftsmanship Stelov 2 Warp Engine, Gellar Field, Good Craftsmanship Multiple Void Shield Array, Ship Master’s Bridge, M-1.r Life Sustainer, Pressed-Crew Quarters, M-100 Augur Array
-
-64
 
 <!-- page 66 -->
 
@@ -1715,8 +1589,6 @@ These modifiers apply to the Cobra Destroyers, taking Components into account: �
 
 The above profile can represent any Cobraclass destroyer found serving the Imperial Navy in the Calixis Sector or Koronus Expanse. The Cobra exemplifies the raider traits of hitting hard but being unable to take damage in return. The four torpedo tubes in its prow are its true offensive power—the macrocannons do very little on their own. Cobras from Battlefleet Koronus rarely operate alone, instead either escorting larger ships or operating in squadrons of other Cobras. They unleash massed salvoes of torpedoes, then dart away to reload their tubes before heading in again. If a Cobra runs out of torpedoes, it retires behind the main battle line, or disengages.
 
-65
-
 <!-- page 67 -->
 
 ## sWord FrigaTes oF TriuMph sQuadron
@@ -1742,8 +1614,6 @@ These modifiers apply to the Swords, taking Components into account: • Ship ma
 – Malfinoble children’s taunt T
 
 he Imperial Navy is an institution with millennia of dusty tradition behind it and regulations so lengthy that they fill moon-sized scriptoria and data-vaults to bursting. Attempts to modernise the fleet and update its protocols have always been doomed by the sheer size and inertia of an organisation spread across 100,000 light years of space and potentially centuries of
-
-66
 
 #### usiNG The sword
 
@@ -1775,8 +1645,6 @@ A lord-admiral, or sector commander, is responsible for all naval operations in 
 
 In the regions of space in and around the Calixis Sector, an Admiral with an illustrious career and a spotless record may eventually be sent to present themselves before the Battlefleet commander at the Segmentum fortress at Cypra Mundi—a journey that may take years. Should the lord high-admiral approve of the individual when he finally gets around to seeing them (often after several more years) he may send them on to Holy Terra for consideration to become a solar admiral, a process that can take the rest of their life. Solar admirals are often prospective sector commanders waiting for assignment to a sector. As such opportunities are rare
 
-67
-
 <!-- page 69 -->
 
 it’s far more common for solar admirals to be dispatched to war zones in command of a reinforcing fleet or kept busy on “special duties” with their own independent flotilla.
@@ -1792,8 +1660,6 @@ By long tradition a vice-admiral commands the leading division of the fleet, the
 #### reAr-AdmirAl
 
 In ancient times when an entire Battlefleet might be massed together, the thousands of ships present would be divided in to three commands, each under their own admiral. The rearadmiral was the youngest and least experienced and so would be given charge of the rearmost division as the one least likely to see combat. Over time this rank has evolved into a largely administrative post charged with co-ordinating repair facilities, refuelling ships, forming convoys and other rear echelon activities. Some time spent as a rear-admiral is seen as essential for an officer that aspires to the higher ranks so they can demonstrate a facility with logistics and high-level planning.
-
-68
 
 #### commodore
 
@@ -1845,8 +1711,6 @@ A sergeant-at-arms has charge of a squad of armsmen anywhere between six and twe
 
 The ships Bosuns are disciplinarians and taskmasters in a crew, assigned to oversee the common ratings and indentured workers,
 
-69
-
 <!-- page 71 -->
 
 determine their duties, and ensure they’re carried out. This often means they’re responsible for enforcing discipline on recalcitrant crewmembers, and are likely to handle that task personally. This makes them unpopular figures in the Navy hierarchy, and aboard many warships they find themselves naturally allied with a ship’s sergeants at arms, as their duties are similar.
@@ -1854,8 +1718,6 @@ determine their duties, and ensure they’re carried out. This often means they�
 ## raTings
 
 Ratings take care of the functions that need muscle instead of training—hauling shells and missiles, re-routing cables, clearing debris and conducting basic maintenance (i.e., scrubbing the decks). They are the basic voidsmen aboard a ship. Men in this class typically have a myriad of sub-classifications (ratings) that specify their role further, e.g. gun-layer third class, fuse-changer second class and so on. Ratings make up the bulk of the crew and will be the ones doing most of the fighting in boarding actions. Contrary to popular belief, many Navy ratings are volunteers—the pay is good and the conditions are better than those on many Imperial worlds. The Navy can make generous promises when it knows barely half the ratings will survive a cruise and collect their gelt at the end. If there aren’t enough volunteers to fulfil a captain’s requirements he always has the right to send press gangs to tithe more crew directly from any planet along his way. This can mean anything from emptying penal colonies to pressganging collections of citizens out of hab-blocks. In practice this is often achieved with the collusion of the planetary governor, but an Imperial Navy captain does not need permission to take crew from any world. The necessary practice of press-ganging remains a potential flashpoint for rebellion on many worlds and Navy ratings have an unsavoury reputation as little more than convicts because of it. As stated previously, there are multitudes of different types of ratings, but they can often be divided into two broad classifications, armsmen and voidsmen.
-
-70
 
 #### ArmsmAN
 
@@ -1911,8 +1773,6 @@ The officer of the watch draws up duty rosters, assigns watches and attends the 
 
 Just as the regiments of the Imperial Guard have commissars appointed to them to ensure their unwavering loyalty to the Emperor, the ships of the Imperial Navy are host to fleet commissars. A fleet commissar works closely with the
 
-71
-
 <!-- page 73 -->
 
 #### Those who serve
@@ -1929,8 +1789,6 @@ Imperial Warships are armoured by their faith as much as their adamantium hulls.
 
 Timekeeping is taken extremely seriously aboard Navy ships, as chronographica dementi is held to be an early sign of warp influence. The regulation naval watches adhered to in Battlefleet Calixis are based on the following Terran time periods. • 00:00 to 04:00: Middle Watch • 04:00 to 08:00: Morning Watch • 08:00 to 12:00: Forenoon Watch
 
-72
-
 • 12:00 to 16:00: Afternoon Watch • 16:00 to 18:00: First Dog Watch • 18:00 to 20:00: Last Dog Watch • 20:00 to 00:00: First Watch During the four-hour watches the time is signalled every half hour. Ships might use gongs, horns, sirens or angelic choirs to mark these events but many use the traditional sonorous bells. In the case of bells the times during the watch are signalled in the following order: • First half-hour: 1 bell • First hour: 2 bells • Third half-hour: 3 bells • Second hour: 4 bells • Fifth half-hour: 5 bells • Third hour: 6 bells • Seventh half-hour: 7 bells • Fourth hour: 8 bells To avoid confusion, bells are normally rung off in pairs with any single bell coming last. So the fifth half-hour would be rung bell-bell, bell-bell, bell. At the end of the First Dog Watch (18:00) four bells are struck rather than the usual eight that would signify a change in watch. For the Last Dog Watch the following schedule is used. • 18:30 1 bell • 19:00 2 bells • 19:30 3 bells • 20:00 8 bells By tradition, sixteen bells are rung to mark midnight on the Feast of the Emperor’s Ascension.
 
 #### NAvAl discipliNe
@@ -1940,8 +1798,6 @@ Naval discipline is brutal. The regulations cover a dizzying variety of infracti
 <!-- page 74 -->
 
 ### The orks • The eldAr • The sTryxis • The rAk’Gol • The krooT • chAos reAvers
-
-73
 
 <!-- page 75 -->
 
@@ -1954,8 +1810,6 @@ Naval discipline is brutal. The regulations cover a dizzying variety of infracti
 he enemies of man are many, and they are everywhere. From every front, the Imperium is assailed by heretics, traitors, mutants, aliens, and the ever-present threat of Chaos, and on every front, there are men and women fighting and dying to protect the Imperium from these threats. The Expanse is rife with enemies seeking to lay waste to the Imperium. The Orks muster their strength from their stronghold of “Undred-Undred Teef,” while the servants of the Ruinous Powers raid new-found colonies and transports for slaves and sacrifices. The inscrutable Eldar pursue their own agendas and their own targets, while the mysterious Stryxis trade with all who cross their caravans and the fearsome Rak’Gol slaughter everything in their path. Beyond even these threats are perils that lurk in the darkness between the stars, dangers about which mankind has no knowledge. Against these threats, known and unknown, the forces of the Imperium stand vigilant. This chapter examines the enemies of mankind. Each section contains special rules, lists of faction-specific Components, and a selection of starships, both generic and unique, which a group of Explorers may encounter during their travels and endeavours. Be wary—the enemies within this chapter are deadly and not to be underestimated. Many ships have died under their guns, or had their crews slaughtered by a xenos boarding party.
 
 ...I have no fea r of the xenos, Nathaniel. Their ships and their tactics can be o vercome by the cor rect application off orce in the right place and at the prope r time. It is mere ly a matter of lear ning the weaknesse s of a given foe. I care not for the conventional wis dom that claims th at the xenos are un knowable and beyon d human comprehens ion—any enemy can be studied in order to uncover its fla ws and vulnerabilities. On my own initiati ve, I’ve taken on archivists and ana lysts from the Divisio Tactica to accompany my patr ol. Hopefully any scra pes we get into in the Expanse will y ield some valuable information for yo ur quill-pushers o n Metis. ++Excerpt from a communiqué betw een Commander Vict oria Horne and Adm iral Nathaniel Horn e++
-
-74
 
 #### xeNos sTArship compoNeNTs
 
@@ -1993,8 +1847,6 @@ Ork warp travel is an uncertain and erratic process, and the warp drives that al
 
 In place of the flickering Geller fields of Imperial starships, Orks use a variety of adornments, totems, huge hull-plate “teef,” and glyphs to ward off the malign influence of the warp. Whether these actually scare off warp creatures (as Freebooterz have been known to
 
-75
-
 <!-- page 77 -->
 
 claim) or simply inspire such confidence in their crews that the ships are wreathed in a crackling shield of WAAAGH! energy while in the warp, is unknown. However, they seem to work.
@@ -2010,8 +1862,6 @@ The bridges of Ork vessels are dark, dank cavernous chambers, bedecked with trop
 #### life susTAiNers
 
 The exact nature of Ork life sustainers is unknown. Boarding parties and Mechanicus salvage teams have observed everything from clanking pneumatic air pumps to giant squigs of unknown breeds used as bellows. The only thing these devices have in common is none of them should work.
-
-76
 
 #### crew quArTers
 
@@ -2097,8 +1947,6 @@ randomly as guidance systems fail, detonating prematurely, or not detonating at 
 
 No two Ork ships are alike, even ones built by the same Meks. To represent some of the insane upgrades and “Orky Tech” that goes into making any Ork ship, each ship has a number of randomly generated upgrades. Table 3–1: Ork Ship Upgrades contains upgrades that might be found in every Ork ship, while Table 3–2: Ork Capital Ship Upgrades contains upgrades specific to Ork capital ships. Each Ork vessel entry states how many times a GM should roll on certain tables when using an Ork NPC vessel. Of course, these requirements are not absolute. If a GM prefers he may choose the upgrades instead of rolling randomly (although this is a particularly low and “un-Orky” way of doing things). In addition, however, if the GM needs to create a unique Ork vessel, possibly one that will be a recurring nemesis for the players, he can
 
-77
-
 <!-- page 79 -->
 
 Table 3–2: Ork Capital Ship Upgrades
@@ -2133,8 +1981,6 @@ roll randomly, then select some additional upgrades. For instance, what personal
 
 All Ork ships are subject to the following rules. Loadz uv Boyz: An Ork ship’s compliment of crew and warriors are all eager and deadly combatants, granting a +10 bonus on all Command Tests involving boarding actions and Hit and Run attacks. Additionally, any Ork vessel reduces Crew Population loses by 1 to a minimum of 1. Da Big Red Button: The only common feature to the bridges of Ork vessels is a giant red button, linked directly to the main drives of the ship. Orks gain a +10 bonus on all Pilot tests made to increase speed. Additionally, Ork ships move an additional +1d5 VU during any manoeuvre action during which the ship does not turn. These benefits do not apply to Roks, which lack the powerful engines of other Ork ships. Not Proppa: Orks are not inclined to subtlety. Orks suffer an additional –10 penalty on all tests made while on silent running. Unreliable Gunz: Some Ork Macrobatteries have a random Strength value, representing the uncertainty of any given gun firing. This should be rolled each time the Weapon Component fires, before rolling to hit. Torpedo Ammunition: Ork ships never run out of torpedoes, as Orks can build new ones out of “unnecessary” components. Orky Tek: Ork technology seldom functions correctly in the hands of non-Orks, tending to fail or fall apart rather than work. Ork ships may not be operated by a non-Ork crew. Components from this vessel will not function if used in non-Ork ships. Da Klanz: All Orks belong to one of the great klans that
 
-78
-
 define Ork “kultur,” a social group that influences the way the Ork acts and thinks. In some cases, a ship’s crew may consist entirely of Orks from a single Klan. When using Ork ships, GMs may choose to give it one of the following Klan bonuses: • Goffs: These Orks are the largest and strongest of the klans, and are notoriously disdainful of anything they consider to be un-Orky. Goff starship crews prefer ramming and boarding tactics, and gain a +10 bonus on all Pilot Tests to Ram and all Command Tests made in Boarding Actions, in addition to any other bonuses. • Evil Sunz: Obsessed with speed, the Evil Sunz operate faster ships than other Orks. Evil Sunz ships gain +1 Speed. • Bad Moons: Wealthy and ostentatious, Bad Moons show off their flash “dakka” with every opportunity. Due to the quality of their guns, Bad Moons starships roll twice and select the highest die when rolling to determine the Strength of their macrobatteries. • Deathskulls: Notorious for their avarice and larcenous inclinations, the Deathskulls steal everything not nailed down, and are known for using technology looted from other species. One weapon Component aboard a Deathskulls ship may be Imperial in origin, selected from those normally available to an Explorer’s vessel. • Blood Axes: Distrusted by other Orks for their un-Orky behaviour, Blood Axes are known for their inclinations towards sneaky tactics. Blood Axe starships ignore the normal penalty when testing for Silent Running. • Snakebites: Hidebound and traditionalist, Snakebites distrust technology and prefer to travel the stars clinging aboard Roks. Snakebite “crews” are often accompanied by great herds of squigs which they unleash during boarding actions, causing an additional 1d5 damage to Crew Population and Morale. Only a Rok can have a Snakebite crew.
 
 <!-- page 80 -->
@@ -2159,8 +2005,6 @@ The following modifiers may be further altered by specific upgrades. • +10 bon
 
 Ork Kroozers are large, unsubtle, and exceptionally dangerous, as they have loads of Hull Integrity, tough armour, and bristle with multiple macrobatteries. If an average Rogue Trader ship goes toe to toe with an Ork vessel, it will likely come off poorly. However, a Rogue Trader can exploit a Kroozer’s weaknesses. Specifically, weak rear armour, a single void shield, and low manoeuvrability mean the ship is vulnerable to lances and attacks from the rear. However, GMs should keep in mind that the more Ork ships there are, the less these weaknesses come into play, as multiple Ork ships can cover each other’s blind spots. Terror Ships also break this rule because they have fighta-bommerz that can strike at any ship in range. Generally, Ork ships drive straight at an enemy, attempting to close and pound it with their big guns—or preferably, ram and board. The following are two common Ork “designs” for the Kill Kroozer and Terror Ship: Kill Kroozer: Prow Kannonz and ‘Eavy Gunz. Gunz Battery and ‘Eavy Gunz port and starboard. Terror Ship: Prow Kannonz and ‘Eavy Gunz. Gunz Battery and Launch Bays port and starboard.
 
-79
-
 <!-- page 81 -->
 
 ## aTTacK ship
@@ -2178,8 +2022,6 @@ Dorsal Looted Macrocannons: (Macrobattery; Strength 3; Damage 1d10+1; Crit Ratin
 #### Modifier summary
 
 The following modifiers apply to Ork Attack Ships. These may be further altered by the specific Components. • +10 bonus on all Command Tests involving boarding actions and Hit and Run attacks. • When losing Crew Population, lose one less than normal. • +10 bonus on all Pilot tests to increase speed • +1d5 speed during any manoeuvre action when the ship does not turn • –10 penalty on all tests made while on Silent Running
-
-80
 
 #### usiNG ork ATTAck ships
 
@@ -2215,8 +2057,6 @@ The following modifiers apply to Ork ram ships. These may be further altered by 
 
 Amongst the methods Orks use to travel around the galaxy few are as feared and treated with nighmythical status as the space hulk. Each comprised of potentially dozens of derelict starship hulls, solid rock and random debris, twisted together by the unnatural forces of the Immaterium, space hulks occasionally emerge from the warp near star systems. Genestealers, Orks or other creatures often board space hulks as a means of migrating between star systems, leaving the space hulk whenever it emerges from the warp at the other end of its random voyage. Orks in particular make considerable use of space hulks, and sometimes gain control over their movements, with massive space hulks forming the core of Ork invasion fleets. Within the Koronus Expanse, there are a few famous space hulks. The Fist of Gork, which brought Morgaash Kulgraz to the Expanse, is perhaps the best known space hulk in Imperial memory. However, given the unusual preponderance of Ork Freebooters within the Expanse, and the vast number of Ork-constructed starships, the need for space hulks is considerably lower. In game terms, a space hulk would be a massive craft, with hundreds, even thousands of points of Hull Integrity, dozens of weapon Components and a virtual immunity to critical hits due to not being a true starship. Further, many space hulks contain ancient technology, relics of a former age, or other secrets of great value.
 
-81
-
 <!-- page 83 -->
 
 ## roK
@@ -2238,8 +2078,6 @@ Repurposed Asteroid: Roks are not ships, but rather floating lumps of rock fille
 #### Modifier summary
 
 The following modifiers apply to Ork Roks. These may be further altered by the specific Components. • +10 bonus on all Command Tests involving boarding actions and Hit and Run attacks. • When losing Crew Population, lose one less than normal. • –10 penalty on all tests made while on silent running • Cannot increase or decrease its speed • Deals 1d10 damage when ramming • Critical Hits become 1d5 Hull Integrity Damage on a 1d10 roll of 6+
-
-82
 
 #### usiNG roks
 
@@ -2271,8 +2109,6 @@ All modifiers that apply to Ork Kroozers apply to the Hammer class Battlekroozer
 
 An Ork kroozer known to have plagued shipping across Winterscale’s Realm for a little over a decade, the ship identified as Dethburna has resulted in the destruction of dozens of human and Eldar vessels. The vessel is now apparently embroiled in an escalating conflict with the Rak’gol as their invasion routes cross into territory that Dethburna’s unknown kaptin seems to have claimed as his own. The identity of the Dethburna’s kaptin is a persistent mystery to the Imperial Navy and the Inquisition. The Ork has, against the normal Ork inclination towards egotism and self-aggrandisement, refrained from announcing himself over vox channels or otherwise revealing any sign of his specific nature. Dethburna is seldom encountered without an escort of attack ships, normally five or six of them. Against the majority of transports and patrols, a half-dozen Ork raiders is a deadly threat. It takes a concerted effort to shift Dethburna and its “minions” after it has found a new hunting ground, normally involving the Imperial Navy either despatching a task force or hiring a Rogue Trader to drive away the Orks. Deathburna is a Hammer-class battlekroozer. To use the Deathburna use the above profile, but instead of rolling for Ork Upgrades, give it the Kustom Enjinz, Dakka Control, and Traktor Field upgrades. The Deathburna is run by the Blood Axe Klan and has a Blood Axe crew. In addition, the ship is usually accompanied by two Savage gunships for close support, and three to four Ravagers. A favoured tactic of Deathburna’s Kaptin is to have the Ravagers wildly shoot their torpedoes at a foe from the side, hopefully forcing them to turn towards the Deathburna.
 
-83
-
 <!-- page 85 -->
 
 ## The Eldar
@@ -2286,8 +2122,6 @@ ossibly the oldest space-faring race in the galaxy, the Eldar were travelling am
 #### wrAiThboNe wArships
 
 Eldar starships, when compared to the massive cruisers of the Imperium, seem almost fragile. Their ships lack the thick plating, heavy prows, and bristling towers of Imperial Navy vessels, instead sporting long masts which support the vessel’s sail-like solar collectors. Their ships also have a sleeker shape, generally possessing rounded, almost oval hulls, and an “organic” look
-
-84
 
 (although nowhere near the quasi-insectoid appearance of Tyranid vessels). Naval officers sighting Eldar voidships for the first time often dismiss them as easy prey for Imperial macrobatteries and lances. Nothing, however, could be further from the truth. The Eldar are perhaps the most accomplished starfarers in the galaxy. Their ships are significantly more advanced than those of the Imperium, and are equipped with technologies far beyond the abilities of the Adeptus Mechanicus to understand, much less duplicate. The hull of an Eldar ship is made not from adamantium plating, but from a material called “wraithbone.” Molded by Eldar craftsmen known as Bonesingers, wraithbone is literally grown into what ever shape is needed, be it armour, weapons, buildings, or kilometres-long voidships. Durable, difficult to damage, and even capable to a certain degree of self-repair, wraithbone is psychically active and on Eldar ships replaces the vox units and cogitators found on Imperial vessels. Wraithbone also manifests innate psychic shielding, partially protecting the vessel (and its crew) against certain manifestations from the void. Instead of crude plasma drives, the Eldar use vast solar sails to collect the light of the stars. These sails allow Eldar ships to move swiftly and securely, and are one of the reasons behind their impressive and unparalleled manoeuvrability. Small craft may only have a single solar sail, while larger craft may have two or three, giving the ships the appearance of winged creatures. Defensively, Eldar forego the use of void shields and instead rely on their holofields for protection. A holofield confuses a ship’s targeting sensors by creating multiple “ghost ships”
 
@@ -2327,8 +2161,6 @@ To complement their offensive weaponry, many Eldar vessels also carry various fo
 
 All Eldar ships are subject to the following special rules: Master Starfarers: The Eldar are some of the most skilled voidfarers in existence and their ships are designed to make the most of their talents. Any Eldar aboard an Eldar vessel may re-roll any Piloting Tests for Manoeuvre Actions. Path of the Warrior: When a Craftworld Eldar vessel engages in a boarding action, it doesn’t send mere ratings into the fray. Instead, well trained and well armed Eldar Aspect Warriors will lead the attack (or defence). Thus, Craftworld Eldar receive +10 on any Command Tests made as part of a Boarding Action and inflict 1d5+2 Crew Population and 1d5+2 Morale Damage to enemy ships (representing the ease with which Aspect Warriors slaughter their foes). Limited Crew: The Eldar are not a numerous people and the size of their ship’s crews reflect this. In addition, many Eldar vessels are controlled in part (or whole) by an Infinity Circuit containing the souls of dead Eldar, further reducing crew requirements. All Eldar Crew Population losses are increased by one. Dedicated Crew: Any given Eldar has seen centuries or even millennia pass by. Thus, they are highly proficient in their duties and difficult to rattle. Any time an Eldar ships loses Crew Morale, it loses 1 less point of Morale (to a minimum of 1).
 
-85
-
 <!-- page 87 -->
 
 Sailing On The Solar Winds: Ships equipped with Solar Sails subtract one from their Speed value if they begin a Strategic Turn moving towards the nearest sun, use listed speeds while flying away, and add one to their Speed value when moving at a (roughly) right angle to it. However, these modifications only apply within a solar system and can be ignored if the vessel is in deep space. Supreme Manoeuvrability: A ship with Solar Sails may interrupt its Manoeuvre Action at any point to perform a Shooting Action. Once the Shooting Action is resolved, it must complete the remainder of its Manoeuvre Action. The limit of one Shooting Action per turn still applies. In addition, all Eldar vessels can make turns of 90 degrees, regardless of hull size. Holographic Cloaking: All attacks made against a ship with a functioning Holofield suffer –40 to any Test to hit in addition to any other penalties (for example, this would include both a Ballistic Skill Test to hit the ship with lances, and a Pilot (Space Craft) + Manoeuvrability Test to ram the Holofield equipped ship). Macrobatteries, due to their massive broadsides capable of filling a large area of space with ordinance, only suffer a –20 to hit. Ships also suffer a –30 to any attempts to use any Extended Actions against the a holofielded ship that involve Detection (such as Lock on Target and Focused Augury). Eldar Defensive Doctrine: Eldar ships have no Void Shields, and always have their Holofield active unless it is destroyed.
@@ -2340,8 +2172,6 @@ The following rules apply to certain Eldar weapons, reflecting their radical and
 ## corsair ships
 
 The typical Eldar Corsair vessel is the size of an Imperial light cruiser and as well armed. Equipped with Pulsar Lances and holofield-protected torpedoes, one such ship can easily shred the average transport—not to mention giving a good account of itself when facing raiders and frigates. Of course, most Corsairs never hunt alone, and tend to travel in small groups in order to combine their strengths to make for an even greater whole. Due to their use of the webway, Eldar Corsairs are often able to get extremely
-
-86
 
 #### holofields, Torpedoes, ATTAck crAfT, ANd NovA cANNoNs
 
@@ -2381,8 +2211,6 @@ Hull: Frigate Class: Hemlock-class destroyer Dimensions: 1.4 km long approx, 0.2
 
 Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Crew Quarters, Sensor Array
 
-87
-
 <!-- page 89 -->
 
 #### supplemental components
@@ -2415,8 +2243,6 @@ Prow Starcannon Cluster Battery: (Macrobattery; Strength 3; Damage 1d10+2; Crit 
 
 The following modifiers apply to the Nightshade: • –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away. • Add 1 to Crew Population loss suffered. • Subtract 1 from Morale loss suffered (to a minimum of 1). • –40 on any Test to hit the ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries. • –30 on any Extended Action involving Detection. • +10 to all Ballistics Tests involving the Starcannon Cluster Battery. • Torpedoes negate Turret Rating bonuses and use Seeking Rules.
 
-88
-
 #### usiNG The NiGhTshAde
 
 Nightshades are slightly more survivable than the Hemlock, and benefit from a slightly more rounded weapon loadout as well. As their primary weapons are their torpedoes, their tactics revolve around manoeuvring to weak points in a target’s hull, launching a close salvo, then breaking off to rearm. Typically, these ships operate in groups of two to three. Like most Eldar ships, Nightshades typically flee when crippled, to avoid destruction.
@@ -2447,8 +2273,6 @@ Auroras are light cruisers, and extremely dangerous opponents. Their armament of
 
 Hull: Cruiser Class: Eclipse-class cruiser Dimensions: 4.7 km long approx, 1.4 km abeam at wings. Mass: 18 megatonnes approx. Crew: Unknown Accel: 8 gravities max sustainable acceleration The Eclipse class is one of the most feared Corsair voidships as it combines heavy firepower (courtesy of the paired Pulsar Lances in the prow) with multiple squadrons of attack craft (usually evenly split between Darkstar fighters and Eagle bombers). This allows a single Eclipse carrier to eviscerate a convoy of civilian and military vessels. Speed: 9 Manoeuvrability: +22 Detection: +25 Void Shields: — Armour: 15 Hull Integrity: 60 Morale: 100 Crew Population: 100 Crew Rating: Veteran (50) Turret Rating: 1 Weapon Capacity: Prow 2, Keel 2
 
-89
-
 <!-- page 91 -->
 
 essential components Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Crew Quarters, Sensor Array
@@ -2477,8 +2301,6 @@ Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life Sustainer, Eldar Cre
 
 3 Prow Starcannon Cluster Batteries: (Macrobattery; Strength 4; Damage 1d10+2; Crit Rating 4; Range 4; Superior Accuracy) Keel Torpedo Tubes: (Torpedo Tubes; Strength 4; Damage 2d10+14; Range 40; Defensive Holofield, Terminal Penetration [3]) These torpedo tubes are loaded with Eldar plasma torpedoes, though they could also be loaded with different torpedoes at the GM’s discretion. This Component has 32 torpedoes. Holofield: See page 86 for full rules. Stowage Bays: Corsair vessels aren’t interested in trade, and store whatever cargo they acquire from a captured vessel in these smaller bays. However, if this ship is captured with this Component intact, the captors gain 50 Achievement Points.
 
-90
-
 #### Modifier summery
 
 The following modifiers apply to the Shadow: • –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away. • Add 1 to Crew Population loss suffered. • Subtract 1 from Morale loss suffered. (to a minimum of 1). • –40 on any Test to hit the ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries. • –30 on any Extended Action involving Detection. • +10 to all Ballistics Tests involving the Starcannon Cluster Battery. • Torpedoes negate Turret Rating bonuses and use Seeking Rules.
@@ -2500,8 +2322,6 @@ Small Solar Sails, Command Bridge, Eldar Life Sustainer, Eldar Crew Quarters, Se
 #### supplemental components
 
 Choose one of the following weapon Components: Prow Starcannon Cluster Batteries: (Macrobattery; Strength 4; Damage 1d10+2; Crit Rating 4; Range 4; Superior Accuracy) Prow Phantom Lance: (Lance; Strength 1; Damage 1d10+3; Crit Rating 3; Range 6) Holofield: See page 86 for full rules.
-
-91
 
 <!-- page 93 -->
 
@@ -2533,8 +2353,6 @@ Choose two prow weapons from the following list: Prow Starcannon Cluster Battery
 
 The following modifiers apply to the Wraithship: • –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away. • Inflict 1d5+2 Crew Population and Morale Damage when part of a Boarding Action. • Add 1 to Crew Population loss suffered. • Subtract 1 from Morale loss suffered. (to a minimum of 1).
 
-92
-
 • –40 on any Test to hit the ship with lances, torpedoes, attack craft or by ramming. –20 to hit the ship with macrobatteries. • –30 on any Extended Action involving Detection. • +10 to all Ballistics Tests involving the Starcannon Cluster Battery. • Torpedoes negate Turret Rating bonuses and use Seeking Rules.
 
 <!-- page 94 -->
@@ -2557,8 +2375,6 @@ Craftworld Eldar capital ships are a rare and highly dangerous sight in the Koro
 
 As the Eldar decline, and their numbers dwindle, some ships become near-abandoned. Certain craftworlds, notably Iyanden, place additional spirit stones on these ships, so that they may be piloted by the spirits of the Eldars’ dead ancestors. These spirits may augment the operations of the remaining crew, or the ship may be crewed entirely by the dead through the ship’s Infinity Circuit. However, in all cases, such vessels must be commanded by a Spiritseer, a powerful Eldar psyker who has dedicated his powers to communing with the souls of the departed. Any Wraithship or Dragonship may become a Ghostship by applying the following rules: No Crew: A Ghost Dragon cannot lose Crew Population or Morale, as there is no crew to lose. Due to the lack of crew, the Ghost Dragon automatically fails Tests for Hit and Run Attacks and Boarding Actions by 1d5+1 degrees of failure, and cannot engage in such Extended Actions or orders that would directly affect a crew. Wraithsight: The Ghost Dragon suffers a –5 penalty to any Detection Tests due to the imprecise way souls embedded the Infinity Circuit perceive the outside universe.
 
-93
-
 <!-- page 95 -->
 
 #### Void dragon
@@ -2578,8 +2394,6 @@ Nova Dragons have one purpose, the destruction of their enemies. Their starcanno
 Star Dragons are a threat to large vessels, able to ignore the thickest armour with their multiple Pulsar Lance batteries. Weapons: Three Prow Pulsar Lances, one Keel Torpedo Tubes. Holofield: See page 86 for full rules.
 
 Fleet Communiqué M41 Ternicus-136.815. Sent: Astropath ptain of athaniel Horne, Ca To: Admiral N ng of nd Officer Commandi the Gryphon a 27 Est. Passage Watch tain ictoria Horne, Cap From: Commander V , the xtended operations of the Hawk, on e Koronus Expanse an , when I first saw I have to admit here I wondered what t Eldar voidship, o be eir ships seemed t was to fear. Th d e shells that coul so fragile, mer r to the might of ou never stand up as and lances. This w macrobatteries en them in battle. before I had se ke that? can a ship move li How, Nathan, unlike race and elegance They have a g ates and and make our frig any I’ve seen arison. ponderous by comp cruisers look lofields rs worse, their ho To make matte gitators, uger arrays and co confuse our a to target nearly impossible rending them fighting I’d almost prefer and destroy. sides han to firing broad an Ork fleet t of in the vain hope into the void ky hit. landing a luc ’s nothing more Then again, there While hen a shot lands. satisfying then w an impossible to hit it might be nighaves w solid strikes le Eldar ship, a fe the void. them crippled in s Communiqué End
-
-94
 
 #### Modifier summery
 
@@ -2637,8 +2451,6 @@ The scanning devices the Stryxis use are extremely potent. However, even when th
 
 Strangely, weapons are one area where the Stryxis show absolutely no interest in using salvage from other races. They almost exclusively use their own inscrutable technology instead. The Stryxis do not utilise lance weapons, tending to prefer exotic energy weapons that
 
-95
-
 <!-- page 97 -->
 
 have an utterly lethal effect on the crews inside starships. These are referred to as “Ghost-light” macroweapons by those who have encountered them, and are utterly reviled by most voidsmen. Stories abound of corridors filling with a pale gray light—like fog before dawn—and crewmen keeling over dead without a mark on their bodies.
@@ -2660,8 +2472,6 @@ Xenos warp engine, Phase-reality field, Scavenged Lathe-pattern Class 1 Drive, G
 #### supplemental components
 
 Multiple Cargo Holds: The Stryxis make use of the holds on all their scavenged hulls. Although unlikely, should this ship be involved in working towards a Trade objective, it earns an additional 100 Achievement Points towards completing that objective. If this ship is attacked and looted while this Component is undamaged, it grants an additional 1d10x10 Achievement Points towards any one of the Explorers’ current Objectives. Dorsal and Keel Ghost-light Macroweapon: (Macrobattery: Strength 4, Damage 1d10+2, Crit 6, Range 5) Port and Starboard Ghost-light Macroweapon Batteries: (Macrobattery: Strength 6, Damage 1d10+2, Crit 6, Range 5) Augmented Retro-thrusters: The bonuses for this Component have already been factored into this ship’s profile. Slave and Brute Barracks: Although unlikely, should this ship be involved in working towards a Military or Trade objective, it earns an additional 50 Achievement Points towards completing that objective. Stowage Bays: Stryxis ships often have massive holds, though the chances they are full of junk is quite likely. If this ship is captured with this Component intact, the captors gain 1d100 Achievement Points towards any Objective they may be working on.
-
-96
 
 #### usiNG xebecs ANd sTryxis ships
 
@@ -2715,8 +2525,6 @@ These tubes are capable of firing two torpedoes in each salvo. They are always l
 
 During combat, these bays are completely open to the void. Docked assault craft are each attached to an airlock which is used to load the vessels. In non-combat situations, massive doors are closed to seal off the Component so that the area may be used to conduct repairs and maintenance—inasmuch as the Rak’Gol engage in these activities.
 
-97
-
 <!-- page 99 -->
 
 #### rAk’Gol speciAl rules
@@ -2745,8 +2553,6 @@ Prow Howler Cannons: (Macrobattery; Strength 7; Damage 1d5+3; Crit Rating 5; Ran
 
 The following modifiers apply to the Invader: –10 on all Silent Running Tests.
 
-98
-
 <!-- page 100 -->
 
 ## raK’goL MauLer
@@ -2772,8 +2578,6 @@ The following modifiers apply to the Reaver: –10 on all Silent Running Tests.
 When using Rak’Gol forces, a GM’s tactics should be extremely blunt. A lone Rak’Gol starship always closes to short range to employ rapidfire weapons. As it closes, it launches attack craft and boarding torpedoes. These are soon supported by an endless series of brutal boarding attempts. These xenos use anything capable of void travel to maximise the number of boarders. Even as boarders or raiders engage their targets, other Rak’Gol vessels continue to hammer away at their targets with short-range macroweapons. These tactics are employed no matter the ship type. GMs should consider a Rak’Gol ship a fair challenge for a comparable vessel. The only exception is the Butcher, which is as dangerous as a frigate or light cruiser, not a transport. Rak’Gol vessels almost never flee. Instead, they continue to send boarders until the prey is overcome or their starship is emptied.
 
 Numerous Imperial vessels have recorded conflicts with this Rak’Gol Mauler The Carmine Claw is best known for a series of raids that it carried out near Naduesh in 739.M41. Exhibiting an unexpected level of cunning, the xenos craft would lay in wait for incoming merchant vessels, attacking only after determining that the prey was isolated. In spite of their distinctive engine flare, the Carmine Claw repeatedly hid behind moons, asteroids, and other small bodies. The series of attacks ended after the craft finally attempted an assault against an orbiting merchant space station. The station was badly damaged, but not destroyed. It remains unclear both why the Carmine Claw ceased its attack and why it withdrew from the Naduesh system. Uncharacteristically, the invaders took a number of Imperial starship repair parts with them when they withdrew. Since that time, the xenos vessel has always been encountered alone. While it has continued to use a technique of laying in wait for prey, it has also made a few bold assaults on orbital stations. There have been very mixed reports suggesting that the vessel may either be much more, or much less, durable than is characteristic of Rak’Gol starships. The following rules apply only to the Carmine Claw, not other Maulers: Jury-rigged: When this vessel suffers a critical hit, the attacker may roll twice on the chart choose which result to apply. Looted Warheads: This ship adds +1 to the damage profile of all macrobatteries aboard. In addition, the Carmine Claw has two loads of looted Imperial plasma torpedoes it may use instead of boarding torpedoes (10 total).
-
-99
 
 <!-- page 101 -->
 
@@ -2801,8 +2605,6 @@ dge and Hawk’s bri looking out Nathan, in I never envisioned aga her, but then
 
 Your sister, Victoria
 
-100
-
 <!-- page 102 -->
 
 ## The Kroot
@@ -2818,8 +2620,6 @@ he presence of Kroot mercenaries in the Expanse is something of a mystery. Imper
 There are plenty of questions about how the Kroot gained access to technology allowing them to construct interstellar ships. Legends amongst Koronus void travellers tell that long ago an alien—possibly Ork—voidship crashed on a Kroot planet, and the natives created their own ship from the remains. Not knowing what shape to make it, and favouring natural designs above the ramshackle metal contortions they found, they chose the most sturdy and safe enclosure they knew— an egg. Other more practical traders believe the Kroot simply bought the technology from parties unknown, and perhaps are still paying for it given their highly mercenary ways. Their services are not cheap, but they are loyal and are excellent fighters. Hiring a Warsphere is hugely expensive, but having such a huge ship in a fleet is a sure way to intimidate any enemy. Warspheres are exceptionally tough and able to withstand enormous punishment in battle. Their hulls are formed of huge cylindrical interlocking plates, which seem able to be positioned in different configurations depending on factors such as threat status or desired velocity, often opened to reveal interior constructions of unknown purpose. Traders have reported different sizes (though all quite large). Indeed, as some Warspheres seem to have grown in size over the decades many believe that all start as smaller and grow in size as their Kindred crew grow in wealth and power, adding additional structures and armaments as they enlarge. Tales even speak of sizes approaching that of small moons, but surely those must be apocryphal.
 
 Hull: Battleship Class: Unique, xenos voidcraft Dimensions: 9 km in diameter approx. Mass: 47 megatons approx. Crew: 300,000+ Kroot, approx. The Warsphere is a gigantic structure— easily the length of a battleship: each encompasses a volume greater than many space stations. Their axial plasma drive alone is larger than many warships, blazing with the might of several suns to move the massive bulk through space. While slow and ponderous, extensive and powerful manoeuvring thrusters allow them to change facing more easily than most voidships. Despite the name, Warspheres are more than warships. Each is the home for many Kindred families, each long separated from their distant home system and not wishing to see their new one destroyed. When they do need to fight though, they are dangerous opponents. Each ship is covered with macrobatteries and can launch numerous assault ships loaded with fierce Carnivore squads. Boarding or ramming a Warsphere is unadvisable due to the sheer numbers of the furious defenders as well. Larger ones often carry many valuables though and are sometimes the target of massed pirate fleets. Unlike many voidships of comparable size, Warspheres are capable of planetary landing, an especially useful ability to aid in repairs or escape an enemy. This is truly a fearsome sight as the enormous mass slowly eclipses the local sun as it rides the great fusion flames to the ground. The powerful drive engines tear apart mountains of earth as it settles, with the numerous thrusters blasting the terrain as to cocoon the vessel. Once dirtside, the ship acts as a local base of operations and often helps establish a new Kroot colony. When ready, they lift off back into the void, literally an earth-shaking event that those left behind will speak of for generations to come. Speed: 2 Manoeuvrability: +20 Detection: +35 Void Shields: 2 Armour: 20 Hull Integrity: 140 Morale: 100 Crew Population: 100 Crew Rating: Crack (40) Turret Rating: 3 Weapon Capacity: Keel 8, Prow 2, Aft 2
-
-101
 
 <!-- page 103 -->
 
@@ -2847,8 +2647,6 @@ Sheer Momentum: Warspheres cannot make any special Manoeuvres. Instead each turn
 
 ithin the Koronus Expanse, vast marauders lurk amongst the stars, their jagged prows ever hunting for prey and pillage. These corrupted starships are sworn to the Ruinous Powers. They are vessels of Chaos, crewed by madmen, mutants, and the damned. Many of such vessels were once part of the Imperial fleet, dating back to before the Horus Heresy. Vast numbers of ships turned traitor during that black event, swayed to the side of the renegade Warmaster Horus in his bid to slay the Emperor and conquer Terra. Over the millennia since, other vessels have fallen to their ranks, lured to the darkness by seduction or treachery. Amongst these traitor vessels exist substantial numbers of particular ship classes, all of the same design. It is believed by many that these designs are cursed, possessing some
 
-102
-
 fundamental flaw make the ship and its crew vulnerable to the dark energies of Chaos. The cause of such flaws has been the subject of much debate—some theories claim that corrupted Magi of the Mechanicus intentionally introduced a lack of sufficient protection from the Warp, whilst others say that the ship’s architecture involves certain sinister geometries, proportions, or combinations of occult material which act as conduits for warp-taint. If true, these ships were destined to fall to Chaos, despite the individual honour and courage of their original crews. Traitor vessels are most often encountered as individual reavers or in small, independent raiding bands. Chaos-aligned ships only form into true fleets under the power of an extremely influential warlord, and such leaders are thankfully quite rare. However, when traitor ships are formed into such armadas, they become a monumental threat that can devastate entire sectors.
 
 ## reaVers in The eXpanse
@@ -2873,8 +2671,6 @@ world and bound into the hull by a sorcerer’s will. However, sorcerers are kep
 
 Unlike the earlier entries in this chapter, the forces of Chaos are—nominally at least—human, and their ships are constructed in the same manner as Imperial vessels. Though some of their weapons and Components may be ancient, even archeotech, they are not so different from their Imperial counterparts. Likewise, there are no overarching special rules that pertain to the entire Chaos fleet.
 
-103
-
 <!-- page 105 -->
 
 ## souLcage sLaVeship
@@ -2898,8 +2694,6 @@ The Soulcage is a fairly easy ship to destroy, though it can make a good opponen
 Attempting rescue operations against a Soulcage is risky on several levels but also offers huge rewards. Boarding such a vessel reduces Morale of the boarding ship by –1 no matter the outcome, due to the corrupting nature of the vessel and the tales later told of the horrors encountered. However, successful attacks and boarding actions can trigger slave revolts (treat this as an additional Degree of Success on successful Command Tests for Hit and Run and Boarding Actions), and may allow the Explorers to replenish some crew population if successful (at the GM’s discretion).
 
 Hull: Light Cruiser Class: Hellbringer-class Chaos planetary assault ship Dimensions: 4 km long, .5km abbeam approx. Mass: 22 megatonnes approx. Crew: 40,000 crew plus 100,000 raiders, approx. Acceleration: 5 gravities max sustainable acceleration Battlefleet Koronus experts are unsure whether the Hellbringer is a local adaptation of an existing warship, or a new design constructed in the Expanse and based on other infamous designs used by Chaos reavers. Whatever the case, the crews of Hellbringers live for one purpose—pillaging planetary civilizations, be they the lackey worshipers of the False Emperor, xenos aliens of unknown origin, or even other followers of the True Gods. Arriving at unsuspecting systems, these vessels can launch overwhelming attacks from both their shipboard weaponry as well as via multitude of assault craft. Once the surface is bombarded into near submission, the skies are filled with landing boats, quickly overwhelming any opposition as they round up captives for the slave market, looting any valuables for later trade, and then departing before help can arrive. It is rarer but not unheard for them to attack void installations they find undefended, bringing such destruction that the gutted stations are generally left as hulks. No matter the target, the arrival of a Hellbringer can only spell doom.
-
-104
 
 <!-- page 106 -->
 
@@ -2928,8 +2722,6 @@ To date seventeen known human populations have been gutted and left as cratered 
 ## deVasTaTion cLass cruiser
 
 Hull: Cruiser Class: Devastation Class Dimensions: 5 km long, .8 km abeam approx. Mass: 28.5 Megatonnes approx. Crew: 80,000 crew approx. Accel. 2.4 Gravities max acceleration. Tough and reliable carriers, the Devastation-class Cruiser is a ship highly valued by pirate bands and renegade warlords. It possesses powerful long-ranged lance emplacements on either broadside, racks of turbo-laser destructor batteries on its prow, and can launch a considerable array of attack craft from its flight decks. Devastations carry robust repair and re-armament facilities for its bombers and fighters, and below decks, entire cargo holds are given over to crude quarters teeming with hordes of mutants, cultists, and madmen who fill the ship’s complement of Dreadclaw assault craft. Within the Koronus Expanse, the crews of the Swiftdeath fighters and Doomfire bombers exist as tightly knit clans, with sets of pilots and crews competing against each other in savage duels for supremacy. Speed: 7 Manoeuvrability: +5 Detection: +10 Void Shields: 2 Armour: 20 Hull Integrity: 70 Morale: 98 Crew Population: 100 Crew Rating: Crack (40) Turret Rating: 2 Weapon Capacity: Prow 1, Port 2, Starboard 2
-
-105
 
 <!-- page 107 -->
 
@@ -2961,8 +2753,6 @@ Ancient Saturine-pattern drive, Warp Drive, Gellar Field, Triple Void Shield Ban
 
 Port and Starboard Retaliation Landing Bays: (Landing Bay; Str 2) 2 squadrons of Swiftdeath Fighters and 2 squadrons of Dreadclaw Assault Pods in each, for four of each total. Port and Starboard Macrocannon broadsides: (Macrobattery, Strength 5; Damage 1d10+2; Crit Rating 5; Range 5) Port and Starboard Lance Battery: Str 2; (Lance, Strength 2; Damage 1d10+3; Crit Rating 3; Range 8.) Barracks: This ship has a significant contingent of pirate scum and murderous mutants aboard (bonus included in Modifiers). Corrupted Shrine: Fanatical worship of the Ruinous Powers grants the crew loyalty (bonus included in Modifiers).
 
-106
-
 <!-- page 108 -->
 
 #### special rules and Modifier summary
@@ -2993,8 +2783,6 @@ Plagueship: These vessels are resplendent with the very finest of sicknesses and
 
 Hull: Cruiser Class: Slaughter Class Dimensions: 5 km long, .8 km abeam approx. Mass: 28.5 Megatonnes approx. Crew: 80,000 crew approx. Accel. 2.4 Gravities max acceleration. Amongst one of the fastest Imperial capital ships ever built, the Slaughter class cruiser utilises a special plasma drive design—the Scartix engine coil. This advanced pattern provides considerably more thrust than any other comparably-sized drive. Scartix coils
 
-107
-
 <!-- page 109 -->
 
 are rugged and reliable, although complex and time-consuming to repair. The design for the Scartix coil resided in the data-vaults of the Sethelan Forge World until 126.M34, when it was destroyed by a surprise attack from the Slaughter class cruiser Dutiful (later renamed Soulless). The Slaughter’s speed is not its only advantage; these vessels are also armed with considerable short-ranged firepower, including high-yield lance turrets and turbo-linked destructor-cannon batteries on both broadsides. A Slaughter class cruiser can wreak considerable havoc amongst an Imperial line formation if it is able to move into range and then dart away. Speed: 9 Manoeuvrability: +5 Detection: +5 Void Shields: 2 Armour: 20 Hull Integrity: 68 Morale: 100 Crew Population: 100 Crew Rating: Crack (40) Turret Rating: 2 Weapon Capacity: Prow 1, Port 2, Starboard 2
@@ -3022,8 +2810,6 @@ Hull: Cruiser Class: Carnage Class Dimensions: 5 km long, .8 km abeam approx. Ma
 #### essential components
 
 Jovian Pattern Class 4 Drive, Strelov 2 Warp Engine, Gellar Field, Multiple Void Shield Array, Ship Master’s Bridge, Vitae Pattern Life Sustainer, Pressed-crew Quarters, M-100 Augur Array.
-
-108
 
 <!-- page 110 -->
 
@@ -3055,8 +2841,6 @@ Prow and Dorsal Banefire Lance Battery: (Lance; Strength 2; Damage 1d10+2; Crit 
 
 The vile pirate warlord Karrad Vall uses a Hades-class heavy cruiser, the Optimus Nemesis, as the flagship of his reaver fleet. Its name spoken in fear by Rogue Traders and Navy officers alike, the Optimus Nemesis has engaged dozens of ships from Battlefleet Calixis and several Rogue Traders. Although it has been brought to battle many times, the Optimus Nemesis has never been destroyed, it’s deeply-scarred hull a testament to the ship’s unholy resilience. Some whisper that the ship is often commanded by a Chaos Space Marine, thus explaining its exemplary battle record. Despite this, however, there are reports that Karrad Vall is currently constructing a much larger class of ship in orbit over the planet Iniquity. It is likely he intends to shift his flag to this new vessel, whatever it may be.
 
-109
-
 <!-- page 111 -->
 
 #### special rules and Modifier summary
@@ -3087,13 +2871,9 @@ A small band of Infidels working together in the Unbeholden Reaches, Talon Squad
 
 Iconoclasts are a favoured vessel for many pirates due to its firepower and rugged and common design. Iconoclasts are also easy to modify to look like a wide variety of other ships, meaning that they excel at ambushes and striking from surprise. Relatively cheap to acquire or repair, Iconoclasts are a common sight in many raiding bands of Chaos reavers. To include Chaos Iconoclasts, use the hull found on page 28, and include the following Essential and Supplemental Components. The Essential Components will not change its profile, but will give the all the Essential Components it requires to operate, 1 Void Shield, and 100 Crew Population and 100 Morale. This version of the Iconoclast has no special rules. Essential Components: Jovian Pattern Class 2 Drive, Strelov 1 Warp Engine, Gellar Field, Single Void Shield Array, Pirate Bridge, L-12.b Life Sustainer, Pirate Quarters, M-100 Augur Array. Supplemental Components: 2 Dorsal Macrocannon Batteries: (Macrobattery, Strength 3; Damage 1d10+2; Crit Rating 6; Range 6), Reaver Hold (if this ship is captured with this Component intact, the Explorers gain 20 Achievement Points towards their current Objective.
 
-110
-
 <!-- page 112 -->
 
 SquadronS • nPC StarShiPS • MuStering the Fleet • Waging War • ground WarS • large-SCale WarFare • WarFare endeavourS • aPPendix oF vehiCleS
-
-111
 
 <!-- page 113 -->
 
@@ -3104,8 +2884,6 @@ SquadronS • nPC StarShiPS • MuStering the Fleet • Waging War • ground Wa
 – Rear-Admiral Zoila Kusch, addressing the Midshipmen of 812.M41 S
 
 tarship combat is often a complex affair, involving several vessels. While the players may have little trouble commanding their starship, they have only one vessel to command between them. This is not true for the GM, who may have squadrons of frigates and raiders to contend with. This is true for any combat—the more numerous the NPCs, the less attention the GM can devote to each NPC and the less attention the GM can devote to the players. Within this section there are a number of optional rules, along with some advice, which GMs can use in order to speed up running starship combats, by simplifying how NPC vessels work compared to the necessarily more complex vessels controlled by the players.
-
-112
 
 As already mentioned, the rules in this section are entirely optional; using them is entirely a matter of a GMs individual discretion. In some cases, where there are only a small number of NPC vessels, or where the additional detail is desirable, it may be preferable to use the normal rules from the rulebook. Squadrons
 
@@ -3139,8 +2917,6 @@ Shooting at squadrons must be resolved in a slightly different way than firing a
 
 Squadrons fire in a different manner than lone ships, representing their ability to fill space with shots. This ability is called Massed Fire. When a squadron performs Massed Fire, select any number of either macrobatteries or lances; the two may not be combined for this purpose. Then select a single one of those Components. Roll to hit with that Component as normal. Every additional Component after the first grants an additional +10 to hit and +1 to the Strength of the Component for that shot only (effectively increasing the number of maximum shots by one). The damage, range and Crit Rating are all determined by the Component for which the attack roll is being made— however, all Weapon Components being used must be in range of the target. In addition, as only a single attack roll is being made only one Critical Hit can be scored. Squadrons can combine macrobatteries or lances into multiple groups for purposes of Massed Fire–for example, a squadron with eight macrobatteries could fire make one Massed Fire with all eight weapons, two with four each, or any other combination. This is intended to speed up combat involving squadrons of NPC starships, as well as give smaller ships an ability to work together to take out larger vessels.
 
-113
-
 <!-- page 115 -->
 
 ## NPC Starships
@@ -3162,8 +2938,6 @@ The ship’s enginseers prepare the vessel to surge forwards, diverting power to
 #### damage Control
 
 The ship’s repair crews set about trying to get Damaged Components functioning again. Effect: A number of Damaged, Disabled, Depressurised or Unpowered Components equal to the ship’s Crew Rating Bonus are returned to full function or a number of fires equal to the Ship’s Crew Rating are immediately extinguished. The number of Strategic Turns required before the
-
-114
 
 Component is repaired is determined by the ship’s Crew Rating. However, once this Order has been performed, a new Order may be performed during subsequent turns. Incompetent (20): 4 Turns Competent (30): 4 Turns Crack (40): 3 Turns Veteran (50): 2 Turns Elite (60): 1 Turn
 
@@ -3237,8 +3011,6 @@ etting up space combats requires a careful hand. The potential variables are man
 
 One important consideration the GM should make is that the number of starships is seldom the most accurate measure of how deadly a force is. Instead, the amount of firepower a vessel can bring to bear on one target, and the number of targets the vessel can effectively attack are better considerations of its offensive power, and the number of shields they possess is a very important consideration when determining a vessel’s defensive capabilities. A vessel that has only a single, slow-firing weapon, against one with two void shields, is unlikely to be able to harm its target reliably, as it cannot reasonably expect to overcome its target’s shields, let alone deal significant Hull or Critical damage. Meanwhile, a vessel with a combination of macrobatteries and lances against a poorly-shielded target is likely to cause considerable harm every turn, able to overwhelm shields and
 
-115
-
 <!-- page 117 -->
 
 rip away chunks of hull, and even reliably cause Critical Hits, disabling Components and hindering a target’s ability to fight back. Broadly speaking, it is most effective to commit at least two weapon systems to attacking a target, in order to ensure that the enemy’s shields are stripped away and at least t some damage can be inflicted. Another consideration, although one related to this first point, is hull type and appropriate tactics. Different hull types have different weapon configurations, different tendencies towards speed and armour, and different degrees of manoeuvrability.
@@ -3279,8 +3051,6 @@ Terrifyingly potent vessels, battleships normally mount the equivalent armament 
 
 Fleet Communiqué Sent: Astropa th Ternicus-750.81 5.M41 To: Admiral Nath aniel Horne, Captai n of the Gryphon a nd Officer Commandin g Passage Watch 27 Est. From: Commander Vi ctoria Horne, Capta in of the Hawk, ex tended operations, the Koronus Expanse As of 8 bells this day, my vess el completed an im promptu rendezvous and joint patrol with the Swiftsure , operating in Win terscale’s Realm. We came across our sister ship es corting two Charti st vessels loaded with nephium from Lucin’s Breath, and offered escor t. Our mutual esco rt continued for t wo weeks. At 743.8 15, we were ambushed during a real sp ace translation off the Trailing Sho als, however the vessels proved n o match for two I mperial warships. With one destroyed , the others fled t o the warp. I have included what in formation I posses s about the vessel s. Communiqué Ends Postscript: Sa iling alongside Co mmander Rivers wa s a pleasure, Nath aniel, as it alway s is. Our vessels co mplement each othe r well, with her firepower augmented by my lances, and my attack craft a ble to intercept a ny smaller vessel s. I’m more concern ed about the attac k. Though we saw i t off handily, th e Swiftsure may ha ve had problems alo ne. It appears pir ate activity is in creasing in Winte rscale’s Realm, bu t what if they wer e targeting our ve ssels directly?
 
-116
-
 <!-- page 118 -->
 
 manoeuvrability, but extremely resilient in terms of armour, hull integrity and layers of void shielding. Depending on armament and configuration, a battleship may be able to direct four or five weapon Components at a single target, a potentially crippling amount of firepower for any smaller vessel.
@@ -3315,8 +3085,6 @@ A Nova Cannon is a difficult weapon to use effectively. Their relative inaccurac
 
 The void is not as empty is it might seem to some. Gas clouds, asteroid fields, planets, the influence of gravity and stranger things besides can influence starship combat in a variety of ways, helping or hindering those who pass near such phenomena. Battles often take place near celestial phenomena simply because such regions tend to exist near star systems, which tend to attract their share of conflicts.
 
-117
-
 <!-- page 119 -->
 
 Consequently, it is never too much of a stretch to include some manner of celestial phenomena as part of a given space combat, in order to influence the chances of one side or another, or even simply to make for a more interesting battle (pursuing a fleeing enemy, or being pursued, through an asteroid field, or hunting a foe within the shrouding mists of a nebula). Pirates and raiders often use such phenomena cunningly, lurking within asteroid fields and nebulae or behind moons to avoid the augury of their prey. Such tactics allow ambushes where otherwise starships are easy to detect over vast distances. Ambush strategies like these can grant an advantage to lightly-armoured fleets, particularly ones consisting of nimble raiders, who can get close to their targets without risking themselves before the attack. Similar tactics can be used by vessels on silent running, though not quite as effectively against a wary prospective victim. Details of a few different kinds of celestial phenomena can be found on pages 226 and 227 of the Rogue TRadeR CoRe Rulebook.
@@ -3324,8 +3092,6 @@ Consequently, it is never too much of a stretch to include some manner of celest
 #### other ConSiderationS
 
 Space combat contains factors beyond the hulls and weapons of the combatants. Crew skill can often mean the difference between victory and defeat, granting additional reliable actions and greater chances of success. This is a valid consideration for the players, as a skilled crew can supplement the Explorers’ abilities and make them more effective in general, but for NPC vessels, this is a crucial consideration, as Crew Quality is the main factor that influences how effectively a starship can be used. Skilled NPC crews gain more from Extended Actions or Orders, hit more frequently, board more effectively, and manoeuvre more deftly. A small number of raiders with Veteran (50) Crews will be more effective at attacking and eluding their enemies than a larger number of raiders with Competent (30) Crew. Additional Components, such as the Munitorium or Teleportarium either improve the effectiveness of standard methods, or allow for new tactics, while unconventional strategies such as boarding and ramming grant additional methods of harming foes at extreme close range. Particularly in the case of enemies like the Orks, boarding actions and ramming are effective tactics which are difficult to defend against.
-
-118
 
 ## Waging War
 
@@ -3359,8 +3125,6 @@ Xenocide, similar in theory to its cousin genocide, is the act of waging war for
 
 The Warrant of Trade is a potent document, not only allowing Rogue Traders to trade beyond the bounds of the Imperium and operate beyond Imperial oversight, but also make war in the Emperor’s name. While many Rogue Traders make use of a minor war or conflict at some point in their careers, some favour war over all other endeavours. These bloodthirsty Rogue Traders are commonly known by the general populace of the Imperium as Traders Militant, and their Warrant is often referred to by their fellows as a “Warlord Warrant.” These Traders Militant behave in a similar fashion as a senior military commander. Their Warrant sanctions them to conscript and equip great numbers of men, to maintain these men under arms in addition to their house troops, to contract with mercenary corps, and even enlist the aid of Imperial Guard, Imperial Navy or Adeptus Astartes units, and the average Trader Militant makes good use of these abilities. A true Trader Militant is a rare breed, however. Though their Warrants may technically allow them the right to requisition troops, the reality is many Imperial Governors and senior members of the Imperial Adeptus have the political and military power to resist these requests. Therefore, Traders Militant tend to be either Rogue Traders who already possess great wealth and political power, or proven and reliable former servants of the Imperium such as high-ranking Imperial Guard and Imperial Navy officers granted a Warrant of Trade for their deeds. It is up to the GM and a character’s history as to whether they have the martial background to qualify as a Trader Militant, but if they do the GM can allow them a +10 to all Acquisition and Interaction Tests related to negotiating contracts, planning battles or leading men into combat.
 
-119
-
 <!-- page 121 -->
 
 While not all Rogue Traders are compelled to pursue campaigns of xenocide in their Warrants, nearly all are expected to assist Imperial forces in campaigns against xenos. While all Rogue Traders tacitly agree to this upon receipt of their warrants, in practice it is a different matter altogether. Away from the watchful eyes of the Imperium, many a pragmatic Rogue Trader has turned his back on human settlements besieged by xenos when the cost of assisting outweighed the benefits of leaving their fellow humans to their fates.
@@ -3376,8 +3140,6 @@ What better way to cover illicit activities and shady dealings than with a blood
 #### War by proxy
 
 Sometimes, a Rogue Trader must wage a war, but cannot be seen to have done so. When a Rogue Trader needs some dirty work done and it’s either inconvenient or impolitic to get dirt on his own hands, there are plenty of private military organisations more than willing to do it for him—including other Rogue Traders. War by proxy is a war fought on behalf of
-
-120
 
 one party, typically unknown to the actual combatants and hired through numerous cutouts and front organisations, by professional mercenaries or other agents. While it can be a clean and expedient way to wage war, the risks of doing so should not be underestimated. Without direct control of events, such wars have a way of spiralling out of control, possibly hampering the very goals they were supposed to obtain.
 
@@ -3409,8 +3171,6 @@ Modern warfare, as it is thought of in the Imperium of Man, is carried out by a 
 
 Infantry is the backbone of any armed force. Tasked with taking the fight directly to the enemy, infantrymen fight largely on foot, with small arms and crew served weapons. Infantry are the most common type of military unit. They are armed and armoured as is common on their homeworld (an Imperial Guardsman will likely be armed with a lasgun and flak armour, while a feudal warrior may have a sword and plate mail). While the infantry is looked down upon by almost everyone else, well trained and well equipped infantry companies tend to have an esprit de corps that is hard to crush. Infantry units can be light, medium, or heavy depending on their composition and equipment, and can come from worlds of any tech level. Light Infantry: Light infantry are highly mobile units whose basic mission is to provide a skirmishing screen ahead of medium and heavy infantry to delay an enemy advance. Fast and lightly armed, they also operate in numerous speciality roles where the use of medium and heavy infantry is uncalled for. Light infantry units can include mountain troops, jungle fighters, skirmishers, raiders, scouts, guerilla fighters, special operations units, and drop troops. Medium Infantry: Medium infantry are the average, workaday infantry units that make up the bulk of the Imperial Guard. They are the tip of the Imperium’s spear, and despite their
 
-121
-
 <!-- page 123 -->
 
 reputations as conscripts and dull cretins, the Imperium would quickly fall apart without their strong backs and sharp eyes. Perhaps the most infamous medium infantry units are the penal legions, divisions of condemned convicts from a thousand penal worlds. Despite the fact that they typically operate in platoon size or smaller units, engineers and sappers are also considered medium infantry thanks to their heavier equipment load-outs and tendency to carry kilos of explosives everywhere. Heavy Infantry: Heavy infantry units are the most heavily armed and armoured units in the infantry. They field heavy weapons, can deal and take massive amounts of punishment, and are typically used to break massive formations and take and hold particularly hard targets. Grenadiers, heavily armed veteran infantry wearing carapace armour and bearing a plethora of grenade launchers, plasma guns, meltaguns, and flamers, are one type. Dedicated anti-armour troops with missile launchers and lascannons are another.
@@ -3422,8 +3182,6 @@ Cavalry units are fielded by feral, feudal, and some industrial level societies.
 #### MeChaniSed inFantry—PoWer level 5
 
 Mechanised infantry, fielded by late-industrial, technological, and Imperial worlds, are well trained and well armed soldiers that travel and fight from transports and armoured troop carriers. They can move faster and the heavy support weapons and thick armour mounted on their troop carriers allow them to hit harder and survive longer. Mechanised Infantry units are typically deployed in support of standard infantry units and, aside from their vehicles, the two types of unit are sometimes indistinguishable. Light Mechanised: Light mechanised
-
-122
 
 infantry are utilised as fast attack units and share many of the screening and harrying duties as standard light infantry. They are usually mounted on lightly armed and armoured troop carriers or armed and armoured motorbikes and trikes, such as the fast attack troops of some Adeptus Astartes Chapters. Medium Mechanised: Medium mechanised infantry are the mainstay of mechanised forces. The Imperial Guard’s mechanized forces are often mounted in the Chimera, an armoured light tank bristling with heavy weapons. Heavy Mechanised: Heavy mechanised infantry are heavily armed and armoured shock troops usually tasked with destroying enemy infantry, cavalry, and artillery units. These units are also commonly used to support armoured and artillery units. They utilise the very heaviest armoured vehicles available, such as the Space Marine Land Raider.
 
@@ -3453,8 +3211,6 @@ Air forces are composed of numerous types of atmospheric and trans-atmospheric f
 
 Once the unit’s size, type, and tech level are decided, the following rules are used to find its four primary characteristics: Power, Unit Strength, Morale, and Movement. Once the unit’s characteristics are recorded, all it needs is equipment and a name and it’s ready
 
-123
-
 <!-- page 125 -->
 
 #### on titanS
@@ -3462,8 +3218,6 @@ Once the unit’s size, type, and tech level are decided, the following rules ar
 The sacred God-Machines of the Adeptus Mechanicus are a rarity on the battlefields of the Imperium. Jealously guarded by the Collegia Titanica, these walking avatars of the Omnissiah are only deployed in the most dire of circumstances, or when the immense firepower of both the Navy and the Guard are not enough to secure victory. They are the ultimate mobile war-vehicles, and due to their might, their value, and their scarcity are rarely seen on the battlefield. Titans, much like Space Marine units, can never be acquired by a group of Explorers through Acquisition Tests alone. Acquiring the service of even a single Titan, let alone a whole legion, should require months of good role-playing and (more than likely) many side-quests as the Explorers prove their need, and their worth, to the Adeptus Mechanicus. If Titans are acquired, each Titan is considered its own unit, with the following profile: Scout Titan (Warhound): Unit Strength 50, Power Level 25 Medium Titan (Reaver): Unit Strength 75, Power Level 35 Battle Titan (Warlord): Unit Strength 100, Power Level 45 Titans do not have Morale, as the God-Machines of the Mechanicus are impossible to break or disrupt. Any Morale Tests they are required to make automatically succeed.
 
 for combat. These unit building rules allow the players and the GM detailed control over the organisation and composition of their forces. For the GM it allows for the creation of detailed NPC enemies, Imperial Guard Units, and mercenary companies. For the players it allows them to determine the exact make-up of their house troops or any special personal military forces they should desire. Power: A unit’s power characteristic is an abstraction of its damage dealt and armour value. Each type of unit has a base power characteristic and two sub-characteristics: Attack and Armour. Power is modified by the unit’s designation (light, medium, or heavy) and tech level as detailed in Table 4-2: Unit Power Modifiers. A unit’s attack is 4d10 plus its Power Characteristic. A unit’s armour is equal to its base Power x2, and works like a character’s armour (see page 134). Unit Strength: Unit Strength is a reflection of how much damage a unit can take before attrition and a breakdown of cohesion destroy it or cause it to desert. Whenever a unit takes damage, it loses a number of points of Unit Strength equal to the amount of net damage dealt. Each unit has a Unit Strength equal to ten percent of the total number of men in the unit. Morale: A representation of fighting spirit and esprit de corps, morale reflects a unit’s cohesion and it’s ability to move and fight in an effective manner. Units that are well supplied, well supported, and have clear objectives typically have high morale. Each unit starts with a base morale dictated by its troop quality as outlined in Table 4-5: NPC Troop Quality (found in the sidebar “Men of Quality” on page 126). As a unit takes casualties and loses unit strength it also loses morale, and if a unit loses enough morale it breaks and flee from battle. Movement: Each unit has a movement characteristic, a number that represents how many kilometres a unit may move in a Strategic Round. A unit’s movement represents the average speed a typical unit moves. If he wishes, a Game Master may adjust a unit’s speed up or down depending on a number of considerations like unit composition, whether it’s a light, medium, or heavy unit, or anything else he feels appropriate. Movement rates for all units are listed in Table 4–3: Unit Movement.
-
-124
 
 ## unitS and FormationS
 
@@ -3499,8 +3253,6 @@ Battalion (Squadron): Battalions are made up of a number of companies of the sam
 
 The varying levels of technological advancement within the Imperium is incredible. One star system could be inhabited by post-stone-age savages while the next system over is peopled with highly advanced Imperial citizens living in a massive hive. To reflect this disparity, there are five general tech levels from which to choose units. Each tech level affects a unit’s effectiveness on the field of battle. Feral: Units from feral worlds come in two varieties, early and late. Early feral worlders are typically neolithic savages gathered up and pressed into service as cannon fodder. These people think of any Explorers they encounter as gods or daemons, and they consider hides and spears to be state of the art. Late feral planets may have advanced primitive cultures of roughly Bronze Age and later technology with metal tools, weapons, armour, and even cultures with complex religious, social, and governmental bodies. Feral worlds can only field infantry units. Feudal: As described on page 308 of the Rogue TRadeR core rulebook, feudal worlds are peopled by debased humans with technology of either just pre or just post black powder levels. These societies have complex religious, social, and governmental bodies, and can field infantry, some artillery, and traditional cavalry units. Industrial: Like feral worlds, industrial worlds come in two varieties, early and late. Early industrial worlds have steamage technology and complex societies, and late industrial societies have discovered the internal combustion engine and have more advanced technologies than early industrial. Early industrial worlds can field infantry, artillery, and traditional cavalry units, typically of very high quality. Late industrial worlds can field all of these with the addition of mechanised cavalry and armour units, although these units may be of primitive or poor quality. Technological: These worlds have societies with technology levels that run the gamut from information age through early space exploration to just a few centuries behind the Imperium. They can field any type of unit. Modern: Modern worlds have access to Imperial technology. They are typically members of the Imperium or close to being admitted, and their societies are every bit as advanced as an average hive world. Modern worlds can field units of any type.
 
-125
-
 <!-- page 127 -->
 
 #### Men oF quality
@@ -3516,8 +3268,6 @@ of their elements are combat oriented by nature. In armour, air forces, artiller
 ## outFitting ForCeS
 
 Now that the units are assembled, the second step of going to war involves equipping them. While hired mercenaries and Imperial Guard units blessedly come with their own weapons, vehicles, and other materiel, when a Rogue Trader raises a unit from scratch he will find himself acting as both warlord and supply officer. Troops need a dizzying array of supplies to operate effectively. Along with weapons, vehicles and armour, units also need food, medical supplies, tools, field equipment, uniforms, and all manner of accoutrement to keep them in top shape. This represents a massive outlay of Thrones, typically more than was spent to hire the men. Rogue Traders outfitting troops have two options available to them to keep costs down: purchasing in bulk or lowering quality.
-
-126
 
 Equipping an outfit or army can be made either a Logistical Goal in a war endeavour or set-up as a background endeavour by the players as they do something more important. If run as a background endeavour, there is always the risk that something goes awry as the job is entrusted to the players’ hirelings. This allows the GM to create any appropriate complications that he sees fit, which may pave the way for other adventures or problems within the endeavour. For more information about war and background endeavours, see the Warfare Endeavour section on page 137.
 
@@ -3547,8 +3297,6 @@ Quality Morale Modifier Poor -1d10 Common 0 Good ‘+1d10
 
 craft or drop pods to ferry everything from orbit to the surface. Once on the surface, units are assumed to have with them the appropriate vehicles, such as tanks, fighter craft, or riding beasts, as fits their unit as these were acquired during the outfitting stage. If the Explorers don’t have the necessary ships and aircraft on hand, or can’t acquire them easily from their dynasty, they will need to contract for passage. A Rogue Trader’s best choice would be an ally or colleague Rogue Trader or Free Captain who specialises in hauling troops. Their ships will already be configured as troop carriers, they are trustworthy, and can typically be had for the price of some favours. Failing that, a Rogue Trader’s next best bet is a private military company specialising in what is known in the business as “voidlift work”, the profession of transporting men and materiel from war zone to war zone. It is important to note that the Imperial Navy may or may not be willing to aid in void transport. This usually depends on a Rogue Trader’s Warrant and relations with the Navy—as an Admiral is more likely to aid a respected Rogue Trader than one who is practically a pirate. However, Rogue Traders are peers of the Imperium, and their ability to requisition aid includes the Imperial Navy. However, the Navy is unlikely to transport non-Imperial forces. Transporting and deploying forces can be made either a Logistical Goal in a war endeavour or set-up as a background endeavour by the players as they do something more important. If run as a background endeavour, there is always the risk that something goes awry as the job is entrusted to the players’ hirelings. For more information on Background
 
-127
-
 <!-- page 129 -->
 
 Endeavours, see InTo The sToRm. This allows the GM to create any appropriate complications that he sees fit, which may pave the way for other adventures or problems within the endeavour. For more information about war and background endeavours, see the Warfare Endeavours section on page 137. Dogs of War
@@ -3560,8 +3308,6 @@ Endeavours, see InTo The sToRm. This allows the GM to create any appropriate com
 ### ations t Regul quipmen 484th E
 
 t carry all antryman mus Imperial inf own that an Let it be kn gh they are imes. Althou son at all t s on his per of these item ly the most ho property of y remain the ssession, the in his po . ith his life ect his kit w er must prot r. The soldi God-Empero s Radiance's specially Hi ny items, e or loss of a Damage to isciplinary in strict d will result and armour, holy weapons . ng execution and includi actions up to XVIII VMMMDCCCLXX m Memorandum to Munitoriu Departmen Uniform Armour and rm Combat Unifo Regimental ts 4x Undershir ks 5x Pairs Soc s Undergarment 5x Pairs Greatcoat alls eather Cover Inclement W s and Laces Combat Boot Armour Blessed Flak ing Gear Load-Bear s Leg Gaiter rame Rucksack Internal F o-bead met with Micr Blessed Hel ance Items apon Mainten tion, and We Arms, Ammuni e Lasgun tandard Issu Blessed S lips 4x Spare C ith Sheath mbat Knife w Bayonet/Co spare clips only) w/4x ol (officers or Las-Pist Auto-pistol and holster renades 4x Frag G intenance Kit Weapon Ma s Field Tool Tool Entrenching Hand axe e Tool Kit Multi-purpos ack Issue Lamp-p Standard ffects Personal E 4x Sandbags Mess Kit Medi-pack Canteen k Canvas Sac Bed Roll s Field Glasse Gas Mask t Laces Spare Boo Rations Dog Tags en) s (per two m l accessorie Tent with al Whistle Primer s Uplifting Infantryman' Imperial ape Adhesive T er Fire Start t Grooming Ki
-
-128
 
 O
 
@@ -3593,8 +3339,6 @@ acquiring a Pacto Militis document. If and when he achieves this, which could be
 
 ow comes the final culmination of weeks or months of planning and hard work, when the troops step off the drop-ships and begin their assault on the enemy. At this point the Explorers have spent long hours mustering and supplying units, drawing up battle plans, and setting the conditions of victory, and now comes the time to commit. However, once combat begins and casualties start to mount, battle lines shift and collapse, and care and caution are lost in the fog of war.
 
-129
-
 <!-- page 131 -->
 
 After spending so long planning their war, the players should desire, and be encouraged to, take active roles in the combat itself. The following are new rules allowing players and GMs as much, or as little, detailed control over their war as they want.
@@ -3614,8 +3358,6 @@ When a Strategic Round begins, the GM and players follow steps similar to those 
 #### Surprise
 
 Due to a number of factors, it is quite possible for one unit to surprise another in
-
-130
 
 Large-Scale Warfare. Before combat begins, the GM should determine if any units are surprised.
 
@@ -3661,8 +3403,6 @@ Nothing strikes fear into the hearts of the enemy like a good old-fashioned char
 
 An air unit conducts Combat Air Patrol by loitering over a battlefield ready to make attacks of opportunity against air and ground-based units, and to provide air support for friendly ground units. A loitering unit can cover an area 50 square kilometres wide, and will intercept any enemy air units it encounters.
 
-131
-
 <!-- page 133 -->
 
 #### dig in
@@ -3695,8 +3435,6 @@ Sometimes, a unit’s best speed simply isn’t good enough. If a unit needs to 
 
 When units move through natural and man-made terrain they gain the benefits of natural cover provided by that terrain. During combat, a unit has a base cover determined by the terrain it inhabits. This cover value is constant until the unit moves to another position in different terrain. Cover points gained by other means such as Loitering air forces or Digging-in are cumulative and stack with the base value given by the terrain. Terrain also impedes a unit’s movement depending on how difficult it is to cross, giving the Explorers and GM one more thing to consider when deploying forces. Sure, that heavy armoured unit could be deployed in heavy terrain. It would have great cover up until the infantry anti-tank squads arrived and blasted the tanks to hell because they were sitting ducks. The five basic terrain types are as follows: • Open Ground: Open ground can be large plains or gently rolling hills, without many trees, rocks, or other obstacles. Open ground grants no cover and does not affect a unit’s movement. • Broken Terrain: Scrubland, ancient ruins, cities that have been pummelled to destruction, snow, shallow marshland, and sand are all examples of broken terrain. Broken terrain offers two points of cover, and reduces a unit’s speed by 25%. • Light Urban: Light urban terrain could be anything from a sprawling feudal city, to an automated factory or small habs. Light urban terrain offers one point of cover, and reduces a unit’s movement by 25%. • Heavy Terrain: Mountain ranges, thick forests, deep snow, and ragged ice fields are all examples of heavy terrain. Heavy terrain offers three points of cover, and reduces a unit’s movement by 50%. • Heavy Urban: Heavy urban terrain is found in hives, aboard space stations, and deep in the bowels of forge worlds. It is extremely dense with numerous hiding places. Heavy urban terrain offers five points of cover, and reduces a unit’s movement by 75%.
 
-132
-
 <!-- page 134 -->
 
 #### Planetary BoMBardMent
@@ -3719,8 +3457,6 @@ successful, the withdrawing unit is able to leave the battlefield at half its mo
 
 Once elements of one unit are within one kilometre of elements of another, they are considered in contact and combat may begin. This doesn’t mean that all combatants are within a one kilometre area, or even that all troops are engaged. It simply means that the units are close enough to see one another and deal damage, and that combat may now be joined in earnest. As stated earlier, when units meet there is always the possibility of surprise if the GM sees fit. While this holds true of “direct fire” units like armour and infantry, artillery and air forces operate in a slightly different manner. “Indirect fire” units, artillery and air forces, can attack from over the horizon and have a range characteristic listed in their description that reflects how far they can reach. For example, a medium artillery unit has a range of 20 kilometres, meaning that it is in contact with another unit when it is within 20 kilometres. These units can attack foes and not be attacked in turn.
 
-133
-
 <!-- page 135 -->
 
 #### a note regarding air ForCeS
@@ -3738,8 +3474,6 @@ Ground units not designated as dedicated anti-aircraft units deal half damage wh
 ## unit attrition and CoheSion
 
 Once combat is joined and casualties begin to mount, a unit’s effectiveness and cohesion begin to deteriorate. For every ten points of Unit Strength lost in combat, a unit loses 1d10 morale. For every twenty Morale lost the unit is –5 to all Characteristic and Skill Tests, and any Explorer operating in a leadership position is –5 to any Command or Fellowship Tests. When a unit reaches half of its maximum morale, it must make a Morale Test by rolling under its base morale to see if morale is broken. A unit that succeeds on its Morale Test continues to fight, but must make another Morale Test if it reaches 25%. If an Explorer with the appropriate skills is embedded with the unit in a command position, he can attempt a Challenging (+0) Command Test to rally the troops and give the unit +10 to any Morale Tests. A unit that fails a Morale Test, or in rare occasions runs out of morale points and is still combat capable, breaks and the remains of the unit flee the battlefield. A unit that sees its Unit Strength completely depleted is considered broken and unusable until replenished, repaired,
-
-134
 
 and resupplied. This does not mean that all soldiers and combat assets have been destroyed, it simply reflects a complete loss of combat effectiveness due to massive casualties and loss of vehicles, weapons, and support. This can be accomplished using Upkeep Tests, but only if the Explorers have the proper resources (such as more men or weapons) available.
 
@@ -3775,8 +3509,6 @@ Using the unit’s vox equipment, the Explorer is able to disrupt the communicat
 
 By turning their massive lances and batteries of macrocannons on a planet and unleashing a storm of deadly ordnance, a ship can perform a Planetary Bombardment. Unspeakably devastating, a planetary bombardment from a single ship can lay waste to armies and cities, while a concentrated bombardment from a battle group can turn an entire continent to ash. Thus, calling in a planetary bombardment should be left up to the Explorers. Calling in a Planetary Bombardment requires an orbiting voidship to enter a dangerously low orbit and hold steady over its target. Once in position, the ship needs to make an Arduous (–40) Pilot: Space Craft Test and an Arduous (-40) Ballistic Skill Test for the bombardment to succeed. If both Tests are successful, the bombardment hits its intended target. If one or both Tests fail, tally up the total number of degrees of failure and consult the scatter diagram on page 248 of the Rogue TRadeR core rulebook. The attack will strike a target in the direction indicated by the scatter diagram a number of kilometres equal to the total number of degrees of failure plus 2d10 away from the intended target. For information, see the Planetary Bombardment sidebar.
 
-135
-
 <!-- page 137 -->
 
 #### rally (Simple or medium)
@@ -3794,8 +3526,6 @@ Sabotage is performed by sappers, guerrilla fighters, and engineers and attack a
 #### triage (Simple)
 
 Triage reflects the efforts of the unit’s medics and chirugeons to treat casualties throughout the combat as quickly as possible. With a Hard (–20) Medicae Test, the Explorer can reduce lost Unit Strength by half and lost morale by one-quarter. This only applies to damage suffered during the previous Strategic Turn.
-
-136
 
 #### unsecured Supplies (Simple)
 
@@ -3827,8 +3557,6 @@ n the 41st Millennium, the business of waging war is just like that of any other
 
 While very similar to standard Endeavours, War Endeavours have some distinct structural differences that set them apart. Like standard endeavours, they come in three sizes and are composed of numerous smaller objectives comprising both combat and support activities. This mix of fighting, planning, and deal making is a reflection of the complex nature of waging war, especially from the point of view of its generals. Where War Endeavours differ from standard Endeavours is in their structure, and in the fact that they can be designed by GMs or players. GMs can use War Endeavours to build story arcs for his players to take part in. In this case, GMs are fully responsible for their design of these Endeavours. The players have no part in choosing the strategic goals or the victory conditions, and very little control over the logistics and tactical goals except as they pertain to the players’ stated roles. Players designing war campaigns do so under the guidance of the GM, and are fully involved in every level of the Endeavour’s design save for the construction and deployment of NPCs and NPC units such as mercenary companies, enemy belligerents, and forces of the Imperial Guard. GMs will also be responsible for assigning each component objective a Victory Point value, as well as assigning one to the Endeavour at large. Players are responsible for stating the strategic goals and victory conditions, as well as laying out the logistics and tactical objectives. Also, depending on whether they are hiring mercenaries, raising Imperial Guard units, or building an army from scratch, they may also be responsible for designing their own military forces using the rules earlier in this section. GMs and players should use the following checklist to create a quick outline of their Warfare Endeavour. This will allow them to ensure everything gets done and their war goes off without a hitch. • Declare Strategic Goals: Here players state the objective of their war and what they hope to gain from pursuing it. The amount of ambition exhibited in the strategic goal can suggest the actual scope of the war. Deposing a planetary governor is a much smaller
 
-137
-
 <!-- page 139 -->
 
 task than cleansing an entire system of xenos scum. • Determine the Scope of the War (Brushfire, Campaign, Theatre): After declaring their strategic goals, the GM or players now decide how large the scope of the war will be. The scope of the war will determine the number of logistics and tactical goals required, as well how much the war will cost and how great the rewards will be for success. • Declare Logistics Objectives, Tactical Objectives, and Victory Conditions: Each size of Warfare Endeavour requires a certain number of logistics goals, tactical goals, and victory conditions to succeed. These objectives are similar to objectives in standard Endeavours, and will have varying degrees of difficulty and importance to the Endeavour. • Tally up Achievement Points: Like in regular Endeavours, Achievement Points are collected throughout the Endeavour by completing logistics and tactical objectives and any side adventures added to the Endeavour by the GM. Each component objective provides a set number of Achievement Points, dictated at random by the GM or by dividing the total Achievement Point value of the Endeavour as outlined in Table 4-7: War Endeavour Scale. • Assign Appropriate Warfare Themes to the Component Objectives: Assigning themes to logistics and tactical objectives can further clarify the kinds of resources and skills needed to complete them. By referring to the themes, players can decide what characters, equipment, and resources would be best suited to specific objectives. This increases the chances of success of the component objective, as well as the Endeavour on the whole.
@@ -3844,8 +3572,6 @@ Logistics objectives make up the bulk of any War Endeavour, and include all non-
 #### taCtiCal oBjeCtiveS
 
 Tactical objectives are the actual combat components of a War Endeavour. They are belligerent actions taken by the players directly, or by their proxies, in pursuit of their stated strategic goals. Tactical objectives tend to be rather specific, and involve things like gaining air superiority, disrupting enemy shipping and logistics, sabotaging enemy infrastructure, and full-scale combat.
-
-138
 
 #### War endeavourS and ProFit FaCtor
 
@@ -3893,8 +3619,6 @@ Endeavour Size Victory Points Required Brushfire 2000 Campaign 3000 Theatre 4500
 
 There are few things sweeter than a hard won victory. Players can declare themselves victorious in their Warfare Endeavour when they have accumulated the required victory points and met all stated victory conditions. While the players can afford to fail at one or two of the Endeavour’s component objectives, as the victory point deficit can be made up with side quests, they absolutely have to meet their stated victory conditions or the Endeavour will fail. Aside from the loss of lives and money, losing a war may have all sorts of associated deleterious effects on the Rogue Trader, his associates, and possible even his dynasty. His reputation among his colleagues and any investors may be irreparably harmed, as no one likes a loser. He could be pursued by forces that vanquished him, hounded across the Expanse with demands for reparations or threats of revenge. He could even in very rare cases when working for or closely with Imperial forces, lose his Warrant of Trade altogether. He could see it revoked by the Administratum for any number of real or trumped-up grievances as the leadership of the Imperium hates looking bad and having their resources and good graces squandered by poor commanders. In the event of a failed Warfare Endeavour, the GM should feel free to impose any and all penalties on the players as he sees fit. After all, no one can wage war and not suffer consequences.
 
-139
-
 <!-- page 141 -->
 
 ## Appendix of Vehicles T
@@ -3919,8 +3643,6 @@ Spacecraft: See above. Breaching Vehicle: The Shark is designed to forcibly boar
 
 Slightly smaller than an assault boat, Starhawk-class bombers are slower and less armoured. Instead of troops, they carry a payload of plasma bombs, armour-piercing missiles, and (in some cases) torpedoes. The Calixis-pattern has forward racks for up to 10 large anti-ship missiles with powerful krak warheads, and mid-bays containing multiple bomb-firing cylinders. Starhawks launch volleys of missiles at precise targets on an enemy ship, then close and make “bombing runs” on the hull, pumping out flurries of plasma warheads. Crews often to fifteen man these weapons as well as less-potent armaments designed for defence against starfighters and incoming missiles. Like the Fury interceptor that often accompanies it, the Starhawk has cramped living quarters that allow these spacecraft to be used for extended assignments. Starhawk bombers are typically organised into squadrons often craft. Type: Spacecraft Tactical Speed: 15m/10 AUs Cruising Speed: 1,800 kph/ 6 VUs per Strategic Turn in Space Manoeuvrability: –10 Structural Integrity: 45 Size: Massive Armour: Front 35, Side 35, Rear 30 Carrying Capacity: Forward rack of 10 anti- Crew: Pilot, Co-pilot, 5 Gunners, Bombardier, Tech-Priest Enginseer ship missiles, rear bays with 40 plasma bombs
 
-140
-
 <!-- page 142 -->
 
 #### Weapons
@@ -3934,8 +3656,6 @@ Spacecraft: See page 137. Bomber: See page 137. Reinforced Hull: When a vehicle 
 #### iniquity-Pattern SWiFtdeath Fighter
 
 These voidcraft are of an ancient design, still favoured by the Dark Powers for their flexibility in combat. Fast, agile, and deadly, Swiftdeaths are the eternal nemesis of the Imperial Fury interceptor. However, even as their manoeuvrability gives them an edge against their foe, their comparatively fragile design and smaller armament just as often proves their downfall. There are many variants of Swiftdeaths in the galaxy, but the one most commonly found in the Koronus Expanse is referred to the “Iniquity-pattern”—although there is no evidence to suggest it originated on that cursed moon. These Swiftdeaths are equipped to operate competently in atmospheres as well as space, though their performance still degrades. Type: Spacecraft Tactical Speed: 30m/25 AUs Cruising Speed: 2,750 kph/ 11 VUs per Strategic Turn in Space Manoeuvrability: +15 Structural Integrity: 30 Size: Enormous Armour: Front 34, Side 32, Rear 28 Carrying Capacity: None Crew: Pilot, Co-pilot
-
-141
 
 <!-- page 143 -->
 
@@ -3971,8 +3691,6 @@ None
 
 Dreadclaw Assault: If used as a drop pod against a planetary surface, the Dreadclaw is launched and travels directly downward towards the target planet (counting it’s tactical speed as 100 AUs) until it hits the ground. They cannot engage in manoeuvres, although provided they are at least 500 km above the planet’s surface, their destination may be changed in-flight to any location within 25 km of the original destination. All shooting at a drop pod suffers a –30 to hit while in flight. When landing, the drop pod picks a set destination, then scatters 2d10 metres in a random direction. Once landed, the Dreadclaw may take off and operate as a skimmer, even exiting the atmosphere to return to space. The Dreadclaw may also behave like an assault boat in the void.
 
-142
-
 <!-- page 144 -->
 
 Feral Machine Spirit: The Dreadclaw is a cunning foe to face. All shooting against it suffers an innate –10 penalty as long as it is mobile. This does not stack with the penalty from Dreadclaw Assault. Breaching Vehicle: The Deathclaw is designed to forcibly board enemy starships, and has powerful phase-disruption field to cut through a hull. The Deathclaw may afix itself to a starship’s hull without testing, and takes 2 Full Rounds to burn through. Availability: Extremely Rare if allied with Chaos Reavers.
@@ -4000,8 +3718,6 @@ The Darkstar is a sleek vehicle with the distinctive blade-like wings and divide
 #### Special rules
 
 Pilot Operated Linked Weaponry: All weapons classified as “Pilot-operated” may all be fired by the pilot as one shooting action, at targets no more than one AU apart. Roll for hits and damage separately. Spacecraft: See page 137. Supremely Manoeuvrable: When increasing the distance of a turn in space, the Piloting Test for a Darkstar is always Challenging (+0), no matter how extreme the turn. In addition, a Darkstar may turn after moving 3 AUs, rather than 4. Holofield: All shooting attacks against a moving Darkstar suffer a –20 penalty to hit. Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit chart generated by Righteous Fury.
-
-143
 
 <!-- page 145 -->
 
@@ -4032,8 +3748,6 @@ Spacecraft: See page 137, with the modification that this vehicle can only opera
 #### ork aSSault CraFt
 
 Orks, more than any other race, are more than willing to use other races’ equipment—with suitable “improvements,” of course. This is especially true with their assault boats, many of which are scavenged Imperial craft. To use an Ork Assault Craft, use the Shark Assault Boat, but increase its front armour to 50, decrease its rear armour to 25, and replace its weapons with four Grot-operated Bigga Big Shoota Turrets.
-
-144
 
 <!-- page 146 -->
 

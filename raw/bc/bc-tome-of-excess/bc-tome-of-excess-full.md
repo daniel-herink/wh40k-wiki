@@ -11,15 +11,13 @@ body_font_size: 10.0
 
 <!-- page 1 -->
 
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+
 
 <!-- page 2 -->
 
 ## ROLEPLAYING IN THE GRIM DARKNESS
 
 ## OF THE 41ST MILLENIUM
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 3 -->
 
@@ -145,8 +143,6 @@ answers to rule queries, or just to pass on greetings, visit us online at
 
 #### www.FantasyFlightGames.com
 
-2 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 4 -->
 
 ## Contents
@@ -154,8 +150,6 @@ answers to rule queries, or just to pass on greetings, visit us online at
 Introduction
 
 #### Chapter III: Princes of Pain
-
-3 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 5 -->
 
@@ -199,13 +193,9 @@ Here players gain new rules for social encounters and expanded Interaction guide
 
 As the Heretics gain in power and infamy, they turn their attentions to gaining the support of the pirate clans of the Ragged Helix to further their quest of escape from the Vortex. This adventure takes them to the pleasure palaces and depraved lords of this asteroid chain, where the players seek out necessary aid to prepare their own Black Crusade against the hated Imperium. Such aid cannot be won with sword and blood, however, and requires enticement and persuasion of a more subtle but no less dangerous approach. Should the players attain the aid of the pirate lord, their goals become one step closer; should they fail, they might remain as slaves in his sensory-dens forever.
 
-4 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 6 -->
 
 The Birth of Sublime Torment • The Path of Temptation • Servants of Sensation • Myriad Excesses • Slaanesh and the Long War
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 7 -->
 
@@ -241,8 +231,6 @@ The darkest moment of Eldar history—the Fall—is chronicled as a cautionary t
 
 For most of the remaining Eldar, the birth of Slaanesh and the fall of their civilisation marked a profound change in the course they would take, not only through history, but also as a people. Retreating to their craftworlds, they forged a new way of life, defined by discipline and a determination to fight back against their doom and survive. This resolve was bolstered by fear, which brought the overwhelming majority of those who resisted change in line. Slaanesh was not content with the souls he had harvested in the moment of his birth. He continued to seek out the remaining Eldar, savouring the succulent taste of
 
-6 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 8 -->
 
 each soul he claimed. For a member of a race once so proud and seemingly eternal, the thought of being snuffed out forever to nourish a twisted god was terrifying. That it was a deity of their own creation only served to magnify the horror.
@@ -262,8 +250,6 @@ The powers of Chaos hold sway over so many not because they represent some esote
 laanesh can see his hand at work across the galaxy in countless ways. The joy a parent feels when a child is born, the pride a commodore feels when his fleet executes a cunning battle plan, the stirring of a lover’s heart when in the embrace of a paramour, the heady rush of relief that reminds a soldier how good it feels to be alive after an unexpected skirmish—all of these sensations, on some small level, are pleasing to the Master of Delights. They are not enough. Though the decimation of the Eldar and his pursuit of the remaining few of their race is a source of great joy to Slaanesh, he has much, much grander desires to fulfil.
 
 Every breath is an opportunity to take in a new scent. Each glass raised is a chance to savour a new flavour. On every battlefield, each chainsword blow can elicit a never before heard pain-filled scream. From his glittering palace, the Lord of Excess revels in each new sensation discovered. He guides and directs the inhabitants of the galaxy to push ever onwards
-
-7 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 9 -->
 
@@ -289,8 +275,6 @@ Temptation is a weapon just as powerful as a chainsword or boltgun. Traps can be
 
 The Ecclesiarchy use stories of wayward souls like the Heretic Cardinal to try to warn their servants of the dangers of temptation, drawing from the crazed descriptions of the Dark Prince’s domains and minions that are related in such tales. It matters not if these accounts have any basis in real experience or if they are purely mad ravings brought on by fever or drugs. Real or imagined, they are powerful tales for protecting the simpleminded from, among other things, dreams of wealth and the pleasures it can buy.
 
-8 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 10 -->
 
 #### Beauty in Darkness
@@ -312,10 +296,6 @@ Mad ravings from those who claim to have seen into the beyond say that if an int
 Those who are able to lift their heads from the wine cast their gaze more closely on the islands and see them for what they are—hunched giants holding aloft great tables heaped with extravagant feasts. Exotic fruits, rich breads, and meats of every kind are present. Swimming to these islands is perilous, and many whose senses have become wine-addled sink beneath the waves, joining the countless others who have slipped beneath the carmine liquid. For the ones that make it, the reward is astonishing. Each bite is better than the finest meal they have ever experienced. Each morsel is a decadent delight for the tongue. Faster and faster the wayward consume the food. The voracious eater forces handful after handful down his throat. In his blind need to consume, he does not notice that some of the meat comes from carcasses with an all-too-familiar form. Even if he were to somehow stop forcing food into his own stomach long enough to recognise the fate that awaits him, he could not stop. Given completely over to gluttonous indulgence, the mortal only stops eating when his body fails and he finally collapses into the feast, awaiting the next hungry diner.
 
 Slaan esh, g ive m e powe r To make my bla de re d And I w ill mak e my enemi es Com e to m e, aga inst t heir w ill. Look at m e Slaa nesh! Let me pl ease y ou!
-
-9
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 11 -->
 
@@ -347,8 +327,6 @@ Her dance was coming to a close , and he began to weep. He gathere d the materia
 
 “You need to fe el it completely. N othing can exist b etween you and it.” She drew forth a thin, glistening blade and put it in his eager hand. “ Peel away the layer s, and experience ultimate sensation .” She turned and padded away, sm iling at the wet, ha cking sounds and the low mo ans that filled the room. Her voice w as a whisper. “A nother offering fo r you, my master o f tormented desir es.” Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
-10
-
 <!-- page 12 -->
 
 ## AN EXCESS OF ACHIEVEMENT
@@ -366,8 +344,6 @@ Life in the 41st Millennium is hard, short, and brutal. For many, each day is a 
 Upon emerging from the delightful torments of the previous five domains, anyone who could resist the seduction placed before them at this point would surely become legend. Awaiting the beleaguered traveller, say the whispers of those depraved wretches languishing in perfumed palaces and pleasure dens, is a vision of sublime peace. All struggle is surely a thing of the past. All torment a distant memory. Here is a beach of softest sand, warmed by the rays of a golden sun. Gentle breezes push scattered clouds through a perfect azure sky. Music is carried on those same breezes, soothing the spirit. The ground itself rises up and caresses the body of the weary wanderer. Cherubs begin to remove armour plates and burdensome belongings. Coalescing from the salted mists of the waves that break upon the shore, figures with placid features and soothing hands approach and rub tired muscles. The memories of an arduous journey fade into nothingness. Peace is the wanderer’s at last.
 
 It is peace eternal if the will is not strong enough to snap consciousness back to reality. Determination sends the placid apparitions screaming back to the seas. Resolve collects displaced armour and other possessions. Herculean effort forces the few strongest invaders to rise up and approach the final destination. The Palace of Pleasure lies ahead, and surely any who could pass through the six trials is prepared for what awaits.
-
-11 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 13 -->
 
@@ -397,8 +373,6 @@ g. tigation ongoin manse. Inves
 
 ++++++ vex me. Me, 8.05: It continues to Entry D235, H much as the hive has seen! As the finest gourmaster ter for the must record the mat it pains my pallet, I footsteps. It ttempt to follow in my gastronomes who a de to properly l, six courses in solitu was a normal mea This time... ah, these favourite dishes. capture each of helming. as sublime and overw I lack the words. It w chefs insist ing before, though my It was beyond anyth tion dictates my standard prepara they had followed gs, thieves all s. They are but ratlin exactly as alway ing. They must ow little of proper din of them, and kn t imagine The tastes... I canno have done something. courses but m again. Recreated the not experiencing the nome, and I Kellum, master gastro to no avail. I am he same since ust... nothing tastes t will prevail! I m t all. Meals are is bland, no flavour a that night. All ay should y. I fear I may waste aw plebeian and unworth ering. the hive would be stagg I falter. The loss to
 
-12 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 14 -->
 
 ## DAEMONS
@@ -416,8 +390,6 @@ Each Keeper of Secrets is a unique and incredibly powerful being, second only to
 These Daemons know that physical pleasure has its limits. A victim can only be pushed so far before its body becomes numb to the sensations to which it is exposed, be it a lustful caress or the pain of impalement on a claw. It is the ability of a Keeper to find inroads to the soul that makes it the most dangerous of foes. Even in the midst of a fight to the death, a Keeper’s foe may find himself straying too close. Thus drawn in, he may fall victim to the whispered promises of otherworldly delights and secrets of pleasures undreamt of that pass from Daemon lip to mortal ear. Intrigued for even an instant, a warrior can find that he has lost the battle and laid down his arms without realisation. Many such are summarily beheaded or eviscerated by the Keeper. The most promising are taken into the tender embrace of the Daemon and brought back to Slaanesh’s realm, where they receive attentions of which few mortals ever dream.
 
 Keepers also fill the role of generals of the armies of the Dark Prince. Towering above the slinking and writhing hordes of Daemonettes, Fiends and other lewd beasts, the soft flesh of their seductive forms at odds with their wicked blades and other implements of war, they give pause to enemy aggressors who are both attracted to and repulsed by what they see. The power of their intoxicating beauty has proven a more devastating weapon than artillery barrages or lascannon batteries time and again, ending many battles before they have properly begun.
-
-13 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 15 -->
 
@@ -438,8 +410,6 @@ It is the nature of Slaanesh, however, that even this great accomplishment is mo
 Handmaidens of Slaanesh, Bringers of Delight, Silken Thorns of Ecstasy Heralds of Slaanesh are unlike the heralds of other gods. While they do lead packs of lesser Daemonettes into battle at times, their true value to the Lord of Excess is not realised alone on the field of battle. They surround their exquisite prince in his inner sanctums, fulfilling his desires, acting on his every whim, and, perhaps most importantly, acting as his emissaries of worldly delights. They carry his plans to the mortal world, often directly interacting with cults, leading their unholy rituals, planting the seeds of desire and corruption, and gathering tales of new opportunities for the Dark Prince to spread his influence.
 
 When they do join their lesser sisters in excursions of slaughter and warfare, the entire band enters a state of blissful psychic union that pushes their physical bodies beyond normal limits. The Daemonettes and their Herald become a blur of claw, skin, and carnage. With incredible grace, unearthly speed, and unholy clamour, they descend upon their entranced victims, cutting into flesh and fulfilling many a mortal’s darkest, final dreams. It is a death that so very few have the pleasure to experience, but the Heralds of Slaanesh are devoted to offering it to as many as they can.
-
-14 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 16 -->
 
@@ -464,8 +434,6 @@ Swift Carriers of Blissful Death, Whips of Slaanesh, Degraded Ones Sharing some 
 The majority of Steeds are paired up with Daemonettes to form the ranks of the Seekers. This deadly combination of beauty, claw, and passion rides at the vanguard of many Slaanesh legions, sweeping away opposing scouts and other light resistance. Some who stand in the path of Seekers are spared destruction and are allowed to join the armies of the Dark Prince, if they show the proper
 
 appreciation and desire.
-
-15 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 17 -->
 
@@ -507,8 +475,6 @@ The sheer delirium these warbands enter into has dark ramifications for the gala
 
 There are countless ways to come to know the glory of Slaanesh. Some mortals are simply tired of the suffering they experience daily in a merciless, unrelenting galaxy and want some sort of reward for enduring the ceaseless pain. Others enjoy a life of privilege already, but refuse to be satisfied with what they have. There are even those who simply cannot seem to resist certain actions or sensations, from listening to screams of tormented captives in torture chambers, filling their bodies with neurostims, or obsessively staring at walls of a particular shade of mauve for hours on end. From the most grand ambitions to the most seemingly innocent desires, anything that causes the slightest pleasure in a mortal is an opening through which the Dark Prince to make his presence and influence felt.
 
-17 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 19 -->
 
 Last Song e could feel little at all s. H ad no concern but Balthax h towards him, ross the ruins eys charged ac r and his lack ld The Inquisito the ritual, but he cou from im, exhausted rs lay about h ece. His followe e his masterpi g this would b ation, knowin except anticip he hab-city whilst they oss t s minstrels acr gh, playing a den long enou They had hid through him. ower vibrating feel the new p rewarding. ore e finale even m d only make th earance woul m, but his app uncovered the art. Ortiz had practiced the
@@ -533,8 +499,6 @@ No matter what the stories say, or which are to be believed, such existences are
 
 tlings of 4: I have it. The ra Entry D243, H17.3 tion from . They kept the informa course were to blame d they hope chen servitors, how di me. One of the kit ts arm, plain he fresh scarring on i to keep it secret? T d burned itself ilings above me. It ha as the crystal ce carving aring plate next to the against the glassteel se n, I will Kellum prevails! Soo boards. I have it. ratlings. rst, I practice with the capture it again. Fi
 
-18 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 20 -->
 
 ## Myriad Excesses
@@ -554,8 +518,6 @@ It is not just a reprieve from suffering that lures so many toward their doom in
 Obsession is not the exclusive province of the wealthy or powerful. A mind and body with no access to luxury can take delight in things that more prosperous individuals would never even notice. Something as simple as the sound of wood crackling in a fire, or the sight of drool forming patterns as it soaks into cloth, or even the taste of freshly cut fingernails can be the focus of an obsession. All that is required is a desire for more and a willingness to put aside restraints and limits. Neighbouring homes are made from plenty of wood that can burn, and the people inside them have mouths filled with drool that can be coaxed out, and fingers that have plenty of nails to eat. It is a simple thing to indulge, especially once all attention is given over to the obsession and other regards are ignored.
 
 Regardless of the craving, though, there are limits to how far a mortal can take his obsessions. There are actions and sensations that only a dark mind aided by powerful allies can experience. With the right mutations, fingers can become ethereal tentacles able to pass through the skull and absorb the pleasurable memories of others directly. Given the right ritual devices infused with Warp energy, a bold mortal can distil the fears of a tortured captive and create an exquisite libation not found in even the richest banquet hall. In exchange for as trifling a thing as a soul, a person can be given the power to be able to heal any wound instantly, allowing him to live over and over again through the experience of cutting out his own organs. All these sensations and so very many more are open to those with the desire to embrace obsession through service to the Master of Excess.
-
-19 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 21 -->
 
@@ -585,8 +547,6 @@ Across the galaxy, billions of souls give themselves over to Slaanesh through co
 
 Such recognition comes with a price the chosen are glad to pay. Their souls are forfeit, but the lure of possible immortality makes this price a pittance. To stand at the grand stage with the Lord of Sensation, in a life forever onwards dominated with unquenchable desires, is the one desire fulfilled.
 
-20 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 22 -->
 
 ## AN UNEASY BROTHERHOOD
@@ -600,10 +560,6 @@ Entry D263 , H19.90: Th e dinner is abo ut to begin. All of my ri vals, all of t
 H22.52: It was not enoug h. My tears ma ke rivulets down my ash en cheeks. The scent... it calls to me. It needs more fro m me. It needs to come from m e. I now understand fully. I am Kel lum, the finest g ourmaster of the age, afte r all. Nothing b ut the best can ever suffice.
 
 One day this uneasy brotherhood may break. Should it happen, it is likely the intensely diametrical opposition between these two powers is the cause. Khorne, perhaps, his bloodstained fur bristling with the final insulting innuendo, rises from the Brass Throne, and axe in hand, leads his forces against his hated rival. Slaanesh, raptured that his foe has given into his desires, welcomes delights of the clash that follows. Even if Khorne should throttle the Lord of Pleasure until Slaanesh teeters on the brink of oblivion, the final satisfaction would be the Dark Prince’s, for what could surpass the ultimate sensation of a god feeling his own last breath pass through his wicked, smiling lips?
-
-21
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 23 -->
 
@@ -621,8 +577,6 @@ erfection is normally an impossible goal to achieve. Life is finite, and there i
 
 The Emperor’s Children and other Space Marines whom the Dark Prince released from the shackles of Imperial dogma have had thousands of years to revel in their freedom. Like all the warriors who fought the Emperor’s tyranny, these Chaos Space Marines have a burning hatred of the Emperor and his simple minions smouldering within them. Unlike those others, they have found pleasure in the intensity of this hatred, and this has shown them the value of an existence in the borders between realspace and the Realm of Chaos. There they are free to linger over an emotion, to savour the sensations of the passions they feel. They can expose themselves to delightful torments, immerse themselves in debauched distractions, and experiment with new and gratifying ways to pursue their desire for revenge. Let Khorne be content with simply killing, or Tzeentch with his black schemes. A warrior of Slaanesh has much more interesting things to do to his enemies than merely ending their lives, and within the timeless realms he and his subjects can experience and experiment with them all.
 
-22
-
 Investigation Log, D281, H8.00:
 
 Initial examiniation proceeding. The entire wing seems burned away. Two apparent ignition sites detected. The bodies in the first one look long dead, though further dissection will give more exact necronage. None match genome of the resident K/Lim. Partial matches though found with several other personages reported missing.
@@ -633,8 +587,6 @@ There were ragged marks on the walls and ceiling akin to fine chainsword cuts. U
 
 Further auspex work needed here; there is an unfamiliar scent in the air that must be identified.
 
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 24 -->
 
 ### For the Glory
@@ -642,8 +594,6 @@ Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 of Chaos • New Player Archetypes • Excessive Armoury • Living Mounts • Expanded Minions • Expanded Rites
 
 ### and Rituals
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 25 -->
 
@@ -674,8 +624,6 @@ These Archetypes are designed for more advanced players and represent powerful v
 The advanced Archetypes in this section include illustrations of some of the ways a player can portray each in Black Crusade. Of course, these should be considered guidelines and suggestions, not directives or mandates. If a player comes up with his own backstory and character personalities, he should feel free to work with the GM and explore them to make for a better game.
 
 The Chaos Space Marine veterans introduced in this chapter are roughly equivalent to a beginning Chaos Space Marine character with an additional 3600 experience points. The Human characters are both roughly equivalent to a beginning Human Disciple of Chaos with an additional 4600 experience points. See pages 48 and 50 of the Black Crusade Core Rulebook for starting abilities for Chaos Space Marines and Human Heretics.
-
-24 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 26 -->
 
@@ -713,8 +661,6 @@ The Emperor’s Children are now but shadows of their former glory, and countles
 
 The Chaos Space Marines of the Emperor’s Children eagerly serve any master willing to indulge their appetite for barbarous rites and decadent vices. They pursue such acts with a singular and terrifying intensity, which owes its dark genesis to their many years of rigorous training and self-discipline before their fall. Now unfettered, their repressed urges and super-human physiques offer countless possibilities of unspeakable cruelty and ecstasy in equal measure. The most vicious and imaginative of these warriors often rise to lead their own debased warbands, and the tales of their appalling atrocities and excesses serve as a dire warning to all who encounter them.
 
-25 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 27 -->
 
 Nearly six centuries ago, one such warlord, known as the Dread Carnethras, led the members of this depraved Legion in a sudden frenzy of brutal assaults against Imperial vessels in the Calixis and nearby sectors. The callous ferocity of the attackers overwhelmed entire merchant fleets and left only ruined and desecrated hulks in their wake. However, this carnage would soon pale in comparison to the horrors discovered inside the wrecks themselves.
@@ -736,8 +682,6 @@ The Word Bearers are amongst the most fanatical and devoted servants of Chaos. W
 The Legion’s Primarch was Lorgar, and he was both a mighty warrior and a peerless orator. His impassioned speeches were as powerful a weapon as any the Legion possessed; his words alone converted millions to the Imperial truth. On each planet it brought into compliance, the Legion left cities utterly devoted to the worship of the Emperor and erected great cathedrals and monuments to his eternal glory. Yet subsequent events have cast doubt on this glorious legacy, and it is possible that the Legion secretly planted seeds of treachery and corruption on many of the worlds it liberated.
 
 The Word Bearers are believed to be among the first of the Traitor Legions to submit to Chaos. However, the motivations behind their unholy devotion and the events surrounding the Legion’s resulting treachery are now lost to history. Many claim their Primarch’s hubris or the beguiling words of Horus led the Legion astray, while others believe that some forbidden truth, or an ancient flaw or heretical practice from
-
-26 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 28 -->
 
@@ -769,8 +713,6 @@ One of their most well-known atrocities took place during the March of Cardinal 
 
 As the Cardinal brought his sermon to a close, the great wooden doors slammed shut and the air within the cathedral suddenly split asunder as the raw power of the Warp spilled out into the assembled masses. Cardinal Lorn and his retinue were instantly slain and hundreds were trampled to death as the panicking worshippers desperately attempted to escape the ravening entities that tore into the screaming throngs. The resulting havoc from the Daemons’ murderous rampage and the sudden death of the Cardinal and his attendants threw the populace into turmoil. Only the efforts of Inquisitorial agents and the timely intervention of an Adeptus Astartes strike force were able to eventually save the planet from a massive Warp incursion.
 
-27 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 29 -->
 
 ## Noise Marine
@@ -795,8 +737,6 @@ The most beloved way for a Noise Marine to indulge this craving for deafening so
 
 Noise Marines are completely devoted to the Prince of Pleasure, and the unfettered depravity with which they worship their foul patron is infamous among his many followers. Though their brutal attacks rarely leave any survivors, these Traitor Marines occasionally require sacrifices in their unspeakable rituals to
 
-28 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 30 -->
 
 #### Noise Marine
@@ -820,8 +760,6 @@ Cacophonous Chorus: Disdaining all thoughts of material gain or honour, these se
 Xenoticants: There are many forbidden xenos artefacts and devices within the Screaming Vortex capable of bestowing indescribable sensations on all who dare wield or even look upon them for any length of time. Noise Marines frequently encounter such items in their travels, and many even develop a taste for these exotic delights and inhuman vibrations. Yet their pleasure often turns to obsession as these warriors attempt to contrive ever more imaginative and novel ways of incorporating their discoveries into their ceaseless indulgences. The other inhabitants of the Vortex refer to them as Xenoticants, and their frantic mania can be either a boon or a bane to those who become entangled in their endless passion for additional relics and alien sensations.
 
 Choir of Aberrance: These cruel Noise Marines demand tribute in the form of slaves, which they then incorporate into their own horrific glorifications of the Prince of Pleasure. Each captive is fitted with a bizarre array of sonic amplifiers and vox speakers, which cause the recipient great pain and amplify every tortured cry and terrified gasp to skull-shattering heights. Thus prepared, these pitiful creatures accompany their masters into battle, staggering behind their captors in vast processions bound together with golden chains each adorned with savage and delicate hooks. There, the many cries of intolerable agony, encouraged with blows from cruelly barbed and toxic lashes, rise together in screeching and discordant adulation for the many pleasures of Slaanesh.
-
-29 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 31 -->
 
@@ -851,8 +789,6 @@ A Dark Apostle arrayed for combat is an imposing sight, with ancient armour ador
 
 To Chaos Space Marine Dark Apostles, the glorious Ascension to the blessed state of Daemonhood represents the ultimate pinnacle of achievement, and they toil diligently in the hopes that their Dark Gods may one day grant them such a magnificent reward. Though Dark Apostles frequently ally with powerful Warlords and Champions of the Warp, their true loyalty is to Chaos, and nothing can be allowed to stand in the way of their heretical crusade.
 
-30 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 32 -->
 
 #### Dark Apostle
@@ -872,8 +808,6 @@ Prophet of Destruction: These Dark Apostles embody fanatical hatred and serve as
 Voice of Defiance: A Voice of Defiance thrives on rebellion, and champions his beliefs to the very darkest corners of every realm that refuses his corrupt teachings, forging his followers into a weapon of fanatical resistance in the name of Chaos. Every word that issues from his mouth drips with treachery and malice, and he incessantly urges his followers to martyr themselves in order to prove their sorrow for past transgressions and the depths of their newfound devotion. Once the world is consumed in the fires of anarchy and mayhem, and his debased followers have sacrificed themselves for their heretical beliefs, the Dark Apostle moves on to the next world and begins the process anew.
 
 Malefic Consul: Knowledge is power to the servants of Chaos, and a Malefic Consul knows well the power such knowledge has to manipulate the weak and empower the strong. Operating as sinister guides and veiled whisperers, these servants of Chaos use their abilities of coercion to sway the weak and influential, and delight in witnessing their victims unwittingly sowing the seeds of their own doom. These insidious demagogues foster vast networks of informants and confidants to aid in this task, utilising every influence at their considerable disposal to bring about their nefarious ends and only revealing themselves when victory is at hand.
-
-31 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 33 -->
 
@@ -933,8 +867,6 @@ devotion, and believe such power would forever immortalise them among the most f
 
 rather die than forsake their obsessions and freedom.
 
-32 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 34 -->
 
 #### Pirate Prince of the Ragged Helix
@@ -954,8 +886,6 @@ Gore Ravager Barook: One of the greatest luxuries is the ability to kill indiscr
 Theronsaen the Alluring: This beautiful raider is rumoured to possess an insatiable penchant for taking captives that rivals even that of the cruel, piratical Eldar. The most miserable of her prisoners die within a few days of their arrival in her pleasure pits, unable to survive the endless acts of ecstasy and agony enacted on their emaciated frames. Those who survive their ordeal are passed through the six sacred chambers were they undergo the sadistic attentions of Theronsaen herself and her vile Painsmiths, before competing for the honour of joining the pirate’s degenerate retinue.
 
 Lord Vitallias: Many Pirate Princes enjoy dining on delectable delicacies and partaking in lavish banquets, yet few can match the voraciousness of Lord Vitallias. Not content with the limitless bounty of his feasting hall, his harvester fleet relentlessly plies the Vortex in search of exotic morsels and individuals to tease his depraved palate. The horrifically corpulent Prince relies on a coterie of highly skilled hunters for this task, while the tastiest and most unusual specimens are kept alive in his nurturing holds for years as their flesh is harvested again and again.
-
-33 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 35 -->
 
@@ -987,8 +917,6 @@ Flesh Shapers, however, are entirely focused on their own sensations and—while
 
 Flesh Shapers envy the power Slaanesh and his daemonic servants have over their physical forms, and their ability to fulfil their degenerate desires. As such, Daemonhood is an aspiration of every Flesh Shaper, and they eagerly venerate the Dark Prince in the hopes of attaining one of his blasphemous gifts.
 
-34 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 36 -->
 
 #### Flesh Shaper of Melancholia
@@ -1008,8 +936,6 @@ Synaborites: Flesh Shapers are intimately familiar with the frailties of their o
 Hortansish: Many Flesh Shapers maintain collections of particularly noteworthy Sculpulyte creations and unique specimens whose forms they admire. However, the Hortansish take this propensity to a horrible and shocking extreme. So enamoured are they with their creations, they craft from the still-living flesh of captives a pleasuregarden in which to lounge and bask in their work. These vile gardeners delight in sculpting and tending ghastly mockeries of undulating plants and flower-shaped eyestalks whose insane cacophony of colours and sickening textures threaten the sanity of any who behold them.
 
 Ebullience Lush: The abundant variety of chemical stimulants, hormones, and neurotransmitters within the Vortex provide many Flesh Shapers boundless amusement as they gleefully harvest and blend them together into hideously potent stimulants. Such intoxicating creations are very rare and frequently require a host of Warp-tainted refinements, hideously brutal surgeries, and numerous other ghastly rites to produce. Such efforts are endlessly pleasurable to a Flesh Shaper, and they readily spend weeks ripping the still pulsating glands from unwilling flesh and painstakingly distilling raw pheromones from hundreds of quivering sensualists. Finally, as their amalgamations swirl and bubble, these ghoulish chæmists shiver with despicable anticipation and eagerly await the opportunity to imbibe their newest unholy creation.
-
-35 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 37 -->
 
@@ -1063,8 +989,6 @@ A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn 
 
 Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user.
 
-36 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 38 -->
 
 Table 2-1: Ranged Weapons
@@ -1105,8 +1029,6 @@ An Accursed Crozius is a power maul degraded with foul enhancements, and the wie
 An ancient tale of the Koronus Expanse talks of two reaver captains whose endlessly escalating conflict of countless depravity in Slaanesh’s name drove them both to ruin. Each transformed his raiding fleets into pleasure dens and enticing torture chambers as the captains crafted new perfections of mass sacrifices and wrought cunning devices of exquisite agonies. Both were finally granted Ascension, yet still their rivalry endured. When one crafted a blade hewn from a single glittering turquoise crystal, it was hailed as an impossibly precise work of art. The other Daemon Prince refused to admit he had been finally beaten, and poured his essence into it, intentionally possessing the blade to steal the other’s victory. The blade’s creator, refusing to destroy his work, cast the blade into the Vortex. Now capable only of whispering to those foolish enough to pick him up, the Daemon inside suffers the price of his victory in the silence of his cold crystal prison.
 
 The Whispering Blade is a Daemon Weapon with a Willpower of 66 and a Binding Strength of 2. It has the Bloodlust, Entrancing Aura, Glittering, and Vicious attributes (see page 198 of the Black Crusade Core Rulebook). Any Unaligned or Slaanesh-dedicated Heretic encountering the Whispering Blade must pass an Opposed Hellish (–60) Willpower Test to resist taking the weapon, and pass the same Test if they ever wish to discard it. The Daemon within the Whispering Blade’s True Name has six parts, each with six unspeakable syllables. Only the first—Deii’Sh’thuhl—is known throughout the Vortex. A Heretic gains a +10 bonus to Opposed Tests against the blade for each part of the True Name that he knows (to a total bonus of +60 if he knows the entire name). Only unaligned Heretics or those dedicated to Slaanesh can use the Whispering Blade.
-
-37 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 39 -->
 
@@ -1179,8 +1101,6 @@ The highly refined version of a sparkling rock found across the Helix, glittersh
 
 Glittershells reduce Damage to 1d10, but grant the Hallucinogenic (2) Weapon Quality; against psykers, this is increased to Hallucinogenic (4).
 
-38 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 40 -->
 
 Table 2-4: Armour & Weapon Upgrades
@@ -1240,8 +1160,6 @@ Any warrior foolish enough to take even a passing glance at the Beguiling Gem is
 #### Blasphemous Texts
 
 These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used.
-
-39 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 41 -->
 
@@ -1308,8 +1226,6 @@ the emotional waves crashing upon his psyche and ignores even his own injuries. 
 
 A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul-
 
-40 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 42 -->
 
 energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.
@@ -1369,8 +1285,6 @@ Table 2-6: Drugs and Consumables
 
 †Gates of Moment only, Near Unique elsewhere
 
-†Gates of Moment only, Near Unique elsewhere
-
 #### Glimmerdust (Drug)
 
 Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers.
@@ -1394,8 +1308,6 @@ Satrophine is a tremendously powerful drug that enhances the user’s reflexes, 
 Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour.
 
 Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose.
-
-41 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 43 -->
 
@@ -1447,8 +1359,6 @@ In the cases of all NPC profiles, the GM should assume that they are proficient 
 
 Certain dangerous and powerful NPCs possess Infamy, representing their particularly potent abilities and dread reputations. An NPC with Infamy has Infamy Points equal to his Infamy Bonus, and may be used as if they were Infamy Points at CP Level 2 (21-60 Corruption Points).
 
-42 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 44 -->
 
 #### Acedian Cloister
@@ -1492,8 +1402,6 @@ Skills: Charm (Fel) +30, Command (Fel), Deceive (Fel) +30, Interrogation (WP), L
 #### Hubrian Cloister
 
 Hubrian agents regard themselves as better than other Alcians and most other mortals within the Vortex. Boastful, brash, and headstrong, they fixate on the notion that their glorious exploits might go unrecognised and care little for stealth or subterfuge. Skills: Athletics (S) +10, Common Lore (War) (Int), Dodge (Ag), Interrogation (WP) +10, Intimidate (S) +10, Medicae (Int), Parry (WS) +10, Talents: Ambidextrous, Counter-Attack, Crack Shot, Crippling Strike, Iron Jaw, Lightning Attack, Lightning Reflexes, Pity the Weak, Rapid Reaction, Rapid Reload, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Weapons & Gear: Hubrians only carry the largest and loudest of weapons, viewing such presence as more proof of their impressive nature. The GM should assign the agent a single melee weapon and a single ranged weapon, both of which require two hands to operate and are of Rare Availability or less.
-
-43 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 45 -->
 
@@ -1543,8 +1451,6 @@ Riders (and any passengers) use normal Attack Actions with the following notes: 
 
 Successful hits against such targets can strike either the mount or the rider depending on the roll to hit: if the roll was doubles, the shot hits the rider or any passengers (determine who is hit randomly). Hits to the rider and/or passengers are always assumed to hit the Body. Attackers can use the Called Shot Action to specifically target the mount, rider, or passengers.
 
-44 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 46 -->
 
 #### Wounding Mounts
@@ -1560,8 +1466,6 @@ Many beasts have special Traits that indicate special abilities or personality t
 #### Creating New Mounts
 
 Players and GMs can use appropriate Daemons and other creatures as mounts for Heretics, using the original creature’s characteristics as the basis for the mounted version. Some creature Traits such as Phase should be extended to the rider, but the GM should adapt or remove them based on the ongoing story and the exact creature. The rider uses his own Willpower for any such Tests the steed must make, such as for the Bestial or Stampede Traits. New Mount Traits can be added as needed, especially to create Mutant varieties. Finally, the Player should work with the GM to establish the backstory for how these new mounts were found, establish their Availability, how they were broken into service or summoned into being, and other aspects to flesh out their history.
-
-45 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 47 -->
 
@@ -1617,8 +1521,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 10/20/30/60 Wounds: 12 Armour: Jutting Spines (All 1) Total TB: 3 Skills: Awareness (Per) +10. Talents: Hard Target. Traits: Bestial, Loyal, Mutated†, Natural Armour (1), Natural Weapons, Quadruped, Size (5), Terrain Master. Weapons: Claws (Melee; 1d10+5 I; Pen 2; Primitive [6], Tearing). Availability: Scarce. †There are many sub-types of Spine-Hound. At the GM’s discretion, a Spine-Hound can have the Mutated Trait.
 
-46 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 48 -->
 
 ## Expanded
@@ -1649,8 +1551,6 @@ the experience of all the players. For the most part, Minions are not likely to 
 
 The default method of character creation in Black Crusade requires players to determine the Characteristics of their Heretic by rolling a number of d10s and adding a modifier. Some players and GMs may prefer to use a similar method to determine the Characteristics of Minions, rather than the standard method of distributing points. Minions created under the method outlined on page 135 of the Black Crusade Core Rulebook are likely to have relatively high values in two or three Characteristics deemed important to their main purpose, with minimal values for their other Characteristics. Some players may prefer a more “organic” method to determine a Minion’s Dark God-given abilities. No matter how much a mercenary swordsman may neglect
 
-47 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 49 -->
 
 #### Minion Interactions
@@ -1678,8 +1578,6 @@ A Horde’s Magnitude is an abstraction of its durability and power, including f
 In the aftermath of a fight, characters can attempt to restore a Horde’s Magnitude in two ways, as both the bodies and spirit of the Horde can be treated. Once one of these methods has been successfully used to restore one or more points of Magnitude, it cannot be used again until the Horde’s Magnitude has been changed through some other manner, such as further damage or the introduction of new members. Regardless of the methods used, a Horde’s Magnitude cannot be raised above its normal value.
 
 A character with the Medicae Skill may perform first aid on the injured members of the Horde. Because this requires the treatment of numerous individuals, the time required for the Test must be left to the GM’s discretion. However, it generally should take no less than one minute, and is simply too involved a process to be completed in the midst of combat.
-
-48 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 50 -->
 
@@ -1755,8 +1653,6 @@ creature is much smaller than potential
 
 host organisms, no more than Size (2). Depending on the nature and size of a particular Minion, the GM may deem it necessary to modify this Talent to better reflect the functions of a specific creature. In order to attach itself to, or enter the body of, a host, known as infection, the parasite must come into physical contact. Infecting the host organism takes 1d5 Rounds, +1 for each Armour Point on the location through which the parasite is attempting to enter, to represent either the Minion burrowing through armour or searching for a weak point or opening. If the intended host is aware of the parasite at any point during this process, he may attempt to stop it, most likely by either attacking it or pulling it off.
 
-49 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 51 -->
 
 #### Optional Rule: Earning Experience
@@ -1788,8 +1684,6 @@ Superior Minions generally gain xp when a Heretic purchases the Minion Improveme
 #### Superior Minions and Alignment
 
 When created, a Superior Minion’s Alignment is the same as the controlling Heretic; e.g., an Unaligned Heretic’s Superior Minion is Unaligned. Any time a Heretic checks his Alignment (usually after gaining 10 Corruption Points), the Superior Minion must also check its Alignment. If the Superior Minion’s Alignment
-
-50 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 52 -->
 
@@ -1826,8 +1720,6 @@ Normally, Minions are not affected by Disorders, but may be at the GM’s discre
 #### Corruption
 
 Ordinarily, Minions do not acquire Corruption Points. Like NPCs, most Minions are liable to be simply consumed or transformed into a disgusting Chaos Spawn when exposed to the pure power of the Warp—they are not fit to tread the Path to Glory. If exposed to a major source of Corruption, such as travel through the Warp unprotected or possession by a daemon, the GM may bestow on a Minion the Mutant Trait (see page 49), with an accompanying random Gift of the Gods. Depending on the cause of the mutation, a Minion may be given a chance to avoid its fate with a Characteristic Test, most likely based on Toughness or Willpower.
-
-51 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 53 -->
 
@@ -1870,8 +1762,6 @@ Tier: 3 Prerequisite: Fellowship 55, Infamy 60 Alignment: Unaligned Through vari
 #### Tyrant
 
 Tier: 2 Prerequisite: Any Minion of Chaos Talent, Fellowship 35 Alignment: Unaligned The Heretic ensures Loyalty through a fearful reputation and the actions to back it up. The base Loyalty of the Heretic’s Minions is equal to the Heretic’s Infamy, rather than his Fellowship. This value can be modified by Traits and Talents as usual.
-
-52 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 54 -->
 
@@ -1919,8 +1809,6 @@ Requirements: The Heretic must learn something of their target’s fears. This c
 
 Effects: If successful, the Curse’s target treats all living things as if they had the Fear (1) Trait (or increases their Fear Rating by 1 if they already possessed one). Due to the target’s disrupted
 
-53 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 55 -->
 
 #### Curses
@@ -1954,8 +1842,6 @@ Rightly feared for their gruesome skin-changing talents, the twisted Flesh Shape
 Requirements: The Rite of Fleshmoulding requires a subject and one or more donors, none of whom need to be willing participants. The Heretic must ensure that the “operating theatre” doubles as a shrine to Slaanesh; this could involve burning various types of conflicting incense and potent narcotics, defiling the air with extremely loud and discordant music, or even cutting both himself and the other participants six times before each stage of the surgery. The Heretic must pass either a Very Hard (–30) Medicae (Int) Test or Difficult (–10) Scholastic Lore (Occult) Test, modified by Table 2–8: Expanded Ritual Modifiers. Actual Flesh Shapers gain a +10 bonus when conducting the Rite; if the subject is unwilling, this is doubled.
 
 Effects: The Flesh Shaper grants one of the following Traits to the subject: Amphibious, Blind, Burrower (X), Crawler, Dark Sight, Fear (X), Deadly Natural Weapons, Flyer (X), Machine (X), Multiple Arms (X), Natural Armour (X), Quadruped, Regeneration (X), Size (X), Sturdy, Toxic (X) or Unnatural Characteristic (X). For each Degree of Success after the first, the Flesh Shaper may increase the value of any Trait listed with an ‘X’ by 1 (to a maximum of 6). Each donor sacrificed adds an additional Trait (to a maximum of 6).
-
-54 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 56 -->
 
@@ -2011,8 +1897,6 @@ but the results are always worth the effort.
 
 Requirements: Before a Heretic uses the Word of Power, he must learn both the Word of Power he wishes to use as well as the specific Curse associated with it. The former is often trivial,
 
-55 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 57 -->
 
 but the latter requires extensive efforts such as a Compact or through Linguistics, Logic, and Scholastic Lore (Cryptology/Occult) Tests. Once the Heretic has selected the Word of Power he wishes to use and learned the complete ritual, he must recite the entire Curse from memory. This requires two successful Very Hard (–30) Forbidden Lore (Heresy) Test or a Very Hard (–30) Linguistics (Low Gothic) Test, modified by Table 2–8: Expanded Ritual Modifiers and the Calling a Curse modifiers. If the Heretic has either Trade (Linguist) or Trade (Remembrancer) then these Tests are Challenging (+0).
@@ -2032,8 +1916,6 @@ Gaining Dark Patronage is usually done via proxy, that is to say a daemonic enti
 Dark Patronage offers a number of rewards, with the GM is free to add or modify them depending on the nature of the patronage, the Daemon in question and the Chaos god it follows, how it was obtained, and the Heretics themselves. • The Heretics gain 1d10 Corruption and 1d10 Infamy. • NPCs aligned with the same Chaos god have a base Disposition one level higher than normal. • When attempting to obtain items from NPCs or organisations aligned with the same Chaos god, the Acquisition Tests are always one step easier. • Rites and Rituals that relate specifically to their patron Daemon or are aligned with its Chaos God gain a +30 modifier (this is included on Table 2–8: Expanded Ritual Modifiers). • The Heretics gain a single re-roll that they can use each time they roll for Gifts of the Gods. The Heretic must accept the second result even if worse than the first.
 
 Obtaining Dark Patronage is not without its risks. Those opposed to the alignment of the Patron Daemon often despise the Heretics, and the GM should apply the reverse of several of the above effects when dealing with these groups or individuals. If a Heretic is Dedicated to a Chaos God opposed to the Patron Daemon, he loses all the benefits of his Dedication. If that Heretic also bore a Mark of Chaos, he loses the Mark’s benefits and must reduce his Infamy by 1d10 immediately.
-
-56 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 58 -->
 
@@ -2087,8 +1969,6 @@ Sacred Number: 6 (and multiples of 6) Effect: Any Heretic with 6 more Slaanesh-d
 
 Sacred Number: 7 (and multiples of 7) Effect: Any Heretic with 7 more Nurgle-dedicated advances than any other type of advance treats his Toughness Bonus as one higher for the purposes of resisting toxins and poisons. Correctly using the number 7 in any Rite or Ritual dedicated to Nurgle grants a +20 bonus to all relevant Tests.
 
-57 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 59 -->
 
 ## TRUE NAMES
@@ -2115,13 +1995,9 @@ The GM decides to give an eight syllabled name to a Greater Daemon of Slaanesh. 
 
 Second Roll (d10) 1 2 3 4 5 6 7 8 9 10 1 A COG FL LL SS CC KED NEF SIV WU 2 ER KW PP Z AA DA ZRE ZUL LO DRA 3 FOL MM SH ABL DE G’G QZ SY NE N’Y 4 N’N TH AE X GZ O TR ECH GA N’ 5 THL AK DH HH OA TL EG OH MI KI 6 AN DU HL EO U AO TOL ITH SO EN 7 E I O’O UL AR EE N’O AL UP OTH 8 II OW UU BH OE IL S’ EL RW T’ 9 RH Y IO EU IR PH DAK KA DIS H’B 10 YY CH FF KS Q’ ZH ZIR TRO GY MC
 
-58 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 60 -->
 
 Social Encounters • Expanded Infamy Rules • Realms Beyond Sensation • Dark Eldar • Daemons of Slaanesh
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 61 -->
 
@@ -2159,8 +2035,6 @@ This section describes Social Conflicts, and also explains how Heretics can use 
 
 A Social Conflict is a situation where two or more protagonists become locked in a verbal encounter in which there are consequences for whoever triumphs as well as the participant who loses. It can take many forms, from an organised debate to an impromptu argument, a discussion at a banquet table with veiled threats and subtle insults being passed around along with the condiments, a ritualistic sparring session where
 
-60 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 62 -->
 
 invectives are traded instead of physical blows, a conclave where two proponents wish to run a forthcoming operation in very different ways, a court of peers judging a defendant to decide his guilt, a jovial contest to find the lewdest member of the group, bartering for the services of a Chaos Sorcerer against a rival equally desperate to employ the psyker, manipulating a planetary official by leveraging his pride into signing a contract, or even a character calling out the Arch-Heretic in front of his followers to make a play for power. All these examples and much more besides could be classed as a Social Conflict and benefit from the following rules.
@@ -2180,8 +2054,6 @@ there are also the contextual consequences the Game Master needs to take into ac
 #### Entering into a Social Conflict
 
 Before detailing how a Social Conflict works, the Game Master must decide when the game shifts into a Social Conflict. This is entirely at the GM’s discretion; there are no hard and fast rules and, just like physical combat, in most cases it is obvious when the game is ripe for Social Conflict. If there is doubt, the Game Master should ask himself the following few questions: • Is the conflict likely to be a sustained encounter? • Are there spectators present? • Will the outcome place the Heretics in peril or gain them a boon? • Is the encounter a pivotal moment within the adventure? If the answer is yes to any of the above, then a Social Conflict is more than justified.
-
-61 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 63 -->
 
@@ -2219,8 +2091,6 @@ The Characteristics outlined are utilised in the following way during a Social C
 
 4. Determine the Victor: The Game Master will now decide who has performed the best. He is judging not just on inherent wit, but how in-character each contribution was (note that in many cases, the GM is judging his own input. Of course, most Game Masters are beyond reproach but there are alternative methods to judging the best contributions—see the Best in Round sidebar on page 63). The winner receives a +20 modifier to the following test.
 
-62 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 64 -->
 
 #### Best in Round
@@ -2256,8 +2126,6 @@ The following entries taken from Table 3–1: Social Conflict Talents on page 64
 #### Air of Authority
 
 Tier: 1 Prerequisite: Fellowship 30 The character was born to command; bystanders and opponents cannot help but take note of what he is saying. In addition to the normal benefits, when making a Command Skill Test in a Social Conflict add a +10 bonus in addition to any other modifiers.
-
-63 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 65 -->
 
@@ -2299,8 +2167,6 @@ Tier: 2 Prerequisite: Fellowship 35 The character is adroit at loading seemingly
 
 Tier: 2 Prerequisite: Air of Authority The character can inspire hatred in others. In addition to the normal benefits, in a Social Conflict this character gives all other Heretics on the same side an additional 10 Infamy into their reserves for this encounter only.
 
-64 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 66 -->
 
 #### Sticks and Stones, Chainswords and Grenades
@@ -2339,8 +2205,6 @@ Tier: 1 Prerequisite: Intelligence 40, Fellowship 30 The character has an innate
 
 Tier: 1 Prerequisite: None The character’s face does not stick in people’s memories, and few would consider conversation, let alone verbal sparring, with such a bland countenance. In addition to the normal benefits, in a Social Conflict the character gains +20 in addition to any other modifiers when he is using the Deceive Skill in the Opposed Test. However, a character with this Talent must halve his Infamy reserve before the Social Conflict begins.
 
-65 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 67 -->
 
 #### Traits
@@ -2367,8 +2231,6 @@ First the group must locate Black Sirus, who is already revelling within the dem
 
 A servant carrying a tray of drinks is equally unwilling to pass on news. The Khornate Heretic tries to Intimidate the serf, but is at a –20 penalty due to his nature. The Heretic fails by one Degree and the servant is not cowed; he has catered at many of Sorgerile’s revelries and is used to the behaviour of the nefarious guests. Before the servant can extradite himself, Toradrill, an Apostate dedicated to Slaanesh, attempts to Charm the information out of the serf. The GM explains that the Khornate character’s bungled Intimidation attempt has lessened his chances, and the servant is also getting edgy, after spending more than enough time with the group—there are other guests
 
-66 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 68 -->
 
 to be serviced, after all. The GM says the Charm Test has become Arduous (–40) to entice the information out of the servant. However, if the player controlling Toradrill enacts his opening lines, giving the GM the gist of his plans to convince the serf, then the test’s difficulty can be reduced to –10. In the guise of Toradrill, the player explains that the serf should ignore the gruff Heretic of Khorne, who has no appreciation for the art of serving the needs of many, and that staying on hand and unnoticed, and yet being able to fathom the motives of the guests is a wondrous skill—and the things the serf must know from overhearing, in a galaxy where knowledge is everything!
@@ -2392,8 +2254,6 @@ The round begins afresh. Both note down their Infamy bids; Toradrill sticks with
 As the rounds continue, Black Sirus makes a comeback but nothing to compare to the knock-out blows the player scored in his two opening salvoes. In the end, Toradrill wins the Social Conflict. He immediately recovers all lost Infamy and Willpower. Sirus regains half of his totals and so, although physically unharmed, looks a shadow of his former self. With only half of his Willpower, his sycophants start to silently drift away, sensing the situation is about to get ugly. The Heretic of Khorne, his patience tried to the limit, leans forward heavily and successfully Intimidates the Pirate Prince, whose temporary lack of Willpower makes him an easier target than at the start. His earlier confidence gone, Sirus gives up the location of the infernal tome to the Heretics.
 
 Just when the players believe things are going their way, however, their information gathering is suddenly halted. “What is this, and what have you done to my guest of honour?” The Heretics turn to see Sorgerile flanked by four of his snake-tongued bodyguards, all with howler rifles trained on them and covering Sirus. The time for talking has ended and the time for fighting has begun as the Heretics reach for their own weapons...
-
-67 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 69 -->
 
@@ -2427,8 +2287,6 @@ Once a crowd has been defined, the Heretics can try and sway it to their cause. 
 
 The speaker can now bid Infamy from his reserve. In the Verbal Contact stage the player performs his contribution. Unlike a normal Social Conflict, there is no direct opponent, the player is speaking to the crowd so must make a rousing or terrifying speech to affect the mob before him. The GM rates the contribution, and awards an appropriate modifier ranging from +20 for a good contribution to –20 for one that would not please the audience. The speaker must now take a Fellowship test (or a Skill-based test depending on
 
-68 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 70 -->
 
 #### Defining Groups
@@ -2450,8 +2308,6 @@ Crowd Descriptor Difficulty Modifier Accepting Ordinary +10 Ambivalent Challengi
 #### Hecklers and Supporters
 
 An optional rule when swaying crowds is to allow for hecklers and supporters. To do this, note the Degrees of Success or Failure when making a Fellowship or Skill Test. Every Degree of Failure represents a heckler in the crowd, jeering the speaker, and counts as a –10 penalty in the following test in the next round only. Every Degree of Success represents a supporter, a member of the crowd that embraces the Heretics’ cause. Every supporter gives the player a +10 modifier in the following Fellowship or Skill test in the next round only.
-
-69 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 71 -->
 
@@ -2478,8 +2334,6 @@ The following tables describe a Glorifying Act, the Corruption Points accrued, a
 #### Infamy Excess
 
 The one area Game Masters do not necessarily want the Heretics to overindulge in is Infamy. If a player was so inclined, he could simply try and work down the list attempting to execute one Glorifying Act after another and artificially boost his Infamy. The fickle Ruinous Powers can become bored with excessive acts done out of self-aggrandisement, however, as these are rewards for players who act and think in significantly despicable ways that reflect their character’s devotion to his Chaos. A Heretic therefore cannot repeat the same Glorifying Act or gain more than 5 Infamy from these actions in a single session unless the GM specifically decides otherwise.
-
-70 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 72 -->
 
@@ -2535,8 +2389,6 @@ Prerequisite: None Reward: 2 CP, 3 Infamy The Heretic must disrupt or interrupt 
 
 Prerequisite: Logic Reward: 3 CP, 2 Infamy The Heretic must slay a being in thrall to the character. The thrall, whether a willing servant or one that has been coerced, must perform its required task and then be led to believe the hold the Heretic has is relinquished. At this point, the Heretic must devote the thrall’s soul to Tzeentch.
 
-71 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 73 -->
 
 Table 3–6: Glorifying Acts of Nurgle
@@ -2585,8 +2437,6 @@ Prerequisite: None Reward: 3 CP, 2 Infamy The Heretic must seduce and form a rel
 
 Prerequisite: Cold Hearted Reward: 2 CP, 1+ Infamy The Heretic must foster and encourage a coterie of exotic killers. The victims may start innocent, or deep down already have the desire to take lives. The Heretic must guide and encourage and witness the victim’s first kill, and then persuade his protégé onto the next. Slaanesh only rewards the Heretic for developing assassins beyond mere murderous thugs, however. The victim must slay two mortals before the Heretic is rewarded with a point of Infamy, and each death must reflect the excesses of Slaanesh in some manner. This could be force-feeding an ascetic preacher until intestinal rupturing occurs, or blinding a famous pilot with plasma flares until his skull boils, or bombard a violone master with sounds such that his skull ruptures. The Heretic receives 1 Infamy for each devoted assassin he “creates.”
 
-72 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 74 -->
 
 #### Your Greatest Desire
@@ -2619,8 +2469,6 @@ Table 3–8: Seduction Test Skill
 
 Seducer’s Alignment Skill needed to test on Khorne Command Tzeentch Logic Nurgle Intimidate Slaanesh Charm Unaligned Fellowship Characteristic
 
-73 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 75 -->
 
 #### When to use a Seduction Test
@@ -2646,8 +2494,6 @@ The undisputed masters of seduction though are the followers of Slaanesh, and al
 #### Seduction Test Summary
 
 • Target’s Willpower Bonus number determines how many Opposed Skill Tests are in the sequence. • Determine which skill the seducer is using; the target uses his Willpower. • All modifiers are applied to seducer’s dice rolls. • Compare Infamy levels; the difference is the modifier to the seducer’s roll. • Previous Seduction Tests in the sequence add a +10 modifier for every one the seducer has won, and a –10 modifier for every test the seducer has failed. • If the seducer is dedicated to Slaanesh, he gains an additional +20 modifier. If he is dedicated to Khorne, he suffers a –10 modifier. • Determine the final, collated modifier and both parties make an Opposed Test as described on page 37 of the Black Crusade Core Rulebook. • If this was the final test in the sequence and the seducer won the test, then the target has been successfully seduced. If not, the target has rebuffed the seducer’s advances. • Seducer gains 4 Infamy for Successfully seducing an NPC, 5 Infamy for seducing a player character. • The target gains 2 Infamy Points for repelling a seduction attempt, and the seducer loses the same amount.
-
-74 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 76 -->
 
@@ -2678,8 +2524,6 @@ Acquiring these items and services works exactly as described on pages 305-308 o
 #### Abaddon’s Approval
 
 Availability: Unique Craftmanship: Best The Heretic has received a message in the form of vox-cast, blood-locked parchment, dream manifestation, or through more arcane methods that the Warmaster of Chaos has heard of the Heretic’s exploits and approves. Every additional Degree of Success made on the Acquisition Test gauges how much notice the leader of the greatest Black Crusades has taken in the character. Of course, having Abaddon’ eye, even from far across the galaxy, is not necessarily advantageous, especially if the Heretic fails or disappoints.
-
-75 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 77 -->
 
@@ -2719,8 +2563,6 @@ Availability: Extremely Rare Craftmanship: Best The Heretic has contracted the s
 
 Availability: Rare Craftmanship: Best The Heretic has acquired the skull of an Imperial relic, which he can desecrate as he sees fit. Those still loyal to the Imperium tremble in fear when they see the Heretic blithely wearing it as a talisman or hovering beside him as a corrupted servo-skull.
 
-76 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 78 -->
 
 ## Realms Beyond
@@ -2740,8 +2582,6 @@ too depraved for their home systems fully indulge desperate, unquenchable appeti
 Even on those places devoted to other gods, Slaanesh can insinuate himself. All beings desire something, and where there is desire, there is Slaanesh. Desire for power, for knowledge, for conquest, for life eternal—all these and more drive Heretics, but once the drive becomes the goal itself, then their lives belong to Slaanesh. Once a Heretic fully embraces his desire, it becomes enflamed until there is nothing but overwhelming cravings, and thus does Slaanesh seduce another to his insatiable cause.
 
 Desire itself can also provide methods to move across the realm. In a place where emotional intensities can warp space itself, horrific appetites can distort reality like wax before a flame. Certain locations have become so permeated with debaucheries and excesses that they seep through the void into far-off reaches, linking space with barbed tethers made of longing and lust. Some who have devoted their sanity to mapping out the Vortex claim to have divined the very weft and warp that defines its unnatural texture, and assert these pink and purple threads twist and turn as desires drive them. Few hold this as useful truth, but it is only a matter of enough desiring this to be the truth to make it so.
-
-77 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 79 -->
 
@@ -2769,8 +2609,6 @@ The Sensoriums are another construct the hosts of Slaanesh favour. These strange
 
 Amongst the twisting and maze-like streets of the city one structure stands above all others: the Great Feasting Hall. The white marble of the massive building has carmine veins of an unknown mineral that seem to writhe and pulse with an unholy life. Within the Hall is a single cavernous chamber, its cyclopean dimensions often too much for a mortal’s mind to comprehend. Multitudes of slaves often stand awestruck or scream wildly on exposure to the impossible proportions, clawing at their eyes for blessed blindness. Crowded within this massive room are hundreds of tables upon which lie every conceivable foodstuff. Great piles of meat lie steaming on huge serving platters, and whole carcasses of unrecognisable beasts slowly turn on spit roasts. Scores of slaves, their mouths sewn shut by elegant stitches of burning silver thread, carry gigantic trays of fruits and vegetables across the length of the Hall. Enormous mounds of sweetmeats and delicate pastries sit on ostentatious trolleys ready for insatiably ravenous Daemons to pluck and consume. Everywhere wine flows, blood is spilled, and the air sings with the sounds of revelry. Throughout the hall, the Daemons of Slaanesh stalk, feasting and gossiping. The Daemonettes boast and preen, ever eager to inflate their reputations. Here and there Fiends torment the slaves, mesmerising with their soporific musk before swiftly impaling the mortals on vicious stingers or dragging them off to dark corners for far more terrible purposes. Gargantuan
 
-78 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 80 -->
 
 columns support the Gallery of Creations, which towers high over the excesses below. Here, the Daemons of Slaanesh display their latest and greatest works. Some are masterpieces of the literal sort, wrought in paints and inks or less definable fluids. Others are more visceral, subjects taken from the Flensing Chambers or twitching, pulpy sacks of flesh that once were men. Some simply cannot be defined, existing outside of any sense of mortal perception or morality.
@@ -2782,8 +2620,6 @@ This behaviour has led to dozens of cliques forming, as like minded creatures ba
 #### The Mistress of Spite
 
 Squatting at the epicentre of the madness like a monstrous toad is a single Daemon Prince of Slaanesh—the Mistress of Spite, a singular Daemon even on a world of Daemons. Her body is swollen with great rolls of fat, far greater than any humanoid form should contain. Huge clumps of blubber hang loosely from her limbs and even her thick, bloated legs cannot support her impossible weight. She languidly reclines on a great chariot pulled by six packs of six Steeds of Slaanesh. Her face is a curious mix of androgynous features and still inspires lustful thoughts in all who behold her, much to their disgust. Three sets of curved horns sprout from her head and a third arm grows from her shoulders, ending in a
-
-79 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 81 -->
 
@@ -2812,8 +2648,6 @@ WS BS S T Ag Int Per WP Fel Inf
 7 7 48 –– 52 44 57 12 56 34 06 – –
 
 Movement: 16/32/48/96 Wounds: 22 Armour: None Total TB: 7 Skills: Athletics (S), Awareness (Per), Dodge (Ag) +10, Psyniscience (Per). Talents: Hard Target, Heightened Senses (All), Swift Attack. Traits: Daemonic (3), Dark Sight, Deadly Natural Weapons, Fear 2, From Beyond, Quadruped, Size (5), Unnatural Agility (2), Warp Instability. Weapons: Pincer claw (Melee; 1d10+5 R; Pen 3; Razor Sharp), tail stinger (Melee; 1d10+5 R; Pen 0; Toxic [4]), tongue lash (Melee; 1d5+5 I; Pen 0; Flexible, Snare [3], Toxic [2]). Disruptive Song: The constant, atonal dirge the Fiend emits causes pain and confusion in anyone fighting it. Any characters engaged in close combat with a Fiend must pass a Difficult (–10) Willpower Test (–20 if he is a Psyker) every turn or suffer a penalty of –10 to all attacks directed at the Fiend. Soporific Musk: The hypnotic scents a Fiend emits can entrance and captivate its foes. Dodge and Parry Tests made against a Fiend’s attacks suffer a –10 penalty. Daemonic Presence: All enemies within 10 metres of a Fiend suffer a –10 penalty to Willpower tests.
-
-80 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 82 -->
 
@@ -2845,8 +2679,6 @@ To a Keeper of Secrets, every emotion is beloved. Every sensation savoured, reve
 
 In battle, these Daemons are swirling artists of destruction, their terrible claws able to rip open a tank or reduce a power-armoured Space Marine to a beatific spray of blood and entrails. They dance amongst their foes, favouring whomever they please with a deadly caress and ever feeding on the rage and lust they inspire.
 
-81 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 83 -->
 
 #### Keeper of Secrets (Master)
@@ -2868,8 +2700,6 @@ Chariots of Slaanesh exult in the spreading of both pain and pleasure. Crafted f
 Each chariot is covered in hooked blades, razor sharp spikes, and slicing edges. These blades are honed to an edge so sharp that legend says they cut not just flesh and bone, but the victim’s soul as well. The rear axle and wheels of the Chariot also hold yet more scythe-like blades and anyone caught in their path is quickly reduced to a gory spray. The wounds it inflicts cause unimaginable suffering as flesh is severed and nerves are stimulated beyond pain. Many victims that survive claim to have been paralysed by the sensations of their wounds, and say that despite the raw agony of their injuries, they felt the disturbing tickle of seeping pleasure that goaded them to continue fighting so they could experience that terrible joy again.
 
 On Contrition, the Seeker Chariots patrol the borders of Slaanesh’s domains, racing along the wide boulevards and narrow, twisting lanes at terrible speeds. Chariot crews feed on the sensations such swiftness generates in their hyperaware senses. Addicted to the glory of speed, the thrill that knowing a single mistake can smash the Chariot to pieces is as delicious as the terror of their fleeing victims.
-
-82 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 84 -->
 
@@ -2904,8 +2734,6 @@ Tactical Speed: 26/52/78/156
 Cruising Speed: 140kph
 
 Structural Integrity: 17 Armour: 6 Availability: Unique. Traits: Size (6). Fleshshredder: A Hellflayer’s giant rotating blades are almost impossible to avoid and cause awful wounds on those unlucky enough to be hit by them. When a Hellflayer makes a Charge or Hit & Run action, its target must pass a Hard (–20) Agility Test or suffer 2d10+5 Rending Damage. If the target fails this test by four or more degrees, he becomes trapped against the body of the Hellflayer and will continue to take the above damage until he can successfully escape. In order to escape from being trapped by a Hellflayer, the victim must pass either a Difficult (–10) Strength or Agility Test. Soulscent: The Daemonette crew are empowered by the carnage a Hellflayer wreaks, becoming faster and more deadly with every cut. If a Hellflayer inflicts at least one wound from its Fleshshredder special rule, the Daemonette crew gain the Lightning Attack talent for the rest of the turn and all of the next. If a Hellflayer inflicts 10 or more wounds in a single turn from its Fleshshredder special rule, the crew gain the Lighting Attack talent and may re-roll any missed attacks for the rest of the turn and all of the next. Unsurpassed Grace: The agility of these war machines and their crew is so great they can preform seemingly impossible manoeuvres. When a Hellflayer performs a Hit & Run Action, both the Daemonette crew and the Mounts may make a single attack against the target.
-
-83 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 85 -->
 
@@ -2943,8 +2771,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Move: 4/8/12/24 Wounds: 15 Armour: Mesh coat (Arms, Body, Legs 4) Total TB: 3 Skills: Awareness (Per) +10, Charm (Fel), Commerce (Int), Common Lore (Screaming Vortex) (Int), Deceive (Fel), Dodge (Ag) +10, Inquiry (Int), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Operate (Surface) (Ag), Parry (WS), Scrutiny (Per), Stealth (Ag), Tech-Use (Int). Talents: Disarm, Jaded, Quick Draw, Two-Weapon Wielder (Melee & Ranged), Unremarkable. Traits: None. Gear: Best Quality clothing, dataslate, micro-bead, 2 clips ammo. Weapons: Power knife (Melee; 1d10+6 E; Pen 5; Power Field), hand cannon (Pistol; 35m; S/–/–; 1d10+4 I; Pen 2; Clip: 5; Rld 2 Full).
 
-84 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 86 -->
 
 #### The Isles of Gnosi
@@ -2964,8 +2790,6 @@ For many, the sensory input is so overwhelming and alien that they are rendered 
 ## DAEMON ENGINES
 
 Daemon Engines are a bizarre and frightening hybrid of mechanical ingenuity and arcane impossibility. Incorporating the pulsating rage of a Daemon requires strong bindings, powerful enticements or coercions, and terrible sacrifices. Each construct acts as both prison and new body for the Daemon, bound into service but given a corporeal form that it would otherwise struggle to maintain. The Libertine Council specialises in seducing and enticing Daemons to enter willingly into their constructs. Using a combination of hedonistic endeavours and sacrificial offerings, the forges of the Eternal Kingdoms create engines not only deadly on the fields of battle, but beautiful and terrible to behold. Many delight in the combat of the Game, but some escape to roam the dead islands of Gnosi. The forges of Ghebelline are, however, far from the only ones who manufacture such creations, as many warlords lust for their own Daemonic entities to have in their own armies.
-
-85 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 87 -->
 
@@ -3005,8 +2829,6 @@ Daemon Unbound!—The attack is strong enough or well-placed enough that the bin
 
 10+
 
-86 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 88 -->
 
 All Daemon Engines have the following restrictions: • Daemon Engines use a living creature profile as they are sentient. • All Daemon Engines have the Daemon Engine Trait (see page 86). • Any bound crew members cannot be targeted as they are technically part of the construct. • They must be Size (7) or larger. Should the engine receive any Critical Damage, the extent of the injury is not only in the systems needing repair, but also in the other binding mechanisms which hold the Daemon in place. As the bindings unravel, the Daemon is able to taste the material world on its own again and it becomes more active in trying to escape. Should the Daemon break entirely free and compromise the integrity of the engine itself, any creature in the Daemon’s path is likely to face a Daemonic Entity of significant power head-on. If a Daemon Engine takes Critical Damage, consult Table 3–9: Daemon Engine Critical Hit Chart on page 86 to see the extent of the damage to the internal systems.
@@ -3026,8 +2848,6 @@ WS BS S T Ag Int Per WP Fel Inf
 12 48 33 55 62 38 31 47 42 –– – –
 
 Move: 18/36/54/108 (6/12/18/36) Wounds: 48 Armour: Machine (12 All) Total TB: 12 Skills: None. Talents: None. Traits: Daemonforge, Daemon Engine (6), Flyer (18), Hoverer (6), Machine (12), Size (8). Weapons: Hades autocannon (Heavy; 300m; 3/6/12; 3d10+8 I; Pen 6; Devastating [4], Storm) or baleflamer (Heavy; 45m; S/–/–; 2d10+3 E; Pen 6; Bathed in Fire†, Devastating [3], Flame, Spray), talons (Melee; 2d10+10 R; Pen 4; Razor Sharp, Tearing), wings (Melee; 3d10+5 R; Pen 6, Devastating [7], Meteoric Descent††). †Bathed in Fire: Dodge Tests taken to avoid attacks from a Baleflamer suffer a –20 penalty. ††Meteoric Descent: If the Heldrake has moved as a flyer in the previous round, it can charge an opponent and ram, relying on the edges of its wings to slay its foes. Roll the attack as normal with any Dodge attempts made with a –10 penalty. This can only be done if the Heldrake is not engaged in melee combat in the current or the previous round. When this is done, the Heldrake gains the benefits of the Hard Target Talent but cannot fire any ranged weaponry.
-
-87 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 89 -->
 
@@ -3054,8 +2874,6 @@ WS BS S T Ag Int Per WP Fel Inf
 9 12 36 36 63 50 34 35 43 39 17 – –
 
 Move: 14/24/42/84 Wounds: 52 Armour: Machine (20 All) Total TB: 12 Skills: Awareness (Per) +10, Dodge (Ag), Parry (Ag). Talents: Ambidexterous, Crushing Blow, Fearless, Independent Targeting, Iron Jaw, Swift Attack, Two Weapon Wielder (Ballistic & Melee). Traits: Daemon Engine (7), Fear (3), Machine (20), Quadruped, Size (8), Unnatural Strength (3). Weapons: Daemon claw/blade (Melee; 2d10+10 R; Pen 4; Razor Sharp), mechanical claw (Melee; 2d10+12 R; Pen 6; Tearing, Unwieldy), harvester cannon (Heavy; 180m; 3/6/12; 1d10+6 I; Pen 2; Devastating [3]), mawcannon gout fire (Heavy; 45m; S/– /– ; 2d10 I; Pen 3; Devastating [3], Spray, Toxic), mawcannon spittle fire (Heavy; 210m; S/– /– ; 2d10+5 X; Pen 5; Blast [4], Devastating [4], Recharge, Toxic).
-
-88 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 90 -->
 
@@ -3087,8 +2905,6 @@ Move: 11/22/33/66 Wounds: 108 Armour: Machine (26 All) Total TB: 16 Skills: Awar
 
 w
 
-89 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 91 -->
 
 ## MALIGNIA
@@ -3119,8 +2935,6 @@ The poem sings of the great warlord’s visit to the benighted water world of Fu
 
 The latter stanzas tell of a growing passion for the floating arenas of Kurse. Many tales refer to a time when the victories grew stale, and the acquisition of power had become the worst form of banal distraction, causing Sikari to turn more and
 
-90 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 92 -->
 
 more to the immediate satisfaction and sensations of personal combat. He turned to the bloodworld of Kurse to fill this new hunger, where he is still remembered among the warriors and the spectators alike for his talents in choreographing each bout as an improvised devotional to the Dark Prince. It is thought that during his time on Kurse he became the Vile, and also where he made the acquaintance of the foul Dark Eldar, xenos artists who could truly appreciate his skills and sense of style. Although the Child of Esthesis makes no mention of these cruel aliens, whispers abound of unholy alliances sealed in blood and a wide array of bacchanalian rituals that, it is supposed, connect the legends of the great warlord to these enigmatic xenos to this very day.
@@ -3148,8 +2962,6 @@ D10 Result: Effect: 1–2 Obscura 3–4 Satrophine 5–6 Manic 7–8 Glimmerdust
 the bedlam of the Vortex overhead. Guarding the walls and halls of Gratifax itself were legions of automated defence emplacements mounting everything from ancient Imperial siege defences to the most esoteric and arcane of arms. In most instances, mindless creatures man these emplacements, akin in many ways to the lobotomised automatons of Imperial technology, except that these servants are rumoured to have been the fallen enemies of Sikari, twisted and broken in the chambers beneath Gratifax until they begged to be stripped of their humanity and socketed into the mechanisms of their tormentor’s defences.
 
 The final line of defence for Sikari the Vile, and his most lasting contribution to the lore of the Screaming Vortex, was the coterie of concubine-witches that rumours say still haunt the empty halls of the vast palace. Wraithlike beings of seemingly unsurpassed, ephemeral beauty, these creatures are supposed to be trapped for all eternity to wander throughout Gratifax. If the tales can be believed, a concubine-witch can only know freedom from the hellish prison of its own body when it receives the caress of a willing suitor. Each appears to possess attributes of both sexes or neither, depending on the viewer, but always alarmingly alluring to all they encounter. The darkest whispers say that, beneath clever illusion, the concubine-witch’s true visage is terrible to behold, twisted through hideous psycho-surgery and ritual, face flensed away, massive, thick shunts sunk directly into its brain to tap natural powers, its own sensory organs ground down so as to not distract them from this newly-awakened Warp sense.
-
-91 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 93 -->
 
@@ -3184,8 +2996,6 @@ The Creeping Death makes for a favoured form of assassination within the Screami
 Haunting the rivers and swamplands of Malignia are the creatures considered to be one of the planet’s dominant predators, the Bloated Sabre Lion. The creature’s bulk is vast, yet easily concealed when hidden amidst the reeds and shore flowers of the small rivers that abound across the planet. The massive, swollen body of the creature is entirely hairless, its skin soft and pink as a maiden’s cheek, which tends to have a disconcerting effect on many who have been forced to confront the beasts.
 
 Although often slow and methodical, the Bloated Sabre Lion is incredibly fast when striking prey from its hidden wallows, attacking with claws the size of sword blades and a mouth full of razor fangs that have been known to pierce the heaviest ceramite armour. Despite the healthy shading of its flesh, it is extremely difficult to spot the Sabre Lion in its own habitat, and the creature, most often hunting from cover, usually strikes with the advantage of surprise. Many storied warriors, coming to Malignia to prove their worth, have been found wanting against this unprepossessing river dweller.
-
-92 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 94 -->
 
@@ -3227,8 +3037,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 2/4/6/12 Wounds: 10 Armour: None Total TB: 3 Skills: Charm (Fel) +40, Deceive (Fel) +40, Stealth (Ag) +30. Talents: Hard Target, Strong Minded. Traits: Crawler, Deadly Natural Weapons, Fear (1), Toxic (2), Unnatural Senses (20). Weapons: Poisoned Barbs (Melee; 1d10+3 I; Pen 2; Toxic [4], Tearing). A Feast of Essence: When the Haemodryad attacks its victim, the character must take an Opposed Willpower Test. If the character wins, there is no effect. If the Haemodryad wins, the character is incapable of taking any actions until its next turn, during which it must pass an Opposed Willpower Test with a penalty equal to the Degrees of Failure of the last test. For each full Round the character is stunned in this way, it loses a total of 1d5 points from a Characteristics the player chooses. This loss is temporary, but for each 10 points of Toughness lost, the character will lose one Wound as well.
 
-93 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 95 -->
 
 #### Faetopiary
@@ -3265,8 +3073,6 @@ Those warbands who have met the Dark Eldar in open battle know that creatures tr
 
 Aside from the great spectacle combats of the arenas, these aliens have been known to take even the smallest violent specimens and twist them into weapons of assassination. As the approved form of upward mobility in their own society,
 
-94 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 96 -->
 
 these xenos have perfected the art of eliminating social peers and superiors with all manner of weapons and poisons. But for many Dark Eldar Archons, the favoured form of executing one’s enemies is through the judicious application of strange and interesting animals from the far corners of the galaxy, often chosen for the spectacular results of their varied forms of assault.
@@ -3297,8 +3103,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 7/14/21/42 Wounds: 12 Armour: Wychsuit (All 4) Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Command (Fel) +10, Common Lore (Dark Eldar), (Nexus of Shadows) (Int), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Medicae (Int), Survival (Int) +20. Talents: Air of Authority, Ambidextrous, Catfall, Combat Master, Disturbing Voice, Hard Target, Iron Jaw, Jaded, Lightning Reflexes, Pity the Weak, Sprint, Sure Strike, Takedown, Two-Weapon Wielder, Unarmed Warrior. Traits: Dark Sight, Heightened Senses (Hearing, Sight), Sturdy, Unnatural Agility (3). Weapons: Agoniser (Melee; 3m; 1d10+7 R; Pen 6; Flexible, Shocking Tearing), splinter pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 3; Clip 40; Reload 2 Full; Toxic [4]). Gear: Dominar’s Mask†, 2 doses of Slaught and 2 doses of Rose, 2 weapon clips. †Dominar’s Mask: The wearer of a Dominar’s Mask can reroll failed Intimidate and Survival (Wrangling) Tests.
 
-95 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 97 -->
 
 #### Wyches of the Cult of the Withered Blade
@@ -3320,8 +3124,6 @@ Weapons: Poisoned Arena Blade (Melee; 1d10+3 R; Pen 3; Crippling [2], Razor Shar
 #### Exiles of the Nexus
 
 The vast majority of Dark Eldar found within the Screaming Vortex operate from the Nexus of Shadows, a dark and forbidding artificial world these vicious xenos have dominated for hundreds of years. For more information about this terrible realm and the foul creatures within, see Rogue Trader adventure supplement The Soul Reaver.
-
-96 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 98 -->
 
@@ -3355,8 +3157,6 @@ Food is scraped from the blasted landscape in the form of foul weeds, dry mosses
 
 The clothing worn by the righteous warriors of Mammon is fit to cause the most stoic Heretic to chuckle beneath an upraised claw. Ancient synthetic fabrics, tattered and worn from centuries of use, are embellished with crude, hand-made fetishes and decorations that attempt to mimic the regalia of the true Imperial Creed. Having nothing but the debased efforts of previous generations, however, the original source of inspiration for these tokens can barely be ascertained from the maladroit efforts of contemporary artisans.
 
-97 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 99 -->
 
 Reproduction upon Mammon is one of the greatest mysteries to those intrigued by life there. A small number of natural children are born to the true believers of both sides each year, but hardly enough to feed the ravenous needs of their eternal holy wars. No regulated attempt has ever been made to ascertain where future generations are produced, but many theories have been bandied about. Some believe that each faction has discovered ancient cloning facilities beneath the ruins of Mammon’s lost glory, and use these debased factoria to create poor copies of themselves to carry out the fight. Others opine that the gods themselves seed the planet with fresh fanatics, dropping them unnoticed into single-minded mobs too absorbed in their own hatred to even notice. A few more fanciful theories speak of the spontaneous creation of human simulacra springing forth from the utter rancour that pervades the planet.
@@ -3370,8 +3170,6 @@ Glory, that most ephemeral of rewards, is often promised to those who fall in th
 The depths and scope of the faith of Mammon is of neverending fascination to their celestial neighbours. Mammon is treasured as a living work of art dedicated to the sheer power of human faith as well as the abasement of the Emperor’s loyal slaves. There are many theories as to the identity of the artistic genius who could have conceived of such a magnum opus, and many wonder at a mind capable of creating a situation like that upon Mammon and how it could be maintained in the face of an eternity of hatred and bloodshed without let.
 
 There is much speculation as to what power might have brought about the situation on Mammon among the enthusiasts who look to the planet as an ever evolving work of performance art. Some speak of Daemon Princes or even the direct intervention of the Dark Gods themselves, given
-
-98 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 100 -->
 
@@ -3390,8 +3188,6 @@ A rare few, however, will emerge from the dissonance of this break filled with a
 Vox recording, Subject Lot: 2606
 
 Interrogator: Please be silent … Lot 2606: Die, slaves to the Dark Powers! The Emperor defends! The Emperor preserves! Interrogator: Excellent. Please be silent … Lot 2606: You will burn beneath His righteous gaze for eternity! He will – <<gasps, moans, panting breaths>> Interrogator: What do you see on the screen before you? <<sobs>> Interrogator: What do you see in the black night, my friends? Lot 2606: That is not our night… What is that ugly stone in the black? Interrogator: That is Mammon. A world forever consigned to the hell of the Warp. Your world. <<louder sobs, moans, unintelligible speech>> Interrogator: All your lives you have toiled in obscurity. The universe cares nothing for your efforts. The Emperor is dead and knows nothing of you. Lot 2606: No . . .NO … NOOOOOOOOOOOOO … Interrogator: Watch. Watch the bloodshed, watch the murder. Is that your army? Are those your people? Or are those the enemy? Can you tell them apart? <<moaning and panting, sobbing and cries of wordless denial>> Interrogator: There is no difference between you and the men you have spent your life destroying. No difference at all. Lot 2606: Not true … Blasphemers! … It cannot be true … Heretics! … Interrogator: But that is the cruellest aspect of truth, my friends: it cares nothing for your own petty regard. What is, is. Lot 2606: No … You lie! Minion of darkness, get thee gone, spawn of darkness! We will not gaahhhhhhhhhhhh … Interrogator: Your faith is … impressive. But there is no denial of the truths before you. Lot 2606: No … you … this … cannot … be … Interrogator: Look into the screen. See the bloodshed. See the horror. Know that the Emperor is dead and his crumbling realm knows not of you. Lot 2606: <<panting, moaning>> His light … his light … his light … <<tired sobbing>> Interrogator: Now get up. <<the distinct sound of a mass pain enducer being fired>> Interrogator: Can you hear me? Lot 2606: His light … light … never … <<a series of sharp reports, screaming, the moaning ends abruptly>> Interrogator: Clear these away, bring in Lot 2607.
-
-99 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 101 -->
 
@@ -3417,8 +3213,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 4/8/12/21 Wounds: 12 Armour: Scavenged Plate Mail (4 All). Total TB: 6 Skills: Awareness (Per) +10, Command (Fel) +20, Dodge (Ag) +10, Interrogation (WP) +10, Intimidate (WP) +10, Street Fighting (WS), Survival (Per) +20. Talents: Air of Authority, Berserk Charge, Cold Hearted, Demagogue, Disturbing Voice, Frenzy, Inspire Wrath, Jaded, Peer (True Believers of Mammon), Swift Attack, Unarmed Warrior. Traits: Unnatural Toughness (3), Unnatural Willpower (4). Weapons: Primitive and/or improvised hand weapons (1d5+3, Pen 0, Scavenged). Select Demagogues can be armed with an array of more advanced weapons chosen from any Black Crusade Armoury, but in almost every instance of this, the weapons will be of Poor Craftsmanship. Gear: Tattered, scavenged clothing and vestments, makeshift tools and weapons, coveted brass fetishes, assorted debased Imperial icons.
 
-100 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 102 -->
 
 ## MELANCHOLIA
@@ -3439,8 +3233,6 @@ It is perhaps inaccurate to call the religion of Melancholia “worship,” howe
 
 Most do not leave, however, and suffer their lot. When a member of the community defies this and emotes openly, he willingly goes or is brought to the stone containing the curse, touches it, and walks into the wilderness as penance. For the majority of people, this only lasts barely a day as the rain and wind induce a numbing cold that robs people of any desire save to return to the relative dry of the yurts. Those who are clearly in the throes of a much larger emotional outburst could spend days outside the township and might never return. Scavenging parties routinely bring back the belongings of those found, leaving the bodies to decompose in the wastes. Rumours of Daemons stealing those never seen again abound in the townships, but are seldom heard save in whispers and fevered dreams.
 
-101 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 103 -->
 
 #### The Curse of Stone
@@ -3456,8 +3248,6 @@ Reclaiming one’s emotions is not easy, as the apathetic nature of Melancholia�
 The violent responses are immediately celebrated and soon the majority of the community is swept up in the brawling. Though occasionally there are fatalities, most only come out with textured scars, vivid memories of blood streaming from open wounds, and memorable cracks of breaking bones. Soon after, the experienced Flesh Shapers and their trainees tend to those still living in unique manners, and there is a large feast filled with intoxicating libations and hallucinogenic derivatives of specially cultivated fungi. Cloying scents of spices and incense fill the air, and the constant fevered thrumming of drums allows all to indulge all of their senses fully. At the centre of the revelry lie those rendered catatonic by the initial symphony of pain. Surrounded by the rest of the enclave, the non-responsive are physically coaxed back to the realm of feeling through sensuous caresses and delicate breaths.
 
 A mysterious leader who seems to command the Evoked leads the performance-ceremony, where the sensation of touch, the sickening sweet and spiced smells in the air, and the pulsating rhythm is maintained until the last of the sleepers awakens. The true revels then begin, as all are ready to participate fully to raise their senses and emotions to impossible heights. Though these tales have only come from those who have escaped the world, they commonly relate that such arousals last many weeks, without pause for rest or repose. There is no sensation forbidden, no sin untouched. At some hidden signal, it ends abruptly as the group, sated for the moment, screams out as one to Shornaal, yearning for him to bring them to the heavens. Their piercing cries echo on the dreary winds outside, all the way back to those huddled in the yurts, perhaps igniting within one a small ember of passion.
-
-102 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 104 -->
 
@@ -3503,8 +3293,6 @@ Those that leave the planet with DeKaul
 
 are soon left on new worlds with new masters, or sold to crew raiders across the Vortex. Their tears flow for many days, but those that prosper remember their lessons and continue their path, waiting for DeKaul to return. Until then, there is a new galaxy awaiting them, filled with new sensations to savour and new experiences to indulge, now that their senses have been opened.
 
-103 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 105 -->
 
 #### DeKaul
@@ -3532,8 +3320,6 @@ PCs are a different matter, however. When dealing with PCs from Melancholia, a b
 For example, an attempt to resist a tantalising food that the PC knows is drugged would require a Difficult (–10) Willpower Test. Similarly, a seduction attempt from someone very exotic, very attractive, but also known to be very dangerous against an inexperienced PC could only be swayed through a Very Hard (–30) Willpower Test.
 
 As a PC experiences more things, these penalties may dwindle to nothing or may be replaced by a desire to move to extremes. These are in-game decisions and predominantly a roleplaying situation, one that works best organically based on player and GM interaction. Those from Melancholia can make for fascinating NPCs and PCs alike though as they explore their new emotions and sensations, and should offer excellent opportunities for roleplaying.
-
-104 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 106 -->
 
@@ -3565,8 +3351,6 @@ From orbit, the Gates of Moment appears drab and unremarkable, but the surface i
 
 Stretched between each knotted expanse of barkweed thickets lie the vast ash plains. Coloured the same pink-grey as the hunter’s moon’s translucent clouds, the ash is light and clogs machinery easily. When breathed, in it has a slight narcotic effect, subtly enhancing a person’s senses and filling their heads with the sweetest aromas. The ash hides a deadly secret as it covers many of the caves and crevasses that scar
 
-105 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 107 -->
 
 the moon’s surface. The pits are never very deep, but many who fall in and scramble to the surface find the sky above them different from what it was moments ago. Some emerge from a pit only to find their companions long dead, or that they have appeared several days, if not years, before they ever arrived. And some never emerge at all, as it is within these pits that dreaded Warp Talons make their home.
@@ -3592,8 +3376,6 @@ Some speculate that the truth of the frozen plains lies at its centre, where man
 The hunter’s moon has one other major feature, a dazzling lake that weaves its way through several glowing groves of barkweed. Those that glimpse the lake in the distance find themselves unable to look away, as it glints and shimmers with such an intense brightness that even the blind perceive its radiance. With each step closer, weary travellers hear the voices of innocent youths beckoning them forward. Those that turn away remain touched by the lake, unable to clear its brightness from their vision like a man who has stared too long at his burning sun. Those who march on reach an odd calm, as the sound of lapping waves overtakes the beguiling voices. However, the gleaming lake holds no water, and those that reach its shores find something beyond imagination.
 
 All who come to the lake find what they yearn for most. Gold, jewels, weapons, food, long-dead friends, helpless adversaries, rare wine, scented candles, rare books—the list is as endless as the whims and desires of mortals. Any who immerse themselves within this perfect bounty find their senses utterly overcome with feelings of satisfaction. The experience is akin to the most potent of drugs, and the greedy or weakwilled spend days or even weeks entranced, sating their every desire until their physical senses give up from the experience.
-
-106 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 108 -->
 
@@ -3625,8 +3407,6 @@ Movement: 4/8/12/24 Wounds: 12 Armour: Helwyr Carapace (5) Total TB: 3 Skills: A
 
 Neither reptile nor insect, Frostwyrms would easily dominate all life upon the Gates if not for their odd refusal to venture beyond their icy domain. Known to grow to monumental sizes, there is virtually no defence against a Frostwyrm attack as they possess the unnatural ability to pass through solid matter. Any who venture into the frozen wastes rarely return, as there is precious little warning when a Frostwyrm attacks. For a brief moment, the cold expanse grows slightly colder, and a split second later a writhing snake-like mass of claws and teeth bursts from the undisturbed surface to hungrily grasp at whatever it can before descending back into the ground. Nevertheless, rumours persist of an elite cadre of Helwyr that ride Frostwyrms, the phasing ability of these hideous creatures somehow transferring to the men on their backs.
 
-107 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 109 -->
 
 #### Frostwyrm (Elite)
@@ -3651,8 +3431,6 @@ Movement: 6/12/18/36 Wounds: 32 Armour: Machine (20) Total TB: 10 Skills: Awaren
 
 60m; S/–/–; 2d10+16 E; Pen 12; Clip 36; Reload 2 Full; Blast [1], Melta), plasma cannon (Heavy; 150m; S/–/–; 2d10+12 E; Pen 10; Clip 48; Reload 5 Full; Blast [3], Maximal, Overheats), power scourge† (Melee; 1d10+26 E; Pen 6; Flexible, Power Field, Tearing, Unwieldy), reaper autocannon (Heavy; 300m; S/4/–; 3d10+8 I; Pen 6; Clip 120; Reload 2 Full; Reliable, Twin-Linked), thunder hammer (Melee; 2d10+25 E; Pen 9; Concussive [4], Power Field, Unwieldy), twin-linked heavy bolter (Heavy; 150m; –/–/6; 1d10+12 X; Pen 5; Clip 180; Reload Full; Tearing), twin-linked lascannon (Heavy; 300m; S/–/–; 5d10+10 E; Pen 10; Clip 15; Reload 2 Full; Proven [3]). Crazed: Completely unstable, Helbrutes respond to threats with ever-increasing levels of violence. When a Helbrute suffers Damage, it must take a Challenging (+0) Willpower Test as a Free Action at the start of its next Turn, modified by –10 for every 5 full points of Damage it received since its last Round. If successful, it may act normally during its next Turn. If the Test is failed and there are enemies within the Helbrute’s Charge Move distance it automatically enters a Frenzied state and must declare a Charge Action against the nearest adversary. If no foes are within the Helbrute’s Charge range, it stays stationary and as a Full Action fires all its ranged weapons twice at the closest target, friend or foe. Ammunition Shortage: Helbrutes trapped on the Gates usually are low on ammunition, having consumed their reserves long ago. When encountered here, they have a maximum of 1d5+1 shots remaining for any weapons with a Rate of Fire of 1. For weapons with higher Rates of Fire, use the maximum Rate of Fire and double the number. †Grants the Lightning Attack Talent, but only when using this weapon.
 
-108 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 110 -->
 
 #### Warp Talons
@@ -3674,8 +3452,6 @@ Movement: 8/16/24/48 Wounds: 22 Armour: Power armour (8; Body 10) Total TB: 10 S
 #### The Calixian Massacres
 
 In the wake of the War of Brass, the Calixis Sector suffered another blow as the Gates of Moment appeared in a dozen skies across the Sector. From Cindar to Hesiod’s Wake it hung ominously in the sky for six days and nights. Raucous Pleasure cults rose up, and packs of Warp Talons appeared across the sector, sowing terror and goading the cults into acts of dark debasement that shattered entire cultures. Millions perished, and when the Gates finally faded away it left the people of the Calixis Sector nothing but fear, sorrow and a reminder of the Warp’s untamed fury.
-
-109 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 111 -->
 
@@ -3700,8 +3476,6 @@ A final theory is that the Forbidden Portal is actually a powerful doorway to th
 These tales and countless others have been the cause of many fruitless expeditions to the Forbidden Portal. Desperate warlords and scheming sorcerers have led their warbands in search of the truth behind these wild fancies and sought to claim whatever prize lies behind the great sealed door. None have been successful. Korgoth the Bloody-Handed, Champion of Khorne, once led an army millions strong against the Forbidden Portal, intent on ripping it open. He and his chosen spent days expending their might against it to no avail. His army soon tired of the fruitless endeavour and proceeded to tear itself apart in a frenzy of violence, much to Khorne’s approval. Cyanith Flameborn, Sorcerer Lord of the Thousand Sons, conducted another infamous attempt to plumb the Portal’s secrets. His cabal of acolytes, seers, and witches spent decades studying the Portal, learning all they could about its composition and qualities. Cyanith himself led a ritual that lasted a thousand and one days, designed to psychically pierce the Portal’s structure and ease the doors open. What became of Cyanith and his followers is not known, for they simply vanished mere moments before the ritual was to finally end.
 
 What is known about this cryptic and fascinating edifice is that on occasion it has opened all by itself, allowing strangely garbed warriors to emerge. These warriors have proven to be sworn enemies of all who follow Chaos and are a bane on the Screaming Vortex. Their acrobatic fighting
-
-110 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 112 -->
 
@@ -3729,8 +3503,6 @@ The appearances of Harlequin Troupes is a poorly understood phenomenon. Their se
 
 Some scholars on Q’Sal believe the Harlequins’ actions are linked to an ancient tale found only in the Black Library at the centre of the webway. This tale, called the Lost God’s Lament, tells that one craftworld in particular suffered a hellish fate during the Fall.
 
-111 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 113 -->
 
 #### The Lost God’s Lament
@@ -3757,8 +3529,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 10/20/30/60 Wounds: 29 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +30, Forbidden Lore (Black Library, Daemonology) (Int) +20, Parry (WS) +30, Psyniscience (Per) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +20, Stealth (Ag) +30. Talents: Ambidextrous, Blade Dancer, Blademaster, Combat Master, Hard Target, Hatred (Daemons and Heretics aligned on the path of Slaanesh), Leap Up, Lightning Attack, Lightning Reflexes, Psy Rating 8, Rapid Reload, Sidearm, Sure Strike, Step Aside, Swift Attack, Touched by the Fates (6), Two- Weapon Wielder (Ranged, Melee). Traits: Fear 2†, Unnatural Agility (+4). Weapons: Shuriken pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Reload 2 Full; Razor Sharp; Reliable), Witchblade (Melee; 1d10+14 R; Pen 8; Balanced; Force; Power Field), 4 Creidann (Thrown; 12M; S/–/–; Pen 0; Clip 1; Blast [5], Hallucinogenic [4]). Psychic Powers: Vaiuri is a potent Psyker and knows all the powers for a Shadowseer as described on page 372 of the Black Crusade Core Rulebook. Gear: Flip belt, holo-suit, 4 weapon clips. Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests. Herald of the Laughing God: Vaiuri has successfully found several pieces of the ill-fated Craftworld lost within the Screaming Vortex and rescued the souls trapped within. These souls are now bound to the Laughing God and Vaiuri, providing her a potent psychic weapon. Once per encounter, as a Full Action, Vaiuri can unleash the souls bound to her, causing them to strike out at her enemies. When she does this, all enemies within 30 meters must pass a Very Hard (–30) Willpower test or suffer 2d10+2 energy damage
 
-112 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 114 -->
 
 ignoring Armour and Toughness Bonus. Any character who suffers one or more Wounds from this effect is Stunned for 1 Round and suffers a –10 penalty to Weapon Skill, Ballistic Skill, and Agility for the remainder of the combat encounter. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. †Vaiuri’s Fear Trait only affects those enemies in melee with Vaiuri and does not affect them if for some reason they cannot see her (blinded, smoke grenades, etc.).
@@ -3781,8 +3551,6 @@ Movement: 10/20/30/60 Wounds: 30 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: 
 
 Traits: Unnatural Agility (4). Weapons: Fusion pistol (Pistol; 10m; S/–/–; 2d10+10 E; Pen 12; Clip 3; Reload 1 Full; Melta, Reliable) or shuriken pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Reload 2 Full; Razor Sharp; Reliable), harlequin power sword (Melee; 1d10+10 E; Pen 6; Balanced; Power Field) or Harlequin’s Kiss (Melee; 1d10+8 R; Pen 10; Tearing). Gear: Flip belt, holo-suit, 4 weapon clips. Dance of Death: The unimaginable agility of a Troupe Master allows him great mobility on the battlefield. Whenever a Troupe Master successfully dodges an attack, he may make a Disengage Action as a Free Action. If he ends this move within 3 metres of an enemy, he gains a +20 bonus to Melee Attacks against that foe until the end of his next Turn. Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads.
 
-113 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 115 -->
 
 #### Death Jester
@@ -3800,8 +3568,6 @@ WS BS S T Ag Int Per WP Fel Inf
 8 57 61 45 40 58 42 58 59 30 – –
 
 Movement: 8/16/24/48 Wounds: 28 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel), Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Parry (WS) +20, Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20. Talents: Bulging Biceps, Combat Master, Crack Shot, Deadeye Shot, Hard Target, Hip Shooting, Leap Up, Lightning Reflexes, Marksmen, Mighty Shot, Rapid Reload, Sharpshooter, Sidearm, Step Aside, Swift Attack, Target Selection, Two-Weapon Wielder (Ranged, Melee), Unarmed Warrior, Unarmed Master. Traits: Fear (1), Unnatural Agility (3). Weapons: Shrieker cannon (Heavy; 100m; – /3/10; 2d10 R; Pen 4; Clip 60; Reload 2 Full; Bio-Explosive†; Razor Sharp; Reliable; Toxic [3]), shuriken pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Reload 2 Full; Razor Sharp; Reliable), harlequin blade (Melee; 1d10+5 R; Pen 0) Gear: Flip belt, holo-suit, 4 weapon clips. Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. †A character who suffers one or more wounds from the Toxic quality of the shrieker cannon has been subject to the virulent gene-toxins within the cannon’s ammunition. Every turn the character must pass a Difficult (–10) Toughness Test or suffer an additional 1d10 Wounds with no reduction for Armour or Toughness Bonus. If a character takes Critical damage because of this toxin, immediately roll 1d5+5 and consult Table 7–12: Explosive Critical Effects – Body (see page 250 of the Black Crusade Core Rulebook) and apply the result. A successful Hard (–20) Medicine Test stops further toxin effects, but does not repair any of the damage already done from both from the initial weapon strike and toxin result.
-
-114 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 116 -->
 
@@ -3824,8 +3590,6 @@ For this reason, the fallen Magos lay claim to many, although not all, of the la
 The Pirate Princes of the Ragged Helix are the most infamous raiders of the Screaming Vortex. Creating havoc in their wake, the Pirate Princes take whatever they wish and destroy anything else, oft-times out of pure spite. They are rightly feared throughout the Screaming Vortex and beyond, known as capricious and merciless hunters. Yet, while the Pirate Princes range far across the Vortex, it is the Ragged Helix they call home, and where they return once they are sated and their ship’s hold is full.
 
 Any Pirate Prince worth his reputation has carved out a domain within the Ragged Helix to call his—or her—own. These areas are known colloquially as the Fiefs. The realms vary in size and, in most cases, the larger the Fief, the more powerful and infamous the Pirate Prince who controls it. Some Fiefs cover a single asteroid, while others might only spread across a sliver of a planetoid, willingly or not sharing it with a neighbour. The largest Fiefs encompass several asteroids within the Ragged Helix, the domain linked together by atmospheric bridges. In these Fiefs, the bridges are jealously guarded by the Prince’s warband, to ensure he retains control over the whole region. In some cases, the Pirate Prince might deign to let travellers pass through the Fief, the tolls for
-
-115 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 117 -->
 
@@ -3852,8 +3616,6 @@ The final asteroid is known as the Stage, for his work does not stop at single s
 Of all these artistic wonders, the greatest of the Pirate Prince’s work is still to be completed. The tethers that link the asteroids are not visible to the naked eye, and so to cross a great expanse is an unnerving experience. Beledran has never liked this aspect of the Ragged Helix, not because he finds it unsettling—he has walked the Helix for six hundred years—more that it does not suit his aesthetic sensibilities. To remedy this, Beledran has started what he has called his “greatest work,” whereby vast bridges of flesh and bone span the voids in his Fief. A rigid structure between two floating islands would never endure, and so Rouge has imbued his constructs with the arcane. The services of K’ralzx the Mage- Wright were purchased to make the impossible, possible. So far the Q’Sal Sorcerer’s spell has proven successful, allowing Beledran to bridge the spans. The side effect has been to recall the spirits of those slaughtered to create the structure, manifesting in the bridge as screaming, elongated faces. The Pirate Prince looked upon this new development as a boon, and was reported as saying that it added a whole new emotional depth to the work.
 
 So far the Menagerie has been connected to the demesne, and Rouge has already started on the second bridge. Of course, such staggering constructs require an immense amount of raw material; an unfortunate consequence for anyone who crosses Beledran Rouge’s path.
-
-116 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 118 -->
 
@@ -3919,8 +3681,6 @@ thirst, starvation, and the predations
 
 of the strong over the weak is of great comfort to Cravelle, as these are deaths that Slaanesh cherishes. To the Prince of Chaos, the deprivation of sensations can be as fulfilling as overindulging in them. That the victims of a such kindness are rarely grateful has always been a bit of mystery to this Pirate Prince.
 
-117 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 119 -->
 
 His ship, The Jilted, is a hulking, ugly, monstrosity of a void craft. The ship is incredibly slow and, in most cases, his targets could outrun him. And yet, Gurlsh is a prolific raider. It seems the more the prey flees and strives to get away, the closer The Jilted gets. How Cravelle manages this is not clear. Can The Jilted open pocket gateways to skim along the Warp and rapidly close the distance? Is Cravelle simply blessed by the Dark Prince, who would no doubt enjoy the irony of the slow and dignified always capturing the hasty? Only the dead and Cravelle know for certain. Whatever the reason, when The Jilted returns to the Ragged Helix, its holds are always full. The Fief of Cravelle Gurlsh is a ring of asteroids in which his bloated ship rests, anchored in the centre when it’s not raiding.
@@ -3973,8 +3733,6 @@ cater to every vice imaginable. There are
 
 whole districts for gambling, cavernous avenues set aside for prostitution, where any deviancy is fulfilled, and great markets in which exotic wares are traded and the finest food, drinks, and narcotics are sampled.
 
-118 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 120 -->
 
 The Dionaea, sometimes also known as the Honeycomb, is staffed and administered by a strange androgynous race. They are slim with elfin faces and an ink-like patina that shimmers and moves across their skin. The patina reacts to the creature’s environment, forming into pleasing or mesmerising patterns in response to external factors such as the moods of the Dionaea’s clientele. The xenos are not known to exist anywhere outside of the Dionaea; there is certainly no known mention of them in any ancient infovault or Imperial dataslate. Their only seeming desire is to please the Honeycomb’s visitors. They are gracious and welcoming, using their pleasing, shifting colours to placate the guests, and are impossible to provoke to anger—as many have tried, especially those who have lost at the gambling tables. The Administrators, as they have become known, are extremely nonconfrontational; they mutter apologies, offer complimentary drinks, and alter their skin patterns into soothing configuration and other physical comforts to placate antagonists. However, should this fail, then the statuary awaken.
@@ -4015,8 +3773,6 @@ The Pirate Princes, like the other denizens of the Ragged Helix, use the Dionaea
 
 No one has noticed—or if some have, those individuals rarely care—that roughly six percent of the Dionaea’s many visitors never leave. They become lost in the labyrinthine passages, for the deeper they go, the less the corridors resemble the opulent higher levels, and begin to look and feel organic. Passages take on a pinkish tinge, with blue veins as the walls visibly pulse. For—if the maddest, most insane of the Helix’s denizens are to be believed— at the centre of the asteroid resides a tentacled monstrosity, a creature of Slaanesh’s creation that psychically feeds off the desires of the Hall’s
 
-119 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 121 -->
 
 patrons. Intangible sustenance is never quite enough, however. The curse or boon that Slaanesh has gifted his pet is that to power the elfin organic puppets, and the arcane constructs that mete out the Honeycomb’s justice above, the creature must also feed on the flesh of its patrons. And so it does, funnelling a small but significant percentage of the visitors into its fleshy passages, which lead directly to one of its many, dripping maws. Legends claim that the victims, their emotional extremes dampened through the actions of the creature’s puppets above, last many long weeks until their sensory capabilities are finally exhausted and their sated flesh is consumed.
@@ -4053,15 +3809,11 @@ There are plenty of adventure hooks within the Halls that can be used or ignored
 
 The assorted clientele of the Dionaea can be represented using any of the Heretic profiles from pages 360-363 of the Black Crusade Core Rulebook.
 
-120 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 122 -->
 
 ### Kneel Before Pseudanor • The Six Delights
 
 ### of Slaanesh • Confrontation! • Consequences • NPC and Adversary Index
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 123 -->
 
@@ -4095,8 +3847,6 @@ In addition, Games Masters might use this adventure as a means of escalating the
 
 The adventure presents the players with a number of challenges, while leaving it up to them and the Game Master to determine exactly how each of these challenges is met. The adventure can be played as a very open and freeform series of related, key events, or as a much more structured narrative, depending on which approach best suits the group.
 
-122 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 124 -->
 
 At the Edge begins with the Heretics arriving at the realm of Pseudanor the Liberator. Having been summoned to his court or having sought an audience there, the Heretics are challenged to prove their worthiness to tread the Path to Glory and to seek the patronage of the Prince of Chaos. Exactly how the Heretics choose to overcome each of the challenges is left up to them to decide. The players might concoct some truly outré scheme to prove themselves the most gluttonous gourmands in the entire Screaming Vortex, perhaps consuming the most potent of concoctions without becoming insensible, for example. Should the players need a little prompting or the Game Master require a more solid foundation, however, the adventure provides plenty of ideas as well as some specific suggestions on ways each challenge can be met. Six NPC courtiers are detailed, each of them an exemplar of one of the Six Delights of Slaanesh, allowing the GM to take a direct hand in events through these characters’ actions.
@@ -4119,8 +3869,6 @@ As with any adventure, the events of At the Edge might form part of a Compact, a
 
 At the Edge could be tied into the events that transpire during False Prophets, the introductory adventure presented in the Black Crusade Core Rulebook. In particular, the narrative could be linked to the person of Captain Theofus Kreeli, who might now be active in the Ragged Helix and at least partly responsible for the Heretics travelling there.
 
-123 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 125 -->
 
 Lastly, At the Edge is the third adventure to be published in the series of Black Crusade supplements that began with the Tome of Fate and continued with the Tome of Blood. Taken as a whole, these adventures present the Heretics with the opportunity to seek the blessings of each of the Ruinous Powers in turn, though there is no requirement for them all to be played one after the other or in any particular order. Because of the order in which these supplements have been published, however, it is possible that the Heretics might have gained quite a range of advances, Skills, and Talents by the time At the Edge is played, and so the Game Master may have to adjust some of the details of the challenges to account for this. The adventure is broadly pitched at midlevel Player Characters, but because it focuses on Interaction Challenges and Social Confrontations rather than combat, a different range of abilities, some of which may not yet have been fully explored in the campaign, come into play. If, as is entirely possible, At the Edge is being played by a group of characters less advanced along the Path to Glory, then this should not be much of an issue, though Game Masters might consider making some of the Challenges and Confrontations a little easier on them if necessary.
@@ -4138,8 +3886,6 @@ If the Game Master wishes, he can use the following secondary objectives to prov
 Because a Heretic dedicated to another power might find himself at a disadvantage at various points in the adventure, it is only fair he should have some means of righting the balance. The following provides a number of optional, personal goals Player Characters might like to pursue, along with the rewards for attaining them. Players and Game Masters are, of course, encouraged to invent further goals and motivations as befits the Player Characters and the ongoing campaign narrative.
 
 In addition to the secondary objectives listed in this section, the Game Master might like to consider counting some or all of these deeds as Glorifying Acts as presented in Part 3.
-
-124 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 126 -->
 
@@ -4169,8 +3915,6 @@ t the beginning of At the Edge, the Heretics arrive at the court of Pseudanor th
 
 Exactly what occurs upon the Heretics’ arrival at the fief of the Liberator depends on several factors. The most important of these is the type of game the Game Master intends to run. It might be, for example, that the Heretics are greeted with suspicion or disdain. They might be treated as interlopers or invaders and challenged by every pirate they encounter. Alternatively, the followers of the Liberator might be so distracted by their own pursuits that they all but ignore the Heretics, allowing the Player Characters to explore the setting as much or as little as the players and the GM wish. The Heretics, though, must sooner or later find themselves in the Court of the Liberator. This could come about as a direct consequence of an encounter, or the Liberator’s officers learning of the arrival of the Heretics and ordering them brought before their master to account for themselves. Equally, the Heretics might decide to present themselves at the court directly, in which case the action can proceed to the events described in the second part of the adventure as soon as the Game Master is ready.
 
-125 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 127 -->
 
 ## THE FIEF OF THE LIBERATOR
@@ -4195,8 +3939,6 @@ Overlooking this carnal court is the throne of Pseudanor, a magnificent construc
 
 Of the life of the degenerate epicure known to his followers and to his prey alike as the Liberator (though both for very different reasons), nothing is known for sure. Some say that he was spawned somewhere beyond the Screaming Vortex and came to it already dedicated to spreading the fell wonders of the Prince of Chaos. Others claim that he has always been present, seeding depravity and infamy and that he predates many of the more well-known and overtly powerful warlords. In truth, either or both tales could be true—such is the fickle nature of Chaos. Certainly, Pseudanor the Liberator has inhabited the Ragged Helix for as long as any living mortal can recall, and has become something of a primal force in the region. He is one of the most extreme examples of his type—a buccaneer of incautious prey and a connoisseur of vice. In general, the two facets are inextricably linked, for Pseudanor regards anything he desires as his to take, and any who resist as his sworn enemies. Having taken what he wants, the Liberator tests it, twists it, and ultimately drains it before casting it aside in search of the next morsel of degradation. All this and worse is the fate of those that fall under his lascivious gaze.
 
-126 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 128 -->
 
 In appearance, Pseudanor is neither wholly male nor female, instead displaying facets of both genders and of several others. Depending on his moods, his apparent gender might appear to alter. Whilst reaving the stars, his countenance is grizzled and determined, and while closing on his cornered prey, wanton and lascivious. To the truly devoted of Slaanesh, gender is entirely irrelevant, though most suppose Pseudanor at least began life as a man and so most continue to refer to him as such.
@@ -4214,8 +3956,6 @@ Amongst this unclean throng are to be found several individuals who exceed even 
 Plukus serves as Pseudanor’s chief factor, an appointment that allows him to indulge the passion that has long since consumed his wrinkled soul. Plukus desires riches and wealth in all its forms, from abstract currency to priceless gems and ingots of precious metal. Throughout his lifetime, he has amassed a staggering reserve of personal wealth, but was lured to the court of the Liberator by the promise of amassing still more. His own riches secreted in what he imagines to be the most secure chambers deep within the floating islands of the Liberator’s realm, Plukus spends his days counting his infernal master’s instead, and dreaming of the day when he take psossession of it. Pseudanor regards it as a supreme jest that Plukus is doomed to salivate over his proxy riches, plotting in what he believes to be secrecy of the day it will all be his. Of course, the Liberator knows every profane little secret of every one of his followers, so Plukus will never have the opportunity to move against his master.
 
 Plukus spends a great deal of time in the treasure chambers deep within the asteroids of his master’s realm, endlessly counting and recounting the millions of coins, gems, and other treasures held there. When not doing so, he is invariably to be found near the Liberator’s side, advising him on matters relating to his hoard and ways in which it might be engorged still further. Pseudanor has no interest in conventional schemes to generate wealth, seeing such things as the preserve of Tzeentch, but he knows the value of making a statement and uses his wealth to do so, often to the chagrin of the miserly Plukus.
-
-127 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 129 -->
 
@@ -4243,8 +3983,6 @@ As great as his ability to overly flatter and sycophantically counsel might be, 
 
 Where Tymarch is adept at goading a guileless victim to enact his own downfall, the courtier known as Phaetoni is concerned with personally enacting such deeds himself. Phaetoni seeks to degrade and shame his victims using any and all methods at his disposal. Confronted with a proud warrior, Phaetoni seeks to strike him down and extract pathetic, mewling pleas for mercy. Upon meeting a learned scholar, Phaetoni seeks to contradict his knowledge and, if he cannot, to burn his tomes to ashes. Whatever the source of the victim’s pride, Phaetoni takes his pleasure from proving it entirely without value, and there are no depths to which he will not descend to do so.
 
-128 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 130 -->
 
 It is not uncommon for Phaetoni to be accompanied by a gaggle of his victims, shackled and bound and forced to wait upon his every whim. It is rare for the same captive to be seen twice, though none know their ultimate fate. Throughout their brief sentence, these victims are forced to scrape and grovel at Phaetoni’s feet and to carry out his every order. He appears to enjoy debasing the most puissant exemplars of the virtues mortals adhere to, from the strongest, proudest, most beautiful, or the most learned and forcing them to abase themselves upon the ground before him.
@@ -4267,8 +4005,6 @@ The first location the Heretics are likely to encounter, the primary dock of the
 
 The types of encounters the Heretics might experience in and around the Primary Docking Mouth include challenges by surly or inebriated pirates, confrontations with corrupt (or more corrupt) minor officials and similar low-level challenges. They could also experience the hazards of a working space dock facility, including the danger of sudden decompression or contamination, perils all too common when those responsible for maintenance are often more concerned with the exploration of excess. To the true servant of the Lord of Dark Delights, even these seemingly mundane perils offer their own unique opportunities to experience
 
-129 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 131 -->
 
 new sensations. To some, the cold touch of the void, the caress of flame in zero gravity, or the feeling of a vital organ being sucked out of the body by the most efficacious orifice is something that simply cannot be resisted.
@@ -4284,8 +4020,6 @@ Encounters in these areas could foreshadow the trials the Heretics are to face l
 Deep within the asteroids of the Liberator’s fief is to be found countless chambers stuffed full of the bounty he has forcibly taken from his victims throughout a career of larceny and piracy. In truth, Pseudanor places very little value upon the objects themselves, for his pleasure is in the act of taking, the riches merely a token of that act. Nevertheless, Pseudanor guards his riches jealously for he knows that others covet them. The countless chambers are guarded by a cadre of pirate scum acting as guards who have been surgically altered so as to rob them of the desire to steal his riches in a manner that could be likened to a eunuch tasked with guarding his master’s harem.
 
 While the majority of the treasure chambers within the asteroids of the Liberator’s realm are host to a range of fairly conventional treasures, rumours persist that there are numerous smaller, secret chambers scattered across the islands. These are said to contain the more unusual treasures, which take a range of forms. Some are said to be stasis chambers within which are imprisoned especially valuable hostages or rivals, while others might contain ravening Daemons, carnivorous predators, ancient technology, or strains of lethal life-eater viruses. If such rumours are true, then Pseudanor keeps the location of, and access to, such places to himself, even his closest followers kept guessing as to the truth.
-
-130 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 132 -->
 
@@ -4308,8 +4042,6 @@ Aside from the comings and goings of the populace of the fief of the Liberator, 
 #### Crossing the Bridges of the Ragged Helix
 
 In most instances, Heretics should be allowed to cross the bridges without undue difficulty, but the Game Master might like to spice things up every now and then by introducing an element of risk. Whenever the Heretics seek to cross a bridge, have each them make an Infamy Test. Those who pass the test perceive the bridge as a solid structure across which they can travel without danger. Those that fail should suffer some degree of peril or inconvenience, a few possibilities for which are presented here: • The Heretic must make a Fear Test, modified by –10 for each Degree of Failure the Infamy Test was failed by. • The Heretic could receive a number of Corruption Points equal to the Degrees of Failure by which he failed the Infamy Test. • The Heretic might be subject to a randomly determined Disorder until the next bridge is crossed. • The Heretic might be forced to fight an enemy only he can see, the Game Master choosing or randomly determining a suitable Adversary. • The Heretic could be plucked away into the surging Empyrean and dumped somewhere else entirely. This could be another asteroid-island within the fief of the Liberator or one in the domains of another pirate prince entirely. The end point could even be somewhere else completely, depending on how drastic the Game Master wishes the consequence of failure to be.
-
-131 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 133 -->
 
@@ -4347,8 +4079,6 @@ Having received the Liberator’s challenge, the Heretics are free to accept or 
 
 It is perfectly possible and acceptable for some or all of the trials to be conducted in the setting of the Liberator’s throne room. Having the events take place there means that the largerthan-life character of the pirate prince can really come into play as he oversees and comments on events. He may celebrate an especially impressive victory or mock a particularly poor performance, interacting with the Player Characters so far as the GM wishes. The trials do not have to take place in the throne room, of course, and some should occur in the various Dens, Treasure Chambers, and other locations throughout the asteroid archipelago. They should also take some time, each perhaps occuring on different days. This also allows the Heretics time between tests to gain information, seduce new allies to their side, explore the area for advantages, and perform other actions to strengthen their hand. Some of the trials could conceivably take the Player Characters far and wide elsewhere across the Helix or beyond. Should this happen, the Game Master might like to have the Liberator accompany the Heretics, ostensibly to ensure fair play, but in reality for his own entertainment. Whenever the pirate prince is present, the Game Master should ensure he dominates the scene and very much sets the tone for any encounter, for he is sure to steal the limelight wherever he goes.
 
-132 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 134 -->
 
 #### Champions of Chaos
@@ -4372,8 +4102,6 @@ For many of those dedicated to the Prince of Chaos, the thrill to be had on the 
 and so the risk and commensurate pleasure greater still. There are those that spend decades, even centuries of subjective time building entire empires, with the ultimate goal of staking all of their achievements on a single game of chance. Such competitions are rarely held in seclusion, and for many gamblers the thrill is heightened to extraordinary levels by the presence of a large audience of witnesses.
 
 Should the players decide to stake all they have in an effort to prove themselves the masters of this particular delight, the Game Master could allow them to challenge a member of the Liberator’s court to an all-or-nothing game of chance held before Pseudanor’s entire retinue. The Liberator’s factor, Plukus, should be employed to assay the value of the Heretics’ stake, which need not take the form of material wealth alone. It might be the colour of his eyes, the memory of his finest kill, or the loyalty of his favoured minion. The GM should then arrive at a “value” for the item, representing the Influence to be won or lost in the game. Then, a member of the court is found who can lay claim to an equal amount, although this individual may not be as willing to part with it as are the Heretics and may be “volunteered” into doing so by Plukus or other members of the court. A great crowd gathers in the throne room and Pseudanor himself watches on with detached, yet amused interest. The reluctant rival is ushered forward and Plukus presents the means by which the trial is to be settled. The nature of the game is to be a simple throw of dice, a mechanic that allows the players to engage in exactly the same game their alter egos are undertaking.
-
-133 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 135 -->
 
@@ -4409,8 +4137,6 @@ As with the other elements of the trial, the players should be encouraged to ima
 
 One way for the Heretics to test themselves is to engage in a challenge to eat or drink as much as possible. This could take the form of a direct challenge by Creos should the Game Master wish to present it as such, or should one of the Heretics take it upon himself to challenge the Gluttonite, he certainly accepts. Thus, the challenge could take place in the court of the Liberator with the entire household in attendance, should this be desired.
 
-134 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 136 -->
 
 This challenge is carried out by way of a series of Toughness Tests, taken by the Heretic nominated by the group to represent them. The first test is Trivial (+60), with subsequent attempts gaining a –10 penalty until the contest is declared over or the Heretic expires in the attempt. Each test represents the Heretic shovelling a serving of food or drink into his mouth and attempting to hold it down. The exact nature of the substances being consumed is left up to the Game Master to imagine and describe, but could range from exotic foods imported from all over the Screaming Vortex or beyond to quite disgusting material no sane being would ever consider eating. It could equally take the form of something very different indeed, such as a lake of bile, a barrel of fuel oil, a pressured tank full of liquefied gas, a sword blade, or even a living courtier (who will, of course, have to be subdued first).
@@ -4436,8 +4162,6 @@ If and when this stage of the trial is passed, read aloud or paraphrase the foll
 The courtiers of the Liberator look upon you with evident respect, scores of them drooling with hunger while others appear sick with admiration. Pseudanor himself retains his casual stance, yet now his eyes are alight with interest as they regard you with something approaching respect.
 
 “Interesting,” he demurs. “Now the fun can start…”
-
-135 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 137 -->
 
@@ -4470,8 +4194,6 @@ Those consumed by the Delight of Paramountcy seek power over others. They might 
 In order to master this Delight, the Heretics must demonstrate their ability to influence others. This is a perfect use for the Social Interaction rules presented in Chapter III. As ever, the players should be encouraged to choose the target of the trial. Possible targets might include sections of the Liberator’s pirate horde, specific courtiers, Tymarch, or even Pseudanor himself. The Game Master should consult the rules given in Chapter III and proceed accordingly, taking his cue from the players themselves.
 
 Whoever they choose to conduct this trial against, the contest should be presented in as dramatic a manner as possible. For example, demonstrating power over a horde of several hundred degenerate pirates should take place somewhere appropriate, such as the floor of the Primary Docking Mouth, especially if the Heretics have their own vessel and this is held suspended overhead. A confrontation with Tymarch might take place in the Liberator’s throne room, surrounded by a throng of expectant courtiers and looked down upon by Pseudanor himself. A contest against the Liberator, should the Heretics be so bold as to attempt such a thing, might take place before the throne or in front of the entire pirate horde, every one of them bawling obscenities at those that dare challenge their lord.
-
-136 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 138 -->
 
@@ -4506,8 +4228,6 @@ The last of the Six Delights of Slaanesh is harder still than the fifth, to defi
 Perhaps the best way for the Heretics to prove themselves masters of this Delight is for them to wander as close to the edge of the abyss as possible without being pulled down into its all enveloping depths. They might do this in any number of ways, but all require them to surrender themselves to some influence which most mortals would imagine to offer the ultimate in satisfaction. They might, for example, sink into blissful oblivion whilst listening to the strains of some impossibly puissant musical arrangement, or relax into a restful fugue induced by some powerful intoxicant. They might lose themselves in the embrace of the most accomplished of lovers, or lay down in a landscape of impossible beauty, gusts of perfumed breeze lulling them into eternal sleep. Whichever is the case, the Heretics must reach the very point of no return and defy fate itself to resist damnation.
 
 As with the other delights, the players should be encouraged to imagine ways in which they might prove themselves truly blessed in the eyes of Slaanesh. One simple way of doing so is to use an NPC, such as Somni (see page 129), to offer them one blissful state after another in an effort to make them lay down forever and accept contented damnation. The previously mentioned Seduction, and also the Social Confrontation rules, can be used for this challenge too, with the NPC weaving an impossibly alluring veil of temptation, which the Player Character chosen to serve as the Heretics’ champion must at once revel in, and resist.
-
-137 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 139 -->
 
@@ -4545,8 +4265,6 @@ Exactly how the Player Characters react to the revelation that they have been ma
 
 Should a physical confrontation ensue, the Liberator is perfectly willing to engage one of the Heretics in one-on-one combat and he orders his underlings to keep out of it, to start off with at least. Should the other Heretics interfere or (Warp forefend!) should it look like he might be losing, the pirate prince sets his pride aside and orders his pirate scum to take them down. The remainder of the encounter is likely to take the form of a hasty fighting withdrawal, unless the Liberator is killed in a single blow, in which case use the guidelines given in Ending 3 to conclude matters.
 
-138 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 140 -->
 
 If this ending is used, the Game Master should be careful that the adventure does not end in what feels like an anticlimax. Certainly, the Heretics have lost in the conventional sense, but that does not mean the session has to end at that point or that there is no opportunity for some highly engaging roleplaying. Indeed, should things go badly against them, the Heretics are likely to find themselves fighting an enraged horde of pirate scum, and so a substantial combat and/or chase might ensue. The climax of this phase might only come about as the Heretics reach their vessel (if they arrived in one) or use one of the void bridges to pass out of the Liberator’s fief. Even then, they might very well plot their return, perhaps mustering support amongst the neighbouring princes. Chapter III has additional details on some of the other powers within the Ragged Helix, any number of whom might be convinced to aid the Player Characters in taking revenge on Pseudanor.
@@ -4564,8 +4282,6 @@ At his words, the courtiers scrape, bow, and genuflect all about, making shallow
 The celebrations may or may not be played out in game terms, but suffice it to say that by their end the Heretics have witnessed the true decadence of the servants of the Prince of Chaos. Of course, they may not be able to remember much of the night’s festivities, but that is entirely another story.
 
 What the Heretics do recall of the evening, however, is the fact that the Liberator pledges the use of his fleet and his forces should the Player Characters’ Path to Glory lead them to launching a full-scale Black Crusade. Indeed, Pseudanor delights in recounting tales of past endeavours he has taken part in, his relish to fight at the Heretics’ side growing ever more evident and expressive the more the celebrations continue. At the last, he confides in them that the decadence of his court is growing thin to him, and he has been looking for alternatives, extremes to pursue for some time. An invasion of the hated Imperium would serve as such a distraction and offer all manner of hitherto unimagined sensations.
-
-139 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 141 -->
 
@@ -4600,8 +4316,6 @@ Should the Heretics end the adventure able to count Pseudanor the Liberator as t
 If the Heretics left the fief of the Liberator having been shamed by their lack of mastery of the Six Delights of Slaanesh, they gain the Enemy (Pirates of the Ragged Helix) Talent. This represents the loss of face they have suffered by their disgrace at Pseudanor’s hands, causing other pirates to loath them or regard them with mocking indifference. Each Heretic should make a Challenging (+0) Infamy Test, and if this is failed gain a number of Corruption Points equal to the Degrees of Failure, representing the general loss of favour in the eyes of the Ruinous Powers.
 
 If the adventure ended with the fief of the Liberator in ruins following his death, word of the Heretics’ deeds spreads far and wide. In the future, whenever the Heretics encounter a pirate in the Screaming Vortex, the Game Master should roll a d10. On 1-3 the NPC has heard of them and approves of their deeds, and so any Interaction Skill Tests enjoy a +20 bonus in the PC’s favour. On a roll of 4-7 the NPC is indifferent to them. On a roll of 8-10 the NPC regards them as a threat and they suffer a –20 penalty on all Interaction Skill Tests when dealing with him. In any case, the upheaval feeds the Ruinous Powers, and so each Heretic gains a bonus of d10 Infamy points.
-
-140 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 142 -->
 
@@ -4656,8 +4370,6 @@ WS BS S T Ag Int Per WP Fel Inf
 9 6 9 18 22 30 30 33 32 34 38 71 3 5
 
 Movement: 9/18/27/54 Wounds: 12 Armour: None Total TB: 6 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20. Talents: Cold Hearted, Heightened Senses (Touch), Radiant Presence.
-
-141 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 143 -->
 
@@ -4715,11 +4427,9 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 2/4/6/12 Wounds: 9 Armour: Flak Vest (3 Chest) Total TB: 3 Skills: None. Talents: Horde (depending on circumstances). Weapons: Stub automatic (Pistol; 30m; 1d10+3 I; Pen 0, S/3/–, Clip 9, Reload Full) or cutoff shotgun (Basic; 20m; S/– /–; 1d10+4 I; Pen 0; Clip 6; Reload Full; Scatter, Unreliable), chainsword (Melee; 1d10+4 R; Pen 2; Balanced, Tearing). Gear: 2 spare clips, low grade pressure suit, various tools.
 
-142 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 144 -->
 
-143 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+
 
 <!-- page 145 -->
 
@@ -4735,10 +4445,6 @@ Based on the Talisman system, Relic is a Warhammer 40,000 board game in which 2�
 
 Warhammer 40,000: Relic © Games Workshop Limited 2013. Talisman © Games Workshop Limited 1983, 1985, 1994, 2007. Games Workshop, Warhammer 40,000, Relic, Talisman, the foregoing marks’ respective logos, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Talisman game are either ®, ™, and/or © Games Workshop Ltd 1983-2013, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing, Inc. All rights reserved to their respective owners.
 
-144
-
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
-
 <!-- page 146 -->
 
-Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+

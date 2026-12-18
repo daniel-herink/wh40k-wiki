@@ -56,6 +56,23 @@
     },
     {
      "cells": {
+      "Name": "††Linked Demiklaives†",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+12 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "18 kg",
+      "Availability": "Unique"
+     },
+     "section": "Incubus Exotic Weapons",
+     "y": 106.0
+    },
+    {
+     "cells": {
       "Name": "Bloodstone",
       "Class": "Basic",
       "Range": "10m",
@@ -87,7 +104,6 @@
    ],
    "y": 69.0,
    "footnotes": [
-    "††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique",
     "†Thesse weapons must be wielded in two hands."
    ],
    "zone": {
@@ -98,6 +114,7 @@
      69.0,
      81.5,
      94.0,
+     106.0,
      118.5
     ]
    }

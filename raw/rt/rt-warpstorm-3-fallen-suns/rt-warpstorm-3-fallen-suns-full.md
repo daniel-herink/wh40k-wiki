@@ -75,8 +75,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2011. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, Fallen Suns, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2011, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-58994-797-9 Product Code: RT08 Print ID: 1116AUG11
 
 Printed in China
@@ -93,8 +91,6 @@ Game Master’s Background ...................................................4 
 
 The Infinity Circuit ........................................................... 50 Flames of Damnation ........................................................ 53 Resolution ........................................................................... 55 NPC Appendix Forces of Chaos .................................................................... 58 Eldar Forces .......................................................................... 62 The Whisper of Anaris ........................................................ 67 Annihilator—Flagship of House Amardi .......................... 68 Freedom’s Price—Flagship of House Feckward ............. 69 Aegis ...................................................................................... 70 Optimus Nemesis–Karrad Vall’s Flagship ......................... 70 Iniquity Reaver Ship ............................................................ 71 Crow Spirit Cruiser .............................................................. 72
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -108,8 +104,6 @@ he WARPSTORM TRILOGY is an epic series of adventures for ROGUE TRADER. Beginning
 ## GAME MASTER’S BACKGROUND
 
 The Koronus Expanse faces a threat from beyond the mysterious Rifts of Hecaton; a beast that has awakened from millennia of nightmares and now seeks to slake its hunger upon entire worlds. This beast is the corrupted Eldar Craftworld once known as Lu’Nasad. Now called by another name—the Forgotten Ruin, its presence causes waves of madness, and it leaves only death in its wake. As dangerous as Lu’Nasad may be, it represents a prize for Chaos Reaver Karrad Vall, the Faceless Lord of Iniquity. Vall and his wolfpack of pirates seek to claim the Craftworld as a weapon and ensure the supremacy of the Dark Gods over the Expanse. Caught in between these forces are a number of Rogue Traders, drawn into the web of deception and prophecy by the machinations of an Eldar Farseer trapped within a spirit stone. If the Rogue Traders can succeed where countless others have failed, the Craftworld may be diverted from its rampage and Karrad Vall may be defeated. Only those Rogue Traders with boundless audacity and courage have even the slightest hope to prevail and write their legend amongst the stars!
-
-4
 
 ## WHAT HAS COME BEFORE
 
@@ -125,7 +119,7 @@ FALLEN SUNS can be run on its own, or following the other instalments of the WAR
 
 <!-- page 7 -->
 
-6
+
 
 <!-- page 8 -->
 
@@ -155,13 +149,9 @@ And thus they fled, the countless children of Cegorach, Isha, and Khaine. As the
 
 When the Fall finally came, and the Eye of Terror swallowed the Eldar whole, Craftworld Lu’Nasad was docked on the extreme edge of the Eldar’s far-flung civilisation, taking on supplies and Eldar passengers. During those first terrible hours while their civilisation collapsed around their ears, the leaders of Lu’Nasad took on as many of their kinsmen as the ancient ship could hold and fled the coming of Chaos. Hounded by forces of the Ruinous Powers and suffering from the lingering after effects of Slaanesh’s birth, Lu’Nasad’s masters devised a desperate, dangerous plan to escape.
 
-7
-
 <!-- page 9 -->
 
 Always concerned with travel, movement, and the secrets of the Webway, the scholars, Farseers, and Warlocks of Lu’Nasad had spent centuries studying those ancient ways. During their studies they discovered records of Webway paths lost to the Eldar’s knowledge, locked doorways and lonely paths through the Empyrean that no living being had walked since time out of mind. Indeed, they even charted some of these forgotten paths, and found them dangerous but largely passable. Surrounded by the forces of Chaos, with her Warriors fighting ravenous daemons in the streets and passageways running red with the blood of fallen Eldar, Lu’Nasad threw all caution to the stars and plunged into the twisting, empty bowels of the Webway, finding there an unusually large, unstable path that could accommodate the massive Craftworld, and was never heard from again.
-
-8
 
 ## A WANDERING AGE
 
@@ -193,11 +183,7 @@ Smaller and less common than the formerly lush Gardens of Introspection, it was 
 
 Ringing the outer perimeter of the Craftworld at regular intervals are Lu’Nasad’s numerous docks. Ranging in size from landing pads just big enough for a shuttle to huge docks large enough to dock a cruiser sized ship and protected by powerful pulsar lance batteries, these docks extend out into the void on delicately cantilevered Wraithbone supports. Just off these extended docks are the burned, collapsed, or otherwise ruined remains of Lu’Nasad’s port facilities. Corrupt Wraithguard and various kind of daemon stalk here, making the docks very dangerous indeed.
 
-9
-
 <!-- page 11 -->
-
-10
 
 #### AN UNWHOLESOME AIR
 
@@ -233,8 +219,6 @@ Once the Explorers secure Lu’Nasad and Anaris is firmly ensconced in the Infin
 
 Concentrated around the Titan Dome are a number of massive domes that were once home to the Craftworld’s Grav Tank units. These domes provided both storage and maintenance for the deadly Falcon, Fire Prism, and Night Spinner tanks that were favoured by the defenders of Lu’Nasad, as well as housing and training facilities for those who walked this particular path of warfare. Now these domes are mostly deserted, their barracks empty and their maintenance apparatus long silent. Some are home to daemons or warp spirits, and squads of Aspect Shells sometimes sweep through as if on an inspection tour. While most of the Craftworld’s armoured forces were destroyed in its defence against the Ruinous Powers, the occasional Falcon tank or Wave Serpent transport can still be found rotting away in its berth.
 
-11
-
 <!-- page 13 -->
 
 #### PULSAR LANCES
@@ -244,8 +228,6 @@ Scattered across the surface of Lu’Nasad are countless, massive, fortified wea
 #### TITAN TEMPLE
 
 Sealed since the Craftworld’s plunge into the Rifts of Hecaton and still protected behind a crackling forcefield, the burnished dome of the Titan Temple rises gracefully above its surrounding buildings in the shadow of the Craftworld’s seething plasma core. Long ago this was home to Lu’Nasad’s small force of Titans and all of the Bonesingers and steersmen needed to operate them. Within the armoured walls of the Temple is a wealth of information on Eldar titans and other war machines.
-
-12
 
 #### ELDAR TECHNOLOGY
 
@@ -273,8 +255,6 @@ Every Craftworld possesses an Infinity Circuit. Composed of Wraithbone and home 
 
 or centuries, humanity has suspected that the Eldar of Craftworld Kaelor have been aware of a danger within the Koronus Expanse. Over the past few decades, their activity has increased to the point that many Imperials have prepared for some dark fate to be unleashed. Now, the Explorers are drawn into a plot woven by ancient Eldar secrets, which may determine if the Expanse even has a future. This part of The Warpstorm Trilogy takes the Explorers to the corrupted Craftworld of Lu’Nasad. They must avert the massive vessel from the Koronus Expanse, or else the dark citadel could isolate the region and subsume all within it. Even further, they must prevent the Chaos Lord Karrad Vall from gaining control of the wretched place. If he were to wield its dark powers, none within the Expanse could hope to stand against him. All Imperial resources—and all hopes for a Rogue Trader’s economic success—would be destroyed.
 
-14
-
 As mentioned previously, FALLEN SUNS is designed to be run over several gaming sessions. Like the other instalments of The Warpstorm Trilogy, it can also be run on its own, or integrated into an existing campaign with little adjustment by the GM.
 
 ## ADVENTURE BACKGROUND
@@ -297,8 +277,6 @@ The story begins in Footfall when an Inquisitorial Acolyte arrives at the Explor
 
 Upon reaching Furibundus, the Explorers discover that a Chaos fleet has arrived before them. In response, most of the population of Footfall has begun to flee the system on any craft capable of movement. Lord-Captain Locke, however, has assembled a small fleet to attempt to hold the station against the attack. Locke’s fleet consists of her vessel, two additional Rogue Traders’ ships, and a few intrasystem craft that have been hastily armed. Locke is tremendously relieved to see the Explorers arrive in system, and anxious to obtain their assistance. She requests a private meeting to discuss the current situation and prepare a defensive plan. The player characters must decide whether to establish an alliance with her forces and how best to utilise these allies in the upcoming engagement. Rogue Traders Feckward and Amardi are also present in the meeting, each pushing a personal agenda. After their meeting, Lu’Nasad arrives in the system. Observing its course, the Explorers can deduce that it threatens both the Adeptus Mechanicus outpost in the system and Footfall. With its arrival, Karrad Vall’s flagship moves to approach the station while the other Chaos vessels establish a blockade. At this point, the Explorers must choose a means to reach the Craftworld. Options are presented for either battling through the blockade that the Chaos vessels establish or travelling the twisted webway paths to the corrupt Craftworld. Engaging the opposing fleet requires dealing with a superior combat force, under a tightly constrained time frame. Travelling the webway requires expertise to establish a link and then a journey through the corrupted paths that involves physical and mental risk to every Explorer involved.
 
-15
-
 <!-- page 17 -->
 
 #### ACT III: DOOM OF THE ELDAR
@@ -320,8 +298,6 @@ his act begins while the Explorers are at Footfall, performing routine maintenan
 –Navigator Mason Venos
 
 As the Explorers near the completion of their repairs, a messenger arrives with a message for the vessel’s commander’s eyes only. He initially identifies himself as loyal agent of the Imperium, upon a crucial mission. The messenger, who, when pressed, says his name is Garvin Derleth, is a pompous and demanding individual. Derleth views the vessel’s crew and officers as mere underlings, who are beneath his notice as an Agent of the Throne, though he becomes far more obsequious when dealing with the ship’s commanding officer. Depending upon how the Explorers have organised their roles within the ship’s hierarchy, Derleth may first encounter several of the player characters in their roles as ship’s security or as go-betweens to protect the commander from having to deal with every peon who might wish his attention. In this case, Derleth is abrasive and insistent towards the Explorers who attempt to
-
-16
 
 #### FOOTFALL
 
@@ -347,8 +323,6 @@ This Act requires that the Explorers have the Relic from THE FROZEN REACHES aboa
 
 Derleth actually has very little leverage to negotiate the transport. He is inexperienced, and very much out of his depth. He can offer promises of the Inquisition’s gratitude, but an Ordinary (+10) Scrutiny Test reveals that he has no authority to ensure that the Explorers are appropriately compensated. He is also demanding that the Explorers risk a dangerous voyage through the Maw, on short notice, with little opportunity to profit. The man has done little fieldwork and simply expects the Explorers to blindly obey him out of respect for his sponsor’s authority. If the Explorers choose to humour Derleth by agreeing to provide him transport, his haughtiness and demanding attitude are unchanged. In this event, they may wish to find cargo to make the voyage through the Maw to distant Scintilla a worthwhile journey. However, the only cargo readily available that would be useful for such trade is a large supply of perishable foodstuffs. The materials should turn a substantial profit, as they constitute delicacies on Scintilla. However, any significant delays in their transit could leave time for the food to spoil and lose all value. Any other cargoes would require an Acquisition Test, with an additional –20 Availability penalty due to the time frame and relative scarcity of resources in Footfall at this time. Some Explorers may wish to investigate Derleth’s story. Due to the Acolyte’s relative naiveté, this task is surprisingly easy. An Easy (+30) Inquiry Test reveals that Derleth and his companions have been at Footfall for several days. During that time, he has attempted to book passage with several vessels but been refused. The PCs may be his best hope for a safe and speedy voyage back to Scintilla. The Explorers may choose to turn Derleth away. In this case, Derleth is unavailable as a foil for the remainder of the story. The Explorers may also be less likely to misinterpret the reasons for the Eldar attacks upon their vessel. Derleth’s presence primarily provides a pompous complication and provides some misdirection during the early stages of the adventure.
 
-17
-
 <!-- page 19 -->
 
 #### DREAM A LITTLE DREAM
@@ -358,8 +332,6 @@ The next time that the Explorers sleep, they each receive a vision in their drea
 Your dreams were fitful and haunted. It began with a dream you’ve had a thousand times before. One that was awkward, but comfortable in its familiarity. Abruptly, the regular pattern of the dream shifted, and the light around you faded. From the darkness, you heard a shrill keening cry, and then diffuse light returned. You stood alone on a barren plain. In the sky above, you saw a massive black shape that seemed to blot out the sun. Just as you realised that this shape was gradually growing larger, a ghostly, humanoid figure appeared before you. While you couldn’t make out its words, its body language was clear. As it knelt down and reached for your hands, the being was clearly pleading for your help. Then it turned to look at the sky, raised its hands as though defending itself, and opened its mouth to scream. With that, you woke from your dream. The sound of the unvoiced scream echoed through your mind.
 
 Characters with a strong Imperial background or loyalty should see the person begging their assistance to be a manifestation of Saint Drusus, an explorer who was involved in the early Imperial expeditions into the Koronus Expanse.
-
-18
 
 Characters from the Koronus Expanse might have visions of long lost relatives pleading for their aid. Explorers with ties to a large organisation such as the Adeptus Mechanicus or an Imperial Guard unit might have seen a close companion they knew during their time as a trainee. The dream’s imagery is inconveniently unclear. The fact that all of the characters shared it should be unsettling. However, no amount of shared discussion, telepathy, or research can reveal the dream’s true meaning. If the Explorers attempt to garner further revelations through divination attempts, the imagery they obtain is disturbingly similar to the contents of the dream.
 
@@ -377,8 +349,6 @@ the Acolytes, or permit him to assist in the investigation and possible interrog
 
 The following NPCs play important roles in establishing the scenes on Footfall. Full game statistics for these characters are included in the NPC Appendix, beginning on page 58.
 
-19
-
 <!-- page 21 -->
 
 #### Garvin Derleth
@@ -392,8 +362,6 @@ Fiercely devoted to the cause of Farseer Caille, Badb realises that her life and
 #### THE CROW SPIRITS
 
 These Eldar are descendants of those inhabitants of Lu’Nasad who were not aboard the Craftworld at the time of its desecration. They are aware that it was lost to the Rifts of Hecaton, and the Farseers of their faction have long predicted its return as a hideously corrupted force for destruction. Through the millennia, the Crow Spirits have dwelt within the Koronus Expanse, eliminating any whom their Farseers believed would hasten the Craftworld’s return. Over the thirty years since the Craftworld’s return, the Crow Spirits have been aggressively seeking out any means to destroy it. At the same time, their vessels have travelled throughout the Expanse to destroy those who might become tainted by the home of their ancestors. It is because of this endless quest to protect the Expanse from the taint of Lu’Nasad that the faction has earned its reputation as merciless killers. Additional information on the Crow Spirits is available in EDGE OF THE ABYSS.
-
-20
 
 Badb is cold and aloof. If the Explorers have previously encountered her during the adventure Vaults of the Forgotten (see EDGE OF THE ABYSS), she offers them no particular allegiance for any past interaction. However, if they are in her debt, she will attempt to parlay that into freedom for herself and her companions. She is comfortable stealing from them, but very uncomfortable assisting them and reluctant to accept their assistance. She offers the bare minimum information necessary to attempt to get her way. She believes that if the artefact can be delivered to the Crow Spirits, then disaster may be averted and all of the Eldar sacrifices justified.
 
@@ -425,13 +393,9 @@ Just as the Explorers complete their final preparations before they enter the Wa
 
 Unless the Explorers have somehow previously dismantled the artefact from Damaris—recovered in THE FROZEN REACHES—its appearance is unchanged. The large casket is heavily inscribed with Imperial sigils, sacred text, and artwork that recount the triumphs of Saint Drusus. A large numeric keypad is inset on the side. Bishop Arint (see page 25 in THE FROZEN REACHES) previously provided the Explorers with the code to open the shutters on the casket, which permits a soothing, pale blue light to radiate from the device. The intensity of the light, however, prevents anyone from seeing past it to the casket’s interior.
 
-21
-
 <!-- page 23 -->
 
 Now, any Explorer that approaches the casket abruptly becomes aware of a series of eight digits. If those numbers are entered into the keypad, the casket initially emits a high pitched squeal. Any characters fluent in Techna-lingua recognise the sound as a warning of system shutdown. After a few moments, several previously unseen lights on the casket flash in an asynchronous sequence. Then, the shutters on the casket open and a puff of compressed gas hisses forth from several vents around the casket’s base. Unlike the known code, no light shines forth. Instead, the characters may now see a bright blue Eldar spirit stone, covered in glyphs and attached to several pieces of Imperial technology. A Routine (+20) Tech-Use Test enables a character to separate the spirit stone from the casket. With two or more degrees of success, the character involved realises that the casket actually contains a stasis field—a valuable artefact itself. Farseer Anaris initiates telepathic communication using Thought Sending with the first character to touch his spirit stone. If the Explorer chooses to resist, consider Anaris to have Willpower 60 and Unnatural Willpower (x2). The Farseer attempts to quickly explain that the Expanse is in terrible danger, and requires their aid. He admits to recently sending them a dream that hinted at the horrible disaster he has foreseen. Note that Anaris is not selective in targeting his communications. He interacts freely with any of the Explorers, regardless of their psychic abilities or social standing. He needs and expects their cooperation; he trusts implicitly that they have the skills necessary to overcome the tasks at hand.
-
-22
 
 #### Anaris Returns
 
@@ -447,8 +411,6 @@ If the Explorers decide to destroy Anaris’s spirit stone, the remainder of the
 
 As the Explorers wrap up their discussion with Anaris, some members of their crew may have been doing their best to forestall the questions coming from Istaurmen Garadhûn of Fate’s End. For crews that have not yet encountered the Eldar vessel, it now arrives in response to Anaris’s spirit stone escaping the stasis field. In either case, this scene focuses on the interactions between the crew of the Eldar cruiser and the Explorers. When the spirit stone let out its keening cry, Fate’s End immediately became aware of its presence. At that time, the vessel left Silent Running and made maximum speed towards the Explorers’ vessel. As the Eldar approached, Istaurmen Garadhûn, the vessel’s diplomat, established contact via vox and demanded the return of the Eldar artefact. After this communication takes place, all groups that still possess the Relic should be on relatively equal footing; the Explorers have a potentially hostile Eldar vessel within weapon range and an artefact that the Eldar desperately want to recover from them. Garadhûn is initially at a Difficult (–10) Disposition for any Interaction Skill Tests. To avert a boarding attempt, the Explorers need to at improve his disposition to at least Indifferent. If they choose to bring Farseer Anaris directly into the conversation, they receive a +30 bonus to the Interaction. However, if they demonstrate that they have destroyed the spirit stone, the Explorers instead suffer a –30 to any Interaction Skill Tests. If the Explorers offer to return Badb and any other surviving Corsairs to Garadhûn, it may play a significant role in their discussions. If none of the Corsairs are seriously injured, or if they were injured but have been well cared for, this immediately improves Garadhûn’s Disposition by two degrees. If the Explorers admit to having killed Badb and her crew, but express some remorse and sympathy, and then offer to return the bodies, it improves his Disposition by one degree.
 
-23
-
 <!-- page 25 -->
 
 If the Explorers make light of the fact that they have just slain a squad of Eldar or speak of having destroyed their spirit stones, his Disposition worsens by one degree. If the Explorers can calm Garadhûn, he agrees to accompany them to the Serpent’s Cradle system. He explains that a meeting can be held there to discuss matters of grave import to the Koronus Expanse. The spirit stone must be present for that discussion. As Anaris seems to want the humans present as well, Garadhûn is willing to accede to the Farseer’s wishes. If the Explorers relate Anaris’s story to Garadhûn, the situation changes substantially. Knowing that Farseer Anaris has spoken with them and begun to share information persuades the Istaurmen to become substantially more cooperative. Though he remains wary, he explains that the Eldar already have a meeting planned to discuss an Eldar artefact that poses great danger to the entire Expanse. If the spirit of Farseer Anaris is convinced that the Explorers must be present, then the Crow Spirits are in no position to detain them. With that in mind, Garadhûn agrees to have Fate’s End guide them to the Eldar outpost in the Serpent’s Cradle. He assures them that the full story shall be presented to them once they arrive. If Garadhûn becomes convinced that discussion is hopeless, Fate’s End engages the Explorers’ vessel in combat and initiates Hit and Run attacks and Boarding Actions. The Crow Spirits’ goal is to recover the spirit stone at all costs. They are not set on killing all of the Explorers’ crew or destroying their ship. Rather, they only attempt to disable it so that they have the time to recover the spirit stone. The Crow Spirits’ approach changes if they believe that the spirit stone has been destroyed. Under those circumstances, their actions are purely punitive. The Eldar make every effort to destroy the Explorers and their vessel, unless the Corsairs are so overwhelmed that flight becomes their only option for survival.
@@ -460,8 +422,6 @@ The following NPCs play important roles in establishing the scenes as the charac
 #### Farseer Anaris
 
 Farseer Anaris was the lone survivor of Lu’Nasad’s corruption. His vessel, the Whisper of Anaris, was the only one to successfully navigate away from the Craftworld and survive its trip out of the Rifts of Hecaton. Among his crew, only he had the willpower to resist the siren call of the treacherous Warp disruption. This kept him alive while his crewmates died, their souls transferred to the Whisper’s spirit stones. Soon thereafter, Anaris died alone on an empty planet, overcome with sorrow for his lost world and visions of a disastrous future.
-
-24
 
 Since that time, his spirit stone was discovered by human explorers. When they discovered it, these humans chose to seal it in a stasis field, as a means of protecting their crew from the influence of the Farseer. Years later, an enterprising member of that expedition sold the casket containing the spirit stone in its stasis field to the early colonists of Damaris. When sold, the explorers wove a creative tale that the casket contained a relic of Saint Drusus and presented forged documentation as evidence of this tale. Finally freed from the stasis field, the Farseer is extremely communicative for a being who died millennia ago. With the death of his body, most of his emotions have faded. Instead he is rationally driven to stop Lu’Nasad. He believes that his influence with the souls of his people may be enough to avert catastrophe. In the ancient past, he was granted a vision of his success, but he remembers that in his vision, he required the assistance of humans to turn the Craftworld from its unholy rampage. He is desperate for the Explorers to assist him. While he is reluctant to beg, he realizes that he held no leverage. To compensate, he resorts to flattery, dire warnings, and vague promises of glory and riches.
 
@@ -485,15 +445,11 @@ When the Explorers transit into the Serpent’s Cradle system, their auspex syst
 
 stronghold. While the player characters should have Anaris’s spirit stone safely secured, the Eldar have vastly superior numbers and technology at hand. It may be appropriate for the player characters to detect unusual patterns of power flows from the station and the xenos craft as they approach. These might be the hallmarks of enemy weapons and defences coming online, or they could simply be anomalous readings triggered by the system’s unusual stellar geography. The Explorers are deliberately travelling deep into the shark’s maw. This should be an uncomfortable situation as they expect something to go horribly wrong. All the while, the Eldar are watching their every move, prepared to take whatever action is required. However, the Crow Spirits’ goal is to recover the spirit stone so that it may be put to its intended use. The Eldar do not want to risk destroying it. If Acolyte Derleth accompanies the Explorers, he is irate by this point unless he has been told of the connection with the Rifts of Hecaton. Not only have they chosen to delay his return trip to Scintilla, they have also chosen to have dealings with the foul xenos. He attempts to do everything he can to persuade them that the only appropriate action at this stage is to attack and destroy the Eldar craft and space station. Barring that, he insists that the Explorers permit him to accompany them aboard the station so that he may accurately report their activities to the Inquisition. If Derleth is appraised of Lu’Nasad and aware of the potential connection to Aquairre, he is instead extremely obsequious to the Eldar, trying to wring every bit of information from them that he can, through excessive courtesy and flattery.
 
-25
-
 <!-- page 27 -->
 
 #### BALANCED BUT UNEQUAL
 
 After the Explorers dock their vessel at the spire, they may disembark from their craft to enter it. The Eldar politely request that the player characters come unarmed, as these are intended to be peaceful negotiations. They also request that the Explorers bring exactly seventeen people to the meeting. The Eldar offer no explanation for this number. Upon entering the station, the Explorers immediately notice that the structure seems unusually quiet. There are no soothing hymns of praise to the God-Emperor playing from the vessel’s speakers, nor can they make out the customary sounds of an atmospheric purification system. The vessel’s atmosphere smells clean, but has a sweet and slightly electric odour with which they are unfamiliar. The corridor is framed with a bone-like structure that is bright white in colour. The white material is irregularly studded with pale blue stones that range from three to thirty centimetres in diameter. The walls are a very pale grey with a faintly pearlescent finish. The corridor that the Explorers enter is five meters in width, and extends thirty meters to a set of ornately decorated double doors. There are no cross-corridors visible, nor are there any signs of inhabitants in the hallway. When they pass through the doors, which open at their approach, the Explorers find a triangular room. It is dominated by a central table, with low, backless stools placed to accommodate nine people at each side of the table. Two groups of Eldar, each with seventeen members, stand with one behind each of the two sides, facing towards the player characters. One group wears the white and grey of the Crow Spirits, while the other wears the crimson and orange of Craftworld Kaelor. Both groups are dressed in flowing, all-concealing Eldar robes. These are highly decorated with gemstones, runic embroidery, and jewellery. A third group of Eldar, attired in shifting multi-coloured clothing, enters after the Explorers arrive—these mysterious visitors are the Harlequins (see page 64). When the Explorers approach the seating, nine members from each group step forward, bow towards them, and take their seats. The Explorers can easily sense that their movements have a highly structured, almost ritualistic, feel. It is clear to the player characters that now would be the appropriate time to take their seats as well. A Routine (+20) Charm Test gives the characters some inkling of the proper etiquette involved in these discussions. On success, it becomes clear that the higher ranked members of their vessel should take the seats at the table with the highest ranking taking the central seats. The eight lowest ranking members of the group should stand, preferably silently, behind their betters. Every additional degree of success provides a +5 bonus to all of the remaining negotiations efforts. Conversely, every degree of failure inflicts a -5 penalty to their efforts. Before the Explorers leave their vessel, Farseer Anaris requests that they bring his spirit stone to the meeting. He believes that his presence is vital for the negotiations to proceed as he has foreseen. If Acolyte Derleth has persuaded the Explorers to let him attend the meeting, he expects to take a seat at the table. If Badb or any of the other Corsairs that attacked the Explorers’ vessel on Footfall are still present, they do not attend the meeting. These Eldar explain that a meeting of this sort is only for those whose presence has been foreseen.
-
-26
 
 #### THE SERPENT’S CRADLE
 
@@ -525,8 +481,6 @@ the negotiations end abruptly. Doors behind each of the Eldar factions open with
 
 When the Whisper reaches the station, the Eldar of both factions take this as a critical sign. Warlock Dhûn explains that the vessel has accrued many legends, among them the fact that it could be the salvation or damnation of the fallen Craftworld. Anaris says nothing about this in the presence of the other Eldar, but encourages the Explorers to quickly return to their vessel. The negotiations cannot continue until the reasons for the Whisper’s presence are understood. That takes some time to resolve. Both Eldar groups politely excuse themselves, and leave the meeting room, closing the doors on their sides firmly. Farseer Anaris encourages the Explorers to leave as well. If the characters attempt to pass through those doors, they first receive a polite response from the other side of the door explaining that the presence of xenos beyond this area is prohibited. If the Explorers ignore that threat, the Eldar respond with overwhelming force in the form of Corsairs or Aspect Warriors as appropriate. Such an action would also firmly violate any trust that might have developed during the negotiations. Once the Explorers return to their vessel, they discover that the Whisper is attempting to dock with their vessel, not the spire. Farseer Anaris
 
-27
-
 <!-- page 29 -->
 
 tries to persuade them to let it dock. He explains that he must return to the cruiser so that he can prepare it for its journey to Lu’Nasad. He also explains that he requires the Explorers to board the Whisper with his spirit stone as well as accompany him on the journey. If necessary, Anaris points out that the cruiser is laden with Eldar technology and that its ghostly crew answer to him. He explains that he could provide them extended access to the vessel once its task is complete. Once they agree to at least board the vessel, Anaris is willing to answer additional questions. • What is this ship doing here? It has come to carry all of us to Lu’Nasad, so that we may prevent the Fall of Stars. Its crew are united with me in completing this task, no matter the cost. • How did it know to come? I have been in constant contact with it since my spirit stone escaped the stasis field. It knew where I travelled and how to reach me. • Where will it take us? There are others, servants of Chaos, who seek to gain control of Lu’Nasad. The time grows short. We have wasted enough effort trying to get the assistance of my people who have not seen the true path. We must cleanse the Craftworld before those misbegotten daemons can do more damage. • How many can come? The ship can easily accommodate all who travel in your craft, but there would be little value in their company. The surface of Lu’Nasad is a corrupt place. My abilities allow me to shield a small number, perhaps as many as twenty. Beyond that, I expect their lives would simply be sacrificed. You saw the ruins of Chorda’s Folly. You know what the Craftworld can do to those who approach it unshielded. • What will we do there? My spirit stone and some of the stones of my fellows from The Whisper must be added to the Craftworld’s Infinity Circuit. Once this is done, I have foreseen that my talents are potent enough to overcome the corrupted ones. I can exert enough control over the Craftworld to prevent it from causing further harm.
@@ -538,8 +492,6 @@ The following NPCs play important roles in establishing the scenes within the Se
 #### Farseer Caille
 
 As one of the highest ranking members of the Crow Spirits faction, Farseer Caille is accustomed to cooperation from his underlings and has had few dealings with humanity. By Eldar standards, he is a comparatively weak psyker to have attained the title of Farseer. His visions of the future are rare and often clouded. Instead of heeding them, he follows in the traditions of his people, focusing on the destruction of all who could be affected by his ancestral home.
-
-28
 
 #### THE WHISPER OF ANARIS
 
@@ -575,8 +527,6 @@ If the Explorers investigate, they discover that the Craftworld shuttle is crewe
 
 Farseer Anaris explains that they need access to a device that has melded with Lu’Nasad since its corruption in order to be able to home in on it. As he parted ways with the Craftworld before it became corrupted, he no longer has a link to its Infinity Circuit. He is unfamiliar with any resources that might be used as an acceptable substitute. Identifying the correct component is best resolved as a Taxing Exploration Challenge. The characters would need to use Forbidden Lore (Xenos) or Common Lore (The Koronus Expanse) to identify appropriate artefacts. Once an appropriate artefact is identified—such as the core cogitator recovered from Karrad Vall’s stronghold (see CITADEL OF SKULLS)—they would need to identify a device that could be used to interface Imperial technology with Eldar. This could fall under Forbidden Lore (Adeptus Mechanicus, Archeotech, or Xenos) or Scholastic Lore (Legend) to recall such an artefact— such as the casket that contained Anaris’s
 
-29
-
 <!-- page 31 -->
 
 #### REPLACEMENT PARTS
@@ -586,8 +536,6 @@ This scene requires that the Explorers have the core cogitator from Karrad Vall�
 THE FORGOTTEN from THE EDGE OF THE ABYSS, they may have recovered the Hollow Atlas artefact. If so, this device is another component closely linked to Lu’Nasad. It may be installed on THE WHISPER to track the corrupted Craftworld. • Karrad Vall is actively seeking Lu’Nasad at this time. He has assembled a fleet to use in his mission to gain control over the Craftworld. Consequently, Iniquity’s defences may be withdrawn. If the Explorers have heard rumours of the core cogitator, they may take this opportunity to attempt to steal it from the Chaos warlord’s stronghold. Playing through this approach may require the Game Master to review CITADEL OF SKULLS for setting information. • If the Explorers have previously played through a scenario where they dealt with salvaging a derelict vessel, they might have some salvaged navigational components aboard. It could be that one of these components had previously been exposed to Lu’Nasad, allowing it to fulfil the necessary role for the Whisper of Anaris. • The machine spirits from some of the communications or survey devices on Chorda’s Folly may have established a brief connection with the corrupt Craftworld. If the Explorers are already familiar with the incident on that planet, they might travel there to attempt to recover them from the ghost world. • The Crow Spirits may possess a vessel that has encountered Lu’Nasad in the millennia since their separation. It could be that a necessary part could be salvaged from a badly damaged craft.
 
 spirit stone. Finally, the Explorers would need to undergo the complex task of interfacing the device, using the casket, with the Eldar vessel. This should be resolved as a series of Tech-Use Tests. It is important to note that the device does not need to be permanently installed aboard the Eldar vessel; in the case of the core cogitator from the Gaunt Triumph, for example, all that is needed is for Anaris to be brought close to the device in order to gain the information he needs. Unless the Explorers have prevented the Eldar of the other factions from boarding the vessel, these xenos offer to assist with the installation. Unfortunately, neither faction has access to any devices that can either interface with Imperial gear or that have been in contact with Lu’Nasad.
-
-30
 
 #### THAT’S OUR HOME!
 
@@ -627,13 +575,9 @@ When the Explorers reach Furibundus, they find that it has become a warzone. A f
 
 The space around the station is filled with the slow dance of the opening movements of a naval battle, three large contacts appear in formation each with a pair of smaller destroyer sized contacts operating as a roving escort to screen the slower vessels. Opposing the Chaos ships are a trio of Imperial vessels, a pair of light cruisers prowl for an opening in the enemies line while a larger full sized cruiser manoeuvres to bear. Around the burgeoning conflict lesser vessels scurry away to clear the slowly resolving fire corridors.
 
-31
-
 <!-- page 33 -->
 
 If the Explorers have some means of detecting vox or astropathic communications on standard Imperial channels, they can quickly begin to decipher the current situation. With the appropriate communications gear, they might also get in touch with any contacts that they have within Footfall. Friendly associates on the station are all too happy to trade information for a promise of immediate transit out of the system. Of course, more resourceful contacts may have already successfully fled from Footfall. Some may even have already entered the Maw, as they try to make their way back to the relative safety of Imperial space. Using the Whisper of Anaris’s alien sensor systems or other means, the Explorers can easily surmise the following information: • There are at least twenty Chaos vessels near Footfall currently. However, roughly half of these ships are currently in the system’s outer reaches or involved in pursuit of the fleeing vessels from Footfall. • Of the ships that are in position to attack, six of these can be classified as small raiders. • Three are substantially larger, and fall into the heavy raider range. • One, much larger vessel is either a heavy cruiser or possibly a small battlecruiser. The Explorers can easily infer that this vessel is most likely Karrad Vall’s flagship. • There are two Imperial light cruisers and a single Imperial cruiser in defensive postures near Footfall.
-
-32
 
 The GM should feel free to modify the number of ships in this encounter based on the abilities and resources of the Explorers. If the Explorers attempt to establish contact with Footfall’s defenders, they are immediately placed in touch with Lord- Captain Sylvia Locke. She has hastily worked out an alliance of defence with the two Rogue Traders who were in system at the time. Working with the Rogue Traders, Locke has already browbeaten several mercantile and smaller defensive craft to assist them in defending Footfall against an all out attack by the forces of Chaos.
 
@@ -655,13 +599,9 @@ motivated by greed. However, the Whisper’s tracking systems indicate that Lu�
 
 The Explorers most likely wish to coordinate their defensive efforts with Lord-Captain Locke. She has already established a degree of control over Footfall and the armed vessels near the station. Given Footfall’s inherent lack of structure, her command is hardly up to Imperial military standards. She is essentially making do with the limited communications capabilities and a combat force that lacks any sort of standardised structure or discipline. Given these restrictions, her chances of successfully defending the station from a larger and better-equipped force are slim. Barring extensive resources of their own, Locke’s small fleet represents the most potent mobile allies that the Explorers can access.
 
-33
-
 <!-- page 35 -->
 
 If the player characters do not propose a meeting to discuss the defence, Locke suggests that a meeting would be in their mutual best interest. However, she is not willing to conduct such a meeting over vox, especially as their Eldar vessel lacks the equipment to make certain that the communications are up to standard Adeptus Mechanicus security protocols. She is strongly in favour of a brief face-to-face meeting. She believes that their presence, along with evidence of their xenos craft, might go a long way to improve the loyalty of some of their reluctant allies. After all, working with the Explorers, Locke successfully defended Damaris against a vastly superior foe. Surely their unexpected aid can be leveraged as a sign of the God-Emperor’s favour. Conversely, the Explorers may be unwilling to take the time to travel to Footfall. An Easy (+30) Command Test reveals that doing so increases the chances that Chaos forces would detect the Whisper’s presence in the system. Two or more degrees of success also identifies that aside from running the risk of an attack, it would also cost them any potential element of surprise. This leaves them the alternative option of taking one of the Eldar shuttles from the docking bays to the station. While that significantly decreases their risk, it also has the potential to leave them hours away from the Whisper when Craftworld Lu’Nasad arrives. If privy to these discussions, any of the Eldar or Anaris can offer an alternative suggestion. The webway in Footfall is relatively stable and well mapped. They offer to guide the player characters through the webway to the station. In this way they can accomplish the journey in a matter of minutes rather than hours and avoid any risk of exposure. Of course, Explorers who have a pathological distrust of the Eldar may be extremely reluctant to follow these xenos. In this instance, the offer is genuine and their safest approach. However, persuading the Explorers of this fact may not be possible. If the Explorers are not familiar with the notion of travelling the webway outside of a vessel, Anaris or another Eldar offers a brief explanation (see The Webway sidebar). Otherwise, the Eldar explain that a gateway to the webway is maintained within the Whisper. They may use that gateway to lead a small party from the cruiser onto a secluded portion of Footfall station. The trip should only take a few minutes. The station has a connection to the webway, although the nature and origin of such a connection is a mystery—Anaris knows only that it exists, and believes it may have been arranged secretly during Footfall’s founding. With Eldar assistance, the characters can easily use this short webway path to safely travel between the Whisper and Footfall, up until Lu’Nasad arrives and begins to influence the local webway. Once they arrive at a meeting, no matter their means of travel, Captain Locke wishes to discuss their strategy and goals. In order to get her full cooperation, the Explorers probably need to explain the full situation. Locke is not aware of Craftworld Lu’Nasad, and she is only willing to immediately take their story at face value because of their prior history. Others attending the meeting—including representatives of Footfall’s factions and the two Rogue Traders present—are even more sceptical. The Explorers must at least convince Locke of the veracity of their claims so that she can maintain control
-
-34
 
 #### THE WEBWAY
 
@@ -683,8 +623,6 @@ The following NPCs play important roles in establishing the scenes when the Expl
 
 Tall and forbidding with a will like iron and a glance sharp enough to cut the legs out from under even the saltiest voidman, Lord-Captain Locke was once a highly respected and much lauded officer in Battlefleet Calixis. She distinguished herself as a brilliant but iconoclastic officer with a keen tactical sense. Her rise through the officer ranks was marked by both stunning victories and demotions for insubordination. Despite a list of disciplinary actions and formal complaints, her singular genius at the helm of a warship preserved her career and earned her a cruiser command. Locke consistently disobeyed orders in small ways that allowed her to put the needs of Imperial citizens ahead of the interests of the Imperial Navy. While this gained her many admirers among civilians and free captains, her superiors were not so enthusiastic about her views on public service, and decided to wait for her to make a mistake. After a savage battle with an Eldar task force, Locke was forced to abandon her cruiser, which was subsequently destroyed. To rid themselves of Locke, her superiors gave her command of the Aegis and sent her off to the Koronus Expanse. For decades now Lord-Captain Locke has served with distinction in the Expanse.
 
-35
-
 <!-- page 37 -->
 
 Recently, she served valiantly during the invasion of Damaris by a massive Ork horde. It was her coordination efforts that provided the hastily assembled fleet the means to work together against the numerically superior opposition forces. While those efforts were technically in violation of her orders, the successes she achieved did not go unnoticed. The Aegis was reassigned to a seemingly quiet duty patrolling the Furibundus region while the Admiralty decided how to deal with her.
@@ -696,8 +634,6 @@ Many consider Feckward’s holding of a Warrant of Trade to be extremely dubious
 #### Rogue Trader Naj Amardi
 
 Naj is the twelfth person to hold the Warrant of Trade for House Amardi, which was issued less than a century ago. The House has holdings in the Scintilla Sector and has made inroads on several worlds of the Koronus Expanse. However, their Rogue Traders have had an astronomical mortality rate, and almost all have died under improbable circumstances. After holding his Warrant for six years, Naj Amardi became the most experienced Rogue Trader in his House for twenty-five years. In that time, he is the seventh person to inherit the Warrant. A committed expansionist of the Imperium, in his brief time as the Warrant Holder, Naj has focused his House’s efforts on establishing human colonies within the Expanse. All three of the colonies he has sponsored were on worlds occupied by xenos. In each case, he has deliberately conducted genocide to cleanse the planets of xenos taint prior to bringing in colonists. Rogue Trader Amardi is enthusiastic about any opportunities to kill heretics and xenos. His primary concern during negotiations regards the xenos technology that the Explorers are using. He fears that such equipment could taint the purity of their mission. Such a taint might cause the God-Emperor to look upon their works with disdain, dooming them to failure.
-
-36
 
 ## THE DIRECT APPROACH
 
@@ -721,8 +657,6 @@ Karrad Vall’s heavy cruiser flagship, Optimus Nemesis, is the heart of his fle
 
 In general, the Chaos vessels are focused upon looting and capturing their opposition, rather than just inflicting wanton destruction. As they realise that the size of their fleet offers a significant advantage, their initial forays into battle reflect their confidence and desire to take slaves and capture spoils. Rather than standing back and using their superior firepower to its full advantage, the Chaos fleet attempts to close with their targets. Once they reach effective boarding range, the vessels commence Hit and Run actions upon their prey. If these meet with little initial success, one of the frigates in each element may be ordered to undertake a Ramming Action so that additional crew may be used to board the target vessel. Each element of a heavy raider and two raiders preferentially picks a single target upon which to focus. During their approach and as they continue their boarding efforts, the attacking vessels rarely fire all of their weapons. The Chaos fleet wants to capture trophies and slaves. If they destroy an enemy vessel, they could garner neither. Instead, the attacking vessels fire only enough weapons to keep their prey’s void shields lowered. Note that if the Chaos fleet starts to take significant casualties, their strategy changes. If any three of their vessels are destroyed, the remaining six vessels attempt to better coordinate their efforts. Unless the Explorers manage to divide them (see Evening the Odds, page 38), the surviving Chaos vessels collectively pick a single target upon which to focus their ire. Until that Imperial vessel is destroyed, they cease their boarding efforts, and instead resort to concentrated fire. However, if they manage to destroy a vessel at this stage, they resume their split tactics and boarding efforts. If five vessels of the Chaos fleet are destroyed, things change even further. At this stage, make a separate Very Hard (–30) Command Test for each of the Chaos vessels, taking any modifiers for Morale into account. Any vessels which fail this test immediately attempt to disengage from combat and flee the Furibundus system. Repeat this test for any additional vessel that is destroyed and each time a vessel attempts to flee. At the same time that the first Command Test due to fleet damages is made, Optimus Nemesis leaves its station holding position above Lu’Nasad and prepares to engage Imperial forces. Unlike the other ships in the Chaos fleet, Optimus Nemesis is very focused upon its mission. The heavy cruiser picks the target that seems to be the most significant threat, and focuses all of its fire upon it. It continues to pummel a target with wave after wave of fire until the vessel is destroyed, before moving on to another target. Optimus Nemesis does not need to test for fleeing. The heavy cruiser remains in the system until Karrad Vall gains control of Lu’Nasad or it is eliminated. Similarly, the flagship is not concerned about taking trophies. The Craftworld is its only trophy. The vessel engages anything that comes within range, firing all of its weapons to maximum effect without mercy.
 
-37
-
 <!-- page 39 -->
 
 #### Lu’Nasad
@@ -736,8 +670,6 @@ Unless the Explorers have extraordinary resources, they face overwhelming opposi
 #### The Adeptus Mechanicus
 
 Altar-Templum-Calixis-Ext-17 is a small, but well fortified, Adeptus Mechanicus outpost. For game statistics, use the Wayfarer Station (see page 210 in the ROGUE TRADER Rulebook) run by a Crack (40) crew. The station maintains an orbit that is often within range of the raging Furibundus star. The station’s Tech-Priests prefer to maintain lives of solitude, as they focus on deciphering the star’s mysteries. Consequently, these isolationists have no desire to be involved with the conflict that may rage through the system. However, unless they take action, their station could easily fall prey to Craftworld Lu’Nasad’s corrupting effects. In order to gain their assistance, the Explorers must first convince the Tech-Priests of the dangers of the impending threat. Even persuading the Adeptus Mechanicus to respond to the Explorers’ hails is a challenge. This requires a Charm Test against a Disdainful subject. Note that if the player characters
-
-38
 
 offer a piece of Archeotech or xenotech as part of their initial hails, it immediately improves the Tech-Priests’ disposition to Favourable. If the Explorers manage to secure an agreement of cooperation from the Tech-Priests, they must establish a strategy that could bring the Chaos vessels within range of the station’s weapons. The precise mechanism for this is best left up to the players’ imaginations. However, the Tech-Priests are willing to place their station on Silent Running if required. The combination of the intense stellar radiation and the absence of any engine plume may cause the Chaos vessels to lose track of the station, inadvertently entering the range of its weapons.
 
@@ -765,8 +697,6 @@ One possible route to take is if the Explorers are willing to fly the Whisper of
 
 As Craftworld Lu’Nasad is approaching the system from outside the ecliptic, the Explorers might also choose to follow this path to plot their own intercept course. The crucial caveat to this would be that their trip must follow a different arc than the one the Chaos fleet is blockading. The Whisper of Anaris is a faster vessel than anything in the Chaos fleet. They may be able to plot a course that circumvents the blockade and also reaches Craftworld Lu’Nasad from an angle such that Optimus Nemesis is unable to fire upon the Eldar ghost ship as it approaches. Calculating this course requires a Very Hard (–30) Navigation (Stellar) Test. Success on this test provides the necessary course. Failure dictates that their course leaves them subject to Optimus Nemesis’s weapon systems as they approach Craftworld Lu’Nasad. Four or more degrees of failure indicate a serious miscalculation that plots their journey through the centre of the Chaos fleet.
 
-39
-
 <!-- page 41 -->
 
 ## THE TWISTED WEBS
@@ -780,8 +710,6 @@ This scene describes the journey for Explorers who have chosen to follow Anaris 
 #### INTO THE WEBWAY
 
 Either Farseer Anaris or one of the Craftworld Eldar can brief the Explorers about the nature of the webway (see sidebar on page 34). Once this description is provided, only Farseer Anaris can provide an accurate explanation for how the Explorers can hope to use the webway to travel to Craftworld Lu’Nasad. All of the legends that the Crow Spirits and Eldar of Craftworld Kaelor know indicate that Lu’Nasad’s connection to the webway has been severed. Farseer Anaris’s explanation is as much of a revelation to the other Eldar as it is to the Explorers.
-
-40
 
 Before they embark upon their journey, the Farseer explains that the way Lu’Nasad was severed from the webway left disconnected tendrils that extend from the Craftworld’s portals. These tendrils are active on the Craftworld’s side. In order to use them, someone must tether the open end to a webway portal. Using the link of the Gaunt Triumph’s core cogitator, Anaris can psychically retune the webway portal aboard the Whisper of Anaris to mesh with the tendrils from Craftworld Lu’Nasad’s shredded webway. He cautions that there could be repercussions from linking the portals. The Craftworld’s psychic taint might extend through the portal to infect the Whisper. If this were to happen, the souls that control the vessel could become corrupted, leaving the Eldar cruiser as a mobile asset for Craftworld Lu’Nasad. If the Explorers accept those risks, Farseer Anaris then explains that the journey through the webway would be unlike the one they experienced travelling to Footfall. This path would be fully corrupted by the same forces that control Craftworld Lu’Nasad. Only those who are protected from its corruption could survive. He cautions that he can only protect those who remain near his spirit stone, and estimates that the range of his shielding is unlikely to extend beyond twenty metres. Further, because the Warp-tainted forces attack the individual minds present as well as the region, he does not believe that he could safely protect more than twenty individuals through the journey. Note that with six Harlequins and seven Eldar Corsairs this only leaves room to accommodate seven Explorers. If there are more than seven player characters, increase the number Farseer Anaris can protect so that all may undertake the journey. If there are fewer than seven Explorers, the GM can allow the Explorers the option of selecting additional NPCs to accompany them on the journey.
 
@@ -799,11 +727,7 @@ Once the portal has been activated, the Explorers must make any final preparatio
 
 When the Explorers enter the webway paths, the physical manifestations of corruption very nearly overwhelm their senses and their minds. The lighting effects are the first that they notice. Within the webway paths, everything is dimly illuminated by a sourceless light. As they travel, the light shifts hues from a pale pink-purple to a dark green. Both the intensity and spectrum varies substantially, changing with no explanation or pattern. Though there are no obvious sources for the lighting, everything within the webway casts a shadow. However, these shadows do not necessarily all point in the same direction. Often, the shadows detach from their source objects, and travel smoothly out of sight, through the walls of the pathways or beyond the horizon. The air within the webway reeks with the foul stench of bodily odours, raw sewage, and decomposition that somehow even penetrates their air filtration gear. No obvious sources for the aromas are apparent. The air itself seems filled with the echoes of Eldar life, now nothing more than ghostly remnants. Noises echo through the pathway without obvious source, at constantly shifting volumes. One moment the loudest sounds are the noises of their footsteps upon the floor and the thudding of their heartbeat in their ears. The next a low pitched moaning passes through the path. Before the moaning can even fade, high-pitched shrieks of torment are heard. These sounds fluctuate and recur, but never establish any sort of pattern. The paths are largely composed of grey and white paving tiles, about thirty centimetres across. Many of the stones are broken or missing. Between them, sickly green-brown weeds grow intermittently. The paths vary in width from one to two metres. In some places, wraithbone walls, roughly one metre in height, edge the path. In other places, the path has no edge. There is nothing beyond the edge of the path. Only the flickering lights are visible. Anyone who leaves the path begins falling, slowly, into the void of nothing. The paths are seldom straight for more than ten metres, turning in sharp angles and gradual arcs with little evidence of a plan. At many points, two or more paths intersect. These intersections appear abruptly, almost coalescing into existence. They are never visible until the Explorers reach them. In all instances, Farseer Anaris directs the Explorers which direction to turn along the paths. About ten minutes after the Explorers enter the webway, a Crow Spirits Corsair either lags a few steps behind the rest of the travellers or ventures too far forwards. He appears to turn to move towards something either behind or before them on the path. With a few thoughtless steps, he travels beyond the boundaries of Anaris’s protection. There is a visible flash of pale green light, and the Eldar vanishes, leaving no trace of his existence behind.
 
-41
-
 <!-- page 43 -->
-
-42
 
 #### Restless Natives
 
@@ -869,8 +793,6 @@ The Maw is sealed, and the Koronus Expanse is effectively isolated for thousands
 
 300 127
 
-43
-
 <!-- page 45 -->
 
 (see page 186 in the ROGUE TRADER Rulebook) for each day of transit through the storms. All Navigation (Warp) Tests made in this region suffer a –60 penalty due to the severity of the storms. Craftworld Lu’Nasad is the size of a large moon. It is simply too large for the weapons of even a small fleet of vessels to damage the Craftworld enough to effect its course or speed. Efforts to directly attack the Craftworld with shipscale weapons have no practical effect and do nothing to alter the timeline presented.
@@ -886,8 +808,6 @@ From the moment the Explorers reach the Craftworld’s surface, they must conten
 #### THE CORRUPTION OF LU’NASAD
 
 Any Explorer subject to Craftworld Lu’Nasad’s psychic corruption attacks must pass a Hellish (–60) Willpower Test each Round to resist its effects. If successful, the Explorer suffers 2d10 Energy Damage that ignores armour and Toughness Bonus. They also suffer 5d10 Insanity Points. If the test is failed, they suffer 5d10 Energy Damage that ignores armour and Toughness Bonus. Explorers who failed to resist also suffer 10d10 Insanity Points. Any characters who suffer four or more degrees of failure on this test are instantly struck dead. Fortunately for the Explorers, they are safe from this effect as long as they stay within 20 metres of Farseer Anaris’ spirit stone.
-
-44
 
 The GM is encouraged to adjust the numbers of the adversaries from Table 2–2 based on the strength of the Explorers. If the Explorers’ group is particularly large or wellequipped, the GM should consider increasing the numbers of the adversaries (typically by 3, but the exact number is up to the GM). If the Explorer’s group is small or ill-prepared for Lu’Nasad, the GM should limit the number of adversaries in these encounters to no more than one for every Explorer.
 
@@ -955,8 +875,6 @@ There are two Aspect Warrior temples remaining on Craftworld Lu’Nasad. One is 
 
 The corruption of the warp has transformed a once idyllic grove of wraithbone structures into a twisted parody of itself. Many of the graceful spires and arches have collapsed. Others are covered in thorns sprouted from blackened and sickly wraithbone structures. A few have grown into obscene shapes that are reminiscent of the sigils of the Chaos gods. Still others show pockmarks and corrosion as they sway in the still air, threatening to collapse at any moment. Dozens of Corrupted Wraithguard (see page 65) stand among these unholy structures. Most are still as death, the pink and purple glow of their spirit stones the only sign that a consciousness dwells within. Others walk slowly amidst the structures, their heads slowly turning as they commune with the deformed structures.
 
-45
-
 <!-- page 47 -->
 
 The broken body parts of dozens more Wraithguard are strewn at random throughout this area. Some bear the marks of combat, including damage likely inflicted by wraithcannons. Others show the same hallmarks of corrosion seen among some of the wraithbone spires. It is as if the Craftworld’s corruption has spread like a disease from the wraithbone to these silent sentinels. Over the millennia, some were transformed by the corruption while others were destroyed by it. The Explorers are substantially outnumbered by very capable foes at this site. If they choose to engage them in combat, the consequences are grave. However, these constructs are communing deeply with the Infinity Circuit. Should the Explorers attempt to use Concealment, Shadowing or Silent Move, they receive a +20 bonus to their efforts.
@@ -968,8 +886,6 @@ These badly damaged structures house the broken and twisted remains of Craftworl
 #### Titan Temple
 
 The largest domed structure upon the surface of Craftworld Lu’Nasad once served as a construction and repair centre for her Phantom and Revenant Titans. Fortunately for the Explorers, these massive war machines were deployed to battle elsewhere on the day that the Craftworld met its collapse. The massive gates have remained sealed since the Craftworld met its doom. Under the influence of the corruptive forces, no one has entered this dome since the Craftworld was lost to the Rifts, millennia in the past. From the outside, any of the Eldar NPCs can easily identify the building. Opening the doors requires either a Very Hard (–30) Tech-Use Test or for the players to blast through it. To do this, treat the door as AP16 cover, using the rules for Damaging Cover (see page 247 in the ROGUE TRADER rulebook).
-
-46
 
 From the Explorer’s perspective, this location offers two valuable assets. The immediately applicable one is privacy, especially if the Explorers opened it without the use of loud weapons. If the Explorers need an opportunity to rest and recover, this is likely to be the safest location on the Craftworld. The second crucial asset is the design and repair runic scriptures associated with the Craftworld’s missing Phantom Titans. These priceless carven runes have weathered the millennia remarkably intact. Any Eldar NPCs are reluctant to surrender these secrets to the Explorers, but do not express their reservations until they have escaped the Craftworld.
 
@@ -997,8 +913,6 @@ The Explorers may either navigate the passages underneath the Craftworld’s sur
 
 Shortly after the Explorers’ first encounter with Aspect Shells or Corrupted Wraithguard, they reach a location of relative calm upon the Craftworld. The GM should ask the Explorers to make an Easy (+30) Awareness Test. Those who succeed notice that the constant shrieks of torment seem softer here and the lighting seems more sedate. With two or more degrees of success, Explorers notice a spirit stone that glows with a deep red hue. This is distinctive because it is not the purplish-green seen upon the corrupted Eldar nor is it the pale blue of Farseer Anaris and the other stones seen upon the Whisper of Anaris. If the Explorers choose to investigate, they encounter the spirit of Lord Inquisitor Kobras Aquairre (see the sidebar on page 48). He immediately attempts to establish telepathic contact with any Explorers that approach his spirit stone.
 
-47
-
 <!-- page 49 -->
 
 If the Explorers permit the contact, read or paraphrase the following:
@@ -1006,8 +920,6 @@ If the Explorers permit the contact, read or paraphrase the following:
 A deep, rich voice rings out in your mind... surprisingly, in this place, the voice is that of a human male: “I am Rogue Trader and Lord Inquisitor Kobras Aquairre. My fleet was destroyed by this xenos hive many centuries past. Since then, I have worked to learn more about this place, for I knew that the God-Emperor would guide humanity to me some day. If you keep this spirit stone with you, I can assist you in doing the God-Emperor’s work.”
 
 Any Explorer may make an Easy (+30) Common Knowledge (The Koronus Expanse) Test. On Success, they recall that Aquairre led an Imperial fleet into the Koronus Expanse many centuries ago. With two or more degrees of success, they recall that many of the early navigational charts and much of the system information for the Expanse was compiled from his reports. With three or more degrees of success, they recall that his fleet was lost to the Rifts of Hecaton in 201.M41. Aquairre’s spirit can answer the following questions: • How did you get here? When my ships encountered this place, it destroyed the fleet in an instant. I was able to escape the destruction, but my saviour pod landed on the Craftworld. Already badly injured, I used a xenos technique to transfer my spirit into one of their rocks. Since then, I have battled constantly with the daemons and xenos spirits that dwell here. • What is the Craftworld doing? Some time ago, the Craftworld escaped the Rifts. Since then, it has travelled across the Expanse, seeking souls to repay the creatures of the immaterium. The xenos spirits that yet dwell in this place reached a protective accord with the unholy powers. It is only that agreement that permits the structure to exist. They must continue to provide payments in souls, or face the consequences of failing to keep their compact. • How can you help us? Through the centuries, I have learned a great deal about those who dwell here. I can hear the thoughts of your Farseer companion. His plan may work, and I can help him with it. If you permit me to, I can assist all of you to navigate the Craftworld and battle the spirits that dwell within the very structure of this place. If Derleth is with the Explorers, he is slightly awed by the Inquisitor Lord’s presence, but also taken aback that any Inquisitor would delve so deeply into xenos technology. The Acolyte is vocally insulting towards Aquairre’s spirit, and attempts to persuade the Explorers to leave the spirit stone behind. Derleth believes that any human exposed to the Eldar’s technology for so many centuries must be horribly corrupted by it. He fears the consequences of working with him. In spite of Derleth’s confrontational nature, Aquairre directs the Acolyte towards his physical remains and instructs him to recover the Inquisitor’s Journal so that it may be returned to Scintilla. The Acolyte is moved by this gesture. He recovers it and guards it for the remainder of the adventure, as he realizes it is a path towards rapid promotion within the Inquisition. If Derleth is not present, Aquairre directs one of the Explorers to recover it instead.
-
-48
 
 If the Explorers retrieve the red spirit stone associated with Kobras Aquairre, he can immediately link in to the protective aura that Farseer Anaris has established. With Aquairre’s assistance, the radius of protection increases to twenty-five meters. Their interaction also decreases the oppression felt by the Explorers.
 
@@ -1033,8 +945,6 @@ Ultimately, the Chaos forces represent yet another threat to the Explorers. Even
 
 With the Optimus Nemesis in station above Craftworld Lu’Nasad, the Explorers likely expect to encounter Chaos forces on the massive craft’s surface. The first meeting between the agents of the Dark Gods and the Explorers should occur shortly after landing. As the Explorers begin to move through the upper layers of the Craftworld, seeking an entrance to the interior, they may make a Routine (+20) Awareness Test. Success on the test indicates that the Explorers hear the faint sounds of chanting coming from the distance. With two or more degrees of success, the player characters can also tell that those are human voices chanting. If the Explorers choose to investigate the source of the voices, they discover a Chaos scouting squad in one of the city’s open, park-like spaces. The Sorcerer is in the midst of preparing a sacrifice to maintain the group’s protective shield against the Craftworld’s influence. Unless the Explorers make no efforts at stealth or fail a Shadowing Test by four or more degrees, they can safely avoid the Chaos unit without being observed. Alternatively, if the Explorers wish to eliminate the opposition, they may easily gain Surprise over the distracted Chaos agents. Groups that deduce the nature of the Sorcerer’s shield might choose to target him exclusively. If they do so and quickly eliminate him and the shield, this might give the Explorers a sense of overconfidence, even in the face of the overwhelming opposition on the Craftworld. Allow the Explorers to enjoy this small triumph, but take care to exploit their overconfidence in the scenes that follow.
 
-49
-
 <!-- page 51 -->
 
 #### SECOND CHANCE
@@ -1044,8 +954,6 @@ The next time that the Explorers encounter a Chaos scouting unit, the situation 
 #### THIRD STRIKE
 
 The final necessary combat with the Chaos scouting units occurs shortly before the Explorers reach the Infinity Circuit. These Chaos units have already identified the location and sent word to Karrad Vall. The good news for the Explorers is that the Chaos forces successfully eliminated the Wraithguard that were protecting the heart of the Craftworld. The bad news is that it required a more substantial Chaos presence to accomplish this task. Four squads of Chaos forces converged on the site for that battle. The walls of the entrance are heavily scarred with blast scoring from wraithcannon, autogun, and bolter fire. Crumpled human bodies and the dismantled remnants of the corrupted Wraithguard litter the steps that lead into the sanctum. The entrance is guarded by four surviving Chaos Space Marines, three Sorcerers, and 3d10 Chaos Reavers. All are alertly watching for intruders and anxiously awaiting the arrival of their dark lord. The Sorcerers have no remaining slaves for their ritual or to use to distract the Explorers. As there are three Sorcerers, only one should need to actively maintain the defensive
-
-50
 
 shield. The remaining Sorcerers use their abilities to aid the conflict. The Chaos forces have had some time to establish defences before the Explorers arrive. Various corrupted Eldar structures have been knocked over and moved to function as makeshift cover. The Chaos forces know that if they fail, Karrad Vall’s punishment is far worse than death in combat. Consequently, they fight to the bitter end. If the battle swiftly becomes overwhelming for the Explorers, reduce the wounds remaining on the Chaos Space Marines—they did, after all, just battle a squad of Wraithguard.
 
@@ -1071,13 +979,9 @@ After another hour of this effort, he calls for any surviving Eldar and Aquairre
 
 Fifteen minutes after the Explorers reach the Infinity Circuit Soul Shrine, Karrad Vall the Faceless Lord (see pages 59-60) arrives accompanied by a unit of Chaos Reavers. At this point, the Explorers may not have yet completed the process of reconnecting Farseer Anaris with the Infinity Circuit. Consequently, none of the Eldar should have yet offered their lives to purge the wraithbone. At this time, it is also important to consider the size of the protective field that is in place against the Craftworld’s psychic assault. If the Explorers flee separately before the Chaos Lord, those separated from the protective spirit stones might face grave consequences. The Faceless Lord is an unholy champion, who is well loved by the Ruinous Powers. His appearance and physical manifestation varies based upon the viewer’s expectations and abilities. In the NPC Appendix, there are three different sets of game statistics listed for the character: Reaver, Legionnaire, and Destroyer. The Game Master should consider each Explorer’s abilities and personality and then select one profile and fighting style (see below) for the Chaos Lord that best matches up with the player character. Upon his arrival, describe Vall’s appearance separately to each Explorer. The player’s should quickly realise that none of them are seeing the same opponent. One profile for Vall engages each player character in combat simultaneously. This essentially breaks down to a number of separate combats equal to the number of Explorers present. There is one notable exception to this rule: All of the Faceless Lord’s profiles share a single pool of Wounds. When an Explorer makes a killing blow, everyone sees the Chaos Lord collapse at the end of that combat round. Each player character should firmly believe that their actions were the ones that defeated the opponent. An instant after the Faceless Lord falls, a small portal to the warp opens in the floor of the Craftworld and his body is pulled through by grasping tentacles. A mad psychic cackling is both heard and felt as it reverberates through the entire Furibundus system. Then, before the Explorers have an opportunity to act, the portal snaps shut with a resounding thud. Explorers should make a Horrifying (–20)
 
-51
-
 <!-- page 53 -->
 
 Fear Test. Each of the Faceless Lord’s profiles has two different appearances and fighting styles. These should be selected based upon the Explorers they oppose. Game Masters are encouraged to create alternative profiles as specifically appropriate to their campaign. Criteria for selecting an opposing profile are as follows: Use Karrad Vall’s Reaver profile for characters focused upon melee combat. • If a melee-focused character has a theme appropriate for an Imperial noble, then Karrad Vall appears in a foppish frockcoat, a frilled shirt, and well tailored pants. He wears a monocle on one eye, and debates philosophy with his opponent as they battle. Only the hint of a red glow from his eyes suggests that he is anything but a mundane human. In this profile, Vall attempts to disarm his opponent and humiliate him with insults before striking a killing blow. He toys with his prey, like a cat playing with a mouse. • For a melee character with a lesser lineage, Vall takes on the appearance of a hive gang enforcer. His clothes are ripped and torn leathers, accented by chains, spikes, and sigils of the Chaos Gods. He is a hulking bruiser, who closes swiftly, and relentlessly attacks with both his melee weapons. In this variant, Vall attempts to knock his opponent to the ground, and then makes repeated called shots to the head of his prone foe. There is no subtlety to this character. He is a brutal force of nature. Use Karrad Vall’s Legionnaire profile for characters focused upon ranged combat. • For a ranged attacker who favours heavy weapons, Vall takes on the appearance of a Traitor Legionnaire. His power armour is the black of soot, trimmed with brass accents. No warband emblems are visible, though the star of chaos is emblazoned across his breastplate. Ramlike horns twist back from the temples of his helm. This visage uses his Storm Bolter to target his opponent from range, but attempts to close to reach melee, to remove his opponent’s superior weapon from play. Vall makes extensive use of any cover as he advances, preferring not to rely heavily upon his armour. • For other ranged combatants, Vall wears sleeker power armour than the Space Marine designs. His shoulder plate shows an Inquisition emblem, which has been defaced with Chaos iconography. The remainder of his armour shimmers through a spectrum of black to deep blue hues. When using this fighting style, Vall shouts out threats and prayers to his Dark Gods. He attempts to remain behind cover, taking called shots to his opponent’s weapon arms and head. Use Karrad Vall’s Destroyer profile for characters focused upon psychic combat. • If facing a Navigator, the Faceless Lord appears in the robes of a Chaos Sorcerer. He walks with a staff that bears a Chaos sigil atop it. His face is hideously scarred, leaving his solid black eyes bulging from a recessed brow and cheekbones. Vall calls for the Navigator to abandon the Imperium and to join forces with his fellow mutants so that they might together overcome the corpse emperor. He then uses his Death
-
-52
 
 #### FIGHTING KARRAD VALL
 
@@ -1121,11 +1025,7 @@ d5 Roll Effect
 
 • Structural Collapse: A nearby spire or the ceiling of the tunnel the Explorers are following collapses. All Explorers must make a Challenging (+0) Acrobatics Test to avoid falling debris. Characters who fail the test are subject to 1d10 Impact Damage. Those who fail by three or more degrees suffer 3d10 Impact Damage and are trapped in the rubble. This requires the cooperation of multiple Explorers and thirty minutes time to dig them free. • Corruption Resurgent: Control of the wraithbone near the player characters reverts to the corrupt forces holding it. All Explorers come under attack by a reduced form of psychic corruption. Each character must make a single Hard (–20) Willpower Test to resist its effects. On failure, he suffers 1d10 Energy Damage that ignores armour and Toughness Bonus. They also suffer +1d5 Insanity Points and 1d10 Corruption Points if the Test is failed. • Quake: Craftworld Lu’Nasad shudders and sways as Farseer Anaris battles with the corrupted Eldar spirits within the Infinity Circuit. All Explorers must make a Difficult (–10) Agility Test to avoid being hurled to the ground. Those who fail the test are subject to Falling Damage. Those who fail by three or more degrees fell through a rent in the Craftworld’s surface. They take falling damage as though they fell 2d10 metres.
 
-53
-
 <!-- page 55 -->
-
-54
 
 #### ESCAPING THE STATION
 
@@ -1153,8 +1053,6 @@ If the Explorers still have a spirit stone with Kobras Aquairre’s soul, he can
 
 Once the Explorers have safely left the Craftworld, it quickly leaves the Furibundus system via the webway. Moments later, surviving Chaos vessels regroup and head out-system as well. Unless the Explorers are aboard the Whisper of Anaris, it leaves the system and fades from existence. If they are aboard, the vessel docks with Footfall and then just vanishes the moment all of the Explorers have disembarked. At this point, there are many NPCs who seek the Explorers’ time for discussion. Lord-Captain Locke requests a meeting with the Explorers to debrief recent events so that she can file a report with the Administratum. The other Rogue Traders want a cut of any artefacts recovered from the Craftworld. Acolyte Derleth wishes to return to Scintilla to file a report with the Inquisition. Warlock Dhûn and Farseer Caille would both like to hear what happened on the Craftworld—especially if the Eldar who accompanied the Explorers are missing. Devotees of the Dark Gods who can identify the Explorers may be seeking them for vengeance. Footfall refugees may be grateful for the Explorers’ heroics or might somehow blame them for the Craftworld’s attack. Resolving each of these issues could take many game sessions and each of these could involve one or more separate Endeavours. For the moment, the Craftworld’s threat has
 
-55
-
 <!-- page 57 -->
 
 been nullified and the Koronus Expanse remains connected to the rest of the galaxy. The Explorers may be content to rest and recover from their wounds, or they may be anxious to fully exploit the gratitude of those they have saved.
@@ -1174,8 +1072,6 @@ At this point, if he hasn’t already done so, the GM should award the players e
 #### Act I
 
 At the completion of Act I, the GM should award the following additional Experience (per Explorer): • Agreed to transport Acolyte Derleth: 75 • Stopped the Eldar Corsairs from seizing the Relic: 100 • Successfully interrogated Badb Ra: 75 • Defeated Fate’s End in combat: 100 • Successfully negotiated with Fate’s End to travel to the Serpent’s Cradle, instead of fighting it: 175 • Recovered Farseer Anaris’s spirit stone: 75 • Spoke telepathically with Anaris: 100 • Travelled to the Serpent’s Cradle without incident: 150 • Met on the spire without incident: 150 • Boarded the Whisper of Anaris: 100 • Repaired the systems necessary to locate Craftworld Lu’Nasad: 150
-
-56
 
 #### OPEN ISSUES
 
@@ -1212,8 +1108,6 @@ ROGUE TRADER NAJ AMARDI More information on Naj Amardi can be found on page 36.
 38 46 35 47 50 48 42 40 45
 
 Movement: 5/10/15/30 Wounds: 20 Skills: Acrobatics (Ag), Awareness (Per), Barter (Fel) +20, Charm (Fel), Ciphers (Rogue Trader), Command (Fel) +20, Commerce (Fel) +10, Common Lore (Administratum, Imperium, Imperial Navy, Koronus Expanse, Rogue Traders, War) (Int), Contortionist (Ag), Dodge (Ag) +10, Evaluate (Int), Forbidden Lore (Pirates, Xenos) (Int) +10, Inquiry (Fel) +10, Literacy (Int), Scholastic Lore (Astromancy, Cryptology, Imperial Warrants, Tactica Imperialis) (Int), Scrutiny (Per), Secret Tongue (Rogue Trader) (Int), Speak Language (High Gothic, Low Gothic) (Int), Tech-Use (Int). Talents: Air of Authority, Ambidextrous, Armour of Contempt, Catfall, Crack Shot, Deadeye Shot, Fearless, Gunslinger, Hatred (Eldar, Orks), Jaded, Master and Commander, Pistol Weapon Training (Universal), Melee Weapon Training (Universal), Quick Draw, Rapid Reload, Step Aside, Two-Weapon Wielder (Ballistic). Traits: Touched by the Fates (2). Armour: Best Craftsmanship Light Carapace (Arms 6; Body 6; Head 6; Legs 6). Weapons: Two Best Craftsmanship Bolt Pistols with Red-Dot Laser Sights (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing, +10 bonus to strike on single shots), Best Craftsmanship Ryza-
-
-58
 
 pattern Wrath Plasma Pistol (40m; S/–/–; 1d10+8 E; Pen 6; Clip 8; Rld 3 Full; Overheat, Accurate), Best Craftsmanship Mordian-pattern Power Sword (1d10+9 E; Pen 5; Power Field, Balanced, +15 to parry, +10 to attack). Gear: Chrono, uniforms (dress, un-dress, and working), respirator, dataslate, void suit.
 
@@ -1275,8 +1169,6 @@ More information on Karrad Vall can be found on page 356 of the ROGUE TRADER Rul
 
 Movement: 6/12/18/36 Wounds: 40 Skills: Acrobatics (Ag) +20, Awareness (Per), Charm (Fel), Climb (S), Command (Fel) +20, Commerce (Fel), Common Lore (Administratum, Imperial Navy, Imperium, Koronus Expanse, Rogue Traders, Tech) (Int), Deceive (Fel) +20, Dodge (Ag) +20, Evaluate (Int), Forbidden Lore (Daemonology, Pirates, Psykers, The Warp) (Int), Intimidate (S) +20, Literacy (Int), Navigation (Stellar) (Int), Scrutiny (Per), Silent Move (Ag) +20, Speak Language (High Gothic, Low Gothic) (Int), Tech-Use (Int). Talents: Ambidextrous, Assassin Strike, Basic Weapon Training (Universal), Blademaster, Catfall, Combat Master, Counter Attack, Crippling Strike, Die Hard, Disarm, Dual Strike, Exotic Weapon Training (Daemon Weapon), Fearless, Furious Assault, Iron Discipline, Leap Up, Lightning Reflexes, Master and Commander, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Precise Blow, Quick Draw, Step Aside, Sure Strike, Swift Attack, True Grit, Two-Weapon Wielder (Melee), Two-Weapon Wielder (Ballistic), Wall of Steel. Traits: Unnatural Strength (x2), Unnatural Agility (x2). Armour: Best Craftsmanship Storm Trooper Carapace (Arms 7, Body 7, Legs 7). Weapons: Bane (2d10+12 E; Pen 0; Balanced, Tearing, Special), 3 Best Craftsmanship Shotgun Pistols (10m; S/– /–; 1d10+4 I; Pen 0; Clip 1; Rld Full; Reliable, Scatter), Best Craftsmanship Fractal Blade (1d10+14 R; Pen 7; Power Field, Balanced).
 
-59
-
 <!-- page 61 -->
 
 #### Karrad Vall (Legionnaire) Profile
@@ -1286,8 +1178,6 @@ Movement: 6/12/18/36 Wounds: 40 Skills: Acrobatics (Ag) +20, Awareness (Per), Ch
 (12) (10) 55 65 65 50 50 35 40 43 35
 
 Movement: 6/12/18/36 Wounds: 40 Skills: Awareness (Per), Climb (S), Command (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Scrutiny (Per), Speak Language (High Gothic, Low Gothic) (Int), Survival (Int), Swim (S). Talents: Basic Weapon Training (Universal), Combat Master, Crack Shot, Deadeye Shot, Die Hard, Disturbing Voice, Double Team, Fearless, Hatred (Loyalist Space Marines), Heightened Senses (Sight, Hearing, Smell), Iron Discipline, Iron Jaw, Jaded, Melee Weapon Training (Universal), Mighty Shot, Pistol Weapon Training (Universal), Quick Draw, Rapid Reload, Sharpshooter, Swift Attack, True Grit. Traits: Dark Sight, Fear (2), Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Corrupt Astartes Power Armour (Arms 8; Body 10; Head 8; Legs 8). Weapons: Legion Plasma Pistol (30m; S/2/–; 1d10+12 E; Pen 10; Clip 24; Rld 5 Full; Maximal, Overheats), Vall’s † Lightning Claw (1d10+18 E; Pen 8; Power Field), 2 Legion Krak Grenades (SBx3; S/–/–; 3d10+4 X; Pen 6). † Vall’s Lightning Claws do an additional point of Damage per Degree of Success on the Attack roll. All Damage rolls of less than 4 count as 4.
-
-60
 
 #### BANE
 
@@ -1343,8 +1233,6 @@ More information on Chaos Sorcerers can be found on pages 355-356 of the ROGUE T
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Climb (S), Common Lore (Imperium, Koronus Expanse) (Int), Concealment (Ag) +10, Contortionist (Ag) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Chaos, Cults, Daemonology, Heresy, Sorcerers, The Warp) (Int) +10, Intimidate (S), Invocation (WP) +20, Psyniscience (Per) +10, Scrutiny (Per), Search (Per), Secret Tongue (Chaos Sorcerers) (Int), Silent Move (Ag) +10, Speak Language (High Gothic, Low Gothic) (Int). Mutations and Malignancies: Witch Mark. Talents: Blind Fighting, Catfall, Dark Soul, Decadence, † Heightened Senses (Sight), Fearless, Jaded, Master Sorcerer, Melee Weapon Training (Universal), Pistol Training (Universal), Peer (Chaos Sorcerers), Resistance (Fear, Psychic † Techniques), Sorcerer, Strong Minded, Swift Attack. †† Sorcerous Powers: Agonising Grasp, Force Bolt, Force Shards, Psychic Scream, Telekinetic Crush, Telekinetic Shield, †† Terrify, Sensory Deprivation, Storm of Force, Warp Fire. Armour: By sorcerous Power. Weapons: Stub Automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Rld Full), Monosword (1d10+3 R; Pen 2; Balanced, Mono). Gear: Chaos charm.
 
-61
-
 <!-- page 63 -->
 
 #### Special Rules
@@ -1366,8 +1254,6 @@ More information on Badb Ra can be found on page 136 of EDGE OF THE ABYSS.
 (10) 52 55 33 35 55 39 58 43 20
 
 Movement: 5/10/15/30 Wounds: 15 Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Concealment (Ag) +20, Deceive (Fel) +20, Dodge (Ag) +10, Evaluate (Int) +10, Forbidden Lore (The Black Library, Xenos, The Warp) (Int) +10, Gamble (Int), Navigation (Stellar) (Int), Pilot (Flyer) (Ag), Medicae (Int), Silent Move (Ag) +20, Speak Language (Eldar, Low Gothic, Void Cant) (Int) +10. Talents: Basic Weapon Training (Las), Catfall, Exotic Weapon Training (Shuriken Catapult, Shuriken Pistol), Foresight, Hard Target, Leap Up, Melee Weapon Training (Power, Primitive), Pistol Weapon Training (Las), Quick Draw, Rapid Reaction, Resistance (Fear, Psychic Techniques), Sprint. Traits: Unnatural Agility (x2). Armour: Xeno mesh void armour (Arms 4; Body 5; Legs 4). Weapons: Best Quality Shuriken Catapult (60m; S/3/10; 1d10+4 R; Pen 6; Clip 100; Rld 2 Full; Reliable), Eldar Laspistol (30m; S/–/–; 1d10+2 E; Pen 0; Clip 30; Rld Full; Reliable), xeno-crafted mono-sword (1d10+3 R; Pen 2; Balanced), 1 plasma grenade, 1 blind grenade. Gear: Ragged outer garments adorned with a variety of bone fetishes, 3 spare clips of Shuriken catapult ammunition, waystone gem, xenos-crafted medkit, auspex.
-
-62
 
 FARSEER CAILLE More information on Farseer Caille can be found on page 28.
 
@@ -1407,8 +1293,6 @@ Talents: Basic Weapon Training (Universal), Blademaster, Exotic Weapon Training 
 
 Enhance: Dhûn can use his eldritch powers to energize himself and all allies within 20m, improving reflexes and reaction times. All those affected gain +2 to Initiative and +10 to Weapon Skill. Multiple uses of Enhance do not stack, and using the power does not trigger any psychic phenomena.
 
-63
-
 <!-- page 65 -->
 
 #### ELDAR ACCOUTREMENT
@@ -1424,8 +1308,6 @@ CROW SPIRIT ISTAURMEN More information on the Istaurmen can be found on page 24.
 (10) 40 40 35 30 50 45 50 45 45
 
 Movement: 5/10/15/30 Wounds: 15 Skills: Acrobatics (Ag), Awareness (Per) +10, Climb (S), Blather (Fel) +10, Charm (Fel) +10, Concealment (Ag) +10, Common Lore (Imperium, Koronus Expanse, Rogue Traders) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Forbidden Lore (The Black Library, Xenos, The Warp, The Webway, Psykers, Pirates) (Int), Inquiry (Fel) +10, Interrogation (WP), Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic) (Int), Survival (Int). Talents: Basic Weapon Training (Universal), Exotic Weapon Training (Shuriken Pistol), Foresight, Master Orator, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Polyglot. Traits: Unnatural Agility (x2). Armour: Eldar void armour (Arms 4; Body 5; Head 5; Legs 4). Weapons: Shuriken Pistol (30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Rld 2 Full; Reliable). Gear: 3 spare clips for shuriken pistol, waystone gem, and Eldar void armour that provides full life support as well as long-range encrypted vox, auspex, and Dark Sight. The armour also has built-in void impellers that grant the wearer Flyer 12 in zero gravity.
-
-64
 
 #### ELDAR HARLEQUINS
 
@@ -1485,8 +1367,6 @@ These silent constructs are normally animated by Eldar spirits. However, the one
 
 Wraithcannon use a form of warp inversion and cohesion technology unknown within the Imperium. They fire a bolt of unstable matter, creating a small warp anomaly wherever it hits. When a target is hit by a wraithcannon, it suffers 2d10 I damage with the Warp Weapon trait (see page 368 of ROGUE TRADER). In addition, if the damage result is a 19-20 then the target is destroyed outright, regardless of the number of wounds it possesses. If the damage is 2-10, the target takes damage as normal, then is teleported a number of metres equal to the result in a random direction (use the scatter diagram on page 248 of ROGUE TRADER). If the target is teleported into the same space as another object, move the target to the closest available space and the target takes an additional 1d5 damage that ignores Armour and Toughness. While the wraithcannon can be removed from the Wraithguard, its power supply is contained within the Wraithguard and it becomes completely unusable once separated.
 
-65
-
 <!-- page 67 -->
 
 #### ASPECT WARRIOR EQUIPMENT
@@ -1498,8 +1378,6 @@ Movement: 4/8/12/24 Wounds: 20 Talents: Exotic Weapon Training (Wraithcannon). T
 #### DAEMONETTE
 
 Slaanesh has many servants, but the most numerous of them are the Daemonettes. Created to fulfil the Prince of Pleasure’s every whim, Daemonettes are his courtiers and courtesans, his warriors and messengers. In appearance, a daemonette is both alluring and repulsive, with slender, lithe bodies and an androgynous glamour that is heightened by the captivating musk that pervades the air around them. A daemonette’s skin is luminously pale and smooth, and the daemon’s hands are replaced by long, dextrous claws covered in iron-hard chitin. These claws can bestow a gentle caress or a fatal slash with equal skill. Daemonettes move swiftly upon languid, long legs and bird-like feet, able to dart across the battlefield with uncanny grace. Regardless of their appearance, daemonettes possess a powerful gift from their master, an aura that always makes them appear as an object of ultimate beauty and desire in the eyes of their enemies, no matter what
-
-66
 
 race, gender, or morality such a foe may possess.
 
@@ -1535,8 +1413,6 @@ The Whisper of Anaris enjoys the following bonuses and modifiers: • –1 Movem
 
 If the Game Master has access to BATTLEFLEET KORONUS, he should feel free to swap out the Whisper’s keel mounted missile batteries for a set of Eldar torpedo tubes and a Landing Bay with two squadrons of dusty, derelict Nightwing fighters. More information on Eldar ships, weapons, and components can be found on pages 84-86 of BATTLEFLEET KORONUS.
 
-67
-
 <!-- page 69 -->
 
 ## ANNIHILATOR—FLAGSHIP OF HOUSE AMARDI
@@ -1555,8 +1431,6 @@ Port and Starboard Mars Pattern Macrocannon Broadside: (Macrobattery; Strength 6
 
 Emperor’s Crusader: Annihilator gains a +10 bonus to all Ballistic Skill Tests to fire her weapons. Righteous Arrogance: Annihilator suffers a –40 penalty to all Silent Running attempts. Glorious Deeds: All of Annihilator’s crew enjoy a +10 bonus to any Charm or Intimidate tests, provided that the target knows which ship they belong to and are in a position to understand her significance. Stygies-pattern Bombardment Cannon: The Stygies-pattern Bombardment Cannon grants the following bonuses: +1 to all crit rolls, +20 to any Intimidate Tests against planetary based characters, an additional 50 Achievement Points toward any Military objectives, double affected area for planetary bombardments, +20 damage to large ground-based units, and +10 damage to individuals and vehicles.
 
-68
-
 <!-- page 70 -->
 
 ## FREEDOM’S PRICE— FLAGSHIP OF HOUSE FECKWARD
@@ -1574,8 +1448,6 @@ Prow Shard Cannon Battery: (Macrobattery; Strength 4; Damage 1d10+2; Crit Rating
 #### Special Rules and Modifier Summary
 
 A Nose for Trouble: Freedom’s Price loves a good battle, and she is forever forging ahead and probing the void in search of her next fight. +5 to Detection and –1 to Armour. This is already included in the ship’s profile. Xenophilious: Aside from her obviously heretical Shard Cannon Battery and her special xenos habitats, Freedom’s Choice also possesses a number of smaller, less obvious sub-systems of dubious alien provenance. Any Tech-Use Tests made to repair her suffer a –30 penalty due to her strange and blasphemous nature. This penalty is reduced to –10 if the character attempting the repair also has Forbidden Lore (Xenos).
-
-69
 
 <!-- page 71 -->
 
@@ -1598,8 +1470,6 @@ Duty Unto Death: When this ship is crippled, her captain may make a Challenging 
 ## OPTIMUS NEMESIS–KARRAD VALL’S FLAGSHIP
 
 Hull: Heavy Cruiser Class: Hades-class Dimensions: 5.2 km long, .8 km abeam Mass: 33.5 Megatonnes Crew: 130,000 approx. Accel: 2.4 Gravities max acceleration. Speed: 7 Manoeuvrability: +10 Detection: +15 Void Shields: 2 Armour: 20 Hull Integrity: 78 Crew Morale: 100 Crew Population: 100 Crew Rating: Elite (60) Turret Rating: 4 Weapon Capacity: Dorsal 1; Prow 1; Port 2; Starboard 2 The origins of the legendary heavy cruiser Optimus Nemesis are shrouded in antiquity, although her known history starts with her service as the flagship of the Chaos warlord Karrad Vall. An ancient, ill-looking, and battle-scarred Hades-class heavy cruiser, the Optimus Nemesis has engaged dozens of ships in the Calixis Sector and the Expanse, including those of the Imperial Navy and of numerous Rogue Trader houses. Armed with powerful lance and missile batteries, she has emerged the victor in every engagement.Optimus Nemesis is rarely seen without her consort Debaser, and a varied battlegroup of smaller heretical Chaos ships. She’s an incredibly dangerous ship commanded by a preternaturally cunning warlord, and the trail of broken voidships and frozen corpses she’s left in her wake speak more about her than any number of official Navy reports.
-
-70
 
 <!-- page 72 -->
 
@@ -1627,8 +1497,6 @@ If the Game Master has access to BATTLEFLEET KORONUS, he should feel free to swa
 
 Jovian Pattern Class 2 Drive, Strelov 1 Warp Engine, Gellar Field, Single Void Shield Array, Combat Bridge, L–12.b Life Sustainer, Pressed-crew Quarters, M-100 Augur Array.
 
-71
-
 <!-- page 73 -->
 
 #### Supplemental Components
@@ -1652,8 +1520,6 @@ Essential Components Large Solar Sails, Warp-Plotter, Command Bridge, Eldar Life
 The Shadow-class cruisers employed by the Crow Spirits enjoy the following modifiers: • –1 Movement if heading towards the nearest sun, +1 Movement if at right angle, no effect if moving away. • Add 1 to Crew Population loss suffered. • Subtract 1 from Morale loss suffered. (to a minimum of 1). • –40 on any Test to hit the ship with lances or by ramming. –20 to hit the ship with macrobatteries. • –30 on any Extended Action involving Detection. • +10 to all Ballistic Skill Tests involving the Starcannon Cluster Battery.
 
 #### ALTERNATE ELDAR LOADOUT
-
-72
 
 If the Game Master has access to BATTLEFLEET KORONUS, he should feel free to swap out the Shadowclass ships’ keel mounted missile batteries for a set of Eldar torpedo tubes or a minelayer. More information on Eldar ships, weapons, and components can be found on pages 84-86 of BATTLEFLEET KORONUS.
 

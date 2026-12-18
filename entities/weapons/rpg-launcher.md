@@ -28,3 +28,4 @@ _No description in source._
 ## Table notes
 
 - *Damage, Armour Piercing and Special Qualities are determined by the ammunition (i.e. the grenade) fri ed. (DH1 Core Rulebook, p. 132)
+- † Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired. (DH1 The Inquisitor's Handbook, p. 252)

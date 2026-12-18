@@ -2986,7 +2986,8 @@
   "text_category": "TEXT",
   "creator": "",
   "producer": "",
-  "error": null
+  "error": null,
+  "ligature_repair": true
  },
  {
   "path": "Dark Heresy - Second Edition/WH40K - DH20 - Dark Heresy 2nd Edition - Gamemaster's Kit - Book.pdf",

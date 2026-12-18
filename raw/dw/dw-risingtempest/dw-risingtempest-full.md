@@ -55,8 +55,6 @@ Production Management Eric Knight
 
 Licensing and Development Coordinator Deb Beck
 
-2
-
 ## CREDITS
 
 Executive Game Designer Corey Konieczka
@@ -89,8 +87,6 @@ Running Rising Tempest ........................................................4
 
 Rewards ................................................................................. 68 Denouement ........................................................................ 68 Chapter III: Exterminatus 70 The Summons ....................................................................... 70 A Warm Welcome .............................................................. 70 The Hunting Grounds ....................................................... 71 One From the Vaults ......................................................... 75 Brother Szobczak .............................................................. 79 Rewards ............................................................................... 79 Into the Maelstrom .............................................................. 80 Arming and Oath-Taking ................................................. 82 The Passage ........................................................................ 82 Hither Imbru ...................................................................... 85 Insertion .............................................................................. 86 The Maze ............................................................................ 88 The Obsidian Forge ......................................................... 93 Rewards .............................................................................104 Outcomes and Interludes ................................................104 Comes the Ghanathaar ......................................................105 Into the Breach ................................................................105 Arming and Oath-Taking ...............................................107 Watch Station Belarius ....................................................107 Uninvited Guests .............................................................109 A Rush Job ........................................................................111 Places of Interest ..............................................................112 Rewards ...............................................................................115 Denouement .......................................................................116 Appendix: NPCs and Antagonists 117 Chapter I: Depths of Treachery .......................................117 Chapter II: Assault on Javar Nil .......................................124 Chapter III: Exterminatus .................................................129
 
-3
-
 <!-- page 5 -->
 
 ## Rising Tempest W
@@ -104,8 +100,6 @@ hese missions require Battle-Brothers who have a wellrounded set of abilities. T
 ## BACKGROUND
 
 The Ghanathaar were a powerful alien race that dominated the area now known as the Jericho Reach for thousands of years, long before humanity walked the stars. These bizarre invertebrates didn’t appear threatening by any means, but that couldn’t be further from the truth. Their advanced— but dangerous—technology was fueled by the race’s strong connection to the warp. It enhanced their abilities to intrude into and manipulate the minds of other sentient beings, bending entire species to their will. Using their formidable power, the Ghanathaar thrived in their corner of the galaxy, building plans for greater expansion beyond their empire. At the very height of their power, the Ghanathaar unexpectedly came to an ignominious end. There is no evidence of what unravelled this mighty empire, but within a matter of centuries they were all but destroyed. As they saw their empire collapsing around them, a small group of the most powerful
-
-4
 
 and gifted of the Ghanathaar banded together. Using their advanced technology and its perilous link to the Warp, they crafted gateways into the Immaterium through which to flee from their impending doom. With not much time left as their fate bore down on them, they sealed themselves inside these gateways, waiting for the threat to pass. However in their rush to build the gateways, the Ghanathaar made a grievous mistake, underestimating the terrible power they were harnessing. Once they reached the other side of the gates, the Ghanathaar found themselves unable to cross back over, trapped in the Immaterium they had thought was under their control. The former rulers of the Reach were not gifted with stasis or even a dream-wracked slumber. Nor did they possess the final release of mortality. Century by century, their sanity ebbed as they had nothing but their own bitterness, the howls the warp, and the whispers of its dark gods for company. Their already inhuman bodies have become mutated horrors that reflect their inner depravity. For thousands of years they watched the ruins of their empire, covetous and angry, from inside the warp prisons they had forged. The Imperium first discovered the Javar Gates as they colonised the Jericho Reach. These technological wonders still buzzed with the energy of the warp, corrupting the weak of heart if they came into close contact with them. The Inquisition quickly realised the threat this technology posed and ordered the devices destroyed, leveling cataclysmic firepower at the heretical xenotech. But the Ghanathaar’s technology would not be so easily dispatched and withstood everything the Imperial forces threw at it. Unable to move or destroy the dangerous devices, the Inquisition and the Adeptus Mechanicus crafted immense mechanical seals to lock the Gates from the rest of humanity. These seals became known as the Javar Wards, and stand to this day, keeping the threat of the Ghanathaar from the Reach.
 
@@ -135,8 +129,6 @@ The Battle-Brothers receive a request from the Canis Salient’s infamous Lord C
 
 The Battle-Brothers follow the Tau to Eleusis, a shrine world rebuilding after being cleansed of centuries of corruption. No one seems to know much about the Kill-team’s Objective, but there is no shortage of rival religious factions trying to use the Battle-Brothers to advance their own ends. Through investigation or perseverance, diplomacy or violence, the Battle-Brothers identify the next target as Mount Sifr, the home of an insular group of Adepta Sororitas. Unfortunately the Battle Sisters have vowed to allow no one on the mountain, even the Adeptus Astartes. To overcome this obstacle, the Battle-Brothers must either entrench themselves deeper in religious politics, or defy the Battle Sisters and risk their wrath. The Tau arrive shortly after the Battle-Brothers,
 
-5
-
 <!-- page 7 -->
 
 and this time their presence is anything but covert. They launch a full assault on Mount Sifr. The Kill-team must defend the mountain shrine complex, lest the unwitting Tau return more of the vile Ghanathaar to the Jericho Reach.
@@ -144,8 +136,6 @@ and this time their presence is anything but covert. They launch a full assault 
 #### CHAPTER III: EXTERMINATUS
 
 After a debriefing back on Watch Fortress Erioch, the Battle- Brothers have some time to recover their strength and analyse the findings of their most recent mission. During their time aboard the Watch Fortress, the Battle-Brothers are attacked in the heart of their domain and uncover vital information and an unexpected ally. Acting on the information they uncover, the Kill-team makes an assault on a fortress world held in the clutches of a dread Traitor Legion. There they must destroy another gateway of the Ghanathaar before the Chaos warlord can unlock its secrets and free yet more of the vile xenos into the Jericho Reach. During their trials on the fortress world, the Battle-Brothers discover the final, desperate attempt of the Ghanathaar and their Tau allies. To stop the mad xenos once and for all, the Kill-team must travel deep into the Hadex Anomaly, a ferocious warp storm in the heart of the Jericho Reach. There, they must board a Watch Station of the Deathwatch, long lost to time itself, and stop the Ghanathaar from completing a ritual to shatter the remaining Javar Gates spread throughout the Galaxy. Should the Ghanathaar succeed in their endeavour, their numbers would swell into the thousands; they would become a force to be reckoned with in the Jericho Reach, something the already beleaguered forces of the Imperium can hardly afford.
-
-6
 
 #### VEHICLES IN RISING TEMPEST
 
@@ -169,8 +159,6 @@ he events which occur in Depths of Treachery are the result of several years of 
 
 hortly after Lord Militant Achilus completed construction of his bastion on the planet Spite, he discovered a shameful truth: a mysterious portal of xenos origin lay beneath the city of Javar Prime. Spite had been his personal choice as the world to fortify as his stronghold in the assault on the Tau. After pouring untold resources into his new Fortress world, to admit it held a point of alien ingress would be an unbearable loss of face. When examinations by the Inquisition and the Adeptus Mechanicus found the sealed alien door to be inert, dormant, and perhaps dead, Achilus launched Operation Aegis. A small, trusted group of Inquisitorial and military agents called in powerful allies and swore even more potent oaths of secrecy as they covered, trapped, enclosed, buried, and quarantined the alien door. Years later, when Lord Commander Ebongrave took command of the Canis Salient, Operation Aegis remained secret even from him. Once those who had been involved came to know their new Lord Commander, they quickly decided it was safer to leave him ignorant than to risk being seen as a part of any conspiracy. Lord General Vann, Gregorius Blount, Colonel Ligne, Colonel Iedelus, and General Coltenn were all participants in Operation Aegis, though none of them held their current ranks so long ago. The members of Operation Aegis were not able to hide their work from everyone, and over two years ago Aun’Kar and Tal’ek learned of the Gate beneath Javar Prime. Using the most zealous members of the Vengeance Sept, a radical group
 
-8
-
 of Tau Sympathisers among the human population of the Canis Salient, Aun’Kar sought to tear asunder the defences built during Operation Aegis. The zealots took control of a massive cargo ship, the Silent Pilgrim, and, consigning themselves to death, crashed the vessel headlong into a major fault line in close proximity to Javar Prime. Although this appeared as the random act of an extremist group against the forces of the Crusade, in reality it was done in the hopes that the ensuing tectonic calamity would split the adamantine walls and crumble the rockcrete structures guarding the Gate. Their actions caused untold catastrophe across the surface of Spite, yet the Wards protecting the Javar Gate remained intact. Not only did the earthquakes fail to breach it, but the wards’ strength halted the breaking earth in its tracks. Thus, the devastation ends just outside Javar Prime, as though the city had been saved by a miracle. Disappointed, Aun’Kar sent Shas’Vre Ren, a fierce warrior of the Fire Caste, to handle the matter more directly. With the help of the Vengeance Sept, he began to smuggle forces in small numbers through Javar Prime’s spaceport. The path to the Javar Gate has not been easy for the Tau forces. Not only stone and rubble block access, but also layers of adamantine shielding and rockcrete barriers erected by Operation Aegis. For months, the Tau made agonisingly slow progress, wearing through stolen Imperial mining equipment at an incredible rate. Finally, in exasperation, Shas’Vre Ren arranged for two very large crates to bypass import scans. They contained a pair of Great Knarlocs and demolition harnesses. Finally, with the brute strength of these giant beasts, the dig began to make progress. The chaos and confusion which followed the crash of the Silent Pilgrim strained Lord Commander Ebongrave’s paranoia and sanity nearly to the breaking point, and they were further tested as a human organisation readily took credit for the attack. Prior to this event, Ebongrave was known as a leader ever-watchful for the seeds of rebellion and sedition, a trait which many thought made him an ideal Lord Commander against the Canis Salient’s most common enemy—the Tau. Unfortunately, after the crash of the Silent Pilgrim, Ebongrave became obsessed with his own safety and thwarting the plots he saw forming all around him, real or imagined. Ebongrave halted the relentless war machine of the Imperium in the Salient and turned its manpower and resources to this end. Many officers, both above and below the Lord Commander within the chain of command, saw Ebongrave’s decision as cowardice in the extreme. Among these detractors was the redoubtable Colonel Septimus Straine. Causing the Lord Commander ever more frustration and cause for paranoia, Straine led a regiment-wide disarmament and defiance. Straine and his nearly one hundred thousand men were quickly contained within the borders of a massive camp outside the Black Zone to await judgement and, likely, execution. During this time, the Vengeance Sept was also tasked with discovering who had set the fortifications surrounding the Javar Gate, and they eventually learned about Operation Aegis by interrogating a crime lord by the name of Drem. The Aegis Seal can withstand nearly anything the Tau could get to Javar Prime, so Shas’Vre Ren enlisted Kroot of the renowned Syal Kindred to help him unlock it. Armed with a list of the
 
 <!-- page 10 -->
@@ -193,8 +181,6 @@ The Achilian Bastion squats in the centre of the Black Zone. Built by the origin
 
 In 815.M41, a violent group of Tau Sympathisers struck a great blow against the Fortress world. This “Vengeance Sept” crashed a container ship called the Silent Pilgrim into a major fault line on Spite. Speculations run wild on precisely what the Vengeance Sept did to prepare the ship, but it crashed with a furious explosion that triggered seismic activity of an unprecedented scale. Entire cities were swallowed by the resulting earthquakes and ash still clogs Spite’s sky from a devastating chain of volcanic eruptions. The fault line opened up into a massive seismic scar over five thousand kilometres long. This hellish rift has been dubbed the Sorrow. The Sorrow is not only an ugly reminder of the Vengeance Sept’s attack; it is also a dangerous no-man’sland. A dozen scattered excavation sites dot the fissure. Each site employs thousands of workers, sifting through rubble and blasting away boulders in Ebongrave’s ceaseless attempts to find the wreckage of the Silent Pilgrim. The labourers are almost all displaced refugees, conscripted from nearby cities and monitored by Purgation Platoon soldiers. One such site exists at the apex of the Sorrow, just outside Javar Prime. Hundreds of kilometres separate each dig. In these abandoned zones, giant batholiths extrude like jagged teeth; new volcanoes erupt unpredictably and violently. Within this hostile terrain, desperate men and women inhabit the still-collapsing wreckage of decimated cities. These lawless wastes are a double-edged sword; the
 
-9
-
 <!-- page 11 -->
 
 inhabitants prey upon each other with the savagery of any underhive, but the same lack of authority means that the Sorrow is the only place on Spite where men can live without fear of the Black Zone.
@@ -206,8 +192,6 @@ Lord Commander Sebiascor Ebongrave leads the Imperium’s forces in the Canis Sa
 #### LORD GENERAL REILA VANN
 
 Lord General Vann is a muscular woman with a hard, angular face and pure white hair. She is a native of Spite and served briefly under Lord Militant Achilus himself when the Tau were the primary focus of the Crusade. Vann is a disciplinarian who supports the Lord Commander’s fear tactics, but regards Ebongrave himself as a paranoid coward who wastes time and resources chasing imagined foes. She keeps this opinion, along with her desire to succeed the Lord Commander, firmly to herself. Her silence has served her well,
-
-10
 
 as Ebongrave considers her one of his most reliable and unflinching officers. She carries out a great deal of the Lord Commander’s business when he is in absentia in his secured bunker. Vann was involved in Operation Aegis and has begun to suspect that the recent deaths might be related to it. However, this is not a theory she can voice without alerting the Lord Commander that she has kept information from him— jeopardising not only her career, but her life.
 
@@ -261,11 +245,7 @@ Below is an overview of the locales and personalities which constitute the plane
 
 Complex 10-5 is the “city” closest to the Black Zone; it is a jumble of assembly plants and identical ferrocrete dormitories to feed and house the workers. The tech-Priests of Complex 10-5 are in a permanent agreement with the military forces of the Crusade to ensure uninterrupted flow of supplies to the forces on Spite. The complex lies north of the Black Zone, facing its most damaged wall.
 
-11
-
 <!-- page 13 -->
-
-12
 
 #### JAVAR PRIME
 
@@ -305,8 +285,6 @@ Sometimes called “the poor man’s electoo,” a luminen tat is a tattoo that 
 
 This combination of branding and tattoo techniques produces body decorations with an embossed, three-dimensional aspect. Some link their prevalence in the Jericho Reach to unsavoury cult practices in its dark past. However, regardless of chromabrands’ history, they now appear in a wide variety of forms and social strata in the Reach; the most elaborate also incorporate gems and precious metals.
 
-13
-
 <!-- page 15 -->
 
 #### THE RED LINE
@@ -316,8 +294,6 @@ Not all of the mining in Javar Prime was for atramentum pigment. Not only do the
 #### CONSTRUCTOR TELX BARISTON
 
 Bariston has the unenviable responsibility for overall productivity in Complex 10-5. Every month he makes exacting reports to the Achilian Bastion of how many more tanks and gun emplacements he has supplied to the front over the month before. While Ebongrave has no authority over the Mechanicus facility, he is quick to invoke the compact which was made between the Crusade forces and the Martian Priesthood in charge of Complex 10-5, demanding that they live up to the gruelling production rate outlined therein. This merciless expectation has the labourers and servitors of Complex 10-5 working day and night, and many are not physically capable of withstanding the strain they suffer. Due to the surge of recent deaths in the Complex, Bariston has housing capacity to spare and, not understanding the hierarchy and politics of the Imperial Guard, wishes to conscript deserters into the Complex to bolster his workforce. However, Ebongrave maintains an inflexible policy concerning the deserters, and will not allow the Tech-Priest to utilise their numbers, even with the intention of constructing servitors out of the majority of them. Bariston’s inquiries on an exception have met with adamant refusal. The Constructor expects that the notorious Lord General may soon be out of the picture and is secretly supplying Straine with corpse starch wafers until that day arrives.
-
-14
 
 #### PREFECT ADON LYNX
 
@@ -353,15 +329,11 @@ The Vengeance Sept, the group that took responsibility for crashing the Silent P
 
 As Ebongrave re-appropriated more and more resources from the Greyhell Front to help his paranoid witch-hunt amongst his own ranks, he began creating the very sedition he hoped to eradicate. Many officers under Ebongrave’s command began seeing this apparent misuse of resources as disastrous to the Imperium’s war effort in the Salient. Not least amongst these men is Septimus Straine, who, through his extensive channels, gathered together nearly one hundred thousand like-minded men to his cause and called out the irresponsible Lord Commander, informing him that they would no longer fight for him. Ebongrave’s response was quick—bringing down the full might of the Guardsmen who stayed loyal, he arrested every single one of the deserters. Simply lacking the manpower, resources or authority to summarily execute nearly one hundred thousand traitorous guardsmen, Ebongrave had Straine and the recent deserters confined to a small area just outside the Black Zone. This camp, now known as the Four Pillars Sedition Camp, stretches from the outskirts of the Black Zone to the walls of Complex 10-5. A squalid maze of tents and debris fires, the camp has become a breeding ground for unrest and dissension. Four Pillars’ occupants are not so suicidal as to storm the Black Zone’s maniacally defended walls, but their presence is an unacceptable risk, so far as Ebongrave is concerned. The Ebon Cosh makes frequent purges through the camp, but each sweep seems only to further cement the deserters’ spirit rather than break it. Perhaps because he agrees with Septimus’ reasoning or because he has no love for Ebongrave, Lord Militant Tetrarchus has expressly forbidden Ebongrave from launching a full assault on the Imperial citizens in Four Pillars, no matter the “vile traitors and mutineers” they may be. While the relationship between Ebongrave and his commander is tense, Ebongrave is far too ambitious to commit open defiance. The camp’s name is a reference to the four massive watchtowers which hem in the camp, each one a symbol of the Lord Commander’s self-serving paranoia. The Lord Commander of the Canis Salient would dearly love an excuse to raze the entire encampment, but for now the whole situation exists in an uneasy stalemate.
 
-15
-
 <!-- page 17 -->
 
 #### COLONEL SEPTIMUS STRAINE
 
 Colonel Straine has always been a man made for the Achilus Crusade. He believes zealously in the cause of the Crusade and possesses a keen military mind. He is also fairly adept at navigating the politics and power-plays of the Crusade leadership. More than anything, Straine is a good commander who won the loyalty of his men through honest dealings, courageous leadership, and repeated victory. Though only a Colonel, when all was said and done, many of the Imperial forces in the Canis Salient looked to Straine for instruction and confidence. After the attack by the Vengeance Sept which created the Sorrow, Straine realised that the hatred and fear which Ebongrave called loyalty in his men was doing more damage to the Crusade’s cause than it was good. Over the following months, Straine watched as the Lord Commander’s distrust of the men beneath him grew more profound and, in time, that distrust flowered into a full-fledged paranoia. The Colonel does not discount the fact that there must be Tau Sympathisers within the ranks, but he feels that the Lord Commander is playing directly into their hands. By turning his resources so fully on watching his own soldiers, Ebongrave has removed his attention from furthering the Crusade. So far as Straine was concerned, this could not stand. While he was too lowranked to confront Ebongrave directly, Straine could not allow those under him to be dishonoured by being forced into meaningless service under a paranoid narcissist like Ebongrave. As such, he, alongside his men, laid down his arms and refused to further the Lord Commander’s ambitions. It is doubtless a sign of the support his actions garnered among the high command that Lord Militant Tetrarchus ordered the Lord Commander to stand down from executing the lot of them. Straine knows that there are Tau Sympathisers at work, but he trusts his men enough to know that they are not involved. Straine can do nothing about the Ebon Cosh patrols which disrupt Four Pillars, but he does his best to assuage them before they feel the need for violence toward his men. As a result of the Colonel’s influence, the sedition camp has not yet devolved into utter anarchy and squalor, though his authority is slipping. He tries to keep his men in military order, but a few of his officers are starting to chaffe under their treatment at the hands of their former comrades. Straine worries that if a resolution is not reached soon, things will quickly get out of hand—either
-
-16
 
 he will lose control of his men, the Tau proselytising will begin to take hold, or Ebongrave will find a reason to crush the deserters once and for all.
 
@@ -405,8 +377,6 @@ Shas’Vre Tsua’Malor Ren’A is a rising star in the Velk’Han Sept’s Fire
 
 Khart is one of the most renowned Kroot stalkers in the Syal Kindred. His ancestors comprise the most successful examples of Shaper engineering in the Syal, and these natural gifts have been honed with decades of experience. Members of the Velk’Han Sept vie for his services in infiltrating enemy lines and quietly eliminating even the best -protected targets.
 
-17
-
 <!-- page 19 -->
 
 ## A Fortress in Chaos W
@@ -426,8 +396,6 @@ With his presentation done, the visibly relieved General takes his seat. As he d
 “Brothers, I am honoured to take command of your Kill–team from your Watch Captain. I have reviewed your records and see that you are all reliable, steady Battle-Brothers. This is good, because both of these traits will be needed in abundance in the days that follow. You have been assigned to me not only because of my knowledge of xenos, but also due to the fact that the issues at play here are extremely sensitive and are concerned with the Imperial Guard’s intelligence service, as well as classified investigations currently underway by the Ordo Xenos in the Jericho Reach. I too, am concerned with intelligence, especially where xenos such as the Tau are involved, and I cannot impress upon you enough the importance of discretion in these matters. Along with your explicit orders, I would ask you to stay alert and observant, and to bring me any Tau–related information you uncover, no matter how small or seemingly inconsequential. There is more to this than meets the eye, Brothers, and together we will get to the bottom of it.”
 
 An intense, laconic, sallow–faced Battle Brother with pale, colourless eyes prone to brooding silences and piercing glares, Watch Captain de Dominova hails from the Crimson Fists Chapter of the Adeptus Astartes. Currently serving his fifth vigil with the Jericho Reach Deathwatch, the Watch Captain is a highly respected Apothecary whose prowess in the operating theatre has reached near mythic proportions among the Kill–teams with which he has served. Indeed, many a Battle-Brother currently serving a vigil in the Jericho Reach owe their limbs, if not their very lives, to his quick thinking and sure hands. Along with his prodigious medical skills, and the usual finely honed warrior abilities possessed by every Battle-Brother, Watch Captain de Dominova is also a noted xenobiologist who is known to work closely with the Ordo Xenos and the Magos Biologis in various capacities. These virtues, along with a more than passing familiarity with military intelligence and the comings and goings of the Ordo Xenos, make the Watch Captain well suited to guide the Kill–team through their upcoming trials. Indeed, it was at his behest that the Kill–team was seconded to him, a request that caused much discussion and chafed a few egos among the leadership of Watch Fortress Erioch. The very soul of discretion, Watch Captain de Dominova is a hard Battle Brother to know. He is a closed book to all but his most trusted friends, and even those who can claim this distinction declare that they know precious little about him. As the Kill–team works closely with this new Watch Captain throughout the events of the upcoming mission, he slowly opens up to them, revealing a pious and passionate Battle-Brother, conversant in numerous learned subjects, fluent in a dozen languages, and possessed of a very, very dry wit.
-
-18
 
 <!-- page 20 -->
 
@@ -457,8 +425,6 @@ When the lander door opens, Lord Commander Ebongrave himself awaits them in full
 
 In the interest of secrecy, the only contact the Killteam has with the crew of the Iron Gaze is Captain Essiter, but he can give them a glimpse of the effects of serving in the Canis Salient, as well as the ship and crew’s history. •The vast majority of the crew have no exposure to the Tau outside of naval combat. They unwaveringly believe the propaganda that the Tau are frail and cowardly, with brittle armour and inferior weapons on the ground. •Several important crew members transferred with Essiter from the Belial. Most of their experience lies in the Acheros Salient fighting the forces of Chaos. They are hardened veterans, carrying physical and mental scars from combat with daemon vessels and boarding parties of Chaos Space Marines. •There is a marked difference between the men from the Belial and the crew from the Canis Salient. Essiter and his comrades are far more free with their speech and unafraid to criticise Lord Commander Ebongrave.
 
-19
-
 <!-- page 21 -->
 
 +++Subject: Attacks on Spite Officers+++ Restricted to Clearance Level: Ebon Maxima +++Viewing by unauthorised parties is grounds for execution+++ Date: 4629817.M41
@@ -477,8 +443,6 @@ Below are the details surrounding the deaths and attempted assassinations of per
 
 4613817.M41: Lord Commander Ebongrave delivers public rallying speech to a local assembly of troops. Shots fired at the Lord Commander from elevated sniping position. The Lord Commander suffers a minor injury but recovers. Weapon appears to be long las sniping rifle.
 
-20
-
 <!-- page 22 -->
 
 #### A COMPLEX WEB OF EVENTS
@@ -490,8 +454,6 @@ Ebongrave approaches and gives a deep nod. “You honour us with your presence,�
 With this, he turns and leads them into the Achilian Bastion and to the adamantine lift that accesses his bunker. They have ample opportunity to see all the redundant doors and automated sentries before they finally reach his sparse office. Ebongrave treats the Kill-team with great honour and perfect decorum. If Othram learned anything about the Battle-Brothers during the journey that Ebongrave could use to further honour them, he does so. For example: portraits of heroes of their home world or Chapter may adorn the study, or Ebongrave may work in flattering references to past battles in conversation. Keep in mind that the Deathwatch is a secretive organisation in the extreme. Ebongrave only knows what Othram was able to get from the Battle-Brothers during
 
 their travels. Ebongrave answers any questions they have and provides his own additional thoughts on the matter at hand. •The Four Pillars Camp could easily be housing conspirators and enemy agents. Its denizens resist the Black Zone’s authority and the deserters are breeding stock for rebellion and discontent. •Ebongrave makes sure the Kill-team has access to any location on the planet. Land and air transport are both at their disposal. •He has instructed Lord General Vann and First Sergeant Veight to assist the Battle-Brothers with any requests they may have. Vann can deal with special dispensations, requisitions, and any other orders requiring Ebongrave’s authority. Veight is a reliable liaison should they need anything from the general troops. Both soldiers are also at their disposal to provide whatever information on the incidents or the planet the Battle-Brothers may require. •Ebongrave certainly believes a conspiracy is behind the assassination attempts, but he suspects no special motive beyond destabilising Canis Salient leadership. He is also quite adamant that no one is beyond suspicion. •The Eyes of Wrath are a sensitive subject, and the paranoid Ebongrave is reluctant to mention them, even to the Killteam. However, any Battle-Brother who succeeds on a Difficult (–10) Lore: Common (War) Test has at least heard rumours of Ebongrave’s monitoring network. If they explicitly inquire about the Eyes of Wrath, he authorises Colonel Ligne to assist them—so long as they remain in Ebongrave’s good graces.
-
-21
 
 <!-- page 23 -->
 
@@ -509,8 +471,6 @@ A deserter named Surin approaches one of the Battle-Brothers. Recognising the he
 
 While most of the deserters have been keeping their distance, one young man huddled by a fire stands when he sees you. His eyes are wide in his gaunt face as he approaches.
 
-22
-
 Unless the Battle-Brother aggressively dismisses him, Surin says “(the Battle-Brother’s Chapter) have come to save us. Praise the Emperor.” He launches into an explanation of the deserters’ plight, insisting that he and his are loyal Guardsmen who are acting in the best interest of the Crusade. While Surin answers any of the Battle-Brothers who speak to him, he is doggedly fixated on the Battle-Brother he approached. Surin witnessed the Battle-Brother’s Chapter in action during his time fighting in the Imperial Guard and is in awe of their courage and honour. Surin is convinced that the appearance of a Space Marine bearing that Chapter’s symbol is a sign from the God-Emperor. If the Kill-team doesn’t seem interested in aiding the seditionists, Surin takes it to mean their faith is being tested. He follows the Battle-Brother through the camp, continuing to ask for aid. If the Battle-Brother wants to make Surin desist without promising their aid, it requires a successful Simple (+40) Interaction Test.
 
 #### MEETING STRAINE
@@ -527,8 +487,6 @@ Straine assumes the Battle-Brothers can see the justness of his cause, but does 
 
 The Battle-Brothers may decide to visit the locations where the Officers were killed. Colonel Iedelus died in his quarters in the Achilus Bastion—a modest cell-like room. Like most of the Crusade’s forces, Iedelus spent little time away from the front and has few possessions in quarters behind the lines. However, framed letters of commendation, picts of the Colonel with minor dignitaries, medals, and similar accolades cover the room’s walls. Any character that takes the time to examine these items and passes an Easy (+30) Scrutiny Test notices something interesting in a pict outside the Achilian Bastion. The image shows the Bastion’s sanctification ceremony. It centres on Lord Militant Achilus and the priests performing the blessing. However, amidst the crowd, a small group including young versions of Vann, Ligne, Iedelus, and Coltenn (and Blount if they recognise him) all stand together. The blood has been cleaned from Iedelus’s quarters, but the lock on his door remains broken. It appears a bladed instrument was used to crudely remove it. The door is the only way into the room, meaning the killer had to enter the Bastion and pass through several hallways. This is not nearly as impressive a feat as it might have been before earthquakes created many huge cracks in the Bastion’s outer layer that have yet to be repaired. Iedelus’s quarters were not deep inside, but the killer would still have needed to know their location.
 
-23
-
 <!-- page 25 -->
 
 General Coltenn’s body was found just north of the Black Zone while the Chimera and its slaughtered crew were found on a section of the landing zone. The Killteam’s guides can only estimate the tank’s location as it has now been cleared from the busy area. However, the coordinates of the site where Coltenn was found are on record. An Ordinary (+10) Tracking Test (with a +10 bonus for Enhanced Senses and/or use of an auspex) can detect that a group of several individuals passed this way. Furthermore, a successful test allows these tracks to be followed back to the Kroot den. If a character examining the tracks also succeeds on an Ordinary (+10) Lore: Forbidden (Xenos) Test, they recognise the footprints as those of the Kroot.
@@ -544,8 +502,6 @@ If the fight appears to be going against Khart, he tries to retreat rather than 
 #### FURTHER ENCOUNTERS WITH EBONGRAVE
 
 Ebongrave’s reputation for being unstable and unpredictable is not undeserved. However, the Kill-team remains an exception—receiving only his deepest respect and full co-operation—as long as he does not begin to suspect they have turned against him. He tolerates a certain number of polite questions about his methods, his policies, and his actions and unflinchingly responds with his thoughts on any matter: •The deserter camp is an unauthorised assembly, making its occupants criminals. “Such a lawless pit is a breeding ground for disloyalty and rebellion. The Emperor would smile to see such an eyesore die out.”
-
-24
 
 #### THE KROOT DEN
 
@@ -589,8 +545,6 @@ Prefect Adon Lynx is a well-fed, swarthy man displaying several gem-studded atra
 
 Unless the Kill-team displays extreme allegiance to Ebongrave, Lynx is brazenly critical of the Lord Commander. He calls it no surprise that someone wants Ebongrave and his supporters dead, and uses phrases such as “the old tyrant,” and “a paranoid ratling hiding in his hole.” However, he is quick to
 
-25
-
 <!-- page 27 -->
 
 show that his hostility doesn’t extend to the Battle-Brothers. He insists that their arrival is welcome and takes the first opportunity to tell them all about his woes with Ebongrave’s obsessive hunt for the Silent Pilgrim. Lynx tries to paint himself as the victim of paranoia; any wrong-doing is purely in the mind of that “self-important parasite.” He attests that order reigns in Javar Prime and appears genuinely surprised if they bring any real evidence of a conspiracy or xenos within his walls. The GM should portray Lynx as exceptionally eager to dismiss everything as Ebongrave’s imagination and see them leave Javar Prime. If any of the characters pick up on this, they can make an Ordinary (+10) Scrutiny Test to confirm that Lynx is hiding something. The Prefect feels desperate and trapped. If the Kill-team leans on him (either through roleplaying or Ordinary (+10) Interaction Tests), he is quick to throw himself on their mercy and better judgement. If cornered, he reveals:
@@ -600,8 +554,6 @@ show that his hostility doesn’t extend to the Battle-Brothers. He insists that
 Lynx has only heard rumours of the unauthorised activity, and doesn’t know where it is located. He offers to have his men begin combing the underground to find it, but warns that the underside is vast and unfocused searches will take time. He also gives them directions to the Detour:
 
 “There is a place on the underside where petty criminals and harmless black merchants gather. If anyone is trading in stolen equipment, someone there is likely to know about it. My men have tried to loosen their tongues, but with no success. I imagine Space Marines will get a very different reaction.”
-
-26
 
 ## THE UNDER WORLD
 
@@ -655,13 +607,9 @@ Before the Battle-Brothers have a chance to proceed more than a few steps (or ge
 
 At this point, the Battle-Brothers can proceed through the offices to the control centre to find Wirth and try to mitigate the navigation issue, or they can go outside and put down the rampaging servitors—the servitor profile can be found on page 120. Assuming at least some of the Battle-Brothers head further inside, they are relatively unobstructed until they reach the base of the control centre. Here, they find a room 30 metres by 30 metres lined with monochrome phosphor screens. Some of the screens scroll through lines of garbled text, while others show tracking grids cluttered with a dangerous number of blips. Also in the room are 6 more of the hostile servitors, quite obviously blocking an access hatch that leads to the maintenance levels below the spaceport. A small staircase leads to the upper levels of the tower, where the navigation systems reside.
 
-27
-
 <!-- page 29 -->
 
 Once the Battle-Brothers dispatch the servitors, they can pursue Wirth through the hatch or climb up to examine the navigation controls. The sabotage was crude. Wires have been haphazardly switched from one socket to another and the vox frequency dials spun randomly. An Ordinary (+10) Tech-Use Test can set the systems right. Another option is to simply destroy the system. While this effectively shuts the spaceport down, it at least turns the faulty navigation beacons off so that there are no further crashes. Below, Wirth has not gone far, and his motorised tram is still within sight, trying to escape into the lower levels of Javar Prime. The vehicle is civilian-grade and un-armoured. A successful Called Shot to one of the wheels is all it takes to disable it; this causes Wirth to leap out and try to escape on foot. The Kill-team can easily catch up to the old man, who gasps and wheezes with the vain effort of trying to outrun them. Terror only makes his scathing temperament worse, and no amount of Intimidation or threats seems capable of getting him to lower his voice. He rails for the Kill-team to “look what you done to my trolley!” He is obsessed with everything he has just lost, and any lucid responses he gives are jumbled among complaints like: “It’s all ruined now.” “Oh, there’ll be no more sweet Carmyn wine now!” and “These bones are too old for stone floors.” However, he is capable of giving some useful information. He is all too happy to lay the blame elsewhere. “This is all Stoan’s fault! Her and Aktemeon and them no-goods. Ohhh, I should never have let ’em bring their big boxes through.” He has no idea what the crates contained or what they were to be used for, but does know where Stoan and Aktemeon can be found: “Below, down in the filthy Coldmann’s. That’s no place for the likes of me.”
-
-28
 
 Wirth eventually screams and moans himself into an exhausted, unresponsive heap. Any Battle-Brother who is Trained in the Tech-Use Skill can easily see how unlikely it is that the half-senile dock master had the ability to re-program the servitors himself.
 
@@ -701,8 +649,6 @@ At some point (most likely after they have discerned the location of the Javar W
 
 Heightened Senses: Sight) to notice the tripwires and ignition caps. (If they spend a long time in the area, the GM may require more than one Test as they pass more of the mines.) If the Kill-team triggers one of the caps, the chemical suspension in the pipes flares up, turning the Red Line into an inferno. When the caps first detonate, the Battle-Brothers each take 1d10+4 Explosion Damage. As this damage is the result of a blast in an enclosed space, if any of the Battle-Brothers are not wearing their Power Armour fully sealed, it offers no protection whatsoever against the blast. A Battle-Brother may make a Hard (–20) Awareness Test to notice the cap being triggered in time to seal a single portion of his armour (i.e. put on his helmet if he had it off at the time). At this point each Battle-Brother must make an Extended Difficult (–10) Toughness Test to outrun the racing flame. If a single Battle-Brother accumulates six successes within 3 Rounds he manages to escape the fire. Once the GM determines which Battle-Brothers outran the fire and who was caught in it, the pipelines explode in an enormous fireball. Characters caught in the fire take an additional 3d10 E Damage—again not reduced by Armour if the Battle-Brother’s armour was not fully sealed—from the explosion and falling debris. The team’s leader should also make a Challenging (+0) Cohesion Test. If he succeeds, the Kill-team stayed organised and together as they escaped. If he fails, they became separated: each of the Battle-Brothers is alone in the burning wreckage and everyone goes to Solo Mode. It will take the Kill-team some time to get their bearings if they get separated. Setting off the fire traps also alerts the Tau that someone is getting close to their operation.
 
-29
-
 <!-- page 31 -->
 
 #### EBONGRAVE’S REAL ENEMIES
@@ -712,8 +658,6 @@ Ironically, the assassination attempt that prompted Ebongrave’s investigation 
 #### THE DOUBLE-EDGED SWORD
 
 The following encounter assumes the Kill-team still has Ebongrave’s support when they go to the Sepulchre. If for some reason that is no longer the case, the isolation which guards the facility also makes it vulnerable. Sepulchre Sigma has limited contact with the rest of Spite, and word of any possible incidents with the Deathwatch has not reached them yet. As long as the Battle-Brothers can roleplay a convincing reason for entry, the interrogation officers still co-operate.
-
-30
 
 ## SEPULCHRE SIGMA
 
@@ -739,8 +683,6 @@ The Vann family (of which Reila is only one member) has an illustrious history o
 
 Captain Essiter could be a valuable ally to the Tau and Vengeance Sept. If he is found out and taken to Sepulchre Sigma, Tovir Aktemeon decides it is time to play their trump card and make use of the secret entrance through the tomb of Hazar Vann. Alternatively, if the GM wants to use this encounter and Essiter has not been turned in, the Vengeance Sept may have just decided that their star is in ascendance with the arrival of actual Tau and now is the time to press their advantage. The Vengeance Sept attempts their raid just as the Battle- Brothers are preparing to depart the Sepulchre. A warbling klaxon resounds through the valley, signalling that something is amiss. Sepulchre guards and rank-less officers rush from one mausoleum to the other. If the Kill-team stops someone to ask what has happened, they explain that something has breached the valley and triggered its internal alarms. The GM should represent the Vengeance Sept—or at least the members not stopped by the Sepulchre’s guard—as 5 teams of 3 Sympathisers each, with Tovir Aktemeon randomly leading one team. Make a separate Opposed Challenging (+0) Awareness vs. Silent Move Tests for each team to determine whether or not the Battle-Brothers spot it (assuming they decide to help look). If any of the Battle-Brothers choose to wait specifically near the cells of Essiter or Blaise Maddred, they automatically discover one of the teams. If the Kill-team learned about the secret entrance to Sepulchre Sigma, they automatically find all 15 Sympathisers at once. If the Battle-Brothers (or even one Battle-Brother) locate a team, it should be a short fight. If the characters take any prisoners, the GM may need to consider what the Sympathisers know about their operation. Each team that is not stopped rescues 1d5 prisoners from the Sepulchre, with Captain Essiter being their top priority and Blaise Maddred their second. The Sepulchre may also be breached “off screen” with the Battle-Brothers hearing about it later. In this case, the rescue fails if the Battle-Brothers learned about the secret entrance and reported it to Spite’s authorities so that it could be addressed; the rescue succeeds if they did not.
 
-31
-
 <!-- page 33 -->
 
 ## The Uprising at Four Pillars
@@ -754,8 +696,6 @@ The situation at Four Pillars is a promethium tank just waiting for a spark. The
 The Black Zone roils like a violent sea. The waves of rebel soldiers avoid the intact ramparts and pour over and through the most damaged sections. Uniformed Imperial Guardsmen rain las bolts and bullets down on the mob, but it is not enough to stop their numbers. Within the interior, the fighting is more even. Ebongrave’s men have better weapons and armour, but the deserters stay in the tight mazes of rubble, which keeps the fighting close. They strip the equipment from downed soldiers—making it harder to distinguish friend and foe with every passing minute. The Commissars bellow in vain for their men to shoot anyone who looks like a traitor.
 
 If the Battle-Brothers do not involve themselves, the conflict is short but costly. As most would have predicted, the deserters are slaughtered to a man. However, Ebongrave was unprepared for how disciplined and effective Straine’s men were. Large numbers of loyal Imperial Guardsmen also lie dead. Morale and numbers are devastated, and Ebongrave immediately turns unstable, secluding himself beneath the Bastion and displaying reluctance to take audiences even with the Battle-Brothers. If the Battle-Brothers do not intervene, Lord Militant Tetrarchus will have lost not only an already suspect Lord Commander, but also a devoted and zealous Colonel, to make no mention of the casualties on both sides.
-
-32
 
 ## TURNING THE TIDE
 
@@ -811,8 +751,6 @@ The Imperial Guard identify Septimus Straine on a rise among the battle. They di
 
 Deserter Guardsmen break through a large section of wall and flood the confined maze inside the Black Zone, trying to push towards the Achilian Bastion at the centre. At the point this happens, the Battle-Brothers have a limited amount of time to affect the situation before so many of the deserters have donned the armour of Imperial Guardsmen that the Battle-Brothers can’t determine sides. Represent the deserters with 3 Magnitude 20 Hordes, and the Imperial Guard as one Magnitude 60 Horde. The presence of a Commissar gives the Imperial Guard Horde the Disciplined and Rally Traits. (Rally
 
-33
-
 <!-- page 35 -->
 
 allows them to ignore the first break test.) The Battle-Brothers have 5 Rounds to Break all the forces on one side or the other and win the Turning Point for their allies. If they do not succeed within 5 Rounds, the Turning Point counts as lost.
@@ -832,8 +770,6 @@ The Vengeance Sept is aware that the Battle-Brothers are involved in the fightin
 If the Battle-Brothers intervene in the uprising, their actions can affect far more than just the number of lives lost. This section presents some of the most likely chains of cause-andeffect. Brilliant ideas and extremely persuasive roleplaying can always change the results if the GM thinks it is appropriate. •Tally how many Turning Points the Kill-team won and compare it to Table 1–2: Kill-team’s Effect on the Uprising on page 33. •If the Battle-Brothers do not take up arms against Ebongrave, but show obvious ideological opposition such as trying to argue with him or—more importantly—trying to win the generals to their side, Reila Vann sees her opportunity. She offers to throw her support behind them if they agree that Ebongrave is unfit to lead. This counts as winning one additional Turning Point won in support of Straine’s Men on Table 1–2: Kill-team’s Effect on the Uprising on page 33 or provides +30 bonus to Tests to get the troops to stand down. •If the Battle-Brothers fought on the side of the mutineers, Vann remains in her military mindset and supports Ebongrave to the bitter end. It is up to the GM whether she even survives the battle. Othram, however, cannot bring himself to oppose the Adeptus Astartes and abstains from the conflict. If the Battle- Brothers lead the refugees to victory, the surviving guardsmen (and the now-influential Septimus Straine) favour Othram as the Black Zone’s new leader. •Should the Battle-Brothers openly oppose Ebongrave and fail, the Lord Commander declares that the Battle-Brothers are enemies of the Imperium of Man and traitors to the Crusade. The Ebon Cosh actively hunts them across Spite. However, Ebongrave’s bloody victory hardly changes any opinions of him and there are many NPCs who would still harbour and aid the Battle-Brothers with the right convincing.
 
 Unless the Kill-team specifically targets him, it is unlikely that Ebongrave dies even if he is overthrown. So what becomes of the deposed Lord Commander Ebongrave? Even out of favour, the Lord Commander has a great deal of political and military power on his own world. It is very possible for Ebongrave to cause a great deal of trouble for the victors if he is defeated but not controlled or eliminated in some way. For this reason, the Battle-Brothers may decide to take him out of his secured bunker. Such an encounter would entail bypassing many traps and security systems that lead to his underground safe house. If they can reach him, Ebongrave should not prove a challenging opponent for a Space Marine. However, whether or not the Lord Commander survives the events of the uprising is a decision fraught with consequences and unforeseen repercussions throughout the Jericho Reach. The GM and the players alike should seriously consider the outcome of removing Ebongrave or allowing him to survive as a defeated tyrant. While either Othram or Vann makes a capable candidate to replace Ebongrave in the military hierarchy, the progress of the Crusade was largely dependent on Ebongrave’s decisions and actions on Spite. Ebongrave’s death could spark a great deal of infighting amongst his possible successors or could shake the Crusade to its very foundations. On the other hand, as a deposed Lord Commander, Ebongrave could become a powerful enemy of the Deathwatch or the Crusade as a whole. He is a man of great power and influence amongst the people of the Jericho Reach, and it would not take long for him to regain a state of modest, yet dangerous, military might. Indeed, Ebongrave’s paranoia might gain the better of him and he might instigate action against the forces he is so apt to see as corrupt and traitorous. Using mercenaries and troops loyal to him personally, he might conduct purging raids on Imperial outposts throughout the Canis Salient. Players ought to consider their actions carefully regarding the fate of Lord Commander Ebongrave, and GMs should not fail to bring the consequences of their decision home to their players.
-
-34
 
 <!-- page 36 -->
 
@@ -873,8 +809,6 @@ The Ghanathaar Ruins
 
 Kroot use the broken ground for cover; spotting any of them requires winning an Opposed Challenging (+0) Awareness vs. Concealment Test, even when the Kroot are firing due to their silent weapons. The Kroot generally take the Aim action to benefit from the Accurate Quality of their weapons. When describing the scene, the GM may wish to give the impression more than eight Kroot are present. The Imperial Guard are not ineffectual and are probably dealing with some of the assassins on their own despite the difficult circumstances. The eight listed for the encounter are the ones the soldiers cannot locate. These are the key enemies that will complete their mission if the Battle-Brothers do not stop them. From the time the Battle-Brothers arrive on the scene, they have 4 Rounds to make it to the officer. Once the six snipers notice them, they concentrate all fire on the Battle-Brothers, trying to keep them from proceeding towards the officer. If any Battle- Brother reaches the officer’s location by the end of the fourth Round, they can engage with the Kroot in normal Round-based combat. Otherwise, assume the Kroot successfully incapacitate the officer and carry him or her off. If the Battle-Brothers arrive too late, the GM may allow them to pursue if they have a good plan for how to track and keep up with the Kroot. If the Battle-Brothers inspect the Kroot bodies, a Routine (+20) Scrutiny Test observes that the if weapons appear to carry Imperial manufacture marks. A successful Ordinary (+0) Evaluate Test—which may also be performed by an NPC if they ask one to research the weapons further— identifies the marks as coming from the production lines of Spite’s own Javar Prime facilities.
 
-35
-
 <!-- page 37 -->
 
 ## Jorge, faithful evered and Most r
@@ -886,8 +820,6 @@ you I send for or Jorge. , Confess rotect you mperor p God-E May the ths in the 
 ## friend, r you, my watch ove mperor God-E May the
 
 ## n Reila Van Colonel
-
-36
 
 <!-- page 38 -->
 
@@ -937,8 +869,6 @@ The Battle-Brothers have several ways of learning about Operation Aegis. If they
 
 Coldmann’s Conduit is an endless series of snaking twists and identical crossways. If the Battle-Brothers enter it looking for the Vengeance Sept, they come upon the first of the rebels quite suddenly in a 4-way intersection. The pipes on all sides are roughly two metres wide. The bulk of the Vengeance Sept’s small forces try to hold the Kill-team at this intersection—giving time for their leaders, who are down the pipe opposite the Killteam’s approach, to escape. They form a Horde of Magnitude 20 with the Fearless Talent, meaning they do not Break. Unless it takes the Battle-Brothers an inordinately long time to break through the Horde, they reach the location of the senior members just in time to see them flee in random directions through the snaking tunnels of Coldmann’s Conduit. (Conveniently, there is one senior Vengeance Sept member for every Battle-Brother.) If the Battle-Brothers give chase, use the following rules for pursuit: the underground pipe network is confusing and neither the Battle- Brother nor his quarry has any idea where the next turn will lead. When the encounter begins, each Sympathiser starts out with 1d5 Degrees of Success towards escaping. After determining how much of a head start each Sympathiser has, roll once on Table 1–4: Through the Underground to determine the first place they emerge. Each type of location has different opportunities for the Battle-Brother to catch up. Make the Test(s) indicated on
 
-37
-
 <!-- page 39 -->
 
 the table and re-calculate relative Degrees of Success between the Sympathiser and the Battle-Brother. If at any point the Sympathiser accumulates 6 more Degrees of Success thank the Battle-Brothers, he gets away. Otherwise, the Battle-Brother catches up to his target when he accumulates 2 more Degrees of Success than the Sympathiser. If neither reaches the required total for victory in a Round, then the Sympathiser bolts back into the maze of pipes. Roll again on Table 1–4: Through the Underground and continue the chase. When the refugee’s lead drops to 0, the Battle- Brother is close enough to make a Ranged Attack (one attempt per roll on the Table) if he chooses to do so.
@@ -966,8 +896,6 @@ If the attack on Ebongrave specifically is referenced:
 “Much as we’d love to claim it, you’d need someone on the inside to pull that off. Someone close to the Bastion. He keeps his movements too secret, and he wasn’t on the list.”
 
 The Vengeance Sept has the list of targets: Reila Vann, Gregorius Blount, Mattheos Ligne, Marx Coltenn, and Barthamel Iedelus.
-
-38
 
 ## THE OPENED SEAL
 
@@ -1025,8 +953,6 @@ The repeated booming is louder here—unless the Killteam is late arriving, in w
 
 The alien ruins lie on the northwest side of the forbidden caverns. The gaping entrance to the ancient site is thousands of meters below the surface. The Battle-Brothers will have to scale down the underside to reach it. Javar Prime is replete with industrial harnesses and cabling that can hold even a Space Marine, and the Kill-team can easily acquire such equipment. Therefore, no Tests are required to make this climb unless the Battle-Brothers do it without climbing gear. The Tau have sentries at the ruin entrance. When the Battle- Brothers get close (5d10 metres above the opening), a group of Stealth suit-equipped Tau (roughly equal in size to the Killteam) switch their stealth field generators to active and attack. The GM can allow the characters an Opposed Difficult (–10) Awareness vs. Concealment Test to spot the hiding battlesuits. If the entire team fails, they count as Surprised. The profile for Tau Stealth suits can be found on page 366 of the DEATHWATCH Core Rulebook. However, the Battle-Brother’s vertical descent through the wide cavern complicates the fight. The Tau utilise their Stealth suits’ Flier Trait to maximum advantage and try to stay out of melee range. Assuming the Battle-Brothers have climbing equipment, use Table 1–5: Movement Options While Suspended in place of the normal Movement rules. If the Battle-Brothers are climbing unassisted, then see the rules for Climbing on page 206 of the DEATHWATCH Core Rulebook. Jump Packs function normally. It is recommended that the group track each character’s relative height to the ruin entrance each Round using a piece of paper (or counters if the group plays with maps and miniatures). The GM may also wish to copy Table 1–5: Movement Options While Suspended and provide it as a reference handout during the fight. Once the Kill-team gets past the sentries, the ruins lie before them. Read aloud or paraphrase the following:
 
-39
-
 <!-- page 41 -->
 
 Table 1- 6: Tau Progress at the Seal
@@ -1050,8 +976,6 @@ How far the Tau have progressed in opening the seal depends on whether or not th
 A large disc is set back at the end of the tunnel, with a retracted set of locks around its circumference; you can only assume the locks that once covered the strange disc were the Javar Ward. The closest enemies to you are a pair of Great Knarlocs, whose riders have pulled them back from the seal. Beyond them, ranks of Fire Warriors stand facing the disc, watching a single warrior as he touches something to the circle. The disc is the colour of the ruins, but smoother, and it bears interlocking, alien runes. As you watch, the runes emit a soft glow and begin to float across the disc like leaves on the surface of a dark pond. The glassy surface grows more transparent, thinning like melting ice.
 
 Unless the Battle-Brothers hide and wait for this process to complete—in which case, see the details of the open Javar Gate on page 41—their arrival triggers a massive combat. The remaining
-
-40
 
 Java r Ward opened; in th e proc ess of opening Jav ar Gate.
 
@@ -1089,8 +1013,6 @@ Shas’Vre Ren, we have previously questioned whether the low probability of rew
 
 If the Battle-Brothers reach the Javar Ward before it opens, then they see the Tau around the closed device: a complex circle of bolts, tumblers, and gears. In the centre of the ring, the inactive warp junction can be seen, fixed firmly closed by the seal. Once they deal with the Tau, the Battle-Brothers are faced with an important decision: do they open the Seal and the Javar Gate to find out what is inside? Or do they leave the mystery sealed beneath the city? Should they decide to open the junction, this produces all the same consequences as if the Tau had successfully opened it: the warp backwash and the appearance of a Ghanathaar.
 
-41
-
 <!-- page 43 -->
 
 ## REWARDS
@@ -1104,8 +1026,6 @@ The Battle-Brothers have little time to waste if they’re going to stop the xen
 #### NEXT STOP: ELEUSIS
 
 The information contained in the Tau data feed is vital to the progression of events into Chapter II of RISING TEMPEST. What if your players all fail their Perception Tests or do something completely unexpected that bypasses the message? What if they ignore it or destroy it? What if the GM just wants a different way to get them to the next chapter of the adventure? Here are some ideas: •On Erioch, Librarians and Keepers research the Javar Gate and the revelations of the Omega Vault. They find evidence that another one of these “Javar Wards” exists somewhere on Eleusis. •Shas’Vre Ren deploys Pathfinders to scout Eleusis. When reports reach the Deathwatch of Tau so far afield from the Canis Salient, the Kill-team goes to follow up. •One of the Vengeance Sept or Fire Warrior survivors has enough information to set up the next chapter.
-
-42
 
 #### STIRRINGS IN THE OMEGA VAULT
 
@@ -1128,8 +1048,6 @@ leusis is the closest planet to a Shrine world that the Ecclesiarchy can claim i
 #### THE FAITH OF THE ASTARTES
 
 The second chapter of Assault on Javar Nil heavily involves the Imperial Creed. Understanding the way NPCs react in many events requires a firm knowledge of how the Space Marines fit (or more to the point do not fit) into the Ecclesiarchy’s teachings. Page 75 of the DEATHWATCH Core Rulebook explains this ideological schism. GMs with players who are less entrenched in the setting are encouraged to educate their group about this background information prior to launching the second half of the adventure.
-
-44
 
 ashy sky. Among the ruins, bands of outlaws and heretics lurk, forlorn survivors of the purging fires of the Crusade. Now that the shrines are being rebuilt, and the islands have been largely retaken, these scattered bands are a matter of great contention between the rival factions now vying for control of Eleusis. If Eleusis offers the Battle-Brothers one boon that Spite did not, it is that the doctrine of Greater Good has not spread this far. The Tau will not find any allies to help them operate covertly. However, Eleusis has more than enough subversive forces of its own moving in the shadows.
 
@@ -1161,8 +1079,6 @@ spiritual leaders of the Jericho Reach. Cardinal Llorus and a hand-picked group 
 
 Archivist Vallatus is the most senior adept in the Vermilion Synod’s employ. It is his duty to advise Cardinal Llorus and compile what will one day be the history of Eleusis after the purge. His sharp intellect and compelling quill have won many debates of reconstruction for the Synod and the Archivist is considered invaluable by Cardinal Llorus. He is also, unfortunately, under the influence of the Ghanathaar. Their call beckons Vallatus to them like a moth to a flame. However, the Battle Sisters’ zealous defences force him to take a less direct approach. The cunning and resourceful archivist devotes his energies to inflaming the rivalry between the Adepta Sororitas and the Vermilion Synod, hoping that one day the situation will grow violent and provide him an opportunity to slip into the Forbidden Minaret.
 
-45
-
 <!-- page 47 -->
 
 It was Vallatus who, at the bidding of his masters, sent confirmation of Javar Nil’s location. However, he has no idea that the message went to Tau operatives, or even that the alien empire has anything to do with the residents of the Minaret. He does his best to appear as a helpful ally to the Battle-Brothers, all the while misdirecting them and throwing deadly obstacles in their path. Sister Piety has already begun to suspect that Vallatus is compromised.
@@ -1170,8 +1086,6 @@ It was Vallatus who, at the bidding of his masters, sent confirmation of Javar N
 #### THE ORDER OF OUR MARTYRED LADY
 
 An overview of the power groups in Vermilion’s Grace would not be complete without the Order of Our Martyred Lady. Although the commandery of Battle Sisters resides on Mount Sifr—several kilometres Northeast of the city—they exert a great influence upon Vermilion’s Grace. No Adepta Sororitas order sent so many Sisters in the initial sortie through the warp gate as The Order of Our Martyred Lady. Within the first year of the Crusade, The Order of Our Martyred Lady commandery under Palatine Ariel declared a divine calling to reach Eleusis, which was still shrouded in warp storms at the time. When they sent no further transmissions after disappearing into the turbulent storms, they were assumed lost. It was therefore a great surprise when Crusade forces took Eleusis almost three decades later, to find the Battle-Sisters holding an abbey upon an isolated mountain on the corrupt world. The Sisters’ military strength, as well as their knowledge of the planet, was instrumental in re-taking it from its profane masters. For this reason, many see the Order of Our Martyred Lady as the true guardians of Eleusis. The image of their mountain abbey as a beacon of light in the darkness resonates powerfully with the people. Naturally, this makes their seclusion and hard-line orthodoxy a difficult hurtle for the message of the Vermilion Synod. In particular, the Order of Our Martyred Lady is fiercely opposed to Cardinal Llorus’ visions of a populace reclaimed from Chaos. To the mind of Palatine Ariel, the warbands of survivors are a horde of ravening heretics, deserving only of slaughter and purifying flame.
-
-46
 
 #### PALATINE ARIEL
 
@@ -1205,8 +1119,6 @@ Practicality demanded that the first and most important edifice constructed in V
 
 Most of Eleusis is built on materials salvaged from the previous regime, but this fact is particularly obvious at Valour’s Testament. This church is the primary temple of the Adherents Angelus. Not wishing to taint the sanctity of his blessing with foreign stone, the Adherents meticulously sought out only the original pieces of the church within the rubble. Furthermore, they refused to alter these holy relics in any way, save to fuse them back together. The result is glass windows with thousands of spider web fractures, and pitted walls that leave the church open to the elements in many places. This does not seem to bother the pragmatic Adherents, who have covered the worst of the gaps with large tapestries depicting the heroes of the Achilus Crusade (that are in some cases less than completely accurate). Although their church makes them look like paupers, the Adherents are known to pay exorbitantly for rubble that brings Valour’s Testament closer to restoration. There have also been a number of incidents where would-be charlatans barely escaped with their lives for trying to pass off material of false provenance.
 
-47
-
 <!-- page 49 -->
 
 #### THE NAMELESS CATHEDRAL
@@ -1216,8 +1128,6 @@ The Vermilion Synod intended for this cathedral to be a glittering second sun in
 #### THE DUSK
 
 Despite their many dangers, the crypts underneath Vermilion’s Grace present a huge temptation. Their chambers hold troves of knowledge and reliquaries of valuable artefacts. Fear keeps most, but not all, men above ground. Of those who do dare to wander amongst the unknown horrors of the crypts, some have become prey to the recently arrived Tyranids, and some unfortunates stumble upon an even worse fate among the cold stones—the nameless daemon who now inhabits the Confessional Vault. These seekers, drawn ever-deeper into
-
-48
 
 the remains of old Eleusis, found that the ruins became an ever-changing realm of wonder; a realm now called the Dusk by the few explorers who have survived to see the light of day, though driven mad by their experience. The Dusk can no longer be navigated by memory or maps, as the nameless daemon who resides deep within the Confessional Vault now twists the gloom-filled corridors and shifts the forgotten vaults with little more than a whim. The insane mutterings of those unfortunate souls who survived their explorations of the crypts refer to the nameless daemon beneath Vermillion’s Grace as the Patron of the Dusk.
 
@@ -1247,8 +1157,6 @@ It is not surprising that the strong granite cobblestones of this courtyard surv
 
 The Northeast section of Vermilion’s Grace is perhaps the most visible bone of contention between the various religious powers of Eleusis. By design, Saint Ariette’s spaceport statue overlooks this controversial prize. Historical records agree that the last remnants of the Imperial faith sheltered here long after the rest of Eleusis had given themselves over to debasement and corruption. There is also little argument that the famous ballad, “Last Stand Against the Night,” refers to the conflict here. However, it is there that the agreement ends. Already this district draws more pilgrims than the other sites in Vermilion’s Grace combined. The local powers know that in time, this area will represent Eleusis in the collective eye of the worlds beyond. The picts and paintings of the shrine city will feature this ward, and it will be the image visitors hold in their mind when they leave. For this reason, the district’s original architecture is hotly debated, and dozens of recent texts each detail a different “complete history” of the area. The more militarily-minded among the faithful maintain that the ward was largely home to soldiers. They insist that war memorials and shrines to heroes of the Crusade dominated what they believe should be the “Veteran’s District.” The Vermilion Synod contends that Saint Ariette performed many of her miracles here, and that it should be named “the Saint’s Ward” in her honour. Adding to the controversy, several smaller groups and scholars also participate vigorously in the debate with their own interpretations of how the area should be restored. While no one denies the intent to restore the contested area to its original state, in reality it has become mishmash of styles and iconography. Every building is reconstructed
 
-49
-
 <!-- page 51 -->
 
 according to the interpretations of the first hands to reach it. Stark monasteries stand next to elaborate monuments, and the placement of every stone creates hours of religious debate.
@@ -1260,8 +1168,6 @@ This simple monument is a ten-sided platform, with each edge being a staircase t
 #### THE VAN RYL APARTMENTS
 
 The Van Ryls were a notorious family whose power was built on profane sacrifices and sorcery; their blood still runs strong in the Acheros Salient. Their residence complex on Eleusis somehow survived the siege and fires that demolished everything around it. After several inconclusive years of
-
-50
 
 debate on whether its inexplicable escape was an omen from the Emperor or the hand of sinister forces, the ruling powers reconciled to leave the apartments standing. However, the grounds were twice-consecrated: to the Emperor and Saint Ariette. The residence was then stripped of its lush appointments and turned into a Museum of Admonition. Visitors can view dioramas of the infamous Van Ryls being interrogated, complete with vox recordings of their screams. Placards detail the final, grisly demise of a score of the captured heretics. In the penultimate room, a lifelike marble sculpture shows the sinners burning in eternal fire while satirical devils prod their charring flesh. This display emerges into a chamber bathed in warm light, where a replica of the Golden Throne sits below the proclamation: “The Emperor Condemns the Wicked.”
 
@@ -1311,8 +1217,6 @@ This sheer stone cliff has been turned into a wall of tombs. The stacked graves 
 
 This fortified basilica has no stairs between its circular lower level and the cupola above. The ground floor’s is surrounded by a continuous relief of women holding up one hand in warning. The upper dome—accessible only by climbing shallow exterior handholds—is a uniform ring of arched doors that access a wide balcony, except for the northern face. Where the cupola faces the mountain’s peak, a crystalline oculus frames the view of the Forbidden Minaret.
 
-51
-
 <!-- page 53 -->
 
 Table 2–1: Intel About Eleusis
@@ -1340,8 +1244,6 @@ On the mountain, the Watch is second only to the Minaret in age. Through arcane 
 #### THE FORBIDDEN MINARET
 
 Not even the Palatine or the Ward Sentinel know what is secured inside the tower on Mount Sifr’s summit. The Minaret is a massive tower of stone and steel protruding from the mountain above the Lethean Abbey. Its smooth walls are ribbed with steel supports and buttresses, but the construction is clearly not of Imperial design. It is orbited by two intersecting haloes inscribed with admonitions against crossing the threshold. The tower’s construction pre-dates the arrival of Imperial forces to reclaim Eleusis from the Dark Powers, and Palatine Ariel is convinced that whatever evil the Emperor sent her here to contain sits within the Minaret. The Sisters do understand this much: the tower contains an infectious darkness that unshielded minds cannot resist. The tower must be isolated and its occasional victims put down. The Forbidden Minaret is actually a massive containment device for Javar Ward Nil. The first of the Ghanathaar’s warp sanctuaries, it is also one of the largest and the closest to breaking. Close is still a relative term;
-
-52
 
 it would take at least another few thousand years for the ward to collapse if the process was not expedited. However, the degradation has begun and for centuries the Ghanathaar have attempted to infiltrate the minds of those who might be able to free them. Each such contact takes great effort, and their last vassal died years before Grant Vallatus first heard their voices.
 
@@ -1373,8 +1275,6 @@ themselves in such a public manner, and the very suggestion shows the Battle-Bro
 
 Mount Sifr lies 20 kilometres northeast of Vermilion’s Grace; its outline is visible from the city on a rare clear day. Whether someone points the Battle-Brothers to the mountain abbey or they opt to go there on their own, the Battle-Brothers may eventually present themselves at the gates of the Lethean Abbey. Psychic characters who pass a Difficult (–10) Psyniscience Test may feel a vague sense of unease centred on the mountain. The Battle-Sisters do not open the massive adamantine gates for the Kill-team, but it is not long before Palatine Ariel approaches and stands just on the other side of bars. From the beginning, her demeanour is uncompromising.
 
-53
-
 <!-- page 55 -->
 
 The Palatine is the first person on Eleusis to regard you without a trace of unease in her eyes. As she stands there in front of her fortress-abbey and the looming shape of an Exorcist tank, the tilt of her chin says that she easily considers herself your equal. “The Emperor’s divine blessing be upon you, Brothers. Why have you come to this place?” she asks in a neutral tone.
@@ -1386,8 +1286,6 @@ A Battle Sister with tan skin arrives at the gate. Even within her power armour 
 The Palatine summarises what the Battle-Brother have said, and then asks:
 
 “What do you make of this, Ward Sentinel?” The other woman glances up the mountain behind them. “The oculus has darkened frequently of late, but I have already told you of my suspicions. It is... possible the call of darkness extends further than we thought.” Her black eyes halt momentarily over your Kill-team. “I do not believe the Adeptus Astartes would be here without good cause. We would be wise to consider what they say.”
-
-54
 
 The Ward Sentinel does not believe that the Battle-Brothers are being manipulated by whatever lies within the Forbidden Minaret, but she does not dismiss her Palatine’s fears that they may be acting under the orders of someone corrupt. Sister Piety meets the Battle-Brothers’ gazes, but does not answer any statements they address to her, letting the Palatine speak for her. Ariel dismisses her, saying “I will take it under advisement.” In the unlikely event that the Battle-Brothers participated in the Cardinal’s Ceremony on the Steps, Palatine Ariel has heard word of the event. The fact that the Space Marines are working under the authority of the Ecclesiarchy on Eleusis does not change the Palatine’s position. She has refused entrance to the Cardinal himself and has no intention of doing anything different for his agents. If the Kill-team has not received the Cardinal’s blessing, the Palatine’s distrust of the Cardinal and those who work for him is readily apparent. At the conclusion of dialogue (or sooner if they press the point of entrance) she tells them:
 
@@ -1419,8 +1317,6 @@ The Battle-Brothers came to Eleusis with a purpose. Unless they want to wait to 
 
 Yet another political faction on Eleusis hastens to contact the Kill-team. This event happens either as the Kill-team departs the Ceremony on the Steps or when they first leave the Gates of Mount Sifr. Realistically this event can be used at any time to spur the Kill-team into action. If the players seem to be floundering for direction, the Game Master should use this encounter to get them moving. Whenever the Game Master decides to use this encounter, each of the Battle- Brothers is alerted to a moderatelevel threat by the vox relays within their helmets. The warning is accompanied by a short series of planetary co-ordinates which indicate a location named “Cell V” in the Northeast Ward. If the Battle- Brothers investigate the source of the alert, they discover that it was sent via the longrange vox-relays aboard the Ultima Ratio. Further investigation reveals that the transmission’s encryption was processed
 
-55
-
 <!-- page 57 -->
 
 directly by the communications servitors aboard the strike cruiser. An Easy (+30) Ciphers (Deathwatch) or Ordinary (+10) Lore: Forbidden (Inquisition or Adeptus Astartes) Test identifies the encryption as obscure ciphers of the Inquisition, invoking ancient oaths of co-operation between the Ordo Hereticus and the Deathwatch. If the Battle-Brothers follow the alert, it leads to a small cloister attached to a conspicuously nondescript church. Within cell five they find a woman with long silver-white hair. She introduces herself as Inquisitor Solace Deschaine of the Ordo Hereticus. Given the history of Eleusis, it should be of little surprise that the Reach’s Witch Hunters are monitoring the reconstruction. The Inquisitor asks the Kill-team their purpose on the Shrine World. If the Battle-Brothers mention Javar Nil or the mysterious xenos race they uncovered in Chapter I: Depths of Treachery they pique Deschaine’s curiosity. The Inquisitor sends for Sister Piety and offers the Battle-Brothers what information she can while they await the Ward Sentinel’s arrival.
@@ -1428,8 +1324,6 @@ directly by the communications servitors aboard the strike cruiser. An Easy (+30
 ## THE EYES OF THE SENTRY
 
 Sister Piety’s suspicions about Archivist Vallatus mean that she frequents Vermilion’s Grace more than many of her Sisters. She must determine whether the archivist is truly under the Forbidden Minaret’s influence and take appropriate measures if he is. For this reason, the Ward Sentinel is close at hand when Inquisitor Deschaine sends her agents to summon the Sister of Battle. When Piety arrives, she does not immediately engage the Battle- Brothers, but her conflicted expression betrays that she is not so resolved against them as is her superior. Deschaine and Sister Piety exchange a few quiet words as the Inquisitor informs the Ward Sentinel of what has transpired. Once they are finished, Deschaine offers the Battle-Brothers a chance to tell the Ward Sentinel what they know. The Battle Sister quietly listens to what they have to say. If prompted, she may reveal more about the myths surrounding the Forbidden Minaret, Javar’s Watch, and her duty as Ward Sentinel. If asked to elaborate on what she said back at the Gate to Mount Sifr concerning her suspicions, the Ward Sentinel bids them “Be wary of Grant Vallatus. The Synod may not be his only master.” Sister Piety knows that the Battle-Brothers are righteous servants of the Emperor, but she will not directly oppose the Palatine. However, if the Kill-
-
-56
 
 team brings up their need to enter Mount Sifr, she informs them that she will only aid them to convince the Palatine of the purity of their mission. At this point, the need for certainty should be paramount. The Battle-Brothers have a choice before them. Inquisitor Deschaine maintains that the Confessional Vault, if it truly exists, is the most comprehensive source of information concerning the civilisation on Eleusis prior to the purge. The Kill-team may also wish to confront Archivist Vallatus and learn what they can from him. If the Battle-Brothers decide to make their way to the Confessional Vault, Inquisitor Deschaine and the Ward Sentinel both insist that they accompany them. The Inquisitor claims the authority of her Ordo and the importance of what could be uncovered to the success of her mission on Eleusis. Sister Piety, on the other hand, assures the Battle-Brothers that whatever evidence they uncover will be better received by the Palatine if the Ward Sentinel can bear witness to it directly. At this point, proceed to Into the Dusk, on page 57. If the Kill-team decides to approach Vallatus, the Archivist is warned of their coming by the agents he has secreted throughout Vermillion’s Grace. With what little time he has available to him, he sets into motion the attack on the pilgrim settlement which precedes the attack on Mount Sifr. Proceed to The Servant of the Minaret on page 62.
 
@@ -1453,8 +1347,6 @@ The depths of Eleusis contain enough to form several adventures alone. However, 
 
 Only two Lictors can effectively attack through the stairwell, but the location prevents anyone but the person directly beside the Battle-Brother from assisting him, and even then it might risk hitting the Brother under attack. One of the attacking aliens uses their Flesh Hooks in a Grapple to keep the Battle-Brother from withdrawing to the lower level where his brothers can support him. The rest of the Lictors hang back to the sides of the staircase where they cannot be sighted for Ranged Attacks but are ready to leap into place if one of the attacking creatures falls. As long as they can hold their position, it keeps the Kill-team’s other members neutralised within the stairwell and on the level below. If the Battle-Brothers don’t find this position to their liking (nor should they), they have several options for remedying it. If the character under assault wins a Grapple Test with the Lictor, he can force it back enough for the rest of the team to get through. If the Lictors have their victim immobilised, one of the other Battle-Brothers may
 
-57
-
 <!-- page 59 -->
 
 attempt to destroy some portion of the crumbling ruins with high-penetration weapons such as krak grenades or meltaguns. If they create a breach into the upper level, they can enter through it and fight normally. Alternatively, if the creature fails to get a hold on the Battle-Brother to begin with, he can pull back with his team. However the Lictors are too clever to fall into their own trap. If the Killteam pulls back, the xenos do not charge down the stairs. Instead, the Kill-team waits 1d10 Rounds in their new position: a 10 by 10 square room with multiple entrances and exits. During this time the Lictors (who know the ruins well) are crawling through other passages. At the end of this time they rush into the lower room through the different openings. If half of the Lictors die without taking down any Battle-Brothers, the survivors disengage and attempt to flee in different directions. If the Battle-Brothers pursue all of the creatures, depending on how far the chase leads, the GM may call for a Navigation (Surface) or Cohesion Test to regroup.
@@ -1462,8 +1354,6 @@ attempt to destroy some portion of the crumbling ruins with high-penetration wea
 ## THE PATRON’S WHIM
 
 Eventually the Battle-Brothers cross through more than a dozen sub-levels stacked one atop another. At this point, Librarians can make an Ordinary (+10) Psyniscience Test. The nature of their surroundings has changed subtly, and if the Test is passed it gives the psyker a sense of “mutability.” Reality’s hold is weak here, and the Patron of the Dusk is
-
-58
 
 strong. They have entered an area where the fundamental laws of physics no longer rule. If the Kill-team presses on, they may find themselves glancing back to see that the junction they just left is no longer there, or discover that a straight line has led them in a circle. Each Battle-Brother should take a Challenging (+0) Willpower Test—modified by the Resistance (Psychic Powers) talent. The Dusk manages to glimpse the desires of those who fail the Test. The GM should establish a vision of temptation for each character that failed. This could be anything: the Javar Gate that is their Objective, a missing Chapter Relic, or a hated foe they yearn to vanquish. It must only be something that the character would be motivated to pursue. One by one, these temptations appear in the Dusk: down a side corridor or distantly ahead. However, each time someone nears the object, the Dusk shifts before it can be reached; corridors spin away; flights of stairs rise to block passages; or the temptation falls into a sudden void. The temptation should never disappear entirely, but rather always be blocked with the appearance of a new route. This new opening gives the impression that if the character follows it, they will be able to find the object at the end. When such an event occurs, no Willpower Test is required to avoid seeking the temptation, but the GM should start with the most plausible sight (for example, the Javar Gate) and work his way to the least likely (such as dead comrades). He should do everything possible to support the illusion that the temptation is truly present in the Dusk, and can be obtained if sought. If any character does break from the group to pursue their temptation, the Dusk moves swiftly. Its configuration changes yet again, immediately behind the pursuer, cutting them off from the rest of the Kill-team. (The GM may allow one other character who followed swiftly to make it through as well.) The Dusk’s power is at its apex. The Battle-Brothers’ voxes cease to work, and they overcome with a sense of disorientation. Until all members of the Kill-team are re-united, no one may enter Squad Mode. With the Battle-Brothers separated and possibly weakened, the Dusk changes its routes and leads each Space Marine toward the Nest of the Vanguards (see below), with the intention of letting the two greatest threats to its secrecy eradicate themselves.
 
@@ -1481,11 +1371,9 @@ Inquisitor Deschaine and Sister Piety each prove to be as fierce as one might ex
 
 At last, the Kill-team reaches the first glimmer of light since they left the surface. As they pass through what appears to be an ancient manse, an unsteady glow comes from the cavernous ballroom. Its collapsed floor forms a ramp to the floor below. There they can see dim, flickering lamps illuminating towering cases of books. The Confessional Vault is massive. The records stretch for a kilometre or more, chronicling millions of lives over thousands of years. Row after row of towering shelves contain heavy leather-bound tomes of the corrupt priests’ records. Each volume is labelled with the name of an individual (long-dead) and filled with notes. However, there is a smaller encyclopaedic section that was meant to be used to research matters from the confessions. There is also a thick ledger of moneys paid and debts owed from this illicit trade in secrets. Given what information is provided below, the Game Master should determine what questions can be answered in the tomes of the Confessional Vault and in how much detail. Each question requires 1d5 hours of research in the Vault due to the size of the library and the time it takes to navigate it. Once the research is complete, the researching Battle-Brother must make a Challenging (+0) Inquiry Test. If successful, the Battle-Brother finds answers to his question scattered throughout the buried tomes. Inquisitor Deschaine does not aid the Battle-Brothers in their search for evidence concerning the Ghanathaar or the Javar Ward, as she uses the time provided to pour over family histories and records concerning the multitude of Ecclesiarchy members present before the purge. The library is filled with a history of people, evidence provided by centuries of the confession of sin. In particular, the Confessional Vault holds information on the following topics: • Xenos Legacy: There are a discouraging number of entries about people who believe they found alien relics or sites on Eleusis. However, the frequent mentions of Mount Sifr eventually reveal a pattern. The Battle-Brothers may turn up half a dozen confessions speaking of “the thing calling
 
-59
-
 <!-- page 61 -->
 
-60
+
 
 <!-- page 62 -->
 
@@ -1499,15 +1387,11 @@ There is also the matter of the daemonic entity manipulating the Dusk. Although 
 
 Once the Kill-team has uncovered the information hidden in the Confessional Vault, deep under the streets of Vermillion’s Grace, it is likely that they will wish to use this information to gain entrance into the complex on Mount Sifr. Sister Piety is convinced by the evidence the Battle-Brothers have unearthed and is willing to support their case with Palatine Ariel. Inquisitor Deschaine emerges from the Dusk bearing a number of tomes, ostensibly containing evidence of great value to her purpose here on Eleusis. When the Kill-team emerges from the Dusk, they feel as though they spent far more time below the surface of Eleusis than they actually had. Their chronometers read properly, but they have the sense that their explorations took days, not hours. The Battle- Brothers, and especially Sister Piety, should all feel the weight of urgency pressing down on them.
 
-61
-
 <!-- page 63 -->
 
 #### THE SERVANT OF THE MINARET
 
 With the resources of the Synod and the vast knowledge of the Ghanathaar at his disposal, Archivist Vallatus is a liability. If the Battle-Brothers become aware that he is compromised and decide to deal with him, Vallatus himself is hardly a challenging foe. The greater problem is the Vermilion Synod. Vallatus is a valuable tool in their political arsenal, and it makes them reluctant to believe the quiet scholar could be a heretic. Of course, with the Synod’s relationship to the Adepta Sororitas strained, there is not much they can do if the Battle- Brothers decide to enter the Cardinal’s Quarter and take the archivist by force. However, they do so with lesser priests hotly protesting most of the way. This also decidedly sets the Synod and the Cardinal against the Deathwatch, which could have far-reaching implications. The Kill-team can take a subtler approach and spare themselves the Ecclesiarchy’s remonstrations. If the Battle- Brothers give Vallatus a plausible reason to meet them somewhere secluded, they have the crude but effective option of disposing of him quietly. They may also try to trick or intimidate him into revealing the truth. Vallatus has become paranoid as a result of the double life he has lead for the last several years. Should the Archivist feel that the Space Marines are a threat to him at any point, he does what he can to distract them. Proceed to a Settlement in Danger, below.
-
-62
 
 #### A SETTLEMENT IN DANGER
 
@@ -1523,7 +1407,7 @@ The Battle-Brothers reach Mount Sifr in the midst of the Assault on Mount Sifr e
 
 <!-- page 64 -->
 
-63
+
 
 <!-- page 65 -->
 
@@ -1538,8 +1422,6 @@ The battle for Javar Nil ranges up and down Mount Sifr, and the Adepta Sororitas
 #### THE ASSAULT ON MOUNT SIFR ADVERSARY AND ALLY PROFILES
 
 The Tau and forces present during the Assault on Javar Nil are quite a diverse group. As the Assault on Javar Nil is a complex battle for a Game Master to run, it is important that he familiarise himself with all the details of the Assault, including the profiles of the various allies and adversaries taking part in the battle. Profiles for Palatine Ariel, Sister Piety, Battle Sisters of the Order of Our Martyred Lady, Adepta Sororitas Seraphim and Retributors, Kroot Carnivores, Shas’Vre Tsu’Malor Ren’A, and the Ghanathaar are all provided in the Appendix. Profiles for Tau Commanders, Stealth Suits, Gun Drones and Fire Warriors are all presented in the DEATHWATCH Core Rulebook on pages 365-368.
-
-64
 
 where the fighting has concluded—as well as the Battle- Brothers—can move to another location on the map. NPCs always stop at the next site of conflict. PCs may traverse sites with no active fighting freely, but passing through locations where forces are still engaged embroils the Killteam in the fighting. Once any new locations of PCs and NPCs are determined, the GM resolves the outcome of the next Strategic Phase, culminating in the final battle at the Forbidden Minaret. In all likelihood the characters will not be present at every location on Mount Sifr during the assault. However, the details for each site of consequence are provided so that the GM can tally the results, and so that he has the details for wherever the Battle-Brothers choose to deploy.
 
@@ -1575,8 +1457,6 @@ Resolves in Strategic Phase 1. Fire Warriors and Kroot scale the wall near the A
 
 If the Battle-Brothers are present they can intercept the attackers: a Magnitude 40 Horde of Fire Warriors and a Magnitude 30 Horde of Kroot. To save the building, all the Kill-team needs to do is Break the Hordes. The remaining individuals move in towards the Wall of the Restless Dead either once they are broken, or once they secure the Athenaeum.
 
-65
-
 <!-- page 67 -->
 
 #### LETHEAN ABBEY
@@ -1586,8 +1466,6 @@ This location may resolve in Strategic Phase 2. The largest numbers and most int
 #### Turning Point: Take the Landing Field
 
 If the Battle-Brothers and the Adepta Sororitas can regain control of the area in front of the Abbey, the dropships will be unable to safely land more troops. At the beginning of the Turning Point, the area contains 3 Magnitude 25 Hordes of Fire Warriors. Every 3 Rounds (regular structured time Rounds), another Horde of the same Magnitude arrives. The Battle-Brothers win the Turning Point if they break all the Hordes present. They lose and the Abbey is overrun if the combined Magnitude of all enemy Hordes ever exceeds 100. If the Fire Warriors take the Abbey, they move forward to reinforce the troops at the Wall of the Restless Dead and the Diverged Lake.
-
-66
 
 #### WALL OF THE RESTLESS DEAD
 
@@ -1633,8 +1511,6 @@ An echoing, mournful groan rolls down Mount Sifr. Gears that have been in motion
 
 Strategic Phase 6 is essentially the last Strategic Phase; no one except the Battle-Brothers is changing location or disposition from this point. The GM can switch to pure Structured Time at this juncture. Unless the Kill-team is already at the Forbidden Minaret location (in which case the fight takes place outside), they must follow Shas’Vre Ren up the spiralling ramp and into the unlocked dome. When they arrive, he is surrounded by his full network of Gun Drones represented as a Magnitude 30 Horde. If the Order of Our Martyred Lady holds Javar’s Watch, it makes the Shas’Vre’s task far more difficult. In that event, he is still outside, and only has a Magnitude 20 Horde of Gun Drones (having lost some while disabling the gun turrets on the Minaret). The Shas’Vre’s best chance for victory is to release his trapped allies behind the Javar Ward. For this purpose, Shas’Vre Ren possesses a strange
 
-67
-
 <!-- page 69 -->
 
 #### INSIDE THE DOME
@@ -1646,8 +1522,6 @@ Ghanathaar artefact, a bizarre contraption of clockwork and ever-changing warp-s
 #### ANOTHER IMPERFECT WARD
 
 Assuming the Battle-Brothers stop Shas’Vre Ren from releasing the Javar Gate on Mount Sifr, they are faced with a possibly familiar quandary: The Javar Gate is still closed, but the Wards that make it a prison are failing. If they open it they may do the Tau’s work for them, but to simply leave only invites disaster. For the short term, a lengthy ritual and Challenging (+0) Lore: Forbidden (Warp) Test can strengthen the Wards— immediately ending its disorientating whispers. (Multiple NPCs possess this Skill if the player characters do not.) No one argues that a more permanent solution must be found, and soon. If anything remains of the Athenaeum, the Abbey offers the Battle-Brothers full access.
-
-68
 
 #### FINAL MATTERS ON ELEUSIS
 
@@ -1685,8 +1559,6 @@ The Ultima Ratio’s lighter approaches the open hangar bay, a glaring rectangle
 
 As the Kill-team disembarks the Ultima Ratio’s lighter, they are met by Watch Captain de Dominova, who praises them and gives thanks for their safe and speedy return. He introduces Senior Techmarine MacKrentan and Inquisitor Vils Andarion, who both gaze upon the Kill-team with a considering eye, saying little. After the requisite formalities, the Watch Captain bids them follow, and the entire retinue winds its way through the halls of Watch Fortress Erioch to a debriefing theatre. Here, de Dominova invites all the Battle-Brothers present to sit around a copper-faced adamantine briefing table with a hololithic display unit at its centre. Once all are seated, the scribes set to their recording apparatus, and the Watch Captain bids the Killteam to recount the events of their latest mission.
 
-70
-
 “I have heard many disparate reports about your activities on Spite and Eleusis,” says Watch Captain de Dominova. “It is largely rumour and hearsay, I would wager, and that is why I ordered you here. Much of what we have gathered is quite shocking and I would like to separate the truth from the fiction as soon as possible. Please, proceed.”
 
 What follows is roughly an hour of intense debriefing at the hands of Watch Captain de Dominova that borders on an interrogation. There are no questions from the Watch Captain at first, as de Dominova prefers for the Kill-team to make their full report without interruption before questions are asked of them. The officers show little emotion throughout the debriefing, and their reactions are reserved no matter what the Kill-team’s actions were. Mostly they sit, listen, nod, and look hard and thoughtfully at the Kill-team as they speak. The Killteam should, at this point, turn over the Ghanathaar artefact they discovered on Eleusis. When they produce the artefact, a perceptive Battle-Brother who succeeds on a Challenging (+0) Perception Test notices Senior Techmarine MacKrentan paying what could be considered undue attention to the artefact. Watch Captain de Dominova refuses to take the artefact if it is handed to him, instead motioning to the Battle-Brothers to set it on the briefing table. After a quick description of the artefact and the conditions under which it was recovered, Watch Captain de Dominova summons a chapter serf and bids him deliver the blasphemous thing to Forge Master Greyweaver. Once the Kill-team has recounted their chronicle and the strange artefact turned over, the real questioning begins. For the most part it is the Watch Captain doing the asking, but occasionally the Inquisitor or Senior Techmarine MacKrentan asks a pointed question regarding the Tau sympathisers, the Ghanathaar, and the Javar Gates. Once the members of the Killteam answer the Watch Captain’s questions to his satisfaction, they are dismissed to an antechamber while the senior Deathwatch members confer. After no more than a quarter of an hour, the Kill-team is summoned back to the briefing theatre and Watch Captain de Dominova addresses them in steady, grave tones:
@@ -1715,8 +1587,6 @@ Initially created by Watch Captain Prascus some four centuries ago, the Hunting 
 
 numerous species of sentient and bestial xenos stalk through its countless chambers and compartments. Here everything from mindless beasts and nightmarish Tyranids to cunning and treacherous Eldar can be found, released from holding cells deep within the Watch Fortress into their native environs where the Battle-Brothers can confront them on their own turf, or at least in faithful simulacra thereof. It is to this hallowed and deadly section of the Watch Fortress that the Kill-team is brought to begin training for their next mission. The Kill-team enters the Hunting Grounds with Master Qajutai, and the ancient Brother of the White Scars leads them to an observation chamber that looks down into a dimly lit clearing, knee-deep in broad-bladed grass, surrounded by thick, seemingly impenetrable jungle. As they watch, a serpent as big around as a Space Marine’s thigh and nearly ten metres long glides through the clearing, holding its regal head up over the grass. In an instant it is set upon by a massive avian predator which tries to pluck the serpent from the clearing, presumably to make a meal of it. Through voxgrills set on either side of the observation window, the Kill-team can hear the screaming of the avian creature, the thrashing of the serpent, and a cacophony of bird calls and insect noises. Eventually, the avian is able to kill the serpent, tearing it apart and scattering much of its corpse to the edges of the clearing. It then grasps two massive hunks of bloody serpent flesh in its talons and takes flight, leaving the carnage of its kill behind. Within minutes of the avian’s
 
-71
-
 <!-- page 73 -->
 
 #### THE MASTER OF THE HUNT
@@ -1728,8 +1598,6 @@ departure, a hunting party of Kroot enter the clearing from the same direction t
 Within this compartment is a Kroot encampment of no small force. You will be inserted into the clearing you just observed, and your mission in this training simulation is simply to locate the Kroot encampment and destroy it along with all of its inhabitants. This is a test not only of your fighting and scouting prowess, but also of your thoroughness and acuity in ferreting out and destroying all of the xenos within the designated area. There is no time limit, but you will be judged accordingly if you are seen to be loitering, dallying, or malingering. Do you have any questions?”
 
 Should the Kill-team have any questions, Master Qajutai answers them to the best of his knowledge. Specific information regarding the number and disposition of the enemies contained within the training chambers is restricted information and the Master of the Hunt refuses to share it
-
-72
 
 with the Kill-team. If pressed he states that it is the Killteam’s job to discover this information themselves. Eventually, Master Qajutai bids the Kill-team make ready and dismisses them, unlocking the entrance to the training chambers and giving the Battle-Brothers the Emperor’s blessing before he locks the doors behind them.
 
@@ -1757,8 +1625,6 @@ Upon hearing the klaxons and summons, the Killteam should waste no time in exiti
 
 sweeps through corridors and armed chapter serfs set up weapon emplacements and seal off compartments while orders bark and sirens wail from the station’s laud hailers. The closer to the forge they get, they find evidence of armed struggle. Here and there corridor walls are scored with blast marks or pocked where bolters missed their mark. The Kill-team also comes across the occasional chapter serf dead in a pool of blood. Once at the doors of the Forge Master’s sanctum itself, the Kill-team hears the noise of a pitched battle and the hoarse shouts of Forge Master Greyweaver. Upon entering the Forge Master’s sanctum, the Kill-team is met with a truly astounding sight. The entire place is a shambles, machinery and forgeworks wrecked by fighting. The floor is littered with dead chapter serfs, a few dead or dying Space Marines, and some blasted, burning Tau Stealth Suits. The floor is slick with the mingled blood of the serfs, Adeptus Astartes, and xenos, and the air is thick with the smell of burning flesh and the bright, acrid smell of energy weapons. In one corner of the chamber, Forge Master Greyweaver and two beleaguered Techmarines hold off a mixed group of Tau and Ghanathaar. Behind the xenos infiltrators, a gaping tear in reality fluctuates, bound by coruscating bolts of dark energy. The gate billows out from the Ghanathaar artefact the Battle-Brothers retrieved on Eleusis. More Tau emerge from the dark gate as the Space Marines approach and the Kill-team must act quickly
 
-73
-
 <!-- page 75 -->
 
 #### AN IMPOSSIBLE INCURSION
@@ -1766,8 +1632,6 @@ sweeps through corridors and armed chapter serfs set up weapon emplacements and 
 Watch Fortress Erioch is an impenetrable bastion of Deathwatch power in the Jericho Reach. Its innumerable wards and the secrecy of its location make it likely one of the most secure places in the entire Reach. How then were the Tau and the Ghanathaar able to penetrate this holdfast? The Ghanathaar artefact which the Battle- Brothers recovered from Eleusis was the key. Trapped as they were behind the Javar Gates, the Ghanathaar spent near-aeons reaching out with their minds—with their very souls—for the objects which could one day spell their release. The relic which the Shas’Vre Ren attempted to use to open the Javar Gate on Eleusis was one such object. It’s strong psychic connection to the Ghanathaar not only has the power to break the seals on the Javar Gates, but its very existence is now intrinsically tied to the Ghanathaar themselves. Utilising this connection, the Ghanathaar who led the incursion into Watch Fortress Erioch was able to open a warp gate directly to the artefact. The Ghanathaar and its Tau minions intended to assault the Battle-Brothers and retrieve the artefact for themselves. Little did they know that they would confront the Kill-team in the heart of its power. A strange quirk of the Ghanathaar’s ability to create gateways through the warp spelled the doom of the entire expedition, though the incursion force had no way of knowing it at the time. The gate itself and the Tau who passed through it were slaved directly to the life energy of the Ghanathaar who opened the way—when the Ghanathaar was killed by the Battle-Brothers, the gate collapsed and subsequently snuffed out the life of those who had passed through it. Forge Master Greyweaver witnessed the opening of the warp gate and recognises the danger the Ghanathaar artefact poses to Watch Fortress Erioch. It is for this reason that the grizzled techmarine insists on locking the object away in the depths of the Omega Vault, sealed in a stasis field, until such time as the Ghanathaar are no more, or he is able to utterly obliterate the foul relic.
 
 here, for the Forge Master and his colleagues are in grave danger of being overrun and the xenos must be stopped before they can leave the chamber. The confrontation between the Kill-team and the infiltrators involves Shas’Vre Maau, his remaining Tau, and their Ghanathaar associate. The Tau leader fights like a being possessed while the Ghanathaar keeps well back and attacks the Kill-team with its psychic powers. Despite the fact that the Stealth suits are in the forefront of the combat, it becomes clear to the Kill-team quite quickly that the real threat here is the Ghanathaar. Any Battle-Brother who makes a Challenging (+0) Awareness Test or an Ordinary (+10) Forbidden Lore: (Xenos) Test notices a number of strange things about the way the Tau fight that suggest that they may not be masters of their own actions. When the Kill-team overcomes the Ghanathaar, read the following:
-
-74
 
 When the Ghanathaar falls, it has a catastrophic effect on the gateway and the remaining Tau. Dark bolts of energy lance back to the Ghanathaar artefact as the gate collapses in an inferno of sable fire. A handful of Tau Fire Warriors who were about to emerge from the gate are consumed and their screams of agony and terror erupt from the gateway moments before it implodes. The xenos artefact shudders as black lightning arcs around its alien form for a moment, then lies dormant once more. Meanwhile, the Tau present immediately stop fighting, one crumpling to the ground and the other quickly pulling the helmet of his Stealth suit off. He is obviously out of breath, a look of strained horror on his alien features, and blood seeps from his eyes and ears. The helmetless Tau falls to his knees, raises his hands in supplication, and addresses you in thickly accented High Gothic. “Honourable Sons of the Emperor of Man, please, I beseech you, have mercy on me. I am Shas’Vre Vior’la Ahu Maau, a leader among the Tau Empire. We have a common enemy, your people and mine. An enemy that will stop at nothing less than the complete destruction of the area you call the Jericho Reach. You must...” and with that, the Tau collapses face first to the deck in a pool of his own blood.
 
@@ -1797,8 +1661,6 @@ Once the long and bloody battle with the mixed Tau and Ghanathaar infiltrators i
 
 Once they finish their conversation with the Master of the Vigil, the Kill-team and Watch Captain de Dominova can make their way to their appointed vault. When they arrive, the Killteam discovers two vault doors opposite one another at the end of a long and echoing corridor. The doors are closed, and above each is a decorative lintel engraved with a simple saying in High Gothic. Above the right door are the words Aeternus Vigilantia and a clenched adamantine fist above a banner reading “PRAETORIAN” is set in a boss in the centre of the door itself. Above the left door is the word “SANGUINE”, and the door itself is decorated with what appears to be a family crest. An Arduous (–40) Heraldry Test reveals that this crest is that of one of the powerful noble families of the Jericho sector. While still closed, the doors themselves are unlocked thanks to the arcane machinations of the Vault. As the Battle-Brothers approach, the sound of plainchant is broadcast from hidden laud hailers and a light above each door changes from red to green, accompanied by the deep-voiced tolling of a cathedral bell. To enter a chamber, a Battle-Brother needs simply to approach the door and it slides up on silent rails, revealing the treasure within.
 
-75
-
 <!-- page 77 -->
 
 Table 3–2: Mechani cu s Da ta
@@ -1821,13 +1683,11 @@ As you enter this dark chamber, a massive orange glow-globe at its centre slowly
 
 The chamber on the left contains a massive orrery, a mechanical device used to illustrate the relative positions and motion of stellar bodies, and is a combination of both a planetarium and an astrarium. The central glow-globe represents a system’s star, and the smaller globes are its planets and moons. When the Battle-Brothers enter, the glow-globe comes to life, revealing the machine and an ornate brass-inlaid adamantine stand holding a control panel. Using the control panel requires a Challenging (+0) Tech-use Test. Once the test is made, the orrery springs to life, its mechanism clattering and the planets and moons spinning and moving about the room along their rails. Once activated, the orrery will run for a few minutes then stop suddenly. As the orrery grinds to a stop, one of the globes is illuminated from above by a bright spotlight. A Hard (–20) Lore: Common (Jericho Reach) Test reveals that the planetary system represented here is the Hemic System, an empty, long-abandoned system on the very fringe of the Hadex Anomaly, and the illuminated planet is the lost hive world Imbru. At this point a quiet tone sounds from the control panel and a red light starts insistently blinking over an input jack. Any Battle-Brother with a Mind Impulse Unit or carrying a data-slate can
 
-76
-
 plug in to the control panel to receive a heavily encrypted data packet bearing the hallmarks of the Priesthood of Mars. Once the data is transferred, a noise emanates from the floor like a powerful machine winding down and all the lights in the room go out at once, leaving the Battle- Brothers blinking in the darkness. If none of the Battle- Brothers have the capability to access the panel through the input jack, the packet is scribed for them on a roll of parchment and then everything shuts down as before. However they get their data, either straight from the panel or via the hard copy, the Battle-Brothers must now decipher the gift that they’ve been given. At first glance, the data is gibberish, heavily encrypted with Mechanicus ciphers. To attempt to decipher it, a Battle- Brother must possess the Lore: Scholastic (Cryptology) Skill and be fluent in Techna-Lingua. Due to the age and the complexity of the encryption, deciphering the data requires a Hard (–20) Lore: Scholastic (Cryptology) Test. A simple success on the Test reveals that the data is a technical report from the Mechanicus Forge on Imbru. Further Degrees of Success reveal more information and give the Battle-Brothers a better picture of the challenges they face. See Table 3–2 Mechanicus Data for more information on what the data packet contains.
 
 <!-- page 78 -->
 
-77
+
 
 <!-- page 79 -->
 
@@ -1840,8 +1700,6 @@ The chamber on the right is home to a Dreadnought of unknown origin and pattern.
 As you contemplate the Dreadnought, a short, shrill alarm rises from the life support machinery, only to be replaced by the quiet singing of hymns from unseen laud hailers. Within moments, the tell-tale runes on the Dreadnought’s hull change from amber to blue one at a time and a quartet of bright floodlights flare to life on its hull as the massive machine awakens. With a deep sigh, it straightens and seems to contemplate you. Red lances of laser light spring from the Dreadnought as it scans each of you, and in a deep, tired voice it announces, “What do you require of me?”
 
 Before the players, in armoured and battle-scarred glory, is nothing less than a living, ancient hero of the Adeptus Astartes. When asked, he gives his name as Brother
-
-78
 
 Szobczak, and his chapter as the Imperial Fists, but he can remember little else. It becomes quickly apparent that his long sleep has left Brother Szobczak confused and disoriented. Watch Captain de Dominova suggests that the Dreadnought be handled with care, and calls for a cadre of Techmarines and Apothecaries to report to him via his micro-bead. As Brother Szobczak shakes off his long sleep, he questions the Kill-team as to their names, their chapter affiliation, the date, and numerous other small, inconsequential items. His distracted air and slurred speech suggest the ancient Dreadnought is running a diagnostic augury on his internal systems and attempting to wake himself up more fully. Indeed, as the minutes pass his speech becomes clearer and he attends more closely to the answers given him by the Kill-team. If the Kill-team desires, they can ask questions of Brother Szobczak as they wait for the medicae response team to arrive. This is largely an academic exercise however, because questioning the Dreadnought nets the Kill-team precious little information. Indeed, if the Kill-team is too insistent with their questioning or asks about the Dreadnought’s past or origins, he becomes increasingly agitated and refuses to speak, instead cursing the Battle-Brothers for ill-mannered whelps with no respect for their elders. Eventually, the medicae team appears with a mind-bogglingly arcane array of medicae and technical equipment, and Watch Captain de Dominova ushers the Kill-team from the chamber.
 
@@ -1861,8 +1719,6 @@ At the end of his Vigil, Brother Szobczak petitioned to be allowed another, as h
 
 For the interlude aboard Watch Fortress Erioch and the action in the Hunting Grounds, the Game Master may find it easier to award Experience Points via the abstract method, roughly 500 XP per four hours of play. If the Game Master prefers the detailed method, it is important to clearly identify all objectives and their completion parameters. Along with the Experience Point awards, the Kill-team gains one point of Renown for each of the following actions completed: •Destroying the xenos infiltrators with minimal damage to the Forge Master’s chamber. •Delivering the captured Tau leader to the Inquisition. The Game Master may also award any further Experience and Renown awards for quick thinking, good roleplaying, conspicuous heroism, or any other reasons as he sees fit.
 
-79
-
 <!-- page 81 -->
 
 ## Into the Maelstrom W
@@ -1872,8 +1728,6 @@ ith their data and their new Battle-Brother retrieved from the Omega Vault, the 
 You file into Briefing Chamber Omicron to find quite a crowd already assembled. Situated around a large, oval, basalt war table are Watch Commander Mordigael, Inquisitors Carmillus and Andarion, Epistolary Axineton, Forge Master Greyweaver and Senior Techmarine MacKrentan, a handful of other Battle- Brothers, a number of scribes and servants, and a flock of chittering, blank-eyed servo skulls. Indeed, it seems that a large majority of the members of the Hall of the Vigil are assembled here. Disconcertingly, they all turn thoughtful gazes upon you as you enter. Seeing much of the leadership of Watch Fortress Erioch gathered together and watching you intently as you enter, the gravity of the situation becomes quite clear.
 
 Once the Kill-team enters the chamber and all the right and proper formalities are exchanged, Watch Commander Mordigael beckons them over and bids the Battle-Brothers to sit in the many open straight-backed stone chairs that ring the massive basalt table. Once all are seated, Watch Commander Mordigael, who remains standing, begins by giving thanks to the Emperor for the safe return of the Kill-team from their labours on Spite and Eleusis, and apologises for such a hastily assembled meeting. He goes on to praise their actions during the xenos incursion in the Forge, and gives thanks that such an august and venerable Battle- Brother as Brother Szobczak has been returned to the ranks of the Deathwatch. As the Master of the Vigil completes his speech, Forge Master Greyweaver stands and thanks the Kill-team for their quick thinking in the forge, which surely saved his life and the lives of countless other Battle-Brothers. From here, the meeting proceeds much like the smaller, less well attended debriefing the Kill-team endured when they arrived at the Watch Fortress from Eleusis. Watch Captain Mordigael, who received a full report of the events on Spite and Eleusis from Watch Captain de Dominova when the Kill-team first arrived back at the Watch Fortress, presents the report to the assembled officers. There are rounds of questions, often quite pointed questions, in which the Kill-team is grilled on numerous aspects of their missions. If any member of the Kill-team possesses the Total Recall Talent, and has a Fellowship Characteristic of 40 or more, he may make a Challenging (+0) Fellowship Test during the questioning. If the Battle-Brother also possesses the Charm Skill he gains a +10 Bonus to the Test. A success on this Test, along with his Total Recall Talent, allow the Battle-Brother to not only remember
-
-80
 
 facts about the missions than his less astute Battle-Brothers may have missed, but also allows him to weave together a tale that paints the Kill-team’s actions in the best possible light. For every Degree of Success gained on this Fellowship Test, each member of the Kill-team gains an additional five Renown Points as the members of the Chamber of the Vigil are duly impressed with their actions, or at least the way in which those actions are reported. Once all of the assembled Astartes and Inquisition officers are satisfied with the Kill-team’s report, they then turn to the action in the Hunting Grounds and the information gained from the Omega Vault. There is much consternation regarding the infiltration of the Watch Fortress. The Battle-Brothers are asked to provide the pict, vox, and auspex telemetry from their power armour to Forge Master Greyweaver via a device used to harvest such data from the suits’ machine spirits. This is then played back for those assembled via a hololithic display and heavily commented on by the assembled officers. Forge Master Greyweaver then states that the xenos appeared in his sanctum through some sort of warp gate as he was running experiments on the Ghanathaar artefact recovered from Eleusis, and that the artefact shattered when the xenos were eliminated. Once this is done, and further discussion is had regarding the meaning of the information gleaned from the Omega Vault, and the appearance of the Venerable Dreadnought, Watch Captain Mordigael decides that all of this new information requires proper, serious consideration before any action can be taken. The Killteam is once
 
@@ -1891,8 +1745,6 @@ You arrive in the briefing chamber to find only Watch Captain de Dominova sittin
 
 With the briefing done, the Kill-team must make their hasty preparations and go aboard the Ultima Ratio for their deployment to the Hadex Anomaly. They are provided with encrypted dataslates containing their orders, known information on Imbru, and all pertinent intelligence related to the mission. They also need to make a decision regarding Brother Szobczak. The volatile Dreadnought is eager and willing to accompany the Kill-team, insistent even. While the offer is generous, it poses quite a conundrum for them. The skills and abilities of a Dreadnought, especially one as cunning, knowing, and deadly as Brother Szobczak, are surely a boon to any operation. The breadth of his experience, his expertise at the art of the siege, and his prowess in battle are unquestioned, and his loyalty and standing as a Battle-Brother are unimpeachable. On the other hand, by just observing him in the Watch Fortress since his re-awakening, the Kill-team knows him to be capricious, cantankerous, and given to fits of unbridled rage. Not to mention the fact that a threemetre tall walking artillery emplacement with a known inability to mitigate his rage negates any hope of a stealthy insertion. The Killteam must tread lightly here, as taking Brother Szobczak could unnecessarily complicate an already delicate mission, but leaving him behind could cause insult to him to the point that he becomes a rival or outright enemy.
 
-81
-
 <!-- page 83 -->
 
 ## ARMING AND OATH-TAKING
@@ -1902,8 +1754,6 @@ The mission to Imbru has a suggested Requisition rating of 75 based on the Objec
 ## THE PASSAGE
 
 Aboard the Ultima Ratio, the Kill-team must now make the perilous journey to lost Imbru. The beginning of their journey is relatively uneventful, with little in the way of ship or warp troubles. Upon their approach to the Charon Stars, however, things begin to immediately go awry. A powerful warp storm engulfs the Ultima Ratio, and in short order a number of terrors befall the ship. Strange dreams plague the sleep of all aboard, and disembodied voices can be heard whispering and gibbering at the limit of hearing. Daemons can be heard howling and scrabbling at airlocks and lighter bay doors. Spectral voidmen, the ghosts of long dead crewmen, are reported walking through corridors or appearing at watch stations. An unexplainable screaming madness grips the chapter serfs of the lower decks, and those affected run amok
-
-82
 
 among their shipmates. Finally, the unthinkable happens, after a severe battering from the storm, the ship’s Gellar Field falters for a moment and allows the daemons who have been scratching at the airlock doors a split second in which to pour into the ship and wreak havoc. During the lead up to the warp incursion, little is asked of the Kill-team other than to stay vigilant and to stay out of the way. Any particularly conscientious or specially trained members of the Kill-team, such as Apothecaries, Librarians, Techmarines, or any Battle-Brothers who hail from fleetbased chapters, may see fit to volunteer their services at the first sign of trouble, however. Whatever the Kill-team is doing when the Gellar Field fails, whether soothing the minds of the troubled chapter serfs, wrestling with the Ultima Ratio’s unruly tech sprites, or simply praying in their chambers, read them the following passage:
 
@@ -1963,8 +1813,6 @@ With your report given, Brother Aleksandr shakes his head and sighs deeply. “I
 
 He beckons the Kill-team’s squad leader over and motions to one of his monitors which shows the unmistakable form of a Space Marine in shattered power armour hanging impaled on a long and bloody iron beam. With a thought, Brother Aleksandr rewinds the data stream displayed there. The image swims, there is a bit of static, and the dead Space Marine’s last moments play out. Seen from above, an unnamed Battle- Brother showing the sigil of the Ultramarines on his shoulder fires his bolter at something off screen from behind the cover of a shipping container. A huge, dark, hunched form rushes across the screen, scattering the massive container and flinging the Battle-Brother bodily through the air as
 
-83
-
 <!-- page 85 -->
 
 though he were no more than a child. The picture changes angle as it switches feed from one camera to another, just in time to see the Battle-Brother fall on to the exposed beam in an explosion of blood, bone, and ceramite.
@@ -1972,8 +1820,6 @@ though he were no more than a child. The picture changes angle as it switches fe
 Brother Aleksandr, deeply moved by the death of his Battle- Brother, turns away from the monitor and it goes blank. “This thing has gone to ground somewhere in the ship. There are no other reports of it, and that is deeply troubling. My serfs have the situation with the Plaguebearers and Nurglings in hand at present. I want you to find this other beast and deal with it. I want it off my ship, and I want it off now. I will give you access to the ship’s security network to assist you in your duties. Now go, I have matters to attend to.”
 
 Brother Aleksandr pulls a small data wafer from his console and hands it to the Kill-team’s squad leader. This data wafer contains access codes with which the Battle-Brothers can access the ship’s security network and fits any standard Astartes dataslate. With his orders given and the access codes to the Ultima Ratio’s security network provided, Brother Aleksandr turns back to his monitors and his chattering vox. The Kill-team is now free to proceed with carrying out their orders. Hunting down this new threat is harder than it seems at first. While it is one of the smallest ships in the Deathwatch fleet, the Ultima Ratio is still more than a kilometre long with countless places in which a creature may hide, even one as large as the Kill-team’s target. Add to this the chaos of a warp incursion and running battles throughout the ship, and finding one lone creature, no matter how loathsome, is a tall order indeed. The Kill-team’s task is not impossible, however. With the codes provided by Brother Aleksandr, the Kill-team can access the ship’s massive network of pict-stealers and vox recorders. They can also isolate corridors and compartments by remotely locking or unlocking doors and hatches. Accessing the security network, which requires a security access panel or console and a Challenging (+0) Tech-Use Test, grants the Kill-team a +10 Bonus to all Tests made to locate the daemon. The Kill-team may also acquire the services of any security personnel they encounter not currently engaged with the enemy with a successful Ordinary (+10) Command Test. If the Kill-team acquires any armed chapter serfs they can be used to scout parts of the ship or taken along as extra firepower. While the Kill-team can, in theory, surround themselves with chapter serfs and present a massed front of shotguns and bolters, the actual number of serfs is limited due to necessity. While serfs may be more than willing to assist the Kill-team, they generally have very important business of their own to attend to—the larger defence of their ship. All told, the Kill-team can only have a number of armed chapter serfs accompany them equal to twice the squad leader’s Fellowship Bonus. This provides the Kill-team with a Magnitude 12 Horde. The actual work of finding the daemon takes time and requires a number of Skill Tests to accomplish. To locate the daemon, each member of the Kill-team makes either a Hard (–20) Search or Tracking Test, whichever is higher. Any Techmarines among the Kill-team may instead make a Challenging (+0) Tech-Use Test to use the ship’s security
-
-84
 
 systems in tracking the creature. Once all Tests are made, the Game Master tallies all of the Kill-team’s Degrees of Success and subtracts any Degrees of Failure. Once the Kill-team has accrued twelve or more Degrees of Success, they locate the creature in a machinery compartment near the Ultima Ratio’s water holding tanks and can use their access to the security network to isolate it so that it may be dealt with. When the creature is finally located and the Kill-team moves in to deal with it, read the following passage aloud:
 
@@ -2005,8 +1851,6 @@ The might and glory of Imbru eventually came to a slow and painful end, however.
 
 The fallen world of Imbru lies at the very edge the roiling sea of warp-stuff known as the Hadex Anomaly, bathed in its baleful, flickering, bruise-coloured light. As soon as the Battle-Brothers step foot on its surface, they are bathed by the faint but still potent energies of the Empyrean. Although protected by their power armour and their unshakeable faith, even this is not enough to stand up to the corruption of the warp. The Game Master should keep a rough tally of the time spent on the planet in search of the Javar Gate. For every hour on the planet’s surface, each Battle-Brother should make an Ordinary (+10) Willpower Test. Success means that the Battle-Brother has shrugged off the effects of exposure to warp energy. If a Battle- Brother fails his Willpower Test, he gains 1 point of Corruption, and suffers a -5 penalty on all subsequent Willpower Tests made to resist the corrupting powers of the warp.
 
-85
-
 <!-- page 87 -->
 
 the bored and wealthy children of the elite, began communing with the Ruinous Powers more out of a spirit of rebellion and adventure than of any true malevolence. They threw huge, decadent galas, squandered the riches of their forefathers and of their home world, and indulged in dark rituals with an innocent zeal, like a child dressing in his father’s court clothes.
@@ -2014,8 +1858,6 @@ the bored and wealthy children of the elite, began communing with the Ruinous Po
 #### BLOOD ON THE WALLS
 
 Soon, however, this dalliance with the Ruinous Powers took a dangerous and very real turn. Once the first steps on the dark paths of Chaos are taken, it is a rare individual indeed who can turn back toward the light. The scions of Imbru lacked this courage and strength of will, and they ran to the arms of the Chaos Gods as if to a long-lost lover. Now daemons did stalk the halls of the ancient capital. Numerous cults worshipping one or the other of the Chaos Gods sprung up all over the planet and warred with one another over the supremacy of their dark masters. The agents of the Imperium were hounded from the planet or killed in their beds, and the towering cathedrals and monuments erected to the glory of Him on Earth were torn down, their stones scattered and their art and trappings defaced. In their place arose blasphemous halls dedicated to Chaos, twisted mockeries of the once proud and holy buildings they replaced. The taint of Chaos spread throughout the planet, the cult leaders consolidated their power over the populace, and the men and women of this formerly pious and proud Imperial world fell upon one another in an orgy of blood and violence. All bonds between family and friends, colleagues and neighbours were torn asunder. No deed was too heinous, and no sacrifice too great for the glory of Chaos. Millions died of famine and disease, wars swept the land, consuming whole continents, psykers and sorcerers tore open the skies themselves, calling forth horrific daemons from the Empyrean, and the leaders that the populace, once looked to for protection and guidance, devolved to debauchery and perversion. As this maelstrom of Chaos reached its zenith, Imbru and countless thousands of surrounding star systems were consumed in an instant in the opening of the Hadex Anomaly. Today, Imbru is essentially a shabby, disreputable fiefdom of the Iron Warriors overseen by Warsmith Zhorisch. He and his Chaos Space Marines rule the debased world completely, driving its enslaved denizens to their deaths as they work the forges and manufactorums. No longer a rich and lovely world, it more resembles the corrupt forge world of Samech. Warsmith Zhorisch’s labours have turned the entire world into an industrial wasteland, and centuries of exposure to the forces of Chaos have irrevocably and fundamentally changed the planet for the worse. The seas are thick and dead, a viscous sludge of oily black ichor and toxic run-off. The skies are choked with ash and smoke and stinging caustic smog that belch from the howling daemonic forges day and night. Blood weeps from walls and slickens floors, a reminder of the awful sanguinary rites of the corrupt nobles. In the ash wastes and blasted plains, feral, daemonpowered constructs of brass, clockwork, and preserved skin wander and cavort in the poisonous reek. Mutation
-
-86
 
 runs rampant among the slave population as they are constantly exposed to both industrial pollutants and the raw energies of the warp. It is into this deadly, Emperorforsaken place that the Kill-team must descend to find the Ghanathaar artefact and destroy it at all costs.
 
@@ -2037,8 +1879,6 @@ You are boxed in by thick slabs of reinforced rockcrete topped with vicious snar
 
 The air is filled with shouts, running feet, and the brutal clatter of heavy automatic weapons fire. While it is obvious that the Kill-team is not in the Forge as they were supposed to be, it is not immediately obvious where they in fact are. A successful Challenging (+0) Intelligence Test reveals that the Battle-Brothers have arrived on the planet somewhere in the midst of the maze of fortifications surrounding the Forge. With a quick Challenging (+0) Perception Test, the Battle- Brothers see the Forge looming in the distance through a thick cloud of caustic ochre-coloured smog. Whenever they put their heads up to get their bearings, the heavy weapon speaks again, sending powerful shells screaming and whistling overhead. The Kill-team is now in a very tight spot indeed, and need to pool all of their prodigious skills and talents to extract themselves.
 
-87
-
 <!-- page 89 -->
 
 #### NAVIGATION HAZARDS
@@ -2048,8 +1888,6 @@ Traps abound in the Maze, and there are very few places of safety to be found wi
 ## THE MAZE
 
 Using all their millennia of experience at the art of the siege, the Iron Warriors of Warsmith Zhorisch’s warband have created a deadly gauntlet of fortifications, at the centre of which stands the Obsidian Forge. A thick, dizzying snarl of trenches, breastworks, bunkers, and traps guarded by heavy weapons emplacements, roving patrols of Chaos Space Marines, and even an infernal, daemon-powered engine of war await anyone foolish enough to tread its confounding paths. The Maze itself is constructed primarily of adamantine reinforced rockcrete walls eight metres high and a metre thick topped by rusted, matted nests of razor wire. Here and there are squat, unlovely bunkers housing heavy weapons emplacements and home to either small fire teams of Iron Warrior Chaos Space Marines or squads of the mad Corrupt Skitarii. Trenches four metres deep and half full of mud, offal, and stagnant water crisscross the Maze, covered in gratings or solid slabs of stone and accessible via the occasional ladder. Sections of the Maze can be opened and closed remotely by thick steel doors, which allow the Iron Warriors to herd intruders into choke points or fields of fire to better dispose of them. There are also countless traps throughout the maze, everything from simple pits and falling blocks to antipersonnel mines. Along with the dangers posed by the Maze itself, the entire complex is home to a small number of very dangerous creatures. Daemons of Tzeentch and Khorne can still be found stalking and crawling through the deadly passageways, mutable beings of pure warp-stuff who breathe searing flame or gibbering balls of teeth and claws who know only hunger.
-
-88
 
 The Iron Warriors of Warsmith Zhorisch’s retinue patrol here as well, corrupt Space Marines who spent centuries building this huge labyrinth and who know it like the back of their hand. It is they who walk the patrols, man the bunkers, and keep the entire place free of intruders. Finally, somewhere in the Maze, going about errands of its own, is a terrifying, daemon-powered war machine called a Defiler—a thing like a giant metal crab bristling with heavy guns and driven by a bound daemonic essence. In all, the Maze is an incredibly deadly and confusing place. One massive trap designed to stymie would-be thieves and intruders, and to keep the Obsidian Forge safe from prying eyes and unwanted guests so that Warsmith Zhorisch can pursue his heretical scientific and technological research in relative peace and quiet. Very few have ever entered the Maze of their own will, and no one has come out of it alive.
 
@@ -2123,8 +1961,6 @@ Despite all of its dangers and obstacles, it is not impossible to navigate the M
 
 This success comes at a price, however. News travels fast among the defenders of the Maze, and word of the Battle-Brother’s dramatic insertion via teleporter has the entire complex on high alert. Within moments of their arrival, alarms sound and troops, daemons, and Chaos Space Marines are deployed en masse to find the Kill-team and neutralise them before they reach the Forge. For every Degree of Failure incurred by the Kill-team during their Navigate (Surface) Test, no matter if they meet or exceed the requisite twelve Degrees of Success needed to make their way to the Forge, the Game Master rolls on Table 3–4: Encounters in the Maze to see what manner of trouble befalls the beleaguered Kill-team. Or, if he prefers, he can generate his own encounters using the obstacles and hazards in the sidebar above and the daemons, Chaos Space Marines, and Hereteks found in the NPC Appendix on page 129. This ensures that the Kill-team has at least one encounter with the defences or denizens of the Maze in their travels. Once the Kill-team makes their way to the Forge, they enter the plaza and encounter one final, deadly obstacle before they can enter.
 
-89
-
 <!-- page 91 -->
 
 #### IF YOU BUILD IT, BUILD IT STOUT
@@ -2134,8 +1970,6 @@ The fortifications within the Maze are built of a combination of native stone, r
 #### SETTING THE STAGE
 
 Thanks to the sheer size and complexity of the maze, a full accounting of the complex passage by passage is simply outside of the scope of this adventure. Instead, this section gives what amounts to a prospectus of the place, and is largely narrative. Navigating the Maze involves long stretches of creeping, searching, hiding, scouting, and consulting maps interspersed with short flashes of brutal violence, all of which is summed up through the extended Navigate (Surface) Test and the rolls on the Encounter Table. During game play, the Game Master should play up the deadly and claustrophobic atmosphere in the Maze. The passages are close and winding, full of debris and traps, and rarely can a Battle-Brother see more than a few dozen metres at a time thanks to the constant gloom and smog. When moving through the Maze, a passage is just as
-
-90
 
 likely to end in a blind alley or a deep pit full of caustic, polluted water as it is to dump the Battle-Brothers out into an open area teeming with daemons or protected by an entrenched assault cannon and a squad of Chaos Space Marines. Every bit of exposed metal is rusted and surfaces are covered in soot, grime, and foul, eye-watering graffiti in the heretical language of Chaos. There are also less mundane and altogether more horrible threats in the maze. While spared the full brunt of the opening of the Hadex Anomaly, Imbru nevertheless has suffered greatly beneath the heel of the Ruinous Powers, and its occupation by the forces of Chaos has changed it. While it has been centuries since the foul rites of its leaders brought the forces of Chaos here and much of their influence has waned, there is still a lingering taint of foulness about everything. The
 
@@ -2153,8 +1987,6 @@ Finally, after your arduous trial in the Maze, you stumble into a broad, rubble-
 
 When the Kill-team finally reaches the plaza at the base of the Forge, they meet the daemonic machine known as the Keeper of the Maze. When it enters the plaza, A Challenging (+0) Forbidden Lore (Daemonology) or Forbidden Lore (Traitor Legions) Test reveals the ghastly thing to be a Defiler, a blasphemous melding of daemon and machine deployed by Chaos forces as a mobile heavy weapons platform. It doesn’t notice the Kill-team at first, and the Battle-Brothers have the opportunity to take cover
 
-91
-
 <!-- page 93 -->
 
 #### THE LOST KILL-TEAM
@@ -2166,8 +1998,6 @@ before it sees them which requires an Opposed Challenging (+0) Concealment Test 
 As you watch, the Keeper moves about the plaza, lifting slabs of stone and brushing aside piles of debris as if searching for something. Occasionally, it stops and raises its claws in the air for a moment, their huge shearing blades snapping open and closed a few times before going back to its search. It brushes aside the burned out hull of what was once a Chimera as if it were a child’s toy, and as it passes within metres of your position you can hear it chittering to itself in the foul language of Chaos. It is indeed searching for something, it is searching for you, and it is only a matter of time before it finds what it’s looking for.
 
 However the battle with the Keeper of the Maze begins, whether on the Kill-team’s terms or not, it largely plays out the same way. Despite its size and bulk, the Keeper is deceptively fast and manoeuvrable, able to scuttle quickly around the plaza on its many legs and dictate the terms of an engagement. In combat, it prefers to keep the Battle-Brothers at a distance so that it can bring its numerous heavy weapons into play. Thanks to the breadth of the plaza and its raw short distance speed, the Keeper typically has no problem keeping the Kill-team at a distance equivalent to Medium Range for their weapons. While the daemon that drives this infernal machine is bestial, it’s far
-
-92
 
 from stupid. A dangerous and cunning adversary, it makes good use of cover and uses its environment, which it knows intimately, to keep the Kill-team off their stride by leading them into pits or pinning them in corners or piles of rubble with its big guns. If the Battle-Brothers manage to close to melee range with the Keeper, it proves to be every bit as dangerous up close. In melee, the Keeper uses its bulk and flashing claws to its advantage, pinning opponents with its razor tipped legs and grappling when it can. The Keeper uses its claws to both swat opponents away and crush them between their great shearing blades, and has a tendency to throw grappled opponents to the far corners of the plaza if it can so that it can bring its guns to bear again. As the Keeper fights, it keeps up a continuous, disconcerting patter of screams, howls, and blasphemous chittering. When engaging the infernal machine in melee combat, the Battle-Brothers need to succeed on an Ordinary (+10) Willpower Test or be distracted by the continuous cacophony, suffering a -5 penalty on all WS and BS Tests. The battle with the Keeper of the Maze is both extremely bloody and highly conspicuous. A protracted gun battle between a squad of highly trained Adeptus Astartes, possibly with Dreadnought support, against a chittering, howling, daemondriven artillery platform in full view of a Chaos corrupted Mechanicus Forge is sure to draw attention, no matter what precautions the Battle-Brothers take. Within 1d5+2 Rounds of the beginning of the battle, additional forces show up in the plaza to investigate, complicating the battle and putting the entire mission in jeopardy. Typically, the reinforcements are either a squad of eight Iron Warriors with Terminator support or a Magnitude 20 Horde of Corrupt Skitarii led by an Aspiring Champion of the Iron Warriors. However, the exact number and disposition of the reinforcing troops is left to the Game Master’s discretion and should depend on the Kill-team’s strength and rank, how much damage they’ve suffered, and whether or not they have Brother Szobczak in tow. Once the battle in the plaza is finished, and the Keeper of the Maze and any of its reinforcements are dealt with, the Kill-team is able to enter the Forge and begin their search for the Javar Gate.
 
@@ -2185,8 +2015,6 @@ Standing well south of the remains of Hive Rhyolus, the former capital hive of I
 
 sprawling bas reliefs depicting circuit patterns, gear trains, and other mysterious glories of the Machine God. Now, however, the Forge is a shadow of its former self. The once gleaming brass and copper facings are tarnished and blackened, and their engravings defaced. The volcanic glass from which the forge is built is cracked and faded, stained by plasma fire, pollution, and warp-stuff. The plaza at the Forge’s base, once a broad expanse of statuary and reflecting pools, is littered with debris and the remains of countless men and women. When Imbru fell, the Obsidian Forge was the last Imperial stronghold to fall with it. The long slide into chaos and ruin was foretold by readings of the Emperor’s Tarot and watched by the cold, analytical eyes of the Tech-Priests housed in the Forge. Vast stockpiles of weapons, food, medicae supplies, and other materiel were laid up in massive sealed storage chambers. The most important and delicate technologies and research data were shipped to safety off world, and the powers of the cogitators and data looms in the bowels of the Forge were turned toward calculating the likelihood of surviving a siege. The Forge itself was reinforced, with siege masters from both the Imperial Guard and the Imperial Fists consulted on the proper construction of anti-siege defences. When the days of ruin finally arrived, the Obsidian Forge was more than prepared. Tens of thousands flocked to the Forge, fleeing the destruction of the Ecclesiarchy’s chapels and cathedrals. Most were taken in, housed in chambers carved from the very living rock of the volcano, and put immediately to work operating the forges and performing labour and maintenance while the Skitarii and Tech-Priests
 
-93
-
 <!-- page 95 -->
 
 battled to defend the Forge from the onslaught of both Chaos-maddened citizenry and the daemons that clawed and gibbered at the gates. The defenders of the Forge successfully held off their attackers for what seemed like an eternity, and the walls of the Forge remained un-breached until the coming of Warsmith Zhorisch of the Iron Warriors and his retinue.
@@ -2194,8 +2022,6 @@ battled to defend the Forge from the onslaught of both Chaos-maddened citizenry 
 #### THE WARSMITH COMETH
 
 The siege of the Obsidian Forge lasted even after Imbru was consumed by the Fall. Even as their world died around them, consumed by daemons and mutants, those still left within the Forge continued to resist their attackers. Despite dwindling numbers, rapidly diminishing food supplies, little fresh water, and a severe morale problem, the Tech-Priests and the Imperial citizens they’d taken in to protect fought valiantly on. There was no hope of rescue or reinforcement and all involved knew that the only respite was death, but still they defended their walls and pushed back wave after wave of attackers. Word of the tenacity of the Imperial hold-outs spread. In the far off Eye of Terror, word of the opening of the Hadex Anomaly and the fall of Imbru reached the ear of the Warsmith. So, too, did news of the intact Mechanicus temple there and its tenacious defenders. Amused by their pathetic defences and consumed with lust over what might lie inside the Forge, the Warsmith gathered his warband and set out for Imbru to show the puny followers of the Corpse God what siege breaking really meant. Zhorisch, a grasping, greedy, and wrathful Chaos Space Marine with a near unquenchable lust for discovering hidden knowledge, jumped at the chance to walk freely in a Mechanicus forge, and with unprecedented zeal gathered his troops and set out for this new bastion of Chaos. Within a mere standard day of their arrival, the Iron Warriors broke down the Forge’s defences, slaughtered its defenders to a man, and took the labourers and Imperial citizens who were left as slaves. Warsmith Zhorisch set himself as the master of the Forge and began a long and thorough catalogue of every piece of data and all Imperial equipment that could be found. For years, the Iron Warriors worked diligently, building impregnable defences within the Forge and without, unearthing its secrets, and building for their Warsmith a well-equipped and easily defensible fortress within which he could pursue his quest for knowledge. While the prescient Tech-Priests and Forge Masters had sent the majority of the sensitive information stored within the Forge’s data looms away for safe keeping, much was left behind. Various patterns of weapons, vehicles, and other wargear previously unknown or unavailable to the Chaos Legions were here for the taking. Information regarding the materiel used by Imperial Forces in the Jericho Sector were discovered and used to devastating effect in theatres of war throughout the Segmentum by exploiting weaknesses and even, in some cases, turning the Imperials’ own equipment against them. Sadly, the glory of Warsmith Zhorisch’s labours was short lived. Soon after the completion of the fortifications known as the Maze, one of the ancient Javar Gates was discovered deep within the volcano that forms part of the Forge. Driven by his lust for knowledge and power, and with some time to spare now that his new home was fortified, the Warsmith immediately set to studying the artefact in an attempt to unlock
-
-94
 
 its secrets. Always obsessive and passionate, the Warsmith was soon consumed with his work, much to the detriment of his operations on Imbru. He became more and more reclusive, spending the majority of his time studying the artefact and performing numerous and ultimately futile experiments on it. Eventually, without the Warsmith’s strong leadership, the Chaos Space Marines slowly, inexorably fell into idleness and self-destructive pastimes. His underlings, to whom he delegated the majority of his responsibilities, fell to warring among one another over power and resources. Open warfare consumed the Forge, Chaos Space Marines died or fled the world in droves with their leaders, and all the while the Warsmith toiled away in his Forge, struggling with the puzzle of the gate while his fiefdom collapsed around his ears. As the centuries ground on, the once well-tended fortifications of the Maze and the entirety of the Forge itself have fallen into disrepair. Many things still work, the manufactories still churn out their products and the society, such as it is, still functions. However, without the strong hand and watchful eye of the Warsmith to guide things, nothing runs with the smooth efficiency that it should. As for the Iron Warriors, few are left now, but their blades are as sharp and their bolters shoot as straight as ever.
 
@@ -2223,13 +2049,9 @@ Up a broad, decorative staircase accessed from the Forge’s antechamber are the
 
 The cloisters were once home to the faculty, staff, and priesthood of the Forge as well as a rotating cast of visiting dignitaries, Tech-Priests, artificers, Techmarines, and pilgrims. Designed with only the barest of human necessity in mind, these tiny, intimate chambers are nevertheless comfortable in their own way. At least they were, before the fall of Imbru, the appearance of the Hadex Anomaly, and the coming of the Iron Warriors. Now there is little but decay and the echoing loneliness of years along with the occasional desiccated body or smashed impromptu fortification clogging a corridor. This area consists of hundreds of individual rooms on numerous floors, interspersed with common areas, chapels, and small libraries. Each individual room is just large enough for one occupant and contains a bed, a small workstation with a desk and cogitator access terminal equipped with an MIU interface, a cupboard for personal belongings and a very small and spartan necessary room. There is precious little of interest in the cloisters after so many centuries of looting and debasement at the hands of the Iron Warriors and their minions. There are, however, the cogitator access terminals in the rooms.
 
-95
-
 <!-- page 97 -->
 
 Each terminal is connected directly to the Forge’s main cogitator array, and can be used by the Kill-team to access the cogitator remotely, although the access is necessarily limited. Many of the chambers are currently inhabited by Hereteks in the service of the Iron Warriors, and they are required to spend a number of hours a day connected to their terminals to “receive the truths of Chaos.” These truths come in the form of sermons given by Warsmith Zhorisch extolling the virtues of the heretical sciences being studied within the Forge, and constant, droning plainchant in a deeply corrupt and heretical dialect of Mechanicus binary. Any Battle-Brother who connects to one of these “litany interlocutors” is overcome by an unnameable discomfort and unease, and must make a Difficult (–10) Willpower Test. Those who pass this test are unaffected, but Battle-Brothers who fail are entranced by the plainchant and constant harangue from Warsmith Zhorisch. A Battle-Brother so affected suffers 1d5 Corruption Points from the experience of listening to the twisted Magos and his blasphemous sermons. With a Challenging (+0) Tech-Use Test, a Battle-Brother can override a panel’s security functions and access parts of the Forge’s cogitator array. While the access granted through the terminals is necessarily limited, with one or more Degrees of Success on the Tech-Use Test, the Battle-Brother discovers that the battle servitors are controlled by a complex call and response code in a debased dialect of Techna-Lingua. A Battle-Brother who commits this sequence to memory can successfully answer any challenges by battle servitors throughout the Forge, which identifies him as a friend and allows him and his companions to pass the servitor unmolested. With this information, he may also attempt to take control of any servitors he encounters by making a Difficult (–10) Tech-Use Test. While the cloisters once hummed with life and learned conversation, it is now a lonesome, dusty tomb home only to haunting memories and the current corrupt inhabitants of the Forge. If the Kill-team spends any amount of time in the cloisters, they will inevitably come into contact with its current inhabitants. Hereteks, Corrupt Skitarii, members of the Iron Warriors Traitor Legion, and even the occasional daemon can be found stalking the corridors, taking their ease in a common area, or performing their dark devotions in one of the individual rooms. The Game Master can populate the cloisters with as many or as few enemies as he sees fit, depending on the current health and readiness of the Kill-team. At minimum, the Kill-team should have one relatively challenging encounter in the cloisters to keep them on their toes.
-
-96
 
 #### THE COGITATOR CHAMBER
 
@@ -2243,8 +2065,6 @@ the Forge, these speak the binary language of the Mechanicus, and will directly 
 
 Scholastic Lore (Cryptology) Test to crack through the encryption on the cogitators. If he fails, he takes 1d5 Intelligence Damage per round until either his Battle-Brothers disconnect him or his Intelligence is reduced to zero. This damage is not permanent, and can be restored through natural recovery, medicine, bionic repair, or possibly psycho-conditioning. If the Kill-team manages to disconnect their suffering Battle- Brother, and they should be quick to do so once he starts convulsing and smoking from his MIU port, he must make another Challenging (+0) Toughness Test or immediately fall unconscious. He also gains 1d5 Insanity Points thanks to having his brain scrambled by angry machine spirits. If the Battle-Brother safely navigates through the encryption, he has access to the entirety of the data stored in the cogitator array and can access many of the Forge’s mechanical systems such as its power plant and power delivery systems, security systems, and ventilation system. If the Battle-Brother connected to the cogitator array gets three or more Degrees of Success on his Tech- Use Test, he also finds evidence of the Javar Gate stored in the far recesses of the data stacks. The information is spotty and shows obvious signs of being concealed and disguised as other types of data, but it is still there. With a successful Challenging (+0) Logic Test, the Battle- Brother can piece together enough information to discover that the Javar Gate is somewhere in the industrial heart of the complex known as the Forges, that it is concealed deep in the heart of the volcano within a secret research facility, and that Warsmith Zhorisch has made this place his personal sanctum. The exact nature of any other historical
 
-97
-
 <!-- page 99 -->
 
 or technological records is left to the discretion of the Game Master, and can lead to countless other adventures if he should so choose. Unfortunately, after a few minutes working with the cogitators, the source of the strange uneasiness sensed when using terminals in other parts of the Forge becomes quite clear. The machine spirits of the Forge’s cogitator array are irrevocably corrupt now, deeply tainted by Chaos and driven completely mad. After 1d5 minutes of being connected to the cogitator array, the Battle-Brother doing the work must make a successful Challenging (+0) Willpower Test or take 1d10 points of Corruption. Every minute thereafter he gains an additional 1d5 points of Corruption until he disconnects, which requires a Challenging (+0) Willpower Test as the corrupt machine spirits are loathe to let their new plaything go.
@@ -2254,8 +2074,6 @@ or technological records is left to the discretion of the Game Master, and can l
 From the antechamber, you proceed through a number of corridors, stairwells, and hatches embossed with defaced sigils of the Mechanicus, deep into the bowels of the volcano comprising the bulk of the Obsidian Forge. After walking for what seems like kilometres, you exit onto a catwalk over the sweltering cacophony of one of the Forge’s manufactorums, a sprawling open cavern filled with conveyors, fabricators, automated plasma welders, and thousands of arcane bits of industrial machinery teeming with slaves, Hereteks, and servitors. Here and there you see the burnished gunmetal carapace armour of Corrupt Skitarii or the gleaming silver and gold livery of the Iron Warriors as they pace among the slaves, keeping order.
 
 The beating industrial heart of the Obsidian Forge, the forges burrow deep into the volcano and contain a multitude of workshops, laboratories, manufactorums, refineries, and smelters. While there is little of interest in the Forges, aside from any industrial or technological curiosities that might catch the attention of a Techmarine or other historicallyminded Battle-Brother at the Game Master’s discretion, the Kill-team needs to make their way through these hellish environs to reach Warsmith Zhorisch and the Javar Gate. The Forges are full of both slaves and the minions of Chaos, and present both physical and environmental obstacles to the Kill-team as they attempt to move through undetected. Due to the incessant din, poor lighting, and general ordered chaos in these levels, any Concealment or Silent Move Tests made in the Forges enjoy a +10 Bonus due to the relative ease of hiding and sneaking. Of course, these conditions also make any Perception based Tests such as Scrutiny and Search harder, and impose a -10 penalty on such Tests. There are four distinct areas within the Forges, the manufactorums, the furnaces, the power plant, and the concealed and dangerous private sanctum of Warsmith Zhorisch containing the Javar Gate. With any luck, the Kill-team discovered evidence of the private forge and the Javar Gate chamber, as well as a general layout of the forges through diligent and cunning use of the various cogitator access terminals or direct access to the cogitator array itself. Now they must search this industrial purgatory for the entrance to the Warsmith’s private sanctum and for a way to seal the Javar Gate forever.
-
-98
 
 The forges are by far the most heavily populated area within the Obsidian Forge complex. Thousands upon thousands of diseased and mutated slaves toil away here, driven to their deaths and discarded or rendered down to their base elements, overseen by the ruthless Corrupt Skitarii. Monotask servitors go about their business guided by the debased Hereteks in service of the Iron Warriors, and the Chaos Space Marines themselves seem to be everywhere, working, walking patrols, and making sure the work gets done and all due praise is given to the Ruinous Powers. The description for each area states how many enemies are found there, but the Game Master is encouraged to alter these numbers as he sees fit, and as suits the needs of his campaign and the relative strength and health of the Kill-team.
 
@@ -2286,8 +2104,6 @@ There are a number of storage areas scattered throughout the laboratories that h
 #### Armouries
 
 Throughout the Forge levels are a number of fortified armouries stocked with both human and Chaos Space Marine scale weapons and patrolled by squads of sharp-eyed Corrupt Skitarii overseen by Chaos Space Marines of the Iron Warriors. While most of these weapons carry a powerful taint about them, and are adorned with the blasphemous icons and slogans of Chaos, here and there an astute Battle-Brother can find weapons and equipment from before the fall tucked away in storage crates and ordnance lockers. This wargear is largely free of the taint of Chaos and the Kill-team may find it extremely useful in the near future.
-
-99
 
 <!-- page 101 -->
 
@@ -2322,8 +2138,6 @@ A un ique Combi Tool designed for repair and maintenance of cybernetic and bioni
 A brass and iron lock box bearing an unknown sigil on the lid. The lock itself is a fiendish ly complex mechanism th at requires a Hard (–20) Security Test to bypass. Once open, the Battle-Brothers dis cover a number of cybernet ic implant s set in thick red baize. There are four eyes of various colour and nu mero us d el icate looking neural implants. Even to an untrained eye, the sleek design of the augmeti cs and their obvious quality spe ak of an ci ent technologi es. The exact nature of these implants and what, if any, bonuses they may gr ant or fea tu re s they may have is left to the Game Master’s discr etion. 0 A malfunctioning elucidator that is, unb ekno wnst to the Battle-Brothers, deeply corrupted by its exposure to the wa rp energie s that washe d over Imbru in the distant past. A Chal le nging (+0) Tech- us e Te st is re quired to restore the corrup t el ucidator to working or der. Unfortunately, whenev er it is used to dec iphe r al ien or unknown langua ges, it give s su btly ina ccur at e translations whi ch may lead to uncomfortable or da ngerou s situations. In add it ion, con tinued use of th e corrupt eluc id ator begins to corrupt the mind of its user as it sl ip s he reti cal and bl asph em ou s info rmation subl iminal ly into its st range tran slat ions. After te n uses , the user must make a Challe nging (+ 0) Wil lpower Test or ga in 1d5 points of Corru ption. Onc e the initia l Corruption is ga ined, th e user gains an additional point of Corruption eve ry time th e corrup t elucidat or is us ed.
 
 9
-
-100
 
 <!-- page 102 -->
 
@@ -2387,13 +2201,9 @@ suffer a -10 to all Perception based Skill Tests such as Scrutiny or Search. Whi
 
 You descend on the lift from the shuttered blast furnace, directly into the blackened, corrupted heart of the Obsidian Forge. In a few moments you will meet the Forge’s master, the obsessive and mad Warsmith Zhorisch. What awaits you at the bottom of this dark shaft is unclear, although a vicious struggle with a powerful leader of the Iron Warriors and his equally powerful retinue is almost a certainty. For now, however, there is only the dark of the shaft and the whine of the lift mechanism. Suddenly, almost gently, the lift bumps to a stop at the bottom of the shaft and a door slides open, spilling bright white light into the shaft and bringing with it the sounds of labour and industry. You have arrived at the Warsmith’s Forge.
 
-101
-
 <!-- page 103 -->
 
 Deep beneath the forges and manufactorums and hustle and bustle of the Obsidian Forge, nestled at the very root of the volcano into which the Forge was built, lies the private sanctum sanctorum of Warsmith Zhorisch, leader of the Iron Warriors Traitor Legion on Imbru and the de-facto leader of the entire debased world. This room, a small, extremely clean and well equipped combination of laboratory and manufactorum was not built by the Iron Warriors, however. Indeed, it was already ancient when the Warsmith discovered it, built millennia in the dim past when the Jericho Sector was still young and the walls of the Obsidian Forge were first erected. For here, deep at the heart of this mighty volcano, lies a Javar Gate, one of the mysterious artefacts that is all that remains in the physical realm of the long dead Ghanathaar. Discovered by the very first Forge Master sent to Imbru from Mars to raise up a Forge in praise of the Omnissiah, the inscrutable techno-arcane artefact confounded generations of Tech-Priests and Forge Masters, and gave rise to numerous sects and cults devoted to unlocking its secrets. When Warsmith Zhorisch and his Iron Warriors broke the siege of the Obsidian Forge at the beginning of the Age of Shadow and took possession of it, the Chaos Space Marines scoured the entirety of the complex searching for secrets of the Mechanicus, and it was relatively quickly that they came upon this hidden research facility and the artefact it was built to study. As the centuries passed, the Javar Gate refused to reveal its secrets to the Iron Warriors, just as it had for millennia under the scrutiny of the Mechanicus.
-
-102
 
 #### THE GATE FLUNG WIDE
 
@@ -2417,8 +2227,6 @@ More like a man performing an annoying, slightly distasteful task than a warrior
 
 The Warsmith absolutely does not want to engage the Killteam. Not out of fear or from some sense of self-preservation, but simply because they are a nuisance and an interruption to his research, and killing them is, frankly, beneath him. If he must, however, he must, and when he joins the fray he poses quite a considerable threat to the Battle-Brothers. When he appears from his chambers with his wargear, he first takes stock of the tactical situation, makes a mental list of targets and their importance, and immediately begins firing his devastating Atomizer weapon at the most obviously powerful Battle-Brothers or those in leadership positions. For the first few Turns that he is in battle, he stays fifty or sixty metres away from the action, firing his horrible energy bolts into the fray and shouting orders at his Chaos Space Marines. While the Warsmith prefers to attack from afar with his energy weapons, he is not above getting his hands dirty in melee combat, and the wear and tear on his Chaos Space Marine thunder hammer is testament to that. If forced to engage in melee combat, the Warsmith first deploys EMP and Nova Grenades to distract and incapacitate his foes, then he wades in to their midst, pummelling them with his thunder hammer. While a proficient melee fighter, the Warsmith cares little for it, and he will disengage at his earliest convenience to continue his withering support fire with the Atomizer. If things are truly dire for the Chaos Space Marines, the Warsmith attempts to disengage from combat. If successful, he salutes his enemies and enters the active Javar Gate, leaving his remaining Chaos Space Marines to fend for themselves against the Kill-team.
 
-103
-
 <!-- page 105 -->
 
 When the Warsmith is gone, his Chaos Space Marines continue to fight and will fight to the death as they have nothing to lose now that their leader has abandoned them. When all Chaos Space Marines and the Dreadnought are dead or otherwise incapacitated, the Kill-team finds themselves alone in the Forge, the Hereteks having fled during the battle with their servitors, and must now find a way to destroy the obviously active Javar Gate before anything comes through it. Throughout their scouring of the Obsidian Forge, the Killteam should have discovered a number of ways to neutralise the threat of the Javar Gate, most of which involve blowing up the Obsidian Forge or causing a volcanic eruption. Once the destruction of the Gate is set in motion, all that remains for the Kill-team to do on Imbru is to return to the plaza, activate their Teleport Homers and wait for the Ultima Ratio to extract them.
@@ -2426,8 +2234,6 @@ When the Warsmith is gone, his Chaos Space Marines continue to fight and will fi
 #### WARSMITH ZHORISCH
 
 Ancient nearly beyond reckoning and a master of scientific and technical pursuits as well as a cunning practitioner of the art and science of siege warfare, Warsmith Zhorisch is truly a force to be reckoned with. A member of the original Iron Warriors Legion raised up by Perturabo, the Warsmith was initially a pre-heresy precursor of the modern Techmarine, a highly trained fighting engineer. Born and raised on the Iron Warriors’ home world of Olympia, young Zhorisch was chosen for Legion service and sent for training on Mars. While never outstanding as either a warrior or enginseer, during the Great Crusade he proved himself competent enough and showed a dogged perseverance and real gift for leadership. He served with distinction, rose through the ranks, and was wholly dedicated to his beloved Primarch. As the Legion slowly fell into bitterness and treason, he gleefully followed his leaders in rebellion against the Emperor. Zhorisch saw action at many of the bloodiest battles during the Horus Heresy, patching up Legion heavy armour during the Drop Site Massacre, and smashing fortifications on Yarant and Vanaheim. He fought the Imperial Fists in the killing trenches of the Iron Cage with distinction, proving to be a persistent and implacable foe. Over the millennia following the Horus Heresy, he rose in power with guile and cunning, eventually reaching the rank of Warsmith and leading his own warband. As a Warsmith, he developed his well-known lust for hidden knowledge, leading many a campaign of terror against unsuspecting Imperial worlds in pursuit of secrets both academic and technological. When he was given the chance to take the Obsidian Forge at Imbru and loot what he believed to be a treasure trove of Imperial secrets, he immediately accepted the task. In the aftermath of his invasion, he found all that he was looking for and more. Not only did he have the entirety of an Imperial forge to sift through, but it was a forge with a curious secret, one of the ancient xenos artefacts known as Javar Gates. Now, after centuries of study and experimentation, the Javar Gate has come to life, much to the delight of the Warsmith.
-
-104
 
 ## REWARDS
 
@@ -2459,8 +2265,6 @@ The Ultima Ratio transitions from warp into a dead system somewhere coreward of 
 
 Immediately before their transition from the warp, the chief astropath aboard the Ultima Ratio received a distressing vision from his brethren in Watch Fortress Erioch; a vision of possible futures of death and chaos. Yet the vision contained an ember of
 
-105
-
 <!-- page 107 -->
 
 #### SHORT COMMONS
@@ -2468,8 +2272,6 @@ Immediately before their transition from the warp, the chief astropath aboard th
 Since time is of the essence, the Kill-team has no time to return to Watch Fortress Erioch. All is not lost, however, and the Battle-Brothers need not fear lacking the basic necessities to carry out their Mission. While she is indeed small and carries a light complement, the Ultima Ratio is still a fighting ship and has numerous armouries and magazines to serve the needs of her chapter serfs and those Battle-Brothers stationed aboard. At the beginning of this Mission, during the Requisition phase, the Kill-team can draw on the Ultima Ratio’s resources to fit themselves out for their trial ahead. Each member of the Kill-team can automatically replenish their supplies of basic ammunition for every weapon they carry without any Requisition cost. They can also avail themselves of the Ultima Ratio’s enginseers and the tools and equipment in the enginarium to affect repairs of their armour and equipment, as well as the ship’s sickbay to get patched up from their fight on Imbru. For everything else, the Kill-team is welcome to search the armouries but may not find exactly what they are looking for. The Ultima Ratio’s armouries contain all basic Astartes ranged and melee weapons, ammunition, and wargear up to a Requisition Cost of 30. A Battle-Brother who succeeds on an Arduous (–40) Search Test while poring through the armouries and magazines can find one exotic or rare weapon or piece of wargear with a Requisition Cost of up to 60. The nature of this weapon is solely up to the Game Master’s discretion. By the time they reach Watch Station Belarius, the Kill-team should be fully healed, their equipment repaired, and they should be ready for action.
 
 hope, a possible path down which only the Kill-team can tread, to the defence of all. During the Kill-team’s time on Imbru, those Ghanathaar who were able and in control of their mental faculties escaped from their prisons in the warp with the help of their Tau minions and are now at large in the Jericho Reach. These few dozen Ghanathaar, the last remaining individuals of their race existing in realspace, are gathering at a lost Deathwatch Watch Station, deep within the Hadex Anomaly, where they might consolidate their strength in one final attempt to bring about the revenge they so greatly desire. At Watch Station Belarius, the Ghanathaar have harnessed the rampant Warp-energy of the anomaly and twisted the technology of the Watch Station itself, combining them into a horrific device of pure blasphemy. Should they activate this infernal construction, the resultant pulse of warp-energy would send a shock wave through the Immaterium, shattering all the remaining Javar Gates and freeing the remaining Ghanathaar trapped inside. At the same time, the very fabric of space within the Jericho Reach would be ripped apart, and the Hadex Anomaly would expand a hundred-fold to engulf the entire area. To stop this from happening, the Battle-Brothers are ordered to travel into the Hadex Anomaly itself. Their instructions are to infiltrate the long lost Watch Station and destroy it,
-
-106
 
 in an effort to bring an end to the diabolical xenos plan that threatens to destroy the entirety of the Jericho Reach. On this mission, the Kill-team has no support from the Deathwatch or any allies in the Imperial Guard or Imperial Navy. They are on their own, again, deep in the Hadex Anomaly and tasked with executing nothing short of a miracle. To fulfil their orders and save the Jericho Reach, the Kill-team needs to muster every ounce of their skill, battle prowess, and strength of will. There is no chance to resupply or to requisition new wargear, aside from what little the Ultima Ratio may be able to offer from her armouries, or to make more than the most basic of mission plans before they go into action. The Battle- Brothers are on their own, and must go into the fray with what they have. Included among the astropathic utterances is a frantic, yet disturbingly well-detailed sketch of the Watch Station’s layout. Throughout the text, recorded in sharp, almost tortured script, are numerous strings of meaningless symbols and numbers. The scribes of the astropathic choir has marked these as access codes and ciphers both specifically linked to the watch station as well as ancient codes used by the Deathwatch from the time the station was still active. Urgent bursts of scrawl scattered throughout the record and accompanied by splotches of what appears to be blood, proclaim, “The plasma furnaces... white fire! Such glorious flame... freed from its bonds... purify the filth of the xenos heresy! Leave not the relics of the past! Lore lost for all time... get it back!” These passages are heavily annotated with the notes of scribes and interpreters from the astropathic choir, describing the countenance of the grizzled Forge Master, Harl Greyweaver. The annotations declare that these particular visions are likely sent by the Forge Master, perhaps they are of some import. With the cryptic information from Watch Fortress Erioch, the possible pass codes, and with what materiel the Ultima Ratio’s armouries and magazines can provide, the Kill-team is as well prepared and provided for as can be hoped for on such short notice.
 
@@ -2501,8 +2303,6 @@ If the Kill-team left Watch Fortress Erioch with Brother Szobczak and he survive
 
 Watch Station Belarius was once one of the most coveted assignments for a Deathwatch Battle-Brother. It was newly constructed and located near the beating heart of the Sector, but well removed from it and isolated in its system. This arrangement allowed a Battle-Brother solitude for his contemplations and devotions but also kept him close enough to the sector capital at Verronus and many important warp routes that he and his Kill-team could respond to threats at a moment’s notice. For centuries, the Battle-Brothers of Watch Station Belarius stood vigil over the sector’s core worlds, their Killteams always ready to respond to xenos activity at a moment’s notice. Unfortunately, when the Fall came, the Battle-Brothers stationed at Watch Station Belarius were simply overwhelmed by the sheer number and force of the Daemons screaming in from the Empyrean. When the Hadex Anomaly opened and spilled the raw energies of the warp into the Jericho Sector, it all but engulfed Watch Station Belarius. In an instant, most of the Watch Station’s inhabitants, chapter serf and Battle-Brother alike, were mutated or killed outright by the intensity of the warp energies. Those who survived this initial onslaught were left alone and cut off from all support to defend the Watch Station from the hordes of slavering daemons and warp entities that swarmed into Belarius, devouring all before them. The end came quickly for these few beleaguered defenders, quickly but not painlessly. There was a general slaughter in the corridors and compartments of the Watch Station. The Battle-Brothers and remaining chapter serfs fought to the last, and the Watch Commander took his own life as his body twisted and mutated before his very eyes. One final Astropathic transmission was received by Watch Station Midael seventy-two Terran standard hours after the first arrival of the Anomaly, a short message that stated simply, “We are holding our own.”
 
-107
-
 <!-- page 109 -->
 
 For decades the Watch Station stood silent, the bodies of its defenders slowly turning to dust and its corridors stalked by gibbering, howling daemons. Its chapels were debased, its towers cast down, its armouries and reliquaries looted, and all reference to the God-Emperor defaced or simply erased from existence. Eventually, the tides of Chaos receded and the daemons abandoned their charnel playground, leaving behind destruction, dust, and ghosts. Watch Station Belarius hung there in its orbit for centuries, stricken from the list of active Watch Stations and declared lost with all hands, the station and the system in which it was anchored fell into obscurity and was forgotten.
@@ -2510,8 +2310,6 @@ For decades the Watch Station stood silent, the bodies of its defenders slowly t
 #### BEST SERVED COLD
 
 Watch Station Belarius is now poised to play a pivotal role in the history of the Jericho Sector after centuries of lonely obscurity, but not in a way in which its original architects envisioned. Unbeknownst to its original builders or any of the Battle-Brothers who stood vigil there, the star system in which the Watch Station is based shares a curiously close relationship with the warp. The veil between realspace and the Empyrean is dangerously thin, so thin, in fact, that Librarians stationed at Belarius often commented that their gifts were more powerful, sometimes dangerously so, and easier to use while in system. It was the tenuous nature of this separation between realspace and warp that attracted the Ghanathaar here millennia ago. Throughout the time of their ascendency and rule over what would become the Jericho Sector, the system in which Watch Station Belarius orbits was a holy place to the
-
-108
 
 Ghanathaar known as Ha’ahga S’aal, home of the gods. The natural beauty of its dust clouds and the ease with which they could commune with their gods brought Ghanathaar pilgrims here from all across this sector of space. At the end of their reign in the Jericho Sector, as their empire was crumbling around them, the Ghanathaar leadership chose this holy system as the site for one of their warp gates. The gate they placed here was unusually large, built within a pressurised sphere in an asteroid close to the star. Now the Ghanathaar have returned to their holiest site in their hopes of visiting an apocalypse on the Jericho Reach and seeking their revenge. Their plan is as simple as it is catastrophic. Throughout the time in which the Ghanathaar were gathering their strength for their return and seducing Aun’O Ea KarHe’Or, they had their new Tau allies scouring the Jericho Reach, tracking down the Javar Gates and scouting the remains of their once great empire. When the Tau were sent to scout the holy Ha’ahga S’aal, the Ghanathaar were at first furious at the desecration of their holy site by the hated Deathwatch. Eventually, though, cool heads prevailed among the Ghanathaar and they decided to use this turn of events to their advantage. The Tau were asked to secure the Watch Station they discovered there, search it for anything of value, and bring it back to operational status. The Tau did as they were asked and, during the process of securing the station, they found in the deepest, most hardened armoury a dozen Astartes Vortex Torpedoes. Truly frightening weapons designed to tear holes in realspace upon detonation, the Tau catalogued them and left them where they were, sealed away in their huge storage lockers.
 
@@ -2531,8 +2329,6 @@ The reconnaissance Thunderhawk moves swiftly and silently through the perpetual 
 
 As soon as the Kill-team disembarks the Thunderhawk, it lifts off and retreats to a predetermined staging area on an asteroid within quick reach of the Watch Station. The Killteam’s first order of business should be finding the nearest airlock and gaining entrance to the watch station. A quick look at the map and a Challenging (+0) Navigation (Surface) Test shows the Battle-Brothers a very likely looking entry
 
-109
-
 <!-- page 111 -->
 
 #### A TIGHT SQUEEZE
@@ -2540,8 +2336,6 @@ As soon as the Kill-team disembarks the Thunderhawk, it lifts off and retreats t
 If Brother Szobczak is with the Kill-team, it quickly becomes clear to all involved that the venerable brother will never fit through the standard airlocks, such as the one patrolled by the Broadside battlesuits. This puts the Kill-team in a bind and requires them to do some creative thinking. One option is to look for an oversized airlock used to move cargo to and from voidships, a task that requires a Difficult (–10) Search Test and runs the risk of being spotted by more patrolling battlesuits. Another option is to steal aboard through one of the massive, open ship hangars that dot the station here and there. The difficulty of this task is left to the discretion of the Game Master, but should reflect the placement of the hangar and what, if any, enemy activity is occurring within.
 
 point a few hundred metres from their position. While there is some small amount of gravity on the station’s hull, it is very faint and the conditions still count as zero gravity for reasons of movement and combat. Battle-Brothers who had the foresight to fit their power armour with magboots aboard the Ultima Ratio see all penalties for moving and fighting on the station’s hull reduced by half per the rules for magboots outlined on page 171 of the DEATHWATCH Core Rulebook. There is also the added complication of the stellar dust for the Kill-team to deal with while on the station’s hull. The dust is quite thick around the station, attracted by its gravity and electro-magnetic radiation leakage, and reflects and distorts the light from the system’s star in a way that is quite distracting. Sight range while on the station’s hull is reduced by half, and all Perception based Skill Tests are made at a –10 penalty. The swirling dust also interferes with communication, reducing the range of all vox systems and micro-beads by half. As the Kill-team approaches their entry point, they observe two of the bulky Tau battlesuits that they saw during their approach in the area. Quick thinking and an Ordinary (+10) Concealment Test allow the Battle-Brothers to seek cover before the battlesuits notice them. Failing this test draws the attention of one of the battlesuits, which approaches the Killteam’s position while its partner covers it from afar. If the Killteam manages to go to ground without drawing attention to themselves, a Challenging (+0) Forbidden Lore (Xenos) Test reveals that these are Broadside-class battlesuits— plodding, heavily armoured suits armed with sophisticated auspex systems and an array of very heavy, long-range antiaircraft weapons. Observing the suits for a moment, the Killteam sees that the battlesuits are walking a patrol route that keeps them well within sight range of the airlock, and that they are accompanied by two of the ubiquitous Tau drones. The Kill-team is faced with a choice here. They can engage the battlesuits, who haven’t noticed them yet, and attempt to neutralise them quickly and relatively quietly, or they can search the station for another entrance. Finding another entrance requires another Challenging (+0) Navigation Test, as well as an opposed Ordinary (+10) Silent Move Test vs. a Difficult (–10) Awareness Test to leave their
-
-110
 
 hiding places unnoticed by the Tau. If they choose to engage, the battlesuits are accompanied by one shield drone and one targeter drone, and the profiles for all three units can be found on page 140. The Broadside battlesuits fight as a team, covering each other and overlapping their fire to create truly lethal fire lanes and bringing an incredible and punishing amount of ordnance down on the Kill-team. While extremely deadly at range, if the Battle-Brothers can close to within pistol range (30m) of the Broadsides, they have extreme difficulty bringing their heavy guns to bear. This, combined with their slow and awkward movements make them easy fodder for a dedicated Kill-team at close range. If they do engage, either by choice or accident, the Kill-team must strike hard and fast, for if the battlesuits are not neutralized within five rounds, they call for reinforcements, and a squad of four Crisis battlesuits comes to their aid in 1d5 rounds. This also alerts the station that there are intruders, which can add further complications to the Kill-team’s mission as the Game Master sees fit. It is important to note that the thick clouds of stellar dust make combat difficult, and fighting on the station’s hull counts as fighting in fog, mist, or shadow which incurs penalties as outlined on page 248 of the DEATHWATCH Core Rulebook. Once the Kill-team gains access to an airlock, either by destroying the patrolling battlesuits or simply finding a different entrance, they must now get the airlock open. If their code does not work (see the Ancient Keys sidebar earlier in this section), opening the airlock requires a Challenging (+0) Tech-Use Test. If the Test succeeds, the Battle-Brothers gain entrance to the station and they can proceed to the next section. If the Test fails, the security system goes into lockdown mode and its machine spirits refuse to take any input for ten minutes. If the Tech-Use Test fails by three or more Degrees of Success, the security system goes into permanent lock-down and an alarm is sounded that summons six Tau Fire Warriors that arrive in 1d5 minutes inside the station to investigate the alarm.
 
@@ -2562,8 +2356,6 @@ The Kill-team is now aboard Watch Station Belarius, and their target is within r
 The Kill-team is now working against the clock. To ratchet up the tension and give the Kill-team the feel of actually struggling against rapidly diminishing time, the Game Master is encouraged to use the rules for narrative countdowns presented on page 379 of the DEATHWATCH Core Rulebook.
 
 him the health of the ancient station and its subordinate systems, and the general well-being of its machine spirits. This basic access also grants control over the station’s damage control systems. For every degree of success the Battle-Brother gains on his Tech-Use test past his initial success, he gains access to one additional system via the terminal. Each system is accessed in order, not by random chance, so the more the Battle-Brother placates the machine spirits, the more access he gains to the system. • Security: The Battle-Brother is connected to the many pictstealers and motion sensors scattered about the station, both within and on the hull. He can also activate or deactivate any locks or alarms controlled by the security system and open or close any automated hatches or blast doors. • Life Support: Access to all life support systems including air re-circulators, water purification systems, and all heating, cooling, and ventilation systems aboard. •Power: Provides the Battle-Brother with access to the station’s power grid. With this level of access he can redirect power to and from different sections of the station,
-
-111
 
 <!-- page 113 -->
 
@@ -2597,8 +2389,6 @@ A Tau Commander ac comp anied by eight Fire Warriors, a Shield Drone, four Gun D
 
 causing all manner of mayhem. It is important to note that the Battle-Brother cannot set the power plant to overload from this terminal. That is an action that requires him to be physically present in the generatorium to wrangle personally with the power plant’s machine spirits. •Defence Systems: Limited access to the station’s external defence systems including its void shields and all anti-ship and anti-ordnance weapon systems mounted on the hull. This access does not allow the Battle-Brother to load or fire the weapons, but does give access to data outlining their current operational status as well as a detailed inventory of the station’s magazines. Thankfully, unlike the cogitator array on Imbru, the station’s cogitators and the machine spirits that call them home have not been corrupted by the touch of Chaos. Thanks to this small miracle, a Battle-Brother connecting to the station’s terminals does not risk his immortal soul in doing so. Once the Battle-Brothers spend any length of time connected to the cogitator terminal, it becomes clear that the situation aboard the station is quite dire, and the Ghanathaar’s plans are moving along more quickly than anticipated. No matter the level of access attained on the Tech-Use Test, the Battle- Brother working on the cogitator terminal comes across some shocking information. The first is that six pieces of ordnance, torpedo warheads that by their description can only be vortex warheads, have been removed from their magazine and transported to Hangar 13—one of the station’s largest hangar bays. How these devastating weapons came to be aboard the station in the first place, and just how much the Ghanathaar or the Tau understand about their operation, is not made clear
 
-112
-
 in any data the Battle-Brother can find, but what is clear is that the Ghanathaar are using the warheads in some fashion to power their device. The second is that the Ghanathaar have issued a call to assemble themselves and all of their Tau lackeys in that same hangar in four standard hours. A moment’s consideration tells the Battle-Brother that both of these events are related to whatever blasphemous sorcery the Ghanathaar have planned for their final revenge. It should also galvanize the Kill-team and spur them to quick and decisive action as each minute that passes now brings them, and everything in the Jericho Reach, one step closer to oblivion. The Game Master should impress upon the Killteam the importance of haste now, and make a concerted effort to discourage delay and dithering through use of tense narrative and creative time-keeping.
 
 ## PLACES OF INTEREST
@@ -2621,13 +2411,9 @@ valiant Deathwatch Librarians in the fullness of their glory, smiting the intrud
 
 The towering, crystalline structure of the station’s main cogitator array runs floor to ceiling through this massive chamber. Thirty metres tall and shot through with glittering, multicoloured lights that flash and twinkle and trace patterns in the crystal like quicksilver. Everything in the cogitator chamber is pristine, the red lacquer and burnished brass that covers every surface gleaming as if an army of chapter serfs just finished their work with brick dust, polishing compound, and soft cloths. Truly a monument to the gifts of the Omnissiah, it appears that the cogitator
 
-113
-
 <!-- page 115 -->
 
 array survived the stations desecration with no lasting effects. The cogitator accepts any cipher or code the Killteam cares to give it, and provides them with a wealth of information from its near bottomless well of data. Two problems present themselves immediately, however. The first is that there is more data available via the cogitator than the Battle-Brothers can carry. This means that they must choose what to take and what to leave behind with great care. The second problem is that age and long disuse has confused the cogitator’s machine spirits, and the data is so disorganised and in so many different formats and languages that it takes a heroic effort indeed just to make sense of it. Filtering this confused mess of data takes time, which is in very short supply, and much skill in the ways of the Mechanicus. A Battle- Brother harvesting data from the bewildered cogitator must make a Difficult (–10) Tech-Use or Logic Test to make any kind of sense of what information the poor machine possesses. Succeeding on the Test gives the Battle-Brother a fair bit of important information worth one point of Renown for each member of the Kill-team once it is analysed at Watch Fortress Erioch. For every two Degrees of Success above the initial success, the Battle- Brother gains enough additional important information from the cogitator that the Kill-team members gain an additional point of Renown.
-
-114
 
 #### THE ENGINARIUM
 
@@ -2663,8 +2449,6 @@ When the Kill-team reaches the enginarium at last, they are confronted by the le
 
 and equipped. For these warriors, use the profile for the Tau Commander on page 365 of the DEATHWATCH Core Rulebook with their Ballistic Skill and Willpower reduced by –10 and their Wounds reduced by half. In addition, the Shas’O has two Fire Warriors for each Battle-Brother in the Kill-team (three for Szobczak, if he is present), three shield drones, and a Horde of Gun Drones with a Magnitude of 20. These Tau and their commander are extremely cunning and will stop at nothing to prevent the Kill-team finishing their mission. Due to the presence of the many Ghanathaar and their powerful ritual, each Tau warrior here is fully under the mind control of the mad xenos and fights to the death as is expected of him. In addition, the eddies of warp energy created by the device at the centre of the ritual have caused time and space to flow entirely out of sync. As the Tau are being controlled by the Ghanathaar—beings grown accustomed to the erratic flow of the Warp—they are little troubled by the phenomenon. The Battle- Brothers, however, have to deal with time itself stuttering and stopping altogether without warning. As such, each player, on their turn in the Initiative order each round, must roll a d5 and consult Table 3–9: Warp-Time Effects. If Brother Szobczak is present, the Game Master should feel free to include the Dreadnought in the time-altering phenomenon or not, as is most convenient for the flow of the combat. When the Tau are eliminated, read the following aloud:
 
-115
-
 <!-- page 117 -->
 
 Shas’O Mai falls to his knees before you, his battlesuit battered, smoking, sparking from a thousand bolt holes and gaping slashes. He struggles for a moment with the collar of his battlesuit, manages to remove his helmet, and promptly discards it. His alien face is bloody, wracked with pain and regret and the damage done to him by the Ghanathaar’s psychic control. He spits a mouthful of blood at you, and with his dying breath says, “You… fools. It would have been… beautiful.” With that he pitches forward to the deck and expires, a pool of blood spreading beneath him. There is no time to celebrate, however. You have only minutes, perhaps not even as long, to destroy the watch station and end the Ghanathaar threat once and for all.
@@ -2672,8 +2456,6 @@ Shas’O Mai falls to his knees before you, his battlesuit battered, smoking, sp
 With the Tau Commander and his personal troops dead, nothing stands between the Kill-team and their final target. All resistance is gone, the remainder of the Tau are currently in the hangar with the Ghanathaar, being drained of their life force to fuel the final treachery of the mad xenos. A treachery that now, thanks to the Battle-Brothers, has no hope of bearing fruit. Unfortunately for the Battle-Brothers, the altered flow of time and space caused by the Ghanathaar ritual now prevents them interacting with the xenos directly. While the Battle-Brothers can look upon the actions of the Ghanathaar from afar—from atop a gantry within Hangar 13 or through a pict-stealer display in the enginarium itself—the roiling warp-energy of the partially active device has twisted time and space to such a degree that the Battle-Brothers are unable to approach closer than several hundred metres distant. What is required now is for a Battle-Brother to entreat with the machine spirits of the generatorium, and convince them that their self-sacrifice ultimately serves the Emperor and furthers the goals of mankind. To do this, a Battle-Brother must interface with the cogitators that run the generatorium and succeed on a Difficult (–10) Tech-Use Test. Success on this test means that the Battle- Brother overrides the fail safes and convinces the machine spirits to destroy themselves for the good of the Galaxy and the Imperium. Failure means that the Battle-Brother isn’t convincing enough, and can try again, at a cumulative –5 penalty to his Tech-Use Test. Once the task is done, alarms sound throughout the station as the plasma generators overheat and go critical. The Battle Brothers have only a few minutes to hail the Thunderhawk, make their way to an airlock, and escape the doomed station with their lives. Once the Kill-team is aboard the Thunderhawk, the pilot wastes no time with pleasantries. He seals the hatch and, before the Battle- Brothers are secured, he buries the throttles and flies as fast as he can for the Ultima Ratio at her anchorage. As the Battle-Brothers flee in the Thunderhawk, read the following passage aloud:
 
 You watch as the ancient, doomed Watch Station recedes in the viewport. You watch the hull shudder, blister, then erupt with the released fury of the massive plasma reactors. The station splits like a rotten fruit, spilling fire into the void and tearing the ships moored there to pieces. In an instant the station is gone, and with it the Ghanathaar and many of the Jericho Reach’s Tau. A moment later the Thunderhawk shudders violently as it is hit by the rapidly expanding shock wave, turning end for end and tossing you around the cabin. Then, like a great behemoth drawing an enormous breath, the fire, smoke, plasma, and atmosphere created by the reactors is all pulled inward. The devastation seems to have been pulled through a ragged tear in existence and, like that, is gone. Soon it is over and the pilot regains control of his ship.
-
-116
 
 ## REWARDS
 
@@ -2717,8 +2499,6 @@ A man of humble origins, General Othram idealises Ebongrave and is utterly loyal
 
 Movement: 3/6/9/18 Wounds: 18 Armour: Mesh Woven Dress Uniform (Arms 3, Body 3, Legs 3). Skills: Awareness (Per), Climb (S), Command (Fel) +20, Common Lore (Imperium, War) (Int) +20, Deceive (Fel), Evaluate (Int), Intimidate (S) +10, Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Scholastic Lore (Tactica Imperialis) (Int) +20, Swim (S). Talents: Air of Authority Traits: Touched by the Fates (3). Weapons: Power sword (1d10+8 E; Pen 6; Balanced, Power Field), Compact Laspistol (15m, S/–/–; 1d10+1 E; Shots 15; Reload Full; Reliable). Gear: Medals and marks of rank, data-slate, personal encrypted comm-link.
 
-117
-
 <!-- page 119 -->
 
 #### LORD GENERAL REILA VANN
@@ -2744,8 +2524,6 @@ These cold-hearted soldiers are the dedicated police force of the Black Zone. Th
 45 40 40 40 35 40 35 40 30
 
 Movement: 3/6/9/18 Wounds: 15 Armour: Flak Armour with Helmet (AP 5). Skills: Awareness (Per), Carouse (T), Ciphers (War Cant) (Int), Lore: Common (Imperium, Imperial Guard, War) (Int), Deceive (Fel), Dodge (Ag) +10, Interrogation (WP), Intimidate (S) +10, Search (Per), Scrutiny (Per) +10, Speak Language (Low Gothic) (Int), Swim (S), Survival (Int). Talents: Iron Jaw, Jaded, Nerves of Steel, Resistance (Fear), Swift Attack. Weapons: Purgation-Pattern Lascarbine (60m; S/3/–; 1d10+4 E; Pen 0; Clip 40; Rld 1 Full, Reliable), Ebon Truncheon (1d10+7 R; Pen 2; Unbalanced). Gear: Vox and rebreather built into helmet.
-
-118
 
 #### KROOT OF THE SYAL KINDRED
 
@@ -2797,8 +2575,6 @@ The leader of the Four Pillars Refugees looks haggard beyond his years. He relie
 
 Movement: 3/6/9/18 Wounds: 14 Armour: None. Skills: Awareness (Per) +10, Carouse (T), Charm (Fel) +10, Command (Fel) +20, Deceive (Fel), Dodge (Ag), Literacy (Int), Lore: Common (Imperium, Jericho Reach, War) (Int), Lore: Scholastic (Heraldry, Imperium) (Int), Scrutiny (Per) +10. Talents: Air of Authority, Master Orator. Weapons: Combat Knife (1d5+6 R, Primitive), Laspistol (30m; S/–/– ; 1d10+2 E; Pen 0; Clip 30; Rld Full; Reliable). Gear: Battered family emblem.
 
-119
-
 <!-- page 121 -->
 
 #### FOUR PILLARS DESERTER
@@ -2824,8 +2600,6 @@ The ageing supervisor of the Javar Prime spaceport cares for little these days e
 29 31 25 28 25 35 35 40 18
 
 Movement: 2/4/6/12 Wounds: 10 Armour: None. Skills: Awareness (Per), Lore: Common (Imperium) (Int), Deceive (Fel) +10, Intimidate (S) +20, Speak Language (Low Gothic) (Int). Talents: Jaded. Weapons: Weathered Laspistol (30m; S/–/–; 1d10+3 E; Pen 0; Clip 30; Rld Full, Reliable), Cane (1d10 I; Pen 0). Gear: Clipboard. Insanity: Wirth has 45 Insanity Points. This means that he does not take Fear Tests for anything with a Fear Rating of 2 or less.
-
-120
 
 #### ENGINSEER AESOPH
 
@@ -2889,8 +2663,6 @@ These misguided individuals have been lured to treachery by the honeyed words of
 
 Movement: 3/6/9/18 Wounds: 11 Armour: None . Skills: Awareness (Per), Lore: Common (Imperium), Deceive (Fel), Shadowing (Ag), Silent Move (Ag), Speak Language (Low Gothic) (Int). Weapons: Combat Knife (1d5+6 R; Pen 0), Las Pistol (30m; S/–/–; 1d10+2 I; Pen 0; Clip 1; Rld 5 Full). Gear: Tome of heretical Tau doctrine.
 
-121
-
 <!-- page 123 -->
 
 #### DREM
@@ -2904,8 +2676,6 @@ This minor crime boss has survived fire, famine, and earthquakes. He will do wha
 35 35 30 35 35 40 40 35 40
 
 Movement: 3/6/9/18 Wounds: 14 Armour: Flak Vest (AP 4 Body). Skills: Awareness (Per), Carouse (T), Charm (Fel), Command (Fel), Deceive (Fel) +10, Dodge (Ag), Lore: Common (Imperium, Underworld) (Int), Lore: Forbidden (Xenos) (Int), Intimidate (S), Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int). Talents: Deadeye Shot, Die Hard, Good Reputation (Underworld), Jaded, Lightning Reflexes, Sprint. Weapons: Combat Knife (1d5+3 R; Pen 0), Las Pistol (30m; S/–/–; 1d10+2 I; Pen 0; Clip 1; Rld 5 Full). Gear: Absolutely nothing incriminating.
-
-122
 
 #### CARRION FEEDER SWARM
 
@@ -2969,8 +2739,6 @@ These Kroot handlers direct the power of the Great Knarloc and commonly fire wea
 
 Movement: 4/8/16/32 Wounds: 13 Armour: Hide Armour (Body 2; Primitive). Skills: Acrobatics (Ag), Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Speak Language (Kroot, Tau) (Int), Tracking (Int), Survival (Int), Wrangling (Int). Talents: Leap Up, Lightning Reflexes, Sprint. Traits: Eaters of the Dead, Fieldcraft, Natural Weapon (Beak), Unnatural Strength (x2). Weapons: Kroot Rifle (110m; S/–/–; 1d10+5 E; Pen 1; Clip: 6, Rld: 2 Full; in melee (1d10+6 R; Balanced)), Kroot beak (1d5+10 R; Pen 0), Kroot Bolt Thrower (one per beast) (60m; S/–/–; 2d10 X; Pen 0; Clip 20; Rld 5 Full; Blast (4)). Gear: Goad†, harness of trophies and spare clips. †Goad: As a Half-Action a Handler may use the goad to induce the beast to take a Willpower Test as per the Stampede Trait rule, as modified by the Great Knarloc’s Irascible rule above.
 
-123
-
 <!-- page 125 -->
 
 ## CHAPTER II: ASSAULT ON JAVAR NIL
@@ -3000,8 +2768,6 @@ Palatine Ariel is a veteran of countless wars against the enemies of the Emperor
 50 55 40 50 40 32 31 60 55
 
 Movement: 4/8/12/24 Wounds: 22 Armour: Sororitas Power Armour† (Head, Arms, Legs: 10; Body: 11). Skills: Awareness (Per) +10, Charm (Fel), Command (Fel) +20, Dodge (Ag) +10, Literacy (Int), Lore: Common (Ecclesiarchy +20, Imperial Creed +20, Jericho Reach) (Int), Lore: Forbidden (Heresy) +10, Lore: Scholastic (Imperial Creed +10), Performer (Singer), Scrutiny (Per), Search (Per), Secret Tongue (Sororitas War Cant) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Ambidextrous, Arms Master, Hatred (Heretics, Psykers), Hip Shooting, Holy Light, Flame Weapon Training (Universal), Good Reputation (Ecclesiarchy), Hand of the Emperor, Lightning Attack, Master Orator, Mighty Shot, Pistol Training (Bolt), Pure Faith, Resistance (Fear, Psychic Powers), Seal of Purity, Strong- Minded, The Unforgiving Blade, Two-Weapon Wielder (Ballistic, Melee), Unshakeable Faith, Wrath of the Righteous.
-
-124
 
 Traits: Touched by Fates (4). Weapons: Master-Crafted Godwyn De’Az Pattern Bolter (90m; S/2/–; 1d10+9 X; Pen 4; Clip 30; Rld Full; Reliable, Tearing), The Blade of Condemnation†† (1d10+13 R; Pen 7; Balanced, Power Field, Sanctified). Gear: Chaplet of the Ecclesiarchy, Litanies of Faith. †Sororitas Power Armour: Adds +10 to Strength, +5 to BS. Does not increase Size. Heavy Weapons count as Braced. ††The Blade of Condemnation: The Blade of Condemnation is Master-crafted, and thus adds +10 to WS Tests.
 
@@ -3045,8 +2811,6 @@ Retributors are the heavy weapons specialists of the Adepta Sororitas. To repres
 
 All Faith Talents require expenditure of a Fate Point to activate. The effects last for one encounter. Master Orator may be used to increase the number of affected allies (where applicable). •Pure Faith: The character has access to Faith Talents. They may spend a Fate Point to avoid taking a Fear Test. •Holy Light: The character burns with a bright inner light. Melee and Point Blank attacks against the character are at –20; Long and Extreme Range are at +10 to hit. Creatures with 20 or more corruption points, daemons, and psykers within 5 metres of the character suffer 1d10 E each Round to their least armoured location. •Seal of Purity: The character can spend one hour drawing a blessed seal. Once completed, no daemon or creature of the warp can cross it nor disturb it. Psychic powers used by daemons cannot cross the seal. •Wrath of the Righteous: The character and a number of allies up to her Fellowship Bonus increase all melee damage by 1d5, and trigger Righteous Fury on a roll of 9 or 10. •Hand of the Emperor: The character and a number of allies up to her Fellowship Bonus gain the Unnatural Strength (x2) Trait, but reduce their Agility Bonus by 2. •The Unforgiving Blade: The character blesses a bladed melee weapon. It inflicts an extra 1d10 damage and gains +2 Penetration against daemons, psykers, and creatures with 20 or more Corruption Points. These are versions of the Talents appropriate for NPCs and deal only with abilities relevant to NPCs. Note that powers which apply to daemons and warp creatures also affect the Ghanathaar.
 
-125
-
 <!-- page 127 -->
 
 #### INQUISITOR SOLACE DESCHAINE
@@ -3060,8 +2824,6 @@ Charged with keeping watch on the reconstruction efforts on Eleusis, Inquisitor 
 40 52 40 41 47 63 43 55 50
 
 Movement: 4/8/12/24 Wounds: 23 Armour: Master Craftsmanship Power Armour (AP 8 / 9 Body)†. Skills: Awareness (Per)+20, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel)+20, Dodge (Ag) +20, Inquiry (Fel) +20, Interrogation (WP) +20, Lip Reading (Per) +20, Logic (Int) +10, Lore: Common (All) (Int) +20, Lore: Forbidden (All) (Int) +20, Lore: Scholastic (All) (Int) +20, Literacy (Int) +20, Medicae (Int), Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Unholy Tongue) (Int), Tech-Use (Int) +10. Talents: Air of Authority, Ambidextrous, Arms Master, Blademaster, Combat Master, Electrograph Use, Die Hard, Fearless, Hatred (Daemons), Iron Jaw, Lightning Attack, Marksman, Mighty Shot, Peer (Deathwatch, Inquisition), Prosanguine, Quick Draw, Resistance (Psychic Powers), Sharpshooter, Step Aside, Strong-Minded, Talented (Daemonology), True Grit, Two-Weapon Wielder (Ballistic). Traits: Touched by Fates (4), Thy Name I Keep††. Weapons: Power Sword (1d10+12 E; Pen 6; Balanced, Power Field), Ryza-Pattern Storm Bolter (90m; S/2/4; 1d10+7 X; Pen 4; Clip 60; Rld Full; Storm, Tearing). Gear: Data slate, Inquisitorial Rosette, Rosarius (Force Field: Protection Rating: 50; Overload: 05). †Master Craftsmanship Power Armour: Adds +10 to Strength, +5 to BS. Does not increase Size. Heavy Weapons count as Braced. ††Thy Name I Keep: Inquisitor Deschaine is cursed to know a portion of a daemon’s name. While this introduces several risks, it also affords a perverse protection. The daemon is determined to have all of her soul—a thing it cannot do if she dies before she succumbs to darkness. The Inquisitor spends two Fate Points to avoid death instead of burning one.
-
-126
 
 #### MAHIR LEAPER
 
@@ -3091,8 +2853,6 @@ Movement: 6/12/18/36 Wounds: 35 Armour: Reinforced Chitin (All 6). Skills: Acrob
 
 Weapons: Scything Talons (1d10+14 R; Pen 3), Rending Claws (1d10+12; Pen 5, Razor Sharp), Flesh Hooks†††. Equipment: None. †Chameleonic Scales: A Lictor’s chameleonic scales can make it practically invisible to the naked eye, and most other methods of visual detections such as infrared and ultraviolet scopes. Whenever a Lictor uses Concealment, all tests to detect it visually suffer a –30 penalty. In addition the scales allow the Lictor to make Concealment tests as a half action rather than a Full Action and it may even do so when being observed or when there is no nearby cover. ††Memory Devourer: When a Lictor devours the brain of its prey it gains access to all of the victim’s recent most distinct memories (usually the location of friendly troops or defences). If the Lictor wishes to learn something very specific from the victim, such as an old memory or one the victim does not remember well, it must make an Easy (+20) Intelligence Test. †††Flesh Hooks: Lictors have dozens of tiny hooks which they can fire from their chests to snare their prey and draw victims toward them. These allow it to initiate a Grapple (see page 246 of the DEATHWATCH Core Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Lictor makes as part of the Grapple action, the target is pulled 1m closer plus a further 1m for each degree of success.
 
-127
-
 <!-- page 129 -->
 
 #### SHAS’VRE TSU’MALOR REN’A
@@ -3116,8 +2876,6 @@ KROOT CARNIVORE Basic Kroot warriors, cunning and deadly en masse.
 (8) (8) 42 33 45 40 45 25 44 30 18
 
 Movement: 4/8/12/24 Wounds: 12 Armour: Hide Armour (Body 2; Primitive). Skills: Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20. Talents: Furious Assault, Hyperactive Nymune Organ, Leap Up, Lightning Reflexes, Resistance (Fear), Swift Attack. Traits: Eater of the Dead, Fieldcraft, Natural Weapon (Beak), Overwhelming (Horde), Unnatural Perception (x2), Unnatural Strength (x2). Weapons: Kroot Beak (1d5+8 R; Pen 0; Primitive), Kroot Rifle (110m; S/2/–; 1d10+5 E; Pen 1; Clip 6; Reload 2 Full; in melee (1d10+8 R; Pen 2; Balanced)). Gear: Cut meat of varying freshness, bandolier of 30 charges for the Kroot Rifle, fetish pouch.
-
-128
 
 #### GHANATHAAR PROFILE
 
@@ -3173,8 +2931,6 @@ An unpopular and radical member of Watch Fortress Erioch’s forges, this iconoc
 
 Movement: 5/10/15/30 Wounds: 38 Armour: Astartes Artificer Armour (12 All). Skills: Awareness (Per), Ciphers (Chapter Runes) (Int), Climb (S), Dodge (Ag), Lore: Common (Adeptus Astartes, Imperium, Tech, War) (Int), Concealment (Ag), Deceive (Fel) +10, Drive (Ground Vehicles) (Ag), Evaluate (Int), Lore: Forbidden (Adeptus Mechanicus, Archaeotech, Xenos) (Int) +10, Intimidate (S), Literacy (Int), Navigation (Surface) (Int), Lore: Scholastic (Codex Astartes, Legend) (Int) +10, Scrutiny (Per) +10, Silent Move (Ag), Speak Language (High Gothic, Low Gothic, Techna-Lingua) (Int), Tactics (Armoured Tactics) (Int), Tech-Use (Int) +20, Tracking (Int). Talents: Ambidextrous, Bulging Biceps, Electrical Succour, Electro-Graft Use, Energy Cache, Enhanced Bionic Frame, Gun Blessing, Machinator Array, Mechadendrite Use (Servo-Arm), Heightened Senses (Hearing, Sight), Killing Strike, Logis Implant,
 
-129
-
 <!-- page 131 -->
 
 Master Enginseer, Nerves of Steel, Quick Draw, Resistance (Psychic Powers), Rite of Awe, Rite of Pure Thought, Servo-harness Integration, True Grit, Unarmed Master. Traits: Auto-stabilised, Machine (5), Mechanicus Implants, Unnatural Strength (x2), Unnatural Toughness (x2). Weapons: Master Crafted Barrage Plasma Pistol (40m; S/3/–; 1d10+7 E; Pen 8; Clip 9; Reliable, Volatile), Astartes- Pattern Omnissian Axe (2d10+18† E; Pen 6; Power Field, Unbalanced), Astartes Combat Knife (1d10+14† R; Pen 2). Cybernetics: Astartes Servo-harness (2x Servo-arms, Combitool, Fyclene Torch, Plasma Cutter), Augur Array, Bionic Arms (2), Bionic Legs (2), Bionic Respiratory System, Cybernetic Eyes (Photo Visor), Cybernetic Hearing (Internal Micro-Bead). Gear: Data-Slate.
@@ -3190,8 +2946,6 @@ Spiritual and military leaders of the Kroot, these powerful xenos control their 
 (8) (8) 45 35 45 45 50 30 45 40 25
 
 Movement: 5/10/15/30 Wounds: 35 Armour: Hide Armour (Body 2; Primitive). Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Scrutiny (Per), Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20. Talents: Combat Sense, Furious Assault, Hyperactive Nymune Organ, Kroot Leap, Leap Up, Lightning Attack, Lightning Reflexes, Resistance (Fear), Swift Attack. Traits: Eater of the Dead, Fieldcraft, Natural Weapon (Beak), Shamanic Power (choose one), Touched by the Fates (2), Unnatural Perception (x2), Unnatural Strength (x2). Weapons: Kroot Beak (1d5+8 R; Pen 0; Primitive), Tau Pulse Rifle (150m; 1d10+12 E; Pen 4; Clip 36; Rld Half; Gryo-Stabiised), xenos-crafted hunting knife (1d10+8 R; Pen 2; Balanced). Gear: Fetishes and talismans, 3 clips of Pulse Rifle ammunition.
-
-130
 
 #### KROOT HOUND
 
@@ -3245,8 +2999,6 @@ Armed chapter serfs specially trained in shipboard security and repelling boarde
 
 Movement: 3/6/9/18 Wounds: 8 Armour: Carapace Armour (All 6). Skills: Awareness (Per), Climb (S), Lore: Common (Adeptus Astartes, Deathwatch, Imperial Navy, War) (Int), Dodge (Ag), Medicae (Int), Scrutiny (Per), Search (Per), Speak Language (Low Gothic). Talents: Combat Master, Double Team, Nerves of Steel, Street Fighting, Unarmed Warrior, Unarmed Master. Traits: Disciplined (Horde), Fighting Withdrawal (Horde). Weapons: Assault Shotgun with Red-Dot Laser Sight (30m; S/3/–; 1d10+4 I; Pen 0; Clip 18; Rld Full; Reliable, Scatter), Shock Maul (1d10+4† I; Pen 0; Shocking), Astartes Stun Grenades (2) (S/–/– ; Special; Pen 0; Blast (5)), Astartes Frag Grenades (2) (S/–/– ; 2d10 X; Pen 0; Blast (5)). †Includes Strength bonus.
 
-131
-
 <!-- page 133 -->
 
 #### BROTHER SZOBCZAK
@@ -3264,8 +3016,6 @@ Movement: –†. Wounds: –† Armour: –†. Skills: Awareness (Per), Cipher
 #### IRONCLAD DREADNOUGHT
 
 Type: Walker Tactical Speed: 8m Cruising Speed: 10kph Manoeuvrability: – Structural Integrity: 35 Armour: Front 43, Side 36, Rear 20 Carry Capacity: None Crew: One (Brother Szobczak) Size: Enormous Weapons: Seismic Hammer (Left Arm) (2d10+25 I; Pen 5; Unwieldy, deals an additional 2d10 damage to structures),
-
-132
 
 Auxiliary Astartes Meltagun (Left Arm) (20m; S/–/–; 2d10+10 E; Pen 13; Clip 5), Dreadnought Close Combat Weapon (Right Arm) (2d10+24 E; Pen 6; Power Field), Auxiliary Astartes Heavy Flamer (Right Arm) (30m; S/–/–; 2d10+8 E; Pen 6; Clip 20; Flame). Special Rules Brother Szobczak is an Ironclad Dreadnought, a rare and wondrous chasis of Dreadnought optimised for both brutal, close-in fighting and siege work. They are armed with close range weaponry and exceedingly heavy armour. Walker: Walkers ignore penalties for moving through difficult terrain and can negotiate obstacles like rock slides, fallen trees, tank traps, and shattered buildings with ease. Combat Walker: All Dreadnoughts have a basic melee attack that reflects their ability to charge, batter, and smash through targets (1d10+14 I; Pen 0; Unwieldy). Frag Assault Launchers: Ironclads are armed with singleshot scatter grenade launchers used to cover their charge into battle. This weapon covers a forward facing cone of 45 degrees from the Dreadnought, strikes everything in range, and forces automatic Pinning tests on all targets within their area of effect. Firing the Frag Assault Launchers counts as a Free Action (10m; 2d10 X; Pen 0; Clip 1). Reinforced Hull: Thanks to its heavy armour plating, an Ironclad Dreadnought is more resistant to Critical Damage than its fellows. If the Ironclad receives Critical Damage, halve the Critical Damage result and round up. This does not affect rolls on the Critical Damage chart generated by Righteous Fury. †See Dreadnought Abilities sidebar on page 133.
 
@@ -3288,8 +3038,6 @@ The venerated Dreadnoughts of the Adeptus Astartes are precious and sacred relic
 Due to the process of becoming a Dreadnought, the inexorable march of time, and the long stretches spent slumbering between battles, those Battle-Brothers blessed enough to be preserved in these venerable machines suffer a slow degradation of their memories. Whenever a Dreadnought character uses a Skill based on either Intelligence or Fellowship he must roll equal to or under his Intelligence Bonus on a 1d10. If he fails, he cannot recall the information or knowledge required and cannot use the skill until the next time he is awakened. ENGINE OF WAR
 
 Once he endures his conversion, a Battle-Brother chosen to be a Dreadnought is at once more and less than the Space Marine he once was. Dreadnoughts gain the following advantages and disadvantages: •Dreadnoughts are not affected by blood loss or fatigue. •Dreadnoughts have no fine manipulators, and cannot complete tasks that require fine manual dexterity. •Dreadnoughts can only be repaired using the Tech-Use skill. This skill acts like the Medicae skill for recovering lost wounds, though instead of recovering wounds, the Tech-Use Test is made to repair structural integrity and critical damage. •Dreadnoughts suffer a –30 penalty on all Climb, Concealment, Shadowing, Silent Move, and Wrangling Tests. •Additionally, Dreadnoughts cannot use the following skills at all and automatically fail then should they attempt to do so: Acrobatics, Contortionist, Sleight of Hand, and Swim.
-
-133
 
 <!-- page 135 -->
 
@@ -3316,8 +3064,6 @@ The mischievous little daemons burble happily as they spread their vile pestilen
 (4) 35 — 20 25 30 15 15 40 ––
 
 Movement: 4/8/12/24 Wounds: 12 Armour: None. Skills: Awareness (Per) +20. Talents: Swift Attack. Traits: Blood Soaked Tide (Horde), Daemonic (2), Fear (1), From Beyond, Improved Natural Weapon (Teeth), Overwhelming (Horde), Size (Scrawny), Toxic, Unnatural Speed, Warp Instability. Weapons: Teeth (1d10+2 R; Infected Wounds†, Toxic). †Infected Wounds: Any injuries inflicted by Nurglings, whether by blade or teeth, become immediately infected. These wounds take twice as long as normal to heal naturally, and a Battle-Brother with an infected wound suffers 1d5 Toughness Damage per day until the wounds are healed. Healing infected wounds requires a Very Hard (–30) Medicae Test and access to a well-stocked medicae facility.
-
-134
 
 #### GHULROTH THE SLAVERER
 
@@ -3363,8 +3109,6 @@ Movement: – Wounds: – Skills: Awareness (Per), Command (Fel) +10, Dodge (Ag)
 
 Type: Walker Tactical Speed: 7m Cruising Speed: 10kph Manoeuvrability: +10 Structural Integrity: 35 Armour: Front 37, Side 37, Rear 20 Carry Capacity: None Crew: One insane Chaos Space Marine Size: Enormous Weapons: Legion Dreadnought Close Combat Weapon (2d10+24 E; Pen 6; Power Field), Auxiliary Chainfist (2d10+28 E; Pen 10; Power Field, Tearing), Legion Storm Bolter (100m; S/2/4; 2d10+5 X; Pen 5; Clip 200; Storm), Legion Dreadnought Plasma Cannon (150m; S/–/– ; 2d10+11 E; Pen 10; Clip 30; Maximal). Special Rules: Walker: Walkers ignore penalties for moving through difficult terrain and can negotiate obstacles like rock slides, fallen trees, tank traps, and shattered buildings with ease. Combat Walker: All Dreadnoughts have a basic melee attack that reflects their ability to charge, batter, and smash through targets (1d10+14 I; Pen 0; Unwieldy). Insanity: The mind of a Legion Dreadnought pilot is irrevocably broken, the crippled Chaos Space Marine within the sarcophagus driven mad by millennia of abuse and sensory deprivation. If not engaged in melee at the beginning of a turn, the pilot of a Chaos Dreadnought must make a Challenging (+0) Willpower Test. If he succeeds, he continues to fight as normal. If he fails, his Willpower Test, he simply fires all of his weapons at the nearest enemy target at a +10 Bonus on his Ballistic Skill Test. This special rule supersedes the rule that states a Dreadnought can only fire two of its weapons per turn. If the Dreadnought fails its Test by three or more Degrees of Failure, it lapses into a frenzied bloodlust and charges into the thick of battle heedless of its surroundings. When frenzied, the Dreadnought cannot fire any of its weapons. Instead, it doubles its movement rate and may make 1d5+2 melee attacks in close combat instead of its normal number of attacks.
 
-135
-
 <!-- page 137 -->
 
 #### IRON WARRIOR
@@ -3390,8 +3134,6 @@ Though vaguely canine in form, Flesh Hounds are more a horrific cross between do
 (8) (8) 45 –– 45 40 40 15 60 40 10
 
 Movement: 9/18/27/54 Wounds: 15 Armour: None (all 4). Total TB: 8 Skills: Awareness (Per), Tracking (Int). Talents: Berserk Charge, Double Team, Furious Assault, Hard Target, Heightened Senses (all). Traits: Bestial, Blood for the Blood God†, Collar Of Khorne††,
-
-136
 
 #### OTHER IRON WARRIORS
 
@@ -3429,8 +3171,6 @@ Movement: 3/6/9/18 Wounds: 15 Armour: None. Skills: Awareness (Per), Psyniscienc
 
 Though rare, it is possible for the players to encounter a Horde that is made up of psykers. If a Horde has any psychic abilities then it follows the normal psychic rules for manifesting and maintaining powers found in Chapter VI: Psychic Powers of the DEATHWATCH Rulebook, with the following exceptions: •A psychic Horde may attempt to manifest a power instead to making an attack. If the Horde is large enough to gain multiple attacks then it may sacrifice any number of these to manifest the same number of powers (the same power may even be used more than once since there are many individuals who possess it). •A psychic Horde uses the first number of its Magnitude as its Psy Rating unless the Psy Rating of an individual member of the Horde would be higher. For example, a Horde of mutants each with a Psy Rating of 2 but with a Magnitude of 40 would have a Psy Rating of 4 until its Magnitude dropped to less than 20, at which time it would use the individual Psy Rating of 2. •Psychic effects which would normally only affect psykers will affect every member of the Horde, treating it as if it was an individual entity. In cases where this would create unusual situations or contradictions, the GM has the final say on the outcome of the power. •If a psychic Horde triggers Perils of the Warp, determine the results as normal. However any results which would cause damage to the psyker instead reduce the Horde’s magnitude by 1d5+1. Results which have an area of effect are centred in the middle of the Horde.
 
-137
-
 <!-- page 139 -->
 
 #### HERETEK
@@ -3456,8 +3196,6 @@ Blasphemous reflections of the Mechanicus Skitarii troops, these creatures act a
 (8) 40 40 45 40 40 40 45 30 20
 
 Movement: 9/18/27/54 Wounds: 20 Armour: Heavy Carapace (6 All). Skills: Awareness (Per), Lore: Common (Tech, War) (Int) +10, Dodge (Ag), Intimidate (WP) +20, Logic (Int), Lore: Scholastic (Tactica Imperialis) +10, Scrutiny (Per) +10, Tech-Use (Int) +20. Talents: Ambidextrous, Blind Fighting, Combat Master, Crack Shot, Crippling Strike, Die Hard, Disturbing Voice, Double Team, Fearless, Hip Shooting, Iron Jaw, Nerves of Steel, Orthoproxy, Prosanguine, Quick Draw, Rapid Reload, Resistance (Psychic Powers), Sprint, Street Fighting, Strong Minded, Technical Knock, Weapon-Tech.
-
-138
 
 Traits: Fear (1), Disciplined (Horde), Fighting Withdrawal (Horde), Machine (4), Size (Hulking), Strange Physiology, Unnatural Toughness (x2). Bionics: Bionic Arms, Bionic Legs, Bionic Respiratory System, Cybernetic Eyes (Telescopic Vision, Photo-Visor), Cybernetic Ears (Micro-Bead), Mind Impulse Unit. Weapons: Plasma Gun (100m; S/2/–; 1d10+9 E; Pen 8; Clip 40; Rld 4 Full; Volatile), Shock-Lash (1d10+6 E; Pen 1; Shocking, Snare, Unwieldy). Gear: Data-slate, combi tool.
 
@@ -3505,8 +3243,6 @@ This young and charismatic Fire Caste hero is completely under the sway of his G
 
 Movement: 12/24/36/72 Wounds: 50 Armour: XV8 Crisis Suit (All 9). Skills: Acrobatics (Ag) +10, Awareness (Per), Charm (Fel) +20, Command (Fel) +20, Lore: Common (Tau Empire) (Int), Deceive (Fel) +10, Dodge (Ag) +10, Intimidate (S) +10, Speak Language (Kroot, Low Gothic, Tau), Tactics (Assault Doctrine, Defensive Doctrine) (Int) +20. Talents: Assassin Strike, Air of Authority, Ambidextrous, Counter Attack, Crack Shot, Deadeye Shot, Dual Shot, Fearless, Foresight, Hip Shooting, Independent Targeting, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Meditation, Mighty Shot, Rapid Reaction, Sharpshooter, Sprint, Talented (Command), Target Selection, True Grit, Two-Weapon Wielder (Ballistic). Traits: Auto-stabilised, Dark-sight, Flier (12), Size (Enormous), Touched by the Fates (4), Unnatural Strength (x2), Unnatural Toughness (x2). Weapons: Plasma Rifle (Two, Arm-Mounted) (90m; S/2/–; 2d10+11 E; Pen 8; Clip –; Rld –; Mounted, Tearing), Airbursting Fragmentation Launcher (Back Mounted) (60m; S/–/–; 1d10+7 X; Pen 4; Clip –; Rld –; Blast (5), Devastating (2), Mounted). Gear: Crisis Battlesuit incorporating Command and Control Node, Fail-safe Detonator (see page 366 of the DEATHWATCH Core Rulebook), micro-bead, xenos-crafted auspex. Special Rules Airbursting Fragmentation Launcher: This weapon fires a proximity-fused explosive projectile, launched on a trajectory computed by an onboard drone intelligence. The warhead is fired at a high angle and explodes directly above the target, negating the effects of any cover the foe might be using. It has proven useful against stealthy foes that make intelligent use of cover and those gifted with chameleonic qualities that are hard to pinpoint. This weapon can target an enemy even if the user does not have a direct line of sight to it, because of its indirect fire trajectory. Command and Control Node: This system provides the user with a totally immersive command interface and is wired directly into his central nervous system so that the data is fed directly to his subconscious mind and need not be interpreted by conscious awareness. The device instantly compiles the user’s intentions into coherent orders, which are fired off by encrypted tightburst transmission to all subordinate units. All Actions involving ordering or influencing other Tau units are Free Actions, so long as the target unit is equipped with a micro-bead or similar communication device. The Patient Hunter: See page 366 of the DEATHWATCH Core Rulebook.
 
-139
-
 <!-- page 141 -->
 
 #### BROADSIDE BATTLESUIT
@@ -3532,8 +3268,6 @@ Small drones driven by xenos machine spirits and equipped with shield projectors
 20 20 20 40 40 15 25 20 10
 
 Movement: – Wounds: 15 Armour: None (5 All). Skills: Acrobatics (Ag), Awareness (Per), Dodge (Ag). Talents: Fearless. Traits: Flier (12), Machine (5). Gear: Tau Shield Generator. Special Rules Slaved Devotion: Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed, another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) Tech Use Test. Tau Shield Projector: The Shield Drone and all characters within two metres of it are protected by its shield projector from attacks originating from more than two metres away. The shield has a Protection Rating of 45 and Overloads on a roll of 01-10.
-
-140
 
 #### MARKER DRONE
 

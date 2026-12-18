@@ -24,3 +24,7 @@ class: ["Basic"]
 These basic weapons also double as clubs due to their large and durable shape. They are smoothbore like all Ork weapons; it is unclear if the concept of rifling has never occurred to them or that they are incapable of creating weapons that well honed.
 
 _Source: RT Core Rulebook, p. 130_
+
+## Table notes
+
+- † For some unknown reason, this weapon is not Unreliable when fired by an Ork. (RT Core Rulebook, p. 129)

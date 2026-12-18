@@ -132,11 +132,15 @@
   {
    "table": 0,
    "row": 11,
-   "name": "Volonx Bone Bolas Thrown 8m†",
+   "name": "Volonx Bone Bolas",
    "kind": "weapon-ranged",
    "table_page": 96,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 95,
+   "heading": "Volonx Bone Bolas",
+   "text": "Class: Thrown (Primitive) A bolas consists of two or three stone or metal weights joined",
+   "chars": 88
   },
   {
    "table": 1,
@@ -421,7 +425,7 @@
   {
    "table": 3,
    "row": 3,
-   "name": "Widower†",
+   "name": "Widower",
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Exotics",
@@ -536,7 +540,7 @@
   {
    "table": 6,
    "row": 0,
-   "name": "Gorge GL†",
+   "name": "Gorge GL",
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Launchers",
@@ -548,7 +552,7 @@
   {
    "table": 7,
    "row": 0,
-   "name": "Melta-Cutter†",
+   "name": "Melta-Cutter",
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Meltas",
@@ -1208,7 +1212,11 @@
    "kind": "gear",
    "table_page": 146,
    "section": "Monotask Servo-Skull",
-   "match": null
+   "match": "exact",
+   "page": 146,
+   "heading": "Courier",
+   "text": "This skull is used as a messenger and comes fitted with a specialised identity scanner as well as extensive programmed maps of the local area and the like. The skull may simply carry a physical message such as a scroll or dataslate, or replay a recording from an internal holo-system.",
+   "chars": 284
   },
   {
    "table": 20,
@@ -1217,7 +1225,11 @@
    "kind": "gear",
    "table_page": 146,
    "section": "Monotask Servo-Skull",
-   "match": null
+   "match": "exact",
+   "page": 146,
+   "heading": "Illuminator",
+   "text": "The skull is fitted with a powerful lamppack or glow-globe, or indeed a burning brazier of coals (a particular favourite with the Ecclesiarchy).",
+   "chars": 144
   },
   {
    "table": 20,
@@ -1226,7 +1238,11 @@
    "kind": "gear",
    "table_page": 146,
    "section": "Monotask Servo-Skull",
-   "match": null
+   "match": "exact",
+   "page": 146,
+   "heading": "Loud Hailer",
+   "text": "The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it. Medicae-Skull: The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction.",
+   "chars": 318
   },
   {
    "table": 20,
@@ -1244,7 +1260,11 @@
    "kind": "gear",
    "table_page": 146,
    "section": "Monotask Servo-Skull",
-   "match": null
+   "match": "exact",
+   "page": 146,
+   "heading": "Utility",
+   "text": "The skull is fitted with a multi-tool, and while it can perform simple programmed maintenance tasks, its real use is via its master operating the skull remotely as an extra pair of hands and to reach areas he could not otherwise access.",
+   "chars": 236
   },
   {
    "table": 21,
@@ -1895,7 +1915,7 @@
   {
    "table": 26,
    "row": 10,
-   "name": "Void Rounds††",
+   "name": "Void Rounds†",
    "kind": "gear",
    "table_page": 166,
    "section": null,
@@ -2079,7 +2099,7 @@
   {
    "table": 29,
    "row": 9,
-   "name": "Twin Lasgun†",
+   "name": "Twin Lasgun",
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Las Weapons",
@@ -2116,7 +2136,7 @@
   {
    "table": 30,
    "row": 2,
-   "name": "Missile Launcher†",
+   "name": "Missile Launcher",
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Launcher",
@@ -2397,8 +2417,8 @@
    "match": "exact",
    "page": 179,
    "heading": "Forearm Weapon Mounting",
-   "text": "As the name suggests, these heavy gauntlets allow for a single ranged weapon to be mounted along the arm, with specific hand movement triggering the weapon. This upgrade allows the user to keep both hands free. A weapon in a forearm mount functions as listed except that its range is reduced by 30%. Upgrades: Any Primitive, Las, Solid Projectile, Bolt or Melta pistol. Forearm Weapon Mounting",
-   "chars": 393
+   "text": "As the name suggests, these heavy gauntlets allow for a single ranged weapon to be mounted along the arm, with specific hand movement triggering the weapon. This upgrade allows the user to keep both hands free. A weapon in a forearm mount functions as listed except that its range is reduced by 30%.",
+   "chars": 299
   },
   {
    "table": 36,
@@ -2419,8 +2439,8 @@
    "match": "exact",
    "page": 180,
    "heading": "Targeter",
-   "text": "Expensive, heavy and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon. Upgrades: Any Las, Solid Projectile, Bolt or Heavy weapon.",
-   "chars": 482
+   "text": "Expensive, heavy and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon.",
+   "chars": 423
   },
   {
    "table": 36,
@@ -2486,7 +2506,7 @@
   {
    "table": 38,
    "row": 2,
-   "name": "Trophy Knife†",
+   "name": "Trophy Knife",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 181,
    "section": "Primitive Weapons",
@@ -2534,7 +2554,7 @@
   {
    "table": 39,
    "row": 3,
-   "name": "Refractor Field†",
+   "name": "Refractor Field",
    "kind": "armour",
    "table_page": 182,
    "section": "Power Armour",
@@ -3040,13 +3060,13 @@
    "match": "exact",
    "page": 190,
    "heading": "Hexagramatic Wards",
-   "text": "Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul. Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warpenergy that directly deal Damage (such as the Psychic Blade or Fire Bolt powers), and keeps its value against attacks made with the Warp Weapon effect. Upgrades: Carapace breastplate, full carapace armour and power armour.",
-   "chars": 763
+   "text": "Powerful wards, null-psy lattice circuits and prayers of protection are woven into armour carrying this upgrade, often visually represented by ornate carvings and graven icons embellishing its surface. Armour upgraded in this way serves not only to protect the wearer’s body but also their soul. Armour with this upgrade provides it wearer with a +20 bonus on Tests made to resist any direct psychic attack or manipulation used against them. Additionally, the armour provides double the Armour Points against attacks of psychic force or warpenergy that directly deal Damage (such as the Psychic Blade or Fire Bolt powers), and keeps its value against attacks made with the Warp Weapon effect.",
+   "chars": 692
   },
   {
    "table": 47,
    "row": 1,
-   "name": "Rosarius†",
+   "name": "Rosarius",
    "kind": "armour",
    "table_page": 190,
    "section": null,
@@ -3066,8 +3086,8 @@
    "match": "multi",
    "page": 191,
    "heading": "Blessed Ammunition and Sanctified Weapons",
-   "text": "The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.",
-   "chars": 880
+   "text": "The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
+   "chars": 759
   },
   {
    "table": 48,
@@ -3148,8 +3168,8 @@
    "match": "multi",
    "page": 191,
    "heading": "Blessed Ammunition and Sanctified Weapons",
-   "text": "The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.",
-   "chars": 880,
+   "text": "The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon",
+   "chars": 759,
    "category_heading": "Psy-Jammer",
    "category_page": 191,
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
@@ -3429,7 +3449,7 @@
   {
    "table": 51,
    "row": 12,
-   "name": "Widower†",
+   "name": "Widower",
    "kind": "weapon-ranged",
    "table_page": 251,
    "section": "Exotic Weapons",
@@ -3726,7 +3746,7 @@
   {
    "table": 53,
    "row": 23,
-   "name": "Twin Lasgun†",
+   "name": "Twin Lasgun",
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Las Weapons",
@@ -3780,7 +3800,7 @@
   {
    "table": 54,
    "row": 5,
-   "name": "RPG Launcher†",
+   "name": "RPG Launcher",
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Launchers",
@@ -3834,7 +3854,7 @@
   {
    "table": 55,
    "row": 5,
-   "name": "Thermal Lance†",
+   "name": "Thermal Lance",
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Meltas",
@@ -4804,6 +4824,15 @@
    "match": null
   },
   {
+   "table": 63,
+   "row": 7,
+   "name": "Witch Lance Melee or",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 255,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
    "table": 64,
    "row": 0,
    "name": "Armoured Gauntlet",
@@ -5202,7 +5231,7 @@
   {
    "table": 65,
    "row": 22,
-   "name": "Trophy Knife†",
+   "name": "Trophy Knife",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 256,
    "section": "Primitive Weapons",
@@ -5247,7 +5276,7 @@
   {
    "table": 66,
    "row": 4,
-   "name": "Shock-Staff††",
+   "name": "Shock-Staff†",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 256,
    "section": "Shock Weapons",

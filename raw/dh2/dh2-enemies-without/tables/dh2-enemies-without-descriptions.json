@@ -12,8 +12,8 @@
    "match": "exact",
    "page": 44,
    "heading": "Adaptive Logis-Engine",
-   "text": "Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium. To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds). 42 Chapter II: To Scorn the Alien",
-   "chars": 1085
+   "text": "Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium. To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds).",
+   "chars": 1051
   },
   {
    "table": 0,
@@ -167,8 +167,8 @@
    "match": "exact",
    "page": 45,
    "heading": "Silver Shield",
-   "text": "Coated with a rare variant of the peculiar substance used to make Vouxian mirrorcloth fabric, this elegant shield has a perfect mirror finish that turns away energy attacks in the same way that mirrorcloth reflects light. Its defensive qualities were discovered by accident, and analysis from many within the Askellian Tech-Priesthood has still not revealed how it achieves this without the aid of any actual field technology. Some of Vouxis Prime’s Ivory Guard modify their shields to incorporate small braziers, to better light their way when patrolling the endless tunnels beneath the surface. 43 Chapter II: To Scorn the Alien",
-   "chars": 630
+   "text": "Coated with a rare variant of the peculiar substance used to make Vouxian mirrorcloth fabric, this elegant shield has a perfect mirror finish that turns away energy attacks in the same way that mirrorcloth reflects light. Its defensive qualities were discovered by accident, and analysis from many within the Askellian Tech-Priesthood has still not revealed how it achieves this without the aid of any actual field technology. Some of Vouxis Prime’s Ivory Guard modify their shields to incorporate small braziers, to better light their way when patrolling the endless tunnels beneath the surface.",
+   "chars": 596
   },
   {
    "table": 0,
@@ -180,8 +180,8 @@
    "match": "exact",
    "page": 46,
    "heading": "Stasis Cage",
-   "text": "The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. 44 Chapter II: To Scorn the Alien A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if",
-   "chars": 539
+   "text": "The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if",
+   "chars": 505
   },
   {
    "table": 1,
@@ -309,8 +309,8 @@
    "match": "exact",
    "page": 47,
    "heading": "Shuriken Pistol",
-   "text": "Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices. 45 Chapter II: To Scorn the Alien",
-   "chars": 276
+   "text": "Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices.",
+   "chars": 242
   },
   {
    "table": 1,
@@ -335,8 +335,8 @@
    "match": "exact",
    "page": 48,
    "heading": "Splinter Pistol",
-   "text": "Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat. 46 Chapter II: To Scorn the Alien",
-   "chars": 414
+   "text": "Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat.",
+   "chars": 380
   },
   {
    "table": 1,
@@ -435,8 +435,8 @@
    "match": "exact",
    "page": 50,
    "heading": "Shoota",
-   "text": "Aside from the more specialised equipment such as burnas and rokkit launchas, the majority of Ork ranged weaponry encompasses a collection of solid projectile weapons referred to as shootas. Superficially similar to autoguns, shootas hurl heavy hand-made slugs capable of punching a fist-sized hole into a target. Luckily, Orks are anything but accurate, and they mostly enjoy the noise these weapons make when fired. 48 Chapter II: To Scorn the Alien",
-   "chars": 451
+   "text": "Aside from the more specialised equipment such as burnas and rokkit launchas, the majority of Ork ranged weaponry encompasses a collection of solid projectile weapons referred to as shootas. Superficially similar to autoguns, shootas hurl heavy hand-made slugs capable of punching a fist-sized hole into a target. Luckily, Orks are anything but accurate, and they mostly enjoy the noise these weapons make when fired.",
+   "chars": 417
   },
   {
    "table": 2,

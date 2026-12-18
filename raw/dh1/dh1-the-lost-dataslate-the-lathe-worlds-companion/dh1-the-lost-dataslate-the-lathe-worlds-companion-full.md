@@ -147,13 +147,11 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 #### www.FantasyFlightGames.com
 
-2
-
 Product Code DHP01
 
 <!-- page 3 -->
 
-3
+
 
 <!-- page 4 -->
 
@@ -176,8 +174,6 @@ forge world Homeworld Origin is a great starting point for any Acolyte who wishe
 Players select forge world Origins in the same manner as selecting any of the other Homeworld Origins from the Dark Heresy Core Rulebook. This is usually as simple as declaring the choice during character creation, but players should check with the GM to ensure the changes do not disrupt the upcoming campaign.
 
 A forge world Homeworld Origin can only be taken by Adepts, Assassins, Guardsmen, Scum and, of course, Tech- Priests. Arbitrators, Battle Sisters, Clerics and especially Imperial Psykers are forbidden from selecting a forge world as their Homeworld Origin unless their GM otherwise permits.
-
-4
 
 #### Forge World Origin Rules
 
@@ -235,8 +231,6 @@ Those that hail from Idumea are unlikely to be part of the conspiracy, but it is
 
 The Sector contains an endless variety of interesting nebulae, oddly radiating stars, worlds with unusual fauna, and other anomalies of interest to the Mechanicum, and they strive to deploy research stations to study them all—an impossible task, even with their vast resources. Some of these installations are closely guarded secrets or havens for techno-recidivists, whereas some are celebrated centres of knowledge or simply forgotten altogether. Those that have spent their lives on such a station usually pick up a myriad of skills that can make them quite useful to many Calixian organisations.
 
-5
-
 <!-- page 6 -->
 
 Characters originating from a Mechanicum Research Station begin play with training in one of the following Skills: Common Lore, Forbidden Lore, Scholastic Lore, or Trade. They also gain the Talented Talent for that specific Skill.
@@ -270,8 +264,6 @@ Characters from Ryboth reduce their starting Strength and Toughness by 3 and red
 A dark and desolate world dominated by Mechanicum mining operations, the people of Skorgulian must not only learn to live in the horrific conditions of the surface, but also how to navigate the Byzantine political structure of the world. Houses can rise and fall as quickly as the tides of its polluted oceans, and those who do not adapt are quickly swept aside.
 
 Characters originating from Skorgulian gain training in the Scholastic Lore (Bureaucracy) Skill, the Resistance (Cold) Talent, and treat Trade (Miner) and Trade (Prospector) as untrained Basic Skills.
-
-6
 
 #### Origin: Synford
 
@@ -315,8 +307,6 @@ Specialist Lathesmasters with limited augmentation designed to assist them in na
 
 Movement: 3/6/9/18 Wounds: 8 Armour: None Skills: Dodge (Ag), Navigation (Interplanetary, System Specific) (Int) +20, Pilot (Spacecraft) (Ag) +20, Scholastic Lore (Astrography) (Int) +10, Scrutiny (Per), Tech Use (Int). Talents: Lightning Reflexes, Rapid Reaction, Total Recall. Traits: Dark Sight. Weapons: Laspistol (Pistol; 30m; S/–/–; 1d10+2 E; Pen 0; Clip 30; Reliable). Gear: Red Mechanicus robes (Good-Quality Clothing), Rudimentary MIU, void-suit with helmet. Rudimentary MIU: The Mind Impulse Units provided to Lathe-Pilots are only of the simplest, most basic design. They are only capable of interfacing with their designated vessel’s machine spirit. Native Guide: Lathe-pilots specialise in navigating through their home systems, or any system for which they have been prepared. They gain a +20 bonus to all Navigation (Space) Tests while guiding their vessel through familiar areas. Furthermore, the Lathe-pilot adds an additional two Degrees of Success to any successful Navigation (Space Test) and ignores the Hazards of Navigation special rule when navigating within the Lathes System.
 
-7
-
 <!-- page 8 -->
 
 ## Expanded Mechanicum
@@ -359,8 +349,6 @@ As this Thudd Gun consists of four linked mortars that fire as a salvo, the weap
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Techxorcism Rifle | Basic | 80m | S/–/4 | 1d10+4 E | 4 | 40 | Full | Haywire (1), Shocking | 15kg | 3500 | Very Rare |
 | Techxorcism Cannon | Heavy | 120m | S/–/– | 2d10+6 E | 6 | 20 | 2 Full | Blast (4), Haywire (4), Shocking | 40kg | 5800 | Very Rare |
-
-8
 
 <!-- page 9 -->
 
@@ -411,8 +399,6 @@ Stasis Mines have a variable detection radius of up to 5 metres and can be set t
 
 †See item entry for special rules.
 
-9
-
 <!-- page 10 -->
 
 #### Cataclysmus Device
@@ -440,8 +426,6 @@ Like airburst torpedoes, incendiary torpedoes explode just after leaving the gro
 #### EMP Torpedo
 
 Activating the moment they reach the surface, EMP torpedoes do not directly damage their targets but instead send wave upon wave of electromagnetic radiation in all directions until the torpedo’s small generator burns out.
-
-10
 
 ## Gear and Cybernetics
 
@@ -483,8 +467,6 @@ Table 1-4: Gear and Cybernetics
 | Luma-Crete | — | 600 | Very Rare |
 | Synthmuscle Graft | — 20kg | 2000† | Very Rare† |
 
-†Item uses Archeotech special rules for Cost and Availability.
-
 Cameleoline
 
 Voidbane Generator
@@ -496,8 +478,6 @@ Voidbane Generator
 Officially listed as the Hades-Pattern Rotating Gravimetric Harmonic Disruption Device, a Voidbane Generator is a lethal weapon of sabotage and terror. Rediscovered during the dark days of the Malygrisian Heresy, Voidbane Generators use gravimetric and soundwave transmissions to disrupt and eventually overload a voidship’s Gellar Field, spilling the raw stuff of the Warp into the ship. Worse, each generator can shut down a Gellar Field from almost anywhere inside the craft, and the devices are easily hidden. Far too destructive to leave in the wrong hands, the generators were all but banned by the end of the Malygrisian Heresy. Now, only the Inquisition can authorise their use, but even they are unsure of just how many generators were created or how many have spread throughout the Calixis Sector.
 
 Voidbane Generators can be set to activate the moment a voidship enters the Warp and take around an hour to achieve full power once active. The larger the ship, the more likely they are to detect the disruptions to their Gellar Field before it is too late, but once active the generator must be destroyed before it completes its task and the ship becomes vulnerable to the fury of the Warp. Tracking down a Voidbane Generator is quite difficult, requiring an auspex and a Very Hard (–30) Tech-Use Test taken every five minutes as the generator constantly switches frequencies. Voidbane Generators make for excellent narrative devices, either as something the Acolytes must find and stop, or as a piece of assigned wargear to use against the enemies of more radical Inquisitors.
-
-11
 
 <!-- page 12 -->
 
@@ -514,8 +494,6 @@ eyond the fringes of the Drusus Marches lies an unremarkable pair of stars, the 
 Unlike many of the other agencies within the Sector, the Machine Cult already had a foothold within the system when the Koronus Passage was revealed. Its presence on Port Wander allowed for a firm base of operations, as well as a solid foundation to weather the many conflicts over the Port’s authority and ownership. Few realised its interests predominantly lay on the extreme far edges of Rubycon, it only becoming clear when the other major powers within the system simultaneously and independently ceded any claims they had on an entire world to the Mechanicum. It had taken an entire cohort of Factors working for long months, each Factor targeting a different authority with tactical diplomacy, but all working together to multiply their gains until the prize was achieved: the planet on the farthest edge of Rubycon II, Skiri.
 
 Even though it raised some eyebrows, few still considered this much of a triumph. The world was little more than rock and ice, barely a mention in Rogue Trader Vivaldi Jontur’s original survey of the system. Like most objects within the system, it had no valuable ores or other wealth to exploit. Its orbit is so far removed from the Port and normal intra-system routes that most barely remember its existence. So, for the most part, the principalities of Port Wander ignored things as the Mechanicus developed the planet and its surroundings with a research station and network of auspex sensoria.
-
-12
 
 #### The Lost Planet
 
@@ -556,5 +534,3 @@ Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per) +20, Common Lore (Machine 
 • As the Acolytes make their way outside of the Rubycon II system and prepare to enter the Warp, a huge object strikes their ship and brings them to a halt. They investigate the impact, finding a shard of some other, inhuman vessel. Their studies though come to a halt as the Cult Mechanicus arrives, demanding the iridescent remains for their own. Their tone suggests they might not desire any other witnesses to the discovery .
 
 • The Acolytes are sent to track down a new source of illicit xenos tech, and trace its flow back to Port Wander. Here they find evidence that important power factions on the station are supporting this illegal trade, including some Mechanicum sects. Other notable persons seem to be offering cryptic hints that may help the Acolytes in their investigations, or might bring them too much attention for their continued health.
-
-13

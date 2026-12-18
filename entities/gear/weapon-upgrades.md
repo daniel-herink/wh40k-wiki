@@ -198,7 +198,7 @@ _Source: RT faithandcoin, p. 92_
 
 ### Description
 
-A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be aixed to a backpack, helmet, or similarly worn item. Setting it alame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on ire. Used With: Any armour, helmet, or backpack.
+A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on ire. Used With: Any armour, helmet, or backpack.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
@@ -327,7 +327,7 @@ _Source: DH2 Core Rulebook, p. 163_
 
 ### Description
 
-Devotional iconography takes many forms, including sanctiied scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but sufers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
+Devotional iconography takes many forms, including sanctified scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but suffers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
@@ -471,7 +471,7 @@ _Source: DH2 Core Rulebook, p. 164_
 
 ### Description
 
-As the name suggests, these heavy gauntlets allow for a single ranged weapon to be mounted along the arm, with specific hand movement triggering the weapon. This upgrade allows the user to keep both hands free. A weapon in a forearm mount functions as listed except that its range is reduced by 30%. Upgrades: Any Primitive, Las, Solid Projectile, Bolt or Melta pistol. Forearm Weapon Mounting
+As the name suggests, these heavy gauntlets allow for a single ranged weapon to be mounted along the arm, with specific hand movement triggering the weapon. This upgrade allows the user to keep both hands free. A weapon in a forearm mount functions as listed except that its range is reduced by 30%.
 
 _Source: DH1 The Inquisitor's Handbook, p. 179_
 
@@ -547,7 +547,7 @@ _No description in source._
 
 ### Description
 
-This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inlicted by psychic attacks. The Warp Weapon quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
+This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inflicted by psychic attacks. The Warp Weapon quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
@@ -1032,7 +1032,7 @@ _Source: OW Hammer of The Emperor, p. 123_
 
 ### Description
 
-Expensive, heavy and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon. Upgrades: Any Las, Solid Projectile, Bolt or Heavy weapon.
+Expensive, heavy and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon.
 
 _Source: DH1 The Inquisitor's Handbook, p. 180_
 
@@ -1201,7 +1201,7 @@ _Source: DH2 Core Rulebook, p. 166_
 
 ### Description
 
-A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer. 45 Chapter II: The War for Souls
+A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer.
 
 _Source: DH2 Enemies Beyond, p. 46_
 

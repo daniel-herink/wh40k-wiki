@@ -77,8 +77,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2012. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Only War, the foregoing marks’ respective logos, Eleventh Hour, and all associated marks, logos, places, names, creatures, races and race insignia/ devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Only War game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 Product Code: IGP01 Print ID: 1368MAY12
 
 Printed in the USA
@@ -100,8 +98,6 @@ abbreviated to PCs) react to developments in the plot and the challenges and tas
 #### Pre-Generated Characters
 
 The following sample characters have been specifically designed for the Eleventh Hour preview adventure that begins on page 16 of this booklet. Four different characters are provided, although this adventure can accommodate larger player groups by using additional Heavy Gunner or Weapons Specialist characters.
-
-3
 
 <!-- page 4 -->
 
@@ -321,8 +317,6 @@ Intelligence describes a character’s acumen, reason, education, and general kn
 
 Perception measures the acuteness of a character’s senses and determines how accurately he perceives his surroundings.
 
-8
-
 #### Willpower (WP)
 
 Willpower describes a character’s mental fortitude and how well he can withstand the multitude of horrors in the universe. It serves as a key measure for psychic potential.
@@ -393,8 +387,6 @@ Governing Characteristic: Agility Stealth is the ability to remain unseen or hid
 
 Governing Characteristic: Intelligence A character can employ Tech-Use to repair mechanical items or figure out how unusual technological artefacts work. A Tech-Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra Degrees of Success on a Test can reduce the necessary time.
 
-9
-
 <!-- page 10 -->
 
 ## Tests T
@@ -416,8 +408,6 @@ The most common type of Test a Player Character performs during the game is a Sk
 #### Untrained Skill Tests
 
 Sometimes a character may want to use a Skill that he does not possess, such as trying to hide without the Stealth Skill or climb without the Athletics Skill. In this case, he can still make a Test against the Skill, but suffers a –20 penalty, effectively reducing the Characteristic he is testing against by 20 points for that Test.
-
-10
 
 Table 1–1: Test Difficulty
 
@@ -495,8 +485,6 @@ A Half Action is fairly simple; it requires some effort or concentration, but no
 
 A Reaction is a special Action made in response to some event, such as an attack. A character receives one Reaction each Round. Unlike the other types of actions, a character usually performs a Reaction when it is not his Turn.
 
-11
-
 <!-- page 12 -->
 
 #### Free Actions
@@ -514,8 +502,6 @@ During his Turn, a character may perform one Full Action or two different Half A
 #### More Actions
 
 The combat actions described in this booklet represent only a sampling of the options that are available in Only War.
-
-12
 
 ## Combat Action Descriptions
 
@@ -569,8 +555,6 @@ Type: Half, Full, or Extended Action (Varies by Weapon) Subtype: Miscellaneous D
 
 Type: Full Action Subtype: Movement The character runs at full speed, covering a distance up to triple his movement. Until the character’s next turn, ranged attacks against him suffer a –20 penalty to Ballistic Skill Tests, but melee attacks against him gain a +20 bonus to Weapon Skill Tests.
 
-13
-
 <!-- page 14 -->
 
 #### Semi-Auto Burst
@@ -612,8 +596,6 @@ Many missiles, grenades, and some guns create an explosion when they hit their t
 Some weapons belch great gouts of flame, igniting anything they strike. If a target of a Flame attack is hit (even if he suffers no Damage), he must succeed on an Agility Test or immediately suffer 1d10 Damage, ignoring Armour. Scatter
 
 The ammunition of these weapons spreads out when fired. At Point Blank Range this weapon deals +3 Damage. However, when firing at a target more than 15 metres away, this weapon suffers –3 Damage (to a minimum of 0).
-
-14
 
 <!-- page 15 -->
 
@@ -669,8 +651,6 @@ Ballistic Skill Tests made to hit a target that is engaged in melee combat suffe
 
 Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e. Surprised targets), gain a +30 to hit.
 
-15
-
 <!-- page 16 -->
 
 ## Eleventh Hour
@@ -688,8 +668,6 @@ To play this adventure you will need one player to take on the role of the Game 
 ## Adventure Overview
 
 The adventure follows the PCs’ efforts to escape an imminent orbital bombardment from deep behind enemy lines to the safety of an Imperial firebase, all in fewer than 11 hours. Along the way they must deal with numerous encounters and make choices that either speed up their progress or slow them down, influencing the final outcome of the adventure depending on how close to the deadline they are. If they move with a purpose and use their Skills, they might just make it, crossing the Fallow and entering the firebase just before the orbiting ships open fire, turning kilometres of jungle into fire and ash.
-
-16
 
 ## Aeyras
 
@@ -717,8 +695,6 @@ wasted no time in establishing his clan in its depths where even orbital strikes
 
 Around the edges of the Teeming, the Orks have constructed dozens of fortresses, fashioned from whatever they could lay their hands on. These forts are both listening posts as well as entrances to the Teeming, conveyers and grapple bridges descending down behind and below them into the depths of the crater. The Imperium has designated these the “Scrap Forts,” both to distinguish them from the other Ork Forts closer to their landing zones and because they seem to be constructed largely of the bones of the jungle beasts indigenous to Aeyras. While crude in appearance and design, they are nevertheless quite defensible, as the first Imperial Guard units to reach their walls have discovered. Even once inside one of these forts, there seems to be no rhyme or reason to their layout, and many descend into the earth and tunnels linking them to others along the Teeming’s rim.
 
-17
-
 <!-- page 18 -->
 
 #### Switchback Climb
@@ -732,8 +708,6 @@ The high hills where the Teeming rests are surrounded on all sides by a vast exp
 ## Hellfen Highlands
 
 Where the ridges and hills surrounding the Teeming meet the lower jungles of Aeyras, a vast swamp known to the inhabitants as the Hellfen Highlands stretches out in all directions. A formidable natural barrier, the highlands can only really be crossed by boat, or aerial transport. Travel on foot is practically impossible given the depths of the dark brown waters and the endless kilometres between dry land. When humans first settled Aeyras, they found the highlands both a good place to hunt and also dump their waste. The former practice became a staple pastime of the settlers and the source of much of the indigenous food (given the limited areas to grow crops on Aeyras). However, the same creatures that the settlers hunted for food would also sometimes hunt them, and in the centuries of human settlement, hundreds of predators have been identified and catalogued in the highlands, making it among the most dangerous places to travel in small numbers anywhere on Aeyras. When the Imperial Guard first landed on Aeyras as part of Operation Hammerstrike, their plan was to
-
-18
 
 bypass much of the swamp by air, establish a forward base at the edge of the Teeming and then supply the front by boat. The reality is that even with the Scintillan 17th’s extensive resources, much of the Imperial Guard equipment has had to be ferried across the Highlands and a long, protracted supply chain now extends throughout the swamp with camps and outposts at various points to guide boats through the mists.
 
@@ -769,8 +743,6 @@ One of the oldest settlements on Aeyras, Highbridge was established to harvest f
 
 Among the only surviving structures in Highbridge, and the only permanent way across the Fallow, is the vast Mechanicus Bridge, a product of the Adeptus Mechanicus presence in Highbridge and dating from a period when the Magos Biologis were studying the swamps of the Hellfen Highlands. Scarred by war and damaged by the rampaging Orks, the bridge is battered and burnt, but still standing. The Imperial Guard have secured the bridge for their own advance and created strongpoints at either end, as well as a fortified position on the bridge where its ancient controls allow it to be raised and lowered. Unless specific orders are given, the bridge is almost always raised. Only a ranking officer may command the bridge be lowered, especially in times of emergency or when enemy forces are present.
 
-19
-
 <!-- page 20 -->
 
 ## Part I: Dead Run
@@ -788,8 +760,6 @@ The GM should use this opening scene to allow the players to introduce and descr
 #### GM Guidance: Sergeant Dryak
 
 Sergeant Dryak is a hardened veteran of the Catachan 233rd Regiment and a long serving member of the 14th Recon Company. Scarred and mean, he has served in the PCs’ platoon since they came to the regiment and they know him well. A hard-nosed officer, Dryak is willing to make the difficult choices that come with war, and will leave people behind if there is no other option, or accept that fate himself if he is slowing down the group. The inclusion of Dryak from the beginning of the adventure is to give the GM a tool with which to help the PCs make decisions or offer information on Aeyras, the Orks, or the Imperial Guard, which the players might not know themselves. The GM can also use him to keep the story moving if the PCs get stumped at some point or get off track, though he should not be used to actually order the PCs around (even though he might be higher than them in the chain of command) and the players should still guide the action. If the GM wishes, he can remove Dryak from the story, either having him killed in the night raid or shortly after they set off towards the Fallow River.
-
-20
 
 them along the ridge line. The GM should also make them aware that after weeks of fairly light resistance the area seems to be crawling with Orks, and as soon as they leave their foxholes they are likely to run into a patrol. Their squad was ten strong last night, but in the last brutal Ork assault, all but the PCs and Dryak were killed or severely wounded. Among the wounded are Rork (unconscious from a head wound), Tabas (blinded by a stikkbomb), Ganal (missing a leg from a precise choppa blow), and Qaron (slowly bleeding out from a slug in the gut). Notably, the squad’s vox operator Danus was killed and the vox-unit took a few rounds. While the PCs get acquainted and take stock of the situation, Dryak tinkers with the broken vox (or if one of the PCs wants to try to fix it, he can tinker with it—no test is required for this). Before they leave their encampment, the vox suddenly crackles to life and the GM should read or paraphrase the following:
 
@@ -821,8 +791,6 @@ With the Ork forts and the Teeming at your back, you move down the ridge in the 
 
 The Player Characters’ company has been effectively destroyed, and while some of its units and its commanders have been extracted, they find no solace here. The place is a complete mess, with the shattered remains of two gutted Chimeras (completely wrecked), and even a crashed Ork fighta-bommer sticking out of one of the trenches. Most of the equipment has also been taken, though by picking through the human and Ork corpses, they should be able to stock up on lasgun ammo and frag grenades. It should be apparent that they are on their own now, having been left for dead, or presumed dead. While there are no Orks here, the GM should make it clear that they can see movement further up the ridge and it seems only a matter of time before more Ork forces arrive. From the vantage point over the Highlands, they can also see Ork fighta-bommers screaming down towards the distant Imperial lines and the sound of far off artillery. The PCs need to keep moving, but they also need to deal with their wounded. While they can make stretchers for them, the wounded severely slow the group down (something Dryak points out, though he does not want to leave them behind). They can take the wounded and keep heading down towards the swamp, though if they do, the GM should have them attacked by another Ork patrol (this time adding one more Ork than there are PCs), as the Ork forces are gaining
 
-21
-
 <!-- page 22 -->
 
 on them. Alternatively they can try to find some transport for wounded (or even themselves). If the PCs do not consider looking for transport, Dryak suggests it, also pointing out that there should be Scintillan 17th positions nearby. To get to a 17th position means circumnavigating a section of the Teeming. The GM can throw another Ork patrol at the PCs, but they should be encouraged (perhaps through Dryak) to move with stealth, leaving the wounded hidden in the 14th’s trenches. To get there without a fight requires a Routine (+20) Agility Test from each PC, or a single Challenging (+0) Agility Test if one member wants to nominate himself as point man. The GM can give them a +10 bonus if they use disguises (from the dead Orks) or if they create a distraction (such as setting off explosives in the ruined fort as they set off ). It should be apparent while they are sneaking that there is a major build-up of Orks going on, and in an hour or two this whole area will be a very bad place to be. When they reach the 17th’s position they find it likewise deserted, the Guardsmen having pulled out during the night. Most of the equipment is gone and there are no functioning transports, but some damaged ones, as well as some highpower vox casters.
@@ -834,8 +802,6 @@ A search of the 17th’s position finds their cleared landing zone and a badly d
 #### Crying Wolf
 
 If the Player Characters cannot get the Valkyrie functioning, they do not trust their Skills, or want to take their time, they can try to call for extraction. The high-powered vox casters are capable of reaching the 17th’s lines, but the PCs will need to persuade them to send a bird for pickup. Because they are far behind enemy lines, only a very good reason will get the 17th to send aid. Convincing lies could include: claiming they have an important officer in their presence (such as Jupine, who ironically is actually missing), claiming they have vital intelligence on the Ork plans, or saying they have some piece of vital Imperial equipment or codes. One PC, chosen by the group to make
-
-22
 
 the vox transmission, must then make a Hard (–20) Charm Test. The GM should have the PCs come up with some reason at least, but it does not have to be more detailed than those mentioned above. If the PCs do come up with a good story (at least putting some effort into the details) he can give them a +10 on the Test. He can also give them an additional +10 if one of the PCs has the forethought to search the dead for name tags and codes making the call more convincing. If they are successful, a Valkyrie is dispatched and arrives in about 30 minute (during which time the PCs might have to face another Ork patrol if the GM chooses). When it arrives, the PCs must either force the pilot to take the wounded at gun point or convince him it is all above board, making either a Very Easy (+30) Intimidate Test, or a Challenging (+0) Charm Test. If they fail, they must take the Valkyrie by force, fighting off the four Scintillan 17th Guardsmen on board (see page 31 for Imperial Guardsman profile). Like the repaired Valkyrie, if the PCs use it for themselves, it will get them as far as the edge of the swamp before being downed. There is no immediate benefit in helping the wounded (and not simply taking the transport for themselves), but Dryak is there to remind them of their duty to the regiment and that bravery is always rewarded while cowardice comes at a price. In the end, if the PCs do find a way to get the wounded out it, it is worth an experience point bonus at the end of the adventure.
 
@@ -869,8 +835,6 @@ Reduce the Time Counter by 1 for descending the Switchback. If the PCs failed to
 
 Halbast is a coward and exists to get the PCs into trouble and cause them problems. The only reason the PCs might want to keep him alive is that he may be useful later on (a fact he constantly reminds them of) when their own petty ranks and authority come up short. Halbast can in theory also call in support from the fleet, though this is only possible once clear of the swamp, making him valuable in other ways. The GM should use Halbast to spread doom and gloom at every turn; he always thinks things are about to turn bad and moans and panics at any sign of trouble. He also tries to flee from combat whenever possible (which can be overlooked since he is not supposed to be a frontline combatant) possibly forcing the PCs to go after him as he runs off into more danger. Only when dealing with other officers does Halbast come into his own, straightening his stained uniform and addressing them with the air of someone used to giving orders and having them obeyed.
 
-23
-
 <!-- page 24 -->
 
 ## Part II: Blood in the Water
@@ -888,8 +852,6 @@ The swamp cannot be crossed on foot and at the very least the PCs need to find s
 #### Last Boat Across
 
 At the edge of the Hellfen, the Player Characters come across the largely abandoned remains of a 17th camp with scattered equipment and half constructed fortifications, evidence the 17th were warned of the bombardment well before the Catachans and pulled out the previous day. While they can avoid the camp, it looks like it offers the best chance of finding transport, and even with the bulk of the 17th gone, there are still crowds of Scintillan Guardsmen and support troopers here trying to find transport amid the chaos. Among the several hundred Guardsmen stands a single Commissar trying to contain the rabble. As they enter, they see him in a heated argument with the crowd, surrounded by several dozen angry Guardsmen. The Commissar has his bolt pistol out and seems to be holding them back for the moment, a dead Guardsman at his feet, apparently the last brave soul who tried to rush him. This is Commissar Vorgan, attached to the 17th, who chose to stay behind to oversee the evacuation. There is only a single operational transport left, a large barge that can hold perhaps fifty souls (only a fraction of those still here). Vorgan is trying to select the ones to go but is in danger of being overrun. Walking into this volatile situation, the PCs can choose to tip the balance one way or the other, or simply steal the transport for themselves while the standoff is in progress. If the PCs want to sway the crowd (one way or the other) then one of them acting as spokesman must either make a Challenging (+0) Charm or Challenging (+0) Intimidate Test on the crowd. As the crowd is all Scintillans, the GM can give the speaker a +20 on Intimidate Tests if he play up his reputation as a Catachan. If the PCs side with the Commissar then he curtly thanks them for doing their duty and selects members for the transport by lottery (the PCs deserve no special treatment). The GM can have each member roll 1d10 and roll one himself. Any player who rolls the same as the GM gets a place. Clearly it is unlikely that more than one PC
-
-24
 
 #### GM Guidance: Scintillan 17th
 
@@ -921,15 +883,11 @@ Time Counter Saving Lieutenant-Commander Jupine reduces the Time Counter by 1.
 
 Jupine is the quintessential Imperial Guard officer, noble of birth and filled with a sense of his own great worth. To Jupine, the PCs are expendable assets who should naturally respect his command and want to get him to safety, and regardless of how heroically they perform or the lengths they go to, he also sees their action as their duty—always expected of them. The GM can use Jupine to annoy the PCs by bossing them around and looking down on them, acting high and mighty—ideally the players should be seriously considering killing him by the time they reach the Fallow River. Jupine is undeniably useful and makes their passage through Camp Blackfen easier, at least when it comes to landing. The GM can also use Jupine to remind the PCs about the chain of command, as Jupine is technically their superior officer (even though he comes from a different regiment), forcing them to chafe under his demeaning orders.
 
-25
-
 <!-- page 26 -->
 
 #### Beasts Below
 
 Throughout the journey, the Player Characters hear gunfire and explosions off in the dark, while overhead (hidden by the canopy of trees), jets can be heard screaming across the sky. It is a long night as their craft slowly makes its way across the Hellfen, navigating the natural hazards and hearing beasts moving in the water beyond their field of vision. The swamp is also crawling with Kommandos and the GM can include any of the following encounters, reflecting the PCs falling into one of their ambushes. • Booby Traps: The Kommandos have set mines and other explosives just below the surface or in the trees with hidden trigger wires dangling from above waiting for a boat to snag them. The GM can allow any PC on watch to spot these traps with a Challenging (+0) Awareness Test and then steer the craft around them. If they trigger one, it damages their craft (slowing them down) and each PC must make an Routine (+20) Dodge Test or suffer 1d10 Damage from flying debris. These traps are often combined with an attack, and the GM can have 6 Ork Kommandos leap down from the trees just after the explosion goes off. • Humie Bait: Orks are cunning foes and know how to trick dem humies good. To this end, the Kommandos use captured Guardsmen to lure others into traps. The PCs hear some cries for help off in the dark. If they investigate, they find half a dozen wounded Guardsmen stranded in a tree. They cannot get their boat right up to the tree because of submerged roots and have to get out and wade a hundred metres or so to help them. This is when 6 Kommandos, hiding under the water, leap up and attack them in close combat. The GM can allow the PCs to spot something is wrong with a Challenging (+0) Awareness Test; on a success, the PCs discern that the Guardsmen appear tied to the tree and they are constantly looking down into the water below them. • Hull Breach: The PCs experience a lull in the fighting, during which they can hear sounds in the distance and silence reigns for a time. At this point, six Ork Kommandos try to get on board their vessel and breach its hull, sending it to the bottom. The GM should have any PC on watch (not including those resting from wounds or engaged in conversation with NPCs) make an Awareness Test while making a Stealth Test for the Kommandos (a single Test for all six will suffice). If a PC passes his Test by more Degrees of Success than the Kommandos, he spots one and can raise the alarm. Otherwise, the Orks try to kill off as many of the crew as quietly as they can and then plant a charge to blow out the hull. Whether or not the PCs detect the Kommandos, they need to deal with the set charge (a huge bundle of stikkbombs) which has been welded to the hull. This either requires a Challenging (+0) Strength Test to tear it off and throw it into the water or a Challenging (+0) Tech-Use Test to defuse.
-
-26
 
 #### Time Counter
 
@@ -951,8 +909,6 @@ lasgun butts) in the close confines of the crate stacks, with a running chase to
 
 If the PCs bypass the camp, it takes them considerable time to reach the Fallow across uncertain ground and the GM should reduce their Time Counter by 4. If they go through the camp and use the road, reduce it by 3. If they manage to get transport from Boran, reduce it by 2. If they free the loyalists, they can learn of a shortcut to the Fallow, decreasing any of the above reductions by 1.
 
-27
-
 <!-- page 28 -->
 
 ## Part III: Fire in the Sky
@@ -964,8 +920,6 @@ If the PCs bypass the camp, it takes them considerable time to reach the Fallow 
 The final part of the PCs’ escape from the bombardment zone is reaching the crossing the Fallow River. As they descend from the Hellfen Highlands the GM should read or paraphrase the following aloud:
 
 Finally you can see the Fallow River stretching out ahead, the mists of the swamps lifting to reveal the ruins of Highbridge on its far side and the high, cold walls of Firebase Long-tooth rising like a mailed fist from its centre. From your vantage you can see that the forward elements of the Ork assault are trying to cross the river and skirmishes are taking places at various points along its length. Klaxons can also be heard in the distance, heralding the final minutes before the orbital strike begins.
-
-28
 
 This is the final battle, the point at which the PCs either make it to safety or are consumed in fiery death! To get across the river, the PCs need to either use a boat or other transport, swim, or cross the Mechanicus bridge (the only surviving crossing point). The fighting is heaviest at the bridge, where the Orks are trying to take the bunker guarding the side nearest the PCs, but there are Orks ranging up and down the river, trading shots with the Guardsmen on the far side. The ruins of Highbridge spread out on both sides of the river, providing the PCs with cover or places to hide should they choose a stealthy approach. This final battle is also where the time left to the PCs comes into play and the GM should consult their Time Counter and check on Table 1–3: Out of Time to see how it affects the battle.
 
@@ -1004,8 +958,6 @@ Orks are Kommandos, plus there are 2 more in each encounter and the blinding lig
 Orks are Kommandos, plus there are 3 more in each encounter, while the orbital barrage is almost on top of the PCs and the air is filled with burning ash from the jungle, limiting vision to a few hundred metres (–20 to Ballistic Skill Tests). The ground shaking periodically, forcing Challenging (+0) Agility Tests to run, charge, or move on narrow or small surfaces without falling.
 
 0
-
-29
 
 <!-- page 30 -->
 
@@ -1051,8 +1003,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 3/6/12/18 Wounds: 14 Armour: Flak armour (AP 2). Total TB: 8 Skills: Athletics (S), Intimidate (S), Stealth (Ag) +10 Unnatural Toughness: Orks are extraordinarily hardy and have a Toughness Bonus 2 higher than normal. Weapons: Slugga (Pistol; 20m; S/3/-; 1d10+4; Clip 18; Reload Full) and Choppa (Melee; 1d10+5).
 
-30
-
 <!-- page 31 -->
 
 #### Imperial Guardsman
@@ -1070,8 +1020,6 @@ Movement: 3/6/9/18 Wounds: 10 Armour: Guard Flak Armour (AP 4) Total TB: 3 Skill
 #### Sergeant Dryak
 
 Sergeant Dryak is the commander of the PC’s Squad. A hardended veteran of the Catachan 233rd Regiment, he has seen many battles, and won the loyalty of all the men and women who have ever served under him. His priority is always the well being of his Squad, and he is willing to make the hard decisions to keep them safe. Possessed of a gruff demeanour, he is nonetheless helpful and supportive of his Guardsmen. If the GM chooses to have Dryak accomany the PCs throughout Eleventh Hour, he will likely become involved in the many combat situations they encounter. If this occurs, Dryak has the same profile as an Imperial Guardsman with +10 to Toughness and Fellowship, and +5 to Ballistic Skill.
-
-31
 
 <!-- page 32 -->
 

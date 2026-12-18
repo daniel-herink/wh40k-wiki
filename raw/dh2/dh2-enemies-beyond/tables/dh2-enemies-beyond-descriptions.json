@@ -38,8 +38,8 @@
    "match": "exact",
    "page": 41,
    "heading": "Hellrifle",
-   "text": "Extremely effective weapons frowned upon by more Puritanical Inquisitors, hellrifles are intricate weapons that fire impossibly sharp shards of an unknown material. Speculated to be daemonic in origin, the true nature of this ammunition remains a mystery to the Adeptus Mechanicus, who have yet to recover even a single example for study. 40 Chapter II: The War for Souls",
-   "chars": 371
+   "text": "Extremely effective weapons frowned upon by more Puritanical Inquisitors, hellrifles are intricate weapons that fire impossibly sharp shards of an unknown material. Speculated to be daemonic in origin, the true nature of this ammunition remains a mystery to the Adeptus Mechanicus, who have yet to recover even a single example for study.",
+   "chars": 338
   },
   {
    "table": 0,
@@ -51,11 +51,11 @@
    "match": "exact",
    "page": 42,
    "heading": "Silverseine Launcher",
-   "text": "A specialist class of weapon designed to subdue and capture Daemons, silverseine launchers fire sheets of wiring laced with Truesilver. The nets rarely needs to hold Daemons for long, though, as the sanctified metals painfully eat away at their flesh and helps banish them back to the Warp. Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round. 41 Chapter II: The War for Souls",
-   "chars": 526,
+   "text": "A specialist class of weapon designed to subdue and capture Daemons, silverseine launchers fire sheets of wiring laced with Truesilver. The nets rarely needs to hold Daemons for long, though, as the sanctified metals painfully eat away at their flesh and helps banish them back to the Warp. Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round.",
+   "chars": 493,
    "category_heading": "Silverseine Launcher",
    "category_page": 42,
-   "category_text": "A specialist class of weapon designed to subdue and capture Daemons, silverseine launchers fire sheets of wiring laced with Truesilver. The nets rarely needs to hold Daemons for long, though, as the sanctified metals painfully eat away at their flesh and helps banish them back to the Warp. Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round. 41 Chapter II: The War for Souls"
+   "category_text": "A specialist class of weapon designed to subdue and capture Daemons, silverseine launchers fire sheets of wiring laced with Truesilver. The nets rarely needs to hold Daemons for long, though, as the sanctified metals painfully eat away at their flesh and helps banish them back to the Warp. Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round."
   },
   {
    "table": 0,
@@ -207,8 +207,8 @@
    "match": "exact",
    "page": 44,
    "heading": "Wailing Trident",
-   "text": "A weapon used against the largest of daemonic entities, a wailing trident is a sanctified rod of steel coated in Truesilver etchings. It is used in melee combat but also can be hurled at foes, the trident screaming as air rushes across its engraved surface. Once imbedded in a Daemon’s flesh, the sanctified metal excruciates the unholy creature and makes it vulnerable to close-ranged attackers. A wailing trident is a two-handed weapon. 43 Chapter II: The War for Souls",
-   "chars": 471
+   "text": "A weapon used against the largest of daemonic entities, a wailing trident is a sanctified rod of steel coated in Truesilver etchings. It is used in melee combat but also can be hurled at foes, the trident screaming as air rushes across its engraved surface. Once imbedded in a Daemon’s flesh, the sanctified metal excruciates the unholy creature and makes it vulnerable to close-ranged attackers. A wailing trident is a two-handed weapon.",
+   "chars": 438
   },
   {
    "table": 1,
@@ -398,8 +398,8 @@
    "match": "exact",
    "page": 46,
    "heading": "Warpleech Canister",
-   "text": "A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer. 45 Chapter II: The War for Souls",
-   "chars": 521
+   "text": "A warpleech canister coats each expended round with a liquid of unknown origin, giving each shot added potency against the Daemons of Chaos. Some believe the liquid comes from the distilled blood of the exorcised, whereas others postulate more sinister origins. Effect: A weapon with this upgrade gains the Crippling (2) quality against targets with the Daemonic trait. Each canister contains enough liquid to last for 40 rounds. Used With: Any Solid Projectile weapon without a silencer.",
+   "chars": 488
   },
   {
    "table": 4,

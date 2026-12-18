@@ -1601,7 +1601,8 @@ ERS]V#"#+2c^`fc Name Loca tion s Covere d AP Wt Cost Availability Crimson Armour
 | Haywire Grenade | Thrown | SBx3 | S/–/– | — | 0 | Hayw ire (3) | 0.5kg | 200 | Very Rare |
 | Purity Round | — | — | — | — | — | Haywire (2) | — | 300 | Very Rare |
 | **ARGEAR AND EQUIPMENT** |  |  |  |  |  |  |  |  |  |
-| Name Core-Gel — Scatter-Caster | Weight Cost 500 10kg 450 | Av Rare Rare | ai lability |  | enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack. |  |  |  |  |
+| Core-Gel — | 500 | Rare |  |  | The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants |  |  |  |  |
+| Scatter-Caster | 10kg 450 | Rare |  |  | Trait are required to use an Alatus-pattern Jump Pack. |  |  |  |  |
 
 Crimson Armour comes equipped with a Good Quality photo-visor, granting the Dark Sight trait and an immunity to flash grenades. The armour also gives the user a +10 bonus to
 
@@ -1619,13 +1620,15 @@ The Scatter-Caster is an exceptionally heretical device, that the Tech-Priests o
 
 ERS]V#"%+HRcXVRcR_ U 6bfZa^V_e
 
+Name Weight Cost Av ai lability
+
 ## CYBERNETICS
 
 Cybernetic augmentations are common throughout the Lathes; indeed, a Tech-Priest who does not continue his transformation from weak flesh to holy machine as he ascends in rank is rightly viewed with suspicion as to his faith.
 
 #### Alatus-Pattern Jump Pack
 
-Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the
+Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests.
 
 '&
 
@@ -1721,8 +1724,6 @@ ERS]V#"'+DVcgZe`cdR_ U5c`_Vd
 | Remidium-Pattern Servitor | 4,500 | Sc arce |
 | Velox-Pattern Servitor | 18,000 | Rare |
 | C.A.T. | 3,000 | Rare |
-
-†Programmed Instinct: Velox Servitors are programmed the C.A.T. needs to spend one full minute per level of Difﬁculty
 
 #### Velox-Pattern Security Servitor
 

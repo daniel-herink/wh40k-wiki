@@ -22,7 +22,3 @@ class: ["Heavy"]
 ## Description
 
 _No description in source._
-
-## Table notes
-
-- †The Damage, Penetration, and Special Qualities of Launcher Weapons with variable ammunition are dependent upon the grenade or missile used. (OW Hammer of The Emperor, p. 115)

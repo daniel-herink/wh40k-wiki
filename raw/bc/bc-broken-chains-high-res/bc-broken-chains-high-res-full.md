@@ -107,8 +107,6 @@ registered in the UK and other countries around the world. This edition publishe
 
 form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 Product Code: BCP1 Print ID: 1033APR11
 
 Printed in the USA
@@ -140,8 +138,6 @@ countless worlds and beyond, and as long as a Heretic draws breath he will never
 #### Pre-Generated Characters
 
 The following sample characters have been specifically designed for the Broken Chains preview adventure that begins on page 16 of this booklet. Four different characters are provided, although this adventure can accommodate larger player groups by adding additional Chosen or Renegade characters.
-
-3
 
 <!-- page 4 -->
 
@@ -196,8 +192,6 @@ Infamy
 As a Forsaken, Asrodel stands apart even from other Chaos Space Marines. However, he tolerates anyone, including human Disciples of Chaos, who do not challenge his martial prowess. He is not incredibly friendly, but is more than willing to work with the other Heretics to survive.
 
 Asrodel is at odds with his own nature. His overwhelming desire is to become a peerless warrior, second to none with bolter and blade. However, he also wants to win, and if it appears he might lose, he’s more than willing to cheat.
-
-4
 
 #### SKILLS
 
@@ -305,8 +299,6 @@ Nina Black is a charming and charismatic leader. Though skilled with a blade, he
 
 ™
 
-5
-
 <!-- page 6 -->
 
 Character Name: Ciro Player Name________________________________________ Character Type: Chaos Space Marine Archetype: Chosen Character History: The Alpha Legion warrior who refers to himself only by Ciro was captured within the heart of the Calixis Sector, on the shrine world of Maccabeus Quintus. He eliminated two platoons of Maccabeus Janissaries before his capture. Though the Inquisition does not realize it, Ciro allowed himself to be captured so four of his fellow Alpha Legionnaires could steal an ancient and valuable tome from the cathedrals of Maccabeus Quintus. Now incarcerated by the Inquisition, he trusts in his own resourcefulness to escape. Pride: Devotion Failing: Hubris Motivation: Legacy
@@ -360,8 +352,6 @@ Infamy
 Ciro believes in a cause larger than himself, the overthrow of the Imperium of Man and the ascendency of the Chaos Gods as the true powers in the galaxy. His devotion to them and to the idea of working towards this monumental goal sustains him against adversity. However, this can lead to him being dangerously overconfident.
 
 Ciro is reasonably open and even friendly towards his fellow Heretics, although when he speaks he manages to avoid revealing any information about himself or the mission that got him captured.
-
-6
 
 #### SKILLS
 
@@ -471,8 +461,6 @@ Name: Luminen Capacitor Node Class: Melee Damage: 1d10+2 Pen: 10 Special Rules: 
 
 ™
 
-7
-
 <!-- page 8 -->
 
 ## Rules Summary T
@@ -512,8 +500,6 @@ Intelligence describes a Heretic’s acumen, reason, education, and general know
 #### Perception (Per)
 
 Perception measures the acuteness of a Heretic’s senses and determines how accurately he perceives his surroundings.
-
-8
 
 #### Willpower (WP)
 
@@ -583,8 +569,6 @@ Governing Characteristic: Perception Scrutiny is the Skill that allows character
 
 Governing Characteristic: Intelligence Security is the ability to access and break into security systems, from mag-sealed bulkhead hatches and encrypted cogitator systems to simple mechanical locks. Though a deft hand is useful in these situations, the overriding requirement to be skilled at Security is a quick mind.
 
-9
-
 <!-- page 10 -->
 
 #### Stealth
@@ -610,8 +594,6 @@ For most tests, it is enough to know whether a character succeeds or fails. Some
 ## Skill Tests
 
 The most common type of test a Heretic performs during the game is a Skill Test. Each skill is governed by a Characteristic. For example, the Dodge skill is governed by the Agility
-
-10
 
 Table 1-1: Test Difficulty
 
@@ -683,8 +665,6 @@ Once each character has taken a Turn, the Round is over. Any lingering effects t
 
 Step Six: Repeat Steps Four and Five as Needed Continue to play successive Rounds until the combat is complete.
 
-11
-
 <!-- page 12 -->
 
 Table 1-2: Combat Actions
@@ -725,8 +705,6 @@ A Free Action takes only a moment and requires no real effort by the character. 
 
 Action Subtypes In addition to its type, every Action is also categorised into one
 
-12
-
 or more subtypes. Action subtypes don’t do anything in and of themselves, but they are used to clarify what a character is and is not allowed to do in a variety of special circumstances. For example, a character that is Immobilised cannot perform any Actions with the Movement subtype.
 
 #### Using Actions
@@ -766,8 +744,6 @@ Type: Reaction Subtype: Movement Evasion is a Reaction that a character can perf
 #### Evading Auto-Fire and Area Effect Attacks
 
 Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully automatic bursts are especially difficult to avoid. When Evading an area effect weapon (such as a flamer), a successful Evasion Skill Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Evasion Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each degree of success on the Evasion Test negates one additional hit.
-
-13
 
 <!-- page 14 -->
 
@@ -814,8 +790,6 @@ Some weapons are designed with precision in mind and respond superbly to skilled
 Many missiles, grenades and some guns create an explosion when they hit their target. When working out a hit from a Blast weapon, anyone within the weapon’s blast radius in metres (indicated by the number in parenthesis) is also hit. Roll damage once and apply it to each person affected by a blast. Tearing
 
 Tearing weapons are vicious devices, often using multitudes of fast-moving jagged teeth to rip into flesh and bone or simply blasting massive wounds in flesh. These weapons roll one extra die for damage, discarding the lowest die rolled.
-
-14
 
 <!-- page 15 -->
 
@@ -881,8 +855,6 @@ Ballistic Skill Tests made to hit a target that is engaged in melee combat with 
 
 Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e., Surprised targets), gain a +30 to hit.
 
-15
-
 <!-- page 16 -->
 
 ## Broken
@@ -906,8 +878,6 @@ Before running this adventure, the Game Master should be sure to read it thoroug
 ## Adventure Overview
 
 Broken Chains takes place entirely on an Imperial prison barge known as the Chains of Judgement. A vessel of the Emperor’s Inquisition, the Chains was tasked with transporting heretics and renegades from across the sector to the torture chambers of the Inquisition, where they were to be thoroughly and brutally interrogated before execution. This was to be the fate of the player characters. They are dangerous heretics, captured by the Inquisition but too valuable to execute on the spot. During their incarceration aboard the Chains they were placed in stasis caskets to be held in limbo until such time as the Inquisition saw fit to release them and begin their torment.
-
-16
 
 #### GM Guidance
 
@@ -959,8 +929,6 @@ To escape the Chains and win their freedom, the characters must traverse its dec
 
 The most secure and remote part of the ship, these decks are where the Inquisition created its prison holds and torture chambers and housed its violent and dangerous cargo. Sealed off from the rest of the ship by metres of bulkheads, warded corridors, and sealed blast doors, the lower decks have been specifically designed to remain isolated from the rest of the ship, lest those contained within should try to escape, riot, or incite a daemonic incursion. After centuries of neglect and the absence of the jailors, the lower decks have become a hunting ground for the descendants of its former inmates,
 
-17
-
 <!-- page 18 -->
 
 where they stalk each other in an endless fight for survival and a continuation of their nightmare existence.
@@ -968,8 +936,6 @@ where they stalk each other in an endless fight for survival and a continuation 
 #### Medicae Deck
 
 Located just above the main prison holds, and closest to the upper decks, the Medicae Deck (or interrogation chambers), was where the Inquisition would slowly and painfully extract secrets and confessions out of its captives. This is also the area in which the characters first awaken, housed in a stasis crypt along with dozens of others kept alive and in limbo between their tortures. Like most of the lower decks the Medicae Deck is a dark and disused mess, its chambers and corridors choked with debris and its walls smeared with filth. Originally this deck consisted of a dozen or so adjoining interrogation chambers surrounded by a spiral of holding cells and store rooms with access throughout. Now, as decks collapse and hatches corrode shut, only a few clear paths from one end of the deck to the other exist. Key locations on the Medicae Deck include: Hunting Ground: The spiral corridors of the deck have become home to a myriad of vermin which thrive on the ancient, desiccated meat left over from the Inquisition’s work here. Largely consisting of hardy vacuum rats and dust spiders, these creatures are the preferred food of the less fortunate feral humans, those either cast out by the queen or too weak to become a member of the Carrion.Trapped by the Sanctum Gate, they scratch out a miserable existence.
-
-18
 
 Sanctum Gate: Located at the sternward end of the interrogation chambers is the portal to the Upper Decks and access to the rest of the ship. Designed so that there might only be one way in and out, the Inquisition ensured that the sole exit to the lower decks would be well guarded. Even after centuries of decay, the Sanctum Gate security station remains deadly to those not permitted to pass through its hallowed gates. While the armed Storm Troopers might be gone, the murder servitors and sentry guns quietly track all those seeking escape.
 
@@ -1003,8 +969,6 @@ The crew and lower-ranked Inquisitorial acolytes were housed in this location ne
 
 Even though the Chains was lightly armed for a vessel of its size, it still carried twin banks of macro cannon down the length of its hull, massive guns easily capable of reducing ground targets to dust with prolonged bombardment. Difficult to get to and overrun with murder servitors, the Carrion avoid the Gun Decks. For those that can find a way in and overcome or avoid the servitors, there is plenty to salvage, some of which has remained untouched since the ship was first cast adrift. Key locations on the Gun Deck include: Shell Lifts: the only access to the Gun Decks is by climbing up the old shell lifts from the magazine at the prow of the
 
-19
-
 <!-- page 20 -->
 
 #### The Fate of the Crew
@@ -1016,8 +980,6 @@ ship. During the uprising, the prisoners detonated the ship’s magazine (full o
 #### Armoury
 
 As part of its role as an Inquisitorial support ship, the Chains also needed a store of weapons for acolytes and Inquisitors, either to aid them in personal missions or to arm populations against uprisings, and as such maintained a large, well-secured armoury on board. Two factors have kept the Armoury largely untouched, and certainly beyond the reach of the Carrion Queen, in the two centuries it has been adrift. The first is the sealed bulkhead door, inoperable by any of the Carrion. The second is the presence of the daemonhost Karnak Zul; trapped in a warded circle during his escape, he is unable to leave the Armoury but quite capable of striking out against those that enter his domain. Key locations in the Armoury include:
-
-20
 
 Karnak Zul’s Prison: Released from his cell in the Lower Decks during the uprising, the daemonhost Karnak Zul rampaged across the decks in an orgy of destruction and murder. It was only when he joined the fight to breech the Armoury that he was finally stopped by Inquisitor Renthor. Trapped within a warded circle on the threshold of the gun vault, he waits for his chance to be free. The Bloody Path: During the uprising, the gates of the Armoury were assaulted again and again by the prisoners and the remains of their bitter struggle can be found stretching from the edge of the vacuum gates up to the gun vault itself. Thousands of bodies from both sides still choke this area and those wishing to pass must crawl or dig their way through the crumbling corpses. Known to the Carrion as the Bloody Path it is also a favoured haunt of all manner of hunters, especially maddened murder servitors which will lie in wait among the bodies.
 
@@ -1073,8 +1035,6 @@ The servo-skull’s access to the ship’s cogitator systems can reveal the foll
 
 • What woke up the characters? The declining state of the ship’s power systems woke them up. Upon revealing this information, the servo-skull also volunteers that the ship’s other stasis caskets have also deactivated: “Interrogator Crane stasis casket now deactivated. Alpha Acolyte stasis caskets now deactivated.” If the characters ask who Crane or the Alpha Acolytes are, the servo-skull replies that they are the senior Inquisition staff aboard the vessel. Their stasis caskets were located on the ship’s bridge and command superstructure. More information on both Crane and the Alpha Acolytes can be found on pages 29-30. • Where are they now? Stasis Crypt XX, reserved for highsecurity prisoners, located on the Medicae Decks of the vessel, just aft of the main Prison Hold. • Where is their equipment? Investigative Laboratorium V is only a few hundred metres from their current location. • What is Crane doing now? All the servo-skull can supply is that “Standard protocols require summoning aid. Failing that, the destruction of the vessel undertaken as a last resort.” • How can they reach the command superstructure? To gain access to the command superstructure they must escape
 
-21
-
 <!-- page 22 -->
 
 the Prison Holds through the Sanctum Station. This is the only way into the Upper Decks. To open this door, they need the correct command key. What the servo-skull does not tell the players is why their stasis crypt overrode the “Termination Protocols.” This happened thanks to one of the ship’s more dangerous denizens, the daemonhost Karnak Zul. Trapped in the Armoury of the Upper Decks, Karnak Zul has some limited ability to affect the ship’s systems. He could not override the lockdown protocols, but when the ship lost enough power to shut them off, he could save the player characters from destruction. Now, it hopes they will travel to the Upper Decks to defeat Crane, and in doing so free him.
@@ -1086,8 +1046,6 @@ Once outside the crypt, the characters find themselves in the shattered remains 
 A tarnished map on the wall (or projected in a hololithic display by the attendant servo-skull) shows that this area is connected to the rest of the Medicae Deck (and specifically Laboratorium V) by an adjoining corridor.
 
 The GM can allow the players a few moments to take stock and come up with a plan, probably either to try to find a way to the Upper Decks or find a way off the ship altogether. The GM
-
-22
 
 #### GM Guidance: the Servo-Skull
 
@@ -1127,8 +1085,6 @@ If the Heretics are unsure where to look for a command key, the GM can have them
 
 The Bilges are a vile place, noticeably different from the decks above. The air is thick, foggy, and hard to breath and the sounds of the hull creak and groan all around. The GM can play up the oppressive nature of the Bilges by restricting vision to only a few metres, having light sources few and far
 
-23
-
 <!-- page 24 -->
 
 between and having strange noises constantly echoing down the dingy tunnels.
@@ -1150,8 +1106,6 @@ Once the Heretics have a command key, they will be able to pass through the Sanc
 The Sanctum Gate is actually a long (50 metre) corridor, with a dozen sentry gun emplacements covering the entire length. These weapons are still operational, powered from a tertiary reserve atomic pile. Past them is the gate itself, a thick adamantium slab. At the entrance to the corridor (the part closest to the holds) there is a massive skull with a socket replacing the mouth, into which the command key may be inserted to shut down the gate.
 
 If the characters do not have a command key and attempt to get through the gate (proceeding past the command key socket at the entrance), the sentry guns open fire. Trying to
-
-24
 
 get from one end of the corridor to another can be run as a combat. At the beginning of each round, make one Ballistic Skill Test for each Heretic (counting the guns’ effective Ballistic Skill as 50). Success means they suffer a 1d10+5 Pen 7 hit from the sentry guns.
 
@@ -1203,8 +1157,6 @@ If the characters choose to meet with the queen (rather than storm in and kill h
 
 If the characters make a bargain and secure aid from the Carrion, they will not instantly become allies. First, Scarna
 
-25
-
 <!-- page 26 -->
 
 wants them to prove themselves to the tribe by displaying their prowess at arms and cunning. This can happen in one of several ways. A Chaos Space Marine, for example, may simply demonstrate his prowess at arms by killing one of her Carrion in front of her, which terrifies and impresses her (a Difficult (–10) Intimidate Test opposed by a Challenging (+0) Willpower Test from the Queen would be required: this is slightly more difficult because Scarna is somewhat inured to threats of violence after growing up on this derelict vessel). Alternatively, a silver-tongued member of the party may demonstrate their persuasive abilities—a Challenging (+0) Charm Test or Deceive Test opposed by a Challenging (+0) Willpower Test made by the Queen. Success means they are able to convince or trick the Queen into aiding them.
@@ -1218,8 +1170,6 @@ Once the Heretics have begun exploring the Upper Decks, either before or after t
 You suddenly hear a thready whisper scratching at the back of your mind, as if someone was speaking inside your skull. “Crane... he is your enemy. He is our enemy... yes... be warned. Crane has sent his minions to defeat you. The murderers... the servitors. He has sent his proxies to take control of them. They are on the gun deck... hurry...”
 
 Crane has sent some men to take control of the swarms of murder servitors up on the Gun Decks. The Heretics are
-
-26
 
 #### GM Guidance: Murder Servitors
 
@@ -1269,8 +1219,6 @@ Once free, Zul asks that the Heretics provide it with a new host, as its current
 
 If the Heretics do decide to provide Zul with a new host, the host must meet several requirements. It must be living,
 
-27
-
 <!-- page 28 -->
 
 and it must be reasonably powerful, either Queen Scarna, one of the Alpha Acolytes, or one of the Heretics (Zul promises to return the body after it’s killed Crane!). Preparing the host for the ritual requires a Challenging (+0) Forbidden Lore (Warp) Test. If they do so, Zul certainly helps them kill Crane. However, once it is done, it immediately drops the ship’s Gellar Field (the barrier protecting it from the warp around it) so it can escape. What happens to the Heretics is no concern to the daemon.
@@ -1292,8 +1240,6 @@ Having dealt with both the Carrion Queen and the daemonhost, the Heretics are no
 ## to Glory T
 
 he final part of the adventure focuses on the Heretics battle to take control of the Chains of Judgement and defeat Interrogator Crane. Should they be successful, they will then be able to guide the vessel out of the warp and find safe harbour far from the clutches of the Inquisition.
-
-28
 
 ## Battle for the Chains
 
@@ -1363,8 +1309,6 @@ Scarna, or simply the Queen as the Carrion call her, has risen to rule the canni
 
 Crane was once the right hand of Inquisitor Renthor and served loyally for many years, often following his master to remote parts of the sector aboard the Chains of Judgement. A zealous and determined man, Crane delighted in his mission of
 
-29
-
 <!-- page 30 -->
 
 hunting down heretics and dragging them bloody and broken before Renthor for judgement. Having risen from the Scintillan underhive, Crane viewed the brutality with which he undertook his job as his due for hard work and devoted service to the God- Emperor. This ruthless attitude and determination is likely why he was the only ranking member of the ship’s crew to survive. When Zul sabotaged the ship’s warp drive and cast them adrift, Crane fought alongside Renthor in trying to suppress the inmate uprisings. When Zul arrived and slew his master, he saw the hopelessness of the situation and made plans to ensure his survival, though not before trapping the daemonhost in the armoury. Even as the ship fell into chaos and its crew were slaughtered, Crane and a handpicked group of acolytes sealed themselves in the bridge and placed themselves in stasis. Crane figured when the ship finally returned to real space, most of the prisoners would be dead and he could reclaim the vessel in the name of the God-Emperor.
@@ -1390,8 +1334,6 @@ WS BS S T Ag Int Per WP Fel Inf
 40 40 35 35 35 30 40 40 30 - -
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness, Stealth, Dodge. Armour: Mesh Armour (AP 3). Weapons: Lasgun (100m; S/3/–; 1d10+3; Pen 0), or Long
-
-30
 
 Rifle (150m; S/–/–; 1d10+5; Pen 2), or Hotshot Lasgun (100m; S/2/–; 1d10+4; Pen 7; Tearing), Power Blade (1d10+5; Pen 6). Target Priority: Alpha Acolyte teams include one member with a hotshot lasgun plus one additional member with a hotshot lasgun per Chaos Space Marine in the group. The Acolytes are seasoned combatants; they know that regular lasguns have little chance at taking down a Chaos Space Marine, so anyone armed with a hotshot lasgun directs his fire at the Chaos Space Marines present first. Depending on the situation, Alpha Acolytes may even pick up their fallen comrade’s weapons to try to kill a Chaos Space Marine, rather than wasting time with weapons they know have little chance of hurting them.
 
@@ -1428,8 +1370,6 @@ WS BS S T Ag Int Per WP Fel Inf
 45 -- 50 40 30 10 30 20 - - - -
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness, Stealth. Armour: Armour Plates (AP 6). Weapons: Murder Blades (1d10+5, Pen 4). Razor Weapons: Murder Servitors have an uncanny ability to locate the weak spots in a victim’s armour. When rolling damage, if the die roll is an 8 or higher, they double their weapon’s Penetration to 8. Threat Protocols: Murder Servitors are programmed to recognize the greatest threats in combat and eliminate them. If multiple Murder Servitors engage the Heretics, they attempt to send two to fight each Chaos Space Marine for every one they send to fight a Human, if possible.
-
-31
 
 <!-- page 32 -->
 

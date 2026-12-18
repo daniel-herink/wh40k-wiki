@@ -1,17 +1,18 @@
 {
  "slug": "dw-ultramarines-extra-characters",
  "pages": 3,
- "chars": 5372,
- "avg_chars": 1790,
+ "chars": 5265,
+ "avg_chars": 1755,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 4959,
  "dup_dropped": 0,
  "rotated_dropped": 36,
  "table_dropped": 140,
+ "running_dropped": 2,
  "tables_rendered": 1,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 0.2,
+ "seconds": 0.4,
  "error": null
 }

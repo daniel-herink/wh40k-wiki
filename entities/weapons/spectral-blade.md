@@ -24,7 +24,3 @@ class: ["Melee"]
 Tzeentch gifts the Daemon Prince with the ability to conjure a blade of pure psychic energy. The Daemon Prince gains a weapon with the listed profile (see below). Once per Round, he may conjure the Spectral Blade as a Free Action (choosing in which of his hands it appears). He cannot have more than one Spectral Blade conjured at a time.
 
 _Source: BC Tome of Decay, p. 74_
-
-## Table notes
-
-- †These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of (BC Tome of Decay, p. 74)

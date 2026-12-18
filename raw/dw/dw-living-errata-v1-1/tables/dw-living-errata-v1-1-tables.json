@@ -113,7 +113,7 @@
     },
     {
      "cells": {
-      "Name": "Astartes Storm Bolter For additional weapons beyond standard issue†",
+      "Name": "Astartes Storm Bolter",
       "Class": "Basic",
       "Range": "100m",
       "RoF": "S/4/–",
@@ -253,6 +253,10 @@
     509.4
    ],
    "y": 400.0,
+   "footnotes": [
+    "† For additional weapons beyond standard issue",
+    "†† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry."
+   ],
    "zone": {
     "x0": 91.4,
     "x1": 603.8,
@@ -277,8 +281,6 @@
      530.5,
      536.0,
      541.5,
-     550.5,
-     553.5,
      579.0,
      591.5,
      597.0,
@@ -538,7 +540,7 @@
     },
     {
      "cells": {
-      "Name": "Auxiliary Grenade Launcher Varies with ammunition†††",
+      "Name": "Auxiliary Grenade Launcher",
       "Class": "n/a",
       "Range": "45m",
       "RoF": "S/–/–",
@@ -570,6 +572,9 @@
     458.4
    ],
    "y": 66.5,
+   "footnotes": [
+    "††† Varies with ammunition"
+   ],
    "zone": {
     "x0": 40.4,
     "x1": 603.8,
@@ -608,9 +613,7 @@
      355.0,
      357.5,
      360.5,
-     366.0,
-     375.0,
-     378.0
+     366.0
     ]
    }
   },
@@ -728,7 +731,7 @@
     },
     {
      "cells": {
-      "Name": "Omnissian Axe (Astartes-Pattern)†",
+      "Name": "Omnissian Axe (Astartes-Pattern)",
       "Class": "Melee",
       "Dam": "1d10+11 E",
       "Pen": "6",
@@ -826,7 +829,7 @@
     },
     {
      "cells": {
-      "Name": "Improvised For additional weapons beyond standard issue†††",
+      "Name": "Improvised",
       "Class": "Melee",
       "Dam": "1d10–2 I",
       "Pen": "0",
@@ -850,6 +853,11 @@
     451.0
    ],
    "y": 424.0,
+   "footnotes": [
+    "† Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage.",
+    "†† Only Techmarines are entrusted with this weapon.",
+    "††† For additional weapons beyond standard issue"
+   ],
    "zone": {
     "x0": 40.4,
     "x1": 603.8,
@@ -873,7 +881,6 @@
      558.0,
      567.5,
      570.5,
-     579.5,
      608.0,
      617.5,
      620.5,
@@ -886,9 +893,7 @@
      683.0,
      696.0,
      708.0,
-     720.5,
-     730.0,
-     733.0
+     720.5
     ]
    }
   },
@@ -1134,7 +1139,7 @@
     },
     {
      "cells": {
-      "Name": "Vortex Grenade†",
+      "Name": "Vortex Grenade",
       "Class": "Thrown",
       "Range": "SBx3",
       "RoF": "S/–/–",
@@ -1162,6 +1167,9 @@
     504.5
    ],
    "y": 69.0,
+   "footnotes": [
+    "† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for"
+   ],
    "zone": {
     "x0": 91.4,
     "x1": 603.8,
@@ -1193,8 +1201,7 @@
      260.5,
      273.0,
      285.0,
-     297.5,
-     307.0
+     297.5
     ]
    }
   },
@@ -1899,7 +1906,6 @@
    "y": 90.0,
    "footnotes": [
     "†To organic targets only. This weapon deals no damage to inorganic targets.",
-    "†† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines",
     "††† Varies with ammunition"
    ],
    "zone": {

@@ -22,3 +22,7 @@ class: ["Heavy"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- ‡ The bearer of these weapons need not be able to see his target to use them, but he must be aware of it. He does not suffer from the (DW markofthexenos, p. 11)

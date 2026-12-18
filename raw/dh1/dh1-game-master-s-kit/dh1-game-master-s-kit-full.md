@@ -21,8 +21,6 @@ body_font_size: 10.0
 
 ®® ™
 
-1
-
 <!-- page 3 -->
 
 ## Credits D
@@ -97,8 +95,6 @@ Printed in China
 
 For details of the whole Dark Heresy range, an ever-growing selection of free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-2
-
 <!-- page 4 -->
 
 ### Adventure Background
@@ -121,8 +117,6 @@ For details of the whole Dark Heresy range, an ever-growing selection of free do
 
 ### City
 
-3
-
 <!-- page 5 -->
 
 ## Maggots in the Meat
@@ -139,8 +133,6 @@ aggots in the Meat is a scenario that pits the Acolytes against a terrible and i
 
 his adventure takes place entirely on the dark and dismal feudal world known as Acreage. An Imperial backwater, it lies in the sub-sector of Josian Reach, connected only by a few tenuous shipping routes. However, it is firmly under Imperial rule and provides its Imperial tithe in the form of raw materials and manpower. Sending ores to build the Emperor’s battleships and men to fill His armies. For most of the citizens of Acreage, the Emperor and the Imperium are merely another set of masters. The inhabitants would seldom think to raise their heads from their daily toil, whether it be in the gruel fields or the sky-mills, to contemplate what lies far beyond the bounds of their world. The same, however, cannot be said for the dominating classes of nobles (who often claim such titles on little more than strength of arms and poorly-forged documents). They are constantly in conflict, both clandestinely and overtly, to rule the vast toiling masses. Power equals status on Acreage. The amount of land and people a noble commands directly equates to his standing with the High King, and it is the High King who carries the favour of the Imperium, the greatest master of all. On Acreage, the High King’s realm, known as Ascandia, spans the majority of the northern landmass. Stretching for thousands of miles and encompassing hundreds of thousands of people, cultures and scores of lesser princes, kings and queens. It is a land of rugged mountains, dark icy forests and endless lonely plains, broken only by primitive villages and stinking greyish gruel fields or the precarious towering sky-mills.
 
-4
-
 For the last few years, however, the relative stability of this realm, and in fact most of Acreage, has been rent apart by a bloody civil war. The High King died without naming an heir, leaving his surviving children to bicker and fight amongst themselves for the title (see The War of the Rhozes), in which thousands have already perished. This has been a prosperous time for the nobles, as each has taken the advantage of the mayhem of war to expand their domains or settle old scores. It has also drawn more off-world interest to Acreage, in the form of mercenaries and traders, seeking to make a profit through selling skills, training and advanced weapons. One such noble taking advantage of these off-world visitors is Prince Orcan, lord of the City of Olrakan. Also known as the Floating City, Olrakan, sprawls along a section of the southern coast of Ascandia, where the foetid Chitin Swamps meet the dark waters of the Sea of Sorrows. The city is notable not only for its construction, standing atop countless rotting posts above the stinking waters of the swamp, but also for its proximity to one of Acreage’s few spaceports—Emperor’s Island, located several miles out to sea. Prince Orcan has cultivated his position throughout the war by controlling much of the traffic to and from Emperor’s Island; brokering deals with other nobles for access to precious off-world cargos and skilled soldiers. Inevitably this monopoly has created a great deal of jealously amongst his nearest neighbours, and more than once, Olrankan has been besieged by the cannon-barges and musketmen of a rival lord. However, the same off-world weapons and soldiers that have sparked such attacks have also ensured Orcan’s victory every time thus far. His rivals, however, have not yet been deterred and continue to try periodically to take the city by force.
 
 <!-- page 6 -->
@@ -154,8 +146,6 @@ While the prince’s attentions have been focused on the enemies outside his wal
 The civil war on Acreage all started about five years ago and, like so many wars before, it could have easily been avoided. At the time, Gordanus was the High King of Ascandia In the eyes of the Imperium therefore, he was also the Planetary Governor of Acreage. He had had a long and prosperous reign, under which the soul-crushing toil of his subjects had been perhaps marginally easier—or perhaps marginally harder—soulcrushing toil being much of a muchness to a peasant with a life expectancy of twenty-six. Finally, like all good kings, he died peacefully in his bed, or was possibly foully murdered— the inhabitants of Acreage are not big on autopsies or asking too many questions. This left his twin daughters Rhozena and Rhozeia in direct succession to the throne. Unfortunately, Gordanus failed to name either one as his successor before his death. So the girls turned to their ultimate lord and master, the Emperor of Mankind, to determine which of them was to take both the throne and title of Planetary Governor and rule over all of Acreage. Tragically, an Administratum clerical error omitted the last two letters of the successor’s name from the reply, stating only that Rhoze was now officially recognised as the ruler of Acreage. Initially the girls were cordial with each other
 
 and sent a series of requests for clarification. However, these seemed to fall on deaf ears and no further responses were forthcoming. In fact, the Administratum scrivener responsible for the initial mistaken missive was keeping the whole thing quiet, no doubt for fear of getting a stern talking to over the matter. With silence from the Imperium, it didn’t take long for Rhozena and Rhozeia to resort to violence to ensure that they, and they alone, would become the ruler of Ascandia. In a matter of weeks each had amassed the support of dozens of lesser nobles, each willing to swear to the validity of their chosen queen’s claim to the throne and prove it with the blood of their citizens. The resulting conflict has dragged on with neither of the Rhozes gaining much in the way of an advantage, due in equal parts to the primitive nature for their weapons (cannon, sword, and musket for the most part) and the treachery of their nobles (it is not uncommon for a lord’s allegiance to change several times a day, often in the midst of a battle). Ironically, the state of strife on Acreage has actually increased its level of Imperial tithe as both Rhozes frantically try and outdo the other in their service to the Imperium, no doubt hopeful that they will finally receive support to oust the other. This state of affairs has also led directly to the Administratum department responsible for the misunderstanding to own up to their involvement. Claiming it was all part of a carefully devised plan, they have gone so far as to suggest that this kind of tithe boosting technique could be used on other worlds. In any case, as the war poses no threat or disruption to the planet’s role within the Imperium, it has for the most part been ignored. Given all these factors, it seems unlikely that the situation on Acreage will resolve itself anytime soon, and the bloodshed and chaos will continue.
-
-5
 
 <!-- page 7 -->
 
@@ -172,8 +162,6 @@ Decide how this briefing is delivered to the Acolytes, perhaps as a coded messag
 nd so we come to the Player Character’s reason for coming to Acreage. The adventure opens with the Acolytes arriving at the wind- and seaswept spaceport of Emperor’s Island, just off the southern coast of Ascandia. They have been sent by their Inquisitor, tasked with finding out who, or what, is responsible for the attacks in Olrankan. They are armed only with rumours and speculation of death cults and unspeakable monsters. Their first task is to gather what information they can from the locals on the island and then gain passage to the nearby coastal city. This is easier said than done as Emperor’s Island teems with traders and mercenaries, all eager to get to the mainland and make some money from the hapless locals, and getting a place on a boat (or at least a good one) can be tricky. However, after some scamming, lying or applied violence, the Acolytes are no doubt able to take the stomachchurning voyage to the coast. When they approach the city they discover that it is under siege, something they may or may not have learnt on Emperor’s Island. To get in, they need to either run the blockade of cannon-barges or land down the coast and sneak in through the swamps. Both ways have their own set of perils. However, presumably the bold servants of the Inquisition are up to the task and once they set foot in Olrankan they can begin their search for answers in earnest, albeit to the constant thump of cannon fire. Once in the city, they start their search for answers. They face the stupidity of the locals, tales of horror and woe and even the chance of getting caught up in the fighting for the city. With a bit of legwork and asking the right questions, however, it is not too hard for them to find a few clues about the nature of the attacks and discover the site of a recent attack. This is a blood-spattered section of the wall where one of the Slaugth’s pets brought down some local soldiers. Careful examination here might clue the PCs into the fact that they face aliens. Tracks can also lead them back to the lair at the old sky-mill. Alternatively, while searching the Fabricator’s district, they might come across the corpse farmers—a couple of humans that have fallen in with the Slaugth. Information here can also lead to the old sky-mill.
 
 “Greetings Acolytes, You are to travel to the feudal world of Acreage to investigate a series of unnatural attacks on the citizens of the city of Olrankan. The backward locals are full of tales of monsters and daemons, but it is up to you to find the truth of this. Evidence would suggest this is the work of some manner of death cult. Now make haste to Acreage, your way there has been paved. You will make planetfall at the Imperial outpost known as Emperor’s Island, a short distance from the city of Olrankan. From here, tread lightly and make no show of your allegiance as I offer you no support in this task and it is unknown as to the extent of your foes’ power. I await news of your success.”
-
-6
 
 The final scene takes place in an old derelict sky-mill filled with rotting, half-consumed corpses. This is where the Slaugth have made their nest. The Acolytes must face the vile aliens and their pets and cleanse the city of their filth or become the latest additions to their growing larder.
 
@@ -216,8 +204,6 @@ This large central area comprises several large heat-blasted landing platforms f
 There is not a great deal to do in the landing zones unless you are either getting onto or off a transport, and the authorities discourage people hanging about. Also, apart from the surly and grubby tech crews that scurry about the place, there is also no one else to talk to. Some Acolytes might have the clever idea that they should try and secure an atmospheric craft to take them to the mainland. However, they are told in no uncertain terms that most of Acreage is a no-fly zone, especially through areas of active conflict. In any case, the only aircraft currently on the island are ancient and inoperative. Of course, if the Acolytes really want to pursue this path, see what kind of cunning plan they can come up with and decide if it has a chance of success. It should not be easy, so their plan will have to be spectacular….
 
 The Bilges are a random collection of gantries, cabins, corridors and decks that exist in the perpetual shadow of the landing platforms. Every inch of space here is given over either to some kind of personal abode or place of business. It is here that the bulk of the island’s several thousand strong population rub shoulders. Finding one’s way around can be tricky, as the lighting is certainly sub-par and there is no such thing as street signs. Acolytes trying to find anywhere in particular, or trying to get to another part of the island, must make a successful Challenging Navigation Test. Failure indicates an hour of aimless wandering has passed, after which time they may Test again. A successful Ordinary (+10) Inquiry Test allows the Acolytes to find a guide by the name of Tiplis who can be hired for 2 thrones an hour. As he leads them, Tiplis chatters endlessly about the restorative properties of salt water and how it can be used for everything from cleaning valuable equipment to making babies grow up strong and mutation free (just a few spoonfuls a day!). Acolytes can find most things for sale in the Bilges’ darkened nooks and crannies, as well as outlets for any number of vices. Feel free to make up your own locations and characters if you wish, but here are some of the most notable locations that the PCs might come across.
-
-7
 
 <!-- page 9 -->
 
@@ -277,8 +263,6 @@ swamp gas that gets in the blood and changes people. I heard from some folk in t
 
 When the players feel they have done enough here they can travel to the docks and try to secure passage to the mainland.
 
-10
-
 #### Scum oF the imperium
 
 Emperor’s Island is by no means a safe place. The current situation is one of barely contained violence as gangs of thugs and mercenaries rub shoulders awaiting transport to the mainland. In this atmosphere, fights are common and the Imperial Port Authority has neither the manpower nor the inclination to stop them, so long as they pose no threat to the island itself. This encounter can be run at anytime during the Acolytes’ time on the island, but mostly likely occurs when they are in the Bilges or at the docks. At the start of the encounter, read or paraphrase the following to the players:
@@ -331,8 +315,6 @@ Krass and his buddies do not fight to the death (at least intentionally). If it 
 
 have a good reason to be used to sailing. Failure means that they suffer a level of Fatigue as they are repeatedly sick (either onto the deck or over the side). If you are feeling particularly malicious, have one of the passengers pressed up against a random Acolyte lose his lunch—all down the unlucky PC. The poor sick passenger tries to apologise through vomit-flecked lips but if a fight does break out use the Scum stats on page 344 of Dark Heresy. The journey also provides a final chance for the Acolytes to pick up rumours if they have not yet done so. Refer to the Emperor’s Island Rumour Mill table. Finally the Acolytes come into sight of Olrankan and the mainland, currently lit by flashes of cannon fire and partially hidden beneath a pall of smoke.
 
-11
-
 <!-- page 13 -->
 
 ## : LRANKAN O HE T LOATING F ITY C T
@@ -350,8 +332,6 @@ he city of Olrankan is currently besieged by one of Prince Orcan’s many rivals
 #### running the BlockAde
 
 As an alternative, you might like to make getting into Olrankan a bit harder. Perhaps the ship they are travelling on has not paid the toll, or for some reason they run into some enemy captain who actually understands the meaning of the word siege. In this case there are two likely outcomes. The first is that the PCs need to fight their way in past a number of cannonbarges. No doubt, their advanced weaponry gives them an edge, but their vessel is also sure to be harmed. You can run this encounter fast and loose, with furious exchanges of fire as the ships pass each other, possibly culminating in a boarding action (use the stats for Baroness Falatrish’s Musketmen). The second is for them to convince the captain to skirt the edge of the blockage and drop them off in the swamp where they may then sneak into the city—a better option for less combat ready Acolytes. This is no less hazardous, however, as they need to skulk through the stinking bogs and avoid both enemy patrols and their encampments. Of course, as long as they are clever and quiet they should be fine, probably taking a swim with the leeches under the city to gain entrance. Use the stats for the musketmen if they run into any enemy troops.
-
-12
 
 Presumably the Acolytes keep their nerve and glide past the massive enemy ships bristling with cannons, close enough to see the toothless leers of grubby sailors. As they enter Olrankan harbour proper, you can read or paraphrase the following to the players:
 
@@ -376,8 +356,6 @@ Movement: 2/4/6/12 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore 
 This area is not so much a wharf or a dock but rather the seaward edge of the city. It is packed with vessels, many of which are propped up on posts and used as makeshift dwellings. Most of Olrankan’s trade also happens here, as vendors hawk their skills or wares to locals or travellers fresh from Emperor’s Island. Aside from travellers and off-worlders, PCs get a good look at the unwashed masses of Olrankan, dressed in dark cloaks and coats, loose stained shirts and tightfitting caps with gauze veils (designed to keep the swamp’s biting insects from eyes and ears). They can also check out the local enforcers, known as the Plumes, due to their extravagant plumed hats. The Plumes are very well equipped and wear long flak cloaks and carry very modern
 
 looking rifles (use the Enforcer stats on page 339 of Dark Heresy, though change their stub automatics to hunting rifles). If they like, the PCs can indulge in drinking or gambling here (the local brew is a grey marshmilk fermented from the entrails of the Furbog, a swamp predator). They can also buy equipment; though the siege means that everything is twice the normal price and Availability is two steps worse. In addition, finding anything that is not Primitive is practically impossible. Asking about the attacks at the wharfs gains suspicious glares from most of the locals. The Acolytes easily detect the heavy atmosphere of fear hanging over the people here. An Inquiry Test gleans some useful information: it seems that most of the attacks have taken place near the walls and they always happen at night.
-
-13
 
 <!-- page 15 -->
 
@@ -404,8 +382,6 @@ This is by far the largest part of the city, comprising of the bulk of its popul
 ## THE WALL
 
 The wall refers to any section of the city within a block or two of its edge. Most people have moved out of these areas due to the fighting. There is little for the Acolytes to find here, though they may get to experience the war first hand. If so, have them roll on the Battle for Olrankan table to see what happens. For every hour or two they spend here, roll again. Optionally, you can use this table to generate an encounter anywhere in the city to add some action to the PCs investigation. Generally, the PCs are kept away from the walls by harried-looking Plumes. If they ask about the attacks, they learn the same information as in the other areas. In addition,
-
-14
 
 if they can prove to the Plumes that they have some kind of reason to be investigating (or they make a successful Charm, Deceive or Intimidate Test) they are directed to the site of a recent attack, see Blood on the Wall.
 
@@ -447,8 +423,6 @@ WS BS S T Ag Int Per WP Fel 20 32 22 27 30 44 37 35 47
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Barter (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel), Speak Language (Low Gothic) (Int).
 
-15
-
 <!-- page 17 -->
 
 ## The Old Sky-Mill THE OLD SKY-MILL
@@ -458,8 +432,6 @@ Eventually, all signs point the Acolytes firmly in the direction of the old Orca
 Surrounded by dilapidated and decaying hovels, most of which look abandoned, the mill towers nearly two hundred metres in the air, casting a long shadow across this part of the city. It is an impressive engineering feat for such a backward world, or at least it would be if it didn’t look like it was going to fall down at any moment. High above your heads, slowly rotating sails crown the top of the structure, audible even at this distance with their wet creaking.
 
 Looking around for a way in, the PCs spy numerous crumbling holes in the base of the structure, as well as several large doors and windows which were no doubt once used for loading and unloading goods. As they approach any of the entrances, they smell the unmistakable odour of decaying flesh—decaying flesh in abundance it would seem. If the Slaugth know that the Acolytes are coming, they retreat to the sail deck to lay an ambush. Thus, this area contains only bodies. Otherwise, the PCs hear a loud, wet chewing noise, as if meat were being fed into a grinder. This is a single Slaugth Infiltrator (see Appendix) that’s enjoying its grisly feast. Since it has buried itself in the mound of bodies, it is not immediately visible. The two other Slaugth are on the sail desk. Stepping through an entrance, the Acolytes find a truly grisly sight as their eyes adjust to the gloom. A single room roughly sixty metres in diameter—the base of the sky-mill—is filled knee-deep with rotting bodies, many of which have been dismembered and partially consumed.
-
-16
 
 Amidst the carnage of slippery and rotting flesh, slimy wooden gears grind and squelch, attached to sails high above. This sight immediately requires Acolytes to make a Fear Test. As the Acolytes wade into the room, the Slaugth, if present, hides until a character draws near, at which point it tears itself free from the bloated remains like a mound of living maggots. This is enough to trigger another Fear Test (–20). The Slaugth strikes. If overwhelmed, it retreats up the stairs to the sail deck. It also calls two of its pets to cover its retreat. They arrive 1d5 Rounds after the fight begins. You can use the same xenos you created earlier or generate two new ones as you like.
 
@@ -515,8 +487,6 @@ slowly turning shafts and vast cogs connected to broad wind sails attached to th
 
 1 square = 1 metre
 
-17
-
 <!-- page 19 -->
 
 If there are any Slaugth alive after a few vicious rounds of fighting, they flee out of one of the room’s windows and climb down the side of the sky-mill or lower themselves down with the winch, possibly leading to a dramatic combat on the outside of the building, with Acolytes ducking sails whilst trying to keep their footing. In any case, none of the Slaugth let themselves be taken alive, jumping to their deaths if need be. Once all the Slaugth are all killed, the remaining xenos flee into the city, no doubt to cause more havoc later. The Acolytes can give chase, which may develop as you see fit.
@@ -526,8 +496,6 @@ If there are any Slaugth alive after a few vicious rounds of fighting, they flee
 ## A GOOD OLD MESS
 
 It is quite possible that one or more of the Slaugth or some of their pets may manage to escape the old sky-mill and set off into the city. It is up to you how much trouble this causes but even a couple of stray aliens rampaging through the city could cause unbelievable havoc. Combined with the ongoing siege it may even, in a worstcase scenario, lead to the fall and sacking of the city as the garrison panics. At the very least, the Acolytes might find themselves hunting down several aliens in the sky-mill, even after they have dispatched the Slaugth. If you want, however, you can wrap-up the adventure here, and handle the hunting down of the rogue aliens as part of the conclusion, whether the PCs have anything to do with it or not.
-
-18
 
 ## Conclusion
 
@@ -561,8 +529,6 @@ P
 
 erhaps one of the vilest xenos races known to exist, the Slaugth are terrible and monstrous beings steeped in evil with whom only the most depraved or utterly desperate have dealings. Considered largely mythical by most that have heard of them, they are named in a few scattered tales as the Maggot Men, Dream Eaters or Carrion Masters, but aside from a few wary Rogue Traders and superstitious starfarers, few take the nightmarish legends seriously. The Inquisition, however, knows better. The Ordo Xenos has numerous documented cases of encounters with these mysterious horrors down the millennia, and many atrocities can be laid at their door. In appearance, the Slaugth are truly horrific to look upon. They take the form of quasi-humanoid shapes composed of seemingly hundreds of writhing, half-melded maggotlike worms covered in viscous, necrotic mucus. Capable of stretching and reforming their body-mass at will, they move with an obscene, boneless fluidity and are capable of regenerating injury with starting speed. Their minds, as alien as any encountered by mankind, are coldly savage, psychic voids filled with a monstrous hunger for the dead. The Maggot Men are carrion eaters, and in particular prefer to devour the rotting corpses of formerly intelligent life—by
 
-20
-
 some unknown and blasphemous skill they are said to be able to consume some residue of the stored memories and even emotional experiences of their victims along with their putrefying flesh, an act of defilement to which they seem to suffer a terrible addiction. The manifest horrors of this species’ bodies and desires are only compounded by an implacable and utterly alien intelligence, and an ability to exploit human corruption and terror to meet their own needs. Mercifully few in number, it seems that they are not given to open warfare and show no interest in acquiring territory. Instead they favour stealth and secrecy to attain their goals, while their seeming physical near-immortality and powerful technology makes them dreadfully powerful opponents when encountered. From the depths of the void their tenebrous ships slip unseen into Imperial space to work their evil, infiltrating isolated outposts and stations to glut their hunger before disappearing, or trading artefacts of their baleful arts to human renegades in exchange for slave stock to fill their grisly larders. Some evidence even exists that they have slowly destabilised several frontier colonies in order to kill and devour, unseen in the shadow of anarchy and civil war. After almost a century of research that took him from the edge of the Halo Stars to the depths of the pre-Imperial archives on Holy Terra itself, the Slaugth Maggot Men were codified and declared Xenos Horrificus Maxima by Lord Inquisitor Quater’maz Knael in M.37. His standing orders were that the Slaugth and any that had contact with them were to be exterminated without mercy wherever encountered, with any information pertaining to this xenos race be brutally suppressed. Despite these measures, the last several centuries have suffered a slow but steady increase in contacts with these foul beings across the Calixis Sector, a development causing alarm at the highest levels of the Inquisition.
 
 <!-- page 22 -->
@@ -579,8 +545,6 @@ should the victim survive. Additionally, anyone inflicting Critical Damage on a 
 
 “We are at war with forces too terrible to comprehend. We cannot afford mercy for any of its victims too weak to take the correct course. Mercy destroys us; it weakens us and saps our resolve. Put aside all such thoughts. They are not worthy of Inquisitors in the service of Our Emperor. Praise his name for in our resolve we only reflect his purpose of will.”
 
-21
-
 <!-- page 23 -->
 
 ## Creating Your
@@ -594,8 +558,6 @@ should the victim survive. Additionally, anyone inflicting Critical Damage on a 
 U
 
 se the following guidelines to create aliens for use in games. Obviously, there is no limit in the variety or type of such creatures, and the options you can find on the following tables are by no means exhaustive. Instead, they are intended to provide you with a springboard for the creation of your own xenos creatures for use in your games, and both the universe of Dark Heresy and the wider world of fiction can offer you many examples and ideas. You will notice from even a casual inspection of this generator that what you are likely to come up with will be hostile, monstrous or just plain strange at best. This is quite intentional. In Dark Heresy, the universe does not love you, and alien creatures wish to kill, eat, lay their eggs in, subvert or enslave you—remember Acolytes: suffer not the alien to live!
-
-22
 
 ## Xenos Generator
 
@@ -664,8 +626,6 @@ Willpower (WP) 20+2d10 10+2d10
 Fellowship (Fel) 15+2d10 —
 
 Wounds (W) 5+1d10 7+1d10
-
-23
 
 <!-- page 25 -->
 
@@ -747,8 +707,6 @@ Unnatural Toughness.
 
 This is the default form for most xenos races. There are no additional benefits or drawbacks for this form.
 
-24
-
 #### Animalistic
 
 This broad category includes most sorts of animals, beasts and other fauna. Talents: Animalistic xenos have a 25% chance of gaining the Sprint talent. Traits: The xenos gains the Quadruped trait and has a 50% chance of gaining the Sturdy trait.
@@ -793,7 +751,7 @@ Roll Xeno Race Indigen
 
 <!-- page 26 -->
 
-25
+
 
 <!-- page 27 -->
 
@@ -828,8 +786,6 @@ Darklings are xenos that are native to lightless worlds or dwell in lightless en
 #### Exotic
 
 These creatures are strange and bizarre beyond understanding, with unknowable motivations and blasphemous “otherness”. Increase any two Characteristics by +10. They gain the Fear 1 talent, and take a –20 penalty to Fellowship Tests made to deal with humans. Finally, when rolling for Distinctive Features, roll twice and pick the highest result.
-
-26
 
 #### Feral
 
@@ -878,8 +834,6 @@ When living worlds are exposed to the raw power of the warp, either through bein
 #### A note on threAt rAtingS
 
 Inevitably, this is going to be a judgement call on your part, although most creatures and races created from this generator will come out as Xenos Minoris. Particularly small and inoffensive beasts will be Xenos Minima, while creatures with one or more “unnatural” characteristics, numerous distinctive features or high technology xenos races will be likely be Xenos Majoris.
-
-27
 
 <!-- page 29 -->
 
@@ -955,8 +909,6 @@ Parried.
 
 99-00 Innate Psyker Gain a Psy Rating of 1 and one Minor Psychic Power.
 
-28
-
 corrosive blood dealing 1d10+TB E Damage ignoring Armour Points. This can be Dodged, but not
 
 <!-- page 30 -->
@@ -980,8 +932,6 @@ In an ongoing campaign, the Acolytes, chasing up some leads, decide to investiga
 Movement: 1/2/3/6 Wounds: 7 Skills: Awareness (Per), Concealment (Ag), Silent Move (Ag), Tracking (Int) +10. Talents: Resistance (Poison).
 
 Traits: Bestial, Burrowing, Crawler, Dark-Sight, Fear 1, Heightened Sense (Smell), Natural Armour 3, Natural Weapon (Bite), Toxic, Weedy. Armour: None (Head 3, Body 3, Legs 3). Weapons: Bite (1d10+2 R; Primitive, plus Test Toughness or 1d10 Damage). Threat Rating: Xenos Minima.
-
-29
 
 <!-- page 31 -->
 
@@ -1010,8 +960,6 @@ Poisons are grouped into four types of effect; however, numerous “more unique�
 Lethal: these poisons cause harm by directly attacking the body’s functions; damaging the nervous system, causing cardiac arrest, etc. The victim suffers 1d10 temporary Toughness Damage plus a further 1d10 per degree of failure. If reduced to “0” Toughness, they will die unless they receive immediate medical help (or burn a Fate Point to avoid such a demise). Additionally, if more that half of the victim’s Toughness is lost they will also become comatose for 1d5 hours.
 
 Paralytic: these poisons paralyse the musculature, rendering the victim immobile or helpless without rendering them unconscious. The victim suffers 1d10 temporary Strength Damage plus a further 1d10 per degree of failure. If reduced to “0” Strength, they are completely paralysed and unable to act. This paralysis and Strength Damage wears off in 2D5 minus the victim’s Toughness Bonus in hours.
-
-30
 
 Sedative: these poisons incapacitate and render the victim unconscious. Those failing the Toughness Test are Stunned for 1d10 minutes, however, if the Test is failed by 3 or more degrees the victim falls unconscious for 1d5 hours.
 
@@ -1086,8 +1034,6 @@ Table 2-6: Calixian Poisons
 † Cost indicates one dose.
 
 † Cost indicates one dose.
-
-31
 
 <!-- page 33 -->
 

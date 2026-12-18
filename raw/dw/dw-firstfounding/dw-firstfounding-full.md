@@ -49,8 +49,6 @@ Production Manager Eric Knight
 
 Licensing and Development Coordinator Deb Beck
 
-2
-
 ## Credits
 
 Executive Game Designer Corey Konieczka
@@ -85,8 +83,6 @@ What’s in this book? .........................................................
 
 Alpha Legion ........................................................................ 78 Emperor’s Children .............................................................. 79 Night Lords .......................................................................... 80 World Eaters ......................................................................... 82 The Headsman of Cellebos .............................................. 83 Death Guard ......................................................................... 84 Blight-master Ussax of the Death Guard ....................... 85 Thousand Sons ..................................................................... 86 Atum Sum of the Thousand Sons .................................... 88 Word Bearers ........................................................................ 89 Black Legion ......................................................................... 90 Iron Warriors ........................................................................ 92 Warsmith Koros of the Iron Warriors ............................. 94 Chapter IV: Chapter Wargear 96 Chapter Wargear .................................................................. 97 Ranged Weapons ............................................................... 97 Melee Weapons .................................................................. 98 Armour ..............................................................................100 Wargear .............................................................................101 Chapter Trappings ...........................................................104 Followers .............................................................................105 Example Frontline Followers ..........................................107 Acquiring Followers ........................................................108 Creating New Followers .................................................108 Chapter V: The Chapter is All 114 The Hall of Glory ..............................................................115 Chapters Within the Deathwatch .....................................116 Shadow of the Past..........................................................116 Sons of the Primarch .......................................................117 A Term of Service ............................................................118 Chapter Campaigns and Complications .........................119 Rivalries ...........................................................................119 Missions ............................................................................120 Chapter VI: Traitor’s Dawn 122 Adventure Overview ..........................................................122 Rheelas: World in Chains .................................................123 The Imperium’s Vanguard .................................................126 The Chapters in Traitor’s Dawn .......................................127 The Tension Tracker ..........................................................129 Part One: Tip of the Trident.............................................131 Arming and Oath-Taking ...............................................131 Arrival................................................................................131 Council of War .................................................................131 Cutting off the Head (Iron Hands)................................133 First Strike (White Scars) ................................................134 Alien Masters (Salamanders) ...........................................135 Outcomes ..........................................................................135 Part Two: A Different Kind of War .................................136 Traitors in Our Midst ......................................................136 Rally Point ........................................................................137 Additional Encounters.....................................................138 Meanwhile ........................................................................139 Part Three: The Last Betrayal ...........................................140 Détente ..............................................................................140 Lasting Tensions ..............................................................142
 
-3
-
 <!-- page 5 -->
 
 ## Introduction T
@@ -100,8 +96,6 @@ First FounDing goes into detail on the nine Chapters directly formed from the lo
 #### Chapter I: honour the Chapter
 
 This chapter explores the final four Chapters from the First Founding not discussed in previous Deathwatch Rulebooks. Here you will find the cold and calculating Iron Hands, the guileful Raven Guard, the dutiful Salamanders, and the savage White Scars. This section provides new rules for players to create a Battle-Brother from one of these celebrated Chapters.
-
-4
 
 #### Chapter II: Chapters
 
@@ -139,8 +133,6 @@ This book includes an engaging adventure on the world of Rheelas. The Kill-team 
 
 he nine loyalist Space Marine Legions are soldiers of legend, heroes who waged epic wars that decided the fate of the entire galaxy. Every Space Marine who bears the name of one of these Legions carries the legend with him as he serves alongside his Battle-Brothers in the Deathwatch. He is an example not only to his fellow First Founding chapters, but to the Chapters that have inherited their gene-seed. This makes the swearing of the Apocryphon Oath an monumental responsibility, for the Battle-Brother doesn’t just represent his Chapter, but its entire legacy forged over millennia. In this part of First Founding, the remaining four Space Marine Chapters from the legendary First Founding not covered in previous deathwatch Rulebooks are examined in detail. The Iron Hands, Raven Guard, Salamanders, and White Scars all have their pasts, motivations, and tactics explored, along with a complete set of rules for creating a Battle-Brother from one of these illustrious Chapters.
 
-6
-
 <!-- page 8 -->
 
 ## Iron Hands
@@ -161,13 +153,9 @@ The people of Medusa are truly the product of their home world. Harsh and unforg
 
 Central to the unique identity of the Iron Hands is their belief that the flesh is inherently weak; subject to decay and temptation, it is a frailty to be purged to the fullest extent. This belief is likely to be rooted in the Chapter’s experience of the Horus Heresy, but the character of the peoples of Medusa is undoubtedly a contributing factor. Following the loss of their Primarch in the Istvaan V massacre the surviving members of the Legion returned to their home world and fanned the embers of a hatred that would endure for ten thousand years. Isolating themselves from many of their fellow Space Marines, the Iron Hands became bitter recluses, cleaving to their anger as the only constant in a universe of weakness and insanity. It soon came to pass that none were immune from their ire. The traitors had renounced their oaths and turned against their brothers, but the loyalists had allowed it to happen, and the Emperor had fallen. The Iron Hands harboured a special resentment for the other loyal Legions present at Istvaan V. They believe that had the Legions been sufficiently strong and fought on instead of retreating, their Primarch would not have been lost, the traitors would have been defeated, and the Heresy would have been crushed.
 
-7
-
 <!-- page 9 -->
 
 The Iron Hands’ abhorrence of weakness is not limited to the moral however, for they hold that the body itself, even that of a genetically enhanced Space Marine of the Adeptus Astartes, is frail and impermanent and subject to sickness and aging. The Iron Hands are driven to replace the weak biological matter all men are born into with cold, unyielding iron, a practise that begins when a neophyte is initiated into the Chapter as a full Battle-Brother. The initiate’s left hand is removed and replaced with a bionic version in a ritual inspired by a tale of the Primarch when his own hands were encased in living metal following a battle with a great metal serpent. Some initiates sever their own hand during the ritual, while others plunge it into the searing hot lava flowing from the mountains of Medusa, bearing the pain and transforming it to hate. Throughout an Iron Hand’s lifetime, he grows ever more bitter towards his foes and ever more resentful of his own flesh. He appears to come to hate himself, or his biological form at least, like a man forcibly garbed in filth-encrusted rags. More of his organs and limbs are replaced with bionic augmetics, each inherently superior to the original. To some outsiders, this is a supreme blasphemy, for many of the organs eventually discarded are those that make a Space Marine
-
-8
 
 what he is, and which are the direct inheritance of the Emperor and the Primarch. Nevertheless, a Battle-Brother of the Iron Hands that has reached several centuries of service is likely to appear almost entirely mechanical, every visible scrap of flesh replaced with gleaming, oiled and burnished steel. A few centuries more and the warrior’s biological body might consist of little more than his brain and his major organs. It is said that some Iron Hands, those that survive the rigours of war and their own hate-fuelled self-mutilation, are no more than a brain encased in a ceramite shell. Because of this drive, many of the Chapter’s leaders are entombed within the form of a Dreadnought. These form the Chapter Council, for the Iron Hands have no individual Chapter Master. Each company is an all-but independent body called a Clan Company, which maintains its own mobile Fortress-Monastery that trawls the endless wastes of Medusa guarding against weakness in the people and recruiting the strongest into its ranks. Some claim that the Chapter’s hatred of the flesh represents the manifestation of a corruption in its gene seed, and certainly the Iron Hands Legion sired only two known Successor Chapters. Whatever the cause, the Iron Hands’ resolution and grim determination are beyond doubt, as many of the Imperium’s enemies have discovered.
 
@@ -184,8 +172,6 @@ Iron and Hate is a Demeanour (see page 32 of the deathwatch Rulebook) unique to 
 Given the atypical nature of the Iron Hands’ Chapter dogma, it is not unsurprising that they espouse a highly divergent form of beliefs. Instead of the conventional Chaplains fielded by most Chapters, the Iron Hands maintain a special cadre known as the Iron Fathers. These individuals combine the qualities of Chaplain and Techmarine, for to the Iron Hands, the duties of both are intricately intertwined. The Iron Fathers oversee the Chapter’s spiritual health, but they also guide the Battle-Brothers in their journey from a being of biological weakness to warrior of rage and iron. It is the Iron Fathers who administer and oversee the neophyte’s ascension to initiate, and who, along with the Chapter’s Apothecaries, conduct the many and escalating surgeries a Battle- Brother undergoes throughout his service. The Iron Fathers are inspirational figures to their charges, shining exemplars of all that the Chapter holds dear. They preach unyielding hatred of the foes of the Emperor, and promise that one day their lost Primarch will return, to bring light to the benighted Imperium as he did to gloomy Medusa over 10,000 years ago. The Iron Fathers are schooled in the mysteries of the Machine Cult to a far greater degree than the Techmarines of most other Chapters. Like all Techmarines, they undergo a portion of their instruction under the supervision of the Techpriests of the Cult Mechanicus. Yet, while most Techmarines maintain a mutually reserved distance from the Cult of Mars, the Iron Fathers appear to have far closer links, and are schooled in the most obscure of disciplines. Bionics are common place in the Imperium, yet the Iron Fathers are
 
 able to reconstruct the bodies of their charges right down to the cellular level, replacing the tiniest of biological functions with far superior mechanical components. It is only by way of the arts of the Iron Fathers and the skills they are taught by the Adeptus Mechanicus that an Iron Hands Space Marine may be transformed from a genetically enhanced warrior to something not far from a pure machine, without losing the essence of what it is to be Adeptus Astartes. A fully mechanised Iron Hands Battle-Brother is far more than an automaton controlled by a scrap of grey matter—he is an unstoppable machine of war fuelled by faith and hatred, and utterly convinced in the purity of the dogma that the flesh is weak, and that iron is strong. The greatest of all Iron Fathers was Paullian Blantar of the Kaargul Clan Company. This inspirational figure embodied every one of the Chapter’s teachings, from the utter certainty that Ferrus Manus would day return, to the hatred of all that is of the flesh. Blantar flayed his own body of the flesh he was born into, until eventually, only his mind remained. This was implanted into the towering frame of a mighty Dreadnought, and some say that in so doing his very soul was ex-loaded into the machine’s systems so that not a scrap of biological matter remained. Blantar serves as a permanent member of the Chapter Council, having transcended the limits of his flesh and effectively attained immortality. Should Ferrus Manus ever return, as Chapter dogma asserts he will, it is certain that Paullian Blantar and any others who replicate his feat will be there to greet their Primarch, and to fight at his side in the final battle.
-
-9
 
 <!-- page 11 -->
 
@@ -217,8 +203,6 @@ Clash of Vengeance: You have fought face-to-face with Chaos Space Marines of the
 
 In battle, the Battle-Brothers of the Iron Hands are at once ferocious and terrifyingly controlled. They advance relentlessly and fight fuelled by 10,000 years of anger, hatred, and bitterness. Yet, they never lose control or become slaves to their emotions. Every blow they strike is made stronger by the anger behind it. Though the same could be said of many Chapters, the Iron Hands are utterly without mercy, slaying the enemies of the Imperium with a cold, mechanical resolve entirely divorced of any sort of doubt or weakness. All Iron Hands brethren are bionically enhanced in some way, for even the most recently initiated Battle-Brother has had his left hand replaced with the iron gauntlet that marks his acceptance into the ranks of the Chapter. Within a few years of their initiation, most Battle-Brothers sport a burgeoning array of augmentations, many of which stay hidden under their power armour. In many instances these enhancements bolster the Battle-Brother’s combat effectiveness in some manner, influencing the tactics he utilises on the battlefield. At the very least, replacing organic flesh with steel increases the body’s resistance to physical trauma. Individual Iron Hands brethren utilise a wide range of bionics that afford them capabilities beyond even the superhuman Space Marines, including highly esoteric augur receivers bonded directly to the nervous system, inbuilt weaponry, and even, in some cases, additional limbs granting the Battle-Brother the ability to carry especially cumbersome weaponry. In the main, the exact nature of the enhancements a Iron Hands Battle-Brother undergoes is unique to himself, a lifelong program coordinated according to the arcane counsel of the Iron Fathers. Even within the ranks of a single squad of Battle-Brothers initiated at around the same time, there is little cohesiveness. On very few recorded occasions, Battle- Brothers with a complementary range of enhancements have been grouped together into a single squad, or else squadmates have undertaken to coordinate their surgeries. Such squads rarely adhere to any particular pattern or standard doctrine and their composition may never be repeated again.
 
-10
-
 For example, when an Iron Hands strike force assaulted a fortress in the Cellebos Warzone garrisoned by the Stigmartus Covenant, a single Devastator Squad whose bodies had been heavily enhanced, led the assault into the teeth of the traitors’ guns. Each Battle-Brother’s frame had been augmented with heavy pneumatic bracing that allowed him to carry two heavy weapons, in this case multi-meltas, as well as reinforced frontal blast shielding to protect them from enemy fire. The squad created a breach in the previously impregnable curtain walls, and held it while conventional forces were moved up to exploit the hole, capturing the entire fortress within ten hours. It was not simply the bionic enhancements of the squad’s members that made such a feat possible, for without the cold anger to fuel them onwards under such a terrifying weight of fire, no force would have been able to achieve such a victory.
 
 Table 1–2: Iron Hands Names
@@ -236,8 +220,6 @@ The Chapter background provides a good basis for defining your character’s pas
 It is said that the bitter rage of the Iron Hands was born in the fires of betrayal upon Istvaan V. The most horrific loss in that battle was the loss of Ferrus Manus, the Iron Hands Primarch. He disappeared during the massacre, and his body was never found or recovered. Rather than fall into despair, the Iron Hands took refuge in their hate, and they have used that hatred to eliminate any perceived weakness so that they may remain strong. By removing the dangerous failings of the flesh, the Iron Hands believe that they are eradicating any threats to the eventual dominance of Humanity over the galaxy. Level 1 (A Disdain for Flesh): The Battle-Brother perceives his own flesh as a hindrance. Scarring or punishing the biological portions of his body is the only way to sooth his anger. The Battle-Brother suffers a –20 penalty to all Interaction Skill Tests (this penalty does not apply when dealing with the Adeptus Mechanicus or other Iron Hands). This penalty is reduced to –10 if the Battle- Brother has three or more cybernetic implants, and the penalty is removed completely if the Battle-Brother has five or more cybernetic implants (The Flesh Is Weak Talent counts its level towards these requirements). Level 2 (Cold Fury): The ruthlessness of the Iron Hands manifests more strongly in the Battle-Brother, making him prone to aggression.
 
 The Battle-Brother must take a Challenging (+0) Willpower Test when confronted by an enemy or by something he considers “weak;” failure means that the Battle-Brother’s fury is released in some way, most likely causing a feud, confrontation, or (if he fails by three degrees or more) escalating into open violence. Level 3 (Zero Tolerance): All Iron Hands abhor weakness, but the Battle-Brother has taken this attitude to an extreme. The Battle-Brother will seek to remove any perceived source of weakness, to the point of refusing to fight alongside allied forces such as the Imperial Guard— in extreme cases, even entering into open conflict with an allied force. In addition, if any member of the Kill-team fails a Challenging (+0) or easier Skill or Characteristic Test, the Iron Hands Battle-Brother may not benefit from any Squad Mode abilities from the rest of the Kill-team until the end of the mission. If the Iron Hands Battle-Brother is the Leader, the Kill-team reduces its Cohesion by 1d5.
-
-11
 
 <!-- page 13 -->
 
@@ -269,8 +251,6 @@ Advance Cost Type Prerequisites Forbidden Lore (Adeptus Mechanicus) 300 Skill Fo
 
 † Iron Hands characters may substitute Intelligence for Fellowship to qualify for the pre-requisites of Peer and Good Reputation with the Adeptus Mechanicus.
 
-12
-
 <!-- page 14 -->
 
 ## Iron hanDs PsyChIC Powers
@@ -301,8 +281,6 @@ Iron Hands do not normally begin the game with a Chapter Trapping. Instead, Iron
 
 The Bionic Hand follows the rules for cybernetics on pages 176–178 of the deathwatch Rulebook. The hand is a frequent choice among Techmarines and other Space Marines who voluntarily give a part of themselves over to the Omnissiah. A Common craftsmanship bionic hand functions identically to the replaced appendage. Those of Exceptional craftsmanship provide the same +10 bonus to fine manipulation tests as a bionic arm, but not the Strength bonus.
 
-13
-
 <!-- page 15 -->
 
 ## Raven Guard
@@ -312,8 +290,6 @@ The Bionic Hand follows the rules for cybernetics on pages 176–178 of the deat
 –Shadow Captain Kayvaan Shrike T
 
 he Raven Guard are the scions of the old nineteenth Legion, whose Primarch Corax was said to have skin as white as ivory and eyes as black as night. The Legion suffered such devastating losses early in the Horus Heresy that its ability to influence the outcome of the calamitous galactic civil war was gravely limited. The cost of the Warmaster’s treachery would remain with the Raven Guard for millennia to come, shaping their doctrines, beliefs and their very destiny. The Raven Guard and their Successors are masters of infiltration and subterfuge, able to defeat an enemy of the Imperium with a precisely aimed and overwhelming assault in the manner of their Primarch, whose loss they mourn to this very day. The Raven Guard were one of the three Legions assigned to the first wave of the drop assault against the traitors at Istvaan V, the defining battle of the opening phase of the Horus Heresy. Falling prey to the Warmaster’s perfidy, the Legion was devastated, and along with the Salamanders and the Iron Hands forced to fall back to the loyalists’ drop zone where it could consolidate with the second wave of the assault and renew the attack on the Traitors. As history records, the Legions of the second wave were already in the sway of Horus, and the Raven Guard and their brothers were massacred. In a single battle, the Legion was reduced from their tens of thousands to a tiny fraction of their original numbers. The survivors were forced to return to the Legion’s home world of Deliverance in order to rebuild their desperately reduced numbers. Upon his return to his home world, Corax is said to have brooded for countless days and nights, ordering that the most ancient texts concerning the processes the Emperor used to create the Space Marines be laid before him. Studying tomes not consulted in centuries, Corax found a way of saving his
-
-14
 
 Legion from extinction, though he would hate himself for all time for the choice he was forced to make. By accelerating gene-seed replication and implantation in a manner not attempted since the wars in which the Emperor conquered Terra, the Legion’s numbers could be restored. But the ancient texts had been placed under seals so dire that only a Primarch or the Emperor himself could have bypassed them, and with good reason. They warned of the consequences of accelerating the implantation process, consequences that Corax and his Legion were soon to witness first hand. No records remain of the results of Corax’s experimentation, but there are legends that have been passed down through the generations. They speak of slavering monsters, some so hideously twisted they could not even hold a boltgun. All were insane, their minds as blasted as their bodies by the rapid changes wrought upon them by the forbidden processes. The Raven Guard never speak of these times, but secondary sources describe these mutated warriors as rabid, drooling creatures with distended limbs and impossibly overgrown musculature and skeletal structure, herded into battle by grim-faced, dark-eyed custodians. In the wake of the Horus Heresy, the nineteenth Legion had only the numbers to form a handful of Chapters according to the dictates of the Codex Astartes. Depending on the source, the Legion is said to have sired the Raptors, the Revilers and the Black Guard in addition to the Raven Guard Chapter itself. It is said that by this time, Corax was all but consumed by the deeds he had allowed to be done to ensure his Legion’s survival, and brooded upon the matter for an entire year, locked away in the highest chamber of his Fortress-Monastery. None heard from the Primarch during that time, before he emerged gaunt and pale, and departed for the Eye of Terror never to be seen again.
 
@@ -335,8 +311,6 @@ Many Space Marine Chapters have existed for millennia, with those of the First F
 
 The Raven Guard are masters of stealth, infiltration and sabotage, a trait with its roots in the earliest days of the Primarch’s life. The moon on which Corax grew up was little more than a slave-labour camp, the population forced to mine the moon’s resources to provide raw material for the Tech- Guilds of the world of Kiawahr around which it orbited. When the young Primarch came to the moon, the other prisoners secreted him away, teaching him all they knew of survival and secrecy, and upon attaining his maturity and coming fully into his powers, Corax led a rebellion against the Tech-Guild overseers and took control of the moon. In the battles of the uprising, no mercy was possible, and the overseers granted no quarter. Corax and his fellow prisoners were utterly ruthless, executing those who had inflicted countless generations of misery on their population. Having taken his place in the ranks of the Primarchs and been granted command of his own Legion, Corax passed on the skills he had mastered in the dark mines of his home world. As the Great Crusade reached its peak, the Raven Guard attained the pinnacle of their art, and numerous worlds were brought to compliance by the subtle machinations of Corax’s Legion. Small forces were inserted deep behind enemy lines, operating alone for extended periods until ready to strike. When the order was given, these strike teams of Raven Guard would launch themselves from the shadows to descend upon an utterly unprepared foe. Stunned by the
 
-15
-
 <!-- page 17 -->
 
 #### raven Guard cHaracters
@@ -346,8 +320,6 @@ Raven Guard characters are skilled at the arts of stealth and surprise tactics. 
 Son of Night is a Demeanour (see page 32 of the deathwatch rulebook) unique to Space Marines from the Raven Guard Chapter. The Battle-Brothers of the Raven Guard are known as dark and brooding, often surly and recalcitrant. The Raven Guard are not given to unnecessary conversation, preferring instead to watch and to listen, waiting for events to unfold to their advantage before acting. Some have described their habit of withholding all comment despite repeated questioning to be quite infuriating. The Raven Guard are extremely patient, biding their time and never acting rashly. They appear to be motivated by some inner darkness and to shun the light, metaphorically and often literally. While they do fight alongside other Space Marine Chapters they have often been accused of failing to share the full extent of their plans with their allies, leading to disagreement and overt conflict on numerous occasions. When fighting in the same theatre of operations as conventional forces such as Imperial Guard and local militia units, the Raven Guard have been known to use their allies as bait in elaborate traps, launching ambushes against common foes, but not always before the unknowing bait has been taken. On numerous such occasions, a furious Imperial Guard Colonel or defence force marshal has lodged the strongest of objections with the Chapter, to be met by nothing but a cold, black-eyed gaze, if even that.
 
 sudden, overwhelming attack, few worlds could resist. When the main bulk of an expeditionary fleet arrived to demand compliance, it invariably found a world all too ready to offer fealty to the Emperor. In the millennia that followed the Horus Heresy, the Raven Guard honed their skills still further, and perfected additional aspects of their particular style of warfare. With their numbers low due to the state of their gene-stock, the Raven Guard now avoid frontal assaults, though they are not averse to sacrifice when called for. Instead, Raven Guard strike forces specialise in deploying to a war zone unseen by friend and foe alike, and in launching ambushes and assassinations on key enemy facilities and personnel. On many occasions, the Raven Guard have coordinated their attacks so that when other Imperial forces arrive the enemy is faced with two opponents, at which point the Raven Guard strike the killing blow. It is not uncommon for the Raven Guard to deliberately keep the main force ignorant of their presence, even when the main force are also Adeptus Astartes, causing friction with allies resentful of the Raven Guards’ secrecy. Quite apart from the methods taught to the Legion by the Primarch and passed down through the ages, the Raven Guard also fight in a manner unique to their particular character. They strike without mercy, appearing cold and uncaring to their allies and inhumanly terrifying to their foes. It has been observed that the Raven Guard make war as an assassin delivers the killing shot or blow. They approach unseen and unheralded, and invariably from an unanticipated quarter. They bide their time, when required, preparing the ground by sowing weakness and confusion in the enemy’s ranks. When ready, and at a time of their own choosing, they strike hard and fast, with such ferocity that the enemy has scant time to even realise his doom, let alone mount any sort of defence. And then, the Raven Guard are gone, no effort made to cover their activities and no clue as to their next target revealed, to friend or foe alike.
-
-16
 
 Tactically, the Raven Guard favour the use of highly mobile forces, such as Assault Squads, and they utilise their Scouts in far more crucial mission roles than many other Chapters. Their focus on guerilla warfare and cover operations makes the use of large numbers of slow armoured vehicles undesirable, leading to the Chapter preferring the use of Drop Pods and Land Speeders in all but the most conventional missions. In line with their focus on rapid and merciless assault, many Raven Guard warriors favour the use of lightning claws as personal weapons, using them to strike their foe down from an unanticipated quarter with cold, hard efficiency.
 
@@ -395,10 +367,6 @@ The Fall of Voldorius: You participated in the siege on Mankarra in the final ho
 
 Survivor: You were part of a covert team dropped into a heavily contested warzone. The enemy knew you were coming, and your drop site was obliterated by artillery fire. Every single Battle-Brother you dropped with that day was killed in the hail of fire, but you miraculously made it out alive. You carry around a memento of your fallen brothers, honouring their memory with every battle.
 
-5
-
-17
-
 <!-- page 19 -->
 
 Table 1–7: Raven Guard Chapter Advances
@@ -416,8 +384,6 @@ Action: Half Action Cost: 4 Sustained: No Effects: The Raven Guard use precise a
 #### neW talent: GuerIlla traInInG
 
 Left with an incredibly low number of men after the massacre at Istvaan V, the Raven Guard had to become masters of rapid deployment, stealth, and guerilla tactics. Each Battle-Brother was expertly trained in covert operations to help them deal with their incredibly low numbers. This training and tradition has carried on through the millennia, and members of the Raven Guard chapter are still revered for their ability to operate secretively and silently, even in their bulky power armour. The Battle-Brother does not take the penalties to Silent Move and Concealment normally inflicted by power armour.
-
-18
 
 #### raven Guard defensIve stance: evasIve manoeuvres
 
@@ -459,8 +425,6 @@ and is reserved for those with long and venerated service to their Chapter. Thes
 
 The Raven Guard take an incredibly thorough approach to battle, planning out every angle prior to the engagement, and analysing every manoeuvre afterwards. They use data recorded during battle compiled by the Chapter’s warriors to hold post-action sermons to analyse the performance of the Chapter, helping improve their effectiveness in combat. Raven Guard Battle-Brothers serving in the Deathwatch often try to maintain this tradition during their secondment. Using a helmet-mounted picter they can personally review the events of the mission, and better prepare themselves, and the rest of the Kill-team, for future engagements. At the end of each mission, the Battle-Brother may take a Challenging (+0) Tactics Test. Every member of the Kill-team gains an additional 50 experience points per degree of success.
 
-19
-
 <!-- page 21 -->
 
 ## Salamanders
@@ -470,8 +434,6 @@ The Raven Guard take an incredibly thorough approach to battle, planning out eve
 –Battle cry of the Salamanders Chapter T
 
 he story of the Salamanders and the legend of how their Primarch Vulkan was reunited with the Emperor is one of the few stories from the time of the Great Crusade told in a coherent form across many different worlds of the Imperium. How much of the so-called Promethean Opus is factually accurate is unknown, and in many ways unimportant. The fact that the Salamanders have stood for ten thousand years as paragons of strength, honour and resolution is the true legacy of their Primarch, and one that endures into the dark epoch of the late 41st Millennium. The Salamanders hail from a world wracked by constant volcanic instability, but possessing the very rarest kinds of mineral resources. The violence of the cyclic volcanic activity creates and churns up minerals highly prized by the Adeptus Mechanicus, yet the planet has been occupied by Mankind since long before the Age of Imperium. When the infant Vulkan appeared on Nocturne, he was discovered by the smith of one of the seven main settlements, a mastercraftsman who soon taught the infant all he knew. Within a few short years Vulkan had developed into a hulk of a man, his mind as powerful as his body. Soon, Vulkan was teaching the master-smiths of Nocturne metalworking techniques lost to them since the darkest days of the Age of Strife. When Vulkan defeated one of the regular and highly costly Eldar raids, he was unanimously acknowledged as their leader. When the Emperor came to Nocturne to be reunited with his lost son, he chose not to do so with great ceremony as he had in several other cases, and he did not announce his identity, hiding behind an obscuring glamour. Instead, he came as a stranger during the festival to celebrate Vulkan’s great victory. By tradition, such celebrations included numerous contests and trials of strength, and so the stranger challenged Vulkan, declaring that the winner of their contest would kneel before the other and declare his eternal fealty. The resulting challenge
-
-20
 
 saw the stranger and the Primarch perform such deeds that no mortal could replicate, culminating in a hunt to slay the largest salamander and return to the settlement with its body. During this final challenge, Vulkan slew a gargantuan beast, but upon his return journey the ground opened up beneath him and a torrent lava surged up to engulf him. With one hand clinging to a rock and the other gripping the tail of his huge prize, Vulkan hung perilously over the surging lava, his mighty strength seeping away after days of trials. Only by abandoning his trophy could Vulkan save himself, yet he refused to do so, even in the face of death. Then, the stranger appeared before him, but his path was blocked by yet another lava channel. Vulkan saw that the stranger dragged behind him a prize even greater than his own, the body of the largest salamander ever seen, which he cast into the lava to form a bridge. A moment later, the stranger took Vulkan’s hand and lifted the Primarch and his prize straight up, saving him from death. Upon their return to the settlement the elders declared Vulkan the winner of the contest, for the stranger had returned from the hunt empty handed. But it was not the stranger who declared his eternal fealty, but the Primarch who did so, going down on one knee and declaring that a man who valued another’s life over his own victory was a man worth serving. In that moment, the stranger cast off his disguise and all could see him for what he truly was, the Master of Mankind, come to Nocturne to find his son and to reunite the people with Humanity. Vulkan assumed the mantle of Primarch of the XVIIIth Legion, called the Salamanders. Recruiting from the hardy men of Nocturne, the Legion soon became known for the strength, courage, and honour of its Battle-Brothers, as well as the skills with which they fashioned their weapons of war. But the age of glory was not to last long, for along with the Iron Hands and the Raven Guard, the Salamanders were deceived by Horus into taking their place amongst the doomed first wave at Istvaan V, where they were decimated first by the traitor’s defences and then by the treachery of the Legions forming the second wave.
 
@@ -493,8 +455,6 @@ The Chapter’s Fortress-Monastery is not on Nocturne, but on its unpopulated sa
 
 The Salamanders possess a most unusual genetic inheritance, the result of interactions between exotic forms of radiation given off by the rare minerals unearthed from the surface of Nocturne and their own gene-seed implants. This produces what could be thought of as a mutation, but is in fact a simple by-product of the Space Marines’ unique physiology. Every Battle-Brother of the Salamanders has skin as black as coal, and eyes that are solid, blood-like red. It is unknown if Vulkan himself had this appearance or if it is an effect that has only slowly set in as
 
-21
-
 <!-- page 23 -->
 
 the millennia have passed and the gene-seed has become more rarefied and distilled. It is thought that the interaction between the specific types of radiation and the Space Marine gene-seed is all but unique to Nocturne. The change comes upon a neophyte in the very earliest implantation procedures, though it appears not to be associated with any single organ. By the time the neophyte is judged worthy of serving in the Scout Company, his skin has darkened to ebony black and his eyes burning red. The Salamanders appear to some as infernal creatures from nightmare, their appearance even more intimidating to regular men than is usual for the mighty Space Marines. To their enemies, the effect is utterly horrifying, causing many to quit the field at the first sign of the Salamanders.
@@ -510,8 +470,6 @@ The Chapter fields relatively few anti-grav vehicles such as Land Speeders, thou
 Salamanders characters are renowned for their unwavering endurance, their considered wisdom and their skill with metalwork and technology. A Salamander Space Marine gains the following benefits: +5 Toughness, +5 Intelligence and the Fire-Born Solo Mode Ability (see page 24). Salamanders characters gain the Promethean Cult Demeanour. Bonus Talent: Salamanders characters begin play with the Resistance (Heat) Talent. tHe PrometHean cult
 
 The Promethean Cult is a Demeanour (see page 32 of the deathwatch rulebook) unique to Space Marines from the Salamanders Chapter. The body of wisdom by which the people of Nocturne and by extension the Salamanders live is known as the Promethean Cult. Salamanders Battle-Brothers are the product of a unique combination of genetics and tradition; the result is the perfect warrior. This perfect example of the Promethean Warrior embodies many principles. One of the most important is selfreliance, for the people of Nocturne lived on their savage world for countless generations before the coming of the Emperor. Even then, they never succumbed to the temptation to tame their cruel environment for they knew it made them stronger. Another major principle of the Promethean Cult is that a warrior must never give up, whatever the odds. While all Space Marines are stubborn and resolute in pursuing their objectives, the Salamanders display this trait to the point of obstinacy. Vulkan himself would not abandon his kill when competing with the Emperor in disguise, even though it could have cost him his life, and all of the Salamanders are equally intransigent. They are stubborn in defence and relentless in attack, though this sometimes leads to them taking disproportionate casualties when others would have withdrawn to pursue alternative tactics. In addition to these essential qualities of the Promethean Warrior, the Salamanders are extremely sturdy, and their favoured fighting styles promote toughness and the ability to stand in the face of overwhelming odds over those of speed or manoeuvrability. They train their bodies relentlessly, building constitution and muscle density in favour of reaction time. In temperament, the Promethean Warrior is level-headed and wise, seeking excellence in all he undertakes. Though he never makes a decision rashly, he rarely changes it once his mind is made up, though others may counsel him to do so. He believes that hardship and adversity are inevitable, and a price worth paying if the body and the soul are to be tempered so that both can withstand the inevitable final confrontation. Salamanders are also loyal to a fault, holding personal honour above all else. It has been noted on numerous occasions that the Salamanders, unlike almost all other Chapters, show compassion for ordinary humans. Perhaps because they maintain family and community ties even after their initiation into the Chapter, the Salamanders often prove themselves to be far more human than many, despite their fearsome appearance. Above all else, the Salamanders believe that their Primarch will one day return, and that all of Humanity will benefit from their shining example.
-
-22
 
 <!-- page 24 -->
 
@@ -575,8 +533,6 @@ Table 1–10: Salamanders Names
 
 1d10 Roll Name 1 Agatone 2 Dak’ir 3 Fugis 4 He’stan 5 Kadai 6 N’keln 7 Pyriel 8 Tsu’gan 9 Vel’cona 10 Xavier
 
-23
-
 <!-- page 25 -->
 
 ## salaManDers PrIMarCh’s Curse: unyIelDIng
@@ -586,8 +542,6 @@ With a culture that emphasises endurance and self-sacrifice, the Salamanders are
 #### neW talent: artIfIcer
 
 The people of Nocturne and the Salamanders alike hold great respect for artisans and other skilled craftsmen, and every Battle-Brother of the Salamanders is trained to some degree in the skills of the smith. As a result, many Salamanders Space Marines carry into battle items of wargear which have been crafted by their own hands, or at least refined and embellished, and their arms and armour are often further refined over the long decades of the Battle-Brother’s service. When this Talent is purchased, select a single item of the Battle- Brother’s standard issue wargear, or an item that he has gained permanently from Signature Wargear Talents. That item is upgraded to Exceptional craftsmanship, or becomes Master-Crafted if it was already of Exceptional craftsmanship. The Battle-Brother must still possess the normal Renown Requirement to possess an item of higher craftsmanship. This Talent can be purchased multiple times, as limited by its availability in the advance scheme, and may be applied to the same item multiple times.
-
-24
 
 ## salaManDers solo MoDe abIlITy
 
@@ -627,8 +581,6 @@ Power XP Cost Prerequisites Fury of the Salamander 1000 WP 40+ Heat of the Furna
 
 Action: Half Opposed: No Range: 2d10 metres x PR Sustained: No Description: The Librarian conjures the flame and fury of his home world and the terrible lizards that dwell upon it, and drives it towards his enemies. The roiling flames twist and writhe into the form of an ancient and powerful drake, its malevolent visage inspiring dread. This power conjures a 1 metre wide line out to its maximum range which strikes everything along its path. Any creature, friend or foe, or object struck by this power takes 3d10+5 Energy Damage with a Pen equal to the Librarian’s Psy Rating, unless they spend their reaction and pass a Challenging (+0) Dodge Test. In addition, any creature or horde damaged but not killed/destroyed by this power must take a Fear Test as if exposed to a Fear (1) Creature.
 
-25
-
 <!-- page 27 -->
 
 #### Heat of tHe furnace
@@ -642,8 +594,6 @@ Action: Full Opposed: No Range: 5 metres x PR Sustained: Yes (but see text) Desc
 #### vulkan’s anvIl
 
 Action: Full Opposed: No Range: Self Sustained: Yes Description: The Librarian draws upon the unyielding endurance that the Salamanders are legendary for, becoming an anvil against the attacks of his enemies. There is little that can strike a Librarian down when he manifests this power. The Librarian gains a Force Field (see page 166 of the deathwatch Rulebook) with a protection rating equal to 5 x Psy Rating. This force field cannot overload.
-
-26
 
 ## salaManDers ChaPTer TraPPIngs
 
@@ -673,8 +623,6 @@ The White Scars fought with valour and determination throughout the Great Crusad
 
 The White Scars are every bit the product of the wild steppes of Chogoris. As with many Space Marine home worlds, the people there remain in the state that made them such a perfect recruitment source, and the warring tribes have never been properly united since the time of the Great Khan. The tribes live exactly as they have for countless generations, roaming the steppes following great herds of gargantuan grazers as dictated by the cycle of the seasons. Prior to the coming of Jaghatai Khan, the Chogorians were a divided people, the planet subject to the oppressive rule of the city-dwellers. Though these were conquered by the young Primarch, he saw that to establish his people in those same cities would ultimately lead to the end of all that made them what they were. Instead, only one city was left standing—Quan Zhou—a glittering palace of marble high atop the Khum Karta mountains. This city is the abode of the White Scars, and it is said that within its towering stone walls is an entire forest teeming with game.
 
-27
-
 <!-- page 29 -->
 
 #### tHe fate of tHe Great kHan
@@ -682,8 +630,6 @@ The White Scars are every bit the product of the wild steppes of Chogoris. As wi
 Though Jaghatai Khan survived the tumultuous battles of the Horus Heresy, like so many of his brother Primarchs, he was cruelly taken from Humanity in the years that followed. Legend tells that while the Great Khan was engaged in the battles of the Emperor’s Great Crusade, outcast Eldar descended upon the tribes of Chogoris. Though the people fought as hard as they ever had during Jaghatai’s wars of unification, their weapons were no match for those of the perfidious xenos. Thousands were cut down, and thousands more enslaved, carried off through the secret passages of the webway to meet a fate no mortal man can imagine. It was only when the Great Khan and his companions returned to Chogoris after the Horus Heresy that he discovered what had befallen his people, and ordered what may have been the very first Hunt, the object of which was to recover the enslaved Chogorians or to avenge their deaths. Only legends remain of the battles that followed, for all but a few that witnessed them first hand were lost at the same time as the Primarch himself. At the height of the bloody Battle of Corusil V, Jaghatai and his companions pursued an Eldar leader through a portal and into the depths of the webway itself. The portal closed before the remainder of the White Scars could follow the Great Khan, and the Primarch was lost, and has been ever since that day. Thus it is that the White Scars harbour a special hatred for the dark kin of the Eldar, even their legendary discipline and judgement slipping occasionally when facing these vile foes in battle. None can say what befell the Primarch, or if he still hunts his prey through the labyrinthine tunnels of the webway of the Eldar and the nightmare sub-realities in which their dark kin lurk. Perhaps, when his hunt is complete, Jaghatai Khan will return to his people, or maybe he is lost for all time. Ever since the Great Khan’s hunt, it has passed into Chapter tradition that one Battle-Brother should be declared Master of the Hunt, and charged with tracking down those enemies of the Chapter who have somehow escaped its retribution. Every quarter century, the Chaplains preside over the Rites of Howling, where the names and deeds of each nemesis of the White Scars are recounted. The Chapter Master then announces which of these foes shall be punished next. The Master of the Hunt may be the captain of a Brotherhood, and in addition to his normal tasks he must make every effort to bring the object of the hunt to heel, to claim his head, and to return it to Chogoris. There, the skull is flensed and masked in silver. Accompanied by much feasting, the grim trophy is set upon a stake along the road that leads through the Khum Karta mountains towards the Palace of Quan Zhou, the mighty, marble-walled Fortress Monastery of the proud and savage White Scars Chapter of the Adeptus Astartes.
 
 The White Scars live apart from their people, descending only once a decade to observe the wars between the tribes and to choose potential recruits. The constant warring ensures that the people remain strong, though the White Scars have to be vigilant that such feuds are not retained as aspirants become neophytes and neophytes initiates. Another manner in which aspirants are chosen is by way of the tradition of youngsters entering the mountains to pay homage at the tomb of a fallen White Scar. Such pilgrimages are perilous in the extreme, and simply surviving one is a great deed in itself that may, if the pilgrim is deemed worthy, grant a place in the ranks of aspirants. Because the tribes from which the White Scars recruit are so attuned to the land and the seasons, the Chapter’s Battle-Brothers have an intrinsic empathy with their environment. Wherever they go, they are able to read the soil beneath their feet and the air in their lungs and gain an instant understanding of how best to fight in such places. Though Chogoris is a land of wide-open steppes punctuated by mighty forests and towering mountains, the enhanced physiology of the Adeptus Astartes multiplies the Chogorians’ deep-seated understanding of the land and turns it into an all but preternatural awareness. As a result, the White Scars can use every element of any natural environment as an ally, whether speeding over a sparse desert expanse or tracking a foe through the vine-choked glades of an alien death world. It has been observed that many White Scars are ill at ease amongst entirely manufactured environments such as Hive cities and space stations, yearning to breathe natural air and
-
-28
 
 feel earth beneath their feet, but as Space Marines, this is simply a matter of preference and no detriment to their fearsome battlefield capabilities.
 
@@ -706,8 +652,6 @@ and Battle-Brothers clash. While unruliness and brawling is unheard of amongst t
 White Scars characters are renowned for their skill at lightning assaults, their tenacity as hunters, and their strong sense of honour and duty. A White Scars Space Marine gains the following benefits: +5 Agility, +5 Willpower and the As Swift As The Wind Solo Mode Ability (see page 31). White Scars gain the Son of the Steppes Demeanour. son of tHe stePPes
 
 Son of the Steppes is a Demeanour (see page 32 of the deathwatch rulebook) unique to Space Marines from the White Scars Chapter. Some have made the error of assuming the savage sons of the wild steppes to be crude in manners or unsophisticated in temperament, but this perception could not be further from the truth (and voicing it would be unwise in any case). White Scars Battle-Brothers are complex individuals, and the product of a heady cocktail of their environment, tribal tradition and Adeptus Astartes doctrine, training and genetic engineering. Many regard the trappings of civilisation with a measure of suspicion. They would far prefer to commit the wisdom of the ancients to mighty stone tablets than within crystal data-stacks for example. Many of the teachings of the Primarch are set down in this way, the permanence of marble far outweighing the convenience of mass storage. When confined for long periods in an entirely artificial environment, many White Scars become short tempered. The older and more experienced, however, have mastered themselves to such a degree that they can enter a restorative trance and meditate for days on end on the wildness of Chogoris and emerge at peace once more. In character, the White Scars display a finely balanced mix of wildness and discipline. They are often dour, even severe, and suffer fools with poor grace, yet they are supremely honourable and have a highly developed sense of justice and tradition. Once at ease, a White Scars Battle-Brother reveals himself to be capable of humour and kindness. They are thorough and considered in planning any deed, and when the time comes to unleash the fires of battle they do so with savage abandon. At some point in his life, every White Scar must face and master the full implications of his own power. The wildness within, when combined with the potency granted by the Space Marines’ genetically enhanced physiology is a fearsome weapon indeed, and one that can be as harmful to the subject as to his enemies. Each time he draws upon his ferocity in the heat of battle, the White Scar takes a step closer to the precipice, beyond which lies the damnation of bloodlust and killing for the sheer sake of it. Worse, the line is invisible until almost crossed, and so the Battle-Brother must exercise prodigious willpower not to exceed it inadvertently. While the vast majority recognise the line when finally it becomes visible and in so doing gain unprecedented mastery of themselves, some do not. Of these, the White Scars never speak, and their names are hewn from the tablets for all time. It is one of the tasks of the White Scars Librarians, whom the Chapter calls Stormseers, to guide the Battle-Brothers in this journey, whatever its destination.
-
-29
 
 <!-- page 31 -->
 
@@ -743,8 +687,6 @@ Savagery Unbound: One of your Battle-Brothers stood on the precipice, on the ver
 
 5
 
-30
-
 <!-- page 32 -->
 
 returns to the steppes to roam there forever. Very few White Scars have ever entered service in a Dreadnought, and only in the direst of circumstances.
@@ -771,8 +713,6 @@ As Swift As The Wind is a new Solo Mode Ability that is available to Battle-Brot
 
 Type: Active Required Rank: 1 Effects: The White Scars are renowned for their lightning assaults, their attacks delivered with precise timing and intense focus, unleashing their fury against the enemy and then withdrawing to prepare for another attack from a different direction. After making a ranged attack, a successful Challenging (+0) Agility Test (or Drive or Pilot Test, if operating a vehicle) allows the Battle-Brother to make a standard Half Move (or move half his vehicle’s Tactical Speed, rounding up) as a Free Action. The character may only make this move once per Round. Improvements: At Rank 3 and above, the Battle-Brother’s swift and sudden attacks grant him an additional +10 to hit and +2 damage against Surprised or Unaware enemies. At Rank 5 and above, the White Scar maintains a swift pace at all times, counting his Agility Bonus as 1 higher for the purposes of movement and increasing the Tactical Speed of any vehicle he uses by 1m (this bonus to movement speed remains active even when the Battle-Brother is not in Solo Mode). At Rank 7 and above, the Battle-Brother may make a Full Move, or move his vehicle’s full Tactical Speed, after making a ranged attack.
 
-31
-
 <!-- page 33 -->
 
 Table 1–15: White Scars Advances
@@ -786,8 +726,6 @@ The following Squad Mode abilities are unique to characters drawn from the White
 #### WHIte scars attack Pattern: sWIft assault
 
 Action: Free Action Cost: 3 Sustained: Yes Effects: When attacking, the White Scars are swift and deadly, advancing quickly and manoeuvring deftly around their enemies, harassing them at range before closing to deal the killing blow. While this ability is in effect, the Battle- Brother and those in support range of him gain a bonus Half Action each Round, so long as at least one of the actions they perform has the Movement sub-type (with the exception of the Dodge Reaction, but including any vehicle movement actions). If a character does not perform an action with the Movement sub-type, they do not get the additional Half Action. A character may still not perform the same action twice in the same turn. Improvements: If the Battle-Brother is Rank 4 or more, then enemies attacked by the Battle-Brother or any other member of the Kill-Team in Support Range suffer a –10 penalty on Dodge and Parry Tests, as they struggle to defend themselves against the fast-moving Astartes.
-
-32
 
 #### WHIte scars defensIve stance: sudden WItHdraWal
 
@@ -815,8 +753,6 @@ Power XP CostPrerequisites Heart of the Khan 1500 Rank 3, WP 50+ Spirits of the 
 
 Action: Full Opposed: No Range: 50 metres x PR Sustained: Yes Description: The Stormseer calls upon the spirits of the land, air, and the souls of long-dead warriors to bring some fragment of the harsh steppes of Chogoris to the battlefield he walks upon. It is said that so long as these forces of nature fight alongside them, the White Scars will always be victorious. The Librarian and all his allies within range gain a bonus to all tests equal to 2xPR, while all enemies within that range suffer the same value as a penalty. In addition, every turn the Librarian spends an action to sustain this power, he may summon a single bolt of lightning against any single enemy within range, dealing 2d10+PR damage with a Pen of 4 and the Shocking quality, though the target may attempt to dodge this attack.
 
-33
-
 <!-- page 35 -->
 
 #### stormlance
@@ -834,8 +770,6 @@ The following items are Chapter Trappings that may be taken by Battle-Brothers o
 #### Honour GIft
 
 The ancient traditions of fealty and honour amongst the people of Chogoris are many and complex, woven as they are between many tribes once unified under the Great Khan. Amongst these many traditions is that of honour gifts, where the spoils of a glorious hunt or battle are given to a trusted comrade to make stronger the ties that unite them, a ritual that dates back to the Khan’s days when tribes fought as one against their oppressors. These gifts take many forms, from pelts taken from the great plains-dwelling beasts of Chogoris, to shards of shattered armour taken from enemy vehicles or combatants, to tusks, fangs and claws from beasts or monstrous Xenos foes. Several examples are given below: • Torandor Pelt: The Torandor is a massive, hardy breed of plains-dwelling herbivore, often the target of great hunts that last for days, as individual beasts are singled out and brought down by hundreds of spears and arrows. To triumph in such a hunt is the work of an entire tribe, or a few Astartes, and requires great patience and endurance. Clumped and matted tufts of Torandor hair are divided amongst the triumphant hunters, who gift them to deserving comrades, whose fortitude matches
-
-34
 
 that of these great beasts. A Torandor Pelt grants the owner a +2 bonus to all Toughness Tests. • Fragment of Foes Defeated: As befits warriors of their legendary prowess and accomplishments, many battles the White Scars fight result in the shattered detritus of enemy forces, the broken pieces of armour and vehicles, littering the battlefield. Proud White Scars may be inclined to take fragments that signify their kills, gifting them to their brothers that they might remember the glories of that conflict. The memory of that war allows the bearer to choose one Tactics Skill and gain a +3 bonus to all Tests on it. • Savage Totem: Monstrous foes like the Orks and Tyranids, and bloodthirsty predators on many worlds, are common enemies for the White Scars, and just as they may claim scraps of armour from technologicallyadvanced foes, the talons and fangs of such creatures are common trophies taken from battles and hunts alike, and passed along to comrades who are as ferocious as the beasts they were taken from. The bearer gains an additional +2 bonus to WS when charging.
 
@@ -860,8 +794,6 @@ he Deathwatch rulebook and Rites of Battle present detailed information on five 
 ## New Chapter pasts
 
 The Deathwatch Rulebook presents players with a set of Chapter-specific background hooks, simple ideas of what events a Battle-Brother might have experienced before he joined the Deathwatch. An additional set is included in this Chapter, each based around an experience in the Jericho Reach. Past events can be chosen or rolled at random, and serve to flesh out a character’s past and to provide inspiration for future encounters and character development. For example, an Ultramarines Battle-Brother who was present at the Battle for Macragge might harbour a special hatred of the Tyranids, which he must keep under control in order to remain an effective member of a Kill-team. Players are free to use these tables instead of, or in addition to, those in the Deathwatch Rulebook, as best befits their vision for their character.
-
-36
 
 ## New advaNCed speCialities
 
@@ -923,8 +855,6 @@ Raven Guard Corax Deliverance Black Guard, Revilers, Raptors
 
 Alpha Legion Alpharius No Record Excommunicate Traitoris
 
-37
-
 <!-- page 39 -->
 
 ## Blood Angels
@@ -934,8 +864,6 @@ Alpha Legion Alpharius No Record Excommunicate Traitoris
 –Brother Corbulo of the Blood Angels T
 
 he beatific Sons of Sanguinius are known and celebrated across the Imperium, representations of the greatest heroes of the Blood Angels carved in marble, painted in oils, and sewn in tapestries in a million cloisters and more. Their angel-winged Primarch is an object of veneration on countless worlds, his perfect visage gazing down on the faithful with a mixture of benevolence and pity. The Blood Angels are the inheritors of Sanguinius, and they bring death from above to the enemies of the Emperor. The Chapter seeks the beauty of perfection in all it does, and in one particular field of warfare surpasses all other practitioners. While all Chapters of the Adeptus Astartes are masters of the drop pod and Thunderhawk assault, the Blood Angels have become synonymous with the flawless execution of the aerial assault. They employ an entirely new pattern of vehicle of mysterious origins: the Stormraven Gunship. This vessel appears as a lighter cousin of the Thunderhawk, and while its smaller size means it carries less weaponry and a smaller troop capacity, it greatly makes up for this in speed and manoeuvrability. While the Adeptus Mechanicus took several centuries to examine and debate the Standard Template Construct imprint of the gunship, the Blood Angels saw its worth immediately, and set about introducing it into their armoury. Lately, the Chapter’s Forge has been able to perfect its fabrication methods to such an extent that the gunship is now being used throughout the entire force. While the gunship is only just beginning to enter service in the Deathwatch, the Blood Angels are already masters of its use, and they have refined methods of aerial assault others are just beginning to learn. The doctrine of aerial assault culminates in savage close combat. Whether they are delivered into battle by Thunderhawk or Stormraven Gunship, or in the troop bay of an armoured transport such as a Rhino, Razorback or Land Raider, the Blood Angels are all but peerless in their mastery of close assault. This is in part because the gene-seed of Sanguinius grants his sons an incredibly long life span even for Space Marines, during which endless hours of practise and countless battles hone their skills to perfection. Yet, the Blood Angels are not driven towards the fury of close assault by tactical necessity or battlefield doctrine alone. The Chapter’s reliance on blood and the need to cleanse it to keep the Flaw at bay exerts a strange and all but irresistible hold on the Blood Angels. In battle, the Blood Angels are drawn to spill the blood of their foes, and their ordinarily noble countenance can occasionally transforming into twisted, rage-fuelled masks of savagery. This is referred to as the Red Thirst, and it is something that every Blood Angel experiences. For many, the Red Thirst is prelude to the ultimate expression of the Flaw, the Black Rage, in which the state becomes permanent and all consuming.
-
-38
 
 ## ChampioNs of saNguiNius
 
@@ -957,13 +885,9 @@ Perhaps because there are many Battle-Brothers of the Blood Angels serving in th
 
 The Blood Angels Chapter is blessed with some of the most ancient Dreadnoughts in the entire Imperium, several of them bearing scars said to have been earned during the epic defence of the Emperor’s Palace at the height of the Siege of Terra. Though they slumber for centuries at a time, the warriors entombed within the sarcophagi of these ancient lumbering war machines can recount tales of heroes many regard as legends, and when they awaken their every utterance is recorded for posterity. Many of the Dreadnoughts possessed by the Blood Angels and by many of their Successors conform to a special pattern codified as “Furioso,” which features twin power claws with integrated assault weapons most suited to the Blood Angels’ favoured applications of the arts of war. Furioso Dreadnoughts are often seen spearheading a Blood Angels assault, smashing through enemy fortifications, wading through hordes of impotent foes and tearing apart enemy battle tanks with their power claws. As sons of Sanguinius, the warriors encased within the ceramite sarcophagi are every bit as noble as their brethren, seeking utter perfection in all they undertake, and they are virtually unstoppable on the field of battle. To be entombed within the armoured sarcophagus of a Dreadnought is the greatest honour a Space Marine can be afforded, for even though his body may have been broken, his mind and spirit remains in the service of the Chapter, the Primarch, and the Emperor. Most of those who are entombed in such a manner are veterans, line officers or company captains,
 
-39
-
 <!-- page 41 -->
 
 warriors who fell at the front line. Very occasionally, another type of warrior may be interred—a Librarian, whose fearsome psychic potential remains even after his body is ruined. Librarian Dreadnoughts combine the firepower and armour of a Furioso, enhanced by the abilities of the Librarian entombed within. The Librarian’s mind is a terrible weapon in itself, able to unleash fearsome blasts of raw warp energy, seething arcs of etheric power and waves of dread that blast the enemy’s morale to ashes. Some Librarian Dreadnoughts substitute one of their power claws for a force blade, a large weapon laced with a network of psycho-conductive material through which they are able to focus their psychic powers. The point of impact is torn asunder as the bonds of reality are severed by the force of the Librarian’s mind and his mastery of the warp, and few types of armour are proof against such a potent and arcane weapon. Librarian Dreadnoughts are amongst the most revered of all the Chapter’s ancients, and even the most experienced Company Captain heeds their words of counsel. It is nearly unheard of for Blood Angels Librarian Dreadnoughts to serve in the Deathwatch. This has only occurred under nearly unique circumstances, notably when a Librarian has fallen while standing the Long Watch and a suit has been available in which to inter his ruined remains. Most Battle-Brothers who fall in such a manner are of course returned to their Chapters, but on a handful of extremely rare occasions the Librarian has insisted he remain at the Watch Fortress, his wishes expressed not through burned and bloodied lips, but through mind speech communicated directly to his brethren. The spirits of such warriors are invariably so indomitable and mighty that not even the Watch Commander would gainsay their wishes, and the wounded hero is interred with a Dreadnought
-
-40
 
 so that he may continue to stand his Vigil until it is over and his remains may be returned to his home world. Some choose to remain long after their Vigil is completed and their Apocryphon Oath discharged, slumbering for centuries on end within the stasis-sealed vaults at the heart of the Watch Station until such times as they are required to fight once more.
 
@@ -1011,8 +935,6 @@ A unique variation on the traditional dreadnought close combat weapon, the Blood
 
 Replacing the normal armoured Bloodfist with long, crackling talons reminiscent of a lightning claw, Blood Talons are only ever mounted in pairs upon Furioso Dreadnoughts. When a Dreadnought is equipped with Blood Talons, it does an additional 2 points of damage per Degree of Success on the Attack Roll.
 
-41
-
 <!-- page 43 -->
 
 Table 2–2: Furioso Dreadnought Weapons
@@ -1041,8 +963,6 @@ Mounted on the top of the Dreadnought’s chasis, the Magna-Grapple is fitted wi
 #### dreAdnoUgHts And AdvAncements
 
 In addition to the Dreadnought-specific advance table above, Furioso Dreadnoughts can benefit from the Skills and Talents on Table 2–6: Applicable General Advances for Dreadnoughts on page 113 of Rites of Battle, with one addition: the unique armament of a Furioso Dreadnought and particular inclinations of the Blood Angels means that they can also benefit from the Flesh Render Talent. If a Dreadnought attempts to use a Skill (or Talent) that is not listed on the above-mentioned table, the Dreadnought automatically fails any associated Tests.
-
-42
 
 Talents from Table 2–1: Furioso Dreadnought Advances, and may purchase advances from the General Space Marine Advances tables (pages 60-63 of the Deathwatch rulebook) provided they are on Table 2–6: Applicable General Advances for Dreadnoughts in Rites of Battle. In addition, he may purchase Characteristic Advances, except those for Strength, Toughness and Agility (which are only permissible at GM’s discretion on a case-by-case basis).
 
@@ -1074,8 +994,6 @@ Advance Cost Type Prerequisites Charm 300 Skill – Command 300 Skill – Lore: 
 
 the Adeptus Astartes. Should such a holy relic be lost upon the field of battle, or its bearer fall to enemy fire, the Blood Angels and their allies will fight as savage animals to recover it or to avenge its loss. Entire campaigns have been launched to recover a lost Blood Chalice, and the mere rumour that one has been identified is sufficient to drive the Blood Angels to the edges of the galaxy and beyond to retrieve it. A rare few Sanguinary Priests come to take the Apocryphon Oath and serve a Vigil of the Long Watch. When doing so, they perform all of the usual duties of an Apothecary: monitoring genetic purity, healing wounds, and recovering the Progenoids of the fallen. In addition, they are highly gifted in oratory, the very best of them able to inspire not only the Sons of Sanguinius but any Space Marines they serve alongside. However, there is one duty above all others that a Sanguinary Priest serving in the Deathwatch must attend to, and that is the counselling and monitoring of others of his kin serving in the same Watch Station. Should he detect any sign of the Black Rage, he must act for the good of all, and ensure that his lost Battle- Brother is returned to the Chapter, or that his suffering is ended.
 
-43
-
 <!-- page 45 -->
 
 #### plAyIng A sAngUInAry prIest
@@ -1097,8 +1015,6 @@ The Blood Angels have been at the forefront of countless conflicts across the Im
 #### Blood Angels solo mode ABIlIty: descent oF Angels
 
 This is a new Solo Mode Ability available to Battle-Brothers of the Blood Angels Chapter. See page 217 of the Deathwatch rulebook for details of using Solo Mode Abilities. Type: Active Required Rank: 3
-
-44
 
 Effects: Since their founding, the Blood Angels have employed attack craft like the Thunderhawk and Stormraven, and equipment like Jump Packs, to strike their foes from above. In emulation of their winged Primarch, they excel at airborne assaults, striving to perfect this form of warfare. Once per game session, a Blood Angel with a Jump Pack may declare that he is performing a Descent of Angels at the start of a combat. For a number of rounds equal to the Battle-Brother’s Rank, he gains the Flyer (18) Trait, and counts as having rolled a 10 for his Initiative roll for the duration of the combat. Improvements: At Rank 5 and above, the Battle-Brother’s first attack during the combat causes the target to be Stunned for 1 Round if the attack roll passes by 2 or more Degrees. At Rank 7 and above, on any round in which the Blood Angel has moved using his Jump Pack, enemies suffer a –20 penalty on all Attack Rolls against him.
 
@@ -1208,8 +1124,6 @@ This Oath may be selected by a Kill-Team which has selected a Battle-Brother of 
 
 angelic mien as an example of this. Blood Angels Space Marines strive to protect that hope, even if it takes the final breath of the very last Son of Sanguinius to bring about that future. Prerequisite: Any Battle-Brother of the Blood Angels Chapter Effect: Those that take the Oath of Hope stand as paragons of humanity and avatars of the Emperor’s grace, and few true servants of the Imperium can help but feel inspired by so powerful a presence. A Kill-Team which takes this oath gains a +20 bonus to all Tests to resist Fear and Pinning, as do any other servants of the Imperium within 100m of the Kill-Team. Squad Mode Abilities: Bolter Assault, Furious Charge, Squad Advance
 
-45
-
 <!-- page 47 -->
 
 ## Dark Angels
@@ -1219,8 +1133,6 @@ angelic mien as an example of this. Blood Angels Space Marines strive to protect
 –Introit, Thirty-third Book of Admonitions T
 
 he Dark Angels hold more battle honours than almost any other Chapter, its only equals are its own Successors. The Chapter has fought the length and breadth of the Imperium and beyond; against every foe that has ever beset Mankind. Dark Angels have held Ork Waaaghs! at bay, crushed planetary uprisings, and saved entire systems from the incursions of the Ruinous Powers. They have fought across searing deserts, in the cold void of space, in dense carnivorous alien jungles, and in the depths of the wildest underhives. Yet, while Chapters such as the Blood Angels and the Ultramarines are lauded wherever they fight, the Dark Angels shun laurels and turn their backs upon adulation. Even though the Chapter has stood side by side with every major arm of the Imperium’s military, it has always maintained a distance and aloofness that sets its brethren further apart from the bulk of Humanity, and even from other Space Marines. When the Dark Angels join a larger force to execute a great war or crusade, they do so according to their own, unfathomable goals. When a Dark Angels force is committed to such a conflict, it invariably remains aloof. Its officers keep their own counsel on matters of tactics and strategy, and prefer to maintain their own lines of communication and supply sources. Even when dealing with the Battle-Brothers of other Adeptus Astartes Chapters, the Dark Angels often remain sullenly quiet at the Space Marine command councils and tactical briefings, though that is not to suggest that they are any less effective on the battlefield. When the Dark Angels do undertake joint operations alongside other Chapters, it is quite common for them to do so with others amongst the so-called “Unforgiven”—the Successors of the original Dark Angels Legion. The Successors of the Legion maintain especially close relations, their officers all being members of the Inner Circle. This mysterious body provides a ready-made command network that the Unforgiven Chapters can utilise to great effect when coordinating their activities. There is no presumption that the leaders of the Dark Angels have any inherent superiority over those of the other Unforgiven Chapters. Rather, the leaders work together closely, and if needed elect one of their number as nominal commander for the duration of the campaign. In one matter, however, the officers of the Dark Angels have superiority over those of the other Unforgiven Chapters, through the workings of the Inner Circle—the Hunt for the Fallen. When hunting those turncoat Dark Angels who escaped the Fall of Caliban, the Unforgiven operate under the auspices of the highest ranked of the Inner Circle, and the very highest of these is the Supreme Grand Master himself— the Chapter Master of the Dark Angels.
-
-46
 
 Through the machinations of the Unforgiven’s Inner Circle, its members are eternally vigilant, never resting in the hunt for the Fallen. Even though knowledge of the Fallen is withheld from the majority of the brethren, the results of post-battle debriefings and psi-induced stress-purges are fed back to the Inner Circle and any sign of the presence of a Fallen Dark Angel analysed. In addition, the Dark Angels’ Chaplains are permanently attached to a company, and this allows them to hear the confessions of their Brothers and to keep a close watch for signs of the Fallen. When such traces are discovered, the Inner Circle moves without hesitation, redeploying Unforgiven forces wherever they happen to be and re-tasking them with their new target. In most cases, it is the Ravenwing that locates such activity and the Deathwing that delivers the killing blow, but on occasion, entire Dark Angels strike forces have been recalled from campaigns and committed to engage an enemy that only the highest-ranked of its officers have any true knowledge of.
 
@@ -1238,8 +1150,6 @@ To date, the Unforgiven’s involvement in the Achilus Crusade has been limited 
 
 The Dark Angels have been committing Battle-Brothers to the Deathwatch for millennia, and Watch Station Erioch has several of the Chapter’s brethren occupying senior appointments, including the lost Watch Captain Ramiel. As one of the greatest of Adeptus Astartes Chapters, the Dark Angels have fought against every foe, and often bring huge reserves of experience and wisdom to the Deathwatch upon taking their Apocryphon Oath. In addition, Dark Angels are known for their resolute devotion to duty, undertaking the most arduous of missions with solemn dedication. It is also whispered that the Dark Angels are not always wholly altruistic in seconding Battle-Brothers to the Deathwatch, and it is undeniable that doing so greatly aids the Unforgiven’s ongoing hunt for the Fallen. Most Deathwatch Kill-teams are made up of but a handful of Battle-Brothers, sent alone into the far reaches of the void to pursue objectives unknown to even the highest tiers of the Imperium’s government. The net is cast wide, and several Fallen are believed to have been captured by the Inner Circle following reports passed on by a Dark Angel serving in the Deathwatch. Yet, the Dark Angels must observe the Apocryphon Oath or risk bringing dishonour to their Chapter and earning the wrath of the Deathwatch, and the Inquisition. Dark Angels often remain aloof from their Kill-team Battle-Brothers, yet in time, they learn that the Deathwatch has its own secrets, many every bit as damning as those kept by the Unforgiven.
 
-47
-
 <!-- page 49 -->
 
 ## raveNwiNg veteraN
@@ -1251,8 +1161,6 @@ Table 2–5: Ravenwing Veteran Advances
 task it is engaged upon, is never forgotten. The Ravenwing are responsible for tracking down any trace of the Fallen, and of spearheading rapid assaults against them. Only the most senior members of the company, those inducted into the Inner Circle, know the nature of those the Ravenwing hunt, but all know them as heretics and traitors of the very worst kind. In addition to their prodigious skills as trackers, scouts, pilots and gunners, the members of the Ravenwing are trained to remain untouched by the heresies and lies spouted by those they hunt, ensuring that the taint that poisoned the Fallen does not spread. Nonetheless, the Chaplains of the 2nd Company must be ever vigilant against the lies spoken by the Fallen, lest a single one of the Battle-Brothers know the agony of doubt. Very rarely, members of the 2nd Company partake of the Apocryphon Oath and take up their Vigil of the Long Watch. Such Battle-Brothers are highly valued by the Deathwatch, for their skills make them effective and versatile members of their Kill-teams. They are as adept at tracking alien infiltrators as they are the Fallen, and their expertise as pilots and gunners is of use when the Kill-team is operating from a Land Speeder Storm or similar vehicle. Of course, as a member of the Unforgiven, the hunt for the Fallen is never truly out of mind, and so members of the Ravenwing seconded to the Deathwatch remain alert for any sign of their enemy’s presence. Many Fallen have fled to the dark void beyond the Imperium’s borders, sometimes establishing themselves
 
 Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Awareness +20 500 Skill Awareness +10 Drive (Ground Vehicle) +10 500 Skill Drive (Ground Vehicle) Drive (Ground Vehicle) +20 500 Skill Drive (Ground Vehicle) +10 Drive (Skimmer) 500 Skill – Drive (Skimmer) +10 500 Skill Drive (Skimmer) Drive (Skimmer) +20 500 Skill Drive (Skimmer) +10 Tactics (Recon and Stealth) 400 Skill – Tactics (Recon and Stealth) +10 400 Skill Tactics (Recon and Stealth) Tactics (Recon and Stealth) +20 400 Skill Tactics (Recon and Stealth) +10 Mental Fortitude 800 Talent – Lightning Reflexes 500 Talent – Talented (Drive (Skimmer)) 500 Talent – Orthoproxy 500 Talent –
-
-48
 
 <!-- page 50 -->
 
@@ -1278,8 +1186,6 @@ The Ravenwing excel at roaming ahead of their allies and seeking out their foes,
 
 The Ravenwing are required to possess absolute strength of character, unclouded by doubt or disloyalty and untroubled by spiritual turmoil or corruption. Each and every Battle- Brother of the Ravenwing must have exceptional mental fortitude, even by the high standards of the Astartes. The Battle-Brother gains a +20 bonus on all Tests to resist gaining Corruption or Insanity Points, and on all Tests to resist any mind-influencing effects (including but not limited to psychic powers) that would subvert, cloud, alter, or control his mind.
 
-49
-
 <!-- page 51 -->
 
 ## deathwiNg termiNator
@@ -1289,8 +1195,6 @@ While most other Chapters allow their 1st Company squads to take to the field in
 #### neW tAlent: deAtHWIng AssAUlt
 
 The Deathwing favour rapid teleport attacks, appearing literally from nowhere (often collaborating with Ravenwing squadrons to ensure precision) to deliver overwhelming force against an unprepared enemy. Teleportation is the easiest way to strike from nowhere in Terminator Armour, but other methods work as effectively for a veteran of countless wars. Against an enemy who is Surprised or Unaware, the Battle- Brother’s attacks gain the Proven (3) quality.
-
-50
 
 Chapter, know that the Fallen are the vilest of heretics and must be persecuted above all others. On a few, extremely rare occasions, a member of the Deathwing of the Dark Angels or one of its Successors takes the Apocryphon Oath and joins the Long Watch. In doing so, he sets aside his role as executioner of the Inner Circle, but not entirely, for the Unforgiven never tire in the hunt for the Fallen.
 
@@ -1319,8 +1223,6 @@ The Dark Angels are known for their stoic and intractable manner, unflinching ag
 Deathwing Terminators are renowned for always taking to the field in their bone-white Terminator armour. However, the nature of the vigil influences the tactics and choices of even the most tradition-bound of Astartes, and many Deathwing who have taken the Apocryphon Oath have chosen to set aside their Terminator Armour when its effect upon the mission would be more detrimental than advantageous. These Battle-Brothers honour the traditions of the Deathwing by taking the bone heraldry and broken sword emblem of their order upon the the right shoulder of their Power Armour in place of the Dark Angel emblem. A Deathwing Terminator must choose to wear either his Terminator Armour or his Power Armour at the start of a mission, and cannot change that choice at any point during the mission.
 
 stage of each mission, gaining that ability’s benefits for the duration of that mission. However, the Battle-Brother must be wearing Terminator Armour to benefit from these abilities. • No Mercy: The Terminator gives no quarter, slaying all who stand against him without hesitation. The Battle- Brother adds +2 to his damage whenever he deals Critical Damage to an enemy, or deals an additional +1d5 Magnitude damage when attacking a Horde. However, his killing instinct cannot easily be restrained once unleashed—the Battle-Brother must pass a Challenging (+0) Willpower Test in order to leave an enemy alive. • Unending Advance: The Terminator’s advance is unceasing and unstoppable, giving the enemy no opportunity to flee. The Battle-Brother may move-andfire with Heavy and Mounted weapons on Semi- and Fully-Automatic, in the same way as with Pistol and Basic weapons. In addition, moving-and-firing in this manner imposes no penalties upon the attack roll. • Shield of the Righteous: The Terminator’s armoured bulk is a bulwark against the enemies of man, his resilient form enduring the worst of his foes’ attacks so that his comrades do not have to. So long as the Battle-Brother is visible to an enemy, enemies must attack the Battle-Brother unless they can pass a Challenging (+0) Willpower Test. Hordes that fail the Willpower Test must allocate at least one attack to the Battle-Brother if possible. • Wrath of the Unforgiven: The Terminator strikes with the fury of one betrayed, leaving no foe alive within his reach. The Battle-Brother’s melee attacks gain the Felling (1) and Devastating (1) qualities.
-
-51
 
 <!-- page 53 -->
 
@@ -1356,8 +1258,6 @@ The Trail Runs Cold: You were part of a Dark Angels strike force operating rimwa
 
 5
 
-52
-
 <!-- page 54 -->
 
 #### dArk Angels sqUAd mode ABIlItIes
@@ -1376,8 +1276,6 @@ Action: Free Action Cost: 2 Sustained: Yes Effects: While even a single Dark Ang
 
 This Oath may be selected by a Kill-Team which has selected a Battle-Brother of the Dark Angels Chapter to be their leader. Oath-taking is described on page 228 of the Deathwatch rulebook. The Dark Angels do not suffer those who stand against Mankind, or those who rebel or betray. Many are the litanies of retribution and declarations of hatred intoned upon the eve of battle by the Dark Angels, but all have a singular purpose—to incite the servants of the Emperor to wrath and retribution. A Dark Angel enacts vengeance not only for the acts already committed against Mankind, but is also vigilant for all those misdeeds yet to come, and by swearing this oath, exhorts his allies to do likewise. Prerequisite: Any Battle-Brother of the Dark Angels Chapter. Effect: Those that take the Oath of Vengeance contemplate the wrongs done to them and the masses of Humanity by heretics, aliens and daemons, hardening themselves for the battles to come. A Kill-Team which takes this Oath gains +1 Cohesion when any member of the Kill-Team takes any Test to resist Cohesion Damage and passes by 2 or more Degrees of Success, as their determination is strengthened by the attacks of their foes. Squad Mode Abilities: Fire Support, Dig In, Strongpoint
 
-53
-
 <!-- page 55 -->
 
 ## Imperial Fists
@@ -1387,8 +1285,6 @@ This Oath may be selected by a Kill-Team which has selected a Battle-Brother of 
 -The Teachings of Rhetoricus T
 
 he Imperial Fists are the inheritors of the proud traditions of their Primarch Rogal Dorn, his name venerated by countless trillions across the entire Imperium. History does not clearly record the details of the world on which the infant Dorn was cast when the Primarchs were scattered to the corners of the galaxy. What is known is that he presented himself to the Emperor as the Great Crusade reached the Ice Hives of Inwit, offering one of the mightiest space going vessels ever constructed as a sign of his fealty. The Emperor welcomed his long lost son into the ranks of the Primarchs and granted him primacy over the Imperial Fists Legion. The Master of Mankind returned Dorn’s vessel—called Phalanx— to the Primarch, and it became the base from which Dorn, and sometimes the Emperor himself, commanded some of the most glorious campaigns of the entire Great Crusade. Dorn and his Legion proved the masters of every aspect of warfare, but in particular the Imperial Fists excelled at siege craft, whether on the attack or the defence. This propelled them into a bitter rivalry with the Iron Warriors Legion and their jealous Primarch Perturabo, the flames of which were wantonly fanned by Fulgrim, the Primarch of the Emperor’s Children. Fulgrim is said to have asked Dorn if a fortification of his design could withstand an assault by the Iron Warriors, and Dorn is said to have answered that it could. Perturabo took the answer as a boastful sleight, and the seeds of a hatred that would only grow more bitter as the millennia passed were sown. As fate would have it, Dorn’s prediction was put tragically to the test when, at the height of the Siege of Terra, the fortifications he had added to the Emperor’s Palace were sorely tested by the Traitor Legions. Though the World Eaters are said to have forced a breach, by sheer bloody savagery rather than any genuine skill at the siegemaster’s craft, the Warmaster fell in combat to the Emperor before the matter could be
-
-54
 
 truly decided. It was only when the Imperial Fists and the Iron Warriors confronted one another in the hateful battle known as the Iron Cage that both were able to give full vent to their rivalry. Accounts of what took place within the Iron Cage differ, and to this day, both the Iron Warriors and the Imperial Fists claim to have come away from it the victor. Though Rogal Dorn was lost to the Imperium subsequent to the war torn age of the Horus Heresy, his legacy remains one of the strongest of all of the Primarchs. The Imperial Fists sired three Chapters—the Imperial Fists themselves, the Crimson Fists and the Black Templars. Between them, these three Chapters hold as many battle honours as dozens of later created formations, and their Brethren have served with skill and distinction on countless thousands of battlefields across the galaxy.
 
@@ -1414,8 +1310,6 @@ The following additional rules are available to Imperial Fists characters. For m
 
 This is a new Solo Mode Ability available to Battle-Brothers of the Imperial Fists Chapter. See page 215 of the Deathwatch rulebook for details of using Solo Mode Abilities. Type: Active Required Rank: 3 Effects: The Imperial Fists are known for their determination and their ability to stand in stalwart defense against even the most vicious of assaults. Once per game session, a Battle-Brother may call upon his Indomitable Defense. This is a Free Action that can be done at the start of any of his Turns. For a number of rounds equal to his Rank, the Battle-Brother effectively
 
-55
-
 <!-- page 57 -->
 
 increases his Unnatural Toughness Trait (see page 136 of the Deathwatch Rulebook) by one level, so for instance Unnatural Toughness x2 becomes Unnatural Toughness x3. Improvements: At Rank 5 and above, Indomitable Defense also grants an additional +10 to all Tests to Dodge and Parry while active. At Rank 7 and above, Indomitable Defense increases the character’s Unnatural Toughness by two levels.
@@ -1427,8 +1321,6 @@ The following Squad Mode abilities are unique to characters drawn from the Imper
 #### sqUAd mode deFensIve stAnce: exemplAr oF stoIcIsm
 
 Action: Free Action Cost: 1 Sustained: No Effects: In holding the line against seemingly impossible odds, the character assumes the mantle of an exemplar of duty, stoicism and sacrifice. In shrugging off wounds that would cripple even a mighty Space Marine, he inspires others to do the same. This Defensive Stance may be used by an Imperial Fists character that has sustained Critical Damage and kept on fighting. With this ability in effect, the Battle-
-
-56
 
 Brother and those in Support Range may reduce the effects of any roll on any Critical Effects table by the Rank of the Imperial Fists character, to a minimum of 1. For example, if a Battle-Brother suffers result of 9 on Table 8-9: Energy Critical Effects – Body, a result which would kill him quite spectacularly, and the Imperial Fists character has a Rank of 3, his injury would be reduced to a result of 6, a serious, but survivable effect. Improvements: This ability cannot be improved.
 
@@ -1452,8 +1344,6 @@ he legends of the Space Wolves Chapter are told on countless thousands of worlds
 
 that his methods are correct and the older warriors are simply stuck in their ways. Only as he matures with experience, faces more foes and suffers the cathartic tragedy of losing beloved Battle-Brothers does he change, and progress to join the Grey Hunters packs. Later in life, having faced every foe and seen all there is to be seen, the Space Wolf and his few surviving peers might form a Long Fangs pack, where their hard-fought experience and wisdom affords them the ability to provide fire support to the rest of the force, and to act as an immovable island in the seething ocean of battle. Throughout his service, the Space Wolf compiles his great saga, not in words, but in deeds. He seeks out the most powerful of enemies and faces the most arduous of tasks. Every Adeptus Astartes Chapter is a cadre of heroes, and the Space Wolves even more so than most, so to earn a special place in the annals of his Chapter, a Space Wolf must perform truly epic deeds and face such foes as would give even the mightiest of figures pause. As a result of these deeds, each Space Wolf carries within him unparalleled expertise, and wears the scars to prove it.
 
-57
-
 <!-- page 59 -->
 
 #### lone Wolves
@@ -1467,8 +1357,6 @@ Perhaps more than any other Chapter, the character of a Space Wolves Battle-Brot
 ## spaCe wolves iN the JeriCho reaCh
 
 The Space Wolves have seen considerable service in the Jericho Reach as a conventional Chapter force. The Great Company of Gunnar Red Moon had been active along the Eastern Fringe for several years, and at the opening of the Achilus Crusade, a detachment was sent to bolster Space Marine numbers for the opening battles. The squads of this force took part in dozens of operations over the course of three years, before being recalled to their Great Company to counter Chaos incursions
-
-58
 
 coreward of the Calixis Sector. Though the Space Wolves are not currently present in the Achilus Crusade in large numbers, small forces have been dispatched to the region on several occasions, the Chapter regarding itself as honour bound to participate in the ongoing wars along the three great salients. It has been said many times that the presence of but a single Space Wolves squad has turned the tide of battle, and their appearance is a cause of great celebration amongst the embattled troops of the Achilus Crusade.
 
@@ -1490,8 +1378,6 @@ the Grey Hunters is he granted a place amongst the Wolf Scouts, for there, he wi
 
 Level Simple Intermediate Trained Expert Weapon Skill 500 1,000 1,500 2,000 Ballistic Skill 500 1,000 1,500 2,000 Strength 500 1,000 1,500 2,000 Toughness 500 1,000 1,500 2,000 Agility 200 500 1,000 1,500 Intelligence 500 1,000 1,500 2,000 Perception 200 500 1,000 1,500 Willpower 200 500 1,000 1,500 Fellowship 750 1,500 2,000 5,000
 
-59
-
 <!-- page 61 -->
 
 #### plAyIng A WolF scoUt
@@ -1505,8 +1391,6 @@ Wolf Scouts gain a suit of Astartes Scout Armour as standard issue wargear (see 
 #### wolf scout special ability: Behind enemy lines
 
 In contrast to the boisterous and gregarious attitudes of most Space Wolves, Wolf Scouts are taciturn and brooding individuals. Their distant, vicious demeanour is one wellsuited to a life alone or with a small group of like-minded hunters, rather than the loud camaraderie of a normal pack. The Battle-Brother reduces his Fellowship by 5, representing his quiet and distant manner, but his familiarity with stealth tactics increases his Agility by 5. In addition, the Battle-Brother uses Table 2–9: Wolf Scout Characteristic Advances in place of the normal Deathwatch Tactical Marine Characteristic Advances, and is Trained in the Shadowing Skill instead of the Command Skill. However, he may not purchase any Talents that have a Fellowship-based Skill, or a particular value in the
-
-60
 
 Fellowship Characteristic, as a prerequisite. This Special Ability must be taken instead of either of the normal Deathwatch Tactical Marine Special Abilities.
 
@@ -1530,15 +1414,11 @@ The bolt pistols used by Wolf Scouts are a modified version of the common Godwyn
 
 Under most circumstances, Wolf Scouts eschew their power armour in favour of the carapace armour and duracloth panoply commonly used by Scouts and neophytes in other Chapters. However, the rites and rituals of the Deathwatch, and the diverse missions that a Kill-Team may be called upon to perform, do sometimes require the potency of Astartes warplate. As a result, a Wolf Scout is considered to keep his power armour, and may choose between that and his Scout Armour at the beginning of every mission. In most cases, a Wolf Scout is better suited to roaming ahead of his team, performing recon, sabotage and assassination work while they engage heavier targets and work to achieve more overt objectives.
 
-61
-
 <!-- page 63 -->
 
 ## wolf priest
 
 The Wolf Priests are the most revered of Space Wolves leaders, holding such authority that even the proudest of Wolf Lords step aside at their passing. They are the guardians of the Chapter’s heritage—genetic, spiritual and physical. The Wolf Priests choose who is worthy to undergo the transformation into a Space Wolf, and take responsibility for the Brethrens’ progress through the ranks from Blood Claw to Long Fang and beyond. They monitor their charges for signs of the Curse of the Wulfen, and administer the last rites over a Battle-Brother’s remains should he fall in battle. In essence, the Wolf Priests combine the roles and responsibilities carried out in other Chapters by Chaplains and Apothecaries, yet the rank is far more than the sum of these two parts. To the Space Wolves, the Canis Helix is the direct inheritance of their Primarch, his blood pumping through their veins as his spirit and courage swells their savage souls. The Wolf Priests administer to body and soul as a whole, for to them, both are one and the same. In battle, the Wolf Priests serve as living embodiments of all their Chapter stands for: black-armoured incarnations of death whose very presence drives their charges onwards to ever-greater feats. Their battle cries resound across the battlefield, filling the hearts of the Space Wolves with savage joy and those of the enemy with unfettered terror. Should a Space Wolf fall, a Wolf Priest is there at his side, the Fang of Morkai ready to extract his progenoid so that his legacy is secured. Given their role as wards of the bodily and spiritual health of the Space Wolves, it is a rare thing indeed for a Wolf Priest to join the ranks of the Deathwatch. Yet, the Chapter was present at the Conclave of Orphite IV, and the Apocryphon Oath means as much to the Sons of Russ as to any other of the Chapters that ratified the conclave. Space Wolves have been undertaking the Long Watch for millennia, so how might a Wolf Priest instruct and guide his charges if he too has not done so? A rare few Wolf Priests take the Apocryphon Oath, often early in their careers, in order that they might become adept at fighting the many foes the Deathwatch must
-
-62
 
 face. In the ranks of the Deathwatch, the Wolf Priest faces enemies he might never otherwise have encountered, and in so doing earns great wisdom to pass on to his charges on his return to his Chapter. In accepting a Wolf Priest into his Watch Fortress, a Watch Commander gains the services of an individual of unique skill and ability. His knowledge of both the apothecary’s arts and the duties of the Chaplain are of course valuable, but there is far more to it than that. The greatest of Wolf Priests are able to extend their ministrations to all of the Battle-Brothers they serve alongside, inspiring each and every one to epic deeds of courage worthy of the greatest heroes of the Space Wolves and of the Adeptus Astartes as a whole.
 
@@ -1570,8 +1450,6 @@ Brothers within Support Range of the Wolf Priest gain the Fearless Talent, and t
 
 The Wolf Priest has seen much and learned much, and now passes that hard-won insight to his Battle-Brothers. Many of the oldest Wolf Priests have seen the lives of heroes pass before them, and given guidance to virtually peerless warriors during their youth. While in Squad Mode, all of those in Support Range of the Wolf Priest add +10 to all Tests made with any Skill which the Wolf Priest is trained in. Additionally, the Wolf
 
-63
-
 <!-- page 65 -->
 
 Priest may spend a Fate Point on behalf of any other member of the Kill-Team within Support Range, granting one of the normal benefits of spending a Fate Point to that character.
@@ -1602,8 +1480,6 @@ Similar in purpose to the Rosarius amulets worn by Chaplains and high-ranking me
 
 As much as they are the spiritual guardians of the Space Wolves, Wolf Priests also guard over the physical wellbeing and genetic legacy of their brethren, and require tools necessary for that vital role. Unlike the Apothecaries of other Chapters, Wolf Priests do not carry complex Narthecium arrays, but prefer instead to bear an assortment of potions, balms and herbal cures and a vicious-looking multi-bladed tool known as the Fang of Morkai. The Fang of Morkai functions exactly as a Reductor (page 175 of the Deathwatch rulebook), while the assorted medicines are sufficient to remove any penalty for attempting a Medicae Test without appropriate tools.
 
-64
-
 <!-- page 66 -->
 
 Table 2–11: Space Wolves Additional Pasts
@@ -1630,8 +1506,6 @@ Ancient History: Long ago, at the outset of a glorious campaign in which your Gr
 
 5
 
-65
-
 <!-- page 67 -->
 
 #### saga of the warrior Born
@@ -1649,8 +1523,6 @@ The following Squad Mode abilities are unique to characters drawn from the Space
 #### space wolves attack pattern: the hunt
 
 Action: Free Action Cost: 1 Sustained: No Effects: The Wolves of Fenris hunt. If nothing else can be said of the Space Wolves’ way of war, it is that they hunt. With raw aggression tempered by ruthless cunning and surprising discipline, the Space Wolves are not the savage berserkers many take them to be, but rather circumspect and cruel predators, closing upon their foes intimidatingly, striking only at the moment their foe is at their weakest. The Battle-Brother may call the Hunt at the start of any combat, requiring a Full Action during his first Turn. The Battle- Brother and any of those in Support Range may immediately move up to their Agility Bonus in metres towards the enemy, and make a Challenging (+0) Intimidate Test. If one or more of these Tests is passed, any enemies attacked before the start of the Battle-Brother’s next turn suffer a penalty on all Dodge and Parry Tests equal to –5x the number of Intimidate Tests passed. Improvements: If the Battle-Brother is Rank 4 or above, the Battle-Brother and those in support range may move up to twice their Agility Bonus in metres.
-
-66
 
 #### space wolves defensive stance: Counter-Charge
 
@@ -1672,8 +1544,6 @@ he Ultramarines are by far the best known and most celebrated Adeptus Astartes C
 
 In committing his wisdom to the first volumes of the Codex Astartes, Guiliman must have known that he would not see his most cherished ambitions fulfilled. After all, none had ever imagined that a Primarch might know death, but the Heresy had seen several slain or otherwise lost, and in the years that followed more would suffer similar fates. When Guiliman was lost to the Imperium, he left behind him countless works of wisdom and insight, and the greatest of these was the Codex Astartes. Though the Imperium would again rise to heights rivalling those of the Great Crusade, and descend to depths of despair as dark as the Horus Heresy, Roboute Guilliman’s wisdom would prevail. The Ultramarines were and are the guardians of that wisdom, and the exemplars of all their Primarch embodied. The Codex Astartes has become a holy text, a blueprint describing the ideals by which the majority of Chapters organise themselves, fight, recruit, train, and operate.
 
-67
-
 <!-- page 69 -->
 
 ## ChampioNs of ultramar
@@ -1683,8 +1553,6 @@ The Ultramarines rule over a region of space called Ultramar, an autonomous real
 ## ultramariNes iN the JeriCho reaCh
 
 In the year 817.M41, the Ultramarines are engaged in another period of rebuilding, for the Battle of Macragge is fresh in their memory and the Chapter sustained grievous losses in defeating Hive Fleet Behemoth. The Ultramarines lost the entirety of their 1st Company in the defence of their home world’s polar defence fortresses, and other companies suffered many casualties too. Replacing such losses takes time, especially in the case of the elite 1st Company. The Ultramarines could have resorted to haste in rebuilding their numbers, perhaps accepting neophytes who might otherwise have failed the initiation rites and expediting implantation processes that normally take many years to complete. But the Ultramarines hold themselves to the very highest standards, and they did not hurry the process, preferring to maintain the traditions set down by their Primarch 10,000 years ago. Now, the Chapter approaches full strength once more, the 10th Company producing fully-fledged initiates and the Forge producing steel clad machineries of destruction with renewed vigour. The Jericho Reach is well within the Chapter’s gaze, and the vanguard tendrils of Hive Fleet Dagon already being
-
-68
 
 studied. It is likely that the Chamber of Vigilance and the Chapter officers of the Ultramarines are in communication with one another, and that a sizable force has been earmarked for dispatch to the Reach when it attains full combat effectiveness. The Ultramarines have many Battle-Brothers to avenge, and the Tyranids of Hive Fleet Dagon must soon know their wrath.
 
@@ -1708,8 +1576,6 @@ Requirements: Ultramarines only, Rank 1 only Cost: 1,000xp Tyrannic War Veterans
 
 In the decades since the First Tyrannic War, those who survived have passed on the grim lessons they have learnt to those who have not faced the Great Devourer. It has, since the earliest days of their impromptu brotherhood, been a tradition of the Tyrannic War Veterans to teach as much as to fight, spreading hard-won insight amongst Astartes of every Chapter, and to swear the Apocryphon Oath is one more route for this knowledge to be passed on. A Tyrannic War Veteran in Squad Mode may attempt to impart his knowledge and insight to his squad, his words guiding their deeds. The Battle-Brother may attempt to impart any Talent from the Tyrannic War Veteran Advances list, below, which is listed in italics and which the
 
-69
-
 <!-- page 71 -->
 
 Table 2–12: Tyrannic War Veteran Advances
@@ -1721,8 +1587,6 @@ Battle-Brother has purchased. This requires a Full-Round Action and costs a sing
 #### New talent: tyrannic war stratagem
 
 Talent Groups: Bulwark, Cleansing Flame, Grenadier, Master of Venoms, Slaughter the Swarm, Withdraw The Battle-Brother’s hard-won experience against the Tyranids has resulted in him mastering, or in some cases even devising, a variety of unusual strategies intended to combat the unique menace of the Great Devourer. The Battle-Brother gains a +10 bonus on all Tactics Tests that relate specifically to combating the Tyranids, and gains a single one of the Stratagems described below. This Talent may be purchased multiple times, each time requiring that a different Stratagem be selected. The bonus to Tactics Tests remains at +10 no matter how many times the Talent is purchased. Bulwark: The Battle-Brother has stood his ground in the face of endless swarms of Tyranids, a veritable sea of claws, teeth and chitin crashing against him. When fighting against a Horde, the Battle-Brother may attempt to Parry melee attacks, but suffers a penalty equal to half the Horde’s Magnitude (rounding up) on the Test, due to the sheer number of creatures attacking. Cleansing Flame: The agility of many Tyranids is startling, permitting them to evade even the burning jets of promethium produced by Flamer weaponry, but the Battle-Brother is wise to their trickery. Any creature attempting an Agility Test to avoid being hit by a Flame weapon must re-roll successful Tests. Against Hordes of Tyranids, the amount of random Magnitude damage dealt by a Flame weapon may be rolled twice, selecting the highest result. Grenadier: Amongst the best-known of the stratagems devised by the Tyrannic War Veterans, the use of Krak
-
-70
 
 Grenades to slay monstrous foes in melee is a risky but rewarding tactic. The Battle-Brother may use a Krak Grenade as his chosen weapon for any Charge Attack, Standard Attack or All-Out Attack action, suffering a –20 penalty to hit due to the difficulty of the attack. However, if the attack roll succeeds, the Battle-Brother deals the normal damage of an Astartes Krak Grenade (with its associated Pen value), adding +1 to the Pen for every Degree of Success on the attack roll (to represent the grenade being thrust into vulnerable points in the creature’s carapace). Master of Venoms: Typically, any poison employed against Tyranids will be useless against the following generation of creatures, rendering commonly-used toxins largely irrelevant against the Tyranids. The Battle-Brother may concoct a new toxin during the preparation phase of a mission, which will be effective against the Tyranids for a time. For the duration of the mission, a single non-powered weapon (i.e., not a chainsword, power sword, force weapon, etc) may be given the Toxic quality, and he may requisition special poisondelivery bolter shells for 5 requisition per clip, which deal –2 damage but gain the Toxic quality. All weapons the Battle- Brother wields with the Toxic quality may affect Tyranids in spite of their normal immunity to poisons. Slaughter the Swarm: The seething, endless tides of lesser Tyranids are a struggle to deal with even using massive firepower, but the Battle-Brother has learned to place his shots for maximum effect. When calculating the number of hits inflicted against a Horde, the Battle-Brother scores a number of bonus hits (after all other modifiers) equal to either his Intelligence Bonus or his Perception Bonus (whichever is higher). Withdraw: The terrifying onslaught of swift creatures such as Genestealers is deadly even to the Astartes, and many warriors have fallen to the razor-sharp talons of these creatures. Those who survive such attacks learn the value of evasion at all costs, hurling themselves beyond the reach of those deadly claws. The Battle-Brother, if engaged in melee, may attempt to disengage from combat when Dodging by taking a –20 penalty on the Dodge Test. If the Test is successful, the Battle-Brother moves his Agility Bonus in metres and is prone, but no longer in melee.
 
@@ -1738,8 +1602,6 @@ for the Ultramarines, and considered itself honour bound to inform the Chapter. 
 
 Requirements: Ultramarines only, Rank 6+, Renown 80+, WS 50+, must have the Duty Unto Death and Exemplar of Honour Talents, may not be a Librarian, Apothecary or Techmarine. Cost: 5,000xp
 
-71
-
 <!-- page 73 -->
 
 Table 2–13: Honour Guard Advances
@@ -1753,8 +1615,6 @@ Honour Guard gain Artificer Armour as standard issue wargear (see page 28 of the
 #### tHe HonoUred FeW
 
 The Ultramarines are not the only Chapter to possess an Honour Guard—indeed, there are a great many Chapters who have warriors of this calibre amongst their number, often serving as the personal guard and highest advisors of their Chapter’s Master, sometimes as their own unit (such as the Blood Angels’ Sanguinary Guard) or sometimes as the greatest of the Chapter’s Veteran Company. At the GM’s discretion, the Honour Guard Advanced Speciality may be made available to Astartes of Chapters other than the Ultramarines. In such instances, the GM is encouraged to alter the prerequisites, wargear and some of the available advances to suit the specific themes and inclinations of the Chapter.
-
-72
 
 #### honour guard special ability: astartes paragon
 
@@ -1796,8 +1656,6 @@ Action: Reaction Cost: 3 Sustained: No Effects: Where some Chapters cannot abide
 
 Action: Full Action Cost: 3 Sustained: Yes Effects: The Ultramarines are disinclined to stubborn, costly defence, preferring instead to adapt their stance to the situation at hand, relying on the teachings of the Codex Astartes to judge the shifting tides of battle and adjusting as required. While this ability remains in effect, the Battle- Brother and those in Support Range may gain one of the following benefits, which may be chosen when this ability is activated: +4 Armour Points from Cover, move Agility Bonus
 
-73
-
 <!-- page 75 -->
 
 metres as a Free Action, or an additional Reaction. The choice of benefit may be changed as a Half Action. Improvements: If the Battle-Brother is Rank 3 or above, the choice of benefit may be changed as a Free Action.
@@ -1836,8 +1694,6 @@ In Memoriam: You came to Watch Station Erioch on a pilgrimage, to honour the mem
 
 5
 
-74
-
 <!-- page 76 -->
 
 AlphA legion • emperor’s Children • night lords • World eAters • deAth guArd • thousAnd sons • Word BeArers • BlACk legion • iron WArriors
@@ -1852,8 +1708,6 @@ AlphA legion • emperor’s Children • night lords • World eAters • deAth
 
 hough few save the most senior of the Imperium’s masters know it, the Chaos Space Marines of the Traitor Legions were once loyal Adeptus Astartes, created by the Emperor from the genetic inheritance of the superhuman Primarchs. Throughout the Great Crusade, the galaxy-spanning conquest in which the Emperor re-united the scattered remnants of Humanity that had survived the isolation of the Age of Strife, all of the Legiones Astartes fought side by side as brothers in arms. As the crusade progressed, more of the once-lost Primarchs were united with their Legions and the greatest victories ever won by the human race were achieved. At the height of the Great Crusade, the Emperor departed from the head of his allconquering armies, bequeathing them to his favoured geneson Horus, who he named Warmaster. Returning to Terra, the Emperor set about the next phase of the establishment of the galaxy-spanning Imperium, consolidating the conquests into the foundations of a stable and prosperous society. Yet, there were those who could not, or would not accept that the age of unbound glory was all but done. Some raged against what they saw the Imperium becoming, embittered by the rise of bureaucrats and administrators where previously all that had counted was courage and strength. The Ruinous Powers whispered into the hearts of even the best of the Primarchs. Silken words and promises of ultimate power exploited the innate characteristics of each, and soon the taint was spreading through entire Legions. Martial vigour was twisted into bloodlust, perfection into obsession, cunning into guile and resolution into morbidity. Beings that had been created for conquest refused to accept any other existence, and at the very moment of the Emperor’s triumph, the nascent Imperium standing at the threshold of a golden age, all was brought crashing down, burned to ashes and trampled beneath the cloven hooves of the fiends of the warp. Warmaster Horus, once the greatest of the Primarchs, revealed the full extent of his treachery, for half of the Legions had already been tainted by his machinations and the powers of the warp. The galaxy was plunged into civil war, and brother fought brother as the Legiones Astartes clashed across countless warzones. The glories of the Great Crusade were cast aside and the fate not just of the Imperium, but of Humanity itself, hung in the balance. At the last, Horus and the Emperor faced one another aboard the traitor’s battle barge in orbit over Terra. Even as war consumed the home world of Mankind, the Emperor struck his gene-son down,
 
-76
-
 obliterating him utterly, but in the process sustained such wounds as only his ascension to the life-sustaining Golden Throne could fend off his death. In the aftermath of the Horus Heresy, those who had followed Warmaster Horus were thrown back. Though they had suffered bitter losses, the victors girded themselves for one final exertion, scouring the galaxy of the traitors who had caused the destruction of all they held dear. The Traitor Legions were pursued relentlessly, until finally they fled
 
 <!-- page 78 -->
@@ -1861,8 +1715,6 @@ obliterating him utterly, but in the process sustained such wounds as only his a
 where those who had remained loyal to the Emperor could not follow – the Eye of Terror. Having passed through the Cadian Gate and plunged into the vast warp/real space overlap, the Traitor Legions set about claiming what each could for itself. Where once the warriors had been united under the Warmaster’s rule, now the remnants of each Legion split asunder, each loyal only to he who could assert his dominance by strength, cruelty or the favour of the Dark Gods. The legions split into petty warbands, and each fought the next for possession of what territory, for want of a better term, it could claim within the daemon-haunted vortex of the Eye of Terror. Traitor Space Marines fought against the slavering fiends of the warp, the possession of entire Daemon Worlds the prize. At length, each of the surviving traitor Primarchs ascended to become a Daemon Prince, each coming to rule over a vast, twisted and unreal domain within the Eye of Terror. Their servants battled one another for dominance, slaves and resources, but soon they turned bitter eyes upon the hated Imperium they had come so close to destroying. It was not long before the Traitor Legions, bolstered by hordes of mutants, cultists and Daemons, came crashing through the Cadian Gate and descended upon the worlds of man, bringing untold death and destruction to the Imperium. The greatest and most devastating of these invasions are known as Black Crusades, and the mightiest of these have been led by he who was second to the Warmaster — Abaddon, called the Despoiler. Outside of the Eye of Terror, ten thousand years have passed since the calamitous days of the Horus Heresy, but time flows according to different laws within its twisted depths. For some of the members of the Traitor Legions it has only been a matter of weeks since they entered the Eye of Terror, for others it has been countless millennia. While their ranks have been swelled by successive waves of renegades throwing in their lot with the Ruinous Powers, many of those who prosecute the so-called Long War against the Imperium are those same traitors that pledged their lives to Horus and their souls to Chaos ten thousand years ago. Their hatred truly knows no bounds, and they would sink to any depth to see the Imperium of Man cast down. Traitor Legion warbands take many varied forms. In many cases, a single Traitor Space Marine has risen to dominance over vast hordes of lesser troops, leading an army of heretics, mutants, and monsters. Some are revered as kings or as prophets of the Ruinous Powers, ruling over entire worlds within the Eye of Terror or other such places subject to their brutal subjugation such as the Screaming Vortex. In other cases, small groups of veterans of the Long War band together under a powerful leader, forming themselves into a force that bears some small resemblance to the organisation of their Legion before its descent into Chaos. Such warriors fight in squads and make use of military equipment and material, and range in size from a few dozen to several hundred. Even the smallest of these Chaos Space Marine warbands is a dire threat to the Imperium, for each is composed of supremely skilled and determined warriors that harbour such hatred that they will call upon, and be granted, the powers of the warp itself in order to complete their mission.
 
 Of greater danger still are those Chaos Space Marine warlords possessed of such strength or charisma that they are able to bind together a number of warbands into a larger force. These vary enormously in size and composition, and might draw together warriors from the most infamous of Traitor Legions, often bolstered further still by lesser troops and Daemons summoned to the battlefield by unspeakable rituals of binding. The largest of these armies are likely to be able to lay waste to entire worlds, sacrificing or enslaving whole populations for the glory of Chaos. The greatest threat to the Imperium are the periodic Black Crusades. While most of these invasions spill forth through the Cadian Gate, there are other sources scattered throughout the galaxy. The Eye of Terror is the greatest, but it is not the only region where the raw stuff of the warp spills forth into the galaxy. Wherever warp storms rend and tear at the thin skein of reality, those steeped in Chaos may lurk within. Some such regions appear to be permanent phenomena, such as the Eye of Terror itself, as well as the Maelstrom and the Screaming Vortex. Other regions are more likely to be transitory, forming portals in the depths of the warp through which the Daemons of Chaos may spill forth. Others are impossible to classify, yet they represent a dire peril to real space. These include the Caradryad Warp Fault, the Hadex Anomaly, and whatever it is that lurks within the Perdus Rift. Many of the regions surrounding these features are garrisoned and fortified against potential invasion. In the case of the Hadex Anomaly a huge war is being fought to contain and control the threat. The Perdus Rift is deep within Tau space, yet even these xenos recognise the awful threat and have stationed an entire interdiction fleet to ensure that whatever horrors might emerge from the heart of the rift are halted before reaching the Sept Worlds of the Tau. However they take to battle, the Traitor Legions represent everything that the Imperium has struggled for ten millennia to defeat. Since they believe that ultimately, the galaxy will be subsumed by the warp, those who have embraced the Ruinous Powers believe they have taken the only viable course and that only they shall survive the inevitable doom of the galaxy. When combined with the eternal hatred in which the Traitor Legions hold their erstwhile brothers, nothing can ultimately stop them. Ten thousand years ago, Warmaster Horus declared that the galaxy shall burn, and as the end times draw near, that order resounds through the ages and is echoed on the frothing lips of those who would see it made a reality.
-
-77
 
 <!-- page 79 -->
 
@@ -1873,8 +1725,6 @@ Of greater danger still are those Chaos Space Marine warlords possessed of such 
 –Zacharious Cantir of the Alpha Legion W
 
 ith accounts of the Heresy the purview of the Ordo Malleus and only known to the bulk of Humanity as legend and myth, records of most of the Traitor Legions are very hard to come by. This is even more the case with the Alpha Legion, because the 20th Legion embraced misdirection and stealth as its primary means of conducting war. The Alpha Legion was the last of the Legionnes Astartes to be united with its Primarch, only serving under him for a few decades before the Horus Heresy erupted. The Legion was known as secretive in the extreme, favouring cunning ruses and clandestine deployments, and as such very little is known of its deeds. While most accounts involving the Traitor Legions are unreliable, those that mention the Alpha Legion are regarded by most savants with outright scepticism. The misinformation surrounding the Alpha Legion even extends to the nature and identity of its Primarch. Known by the cipher “Alpharius,” very little is known of the legion’s Primarch besides his genius in implementing the most cunning of stratagems and tactics. It is said that Alpharius revelled in fighting in such a manner that his enemies only ever realised they were under attack at the very last moment. Such tactics are said to range from conventional flank attacks timed to strike at the precise moment when they would precipitate the enemy’s complete collapse, to extended campaigns of infiltration, exploitation of partisan groups, undermining enemy command and control assets and spreading fear and suspicion through compromised communication networks. As Space Marines, the Alpha Legion was entirely capable of conducting the full range of military operations normally associated with these elite, super human warriors. However, it appears that Alpharius and his warriors were disposed towards the use of the stealth and guile, preferring such tactics to more mundane approaches to war. This is said to have caused acrimony between Alpharius and Roboute Guiliman when the Alpha Legion was tasked with conquering the world of Tesstra Prime. The 20th Legion executed a masterful campaign in which every possible ruse and stratagem was utilised and the enemy defeated before he even realised he was fighting for his very existence, by which time he had suffered an estimated 90% losses. The Primarch of the Ultramarines declared the campaign a grand waste of time and resources, claiming the target world could have been taken far quicker by conventional means. Alpharius replied that such an approach would have been “too easy,” a view that Horus alone shared with him. The Alpha Legion is known to have taken part in the galaxy-spanning disaster that was the Horus Heresy, though as ever, its exact role is unclear. One thing is for certain, the 20th Legion was present at the Drop Site Massacres at Istvaan V, fighting in the second wave as one of the three Legions that only revealed their true colours when the savagely mauled Raven Guard, Salamanders and Iron Hands
-
-78
 
 were falling back to the drop zone. Aside from this action, the Alpha Legion is largely absent from what accounts of the Horus Heresy remain, only cropping up in a handful of places and often in contradictory fashion. The annals of the Space Wolves and White Scars both record battles against the Alpha Legion, and it appears that Alpharius revelled in the battles he fought against his erstwhile brothers. Yet, at the same time, he pursued his own strategy. Even after Horus was defeated at the Siege of Terra, the Alpha Legion continued fighting, all the while working its way towards the galactic east. As such, the legion was not pursued into the Eye of Terror as so many others were, but became embroiled in a series of bitter confrontations against the Ultramarines, who themselves had been engaged in that region when the Warmaster had attacked Terra. Battle was joined at Eskrador, where the Ultramarines Primarch Roboute Guiliman proved himself the greatest of strategists when he predicted that the Alpha Legion would believe they could foresee the tactics he would utilise in the coming battle. For perhaps the only time in his life, Guiliman acted contrary to his own firmly held military doctrines, and it was Alpharius who walked into a trap. The two Primarchs faced one another in battle and Alpharius was defeated, precipitating the collapse of the entire Alpha Legion. Or so it at first appeared. Having burned the traitor Primarch’s body on a great pyre, Guiliman led his legion against the remnants of the Alpha Legion, only to discover that far from collapsing, the legion was mounting a series of cunning and often devastating counter-strikes. After days of bitter fighting, Guiliman gave up hope of an honourable victory and departed Eskrador, ordering a massive orbital bombardment to finish the survivors off. Some have claimed that the entire battle was some grand ploy, though to what end none can say. Certainly, the Alpha Legion fought in the manner of the mythical beast that adorns their armour – the hydra – for each time one head is cut off, another moves in to replace it.
 
@@ -1894,8 +1744,6 @@ he Emperor’s Children Traitor Legion exists for no other purpose but to exceed
 
 assigned was the Lunar Wolves, the Legion of Horus, and Fulgrim could not have had a better companion at whose side to master the arts of warfare. From the earliest days of its service to the Great Crusade, the nascent Legion was recognised for its drive to attain perfection in all its deeds. It was in recognition of this drive that the Emperor granted the warriors of the Legion the right to bear the Imperial eagle upon their chest armour, a unique honour at that time. In recognition that the Emperor was the very pinnacle of the perfection Fulgrim aspired to, the Legion was named the Emperor’s Children, a title it retained even after the calamitous events of the Horus Heresy. Some would say that it was Fulgrim’s impossible desire to attain perfection in all that he did that ultimately led him and his Legion into the service of Slaanesh. The exact circumstances of Fulgrim’s fall are all but lost to history, but certainly, Horus must have appealed to his refined sensibilities and stoked the fire of what, in retrospect, was an increasingly disturbing quest to attain otherwise unattainable heights of sensation. Gifted with the physique and intellect of a Primarch, no endeavour was beyond Fulgrim’s attainment. Having mastered every strategy and tactic of war, he sought ever more esoteric pursuits, turning his hand to every creative pursuit imaginable, from poetry to sculpture. As his soul was slowly poisoned by the insidious taint of the Prince of Chaos, Fulgrim’s passions grew ever darker and his drives ever more extreme. At the last, acting at the behest of Horus, he attempted to persuade his brother Primarch Ferrus Mannus of the Iron Hands Legion that factions within the nascent Imperium were aligning themselves against him and his kin, resulting in a bitter confrontation between erstwhile brothers. Though Ferrus survived the confrontation, the reward for Fulgrim was damnation, setting him well and truly upon the road that led to the Emperor’s Children siding with the traitors at Istvaan V, and ultimately to Terra. Though the Emperor’s Children were present at the assault on the home world of Mankind, they were not numbered amongst the formations that assaulted the mighty fortifications erected by Rogal Dorn, Primarch of the Imperial Fists Legion, to defend the Emperor’s Palace. While the World Eaters and other Traitor Legions launched assault after assault upon the palace, the Emperor’s Children are said to have laid waste to the surrounding city, slaughtering untold
 
-79
-
 <!-- page 81 -->
 
 thousands, perhaps even millions, of the Emperor’s subjects in an orgy of unfettered cruelty. Some have even suggested that the Emperor’s Children were using the unprecedented violence of the Siege of Terra to slay sufficient victims to render their vital fluids into some abominable distillation, a stimulant that would grant them access to previously unheard of heights of sensation. In the end, the Siege of Terra was lifted when the Emperor slew the arch-traitor Horus, and the Emperor’s Children were driven from Terra along with the rest of the Traitors. Leaving a trail of desecrated worlds and violated populations, the Emperor’s Children joined the ranks of those Legions taking refuge from the Imperium’s wrath within the Eye of Terror, beginning a new and devastating series of wars against their erstwhile allies.
@@ -1907,8 +1755,6 @@ The history of the Emperor’s Children in the period that followed the defeat o
 ## emperor’s children in the Jericho reAch
 
 A number of groups from the Emperor’s Children Traitor Legion are known to be operating within the warzones of the Jericho Reach, notably the most fiercely contested battlefields of the Cellebos Warzone. Most accounts agree that the Legion is not present as a coherent force, but in smaller groups attaching themselves to larger Chaos forces. A number of Ordo Malleus Inquisitors have postulated that these groups are not following any set agenda or strategy, but are instead simply seeking out the most extreme sensations to be found when war is unleashed on the scale that has engulfed the Jericho Reach. Who can imagine what abominable extremes the Emperor’s Children might find upon battlefields that engulf entire worlds, where millions-strong armies clash and death on a scale rarely seen is a daily occurrence?
-
-80
 
 ## Night Lords
 
@@ -1928,8 +1774,6 @@ Instead, he met his end at the hand of an assassin of the Callidus Temple. It is
 
 Since the time of Horus Heresy, the Night Lords have spread terror and bloodshed the length and breadth of the galaxy. It is said that some Night Lords sorcerers continue to experience the same bleak visions that plagued their Primarch, foretellings of the worst of all possible futures. It appears that the Night Lords seek to bring about such futures, for they stop at nothing to sow death and destruction with no discernable strategy. Through acts of unspeakable evil, the Night Lords sow dread and despair across entire sectors, the psychological value of their deeds far outweighing the military reality. The Night Lords are known to be active in the Jericho Reach, a fact that is a grand irony. For it was the Night Lords Legion, alongside the Ultramarines, that first conquered the region for Mankind during the Great Crusade. It is not known whether the Traitors were active there during the long age in which the Reach was isolated from the Imperium, and today they are largely known by the aftermath of their deeds rather than any overt presence. None in the crusade’s high command can say for certain if the Night Lords have any strategic objective in mind, or if they are there simply to spread terror and bloodshed in the name of their doomed visionary of a Primarch. Whatever the case, the Deathwatch are sworn to oppose them as they are all other enemies of the Imperium, and will stop at nothing until they are defeated.
 
-81
-
 <!-- page 83 -->
 
 ## World Eaters
@@ -1939,8 +1783,6 @@ Since the time of Horus Heresy, the Night Lords have spread terror and bloodshed
 -Battle cry of the World Eaters Traitor Legion T
 
 he World Eaters were known from their very inception as the most brutal and direct of assault troops. Their fearsome doctrine very much the result of the early life of their Primarch. Angron was raised on an unnamed world as a slave-warrior, driven by a cranial implant into savage bouts of uncontrollable violence for the entertainment of the masses. But Angron did not remain a slave for long, for he was possessed of the indomitable will of a Primarch, and he rallied his fellow gladiators to break the chains of their bondage, slay their oppressors and escape to freedom. Having led his army of escaped slave-warriors into the mountains, Angron found himself hunted relentlessly, until only a thousand or so of his companions survived, cornered by five entire armies of the planet’s overseers. Determined to sell their lives dearly, Angron and his warriors dug their own graves, a signal to the enemy that no quarter would be asked and the fight would be to the death. But Angron was not to fall the following morning, for it transpired that the Emperor had been observing his deeds from orbit. The Emperor came before his long lost gene-son and told him, as he had the other Primarchs, of the purpose for which he was created. Yet Angron rejected the Emperor’s words, determined instead to fight and to die at the side of his fellow slave-warriors. As the sun rose and the encircling armies closed on Angron’s band of warriors, the Emperor saw that not even a mighty Primarch could prevail against such odds. As battle was joined, the Primarch was teleported to the Emperor’s vessel, and though he was saved from certain death, he never forgave his gene-father for what he would forever view as a gross betrayal of a warrior’s vows to his battle-kin. Taking his position as Primarch of the World Eaters Legion, Angron instigated a program of replicating the cranial implants he himself had been fitted with as a slave-warrior, knowing that the devices granted such advantages in speed, aggression and strength that no enemy in the galaxy could stand before his Legion once all had received them. Yet, it was soon found that the implants were based on lost technology of which the Mechanicum was ignorant, and while they used Angron’s own implant as a template, they were never able to fully recreate it. Nevertheless, the Mechanicum did succeed in creating devices that greatly boosted the abilities of the bearer, making him stronger and even more aggressive than he already was. The World Eaters became the most effective shock troops in the Imperium’s armies, proving time and again that none could stand before them. Yet, the glories came at a price, for the aggression unlocked by the implants proved all but impossible to temper once given full reign, and at Ghenna, an entire planetary population was butchered in a single night by World Eaters unable or unwilling to deny the bloodlust unleashed by the implants. Angron was censured, and ordered by the Emperor to cease the practise of implanting his warriors in such a way, yet he continued regardless.
-
-82
 
 When the Horus Heresy erupted, Angron’s Legion was at the very forefront of the bloodshed. Most notably, the World Eaters led the assault upon the walls of the Emperor’s palace, taking the breach with no regards to their own losses. By this point, the World Eaters had given full vent to their most destructive urges. While Angron had once been a great man possessed of a fearsome sense of martial pride and honour, now he was a frothing, blood-soaked berserker, as were his warriors. Any reason that had survived the implant process was driven from their minds, replaced with the will of Khorne, the Blood God. It is said that when the Emperor defeated Horus and the hordes of Chaos assaulting Terra were finally routed, the World Eaters were the last of their number to quit the field of battle. None can say how close the World Eaters came to destroying the palace, or whether they would have come face to face with the Emperor himself had not Horus lowered the shields of his battle barge, precipitating the final confrontation in orbit.
 
@@ -1976,8 +1818,6 @@ Speed: 6/12/18/36 Wounds: 40 Skills: Awareness (Per), Command (Fel) +20, Dodge (
 
 The Headsman’s Tally: To be named as a target of the Headsman’s ire is a truly horrifying prospect, for to date, none who have been so named have escaped their fate. The Headsman may only have one target at a time, and may not announce another until his boast is fulfilled and his victim’s skull laid before the Brass Throne of Khorne. When the name becomes known, the Headsman’s Fear rating is increased to 3 (Horrifying), while to the actual named target it becomes 4 (Terrifying).
 
-83
-
 <!-- page 85 -->
 
 ## Death Guard
@@ -1987,8 +1827,6 @@ The Headsman’s Tally: To be named as a target of the Headsman’s ire is a tru
 -Kulvain Hestarius of the Death Guard T
 
 he Death Guard are a Traitor Legion entirely steeped in the power of Nurgle, the God of Plagues, their very essence the epitome of all that vile Chaos Power stands for. Their bodies are hives of filth and decay, their flesh eternally rotting away even as it is renewed by the ceaseless process of death and rebirth. Once, however, the Death Guard were the strongest and most resilient of all of the Emperor’s Legions, the inheritors of the Primarch Mortarion in whose genetic image they were created. Mortarion grew to maturity on the world of Barbarus, a planet steeped in a toxic miasma where the human population cowered in the dark lowlands, fearful of the overlords that preyed upon them from their mountaintop keeps deep within the fog. History does not record who or what these beings truly were, but it is certain they were more than, or at least other than, human. For one, they were able to breath the deadly gases that make up the atmosphere, getting ever more deadly the higher the altitude, but they are said to have displayed other abilities too. The abominable masters of Barbarus were somehow able to enslave or dominate the flesh of the dead, and they preyed upon the cringing natives in the valleys below, ever needful of raw material to fuel the endless wars they fought against one another. The infant Primarch was raised by one such overlord, who taught him the ways of war, yet would not answer his questions regarding the people who dwelled in the lowlands. When Mortarion defied his master and descended through the fog, which as a superhuman Primarch he could breath, he found people, like himself, if weaker and existing in perpetual terror of the overlords who preyed upon them each night. Though they were initially suspicious of him, Mortarion proved himself one of their kind, and moulded them into an army that at first defied the hunting parties of the overlords, and then turned the tables upon them. At length, the only one left was he who had been Mortarion’s master, residing so high in the toxic strata that not even Mortarion could pursue him. When the Emperor came to Barbarus, the people greeted him as their saviour, yet Mortarion was jealous and resentful of the adulation heaped upon this perfect stranger. Though his people could see that the Emperor was the Primarch’s sire, he himself saw only the differences. Where the stranger was noble of form and tanned of skin, Mortarion was pale and gaunt. When he refused to join him, the Master of Mankind issued Mortarion a challenge – if the Primarch could defeat the last overlord of Barbarus, the Emperor would depart. If he could not, Mortarion must accept his fate and join the Great Crusade. Mortarion accepted the Emperor’s challenge and ascended into the toxic clouds, higher than he had ever travelled before. At length, he reached the grim keep of his former master and raged for the overlord to face him. Yet, even the Primarch’s superhumanly enhanced body could not withstand the toxic
-
-84
 
 atmosphere, but as he succumbed, he saw the golden figure of the Emperor step between him and the overlord, entirely unaffected by the poisonous air. With a single stroke of his mighty blade, the Emperor felled the last overlord, and Mortarion acceded to his fate. Once the Primarch was united with his Legion, it was found that the Death Guard, as they became known, were amongst the most resolute and resilient of all the Legions. Mortarion’s warriors were ever to be found at the centre of the battle line, their strength and determination the inheritance of their Primarch, making them the unbreakable core of any army of conquest. When the Horus Heresy plunged the galaxy into civil war, the warriors of the Death Guard found themselves becalmed in the warp and assailed by warp-born plagues so virulent that not even their legendary resilience could withstand them. Soon, the entire Legion was beset by a sickness that bloated their bellies with corpse gas, caused flesh to slough from their bodies and made these strongest and toughest of warriors into crippled wretches assailed by delirium. Though none can say exactly what forces acted upon the soul of the Primarch of the Death Guard, whether he was already damned or whether he made his pact in some state of fever, he must have called out for deliverance, and his call must have been answered. When finally the Death Guard Legion’s fleet emerged from the warp, its vessels and its warriors were entirely changed. The oncegleaming white and grey armour was stained with filth, and the noble warriors were transformed into walking hives of death and abomination. Worse still, the “Plague Marines” of the Death Guard were now hosts for the most virulent afflictions that their new patron, the Plague God Nurgle, could concoct. Condemned to a deathless state of decay, the Death Guard would spread their pestilent diseases the length and breadth of the galaxy for the greater glory of Chaos.
 
@@ -2022,8 +1860,6 @@ Speed: 5/10/15/30 Wounds: 48 Skills: Awareness (Per), Command (Fel) +20, Dodge (
 
 Cloud of Corruption: Ussax is surrounded by a thick, black cloud of bloated flies. All those within 30 metres take a –20 penalty to Weapon Skill and Ballistic Skill Tests as an impenetrable cloud of vile flies descends upon them.
 
-85
-
 <!-- page 87 -->
 
 ## Thousand Sons
@@ -2033,8 +1869,6 @@ Cloud of Corruption: Ussax is surrounded by a thick, black cloud of bloated flie
 -Proclamation of Magnus the Red T
 
 he Thousand Sons are the scions of the Primarch Magnus, the copper-skinned cyclops whose thirst for knowledge in all its forms led ultimately to damnation and an eternity of servitude to Tzeentch, the Chaos God known as the Changer of the Ways. When the Primarchs were scattered throughout the galaxy, Magnus found himself coming to rest upon the distant, isolated colony world of Prospero. It was perhaps fortunate that a being that many societies would have denounced as a mutant came to such a place. Prospero’s only inhabitants were a population of outcast scholars and mystics, who had long since fled the galaxy at large to establish a refuge where they could practise the arts of the psyker. Raised by such scholars, Magnus learned and mastered every one of their arts, soon surpassing them in every regard. The Primarch turned from pupil to master, his fearsomely powerful mind able to manipulate the raw power of the warp in ways no others could. By the time the Emperor located his long lost son, Magnus was privy to every secret the libraries of Prospero could offer. He yearned to learn more, and in his sire found the only being with more psychic potential than he. Accepting command of the Legion created using his own gene-stock, Magnus took his place in the Great Crusade, and utilised his puissant skills for the good of all Mankind. But all was not well with this state of affairs, for the Imperium had been envisaged as an end to the superstitions that had benighted the isolated worlds of Mankind for so many long millennia. The worship of deities and fallacious spiritual doctrines was denounced by the Emperor’s Iterators, who preached a new age of reason fuelled by the potential of humanity itself. Sorcery had no place in such a society, yet was not the Emperor the greatest of all psykers? A great debate raged in the upper echelons of the nascent Imperium, driven by the need to explain and harness the phenomenon of psychic power whilst putting an end to sorcery and superstition. While still comparatively rare, the number of humans being born with latent psychic powers was increasing, though it was nowhere near so prevalent as it is in the 41st Millennium. The phenomenon proved all but impossible to explain using the empirical reasoning on which the Imperium was being built, and eventually, a great convocation of the highest ranked and wisest counsellors in the Imperium was called. At the Council of Nikaea, those who denounced the use of psychic powers stated their case, the Emperor himself enthroned in judgement. At length, Magnus came before the council, and gifted as he was of the intellect and charisma of a Primarch, he refuted each of their points. Furthermore, Magnus stated convincingly his belief that no knowledge was in itself forbidden, so long as the scholar used it wisely. Both parties having made their cases and the judgement appearing to hang
-
-86
 
 in the balance, it was a proposal from a group of Space Marine Librarians that broke the impasse. The Emperor heard their compromise proposal, and accepted it. The pursuit of psychic powers would be severely limited and strictly controlled, and any incarnation of ritual, superstition or incantation outlawed entirely. Magnus was furious, for the Emperor’s pronouncement severely curtailed his Legion’s activities, and denied them the use of their most potent weapons of war. And so the Great Crusade continued onwards, but it later became apparent that Magnus had not ceased the pursuit of the forbidden arts at all, but rather had continued it beyond the sight of his peers. Most opposed of all his Brother Primarchs was Leman Russ, who regarded any form of guile used to defeat an enemy as a form of cowardice, and even after the pronouncements of Nikaea, a bitter resentment smouldered between the Legions. It was during the opening phase of the Horus Heresy that this resentment exploded into something far worse, with tragic consequences for the Imperium.
 
@@ -2051,8 +1885,6 @@ warp arced from the roiling clouds, each striking a Battle- Brother of the Thous
 ## thousAnd sons in the Jericho reAch
 
 The extent of Magnus’ gaze must be great indeed, for it has even fallen upon the Jericho Reach, the war torn worlds attracting his fell attentions. A number of Thousand Sons Sorcerers have been faced, most notably in the Cellebos Warzone but on numerous worlds surrounding the Hadex Anomaly too. Often, these Sorcerers appear to be present individually, lending their awesome powers to whatever force promises the most in return. In other instances, they have been seen leading squads of Thousand Sons Chaos Space Marines, greatly bolstering their allies’ battlefield potential. On at least a dozen battlefields, notably those closest to the Hadex Anomaly, they have been encountered grouped into cabals, pooling their fell powers and enacting rituals that have unleashed unprecedented devastation upon the worlds of the Jericho Reach. Such practises have not escaped the notice of those Battle-Brothers of the Space Wolves Chapter operating in the region, many of whom have vowed that a reckoning is forthcoming. Certainly, the Thousand Sons appear quite prepared to face their ancient rivals once more.
-
-87
 
 <!-- page 89 -->
 
@@ -2071,8 +1903,6 @@ Speed: 5/10/15/30 Wounds: 36 Skills: Awareness (Per), Command (Fel) +20, Ciphers
 #### using Atum sun of the thousAnd sons
 
 Atum Sum is the type of character that the GM can use to confound the players at every turn, and the less they know about his mission or agenda the better. He can be used as an ongoing nemesis who they encounter on numerous occasions whilst pursuing other missions, especially if those missions take them into the space surrounding the Hadex Anomaly.
-
-88
 
 #### psyChiC poWer: WArptime
 
@@ -2096,8 +1926,6 @@ he Word Bearers are the scions of the Primarch Lorgar, the dark apostle of Chaos
 
 counted a god, had denounced his own divinity, denying the tenets of the faith in which Lorgar had been raised. Confronted by the possibility that the word was false, Lorgar may have sought other meanings within it, and other beings that might serve in the place of the god he had believed in. In the Ruinous Powers, Lorgar found such beings, and the truth was revealed to him. The Emperor had been truthful when he had stated that he was no god, but Lorgar saw that the Master of Mankind had told the very worst of lies when he claimed that no such beings existed. The opposite was true, Lorgar discovered, the warp filled with beings whose power was incalculably greater. Such eternal truths as only a Primarch could bear were revealed to Lorgar, including, some say, the awful reality of the Fall of the Eldar. Thus were sown the seeds of the Heresy, and Lorgar determined that in order to avoid the fate that the weakling Eldar had brought upon themselves at the moment of the creation of the Eye of Terror and the birth of Slaanesh, Humanity must embrace Chaos in all its glory. Only then, Lorgar knew, would Humanity ascend to the pinnacle of existence in a universe reshaped in the boundless image of the warp. Possessed of this new knowledge, Lorgar returned to the Great Crusade. Where previously the Word Bearers had been criticised for their slow progress, enforced by their drive to cast down primitive idols and replace them with those of the Emperor, now their rate of conquest was prodigious. How many cultures brought into compliance in this closing phase of the Great Crusade were in fact turned to the worship of Chaos may never be known, nor the extent to which the pernicious influence of Lorgar’s Word was responsible for the corruption of the other Legions. Whatever the truth, the Word Bearers stood by the Warmaster’s side when he renounced his loyalty to the Emperor, and they fought at the very forefront of many of the battles of the Horus Heresy. When battle was truly joined, it was towards the Ultramarines Legion that the Word Bearers turned the greatest extent of their ire. Jealous of the favour they believed the Emperor to have unjustly shown Guilliman’s Legion, the Word Bearers set in motion plans laid down years before. At Calth, a world in the Ultramarines’ domain of Ultramar, the full fury of the Word Bearers was unleashed, and it was only after much death and destruction that the Legion was repulsed. Though it can never be conclusively proven, it appears that Lorgar’s intentions in committing so completely to attacking the Ultramarines was not entirely based on jealousy. In so doing, the Word Bearers tied up the single biggest Legion at a time when it was most needed. When the Warmaster’s armies closed upon Terra, the Ultramarines were thousands of light years away and unable to intervene until events were all but decided.
 
-89
-
 <!-- page 91 -->
 
 ## dArk Apostles
@@ -2107,8 +1935,6 @@ In the aftermath of the Warmaster’s defeat, the Word Bearers retreated to the 
 ## Word beArers in the Jericho reAch
 
 Though the upper echelons of the crusade have yet to fully accept or confirm it, it is supposed by many that the Word Bearers are the dominant Traitor Legion operating within the numerous warzones of the Jericho Reach. Given the massive number of worlds opening enthralled to Chaos, where worship of dark gods is practised on a planet-wide scale, it is perhaps not surprising that the Word Bearers might be drawn to such a place. It has been noted that the Traitor Legion rarely takes to the field as a single body, but instead that individual leaders and squads act as demagogues and even idols to the vast armies of mutants and heretics opposing the advance of the Achilus Crusade. It appears that under the dominance of even a single dark apostle of the Word Bearers Traitor Legion, countless thousands, even millions of cultists, heretics, mutants and abominations will throw themselves upon the swords, or before the guns of their enemies, the unfettered devotions of Chaos frothing from their lips. Whether or not there exists a single lord of the Word Bearers ready to step forward as some form of dark messiah to the defiant worlds of the Jericho Reach remains to be seen. Numerous factions within the Crusade, most notably Deathwatch Battle-Brothers drawn from the Ultramarines Chapter, are keen to prepare for such a turn of events, and oppose it to the end should it transpire.
-
-90
 
 ## Black Legion
 
@@ -2132,8 +1958,6 @@ so that not a shred of its essence remained. But in defeating the Primarch, the 
 
 Several warbands drawn from the Black Legion have been sighted operating in the Jericho Reach, most in and around the Acheros Salient. One, thus far unidentified, group of Black Legion warriors has been sighted on at least twelve separate occasions operating deep within the Outer Reach, notably in the vicinity of the Slinnar Drift.
 
-91
-
 <!-- page 93 -->
 
 ## Iron Warriors
@@ -2143,8 +1967,6 @@ Several warbands drawn from the Black Legion have been sighted operating in the 
 -Credo of the Iron Warriors Traitor Legion T
 
 he Iron Warriors were the Emperor’s finest siege troops and their Primarch, Perturabo was the equal of Rogal Dorn in the arts of fortification and strategy. Yet, Perturabo felt himself side-lined by his brother Primarch, whose every proud boast was, to the master of the Iron Warriors, a barbed insult. When the Horus Heresy came, it was perhaps inevitable that the two Primarchs should find themselves on opposite sides of the galactic civil war. Perturabo grew up upon the world of Olympia, a mountainous planet divided into constantly warring citystates. The infant was found by the servants of Dammekos, the so-called Tyrant of Lochos, and raised by him as his own. The young Primarch never fully accepted his lot, and became cold and mistrustful of others. Despite his aloof demeanour, Perturabo learned from the culture in which he found himself the arts of a the siege, for Olympia’s warring city-states afforded plenty of opportunity to study both the theory and the practise of this highly specialised branch of warfare. When the Great Crusade finally reached Olympia and the Emperor told Perturabo of his place in the wider galaxy, the Primarch pledged his devotion to the fledgling Imperium, and assumed the mantle of Primarch of the Iron Warriors Legion. According to established practise, the Primarch was declared lord of the world on which he had been raised, effectively deposing his adopted father, and the Legion began the process of inducting new recruits from the most able candidates amongst its peoples. In the campaigns that followed, the Iron Warriors proved themselves amongst the most able siege troops in the Emperor’s armies. Perturabo was possessed of a keen, cold, and calculating mind well–suited to the highly technical aspects of such a style of warfare. Furthermore, he was gifted with an affinity with technology, and able to debate the finer points of the most esoteric arts with the highest placed adepts of the Mechanicum. The Iron Warriors received cross training on Mars, further refining the specialisation, until only the Imperial Fists of Rogal Dorn could equal their expertise. World after world that rejected the future espoused by the Emperor’s Iterators capitulated when confronted with the prospect of a protracted siege by the Iron Warriors, and countless worlds were brought to compliance that would otherwise have been devastated in bitter, and ultimately pointless wars. Yet, Perturabo appears to have grown ever more resentful of his role within the Great Crusade, and perhaps in an effort to prove his superiority over Dorn and others amongst his brother Primarchs, he accepted ever more arduous missions on behalf of his Legion. Worlds considered by others as unbreakable were cracked open by the methodical application of overwhelming force, yet this approach to war took a remorseless toll even on the superhuman Space Marines. Gruelling preparation culminated in brief but extreme violence, and soon the Iron Warriors came to prefer a besieged defender to defy them rather than to surrender, so
-
-92
 
 that the pent–up pressure of siege warfare could be released in the moment of his total defeat. To make matters worse, the Iron Warriors came to be utilised as garrison troops, small forces detached from the Legion and tasked with guarding the worlds they had worked so hard to bring to compliance. While other Primarchs refused point-blank to see their Legions used in such a way, Perturabo acceded, though with ever-poorer grace. As the tragic outbreak of the Horus Heresy grew closer, it appears that Perturabo was put under ever increasing pressure, and as a result the fires of his bitterness were stoked to a raging inferno. Some have postulated that it was the Warmaster himself who, time after time, engineered events and adjusted deployments to the Primarch’s detriment. Whatever the truth, events came to a head when, following the death of the Tyrant of Lochos, the people of Olympia rebelled against the rule of the Iron Warriors. Perturabo’s anger was finally unleashed, and upon his return to his home world, the Primarch enacted such fearsome vengeance that countless innocents were slaughtered and entire cities burned. In the aftermath of his vengeance, Perturabo knew utter despair, barely able to comprehend the crimes he had committed in his rage. But before he could set about righting his terrible deed, word came of the Warmaster’s virus bombing of Istvaan III, and the Iron Warriors were ordered to confront the rebels and bring them to justice. History records little of the machinations Horus must surely have enacted in order to turn the bitter Perturabo to the cause of the traitors, but whatever the truth, the Iron Warriors turned upon their brothers at Istvaan V, and in so doing sealed their damnation for all time. At last freed of the constraints that had bound him, Perturabo gave free reign to his most destructive urges, laying waste to world after world in the Warmaster’s service. While one part of the Legion turned Olympia and its surrounding systems into an empire of iron, another lent its expertise to the Siege of Terra, and at last, the sons of Perturabo could test themselves against those of Rogal Dorn. It cannot be known whether Dorn’s masterfully constructed defences would have proved the undoing of the Iron Warriors, for the Warmaster was slain before the matter could be fully determined. Those Iron Warriors that had taken part in the Siege of Terra fled to the Eye of Terror with the remainder of the Traitors, while those that had established their own empire around Olympia prepared themselves for the inevitable assault by the loyalist Legions. In a reversal of fortune typical of the grim epoch that ushered in the Age of Imperium, the Imperial Fists were amongst those who laid siege to these Iron Warriors, and while the Traitors were eventually dislodged, it was only after a decade-long campaign that culminated in them detonating their nucleonic stockpiles and reducing Olympia to a blasted waste.
 
@@ -2160,15 +1982,11 @@ he could not stand by as his brother brought about his own defeat and that of hi
 
 The Iron Warriors typically organise themselves into coherent formations called “Grand Companies,” each a large force led by a Warsmith who is an expert in siege warfare. To date, no force as large as a Grand Company has yet to be faced in the Jericho Reach, but an individual known to be a Warsmith has been reported on several occasions. It has been surmised by several Daemon Hunters attending the Chamber of Vigilance that one or more small cadres of Iron Warriors siege experts are in the early stages of lending support to those servants of Chaos holding the worlds of the Acheros Salient against the Imperial crusade. Some have voiced the concern that this turn of events might presage a massive counter-attack by the Arch Enemy forces, and that they intend to utilise the fearsome skills of the Iron Warriors by laying siege to the fortress worlds of the Iron Collar.
 
-93
-
 <!-- page 95 -->
 
 ## WArsmith koros of the iron WArriors
 
 Said to be a veteran of one thousand and one sieges, Koros is a Warsmith of the Iron Warriors Traitor Legion, and as such a master of attacking and defending every manner of citadel. He is also a veteran of the Iron Cage, and one of the Daemon Primarch Perturabo’s lieutenants, having proved himself worthy of command of one of the Iron Bastions on Medrangard, the planet-scale fortress Daemonworld which is home to his Legion. Koros has been dispatched to the Jericho Reach in order to oversee the fortification of numerous worlds about the Hadex Anomaly, and to lend his assistance in the planning of a grand counter strike against the forces of the Imperium. What price the various factions opposing the Imperium have agreed to pay in return for the Iron Warriors’ aid is not known, but it must certainly be high. Warsmith Koros is known to be in league with the corrupted Mechanicus of the heretic Forge World of Samech, who have equipped him and his forces with numerous items of heretek, some of which was undoubtedly constructed according to his own specification. It is now suspected by several within the Chamber of Vigilance that Warsmith Koros and the Dark Mechanicus of Samech have entered into an unholy alliance, the only result of which can be the creation of a new generation of previously unseen and abominably powerful weaponry. Armed with the twisted fruits of such a dark union, the servants of the Ruinous Powers might finally be able to break the deadlock that has befallen the Acheros Salient, and begin to push the lapdogs of the Corpse God Emperor back to the Well of Night, finally expelling them from the Jericho Reach.
-
-94
 
 #### using WArsmith koros of the iron WArriors
 
@@ -2203,8 +2021,6 @@ Weapons with a Proven quality always inflict massive damage and treat any die ro
 #### tReasuRed by the ChapteR
 
 The pieces of Chapter wargear presented in this section are incredibly rare and unique items that are treasured by the Chapter they originate from. Battle- Brothers seconded to the Deathwatch who are allowed to take such rare artefacts with them to the Jericho Reach are truly trusted by their Chapters. At the GM’s discretion some of these items may be available from the Armouries of various Watch Stations, but this is a rare occurrence. In general Players should take these items as Signature Wargear for their Battle-Brothers, representing his chapter trusting him and only him with such a rare piece of Chapter history
-
-96
 
 for the Astartes, the ancient accords that grant the Chapters much of their autonomy protect them from such interference, so such occurrences have been very rare and often wiped from the annals of history. Unique, specialised wargear is not the only additional support a Chapter can provide for its Battle-Brothers, and for each Space Marine a Chapter will maintain legions of support staff and auxiliaries. Ranging from mindless servitors and Chapter serfs (which undertake menial tasks) to trained beasts and combat scribes (who can accompany them into battle), each of these followers serves a purpose and can aid the Battle- Brother in some way. Such followers are also sometimes used when dealing with civilian populations or alien delegations where encounters call for subtle diplomacy or the presence of a non-threatening entity under the command of the Space Marines. Equally, when conducting missions of investigation and infiltration, specially trained Chapter serfs will sometimes be employed as spies or saboteurs, seeded in amongst a human population, passing unnoticed where a hulking Battle-Brother would cause panic and terror. However they are employed, followers provide a variety of new options for Battle-Brothers and a way to enhance their skills and expand their options when undertaking missions.
 
@@ -2244,8 +2060,6 @@ Among the oldest and most stable of all the Chapters, the vaults of the Ultramar
 | Raven Shotgun | Basic | 30m | S/–/– | 1d10+6 I | 0 | 18 | Full | Reliable, Scatter | 10 | 10 | — |
 | Surtur’s Breath | Heavy | 40m | S/–/– | 1d10+12E | 5 | 8 | 2 Full | Flame | 15 | 25 | Respected |
 
-97
-
 <!-- page 99 -->
 
 Battle-Brother honoured to carry such a weapon and, while the Battle-Brother wielding the Gilded Boltgun is Squad Leader, all Ultramarine Squad Mode abilities reduce their cohesion cost by 1 (to a minimum of 1).
@@ -2261,8 +2075,6 @@ Raven Guard scouts are among the best recon the Astartes has to offer, forging a
 #### suRtuR’s bReath (salaMandeRs)
 
 Just as the Salamanders know well how to protect themselves from flame, so too are they adept at its use. Many Salamanders alter their flamer with unique modifications and upgrades they have learned over a long career. One such modified flamer has a reputation with the members of the Deathwatch operating in the Reach. Legend says it once belonged to a particularly vicious Salamander by the name of Surtur who used a unique propellant that made the Flamer shoot at an extended range with terrifying ultraviolet fire. When a target is hit by the Surtur’s Breath, in addition to its normal effects (i.e. dealing damage and potentially setting the target on fire) they must make a Hard (-20) Willpower Test. If they fail they must roll on the Shock Table (see the Deathwatch rulebook page 277) just as if they had failed a Fear Test. The additional equipment required to store and inject the propellant significantly adds to the bulk of the flamer, making it heavier and more unwieldy than normal.
-
-98
 
 ## Melee Weapons
 
@@ -2301,8 +2113,6 @@ Table 4-2: Melee Weapons
 | The Shadow in the Sky | Melee | 1d10+5 E | 6 | Balanced, Power Field | 6 | 20 | Respected |
 | Shard of Bekrin | Melee | 1d10+4 E | 5 | Power Field, Unwieldy | 4 | 20 | Distinguished |
 
-†The Righteous Fist is a power fsi t and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook.
-
 †The Righteous Fist is a power fist and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook.
 
 #### duelling tulWaR (White sCaRs)
@@ -2329,8 +2139,6 @@ A signature weapon of the White Scars, the Power Lance mounts a power blade on t
 
 A weapon from the first battles against Hive Fleet Dagon, the Righteous Fist is a massive pitted and scarred powerfist reputed to have crushed the skull of a Carnifex with a single blow. Repaired by the Tech Marines of Watch Fortress Erioch, the Fist excels at taking on large targets, where its oversized grip is perfect for massive necks and limbs. When attacking a target of Hulking size or larger (see Deathwatch page 134) the Battle-Brother adds +8 to any damage he deals with the Righteous Fist.
 
-99
-
 <!-- page 101 -->
 
 Table 4-3: Armour
@@ -2354,8 +2162,6 @@ An ancient weapon of the Chapter, the Shadow in the Sky is a long, curved power 
 #### shaRd oF bekRin (deathWatCh)
 
 Among those defending the Shrine World of Bekrin from the invasion of Hive Fleet Dagon was Tarvos, a Blood Angel Battle-Brother in the service of the Deathwatch. During the evacuation of the world’s clergy, Tarvos gave his life defeating a Hive Tyrant in a glorious display of heroism. Though his body was not recovered, his broken power sword was returned to the armoury of Watch Fortress Erioch. Remarkably, the weapon still hums with power though half its length is gone, and those that look upon its stained blade at once feel the power of the brother who once wielded it. The blade has since become a relic of the Deathwatch in the Jericho Reach and has found use both as an icon of valour and a weapon, especially against the Tyranid Swarms. The Shard of Bekrin grants those carrying it +10 Fellowship when dealing with Adeptus Astartes. In addition, when used against Tyranids it gains the Felling (2) Special Quality.
-
-100
 
 ## aRMouR
 
@@ -2409,8 +2215,6 @@ It was during the first battles of the Greyhell front against the accursed Tau t
 
 Fashioned from the likenesses of the fallen, Blood Angel heroes wear Death Masks both to honour the dead and strike terror into their foes. There can be no denying their power when one sees the coruscating golden energy arching across the mask’s
 
-101
-
 <!-- page 103 -->
 
 surface and the baleful light shining from its eyes. A Battle- Brother wearing a Death Mask gains a Fear Rating of 1. This Fear Rating is cumulative with the Fear Rating gained for other sources such as psychic powers or wargear (i.e. Winged Jump Pack). A Death Mask is worn over a Battle-Brother power armour helmet and provides no additional protection.
@@ -2426,8 +2230,6 @@ Used by Sanguinary Priests to harvest the gene-seed of fallen comrades, the Exsa
 #### FiRst CoMpany ReliC (ultRaMaRines)
 
 When the Ultramarines lost their First Company during the defence of Macragge against Hive Fleet Behemoth, it was a terrible blow to the Chapter and it took them many years to fully recover. Watch Captain Prascus of the Jericho Reach is known for carrying around a small, rent piece of armour from their last stand. He claims that the memory of his Battle-Brothers’ sacrifice emboldens him in combat. Inspired by Prascus’ devotion, many Ultramarines serving in the Jericho Reach have begun carrying such tokens. A Battle-Brother bearing a First Company Relic gains the Fearless Talent. Such relics
-
-102
 
 also steel the Battle-Brother’s will against the influence of Tyranids, as they remember the price paid by their brothers and struggle harder to resist. The Battle-Brother gains a +20 bonus on any Opposed Tests made against Tyranids. If the Battle-Brother is Squad Leader, then all the benefits of the relic are also passed on to any Ultramarines in his squad.
 
@@ -2473,8 +2275,6 @@ The Stormseers are the Librarians of the White Scars – powerful figures within
 
 Among the Deathwing, Battle-Brothers sometimes adorn their weapons with fetishes, bird feathers and charms, in respect for their ancient ancestors and the roots of their brotherhood. These fetishes seem to appease the machine spirits of their weapons and connect them to the Battle-Brother, making them as reliable and unrelenting as the Deathwing themselves. A Weapon Fetish is a weapon upgrade which can be applied to any weapon. A weapon with this upgrade will only ever jam on an unmodified roll of 00 and gains the Accurate Quality.
 
-103
-
 <!-- page 105 -->
 
 #### Winged JuMp paCk (blood angels)
@@ -2484,8 +2284,6 @@ Used almost exclusively by the Sanguinary Guard, the Winged Jump Packs of the Bl
 #### Wings oF the Raven (Raven guaRd)
 
 The jump pack is an integral part of the Raven Guard doctrine and image. Over the centuries, the Chapter’s Techmarines have recovered and restored many variant and forgotten examples of the jump pack, among these is the relic known as the Wings of the Raven. With long, curved air intakes and oversized thrusters, this jet-black artefact is significantly more powerful than a standard jump pack. This relic has seen heavy use by several Raven Guard in the Canis Salient, its powerful thrust helping close the distance to the Tau’s deadly Fire Warriors. The relic counts as an Astartes Jump Pack (see Deathwatch page 171) with the exception that it triples base move when making short jumps and grants the Flyer (18) Trait when used on full power. It can also be used on full power for up to 10 minutes at a time before needing an equal amount of time to cool down.
-
-104
 
 ## ChapteR tRappings
 
@@ -2529,8 +2327,6 @@ Followers come in two broad varieties, separated into Frontline Followers (the k
 
 Background Followers can have many uses within the game and the GM and players are both encouraged to take advantage of the options they provide to the Battle-Brother and his Kill-team. Apart from another loyal servant to take care of matters off scene (perhaps while the Battle-Brother is himself engaged in a mission), a Background Follower can provide a human link to NPCs or NPC organisations. Without the aloofness and intimidating presence possessed by Space Marines, the Background Follower will find more acceptance among the more “human” elements of Imperial society, yet still demand a level of respect as a personal representative of a Battle-Brother. Background Followers can also be a source of social and knowledge skills, which might be restricted to the Battle- Brother. The GM can use the Background Follower in this way as a plot device to discover things which might have missed the Battle-Brothers attention. At the GM’s discretion, Background Followers can also be used in combat, adding another warrior to the Battle-Brother’s Kill-team and a loyal companion which they can trust as they would their fellow Space Marines. However, fighting in combat is not the intended purpose of a Background Follower and should be avoided in all but the most desperate circumstances.
 
-105
-
 <!-- page 107 -->
 
 Background Followers do not normally possess profiles—they exist more to assist the Battle-Brother outside of combat and, thus, these Followers provide special rules without the need to create a profile for them. These kinds of special followers instead provide the Battle-Brother with a set bonus or benefit much like a Talent. When creating followers in this way, the GM should measure the experience cost of the follower against the benefits it grants, using Talents as a guide.
@@ -2542,8 +2338,6 @@ Below are some example Background Followers known in the Jericho Reach and the s
 #### ChapteR seRF (vaRies)
 
 Many Space Marine Chapters possess bondsmen and servants known as Chapter Serfs. There are many tasks required to maintain the holdings, wargear, vehicles, fleet, and other myriad aspects of a Space Marine Chapter. It is the Chapter Serfs who perform many of these vital functions. These humble servants are utterly loyal to the Chapter. Most often, they are descended from those who had been potential Aspirants to join the Chapter, but in the end were deemed unfit to become a true Space Marine. Chapter Serfs are inducted into the Chapter cult and do not begrudge their status—generally, they are well-treated, and they are educated and trained to a much higher standard than many other citizens of the Imperium.
-
-106
 
 #### eQueRRy (vaRies)
 
@@ -2581,8 +2375,6 @@ Tests. Familiars also vary significantly in power and abilities (though all are 
 
 Familiars can be an incredibly powerful tool for Librarians. They are psychic-symbiotes, allowing the Librarian to mentally link with them, seeing through their eyes and controlling their actions. The GM can use familiars to impart information to the players they might not otherwise have access to but which he wants them to know (perhaps if it is relevant to the plot). Familiars can only communicate with their masters in most cases (whether this is part of their nature or by choice) and the bond between a Librarian and his familiar will never be fully understood by other Battle-Brothers. Despite their status as tools of the warp, familiars are generally tolerated by the Astartes (with the exception of Chapters like the Black Templars who have no patience for anything connected to the Immaterium). They are also mostly harmless and not perceived as a threat. In some cases, however, they can cause trouble, their curiosity making mischief for those around them. At the GM’s discretion, he can have familiars “complicate” things, especially if their master is incapacitated or absent.
 
-107
-
 <!-- page 109 -->
 
 #### FenRisian WolF (gReateR 1500Xp)
@@ -2602,8 +2394,6 @@ Movement: 10/20/30/60 Wounds: 22 Skills: Awareness +10, Concealment +10, Dodge +
 Fenrisian wolves are simple brutal beasts, loyal only to their master and remorseless against their enemies. As a follower, wolves will trail behind the Battle-Brother wherever he goes, whining if forced to stay behind, and attack his enemies with a gesture or a word. They will also stay by the side of the Battle-Brother if he falls, protecting his body and maybe even pulling him to safety. Fenrisian wolves are also quintessentially linked to the Space Wolves Chapter and will often be a point of contention and friction with Battle-Brothers of other Chapters, especially if they are the ones which have to squeeze into a Rhino with it or suffer it panting through a tactical briefing.
 
 i
-
-108
 
 ## aCquiRing FolloWeRs
 
@@ -2643,8 +2433,6 @@ The GM now selects Skills for the Chapter Serf. As it is a Standard Follower, he
 
 The GM can create followers which provide special rules without the need to create characteristics, Skills, Talents, or Traits for them. These kinds of special followers instead provide the Battle-Brother with a set bonus or benefit much like a Talent. When creating followers in this way, the GM should measure the experience cost of the follower against the benefits it grants, using Talents as a guide. Examples of followers without profiles can be found on page 106 under Example Followers.
 
-109
-
 <!-- page 111 -->
 
 #### talents
@@ -2662,8 +2450,6 @@ More than anything else, Traits will determine the true nature of a Follower and
 #### hoRdes oF FolloWeRs
 
 It is possible for a Battle-Brother to have a Follower Horde, such as a swarm of servitors or a pack of beasts. To create a Follower Horde, the GM uses the creation rules presented here as normal but adds an additional 500xp to the final cost of the Elite Advance. The Follower changes its Wounds characteristic to Magnitude and may only select Traits normally allowed for Hordes. Should the exact size of a Follower Horde become important during narrative play, the GM can use its Magnitude as a base (i.e. a Horde of Servitors with a Magnitude of 10 has ten members). For more details on Hordes see Deathwatch page 359.
-
-110
 
 (which cannot take a Characteristic above its normal max allowance as noted above) or an extra Talent or Skill.
 
@@ -2721,8 +2507,6 @@ Followers differ from NPCs in that they are not controlled by the GM. Instead th
 
 The Chapter Serf has been sent to kill an informant in the underhive. Because the Follower is performing a task on its own, the GM makes a Loyalty Test for it. Rolling against the Serf ’s Loyalty of 32, the GM scores a 47, a failure! As a result the GM takes control of the Follower for the duration of the mission and decides the outcome— doubtless there will be some fresh bodies in the underhive tonight, though it looks like the informant is not going to be among them...
 
-111
-
 <!-- page 113 -->
 
 #### iMpRoving FolloWeRs
@@ -2732,8 +2516,6 @@ Unlike player-characters, Followers will not improve as the character improves a
 #### eXaMple
 
 The player has had his Chapter Serf for a while and wants to upgrade his abilities. The GM allows him to spend another 500xp on his Follower Elite Advance (raising it from 1000xp to 1500xp) and moves the Follower up to Greater status. The GM goes back through Follower creation and add additional, characteristic points, Skills, Talents, Traits and gear to make up the difference between its current level (Standard) and its new level (Greater) and reflect the way the Follower might have improved through game play.
-
-112
 
 #### ReplaCing FolloWeRs
 
@@ -2759,8 +2541,6 @@ When a Battle-Brother is seconded to the Deathwatch, he brings with him years of
 
 here are few things which define a Battle-Brother as completely as his Chapter. It is his family, his mentor, and his home; it gives him life and purpose, and when he dies it will honour his memory and preserve his essence. It is so ingrained into the psyche of a Battle-Brother that it is often hard to determine where the teachings and doctrine of the Chapter end and the will and personality of the Space Marine begins. Few Battle-Brothers ever consider the distinction between the individual and the Chapter though, as this too goes against their training and indoctrination. These are the things at the core of all Space Marines to which they anchor their existence; the glory of the Chapter, the honour of their Primarch, and loyalty to their brothers—Space Marines of their Chapter with which they share a common genetic ancestry through their gene-seed.
 
-114
-
 <!-- page 116 -->
 
 ## The Hall of Glory T
@@ -2768,8 +2548,6 @@ here are few things which define a Battle-Brother as completely as his Chapter. 
 he swearing of the Apocryphon Oath, the solemn undertaking by which a Battle-Brother of the Adeptus Astartes joins the Deathwatch to stand a single Vigil of the Long Watch, is a simple affair, but one steeped in tradition. Upon his arrival at the Watch Fortress Erioch, the rank of Supplicant is conferred on the would-be xenos hunter and he is assigned a bare stone cell in which to meditate and prepare for whatever interrogations the Watch Commander and his staff might wish to perform. The process of approval might take minutes or months, though most take no more than a few days, and during this period the Supplicant must submit to any questioning and testing the Watch Commander deems appropriate. The Supplicant is examined in every aspect, including moral, spiritual, mental, physical, and genetic, until the Watch Commander summons him to deliver the verdict. The majority of Supplicants are judged worthy of admission to the Deathwatch, for the circumstances of their even being considered are such that no Chapter Master would have submitted a brother who he doubted would pass the test. Occasionally, the testing turns up some trait or characteristic that the Watch Commander and his counsellors believe incompatible to serving a Vigil of the Long Watch and the Supplicant is turned away. How such a Battle-Brother is received upon his return to his Chapter depends very much on its culture, for some may feel great shame, while others see no dishonour at all. Those Supplicants who are judged worthy of assuming their Vigil make their Apocryphon Oath, and are led into the Hall of Glory. This vast chamber deep inside Erioch resembles a cathedral nave, two kilometres in length, a hundred metres wide and half a kilometre high. Its barrelvaulted ceiling is lost in a smog of incense through which vat-grown cyber-cherubs dart and caper while, below, stooped, robed attendants bonded to the Watch Station for countless generations shuffle to and fro in their endless maintenance duties. Countless ragged, battle-scarred banners line the nave, some all but transparent with age and dating back to the earliest days of the Deathwatch’s mission. In solemn procession, the Battle-Brother is led the length of the nave of the Hall of Glory, passing by hundreds of niches set into the walls at every level, from floor to distant ceiling. Eventually, the group halts before an empty niche, and the Battle-Brother undergoes the transformation into a member of the Deathwatch. With great reverence, the attendants remove his left shoulder pad and the armour of that arm, and it is set upon a stand in the niche. Sometimes, the niche is set into the wall high overhead, in which case the attendants pass the armour to the cyber-cherubs, who bear it aloft on their behalf and place it in the proper position.
 
 Next, the attendants bring forth the silvered left arm and shoulder armour of the Deathwatch, and affix it with great care. Lastly, the Battle-Brother’s armour is painted black, the colours of his own Chapter obscured until such time as his Apocryphon Oath is discharged and his Vigil of the Long Watch completed. The Battle-Brother’s armour remains in the Hall of Glory so long as he is standing his Vigil, and often long after. Upon completion of his Vigil, the items of armour are restored to him in a ceremony every bit as solemn as the first. However, the Hall contains far more items than there are Battle-Brothers serving in the Jericho Reach. Should a Battle-Brother fall whilst serving the Long Watch, his Chapter is informed, yet his armour remains in the Hall of Glory until such time as that Chapter dispatches another to retrieve it. Some never call for the return of the armour, preferring to honour the brother’s sacrifice by leaving his armour in its place of glory. Sometimes, the Chapter in question passes from the knowledge of the Imperium. There are said to be items of armour held within the niches of the Hall of Glory belonging to Chapters not heard of in millennia, including such otherwise unheard of names as the Carcharodons and the Flame Falcons. None can say if any of these items will ever be reclaimed, though from time to time a Black Shield might present himself at the Watch Fortress, serve a Vigil, and before he departs claim one such set of ancient relics. In addition to the depositing of items of armour, the Hall of Glory maintains a permanent record of each Battle- Brother who has served a Vigil at Watch Station Erioch. The incense-laden silence of the vast chamber is disturbed only by the cold, echoing ring of chisel on stone as the names of those who serve are carved into the very walls. This task is carried out by a body of specially-grown cybercherubs, a hammer grafted onto one arm and a chisel to the other, in place of hands. Any and every inch of free space in the entire hall is used to record the names and the Chapters of those who serve, creating the effect of a mesh of spidery gothic type covering every single surface. In recent centuries, these arcane masons have started to utilise the space overhead, carving the names, origins, and deeds of the heroes of the Watch Station into the stone vaults. Of course, most of this text is obscured by the fine fog of incense that gathers under the ceiling, but it matters not, for the names shall endure as long as Watch Station Erioch stands vigil over the Jericho Reach.
-
-115
 
 <!-- page 117 -->
 
@@ -2784,8 +2562,6 @@ hen a Battle-Brother joins the Deathwatch he is permitted to wear his Chapter ma
 ## Shadow of the PaSt
 
 The Deathwatch is akin to an alliance of warrior houses, bound together by oath and accord rather than true bonds of brotherhood. While ostensibly all Space Marines are brothers, the reality is each Chapter often exists as an island of tradition and ritual apart from the others, with its own interpretation of the Codex Astartes and its own view of the Imperium. In the eyes of the Ordo Xenos, the Deathwatch is a cadre of elite warriors with specialised skills, utterly loyal to the God-Emperor and therefore by extension the Inquisition, a view which often fails to detect the complex relationships between the Battle-Brothers of different Chapters while they serve together. When a Battle-Brother joins the Deathwatch, he brings with him those traditions and preconceptions passed onto him by his Chapter and, when he sees his fellow Space Marines, he identifies them first by the symbols on their armour and what he has been taught about them—whether or not it bears any resemblance to fact. This is because each Chapter has a history that stretches back at least several thousand years, if not longer. During this long and complex history each Chapter has had dealings with the others, fighting against or alongside them for a myriad of reasons against a myriad of foes. Each time a Chapter comes into contact with another, the event is recorded, the interactions remembered and the teaching passed on to new generations of Battle-Brothers as what to expect when dealing with the warriors of these branches of the Adeptus Astartes. Space Marines also have
-
-116
 
 #### roleplayinG ConfliCTs of inTeresT
 
@@ -2813,15 +2589,11 @@ gets in the way of this should not be indulged lest it lead to a conflict of int
 
 The GM and the players can use the bonds all Battle-Brothers have with their Chapter to both complicate and facilitate the completion of missions. For players, these bonds give them a reason to favour certain NPCs or make choices which might be unfavourable with their Kill-team companions. For GMs, the bonds of Chapter offer a variety of plot hooks and complications to impose on his players. Perhaps while fighting side-byside with a Chapter, a member of the Kill-team (of the same Chapter) is approached to complete a covert task, or aid the Chapter at a specific time against the wishes of the Watch Captain. This can lead to “special” mission objectives, which might even conflict with those set by the Deathwatch and require the Battle- Brother to convince his Kill-team to aid him in his duty to his Chapter (perhaps in exchange for aid for their own Chapter later).
 
-117
-
 <!-- page 119 -->
 
 ## a term of Service
 
 When a Battle-Brother joins the Deathwatch it is not a permanent arrangement and, after he has completed his term of service, he will return to his own Chapter. This is an important part of understanding how Chapters are represented within the Deathwatch as it is viewed by the Adeptus Astartes as an alliance between themselves and the Ordo Xenos. Each Battle- Brother knows that when his time is up and his oaths have been fulfilled he will return to his Chapter and continue his life as it was before he left, though with more glory to his name for having been part of such a distinguished fighting force. This means any connections a Battle-Brother creates while a part of the Deathwatch are usually doomed to be broken, the members of the Kill-team cast to the wind after their duty is done. This temporary alliance of warriors can have a number of effects on a Battle-Brother, which in turn will affect his Killteam. One of these can be a sense of detachment, a withholding of true camaraderie, while the Battle-Brother serves out his duty for his Chapter and the Emperor and not the Inquisition or the Deathwatch. Such Battle-Brothers will lock themselves off from the kinship of the Kill-team, regarding his peers as honoured soldiers but never affording them the same status as members of his own Chapter. Another effect can be the opposite, where the Battle-Brother sees his time in the Deathwatch as a chance for glory and to prove the might of his Chapter in the eyes of others; always trying to outdo or best his brothers in feats of arms and bravery. Such an attitude inevitably leads to rivalry and can make a Kill-team reckless or unstable.
-
-118
 
 #### UsinG a Term of serviCe
 
@@ -2845,8 +2617,6 @@ A Kill-team’s choice of leader can dramatically influence a Chapter’s involv
 
 Blood Brothers (Blood Angels): A Flesh Tearer (one of the Blood Angel Successor Chapters) is competing with the Battle-Brother for glory within the Deathwatch, and even though he is part of a different Kill-team, he is putting the Battle-Brother to shame with his glorious acts. The Battle- Brother’s next mission has his Kill-team working along side the Kill-team of the Flesh Tearer. Will the Battle-Brother compete with the reckless Flesh Tearer, or attempt to reconcile with him, working together for the glory of their primarch? Angel’s Vengeance (Dark Angels): The Dark Angels Chapter has become aware of a Space Wolves Battle-Brother recently seconded to the Deathwatch by the name of Frey. This Battle-Brother dishonoured the Dark Angels during recent battles on Vanity, insulting a Dark Angel of superior rank. No longer under the watchful eye of the Space Wolves Chapter, the Dark Angels want one of their own Deathwatch Battle-Brothers to see him disgraced and shown up for the coward he is. Scent of Iron (Imperial Fists): An ancient hatred has been reawakened by the hint of Iron Warriors involvement in the Battle-Brothers’ mission. The design of heretic siege work and the tell-tale signs of their fortifications make the Battle-Brother believe the hand of an Iron Warriors Traitor Marine is behind their construction and defence. Whether or not the Iron Warrior exists or is even still present, it is a matter of honour for the Battle-Brother to find out, even at the cost of caution. First to Fight (Raven Guard): A White Scar Battle- Brother has time and again hastily swooped in on mission objectives before the Battle-Brother and his own Kill-team, arriving before him and leaving only bodies behind. For the honour of the Chapter, the Battle-Brother must prove to his brothers the strength of his own combat doctrine and devise a plan to beat the White Scars to the prize next time, completing their objectives as well as his own using perfectly executed hit and run tactics. The Green Tide (Salamanders): During the course of a mission, the Battle-Brother hears tales from locals of a crashed alien vessel somewhere deep in the wilderness of the world. Of special interest to the Salamander is the description of marking on the vessels hull, markings matching those of the Bonetooth Ork tribe. Cursed alien savages, the Bonetooth Orks fought against the Chapter centuries past and the Chapter swore to wipe them out completely. Stealing Kills (Space Wolves): The Battle-Brother was about to deliver a killing blow to a Stigmartus heretic leader when a treacherous Dark Angel (part of another Kill-team) shot him down from afar, even as the Space Wolf raised his weapon to strike. Neither the Dark Angels nor the Deathwatch see anything wrong with this kind of “cooperation,” but the Space Wolves Chapter demands restitution and the Dark Angel must honour the kill he stole by finding another equally as worthy. Paragon of the Chapter (Ultramarines): The Ultramarines know they are unrivalled among the Adeptus Astartes for their loyalty and honour and, at the behest of a prideful captain of the Chapter, intend to prove it. The
 
-119
-
 <!-- page 121 -->
 
 captain has set conditions all Deathwatch Ultramarines must follow on their next mission, such as proving their bravery in a feat of special heroism. In addition to proving the honour of the Chapter, the task also promises much personal glory in the eyes of the Ultramarines themselves. Settling Scores (White Scars): After a particularly high tension mission, a Raven Guard challenged the Battle-Brother to an honour duel. But the honour of both Chapters has been called into question because there was no clear winner and both sides claim victory. The Battle-Brother must settle the dispute for his Chapter, either by winning a duel convincingly or by convincing the Raven Guard to back down.
@@ -2854,8 +2624,6 @@ captain has set conditions all Deathwatch Ultramarines must follow on their next
 ## miSSionS
 
 Spear Tip (Blood Angels): On the war torn worlds of the Orpheus Salient, a company of Blood Angels is leading a deep strike onto a world overrun by the Tyranids. An excellent opportunity for the Deathwatch to gather data on Hive Fleet Dagon, the Kill-team is sent along to aid the Chapter in its assault. To complete their mission, the Battle-Brothers will need to survive both the swarms of Tyranids and the reckless tactics of the Blood Angels commander. Forbidden Knowledge (Dark Angels): An ancient proscribed text has gone missing from the Crusade archives on Karlack. Of little immediate interest to the Ordo Xenos, word has filtered down to the Dark Angels of the Deathwatch that the book is of considerable interest to the Interrogator- Chaplains of the Chapter, though the Chapter itself cannot be seen to be directly involved. Much prestige would accompany its return by a Dark Angel to the Chapter, and a much larger mystery might be uncovered. Siege World (Imperial Fists): A fortress bunker deep underground on the world of Karlack has fallen to a daemonic cult that has sprung up amongst the rank and file troops. The fortress is well defended and deep underground, so a company of Imperial Fists have been deployed to bring it back under Imperium control. The nature of the threat has also drawn the interest of the Ordo Xenos and prompted the assignment of a Kill-team to find out the truth of the matter and how the fortress fell in the first place; working closely with the Imperial Fists of course. Spirit of the Machine (Iron Hands): During a journey aboard an Iron Hands strike cruiser, the Kill-team become involved in an incident involving malfunctioning servitors (with abnormally high intelligence) which are murdering crew. The Iron Hands wish to see the matter resolved quietly before the ship returns from the warp, but there are many things that don’t add up for the Kill-team: how have the servitors awakened, is this the result of some proscribed tech or merely a quirk of the warp, and do the Iron Hands know more about it? Sabotage (Raven Guard): A Raven Guard operation has been sanctioned to disable the Tau orbital defence platforms around Iphingenia in preparation for a hit and run attack. For the task, the Raven Guard have requested the assistance of a Kill-team with experience against the Tau. The operation must go off without alerting the enemy, however, and the Kill-team and Raven Guard must devise a plan to sneak aboard the platforms and then off again undetected.
-
-120
 
 Cleansed by Fire (Salamanders): Still smouldering in the aftermath of nuclear fires, the destroyed hive city of Tyralos on Castobel continues to be overrun by Tyranid organisms, largely immune to the high doses of radiation clinging to the ruins. A Salamanders strike force, in conjunction with a Kill-team, is dispatched to locate the alien breeding pit deep in the bowels of the destroyed hive. They only have a few hours to find it and burn it out of existence before the radiation becomes too much even for a Space Marine’s enhanced physiology. The Hunt (Space Wolves): During operations against the Tau on the world of Bathrath, a detachment of Space Wolves have encountered massive native fen beasts of vicious and vile temperament. The Space Wolves have organised a hunt for the beasts through the swamps of Bathrath and invited the Kill-team to participate, promising much glory to the Battle-Brother who can bring such a beast down and a lasting friendship between those that share the hunt. Insult to Injury (Ultramarines): The name of the Ultramarines has been damaged by the loss of a company banner to the Tau. It must be taken back at all costs! Unable to commit resources so deep in Tau-held space, the Chapter has requested a Kill-team be assigned to its recovery. The Long Run (White Scars): During a landing on the world of Khazant, the White Scars have learned of the presence of a Stigmartus daemon prince, far behind enemy lines. Devising a plan, the White Scars commander wants to use a diversion to slip through the heretic lines and make a run for the daemon prince. Gathering all the local resources they can, they have asked the Kill-team to accompany them and share in the glory of the charge.
 
@@ -2876,8 +2644,6 @@ Adventure Overview • rheelAs: wOrld in ChAins • tip Of the trident • A dif
 –Lord Militant Solomon Tetrarchus T
 
 raitor’s Dawn thrusts the Kill-team into the midst of the three-sided planetary invasion of Rheelas, a rebel world within the Canis Salient. Tensions quickly begin to rise among their fellow Adeptus Astartes, however, when Space Marine commanders clash over glory and control of the battlefield—a conflict that is being influenced by a hidden enemy. Meanwhile, other dark forces begin to move behind the scenes. As outsiders, yet still tied to their Battle-Brothers by oaths of loyalty, the Kill-team must work to resolve the situation, make sure the invasion is a success, keep the Chapters from open war, and uncover the true villain before the situation escalates completely out of control.
-
-122
 
 ## Adventure Overview
 
@@ -2909,8 +2675,6 @@ heelas rests in the gulf between the Iron Collar and the Imperial world of Spite
 
 Rheelas is a mining world, and for centuries before the arrival of the Achilus Crusade it traded ores with its two closest neighbours Argoth and Kaggeran in exchange for food and finished goods. The people of Rheelas have had to adapt to a harsh environment to harvest their world’s natural wealth and have created a unique society based around the shifting nature of their planet. Rheelas has an unstable molten core, constantly expanding and contracting. The deep roots of its tectonic plates mean that its surface is endlessly wracked with earthquakes and, overnight, whole regions can disappear as they fall away into the world’s oceans, while others rise from beneath the waves amid clouds of steam and volcanic ash. It is this brutal seismic activity which also contributes to the world’s vast mineral wealth, as new streams of ore and precious metals are constantly being pushed up to the surface. When the first settlers arrived on Rheelas, they set up low orbital stations and tried extracting the planet’s minerals by using gravity hooks and orbital harpoons. It proved far too costly and imprecise and, in the end, plans were made for a permanent settlement on the surface. With the shifting continents too dangerous, the settlers modified their orbital stations into vast floating cities and set them adrift on Rheelas’ shifting seas. With careful study and finely tuned sensors, the cities were able to detect movement in the surface beneath the ocean and move to safety before sea became land, floating away with the ebbing tides. From the vantage point of their cities, the settlers were then able to send mining machines, ancient serpent-like tunnelling drones, into the planet and begin harvesting its wealth.
 
-123
-
 <!-- page 125 -->
 
 Mining Machines of Rheelas
@@ -2924,8 +2688,6 @@ Since the rise of xenos inspired rebellion, the Tiamats have taken on a new, dar
 #### GrAnite spire Of rhee
 
 It was only after centuries spent aboard the seaborne cities that the people of Rheelas began to gain an understanding of their new home. By then, the cities had expanded; some joined together, and began to resemble floating hives, crammed with people and thrumming with countless machines. What they discovered was that one part of the world never seemed to change, despite the tectonic chaos that ensued around it. Atop the world’s magnetic pole, a single vast spire of diamond-hard volcanic rock rose from the ocean like a dagger driven into the heart of the world. Whether it was linked to the planet’s magnetic field, or held in place by some other force of nature, the Rheelas people chose it to be the seat of their planetary government and built a city at its tip, naming it the Granite Spire. Since that time, the Granite Spire of Rhee has remained the primary city of Rheelas, the seat of its government and its primary spaceport. From its immovable position atop the world, it governs the floating hives and ferries much of the planet’s ore and metal off world. The planetary governor bears the name of the city in his title and is known as the Granite Lord; it is his duty to oversee the annual meetings of the Hive Captains (the lords of the seaborne hive cities) and adjudicate in their disputes. The Granite Spire was also the centre for the Administratum, Adeptus Mechanicus, and Adeptus Ministorum before Imperium rule faded away during the Age of Shadow. As such, much of their infrastructure remains in place, including a failed attempt by the Ministorum to carve a statue of the God-Emperor into the Spire, leaving only an ugly scar in its ultra-hard surface. The Granite Spire was the first place to fall when the
-
-124
 
 Achilus Crusade reclaimed Rheelas. Deathwatch Kill-teams and Imperial Guard Storm Trooper units quickly overwhelmed the city and took the Granite Lord and his advisors into custody, without much violence. It was planned that the Imperium would then install its own governors and re-establish the districts of the city given over to the Administratum, Mechanicus, and Ministorum. The Adeptus Mechanicus was especially interested in Rheelas’ wealth of ancient mining technology, devices and tools whose manufacture had long been thought lost. But before the Administratum could even begin its paperwork, Lord Ebongrave stepped in and enacted the quarantine. The Imperium withdrew, taking their prisoners with them and leaving the Granite Spire without a ruler.
 
@@ -2951,8 +2713,6 @@ Since the time of Imperial settlement on Rheelas, only a handful of people have 
 
 Rheelas was originally quarantined on suspicions of Tau sedition and links to the Tau Empire within the Jericho Reach. While it is true Water Caste envoys had extended an invitation to the world, its ruling Granite Lord had deep misgivings about what such an alliance would mean. Just before the Achilus Crusade descended on the world, there was to be a summit between Rheelas, Argoth, and Kaggeran, where each world would make a decision on what to do about the encroaching influence of this new, yet seemingly benign, alien race and the promise of unity and technology they promised. The Kings of Kaggeran were for such an alliance, as more than once in the centuries since the departure of the Imperium their three worlds had faced ruin at the hands of hostile forces. The Granite Lord and the Precept of Argoth, however, were both savvy politicians, wary of the Tau’s intentions. Both urged caution. Whether or not an alliance would have been forged with the Tau will probably never be known, for each of the world’s leaders was slain shortly after the Crusade’s intervention and their governments cast into disarray. Such was the paranoia of Lord Ebongrave that he saw even the rumour of this alliance-thatnever-was as proof of a grand plot to secede from the Imperium and launch war upon it. So the world was sealed off, its system restricted, and its people cut off from the rest of the Reach. Since that time, reports of alien rebellions and Tau agents have filtered back across the blockade, not inconclusive enough to warrant action but frequent enough to make Lord Ebongrave feel justified in his continued quarantine of the world. In reality, the Tau have little interest in Rheelas, located as it is far behind the front lines, and with more pressing matters drawing their attention in the Greyhell Front. Like the Imperium, they have abandoned Rheelas to its fate, allowing it to turn in upon itself and slowly fade from memory.
 
-125
-
 <!-- page 127 -->
 
 ## the imperium’s vAnguArd
@@ -2964,8 +2724,6 @@ When word reached the Crusade of the uprising on Rheelas, and the danger it migh
 In the absence of Imperial rule or alien treaties, Rheelas has begun a descent into a dark and more deadly alliance. When the Imperium turned its face from Rheelas and removed the Granite Lord, the people and Hive Captains despaired for the future of their planet. It was the perfect time for agents of the Stigmartus to seed their cults among the grieving hive cities and begin subverting its population. For years, the Stigmartus had tried to secretly gain a foothold on Rheelas, Argoth, and Kaggeran, but were defeated by their strong governments and close alliance. Ironically, it was the Imperium which finally opened the way for them, creating the unrest and descent they needed to spread the taint of the Dark Gods. The Alpha Legion have arrived on Rheelas with a farreaching plan to draw Imperial attentions and resources away from the Cellebos Warzone. The Chaos Space Marines have begun organising the planet’s rebel elements into an army, first waging war against those elements still loyal to the Imperium or the Granite Lord, and then launching an assault on the blockade itself. Part of the plan also entails the opening of a warp rift on Rheelas, a burning conduit between that world and the heart of the Acheros Salient. Once complete, the Stigmartus will be able to launch a devastating flanking manoeuvre against Lord Ebongrave’s forces and fortify Rheelas and her sister worlds as a base from which to strike at the Iron Collar itself. The Alpha Legion have deliberately allowed news of the uprising on Rheelas to reach the Blockade Fleet, knowing that such a threat will prompt the deployment of nearby loyalist Space Marines. This is key to the opening of the warp rift, which requires the lifeblood of a powerful Adeptus Astartes commander—a siren song to the warp and a call to the great powers to make the rift a reality. It is the plan of the Alpha Legion to engineer such an act and flood Rheelas with the waiting Stigmartus hordes, claiming the world in the name of the Ruinous Powers.
 
 It is important for the GM to understand the importance of the actions of the Kill-team on Rheelas. The immediate and most obvious threat is the growing conflict amongst the three Space Marine Chapters, a conflict that has the potential to escalate into a violent confrontation of Space Marine against Space Marine. Whilst this threat is certainly enough to warrant the attention of the Deathwatch, there is also the imminent rise of a Daemon Prince and the utter disruption of the Canis Salient, a blow from which the Crusade itself might never recover. The Deathwatch Kill-team’s presence can tip the balance on Rheelas and may well decide the fate of the countless billions througout the Canis Salient.
-
-126
 
 <!-- page 128 -->
 
@@ -2999,8 +2757,6 @@ Forged in the fires of the Horus Heresy, the Salamanders are bold and hardened w
 
 Tibias commands elements of the Salamander’s 3rd Company, the largest single group of Space Marines at Rheelas. Under his command, Tibias has nearly thirty Space Marines, equipped with a variety of weapons and supported with various armoured fighting vehicles including a Land Raider. Tibias is a stubborn commander, epitomising the ethos of the Promethean Cult, and when he sets himself
 
-127
-
 <!-- page 129 -->
 
 upon a course of action he will not sway from it, nor accept failure or retreat unless no other options remain. As the commander of the largest contingent to arrive on Rheelas, he also considers himself the default leader of the assault against the uprising, seeing the other Chapters as his “support.” The Commander’s martial pride is not misplaced, but his presumption of being in charge has angered both the White Scars and Iron Hands forces.
@@ -3008,8 +2764,6 @@ upon a course of action he will not sway from it, nor accept failure or retreat 
 #### roleplaying the salamanders
 
 Captain Tibias is the middle ground between the impulsive Akhutai and the cautions Felross. He has only recently taken on command of the 3rd Company, after many years of service to the Salamanders, and feels the weight of his responsibility resting heavily upon his shoulders. For Tibias, Rheelas will be his first real test as Company Commander and its outcome will have a great effect on his standing within the Chapter. Many of the Chapters’ Battle-Brothers are also untested; freshly risen neophytes replacing heavy losses from recent battles on Vanity in the Cellebos Warzone. For both these reasons the Salamanders will be eager to prove themselves, but at the same time more inexperienced than the other two Chapters and not quite as quick to react when the nature of the conflict changes. The GM should run Tibias as the peacekeeper between Akhutai and Felross. He will try to settle disputes and take it upon himself (as the “leader” of the invasion) to force parties to work together. Once the Alpha Legion launch their attack,
-
-128
 
 the GM can have the first cracks in Tibias’s command begin to show. The reality is that he has never dealt with anything like this before and will fall back on the Codex Astartes rather than innovate. The more things go wrong, however, the more stubbornly Tibias will follow the same course of action. The GM can use this final trait at the end of the adventure when the PCs are trying to unveil the Alpha Legions plot and Tibias is unwilling to change his tactics on their “hunches.”
 
@@ -3047,8 +2801,6 @@ The tracker presented here is an incredibly simplified version of the complex in
 
 •The Kill-team resolves a Rally Point encounter. •The Kill-team defeats an Alpha Legion attack and kills at least one Chaos Space Marine. •The Kill-team has an affable conversation with one of the commanders (apply once for each commander). In addition to the triggers listed above, until the PCs defeat the Alpha Legion, the Tension Tracker will rise by 1d5 at the end of each encounter in this part of the adventure. For every 5 points on the Tension Tracker, all Fellowship Tests against the Chapters suffer a -10 penalty and their Disposition (see Deathwatch page 276) will be worsened by one step (typically the Dispositions of the Chapters will start at Favourable unless the GM decides otherwise). If the Tracker reaches 40, then isolated fighting will begin between the Chapters and if it reaches 60 then this will escalate to open fighting.
 
-129
-
 <!-- page 131 -->
 
 ## Battle-Brothers,
@@ -3060,8 +2812,6 @@ I suspect that there is much more at stake upon Rheelas than meets the eye, and 
 Battle-Brothers, I charge you with settling this feud. Remember that we have no authority over them, nor they over us. Therefore, use your best judgement to resolve the situation. I trust you shall do your utmost to remain calm and remember the teachings of the Codex. In addition, the conquest of Rheelas is important to the Warmaster, so I instruct you to assist the Space Marine forces in retaking this world.
 
 Should you fail here, the Crusade, the Reach, and the Adeptus Astartes as a whole may well suffer greatly as a consequence.
-
-130
 
 <!-- page 132 -->
 
@@ -3095,8 +2845,6 @@ Tibias cuts the transmission short after his invitation and defers any other com
 
 The Kill-team is invited aboard the Flame by Tibias, along with the other two commanders, to plan their assault on the world. Even at this early stage, the GM should convey a sense of the tension between the Chapters. This can be evident to astute player characters in the way the Adeptus Astartes vessels are spaced apart, rather than grouped into combat formation (evident with a Routine (+20) Tactics (Void Combat) Test), and the way each of the commanders responds to Tibias’s “request,” making it clear this is a courtesy they are extending, rather than responding to any formal alliance or order (evident from a Routine (+20) Perception or Common Lore (Adeptus Astartes) Test). Once the Kill-team has reached the Flame by Thunderhawk, gliding above the murky brown/blue curve of Rheelas, they will receive an honoured welcome, Tibias himself greeting them with an honour guard at the void-lock. He will be pleased that such elite warriors are here to share in the glory of this endeavour and be generally friendly toward the player characters as he leads them to meet with the others in the war room. The GM can use this moment to have any Salamander, Iron Hands, or White Scars Battle-Brothers in the Kill-team to
 
-131
-
 <!-- page 133 -->
 
 #### the XenOs inspired reBelliOn
@@ -3104,8 +2852,6 @@ The Kill-team is invited aboard the Flame by Tibias, along with the other two co
 Little will actually be known by the Kill-team about the nature of the xenos inspired rebellion spreading across Rheelas when they arrive. This is largely because it is a fabrication of the Alpha Legion, but also because Imperial Naval Intelligence has made some “assumptions” from what little they have learned. What the player characters will be able to learn from reports gathered from vox intercepts from the planet’s surface indicates that the rebellion speaks of the return of alien masters and rising up against the oppression of the Imperium. From this vague rebellious rhetoric, the Navy has filled in the blanks, branding the uprising as engineered by Tau sympathizers and spies. Any Battle-Brother that takes the time to read the Blockade Fleet reports on the uprising can make a Challenging (+0) Intelligence Test to realise it actually doesn’t know anything substantial about the rebellion or who is behind it. The reality is that there is no planet-spanning rebellion (the hive cities of Rheelas are just too fragmented and isolated). Instead, it is a collection of rebel organisations created and trained by the Alpha Legion and their agents. Some of the rebels believe they are in fact fighting for the Tau and hope the aliens will descend as saviors while others have truly given over to Chaos and are dedicated sects of the Stigmartus. Most, however, are simply anti-Imperial movements, fighting to be free of the blockade and restore the Granite Lord to power.
 
 meet with members of their own Chapter and formal Chapter greetings exchanged. Each commander will be especially interested if one of his own is part of the Kill-team, as all the commanders consider this an Adeptus Astartes operation (rather than one sanctioned by the Inquisition) and see the Battle-Brothers as members of their own Chapter first. The Kill-team will be ushered into the Flame’s vast war room, where the other commanders, Felross and Akhutai, are waiting (each with an honour guard in tow). In the centre of the chamber, beneath a vast domed canopy of vista plates which look down on Rheelas, is a detailed holographic tactical display of the world showing targets and landmasses. Once the formal greetings are out of the way, the GM can give the players a chance to get to know each of the three commanders and the world they are about to assault. They should be able to ask questions of the commanders, which have been here a bit longer than them, and get a feel for the situation. At least to start with, the commanders are being very civil to each other and as yet there are no disagreements over the intended course of action. The GM may also wish to have some of the important members of each Chapter (such as Librarians, Chaplains, or Veterans) present for the PCs to meet.
-
-132
 
 #### tArGets And tACtiCs
 
@@ -3127,8 +2873,6 @@ If the Kill-team joins the Iron Hands, they will descend onto the Granite Spire 
 
 The Granite Spire is in essence a hive city balanced on a pillar of rock. It can be divided into three main areas: the Crown, the Bulk, and the Depths. The Crown is the domain of the Granite Lord and the sectors for the Administratum, Mechanicus, and Ministorum. Since the arrival of the Alpha Legion this area has been sealed (awaiting the ritual to open the rift) and is under guard by a regiment of Granite Guards (the GM can use the Renegade Militia profile on Deathwatch page 364 to represent them). They believe they are protecting the Crown for the return of the Granite Lord and will fight bitterly to hold his chambers. They are, in fact, the first sacrifice for the ritual, placed here by the Alpha Legion and expected to die (the Alpha Legion know the Spire will be among the first targets of the Adeptus Astartes). The GM can make defeating the Guard as lengthy or as brief as he chooses, but the Killteam should have assistance from the Iron Hands. After the Guard is defeated, if the Kill-team search the Crown they will discover that all Imperial religious iconography in the Ministorum sector has been defaced. This is odd, as the Aquilas and statues remain untouched. The Bulk is home to several hundred thousand citizens, living a miserable, starved existence. Rebellions are rife throughout the populace but, sealed off from the armouries of the Crown, are ill equipped and little threat to Adeptus Astartes. If the Kill-team manages to question
 
-133
-
 <!-- page 135 -->
 
 #### missiOn: seCure the spire
@@ -3140,8 +2884,6 @@ This will involve defeating all resistance, establishing a clear command over th
 Information indicates there are vaults and cogitators in the depths of the Granite Spire which might hold clues to the recent history of the rebellion. Locals might also be able to shed some light of what has been transpiring on Rheelas, if properly interrogated.
 
 a citizen (requiring either Charm or Interrogation modified depending on their choice of subject and their bribes—food will work especially well here) they will learn a little of what has transpired. For years they have suffered, isolated and dying, their numbers once reaching into the millions. Recently, men from beyond the Spire arrived, speaking of salvation, forming men into fighting groups and taking them away. The Granite Guard, which had for so long stood vigil in the Crown, were re-equipped and the Crown sealed off. Then the signal started, endlessly repeating preaching the return of alien masters. Most citizens only feared the worst, which now seems to have arrived in the form of the Emperor’s Angels of Death. The citizens seldom visit the Depths. Given over mostly to machines to run the Spire, it is a dark, crammed, and dirty place. A careful search of this area will reveal vaults filled with all manner of lore and artefacts (largely worthless to the Kill-team). Among them will be Jolus’s reports, transcripts of the proposed meeting with the Tau, and the Granite Lord’s misgivings. If they can decipher the vaults indexing systems, requiring a Hard (–20) Intelligence Test, or a Challenging (+0) Common Lore (Administratum) Test, they will discover reports of Stigmartus plots to infiltrate the world before the arrival of the Crusade. The vault are not without their dangers and the GM can have rebels lay ambushes for them as they work their way through the dusty tunnels. The Depths also hangs directly over the ocean and rebels might also rig the floor to fall away or whole sections to detach, forcing the Kill-team to jump or climb for their lives.
-
-134
 
 ## First strike (white sCArs)
 
@@ -3177,8 +2919,6 @@ If the GM wants to make this encounter more challenging, he can have the Kill-te
 
 Part one will come to a close with the completion of their landing. Depending on the success of the Kill-team’s first mission and where they chose to make their landing, they will have learned something about the nature of the rebellion, and also potentially more about one of the Chapters. The GM can take this into account later (see Tension Tracker) to improve the relations between the Kill-team and the Chapter they assisted. At this point the Alpha Legion will make their first move and the GM can move on to the second part of the adventure.
 
-135
-
 <!-- page 137 -->
 
 ## Part Two: A Different Kind of War
@@ -3192,8 +2932,6 @@ uring the White Scars’ assault on Hellsmark, the Alpha Legion will have been q
 ## trAitOrs in Our midst
 
 The Alpha Legion, under the command of Kordrac the Silent (see below), have developed a simple plan to divide and weaken the Adeptus Astartes so they can open the warp rift and conquer Rheelas. They know full well that sparking open war between the Chapters will be next to impossible, such conflicts burning out quickly and tempered by the Chapters duty and honour to the Codex Astartes. Instead, Kordrac simply wants to keep them off balance, drive a wedge between the commanders and, when the true attack does arrive, make them doubt their allies. His plan has two main components: disrupt
-
-136
 
 communications and sow confusion through subterfuge. The first he will achieve via the vox jamming signal, while the second hinges on his warriors disguised as loyalists firing on their brothers, staging ambushes not to destroy but to make the commanders doubt each other and distrust those not of their own Chapter. The destruction of the Kill-team in all of this is incidental to Kordrac and, so at least initially he has not gone to any great lengths to get them out of the way. The Alpha Legion ambush against the Kill-team will likely take place on Hellsmark as it is sinking into the Shifting Sea; if the player characters do not go to Hellsmark, the GM can alter the encounter to suit the new location (i.e. remove the sinking city elements). As the Kill-team makes its way to the White Scars, Hellsmark will be falling apart around them, tilting as it sinks into the sea. The GM should impose a -20 penalty on all Agility Tests to move faster than a walk down the sloping corridors and platforms or through areas already partially flooded with icy water. As they reach the lower levels from where Akhutai sent the signal, they will begin to see the signs of battle, bodies of rebels strewn around and walls punctured by bolt shells. Entering a broad pumping chamber filled with pistons and gantries, the Kill-team will see a group of four Salamanders apparently checking the bodies of some slain rebels. As they approach, the nearest Salamander will turn and shout “For the Emperor!” (a battle cry deliberately chosen by the Alpha Legion as confusing and disruptive) and then open fire with his bolter. The GM can allow the Battle-Brothers to make a Very Hard (-30) Awareness Test to notice something is not quite right about the Salamanders’ power armour (it has been recently painted and lacks company or squad insignia), which will allow them to avoid being surprised. Use the Chaos Space Marine profile from page 363 of Deathwatch to represent the Alpha Legionaries. After five rounds of combat, the Alpha Legion will be joined by a Magnitude 40 Horde of Renegade Militia (Deathwatch page 364). If the Kill-team manages to kill one or more of the Alpha Legion (or the fight goes on for more than 15 rounds), then the Alpha Legion will retreat, using the militia to cover their escape. The Kill-team will quickly be able to detect the taint of Chaos (though not necessarily that these are Alpha Legionaries) if they can examine a body. After defeating or retreating from the ambush, the Killteam will need to escape Hellsmark before it completely goes under. This will involve running up through the flooding levels to get to their shuttle or Thunderhawk. The GM can make this as hard or easy has he chooses, making the Battle- Brothers pass Strength Tests or Agility Tests to force open doors or climb broken gantries amid torrents of sea water. They may also encounter more enemies on their way out. The GM should avoid too many more combats, or any further encounters with the Alpha Legion, but there may still be pockets of panicked heretics and militia. When the Kill-team reaches the precarious landing decks, they will face another challenge. Three White Scars are here awaiting pick up by their Chapter, these have also survived an Alpha Legion ambush. Bolters will be drawn and tense words exchanged and the Kill-team will need to talk the White Scars down. The GM should have them pass a Fellowship based
 
@@ -3215,8 +2953,6 @@ Felross and the bulk of the Iron Hands will still be holding the Granite Spire a
 
 The Alpha Legion, in an alliance with the Stigmartus, have been planning the conquest of Rheelas for many years. As part of the legion’s grander plans it intends to turn the world into a staging area for assaults against the Canis Salient and the Iron Collar, taking vital Imperial attention away from the Cellebos Warzone and destabilising the whole region. Even the Alpha Legion could not move a fleet past the blockade large enough to conquer the world, nor could the world be supplied by normal means so close to the heart of Imperial control in the sector. Instead, the grand plan fell to a champion of the legion, Kordrac the Silent, a brutal and cunning Traitor Space Marine. His mouth melded shut by mutation, Kordrac nevertheless radiates power and command, directing his troops with curt hand gestures and dark looks. A brilliant tactician and scholar of forbidden lore, it was Kordrac who discovered the warp rift and how it could be linked from the heart of the Hadex Anomaly to Rheelas and thus bypass the Iron Collar and the Blockade Fleet. With a score of Traitor Marines under his command he secretly made a landing on Rheelas and began to turn the population into cults to the ruinous powers or to open hatred of the Imperium. To open the rift, however, he needed a potent sacrifice (the blood of a powerful member of the Emperor’s chosen) and so he has lured the Adeptus Astartes to the world. The Ruinous Powers have favoured Kordrac and three Chapters have answered the call. Where he hoped to kill but one Battle-Brother, he now plans to kill the three most powerful Space Marines on Rheelas: Akhutai, Felross, and Tibias. Such an offering could not be refused by the Dark Gods and the rift will open strong and true, allowing the Stigmartus hordes to flood the world.
 
-137
-
 <!-- page 139 -->
 
 #### white sCArs
@@ -3234,8 +2970,6 @@ In addition to those noted above, every location will have at least a squad or m
 #### white Out
 
 In response to a coded signal from the ground, one of the frigates is raining down a barrage cannon salvo onto one of the seaborne hive cities. The Alpha Legion, using a transponder taken from the corpse of a loyalist, are sending the signal, and one of the Chapters is taking the brunt of the attack. The Kill-team will receive a brief message through the vox jammer requesting assistance. The Kill-team must then fight their way past rebel forces to loyalist squads and try to get them out. If they are to be successful they will also need to call off the barrage, which means hunting down the Alpha Legion and stopping the signal or figuring out another way to get a message to the frigate, such as reaching near orbit in a shuttle or using a flash code that can be seen from space.
-
-138
 
 #### wAtery deAth
 
@@ -3267,8 +3001,6 @@ While the player characters are gathering the scattered Adeptus Astartes forces,
 
 The Alpha Legion has prepared a number of false voxtransmissions to lure the Space Marine Commanders into a cunningly-devised trap in the Crown of the Granite Spire. The key elements to this meeting are as follows: •The Crown is considered “neutral ground.” •The Crown is one of the few areas on the planet that carries the gravitas of authority suitable for Space Marines. •The Crown is regarded by the people of Rheelas as an important symbol and landmark. The GM should consider one of the following options for a false transmission (based on the actions of the Kill-team and his own preferences) to set up the climax of the adventure. Each of these is a ruse and lure created by the Alpha Legion. Trusted Ally: A vox-message is transmitted to the Space Marine commanders from Liaison Officer Niahl, an Imperial Navy Lieutenant serving with the Warmaster. Niahl explains that he has recently arrived on the business of the Lord Militant and desires to meet with the Space Marine Commanders in the Crown. Rheelas Citizens: The Space Marines are contacted by the Hive Captains Alliance. The Alliance wishes to meet with the Space Marine Commanders to formally swear loyalty to the Imperium and present any assistance they can to the Crusade. Mysterious Visitor: A formal invitation is transmitted to the Space Marine Commanders using an older Inquisition cipher, claiming that Inquisitor Veilan of the Ordo Xenos wishes to meet with them about a dire threat to the Crusade.
 
-139
-
 <!-- page 141 -->
 
 ## Part Three: The Last Betrayal
@@ -3278,8 +3010,6 @@ The Alpha Legion has prepared a number of false voxtransmissions to lure the Spa
 –Felross, Iron Hands Captain 7th Company T
 
 he final part of the adventure takes place in the Crown of the Granite Spire. Kordrac intends to kill at least one of the Space Marine Captains and open the warp rift to the Acheros Salient. The Kill-team will arrive in the Granite Lord’s vaulted chamber (still strewn with the bodies of the Granite Guard) at the same time as the other commanders. Depending on whether the player characters have united most of the Adeptus Astartes or are in contact with one or more of the commanders, they may be well organised at this point and suspecting a move by the Alpha Legion. The GM should give them a chance to organise their forces and lay plans before they attend the meeting.
-
-140
 
 ## détente
 
@@ -3299,8 +3029,6 @@ Kordrac will attack the Space Marine Captains either when it becomes evident the
 
 Captains against Krodrac and his own personal retinue (use the Chaos Space Marine profile from page 363 of Deathwatch) that the Chaos Space Marine is covered in arcane symbols and bloody icons. If a Battle-Brother passes a Challenging (+0) Forbidden Lore (Daemonology or the Warp) Test he will realise Kordrac is a daemon vessel and, if he is killed, he will likely transform into a Daemon Prince. If the PCs do not intervene, Kordrac will be killed by the Captains and transform. Otherwise, they must try to stop him from killing a Captain without killing him in turn (i.e. Grappling, stunning, psy powers, etc.). The GM doesn’t need to make rolls for the Captains or play out their contribution to the fight unless he wants to (he can assume they are part of the background action). Therefore, if Kordrac is not stopped or killed in 5 rounds, then he will kill one of the Captains and the rift will begin to open. Alternatively, if he dies, he will burst in a shower of gore and become a Daemon Prince (use the Daemon Prince profile from page 362 of Deathwatch). At this point things will get much worse and if in any round the PCs fail to do damage to him (after reduction for armour and Toughness) he will kill one of the Captains and the rift will begin to open. If the rift begins to open, a freezing crimson haze starts to envelop the chamber; the PCs will have 5 rounds to stop it by killing Kordrac (or his daemon form). If they fail, Stigmartus heretic militia will begin to flood out of the portal and attack. From here on the only way to seal the rift is to fight through it, against the vast hordes of Stigmartus and destroy the gateway from the other side (Librarians and PCs with Forbidden Lore (the Warp) have a chance to know this). If the gate is not sealed, Rheelas will eventually fall and a true war will erupt within the quarantined worlds.
 
-141
-
 <!-- page 143 -->
 
 ## COnClusiOn
@@ -3310,8 +3038,6 @@ Once the gate is sealed, or its opening has been averted, and Kordrac has been s
 ## lAsting tensiOns
 
 At the end of the adventure, the GM should take note of where the Tension Tracker ended up. If the Tension Tracker was low, 20 or less, then no lasting damage has been done. If it ended up higher, and especially if it led to fighting between the Chapters, then this will have an effect on how all three Chapters interact within the Jericho Reach and, to a lesser extent, how they view the Deathwatch given the involvement of the PCs. For the Battle-Brothers, this could mean only limited aid from such Chapters in the future or an effort by the commanders to avoid them. For the Chapters, it could have significant military implications as Warmaster Tetrarchus is frustrated by the refusal of Salamanders, Iron Hands, or White Scars companies to fight along side each other. The GM should also remember that all three Chapters involved in the conquest of Rheelas second Battle-Brothers into the Deathwatch and the PCs may discover new arrivals, or even old comrades, viewing them in a different light if they were responsible for dishonour to their Chapter or the death of one of its commanders. A result of 5 Tension or less between two Chapters indicates that they have reconciled and (at the GM’s discretion) a bond or debt of honour between the two Chapters may be incurred. This means that the Chapters work together much more smoothly in the future, their bonds of Brotherhood strengthened. A result of 30 Tension or more between two Chapters indicates that they have an ongoing grudge or feud due to this incident and the memories of Rheelas are a bitter taste in the mouths of the two commanders for decades to come.
-
-142
 
 <!-- page 144 -->
 

@@ -115,6 +115,7 @@ sources:
 | [Stunner](#stunner) | RT |
 | [Tanglefoot](#tanglefoot) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
+| [Toxin](#toxin) | RT |
 | [Tube Charge](#tube-charge) | OW |
 | [Venom Cannon](#venom-cannon) | DW |
 | [Virus](#virus) | RT |
@@ -151,6 +152,7 @@ Same text in: OW Core Rulebook p. 183.
 
 ### Table notes
 
+- † Rounds will only effect flora and have no other effect. (RT Core Rulebook, p. 128)
 - † Damage only effects ﬂora and has no other effect. (OW Core Rulebook, p. 184)
 
 ## Anti-Plant Round
@@ -189,6 +191,10 @@ _No description in source._
 
 _No description in source._
 
+### Table notes
+
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
+
 ## Astartes Frag Missile
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
@@ -198,6 +204,10 @@ _No description in source._
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
 
 ## Astartes Incendiary Grenade
 
@@ -229,6 +239,10 @@ _No description in source._
 
 _No description in source._
 
+### Table notes
+
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
+
 ## Astartes Krak Missile
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
@@ -238,6 +252,10 @@ _No description in source._
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for (DW Living Errata v1-1, p. 12)
 
 ## Astartes Nova Grenade
 
@@ -985,6 +1003,10 @@ _Source: RT intothestorm, p. 117_
 
 Same text in: OW Core Rulebook p. 184.
 
+### Table notes
+
+- † Varies with Launcher used (RT intothestorm, p. 118)
+
 ## Missile Pod
 
 | Source | Page | Class | Range | Dam | Pen | Special |
@@ -1078,7 +1100,7 @@ _No description in source._
 
 ### Description
 
-Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour ofers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s efects, add +1 to the roll (to a maximum of 10) on Table 5–3: Hallucinogen Effects from page 146 of the DARK HERESY Core Rulebook.
+Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour offers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s effects, add +1 to the roll (to a maximum of 10) on Table 5–3: Hallucinogen Effects from page 146 of the DARK HERESY Core Rulebook.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
@@ -1177,7 +1199,7 @@ _Source: BC Tome of Decay, p. 45_
 
 #### Dark Heresy (2nd ed.)
 
-Diicult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term efects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he sufers damage), he must immediately make a Hard (–20) Toughness test or sufer 2d10 Toughness damage.
+Difficult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
@@ -1242,6 +1264,10 @@ _Source: RT intothestorm, p. 117_
 
 Same text in: OW Core Rulebook p. 184.
 
+### Table notes
+
+- † Varies with Launcher used (RT intothestorm, p. 118)
+
 ## Scything Talons
 
 | Source | Page | Class | Dam | Pen | Special |
@@ -1283,7 +1309,7 @@ _Source: DH2 Core Rulebook, p. 159_
 
 ### Table notes
 
-- †† Unlike blind, this only interferes with visual sight. (OW Core Rulebook, p. 184)
+- †† Unlike blind grenades, this only interferes with visual sight. (RT Core Rulebook, p. 128)
 
 ## Smoke Round
 
@@ -1309,7 +1335,7 @@ _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
 ### Description
 
-A terror weapon available only in Askellon’s most illicit of black markets, the spore bomb is a small stasis chamber that contains a large dose of fresh Temperance mind-mould spores. A spore outbreak can last for months, making this heretical device a terrible danger in densely packed habs and a great concern to numerous Askellian Inquisitors. Any character within the blast radius of a spore bomb sufers the efects described under mind-mould (see page 403 of the DARK HERESY Core Rulebook).
+A terror weapon available only in Askellon’s most illicit of black markets, the spore bomb is a small stasis chamber that contains a large dose of fresh Temperance mind-mould spores. A spore outbreak can last for months, making this heretical device a terrible danger in densely packed habs and a great concern to numerous Askellian Inquisitors. Any character within the blast radius of a spore bomb suffers the effects described under mind-mould (see page 403 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
@@ -1322,6 +1348,10 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 ### Description
 
 _No description in source._
+
+### Table notes
+
+- † Varies with Launcher used (RT intothestorm, p. 118)
 
 ## Starflare Round
 
@@ -1410,9 +1440,21 @@ _Source: RT intothestorm, p. 118_
 
 ### Description
 
-Seen as a miraculous weapon and the Will of the Emperor made manifest, Tears of the Emperor contain a bloodlike substance said to weep from statues and relics across Askellon. Carefully collected in ornate crystal bottles, they are a potent weapon against the forces of Chaos. When a psyker is struck by an attack from this weapon, he must immediately roll on Table 6–3: Perils of the Warp (see page 197 of the DARK HERESY Core Rulebook). When a creature with the Daemonic trait is struck by this weapon, it gains the Warp Instability trait until the end of the encounter. If it already has this trait, it sufers a –20 penalty to the tests it makes for this trait until the end of the encounter
+Seen as a miraculous weapon and the Will of the Emperor made manifest, Tears of the Emperor contain a bloodlike substance said to weep from statues and relics across Askellon. Carefully collected in ornate crystal bottles, they are a potent weapon against the forces of Chaos. When a psyker is struck by an attack from this weapon, he must immediately roll on Table 6–3: Perils of the Warp (see page 197 of the DARK HERESY Core Rulebook). When a creature with the Daemonic trait is struck by this weapon, it gains the Warp Instability trait until the end of the encounter. If it already has this trait, it suffers a –20 penalty to the tests it makes for this trait until the end of the encounter
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Toxin
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+
+### Description
+
+Deadly and fast acting, toxin grenades use lethal chemicals and viral agents which can permeate skin and even light protective gear. Anyone within 10 metres of a detonating Toxin grenade must succeed on a Difficult (–10) Toughness Test or suffer 2d10+4 damage (this damage also has the Toxic quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade can only be thrown.
+
+_Source: RT intothestorm, p. 118_
 
 ## Tube Charge
 
@@ -1447,6 +1489,10 @@ _No description in source._
 Virus grenades house powerful biological toxins which can break down biological systems in moments before leaping to neighbouring creatures to infect them. They can quickly kill scores of people before mutating into a non-lethal strain or running out of victims near enough to be attacked.
 
 _Source: RT Core Rulebook, p. 127_
+
+### Table notes
+
+- ††† If the grenade causes any Damage, then, each round after the fri st, check for another target at random (friend or foe) within d5 metres to see if any (RT Core Rulebook, p. 128)
 
 ## Vortex Grenade
 
@@ -1512,6 +1558,6 @@ _Source: RT hostileacquisitions, p. 53 (described under “Web”)_
 
 ### Description
 
-Whiteire is a terrifying substance that burns exposed lesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he sufers a single automatic hit that inlicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for sufocation (see page 243 of the DARK HERESY Core Rulebook).
+Whiteire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_

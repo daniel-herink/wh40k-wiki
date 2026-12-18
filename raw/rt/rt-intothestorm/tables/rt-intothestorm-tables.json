@@ -25,7 +25,7 @@
       "Name": "Assault Lasgun",
       "Class": "Basic",
       "Range": "50m",
-      "RoF": "1/–/5",
+      "RoF": "S/–/5",
       "Dam": "1d10+3 E",
       "Pen": "0",
       "Clip": "120",
@@ -35,7 +35,10 @@
       "Availability": "Average"
      },
      "section": "Las Weapons",
-     "y": 97.0
+     "y": 97.0,
+     "corrected": {
+      "RoF": "1/–/5"
+     }
     },
     {
      "cells": {
@@ -409,7 +412,7 @@
       "Name": "Clovis Plasma Gun",
       "Class": "Basic",
       "Range": "60m",
-      "RoF": "1/3/5",
+      "RoF": "S/3/5",
       "Dam": "1d10+5 E",
       "Pen": "6",
       "Clip": "40",
@@ -419,14 +422,17 @@
       "Availability": "Extremely Rare"
      },
      "section": "Plasma Weapons",
-     "y": 374.0
+     "y": 374.0,
+     "corrected": {
+      "RoF": "1/3/5"
+     }
     },
     {
      "cells": {
       "Name": "Wrath Plasma Pistol",
       "Class": "Pistol",
       "Range": "40m",
-      "RoF": "1/–/–",
+      "RoF": "S/–/–",
       "Dam": "1d10+8 E",
       "Pen": "6",
       "Clip": "8",
@@ -436,7 +442,10 @@
       "Availability": "Extremely Rare"
      },
      "section": "Plasma Weapons",
-     "y": 392.0
+     "y": 392.0,
+     "corrected": {
+      "RoF": "1/–/–"
+     }
     }
    ],
    "header_x": [
@@ -984,7 +993,7 @@
     },
     {
      "cells": {
-      "Name": "Toxin Varies with Launcher used†",
+      "Name": "Toxin",
       "Class": "Thrown",
       "Range": "SBx3",
       "RoF": "S/–/–",
@@ -1010,6 +1019,9 @@
     438.0
    ],
    "y": 69.0,
+   "footnotes": [
+    "† Varies with Launcher used"
+   ],
    "zone": {
     "x0": 48.9,
     "x1": 603.8,
@@ -1032,9 +1044,7 @@
      223.5,
      228.5,
      234.0,
-     246.0,
-     255.0,
-     258.0
+     246.0
     ]
    }
   },
@@ -2432,28 +2442,36 @@
     },
     {
      "cells": {
-      "Name": "Flexsteel Heavy Power",
+      "Name": "Flexsteel",
       "Covered": "Arms, Body, Legs",
       "AP": "4",
-      "Wt": "7 kg 150",
-      "Availability": "Very Rare Extremely"
+      "Wt": "7 kg",
+      "Availability": "Very Rare"
      },
      "section": "Locations",
      "y": 119.0
     },
     {
      "cells": {
-      "Name": "Armour Thermal",
-      "Covered": "All All",
-      "AP": "9 3",
-      "Wt": "kg 12 kg",
-      "Availability": "Rare Rare"
+      "Name": "Heavy Power Armour",
+      "Covered": "All",
+      "AP": "9",
+      "Wt": "150 kg",
+      "Availability": "Extremely Rare"
      },
      "section": "Locations",
-     "y": 159.0,
-     "issues": [
-      "two ranges/AP values: probably two rows merged"
-     ]
+     "y": 142.0
+    },
+    {
+     "cells": {
+      "Name": "Thermal",
+      "Covered": "All",
+      "AP": "3",
+      "Wt": "12 kg",
+      "Availability": "Rare"
+     },
+     "section": "Locations",
+     "y": 159.0
     }
    ],
    "header_x": [
@@ -3092,7 +3110,7 @@
       "Clip": "40",
       "Rld": "1 Full",
       "Special": "Inaccurate, Unreliable",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Rare/Average"
      },
      "section": null,
@@ -3109,7 +3127,7 @@
       "Clip": "8",
       "Rld": "2 Full",
       "Special": "Inaccurate, Unreliable, Flame",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Very Rare/ Scarce"
      },
      "section": null,
@@ -3126,7 +3144,7 @@
       "Clip": "50",
       "Rld": "2 Full",
       "Special": "Inaccurate, Unreliable, Unwieldy, Storm",
-      "Wt": "45",
+      "Wt": "45 kg",
       "Availability": "Extremely Rare/ Rare"
      },
      "section": null,
@@ -3143,7 +3161,7 @@
       "Clip": "1",
       "Rld": "Half",
       "Special": "Inaccurate, Unreliable",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Very Rare/ Scarce"
      },
      "section": null,
@@ -3164,6 +3182,7 @@
     454.8
    ],
    "y": 69.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 48.9,
     "x1": 603.8,
@@ -3208,7 +3227,7 @@
       "Dam": "4d10+5",
       "Pen": "0",
       "Special": "Accurate, Blast (1d5)",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Extremely Rare/Rare"
      },
      "section": "Table 3—17: Ork Grenades and Missiles",
@@ -3223,7 +3242,7 @@
       "Dam": "2d10 R",
       "Pen": "0",
       "Special": "Blast (2)",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Extremely Rare/Rare"
      },
      "section": "Table 3—17: Ork Grenades and Missiles",
@@ -3238,7 +3257,7 @@
       "Dam": "2d10+5 X",
       "Pen": "2",
       "Special": "Blast (1)",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Scarce/Common"
      },
      "section": "Table 3—17: Ork Grenades and Missiles",
@@ -3253,7 +3272,7 @@
       "Dam": "Special",
       "Pen": "0",
       "Special": "Smoke",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Rare/Average"
      },
      "section": "Table 3—17: Ork Grenades and Missiles",
@@ -3272,6 +3291,7 @@
     424.6
    ],
    "y": 683.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 48.9,
     "x1": 603.8,
@@ -3307,7 +3327,7 @@
       "Dam": "2d10 R",
       "Pen": "2",
       "Special": "Tearing, Unbalanced",
-      "Wt": "10",
+      "Wt": "10 kg",
       "Availability": "Rare/Average"
      },
      "section": null,
@@ -3317,29 +3337,35 @@
      "cells": {
       "Name": "Grabba Stikk",
       "Class": "Melee",
-      "Range": "2",
+      "Range": "2m",
       "Dam": "1d5",
       "Pen": "0",
       "Special": "Snare",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Rare/Average"
      },
      "section": null,
-     "y": 709.0
+     "y": 709.0,
+     "corrected": {
+      "Range": "2"
+     }
     },
     {
      "cells": {
       "Name": "Grotwhip",
       "Class": "Melee",
-      "Range": "3",
+      "Range": "3m",
       "Dam": "1d10+3 R",
       "Pen": "0",
       "Special": "Flexible, Tearing, Primitive",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Rare/Average"
      },
      "section": null,
-     "y": 721.0
+     "y": 721.0,
+     "corrected": {
+      "Range": "3"
+     }
     },
     {
      "cells": {
@@ -3349,7 +3375,7 @@
       "Dam": "2d10 E",
       "Pen": "10",
       "Special": "Power Field, Tearing, Unwieldy",
-      "Wt": "17",
+      "Wt": "17 kg",
       "Availability": "Near Unique/Very Rare"
      },
      "section": null,
@@ -3367,6 +3393,7 @@
     461.4
    ],
    "y": 684.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 82.9,
     "x1": 603.8,
@@ -3509,7 +3536,7 @@
       "Name": "‘Ard Hat",
       "Covered": "Head",
       "AP": "2",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Scarce/Common"
      },
      "section": "Locations",
@@ -3520,7 +3547,7 @@
       "Name": "Boss Pole",
       "Covered": "Head",
       "AP": "—",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Very Rare/Rare"
      },
      "section": "Locations",
@@ -3531,7 +3558,7 @@
       "Name": "‘Eavy Armor",
       "Covered": "Body, Legs",
       "AP": "4",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Very Rare/Scarce"
      },
      "section": "Locations",
@@ -3542,7 +3569,7 @@
       "Name": "Iron Gob",
       "Covered": "Head",
       "AP": "2",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Very Rare/Scarce"
      },
      "section": "Locations",
@@ -3553,7 +3580,7 @@
       "Name": "Squighide",
       "Covered": "Body. Arms, legs",
       "AP": "3",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Scarce/Plentiful"
      },
      "section": "Locations",
@@ -3568,6 +3595,7 @@
     446.1
    ],
    "y": 666.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 296.9,
     "x1": 603.8,
@@ -3600,7 +3628,7 @@
       "Name": "Fetish Pouch",
       "Covered": "—",
       "AP": "—",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Extremely Rare/Very Rare"
      },
      "section": "Locations",
@@ -3611,7 +3639,7 @@
       "Name": "Kroot Leathers",
       "Covered": "All",
       "AP": "2",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Very Rare/Rare"
      },
      "section": "Locations",
@@ -3622,7 +3650,7 @@
       "Name": "Totem",
       "Covered": "—",
       "AP": "—",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Near Unique/ Extremely Rare"
      },
      "section": "Locations",
@@ -3637,6 +3665,7 @@
     484.1
    ],
    "y": 81.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 330.9,
     "x1": 603.8,

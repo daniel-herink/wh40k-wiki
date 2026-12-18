@@ -426,19 +426,35 @@
     },
     {
      "cells": {
-      "Name": "Name Core-Gel — Scatter-Caster",
-      "Class": "Weight Cost 500 10kg 450",
-      "Range": "Av Rare Rare",
-      "RoF": "ai lability",
+      "Name": "Core-Gel —",
+      "Class": "500",
+      "Range": "Rare",
+      "RoF": "",
       "Dam": "",
-      "Pen": "enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack.",
+      "Pen": "The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants",
       "Special": "",
       "Wt": "",
       "Cost": "",
       "Availability": ""
      },
      "section": "ARGEAR AND EQUIPMENT",
-     "y": 693.0
+     "y": 705.5
+    },
+    {
+     "cells": {
+      "Name": "Scatter-Caster",
+      "Class": "10kg 450",
+      "Range": "Rare",
+      "RoF": "",
+      "Dam": "",
+      "Pen": "Trait are required to use an Alatus-pattern Jump Pack.",
+      "Special": "",
+      "Wt": "",
+      "Cost": "",
+      "Availability": ""
+     },
+     "section": "ARGEAR AND EQUIPMENT",
+     "y": 718.0
     }
    ],
    "header_x": [
@@ -464,8 +480,6 @@
      112.5,
      180.5,
      209.5,
-     693.0,
-     695.5,
      705.5,
      707.5,
      718.0,
@@ -607,9 +621,6 @@
     238.5
    ],
    "y": 77.5,
-   "footnotes": [
-    "†Programmed Instinct: Velox Servitors are programmed the C.A.T. needs to spend one full minute per level of Difﬁculty"
-   ],
    "zone": {
     "x0": 85.5,
     "x1": 308.5,

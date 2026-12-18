@@ -21,7 +21,9 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4 kg | 20 | Scarce |
 | DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4 kg | 20 | Scarce |
-| OW Hammer of The Emperor | 120 | Melee | — | 1d10 I+1 | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | — | Scarce |
+| OW Hammer of The Emperor | 120 | Melee | — | 1d10+1 I ※ | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | — | Scarce |
+
+_※ OW Hammer of The Emperor p. 120: Dam printed as “1d10 I+1”, corrected to “1d10+1 I” (printing error)._
 
 ## Description
 

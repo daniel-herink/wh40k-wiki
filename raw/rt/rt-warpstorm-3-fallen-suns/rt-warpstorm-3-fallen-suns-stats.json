@@ -1,8 +1,8 @@
 {
  "slug": "rt-warpstorm-3-fallen-suns",
  "pages": 74,
- "chars": 320360,
- "avg_chars": 4329,
+ "chars": 320097,
+ "avg_chars": 4325,
  "empty_pages": [
   7
  ],
@@ -11,9 +11,10 @@
  "dup_dropped": 744,
  "rotated_dropped": 0,
  "table_dropped": 0,
+ "running_dropped": 68,
  "tables_rendered": 0,
  "lig_joins": 2,
  "dup_ratio": 0.0023,
- "seconds": 14.1,
+ "seconds": 11.5,
  "error": null
 }

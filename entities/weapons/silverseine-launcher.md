@@ -21,6 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-A specialist class of weapon designed to subdue and capture Daemons, silverseine launchers fire sheets of wiring laced with Truesilver. The nets rarely needs to hold Daemons for long, though, as the sanctified metals painfully eat away at their flesh and helps banish them back to the Warp. Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round. 41 Chapter II: The War for Souls
+A specialist class of weapon designed to subdue and capture Daemons, silverseine launchers fire sheets of wiring laced with Truesilver. The nets rarely needs to hold Daemons for long, though, as the sanctified metals painfully eat away at their flesh and helps banish them back to the Warp. Silverseine launchers double their Snare value against characters with the Daemonic trait. Any such adversary trapped in a silverseine net must also test for Warp Instability at the start of each round.
 
 _Source: DH2 Enemies Beyond, p. 42_

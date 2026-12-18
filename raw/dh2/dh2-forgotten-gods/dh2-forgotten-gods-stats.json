@@ -1,8 +1,8 @@
 {
  "slug": "dh2-forgotten-gods",
  "pages": 146,
- "chars": 677819,
- "avg_chars": 4642,
+ "chars": 672834,
+ "avg_chars": 4608,
  "empty_pages": [
   1,
   2,
@@ -13,8 +13,11 @@
  "glyphs": 673771,
  "dup_dropped": 0,
  "rotated_dropped": 0,
+ "table_dropped": 0,
+ "running_dropped": 138,
+ "tables_rendered": 0,
  "lig_joins": 4,
  "dup_ratio": 0.0,
- "seconds": 42.4,
+ "seconds": 35.6,
  "error": null
 }

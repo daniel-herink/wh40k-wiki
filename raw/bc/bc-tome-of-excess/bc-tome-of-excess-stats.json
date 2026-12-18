@@ -1,10 +1,11 @@
 {
  "slug": "bc-tome-of-excess",
  "pages": 146,
- "chars": 675298,
- "avg_chars": 4625,
+ "chars": 667602,
+ "avg_chars": 4572,
  "empty_pages": [
   1,
+  144,
   146
  ],
  "body_font_size": 10.0,
@@ -12,9 +13,10 @@
  "dup_dropped": 0,
  "rotated_dropped": 5184,
  "table_dropped": 1637,
+ "running_dropped": 149,
  "tables_rendered": 4,
  "lig_joins": 2,
  "dup_ratio": 0.0,
- "seconds": 39.7,
+ "seconds": 32.8,
  "error": null
 }

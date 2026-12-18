@@ -22,3 +22,7 @@ class: ["Basic"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- †† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry. (DW Living Errata v1-1, p. 10)

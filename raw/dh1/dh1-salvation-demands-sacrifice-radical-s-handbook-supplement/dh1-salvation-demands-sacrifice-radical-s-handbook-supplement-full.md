@@ -89,15 +89,11 @@ Product Code DHXX
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-2
-
 <!-- page 3 -->
 
 ## What’s All This, Then? T
 
 he Radical’s Handbook is a labour of love, first beginning from the fertile imagination of Alan Bligh and John French in mid-2008. It is a resource for all those interested in the details of the Inquisition, particularly for those who enjoy learning more about how that labyrinthine organisation deals with heretics, aliens, and daemons. Salvation Demands Sacrifice presents three alternate Radical Career Ranks—the Demagogue, the Infil-traitor, and the Saboteur. For rules on how to use these Radical Career Ranks, see pages 40-41 in The Radical’s Handbook. Each of these Radical Careers is a method for an Acolyte to experience the darker side of the Inquisition, existing as part of the shadow war waged by the agents of the Golden Throne against the myriad enemies of Mankind—the Enemy Within, the Enemy Without, and the Enemy Beyond. A copy of the Dark Heresy Rulebook and The Radical’s Handbook are both necessary to utilize this booklet.
-
-3
 
 <!-- page 4 -->
 
@@ -108,8 +104,6 @@ he Radical’s Handbook is a labour of love, first beginning from the fertile im
 –Unidentified heretic on Tranch prior to the rising of the Pale Throng
 
 Demagogues are rabble rousers and agitators who can sway great crowds with their words. These fiery orators may be cult leaders, idealists, madmen, fanatics, or subtle manipulators and agent provocateurs. All, however, have the skill to draw crowds together with words, bind them with rhetoric, and loose them on a target like a pack of dogs. Worlds have burned because of the actions of such men and women. Some wish for nothing more than to see the world around them torn down and set aflame, to stoke the fires of anger and dissent to the point of an all-consuming inferno. Some demagogues are created by the injustices done to them or those around them, injustices that push the demagogue past the confines of society and into open insurrection against all in authority. Many Demagogues within the Imperium are touched with such conviction and faith that they use their skills to build crusades of the credulous and desperate. Of these renegade preachers, many profess faith in the God- Emperor of Mankind in some form, but a few are spurred by the touch of Chaos and the lure of false gods. To the Imperium, demagogues are, for the most part, a menace whose activities must be controlled—and if necessary curtailed—with force. This can be more easily said than done, for many demagogues are adept at slipping through the Imperium unseen and unaccounted for. It is common for recidivist demagogues to appear long enough to create a brushfire rebellion or riot, only to melt away when the authorities move against them and replicate the destruction they have unleashed somewhere else. These elusive agitators are the most dangerous and hunted variety of demagogue, and many are counted amongst the most notorious of recidivists and heretics. Some demagogues are not the crazed fanatics or simple rebels they appear, but servants of the Inquisition acting as provocateurs and instigators for reasons hidden from all but the most subtle investigator. Most of these tame agents of hatred serve Inquisitors of a Radical disposition—and those who follow the Recongregator philosophy or Istvaanian doctrine in particular. Unlike true demagogues, these secret provocateurs choose their causes and targets with the dispassionate consideration of a master surgeon choosing the proper blade. One moment, they are calling for the overthrow of a mining cartel on Sepheris Secundus, and the next, they are rousing the mutants of Scintilla to frenzied revolt. For this most dangerous breed of demagogue, the effect their mission requires is all, and how it is masked is of no consequence.
-
-4
 
 #### Becoming a Demagogue
 
@@ -153,8 +147,6 @@ Master Orator 200 T Fel 30
 
 Inspire Wrath 200 T Fel 30
 
-5
-
 <!-- page 6 -->
 
 ## Infil-traitor
@@ -168,8 +160,6 @@ An Infil-traitor is an unwilling assassin, a living weapon turned against former
 #### Flawed Conditioning
 
 The mental conditioning and mimetic programming that makes an Infil-traitor is far from perfect, and if he is subjected to sufficiently powerful trauma, his mind can shatter or regress and the conditioning unravel. If an Infil-traitor fails a Fear Test by more than three degrees, suffers mental trauma, suffers Critical Damage, a psychic attack on his mind, or is called on to perform a self-destructive act by his programming, this conditioning may break down. If any of these factors occur, the Infil-traitor may try and pass a Hard (–20) Willpower Test to break free of the conditioning. If successful, the Infil-Traitor falls catatonic for 1d5 hours (or until roused by medical attention), after which time he is free of the conditioning and this Trait. If he fails, the conditioning holds and he suffers 1d5 Insanity Points. Alternatively, the character may spend 200 xp to automatically pass the Willpower Test.
-
-6
 
 #### Becoming an Infil-traitor
 
@@ -216,8 +206,6 @@ Logis Implant 200 T —
 Quick Draw 200 T —
 
 Swift Attack 300 T WS 35
-
-7
 
 <!-- page 8 -->
 
@@ -272,5 +260,3 @@ Tech-Use 200 S —
 Unremarkable 100 T —
 
 Concealed Cavity 100 T —
-
-8

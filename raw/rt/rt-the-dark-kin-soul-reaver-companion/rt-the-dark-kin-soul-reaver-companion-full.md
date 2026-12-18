@@ -45,8 +45,6 @@ registered in the UK and other countries around the world. This edition publishe
 
 form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 RTP9
 
 For more information about the Rogue Trader line, free downloads, answers
@@ -107,8 +105,6 @@ Dark Eldar weaponsmiths, from lashing chains of blades known as razorflails to c
 
 In the arena, the Wyches of the Withered Blade Cult are a stunning sight indeed, dreadful and enthralling as they weave between the blows of the deadliest enemies and disembowel with the most delicately efficient of cuts.
 
-3
-
 <!-- page 4 -->
 
 Rank 1 Wych Characteristic Advances
@@ -123,8 +119,6 @@ Rank 2 Wych Advances
 
 Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Trade (Voidfarer) 100 Skill Acrobatics +10 200 Skill Acrobatics Concealment 200 Skill Contortionist 200 Skill Deceive +10 200 Skill Deceive Dodge +10 200 Skill Dodge Interrogation 200 Skill Intimidate +10 200 Skill Intimidate Pilot (Personal) +10 200 Skill Pilot (Personal) Wrangling 200 Skill Leap Up 200 Talent Ag 30 Nerves of Steel 200 Talent Rapid Reaction 200 Talent Ag 40 Combat Master 200 Talent WS 30 Sure Strike 200 Talent WS 30 Exotic Weapon Training (Any Dark Eldar) 300 Talent Two-Weapon Wielder (Melee) 400 Talent Tormentor’s Fury 500 Talent Power Through Pain
 
-4
-
 <!-- page 5 -->
 
 Rank 3 Wych Advances
@@ -134,8 +128,6 @@ Advance Cost Type Prerequisites Carouse +10 100 Skill Carouse Acrobatics +20 200
 Rank 4 Wych Advances
 
 Advance Cost Type Prerequisites Carouse +20 100 Skill Carouse +10 Common Lore (Dark Eldar) +10 200 Skill Common Lore (War) Common Lore (Koronus Expanse) 200 Skill Common Lore (Imperium) 200 Skill Inquiry 200 Skill Command 200 Skill Command Navigation (Surface) 200 Skill Performer (Any One) +10 200 Skill Performer (Any One) Double Team 200 Talent Resistance (Psychic Techniques) 200 Talent Charm +10 300 Skill Charm Survival 300 Skill Cruelty 300 Talent Pity the Weak, WS 40 Exotic Weapon Training (Any) x2 500 Talent Bloodtracker 300 Talent Sound Constitution 300 Talent Two-Weapon Wielder (Ballistic) 300 Talent Lightning Reflexes 400 Talent Step Aside 400 Talent Ag 40, Dodge Hip Shooting 500 Talent BS 40, Ag 40 Swift Attack 500 Talent WS 35 Tormentor’s Might 750 Talent Power Through Pain
-
-5
 
 <!-- page 6 -->
 
@@ -147,8 +139,6 @@ Rank 6 Wych Advances
 
 Advance Cost Type Prerequisites Common Lore (Koronus Expanse) +10 200 Skill Common Lore (Koronus Expanse) Common Lore (Imperium) +10 200 Skill Common Lore (Imperium) Forbidden Lore (Webway) +10 200 Skill Forbidden Lore (The Warp) 200 Skill Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Navigation (Surface) +10 200 Skill Navigation (Surface) Drive (Skimmer) 200 Skill Scholastic Lore (Beasts) 200 Skill Scholastic Lore (Beasts) Scholastic Lore (Chymistry) +10 200 Skill Scholastic Lore (Chymistry) Tech-Use 200 Skill Inquiry +10 300 Skill Inquiry Interrogate +20 300 Skill Interrogate +10 Medicae +20 300 Skill Medicae +10 Counter-Attack 300 Talent WS 40 Crushing Blow 500 Talent S 40 Delicate Lethality† 500 Talent WS 40, Unarmed Warrior Exotic Weapon Training (Any) 500 Talent Iron Discipline 500 Talent WP 30, Command Sharpshooter 500 Talent BS 40, Deadeye Shot Siphon Pain 500 Talent Power Through Pain, Corruption 10+ Wall of Steel 600 Talent Ag 35 Tormentor’s Majesty 750 Talent Power Through Pain †This Talent, usually reserved for NPCs, is described on page 124 of The Soul Reaver.
 
-6
-
 <!-- page 7 -->
 
 Rank 7 Wych Advances
@@ -158,8 +148,6 @@ Advance Cost Type Prerequisites Carouse +20 100 Skill Carouse +10 Climb +20 100 
 Rank 8 Wych Advances
 
 Advance Cost Type Prerequisites Trade (Chymist) +20 100 Skill Trade (Chymist) +10 Trade (Voidfarer) +20 100 Skill Trade (Voidfarer) +10 Common Lore (Imperium) +20 200 Skill Common Lore (Imperium) +10 Common Lore (Koronus Expanse) +20 200 Skill Common Lore (Koronus Expanse) +10 Drive (Skimmer) +20 200 Skill Drive (Skimmer) +10 Forbidden Lore (Psykers) +10 200 Skill Forbidden Lore (Psykers) Forbidden Lore (Psykers) +20 200 Skill Forbidden Lore (Psykers) Forbidden Lore (The Warp) +10 200 Skill Forbidden Lore (The Warp) Forbidden Lore (The Warp) +20 200 Skill Forbidden Lore (The Warp) +10 Scholastic Lore (Beasts) +10 200 Skill Scholastic Lore (Beasts) Survival +10 200 Skill Survival Wrangling +10 200 Skill Wrangling Sound Constitution 300 Talent Security 400 Skill Tech-Use +10 400 Skill Tech-Use Talented (Dodge) 400 Talent Agony From Afar 500 Talent Deadeye Shot, Per 45, Power Through Pain Exotic Weapon Training (Any) x2 500 Talent Into the Jaws of Hell 500 Talent Iron Discipline Whispers 500 Talent Int 45, Fel 35 Disciple of Shaimesh 750 Talent Chem-Use +20, Scholastic Lore (Chymistry) +20 Strong Minded 750 Talent WP 30, Resistance (Psychic Techniques) Tormentor’s Supremacy 1000 Talent Power Through Pain, Tormentor’s Vigour
-
-7
 
 <!-- page 8 -->
 
@@ -192,8 +180,6 @@ with a deadly grace,
 spreading pain and
 
 terror in their wake.
-
-8
 
 Dark Eldar voidships function in much the same way, but on a far grander scale, slipping through the void, silent and unseen until it is far too late for their hapless prey to retreat. The pilots of these craft have been known to perform manoeuvres that would tear an Imperial vessel in half, practically dancing between monstrous shells in the tempest from a group of macrobatteries to dart in, delivering crippling strikes and savage boarders alike. Shrouded by fields of utter darkness, these ships come from nowhere and return just as quickly, seeming to blink into existence only long enough to wreak terrible harm upon their victims. In this way, their vessels have been known to
 
@@ -229,8 +215,6 @@ Prerequisites: WS 40, Passing Slash There is more to slaying the lesser creature
 
 The Explorer may make a melee Called Shot Attack Action in place of the Standard Attack Action a when making an attack with the Passing Slash Talent.
 
-9
-
 <!-- page 10 -->
 
 ## Fleshcrafter
@@ -254,8 +238,6 @@ their way. Trained in the school of Shaimesh,
 deity of poisons, they stand as peerless
 
 masters of their craft.
-
-10
 
 Finally, the Haemonculi themselves are perhaps the greatest and certainly the most debased of those who study the fleshcrafter’s art. Their poisons can dismantle a foe at a cellular level, wreaking miniscule and debilitating harm wherever it passes. Their knowledge of anatomy is unparalleled, and with a blow they can break bones, rend organs, and tear muscle in a perfect pattern that leads to the slowest, most agonising possible death. Who can say for certain what pit these creatures emerged from, what part of the Dark Eldar mind gave birth to such horror? What is certain is that they are here to stay, and that the flames of their mad desire can never be quenched, no matter how deep they wade into seas of blood, ichor, and bile.
 
@@ -281,8 +263,6 @@ Prerequisites: Dark Eldar, Corruption 30+ This twisted creature has gone to leng
 
 The Explorer gains the Natural Armour (2) Trait, the Toxic Trait, becomes immune to the effects of diseases, poisons, toxic effects, and gains no benefit from combat drugs of any sort. Additionally, the Explorer gains one additional Vile Pleasure (see page 99 of The Soul Reaver) of his choice (he can still only gain a single Pain Token per Action or non-Action event, except as dictated by individual Vile Pleasures).
 
-11
-
 <!-- page 12 -->
 
 ## Incubus Initiate
@@ -301,8 +281,6 @@ Even this accomplishment merely marks a new stage of training. After besting a m
 
 ranks of the veteran killers of the order.
 
-12
-
 Incubi traditionally wield great two-handed swords called klaives, which they see as the pinnacle of weaponry. Only the greatest among them, warriors who bear the rank of Klaivex, wield the deadly weapons known as demiklaives, paired versions of the klaive that can be joined together into a massive and devastating greatsword.
 
 These warriors stand as far above their subordinates as an Incubus stands above the common rabble. Such is their skill that some who have witnessed them in battle claim that they must possess some mystical powers. Of course, few have seen their deadly talents put to use and survived.
@@ -316,13 +294,12 @@ These warriors stand as far above their subordinates as an Incubus stands above 
 | **Incubus Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Klaive† | Melee | — | — | 1d10+8 E | 8 | — | — | Power Field | 9 kg | Near Unique |
 | Demiklaive | Melee | — | — | 1d10+4 E | 8 | — | — | Power Field, Linked†† | 9 kg | Unique |
+| ††Linked Demiklaives† | Melee | — | — | 1d10+12 E | 8 | — | — | Power Field, Unwieldy | 18 kg | Unique |
 | Bloodstone | Basic | 10m | S/–/– | 1d10+3 E | 7 | N/A | N/A | Flame, Reliable | 3 kg | Unique |
-
-††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique
 
 †Thesse weapons must be wielded in two hands.
 
-††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique †Thesse weapons must be wielded in two hands.
+†Thesse weapons must be wielded in two hands.
 
 Incubus Initiate Advances
 
@@ -341,5 +318,3 @@ Once per Round, when the Explorer successfully Parries a foe’s attack, he may 
 Prerequisites: WS 45, Battle Rage, Blademaster, Frenzy This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
 
 The Explorer may enter a Frenzy as a Free Action when making a Charge Action. Whenever the Explorer hits with a Melee Attack while Frenzied, he may spend a Pain Token. If he does, he may use any of the following Actions while Frenzied until the end of his next Turn (instead of being limited to only All-Out Attack and advancing towards the nearest foe): Aim, Called Shot, Charge, Dual Strike, Feint, Manoeuvre, Stun, and Swift Attack.
-
-13

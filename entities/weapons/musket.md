@@ -35,6 +35,6 @@ Same text in: RT Core Rulebook p. 125.
 
 ### Dark Heresy (2nd ed.)
 
-An improvement on the arquebus, the musket sufers fewer drawbacks with recoil and reload, making it an ideal weapon for ranks of feudal soldiers. A musket counts as a staf when used in melee combat.
+An improvement on the arquebus, the musket suffers fewer drawbacks with recoil and reload, making it an ideal weapon for ranks of feudal soldiers. A musket counts as a staff when used in melee combat.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_

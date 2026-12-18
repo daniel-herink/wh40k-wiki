@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-Extremely effective weapons frowned upon by more Puritanical Inquisitors, hellrifles are intricate weapons that fire impossibly sharp shards of an unknown material. Speculated to be daemonic in origin, the true nature of this ammunition remains a mystery to the Adeptus Mechanicus, who have yet to recover even a single example for study. 40 Chapter II: The War for Souls
+Extremely effective weapons frowned upon by more Puritanical Inquisitors, hellrifles are intricate weapons that fire impossibly sharp shards of an unknown material. Speculated to be daemonic in origin, the true nature of this ammunition remains a mystery to the Adeptus Mechanicus, who have yet to recover even a single example for study.
 
 _Source: DH2 Enemies Beyond, p. 41_

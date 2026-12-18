@@ -17,7 +17,9 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 145 | Melee | 2 | 1d5 | 0 | Snare | 5 kg | Rare/Average |
+| RT intothestorm | 145 | Melee | 2m ※ | 1d5 | 0 | Snare | 5 kg | Rare/Average |
+
+_※ RT intothestorm p. 145: Range printed as “2”, corrected to “2m” (printing error)._
 
 ## Description
 

@@ -21,6 +21,6 @@ class: ["Basic"]
 
 ## Description
 
-A weapon that exempliies the brute force approach of most black powder weapons, the arquebus is the most common irearm found on Askellian feudal worlds. It can knock a man in full plate of his feet with a single shot, but the recoil, smoke, and reload time make the weapon impractical in the heat of melee ighting. If a character with a Strength bonus of 3 or less uses this weapon, it counts as a Heavy weapon instead of Basic weapon. When ired, an arquebus also creates a cloud with the Smoke (1) quality centred on the irer that lasts for 1d5-1 rounds.
+A weapon that exemplifies the brute force approach of most black powder weapons, the arquebus is the most common irearm found on Askellian feudal worlds. It can knock a man in full plate of his feet with a single shot, but the recoil, smoke, and reload time make the weapon impractical in the heat of melee fighting. If a character with a Strength bonus of 3 or less uses this weapon, it counts as a Heavy weapon instead of Basic weapon. When ired, an arquebus also creates a cloud with the Smoke (1) quality centred on the firer that lasts for 1d5-1 rounds.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43_

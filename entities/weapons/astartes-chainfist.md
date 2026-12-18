@@ -24,3 +24,7 @@ class: ["Mounted", "Mounted 2d10 E"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage. (DW Living Errata v1-1, p. 11)

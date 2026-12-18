@@ -39,8 +39,6 @@ Generating Characteristics (page 52): The last paragraph of this section should 
 
 Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Talents subsection should be replaced with “Lightning Reflexes, Rapid Reload, Disarm or Double Team, Sure Strike or Deadeye Shot.”
 
-2
-
 Sorcerer: Starting Skills, Talents, and Gear (page 60): The Starting Talents subsection should be replaced with “Psy Rating (2), Up to 500 xp worth of Psychic Powers chosen from the Unaligned, Divination, Telepathy, or Telekinesis Disciplines (see Chapter VI: The Powers of the Warp), Meditation or Mimic.” The Starting Gear subsection should be replaced with “Legion Bolt Pistol, Force Staff or Force Sword, two Legion Bolt Pistol magazines.”
 
 Apostate: Starting Skills, Talents, and Gear (page 62): The Starting Gear subsection should be replaced with “Good- Craftsmanship Laspistol, Best-Craftsmanship Sword or Common Craftsmanship Power Blade, Guard Flak Armour or Mesh Combat Cloak, Chaos symbol pendant, unholy tomes, two laspistol clips.”
@@ -109,8 +107,6 @@ Zealous Hatred (page 242): In the Example under Zealous Hatred for Heretics and 
 
 Table 7–16: Impact Critical Effects – Body (page 252): After “make an Ordinary (+10) Toughness Test” add “or suffer 1d5 levels of Fatigue.”
 
-3
-
 <!-- page 4 -->
 
 Full Auto Burst (page 236): This Combat Action should include the following sentence at the end of the description: “A dice result of 94-00 indicates the weapon has Jammed (see Weapon Jams, page 246).”
@@ -134,8 +130,6 @@ Melee (page 349): Under the Melee section of Using a Horde, replace the first se
 Bloodletter (page 352): Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).”
 
 Brazen Myrmidon: Replace the Hellblade profile with “(1d10+15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for each foe it kills).” The Brazen Myrmidon Characteristics line should also indicate a 7 for his Unnatural Strength (+3) Trait.
-
-4
 
 Space Marine (page 367): Replace profile for the Astartes Combat Knife with “(1d10+10 R; Pen 0).”
 
@@ -193,8 +187,6 @@ Question: There is an Example right after the Push entry on page 207 that states
 
 Question: The Reward of Khorne “Collar of Khorne” on page 301 references the Talent “Blood God’s Contempt” which requires at least an hour to perform the ritual of contempt. Does the player gifted with the Collar of Khorne also need to perform this ritual, or does the reward work without it? Answer: No ritual is needed for the Collar to work.
 
-5
-
 <!-- page 6 -->
 
 Question: How are Fear Tests (for both Enemies and Heretics) treated in Combat? Do you simply roll for each source once per encounter, or do you roll for the highest source every round until it goes away? Answer: You only make one roll each round against the most Fear-causing source (see page 277, bottom right paragraph).
@@ -238,8 +230,6 @@ UK and other countries around the world. This edition published under license to
 to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form
 
 by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
-
-6
 
 Product Code: BCP02
 

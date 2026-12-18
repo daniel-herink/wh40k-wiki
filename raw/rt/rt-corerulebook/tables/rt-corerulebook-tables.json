@@ -31,7 +31,7 @@
       "Clip": "70",
       "Rld": "Full",
       "Special": "Accurate, Reliable",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Near Unique"
      },
      "section": "Las Weapons",
@@ -48,7 +48,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Accurate",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Very Rare"
      },
      "section": "Las Weapons",
@@ -65,7 +65,7 @@
       "Clip": "40",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Rare"
      },
      "section": "Las Weapons",
@@ -82,7 +82,7 @@
       "Clip": "30",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Rare"
      },
      "section": "Las Weapons",
@@ -99,7 +99,7 @@
       "Clip": "20",
       "Rld": "Full",
       "Special": "Reliable",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Very Rare"
      },
      "section": "Las Weapons",
@@ -116,7 +116,7 @@
       "Clip": "40",
       "Rld": "2 Full",
       "Special": "Reliable",
-      "Wt": "2.5",
+      "Wt": "2.5 kg",
       "Availability": "Scarce"
      },
      "section": "Las Weapons",
@@ -133,7 +133,7 @@
       "Clip": "60",
       "Rld": "Full",
       "Special": "Reliable",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Common"
      },
      "section": "Las Weapons",
@@ -150,7 +150,7 @@
       "Clip": "30",
       "Rld": "Full",
       "Special": "Reliable",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Common"
      },
      "section": "Las Weapons",
@@ -167,7 +167,7 @@
       "Clip": "40",
       "Rld": "Full",
       "Special": "Accurate, Reliable",
-      "Wt": "4.5",
+      "Wt": "4.5 kg",
       "Availability": "Scarce"
      },
      "section": "Las Weapons",
@@ -184,7 +184,7 @@
       "Clip": "5",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "55",
+      "Wt": "55 kg",
       "Availability": "Very Rare"
      },
      "section": "Las Weapons",
@@ -205,6 +205,7 @@
     502.3
    ],
    "y": 88.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.8,
     "x1": 614.1,
@@ -254,7 +255,7 @@
       "Clip": "30",
       "Rld": "2 Full",
       "Special": "–",
-      "Wt": "3.5",
+      "Wt": "3.5 kg",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -271,7 +272,7 @@
       "Clip": "18",
       "Rld": "Full",
       "Special": "–",
-      "Wt": "2.5",
+      "Wt": "2.5 kg",
       "Availability": "Common"
      },
      "section": "Solid Projectile Weapons",
@@ -288,7 +289,7 @@
       "Clip": "5",
       "Rld": "2 Full",
       "Special": "–",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -305,7 +306,7 @@
       "Clip": "200",
       "Rld": "2 Full",
       "Special": "–",
-      "Wt": "35",
+      "Wt": "35 kg",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -322,7 +323,7 @@
       "Clip": "40",
       "Rld": "Full",
       "Special": "–",
-      "Wt": "35",
+      "Wt": "35 kg",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -339,7 +340,7 @@
       "Clip": "6",
       "Rld": "Full",
       "Special": "Tearing",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -356,7 +357,7 @@
       "Clip": "24",
       "Rld": "2 Full",
       "Special": "Scatter, Unreliable",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -373,7 +374,7 @@
       "Clip": "8",
       "Rld": "2 Full",
       "Special": "Scatter",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -390,7 +391,7 @@
       "Clip": "2",
       "Rld": "2 Full",
       "Special": "Scatter",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Common"
      },
      "section": "Solid Projectile Weapons",
@@ -407,7 +408,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Reliable, Scatter",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -424,7 +425,7 @@
       "Clip": "9",
       "Rld": "Full",
       "Special": "–",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Plentiful"
      },
      "section": "Solid Projectile Weapons",
@@ -441,7 +442,7 @@
       "Clip": "6",
       "Rld": "2 Full",
       "Special": "Reliable",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Plentiful"
      },
      "section": "Solid Projectile Weapons",
@@ -462,6 +463,7 @@
     502.3
    ],
    "y": 251.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.8,
     "x1": 614.1,
@@ -513,7 +515,7 @@
       "Clip": "24",
       "Rld": "Full",
       "Special": "Tearing",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Very Rare"
      },
      "section": "Bolt Weapons",
@@ -530,7 +532,7 @@
       "Clip": "8",
       "Rld": "Full",
       "Special": "Tearing",
-      "Wt": "3.5",
+      "Wt": "3.5 kg",
       "Availability": "Rare"
      },
      "section": "Bolt Weapons",
@@ -547,7 +549,7 @@
       "Clip": "60",
       "Rld": "Full",
       "Special": "Storm, Tearing",
-      "Wt": "9",
+      "Wt": "9 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Bolt Weapons",
@@ -564,7 +566,7 @@
       "Clip": "60",
       "Rld": "Full",
       "Special": "Tearing",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Very Rare"
      },
      "section": "Bolt Weapons",
@@ -585,6 +587,7 @@
     502.3
    ],
    "y": 440.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.8,
     "x1": 614.1,
@@ -628,7 +631,7 @@
       "Clip": "3",
       "Rld": "Full",
       "Special": "",
-      "Wt": "2.5",
+      "Wt": "2.5 kg",
       "Availability": "Very Rare"
      },
      "section": "Melta Weapons",
@@ -645,7 +648,7 @@
       "Clip": "5",
       "Rld": "2 Full",
       "Special": "",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Rare"
      },
      "section": "Melta Weapons",
@@ -662,7 +665,7 @@
       "Clip": "10",
       "Rld": "3 Full",
       "Special": "",
-      "Wt": "46",
+      "Wt": "46 kg",
       "Availability": "Rare"
      },
      "section": "Melta Weapons",
@@ -679,7 +682,7 @@
       "Clip": "2",
       "Rld": "2 Full",
       "Special": "Accurate",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Rare"
      },
      "section": "Melta Weapons",
@@ -696,7 +699,7 @@
       "Clip": "10",
       "Rld": "2 Full",
       "Special": "Blast (1)",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Very Rare"
      },
      "section": "Melta Weapons",
@@ -717,6 +720,7 @@
     502.3
    ],
    "y": 528.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.8,
     "x1": 614.1,
@@ -759,7 +763,7 @@
       "Clip": "10",
       "Rld": "3 Full",
       "Special": "Overheat",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Very Rare"
      },
      "section": "Plasma Weapons",
@@ -776,7 +780,7 @@
       "Clip": "40",
       "Rld": "5 Full",
       "Special": "Overheat",
-      "Wt": "18",
+      "Wt": "18 kg",
       "Availability": "Very Rare"
      },
      "section": "Plasma Weapons",
@@ -793,7 +797,7 @@
       "Clip": "16",
       "Rld": "5 Full",
       "Special": "Blast (1), Overheat, Unreliable",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Very Rare"
      },
      "section": "Plasma Weapons",
@@ -814,6 +818,7 @@
     502.3
    ],
    "y": 618.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.8,
     "x1": 614.1,
@@ -856,7 +861,7 @@
       "Clip": "2",
       "Rld": "2 Full",
       "Special": "Flame",
-      "Wt": "3.5",
+      "Wt": "3.5 kg",
       "Availability": "Rare"
      },
      "section": "Flame Weapons",
@@ -873,7 +878,7 @@
       "Clip": "6",
       "Rld": "2 Full",
       "Special": "Flame",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Scarce"
      },
      "section": "Flame Weapons",
@@ -890,7 +895,7 @@
       "Clip": "10",
       "Rld": "2 Full",
       "Special": "Flame",
-      "Wt": "20",
+      "Wt": "20 kg",
       "Availability": "Rare"
      },
      "section": "Flame Weapons",
@@ -911,6 +916,7 @@
     502.3
    ],
    "y": 694.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.8,
     "x1": 614.1,
@@ -951,7 +957,7 @@
       "Clip": "1",
       "Rld": "—",
       "Special": "Primitive, Snare, Inaccurate",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Average"
      },
      "section": "Primitive Weapons",
@@ -968,7 +974,7 @@
       "Clip": "1",
       "Rld": "Half",
       "Special": "Primitive, Reliable",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -985,7 +991,7 @@
       "Clip": "1",
       "Rld": "2 Full",
       "Special": "Primitive",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -1002,7 +1008,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Primitive",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Rare"
      },
      "section": "Primitive Weapons",
@@ -1019,7 +1025,7 @@
       "Clip": "1",
       "Rld": "3 Full",
       "Special": "Primitive, Unreliable, Inaccurate",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -1036,7 +1042,7 @@
       "Clip": "1",
       "Rld": "5 Full",
       "Special": "Primitive, Unreliable, Inaccurate",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -1053,7 +1059,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Primitive",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Plentiful"
      },
      "section": "Primitive Weapons",
@@ -1074,6 +1080,7 @@
     468.5
    ],
    "y": 87.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -1124,7 +1131,7 @@
       "Clip": "1",
       "Rld": "Half",
       "Special": "†",
-      "Wt": "10",
+      "Wt": "10 kg",
       "Availability": "Scarce"
      },
      "section": "Launchers",
@@ -1141,7 +1148,7 @@
       "Clip": "6",
       "Rld": "Full",
       "Special": "†, Inaccurate",
-      "Wt": "12.5",
+      "Wt": "12.5 kg",
       "Availability": "Scarce"
      },
      "section": "Launchers",
@@ -1158,7 +1165,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "†",
-      "Wt": "12",
+      "Wt": "12 kg",
       "Availability": "Scarce"
      },
      "section": "Launchers",
@@ -1166,7 +1173,7 @@
     },
     {
      "cells": {
-      "Name": "Missile Launcher (Retobi) Varies with ammunition†",
+      "Name": "Missile Launcher (Retobi)",
       "Class": "Heavy",
       "Range": "200m",
       "RoF": "S/–/–",
@@ -1175,7 +1182,7 @@
       "Clip": "5",
       "Rld": "2 Full",
       "Special": "†",
-      "Wt": "35",
+      "Wt": "35 kg",
       "Availability": "Rare"
      },
      "section": "Launchers",
@@ -1196,6 +1203,10 @@
     468.5
    ],
    "y": 232.5,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "† Varies with ammunition"
+   ],
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -1217,9 +1228,7 @@
      314.0,
      316.5,
      319.5,
-     325.0,
-     334.5,
-     337.5
+     325.0
     ]
    }
   },
@@ -1247,7 +1256,7 @@
       "Dam": "3d10 E†",
       "Pen": "0",
       "Special": "Blast (3)",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -1262,7 +1271,7 @@
       "Dam": "—",
       "Pen": "0",
       "Special": "Smoke",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -1277,7 +1286,7 @@
       "Dam": "4d10+4 R",
       "Pen": "6",
       "Special": "Blast (1), Tearing",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1292,7 +1301,7 @@
       "Dam": "2d10 X",
       "Pen": "0",
       "Special": "Blast (4)",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Common"
      },
      "section": null,
@@ -1307,7 +1316,7 @@
       "Dam": "2d10 X",
       "Pen": "4",
       "Special": "Blast (6)",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -1322,7 +1331,7 @@
       "Dam": "2d10+3 R",
       "Pen": "4",
       "Special": "Blast (3)",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1337,7 +1346,7 @@
       "Dam": "—",
       "Pen": "0",
       "Special": "—",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -1352,7 +1361,7 @@
       "Dam": "2d10+4 X",
       "Pen": "6",
       "Special": "—",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -1367,7 +1376,7 @@
       "Dam": "3d10+10 X",
       "Pen": "10",
       "Special": "Blast (1)",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -1382,7 +1391,7 @@
       "Dam": "Special",
       "Pen": "0",
       "Special": "—",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -1397,7 +1406,7 @@
       "Dam": "1d10+6",
       "Pen": "6",
       "Special": "Blast (1)",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -1412,7 +1421,7 @@
       "Dam": "—",
       "Pen": "0",
       "Special": "Smoke††",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Common"
      },
      "section": null,
@@ -1427,7 +1436,7 @@
       "Dam": "—",
       "Pen": "0",
       "Special": "Blast (3)",
-      "Wt": "0.2",
+      "Wt": "0.2 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -1435,14 +1444,14 @@
     },
     {
      "cells": {
-      "Name": "Virus†",
+      "Name": "Virus",
       "Class": "Thrown",
       "Range": "SBx3",
       "RoF": "S/–/–",
       "Dam": "3d10 I",
       "Pen": "0",
       "Special": "Toxic†††",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1461,6 +1470,12 @@
     443.9
    ],
    "y": 74.5,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "† Rounds will only effect flora and have no other effect.",
+    "†† Unlike blind grenades, this only interferes with visual sight.",
+    "††† If the grenade causes any Damage, then, each round after the fri st, check for another target at random (friend or foe) within d5 metres to see if any"
+   ],
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -1482,8 +1497,7 @@
      244.5,
      259.0,
      270.0,
-     273.0,
-     284.0
+     273.0
     ]
    }
   },
@@ -1515,7 +1529,7 @@
       "Clip": "25",
       "Rld": "4 Full",
       "Special": "Scatter",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -1532,7 +1546,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Toxic",
-      "Wt": "2.5",
+      "Wt": "2.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -1549,7 +1563,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Reliable",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1566,7 +1580,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "—",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1583,7 +1597,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Toxic",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1600,7 +1614,7 @@
       "Clip": "1",
       "Rld": "Full",
       "Special": "Flame",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1617,7 +1631,7 @@
       "Clip": "3",
       "Rld": "2 Full",
       "Special": "Blast (5)",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -1634,7 +1648,7 @@
       "Clip": "6",
       "Rld": "2 Full",
       "Special": "—",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -1668,7 +1682,7 @@
       "Clip": "6",
       "Rld": "Full",
       "Special": "Accurate, Toxic",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -1685,7 +1699,7 @@
       "Clip": "6",
       "Rld": "2 Full",
       "Special": "Accurate, Toxic",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -1702,7 +1716,7 @@
       "Clip": "30",
       "Rld": "Full",
       "Special": "Inaccurate, Unreliable†",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -1719,7 +1733,7 @@
       "Clip": "18",
       "Rld": "Full",
       "Special": "Inaccurate, Unreliable†",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -1736,7 +1750,7 @@
       "Clip": "100",
       "Rld": "2 Full",
       "Special": "Reliable",
-      "Wt": "2.5",
+      "Wt": "2.5 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -1744,7 +1758,7 @@
     },
     {
      "cells": {
-      "Name": "Shuriken Pistol†",
+      "Name": "Shuriken Pistol",
       "Class": "Pistol",
       "Range": "30m",
       "RoF": "S/3/5",
@@ -1753,7 +1767,7 @@
       "Clip": "40",
       "Rld": "2 Full",
       "Special": "Reliable",
-      "Wt": "1.2",
+      "Wt": "1.2 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -1774,6 +1788,10 @@
     497.5
    ],
    "y": 73.5,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "† For some unknown reason, this weapon is not Unreliable when fired by an Ork."
+   ],
    "zone": {
     "x0": 87.2,
     "x1": 614.1,
@@ -1799,8 +1817,7 @@
      252.5,
      255.5,
      268.0,
-     280.5,
-     289.5
+     280.5
     ]
    }
   },
@@ -1826,7 +1843,7 @@
       "Dam": "1d10+4 R",
       "Pen": "2",
       "Special": "Tearing",
-      "Wt": "13",
+      "Wt": "13 kg",
       "Availability": "Average"
      },
      "section": "Chain Weapons",
@@ -1840,7 +1857,7 @@
       "Dam": "1d10+2 R",
       "Pen": "2",
       "Special": "Tearing, Balanced",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Average"
      },
      "section": "Chain Weapons",
@@ -1858,6 +1875,7 @@
     457.3
    ],
    "y": 87.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -1891,7 +1909,7 @@
       "Dam": "2d10+4 E",
       "Pen": "6",
       "Special": "Power Field, Unbalanced",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Power Weapons",
@@ -1905,7 +1923,7 @@
       "Dam": "1d10+7 E",
       "Pen": "7",
       "Special": "Power Field, Unbalanced",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Weapons",
@@ -1919,7 +1937,7 @@
       "Dam": "2d10E†",
       "Pen": "9",
       "Special": "Power Field, Unwieldy",
-      "Wt": "13",
+      "Wt": "13 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Weapons",
@@ -1933,7 +1951,7 @@
       "Dam": "1d10+5 E",
       "Pen": "4",
       "Special": "Power Field, Shocking",
-      "Wt": "3.5",
+      "Wt": "3.5 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Weapons",
@@ -1956,12 +1974,12 @@
     {
      "cells": {
       "Name": "Power Sword (Mordian)",
-      "Class": "Melee†",
+      "Class": "Melee",
       "Range": "—",
       "Dam": "1d10+5 E",
       "Pen": "5",
       "Special": "Power Field, Balanced",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Weapons",
@@ -1979,6 +1997,10 @@
     457.3
    ],
    "y": 138.5,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "† Power Fists add the users SB×2 to the Damage."
+   ],
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -1991,8 +2013,7 @@
      175.5,
      187.5,
      200.0,
-     212.5,
-     221.5
+     212.5
     ]
    }
   },
@@ -2018,7 +2039,7 @@
       "Dam": "1d10+1 R",
       "Pen": "7",
       "Special": "Power Field, Balanced",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Exotic Melee Weapons",
@@ -2032,7 +2053,7 @@
       "Dam": "1d10+3 E",
       "Pen": "6",
       "Special": "Power Field, Balanced",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Exotic Melee Weapons",
@@ -2046,7 +2067,7 @@
       "Dam": "1d10+8R††",
       "Pen": "10",
       "Special": "Tearing",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Exotic Melee Weapons",
@@ -2054,13 +2075,13 @@
     },
     {
      "cells": {
-      "Name": "Ork Choppa††",
+      "Name": "Ork Choppa",
       "Class": "Melee",
       "Range": "—",
       "Dam": "1d10+1 R",
       "Pen": "2",
       "Special": "Unbalanced",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Scarce"
      },
      "section": "Exotic Melee Weapons",
@@ -2078,6 +2099,10 @@
     457.3
    ],
    "y": 251.0,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "†† Unlike other melee weapons, do not add the wielder’s Strength bonus to the damage inflicted by a Harlequin’s Kiss."
+   ],
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -2088,8 +2113,7 @@
      275.5,
      285.0,
      288.0,
-     300.0,
-     309.5
+     300.0
     ]
    }
   },
@@ -2115,7 +2139,7 @@
       "Dam": "1d10 R",
       "Pen": "0",
       "Special": "Shocking",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Scarce"
      },
      "section": "Shock Weapons",
@@ -2129,7 +2153,7 @@
       "Dam": "1d10 I",
       "Pen": "0",
       "Special": "Shocking",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Rare"
      },
      "section": "Shock Weapons",
@@ -2143,7 +2167,7 @@
       "Dam": "1d5+3 I",
       "Pen": "0",
       "Special": "Shocking",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Rare"
      },
      "section": "Shock Weapons",
@@ -2161,6 +2185,7 @@
     457.3
    ],
    "y": 338.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -2195,7 +2220,7 @@
       "Dam": "2d10 R",
       "Pen": "0",
       "Special": "Primitive, Unbalanced",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Scarce"
      },
      "section": "Primitive Weapons",
@@ -2209,7 +2234,7 @@
       "Dam": "1d10+3 R",
       "Pen": "0",
       "Special": "Flexible, Tearing, Primitive",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Scarce"
      },
      "section": "Primitive Weapons",
@@ -2237,7 +2262,7 @@
       "Dam": "1d5 R",
       "Pen": "0",
       "Special": "Primitive",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Plentiful"
      },
      "section": "Primitive Weapons",
@@ -2251,7 +2276,7 @@
       "Dam": "1d5+1 R",
       "Pen": "1",
       "Special": "Primitive",
-      "Wt": "0.4",
+      "Wt": "0.4 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Primitive Weapons",
@@ -2265,7 +2290,7 @@
       "Dam": "1d5 I",
       "Pen": "0",
       "Special": "Defensive, Primitive",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -2279,7 +2304,7 @@
       "Dam": "1d10 R",
       "Pen": "0",
       "Special": "Primitive",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -2293,7 +2318,7 @@
       "Dam": "1d10 I",
       "Pen": "0",
       "Special": "Balanced, Primitive",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Plentiful"
      },
      "section": "Primitive Weapons",
@@ -2307,7 +2332,7 @@
       "Dam": "1d10 R",
       "Pen": "0",
       "Special": "Balanced, Primitive",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Common"
      },
      "section": "Primitive Weapons",
@@ -2321,7 +2346,7 @@
       "Dam": "1d10 I",
       "Pen": "0",
       "Special": "Primitive",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Plentiful"
      },
      "section": "Primitive Weapons",
@@ -2329,13 +2354,13 @@
     },
     {
      "cells": {
-      "Name": "Warhammer†††",
+      "Name": "Warhammer",
       "Class": "Melee",
       "Range": "—",
       "Dam": "1d10+2 I",
       "Pen": "1",
       "Special": "Primitive",
-      "Wt": "4.5",
+      "Wt": "4.5 kg",
       "Availability": "Scarce"
      },
      "section": "Primitive Weapons",
@@ -2353,6 +2378,10 @@
     457.3
    ],
    "y": 402.0,
+   "wt_unit_in_header": true,
+   "footnotes": [
+    "††† Provides Armour 2 to the Body and Arm wielding the Shield."
+   ],
    "zone": {
     "x0": 53.2,
     "x1": 614.1,
@@ -2370,8 +2399,7 @@
      500.5,
      513.0,
      525.5,
-     537.5,
-     547.0
+     537.5
     ]
    }
   },
@@ -2864,7 +2892,7 @@
       "Name": "Heavy Leathers/Furs",
       "Covered": "Arms, Body, Legs",
       "AP": "2",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Common"
      },
      "section": "Primitive Armour",
@@ -2875,7 +2903,7 @@
       "Name": "Grox Hide/Chainmail",
       "Covered": "Arms, Body, Legs",
       "AP": "3",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Common"
      },
      "section": "Primitive Armour",
@@ -2886,7 +2914,7 @@
       "Name": "Feudal World Plate",
       "Covered": "All",
       "AP": "5",
-      "Wt": "30",
+      "Wt": "30 kg",
       "Availability": "Scarce"
      },
      "section": "Primitive Armour",
@@ -2897,7 +2925,7 @@
       "Name": "Burnscour Beast Hide",
       "Covered": "Body",
       "AP": "6",
-      "Wt": "20",
+      "Wt": "20 kg",
       "Availability": "Very Rare"
      },
      "section": "Primitive Armour",
@@ -2908,7 +2936,7 @@
       "Name": "Flak Helmet",
       "Covered": "Head",
       "AP": "2",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Average"
      },
      "section": "Flak Armour",
@@ -2919,7 +2947,7 @@
       "Name": "Flak Cloak",
       "Covered": "Arms, Body, Legs",
       "AP": "3",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Scarce"
      },
      "section": "Flak Armour",
@@ -2930,7 +2958,7 @@
       "Name": "Flak Coat",
       "Covered": "Arms, Body, Legs",
       "AP": "3",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Average"
      },
      "section": "Flak Armour",
@@ -2941,7 +2969,7 @@
       "Name": "Guard Flak Armour",
       "Covered": "All",
       "AP": "4",
-      "Wt": "11",
+      "Wt": "11 kg",
       "Availability": "Scarce"
      },
      "section": "Flak Armour",
@@ -2952,7 +2980,7 @@
       "Name": "Mesh Cowl",
       "Covered": "Head",
       "AP": "3",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": "Mesh Armour",
@@ -2963,7 +2991,7 @@
       "Name": "Xeno Mesh",
       "Covered": "Arms, Body, Legs",
       "AP": "3",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Rare"
      },
      "section": "Mesh Armour",
@@ -2974,7 +3002,7 @@
       "Name": "Mesh Combat Cloak",
       "Covered": "Arms, Body, Legs",
       "AP": "4",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Very Rare"
      },
      "section": "Mesh Armour",
@@ -2985,7 +3013,7 @@
       "Name": "Mesh Vest",
       "Covered": "Body",
       "AP": "4",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Rare"
      },
      "section": "Mesh Armour",
@@ -2996,7 +3024,7 @@
       "Name": "Carapace Helm",
       "Covered": "Head",
       "AP": "4",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Rare"
      },
      "section": "Carapace Armour",
@@ -3007,7 +3035,7 @@
       "Name": "Enforcer Light Carapace",
       "Covered": "All",
       "AP": "5",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Rare"
      },
      "section": "Carapace Armour",
@@ -3018,7 +3046,7 @@
       "Name": "Carapace Chestplate",
       "Covered": "Body",
       "AP": "6",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Rare"
      },
      "section": "Carapace Armour",
@@ -3029,7 +3057,7 @@
       "Name": "Storm Trooper Carapace",
       "Covered": "All",
       "AP": "6",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Very Rare"
      },
      "section": "Carapace Armour",
@@ -3051,7 +3079,7 @@
       "Name": "Armoured Bodyglove",
       "Covered": "Arms, Body, Legs",
       "AP": "3",
-      "Wt": "5",
+      "Wt": "5 kg",
       "Availability": "Rare"
      },
      "section": "Other Armours",
@@ -3062,7 +3090,7 @@
       "Name": "Light Power Armour",
       "Covered": "All",
       "AP": "7",
-      "Wt": "40",
+      "Wt": "40 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Armour",
@@ -3073,7 +3101,7 @@
       "Name": "Power Armour",
       "Covered": "All",
       "AP": "8",
-      "Wt": "65",
+      "Wt": "65 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Armour",
@@ -3088,6 +3116,7 @@
     267.9
    ],
    "y": 86.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 87.2,
     "x1": 313.6,
@@ -3154,7 +3183,7 @@
     {
      "cells": {
       "Name": "Backpack",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Plentiful"
      },
      "section": null,
@@ -3163,7 +3192,7 @@
     {
      "cells": {
       "Name": "Cameleoline Cloak",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3190,7 +3219,7 @@
     {
      "cells": {
       "Name": "Clip Harness/Drop Harness",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Common"
      },
      "section": null,
@@ -3235,7 +3264,7 @@
     {
      "cells": {
       "Name": "Night Cloak",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3244,7 +3273,7 @@
     {
      "cells": {
       "Name": "Photo-visors/Photo-contacts",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3253,7 +3282,7 @@
     {
      "cells": {
       "Name": "Preysense Goggles",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3262,7 +3291,7 @@
     {
      "cells": {
       "Name": "Rebreather",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3271,7 +3300,7 @@
     {
      "cells": {
       "Name": "Recoil Gloves",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3280,7 +3309,7 @@
     {
      "cells": {
       "Name": "Respirator/Gas Mask",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3307,7 +3336,7 @@
     {
      "cells": {
       "Name": "Synskin",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -3316,7 +3345,7 @@
     {
      "cells": {
       "Name": "Void Suit",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Plentiful"
      },
      "section": null,
@@ -3324,8 +3353,8 @@
     },
     {
      "cells": {
-      "Name": "Void Suit (Selenite-pattern)†",
-      "Wt": "25",
+      "Name": "Void Suit (Selenite-pattern)",
+      "Wt": "25 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3338,9 +3367,11 @@
     239.4
    ],
    "y": 73.5,
+   "wt_unit_in_header": true,
    "footnotes": [
     "† Challenging (+0) Toughness Test or suffer a fatigue level",
-    "† The cloak grants the user a +30 bonus to Concealment"
+    "† The cloak grants the user a +30 bonus to Concealment",
+    "† Clothing and Adornment may have any appropriate Availability. almost as well as in daylight with them. Characters wearing"
    ],
    "zone": {
     "x0": 87.2,
@@ -3373,8 +3404,7 @@
      316.0,
      328.0,
      340.5,
-     354.0,
-     362.0
+     354.0
     ]
    }
   },
@@ -3575,7 +3605,7 @@
     {
      "cells": {
       "Name": "Almanac Astrae Divinitus",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
@@ -3584,7 +3614,7 @@
     {
      "cells": {
       "Name": "Arms Coffer",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3593,7 +3623,7 @@
     {
      "cells": {
       "Name": "Auspex/Scanner",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3611,7 +3641,7 @@
     {
      "cells": {
       "Name": "Calculance Array",
-      "Wt": "120",
+      "Wt": "120 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3620,7 +3650,7 @@
     {
      "cells": {
       "Name": "Combi-tool",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3629,7 +3659,7 @@
     {
      "cells": {
       "Name": "Data-loom (Hadd-pattern)",
-      "Wt": "13",
+      "Wt": "13 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -3638,7 +3668,7 @@
     {
      "cells": {
       "Name": "Data-slate",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Common"
      },
      "section": null,
@@ -3647,7 +3677,7 @@
     {
      "cells": {
       "Name": "Demolition Charge",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3656,7 +3686,7 @@
     {
      "cells": {
       "Name": "Diagnostor",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -3665,7 +3695,7 @@
     {
      "cells": {
       "Name": "Glow-globe/Lamp Pack",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Abundant"
      },
      "section": null,
@@ -3674,7 +3704,7 @@
     {
      "cells": {
       "Name": "Grapnel",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3692,7 +3722,7 @@
     {
      "cells": {
       "Name": "Grav Chute",
-      "Wt": "15",
+      "Wt": "15 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3701,7 +3731,7 @@
     {
      "cells": {
       "Name": "Jump Pack",
-      "Wt": "25",
+      "Wt": "25 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3710,7 +3740,7 @@
     {
      "cells": {
       "Name": "Lord-Captain’s Baton",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -3719,7 +3749,7 @@
     {
      "cells": {
       "Name": "Magboots",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -3728,7 +3758,7 @@
     {
      "cells": {
       "Name": "Magnoculars",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3737,7 +3767,7 @@
     {
      "cells": {
       "Name": "Manacles",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Plentiful"
      },
      "section": null,
@@ -3746,7 +3776,7 @@
     {
      "cells": {
       "Name": "Mefonte’s Orthodoxy",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Scarce"
      },
      "section": null,
@@ -3755,7 +3785,7 @@
     {
      "cells": {
       "Name": "Melta-bomb",
-      "Wt": "12",
+      "Wt": "12 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -3782,7 +3812,7 @@
     {
      "cells": {
       "Name": "Multicompass",
-      "Wt": "4",
+      "Wt": "4 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -3791,7 +3821,7 @@
     {
      "cells": {
       "Name": "Navis Prima",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -3800,7 +3830,7 @@
     {
      "cells": {
       "Name": "Pict Recorder",
-      "Wt": "1",
+      "Wt": "1 kg",
       "Availability": "Common"
      },
      "section": null,
@@ -3818,7 +3848,7 @@
     {
      "cells": {
       "Name": "Renumeration Engine",
-      "Wt": "7",
+      "Wt": "7 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -3827,7 +3857,7 @@
     {
      "cells": {
       "Name": "Shipboard Emergency Kit",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Common"
      },
      "section": null,
@@ -3836,7 +3866,7 @@
     {
      "cells": {
       "Name": "Screamer",
-      "Wt": "1.5",
+      "Wt": "1.5 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3881,7 +3911,7 @@
     {
      "cells": {
       "Name": "Stummer",
-      "Wt": "2",
+      "Wt": "2 kg",
       "Availability": "Average"
      },
      "section": null,
@@ -3912,6 +3942,7 @@
     462.2
    ],
    "y": 73.5,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 301.2,
     "x1": 614.1,
@@ -4175,7 +4206,7 @@
     },
     {
      "cells": {
-      "Name": "Vox Implant†",
+      "Name": "Vox Implant",
       "Availability": "Scarce"
      },
      "section": "attachINg BIoNIcs aNd ImPlaNts",
@@ -4187,6 +4218,9 @@
     455.2
    ],
    "y": 73.5,
+   "footnotes": [
+    "† Some cybernetic systems are only provided to tech-tdepts of the"
+   ],
    "zone": {
     "x0": 335.2,
     "x1": 614.1,
@@ -4224,8 +4258,7 @@
      370.0,
      382.0,
      394.5,
-     407.0,
-     416.0
+     407.0
     ]
    }
   }

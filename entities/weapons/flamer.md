@@ -35,6 +35,12 @@ Flamers are terrifying and indiscriminate weapons ideal for attacking enemies in
 
 _Source: DH1 Core Rulebook, p. 136_
 
+### Rogue Trader
+
+Whether by coincidence or the truth of its design, the flame-weapons used by the Tau Empire function similarly to the flame-weapons of the Imperium of Man. Essentially a simple mechanism for projecting an ignition fuel, this weapon is mostly used for close-order anti-personnel support.
+
+_Source: RT Twilight Crusade, p. 77_
+
 ### Black Crusade
 
 The flamer or flame gun comes in a wide variety of designs and patterns, but all are ideal for flushing out enemies in cover and putting groups of foes to the torch. The two most common variants of flamers either have a detachable fuel canister under the barrel or a hose connecting to a backpack canister. A flamer can have a backpack fuel canister instead of a detachable clip. The backpack canister must be worn on the user’s back, doubles the flamer’s clip size, and adds 10 kg to the weight. The Availability remains unchanged.

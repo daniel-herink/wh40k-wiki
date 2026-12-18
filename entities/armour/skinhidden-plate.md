@@ -21,7 +21,3 @@ sources:
 ## Description
 
 _No description in source._
-
-## Table notes
-
-- ††Additional AP determined by Heretic’s Corruption Bonus (BC Tome of Blood, p. 44)

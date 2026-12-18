@@ -1,8 +1,8 @@
 {
  "slug": "dh1-core-rulebook",
  "pages": 399,
- "chars": 1480252,
- "avg_chars": 3709,
+ "chars": 1478531,
+ "avg_chars": 3705,
  "empty_pages": [
   1,
   7,
@@ -20,9 +20,10 @@
  "dup_dropped": 62,
  "rotated_dropped": 31689,
  "table_dropped": 8638,
+ "running_dropped": 390,
  "tables_rendered": 20,
  "lig_joins": 15,
  "dup_ratio": 0.0,
- "seconds": 41.9,
+ "seconds": 81.8,
  "error": null
 }

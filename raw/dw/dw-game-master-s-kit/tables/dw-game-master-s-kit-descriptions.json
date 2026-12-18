@@ -50,7 +50,7 @@
   {
    "table": 0,
    "row": 5,
-   "name": "Astartes Power Sword Astartes Thunder Hammer Melee",
+   "name": "Astartes Power Sword",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -59,7 +59,7 @@
   {
    "table": 0,
    "row": 6,
-   "name": "Omnissian Axe (Astartes-Pattern)††",
+   "name": "Astartes Thunder Hammer",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -68,7 +68,7 @@
   {
    "table": 0,
    "row": 7,
-   "name": "Astartes Combat Knife",
+   "name": "Omnissian Axe (Astartes-Pattern)††",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -77,7 +77,7 @@
   {
    "table": 0,
    "row": 8,
-   "name": "Ceremonial Sword†††",
+   "name": "Astartes Combat Knife",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -86,7 +86,7 @@
   {
    "table": 0,
    "row": 9,
-   "name": "Sacris Claymore†††",
+   "name": "Ceremonial Sword†††",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -95,7 +95,7 @@
   {
    "table": 0,
    "row": 10,
-   "name": "Astartes Force Staff",
+   "name": "Sacris Claymore†††",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -104,7 +104,7 @@
   {
    "table": 0,
    "row": 11,
-   "name": "Astartes Force Sword",
+   "name": "Astartes Force Staff",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Power Weapons",
@@ -113,6 +113,15 @@
   {
    "table": 0,
    "row": 12,
+   "name": "Astartes Force Sword",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 13,
    "name": "Primitive Weapons",
    "kind": "weapon-melee",
    "table_page": 34,
@@ -121,8 +130,8 @@
   },
   {
    "table": 0,
-   "row": 13,
-   "name": "Improvised†††",
+   "row": 14,
+   "name": "Improvised",
    "kind": "weapon-melee",
    "table_page": 34,
    "section": "Other Melee Weapons",

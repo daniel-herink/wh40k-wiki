@@ -24,3 +24,8 @@ class: ["Melee"]
 The mirror polish of the Blade of Admonition reflects the true face of those who gaze upon it. The wicked must avert their gaze in abject terror of their own true selves. A Palatine may look at the refletion of themselves or others and make a Forbidden Lore (Psykers) test. If successful they know the Degree of Corruption of the target. In addition, the character is treated as having a Fear Rating of 1 against any character with more than 30 Corruption Points.
 
 _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10_
+
+## Table notes
+
+- † These weapons require two hands to use (DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10)
+- †† These weapons are available only to Palatines (DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10)

@@ -29,3 +29,4 @@ _No description in source._
 
 - † Full Automatic Weapons (DW Game Master's Kit, p. 34)
 - † Using Weapons without Talent (DW Game Master's Kit, p. 34)
+- † Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage. (DW Living Errata v1-1, p. 11)

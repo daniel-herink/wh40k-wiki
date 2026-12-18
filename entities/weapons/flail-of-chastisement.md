@@ -29,6 +29,6 @@ _Source: RT faithandcoin, p. 88_
 
 ### Dark Heresy (2nd ed.)
 
-Barbed with small hooks, the Flail of Chastisement slices at its victim’s lesh as he struggles to escape its constricting lash. A target who escapes from this weapon’s Snare quality is no longer afected by its Crippling quality.
+Barbed with small hooks, the Flail of Chastisement slices at its victim’s flesh as he struggles to escape its constricting lash. A target who escapes from this weapon’s Snare quality is no longer affected by its Crippling quality.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_

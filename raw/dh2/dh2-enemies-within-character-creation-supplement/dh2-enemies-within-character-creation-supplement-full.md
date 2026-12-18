@@ -149,8 +149,6 @@ Deep-rooted Hoary Grandly 81–90 (40+1d10) (45+1d10) (45+1d10)
 
 Deep-rooted Hoary Grandly 91–100 (40+1d10) (45+1d10) (45+1d10)
 
-3 Enemies Within Character Creation Supplement
-
 <!-- page 4 -->
 
 ### Colouration
@@ -235,8 +233,6 @@ Slightly 91–96 Hairy Ears Greasy Hair Crossed Eyes
 
 97–100 Roll twice on the chart, applying both results
 
-4 Enemies Within Character Creation Supplement
-
 <!-- page 5 -->
 
 ### Home World Superstitions
@@ -266,8 +262,6 @@ Deny the Black, Embrace the Green: Patience is rewarded at night. Those who plac
 Close the Season, Sound the Horn: Announce every victory loudly and with pride, so the Emperor can rejoice. After the 81–90 last crops are taken from a field or a hard-fought battle is won, stomp on the ground in a thunderous manner.
 
 Connect to the Land, Taller You Stand: It behooves the tillers to know their fields. Sprinkle soil taken from the first 91–100 steps onto a new land into one’s shoes, and only remove it when leaving.
-
-5 Enemies Within Character Creation Supplement
 
 <!-- page 6 -->
 
@@ -318,8 +312,6 @@ Cracked Echoes, Dark Comings: A visage that is broken can never heal properly. I
 Signed Death: Even if one’s face is hidden, let the bullets signal the marksman. Carve a nick in the first shell of each clip 81–90 so an enemy knows who struck him.
 
 Smite for the Emperor: Let the first blow drive out bad and welcome the good. When constructing a dwelling, pound a 91–100 hammer into the wood once before driving in nails to invoke blessings on the house.
-
-6 Enemies Within Character Creation Supplement
 
 <!-- page 7 -->
 
@@ -373,8 +365,6 @@ d100 Roll Agri-World Feudal World Frontier World
 
 96–100 Small Pebble Thick Ribbon (20cm) Large Seashell Button
 
-7 Enemies Within Character Creation Supplement
-
 <!-- page 8 -->
 
 ### Background Mementos
@@ -426,5 +416,3 @@ Like Home World Mementos, these items should be used as the basis for creating l
 91–95 Length of Braided String Crude Metal Cup
 
 96–100 Empty Bolt Shell Small Glowing Rock
-
-8 Enemies Within Character Creation Supplement

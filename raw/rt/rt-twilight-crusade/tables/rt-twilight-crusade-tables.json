@@ -189,7 +189,7 @@
       "Clip": "150",
       "Rld": "2 Full",
       "Special": "Overcharge (6)†",
-      "Wt": "35",
+      "Wt": "35 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -210,6 +210,7 @@
     457.8
    ],
    "y": 318.0,
+   "wt_unit_in_header": true,
    "footnotes": [
     "†See the Tau NPC’s sidebar on page 112."
    ],
@@ -250,7 +251,7 @@
       "Clip": "24",
       "Rld": "Full",
       "Special": "Overcharge (6)",
-      "Wt": "12",
+      "Wt": "12 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -267,7 +268,7 @@
       "Clip": "24",
       "Rld": "Full",
       "Special": "Gyro-Stabilised",
-      "Wt": "6",
+      "Wt": "6 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -284,7 +285,7 @@
       "Clip": "16",
       "Rld": "Half",
       "Special": "Gyro-Stabilised",
-      "Wt": "3",
+      "Wt": "3 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -301,7 +302,7 @@
       "Clip": "36",
       "Rld": "Half",
       "Special": "Gyro-Stabilised",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Very Rare"
      },
      "section": null,
@@ -318,7 +319,7 @@
       "Clip": "12",
       "Rld": "Full",
       "Special": "Felling, Proven (2)",
-      "Wt": "8",
+      "Wt": "8 kg",
       "Availability": "Near Unique"
      },
      "section": null,
@@ -335,7 +336,7 @@
       "Clip": "—",
       "Rld": "—",
       "Special": "Blast (12)",
-      "Wt": "0.5",
+      "Wt": "0.5 kg",
       "Availability": "Rare"
      },
      "section": null,
@@ -356,6 +357,7 @@
     489.0
    ],
    "y": 402.0,
+   "wt_unit_in_header": true,
    "zone": {
     "x0": 91.4,
     "x1": 603.8,

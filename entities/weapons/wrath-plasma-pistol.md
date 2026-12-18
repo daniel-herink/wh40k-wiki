@@ -17,7 +17,9 @@ class: ["Pistol"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Pistol | 40m | 1/–/– | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
+| RT intothestorm | 114 | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
+
+_※ RT intothestorm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 
 ## Description
 

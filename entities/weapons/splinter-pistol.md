@@ -27,7 +27,7 @@ class: ["Exotic", "Pistol"]
 
 ## Description
 
-Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat. 46 Chapter II: To Scorn the Alien
+Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths. Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat.
 
 _Source: DH2 Enemies Without, p. 48_
 

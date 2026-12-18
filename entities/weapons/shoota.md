@@ -21,7 +21,7 @@ class: ["Basic"]
 
 ## Description
 
-Aside from the more specialised equipment such as burnas and rokkit launchas, the majority of Ork ranged weaponry encompasses a collection of solid projectile weapons referred to as shootas. Superficially similar to autoguns, shootas hurl heavy hand-made slugs capable of punching a fist-sized hole into a target. Luckily, Orks are anything but accurate, and they mostly enjoy the noise these weapons make when fired. 48 Chapter II: To Scorn the Alien
+Aside from the more specialised equipment such as burnas and rokkit launchas, the majority of Ork ranged weaponry encompasses a collection of solid projectile weapons referred to as shootas. Superficially similar to autoguns, shootas hurl heavy hand-made slugs capable of punching a fist-sized hole into a target. Luckily, Orks are anything but accurate, and they mostly enjoy the noise these weapons make when fired.
 
 _Source: DH2 Enemies Without, p. 50_
 

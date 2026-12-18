@@ -39,8 +39,6 @@ Apothecary Advances (pages 69-70): The Hardy Talent advance in the Rank 1 Advanc
 
 Create Toxins (page 69): Add the following to the end of the section: “Toxins created by the Apothecary using this special ability are able to bypass immunities to the Toxic Quality possessed by some creatures such as Tyranids. This exception only works when the toxin is used against the particular enemy that the Apothecary had selected when creating toxins. Creatures with the Undying Trait and the Machine Trait are immune to toxins created by this ability.”
 
-2
-
 Wrathful Descent (page 73): The entry should now read: “When making a Charge against a Horde, the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude on his first successful attack. This ability only functions when in Squad Mode.
 
 Unrelenting Devastation (page 77): The Unrelenting Devastation section should be replaced with the following text: “When the Devastator Marine successfully attacks and damages a Horde with a Heavy weapon, he deals an additional 1d5 damage to the Horde’s Magnitude. This additional damage stacks with any other additional damage dealt to the Horde, such as damage from a Blast weapon or a Flame weapon. This additional damage applies per attack, not per hit (so unless there are exceptional circumstances afoot, it will only apply once per Turn). If the attack deals damage to multiple Hordes, the Marine chooses which Horde takes the extra damage.”
@@ -99,8 +97,6 @@ Example (page 185): This example should read: “Brother- Librarian Varis is usi
 
 Focus Power Test (page 185): The sentence saying “A Focus Power test is a Willpower Test that determines whether a functions successful” should change to “A Focus Power test is a Challenging (+0) Willpower Test that determines whether a psychic power functions successfully.” The sentence saying “In these cases, the Opposed Test is also the Focus Power Test, and even if the psyker scores better than his opponent but does not roll under his Willpower, the power will still fail” should change to “If the Focus Power Test is an Opposed Test, the psyker must successfully pass the Test and gain more Degrees of Success than at least one of his opponents to activate the power. Note that even if the psyker gathers less Degrees of Success than his opponent and does not activate the power, he still can generate a disturbance in the Warp if using the power at Unfettered or Push level.”
 
-3
-
 <!-- page 4 -->
 
 Psychic Powers and Righteous Fury (page 186): add the following section to the Psychic Powers in Deathwatch section preceding the Perils of the Warp (page 186): “Psychic Powers that deal damage can benefit from Righteous Fury (see page 245). When a chance for Righteous Fury occurs, the attacker re-rolls the Focus Power Test using the same modifiers and power level as the original Focus Power Test to use a psychic ability. If the original test was an Opposed Willpower Test, the defender re-rolls Willpower using the same modifiers as the original Opposed Willpower Test. The roll to confirm Righteous Fury does not generate Psychic Phenomena or Perils of the Warp.”
@@ -118,8 +114,6 @@ Storm Caller (page 198): Add the following sentence to the description of the po
 Tempest’s Wrath (page 198): Add the following sentence to the description of the power: “The effect of this power does not move with the Rune Priest and remains centred on the point where the Rune Priest originally used the power; however, the Rune Priest does not need to remain within the radius of Tempest’s Wrath in order to sustain it. Only one Tempest’s Wrath power can be sustained by a Rune Priest.”
 
 Hammer of the Emperor (page 199): The sentence “The Librarian chooses a point within range and calls down the Hammer.” should change to “The Librarian chooses a point within range of the power and one that he has a line of sight to and calls down the Hammer.”
-
-4
 
 ## CHAPTER 7: PLAYING THE GAME
 
@@ -185,8 +179,6 @@ Damage (page 250): The sentence “He is also wearing Adeptus Astartes power arm
 
 Falling (page 261): The sentence “To work out Damage from falling, simply roll 1d10+1 for every meter the character fell.” should be changed to “To work out Damage from falling, simply roll 1d10 and add +1 for every meter the character fell.” Add the following sentence at the end of the section: “The character ends prone at the end of falling, but can roll Challenging (+0) Agility Test to avoid landing prone.”
 
-5
-
 <!-- page 6 -->
 
 ## CHAPTER 9: THE GAME MASTER
@@ -198,8 +190,6 @@ Table 9-4 should be replaced with the following:
 Objective/Difficulty Requisition Each Primary Objective +15 Each Secondary Objective +10 Each Tertiary Objective +5 Each Veteran Objective +3 Each Skilled Objective +2 Each Novice Objective +1
 
 And They Shall Know No Fear (page 277): Add the following to the first bullet point: “The penalty to Willpower Tests does not affect Focus Power Tests.” The sentence “If the battle-Brother is in Squad Mode, the Kill-team suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the appropriate modifiers, see below)” should change to “If the battle-Brother is in Squad Mode, the Killteam suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the modifiers listed in Table 9-6: Fear Test Difficulties).”
-
-6
 
 ## CHAPTER 13: ADVERSARIES
 
@@ -265,8 +255,6 @@ Table 2-1: Ritual Duel Results (page 77): Entry 5 should be changed to: “When 
 
 Crusade Reinforcement (page 79): Change the Effects of the Deed to: “Talents: You gain the Talented (Forbidden Lore) for Xenos or Daemons (player’s choice).”
 
-7
-
 <!-- page 8 -->
 
 Acheros Salient: The Spectre of Vanity (page 79-80): Forbidden Lore (Witches) should be changed to Forbidden Lore (Psykers), and Hatred (Renegade Marines) should be changed to Hatred (Chaos Space Marines).
@@ -294,8 +282,6 @@ Deathwatch Watch Captain Wargear (page 127): The entry should be: “Deathwatch 
 Hesh-Pattern Bolter (page 134): Change “best Craftsmanship” to “Master Craftmanship”.
 
 Atomizer Cannon (page 137): Add the following sentence at the end of the entry: “Because the Toxic Special Quality damage is actually caused by radiation rather than by toxins and poisons, creatures normally immune to Toxic Special Quality (such as Tyranids) do not receive this immunity when affected by the Atomizer Cannon.”
-
-8
 
 Mk.IX Ultra Pattern Sharpshooter’s Rifle (page 141): Class should be “Basic” instead of “Heavy”.
 
@@ -355,8 +341,6 @@ Question: Can a Battle-Brother take Terminator Armour with Signature Wargear (He
 
 Question: Does the Kill-team recover one cohesion any time a member spends a Fate Point for any reason? Answer: No. The Battle Brother must spend the Fate Point exculsively towards regaining the point of cohesion.
 
-9
-
 <!-- page 10 -->
 
 ## Appendix I: Deathwatch Weapons T
@@ -381,7 +365,7 @@ Table 5–5: Ranged Weapons
 | Astartes Boltgun (Stalker) | Basic | 200m | S/–/– | 1d10+9 X | 4 | 24 | Full | Accurate, Tearing | 17 | 15 | Respected |
 | Astartes Combi-Weapon†† | Basic | 100m | S/4/– | 1d10+9 X | 4 | 28 | Full | Tearing | 25 | 15 | Respected |
 | Astartes Heavy Bolter | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 | 20 | – |
-| Astartes Storm Bolter For additional weapons beyond standard issue† | Basic | 100m | S/4/– | 1d10+9 X | 4 | 60 | 2 Full | Storm, Tearing | 26 | 20 | Respected |
+| Astartes Storm Bolter | Basic | 100m | S/4/– | 1d10+9 X | 4 | 60 | 2 Full | Storm, Tearing | 26 | 20 | Respected |
 | **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
 | Astartes Plasma Cannon | Heavy | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | Blast (3), Volatile | 70 | 30 | Distinguished |
 | Astartes Plasma Gun (Ragefire) | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 4 Full | Volatile | 27 | 20 | Respected |
@@ -391,9 +375,13 @@ Table 5–5: Ranged Weapons
 | Astartes Meltagun (Vulkan) | Basic | 30m | S/–/– | 2d10+14 E | 12 | 6 | 2 Full | – | 14 | 20 | Respected |
 | Astartes Multi-melta (Maxima) | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | 2 Full | Blast (1) | 72 | 35 | Respected |
 
+† For additional weapons beyond standard issue
+
 †† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry.
 
-10
+† For additional weapons beyond standard issue
+
+†† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry.
 
 <!-- page 11 -->
 
@@ -419,7 +407,11 @@ Table 5–5: Ranged Weapons, Continued
 | **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
 | Astartes Cyclone Missile Launcher | Mounted | 300m | S/2/– | ††† | ††† | 12 | 3 Full | ††† | 95 | 25 | Famed |
 | Astartes Missile Launcher (Soundstrike) | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 | 10 | – |
-| Auxiliary Grenade Launcher Varies with ammunition††† | n/a | 45m | S/–/– | ††† | ††† | 4 | 2 Full | ††† | +3 | 15 | Respected |
+| Auxiliary Grenade Launcher | n/a | 45m | S/–/– | ††† | ††† | 4 | 2 Full | ††† | +3 | 15 | Respected |
+
+††† Varies with ammunition
+
+††† Varies with ammunition
 
 <!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
@@ -434,7 +426,7 @@ Table 5–5: Ranged Weapons, Continued
 | Astartes Power Fist | Melee | 2d10 E† | 9 | Power Field, Unwieldy | 25 | 30 | Distinguished |
 | Astartes Power Sword | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 | 20 | Respected |
 | Astartes Thunder Hammer | Melee | 2d10+5 E | 9 | Power Field, Concussive, Unwieldy | 18 | 30 | Distinguished |
-| Omnissian Axe (Astartes-Pattern)† | Melee | 1d10+11 E | 6 | Power Field, Unbalanced | 14 | 30†† | Distinguished |
+| Omnissian Axe (Astartes-Pattern) | Melee | 1d10+11 E | 6 | Power Field, Unbalanced | 14 | 30†† | Distinguished |
 | **Traditional Weapons** |  |  |  |  |  |  |  |
 | Astartes Combat Knife | Melee | 1d10 R | 2 | – | 2 | 3††† | – |
 | Ceremonial Sword | Melee | 1d10+3 R | 2 | Balanced | 5 | 3††† | — |
@@ -444,13 +436,19 @@ Table 5–5: Ranged Weapons, Continued
 | Astartes Force Sword | Melee | 1d10+2 R | 2 | Balanced, Special | 5 | 25 | Respected |
 | **Other Melee Weapons** |  |  |  |  |  |  |  |
 | Primitive Weapons | Melee | 1d10 I | 0 | Primitive | – | N/A | – |
-| Improvised For additional weapons beyond standard issue††† | Melee | 1d10–2 I | 0 | Primitive, Unbalanced | – | N/A | – |
+| Improvised | Melee | 1d10–2 I | 0 | Primitive, Unbalanced | – | N/A | – |
 
-Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage.
+† Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage.
 
 †† Only Techmarines are entrusted with this weapon.
 
-11
+††† For additional weapons beyond standard issue
+
+† Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage.
+
+†† Only Techmarines are entrusted with this weapon.
+
+††† For additional weapons beyond standard issue
 
 <!-- page 12 -->
 
@@ -474,9 +472,11 @@ Table 5–6: Grenades and Missiles
 | Astartes Stun Grenade | Thrown | SBx3 | S/–/– | – | 0 | Blast (5) | 0.8 | 10 | – |
 | EMP Grenade | Thrown | SBx3 | S/–/– | – | 0 | Haywire (3) | 0.5 | 30 | Respected |
 | Photon Flash Grenade | Thrown | SBx3 | S/–/– | Special | 0 | – | 0.5 | 5 | – |
-| Vortex Grenade† | Thrown | SBx3 | S/–/– | Special | 0 | – | 1 | N/A N/A |  |
+| Vortex Grenade | Thrown | SBx3 | S/–/– | Special | 0 | – | 1 | N/A N/A |  |
 
-Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
+† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for
+
+† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
 
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
@@ -511,8 +511,6 @@ Table 13-3: Tyranid Weapons
 | Rending Claws | Melee |  |  | 1d10 R | 5 |  |  | Razor Sharp |
 
 Name Dam Pen Special
-
-12
 
 <!-- page 13 -->
 
@@ -551,13 +549,9 @@ Table 3–2: Ranged Weapons
 
 †To organic targets only. This weapon deals no damage to inorganic targets.
 
-†† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines
-
 ††† Varies with ammunition
 
 †To organic targets only. This weapon deals no damage to inorganic targets. †† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines may only come into possession of one of these weapons through role-playing. ††† Varies with ammunition
-
-13
 
 <!-- page 14 -->
 
@@ -601,8 +595,6 @@ Table 3–4: Melee Weapons
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Game Workshop Limited 2010. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, the foregoing marks’ respective logos, Deathwatch, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/ symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Deathwatch game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2010, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
-
-14
 
 Product Code: DWP5
 

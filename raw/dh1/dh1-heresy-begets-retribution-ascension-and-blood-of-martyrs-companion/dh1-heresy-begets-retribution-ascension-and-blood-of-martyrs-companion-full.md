@@ -155,8 +155,6 @@ rule queries, or just to pass on greetings, visit us online at
 
 #### www.FantasyFlightGames.com
 
-2
-
 <!-- page 3 -->
 
 ## Introduction
@@ -187,8 +185,6 @@ dawn and a new day when we will rise and they
 
 will be driven into the darkness forever.
 
-3
-
 <!-- page 4 -->
 
 ## Ascending an Adepta
@@ -202,8 +198,6 @@ will be driven into the darkness forever.
 ncluded here are three new Transition Packages specifically for Adepta Sororitas characters wishing to ascend to the rank of Palatine. They are open only to Sororitas characters and provide options for Orders Militant and Non-Militant alike. A Sororitas sister still has access to any of the Ascended Careers and Transition Packages presented in Ascension at the GMs discretion—some particularly appropriate ones include: Mind Repurposed, Cleansed and Purified, and Sole Survivor.
 
 Adepta Sororitas are not required to ascend to the rank of Palatine. Some leave their Orders in service of the Inquisition or take on rolls within their Order similar to those Ascended Careers presented in Ascension. Appropriate Ascended Careers for Battle Sisters would be: Crusader, Hierophant, Palatine, or (very rarely) Inquisitor. Non-Militant Sororitas would find the following Ascended Careers appropriate: Crusader, Heirophant, Sage, or Inquisitor.
-
-4
 
 ## Sororitas Transition Packages
 
@@ -267,8 +261,6 @@ Starting Talents: Basic Weapon Training (Bolt), Hatred (Heretics), Litany of Bat
 
 Faith Talents: Wrath of the Righteous, Hand of the Emperor, Divine Guidance, Divine Endurance, Holy Radiance
 
-5
-
 <!-- page 6 -->
 
 ## Palatine
@@ -288,8 +280,6 @@ As the leader within a Mission, a Palatine must harness the fiery, passionate fa
 In many ways, a Palatine serving with an Inquisitor walks in two worlds: the world of her Order and her faith, and the world she serves as a Throne Agent. It is a treacherous path to walk, as each foray into the field with the Inquisition risks exposing an entire Mission of Sororitas Sisters to the heresies she has witnessed.
 
 As with others of similar station, a Palatine is defined largely by the company she keeps. The Orders Militant rarely move outside of the normal circles of the Departmento Munitorum, the Ecclesiarchy, and occasionally the Inquisition. The presence of the Sisterhood in these arenas has provided both the Imperial Guard and the Ecclesiarchy
-
-6
 
 with valuable guidance and bolstered the spiritual health of the Imperium as a whole. It has also served as an important network of advisors and allies for the Inquisition, halting heretical activity before it spreads.
 
@@ -347,8 +337,6 @@ Characteristic Heroic Master Weapon Skill 1500 2000 Ballistic Skill 1000 1500 St
 
 Advance Cost Type Prerequisites Good Reputation (Ecclesiarchy) 500 Influence Talent Peer (Ecclesiarchy) Good Reputation (Adepta Sororitas) 500 Influence Talent Peer (Adepta Sororitas) Outspoken Monodominant 500 Influence Talent — Peer (Adeptus Arbites) 500 Influence Talent Fellowship 30 Peer (Inquisition) 500 Influence Talent Fellowship 30 Observation Mastery 500 Mastered Skill — Basic Weapons Expertise 500 Paragon Talent — Heroic Leadership 700 Paragon Talent Fellowship 30, Willpower 30, Command Melee Weapon Expertise 500 Paragon Talent — Secret Tongue (Throne Agent) 500 Skill — Exotic Weapon Training (Choose One) 500 Talent — Faith Talent 700 Talent — Sound Constitution 500 Talent — Swift Attack 500 Talent Weapon Skill 35 Wall of Steel 500 Talent Agility35
 
-7
-
 <!-- page 8 -->
 
 Rank 10 Palatine Advances
@@ -366,8 +354,6 @@ Advance Cost Type Prerequisites Good Reputation (Academics) 500 Influence Talent
 Rank 13 Palatine Advances
 
 Advance Cost Type Prerequisites Enemy (Cult (Choose One)) -300 Influence Talent — Renowned Warrior 700 Influence Talent — Good Reputation (Imperial Guard) 500 Influence Talent Fellowship 50, Peer (Imperial Guard) Peer (Enforcers) 500 Influence Talent Fellowship 30 Peer (PDF) 500 Influence Talent Fellowship 30 Berserker 700 Paragon Talent — Target Selection 700 Talent Ballistic Skill 50 Faith Talent 700 Talent — Favoured By Fate 700 Talent — Sound Constitution (x2) 500 Talent —
-
-8
 
 <!-- page 9 -->
 
@@ -396,8 +382,6 @@ The Ear of the Lord Sector 700 Influence Talent — Good Reputation (Government)
 #### New Talent: Power of Faith
 
 The Throne Agent can call upon the Power of Faith when things look bleakest and even the most pious man would fear that the God-Emperor does not look upon them. Once per game session, the Throne Agent may activate a Faith Power (as if a Fate Point had been spent) without spending a Fate Point, but only when the character has no remaining Fate Points to spend. This talent may be taken multiple times, and each time it is taken the character may activate an additional Faith Power for free when she has no remaining Fate Points.
-
-9
 
 <!-- page 10 -->
 
@@ -469,4 +453,6 @@ The weapon may also fire once as a Flamer (after which it needs refueling). Once
 
 †† These weapons are available only to Palatines
 
-10
+† These weapons require two hands to use
+
+†† These weapons are available only to Palatines

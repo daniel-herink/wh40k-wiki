@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-18
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-twilight-crusade p78"
 class: ["Heavy"]
@@ -21,4 +21,6 @@ class: ["Heavy"]
 
 ## Description
 
-_No description in source._
+The larger and more brutal cousin of the rail rifle, the heavy rail rifle is an anti-armour cannon, used to demolish enemy vehicles from long range or tear massive creatures limb from limb from well outside their effective range. This devastating weapon is often mounted on XV88 Broadsides, for only these modified variants of the XV8 Crisis Battlesuit can effectively fire such colossal weapons.
+
+_Source: RT Twilight Crusade, p. 78_

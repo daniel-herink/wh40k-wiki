@@ -22,3 +22,7 @@ class: ["Melee, Thrown"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to (DH1 The Radical's Handbook, p. 183)

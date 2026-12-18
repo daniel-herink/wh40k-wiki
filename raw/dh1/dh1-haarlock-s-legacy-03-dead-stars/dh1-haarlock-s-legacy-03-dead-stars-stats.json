@@ -1,8 +1,8 @@
 {
  "slug": "dh1-haarlock-s-legacy-03-dead-stars",
  "pages": 74,
- "chars": 306105,
- "avg_chars": 4136,
+ "chars": 305841,
+ "avg_chars": 4132,
  "empty_pages": [
   72,
   73
@@ -11,8 +11,11 @@
  "glyphs": 312417,
  "dup_dropped": 9495,
  "rotated_dropped": 1673,
+ "table_dropped": 0,
+ "running_dropped": 67,
+ "tables_rendered": 0,
  "lig_joins": 2,
  "dup_ratio": 0.0304,
- "seconds": 29.2,
+ "seconds": 21.0,
  "error": null
 }

@@ -26,3 +26,5 @@ class: ["Heavy"]
 Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a concentrated burst of super-heated gas to destroy its target. Tau plasma weapons are, in general, safer than their Imperial equivalents, sacrificing a modicum of firepower by lowering the overall temperature of the gas. This has led to an elimination of the critical overheat problems that plague little-understood archeotech relics such as plasma weapons, but has also resulted in a weapon with slightly less damage output overall. These weapons are only ever mounted on Tau battlesuits, which can wield such bulky armaments with ease.
 
 _Source: RT taucharacterguide, p. 37_
+
+Same text in: RT Twilight Crusade p. 77.

@@ -37,8 +37,6 @@ Ultramarines: A Warhammer 40,000 Movie © 2009, 2010 Games Workshop Ltd. GW, Gam
 
 Speciality: Tactical Marine Chapter Demeanour: Favoured Son Personal Demeanour: Hot-blooded Movement: 5/10/15/30 Wounds: 23 Fate Points: 5 Skills: Awareness (Per), Charm (Fel), Ciphers (Chapter Runes) (Int), Climb (S), Command (Fel) +10, Common Lore (Adeptus Astartes, Imperium, War) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicles) (Ag), Intimidate (S), Literacy (Int), Navigation (Surface) (Int), Scholastic Lore (Codex Astartes) (Int), Silent Move (Ag), Speak Language (High Gothic, Low Gothic) (Int), Tactics (Defensive Doctrine) (Int), Tracking (Int).
 
-2
-
 Talents: Ambidextrous, Astartes Weapons Training, Bulging Biceps, Double Team, Exemplar of Honour, Heightened Senses (Hearing, Sight), Hip Shooting, Killing Strike, Nerves of Steel, Quick Draw, Resistance (Psychic Powers), Talented (Command), True Grit, Unarmed Master, Unarmed Warrior. Special Ability: We March for Macragge! Proteus has learned much during his time spent with the Ultramarines Chapter, maturing into a capable and celebrated commander. Proteus is able to inspire his Battle-Brothers with a mighty oath taken at the start of the Mission. By selecting this special Oath, any Ultramarines accompanying Proteus on the Mission gain one additional, temporary Fate Point. If the bonus Fate Point is not spent during the Mission, it is removed at the Mission’s conclusion. Armour: Weapons: Astartes Bolter, Astartes Bolt Pistol, Astartes Combat Knife Gear: 3 frag grenades, 3 krak grenades Power Armour History: Thy Strength Be Legend
 
 <!-- page 3 -->
@@ -65,7 +63,3 @@ A potent and revered relic of the Ultramarines Chapter, the Hammer of Macragge h
 | The Hammer of Macragge | Melee | 2d10+10 E | 8 | 40 | Hero | Concussive, Power Field, Special*, Unwieldy |
 
 *The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait.
-
-*The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait.
-
-3

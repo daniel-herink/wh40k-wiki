@@ -24,3 +24,7 @@ class: ["Exotic"]
 A baroque-looking alien handgun, the destructor shoots a high-pressure jet of corrosive acid and virulent toxins that has been engineered to eat through armour and consume flesh. The homunculi favour such weapons for the horrific injures they inflict and for the ease with which they dispatch failed experiments.
 
 _Source: DH1 Purge the Unclean, p. 90_
+
+## Table notes
+
+- † Phage-Toxins: the toxic cocktail of acids and poisons is designed to eat through flesh and creating a necrophagic cascade (DH1 Purge the Unclean, p. 90)

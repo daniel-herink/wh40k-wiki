@@ -39,8 +39,6 @@ mstances. terious circu ed under mys ntries purg important e a number of rds hav
 
 ### –Quist
 
-2
-
 <!-- page 3 -->
 
 M31
@@ -64,8 +62,6 @@ With the wider Imperium swelling to a peak of power and influence, the Jericho S
 The Nova Terra Interregnum
 
 The Imperium is dived into warring factions by civil war within the Imperial Commanders. During the centuries of battle and attrition that follow, the Jericho Sector (distant enough from the front lines to be spared direct contact with the conflict) is nevertheless a vocal and active supporter of the Terran Loyalists, channelling large volumes of manpower and resources to fuel the war. The drain of the Sector’s resources becomes increasingly hard to sustain, leading to widespread shortages and unrest on many of the worlds of the Jericho Sector for the first time in living memory.
-
-3
 
 <!-- page 4 -->
 
@@ -95,8 +91,6 @@ The Age of Apostasy: High Lord Goge Vandire tightens his stranglehold on the Imp
 
 The Voice of Truth: Yoren Kipraus, Cardinal of Verronus, speaks out publicly against the ‘worldly sin and excess’ of Arch- Cardinal Asterus and is soon taken in the night by Frateris Templar forces. His basilica is stripped and laid waste and his clergy slain or enslaved. Kipraus himself, after months of torture, is declared a heretic and is torn apart by marrow-jackals as entertainment at a great feast in the honour of the anniversary of the Over-Governors’ appointment. For his martyrdom, Kipraus will later be beatified by order of Sebastian Thor.
 
-4
-
 <!-- page 5 -->
 
 257-262.M36
@@ -123,8 +117,6 @@ The Darkfall: A vast city-sized vessel of unknown origin appears hurtling out of
 
 The Defector: Revolt against the Reign of Blood has sparked across the Imperium like wildfire, and elsewhere, the holy Sebastian Thor’s Confederation of Light is steadily destroying the strength of Vandire’s rule. Fleeing the assassin’s blade for his Thorian sympathies, Flag Captain Durek of the Imperial Navy battlecruiser Power of Terra encounters Haarlock and agrees to join his cause. With him he brings a network of contacts within Battlefleet Jericho and alliance with the Confederation of Light.
 
-5
-
 <!-- page 6 -->
 
 273.M36
@@ -146,8 +138,6 @@ Aftermath: After the death of Vandire and the end of the Reign of Blood, Free Ca
 416.M36
 
 The Storm: The ship carrying Masimat Helicos, Lord Sector Designate of the Jericho Sector, disappears during the onset of a violent storm during warp transit, marking the beginning of the darkest days of the Jericho Sector. Astropathic messages become so unreliable that a message telling that the official ruler of the Sector never arrived takes five years to be received. From this point, warp storms on the edge of the region become more violent and more frequent, all but cutting it off from any swift access to the wider Imperium, critically stymieing any efforts to rebuild or consolidate following the end of the Reign of Blood. Even the Deathwatch within the Sector is forced to retrench, as it too is largely cut off from ready access to reinforcement or re-supply, although its own resources and vessels prevent this interference from completely isolating them.
-
-6
 
 <!-- page 7 -->
 
@@ -181,8 +171,6 @@ The Nightmare Lords: The Feudal World Ynnen falls to the tyranny of an Enslaver 
 
 The Long Night of Verronus: The hive world of Verronus, once a bright star of Imperial majesty and the seat of the Jericho Sector’s power, finally succumbs to centuries of slow collapse, its last threads of civilisation collapsing as the ill-tended powerstems that maintain its spires flicker and finally die. Foul cults, witches and abominations that have thus far been kept in check only by the direst sacrifices of Verronus’s last defenders rise up, their hour come around at last. With the failing of the light, all that remains is a final long night of anarchy, famine, and living nightmare.
 
-7
-
 <!-- page 8 -->
 
 325.M40
@@ -208,8 +196,6 @@ The Year of Dreaming Depths: A period of sustained and often deadly warp disturb
 #### Circa 400.M41
 
 The Invasion of Black Reef: At an unknown date during this period, the aggressive, expansionist xenos race known as the Tau begin wide-scale colonisation and invasion operations in the Black Reef region of the Coreward portion of the Jericho Reach. Shielded from immediate detection by the warp storms and stellar phenomenon of the region, the Tau fleets quickly gain an entrenched foothold on several worlds, and enslave many human populated worlds.
-
-8
 
 <!-- page 9 -->
 
@@ -240,8 +226,6 @@ The Banner Has Fallen: The death of Lord Militant Achilus occurs when the Procla
 786.M41
 
 The Council of Ashes: Lord Militant Tetrachus summons all senior command staff to the fortress world of Alphos. Also present are senior members of many of the Chapters of Adeptus Astartes present in the crusade at that time, as well as members of the Ecclesiarchy, Mechanicus, and Inquisition. The gathering is a grand war council at the commencement of which fifty senior officers formerly favoured by the late Lord Militant are withdrawn from command or shifted into more junior roles. A council of new advisors and officer elite is formed and begins a dramatic reorganization of crusade forces and strategy.
-
-9
 
 <!-- page 10 -->
 
@@ -281,8 +265,6 @@ The Conquest of Eleusis: Warp storms abate around the Eleusis system. Crusade fo
 
 The Destruction of the Crimson Harvest: A vast space hulk designated the Crimson Harvest and forged from the fused and twisted remains of xenos star vessels and artefacts of unknown origin appears on the edge of the Hadex Anomaly. Ships bearing the blasphemous sigils of Chaos take flight from the dark forge of Samech and make their way to rendezvous with the craft,
 
-10
-
 <!-- page 11 -->
 
 sparking a deadly series of running battles between the servants of the Ruinous Powers and attack ships from the Crusade forces operating in the Acheros Salient and the Deathwatch. The Deathwatch Kill-team under Brother Sergeant Hurak of the Iron Hands sacrifices itself in order to plunge the Crimson Harvest into the heart of a dying star, thus denying the pawns of Chaos their prize.
@@ -315,8 +297,6 @@ Dagon: The name of the Tyranid attack into the Jericho Reach is officially desig
 
 Current Date: The Omega Vault is becoming increasingly active, and threats of a scale unprecedented in their scope, diversity and sheer portent stalk the stars and shadowed worlds of the Jericho Reach, leading many within the Inquisition to draw the conclusion that a great turning point in the fate of the region, perhaps the Imperium itself, is coming to pass here in the Jericho Reach for good or ill. The Watch continues, and the watchers stand ready.
 
-11
-
 <!-- page 12 -->
 
 Lead Developer Ross Watson
@@ -334,8 +314,6 @@ Interior Art Alberto Bontempi, Hector Ortiz, and Mark Smith
 Art Direction Zoë Robinson
 
 Production Manager Eric Knight
-
-12
 
 ### CREDITS
 

@@ -8,7 +8,7 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-corerulebook p132"
-class: ["Melee\u2020"]
+class: ["Melee"]
 ---
 
 # Power Sword (Mordian)
@@ -17,7 +17,7 @@ class: ["Melee\u2020"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 132 | Melee† | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | Very Rare |
+| RT Core Rulebook | 132 | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | Very Rare |
 
 ## Description
 

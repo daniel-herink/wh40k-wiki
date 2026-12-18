@@ -41,8 +41,6 @@ Matt Bradbury, Igor Kieryluk, Anton Kokarev, Karl Kopinski, Winona Nelson, and K
 
 Art Direction Zoë Robinson
 
-2
-
 ## Credits
 
 Production Manager Gabe Laulunen
@@ -91,13 +89,9 @@ Oblivion’s Edge follows the Battle-Brothers’ escape from Lordsholm during th
 
 While this adventure is designed so that it can be used without a copy of the Deathwatch Rulebook, there are a few occasions where the GM can expand or embellish encounters if he has a copy of the Deathwatch core rules. Where these instances occur, notes are provided in the text to guide the GM.
 
-3
-
 <!-- page 4 -->
 
 The adventure begins four days after the Battle-Brothers’ confrontation with the Broodlord and the final hours of the Lordsholm uprising. The city lies in ruins and most of its population are either dead or have fled the city for the relative safety of the outer provinces. Ragtag bands of rebels still plague the remaining Planetary Defence Force (PDF), but are no longer a real threat to Imperial control of the city. Having caught their breath and had time to take stock of the situation, the Battle-Brothers are at Thorsholt manor in the company of Syndalla, the Temple Assassin, and any of their other allies that remain alive. They will be either formulating a way off-world or waiting for help to arrive. It is at this point that the true Tyranid invasion begins. From the Battle-Brothers’ vantage point, they see the sky begin to darken as a mighty hive ship descends into low orbit disgorging millions of spores. As day turns to red-night and the air becomes thick with raining bio-matter, the PCs receive a garbled vox communication from near orbit and are given reason to hope that this might not be the end after all. Arriving at the eleventh hour, Fleet Captain Cobb, commander of the 112th Calixian Expeditionary Battle Group, and his task force of four Imperial cruisers and a dozen escorts have taken up position on the side of Avalos furthest from the hive fleet. Having received the call for help from the PCs, his group was the nearest that could be dispatched. Unwilling as yet to engage (his force is heavily outnumbered by the Tyranids), the Fleet Captain can, however, aid the PCs by getting the Kill-team off-world and into orbit. With the Tyranids descending on the city in an unstoppable tide of death, the Battle-Brothers must reach the spaceport (the only remaining landing zone) and get off-world. They may also have to escort to safety the surviving Imperial functionaries and other important personages still seeking shelter in the manor. However they plan their escape, it will involve crossing the city, possibly using some of the remaining PDF vehicles, and cutting a path through the Tyranid hordes which pour down old streets and fall from the sky above. Remaining rebels may also prove a problem as they try and find a clear route across a city that has already been fought over once before. Once the PCs reach the spaceport, a new challenge presents itself as they must clear a landing zone for their extraction and then hold out until their rescue arrives by fortifying an area against the Tyranid advance across the city. With luck and a judicious application of firepower, the Kill-team will hopefully make its escape and be lifted by Valkyrie to a waiting shuttle to the south, which will then take the Battle-Brothers into orbit from where the true horror of the invasion can be seen. Hundreds of Tyranid vessels cluster in low orbit, crowded around a massive hive ship as it spills spores and bio-matter into the atmosphere, turning the blue world a dark and sickly red. After passing close to the swarm, the shuttle will fly around to the far side of the planet, where, sheltered from the Tyranids, the Imperial battle group waits. The PCs will then be taken aboard the Emperor’s Wrath and into the presence of Fleet Captain Cobb and his master tactician Hadros to formulate a plan to defeat the invasion.
-
-4
 
 There will be a number of ways in which the Kill-team, in alliance with the Fleet Captain and his vessels, will be able to strike back at the Tyranids, including direct intervention on the planet’s surface or hit and run attacks against the outermost hive fleet vessels. However, to truly destroy the hive fleet and bring an end to the invasion, the PCs will need to take out the hive ship or somehow destroy its ability to control the rest of the swarm. In fact, this is the only instance in which Cobb will commit to a frontal assault on the hive fleet—if he can deploy the Kill-team onto the hive ship and have them sever its hive mind link, he will then order an assault against the remaining Tyranid vessels during the confusion. Boarding and disabling a hive ship (especially one as large as the one assaulting Avalos) is no easy feat, even for the Battle-Brothers. To help them, Cobb will offer them command of a company of Storm Troopers, the best men he has, though to a man they will not be expected to return. Once the Battle-Brothers manage to board the hive ship, they will then have to work their way through one of the most hostile environments imaginable in an almost blind search for the vessel’s central cortex and its hive mind conduit. If they can reach this point alive, and if they manage to succeed in their task, then they will have crippled the hive ship’s ability to command the Tyranid fleet through the hive mind, giving Fleet Captain Cobb and his cruisers a fighting chance against a confused and disorganised foe.
 
@@ -124,8 +118,6 @@ Deathwatch Kill-team, doubtless the Imperium’s most valuable asset in the syst
 Fleet Captain Cobb’s primary advisor is Master Tactician Hadros, an Imperial Navy adept of the Tactica Imperialis. Quiet and softly spoken, Hadros is likely to be present whenever Cobb meets with the Battle-Brothers, offering his counsel and wisdom on plans and matters regarding the hive fleet and its likely actions and reactions. Ironically, Hadros is often the voice of risk and recklessness, urging Cobb to take chances if he deems a high probability of tactical or strategic success, and generally trying to overcome Cobb’s natural cautiousness. In this way the GM can use Hadros as an ally for the PCs, helping them to refine and develop any plans of attack they might have as well as smoothing relations between them and Cobb. The other key purpose of having Hadros on hand is to give the players access to knowledge their character would not have, notably information on the hive fleet, the world of Avalos, and the capabilities of the Imperial battle group. The GM can use Hadros to throw in hints or guide the actions of the Kill-team, or to help them in coming up with effective strategies. The GM should remember that Hadros is not all knowing, and it is worth maintaining a level of mystery around the Tyranids. For example, while Hadros will know that the hive ship directs the hive fleet, he has a limited idea of just what the Battle-Brothers might encounter once they board it.
 
 Hadros provides a great roleplaying opportunity for the Kill-team; his adherence to the Tactica Imperialis may please an Ultramarine, whilst a Space Wolf may grow impatient with that same methodical approach.
-
-5
 
 <!-- page 6 -->
 
@@ -154,8 +146,6 @@ The Storm Troopers are an elite formation of the Imperial Guard, equipped with e
 #### WS BS S T Ag Int Per WP Fel
 
 35 45 35 40 40 30 35 30 30
-
-6
 
 Movement: 4/8/12/24 Magnitude: 15 Skills: Awareness (Per), Dodge (Ag). Traits: Disciplined (Horde). Armour: Storm Trooper carapace (All 6). Weapons: Hellgun (100m; S/3/—; 1d10+5 E; Pen 2; Clip 40; Reload Full).
 
@@ -199,8 +189,6 @@ One of the most common of the Tyranid foot soldiers, the Termagant, like the Hor
 
 Movement: 4/8/12/24 Magnitude: 30 Skills: Awareness (Per) Armour: Chitinous carapace (All 3) Weapons: Fleshborer (20m; S/–/– , 1d10+5 R; Pen 3, Clip na, Reload na; Living Ammunition, Tearing), teeth and claws (1d10+3 R; Pen 3, Primitive) Special Rules Living Ammunition: The ranged weapons of the Tyranids use ammunition that is grown, gestated or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (they are considered to have infinite ammunition), and do not need to be reloaded. Such weapons also never Jam nor do they ever suffer a Misfire.
 
-7
-
 <!-- page 8 -->
 
 #### Gargoyle Horde
@@ -218,8 +206,6 @@ Movement: 4/8/12/24 Magnitude: 30 Skills: Awareness (Per). Traits: Flyer (10). A
 #### Tyranid Profiles
 
 As with the profiles for the Genestealers and the Broodlord from Final Sanction, the profiles for the Tyranids presented here have been simplified for the purposes of the scenario and for reasons of space. However, if the GM has a copy of the Deathwatch Rulebook, he can instead use the full profiles for Tyranid creatures found in Chapter XIII: Adversaries. He should be aware, however, that these expanded profiles make the Tyranid adversaries more powerful and consequently more of a challenge for the players.
-
-8
 
 ## The Long Night Falls
 
@@ -249,15 +235,11 @@ It has been four days since your confrontation with the Broodlord and the final 
 
 The GM should have Fleet Captain Cobb make contact with the players via the manor’s cliff-top vox relay and then outline the situation. The PCs are free to ask the Fleet Captain questions and discuss plans. However, he should make the following clear: •His ‘fleet’ consists of only two cruisers and two light cruisers, and is not strong enough to take on the hive fleet in orbit around Avalos. Currently his ships are sheltering on the far side of the planet from the hive fleet, which has as yet taken no interest in them. •His primary orders are to recover the Kill-team and the Temple Assassin (Syndalla). •From his vantage point, he can see that the hive fleet is launching a massive spore cloud, which will soon touch down in and around the city. •He can send a shuttle to pick up the Kill-team, but it can only land at the spaceport on one of the surviving launch platforms. •More help may be coming, but there is no telling how long it will take or even if it will arrive before Avalos has been reduced to a barren ball of rock. Captain Cobb and his vessels are currently the only hope the Battle-Brothers have of getting off-world alive. The GM should make it clear to the players that if the PCs remain on Avalos, they will in all likelihood die, and their lives are far too important to the Imperium to throw away in a futile stand against the hive fleet. This means that they must either escape the city and the extent of the spore cloud or (more likely) try to make it to the shuttle and spaceport.
 
-9
-
 <!-- page 10 -->
 
 #### Cross-Town Carnage
 
 Getting out of Lordsholm or crossing the city to the spaceport is, of course, easier said than done. It involves leaving the protective walls of the manor and finding a path across the ruins of at least the Magistria, Calistria, and Portica districts. The city is still plagued by rebels. Worse, the vanguard of the Tyranid landing is pushing in from the west, devouring whole city blocks in a tide of alien horrors. The GM should allow the PCs to come up with a plan, perhaps using their knowledge of the city from their time spent here so far to plot their route. Some of things they will be aware of are listed below: • The token force of PDF remaining will be of little help against the Tyranid swarm. However, depending on their actions in the first adventure (i.e., their successful rescue of PDF units), the GM may allow the Kill-team to have access to the semblance of a fighting force. • Getting to the spaceport on foot will take hours at least, and it is doubtful that the PCs will be able to stay ahead of the swarm. Fortunately there are three functioning Chimera transports (belonging to the PDF) that they could use. • The Governor (if he is still alive) and the nobles will expect to be rescued as well, and the Kill-team may have to decide who stays and who comes (if they want to try to save any of them at all).
-
-10
 
 However the Kill-team choose to reach the spaceport, be it in a convoy of Chimeras, a stealthy dash through the sewers or even lowering a boat (such as the Lord-Governor’s luxurious yacht) down the cliffs to sail across the bay, the GM should not make it easy for the PCs. In addition to obvious combat encounters against hordes of Hormagaunts, Termagants, Gargoyles, Tyranid Warriors, Genestealers or even rebel mobs, the Battle-Brothers may also have to overcome natural obstacles such as broken bridges and barricades. They might also have to make moral choices. For example, they might run into survivors pleading for rescue, or, if they are escorting the Governor and his nobles, someone might get left behind forcing the PCs to decide whether or not to go back to rescue them. Whatever happens, the GM should remember that this is a desperate escape, the city is about to be overrun with Tyranids, the sky is darkening, and Avalos is in its final hours of existence. If the PCs fail to reach the shuttle, then they and whoever is travelling with them will probably not live to see the sunset. Below are presented six possible encounters for the players to overcome before they reach the spaceport. The GM can use any or all of these encounters, depending on the Kill-team’s escape plan.
 
@@ -295,8 +277,6 @@ If the Battle-Brothers are using vehicles, the GM can have one of them break dow
 
 As the players make their way down a battered street, pocked with craters and rubble, an entire section of the roadway suddenly collapses into the sewers below. Characters on foot must make a Challenging (+0) Agility Test to avoid falling, while those
 
-11
-
 <!-- page 12 -->
 
 driving vehicles must make this Test at –10 to avoid ditching their vehicle into the hole. Complicating matters, six Genestealers are lurking in the hole (having slipped in from the sewer) and will attack as the players try and climb out or free their vehicles. If none of the Battle-Brothers fall into the sinkhole, the GM can have some of the NPCs (such as the Governor or some nobles) fall in. As they scream for help from the rubble or from within their overturned vehicles, the Genestealers move in for the kill and the PCs must decide whether or not to go to their rescue.
@@ -304,8 +284,6 @@ driving vehicles must make this Test at –10 to avoid ditching their vehicle in
 ## Last Stand in Lordsholm
 
 Once the PCs reach the spaceport, they must face one final ordeal before they can bid the city goodbye. As they are closing in on the remaining landing platforms, they receive a vox message from Captain Grayson, commander of the Storm Trooper Company accompanying Captain Cobb’s fleet. The extent of the Tyranid spore cloud means that the shuttle can no longer land in the city and has put down about 100 kilometres to the south in the Valshari Mountains. Grayson and a platoon of his best men are en route in Valkyrie troop transports and should be there in about 20-30 minutes. Unfortunately for the Kill-team, the swarm will arrive at the spaceport in less than half that time. Grayson advises them to hold the landing platform and tells them he will be there as quickly as he can. The Kill-team now has the option of staying put and holding out or making a break for it. If they choose the latter, then they will almost certainly have to abandon any NPCs they have as the only two ways out are either across the water or through the swarm and back across the ruined city. Using NPCs like Syndalla, Grayson, and Governor Thorsholt, the GM should encourage the PCs to hold their ground (it should also be apparent that after the dash through the city neither the NPCs nor the transports are in any condition to go any further). If the PCs instead choose to cut and run, it should be brutal and the GM shouldn’t hold back in unleashing the full fury of the swarm on the Kill-team. If the PCs are to break through the Tyranid swarm and escape the city on foot then this should be a momentous achievement (even if it is a very unlikely one). If the PCs choose to hold their ground until Grayson and his men arrive to pick them up, they will have to secure the landing platform against assault. They have about 10 minutes narrative time to set up their defences and prepare for the first wave of attackers (though of course the GM should give the players more real time if they need it to formulate their battle plan). The landing zone is about 80 metres across with the platform rising above it in the centre, 20 metres high. Between the platform and the edge of the area the ground is littered with debris, shattered transport containers, and burnt-out vehicles. Surrounding the landing zone is a maze of shattered and burnt-out buildings and warehouses stretching off into the rest of the district. There are four main ways into the landing zone: a mag-railhead at the north end of the platform next to a loading ramp, a broad roadway leading out of the spaceport, a smaller western roadway, and an eastern roadway connecting the platform with other (now wrecked) platforms.
-
-12
 
 #### Tyranid Attack Waves
 
@@ -321,8 +299,6 @@ additional Hordes depending on how the battle is going— after all, the goal is
 
 The battle in the spaceport should be a desperate frantic affair as the Kill-team try to hold on in the face of overwhelming odds and in the hope that their transports arrive in time to extract them. To this end, the GM can maintain the flow of the battle by focusing mostly on the actions of the players themselves and should run the rest of the battle in a more narrative style. Remember that the Magnitude of a Horde is not an exact representation of its numbers and it can be as large or as small as the GM wants. Equally, when a battle brother reduces the Magnitude of a Horde it could mean cutting down dozens of foes with bolter fire. The GM should try and play up the overwhelming nature of the swarm in this way to impress upon the players the endless tide of Tyranid creatures their characters are facing. Equally while the GM need not make any rolls for the PDF or Tarantulas, he can describe their situation when they are destroyed countering a Horde—dozens of men disappear under a tide of bio-horrors, or gun turrets overheat or run out of ammo before being swamped by attackers. Finally, it is recommended that the GM plays out the whole encounter fast and loose, allowing players to move about without worrying excessively about move rates or keeping too close a count on ammo (unless the GM wants to work this into the tension). Instead, the main focus of this fight is that the swarm will inevitably force the Kill-team back metre by metre, and the PCs must try and slow its advance as much as possible, even though there is no hope of stopping it. Here are a few ways to spice up the Last Stand encounter: •The Space Marines may either destroy the magrailhead (either with a powerfist or krak grenades) to cut off one of the avenues of approach, or they may instead weaken it, intending to take down a large section of the mag-rail when the Tyranid hordes are half-way across. This is a clever way to eliminate a horde or two, and particularly savvy Space Marines may attempt to summon the magrail car from the far end to add to the destruction. •An abandoned promethium fuelling truck, its systems too damaged to be used as it was intended, may be pushed into place by the Space Marines to serve as an improvised explosive trap. The explosion will serve nicely as both a signal (for other Space Marine planned actions to occur) and a method to destroy a horde or two. •The Imperial Governor may attempt to leave early, commandeering one of the Chimeras and forcing its driver to try and drive away at some critical point in the battle. The Space Marines should intervene if they do not wish to lose two potentially valuable resources: the Governor and the Chimera itself !
 
-13
-
 <!-- page 14 -->
 
 Note: If the Kill-team has taken up a position on the landing pad (either to gain height or for some other reason), the Kill-team will not be “pushed back,” and the Valkyries can arrive when (or if ) the Tyranids reach the landing pad.
@@ -334,8 +310,6 @@ After 11-15 Rounds of combat, or when the Battle-Brothers have been pushed back 
 Over the din of battle and the hiss of the swarm as it presses in from all sides, you hear the first faint whine of engines. Suddenly out of the darkening sky, two Vulture Gunships scream overhead and unleashes a torrent of missiles into the Tyranids, lighting up the edge of the landing zone in a curtain of flame. A moment later, three Valkyries appear out of the gloom, their gunners hammering the swarm with heavy bolter fire. As the first one lands on the platform, a man dressed in Storm Trooper carapace leaps down from it and salutes. “Captain Grayson reporting sir! You ordered a ride?”
 
 The PCs can then hastily board the Valkyries and be carried to safety, leaving the swarm, the corpses of countless PDF troopers, and the flaming city in their wake. After the PCs are picked up, they will be flown south out of the city and to the Valshari Mountains, where a shuttle waits to take
-
-14
 
 #### Running the Last Stand on Avalos: Alternate Method
 
@@ -375,8 +349,6 @@ Gather intelligence on the hive fleet During the course of some of the Imperial 
 
 The following is a list of five possible Imperial operations which give examples of how the hive fleet may be weakened and dispersed. The GM can use any or all of these, add his own or adapt them to suit his own game. The purpose of this section is to give the Battle-Brothers a chance to strike back at the Tyranids on their own terms, rather than reacting and falling back, which is what they have been doing so far. Another purpose is to build up to the final assault on the hive fleet and the destruction of the hive ship. Note: If the GM wishes, one or more of these operations may be combined into one. For example, the operations Firebreak and Evacuation can easily be combined; the Valshari Dam overlooks a small farming community. The Space Marines must then deal with the dam, the Tyranids, and the refugees all at the same time!
 
-15
-
 <!-- page 16 -->
 
 #### Strike the Vanguard
@@ -386,8 +358,6 @@ The swarm covers a vast area of space around Avalos, and its scores of vessels a
 #### Firebreak
 
 The swarm is moving across Avalos at an alarming rate, and there is little that the Imperial forces can do to stop it. They can, however, try and slow it down by destroying the great Valshari Dam above the flood plains south of Lordsholm and drowning the coastal towns. This will require the PCs to be inserted by Valkyrie into the mountains, possibly landing on the towering dam structure itself and working their way down into the pumping stations to plant charges. While the main swarm has not yet arrived, the vanguard is sure to be nearby and Genestealers no doubt prowl the darkened tunnels.
-
-16
 
 #### Kill the Big Ones
 
@@ -433,8 +403,6 @@ Rescue Survivors It is always possible that the hive ship holds survivors of dev
 
 Defeat the Tyranid Prime Deep within the hive ship are some truly horrific Tyranid creatures, waiting to be deployed onto the surface of Avalos. One such creature is the Tyranid Prime, a towering nightmare of chitin, fangs, and claws. To complete their mission, the PCs can easily avoid the creature. However, should they manage to destroy it then they will have accomplished a deed worthy of song!
 
-17
-
 <!-- page 18 -->
 
 ## Heart of the Swarm
@@ -446,8 +414,6 @@ With the force of an Ogryn pressing down on your chest, the boarding torpedo scr
 #### Breaching the Inner Skin
 
 The Kill-team’s boarding torpedo lands within the outer skin of the hive ship, a protective shell several metres thick between its vulnerable innards and the void. To get into the vessel itself, however, the PCs need to push their way through this fleshy barrier and pierce the inner skin. When they disembark from the boarding torpedo they find themselves in a stringy, bloody series of tunnels (a bit like being inside a muscle). Alarmingly the tunnels contract and expand at random intervals, long cords of sinew snapping tight to the walls and ceiling. Crossing these tunnels is hazardous, as getting caught by a line of sinew as it contracts can tear off a limb (in fact, if the PCs have brought along the Storm Troopers, this is a good place to have a few of them dismembered and strangled by the sinew). Getting through the tunnels requires a Challenging (+0) Agility Test from each battle brother. Any PC who fails this test suffers 1d10 I Damage (not reduced by armour or
-
-18
 
 #### Alien Intelligence
 
@@ -475,8 +441,6 @@ The GM should make sure that the PCs are aware of just how alien their surroundi
 
 The Kill-team can discern the purpose of the flumes either with a Challenging (+0) Medicae Test (such as from the Apothecary) or, if they make some close guesses, the GM could confirm it with Hadros’s intel. Whether or not they choose to try and take out the flumes, crossing the chamber is going to be dangerous. Firstly the bile is at least waist deep (slowing all movement by half and imposing a –10 on Agility Tests, such as Dodge Tests) and in some places gets much deeper, forcing the Battle-Brothers to skirt around or swim. Secondly there are numerous Genestealers swimming undetected under the bile. These will appear in swarms of 2-3 and attack for a Round or two before retreating under the bile, trying to wear the Kill-team down or pick off isolated members. Destroying the flumes is not hard, even a stray bolt round might do it. However, when a flume explodes, it will throw everyone within 30 metres of it to the ground (or into the bile) and create a cloud of equal size that drops visibility to about a metre. As soon as a flume is destroyed, it will also create a response from the hive ship and within 3 Rounds three Hormagaunt Hordes appear, followed 3 Rounds later by three more, and so on, making retreating from the chamber a wise idea (these numbers do not increase if further flumes are destroyed). Successfully destroying three flumes is enough to make a difference, and counts as completing half of the Secondary Objective to destroy vital systems.
 
-19
-
 <!-- page 20 -->
 
 #### Explosives
@@ -501,8 +465,6 @@ Hive ships are living bio-factories churning out millions upon millions of Tyran
 
 If the GM wishes, the Kill-team may have taken a locator beacon with them on their mission inside the Hive Ship, allowing for the Emperor’s Wrath to teleport them out. At a suitably dramatic moment, the Kill-team may activate the locator beacon and will be whisked away to the teleportarium aboard the Mars Class Battlecruiser.
 
-20
-
 <!-- page 21 -->
 
 In addition to the Hordes, the chamber also contains a massive Tyranid Prime (count this as a Tyranid Warrior with Unnatural Strength x3 and 100 Wounds). If the PCs awaken the chamber, the Tyranid Prime attacks with the rest of the creatures after 2 Rounds. If they don’t awaken the chamber, they see its vast slumbering form as they are leaving and may or may not choose to attack it. Needless to say, shooting the pods, setting off explosives or hacking into the sleeping creatures also awaken the chamber. There is also an opportunity here to gather a pure sample of the Hive Fleet Dagon Genus (if there is an Apothecary in the Killteam he will immediately realise the potential), and with a few minutes and a bit of care, the PCs can extract a sample from the gestating creatures.
@@ -515,8 +477,6 @@ You seem to have entered some kind of gargantuan stomach or digestive tract. The
 
 The only way across is to climb up the outside of the escort and pass though it (the bile lake into which the vessel is sinking is highly acidic and will melt even power armour in a matter of minutes). While the organisms devouring the vessel will not disturb the Kill-team unless they are themselves disturbed— prompting the arrival of hordes of Gaunts— there is, however, a battle still raging on the ship. As the PCs enter the vessel’s slanting corridors, they pick up short-range vox from a group of Imperial officers holding out in the state rooms against a dozen or so Genestealers which are trying to get in. One of these survivors is a high-ranking officer from the Saint of Scintilla, and saving him counts as a Target of Opportunity. The PCs can try to save the survivors, fighting their way through the Genestealers and blasting open the doors to the state rooms. Once they do so, however, the pressure within the vessel will shift, and the digestive tract releases a torrent of bile from below decks. The vessel begins to sink even faster, forcing the PCs to make a hasty retreat, fending of Genestealers as the corridors fill with fluid. Once the PCs escape, they will have to decide what to do with the survivors (possibly passing them into the care of the surviving Storm Troopers).
 
-21
-
 <!-- page 22 -->
 
 ## Vital Organs
@@ -526,8 +486,6 @@ Following the inner arteries will finally lead the Kill-team to its goal in the 
 #### Nerve Tunnels
 
 Having reached the vital organs, the Kill-team is close to its goal. However, to reach the synapse chamber the PCs must travel up the nerve tunnels, towering chimneys of light and electrical impulses leading into the vessel’s central cortex. Entering the base of one of these towering tunnels, they see it vanishing into a blue haze high above them, lit occasionally by flashes or green and purple. Traversing the tunnels poses two problems. The first is that there is only micro-gravity here, meaning that the PCs must leap from ledge to ledge in great arcs where a misstep can mean spinning out of control, while the second is the huge electrical energy coursing up and down the shaft. To overcome the first issue is just a matter of time and careful aim when jumping. In combat, however, when time is short, the GM can have the Battle-Brothers make Easy (+20) Agility Tests to move. A PC who fails this test is sent spinning up or down the shaft, costing him at least a round
-
-22
 
 as he steadies himself. The second problem is harder to avoid, and each Round the GM should roll 1d10, as should each player. Any player that rolls the same number as the GM may have their character struck by an electrical charge (for 3d10 E Damage) unless they pass a Challenging (+0) Perception Test to spot the danger. The PCs are not alone, and Hordes of specially grown Gargoyles fly up and down the shafts clearing away debris (in this case the Kill-team). During the ascent, the GM can have one or more Hordes assault the PCs, making for a daring fight as they leap from ledges and avoid bolts of energy. If the GM wants to make things harder for the PCs, he may take into account the fact that the recoil of their weapons in such a low gravity might throw them off ledges or into walls if they are not properly braced.
 
@@ -560,5 +518,3 @@ All Primary Objective Complete: 1 point All Secondary Objective Complete: 1 poin
 #### Additional Renown
 
 Killed the Tyranid Prime: 3 points
-
-23

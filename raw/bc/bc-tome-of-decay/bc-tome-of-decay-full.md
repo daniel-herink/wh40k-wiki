@@ -131,8 +131,6 @@ of Fantasy Flight Publishing, Inc. All rights reserved to their respective owner
 
 system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without prior permission.
 
-2
-
 ISBN: 978-1-61661-915-2 Product Code: BC07
 
 Printed in China For more information about the Black Crusade line, free downloads,
@@ -148,8 +146,6 @@ answers to rule queries, or just to pass on greetings, visit us online at
 Introduction
 
 #### Chapter III: Lords of Entropy
-
-3
 
 <!-- page 5 -->
 
@@ -170,8 +166,6 @@ The Tome of Decay is the fourth and last book examining the dark secrets and fou
 ## CHAPTER I: NURGLE
 
 This chapter covers the Grandfather of Decay, the Master of Plagues. From his pestilent garden within the Warp, where carrion-flowers sway in the polluted breezes and horrid fungi sprout from rotting corpses, he lovingly concocts new afflictions. His Daemons emerge forth to bring his gifts to mortals across the galaxy, for Nurgle is a generous god who rejoices with each successful plague. Billions fall to his carefully-wrought endeavours, even as the truly appreciative turn to him seeking power through his gifts. His apostles are often shambles of
-
-4
 
 putrefying flesh and dripping sores, but with unnaturally resilient bodies that vigorously resists final death even as they bring it to those who reject Nurgle’s offerings. Just as all life falls to decay, so do those who oppose the Lord of Flies fall to his children.
 
@@ -215,8 +209,6 @@ n every corner of a cold and uncaring galaxy, billions die each day. Wars consum
 
 Of all the malign influences foisted upon the mortal realm, only one can be said to genuinely carry with it that singular commodity unlike any other in a bleak and forlorn existence—hope. Only the gifts of Nurgle, the Plaguefather, offer their recipients the chance to become greater in the face of unavoidable diminishment. Through Nurgle and his rancid visitations, a soul can find renewed purpose and the will to raise its face to the heavens, stare back into the void of dissolution and reclaim a life worth living. Endings are new beginnings, and Nurgle offers both in abundance.
 
-6
-
 ## Inevitable
 
 ## Decay
@@ -251,8 +243,6 @@ In the market squares of backward planets and in the dronefilled cathedrals of t
 
 All Chaos Gods have a dual nature, but Nurgle, more so than any of the other Ruinous Powers, understands that the supposedly separate elements of his essence actually work together in a self-sustaining cycle rather than standing apart from one another as different explanations of the same thing. Khorne, for instance, is a god of bloodshed and killing—of utter carnage—and also one of martial pride and a sense of accomplishment or betterment. These two halves can be seen as two sides of the same coin, but the coin must be flipped to view and appreciate its obverse. But this coin is illusory; there is no divide between its two faces, no beginning and no end. The coin is nought but a feeble mortal metaphor for the truth of Nurgle’s influence. On one “side” there is decay, death, and
 
-7
-
 <!-- page 9 -->
 
 disease. What would be on the other side of this coin is in fact part and parcel of the first side. Hope, rebirth, resistance, and growth all arise directly from facing death and decay. The Seers of the Eldar Craftworlds and the Inquisitors of the Imperium will never share this truth with the weak-minded fools who drink in their lies like mother’s milk.
@@ -264,8 +254,6 @@ While an invitation to stroll down Nurgle’s pox-strewn path should be welcomed
 blacken and ooze blood-tinged pus, the stench of
 
 its rot choking the air of a barracks, is a reminder of the frailty of all mortals.
-
-8
 
 If this decay comes at the hands of Nurgle, via the thrust of a rusted blade or the unleashing of a plague, many will curse his name. For those who are unable to see that this pain and suffering lifts the veil that hides the truth of life and death from them, such moments and visions are terrifying. Some blessed mortals, however, are able to look beyond the putrescence and see the decay for what it is—a gift from the Lord of All.
 
@@ -297,8 +285,6 @@ to prepare the slowly eroding realm they call reality for
 
 its grotesque apotheosis.
 
-9
-
 <!-- page 11 -->
 
 ## The Garden
@@ -316,8 +302,6 @@ Khorne, Slaanesh, Tzeentch, and Nurgle each exert their particular influence ove
 It is no ordinary garden. Perhaps it is not a garden at all, but the mortal minds that contemplate the manifested will of the Lord of Decay must attempt to make some sort of sense out of what they have seen or heard about in whispered tales. They must place it in some sort of relatable context that they can consider without going insane. The same tomes and other forbidden texts that have attempted to describe the lord of the land himself have, for the most part, agreed that the idea of Nurgle’s realm being a perverse, deadly, and yet strangely beautiful garden best puts Chaos into terms they can fathom.
 
 Like a normal garden, the domain of Nurgle is home to a bewildering array of flora and fauna, all interconnected and supporting the whole. Beds of bright blue Shovelpetal plants dig themselves up and leave the dirt in which they grew so that Plaguebearers can plant new Skullseeds in the rich loam. As the Skullseeds grow and blossom, they attract bounding, stomping, over-exuberant Beasts that mistake their fruits
-
-10
 
 for the heads of new playthings. This scatters their matter violently into the air where it comes to rest on the wings of the ubiquitous flies. Slowed by the sticky pulp of the splattered plants, these insects become easy prey for other flying creatures that ingest them as they soar through the rot-choked air. Unbeknownst to the predators, bloatflies are carriers of many of Nurgle’s experimental diseases and other creations. With their innards thus infected, these predators sicken, vomiting the contents of their guts all across the garden as they fly about and eventually exploding in showers of life-giving flesh and blood. This bounty of mutated and mutilated tissue falls into new areas of the Garden beneath, decaying into compost and starting the cycle of life and death anew.
 
@@ -369,8 +353,6 @@ is to become flavouring for the noxious stew, for this cauldron is among Nurgle�
 
 Nurgle is unlike the other Ruinous Powers is many ways, including how he views his domain within the Realm of Chaos. Khorne, for instance, rarely leaves his throne, barking orders to his generals from atop a mound of skulls. Slaanesh watches the
 
-11
-
 <!-- page 13 -->
 
 happenings of his kingdom from within his palace or wanders the universe seeking to tempt mortals into giving up their souls to satisfy his hunger. Tzeentch seems to not care much at all for the state of his warped and fractured lands, spending his time plotting and interfering with affairs in realms beyond his own. Nurgle, on the other hand, cherishes the beauty and surprises of his Garden. He routinely takes strolls down its twisted paths, cavorting with his Daemons and stopping to observe as one of his diseases takes its toll on a wounded captive. Nurgle is in touch with his land and its many regions.
@@ -378,8 +360,6 @@ happenings of his kingdom from within his palace or wanders the universe seeking
 In his wanderings outside of the Mansion, he passes by some of his favourite places, many of which have existed since Nurgle first thought of them and are likely to be the models for the reborn universe that is to come. A moment’s journey from the Mansion are the Death Beds, a place he visits more often than perhaps any other. It is a place that serves two purposes. Not only are wayward travellers and defeated invaders trapped here, stored in the deep pits and sucking muck of this place awaiting some future foul use, or their eventual demise, but it is here that Nurgle can indulge in one of his greatest forms of entertainment. The Plaguefather loves to hear stories of the realms beyond his own. They inspire him to create new pestilences that are well suited to other lands, and in the Death Beds he has countless potential storytellers. Sometimes he offers these unfortunates the chance to improve their position by spitting the worms from their mouths and sharing tales of their worlds with him. Those who amuse him sufficiently are plucked from the muck and removed to the Mansion. There they have the great honour of becoming vessels for Nurgle’s newest plagues. Once they are properly infected, Grandfather Nurgle smiles, gives them one last tender, gut-churning embrace, and sends them back into the lands their stories described.
 
 After visiting the Death Beds, Nurgle often makes the Poxyards the next stop on his stroll. It is here that he tests the efficacy of his contagions of the flesh and spirit. Each malady requires a different set of trials to gauge its ability to achieve the Plaguefather’s desires. This means that the physical form of the Poxyards changes to suit the task. For a test of the spirit, this region of the Garden may be filled with crystal clear lakes. A dehydrated test subject may see these lakes and, believing salvation is at hand, drink deeply of the cool waters. Suddenly the water will turn to pus, tormenting the sick and weakened soul. For a test of a skin-eating disease, the Poxyards may be filled with Clawthrust Brambles. Infected captives can be sent running into the daemon-plants, chased by Beasts. If the captives scream as they pass through the razor-edged branches of the plants, then Nurgle knows that the poor wretches can still feel pain and his affliction needs refinement. No matter the incarnation of the Poxyards, this
-
-12
 
 corner of the Garden always gives Nurgle new insights, and therefore he spends a great deal of time there.
 
@@ -451,8 +431,6 @@ Purveyors of Poxes, Filthlords, Harbingers of Rebirth Many mortal followers of t
 
 Few who strive for this prize actually claim it. Failure ends in a wretched death, or worse, the curse of Spawndom, eternal life as a mindless, writhing monstrosity. Still, those who worm their way into Nurgle’s foul heart receive his darkest blessing: Apotheosis.
 
-13
-
 <!-- page 15 -->
 
 #### Plaguebearers
@@ -466,8 +444,6 @@ Though they have left their mortal selves behind, perhaps a piece of their forme
 #### Heralds
 
 Prime Corruptors, The Plagueridden, The Resolute Those who receive the blessing of Nurgle’s Rot endure some of the most twisted and foul bodily depredation imaginable. Sores swell, pulse, and split open, spraying pus and maggots. Bruises appear in an instant from even the slightest contact, often times with no contact at all, turning the flesh purple, yellow, and black. Fingers, toes, ears, and lips rot away and fall off. Hip bones soften and break, forcing leg bones through rancid flesh. In particularly vicious cases, the eyes and tongue become fertile breeding grounds of flies or even an especially mischievous Nurgling or two. It is a misery to which no amount of description can ever possibly do justice.
-
-14
 
 The toll it takes reaches beyond the physical form and into the minds and souls of the mortals who contract it. Still, dedicated followers of Nurgle understand that even this suffering is a gift from their master. Most bear the decay for as long as they can, cherishing each day of life and appreciating their place in the great cycle. There are those, however, who abandon all that Grandfather Nurgle has given them. They opt for a self-inflicted and untimely death rather than suffer with their malady as they promised they would. These wretches are forgotten. Cast aside by a disappointed lord, they dissolve into nothing, their flesh and souls utterly consumed.
 
@@ -493,8 +469,6 @@ Gleeful Castoffs, Pus Spores, Mites of Nurgle, Tiny Plagues Though they are some
 
 Daemons of Nurgle emulate the Lord of Decay and follow his path in many different ways. When they are not vying for the attention of their parent-Daemon, Nurglings most often try to do things that reflect the mirthful nature of Nurgle himself. This frequently leads to them interfering with the work of the Plaguebearers, who find Nurglings to be something of a nuisance—though they don’t normally give voice to their irritation, at least not when a Great Unclean One is within earshot. Just when a Plaguebearer is nearly finished counting the number of drips of pus required to fill a particular pool, for example, a swarm of Nurglings may come running through it, playfully splashing in the rancid goo and scattering it all around. It is their nature to cause mischief, just as it is the Plaguebearer’s nature to keep tallies. In the Realm of Chaos, even in the relatively ordered domain of Nurgle, it is no surprise that harmony eludes the grasp of most Daemons.
 
-15
-
 <!-- page 17 -->
 
 ## MORTAL FOLLOWERS OF NURGLE
@@ -510,8 +484,6 @@ Corruption. It is a word that lies at the heart of the most divisive, destructiv
 Among the first to abandon the Emperor and embrace the Lord of Decay were Mortarion and his Death Guard. Abandoned by the Corpse God of Man and left to a fate of starvation and disease, they struck a bargain with their new corpulent master, Nurgle, and were saved. The pain of their affliction was numbed. Their bodies became hosts to maggots, flies, and a host of contagions. They were given renewed strength and a purpose they had never considered before. As Plague Marines, they embraced corruption in all its forms as a natural and inescapable part of life. Thus empowered and enlightened, they set about the task of taking the blessings and revelations of Nurgle to the masses. They became Nurgle’s rotted fist, spreading his infectious message of hope and perseverance to the battlefields of the galaxy. But they would not be his only power armoured servants.
 
 War zones are breeding grounds for all manner of corruption. They present ample opportunity for Nurgle’s truths to manifest and present themselves to those who have open eyes with which to see them and the cunning to make use of them. Plague Marines such as the Death Guard and others spread disease with each toss of a blight grenade or thrust of a plague knife, but other forms of decay shape events as well. Fragmentary warbands from many of the Traitor Legions and renegade Space Marine Chapters, though not particularly given to devout worship of Nurgle, know
-
-16
 
 in their twisted hearts that the Pox Lord is correct in that collapse is inevitable. The Lord of Decay teaches that nothing is permanent, and it is a lesson these Chaos Space Marines have learned well.
 
@@ -541,8 +513,6 @@ It is not hard to imagine why a Chaos Space Marine might leave his brothers behi
 
 These warbands can accomplish much that a plague cult or Legion of Chaos Space Marines cannot. Examples of the fruits of such ambitions abound. The great rivers of pus that flowed from the volcano on Grenetus Major were the doing of Yorgol’s Vomitmaws when the small warband passed the planet’s defences undetected and delivered a pox-blessing from Nurgle’s own cauldrons into the erupting mountain. Because they were free to act according to their own plans, the members of the Brotherhood of Unclean Mercy were able to seize upon an opportunity of random chance and infect the entire store of supplies in a passing merchant fleet. Thus enhanced, the cargo spread the Stenchgut Plague to an entire continent on Xurunt. These are but a few of the many deeds warbands of Nurgle have carried out in his name. Positioned perfectly between the nuisance activities of localized plague cults and the massive galaxy-spanning campaigns of corruption of the Death Guard, the actions of a warband of Nurgle serve the ends of the Lord of Decay perfectly—a fact in which their members take great solace and joy.
 
-17
-
 <!-- page 19 -->
 
 ## The Countless Ills
@@ -558,8 +528,6 @@ hough they strive to embrace each day of life left to them, to forestall the ine
 Few who pledge themselves to Nurgle do so in the belief that he offers an easy path to power and glory. He does not promise increased influence, brutal strength, or hedonistic excess. Those who turn to him for aid are not seeking to make their dreams become reality, to strike down those who stand in opposition, or to be adored by all who know them. No, most mortals who find their way into Nurgle’s foetid embrace wish only for an end to some sort of suffering. They call to him to protect them from the ravages of disease, to save them from the slow, painful death of unchecked infection, or to otherwise spare them from whatever may ail them. There are even some who do not seek him out but are instead visited by one of his messengers and offered a bargain.
 
 No matter if they sought his gifts or if they themselves were found, the exchange is never quite what was expected. These mortals have their doubts and fears cast aside. They find that they are no longer caught in the paralysing grip of despair and misery. Their afflictions, however, linger, and are usually joined by other blights. New sores and pustules appear, the foul liquids they contain becoming home to small worms and maggots. Bellies swell and distend, the flesh straining to contain bleeding entrails that push the abdomen outward. Old wounds rip open again spontaneously and invite
-
-18
 
 fresh infections. Whatever diseases or weakness these mortals once sought to leave behind take up permanent residence within their bodies and minds. All this must be accepted as the first lesson Nurgle teaches—decay is inescapable, but also glorious. This knowledge is illuminating for those who follow Nurgle. If all things decay, each moment is a gift. Why not use these moments to shape what is to come and secure a place in it? Why sit idly by wallowing in pain and sorrow when there is so much to do and so little time in which to do it? As these thoughts race through the minds of the newly converted, it dawns on them—their pain is deadened. Even with so many new afflictions, so much rancid corruption of the flesh, the suffering has abated. Hope arrives.
 
@@ -585,15 +553,11 @@ lies and promises they know they will almost certainly never need to keep. They 
 
 The Gods of Chaos are all ultimately after the same thing. Each wishes to overthrow the existing order and claim dominion over both the Realm of Chaos and the mortal world. The questions of how this is to be achieved and which lord the universe will call master are answered very differently by each of the Dark Gods. Slaanesh would see all of existence turned into a playground in which he and his minions could eternally explore new delights. Khorne desires
 
-19
-
 <!-- page 21 -->
 
 nothing more than to claim every skull and drop of blood to use as the mortar with which to build the foundations of his new kingdom. Tzeentch surely has his own plans for what a twisted reality reshaped in his image would look like, but he has not shared what that might be. Perhaps he does not even know himself. To Nurgle, these alternatives are indistinguishable—self-indulgent fantasies with no sense of greater purpose or understanding of the nature of things. To him, the ambitions of the others seem small.
 
 Reality will be remade. Both the mortal plane and the Realm of Chaos have ever been on a path of decay, and from decay come death and endings. Endings, but not finality. It seems that Nurgle alone comprehends the meaning of this, the distinction. Where his brother gods each envision a destination at the end of the path, Nurgle knows that the journey turns ever back upon itself in a loop, leading to rebirth, revitalisation, and new beginnings. It is this fundamental divergence of views that sets Nurgle at odds with the other Powers, for it means that they are not actually working toward the same thing that he is. On the surface, it appears to the others that while the methods each employs may be different, the end result is much the same—the destruction of the Imperium, the enslavement or destruction of all mortals, and final dominion over all. This is, though, a superficial understanding. Differences come to light in many ways. Slaanesh is content to allow Plague Marines to inflict grievous damage on an army through blight and disease, but is then perplexed when Nurgle’s servants do not allow the
-
-20
 
 minions of the Prince of Pleasure to play with the wounded, absconding with their shattered forms before delights can be explored. To Khorne it is all well and good to work with his brother Nurgle in an effort to blast a Kroot colony into oblivion, but he cannot fathom why the Plaguelord insists on leaving their former homeland untouched rather than raze it to a charred, lifeless stone. Still, these incidents pass, written off as the eccentricities of their jolly brother.
 
@@ -615,11 +579,9 @@ The betrayals committed against the Legions in the days of Horus’ war against 
 
 place. If the appetites of Slaanesh’s brain-addled devotees get lost in the pleasures of the kill, so be it. Even the erratic, misguided actions of Tzeentch’s minions can, at times, create diversions that force the enemies of the Ruinous Powers to weaken. None of this can compare to the all-encompassing totality of the Plaguelord’s grand design. As empires crumble, stars collapse upon themselves and each and every pathetic Space Marine chapter fades from memory, Grandfather Nurgle and his chosen servants will have the last laugh. The galaxy will die, and from its death throes a new existence shall come into being, with Nurgle ruling as lord over it all. Not a single one of the Emperor’s loyal, wretched offspring shall persist to sully it.
 
-21
-
 <!-- page 23 -->
 
-22
+
 
 <!-- page 24 -->
 
@@ -644,8 +606,6 @@ fall the Chaos Gods, Nurgle is most involved with the plights of the mortal real
 This Chapter of The Tome of Decay introduces new Traitor Legions to the abhorrent hordes that dwell within the Screaming Vortex as well as vile new human and Chaos Space Marine Archetypes. • Plague Marine: A warrior of Chaos whose foul afflictions aid him in spreading Nurgle’s blights. • Veteran of the Long War: A Chaos Space Marine that seeks only to destroy the hated Imperium. • Warpsmith: A profane Techmarine whose mechanoid mastery is put to devastating use on the battlefield. • Writhing World Sorcerer-King: A revolting sorcerer whose body is riddled with the same loathsome worms that infest his disturbing home world. • Death Priest of Mire: A ferocious warrior dedicated to propagating his profane beliefs of corruption and death. • Plaguemeister: A twisted apothecary whose unnatural obsession with disease makes him a deadly adversary.
 
 Also included is an expanded armoury, rules for harbouring malevolent Warp entities as a Possessed, and profane new rites and rituals for crafting diabolical Daemon Engines.
-
-24
 
 #### A Note to Game Masters
 
@@ -679,8 +639,6 @@ Yet none are believed to have suffered as greatly as Mortarion, who was forced t
 
 What eventually emerged from the Warp within their filthcovered plague ships were not the stoic and austere Death Guard of old, but the first and most deadly of the Plague Marines. Led by their Primarch, the transformed Legion burst forth upon the Emperor’s Palace of Terra like a tide of putrid corruption, their disease-encrusted bulks and rust-covered weapons wreaking a devastating toll upon the Imperial defenders.
 
-25
-
 <!-- page 27 -->
 
 #### The Heralds of Decay
@@ -694,8 +652,6 @@ Throughout their centuries of raiding, the Legion has gradually split into small
 Scattered warbands of Death Guard frequently operate within and around the Screaming Vortex, ever eager to reduce the many worlds surrounding those unnatural currents to stinking morasses of putrefaction. Though few in number, they frequently swell their ranks with denizens of the Vortex who wish to spread Grandfather Nurgle’s bounty as well as the numerous Traitor Space Marines who have embraced the path of decay. Yet there is a change coming within the Vortex, with many isolated warbands uniting beneath the pestilent banner of a malevolent new champion who has emerged from the eternal warzones that surround the Calixis Sector.
 
 Known only as Buorgdius, legend has it that he was once a proud captain of a Space Marine purgation force that was sent to facilitate the eradication of Chaos forces within the Acheros Salient of the Jericho Reach. After months of brutal campaigning, a rogue plague ship unexpectedly burst forth from the Warp and rammed his Strike Cruiser before vomiting its rotting warriors directly into the vessel’s interior. It is said that the Captain fought with terrible fury, cutting down all manner of plague-ridden monstrosities while enduring the foul swarms of flies and noxious clouds of contagion that choked every corridor and assailed his superhuman frame.
-
-26
 
 By the time he reached the bridge, the mighty warrior could barely stand, while behind him his battle brothers lay dead or dying and the servants of Nurgle ran rampant throughout the hallowed halls of the venerable Strike Cruiser. The bloated Daemon-thing that confronted him within that necrotic bubo laughed at the weakened Captain’s plight and raised his massive weapon to strike the killing blow. In that moment, the Captain despaired, crying out in anguish and pleading for the strength to kill his foe. Suddenly unhindered by the innumerable infections that festered within his body, the Captain struck out with renewed vigour, smiting his opponent and claiming his place at the plague ship’s helm.
 
@@ -723,15 +679,11 @@ Despite such divisions, the Black Legion is wholly united in its undying hatred 
 
 In recent centuries, a number of Black Legion warbands have begun to operate out of the Screaming Vortex, launching devastating raids into the nearby sectors and warzones. Though many seem to be operating independently towards their own insane and self-serving ends, there is one warband in particular, led by one Hadaror the Ravager, whose power and influence are in the ascendant.
 
-27
-
 <!-- page 29 -->
 
 Hadaror is a Black Legion Captain whose warriors have wrought terrible havoc upon the beleaguered Imperial Forces of the Jericho Reach since the early days of that disastrous campaign. Since then his forces have continued to grow as Chaos Marines from many different Legions and backgrounds unite beneath his banner of hatred and malice. He does not seem to favour a particular Chaos God over another, preferring instead to offer devotions to the numerous powers to suit his needs. Despite such activity, his goals and purpose remain elusive, and whispers of his motivations are a frequent topic of rumours and widespread speculation amid the treacherous powers of the Vortex. Such questions might never be answered, however, as his ambitions and objectives are his own, and he commands fierce and unquestioning loyalty from those beneath his command.
 
 Despite his motivations, his intense hatred of his former Adeptus Astartes brethren is undeniable, often leading him to abandon entire assaults and forfeit any gains at the slightest opportunity to engage Adeptus Astartes forces. Only during such engagements does the Ravager deign to set foot upon the field of battle, eagerly rending and tearing his superhuman adversaries limb from limb while screaming his defiance at the Corpse-God’s followers. Such actions have led many to speculate that his sole motivation is to turn the entire front into a meat grinder in order to satiate his manifest hatred, a belief which only further swells his ranks.
-
-28
 
 #### The Warmaster Reborn
 
@@ -765,8 +717,6 @@ The most prolific of these callous individuals is Warsmith Madrydon Drados who, 
 
 In addition to the numerous warriors beneath his command, Madrydon’s warband also possesses a great many powerful war machines recently liberated from the nearby Spinward Front. These once noble machines now skitter and stomp beside the Warsmith’s armies as blasphemous siege constructs or terrifying Daemon Engines, their pristine forms twisted beyond recognition thanks to the efforts of Warpsmith Gracix.
 
-29
-
 <!-- page 31 -->
 
 ## Plague Marine
@@ -786,8 +736,6 @@ Yet, despite their ghoulish appearance, these warriors are far from dead. Instea
 Many receive their abhorrent favours in exchange for deplorable acts of adulation or through pacts with powerful plague sorcerers and other foul servants of Nurgle. Others embrace the path of decay out of desperation, their disease-addled minds choosing servitude over agony and death at the hands of their afflictions. In the end, such motivations are secondary to the unholy task of spreading Nurgle’s sinister bounty, and each Plague Marine embraces his devotions with inexorable energy.
 
 In battle, Plague Marines fight without respite or mercy, their bloated bodies and legendary physiology rendering them immune to nearly every physical limitation as they
-
-30
 
 eagerly kill in the Plague God’s name. Most prefer shortranged engagements where they may more readily appreciate the necrotic effects of the poxes and contagions they spread, all while revelling in the disparaging moans of the dying.
 
@@ -829,8 +777,6 @@ Plague Marines are among the most revolting and vile of the Chaos Space Marines 
 
 The following are examples of these repulsive Traitor Space Marines from within the Screaming Vortex and their despicable practices of pestilence and wicked devotion. Germinatoris: One of the most vital positions within the Adeptus Astartes is that of the Apothecary, a warrior medic tasked with harvesting the precious gene-seed from the fallen in order that the chapter may endure. Yet within the Screaming Vortex there exists a coterie of Plague Marines who grotesquely mirror their noble counterparts. Like carrion feeders, they prowl the battlefield, plundering the gene-seed from any fallen Traitor Space Marines they can find and infecting them with the viscous fluids that ooze from their rotting innards in order to ensure the propagation of Nurgle’s putrefying influence. Forsaken Host: Among the many tales of terror and death found within the Screaming Vortex is that of the Forsaken Host, the solitary survivor of a battle which scoured an unknown planet of life during a forgotten age. Legend says a host of fat, buzzing flies accompanies him—one for each of the fallen during that fateful battle—and that their collective buzzing tears at the sanity of those who hear it, for it is filled with the suffering of billions. Now he is a walking avatar of the devastation of war whose followers relentlessly seek new souls to add to the teeming hordes that swirl about him with ghoulish intensity. Emissaries of the Wasting Death: The Plague Marines of the Wasting Death are particularly feared among the many denizens of the Screaming Vortex, for their very presence brings with it untold suffering and privation. Wherever they tread the ground shrivels and cracks beneath their feet, and even the heartiest and most resilient creatures shrivel and perish as they draw near. Contact with the malefic air of deprivation that surrounds these desiccated warriors irreparably scars those who survive, often manifesting in incessant pangs of unquenchable thirst and indescribable hunger that lasts for years after the dreadful encounter is a distant memory.
 
-31
-
 <!-- page 33 -->
 
 ## Veteran of the
@@ -852,8 +798,6 @@ Veterans of the Long War are highly skilled and lethal warriors whose sole motiv
 In addition to the corrupt legacy of the False Emperor, the Veterans of the Long War hold further animosity for their loyalist counterparts: the Adeptus Astartes. On the surface, such abhorrence may result from any number of occurrences, yet there is often a darker side to their malice, an intensity borne of individual self-loathing and the subconscious knowledge of their own eternal damnation. Such emotions fester like rancourous wounds within the minds of these terrible warriors, while their never-ending desire to see the Imperium burn ever gnaws at the last vestiges of their sanity.
 
 Veterans of the Long War are highly accomplished killers whose centuries of experience and tactical insight make them incredibly dangerous and unpredictable foes. Some strike out boldly and violently against their adversaries, while others choose instead to weaken the Imperium from within by spreading confusion and madness in their wake. Though their tactics and methods may vary, their combat prowess is a sight to behold as their singular skills and murderous mentality drive them to commit ever-more atrocious acts of cruelty and spite.
-
-32
 
 Concepts such as honour and restraint are entirely ancillary to these corrupt combatants, and no Daemon is too vile, no pact too desperate, and no knowledge too terrible to dissuade them in their abhorrent intentions—the utter destruction of the Imperium of Mankind and the total ruination of its works!
 
@@ -877,8 +821,6 @@ Few Chaos Space Marines are worthy of the title Veteran of the Long War, most ei
 
 The following are infamous examples of these exceptionally determined and darkly disturbed warriors known to inhabit the Screaming Vortex. Reflections of Torment: Throughout the Imperium’s war-torn histories are countless legends of vanished ships and hosts of warriors lost to the hazards of Warp travel. However, not all thus lost had the good fortune to die. Some instead wander the Empyrean for time out of mind, their physical forms and ancient wargear utterly transformed and entirely corrupted by direct exposure to the malefic influence of the aether. Beneath these warriors’ gibbering madness lies a single decipherable motivation: a desperate and inescapable desire to wreak vengeance upon the Emperor that abandoned them and kept them so ignorant of the true power of the Warp. The Chosen of Heiros: These sadistic killers once numbered among Abaddon’s mightiest warriors and are responsible for countless atrocities during his infamous Black Crusades. Each had their own reasons for abandoning their villainous master and fleeing to the Screaming Vortex, yet all burn with an unquenchable desire to march to war beneath banners of hate and destruction. Their centuries of experience, ferocious tempers, and predilection towards daemonic possession and mental instability make them a truly menacing foe. The Shards of Enmity: The so-called Shards of Enmity are the remnants of a heretical Adeptus Astartes Chapter that was declared Purgatus following the subjugation of Cataegis IV. Though a combined Space Marine fleet subsequently massacred the entire expeditionary force, what actually transpired once Imperial forces penetrated the cavernous nadirs of those snow-capped mountains remains unknown. However, a scattered few renegades managed to escape the Imperium’s wrath and have since been sighted within the Screaming Vortex, where they plot vengeance on the accursed Imperium that betrayed them.
 
-33
-
 <!-- page 35 -->
 
 ## Warpsmith
@@ -896,8 +838,6 @@ any warbands make extensive use of the infamous Chaos Warpsmiths who labour ceas
 Warpsmiths are Chaos Space Marines who have embraced the use of bionics and other more devious enhancements to rid themselves of the frailties of the fresh. They are powerful servants of the ruinous powers who frequently serve their malevolent patrons through the creation of horrific engines of war and the maintenance of the vehicles and wargear of the corrupt Traitor Legions. Most trace their origins to the enigmatic priesthood of Mars, either through their former service as a loyalist Techmarine or as a result of some schism from the rigid dogma of the Machine Cult. Yet the paths to damnation are many, and not all Warpsmiths owe their genesis to such clandestine beginnings.
 
 Regardless, these Chaos Space Marines are united in their adversity to weakness, and are all completely obsessed with expunging their physical frailties. They are more machine than flesh, most little more than a brain and spinal cord housed within a mechanical construct resembling the terrifying visage of a Chaos Space Marine. Many are also quite fond of other, less subtle enhancements, frequently sporting numerous mechatendrils tipped with grasping pincer claws, shearing chainblades, fusion blasters, and other vicious weapons that writhe with seemingly unnatural life. No price is too extreme to these inhuman deviants, and most willingly sacrifice everything in order to reforge themselves into their new twisted mechanical forms.
-
-34
 
 Warpsmiths are master artisans and pioneers in the insane and blasphemous art of Mechamorphosis, often boasting a depth of knowledge comparable to even the most accomplished of their Space Marine counterparts. Yet instead of worshiping and revering technology, a Warpsmith strives to corrupt and subjugate it, twisting the sacred forms and functions of their captive machines to fit their own twisted designs. Chief among these are the infamous Daemon Engines of Chaos, including the dreaded Maulerfiends, Forgefiends, and other unholy fusions of sorcery and technology that plague the Imperium.
 
@@ -919,8 +859,6 @@ The Legions of Chaos harbour many abominations and nightmarish war machines with
 
 The following are examples of the numerous technomancers that inhabit the Screaming Vortex and the diabolical foundries in which they labour. Scrap Reclamatrix: The Scrap Reclamatrix is an unholy abomination of Warpcraft and machine constructed from a nightmarish amalgamation of salvage, Daemon, and vat-grown flesh. Its skeletal form resembles a half-decayed corpse of some prehistoric leviathan whose demoniac bellows of scrap-code shake the very foundations of its blasphemous birthing chambers. Its throng of Warpsmith attendants feed this revolting construct the remnants of captured vehicles, fallen comrades, and other salvaged scrap in order to fabricate disturbing new engines of destruction. Tabernacle of Decay: Within the Vortex lurks an insidious faction of Warpsmiths that takes immense joy in unleashing terrifying combinations of plagueriddled flesh and steel upon those yet to experience the wonders of decay. They are dreadful apparitions of oxidization and filth, their bodies concealed beneath moth-eaten robes and their every slimecovered orifice dribbling bile, maggots, and other foul vermin. Deep within the rusted and corroded bowels of their citadel of putrefaction, this necrotic order carries out its malefic intent: baptising its creations in swirling pools of noxious bile and rotten flesh. Heterodact Syni-Thralls: Of the many avenues of study deemed heretical within the rigid doctrines of the Mechanicum, the most reviled is research pertaining to the blasphemous creation of artificial intelligences. However, rumours of such studies are rife within the Screaming Vortex, particularly among those who seek to eradicate all non-mechanical life in the galaxy via the enigmatic Heterodact Array. The mechanoid devotees of this heretical order are little more than soulless puppets to their ruthlessly inhuman masters, relentlessly marching forward with unnatural spasms of involuntarily animation as their manic cackling and occasional pleas for deliverance ring out across the battlefield.
 
-35
-
 <!-- page 37 -->
 
 ## Writhing
@@ -938,8 +876,6 @@ ne of the most disturbing locations within the Screaming Vortex is the Writhing 
 Every Writhing World Sorcerer-King is a highly skilled and learned sorcerer who has dedicated his life to the path of decay as well as other perilous Warp-magiks and forbidden lore. Most are off-worlders who have journeyed to this paradise of death and rebirth to expand their necromantic abilities and commune with the Plague Father, while others are indigenous huskmen whose profane psychic abilities set them apart from their tribal brethren.
 
 Like the planet on which they dwell, Writhing World Sorcerer-Kings are infested with countless worms, maggots, and other wretched vermin which weave and burrow throughout skin and muscle. This revolting display of corruption is actually the Sorcerer-Kings’ own doing, as such creatures allow their host a greater degree of control over their blasphemous disciplines while acting as foci for the unholy energies that course through the sorcerer’s twisted body. The most powerful such necromancers are barely human, their ragged bodies bursting with countless bloated insects that writhe amidst the decayed remnants of their flyblown flesh.
-
-36
 
 As the Lord of Rot, Nurgle is an obvious patron for such vile psykers, though most are schooled in additional paths of power as well. Further, their macabre practices create an unwholesome sympathy with the many grotesque parasites that constitute Nurgle’s domain, thereby allowing a Sorcerer-King a greater degree of influence over Nurgle’s multifarious maledictions, which they use to dominate the local parasites and huskmen alike.
 
@@ -983,8 +919,6 @@ Most Writhing World Sorcerer-Kings choose to penetrate the noxious atmosphere of
 
 The following are examples of Sorcerer-Kings whose cruelty and prodigious sorcerous abilities have earned them infamy throughout the Screaming Vortex. Grubenth, Lord of the Skies: The seemingly endless throngs of bottle flies that cover the skies of the Writhing World with intriguing patterns and swirling manifestations of disturbing logic hold a peculiar fascination to Nurgle’s annointed. Within the Vortex, no one is more knowledgeable about such displays than Grubenth, whose insane, incessant mumblings seem eerily reminiscent of the low droning of those massive swarms. His bloated body and multi-winged stronghold host thousands of the squirming maggots that mirror in these enthralling formations, supposedly allowing him to tap into the otherworldly consciousness drifting idly overhead. The Gurgeon Mite: The terrifying Gurgeon Mite is the creation of an ancient and esoteric Sorcerer- King who long-ago sought the secrets that lie buried at the Writhing World’s core. This myriapod citadel ceaselessly tunnels beneath the planet’s segmented exterior, instigating deadly convulsions and emerging at random to feed before quickly scrabbling beneath the slimy, quivering surface. The actual depth achieved by this monstrous creature, as well as the secrets it has uncovered, are sources of endless speculation. Leach King Hespherash: Hespherash is a cantankerous necromancer whose vicious, fleshy parasites consume the bodies of his victims and absorb their knowledge for his own nefarious gains. His writhing citadel resembles a hydra of ancient legend with numerous palisades each ending in a massive undulating maw. These ferocious orifices have unique methods of digesting their victims; from necrotic bile, to great clamping mandibles, to endless rows of tiny reciprocating dendrites. Once his prey is devoured and every ounce of nutrient extracted, its memories are encapsulated into tiny larvae that slowly burrow deep inside the Sorcerer-King’s rotting cortex.
 
-37
-
 <!-- page 39 -->
 
 ## Death Priest
@@ -1004,8 +938,6 @@ f the various worlds within the Screaming Vortex that exhibit signs of Nurgle’
 Death Priests of Mire are hardy warriors who feed on the bodies of their victims in order to nourish the parasites, diseases, and other foul poxes that writhe in their bloated guts. They believe these afflictions to be a blessing from the Plague Father. On Mire, they see it as their unholy duty to hunt down the socalled “Pyrions”—clean ones—and devour them. After slaying any foe, though, they usually gorge themselves on every scrap of putrescent sustenance to feed the ravenous diseases that wrack their ghoulish forms.
 
 Death Priests are notorious for the frenetic eagerness with which they devour their victims, often violently ripping the flesh with their bare hands in order to assuage their blasphemous appetites. Afterward, they abandon their kill, content in the knowledge that each ravaged carcass is yet another monument to Nurgle’s unending bounty. Such is the path of a Death-Priest, and each is content to endure amidst endless decay and ruin while suckling at the font of corruption as their loathsome afflictions flourish and multiply Death Priests are pallid, sickly creatures whose emaciated frames, leprous, bubo-pocked skin, and horrifically distended paunches
-
-38
 
 bear witness to the extent of their physical corruption. Like many of Nurgle’s servants, they are coated in filth, both from their own diseases and their mud-covered home world, and their touch often carries with it the risk of lethal infection. Yet despite their deathly appearance, they are incredibly savage killers, eagerly stalking their prey with a feverish intensity and remarkable vigour born both of their devotion to Nurgle and the perpetual, ravenous hunger that festers within them.
 
@@ -1049,8 +981,6 @@ Death Priests of Mire are well suited to life within the Screaming Vortex, often
 
 The following are vile examples of Death Priests whose abhorrent practices rank them among the most revolting of the Vortex’s denizens. The Brood Kine: Long ago, a pack of Death Priests discovered a swarm of Nurglings frolicking inside a disease-infested mud pit while wandering the squalid wastes of Mire. Upon beholding these creatures, they immediately turned on each other, hacking their companions apart in order to entice the Daemons with offerings of rancid meat. The survivors are now hosts for this repugnant clutch of spiteful imps, housing them within their filth-lined bowels in order to ensure their continued sustenance. Calorracts: Few of the Death Priests that brave the sunken, mouldering swamps of Mire’s crumbling cave system ever return, most falling victim to ancient toxins and other foul hazards within that accursed darkness. Those who do emerge are greatly feared among the cannibal lords of Mire, for each is bursting with maladies so potent that only the most blessed of the Plague Lord’s servants can survive in their presence. They are nearly impossible to kill, often bearing scores of seemingly debilitating wounds which neither hinder nor heal as they relentlessly stalk their prey with sunken, yellow eyes. The Slavering Synpestulent: The Corpse Reapers are a terrifying warband within the Screaming Vortex known for their brutal raids and the mounds of dead and mutilated left in their wake. The original members were harvested from Mire by a particularly ruthless pirate warlord who now allows his captive Death Priests free reign over any survivors of their raids in exchange for the skulls of the slain. Meanwhile, the unfortunate captives are compelled to join in a revolting feast that lasts for seven days and nights wherein they are force-fed the putrid remains of their dead and dying comrades. Those who survive this horrific ordeal often elect to join their captors in order to satisfy the peculiar, gnawing hunger that now festers inside them.
 
-39
-
 <!-- page 41 -->
 
 ## Plaguemeister
@@ -1068,8 +998,6 @@ Plaguemeisters are gruesome and macabre physicians whose unnatural fascination w
 Plaguemeisters believe that Nurgle’s greatest achievement is not death, but rather the putrescent afflictions that preserve his servants in a state of deathless entropy. Most hold such gruesome processes and necrotic microbes in high regard, fervently placating themselves before the Plague Lord so that he may grant them new specimens to study and dissect. Of particular interest are individuals that have surrendered themselves to Nurgle’s maledictions, and many Plaguemeisters take great joy collecting rancid specimens from these decaying servants.
 
 Plaguemeisters strive to emulate their pestilent patron in their endeavours, gleefully blending their collections of poxes and contagions in order to create deadly, new illnesses through which to spread Nurgle’s insidious influence. Some are devious and subtle in their approach, often relying on misdirection and other nefarious tactics to gradually inoculate entire populations with deadly maladies designed to bring about decades of suffering and despair. A daring few are much more reckless in their devotions, unleashing their polluted creations indiscriminately in order to better study the unadulterated effects of their chosen malady. However, most Plaguemeisters have little desire to succumb to their own diseases, and most take preventative steps against this fatal irony. As a result, the severity of each Plaguemeister’s personal corruption is often discrete enough to allow him to pass unnoticed among potential victims.
-
-40
 
 Table 2–1: Boons of the Plague God
 
@@ -1109,8 +1037,6 @@ Plaguemeisters within the Screaming Vortex are seldom idle, often spending their
 
 The following are examples of Plaguemeisters whose morbid interest in disease has made them objects of revulsion and fear within the Imperium. Plague Mother Septhrix: Sepharia Tourande was once a figure of great renown within the various medical circles that cater to the lavish decadence of the Imperial Aristocracy. Yet as her influence grew, so too did the numbers of emaciated sycophants who spread her ghastly treatments and heretical rejuvenant techniques. The fallout from her inevitable persecution was devastating, and now she roams the outer reaches of the Screaming Vortex, her corpulent bulk sprawling on a palanquin of soiled finery set upon the shoulders of her seven favourite ghouls. Rheumalicae Surpetiss: Rheumalicae is a particularly wicked chymist whose fascination with the bonds of addiction has allowed him to reap a horrendous tally of souls in Nurgle’s name. His diseases are incredibly subtle in nature, often taking decades to slowly dissolve their victims from within, while the various stimulants and narcotics which flow through the victims’ bloodstream inure them to the pain of their chronic condition. Eventually, as the necrotic toxins take their toll, Rheumalicae begins their indoctrination in the ways of his vile patron with promises of eternal freedom from the torments of their rotting frames. The Forlorn Hope: Medicae Cruisers are common within the Departmento Munitorum, often seeing extensive service during the many brutal offensives perpetrated in the Emperor’s name. The Forlorn Hope was one such vessel; however, its massive surgery theatres and pristine apothecariums were swiftly overwhelmed with contagion following a cataclysmic brush with Chaos renegades. The valiant crew fought desperately against this nightmarish pathogen that crammed the ship’s holds with the dead and dying, but they could not stem the implacable tide of corruption, and so Nurgle’s champions won a terrible victory for their dread patron.
 
-41
-
 <!-- page 43 -->
 
 ## Decaying Armoury
@@ -1122,8 +1048,6 @@ The following are examples of Plaguemeisters whose morbid interest in disease ha
 urgle weapons are terrifying to behold. Unlike the shimmering weapons of Tzeentch, the excessive beauty of Slaaneshi weapons or the simple brutality of Khornate arms, Nurgle’s blessed weapons are blighted and malformed implements of sheer horror. There is no mistaking their purpose: the spread of death and contagions in the name of the Plague Father. Their wielders are the reapers of a grim harvest, and put their patron god’s favoured instruments to use with an inexorable vigour.
 
 This section covers a number of technologies and objects corrupted and infused with the putrid power craved by Nurgle’s worshipers within the Vortex. Most of the weapons and wargear found within these pages relate in some way to the Chaos God Nurgle—the Lord of Decay—as well as the worlds within the Vortex where Nurgle holds the most sway.
-
-42
 
 #### New Weapon Special Qualities
 
@@ -1192,8 +1116,6 @@ Whenever a Heretic makes a Melee Attack with a Pestilent Flail, he gains a +10 b
 
 †This weapon has additional rules. See full rules for more details.
 
-43
-
 <!-- page 45 -->
 
 Table 2–3: Grenades
@@ -1227,8 +1149,6 @@ Difficult to find and manufacture, Rad Grenades contain tiny radioactive particl
 #### Rad Missile
 
 Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider area.
-
-44
 
 ## SPECIAL AMMUNITION
 
@@ -1300,8 +1220,6 @@ Implants Trait to have this
 
 cybernetic installed.
 
-45
-
 <!-- page 47 -->
 
 ## WARGEAR AND EQUIPMENT
@@ -1328,8 +1246,6 @@ All characters aligned to Nurgle within a number of metres equal to the Heretic�
 Rotten to the core, those implanted with an Undead Heart become living masses of corruption. As they suffer injury, new afflictions sprout to form layers of scar-flesh, protecting the wearer from harm and healing almost any injury.
 
 A Heretic implanted with such terrible sorcery gains the Regeneration (1d5) and The Stuff of Nightmares Traits. Implanting such a device requires a Hard (–30) Medicae Test and takes hours; if the character attempting the operation fails, reduce the would-be recipient’s Toughness Characteristic by 1d5 as a result of the failed surgery. These arcane contraptions cannot be removed without destroying their hosts irrevocably.
-
-46
 
 ## DISEASES
 
@@ -1400,8 +1316,6 @@ Effects: A character infected by Nurgle’s Breath gains a new attack with the f
 
 Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.
 
-47
-
 <!-- page 49 -->
 
 ## Expanded Rites
@@ -1419,8 +1333,6 @@ The Rituals listed below follow the same format as standard Rituals (see pages 2
 #### Unleash the Foetid Footman
 
 Plague Cults often summon Plaguebearers to help them in the spreading of disease and corruption. Obsessed with counting and cataloguing every contagion ever created, Plaguebearers welcome any chance to push through to the mortal realm. Requirements: The ritual must take place in an area touched by disease and the stench of death, and requires a roughly carved circle marked with icons devoted to Nurgle while cauldrons of putrid bubbling liquids fill the entire area with a horrid stench. Rotting corpses—they needn’t be human— should form a pile at the centre. A single adult human, their body untouched by disease or illness, should sit atop the pile of corpses, ready to absorb all the filth become the window through which the Plaguebearer emerges. The ritual requires a Hard (–20) Forbidden Lore (Daemonology) Test, modified per Table 6–7: Summoning Ritual Modifiers (see page 229 of the Black Crusade Core Rulebook). If successful, then the Heretic must make a Daemonic Mastery Test to control the Plaguebearer. Effects: A Plaguebearer (see page 355–356 of the Black Crusade Core Rulebook) appears in the summoning circle.
-
-48
 
 Duration: The Plaguebearer remains corporeal for 1d5+5 rounds, plus an additional round for every additional Degree of Success on the Test. Areas where the veil between reality and the Warp is thin might extend this duration. Heretics may summon the Daemon for a specific task (at the GM’s discretion), in which case it remains corporeal long enough to accomplish the task. Cost: Whether successful or not, the Heretic must roll on Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook) and immediately apply the results. Additionally, each character involved in the ritual must pass a Challenging (+0) Toughness Test or gain 1d5 levels of Fatigue, doubling over and choking on the waves of smog and clouds of flies that accompany the Daemon’s arrival. The Price of Failure: Failure results in a roll for Contempt of the Warp (see page 227 of the Black Crusade Core
 
@@ -1466,8 +1378,6 @@ Before a group of Heretics try to summon a Daemonic entity, they first need a Sh
 
 Prior to summoning a Daemon, the Heretics must create, purchase, or otherwise acquire a Shell, either an existing machine such as a salvaged or stolen vehicle or a specially created prison for the Daemon. The search for a Shell should be a Compact in and of itself (see the Black Crusade Core Rulebook, pages 269–274), unless the Heretics already know of a suitable Shell. Within the Vortex, the worlds Ghibelline, Guelph, Q’Sal, and the War Moons of Talax hold reputations for their Daemon Engines, making them excellent places to start. Creating a Shell is even harder, requiring both extensive knowledge of the Empyrean and its denizens (e.g. Forbidden Lore [Daemonology], Scholastic Lore [Occult] and Forbidden Lore [The Warp]) as well as technical aspects (e.g. Tech-Use and Forbidden Lore [Archeotech]). Additionally, the Heretics require the facilities and materials to construct the Shell.
 
-49
-
 <!-- page 51 -->
 
 The Shell influences a number of the Daemon Engine’s base properties: Shell Type: Shells must be either Salvaged (such as a tank, transport, or similar mundane design) or Constructed (something built to house a Daemon, such as an empty Defiler Shell). Size: Shells must have a Size Trait of 7–10. Movement: Daemon Engines move and act like any other unit both in and out of combat, even if their Shell was once a vehicle. Different Shells provide different benefits, as follows: • Tracked Shells gain the Crawler Trait. • Wheeled Shells gain the Sprint Talent. • Flying or Hovering Shells gain the Flyer (X) or Hoverer (X) Trait, where X equals the Daemon Engine’s Agility Bonus multiplied by 4. • Shells with 4 or more legs gain the Quadruped Trait. • Daemon Engines with only two legs gain the Brutal Charge (X) Trait, where X equals the Daemon Engine’s Agility Bonus. Weapons: Daemon Engines often develop new and horrific weapons as part of the binding ritual, but many Shells start with inbuilt weaponry. For a Salvaged Shell, any one Heretic involved in the binding ritual may make a Challenging (+0) Tech-Use Test; if he succeeds, one pre-existing weapon on the Shell becomes part of the Daemon Engine’s arsenal, plus one additional weapon for every two Degrees of Success he scores beyond the first. If the weapons were built into a Constructed Shell already, then they become part of the Daemon Engine’s arsenal automatically. Daemon Engine weapons do not need to reload and have an unlimited Clip Size.
@@ -1475,8 +1385,6 @@ The Shell influences a number of the Daemon Engine’s base properties: Shell Ty
 ## PIERCING THE VEIL
 
 With the Shell ready, the Heretics move onto the most dangerous stage: Summoning and binding the Daemon. This is a difficult and dangerous three-step process: Step I: Choose Daemon Type: The Heretics must determine what type of Daemon they wish to bind. The type of Daemon determines many of the Daemon Engine’s Characteristics, Skills, Traits, and so on. Both the Black Crusade Core Rulebook and this volume give the rules for summoning the four most iconic Daemons of Chaos (Bloodletters, Daemonettes, Horrors, and Plaguebearers). Nevertheless, there are many more types of Daemons the Heretics might wish to summon. If the GM has access to the The Tome of Fate, The Tome of Blood, or The Tome of Excess, he can find rules for additional types of Daemons and the Rites and Rituals required to summon them. Step II: Summon the Daemon: Once the Heretics have chosen the type of Daemon they wish to trap, they must enact the appropriate summoning Ritual. The Heretics must enact the Ritual in the presence of the Shell. Step III: Bind the Daemon: Assuming the summoning Ritual is successful, the Heretics must immediately enact the Ritual of Binding unless the Heretics have some method or arcane contraption capable of holding the Daemon in place.
-
-50
 
 ## A TOUCH OF CHAOS
 
@@ -1515,8 +1423,6 @@ The Daemon Engine gains the From Beyond and The Stuff of Nightmares Traits and i
 Table 2-9: Daemon Engine Traits
 
 Unaligned Daemon Engine Traits 1d100 Roll Trait 01–40 Helcaster 41–70 Helram 71–90 Helmaw 91–110 Slaughterer Limb 111–125 Dire Harpoon 126+ Star of Chaos Khorne Daemon Engine Traits 1d100 Roll Trait 01–30 Blood Soaked Fury 31–50 Butcher Scythes 51–70 Mark of Khorne’s Contempt 71–90 Ash Cloud 91–110 Harvester 111–130 Black Fire 131+ Bellow of the Battle Lord Nurgle Daemon Engine Traits 1d100 Roll Trait 01–30 Hideous Visage 31–50 Eternal Decay 51–70 Pestilent Fog 71–90 Cloud of Flies 91–110 Flesh Cage 111–130 Pit of Despair 131+ Ray of Decomposition Slaanesh Daemon Engine Traits 1d100 Roll Trait 01–30 Slaanesh’s Beguiling Mists 31–50 Devourer Lash 51–70 Allure of Darkness 71–90 Sensory Overload 91–110 Nightmare Mines 111–130 Whispers of Promised Ecstasy 131+ Serpentine Tzeentch Daemon Engine Traits 1d100 Roll Trait 01–30 Warpflame Vents 31–50 Warp Shroud 51–70 Third Eye 71–90 Empyrean Touch 91–110 Warp Accelerator 111–130 Time Sphere 131+ Silver Tower
-
-51
 
 <!-- page 53 -->
 
@@ -1559,8 +1465,6 @@ The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daem
 The Star of Chaos drenches the area with unnatural power, granting unholy vigour to followers of the Ruinous Powers whilst smashing foes apart like an enormous wrecking ball.
 
 The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). All Chaos followers within a number of metres equal to the Daemon Engine’s Characteristic count as having the Fearless Talent (see page 124 of the Black Crusade Core Rulebook).
-
-52
 
 ## KHORNE TRAITS
 
@@ -1656,8 +1560,6 @@ The engine is capable of harnessing the power of the Warp into a short but poten
 
 The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55).
 
-53
-
 <!-- page 55 -->
 
 ## SLAANESH TRAITS
@@ -1693,8 +1595,6 @@ The first time during an encounter that a living being moves within 3 metres of 
 Wracked by uncontrolled energy at the moment of binding, the Daemon Engine’s shell twists and contorts into the form of a massive serpent.
 
 The Daemon Engine’s structure reforms, drastically altering its movement method. Regardless of whether the original Shell was Tracked, Wheeled, had legs or flew/hovered, the Daemon Engine loses any abilities it had from those types of Shells and instead gains the Crawler and Unnatural Agility (6) Traits as well as the Leap Up, Lightning Reflexes, and Sprint Talents.
-
-54
 
 #### Slaanesh’s Beguiling Mists
 
@@ -1785,8 +1685,6 @@ The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daem
 
 Most commanders unleash Daemon Engines, letting the enraged beasts slaughter what they want with no direct control. However, some hold power over these colossal beasts and command them at will, often with a simple gesture. Heretics with an Infamy of 70+ can take a Daemon Engine as a Greater Minion of Chaos using the rules in this section. Commanding the Daemon Engine Minion requires a Daemonic Mastery Test at the start of combat. Daemon Engines that break from their masters act on their own volition (in other words, the GM has license to have them attempt to enact revenge upon their erstwhile masters). Reassuming control requires another Daemonic Mastery Test at the end of combat. A Heretic cannot have more than one Daemon Engine Minion at a time, and whenever the Heretic’s Infamy decreases he and must pass another Daemonic Mastery Test to maintain control or permanently lose control over the Daemon Engine (and along with it, likely his life).
 
-55
-
 <!-- page 57 -->
 
 ## Possessed
@@ -1800,8 +1698,6 @@ Most commanders unleash Daemon Engines, letting the enraged beasts slaughter wha
 aemons are formed from the very stuff of the Warp; their presence in the material universe is beyond unnatural, it is anathema. Although a Daemon manifested in reality can appear to be formed of flesh and blood, this is but an illusion, for it is truly formed of the dark energy of the Immaterium, held together by the will of the gods. Consequently, a Daemon can only exist in reality for a relatively short time, and only as a result of a great effusion of eldritch energy, such as that brought on by a ritual, a powerful Warp storm, or Warp rift. In areas where the Sea of Souls spills into reality, such as the Eye of Terror and the Screaming Vortex, a Daemon might be able to exist semipermanently, but even here there are limitations. In the outer reaches of the Screaming Vortex, the Gloaming Worlds, the tides of the Warp are fickle, and Daemons can be cast back into its depths with little cause. For a Daemon to be assured of its stay in the material universe, it must have a living host.
 
 For many servants of the Dark Gods, there is no higher act of devotion than to willingly become the vessel for a Daemon, acting as host for even an infinitesimally small portion of
-
-56
 
 their deity’s power. This is not always the case for those who truly tread the Path to Glory, however, for while Daemonic possession brings with it the power of the denizens of the Warp, it also holds certain drawbacks. Becoming possessed requires a Heretic to give up a manner of control over his own actions and destiny. Perhaps most importantly, a possessed Heretic cannot reach that ultimate goal of Apotheosis, for an individual possessed by a Daemon cannot, himself, become one. For those who seek short-term power at any cost, however, possession can offer an appealing avenue to rapidly grow in strength—at the mere cost of one’s soul.
 
@@ -1841,8 +1737,6 @@ When selecting or creating a Daemon to possess the Heretic, the GM and player mu
 
 Characteristic Khornate Nurglesque Slaaneshi Tzeentchian Unaligned Weapon Skill 50+3d10 35+3d10 40+3d10 10+2d10 30+3d10 Ballistic Skill 40+3d10 30+2d10 35+2d10 35+2d10 20+2d10 Strength 45+3d10 40+3d10 25+3d10 25+3d10 30+3d10 Toughness 35+3d10 50+3d10 10+2d10 20+2d10 20+2d10 Agility 30+2d10 10+2d10 45+3d10 25+3d10 20+2d10 Intelligence 20+2d10 25+2d10 20+3d10 45+3d10 20+2d10 Perception 20+2d10 45+3d10 20+2d10 30+3d10 25+3d10 Willpower 25+3d10 20+3d10 30+2d10 50+3d10 20+3d10 Fellowship 10+2d10 20+2d10 50+3d10 40+2d10 10+2d10 Infamy 15+5d10 15+5d10 15+5d10 15+5d10 5+3d10
 
-57
-
 <!-- page 59 -->
 
 Table 2–12: The Possession Track
@@ -1868,8 +1762,6 @@ A Possessed Heretic gains numerous new abilities and other benefits, showcasing 
 A Daemon can more easily possess a vessel already tainted by the Warp and, over time, a possessing Daemon exerts further influence over its host. To represent the way in which the Daemon allows its host further use of its powers as its dominion over him grows, as a Possessed Heretic’s Corruption Point total increases, he gains additional Daemonic Manifestations, along with other effects. A Heretic with a higher Corruption Point total when he first becomes possessed also gains a correspondingly greater number of Manifestations.
 
 To determine the effects of possession, consult Table 2–12: The Possession Track. The effects include Daemonic Manifestations and opportunities to Invoke the Daemon (see page 60). The Heretic has all of the Traits listed under the Possession Traits entry corresponding to his current CP Total. If the Heretic also has a Trait with a value (X) from another source, such as a Gift of the Gods or Mark of Chaos, he adds the two values together.
-
-58
 
 #### Final Destiny
 
@@ -1931,8 +1823,6 @@ The Possessed Heretic’s unholy form is all but proof against mortal weapons. H
 
 The Possessed Heretic’s claws are supernaturally sharp, shearing through bone as easily as ceramite. His natural weapons gain the Razor Sharp and Felling (X) Qualities, and a Penetration of X, where X equals the Heretic’s Corruption Bonus.
 
-59
-
 <!-- page 61 -->
 
 #### Invoking the Daemon
@@ -1954,8 +1844,6 @@ The GM decides when the Daemon attempts to exert control, based on the personali
 #### Mastering the Daemon
 
 When the Daemon attempts to take control, the Possessed Heretic must reassert his mastery in the unholy union. To do so, the Heretic and Daemon make an Opposed Test. The Heretic chooses either his Willpower or Infamy Characteristic for this Test (note that he cannot Invoke the Daemon to substitute a Characteristic). The Daemon uses its Willpower or the Heretic’s Corruption Total (treating it just like a normal Characteristic), whichever is higher. This Test requires a Full Action, and the Heretic must make it at the first opportunity.
-
-60
 
 #### Roleplaying a Possessed Heretic
 
@@ -1982,8 +1870,6 @@ Apotheosis • Dark Endowment • Launching a Black Crusade • The Pestilent Wo
 he Lord of Decay attracts many of his most devout worshipers from those seeking to avoid what awaits all mortals: the endless sleep of the grave. In welcoming his pestilent embrace, diseased tissue becomes inured to that which would fell untainted flesh, and unnaturally resilient forms keep death’s touch one small measure at bay. Some of his greatest champions might exist in such a putrefying grace for centuries and longer, corpse-like but not corpses. Skin might dry and peel away, corpulent organs leak vile liquids, buboes grow with pus and erupt, but eyes remain energetic in their devotion to Nurgle. They live but to serve their beloved Grandfather, and to share his love with others.
 
 Yet for others, even this blessed state is not enough. To have witnessed the glories of Nurgle and his Daemons is to have seen legendary beings who have transcended mortality. For many, it is a taste that consumes all else, and their lives exist only to surpass life itself. Nurgle embraces such drives, for he embodies not only death, but rebirth as his
-
-62
 
 diseased gifts kill endless populations that serve as bountiful food for parasitical worms, flies, and his other children. This quest for transcendent power is not limited only to those who worship the God of Flies, of course, as the thirst for power is what drives all within the Screaming Vortex and beyond in their worship of the Dark Gods. For these seeking the power to defeat death itself, there is no price too high or sin too great.
 
@@ -2023,8 +1909,6 @@ Under most circumstances, the transformation into a Daemon Prince should occur a
 
 A Character Sheet for Daemon Princes can be found on pages 143–144 of this volume, and is also available for download at www.FantasyFlightGames.com.
 
-63
-
 <!-- page 65 -->
 
 ## DAEMON PRINCE CHARACTERS
@@ -2042,8 +1926,6 @@ A Heretic who becomes a Daemon Prince gains the following benefits: • Increase
 In addition to the Characteristic increases and Traits listed above, a Daemon Prince gains the Daemonic Presence special rule and one or more special rules and Characteristic increases based on his particular patron deity. In addition, a Daemon Prince of Nurgle or Slaanesh gains the Psyker Trait if he does not already possess it, allowing the character to spend experience points to purchase the Psy Rating Talent and Psychic Powers if he so desires. The Daemon Prince does not gain a Psy Rating or any Psychic Powers automatically, but now has the option to purchase them as Advances.
 
 Although extraordinarily rare, it is possible for a psyker or sorcerer to forsake his cowardly ways and become one of Khorne’s mightiest champions. If a Heretic with the Psyker Trait becomes a Daemon Prince of Khorne, he permanently loses the Psyker Trait, the Psy Rating Talent, and all Psychic Powers. The Heretic should consider himself lucky that the Brazen Lord of Skulls has seen fit to overlook his past transgressions and purge him of his sorcerous impurity!
-
-64
 
 #### Daemonic Presence
 
@@ -2105,8 +1987,6 @@ Dark Endowment
 
 page 70).
 
-65
-
 <!-- page 67 -->
 
 #### Daemonic Minions
@@ -2140,8 +2020,6 @@ impressive feats than a mortal in order to gain
 the same amount of Infamy.
 
 The following is a list of appropriate Daemons to serve as Minions for a Daemon Prince, divided by Chaos God. As always, the GM has final say on whether or not a player can select a particular Minion. Daemon Engine Minions, as described on page 55, also make excellent subjects for Daemon Princes, serving in their warbands and armies. • Khorne: Bloodletter (Black Crusade Core Rulebook, page 351), Juggernaut (Black Crusade Core Rulebook, page 355), Flesh Hound (The Tome of Blood, page 89). • Nurgle: Plaguebearer (Black Crusade Core Rulebook, page 355), Beast of Nurgle (The Tome of Decay, page 114), Nurglings (The Tome of Decay, page 115), Plague Drone (The Tome of Decay, page 115). • Slaanesh: Daemonette (Black Crusade Core Rulebook, page 353), Fiend of Slaanesh (The Tome of Excess, page 80), Steed of Slaanesh (The Tome of Excess, page 81). • Tzeentch: Horror (Black Crusade Core Rulebook, page 354), Screamer (Black Crusade Core Rulebook, page 356), Flamer (The Tome of Fate, page 104), Disc of Tzeentch (The Tome of Fate, page 104).
-
-66
 
 <!-- page 68 -->
 
@@ -2193,8 +2071,6 @@ Contrary to Daemons of Khorne, who win their god’s Favour on the battlefield, 
 
 Plots, conspiracies, and unchecked mutation are the meat and drink of Daemon Princes of Tzeentch. Schemes and machinations are ends in themselves for the Changer of the Ways, for simply engaging in such activities furthers Tzeentch’s ends. The more grandiose and complex the plot, and the more individuals it ensnares, both mortal and Daemonic, the greater the Favour it earns. Similarly, any actions that allow the Warp to spill into reality could be worthy of Favour in the eyes of Tzeentch. Rituals leading to mass mutations, arranging for a Warp Storm to encompass a world or system, and granting profane knowledge to mortal servants are all potential sources of Favour.
 
-67
-
 <!-- page 69 -->
 
 #### Favour From Compacts
@@ -2220,8 +2096,6 @@ Failing in an undertaking in the patron god’s name; being defeated by a Daemon
 Actions that directly interfere with or contradict the tenets of his Patron God, such as a Daemon Prince of Khorne declining a martial challenge or a Daemon Prince of Tzeentch giving a completely honest answer to a question.
 
 5+ Favour
-
-68
 
 #### Using Favour
 
@@ -2269,8 +2143,6 @@ Regardless of which option he chooses, a Daemon Prince that sacrifices Infamy in
 
 If a Daemon Prince does not have sufficient Infamy to sacrifice (the loss of Infamy would reduce its Infamy to 0), or chooses not to, it is banished to the Warp for an interminable period. Although not truly dead, the Daemon Prince has so failed its god, or lost so much power, that it cannot again manifest in realspace for centuries, millennia, or longer. While time has little meaning in the Warp, for purposes of the game, the Daemon Prince is assumed to be banished for a long enough period that it plays no further part in the current campaign.
 
-69
-
 <!-- page 71 -->
 
 ## Dark Endowment
@@ -2302,8 +2174,6 @@ The Daemon Prince gains a Force Field with a Protection Rating of 30 that never 
 Daemonic Flight Two massive wings burst from the Daemon Prince’s back.
 
 The Daemon Prince gains the Flyer (X) Trait, where X equals twice the Prince’s Agility Bonus. Wings take forms dependant upon the Prince’s patron, such as feathered wings for Tzeentch, or the wings of a fly for Nurgle, but are all functionally identical.
-
-70
 
 Table 3-3: Daemonic Gifts
 
@@ -2397,8 +2267,6 @@ To a Daemon, nothing tastes as sweet as the soul of a mortal, and the power to s
 
 The Daemon Prince gains a weapon with the listed profile (see page 73). Soul Shrive never Jams, cannot be Disarmed or destroyed, and requires no hands to use.
 
-71
-
 <!-- page 73 -->
 
 ## NURGLESQUE GIFTS
@@ -2416,8 +2284,6 @@ The Daemon Prince gains a weapon with the listed profile (see page 73). Death’
 Mutated and twisted almost beyond recognition, the Daemon Prince sunders everything in his wake.
 
 The Daemon Prince selects a number of Talents/Traits equal to his current Toughness Bonus (including Unnatural Toughness, but not bonuses from the Daemonic Trait) from the following list: Baleful Dirge, Corpus Conversion†, Disturbing Voice, Fear (+1), Hardy, Size (+1), Sound Constitution††, True Grit. Additionally, the Daemon Prince cannot use the Run Action. †Although they are not human, Nurgle Daemon Princes practice sorcery that allows this ritual to function. ††The Daemon Prince may select this Talent up to 3 times, each time counting towards his maximum number of chosen Talents/Traits.
-
-72
 
 Table 3-4: Daemonic Gifts (Cont)
 
@@ -2490,10 +2356,6 @@ The Daemon Prince gains a Force Field with a Protection Rating equal to his curr
 | Death’s Hand† | Melee | – | – | 1d10+7 I | 0 | Decay (7) (see page 42) |
 | Spectral Blade† | Melee | – | – | 1d10+9 R | 9 | Balanced, Force |
 
-†These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of
-
-73
-
 <!-- page 75 -->
 
 ## Launching a Black Crusade
@@ -2507,8 +2369,6 @@ he Black Crusade Core Rulebook introduces the possibility of running a massive w
 #### CHOOSE YOUR OWN APOCALYPSE
 
 A Heretic’s steps on the path to glory are inevitably shaped by their attitude towards the Chaos Gods, and especially their patron (or lack thereof ). This is as true when their footsteps shake the galaxy as it was when they first set out in service of the Ruinous Powers. A Warmaster serving Khorne does so by bringing about a Black Crusade that drowns the galaxy in the blood of open war, while one serving Tzeentch advances his
-
-74
 
 forces according to an inscrutable agenda that can no more be opposed than it can be understood. Each of the Chaos powers directs their servants towards a unique path of conquest fitted to the particular gifts and stratagems they favour. No less deadly are the campaigns plotted by the Unaligned, for anyone who can claim the title of Warmaster without a Dark God’s backing must be a power in their own right.
 
@@ -2554,8 +2414,6 @@ A Black Crusade dedicated to Nurgle fights not only with weapons and armies, but
 
 In order to lead a Black Crusade dedicated to Nurgle, the Warmaster must command at least three Fleets, and possess some means of corrupting the Imperium’s supply lines (either one or more Cults or Cabals dedicated to Nurgle, or a unique advantage such as Plague Cauldrons. See Adjudicating Unique Forces on page 77).
 
-75
-
 <!-- page 77 -->
 
 ## THE DREAD HOST GATHERS
@@ -2567,8 +2425,6 @@ Forces for a Black Crusade are handled abstractly. For example, planetary battle
 #### Fleets and Landing Fleets
 
 Fleets are used for one of two purposes—to wage Naval Conflicts and to deploy forces to new Territories. A given Fleet can carry up to three Hosts between Territories. The nature of the particular host does not matter, as elite forces demand accommodations in transport that make them as difficult to move as packed-in lesser warriors. Some Fleets are designated as Landing Fleets. Landing Fleets are less effective in Naval Conflicts due to limited armament, but each grant +5 to the Opposed Conflict Value Test in a Territory where they are present for the Resolve Conflicts phase, thanks to the array of dropships and guidance systems that allow troops to deploy and redeploy across a planet’s surface. Landing Fleets may be counted as normal Fleets for the purpose of meeting the requirements to dedicate a Black Crusade as described on page 75, and may carry up to three Hosts in the same manner as a normal Fleet.
-
-76
 
 Existing naval assets controlled by the Heretics can potentially grant them Fleets at the start of a Black Crusade. A Fleet typically consists of at least one powerful capital ship and a small number of frigates or destroyers to escort it. Landing Fleets have fewer warships and may lack capital ships entirely, but require bulk transport vessels to ferry troops and munitions. If the Heretics wish to gather additional Fleets to their cause, they must leverage their Infamy. For each Fleet or Landing Fleet added to their forces, one PC must burn 4 points of Infamy and succeed at a Very Hard (–30) Infamy Test (using the adjusted value). The Heretics may attempt this as many times as they like, so long as they have Infamy to burn.
 
@@ -2606,8 +2462,6 @@ While the Warmaster’s will binds his forces together with a common goal, he ca
 
 Any powerful NPC ally may potentially count as a Lieutenant at the start of a Black Crusade. Minions provided by the Greater Minion of Chaos Talent can count as Lieutenants at the GM’s discretion, and Minions provided by the Superior Minion of Chaos Talent from The Tome of Excess should always count as Lieutenants unless there is some pressing reason why they could not lead a force (such as a Superior Minion that is a stealthy assassin). Additionally, powerful non-Minion NPCs who have sworn service to one or more of the Heretics could be counted as Lieutenants. If the Heretics wish to gather additional Lieutenants to their cause, they must leverage their Infamy. For each Lieutenant added to their forces, one PC must burn 5 points of Infamy and succeed at an Arduous (–40) Infamy Test (using the adjusted value). The Heretics may attempt this as many times as they like, so long as they have Infamy to burn.
 
-77
-
 <!-- page 79 -->
 
 ## LETTING THE GALAXY BURN
@@ -2623,8 +2477,6 @@ To the eyes of many among the Screaming Vortex’s most ambitious leaders, the C
 When running a Black Crusade in the Calixis Sector, Territories within the region should typically possess a low (25 to 30) Defender Strength due to the demands of the wars in the Jericho Reach and the Spinward Front. However, elite strike forces from Inquisitors and the Storm Wardens are a constant threat. Any Territory that receives reinforcements from the Enemy Reinforcements step at the end of a Crusade Turn gains +10 to Opposed Conflict Value Tests for the following Crusade Turn. Key Events in the Calixis Sector should be used frequently as attempts are made to assassinate the Heretics or counter the schemes they put into play. Key Events of this sort do not count towards the normal limit per Crusade Turn, and do not require PC input. The Heretics’ success in such Key Events does not grant them the usual benefits, but instead prevents their efforts from being reversed (or their lives from being taken).
 
 Possible Territories in the Calixis Sector include the Sector capital of Scintilla (Defender Strength 80), the major supply worlds of Iocanthos and Sepheris Secundus (Defender Strength 60), and the Storm Wardens home world of Sacris (Defender Strength 100, +20 to Opposed Conflict Value Tests, cannot be Corrupted). Additional Territories in the Calixis Sector can be invented by the GM or found within the Dark Heresy Core Rulebook and various Dark Heresy supplements.
-
-78
 
 #### The Dark Beyond: The Koronus Expanse
 
@@ -2648,8 +2500,6 @@ Possible Territories in the Jericho Reach include the Imperial fortress world of
 
 If the GM has detailed a new region of space not covered within any of the Warhammer 40,000 Roleplay lines, this can also be targeted for conquest by a Black Crusade. In this case, the GM needs to go over the information he has for this sector or region and determine a few key factors. The military readiness of the region is a good indicator of the average Defender Strength of its Territories, although other factors such as the region’s industrial capacity or the presence of notable Imperial Guard home worlds can modify this. The GM should also try and find ways to represent any unique “hooks” for the region tying in to its history or inhabitants, such as the Inquisitorial strike teams of the Calixis Sector or the numerous warring factions of the Jericho Reach. The previously listed regions can serve as inspiration in that regard. Finally, the GM needs to select the most important worlds within his region for use as Territories, and consider how their histories and populations might translate into Defender Strength and special advantages or disadvantages.
 
-79
-
 <!-- page 81 -->
 
 #### The Crusade Map
@@ -2663,8 +2513,6 @@ Territories are the battlegrounds of the Black Crusade, where Imperial loyalists
 For a small or low-population target, the Crusade Map should contain 4–6 Territories. For more populous regions such as the Calixis Sector or far-flung reaches of space such as the Koronus Expanse, 8–12 Territories is more typical. For a densely population region of space with many key targets such as the Jericho Reach, or a multi-sector assault, 15 or more Territories might be in order. However, even if the Warmaster intends to carve a path across a whole Segmentum, the Crusade Map should not contain more than 25 or so Territories, as the greater number of Territories risks bogging down the game. In larger Black Crusades, the Territories fought over can be farther-flung and represent only the most key installations throughout the region.
 
 This stage of planning also involves setting the Defender Strength of the Territories on the Crusade Map. Examples for doing so can be found on pages 78–79, although individual Territories can and should vary within a region depending on their nature and value to the Imperium. After all, the sector capital should not fall as easily as a mere agri-world, even one that feeds three sub-sectors. Particularly important or notable worlds might have unique properties to assign at this point as well, such as a sacred Shrine World that cannot be Corrupted. Of course, this only refers to its Corruption as a factor in the rules for the Black Crusade. Anything can fall to the power of Chaos with sufficient time and exposure, but some particularly persistent worlds may take more of both than is possible to provide while fighting an interstellar war of conquest.
-
-80
 
 #### Warp Routes
 
@@ -2712,8 +2560,6 @@ After the Warmaster has deployed his Crusade forces, he needs to assign his Lieu
 
 Naval Conflicts occur when Fleets or Landing Fleets are deployed to Territories with a Blockade Strength greater than 0 (including when they are redeployed to the same territory for multiple Crusade Turns in a row). Blockade Strength is found on Territories with an initial Defender Strength of 50 or more, starts out as equal to half the Territory’s initial Defender Strength. Naval Conflicts are resolved as an Opposed Test, although the relative strengths of the forces are used instead of Characteristics or Skills (so that, instead of an Opposed Strength Test or something similar, the battle is handled as an Opposed Naval Conflict Value Test). The Warmaster’s forces have a Naval Conflict Value equal to 20 times the number of Fleets present in the Territory plus 10 times the number of Landing Fleets present in the Territory, while the defenders have a Naval Conflict Value equal to their Blockade Strength. If the Warmaster’s forces win the Naval Conflict, they reduce the Blockade Strength in the region by 5 (to a minimum of 0) for each Degree of Success on the Opposed Test. A Fleet or Landing Fleet (randomly determined) is lost for every three Degrees of Failure, or on any successful Test that results in doubles (such as 22, 33, or 77).
 
-81
-
 <!-- page 83 -->
 
 The results of Naval Conflicts can influence the ground war in a territory. During the Resolve Conflicts phase, the side whose naval forces won the Opposed Naval Conflict Value Test gain +10 to their Opposed Conflict Value Test. If a Territory has a Blockade Strength above 0 and a Naval Conflict was not fought in this step, the planet’s defenders gain +10 to their Opposed Conflict Value Test in the Resolve Conflicts phase just as if they had won a Naval Conflict.
@@ -2735,8 +2581,6 @@ Leaderless Conflicts are resolved as an Opposed Test, although the relative stre
 #### Led Conflicts
 
 Conflicts in a Contested Territory where a Lieutenant is present are referred to as Led Conflicts. The Hosts deployed to these battlefields benefit from the cunning tactics, disciplined leadership, and devastating prowess of a true Champion of Chaos. They are more deadly on the battlefield, more devastating to their foes, and less vulnerable to the enemy’s stratagems.
-
-82
 
 Led Conflicts are resolved as an Opposed Test, although the relative strengths of the forces are used instead of Characteristics or Skills (so that, instead of an Opposed Strength Test or something similar, the battle is handled as an Opposed Conflict Value Test). The Warmaster’s forces have a Conflict Value equal to 20 times the number of Hosts present in the Territory, plus an additional 10 for the Lieutenant, while the planet’s garrisons have a Conflict Value equal to their Defender Strength. If the Warmaster’s forces win a Led Conflict, they reduce the Defender Strength of the Territory by 10 for each Degree of Success on the Opposed Test. However, a Host is lost for every three Degrees of Failure, or on a successful Test that results in doubles (such as 22, 33, or 77). Note that particularly exceptional success in a Led Conflict can lead to the Lieutenant involved becoming Discontent and risking betrayal, as described on page 84.
 
@@ -2772,8 +2616,6 @@ However, the demands of war mean that the Warmaster cannot rest on such assuranc
 
 Although the corrupting influence of the Ruinous Powers is vast, the stubborn audacity of the Imperium’s defenders is also incredible. In some cases, these two forces go head-to-head as the followers of the False Emperor attempt to reclaim what now belongs to the Dark Gods. In any Crusade Turn in which a Corrupted Territory began with a Defender Strength above 0 (excluding the Crusade Turn in which it was Corrupted),
 
-83
-
 <!-- page 85 -->
 
 Table 3–6: Plunder and Crusade Forces
@@ -2793,8 +2635,6 @@ The final phase of the Crusade Turn details what happens in the brief lulls betw
 While a canny Warmaster ensures that whatever forces he has when he launches his Black Crusade can see him through to his goal, it rarely hurts to make use of assets seized from conquered worlds. Battalions of fanatical new devotees, newly indoctrinated cultists, wyrds freed from Imperial shackles, and even the captured vessels of the Imperial Navy can all bolster the ranks of the Black Crusade.
 
 New Crusade Forces of this sort can be gained once the Warmaster has Corrupted one or more Territories. At the beginning of the Drawing New Crusade Forces step, every
-
-84
 
 Table 3–7: Enemy Reinforcements
 
@@ -2872,10 +2712,6 @@ A Space Marine strike force arrives from outside the warzone. The GM may choose 
 
 A Living Saint arises, inspiring the Imperium’s defenders with the Emperor’s manifest will. All Territories on the Crusade Map gain 10 Defender Strength, to a maximum of 100. However, if the Saint can be defeated in a climactic Key Event, all Territories on the Crusade Map lose 20 Defender Strength as whole garrisons fall.
 
-100
-
-85
-
 <!-- page 87 -->
 
 ## The Pestilent
@@ -2889,8 +2725,6 @@ A Living Saint arises, inspiring the Imperium’s defenders with the Emperor’s
 t is easy to believe that the Screaming Vortex exists eternally, for here, time rarely flows in a coherent path. Cyclopean statuaries, carved with unfathomable runes that burn the soul, seem to predate the parched worlds of their residence. Ancient chests wrapped in chains, drifting between blind stars, contain scrolls depicting civilisations thriving beneath stars that are frozen clouds that have yet to ignite. There is only debate as to its beginning, and even the most powerful scryers have not foreseen its cessation. For those who follow the Pestilent Lord, though, such matters are of little concern. With their god there is the certainty that all things have an ending and rebirth, and in both there is only Nurgle.
 
 His foetid influences are most readily felt in areas where the Vortex dips too deeply into the Warp and melds into insane foams of madness. No region is exempt, however, for wherever there is life and purpose there is decay and ruin. His chants echo across the stars, the graven tones thumping like the beating of some vast heart that pumps Nurgle’s essence across the Vortex. Tendrils of ætheric rot carry the pealing of his heavy, rusted bells, announcing new plagues for the glory of the God of
-
-86
 
 Decay. Flies cloud the skies, dimming native sunlight beneath the weight of billions of choking insects. He proudly rules his pestilent worlds where there is no life but that which feeds upon decay, and flesh morbidly continues past the point where life should flee screaming from the obscenity it has become.
 
@@ -2930,8 +2764,6 @@ Whatever the truth, it is known that they were a technologically advanced race, 
 
 The Pox Tribes long venerated Grandfather Nurgle, seeing his divine hand in the great living seas that plagued their every moment. They saw the elegant Shining Cities as an affront to Nurgle’s putrid majesty. Uniting together, the tribes launched
 
-87
-
 <!-- page 89 -->
 
 #### The Tyrant’s Cord
@@ -2949,8 +2781,6 @@ a vicious attack on their hated enemies. At first, the Shining Ones technologica
 Following the victory over the Shining Ones, the Pox Tribes began to feud amongst themselves. A second war broke out as the once unified Tribes broke apart, unable to coexist. This second war continues today, centuries later. The death toll is beyond counting, but this is no mindless slaughter like those perpetrated by the minions of the Blood God, nor is this a tactical masterwork of feint and counter with each side jostling for the advantage. The war on Pyurultide is a slow, inexorable march toward oblivion, a meat grinder where a thousand souls a day are cast aside so one army can move ten feet of trench line. The technology of the past is long gone, replaced with the most basic las and solid projectile weapons the Pox Tribes can scrounge together. Sometime past the tribes unleashed deadly viral and chemical weapons against each other in an attempt to gain an advantage. These awful creations, while pleasing to Grandfather Nurgle, have scarred the planet, resulting in the corrosive clouds of death that now shroud the planet.
 
 Constant exposure to the caustic air, a lifetime of struggling stalemate, and Nurgle’s own beneficent gifts has wreaked awful changes on the Tribes. Mutations of the most repellent kind are commonplace: suppurating sores, clawed
-
-88
 
 limbs, twisted backs, and melted flesh adorn every tribesman. Many have become fused with their weapons and equipment, diseased flesh has grown over gas masks and trigger guards with a revolting fecundity. Many tribesmen have swollen to enormous size, becoming tumescent bulges of rotting flesh or towering monsters of claws and oozing muscle.
 
@@ -3000,8 +2830,6 @@ Toxic [1]), Blight Grenade (Thrown; 9m; S/–/–; 2d10 E; Pen: 0; Clip 1; Rld �
 
 reload for primary weapon, 3 Blight Grenades.
 
-89
-
 <!-- page 91 -->
 
 #### Plague Ogryn of Pyurultide
@@ -3017,8 +2845,6 @@ WS BS S T Ag Int Per WP Fel Inf
 10 10 45 15 65 55 30 15 20 40 05 – –
 
 Movement: 5/10/15/30 Wounds: 32 Armour: Diseased Flesh (2 All) Total TB: 10 Skills: Intimidate (S) +10, Survival (Per). Talents: Crushing Blow, Die Hard, Fearless, Iron Jaw, Resistance (Poison), Swift Attack, True Grit. Traits: Brutal Charge (3), Deadly Natural Weapons, Fear (2), Multiple Arms (3), Regeneration (5), Size (6), Sturdy, Toxic (3), Unnatural Strength (4), Unnatural Toughness (5). Weapons: Claws and Tusks (Melee; 1d10+10 R; Pen 0; Toxic [3]), Massive Club (Melee; 2d10+10 I; Pen 0; Unbalanced). Gear: Tattered rags.
-
-90
 
 #### Blight Drone
 
@@ -3056,8 +2882,6 @@ Movement: 2/4/6/12 Wounds: 29 Armour: Implants (5 All) Total TB: 7 Skills: Aware
 
 Talents: Ambidextrous, Baleful Dirge, Cold Hearted, Die Hard, Disturbing Voice, Ferric Summons, Independent Targeting, Iron Jaw, Jaded, Luminen Blast, Luminen Shock, Master Chirurgeon, Mechadendrite Use (Utility, Weapon), Prosanguine, Technical Knock, Two Weapon Wielder (Ballistic), Weapon Tech, Weapon Training (Bolt, Las, Plasma, Primary, Power, Shock). Traits: Mechanicus Implants, Master of the Machine Hive†, Unnatural Toughness (2). †Master of the Machine Hive: As a Full Action, the Entomancer can fall forth swarms of seething technosites that drain the energy from machines and corrode all technology. For the next 1d5 Rounds, the Ranged weapons of each enemy within 49 metres Jam on Ballistic Skill Test result that contains a 7 (in addition to the usual values for which they would Jam). Weapons that Jam this way become corroded, and cannot be used until repaired with a Hard (–20) Tech- Use Test that requires 1d5 Rounds to complete. Weapons: Ballistic Mechandendrite (Bolt) (Pistol; 15m; S/2/–; 1d10+4 X; Pen: 4; Clip: 4; Rld: Full; Tearing), Plasma Pistol (Pistol; 40m; S/2/–; 1d10+7 E; Pen: 8; Clip: 10; Rld: 3 Full; Maximal; Overheats), Venomous Power Axe (Melee; 1d10+11 E; Pen: 6; Power Field; Unbalanced; Toxic [7]). Gear: Ballistic Mechadendrite (Bolt), Bionic Respiratory System, Black Blood, Blade Tines, Good Quality Cybernetic Eyes, Ferric Lure Implants, Luminen Capacitor, Manipulator Mechadendrite, Medicae Mechadendrite, Optical Mechadendrite, Utility Mechandendrite.
 
-91
-
 <!-- page 93 -->
 
 ## GUELPH
@@ -3079,8 +2903,6 @@ Soon after Kimigstad was entombed, the ground beneath Folgrat swallowed it up in
 #### Ghibelline’s Rebuke
 
 The journey back to Ghibelline was not without peril. Limited supplies meant that food and medicine were rationed through the entire trip. During this time, Lord Meinloka came to rely on his advisors heavily, one being Marchesa Ammarx,
-
-92
 
 his personal aide and confidant. She provided the voice of Meinloka when the Lord was otherwise occupied and helped ease the pain of austere living conditions for the majority of the remaining population. She was also the single most desirable woman in the fleet, and rarely left Lord Meinloka’s side unless ordered. Fifteen months in transit brought the Guelphan fleet into the Ghibelline system, finding their sister world lush, green, and largely unscathed. Lord and Lady hailed each other for the first time in almost a decade and the populations of both worlds rejoiced as they were reunited.
 
@@ -3110,8 +2932,6 @@ Move: 3/6/9/18 Wounds: 44 Armour: Fleshmetal (14 All) Total TB: 12 Skills: Aware
 
 †Violent Metamorphosis: Obliterators can form a number of weapons from the raw mass of their Warp-infused bodies. Obliterators manifest two weapons of varying degrees of lethality at any given time, chosen from the list below. As a Half Action, an Obliterator can reform one of his current weapons into any other weapon from the list. The GM can also feel free to have him adopt other weapons as appropriate. Standard Obliterator options are as follows: • Reaper Autocannon (Heavy; 300; S/4/–; 3d10+8 I; Pen 6; Clip:—; Reliable, Twin-Linked). • Multi-melta (Heavy; 60m; S/–/–; 2d10+16 E; Pen 12; Clip: —; Blast [1], Melta) . • Plasma Cannon (Heavy; 150m; S/–/–, 2d10+12 E; Pen 10; Clip:—; Blast [3], Maximal, Overheats). • Twin-Linked Legion Plasma Gun (Basic; 100m; S/2/–; 1d10+12 E; Pen 10; Maximal, Overheats, Twin–Linked). • Twin-Linked Legion Meltagun (Basic; 20m; S/–/–; 2d10+13 E; Pen 12; Clip:—; Melta, Twin-Linked). • Legion Combi-Bolter (Basic; 80m; S/3/–; 1d10+9 X; Pen 4; Clip: —; Tearing, Twin-Linked). • Power Fist (Legion) (Melee; 2d10+10 E; Pen 9; Power Field, Unwieldy). Living Armoury: Obliterators consume ammunition and fuel for sustenance, and are thusly capable of generating massive amounts of firepower without a need to reload. The Obliterator’s weapons never need to be reloaded.
 
-93
-
 <!-- page 95 -->
 
 #### The War of Ideals and the Trials at Gnosi
@@ -3123,8 +2943,6 @@ Upon reaching the capital planet, the rules changed. Ghibelline had come into po
 destroyed physical matter with sound, and
 
 turned the Guelph soldiers into puppets of
-
-94
 
 the Ghibellines began to shatter the Guelph lines. Though the Guelph arsenal was more powerful, it required human elements, which were capable of being turned against their own. The Pit-Lord, sensing that the tide could turn, led an assault on the palace to remove his disloyal family from power. His initial attack breached the palace walls, only to find that Lady Meinloka lay in wait for him. Many say that he was betrayed from within, but the Ghibellines claim that it was superior force of arms that allowed them to capture the Pit-Lord and remove him to the remote island nation of Gnosi.
 
@@ -3188,8 +3006,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Move: 2/4/6/12 Wounds: 14 Armour: Rotting mesh (4 All) Total TB: 6 Skills: Awareness (Per), Common Lore (Guelph) (Int), Dodge (Ag), Intimidate (S), Survival (Per). Talents: Betrayer, Cold-Hearted, Die Hard, Jaded, Nerves of Steel, Pity the Weak, Resistance (Poison, Disease, Shock), Shock Weapon Training, Solid Projectile Weapon Training. Traits: Fear (1), Regeneration (1), Unnatural Toughness (2). Weapons: Hand Cannon (Pistol; 35m; 1d10+4 I; Pen 2; S/–/–; Clip 5; Rld 2 Full), Electrified Bludgeon (Melee; 1d10+6; Pen 0; Shocking). Gear: Two clips of ammo.
 
-95
-
 <!-- page 97 -->
 
 ## DAEMON ENGINES
@@ -3222,8 +3038,6 @@ Daemon Unbound!: The attack is strong enough that the bindings are completely un
 
 10+
 
-96
-
 <!-- page 98 -->
 
 Daemon Engine Traits
@@ -3250,8 +3064,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Move: 10/20/30/60 Wounds: 45 Armour: Machine (16 All) Total TB: 12 Skills: Awareness. Talents: Ambidextrous, Independent Targeting, Two- Weapon Wielder (Melee, Ranged). Traits: Daemonforge, Daemon Engine (7), Fear (3), Machine (16), Quadruped, Size (7),Unnatural Strength (6). Weapons: Forgefiend Options (choose one): • 2 Ectoplasma Cannons (Heavy; 200m; S/-/-; 3d10 E; Pen 10; Blast [3], Devastating [3], Overheats). • 2 Hades Autocannons (Heavy; 300m; 3/6/12; 3d10+8 I; Pen 6; Devastating [4], Storm). Maulerfiend Options (choose one): • 2 Power Fists (Melee; 2d10+11 E; Pen 9; Power Field, Unwieldy) and Magma Cutters (the Maulerfiend’s melee attacks inflict an additional 1d10 Damage and gain the Flame Quality). • 2 Power Fists (Melee; 2d10+11 E; Pen 9; Power Field, Unwieldy) and Lasher Tendrils (whenever an attack would inflict more than one hit on the Maulerfiend, it inflicts only the first hit instead; any hits beyond the first are negated).
 
-97
-
 <!-- page 99 -->
 
 #### Plague Towers
@@ -3259,8 +3071,6 @@ Move: 10/20/30/60 Wounds: 45 Armour: Machine (16 All) Total TB: 12 Skills: Aware
 While many warlords prefer to lay waste to a planet from orbit, some prefer to make an example of their conquests. Disciples of Khorne and Nurgle usually follow this path, and while Khorne usually prefers large-scale battlefields where blood flows freely and skulls are piled, Nurgle’s followers have a unique reputation for laying siege to a population where it thinks it is safest. At the height of these sieges, Plague Towers are an all-too common sight; looming, rolling battle-towers from a long-dead age, covered in flayed human skin, and carrying disease and filth. Created from a massive pustule summoned by sorcerers or Warpsmiths upon their arrival, these hulking creations are filled with the gifts of Nurgle, ready to be bestowed upon new hosts.
 
 Armed with two conventional wall-breaching Demolisher Cannons, the plague tower has little difficulty shattering a city’s defences. The two unique weapons, the Bile Cannon and Plague Mortar, however, are the key elements to the success of this device. The Plague Mortar lobs shells tainted with contagion as it rolls toward its target, sowing slow death among the population that is not killed outright. The Bile Cannon is designed to rid the initial breach of defenders by blasting them with a foul stream of pus and ichor. Those not instantly killed are covered in oozing rashes and sores as the corrosive liquid works its way through armour. The towers also serve as transports for large numbers of crazed followers. It is no wonder that these hulking engines of war are often seen as harbingers of a grisly end.
-
-98
 
 #### Plague Tower (Master)
 
@@ -3304,8 +3114,6 @@ The majority of those who speculate on the nature of the planet maintain that th
 
 Darker tales whisper of an entire civilization lying crushed beneath the flesh, patiently awaiting an intrepid champion who will tear a bloody hole in the planet to discover its ancient secrets. If, indeed, the ruins of a primeval society lie within the embrace of the Writhing World, it might well be the bodies of the countless millions that contribute their feculent flesh to the fetor that greets visitors, feeding the lazy creatures of the world.
 
-99
-
 <!-- page 101 -->
 
 The darkest legends talk of the birth of a great being, a Greater Daemon or a Daemon Prince, perhaps. The myths surrounding this belief are varied and contradictory. Some say the planet was forever altered at the moment of Apotheosis. Others that the planet is a living creature, summoned into existence to devour the remains of the godling’s birth. The vilest tales of the Sorcerer-Kings and Biomancer Lords imagine the blessed entity itself, in the moment of its unholy ascension, being cast into the ultimate curse of cosmic spawndom for some horrific failing, becoming the very planet itself.
@@ -3313,8 +3121,6 @@ The darkest legends talk of the birth of a great being, a Greater Daemon or a Da
 Any of these tales could explain away the ecology of the planet and the stench of the atmosphere, but all leave even darker mysteries as to what might be found at the planet’s core. What is not in contention, however, is the veritable explosion of life that crawls across the surface and swarms in the skies overhead.
 
 The surface of the Writhing World teems with the full array of vermin and carrion eaters one would expect feasting upon a ripe and bloated corpse, albeit versions too massive and grotesque to be accurately described with words alone. Enormous beetlecreatures push their way across the cilia plains, grazing upon the wriggling flesh with mandibles sharp enough to cut through the body of a fully-armed Renegade. Swift, scythe-legged Magna- Lice haunt the tendril forests, feeding off the flushed meat of the planet’s surface as well as any vermin or human they are able to run down. Crevasses and wrinkles are filled with the writhing larvae of the planet’s most famous denizens, the giant bottle flies that make up the Great Swarms swirling across the sky.
-
-100
 
 Haunting the shadowed depths of the bile seas are enormous, sleek-bodied creatures that skim through the gelatinous fluid, propelled along with the graceful, sweeping motions of their bladed limbs. These insectile behemoths, often the size of void-fighters, are rarely seen as they lurk within the deepest, most dense folds of the seabed. However, the native huskmen of the Writhing World have learned caution when crossing these bodies of oily liquid, lest their callous-boats be overturned, and they find themselves dragged down into the tepid depths.
 
@@ -3348,8 +3154,6 @@ There has been a great deal of speculation among the beings that concern themsel
 
 Many secret-hunters believe that the truth of the Writhing World’s genesis can be found buried beneath the surfaces of one moon or another. The possibility that each worldlet holds a piece of that ancient puzzle has not been lost on the treasure-seekers, either. Other theories speak of ancient sources of power, either sidereal or sorcerous, hidden within the ancient strongholds. Such sources of power would go far to explain the often sudden rise to power of Biomancer Lords when such a conversion occurs. True dreamers speculate that the largest secrets of these dread lords are to be found
 
-101
-
 <!-- page 103 -->
 
 somewhere on their orbiting citadels. Whether these answers might address the bloated fly clouds of the planet, or the creation and control of the infamous Crawling Citadels, or of mysteries even darker of nature, has never been resolved. All that is truly known is that the Biomancer Lords hold control of their moons with all the tightness of a death grip, and hold their secrets closely even unto death.
@@ -3361,8 +3165,6 @@ Graven, the largest moon orbiting the Writhing World, is claimed by the longest-
 Cord Cantric, Lord of Daedelon, is easily the most destructive, violent, and aggressive of the Biomancer Lords. Lord Cantric claimed the equatorial region of the planet over one hundred years ago, and has not attempted to encroach upon the realms of either Adipose Rex or Lady Aefluvia in all that time. The warmest region of the planet is host to the most aggressive tribes of huskmen, and Lord Cantric has been known to test his creations by engineering massive conflicts among the tribes, and then introducing his creatures and diseases into their midst. The moon Daedelon is completely covered with murky, shallow water and high-reaching, spindly trees. Swarms of flies, smaller cousins to the giant specimens on the planet below, fill the air, fouling the intakes of craft that attempt to land, and making breathing a noxious chore. Cord Cantric’s Fortress of Suffiar reaches out from the shadowy depths and plunges thin, spine-like towers into the lowering sky overhead.
 
 The newest Biomancer Lord to rise to prominence upon the Writhing World was Yufreth of Tidec, Lord of Tabelar. Yufreth descended upon the planet alone and unarmed and was immediately accepted by Lord Huwaith Ouse of Tabelar as an apprentice. It is unknown why the recalcitrant old man
-
-102
 
 was so quick to bring an unknown newcomer into his retinue, but there is no disputing that fact. Yufreth assisted the old Biomancer Lord with several massive enterprises, including the construction and arming of a new, larger Crawling Citadel. Soon after the completion of the behemoth, however, Lord Huwaith disappeared. There were no rumours of a struggle of any kind, nor signs of battle or any other violence. Huwaith was gone, and Yufreth repaired to the old man’s lunar sanctuary of De’trop on the mouldering wastes of the moon Tabelar. When he returned, he was the undisputed fourth Biomancer Lord, and ruler of the northern polar regions. Yufreth has not spoken to any outsiders since his rise to power, and has spent most of his time bringing the few tribes of huskmen acclimated to the cold of the north under his sway.
 
@@ -3416,8 +3218,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 4/8/12/24 Wounds: 60+ Armour: None Total TB: 8 Skills: Awareness (Per), Dodge (Ag) +20. Talents: None. Traits: Bestial, Daemonic (2), Dark-sight, Flyer (4), From Beyond, Unnatural Toughness (6), Size (2), Swarm, Vectors of the Plague God’s Mirth†. †Vectors of the Plague God’s Mirth: Whenever this creature hits with a melee attack (regardless of whether or not it inflicts Damage), the target must make a Challenging (+0) Toughness Test. If the target fails, he must roll on Table 2–1: Boons of the Plague God (see page 40) and immediately apply the results. Non-living creatures (and creatures immune to disease) are immune to this effect. Weapons: Infectious Maw (Melee; 1d5–3; Pen 0). Gear: None.
 
-103
-
 <!-- page 105 -->
 
 ## HINDRANCE
@@ -3435,8 +3235,6 @@ Hindrance’s planetary system lies directly in the path of a notorious Warp-cur
 The system consists of a dim brown dwarf star, then Hindrance itself, a sickly desert world, and Hindrance’s two moons, Alactia and Megaria. The nameless star emits a bruised, guttering light and enough heat to provide a narrow habitable zone. Hindrance and its moons float within this zone, locked in a tight, almost inconceivably complex orbit. All three intermittently wander through the pale un-light of the Black Gyre’s current, which pours slowly around and between them, flowing in an eerie and unpredictable cascade of unfathomable energies. Where these energies touch each world they scour and blast them, taking the form of great storms that crawl slowly across the surface.
 
 Those entering the Hindrance system from space, whether by accident or design, find themselves challenged upon approach by a small but potent fleet of battered system monitors and light raiders operating from the rusted moon of Alactia. This fleet, known as the Septet, is unusual within the Screaming Vortex for its ostensibly casual attitude towards interlopers. Typically, visitors are hailed in a benign, worldly, and friendly fashion in the name of the Lord of Decay and invited to state their business. Anything short of an expression
-
-104
 
 of devotion to Tzeentch or an outright declaration of an intent to attack the Septet, Hindrance, or its moons is met with a hearty welcome to the system and a cheerful declaration that the travellers are free to partake in all that Hindrance and its environs has to offer. The Septet will escort visitors to any destination within the system, though they themselves will steer clear of entering the orbit of the black moon, Megaria.
 
@@ -3474,8 +3272,6 @@ There are certain sites which act as nexuses for these peripatetic lepers; parti
 
 The town is composed of temporary dwellings constructed with whatever material the Nurg Culti had to hand when they arrived. As such it is a patchwork shantytown, a cluttered and messy place thrown together haphazardly. Tents are the most common form of accommodation, though shacks built from crates and improvised caravans made from bones are also often seen. Pusula is built on a single dust track “street” over a pair of ancient rusty shipping containers of Imperial manufacture, which have been buried beneath the gritty desert sands. These containers are used as septic tanks for the town, though they double as shelters when the Warp-tainted storms pass by, obliterating everything on the surface. Most would find the idea of being confined neck deep in ordure for days on end with hundreds of others in a tiny underground space utterly appalling, but to the Nurg Culti of Pusula, this is regarded as an amusing diversion, a potential anecdote to regale fellow travellers with on some future occasion. Indeed,
 
-105
-
 <!-- page 107 -->
 
 some speak highly of the experience, referring jocularly to “taking the waters on Hindrance” as if they had visited some famed spa on an exotic Imperial paradise world.
@@ -3491,8 +3287,6 @@ A rich oral tradition is emerging among the cultists of Nurgle who visit Pusula.
 It is now traditional for those Plague Cultists who visit Hindrance to take three steps in their pilgrimage to the planet. Firstly, they must arrive and listen to the legends of those who have travelled into the wastes of Hindrance before them. Secondly, they must then themselves take a pilgrimage into the deepest deserts themselves, in order to commune with the desolate, entropic heart of Nurgle himself. Finally, those who survive this journey (and most do not) must return to Pusula and pass on both what they have learned and what they have been infected with.
 
 The tattered pilgrims of the Plague God are drawn to Hindrance by the belief that there is an intensely symbolic and magically significant link between the planet and Nurgle himself. They see his rotting hand everywhere in the world; in the constant scouring and destruction of the Warp-storms, in the crumbling of the mountains to desert. They believe that Hindrance is an entropic paradise, a world that decays endlessly, a place of divine judgement, punishment, and teaching where Grandfather Nurgle tests the faith of his followers. Those who truly wish to commune with their dark god must travel here and journey to the heart of the deepest Warp-scoured
-
-106
 
 wastes, there to experience dreams and visions that illuminate their master’s plans for them. They believe that here Nurgle either sadly chides his errant children for their failings before magnanimously setting them back upon the path to glory, their sins forgiven, their faith having been tested and restored, or if their faith is weak, punishes them, blasting their souls and funnelling them directly into the Warp itself.
 
@@ -3524,8 +3318,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 2/4/6/12 Wounds: 45 Armour: None Total TB: 3 Skills: Awareness (Per), Heightened Sense (Sound). Talents: None. Traits: Dark-sight, Fear (2), From Beyond, Natural Weapons, Vectors of the Plague God’s Mirth†. Weapons: Rotted Fangs and Desiccated Talons (Melee; 1d10+2; Pen 0). Gear: Tattered rags and parched scraps of skin. †Vectors of the Plague God’s Mirth: Whenever this creature hits with a melee attack (regardless of whether or not it inflicts Damage), the target must make a Challenging (+0) Toughness Test. If the target fails, he must roll on Table 2–1: Boons of the Plague God (see page 40) and immediately apply the results. Non-living creatures (and creatures immune to disease) are immune to this effect.
 
-107
-
 <!-- page 109 -->
 
 #### The Broken Temple
@@ -3539,8 +3331,6 @@ The few survivors of this fevered death march describe how after what could have
 They tell of how, after journeying for a further age, they came to see in the distance what appeared to be some form of low building. As they approach, they realised that they were at a great distance from it, and that as such it was built on an impossibly titanic scale. Approaching the building over hours that eventually stretch into days, they finally are able to pick out its individual features.
 
 There are many different descriptions of the building, and the precise details vary for each teller, leading some to suppose that every cultist sees a different construction. Some describe fallen pillars hundreds of feet in circumference that would have reached kilometres into the sky, supporting a roof that must have weighed more than most cities before its collapse. Others mention crumbling spires or domes; yet others talk of a single fallen ziggurat slumped under its own weight. However it appears physically to those who stagger back from the wastes, the building is invariably described as a “temple,” albeit one constructed on a scale which would dwarf all but the largest cathedrals of the Imperium’s Corpse- God. Apparently hewn from some black stone, the temple is always spoken of as broken and shattered, and all who have seen it agree that it continues to crumble and disintegrate before their very eyes, with some architectural feature sliding away to oblivion as they approach, or with a constant rain of slates or bricks falling from some obscure corner. This “Broken Temple,” as it is known, sits at the heart of the eye of the vast storm which whirls around it.
-
-108
 
 #### The Embodied Fury of the Gods
 
@@ -3572,8 +3362,6 @@ Finally, they gleefully divulge that their portly saviour ultimately revealed hi
 
 Those who complete this final trial are surely the favoured of Nurgle, and rank among the most devout of his servants. No one knows what happens to those who fail his tests, though it is likely that their bodies rest on Hindrance forever as piles of dust-coated bones within the deep desert, their souls screaming eternally in the insane eddies of the Black Gyre.
 
-109
-
 <!-- page 111 -->
 
 ## MEGARIA
@@ -3599,8 +3387,6 @@ However, for those who worship Nurgle, it is yet another holy place, symbolic of
 The third major body of the Hindrance system, Alactia, is famed across the Screaming Vortex as “the junkyard moon.” From space, its pitted and rusting iron surface resembles an overripe, rotting, orange-coloured fruit, surrounded by buzzing insects. These “insects” are in fact the mercantile fleets of the Dark Tech-Priests of Alactia, the Magi Morbos, who, from small beginnings, have built their world into a minor regional power.
 
 Alactia is the most habitable of the three realms of the Hindrance system, though this is hardly a proud boast given the generally inhospitable nature of its terrestrial bodies. It bears a thin, acrid atmosphere that can sustain human life of a kind, and it lacks the vicious Warp-driven storms of Hindrance or the crushing gravitational field of Megaria. The surface of Alactia is, save for a few denuded landing fields serving as rough and ready starports, entirely covered in a
-
-110
 
 blanket of rusting mechanical devices, stacked into towers hundreds of feet high. The moon brims with decrepit mechanical equipment scavenged by the Magi Morbos from sources across the Screaming Vortex and the Koronus Expanse. There are small, hopelessly polluted seas, tainted with runoff chemicals leaking from the vast graveyard of broken vehicles and machines piled along their shores. These seas now only serve to create a sickly precipitation which coats the entire surface of the moon in a veneer of grimy rust.
 
@@ -3642,8 +3428,6 @@ These brain-gorged scions of disease embody the most potent psychic abilities gr
 
 The Daemons of the Master of Pestilence arise from these ritual piles of discarded humanity, fully materialised in all their putrid glory. This blasphemous practice has gone on for centuries and now the Plague Lord’s Warp-children wander the endless mud flats of Mire, spreading the few diseases not already shared by the tribes of Mirens that fiercely protect their tumultuous territories.
 
-111
-
 <!-- page 113 -->
 
 #### Virulous
@@ -3653,8 +3437,6 @@ If it could be said that Mire had a capital, Virulous would be it. Situated in t
 The Keisari of Virulous grew fat on the brains of every corpse that fell near his tribe, gorging himself for decades on the neural delights of thousands of Mirens. As the population of his city grew, so did the presence of Daemons on Mire. Now dozens of Plaguebearers, Nurglings, Beasts of Nurgle, and Rot Flies roam outside of the haphazard settlement, ensuring that the collected dead are brought to the Keisari for consumption. The ultra-potent Priornite has come to resemble the Plague Father; a rotting collection of fatty tissue ripe with disease and infections, his incredible psychic powers amplified by the disgusting nutrient paste developed only for his consumption. The valuable brains of any corpses that fall in Virulous are gathered together in a massive vat of peculiar liquids, providing the Keisari with mental nourishment.
 
 Virulous is an especially dangerous place, a world where dog literally eats dog, or where they would if they hadn’t long ago been eaten by the mutated string of humanity that calls Mire home. The rare establishment of civilised intent can be found, but most Mirens believe them to be haunted. Ultimately, few ever intend to find themselves on Mire, and fewer still stay any longer than absolutely necessary.
-
-112
 
 The Keisari knows of nearly all that happens on Mire (which is fairly little), absorbing all the knowledge within the minds of those he consumes. There are scores of rumours that travel to and fro in Virulous (most of them about potential sources of food) but few hold any truth. One that has interested the Keisari for some time is the local legend of a death vault in the collapsing mud caverns a few days travel from the settlement. If there is any veracity to the tale, a Warp-sustained strain of the Life-Eater Virus, suspended in a bubble of time that has extended its lifespan a billion-fold.
 
@@ -3700,8 +3482,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 2/4/6/12 Wounds: 14 Armour: Rotting Skin Robes (2 All) Total TB: 6 Skills: Awareness (Per), Dodge (Ag) +10, Forbidden Lore (Nurgle) (Int) +10, Psyniscience (Per) +10. Talents: Psy Rating (3), Resistance (Poisons). Traits: Psyker, Regeneration (1), Toxic (1), Unnatural Toughness (2). Weapons: Rotmind Rod (1d10+5 I; Pen 3; Force, Toxic (7)). Psychic Powers: Field of Pestilence, Inviolable Flesh, Nurgle’s Rot (see pages 215–216 of the Black Crusade Core Rulebook).
 
-113
-
 <!-- page 115 -->
 
 #### Lutomorbus
@@ -3721,8 +3501,6 @@ Movement: 5/10/15/30 Wounds: 120 Armour: None Total TB: 15 Skills: Awareness (Pe
 #### Beast of Nurgle
 
 These bulks of festering Daemon-flesh are barely more intelligent than Chaos Spawn, but equally as playful as their diminutive cousins. They ooze across the battlefield, gleefully wrestling the nearest opponent; once they have succumbed to affliction or been crushed to death, the Beast of Nurgle moves to the nearest target to resume its ghastly sport.
-
-114
 
 #### Beast of Nurgle (Elite)
 
@@ -3758,8 +3536,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 6/12/18/36 Wounds: 40 Armour: None Total TB: 12 Skills: Awareness (Per) +20, Dodge +20, Psyniscience (Per) +10, Scholastic Lore (Numerology) (Int), Speak Language (Any One, Miren) (Int). Talents: Crippling Strike. Traits: Daemonic (5), Dark Sight, Fear (4), Flyer (6), From Beyond, Natural Weapons, Toxic (4), Unnatural Strength (3), Unnatural Toughness (2), Warp Instability. Weapons: Plague Sword (1d10+11 R; Pen 4; Balanced, Toxic [4]), Pestilent Proboscis (Ranged; 30m; S/–/–; 1d10+4 I; Pen 2; Pestilent Slime†, Toxic [4]). Infected Wounds: Whenever a target fails the Toughness Test from the Toxic Quality of a Plague Drone’s attack, the target also suffers 1d5 Toughness Damage. †Pestilent Slime: When the Plague Drone inflicts Damage (after reductions for armour and Toughness Bonus) with this weapon, the target also suffers 1d10 Toughness Damage. Daemonic Presence: All enemies within 30 metres of a Plague Drone suffer a –20 penalty to Willpower Tests.
 
-115
-
 <!-- page 117 -->
 
 #### Abcellyoth, Herald of Nurgle
@@ -3775,8 +3551,6 @@ WS BS S T Ag Int Per WP Fel Inf
 7 14 62 34 54 61 52 34 43 52 34 5 2
 
 Movement: 5/10/15/30 Wounds: 30 Armour: None Total TB: 12 Skills: Awareness (Per) +10, Dodge (Ag) +10, Psyniscience (Per) +10, Scholastic Lore (Numerology) (Int), Speak Language (Miren) (Int). Talents: Crippling Strike, Swift Attack. Traits: Daemonic (6), Dark-sight, Fear 4, From Beyond, Natural Weapons, Sickly Influence†, Toxic (4), Unnatural Toughness (2), Unnatural Strength (2), Warp Instability. Weapons: Claws and Teeth (1d10+7 R; Pen 5; Tearing, Toxic [4]), Daemonic Vomit (Pistol; 77m; 2d10+5 I; Pen 4; Toxic [5]). Daemonic Presence: All enemies within 20 metres of Abcellyoth suffer a –20 penalty to Willpower Tests. Cloud of Flies: Abcellyoth is composed, of and constantly surrounded by, thick clouds of insects. These noxious vermin provide the Daemon with 7 Armour Points of Cover (which fully regenerate at the beginning of each of its Turns). Abcellyoth can see clearly through this barrier and suffers no penalties from the Cloud of Flies. Nurgle’s Rot: A Herald of Nurgle may call upon the Great Corruptor as a Half Action, manifesting this power as though he was a psyker. As a Daemon, a Herald of Nurgle never rolls on the Perils of the Warp but lacking mortal psyker abilities, it always manifests this ability as a Psy Rating 3 effect that requires a roll on the Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook). The
-
-116
 
 Herald of Nurgle itself, however, is never subject to any negative effects from such rolls. When activated, this power nullifies the Cloud of Flies ability for one Turn as the vermin all swarm Abcellyoth’s target to dispense the Plague Lord’s horrid “blessings.” †Sickly Influence: Any creature that is struck by Abcellyoth’s Vomit, Nurgle’s Rot, or melee attacks must make a Difficult (–10) Toughness Test or suffer a –20 penalty to all Tests to attack Abcellyoth until the end of its next Turn.
 
@@ -3818,8 +3592,6 @@ An enduring tale within the Vortex tells of a great champion known as Khander Mi
 
 To most within the Vortex, the Frozen Heart is a lurking terror, an undiscovered jewel, and the true axis of the Warp’s power. Most know that reaching it alive is all but unachievable, and that reaching it with any shred of sanity is impossible. Yet many have tried, each would-be champion fuelled by the tales of endless riches, unlimited power, and the promise of the great unknowable dynamo—a mythical relic of such unfathomable potency it could decide the fate of a billion billion souls.
 
-117
-
 <!-- page 119 -->
 
 #### Uncontrollable Calm
@@ -3831,8 +3603,6 @@ Rumours persist that the deeper one delves into the Vortex, the more stable the 
 As the Frozen Heart turns, so too does the power of Tzeentch reach out to shape and cleanse the previous day’s destruction, debauchery, and decay. Within this glittering realm of endless possibilities and shifting architecture, the Changer of Ways weaves new life into the world. Horrors cavort as the ground at their feet heaves and splits with Tzeentch’s fleeting desires, and great crystal palaces rise up from the sludge left in Nurgle’s wake. Impossible Daemon-plants sprout beside flowing lakes of multicoloured water as Screamers glide among the grasping branches. Mutants of all descriptions parade across the Architect of Fate’s domain, their God’s insatiable need for change wracking their bodies with boundless transformations. Daemonic sorcerers and colossal Flamers launch streams of ever-shifting energy across the kaleidoscopic skies.
 
 Despite the celebration of Tzeentch’s power, the Realm of Creation remains lethal to those opposed to the Great Conspirator, and his multi-hueed armies rush to cast aside the forces of Nurgle and claim new territory to renew and evolve. The denizens of Tzeentch’s domain also fight a constant battle
-
-118
 
 #### The Shackled Prince
 
@@ -3860,8 +3630,6 @@ Like a hungry beast starved of nourishment, Nurgle’s pawns fall upon the lands
 
 For the brief time that Nurgle holds sway, the lands under his control remain still. Diseases brew and spread as putrefaction renders everything created and destroyed during the previous cycles to sludge. The joyous laughter of Nurgle’s servants and the buzz of billions of flies fill the air. Only those truly dedicated to Nurgle survive in such a corrupted place, with Tzeentch alone holding the power to create life from such overwhelming stagnation and death as the cycle begins anew.
 
-119
-
 <!-- page 121 -->
 
 #### Maddening Heights
@@ -3883,8 +3651,6 @@ Movement: 9/18/27/54† Wounds: 35 Armour: None Total TB: 12 Skills: Athletics (
 #### Bloodbeast (Khorne)
 
 Enraged creatures of pure muscle and sinew, Bloodbeasts seek only to devour and destroy; anything to please the god that abandoned them. Talents: Flesh Render, Frenzy, Lightning Attack. Traits: Brutal Charge (6), Natural Armour (6).
-
-120
 
 #### Painleech (Slaanesh)
 
@@ -3932,8 +3698,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 2/4/5/12 Wounds: 3 Armour: None Total TB: 5 Skills: Awareness (Per) +20. Talents: Fearless, Takedown. Traits: Burrower (4), Critical Mass (Horde Only)†, Daemonic (3), Deadly Natural Weapons, Fear (2), From Beyond, Size (2), The Stuff of Nightmares, Warp Instability. Weapons: Tiny Claws and Mouths (Melee; 1d10+2 R; Pen 2; Corrosive, Crippling [2]). †Critical Mass: At the beginning of each Round, the GM rolls 1d10 and adds that to the Gibbering Mass Horde’s current Magnitude (if it is being used as a Horde). This can increase the Horde above its starting Magnitude. If the Gibbering Mass Horde’s Magnitude ever exceeds double its starting value, the entire Horde dissolves into the ground, covering an area 20 metres in diameter. Any creature that begins its Turn in this area suffers 2d10 Impact Damage, ignoring armour. †Gibbering Masses are intended to be used as a Horde, as described on page 348 of the Black Crusade Core Rulebook. The profile above represents a single creature.
 
-121
-
 <!-- page 123 -->
 
 #### Grim Guardians
@@ -3941,8 +3705,6 @@ Movement: 2/4/5/12 Wounds: 3 Armour: None Total TB: 5 Skills: Awareness (Per) +2
 Records scattered across the Vortex claim that deep within the Frozen Heart lays a device of immense power. Spoken of as some unknowable dynamo, many believe it keeps the Vortex moving and that without it the Vortex would burn itself out in moments. Like the Frozen Heart itself, even the most oftrepeated tales contradict one another with some claiming the dynamo is an ancient machine of alien construction, while others describe it as the first Daemon Engine, infused with the power of four warring Greater Daemons. Others insist the Warp itself created the device, and that it is a mighty Chaos jewel unattainable by mortal hands—a glittering reminder that the true extent of divine power ever hangs just out of reach of all mortals who seek to claim it. Still more wicked whisperers postulate that it is a test, a challenge put forth by the Chaos Gods to their followers, with one simple goal: to winnow the weak from the strong, and give aspiring champions a rock upon which their limitless desires can crash, an unforgiving cliff that shatters their bodies and souls. Whatever this unhallowed relic truly is, tens of thousands have died in its pursuit, and none can claim to have ever laid eyes upon it and lived to reveal its nature.
 
 Despite the contradictory tales, one common thread runs among them. Many tales of glory and doom point towards the Frozen Heart’s southern pole as the entrance to wherever the dynamo exists, and almost every tale recounts the terrifying wardens that converge on all who dare approach this entryway. Described by the inhabitants of the Screaming Vortex as restless ghosts or ætheric echoes of aeons long-past, these shadows take the form of fallen heroes and damned heretics. Silent, implacable, and seemingly unstoppable, they power towards their victims and leave nothing behind except the eternally resounding screams of the dead.
-
-122
 
 #### Shadow Host (Elite)
 
@@ -3990,8 +3752,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 4/8/12/24 Wounds: 12 Armour: Grisly Hides (All 2) Total TB: 3 Skills: Athletics (S), Awareness (Per) +10, Charm (Fel) +10, Commerce (Int) +30, Common Lore (Screaming Vortex) (Int) +30, Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Daemonology, Mutants, Pirates, The Warp) (Int) +20, Interrogation (WP) +30, Intimidate (S), Scrutiny (Per). Talents: Jaded, Technical Knock. Weapons: Sword (Melee; 1d10+4 R; Pen 0; Balanced), Scrap-Gun (Basic; 25m; S/–/–; 1d10+7 R; Pen 0; Crippling [1], Inaccurate, Primitive [7], Unreliable).
 
-123
-
 <!-- page 125 -->
 
 #### Escaping the Lower Vortex
@@ -4014,8 +3774,6 @@ Burning Vengeance
 
 The Heretics that survive the experience gain 2d10 Infamy and the Hatred (The Imperium) Talent, covering all Imperial institutions (Adeptus Astartes, Imperial Guard, and so on). Like a dream, the Heretics should remember almost nothing of their ordeal within the Spiral. Attempts to remember require a Hellish (–60) Intelligence Test, and the GM chooses what part of the ordeal the Heretic remembers. Heretics with the Trade (Remembrancer) Skill gain a +30 bonus on this Test. The GM should make it clear that the ordeal within the Ascendant Spiral changes some of the Heretics’ core motivations. Although unexplainable, the Heretics’ primary goal should change to the destruction of the Imperium and their actions and plans from this point forward should reflect the desire to head out into the galaxy and slaughter the False Emperor’s minions for the glory of Chaos.
 
-124
-
 <!-- page 126 -->
 
 ### GM’s Brief • Decay • Death • Rebirth • The Wages
@@ -4035,8 +3793,6 @@ The Heretics that survive the experience gain 2d10 Infamy and the Hatred (The Im
 he Heart of the Vortex is a Black Crusade adventure in which the Heretics travel to the planet of Mire and face the judgement of the Plague God Nurgle. The adventure explores the themes of decay, death, and rebirth—the essential essence of this particular Ruinous Power. In order to earn the Plague Father’s blessings and progress on the Path to Glory to the very heart of the Screaming Vortex, the Heretics must face their greatest challenge yet. They must confront and overcome their own mortality to be reborn into the full grandeur of Chaos.
 
 The Heart of the Vortex presents the players with a particularly difficult challenge, one that they are unlikely to have faced before. For this reason, readers that might at some point in the future form part of a player group undertaking this mission should not read any further. This is, of course, true of all published adventures, but particularly so in The Heart of the Vortex, as Game Masters will discover within.
-
-126
 
 ## GM’s Brief
 
@@ -4070,8 +3826,6 @@ In the second part of the adventure, the Heretics are confronted with the ultima
 
 In short, the Heretics must die in order to be reborn, at which point the Game Master can conclude matters or, should he wish, make use of the rules for Apotheosis (see pages 63– 73) or Spawndom (see pages 120–121) found elsewhere in this volume. The Heretics’ ultimate fate depends on their actions, and the story that the GM and players decide to tell together.
 
-127
-
 <!-- page 129 -->
 
 ## BEGINNING THE ADVENTURE
@@ -4085,8 +3839,6 @@ of Excess, it might be that the Heretics are fresh from their encounter with the
 With Mire being so deep in the Screaming Vortex, this adventure is most appropriate to an established group of Heretics rather than one just starting out along the Path to Glory. Ideally, The Heart of the Vortex should be played at or near the end of a campaign, for it culminates in the Heretics potentially ascending out of the Screaming Vortex and launching a Black Crusade against the hated Imperium. Game Masters wishing to set the adventure earlier in a campaign will have to adjust events according to their intended narrative.
 
 It is also possible that new Player Characters are being introduced into an ongoing campaign, perhaps as replacements for Heretics that stumbled along the Path to Glory and lost their lives (or their sanity) in a previous adventure. In this case, with the campaign reaching its critical point the Game Master might like to consider allowing or encouraging players to select the Miren Death Priest Archetype (see page 38), and possibly allowing them to start at a higher level by allocating them additional Experience Points to spend at character creation. Exactly how much is up to the Game Master, but an ideal amount is probably just below the level of the lowest ranked Heretic in the group.
-
-128
 
 ## THE QUESTION OF CHAOS
 
@@ -4136,8 +3888,6 @@ Characters Dedicated to Nurgle While Nurgle’s blessed need no additional
 
 reasons to undergo the trials beyond those presented in the adventure, his adherents still have the opportunity to prove their dedication to the Plaguefather by persisting longer than any of their allies. By enduring the longest, the children of the Lord of All can reaffirm his supremacy during the final trial, demonstrating that in the end, all must fade and rot in the face of their ruinous patron. Personal Goal: While Nurgle’s devout should know well that the trial in the Mire will be their mortal end, their patron also demands that they endure, and cling to existence for as long as possible. They must struggle even as they despair, and fight on to the bitterest of ends, dying with their god’s name escaping their lips as their death rattle. To glorify Nurgle, they must therefore outlive the pawns of the other Ruinous Powers, surviving blows that fell others and laughing in the face of injuries that would kill any other warrior. Additional Rewards: For each other Heretic involved in the final trial whom a Heretic dedicated to Nurgle outlives during the encounter, he gains 1 additional Infamy (to a maximum of 7) at the end of the encounter.
 
-129
-
 <!-- page 131 -->
 
 ## Part I: Decay
@@ -4149,8 +3899,6 @@ reasons to undergo the trials beyond those presented in the adventure, his adher
 hatever the exact circumstances of the Heretics’ arrival at Mire, they are immediately struck by the noisome nature of the place. Like all of the worlds of the Inner Ring of the Screaming Vortex, Mire exists in a strange hybrid state between reality and surreality. It is neither a true Daemon World nor a natural stellar body, and the very air and ground feels intensely wrong to the Heretics the moment they arrive. Mire has few permanent settlements and certainly no established port, and most of the natives are intensely fearful, or at least distrusting of outsiders. Those that do not display such reactions are the truly dangerous ones: either Priornites or their servants, or else the dread servants of Nurgle given temporary form by the taint in which the entire world is steeped.
 
 Because Mire has so few permanent settlements, the Heretics are assumed to arrive in a region that is typical of the surface. The following section presents a number of encounters that the Game Master can utilise as the Heretics explore the region in which they have arrived. The GM can use as many or as few of these encounters as he feels is appropriate, with the first part of the adventure concluding with the last, when the Heretics encounter the Priornite Thanator. At that point, the action moves on to the next part, potentially the climax of the entire campaign.
-
-130
 
 Before running this part of the adventure, it is recommended that the Game Master reacquaint himself with the setting information for the world of Mire given earlier in the book, with particular reference to the nature of the environment and the natives given there. To help set the tone, each of the events is described by a read aloud section, which the Game Master can use to assist the players in visualising the scene.
 
@@ -4210,8 +3958,6 @@ The exact form of the creatures closing in upon the Heretics is left up to the G
 
 The swarm begins closing in upon the Heretics as they pass through its territory, an area that extends for roughly 1 kilometre in all directions. Every 10 minutes or so of narrative time, have the Heretics make an Opposed Awareness Test (against the Swarm’s Stealth Skill). Success indicate that the Heretics become aware they are being tracked, while failure
 
-131
-
 <!-- page 133 -->
 
 results in them being caught unaware if and when the swarm attacks. Whenever one of these Tests is passed, each Heretic gains a positive modifier to his Agility Bonus equal to the Degrees of Success on the Test when calculating Initiative when the swarm attacks. If they fail the Test, the Heretics are automatically Surprised in the ensuing combat.
@@ -4233,8 +3979,6 @@ Marching ever onwards through the acid green fog, you grow aware of a low, sonor
 As you approach still further, you come upon the Daemon. It is a mound of decay, its form vaguely humanoid but its green flesh sloughing from it. Its head bears a single eye and one twisted horn, and its leering mouth is recanting the names of its master’s blessings with such joy that it grins and drools with each new utterance. At length, the Plaguebearer senses your approach, and slows its chant before falling silent.
 
 “Speak, mortals,” it says. “or depart my master’s domain.”
-
-132
 
 Exactly how the Heretics react to the ominous appearance of the Plaguebearer is up to the players. Those dedicated to Ruinous Powers other than Nurgle might be driven to attack it, while others might prefer to avoid contact entirely. Heretics possessed of the blessings of the Plague God might attempt to communicate with the Daemon in some manner and to some end, or even to turn it to their service, for a time at least. The details are left to the players to concoct and the Game Master to accommodate, or not, accordingly.
 
@@ -4282,8 +4026,6 @@ Exactly how the Heretics react is up to them, but clearly they would be foolish 
 
 Assuming that the Heretics follow the Thanator, it is time to move on to the second part of the adventure.
 
-133
-
 <!-- page 135 -->
 
 ## Part II: Death
@@ -4293,8 +4035,6 @@ Assuming that the Heretics follow the Thanator, it is time to move on to the sec
 –Death Priest Glug’frath, to Anoxon the Calculating I
 
 n Part II of The Heart of the Vortex, the Heretics engage with the Priornite Thanator, and are presented with the opportunity to attain in a single moment the power they have been seeking throughout their journey along the Path to Glory. The Thanator addresses them, informing them that he occupies a pivotal fulcrum in their fates, a vital junction in their journey. He acknowledges how far they have come along a path strewn with an
-
-134
 
 uncountable quantity of corpses left behind by others who have tried to travel the same route and fallen along the way. He warns them that further travel may only be undertaken at great cost, and that should they wish, they may turn around now and avoid that cost.
 
@@ -4356,8 +4096,6 @@ In treading the Path to Glory, some Heretics might wish to attain such power tha
 
 Some Aspiring Champions seek things others can never entirely understand, from secret knowledge to utterly forbidden sensation. In truth, even these things can be contextualised as simply steps along the Path to Glory, but the Priornite Thanator’s concern is that they do not reveal a fatal lack of ambition to reach the ultimate destination. The Thanator questions the Heretic, requiring him to explain the nature of these concerns and to explain what part they have to play in the attainment of the blessings of the Ruinous Powers. The Game Master should make a note of the Heretic’s answers and judge if they are suitably epic in scale before moving on.
 
-135
-
 <!-- page 137 -->
 
 ## THE COST
@@ -4377,8 +4115,6 @@ Only after the challenge is complete and the Heretic has given up his very life 
 The Thanator is suitably impressed with any Heretics who declare their intent to raise a Black Crusade against the Imperium, and states that the power needed to do so is within reach, for those who can prove they have the will required to lead such a massive endeavour.
 
 Heretics who declare their intention is to launch a Black Crusade must face the ultimate foes of the Ruinous Powers, albeit phantom conjurations of them summoned into unreality by the power of Nurgle. Compare the Infamy threshold set at the beginning of the campaign to the player’s current level. In the coming challenge, the group will have to face a number of Grey Knights equal to this figure, though they should not be forewarned of this fact. In the (albeit unlikely) event that the Heretics overcome all of these ultimate foes, the player declaring his ambition to launch a Black Crusade will be granted additional allies and resources as described later on.
-
-136
 
 #### Lord of the Screaming Vortex
 
@@ -4434,8 +4170,6 @@ of the character being tested, as
 
 detailed on page 136.
 
-137
-
 <!-- page 139 -->
 
 If a Heretic chooses gaining dominion as Lord of the Screaming Vortex, read or paraphrase the following aloud:
@@ -4451,8 +4185,6 @@ Those that declare their ambitions to achieve desires unknown harbour secret, al
 The Heretics must now face combat against a procession of xenos, drawn from the Black Crusade Core Rulebook (see pages 368–374) or any other Black Crusade supplement the Game Master has access to. In particular, Necrons, Harlequins, and Dark Eldar are all appropriate foes, the number determined by reference to the Infamy score of the character being tested, as detailed previously.
 
 The group now faces the challenge summoned by the ambition of the Heretic with the highest Infamy score. The first time this is done, read aloud the relevant scene setting text. As described in the read aloud, the Heretics’ surroundings suddenly shift, snatching them away to a new battlefield where they must face the foe determined earlier. For example, if the highest Infamy score in the group belongs to a Heretic who declared “Black Crusade” as his ambition, then the entire group finds themselves in the ruins of a vast, filth-ridden Basilica Imperialis, and must fight a number of Grey Knights equal to the difference between that Heretic’s Infamy score and the threshold set at the beginning of the campaign. The Game Master is free to run the combat however he wishes, for example, having the enemy
-
-138
 
 attack individually or in waves, engaging from a distance or charging headlong into close combat. The entire group fights, and while the enemy’s focus should be on the Heretic whose ambition is being tested, all are part of the trial.
 
@@ -4471,8 +4203,6 @@ This then, is death. Your Path to Glory ends here… Yet, you dwell still within
 Finally, when the Heretics have all been slain (or the GM otherwise ended the encounter), the adventure, and possibly the entire campaign, moves to its pivotal moment.
 
 Should he wish, the Game Master can impose a brief moment of reflection for players to consider the end their Heretics met. If it looks as if they have given up on their characters, the GM can remind the players that Nurgle is the god of death but also of rebirth. In him, hope and despair ever chase each other, each devouring the other’s tail in an endless cycle of demise and resurrection. This end is no more final than any other. Game Master should inform the players that the moment of judgement is now upon the Heretics, and that if they have proven themselves worthy of the blessings of the Chaos Gods, their characters can endure even the seemingly inevitable curse called mortality.
-
-139
 
 <!-- page 141 -->
 
@@ -4496,8 +4226,6 @@ At the last, you plunge headlong into the black, Frozen Heart of the Screaming V
 
 And then you awaken, upon the foetid soil of Mire. You have passed through the Frozen Heart of the Screaming Vortex. You are suffused with the raw power of that ultimate abyss, and nothing will ever be the same again…
 
-140
-
 ## CROSSROADS IN THE PATH TO GLORY
 
 Should any of the Heretics have earned sufficient Infamy to qualify attempt Apotheosis, the time to do so is now, as they awaken on the surface of Mire. The full rules for achieving Apotheosis can be found on pages 63–73 of this volume. One or more Heretics achieving the ultimate goal of an Aspiring Champion and achieving the higher state of existence that is a Daemon Prince would certainly make one of the most satisfying ends possible to a Black Crusade campaign, although the story need not end there. Should the Heretic fail, he might be transformed into a hideous Chaos Spawn and find himself at the mercy of his erstwhile allies, who might decide to keep it on as a pet or attack beast. Should he succeed, however, and yet retain some measure of care for the affair of mortals, the Imperium itself should tremble at the coming of a new and never-dying enemy. Should the Heretics have slain an excess of enemies during the final judgement, the Game Master should consider granting additional bonuses after the Apotheosis is complete, such as an additional gift or skill to reflect that character’s elevated status.
@@ -4514,8 +4242,6 @@ In the case of Heretics deciding that their rise to power amongst the warring ma
 
 Lastly, those Heretics who declared the ambition to gain less definable blessings, treasures, experiences, secret lore, or otherwise abstract rewards should have their desires granted, or at least built into the ongoing narrative of the campaign. In many cases, the Game Master can grant these straight away, as they are unlikely to be any more fundamentally gamechanging than achieving Apotheosis or launching a Black Crusade out of the Screaming Vortex. If a player is not yet ready to have his Heretic complete his story yet, then perhaps the Heretic could find some important hint about how to achieve his esoteric goal, or have his subconscious desires fulfilled but still not fully understand their meaning.
 
-141
-
 <!-- page 143 -->
 
 ## The Wages
@@ -4527,8 +4253,6 @@ Lastly, those Heretics who declared the ambition to gain less definable blessing
 –Srur Rustweaver, Sorcerer of Nurgle A
 
 s discussed at the beginning of the adventure, The Heart of the Vortex is one of four adventures published in this series of Black Crusade supplements, each dedicated to a specific Chaos God. It is likely that players have already completed the first three adventures and in doing so earned the blessings of Tzeentch in the Tome of Fate, Khorne in the Tome of Blood and Slaanesh in the Tome of Excess. Even if The Heart of the Vortex is not intended to form the climax of a campaign, the central themes of death and rebirth are central to the nature of Nurgle, the Plague God, and so it can be played at any time in the campaign should the Game Master wish to do so, albeit perhaps with some modification.
-
-142
 
 If The Heart of the Vortex has been completed as the fourth and final god-specific challenge, and assuming the Game Master has run other adventures between those presented in these four supplements, the achievements gained in previous encounters should be considered if the action is to continue, in particular if the Heretics intend launching a Black Crusade out of the Screaming Vortex.
 

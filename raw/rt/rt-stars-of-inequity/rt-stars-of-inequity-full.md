@@ -77,8 +77,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2012. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, the foregoing marks’ respective logos, Stars of Inequity, and all associated marks, logos, places, names, creatures, races and race insignia/ devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000–2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the Fantasy Flight Games logo are trademarks or registered trademarks of Fantasy Flight Publishing, Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-61661-594-9 Product Code: RT14 Print ID: 1551DEC12
 
 Printed in China
@@ -94,8 +92,6 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 What’s in this Book? ..............................................................4 Chapter I: World Generator Overview ..................................................................................7 System Creation ......................................................................8 System Features .....................................................................8 Star Creation ...................................................................... 13 System Elements ................................................................ 14 Planet Creation ..................................................................... 19 Environments ........................................................................ 24 Resources ............................................................................ 27 Native Species .................................................................... 34 Inhabitants .......................................................................... 39 Chapter II: Planetside Adventures Creating Planetary Encounters ........................................... 53 Profit Motive ...................................................................... 54 Encounter Sites ..................................................................... 58 Grave-Worlds and Ghost Ships ........................................ 58 Death Zones ....................................................................... 61 Lost Cities ........................................................................... 62 Alien Empires and Xenos Ruins....................................... 64 Xenoform Biome ............................................................... 66 Hidden Oases ..................................................................... 67 Caverns ................................................................................ 68
 
 Jungles ................................................................................. 68 Chaos-Scarred Regions ..................................................... 70 Ancient Warzone Regions ................................................ 70 Local Phenomena .............................................................. 72 Planetside Complications .................................................... 74 Treasure Generator ............................................................... 83 Explorer’s Equipment .......................................................... 93 Chapter III: Populating the Expanse Overview ............................................................................... 99 The Colonial Endeavour ...................................................100 The Initial Investment .....................................................100 Colony by Contract .........................................................100 Foundation ........................................................................101 Colonial Structure ..............................................................103 Colony Characteristics ....................................................103 Colony Types ...................................................................104 Colonial Leadership ........................................................106 Representatives .................................................................107 Colony Upgrades ...............................................................112 Infrastructure Upgrades ..................................................112 Support Upgrades ............................................................113 Calamity and Fortune ........................................................117 Outsourcing Objectives .....................................................120 Chapter IV: Factions of the Expanse Explorator Fleet KX–557.V .............................................125 Corsair-Captain Jalthas Mettiere ......................................128 The Freebooter Fleet of Kaptin Graffletz........................133 The Forsaken Kindred .......................................................137
-
-3
 
 <!-- page 5 -->
 
@@ -118,8 +114,6 @@ The World Generator is a resource that allows Game Masters to quickly create mem
 #### CHAPTER II: PLANETSIDE ADVENTURES
 
 Where Chapter I: World Generator focuses on creating massive areas, this chapter is dedicated to helping Game Masters tell stories of profit and peril on these worlds by giving them resources that can both lure their Explorers to these planets and vastly complicate matters once the intrepid seekers of wealth arrive. From Genestealer attacks to ancient, trap-laced ruins to hazards much stranger still, this chapter provides the seeds for countless tales of daring and greed.
-
-4
 
 #### CHAPTER III: COLONIAL ENDEAVOURS
 
@@ -146,8 +140,6 @@ Some of the adversaries presented in this volume are extremely dangerous individ
 –Last recorded statement of Lord-Captain Obadiah Cal (current whereabouts unknown) I
 
 t is every Rogue Trader’s sacred duty to expand the boundaries of the Imperium into those territories that do not recognise the dominion of the Emperor. This is a category that includes a regrettably large percentage of the galaxy, including tens of thousands of stars and planets. Across the galaxy, from the Eastern Fringe to the guttering embers of the Halo Stars, the fleets of Rogue Trader dynasties toil and strive to expand their domains and fortunes. By extension, they expand the frontiers of the Imperium they serve, carrying the Emperor’s Light into the void. Many such efforts have been focused on the Koronus Expanse since the first passage through the Maw, but only a tiny fraction of its secrets are known. Dozens of systems have been thoroughly catalogued by the competing dynasties or the Explorator fleets, but hundreds more only exist as long range flickers on a voidship’s auger arrays. The number that have yet to be found at all cannot even be estimated. The Disciples of Thule once devoted vast cogitator arrays to calculating the probable answer, but every time they neared
-
-6
 
 their conclusion, new variables pushed back their attempt. Some claim the effort is still ongoing, but most sources agree that the project was scrapped as a waste of resources after a century without conclusive results. Many of those who devote their lives to the mastery of the Expanse often divide it into a number of vast territories; more experienced explorers know that the stars do not acknowledge the attempts of mortals to name and categorise them, and make fewer assumptions. The area called the Heathen Stars holds all the lost colonies and degenerate realms of Mankind that the legends say, and more—but it is also home to countless worlds which no human has ever set foot upon. There are hidden paradise worlds in the Accursed Demesne, secrets undreamed of in the heart of Winterscale’s Realm, and perhaps even new systems being birthed amidst the Far Corpse Stars. That some think to understand such incomprehensibly huge reaches of space is as much a testament to Mankind’s arrogance as to the prowess of its astrocartographers. This chapter includes a number of tools to help detail these undiscovered secrets of the Expanse, and help Game Masters include them in their games of ROGUE TRADER. An interconnected set of random generation Tables allows Game Masters to procedurally create cohesive settings, from star clusters to planets. The World Generator rules draws on environmental, planetary, and system wide, with results on each level influencing each of the others. In this way, it moves from Systems, the vast areas in the thrall of a star, to Planets and other System Features to specific Environments and the phenomena, creatures, and societies that can be found inhabiting each one. This interconnected system allows GMs to create incredible amounts of detail from whole cloth, but it can also be used on a smaller scale. Each level on which the World Generator operates—System, Planet, and Environment—can be used to add additional details to an already developed setting. When used for this purpose, the World Generator can add another level to an existing element of the Koronus Expanse.
 
@@ -229,8 +221,6 @@ Countless species populate most environments capable of sustaining life. This se
 
 Where life can thrive, or at least cling on, it sometimes develops into sentience. The GM uses Table 1–26: Inhabitants to see what species dwell—or once dwelt—in this Environment (see page 40).
 
-7
-
 <!-- page 9 -->
 
 ## System Creation
@@ -240,8 +230,6 @@ Where life can thrive, or at least cling on, it sometimes develops into sentienc
 –Farseer Baluithe T
 
 he million worlds of the Imperium are spread across hundreds of thousands of star systems, each a lonely jewel, linked to its brethren in an intricate web across unfathomable distances. The maintenance and protection of this web is the duty of the Adeptus Terra and their agents, but its expansion is a task belonging to the great dynasties of the Rogue Traders. To fulfil this duty, they direct their attentions to those systems not yet known to the Imperium, assessing the resources there, and dispatching their agents to claim the best of these in the name of the Emperor of Mankind. Some solar systems are barely worthy of these attentions, holding no mineral wealth to mine or habitable worlds to colonise. Others seem to be nothing so much as vast treasure troves, ripe for the taking. Regardless of the initial impression, the most astute Rogue Traders thoroughly assess every system they pass through for any potential value or threat. Once a full catalogue of the system’s hazards, resources, worlds, and assorted miscellanea has been compiled, they move on to the next system, all the while iterating upon plans to make use of what they have found once they are able to bring the full resources of their dynasty to bear. Though the Koronus Expanse does not lack for lonely stars in the uncharted depths of the void, the majority of its stars and attendant systems share some measure of connection. Some systems are snared together by their mutual gravitation, and others orbit kindred stars birthed in the same massive upheaval. Even more physically distant systems can share a common resonance in the Immaterium, which eases navigation and travel between them. These linked systems are a boon to the Imperium’s expansion, whatever their nature. The Explorator fleets of the Adeptus Mechanicus often find that the common features of such regions aid their cataloguing immeasurably, and sometimes gain unique and valuable data from studying these phenomena. Rogue Traders, on the other hand, simply capitalise on the swifter, easier travel between the systems in such a set, ever aware of the age-old axiom on the conversion rate between time and Thrones. Within the territory controlled by the Imperium, such regions are usually the basis for designating subsectors, and provide the hearts of those subsectors that they do not make up entirely. Out in wilderness space regions like the Koronus Expanse, the nomenclature and designation is less standardised, where the boundaries are recognised at all. Rogue Trader vessels and Explorator Fleets are the most common source of new classifications, but each independent vessel or fleet is likely to have its own ideas on how to handle the matter. The great houses of the Navis Nobilite most likely have their own methodologies, but if so, they do not share them.
-
-8
 
 Table 1–1: System Features
 
@@ -277,8 +265,6 @@ are often closer to the mark than their tellers might realise. Though the undist
 
 • Add one Planet to each Solar Zone. • Planets within the System’s Primary Biosphere receive +1 to the result of the roll on Table 1–9: Atmospheric Presence and +2 to the result of the roll on Table 1–10: Atmospheric Composition (see page 21). • Planets in this System add +2 to the result of any roll they make on Table 1–12: Habitability (see page 23).
 
-9
-
 <!-- page 11 -->
 
 #### ILL-OMENED
@@ -286,8 +272,6 @@ are often closer to the mark than their tellers might realise. Though the undist
 There are places throughout the galaxy that are blighted by unseen forces, undetectable by the finest sensors the Adeptus Mechanicus can construct, unknowable to the calculations of their best cogitators, and even imperceptible to the Warpattuned eyes of Navigators. For whatever reason, some regions are simply cursed. Places truly bearing the mark of a curse are exceedingly rare. Still, for every such unfathomable anomaly, there are hundreds of clusters hanging under a shroud of legend and circumstance just as capable of ruining the fortunes of an unprepared Rogue Trader. Some of the most famous parts of the Expanse are little better understood than the eternal gloom of the Far Corpse Stars. For generations, they have been the subject of dread rumour sparked by the smallest scrap of charnel truth. Whole crews have mutinied upon hearing they were to embark for the Noctis Cluster, the Crimson Labyrinth, or the Silver Vaults. Despite all this, there are still many who are mad enough to brave the light of these stars in hope of vast treasures, or to drown out their baleful influence with the Emperor’s light. Some such efforts have been launched simply by the ego of a successful captain, who could not tolerate the idea that such a place was barred to him. Apply the following to Systems with this System Feature:
 
 • Any ship entering the System for the first time loses 1d5 Morale, unless one of the Explorers passes a Challenging (+0) Charm or Intimidate Test. If the nature and reputation of the System was known to the crew ahead of time, the Test difficulty and Morale loss for failure might be higher at the GM’s discretion. • All Morale loss suffered within this System is increased by 1, as the crew attribute whatever misfortune they suffer to the malevolent will of their surroundings. This does not apply to Morale lost for entering a System the first time (even the most fearful voidsman’s imagination can only concoct so many horrors!). • Any Fear Tests made within the System are made at an additional –10 penalty. In addition, if the GM deems the reputation of an Ill- Omened System to be true in some way, he can feel free to apply one or more of the following effects (or any suitably ghoulish alternatives): • When spending a Fate Point within this System, roll 1d10. On a 9, it has no effect. If it was spent to alter a Test in some way, it counts as the only Fate Point that can be used for that Test as normal, even though it had no effect. Void Born Explorers recover still Fate Points lost in this manner (thanks to the result of 9) as normal. • All Willpower Tests made within this System are made at a –10 penalty. • Whenever an Explorer would gain Insanity Points while within this System, double the amount of Insanity Points he gains. • Attempting to use Psychic Techniques from the Divination Discipline to gain information about the System or anything within it requires the user to pass a Difficult (–10) Fear Test before he can attempt the Focus Power Test.
-
-10
 
 #### PIRATE DEN
 
@@ -319,8 +303,6 @@ sentient xenos. During the Planet Creation process for this System, all Planets 
 
 Among the Imperial citizens privileged with the opportunity to consider matters beyond their own world, most are aware of some basic tenets about the way the void is made up. It is known to these erudite few that all planets orbit a star which is the centre of a vast system of other bodies, and that these systems are part of a larger galaxy, which is part of the manifest destiny of all Mankind. They know these simple truths because noble and trustworthy officials of the Imperium have told them so, well aware that spreading knowledge of the full complexity of reality would only cause trouble. Many star systems throughout the galaxy are themselves in orbit of a variety of bizarre phenomena, with little in common other than their incredible mass and gravity. Some orbital objects have long been familiar to Mankind, such as black holes and other artefacts of the life and death of stars. Others are known only by obscure classifications from the Dark Age of Technology, and many exist completely outside human understanding. Many of the most well-known and well-defined sub- Sectors and star clusters are centred around a noteworthy celestial object. These objects frequently serve the same purpose on astromantic charts and the secret rutters of the Navigator Houses as terrestrial landmarks might serve on a surface map.
 
-11
-
 <!-- page 13 -->
 
 When generating a System with a Stellar Anomaly, the GM should apply one of the following effects:
@@ -332,8 +314,6 @@ When generating a System with a Stellar Anomaly, the GM should apply one of the 
 All voidsmen worth the name are familiar with the unpredictable and often deadly consequences of Warp travel, and can recite all manner of prayers and superstitious charms to protect them from the wrath of the churning currents. To some of the more weathered among them, however, the klaxons and sirens of a straining Geller Field are almost welcome, compared to the idea of being caught in one of the “shallow” regions of the Sea of Souls. Travels across such regions often leave a ship becalmed in a sluggish current, unable to drop to realspace for fear of exiting inside a star or black hole, and equally unable to make progress towards a system to refill the dwindling supplies and stores. There are few fates more horrifying than a life spent adrift in the depths of the Warp. When generating this System, the GM should apply one of the following effects:
 
 • Travel to and from the System is becalmed. Double the base travel time of any trip entering or leaving the area. The time required to send Astrotelepathic messages into or out of the System is likewise doubled. In addition, pushing a coherent message across its boundaries requires incredible focus; Astropaths suffer a –3 penalty to their Psy Rating for the purposes of sending Astrotelepathic messages from this System.
-
-12
 
 In Systems that are fully becalmed, the GM can choose to apply one or more of the following effects as well:
 
@@ -373,10 +353,6 @@ Anomalous: The star is an unnatural outlier, shedding a strange light that behav
 
 Binary: The system is lit by not by a single star, but two or even more stars. Most binary systems are lit by stars of the same type, but some sets seem to be less well matched. Roll 1d10 to determine the nature of the set: On a 1–7, the stars are of the same type, while on an 8–10 they should be generated separately. Generate binary stars by rolling on this Table again, ignoring results of 9 or 10. Use the effect of the more powerful star to determine the size of Solar Zones, if there is variance.
 
-10
-
-13
-
 <!-- page 15 -->
 
 radiation also allows for unimpeded long range scans of the System. The furthest border of a System’s Outer Reaches is often called the halo, comprised of assorted interstellar debris, tangled in the edge of the gravity well. Each Solar Zone has a variable number of System Elements within it, generated from Table 1–3: System Elements. The number of features generated depends on the size of the Solar Zone. A Solar Zone of typical size generates 1d5 System Elements. However, the influence of the System’s Star, as determined on Table 1–2: Star Generation, affects the size of Solar Zones. When a Solar Zone is “Dominant,” it generates 1d5+2 System Elements instead of the normal amount. “Weak” Solar Zones generate 1d5–2 (to a minimum of 1) System Elements instead of the normal amount. A Solar Zone always generates at least one System Element (although this System Element can be a “No Feature” result).
@@ -386,8 +362,6 @@ Table 1–3: System Elements
 #### Inner Cauldron
 
 1d100 Roll System Element 01–20 No Feature 21–29 Asteroid Cluster 30–41 Dust Cloud 42–45 Gas Giant 46–56 Gravity Riptide 57–76 Planet 77–88 Radiation Bursts 89–100 Solar Flares Primary Biosphere 1d100 Roll System Element 01–20 No Feature 21–30 Asteroid Belt 31–41 Asteroid Cluster 42–47 Derelict Station 48–58 Dust Cloud 59–64 Gravity Riptide 65–93 Planet 94–100 Starship Graveyard Outer Reaches 1d100 Roll System Element 01–20 No Feature 21–29 Asteroid Belt 30–40 Asteroid Cluster 41–46 Derelict Station 47–55 Dust Cloud 56–73 Gas Giant 74–80 Gravity Riptide 81–93 Planet 94–100 Starship Graveyard
-
-14
 
 ## SYSTEM ELEMENTS
 
@@ -465,8 +439,6 @@ Xenos Monitor Station: The architecture of the station does not match any exampl
 
 86–100
 
-15
-
 <!-- page 17 -->
 
 #### PLANET
@@ -476,8 +448,6 @@ It is said that the Imperium is comprised of a million different worlds, across 
 #### RADIATION BURSTS
 
 The forces radiating out from the inner furnace of a star consist of far more than heat and illumination. The roiling fires of a star are far beyond the mightiest earthly blaze, and cast out through the system what some among the Adeptus Mechanicus call “the Light Invisible.” According to the doctrines of the Priesthood of Mars, visible light is but a small part of a spectrum of different energies. The auger arrays of voidships rely in large part on these forces, and are often overwhelmed by an excess of input when travelling close to particularly active stars. Though Rogue Traders are not generally inclined to the techno-theological theories that explain these matters, those who go through the harrowing experience of guiding a vessel blinded by bursts of stellar radiation often pay a great deal more respect and attention to the counsel of their Enginseers afterwards. Unlike most System Elements, Radiation Bursts do not represent an actual presence within the System. Instead, they exert an influence over the Solar Zone in which they are present (almost invariably the Inner Cauldron). The Detection bonus of any ship in the affected area is halved, as constant low-grade interference degrades any readings gathered. In addition, activity within an affected star can result in a surge of radiation throughout the Solar Zone. Such surges tend to be infrequent, spaced over periods of weeks, months, or more, but can occur as often as every 1d5 days after a sufficient build-up. Spotting the fluctuations that precede a radiation surge requires an Ordinary (+10) Scrutiny+Detection Test. Avoiding the effects requires leaving the affected Solar Zone, sheltering behind a nearby Planet or Gas Giant, or by temporarily insulating the ship’s augers with a Hard (–20) Tech–Use Test. Any ship caught unprotected within the area of effect suffers the effects of a Sensors Damaged critical result from page 222 of the ROGUE TRADER Core Rulebook, and additionally, cannot send or receive vox transmissions. This Damage cannot be repaired until at least 1d5 hours after the surge, due to the lingering presence of these ravaging energies.
-
-16
 
 A Solar Zone generated with multiple instances of Radiation Bursts further degrades the efficiency of augers within the affected area. The Detection bonus of affected ships is reduced by 5 per additional instance of the System Element after being halved.
 
@@ -551,8 +521,6 @@ of some more mundane confusion, the graveyard consists of the twisted wreckage o
 
 ships of all kinds, as well as 1d5 hulks in varying degrees of integrity. None of the hulks share an origin.
 
-17
-
 <!-- page 19 -->
 
 #### OPERATING WITHIN A SYSTEM
@@ -562,8 +530,6 @@ Translation from Warp space always occurs within the Outer Reaches, as only the 
 Upon arrival in a new system, one of the first tasks any captain gives to his crew is a long range sweep of the system with his vessel’s augers. This is not merely a matter of prudence or caution. Neglecting it means not only operating blind to any potential dangers deeper in the system, but also lacking more than the faintest chance of locating the planets and other resources of the system that prompted the ship’s journey in the first place. As such, it should be assumed that such a scan is performed shortly after leaving the Warp, unless there is a reason not to do so. Long range scans are more intensive than most such efforts, requiring the gathering and processing of enormous amounts of input and data. They typically take 1d5 hours to complete, and any sudden course changes or collisions require the process to begin again. As such, a sudden attack is among the circumstances that might prevent the scan from being carried out immediately. Pirates and raiders often make use of their targets’ blindness to their surroundings in planning ambushes. A completed long range scan automatically provides the following information: the System’s Star, the presence and identity of any dominant or weak Solar Zones, the presence (but not details) of any active vox traffic in the System, and the presence and location of Planets, Gas Giants, and similarly sized System Elements. A Challenging (+0) Scrutiny+Detection Test can refine the results further, providing one of the following pieces of information per Degree of Success: the presence and location of a single further System Element (selected at the GM’s discretion), the presence of life on one or more Planets within the System, or the origin(s) of active vox traffic within the System. Further details can only be gained by close range sweeps (such as the Active Augury Extended action) or directed scans (such as the Focused Augury Extended Action). IN-SYSTEM TRAVEL
 
 While voidships travel at almost unimaginable speeds even without entering the Warp, the vastness of space means that crossing a system can take a considerable amount of time. A typical trip from the safe jump points at a System’s edge to a world in the Primary Biosphere can take weeks. As a general rule, crossing the entirety of a Solar Zone in a straight line from its outer rim to the inner edge takes a ship two weeks. The trip through a dominant Solar Zone might take up to three weeks of travel, and even a weak Solar Zone rarely takes less than ten days to cross. System Elements are usually spread out within a Solar Zone, so that it takes a minimum of two days to travel between them. All of this assumes that the journey passes along a straight line through the system, but there is no guarantee that the orbit of a given System Element places it along such a line, which could add days or weeks to the trip. Though a swift ship can cut down on travel time somewhat, the sustained engine output and momentum of more ponderous vessels often matches the advantage of smaller vessels over a long trip. Determining and modifying travel times is done at the GM’s discretion.
-
-18
 
 <!-- page 20 -->
 
@@ -610,8 +576,6 @@ Gas Giant: Typical gas giants are vastly more massive than almost any other worl
 Massive Gas Giant: The largest gas giants can rival weaker stars in size and mass, with some of them having some degree of kinship with such bodies. Add +3 to the result of any roll on Table 1–7: Gravity. In addition, any Massive Gas Giant not in the Inner Cauldron has a chance of being one of these titans. When generating a Massive Gas Giant, roll 1d10; on a result of 8 or higher, count the result of the roll made for it on Table 1–7: Gravity as a result of 10, and its moons are generated as if they were one Solar Zone closer to their star. Otherwise, treat it normally.
 
 9–10
-
-19
 
 <!-- page 21 -->
 
@@ -679,8 +643,6 @@ Moon: A true moon is generated as a Planet, using the rules for Planet Creation 
 
 86–00
 
-20
-
 <!-- page 22 -->
 
 #### GRAVITY
@@ -733,8 +695,6 @@ Toxic: Poisonous gases and vapours fill the Planet’s atmosphere. Simply breath
 
 Tainted: Though capable of sustaining human life, this atmosphere is not entirely safe, stained by trace elements of toxins. 6–7 Though it does not directly affect the Explorers, it might influence the viability or costs of long-term colonisation. 8 or higher Pure: The atmosphere is entirely safe for humans and most other common life forms to breathe.
 
-21
-
 <!-- page 23 -->
 
 Table 1–11: Climate
@@ -760,8 +720,6 @@ Ice World: The Planet is frozen, from pole to pole. The entire Planet is affecte
 #### CLIMATE
 
 Though many worlds exhibit a wide range of climates, there are constraints on how much this can vary. The variation is most severe on worlds without an atmosphere to modulate heat, but the most basic limiter is the distance a world lies from the star it orbits. There are no conditions known to the Magos of the Adeptus Mechanicus or recorded in the data-stacks of the Administratum that can support an ice world too close to the fires of an active star, or trap its warmth on a world too far distant. A Planet’s Climate is primarily determined by the Solar Zone it is located within, as well as the presence or absence of an atmosphere. Planets without an atmosphere do not roll to generate a climate normally, but have it predetermined by their Solar Zone. When in the Inner Cauldron, such Planets are automatically Burning Worlds, and when in the Outer Reaches, they are automatically Ice Worlds. Planets in the Primary Biosphere that have no atmosphere can be either, depending on their position within the Solar Zone. Planets with an atmosphere roll on Table 1–11: Climate, but apply –6 to the result if it is in the Inner Cauldron, or +6 if it is in the Outer Reaches.
-
-22
 
 #### HABITABILITY
 
@@ -791,8 +749,6 @@ At the GM’s discretion, a Planet that does not possess an appropriate Atmosphe
 
 While many worlds consist of a single, unbroken expanse of rock, the presence of certain elements in the planetary makeup can split its surface into a number of separate landmasses. Planets with a large supply of liquid water are commonly divided by seas of it, while other worlds are similarly divided by oceans abundant local equivalents. On worlds with particularly volatile tectonics, vast magma plains and crisscrossing fault lines divide the stable regions. All Planets have a chance of being divided into distinct landmasses; when creating a Planet, roll 1d10. On a result of 8 or higher, it has multiple Landmasses. If the Planet also has large supplies of liquid water, then it has multiple major Landmasses on a result of 4 or higher instead. If the Planet has liquid water, but lacks separated Landmasses, then the water might be locked in lakes and rivers, or surrounding a single supercontinent. Planets with separate Landmasses have 1d5 major continents or archipelagos, and any number of small islands at the GM’s discretion. Each Landmass usually contains several Territories, though it is possible for a large Territory to stretch across Landmasses (see page 24).
 
-23
-
 <!-- page 25 -->
 
 ## Environments
@@ -806,8 +762,6 @@ lanets can appear deceptively uniform from the bridge of an orbiting voidship, d
 #### TERRITORIES
 
 The landscapes of undiscovered worlds can be rife with exotic features, and even the seemingly familiar can hide bizarre secrets. It is the privilege and the duty of a Rogue Trader to set foot upon these worlds, to chart their hidden wilds, and to bring them to heel, in the name of the Emperor. This task inevitably leads Rogue Traders though lands undreamed of within the boundaries of the Imperium, and through great danger, to incredible reward. These exotic lands are referred to as Territories, defined in terms of their Base Terrain and certain Territory Traits. They are most common on worlds with an active ecosystem shaping the land, and many types of Territories can only be found on such worlds. The number of Territories generated for a given Planet is based on its Body and Habitability. For each Planet, roll 1d5 and then consult the modifiers on Table 1–13: Number of Territories to determine the appropriate number of Territories By default, Planets without a Habitability result of Limited Ecosystem or Verdant do not generate Territories randomly, although they can include one or more appropriately selected examples, at the GM’s discretion. To generate specific Territories, roll on Table 1–14: Base Terrain, and then roll 1d5–2 (to a minimum of 1) times on the appropriate section of Table 1–15: Territory Traits (see page 26), applying all results.
-
-24
 
 Table 1–13: Number of Territories
 
@@ -875,8 +829,6 @@ The boundaries of this Territory are greatly extended beyond a typical example o
 
 Extreme heat or cold pervades this Territory. If the Planet already has an inclination towards one extreme, then this Trait imposes an additional –10 penalty on Toughness Tests to endure the elements. Otherwise, resisting the extreme temperatures within the Territory requires a Challenging (+0) Toughness Test, using the rules from Handling Extreme Temperatures on page 23.
 
-25
-
 <!-- page 27 -->
 
 Table 1–15: Territory Traits
@@ -888,8 +840,6 @@ Forests 1d100 Roll Territory Trait 01–05 Exotic Nature 06–25 Expansive 26–
 31–45 Extreme Temperature 46–70 Fertile 71–85 Notable Species 86–95 Unusual Location 96–00 Roll again twice and apply both results Swamps 1d100 Roll Territory Trait 01–10 Expansive 11–30 Extreme Temperature 31–45 Notable Species 46–65 Stagnant 66–75 Unusual Location 76–95 Virulent 96–00 Roll again twice and apply both results Wastelands 1d100 Roll Territory Trait 01–20 Desolate 21–40 Expansive 41–70 Extreme Temperature 71–75 Notable Species 76–80 Ruined 81–95 Unusual Location 96–00 Roll again twice and apply both results
 
 Alternately, a Territory can provide an extreme temperature opposite the one common on the rest of the Planet, such as a range of volcanoes on an ice world. In this case, Tests to resist the Planet’s typical influence are made at a +10 bonus while the Explorers are within in the affected area.
-
-26
 
 #### Fertile
 
@@ -961,8 +911,6 @@ Unfortunately, significant investment is likely to be required to properly benef
 
 Plentiful: The reserves of this Resource are seem limitless. Though deposits of this value have been exhausted by 99 or higher the Imperium before, it would take at least a decade to deplete this resource, barring the most aggressive efforts.
 
-27
-
 <!-- page 29 -->
 
 the mining rig was exposed to the brutal sunrise, he filled a vast fleet of cargo landers with the gathered ore, but there would never be enough space on the shuttles to return his workforce. Some have cursed him for his callousness, but others note the success and power of his dynasty, and remember the brutal costs that must be paid for the Imperium to prosper. To determine the Resources on a given Planet, the Game Master rolls for both Mineral Resources Additional Resources based on the values in Table 1–16: Resource Presence (see page 27). The specifics of any Additional Resources are generated by rolling on Table 1–18: Additional Resources (see page 27). The extent of a given Resource, referred to as its Abundance, is generated on by rolling 1d100. If a Resource has a higher Abundance, it is more plentiful. Abundance can be consumed by ventures to mine the Resource, effectively converting it into Achievement Points or Profit Factor for the Rogue Trader. Consult Table 1–19: Resource Abundance for more details regarding what levels of Abundance mean narratively (see page 27). Endeavours, depending on their scope, decrease the Abundance of a Resource (see Table 1–19: Resource Depletion). The amount of Achievement Points or Profit Factor generated by a given Objective or Endeavour should follow the rules for Endeavours (see page 276 of the ROGUE TRADER Core Rulebook). The Colonies that Explorers can build and develop (see page 98) often take advantage of, harvest, and deplete any local resources. For more on how the Explorers’ own Colonies deplete natural resources, see Table 1–19: Resource Depletion; for more details on what happens as a Colony harvests and depletes the Resources around it, see page 104.
@@ -974,8 +922,6 @@ Endeavour Size Abundance Reduction Completing a Single Objective 1d5 Completing 
 #### ARCHEOTECH CACHE
 
 It is said that during the Dark Age of Technology, Mankind spread to every corner of the galaxy, no matter how remote. The lonely ruins dotting many worlds across the Expanse bear mute testament to the vast reach of these ancient human civilisations, as well as to the terrible fall that took them from those heights. Many worlds which were once home to far-flung colonies bear some remnant of their pre-Imperial technology base, often providing a source for artefacts coveted by the Adeptus Mechanicus. Most such worlds are entirely devoid of devices matching the common conceptions of archeotech, having suffered the same slow degradation of their Standard Template Construct-based manufacturing as the Imperium, and some show no evidence of STC-standard technology at all. Nonetheless, even the most degraded ruin is held as a treasure by the archeosavants of Mars, who pay generously for data from such
-
-28
 
 sites, and even more generously to gain access to them. Very occasionally, relatively intact examples of advanced technology can be found mixed in with the crumbled remnants. Archeotech Caches virtually never represent a single, giant pile of miraculous treasures from the Dark Age of Technology; instead, this Resource generally means that the world is seeded with these treasures, just waiting for enterprising Explorer to discover them. Archeotech Caches generate Abundance as normal (see pages 26–27). Any time the Explorers encounter a specific manifestation of a greater Archeotech Cache (a small number of items stowed away, lost, or otherwise hidden from earlier scavengers), generate 1d5+1 items (automatically selecting “Archeotech” on Table 2–30: Origin on page 85) using the Treasure Generator (see page 83). Each individual item they discover depletes the overall Abundance of the Archeotech Cache by 2, while each Voidship Component depletes it by 10. If a Colony is set to harvesting an Archeotech Cache, it depletes it as normal, presumably selling any discoveries to generate Profit Factor. However, the Adeptus Mechanicus often claims such discoveries as its own. If the Game Master wishes, he can have Magos-Commodore Trannarch appear with Exploratory Fleet KX557.V and demand that the Colony give over its finds to the Adeptus Mechanicus (see page 125). In such case, the Explorers must handle the delicate negotiations to find a compromise, lest the Exploratory Fleet simply take what it sees as its lost property and depart, leaving the Colony in ruins and the dynasty all the poorer.
 
@@ -1009,8 +955,6 @@ Demand for radioactive materials can be extremely limited, as most technologies 
 
 The rarest of mineral resources do not make up a category in themselves, so much as they define a specific lack of one. Some such materials would be considered staples of Imperial manufacturing but for their rarity. These include the hyperdense ore from which adamantium is derived, or certain elements used in the production and refinement of highgrade ceramite and promethium. Others are little more than the most extreme examples of ornamental materials, such as a gem or crystal unique to the caverns of a single world. Additionally, a wide variety of substances that simply defy classification can be found throughout the Expanse, from the cool, liquid gold recovered from pools on a world in the Accursed Demense, to semi-material shimmercrystals, which can only be touched by living flesh. Whether a decadent curiosity, arcane mystery, or vital resource, Exotic Material deposits are exceptionally precious Resources. GMs should consider allowing an Exotic Material Resource to be used as if it possessed an additional degree of Abundance, especially if the Explorers are able to think of a particularly ambitious use for the deposit.
 
-29
-
 <!-- page 31 -->
 
 Table 1–21: Organic Resources
@@ -1024,8 +968,6 @@ Unique opportunities can be found in harvesting the native flora and fauna of a 
 #### Curative
 
 The restorative properties of certain species found in the Expanse have made for a number of unlikely legends. The application of herbs, fungi, and even the blood of some creatures has saved the lives of numerous Explorers. Relying on these treatments in a raw form is foolhardy, as they often have a hidden cost, or only become viable when the Curative is properly prepared in advance. Most Rogue Traders prefer to sell such finds to those with the knowledge to properly process them, such as the Magos Biologis, the Orders Hospitaller, and exceptionally rich and learned physicians in the service to noble houses. Attempting to apply a Curative without taking the proper steps to prepare it imposes a –40 penalty on Medicae Tests. In such rushed cases, the effects of success should be minor, (restoring 1d5 lost Wounds or removing 1 Critical Damage), and might even inflict Corruption or Insanity Points in addition to the beneficial effects. The process necessary to prepare a Curative for proper application is up the GM, but generally requires facilities not easily found in the Expanse.
-
-30
 
 #### Exotic Compound
 
@@ -1057,8 +999,6 @@ Table 1–22: Xenos Ruins
 
 Most Xenos Ruins represent the last examples of a minor civilisation, but the Expanse also contains sites once part of vast empires. When generating a Xenos Ruin, roll on Table 1–22: Xenos Ruins to determine which species constructed it. Explorers can identify ruins with a Hard (–20) Trade (Archeology) or a Challenging (+0) Forbidden Lore (Xenos) Test; if an Explorer fails this Test, simply roll again on Table 1–22: Xenos Ruins in secret and give the Explorer this (incorrect) result. Most ruins are decrepit, and only a few treasures worth taking remain. Yu’Vath ruins do not suffer such degradation, although interloping Explorers often find their own durability put to the test. Xenos Ruins can be harvested for Endeavours as normal. However, Colonies that harvest from certain, particularly illomened Xenos Ruins (most notably those of the Yu’Vath) lose 1 Complacency and Order at the end of every 90-day cycle in which they harvest this Resource (see pages 102–103). If either Colony Characteristic falls to 0 or lower in this way, the Colony descends into madness and slaughter.
 
-31
-
 <!-- page 33 -->
 
 #### LANDMARKS
@@ -1076,8 +1016,6 @@ Extensive ranges of tunnels and caves can be found beneath the surface of many w
 #### Crater (General)
 
 In most cases, a Crater Landmark represents the impact point of an object originating beyond the planet, usually a meteor. Some craters show signs of being formed from a longago barrage by orbital weaponry, instead. This type of Landmark can also represent a large depression in the planet’s surface formed by a more local source, such as a valley shaped by tectonic forces.
-
-32
 
 Table 1–23: Landmarks
 
@@ -1115,8 +1053,6 @@ Volcanoes can take a wide variety of forms, varying in size and shape based on t
 
 Certain tidal forces can create a vortex in the oceans of a world that churns and seethes without end. They are usually lethal to any efforts at nautical travel in its vicinity, but even the land is not be wholly safe from its influence. Whirlpools that lie near a shoreline sometimes exacerbate issues with local tectonics, causing tremors or earthquakes, and eventually tearing the entire coast apart. Whirlpools can only be found on Planets with a Habitability result of Liquid Water, Limited Ecosystem, or Verdant. In addition, they are rarely found on Planets without at least two Orbital Features influencing the tides.
 
-33
-
 <!-- page 35 -->
 
 ## NATIVE SPECIES
@@ -1130,8 +1066,6 @@ Table 1–24: Bestial Archetypes
 #### BESTIAL ARCHETYPES
 
 Certain basic capabilities can be found in life developed on a wide variety of worlds, with local variations and adaptations subsumed into larger archetypes, eagerly sought after by beast traders, and feared by settlers. Though the Gholthian Tigerdrake and the Ulgashic Cavern Brute are native to worlds on opposite ends of the Expanse, and radically different in nearly every specific, they share the archetypal traits of fierce and unrelenting predatory animals. These shared qualities are represented in game terms by a number of Bestial Archetypes. Each is based off of a single capability that might make a creature note-worthy to Explorers,
-
-34
 
 Table 1–25: Bestial Natures
 
@@ -1163,8 +1097,6 @@ Some worlds support populations of vast, lumbering creatures, capable of rivalli
 
 • Beyond Challenge: The threats of lesser life forms mean almost nothing to this species. They receive all of the Talents listed in the Profile, instead of choosing one. • Impossible Grace: The speed and agility of this species is far beyond what could reasonably be expected of such creatures. Increase the creature’s Agility Characteristic by 20. • Leviathan: Even the most incredible and ponderously large creature of the land can be dwarfed by the lurking hulks in the aquatic depths of some worlds. Its Size increases to Massive. Increase its Strength and Toughness by 10, and their Wounds by 4d10. Its aquatic nature means that it automatically passes Swim Tests and it move as if its Agility Bonus was 1 higher while in the water (this is in addition to their increased Movement from Size). However, such creatures must pass an Arduous (–40) Strength Test to move on land, and can only take a Half Action each Turn under such circumstances. Some of these species breathe water and suffocate in air, while others have the ability to hold their breath for a number of hours equal to half their Toughness Bonus. • Megapredator: The power and bulk of the creature allow this species to view all others as appropriate prey, an often necessary consideration to meet the needs of its voracious appetite. Increase the creature’s Weapon Skill by up to 20. Its Natural Weapons no longer count as Primitive. • Titanborn: The raw, muscular power of this species is unrivalled. It gains Unnatural Strength (x2) and Unnatural Toughness (x2) and its Size increases to Massive. • Unstoppable: Trying to impede the passage of one of these creatures is as futile as it is suicidal. The creature gains +30 on any Weapon Skill Tests made to use its trample attack, and can make such an attack at the beginning of a Charge Action (instead of at the end) if it begins its Turn in melee. In such cases, the attack is applied to all enemies engaging it in melee, rolling to hit and Damage separately for each foe. Enemies hit by this attack are not granted the normal Standard Attack for their opponent attempting to leave melee without using the Disengage Action (enemies missed by the attack can make their Standard Attack as normal).
 
-35
-
 <!-- page 37 -->
 
 #### Behemoth
@@ -1180,8 +1112,6 @@ Movement: 4/8/12/24 Wounds: 55 Armour: Durable hide (All 6) Total TB: 6 Skills: 
 Flying creatures of significant size are extremely rare, and most exceptions to this rule rely on exploiting conditions specific to the home world of their species. The requirements for flight become increasingly harsh for creatures of great size, and most species cannot harness the necessary power for them. This tends to mean that those larger life forms which do achieve flight are particularly memorable and impressive sights. Many such species draw on resources beyond mere muscle power and wingspan, including lighter-than-air gas sacs, a feverish metabolism, able to generate thermal updrafts from body heat, and even stranger tools. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 • Aerial Impossibility: While a flyer approaching the size of a grown man is impressive and even awe-inspiring, this species sits on the boundary between ludicrous and terrifying. Although it clearly flies, the vast size and clearly evident mass lifted in the process indicates, to rational observers, that it should not be able to do so. Increase the creature’s Size to Enormous or Massive, and increase its Strength and Toughness by between 15 and 25 each. The creature also gains between 8 and 14 Wounds. Species particularly inclined towards defying the laws of aerodynamics sometimes have the Natural Armour trait, gaining up to 5 APs on all locations.
-
-36
 
 • Doom Diver: The hunting tactics of this species revolve around rapid assault from incredible heights. The creature can attempt to Charge an enemy that is up to 50 metres x Agility Bonus, as long as it is at least half that distance above the target. When making such a diving Charge, the creature gains the Berserk Charge Talent and the Brutal Charge Trait. If it dives more than 100 metres, the bonuses from the Berserk Charge Talent and Brutal Charge Trait are doubled, providing a total of +30 Weapon Skill and +6 Damage for the Charge attack. • Earth-Scorning: This species lacks the capacity to land or effectively manoeuvre on the ground. The creature can stay aloft indefinitely, and only ceases flying if it loses the physical capacity to do so, instead of falling whenever it cannot maintain the effort to sustain flight. If forced to the ground, it is treated as having an Agility Characteristic of 5, and can only take Half Actions until it lifts off again. • Skyless Flight: Among the rarest of the rare, this species is capable of living in the void, and does not need an atmosphere to fly. Planets are little more than hunting grounds and nesting sites for such creatures. The creature is immune to the effects of vacuum exposure and suffocation, and doubles its flight speed outside of an atmosphere. • Swift Flyer: An impressive grace lends speed to the creature’s every moment of flight. Increase the creature’s Agility by 10, and increase its Flying Speed to 12. • Wyrdwing: It is no natural capability, however exotic, that grants this creature flight. Instead, the species has a stable mutation, or natural Warp affinity that provides this capability. This does not change the game mechanics for its flight, although such creatures are often Aerial Impossibilities or Earth-scorning as well. At the GM’s discretion, the creature can be affected by attacks, devices, psychic powers, or other effects as if it were a mutant or had the Psyker Trait. In some cases, effects that nullify Psychic Powers might be able to inhibit the creature’s flight.
 
@@ -1211,8 +1141,6 @@ came from a native speaker (even a specific individual), but the exact message m
 
 Movement: 4/8/12/24 Wounds: 12 Armour: None Total TB: 3 Skills: Acrobatics (Ag) or Shadowing (Ag), Concealment (Ag), Silent Move (Ag), Tracking (Int) +20. Talents: Assassin Strike or Crushing Blow or Furious Assault or Talent (Shadowing). Traits: Bestial, Brutal Charge or Toxic, Natural Weapons Weapons: Claws, fangs, tentacles, stingers, or other deadly adaptation (Melee; 1d10+4; Pen 0; Primitive)
 
-37
-
 <!-- page 39 -->
 
 #### Venomous Terror
@@ -1220,8 +1148,6 @@ Movement: 4/8/12/24 Wounds: 12 Armour: None Total TB: 3 Skills: Acrobatics (Ag) 
 Some species manage to carve a secure place in their home world’s ecosystem not through cunning or power, but through adaptations that can trivialise any amount of greater strength. While a survey of various death worlds turns up a succession of predators perfectly adapted to killing each other, each more deadly than the last, many life forms survive harsh environments by remaining inedible, and therefore uninvolved in such struggles. The poisons that serve to deter predators are often harnessed towards hunting some other sort of prey, but there are also many creatures that would seem utterly inoffensive were it not for the horrible deaths of any creature provoking them. The GM should also apply one of the following Bestial Natures, as determined by the roll on Table 1–25: Bestial Natures:
 
 • Deadly Touch: The merest brush against the skin of this creature is enough to deliver its venom. Attacks with the creature’s Natural Weapons do not need to do Damage past an Explorer’s Toughness Bonus to deliver their poison, although they must still penetrate Armour. An Explorer who exposes his bare skin to the creature must make a Toughness Test as if struck from the creature’s Toxic Natural Weapons. This effect cannot be combined with the modifications from Poisonous Presence. • Delirium Bringer: Those who survive the creature’s poison are often afflicted with madness from its lingering touch. Targets exposed to the creature’s Toxic effects must make a further Challenging (+0) Toughness Test to resist the poison’s secondary effects. Failure affects the target as if he had succumbed to a Hallucinogen Grenade (see pages 125–126 of the ROGUE TRADER Core Rulebook), and inflicts 1 Insanity Point for every two Degrees of Failure. At the GM’s discretion, a creature with Potent Toxins applies that modifier to the difficulty of the Test to resist this effect, as well. • Toxic Hunter: The deadly poisons of this species are simply one of its many deadly capabilities. The creature uses the Characteristics and Wounds of an Apex Predator, and increases its size to Average. At the GM’s discretion, it might gain other benefits from the other Archetype as well. This effect cannot be combined with the modifications from Hidden Death. • Hidden Death: The threat posed by the creature’s venom is magnified by its unobtrusive presence. This species is incredibly small, changing its Size to Miniscule. Reduce the creature’s Strength and Toughness to 11, and reduce its Wounds to 3. This effect cannot be combined with the modifications from Envenomed Hunter. • Poisonous Presence: It is not the attacks of this creature that are deadly, but its mere presence. Deadly fumes or vapours are emitted into the air around the creature whenever it feels threatened, or, in the case of some species, at all times. The creature’s Toxic Trait is delivered by inhaling the air within 10 metres of it while it is emitting these fumes. Protection against inhaled toxins applies normally, and the creature’s Natural Weapons no longer possess the Toxic Quality. This effect cannot be combined with the modifications from Deadly Touch.
-
-38
 
 • Potent Toxins: The venom inherent to this species is an especially deadly one. Toughness Tests made to resist the creature’s Toxic effects suffer a –20 Penalty, and any Explorer who fails such a Toughness Test suffers an additional 1 Damage (added to the usual 1d10 for the Toxic Quality or Trait) per Degree of Failure. At the GM’s discretion, some creatures with this ability might deal Damage to Characteristics such as Agility, Strength, or Toughness instead of to Wounds.
 
@@ -1255,8 +1181,6 @@ When creating a Planet, if it is a habitable Planet with a robust ecosystem, rol
 
 Classifying the technological and cultural progress of a newly discovered civilisation can be a difficult and thankless task. Even within the confines of Mankind’s lost colonies, innumerable permutations and bizarre variants on the most seemingly inviolable patterns can be found. Groups unable to work metal might have developed advanced mathematics and a far-ranging network of roads, travelled on stone wheels. Towering cities, emanating powerful energies from their generator cores, could house a population that treats their technology as a natural phenomenon rather than something to be created or maintained. Attempting to apply a system of categorization to xenos species is more difficult by an order of magnitude, as the minds of xenos often develop on entirely unique paths and approaches. In most cases, a Rogue Trader judges a newly discovered civilisation by the greatest technologies it possesses, and leaves any further attempts to understand the culture to an eventual study by the Adeptus Ministorum or the Inquisition. This approach, though lax by more academic standards,
 
-39
-
 <!-- page 41 -->
 
 Table 1–26: Inhabitants
@@ -1270,8 +1194,6 @@ Table 1–27: Inhabitant Development
 1d10 Roll Development 1–3 Primitive Clans (Exodites)†† 4–8 Orbital Habitation 9–10 Voidfarers Humans 1d10 Roll Development 1–2 Advanced Industry 3–4 Basic Industry†† 5 Colony 6 Orbital Habitation 7–8 Pre-Industrial†† 9 Primitive Clans†† 10 Voidfarers Kroot† 1d10 Roll Development 1–7 Primitive Clans 8–10 Colony Orks† 1d10 Roll Development 1–4 Advanced Industry 5 Colony 6–8 Primitive Clans 9–10 Voidfarers Rak’Gol 1d10 Roll Development 1–2 Colony 3–4 Orbital 5–10 Voidfarers Xenos (Other) 1d10 Roll Development 1 Advanced Industry 2–3 Basic Industry†† 4 Colony 5 Orbital Habitation 6–7 Pre-Industrial††† 8–9 Primitive Clans††† 10 Voidfarers
 
 †These xenos races are only found on properly habitable Planets. ††Re-roll this result on an uninhabitable Planet. †††Re-roll this result on an uninhabitable Planet. GMs with THE KORONUS BESTIARY can use it to elaborate on this entry.
-
-40
 
 makes assessing the potential profits from (and dangers of interaction with) the natives a considerably easier task. Even more studiously researched systems of designation are not always reliable at making distinctions in the destructive potential of local small arms, weaponry, and other factors essential to the success of a dynasty’s endeavours. The categories this kind of assessment produces are referred to as the civilisation’s Development. Each level of Development is defined by the limits of its technology, rather than its capabilities. This approach allows for a rough comparison between races using entirely different standards of technological progress, which would not otherwise be possible. It also offers GMs the possibility to add unique elements of local flavour to a Planet’s inhabitants. Comparing levels of Development is typically inexact, although a general progression can be summarised for certain categories. Primitive Clans represent the lowest form of technological progression, followed by Pre-Industrial Development, Basic Industry, Advanced Industry, and finally, Voidfarers, at the highest level. The Development levels of Colony and Orbital Habitation represent unique cases, that do not fit as easily into this pattern. The level of Development possessed by a Planet’s inhabitants does not necessarily correspond to any degree of cultural sophistication, and many civilisations at higher levels of Development could lag significantly behind their potential in some areas of their technology base. In some cases, the Development of a Planet can influence the Abundance of the Planet’s Resources. Typically, this only affects Mineral Resources, although it might reduce other kinds of deposits, at the GM’s discretion. Reducing the Abundance of a Minimal Resource requires an additional step, but completely exhausts it. Planets without Resources to exhaust are assumed to have used them up in reaching their current Development status, and are often desperate for further opportunities.
 
@@ -1299,8 +1221,6 @@ civilisation is aware of potential threats from outside, their habitats could ha
 
 The limits of Pre-Industrial Development are shaped by the absence of significant manufacturing or mass production efforts. Technologies that rely on this level of infrastructure are almost unheard of in such civilisations. A lack of standardisation frequently limits the proliferation or acceptance of higher-end technologies at large. Despite these limits, Pre-Industrial civilisations are often able to produce black powder weapons, good-quality steel goods, and other items reliant on the efforts of individual craftsmen or trade guilds. All weapons and armour produced at this level have the Primitive Quality. In some cases, these civilisations place an exceptionally high value on master tradesmen, for their unique position in their society’s infrastructure. Pre-Industrial societies are usually too limited in scope to have significantly impacted a Planet’s Resources, though there are always exceptions. Their activity reduces up to two Resources’ Abundance by 1d10+5.
 
-41
-
 <!-- page 43 -->
 
 #### Primitive Clans
@@ -1318,8 +1238,6 @@ A Rogue Trader’s potential courses of action in dealing with an inhabited worl
 #### Eldar
 
 While the ancient, star-spanning empire of the Eldar is said to have held countless worlds at its height, that era has long since passed. Since the fall of that ancient race, they have maintained few of their former holdings. The majority of the Eldar population exists on the tremendous vessels known as craftworlds, and set foot on a planetary body only rarely. Some xenographers devoted to the study of the Eldar believe that a large population could also be found dwelling in their legendary webway, perhaps even as a remnant of the original, vast empire. Rogue Traders consider such speculation as irrelevant as it is unlikely, as these supposed webway-dwellers show even less inclination towards the upkeep of planetary outposts than the craftworlders.
-
-42
 
 In most cases, an Eldar-held planet is the home of an Exodite population, or a hub of operations for a corsair fleet. In rare instances, the Eldar presence is limited to unmanned sentry stations, to detect the approach of potential intruders. Experienced Rogue Traders treat all such claims as equal in their potential danger, as Eldar holdings are inevitably laced with hidden webway gates, from which reinforcements tend to pour out whenever it is least expected. Attempts to infringe on territory known to belong to the Eldar are usually limited to Rogue Traders with access to incredible firepower, a cunning smash-and-grab plan, or a dangerously large ego. The terraforming processes used by the ancient Eldar are legendary, with even incomplete efforts being responsible for many of the most wondrous paradise worlds known to the Imperium. At the GM’s discretion, any given habitable world held by the Eldar is the result of these processes. The world’s Habitability becomes Verdant, if it was not at that level already. Increase the Abundance of all Organic Compound Resources by 2d10 (see page 30). These “Maiden Worlds” are highly prized by their makers, and seizing one is likely to place the Explorers under hostile scrutiny. When the Explorers launch an Endeavour involving a Maiden World, roll 1d10; on a roll of 7 or higher, it immediately triggers a Misfortune, as the Eldar take retributive action. Given the prophetic abilities of the Eldar Farseers, the Misfortune might occur well before the Explorers even reach the Maiden World itself.
 
@@ -1343,8 +1261,6 @@ The Eldar do not suffer intrusion lightly. The mere presence of a non-Eldar vess
 
 commanders measure every encroachment’s threat against the potential loss of life that could be incurred resisting it. When circumstances are against them, the Eldar have been known to entirely abandon claims to their worlds for a time, trusting that the advantages granted to them by the webway and their Farseers can allow them to reclaim what is theirs, at a more opportune time. In the scope of a typical ROGUE TRADER game, this allows for a great deal of freedom in the GM’s representation of the Eldar’s threat. The GM can reward Explorers adept in stacking the deck in their favour with an easier claim to Planets wrested from the Eldar, as the Farseers find striking at such a potent foe inadvisable. Similarly, no GM should consider it necessary to punish his players for a boldly executed Endeavour against the Eldar, as their interests are far-ranging, and revenge can easily wait a generation (or five). Explorers who treat the claims and holdings of the Eldar with sufficient respect (or at least a sufficiently wide berth) are unlikely to incur the wrath of the ancient race. Such deference is not a sure defence, and GMs should not be shy to remind their players why the Eldar have a reputation for being capricious and unpredictable. On the other hand, the Eldar have a history of using other races as cat’s-paws and tools where their own strength is insufficient, and such Explorers might find themselves under consideration as a potential asset. In some cases, the Eldar claim to seek an alliances or pacts with the individuals such as Rogue Traders, and are thus more circumspect in their approach.
 
-43
-
 <!-- page 45 -->
 
 #### Humans
@@ -1358,8 +1274,6 @@ All human civilisations are descended from the same technological basis. Those c
 #### Lost Technology
 
 The overall structure of human civilisations on new worlds usually follows certain basic patterns. Of course, the combination of local conditions, the meandering course of history, and simple random chance sometimes cause a specific deviation from those patterns. For various reasons, societies are sometimes found with a handful of technologies remaining from their earlier days that far exceed their modern capabilities to produce. Maintenance on these wonders is as much a product of guesswork and luck as rote remembrance. Human civilisations at the Basic Industry or Pre-Industrial Development levels can, at the GM’s discretion, still have some form of advanced technology integrated into the fabric of their society. In most cases, a single, narrow category of device remains, such as a grav-rail network, a vox station
-
-44
 
 and a handful of receivers, used for propaganda displays, or a small stash of lasguns, whose charge packs have not seen a proper outlet in centuries. Sometimes one or two related technologies have survived as well, although these are typically in worse repair than the first. There is no upper limit to the sophistication of technologies that survive in this manner, although certain specific categories of devices might prove impossible to maintain. No landbound populace can maintain a functional voidship, for example. Still, tales circulate the Expanse of the clubwielding primitives who nearly brought down an orbiting cruiser with a powerful defence laser, or of the Heretics of the Voice found on Ghorven VI, who worshipped a powerful vox-receiver, and believed centuries-old transmissions to be the commandments of their god.
 
@@ -1393,8 +1307,6 @@ In general, Kroot populations tend to be isolationist. This species’ mercenary
 
 Rogue Traders investigating worlds all over the Expanse have had to deal with the encroachment of marauding Orks, to say nothing of those worlds already in their brutal hands. The mere presence of Orks in a nearby system would be enough of a threat to make many Rogue Traders reconsider developing a newly found planet, if it were not for the rarity of worlds outside the range of the Greenskin threat. In most cases, it is safe to assume that any nearby Orks probably do not have access to the ships necessary to threaten a dynasty’s holdings, and a Rogue Trader can take the absence of unruly Greenskin mobs crawling across every world in the system as evidence of this fact. In cases where an expedition is unfortunate enough to come into an Ork-held system without prior warning, most captains are inclined to promptly order their Navigators to reverse the course that took them there. On occasion, martially-minded or extremely bold captains have used their sudden arrival to strike at the Ork presence. Such battles rarely carry more reward than the satisfaction of vanquishing a thoroughly unpleasant threat. Still, Explorers who are both bold and fortunate might find that seizing the initiative in this manner allows them to claim a valuable world before the depredations of the infesting xenos stripped it bare. Habitable Planets held by Orks rarely remain so in more than the most technical sense. Territories held by Orks have a chance of being reduced to a Wasteland, instead of their normal type of Base Terrain. Former Mountain Ranges continue to assist with Navigation (Surface) Tests, but all such Territories generate Territory Traits based on their new designation. Such Territories likely show evidence of their former nature,
 
-45
-
 <!-- page 47 -->
 
 such as the dried-out or befouled beds of marshes, or swathes of close-cut tree stumps. The Development of an Ork-held Planet determines the chance of a Territory to be changed in this manner, as described below.
@@ -1402,8 +1314,6 @@ such as the dried-out or befouled beds of marshes, or swathes of close-cut tree 
 #### Advanced Industry
 
 A world claimed by a powerful Ork warband undergoes a rapid and destructive scouring, as its resources are alternately strip-mined for their value, or wantonly destroyed for the amusement of a deranged warlord. If left unopposed, such a warband can irrecoverably ruin a paradise world in under a century. To encounter a world held in the thrall of the Orks’ savage “kultur” is to gaze upon a devastated wasteland, dotted with a mix of ramshackle structures and shattered ruins, nearly indistinguishable from the intact buildings. The one mercy of such societies is the rarity of Ork Mekboyz who can build voidships, and the lack of an attention span or organisational structure to easily support such efforts when they do arise. The wanton destruction and prodigious consumption of what passes for Ork society places a tremendous drain on the Resources of their Planets. Their Development reduces all types of Resources, and tends to be especially harsh on the sometimes delicate ecological balance supporting Organic Compounds. They reduce the Abundance of their Planet’s Resources by a minimum of five steps, across all deposits. A thoroughly entrenched and established population can reduce Resources by as many as ten steps across all deposits, after first reducing all Organic Compound Resources to a maximum Abundance of Limited. If steps are not taken to reduce or eliminate the Ork presence after it is encountered, the GM should consider further reducing the initial Resource Abundance, as time progresses in the game. The treatment of Territories on Planets of this type is appalling, and any that survive do so only because the Orks have not yet developed an interest in them. When creating a Territory on such a Planet, roll 1d10; on a result of 6 or higher, the Territory has been reduced to Wasteland. Add a +1 to the 1d10 roll if there is an active Ork population in the region. If the GM determines that the Orks have further degraded the Planet over the course of a game of ROGUE TRADER, he can freely convert any surviving Territories to Wastelands as time progresses in the game. Additionally, reduce the Abundance of all Resources on a Planet so inhabited by 2d10+5. It should be noted that while most Ork clans technically have access to the level of technology to support living on an uninhabitable Planet, such presences have never been confirmed. This is partially due to the fact that few Mekboyz would ever think of the idea, or bother attempting it, and partially due to the tendency of the handful that do attempt it to vent their comrades out the airlock for their amusement shortly afterwards. The inevitable lack of continued maintenance finishes off the few settlements that survive this danger within a few months of the resident Mekboy becoming distracted by a new project.
-
-46
 
 #### Colony
 
@@ -1423,8 +1333,6 @@ cybernetics, although they are as likely to apply them to the quasi-tamed fighti
 
 While stranded Orks may represent the lowest end of their strange technology, voidfaring Orks and their bizarre Mekboyz are capable of incredible feats of insane engineering. Orks with access to voidships tend to fall into one of two categories. Of the first, the active and rampaging war machine known as the “Waaagh!,” the Expanse remains largely and mercifully free. Unfortunately, it is riddled with the fleets of the piratical Freebooterz who comprise the second category. The strongest of such fleets often make use of a planetary base. Their reasons for doing so vary tremendously, with recorded examples ranging from constructing vast armies of bizarre cybernetic constructs to one Kaptin’s legendary attempt to carve a moon in the shape of his face.
 
-47
-
 <!-- page 49 -->
 
 Although the firepower possessed by Freebooter Kaptins is greater than that of any planetary warlord, the proliferation of new targets opened up by void travel mean that these worlds are often less devastated than might be expected from extensive Ork habitation. Ork Voidfarers do not deplete their Planet’s Resources any further than is typical for this level of Development, although they consume all Resource types. The frequent urges of the Kaptins to engage in acts such as carving insulting messages into a planet’s crust with orbital weaponry does result in an astounding degree of destruction in the local landscape, however. When creating a Territory on a Planet held by Ork Voidfarers, roll 1d10; on a result of 4 or higher, it has been depleted, and is a Wasteland that automatically possesses the Ruined Territory Trait in addition to any other results. Additionally, reduce the Abundance of all Resources on a Planet so inhabited by 1d10+5.
@@ -1436,8 +1344,6 @@ Orks invariably come into conflict with any other species they meet, although si
 #### Rak’Gol
 
 The Rak’Gol are believed to originate within the Alenic Depths, although stories conflict over whether this is the location of their profane home world, or simply the route they have taken from a more distant region. The few brave or insane souls who venture into the Depths to search for an answer never return, although pieces of them or their ships occasionally show up amidst the trophies recovered from Rak’Gol vessels. Most consider the idea of seeking the Rak’Gol home world with anything less than a full battlegroup of warships, or an Imperial crusade, to be the height of lunacy. Matters have grown considerably more complicated since reports started filtering into Port Wander of the xenos marauders claiming worlds beyond the boundaries of the Depths, for unknown
-
-48
 
 reasons. It is unknown when such encounters first began occurring, as the rumours were not substantiated until the recent Battle of Holtsfall, in 801.M41, was fought in orbit of such a stronghold. The battle’s victor, Lord-Captain Patronius Holt, was forced to destroy the xenos structures with an orbital bombardment in order to claim the world for his dynasty, and the rubble left few clues as to their original purpose. Regardless of whether the Rak’Gol simply seek to expand their holdings, as would be expected of a less deranged species, or if they have some other unfathomable goal in mind, certain common factors have been found among all Rak’Gol habitations discovered to date. In most cases, the bulk of the xenos actually dwelled in orbit and reduced vast swathes of the planet to irradiated deserts for no discernible reason. In some cases, the Rak’Gol constructed their warrens and fortresses in the midst of the poisonous expanse they had created, while on other worlds, they avoided setting foot in any of these areas, even when driven back by assaulting troops. All Rak’Gol worlds are marked by special Territories known as Rad-Zones, even those that normally lack Territories of any kind. These Territories are considered to have the Desolate and Virulent Traits, although the ill effects of the latter trait are due to the high levels of radiation present, as opposed to toxins. The number of Rad-Zones present on a Rak’Gol Planet depends on its Development level. Rak’Gol Planets frequently house a fleet presence as well, with even minor encampments being defended by at least a single ship. Their more significant holdings often have a major battlegroup patrolling the reaches of the System.
 
@@ -1469,13 +1375,9 @@ There are over a dozen known minor civilisations in the Expanse, populated by a 
 
 There are no standardised rules by which new xenos races can be understood. Particularly zealous or militant Rogue Traders might prefer to deal with all such civilisations similarly, as the thunderous fire of macrobatteries remains a language that transcends any cultural, or even biological, distinctions. This approach is blunt, uncompromising, and yields predictable results, which means it is greatly favoured by Imperial traditionalists. Nevertheless, it can sometimes prove useful to negotiate with xenos powers, particularly those who can threaten an isolated ship, or who possess resources too valuable to risk ruining in conflict.
 
-49
-
 <!-- page 51 -->
 
 Unfortunately, such negotiations are difficult in the extreme. A handful of the more expansionistic cultures have some knowledge of a language known to Imperial scholars, often through contact with nomadic races like the Stryxis. Some of these might be familiar with the common Low Gothic of the Imperium, although such knowledge is rarely widespread within a xenos culture. More commonly, exchanges are conducted in tongues not native to any speaker present, or in a broken pidgin, formed from half a dozen languages or more. The story of Emil Vendigroth is held up as a cautionary example of the dangers which this practice can present. According to the records of his ship’s First Officer, Vendigroth was negotiating safe passage with a xenos admiral, using the Eldar tongue. The Rogue Trader agreed to what he believed to be exceptionally favourable terms, only to find his counterpart rejecting his payment out of hand. When they met again, in an attempt to clear up the confusion, the shuttle holding both their delegations was incinerated by a pulsar lance from a passing Eldar corsair, who had intercepted their transmissions, and considered the entire exchange an insult to his language and culture. Vendigroth’s heir still avoids the region of space where his predecessor fell, fearing he might be called to uphold whatever bizarre bargain the xenos believe was struck. In the event that there is no common language on either side of the exchange, things can become considerably more difficult. Some Rogue Traders make use of highly trained lingua-savants or near-heretical cogitators to decipher new languages more quickly, usually allowing them to bridge this gap before tensions rise
-
-50
 
 too greatly. It is rumoured that the legendary Solomon Haarlock trained himself to negotiate entirely in a series of easily understood gestures, and thus bypassed many language barriers entirely.
 
@@ -1497,8 +1399,6 @@ CREATING PLANETARY ENCOUNTERS • ENCOUNTER SITES • LOCAL PHENOMENA • PLANET
 
 he galaxy is a vast and dangerous place, far beyond the mind of man to comprehend, and filled with both terrors and wonders unimagined by even the most adventurous or avaricious of explorers. Among the great darkness of the void, both within the regions claimed by the Imperium of Man and beyond, lie a million, million glittering worlds, most untouched by the spread of humanity. Each of these worlds is unique, host to its own individual collection of dangers, pitfalls, and perils, but also often hiding ancient treasures or natural bounties which can make an Explorer rich beyond wildest dreams. It is the promise of this wealth which draws a Rogue Trader to the void, wealth which he can use to line his pockets in trade from the Imperium, or to stake his claim and expand his own personal empire a little further out into the dark.
 
-52
-
 Of course, few worlds are entirely uniform. Beyond the Territories described in Chapter I: World Generator, most planets are covered in unique and memorable sites. These are the places that a Rogue Trader is most likely to visit personally, lured in with the promise of treasures beyond compare. However, most are not so easy to plunder, their wealth hidden or guarded by terrifying wardens that exist to slay brazen interlopers. There, bold Explorers can make their fortunes—if they are brave enough to set foot on the surface, and cunning enough to survive. Although some Rogue Traders might prefer to stay aboard their voidships and reap profits from afar, the exploration of planetary sites is central to the ROGUE TRADER experience, and the basis for countless potential adventures. After all, underlings are useful, but their skills—and loyalties—only extend so far. Sometimes, the Explorers must take matters into their own hands. Unique and memorable planetary adventures present a practically endless supply of stories, limited only by the Game Master’s imagination and the Explorers’ thirst to seek out the unknown. One session, the Explorers might slog their way through a toxic jungle brimming with Orks, while the next session, they might face down their long-time rivals aboard an alien space station. Once they conquer the challenges of a particular site, the Explorers can move on, racing towards the endless horizons of profit and conquest. The possibilities of an entire galaxy of worlds—and entire worlds of unique possible locations—can be a bit daunting at times. Chapter I: World Generator is designed to help inspire Game Masters to create their own worlds, and this chapter is intended to help Game Masters tell stories on those worlds. First, it supplies a number of Profit Motives, reasons that Explorers might journey to a given place and then leave the comfort of their voidship to explore it. Then, it provides a number of Encounter Sites, archetypes a Game Master can use to create memorable settings, from crashed vessels to lost tombs to endless caverns. It also contains a collection of Complications and hazards to challenge any group of Explorers. Finally, it covers a Treasure Generator, with which a Game Master can create unique rewards for his Explorers, and Explorer’s Equipment, a number of items specifically designed to give Explorers the edge in surviving the unknown.
 
 <!-- page 54 -->
@@ -1512,8 +1412,6 @@ Of course, few worlds are entirely uniform. Beyond the Territories described in 
 ogue Traders are explorers by their very profession, pushing back the veil of shadow that clings to the edges of the Imperium in search of profit and glory. As part of their adventures, the Explorers set foot on many worlds, from those firmly in the control of the Imperium or cultivated by xenos empires to those which have never felt the footsteps of humanity or are hostile to all forms of life. They undertake these daring ventures out of a desire for profit, the thrill of discovery, or an unhealthy mixture of the two. When creating planetary encounters, the GM should consider why the Explorers would want to travel down to a world’s surface, risking themselves and leaving the relative safety of their ship. The greatest treasures and strongest motivations are irresistible to profit-hungry Explorers, and also present a good reason why they should not merely send their underlings to do their work for them. The Profit Motive is one possible reason for the encounter. Profit Motives could be anything from searching for a crashed vessel to recovering a miraculous artefact for the Adeptus Mechanicus to seeking a holy relic lost in an ancient tomb to merely plundering a vulnerable world for the Explorers’ own personal enrichment. If the Game Master already has a world in mind, then he can use it; otherwise, he can use the World Generator in the first chapter to create the world to house the object of the Profit Motive in question. After finding a Profit Motive to draw the Explorers to a planet, the Game Master determines the Encounter Site into which they venture. The Game Master can generate this locale procedurally; alternatively, the he can shape the environment to match the motivation of the group, tailoring the world to fit in with his agenda and that of the Explorers. Each Encounter Site comes with a number of Dangers, such as the presence of Genestealers on a crashed voidship or corrosive acid storms on a toxic death world. Additional Dangers can arise in any environment. To this end, every planetary encounter has four main parts: Profit Motive, Encounter Sites, Dangers, and Complications. Profit Motive: Profit Motive provides one potential reason why the Explorers would undertake the monumental effort to visit the planet. This includes what they are looking for, what they hope to achieve, and how they might have to go about completing their mission. It also includes a potential reward that the Game Master can give to the Explorers if they do choose to visit the world for these reasons. Ideas and concepts for Profit Motive are detailed below (see page 54). Encounter Site: A given world might have a seemingly countless set of different biomes based on region, and these different Environments allow Explorers to have radically different experiences on the same planet. Thus, while some parts of a planetary adventure are decided by the planet
 
 (as designed by the GM, possibly with the help of the first chapter’s World Generator), other aspects are based on the Environment through which the Explorers must pass. After all, traversing a dense jungle is very different from trying to survive in the ruins of a forgotten city, and both present their own dangers, opportunities, and adventure hooks. Each kind of Environment presents both Dangers that visitors must overcome to survive, and Rewards that hardy and clever Explorers can reap. Dangers: The galaxy is a treacherous place, and home to countless pitfalls to threaten the Explorers. Some of these hazards, such as the Dangers described in the Encounter Sites section, are predictable based on location—most caverns are difficult to navigate, and pose a danger to the unwary—but others could occur anywhere, changing the dynamic of a planet-side adventure. These unique Dangers, from stellar radiation to blistering storms all help to make an Environment uniquely dangerous, above and beyond the normal threats one expects to face there. Complications: While one can prepare for environmental Dangers, given sufficient foreknowledge of an Encounter Site, the ability to survive unforeseen complications marks the difference between successful Rogue Traders and the innumerable unfortunates whose bones adorn uncharted worlds across the Koronus Expanse, serving as silent warnings to any who would follow in their ill-fated footsteps. Complications are deadly tests of a Rogue Trader’s ingenuity and grit, and each could easily—and rapidly—evolve into a full-blown catastrophe that threatens not the Rogue Trader’s life, but the profitability of his venture!
-
-53
 
 <!-- page 55 -->
 
@@ -1560,8 +1458,6 @@ Winterscale’s Lost World: Descendants of the famed Rogue Trader Winterscale ha
 A Missing Dynasty: A sole survivor of a long-lost dynasty has washed up in Footfall, claiming rights to his family’s fortunes and its worlds within the Expanse. He offers great favour if the Explorers can help him find the world which has become the final resting place of his dynasty. If the Explorers can find this world, they find an abandoned Colony that grants them 300 Achievement Points towards any Endeavour to found a Colony on that site—provided they can wrest it from whatever scourge drove it to ruin in the first place (see page 98 for Colonies).
 
 10
-
-54
 
 <!-- page 56 -->
 
@@ -1617,8 +1513,6 @@ Echoes of Grandeur: Numerous worlds within the Expanse were once under Imperial 
 
 9–10
 
-55
-
 <!-- page 57 -->
 
 #### Mapping the Void
@@ -1654,10 +1548,6 @@ Gifts of the Machine God: There are regions of the Expanse of interest to the Ad
 8–9
 
 Safe Passage: The Explorers come across a salvation beacon from the surface of a remote moon, offering the location of a world rich in abandoned xenos ruins in exchange for a rescue. When they investigate the ship, they find the crew long-dead, but scavenge the coordinates to the lost world of xenos treasures. The Explorers gain an additional +25 Achievement Points towards their current Endeavour whenever they complete a Criminal Objective on this world.
-
-10
-
-56
 
 <!-- page 58 -->
 
@@ -1757,8 +1647,6 @@ Imperial Cache: Long ago, a renegade Imperial Guard general secreted away a vast
 
 10
 
-57
-
 <!-- page 59 -->
 
 ## Encounter Sites
@@ -1805,10 +1693,6 @@ Chaos-Scarred Regions (see page 70): Here the land is blighted from the touch of
 
 Ancient Warzones (see page 70): These are the remains of battles fought long ago, and blight the land with devastation. Some areas are steeped with foul radiation, while others bubble with molten slag, but most are broken stretches of rock and bones, littered with hulled tanks, shattered weapons, and other detritus of war.
 
-10
-
-58
-
 <!-- page 60 -->
 
 #### DERELICT VESSELS
@@ -1816,8 +1700,6 @@ Ancient Warzones (see page 70): These are the remains of battles fought long ago
 The void is scattered with the remains of ill-starred travellers, their vessels drifting in space or their broken hulls rusting in the depths of alien wildernesses. These wrecks are extraordinarily valuable finds, as there are usually components or parts to salvage. Crashed vessels can still hold valuable cargos, rare and expensive goods which never made it to their intended destination, but have lost none of their potential profit. These could include fuel or raw materials, rare minerals and precious metals, or finished goods in the form of weapons and munitions. Explorers, pirates, and even Rogue Traders can also be a source of crashed ships, lost when trying to plunder wrecks themselves. Given the size and perils of the Expanse, more of these treasure hunters vanish into the void than return with brimming cargo holds. Most who do return do so empty handed, with tales of brushes with disaster while trying to recover the remains of a crashed vessel from a hostile world. In addition to Imperial vessels, the Expanse is also home to the remains of thousands of xenos wrecks, vessels from the scores of alien empires which once plied the darkness beyond the Maw. These kinds of wrecks bring their own dangers, as the Explorers will often face not only the perils of the world where the ship has come to rest and whatever creatures or hazards might have taken up residence in the hulk, but also the alien nature of the ship itself. The rewards of plundering a xenos ship can be well worth the risks, and for a Rogue Trader willing to deal in such forbidden goods, it presents a chance for the Explorers to get their hands on exotic weapons, tech and artefacts which they would otherwise never come across.
 
 A crashed ship can be almost anything, from a downed guncutter to the wreckage of an Emperor-class battleship spread across a continent. Smaller vessels make for good encounters within a larger adventure, such as the Explorers coming across the remains of a shuttle in the depths of an alien jungle, the skeletons of nearby crewmen and the remains of a broken vox telling a sorry tale of their last days. Explorers in dire need of shelter (such as from the acid rain or frozen storms of a hostile world) or supplies would be grateful for the discovery of such a vessel. Equally, it could be home to a hungry predator or an insane survivor, who will turn on the Explorers as they explore the wreck. Larger vessels are adventure settings in their own right, especially if they are the remains of Warp capable ships which once held tens of thousands of crew and were kilometres long. These vessels might be largely intact, depending on where they came to rest (such as the bottom of an ocean or the heart of a swamp) or may be little more than fragments (like the bridge of a cruiser rising out of the sands of a desert, hundreds of kilometres from the rest of the vessel). Over time, larger vessels will also become part of the Encounter Site in which they crashed, local flora and fauna making it their home, until it is possible for Explorers to wander into the interior of a vessel without realising they have left the forest, tundra, or jungle behind. Deciding why a ship crashed is an important part of figuring out what kinds of dangers and challenges the Explorers must overcome to reach it and loot its remains. There are a variety of reasons why a ship might find its final resting place on some
-
-59
 
 <!-- page 61 -->
 
@@ -1846,8 +1728,6 @@ The World Inverted: There are countless systems on a void ship which can go awry
 5
 
 remote world or system: it could have been damaged in battle and forced down from orbit, suffered a mishap in the Warp and struggled back to realspace only to crash, or fallen afoul of the myriad of celestial phenomena found within the Expanse. Solar storms, gravity wells, and debris fields could all have damaged or grounded a ship which came too close to a volatile or hostile world. Quite often a captain does not recognise the danger before it is too late, whether it is a yet-unrecorded local effect (like changing gravity patterns or rogue worlds) or some forgotten xenos perils (such as ancient defence grids or alien sentinels like those left behind by the Eldar, Yu’vath, or other ancient species). Mutinous crews and insane captains can also cause a ship to crash, deliberately plunging into a world’s atmosphere, either as an act of rebellion against their lord or as a last, desperate act against a seditious crew. Such vessels usually still bear signs of their final, dark moments: barricades and battle scars might remain where factions fought for control of the bridge, engine room, and core cogitator. Survivors from such wrecks often still cling to the memories of these rebellions, and the descendants of a centuries old crash might still war over the ancient wreck without knowing why.
-
-60
 
 #### DANGERS
 
@@ -1891,17 +1771,11 @@ Rad Storm: Whether the result of weapons or celestial forces, this region is pla
 
 Sandstorm: Death Zones are typically characterised by a layer of silt, ash, or caustic material that covers all surfaces in the absence of life. When such a storm blows in, the Explorers all suffer 1d10+5 Rending Damage and are Blinded, unless they can find proper shelter from the whipping gale. Further, this storm imposes a –30 penalty on all Navigate (Surface) Tests the Explorers make while caught inside of it.
 
-5
-
-61
-
 <!-- page 63 -->
 
 #### REWARDS
 
 The Game Master can use any or all of the following rewards to entice the Explorers to enter a Death Zone Encounter Site: Rare Minerals: Even worlds with no indigenous life or the ruins of ancient civilisations can yield great wealth for a cunning Rogue Trader. Some worlds are home to unique ores and minerals, like living crystals that can be grown into any shape or obsidian-like stones that hold a monofilament edge sharper than anything man can create. The depths of gas giants and the atmospheres of toxic worlds can also hold rare chemical compounds, such as vapours that burn far faster and hotter than even the purest promethium. Add an Mineral deposit (see page 29) to this Encounter Site, or increase the Abundance of any such deposits at or near this site by 1d10+5. Ancient Plunder: A world which once held a civilisation (Imperial or otherwise) is a treasure house of salvage for a Rogue Trader. Great spires, vast cities and even scattered outposts can all be stripped for both raw materials and hidden treasures. Abandoned orbital installations and even decaying shipyards are also possible finds, which can be dragged away or carved up for plunder. Add an Archeotech Cache (see page 28) to this Encounter Site, or increase the Abundance of any such deposits at or near this site by 1d10+5. New Colonies: If a ruin is sufficiently intact, or a world not too hostile to life to possibly support the living again, a Rogue Trader can use it as a basis for a Colony. By transplanting a population, he can restore fallen factories and crumbling cities to part of their former glory, and accelerate the growth of a world tenfold. If a Rogue Trader chooses to begin a Colony at such a site in the manner described in Chapter III: Populating the Expanse (see page 98), the Endeavour to found the Colony begins with 200 Achievement Points to reflect the Rogue Trader’s novel use of the ancient infrastructure.
-
-62
 
 ## LOST CITIES
 
@@ -1957,8 +1831,6 @@ The Game Master can use any or all of the following rewards to entice the Explor
 
 are also favoured by pirates as ideal bases. Any bases, large caches, or other significant operations hidden here impose a –30 penalty on relevant Tests to locate them from afar. Secret Lore: The bones of a dead city or the ruins in which its tribes survive can be a source of secret and useful lore for the Explorers. Among the decaying structures and streets rests lost tech, powerful lore, valuable star charts, or long-forgotten weapons. Scattered throughout the city are 1d5+1 randomly generated items from the Treasure Generator (see page 83). Glory and Renown: There are numerous fabled cities that glitter in the lore of the Calixis Sector and the Koronus Expanse, places mentioned in the teachings of Saint Drusus, the records of the Angevin Crusade, and even the whispered tales of the Haarlock dynasty. Discovering such a fabled city—and surviving to tell the tale—yields 50 Achievement Points towards the Explorers current Endeavour as their legend grows.
 
-63
-
 <!-- page 65 -->
 
 ## ALIEN EMPIRES AND XENOS RUINS
@@ -1968,8 +1840,6 @@ Despite its best efforts, humanity shares its galaxy with a multitude of other r
 #### WARRENS AND HOLLOWS
 
 Humans are not alone in cultivating planets for their own needs. Even primitive alien species raise up cities or tunnel out warrens for their growing kind. These artificial domains can be maddening places for a human, the xenos architecture and incomprehensible design both taking their toll. Such places are also built for the needs of alien biology and ecosystems where the air, ground, and plant life might all be toxic or hostile to human intrusion. This could be because the alien settlement exists in a remote and dangerous location, like the depths of a chemical ocean or high in the willowy fronds of a microgravity forest. Alternatively, the xenos themselves might create a substance in the creation of their city; toxic secretions and solid excreta that are used as building materials.
-
-64
 
 Alien hives come in a number of forms, primarily those created by sentient minds and those created by insect or animal instincts. The latter are obviously more common, and many worlds show the presence of creatures which have reshaped their environment to their own needs. On a small scale, this can mean mounds of vegetation or unnatural caves where a beast or creature has made its home, a place where the Explorers themselves seek shelter from the perils of a world or, if they are in search of food or trophies, track down the creature itself. On a larger scale, a colony of creatures could create an entire warren of tunnels, level a whole section of jungle for their nests, or even drain a swamp to create a vast, muddy sinkhole for a home. These larger nests can become quite a challenge for Explorers, as they can span kilometres both above and below ground, and hide unexpected treasures as well as more unpredictable dangers. Hives created by sentient creatures are an altogether more daunting prospect for the Explorer, as they demonstrate some of the intelligence mankind puts into his own cities and colonies. In a nest crafted by thinking minds, there is an alien reasoning behind its design, and often it includes defences and traps to confound or repel invaders. For Explorers, discerning the difference between a hive or warren created by a thinking mind and the instinctive burrowing of a xenos beast can a challenge, and the truth might only become apparent once they have ventured deep into its interior. Sealing portals, mechanical devices and traps, as well as a coordinated defensive response can all indicate the presence of something more than mere feral instinct behind the creation of a such a hive.
 
@@ -2031,8 +1901,6 @@ The Game Master can use any or all of these rewards to entice the Explorers to e
 
 Points towards their current Endeavour for purging such a xenos taint, but only so long there is someone to compensate them or an intrinsic value to their own venture in doing so. Rare Specimens: Some xenos might be of value to the Explorers because of their biological makeup, or because they have a value to the right buyers. Of these “valuable” alien specimens, the rarest and most coveted are always in the deepest parts of their hives, protected by their lesser kin; if the Explorers slay the creature in question and claim its remains, they receive 10 Achievement Points towards their current Endeavour; if they take it alive, however, they receive 20 Achievement Points towards their current Endeavour instead.
 
-65
-
 <!-- page 67 -->
 
 Table 2–13: Xenoform Biome Dangers
@@ -2062,8 +1930,6 @@ Aggressive Antibodies: Xenoform regions often have aggressive guardians, creatur
 ## XENOFORM BIOME
 
 Humanity is far from the most dangerous creature in the galaxy, though it might like to believe in its own superiority. It is also is not the only species to dominate its environment so thoroughly that the terrain becomes a reflection of its own nature. Many alien creatures present little danger to a traveller, be they innocuous insects, plants, or small animals, which are no match for a cunning mind and a ready boltgun. Unfortunately for the Explorer, hidden among the xenos jungles, forests, and oceans of an alien world there lurk real dangers, things which can spell death for a traveller should he cross their path. In some cases, these things are obvious and terrifying; towering carnivorous plants, or hulking sea-beasts which are all fangs, claws and tentacles, clearly a foe to be wary of. However, in other cases, the dangers of indigenous xenoforms are much harder to detect: sometimes, the entire environment moves to the beat of a single heart, or shifts to the thoughts of a single intelligence. The environment itself can be a predator, and threaten the Explorers as soon as they set foot on a world. Continent spanning jungles (sharing a single root system and single mind), sentient oceans, and living storms are all possible, hiding from the Explorers in plain sight and often revealing their true danger only when it is too late. Beyond those xenoforms which the Explorers can see and destroy with a wellplaced bolt-shell are the multitudes of invisible predators a world can be host to; alien viruses
-
-66
 
 and xenos pathogens, potentially expelled by plants, living in the local wildlife, or simply part of the world’s atmosphere. These insidious threats can infect an Explorer’s crew, either tearing through its ranks like a plague or lurking dormant for weeks or months before making its presence known, long after the Rogue Trader has left the world behind. Xenoform Biomes can also be found on settled worlds, where the presence of mankind (or another alien race) is seemingly well established. When the Imperium settles a world, it will often purge much of the local wildlife if it is not immediately useful or poses a threat to humans. Such purges are often incomplete, however, and a virus that controls an entire ecosystem, or a cavern complex that is in fact a great beast, might never be noticed.
 
@@ -2115,10 +1981,6 @@ Hostile Xenos: The Explorers are not alone in wishing to enjoy the oasis! There 
 
 Renegade Psyker: The oasis is maintained and defended by a small group of rogue psykers who have escaped the Black Ships. They now use this quiet area to practice their powers, but, when disturbed, are more than ready to deal with any who might sell them out to the hated Imperium. The hermits are represented with one Warp Witch (see page 374 of the ROGUE TRADER Core Rulebook) for every two Explorers.
 
-5
-
-67
-
 <!-- page 69 -->
 
 Table 2–15: Cavern Dangers
@@ -2154,8 +2016,6 @@ Whenever the GM decides that the Explorers should encounter a peril of some form
 #### CAVERNS REWARDS
 
 The Game Master can use any or all of the following rewards to entice the Explorers to enter a Cavern Encounter Site: Profitable Resources: The caverns reveal huge pools of the purest promethium ores, or open veins of other valuable minerals, all ready for extraction.
-
-68
 
 Safe Havens: The caverns are stable, defensible, and easy to access, with passages large enough for shuttles and flyers. The Explorers can turn these into excellent bases for future operations, or as caches for storing ill-gotten or illicit goods away from inquisitive eyes. Any bases, large caches, or other significant operations hidden here impose a –30 penalty on relevant Tests to locate them from afar. Lost Relics: The Explorers uncover an interconnected series of enormous caves, each hosting the remains of a xenos city. Millions must have lived here many ages ago, but now there is only dust and decay. Dedicated Explorers who are willing to investigate these areas may find invaluable devices and weaponry, enough to found a new lineage.
 
@@ -2199,8 +2059,6 @@ Whenever the GM decides that the Explorers should encounter a peril of some form
 
 The Game Master can use any or all of the following rewards to entice the Explorers to enter a Jungle Encounter Site: Xenotech Cache: Deep in the jungle rests a large collection of xenos gear, including weapons and devices that no human can understand. These should fetch huge prices from discerning patrons. Of course, it could also draw the wrath of sundry others, from the Holy Ordos of the Inquisition to the xenos in question themselves, but such are the dangers of the Cold Trade. Such a cache should generally consist of 1d5+3 items of Xenos Origin from the Treasure Generator (see page 83). New Species: The Explorers discover a new species of plant or animal, be it distinctive and decorative, or perhaps a source of valuable alchæmical medicines. Through controlling access to the species, the Explorers can establish a very profitable market. Add an Organic Compound Resource to the area around this Encounter Site (see page 30). Lost Colony: Deep within the emerald depths is a lost tribe of humans, all that is left of some crashed voidship or forgotten colony. Though far from properly civilised, returning them to the Emperor’s grace can surely lead to profitable relations with the Adeptus Ministorum and other Imperial agencies within the Calixis Sector. If the Explorers decide to start their own Colony here with the rules in Chapter III: Populating the Expanse (see page 98), they gain 150 Achievement Points towards the Endeavour to found the Colony thanks to the current population.
 
-69
-
 <!-- page 71 -->
 
 Table 2–17: Chaos-Scarred Region Dangers
@@ -2236,8 +2094,6 @@ Whenever the GM decides that the Explorers should encounter a peril of some form
 #### CHAOS-SCARRED REGION REWARDS
 
 The Game Master can use any or all of the following rewards to entice the Explorers to enter a Chaos-Scarred Region Encounter Site: Wonders of the Expanse: Warp energies have mutated the local life into bizarre and unique forms. While few would countenance such creatures on civilised worlds, wealthy collectors and hive-nobles in
-
-70
 
 the Calixis Sector will pay handsomely for these curiosities, so they can show them off and impress their peers at future galas. For every such creature the Explorers can extract and sell, they gain +15 Achievement Points towards their current Endeavour. Potent Relics: Scattered around the scarred land are devices and icons that are bizarrely constructed, and some even say cursed. From time to time, each seems to writhe and twist when held, or cast a pall over the mood of its owner. Generate 1d10+1 items from the Treasure Generator (see page 83), automatically selecting the “Cursed Treasure” result from Table 2–30: Origin (see page 85). These items should be scattered across the region, and always in the hands or dens of hostile inhabitants, only to be claimed through conflict.
 
@@ -2293,10 +2149,6 @@ Tectonic Disruptions: The land itself is finally collapsing from the forces appl
 
 eruptions fire up through the ground, as if the ancient battles have been rejoined. Each Explorer must make a Difficult (–10) Agility Test, or fall to the shaking ground amidst the molten rock, taking 1d10 Energy Damage.
 
-5
-
-71
-
 <!-- page 73 -->
 
 ## Local Phenomena
@@ -2340,10 +2192,6 @@ Corruptive Rain: The rainfall in this area carries with it a strange poison, and
 4
 
 Layered Cloud: The planet’s atmosphere is thin and cold, but layered with clouds of heavier, breathable air. Use the guidelines from Table 1–9: Atmospheric Presence on page 21. However, the GM can change the type of atmosphere depending on the Explorers’ locale, having heavier air down in canyons, breathable oceans, or even roaming patches of air that nomadic people must follow or perish.
-
-5
-
-72
 
 <!-- page 74 -->
 
@@ -2393,10 +2241,6 @@ Baleful Stars: Some stars are ill-omened, and their mere presence is enough to u
 
 Irradiated: This place is scarred by low levels of radiation that bear down from the heavens, searing and twisting what little life can survive it. At the end of each day in this Environment, each Explorer must make a Hard (–20) Toughness Test or gain one level of Fatigue that cannot be removed until he leaves the Irradiated Environment. If an Explorer passes out due to Fatigue accrued this way, he succumbs to radiation poisoning and perishes.
 
-5
-
-73
-
 <!-- page 75 -->
 
 ## Planetside Complications
@@ -2406,8 +2250,6 @@ Irradiated: This place is scarred by low levels of radiation that bear down from
 –Last words of Arch-Militant Ren Zikali S
 
 uccess or failure for a Rogue Trader often comes down to meticulous planning and preparation to deal with the hostile environments he must face. Still, even the best laid plans can go awry, especially in the untamed reaches of the Koronus Expanse. Unforeseen dangers lurk in the primordial jungles, and grisly death hides amid the shadowy ruins of lost civilisations, things that no amount of calculation can prepare an Explorer to face. This section details several possible complications that might befall Rogue Traders who tread upon the uncharted worlds at the edge of the galaxy. At any time the GM wishes to introduce a new danger, above and beyond that of the environment that might already threaten the success of a planetside mission, he can either choose from the following options or roll on Table 2–23: Planetside Complications (see page 75).
-
-74
 
 #### THE PASSING STORM
 
@@ -2487,8 +2329,6 @@ the Explorers until either they or their targets are dead. Rak’Gol are known t
 
 If these advance scouts are here, more could be on the way. When will they arrive, and might the dark secrets that they sought here be even more terrible than the Rak’Gol themselves?
 
-75
-
 <!-- page 77 -->
 
 ## THE GREEN MENACE
@@ -2498,8 +2338,6 @@ Virtually no planet in the galaxy has been free of the predations of the Orks, a
 #### STRANDED ORK
 
 Born in the wild, without other Orks to teach them proper “Ork Kultur”, and with no access to advanced technology, these Orks naturally band together into primitive warbands (which essentially resemble more “advanced” Ork warbands, albeit without their bizarrely functional technology). As ferocious and violent as their “kultured” cousins, these Orks constantly seek battle, and live for a good fight. Often accompanied by packs of Gretchin and Huntin’ Squigs, Explorers would be well advised not to underestimate these primitive brutes. Stranded Orks frequently launch ambush attacks on interlopers (such as Explorers). Despite their technological disadvantage, they can be quite dangerous, backed by their brute strength and the element of surprise.
-
-76
 
 #### Stranded Ork
 
@@ -2553,8 +2391,6 @@ Outside of those individuals trained in the Imperium’s secret temples, few kil
 
 Movement: 3/6/9/18 Wounds: 20 Armour: Bodyglove (All 3) Total TB: 4 Skills: Acrobatics (Ag), Awareness (Per), Climb (S), Dodge (Ag), Secret Tongue (Moritat), Shadowing (Ag), Silent Move (Ag) +20, Speak Language (Low Gothic) (Int), Survival (Int), Tracking (Int) +10. Talents: Ambidextrous, Assassin Strike, Blademaster, Catfall, Crippling Strike, Dual Strike, Exotic Weapon Training (Blood Blade), Fearless, Hard Target, Leap Up, Swift Attack, Melee Weapon Training (Universal), Precise Blow, Step Aside, Sure Strike, Two-Weapon Wielder, Wall of Steel. Weapons: Power sword (Melee; 1d10+8 E; Pen 5; Balanced, Power Field), blood blade† (Melee; 1d10+7 R; Pen 2; Balanced, Tearing), mono stiletto (Melee; 1d5+3 R; Pen 2; Balanced). Gear: 1 hallucinogen grenade, 1 photon flash grenade, preysense goggles, grapnel, stummer, data-slate with encrypted picts and information on intended target. †Blood Blade: Blood blades are single-edged mono-swords with micro-serrated edges, favoured by the assassins of several
 
-77
-
 <!-- page 79 -->
 
 sanguinary death cults for their ability to be drawn at lightning speed and tear ragged gashes with a single swipe. Whenever the wielder of a blood blade scores three or more Degrees of Success on a successful attack roll, he automatically inflicts the Blood Loss effect upon his target (see page 260 of the ROGUE TRADER Core Rulebook for Blood Loss).
@@ -2574,8 +2410,6 @@ Movement: 3/6/9/18 Wounds: 18 Armour: Flak duster (All 3) Total TB: 3 Skills: Aw
 ## SCOUNDRELS!
 
 For Rogue Traders transporting vast quantities of goods and valuables across the galaxy, piracy is ever a threat. A heavily-laden vessel might make a tempting target for pirates, but less enterprising and more practical bands of buccaneers might think twice before attacking a wellarmed vessel, preferring to waylay their victims far from the protection of their ship’s macrocannons and lance batteries. From swashbuckling adventurers to blood-thirty reavers,
-
-78
 
 Ork Freebooterz to Eldar corsairs and Dark Eldar raiders, pirates are nearly as diverse as the stars themselves. Relying on intimidation and fear to overawe their quarry as much as force and violence, pirates are the ultimate opportunists, ever in search of vulnerable prey to relieve of their goods and valuables (and possibly their lives or freedom, as well). Many an ill-fated expedition has ended in disaster at the unexpected appearance of those who live under the black flag. Pirates come in all sizes and colours, but a good starting point can be found in the Renegade and Void Pirate Captain profiles on page 373 of the ROGUE TRADER Core Rulebook; Eldar Corsair and Ork Freebooter profiles can be found on pages 376-377 of the ROGUE TRADER Core Rulebook. Explorers in the Expanse might also run afoul of Captain Mettiere and his crew of swashbucklers, or Kaptin Graffletz and his Freebooterz (see Chapter IV: Factions and Foes). GMs with access to EDGE OF THE ABYSS may wish to engineer an encounter with the Children of Thorns or Crow Spirits Eldar raiders, or Chaos Reavers such as the Saynay Clan or Damned Host. Particularly unlucky Explorers might even come face-to-face with the indomitable Kaptin Morgaash or Sendak Voltrasse, the terrifying lieutenant of the Faceless Lord, Kerrad Vall.
 
@@ -2611,8 +2445,6 @@ Move: 12/24/36/72 Wounds: 32 Armour: Natural Armour (5 All) Total TB: 6 Skills: 
 
 Traits: Dark Sight, Fear 2, From Beyond, Improved Natural Weapons (Claws), Multiple Arms, Natural Armour (5), Natural Weapons (Claws), Unnatural Agility (x2), Unnatural Speed. †Genestealer’s Kiss: Like its lesser kin, a Broodlord’s bite can infect its victims with the alien’s genetic material. Once a target has been bitten by a Broodlord, he must succeed at a Difficult (–10) Toughness Test or become the host for the Broodlord’s DNA. After several (2d10+4) hours, the victim becomes completely enthralled by the Broodlord, and obeys its psychic commands without question. A Very Hard (–30) Medicae Test can remove the Broodlord’s taint, but doing so requires a week of care in an advanced medicae facility. ††Hypnotic Gaze: The Broodlord’s gaze can subvert its prey’s willpower and consciousness, leaving the victim enthralled and at its mercy. The Broodlord may use a Half Action to attempt to hypnotise an opponent within 5 metres. The target must succeed at an Opposed Willpower Test or stand helplessly, unable to perform any actions, for 1d5+1 Turns; the victim will have only a vague recollection of events during that time. Weapons: Claws (Melee; 1d10+8 R; Pen 7; Tearing)
 
-79
-
 <!-- page 81 -->
 
 ## HUNTER AND PREY
@@ -2630,8 +2462,6 @@ A tall, moustachioed man with an aristocratic bearing, Sanger is a superb tracke
 28 64 32 36 56 45 48 39 28
 
 Movement: 5/10/15/30 Wounds: 20 Armour: Carapace, pith helm (All 4) Total TB: 3 Skills: Awareness (Per) +10, Command (Fel), Common Lore (Koronus Expanse) (Int), Concealment (Ag), Literacy (Int), Scholastic Lore (Beasts) (Int), Shadowing (Ag), Silent Move (Ag) +10, Speak Language (High Gothic) (Int), Survival (Int), Tracking (Int) +20. Talents: Air of Authority, Basic Weapon Training (Universal), Combat Sense, Crack Shot, Dark Soul, Marksman, Mighty Shot, Peer (Nobility), Pistol Weapon Training (Universal), Rapid Reaction, Sharpshooter. Weapons: Best-Craftsmanship “Nomad” long-las with omniscope (Basic; 150m; S/–/–; 1d10+4 E; Pen 1; Clip 40; Reload 1 Full; Accurate), 2 Belasco duelling pistols (Pistol; 45m; S/–/–; 1d10+5 E; Pen 4; 1 Full; Accurate), mono knife (Melee; 1d5+3 R; Pen 2; Balanced). Gear: Cameleoline cloak, 2 spare power packs, 2 hot-shot charge packs, filtration plugs, multicompass, grapplehawk (see page 375 of the ROGUE TRADER Core Rulebook).
-
-80
 
 ## TOMB OF THE ANCIENTS
 
@@ -2655,8 +2485,6 @@ The Explorers comes across a six armed men, frozen before a massive glowing emer
 
 The source of heat and light in the cosmos, the fiery forges in which the elements of the universe take form, stars are shining beacons of life and hope in the cold, dark void. Yet as vital as they are to life in the galaxy, stars can also be inimical to it. Solar storms, coronal mass ejections, gammaray bursts, and supernovae can all wreak unparalleled devastation. While such events are rare occurrences, an illtimed expedition to a distant system could potentially have unfortunate consequences for a Rogue Trader. A solar storm could severely impede communications with ships in orbit, or even knock them out altogether for a time (generally 1d5 hours), leaving Explorers on the planet below alone and isolated, uncertain as to the cause of the sudden disappearance of their vessel. Worse still, a sudden gamma-ray burst from an old star, binary system, or stellar anomaly could strike a ship in the system, not only knocking out vox communication, but actually damaging components of the ship itself, or even killing some of the crew. Rogue Traders foolish enough to journey to a system whose star is on the verge of going supernova had best pray to Saint Drusus and the God-Emperor for divine protection, as they are surely putting their lives and the lives of their crews in peril of almost certain death.
 
-81
-
 <!-- page 83 -->
 
 ## RAK’GOL SCOUTS
@@ -2668,8 +2496,6 @@ Movement: 8/16/24/48 Wounds: 19 Armour: Implanted Plates (All 6) Total TB: 6 Ski
 #### WS BS S T Ag Int Per WP Fel
 
 (8) (6) 50 31 43 38 40 27 31 28 06
-
-82
 
 <!-- page 84 -->
 
@@ -2703,8 +2529,6 @@ Ship Component: Roll on Table 2–29: 9–10 Ship Components (see page 85)
 
 The galaxy is filled with boundless riches, weapons and artefacts fashioned on a million different worlds, across hundreds of millennia. In the wilds of the Halo Stars, wonders beyond imagining wait to be discovered, but not all treasures gleam with the same lustre. New and unique rewards and loot can supply a satisfying conclusion to a hard-fought battle or tough Endeavour. GMs can use the Treasure Generator to quickly create items with extraordinary qualities, but a bit of creativity can add significantly to their allure. Giving an item a bit of colour and history can bring it to life, and working it organically into the narrative of an adventure can make it a far more memorable and cherished prize. Finding a xenos power sword or unknown plasma gun is fine, but taking a glimmersteel demiklaive from the lifeless hands of a defeated Crow Spirit corsair or pulling an ornate plasma gun with a reaction chamber that pulsates with a sickly green aura found in the sarcophagus of an ancient, mummified warrior-king has more brio and appeal. Likewise, GMs should not feel bound by the bonuses and Qualities listed here. A Yu’Vath weapon might fire Warp-impregnated crystal shards, a flamer possessed by the spirit of a Plaguebearer of Nurgle might spew disgusting, corrosive bile instead of flames, or the relic-rifle of Saint Numeri IV might ignore the psychic protections that heretics use to try to hide from their due “redemption” in the eyes of the Emperor.
 
-83
-
 <!-- page 85 -->
 
 Table 2–25: Melee Weapons
@@ -2734,8 +2558,6 @@ Once the GM determines that the Explorers have unearthed a piece of armour, he c
 Table 2–27: Armour
 
 1d10 Roll Armour 1–2 Reinforced Hauberk (Base Profile: Chest 4; 15kg) 3 Reinforced Helm (Base Profile: Head 3; 9kg) 4–5 Meshweave Cloak (Base Profile: Arms, Body, Legs 3; 6kg) 6 Carapace Chestplate (Base Profile: Chest 6; 7kg) 7 Carapace Helm (Base Profile: Head 4; 2kg) 8 Assassin’s Bodyglove (Base Profile: All 3; 5kg) 9 Light Power Armour (Base Profile: see pages 138–139 of the ROGUE TRADER Core Rulebook) 10 Power Armour (Base Profile: see pages 138–139 of the ROGUE TRADER Core Rulebook)
-
-84
 
 <!-- page 86 -->
 
@@ -2777,8 +2599,6 @@ Alien Technology: See Xenos Tech 7–8 on page 88.
 
 Cursed Artefact: See Twisted Omens 9–10 on page 90.
 
-85
-
 <!-- page 87 -->
 
 Table 2–31: Miracles of the Dark Age
@@ -2808,8 +2628,6 @@ Products of the Dark Age of Technology, when Mankind’s technology was at its z
 #### IMPOSING
 
 While none can say why its creators ornamented this device so noticeably, it makes an undeniable impression upon any who see it, reminding them why the Dark Age of Technology is so fabled and so feared. Melee or Ranged Weapon: Jagged, spinning teeth, glimmering edges, or pulsating red lines cut their way across this weapon. It grants its wielder a +10 bonus on Intimidate and Command Tests. If its user has the Fear Trait, it increases the level of that Trait by 1. Armour: This armour is utterly striking, wrought from solid metal, adorned with beautiful and terrifying imagery, or swathed by mysterious black wisps that conceal the wearer’s features. Its wearer gains a +10 bonus on Command and Intimidate Tests, and gains the Air of Authority Talent while wearing it. Gear or Tool: It is hard to overlook this device, graven as it is with symbols of ancient power.
-
-86
 
 This device grants its owner a +20 bonus to all Opposed Tests he makes while using it if his opponent can see it. Ship Component: An ancient and overwhelming testament to ages long past and knowledge long forgotten, this Component grants the vessel’s commanders a +10 bonus to all Intimidate and Command Tests made aboard a vessel upon which it has been installed.
 
@@ -2842,8 +2660,6 @@ The manufacture of this device was so utterly precise that many users find its e
 #### INDESTRUCTIBLE
 
 Carved from a material that defies explanation or analysis, forged from a lost alloy, or otherwise created in a miraculous fashion, this item is nearly impossible to damage by natural means. Melee or Ranged Weapon: This weapon is made of an adamantine, mysterious metal, cut from crystal, or warded from within by an unseen and perpetually active field. It never loses its edge, and never seems to suffer from the wear and tear of use across countless battlefields. Increase its Damage and Penetration by 2. If it is a Ranged Weapon, it never Jams. It resists all attempts to damage or destroy it via natural means. Armour: Forged by means unknown from a mysterious material, even the sharpest of blades seem to slide off it without piercing. Penetration does not affect any Armour Points provided by this armour. Gear or Tool: This device is virtually unbreakable, and even its complex, moving parts never seem to need maintenance. Though it can run out of power if it requires energy to function, it never breaks, and cannot be rendered inoperable by external effects (other than being shut down via normal procedures). Ship Component: This Component is shielded by a vast and powerful field that crackles to life whenever it would be damaged. Unfortunately, this field draws a great deal of power away from the Component itself. Whenever this Component would suffer the effects of a Critical Hit, it ignores those effects, but becomes unpowered or otherwise non-functional for 1d5 Strategic Rounds as the field overdraws the energy that it normally uses (or the Power that it generates).
-
-87
 
 <!-- page 89 -->
 
@@ -2879,8 +2695,6 @@ Crafted by xenos hands (or claws, as the case may be), alien technology is viewe
 
 Whatever hand wrought this device was a rough one indeed, and the mind guiding it was even more jagged and deranged. Erupting with spines and blades that serve no obvious purpose besides creating a risk to the user, or fitted with shining baubles that serve no purpose at all, this device is an obvious testament to the madness of xenos.
 
-88
-
 Melee Weapon: This melee weapon is hefty, and designed to crush, impale, or otherwise perform its task in some equally unsubtle fashion. Increase its Damage by 4 and double its weight. If it has the Balanced Quality, it loses it. If it has the Power Field Quality, it loses it and gains the Unstable Quality. If it already has the Unstable Quality, it also gains the Shocking Quality. The GM should also roll one additional time on Table 2–35: Quirks (see page 92) for this weapon, and apply the result. Ranged Weapon: This ranged weapon looks less like a gun and more like a club with barrels mounted on it, its blocky construction largely superfluous to its role as a firearm. Increase its Damage by 2, double its weight, and if its Damage Type is Impact, change it to Explosive. If it has the Accurate Quality, it loses it. Otherwise, it gains the Inaccurate and Unreliable Qualities. Strangely, however, in the hands of an Ork, it loses the Unreliable Quality. The GM should also roll one additional time on Table 2–35: Quirks (see page 92) for this weapon, and apply the result. Armour: This armour is incredibly bulky and festooned with absurdly think armour plates, whirring motors, and smokebelching engines. Double its weight, and increase all Armour Points it provides by 3. If it is Power Armour or Light Power Armour, it increases the wearer’s Strength Bonus by +2. It also imposes a –30 penalty on all Agility-based Tests. Gear or Tool: This device is ruggedly constructed—so much so that it could be used as a blunt force weapon in a pinch. Judging by the bloodstains, it has already been used this way in the past. If used as an improvised weapon, this piece of equipment has the following profile: (Melee; 1d10 I or R; Pen 0; Unwieldy). Ship Component: This Component is massive and powerinefficient, constantly belching smoke (which may or may not be toxic to human crewmen assigned to work on it). Increase its Power and Space requirements by 2 (or its Space requirement by 3, if it generates Power). However, thanks to its sheer bulk, this Component ignores the first Critical that would affect it each session. Finally, its obvious xenos origin permanently decreases Morale aboard the ship by 1.
 
 <!-- page 90 -->
@@ -2897,8 +2711,6 @@ Treasure in this category was obviously created to serve its users as effectivel
 
 These items seem ageless, and despite unfathomable ages of neglect, they function as if they had been well-maintained the entire time. They are marked by a silver sheen and odd luminescence that disturbs most who look upon them. Melee Weapon: The weapon changes its Damage Type to Energy, gains the Power Field Quality if it does not have it, and increases its Penetration by 2. Further, if the attacker scores three or more Degrees of Success on any Weapon Skill Test to attack with this weapon, he ignores any Fields or psychic protections shielding his target. Ranged Weapon: The weapon changes its Damage Type to Energy and it never runs out of ammunition, nor needs to be reloaded (though it can still Jam). Further, if the attacker successfully inflicts Righteous Fury with this weapon, that attack also ignores all of the target’s Armour Points. Armour: This Armour is infused with a crackling field of verdant energy that flicks out menacingly to drive off attackers. Whenever the wearer is hit with a Melee Attack, the attacker must make a Challenging (+0) Agility Test or suffer 1d5+2 Energy Damage with the Shocking Quality.
 
-89
-
 <!-- page 91 -->
 
 Gear or Tool: This device never runs out of power (if it requires it) and never shorts out due to electrical interference. If it does not require power to function, it is extraordinarily resilient—it takes minimal effort to maintain, and takes a great deal of effort to damage or destroy. Ship Component: Eerily, this component has no Power Requirements at all—it seems to generate its own energy from the glowing green coils set within. If it is a Plasma Drive (or rather, the inscrutable and sinister equivalent device), it generates 5 additional Power. However, the Component’s sickening glow permanently reduces Morale aboard the vessel by 3.
@@ -2906,8 +2718,6 @@ Gear or Tool: This device never runs out of power (if it requires it) and never 
 #### DEATH-DREAM’S FRAGMENT:
 
 This device is infused with a strange, crystalline material that seems almost organic, and catches the light in eerie and maddening ways. Regardless of its quality, one thing is clear: no sane person would carry such a device, and those who do have willingly taken the first steps on the road to madness. Melee Weapon: Wrought of twisted stone and crystal, this weapon is very alien indeed. Increase its Damage by 2. Further, when wielded by a psyker, it increases his Psy Rating by 2 when he uses powers at the Push Psychic Strength (to a maximum of 10). Ranged Weapon: Bulbous crystals and strange spines protrude from this weapon, and a constant static charge seems to cling to it. The weapon changes its Damage Type to Energy, and it discharges sparks of crackling light that seem to pursue their targets with the ferocity of hungry predators. The weapon’s Clip Size remains the same, but it cannot be reloaded as normal; instead, it seems to draw power by sapping the sanity of its victims. Any creature Damaged by the weapon must make a Challenging (+0) Willpower Test or suffer 1d10 Willpower Damage. Every time it causes Willpower Damage this way, the weapon’s Clip automatically refills. If its Clip ever reaches 0, its wielder gains 1d10 Insanity Points, at which point its Clip automatically refills. If the weapon does not have a Clip Size, due to being a Thrown Weapon, or for any other reason, then this weapon causes any creature harmed by it to make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points. Armour: This armour has been wrought with lines of living crystal that can rapidly expand to seal rents and the wounds of the wearer alike. Whenever the wearer of this armour suffers Critical Damage to a location it protects, he may reduce that Damage by 1d5. If he does so, he gains that many Insanity Points, as the armour grows into his body, forcibly holding his collapsing form together and eroding away at his sanity. As the armour fuses with his biology this way, more and more, he might also find himself incapable of removing it. Gear or Tool: This device is bizarre and inscrutable, made for minds that now slumber beneath stars that have shifted since they last lived. The user must make an Ordinary (+10) Intelligence Test to use it. If he succeeds, he gains an additional +10 bonus to any Tests to which it provides bonuses. If he fails, however, he gains only its normal bonuses, and also gains 1 Insanity Point as the alien contraption stares back into his mind.
-
-90
 
 Ship Component: To install a thrumming crystal relic wrought by accursed xenos upon one’s vessel is to invite doom, even ignoring the prohibitions on such things set forth in Imperial scripture and law. This Component is miraculously never affected by Critical Hit effects that would damage or disrupt it—instead, two other Components of the GM’s choice suffer the effects that it ignores this way. Additionally, its foreboding aura and the rumour-mongering that it inspires in the crew permanently reduces Morale aboard the vessel by 3.
 
@@ -2944,8 +2754,6 @@ All treasures are in some way desirable by their very classification as “treas
 #### ENTROPIC
 
 This treasure answers the silent call of the universe to expend without replenishing, to rust away. No matter how hard the owner of this treasure works, it never seems to stay clean. Melee or Ranged Weapon: This weapon grinds away at anything it strikes, wearing down even the strongest armour over time. Reduce its Damage and Penetration by 1, but every time it strikes a target, reduce that target’s Armour Points on the affected location by 1 until the armour can be repaired. Armour: This armour is covered in an unusual patina of dust, slime, or other corrosive material. While this has no effect on its wearer, weapons that touch it begin to degrade rapidly. Whenever a melee weapon strikes this armour, that weapon’s Damage is reduced by 1 until it can be repaired. Gear or Tool: This device works better than one might expect, but also seems to drain away at the vitality of its owner. It provides
-
-91
 
 <!-- page 93 -->
 
@@ -2997,10 +2805,6 @@ Dogged: For better or for worse, this device seems near-impossible to lose. No m
 
 Lucky: Whatever else it might be, this item is considered a talisman of good fortune. So long as he is in contact with it (or the ship it is installed upon, for Components), the owner of this item counts as having one additional Fate Point that he may spend but may not “burn.”
 
-10
-
-92
-
 <!-- page 94 -->
 
 ## Explorer’s Equipment
@@ -3025,8 +2829,6 @@ among the more exploration-minded Rogue Traders, who found its use in the otherw
 
 Armour Locations Covered AP Weight Availability Delphis Mark II “Prensio” Lifter Armour All 9 155kg Extremely Rare Resciscum Exploration Suit All 4 22kg Rare
 
-93
-
 <!-- page 95 -->
 
 #### RESCISCUM EXPLORATION SUIT
@@ -3036,8 +2838,6 @@ In exploring the furthest reaches of the Imperium and beyond, it is often the ca
 #### MELTA-DRILL
 
 An ancient and forgotten tool, rediscovered alongside the Delphis Mark II “Prensio” Lifter Armour, the melta-drill is a remarkably efficient, if cumbersome, excavation tool. Its original design was pieced together from fragmented archeotech descriptions of a an attempt to create a melta melee weapon The result is a device capable of continuous, short-ranged melta energy emissions, permanently connected to a hefty, backpack-mounted fuel source. This makes the melta-drill excellent for fast, reasonably safe excavation into all but the hardest of materials. Cogitators built into the handle allow for variations in the dimensions of the emissions, from as small as 10cm to as large as 1 metre in diameter. It can bore into all but the hardest of materials, cutting through at a maximum rate of 1 metre per second. It is safe enough (albeit a bit warm) to move into such an opening after a single Round. However, while quite useful for excavation, the sheer size and weight of the melta-drill makes it difficult to use for any great period of time and quite unwieldy in combat situations. A melta-drill always requires both hands to use. If its wielder has a Strength Bonus of 5 or lower (after any modifications, such as for wearing Lifter Armour), he gains 1 level of Fatigue for every minute of use. When wielded in combat, a melta drill counts as a melee weapon with the following profile; (Melee; 2d10+10 E; Pen 13; Unwieldy). The melta-drill is not truly suited for melee combat, however, and so it imposes a –20 penalty on all Weapon Skill Tests to use it and cannot be used as part of a Multiple Attacks Action.
-
-94
 
 #### PLANETARY CODEX
 
@@ -3075,8 +2875,6 @@ comfortably fit virtually any size foot, and can support up to 250kg over liquid
 
 A tool popular amongst some of the (usually short-lived) brand of Rogue Traders who fancy themselves “adventurers,” a grapplewhip is a reticulated length of metal that can rapidly extend to latch on to a surface, or snatch an object when swung like a groxwhip. Though these devices can be dangerous to inexperienced users, lashing back and cutting gashes across an unprepared wielder, they are still popular with certain contingents in the Koronus Expanse. To use a grapplewhip, an Explorer must make a Challenging (+0) Weapon Skill Test. If he succeeds, the Explorer latches the grapplewhip onto a protruding object within 5 metres. The grapplewhip can then retract, albeit not as quickly as it can extend, pulling the object to the person (or the person to the object). A grapplewhip can also be used as an Exotic weapon with the following profile: (Melee; 5m; 1d10+2 R; Pen 0; Flexible, Snare). If a user without the appropriate training to wield a grapplewhip attempts to lash out at a target with an attack and misses, it snaps back, striking him (instead of his intended target) in a randomly determined location.
 
-95
-
 <!-- page 97 -->
 
 #### EXPLORATION MECHADENDRITE
@@ -3086,8 +2884,6 @@ Built to meet the exacting standards of the Priesthood of Mars, an exploration m
 #### JOINT RECONFIGURATION AUGMENTICS
 
 A particularly brave Explorer can choose to undergo a painful and costly techno-surgical process to enhance the range of motion his limbs are capable of achieving. This set of microsurguries, performed only by a select set of Malateks in the Koronus Expanse, increases the pliability of all major joints within the subject’s body, allowing the Explorer to manipulate and contort his body through much smaller spaces. It also reworks the target’s major joints to be completely reversible and able to rotate up to 360 degrees. Besides being an amazing and rather disgusting trick for a Rogue Trader to use at stuffy social obligations, this enhancement can be very useful for one who dares to explore the darkened and abandoned corners of the Koronus Expanse. An Explorer who undergoes this set of rather unpleasant enhancements gains a +20 bonus to all Contortionist Tests. Further, the Explorer reduces the time required for the Squeeze Through Special Use of the Contortionist Skill by half. Further, he gains a +5 bonus to Dodge Tests, given his ability to move in unpredictable and disturbing fashions.
-
-96
 
 However, this surgery is extraordinarily taxing on the Explorer. When an Explorer undergoes the surgery to gain this enhancement, he permanently loses 1d5 from his Strength and Toughness Characteristics. The disturbing nature and lack of obvious mechanical influence of this enhancement might also be mistaken for a mutation by the general public, making it inadvisable to show off too much.
 
@@ -3108,8 +2904,6 @@ THE COLONIAL ENDEAVOUR • COLONIAL STRUCTURE • REPRESENTATIVES • COLONY UPG
 –Excerpt from the founding document of the St. Stephanus colony T
 
 he myriad worlds of the Koronus Expanse are a treasure trove of undiscovered riches and unexploited resources. With the relatively recent (by Imperial reckoning) opening of the Koronus Passage, and the attending gold rush mentality that comes with such a new frontier, countless hardy men and women of the Calixis Sector have left their homes and livelihoods to strike out on their own in the Expanse. Their reasons for leaving hearth and home are as varied as the colonists themselves. Groups of settlers band together to homestead on lush, uninhabited planets, in hopes of a fresh start, away from oppressive Ecclesiarchy or governmental restraint. Others hire on as labourers, scribes, or to fulfil other posts related to the many industrial, mining, agricultural, and commercial concerns slowly expanding into the newly charted Expanse. Still others travel into the darkness of the Expanse to bring the God-Emperor’s light and teachings to those benighted souls who have existed so long without His guidance. Whatever their reasons, whether religious, social, or otherwise, they flock to the Koronus Expanse, and many succeed beyond even their backers’ wildest dreams. There is incredible wealth to be made by establishing Colonies, and this money-making potential has not gone unnoticed by the Expanse’s many astute and canny Rogue Traders. Those with the thrones and the wherewithal can expand their empires, gain favour with different branches of the Adeptus Terra, and increase their wealth, by claiming worlds and founding Colonies on them.
-
-98
 
 Founding Colonies is a double-edged blade, however, a fact which many unwitting or unprepared Rogue Traders learn the hard way. For every way in which a Colony can succeed, there are two in which it may fall short. Crops can fail, plagues can sweep through a population, and saboteurs can destroy infrastructure, to name just a few potential dangers. These threats and countless others await colonists in the wild and dangerous Koronus Expanse. Negligent Rogue Traders entangled in colonisation can easily see their fortunes diminished (or vanished altogether), their lives endangered, or even their Warrant of Trade revoked, depending on the circumstances. With great risk comes great reward, however, a fact that most Rogue Traders know all too well. Despite the inherent risks to their empires, many Rogue Traders cannot resist the incredible potential of founding Colonies. The following chapter outlines the rules necessary for Explorers and Game Masters to design and found Colonies in Rogue Trader. Primarily, the Colony creation rules are designed to give Explorer a set of tools with which to expand their holdings, and increase the wealth of their Explorers. Working in tandem with the extant Endeavour rules, the following rules give Explorers further depth, and more options for detail and control over their ROGUE TRADER games. Finally, these rules also allow Game Masters to create existing Colonies for use in their campaigns, as sites for adventures or vast financial assets over which rival dynasties can contest.
 
@@ -3175,8 +2969,6 @@ As a Colony grows, it becomes very difficult to support it without specific syst
 
 Beyond the necessities, there are a number of Upgrades that the Explorers can put into place in their Colonies to improve the life of its citizens—or their own lives, depending on their predilections. These Upgrades improve the Colony in various specific ways (see Support Upgrades on page 113).
 
-99
-
 <!-- page 101 -->
 
 ## The Colonial Endeavour
@@ -3194,8 +2986,6 @@ No matter how well a Rogue Trader manoeuvres, schemes, and wheedles, even such a
 ## COLONY BY CONTRACT
 
 Thanks to their vast resources, and the immense power granted by their Warrants of Trade, not to mention the great obligation to various branches of the Adeptus Terra built into some Warrants, Rogue Trader houses are occasionally called upon to assist others in the founding of their Colonies. This assistance typically takes the form of handling all of the logistical aspects of colonisation, while the backer, be they the Adeptus Mechanicus, the Adeptus Arbites, or a powerful Calixian mercantile concern, provides the majority of the financial backing. A Colony founded by contract for a third party costs the Explorers less, but also has a smaller payout as the majority of the Profit Factor generated by the Colony goes to the backer, with only a percentage going to the Rogue Trader and his companions. Some Rogue Traders, typically those with other, more substantial investments in other fields, such as commerce or war, prefer this type of colonisation, over the more time and resourceconsuming job of founding a Colony with their own money, and typically only do so to support or enhance their other endeavours.
-
-100
 
 Table 3–1: Colony Creation Costs
 
@@ -3227,8 +3017,6 @@ A Colony’s charter is a legal document, typically issued either by one of the 
 
 The history of the Koronus Expanse (at least as recorded by the Imperium of Man) is littered with stories of colonial adventures gone horribly awry. It is relatively quite easy, in the grand scheme of things, for a Rogue Trader to lose a Colony. Most often, a Colony is lost through mismanagement, or some unforeseen disaster, such as a plague or a xenos invasion. Occasionally, however, a Colony is lost through more duplicitous means. By their nature, Colonies exist on the periphery of a Rogue Trader’s holdings, often on isolated worlds that are weeks, or even months of Warp travel from their closest neighbour, undefended Colonies tend to make easy pickings for those looking to expand their holdings. Taking another Rogue Trader’s Colony can be achieved a number of ways, through negotiation, blackmail and extortion, or simply by landing household troops, deposing the sitting government, and seizing all the colonial assets. The difficulty of taking someone else’s property is left to the Game Master’s discretion, but should always entail the design and execution of at least a Lesser Endeavour. Before starting such an Endeavour, the Game Master should quickly sketch out the basic Characteristics of the Colony to be taken, including any notable Support Upgrades, including Military Garrisons or Arbites Precincts, which would provide any defensive bonuses. The Game Master should also take into account the fact that whomever owns the Colony being repossessed would take great umbrage at their lands, assets, and colonists being disturbed, and would take action against the Explorers accordingly.
 
-101
-
 <!-- page 103 -->
 
 of Profit Factor, to reflect the numerous investments in time, money, manpower, and raw materials. Meanwhile, the Game Master’s primary responsibility during this phase is designing the framework of the Colonial Endeavour to be undertaken by the Explorers as they found their Colony. To aid the Game Master in this task, the Explorers should draw up a list of everything they think that they need to make their Colony successful. Items such as a suitable world for the Colony, the settlement’s hab-installations, any terraforming or atmosphere generation equipment needed, or contracts with branches of the Adeptus Terra. Once this is done, the Game Master then creates the Objectives required for the completion of the Colonial Endeavour, and the Explorers move on to the next step toward their new Colony.
@@ -3240,8 +3028,6 @@ Katya Yefremova, sister of the famed Rogue Trader Lidiah Yefremova, decides to f
 #### ACQUIRING SUPPLIES
 
 Now that the Colony’s charter has been drafted and the Explorers and Game Master have come to an agreement about the goals and objectives of the Colonial Endeavour, it is time to put the Explorers’ plans into action. The Objectives agreed upon during the drafting of the Colonial Charter are now pursued, and the majority of the action and roleplaying of the Colonial Endeavour takes place during this phase. The majority of the work is finding and organising the dizzying number of items needed for such an endeavour, such as prefabricated hab blocks, earth moving and construction equipment, servitors, infrastructure material, and the like. As the materials are gathered, the Rogue Trader has the option of looking either inhouse or externally for elements he needs to make his Colony a success. While a Rogue Trader can always trade on the Calixian Market for what he needs, which requires him to simply make his Acquisition Test, and either haul his new cargo himself, or arrange to have it delivered, he can also reduce his initial outlay by looking closer to home for the equipment that he needs. The resources available to even a middling Rogue Trader house can, and often do, beggar all but the most powerful trade guilds in the Calixis Sector. Thanks to this, a Rogue Trader can rummage through his family’s holdings to see if he can uncover anything to aid him in his Colonial Endeavour. What can and cannot be found is left to the Game Master’s discretion, but a good rule of thumb to follow is that equipment, ships, star charts, surveys of varying quality, and functionaries can often be had, but never the colonists themselves,
-
-102
 
 or any large pieces of infrastructure, like space stations or manufactorums. To find requisite material among his assets, a Rogue Trader makes a standard Acquisition Test, modified by Scale, Craftsmanship, and Availability, as outlined on pages 271 to 276 of the ROGUE TRADER Core Rulebook. If the Rogue Trader succeeds on this Acquisition Test, he reduces the amount of Profit Factor required to found the Colony by one point, and by an additional point of Profit Factor for each additional Degree of Success, to a maximum of four points. A Rogue Trader may only make this internal Acquisition Test once during the course of a Colonial Endeavour. A Rogue Trader’s officers can also be of assistance here, as they are often nobles in their own right, and possessors of sizeable fortunes and holdings. If the Game Master allows it, each of the Explorers can make an Acquisition Test of equal difficulty to the Rogue Trader’s, using the group’s Profit Factor. Every successful Acquisition Test by one of the Rogue Trader’s officers grants a +5 bonus to the Rogue Trader’s Acquisition Test.
 
@@ -3285,8 +3071,6 @@ Complacency reflects the general attitude and comfort of a Colony’s population
 
 A well-ordered populace knows its place, in regards to the laws of both the Colony, and the Imperium at large. Order represents how well behaved and law-abiding a Colony’s citizens tends to be. Orderly Colonies are generally more pliant and more productive, their people knowing their place, and resigned to their work. Disorderly Colonies are fractious and chaotic, their citizens given to protest, work stoppages, and occasionally, even full-blown rebellions. Order is improved by the purchase of Arbites Precincts, Ecclesiarchy Missions, Military Garrisons, and Infrastructure Upgrades. A Colony with Order greater than its Size is considered “Orderly,” and increases its Productivity by 2. If a Colony’s Order ever reaches 0, it collapses into anarchy. Until the Explorers diffuse the situation, the Colony’s Profit Factor Value counts as 0. Further, at the end of every 90-day cycle, its Complacency, Productivity, and Piety all decrease by 1d5 and its Size decreases by 1.
 
-103
-
 <!-- page 105 -->
 
 #### PRODUCTIVITY
@@ -3296,8 +3080,6 @@ A Colony’s Productivity Characteristic reflects how hard and how efficiently i
 #### PIETY
 
 Devotion to (and fear of ) the God-Emperor has kept the majority of Imperial citizens in line for millennia. A Colony’s Piety Characteristic is a reflection of the general religious fervour of its citizens, and is every bit as important to keeping a Colony running smoothly as Order and Complacency. Piety can be improved through the purchase of Ecclesiarchy Missions, Mechanicus Missions, Cultural Districts, and Hard Infrastructure Upgrades.
-
-104
 
 If a Colony’s Piety is greater than its Size, it is considered “Pious,” and its Order and Complacency each increase by 1. If a Colony’s Piety ever reaches 0, its Order and Complacency immediately fall by 1d5, and cannot be increased again until the Explorers resolve the situation. Further, representatives of the Imperium cease to recognise the Colony as an Imperial venture, instead seeing the Colony as a heretical den of iniquity that must be purged. And in some cases, where cults grow strong, wicked prayers to dark gods rise from the streets, and shadowy powers begin to answer, those fanatics might not be wrong.
 
@@ -3331,15 +3113,11 @@ Additionally, Ecclesiastical Colonies are especially good at weathering hard tim
 
 Agricultural Colonies are founded on particularly verdant worlds, to provide both fresh and processed food for growing Rogue Trader empires, and for export to the Calixis Sector. They may also produce goods made from animal or plant by-products, such as treated hides, paper, parchment, vellum, dyes, natural medicines, or other, more esoteric items intended for consumption. While Agricultural Colonies can span whole continents, or even worlds, they have relatively few inhabitants, due to the massive amount of space required for fields, plantations, pasture land, and the raising and keeping of herd animals. Additionally, due to the highly automated nature of agriculture work when performed by servitors and farming machinery, few inhabitants are necessary. Founding an Agricultural Colony requires an initial investment of 1d5+4 Profit Factor. Newly founded Agricultural Colonies have the following starting Characteristics: Size 1; Complacency 1; Productivity 1; Order 2; Piety 1. Additionally, thanks to their constant production of foodstuffs, Agricultural Colonies are less prone to starvation than many of their counterparts. Any time an Agricultural Colony’s Size would decrease, roll 1d10; on a result of 8 or higher, it does not decrease.
 
-105
-
 <!-- page 107 -->
 
 ## COLONIAL LEADERSHIP
 
 The word of the God-Emperor and the founding Rogue Trader house made flesh, a Colony’s governing body is essential to its survival. Tasked with handling the mundane, workaday operations of the Colony while the founder is gallivanting around the Koronus Expanse, the colonial leadership is the person, or group of people, entrusted by the founding Rogue Trader with the care and protection of their investment. These people are typically a mix of brave and hardy visionaries, loyal retainers of the Rogue Trader house, grasping, thronepinching functionaries, sycophants, Imperial plants, hangerson, crooks, and even the occasional trouble maker or saboteur. Upon initial settlement, the governing body of a Colony is typically a single manager or governor, hand-picked by the founding Rogue Trader, backed up by a body of other leaders and specialists. While they have a certain amount of autonomy, especially if the Colony is isolated, or the Rogue Trader who founded the Colony spends little time there, colonial governments are still beholden to their backers, and tend to hew very closely to their instructions. As a Colony grows, so too does its governing body. New positions in the government are created as more functionaries and secretaries are required to handle the incredible amounts of bureaucracy required for a Colony, and the internal complexity slowly expands and bogs down. No matter their fine attributes or shortcomings, a Colony’s leadership has a single purpose: to act as a stand-in for the leadership of the Explorers. It is they who make the day to day decisions that directly affect the colonists as the Rogue Trader is off on the other side of the sector, keeping his empire afloat. Colonial governments collect taxes, push industrial and agricultural sectors to meet or exceed their production quotas, police the populace, and carry on with the day-to-day running of the Colony. A colonial government’s effectiveness is determined by the leadership abilities of the individual in charge (see Table 3–4: Colonial Leadership). The colonial leader, either an Explorer or a Representative
-
-106
 
 Table 3–4: Colonial Leadership
 
@@ -3364,8 +3142,6 @@ Envoys, ambassadors, equerries, governors—all serve beneath Rogue Traders as v
 Each of the following titles represents a type of governing style. Just because they are termed with a particular title, however, does not mean that a given Representative will necessarily hold that rank or position; for example, a member of the Ecclesiarchy appointed to office may be more inclined towards monetary management than tending the souls of his flock, and so may qualify as a Satrap instead of a Cardinal. Every Representative also includes a theme, which is of relevance for their being assigned to Endeavours.
 
 Satrap: The Satrap is an administrator, someone with strong organisational skills and experience with high-stakes negotiation, and can help the Rogue Trader secure practically any item. A Satrap Representative provides a additional +5 bonus to Profit Factor to the Explorers for the purposes of purchasing goods on their own particular Colony. Judge: Judges maintain law and order at any cost. A Colony presided over by a Judge is tightly controlled, and reduces any losses to Order by 1 (to a minimum of 1). Themes: Choose one other than Criminal Cardinal: The spiritual nature of the Cardinal attracts pilgrims, and inspires the locals to pilgrimage, as well. A Colony run by a Cardinal is focused around maintaining the proper devotion to the God-Emperor at all times, and reduces any losses to Piety by 1 (to a minimum of 1). Themes: Creed Colonist Representative: A local has been elevated to a position of governance by the Rogue Trader, which makes the colonists much more compliant on the premise that their complaints are being addressed by someone who understands them. A Colony run by a Colonial Representative is less likely to rebel, and reduces any losses to Complacency by 1 (to a minimum of 1). Themes: Exploration, Trade, Criminal Military Commander: Sometimes a military presence is necessary for the safeguarding of a Colony. Martial law and an expanded garrison are just a few differences from other Colonies. Colonies under Military Commanders are often run as well-oiled machines, and reduce any losses of Productivity by 1 (to a minimum of 1). Themes: Military
-
-107
 
 <!-- page 109 -->
 
@@ -3396,8 +3172,6 @@ Come On, It’s Just a Grox!: This dynasty member is frightened by the sneezes o
 You Built the Palace on a Volcano?!: Unfortunately, this relative is something of an incompetent—left unchecked, he could bankrupt the Colony or pick a fight with an enemy whose resources surpass that of the dynasty, to say nothing of a single Colony. Under no circumstances should he ever be allowed near a diplomatic envoy, unless one wants to start a war. The Colony gains +1 Complacency while administrated by this individual. However, so long as this person is in charge, the GM adds +5 to the result of any roll on Table 3–9: Calamitous Events (see page 119).
 
 81–100
-
-108
 
 <!-- page 110 -->
 
@@ -3469,8 +3243,6 @@ Scholarly: The Representative considers himself something of an academic, and is
 
 Avaricious: Wealth brings pleasure to most rulers, but this Representative enjoys it with a fervour that impresses most Rogue 91–95 Traders, obsessively chasing wealth for its own sake. The Colony gains +1 Productivity while administrated by this individual. 96–100 Quite a character: Roll on this table two more times and apply both results.
 
-109
-
 <!-- page 111 -->
 
 ## SAMPLE REPRESENTATIVES
@@ -3488,8 +3260,6 @@ Prefectus Primus Marlya Sindegrosse, Administratum Satrap Marlya has little time
 Movement: 3/6/9/18 Wounds: 12 Armour: Heavy Tunic (All 2) Total TB: 3 Skills: Awareness (Per), Common Lore (Administratum, Imperium) (Int)+10, Literacy (Int) +10, Scholastic Lore (Bureaucracy) (Int), Speak Language (Low Gothic, High Gothic) (Int), Trade (Remembrancer) (Int). Talents: Light Sleeper, Peer (Administratum), Pistol Weapon Training (SP), Satrap†, Total Recall. Representative Abilities: Satrap†, Administrative Expert††. †Satrap: A Satrap Representative provides a additional +5 bonus to Profit Factor to the Explorers for the purposes of purchasing goods on their own particular Colony. ††Administrative Expert: Any Colony overseen by this Representative increases its Productivity by +2 so long as its Order is greater than its Size. Weapons: Good quality compact stub automatic (Pistol; 15m; S/3/–; 1d10+2 I; Pen 0; Clip 5; Reload 2 Full; Reliable). Gear: 2 data-slates, 1 spare compact stub automatic clip, chrono, good quality clothing
 
 High Councillor Olayo Jurchen, Colonial Delegate While he now spends more time seeing to the running of the Colony than he does back in his old workshop, Olayo still carries a gilded (but otherwise practical) wrench, to remind him of his humble origin. He still makes regular checks, in person, of the working conditions of his fellow colonists, and has fought for a better life for them, whilst also aiming to keep his Rogue Trader employer happy with the Colony’s tithe.
-
-110
 
 #### High Councillor Olayo Jurchen
 
@@ -3529,8 +3299,6 @@ Cardinal Szarkos’ exact background is unknown, but she once held a position in
 
 Movement: 3/6/9/18 Wounds: 16 Armour: Reinforced robes (All 3) Total TB: 4 Skills: Awareness (Per), Command (Fel), Common Lore (Ecclesiarchy, Imperial Creed, Imperium) (Int), Interrogation (WP) +10, Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Tech-Use (Int). Talents: Pistol Weapon Training (Universal), Cardinal†, Jaded, Orthoproxy, Quick Draw. Representative Abilities: Cardinal†, Military- Minded††, Zealous†††. †Cardinal: A Colony run by a Cardinal is focused around maintaining the proper devotion to the God-Emperor at all times, and reduces any losses to Piety by 1 (to a minimum of 1). ††Military-Minded: Any Colony overseen by this individual increases its Productivity by +1. †††Zealous: Any Colony overseen by this individual increases its Piety by +1. Weapons: Ceres-pattern bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing), Mars-pattern inferno pistol (Pistol; 10m; S/–/–; 2d10+8 E; Pen 13; Clip 3; Rld Full) Gear: Ministorum priest’s regalia, prayer book.
 
-111
-
 <!-- page 113 -->
 
 ## Colony Upgrades
@@ -3544,8 +3312,6 @@ hile Colonies are as broadly varied as the reasons for which they are founded, t
 ## INFRASTRUCTURE UPGRADES
 
 When the Explorers are mustering their resources, the majority of the resources they are mustering are directly related to the Colony’s starting infrastructure. A Colony’s Infrastructure Improvements include all major systems and physical networks required for the basic survival of the colony. Energy generation and transmission, transportation of people and goods, management of water and food, and even the disposal of refuse fall into the Hard Infrastructure category. Hard Infrastructure is essential for the growth and survival of a colony, and must be improved and updated regularly, so that a colony may reach its full potential. Every Settlement begins with the basic infrastructure systems detailed below. However, their exact nature is left to the discretion of the Explorers and the Game Master. Not all Colonies have the same power generation system or pollution control needs. Whenever a Colony’s Size increases, the Explorers can choose to invest in a Hard Infrastructure Improvement. The Improvement most needed by the populace is dictated by the Game Master, who can choose or roll on Table 3–7: Infrastructure Requirement after the Colony’s Size increases (see page 113). Once the general type of Hard Infrastructure Improvement is determined, it is up to the Explorers to decide the exact narrative nature of the Improvement that grants the bonuses described in the relevant section. Colonies that have recently experienced growth lose 1 Complacency until the newly required Infrastructure Improvements are made. Once the new Infrastructure Improvement is completed, it regains that lost point of Complacency. Acquiring and building even a simple Improvement can be a monumental undertaking for a Rogue Trader and his companions. Even the smallest Improvement can require all of the attention and resources that a Rogue Trader can bring to bear, and many are, by necessity, incredible feats of civil engineering. Upgrading Hard Infrastructure requires the drafting and implementation of a
-
-112
 
 Lesser or Greater Endeavour, the rules for which are found on page 276 of the ROGUE TRADER Core Rulebook. As with all Endeavours undertaken in the process of founding and growing a Colony, these Endeavours produce no immediate Profit Factor benefit upon completion. Instead, the Colony itself generates more Profit Factor for the Rogue Trader, thanks to the improvement of the Colony’s Characteristics.
 
@@ -3583,8 +3349,6 @@ Covering both internal and external communications, a Colony’s Communications 
 
 Support Upgrades are upgrades that can be purchased for a Colony at any time. These upgrades are nonessential additions that, while not necessarily required for the survival of the Colony, are extremely valuable additions, which improve the health, productivity, and well-being of a Colony and its inhabitants. As with anything required for a Colony, Soft Infrastructure Improvements require inordinate amounts of time and money to acquire, and space in the Colony to build them. Like Infrastructure Upgrades, acquiring Support Upgrades requires the successful execution of either a Lesser or Greater Endeavour, depending on the scope of the Improvement. Each Improvement’s Endeavour requirement is listed in its description. In addition, as with the Infrastructure
 
-113
-
 <!-- page 115 -->
 
 Upgrades, these Endeavours provide no additional Profit Factor for their successful execution. Instead, they reward the Explorers with the benefits of the Support Upgrade. Along with the Endeavour required to secure the Improvement, the Size of a Colony dictates the number of Improvements that can be purchased and installed in the Colony. A Colony cannot have more Support Upgrades than its Size. Many of the Improvements listed below, such as the Arbites Precinct, can be purchased more than once to gain their benefits multiple times.
@@ -3596,8 +3360,6 @@ While every Colony has a set of laws codified in its founding charter, and is pr
 #### ECCLESIARCHY MISSION
 
 Ecclesiarchy Missions come in many shapes and sizes, and run the gamut from single missionaries, to hospitals and schools, built and administered by various orders of the Adepta Sororitas, to churches, chapels, cathedrals, and other grand works, dedicated to His name. Particularly pious Rogue Traders may, if they so choose, petition the Calixian Synod to send an Ecclesiarchy Mission to their Colony. As with all Upgrades related to the Adeptus Terra, acquiring an Ecclesiarchy Mission requires successful execution of a Lesser Endeavour. This should involve travelling to (or sending duly appointed representatives to) either Scintilla or Maccabeus Quintus to petition the leaders of the Synod there for Ecclesiarchical assets and personnel. As the Explorers file their petition and prove their piety and fealty to the Ecclesiarchy, the Game Master should make sure to take into account any Peer (Ecclesiarchy), Good Reputation (Ecclesiarchy), or Enemy (Ecclesiarchy) Talents possessed by the Explorers, and adjust the difficulty of any encounters accordingly. The arrival of an Ecclesiarchy Mission to a Colony is an auspicious occasion indeed. It shows that both the Colony and the Rogue Trader backing it are blessed by the God-Emperor, and that the citizens of the Colony are worthy of His grace. The constant reminders
-
-114
 
 of the God-Emperor’s blessings and teachings fortify the spirit of a Colony’s people. The Colony’s Piety Characteristic increases by 1, and Tests made to convince or cajole the citizenry into action they might not otherwise accept gain a +10 bonus so long as the Explorers themselves appear sufficiently pious. This Upgrade can be purchased multiple times, and its effects are cumulative.
 
@@ -3625,8 +3387,6 @@ Largely the purview of the Ecclesiarchy, which has a monopoly on what passes for
 
 White-hot blast furnaces, bustling refineries, deep and sprawling mine complexes, and the constant clamour of massive foundries are all hallmarks of a healthy industrial sector. Industrial production in the Imperium of Man is undertaken on a grand scale, and whole worlds are regularly consumed and stripped bare of their resources, and even their atmospheres, by the everravenous economy of the Calixis Sector. The Koronus Expanse possesses countless uncharted worlds, each one a potential untapped treasure trove for
 
-115
-
 <!-- page 117 -->
 
 a budding industrialist. Industrial Facilities include all manner of heavy industry common in the Imperium, and can produce anything from corpse starch rations to voidship components. Mines, refineries, and even large-scale agriculture operations are also considered Industrial Facilities, as each produces something of tangible value to the Imperium of Man and their operators. Industrial Facilities are the heart and soul of Industrial and Mining Colonies, the driving economic force behind their growth, and the main provider of wealth and power for the backers. Even those Colonies with other priorities, such as Ecclesiastical Colonies, have one or two Industrial Facilities to prop up their economies. Due to the near monopoly on technology and industry possessed by the Adeptus Mechanicus, gaining an Industrial Facility for a Colony is nearly as difficult and time consuming as attaining an Imperial Guard Garrison or an Imperial Navy Station. Rogue Traders interested in improving their industrial infrastructure must travel to Scintilla or the Lathes, and prove their worth to the priests of the Machine God found there, in a similar fashion to attaining a Mechanicus Mission. An Industrial Facility increases a Colony’s Productivity by 1. If the Game Master allows it, the Explorers can state the exact nature of what the facility produces (lasguns, for instance), which can lead to further adventures, depending on the nature of the product, which might have effects when they interact with other organisations and individuals throughout the course of the game. This Upgrade can be purchased multiple times, and its effects are cumulative.
@@ -3638,8 +3398,6 @@ Rogue Traders frequently build lavish personal accommodations on their colonised
 #### CONTACTS
 
 A Colony is, of course, populated by a host of NPCs. Nominally, these individuals are all under the authority of the Rogue Trader, but that does not mean they do not have goals and ambitions of their own. Despite the countless people who simply disappear into the abyss of humanity populating a venture the size of a Colony, some individuals invariably rise above the faceless masses of humanity and offer some skill, service, or knowledge of interest to the Rogue Trader.
-
-116
 
 Each time the Explorers purchase this Upgrade and cultivate Contacts within a Colony, they meet 1d5 NPCs within the Colony, each of whom has something that makes that person stand out. This might be a relationship with a local group that has a local presence such as the Ecclesiarchy or Adeptus Mechanicus, an unparalleled knowledge of the underworld within the Colony, or even knowledge of things more forbidden and dangerous—mutant societies in the underhive, hidden cults, other inhabitants of the world unknown to the Explorers. These Contacts grant the Explorers a +10 bonus to Fellowship-based Tests with the group with which they are affiliated, if applicable. Further, the Explorers can use them to delve into the shadowy portions of their own Colonies that they might not otherwise see, and the Game Master can use them to bring urgent matters to the Explorers’ attention, giving them a chance to move proactively before crises erupt. This Upgrade can be purchased multiple times, and its effects are cumulative.
 
@@ -3666,8 +3424,6 @@ of which table to use can be a conscious one, or the Game Master can roll 1d10 a
 #### FAILURE CASCADE
 
 Once a Colony’s Characteristics start to collapse, it is typically a quick and bloody downward spiral, leading directly to failure and dissolution of the Colony, and perhaps to the deaths of numerous loyal Imperial subjects. Temporarily stabilising a failing Colony requires a Challenging (+0) Command or Intimidate Test on the part of the Rogue Trader, or, in case of his absence, the colonial leadership. This reflects the efforts of those in power to calm the colonists, restore confidence, and restart production with rousing speeches, appeals to the colonists’ sense of duty and piety, and the iron-handed justice of law enforcement. The following Colony Upgrades grant a +5 bonus to the Test: Arbites Precincts, Ecclesiarchy Missions, and Imperial Guard Garrisons. Success on this Test stops the Colony from completely collapsing in the short term, but the Explorers must take action to remedy the root problem or raise the Colony’s Characteristics back above 0 quickly, before things get out of hand once again.
-
-117
 
 <!-- page 119 -->
 
@@ -3714,8 +3470,6 @@ Ancient, pre-Imperial ruins are found on the opposite side of the globe from the
 As work proceeds on a massive infrastructure project, strange ruins are discovered deep beneath the planet’s surface. The ruins seem to be a massive, high-tech underground complex of obviously Imperial provenance. Perhaps it contains a fragment of one of the near-mythical Standard Template Constructs, or ancient slumbering cogitators that contain hitherto unknown, and very valuable, information about the world the Colony is on, its star system, and the surrounding star systems. The nature of the discovery and its highly beneficial effects on the Colony and its inhabitants are left to the Game Master’s discretion, but whatever the case, it requires the Explorers’ immediate attention. At the very least, if the Explorers choose to follow this up, it could provide material for an Endeavour or even a Grand Endeavour. Of course, rival Rogue Traders might also notice this grand windfall, and the Explorers must be wary that they protect their prize...
 
 10 or higher
-
-118
 
 <!-- page 120 -->
 
@@ -3819,8 +3573,6 @@ underground complex, or what amazing secrets it may hold, the discovery is bad f
 
 the discovery and its deadly effects on the Colony and its inhabitants are left to the Game Master’s discretion, but whatever the case, it requires the Explorers’ immediate attention or else the Colony will certainly meet a grizzly fate.. At the very least, it should require the Explorers to enter an Encounter Site based on the nature of the discovery and destroy the source of the threat (see Encounter Sites on page 58); in the worst case scenario, an orbital intervention might be required to make sure that the corruption cannot spread...
 
-119
-
 <!-- page 121 -->
 
 ## Outsourcing Objectives
@@ -3830,8 +3582,6 @@ the discovery and its deadly effects on the Colony and its inhabitants are left 
 –Katya Yefremova N
 
 o Rogue Trader, no matter the number of ships they possess, or the size of their holdings, can be involved in every single decision made in his empire. Not even Aspyce Chorda or Calligos Winterscale, powerful though they are, can be everywhere at once. This is why Rogue Trader dynasties employ thousands of scribes, functionaries, serfs, and litigants, to assist them in the daily work of running their businesses. As stated elsewhere, the founding of any Colony is a great undertaking, requiring massive outlays of wealth, resources, and vast amounts of labour. To aid them in their colonisation endeavours, the Explorers may Outsource some of the work required to found their Colony. At its most basic, Outsourcing means that the Explorers use their numerous minions, lackeys, proxies, and functionaries to do the heavy lifting of their colonial endeavour. This frees the Explorers up to perform the more glamorous or exciting tasks involved in founding their Colony while their underlings handle the drudge work. While on the surface, getting potentially boring or undesirable tasks off of the Explorers’ plate sounds all well and good, there are certain inherent dangers in trusting key jobs to others. First and foremost, since hired help never has the same kind of immediate, near to hand resources and vast real world experience as the Rogue Trader who employs them, it takes more time and effort to complete what would typically be an easy task, by Rogue Trader standards. This means that any Objective of the Colonial Endeavour that is Outsourced to hirelings produces half of its stated Achievement Points, meaning that the Explorers must make up the difference in their own Objectives, by going above and beyond what they planned, so as to ensure the success of the Colonial Endeavour. This reflects obstacles and setbacks experienced by the hirelings, such as travel and weather interference, time-delays in receiving shipments or support, garbled orders from the Explorers, as well as general laziness, malingering, theft, and embezzlement by the hirelings, as they go about executing their employers’ orders. Secondly, whenever the Explorers entrust their allies with important tasks, no matter how devoted, experienced, or handsomely paid they are, there is always the chance that they fail. Add to this the fact that many of the tasks commonly Outsourced by Rogue Traders are either boring, menial, or both, and that the work is carried out largely unsupervised, outsourcing is very often a recipe for complication, if not outright disaster. This is not to say that the effects of an underling’s failure cannot be mitigated, especially if the Explorers catch the mistake in time. More often than not, however, the mistake goes undetected until it is too late to correct, and the Explorers are forced to deal with it after the fact.
-
-120
 
 #### WITH GREAT POWER...
 
@@ -3877,8 +3627,6 @@ The secrecy of the Outsourcing success roll is important for maintaining a certa
 
 Once the Command Test is made and the chance of success is tallied, the Explorers’ role in the Outsourcing are largely at an end. The responsibility for the rest of the Outsourcing now falls to the Game Master. There are a number of rolls that the Game Master needs to plot out the events of the Outsourced venture, and all of them take place out of the sight of the Explorers. The first and most important roll that the GM has to make is the Outsourcing Success Roll. After the Explorers make their Command Test, the Game Master rolls 1d10 plus any bonuses or penalties that the Explorers incurred with their Command Test or other conditions; a final result of 6 or higher means that the underlings tasked with the Outsourcing complete their orders successfully. A final result of 5 or lower means that their lackeys failed, and the Outsourcing is a bust. The Game Master then rolls on Table 3–11: Severity of Failure to see just how catastrophically the hired help fails their employer. Once the severity of the failure has been established, the Game Master then either designs a scenario that explains the failure
 
-121
-
 <!-- page 123 -->
 
 Table 3–12: Outsourcing Completion Time
@@ -3890,8 +3638,6 @@ as it fits in within the context of the overall narrative, or, if he has no expl
 ## CONSEQUENCES OF INACTION
 
 Now that rolls have been made, success or failure has been determined, time has passed, and the Explorers have done what they could to ensure that their orders were followed to the letter, the time has come to enjoy the fruits of someone else’s labour—or to suffer the consequences of their abject failure. This final phase of Outsourcing the Colonial Endeavour typically takes place months after the initial rolls were made, and while the Explorers were off doing something they considered more worthy of their time. The final result of the Outsourced venture is revealed to the Explorers, and they now either reap their rewards, or deal with the consequences of their hireling’s failure. If the Outsourced task was successful, the Explorers simply note down that the Outsourced objective is achieved, tally their Achievement Points, and go about the business of completing the founding of the Colony. The successful completion of an Outsourced Colonial Endeavour Objective also has the possibility of providing the Explorers with useful contacts, which they can use in the future. For example, the foodstuffs get delivered to the Colony undamaged, and ahead of schedule. The captain and crew of the merchant ship hired to move the foodstuffs have proven themselves as
-
-122
 
 solid and reliable. The relationship between the Explorers and the merchant ship has been extremely amicable and profitable for both sides, and the merchant captain states that he would be more than happy to work with the Explorers in the future, whenever they need him. If the hirelings failed in their task, however, a whole new set of problems for the Explorers arises. First, they need to figure out what has been lost on the Outsourcing. An Outsourced Objective that fails always fails to generate enough Achievement Points to complete the Objective. Depending on the severity of the failure, some or all of the Achievement Points could be lost. In extreme cases, the Explorers could even lose Achievement Points already accrued from other, successfully completed Objectives, a situation that could put the whole of the Colonial Endeavour at risk. At this point, the Explorers have the option of attempting to fix the problem by carrying out the Objective themselves, or to create a new Objective, to make up for their lost Achievement Points. This is a perfect opportunity for good roleplaying, and for the characters to use every bit of skill and luck to try to get some benefit from a bad situation.
 
@@ -3913,8 +3659,6 @@ EXPLORATOR FLEET KX-557.V • CORSAIR-CAPTAIN JALTHAS METTIERE • THE FREEBOOTE
 
 n a regular basis, a Rogue Trader and his crew encounter sights and creatures undreamt of by the vast majority of Imperial citizens. In fact, from stellar phenomena to hideous xenos, the Koronus Expanse abounds with spectacles and nightmares that would shatter the sanity of any who are not seasoned void travellers. And though a Rogue Trader and his crew may cross vast reaches of space without catching sight of another living soul, the Koronus Expanse is far from devoid of travellers. Indeed, Explorers often encounter others when—and where—they least expect. Even the simplest Endeavours can be complicated by unexpected interference from “interested” parties. Within the bounds of the Imperium, numerous factions and groups, both official and unofficial, open and secret, dictate the delicate balance of power. Even the monolithic organizations of the Adeptus Terra are riven with internal discord and factionalism. Despite radically different approaches, fundamental similarities do unite the noble houses, Planetary Lords, and the servants of the Priesthood of Earth. Outwardly, at the least, these groups all serve their function in the name of the Emperor, and for the good of mankind. Even the most jaded noble can appreciate the fact that, without the grim presence of the Adeptus Arbites, or the food shipments arranged by the Administratum, his own power could easily slip away in the fires of revolt and anarchy. Things are quite different in the Koronus Expanse, where the Imperium can seem very far away. A social faux pas or indignant threat could ignite full-scale war—and this is when dealing with fellow Imperial citizens. Countless groups and factions exist in the depths of space—alien races with millennia-old treaties, kingdoms devoted to Dark Gods, and errant human cultures, hidden from the light of the God- Emperor. A savvy Explorer must know when to fight, and when to parley. Far from the void docks of Footfall and Port Wander, a single skirmish could spell doom for a ship. Dealing with the factions of the Expanse is no simple task, however. Even the most basic common ground of a shared genetic heritage is lacking when dealing with xenos races. The groups presented in this chapter have the potential to become valuable allies or dangerous foes for a group of Explorers. Each is a powerful faction in their own right, with resources that are likely to rival or outmatch even the wealthiest Rogue Traders. Each group has its own goals and objectives, which might align
 
-124
-
 #### WHERE ARE THEY?
 
 The whereabouts of the factions presented in this chapter have intentionally been left vague, so that GMs can insert them easily into the campaign, regardless of the Explorers’ location. All of the following factions are highly mobile, with goals that could feasibly bring them to almost anywhere in the Expanse, or even beyond. In fact, the Explorers could potentially encounter a faction repeatedly in the course of their travels, particularly if their goals align or directly conflict. This makes the factions here well-suited for use as long-term foes or rivals. Of the following factions, all count their ships as home, and only the corsair fleet has fixed holdings. Still, these are widely dispersed, and not intended for long-term lodging. Further, all four factions have goals that regularly take them into unknown and unexplored areas—such as those that the GM might create, using the rules given in Chapter I: World Generator.
@@ -3933,8 +3677,6 @@ he Adeptus Mechanicus is a secretive organization, conducting a never-ending sea
 
 Contact between the Adeptus Mechanicus of the Calixis sector and Explorator Fleet KX–557.V is sporadic, to say the least. Thanks to the venerable technologies of the Priesthood of Mars, the fleet is capable of operating for extended periods of time without the need to refuel or resupply. Apart from the occasional astropathic message—many of which never reach their intended destination—Explorator fleet KX–557.V has had no known encounters with other Imperial forces in over a decade. The fleet’s mission is one of ongoing exploration, into the deepest reaches of the Koronus Expanse. While the Tech- Priests of the fleet take an appropriate interest in unusual stellar or geologic phenomena, their primary goal is the pursuit of the Quest for Knowledge in the form of a search for archeotech, driven by the possibility of recovering STC fragments left behind by the ancient human inhabitants of the Expanse. Explorator Fleet KX–557.V comprises seven vessels of cruiser class, accompanied by numerous escorts. Additionally, this stellar caravan tows several orbital sensoriums, that it might leave a Mechanicus presence to observe any particularly worthy phenomena or systems. These orbitals are designed to be entirely self-sufficient, accommodating a single Tech- Priest and a servitor crew almost indefinitely. Without an Astropath to transmit messages, however, the findings of such an installation can only benefit the Adeptus Mechanicus should a vessel return to retrieve the data at a later date. Thus far, Explorator Fleet KX–557.V has seeded four such orbital stations in the depths of the Koronus Expanse, but has yet to make further contact with any of them. These sensorium
 
-125
-
 <!-- page 127 -->
 
 platforms feature formidable automated defences, as the augury arrays and other sophisticated systems with which they are equipped would prove a tempting target to pirates or even unscrupulous Rogue Traders. The fleet has no way of knowing if these stations are even still intact, or if the Tech-Priests left to monitor them are still alive. Some of these stations have been in operation for decades, all the while collecting data, to fill extensive cogitator banks. All manner of secrets may be held by these isolated stations, perhaps never to be shared with the Mechanicus—particularly if someone else collects them first. Explorator Fleets, as with the fleets of Rogue Traders, stand to encounter any number of perils in their journeys, not least of which are ravenous xenos and piratical raiders. As befits the holders of the rarest weapons and technology known to mankind, the Adeptus Mechanicus does not send their envoys into the cold of space unprepared. While warfare is not the function of Explorator Fleet KX–557.V, it is fully capable of defending itself, and of demolishing those xenos and heathen creations which are so great an affront to the Omnissiah that they cannot be permitted to exist. The cruisers and escorts of the fleet mount a fearsome array of plasma batteries, lances, and even more esoteric weapons. The disciples of the Machine God are loathe to allow their works to fall into the hands of unbelievers, and so mount a formidable defence against boarding actions, in the form of combat and murder-servitors, and even the infamous Crimson Guard of the Lathe Worlds. Large numbers of these warriors are retained, to ensure an insurmountable defence. Additionally, should the Explorator Fleet encounter an enemy in possession of sanctioned voidships that need be returned to the fold, waves of assault boats, carrying advanced murder-servitors, allow for the Tech-Priests of KX–557.V to acquire control of a vessel without risking its destruction through ranged fire. In the case of a truly hopeless scenario, the masters of the fleet would destroy their vessels, rather than let them fall into the hands of heretics or aliens. By the grace of the Omnissiah, the Tech-Priests pray that these self-destruct features need never be tested.
@@ -3942,8 +3684,6 @@ platforms feature formidable automated defences, as the augury arrays and other 
 ## MASTER OF THE FLEET
 
 For nearly half a century, Explorator Fleet KX–557.V has been under the overall command of Magos-Commodore Gnothis Trannarch. In the name of the Omnissiah, Trannarch leads the fleet in its mission of discovery, commanding from the bridge of the Lathe-class monitor-cruiser Eternity Bell. During its extensive travels in the Koronus Expanse, Explorator Fleet KX–557.V has encountered many wonders, from semisentient nebulae to heretofore unknown xenoforms. Despite this, the Magos’ attention has long been fixated on a world that exists as little more than rumours and legends. At some point in the Explorator Fleet’s journey, Magos Trannarch heard tales of a world somewhere in the Expanse that is devoid of life, yet where great edifices and technological artefacts from mankind’s distant past are maintained, through purely automated means. Further scraps of evidence—ancient legends, corrupted data-journals, and the ravings of savant-hermits—lent further credence to the story. The Magos became obsessed with stories of this self-sustaining, artificial world, eagerly
-
-126
 
 following up on any evidence or rumours of its existence. In recent years, the Magos has conducted his fleet with a newfound sense of purpose, as if he possesses some new, vital information as to the whereabouts of this phantom machine-world, and his obsession has become the driving force behind the fleet’s route and activities. If the world can be found, it would provide a trove of insights into the miraculous works of the Dark Age of Technology. How such a world might have survived the Age of Strife virtually intact is, in itself, a vexing question, and to find the answer would be a great discovery. Recently, Trannarch has come into possession of information regarding the machine world that has brought him into conflict with Eldar pirates of the most depraved sort. Despite the loss of life, and the atrocities inflicted by these sadistic xenos, Trannarch shows no regret, and is more driven than ever.
 
@@ -3979,8 +3719,6 @@ As with most of the upper echelons of Cult Mechanicus leadership, Gnothis Tranna
 
 Movement: 3/6/9/18 Wounds: 18 Armour: Machine Trait (All 4) Total TB: 5 Skills: Awareness (Per), Common Lore (Adeptus Mechanicus, Tech) (Int) +20, Common Lore (Imperial Navy, Imperium, Navis Nobilite, Koronus Expanse) (Int), Forbidden Lore (Adeptus Mechanicus, Archeotech) (Int) +20, Speak Language (Explorator Binary, Low Gothic, High Gothic, Techna Lingua) (Int), Literacy (Int), Logic (Int) +10, Tech-Use (Int) +20. Talents: Ambidextrous, Binary Chatter, Chem Geld, Disturbing Voice, Ferric Summons, Heightened Senses (Sight), Luminen Shock, Mechadendrite Use (Manipulator, Utility), Orthoproxy, Paranoia, Swift Attack, Technical Knock, Touched by the Fates (3), The Flesh is Weak (4). Traits: Machine (4), Mechanicus Implants. Cybernetics: Calculus Logi Upgrade; Good Craftsmanship Bionic Left and Right Arms, Legs, Respiratory System, and Eyes; Vox Implant; Manipulator Mechadendrite; Utility Mechadendrite. Weapons: Hellpistol (Pistol; 35m; S/2/–; 1d10+4 E; Pen 7; Clip 40; Reload 2 Full), Omnissian axe (Melee; 2d10+8 E; Pen 6; Power Field, Unbalanced). Gear: Adeptus Mechanicus robes, sacred unguents, dataslate, combi-tool.
 
-127
-
 <!-- page 129 -->
 
 ## TECH-PRIEST ULMIR ARVEIN
@@ -3994,8 +3732,6 @@ A senior Tech-Priest aboard the Corpus Ferrum, Ulmir Arvein is esteemed by his p
 42 44 38 48 32 60 41 42 25
 
 Movement: 3/6/9/18 Wounds: 16 Armour: Mesh-lined robes (All 4) Total TB: 4 Skills: Awareness (Per), Common Lore (Adeptus Mechanicus, Tech) (Int) +20, Common Lore (Imperium, Koronus Expanse) (Int), Forbidden Lore (Adeptus Mechanicus, Archeotech, Xenos) (Int) +10, Speak Language (Explorator Binary, Low Gothic, High Gothic, Techna Lingua) (Int), Literacy (Int), Logic (Int) +10, Tech-Use (Int) +20. Talents: Ambidextrous, Binary Chatter, Chem Geld, Disturbing Voice, Ferric Summons, Luminen Shock, Mechadendrite Use (Utility, Weapon), Orthoproxy, Paranoia, Swift Attack, Technical Knock, Touched by the Fates (2). Traits: Mechanicus Implants. Cybernetics: Bionic Right Eye, Bionic Left Arm, Manipulator Mechadendrite, Weapon Mechadendrite. Weapons: Inferno pistol (Pistol; 10m; S/–/–; 2d10+8 E; Pen 13; Clip 3; Full), power axe (Melee; 1d10+10 E; Pen 7; Power Field; Unbalanced). Gear: Adeptus Mechanicus robes, combi-tool, dataslate, sacred unguents.
-
-128
 
 ## Corsair- Captain Jalthas Mettiere
 
@@ -4019,8 +3755,6 @@ adorning the sides of the Lux Invictum depict Mettiere’s personal flag—a sku
 
 It is clear that a fleet the size of Mettiere’s requires significant resources to maintain, and a safe harbour to repair and resupply. Numerous stories of Mettiere’s base of operations have circulated throughout the Expanse. While the details vary, the name Pathox is generally attributed to Mettiere’s fastness. According to many of these stories, the pirate lord has taken a large asteroid, a moon, or even a planet as his sovereign domain, outfitting it with docks, facilities,
 
-129
-
 <!-- page 131 -->
 
 and great vaults, to store his stolen wealth. Others claim that Pathox is an ancient and immense void station. These stories quite probably have some basis in fact—Mettiere’s fleet has never been sighted at Footfall, and he has no known associates amongst the Rogue Traders or criminal elements present in the Expanse. Mettiere is generally thought to operate out of an undiscovered heathen world, somewhere in the Expanse. If this is the case, it is unclear if Pathox refers to a bastion, a world, or even a star system. Despite the lack of information regarding Mettiere, many have been intrigued by these stories. If there is a single repository for Mettiere’s wealth, such a treasure trove would be immense. This has led several other groups of pirates to search for Pathox, as well as a number of Rogue Traders. Most Rogue Traders would feel more than justified in relieving Mettiere of his ill-gotten wealth. After all, as long as the wealth is funnelled back into the Imperium, some say, it matters little if it is returned to its previous owner. In fact, Jalthas Mettiere is far too clever to stash his illgotten wealth in a single locale. Pathox actually refers to a number of hiding places scattered across the Expanse, ranging from forgotten keeps on feudal planets, to abandoned orbitals, to lightless asteroids in the deep void. Referring to his hideaways collectively in this way is a deliberate attempt to mislead those who might seek to find Pathox—and it does seem to be working, so far. In addition, the ever-diplomatic Mettiere has struck bargains with a number of human, and perhaps even non-human factions, throughout the Expanse, paying generously for lodging and ship components, and sometimes even vowing protection for these communities from other pirates, who might wish them harm. It is possible that Mettiere may even count Rogue Traders amongst these allies—though only the most arrogant would shelter such an infamous enemy of the Imperium.
@@ -4028,8 +3762,6 @@ and great vaults, to store his stolen wealth. Others claim that Pathox is an anc
 #### THE ABOMINATION
 
 Though the origins of the Navis Nobilite are shrouded in mystery, Imperial scholars believe that the Navigator Gene first developed sometime during the Dark Age of Technology, greatly increasing Mankind’s capacity for space travel. Though many Navigator families met their demise during the Age of Strife, with the survivors forming the Navis Nobilite of today, some theorize that other family lines possessed of the Navigator Gene may have survived amongst the far-flung colonies of the galaxy, beyond the reach or knowledge of the Imperium. Such a possibility is of grave concern to the Navis Nobilite, as the discovery of such “rogue Navigators” could be highly damaging to their own power. Even worse, such a discovery could be a great boon for the enemies of the Imperium, including seditious Planetary Governors, or even the servants of the Ruinous Powers. Disturbing reports have reached the ears of the Navigator Houses of the Calixis Sector of a possible unsanctioned Navigator in service to the pirate prince Jalthas Mettiere. If true, this could help to explain the corsair’s success, as the longer Warp jumps afforded by a Navigator would be invaluable to a pirate fleeing Imperial justice. At great risk of death and damnation, agents of the Navis Nobilite have allegedly confirmed
-
-130
 
 +++ [Transcript of Voxcast recording recovered from hulk of the merchant freighter Blessed Lady] +++ [Begin Transcript] Unknown Vessel: Ahoy! I would speak to the captain of your fine vessel. Blessed Lady: I am Captain Krex of the Blessed Lady. Why do you block our path? Unknown Vessel: I am Captain Jalthas Mettiere of the Lux Invictum. Surrender your cargo, and I swear on my honour that no harm will come to you or your crew. Blessed Lady: [Hushed, urgent voices can be heard in background] This cargo is the property of the Emperor, and it is my holy duty to see that it reaches its destination. I refuse your terms. Lux Invictum: A pity, that. It is my cargo now; you would do well to accept this fact and avoid unnecessary loss of life. From my understanding, your Emperor has quite a lot of property—I’m sure he won’t even miss it. Blessed Lady: Blasphemy! Ensign, raise the alarm and prepare for [Voxlink severed] +++ [End transcript] +++
 
@@ -4055,8 +3787,6 @@ Armour: Best Craftsmanship xeno mesh. Weapons: Archeotech laspistol (Pistol; 90m
 
 Usually perched on his shoulder, Mettiere possesses a small bio-construct of unknown origin, which has been referred to as “Cymian.” It is not clear if this is the name of this individual creature or a general term. The Cymian is a highly cybernetic, monkey-like creature, standing no more than a half-metre in height. Though it shares some characteristics with the cyber creatures constructed by the Adeptus Mechanicus, Cymian appears to possess a much higher degree of intelligence, and displays the propensity for acting independently of its master. It is not uncommon for crew aboard the Lux Invictus to overhear Mettiere cursing his “pet” for some prank or another, such as hiding the captain’s digital weapons, or wiping a data-slate, or hurling all manner of unspeakable things across his cabin’s viewport. Cymian has been blamed for hundreds of missing items over the years, and many crewmen believe that the creature has a hiding place somewhere in the depths of the ship, inaccessible to others, where it has collected these myriad trinkets. Although generally of little consequence, some of these thefts are far from minor. Although unknown to the general crew population, a few of Mettiere’s trusted officers are kept awake during night-cycle by fearful musings on the whereabouts of a deadly virus grenade, which disappeared from the captain’s personal armoury. While Mettiere seems to think of Cymian as a pet, its actual usefulness is somewhat questionable. Strangely, however, Mettiere seems able to understand the cyber-creature’s squawks and binary chirps, while Cymian understands much more Low Gothic than the basic commands that are the limit of most such creatures. This, along with its small size, makes Cymian an excellent spy. Mettiere’s crew has learned to watch what they say, lest the bionic primate report their words. Though clearly not built for combat, Cymian is quick to defend its master, screeching and clawing as it leaps upon the aggressor. Though unlikely to inflict serious harm, the nimble creature can be hard to pin down, providing annoyance and distraction that Mettiere can use to his benefit in battle.
 
-131
-
 <!-- page 133 -->
 
 #### Cymian
@@ -4078,8 +3808,6 @@ Yanveb Drallat is Captain Mettiere’s fiercely loyal first mate and bodyguard. 
 55 38 51 47 42 32 37 37 28
 
 Movement: 4/8/12/24 Wounds: 18 Armour: Light carapace (All 5) Total TB: 4 Skills: Awareness (Per), Chem-Use (Int), Climb (S), Dodge (Ag), Navigation (Surface) (Int), Shadowing (Ag), Survival (Int), Swim (S). Talents: Basic Weapon Training (Universal), Blind Fighting, Bulging Biceps, Die Hard, Disarm, Double Team, Exotic Weapon Training (Eldar Shuriken), Hardy, Heavy Weapon Training (Universal), Hip Shooting, Iron Jaw, Jaded, Melee Weapon Training (Chain, Primitive), Mighty Shot, Nerves of Steel, Pistol Weapon Training (Universal), Rapid Reload, True Grit. Cybernetics: Bionic legs, bionic left arm, implanted respirator. Weapons: Shuriken catapult (Basic; 60m; S/3/10; 1d10+6 R; Pen 6; Clip 100; Reload 2 Full; Reliable) or heavy bolter (Heavy; 120m; –/–/10; 2d10+4 X; Pen 5; Clip 60; Reload Full; Tearing), naval pistol (Pistol; 20m; S/3/–; 1d10+6 I; Pen 0; Clip 6; Reload Full; Tearing), chainsword (Melee; 1d10+7 R; Pen 2; Tearing, Balanced). Gear: 2 reloads for naval pistol, 1 reload for shuriken catapult or 1 heavy bolter clip, 3 frag grenades, 2 krak grenades, photovisor, micro-bead.
-
-132
 
 #### KANRAK
 
@@ -4109,8 +3837,6 @@ Kaptin Graffletz became a threat to the Rogue Traders and Imperial presence in t
 
 Kaptin Graffletz is an ambitious Ork, who hopes to one day defeat his rival Kaptins, and unite the Orks of Undred-Undred Teef under his own banner. Graffletz shows an uncanny level of patience for an Ork, and knows that for his plan to succeed, he must take the time to build his own resources. In a moment of insight, which occurred while thrashing a mob of boyz into shape, Graffletz realized that the fleets of his rival Kaptins are also growing in size, through the simple expedient of fighting and conquest, in which all Orks are driven to engage. Graffletz decided at that moment that he must take a different approach, taking great pains to ensure that his own forces grow at a faster pace. While all Orks crave destruction, Graffletz is more careful than most Ork leaders in how he defeats his enemies, preferring to take ships, and even prisoners, mostly intact. To this end, he relies heavily on his Kommandos, who specialize in ship-to-ship actions. They are adept at sabotaging enemy vessels, allowing the Boyz to board a ship and overpower its crew. As unusual as Kaptin Graffletz’s strategies are, his boyz are still Orks, after all, and boarding actions are a bloody affair. The Kaptin is fully enthusiastic, however, to take captive any crew who do survive. In addition to providing a resource for trade with other xenos (and even some humans), in the form of slaves, Graffletz has found that having the crew present for “questioning” enables his Meks to get a captured ship up and running much sooner. In those cases when the number of boyz available is insufficient to operate a newly captured vessel, Graffletz is not above putting the ship’s surviving crew back to work. In the Kaptin’s opinion, “’umies”, like grots, are tricky little buggers, best kept in line with frequent and unexpected beatings.
 
-133
-
 <!-- page 135 -->
 
 ## A GROWING THREAT
@@ -4120,8 +3846,6 @@ Like all Orks of the Deathskulls clan, Skelkap Graffletz has no qualms about usi
 #### SKABGOB’S BOYZ
 
 The key to Kaptin Graffletz’s success may very well lie in his extensive use of Kommandos, in particular, those led by Skabgob Nekbreaka. Kommandos are rare amongst the Orks, which makes their extensive use by Graffletz quite notable, in itself. In support of Kaptin Graffletz’s goals of acquisition and expansion of his fleet, he has fostered the propensity to become Kommandos among the Blood Axes that make up a significant part of his force. In contrast to the brutally destructive tactics often utilized by Freebooterz, Graffletz uses his Kommandos to take ships more-or-less intact, so that they can be up and running as part of his fleet in as short a time as possible. Of course, Ork nature being what it is, even the Kommandos sometimes have trouble restraining themselves. As with most Kommandos (and Orks in general), those in Graffletz’s fleet have a fondness for explosions, which fits in quite well with their assigned purpose. From breaching bulkheads to disabling enginariums and shield generators, all manner of explosive devices built by the Meks find their use in the hands of Skabgob and the other Kommandos. Of course, Ork-built explosives are not completely reliable, nor are the demolitions skills of Orks particularly suited to the careful work of sabotaging a starship. As such, it is not uncommon for such missions to result in more collateral damage than intended. One notable example occurred during an engagement between Graffletz’s fleet and a patrol group of Battlefleet Koronus. In the midst of battle, a “skwad” of Kommandos boarded the Navy cruiser Just
-
-134
 
 Cause, under orders to “blow stuff up, wot so we can bash da ‘umies and take der ship.” As part of a long-simmering rivalry with another “skwad,” the Kommandos went for the flashiest act of sabotage they could. Perhaps mistaking it for a different system, or perhaps merely failing to consider the consequences, the Orks used their entire payload to rig the vessel’s Warp drive. The explosion was indeed spectacular, and the resulting Warp rift swallowed two additional Navy escorts, as well as three of Graffletz’s own ships, including the Kroozer ‘Ardest. As much as “da boyz” enjoyed the show, Graffletz has since been more careful about both the potency of explosives and the specificity of orders granted to his Kommandos. The most infamous of Graffletz’s Kommandos, Skabgob epitomizes the Ork concept of “kunning,” and consistently devises new, and ever more outrageous, plans of attack. One tactic that has bred a degree of enmity between the Kommandos and Flyboyz of the fleet involves taking a functional Fighta, or other small craft, and purposefully destroying it. In the midst of a fleet engagement, disguised by the masses of debris generated by battle (and which Ork ships tend to generate, regardless), a crude rocket launches the seemingly scrapped vehicle toward the enemy, carrying a payload of Kommandos. Though risky, a ship’s defensive turrets often target more obvious threats, allowing the Orks to safely “dock” with the target ship. Mek Hozzgad has offered to build mock Fightas, expressly for Skabgob’s use. Skabgob has consistently rejected the idea, much to the chagrin of the Meks and Flyboys alike, believing that the vehicle must be “offentik” for the plan to work.
 
@@ -4149,8 +3873,6 @@ Skelkap Graffletz is as dangerous as any Ork Boss, and almost impossible to stop
 
 Movement: 4/8/12/24 Wounds: 50 Armour: Body 7, Arms 4, Legs 4 Total TB: 12 Skills: Awareness (Per), Barter (Fel), Carouse (T) +10, Climb (S), Command (Fel) +10, Common Lore (Koronus Expanse, War) (Int), Intimidate (S) +20, Navigation (Stellar) (Int), Pilot (Flyers, Spacecraft) (Ag) +10, Speak Language (Low Gothic, Ork). Talents: Air of Authority, Basic Weapon Training (Primitive, SP), Berserk Charge, Bulging Biceps, Combat Master, Crushing Blow, Exotic Weapon Proficiency (Ork), Fearless, Furious Assault, Hardy, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Lightning Attack, Melee Weapon Training (Chain, Primitive, Power), Resistance (Cold, Heat, Radiation), Talented (Intimidate), Swift Attack, Touched by the Fates (2), True Grit, Two-Weapon Wielder (Melee, Ranged), Void Tactician. Traits: Brutal Charge, Fear (1), Make it Work†, Might Makes Right††, Mob Rule†††, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Kustom ‘eavy armour. Weapons: Power klaw (Melee; 2d10+20 R; Pen 9; Power Field, Unwieldy), chainaxe (Melee; 1d10+16 R; Pen 2; Tearing), kustom slugga (Pistol; 25m; S/3/–; 1d10+5 I; Pen 0; Clip 24; Reload Full; Inaccurate, Tearing, Unreliable). †Make it Work: Unreliable Ork weapons are not considered Unreliable when wielded by an Ork. ††Might Makes Right: When dealing with other greenskins, an Ork may substitute the Intimidate Skill for the Command Skill. †††Mob Rule: Orks receive a +10 to resist Fear and Pinning for each additional Ork within 10m.
 
-135
-
 <!-- page 137 -->
 
 #### SKABGOB
@@ -4164,8 +3886,6 @@ Skabgob has a deserved reputation amongst the Freebooterz as a “roight sneaky 
 10 10 52 30 53 51 45 33 39 37 22
 
 Movement: 5/10/15/30 Wounds: 30 Armour: Sneakin’ suit (All 3) Total TB: 10 Skills: Awareness (Per), Climb (S) +10, Command (Fel), Common Lore (Koronus Expanse) (Int), Demolitions (Int), Dodge (Ag) +10, Intimidate (S) +20, Concealment (Ag) +10, Navigation (Surface) (Int), Pilot (Flyers, Spacecraft) (Ag) +10, Silent Move (Ag) +10, Speak Language (Low Gothic, Ork). Talents: Basic Weapon Training (Primitive, SP), Berserk Charge, Bulging Biceps, Combat Master, Crushing Blow, Exotic Weapon Proficiency (Ork), Fearless, Furious Assault, Hardy, Iron Jaw, Lightning Attack, Melee Weapon Training (Chain, Primitive, Power), Resistance (Cold, Heat, Radiation), Swift Attack, Touched by the Fates (2), True Grit, Two- Weapon Wielder (Melee, Ranged). Traits: Brutal Charge, Make it Work†, Might Makes Right†, Mob Rule†, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). Weapons: “Da Nek Cutta” (Melee; 1d10+14 R; Pen 3), shoota (Ranged; 60m; S/3/10; 1d10+4 I; Pen 0; Clip 30; Reload Full; Inaccurate, Unreliable). Gear: 3 clips for shoota, 4 smoke grenades, 3 frag grenades, 8 kg of “demulishun wotsits.” †See Kaptin Graffletz’s entry on page 135.
-
-136
 
 ## USING GRAFFLETZ AND THE FREEBOOTER FLEET
 
@@ -4187,8 +3907,6 @@ None outside of the Kindred know the dark past of the Forsaken, and few non-Kroo
 
 consuming the corpses of their vanquished enemies. It is the Shapers who direct their Kindred as to which enemies to consume, which to avoid, and which traits to nurture in their evolution. It is the ultimate failing for a Shaper to guide his Kindred to an evolutionary dead end, or for his direction to have an otherwise deleterious consequence for the Kindred’s gene pool. Just such a grave error was made by a previous Shaper of the Forsaken Kindred. The tragedy befell the Kindred sometime prior to its arrival in the Koronus Expanse. In fact, the Forsaken may have made the journey in hope of finding new prey, the eating of which might undo, or at least counteract, the effects of their curse. The dark secret is that the genetic heritage of the Kindred is unstable. In each successive generation, more Kroot are born with aberrant traits. These uncontrolled mutations often take the form of physical abnormalities, but others result in outwardly normal Kroot, who are dangerously insane—feral creatures, who cannot function in the confines of Kroot society. Such individuals are typically euthanised for the good of the Kindred. These deaths serve both to protect the Kindred’s secret, and to guard against further corruption of the gene pool. Those whose mutations are subtle, or whose madness can be kept in check, play their part in the Warsphere’s community, though they are typically hidden from outsiders. In the deep confines of the Warsphere, these misshapen creatures toil, the shameful secret of the Kindred.
 
-137
-
 <!-- page 139 -->
 
 #### REPRESENTING THE FORSAKEN
@@ -4196,8 +3914,6 @@ consuming the corpses of their vanquished enemies. It is the Shapers who direct 
 To represent a Kroot Carnivore of the Forsaken kindred, use the Kroot Mercenary profile from page 377 of the ROGUE TRADER CORE RULEBOOK, with the addition of the Berserk Charge, Fearless, and Frenzy Talents. Additionally, Kroot Mercenaries of the Forsaken Kindred each have one Mutation, generated randomly from Table 14–3: Mutations, on page 369 of the ROGUE TRADER CORE RULEBOOK.
 
 Yet, with each generation, more and more of the Kroot show signs of genetic instability. In the best cases, these carnivores are prone to disease, and live short, pained lives. The worst cases are frothing monsters that pose a threat to the entire Kindred. This ever-worsening situation has led to a hopeless, nihilistic outlook for the Forsaken. With future generations seemingly doomed by the sins of their ancestors, the Forsaken have little to strive for. This existential despair affects the Carnivores in battle, driving the warriors of the Kindred to fight without fear of death, or any regard for their own lives. As such, they are more than willing to take on suicidal missions, which other mercenaries might disdain. This extends even to assignments that are guaranteed to be fatal; in such cases, Kroot whose mutations have already earned a death sentence are given the task, the Kindred solemnly accepting payment on their behalf. The Forsaken’s unwillingness to back down from a fight and flagrant disregard for their own survival is seen as a boon by some Rogue Traders, who are willing to risk the Forsaken’s fickle reputation. The Kroot are a prideful race, and the shameful secret of the Forsaken Kindred goes straight to the very heart of what it means to be Kroot. It represents a failure on a spiritual level, as well as a biological level. This shame weighs heavily on the hearts of the entire Kindred, affecting every aspect of their existence. In combat, the Kroot of the Forsaken fight with a furious abandon, born of desperation and nihilistic rage. Perhaps the warriors would prefer death, than to see what horrors are birthed amongst the next generation.
-
-138
 
 ## HIRED CANNIBALS
 
@@ -4225,8 +3941,6 @@ GMs who possess INTO THE STORM might wish to consider adding the following Talen
 
 Stalker Hrrithck is one of many Kroot of the Forsaken Kindred who manifest a unique and unanticipated mutation. Hrrithck also belongs to a significantly smaller group: those for whom such mutation is actually beneficial. Psykers are not unknown amongst the Kroot; such powers are sometimes manifested by the shamanistic Shapers, and by Kindreds who have consumed the remains of Eldar, or other psychically attuned creatures. Hrrithck displays a very different sort of connection to the Warp. Hrritchk’s physical body straddles the division between realspace and the Warp, and over time, he has learned to consciously shift his being further into the Warp, while maintaining a tenuous hold on reality. In Hrrithck’s role as a Stalker, this ability has proven invaluable. In this ghost-like state, Hrrithck can move in complete
 
-139
-
 <!-- page 141 -->
 
 silence, hide within solid objects, and even pass through solid walls. Many of the Kindred’s targets over the years have been at a loss to explain how their defences and security could have been compromised, for why should they expect an incorporeal phantom, when faced with the avian mercenaries of the Kroot? Hrrithck’s unique ability, combined with the Kroot’s mercenary nature, makes him an ideal assassin. Indeed, the Kindred has earned something of a reputation for excelling at the elimination of individual targets, due primarily to Hrrithck’s work. Hrrithck’s build is slight, even by the standards of the Kroot. His brute strength is also somewhat less impressive than typical for his race. Fortunately, he seldom has the need to engage in a straight up fight. Hrrithck leads a solitary life, only interacting with his fellow Kroot on matters of business, and the most sacred of rituals. The Stalker often disappears for days at a time. If he has simply hidden away in the depths of the largely empty Warsphere, or vanished for a more nefarious reason, none can say. Many of the Kindred are put ill at ease by Hrrithck, whose bizarre behaviour and empty stare are disturbing, even to the Kroot. Despite the many differences between the psychology of Kroot and humans, it seems a universal rule that familiarity with the Warp breeds madness.
@@ -4239,8 +3953,6 @@ silence, hide within solid objects, and even pass through solid walls. Many of t
 
 Movement: 5/10/15/30 Wounds: 16 Armour: Hides (Body 2, Primitive) Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +20, Forbidden Lore (the Warp) (Int), Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Survival (Int) +20), Tracking (Int) +10. Talents: Basic Weapon Training (Universal), Exotic Weapon Training (Kroot, Pulse), Fearless, Frenzy, Furious Assault, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Sprint, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Traits: Fieldcraft†, Natural Weapons (Beak), Phase, Unnatural Perception (x2), Unnatural Strength (x2). Mutations: Shadowkin. Weapons: Kroot pistol (Pistol; 30m; S/–/–; 1d10+5 E; Pen 1; Clip 3; Reload 2 Full), pulse rifle (Basic; 150m; S/2/4; 2d10+3 E; Pen 4; Clip 36; Reload Half; Gyro-Stabilised), mono-knife (Melee; 1d5+4 R; Pen 2), beak (Melee; 1d5+4 R; Primitive), bolas (Thrown; 10m; S/–/–; Damage —; Pen 0; Clip 1; Rld —; Inaccurate, Primitive, Snare). Gear: Cut meat, bandolier of 30 spare charges for pistol, fetish pouch, kill trophies. †Fieldcraft: Kroot gain a +10 bonus to all Concealment, Shadowing, and Silent Move Tests. In addition, Kroot treat forests, jungles, and similar environments as clear terrain.
 
-140
-
 ## ENCOUNTERING THE MERCENARIES
 
 There are a number of ways a GM might incorporate the Forsaken Kindred into his campaign. Due to their mercenary nature, the Explorers might encounter the Kroot as foes, hired by a long-term rival or enemy. Conversely, there are any number of reasons why the Explorers might wish to hire mercenaries of their own. The Forsaken could be recommended to the Explorers by a contact, and they are likely to hear stories of the Kindred’s effectiveness. Additionally, the Kroot might be encountered in the deep reaches of the Expanse, far from Footfall and the other pockets of civilization near to the Maw. Of course, dealing with aliens is morally and legally perilous, in the best of cases. Explorers may discover more than they bargained for in the Forsaken, should they witness the random mutations amongst the Kroot. Kroot nature is ill-understood even by xenobiologis savants. Most Explorers would be completely justified to reach the conclusion that such rampant and unchecked mutation could have only one explanation—the touch of Chaos. Even for the most jaded of Rogue Traders, and those with no qualms about treating with xenos, the prospect of colluding with the forces of the Dark Gods is unconscionable. Such a situation could easily be exacerbated by the fact that Kroot have little or no concept of Chaos and corruption. These cultural differences, along with the Forsaken’s secretive nature, could make it extremely difficult to reach a mutual understanding.
@@ -4248,8 +3960,6 @@ There are a number of ways a GM might incorporate the Forsaken Kindred into his 
 <!-- page 142 -->
 
 Planetary Characteristic Sheet
-
-141
 
 <!-- page 143 -->
 
@@ -4309,8 +4019,6 @@ Notes
 
 mission granted to photocopy for personal use. © Games Workshop Ltd 2012. Colony sheet also available for download at www.FantasyFlightGames.com
 
-142
-
 Colony Representative
 
 #### Name:
@@ -4343,8 +4051,6 @@ Based on the Talisman system, Relic is a Warhammer 40,000 board game in which 2�
 
 Warhammer 40,000: Relic © Games Workshop Limited 2012. Talisman © Games Workshop Limited 1983, 1985, 1994, 2007. Games Workshop, Warhammer 40,000, Relic, Talisman, the foregoing marks’ respective logos, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Talisman game are either ®, ™, and/or © Games Workshop Ltd 1983-2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing, Inc. All rights reserved to their respective owners.
 
-143
-
 <!-- page 145 -->
 
 #### WWW.FANTASYFLIGHTGAMES.COM
@@ -4360,8 +4066,6 @@ is a standalone Warhammer 40,000 roleplaying game experience in which players ta
 FANTASY FLIGHT GAMES ®
 
 Copyright © Games Workshop Limited 2012. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Only War, the foregoing marks’ respective logos, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Only War game setting are either ®, ™, and/or © Games Workshop Ltd 2000- 2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
-
-144
 
 <!-- page 146 -->
 

@@ -85,8 +85,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2012. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Only War, the foregoing marks’ respective logos, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Only War game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the Fantasy Flight Games logo are trademarks or registered trademarks of Fantasy Flight Publishing, Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-61661-469-0 Product Code: IG01 Print ID: 1405NOV12
 
 Printed in China
@@ -103,15 +101,11 @@ Foreword .......................................................................
 
 Creating a Guardsman .........................................................72 Stage 1: Generate Characteristics .......................................74 Stage 2: Choose Speciality ..................................................75 Heavy Gunner ......................................................................76 Medic .....................................................................................78 Operator ................................................................................80 Sergeant .................................................................................82 Weapon Specialist ................................................................84 Commissar ............................................................................86 Ministorum Priest ................................................................88 Ogryn ....................................................................................90 Ratling ...................................................................................92 Sanctioned Psyker ................................................................94 Storm Trooper ......................................................................96 Tech-Priest Enginseer ..........................................................98 Stage 3: Wounds, Fate, and Spending Experience .........100 Wounds ................................................................................100 Fate Points ...........................................................................100 Starting Experience ............................................................100 Aptitudes .............................................................................100 Characteristic Advances .....................................................102 Skill Advances.....................................................................102 Talent Advances ..............................................................103 Stage 4: Giving Characters Life ..................................104 Stage 5: Generate Comrades .....................................110 Creating a Comrade ................................................110 Losing and Replacing Comrades ....................... 110
 
-3
-
 <!-- page 5 -->
 
 #### Chapter IV: Skills
 
 Using Skills .........................................................................112 Skill Tests ............................................................................112 Untrained Skill Use ............................................................113 Specialist Skills ...................................................................113 Skill Descriptors .................................................................114 Gaining Skills .....................................................................114 Skill Descriptions ...............................................................116 Chapter V: Talents and Traits Using Talents ......................................................................136 Gaining Talents ..................................................................136 Talents .................................................................................140 Traits ....................................................................................154 Trait Descriptions ...............................................................154 Chapter VI: Armoury Regimental Logistics ..........................................................161 Logistics ..............................................................................161 Standard Regimental Guardsman Kit ..............................163 Mission Assignment Gear .................................................165 Equipment Craftsmanship .................................................166 Weapons ..............................................................................168 Weapon Special Qualities ..................................................169 Las Weapons .....................................................................175 Solid Projectile Weapons ............................................177 Bolt Weapons ...........................................................179 Melta Weapons .....................................................179 Plasma Weapons ...............................................180 Flame Weapons .............................................180
-
-4
 
 Low-Tech Weapons ...........................................................181 Launchers ............................................................................182 Grenades, Missiles, and Rounds .......................................182 Exotic Weapons ..................................................................184 Melee Weapons ..................................................................185 Chain Weapons ..................................................................185 Power Weapons ..................................................................186 Force Weapons....................................................................186 Low-tech Weapons.............................................................187 Weapon Upgrades ..............................................................188 Weapon Customisation ......................................................190 Ammunition ........................................................................192 Unusual Ammunition .........................................................193 Artillery Shells ....................................................................194 Armour ................................................................................195 Force Fields .........................................................................196 Wargear ...............................................................................197 Clothing and Worn Gear ..................................................197 Drugs and Consumables....................................................198 Tools ....................................................................................200 Cybernetics .........................................................................204 Bionic Replacement Limbs and Body Parts ...................204 Implant Systems .................................................................205 Imperial Guard Vehicles ....................................................210 Vehicle Types ......................................................................210 Vehicle Speeds ....................................................................210 Vehicle Traits ......................................................................212 Imperial Guard Vehicles ....................................................215
 
@@ -123,15 +117,11 @@ Psykers in the Imperial Guard ..........................................222 Psyc
 
 Campaigns ..........................................................................299 Designing a Campaign ......................................................299 Running Massive Battles ...................................................301 Interaction ...........................................................................303 Interaction Skills ................................................................303 Dispositions ........................................................................303 Interaction and Groups......................................................303 Fear and Damnation ..........................................................304 Insanity and Corruption Points ........................................304 Fear ......................................................................................305 Insanity ................................................................................305 Corruption ..........................................................................308 Using Only War with Other Games ................................310 Conversion Rules ...............................................................312 Chapter X: A Galaxy of War The Imperium of Man .......................................................315 The Masters of Mankind ...................................................316 The Emperor’s Wars ...........................................................318 The Calixis Sector ..............................................................322 The Koronus Expanse ........................................................324 The Jericho Reach ..............................................................326 The Screaming Vortex .......................................................328 The Spinward Front ...........................................................330 Sins of the Fathers .............................................................330 The Green Tide Rises ........................................................335 Total War .............................................................................335 Worlds of the Spinward Front ..........................................336 The Periphery Sub-Sector .................................................336 Kulth ....................................................................................336 Ganf Magna ........................................................................340 Sisk.......................................................................................340 Sinophia ..............................................................................341 Cyclopea ..............................................................................342 Kalf .....................................................................................342 Waaagh! Grimtoof ..............................................................343 Avitohol ...............................................................................344 The Severan Dominate ......................................................346 Chapter XI: Adversaries & NPCs Chaos ...................................................................................350 Chaos Vehicles....................................................................354 Dark Eldar...........................................................................356 Dark Eldar Vehicles ...........................................................361 Orks .....................................................................................363 Ork Vehicles .......................................................................370 NPCs ...................................................................................371 Chapter XII: Against the Savages Adventure Background ......................................................376 Adventure Summary ..........................................................377 Skrynne Gazetteer..............................................................378 Arrival ..................................................................................381 Meetings and Assignment .................................................383 Through the Jungle ............................................................386 At the Refinery ...................................................................388 Holding the Facility .........................................................391 Wrap-Up .........................................................................392 NPC Appendix ............................................................393 Index ..........................................................................394 Character Sheet ..................................................... 399
 
-5
-
 <!-- page 7 -->
 
 ## Foreword I
 
 n 1987 Games Workshop released a sci-fiminiatures rulebook called Rogue Trader, and captured the imagination of gamers across the world with their depiction of a grim, dark future among the stars. For two decades, fans of Warhammer 40,000 clamoured for a roleplaying experience set in this deep and engaging setting. Then, five years ago, Games Workshop delivered DARK HERESY, the first of what would become a full line of roleplaying games set in the Warhammer 40,000 universe. DARK HERESY allowed players to assume the roles of Acolytes in the service of powerful Inquisitors. With unhindered authority, Acolytes explored the deepest, darkest corners of the Imperium of Man, rooting out heresy from the bowels of monumental hive cities to the spires of glorious shrine worlds. After the release of DARK HERESY and its first few supplements, the Warhammer 40K Roleplay line was licensed to Fantasy Flight Games. We picked up right where it left off, and took the next big step with the release of a new core rulebook in the line: ROGUE TRADER. This game gave the players complete freedom to explore the 40K universe as they wanted. Empowered by their Warrant of Trade, the players set off into the dark void to explore, fight, and even steal their way to great success and profit. The third game line to be released for Warhammer 40K Roleplay took on the challenge of encapsulating one of the most iconic aspects of Warhammer: the Adeptus Astartes. In DEATHWATCH, the players embark on dangerous missions as members of an elite group of xenos-hunting Space Marines. Empowered by genetic implants, elite training, and the best equipment the Imperium has to offer, the players fought vicious enemies to decide the fate of not only entire worlds, but entire sectors of space. After DEATHWATCH, we decided to take Warhammer 40K Roleplay in a bold new direction, allowing players to take on the roles of the very heretics they have been working so
-
-6
 
 hard to fight. In BLACK CRUSADE, players broke free of the bonds of the Imperium, and searched out a glorious destiny amongst the broken stars of the Screaming Vortex. For the first time, BLACK CRUSADE allows players to take on the roles of characters of a variety of different power levels. Heretics and sorcerers fought alongside mighty Chaos Space Marines, all for the same goal of launching a devastating Black Crusade against the Imperium of Man. Each of these games in turn raised the stakes for what the players were capable of in the Warhammer 40K universe, taking them from inquisitorial acolytes to power-armoured super-soldiers empowered by the Dark Gods. It was at this point that we decided to take a step back. Many of the game lines gave players power far beyond that of mortal men; whether it be influence, technology, or unimaginable psychic abilities, players had the power to bend the universe to their will. Instead, we wanted players to experience what it would be like to be a normal human in the Warhammer 40K universe, thrust up against the same horrors Space Marines face every day, but with nothing but their wits, their lasgun, and their compatriots to survive to see the next day. To this end we began development on ONLY WAR, a book entirely devoted to the Imperial Guard. ONLY WAR originally started as a DARK HERESY supplement. As the most gritty, brutal, and low power level of our game lines, it seemed like the perfect place to integrate the Imperial Guard. However, the more we worked on the book, the more we realized there were simply too many awesome elements to explore in a single supplement. As ONLY WAR grew into the core rulebook it is today, we worked to craft a system that captures the feel of being a mere mortal, forced to contend with the greatest threats of the 41st millennium, yet maintaining hope and camaraderie, even in the face of seemingly insurmountable odds. So strap on your helmet and grab your lasgun, soldier. It’s time to take the fight to the enemies of the Imperium!
 
@@ -147,15 +137,11 @@ Yet in his deathless state, the Emperor continues his eternal vigilance. Mighty 
 
 To be a man in such times is to be one amongst untold billions. It is to live in the cruellest and most bloody regime imaginable. These are the tales of those times. Forget the power of technology and science, for so much has been forgotten, never to be re-learned. Forget the promise of progress and understanding, for in the grim, dark future there is only war. There is no peace amongst the stars, only an eternity of carnage and slaughter, and the laughter of thirsting gods.
 
-7
-
 <!-- page 9 -->
 
 ## War Without End W
 
 ar is the fire upon which the Imperium of Man burns and the madness from which it was born. On a million, million worlds across thousands of light years of space, man fights endlessly for his survival against aliens, heretics, and Daemons so that humanity may continue to exist. From the blood-drenched mud of frontier worlds to the cold depths of space, humans are at constant war with the galaxy, fighting threats from without, from within, and from beyond. Numbering untold billions upon billions of souls, the Imperium of Man sprawls across the stars under the watchful eye of its God-Emperor, its worlds unstable and its glory days long gone. It has sunken into a long twilight from which it may never emerge. Powerful alien empires strike at the Imperium from all sides, those that would claim the galaxy as their own, or are merely bent on mankind’s annihilation. Man has no place in his realm for such races, and to be alien is to be counted as an enemy of humanity and another foe to be destroyed. Within the Imperium, man turns upon man and thousands of civil wars rage constantly, as the armies of the God-Emperor work endlessly to stamp out sedition and heresy from within its own worlds. Yet still men and women turn against the Imperium, either through discontentment and rebellion against oppressive overlords or because they have been tainted with impure ideas and vile alien philosophies. Beyond the Imperium lurks the Warp, the otherworldly realm of madness and Chaos that ships must use to cross the vast distances of space and which psykers use to draw power for their unholy gifts. From this eldritch realm, monsters and Daemons emerge, forcing themselves through rents in the fabric of reality to bring ruin and death to the living inhabitants of whole worlds. Only through endless conflict, brutal struggle, and the lives of countless soldiers does the Imperium of Man endure at all. It is the blood price for an empire which is ten millennia old, created at a time when man’s light was waning, poised on the edge of the abyss and the eternal darkness of the void. Never in its existence has the Imperium known peace. From the dark days of its inception, when entire sectors of space made war upon each other, to its grim and dark present, the Imperium has always been aflame with
-
-8
 
 conflict. While individual worlds and systems may often know times of relative safety and stability, this is only at the cost of thousands more teetering on the brink of oblivion, their populations sacrificed to preserve the greater domain of mankind and the rule of the God-Emperor. With such danger and so many terrible foes besetting mankind, only the most brutal and disciplined of empires could hope to survive. The God-Emperor sits at the apex of such a realm, His teeming hordes of servants and His vast armies enforcing His will upon the inhabitants of the Imperium, ensuring their obedience and their loyalty. This is what holds the Imperium together and keeps it alive when an open mind and a weaker soul would invite utter destruction from enemies which live only to feast on the bones of men. Only its size and ancient power prevent the Imperium’s complete destruction; that it may lose a hundred systems or a world of a billion faithful citizens and continue to fight on. Even so, it is slowly dying—the God- Emperor’s armies clinging desperately to what is left, as systems crumble
 
@@ -169,8 +155,6 @@ from around its edges and the slow rot of sedition and heresy eat away at it fro
 
 thin line which protects the Imperium from complete and utter destruction; they are the Imperial Guard. It is the duty of every world in the Imperium to provide men and women for the Imperial Guard, in essence recruiting the armies which protect not just their own planet but the vast galactic empire to which they belong. To be a member of the Imperial Guard is to be plucked from your home world, often barely into adulthood, and thrust into a life of harsh discipline, endless drilling, and constant mobilisation for war. “Lucky” Guardsmen may have the chance to fight on their own worlds or in their own star systems if they are in a state of war; likely raised with the spectre of destruction hanging over their heads from birth and the knowledge that soon it would be their turn to march off to fight like their fathers and brothers before them. More often, a Guardsman will leave his world behind, never to set eyes upon it again, and make the terrifying journey across the void to a far off battlefield where he will fight in the name of the God-Emperor. The Imperial Guard is a vast bureaucratic and logistical machine with Guardsmen endlessly being raised on practically every world within the Imperium and funnelled into warzones, some near, some far, on a scale which can barely be comprehended by the human mind. It is an undeniable truth that an individual in the Imperial Guard is but a grain of sand on a blood-soaked beach and when he inevitably dies, alongside thousands of his brothers in arms on a nameless battlefield, he will not be missed. Though in his death, the Imperium will continue to exist, even if just for a few seconds more, making his sacrifice necessary in the minds of his commanders and glorious in the eyes of the God-Emperor.
 
-9
-
 <!-- page 11 -->
 
 ber e my luck. that my num I still can’t believ y house of all the members of m should be drawn ing Emperor must be watch shows that the Godd ay. I’d only just joine over us just like they s I got abricators Guild when our hive strata’s F g the founding, I’m goin the news: I’m part of peror chosen to serve the Em to be one of those es. ere beyond the steel ski and our lords out th ge to be true, a base It still seems too stran ven hosen for such a task, e born lad like me c ke just as many from though I hear they ta chem specially those near the the other hives, e do with all the people seas; something to training they get they have there and the also stacks and outflows. I working the great n rayn, Helson, and eve know I’m not alone; D boys all alled too, us fabricator Torsh were all c hers to of our fathers and brot giving up the work r house told me no one from ou take up the rifle. They eat uncle Guard since my old gr has served in the four generations back. I Nert, some three or and do half as well as him just hope I can hab masters proud! make my house and
@@ -183,8 +167,6 @@ ber e my luck. that my num I still can’t believ y house of all the members of 
 
 t is the 41st Millennium and the galaxy teeters on the brink of annihilation. Humanity has spread out across the stars and, for thousands of years, settled worlds and spread their domain deep within the void. Ages of Man have passed since the first colony ships left ancient Terra and the fortunes of mankind have waxed and waned as an uncaring galaxy and hostile alien races have fought against him. Ten thousand years ago, after a time of unequalled darkness and ruin, the God-Emperor arose and united mankind once more. In a grand crusade that lasted many years, His armies gathered together the scattered tribes of men and created what was to become the Imperium of Man. Tragically, before he could finish His great work, he was betrayed by His most faithful servant, Horus, and thrust into a civil war that almost destroyed everything he had worked to achieve. In a battle against Horus, the Emperor was mortally wounded and is now interred in the Golden Throne; where ancient technologies keep him alive to this day. However, despite His wounds, His armies had triumphed against the betrayers and His dream of unification
 
-10
-
 and dominance endured. Across thousands of light years, the Imperium maintains a tenuous hold over millions of worlds and counts every domain of men as its own, whether they bow to the God-Emperor on far away Terra or not. Vast armies of men and warships struggle every day to keep the God-Emperor’s realm alive and keep the myriad of mankind’s foes at bay. However, ten thousand years is a very long time, and as the centuries have slipped by, the Imperium’s borders have continued to crumble—many of its worlds have broken away or been destroyed, and potent alien empires have begun to gnaw away at its insides. Perhaps if the God-Emperor had had more time to finish His great work in uniting the galaxy, or perhaps if the nature of men did not so easily turn to destruction, the Imperium would not be so wracked with war and conflict; or perhaps after ten thousand years, it is just the Imperium’s time to slip away into the abyss. Against this backdrop of carnage and chaos, it is the role of the Imperial Guard to protect and defend the Imperium. Even in its faded glory, the Imperium still covers the majority of the galaxy, comprising millions of worlds and countless billions of humans. Its ponderous size is both the source of its greatest strength and its greatest weakness: its size means it can suffer the loss of worlds and lives with little immediate effect on the greater Imperium, but it also makes it extremely difficult to defend. The logistics of an army which must cover the entire galaxy and protect an empire without distinct borders against dozens of foes at once is barely comprehensible to the mind of man. Even the Administratum, the Imperium’s vast bureaucratic network tasked with recording and keeping a tally of the armies of the God-Emperor, has no real idea of the exact numbers of men and women serving in the
 
 <!-- page 12 -->
@@ -193,13 +175,9 @@ Imperial Guard at any one time. Nearly every world within the Imperium maintains
 
 Imperial Guard regiment has suffered such a fate, ambushed from the shadows and cut down before they knew they were at war with these treacherous aliens. Tyranids are terrifying, monstrous aliens from beyond the edge of the galaxy itself, intent on consuming all life to feed their vast bio-fleets and hive ships. As the endless advances of the Tyranids pour into the galaxy from the eastern fringe, the Imperial Guard must form a break wall against the alien tide. Like two great hammers smashing into each other, the Tyranids and their swarms of alien horrors and bizarre monstrosities slam into the massed ranks of the Imperial Guard and its millions of men. The result is a horrific and bloody war of attrition, in which every Guardsman slaughtered screaming to feed the hive mind makes the Tyranids stronger and the Imperium weaker. Yet there is no choice for the Imperial Guard, lest the Tyranids overrun their defences and plunge even deeper into the Imperium; and so more and more regiments are fed into the alien meat-grinder. The Tau are a young and idealistic race of blue-skinned humanoids, with only a small empire under their control but with command of advanced and innovative technology. Against the Imperium’s history, which is measured in millennia, the Tau are only recently risen to power, their race but a few thousand years removed from their primitive ancestors. Yet they have made an impact on their region of space, spreading rapidly and forging alliances with numerous minor alien races to create a potent empire which presses in against Imperial borders. As dangerous as their advanced weapons and void ships are, their philosophies of unity and collective endeavour with other races are even more so. Centred upon a belief in the “Greater Good” and a common goal of balance and equality, many humans have been seduced by these alien lies. As the Tau empire continues to encroach on Imperium space, they have placed an increasing drain on the Imperium’s already dwindling resources and become an increasing threat. Xenos are not the only foes the Imperial Guard must hold back to preserve the blessed Imperium of Man and defend its most holy God-Emperor. Of equal danger to the Orks, Eldar, Tyranids, and Tau are the human renegades, traitors and heretics which turn away from the Imperium and seek to subvert it with their treachery. In its most simple form, this can mean worlds led astray by seditious planetary governors, choosing to break away from the Imperium and claim independence. With so many worlds and such vast distances between them, a planet and its people may forget the Imperium exists or come to believe its reach cannot touch them so far are they from ancient Terra and the God- Emperor. These are false beliefs, of course, and in time the Imperium’s wrath will fall on any human world which rejects the mastery of the God-Emperor and chooses to either refuse to pay its tithes or proclaim itself independent. Thus the Imperial Guard is often tasked with dealing with such rebels, crushing all resistance and destroying the leadership which brought them to such a place, leaving behind a battered and war ravaged world with a heavy debt to be repaid to the Administratum and the threat of complete annihilation should they transgress again. Not all rebels are treated with such leniency as those which merely try to secede. Sometimes humans will
 
-11
-
 <!-- page 13 -->
 
 be seduced by the promises of alien empires or, worse still, the dark powers of the Warp. No mercy can be shown to such traitors and the reward for those which have given over to such vile masters can only be death. The influence of the Warp especially is of great peril to the Imperium and humanity, its malign entities and shadowy gods always looking for a way to break free of their otherworldly realm and wreak madness and chaos upon the world. Such was the terrible fate of Horus so long ago when he turned upon the Emperor and, since that time, countless others have been twisted by the daemons and the Dark Gods of Chaos. For the Imperial Guard, to fight such foes is perhaps the most perilous kind of war, a war in which even the victors can find defeat if they themselves have become tainted while facing their foes. Many times this has been the fate of regiments; winning great victories against the powers of the Warp and their thralls, only to be put to death themselves for fear that they have now been tainted and if left alive would themselves turn against the Imperium they once swore to protect. Together, the enemies of the Imperial Guard and the efforts of the Imperium to oppose them create a vast galactic conflict, which has raged since the day the Emperor took His place at the head of humanity and the Imperium was created. Beset on all fronts across countless worlds, Guardsmen fight valiantly, courageously, and desperately to hold back the night, keep the Imperium alive, and maintain humanity’s place among the stars. To serve in their ranks is to be entrusted with a sacred duty to all mankind, and be one of those who will spill their blood and spend their lives so billions may sleep soundly in their beds, knowing the armies of the God-Emperor are watching over them. Every Guardsman knows this duty and accepts it
-
-12
 
 as his or her lot. From the day they take their oaths to the God-Emperor to the day they fall in battle, they are part of mankind’s unending war, and whether they face their fate with a steely resolve and grim determination or a weak heart and cowardly spirit, their deaths will serve the Imperium one way or another. This is the fate of all Guardsmen, to give their lives in battle, to sell their existence in the Emperor’s name so that His glory may continue and His light will shine on across the darkness of the void. It remains in the hands of each individual Guardsman how that life is used and whether he dies with duty and honour, or he simply dies. Guardsmen have been laying down their lives to protect the Imperium for thousands of years in millions of conflicts across the galaxy. Some of these conflicts have been famous and word of their heroic struggles have reached the ears of worlds hundreds of light years away and lived on long after the guns have fallen silent and the battlefields grown cold—conflicts like the Sabbat Worlds Crusade to cleanse an entire sector from the clutches of heretics and Chaos worshipers, which lasted decades and consumed whole regiments in its many bloody battles. Just as important as these major conflicts are the thousands of others which go unrecorded and unremembered; desperate combats on worlds largely beneath the notice of the greater Imperium but no less vital to its survival. Every world lost to alien ambition, treacherous rebels, or the Dark Gods is another tick on the doomsday clock for the Imperium, and each loss could be the tipping point which will bring the Imperium crashing to its knees. For more information on the Imperium, its organisations, and its sprawling domain see Chapter X: A Galaxy of War.
 
@@ -215,8 +193,6 @@ ONLY WAR takes place largely in an area known as the Spinward Front, which rests
 
 the Calixis Sector, and its fate is closely linked to the interests of powerful organisations like the Adeptus Ministorum and Adeptus Mechanicus and their own stakes in the sector. The Holy Ordos of the Inquisition also have a major interest in the sector and its denizens—the Calixis Sector and its environs are rife with plots and intrigues, many of which lead directly back to the feet of the Ordos and their agents. It is no surprise then, given the level of distrust and the looming shadow of Warpspawned powers and hungry alien raiders, that the Imperial Guard is vital to the survival of the sector. Centred upon the hive world of Scintilla, the Calixis Sector has long been a very dangerous place. Due to its position on the very edge of the Imperium, next to the lawless and wild Halo Stars, the region of void where systems and stars give way to the empty inky black of nothing between galaxies, it has struggled for survival at every step of its existence. It is a testament to the stoic strength of the Imperium and the endless efforts of the Imperial Guard that the sector exists at all, so far from the light of Terra and the bulk of the God-Emperor’s resources and might. Sector Lord Hax, the commander and Imperial authority of the Calixis Sector, has a monumental task on his shoulders—he must contend with squabbling nobles, seditious planetary governors, Ork, Eldar, and human raiders, as well as the ever present shadow of heretics and rebels and the Inquisition which hunts them. In addition to these internal and external threats to his own sector, the Lord of Calixis must keep keen eyes turned outward to neighbouring sectors and regions, lest the fires of war and rebellion spill over into his own domain or the slow rot of sedition and heresy infect his far flung planets. The Spinward Front is such a place, a fire burning close to the breast of the Calixis Sector, dangerously out of control and spreading unchecked from system to system. The Spinward Front is a warzone, a region of Imperial space where order has collapsed under the weight of alien aggression and human treachery, and only heavy application of force can hope to contain it. Though removed from the Calixis Sector by vast distance and many barren systems, its fate is no less vital to the Sector Lord than that of his own planets and peoples. Should the Spinward Front fall, be it to the brutal expansion of the Orks or the subterfuge of its traitorous planetary lords and nobles, it would press in upon the Periphery and threaten the edges of the Calixis Sector. This is the nature of the Imperium, that no one part can stand completely on its own forever, and the rot of a neighbour can easily spread without quick and aggressive intervention. With this shadow upon his mind, Lord Hax sends regiments of Imperial Guardsmen into the Spinward Front, throwing these men and women against the endless tides of howling Greenskin warriors or to face their own in wars of futile and hopeless rebellion. Other aliens also circle the fighting—Eldar raiders, Stryxis opportunists, and darker, shrouded forces all exploiting the chaos of war and the weakness of worlds fallen from the Imperium’s favour. The Imperial Guard alone stands against this carnage and ruin, enacting the will of the God-Emperor and the lords of the Calixis Sector in a struggle for the very survival of the Spinward Front, its worlds, and its people. For more details on the Spinward Front and the Calixis Sector see Chapter X: A Galaxy of War.
 
-13
-
 <!-- page 15 -->
 
 ## Hammer of the Emperor
@@ -226,8 +202,6 @@ the Calixis Sector, and its fate is closely linked to the interests of powerful 
 –Staff Sergeant Vermak, 12th Cadian Shock Regiment I
 
 magine an army so vast that at any one time there is no exact record of its size, an army of such size that the resources of millions of worlds must constantly feed it with fresh recruits and new weapons, and an army which must defend an empire that spans the entire galaxy. This is the Imperial Guard, the human armies of the God-Emperor and the primary military institution of the Imperium, through which it exerts its power upon the stars. It is difficult to comprehend the size of the Imperial Guard and scope of its operations, as nothing in all of recorded human history has ever come close to replicating it, but then no war has ever matched the scale of the conflict which it must fight. For generations, entire worlds have sent their young men and women off to the stars to fight in the Imperial Guard, seldom, if ever, seeing them again, and rarely even hearing of their exploits, knowing only that they fight for the God-Emperor against the foes of all mankind. Whole planets are also given over to the constant production of weapons and material for the Imperial Guard; forge worlds endlessly pumping out tanks and guns, while agri-worlds grow continent wide orchards to feed its troops. Such is the scale of the Imperial Guard that every world of the Imperium contributes to it in some way or another, no matter how remote or small, be they lonely penal worlds offering up condemned criminals, asteroid mining colonies tithing ore to make shells, or primitive feral worlds where savage tribesmen fight for the chance to join the sky-men. Given the ponderous size of the Imperial Guard and the nature of its perpetual state of war, it is constantly straining under the weight of logistical problems. Even for relatively close engagements, where a cluster of worlds are threatened and the Imperial Guard has regiments on hand to respond to the threat, moving the millions of men and the materiel needed to wage war from one world to another is a massive undertaking. While the Imperial Navy provides ships for the Imperial Guard regiments to reach their destination, the Imperium cannot always provide them with everything they need or with the manpower required to complete the often daunting task they are assigned, such as the liberating of entire worlds which have fallen to rebellion or alien invasion. In these cases, the true ingenuity of the Imperial Guard comes to the fore and the nature of its military make up is tested as resources must be gathered from local worlds and systems. Because of the vast distances within the Imperium, often
-
-14
 
 hundreds or thousands of light years separate conflicts from reinforcements, and the fickle nature of Warp travel, where ships may be lost or arrive years after setting out, the Imperial Guard will sequester whatever it can, whenever it can, to fight its wars. This means all the worlds within range of a warzone are often called upon to fight, offering up additional men and materials or whatever they can, lest their own worlds suffer the fate of their beleaguered neighbours. It also means the quality and type of Imperial Guard regiments and equipment will vary hugely even within a single theatre of operation. Guardsmen may find themselves fighting shoulder to shoulder with comrades bearing wildly different uniforms, whose officers have unfamiliar titles or who don’t even share a common language. Despite these sweeping differences, however, one piece of gear remains almost universally consistent across all regiments—the lasgun. Straightforward to manufacture en masse, incredibly reliable, and easy to maintain, the lasgun has remained the mainstay of Imperial Guard regiments from all across the galaxy as they constantly wage the Emperor’s wars across the stars. This is the nature of the Imperial Guard, that it will make war for the God-Emperor, however it can, wherever it must. In a galaxy of over a million inhabited worlds, the Imperial Guard must contend with all kinds of environments and battlefield conditions. It must adapt, overcome, and triumph no matter the cost; with only the cold vacuum of the void at its backs when its regiments land on a world, they know they must fight and win or die in the attempt. The great war the Imperial Guard fights cannot be fought in any other way, for to give an inch or surrender a sector is to invite destruction from mankind’s foes. Only through constant pressure, unceasing resistance, and the continued action of countless millions of Guardsmen can the Imperium continue to exist, its foes kept in check, and its borders protected. This is the duty of the Imperial Guard, which will end only when humanity stands as master over every world in the galaxy or the Imperium of Man lies in ashes.
 
@@ -247,8 +221,6 @@ Command and control of the Imperial Guard is carried out by a complex and byzant
 
 today and ons training ed out weap We start irst time. n for the f fire a lasgu I got to p, of the shi o the depths s down int They took u and got louder the engines e sound of where th r had the chambe t looked like melt bad. I the air s n marks on it had bur ng before as for traini been used ecking. od on the d ld dried blo ooked like o and what l the walls r him from I remembe too. I think , was there ant, Prator Our serge there he e was from though if h our strata, r station of the enforce of yelling t was a lot the others. I ber me or em to remem didn’t se ght. When anything ri couldn’t do ed like we and it seem and noise ator gave o reload, Pr ile trying t rge pack wh ped his cha Drayn drop ead and ck of his h round the ba rd smack a him a ha pick for him to uldn’t wait an Ork wo told him ems r way it se rk is. Eithe tever an O it up, wha re e can all fitant that w pretty impor r. th each othe in time wi quickly and o have much on’t seem t Lasguns d it’s pretty is good, so kick, which ter one shot af eep firing easy to k t. ly on targe nd be rough the other a to rator seems ight, but P I did alr s ter and say n all do bet think we ca ing” ore “motivat me other m he has so er ind, whatev ethods in m training m s. that mean
 
-15
-
 <!-- page 17 -->
 
 to fight alone and, when it is mobilised for war, a regiment will be one of many, sometimes from the same world but ofttimes from several worlds all grouped together for a single purpose. Added to this is the various support formations which accompany the Imperial Guard regiments, some from other arms of the Imperial Guard, some from powerful Imperial organisations like the Adeptus Mechanicus or the Ministorum, each with a vested interest in the endeavour. Finally, no mobilisation of the Imperial Guard could take place without the Imperial Navy and its fleets. Combined, this means that for every engagement the Imperial Guard participates in, there will be dozens of potential commanders either with direct control over its regiments or the influence to change their orders or alter their deployment. In principle, the armies of the Imperial Guard are under the direct control of the Segmentum Lords, each controlling the deployment and disposition of the Imperial Guard across a vast section of the galaxy and answering only to the High Lords of Terra. When a conflict arises in a Segmentum Lord’s domain, he must then consider its importance in the overall defence of his region and dictate the Imperial Guard’s response accordingly. In practice, though, Segmentum Lords have little time for every single brushfire war plaguing their command and in many cases only learn of the existence of conflicts long
@@ -256,8 +228,6 @@ to fight alone and, when it is mobilised for war, a regiment will be one of many
 after they have be resolved one way or another, such are the long and frail lines of communication involved. Rather, while the Segmentum Lords focus on major crusades and lengthy on-going conflicts within their regions, it falls to sector and even system commanders to make frontline decisions about the deployment and mobilisation of the Imperial Guard regiments under their control. A Sector Lord can always call for outside assistance from his Segmentum Lord should the need be great, or he faces a threat too large for his own forces to handle, but the reality the Imperium and much of the Imperial Guard contends with is the fact that while reinforcements are always coming, it may be months or even years before they see the frontlines, ferried across vast stretches of space, and only then once the right orders have been signed and the Segmentum Lord is satisfied they are needed. As a result of the disparate nature of the Imperial Guard’s command structure, a great deal of responsibility and weight falls on Planetary Governors and Sector Lords and their local cadre of Imperial officers. Such men can never be sure that their requests for aid, or their petitions for the approval of a course of action, will be answered before it is too late, but they can be sure that should they lose worlds or sacrifice their regiments pointlessly, they will be held accountable. Fortunately for such men, while the High Lords of Terra and their Segmentum Lords
 
 I still can’t believe what just happened. Prator called it a training exercise but I’ve never been so scared in my whole life, not even that time I got lost in the strata vacuum tunnels after lock-down. It has been at least a dozen or more cycles since we started weapon training and most of us seem to be getting pretty good at hitting the targets. They even started to group us into squads depending on our abilities and I’ve ended up in one of the better ones (designated B14 since we are part of B Company, so they say). Today, though, Prator told us that we would have to learn how to fire under pressure if we were to make real soldiers, and shooting at a target that doesn’t shoot back can only teach you so much. So we were taken in teams down into another part of the hold where they locked us in a series of tunnels. At first I didn’t know what they were doing and assumed we might have to find our way out or survive until they released us. It was only when the first servitor turned up and started shooting at us that it became clear what was going on. The servitors had been fitted with heavy armour plates and low impact slug throwers, so as to keep casualties to a minimum (they told us later). At the time, though, we had to fight for our lives and I got hit more than once while we shot our way out. Afterwards, I heard a couple of guys from D Company had been killed when they let the servitors get too close and were shot at point blank range.
-
-16
 
 <!-- page 18 -->
 
@@ -268,8 +238,6 @@ With so many worlds and cultures feeding the armies of the Imperial Guard, it ca
 have the right to intervene personally in the actions of the Imperial Guard, they seldom do, only making their will known when events threaten significant portions of the Imperium or are set to spiral beyond the control of a single world or system. In these instances, where a sector-wide conflict draws the attentions of the Imperial authorities, the outcome can become unpredictable. Just as a System Lord might find himself sidelined when the hand of the Sector Lord intervenes, so too can whole sectors lose any pretence of independent control by their lords and nobles should armies raised by the Segmentum Lord arrive to “deal” with a problem. All of this amounts to a command structure which is as much about the politics of the Imperium as it is about the military command of the Imperial Guard. On the ground, frontline officers can bemoan the lack of support and orders which demand they dig in when they know they should manoeuvre or which call for a retreat when they know they should attack, but for their superiors, and for the lords and governors above them, waging a successful war means both actually fighting the enemy and being seen to be fighting the enemy, which can at once be the same and different things. It does not simplify matters than many of the higher ranking officers of the Imperial Guard are drawn from local nobility and are the high born upper classes of the very men and women who will report to them in the chain of command. To even reach a high rank in the Imperial Guard, a commander must usually be a savvy political animal, acutely aware of the favour of his Sector Lord and the needs of system and planetary governors. Many of these men and women may also be shrewd tacticians and strategists, well-schooled in the arts of waging war, though to hold onto their posts they must also consider their actions, the orders they give and receive, and how they act upon them. It is this political climate which is the bane of independence and initiative among many officers of the Imperial Guard. Far from the machinations of System, Sector, and Segmentum Lords, regimental commanders must tread with care, keeping one eye on the men under their command and the success of their campaigns, and one eye on their superiors and the favour their actions garner, lest they find themselves sent to the frontlines or their regiment posted to a remote and dismal
 
 world. Some officers, often young and idealistic ones, will show initiative on the battlefield, taking matters into their own hands to secure victory and acting on the intent of their orders rather than slavishly following them to the letter. Whether or not this is rewarded or punished by those above these young, idealistic officers varies wildly throughout the Imperium. In some areas, these kind of actions are quickly shut down, the offending officers getting sent off on suicide missions before they cause too much trouble for those higher in the chain of command. However, in other areas of the Imperium, such brave, unprompted behaviour can be rewarded, the young officer rising in command and perhaps eventually ascending high enough to lead a crusade across the stars in the name of the Emperor. In addition to the direct chain of command reaching down from the Segmentum Lords, there are numerous individuals and organisations which exert considerable influence on the officers of the Imperial Guard. At every level, from companies up to whole army groups, the Imperial Guard is teeming with advisors of all kinds: from tacticians versed in the secrets of the Tactica Imperialis and clerics of the Ministorum sent to keep the faith in the God-Emperor strong, to Tech-Priests of the Adeptus Mechanicus overseeing the use of ancient engines of war and psykers of the Scholastica Psykana to aid them in matters of the Warp. When a high ranking Imperial Guard officer walks into a briefing room, it will usually be at the head of such an entourage; dozens of advisors surrounding him and whispering in his ear every time he must make a decision or issue an order. In some cases, these advisors exist at the pleasure of the Imperial Guard, and their counsel only offered when asked and even then purely at the discretion of the officer. In others, such as when dealing with such powerful institutions as the Ministorum or Adeptus Mechanicus, such advice will come whether it is wanted or not and an officer must consider carefully whether or not to act upon it, lest he draw disapproval from powerful places. This advisory capacity also applies to the relationship between the Imperial Guard and the Imperial Navy, and Imperial Guard officers will often have naval liaisons and fleet advisors as part of their staff. In theory, the
-
-17
 
 <!-- page 19 -->
 
@@ -285,8 +253,6 @@ to have done its previous owner much good either). Some regiments are crammed on
 
 Every planet in the Imperium is required not only to tithe men and materials to the defence of the Imperium, but also see to the defence of their own worlds. In an empire as thinly spread across the stars as the Imperium, reinforcements from the Imperial Guard can be slow to respond to cries for aid from planetary governors; with millions upon millions of worlds to protect, one world’s woe might not even elicit a response by the Imperial Guard at all. To protect their home worlds, governors and lords must organise and maintain their own planet-bound defences. Often referred to as a planetary defence force, these forces vary wildly from system to system. Some planetary governments maintain strictly regimented soldiers for their own defence, while others simply rely on the feral masses of their planets to fight back whatever threats may arise. Unlike the soldiers of the Imperial Guard, a planetary defence force is completely supplied and controlled by local authorities. Governors rely on these local forces as their first line of defence, crushing rebellions, protecting against orbital raiders and xenos infiltration, or hunting out heresy and sedition against their Imperial appointed leaders. Many worlds exist only because of the presence of a strong garrison force, the constant military presence a reminder of the God-Emperor’s grip upon a world and the power of the lord which governors it. Imperial Guardsmen usually look down on such forces, seeing them as lacking in training, experience, and morale, unfit for off-world service and consigned to babysit a local population. For the most part this is true, though some planetary defence forces are the equal of some Imperial Guard Regiments in skill and experience, either because of rigourous local training regimes or the unstable societies which they “protect.” When a governor is required to tithe men to the Imperial Guard, he may send a portion of his forces to meet the quota, though they are often loath to do so if their forces are particularly competent and thus valuable to the lord’s continued position of power. For their part, members of such forces often aspire to join the Imperial Guard, especially the young and idealistic that dream of sailing off across the void to do their glorious duty on alien battlefields. It is a dream which can quickly sour once they get their first taste of “real” combat. However, such recruits rarely, if ever, return to their home worlds to tell of their exploits and so the illusion of adventure is never tarnished.
 
-18
-
 <!-- page 20 -->
 
 founding world, a regiment must often accept whatever aid it is issued. In minor instances, this can mean a Valkyrie air wing supplied with crates of bayonets or an infantry platoon which receives main tank battle cannon shells for their squad support weapons. In its more extreme cases, armoured companies might go without fuel or be issued the wrong kind (coal ore for promethium burning engines) or of poor quality (such as unrefined promethium) or shipments of ammunition for entire regiments which is unusable (solid rounds for lasguns or bolt shells for autoguns). This can be because the ten million autogun rounds were intended for a regiment which no longer exists or was never raised in the first place, but somehow found its way into the endless lists of the Departmento Munitorum. Such is the nature of the Imperial Guard that sometimes a war is won and lost before it is even recorded or the ink of the orders authorising its support is dry. With such a vast organisation at work behind the logistical support of the Imperial Guard, lack of current information is not the only peril which can influence the resupply and outfitting of regiments. With so many scribes and adepts endlessly scribbling away, it is little wonder that mistakes are made. When dealing with so many billions of soldiers and materials, a single number in the wrong place or a regiment recorded on the wrong form can have massive and far reaching consequences. For the most part, the Imperial Guard is so large that it absorbs such errors: a regiment sent light-years from its home segmentum to fight on the far side of the galaxy will never the less do its duty, while a regiment issued with only enough lasguns to arm one soldier in every two will send them to war in pairs, until shortages no longer exist. Sometimes, though, the consequences can be more crippling. It is possible for entire regiments to be forgotten, their existence smudged away by the careless hand of an Administratum scribe, and left to their fate, unsupported, on remote worlds. However, because of, rather than in spite of this, the Imperial Guard is a largely resourceful and resilient force, able and always willing to complete its orders with whatever resources it has at its disposal.
@@ -295,15 +261,11 @@ founding world, a regiment must often accept whatever aid it is issued. In minor
 
 The Imperial Guard is responsible for the defence of the roughly two-thirds of the galaxy controlled by mankind. While the mighty Chapters of the Space Marines and the Imperial Navy also play their part, it is the Imperial Guard which bears the greatest weight of combat and is often the first and last line of defence for thousands of worlds which can expect help from no other quarter. Because of this mammoth task, there are almost as many adepts, scribes, cyphermongers, tallymen, and scriveners as there are Guardsmen, all keeping track of the movement, fighting strength, and morale of Imperial Guard regiments. It is a never-ending task as the Imperial Guard is always in motion, its troops always moving from one world to the next, fresh regiments being raised to replace diminished or destroyed ones, and new wars and crusades always calling for more fodder for their meat grinders. Overseeing the mobilisation, movement, and coordination of the Imperial Guard is the Departmento Munitorum within the Administratum. The Departmento Munitorum’s adepts process all matters concerning the Imperial Guard and act upon the will of the Segmentum Lords and the High Lords of Terra. All requests for the aid of the Imperial Guard must travel via the Departmento Munitorum, just as they preside over the raising of regiments and the use of the men
 
-19
-
 <!-- page 21 -->
 
 It has been over seven cycles here on Kulth an d we have not seen nor heard anything from t he enemy we must fight. They have been endlessly training us, making us run aro und on all this open gro und and practise our weapons drill. W e have also started to d ig in around Rans Blu ff, setting up sandbag walls and trenches, which is as hard a kind of work as I ha ve ever done. They hav e also been briefing us on our enemy, a vile alie n species known as Or ks. Apparently they are crude and brutish with little intelligence or sk ill at war, and we have been told if we build our defences properly t here is no chance they w ill be able to break through. More of the regiment has been show ing up all the time, and I reckon th ere must be at least ten thousand of us here now, a long with tanks and ar tillery from some Scintillan divis ion. Drayn, Helson, an d Torsh have all started ga mbling to pass the tim e between training and digging ( and also to take our mi nds off the nothing over our heads). Some of th e games of Emperor’s An te we have been playing have been with the Scintillans, th ough largely they are a dour lot. It seems they h ave come from some oth er part of Kulth where the Imper ial Guard is not doing so well and have lost a lot of their regiment. I wish they’d cheer up a bit, t heir listless stares and vacant faces give m e the creeps.
 
 garnered from planetary tithes for military use. Before a world can receive assistance, their request must be processed and considered, their need weighed against the needs of other systems and other requests for aid. Even as vast as the Imperial Guard is, it is not endless, and the Departmento Munitorum must oft choose between worlds under attack, sometimes even if it means sacrificing one so another can be saved. Lords and officers of the Imperial Guard are not beyond power of the Departmento Munitorum either, and their orders to mobilise troops or deploy to a certain warzone must usually be authorised by the Departmento, records kept and copies made before soldiers are released to do their duty. On the ground or in the heat of battle, a commander can usually consider himself in control of events, at least to the extent that he can issue orders to his men and see them acted upon without unnecessary reliance on the Departmento Munitorum, though requests for resupply and reinforcement can be tediously slow if the conflict has garnered a “low” priority or, as often happens in the Imperial Guard’s galaxy-wide struggle, a new warzone has flared up and troops have been diverted to deal with it. To mitigate this latter issue, when a war looks to require significant effort to win or contain, the Departmento Munitorum authorises the raising of troops from nearby systems, mobilising and training large portions of a local population to aid existing Imperial units. This will go beyond the sequestering of forces protecting local worlds and, in extreme cases, can mean whole populaces are conscripted to act as frontline troops. This can be traumatic for some worlds, such as those yet to be touched by the presence of the local conflict, where men and women must give up their lives to fight for strangers against foes they may never have known existed. A
-
-20
 
 governor’s press gangs arrive in settlements suddenly and take every able-bodied adult away, leaving only the very young and old to wonder where their mothers, fathers, sisters and brothers have gone. Some governors may chafe at the wholesale conscription of such large portions of their population, but they know it is within the Departmento Munitorum’s rights and would much rather retain their positions of power (even with diminished subjects) than refuse. Part of the Departmento Munitorum’s remit, in addition to supplying and supplementing the weapons and gear used by regiments, is ensuring that Imperial Guard regiments receive at least a modicum of training. Though this is not always possible, and many a fresh regiment has been plunged into battle never even having fired their weapons, it is desirable to get regiments into fighting condition even if it only slightly extends their life expectancy. Though there are no exact specifications on what constitutes a “trained” regiment, countless texts exist on the subject. The first and foremost level of training occurs when a regiment is raised on a world and it undergoes the transformation from civilian rabble into military personnel. How long this process takes and exactly what skills are imparted (and to what level of success) varies immensely from world to world. Some, like the hive world of Scintilla at the heart of the Calixis Sector, have the wealth and power as well as the military tradition to spend months or even years turning a man into a soldier and preparing him for his service. Others, especially feral or remote worlds, do not have the same luxury, and recruits may not even know they are to be soldiers until the lasgun is pressed into their hands and they are pushed in the direction of the enemy.
 
@@ -325,15 +287,11 @@ When the Imperial Guard marches to war, it does so with the might of the Imperiu
 
 The Ecclesiarchy has an active hand in the spiritual strength of the Imperial Guard and, like the Commissariat, has agents among its ranks to ensure that every man does his duty in the name of the God-Emperor. The degree to which the Adeptus Ministorum has involvement with a regiment is largely dependent on the regiment’s degree of faith and the world from which it hails. Some regiments, such as the Maccabian Janissaries, are deeply devout
 
-21
-
 <!-- page 23 -->
 
 men and women, and bring many priests with them when they march to war, while others, such as the savages of Dust or Iocanthos, have only those brave and bold enough among the clergy willing to act as advisors to its officers. Despite this wide variance, however, there is almost always at least one member of the Adeptus Ministorum among the ranks of every Imperial Guard Regiment as per an ancient Ecclesiarchal decree. Confessors and other independent Ecclesiarchy servants can also be found travelling with the Imperial Guard and joining it on the battlefield. These powerful and charismatic men and women are far more difficult for a commander to control or, failing that, ignore. Instead, a commander must content himself with an “alliance” with the Confessor, either embracing the priest’s religious zeal or trying to steer it toward his regiment’s own goals. This can cause additional tension if the regiment comes from a world where the Imperial Creed is not as strong as the Ministorum would like it to be, and its Guardsmen more loyal to their own officers than the ideal of the God-Emperor. In these cases, the regiment itself can
 
 d dark and ot-sky turne , when the n e last night They cam ything was st I knew an ng. The fir were sleepi most of us tripped r flares was the perimete when one of wrong was w, something thing I kne . The next e in the dark somewher a stick with t looked like side me tha the trench be landed in hite for ing turned w then everyth on one end, a metal ball ly as I was ground. On hrown to the and I was t a second e d between m had steppe e that Torsh did I realis getting up his t, shredding of the blas en the brunt omb and tak and the b he trench’s ping up to t bones. Jum breaking his flesh and running up ing figures a dozen hulk I could see firing step d I remembere It was then toward me. earthworks out of the cores more ed firing. S s and start the servitor Prator and ad ust as we h e me and, j position besid en took up Guardsm ing t the advanc fter volley a own volley a t, we laid d been taugh r I realised ey got close ame. As th t still they c figures. Ye le red in musc oot tall, cove tood seven f must have s each one teeth. Just edly pointed through wick g for blood and howlin n es reach dow f the creatur I saw one o ere I stood feet from wh ing n before ripp Guardsma ul out a poor rench and ha into our t like a toy. g him aside t and tossin om its socke his arm fr of nd thoughts to waver a lines seemed hen that our It was t an, captain, Fav mind. Our through my e swimming flight wer know what n’t seem to e trench, did ed us in th who had join s entre of Ran oward the c crawl back t I saw him to do, and were falling round, men eyes. All a fear in his Bluff with , hot ring out I heard a s aptain. Then lowing the c back, fol n’s body was over Fava d. Standing eep, and lou distinct, d afar and ly seen from an I had on Kurtz, a m Commissar hat he said, remember w bout. I still e rumours a heard dir r but remembe your choice, me! Make em or fight “Fight th judged!” you will be atching and mperor is w the God-E e ht until ther , and foug fought them And so I o be done. e fighting t was no mor
-
-22
 
 become perceived as the “enemy” by the Adeptus Ministorum, and it might find more and more priests joining its ranks in an effort to ensure it display the right level of fanaticism. Fortunately for most Imperial Guardsmen, this never becomes an issue and the presence of a fiery Confessor in battle is a welcome one as he cries out prayers to the God-Emperor and personally leads men screaming into the fray.
 
@@ -355,8 +313,6 @@ The Imperium is both a diverse and dangerous place, choked with worlds mired wit
 
 Condemned to a miserable existence as forced labour or culled to “acceptable” levels, mutant populations are usually considered an unpleasant problem by planetary governors and kept far away from the eyes and lives of its citizens. Mutants are also often seen as touched by the Warp, or somehow in league with the Ruinous Powers, and thus always considered dangerous and suspicious by Imperial authority, and among the first to suffer the attentions of the Inquisition. Not all mutants are so scorned or oppressed by the Imperium, and some kinds have even reached a point of sanctioning and induction to the Imperial Guard. These are stable strains of mutants known as abhumans, and primarily comprised of Ogryns and Ratlings. Ogryns are large, bulky humanoids, standing seven or eight feet tall and wrapped in massive slabs of muscle. Despite limited imagination, they make excellent shock troops, where their size and ability to ignore all but the most grievous of wounds allows them to plough into the enemy, leading the way for their comrades. Ogryns are also fantastically loyal and make excellent bodyguards, fighting to the death or standing resolutely over the body of their fallen master like a faithful dog (granted, a seven foot dog armed with a shotcannon). For their strengths, though, Ogryns do have their weaknesses. In addition to their limited intelligence, which, without proper leadership, can leave them confused or dithering in the midst of battle, they are also adverse to confined spaces, especially dark
 
-23
-
 <!-- page 25 -->
 
 ones. An understandable trait in such a large creature, the Imperial Guard nevertheless has to transport the abhumans to the battlefield, and it will fall to some unlucky Guardsman to lure the Ogryns into a transport or ship hold (often with the promise of food) and then babysit them through a long and miserable journey. Ratlings are of a different breed altogether, and where the Ogryn is large and powerfully muscled, the Ratling is diminutive and quick. Only reaching heights of three or four feet, Ratlings make excellent snipers and infiltrators, their keen senses and small size allowing them to slip past larger foes. Ratlings have their own home worlds, descended from ancient human colonies where they levy troops for the Imperial Guard, and so feel their rightful place among the Imperial Guard just like any other world might. Unlike other worlds, though, Ratlings are not large or strong enough to make acceptable front line troops and thus do not comprise complete regiments in the same way as the rest of the Imperial Guard. Instead, Ratlings are used as specialist troops, either as snipers and infiltrators (where their natural marksmanship and skills at stealth outshine ordinary Guardsmen) or as their other great vocation: cooks.
@@ -364,8 +320,6 @@ ones. An understandable trait in such a large creature, the Imperial Guard never
 #### SANCTIONED PSYKERS
 
 The Imperial Guard makes extensive use of psykers when it wages war. Astropaths allow for Imperial Guard forces to communicate with the Departmento Munitorum and their Commanding Officers across the vast gulf of space, a resource that without which, the Imperial Guard would be nothing more than countless, uncoordinated armies. Astropaths are also vital to convey telepathic messages over long distances on the battlefield, especially when secrecy and discretion is desirable or vox signals would be out of range. They often possess other powers as well, such as precognition and various other kinds of divination which can be of use to Imperial commanders, eager for anything which might help them to pierce the fog of war, no matter how questionable its origins might be. In addition to the Astropaths, the Imperial Guard also makes use of more direct psychic intervention in the form of Primaris Psykers and Sanctioned Psyker cadres. These are gifted individuals which have been trained by the Scholastica Psykana for the Imperial Guard’s use and which have been deemed “safe” enough for frontline service. Even so, Sanctioned Psykers can prove unpredictable and, until they have proven themselves and risen to the rank of a Primus Psyker, they are always grouped together and kept under the watchful eye of a specially trained overseer. These psychic choirs are made up of individually weak psykers, novices to the art of controlling the energies of the Warp but psychically strong when grouped together and focused on a single task. In battle, this can be sending bolts of energy into the ranks of the foe, shielding soldiers from las-blasts and bolt-shells, or providing some semblance of protection against the horrors of the Warp for which mundane weapons are no defence. Psykers in the Imperial Guard, despite the uses they can have or the value a commander might place upon them, are generally despised and feared in equal measures. No Guardsman wants to share a trench with someone who might suddenly burst into flame or turn into a ravening Daemon-host.
-
-24
 
 Even Primaris Psykers who have shown a greater level of control and survived to become veterans within a regiment are usually not well received. Their new comrades and long time commanders all keep their distance because of that inexplicable disquiet which seems to hang over all those touched by the Warp. The only comfort to a Guardsman who witnesses such a psyker in combat, an experience only slightly less traumatic than facing an enemy psyker, is the Commissar or overseer standing at the psyker’s back, vigilant eyes keenly searching for signs of possession or loss of control, and his bolt pistol cocked and ready.
 
@@ -383,8 +337,6 @@ from its home world. Almost always, regiments from the same home world—or at t
 
 The smallest unit in the Imperial Guard is usually known as a squad and is, on average, comprised often soldiers. Commanders throughout the ages have found that the squads are the basic building blocks of their armies and are vital to success on the battlefield. A good squad can outfight an enemy many times its own number using clever tactics and coordinated attacks or defences, flanking their foes, catching them in crossfires, or laying deadly ambushes. While a squad will operate as part of a larger formation of many men, in more elite units it will often have its own objectives as part of the whole, and skilled commanders will use numerous squads in concert
 
-25
-
 <!-- page 27 -->
 
 #### COMBINED ARMS
@@ -396,8 +348,6 @@ to achieve their goals. Equally in conscript armies, squads can be mere designat
 #### PLATOONS
 
 Platoons are units comprised of around half a dozen squads under a single commander. In an infantry platoon, this might include the addition of heavy weapon squads or special weapon troopers to supplement the squads’ own individual firepower, whereas an armoured platoon might comprise of several tanks or self-propelled artillery pieces, perhaps with the addition of a recovery or command vehicle. While a squad may be given specific roles within a single combat action, a platoon is a tactically significant force and will be assigned a specific role within an attack or defence, often relying only on its own men and weaponry to get the job done. Regimental commanders consider platoons capable of holding their own on the battlefield and thus platoons might be sent off far from the rest of the regiment to hold a ridge line, scout a ruined habblock, or attack an enemy strongpoint by themselves. Platoons, like squads, can form close bonds over time, though this is less likely given that the disposition of squads can change dramatically from engagement to engagement. This is in part because a commander may wish to form platoons of different weapon
-
-26
 
 teams and specialist troopers but also because the casualties and attrition so common to Imperial Guard formations are acutely felt at the platoon level. Over the course of its life, a platoon will cycle many squads and replacements, groups of fresh recruits being funnelled in to make up for losses. Veteran squads in such platoons seldom bother to learn much about their comrades, well aware that soon many of the freshfaced men joining them will be corpses.
 
@@ -424,8 +374,6 @@ For ease of play, ONLY WAR uses only ten-sided polyhedral dice for its core game
 Darius, a Cadian Guardsman, is hit with a blast from a meltagun which inflicts 2d10+2 Energy Damage. The GM rolls two tensided dice and gets a 4 and a 9. He adds the two dice results, getting a total of 13, then adds two more points for a total of 15 points of Damage.
 
 Percentile rolls are called for when a player or GM needs to generate a random number from 1-100 and are perhaps the most common rolls made in the game. Characteristic and Skill Tests are two of the many ways in which percentile rolls are used in the game. When making percentile rolls, commonly abbreviated as “d%”
-
-28
 
 Table 1–1: Percentile Roll Examples
 
@@ -499,8 +447,6 @@ he Test is the basic mechanic by which success or failure is Tdetermined in ONLY
 
 To make a Test, follow these steps. • Determine the Skill or Characteristic being Tested. Each Test identifies one Characteristic or a Skill (which is a Characteristic modified by certain training) that must be Tested. • Once the Skill or Characteristic is identified, take the value of the Skill or Characteristic. This will be a number between 1 and 100. Once the player has that number, he should identify any modifiers that may affect the Test, either positive or negative. Easier Tests may grant bonuses (such as +10 or +20) to the Skill or Characteristic being Tested for the duration of the Test, while more difficult Tests may impose penalties (such as –10 or –20). In addition, actions and environmental conditions may impose further modifiers. Aiming a gun before firing it may grant a bonus to a Ballistic Skill Test, while running through deep snow may impose a penalty to an Athletics Test. • Add all the modifiers together. Positive and negative modifiers may negate each other. Once all modifiers have been combined, the player should be left with a final number. This number may be greater than 100, or less than zero, but will typically be a number between 1 and 100.
 
-29
-
 <!-- page 31 -->
 
 #### AUTOMATIC SUCCESS AND FAILURE
@@ -512,8 +458,6 @@ Although technically all actions require Tests, in practice, this would greatly 
 ## SKILL TESTS
 
 The Skill Test is the most common Test performed in ONLY WAR. Each Skill is governed by a corresponding Characteristic, which sets the base level of the Skill on a scale of 1-100. For example, Dodge is governed by the Agility Characteristic and Scrutiny is governed by the Perception Characteristic. To make a Skill Test, the Core Mechanic is used. The player first adds all relevant positive and negative modifiers determined by the Game Master to the governing Characteristic. Once the final result is tallied, the player then makes a percentile roll. A Skill Test succeeds if the result of the percentile roll is equal to or less than the final target number after all modifiers are applied. A Skill Test fails if the result of the percentile roll is higher than the final target number after all modifiers are applied. Succeeding at a Skill Test is always easier if a character has training in the Skill being Tested. A character can attempt to use any Skill untrained, but does so at a heavy disadvantage. Any attempt to Test an untrained Skill suffers a –20 penalty in addition to any other penalties. For more about Skill Tests and their penalties and benefits see page 112.
-
-30
 
 #### EXAMPLE
 
@@ -567,8 +511,6 @@ Occasionally, a character will attempt a task so complicated that it will requir
 
 There are times when a character needs to Test himself against a foe, and times like these call for an Opposed Test. In an Opposed Test, each participant makes his appropriate Test normally and whoever succeeds wins the Test. If both parties succeed, the party with the most Degrees of Success wins the Test. If the number of successes is equal, then the party with the highest Characteristic bonus wins. If the result is still a tie, then the lowest die roll wins. Should both parties fail, then one of two things occurs: either the Test ends in a stalemate and nothing happens, or both parties re-roll until there is a clear winner. Either outcome is appropriate and is left to the GM’s discretion.
 
-31
-
 <!-- page 33 -->
 
 #### EXAMPLE
@@ -586,8 +528,6 @@ Darius is attempting to ascertain the squad’s location on an alien world using
 #### ASSISTANCE
 
 Imperial Guardsmen are seldom alone, often relying on the teamwork of their squad to get them through tough situations. There are commonly times during an ONLY WAR game when a task will be too great, an obstacle too insurmountable, or an enemy too implacable, for a lone Guardsman to succeed. The only way for the players to succeed at such a task is to pool their skills and resources and work together. During a complicated or delicate Test (and with the Game Master’s permission), the character performing the Test can request the assistance of other characters in the group. When the percentile roll is made, only the character who is actually making the Test rolls the dice, but every other character giving assistance reduces the difficulty of the Test by one step (see Table 1–3: Test Difficulty). If the Test succeeds, the character performing the Test gains an extra Degree of Success.
-
-32
 
 #### LIMITS ON ASSISTANCE
 
@@ -631,8 +571,6 @@ AB Half Move Full Move Charge Run 0 1/2 1 2 3 1 1 2 3 6 2 2 4 6 12 3 3 6 9 18 4 
 
 During Structured Time, which typically involves combat, a character may take a specific action during a Round to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character moves at these various speeds is dictated by his Agility Bonus, and can be further modified through some Talents or Traits. Table 1–4: Structured Time Movement gives more details on the various speeds. Often during Narrative Time, when a character is not actively involved in combat or some other all-consuming, time-sensitive task, knowing how far a character can move in a given amount of time is, while perhaps not critical, still important to the story. Narrative Time Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment
 
-33
-
 <!-- page 35 -->
 
 and terrain, discussed further below, can affect these speeds, helping or hindering the characters as they travel. Table 1–5: Narrative Time Movement gives more details on the various speeds.
@@ -652,8 +590,6 @@ While characters can, and often do, run during Narrative Time, the act of doing 
 #### FORCED MARCHING
 
 While the standard time for marching is ten hours in a day, nothing is stopping characters from continuing past that time. Characters may safely press on a number of hours equal to their Toughness Bonus. Beyond this, a character must make a Toughness Test with a cumulative –10 penalty per hour for each hour travelled beyond his Toughness Bonus. A character who fails his Test acquires 1 level of Fatigue. It is quite possible for a character to march himself into unconsciousness. Fatigue gained from forced marching is removed at the rate of one level per two hours of rest.
-
-34
 
 Table 1–5: Narrative Time Movement
 
@@ -695,8 +631,6 @@ A jump is termed as a controlled vertical ascent or descent wherein a character 
 
 An average character can jump, from a standing position, roughly one half-metre straight up as measured from the ground to the bottom of his feet. Jumping distance depends as much on a character’s body mass as it does on his Agility or Strength, so this distance tends to vary only slightly among characters. A character can jump up to reach an overhead item like a ledge or other handhold that is as high as his own height plus about one metre for average arm length and an additional half-metre for the average standing jump. A Test is not usually required for such a jump, though pulling oneself up onto a grabbed ledge requires a Challenging (+0) Strength Test. A character can attempt to safely jump down a number of metres equal to his Agility Bonus by making a Challenging (+0) Agility Test. With one Degree of Success, he lands on his feet and takes no Damage. If he gets a Degree of Success but the drop is longer than his Agility Bonus, he takes falling Damage (see page 267) equal to the distance jumped in metres beyond his Agility Bonus and he ends the Turn prone. If he gets a Degree of Failure on the Test he takes falling Damage for the entire distance of the fall and ends the Turn prone. However, if he gets additional Degrees of Success equal to the additional metres beyond his Agility Bonus, he takes no falling Damage and does not fall prone.
 
-35
-
 <!-- page 37 -->
 
 #### RUNNING VERTICAL JUMPS
@@ -714,8 +648,6 @@ As with Running Vertical Jumps, to make a Running Horizontal Leap a character mu
 ## SWIMMING
 
 Under ideal circumstances a character, does not need to make a Tests to swim, but ideal circumstances are rare in ONLY WAR. Rough, choppy seas, restrained hands, heavy burdens, fighting while swimming and the like are all considered hazardous conditions and require a character to make a Swim Test to move. To swim under hazardous conditions, a character must make a Challenging (+0) Athletics Test as a Full Action. With one Degree of Success, the character moves a number of metres equal to one-half his Strength Bonus in any direction. He may also, at his discretion, simply tread water. A Degree of Failure on the Swim Test indicates that the character makes no progress and cannot move. A character can
-
-36
 
 also swim underwater, but needs to hold his breath to do so. A character who is physically incapable of swimming (unconscious, paralysed, bound, etc.) automatically sinks. While underwater, a character risks Suffocation by drowning. See page 267 for more information regarding Suffocation. Heavy equipment, especially armour, makes swimming incredibly difficult. If a character is wearing armour, or is otherwise heavily encumbered, all Athletics Tests are Very Hard (–30) and a Degree of Failure on a Athletics Test to swim automatically imposes a level of Fatigue.
 
@@ -765,8 +697,6 @@ There are many weapons, such as grenades and knives, that are designed to be thr
 
 Characters in an ONLY WAR game may find themselves participating in night-time raids, under black, moonless skies, or infiltrating through dank, foetid sewer systems. As a result, the oppressive darkness becomes an enemy in its own right, concealing countless threats and nameless terrors in its inky depths. An experienced character knows that a reliable, portable light source like a luminen-pack or glow-globe is every bit as important as his weapon. For ease of play, ONLY WAR uses three levels of light: Bright, Shadow, and Darkness. Bright light is any light that allows for normal vision, such as sunlight, a well-lit chamber or the light of a glow-lantern. Shadow conditions occur during pre-dawn and twilight hours on Terra-like worlds, when a character is just out of range of a light source, or when a light source is obscured by an environmental effect like smoke or fog. Darkness is, of course, the total absence of light. Aside from obscuring vision, Shadow and Darkness conditions also have a deleterious effect on a character’s movement and combat capabilities. Characters may move through Shadow with no penalties, but may only move at half speed or less in Darkness. A character moving faster than half speed in darkness has a tendency to wander, and may become disoriented and move in random directions unless they succeed on a Hard (–20) Perception Test. For the effects of lighting on combat, see page 253.
 
-37
-
 <!-- page 39 -->
 
 ## FLYING
@@ -792,8 +722,6 @@ A character or creature flying at High Altitude is well beyond the reach of any 
 #### FLYING MOVEMENT
 
 Flying characters and creatures are broken into two general categories defined by Traits: Hoverers and Flyers (see Chapter V: Talents and Traits for information on these traits). Hoverers move through the air, but are limited to an altitude of roughly two metres. A Flyer is not limited to ground level, and can ascend or descend to any altitude. Each Trait has an associated number in the creature’s description that describes that creature’s Flying Movement. Flying Movement works just like regular Movement, but only when the creature is airborne. While flying, a creature must devote a Movement Action to maintaining its flight each Turn or it falls. Half Move, Full Move, Charge, and
-
-38
 
 Run are all valid Actions for maintaining flight. If a hovering creature suddenly stops flying, due to being Stunned or not devoting a Move Action, for example, it simply comes to a safe landing on the ground. If it is at Low Altitude instead, it falls to the ground and suffers Falling Damage (see page 267) as if it fell 15 metres. A creature that falls from High Altitude suffers Falling Damage as if it fell 25 or more metres, based on the GM’s discretion.
 
@@ -827,8 +755,6 @@ Characters in ONLY WAR are most likely to encounter Zero Gravity in space when t
 
 he Imperial Guard is a colossal organisation, dwarfing every other military force in the Imperium for sheer manpower, and matched only by the Imperial Navy in logistical complexity and universal significance. It has been claimed that for every star visible from the surface of Holy Terra, there are a hundred million Imperial Guardsmen waging war on some distant world in the Emperor’s name, though nobody could possibly know how many Imperial Guardsmen there truly are at any one moment, so vast are their numbers and so quickly do those numbers change. However, what is certain is that every one of these brave souls, and more besides, are required to fight and die for the Imperium in order to try to preserve it. The matter of assembling and arming the uncountable masses of Guardsmen is the responsibility of the Departmento Munitorum, a department within the Adeptus Administratum responsible for military logistics across the Imperium. Some have claimed that the numbers of the Imperial Guard are matched or even exceeded by the sheer number of scribes, adepts, prefects, and a bewildering array of other administrative officials, whose duty it is to ensure that the Imperial Guard are able to fight their countless wars. In their hands is the impossibly complex task of raising armies from a million worlds, equipping them in an appropriate manner, and ensuring that every man and woman is fed, watered, and supplied with ammunition. What this all boils down to is the regiment. The regiment is the building block of the Imperial Guard, and the nature of each regiment defines how it is to fight, how it is to be equipped, and the manner in which it is best employed. Regiments are raised either as part of the tithe that all worlds contribute to the Imperium, or as necessary from worlds within a particular distance of a newly-opened warzone. It is a rare world in the Imperium that has not raised at least one regiment of Imperial Guard, with the overwhelming majority of those being the tithe-exempt forge worlds and the home worlds of the Adeptus Astartes, both of which produce their own particular fighting forces. This chapter serves to define the regiment in game terms, and is a major component of character creation. A Guardsman is defined in large part by the regiment he belongs to—his outlook, his training, and his equipment are shaped primarily by the world and the regiment he hails from, and these factors will define him for his entire career. In aid of this, a number of
 
-40
-
 regiments currently fighting in the Spinward Front have been provided, with full rules for their use, from the disciplined Cadian Shock Troops to the grim Death Korps of Krieg, and more besides. Furthermore, because the diversity of regiments to be found within any warzone is considerable, a set of rules to generate unique regiments has been provided, allowing players and GMs alike to create a force that suits their desires, and lets them produce the war stories they want. When starting a campaign of ONLY WAR, first the group must decide which regiment they would like their Squad to be a part of (see page 41). Once they have made this decision, they can proceed to Chapter III: Character Creation, and craft their individual characters.
 
 ## ANATOMY OF A REGIMENT
@@ -861,8 +787,6 @@ What regiment the Squad is a part of can drastically change how their campaign i
 
 Many options presented throughout Regiment Creation may include choices designated by an “or” in the text. In these instances, each individual character makes the choice of which of these options he wants to personally start with.
 
-41
-
 <!-- page 43 -->
 
 ## Cadian Shock Troops
@@ -872,8 +796,6 @@ Many options presented throughout Regiment Creation may include choices designat
 –Common Cadian aphorism C
 
 adia is a by-word for stalwart defiance and righteous contempt on countless worlds, and for good reason. Sat within a narrow stable passageway into the heart of the Eye of Terror, the Cadian Sector stands as a bastion against the encroachment of the forces of Chaos, holding fast for millennia against the onslaught of traitors, heretics, and daemons. Cadia is amongst the foremost fortress worlds in the Imperium, with every soul trained from childhood to defend their world, and all worlds beyond, against the abominations that dwell within the colossal Warp Storm that dominates their skies. Barring a small minority composed of those unfit to serve as soldiers, every child on Cadia is expected to serve in the Cadian Youth Army, better known as the Whiteshields, from the age of fourteen until their maturity, learning the combat skills and discipline regarded as essential. From these, many will continue their service by joining the Interior Guard as adults, pledging their lives to the defence of Cadia, a force of hundreds, even thousands of regiment-strength units, and the equal of any comparablysized Imperial Guard force. Even those who do not remain in military service— fulfilling some rear-echelon role essential to the upkeep of an immense defensive army—are expected to maintain their skills and remain vigilant, stepping up to fight should the Interior Guard be overwhelmed. Indeed, such is the number of capable youth soldiers, Interior Guardsmen, reservists, and the sheer quantity of new recruits on Cadia every year, that many invasions have been defeated through attrition alone, the invading armies unable to match the hundreds of millions of Cadians.
-
-42
 
 In addition to defending the Imperium from the horrors of the Eye of Terror, Cadia also provides a large tithe of troops to the Departmento Munitorum, and some of the most legendary regiments in the Imperium hail from the fortress world. These soldiers are selected at random, without fear that they might be rejected by the Departmento Munitorum—a testament to the quality of the Interior Guard. The legendary status of these troops sees Cadian regiments serving in warzones vast distances from Cadia. As such, the influence of Cadian regiments can be felt on worlds in every Segmentum, influencing combat doctrine and logistics. Cadian Interior Guard forces employ standardised Departmento Munitorum equipment and vehicles, allowing them to seamlessly transfer into the service of the Imperial Guard, and there are only a few types of regiment that cannot be raised from Cadian forces. Cadians believe that discipline is the single most important factor in the operation of an army. While there are those who justifiably disagree with this position, it has nonetheless served the Cadians well for millennia, and countless victories can be attributed to the effort and determination of the sons and daughters of Cadia.
 
@@ -897,8 +819,6 @@ The rules listed for the Cadian 99th Mechanised Infantry have been created using
 
 None are entirely certain how many different incarnations of the Cadian 99th Shock Troops have existed across the millennia. The most recent incarnation was raised only a year ago, and were initially intended to join the Margin Crusade, but received orders to reinforce the Spinward Front instead. For all the Guardsmen’s inexperience, they are nonetheless Cadians, and they have trained since they were children to fight for the Imperium. Colonel Dero Arkat, a thirty-year veteran of the Interior Guard assigned to lead the newly-raised regiment, has worked tirelessly to prepare his men for warfare, and appears to have succeeded thus far, operating as part of a series of rapid assaults against Chaos forces infesting the Periphery and worlds beyond.
 
-43
-
 <!-- page 45 -->
 
 ## Catachan Jungle Fighters
@@ -908,8 +828,6 @@ None are entirely certain how many different incarnations of the Cadian 99th Sho
 –Captain Rock of the Catachan III “Green Devils,” commenting on Varestus Prime C
 
 atachan is one of the deadliest worlds known to man, and its inhabitants are amongst the hardiest, most dangerous humans in the Imperium. Almost every creature and plant on Catachan is deadly to human life in some way, from the monstrous Catachan Devil to the mind-destroying brainleaf and the carnivorous venus mantrap. The true diversity of life on Catachan has never been catalogued, though many Adeptus Mechanicus expeditions have tried and failed. Because of these creatures and innumerable others, life on Catachan is unimaginably harsh, with most unlikely to survive childhood. Those who reach adulthood are tough, uncompromising, and resourceful, masters of surviving in one of the most inhospitable environments in the Imperium. With little to offer the Imperium but their lives, many Catachans are recruited into the Imperial Guard, their skills such that each one of them is worth a dozen other Guardsmen when fighting in dense jungle. Catachan itself has little need for a defence force, the world’s flora and fauna being sufficiently deadly to thwart invaders without the need for human intervention, and so most Catachan Guardsmen are instead recruited from amongst the population of hunters, skilled trackers, and combatants, used to clearing the encroaching jungle and driving off or slaying the beasts that would threaten the small, short-lived settlements. Their necessary skill with an assortment of weapons, and the dangers they face keeping their homes safe from predators, mean that they are wellprepared for the dangers of the battlefield. Indeed, a state of almost constant mortal peril has resulted in the Catachan mind-set being one of apparent recklessness and bravado, paradoxically mixed with constant vigilance and almost paranoid caution. This
-
-44
 
 seeming contradiction can be explained by the simple matter of familiarity—natives of Catachan are so accustomed to danger that their responses, while appearing foolhardy, are honed by practice and a perpetual, careful awareness of their surroundings. This is compounded by a contempt for the threat of death, born from that familiarity. To a Catachan, the threat of death is a constant thing, and they do not understand the concept of safety or peace. Catachan regiments are most commonly light infantry, making the most of their legendary talents as scouts and ambushers. However, their daring and aggression have been employed in other ways, with armoured regiments hailing from Catachan in the past. The Catachan Jungle Fighters take special pride in their officers, who fight side-by-side with their rank and file troops, sharing in their suffering on the battlefield. As a result, discipline within Catachan regiments is maintained through trust and respect won over many years of campaigning, rather than purely through the formal rank structures relied upon by many other regiments. This has, however, resulted in a reputation for wilfulness amongst other regiments and outsiders, particularly figures of authority such as Commissars, who have difficulty earning the trust and deference of Catachan Guardsmen. Similarly, the warriors of Catachan do not place much regard in medals, preferring their own system of battle honours: marking their flesh with tattoos. Skull emblems are common amongst those who have served for more than five years, while dagger symbols are used by those who survive a decade or more of warfare. While such markings are unique to individual regiments, campaigns, and soldiers, some uniform elements remain common to virtually all Catachans, such as the red bandannas that evoke the blood-oaths sworn upon each soldier joining the regiment, and a wide variety of steel-alloy knives that are as much marks of status as they are weapons and tools. Such is the pragmatism of the Catachans that they dull their knives, regimental insignia, and any other metal on their persons with soot and soil to avoid revealing their presence to the enemy with errant reflections.
 
@@ -933,8 +851,6 @@ An uncommonly large regiment, the Drakebats have been divided up into a number o
 
 The rules listed for the Catachan 18th “Drakebats” have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Death World Commanding Officer: Maverick Regiment Type: Light Infantry Doctrines: Survivalists (Jungle) Total Cost: 11 points
 
-45
-
 <!-- page 47 -->
 
 ## Death Korps of Krieg
@@ -944,8 +860,6 @@ The rules listed for the Catachan 18th “Drakebats” have been created using t
 –Final line of the Litany of Sacrifice, recited by Krieg Korpsmen when entering battle. I
 
 n 433.M39, the once-loyal world of Krieg declared independence and renounced the glory of the Emperor. At that moment, the world was changed forever. Colonel Jurten, commander of the 83rd Krieg Planetary Defence Force regiment, gathered to him all those still loyal to the Imperium, and struck back against the rebellion, choosing to unleash the horror of atomic bombardment upon those who had forsaken the Emperor. After five hundred years of atomic fire, continent-spanning trench warfare, and thunderous artillery barrages, the attempted secession of Krieg was halted, but at great cost: Krieg was a blasted, irradiated wasteland, barely inhabitable by humans. The remaining population was forced to exist in the subterranean bunkers and tunnels that had spread across the planet during the war, and found that they could not walk upon the surface without protective equipment. Seeking to atone for the betrayal their world’s government had committed, and with no other resources left to offer up in the tithe, the people of Krieg set about providing the only thing they had left—manpower. Hardened by generations of war in an atomic wasteland, the Krieg people were already well-prepared to be sent out into the Imperium as Imperial Guardsmen. Trained amongst the irradiated ruins of long-dead cities, equipped for the most hostile environments, and raised to sermons of self-sacrifice and penitence, the Krieg regiments have commonly been deployed— often at their own request—to some of the deadliest warzones, from the toxic ash wastes that surround many hive cities, to brutal wars of attrition and years-long sieges. The Krieg have gained a reputation for their grim attitude and uncompromising nature. Disdainful of retreat or surrender, and fighting without fear of death, the soldiers of Krieg seem to have no regard for their own lives. Indeed, the prevailing attitude amongst the Krieg is that they are little more than weapons
-
-46
 
 for the Emperor’s will, faceless and infinitely replaceable behind their anonymous rebreather masks, and they hold self-sacrifice as the highest of ideals. Few other regiments feel entirely comfortable alongside the Krieg, with morale issues often arising as a result. Commissars assigned to Krieg regiments are not required to maintain order and zeal, as is normally the case, but rather, to ease interaction between Krieg and non-Krieg regiments and curb the self-sacrificial tendencies of their charges. Given the depleted population of Krieg, it is a wonder that so many Guardsman can be produced, even with the entire world’s remaining efforts devoted to that end. Vicious rumours continue to circle around the world’s regiments, of unnatural methods used to bolster birth and recruitment rates, producing children artificially to ensure that there are always soldiers to give their lives for the Emperor’s wars. To date, no investigations by the Adeptus Mechanicus have presented any evidence of this, but speculation continues nonetheless.
 
@@ -969,8 +883,6 @@ Like many Krieg regiments, individual troopers tend to have little in the way of
 
 The rules listed for the Krieg 616th Siege Infantry have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Penitent, but the Untempered Zeal Trait has been replaced with the unique Faceless, Nameless, and Selfless Trait listed in the Regiment Rules. Commanding Officer: Phlegmatic Regiment Type: Siege Infantry Doctrines: Die-Hards, Iron Discipline Total Cost: 12 points
 
-47
-
 <!-- page 49 -->
 
 ## Elysian Drop Troops
@@ -980,8 +892,6 @@ The rules listed for the Krieg 616th Siege Infantry have been created using the 
 –Colonel Johanna van Meer, Elysian 13th “Helldivers” Drop Troops E
 
 lysia is a civilised world in the wilderness, existing at the edge of a colonised spur of territory within the Segmentum Solar. Surrounded by untamed worlds, barren moons, and a variety of gas clouds and asteroid fields, the region is a haven for pirates and renegades, who must constantly be kept in check to prevent lawlessness from overrunning the system. Much of the Elysian planetary defence force is thus required to serve the dual role of defending their home world and suppressing pirate activity in the surrounding area. Due to this necessity, Elysian soldiers are well-versed in ship-to-ship boarding actions and similar strategies, rapid strikes in concert with orbital and aerial support being the only effective way of combating elusive enemies, such as those the Elysians routinely face. As a result of this, Imperial Guard regiments raised from Elysia are regarded as somewhat unorthodox. Conventional infantry, armour, and artillery formations are rare, with the bulk of Elysians becoming the famed Drop Troops. Rare within the Imperial Guard as a whole, Drop Infantry regiments are a potent strategic asset which many Generals are eager to obtain, and Elysia produces a considerable quantity of such regiments, whose skills are employed across the galaxy. Each Elysian must spend a single tour of duty within the forces guarding Elysia itself before they will be considered for service within the Imperial Guard. After this time, with each soldier becoming veterans of a dozen or more battles, potential recruits are drilled for months in the art of airborne assault by grav-chute and aircraft, working to perfect those skills before being deployed to a warzone on a distant world. Little compares to the awe-inspiring sight of an entire regiment of Elysian Drop Troops, thousands of soldiers strong, dropping by grav-chute and rappelling from Valkyrie Assault Carriers, supported by similarly air-mobile Sentinel walkers and Tauros scout vehicles. However, their favoured strategies also come with their own problems. Drop Trooper regiments cannot be supported
-
-48
 
 by anything much heavier than those light vehicles, denying them the support of the mighty Leman Russ battle tank or even the humble Chimera. Consequently, the Elysians struggle in prolonged battles, lacking the endurance and the firepower necessary to hold their ground for a protracted period. Instead, Elysian Drop Troop regiments are better suited to surprise attacks, ambushes, and guerrilla warfare once they’ve landed, relying on mobility to continue their fight. For similar reasons, Elysians carry as many supplies as possible to prolong their ability to operate behind enemy lines, and their intense training ensures that these supplies last as long as possible, with availability of ammunition being a particular problem, alleviated by ensuring that as few shots are wasted as possible.
 
@@ -1005,8 +915,6 @@ whenever possible, the victories of the 13th, along with those other regiments w
 
 The rules listed for the Elysian 13th “Helldivers” have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Imperial World Commanding Officer: Sanguine Regiment Type: Drop Infantry Doctrines: Iron Discipline, Demolitions Total Cost: 12 points
 
-49
-
 <!-- page 51 -->
 
 ## Maccabian Janissaries
@@ -1016,8 +924,6 @@ The rules listed for the Elysian 13th “Helldivers” have been created using t
 –Verse III of the Janissary’s Oath. A
 
 world of vast, dry, salt flats, dust-laden winds, and harsh, chill sun; the fifth planet of the unforgiving Maccabeus system is nevertheless a blessed place. Blessed not because of the resources it is gifted with (which are few), or because of the climate (which is harsh), but because of the faith, for this is the place where a great man fell and was raised up as a saint by the glory of the Emperor. The chronicles of the Angevin Crusade tell that General Drusus, commanding the Trailward Salient of the Crusade, had pushed towards the Halo Stars, hoping to carve out a stable domain in what had been a fraught and bitter decade of war, when a sudden and vicious resurgence of hostilities in the region around Spectoris, at his rear, caused his advance to shudder to a halt. The order to mass and regroup was given. The planet chosen for this gathering was an uninhabited world in the obscure Maccabeus system, and as Drusus’ forces gathered, the General himself prayed for guidance, knowing that a wrong choice could jeopardise the fate of the whole crusade. Disaster struck, as, employing unholy methods, his enemies discovered Drusus’ location and unleashed a deadly assassin against him. Drusus fell, but even as the killing blow was struck did the power of the Emperor rend apart the assassin and spare the great man. After ten days and nights in shadow did Drusus return, and the light of the Emperor was within him. In the years that followed, Drusus knew not defeat; one by one his enemies fell, and from the ashes of his conquest, the Calixis Sector was born. In the centuries following the Crusade, Drusus was declared a Saint, for
-
-50
 
 his miraculous return and subsequent triumph, and the site of his miracle was declared a Shrine World. To this day, Maccabeus Quintus is a site of pilgrimage for the faithful across the Calixis Sector, and is the heart of the Drusian Cult within the sector’s Ecclesiarchy. The world’s harsh and unforgiving landscape is walked by countless pilgrims every year, many of whom spend the remainder of their lives there, giving themselves to the devotion of the Emperor. Unlike many Shrine Worlds, Maccabeus Quintus has a significant military tradition all its own. Following after their patron, discipline and endurance are regarded as the greatest of virtues, and to defend or expand the Imperium in battle is regarded as the most pious form of worship. With the sheer number of pilgrims arriving on-world each year, a considerable population of the devout exists on Maccabeus Quintus, which in turn provides an ample and diverse supply of potential candidates to the Maccabian militias, the finest of which are chosen to join the Maccabian Janissaries. To date, none have refused this honour, for all are driven by faith and the spirit of pilgrimage, and to become a Janissary is to embark upon a pilgrimage of a different sort, carrying the Emperor’s Wrath to dark and distant places. While it is rare for an Imperial Guardsman ever to return to his home world, Janissaries never do so—they press on to ever more distant warzones and die fighting on countless distant worlds. Even those who are demobilised at campaign’s end will often find themselves on other pilgrim trails in other parts of the Imperium, guarding the faithful from the predations of the heretic and the alien. Janissary regiments are extraordinarily well-equipped, clad in finely-wrought armour adorned with silvered masks in the image of Saint Drusus, and are capable m a r ks m e n , well-trained at fighting in carefullyorchestrated formations, often literally battling shoulder-to-shoulder in serried ranks, unleashing volleys of accurate fire into enemy units. Units of Maccabian Janissaries commonly stand at the heart of a battle line, their faith and their equipment allowing them to hold out against enemy attack when others might falter. Being united by faith, rather than common heritage, the Maccabian Janissaries have few ties to the world they are named for, and tend
 
@@ -1041,8 +947,6 @@ The Maccabian 1322nd is on its last legs, having fought on the front lines now f
 
 The rules listed for the Maccabian Janissaries 1322nd have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Penitent Commanding Officer: Bilious Regiment Type: Line Infantry Doctrines: Close Order Drill, Hardened Fighters Total Cost: 11 points
 
-51
-
 <!-- page 53 -->
 
 ## Mordian Iron Guard
@@ -1052,8 +956,6 @@ The rules listed for the Maccabian Janissaries 1322nd have been created using th
 –Colonel Kostan Drescher, Mordian 18th Iron Guard, addressing the newly-raised regiment A
 
 tiny world of overcrowded hive cities and scarce resources, Mordian’s already limited surface area is reduced further by simple quirks of rotation and orbit. Mordian’s rotational speed and orbit are perfectly synchronised, resulting in a local day and a local year being of identical length, and causing one side of the world to be bathed in perpetual searing light, while the other is swathed in endless darkness. The entire population of Mordian dwells in cramped conditions upon a region barely a tenth the size of Holy Terra, forced together into multilevel tower cities. Together with the scarcity of resources, which are strictly rationed amongst the vast population, and the typically dim lighting, casting entire city-sized districts into an oppressive gloom, the crowded conditions breed discontent and thoughts of rebellion. Stood against this threat is the Iron Guard. The Iron Guard serves as both military force and enforcers of order, and they strive to swiftly crush any uprising in its infancy, while protecting the world from external threats. Queue wars and hospice riots are a common occurrence on Mordian, and the Iron Guard are thus never lacking for some threat to quell, whether from within or without. So named for their unwavering discipline and dour attitudes, the Iron Guard are a stark contrast to the unruly population around them, which outnumbers them hundreds of thousands to one, and their precise, rigorously-drilled combat doctrines have allowed them to maintain order in the name of Mordian’s rulers, the Tetrarchs. With resources so scarce, a portion of Mordian’s tithe to the Imperium is given in Imperial Guard regiments drawn from the disciplined ranks of the Iron Guard. These regiments serve in a variety of roles within the Imperial Guard, but most
-
-52
 
 commonly as line infantry. They are unusual in their disdain for traditional doctrines such as camouflage, preferring instead to take to the field in flak-reinforced dress uniforms, brightly coloured and pristine. This can lead many to underestimate the Mordians in battle, perceiving them as vainglorious, naïve, or inexperienced ceremonial troops. None who have made war against the Mordians with such a mistaken opinion have held it for long, often finding themselves blasted apart by precisely-timed volleys of fire from serried ranks of unflinching infantry.
 
@@ -1077,8 +979,6 @@ and every man in the regiment, from the keen-eyed gunner of Tanz’s own Leman R
 
 The rules listed for the Mordian 12th Armoured Regiment have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Hive World Commanding Officer: Phlegmatic Regiment Type: Armoured Regiment Doctrines: Close Order Drill, Combat Drugs Total Cost: 12 points
 
-53
-
 <!-- page 55 -->
 
 ## Tallarn Desert Raiders
@@ -1090,8 +990,6 @@ The rules listed for the Mordian 12th Armoured Regiment have been created using 
 nce a fertile, verdant agri-world, Tallarn was devastated early in the history of the Imperium. During the dark days of the Horus Heresy, warriors of the Iron Warriors Legion unleashed powerful virus bombs upon the world’s surface, scouring it of almost all life, and leaving only a few pockets of survivors in subterranean shelters. When the Iron Warriors descended from orbit to claim and fortify this poisoned world as one of their countless citadels, they faced immediate and savage resistance from those who had survived, braving the surface in armoured vehicles that would protect them from the virus-infested air. What followed, simply dubbed the Battle of Tallarn, remains to this day the single largest tank engagement in the history of the Imperium, with hundreds of millions of vehicles clashing and withdrawing in brutal exchanges over the course of months. In spite of the sheer size of the conflict, the Tallarn people could not hope to face the Traitor Astartes in open battle, and instead
 
 quickly mastered guerrilla warfare strategies that allowed them to better elude the retaliation of the Iron Warriors forces, vanishing beneath the sands after each sortie, only to engage in another elsewhere. In time, the Iron Warriors withdrew from the world that had been so costly to them, and the people of Tallarn were given the opportunity to rebuild. To this day, the Tallarn have a particularly fearsome reputation for armoured warfare, and their tank crews are rightly feared. In the centuries following the Horus Heresy, the poisons in the atmosphere diminished entirely, but the world was forever changed. In place of rolling hills, bountiful fields, and broad seas, were dunes of sulphurous sand, sun-scorched plains, and mesas of wind-scoured rock, with what little water remained lingering as vapour in the skies above. Constructing tall vapour traps that could gather this vital moisture, and
-
-54
 
 expanding their subterranean homes with tunnels, caverns, and surface domes, the population was protected from the deadly sandstorms and extreme conditions. Tallarn has remained this way for millennia. With so little to offer to the Imperium’s tithe collectors, the Tallarn can reasonably give only soldiers, and they do this with pride. Owing to the subterranean tunnels they grow up in, and the barren deserts of their home world’s surface, the Tallarn people are skilled in fighting across open ground and in narrow tunnels alike, and Tallarn regiments still favour the hit-and-run tactics mastered by their ancestors during the Horus Heresy, moving swiftly and striking with surprise and precision before retreating to regroup and stage the next attack. For this reason, the most common Tallarn regiments are infantry, Rough Rider cavalry mounted on horses or the reptilian Mukaali, or armoured regiments, all of which focus on some particular element of the favoured strategies of the Tallarn—stealth, swiftness, and the killing blow. Many Tallarn forces have also come to appreciate the utility of the Sentinel walker, in its effectiveness as a means of crossing even rough terrain swiftly, without sacrificing firepower. Tallarn forces are often somewhat wilful and independent, their traditional skills ill-suited to standing in static battle lines or holding fortifications, when they could be creeping up upon an enemy and executing them with the edge of a knife or a carefully-placed shot. As a result, they are often employed as vanguard and reconnaissance forces, or as the spearhead of a concerted attack, where their speed and stealth are of the greatest use.
 
@@ -1115,8 +1013,6 @@ to the Warp, when the three Tallarn regiments emerged at the edge of the Kalf sy
 
 The rules listed for the Tallarn 11th Desert Raiders have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Death World, but with the Hardened Trait replaced with the unique Guerrilla Warfare Trait described in the Regiment Rules. Commanding Officer: Circumspect Regiment Type: Light Infantry Doctrines: Sharpshooters Total Cost: 11 points
 
-55
-
 <!-- page 57 -->
 
 ## Vostroyan Firstborn
@@ -1126,8 +1022,6 @@ The rules listed for the Tallarn 11th Desert Raiders have been created using the
 –Sergeant Teodor Arinkev, berating new recruits recently arrived from Vostroya D
 
 uring the dark days of the Horus Heresy, Vostroya failed in its duty to the Emperor. When all across the galaxy was war and anarchy, the Emperor commanded that worlds still loyal to the Imperium send forth fighting men to help defend it. Vostroya refused, arguing that it could better serve the Imperium by continuing to devote all its efforts to the manufacture of weapons for the Emperor’s armies, and that to give up so much of its populace to become warriors for the Imperial Army would render it incapable of producing those weapons in sufficient quantities. The Vostroyans’ refusal to provide soldiers was met with uncommon mercy once the Heresy had ended, and they sought to atone for their mistake, promising to provide the first-born of every family to the service of the Imperial Guard. An industrialised world which has maintained ties with the Adeptus Mechanicus since the Age of Strife, Vostroya is covered in manufactories and cityscapes, and while not a hive world, it is nonetheless heavily populated. Its rulers are known collectively as the Techtriarchs, a council of native nobility and Adeptus Mechanicus Archmagi. Most of the population work in the manufactories, subjected to poor conditions and long hours to ensure that weaponry and other goods are produced in the vast quantities demanded by the Imperium. For the poorest families, their first-borns are provided with an opportunity to achieve something beyond the toil and frozen squalor of their homes, and for all on Vostroya, the offering of the firstborn is regarded as both a duty and an honour—their culture places enormous importance on the repayment of their ancestral debt to the Imperium. Firstborn regiments are trained in the frozen, snow and ash covered ruins of its ancient cityscapes, on portions of their home world no longer habitable or functional, before being shipped out, once each generation, to serve the Imperium, never to return. Unusually, the Firstborn reinforce their regiments, sending new soldiers out to each one, no matter how far away it is. This ensures that the youngest Firstborn have the experience of hardened veterans to draw upon, and means that every Vostroyan Firstborn regiment can trace its existence back to their original mustering, ten thousand years before. With every family—from the highest Techtriarchs to
-
-56
 
 the lowliest menials—required to send their first-born sons to serve, familial ties within regiments are not uncommon, and many young Vostroyans have found themselves under the guardianship of distant uncles and older cousins, something that encourages a strong bond of brotherhood. Within each regiment, the officer corps is composed of those of noble birth, while the common soldiery are drawn from the worker families that make up the bulk of Vostroya’s population. With both the industrial capacity of Vostroya and its unusual tradition of reinforcement, the Vostroyans are particularly wellequipped, clad in durable, plasteel-alloy carapace armour and armed with finely-wrought rifles. These are both often passed down through the generations, giving the Firstborn a baroque look, further embellished by their traditional use of red dyes and brass metalwork in their uniforms and wargear. Vostroyan regiments are most commonly line infantry, and are particularly at home in cold environments and urban areas, as these conditions best match those of their training back on Vostroya. However, Firstborn armoured regiments are not uncommon, turning the Vostroyans’ traditional ties with the Adeptus Mechanicus to the operation of powerful battle tanks.
 
@@ -1151,8 +1045,6 @@ Like all Vostroyan Firstborn regiments, the 55th can trace its history back to t
 
 The rules listed for the Vostroyan Firstborn 55th have been created using the Regiment Creation Rules later in this chapter. The following doctrines have been used: Home World: Imperial World Commanding Officer: Choleric Regiment Type: Line Infantry Doctrines: Hardened Fighters, Sharpshooters Total Cost: 11 points
 
-57
-
 <!-- page 59 -->
 
 ## Regiment Creation Rules
@@ -1166,8 +1058,6 @@ hile many regiments have long-standing reputations, forged by generations of pre
 #### A MILLION WORLDS, UNTOLD REGIMENTS
 
 These rules allow a considerable range of regiments to be created, but the sheer variety of Imperial Guard regiments in the galaxy defies even the most comprehensive and versatile system. GMs should feel free to make changes to the regiments this system generates to better suit the needs of their campaigns. The easiest changes to make are to increase or reduce the number of points provided to purchase options, to increase or decrease the number of Doctrines a regiment is allowed, or both. A regiment with a greater number of, or more powerful, Doctrines can easily represent an elite or veteran regiment, while a regiment with fewer or cheaper Doctrines is more likely to represent conscripts, a mustering from a world inexplicably untouched by war, or other less capable units. An alternative is altering Home Worlds—replacing individual Starting Skills and Talents, or even changing Characteristic modifiers or a Home World’s traits to create a unique Home World for your group’s regiment (some minor examples of this can be seen with the pregenerated regiments earlier in this chapter). Equally, new Doctrines could be created—individual Doctrines are composed of relatively few elements, normally four Skills and Talents in some combination. All in all, the rules presented here should be regarded as a starting point for individual groups and GMs to create their own unique regiments.
-
-58
 
 long and bloody, but also for those who are newly mustered, and have yet to either gain glory in the Emperor’s name or vanish in ignominious defeat. This section allows a group of players to define their own regiment during character creation, shaping the nature of their unit before creating the individual soldiers who will make up the group. The regiments already described in this chapter have all been built using the rules described in this section, and should serve both as pre-made regiments to begin play quickly or as archetypal Imperial Guard forces, and as examples of what can be done with these rules.
 
@@ -1215,8 +1105,6 @@ death worlders are slow to trust off-worlders, who cannot understand the hardshi
 
 Characters from fortress worlds have been raised to serve in war, and by the time they reach maturity, they are wellversed in the arts of war and the doctrines of the Tactica Imperialis. Each has been long trained to destroy the enemies of the Imperium, particularly those whose threat forced their world to be fortified in the first place. Fortress worlders are disciplined, honourable, loyal, and with the highest regard for integrity, and each is already a proficient combatant long before they are taken to serve in the Imperial Guard. Cost: 3 points. Characteristic Modifiers: +3 to any two of the following Characteristics—Ballistic Skill, Willpower, Toughness.
 
-59
-
 <!-- page 61 -->
 
 Skills: All fortress world characters start with Common Lore (War), Common Lore (Imperium), Common Lore (Imperial Guard), and Linguistics (Low Gothic). Hated Enemy: A fortress world often stands opposed to a single threat, and they are taught to hate that particular foe and eliminate it on sight. All fortress world characters gain a single Hatred Talent, where the group chosen is the enemy the fortress world has been established to defend against. However, this hatred is often so strong as to overwhelm reason and sound judgement, and all fortress world characters may be required, at the GM’s discretion, to attempt an Ordinary (+10) Willpower Test in order to restrain themselves from attacking without mercy when that enemy is sighted. Combat Doctrine: Because of the intensive training that each fortress worlder goes through from childhood, including extensive live-fire drills and gruelling mock battles, all fortress worlders start with one of the following Talents: Nerves of Steel or Sprint. Bred for War: Fortress worlders possess an entirely justified siege mentality, a natural result of daily lives shaped by the need for perpetual vigilance against an enemy that could strike at any time, and the discipline required to respond to that threat swiftly and effectively. Fortress worlders are loyal almost to a fault, and reluctant to disobey orders even with good reason, lacking personal initiative, and becoming inflexible as a result. A fortress worlder must attempt a Challenging (+0) Willpower Test in order to go against the rules and regulations of the Imperial Guard. Starting Wounds: Fortress world characters generate starting Wounds normally.
@@ -1228,8 +1116,6 @@ Skills: All fortress world characters start with Common Lore (War), Common Lore 
 –Extract from the Tactica Imperialis
 
 Highborn characters were born into wealth and privilege, shaped by tutors and the heavy burdens of dutiful tradition and dynastic obligation. Many highborn bloodlines have long and proud traditions of military service, viewing the arts of warfare as the obligation and honour of the wealthy, the powerful, and the influential. They are born to rule, and most highborn who serve in the Imperial Guard aspire to command and high office, seeing such authority as their right. Cost: 3 points. Characteristic Modifiers: +3 to any two of the following Characteristics—Fellowship, Intelligence, Weapon Skill. Skills: All highborn start with Common Lore (Administratum), Inquiry, and Linguistics (High Gothic). Fluency: While Highborn characters have learned to speak Low Gothic, they have no reason to learn to read and write the language of the lowly masses. Because of this, Highborn characters do not start with the Linguistics (Low Gothic) Skill at creation, although they are still capable of engaging in any verbal communication in Low Gothic that does not require a Skill Test.
-
-60
 
 Duty and Honour: The highborn hold themselves to standards of behaviour and etiquette, their upbringing distinguishing them from the low-born troopers that make up the common bulk of the Imperial Guard. Highborn characters suffer a –10 penalty on all Charm, Inquiry, and Deceive Tests made to interact with characters who are not highborn. However, they gain a +10 bonus on all those same Skill Tests when dealing with the nobility and other high authority in formal situations. Abundant Resources: Highborn are almost universally wealthy and well-connected, able to draw upon considerable resources when seeking new equipment. A squad from a highborn regiment starts with 10 extra Logistics Rating. The Finest Tutors: Years of study under a wide range of military instructors, and traditional connections to other military dynasties, have prepared each and every highborn for a life in the Imperial Guard. Highborn characters start with one of the following Talents: Air of Authority or Peer (Nobility). Starting Wounds: Highborn characters begin play with –1 starting Wound.
 
@@ -1263,8 +1149,6 @@ penitent, Imperial worlders are faithful, loyal, and adaptable, unconstrained by
 
 Characters from penal colonies tend to be ruthless, opportunistic individuals, the desperate conditions of their origin making them eager for any opportunity to survive for just a little longer, or profit just a little more from a situation. While ill-disciplined and commonly impious, the expendable, vicious nature of convicts makes them quite useful in the Emperor’s wars. The resultant Penal Legions can be found in the harshest warzones, undertaking the most dangerous missions, with the promise of salvation in death, after which the survivors are imprisoned once more until the next battle. In time, the few hardened veterans, survivors of a dozen or more would-be suicide missions, become amongst the most dangerous and unorthodox units in the Imperial Guard, deployed to achieve the impossible or die trying. Cost: 2 points. Characteristic Modifiers: +3 to any two of the following Characteristics—Agility, Strength, Toughness. Skills: All penal colony characters start with Intimidate and Linguistics (Low Gothic). Honour Amongst Thieves: Penal colonists, whether criminals themselves, or the descendants of the previous generation’s scum, know well the way criminal societies operate, understanding the nuances of deception, loyalty, intimidation, and violence that characterise
 
-61
-
 <!-- page 63 -->
 
 the criminal classes. Penal colonist characters start with one of the following Talents: Peer (Underworld) or Street Fighting. Larcenous: Hailing from worlds where the black market is the only market, penal colonists are skilled at obtaining illicit items, whether to sell, on or for their own purposes. Penal colony characters add a +10 to all Logistics Tests made to acquire illegal or contraband items. Scum and Villainy: Penal colonists are ill-regarded by just about everyone else in the Imperial Guard, and tend to be viewed more as expendable fodder than as worthwhile soldiers. As a result, they are seldom afforded more than the most basic of equipment. Penal colony regiments have only 15 points when determining Standard Regimental Kit. Starting Wounds: Penal colony characters begin play with +1 starting Wound.
@@ -1276,8 +1160,6 @@ the criminal classes. Penal colonist characters start with one of the following 
 –Extract from the Tactica Imperialis
 
 The penitent are not those born of a single type of world, but rather those of a particular mind-set. While all the Imperium lives in the Emperor’s service, the penitent are those who eagerly give their deaths as well. Willing martyrs all, the penitent fight to demonstrate their zeal or to show their contrition for the sins of the past. The penitent may be from Shrine Worlds, or the masses of pilgrims who cross the Imperium, while others hail from worlds where some ancient crime demands countless generations of absolution. In all cases, the penitent are savagely pious, seeking to bring death in the Emperor’s name, or die trying. Cost: 3 points. Characteristic Modifiers: +3 to any two of the following Characteristics—Fellowship, Toughness, Willpower. Skills: All penitent characters start with Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Intimidate, and Linguistics (Low Gothic). The Blood of Martyrs: The penitent do not regard death in the Emperor’s service as anything to fear, and face the prospect of righteous sacrifice gladly. Penitent characters start with one of the following Talents: Nerves of Steel, Orthoproxy, or Unshakeable Faith. Only One Life to Give: So driven to martyrdom are the penitent, that it can drive them to take unnecessary risks, lamenting that they can only sacrifice themselves once. Penitent characters must pass an Ordinary (+10) Willpower Test in order to retreat from combat or otherwise act in the interests of self-preservation. Untempered Zeal: The pious spirit of the penitent is almost unmatched in its ferocity, and while their faith is closer to the violent ardour of the fanatic
-
-62
 
 than the divine clarity of the Adepta Sororitas, it is nonetheless inspiring to behold. Penitent characters may re-roll any failed Charm Test to inspire religious fervour or righteous hatred in others. Starting Wounds: Penitent characters increase their starting Wounds by +2.
 
@@ -1339,15 +1221,11 @@ The regiment’s commander is confident and optimistic, though sometimes too cau
 
 The regiment’s commander is a devout man, absolutely loyal to the Imperium, but lacking in his own initiative. Incapable of the imagination and daring that gets an officer noticed by his superiors, he serves as little more than their mouthpiece, accepting their commands and passing them on flawlessly to his own men. Bereft of any true command, the men must have faith if they are to survive in the fury of war. Cost: 1 points Starting Skills: Common Lore (Ecclesiarchy), Common Lore (Imperial Creed)
 
-63
-
 <!-- page 65 -->
 
 ## TRAINING AND DOCTRINES
 
 A home world and commander provide the heart of a regiment, but it is the training they are provided and the armaments they receive which hone that regiment into a weapon against the enemies of the Imperium. After selecting a home world and commander from the previous sections, the players may select a number of doctrines from the following three lists (Regiment Type, Training Doctrines, and Special Equipment Doctrines). One of those doctrines selected, and only one, must be selected from the Regiment Type section, and the regiment may have no more than three doctrines in total. In addition, each of the doctrines listed has a cost in points, which is deducted from the budget set at the start of regiment creation. Each doctrine provides some or all of the following benefits: modifiers applied to the Characteristics of characters from the regiment, a number of additional Starting Skills, a number of additional Starting Talents, an additional special rule or advantage, and/or a few extra items for the Standard Regimental Kit.
-
-64
 
 #### REGIMENT TYPE
 
@@ -1393,8 +1271,6 @@ Less common than line infantry, mechanised infantry serve as a fast-moving, hard
 
 Similar to line infantry, siege infantry form a solid mass of troops, specifically trained to serve in protracted sieges. A siege regiment may be deployed in a single location for years at a time, moving only infrequently to a new front line, often only a few hundred metres from the last one. Each line usually consists of newlydug trenches and earthworks, swiftly and precisely excavated by thousands of troopers. It is said that the finest siege regiments can establish a solid defence line with nothing but shovels, flakboard, and sandbags, within half an hour of deployment. Cost: 2 points Characteristics: +3 Toughness, –3 Intelligence Starting Skills: Tech-Use Starting Talents: Nerves of Steel Standard Kit: One M36 lasgun and six charge packs per Player Character (Main Weapon), one suit of Imperial Guard flak armour per Player Character, one respirator per Player Character, four empty sandbags and one entrenching tool per Player Character, two frag grenades and two photon flash grenades per Player Character.
 
-65
-
 <!-- page 67 -->
 
 #### TRAINING DOCTRINES
@@ -1420,8 +1296,6 @@ The regiment is unyielding in the face of adversity, and will not falter amidst 
 The regiment’s home world has long been assailed by one of the myriad enemies of Mankind, and its troops have learned the hard way the most effective ways to slay that enemy. Without mercy and without fear, they relish opportunities to bring death to their traditional foe. Cost: 3 points † Starting Skills: Forbidden Lore (choose one) † Starting Talents: Hatred (choose one)
 
 †When selecting this doctrine, a single enemy of the Imperium must be selected. The choice of Forbidden Lore speciality and Hatred must both reflect this choice of enemy.
-
-66
 
 #### Hardened Fighters
 
@@ -1479,8 +1353,6 @@ Warriors from primitive worlds are often ill-suited to serve on firing lines, th
 
 The regiment has been marked as a supply priority by the Munitorum, keeping them well-supplied with ammunition, food, medical equipment, and other consumables. Wellprovisioned regiments tend to be those expected to face the worst of the fighting, with regular resupply to allow them to remain at fighting strength for far longer. Cost: 3 points Standard Regimental Kit: The regiment increases the number of clips for their main ranged weapon and the number of weeks’ rations they carry as standard by +2, and gain an additional grenade of each type in their standard kit (if applicable). If the regiment contains vehicles, this also grants a +10 bonus on all Logistics tests to obtain fuel and parts for repairing and maintaining those vehicles.
 
-67
-
 <!-- page 69 -->
 
 ## STANDARD REGIMENTAL GUARDSMAN KIT
@@ -1494,8 +1366,6 @@ The last major part of creating a regiment is determining its equipment. An Impe
 #### Universal Standard Kit
 
 There is a selection of common pieces of equipment that all characters are equipped with in some form or another. While the specific details of such items may vary from world to world, and sometimes even character to character (the rations of an Ogryn are far different in mass to those issued to a normal, human Guardsman, and officers of noble birth may expect fare different from the artificial nutrition blocks fed to the underhive scum they command), their existence is seldom, if ever, in doubt. These items form the core of a character’s initial equipment list, are easy to replace, repair, or otherwise replenish, and are universally essential to possess. The universal standard kit items are as follows: • One uniform • One set of poor weather gear • One laspistol (Main Weapon), and two charge packs • One knife • One flak vest • One rucksack or sling bag • One set of basic tools • One mess kit and one water canteen • One blanket and one sleep bag • One rechargeable lamp pack • One grooming kit • One set of cognomen tags or equivalent identification • One primer or instructional handbook • Combat sustenance rations, two weeks’ supply
-
-68
 
 #### Equipment from Doctrines
 
@@ -1519,8 +1389,6 @@ Improve a single item of standard kit wargear from Common Craftsmanship to Best 
 
 Replace laspistol (Main Weapon) with lascarbine (Main Weapon) 5 Replace lascarbine (Main Weapon) with M36 lasgun (Main Weapon) 5 Add an additional knife 2 Add a laspistol and 2 charge packs as a sidearm 5 May only be taken once Add an autopistol and 2 clips as a sidearm 8 May only be taken once Add a stub automatic and 2 clips as a sidearm 8 May only be taken once Add a stub revolver and 12 bullets as a sidearm 3 May only be taken once Add an additional frag grenade to standard kit 5 May only be taken twice Add an additional smoke grenade to standard kit 5 May only be taken twice Add an additional krak grenade to standard kit 15 May only be taken twice Replace a M36 lasgun (Main Weapon) or lascarbine (Main Weapon) with a combat Line Infantry, Light Infantry, 10 shotgun (Main Weapon) and 4 clips Siege Infantry or Drop Infantry Add a chrono to standard kit 2 Add a clip/drop harness to standard kit 5 Add an additional uniform for field use to standard kit 2 Add an additional uniform for dress or parade use to standard kit 5 Add filtration plugs to standard kit 5 Add the Munitorum Manual to standard kit 3 Add a photo-visor or set of photo-contacts to standard kit 8 Add preysense goggles to standard kit 15 Add purity seals to standard kit 8 Penitent regiments Add respirator or gas mask to standard kit 8 Add survival suit to standard kit 8 Add 1 dose of de-tox and an injector to standard kit 15 Add a single advanced medikit to the squad as standard kit 15 May only be taken once Add 2 weeks’ worth of additional ration packs to standard kit 3 Add 1 dose of slaught to standard kit 10 Combat Drugs doctrine Add 1 dose of frenzon to standard kit 20 Combat Drugs doctrine Add 1 dose of stimm and an injector to standard kit 8 Add a single auspex or scanner to the squad as standard kit 10 May only be taken once Add a grapnel to standard kit 5 Add magnoculars to standard kit 8 Add a micro-bead to standard kit 8 Add a pict recorder to standard kit 8 Add screamers (one box of 6) to the squad as standard kit 10 Add a single stummer to standard kit 8 Add a targeter to standard kit 10 Sharpshooters doctrine Add an additional item of Ubiquitous availability to standard kit 1 GM’s Discretion Add an additional item of Abundant availability to standard kit 2 GM’s Discretion Add an additional item of Plentiful availability to standard kit 3 GM’s Discretion Add an additional item of Common availability to standard kit 5 GM’s Discretion Add an additional item of Average availability to standard kit 8 GM’s Discretion Add an additional item of Scarce availability to standard kit 10 GM’s Discretion Add an additional item of Rare availability to standard kit 15 GM’s Discretion Add an additional item of Very Rare availability to standard kit 20 GM’s Discretion Add one Favoured Basic Weapon 10 May only be taken once. Add one Favoured Heavy Weapon 15 May only be taken once.
 
-69
-
 <!-- page 71 -->
 
 ## FINISHING TOUCHES
@@ -1542,8 +1410,6 @@ Particularly when dealing with regiments that have come from far distant sectors
 #### WHAT DOES THE REGIMENT BELIEVE?
 
 Every world in the Imperium worships the Emperor—this much is both inescapable truth and inviolable law. However, the differences between the belief systems of individual worlds can be considerable. Each sector and each world within will have different ways to practise those beliefs, different local festivals and patron saints. Within the Calixis Sector, Saint Drusus is the most revered of saints, having been one of the generals who founded the sector, and its first ruler in the aftermath of the Angevin Crusade. Few are the Calixian regiments who do not pay at least the slightest
-
-70
 
 respect to Drusus, but every world will have its own ancient heroes and figures of veneration, whose examples and legends inspire the faithful.
 
@@ -1572,8 +1438,6 @@ Having already defined the personality of the commanding officer, it is worth co
 –Commissar Ibram Gaunt I
 
 n ONLY WAR, each player plays a member of the Imperial Guard, one of the countless billions of hardened, faceless conscripts constantly fighting on myriad fronts at the whim of the Adeptus Terra. Using this martial alter ego, the players go forth at the behest of their officers to fight the eternal and implacable foes of the Imperium—the foul xenos, the mutant, the heretic, and the dark forces of the Ruinous Powers. Throughout the course of their service, these characters may fight on a hundred nameless worlds, often outnumbered and outgunned by their enemies, and fighting in some of the worst conditions that history has ever known. Driven by their officers, the dreaded Commissars, and their own sense of duty and loyalty to the God–Emperor, each Guardsman is expected to persevere and execute his duty, even unto death.
-
-72
 
 The life of an Imperial Guardsman is often a brutally short one, though many joke that time effectively stops once one is conscripted, the passage of months and years twisted by their constant movement through the Warp aboard Imperial Navy troopships, and interrupted only by the flashes of unbridled terror that punctuate the otherwise excruciating boredom of a Guardsman’s existence. Most Guardsmen aspire to little more than daily survival, wishing only to make it through the day and, perhaps at some point in the distant future, to return to a halfforgotten home world. Others seek glory, honour, or adventure, or even aspire to high military or political office, hoping to leverage military honours and success into a sector lordship, appointment to some powerful branch of the Adeptus Terra, or even a Rogue Trader’s Warrant. Whatever their ultimate desires, the fact of the matter is that the Guardsman’s path is a gruelling one. It is a path of hardship and fire, and blood and death, and those who tread it are fully aware of the cost of failure. Throughout a Guardsman’s career, honour, faith, a lust for glory or adventure, and grander aspirations all war within him as he undertakes to protect his homes and his fellow humans from the ever-present threat of xenos, heretics, and Chaos. As Guardsmen, each character is expected to embody the best ideals of the Imperial Guard—obedience to their officers, undying faith in the God-Emperor, and unquenchable and unquestioning hatred of His enemies. They are to take the glorious fight to the foe, and spread the light of His Word to the darkest corners of the galaxy. In the course of their duty they will encounter known enemies of the Imperium, such as savage Orks and decadent Eldar, as well as countless, faceless horrors, both of this world and of the Empyrean beyond.
 
@@ -1617,8 +1481,6 @@ With their Regiment, Squad, and Player Characters complete, the players are now 
 
 The players’ own characters, their alter egos within the game, are simply called Player Characters (or PCs for short). Player Characters can be either Guardsmen, soldiers recruited as part of the regiment, or Support Specialists, who are outside auxiliaries who have been attached to the regiment, such as Commissars and Tech- Priests. Players also create allied characters, the soldiers and compatriots with whom they march to war, who are known as Comrades. The Player Characters, together with their Comrades, form the Squad, and naturally, all members of the Squad are termed squad-mates.
 
-73
-
 <!-- page 75 -->
 
 ## Stage 1: Generate Characteristics
@@ -1654,8 +1516,6 @@ Intelligence is a measure of a character’s intellect, as well as his acumen, a
 #### PERCEPTION (PER)
 
 Perception describes how sharp a character is. It reflects how he perceives his surroundings, and how acute his physical senses are.
-
-74
 
 #### WILLPOWER (WP)
 
@@ -1703,8 +1563,6 @@ Despite the lack of hard and fast Departmento Munitorum definitions of the diffe
 
 Support Specialists are elite members of the Imperial Guard who possess advanced training or unique natural talents. Some, like the Commissar, hold positions of great respect among the Guard, while others, such as the Sanctioned Psyker, are feared or reviled. No matter their rank or position within the Imperial Guard, these Specialists’ first priority is the same as the rankand-file Guardsmen with whom they serve: to serve the God- Emperor, to bring his light to the dark corners of the galaxy, and to punish his foes without mercy. In ONLY WAR, there are seven different types of Support Specialists that can be part of an Imperial Guard Squad. • Commissar: Great leaders raised in the legendary Schola Progenium, these men and women enforce morale over the rank-and-file troops with an iron fist. • Ministorum Priest: Bringing the light of the God-Emperor to the battlefield, Ministorum Priests inspire the troops around them, not just with their preaching, but by fighting their foes with their massive Eviscerator chainswords. • Ogryn: These immense abhumans tend to be a bit dimwitted, but act as some of the Imperial Guard’s most effective shock troops. • Ratling: Short and rotund, these small abhumans are used as infiltrators and snipers. They also can cook an excellent meal! • Sanctioned Psyker: Feared by their enemies and allies alike, the Psykers of the Imperium are capable of bending the roiling power of the Warp to their will. • Storm Trooper: These elite soldiers are trained alongside the Commissars in the Schola Progenium. Equipped with some of the best armour and weapons in the Imperium, they are deadly soldiers. • Tech-Priest Enginseer: Emissaries of the Adeptus Mechanicus, Enginseers wade into battle clad in thick armour, tending to the machine spirits of the Imperial Guard’s many war machines.
 
-75
-
 <!-- page 77 -->
 
 ## Heavy Gunner
@@ -1714,8 +1572,6 @@ Support Specialists are elite members of the Imperial Guard who possess advanced
 –Trooper Blaise, Kasar 18th Heavy Infantry Anti–Armour squad. H
 
 eavy Gunners are those Guardsmen who, during their basic training, show a great amount of affinity for and competence with the various heavy support weapons fielded by the Imperial Guard. Adapted for a number of special roles such as fire support and anti-armour, heavy weapons tend to be highly advanced and require not only a strong arm and a stout heart to operate, but a cool head and a better than average amount of technical acumen to keep them running. Heavy Gunners themselves tend to be bold and courageous, very reliable, and not easily rattled under fire, fine qualities for men and women who so often find themselves the targets of enemy heavy weapons and marksmen. They are typically deployed in fire teams of two to six depending on the crew requirements of the weapon in their care, and are, necessarily, slower than average infantrymen, due to their heavy loads. Roughly speaking, there are three general types of Heavy Gunner fire teams: Direct Fire Support Squads, Anti-Armour Squads, and Indirect Fire Support Squads. Direct Fire Support Squads are typically armed with heavy bolters, autocannons, and heavy flamers, and are tasked with denying areas, laying down suppressive fire, guarding strategic points, and even identifying and neutralizing light enemy reconnaissance vehicles. Carrying lascannons, missile launchers, and multimeltas, Anti-Armour squads make tank-busting into a fine art. Light and relatively mobile, these squads are trained to set up and break down their weapons quickly and silently to keep pace with enemy armour and mechanised infantry. Finally, Indirect Fire Support Squads operate the various indirect fire weapons in the Imperial Guard arsenal, such as mortars and grenade launchers. Operating as light artillery, especially when armed with highly portable mortars, these teams are typically stationed well behind the front lines where, using targeting information supplied by their squad-mates, they can suppress enemy troops and vehicles, pinning them in place and allowing friendly forces to advance and neutralize them. Thanks to their specialized training and ability to bring the heaviest man portable guns to bear on a problem, Heavy Gunners are valuable in nearly every squad in the Imperial Guard. They grant an incredible amount of tactical flexibility to an advancing squad, and depending on their loadout, can tackle nearly any situation on the battlefield. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–1: Heavy Gunner Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-76
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1737,8 +1593,6 @@ Table 3-1: Heavy Gunner Recommended Advances
 
 Advance Type Page Prerequisites Ballistic Skill – Simple Characteristic 102 Ballistic Skill – Intermediate Characteristic 102 Ballistic Skill – Simple Perception – Simple Characteristic 102 Perception – Intermediate Characteristic 102 Perception – Simple Toughness – Simple Characteristic 102 Toughness – Intermediate Characteristic 102 Toughness – Simple † Athletics Skill 117 Athletics +10 Skill 117 Athletics Awareness Skill 118 Awareness +10 Skill 118 Awareness Dodge Skill 121 Dodge +10 Skill 121 Dodge Intimidate +10 Skill 123 Intimidate † Survival Skill 132 Survival +10 Skill 132 Survival Bulging Biceps Talent 141 S 45 Combat Sense Talent 142 Per 30 Crack Shot Talent 142 BS 50 Eye of Vengeance Talent 144 BS 50 Hardy Talent 145 T 40 Mighty Shot Talent 148 BS 40 Sound Constitution Talent 151 Storm of Iron Talent 151 BS 45, Weapon Training (any one ranged) Target Selection Talent 152 BS 50 True Grit Talent 152 T 40 †These Advances may have already been granted by this Speciality during character creation.
 
-77
-
 <!-- page 79 -->
 
 ## Medic
@@ -1748,8 +1602,6 @@ Advance Type Page Prerequisites Ballistic Skill – Simple Characteristic 102 Ba
 –Part of the Imperial Catechism of Healing. W
 
 hen a regiment of Guardsmen is first tithed from a world, they have no idea of what to expect. They could travel to any of millions of planets, or face any of millions of enemies, but the one thing that they can all be sure of is that they will see combat, and that many, if not all, of them will die to ensure that the Imperium endures. It is for that reason that many Guardsmen are trained in field medicine, not simply just to treat injuries and save wounded members of the Squad, but to help alleviate the worries of many new recruits; with a Guardsman trained in medicine at their back, they feel safer from the inevitable death that awaits them on the battlefield. Going by many different names across the varying regiments, Medics are put in charge of all medical gear and supplies sent to the Squad by the Departmento Munitorum. Whether they receive simple bandages to wrap around las-wounds, or sophisticated combatdrugs and surgery kits, Medics are the ones who are entrusted with using this equipment to keep their Squad healthy and prepared for combat. Many combat patrols, operating behind enemy lines for months, have stayed alive only due to the medical expertise of one of their squad-mates. Medics are specially trained Guardsmen, responsible for providing first response and front line medical care to fellow Guardsmen on the battlefield. They are trained as combat medics, fighting chirugeons equally at home with a medi-kit as they are with a lasgun. In battle, they stand shoulder to shoulder with their squad-mates, fighting with equal skill and fervour, and all the while patching, dosing, or administering the God-Emperor’s Mercy to their brothers in arms. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–2: Medic Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-78
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1771,8 +1623,6 @@ Table 3-2: Medic Recommended Advances
 
 Advance Type Page Prerequisites Intelligence – Simple Characteristic 102 Intelligence – Intermediate Characteristic 102 Intelligence – Simple Perception – Simple Characteristic 102 Perception – Intermediate Characteristic 102 Perception – Simple Willpower – Simple Characteristic 102 Willpower – Intermediate Characteristic 102 Willpower – Simple Awareness Skill 118 Awareness +10 Skill 118 Awareness Dodge Skill 121 Dodge +10 Skill 121 Dodge Medicae +10 Skill 125 Medicae Scholastic Lore (Chymistry) +10 Skill 130 Scholastic Lore (Chymistry) † Scrutiny Skill 131 Scrutiny +10 Skill 131 Scrutiny † Trade (Chymist) Skill 134 Trade (Chymist) +10 Skill 134 Trade (Chymist) † Cold Hearted Talent 141 Combat Sense Talent 142 Per 30 Die Hard Talent 142 WP 40 Foresight Talent 144 Int 30 † Jaded Talent 146 WP 40 Light Sleeper Talent 147 Per 30 Master Chirurgeon Talent 148 Medicae +10 Meditation Talent 148 Paranoia Talent 149 Total Recall Talent 152 Int 30 Unshakable Faith Talent 153 WP 35 †These Advances may have already been granted by this Speciality during character creation.
 
-79
-
 <!-- page 81 -->
 
 ## Operator
@@ -1789,8 +1639,6 @@ Characteristic Bonus: +5 Agility. Starting Aptitudes: Agility, Ballistic Skill, 
 
 echnology in the 41st Millennia is an arcane science, dabbled in by a rare few, and truly understood by none. However, these great works of ancient science are what keep the Hammer of the Emperor rolling forward, crushing the foes of the Imperium. Those rare Guardsmen who feel comfortable around the machine spirits of these ancient devices are highly valued by their commanders. Although they do not possess the knowledge of the Enginseer and other members of the Adeptus Mechanicus, they are competent enough to rouse the machine spirits into action, and use them to great effect in battle. Whether these men are piloting a mighty Leman Russ into the heat of battle, operating a Vox to relay a commander’s orders, or performing litanies on jammed lasguns in the trenches, these men are indispensable to the Imperial war machine. In ONLY WAR, those Player Characters who work with the war machines of the Imperial Guard fall under the Operator Speciality. As with the other Guardsmen Specialities, Operator is not an official title, and these men are called by many different names across the Imperium—for example, the Lacustan 103rd affectionately refer to men in their armoured Squads as “tread-jocks.” Operators are an invaluable asset, and can quickly rise in the ranks if they survive the brutality of combat. Some eventually become Masters of Ordnance, calling in titanic orbital bombardments upon their enemy. Others are given charge of the various war-machines fielded, commanding Chimera transports, Leman Russ battle tanks, and sometimes even the mighty Baneblades. Whatever their function, it is sure that the Operator will bring the Emperor’s wrath down upon his foes. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–3: Operator Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
 
-80
-
 <!-- page 82 -->
 
 #### COMRADE ADVANCES
@@ -1805,8 +1653,6 @@ Table 3-3: Operator Recommended Advances
 
 Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility – Intermediate Characteristic 102 Agility – Simple Ballistic Skill – Simple Characteristic 102 Ballistic Skill – Intermediate Characteristic 102 Ballistic Skill – Simple Intelligence – Simple Characteristic 102 Intelligence – Intermediate Characteristic 102 Intelligence – Simple † Common Lore (Tech) Skill 120 Common Lore (Tech) +10 Skill 120 Common Lore (Tech) Dodge Skill 121 Dodge +10 Skill 121 Dodge † Navigate (Surface) Skill 127 Navigate (Surface) +10 Skill 127 Navigate (Surface) Operate (Surface) +10 Skill 128 Operate (Surface) Security Skill 131 Security +10 Skill 131 Security Tech-Use +10 Skill 133 Tech-Use Armour-Monger Talent 140 Int 35, Tech-Use, Trade (Armourer) Hard Target Talent 145 Ag 50 Hotshot Pilot Talent 146 Ag 40, Operate (any) Lightning Reflexes Talent 147 Rapid Reaction Talent 150 Ag 40 Rapid Reload Talent 150 Sprint Talent 151 Target Selection Talent 152 BS 50 Weapon-Tech Talent 153 Tech Use +10, Int 40 †These Advances may have already been granted by this Speciality during character creation.
 
-81
-
 <!-- page 83 -->
 
 ## Sergeant
@@ -1816,8 +1662,6 @@ Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility �
 –Tactica Imperialis S
 
 ergeants are typically well-respected, non-commissioned officers, who fill a number of leadership roles within the Imperial Guard. The strong backbone of the Imperial Guard, Sergeants are in charge of the individual squads, and much of the day-to-day operation of units falls on their capable shoulders. Along with their leadership roles, Sergeants are tasked with the training and general education of their subordinates. They are expected to take new conscripts and turn them from inexperienced civilians into battle-ready and professional Guardsmen, typically in a stunningly short amount of time. The institutional memory of the Imperial Guard also lies largely with the Sergeants and their colleagues among the non-commissioned officers. These senior enlisted men and women typically have years of hard-earned combat and leadership experience, and tend to have a better grasp of tactics and command than many of their superior officers, especially those who have never served in actual combat. It is a wise officer who places his trust in his Sergeants, especially when new to a unit, as the Sergeants typically have the trust and respect of the men under them already, and, in some regiments, their support, or lack thereof, can make or break an officer. Due to their role as both leaders and instructors, Sergeants in the Imperial Guard are expected to lead from the front, driving their men to feats of valour and glory, and setting a strong example for junior enlisted men and officers alike. A good Sergeant can keep a squad together even under the most dire of circumstances, using his command skills, natural gravitas, and the earned trust of his men, to quell fear and rally shaken Guardsmen in their command. This is not to suggest, however, that all Sergeants in the Imperial Guard are highly-respected father figures and competent leaders, who have the best interests of their men foremost in mind. In an organisation as vast and farranging as the Imperial Guard, the opposite may be the case. Tyrannical, corrupt, and incompetent Sergeants litter the noncommissioned officers’ corps. Many find that the power they wield goes to their head, and they take to brutalising their subordinates. Others find themselves in over their heads, and their fear and inability make them capricious and dangerous. Many incompetent or brutal Sergeants have met their end at the hands of their subordinates, victims of “accidents” or “friendly fire incidents” on the battlefield. In general, however, Sergeants are a blessing to a squad. Their experience and knowledge is priceless, and surely, without the Sergeants, the Imperial Guard would suffer greatly. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–4: Sergeant Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-82
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1847,8 +1691,6 @@ dvance Type Page Prerequisites llowship – Simple Characteristic 102 llowship �
 
 A Fe Fe W W C N N Pa Pa Sc Sc Ai A Co Int Iro Sid Tw †T
 
-83
-
 <!-- page 85 -->
 
 ## Weapon Specialist
@@ -1858,8 +1700,6 @@ A Fe Fe W W C N N Pa Pa Sc Sc Ai A Co Int Iro Sid Tw †T
 –Tactica Imperialis I
 
 n the Imperial Guard, all specialists play an important role, whether it be to lead, to heal, to pilot various vehicles and war machines, or to lay down suppressive fire with massive weapons, it is vital to the success of the Imperial Guard. But despite their important role, they all only exist to support and supplement the true power of the Imperial Guard—the endless ranks of lasgun-toting Guardsmen. The men and women who make up these ranks of Guardsmen are not distracted by the burdens of leadership, or the difficulties of dealing with strange technology. Instead, they are able to focus all their attention on being the best soldiers they can be, and fighting their righteous war in the name of the God-Emperor. This singular focus allows these individuals to quickly become masters of the lasgun, focussing all their attention on the task of bringing death to the enemies of the Imperium. In Only War, those Guardsmen who focus on perfecting their combat abilities fall under the Weapons Specialist Speciality. Not simply limited to the ubiquitous lasgun, a Weapons Specialist could be a Catachan Jungle Fighter using his shotgun and knife to stalk his prey, a Vostroyan Firstborn cracking enemy vehicles with a meltagun, or a Cadian daring enough to carry a plasmagun into the battlefield. Whatever their weapon of choice, these Guardsmen make up the backbone of the Hammer of the Emperor, and are a force to be reckoned with. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–5: Weapon Specialist Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-84
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1881,8 +1721,6 @@ Table 3-5: Weapon Specialist Recommended Advances
 
 Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility – Intermediate Characteristic 102 Agility – Simple Ballistic Skill – Simple Characteristic 102 Ballistic Skill – Intermediate Characteristic 102 Ballistic Skill – Simple Weapon Skill – Simple Characteristic 102 Weapon Skill – Intermediate Characteristic 102 Weapon Skill – Simple † Athletics Skill 117 Athletics +10 Skill 117 Athletics Common Lore (Imperial Guard) +10 Skill 120 Common Lore (Imperial Guard) Common Lore (War) +10 Skill 120 Common Lore (War) Dodge Skill 121 Dodge +10 Skill 121 Dodge Navigate (Surface) +10 Skill 127 Navigate (Surface) † Survival Skill 132 Survival +10 Skill 132 Survival Arms Master Talent 140 WS 40, BS 40, Weapon Training (any two) Crack Shot Talent 142 BS 50 Deadeye Shot Talent 142 BS 30 Hip Shooting Talent 145 BS 40, Ag 40 † Lasgun Barrage Talent 146 Weapon Training (Las), BS 40 Precise Blow Talent 150 WS 40, Sure Strike Quick Draw Talent 150 † Rapid Reload Talent 150 Sharpshooter Talent 151 BS 40 Sure Strike Talent 151 WS 30 Target Selection Talent 152 BS 50 †These Advances may have already been granted by this Speciality during character creation.
 
-85
-
 <!-- page 87 -->
 
 ## Commissar
@@ -1892,8 +1730,6 @@ Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility �
 –Commissar Johann Holzel, 81st Falco Infantry R
 
 aised up in the halls of the Schola Progenium, Commissars are, by and large, the orphaned children of highly-respected Imperial Guard officers. From an early age, these young potential Commissars go through a rigorous education and indoctrination process that includes scholastic and ecclesiastical studies, as well as military training every bit as demanding as that undergone by their Storm Trooper colleagues. Throughout their studies, they are observed and evaluated, probed for physical or spiritual weaknesses that would disqualify them from this vaunted position. Once finished with their Schola Progenium training, many Commissars serve amongst the ranks of the elite Storm Trooper companies that they trained alongside. This allows the Commissars to experience combat and learn tactics and leadership first hand, before moving on to take on their true role as a Commissar. A combination morale officer and political operative, Commissars are tasked with making sure that every Guardsman does his sworn duty to the God-Emperor and the Imperium. Commissars are constantly watching, always on the lookout for weakness or corruption among their charges. They stalk among the ranks of the soldiery and the officers alike, conspicuous in their peaked hats and ornate coats. Through webs of informants and the use of propaganda, they control the hearts and minds of the Imperial Guard, moulding both the rank-and-file Guardsmen and their officers into model soldiers, free of doubt or mercy for their enemies. Their unique position allows them unfettered access to any member of the Imperial Guard or any of its facilities, and they mete out their brutal punishment without doubt, secure in the knowledge that what they do is for the ultimate betterment of the Imperium as a whole. Thanks to both their training and, typically, natural inclination, Commissars prefer to carry out their work as close to the front lines as possible. Most serve alongside their charges, taking the fight to the God-Emperor’s enemies while ensuring the moral purity and unquestioning loyalty of those in their care by example, and, when called for, visiting the harsh justice of Him on Earth to cowards and backsliders. Despite their constant, inimitable presence and the punishment they mete out, Commissars are typically seen as a blessing by the Guardsmen they are sent to watch over, a gift from the God- Emperor himself and an omen of sure victory. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–6: Commissar Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-86
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1915,8 +1751,6 @@ Table 3-6: Commissar Recommended Advances
 
 Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility – Intermediate Characteristic 102 Agility – Simple Weapon Skill – Simple Characteristic 102 Weapon Skill – Intermediate Characteristic 102 Weapon Skill – Simple Willpower – Simple Characteristic 102 Willpower – Intermediate Characteristic 102 Willpower – Simple † Command Skill 119 Command +10 Skill 119 Command Common Lore (Imperial Guard) +10 Skill 120 Common Lore (Imperial Guard) † Intimidate Skill 123 Intimidate +10 Skill 123 Intimidate Parry Skill 129 Parry +10 Skill 129 Parry Scholastic Lore (Tactica Imperialis) +10 Skill 130 Scholastic Lore (Tactica Imperialis) Ambidextrous Talent 140 Ag 30 † Cold Hearted Talent 141 Inspire Wrath Talent 146 Air of Authority Into the Jaws of Hell Talent 146 Iron Discipline, Fel 50 Iron Discipline Talent 146 Fel 30 Lightning Attack Talent 147 Swift Attack Sidearm Talent 151 WS 40, BS 40, Two-Weapon Wielder Swift Attack Talent 151 WS 30 Two-Weapon Wielder Talent 152 † Unshakeable Faith Talent 153 WP 35 Whirlwind of Death Talent 153 WS 40 †These Advances may have already been granted by this Speciality during character creation.
 
-87
-
 <!-- page 89 -->
 
 ## Ministorum Priest
@@ -1926,8 +1760,6 @@ Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility �
 –Confessor Markys A
 
 s shepherds tending their flocks, Ministorum Priests exist at every level of the Guard, from the field preacher, salving wounded souls in the bloody trenches, to the official Ecclesiarchy advisor, sitting at the right hand of the Warmaster himself. Responsible for the spiritual well-being of the Guardsmen in each of their squads, these priests work tirelessly to ensure that Ecclesiarchy dogma is followed to the letter among the troops. Through sermons, benedictions, and the simple example of their daily lives among the troops, the Ministorum Priests of the Imperial Guard guide their flock along the true path of the God-Emperor, and ensure their adherence to the Imperial Creed. Ministorum Priests attached to the Imperial Guard are finely trained combatants, as well as priests and confessors. With flamer and chainsword, they enter combat alongside their flock, burning away the heresy of xenos and the foul treachery of the Ruinous Powers. Carrying with them books of scripture, they wade into the fray to deliver His justice, their robes spattered with the blood of their enemies. Ministorum Priests, like Commissars and Sanctioned Psykers, also form a large part of the headquarters company of an Imperial Guard Regiment. Typically quite learned in both military and religious matters, they are always available to guide a commander or general’s hand, and advise him on the most orthodox and Ecclesiarchy-approved course of action. Among the rank-and-file, Ministorum Priests are looked upon as emissaries of the God-Emperor, bringing his word and the moral absolutism of the Imperial Creed to the poor infantrymen. Their words and actions are a much needed balm against the constant horrors of war experienced in the daily life of a Guardsman. They embolden their flock, whip them into frenzies of religious fury, and send them to war with a prayer on their lips, and the fire of the God-Emperor in their hearts. For this, they are idolised by the soldiery, and considered to be crucial to the Imperial Guard’s mission in the 41st Millennium. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–7: Ministorum Priest Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-88
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1949,8 +1781,6 @@ Table 3-7: Ministorum Priest Recommended Advances
 
 Advance Type Page Prerequisites Fellowship – Simple Characteristic 102 Fellowship – Intermediate Characteristic 102 Fellowship – Simple Strength – Simple Characteristic 102 Strength – Intermediate Characteristic 102 Strength – Simple Weapon Skill – Simple Characteristic 102 Weapon Skill – Intermediate Characteristic 102 Weapon Skill – Simple † Charm Skill 118 Charm +10 Skill 118 Charm Common Lore (Ecclesiarchy) +10 Skill 120 Common Lore (Ecclesiarchy) Forbidden Lore (Heresy) +10 Skill 121 Forbidden Lore (Heresy) † Inquiry Skill 122 Inquiry +10 Skill 122 Inquiry Parry Skill 129 Parry +10 Skill 129 Parry Air of Authority Talent 140 Fel 30 Counter Attack Talent 142 WS 40 Crushing Blow Talent 142 WS 40 Disturbing Voice Talent 142 Furious Assault Talent 144 WS 35 Hammer Blow Talent 145 Crushing Blow Inspire Wrath Talent 146 Air of Authority Killing Strike Talent 146 WS 50 Master Orator Talent 148 Inspire Wrath Mimic Talent 148 Polyglot Talent 150 Int 40, Fel 30 Radiant Presence Talent 150 Fel 45 †These Advances may have already been granted by this Speciality during character creation.
 
-89
-
 <!-- page 91 -->
 
 ## Ogryn
@@ -1960,8 +1790,6 @@ Advance Type Page Prerequisites Fellowship – Simple Characteristic 102 Fellows
 –Karg, Ogryn Bone’ead. O
 
 gryns are huge, powerful abhumans fielded by the Imperial Guard as shock troops. Standing heads taller than an average man, these savage, simple-minded creatures are thick with bulk and muscle, and are descended from humans who were stranded on cold, high-gravity worlds in a time long forgotten. Their thick frames are capable of lifting immense weight and protecting them from most small weapons fire, and their great strength is invaluable for fighting on the front lines. Once the Ogryns were rediscovered, the leadership of the Departmento Munitorum was able to find appropriate uses for the big, dim abhumans. Carrying special, sturdily built, Ogryn-specific equipment like the brutal ripper gun and ripper saw, they are still utilised as shock troops, deployed on the front lines to smash enemy units and cause as much damage and havoc as possible in as short a time as possible. While not as common as they once were, there are many regiments who still field Ogryns, either in dedicated Ogryn squads, or mixed in with other Guardsmen, who can help guide them and keep an eye on them, to prevent them from hurting themselves and their comrades. Conveniently for the Imperial Guard, Ogryn are incredibly loyal once befriended, and will go to any ends to fulfil the commands of someone they trust. They worship the God-Emperor with a child-like devotion, and are more than happy to charge into battle to keep the Imperium safe. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–8: Ogryn Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-90
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -1987,8 +1815,6 @@ Table 3-8: Ogryn Recommended Advances
 
 Advance Type Page Prerequisites Strength – Simple Characteristic 102 Strength – Intermediate Characteristic 102 Strength – Simple Toughness – Simple Characteristic 102 Toughness – Intermediate Characteristic 102 Toughness – Simple Athletics Skill 117 Athletics +10 Skill 117 Athletics † Intimidate Skill 123 Intimidate +10 Skill 123 Intimidate † Survival Skill 132 Survival +10 Skill 132 Survival Berserk Charge Talent 141 Crushing Blow Talent 142 WS 40 † Die Hard Talent 142 WP 40 Frenzy Talent 144 Hammer Blow Talent 145 Crushing Blow Hardy Talent 145 T 40 † Iron Jaw Talent 146 T 40 Thunder Charge Talent 152 S 50 True Grit Talent 152 T 40 †These Advances may have already been granted by this Speciality during character creation.
 
-91
-
 <!-- page 93 -->
 
 ## Ratling
@@ -2005,8 +1831,6 @@ Characteristic Bonus: +10 Perception, +10 Fellowship, and –10 Toughness. Start
 
 ike their distant cousins the Ogryns, Ratlings are abhumans, humans who followed a different evolutionary path, descended from ancient settlers cut off from larger human society. This is where the similarity to Ogryns ends, however. While Ogryns are large, brutish creatures, Ratlings are incredibly short and round, and remarkably clever. Despite their obvious unsuitability for military life, Ratlings are nevertheless drafted wholesale into the Imperial Army. While they cannot fill many of the human roles in the Imperial Guard, Ratlings still proved incredibly useful. Their small size allows them to infiltrate enemy territory much better than the average human, and, combine with their incredible eyesight, makes them excellent snipers. In addition, Ratlings have a reputation amongst the Guard for their incredible cooking, and often act as cook for the unit, in addition to their battlefield duties. Although, their love of food can often get them into trouble, as many Ratlings are known to “acquire” extra supplies to supplement their diets, a practice their Imperial Guard commanders frown upon. In the field, Ratlings operate independently, with a second Ratling who acts as a spotter and backup marksman, or in small squads. They are deployed behind enemy lines with the barest of supplies, where they immediately go to ground, secreting themselves, living off the land, and waiting as patiently as spiders for their quarry. They delight in causing confusion and havoc among their enemies, killing officers and key personnel from extreme ranges, with near impunity. Their proficiency and marksmanship may possibly be the Ratling’s one saving grace, and despite being the butt of numerous jokes over the millennia, many a Guardsman owes their life to the sharp eyes and steady hands of a Ratling sniper. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–9: Ratling Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
 
-92
-
 <!-- page 94 -->
 
 #### COMRADE ADVANCES
@@ -2020,8 +1844,6 @@ Type: Order (Half Action) Cost: 300 xp Effect: The Ratling’s Comrade fires off
 Table 3-9: Ratling Recommended Advances
 
 Advance Type Page Prerequisites Agility – Simple Characteristic 102 Agility – Intermediate Characteristic 102 Agility – Simple Ballistic Skill – Simple Characteristic 102 Ballistic Skill – Intermediate Characteristic 102 Ballistic Skill – Simple Fellowship – Simple Characteristic 102 Fellowship – Intermediate Characteristic 102 Fellowship – Simple Perception – Simple Characteristic 102 Perception – Intermediate Characteristic 102 Perception – Simple Acrobatics Skill 116 Acrobatics +10 Skill 116 Acrobatics † Awareness Skill 118 Awareness +10 Skill 118 Awareness Deceive +10 Skill 120 Deceive Sleight of Hand Skill 131 Sleight of Hand +10 Skill 131 Sleight of Hand † Stealth Skill 132 Stealth +10 Skill 132 Stealth Trade (Cook) +10 Skill 134 Trade (Cook) Crack Shot Talent 142 BS 50 Eye of Vengeance Talent 144 BS 50 † Heightened Senses (Sight) Talent 145 † Heightened Senses (Smell) Talent 145 † Heightened Senses (Taste) Talent 145 Lightning Reflexes Talent 147 Per 30 † Light Sleeper Talent 147 Marksman Talent 147 BS 35 Mighty Shot Talent 148 BS 40 Paranoia Talent 149 Rapid Reload Talent 150 Sharpshooter Talent 151 BS 40 Target Selection Talent 152 BS 50 †These Advances may have already been granted by this Speciality during character creation.
-
-93
 
 <!-- page 95 -->
 
@@ -2038,8 +1860,6 @@ Characteristic Bonus: +5 Willpower. Starting Aptitudes: Intelligence, Knowledge,
 –Unnamed Imperial Guard officer A
 
 s feared by their allies as they are by their enemies, Psykers play a prominent role in the Imperial Guard. Snatched from their home worlds and shipped away in the mysterious Black Ships, they are taken to the Scholastica Psykana. There, they are tested and trained. Some are soulbound to the Emperor, and become Astropaths, while others are trained to serve the Imperium among the ranks of the Imperial Guard, as Sanctioned Psykers. Those strong enough to survive these trials come out the other side more powerful, and are instructed in controlling their fickle powers and resisting the siren call of the Ruinous Powers, who are so attracted to the pliable minds of human psykers. Sanctioned Psykers are trained as both warriors and advisors. With their natural gifts, they fight the enemies of Mankind all across the galaxy, under the flag of the Imperial Guard. In this capacity, they divine the future for enemy troop movements and attack the enemy with mind-destroying powers. They also serve as advisors to the Imperial Guard’s officer corps, reading the Emperor’s Tarot and using strategic prognostication to help plan battles and win wars. Unfortunately, Sanctioned Psykers do not have the breadth of training and conditioning of the powerful Librarians of the Adeptus Astartes. Constant battlefield use of their powers strains them to near breaking, and the stress of life in the Imperial Guard makes them perhaps more susceptible to Daemonic possession than others in their field. Commissars are trained to identify the signs of possession, or a psyker out of control and consumed by the Warp, and are always ready to deliver the God-Emperor’s justice to those poor souls. Life in the Imperial Guard can be solitary for the Sanctioned Psyker. They can never truly be part of their regiment, having been assigned from the Scholastica Psykana, and most likely hailing from somewhere half the galaxy away. Fear of psykers is pervasive across all levels of the Imperial Guard. They are seen as untrustworthy and dangerous, just a step away from ultimate corruption. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–10: Sanctioned Psyker Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-94
 
 <!-- page 96 -->
 
@@ -2059,8 +1879,6 @@ Table 3-10: Sanctioned Psyker Recommended Advances
 
 Advance Type Page Prerequisites Perception – Simple Characteristic 102 Perception – Intermediate Characteristic 102 Perception – Simple Willpower – Simple Characteristic 102 Willpower – Intermediate Characteristic 102 Willpower – Simple Common Lore (Adeptus Astra Telepathica) +10 Skill 120 Common Lore (Adeptus Astra Telepathica) Forbidden Lore (Psykers) +10 Skill 121 Forbidden Lore (Psykers) Psyniscience +10 Skill 129 Psyniscience Bastion of Iron Will Talent 140 PR, Strong Minded, WP 40 Favoured by the Warp Talent 144 WP 35 Resistance (Psychic Techniques) Talent 150 Strong Minded Talent 151 WP 30, Resistance (Psychic Techniques) Warp Conduit Talent 153 PR, Strong Minded, WP 50 Warp Lock Talent 153 PR, Strong Minded, WP 50 Warp Sense Talent 153 PR, Psyniscience, Per 30
 
-95
-
 <!-- page 97 -->
 
 ## Storm Trooper
@@ -2070,8 +1888,6 @@ Advance Type Page Prerequisites Perception – Simple Characteristic 102 Percept
 –Attributed to an unnamed Storm Trooper officer T
 
 rained from their youth by the Schola Progenium in the arts of war, Storm Troopers are, perhaps, the finest soldiers ever to serve in the Imperial Guard. Equipped with the finest weapons and wargear in the Departmento Munitorum’s arsenal, Storm Troopers are trained to carry out missions beyond the capabilities of the rank-and-file Guardsman. Deep strike assaults, reconnaissance, infiltration, sabotage, and airborne insertion are just a few of the special missions with which Storm Troopers are regularly tasked. They are the very best that the Imperial Guard has to offer, each man a perfect specimen of health and moral purity, forged by experience and training, not into a simple soldier, but into a one-man assault squad. Unlike regular Guardsmen, Storm Troopers are organised into a single permanent regiment, a situation unique among the Imperial Guard. This regiment takes in newly forged Storm Troopers from the scattered Schola Progenium facilities across the Imperium, gives them further training to ensure readiness, then separates individual Storm Troopers and Squads and distributes them among the other, more standard Imperial Guard regiments. Thanks to the constant stream of new recruits needed to keep the regiment at full strength, and the fact that these warriors are culled from countless worlds across the Imperium, there is an incredibly rich and diverse breadth of training and experience among the Storm Troopers. This diversity forms a powerful alloy among these elite warriors, and allows their superiors to hone them into efficient killing machines. There is often a lot of friction between regular Guardsmen and Storm Troopers. The special treatment and elite training given to Storm Troopers has created much resentment amongst the regular troop. Many Guardsmen resent the Storm Troopers’ attitudes and finer equipment, calling them “Glory Boys” or “Toy Soldiers.” Despite this history of animosity, the effectiveness of Storm Troopers cannot be disputed, and even the most embittered Guardsman thanks the God-Emperor when a Storm Trooper squad appears to turn the tide of battle and save the day. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–11: Storm Trooper Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-96
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -2097,8 +1913,6 @@ dvance Type Page Prerequisites llistic Skill – Simple Characteristic 102 llist
 
 A Ba Ba To To W W A D D Int Int Pa Pa Sc Se Se St Ca Ey La Li Mi Ra Sp St St †
 
-97
-
 <!-- page 99 -->
 
 ## Tech-Priest Enginseer
@@ -2108,8 +1922,6 @@ A Ba Ba To To W W A D D Int Int Pa Pa Sc Se Se St Ca Ey La Li Mi Ra Sp St St †
 –Magos Aubrey Bessemer C
 
 onspicuous among the regiments of the Imperial Guard in their red Mechanicus robes, their bodies twisted by the numerous holy augmetics that bring them closer to their Omnissiah, the tech mystics of the Priesthood of Mars maintain the Imperial Guard’s vast store of weapons, fighting vehicles, and other various and sundry war materiel. They command armies of mono-task servitors, and bear with them arcane tools, and possess an abundance of knowledge of the sacred machine. Always, they move among their regiments’ armouries, soothing machine spirits, and ensuring that all proper obeisance is made to the Omnissiah. Many Tech-Priests carry incense burners and painstakingly prepared oils with which to soothe and prepare the myriad weapons, vehicles, and other machinery of the Imperial Guard. They serve all across the galaxy with the Imperial Guard at the regimental, company, and squad level, and are expected not only to tend to the machinery, but also to take up arms and, if so called upon, to lay down their lives in defence of the Imperium. They are often directly in harm’s way, rushing into the thick of battle to salve the machine spirits of a wounded Chimera, for example, or bringing their copious engineering knowledge to bear on enemy fortifications and armour, to the great benefit of their squad-mates. New Players: Rules on Aptitudes and spending experience to advance your character are provided on page 100 later in this chapter. To help you along, Table 3–12: Tech- Priest Enginseer Recommended Advances offers some suggestions on which Advances to initially work towards as you start your tour of duty in the 41st Millennium.
-
-98
 
 #### STARTING APTITUDES, TALENTS,
 
@@ -2133,8 +1945,6 @@ Table 3-12: Tech-Priest Enginseer Recommended Advances
 
 Advance Type Page Prerequisites Intelligence – Simple Characteristic 102 Intelligence– Intermediate Characteristic 102 Intelligence – Simple Strength – Simple Characteristic 102 Strength – Intermediate Characteristic 102 Strength – Simple Toughness – Simple Characteristic 102 Toughness – Intermediate Characteristic 102 Toughness – Simple Common Lore (Adeptus Mechanicus) +10 Skill 120 Common Lore (Adeptus Mechanicus) Common Lore (Tech) +10 Skill 120 Common Lore (Tech) Forbidden Lore (Adeptus Mechanicus) +10 Skill 121 Forbidden Lore (Adeptus Mechanicus) † Forbidden Lore (Archeotech) Skill 121 Forbidden Lore (Archeotech) +10 Skill 121 Forbidden Lore (Archeotech) Logic Skill 125 Logic +10 Skill 125 Logic Tech-Use +10 Skill 133 Tech-Use † Cold Hearted Talent 141 Ferric Summons Talent 144 Luminen Blast Talent 147 Luminen Shock Talent 147 Maglev Transcendence Talent 147 Master Enginseer Talent 148 Orthoproxy Talent 149 Prosanguine Talent 150 † Technical Knock Talent 152 Weapon-Tech Talent 153 †These Advances may have already been granted by this Speciality during character creation.
 
-99
-
 <!-- page 101 -->
 
 ## Stage 3: Wounds, Fate, and Spending Experience
@@ -2156,8 +1966,6 @@ While the Guard is widely seen, and rightfully so, as a vast, faceless organisat
 Table 3–13: Starting Fate Points
 
 Dice Result Fate Points 1–7 1 8–9 2 10 3
-
-100
 
 ## STARTING EXPERIENCE
 
@@ -2213,8 +2021,6 @@ Staying alive in the varied environments of the 41st Millennium can be as diffic
 
 Just as dangerous as any battlefield, the social landscape of the Imperium is filled with sinister hivers, righteous priests, and backstabbing nobles. Characters with the Social Aptitude easily adapt to the societal structures of any planet, using honeyed words or harsh intimidation to get their way.
 
-101
-
 <!-- page 103 -->
 
 Table 3–14: Characteristic Advances
@@ -2240,8 +2046,6 @@ Now that Katya has chosen her character’s Speciality, a Tech- Priest Enginseer
 Player Characters learn new Skills or improve existing Skills by selecting Skill Advances. The xp cost of Skill Advances depends on how many Aptitudes the character has in common with that Skill. Skill Advances are divided into four progression levels, which are as follows: • Known: The character can use the Skill without the –20 penalty for untrained Skills. • Trained: The character receives +10 on all Skill Tests when using this Skill. • Experienced: The character receives a +20 bonus on all Skill Tests when using this Skill. This bonus replaces the bonus for being Trained. • Veteran: The character receives a +30 bonus to all Skill Tests when using this Skill. This bonus replaces the bonus for being Experienced. When improving a Skill, the character must progress through each of the progression levels in turn, starting with Known and ending with Veteran. So, for example, players cannot choose to pay for the Trained Skill Advance for their character without first purchasing the Known Skill Advance. Note that characters might have received the Known or Trained Skill Advance already through their Regiment or Speciality. Table 3–16: Skill Advances indicates the price of Skill Advances, based on both the progression level and number of matching Aptitudes.
 
 Matching Aptitudes Known Trained Experienced Veteran Two 100 xp 200 xp 300 xp 400 xp One 200 xp 400 xp 600 xp 800 xp Zero 300 xp 600 xp 900 xp 1,200 xp
-
-102
 
 <!-- page 104 -->
 
@@ -2271,8 +2075,6 @@ Some Talents may be taken multiple times, which will be noted in the Talent’s 
 
 Matching Aptitudes Tier One Tier Two Tier Three Two 200 xp 300 xp 400 xp One 300 xp 450 xp 600 xp Zero 600 xp 900 xp 1,200 xp
 
-103
-
 <!-- page 105 -->
 
 ## Stage 4: Giving Characters Life
@@ -2295,8 +2097,6 @@ There are five general types of names found in the Imperium: • Primitive: Fill
 
 Roll Primitive Low Gothic High Gothic Archaic Informal 01–06 Artho Aubray Aloysius Aleksandr Alt 07–12 Bron Cort Aphesius Casmirre Bane 13–18 Carno Emil Cornelius Gilliam Cutter 19–24 Hob Harmon Darrien Haddon Echo 25–30 Galt Jace Fortunus Johnstonne Gant 31–36 Jorn Lucien Godwinne Kennoch Hal 37–42 Keeghan Malakai Holt Mordecai Jak 43–48 Lok Nathin Ibram Ossian Mord 49–54 Marn Piotr Macharius Patronius Notch 55–60 Pak Roland Quinilli Ramirez Rook 61–66 Quin Solar Regiam Sebastion Sawyer 67–72 Stiehr Teodor Sarvus Sigismund Serge 73–78 Thale Vorgen Tristan Torian Stubbs 79–84 Vin Yuriy Victrus Veknironth Torque 85–90 Ziel Zacharias Xanatov Yorke Veche 91–00 Re–roll on Table 3–20: Example Female Names
 
-104
-
 <!-- page 106 -->
 
 Table 3–20: Example Female Names
@@ -2315,15 +2115,11 @@ Whether a Player Character is left-handed or righthanded can have an effect on t
 
 A Player Character’s height and weight are determined by the player’s choice, as opposed to referencing a chart and dice rolls. Full-blooded human Guardsmen, the majority of the men under arms in the Imperial Guard, are loosely restricted in size by their environment and physiology. While Mankind’s basic sacred form has certainly become more diverse as he’s spread among the stars over the past millennia, the basics of anatomy can only be stretched so far. Adult humans range in height from 1.2 metres to 2.1 metres. Anything outside of that range would be remarkable, and is quite rare. A healthy human adult has a weight proportional to his height. On the very low end of the scale, a very short person might have a healthy weight of 30 kilograms. At the opposite end of that scale, a very tall individual could tip the scales at over 100 kilograms without appearing obese. Of course, the ravages of war, illness, deprivation, environment, or simply the hard life of the Imperial Guard might well set a character’s weight well outside of what is considered healthy. The few abhumans among the ranks of the Imperial Guard, the tiny Ratlings and hulking Ogryn, have different physiologies, and therefore, different averages of height and weight. Ogryns are massive, brutish abhumans who range between 2.5 and 3 metres in height and weigh, on average, 250 kilograms. Ratlings are diminutive, fleet–footed abhumans, usually between .9 and 1.1 metres in height, and with a scant weight of between 15 and 25 kilograms.
 
-105
-
 <!-- page 107 -->
 
 ## NATURE
 
 The character creation process provides the player with the basics of his alter ego. These numbers and assorted Talents and Skills are not the sum total of the character, however. The actual core of the character’s being, his personality, quirks, ambitions, fears, and all of the tiny assorted details are what separate a unique individual from a simple archetype. These details come from within the player himself, and form the character concept upon which his Player Character is based. Creating a character’s personality and concept is quite personal, and there are as many different ways of going about it as there are players. Some come to the gaming table with a firm idea in mind, a character concept that includes all of the character’s tiny and important details. Others prefer to develop their characters through game play, husbanding the character’s personality, and allowing it to blossom and evolve as the events of his life unfold before him. For players such as these, it is enough to know that the character is a young recruit in a newly raised regiment, shipped to the other side of the galaxy to fight an enemy he doesn’t know, on a planet he’s never heard of. The following four questions are provided as a guide for players. They are given to assist in fleshing out the different kinds of characters available for play in ONLY WAR. Answering these questions allows the player to focus his thoughts, and really get to the core of his emerging character.
-
-106
 
 #### WHAT IS THE CHARACTER’S DEMEANOUR?
 
@@ -2399,8 +2195,6 @@ First to ask for a spare lho stick, last to offer one to a dying comrade, this c
 
 Standards of cleanliness may vary from one contingent to another, but this character’s personal hygiene is 51–52 Never Bathes consistently below that stipulated by the official regulations of any known regiment of the Imperial Guard.
 
-107
-
 <!-- page 109 -->
 
 Table 3–21: Demeanours (Cont)
@@ -2471,8 +2265,6 @@ For some reason, this character has trouble remaining still for long periods of 
 
 99 –100 Unlucky
 
-108
-
 This character has a history of extremely poor fortune, and he and his squad-mates have noticed this trend. Whether he accepts his fate with quiet resignation, complains vociferously, or cheerily denies it, nobody in the squad thinks that his luck is likely to improve any time soon.
 
 <!-- page 110 -->
@@ -2491,15 +2283,11 @@ Players who have played other Warhammer 40,000 Roleplay games such as ROGUE TRAD
 
 The burning flame of hatred is an Imperial virtue. It sustains men against the terror inherent to life in the 41st Millennium, and it helps ease the horrors of war, the betrayals and rivalries rampant in the Imperial Guard, and even defeat, when it burns slow and cold. What hatreds sustain the character in his darkest hours, and drive him to acts of valour, destruction, or penitence? Does he loathe the mutant or the renegade, who has turned his back on his brothers and worships the Dark Gods? Does he wish fiery doom upon his officers or his Commissar, or desire to send the unwashed heathens of feral and death worlds to their ultimate demise, in an attempt to cleanse the Imperium of their stench? Perhaps he fosters a seething hatred of the vile Orks or treacherous Eldar, due to some encounter in his dim past? Has he been wronged by another Guardsman, squad, officer, or regiment? Or does he simply despise being proved wrong or embarrassed publicly, or to be in the presence of cheats and liars?
 
-109
-
 <!-- page 111 -->
 
 ## Stage 5: Generate Comrades I
 
 mperial Guardsmen do not march onto the battlefield alone to face the countless enemies of the Imperium. They march in force, shoulder to shoulder with their comradesin-arms. They fight and die alongside these men and women, trusting them with their lives. In ONLY WAR, the Non-Player Character Imperial Guardsmen in the players’ Squad are known as Comrades. Each Player Character—except for several Specialists—is accompanied by a Comrade who can fight alongside him in combat, aid him in vital tasks, and protect him from enemy fire. Each Comrade has his own name and persona, but all Comrades are still strictly supporting characters. Their role is to help support the Player Characters, to flesh out the Squad, and all too often, to die and be replaced by a fresh-faced recruit. For more information on using Comrades in gameplay and combat, see page 269 of Chapter VIII: Combat.
-
-110
 
 ## CREATING A COMRADE
 
@@ -2522,8 +2310,6 @@ The battlefields of the 41st Millennium are dangerous places, and most Imperial 
 –Last words of Sergeant Wilkins of the Tervalian 19th T
 
 o survive on the battlefields of the 41st Millennium, a Guardsman must be resourceful, insightful, and skilled. The ability to think fast under the pressure of combat marks the difference between a Guardsman destined to rise through the ranks, and one who is doomed to die in the trenches. A true commander leads his men unflinching into enemy fire and coolly deals with every problem that arises, guiding the troops to victory no matter the odds. In ONLY WAR, these abilities are represented by Skills and are the basis for a character’s capabilities and the ways in which he can interact with the Warhammer 40,000 universe. Skills form an integral part of all characters in measuring their ability and competence at tasks and allowing them unique options during game play. More often than not, when the GM asks a player to complete a task or overcome a challenge, the player’s character will need to pass a Skill Test to determine the outcome.
-
-112
 
 ## USING SKILLS
 
@@ -2573,8 +2359,6 @@ Several Skill entries have subsections that detail a specific, focused use outsi
 
 Some Skills are not just one Skill but many, representing a specialisation within the Skill itself. These are known as Specialist Skills and whenever a character learns a Specialist Skill, he must choose a particular specialisation within it. Specialisations represent such things as specific knowledge of places, people, and events; the ability to control, drive, or pilot particular types of vehicles and equipment; the ability to read and understand maps as well as the ability to plot a course across a world or the stars themselves; and the ability to speak, read, or understand one of the countless languages, codes, or glyphs used by the races of the 41st Millennium. A character can take a Specialist Skill more than once, taking a new speciality each time he takes the Skill. If a character takes a Specialist Skill more than once (each with its own speciality), then for all intents and purposes these are treated as separate Skills and must be advanced in Rank individually. A list of the individual specialities within each Specialist Skill can be found within the individual Skill descriptions.
 
-113
-
 <!-- page 115 -->
 
 ## SKILL DESCRIPTORS
@@ -2600,8 +2384,6 @@ Most of the Skills with the Investigation descriptor allow characters to collect
 #### MOVEMENT SKILLS
 
 Skills with the Movement descriptor all relate to a character’s mobility, anything from daring leaps across chasms to climbing up sheer cliffs. They involve the ability to move across, through, over, or between a character’s environment. Movement Skills are all adversely affected by reductions to the character’s mobility (such as crippling injuries to limbs) or environmental factors as detailed on page 34.
-
-114
 
 #### USING ALTERNATIVE CHARACTERISTICS
 
@@ -2641,8 +2423,6 @@ Type of Item Time Extended Test Successes Chem-Use Items Natural Drugs/Poisons 1
 
 The GM can also modify Crafting Tests depending on factors such as the presence of assistants, the workshop or lab available, or an excess of funding or materials.
 
-115
-
 <!-- page 117 -->
 
 ## Skill Descriptions T
@@ -2668,8 +2448,6 @@ In combat, a character capable of acrobatics can more easily avoid foes or retre
 JUMPING
 
 A well trained acrobat excels at jumping, leaping, and lessening the effect of falls by folding their body as they hit the ground. When jumping or leaping (see page 35), a character may use the Acrobatics Skill in the place of Agility and Strength Tests. When determining falling Damage, a character can make an Acrobatics Skill Test to reduce the effective distance fallen by a number of metres equal to their Agility Bonus.
-
-116
 
 The GM can call on a player to use the Acrobatics Skill when: • He must keep his balance or avoid falling over on unstable ground. • He wishes to jump down from a height and land well. • He wants to move over or around a foe or obstacle in his path without breaking his stride.
 
@@ -2729,8 +2507,6 @@ Climbing up a slick plasteel bulkhead or swimming –30 in a storm.
 
 Skill Use: Full Action unless otherwise noted.
 
-117
-
 <!-- page 119 -->
 
 #### SPECIAL USES FOR AWARENESS
@@ -2758,8 +2534,6 @@ Detecting a well-laid ambush or searching a building –10 for a specific docume
 Noticing an assassin in a darkened room or searching –30 through planetary records for a shipping manifest.
 
 Skill Use: Free Action made in reaction to something.
-
-118
 
 ## CHARM (FELLOWSHIP)
 
@@ -2841,15 +2615,11 @@ Dealing with a merchant or trader from a non- –20 Imperial culture. –30 Deal
 
 Skill Use: 1 minute, or more for complex deals.
 
-119
-
 <!-- page 121 -->
 
 ## COMMON LORE (INTELLIGENCE)
 
 Aptitudes: Intelligence, General All Common Lore Skills represent the common knowledge an individual might know about the general information, procedures, divisions, traditions, famed individuals, and superstitions of a particular world, group, organisation, or race. This Skill differs from Scholastic Lore, which represents scholarly learning one might gain through study and research, and Forbidden Lore, which involves hidden or proscribed knowledge. Common Lore deals with basic information gained from prolonged exposure to a culture or area. Unlike other Skills, Common Lore has multiple Specialisations. See page 113 for more information on how these Specialisations work. The Specialisations for this Skill are as follows: Adeptus Arbites: Knowledge of the various arms and subsects of the Arbites, including details of rank structure, common procedures, and the basic tenants of Imperial Justice. Adeptus Astra Telepathica: Knowledge of how psykers are recruited and trained, including how Astropaths are used throughout the Imperium, and the basics of astro-telepathy. Adeptus Mechanicus: A general understanding of the symbols and practices of the Adeptus Mechanicus. Administratum: Broad knowledge of the labyrinthine workings, rules, traditions, and dictates of the Adeptus Administratum. Calixis Sector: Information concerning the basic layout of the Calixis Sector, including the workings of Sector Lord Hax and the other nobles on Scintila. Ecclesiarchy: Understanding of the structure of the Adeptus Ministorum and its role in the worship of the Emperor. Imperial Creed: Knowledge of the rites, practices, and personages of the Imperial Cult, the most common observances, festivals, and holidays in honour of the Emperor. Imperial Guard: Basic information about the ranking system, logistics, structure, and basic tactical and strategic practices of the Imperial Guard, as well as particularly famed regiments. Imperial Navy: Basic information about the ranks, customs, uniforms, and particular traditions of the Imperial Navy, as well as famous admirals and ships. Imperium: Knowledge of the segmenta, sectors, and best known worlds of the Imperium. Jericho Reach: Information concerning the basic layout of the Jericho Reach and the events taking place there. Koronus Expanse: Information concerning the general astrography of the Expanse, including known warp passages, regions, and legends of what may be found there. Screaming Vortex: Knowledge about the myriad worlds, factions, and stories of the Screaming Vortex. Spinward Front: Information regarding the Severan Dominate, Waaagh! Grimtoof, and the Children of Thorns, as well as the movements of Imperial Guard forces in the Front. Tech: An understanding of simple litanies and rituals to sooth and appease machine spirits. War: Knowledge of great battles, notable commanders, heroes, and famous stratagems employed by those who fight for and against the Imperium.
-
-120
 
 The GM can call a player to use the Common Lore Skill when: • The GM feels the Player Character might know something about a current situation, location, or individual. • The character wants to know a specific detail about a common subject.
 
@@ -2911,8 +2681,6 @@ Skill Use: Reaction.
 
 Aptitudes: Intelligence, Knowledge All Forbidden Lore Skills represent knowledge forbidden or hidden to the average citizen of the Imperium of Man. In many cases, it is a heinous crime to even possess such knowledge and is often sufficient to warrant termination at the hands of the Inquisition, so a character must tread carefully when revealing what he knows. Forbidden Lore has several different Specialisations. Specialisations are described in greater detail on page 113. The Specialisations are as follows: Adeptus Mechanicus: An in-depth understanding of followers of the Machine God, including such things as their rituals, observances, beliefs, core philosophies, and specific knowledge of the Universal Laws. Adeptus Astartes: Knowledge of the practices, organisation, and home worlds of the Imperial Space Marines and their Chapters including blasphemous knowledge of their rites, rituals, and beliefs. Codex Astartes: Understanding and interpreting the Codex Astartes and how it relates to the organisation, deployment, and tactics of the Space Marine Chapters. Archaeotech: Knowledge of the great, lost tech devices of past times and clues to their mysterious functions and purposes. Daemonology: Lore about some of the most infamous warp entities and their twisted physical manifestations. Heresy: Wisdom concerning acts and practices deemed heretical by the Imperium, the most contemptible heretics of history, and their acts. The Horus Heresy and Long War: The origins and history of the 10,000 year long war between the forces of the Ruinous Powers and the Imperium of Man. The Inquisition: Understanding this secretive organisation of the Imperium, its Ordos, common tenets, and famous Inquisitors. Mutants: The study of stable and unstable mutations within humanity, their cancerous influence and mutagenic development over time, and some of the studies and books on the topic. Navigators: Secret knowledge about the Navis Nobilite families, their breeding programs, common mutations, and prominent patriarchs. Pirates: Knowledge of the scourge of the warp lanes, their tactics, infamous vessels, and notorious captains. Psykers: Skill in identifying psykers, the physical effects of their powers, the danger they cause, and the general extent of their capabilities. The Warp: An understanding of the energy of the warp, its interaction and interrelation with realspace, and how its tides and eddies affect travel between the stars. Xenos: Knowledge of the minor and major alien species known to the Imperium, the threat they pose, and their general appearance.
 
-121
-
 <!-- page 123 -->
 
 A successful Forbidden Lore Test imparts information from the GM to the player. The GM may impart more information if the Test scores additional Degrees of Success. The GM can call a player to make a Forbidden Lore Test when: • He seeks information about potential cults active on an Imperial world. • He wishes to learn about the dangers the Inquisition may pose to a potential undertaking. • He wishes to learn more about the mysterious monoliths on a desert world. • He seeks information on the operations of the dreaded Eldar. • He desires to learn the True Name of a powerful Daemon. • He seeks the proper procedure to summon a warp-spawn. • He wishes to know more about psykers and psychic abilities. • He must recall information about the Traitor Legions and their ongoing war against the Imperium.
@@ -2930,8 +2698,6 @@ Skill Use: Free Action.
 ## INQUIRY (FELLOWSHIP)
 
 Aptitudes: Fellowship, Social Inquiry is used to gain information by asking questions, stimulating conversation, or simply eavesdropping. Unlike Charm or Intimidate, which focus on changing a character’s disposition or influencing specific individuals, Inquiry focuses on gaining information from large groups, and may involve a great deal of time and effort. One or two Degrees of Success reveals basic information about an area, population group, or individuals, while additional Degrees of Success on a successful Inquiry Test allows the GM to impart more valuable or secretive information to his players. The GM can call a player to make an Inquiry Test when: • He is trying to track down a local crime lord in a hive. • He attempts to learn the attitudes of the local populace towards their leaders. • He seeks a specific type of location such as a shop or tavern.
-
-122
 
 #### EXAMPLE MODIFIERS
 
@@ -2991,8 +2757,6 @@ Opponent is considerably more powerful than the –30 character, such as a plane
 
 Skill Use: Full Action.
 
-123
-
 <!-- page 125 -->
 
 ## LINGUISTICS (INTELLIGENCE)
@@ -3016,8 +2780,6 @@ Deciphering a completely alien language (i.e. Eldar)/Understanding a language bo
 Skill Use: Free Action.
 
 There are many different languages in the galaxy, and Linguistics does not automatically allow a Guardsman to know them all (although the Skill may make it easier to understand them a little). What languages a Guardsman knows is largely based on his background. All Guardsmen know Low Gothic and Imperial Codes, while some of the members of the Schola Progenium—such as Commissars and Storm Troopers—may know High Gothic. If a character does not know a certain language, Linguistic Tests pertaining to that language should be much more difficult (or even impossible) than if he does know the language. However, Guardsmen can use Linguistics to learn new languages. Doing this requires an Extended Linguistics Test, with a difficulty based on the difficulty of the Language. The time required can be weeks or months, depending on the Guardsman’s intelligence and diligence. The following are some example languages. Chapter Runes: Each Chapter of the Adeptus Astartes has its own form of ciphers used to communicate between its warriors. These are closely guarded secrets, and they are almost never taught to those outside the Chapter or Legion; and as such form a reliable way for those within the Chapter or Legion to quickly identify each other. Chaos Marks: There are countless symbols and signs used by followers of the various Dark Powers, each with its own subtle meaning or specific purpose. Eldar: Though no human can hope to capture the subtle nuances and sub-tones of this extremely complex and ancient language, it is enough to make one’s meaning clear. High Gothic: The official language of the Imperium, used by Imperial officials, nobility, members of the Ecclesiarchy, and those involved in high-level negotiations. Imperial Codes: Both the Imperial Navy and the Imperial Guard employ a battle language which comprises mostly numbers and acronyms. Incomprehensible to those who do not know its meaning, it allows them to quickly signal for reinforcements, identify enemies, and call down fire support or artillery barrages. Kroot: The native chirping language of the Kroot is almost impossible for a human to emulate, however, with training and a good ear it can be understood. Low Gothic: The common tongue of the Imperium, used by the countless billions of ordinary citizens. Mercenary Cant: Many mercenary companies operate across the Spinward Front, and each has an abbreviated, clipped battle language for orders and commands. Though there are some commonalities, each is essentially unique. Ork: More grunts and physical violence than an actual language, it is possible for humans to speak and understand it, though it is doubtful they would be able to survive a conversation. Techna-Lingua: The language of the Adeptus Mechanicus (and its dark counterpart), this binary language has been optimized for rapid communication of technical data and servitor commands. Tau: The language of the Tau Empire, spoken by the Tau themselves and understood by their multitude of alien subjects. Underworld: Crime lords have used ciphers for countless millennia, and their sophistication has only increased over time. Each organization uses their own to deter competition. Xenos Markings: Many aliens make extensive use of symbolism and icons. Understanding these markings allows a broad understanding of their meaning such as where a tribe has marked its boundaries or areas they have marked as “dangerous.”
-
-124
 
 <!-- page 126 -->
 
@@ -3067,8 +2829,6 @@ Healing a critical wound in the midst of a combat –30 or battle.
 
 Skill Use: Full Action.
 
-125
-
 <!-- page 127 -->
 
 #### SPECIAL USES FOR MEDICAE
@@ -3090,8 +2850,6 @@ The Medicae Skill can also be used to diagnose disease and other ailments, both 
 CHEM USE
 
 The Medicae Skill can be used to cover a character’s understanding of drugs, poisons, chemicals, and toxins. A Skilled chymist can create and identify such compounds, as well as know how best to use them either for medicinal effects or in combat against their enemies. Chem-Use is also useful in diagnosing those suffering from toxins and poisons or finding antidotes to treat them. Applying Poisons and Chemicals: Particularly virulent or dangerous chemicals might require a Medicae Test to administer or apply to a weapon. This test is usually challenging, and failure by four or more Degrees may indicate that something has gone seriously wrong with the dosage or application and the applicant suffers the adverse effects of the chemical or poison. Crafting: Medicae can be used to make all kinds of drugs and poisons, from animal venom and healing unguents to Stimm and Spook. The time, difficulty, and materials it takes to create these items are greatly dependent on their complexity, the kind of lab the character has, and their access to recipes or assistance. See the Crafting sidebar on page 115 for the kinds of things that can be created using Medicae. Antidotes: A chymist may manufacture an antidote if they can identify the poison or toxin and have the right materials on hand. To create an antidote, the character must have a sample of the poison in question or a sample of blood from the person he is trying to treat. The character must also have at least a basic medikit. He then makes an Extended Test requiring a number of Degrees of Success set by the GM depending on the strength of the poison; as a guideline this can be 4 for weak poisons, 7 for average poisons and 10 for strong poisons. Success nets 2d10 doses of antidote for that specific poison. Creating an antidote takes 1d10 hours. The GM can modify these Tests depending on the materials available (granting bonuses for labs and assistants).
-
-126
 
 <!-- page 128 -->
 
@@ -3139,8 +2897,6 @@ Navigating with the aid of extensive charts or the +20 Astronomicon. +10 Navigat
 
 Skill Use: 1 minute for simple location; 1d5 hours for plotting courses or routes.
 
-127
-
 <!-- page 129 -->
 
 ## OPERATE (AGILITY)
@@ -3164,8 +2920,6 @@ Skill Use: Half Action.
 #### SPECIALISATIONS
 
 These are some of the vehicles that can be piloted by Operate (Surface). Bike: Powered bikes such as those used by the Adeptus Astartes or the Adeptus Arbites as well as any two wheeled powered vehicle. Hover/Skimmer: Landspeeders, suspensor platforms, and vehicles which hold themselves aloft with rockets, jets, or anti-grav engines but are not true aircraft. Tracked: Tracked vehicles from the humble Chimera to the mighty Land Raider; includes most kinds of tanks used by the Imperium. Walker: Vehicles which use legs rather than wheels or jets to move such as Imperial Guard sentinels and Eldar War Walkers.
-
-128
 
 #### AERONAUTICA
 
@@ -3243,15 +2997,11 @@ Approximate direction of the phenomena or Two creatures.
 
 Rough location of the Warp creatures or beings Three affecting the Immaterium. Four Exact position of the creatures or psykers present.
 
-129
-
 <!-- page 131 -->
 
 ## SCHOLASTIC LORE (INTELLIGENCE)
 
 Aptitudes: Intelligence, Knowledge All Scholastic Lore Skills represent information that a Guardsman would need to learn in a formal setting or institution of learning, whether from a knowledgeable mentor, an organisation, or even the careful study of rare tomes. Unlike Common Lore, this information is not readily available to the average inhabitant of a planet, while unlike Forbidden Lore, it is not forbidden or proscribed. Scholastic Lore has several Specialisations (see page 113). These Specialisations are as follows: Astromancy: A knowledge of stars, singularities, and the worlds around them, as well as theoretical understanding of how to use telescopes, astrolithic charts, and the like. Beasts: An understanding of the genus and families of animals and familiarity with the characteristics and appearance of many semi-sentient creatures. Bureaucracy: A familiarity with the rules and regulations involved with governments, particularly the Adeptus Administratum, and their many and varied departments, bureaus, and policies. Chymistry: A knowledge of chemicals, their alchemical applications in a number of uses, and their prevalence or scarcity throughout the Imperium. Cryptology: An understanding of codes, ciphers, cryptographs, secret languages, and numerical keys. This may be used to either create or decipher encryptions. Heraldry: A grasp of the principles and devices of Heraldry, as well as a knowledge of the most common seals and heraldic devices used by the Imperium’s most noble houses and families. Imperial Warrants: Information concerning the establishment, legal scope, and use of the warrants granted to Rogue Traders, as well as the best known and dynastic warrants of the Imperium. Imperial Creed: An understanding of the specific rituals and practices of the Ecclesiarchy, from the traditional construction of their temples to specific points from its texts. This information may be used to conduct the rituals for others. Judgement: Knowledge of the proper punishments for the myriad of crimes and heresies punishable by Imperial law. Legend: Going beyond archaic knowledge, this encompasses momentous portions of Imperial history, such as the Dark Age of Technology, the Age of Strife, the Great Crusade, and the Horus Heresy, retold in the form of epic, apocryphal fables. Navis Nobilite: Lore concerning the family trees, contracts, and histories of the great houses of the Navigators. Numerology: An understanding of the mysterious link between numbers and the physical universe, from catastrophe theory to the Sadleirian litany. Occult: An understanding of occult rituals, theories, and superstitions, as well as the better-known mystical uses of occult items. Philosophy: Knowledge concerning the theories of thought, belief, existence, and other intangibles. As it also includes logic and debate, it may be used for argument or creating philosophical works. Tactica Imperialis: The theories of the Tactica Imperialis, as well as other systems of troop deployment and battle techniques used by the
-
-130
 
 Imperium. This knowledge may be used to devise a battle plan or deduce the likely flow of war fought by Imperial forces. The GM can call a player to use the Scholastic Lore Skill when: • He wishes to recount legends from mankind’s past. • He wishes to know what a Standard Template Construct is. • He wishes to understand an obscure ruling made by a Judge of the Adeptus Arbites. • Decipher the complex legal relationship between an Imperial Governor and the local Administratum representative. • He seeks to identify a rare beast. • He is making a philosophical argument.
 
@@ -3309,8 +3059,6 @@ Palming a key on a table while others are not paying +10 attention to you. +0 Pi
 
 Skill Use: Half Action, or Free Action with an additional –10 penalty.
 
-131
-
 <!-- page 133 -->
 
 ## STEALTH (AGILITY)
@@ -3352,8 +3100,6 @@ A character can use the Survival Skill to follow the signs left by his quarry, a
 WRANGLING
 
 Characters can tame, train, and potentially ride animals they encounter in their travels, from Spine-Hounds to the noble warhorse breeds. Both taming and training beasts are Extended Tests, the duration of which is determined by the nature and temper of the creature involved. Once an animal has been broken to its master’s will—or at least formed a partnership for particularly strong-willed beasts—directing it or issuing commands is a Half Action. Wild animals, or those trained for hostility and aggression, can have their Disposition changed by one level for every two Degrees of Success, up to a maximum of three levels by a Full Action use of this Skill. GMs may impose penalties for animals that have been particularly well trained or those with uncommon Willpower and Intelligence. Wrangling is of no use against cyber or psy-bonded animals, nor against any xenos with true sentience.
-
-132
 
 <!-- page 134 -->
 
@@ -3403,15 +3149,11 @@ DEMOLITIONS
 
 Tech-Use can be used to determine the effectiveness of explosive devices, which is greatly dependent upon the Skill with which they are placed. Success on a Tech-Use Skill Test indicates a character has successfully planted an explosive charge, set with the trigger of his choice. Possible triggers are only limited by a character’s imagination, and can include trip wires, timers, proximity sensors, or remote activators. Failure indicates that the explosives will fail to go off when triggered, though the character does not know this until the time of activation. Four or more Degrees of Failure indicate the character has set the device off prematurely and it explodes while being set! Some tasks, such as rigging a building for demolition or bringing down a massive suspension bridge, require an Extended Test. The GM will set difficulty and duration depending on the extent of the undertaking. When placing explosives, make sure to note the total Degrees of Success and the die roll, as it might be used in an Opposed Test if someone attempts to defuse a character’s hard work. Defusing charges also falls under the Tech-Use Skill. Make an Opposed Test against the Tech-Use Skill Test of the individual who set the explosives. Winning the test indicates that the bomb has been diffused. Simple failure means that while the charge has not been disarmed, neither has it gone off. Four or more Degrees of Failure indicate the character has set off the device, suffering the consequences of the explosion. Defusing multiple charges or complex trigger mechanisms might require an Extended Test, as determined by the GM.
 
-133
-
 <!-- page 135 -->
 
 ## TRADE (INTELLIGENCE)
 
 Aptitudes: Intelligence, General Trade Skills allow the Guardsmen to create things, from contracts to starships. They can identify the work of particularly famous or infamous craftsmen, or recall information concerning items of their trade. Trade Tests can represent the work of hours, weeks, or months depending on the complexity of the task at hand. However, Tests that involve the examination of an item to recall information require a Full Action.
-
-134
 
 Archaeologist: Used to locate, examine, and analyze ancient ruins and artifacts. Armourer: Used to design, upgrade, and forge weaponry, from personal arms to starship batteries. Astrographer: Used to create two and three-dimensional representations of stellar locations and warp routes. Chymist: Used to create poisons, drugs, and a wide variety of other compounds. Cryptographer: Used to create or decode ciphers, codes, and other puzzles. Cook: Used to cook meals and determine if scavenged food is edible. Explorator: Used in the exploration of unknown stellar regions. Linguist: Used to learn or decipher new languages, both spoken and written. Remembrancer: Used to recount events in a variety of art forms, from sculpture to poetry. Scrimshawer: Used to inscribe patterns, text, and art onto materials. Shipwright: Used to design, upgrade, and create void-capable vessels. Soothsayer: Used to “foretell” the future by a number of interpretative arts, though its effectiveness is suspect. Technomat: Used to maintain and repair technological devices, but through rote memorization rather than true understanding. Voidfarer: Used in the day-to-day operation, logistics, and defence of starships.
 
@@ -3436,8 +3178,6 @@ Skill Use: Variable depending on task and complexity.
 ## Chapter V: Talents and Traits T
 
 o survive and triumph on the battlefields of the Imperium requires truly exceptional individuals; men and women who stand head-and-shoulder above their peers to lead the Emperor’s armies into glorious battle. It is not enough to merely know how to fire a lasgun or command a squad to charge into battle; a true commander must rise above the rank-and-file, showing himself to be unique and exceptional. This is the role that Talents play within ONLY WAR, marking the player characters as individuals amongst the endless ranks of the Imperial Guard. Talents are special abilities and proficiencies that a character possesses either through their intrinsic nature or through the application of constant use and experience. This is in contrast to Skills which represent abilities gained by learning or training. A Talent is an ability which a character is either capable of or is not, whereas a Skill is something that they can be better at by degrees. When a character deflects an impossible blow with his power sword, falls from an extreme height
-
-136
 
 without taking harm, or predicts the future using cold hard logic he is using Talents. On the harsh battlefields of the 41st Millennium, the right Talents can make the difference between a glorious victory for the Imperium or a crushing defeat at the hands of the enemies of man.
 
@@ -3472,8 +3212,6 @@ Weapon-Tech Tech Use +10, Int 40 Intelligence Tech Increase potency of advanced 
 Not all Talents are created equal, and some are unashamedly better than others. For this reason all Talents are divided into three levels, or tiers, rated one to three, with one being the weakest and three being the most powerful. Tiers primarily exist to price Talents, as higher tier Talents have a greater
 
 cost. In addition, higher tier Talents are more likely to have prerequisites than lower tier Talents. When selecting Talents, a character can choose any Talent from any tier. However, he should be mindful that some Talents have prerequisites. A character must meet the prerequisites before he takes the Talent.
-
-137
 
 <!-- page 139 -->
 
@@ -3525,8 +3263,6 @@ Whirlwind of WS 40 Weapon Skill Finesse Make one attack for each melee opponent.
 
 †Denotes Specialist Talent.
 
-138
-
 <!-- page 140 -->
 
 Table 5–3: Tier 3 Talents
@@ -3575,8 +3311,6 @@ specifically listed in the Peer specialisations, a character could still choose 
 
 Several Talents require the Player Character to possess a prerequisite before their selection. This represents a certain innate ability level required to employ specific Talents, or a Skill or other Talent necessary to access more advanced capabilities. These prerequisites may take the form of Skills, Talents, Aptitudes, Characteristic scores, or even special abilities.
 
-139
-
 <!-- page 141 -->
 
 ## Talents B
@@ -3598,8 +3332,6 @@ Tier: 2 Prerequisite: Intelligence 35, Tech-Use, Trade (Armourer) Aptitudes: Int
 #### ARMS MASTER
 
 Tier: 3 Prerequisite: Weapon Skill 40, Ballistic Skill 40, Weapon Training (any two) Aptitudes: Weapon Skill, Ballistic Skill The character is a true master of weapons and there is practically nothing he cannot pick up and use with ease, from autoguns to plasma pistol or chainswords to shock mauls. When the character uses a weapon
-
-140
 
 he is untrained in, he only suffers a –10 penalty, rather than a –20. The only exception to Arms Master are exotic weapons, which are so unusual or rare that they always require their own weapon training Talents to use without penalty, and gain no bonus when combined with this Talent.
 
@@ -3653,8 +3385,6 @@ Tier: 1 Prerequisite: Intelligence 40 Aptitudes: Leadership, Fieldcraft The char
 
 Tier: 2 Prerequisite: Weapon Skill 30 Aptitudes: Weapon Skill, Defence The character’s weapon seems to be everywhere at once, keeping many more opponents at bay in close combat than would seem possible. Opponents fighting the character in hand-to-hand combat gain no bonuses for Ganging Up (see page 253).
 
-141
-
 <!-- page 143 -->
 
 #### COMBAT SENSE
@@ -3676,8 +3406,6 @@ Tier: 2 Prerequisite: Weapon Skill 50 Aptitudes: Weapon Skill, Finesse The chara
 #### CRUSHING BLOW
 
 Tier: 3 Prerequisite: Weapon Skill 40 Aptitudes: Weapon Skill, Offence The character has the ability to focus their entire body into close combat attacks. The character adds half their Weapon Skill Bonus rounded down to Damage they inflict in melee.
-
-142
 
 #### DEADEYE SHOT
 
@@ -3719,8 +3447,6 @@ Unlike other Talents, this Talent does not cost any experience points to purchas
 
 Tier: 2 Prerequisite: None Specialisations: (each single exotic weapon) Aptitudes: Intelligence, Finesse The character is trained to use a particularly obscure type of weapon, allowing them to use armaments few others have ever seen. Weapons requiring this unique Talent are noted in their armoury descriptions. When a character attempts to use a weapon for which he does not have the correct Weapon Training Talent, he suffers a –20 penalty to any relevant Weapon Skill or Ballistic Skill Test. Unlike other kinds of weapons training, this Talent applies only to a single weapon and not a class of weapons.
 
-143
-
 <!-- page 145 -->
 
 #### EYE OF VENGEANCE
@@ -3742,8 +3468,6 @@ Tier: 1 Prerequisite: Ferric Lure Implants, Mechanicus Implants Aptitudes: Willp
 #### FORESIGHT
 
 Tier: 2 Prerequisite: Intelligence 30 Aptitudes: Intelligence, Knowledge Logic and analysis do for the character what animal entrails and the bones claim to do for the superstitious masses. By careful consideration of all the possible consequences and examination of all evidence and information, the character can identify the best path for success. By spending ten minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test or a Skill Test based on Intelligence.
-
-144
 
 #### FRENZY
 
@@ -3783,8 +3507,6 @@ Tier: 1 Prerequisite: None Specialisations: Sight, Sound, Smell, Taste, Touch Ap
 
 Tier: 2 Prerequisite: Ballistic Skill 40, Agility 40 Aptitudes: Ballistic Skill, Finesse The character’s prowess with ranged weapons is such that they can still fire accurately without their eye behind the sights. As a Full Action, the character may both move up to their Full Move rate and make a single attack with a ranged weapon. This attack can only be a single shot and may not be a semi- or full-automatic ranged attack. Characters with the Two-Weapon Fighting Talent may use this Talent with Hip Shooting to make two single shots, if they are armed with a ranged weapon in either hand.
 
-145
-
 <!-- page 147 -->
 
 #### HOTSHOT PILOT
@@ -3802,8 +3524,6 @@ Tier: 2 Prerequisite: Ballistic Skill 40 Aptitudes: Ballistic Skill, Finesse The
 #### INSPIRE WRATH
 
 Tier: 2 Prerequisite: Air of Authority Aptitudes: Fellowship, Leadership The character’s personal vitriol and bitter hatred is so ingrained in his being that he can inspire the same hate in others. As a Full Action, the character can make a Charm Test to grant the effects of the Hatred Talent to their Squad, or any people in their immediate vicinity. Success on the Test grants the Hatred Talent to the listeners (with the object of hate chosen by the character) for the duration of an encounter. Listeners can resist the effects of the character’s speech (and therefore not be burdened with his chosen hatred) by passing an Opposed Willpower Test against the character’s Charm Skill Test. Inspire Wrath affects a number of people up to 10 times the character’s Fellowship, which can be increased with the use of the Master Orator Talent as normal. Both players and GMs should bear in mind, however, that once a crowd has been inspired to hatred or mindless anger, the effects can be unpredictable and are seldom exactly as the character intends.
-
-146
 
 #### INTO THE JAWS OF HELL
 
@@ -3863,8 +3583,6 @@ Tier: 2 Prerequisite: Maglev Coils/Mechanicus Implants Aptitudes: Intelligence, 
 
 Tier: 2 Prerequisite: Ballistic Skill 35 Aptitudes: Ballistic Skill, Finesse The character’s steady hand and eagle eye allows him to keep crosshairs steady on any target, regardless of range. Distance is no protection against the character’s marksmanship and he suffers no penalties for Ballistic Skill Tests at long or extreme range.
 
-147
-
 <!-- page 149 -->
 
 #### MASTER CHIRURGEON
@@ -3882,8 +3600,6 @@ Tier: 3 Prerequisite: Inspire Wrath Aptitudes: Fellowship, Leadership The charac
 #### MASTERY
 
 Tier: 3 Prerequisite: Rank 4 in Selected Skill Specialisations: Any Skill Aptitudes: Intelligence, Knowledge The character has become a consummate master of a single Skill and can perform feats with it that would baffle lesser men. The character may spend a Fate Point to automatically pass a Skill Test with his chosen Skill, provided the final modifier to his Skill Test is 0 or better. In addition to simply passing the Test, the character will pass it by a number of Degrees of Success equal to the Characteristic Bonus of its associated Characteristic. This Talent may be taken more than once, each time for a different Skill.
-
-148
 
 #### MECHADENDRITE USE
 
@@ -3927,8 +3643,6 @@ Tier: 2 Prerequisite: None Aptitudes: Perception, Fieldcraft The character knows
 
 Tier: 1 Prerequisite: Fellowship 30 Specialisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Ecclesiarchy, Chartist Captains, Imperial Guard, Imperial Navy, Inquisition, Navigators, Officio Assassinorum, Planetary Defence Force, Planetary Governors or Warlords, Rogue Trader, Schola Progenium, Scholastica Psykana Aptitudes: Fellowship, Social The character knows how to deal with a particular social group or organisation. The character gains a +10 bonus to all Fellowship Tests when interacting with this chosen group and at the GM’s discretion may call upon them for favours from time to time. The GM and player may agree to award this Talent when appropriate to the adventure or campaign, though the character must still pay the experience cost for the Talent as normal. This Talent may be awarded multiple times for the same group, in which case it should be listed as Peer (X), with X equalling the number of times the Talent has been awarded. This can be used to represent groups who particularly like the character and may even be staunch allies. In game terms, the penalty to Fellowship Tests increases to +10 times X.
 
-149
-
 <!-- page 151 -->
 
 #### POLYGLOT
@@ -3950,8 +3664,6 @@ Tier: 2 Prerequisite: Autosanguine Implants, Mechanicus Implants Aptitudes: Toug
 #### PSYCHIC POWER
 
 Tier: 1 Prerequisite: Psyker Specialisations: See Chapter VII: Psychic Powers Aptitudes: Willpower, Psyker Either through training or natural development, the character has learned an additional Psychic Power. This power must be selected from one of the powers presented in Chapter VII: Psychic Powers. The Experience cost and requirements for Psychic Powers are not the same as other Talents, and can instead be found in the individual Psychic Power entries in Chapter VII: Psychic Powers.
-
-150
 
 #### QUICK DRAW
 
@@ -4015,8 +3727,6 @@ Tier: 1 Category: Weapon Skill 30 Aptitudes: Weapon Skill, Finesse The character
 
 Tier: 2 Prerequisite: Weapon Skill 30 Aptitudes: Weapon Skill, Finesse The character’s ability with weapons is legendary, allowing him to attack with amazing speed in melee. A Player Character with this Talent may make the Swift Attack Combat Action (see page 248).
 
-151
-
 <!-- page 153 -->
 
 #### TAKEDOWN
@@ -4034,8 +3744,6 @@ Tier: 1 Prerequisite: Intelligence 30 Aptitudes: Intelligence, Tech Either throu
 #### THUNDER CHARGE
 
 Tier: 3 Prerequisite: Strength 50 Aptitudes: Strength, Offence The character charges into combat using his body as an additional weapon to push foes away or to the ground. Driven by his rage and momentum, the impact of such a charge can knock a foe flying or bring them to their knees. When the character makes a Charge Action, he can barrel through foes to get to his target. Make an Opposed Strength Test between the character and each foe in his way (i.e. each foe his charge would take him past or through). Those that fail are knocked to the ground. Once the character has Tested to knock down those in his way, he may complete his Charge and make his attacks against his intended target.
-
-152
 
 #### TOTAL RECALL
 
@@ -4091,8 +3799,6 @@ Tier: 1 Prerequisite: None Specialisations: Bolt, Chain, Flame, Heavy, Las, Laun
 
 Tier: 2 Prerequisite: Weapon Skill 40 Aptitudes: Weapon Skill, Finesse When facing massed opponents in combat, the character becomes a whirlwind of death, moving, hacking, gutting, and beheading with ceaseless fury. When attacking more than one foe in close combat, the character may make one melee attack for each foe he is facing, up to a maximum equal to his Weapon Skill Bonus. Each additional attack beyond the first counts as a Free Action, but cannot be combined with any other Talents or abilities which would grant extra attacks or hits (i.e. Lightning Attack, Furious Charge, etc.). The character may choose in which order he attacks his opponents.
 
-153
-
 <!-- page 155 -->
 
 ## Traits S
@@ -4122,8 +3828,6 @@ A creature with this Trait is animalistic, tending to behave instinctively rathe
 #### BLIND
 
 Blind creatures automatically fail all Tests based on vision and automatically fail all Ballistic Skill Tests. Such creatures take a –30 penalty to Weapon Skill Tests and most other Tests that ordinarily involve or are benefited by vision. Note that this Trait indicates not only that the creature cannot see but that it also has no other senses which would provide the same benefit as eyes. The Blind Fighting Talent reduces the penalty to Weapon Skill Tests as normal for Blind creatures, from –30 to –15.
-
-154
 
 Table 5– 4: Traits
 
@@ -4211,8 +3915,6 @@ Creatures with this Trait have a limited capability for flight, flying no higher
 
 Incorporeal creatures are insubstantial and weightless, able to pass through solid objects such as walls and weapons. An incorporeal creature gains a +30 bonus on Stealth Tests due to their ability to merge with objects and the fact they make practically no sound when they move. Incorporeal creatures gain the Hoverer (6) Trait. An incorporeal creature is also immune to normal weapons—they simply pass through its body as if it wasn’t there. Daemons, psychic powers, warp creatures, other incorporeal creatures, and opponents armed with force weapons may all injure an incorporeal creature normally. An incorporeal creature can’t normally affect the mortal world, and thus can’t damage non-incorporeal opponents unless it has a suitable special ability or Talent. Creatures with the Incorporeal Trait can damage other creatures with the Incorporeal Trait normally. Certain devices can keep an incorporeal creature at bay, most notably the Gellar Field of a spaceship. Creatures with this Trait cannot pass through such a field.
 
-155
-
 <!-- page 157 -->
 
 #### MACHINE (X)
@@ -4234,8 +3936,6 @@ The Cyber-mantle is a framework of metal, wires, and impulse transmitters bolted
 Cradled within the cyber-mantle is a power unit known as the Potentia Coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs to bulky electrical galvinators. CRANIAL CIRCUITRY
 
 Cranial circuitry is a series of linked processors, implants, and cortical circuits that enhances mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself.
-
-156
 
 #### MULTIPLE ARMS (X)
 
@@ -4291,8 +3991,6 @@ Creatures with this Trait heal very quickly. Each Round, at the start of its Tur
 
 Creatures come in one often different size categories, as shown on Table 5–6: Size. Size affects movement, how well the creature can hide and move undetected, and how easy or hard it is to strike in combat. When calculating movement, apply the size modifier first, and then other modifiers from other Traits or Talents (such as Quadruped). For the purposes of comparison, a human is a Size (4) creature. Note that a creature’s movement cannot be reduced to less than 1.
 
-157
-
 <!-- page 159 -->
 
 #### SONAR SENSE
@@ -4318,8 +4016,6 @@ Sturdy creatures are hard to move and thus gain a +20 bonus to Tests made to res
 #### TOUCHED BY THE FATES (X)
 
 The creature or NPC has a number of Fate Points shown in parentheses (X). It may use these Fate Points in exactly the same way as Player Characters and may even burn a Fate Point to survive death and destruction at the GM’s discretion. The rules for Righteous Fury also apply to this creature or NPC.
-
-158
 
 ## TOXIC (X)
 
@@ -4359,8 +4055,6 @@ RANGED WEAPONS • MELEE WEAPONS • ARMOUR • DRUGS, CONSUMABLES, TOOLS, AND G
 
 he Departmento Munitorum issues every member of the Imperial Guard a standard kit. This provides every soldier with the necessities needed to function as an effective member of the vast fighting force. Of course, this basic equipment provides exactly what is necessary and nothing more. Many Guardsmen find themselves hounding after additional gear and supplies to make their time on the hostile worlds of the galaxy more easy. Many go to extraordinary means to acquire additional gear. For some, this is accomplished through battlefield commendations and evidence of extreme competency during training, which can see them chosen to perform a special role within their unit or grouped together into a specific unit with other Guardsmen who show the same talents. For others, they might rely upon less savoury means to make
 
-160
-
 certain that they have the equipment they feel is necessary to function within a warzone. Of course, any gear is subject to inspection by officers and Commissars, who may frown upon and punish individual eccentricities, and few Guardsmen want to end up on the wrong side of their Commissar’s bolt pistol. Soldiers are also expected to maintain their gear to rigorous standards and all regimental standard issue equipment can be subject to frequent inspections. This section presents a broad range of equipment that may become available to members of the Imperial Guard. Starting characters begin with a standard regimental kit, as described on page 163. The contents of this kit may vary based upon the nature of their home world, the conditions of their deployment, what type of unit they are a part of, and what specific battlefield role they have been trained to perform. The process of acquiring further gear is dependent upon battlefield conditions, planet of origin, mission parameters, and regimental proclivities. Of course, as characters gain in fame and grow increasingly familiar with the nature of their environs, they may develop new ways to ensure that they have access to the gear they feel necessary for their battlefield missions.
 
 <!-- page 162 -->
@@ -4372,8 +4066,6 @@ ach regiment of the Imperial Guard includes a substantial number of soldiers equ
 ## LOGISTICS
 
 An Imperial Guardsman is a sworn servant of the God- Emperor. His life is the Imperium’s to spend in whatever way his commanders see fit. In the same vein, a Guardsman does not own any of his gear. Instead, it is all entrusted to his care by the Departmento Munitorum. Because of this, a soldier in the Imperial Guard cannot be expected to purchase new equipment or to receive special compensation in exchange for his service. At least, that is how the system is intended to work. In practical terms, things function slightly differently. Every soldier is issued a standard kit that is consistent with the gear provided to all members of his regiment. In addition, specialist gear is provided to soldiers who have particular responsibilities. This might include a special or heavy weapon, tools required for a specific responsibility, or even gear that is appropriate for a specific mission or environment. Once equipment is issued, soldiers are fully responsible for maintaining it and returning it, when requested, in fully operational condition. Any gear lost or damaged through the course of training or conflict must be fully justified to regimental command. The consequences for unacceptable losses can be unpleasant. Often, characters may wish to acquire gear that is outside of the normal mission specifications. Sometimes this may simply be to have the best possible equipment for the situation. Other times, something might land in their lap with little explanation. The galaxy is enormous, and there are countless battlefronts with similar or even identical names. The adepts of the Departmento Munitorum may make clerical errors and deliver something entirely inappropriate. If the gear is assigned through official channels to a unit, then that group must assume full responsibility for it. However, if the goods are delivered without a paper trail, then the characters might be able to exploit it for their own purposes. For game purposes, any equipment—whether acquired through legitimate or underhanded means—apart from the standard kit falls under the umbrella of the Logistics system. This includes gear issued to specialists as well as equipment specific to a mission—including non-standard gear that a Player Character might requisition, even if high command believes it falls outside of mission requirements. Sometimes characters may choose to work the system, but other times an unexpected piece of equipment may reach them through fortuitous circumstances. In either case, their bounty might be used for their own purposes or it might be used to barter for something else that they need. The Guardsmen’s squad begins the game with a Logistics Rating of 10. This rating may be increased in two ways. Players may purchase the Munitorum Influence Talent that increases their Logistics Rating by +5 at a time (see page 149). In addition, Logistics may be awarded as a situational modifier for completing objectives on the battlefield. Essentially, as the squad’s fame increases, its reputation improves and others within the camp become more willing to accommodate their unusual requests. Conversely, particularly disastrous missions may cause a squad’s Logistics Rating to decrease. Any such awards or penalties to Logistics are subject to the Game Master’s discretion, but should seldom exceed a gain or loss of more than 5 points.
-
-161
 
 <!-- page 163 -->
 
@@ -4392,8 +4084,6 @@ Unfortunately, not every piece of gear is readily available to the characters at
 Table 6-1: Logistics Rating
 
 Logistics Rating Examples 5 Green Recruit 10 Enlisted Soldier 15 Low Rank Non-Commissioned Officer 20 Squad Rank Non-Commissioned Officer 25 Senior Squad Rank Non-Commissioned Officer 30 Platoon Officer 40 Company Command Officer 50 Senior Officer or Commissariat 70 Regimental Officer 90 Battle Zone Command 100 Salient Command 120+ Crusade Command
-
-162
 
 in conjunction with the Logistics system to determine what equipment the characters can obtain and the status associated with that gear. All equipment, including armour and weapons, has an Availability ranking. When a character attempts to acquire an object, this ranking plays a key factor in whether or not he is able to obtain it. The Availability listed for any given item is based upon standard conditions. Note that there are a variety of different situational modifiers that can affect the Availability of a given piece of equipment. As a consequence, an item that is commonly available within one battle zone might be substantially rarer in another. Note that Availability is a moot point for the Guardsmen’s standard kit and for equipment that is specifically issued for a mission. Standard Regiment Guardsman Kit (see page 163) should almost always be available, as maintaining this equipment is one of the regiment’s highest priorities. Mission Assignment Gear is subject to situational Tests as described on page 165. Availability becomes an issue for additional gear that the characters attempt to acquire, including duplicates of items present in their standard or mission specific kits. When calculating the difficulty of the Logistics Test to acquire an item, characters should consult Table 6–2: Availability by Front Conditions. There are four cumulative bonuses to consider. Initially, the difficulty is calculated based upon the number of troops deployed to the front. Characters should consider the number of units deployed to the area and cross reference that with the item’s Availability to determine an initial difficulty. Next, the amount of time that the front has been active, as well as the amount of time that the unit has been deployed to the front must be considered. Some Imperial warzones have been actively engaged for centuries, or even millennia, while others are newly formed. As troops spend additional time within a given warzone, they learn more of its complexities as well as learning whom to contact for unusual gear. Next, the current conditions must be considered. If the Imperium is not faring well within a warzone, shipments may
 
@@ -4419,13 +4109,9 @@ Difficulty by Number of Troops Availability Company or Less Single Regiment Mult
 
 Time Spent in Front Modifier Less than 3 Months Difficult (–10) 3–6 Months Challenging (+0) 6–12 Months Ordinary (+10) 1–5 Years Routine (+20) 5+ Years Easy (+30) Front Active Modifier Less than 3 Months Difficult (–10) 3–6 Months Challenging (+0) 6–12 Months Ordinary (+10) 1–5 Years Routine (+20) 5+ Years Easy (+30) War Conditions Modifier Losing Badly Very Hard (–30) Faltering Hard (–20) Violent Impasse Difficult (–10) Ceasefire Easy (+30) Near Victorious Ordinary (+10) Dominant Routine (+20)
 
-163
-
 <!-- page 165 -->
 
 Because this equipment is predetermined by their regiment, individual characters have no opportunity to customise it. Unless the soldier is transferred to another regiment, the contents of this kit remain largely fixed for the entirety of his career. Some characters may view this as a substantial detriment. They might prefer to adapt their combat techniques based upon circumstance or their own development, leaving them feeling quite limited by the constraints of the standard kit. Nevertheless, this is the nature of service in the Imperial Guard. Of course, there are things a Guardsman can do about this situation. Ultimately, the standard kit should be viewed as a resource rather than a liability. Any time that a soldier is able to access a fortified military encampment, that character can fully resupply his kit from the regiment’s stores. Of course, this is subject to Game Master discretion. If a character goes through three lasguns a day for several days, there are likely to be some inquiries from his commanding officer, the base quartermaster, and the local Tech-Priests. While a reasonable explanation might resolve the issue, the consequences could be severe if one is unavailable. In the same way, this may offer a more pragmatic soldier an opportunity to acquire alternative gear—especially if he happens to be in a base where there are members of other regiments stationed. When members of those other regiments resupply their standard kit, there are certainly ample opportunities to engage in trade with them. In this way, a character might obtain an alternative model of weapon, variant gear, or even field rations that are different enough to be considered a delicacy. A handy supply of such goods could even be more useful when the character engages in trading with other regiments at a future date. At the same time, player characters are ultimately responsible for the maintenance and care of all items that are part of their standard kit. Any time that they do need to requisition a replacement item, they must fill out the necessary paperwork. As with any such paperwork, doing so runs the risk of excess scrutiny from a superior officer, with all of the potential consequences that entails. Losing or damaging equipment—or having it stolen—can have unpleasant consequences. Furthermore, some characters may be issued standard kit that they never actually use. For example, every character is issued his regiment’s standard model of lasgun. This includes specialists who might always wield another weapon, such as a meltagun or a grenade launcher. While they are unlikely to ever take the lasgun out of their footlocker, they must still maintain that weapon and have it prepared for inspection at all times. This is part of standard Imperial Doctrine. The characters must be prepared for all circumstances. As a consequence, if they neglect to perform the maintenance rituals on these secondary or tertiary pieces of equipment, this could attract the attention of their superior officers. However, for practical purposes, this means that any piece of gear that is part of their Standard Regimental Kit is always an option for every character to fall back upon. Even if a highly specialised, well-loved, and combat proven piece of equipment is destroyed, the character may resort back to the trusty lasgun
-
-164
 
 or flak armour that served him faithfully through his earliest years. In this way, a member of the Imperial Guard should always have the most basic gear necessary to be combat effective. While these choices might not be their first option, they are always an available choice that should enable them to continue their service to the God-Emperor. Similarly, this means that ammunition for such standard equipment should seldom be an issue. Unless the characters are assigned to a mission far from Imperial support, they should be able to quickly resupply at a moment’s notice. A visit to the base’s supply depot should be a part of each soldier’s standard procedure upon returning from assignment and before embarking upon one. In this way, every soldier should be ready to embark upon a mission with little notice. Because this standard kit offers both a resource and a responsibility, it is crucial that the Game Master and the players seriously consider all of the components at the very beginning of the campaign. When selecting or creating a regiment, overdoing the contents of the kit might create a scenario where the characters are seldom challenged by objectives as they always have ample supplies for every imaginable conflict. An excessively expansive kit might also require that the characters spend far too much of their down time simply performing the routine series of rituals necessary to keep their gear in proper working order. In contrast, a kit that includes too little gear—say, just a laslock, a combat knife, and primitive armour—might leave the characters entirely too focused upon constantly acquiring and replacing their equipment. Instead of preparing for
 
@@ -4446,8 +4132,6 @@ Table 6-3: Mission Assignment Logistics Modifiers
 War Conditions Modifier Losing Badly Very Hard (–30) Faltering Hard (–20) Violent Impasse Difficult (–10) Ceasefire Easy (+30) Near Victorious Ordinary (+10) Dominant Routine (+20) Mission Importance Modifier Routine Difficult (–10) Minor Challenging (+0) Important Ordinary (+10) Vital Routine (+20)
 
 When the characters are briefed about their mission, their commanding officer should indicate any Mission Assignment Gear as part of the briefing. When running a published scenario, a list of the appropriate equipment is included as part of the relevant scene. Otherwise, Game Masters must devise a list of the specific equipment issued. Suggestions are outlined below, but ultimately, the final distinction about what should be included in this list is subject to the Game Master’s discretion. For more information regarding the various types of missions, refer to Chapter IX: The Game Master, page 296. Once the characters have been issued a list of their expected Mission Assignment Gear by their commander, they can go about the process of acquiring it. In every regiment, and on every battlefront, the process of distributing gear is different. Some regiments use scribes who meticulously record every item that is shipped to them by the Departmento Munitorum, and the Guardsmen must stand in a monolithic line, waiting for their turn to put in their request for equipment; while in other regiments, equipment sent from the Departmento Munitorum may simply be thrown into an immense pile through which greedy soldiers rifle for the best gear. To represent the requisition of Mission Assignment Gear in any of the myriad situations the Guardsmen should find themselves in, one of the squad members should make a Logistics Test. This is typically an Ordinary (+10) Logistics Test. However, extenuating circumstances can modify this difficulty. Refer to Table 6-3: Mission Assignment Logistics Modifiers for situational changes. Note that the Availability of any equipment included in the Mission Assignment Gear does not affect the difficulty of this Test. The commanding officer is presumably familiar with the base’s resources, so is deliberately assigning the relevant gear to the squad. Some Game Masters might choose to develop the personality of the NPCs who work in the base’s supply depot. In such a case, they can apply discretionary modifiers as appropriate to the character’s personality and past interactions with the Player Characters. Once all modifiers have been applied, the characters should compare the results of their Logistics Test with Table 6–4: Mission Assignment Logistics Results. If appropriate, they must then make any indicated rolls upon Table 6–5: Random Issue Gear. Either exceptional failure or success on the Logistics Test may leave the characters with unexpected supplies as part of their Mission Assignment Gear. In either case, this equipment has not been properly tracked and the characters are not responsible for returning any gear acquired in this manner. Savvy characters might wish to trade anything acquired in this manner with other units stationed at their base, prior to embarking upon their mission. In this way, they might be able to acquire additional appropriate equipment or create a stockpile of reserves against a future disastrous Logistics Test.
-
-165
 
 <!-- page 167 -->
 
@@ -4485,8 +4169,6 @@ After numerous missions, rolls on the Random Issue Gear chart could start to bec
 
 Across the span of the galaxy, there are a huge range of different manufactorums producing goods of vastly disparate grades. Some are equipped with only the crudest of input materials and design techniques, while others are supplied with only the highest quality raw materials and technicians who have undergone the most strenuous of training. Because of this
 
-166
-
 In addition to the listed Mission Assignment Gear, the characters receive two additional items. Roll twice on Table 6–5: Random Issue Gear (with a +10 bonus) to determine what additional gear is issued.
 
 In addition to the listed Mission Assignment Gear, the characters receive two additional items. Roll twice on Table 6–5: Random Issue Gear (with a +20 bonus) to determine what additional gear is issued.
@@ -4521,8 +4203,6 @@ Poor: Lax craftsmanship or poorly balanced work means this weapon inflicts a –
 
 Poor: Badly fitted, designed or damaged, Poor armour is difficult to wear. Characters wearing Poor armour take a –10 penalty to all Agility Tests. Good: Well constructed and better fitting, this armour is easier to wear. Against the first attack in any Round, the armour increases its AP by 1. Best: Finely wrought and perfectly fitted Best armour is like donning a second skin. Best armour weighs half the normal amount and increases the AP by 1.
 
-167
-
 <!-- page 169 -->
 
 ## Weapons
@@ -4532,8 +4212,6 @@ Poor: Badly fitted, designed or damaged, Poor armour is difficult to wear. Chara
 –Captain Garius Septus of the 263rd Maccabian Jannissaries W
 
 eapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of Poor Craftsmanship, all weapons come with the appropriate holster or carrying strap as part of their cost. All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them: Name: What the weapon is called. Class: Describes what class the weapon is, either a Melee, Thrown, Pistol, Basic, Heavy, or Vehicle weapon. Melee weapons can be used in close combat. When using a Melee weapon, you add your SB to the Damage you inflict. Thrown weapons cover anything propelled by muscle power alone and includes knives, axes, spears and the like. Unless they are also classed as Melee, Thrown weapons cannot be used in close combat (or if they are, they count as Improvised weapons). When using a Thrown weapon, you add your SB to the Damage you inflict (with the exception of explosives such as grenades). Pistol weapons are fired one-handed and can be used in close combat. However, when a Pistol is used in close combat, the firer gains no bonuses or penalties to hit for range or targeting equipment. Pistols with the Scatter Quality fired in melee are considered to be firing at Point- Blank range. However, they do not gain a +30 bonus for being at Point-Blank range. Basic weapons normally require two hands, but can be used one-handed with a –20 penalty to hit. Heavy weapons always require two hands and must be braced in some way, usually either on a bipod or tripod but equally it could be a windowsill or sandbag (or the firer’s shoulder in the case of missile launchers) to be fired without penalties. Firing a Heavy weapon without bracing incurs a –30 penalty to hit and prohibits Semi-Auto and Full Auto fire. Vehicle weapons must be mounted either upon a vehicle or as part of a permanent emplacement. These weapons are far too massive to be man-portable. Their complex ammunition feeds, massive scale, and powerful recoil require large support elements, though these are often mounted upon a turret. Range: This number is used to determine how far the weapon can be accurately fired in metres. A weapon’s Short Range is half this number, while its Long Range is double this number (for ranged bonuses and penalties see Chapter VIII: Combat, page 253). Weapons cannot be fired at targets more than four times their range distance away. RoF (Rate of Fire): This tells you if the weapon can be fired either on Semi-Auto or Full Auto and how many rounds or charges it expends when doing so. A
-
-168
 
 weapon’s RoF has three entries to indicate the modes a weapon can be fired in. The first entry indicates whether the weapon can be fired singly (with an S). The second entry indicates whether or not a weapon can be fired semi-automatically, and the number listed describes the number of shots fired when the weapon is used in this manner. Finally, the third entry describes if the weapon can be fired on full automatic, and how many shots are fired when this happens. Any mode in which the weapon cannot be fired is indicated with a “–.” Some weapons can be fired in more than one mode. If this is the case, each of its different Rates of Fire are listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack. Dam (Damage): The Damage the weapon does and the type of Damage it inflicts for the purpose of Criticals (as shown in brackets): (E) Energy, (X) Explosive, (R) Rending, (I) Impact. Pen (Penetration): Reflects how good the weapon is at cutting through armour. When a shot or blow from this weapon hits a target, reduce the target’s Armour Points by the weapon’s Penetration, with results of less than 0 counting as 0 (i.e. the armour provides no protection at all). Then work out Damage as normal. So, for example, if a weapon with a Penetration of 3 hits a target with 5 Armour Points, the target only counts as having 2 Armour Points against any Damage the hit causes. Note that Penetration has no effect on fields, but it does affect cover. Clip: How many rounds/charges the weapon holds when fully loaded.
 
@@ -4581,8 +4259,6 @@ To kill powerful foes often requires fearsome weapons or special rounds with the
 
 Some weapons belch great gouts of flame, igniting anything they strike. If a target of a Flame attack is hit (even if he suffers no Damage), he must succeed on an Agility Test or be set on fire (see page 266). If the target of the Flame attack is a Vehicle, the pilot of the vehicle must make the appropriate Operate Skill Test with a bonus equal to the Vehicle Armour value on the facing hit by the Flame Attack. If the pilot fails, the Vehicle immediately catches fire (see the On Fire! sidebar on page 284).
 
-169
-
 <!-- page 171 -->
 
 Table 6-7: Hallucinogenic Effects
@@ -4628,8 +4304,6 @@ Some weapons, such as whips, are made up from lots of loosely connected segments
 #### FORCE
 
 Force weapons are unique in that they only function properly when wielded by a true psyker, whose mental energies turn these ordinary looking weapons into devices of terrifying power. They can take the form of almost any normal hand weapon such as a sword, axe, halberd, or hammer, and in the hands of a non-psyker they function as such. When a psyker directs his powers through them, though, such a weapon can multiply his strength to superhuman levels. Force weapons have special rules when used by a psyker and otherwise count as a Best Craftsmanship Mono variant of the standard Low-Tech weapon. In the hands of a psyker, the weapon deals bonus Damage and gains bonus Penetration equal to the psyker’s Psy Rating (so a Psy Rating 3 would grant +3 Damage and +3 Penetration) and the Damage type changes to Energy. In addition, whenever a psyker Damages an opponent, he may make a Focus Power Action (Opposed Willpower) as a Half Action. If he wins the Test, then for every Degree of Success, the Force weapon’s wielder deals an additional 1d10 E Damage, ignoring Armour and Toughness Bonus. Force weapons cannot be destroyed by a power weapon’s field.
-
-170
 
 #### HALLUCINOGENIC (X)
 
@@ -4681,8 +4355,6 @@ Maximal weapons have two fire settings allowing the wielder to either use the we
 
 Using intense blasts of heat to excite particles and carve away armour, these weapons can slag even the hardest materials if fired from a close enough range. This weapon doubles its Penetration when firing at Short Range.
 
-171
-
 <!-- page 173 -->
 
 #### OGRYN-PROOF
@@ -4704,8 +4376,6 @@ Crude and basic in design, these kinds of weapons, while still deadly, are less 
 #### PROVEN (X)
 
 Weapons with a Proven Quality always inflict massive trauma and treat any dice roll for Damage lower than the Proven rating (as indicated by the number in parentheses) as if it were the Proven rating instead. Thus, a Proven (3) weapon would treat any die roll of 1 or 2 as a 3 for the purposes of calculating Damage.
-
-172
 
 #### RAZOR SHARP
 
@@ -4772,8 +4442,6 @@ Certain weapons misfire more often than normal because they are badly maintained
 #### UNWIELDY
 
 Huge and often top-heavy, Unwieldy weapons are too awkward to be used with finesse. Unwieldy weapons cannot be used to Parry or make Lightning Attack Actions.
-
-173
 
 <!-- page 175 -->
 
@@ -4846,8 +4514,6 @@ Table 6-9: Ranged Weapons
 | Plasma Gun | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18kg | Very Rare |
 | Plasma Cannon | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Blast (1), Maximal, Overheat | 40kg | Extremely Rare |
 
-174
-
 <!-- page 176 -->
 
 Table 6-9: Ranged Weapons (Cont)
@@ -4888,8 +4554,6 @@ Table 6-9: Ranged Weapons (Cont)
 
 †The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used.
 
-†The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used.
-
 ## LAS WEAPONS
 
 Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.
@@ -4906,8 +4570,6 @@ A lighter, cut down version of the lasgun, the las carbine has a lower rate of f
 
 Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium. The M36 pattern is one of the most ubiquitous patterns. Lasgun Variable Setting: The M36 Lasgun has a variable setting option, allowing it to fire higher-powered bursts. It may be changed to overcharge mode, dealing +1 Damage, but using two shots worth of ammunition per shot fired. Further, the lasgun may be changed to overload mode, dealing +2 Damage and gaining +2 Penetration. In this case, the lasgun uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable.
 
-175
-
 <!-- page 177 -->
 
 #### LASLOCK
@@ -4921,8 +4583,6 @@ Favoured by snipers, the long las is a specially modified version of the lasgun 
 #### TRIPLEX PATTERN
 
 A highly refined variant of the standard lasgun, the triplex offers alternative firing modes that make the weapon more versatile on the battlefield. When fired in standard mode, the weapon uses the Rate of Fire, Range, and Damage listed. When fired in precision mode, the Rate of Fire is changed to S/–/–, the Range is changed to 150m, and the weapon gains the Accurate Quality. When fired in burst mode, the Rate of Fire is changed to S/–/–, the Range is changed to 50m, and the weapon gains Proven (5) and Felling (4).
-
-176
 
 #### BULLPUP
 
@@ -4986,8 +4646,6 @@ These automatic shotguns, often fed from a drum magazine, are designed purely fo
 
 Designed to accommodate the primitive nature and vast strength of an Ogryn, the ripper gun is a massive combat shotgun. The substantial drum feed mechanism of these fully automatic shotguns is designed to provide enough ammunition to entertain the Ogryns as they charge towards their foes. Its firing mechanism is limited so that the user may not fire off the entire clip in a single burst—something that Ogryns are otherwise prone to due. Ripper guns are also designed to function effectively as Ogryn melee weapons. In close combat, a ripper gun counts as a warhammer (see page 187).
 
-177
-
 <!-- page 179 -->
 
 #### HEAVY STUBBER
@@ -5001,8 +4659,6 @@ An autocannon is a crew-served heavy weapon, a selfloading, high calibre cannon 
 #### BATTLE CANNON
 
 A massive version of the autocannon, the battle cannon fires a huge, explosive shell which is proportionately more damaging. One of the largest and most destructive weapons that see common use on the battlefield, these cannons, their ammunition, and support equipment are far too large for infantry units to carry and use. Instead, the weapons are generally mounted upon vehicles or fortifications. The Leman Russ main battle tank most commonly employs a battle cannon in its main turret.
-
-178
 
 #### DEMOLISHER CANNON
 
@@ -5050,8 +4706,6 @@ The inferno pistol, a singlehanded melta weapon, represents very specialised and
 
 Meltaguns are the most common form of melta weapon, coveted by soldiers of the Imperium for their massive closerange destructive power. There are also few things as good at cutting through armour than a meltagun and they are often pressed into service for breaching the heavy armour of opposing vehicles or quickly cutting through bulkheads during hive battles. As an alternative to using a meltagun with attached canisters, a character may instead have a backpack and feed line, which doubles the Clip Size and adds 6 kg to the weight.
 
-179
-
 <!-- page 181 -->
 
 #### MULTI-MELTA
@@ -5065,8 +4719,6 @@ Plasma weapons represent an almost-lost art for the Imperium, their secrets know
 #### PLASMA PISTOL
 
 Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range. Plasma pistols are a favourite weapon of Imperial officers, who view it as a status symbol to be entrusted with such a valuable and venerated weapon. The pistol variant can only hold smaller hydrogen flasks (or sometimes only a single flask) and thus can only fire a handful of shots. They are dangerous to use on board a vessel, as a single shot can penetrate several bulkheads.
-
-180
 
 #### PLASMA GUN
 
@@ -5130,8 +4782,6 @@ Slings are difficult weapons to master, but can be used to throw anything from r
 
 Crossbows are less common than bows as they require more advanced mechanical fittings, but they are equally as deadly.
 
-181
-
 <!-- page 183 -->
 
 ## LAUNCHERS
@@ -5153,8 +4803,6 @@ This missile launcher is often mounted on vehicles and fires a specialised krak 
 #### MISSILE LAUNCHER
 
 Like the grenade launcher, missile launchers fire a variety of explosive rounds at long distances. A missile is fitted with guidance systems to aid target acquisition, which is excellent at long ranges. Most launchers, like the Locke-pattern, are shoulder mounted tube-like weapons that fire a single round with great accuracy, while the ancient Retobi design holds a huge vertical clip of 5 rounds but is much more awkward to fire and has less precision.
-
-182
 
 #### MORTAR
 
@@ -5218,8 +4866,6 @@ Table 6-10: Grenades, Missiles, and Rounds
 
 †† Unlike blind, this only interferes with visual sight.
 
-††† If the weapon causes any Damage, then, each Round after the ﬁrst, check for another target at random (friend or foe) within d5 metres to see if any Damage is caused
-
 † Damage only effects flora and has no other effect. †† Unlike blind, this only interferes with visual sight. ††† If the weapon causes any Damage, then, each Round after the first, check for another target at random (friend or foe) within d5 metres to see if any Damage is caused to them (rolling for a new Damage to represent the mutated virus). Continue until Damage is not taken or after d10 Rounds have passed.
 
 by a hallucination, roll on Table 6–7: Hallucinogen Effects, page 170 to see how the character behaves for the next 1d10 Rounds.
@@ -5243,8 +4889,6 @@ Scatter Rounds combine much smaller and less-powerful frag grenades into a singl
 #### SMOKE
 
 These explosives release a dense smoke which only obscures basic eyesight and optical based systems. They do not block detection systems that use heat or other spectral bands outside of normal human eyesight, but are much more widely available and easier to construct.
-
-183
 
 <!-- page 185 -->
 
@@ -5289,8 +4933,6 @@ Prized by snipers, the needle rifle offers the perfect combination of range, ste
 | Needle Rifle | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic (5), Felling (1) | 2kg | Very Rare |
 
 50– Inaccurate, Indirect (2), Extremely 200m Shocking, Blast (4) Rare
-
-184
 
 <!-- page 186 -->
 
@@ -5363,8 +5005,6 @@ Often carried into battle by the Priests of the Adeptus Ministorum, the eviscera
 
 †† Provides Armour 2 to the Body and Arm wielding the Shield.
 
-185
-
 <!-- page 187 -->
 
 ## POWER WEAPONS
@@ -5382,8 +5022,6 @@ Power swords are elite weapons and a sure sign of high status in the Imperium; m
 #### POWER AXE
 
 Power axes allow for greater impact when striking than a power sword, but are clumsier to use. They are viewed as a brutal and unsubtle weapon, more suited for crude assault work against rebellious underhive scum or foul xenos races. The huge arc needed to properly attack with one makes use difficult when fighting within enclosed spaces. To compensate for this, some feature shorter handles, while others ignore this detriment to maximise swing length. This a onehanded melee weapon.
-
-186
 
 #### POWER MAUL
 
@@ -5455,8 +5093,6 @@ Small and easily concealable, these short and heavy sticks of dense wood or meta
 
 Mounted on a longer pole grip than a regular hammer, warhammers generally have a thinner striking head with a sharply pointed reverse. Both of these make it ideal for penetrating light armour and causing deeper wounds by concentrating the force of the blow into a smaller area. This a two-handed melee weapon.
 
-187
-
 <!-- page 189 -->
 
 ## WEAPON UPGRADES
@@ -5482,8 +5118,6 @@ Also known as a pistol grip, this allows the weapon to be wielded in one hand wi
 #### FOREARM WEAPON MOUNTING
 
 This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free and can have a strong visual impression on their foes as fire seems to appear from the user’s outstretched arms. This upgrade reduces the Weapon’s range by one-third. Upgrades: Any Pistol Las, Low-Tech Solid Projectile, Bolt, or Melta weapon.
-
-188
 
 Table 6-13: Weapon Upgrades
 
@@ -5566,8 +5200,6 @@ Telescopic sights magnify the target’s image, making it easy to see. This is e
 
 The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a Free Action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic (2) Quality for one Round. Most Tox Dispensers may be used 10 times before requiring refilling. Upgrades: Any Low-Tech or Chain Melee weapon.
 
-189
-
 <!-- page 191 -->
 
 #### TRIPOD AND BIPOD
@@ -5581,8 +5213,6 @@ Specially coded vox receivers are integrated into the weapon’s trigger mechani
 ## WEAPON CUSTOMISATION
 
 Through training and deployment, a soldier of the Imperial Guard spends virtually every moment with his trusted weapons within easy reach. Over time, his primary weapon becomes an extension of his body. As each soldier becomes increasingly familiar with his armaments, he may opt to make minor changes to the weapon. Extensive changes would invariably violate standard doctrine and draw the ire of superior officers. However, most officers choose to turn a blind eye to minor tweaks of the weapon. In this way, a character may find solutions to offset bad habits in the way they carry and wield the weapon, but also adjust it so that they may operate at their peak efficiency. Keep in mind that the changes associated with customisation are invariably minor adjustments. To the casual observer, most of these changes are hardly noticeable. It is the very subtlety of these customisations that enable the Imperial officers to turn a blind eye to the tweaks. However, one or more of these minor changes may ultimately instil confidence in the soldier and increase his overall combat performance. Weapon customisations may only be applied to a piece of equipment that is part of the Standard Regimental Kit or a favoured weapon of the soldier’s Regiment. Guardsmen never have sufficient exposure or training to safely customise more specialised weapons. Similarly, regimental officers are well versed with the various customisations that their men make. When they spot a soldier wielding a weapon with which they are less familiar, they are far more prone to issue punishments for unauthorised customisations of such armaments. Each character may install up to four customisations to any of his Standard Regimental Kit weapons. All customisations require a Routine (+20) Trade (Armourer) Test. Success on the Test
-
-190
 
 implements the modification. Characters who suffer two or more Degrees of Failure damage their weapons, requiring that it be returned to the supply depot for replacement. If customisations are attempted in the field when the supply depot is unavailable, such failure causes the weapon to become Unreliable. If the weapon was previously Reliable, it instead loses that Trait. Naturally, if the character loses or replaces a customised weapon, he also loses all of his customisations. A weapon newly issued from the supply depot is delivered in stock conditions. Characters do not have to perform customisations for themselves. Instead, another more ably skilled character may make these changes for them. However, the character who performs the procedure might want some form of repayment for his services. Such compensation is entirely subject to the whim of the acting player or Game Master.
 
@@ -5628,8 +5258,6 @@ The character inscribes a sacred script from the Imperial Creed upon the weapon.
 
 Through precise adjustments, the weapon is modified so that its trigger pull better fits with the length of the character’s fingers and the way they grip the weapon. This is a very precise adjustment that requires careful workmanship to not disrupt the firing mechanism, safety features, and the travel length of the trigger. When wielding a weapon with a finely adjusted trigger, the character is able to aim the weapon and snap off the first shot much more quickly. During the first Round of combat, a character wielding a weapon with this modification receives a +1 bonus to Initiative. However, due to the variation, if any other individual uses the weapon, he suffers a –5 penalty to Ballistic Skill Tests made with it. Applies to: Any ranged weapon.
 
-191
-
 <!-- page 193 -->
 
 ## AMMUNITION
@@ -5655,8 +5283,6 @@ Cartridges contain dozens of tiny balls and are designed to scatter over a wide 
 #### RECHARGING POWER PACKS
 
 A reason for the large number of las weapons in the Imperium is the relative abundance of ammunition. Las power packs can be charged in the field from most power sources. Characters may make a Tech-Use Test to successfully charge any power pack if there is a suitable power source available. The time the pack takes to charge is determined by the power output of the source and is ultimately up to the GM, but typically takes several hours. Alternatively, power packs can be charged by placing them in an open flame. This, however, takes at least a day and permanently reduces the Clip Size by half (this only occurs the first time it is charged in this way) as well as removing a las weapon’s Reliable Special Quality, or giving it the Unreliable Special Quality if it was not Reliable to start. Each time a pack is recharged in this way there is a 30% chance it will be permanently rendered useless.
-
-192
 
 Table 6–14: Ammunition
 
@@ -5764,8 +5390,6 @@ Vicious and outlawed on some worlds, these dense shells are designed to shred op
 
 Explosive arrows and quarrels might be crudely tipped with shells or treated with one of a variety of unstable alchemical compounds. Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the Primitive quality. Used With: Bows, crossbows, and hand bows.
 
-193
-
 <!-- page 195 -->
 
 #### HOT-SHOT CHARGE PACK
@@ -5791,8 +5415,6 @@ Units with access to extraordinary resources within the Adeptus Mechanicus are s
 Table 6–16: Artillery Shells
 
 Name Availability Anti-Tank Shell Extremely Rare High Explosive Shell Rare Illumination Shell Very Rare Infernus Shell Extremely Rare Smoke Shell Rare
-
-194
 
 #### ANTI-TANK SHELL
 
@@ -5873,8 +5495,6 @@ The most common type of armour in the galaxy is Flak Armour, as it is standard i
 | Carapace Chestplate | Body | 6 | 7 | Rare |
 | Storm Trooper Carapace | All | 6 | 15 | Very Rare |
 
-195
-
 <!-- page 197 -->
 
 #### CARAPACE ARMOUR
@@ -5916,8 +5536,6 @@ While most field devices are small enough to be easily disguised or concealed, p
 | Displacer Field | 55 | 2 2 | 2 2 | Near Unique |
 | Power Field (Personal) | 80 | 50 50 | 50 50 | Near Unique |
 | Power Field (Vehicle/Emplacement) | 80 | 500 500 | 500 500 | Very Rare |
-
-196
 
 <!-- page 198 -->
 
@@ -5981,8 +5599,6 @@ Preysense goggles allow the wearer to see thermal images in low lighting, reveal
 
 Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. Good Craftsmanship models last two hours, while Poor ones take two Full Actions to replace the canister. Replacement canisters are Scarce.
 
-197
-
 <!-- page 199 -->
 
 #### RECOIL GLOVES
@@ -6004,8 +5620,6 @@ Synskin is a bio-reactive body glove with an inert non-reflective surface that m
 #### VOID SUIT
 
 Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
-
-198
 
 ## DRUGS AND CONSUMABLES
 
@@ -6077,8 +5691,6 @@ Table 6-22: Spook Effects
 
 1d100 Roll Power Gained 1-4 Assail 5-8 Crush 9-12 Dominate 13-16 Endurance 17-20 Enfeeble 21-24 Fire Shield 25-28 Flame Breath 29-32 Foreboding 33-36 Hallucination 37-40 Mental Fortitude 41-44 Misfortune 45-48 Objuration Mechanicum 49-52 Perfect Timing 53-56 Prescience 57-60 Psychic Shriek 61-64 Scrier’s Gaze 65-68 Shockwave 69-72 Smite 73-76 Spontaneous Combustion 77-80 Telekine Dome 81-84 Vortex of Doom 85-88 Roll twice, gaining both powers. 89-92 Pick any one power. 93-96 Gain 1 Insanity Point and roll again. 97-100 Gain 3 Insanity Points.
 
-199
-
 <!-- page 201 -->
 
 would find themselves on the wrong end of a Commissar’s bolt pistol, but addicts will be addicts and it is not uncommon to hear tales of a Guardsman fighting under the influence of spook. The only question he has to ask himself is if the risk of being caught is worth the benefits?
@@ -6102,8 +5714,6 @@ A staple of trench warfare, accordion wire comes in wickedly barbed metal spools
 #### AUSPEX/SCANNER
 
 The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to use it to spot things not normally possible with human senses, such as invisible gases, nearby signs of life, non-visible radiation, or other things as appropriate. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. Good Craftsmanship models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
-
-200
 
 #### AUTO QUILL
 
@@ -6200,8 +5810,6 @@ Ideal for slicing open doors and bulkheads, lascutters were originally designed 
 
 Whether belting orders over the ferocious roar of combat or addressing a crowd of thousands of men, Imperial Commanders often require great volume, and a laud hailer is the perfect tool. A laud hailer can amplify normal speech levels such that an entire crowd can hear it clearly.
 
-201
-
 <!-- page 203 -->
 
 #### MAGBOOTS
@@ -6223,8 +5831,6 @@ A portable hinged jaw device that has become popular in the Spinward Front, bein
 #### MEDI-KIT
 
 Small, compact, and reliable, medi-kits are essential gear for every Imperial Guard Squad. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and grant a +20 to those using it in conjunction with the Medicae Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These grant the +20 bonus to the Medicae Test even if the user does not possess the Medicae Skill, but weight an extra 3 kg and are Rare instead of Common.
-
-202
 
 #### MELTA BOMB
 
@@ -6284,8 +5890,6 @@ A staple piece of gear that Guardsmen are required to have on them at all times�
 
 A vox is a standard and reliable communication device used to transmit over long distances, including to and from orbiting vessels. This allows communications with other who have vox-casters. Standard ranges are 100 kilometres, though higher Craftsmanship versions have longer ranges.
 
-203
-
 <!-- page 205 -->
 
 ## Cybernetics B
@@ -6295,8 +5899,6 @@ ionic implants and cybernetic augmentation are a fact of life in the Imperium. T
 ## BIONIC REPLACEMENT LIMBS AND BODY PARTS
 
 Bionic replacement limbs are assumed to operate at the same level of strength and dexterity as the body they are attached to—rather than risk ripping themselves out of their host through overpressure—though their robust construction does add 2 to the owner’s Toughness Bonus against hits scored to that particular location. Damage taken to these locations counts towards Damage to the character, and Critical Damage dealt to these locations functions as normal. Any result that causes bleeding or some other inappropriate result instead renders the bionic limb useless. Critical Damage to a limb that results in death has the full effect, as it can be assumed that the limb explodes into shrapnel, incinerates, or discharges stored energy through its owner with lethal effect. Replacement and additional limbs—such as mechadendrites—can only be used to perform tasks that the owner already knows how to do. So, for example, a character with a medicae mechadendrite must have the Medicae Skill in order to take advantage of the extra abilities the limb grants. Note that the bonuses and penalties relate only to Tests made using the bionic limb, and characters who possess two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
-
-204
 
 Table 6-24: Cybernetics
 
@@ -6384,8 +5986,6 @@ This solid, shoulder-mounted mechadendrite is designed for selfdefence. This two
 
 These bionics are internal cogitator implants which aid in data retention and processing. The user can rapidly sift through stacked data-slates and parchments, applying intuition to vast reams of data far beyond the capabilities of a normal man. This implant grants the user a +10 bonus to Literacy, Logic, or Scholastic Lore Tests.
 
-205
-
 <!-- page 207 -->
 
 #### CEREBRAL IMPLANTS
@@ -6395,8 +5995,6 @@ Commonly used to repair a severely damaged brain or hopefully augment its abilit
 #### CRANIAL ARMOUR
 
 This augmentation covers or replaces most of the skull with layers of plasteel and gel padding to better prevent concussion and other brain injuries. This implant adds +1 Armour to the Head location—this bonus stacks with any worn Armour.
-
-206
 
 #### CYBERNETIC SENSES
 
@@ -6434,8 +6032,6 @@ Archaeotech systems of powerful gravimetric coils are implanted in the body, all
 
 Possibly the most common form of mechadendrite, this artificial limb is a great aid to Enginseers working to repair vehicles in the heat of battle, allowing them to lift greater weights and more easily operate industrial gear. It can extend out to 1.5m and grants the user +20 to Strength-based Tests; the vicious gripping and crushing pincers can also tether the user to gantries or suitably heavy objects as a Free Action. The heavy metal pincers can be used in combat to make melee attacks. The character can strike with it as his Reaction for the Round or use it to make a Standard Attack (so long as it is only used once per Round). The manipulator mechadendrite deals 1d10+2 I Damage. While powerful, the manipulator is not subtle, and attempts to use it for such tasks as data-slate typing, inscribing sacrificial etchings, handling delicate objects, or the like only ends with equipment being dropped, smashed, or otherwise ruined. A character must have the appropriate Mechadendrite Use Talent to operate this implant.
 
-207
-
 <!-- page 209 -->
 
 #### MEDICAE MECHADENDRITE
@@ -6449,8 +6045,6 @@ A neurally linked datavault and pict-capture array, often incorporating augmetic
 #### ATTACHING BIONICS AND IMPLANTS
 
 Implants and bionics are only available if the character has access to both the resources and the skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base. If a character can find a chirurgeon willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus—to a minimum of one day. How difficult it is to attach a bionic or implant is up to the GM. He might decide that given enough time, and in an advanced enough facility, it is automatic, or he can call on the chirurgeon to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see page 266).
-
-208
 
 #### MIND IMPULSE UNIT (MIU)
 
@@ -6494,8 +6088,6 @@ This implant is usually reserved for Commissars or soldiers who use their voice 
 
 The subject has cranial surgery to implant neural receptors and artificial nerve routing, and can be compelled not to reveal a certain item of information, remain within a set area, or perform a specific task. If the subject attempts—or is forced—to counter this compulsion, his brain shuts down into unconsciousness—or even death for some severe volitor patterns. Typically, Guardsmen are not trusted with valuable enough information to warrant such an extreme implant. However, the Departmento Munitorum has been known to use the volitor implant on squads of Guardsmen that are told valuable secrets in order to operate behind enemy lines in the Severan Dominate.
 
-209
-
 <!-- page 211 -->
 
 ## Imperial Guard Vehicles
@@ -6509,8 +6101,6 @@ he myriad of vehicles and their variant patterns available to the Imperial Guard
 ## VEHICLE TYPES
 
 Within ONLY WAR, there are six different vehicle types: • Tracked Vehicles: More commonly referred to as “tanks,” tracked vehicles make up the vast bulk of all the Imperial Guard’s armoured formations. Slower than most other forms of ground transport, tracked vehicles make up for this with thicker armour and their ability to traverse more terrain types than wheeled vehicles. • Wheeled Vehicles: More commonly used in scouting roles within the Imperial Guard, wheeled vehicles eschew cross-country terrain abilities for greater speed and manoeuvrability. Numerous other races, especially the Orks, make extensive use of wheeled vehicles, preferring their rapid and dextrous movement to heavier and slower tracked vehicles. • Skimmers: Ancient, arcane, and almost impossible to reproduce on a large scale, skimmer vehicles are able to glide above the ground, ignoring any and all obstacles. Skimmers are often faster and more manoeuvrable than other types of vehicles but usually at the expense of armour and durability. Virtually unheard of within the Imperial Guard, skimmers are seen mostly within the ranks of the Tau as well as the Eldar and their dark kin. • Walkers: Mostly bipedal in form, walkers often act as scouts and infantry support units where they use their heavy frames to bring otherwise immobile heavy weapons into the thick of combat. Not much faster than a man on foot, walkers sacrifice speed for the ability to traverse terrain that would be perilous for even tracked vehicles. • Aircraft: Aircraft use the aerodynamic principles of lift and powerful engines to remain aloft. Their applications are wide and varied, from air superiority fighters like the Thunderbolt, to close-support gunships like the Vulture and even the ramshackle “Deffkopta” attack craft favoured by the Orks. Aircraft are more the purview of the Imperial Navy than they are the Imperial Guard, and thus their rules will not be covered in this Core Rulebook.
-
-210
 
 • Spacecraft: The term spacecraft covers a wide variety of vehicle types that operate outside of a planet’s atmosphere. For the most part, they are beyond the scope of the ONLY WAR rules and are not covered in this Core Rulebook.
 
@@ -6536,8 +6126,6 @@ WEAPONS, WEAPON MOUNTING, AND FIRING ARCS Many vehicles in the Imperium are arme
 
 its Fire Arc. Each type of Weapon Mounting may also have additional rules. Within ONLY WAR there are six types of Weapon Mountings: • Fixed: Fixed weapons are embedded within the hull of a vehicle and do not possess the ability to turn. They might have a limited vertical traversal ability, but otherwise only fire in a direct straight line from the Facing the weapon is mounted. To turn the gun from left to right the vehicle must move. A Basilisk’s earthshaker cannon is an example of a Fixed Weapon Mounting. • Hull: Hull weapons are similar to Fixed weapons in that they have a limited range of movement, but benefit from being able to move from left to right as well as up and down. A Hull weapon has a 45-degree Fire Arc from the Facing the weapon is mounted. A Baneblade’s demolisher cannon is an example of a Hull Weapon Mounting in the Front Facing. • Turret: Turret-mounted weapons are often placed high on a vehicle on top of its hull to give them the greatest line of sight in as many directions as possible. They give the greatest tactical flexibility in their ability to point in almost every direction. A Turret weapon has a 360-degree Fire Arc, and only the vehicle itself can block this arc (e.g. a vehicle with multiple turrets would find that the Fire Arc of one turret blocks the other turret, or the vehicle itself, if the turret is mounted low enough, such as the lascannon turrets on a Baneblade). Turrets cannot turn to face directions instantaneously, and thus it takes a Half Action for every full 180-degrees that a turret needs to turn. The GM and the players should always be aware of which direction their turrets are facing, as this can be important for Critical Damage. Additionally, due to their heavier armour, turrets treat all hits as hits to the Front Facing, regardless of the direction the attack came from in relation to the turret’s current facing (see Table 8–24 Vehicle Hit Locations on page 275). A Leman Russ’ battle cannon is an example of a Turret Weapon Mounting. • Sponson: Sponson-mounted weapons are often used defensively on the flanks and sometimes even the rear of a vehicle, whilst the vehicle’s main weapon continues its assault upon the enemy. A Sponson weapon has a 180-degree Fire Arc from the Facing the weapon is mounted (e.g. a Sponson-mounted Weapon on a vehicle’s Left Side Facing has a 180 degree Fire Arc to the left of the vehicle). Walkers, unless specified otherwise, treat all their weapons as Sponson-mounted, specifically a Sponson mounting that gives them a 180 degree Fire Arc to the Walker’s Front Facing. This is to represent the fact that most Walkers have the ability to twist their torsos or even move their arms independently of the Walker’s main body in much the same way as a regular infantryman. A Leman Russ’ left and right heavy bolters and a Sentinel’s multi-laser are examples of Sponson Weapon Mountings. • Co-Axial: Co-Axial weapons are specially designed to be linked with other (usually larger) weapons. This is done for a variety of reasons, but most commonly to act as a guide (via tracer rounds) for the other gun. A Co-Axial weapon has the same Fire Arc
 
-211
-
 <!-- page 213 -->
 
 as the weapon it is attached to and, as an exception to the standard rules for making attacks, a Co-Axial weapon may be fired at the same time as the gun it is linked to as a Full Action. The player first works out the shot from the Co-Axial weapon, as well as any Damage. If the Co- Axial weapon missed, then the other weapon just fires as normal. If the Co-Axial weapon hit with any shots, then the other weapon it is linked to gains a further +20 to the Ballistic Skill Test (but only for that shot, not subsequent shots unless the Co-Axial weapon is used again). A Baneblade’s autocannon is an example of a Co- Axial Weapon mounting. • Pintle: Pintle weapons are usually optional or additional weapons bolted onto turret rings or placed in areas where spare crew or even passengers can use them. They are usually comparatively light weapons, such as heavy stubbers, and are used to defend the vehicle in much the same way as sponson weaponry. Unlike the other weaponry mounted on a vehicle, Pintle weapons do not automatically have a crew member assigned to them. Instead, they may be fired by anyone who can realistically reach one during his Turn, or who reached one in a previous Turn. Even passengers may fire a Pintle weapon if they are able. Pintle weapons usually have a 360 degree Fire Arc, as they are often mounted on the highest point of a vehicle, but there are exceptions to this and the GM should be aware of what might block a Pintle weapon’s Fire Arc.
@@ -6553,8 +6141,6 @@ The vehicle has additional waterproofing, sealed fuel lines, or is just simply r
 #### BIKE
 
 The smallest sub-type of vehicles, bikes take many different forms from the iron steeds ridden by the Adeptus Astartes, to the nimble darts of the Eldar, right through to the smokebelching contraptions favoured by the Orks. Bikes follow all the standard rules for vehicles and are treated as having the Open-Topped Vehicle Trait. However, due to their size and lower profiles, in Melee those attacking a vehicle with the Bike Vehicle Trait can choose between the rider and the vehicle without needing to make a Called Shot. Additionally, Bikes may make the specialist Hit & Run Action, as described on page 273, but may never make Ram! Actions. Bikes are usually Wheeled Vehicles, but can be Skimmers and, in some rare circumstances, Tracked Vehicles.
-
-212
 
 #### COMMAND AND CONTROL
 
@@ -6602,8 +6188,6 @@ The vehicle’s passenger or crew compartments are not sealed and are instead ex
 
 Some vehicles possess the ability to be deployed from orbit, allowing for rapid movements of troops and other vital materiel. The most famous of this type of vehicle is the Drop Pod used by the Adeptus Astartes, but there are a number of other vehicle types that are capable of orbital insertion, including Ork Roks, which are little more than hollowed out asteroids hurled at a planet in vast numbers in the hope that some will survive the impact! A vehicle with the Orbital Deployment Vehicle Trait can choose a location on the battlefield to land rather than moving to that location like other vehicles. After choosing a location, the vehicle scatters 2d10 metres in a random direction. All shooting at a vehicle undergoing an Orbital Deployment suffers a –30 to hit whilst it is in flight. If the vehicle is capable of moving after that, it may do so during the next Round. Any weapons the vehicle possesses and any passengers that were transported by the vehicle must wait a full Round before they fire or disembark.
 
-213
-
 <!-- page 215 -->
 
 #### PONDEROUS
@@ -6625,8 +6209,6 @@ Robust power systems, modular armour plates, and redundant fuel systems can make
 #### SKIMMER
 
 The following rules apply to Skimmer Vehicles: • Skimmers move roughly 2 metres above the ground at all times, in much the same way as people and creatures with the Hoverer Trait, but can adjust that height slightly when moving over ground-based obstacles. Skimmers can also move to Low Altitude, as described in the rules for Flying in Chapter I: Playing the Game (see page 38). • Skimmers ignore all forms of Difficult Terrain (except those deemed appropriate by the GM). • Skimmers gain a +10 bonus on all Tests involving Manoeuvrability. • Skimmers are not true aircraft and therefore cannot fly at any significant altitude. Nevertheless, a sudden loss in motive power can be catastrophic to a skimmer as it ploughs into the ground, often at great speed. All Skimmers are subject to the rules for Crashing (see page 280).
-
-214
 
 • Skimmers can make use of the Ram Action (see Vehicle Movement, page 272), but if the Operate Test is failed they are treated as having Crashed into their target. This is usually a bad thing. See page 280 for the full rules for Crashing. • Skimmers are often far more difficult to hit in melee combat than their ground-based counterparts and thus all Weapon Skill Tests made to attack a skimmer in Melee suffer a –10 penalty. • Vehicles with the Skimmer Vehicle Trait may turn as many times as they like when moving, regardless of how far they move.
 
@@ -6662,8 +6244,6 @@ The Leman Russ is the workhorse of the Imperial Guard’s armoured companies. De
 
 Turret-mounted Battle Cannon (750m; S/–/–; 3d10+10 X; Pen 8; Clip 12; Reload 3 Full; Blast [10], Concussive [3], Reliable) Hull-mounted weapon (choose one of the following): • Heavy Bolter (Front Facing; 150m; –/–/6; 1D10+8 X; Pen 5; Clip 60; Reload Full; Tearing) • Lascannon (Front Facing; 300m; S/–/–; 5d10+10 E; Pen 10; Clip 30; Reload 2 Full; Proven [3]) • Heavy Flamer (Front Facing; 30m; S/–/–; 1d10+5 E; Pen 4; Clip 20; Reload 2 Full; Flame, Spray)
 
-215
-
 <!-- page 217 -->
 
 #### Options
@@ -6673,8 +6253,6 @@ The Leman Russ may take two Sponson-mounted weapons (choose one of the following
 #### LEMAN RUSS DEMOLISHER
 
 The Demolisher gets its name from the enormous siege cannon that sits within its turret. This demolisher cannon fires massive shells that can level buildings, annihilate heavily armoured infantry, and obliterate vehicles in a single hit. However, the main cannon is not the only thing that makes the Demolisher so dangerous and so popular amongst the infantry of the Imperial Guard. Based on the venerable chassis and construction techniques of the Leman Russ, the Demolisher strains its engine by adding even more armour to its rear quarters and thickening the armour in all other locations. This makes it one of the slower vehicles in the Imperial Guard arsenal, almost as slow as some of the colossal super-heavy tanks, but also one of the most resilient. Demolishers can form bulwarks in defensive actions, and a line of these tanks can hold off a determined attacker for hours, if not days, when properly supplied with ammunition. On the offensive, the Demolisher acts as a siege tank, spearheading attacks against the most hardened points of enemy resistance. Often equipped with hull lascannons and exceptionally dangerous sponson weaponry such as plasma cannons and multi-meltas, these siege tanks can blast holes in enemy formations, allowing for faster elements to move in and claim their objectives. The Demolisher is a vital and powerful element of any Armoured Company. Type: Tracked Vehicle Tactical Speed: 10 m Cruising Speed: 28 kph Manoeuvrability: –15 Structural Integrity: 60 Size: Massive Armour: Front 40, Side 35, Rear 22 Vehicle Traits: Enclosed, Reinforced Armour, Ponderous, Tracked Vehicle Crew: 1 Commander (Turret), 1 Driver, 1 Gunner (Turret), 1 Loader/Gunner (Turret/Hull Weapon), 2 additional Gunners (Sponsons; if taken) Carrying Capacity: None
-
-216
 
 #### Weapons
 
@@ -6716,8 +6294,6 @@ Turret-mounted weapon (choose one of the following): • Multi-laser (150m; –/
 
 The Chimera may take one Pintle-mounted weapon mounted atop the turret (choose one of the following): • Heavy Stubber (100m; –/–/8; 1d10+4 I; Pen 3; Clip 80; Reload 2 Full) • Storm Bolter (90m; S/2/4; 1d10+5 X; Pen 4; Clip 60; Reload Full; Storm, Tearing)
 
-217
-
 <!-- page 219 -->
 
 #### Special Rules
@@ -6727,8 +6303,6 @@ There are a wide variety of Chimera configurations and it is fairly common to se
 #### BASILISK
 
 Showing just how multi-purpose the basic Chimera chassis is, the Basilisk is not a transport vehicle at all but is instead the premiere artillery unit of the Imperial Guard. Entire sectors have had their fates decided by the power and roar of the Basilisk’s mighty earthshaker cannon, and, true to its basic construction, it remains one of the more versatile artillery units available to Guard commanders. Basilisk batteries are capable of flattening entire cities, decimating tank formations and cutting a swathe through massed ranks of advancing infantry. This ability stems from the earthshaker artillery shell, a type of ordnance so potent and so powerful that it tends to literally shake its targets apart. Destroying the enemies of the God-Emperor is not the only thing a Basilisk can do, as its main gun can fire a variety of shells in order to support its fellow infantry. Illumination shells can carpet battlefields in daylight, forcing heretics and xenos alike out of the darkness, and smoke shells can keep Imperial Guard infantry and tanks safe as they advance towards their targets. With abilities like these, the Basilisk becomes more than just another artillery piece—it becomes a vital part of the Imperial Guard war machine. Type: Tracked Vehicle Tactical Speed: 12 m Cruising Speed: 35 kph Manoeuvrability: –5 Structural Integrity: 40 Size: Massive Armour: Front 30, Side 18, Rear 16 Vehicle Traits: Open-Topped, Tracked Vehicle Crew: 1 Commander (main gun), 1 Driver, 1 Gunner (Hull Weapon), 1 Loader (main gun) Carrying Capacity: None
-
-218
 
 #### Weapons
 
@@ -6780,8 +6354,6 @@ Some Sentinels are used to clear out large areas of forest and jungle using a sp
 
 The Baneblade is easily one of the most dangerous vehicles on the battlefields of the 41st Millennium. Colossal vehicles, Baneblades make Leman Russ battle tanks look tiny and pathetic in comparison, and the morale boost from seeing one of these metal leviathans can never be underestimated. Baneblades are bristling with weapons and can engage more targets by themselves than most vehicle squadrons. Their armour is nigh on impenetrable to small arms fire and they can shrug off hits that would core even a Leman Russ Demolisher. A Baneblade’s main weapon is the huge baneblade cannon. Firing a specially designed rocket-propelled warhead, it can remove entire chunks of the battlefield in fiery plumes of death and destruction. An autocannon is slaved to the main cannon in a co-axial mount, mainly used to guide the larger gun’s shots. However, unlike some superheavy vehicles, the Baneblade’s arsenal does not end with its primary weapon. A hull-mounted demolisher
 
-219
-
 <!-- page 221 -->
 
 cannon gives the Baneblade added punch at shorter ranges and a trio of twin-linked heavy bolters give it the defensive firepower of an entire squadron of Leman Russ. Finally, two strategically placed lascannon turrets give the Baneblade protection against flanking vehicles, especially walkers, who can often turn the Baneblade’s sluggish speed against it. To be the commander of a Baneblade is to be a god among other tank crews. Baneblades are always in high demand and most Imperial Guard armies will be lucky to have one in their service, let alone a full squadron. However, even one Baneblade can turn the tide of a losing battle, or make the break in a vital siege—there is almost nothing that can stand in a Baneblade’s way. Type: Tracked Vehicle Tactical Speed: 8 m Cruising Speed: 25 kph Manoeuvrability: –30 Structural Integrity: 120 Size: Monumental Armour: Front 45, Side 38, Rear 30 Vehicle Traits: Command and Control, Damage Control, Enclosed, Ponderous, Reinforced Armour, Super-Heavy, Tracked Vehicle Crew: 1 Commander (Turret), 1 Driver, 5 Gunners (Turret/ Demolisher cannon/Hull heavy bolter turret/both sponsons), 2 Loaders (Turret/Demolisher cannon). Baneblades usually have a dedicated comms-operator and sometimes have an Enginseer as part of their crew. Carrying Capacity: None
@@ -6802,8 +6374,6 @@ Turret-mounted twin-linked Heavy Bolter (150m;– /–/6; 1D10+8 X; Pen 5; Clip 
 
 The Baneblade may take one Pintlemounted weapon mounted atop the turret (choose one of the following): • Heavy Stubber (100m; –/–/8; 1d10+4 I; Pen 3; Clip 80; Reload 2 Full) • Storm Bolter (90m; S/2/4; 1d10+5 X; Pen 4; Clip 60; Reload Full; Storm, Tearing)
 
-220
-
 #### Special Rules
 
 Baneblades have weapon mountings across their entire hull. To further clarify the weapons listed above, each of the Turret-mounted lascannons are located on top of the Sponson-mounted twin-linked heavy bolters, and the Turretmounted twin-linked heavy bolter is mounted far forward on the Baneblade’s hull, to the right of the demolisher cannon. Remember that whilst turrets have a 360-degree Fire Arc, the vehicle itself blocks this and limits the smaller turrets’ Fire Arcs (especially the twin-linked heavy bolter turret). Additionally, the sophisticated machine spirits slaved to the Baneblade’s lascannons mean they can be fired at the same time and at different targets, as the vehicle’s sponsonmounted twin-linked heavy bolters by the same gunner as a Full Action. Baneblades are often used as more than just command tanks, but command and control fortresses that can coordinate the attacks of multiple vehicle squadrons at once. At the GM’s discretion, a Baneblade may be given the Improved Command and Control Vehicle Trait in place of its standard Command and Control Vehicle Trait. Additionally, the Baneblade may be given the Environmentally Sealed Vehicle Trait. If an Enginseer is part of a Baneblade’s crew, its own Damage Control systems are enhanced. In these instances, the vehicle’s Reinforced Armour Vehicle Trait counts against Righteous Fury rolls and all Tests to put out fires gain a +20 bonus.
@@ -6821,8 +6391,6 @@ Baneblades have weapon mountings across their entire hull. To further clarify th
 –Scuttlebutt on board the Wounds of Redemption. R
 
 uinous power. Highly destructive capabilities. A wild card, capable of turning the tides of war. These are the thoughts of many in the Departmento Munitorum when the idea of psykers comes into their minds. For the troops that must serve alongside these beings, they are enigmatic monsters drawing upon eldritch forces, kept in check only by the steady shot of a Commissar’s bolt-pistol. Psykers are feared throughout the Imperium with good reason. On Feral worlds, witches conjure demonic power and break all laws of nature. On more civilized worlds, those who are shown to by psychically active rarely have the time to even realise the power they hold before they are captured and taken to the dreaded Black Ships. From there, they either prove themselves useful enough to serve where needed, or prove too wild and dangerous to be allowed to live; those that come up wanting are taken to Holy Terra. Once there, they will join tens of thousands more psykers in giving their souls to sustain the Emperor for another day. While psykers are feared and distrusted throughout the Imperium, the empire of man could not function without them. Psykers are the links that hold Mankind together— psychic communication is the only means the Imperium has to communicate over the vast distances of space. Astropaths relay orders, allowing the sweeping force of the Imperial armies to spread across the galaxy. Without psykers, the Imperium would fall apart, with all of the many worlds Man has claimed being unable to communicate with even the lords of their sector. However, every psyker is also a grave danger to those around them. Each psyker is a gateway through which the daemons of the Warp may enter the material world and bring destruction to Mankind. Thus, the collection and training of those who show signs of this power is a serious—and often brutal—undertaking. Those who brandish the power of the Warp in the hopes of building cultish power often meet very swift ends at the hands of dreaded Inquisitors. However, those who prove useful may be put to work for the benefit of man. Clever and competent Psykers may be put to use by the Imperial Guard, or find a place in the Imperial Navy, giving Commanders
-
-222
 
 advice pulled from the Aether. Particularly wily and talented psykers may be called in to serve in one of the Inquisition. Many psykers are branded and marked, ensuring that they may be easily identified and punished for any unusual activity, wherever they may be.
 
@@ -6858,8 +6426,6 @@ When a psyker, such as Sanctioned Psyker, wishes to use a psychic power, he must
 
 Whenever a psyker uses a power, he is drawing energy from the Warp and channelling it into physical effects. However, opening such a conduit to the Warp is always dangerous, and the psyker incurs a chance of causing disturbances in the Warp that have undesired side-effects. In extreme cases, these disturbances may even lead to the opening of an uncontrolled rift between reality and the Warp, with potentially fatal consequences. By minimising the amount of power he draws, a psyker can reduce or eliminate the chances of side-effects such as Psychic Phenomena or Perils of the Warp (see page 227). Alternatively, he can draw deeper from the well of the Warp to boost his powers beyond his normal capabilities. Of course, such power always comes with greater risk of unleashing unintended effects or even summoning unwanted visitors from beyond. The precise effects of Psychic Phenomena vary based on the nature of the psyker: The Sanctioned Psykers of the Imperium, the Librarians of the Space Marines, and the traitorous Sorcerers of the Chaos Space Marines draw on less power but may use it more safely, while unsanctioned witches and mortal wyrds are subject to harsher effects, but can draw more deeply in return, and those who are not mortal (that is,
 
-223
-
 <!-- page 225 -->
 
 Table 7–1: Psychic Strength
@@ -6881,8 +6447,6 @@ Daemonic: psychic daemons, Daemonhosts, and daemon princes
 May not use powers at the Fettered level.
 
 those with the Daemonic Trait) remain largely unperturbed by such trivial fluctuations of the Warp, and suffer far less severe effects. These varying effects are described on Table 7–1: Psychic Strength. When a psyker uses a power, he has a choice of using it at one of three different levels: • Fettered: The psyker holds back his full power and carefully channels energy from the Warp, hopefully using just enough to manifest the power but not enough to trigger unnatural or dangerous effects. When any psyker uses a power at the Fettered level, he must make a Focus Power Test (see below) to manifest the power. The limited power involved means that the psyker must halve his PR (rounding up) when determining the bonus applied to the Focus Power Test and any effects the power has. However, regardless of the results of the Focus Power Test, there is no risk of triggering Psychic Phenomena. • Unfettered: The psyker puts the full weight of his ability into the power and embraces the raging powers of the Warp. When a Psyker uses a power at the Unfettered level, he must make a Focus Power Test (see below) to manifest the power. As he is using his full natural ability, he uses his full PR when determining the bonus applied to his Focus Power Test and any effects the power has. However, should he roll a double (that is, both the tens dice and the units dice come up with the same number), he will suffer from an unexpected surge in the Warp
-
-224
 
 Unfettered (Psy Rating)
 
@@ -6940,8 +6504,6 @@ Unless noted in its description, a psychic power that directly targets an indivi
 
 Psykers are attuned to the Warp around them, able to sense the currents and eddies caused by other psykers dipping into the flow of the Immaterium. When psychic powers are in effect in a psyker’s presence, he can make a Psyniscience Test in order to determine their source (see page 129 for details on the Psyniscience Skill and its uses).
 
-225
-
 <!-- page 227 -->
 
 ## PSYCHIC BOLTS
@@ -6959,8 +6521,6 @@ A Psychic Storm is many bolts of energy, similar to an automatic weapon. If the 
 #### PSYCHIC BLAST
 
 A Psychic Blast detonates to cover a wide area, affecting multiple targets simultaneously. The psyker must nominate a single point in space anywhere within range and line of sight. If the Focus Power Test is successful, then every target within the radius of the Psychic Blast is hit by the power.
-
-226
 
 ## Psychic Phenomena W
 
@@ -7066,8 +6626,6 @@ Perils of the Warp: The Warp opens in a maelstrom of energy. Roll on Table 7–3
 
 75
 
-227
-
 <!-- page 229 -->
 
 Table 7–3: Perils of the Warp
@@ -7134,8 +6692,6 @@ Annihilation: The psyker is immediately and irrevocably destroyed, burned to not
 
 00
 
-228
-
 <!-- page 230 -->
 
 ## Psychic Powers
@@ -7154,8 +6710,6 @@ Each psychic power is presented using the following format: Name: The power’s 
 
 The psychic powers presented in this chapter represent some of the more powerful abilities that psykers in the Imperial Guard can summon on the battlefield. However, as psykers are trained in the bellies of the Black Ships, they learn to use the power of the Warp in many more subtle ways. In ONLY WAR, these small uses of psychic power are represented as Minor Manifestations, and are divided up by the different disciplines. Characters with the Psyker Aptitude may purchase Minor Manifestations from any psychic discipline in which they already know a psychic power, and each individual Minor Manifestation costs 50 Experience Points. What an individual Minor Manifestation does is up to the game master and the player making the purchase, however these powers must be simple, small manifestations of power, and may not have any concrete in-game effects (such as causing significant Damage or removing a status effect). Examples of appropriate Minor Manifestations are listed at the beginning of each discipline. To use a Minor Manifestation, the psyker must spend a Half Action and make an Easy (+30) Willpower Test. This Test has no chance to trigger a roll of the Psychic Phenomenon Table.
 
-229
-
 <!-- page 231 -->
 
 ## BIOMANCY
@@ -7173,8 +6727,6 @@ Value: 400xp Prerequisites: Endurance, Strength 35+, Toughness 35+ Action: Half 
 #### ENFEEBLE
 
 Value: 100xp Prerequisites: Toughness 35+ Action: Half Action Focus Power: Challenging (+0) Opposed Willpower Test Range: 20 metres x Psy Rating Sustained: Half Action Subtype: Attack, Concentration Description: The psyker lashes at his target with tendrils of Warp energy. The vile power quickly strips the victim of vitality, draining its spirit with every caress. The psyker nominates a single target in range and line of sight who opposes this power with a Toughness Test. If the target fails to resist the
-
-230
 
 power, it is Stunned for one Round. In addition, as long as this power remains in effect, if the target rolls doubles on any Test it makes, it gains a number of levels of Fatigue equal to half the psyker’s Psy Rating rounded down. A single target can only be affected by one instance of the Enfeeble power at a time.
 
@@ -7208,8 +6760,6 @@ Value: 200xp Prerequisites: Psyniscience Rank 1 Action: Half Action Focus Power:
 
 Value: 200xp Prerequisites: Psyniscience Rank 1 Action: Reaction Focus Power: Difficult (–10) Perception Test Range: Self Sustained: No Subtype: Concentration Description: The psyker’s awareness of the Warp grants him the means to elude his opponents’ attacks without needing to rely on mortal reflexes. He walks through the battlefield unscathed, dodging incoming fire with a simple ease. In any situation where the psyker would be called upon to make an Evasion Test, he may instead attempt to use this power. If the power is successful, the psyker avoids the attack exactly as if he has passed an Evasion Test.
 
-231
-
 <!-- page 233 -->
 
 #### FOREWARNING
@@ -7223,8 +6773,6 @@ Value: 300xp Prerequisites: Action: Half Action Focus Power: Difficult (–10) W
 #### PERFECT TIMING
 
 Value: 300xp Prerequisites: Prescience Action: Half Action Focus Power: Difficult (–10) Psyniscience Test Range: 3 metres x Psy Rating Radius Sustained: Half Action Subtype: Concentration Description: Tearing through the boundary to the Warp with his consciousness, the psyker begins to see vivid images of his foes’ future actions with an unnatural precision. Empowered by this information, the psyker and his allies can predict exactly when their foes will peer from cover, allowing them to place their shots perfectly. For the duration of this power, a number of allies within range equal to the Psyker’s Psy Rating, plus
-
-232
 
 the psyker himself, ignore the effects of cover when firing on a target. If their attacks would hit a location on the enemy that would benefit from cover, that benefit is ignored. Allies affected by this power lose its benefits as soon as they move out of range.
 
@@ -7278,8 +6826,6 @@ Value: 300xp Prerequisites: None Action: Half Action Focus Power: Challenging (+
 
 Value: 500xp Prerequisites: Molten Beam, Psy Rating 5, Sunburst Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 10 metres x Psy Rating Sustained: No Subtype: Attack, Concentration Description: Channelling his rage into the fires of the Warp, the psyker calls down a pillar of flame upon his enemies. The whirling blast sets the very air aflame as it smashes into his foes. This power is a Psychic Blast with a radius equal to the psyker’s Psy Rating. All creatures caught in the blast suffer 2d10 Energy Damage, +3 per point of Psy Rating, with a Pen of 0 and the Flame Quality.
 
-233
-
 <!-- page 235 -->
 
 #### SPONTANEOUS COMBUSTION
@@ -7293,8 +6839,6 @@ Value: 400xp Prerequisites: Flame Breath, Psy Rating 4 Action: Half Action Focus
 #### MOLTEN BEAM
 
 Value: 400xp Prerequisites: Flame Breath, Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 5 metres x Psy Rating Sustained: No Subtype: Attack Description: The psyker extend his palm towards his enemy and unleashes a concentrated, white-hot beam of energy. Such is the heat of the focused beam of Warpfire that armour melts to slag and flesh simply vaporises as it effortlessly cuts through them. This power is a Psychic Bolt that deals 1d10+5 Energy Damage, +3 per point of Psy Rating, with a Pen equal to twice the psyker’s Psy Rating, and the Melta quality.
-
-234
 
 ## TELEKINESIS
 
@@ -7326,15 +6870,11 @@ Value: 300xp Prerequisites: Assail Action: Half Action Focus Power: Challenging 
 
 Value: 300xp Prerequisites: Psy Rating 4 Action: Half Action Focus Power: Challenging (+0) Willpower Test Range: 5 metres x Psy Rating Sustained: Free Action Subtype: Concentration Description: Extending his power over his allies, the psyker creates a shimmering dome of energy around them that deflects enemy fire as effectively as any bunker. Despite its sturdy protection, the dome feels no different than thin air, and allies and enemies alike can pass through it unheeded. The psyker chooses a point in range and line of sight, and creates a dome of invisible energy centred on that point with a radius equal to half the psyker’s Psy Rating, rounded up. All allies standing inside the dome gain a number of Armour Points equal to the psyker’s Psy Rating to all Locations against any attack that originated outside of the dome’s radius. However, enemies may still physically pass through the dome at no penalty.
 
-235
-
 <!-- page 237 -->
 
 #### VORTEX OF DOOM
 
 Value: 400xp Prerequisites: Crush, Objuration Mechanicum, Psy Rating 5, Shockwave Action: Half Action Focus Power: Difficult (–10) Willpower Test Range: 5 metres x Psy Rating Sustained: Half Action Subtype: Attack, Concentration Description: Playing with impossible energies of the immaterium, the psyker uses his power to punch a hole in reality, opening a tear to the Warp. Roiling energies pour into reality, tearing apart anything unlucky enough to be close to the unstable rift. The psyker struggles to keep the volatile torrent of energy in check, pouring all his energy into constraining the vortex, lest it break out of control and cause untold destruction. The psyker chooses a point in range and line of sight, and creates a vortex of energy centred on that point that starts with a radius of 2 metres. Anyone who is touching the vortex at the end of the psyker’s Turn must take 2d10 Energy Damage, +2 per point of Psy Rating, with a Pen equal to the vortex’s current radius in metres. The psyker may not voluntarily stop sustaining this power. Instead, at the beginning of each Turn the Psyker is sustaining the vortex, he must take a Challenging (+0) Willpower Test with a –5 penalty for each metre in the vortex’s current radius. If he passes the Test he may perform one of the following actions:
-
-236
 
 • Increase the vortex’s radius by one metre. • Decrease the vortex’s radius by one metre. • Move the vortex any direction a number of metres equal to the psyker’s Psy Rating. If the psyker fails the Willpower Test to sustain the vortex, or if he is unable to make the Test due to other circumstances, its radius increases by one metre and it moves a number of metres equal to the psyker’s Psy Rating in a random direction (see the Scatter Diagram on page 255). If the vortex’s radius ever decreases to zero metres, the power ends and the vortex disappears. If the vortex’s radius ever grows larger than the psyker’s Psy Rating, it explodes, ending the power, destroying the vortex, and dealing 2d10 Energy Damage, +4 per point of Psy Rating, with a Pen equal to the vortex’s current radius is metres, to anyone with a number of metres of the centre of the vortex equal to twice the Psy Rating of the psyker. The psyker is hit by this Damage regardless of his proximity to the exploding vortex as the energy of the Warp he was channelling lashes back into him.
 
@@ -7360,15 +6900,11 @@ Value: 300xp Prerequisites: Fearless Action: Half Action Focus Power: Difficult 
 
 Value: 400xp Prerequisites: Dominate Action: Full Action Focus Power: Difficult (–10) Opposed Willpower Test Range: 10 metres x Psy Rating Sustained: Special Subtype: Concentration Description: Focussing his telepathic ability, the psyker is able to fully extend his mind into the will of another. He wraps his influence around their mind, controlling not only their thoughts, but their physical actions as well. He gains full command over his victim’s body, controlling them like a puppet under his grasp. The psyker nominates a single target in range and line of sight with total Wounds no greater than 3 times the psyker’s Psy Rating, who opposes this power with a Willpower Test. If the target fails to resist the power, it is controlled by the psyker like a puppet. For the duration of the power, the psyker may divide his Actions between himself and the target. The dominated target uses its own Characteristics, but at –10 due to the crudity of the control. If at any point the psyker would make the target perform a potentially suicidal action, the target may attempt a Challenging (+0) Opposed Willpower Test to try and break free of the power. Additionally, the power breaks as soon as the target moves out of range.
 
-237
-
 <!-- page 239 -->
 
 #### TERRIFY
 
 Value: 400xp Prerequisites: Hallucination Action: Half Action Focus Power: Difficult (–10) Opposed Willpower Test Range: 10 metres x Psy Rating Sustained: No Subtype: Concentration Description: Slithering deep into the mind of his victim, the psyker unearths their greatest failings, greatest weaknesses, and greatest fears. Using these as tools against his opponent, the psyker can turn even the most courageous warriors into pathetic, whimpering cowards before him. The psyker nominates a single target in range and line of sight who opposes this power with a Willpower Test. If the target fails to resist the power, it must roll on Table 9–5: Shock on page 304, adding +10 times the psyker’s Psy Rating to the roll in place of the normally addition for Degrees of Failure, and immediately apply the effects.
-
-238
 
 #### INVISIBILITY
 
@@ -7412,8 +6948,6 @@ A Round consists of every character participating in the encounter taking one Tu
 
 Each character in an encounter gets one Turn each Round. During a character’s Turn, he can perform one or more Actions. While characters’ Turns actually overlap each other slightly, Turns are resolved in a specific order known as Initiative Order (see page 241).
 
-240
-
 #### ACTIONS
 
 A character can perform one or more Actions during his Turn. If a character is performing multiple Actions during his Turn, the order in which they are resolved may or may not matter. For example, a character could draw his pistol and then move a few metres, or he could move first and then draw his pistol, but either way the end result is the same. However, if the same character wants to shoot his pistol, he obviously needs to draw it first! Actions are described in detail on page 242.
@@ -7456,8 +6990,6 @@ Continue to play successive Rounds until the combat is complete or until the eve
 
 Initiative determines the order in which participants act during each Round. To determine Initiative, roll 1d10 and add the result to the character’s or NPC’s Agility Bonus. The GM rolls the Initiative for any NPCs and creatures present. To keep things simpler, it is recommended that the GM make one Initiative roll for an entire group of similar enemies. After each combatant (or group of combatants) has determined his Initiative, the GM makes a list and places them in order, from highest to lowest. This is known as the Initiative Order, which is the order the combatants act in each Round, until the combat is over. If more than one character has the same Initiative, they act in order from the highest Agility to the lowest. If they also have the same Agility, then each should roll a die, with the highest going first. Most combats last for multiple Rounds, but each combatant’s Initiative is only determined once at the start of the combat. Once the Initiative Order has been established, it usually remains the same from Round to Round. If new combatants join in the middle of the fight, simply determine their Initiatives normally and insert them into the Initiative Order. The GM can choose to re-do the Initiative Order during an Encounter if the events of the story demand it, and this can involve additional Surprised Rounds. Generally speaking though, events such as this should be rare, and should be used to heighten tension and introduce unique or interesting new elements to the combat rather than just when more enemy forces show up.
 
-241
-
 <!-- page 243 -->
 
 #### ACTIONS
@@ -7487,8 +7019,6 @@ Some Actions take more time than a single Round to complete. Once a character co
 #### Action Subtypes
 
 In addition to its type, every Action is also categorised into one or more subtypes. Action subtypes don’t do anything in and of themselves, but they are used to clarify what a character is and is not allowed to do in a variety of special circumstances. For example, a character that is Immobilised cannot perform any Actions with the Movement subtype.
-
-242
 
 ## USING ACTIONS
 
@@ -7540,8 +7070,6 @@ Type: Half Action Subtype: Miscellaneous Heavy weapons must be braced before the
 
 his weapon 45 degrees (or sometimes more) depending on the type of bracing. For example, a weapon braced in the notch of a broken wall would have a limited traverse, while a weapon with a full tripod could potentially traverse up to 180 degrees. Note that a character can leave a braced weapon behind, assuming that the character was bracing the weapon against something other than himself—the weapon will only cease being braced once the weapon has been moved from its current location.
 
-243
-
 <!-- page 245 -->
 
 #### Called Shot
@@ -7557,8 +7085,6 @@ Type: Full Action Subtypes: Attack, Melee, Movement The character rushes at his 
 Sometimes the best course of action in combat is to get away from danger by any means necessary. A character can voluntarily flee from an opponent or be forced to flee because of Fear, a psychic power, or some other effect. When a character flees under his own control, he may take any of the following Actions: Disengage, Move, or Run. When a character flees against his will, he must Run. LEAVING MELEE
 
 If a character is engaged in melee with one or more opponents and he leaves combat with them (such as fleeing or moving to another target) without using the Disengage Action, each of his opponents gets a free Standard Attack against the fleeing character. Such a free attack is made in addition to any other attacks the combatant receives during his Turn.
-
-244
 
 #### Defensive Stance
 
@@ -7602,8 +7128,6 @@ Type: Half or Full Action Subtype: Attack, Melee This Action is only used when a
 
 • Damage Opponent: The controller of the Grapple can attempt to Damage his opponent with brute force by making an Opposed Strength Test with the Grappled opponent. If the active character wins, he inflicts unarmed Damage (1d5–3+SB) to his opponent’s body location and one level of Fatigue. If the grappled opponent wins the Opposed Strength Test, no Damage is dealt, but he remains Grappled. This Action can benefit from Assistance. There are certain Talents and Traits that may modify these numbers. • Throw Down Opponent: The controller of the Grapple can attempt to wrestle his Grappled opponent to the ground by making an Opposed Strength Test. This Test can benefit from Assistance. If the active character wins, the Grappled opponent becomes Prone. The character controlling the Grapple can choose to end the Grapple at this point as a Free Action, or may continue to Grapple the Prone opponent, gaining a +10 to all further Opposed Tests made during this Grapple
 
-245
-
 <!-- page 247 -->
 
 Table 8-2: Multiple Hits
@@ -7615,8 +7139,6 @@ until the Prone opponent manages to stand (assuming they are able to). This bonu
 #### Grappled Target Options
 
 If the active character is the target of the Grapple, the first thing he must do on his Turn is declare Grapple as a Half Action— this is part of the penalty for being Grappled. After that, he can choose one of the following Grappled Target Options: • Break Free: The Grappled target can attempt to break free of the Grapple by making an Opposed Strength Test against the controller of the Grapple. This Test can benefit from Assistance. If the active character wins, he breaks free and may perform any Half Action. • Slip Free: The Grappled target can attempt to wriggle out of the Grapple by making a Challenging (+0) Acrobatics Test. If he succeeds, he slips free and may perform any Half Action. • Take Control: The Grappled target can attempt to take control of the Grapple by making an Opposed Strength Test against his Grappling opponent. This Test can benefit from Assistance. If the active character wins, he becomes the controller of the Grapple and his opponent becomes the Grappled target. The active character may then immediately perform one of the Controller Grapple Options, but he cannot take any other Half Actions.
-
-246
 
 #### Grappling Size Differences
 
@@ -7670,8 +7192,6 @@ Type: Full Action Subtype: Movement The active character runs, covering a distan
 
 Type: Half Action Subtype: Attack, Ranged With precision and discipline, the active character fires a short, controlled burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semiautomatic fire to take this Action. If the character has a pistol in each hand, both capable of semi-automatic fire, he may fire both with this Action (see Two-Weapon Fighting, page 252). The attacker makes a Challenging (+0) Ballistic Skill Test. A dice result of 94 to 00 indicates the weapon has Jammed (see Weapon Jams, page 255). If he hits, he scores a hit for the initial Degree of Success plus an additional hit for every two additional Degrees of Success. The number of extra hits scored in this manner cannot exceed the weapon’s semi-automatic rate of fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target. If extra hits are allocated to the same target, use Table 8–2: Multiple Hits to determine the extra Hit Locations. Remember, the first hit is always determined by reversing the numbers of the dice result made to perform the Test (see The Attack, page 249). If the character is armed with two weapons, and has the appropriate Talents, he may make a secondary attack with his other weapon as part of this Action. See Two- Weapon Fighting on page 252.
 
-247
-
 <!-- page 249 -->
 
 #### Stand/Mount/Dismount
@@ -7689,8 +7209,6 @@ Type: Full Action Subtype: Attack, Melee If the active character is unarmed or a
 #### Suppressing Fire
 
 Type: Full Action Subtype: Attack, Ranged The active character unleashes a devastating hail of firepower to force his opponents to take cover. This Action requires a weapon capable of semi-automatic or fully automatic fire (see Rate of Fire, page 168). When Suppressing Fire is declared, the active character establishes a kill zone, which is any general area, such as a corridor or tree line, that encompasses a 45-degree arc in the direction the active character is facing. Then, as part of the Action the character fires a Full Auto or Semi-Auto Burst (as per the Full Auto and Semi-Auto Burst Actions) and expends the appropriate ammo. All targets within the kill zone must make a Difficult (–10) Pinning Test or become Pinned (see page 254). If the attacker fired a Full Auto burst, the Pinning Test is Hard (–20) instead. The character does not roll to hit following the usual penalties or bonuses of the Full Auto and Semi-Auto Burst Actions. Instead the character makes a Hard (–20) Ballistic Skill Test to see if his gunfire has hit anything. A roll of 94–100 on the Test indicates the weapon has Jammed (see Weapon Jams, page
-
-248
 
 255). If the Ballistic Skill Test succeeds, the GM assigns the hit to a random target within the kill zone. Furthermore, every two Degrees of Success scores an extra hit against another random victim. Use of the Suppressing Fire Action does not affect the defensive benefits of Armour or cover. The number of hits scored may not exceed the weapon’s semi-automatic or fully automatic Rate of Fire. Use Table 8–2: Multiple Hits to determine Hit Locations against the same target. The active character cannot choose to fail this Ballistic Skill Test.
 
@@ -7742,8 +7260,6 @@ When a target is hit by an attack, it may have a chance to negate the hit with a
 
 After Sergeant Johansson’s las shot hits the Cultist, the GM rules that the traitor will attempt to Dodge the attack. The Cultists’ Agility is 30, and has Dodge as a trained Skill, so he must roll under a 30 to avoid the burning hot las shot. The GM rolls for the Cultist and gets a 56. The Chaos Gods are not with him, and the Cultist fails to evade the attack!
 
-249
-
 <!-- page 251 -->
 
 #### STEP THREE: ATTACKER DETERMINES HIT LOCATION
@@ -7765,8 +7281,6 @@ After the hit location has been determined, the attacker determines the Damage d
 #### SPRAY AND PRAY
 
 One of the basic requirements for making an attack is that the attacker needs to be aware of his target. But why can’t someone just blast away into the darkness in the hopes of hitting something that might be hiding there? This is possible of course, but it shouldn’t be treated as a normal attack. Instead, the GM should simply decide the likely outcome of such an action, taking all appropriate factors into consideration. For example, if the GM knows there is a hulking xenos monstrosity lurking in the darkness, it makes sense that it would be hit by a random volley of gunfire shot in its general direction.
-
-250
 
 #### RIGHTEOUS FURY
 
@@ -7802,15 +7316,11 @@ Not every fight in Only War requires lasguns and chainswords. Some conflicts can
 
 Instead of inflicting Damage with an unarmed attack, a character can attempt to Grapple his opponent. Attempting a Grapple is a melee attack that uses either a Charge Action or a Standard Attack Action. The attacker makes a Weapon Skill Test as normal. The target of the Grapple may use a Reaction, if able, to avoid the attack. If the attack is successful, the attacker and the target start to Grapple, with the attacker controlling the Grapple. The controller of the Grapple can end it any time as a Free Action. In a Grapple, all of the following apply: • Participants in a Grapple cannot use Reactions. • Participants in a Grapple are considered to be engaged in melee combat. • Participants in a Grapple can only use the Grapple Action. • The controller of the Grapple can voluntarily end the Grapple at any point during his Turn as a Free Action. • Other attackers gain a +20 bonus to Weapon Skill Tests to hit any target engaged in a Grapple. • Only two characters can be engaged in the same Grapple, but up to two other characters can lend Assistance to each Grappler in certain situations. See the Grapple Action on page 245 for details.
 
-251
-
 <!-- page 253 -->
 
 ## TWO-WEAPON FIGHTING
 
 Many warriors fight with a weapon in either hand, and there are advantages and disadvantages to this style of fighting. While it offers some improved opportunities to make attacks it also reduces the chances of successfully striking a target. Unless the two-weapon fighter has the Ambidextrous talent, it is important to consider which hand is his primary hand and which is his secondary hand; players should have these details noted on their character sheets. Two-weapon fighting can be quite complex, so the following applies when fighting with two weapons: • The character may use any melee weapons or ranged weapons that can be reasonably used in one hand. These are generally pistol-class ranged weapons (though some Basic-class weapons may have modifications that allow them to be used with one hand), and melee weapons that note they are one-handed weapons in their descriptions. • The character may use either hand to make an attack. Attacks made using the character’s secondary hand suffer a –20 penalty to Weapon Skill or Ballistic Skill Tests. • If the character has the Two-Weapon Wielder Talent, he may attack with both weapons, but each attack suffers a –20 penalty to the Weapon Skill or Ballistic Skill Test, plus an additional –20 penalty for attacks made with his secondary hand (this means that the primary hand will suffer a –20 penalty, and the secondary hand will suffer a –40 penalty). • If the character has the Ambidextrous Talent, the penalty to the attack made by his secondary hand disappears completely, and the penalty for fighting with two weapons drops to –10 (note that other Talents or situational modifiers may further affect these modifiers). • If the character is wielding at least one melee weapon, he may use the Parry Skill to perform an Evasion Reaction once each Round as normal with this weapon, though he still may not Evade more than once in a Round. This Weapon Skill Test is not an attack, and therefore it does not suffer the standard penalty for attacks made using a secondary hand. • If a character with the Two-Weapon Wielder (Melee) Talent is armed with two melee weapons, he may perform a melee Attack Action (either a Standard Attack, Swift Attack, or Lightning Attack) with one of these weapons. He may then perform a melee Attack Action (either a Standard Attack, Swift Attack, or Lightning Attack) with the other weapon, with any applicable modifiers to the Test. These attacks may be against any target in melee. • If a character with the Two-Weapon Wielder (Ballistic) Talent is armed with two pistols (or two other ranged weapons that can reasonably be wielded in one hand), he may perform a ranged Attack Action (either a Standard Attack, Semi-Auto Burst, or Full-Auto Burst) with one of these weapons. If he does so, he may perform another ranged Attack Action (either a Standard Attack, Semi-Auto Burst, or Full Auto Burst) with his second weapon.
-
-252
 
 • When firing a ranged weapon with each hand, the character may fire each weapon on a different mode, for example, one on full automatic and one on semiautomatic. When firing a full automatic weapon in each hand, the character may only lay down one area of suppressive fire. • If a character with the Two-Weapon Wielder (Melee) and Two Weapon Wielder (Ballistic) Talent is armed with a melee weapon in one hand and a pistol in the other, he may perform a melee Attack Action (either a Standard Attack, Swift Attack, or Lightning Attack) or ranged Attack Action (such as Standard Attack, Semi- Auto Burst, or Full-Auto Burst) with one weapon. He may then make a second melee Attack Action or ranged Attack Action with his secondary weapon. Any pistol hits must be against targets in melee. Resolve each attack separately by Testing Weapon Skill for the melee weapon and Ballistic Skill for the pistol. • The character may fire two weapons at different targets, though the targets must be within 10 metres of each other.
 
@@ -7880,8 +7390,6 @@ Weapon Skill Tests made to hit a sleeping, unconscious, or otherwise helpless ta
 
 Characters standing on higher ground, such as on a table, hill, or atop of a mound of dead squad mates, have an advantage in melee. Weapon Skill Tests made by these characters are Ordinary (+10).
 
-253
-
 <!-- page 255 -->
 
 Table 8-5: Combat Difficulty Summary
@@ -7895,8 +7403,6 @@ Targets that are at a distance of more than double the range of a character’s 
 #### STRAY SHOTS (OPTIONAL RULE)
 
 GMs keen on reinforcing the merciless nature of the 41st Millennium may rule that if a character shooting into a melee combat misses his target by a small margin (one Degree of Failure), the attack instead hits another target engaged in the same melee. The GM might also rule that anyone shooting into a melee combat with a Semi-Auto Burst or Full Auto Burst must allocate multiple hits to different targets engaged in the melee.
-
-254
 
 #### MISSING AND SCATTERING
 
@@ -7958,8 +7464,6 @@ Weapons may jam either through extreme age, maltreatment of their machine spirit
 
 Weapon Skill and Ballistic Skill Tests made to attack whilst enduring harsh weather or unnatural conditions, such as heavy rain, an ash storm, or standing knee-deep in waves of fungus, are considered Hard (–20), unless stated otherwise (see Chapter I: Playing the Game).
 
-255
-
 <!-- page 257 -->
 
 ## Injury
@@ -7977,8 +7481,6 @@ Wounds are a measurement of how much punishment a character can take before suff
 #### DAMAGE
 
 Damage is physical trauma dealt to a character. Characters can suffer Damage a number ways, including being shot by a lasgun, cleaved by an Ork choppa, being run over by a tank, exposure to the hard vacuum of space, and so forth. When a Player Character suffers Damage, record the amount on his character sheet. That Damage remains with the character until it is removed over time by natural healing, or the character receives medical attention (see page 268). Damage is cumulative; each time a character suffers Damage, the amount is added to any previous Damage he had. Each time a character is dealt Damage, there may be an opportunity for him to reduce it before it is applied to his total. By default, a character reduces incoming Damage by an amount equal to his Toughness Bonus. Armour can also help further reduce Damage. If the source of the Damage struck a body location protected by armour, the incoming Damage is reduced by an amount equal to the Armour Points provided by the armour. It is important to note that some sources of Damage ignore armour and/or Toughness; such cases are always detailed in the description of the Damage source. As long as a character’s total Damage is equal to or less than his Wounds, his body still functions normally. If a character’s Damage ever exceeds his Wounds, he begins to take Critical Damage.
-
-256
 
 #### DAMAGE TYPES
 
@@ -8035,8 +7537,6 @@ The character collapses into a Zero Willpower nightmare-filled sleep.
 The character withdraws into a catatonic state. He may not speak or take Tests based on this Characteristic.
 
 Zero Fellowship
-
-257
 
 <!-- page 259 -->
 
@@ -8100,8 +7600,6 @@ As above, except in addition, if the target is carrying any ammunition, there is
 
 10+
 
-258
-
 <!-- page 260 -->
 
 Table 8-9: Energy Critical Effects – Head
@@ -8163,8 +7661,6 @@ Energy sears through the bone, causing the leg to be severed. The target must ta
 The force of the attack reduces the leg to little more than a chunk of sizzling gristle. The target makes a 9 Challenging (+0) Toughness Test or die from shock. The leg is utterly lost.
 
 In a terrifying display of power, the leg immolates and fire consumes the target completely. The target dies in 10+ a matter of agonising seconds.
-
-259
 
 <!-- page 261 -->
 
@@ -8230,8 +7726,6 @@ Pieces of the target’s body fly in all directions as he is torn into bloody go
 
 As above, except anyone within 1d10 metres of the target is drenched in gore and must make a Challenging (+0) 10+ Agility Test or suffer a –10 penalty to Weapon Skill and Ballistic Skill Tests for 1 Round as blood fouls their sight.
 
-260
-
 <!-- page 262 -->
 
 Table 8 -13 : Explosive Critical Effects – Head
@@ -8292,8 +7786,6 @@ The leg explodes in an eruption of blood, killing the target immediately and sen
 
 As above, except in addition, if the target is carrying any ammunition, it explodes dealing 1d10+5 Impact Damage 10+ to anyone within 1d10 metres. If the target is carrying any grenades or missiles, these detonate immediately.
 
-261
-
 <!-- page 263 -->
 
 Table 8-15: Impact Critical Effects – Arm
@@ -8347,8 +7839,6 @@ The force of the attack ruptures several of the target’s organs and knocks him
 The target jerks back from the force of the attack, throwing back his head and spewing out a jet of blood 9 before crumpling to the ground dead.
 
 As above, except the target is thrown 1d10 metres away from the attack. Anyone in the target’s path must 10+ make a Challenging (+0) Agility Test or be knocked Prone.
-
-262
 
 <!-- page 264 -->
 
@@ -8407,8 +7897,6 @@ The force of the attack rips the lower half of the leg away in a stream of blood
 The hit rips apart the flesh of the leg, causing blood to spray out in all directions. Even as the target tries 9 futilely to stop the sudden flood of vital fluid, he falls to the ground and dies in a spreading pool of gore.
 
 As above, but such is the agony of the target’s death that his piteous screams drown out all conversation 10+ within 2d10 metres for the rest of the Round.
-
-263
 
 <!-- page 265 -->
 
@@ -8469,8 +7957,6 @@ With a vile tearing noise, the skin on the target’s chest comes away revealing
 The powerful blow cleaves the target from gullet to groin, revealing his internal organs and spilling them on 9 to the ground before him. The target is now quite dead.
 
 As above, except that the area and the target are awash with gore. For the rest of the fight, anyone moving 10+ within four metres of the target’s corpse must make a Challenging (+0) Agility Test or fall Prone.
-
-264
 
 <!-- page 266 -->
 
@@ -8534,8 +8020,6 @@ In a single bloody hack the target’s leg is lopped off, spurting its vital flu
 
 As above, except that the tide of blood is so intense that, for the remainder of the battle, anyone making a Run or 10+ Charge Action within six metres of the target must make a Challenging (+0) Agility Test or be knocked Prone.
 
-265
-
 <!-- page 267 -->
 
 ## CONDITIONS AND SPECIAL DAMAGE
@@ -8561,8 +8045,6 @@ Losing one eye permanently reduces a character’s Ballistic Skill by –10. In 
 #### Lost Foot
 
 The character permanently reduces all his movement by half (round up) and suffers a –20 penalty to all movement Actions as well as Skill and Characteristic Tests that rely on mobility, such as Stealth. Losing both feet makes it hard to walk, but if the Guardsman can learn to walk on his hands this might not be a problem…
-
-266
 
 #### Lost Leg
 
@@ -8604,8 +8086,6 @@ hold his breath for a number of Rounds equal to twice his Toughness Bonus. While
 
 Unconsciousness is usually a temporary state that typically results from excessive levels of Fatigue or Critical Damage. The duration of a state of unconsciousness is usually included in the description of the effect that caused it, but if no other duration is given, unconsciousness lasts for 10 minutes. An unconscious character is completely unaware of his surroundings and cannot take any actions. He is also treated as a Helpless Target (see page 253). If a character falls into unconsciousness due to excessive levels of Fatigue, he recovers some of that Fatigue when he awakens. See Fatigue, page 257.
 
-267
-
 <!-- page 269 -->
 
 #### USELESS LIMBS
@@ -8623,8 +8103,6 @@ A character will inevitably suffer Damage during his wars in the name of the God
 #### LIGHTLY DAMAGED
 
 A character is considered Lightly Damaged if he has taken Damage equal to or less than twice his Toughness Bonus. A Lightly Damaged character removes one Damage per day through natural healing. If a Lightly Damaged character devotes an entire day to bed rest, he removes an amount of Damage equal to his Toughness Bonus.
-
-268
 
 #### HEAVILY DAMAGED
 
@@ -8660,8 +8138,6 @@ Once the Player Character and his Comrade are close together it is much easier f
 
 Occasionally, a Player Character and his Comrade become split up, whether by a hail of disorienting artillery fire or simply the necessity of the mission. When this happens, the Player Character no longer benefits from any Orders or Special Abilities that require his Comrade to be in Cohesion. Additionally, the Comrade becomes increasingly vulnerable to enemy fire (see Comrades Being Attacked). Once out of Cohesion, the Comrade may no longer spend a Half Action to duplicate his Player Character’s move, and must move independently of the Player Character. The Comrade may use any of the following move actions as Ordered by his Player Character: Disengage: Full Action (page 244) Move: Half/Full Action (page 247) Run: Full Action (page 247) Stand/Mount: Half Action (page 248) Tactical Advance: Full Action (page 248)
 
-269
-
 <!-- page 271 -->
 
 ## PERFORMING ORDERS
@@ -8696,8 +8172,6 @@ Comrades do not track Insanity or Corruption. If they ever receive either for an
 
 Many circumstances concerning a Comrade may arise that aren’t covered in these rules. In these cases it is recommended that the GM uses his best judgement to resolve the situation. If anything ever happens to a Comrade that requires information from a profile, refer to the Imperial Guardsman profile on page 371 of Chapter XI: Adversaries & NPCs.
 
-270
-
 <!-- page 272 -->
 
 #### Close Quarters (Comrade Half Action)
@@ -8730,8 +8204,6 @@ Comrades do not track wounds as normal NPCs do. Instead, Comrades have three sta
 
 If a Comrade becomes wounded, it can take a long time for him to fully recover from his injuries. A wounded Comrade will return to the unharmed state seven days after receiving the original injury. A Player Character may speed this process up by making a single Difficult (–10) Medicae Test at any point during the recovery. If he succeeds, reduce the Comrade’s recovery time by a number of days equal to the Degrees of Success on the Medicae Test.
 
-271
-
 <!-- page 273 -->
 
 ## Vehicles
@@ -8745,8 +8217,6 @@ here are a wide range of vehicles in the 41st millennium, from the average citiz
 ## DRIVING A VEHICLE
 
 To drive a vehicle, a player must have the relevant Operate Skill. Players may be able to drive a simple ground vehicle untrained at the GM’s discretion (with a suitable penalty to their Skill Tests, of course!) but driving a walker or piloting a skimmer would be beyond them. When driving a vehicle, a player with the correct Skills will not have to make Skill Tests to perform routine driving. The player is assumed to know how to start the vehicle, steer, and obey the rules of the road. Skill Tests come in when the player is attempting something particularly challenging, or is trying to operate the vehicle during combat or a similar high stress situation. Ramming your vehicle into another one during a high-speed chase would require a Skill Test, for example. Deftly weaving a captured Dark Eldar Venom between the falling spires of a crumbling Hive as it undergoes an orbital bombardment can require several. These Skill Tests can be standard or Opposed Tests, depending on the situation. For instance, the ramming example above would require an Opposed Test against the other drivers involved whereas the latter example would require standard Skill Tests. Just like other forms of Skill Test, Operate Tests can be modified due to circumstances. Table 8–23: Difficult Terrain & Other Hazards sums up some of the different types of conditions a vehicle can travel through, and the penalties such conditions imposes on any Operate Tests. These penalties are cumulative with any other penalties or bonuses the vehicle or driver can be subject to, such as the Vehicle Type or any applicable Vehicle Traits.
-
-272
 
 Table 8–23: Difficult Terrain & Other Hazards
 
@@ -8796,8 +8266,6 @@ Type: Half Action/Full Action (see below) Subtype: Movement This is a Vehicle’
 
 Although Combat rules could be used to represent high speed chases and pursuits, they do not accurately portray the tension and excitement of driving through a treacherous mountain pass to cut off a retreating enemy patrol, or trying to shoot down an Ork Rok before it ploughs into a vital power complex below. Instead, high-speed chases can be represented by a series of opposed Operate Tests. When the chase begins, the GM determines how many metres separate the pursuer and the pursued. Then the two players roll opposed Operate Tests (depending on the vehicles involved). If the pursuer wins, he decreases the distance between the vehicles by 10 metres for each success. If the pursued wins, he increases the distance by the same amount (10 metres for each success). This continues once per Round until the distance between the vehicles drops to zero or increases to 300 metres. At this point, the two sides make another opposed Operate Test. If the pursuer wins, he forces his quarry to pull over and stop. If the pursued wins, he increases the distance as defined above. Faster vehicles add a bonus to this Test. Compare the Cruising Speeds of the vehicles and for every full 10 kph the faster vehicle has over the slower vehicle, that vehicle’s driver gains +10 to his Operate Tests. Of course, high-speed chases are anything but safe. Besides exchanges of gunfire (which should take place following normal and vehicle combat rules), there is the constant risk of spinning out of control, or even running into other traffic. When making Operate Tests during a high-speed chase, any rolls of 99–100 mean that the vehicle flips out of control or crashes into an obstacle and explodes (see the 10+ result on Table 8–28: Hull Critical Hit Chart, page 279). The “danger zone” can be increased depending on the circumstances of the chase. Chases along a crowded roadway may mean that crashes occur on a roll of 97–100, while chases proceeding against traffic may modify that to 92–100. As always, the GM should be the final arbitrator.
 
-273
-
 <!-- page 275 -->
 
 ## VEHICLE COMBAT
@@ -8807,8 +8275,6 @@ Players operating vehicles can take Actions as normal during Structured Time. Th
 ## VEHICLE ATTACKS
 
 Any Attack Actions a vehicle’s gunner or passenger can take are the same as those listed on Table 8–1: Combat Actions (see page 243), with the following notes: • Any shooting from the vehicle suffers a –10 to hit if the vehicle moved its Tactical Speed in its previous Turn. • Any shooting from a vehicle suffers a –20 to hit if the vehicle moved twice its Tactical Speed in its previous Turn. • Gunners or passengers can take Full Actions even if the vehicle has moved. • Passengers can only fire from a vehicle if they are in a position to do so (eg. the vehicle is Open-Topped, or has hatches or vision slits that could be used as firing positions). The type of vehicle they are shooting from will determine what Facing passengers have when firing their own weapons. • Critical effects that hamper the crew’s ability to make attacks hamper passengers in exactly the same manner. • A driver can take an Attack Action only if he has not used his entire Action to move the vehicle. • A character with the appropriate Operate Skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed that his expertise covers weapon use as well. • All weapons mounted on a vehicle, including Pintle Mounted weapons, are automatically assumed to be braced. Weapons fired by passengers that require bracing must be braced normally before being used.
-
-274
 
 ## ATTACKING VEHICLES
 
@@ -8866,8 +8332,6 @@ RIGHT
 
 REAR
 
-275
-
 <!-- page 277 -->
 
 Table 8–25: Weapon Critical Hit Chart
@@ -8915,8 +8379,6 @@ As noted in the previous section, vehicles have access to the Jink Action that c
 #### Step Four: Attacker Determines Hit Location
 
 The attacker will already know which Facing they have hit by determining the direction their attack is coming from in relation to the vehicles current orientation, but on a successful hit they must now determine where their attack has hit exactly. Using the percentile dice result from the attacker’s Weapon Skill or Ballistic Skill Test, reverse the order of the digits (e.g. a roll of 32 becomes 23, a roll of 20 becomes 02, and so on) and compare this number to Table 8–24: Vehicle Hit Locations.
-
-276
 
 As mentioned previously whenever the location hit is the Turret the attack is treated as if it hit the vehicle’s Front Facing, even if the shot originated in the Rear Facing.
 
@@ -8978,8 +8440,6 @@ The player then rolls 1d5 on the appropriate Vehicle Critical Hit Chart, dependi
 
 Vehicles have two primary defensive characteristics: Armour (also referred to as AP or Armour Points) and Structural Integrity (also referred to as SI or Integrity). Armour represents both the innate hardness of the materials used to construct a vehicle, as well as the physical protection built into a vehicle to defend against attacks. The thick ceramite hull of a Leman Russ Demolisher, for example, has extremely good Armour, while the ramshackle hull of an Ork Trukk has extremely poor Armour. Vehicles may also have different Armour Points depending
 
-277
-
 <!-- page 279 -->
 
 Table 8–27: Turret Critical Hit Chart
@@ -9021,8 +8481,6 @@ A colossal explosion tears the turret away from the vehicle, the twisted wreckag
 10+
 
 on their Facing. The front of a Leman Russ battle tank is nigh invulnerable, for example, but a shot to the weaker rear armour may have a devastating effect. Armour works in the same manner as the armour of a person or creature. When shooting at a vehicle, roll Damage then subtract the number of Armour Points (AP). Be sure to take the weapon’s Penetration value into account as well. Structural Integrity is a representation of how much Damage a vehicle can sustain before
-
-278
 
 exploding in a ball of fire. A vehicle’s Structural Integrity can be affected by any number of things, from the sturdiness of the materials used to construct the vehicle to the amount of redundancy built into critical systems. After Damage has been reduced via the Vehicle’s Armour, the remaining Damage is applied to the vehicle’s Structural Integrity. Structural Integrity functions in the same manner as Wounds do for a person or creature.
 
@@ -9074,8 +8532,6 @@ When a vehicle has sustained an amount of Damage equal to its Structural Integri
 
 already sustaining Damage equal to its Structural Integrity and was hit in the Hull, it suffers the “2” result on the Hull Critical Hit Chart. If in a later Turn, the vehicle takes four more Damage and was hit in its Motive Systems, it suffers a “6” result on the Motive Systems Critical Hit Chart.
 
-279
-
 <!-- page 281 -->
 
 #### OUT OF CONTROL, CRASHING AND FALLING OVER
@@ -9093,8 +8549,6 @@ Once the direction has been determined the vehicle moves its Tactical Speed +d10
 One of the chief drawbacks to skimmers is how fragile their propulsion systems tend to be. When a tank gets immobilised it usually grinds to a halt or at worst rams into something. A skimmer on the other hand can find itself crashing directly into the ground and exploding in a fireball that kills everyone on board. A Skimmer moving 10 metres or lower above the ground that crashes suffers the following effects: • If the distance the vehicle moved (or was attempting to move) during the Turn it crashed was as equal to its Tactical Speed or less, the vehicle moves half the distance it was attempting to travel in the direction it is currently facing (the GM can chose a different direction if he chooses, based on the momentum or actions of the vehicle). The vehicle then comes to a complete stop. Roll 1d5 on the Hull Critical Hit Chart—the vehicle suffers that Critical Hit. If the vehicle hits an object with AP, such as a wall, tree or other vehicle, the vehicle behaves as though it has rammed them while moving at its Tactical Speed (this may cause an additional Critical Hit). At the GM’s discretion, the object may arrest the vehicle’s forward movement. • If the distance the vehicle moved (or was attempting to move) is more than its Tactical Speed, the GM determines the direction the vehicle is travelling, measures a distance in that direction equal to its Tactical Speed then scatters 1d10 metres in a random direction (see the Scatter Diagram on page 255). This is the spot the vehicle ends up after it crashes. The vehicle comes to a complete stop. Roll 1d10 on Table 8–28 Hull Critical Hit Chart on page 279—the vehicle suffers that Critical Hit. If the vehicle hits an object with AP, such as a wall, tree, or other vehicle, the vehicle behaves as having rammed them while moving at twice its Tactical Speed (this may cause an additional Critical Hit) but suffers the full Damage rather than half. At the GM’s discretion, the object may arrest the vehicle’s forward movement. • If a vehicle crashes while moving at its Tactical Speed or faster, there is a chance that the vehicle rolls. In this case, roll 1d10. On a 6 or higher, the vehicle rolls onto its roof (or if moving fast enough, cartwheels end over end). When rolling for the Critical Hit, add +4 to the roll. If the vehicle survives, it loses half its Structural Integrity, and must be repaired before it can be used again. At the GM’s discretion, it may be completely wrecked and unusable instead. If a Skimmer moving over 10 metres above the ground crashes, the results are far worse. The pilot has time to make a single Very Hard (–30) Operate Test. If successful, the vehicle crash-lands, ploughing a gaping furrow into the ground. The vehicle is destroyed, and anyone inside takes 2d10 I Damage ignoring Armour, and is Stunned for a number of Rounds equal to the Damage sustained. If the operator fails the Test, the vehicle ploughs into the ground and explodes, as per the 10+ result on the Hull Critical Hit Chart. Individuals may bail out at the last second according to the rules, although they will count as falling from whatever altitude the vehicle was at the Turn before it crashed. FALLING OVER (WALKERS)
 
 Whenever a walker Falls Over, either due to circumstance or due to Critical Damage, the driver rolls on the Scatter Diagram to determine which direction it falls (this also determines what Facing it lands on). The walker takes 1d10 Damage to that Facing. If the walker falls off of something it takes 1d10 Damage plus however many metres if fell. In both cases this Damage ignores Armour. The crew must take a Challenging (+0) Toughness Test or be Stunned for one Round. Assuming the walker is capable of moving, it can stand up as a Full Action.
-
-280
 
 <!-- page 282 -->
 
@@ -9142,8 +8596,6 @@ Very Hard –30
 
 To repair any of the different damage types a vehicle can sustain (see Damage Conditions later in this section) the players must take a Repair Test. A Repair Test is a standard Skill Test (see Chapter I: Playing the Game page 30) with the exception that players attempting a Repair Test can use a number of different Skills for the Test rather than one specific Skill (such as Tech-Use). The Repair Test is conducted in this manner to give most players the chance to repair minor damage, yet at the same time more crippling damage requires significant technical skill (such as Forbidden Lore (Adeptus Mechanicus) and Tech-Use). Any character attempting a Repair Tests must have at least one of the following Skills: • Common Lore (Adeptus Mechanicus) • Common Lore (Tech) • Forbidden Lore (Adeptus Mechanicus) Collectively these three Skills are referred to as Essential Repair Skills, and they are the bare minimum required for even the most simple Repair Test. A character need not possess all three Skills in order to attempt a Repair Test, but they must have at least one. Due to their complexity a number of Repair Tests will require additional Skills before they can be attempted and any additional Skill prerequisites will be listed in each individual Damage Condition. A successful Repair Test reverses the Damage Condition or repairs the Structural Integrity or Critical Damage the character attempted to negate.
 
-281
-
 <!-- page 283 -->
 
 Table 8-31: Repair Success & Failure Time Modifiers
@@ -9161,8 +8613,6 @@ The Difficulty of a Repair Test depends on the complexity of the repair and what
 ## REPAIR TIME
 
 Another important element to a Repair Test is how long it takes for the players to repair the damage. Repairing a thrown track link, banging the dents out of armour plating or fixing a weapon that has been locked in position usually takes a lot less time than replacing a weapon’s targeting system or installing a new grav-engine. Each Damage Condition has an associated Repair Time rated in hours, days, weeks or even months, and players will need to determine whether they have enough time to make the required repairs before attempting the Repair Test. Gaining additional Degrees of Success on the Repair Test can reduces the Repair Time, but additional Degrees of Failure can add to the Repair Time. It is possible for multiple Degrees of Failure to result in failed Repair Test, which might mean that the Repair Test must be reattempted (and the time already used is wasted) or, in some cases, further damage can be caused to the component the character had attempted to repair. Each Damage Condition will list any specific additional rules, but Table 8-31:
-
-282
 
 Degrees of Success (each additional)
 
@@ -9200,8 +8650,6 @@ Skill Requirements: Essential Repair Skill. Repair Difficulty: Arduous (–40). 
 
 Skill Requirements: Tech-Use or Trade (Armourer). Repair Difficulty: Challenging (+0). Ordinary (+10) if the character has both Tech-Use and Trade (Armourer). Repair Time: Varies/1 day per point of Critical Damage repaired. Critically Damaged vehicles take an exceptionally long time to repair, and only rare individuals steeped in the forbidden knowledge of the Omnissiah are truly capable of soothing the machine’s wounded spirit and coaxing life into it once again. If a vehicle has suffered any Critical Damage (not including Critical Damage caused by Righteous Fury) it is said to be Critically Damaged. It is rare for a commander to send a vehicle so heavily damaged into combat, but if a Critically Damaged vehicle is ever forced to fight it suffers a –20 penalty to all Operate Tests in addition to any other penalties or bonuses it may already have. Critical Damage must be repaired before any repairs can be made to Structural Integrity and each point of Critical Damage on a Critically Damaged vehicle must be repaired individually. Once a Critically Damaged vehicle’s has had every point of Critical Damage repaired the vehicle is then said to be Heavily Damaged. Repairing Critical Damage does not reverse any lingering Damage Conditions, such as destroyed weapons or vehicle immobilisation.
 
-283
-
 <!-- page 285 -->
 
 #### ON FIRE!
@@ -9219,8 +8667,6 @@ As noted in a number of results on the Vehicle Critical Hit Charts, it is possib
 #### Fire Damaged
 
 Skill Requirements: Essential Repair Skill. Repair Difficulty: Routine (+20) Repair Time: Varies/1 hour for every 6 Rounds/30 seconds (or part thereof ) the vehicle spent alight or had a crewmember or passenger within it who was on fire. Fires are understandably just as dangerous for vehicles as they are people. Exposed wires and cabling can melt, fuel systems can explode, and even something simple like seat or a control panel can be destroyed by fire, making operating the vehicle difficult if not impossible. Vehicles that have spent any amount of time on fire due to Critical Damage or have contained crew or passengers that have been set on fire, are said to be Fire Damaged. All Tests taken to Operate a Fire Damaged vehicle suffer a –10 penalty. See the On Fire sidebar for details on what happens to a vehicle that has been set on fire.
-
-284
 
 #### Motive Systems Impaired
 
@@ -9250,8 +8696,6 @@ targeting system results in the machine spirit rejecting its new home and the Re
 
 Skill Requirements: N/A Repair Difficulty: N/A Repair Time: N/A A number of results on the Vehicle Critical Damage Charts indicate that a vehicle has been destroyed without having exploded from within. This condition cannot be repaired, but items from within the vehicle can still be salvaged. In the case of personal items and items that are not part of the vehicle, these can be taken by players as they see fit (this includes any unused ammunition for any of the vehicle’s weapons). Weapon mounted on the vehicle that have not been destroyed can be removed and this requires the characters to make a Repair Test as if they were attempting to repair a Weapon Destroyed result (see above). The difference is that rather than replacing the weapon on a successful Repair Test, they instead successfully remove the weapon from the destroyed vehicle and may do whatever they wish with it. Players should always take into account the weapon’s weight and
 
-285
-
 <!-- page 287 -->
 
 size before they attempt to salvage it as some weapons, such as a Basilisk’s earthshaker cannon, could be very hard to move once removed. In all instances, the GM has final say on what can be salvaged and what, if any, special equipment the players require before they can salvage any extraordinarily heavy or cumbersome weapons.
@@ -9263,8 +8707,6 @@ Skill Requirements: Trade (Technomat). Repair Difficulty: Challenging (+0) for n
 #### Weapon Destroyed
 
 Skill Requirements: Essential Repair Skill. Repair Difficulty: Challenging (+0) for Sponson/Pintle mounted weapons. Hard (–20) for Fixed/Hull/Turret mounted weapons. A +10 bonus if the character has Tech- Use or Trade (Armourer). The Repair Difficulty for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will be Hard (–20) to replace). Repair Time: 8 hours for Sponson/Pintle mounted weapons. 16 hours for Fixed/Hull/Turret mounted weapons. The Repair Time for Co-Axial Weapons depends on what the weapon is linked to (e.g. a Co-Axial weapon linked to a Turret-Mounted weapon will take 16 hours to replace). Weapons that have suffered a Weapon Destroyed result cannot be repaired and must instead be replaced. The players must first obtain a new weapon to replace the destroyed one (see Logistics on page 161). Once a replacement weapon has been acquired the Repair Test is taken in order to install the new weapon. If the Repair Test is failed by two or more Degrees the weapon has been installed incorrectly and must be reattempted.
-
-286
 
 #### CONSTRUCTION TECHNIQUES
 
@@ -9287,8 +8729,6 @@ ROLE OF THE GM • REWARDS • MISSIONS AND CAMPAIGNS • INTERACTION • FEAR A
 –K’retth Surath, Chosen of Slaanesh I
 
 n ONLY WAR, players assume the role of the Imperium’s front-line soldiery, the fighting men and women of the Imperial Guard. They are the first, and sometimes only, line of defence against the hordes of enemies arrayed against Mankind, and unlike the Imperium’s other heroes, they are armed not with secret knowledge, vast starships, or superhuman vigour, but with grit, determination, a lasgun, and faith in the Emperor. They will struggle across the stars as a vital part of a military force gigantic beyond reckoning, against armies of uncountable foes that seek to destroy everything they hold dear. Bringing these titanic battles to life is the Game Master, who sets the stage and guides the players through their missions, creating adventures and plot points and spawning a whole host of characters
-
-288
 
 to both support and oppose them. The Game Master is responsible for conveying the tone of the game, bringing the setting to life, and weaving the adventures and plots the Player Characters find themselves embroiled in.
 
@@ -9314,8 +8754,6 @@ the men and women of the Imperial Guard, and they will give their last breath fo
 
 One of the most important rules for the GM is Rule Zero. Simply put, Rule Zero says that the GM is expected to exercise common sense and good judgement in his game. He is allowed to supersede the game rules in the interest of ensuring that the game runs smoothly, the stories are interesting, and everyone has a good time. The GM should also remember that excessive or arbitrary use of Rule Zero usually results in an empty gaming table. Simply put, don’t abuse it!
 
-289
-
 <!-- page 291 -->
 
 ## Running an Only War Game O
@@ -9325,8 +8763,6 @@ NLY WAR is a game of heroism, sacrifice, survival, and glory. It takes place in 
 #### GAME MASTERING IMPERIAL GUARD SQUADS
 
 The story of ONLY WAR is bigger than any one soldier. It is the story of men and women of the Imperial Guard fighting alongside one another, living and dying in its defence and the defence of one another. It is vital that the GM encourages the characters to form a bond with the men and women they serve alongside. As withering enemy fire pours down upon their Squad, the players should recognize that they stand shoulder to shoulder with loyal comrades-in-arms, those with whom they share a bond of brotherhood. The Squad is not just an extension of the players’ character sheets: the characters’ Comrades are a host of supporting characters, each with their own lives, quirks, hopes, and stories. Some of the most important NPCs in an ONLY WAR campaign are the characters’ brothers-inarms, the soldiers they fight alongside in their Squad. Characterizing NPCs within the character’s unit, even those who are likely to die in the coming conflict, is vital, for in the universe of Warhammer 40,000 there is no heroism without sacrifice. Additionally, portraying the traditions, character, and culture of the Squad and regiment is as important as portraying the characters’ Comrades themselves. It may be helpful to think of the regiment as a whole as its own sort of NPC. Portraying its uniqueness is vital to bringing an ONLY WAR campaign to life.
-
-290
 
 ## THEMES IN ONLY WAR
 
@@ -9366,8 +8802,6 @@ As the characters rise through the ranks, more and more responsibility will be t
 
 Guardsmen must often expend great effort on mere survival. When a campaign is not going well, or when an army’s supply line has been disrupted, making sure that his unit will get its next meal is often a major concern for a commanding officer. If the campaign is going
 
-291
-
 <!-- page 293 -->
 
 well for the Imperium, such things are trivial concerns, but in lean times, scrounging for supplies or making sure that equipment is in good repair with limited resources can be major undertakings of vital importance to the very survival of a squad. Sometimes resource management will be a function of the mission itself, such as when an objective takes the players far behind enemy lines with no hope of support.
@@ -9379,8 +8813,6 @@ As part of his role in bringing the setting to life and adjudicating the actions
 #### GUIDELINES FOR RUNNING NPCS
 
 While every NPC will be different and can be played with his own unique style and flavour, there are a few guidelines that the GM should bear in mind. These are intended to help the GM in situations where he is unsure what an NPC would do or how he would react to the actions or words of the player characters. What are their motivations?: The most important aspect of running any NPC is knowing what motivates him. An Inquisitor working with the Imperial Guard will react very differently to the group’s actions if he is in fact an agent of the Ruinous Powers plotting their destruction. An Imperial commander, driven by his own lust for glory (at the cost of his men), may issue orders or make reckless decisions that could place the entire squad in peril. For most NPCs, motivations do not need to be too complex and usually centre on some selfish (or selfless) goal, such as personal wealth and glory or loyalty to allies or faith in the Emperor. The important thing is that it gives the GM a clear guide for how the NPC reacts when things get messy (as they always do). Not everyone wants to die: Just as in the real life, the majority of people in the 41st Millennium do not want to die. This means many foes run away (especially those without a great deal of combat
-
-292
 
 expertise). Others refuse to fight to the death, surrendering to the characters’ mercy, or fleeing rather than face certain annihilation. Even foes who are committed to dying, such as fanatical followers of Chaos or alien thralls, may choose carefully when to sell their lives. Don’t steal the limelight from the PCs: While it may be important at times for an NPC to step in and save or help the Player Characters, in general the players should be the ones who determine the success of failure of their own missions. NPCs can play very important roles in the story as supporting characters, or they may occasionally act as saviours when the situation looks hopeless, but having a powerful NPC constantly bailing the PCs out usually leads to trouble. The players may begin to feel that their efforts are meaningless, or they may start to over-rely on such NPCs, calling in the cavalry every time the going gets tough. Players should feel that the achievements of their characters are a result of their own actions and choices. It is important to remember that the Player Characters are the stars of the story, not the NPCs. What’s in a name?: Finally having a list of generic names on hand can be a great help. Any gaming world is populated with scores of lesser NPCs that the players may come into contact with, and having a name handy can make all the difference in bringing these supporting characters to life. Rewards
 
@@ -9414,8 +8846,6 @@ Difficulty XP Award Easy 50 Routine 70 Ordinary 100 Average 130 Challenging 170 
 
 Game Masters may also offer Experience Points to players for exceptional roleplaying. The amount of these awards is left up to the Game Master’s discretion, and typically range from between 100 and 500 xp. The GM should be careful, however, only to give out those awards when he feels that a player particularly deserves it, and usually only when the player has done something extraordinary such as taking an action that puts his character in mortal danger because it is “what his character would do.”
 
-293
-
 <!-- page 295 -->
 
 ## FATE POINTS
@@ -9433,8 +8863,6 @@ Imperial Honours are commendations that are recognised, in one form or another, 
 #### Medallion Crimson
 
 The Medallion Crimson is awarded to Imperial Guardsmen who continue fighting even after sustaining grievous injury. Description: Varies, but is usually presented as a skull with three stylized red gems inset beneath it. Awarded for: Continuing to fight the enemies of the Imperium after having suffered a Critical Wound (see page 256). Squad Bonus: When the wearer of this medal takes Damage for the first time in a combat encounter, reduce that Damage by 1 to a minimum of 0.
-
-294
 
 #### Ribbon Intrinsic
 
@@ -9484,8 +8912,6 @@ There are countless medals pinned to the uniforms of Imperial Guardsmen across t
 
 The Shield of Sacrous is a regimental award for the 19th Brontian Longknives for having seen service on the planet Sacrous. Description: A shield with a planet etched in its centre. Awarded for: Victory in a major engagement on the planet Sacrous. Squad Bonus: +10 to all Fellowship Tests when interacting with other Sacrous veterans.
 
-295
-
 <!-- page 297 -->
 
 ## Missions
@@ -9503,8 +8929,6 @@ The main duty of the soldiers of the Imperial Guard is a simple one: follow orde
 #### ACTIVE MISSIONS
 
 Active Missions usually revolve around specific objectives handed down to the squad by command, and they are normally offensive in nature. Every Active Mission will have a primary objective that the squad is required to complete, and many will have secondary and even tertiary objectives assigned to them. These missions have a clear goal and ending that the squad can work towards. Common Active Mission Archetypes: Recon, Escort, Assault, Search and Destroy, Special Ops, Open Warfare.
-
-296
 
 #### STANDING ORDERS
 
@@ -9586,8 +9010,6 @@ THEY KNEW WE WERE COMING... The enemy has been forewarned of the squad’s arriv
 
 The battle-lines shift, and the unit finds itself cut off from the main Imperial force. It is unlikely that they’ll be able to vox in for support, and they may have to travel quite a way to regroup if they don’t have the strength to break back through the enemy’s lines and return to safety.
 
-297
-
 <!-- page 299 -->
 
 #### RIVALRY
@@ -9597,8 +9019,6 @@ The unit is working in close proximity to another Imperial Guard unit with which
 ## DEBRIEFING
 
 The first order of business after any major engagement is damage assessment and burial (if the unit has time for it). Burial Procedures are handled by regimental tradition, and are as diverse as the planets from where the Imperial Guard claims its tithe. Guardsmen from a regiment composed of primitive warriors may hold elaborate ceremonies, burning their fallen comrades on funeral pyres and singing dirges about their ancestors well into the night, while Guardsmen from a particularly brutal Death World may do little more than grab their dead brothers’ dog tags and any boots in good repair before moving on. Damage Assessment is handled by the unit’s quartermaster, though some larger units (or units that are composed primarily of illiterate soldiers) may have a Departmento Munitorum adjutant that handles this paperwork for them. Once the unit has returned to their lines or base camp and met up with the rest of the army, they can expect to be fully debriefed. A Squad of lower rank, one that has habitually upset command, or one has simply gained the enmity of the wrong people,
-
-298
 
 can usually expect to have their unit thoroughly inspected, to have most of their command decisions critiqued, to experience relatively hostile interrogations, and be expected to file detailed after-action reports. Veteran Squads or Squads who have successfully gained the respect of the campaign’s commanding officers (or who have successfully bootlicked their way into little or no oversight) are usually given much greater autonomy, with a cursory inspection and with command only intervening in the case of gross misconduct, disobeying orders, or abuse of command (real or perceived). It is at this time that medals and honours are awarded, disciplinary actions noted, reports filed, any necessary executions carried out, and new orders given.
 
@@ -9638,8 +9058,6 @@ Dropping into a hostile landing zone is a harrowing experience. The Imperial Gua
 
 If the landing phase has gone smoothly, with landing points established, and the Imperial forces are not forced to withdraw, the Imperial forces will wage a war of pacification on the planet. Usually the campaign’s command will have a few high priority targets, depending on the nature of the planet. The governor’s palace is a common first target, depending on the planet’s level of fortification, as are various defensive arrays and support structures. On a hive world, the fighting may move from hive to hive, as rebellious forces are divided and then crushed. Some planets, especially those with access to a source of fresh troops, may fight the Imperial Guard to a stalemate. These planets often become war worlds, and such conflicts have been known to last many decades or even centuries, as each side of the conflict continually sends troops to the front lines.
 
-299
-
 <!-- page 301 -->
 
 #### Phase Three: Compliance
@@ -9657,8 +9075,6 @@ If the Imperial force arrives ahead of the vanguard of the invading army, they w
 #### Phase Two: Defence
 
 The types of threats to a planet that necessitate intervention by the Imperial Guard are terrible indeed. Mere raiders would usually be left to a planet’s garrison. When the enemy arrives, the ensuing fighting is guaranteed to be of epic scale. The fighting will usually begin in orbit, with those on the ground watching the combat in the stars, preparing for the carnage of the inevitable battle. Sometimes, such as with the terrible Tyranid menace, the sun will
-
-300
 
 be blotted out by their sheer numbers. The Guardsmen must look to their faith in the Emperor, and hold fast. The fighting itself is usually fierce. The numberless enemy will be looking for any hole in the Imperial defences, and it will be up to the loyal Guardsmen to make sure that emplacements are functioning and breaches are manned. The fighting usually becomes close-quarters and chaotic, and as casualties mount on both side it can be difficult to see a clear victor. Eventually the dust settles, and one side or the other is triumphant. One of the best scenarios that a Guardsman can hope for in situations like these is to see his regimental flag still flying high in the aftermath of a full-scale attack from humanity’s treacherous foes.
 
@@ -9714,8 +9130,6 @@ In order to recognize the best place to strike, an officer must have an intuitiv
 
 Roll Difficulty Opposing Tactical Acumen Examples 1-20 +10 Mindless Rampaging Ork horde, Termagants cut off from the Hive Mind 21-40 +0 Unthinking Bloodthirsty Warriors of Khorne, “cunning” Ork attack 41-60 –10 Skilled Imperial Guard Commander 61-80 –20 Expert Chaos Space Marines 81-00 –30 Transcendent Ancient Sorcerer of Tzeentch, Eldar Farseer
 
-301
-
 <!-- page 303 -->
 
 Event. To determine the difficulty of a Battlefield Awareness Test, the GM may use his own judgement, based on the ability of the opposing battlefield commander, or choose from or roll on Table 9–2: Battlefield Awareness Difficulty. In some cases, such as when the opposing force is being led by a known enemy commander, it may be appropriate to make the Logic or Scholastic Lore (Tactica Imperialis) Test an Opposed Test with that adversary. A Battlefield Awareness Test should only be necessary when the characters are attempting to take initiative in a battle, so the GM may use his discretion if he doesn’t believe that the situation warrants a Test, such as when the unit is being attacked by the enemy force. A Battlefield Awareness Test can also be used to mitigate or instigate a surprise attack, and may be used in place of both the Stealth and Awareness Skills when in a Massive Battle, at the GM’s discretion.
@@ -9745,8 +9159,6 @@ Lava Flows, Sandstorms, Millions Strong Armies
 #### BATTLE EVENTS ARCHETYPES
 
 Anything that may conceivably happen in a large scale battle is suitable as the basis for a Battle Event. The Player Characters may notice a weakness in an enemy fortification and attempt to blow it up with explosives, or they may see an adversary from earlier in the campaign and try to take him out for revenge. Below are a few archetypes useful in creating unique Battle Events for a given campaign.
-
-302
 
 #### Surprise Attack
 
@@ -9808,8 +9220,6 @@ When a player uses an Interaction Skill against a group, such as commanding a un
 
 Difficulty Modifier Charm Command Deception Intimidate Easy +30 Infatuated Fanatical Gullible Terrified Routine +20 Affectionate Devoted Trusting Frightened Ordinary +10 Favourable Loyal Accepting Startled Challenging +0 Indifferent Indifferent Indifferent Indifferent Difficult –10 Disdainful Resentful Suspicious Brave Hard –20 Contemptuous Disloyal Sceptical Courageous Very Hard –30 Disgusted Mutinous Disbelieving Foolhardy
 
-303
-
 <!-- page 305 -->
 
 ## Fear and Damnation
@@ -9862,8 +9272,6 @@ The character crumples to the ground for 1d5+1 Rounds and begins sobbing, babbli
 
 The character is so overcome with terror that his heart immediately stops. He must make a Challenging (+0) 171+ Toughness Test or die. If the Test is successful the character still falls catatonic for 1d5 hours as above.
 
-304
-
 <!-- page 306 -->
 
 ## FEAR
@@ -9898,8 +9306,6 @@ Life on the battlefield is harsh, and a soldier of the Imperial Guard can expect
 
 A character is classified as having a certain Degree of Madness depending on how many Insanity Points he has accumulated. This classification gives a player a broad idea of the state of a character’s mind and how close to the edge he has become. A character’s Degree of Madness also determines the modifier that will apply to Tests taken to avoid Mental Trauma.
 
-305
-
 <!-- page 307 -->
 
 Table 9-7: Insanity Track
@@ -9917,8 +9323,6 @@ Mental disorders reflect the permanent, long-term effects on a character’s min
 #### ONLY THE INSANE SHALL PROSPER...
 
 The more insane a character becomes, the less horrific things seem. After all, what are the terrors of the battlefield compared to the horrors a soldier sees when he closes his eyes? If the tens digit of a character’s Insanity Point total is double (or more) a thing’s Fear Rating (see page 305), the character is unaffected by that source of Fear and does not need to make a Fear Test.
-
-306
 
 #### Disorders and Their Severity
 
@@ -9994,8 +9398,6 @@ The character becomes completely traumatised and virtually unresponsive. He can�
 
 With the GMs permission, a character may use xp to remove Insanity Points. It costs 100 xp to remove a single Insanity Point. A character may never go down a Degree of Madness, and so will never lose one of their disorders through this method. The removal of Insanity Points should be properly represented as time and effort spent by the character in game (long-term palliative care, prayer, fasting, penance, recuperation in quiet and pleasant surroundings, etc.).
 
-307
-
 <!-- page 309 -->
 
 ## CORRUPTION
@@ -10056,8 +9458,6 @@ Strange Addiction: The character is addicted to some bizarre and unnatural subst
 
 94–00
 
-308
-
 <!-- page 310 -->
 
 Table 9-10: Corruption Track
@@ -10084,8 +9484,6 @@ For every 10 total Corruption Points a character gains, he must make a Willpower
 
 A character’s Corruption Points total is also used to determine the warping effects of Chaos upon his body. As his Corruption builds, his flesh may revolt, twisted by the power of dark gods. For every 30 Corruption Points a character gains, he must make a Test against two Characteristics of his choice or suffer a Minor Mutation (in the form of a Trait). He may not Test against the same Characteristic twice to resist mutation. A player should make a note on his Character Sheet of the Characteristics he has already Tested to resist mutation. Traits that are recommended to inflict on a character as his Minor Mutation include: Blind, Burrower, Dark-sight, Fear (1) Disturbing, Multiple Arms, Natural Armour (4), Natural Weapons, Quadruped, Regeneration, Size (either Hulking or Weedy), Sonar Sense, or Toxic. These Traits can be found on page 154 of Chapter V: Talents and Traits, and the exact cosmetic form they take is left up to the GM.
 
-309
-
 <!-- page 311 -->
 
 ## Using Only War with Other Games
@@ -10107,8 +9505,6 @@ DARK HERESY presents a wealth of knowledge about the dayto-day operations of the
 #### ROGUE TRADER
 
 ROGUE TRADER has ship-to-ship combat rules that are as well-suited to simulating high-level Imperial Navy engagements as they are to the operations of any given Rogue Trader vessel. ROGUE TRADER
-
-310
 
 Table 9-11: Skill Changes
 
@@ -10184,8 +9580,6 @@ These Traits no longer multiply Characteristic Bonuses, but rather increase them
 
 This Trait no longer exists. Unnatural Agility now increases movement values where it did not Unnatural Speed before, rendering Unnatural Speed redundant.
 
-311
-
 <!-- page 313 -->
 
 Table 9-14: Weapon Quality Changes
@@ -10214,8 +9608,6 @@ Normally, when a PC or a squad reaches 100 on the corruption track, the game is 
 
 Some of the most common mechanical questions for integrating characters from different games are covered here, although this discussion is by no means exhaustive, and the finer points must always be up to the GM’s judgement. When running a game using characters or other elements from more than one WARHAMMER 40,000 ROLEPLAY game, the GM should select a primary game, and the game is then run under the mechanics of the primary game. All game play follows the Playing the Game and Combat Chapters of the primary game and that system’s rules for Psychic Powers. Characters from games other than the primary game use their own system’s rules for character creation and progression. The characters’ access to Skills and Talents is therefore also based on their own system, though with any differences in a Skill or Talent’s wording or rules, the primary game takes priority. Many Skills, Talents, Traits, and Weapon Qualities have changed in small but significant ways from the versions found in previous games. The remainder of this section covers in broad and simple terms some the biggest differences that may affect characters created from games other than ONLY WAR: Degrees of Success and Failure: Degrees of Success and Failure in the previous games begin at 0, for succeeding or failing by less than 10, with a single Degree for every full 10 by which the Test
 
-312
-
 was passed or failed. ONLY WAR instead begins at 1 Degree for the most basic level of success, adding an additional Degree of Success or Failure for every 10 as above. The overall difference is of one Degree in either direction, and elements converted from other games should be adjusted to account for this change. Skills: A number of skills present in previous games have been consolidated into a smaller number of broad skills in ONLY WAR. In addition, the system for Skill Mastery has changed slightly, adding an additional level of mastery that didn’t exist previously. Table 9–11: Skill Changes summarizes these changes. With regards to Skill Mastery, any character with a +20 in a given Skill and the Talented Talent for that Skill, should be considered to have it at the Veteran Skill Rank in ONLY WAR terms. Players should notice that, in turn, there is no longer a “Talented” Talent that provides +10 to a chosen Skill. In addition, the Invocation skill has been removed. Talents: A number of Talents presented in previous games have been changed or renamed in ONLY WAR, the main details of which are summarised in Table 9–12: Talent Changes. In addition, a number of abilities that were previously Talents have now been redefined as bionic implants augmented by Talents, though the effects have largely remained the same. Traits: A number of Traits presented in previous games have been changed or renamed in ONLY WAR, the main details of which have been summarised in Table 9–13: Trait Changes. The change to Unnatural Characteristics is particularly significant when dealing with Player Characters, specifically Ascension-level DARK HERESY characters, all DEATHWATCH characters, and xenos characters from ROGUE TRADER. The Characteristic Bonuses of all such characters should be recalculated when transferring them into ONLY WAR. Weapon Qualities: A number of weapon qualities presented in previous games have been changed or renamed in ONLY WAR, the main details of which have been summarised in Table 9–14: Weapon Quality Changes.
 
 <!-- page 314 -->
@@ -10231,8 +9623,6 @@ was passed or failed. ONLY WAR instead begins at 1 Degree for the most basic lev
 –Sermon the First, Inquisitorium Unicus F
 
 or countless thousands of years, mankind has known nothing other than war. Since time immemorial, brother has slain brother in the name of justice, progress, liberty, or any of a thousand other fallacious creeds. Yet, at no time in Man’s ceaseless struggle for survival have his hands been so blood soaked, his heart so consumed with hatred, or his mind filled with such fiendishly murderous stratagems as they are at the close of the 41st Millennium. For the vast majority of humanity’s existence, its wars and the destruction they have unleashed were confined
-
-314
 
 to one single orb—Earth, or Holy Terra. Forty thousand years after his escape from the bloody crucible of his birth world, Man has carried war in all its forms to the very stars. From one extent of the galaxy to the other, countless worlds have known the tread of men. Most have come as settlers, many as conquerors, but no world has been untouched by the fires of devastation. Entire planets have burned at mankind’s passing, whole species cast upon the fiery pyres of extinction. Yet, it would be a heretic, or a fool of the very worst kind, who condemned mankind as wanton or unjust in his bloody ways. Even before he broke the shackles of Old Earth, Man was engaged in a war for his very survival. At once both driven and haunted by his own dark passions, Man ever strove for the very survival of his species. For countless aeons the species existed on the precipice, until, that is, mankind dragged himself from the dark pit of barbarism and clad himself in the trappings of civilisation. Soon he found that civilisation brought with it progress, and the field that benefited most was not philosophy or art, but science, which soon begat technology. With the ability to harness the very elements of creation came an undreamed of capacity for destruction and it was for a time as if mankind had regressed to its basest state and stood upon the verge of racial extinction once more. In time, however, humanity mastered technology and turned its eyes upon the distant stars. The bitter struggle from cave to skyscraper had taken mankind countless ages, but the journey that saw his horizons expand exponentially was achieved in what amounted to the blink of an eye. Though
 
@@ -10250,8 +9640,6 @@ he galaxy-spanning Imperium was founded when the Warp storms, which had for coun
 
 were tolerated and allowed their continued existence, most were found to be too horrific in nature to be treated with. For two centuries, the Emperor led his glorious armies until, finally, the re-conquered worlds could be bound together as a whole. Returning to Earth to prepare for this next stage in the building of the greatest stellar empire ever conceived, the Emperor turned over command of his crusading hosts to his most favoured scion, the Space Marine Primarch Horus. But Horus was oathed to forces other than the Emperor, his soul bound over to the Ruinous Powers—the fell gods of Chaos. Horus corrupted fully half of the Emperor’s armies, and his machinations plunged the nascent Imperium into a war the like of which the galaxy had never before seen. For the best part of a decade, the galaxy burned and all that the Emperor had achieved was cast upon the funereal pyres of galactic civil war. At the last, Horus laid siege to Terra, the last bastion of mankind, and humanity’s light guttered as the darkness closed in about it. With the fate of his entire species hanging in the balance, the Emperor confronted his son and the two fought the battle that would decide the next ten thousand years of mankind’s history. Though it cost him mortal wounds from which he would never recover, father slew son, and the Emperor’s broken body was enthroned within the life-sustaining machineries of the Golden Throne. There it remains to this day, a desiccated and shrivelled prison for the most potent and wondrous mind ever born to mankind. What remained of the Imperium in the wake of the Horus Heresy was slowly rebuilt, yet it was cursed never to attain the heights of glory the Emperor had envisioned. The Great Crusade had been an endeavour founded on hope, reason, and cooperation, in which benighted superstition and barbarism were to be driven from the hearts and minds of humanity. With the destruction heaped upon the worlds of men by the all-consuming galactic civil war, such notions were proven misplaced at best, and criminally negligent at worst. Hope fled in the face of mankind’s propensity to destroy all that had been achieved. Reason was vanquished by the daemonic powers unleashed during the conflict. Cooperation was by brutal necessity transformed into enslavement, for nothing short of total acquiescence to authority would facilitate survival in the face of the horrors that still confronted mankind. In the wake of total civil war, those horrors closed in upon the shattered Imperium from every quarter. With its worlds clustered into scattered sectors, which were themselves spread throughout the vastness of the galaxy, the Imperium had no external borders that could be defended by a strong military presence. Instead, every sector was a potential target for the aliens, outcasts, and other, still worse things that haunted the uncharted depths between each sector. The Imperium’s fortunes waxed and waned as the centuries turned to millennia, but somehow it endured every possible disaster, from alien invasion to schism and far, far worse. The one constant throughout the long ages has been war, and not a single one of the million and more worlds of the Imperium is untouched by it. The Imperium is so vast it is impossible to govern centrally, and so each world must look first to itself when faced with threats, whether internal or external. In the ruler of each world is
 
-315
-
 <!-- page 317 -->
 
 #### THE WARP
@@ -10259,8 +9647,6 @@ were tolerated and allowed their continued existence, most were found to be too 
 So vast is the Imperium that travel between its worlds and sectors is only possible at all because mankind is able to voyage between the stars by setting sail upon the so-called Sea of Souls, the Empyrean, or simply the Warp. An unreal dimension of pure energy, the Warp is a boiling ocean inextricably linked to the material universe. It is populated, so mystics and madmen claim, by the unformed, insensate souls of mortals, and because of this, it resounds with the passions unleashed in the material realm. When war rages in the galaxy of man, the Warp too seethes and boils with hatred. When mortals scheme and plot one another’s downfall, so the Warp churns with malicious intent. When desecration and blasphemy rule, so the Warp echoes with shrieks of pain and pleasure. When all that mortals have created is torn down for nothing more than the joy of destruction, so too does the Empyrean boil over with death and rebirth. These unreal stirrings form currents of emotion, which conjoin to become raging storms. From these congeal unknowable intelligences, beings created by the passions of mortals. Having awoken, the nascent gods both feed upon the emotions that birthed them and in turn inspire them, completing a circle that has existed as long as the mortal races. While many of these nascent beings fade or die stillborn, several have risen to such power that nothing may now undo them. These are the four Gods of Chaos, the Ruinous Powers—Khorne, the Blood God; Tzeentch, the Changer of Ways; Slaanesh, the Darkling Prince; and Nurgle, Father of Decay. Though the desires and passions that drive these fell beings are beyond mere mortals, they are worshipped and beseeched across the galaxy by those sufficiently deluded or desperate to seek and harness but a fraction of their power. A few do so successfully, their dark ambitions realised to the detriment of the entire galaxy. Most are unable to withstand the raw power of the Warp, their souls seared to ashes and their bodies mutated into gibbering, writhing masses of tentacles and bubbling flesh. It is hardly surprising that the prospect of traversing such a realm as gave birth to these beings is a fearful prospect for most, yet without Warp travel the Imperium would cease to exist as a coherent whole. Voyages that would take centuries by conventional means can be achieved in days by Warp travel. Only by enveloping itself in a bubble of reality created by a ship’s Gellar Field can it hold at bay the hungry fiends that populate the Warp through which it sails. The Warp is at once essential to the Imperium’s survival, and likely the source of its ultimate doom. The common vassal of the Imperium knows very little of interstellar travel and in all probability will never set foot on alien soil. However, each year countless millions are swept up from the drudgery of everyday existence and drafted into the Imperial Guard to be shipped out to a warzone light years away. For many, the Warp-spawned nightmares that haunt them day and night are made all the more terrifying for never having known that such a voyage was possible.
 
 vested total power, his only duties to the larger stellar empire being the regular culling of those born with dangerous psychic powers and the provision of at least one tenth of his military might for the numerous wars of the Imperium. Though no two worlds of the Imperium are exactly alike, ranging from barbarous jungle-dwellers to refined hivedwelling elites, each is required to defend itself and the greater mass of humanity. Those who do not toil ceaselessly to manufacture the weapons and stocks of war must serve at the front line, whether it be on the world of their birth of light years away beneath an unfamiliar sun. The Imperium is an impossibly vast and, in places, crumbling edifice, its every effort turned towards the daily struggle for the survival of the entire human race. It is a barely functioning system capable only of consuming itself in its own death throes, each thrashing outburst capable of destroying entire worlds and whole alien empires. Despite its decrepitude, the Imperium endures, for humanity has so embraced its fate that no effort is beyond it, no deed below it. There is no length to which the masters of mankind will not go to ensure the survival of the species for but one more day, though the stars themselves might be extinguished in the process. In such a battle for survival, there can be no individuals. Each man and woman is but a brief tally mark upon the ceaseless roll of life and death that counts inevitably towards the end time, the final battle that will decide not only the fate of the human race, but of the entire galaxy it lays claim to.
-
-316
 
 ## THE MASTERS OF MANKIND
 
@@ -10276,8 +9662,6 @@ such as is possible, of the Imperium. In reality, this august body concerns itse
 
 well as a staging area for fleets and armies shipping out to distant warzones. Each Segmentum fortress is an impregnable bastion able to withstand the most concerted assault and they are to all intents and purposes the penultimate defences at the Imperium’s disposal. Should they fall, then Terra would be next, and that is beyond the comprehension of any who serve in them. At the very pinnacle of military power sits the High Lord responsible for the Imperial Guard—the Lord Commander Militant—yet this is not a permanent seat and so such an office may not always be filled. In reality, power is devolved to the Lords Militant, senior Imperial Guard generals, and Imperial Navy admirals based at the Segmentum fortresses and granted control over vast bodies of warriors and warships. When the High Lords issue a mandate to launch a crusade or defend a region, one of these individuals is given the solemn duty of enacting their will. Very occasionally, an undertaking will be of such gravitas that a special office is required, an appointment only made in the most extreme circumstances and by one incumbent at a time. This is the appointment of Warmaster, a rank that encompasses such
 
-317
-
 <!-- page 319 -->
 
 #### THE ADEPTUS CUSTODES
@@ -10285,8 +9669,6 @@ well as a staging area for fleets and armies shipping out to distant warzones. E
 A cadre of puissant warriors said to be every bit as stoic and super-human as the Space Marines, the Adeptus Custodes are the grim sentinels of the Emperor’s throne room. Clad in suits of golden armour, each as ancient as the Imperium itself, and forged by the hands of master artisans, the Adeptus Custodes stand eternal vigil over the wizened form of the God-Emperor of Mankind. It is said that none may even set foot upon the sacred ground of Holy Terra if they mean the Emperor ill without the Adeptus Custodes knowing of it. Certainly, none may approach the Golden Throne without passing beneath their unblinking gaze, nor that of the Titan god-machines said to watch over the throne room with weapons mighty enough to slay entire armies.
 
 unsurpassed power that it is almost as if one of the High Lords were leading the armies of the Imperium in person. Because it was an individual with the same title who brought the Imperium to its knees ten thousand years ago, many prefer to use an alternative, the most popular of which is Lord Solar. Those who bear such rank are truly the greatest of leaders and their power is unsurpassed. They lead crusades against alien empires and into benighted regions of the galaxy, taking vast swathes of space for the Imperium or re-capturing regions long since lost to humanity. While huge power is vested in the Lords Militant in the Segmentum fortresses, even these individuals are often unable to comprehend the military situation at the sector level. This falls to the local divisions of the Departmento Munitorum, who provide the infrastructure that allows for the raising and support of armies within a sector. While each sector has an Administratum representative known as a Sector Lord acting as its figurehead and master in all matters of sector-wide coordination, it is in the planetary lords that most power at this level resides. These so-called Peers of the Imperium are required to maintain their own forces at appropriate levels of readiness and skill, and to turn portions of these forces over to the Departmento Munitorum upon demand. The planetary governors are plagued by numerous concerns, not least of which are rebellion within their own populations and external attack from pirates or aliens. Perhaps because of the travails each world faces and the unique manner in which each has developed its armed forces, each is able to produce regiments of prodigious skill, uniquely suited to the specifics of warfare on their home world. Many are highly specialised, while others are blessed with countless generations of noble service from which to draw inspiration, and a planetary governor that squanders such an inheritance is likely to face the most extreme kind of censure. Should the Administratum judge a governor lacking in the prosecution of his duties to the wider Imperium, he may be called upon to step down, and if he does not, a punitive expedition raised to force the matter. Such is the endless cycle of war on which the Imperium is founded.
-
-318
 
 ## THE EMPEROR’S WARS
 
@@ -10301,8 +9683,6 @@ By decree as ancient as the Imperium itself, each of the million and more worlds
 world within a broadly spherical region centred on the source. However, the nature of Warp communication is far from stable, and so it is quite possible that worlds much further away will receive the transmission first, or that it will be garbled and all but unintelligible to those who receive it. In addition, Warp travel relies upon more or less stable routes along which vessels may sail, but if there is no such route between two worlds, they might as well be on the other side of the galaxy from one another for all the help that can be offered. When such a plea is received, it is acted upon by the Departmento Munitorum mission present upon that world, which sets in motion a well-established chain of events. Depending on the nature of the threat communicated, anything up to ten per cent of the local planetary governor’s forces, and sometimes much more, can be immediately “tithed” into the Imperial Guard. Defence forces previously under the direct control of the local planetary lord are mustered on the founding fields and in a ceremony of great honour and gravitas, granted a numeral, which may have been borne many times by other regiments from that world. Then, the regiments board the Imperial Navy troop transports and ship out to the flashpoint, though the journey might take days, weeks, or even months, depending on prevailing conditions in the Warp. Once on board the mighty troop conveyance ships, the newly raised regiments are subjected to a demanding regime of assessment, training, and indoctrination. Local variants of equipment not used anywhere other than the regiment’s home world are often discarded, for there can be no logistics train leading back to that world once the regiment is committed, and so maintaining rare marks of weapons or vehicles will be impossible. Where needed, regiments are re-equipped with standard models of common equipment and trained in its use without respite. In truth, however, most regiments retain their own equipment and uniforms, however outlandish or anachronistic, and by the time they arrive at the warzone they are thoroughly prepared for the conflict ahead. Sometimes, these newly raised forces are not actually the first to reach the trouble spot. Fastest of all the Imperium’s forces are the super-human Space Marines of the Adeptus Astartes, these elite warriors equipped with vessels so fast and with such range that their force can be projected almost anywhere in the galaxy. As potent a force as such mighty warriors are, though, they are few, and to commit them against anything other than the very centre of the enemy’s mass would be a criminal waste of resources. Space Marines never become embroiled in wars of attrition—that is the task of the Imperial Guard. Other forces that might answer a beleaguered world’s call for aid include the Imperial Navy, its mighty warships able to unleash a fearsome barrage of orbit-to-ground ordnance from which no foe is safe, yet its ground forces not suited for prolonged or massed actions. Companies of mercenaries might rush to the warzone too, eager to sell their services to the desperate defenders, as might the forces of the Ecclesiarchy, the private armies of Rogue Trader or Navigator Houses, or even the indentured troops of powerful and martially-minded Inquisitors. But ultimately, unless such forces can achieve a rapid and overwhelming victory, it is the Imperial Guard that must prosecute the Emperor’s wars. Large numbers of regiments
 
 are raised in response to each crisis, for the nature of Warp travel makes predicting when, or even if, they will arrive all but impossible. It is not uncommon for entire armies to arrive decades, or even centuries after setting forth for a warzone. On several occasions one has arrived ready for war only to discover the world it was despatched to liberate a barren waste, or even worse, entirely in the thrall of some alien empire. Having arrived at its destination, the new regiment is invariably pitched directly into the churning cauldron of war. Initial casualties can be so high that the regiment ceases to function within days or even hours of its first deployment. Those that survive the initial shock, however, might go on to become veterans trusted by their commanders to carry the day no matter the odds. Invariably, the regiment becomes a rag-tag shadow of its former self, with new and sometimes unfamiliar equipment replacing that with which the regiment was initially equipped. New items of uniform replace old, worn out ones, and soon the regiment shows scant resemblance to how it started out. Inevitably, regiments suffer casualties and so they are often merged together with similarly reduced formations. Where possible, regiments from the same home world are joined in this way, but this is not always an option. Great care must be taken in such circumstances, for a badly considered regimental merger might result in an ill-coordinated fighting body consisting of warriors barely able to understand one another’s dialects and sharing very few traditions. Sometimes elements of a regiment are seconded to other formations, such as an infantry company tasked with providing close support for a heavy artillery regiment, and simply never returned. Such pairings often become permanent as the tides of war carry units far away and all contact is lost. Very occasionally, a regiment survives or even prospers in the field for significant lengths of time. Where possible, these long-service veterans are assigned to crusade forces where their great experience can be harnessed to push forth the borders of the Imperium. As an incentive, some regiments are promised settlement rights on those planets they conquer. If successful in their endeavour, the regiment’s troops and their ramshackle train of followers become the core of a new population, the officers the basis of the ruling class. In generations to come, the world may be able to support regimental foundings of its own. Thus, there are worlds scattered about the entire galaxy founded on the half-remembered traditions of far older societies. One Departmento Munitorum historator database claims to record over three dozen frontier worlds named “Nova Cadia” or some variation on that theme, and that the two most distant are separated by 77,000 light years of space. Such a claim cannot be verified within the lifetime of any one scribe, but few would doubt that it is very possibly true.
-
-319
 
 <!-- page 321 -->
 
@@ -10412,8 +9792,6 @@ Imperial Navy Imperial Guard Homeworld Forge World Daemon World
 
 he Imperium of Man is spread impossibly thin across an estimated two-thirds of the entire galaxy. The volume of space claimed in the name of the Emperor contains hundreds of millions of stars, many host to their own planetary systems, and yet there are only an estimated million or so planetary governors occupying the thrones of the Imperium’s worlds. While it is true that some governors rule not just a single planet but an entire system, and that other worlds have no governor at all, the fact is that the Imperium is stretched so thinly across the void that an interstellar traveller could make his way from one edge to the other, traversing a hundred thousand light years of space, and not once cross paths with a human being. Instead of being scattered at random, the worlds of the Imperium are clustered around areas settled during the lost age of mankind’s first great wave of expansion into the galaxy. Worlds once colonised because of their location or some desirable natural resource have developed into the cores of sectors, many of which have swollen to include two hundred or more systems. These sectors are connected to one another by relatively stable, if still hazardous, inter-sector Warp routes and the vast, uncharted reaches between each are referred to as Wilderness Space. These unexplored depths harbour all many of terrors, from ravening pirates to unknown alien empires, as well as untold riches, from long lost colonies to worlds strewn with the wealth of long extinct species. The Calixis Sector exists on the verges of the Imperium’s spinward reaches. The sector is relatively young, having been hewn from the xenos-haunted Calyx Expanse around a thousand years ago by the blood and toil of the armies of Lord Militant Angevin. The Calixis Sector is at once blessed and cursed by its location. It is fortunate in that it exists far from the Imperium’s most bloody war zones, yet other characteristics of the region have brought their own woes. The Calixis Sector might not be cursed by total, all-consuming sector-wide conflict as so many other regions are, but it is nonetheless cursed. Countless heresies and conspiracies afflict the sector’s worlds, many of them in some way tied to a darkness that stains the region. Others relate to the mysterious “Tyrant Star”, an esoteric stellar phenomenon that appears at random and brings planet-wide insanity with each manifestation. Because of such heresies, the sector is host to a high number of Inquisitors, drawn by the conspiracies and mysteries that afflict it. So many Inquisitors are active in the Calixis Sector that a degree of formalisation has developed over the centuries. The so-called Ordos Calixis are based in the threatening and awe-inspiring Tricorn Palace on the sector’s capital world of Scintilla, and they maintain numerous other facilities across the
 
-322
-
 sector and even beyond. The Ordos Calixis come together in the Calixian Conclave, the figurehead of which is the Lord Inquisitor Caidin, an inveterate master of intrigue whose face is ever obscured behind a mask and who is said to walk amongst the populace at will. Despite the outwardly formal nature of the Calixian Conclave, the Inquisitors of the Calixis Sector are as riven with disagreement and schism as those of any other region. Individuals harbour factional and doctrinal beliefs that cause them to clash bitterly across the floor of the Tricorn Palace’s debating chamber, while outside it, they or their proxies engage in deadly wars. Like all sectors, Calixis has its own central government in the form of the Adeptus Terra Sector Lord Marius Hax. This patrician veteran of galactic intrigue and conspiracy is concerned only that each world in his realm meets its tithe, having little or no concern how this is achieved. As with most worlds on the Imperium, the details of planetary governance are left to the Imperial Commanders on the ground. Hax is the head of a mighty infrastructure responsible for raising and coordinating the tithes of hundreds of worlds, a gargantuan task only made possible by the legions of scribes, factors, and assayers that toil ceaselessly beneath him. Possibly the most demanding challenge faced by the sector authorities is the massive, decades-long crusade taking place in the distant region called the Jericho Reach. Though situated on the opposite side of the galaxy to Calixis, the two are linked by a Warp gate, through which vessels travel in the blink of an eye a distance that would normally take
 
 <!-- page 324 -->
@@ -10428,8 +9806,6 @@ months, if not years, of perilous Warp navigation. The socalled Jericho-Maw Warp
 
 Untold numbers of troops and limitless resources are being channelled through the Jericho-Maw Warp gate, drawn from the Calixis Sector and beyond, and countless millions of troops have already given their lives fighting on the other side of the galaxy to capture a region steeped in blood and darkness. Few, if any, of the sector’s masters other than Lord Hax and his inner circle know that the countless thousands of troops raised from the worlds of Calixis are bound not to defend their own worlds from alien invasion or rebel insurrection, but to conquer a benighted region of space tens of thousands of light years distant.
 
-323
-
 <!-- page 325 -->
 
 ## The Koronus Expanse
@@ -10439,8 +9815,6 @@ Untold numbers of troops and limitless resources are being channelled through th
 –Colonel Ghib, 188th Cadian B
 
 eyond the borders of the Calixis Sector, past Port Wander, the last bastion of the Imperium’s authority before the Halo Stars, lies a roiling mass of Warp storms that made passage all but impossible for countless generations. Yet, throughout the ages, Rogue Traders and others who travelled beyond the Emperor’s light told tales of a realm of unbounded treasure waiting for any bold enough to risk those storms. As the Calixis Sector rose from the ruins of conquest, ever more adventurers and fools were lured by such tales, countless numbers of them disappearing into the void in search of their fortunes, never to return to the Calixis Sector. Until that is, one did return, having discovered a navigable passage through the storms to the region beyond. That passage became known as the Maw and the region beyond the Koronus Expanse. Drawn by accounts of a region strewn with the treasures of long extinct civilisations, of lost human colonies ripe for conquest and of alien craftsmen offering the most exquisite of goods, rogues and scoundrels of every type flooded through the Maw to exploit the newly opened expanse. The Imperium’s control ended at Port Wander, but this naval station became a wayward port for the desperate and the hopeful setting out in search of their fortunes and those recently returned from the expanse. On the other side of the Maw is to be found Footfall, a lawless port built and controlled by shadowy interests with stakes in almost every endeavour that is undertaken in the trackless voids of the Koronus Expanse. Here, merchants, mercenaries, bounty hunters, slavers, and treasure hunters mingle; human, mutant and alien abiding by a mutual compact not to blast one another on sight, as would happen within the boundaries of the Imperium. In amongst the bustling crowds stalk hooded strangers, agents of the Imperium and of other interests conducting their own murderous wars in deserted companionways and airless cargo chambers. Beyond Footfall lies a region of unbounded opportunity for those with the will and the strength to grasp it. The systems neighbouring Footfall are relatively well charted, though even those long ago claimed by powerful Rogue Trader lines are often places of peril and dread. Further out, the charts grow increasingly unreliable, based not on observation but on rumour and
-
-324
 
 hearsay. Beyond the furthest, unexplored systems are the Rifts of Hecaton, a vast swathe of the void riven with unknowable energies by some ancient disaster. The Koronus Expanse is a realm not just of opportunity, but of damnation. Its depths are haunted by pirates, slavers, and reavers, many of them in thrall to the Dark Gods of Chaos. Numerous alien monstrosities stalk the region too, including barbarous Ork raiders and the utterly belligerent Rak’Gol. Other aliens are less overtly hostile, but nonetheless represent a pernicious threat to a man’s soul. The inscrutable Eldar are said to travel the stars of the Koronus Expanse, as likely to unleash a deadly ambush as to engage in all but undecipherable dialogue. Unpredictable Stryxis void-traders offer unwary explorers their dubious wares, trading all manner of goods in exchange for anything from slaves to seemingly worthless trinkets. Itinerant bands of Kroot mercenaries sell their fearsome skills to the highest bidders, while numerous other xenos species await the unwary in the dark reaches. Perhaps most dangerous of all the threats present in the Koronus Expanse are not the obvious, living dangers, but the lingering revenants of those supposedly long extinct. Traces of several dead civilisations are known to be scattered across the entire expanse, some as dusty relics far beneath the ground, others as rearing, abandoned cities apparently untouched by the ravages of aeons. Countless Rogue Traders have secured artefacts recovered from such sites, only to find themselves damned, body and soul, by the resurgent doom of species long fallen to disaster and ruin.
 
@@ -10454,8 +9828,6 @@ The Imperium of Man is a vast stellar realm, its systems scattered across the tr
 
 Warp space, the extra-dimensional Sea of Souls through which vessels must voyage to travel between the stars, is all but impossible to traverse except under the guidance of a special strain of human called a “Navigator.” These individuals are blessed of a third eye and are often afflicted by numerous other, far less stable mutations. Through the third (or Warp) eye, the Navigators can look upon the surging, impossible depths of the Warp and, unlike all others, not be driven utterly insane by that which looks back at them. By reference to the ever-shining psychic beacon of the Astronomicon on Terra, Navigators plot their course between the stars and ride the unreal tides of the Empyrean. When crossing the Warp, a vessel’s captain battens down the Warp shutters, turns his ship over to his Navigator, and prays for the souls of every man on board. The Navigators are so essential to the existence of the Imperium that they form a highly influential power base amongst its most powerful institutions. Each of the highly clannish Navigator Houses is a powerful mercantile concern with interests from one end of the Imperium to the other. Navigators are bonded to the Imperial Navy, the Chartist Captains, and to Rogue Trader lines in return for wealth, power, and influence unheard of in any other quarter.
 
-325
-
 <!-- page 327 -->
 
 ## The Jericho Reach
@@ -10465,8 +9837,6 @@ Warp space, the extra-dimensional Sea of Souls through which vessels must voyage
 –Sergeant Olz, 17th Fenksworld Rifles T
 
 here are few worlds in the vast, scattered Imperium of Man that do not lie within the boundaries of one warzone or another, for truly it is said of the 41st Millennium that there is “only war.” For some planets, war is a passing thing, conducted in brief but intense bursts as invasions or insurrections are desperately fought off or put down. For others, it is a continual state of being, a meat grinder into which entire generations are fed. Thus it is in the warzone known as the Jericho Reach. Once a powerful and prosperous region of the Imperium, the old Jericho Sector succumbed to darkness with the onset of its Age of Shadow. Worlds, once shining examples of all that mankind can be, collapsed in anarchy, while flocks, once united in their worship of the God-Emperor, turned their adoration to the dark gods of the Warp. One world at a time, the entire region slipped into recidivism and dread, until all vestiges of order ceased to exist. This descent into ruin coincided with the galaxy-spanning disaster that was the Age of Apostasy, yet while the Imperium recovered from the travails of that time, the Jericho Reach never did. Beset on numerous fronts by uncounted foes, the Imperium abandoned the Jericho Reach to its fate and, in time, the Warp itself embraced this cursed realm, cutting it off from the greater Imperium with storms of unprecedented magnitude. Throughout its dreadful Age of Shadow, the Jericho Reach was the domain of heretics and daemons. The followers of Chaos descended upon those worlds that could not defend themselves and the only authority was that which could be enforced by blade and by bullet. The capital of the old Jericho Sector—one proud Verronus—was consumed by the Warp phenomena known as the Hadex Anomaly, a churning cauldron of unknowable energies that some claim bleeds time and is blessed of some vast, alien sentience. Though some worlds still cleaved to their half-remembered heritage, for most, the Emperor became little more than a distant myth, at best a cruel god who had turned his face from his children. Yet, while the Imperium at large abandoned the Jericho Reach to its fate, one force remained. The Deathwatch, a unique Space Marine Chapter created to serve the interests of the Inquisition, maintained its secret Watch-Stations as it stood its lonely, so-called “Long Watch.” The exact mission of the Deathwatch remains a secret known only to the most highly placed of the Imperium’s masters, for certainly they were too few to prevent the region’s descent into darkness. Yet, they never left, and when finally the Imperium discovered the Jericho-Maw Warp gate, its advance forces found a region still watched by the relentless, black-clad Chapter.
-
-326
 
 The Jericho Reach at the end of the 41st Millennium is a realm of total war. Upon securing the so called “Well of Night,” the dark space about the Jericho Reach terminus of the Warp gate, the Imperium launched a mighty crusade, with the blessings of the High Lords of Terra themselves. Countless millions of warriors were committed in an effort to reclaim the lost worlds of the old Jericho Sector and beyond, to wrest control from the forces of darkness, and to shine the light of the Emperor upon a region too long benighted. Yet, the Imperium found not just the servants of the Ruinous Powers ensconced amongst the worlds of the Jericho Reach, but numerous aliens too, and the most powerful of these were the collectivist Tau. The Achilus Crusade stalled and disaster was only barely avoided until, with the death of its original leader and the appointment of a new Lord Militant, the crusade was divided into three salients, the better to face the numerous threats of the region. Soon, however, the crusade came to face another foe still, for the xenos Tyranids of Hive Fleet Dagon have pushed the northern-most salient back almost as far as its starting point. Confronted by intransigent servants of Chaos, determined Tau, and ravening Tyranids, the Achilus Crusade stands on a knife edge, with countless thousands of soldiers dying for the cause every single day. None can see an end to this age of total war and, all the while, the Deathwatch maintains its vigil, ever guarding against a foe that might still bring about the doom of the entire region.
 
@@ -10480,8 +9850,6 @@ It was not always the case that the Emperor was worshipped as a god, and there a
 
 At the very dawn of the Age of Imperium, the Emperor set into motion the greatest endeavour mankind had ever undertaken. For millennia, the worlds settled by humans in ages past had been scattered by war and isolated by galaxy-wide Warp storms, yet the Emperor was gifted of godlike prescience and knew that a time would come when the worlds of Man would be reunited. In preparation for his Great Crusade, the Emperor created twenty sons, wrought from his own prodigious heritage. Each of these “Primarchs” was as a god amongst men, gifted with powers of body and intellect that made them appear the supreme evolution of mankind. Each of the Primarchs was to lead a mighty Legion of Space Marines, yet the entire undertaking was almost undermined at the very outset when disaster struck and the infant Primarchs were scattered to the ends of the galaxy. It was only later, with the Great Crusade well and truly underway, that the Primarchs were reunited with their gene-father and with the Legions that bore their own inheritance. For a short span of years, the Emperor and his progeny fought side by side to reunify the worlds of man and to destroy utterly those that would oppose humanity’s fate. Yet, when calamity struck, it was not by the hand of some alien oppressor, but by treachery within the ranks. Warmaster Horus, greatest and most favoured son of the Emperor, had made compacts with the vile things of the Warp. Brother turned upon brother and the entire Imperium was cast to the fires of a galactic civil war that only ended when Horus was dead at his father’s hand, and the Emperor was so wounded that only his ascension to the life-sustaining Golden Throne would keep his death at bay. Gifted of the blood of the Primarchs, the Space Marines of the Adeptus Astartes are the very finest warriors humanity can field. They are utterly dedicated to the defence of mankind, surrendering much of their own humanity in the eternal war against the heretic, the alien, and the daemon. They are selected from the most warlike societies, notably the savages of barbarous Feral Worlds and the ultra-violent gangers of the hive city bottoms. Few survive the selection process, let alone the years of trials that follow. Bodies already fit beyond compare are implanted with gene-engineered organs that boost the recipient’s prowess immeasurably. Mind, body, and soul are developed to the very pinnacle of human capability and beyond, the result is a warrior capable of facing any threat imaginable in the defence of mankind. Blessed with the most destructive weaponry and protected by the best armour available, the Space Marines are the champions of mankind, without whom disaster would have befallen the Imperium countless times throughout the long, bloody millennia.
 
-327
-
 <!-- page 329 -->
 
 ## The Screaming Vortex
@@ -10491,8 +9859,6 @@ At the very dawn of the Age of Imperium, the Emperor set into motion the greates
 –Durma Ven, Second Assistant Representative of House Caleb T
 
 he galaxy across which the worlds of the Imperium are scattered is a perilous region afflicted with uncounted threats to those who would travel from one system to the next. Navigators know these perils well and avoid space touched by the scathing radiation of dead or dying stars, steeped in drifting banks of esoteric matter, or haunted by ravenous black holes. Ultimately, however, most of these phenomena are the products of the material universe and, to a degree at least, predictable. An order of magnitude more dangerous is the phenomenon of Warp storms, vast regions where the raw stuff of Chaos bursts through the thin skein between reality and the Immaterium. It is said that for vast stretches of mankind’s history, the galaxy was swathed in Warp storms so large they swallowed not just planets, but systems, sectors, and entire reaches of the void. Indeed, the vast stellar Empire of Man, to which the Imperium is successor, is believed to have been laid low in part by the onset of so many Warp storms that its systems became isolated and unable to function as part of a wider whole. Those steeped in forbidden knowledge claim that these galaxy-wide storms were essentially blown out when the fourth great Chaos God, Slaanesh, was created at the moment of the Fall of the Eldar race, precipitating the Emperor’s Great Crusade to reclaim the galaxy for humanity. Areas afflicted by Warp storms are infernal regions where the laws of the physical universe are stretched to, and often beyond, breaking point. Space itself boils with unknowable energies, and to pass into the storm is to pass beyond the material realm and into one conjured into being by the denizens of the Warp and the unknowable will of mad gods. Time has no meaning in such places; here the landscape can take any form imaginable, from oceans of bubbling viscera stretching as far as the eye can perceive, to impossible intersections of unreal geometry. In some places, the will of one of the four great powers of Chaos is ascendant, the surroundings shaped according to that god’s drives and desires. Others are formless or ever changing, or they respond to the subconscious impulses of any who look upon them. The greatest of Warp storms are those that have become permanent, if the word can ever truly apply to such a phenomenon. The Eye of Terror, for example, is a massive scar upon the void, afflicting a vast region that once contained countless millions of systems and comprised the densest concentration of the Eldar race before it fell. Other regions include the Maelstrom, a region haunted by renegades and aliens who plague Imperial shipping for hundreds of light years in every direction. Another great storm, lying between the Calixis Sector and the Koronus Expanse, is known to Navigators as the Screaming Vortex.
-
-328
 
 The Screaming Vortex long ago consumed a vast region of space and some say it was created at the same time as the Eye of Terror. Numerous dark legends exist among those who ply the void, some claiming the storm was created by the death-scream of an entire species, others that it was the Emperor’s curse upon some xenos abomination. Whatever the truth, those possessed of psychic powers report that the entire region surrounding the vortex is afflicted by the tortuous wailing of those long dead and, when the storm waxes, even those without the psyker’s gift can perceive it and are often driven to bitter insanity by the experience. What is known only to the most highly placed within the Ordos Calixis, is that the interior of the Screaming Vortex is host to numerous worlds. Those at its edges exist in a half-life between the real and unreal dimensions while those further in are dread daemon worlds entirely in thrall to Chaos. The Vortex is broadly divided into three regions. The outermost ring is the Gloaming Worlds, where numerous petty warlords battle one another for dominance and the favour of their daemonic patrons, seeking to raise armies of mutants and heretics to launch against their rivals. Beyond the Gloaming Worlds is the Inner Ring, a region host to a number of daemon worlds of ever more insane nature, where only those well along the so-called “Path to Glory” dare pass. At the eye of the storm is the Lower Vortex, a region so steeped in the fell power of the Warp that only the very strongest dare enter it and few of these ever return. When they do, however, they are possessed of such power and privy to such secrets that all their dreams of dominance
 
@@ -10510,8 +9876,6 @@ are finally within their grasp. When such individuals rise to prominence within 
 
 so-called 13th Station of Passage, a point within the Maw that intersects in some manner with the vortex. Perhaps the secret masters of the Ordo Malleus anticipate a full scale Black Crusade and are fighting a desperate, secret war to avert it. Perhaps, however, the very nature of Chaos keeps the threat at bay as its servants expend their energies in eternal, internecine warfare in the vain hope of earning their patrons’ notice and ascending to Daemonhood.
 
-329
-
 <!-- page 331 -->
 
 ## The Spinward Front
@@ -10526,8 +9890,6 @@ ames of ONLY WAR can be set in any of the regions presented so far, from the pla
 
 A thousand years ago, the Calixis Sector was hewn from the xenos-haunted depths of the Calyx Expanse by the blood, sweat, and tears of the countless thousands of martyrs who prosecuted the Angevin Crusade. The endeavour was a mighty one indeed and only made possible by the combined efforts of numerous arms of the Imperium’s military machine. Hundreds of regiments of the Imperial Guard fought across worlds boiling with xenos corruption, millions-strong advances spearheaded by the elite Adeptus Astartes. The skies were darkened by the massed fighter wings of the Imperial Navy while warships as numerous as the stars themselves burned across the void. The war machines of the Adeptus Titanicus bestrode the battlefields like armoured gods while the private armies of the most ambitious of Rogue Trader houses fought in the hope of one day ruling those worlds wrested
 
-330
-
 from the dead grip of nameless xenos fiends. It was one of these militant trader princes that led some of the boldest thrusts, so deep into the Calyx Expanse that he all but broke through into the Wilderness Zones beyond. That man was Duke Severus the First, the bearer of a Warrant of Trade granted to his line by the High Lords of Terra themselves. Yet, his name is all but unknown in the Calixis Sector, while those of lesser men are celebrated across a hundred systems and more. The deeds of Severus the First and his companions were so heroic that they should be known and celebrated across not just the Calixis Sector, but the entire Imperium. It was Duke Severus who unlocked the Markayn Marches by plasma-boiling the hideous xenos spawning seas of Cantus Extremis, breaking a deadlock that had stalled the advance of three million troops. It was Severus who discovered and charted the Warp route between Dreah and Iocanthos, when the fleet-masters of the Imperial Navy were convinced the path spinward must surely lie between the Prol system and Fedrid. It is even said that a mighty Warp beast assailed the Duke’s flagship as he closed on Ganf Magna, the creature’s vast tentacles wrapping about the vessel so that when Severus ordered an emergency translation into real space, the thing was dragged through too. Weakened by exposure to the laws of the material realm, the beast was eventually defeated. But before it faded from existence, Duke Severus himself hacked out a single, crystalline eye several metres in diameter and worth the ransom of a High Lord of Terra.
 
 <!-- page 332 -->
@@ -10539,8 +9901,6 @@ generations later. This might have been the case with Severus, were it not for t
 #### GM GUIDANCE: THE RETURN OF SAINT DRUSUS
 
 THE APOSTASY GAMBIT is an adventure trilogy for the DARK HERESY game in which Saint Drusus returns to pass judgement on the sinners of the Calixis Sector and war erupts across the entire region. ONLY WAR Game Masters might like to consider whether their campaign is set before, during, or after these events. If the so-called Dei-Phage has yet to rise, then the sector-wide anarchy that ensues when he does can form a part of the story later in the campaign, perhaps with the Player Characters being swept along on one side or the other. If and when Saint Drusus returns, Severan the Thirteenth denounces him as an imposter, not even knowing that he is in fact correct. Perhaps by the time this occurs, the PCs have gained higher rank and might be able to decide for themselves which side to join, bringing up some intriguing questions of loyalty. Lastly, if the Dei-Phage has been defeated, it is quite possible there will be remnants of his deluded followers still fighting on, and many would have fled to the Periphery and beyond. Game Masters wishing to explore this element of the setting further will find plenty of detail in the APOSTASY GAMBIT series.
-
-331
 
 <!-- page 333 -->
 
@@ -10680,8 +10040,6 @@ But Duke Severus the First did not die the last of his line. Before he passed, h
 
 Severus the Thirteenth could never have gained ascendancy over his peers without the aid of the Dark Eldar group known as the Children of Thorns. This outcast kabal is made up of the dregs of the Dark Eldar society—escaped slaves, disgraced nobles, and defeated champions—and its members are ever watchful for opportunities to gain weapons and slaves they can use to fuel their bid for power in Commorragh. In aiding Severus the Thirteenth, the Children of Thorns kabal has gained easy access to a region in which the Imperium’s forces are unable to oppose their realspace raids. Thousands are dragged screaming back to the dark sub-reality sinks of the Dark City, yet there are those that question whether the kabal’s involvement in the wars of the Spinward Front might be more pernicious still. Some fear that the Dark Eldar might be working towards another agenda entirely—one that can only bring more doom and disaster upon the war torn worlds of the Periphery and beyond.
 
-334
-
 his entire life, the position from which he might finally realise the dreams of his entire line. He ascended to Lord Sub-Sector, the Administratum prefect of the region his eponymous forebear had founded—the Periphery. His ambitions echoing those of his progenitor, Severus the Thirteenth believed that the Periphery should be his, yet he knew that overtly declaring secession would cause the planetary governors to rise up against him and bring the force of the Imperium crushing down upon his head. Instead, he sought allies in the darkness spinward of the Periphery, his spies seeking out any who might lend him aid, no matter their price. Waiting in the darkness, his spies discovered the Dark Eldar of the outcast Children of Thorns kabal, and vile pacts were made in exchange for the aliens’ lethal services. Severus the Thirteenth consigned entire frontier worlds to the Dark Eldar’s cruel mercies, ensuring that when realspace raids occurred, the sub-sector’s reserves were always too distant to intervene. Xenos chattel-barques swollen with slaves delivered hundreds of thousands to their doom in the pits of Commorragh, while Severus the Thirteenth’s court gained veiled courtiers and black-eyed assassins. For over a decade, Severus and his cruel agent-allies worked tirelessly to cut the ties between the Periphery and the sector at large, one at a time, so that none even noticed as it was slowly transformed into his personal realm. Planetary governors resistant to corruption or subversion were quietly removed, but always the eight worlds closest to the border with the Malfian sub-sector were maintained in a state of outward normality. The worlds spinward of them were entirely in the sway of the noble, who had at last attained his ancestor’s dream in all but name.
 
 <!-- page 336 -->
@@ -10696,8 +10054,6 @@ While the situation on Kulth was stabilised, the war beyond the Periphery was go
 
 war zone. Drawn by the near total collapse of the Imperium’s power in the region, the servants of Chaos, in particular the warband of Sektoth the False Whisperer, launched a series of brutal assaults, pursuing their own blasphemous missions. Beset upon all quarters, Severus the Thirteenth announced his annexing of the zone beyond the Periphery into what he termed the “Severan Dominate” until the crisis had passed. Hax was incensed, declaring Severus a secessionist and a traitor, and the war escalated to a previously unseen pitch. The servants of Chaos now walk openly upon the war torn worlds, doing the unknowable bidding of their masters, while the Dark Eldar raid where they will, their pact with Severus all but torn up. The Orks have now entered the second phase of their Waaagh!, the focus shifting from slaughter to enslavement. The Ork warlord has established his own bastion world at Avitohol and enslaved its populace so that countless millions of tons of ramshackle war materiel are being churned out to feed the species’ incessant hunger for weapons and munitions. The lines are drawn and the pressure on the front is increasing, and it is only the far more pressing needs of the Jericho Reach fronts that keep the Imperium from flooding the Spinward Front with so many regiments that all resistance is crushed. Each year that the Severan Dominate is not brought to heel is another year it spends reinforcing its core worlds, and another year the Orks’ strength becomes ever more established. And all the while, the forces of Chaos move unchecked through the region, and mad prophets whisper of an imminent manifestation of the dreaded Tyrant Star…
 
-335
-
 <!-- page 337 -->
 
 ## Worlds of the Spinward Front
@@ -10711,8 +10067,6 @@ onfronted with the combined crisis of xenos invasion, traitor secession, Dark El
 ## THE PERIPHERY SUB-SECTOR
 
 The Periphery is aptly named, and not simply because of its position at the verges of the Calixis Sector. Its worlds have been slowly decaying for almost as long as the sector has been in existence, side-lined by those areas with more valuable natural resources, better developed infrastructure, and more prosperous mercantile concerns. In many ways, the sub-sector has always served as a buffer against any enemy that might emerge from the vast gulfs of Wilderness Space separating the Calixis and Scarus sectors, and with the arrival of Waaagh! Grimtoof that is exactly what has occurred.
-
-336
 
 For most of those assigned to the Spinward Front, it is clear that the Imperium is fighting not to defend some valuable resource or strategically vital location, but to prosecute a bitterly hated enemy. Of those worlds considered part of the sub-sector proper, Kulth is entirely consumed by war, while several others lie close enough to hostilities that they too may soon be plunged into the bloodshed. The Imperium is fighting a war on two fronts though, simultaneously seeking to repel Waaagh! Grimtoof and suppressing the Severan Dominate. The front line has largely stabilised at the spinward border of the Periphery, and standard military doctrine calls for the fortification and reinforcement of its core worlds in order to conduct a “defence in depth” against the invading Orks. No such reinforcement or fortification has yet been instigated, the ongoing crusade in the Jericho Reach drawing away any forces that might be employed to do so.
 
@@ -10730,13 +10084,9 @@ It is to Kulth that the majority of newly raised Imperial Guard regiments are li
 
 Lord General Ghanzorik’s forces represent the greatest operational concentration of the Imperium’s military resources in the entire Calixis Sector, but still they are insufficient to strike the decisive blow that will take the world once and for all. At the last estimate, they numbered at least five million troops, around two thirds serving in front line combat units and the remainder committed to second line reserve and support formations. In addition to these, countless more are engaged in the ceaseless logistical duties by which
 
-337
-
 <!-- page 339 -->
 
 such a large force is maintained. Regiments are drawn from all over the Calixis Sector and every world able to raise a tithe is represented in Ghanzorik’s armies. With the events surrounding the rise of the Dei-Phage, numerous regiments have been drafted in from sectors much further afield, at least in part to ensure their loyalty cannot be called into question. These include regiments from Cadia, Tallarn, Vostroya and many other famed Imperial Guard home worlds. Rather than being raised specifically for the war on Kulth, these regiments have been drawn from segmentum reserves or re-tasked and diverted from whatever operations they were initially raised to undertake. Some are long service veterans with more than a decade of experience at the front line, but they will be bitterly disappointed if they expect to be assigned to fight a battle from which victory might derive settlement rights. The war on Kulth is expected to grind on for decades to come. Amongst the Imperium’s forces on Kulth can be found every type and variation of fighting force. The Imperial Guard is an incredibly varied organisation and so even the main line infantry regiments range from small bodies of heavily armed and armoured grenadiers to massive formations equipped only with the crudest mass-produced weaponry. Supporting these infantry forces are artillery regiments fielding every imaginable form of heavy gun from massed mortars to superheavy self-propelled artillery. Leading the infantry in their massed assaults are the tank companies, most equipped with the ubiquitous workhorse of Imperial Guard armoured forces—the venerable Leman Russ battle tank. Others go to war in the fearsome Baneblade or one of its variants, each so heavily armed it can slaughter hundreds of foes or even strike down the lumbering Gargants the Orks use as titans. Mechanised infantry regiments ride to war in Chimera armoured carriers, while numerous other regiments utilise all manner of riding beasts in the mode of classic cavalry. A small number of regiments operate as drop troopers, and “Old Steel and Blood” is fortunate to have a corps of Elysian regiments at his disposal, for these are amongst the finest exponents of aerial and orbital assault in the entire Imperial Guard. The majority of these forces are stationed at Fort Drusus, or at least mustered there before being assigned to one of the numerous front lines stretching across millions of kilometres of Kulth’s surface. Fort Drusus is a sprawling base the size of a city, its landing fields never silent as millions of tonnes of materiel are shipped in each and every day along with fresh meat for the front lines. Newly drafted regiments are lucky to be granted more than a day to acclimatise to Kulth’s atmosphere, which most note tastes like ash and smells of ballistic propellant—a sensation they soon grow used to if they live long enough. Having marched or ridden out of Fort Drusus’s mighty Aquila Gate, few ever return alive unless their regiment has suffered such a mauling it is forced to withdraw for reconstitution. Most only make the return journey through the Aquila Gate in a Munitorum body-bag, having given all for the God-Emperor of Man.
-
-338
 
 #### ORK FORCES ON KULTH
 
@@ -10756,15 +10106,11 @@ The armies of Severus the Thirteenth are nowhere near as varied as those of the 
 
 invested with a righteous zeal rarely faced by the Imperium. They truly believe that Kulth is sacred ground granted to them by the Emperor himself and that the distant High Lords of Terra have broken faith with them and their lord by gifting it to weak puppets such as Lord Sector Hax. Nothing makes this more obvious than the spectacle of the Imperial Aquila scoured from uniforms and the flanks of vehicles to be replaced with the proud profile of Severus the Thirteenth, his head crowned with a wreath of laurels. Despite their rejection of the High Lords, the defenders of Kulth regard themselves as faithful subjects of the God-Emperor and so many bear a wide variety of religious icons and personal relics. Of course, none know what vile pacts their master has undertaken in the pursuit of power. Since the coming of Waaagh! Grimtoof to Kulth, the armies of the Dominate have seen both huge gains and enormous setbacks. When the Orks first invaded, the defenders were horribly outmatched—within weeks of the first enemy drops, those of Severus the Thirteenth’s forces not slain were falling back on the Sanguine Palace. When the Imperium came to Kulth’s aid, the Orks were thrown back in disarray, but it was not long before events drove Severus to declare his secession and the liberators became the enemy too. On three separate occasions, the armies of the Dominate have come within a hair’s breadth of expelling the Imperium from Kulth, yet each time the Orks have counter-attacked, on Kulth or a nearby system, necessitating a desperate redeployment to avoid total collapse. The bones of Severus the Thirteenth’s soldiers are now scattered across every square mile of Kulth’s surface, but so too are those of their enemies, whether Imperial, Ork, or any other foe that would contest their Emperor-given right to their world.
 
-339
-
 <!-- page 341 -->
 
 ## GANF MAGNA
 
 The Ganf System occupies a position of minor strategic importance within the Calixis Sector, serving as a hub and layover point on the Warp routes that connect the world of Vaxanide and Sepheris Secundus. Ganf Magna, the major world of the system, is a dusty frontier crawling with recidivists, heretics, and outcasts, yet it is also the sole producer of polygum, a naturally occurring substance with applications in bionic limb grafting, industrial grade nutritional synthesis, and parasite infestation control. This single export draws chartist captains to Ganf Magna, where those with the right trade warrants can earn themselves a respectable profit selling it on to the forge worlds and manufacturing centres of the sector. Ganf Magna is host to a sizable population of Feral Orks, as are several other worlds in the system, a fact that has drawn investigation by the alien-hunting Ordo Xenos. Orks are known to reproduce by the unconscious dissemination of microscopic spoors, a process accelerated by conditions of warfare. Thus, any battlefield over which the Orks fight is tainted with billions of spoors. A proportion will in time develop into more of the warlike creatures, unless the land is thoroughly scoured. The fact that the authorities on Ganf Magna, such as they are, have been fighting a losing war against an infestation of so-called “Feral Orks”—Orks that have spawned independently and have yet to make contact with others of their kind—suggests that either a large war was once fought there or that the planet has been deliberately “sown” with spores. No extant archive exists that describes such a prior war, while the theory of deliberate infestation is too far-fetched for most to accept. Those that advance the theory point to the fact that Ganf Magna appears to lie in the path of Waaagh! Grimtoof and as its leading edge gets closer, the Feral Ork population becomes ever more aggressive. Numerous wars have been fought on Ganf Magna in an effort to cleanse its surface of the Feral Orks once and for all, with Imperial Guard regiments drafted in from other worlds in the sector to bolster locally raised forces. Such “cleansings” must be carried out with ever greater frequency, for each time one is concluded, even more spoors are released and even more Feral Orks brought into being by the species’ bizarre reproductive cycle. Ganf Magna is host to a large Departmento Munitorum depot facility able to accommodate numerous regiments in a vast barrack complex not far from the settlement of Gulch. The depot is a staging post for regiments charged with cleansing operations against the Feral Orks and, while at least one regiment is to be found training and acclimatising, several more might be recovering from losses suffered out in the Greenskin-infested wastes. Gulch provides numerous distractions for troopers weary of battle, though whether or not they are able to avail themselves depends on their regiment’s Commissars. Gulch is host to numerous bars, gambling dens, black markets, bordellos, flophouses, and even less salubrious dens of recidivism, most of which are essential to the morale of a body of troops recently returned from the front line. It is said that there is no vice not catered to in Gulch, despite the efforts
-
-340
 
 of the Commissariat and the regimental provosts. These grimfaced men and women prowl the ramshackle, neon-lit streets, stun mauls ready to use against any wayward troopers that take their brief period of liberty for granted and overstep what few limits are placed upon them.
 
@@ -10784,8 +10130,6 @@ Spinward of the region claimed by the Severan Dominate, bestriding the Calixis-S
 
 Of all the worlds of the Periphery, Sinophia came the closest to carving its place in the annals of the Calixis Sector. Long ago, Sinophia was a distant outpost of the Ixaniad Sector, but with the coming of the Angevin Crusade, it suddenly became the jumping off point in the conquest of the Calyx Expanse. For a generation, Sinophia was the staging world and the mustering ground for vast armies and fleets of the faithful, who came from light years in all directions to cast the horrors of the Expanse back into the darkness of the Halo Stars and conquer the region for the God-Emperor of Mankind. But Sinophia’s glory was brief and the rot soon set in. Now, its once mighty cities are crumbling piles of decay, its population a mere fraction of its former density. As if to rub salt into the wounds, the world has been afflicted by Tech-Heresy, its numerous Cult Mechanicum shrines bolting their portals as if to deny the horrible truths stalking the thoroughfares without. Many are those who dream of service in the Imperial Guard, seeing it as a means of escaping their misery, yet Sinophia’s planetary forces are rated sub-par and no such tithing is likely to occur. Despite its condition, Sinophia is still of some strategic importance to the sub-sector, for it bestrides the Calixis- Scarus Warp conduit. Imperial fleets destined for Kulth and the contested worlds of the Severan Dominate beyond it have been staging at Sinophia with increasing frequency. Perhaps the world might resurrect its all-but forgotten role of mustering ground for forces of conquest, reprising its former glories at the dawn of the Angevin Crusade.
 
-341
-
 <!-- page 343 -->
 
 ## CYCLOPEA
@@ -10795,8 +10139,6 @@ The eponymous capital of the Cyclopea system is a world of ruin, decay, and bitt
 #### SLEEF
 
 Classified as a Dead World, Sleef has long been forbidden space to the void farers of the Calixis Sector. With the Ork invasion of nearby Letum and Pertinax ,however, there are those amongst the Spinward Front high command who are calling for Sleef to be opened up for fortification lest the xenos utilise it as a means of striking further into the Calixis Sector. To date, such proposals have been overruled on the advice of various highly ranked members of the Ordos Calixis. What secrets might await any Imperial Guard regiment dispatched to reinforce Sleef remains to be seen, for thus far the Inquisition’s counsel has been heeded.
-
-342
 
 #### THE CTHULGHA NEBULA
 
@@ -10814,8 +10156,6 @@ he green-skinned, barbarous Orks have plagued humanity for as long as he has tra
 
 xenos. The fate of the servants of the Cult Mechanicus remains unknown. Of late, Imperial Navy long range sweeps have detected stray signals suggesting some remnant of the Adeptus Mechanicus forces still exist, though in what form none can say. Perhaps it is no more than an automated beacon cycling endlessly into the void, but perhaps it represents a small group that somehow continues to hold out. Between Porphyry and the leading edge of the Ork invasion lies a cluster of worlds linked by minor, barely known and highly unstable Warp routes. Even the largest of these are unexplored and as such have only astrocartographic identifiers, including KW-9 and XD-777. Closest to the border with the Severan Dominate is the world of Augury, a planet long shunned even by the pirates and outcasts that haunt such regions. The Orks took Augury six months into their invasion, but they seem unwilling to commit sufficient forces to keep hold of it and the Severan Dominate has retaken it on several occasions. Currently, Dominate forces have been compelled to vacate Augury by the need to bolster nearby Lukius, and so it nominally falls under those worlds in the thrall of Grimtoof Git-Slaver. Trailing Augury is a line of systems once claimed by the Severan Dominate but currently fighting desperately for their own survival in the face of the xenos invasion. The Imperium is largely unaware and uncaring of their fate and the Dominate is unable to project forces much further than Lukius and Augury. The worlds of Pertinax, Letum, Melqart, and Iris form a lost front, the peoples of each fighting alone to keep the Orks at bay.
 
-343
-
 <!-- page 345 -->
 
 Several amongst the Spinward Front’s high command have proposed sending Imperial Guard and Imperial Navy units to bolster the defence of these beleaguered worlds and in so doing draw Ork forces away from more valuable war zones. Such proposals have met with dogmatic intransigence, for the worlds lie beyond the effective rule of the Imperium. A number of missions have been launched to ascertain how effective such operations might be, but to date they have all met with such overwhelming Ork forces that none have returned with any useful intelligence.
@@ -10823,8 +10163,6 @@ Several amongst the Spinward Front’s high command have proposed sending Imperi
 #### UNDER THE HEEL
 
 Those worlds that have suffered the presence of the Git- Slaver’s invasion fall under several types. Those that fell in the opening phase of the invasion are now largely desolate wastes reduced to ashes by the unleashing of total war. Several of these have now spawned populations of Feral Orks, which are likely to be unaware that they were “seeded” by the passage of a mighty Waaagh! Even now they are struggling to gain power and momentum of their own, so that the greatest of their leaders might launch their own migration. The second type is where the forces of humanity, whether the Imperium, Dominate, or native, are holding on and allconsuming war rages. Such planetary war zones are the scenes of epic, meat grinder battles consuming thousands of warriors of all sides each day. There are at least a dozen primary worlds of this type in the Spinward Front, and countless more planets and systems where war waxes and wanes as the embittered foes launch massive salients or counter-attacks. The last type is relatively new and its appearance heralds a new phase in Grimtoof Git-Slaver’s invasion. Several of those worlds the warlord’s forces have captured have not been razed to ashes, nor their populations slaughtered for food or for sport. Rather, they have been taken largely intact and their populations have been enslaved in sprawling, forced labour camps and slave-foundries, forced at gunpoint to manufacture the crude arms and ammunition used by the barbarous Orks. This turn of events signals a failure on the part of the Imperium, for it means the Orks have been allowed to consolidate their gains to such an extent that their migration is becoming an occupation. History teaches that if the Orks are allowed to establish a new empire, their inexorable pattern of strife and migration will make a new invasion inevitable. With the source just beyond the Calixis Sector’s borders it will prove a hundred times more challenging to halt. Some whisper that the Spinward Front’s high command has been negligent in allowing this state of affairs to develop, for with a full commitment of forces, the Orks could have been defeated decades ago and the Severan Dominate would never have come into being. With the drain on resources by the Jericho Reach and the upheavals caused by the appearance of the Dei-Phage, however, it is hard to see how events could have proceeded differently. The situation is a perfect example of the perils that beset the Imperium at every turn, with entire systems falling, or being ceded, as forces are deployed in other, more important regions despite the potential loss of millions of the Emperor’s loyal subjects.
-
-344
 
 ## AVITOHOL
 
@@ -10844,15 +10182,11 @@ gone away. Some of the most organised of these guerrillas have made contact with
 
 Several years after his invasion of Avitohol and the enslavement of its native peoples, Grimtoof Git-Slaver has constructed for himself a formidable empire. That empire has as its capital a structure now rivalling the average Imperial hive city, a teetering spire so tall its peak skewers the clouds and constructed from the scrap of an entire sub-sector at war. At the very summit of this grim, rusted edifice, which Grimtoof has dubbed Iron Mountain, is the lair of the Git-Slaver, a huge throne room with one face open to the skies, the walls bedecked with trophies from a hundred battlefields and more. Opposite the open wall is Grimtoof ’s throne, a massive seat constructed from the weapons and armour of the greatest of his foes. Seated upon his throne, the Git-Slaver glowers out across the ashen steppes of Avitohol, brooding sullenly on the next stage of his conquest. By his side are his most trusted Nobz, those with more to gain in protecting his life than betraying him. About the dais are chained numerous captives, for Grimtoof delights in laying low the champions of his enemies in such a way. It is said that Imperial Guard marshals have suffered such treatment, as well as aliens, including a Succubus of a Dark Eldar Wych Cult, though she escaped within days of her capture leaving a trail of dead Nobz behind her. By day, the vast expanse of the chamber floor is filled with Orks of all stations, some receiving their orders to conquer distant worlds, others seeking some favour from their dread overlord. Several hundred of the diminutive Gretchin slave race scamper to and fro, running errands and attending to their master’s every need. On occasion, Grimtoof has even ordered the largest of his gargants to attend his throne by crossing the steppes far below to stand before the Iron Mountain. From his throne, the Git- Slaver looks down at even the mightiest of his race’s creations, and with a grunt orders the destruction of countless foes. Yet, even though his nascent empire is by far the most powerful of its type in the region, perhaps even the segmentum, Grimtoof the Git-Slaver is entirely unsatisfied. Like all successful Ork Warlords, he is prone to fits of violent rage, but of late, Grimtoof has been known to enter protracted periods of dour brooding. With no warning, he dismisses his entire court and sits alone upon his throne, his brow furrowed and his red eyes glowering out across the blasted steppes of Avitohol. What thoughts of doom and bloodshed cross his blunt consciousness none can say. Perhaps with his Waaagh! entering its new stage, Grimtoof expects a challenger greater than any he has faced before to appear before him. Or perhaps he ponders the next stage of his endeavour, when his great work is complete and the entire Calixis Sector will tremble before him, his armies fuelled by the toil of scores of enslaved worlds. The Orkish mind is a tiny thing, capable of little more than thoughts of violence, yet the scope of that violence in the mind of one such as Ghenghiz Grimtoof the Git-Slaver must be limitless.
 
-345
-
 <!-- page 347 -->
 
 ## The Severan Dominate
 
 As a political entity, the Severan Dominate exists only in the head of its titular figurehead Severus, and in the hearts of those of his followers who fight to maintain its tenuous borders. As far as the Imperium is concerned, it is nothing more than a collection of rebel worlds dominated by an arrogant secessionist, its peoples having betrayed their very humanity. Despite the Imperium’s refusal to acknowledge the entity’s existence, its troops on the ground have come to refer to the rebels as “dominates,” investing them with an identity and a cause, against which the Guardsmen can rally. The core worlds of the Severan Dominate lie along the Calixis-Scarus Warp conduit, while a number of subsidiary worlds are located on lesser spurs of this great route. None of the core worlds are untouched by war. At various times, they are being attacked by the forces of the Imperium or those of Grimtoof Git-Slaver, while numerous other foes take advantage of the general anarchy that has gripped the region. The Dark Eldar launch massive realspace raids wherever they will, their agreements with Severus only barely holding, while the followers of various Chaos warlords operate openly and according to their own unknowable agendas. The nature of Warp travel is such that war can, and frequently does, ignite almost anywhere within the Severan Dominate. Imperial vessels can drop out of Warp space at any point along the Calixis-Scarus conduit, making defence against such assaults all but impossible to coordinate in any meaningful way. As disruptive as these attacks are, they are difficult to maintain over extended periods, and so they tend to be prosecuted by the elite of the Imperium’s forces such as veteran Imperial Guard forces, Storm Trooper detachments or even the superhuman Space Marines of the Adeptus Astartes. The bulk of long term operations on the Spinward Front are concentrated on those worlds nearer to the Calixis Sector’s borders, where countless thousands of troops are fed into the meat grinder of total war each day. The Severan Dominate faces enemies at all quarters, yet somehow, it continues to withstand them all, if only tenuously. Its populations still rally to the cause of their despotic master and willingly renounce the rule of the Imperium. Severus and his agents have been able to separate the rule of the High Lords of Terra from devotion to the Emperor in the hearts and minds of the people of the Dominate, supplanting the High Lords with Severus while maintaining worship of the God-Emperor of Mankind. Thus, Severus’s agents preach that the High Lords are the traitors to the Emperor and to mankind, while Severus is the rightful leader. The Imperium’s brutal suppression of this notion is held up as evidence of Severus’s creed, evidence that can scarcely be denied.
-
-346
 
 #### KARACALLIA
 
@@ -10874,8 +10208,6 @@ Maesa is a world in utter ruin. At one time it was classed as a frontier world, 
 
 One of the greatest threats to the continued existence of mankind is the ever-increasing number of psykers being born each year, for most prove too weak to resist the attentions of the creatures of the Warp. Within the Imperium, those born with or coming into psychic powers are swept up in regular psyker purges and those that survive are shipped off to Terra by the League of Black Ships. Those worlds beyond the Emperor’s light must conduct their own purges and witch hunts, slaying any that display the dread powers of the wyrd. As a consequence of Severus the Thirteenth’s secession from the Imperium, the systems by which psykers are detected and dealt with have all but collapsed and rates of psychic manifestation and outright daemonic possession have escalated by an order of magnitude. To date, the Dominate’s forces have contained the worst outbreaks, but it is surely only a matter of time before a Rogue Psyker emerges whose powers are too great for Severus’s troops to put down. Such beings are capable of turning entire armies into meat puppets or incinerating whole cities with a baleful glance. Some within the Ordo Malleus consider it a real danger that Severus may attempt to harness the power of such Rogue Psykers, if he has not done so already…
 
-347
-
 <!-- page 349 -->
 
 commanding ordered the cities razed to the ground by a massive orbital bombardment. The Ork slave labour camps were destroyed in a single night, their manufacturing capacity utterly ruined, along with hundreds of thousands of enslaved Maesans, whose souls were commended to the Emperor. Since the so-called “Scouring of Maesa,” the world has been transformed into a warzone. The Imperium has launched several planetstrike operations there, but the bulk of the fight has been undertaken by the natives themselves. Those not slain in the Scouring rose up against their alien overlords and now fight the bitterest of wars through the ruins of their former homes. The cities are blackened shells while the land all about is cratered and dead, yet still the Maesans fight on against the Orks. Grimtoof was outraged by the Scouring, for he views the numbers of slaves in his service as a measure of his power and he has ordered them all recaptured or slain. Though distant from the Imperium’s front lines, the battle for Maesa looks set to rage on until one side or the other is defeated.
@@ -10883,8 +10215,6 @@ commanding ordered the cities razed to the ground by a massive orbital bombardme
 #### ORBIANA
 
 The world of Orbiana lies at the spinward extent of the Severan Dominate, representing the last human settled world along the Calixis-Scarus Warp conduit before that twisting route plunges into the benighted depths of inter-sector Wilderness Space. Orbiana itself is a wild, savage world of raging storms and unpredictable weather fronts, its native population existing in a feral, nigh atavistic state. Orbiting the world is a massive defence platform, its plasma generators cold and its capital-scale weapons staring unblinking in the deep void. Though unconfirmed, it is thought that the platform must have been towed out past the Periphery in centuries gone by as a long forgotten plan to defend the Calixis Sector against some now extinct threat. Perhaps it was forgotten or deemed that towing it back was not worth the vast effort it would surely require, but whatever the truth, it has orbited Orbiana ever since. Recently, Severus has ordered the station restored, though those few Tech-Adepts that still serve him have yet to succeed in doing so. Orbiana has seen numerous Ork attacks throughout the course of the war, but it is too far from the Imperium’s territory to come under direct assault from that quarter. Nevertheless, several highly placed members of the Spinward Front High Command have expressed the opinion that an assault from the Dominate’s spinward flanks might crush the secession once and for all. It is probable that these planners have no knowledge of the Orbiana defence platform and, were it to be restored to operational status before an assault was launched, the attackers might find themselves facing a well prepared and potent defence where they least expected to discover it.
-
-348
 
 #### LUKIUS
 
@@ -10903,8 +10233,6 @@ Lukius is a system entirely devoured by war, for it represents the line in the s
 –Sergeant Vladovar of the 85th Ganf Rifles M
 
 ankind stands on the brink. Yet, stable and sturdy beneath him lie the foundations of the Imperium; strength, faith, and the indomitable march of destiny all give Mankind the will and means to stand and fight against the horrors which threaten on all sides. From his lofty promontory, Mankind looks down upon the tide of foes stretching out before him, the teeming hordes of xenos who seek only to devour or crush the heart of Humanity, and the foul corruption of Chaos, spewing from the Warp to temp and corrupt the very soul of Mankind. As each foe could be the threat which strikes the killing blow, Mankind must not only remain vigilant against them all, but is best served by an aggressive opposition to their very existence. Not until every foul alien and every servant of the Dark Gods is exterminated and wiped clean from the book of history, will Humanity be truly safe in the galaxy. In ONLY WAR, adversaries are divided into five broad types: Troops: Basic soldiers and minor combatants. Alone they are not incredibly dangerous, but in larger groups they are a threat. A Guardsman and his Comrade can usually handle one Troop, and Troops generally only threaten an entire squad of Guardsmen when attacking them with equivalent numbers. Elites: More powerful foes, dangerous adversaries who can be a real threat to a single Guardsman. It should take roughly two to three Guardsmen with their Comrades to kill an Elite unless the characters are particularly well armed or skilled combatants. Some particularly dangerous Elites may require an entire squad of Guardsmen to slay. Masters: Incredibly dangerous individuals, powerful foes for an entire squad. They are either incredibly formidable combatants, consummate leaders who enhance the abilities of their fellows, or in some cases both. A Master is a challenge for even an entire Squad to defeat. Handlers (and Minions): A special type of adversary, one who represents a wrangler, an inspiring officer, or a powerful manipulator of weak minds. A Handler’s entry presents the normal background and profile for an adversary, but also includes additional profiles for the Minions that accompany the Handler into battle. Handlers each have specific abilities which they can use to enhance the abilities of their Minions, co-ordinate their actions, or even make use of them to protect themselves from incoming attack. A Handler and his Minions is an equivalent challenge to an Elite adversary. Vehicles: Powerful war machines driven into battle by the enemies of the Imperium. These use the rules outlined for Vehicles on page 272
-
-350
 
 ## Chaos
 
@@ -10946,8 +10274,6 @@ Movement: 8/16/24/48 Wounds: 12 Armour: Mutated Chitin (2 All). Total TB: 3 Skil
 
 By their very nature, psykers are beings intimately familiar with the horrors of the Warp. When sanctioned and controlled by the Inquisition within the Imperium, psykers are guarded, as best they can be, from the madness and temptation offered by the eldritch fiends of the Immaterium. When a psyker is born beyond Imperial control—either outside of Imperial space or hidden from the watchful gaze of the Inquisition— their mind is raked and ravaged by the twisted things which drift through the Warp. Most such psykers are overwhelmed and driven mad, but a rare few are turned by the whispers of power and the promise of mastery over their abilities. Rarely do they ever receive such gifts. Rather, in the act of giving themselves over to the Chaos powers, they open their soul to a festering darkness; a grotesque mockery of power or will. Entirely enslaved to their every whim or fit of human pique, these psykers become walking manifestations of the dark sorcery flowing through them. At first, these sorcerers cannot help but use their power to annihilate those who would stand between them and whatever they desire. As time goes on, however, it has been known for a psyker who
 
-351
-
 <!-- page 353 -->
 
 survives their own sorcerous outbursts to begin to temper their rages and, indeed, gain some true control over their abilities. Those that do are, without exception, a fearsome foe. No longer relying entirely on gouts of Warp-flame or coruscating bolts of Empyrean lightning to achieve their every goal, they make use of much subtler, far more insidious methods. Taking control of the weak-willed and the easily manipulated, these sorcerers gather to them a host of mind-slaved puppets. Most feel no remorse towards their victims and use them for all manner of tasks, regardless of the danger. Indeed, when in combat, the psyker will often attempt to overwhelm his foes with wave after wave of his pawns, caring little for the harm done to them.
@@ -10963,8 +10289,6 @@ Movement: 3/6/9/18 Wounds: 16 Armour: None. Total TB: 3 Skills: Command (Fel), D
 #### Sorcerous Pawn (Minion)
 
 Twisted by the foul magics of a renegade psyker, Sorcerous Pawns are little more than tools in the hands of their master. They are weapons to be wielded and a bulwark against harm, each in their own turn. Few can resist the psychic compunctions of a true sorcerer, but where an obdurate man would find himself urged to actions contrary to his nature, a yielding soul is easily made subject to the sorcerer’s every whim. It is believed that beings dominated in this way are still aware of their actions, yet remain entirely unable to act on their own behalf; driven mad by the guilt of their atrocities, yet lacking the will to resist. With little more than a thought, a sorcerer can send his pawns into a maniacal rage or send them hurtling towards certain death. Indeed, while under their master’s control, such puppets seem entirely unaffected by fear or remorse, save for the gleam of horrified awareness in their eyes.
-
-352
 
 #### Sorcerous Pawn (Minion)
 
@@ -11016,8 +10340,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 4/8/12/24 Wounds: 26 Armour: Natural Armour (3 All) Total TB: 7 Skills: Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Intimidate (S) +10. Talents: Berserk Charge, Fearless, Frenzy, Furious Assault. Traits: Auto-Stabilised, Clumsy, Deadly Natural Weapons, Fear (2), Natural Armour (3), Size (Hulking), Unnatural Strength (2), Unnatural Toughness (2). Weapons: Huge fist (Melee; 1d10+7 I; Pen 0) or heavy stubber (Heavy; 100m; –/–/8; 1d10+4 I; Pen 3; Clip 80; Reload 2 Full; Ogryn-Proof ).
 
-353
-
 <!-- page 355 -->
 
 #### BLOODLETTER
@@ -11031,8 +10353,6 @@ WS BS S T Ag Int Per WP Fel
 7 8 50 12 42 42 40 30 30 34 14
 
 Movement: 5/10/15/30 Wounds: 22 Armour: None Total TB: 8 Skills: Athletics (S), Awareness (Per), Dodge (Ag), Forbidden Lore (Daemonology) (Int), Intimidate (S) +10, Parry (WS) +20, Survival (Per). Talents: Battle Rage, Berserk Charge, Blademaster, Combat Master, Crippling Strike, Crushing Blow, Frenzy, Furious Assault, Swift Attack. Traits: Daemonic (4), Fear (2), From Beyond, Size (Hulking), Unnatural Strength (3), Warp Instability. Weapons: Hellblade (Melee; 1d10 + 15 R; Pen 10; Balanced, Power Field, weapon deals +2 Damage for every foe it kills). Daemonic Presence: All enemies within 10 metres of a Bloodletter suffer –10 penalty to Willpower Tests. Blood for the Blood God: Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne.
-
-354
 
 ## CHAOS VEHICLES
 
@@ -11078,8 +10398,6 @@ WS BS S T Ag Int Per WP Fel
 
 Type: Walker Tactical Speed: 15m Cruising Speed: 25kph Manoeuvrability: N/A Structural Integrity: 50 Size: Enormous Armour: Front 35, Side 32, Rear 22 Vehicle Traits: Daemonic Possession, Enclosed, Reinforced Armour, Walker. Crew: Daemonic Essence. Carry Capacity: None. Weapons: Crushing claws (2) (Melee; 2d10+10 R; Pen 8; Tearing, Unwieldy), harvester (Front Facing; 75m; –/–/15; 1d10+6 I; Pen 4; Clip –; Reload –; Storm), mawcannon (Front Facing; 20m; S/–/–; 2d10+10 E; Pen 6; Clip –; Reload –; Corrosive, Spray). Special Rules: Soul Grinders have the Fear (3) trait. Additionally Soul Grinders have the Lightning Attack and Two-Weapon Wielder (Melee) talents, as well as the Unnatural Strength (7) Trait.
 
-355
-
 <!-- page 357 -->
 
 ## Dark Eldar
@@ -11093,8 +10411,6 @@ he Dark Eldar are a mysterious and sadistic species, known to strike without war
 #### WYCH
 
 For a people as depraved and long-lived as the Dark Eldar, nearly all avenues of entertainment have long-since been explored and exhausted. As such the Dark Eldar are ever scheming, dreaming up new ways to inflict pain, to feel pleasure, or to simply experience something entirely new. One thrill seems never to grow old for the denizens of the Commorragh: combat and murder. The Kabals of the Dark Eldar sponsor cults of Hekatarii, or Wyches, fierce gladiators and masters of the close-
-
-356
 
 quarters kill. Few can match the sheer lust for the kill or the murderous grace of the Wyches. The Hekatarii are almost exclusively female, though the males amongst their number are as vicious and deadly as their female counterparts. While it is exceedingly rare for male Wyches to rise to prominence, they are valued nonetheless for their ability to provide the cult with strong offspring. Lightly armoured and lithe, the Wyches specialise in a wide variety of combat styles, the better to display their martial prowess to the bloodthirsty crowds of Commorragh. That is to say nothing of the sheer practicality of ensuring that each warrior always knows one more way to kill than their victims know to defend against. As such, the Hekatarii are masters of numerous weapons, from wickedly barbed combat knives to long-bladed punch daggers, from elegant chain-flails to slender splinter pistols. Three styles in particular, known for their iconic weapon selections, have become particular favourites among the cults of the Dark City. The Lacerai use cruel swords which separate and extend into long bladed flails capable of lashing past any defences. The Hydrae wear crystal gauntlets of unknown origin, which sprout long vicious spines at the mental commands of their wielder. The Yraqnai employ splitbladed impaler spears and shardnets which electrify those they ensnare. Regardless of their speciality, Wyches imbibe potent combat drugs to increase their strength and agility and to sharpen their senses on the battlefield. Given their prowess and their dedication to the art of slaughter, Wyches are often found fighting alongside their Kabalite counterparts, darting into the thick of combat to cut down their foes and bounding from one foe to the next with ease.
 
@@ -11130,8 +10446,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 8/16/24/48 Wounds: 12 Armour: Wych Suit (3 All) Total TB: 3 Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Forbidden Lore (Xenos) (Int) +20, Operate (Surface [Hover]) (Ag) +10, Parry (WS), Scholastic Lore (Beasts) (Int) +20, Stealth (Ag) +10, Survival (Int) +20. Talents: Ambidextrous, Catfall, Two-Weapon Wielder (Melee). Traits: Dark-Sight, Unnatural Agility (3). Weapons: Impaler (Melee; 1d10+3 R; Pen 0; Toxic [2]), neural whip (3m; 1d10+4 R; Pen 0; Flexible, Shocking). Gear: 4 doses of Dark Eldar combat drugs (use the rules for Slaught on page 199). Life Among the Beasts: Dark Eldar Beastmasters are peerless in their craft. Their control of their charges is so complete that they fearlessly walk alongside the vicious monsters under their command. A Dark Eldar Beastmaster never suffers the threat of being attacked by the creatures he controls. In addition, so long as the Beastmaster is alive and present
 
-357
-
 <!-- page 359 -->
 
 on the battlefield, the beasts under his command act as though they have the Fearless Talent. Bestial Frenzy: The Beastmaster may make a Difficult (–10) Survival Test as a Half Action to drive his beasts into a killing rage. For each Degree of Success the Beastmaster achieves, he may apply the Frenzy and Berserk Charge Talents to one of the beasts under his control. The effects of a successful Survival Test last for a single Combat Round.
@@ -11151,8 +10465,6 @@ Movement: 5/10/15/30 Wounds: 38 Armour: Toughened Skin (All 4). Total TB: 8 Skil
 #### Khymera
 
 Looking like nothing so much as an alien panther with its hide skinned off, leaving muscle and bone visible, the Khymera is a creature of shadow coalesced. Ripped from the empyrean by Dark Eldar Beastmasters, Khymera are spirit creatures who form around terror and nightmares the way a cyst forms around a mis-healed injury. They are vile and wholly unnatural creatures who forever live between real space and the Warp, but never fully in both. When in real space, their form is merely a reflection of the fear all sentient beings have of predators and things that stalk in the night. Khymera seek to hunt, to kill, and to utterly devour the souls of their victims.
-
-358
 
 #### Khymera (Minion)
 
@@ -11192,8 +10504,6 @@ Movement: 4/8/12/24 Wounds: 16 Armour: Gnarlskin (3 All). Total TB: 5 Skills: At
 
 Grotesques, like Wracks, are hulking monstrosities of flesh and bone, muscle and sinew. Here, the resemblance ends, however, for while Wracks retain some semblance of their previous form as a Dark Eldar, Grotesques are wholly removed from what they once were. Likewise, Grotesques and Wracks differ in the intention of their creation. Where Wracks are the willing subjects of Haemonculus flesh-craft, Grotesques are victims of it. Should a Dark Eldar be rash or foolish enough to give insult to one of the Haemonculi, or fail to pay a debt, or simply pique the flesh-crafter’s twisted curiosity, there is little to be done to avoid a truly horrific fate. Dark Eldar are a vain people by their very nature, and while experimentation and body modification is quite common among the Commorrites, the sadistic experiments enacted upon those who become Grotesques defy comparison. First the unfortunate Dark Eldar is force-fed macrosteroids and muscle stimulants, causing their lithe willowy forms to become thick, bulky masses of twitching, strained muscle. Then, through the injection of osseovirals, bone growth is accelerated to uncontrolled hyperactivity, causing
 
-359
-
 <!-- page 361 -->
 
 huge bone spurs and long bone spines to burst through the flesh of the victim. Once these processes are over, the subject is fitted with a faceless black helmet, to remove any trace of personal identity or dignity. To add yet further insult, the Haemonculus will often remove whole limbs from the victim and replace them with cruel and bizarre weapons of his own design. Given that this process often takes years of unspeakable tortures and scientific experimentation, the subject is usually driven completely insane by the experience. To keep control of this madness, most Grotesques are then lobotomised, however many Haemonculi leave a flicker of awareness in their unfortunate subjects, just enough so that they stay aware of the horrible fate that has befallen them. The final insult comes when the Haemonculus exerts his control over the newly created Grotesque and reminds the creature that it was not always thus. Enormous monstrosities of muscle and bone, utterly immune to any notion of self-preservation, the Grotesques of the Dark Eldar are fearsome opponents on the field of battle.
@@ -11209,8 +10519,6 @@ Movement: 5/10/15/30 Wounds: 40 Armour: Gnarlhide (3 All). Total TB: 8 Skills: A
 #### TALOS PAIN ENGINE AND CRONOS PARASITE ENGINE
 
 Representing the culmination of the dark science of the Haemonculi Covens, the Pain Engines are part living thing, part machine, and wholly neither. Like the other constructs of the Haemonculi, Pain Engines are the result of lengthy processes performed on a sentient creature, which result in a creature of twisted form and shattered mind. Each
-
-360
 
 is a master work of the Haemonculus’ art; a machine of war and mobile torture device combined in a single, blasphemous entity. Propelled weightlessly by the sophisticated antigravity technology of the Commorrites, Pain Engines are constructed to withstand a great deal of punishment; their thick armour plating turning aside all but the most harmful attacks. Two different versions of the Pain Engine have been seen on the battlefields of the Spinward Front: the Talos and the Chronos. The Talos is a hunched monstrosity, its humanoid torso buried beneath layers of glossy black armour, its face hidden behind a featureless mask, and its legs replaced with an anti-grav disc of bizarre xenos design. Its arms terminate in manipulators tipped with razor-sharp scalpels, poison-dripping barbs, and chain-flails attached to wicked meat hooks. It has a long tail which curves above it like that of a scorpion. This limb houses a pair of vicious splinter weapons. In combat the Talos uses its manipulators to ensnare hapless victims, dissecting them wholly within seconds with the multitude of tools replacing its fingers. As it performs this gruesome display, the Talos devours the flayed portions of its prey, reinvigorating itself as it entertains its hideous master.
 
@@ -11246,8 +10554,6 @@ Popular among a class of misanthropes and reprobates known as Hellions, skyboard
 
 Reaver jetbikes are the technological peak of speed and handling, the height of craftsmanship and engineering for those seeking speed for the sheer exhilarating joy of it. Only the most skilled, daring, and possibly suicidal pilot would ever consider riding a Dark Eldar jetbike. Their unmatched power, hair-sensitive controls, and minimal protection all combine to make Reaver jetbikes one of the most dangerous vehicles in the known galaxy. These single-manned vehicles consist of a powerful engine encased by a single seat for the pilot above and a streamlined frame of anti-grav ribs below. The bike itself is directed with delicate keel-blades, which the riders often use as weapons when darting about the battlefield at blinding speeds; blurring past their targets and banking for just an instant, just long enough to let the razor-edged keel slice through armour, flesh, and bone.
 
-361
-
 <!-- page 363 -->
 
 Type: Skimmer Tactical Speed: 21m Cruising Speed: 130kph Manoeuvrability: +20 Structural Integrity: 15 Size: Hulking Armour: Front 16, Side 16, Rear 12 Vehicle Traits: Bike, Enhanced Motive System, Open- Topped, Skimmer. Crew: 1 rider. Carry Capacity: None. Weapons: Fixed weapon (choose one from the following): • Splinter rfle (Front-Facing; 100m; S/3/5; 1d10+2 R; Pen 3; Clip 200; Reload 2 Full; Toxic [2]) • Blaster (Front-Facing; 75m; S/–/–; 3d10+7 E; Pen 4; Clip –; Reload –; Lance) Special Rules: The vanes on the underside of a Reaver jetbike are wickedly curved and barbed blades, which the Dark Eldar use to devastating effect. For the purposes of making hitand-run attacks, the rider of a Reaver jetbike is considered to be armed with a melee weapon with the following profile: Blade-Vanes (Melee; 1d10+7 R; Pen 4; Unwieldy). Note that, due to the nature of the weapon, the rider does not add its Strength Bonus to the Damage of such attacks.
@@ -11255,8 +10561,6 @@ Type: Skimmer Tactical Speed: 21m Cruising Speed: 130kph Manoeuvrability: +20 St
 #### VENOM
 
 Used as carrier craft for small cliques of Dark Eldar warriors or as a lavish transport for Commorrite Lords, the Venom is as deadly and swift as its passengers. A small craft by most standards, the Venom utilises the anti-grav technology of other Dark Eldar vehicles, though its undercarriage is more densely ribbed than other vehicles. This added anti-grav power allows the Venom to carry more weight than would be expected on its slender frame while maintaining the speed and manoeuvrability that is the hallmark of Dark Eldar technology. Commonly bearing an under-slung splinter cannon, the Venom is capable of laying down a hail of poisoned splinter fire to cover its passengers during disembarkation. Type: Skimmer Tactical Speed: 21m Cruising Speed: 130kph Manoeuvrability: +20 Structural Integrity: 25 Size: Enormous Armour: Front 22, Side 22, Rear 18 Vehicle Traits: Enhanced Motive System, Open-Topped, Skimmer. Crew: 1 Pilot. Carry Capacity: 5 Dark Eldar and their spoils of war. Weapons: Fixed splinter cannon (Front Facing; 150m; –/5/10; 2d10+2 R; Pen 4; Clip 300; Reload 2 Full; Toxic [4]), pintle-mounted splinter cannon (150m; –/5/10; 2d10+2 R; Pen 4; Clip 300; Reload 2 Full; Toxic [4]) Special Rules: Dark Eldar vehicles are often equipped with advanced optic shielding known as Flicker Fields that cause them to appear as though they are flickering in and out of existence. All ranged attacks against the vehicle are Hard (–20) Ballistic Skill Tests.
-
-362
 
 #### RAIDER
 
@@ -11277,8 +10581,6 @@ ew beings pose a greater threat to Mankind than the Orks. While each Ork is a da
 Orks are an unruly, savage, and generally witless bunch, but there is one thing that they do exceedingly well—wage war. An Ork by himself is a dangerous foe, but fifteen, sixty, or ten-score is a truly terrifying force. Orks “Boyz” have a natural instinct to mob up, to gather into massive gangs and strike out violently at whoever or whatever happens to get in their way. These mobs tend to consist of likeminded Orks, and in time each mob begins to reflect the character of its members. As all Orks have a great drive to inflict harm on other sentient beings and to crush, destroy and conquer the foundations of civilization wherever they find them, each Mob is a testament to a particular way in which Orks wage war. By far, the most numerous Orks are those who delight in the pure ferocity and savagery of hand-to-hand combat, wielding their heavy-bladed choppas and thick-barrelled sluggas in the frenzy of melee. These Slugga Boyz exalt in the feeling of the hot blood of their foes spraying across their green skin and the satisfying crunch of bones with each swing. While all Orks appreciate the press of melee and the fury of hand-to-hand combat, there are those who crave the thunder of gunfire, who wholly embrace the simple pleasure of watching their foes fall to a hail of shells. These Shoota Boyz wield the firearm that is their namesake with glorious abandon, bellowing wordless roars of pleasure as they unleash hell in the form of large-bore shells. The shoota they carry is an effective, yet fiendishly simple weapon, little more than a barrel, a trigger and a shoddy, yet strangely reliable firing mechanism. Some Shoota Boyz may add embellishments like sights and scopes, but they are largely for show, as Orks have little to no understanding of their actual purpose or function.
 
 Similar to Shoota Boyz are the Lootaz, though these Orks take a much larger approach to their preferred tools of war. Lootaz possess a truly remarkable talent for machinery and mek-craft. With their skills they fashion their own weapons from the discarded technology of their fallen foes. Cobbling together the broken pieces of Imperial, traitor, and alien weaponry, Lootaz craft enormous weapons built onto fullbody harnesses. It is unknown just how they are able to meld these technologies into a working whole, but the resulting firearms are truly terrifying, transforming the wielder into a walking artillery platform. Or course, as one might expect from a species obsessed with war and devastation, there are those Orks who delight in fire. The pure, unfocused destruction of an inferno is too great a temptation for many Orks. These sorts of Orks form up into great mobs of Burna Boyz. Bearing their smokebelching, dirty-fuelled flame-throwers, Burna Boyz carve out huge swathes of the battlefield with their gouts of greasy fire. On the field of battle, or off, Burna Boyz are never without some source of fire and smoke. Smoking thick,
-
-363
 
 <!-- page 365 -->
 
@@ -11301,8 +10603,6 @@ Unreliable Ork weapons are not Unreliable in an Ork’s hands. MIGHT MAKES RIGHT
 An Ork may use the Intimidate Skill to perform the actions listed under the Command Skill, when commanding other Orks, Gretchin, Squigs, or Snotlings. MOB RULE (TRAIT)
 
 All Orks and Gretchin are latently psychic—an ability which increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, an Ork gains a +10 bonus to Willpower Tests to resist the effects of Fear and Pinning. This Trait works identically for Gretchin, thought they gain the bonus from other nearby Gretchin, not Orks.
-
-364
 
 #### “FERAL” ORKS
 
@@ -11338,8 +10638,6 @@ Talents: Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Jaw, Nerves
 
 All Orks possess the instinct to bully those smaller than themselves and while Ork culture, if one chooses to call it that, is based around this fact, Runtherds take special pride in their talents for bullying. A rare member of Ork society, the Runtherd possesses remarkable patience and foresight, often able to plan weeks in advance, a capacity almost unheard of in the rest of their kin. Runtherds use these rare talents to breed the fiercest Gretchin, Snotlings, and Squigs, providing their clans with runts capable of several tasks both in and out of combat. While many Orks would grow bored tormenting weedy runts like grots and snots, Runtherds delight in their work, taking great pride in their charges. This notion of pride does not go so far as to become sentimentality or leniency, indeed, Runtherds can often be some of the most brutal and cruel bullies within Ork society, seeing each and every thump of their grabba stick as one more step towards the perfect runt. Traditionally, Runtherds goad their charges into battle from the rear, armed with either a grabba stick or a grot-prod. The former is a long pole topped by a vice-like pincer, oftentimes embellished with spikes and other nasty accoutrements. This weapon-tool is used to restrain errant runts while inflicting enough pain to discourage future mistakes. The grot-prod is a devious device built by an ingenious Mek consisting of long pole topped with a shock-prod, which combines the reach of a grabba stikk with the painful and incapacitating effects of a shock maul. Progressive Runtherds take nearly as much delight in the flash of voltaic light as they do the twitching forms of their charges after the liberal application of this device. Few can deny the effectiveness of the Runtherds’ methods, as they are able to drive the cowardly Gretchin into the very heart of battle, focus the bumbling swarms of Snotlings to overwhelm the mightiest foe, and even direct the mindless hunger of their Squigs.
 
-365
-
 <!-- page 367 -->
 
 #### Runtherd (Handler)
@@ -11349,8 +10647,6 @@ WS BS S T Ag Int Per WP Fel
 7 37 19 46 44 30 24 32 26 21
 
 Movement: 3/6/12/18 Wounds: 15 Armour: Flak armour (Body 2). Total TB: 7 Skills: Intimidate (S), Survival (Int) +10. Talents: Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Jaw, Street Fighting, True Grit. Traits: Brutal Charge (2), Make it Work, Might Makes Right, Mob Rule, Sturdy, Unnatural Toughness (3). Weapons: Slugga (Pistol; 20m; S/3/-; 1d10+4 I; Pen 0; Clip 18; Reload Full; Inaccurate, Unreliable), choppa (Melee; 1d10+6 R; Pen 2; Tearing, Unbalanced), grot prod (Melee; 1d5+5 I; Pen 0; Shocking). Gear: Shiny bitz, Ork teeth (“teef ”), Squig hound.
-
-366
 
 #### Gretchin
 
@@ -11402,8 +10698,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 4/8/12/24 Wounds: 30 Armour: Flak armour (Body 2). Total TB: 9 Skills: Command (Fel) +10, Intimidate +10 (S), Medicae +10 (Int). Talents: Air of Authority, Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Discipline, Iron Jaw, Lightning Reflexes, Master Chirurgeon, Street Fighting, True Grit. Traits: Brutal Charge (3), Fear (1), Size (Hulking), Make it Work, Mob Rule, Sturdy, Unnatural Strength (5), Unnatural Toughness (4). Weapons: Slugga (Pistol; 20m; S/3/–; 1d10+4 I; Pen 0; Clip 18; Reload Full; Inaccurate, Unreliable) or shoota (Basic; 60m; S/3/10; 1d10+4I; Pen 0; Clip 30; Reload Full; Inaccurate, Unreliable), Dok’s tools (Melee; 1d10+11 I; Pen 2; Tearing), ‘urty syringe (1d10+4 R; Pen 3; Tearing, Toxic).
 
-367
-
 <!-- page 369 -->
 
 Gear: Ork teeth (“teef ”), Grot orderly (adds +5 to any Medicae Skill Tests). †Cyborks: Ork Boyz accompanying a Mad Dok into combat are often enhanced by his maniacal science. These Cyborks use the profile for Ork Boyz of any variety, with the following modifications: +5 Wounds, +5 Strength, +10 Toughness, the Machine (2) Trait, and the Nerves of Steel Talent.
@@ -11411,8 +10705,6 @@ Gear: Ork teeth (“teef ”), Grot orderly (adds +5 to any Medicae Skill Tests)
 #### WEIRDBOY
 
 Anyone who has seen the living tide of greenskins that is an Ork horde in battle knows, without question, that there is a power to such a force. Any large force of fighting men or xenos has power, but not in the same way that Orks do. While men have strength of arms and ordnance, Orks possess a strength of purpose. Each and every Ork on a battlefield is unified into one singular purpose: war. As men gather in war, there is dissension, personal interest, and honour, which tug at each man individually. When Orks gather into a Waaagh!, the very air thrums with the power of their excitement, their enthusiasm, and their sheer lust for battle. The more Orks, the greater the power they generate. The Orks themselves seem almost unaware of the existence of this phenomenon, all the while swept along by the tide of it. However, a few rare Orks are keenly aware of this Waaagh! energy. These Orks, known as Weirdboyz, seem to act as lightning rods for the power of the Waaagh! drawing it to themselves unconsciously, and unleashing it with devastating effect. Hurling bolts of crackling green energy, impelling their allies along with the force of the Waaagh!, or crushing their foes bodily with their telekinetic might, a Weirdboy is a terrifying display of Orkish power. These rare Orks do not relish their power, rather they fear it. It is an uncontrollable and dangerous thing, and most are driven mad by it long before they learn to channel it with any measure of safety. Yet, still, not even the most capable Weirdboy can ever truly hope to control the power of a Waaagh! in full force. In such instances, the Weirdboyz are simply incapable of containing the overwhelming mass of coruscating energy produced by their fellows. Most are able to hurl a bolt or two of green lightning towards their enemies before they are overcome, their heads bursting in a ball of green flame, or vanishing altogether with a clap of otherworldly thunder. When such a great Waaagh! gathers, most Weirdboyz either flee altogether or get caught up in the mob enthusiasm of it all and are driven into a suicidal frenzy, becoming terrifying figures with the destructive power of a battle tank. The more cunnin’ Ork Warbosses have been known to enslave Weirdboyz and to force them onto the battlefield against their will, knowing full well the danger they represent.
-
-368
 
 #### Weirdboy (Master)
 
@@ -11450,8 +10742,6 @@ Waaagh! Eruption: The Weirdboy’s brain overloads on Waaagh! Energy, bolts of g
 
 Ead Bang: The Weirdboy’s head is consumed in a brilliant gout of emerald fire, killing the Weirdboy 91–100 outright—though it takes his body a moment or two to realise it.
 
-369
-
 <!-- page 371 -->
 
 ## ORK VEHICLES
@@ -11461,8 +10751,6 @@ All Orks possess an uncanny, some say impossible, knack for the technology of wa
 #### ORK WARBIKE
 
 Single-rider, two-wheeled creations, Ork Warbikes are capable of incredible speeds and feats of manoeuvrability. Never the sorts to pass up the opportunity to add weapons of war to their creations, most Orks mount massive dakkaguns somewhere on their bikes, that they might mow down their foes while tearing around the battlefield at break-neck speeds. As Ork engines tend to be dirty, smoky things, a mob of Ork Warbikes is often accompanied by a massive cloud of thick, greasy smoke, obscuring vision and burning the lungs with acrid, sulphurous fumes. Orks themselves appear to be untroubled by this smog and use its debilitating effects to their advantage.
-
-370
 
 Type: Wheeled Vehicle. Tactical Speed: 18m Cruising Speed: 75kph Manoeuvrability: +10 Structural Integrity: 15 Size: Hulking Armour: Front 18, Side 18, Rear 14 Vehicle Traits: Bike, Open-Topped, Ramshackle, Wheeled. Crew: 1 Rider. Carry Capacity: None. Weapons: Fixed dakkagun (Front Facing; 75m; –/3/5; 2d10+4 I; Pen 4; Clip 80; Reload 2 Full; Inaccurate, Unreliable). Special Rules: Ork Warbikes spew thick clouds of acrid black smoke which obscure the bikers and choke those caught in the cloud. Melee and Ranged Attacks made against an Ork Warbike or its rider are Hard (–10) Weapon Skill and Ballistic Skill Tests, respectively.
 
@@ -11498,13 +10786,9 @@ The men and women of the Imperial Guard form the backbone of the Imperium’s im
 
 The treachery of Severus the Thirteenth has put the Imperium at odds with those who once served it. Utilizing his xenos allies, Severus was able to excise his domain from the rule of Terra bit by bit. In so doing, however, he has made traitors of those who serve their lord faithfully. When the day finally came that Severus the Thirteenth declared his annexation, it was under the pretext of turning inward to defend against the myriad threats to his holdings—vicious Ork slavers, the black-hearted minions of Chaos, and even his onetime Dark Eldar allies. To be certain, however, these all served as little more than a convenient excuse to claim independent control, once and for all, of the realm he had always considered to be his alone. It is likely that during the course of an ONLY WAR campaign, the Game Master may wish to include missions and battles against the forces of Severus the Thirteenth. While these soldiers are traitors and rebels, they are not related to the forces of Chaos, which have been covered above. Those Guardsmen in service to the powers of Chaos are known as Renegade Guardsmen. However, the men and women who serve under Severus the Thirteenth are much like any other Guardsman of the Imperium, despite their traitorous allegiance. When building encounters in which the Player Characters will face the forces of Severus the Thirteenth, the Game Master should use the entries for Imperial Guardsmen, Ogryn, Ratlings, Storm Troopers, and Imperial Officers listed here in the NPCs section of this Chapter.
 
-371
-
 <!-- page 373 -->
 
 Given the disparate and nearly countless cultures from which the men and women of the Imperial Guard are drawn, each regiment bears a history and traditions which make them utterly unique. Often this uniqueness is most apparent in the specifics of a regiment’s combat doctrines. Some prefer guerrilla tactics, others heavy-artillery sieges; some prefer offensive hit-and-run engagements, others defensive takeand-hold strategies. Despite their varied histories and traditions, the soldiers of the Imperial Guard all share certain uniformities of equipment and structure. The Guardsmen themselves are, most often, equipped with the ubiquitous lasgun. Crafted on forge worlds beyond counting, the lasgun is the perfect weapon for a Guardsman—reliable, durable, simple and direct. The Departmento Munitorum outfits their soldiers with lightweight flak armour designed to protect the wearer from small arms fire and shrapnel. Whether participating in a specific operational mission or acting as support for their unit, Guardsmen are often given mission-specific special issue wargear and weaponry. From man-portable flamers and grenade launchers to tripod-mounted lascannons and heavy bolters, each unit is equipped as befits their orders.
-
-372
 
 #### Imperial Guardsman (Troop)
 
@@ -11560,8 +10844,6 @@ Movement: 3/6/9/18 Wounds: 8 Armour: Flak Vest (Chest 3). Total TB: 2 Skills: Ac
 
 Few warriors among the Imperial Guard can match the discipline, the dedication, or the training of the members of the Storm Troopers. The sight of a squad of Storm Troopers joining the fight is often enough to rally even the most demoralized soldier, their allies rejoicing at the presence of such formidable warriors. Often, however, Storm Troopers are deployed in secret, making use of their training in infiltration and elimination, in order that they might turn the tide of battle by removing key personnel and attaining necessary objectives. These elite warriors are paragons of the Imperial martial tradition; trained from childhood to make war in the name of the God-Emperor. The Storm Trooper regiment recruits exclusively from the ranks of the Schola Progenium. Drafting only the most dedicated, fierce and devout children from the Schola Progenium, the Departmento Munitorum ensures that the Storm Troopers are all of the highest calibre. Once under the guidance of the Departmento Munitorum, the recruits are subjected to a rigorous training regimen of military training exercises that push them to the limits of their physical and mental capacity. By the end, each wave of recruits is forged into a fighting force to be reckoned with. To match their formidable training, the Departmento Munitorum outfits their Storm Troopers with the best
 
-373
-
 <!-- page 375 -->
 
 equipment available. The heavy carapace armour worn by Storm Troopers can withstand all but the heaviest weapons of the enemies of Man. Their helmets are equipped with precision optics and sophisticated rebreather masks, allowing those wearing them to fight with full combat effectiveness in all but the worst conditions. Most impressive, though, is the weapon of choice of the Storm Trooper regiment, the powerful hot-shot lasgun. These weapons resemble their namesake, yet bear significant modification, primarily to their power supply. Utilizing “hot-shot” power packs, the lasguns of the Storm Troopers are capable of felling even the most heavily armoured opponents; the focused darts of high-energy las fire punching through all but the thickest ceramite.
@@ -11573,8 +10855,6 @@ WS BS S T Ag Int Per WP Fel
 39 44 35 35 35 28 38 32 30
 
 Movement: 3/6/9/18 Wounds: 10 Armour: Storm Trooper Carapace (6 All). Total TB: 3 Skills: Athletics (S) +10, Awareness (Per) +10, Common Lore (Imperium, War) (Int), Dodge (Ag) +10, Linguistics (Low Gothic), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag) +10. Talents: Nerves of Steel, Rapid Reload, Takedown. Weapons: Hot-shot lasgun (Basic; 60m; S/3/–; 1d10+4 E; Pen 7; Clip 30; Reload 2 Full), knife (Melee; 1d5+3; Pen 0), 3 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]), 3 krak grenades (Thrown; 9m; S/–/–; 2d10+4 X; Pen 6; Clip 1; Reload –; Concussive [0]). Gear: Imperial Guard uniform, micro-bead, respirator, 4 clips for hot-shot lasgun, Imperial Infantryman’s Uplifting Primer.
-
-374
 
 #### COMMISSAR
 
@@ -11606,8 +10886,6 @@ gainst the Savages is a brief adventure that serves to introduce a new Squad of 
 
 The colonial death world of Skrynne in the Spinward Front has long struggled with Ork infestation. When humanity first discovered the world, there was a substantial Ork presence. After repeated requests for aid, Space Marines of the Storm Wardens Chapter landed upon the planet and performed a thorough cleansing of the xenos population. During the intervening centuries, the Orks have reappeared several times. Each time, the planet’s meagre garrison has overcome the Greenskins and attempted, once more, to completely eliminate the alien threat. The last of these incursions and cleansings occurred 145 years ago. After the climactic battle and triumph for humanity, huge portions of the
 
-376
-
 northern continent were cleansed with fire and radiation. The poor colony spent virtually all of their reserves with the goal of eliminating the threat once and for all. In the decades since that time, the colony has grown to a world with a population of nearly ten million human souls. Never a rich planet, they successfully tamed portions of the death world’s jungles and managed to stabilise enough agrarian resources that they finally attained self-sufficiency. In the last ten years, two major events substantially changed the planet’s stability and outlook. The first of these was during a visit from a scion of Rogue Trader House Gibrahan. The planetary governor permitted the visitors to send a routine mining exploration team on an expedition to test for valuable mineral resources. Much to the governor and the explorers’ mutual surprise, they found vast promethium reserves. The reserves were so vast, in fact, that an attending Explorator estimated the reserves as sufficient to fuel the core worlds of the sector for the next century. Unfortunately, the initial celebrations were terminated when all but one of the members of the mining expedition were slain by an Ork assault. Additional research soon revealed that hundreds of thousands of the savage xenos were thriving among the jungles that had recovered on the northern continent. The visitors from House Gibrahan soon began working in conjunction with the planet’s garrison to eliminate the new threat. Between orbital bombardments and carefully coordinated tactical strikes, the planet’s human defenders once more
 
 <!-- page 378 -->
@@ -11620,8 +10898,6 @@ The adventure opens as the Player Characters’ regiment arrives upon Skrynne. A
 
 faltering. The Orks are penetrating deeply into and behind the Imperial lines of battle. As the characters assist in this defence, they may also come to realise that their regiment plays a crucial role in repelling the xenos invasion. Only after Imperial forces repel the Orks and secure the base can the newly arrived regiment begin to unload their supplies. This tedious process takes several days, as landers return to transports to bring down additional loads of troops and supplies. During this time, the Player Characters have an opportunity to interact with Imperial Guardsmen who have been stationed on Skrynne for years. This provides a chance to learn more of the planet’s environs and to hear what the rumour mill has to say about the local command structure. The characters may also interact with a few surviving members of Skrynne’s garrison, barter for local supplies, and begin the process of establishing local connections. While not combat focused, this portion of the scenario offers an opportunity for the characters to learn the lay of the land. It may be a focal point for strategic roleplaying or it might be background narrative, depending upon a group’s play style. Soon, the characters are called into a meeting with their command officer and briefed on a mission assignment. Imperial forces have lost contact with a promethium refinery located several hundred kilometres from the base. Due to their performance during the earlier attack, their squad has been tasked with travelling to the refinery and re-establishing contact. As part of their Mission Assignment Gear, they are issued a powerful vox system with sufficient range to provide any necessary updates. However, due to current conditions, they are tasked with using land-based transportation to reach the refinery. They are expected to operate on their own, provide whatever assistance is necessary, and at the very least make certain that the refinery is kept from xenos hands. Skrynne is a death world, so the journey through the jungle to the refinery is eventful. They may encounter savage native xenos specimens, desperate human survivors, and even Imperial Guardsmen that need their assistance. The characters must carefully choose whether to aid, fight, or ignore each of these encounters. All require resources that should be committed to completing their mission. Choosing how to use those resources is a vital decision that the characters must make carefully or the remaining encounters may become significantly more challenging. When the characters reach the refinery, they discover that the human workers have been slain and the refinery’s defences have been badly damaged. A relatively small force of xenos has captured the facility. They are currently engaged in “improving” its defences as well as preparing some of the refined promethium for transport back to their nearest base. The characters must defeat the Orks, repair the refinery’s defences, and establish contact with regiment command. Once they have begun the repairs and established contact, they receive a new set of orders. The Squad is tasked with holding the refinery until reinforcements can be dispatched. High command does not offer a time frame for the replacements, but they are insistent that the characters continue to hold the facility in the face of alien resistance. Searching the outpost, the characters find a variety of different items that could
 
-377
-
 <!-- page 379 -->
 
 be useful in a defence and must decide how best to utilise their resources. Any characters with basic tactical skills as well as others with Trade (Armourer) play crucial roles in establishing new defences. After a few days pass in isolation, another Ork force, led by Big Mek Gargmek Zagwizza, attempts to recapture the refinery. The attackers are substantially better equipped than the xenos that the characters encountered previously. The Orks are savage and relentless in their attack. The Player Characters can only survive this onslaught if they carefully employ their wits, resources, and skills in the most effective possible ways. Those who survive are eventually relieved by reinforcements, concluding the adventure.
@@ -11633,8 +10909,6 @@ be useful in a defence and must decide how best to utilise their resources. Any 
 –Captain Jacoby Hollander of House Gibrahan, in a letter to Sector High Command.
 
 Humanity discovered Skrynne several thousand years ago, during routine expeditions through the portion of the Calixis Sector that would eventually become known as the Spinward Front. Several early attempts at colonisation were universal failures. Though all of these initial forays were well equipped for either a death world or to overcome an Ork infestation, none were adequately supplied for both. This lethal combination consistently prevented humanity from gaining a foothold. Eventually, sector government requested that the Departmento Munitorum take a direct hand in the matter. The fourth company of the Storm Wardens Space Marine Chapter accepted the assignment to cleanse the world so that it might be put to Imperial use. Even those stalwarts required more than ten years to complete their task. Most reports of the war have been lost to the ages, but when the colonists arrived they were fervent in their gratitude to the Space Marine Chapter. To this day, Storm Warden iconography remains ensconced within every Ecclesiarchy chapel upon the planet as a reminder of the debt their world owes to the Adeptus Astartes. Over the centuries since their arrival, humanity gradually took control of the planet. The population grew from tens of thousands of colonists to a population of several million souls. The expanding human population cut down huge swaths of the world’s native jungles and eliminated countless members of the death world’s savage predators. As their agrarian interests expanded, the population continued to grow and expand their holding upon Skrynne’s southern continent. As the human society grew and increased in its sophistication, the largest recurring challenge became the regular outbreaks of Orks upon the world’s northern continent.
-
-378
 
 #### PLANETARY RESOURCES
 
@@ -11656,8 +10930,6 @@ The military garrison on Skrynne, known locally as the Skrynne-guard, was once a
 
 The 4th Brontian Longknives are a veteran regiment that has served the Imperium across multiple battlefronts over the past twenty-five years. During that time, they have proven themselves repeatedly against xenos and heretic forces. Their preferred heavy weapon is the autocannon, while their favoured assault weapon is the meltagun. Only their command squads are officially assigned Chimera transports. Platoons are disciplined to maintain daily marches of 30 kilometres or more under conditions of light resistance for weeks at a time. Only in situations where troopers need to travel more than a week’s march are they assigned transport. Due to the harsh conditions on Skrynne and the limits to support from the Imperial Navy, the regiment has been forced to convert civilian vehicles for extended troop transits on several occasions. Once pressed into service, the regiment assumes full responsibility for keeping these vehicles fully functional over an extended period.
 
-379
-
 <!-- page 381 -->
 
 As a light infantry regiment, the 4th Brontian Longknives are well suited to combat the native Ork population. Due to the planet’s relatively low mineral content, those Orks are relatively poorly armed and have few examples of the race’s characteristic vehicles. Sending them to combat such a foe may have been a deliberate choice based upon High Command’s historic knowledge of Skrynne. Unfortunately, the Orks associated with Warboss Tufgob are capable of fielding a substantially higher number of vehicles, most of which they brought with them aboard their Roks. This has led to many situations where the regiment has had to depend upon the efficiency of their meltaguns against the Ork vehicles. Culturally, the Brontians are extremely disciplined during military situations but tend to cut loose when on leave or even just off duty. They are generally a garrulous lot, who are friendly towards outsiders as long as the outsiders give the appearance of being capable warriors. They look down on those who lack the necessary discipline or talent to be effective warriors. This regiment is also a particularly superstitious lot, as they have seen a number of unholy and unnatural events during past battles against heretical foes. A less proven regiment might even have been disbanded or sent on a suicide mission, as the mere knowledge of some of these events could lead to heresy.
@@ -11665,8 +10937,6 @@ As a light infantry regiment, the 4th Brontian Longknives are well suited to com
 #### HOUSE GIBRAHAN
 
 A Rogue Trader house that extends its influence through multiple sectors, House Gibrahan has taken a particular financial interest in the affairs of the Spinward Front. The origins of the lineage are lost to the ages, but it is believed to be at least 5,000 years old. Over the millennia, they have gathered a substantial commerce fleet, but they also lay claim to significant military assets. According to official records, they have several light cruisers and transports actively conducting operations within the Calixis Sector, primarily in the region of the Spinward Front. However, some suspect that these estimates may be low. It is entirely possible that the house has further assets active that they are unwilling to disclose to Imperial authorities. Captain Jacoby Hollander is the representative of the house active within the Skrynne system. By his own admission, he is the single person most responsible for the reassignment of the 4th Brontian Longknives, as well as the Player Characters’ regiment, to the system. He has maintained a friendly relationship with the remaining planetary government as well as the Imperial Navy and Imperial Guard command. One major reason for this positive relationship is that House Gibrahan has fully committed two of its light cruisers, a Leman Russ battalion, and 500 of the house’s armsmen to the war effort in Skrynne. The armsmen have seen only light service, but the Land Raiders have played a major role in supporting the Imperial Guard units. They represent the most substantial Imperial armoured presence upon the planet. Without their aid, Ork forces might well have managed several additional victories. While House Gibrahan persuaded sector High Command to respond to Skrynne’s call for aid, it is unclear what motivates the house to continue their involvement. Clearly, they are sustaining losses.
-
-380
 
 Simply allowing their vessels to remain idle within a single system for years has undoubtedly cost them a fortune in lost trade. Because of this, many strongly suspect that the house either expects a substantial repayment from the promethium trade or discovered something else of interest during their earlier planetary sweeps. Either of these options suggests that their continued presence could have long term ramifications for Skrynne’s citizens. A few members of the Longknives have been so disparaging as to suggest that they are only fighting a war to bring greater financial success to this Rogue Trader house.
 
@@ -11700,8 +10970,6 @@ The adventure begins with the characters strapped into the crash seats on a land
 
 This scenario assumes that the characters belong to an infantry regiment. If the characters are part of a vehicular squadron, a number of changes are necessary. Suggestions are included in sidebars such as this one, to offer alternative approaches. In this scene, the landing shuttle should be changed to include two squadrons of three vehicles of whatever type the Player Characters crew. The Player Characters’ vehicle is the one mounted closest to the exit ramp. The vehicle is fully armed and prepared for battle.
 
-381
-
 <!-- page 383 -->
 
 The craft is currently on final approach to one of Skrynne’s Imperial fortifications, located on the Southern continent. While far from the regions that once represented the planet’s largest human populations, the area was once sparsely inhabited. Their initial briefings have so far indicated that they are being assigned near front lines. The nature and number of the xenos in this region has not yet been clarified. Rumours have circulated about the front, but nothing has been confirmed. As the shuttle descends through the atmosphere, it frequently bumps and shakes. Game Masters may choose to use this opportunity to leave the players wondering if the disruptions are turbulence, an unskilled pilot, or incoming enemy fire. As the vehicle prepares for its final approach, the ship’s speakers crackle and a voice mumbles something almost indistinguishable over the sound of the engines and the static of the speakers. A Difficult (–10) Awareness Test allows the characters to understand it. The ship’s pilot informs the passengers that they are entering a hot landing zone. Orks are currently attacking the depot’s spaceport. The squads should be prepared to engage in combat immediately upon disembarking. Landing should be in less than 10 minutes. Unless one of the characters succeeds at the Test, no one in the passenger compartment is capable of interpreting it. If the characters are able to understand the message, they may take whatever measures they wish to prepare for combat, including assembling heavy weapons or informing their officers of the upcoming conflict. Note, however, that the shuttle is shifting substantially and the engines are roaring as it prepares to make a hurried landing while under enemy fire. Any actions that require the characters to unstrap and work with tools suffer an additional –20 penalty due to the shuttle’s abrupt changes in altitude and direction.
@@ -11709,8 +10977,6 @@ The craft is currently on final approach to one of Skrynne’s Imperial fortific
 #### INTO THE FRAY
 
 The shuttle lands with a violent lurch. Any characters not strapped into their seats must make a Difficult (–10) Athletics Test or be thrown about. Those who fail the Test suffer 1d5 Impact Damage. This Damage may be reduced by armour and should serve more to alarm the characters about the violence of the landing than actually inflict serious injury. Unsecured equipment may also be hurled around the passenger compartment, but this should serve more to set the scene. NPCs may be injured by the debris and Player Characters may suffer near misses. However, nothing should be rendered inoperable. As the ship finally stops moving, the compartment lights switch from red to white and a green light illuminates the hatch, indicating that it is unlocked and may be opened. The Player Characters should be the ones closest to the hatch. From the moment it is opened, they can immediately hear the sounds of battle and see Ork forces engaged with members of the 4th Brontian Longknives regiment. An Ordinary (+10) Scholastic Lore (Tactica Imperialis) Test immediately reveals that the Orks have a substantial numerical advantage, which offsets the Imperial defences. Unless the Player Characters take action, the defenders are likely to be overrun. A second complication is also immediately noticeable. Their shuttle took serious damage to one of its engines prior to its landing. An engine
-
-382
 
 #### VEHICLE SQUADRONS
 
@@ -11738,8 +11004,6 @@ This section of the scenario offers the characters an opportunity to explore the
 
 Regimental command has assigned the characters’ battalion to a supply depot located near the front lines as their primary base of operations. The depot is reasonably well equipped and defended, but Ork forces have launched regular attacks against it, which has begun to deplete its resources. While their primary mission is to assist in the defence of the base, they are also expected to engage in assignments to cleanse the xenos encroachment, so that the stalemate can finally be broken. In addition to the characters, there is a single light infantry battalion of the 4th Brontian Longknives assigned to the base. That unit has suffered heavy casualties over the course of their deployment. The entire unit consists of only four platoons and a few additional support elements. Many of the defenders are walking wounded. Most of the veteran Guardsmen that the characters see wear stained bandages, casts, or cybernetic limb replacements. Their uniforms are well worn and often ragged or stained, suggestive of a unit active in a warzone for a sustained period. About twenty-five members of Skrynne’s garrison soldiers are also assigned to the base. These troopers are distinguished by their armour composed of native hides and the autoguns that they carry at all times. The garrison soldiers wear a haunted expression, which contrasts sharply with the grim determination of the Longknives Guardsmen. It is clear that these natives realise that their world has been lost. They recognise the newcomers as their hope for salvation, but they also acknowledge that the Skrynne they knew can never be restored. In spite of brutalities of war, morale is surprisingly good. Unless the characters have done things to betray the veterans’ expectations, they are upbeat about their chances against the Orks, now that reinforcements have arrived. This jovial mood is reflected in the sharing of vices as well. If the characters performed adequately in defending against the earlier attack, word has spread and the veterans are willing to share whatever small luxuries they have with the
 
-383
-
 <!-- page 385 -->
 
 newcomers. Even if the characters performed poorly, some of the senior NCOs may approach them to offer friendly advice for how best to survive in this particular warzone. Due to their ongoing casualties, the supply depot is better equipped than might otherwise be expected. The characters receive a +10 bonus to any Logistics checks for gear of Average or better Availability.
@@ -11747,8 +11011,6 @@ newcomers. Even if the characters performed poorly, some of the senior NCOs may 
 #### Administrative Offices
 
 All of the officers on site share the facilities located within the Administrative Offices building. This fortified stone structure was once a Skrynne garrison outpost. While it bears numerous scars from the ongoing war effort, it is the most structurally sound construction within the depot. It is clearly hundreds of years old and has endured throughout. The interior walls are elaborately sculpted gothic stone. There are more than two dozen offices within, though due to the number of officers on site, most house several desks, some of which are shared by officers who work different shifts. The building’s basement serves as a bomb shelter and a briefing room. The room contains theatre seating that can accommodate up to a hundred individuals. Two guards stand constant duty before this structure. With the exception of individuals assigned clerical duties, enlisted soldiers are only permitted access in the company of an officer or when they have been ordered to do so. One of the guards always holds a clipboard with a listing of any soldiers currently expected to report.
-
-384
 
 #### Barracks
 
@@ -11786,8 +11048,6 @@ This freestanding, small wooden building is open at all hours, but access is str
 
 A ceramite bunker with a reinforced, double width metal hatch represents the above ground entrance to the Quartermaster’s station. Servitors, guardsmen, and automated weapons fervently guard the hatch at all times. Upon entry, a hydraulic lift occupies the entirety of the bunker. Passengers can use it to descend 25 metres below ground to the heart of the supply depot’s stores. The below ground portion is a sprawling complex that is almost certainly larger than the remainder of the above ground base. The hum of the air circulation system, the whir of forklifts, and the clank of servitors echo constantly through spacious warehouses. Unless assigned duty to work with stores, Guardsmen are only permitted entry to the Quartermaster’s office. Black and yellow chevrons clearly delimits this region and servo skulls actively monitor the section for offenders.
 
-385
-
 <!-- page 387 -->
 
 #### THE ASSIGNMENT
@@ -11818,8 +11078,6 @@ Primary Objective: Discover the fate of the promethium refinery, and clear out a
 
 • Chimera Armoured Transport with long-range voxcaster • Heavy bolter and 300 rounds ammunition • Six demolition charges • Field rations for two weeks • Damp weather gear
 
-386
-
 <!-- page 388 -->
 
 and undergrowth, the characters are seldom capable of travelling a direct route, nor are they able to drive the vehicle at anywhere near its maximum speed. The trip should take roughly 12 hours. Every five hours, or after every encounter if used, have a character make a Challenging (+0) Navigation Test. On a success, the trip continues without event. On a failure, add an hour to the total travel time. With three or more Degrees of Success, reduce the travel time by an hour. With three or more Degrees of Failure, the characters go off track for two hours, then must make a Difficult (–10) Navigation Test to get back on track. This section presents several optional encounters for the trip through the jungle. Game Masters may use as many or as few of these as they feel appropriate, based upon their group’s preferred play style and time requirements during game sessions. These scenes are intended to break up the tension of the trip through the jungle, but also to remind the characters of the ramifications of the war in which they fight.
@@ -11836,8 +11094,6 @@ This scene offers the characters an opportunity for an up close experience with 
 
 As the squad travels through the jungle, suddenly they hear the sounds of gunfire from the air and the roar of engines. As they look up, a Valkyrie Assault Carrier goes streaking by overhead, trailing smoke behind it as it rapidly descends towards earth. The crashing aircraft dips below the treeline and the Squad hears a distant crashing sound. Following the trail of smoke to the downed Valkyrie requires an Easy (+30) Navigation Test as the Squad attempts to track it through the jungle. As they search, they discover a sizeable piece of the Valkyrie’s wing. Based upon its markings, they immediately recognise it as belonging to the transport that carried their regiment into the system. Any characters who exit the vehicle and inspect the wreckage more closely may make an Ordinary (+10) Awareness Test to notice a trail of additional tree damage heading in the same direction as the wing piece impacted the trees and the ground. The trail extends over two kilometres through the jungle, but terminates with the wreckage of the Valkyrie Assault Carrier. When they reach the craft, they find four surviving members of a Storm Trooper squad (see page 373) that had been assigned to their regiment. The vehicle’s crew and the remaining squad members all died in the crash or due to complications since then. The survivors have no means of communicating with the outside world—there was no surviving vox with sufficient power to reach an Imperial base. They were also concerned that any less specific sign of distress might draw the attention of the planet’s Ork population.
 
-387
-
 <!-- page 389 -->
 
 The survivors need a way out, or at least some supplies to keep them going until a rescue team could arrive. How the characters might choose to help them is up to their own judgement. Note that all of these survivors are wounded and less than fully battle capable. While the characters could attempt to recover a few weapons from the dead squad members, their mates do not look kindly upon this, unless the characters render some significant assistance. The only surviving heavy weapon is a melta gun. Only a single cell still holds a charge, but the Storm Troopers have been keeping that weapon in reserve as a way to generate a makeshift flare.
@@ -11849,8 +11105,6 @@ The survivors need a way out, or at least some supplies to keep them going until
 –Missionary Oliver Merquad, Cult of the Flayed Martyr
 
 The promethium refinery fell to a small Ork force six days before the characters were given their assignment. Since that time, the Orks have performed their own characteristic upgrades on the facility. They are now focused on holding it against any Imperial attackers while they wait for their allies to come and begin siphoning off the promethium for their own purposes. The
-
-388
 
 fuel can serve vehicles that they have constructed using their Orky Know-Whats or scavenged from Imperial wrecks, just as well as it can those in the service of the God-Emperor. Some characters may choose to launch a direct assault against the Ork fortifications with little preparation. While their Chimera offers a substantial advantage, it is hardly invulnerable. As their squad is initially outnumbered and potentially outgunned, such an assault is most likely not in their best interest. If they choose to initially follow this approach, have all of the players make an Easy (+30) Scholastic Lore (Tactica Imperialis) Test. On success, it occurs to them that they should attempt to perform some reconnaissance prior to launching their attack.
 
@@ -11884,8 +11138,6 @@ This stone structure abuts against the western interior wall of the complex. Its
 
 The entire eastern wall of the complex is dominated by the still functional promethium refining machines. The machinery is not enclosed. A seemingly endless series of metal and resin pipes—ranging in size from over a metre down to a few
 
-389
-
 <!-- page 391 -->
 
 centimetres in diameter—jut in every direction around a core wooden framing structure. A distillation tower, roughly 20 metres in diameter extends 50 metres vertically, and is the tallest structure within the complex. The entire refinery bears the workmanship of Ork design. While they have not disassembled or completely broken the equipment, they have performed some modifications. In addition to adding glyphs and repainting, they have also adjusted the flow rate on many of the valves and modified most of the safety mechanisms. Every few hours, a huge plume of flame and smoke jets upward from the distillation tower. Many of the valves belch huge clouds of smoke in an irregular fashion. There are countless slick patches throughout the complex from new leaks of promethium at various stages of refinement. Some of these are immediately below the leaking valve, while others are more than a hundred metres away as partly refined ore jetted at high pressure from the valves.
@@ -11897,8 +11149,6 @@ The centre portion of the complex is dominated by four massive storage tanks. Ea
 #### ASSAULT!
 
 Depending upon the strategy that the Player Characters use, their attack upon the base could go in a myriad of directions. It should not be hard to overcome the defenders tactically. While they do have guards posted, the guards are far more interested in attacking any opponent in melee than in standing back and shooting from range. If the characters create some type of diversion, the Orks in the towers are likely to leave their assigned locations to investigate. Depending on the type of distraction, they might even leave the complex. Treat such attempts as an Opposed Ordinary (+0) Deceive Test, but apply modifiers based upon the nature of the deception. When the defenders realise that they are under attack, their strategy is as follows: • The Runtherd first attempts to rally the Gretchin to him. This takes 4 Combat Rounds. • The Orks in the nearest towers descend from their posts and attempt to charge into combat. Depending on the direction of the attack, this could be two to four Orks. • The remaining Orks take roughly 3 Combat Rounds to reach the combat. • The Nob joins the combat only after the Grot Horde has assembled. • Strategically, the Greenskins all just attempt to charge into melee, shooting their sluggas as they advance.
-
-390
 
 #### VEHICLE SQUADRONS
 
@@ -11936,8 +11186,6 @@ Game Masters should use their own discretion to decide what information Big Mek 
 
 The Big Mek appreciates a cunnin’ plan and may use a distraction to give his forces an opportunity to advance. Once he receives a report, he establishes a set of tactics to best deal with the defenders. The attack comes shortly after dawn on the morning following the Gretchin infiltration. He most likely sends any surviving Grots to advance through the thickest defences. His intent is that the reasonably sturdy tank and the sacrificial Grots draw the full attention of the Imperial forces. Well in advance of that attack, Big Mek Zagwizza leads the remaining forces through the jungle around the refinery. They then attempt to lie quietly in wait within the jungle, 200 metres away from the refinery’s opposite wall. Once he hears the sound of gunfire, he launches an all-out assault against the refinery. Unless there are compelling strategic reasons to use a different strategy, the Warbuggies begin the assault by attempting to blast a hole through the outer wall (AP 16). His two mobs of Orks begin a charge towards the wall at the same time as the Warbuggies launch their first salvo. If the wall falls, the Lootaz and Burna Boyz then charge in through the opening. Otherwise, they attempt to coordinate efforts to scale the 5 metre wall. Note that if the defenders maintain their post on this wall, it could represent a significant opportunity to quickly reduce the number of attackers. While they advance using a Run action, there is no cover available for the last 50 metres of their advance. The Ork mobs advance in closely packed mobs, presenting an ideal target for any blast weapons. The Big Mek rides on the back of one of the Warbuggies into the battle. He waits for the wall to fall—unless all of the other Orks successfully climb it first—prior to ordering the vehicles to advance. Once that happens, the vehicles drive the 200 metres forward to join in the fray. Upon his arrival, the Big Mek dismounts and engages in combat. All of the Orks have specific orders to avoid damaging any of the structures within the compound. The Big Mek has used dire threats to thoroughly impress upon them the value of the facility and the dangers of igniting the promethium. If the Player Characters attempt to take cover among the storage tanks or the refinery proper, none of the Orks use ranged attacks. Instead, they charge forward to engage the Player Characters in melee combat. If the characters are using other structures for defence, both mobs of Orks attempt to engage the characters in an extended short range fire fight, using any cover available. Big Mek Zagwizza desperately wants to take the facility, but he is not suicidal. If his forces suffer greater than 30% losses or two of his vehicles are
 
-391
-
 <!-- page 393 -->
 
 #### FUTURE HOOKS
@@ -11949,8 +11197,6 @@ destroyed, he orders the survivors to retreat. Even under these circumstances, h
 ## WRAP-UP
 
 The scenario concludes when the characters either successfully defend the base against the Big Mek’s forces or are forced to flee from the facility. In either instance, the characters have had their first major conflict against Skrynne’s Ork encroachment and may have dealt with an Ork who could become a recurring opponent. The Guardsmen may now lick their wounds, reinforce their defences, and once more contact regimental command for additional support. At this point, the characters may use their vox-caster to contact the supply depot. If they successfully defended the facility and recount the opposition they faced, regimental command suddenly finds the resources to commit additional troops to defending the facility. A full platoon is dispatched to their location along with several members of the Adeptus Mechanicus. These forces have the luxury of travelling via Valkyrie Assault Carriers that are abruptly made available from reserves. They arrive with a far greater supply of Mission Assignment Gear, including a squadron of Sentinels and a broad-reaching array of heavy weapons. Unless the characters want to drive their Chimera Armoured Transport back through the jungle, they are offered a trip back to the supply depot via one of the Valkyries. Upon their return, they are debriefed first by their commanding officer and then by battalion command. The debriefing is unpleasantly thorough, but—unless the Imperial Guardsmen admit to acts of treason or heresy—ultimately rewarding. The squad is granted double rations and double chits to The Hole for the following month. If the characters assisted the Storm Troopers in escaping from their Valkyrie crash, they also are granted a minor accolade for assisting in that recovery. The sergeant in charge of the squad also approaches them and promises to fulfil a favour to the squad at some future date. Alternatively, if the characters did not assist them, the Storm Troopers have since made it back to
-
-392
 
 the base under their own power. In this case, the sergeant approaches the squad and assures them that he will repay their “kindness” at his next opportunity. If the characters assisted the native survivalists, word spreads to the garrison contingent and to the camp followers. Both of these groups suddenly hold the squad in higher esteem and do not hesitate to express their gratitude. For the following month, the Player Characters gain a +10 bonus to all Interaction Tests with either of these groups.
 
@@ -12000,8 +11246,6 @@ WS BS S T Ag Int Per WP Fel
 
 Movement: 3/6/9/18 Wounds: 20 Armour: Looted (Arms 4; Body 5; Legs 4). Total TB: 6 Skills: Awareness (Per) +10, Command (Fel), Common Lore (Ork) (Int) +10, Intimidate (S) +20. Talents: Air of Authority, Basic Weapon Training (Lowtech, Solid Projectile), Combat Master, Crushing Blow, Iron Jaw, Lightning Reflexes, Melee Weapon Training (Low-tech, Power), Speak Language (Low Gothic, Ork). Traits: Brutal Charge, Resistance (Cold, Heat, Radiation), Sturdy, Unnatural Toughness (3). Weapons: Shokk Choppa (1d10 +8 R; Pen 2; Shocking, Tearing), Kustom Blasta (Basic; 100m; S/2/–; 2d10+5E; Pen 6; Clip 10; Reload 1 Full; Inaccurate, Scatter, Tearing). Gear: Goggles, power cells, mekboy’s tools, 35 Ork Teef.
 
-393
-
 <!-- page 395 -->
 
 A
@@ -12011,8 +11255,6 @@ Accurate (Quality) .....................................169 Acrobatics (Skill) .
 B
 
 Balanced (Quality) ....................................169 Baneblade ...................................................219 Bastion of Iron Will (Talent) ...................140 Battlefield Awareness ................................301 Battlefield Manoeuvres .............................302 Battle Rage (Talent) ..................................141 Battle Wagon .............................................371 Berserk Charge (Talent) ...........................141 Bestial (Trait) .............................................154 Big Mek Gargmek Zagwizza ..................393 Bike (Vehicle Trait) ...................................212 Black Crusade..................................311, 328 Blade Dancer (Talent) ...............................141 Blademaster (Talent) .................................141 Blast (Quality) ...........................................169 Blinded .......................................................266 Blind Fighting (Talent) .............................141 Blind (Trait) ...............................................154 Bloodletter .................................................354 Blood Loss ................................................266 Blood Slaughterer ................................354 Brace Heavy Weapon (Action) ........243 Brutal Charge (Trait) ....................155 Bulging Biceps (Talent) ............141 Burna Boy ...............................364 Burrower (Trait) ..................155
-
-394
 
 ## Index
 
@@ -12066,8 +11308,6 @@ M
 
 Maccabian Janissaries...................................50 Machine (Trait) .......................................... 156 Mad Dok .................................................... 367 Maesa .......................................................... 347 Maglev Transcendence (Talent) ............... 147 Manoeuvre (Action) .................................. 247 Manoeuvring (Acrobatics) ........................ 116 Marksman (Talent) .................................... 147 Massive Battles .......................................... 301 Master Chirurgeon (Talent) ..................... 148 Master Enginseer (Talent) ........................ 148 Master Orator (Talent) .............................. 148 Mastery (Talent) ........................................ 148 Maximal (Quality) ..................................... 171 Mechadendrite Use (Talent) ..................... 148 Mechanicus Implants (Trait) .................... 156 Medals and Honours ................................ 294 Medic .............................................................78 Medicae (Skill) ........................................... 125 Meditation (Talent) ................................... 148 Melta (Quality) .......................................... 171 Mighty Shot (Talent) ...............................148 Mimic (Talent) .......................................148 Ministorum Priest ................................88 Missing ............................................254 Mission Assignment Gear ..........165
 
-395
-
 <!-- page 397 -->
 
 Missions .....................................................296 Archetypes .............................................297 Complications .......................................297 Mist .............................................................253 Mordian Iron Guard ................................... 52 Mount (Action) ..........................................248 Move (Action) ............................................247 Movement .................................................... 33 Multiple Arms (Trait) ................................156 Munitorum Influence (Talent) .................149 Mutation .....................................................309
@@ -12083,8 +11323,6 @@ Ogryn .......................................... 23, 90, 372 Ogryn-Proof (Qualit
 P
 
 Paranoia (Talent) .......................................149 Parry (Skill) ................................................129 Peer (Talent) ...............................................149 Penetration .................................................168 Perils of the Waaagh! ................................369 Perils of the Warp .....................................228 Phase (Trait) ...............................................156 Pinning .......................................................255 Planetary Defence Force ............................ 18 Platoon ......................................................... 26 Polyglot (Talent) ........................................150 Ponderous (Vehicle Trait) .........................214 Possession (Trait) .......................................157 Power Field (Quality) ...............................172 Precise Blow (Talent) ..............................150 Preternatural Speed (Talent) ...............150 Primitive (Quality) ............................172 Prone ..............................................255 Prosanguine (Talent) ..................150 Proven (Quality) .....................172 Psychic Phenomena ............227
-
-396
 
 S
 
@@ -12125,8 +11363,6 @@ W
 Waaagh! Grimtoof .................................... 343 Walker (Vehicle Trait) ............................... 215 Warbike ...................................................... 370 Warbuggy ................................................... 370 Wargear ...................................................... 197 Warp ........................................................... 316 Warp Conduit (Talent).............................. 153 Warp Instability (Trait) ............................. 158 Warp Lock (Talent) ................................... 153 Warp Sense (Talent) .................................. 153 Warp Weapons (Trait) ............................... 158 Weapon Jams ............................................. 255 Weapons ..................................................... 168 Bolt ......................................................... 179 Chain ...................................................... 185 Class ....................................................... 168 Customisation ....................................... 190 Exotic ..................................................... 184 Flame ...................................................... 180 Force ....................................................... 186 Grenades and Missiles .......................... 182 Las........................................................... 175 Launchers ............................................... 182 Low-Tech ......................................181, 187 Melee Craftsmanship ............................ 167 Melta ...................................................... 179 Plasma .................................................... 180 Power ..................................................... 186 Ranged Craftsmanship ......................... 167 Solid Projectile ...................................... 177 Special Qualities ................................... 169 Upgrades ................................................ 188 Weapon Specialist ........................................84 Weapon-Tech (Talent) .............................. 153 Weapon Training (Talent) ........................ 153 Weather ...................................................... 255 Weirdboy .................................................... 368 Wheeled (Vehicle Trait) ............................ 214 Whirlwind of Death (Talent) ................... 153 Worn Gear.................................................. 197 Wounds ............................................ 100, 256 Wrack .......................................................... 359 Wrangling (Survival) ................................. 132 Wych ........................................................... 356
 
 Fantasy Flight Games would like to thank the following people for their hard work playtesting ONLY WAR: Playtest Coordinator Ron DeValk. “The Bolter and Chainsword Playtest Group” Ryan Powell with Matt Bogart, Richard Sanders, and Max Hardenbrook. “No Guts, No Glory!” Sean Connor with Stephen Pitson, Adam Lloyd, Ben Newman, Simon Butler, Michael Thompson. “The Librarians” Pim Mauve with Keesjan Kleef, Jan-Cees Voogd, Joris Voogd, and Gerlof Woudstra. “Veterans of a Psychic War” Benn Williams with Chris Lancaster, Scott Philips, Aric Wieder, Rebecca Williams, and Eric Young. “You Bid Babies?!?” Jordan Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “Unrepentant” Lachlan “Raith” Conley with Fiona Coath, Jordan Dixon, Mark Mclaughlin and Brad Twaddell. Damon Wilson. Special thanks to all of the Beta Testers who helped make ONLY WAR the best game it can be.
-
-397
 
 <!-- page 399 -->
 

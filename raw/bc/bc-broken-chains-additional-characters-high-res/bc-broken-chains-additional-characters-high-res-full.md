@@ -59,8 +59,6 @@ Infamy
 
 WEAPONS Name: Chainaxes Class: Melee Damage: 1d10+14 Pen: 2 Special Rules: Tearing
 
-2
-
 #### SKILLS
 
 Athletics (S) Awareness (Per) Dodge (Ag) Intimidate (S)
@@ -166,5 +164,3 @@ Psyker: Kastala is a psyker, able to manifest warp-spawned powers. In the Black 
 Name: Doombolt Range: 80m Action: Half Action Focus Power Test: Challenging (+0) Willpower Test Subtype: Attack, Concentration Kastala summons corrosive bolts of roiling dark energy. If she succeeds on her Focus Power Test, she hits her target once, plus once per every two additional Degrees of Success. Hits deal 1d10+4 damage with 8 Pen. Name: Precognitive Dodge Range: Self Action: Reaction Focus Power Test: Difficult (–10) Perception Test Subtype: Concentration Kastala dodges by seeing the future. If Kastala takes an Evasion Action, she may use this power instead. If the power is successful, she avoids the attack in exactly the same way as if she passed a Dodge Test (including additional Degrees of Success negating additional hits from the attack).
 
 ™
-
-3

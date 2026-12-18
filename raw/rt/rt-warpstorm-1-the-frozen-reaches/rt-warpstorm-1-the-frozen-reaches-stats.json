@@ -1,8 +1,8 @@
 {
  "slug": "rt-warpstorm-1-the-frozen-reaches",
  "pages": 74,
- "chars": 320957,
- "avg_chars": 4337,
+ "chars": 320680,
+ "avg_chars": 4333,
  "empty_pages": [
   7,
   10,
@@ -13,9 +13,10 @@
  "dup_dropped": 4722,
  "rotated_dropped": 5452,
  "table_dropped": 0,
+ "running_dropped": 72,
  "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0147,
- "seconds": 17.2,
+ "seconds": 19.1,
  "error": null
 }

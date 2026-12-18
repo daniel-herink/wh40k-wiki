@@ -89,13 +89,9 @@ Copyright © Game Workshop Limited 2011. Games Workshop, Warhammer 40,000, Warha
 
 ISBN: 978-1-61661-179-8 Product Code: BC02 Print ID: 1086JUN11 Printed in China For more information about the Black crusade line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-2
-
 <!-- page 4 -->
 
 Adventure Overview • FOrming the COmpACt • the weeping hAlls • the ZiggurAt • npC Appendix • heretiCAl CAmpAigns
-
-3
 
 <!-- page 5 -->
 
@@ -110,8 +106,6 @@ ivals for Glory takes the Heretics to the Gloaming World of Sacgrave—the shatt
 #### Adventure Overview T
 
 he Heretics arrive to rendezvous with allies and retrieve a powerful icon: the Tyrant’s Cord. However, these plans quickly go awry when they discover their allies are dead and the Tyrant’s Cord has been stolen by a rival warband. First, through intimidation or bargains,
-
-4
 
 they must wring cooperation from the scavengers who live in Sacgrave’s shattered towers. Then they must track their rivals through the dangerous vaults and unknown chambers of Sacgrave before they escape with the Cord. In doing so, the Heretics encounter more opportunities for ruin or reward. They also clash with the Onyx Scar Kabal—a group of Dark Eldar who have claimed the subterranean halls as their own. Eventually the Heretics track down their rivals at the top of a massive monument, and must slay them and take the Tyrant’s Cord before they escape. The difficulty of taking back the Tyrant’s Cord depends on many factors: who the Heretics have angered and who they have chosen to placate, and how long they have lingered in the vaults.
 
@@ -147,8 +141,6 @@ As always, Palmere Grath is smiling when you meet him. It is not the false smile
 
 An astute business man, Grath may make a preamble of pleasantries if it suits the character of his clients, or he may launch straight to his business if they are the type who grow impatient quickly. Though he can be quite eloquent, he is more than willing to get to the true matter. Read aloud or paraphrase the following:
 
-5
-
 <!-- page 7 -->
 
 Grath’s smile seems to grow even larger, if possible. “I will be forward with you. The true matter is that one of my ventures has not gone as planned. I am looking to salvage what I can from the situation, thus I come to you. I think you may be able to turn my calamity to your advantage, if you’re willing. Tell me, have you ever heard of the Tyrant’s Cord?”
@@ -164,8 +156,6 @@ Grath then provides that frequency. Characters with a vox and auspex can make a 
 #### pyurultide And the t yrAnt’s COrd
 
 Pyurultide is one of the many worlds that d rift through the Screaming Vortex. Placing d ates on the events of the past is futile for a world so warp-in fused, but—whether a day or a millennium ago—Pyurultide was a world locked in conflict. The gods Nu rgle and Slaanesh fought for dominion over the educated and technologically advanced people of the plane t. Pyurultide has continents but no oceans. The gaps between land masses writhe with a sea of insects and vermin. Nurgle’s influence was strong along th e coast where this foulness lapped against the land, and here he had many followers. But the inlanders built m agnificent spires that climbed above the blig hted land. Driven by the desire for perfection, they built ever g rander and more terrible towers. At the heigh t of the inlanders’ power it was said their chaotic structures asce nded without human intervention, eventually penetrating some dark heaven, where they entrapped angels wh ose tears coated the horrible spires. At the centre of the inlanders’ spiralling sk y empire was a dynasty of brilliant rulers, who held their people together through iron will and a horrible cha risma. However, the Pox Tribes below eventu ally found a way to infect the flesh and then the loyalties of the high rulers. The instant that their hearts turn ed from Slaanesh, it is said the spiteful Prince of Desire smote t heir towers to ruin. The Pox Tribes consume d the survivors of the fall, and the Tyrant’s Cord—the symbol of the rulers’ dynasty—was lost. Now Pyurultide is consumed by the unendi ng biological warfare of the Pox Tribes. Each tr ibe carries its own strain of contagion, which defines its culture li ke a patron saint. With religious fervour they c ultivate even more virulent strains of their disease of choice, and t hen use it against neighbouring unbelievers. St ill, in the shadows of hospice cities and the phlegmy whispers of the dying, the legend of the old sky empire liv es on. The gilded remembrance of the Dark Princes’s reign only g rows brighter the longer they live in disease and decay, but a return to Slaanesh’s ‘glory’ is hopeless as long as the T yrant’s Cord is lost. If a leader were to emerge w ielding the Cord, hundreds of thousands of Pox Warriors would follow him—in rebellion against the Plague Lord , or anywhere else the new Tyrant chose to lead. In fact, over the past millennia the Tyran t’s Cord has come to be synonymous with ru lership on many worlds in the Vortex. The Heretic to recover it could be known as a great leader. In addi tion, the Tyrant’s Cord is suffused with warp-spawned energies and proves a great boon to the one who wea rs it. More on the Tyrant’s Cord can be found on page 8.
-
-6
 
 <!-- page 8 -->
 
@@ -187,8 +177,6 @@ If the merest whisper of a technological find drifts through the Vortex, it is a
 
 Rubis was born as a menial on a Forge world. Her early life was characterised by a conflicting fascination and hatred of the ruling Tech-Priests. Refused admission to the machine cult, she eventually found an outcast Magos who taught her heretical and pragmatic ways to impose her will upon machines. The rituals Rubis knows do not seek to placate or honour machine spirits, but to force them into her service— often by scarring them with blasphemous modifications and contaminating them with unorthodox circuitry. Rubis is very familiar with the universe beyond the Screaming Vortex, though she fled into the Vortex so long ago that any traces of her formerly Imperial heritage are long-vanished. Rubis leads the warband. She makes an art form out of brutal honesty, choosing words and facts that cause the most discomfort when she speaks. She is driven by the hunger to
 
-7
-
 <!-- page 9 -->
 
 collect knowledge—the more protected and heretical the information, the greater her longing to possess it. Nothing infuriates her more than a secret that she cannot discover, and she takes the greatest glee in unearthing forbidden lore.
@@ -198,8 +186,6 @@ collect knowledge—the more protected and heretical the information, the greate
 Taal was born on Messia. He is one of the Vortex’s many denizens with the ability to touch the warp, but one of the few with the discipline to control his powers. Cyrion’s abilities manifested at a very young age, and before he turned ten, he was the terror of his drill rig. They lived in fear of his tantrums and gave in to his every childish whim, because his ability to sense and hold off the planet’s mutant hordes gave their rig a huge advantage in the drilling competition for raw promethium. With the help of his powers, the rig grew rich and powerful, and the most decadent Calixian nobility was not more spoiled than the boy prince Cyrion. However, eventually Chaos saw fit to teach this boy that there are a great many powers he cannot bend to his whim. One night on the dark side of Messia, Cyrion’s psychic powers invoked a terrible backlash that left the drill rig and his surrogate family inside it in smoking ruins. Cyrion himself lost an eye and barely escaped with his life. After this setback, he departed Messia to build a future more befitting a young man of his power and intellect. Years traversing the Vortex have taught him to restrain his narcissism, but in his heart he knows that the real purpose of other beings is just to fulfil his desires. One day he will become powerful enough to make them realise this, and regain the adulation and influence of his childhood.
 
 The Tyrant’s Cord Although it may come into the players’ possession before they complete their Compact, the Tyrant’s Cord begins in the keeping of Rubis. The chain is formed by jagged, misshapen links of different metals, and bears many hooks for fastening to the flesh of the bearer. In order to provide any benefits, it must be visible and fastened directly to the body-meaning it is not effective with sealed power armour. When correctly worn and displayed, the chain confers the following benefits: +5 Strength, +10 to Command and Psyniscience Skill Tests, Immunity to poison and disease. Additionally, if the chain is worn around the arm, the bearer can use it as a Best Craftsmanship melee weapon with the following profile (Melee; 1d10+4 R; Pen 0; Crippling [5], Tearing, Unwieldy). The additional damage from the Craftsmanship is included in the profile, although remember the player also gains +10 to hit. It also cannot be destroyed by a power field.
-
-8
 
 #### KrAyth
 
@@ -227,8 +213,6 @@ By their very nature, Tertiary Objectives must be tailored to the motivations of
 
 • The Heretic has heard of a fabulous Genetis Lab hidden on Sacgrave near the still-inhabited regions. Its masters were famous for their twisted creations, and if he could capture a live specimen of their work it would be a great mark of status, subject of study, or bargaining chip. (Scholastic Lore [Beasts, Chymistry, Legend]) • The Heretic has heard of a Genetis Lab hidden on Sacgrave, and wishes to recover the records for his own researches. Once he has done so, he must ensure no samples or information fall into anyone else’s hands, so that the information retains its maximum value. (Scholastic Lore [Beasts, Chymistry, Legend]) • The Heretic has heard of a genetic abomination (the creatures in the Genetis Lab) that roams Sacgrave, and wishes to seek it out in single combat. This Objective is particularly good for Khorne worshippers. (Scholastic Lore [Legend]) • The Heretic has a history with one of the individuals from the rival warband. In the Weeping Halls he recognises his target’s description and is driven to settle an old personal score. (Common Lore [Screaming Vortex]) • The Heretic has had past dealings with the Onyx Scar Kabal and owes Beylix Ireshor (see page 16) a favour. If the Heretic delivers the Ashes of Ynesth, his debt is paid. If he does not, the Onyx Scar will become a serious obstacle to his future endeavours. Likewise, due to his debt, he cannot kill Ireshor or see him come to harm. (Forbidden Lore [Xenos, Pirates]) • The Heretic was viciously double-crossed by the Onyx Scar Kabal in the past. Now he has the chance to seek revenge—by slaughtering Beylix Ireshor and his cohorts. (Forbidden Lore [Xenos, Pirates]) • It is rumoured that the towers of Sacgrave hold an ancient Daemon weapon that the Heretic wishes to retrieve. It lies behind a false wall marked by an ancient symbol which the Heretic has a tracing of. (Forbidden Lore [Daemonology, The Warp], Scholastic Lore [Legend]) • An emissary of the Heretic’s patron god appears to the Heretic and claims that his deity—for his own capricious reasons—demands that the Tyrant’s Cord be destroyed as a sacrifice. Alternatively, the sacrifice could be the Ashes of Ynesth or a certain Daemon weapon hidden behind a false wall. This second option should be chosen if the GM wants to interject a note of rivalry into the game. (Any lore listed previously for these objectives).
 
-9
-
 <!-- page 11 -->
 
 Table 1-1: The Pirates’ Legacy
@@ -252,8 +236,6 @@ The character knows the names and descriptions of dozens of the petty leaders of
 #### pAssAge tO sACgrAve
 
 Chapter II in this kit presents several options for how a group of Heretics might move through the Screaming Vortex. The GM can choose one of these options or create his own for how the Heretics reach the planet. The journey provides an opportunity to review common lore about Sacgrave and potentially for the Heretics to scheme with one another regarding their Tertiary Objectives. Depending on the chosen method of transport, it could also offer interesting roleplaying opportunities. Table 1-1: The Pirates’ Legacy presents varying degrees of information that may be known or learned about the characters’ destination. It does not require a specific Skill. Instead, the GM should choose an appropriate Skill based on how the Heretics are gathering their information. Common Lore (Screaming Vortex), Inquiry, or even Intimidate are all options. Warp space is particularly tumultuous near Sacgrave, and if the Heretics reach it via the void, their arrival includes near collisions with drifting debris and the planet surface itself. The planet has no orbital defences save the difficult approach, and no voxes hail visitors. So long as the Heretics are relying on some sort of voidship to travel to Sacgrave, the ship remains in orbit and sends the Heretics down in a shuttle. The beacon’s signal emanates from a lilting collection of towers whose basalt exteriors appear to have melted and recrystallised in hexagonal tiered columns. The gargantuan edifices lean drunkenly upon one another like toppled dominos. Characters who succeeded by 3 or more Degrees of Success in any Tests for information on Sacgrave may recognise this area as the Weeping Halls, the domain of Vycraft. The shuttle sets down on a hard-packed plain of shattered basalt rock outside the towers. From there the Heretics must walk roughly a kilometre through a constant rainstorm to the entrance of the Weeping Halls. The storm constantly flashes lightning in strange hues, greens, blues, and eye-crippling violet. When the Heretics near the exterior, read aloud or paraphrase the following:
-
-10
 
 As you approach the collection of massive towers, you catch glimpses of what may have once been doors or windows—now covered by the jointed columns of igneous rock. The lone point of entrance is visible from far away: it is a massive opening that could easily accommodate a Warlord Titan. A grilled portcullis stretches across the entrance. The rock flows have fused it shut, but it poses no real obstacle to anyone on foot. Each square in the grid is over a metre wide.
 
@@ -279,11 +261,9 @@ The promise of undiscovered treasure draws an endless line of fortune-seekers to
 
 Abruptly, your vision is blocked by a piece of cracked, brown parchment. Faded ink outlines interlinking chambers with names like ‘the Treasury’ and ‘Pirate Reliquary.’ “Don’t go below without a map, sir. This will show you all the old Shadow Margraves’ secrets.” a hunched and rotund individual—his exposed skin covered in boils—sneers. “Blessed by the machinations of the Architect of Fate this is. Guaranteed to guide you to where you don’t want to go!”
 
-11
-
 <!-- page 13 -->
 
-12
+
 
 <!-- page 14 -->
 
@@ -321,8 +301,6 @@ Except for the growls, hissing, and spine-chilling howls from the cages, the Sla
 
 The Pits are a simple collection of stone slabs, some protected by awnings, most exposed to the constant rain, occupying a long thoroughfare off the Weeping Halls. At the far end, near a sheer basalt wall, is a crater blasted into the road-way. Long ago an Eldar beam weapon shattered the stone and fused it into a pit. The “Shearing Pit’s” edges are still lined with jagged and broken shards from where the intense heat fused the rock to glass. With the Shadow Liege’s tacit approval, various violent individuals, mercenaries, sell-swords, and warbands set up camp here. They are joined by some of the rougher inhabitants of the Weeping Halls, as Vycraft provides a steady supply of drink to those who linger, as well as a constant opportunity for blood sport in the Shearing Pit. A healthy distance away from the stone slabs and the Shearing Pit is a curious collection of six corroded fifty-gallon promethium drums ringing an ornate and truly ancient lightning rod. The rod is twenty metres high and almost a metre in diameter. Leering human faces and squat, feral quadrupeds chase one another up the metal column. The drums are full of a locally brewed amasec, as strong and rough as cleaning solvent. Thick, luminescent bolts of lightning strike the rod every so often. When this happens, the occupants of the Pits shy away from the deafening blast and blinding flash of light. When it
 
-13
-
 <!-- page 15 -->
 
 fades, there is a rush to top off mugs with the freshly heated brew, followed by a raucous toast “to the Liege’s health!” On occasion, some poor fool strays too close to the device when a bolt hits and the electricity flash-chars him into a smoking chunk of meat. In this case, the inhabitants laugh derisively at the dead’s misfortune and the Liege’s Ogryn slaves haul the body off to the beasts at the Slave Columns. Vycraft’s Ogryn keep the drums filled with amasec, and he sends broken or rejected slaves from the Columns to fight to a bloody demise in the Shearing Pit. Occasionally one of the mercenaries takes up a challenge of combat in the Pit as well, fighting either slaves or other warriors. These fights are always to the death, either on the blades of the foe or the jagged shards lining the edges, and the bottom of the pit is a constant inch-deep soup of blood and viscera. For Vycraft, the Shearing Pit and its attendant facilities provide an invaluable purpose. The drink and bloodsport placates some of the most dangerous individuals in his realm, ensuring they do not become restive and turn to combat him (and perhaps even engendering a feeling of gratitude).
@@ -334,8 +312,6 @@ Groups of warriors for hire are easy to spot in the giant corridors. They range 
 #### The levincenders
 
 Both the most feared and most recognisable of the human mercenary groups are the Levincenders. Their founder bargained for the services of a Tech-Priest, who built two dozen mysterious apparatuses that define the group. Each device is dozens of metres of coiled alloy that the Levincenders weave around their bodies, fastening the emitter-tipped ends to their hands. With practice, one can use this electromagnetic array to siphon energy from the Halls’ frequent lightning strikes and redirect it like a weapon. What no one—including the Levincenders—knows is that the coils generate a lowintensity feedback that slowly poisons the wearer. The life expectancy of a Sacgrave mercenary is short, so no one has yet to notice that none of the Levincenders live more than a decade. The group’s members play to their reputation, covering their bodies in flickering electoos of lightning bolts.
-
-14
 
 ## The lieGe’s FoRTRess
 
@@ -371,8 +347,6 @@ A quick search of the ship reveals dozens of dead, some obviously slaves who ran
 
 The bodies are fresh and it stands to reason that whomever attacked the servants had to go through the Weeping Halls to get to the Deluge. Either way, travelling back to ask around is a logical next step. However, the Heretics quickly discover that the well of information is inhospitably dry. Whatever method of questioning the Heretics use, no matter if they succeed or fail on the relevant tests, they get nothing of use from the locals save the following responses: • “The storm above has been terribly fierce today. I doubt I would have heard a battle if it broke out on my steps.” • “Off-worlders come through here all the time. I don’t really pay them much notice. All I know is that a ship came down in the columns to the west a fortnight ago, but I don’t know nothing about the crew.”
 
-15
-
 <!-- page 17 -->
 
 • “I keep to myself. Better not to remember anyone you don’t need to.” • “I don’t know anything and you should thank me for it. Answers can only lead you to pain and death. You’re better off if you just leave.” • “You can kill me, but the ones that did this will do worse than that if I speak of them.” However, an Easy (+30) Scrutiny Test during any of these interactions discerns something else: everyone is utterly terrified. Perhaps of the Heretics, but more so of something else. Through their own conclusions or because someone out and out tells them, the Heretics eventually realise that whoever killed Grath’s men and took the Tyrant’s Cord has cowed the entire populace into silence. The most obvious way to overcome this is to make the Weeping Halls more afraid of themselves than the absent killers. This is such a fundamental way of life in the Screaming Vortex that the GM should feel free to suggest terror tactics if the players don’t think of it. The Heretics can establish themselves through some of the encounters below, and/or come up with their own plans for forcing answers out of the residents of the Weeping Halls. When the GM feels the Heretics have sufficiently earned their information, see The Greater Evil, page 19, for the information available to them. If the Heretics devise a brilliant plan to find the Tyrant’s Cord without loosening local tongues, the following encounters become optional ways to increase the players’ Infamy. After all, it does not bode well for their reputation if they leave the Halls in awe of some other faction.
@@ -380,8 +354,6 @@ The bodies are fresh and it stands to reason that whomever attacked the servants
 #### enCOunter: the trAitOr’s due
 
 If the Heretics near the slave columns after seeing the bodies in the makeshift tent, anyone who passes a Difficult (–10) Awareness Test spots a few men in the slave chain wearing bloody uniforms identical to those of Grath’s murdered men. The GM might also allow a character with the Total Recall Talent to make an Ordinary (+10) Intelligence Test as soon as they have been in both locations. There are a total of five such survivors in the slave chain, all near one another. It seems that whoever defeated them sold the viable survivors to the column masters. However, they took the precaution of cutting out the men’s tongues first. The Heretics still might find ways to extract information. Telepathic psychic powers, or simply procuring writing implements and parchment are two obvious ways to communicate with the survivors, though a GM should allow any clever idea on the Heretics’ part to succeed. The survivors were all simple soldiers, unaware of their situation’s complexities. Unlike the local populace, they are more than willing to inform on the people that mutilated them and sold them into slavery. Below is a summary of what they do know: • The Deluge was on its way back from Pyurultide. It crashed on Sacgrave over two weeks ago. Those who lived took refuge in the crashed ship. However as days passed they sought supplies and entertainment within the Weeping Halls. • Yesterday, their commander received a vox from someone in orbit. He had the men all gather in the Deluge, and told them to be ready to leave. • This morning they met with two Space Marines, a human male, and a Heretek. Whatever bargain these people had with the commander, they did not honour it. Violence
-
-16
 
 erupted, and the three surviving soldiers were knocked unconscious early in the fight. They awoke here in chains. • They have no information on where their attackers went. If the Heretics want to acquire the men as slaves, it requires an Infamy Test at +0 (Average Availability, Minor Amount). Use the Cult Zealot Profile on page 360 of the Black crusade core ruleBook if necessary.
 
@@ -417,8 +389,6 @@ Vycraft is perfectly willing to help, so long as he receives something in return
 
 If the Heretics care to listen, Vycraft explains that mutant abominations, which he calls “Scabscales,” are one of the most persistent enemies he has to deal with. Scabscale abominations are ubiquitous on Sacgrave. While they are an environmental hazard that can never really be eliminated, if a band of them gets too close to an inhabited tower, it is always the precursor to an attack. Once half a dozen Scabscales fixate on a target, they somehow attract other mutants to join them. Eventually a small encampment becomes a large warhost, and then they set upon the nearby settlement in a feral mob.
 
-17
-
 <!-- page 19 -->
 
 #### unwAnted COmpetitiOn
@@ -446,8 +416,6 @@ A few folios 1 Infamy
 The Liege notices the theft within 5d10 minutes.
 
 As much as the 2 Infamy Heretic can carry
-
-18
 
 Assuming a Heretic is able to get to the documents without incident, he faces a decision: how much does he risk taking? The more star charts he appropriates, the better his chances they contain information of value. However, the Liege is going to notice several stacks of missing documents much faster than a handful of individual maps. When he does notice, his suspicions naturally go to the off-worlders who just arrived in the Halls. See Table 1-3: Warp Chart Theft Results for the different risks and rewards. Any Infamy gained is in addition to what a character with this as a Tertiary Objective may earn.
 
@@ -487,8 +455,6 @@ If any of the Heretics have the Survival Skill, they can use it to follow the tr
 
 This room appears to have been carved by relatively recent inhabitants, as the door is in something resembling a human scale. The hinged metal door is heavy and locked, requiring a Routine (+20) Security Test to open. The room behind it appears to be some sort of weapons depot. Virtually everything within is broken, and in many cases deteriorated as though from a millennium of neglect.
 
-19
-
 <!-- page 21 -->
 
 Broken bolters, bladeless sword hilts, and rusted armour litter the large room. If the equipment was in working order, it would be enough to arm close to a hundred men. Looming in the centre of the wreckage is the most frightening and derelict weapon of all. The large brass body is covered in a web of fractures and nearly black with soot and corrosion. However, there is no mistaking the profile of a Juggernaut.
@@ -502,8 +468,6 @@ The Onyx Scar Kabal linger like vultures on the periphery of clashes between Sac
 All at once, stone and ruin gives way to blood and blade, as you pass through a portal and find yourselves in a large, cleared room. Twitching bodies caught somewhere between life and death hang from the walls between gleaming instruments of pain. The graceful arm of some xenostech device arches over most of the room, and several Dark Eldar look up from their sport. They glare and reach for their weapons.
 
 Characters with Forbidden Lore (Warp or Xenos) can make an Ordinary (+10) Test to recognise the xenostech device as an inactive portal. If the Heretics did not defeat Beylix Ireshor earlier, he is there with his Kabalite Warriors (see page 373 of the Black crusade core ruleBook) and they immediately attack. If the Heretics’ group is entirely comprised of Humans, then Beylix Ireshor is accompanied by four Kabalite warriors, and one Mandrake who attempts to hide from the opposition until the third Round of Combat (an opposed Stealth Test), then attacks the Heretics. If the group has at least one Chaos Space Marine, increase the number of Mandrakes to two, both of whom attack the Chaos Space Marine exclusively. If the group has two or more Chaos Space Marines, keep the number of Mandrakes at one, but replace the Kabalite Warriors with a Magnitude 25 Horde of Kabalite Warriors. However, if Ireshor had to run from the Heretics once already, he is not nearly as eager to engage them a second time. Instead he gestures for his warriors to stand down. Alternatively, if the GM wishes to avoid combat here, Ireshor can open with negotiations. Read aloud or paraphrase the following (if the Heretics have already met Ireshor, then some substantial paraphrasing might be needed).
-
-20
 
 A white-haired Dark Eldar lordling with an extremely arrogant expression gestures curtly, and his fellows lower their weapons. “Humans,” he sneers. “So good of you to come visit me here in my palatial estate.” He gestures to the bare stone and flayed bodies. “I have heard rumours that you seek a group that has passed into the vaults,” he continues with a hiss. “You’ll not find them here. However, you’ve proven yourself competent for a band of primitives. I too have something I seek in these vaults, a worthless relic of some sentimental value to my people. Perhaps we can seek together.”
 
@@ -537,8 +501,6 @@ Legends abound of the heretical gene-manipulation that the last Duke of Sacgrave
 
 In their time, the kings of Sacgrave created a great many horrors in the Genetis Labs. However, all but one has either
 
-21
-
 <!-- page 23 -->
 
 died or slunk away to other parts of the fractured towers. The Alchimera were built as sentries for the nobles’ living area. These amalgams of human and machine, of flesh and metal, remain enslaved to vestigial programming, and continue to patrol the abandoned Ziggurat. Half a dozen are active, and the Heretics may encounter them singly or in small groups anywhere in this area. When they face the first one, read aloud or paraphrase the following:
@@ -550,8 +512,6 @@ You find yourself face to face with a creature that is part mechanical gargoyle 
 The bejewelled furniture and tapestries have rotted to dust. However, the chamber’s most prominent ornamentation was carved into the walls. Read aloud or paraphrase the following:
 
 Terrible stone faces look down on the room. You recognise just enough of them to guess that every one of the statues is a god from some culture or another. There is a snarling ork, and a giant eye. A slender, laughing humanoid, a great coiled dragon, a shaggy wolf... the parade of deities marches on across the walls. It is marred in places by the scars of the planet’s bombardment.
-
-22
 
 Of the ninety-nine original icons, thirteen have shattered or melted beyond all recognition. Eighty-five of the remaining statues are cut from blood-red marble. One is pearlescent white.
 
@@ -613,8 +573,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 3/6/9/18 Wounds: 14
 
-23
-
 <!-- page 25 -->
 
 Armour: 3 All Total TB: 3 Infamy Points: 2 Skills: Awareness (Per), Common Lore (Screaming Vortex, Tech) (Int), Deception (Fel), Dodge (Ag), Forbidden Lore (Psykers) (Int), Linguistics (Low Gothic), Psyniscience (Per) +10. Talents: Child of the Warp (Haunting Breeze), Jaded, Psy Rating (4), Weapon Training (Primary, SP), Warp Lock Traits: Psyker Armour: Flak Cloak (Arms, Body, Legs 3). Weapons: Revolver (Pistol; 30m; S/–/–; 1d10+3 I; Pen 0; Clip: 2 Rld 2 Full, Reliable), Mono-edged razor-sword (Melee; 1d10+5 R; Pen 2; Balanced, Razor Sharp). Psychic Powers: Foul Cage, Telekinetic Shield, Warptime, Winds of Chaos (Taal is an unaligned Psyker with a Corruption of 35 for this power) Gear: Psy-focus, dataslate. Gifts of the Gods (Eye of Choas): Taal’s eye constantly glows with an etherial green light, as he sees the currents of the warp. He gains +10 to Psyniscience (included in the Skills Section).
@@ -628,8 +586,6 @@ WS BS S T Ag Int Per WP Fel Inf
 (9) (8) 47 45 50 40 40 36 39 40 29 2 0
 
 Movement: 2/4/8/16 Wounds: 22 Armour: 8 All, 10 Chest Total TB: 8 Infamy Points: 2 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per), Common Lore (War) (Int), Dodge (Ag), Forbidden Lore (Adeptus Astartes, The Horus Heresy and the Long War) (Int), Linguistics (Int), Navigate (Surface), Operate (Surface) (Int), Parry (WS) +10, Security (Int), Survival (Int) +10. Talents: Ambidextrous, Blind Fighting, Bulging Biceps, Legion Weapon Training, Hatred (Adeptus Astartes), Heightened Senses (Hearing, Sight), Jaded, Nerves of Steel, Quick Draw, Resistance (Cold, Heat, Poisons), Sidearms, Sure Strike, Two Weapon Wielder, Unarmed Warrior. Traits: Amphibious, Space Marine Implants, Unnatural Strength (+4), Unnatural Toughness (+4). Armour: Legionnaire Power Armour (All 8, Chest 10) Weapons: Legion Power Sword (Melee; 1d10+15 R; Pen 6; Balanced, Power Field), Legion Bolt Pistol (Pistol; 100m; S/2/–; 1d10+9 X; Pen
-
-24
 
 4; Clip: 8 Rld Full, Reliable, Tearing), Legion Combat Knife (Melee; 1d10+9; Pen 0), 4 Legion Frag Grenades (Thrown; 27m; S/–/–; 2d10+2 X; Pen 0; Blast [4]) Gifts of the Gods (None): Thus far, Krayth has not received any gifts of the Ruinous Powers.
 
@@ -687,8 +643,6 @@ WS BS S T Ag Int Per WP Fel Inf
 
 Movement: 3/6/9/18 Wounds: 20 Armour: 3 All Total TB: 5 Skills: Athletics (S), Awareness (Per), Parry (WS). Talents: Ambidextrous, Autosanguine, Berserk Charge, Blade Dancer, Combat Master, Furious Assault, Mimic, Prosanguine, Swift Attack, Two-Weapon Wielder (Melee), Unnatural Vigour. Traits: Dark Sight, Deadly Natural Weapons, Machine (+1), Natural Armour (+2), Unnatural Strength (+3). Armour: Basalt-studded skin (All 3). Weapons: Metal claws and teeth (Melee; 1d10+7; Pen 3; Balanced, Razor Sharp, counts as two weapons). Gear: None.
 
-25
-
 <!-- page 27 -->
 
 ## Heretical Campaigns
@@ -706,8 +660,6 @@ One of the first things a GM should decide is whether he wants to run a continui
 ## sToRy ConsideRaTions
 
 The chaotic, conflicted nature of the Screaming Vortex (as well as Heretics themselves) poses a few challenges that a more structured campaign environment doesn’t. The more adventures the GM creates, the more he is likely to find himself in need of a less transient solution to common
-
-26
 
 story elements. This section introduces possible solutions to typical issues, and also presents sample NPCs to fill some of the roles an ongoing story is likely to need. With all of the setting elements, these offerings are not meant to mandate how the Heretics deal with any of these recurring situations. The intent is to provide the GM with everything he needs to quickly start his campaign, without necessarily having to do all his world-building up front. The GM can add, modify and delete from the list of setting elements as time goes on to best suit his own campaign.
 
@@ -731,8 +683,6 @@ There is no such thing as a trusted source of information in the Screaming Vorte
 
 Rogue Traders have their ships; Throne Agents have their Inquisitorial Holdings. Most Heretics are also going to want somewhere to keep their possessions, enjoy the benefits of their station, and (in the case of humans) sleep in relative security for a few hours. Have the Heretics pooled their resources to fortify a single location that they all occupy, or are they scattered on different planets throughout the Screaming Vortex?
 
-27
-
 <!-- page 29 -->
 
 Establishing where each Heretic resides isn’t a strict necessity for an extended campaign, but it is one of the details that can become an irritating omission if not eventually addressed. The Heretics can only come into being at the moment they convene and fade back into oblivion at the end of a Compact so many times before realism suffers. Furthermore, a personal stronghold gives each character a location he can use as an outward expression of the character’s personality, and build up as his Infamy increases.
@@ -752,8 +702,6 @@ The pirate empire of Sacgrave may have fallen, but the Screaming Vortex still te
 #### The Thresher
 
 Varied and inexplicable are the things that surface from beneath Furia’s seas, but the appearance of this strange and perfectly functional dull grey voidship floating from the depths of the oceans surprised even the planet’s floating salvage communities. The vessel is roughly the size of a frigate but its exterior design is unlike any patterns on record. However, the interior controls are unquestionably of Imperial origin and the ship cogitators chatter in High Gothic. The Thresher is not well armed, but it is incredibly fast and manoeuvrable, and can be operated by a crew of only a few thousand thralls or slaves. Furthermore it scarcely registers on augur arrays, making it the perfect vessel for infiltration.
-
-28
 
 #### dark eldar alliance
 
@@ -809,8 +757,6 @@ player can sacrifice Infamy to modify his roll for Gifts of the Gods or Rewards 
 
 The composition of a Heretic’s holdings is partially by design and partially determined by whatever he sees the opportunity to take. Even if a Heretic is able to pursue specific enemies and locations so he can collect certain assets, such conquests require time. There may be occasions when a character needs to acquire something very specific right away (and Infamy Tests, if applicable, have failed him). If he is truly desperate he may be able to obtain what he seeks, but at a cost. With the GM’s permission, a Heretic can permanently decrease his Infamy to be assured of attaining an item. This may be done regardless of what type of location the Heretic is in or if he just failed an Infamy Test to acquire the item. Determine the
 
-29
-
 <!-- page 31 -->
 
 total Infamy Test modifier that would be required to attain the item (based on all the usual factors) and then reference Table 1–4: Infamy Sacrifices for Items for how much Infamy must be sacrificed. It is not possible to combine Infamy Sacrifice with the rules for Trading.
@@ -826,8 +772,6 @@ This process takes many forms, ranging from ceremonies using artefacts stolen fr
 #### Simulacrum Effigy
 
 A warp energy simulacrum is a preventative measure rather than a reactive one. This crystalline repository is psychically attuned to a particular individual, and absorbs a portion of the warp energies he is exposed to. Commissioning such a device counts as an Infamy Test to acquire a Very Rare item. As long as the Heretic is wearing the simulacrum, he can make a Challenging (+0) Willpower Test whenever he is exposed to sources of warp energy that would cause him to gain Corruption Points. If he passes the Test, half of the Corruption Points (round down) are absorbed into the simulacrum instead of being gained by the Heretic. This only works for external sources of corruption such as sorcery or open warp rifts. It does not absorb any Corruption gained from performing blasphemous acts.
-
-30
 
 #### thAt’s Quite A Few inFAmy pOints yOu hAve there
 
@@ -866,5 +810,3 @@ The group may also find themselves wanting to employ mechanics from other Warham
 #### Focus on the Player Characters
 
 Even without any new mechanics, the entire Crusade can be represented by the concept of Turning Points. A Turning Point is the event that decides the outcome of a larger conflict. This could be the combat to take out the enemy general in the middle of a battlefield, one encounter during the siege of a planet, or an entire Compact that determines whether Chaos will take or lose a sector. In all cases, the Turning Point isolates an event or set of events that the Heretics can affect using the existing rules, and then the rest of the story flows according to how the player characters perform at that Turning Point. If the story does venture into territory where massively scaled battles are unavoidable, the strategy remains the same: keep the action focused on the characters the players control. If there are 900 Chaos soldiers and a 1000 Imperial Guardsmen, let 900 from each side cancel each other out and assume that everything really hinges on the margin—the remaining 100 Guardsmen in a Horde versus the Heretics (or their Minions). It can be tempting to summarise sweeping initiatives with Command Tests or other proxy Skill Tests. This may be appropriate for minor skirmishes, but falling back on pure summarisation too often during the main story takes away the very ground’s-eye view that differentiates a roleplaying game from a tabletop war game. Of course, if a strategic game to determine the campaign’s outcome is what the players want, the Warhammer 40,000 setting certainly offers the opportunity to determine the outcome of a massive series of battles by pitting large armies against each other. However, doing so leaves the domain of the roleplaying game rules.
-
-31

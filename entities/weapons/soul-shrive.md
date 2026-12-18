@@ -24,7 +24,3 @@ class: ["Heavy"]
 To a Daemon, nothing tastes as sweet as the soul of a mortal, and the power to simply pluck the living essence from an unwitting victim is one of Slaanesh’s greatest gifts. The Daemon Prince gains a weapon with the listed profile (see page 73). Soul Shrive never Jams, cannot be Disarmed or destroyed, and requires no hands to use.
 
 _Source: BC Tome of Decay, p. 72_
-
-## Table notes
-
-- †These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of (BC Tome of Decay, p. 74)

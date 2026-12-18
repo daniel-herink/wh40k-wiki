@@ -57,8 +57,6 @@ Cover Art Michael Phillippi
 
 Alberto Bontempi, Alex Boyd, Matt Bradbury, Paul Dainton, Simon Eckert, Wayne England, Hardy Fowler, David Gallagher, Mark Gibbons, Zach Graves, David Griffith, James Hall, Nikolaus Ingeneri, Toni Justamente, Nuala Kennedy, Igor Kieryluk, Karl Kopinski, Stefan Kopinski, Clint Langley, Hector Ortiz, Karl Richardson, Oleg Saakyan, Erich Schreiner, Adrian Smith, Mark Smith, David Sondered, Nicholas Stohlman, Theo Stylianides, Tiernan Trevallion, Chase Toole, Fredrik Tyskerud, Andrea Uderzo, Liu Yang, Ben Zweifel
 
-2
-
 ## CREDITS
 
 Art Direction Zoë Robinson
@@ -99,8 +97,6 @@ Angels of Redemption .................................................... 60 Ang
 
 Deeds ..................................................................................... 74 Using Deeds ....................................................................... 74 Chapter Deeds ................................................................... 75 Feast of Blades Participant ............................................. 75 Assault on Baal Veteran .................................................. 75 Initiate of Secrets ............................................................. 75 Pain Glove Mastery ........................................................ 76 Ritual Duel Fighter ........................................................ 77 Purger of Vigil ................................................................. 77 Keeper of Ways................................................................ 78 Campaign Deeds ................................................................ 79 Crusade Reinforcement .................................................. 79 Acheros Salient: The Spectre of Vanity ....................... 79 Canis Salient: Stealth Operations ................................. 80 Orpheus Salient: Ghost Ships ....................................... 80 Battle Damage ............................................................... 81 Return to Duty ............................................................... 81 Price of Victory ............................................................... 81 Valorous Deeds ................................................................ 82 Second-in-Command ..................................................... 82 Defensive Genius ............................................................. 82 Strike Team Specialist .................................................... 82 Toe to Toe ....................................................................... 83 No Quarter Given .......................................................... 83 Speciality Deeds ................................................................. 84 Protector of the Chapter ................................................ 84 Right Place, Right Time ............................................... 84 Precision Targeting ......................................................... 84 We Are All One ............................................................... 85 Right Gear for the Job .................................................... 85 Omnissiah’s Calling ........................................................ 85 Deeds of Disdain ............................................................... 86 Reclaiming the Lost ........................................................ 86 Lone Survivor .................................................................. 87 Gene-Seed Anomaly ....................................................... 87 Distinctions ........................................................................... 89 What are Distinctions? ...................................................... 89 Marks of Distinction ......................................................... 90 Command Marks ............................................................... 90 Combat Marks.................................................................... 92
 
-3
-
 <!-- page 5 -->
 
 Determination Marks ........................................................ 94 Creating New Marks of Distinction ................................ 96 Example Distinctions ........................................................ 96 Advanced Specialities .......................................................... 99 Using Advanced Specialities ............................................. 99 Deathwatch Black Shield ................................................100 Deathwatch Champion ...................................................104 Deathwatch Chaplain ......................................................106 Deathwatch Dreadnought ..............................................110 Becoming a Dreadnought ............................................112 Deathwatch Epistolary ....................................................114 Deathwatch Forge Master ...............................................118 Deathwatch Keeper .........................................................120 Deathwatch Kill-marine ................................................123 Deathwatch Watch Captain ............................................126 First Company Veteran ...................................................130
@@ -117,8 +113,6 @@ Vehicle Classifications .......................................................1
 
 Renown ...............................................................................200 Earning Renown ..............................................................201 Losing Renown ................................................................201 Using Renown as Influence ............................................202 Honours ...............................................................................204 What are Honours? .........................................................204
 
-4
-
 Bestowing Honours .........................................................204 Codex Astartes Honours ................................................205 Chapter Specific Honours...............................................211 Requisition ..........................................................................212 Missions and Assigning Requisition .............................212 Boosting Requisition .......................................................212 Reserve Requisition .........................................................213 Imperial Assets ....................................................................214 Imperial Naval Assets ......................................................214 Imperial Guard Assets .....................................................217 Inquisitorial Assets ...........................................................219 Adeptus Astartes Assets ...................................................221 Divided Loyalties ...............................................................224 Advanced Solo and Squad Mode .....................................225 Solo Mode Abilities .........................................................225 Squad Mode Abilities ......................................................225
 
 #### Chapter VI: Watch Fortress Erioch 228
@@ -127,7 +121,7 @@ Origins ........................................................................
 
 <!-- page 6 -->
 
-5
+
 
 <!-- page 7 -->
 
@@ -150,8 +144,6 @@ Chapter II describes Deeds—events or accomplishments in a Space Marine’s pas
 #### CHAPTER III: EXPANDED WARGEAR
 
 Chapter III contains a wealth of additional weapons and tools found within the armouries of Watch Fortress Erioch. Details on additional marks of power armour and expanded power armour histories are located within, as are more sacred relics gifted to the Deathwatch from various Space Marine Chapters across the galaxy.
-
-6
 
 #### CHAPTER IV: VEHICLES
 
@@ -179,8 +171,6 @@ TRIALS OF THE ASPIRANT • CREATING YOUR OWN CHAPTER • THE IMPERIAL FISTS • 
 
 he origin of a character is amongst the most significant elements a player should understand. Once a Space Marine leaves his home Chapter and is seconded to the Deathwatch, his future is filled with mysteries and secrets. His only certainties are those that lie in his past; the trials he faced and overcame as an Aspirant, and the beliefs, traditions, and ideology of his home Chapter. In this part of RITES OF BATTLE, much of what makes up the heart of the Space Marine is examined in detail, from his trials as an Aspirant to the rules and guidelines you can use to create your own Space Marine Chapter. Later, the Imperial Fists Chapter is closely examined, as are the various Successor Chapters that add onto the information presented in the DEATHWATCH Rulebook.
 
-8
-
 ## Trials of the Aspirant
 
 “Your future life shall be a series of trials, one after the other, until you attain the glory that is your due at the side of the Emperor. You shall face the hardest first, so that we know we are not wasting our time.”
@@ -207,8 +197,6 @@ One of the most common Trials takes the form of a duel between Aspirants, often 
 
 •Demeanour Modification: Characters that underwent a Blood Duel Trial before being accepted into the ranks of their Chapter’s Neophytes have reason to be supremely confident in their ability to accept any challenge and face any foe. In surviving the Blood Duel, the Battle-Brother was truly gifted by fate, for dozens fell on the bloody field so that he might take his place as a Neophyte. He will undoubtedly still bear the scars of the duel, and by them others will know of his ferocity and skill. •Adventure Seed: Whilst engaged in combat against a powerful foe (in particular a Master-level Adversary), memories of his Blood Duel come flooding back. If other Battle-Brothers are involved in the combat, the character may feel the overwhelming desire to shoulder them aside so that he and he alone can strike the foe down. •Chapters: The Blood Duel Trial is especially suited to characters recruited from the Blood Angels Chapter, but plenty of other Chapters make use of similar methods of choosing their recruits, including the Dark Angels, Imperial Fists, Storm Wardens, and Space Wolves.
 
-9
-
 <!-- page 11 -->
 
 #### HUNTING THE HUNTER
@@ -229,8 +217,6 @@ It is said that in the dark future of the 41st Millennium, there is only war. No
 
 The worlds that the Space Marines recruit from often have a wide range of legends regarding the Adeptus Astartes. As many of the communities in question are primitive or barbaric, the people regard the Space Marines as otherworldly À gures, “angels of death” who arrive once in a generation to test them and carry away their strongest sons. On more advanced worlds, the people will have more of an understanding of who and what the Adeptus Astartes are, and regard the success of an Aspirant as an honour to the entire community. On some worlds, the knowledge that a distant ancestor was recruited into the Space Marines is as good as a patent of nobility; portraits of the legendary hero adorn the walls and prayers are said to him in times of need.
 
-10
-
 <!-- page 12 -->
 
 constantly at war with one another. In such societies, Trials are all but unnecessary, and instead of staging formal tests and challenges the Space Marines simply watch these wars from afar, witness the deeds of the greatest heroes and select the victors as Aspirants. Hive worlds often fall into this category, especially the lawless underhives and the polluted wastes between cities. Gangs of savage psychopaths battle one another ceaselessly for power and influence, and the greatest of gang leaders sometimes attracts the attentions of the servants of the Chapter. In most cases, the Space Marines need do little more than watch the wars, but in some instances they actively take a hand in fomenting conflict and strife. By limiting the technology levels of a society, curtailing its access to natural resources, infiltrating it with Chapter Serfs who spread hate, lies, and paranoia, and occasionally even introducing psychosis-inducing substances into the food chain, the Adeptus Astartes can ensure there is no break in the constant state of war.
@@ -249,8 +235,6 @@ In an Exposure Trial, the Aspirant must go out into such an environment, and sim
 
 •Demeanour Modification: Characters that underwent an Exposure Trial before being accepted in the ranks of the Chapter’s Neophytes are often stoic and dour in the face of discomfort and adversity, uncaring of environmental ills that others would find insurmountable. They are unmoved by the challenge of crossing mountains, wading through sucking swamps, plunging into snow storms and many other such environmental hazards. Some even seek out such challenges, seeming to prefer life in the wild to that in the Watch-Fortress. • Adventure Seed: At his discretion, the GM might decide to award the player character a bonus in situations similar to those in which he underwent his Trial. This should only be done when a mission’s success or failure is at stake, the Battle-Brother drawing on his inner reserves and the lessons learned during his trial to overcome the last hurdle before attaining the objective. • Chapters: Amongst other types of trial, the Ultramarines make extensive use of the Exposure Challenge. In fact, some of the warrior elite of Ultramar are known to cast newborn infants into the wilderness in order to test their resilience. The Space Wolves use similar methods, as do many other Chapters.
 
-11
-
 <!-- page 13 -->
 
 #### KNOWLEDGE OF SELF
@@ -260,8 +244,6 @@ The horrors that a Space Marine will witness during his service to his Chapter a
 #### Character Notes: Knowledge of Self Trial
 
 •Demeanour Modification: Characters that underwent a Knowledge of Self Trial before being accepted in the ranks of the Chapter’s Neophytes have faced the very worst terrors their own psyches can conjure, against which the horrors of the universe appear shallow and wan. They are often blessed of a calm self-assurance in the face of adversity. But such warriors often hold a darker secret which they keep locked deep inside, their nightmares haunted by the things they faced so long ago. Some things no man wishes to learn about himself. •Adventure Seed: Often during this type of Trial the Aspirant experiences some sudden and inexplicable insight that makes no sense at the time, but which may come into play many years later. At the GM’s discretion, this could result in a bonus awarded at an especially relevant moment. •Chapters: Though the Imperial Fists are the best-known practitioners of this type of Trial, many other Chapters use it too, especially those that recruit from feral societies with strong shamanic tendencies. The Black Templars
-
-12
 
 use similar methods but eschew the use of drugs, instead requiring Aspirants to fast and pray for days on end until a similar effect is achieved.
 
@@ -289,13 +271,9 @@ to choose from multiple options in each category, such as the predominant terrai
 
 Space Marine Chapters are not created piecemeal, but rather in groupings known as “foundings.” The process by which a new founding’s creation is approved is mysterious and arcane indeed, and subject to decades or even centuries of planning. It is only by edict of the High Lords of Terra that such a great undertaking as the creation of new Chapters can be instigated, for it requires the cooperation and mobilisation of countless divisions within the Imperium’s monolithic whole. Establishing Chapters on an individual basis is nigh impossible—the mobilisation of such vast resources is beyond the ability of any single segment of the Imperium. The Adeptus Mechanicus plays an essential role in the process, for its highest echelons are tasked with creating, testing and developing the gene-seed samples that will provide the basis of the new Chapters. Entire forge worlds may be turned over to the manufacture of the mighty arsenal of weaponry, ammunition, armour, vehicles and war ships that any such force will require.
 
-13
-
 <!-- page 15 -->
 
 There are a myriad of other concerns too. A suitable home world must be identified, which in all likelihood will provide not only a secure and defensible base of operations for the new Chapter, but a source of new recruits too. Such worlds might have been reported by itinerant rogue traders, and earmarked centuries before as potential Space Marine home worlds. A degree of environmental engineering might be required, and the natives (if they are to form the basis of the Chapter’s recruitment) must be studied and tested for many generations to ensure they are free of any stain of mutation that might later affect the Chapter itself. The construction of a Chapter’s fortress-monastery may be one of the greatest undertakings of all, drawing on the genius of the Imperium’s most accomplished military architects. Existing Space Marine Chapters might also have a hand in this process, though to what degree varies greatly. Many First Founding Chapters maintain close links with Chapters created using their own gene-seed stocks, and the Chapter Masters might have a hand in planning future foundings. It is said that the Disciples of Caliban, a Dark Angels Successor, were created following the direct appeal of the Supreme Grand Master of the Dark Angels. In the ten thousand years and more that have passed since the momentous First Founding, there have been twenty-five subsequent foundings of new Space Marine Chapters, the most recent, the twenty-sixth, in the year 738 of the fortyfirst millennium. Even before a new founding is announced, entire generations of Imperial servants may have toiled in preparation. Even once the process is underway, it is likely to be at least a century before the new Chapters are ready to take to the field. In times of dire need, faster development has been attempted, but this has often resulted in disaster. Gene-seed cultured in haste is wont to degrade or mutate, and a myriad of other factors might lead to the entire process going awry.
-
-14
 
 ## CREATING YOUR OWN CHAPTER
 
@@ -329,8 +307,6 @@ Many Chapters have been created at the express order of the High Lords of Terra 
 
 crusading Chapters have claimed or been granted a home world in a region they have fought to conquer, and in so doing established a bulwark against the return of the enemy, be it secessionists, aliens or worse. Orks: Orks are said by some to outnumber men, and their warlike empires can be found throughout the galaxy, their territories often overlapping (violently) with the Imperium’s. While every Chapter in existence has fought the Orks at one point or another, many are stationed so close to Ork empires that they face them almost daily. Chaos: The Space Marines harbour a special hatred for the Traitor Legions, for once they were brothers. When the Traitors turned to the service of Chaos they committed the most grievous of sins. At least twenty Chapters have been established with the express mission of guarding against incursions through the Cadian Gate. Rebels: Many regions of the Imperium seethe with anarchy, and even without the interventions of Chaos or aliens are lawless wastelands of treachery and misrule. Secessionists seek to throw off the yoke of Terra, heretics preach vile doctrines at odds with the Pax Imperium and a myriad of underworld lords seek to rule their domains according to their own twisted desires. To be assigned a Space Marine Chapter to watch over it a region must have descended far indeed, yet still be considered worth saving. In all likelihood, within a century of a Space Marine home world being established in such a region it will be a shining example of order and civility! Other aliens: Humanity is far from alone in the universe; quite the opposite in fact, for the galaxy seethes with intelligent life, most of it entirely hostile to Mankind. Aside from the Orks, most such races do not warrant the exclusive attentions of a Chapter of Space Marines, either because they are limited to a single world or cluster, or they are simply too unpredictable. The Eldar, for example, ply the galaxy in their craftworlds, but not according to any pattern the Imperium can easily predict. Guarding against Eldar incursions is virtually impossible, and there are far more destructive foes at large than that dying race. With the Tyranids only having appeared on the Imperium’s borders in the last century, no Chapters have been specifically created to guard against future invasions, though the Deathwatch has turned much of its attentions toward doing so. Perhaps in future centuries a new founding will be created to guard against hive fleet invasion. Or perhaps it is already too late…
 
-15
-
 <!-- page 17 -->
 
 #### Standing Force
@@ -348,8 +324,6 @@ d10 Roll Reason 1–4 Strategic Pr og nostication 5–6 Counter 7– 8 Standing 
 #### WHEN WAS THE CHAPTER FOUNDED?
 
 To determine when your Chapter was founded, either choose a date that most suits you, or roll on the chart provided. Note that because the exact dates of the twenty-six foundings that have occurred are not known for certain (apart from the last Founding, which took place in 738.M41), only rough periods are given. No one knows the exact date of every Founding, or how many Chapters were created during each. It stands to reason that with each successive Founding the numbers of Chapters created will have increased, for successive generations of Successors will have provided more and more gene-stock with which to create new Chapters. However, the course of the Imperium’s history has never run smoothly and it has been beset by galaxy-wide disasters on numerous occasions. Besides this, much of the Space Marines’ genetic inheritance has been compromised by taint and corruption, only made
-
-16
 
 worse by the passage of time. While it is known how many Chapters were created in the Second Founding, records of subsequent foundings are incomplete or entirely hidden and accounts often contradictory.
 
@@ -425,8 +399,6 @@ Flaw ed: A major flaw ha s be en introdu ced, marki ng the Chapter apart fro m i
 
 10
 
-17
-
 <!-- page 19 -->
 
 #### CODEX DEMEANOURS
@@ -440,8 +412,6 @@ All Space Marines within a given Chapter are bonded to one another by a common g
 #### Cleanse and Purify
 
 Those Chapters who display this trait believe that no trace of an enemy should be left behind to stain the ground on which he was slain. Simply slaying the foe is rarely sufficient—the Battle-Brothers are driven to burn his corpse, destroy his works, burn down his cities and scour his worlds of life so that no trace of his existence remains. While some servants of the Ordo Xenos believe it wise to recover and study the weapons of their foes, these Battle-Brothers believe such a notion is foolhardy at best, and heretical at worse. They often favour weapons that immolate, incinerate, atomise or blast apart their foe, being particularly fond of flamers, meltaguns and plasma guns, all of which are ideal for eradicating the stain of the alien, the fiend and the heretic.
-
-18
 
 #### No Mercy, No Respite
 
@@ -480,8 +450,6 @@ Nearly all Chapters revere the Emperor not as a god, as preached by the Ecclesia
 #### Ta bl e 1– 5: Codex Dem eanours
 
 D1 0 roll Re sult 1 Sw ift as the Wind 2 Cleanse and Purify 3 No Mercy, No Res pi te 4 Purity Above All 5 Sc ions of Ma rs 6 See, But Don’t be Se en 7 Su ffer Not the Alien to Live 8 Suffer Not the Work of Heretics 9 Brothers in Battle 10 Uphold the Honour of the Emperor
-
-19
 
 <!-- page 21 -->
 
@@ -527,8 +495,6 @@ Do omed: A Chapt er tha t loses th e abil it y to replicate eithe r the Bl ack C
 
 9
 
-20
-
 <!-- page 22 -->
 
 #### CHAPTER FLAWS
@@ -565,8 +531,6 @@ Ch ap ter Cu lt:Ev er y Ch apte r venerates th e Em pe ror, its Progenitor’ s 
 
 9– 10
 
-21
-
 <!-- page 23 -->
 
 #### Characteristic Modifiers
@@ -594,8 +558,6 @@ The warrior-scholars from this Chapter have often noticed clues that their more 
 Members of this Chapter are famed far and wide for both their skill with the blade as well as their le ader ship under 81–90 fire. Space Marines of this Chapter gain +5 Weapon Skill and +5 Fellowship.
 
 This Chapter favours fluid tactics or possesses a particularly pure gene-seed. Space Marines of this Chapter g ai n +5 to 91 –0 0 two characteristics of the player’s choice.
-
-22
 
 <!-- page 24 -->
 
@@ -645,8 +607,6 @@ Th e hero led his Cha pt er in ma ny glorious campaigns, sla yi ng hun dreds of 
 
 96–1 00
 
-23
-
 <!-- page 25 -->
 
 ## HOME WORLD
@@ -662,8 +622,6 @@ The worlds of the Imperium are categorised according to a staggering range of fa
 #### HIVE WORLD
 
 Viable planets are an invaluable asset to the Imperium, and ones with large amounts of natural and desirable resources are ruthlessly exploited. Vast populations grow or are imported to service the industry that such resources spawns. The world’s occupants are packed into industrial centres called hive-cities so that as much of the surface remains as accessible as possible and the workforce can be controlled and focused to maximum effect. The rulers of the Imperium care nothing for the quality of their workers’ lives, only that quotas are met and output remains constant. Inevitably, in such an environment large sections of the population fall to destitution and anarchy, and while the forges and manufactoria are ruthlessly managed, vast areas of these cities are often abandoned to misrule and neglect as new ones are built. Amongst the undercities, lawless gangs fight for control, and from their numbers new Space Marine Aspirants are often recruited (typically forcibly). Space Marines residing on a Hive world are likely to maintain their Fortress-Monastery apart from the great bulk of the population. Some may construct their base at the very highest levels of the hive-city, in rearing spires, but most are likely to claim an isolated region far out in the polluted wastes. Aside from the ready source of recruits afforded by the hive-cities, the Chapter has access to a nigh-unending source of munitions, and it is likely that the master of each city is required by ancient law to provide the chapter with a tithe of its industrial output in return for the protection the Chapter’s presence affords.
-
-24
 
 #### FERAL WORLD
 
@@ -687,8 +645,6 @@ The categorisation “Civilised world” describes a wide range of societies and
 
 There are plenty of Chapters that prefer to maintain their secrecy and isolate themselves from nearby populations. Fortunately, there is no shortage of barren or otherwise uninhabited worlds for such Chapters to utilise as bases of operation. The fact that even an apparently desolate, airless rock might harbour one of the greatest military forces in Humanity’s arsenal is deterrent enough for many would-be invaders, and who knows how many itinerant outcasts have stumbled across a fully operational Fortress-Monastery whilst exploring some isolated world, and never lived long enough to tell the tale? Chapters utilising isolated, unpopulated planets as their home worlds have to look farther afield for sources of recruitment, but they are rarely far from worlds they are entitled to recruit upon. Such Chapters may recruit from a variety of nearby planets, drawing their recruits from Feral world tribes, Hive world gangs or any other source. Mixing several sources in a single intake of Neophytes provides its own set of challenges, but ultimately, produces a wide range of skills and qualities that serve the Chapter well wherever it serves.
 
-25
-
 <!-- page 27 -->
 
 #### FLEET-BASED
@@ -698,8 +654,6 @@ Fleet-based Chapters makes their homes on vast space-going vessels. Often these 
 Ta ble 1– 13: Ch ap ter Home World Category
 
 d1 00 roll Result 1– 30 Hive world 31 –60 Feral worl d 61–70 Medieval world 71 –80 Ci vili sed world 81–90 Uninhabi ted wo rld 91 –100 Fl eet based If your Chapter re cr ui ts from mo re worlds than jus t its ho me world, ro ll aga in as many times as you like to de term ine what type of planets it uses, ignor ing Flee t-ba se d.
-
-26
 
 ## HOME WORLD PREDOMINANT TERRAIN
 
@@ -739,8 +693,6 @@ Many planets classed as Hive worlds feature a predominance of polluted wastes, t
 
 Habitable worlds are a scarce resource in the galaxy, and Mankind is not the only race to have called many worlds home over the aeons. Countless races have erected settlements that have in some cases grown to encompass entire continents. While some cities remain viable, others fail, and eventually fall to destitution and ruin. Some planets are dominated by a mass of post-apocalyptic ruins, slowly crumbling away as the environment reclaims the land. While most Chapters avoid establishing their Fortress-Monasteries too close to an extant, functioning urban sprawl, several have made their home amongst the ruins of fallen cities, and become peerless experts in every aspect of warfare in such an environment.
 
-27
-
 <!-- page 29 -->
 
 #### DEAD WORLD
@@ -754,8 +706,6 @@ Airless worlds are simple barren lumps of rock and ice, and it is rare indeed fo
 #### TEMPERATE
 
 Many worlds are not dominated by any single type of terrain, and feature a mix of environments, much like ancient Terra long before the wars that scoured its surface to barren wastes. Perhaps the most well-known example of a Space Marine home world falling into this category is Ultramar, home of the Ultramarines Chapter. Ultramar is a world of stunning natural beauty, with majestic mountain ranges and endless expanses of pristine forests.
-
-28
 
 ## RELATIONSHIP WITH HOME WORLD
 
@@ -821,8 +771,6 @@ Unique Organ isation (note that an Ultramar ines Succes sor straying this far fr
 
 d10 ro ll Result 1–5 Codex Chap ter 6– 8 Divergent Chap ter 9–10 Unique Organis ation
 
-29
-
 <!-- page 31 -->
 
 ## COMBAT DOCTRINE
@@ -844,8 +792,6 @@ The Chapter favours assault troops and tactics to win the battle. Such Chapters 
 #### RANGED COMBAT
 
 The opposite of the Close Combat doctrine, Chapters focusing on ranged combat prefer to gun their opponents down with overwhelming firepower. For some this is a matter of the controlled, almost scientific application of long-range fire, while others display a preternatural instinct for locating their foe’s weak points and striking from afar. Those favouring such a doctrine might be further divided into those who prefer the close-in use of massed bolters and assault weapons, and those who specialize in longer-ranged heavy weapons. Some
-
-30
 
 may field a larger proportion of Devastator squads, balancing these off against a reduced number of Assault Squads. Those favouring the close-in approach are likely to mount their battles in Rhino transports, dismounting when within bolter range in order to unleash a devastating fusillade of mass reactive death.
 
@@ -881,8 +827,6 @@ Protracted siege warfare, whether fought defensively or offensively, is a form o
 
 When possible, many Space Marine assaults are precluded by a bombardment staged by strike vessels or battle barges in orbit over an enemy position, softening up the resistance and hampering the foe’s will and ability to fight. Some Chapters have honed this ability to such a degree that the mere appearance of their vessels in system space is sufficient to bring about the enemy’s total collapse. Any foe foolish enough to resist further is likely to be the subject of such a devastating bombardment that no stone is left standing upon another, and very little remains for the ground troops to engage. Some Chapters have become a little too skilled in this tactic for their own good, and are so wont to bring about such devastation that their aid is not sought in the liberation of captured cities.
 
-31
-
 <!-- page 33 -->
 
 #### Table 1– 18: Co mbat Doctrine
@@ -892,8 +836,6 @@ Note that most chapt ers foll ow the bal anced and flex ible Codex Comb at Doctr
 #### TERROR
 
 To the average Imperial subject, even a single Space Marine is a sight of such awe and legend that the merest thought of rebellion is impossible to countenance. Those amongst humanity’s enemies capable of rational thought are equally quelled by the sight of the Adeptus Astartes, proudly bearing their colours and marching fearlessly onwards. Some Chapters build their tactics around the notion of inspiring fear in their foes, even above that they already invoke. Such Chapters utilise the universal symbols of death, including their adornment of their armour and vehicles with stylised or actual skulls, and display the bodies of fallen enemy leaders where all their followers may witness their defeat. They employ psychological methods, such as transmitting the sermons of their Chaplains and other dire portents of imminent doom. Targets are selected so as to cause maximum disruption of enemy command and control nets, with precision strikes called against leaders and communication nodes so that once coherent armies are reduced to disparate masses of uncoordinated and utterly demoralised mobs.
-
-32
 
 ## SOLO MODE ABILITIES
 
@@ -1011,8 +953,6 @@ Roll Twi ce on th is Cha rt or choose some thing trul y unus ual (i .e., the Ch 
 
 98 –00
 
-33
-
 <!-- page 35 -->
 
 ## SPECIAL EQUIPMENT
@@ -1063,8 +1003,6 @@ Prefer red Fighting Style: The Chapter has a specific wa y in which it prefers t
 
 Mo dified Weaponry: When the Chapte r’ s fo rg es produce a weapo n, they pr od uce th em in a styl e that is spec ific to 91 –00 their Chapte r. Examples: Power Sabre, Bolt Pistol with weighte d butt for clubbing.
 
-34
-
 <!-- page 36 -->
 
 #### THE EMPEROR ABOVE ALL
@@ -1103,8 +1041,6 @@ d100 roll Result 1–40 Revere the Primarch 41–65 The Emperor Above All 66–7
 
 Creating a new set of psychic powers specific to a custom Space Marine Chapter is beyond the scope of this book. However, there are a number of psychic powers from other sources, such as ASCENSION for DARK HERESY and the ROGUE TRADER Rulebook, among others. In addition, if custom psychic powers for a specific custom Space Marine Chapter are highly desired, it is recommended that the player consult with the GM to determine what powers would be appropriate and create powers that best fit that campaign.
 
-35
-
 <!-- page 37 -->
 
 ## CURRENT STATUS
@@ -1138,10 +1074,6 @@ Un der Stre ng th: The Cha pt er is re coveri ng fro m a defe at or accident tha
 Nomi na l: The Chapter ca n fiel d ten fu ll com panies, ea ch with ten squa ds. In all likel ihood mo st e very squ ad con sist of 5–9 ten br ethr en and some sp ecialised appoin tmen ts may be empty, but the Cha pter is regarded as fully fit for battle .
 
 Over Strengt h: Some Chapters maintai n mo re than the prescribed ten compani es, though it is rar e for mo re than a ha nd ful mo re to be fielded and even th en only te mp orarily. It ma y be tha t the Empe ror’ s Tarot ha s predicted terrib le lo ss es ahe ad, or that th e Ch ap ter simp ly regards its numbe rs as opti mal and ca res li tt le for the dictates of the Co dex Astart es .
-
-10
-
-36
 
 <!-- page 38 -->
 
@@ -1181,8 +1113,6 @@ The Tau (alternatively, you may select a 97–98 particular Tau force or leader)
 
 Other (choose one force or group , such as 99–100 aliens or heretics or a specific cult)
 
-37
-
 <!-- page 39 -->
 
 ## CHAPTER NAME
@@ -1200,8 +1130,6 @@ Every Space Marine Chapter needs a name, a title by which its deeds are celebrat
 –Chaplain Scolasti, Adeptus Astartes Red Wolves to the 10th Company before the Blooding
 
 Every Chapter has a battle-cry, the single emboldening call voiced by its leaders as they lead the charge on the foe. Many relate to the Chapter’s home world or its Primarch, while others recall some great victory the memory of which drives the Battle-Brothers onwards into the fury of battle. One this page are listed some examples of Space Marine battle cries, which the player might like to bellow when his character is engaging a particularly fearsome enemy!
-
-38
 
 #### Table 1– 27 : Ch apter Name Adj ecti ve s
 
@@ -1231,8 +1159,6 @@ Even though the Battle-Brothers serving in the Deathwatch obscure their colours 
 
 Space Marine Chapters employ a wide range of colours and patterns of their uniforms, and wear them with pride. Some sport a single colour, applied to the entire surface of the armour while others use several colours, halved or quartered to produce a striking and recognisable pattern. Some employ the same scheme across the entire Chapter, while others modify it or change it entirely depending on the squad and company a Battle-Brother is serving in. The pattern used by the new Chapter is of less immediate relevance to the roleplaying of a DEATHWATCH character, because it is obscured by the universal black all serving members employ. However, some players may still like to know what colours are used, and it may be handy to know should the Kill-team encounter a larger, non-Deathwatch force from that Chapter during a mission.
 
-39
-
 <!-- page 41 -->
 
 ## CUSTOM CHAPTER ADVANCE TABLES
@@ -1251,8 +1177,6 @@ Ad vanc e Cost Type Prerequisites Ac roba tics 100 Skill Acro ba tics +10 100 Sk
 
 Adva nce Co st Type Prerequisite s Awarenes s 20 0 Sk ill Aw areness +10 200 Skill Awarenes s Aw aren ess +2 0 200 Sk ill Awarenes s +10 Conc ea lment 300 Skill Conc ea lment +10 300 Skil l Concealment Co ncealmen t +20 300 Skil l Concealment +10 Bolter Drill 1000 Ta lent Adeptus Astartes, Weapon Training Ha tred (Eldar) 40 0 Tale nt Exot ic Wea pon Training (Any) 40 0 Ta lent Hip Shooting 400 Talent BS 40, Ag 40
 
-40
-
 <!-- page 42 -->
 
 #### Ta ble 1– 33 : Knowledg e Is Power Adv an ces
@@ -1270,8 +1194,6 @@ Advanc e Cost Type Prerequisites In terr ogatio n 100 Skill Interr ogation +1 0 
 #### Ta bl e 1–36: Secret Lor e Ad va nc es
 
 Advanc e Cost Type Prerequisites Lore: Forb idde n (War p) 200 Skill Lore: Forb idden (Warp) +10 200 Skil l Lo re: Fo rbidde n (Warp) Lore : Fo rbidde n (Warp) +20 20 0 Sk il l Lore: Forbidde n (Warp) +10 Aw aren ess 10 0 Skill Awaren es s +1 0 100 Skill Awaren ess Aw ar eness +2 0 100 Skill Awaren es s +10 Ta lent ed (Lo re: Forb idden (War p)) 300 Talent Ha tr ed (Ps ykers) 30 0 Tale nt Sc ourg e of H eret ics 1000 Talent Strong Minded 1400 Talent WP 30, Resis tance (Psy ch ic Powers)
-
-41
 
 <!-- page 43 -->
 
@@ -1295,8 +1217,6 @@ Lore: Fo rb idden (C ho ose One) 100 Skill Lore: Fo rbid den (Choose One) +10 +2
 
 Hatr ed (Xenos: Choose on e) 300 Ta lent Hu nter of Aliens 90 0 Talent Peer (Inqu isit io n) 40 0 Tale nt Ja ded 400 Talent WP 30
 
-42
-
 <!-- page 44 -->
 
 ## TYING IT ALL TOGETHER
@@ -1304,8 +1224,6 @@ Hatr ed (Xenos: Choose on e) 300 Ta lent Hu nter of Aliens 90 0 Talent Peer (Inq
 Once you have the “raw data” for your new Chapter, the real fun can begin! With the results of all of your choices or rolls, you can start to link the various results and build a picture of the Chapter. Some results may at first appear to contradict one another, while others match up unerringly. The fun is in joining up these disparate points, or changing them as you see fit to create a Chapter you can be proud of. By way of an example, here is a fictional Space Marine Chapter created using the system presented in this section of the book. Andy decided he wanted to randomly generate a Space Marine Chapter and play a Battle-Brother drawn from that Chapter in the DEATHWATCH roleplaying game. The first rolls indicated that the Chapter was created in the 32nd Millennium to take part in a crusade. A promising start, Andy thought, for surely a Chapter with such auspicious roots would have a glorious history indeed! The next series of rolls would tell Andy a lot about the Chapter, including the allimportant details of their gene-seed. He decided to leave the identity of the Chapter’s Progenitor to chance, though secretly he hoped it would be the Imperial Fists—and it was! Next, Andy decided to roll on Table 1–4: Gene-stock Purity, with a result of “Altered Stock.” This meant that the Chapter would follow all of the rules for Imperial Fists, but have some additional genetic deficiency (in addition to the loss of the susan membrane and Betcher’s gland that Imperial Fists Successors already experience). Rolling on the Gene-seed Deficiencies table, it transpired that the Chapter suffers from the Disturbing Voice result. Andy liked the idea that the Battle-Brothers speak with a ghostly whisper, reminiscent of desert zephyrs. Andy then rolled for his Demeanour, gaining the result “Swift as the Wind,” which was a good fit! The next couple of rolls confirmed these initial thoughts, as it transpired that the Chapter’s most celebrated Figure of Legend was its very first Chapter Master, who was famed for the battles he fought against the servants of Chaos. Perhaps then, the Chapter was created to battle the remnants of the Traitor Legions that had fled to the Eye of Terror and were by the 32nd Millennium beginning to assault the Imperium once more. The next two rolls determined that the Chapter’s home world is a desert planet where the populations live in rearing hivecities. As the “Relationship with Home World” roll turned up “Distant Rule,” Andy decided that the Chapter recruits from amongst the vicious underhive gangs but maintains its Fortress-Monastery far out in the desert wastes. Only those gangers that can survive the thousandkilometre trek from the city, through arid wastes and raging dust storms to the monastery are given the chance of becoming an Aspirant, truly a great trial for a people used to living in the dark depths of a hive city!
 
 The next rolls indicated the Chapter had a Unique Organisation and that it specialised in Armoured Assaults. Leaving the exact details for now, Andy simply decided that these two factors must be related—perhaps the Chapter fields one company entirely made up of Predator battle tanks, or its companies are made up of twenty five-man squads instead often ten-man squads, so that each can ride to battle in a Razorback instead of a Rhino armoured transport. The Chapter’s Beliefs proved to be “Esoteric,” so given its desert-dwelling nature, Andy decided the Chapter believed its fallen heroes reside in the deepest deserts as elemental spirits. The Chaplains make regular pilgrimages into the dune seas, residing in simple caves for many days and nights until thirst and exposure cause them to undergo overpowering visions in which they receive the wisdom of their predecessors. The next roll was for the Chapter’s Current Status, and resulted in Under Strength. The reason why could wait for another time, but clearly the Chapter would be undergoing a period of rebuilding in which every Battle-Brother would be an invaluable resource whose life must not be thrown away fighting impossible odds. Andy decided that any Battle- Brothers from the Chapter serving in the Deathwatch would be especially keen to ensure that should they fall in combat the Watch Station’s Apothecaries must at all costs recover their gene-seed and return it to the Chapter to aid the rebuilding effort. The next two rolls would prove most interesting, as they would help explain some of the previous points. A roll on Table 1–26: Chapter Friends, indicated that the Chapter maintained close links with another Chapter. Andy decided that given the fact that the Chapter was formed in the crucible of a Crusade and was an Imperial Fists Successor, this Chapter would be the Black Templars, a brother Successor. A roll on Table 1–27: Chapter Enemies determined that the Chapter had bad relations with the Ecclesiarchy—no doubt because of the aforementioned esoteric beliefs! The last set of decisions to make were those regarding the battle cry, name, heraldry and livery. Andy decided to have the battle cry related to the Chapter’s beliefs, and went for “For the honoured ones!” Instead of randomly generating a name, Andy decided to pick one that felt appropriate for the Chapter’s nature, and settled on “Night Swords.” The heraldic device would therefore be a winged, curved sword, and the Chapter’s livery would be pure white. With his Chapter defined, Andy can now go about the process of creating a “Night Swords” Battle-Brother, using the template for the Imperial Fists presented on page 46. Who knows what bold deeds will be performed for the judgement of the honoured ones!
-
-43
 
 <!-- page 45 -->
 
@@ -1320,8 +1238,6 @@ his section presents a detailed description of the Imperial Fists Chapter, allow
 ## THE EMPEROR’S PRAETORIANS
 
 The Imperial Fists are second only to the noble Ultramarines in the honours they have earned through their dedication to the Imperium and to Humanity. Since before the dawn of the Age of Imperium, the Imperial Fists have stood resolute against any and every threat, standing firm where others have given ground and frequently making the ultimate sacrifice in the name of honour and duty. The steadfastness, stoicism and selflessness of the Imperial Fists is legendary, and the Chapter’s Primarch, the mighty Rogal Dorn, is a figure of adoration the length and breadth of the Domains of Man.
-
-44
 
 #### BY DUTY BOUND
 
@@ -1345,8 +1261,6 @@ Rogal Dorn was a warrior of the utmost dedication, and he was known as the most 
 
 The Primarch fell in battle against the forces of Chaos, resisting a Black Crusade—one of the periodic and devastating incursions by the Traitor Legions from their hellish sanctuary worlds within the Eye of Terror. Dorn and three companies of the Imperial Fists mounted a masterful series of boarding actions against the crusade’s warships, crippling drives and life support systems and even capturing weapons batteries and turning them against other Chaos vessels. Eventually however, the enemy cornered Dorn and his warriors as he launched a À nal attack on the bridge of the Chaos Á agship. None survived to tell the glorious tale of the Primarch’s last stand. The Chapter’s Chief Librarian found his Primarch’s body on the bridge in a chilling reprise of Dorn’s discovery of the wounded Emperor, and bore him away before the stricken Á agship escaped back to the infernal depths of the Eye of Terror.
 
-45
-
 <!-- page 47 -->
 
 of its construction lost in the long millennia since the Dark Age of Technology. During the Great Crusade, the coming of Phalanx was a portent of glory, for it shone so bright it appeared to the benighted souls of lost worlds that a new star glittered in their heavens. The Emperor himself called Phalanx his flagship during many campaigns, .and the Imperial Fists know that he once trod the ancient and worn deck plates they themselves walk every day. Being a space-borne Chapter, the Imperial Fists recruit from a variety of worlds. The Chapter maintains a great number of Fortress-Chapels on worlds across the Imperium. Such places are staffed by small, dedicated cadres of veterans, perhaps warriors wounded so grievously they can no longer fight, but still well able to serve their Chapter. The staff of these facilities keep a watch upon the peoples around them, seeking potential candidates for recruitment. On some worlds they hold tournaments and contests to ascertain suitability, while on others they actually instigate combat in order to test potential recruits in person. On some Hive Worlds, the Imperial Fists conduct purges of the down-hive slums, ostensibly to clear out undesirable elements on behalf of the planetary government, but they often return with captives they have judged such worthy fighters they will be invited to undertake the trials. The Imperial Fists are unusual in making few, if any, demands of the peoples of the worlds they recruit from, other than the right to test those who believe themselves worthy of entering the ranks of the Battle-
@@ -1358,8 +1272,6 @@ Brothers. Whatever the source of the recruit, whether he comes from a brotherhoo
 Imperial Fists are renowned for their selfless dedication to duty and their resilience to pain in all its forms. An Imperial Fists Space Marine gains the following benefits: +10 Willpower and the Siege Master Solo Mode ability (see page 49). Implants: Although Imperial Fists Space Marines possess both the Betcher’s gland and sus-an membrane implants, their zygotes have long since ceased to function. Imperial Fists characters do not gain the benefits of either of these implants. SONS OF DORN
 
 Sons of Dorn is a Demeanour (see page 32 of the DEATHWATCH Rulebook) unique to Space Marines from the Imperial Fists Chapter. In temperament, Imperial Fists are driven and focussed. They study the tenets of the Codex Astartes with almost as much dedication as the Ultramarines, yet there are certain passages their very nature makes it hard for them to fully comprehend. Whereas the codex teaches the wisdom of a tactical re-deployment, the Imperial Fists will fight on, all but blind to the consequences. While the Ultramarines might consider this characteristic a weakness, it is nonetheless the root of their selfless devotion to the ideals of their Primarch. When not engaged in battle, the Imperial Fists are often driven to undertake one of several pursuits, or else be consumed by thoughts of potential imperfections or even failures. The same drive that propelled Rogal Dorn to undertake his post-Horus Heresy crusade still slumbers in the hearts of his sons, waiting to emerge in moments of quiet. In order to silence such doubts, the Imperial Fists immerse themselves in the teachings of their Primarch, the histories of their Chapter, and the study of the art and science of war. When memories of fallen comrades overtake them, some Imperial Fists indulge in the scrimshawing of their bones, honouring the memory of those long-passed. When even these pursuits fail to quiet the mind, the Imperial Fists don the pain-glove and subject themselves to hours of excruciating nerveshriving, emerging hours or even days later cleansed of all doubt and pure of mind. In battle, the Imperial Fists refuse to take a step backwards or admit a foe’s superiority. They are not mindless berserkers however, and remain disciplined and focused regardless of how desperate a situation might become—they quite literally prefer death to the perceived dishonour of admitting the remotest possibility of defeat. When serving in the Deathwatch, this characteristic might very well cause friction with other Space Marines, especially if a Kill-team leader orders a tactical withdrawal in the face of the enemy. It takes a strong-willed commander indeed to convince an Imperial Fist to withdraw when he sees only dishonour in doing so.
-
-46
 
 <!-- page 48 -->
 
@@ -1374,8 +1286,6 @@ stubbornness has meant they are naturally suited: the art of the siege. This spe
 ## IMPERIAL FISTS NAMES
 
 The Imperial Fists do not recruit from a single world as do many Space Marine Chapters, and while many Battle-Brothers retain the name the were given at birth before joining the Chapter, others take new names significant to the Imperial Fists. Such names might refer to past heroes of the Chapter, or even celebrated Battle-Brothers of the original Legion. If you want your character to hold a name from his parent culture, then you can draw on examples from the wealth of WARHAMMER 40,000 lore. An Imperial Fist Character may roll on any naming chart for another Space Marine Chapter he chooses.
-
-47
 
 <!-- page 49 -->
 
@@ -1415,10 +1325,6 @@ Ci ties of Death: You have fought in on e of the most grue lling mani fest ation
 
 Ch osen: The Imperial Fists and the ir Suc cessors hold a regular tournam ent kn own as the Feast of Bl ades, in which the champions of eac h Chapter presen t compet es for the hon our of being crowned the victor in the ritual games. You ha ve repre sented your Chapter in the Feast of Blades, and al thoug h you did not go on to ul timate victory, returned in glory to the adulation of your Batt le-B rothers.
 
-5
-
-48
-
 <!-- page 50 -->
 
 Level 2 (Beware Hubris): The Battle-Brother spends his every waking moment brooding on past battles, seeking even the slightest flaw in his own deeds, and those of others. While he stops short of outright criticism of his Battle-Brothers, he condemns his own actions as falling short of the example set by his Primarch, and seeks to redeem himself in the fires of battle. Level 3 (None Are Flawless): The Battle-Brother obsessively reviews every detail of every mission he takes part in, finding fault with his own actions and those of his Killteam. He becomes withdrawn, maudlin and confrontational, and unwilling to accept or issue any order that does not result in imminent battle.
@@ -1451,8 +1357,6 @@ Action: Full Action Cost: 3 Sustained: Yes Effects: The Imperial Fists hold nume
 
 Advanc e Co st Type Prereq uisi tes Tactics (a ny) 10 0 Skill Tact ics (any) +1 0 100 Skill Tact ic s (any ) Tact ics (a ny) +20 100 Skill Tactics (any) +10 Lo re: Forb id den (Traitor Legions ) 100 Skill Lo re: Forbidde n (Trait or Legions ) +10 100 Skill Lore: Forbidden (Traitor Legions) Lo re: Forbidden (Tra itor Leg ions) +20 10 0 Sk il l Lore: Forbidden (Traitor Leg ions) +1 0 Si egecraft 500 Ta lent Ha tr ed (Tr aitor Legion s) 300 Ta lent Eye of Ven ge ance 1000 Talent Ad eptus As tartes, BS 50 Peer (Ad eptus Asta rtes ) 400 Talent Fe l 30
 
-49
-
 <!-- page 51 -->
 
 ## IMPERIAL FISTS PSYCHIC POWERS
@@ -1470,8 +1374,6 @@ Action: Full Opposed: No Range: Self/line of sight Sustained: Yes Description: R
 #### ULTIMATE SACRIFICE
 
 Action: Half or Reaction Opposed: No Range: Self Sustained: Yes Description: The Imperial Fists are possessed of the most selfless spirit of any Chapter, willing to lay down their very lives for causes others would abandon as hopeless. The Librarian channels this spirit into himself, causing fate to deliver blows meant for his fellows to strike him instead. When this power is in effect and the Kill-team is fighting against a Horde (see page 360), the enemy must pass a Willpower Test in order to direct its ranged attacks at any other target that the Imperial Fists Librarian.
-
-50
 
 #### STONEBANE
 
@@ -1503,8 +1405,6 @@ Many Imperial Fists bear small tokens of lost Battle-Brothers, engraving their b
 
 It is said that as an Imperial Fist grows older and sees more of his Battle-Brothers fall in combat, his urge to master the practice of scrimshawing the bones of his fallen kin becomes all but irresistible. Often, this devotional act serves to belay any sense of failure the Battle-Brother may feel for his own part in the death, whether real or imagined, and in some cases is an act of penance imposed by the Chapter Chaplains or by the Imperial Fist himself. If the character has a set of Scrimshaw Tools, he may create a new Ossific Relic from the bones of a fallen Kill-team comrade (i.e., another DEATHWATCH Player Character who has died in an adventure which the Imperial Fist character also took part in). For this to be possible the body must have been recovered with at least one small bone intact. The relic is created by making a Difficult (–10) Trade (Remembrancer) Test. For every Degree of Success on the test to create it, the relic grants a bonus of +1 to the Battle-Brother’s Weapon Skill.
 
-51
-
 <!-- page 53 -->
 
 ## SUCCESSOR CHAPTERS
@@ -1518,8 +1418,6 @@ his chapter presents descriptions, notes and rules for creating DEATHWATCH chara
 ## WHY PLAY A SUCCESSOR CHAPTER CHARACTER?
 
 There are lots of reasons why! The WARHAMMER 40,000 universe is replete with one-off references to Chapters and battles that provoke inspiration and debate, entirely for the purpose of providing players with a million different ideas for their own characters and games. Often, a few juicy details are all it takes to inspire a new character, and using a Successor Chapter provides another layer of detail and freedom. Picking a little-known Successor provides a certain sense of ownership and uniqueness, as well as varying the group dynamics even further. When it comes to selecting a Successor Chapter, different players are inspired by different things. Some are inspired by some nugget of background information, or by the Chapter’s involvement in a particular campaign. Others are looking to roleplay something outside of the normal run of characters. Still more are drawn in by a particular rule or character creation option. The Successors presented in this section have been selected to appeal to a broad range of these drives, with some made distinct by their background, some by their character, and others by their rules.
-
-52
 
 ## CREATING A SUCCESSOR CHAPTER CHARACTER
 
@@ -1541,15 +1439,11 @@ Much WARHAMMER 40,000 lore is steeped in mystery and conjecture, and presented a
 
 The vast majority of the Second Founding Chapters were created from the ranks of the Ultramarines Legion, which was always by far the largest and therefore capable of being divided in numerous Chapters. Other Legions were not large enough to be divided more than once, as was the case with the Space Wolves. The Second Founding occurred so long ago in the Imperium’s troubled history that no reliable accounts of its details exist. Exactly how many Chapters were founded and from which Legions is unclear. One of the earliest known accounts is to be found within a version of the Codex Astartes known as the Apocrypha of Skaros, and this crumbling tome claims that the Ultramarines Legion sired twenty-three Primogenitor Chapters, but famously omitted to list them all. Furthermore, no version of the codex lists a Second Founding as having been raised from the Salamanders Chapter, though this does not mean that none ever were. Due to the scarcity of information regarding the identity and status of the Second Founding Chapters, a huge amount of mystery and legend surrounds many of them. Some have appeared in the annals of the Imperium’s history in name only, their deeds and fates unknown to all but the immortal Emperor. Others have a glorious history, yet have not been heard from in centuries. The status of some Chapters as Second Founding is disputed by especially learned historitors and savants, though never in the presence of the subject. Some Chapters that believe themselves Second Founding may not be at all, while others may be Second Founding but be ignorant of the fact. The ten thousand year history of the Imperium is so fractured, its annals so scattered and incomplete, that it is likely that the truth of the matter may never be known.
 
-53
-
 <!-- page 55 -->
 
 ## SUBSEQUENT FOUNDINGS
 
 From the Third Founding onward, the process by which new Space Marine Chapters were created changed, resulting in periodic Foundings leading up the 41st Millennium. The Second Founding Chapters were created by sub-dividing the original Legions into Chapters of around a thousand Battle-Brothers each, but that process did not continue into subsequent foundings. The Codex Astartes stipulated that Chapters should not field more than a thousand Battle-Brothers plus ancillary personnel, or more than ten companies, though several Chapters did push these limits. Because new Chapters could not be created by subdividing existing formations, a new process was put in place. According to ancient laws, each Space Marine Chapter is required to submit a portion of its genetic material to a special division of the Adeptus Mechanicus. This practice was established for two reasons. Firstly, the material was to be monitored for purity, so that no mutation or corruption could bring about the collapse of a Chapter or, as happened during the Horus Heresy, cause it to become tainted by the Ruinous Powers. This testing takes place under conditions of the utmost secrecy, at a small number of hidden Adeptus Mechanicus facilities scattered across and beyond the Imperium. The tithe of genetic material is one of the few obligations a Chapter can be held to, and failure to do so is regarded as tantamount to rebellion against the rule of the High Lords of Terra themselves. Refusal to supply a genetic sample has in the past sparked widespread war between Space Marine Chapters and the Imperial authorities. The second reason that genetic material is tithed is to provide a stock of gene-seed from which new Chapters can be created. Because the Primogenitors of the Ultramarines Legion were the most numerous, the vast bulk of archived genetic material is drawn from the descendents of Roboute Guiliman. This is fortunate indeed, for the Ultramarines’ genetic stock has proven the most stable, even after ten thousand years, with no major corruption having occurred since the distant First Founding. The genetic material of Chapters known to have divergent or outright corrupted gene-seed is rarely used to create new Chapters. Thus, there are no recorded Chapters in existence that share the genetic inheritance of the Salamanders (and only one for the Space Wolves). Given the state of the Imperium’s archives, however, this does not preclude the possibility that such Chapters may have been created at some time, whether or not they still exist. In total, there have been twenty-six Foundings, the most recent in 738.M41, and around a thousand Chapters are believed to exist in the late 41st Millennium. Undoubtedly, many more than a thousand have been founded over the millennia, but many have been lost due to irrecoverable defeat, warp accident, gene-seed failure or rebellion. It might be assumed that Chapters born of the more recent foundings would have very little in common with their Progenitor Legion, yet this is not always the case. Some new Chapters are built around a cadre of officers seconded from the Progenitor Legion, and these may go on to instil the traditions and doctrines of their parent Chapter in the new recruits. In other cases, the new
-
-54
 
 #### LINES OF SUCCESSION
 
@@ -1567,8 +1461,6 @@ The Primogenitor Chapters that were formed when the Ultramarines Legion was divi
 
 The Novamarines are one of the proud Primogenitor Chapters, sired by the Ultramarines Legion in the Second Founding. The Chapter’s homeworld of Honourum is to be found in the galactic north of Ultima Segmentum, a great distance from the Ultramarines’ Realm of Ultramar. The region is sparsely populated and its proximity to the Halo Stars means that the Chapter’s sphere of influence and area of operations is great indeed. The Halo Stars, as well as the vast tracts of unexplored wilderness space around Honourum, are host to all manner of ancient threats, nascent alien empires and as-yet undiscovered lost human worlds. As a consequence, the Novamarines have seen action against a wide range of enemies, from terrible alien monstrosities to isolationist human realms that refuse to bow to the rule of the Imperium. Perhaps partly because the Novamarines operated across such a wide area, the Chapter has very rarely gathered all ten of its companies in one place. As far as can be ascertained, this has not occurred since the 37th Millennium, so active and far-flung are its companies. As a Primogenitor Chapter, the Novamarines maintain close links to the Ultramarines and the other Successor Chapters. The great distance between Honourum and Macragge means that the Chapter is unable to send representatives to the court of Marneus Calgar as often as its brother Chapters, but every Novamarine aspires to make a pilgrimage to the Shrine of the Primarch at least once in his lifetime. Those that have done so traditionally mark the fact by adorning their battle helmets with a laurel wreath, a mark of honour that the Chapter’s Scouts regard with awe and dream of one day gaining for themselves. The Novamarines contributed a large force to the battle against the Tau Empire, based far to the galactic south of Ultima Segmentum. This deployment surpassed normal operations and took on the character of a crusade, scouring the upstart aliens from several systems in and around the Lithesh Sector and earning many glorious battle honours in the process. When the crusade force was ordered by Inquisitor Lord Kryptman to redirect to Macragge to face Hive Fleet Behemoth, the Novamarines sped to the side of their Progenitors. In the aftermath of the Battle for Macragge, the Novamarines contingent remained in the region for several months, rearming and refitting before making for the Jericho Reach. The Chapter’s first battles were exclusively fought against the Tau of the Velk’han Sept, fighting a series of space engagements rimward of the Black Reef. The Novamarines have recently taken losses from which they are rebuilding following a number of less than successful assaults on turncoat human warlords on Iphigenia.
 
-55
-
 <!-- page 57 -->
 
 #### CREATING A NOVAMARINES CHARACTER
@@ -1580,8 +1472,6 @@ A Novamarines character serving in the Jericho Reach Deathwatch is likely to be 
 ## WHITE CONSULS
 
 The White Consuls are perhaps the most far-removed from Ultramar of all of the Primogenitor Chapters, based on the world of Sabatine to the galactic south of the Eye of Terror. As such, it is a rare thing indeed for the Chapter’s brethren to appear in the court of Marneus Calgar, and when it does occur it is a cause for great celebration. The White Consuls, alongside about twenty other Chapters, are sworn to protect the Imperium from the depredations of the servants of Chaos—in particular the Traitor Legions—who periodically spew forth from the Eye of Terror on one of their devastating Black Crusades. So that they may prosecute their duty as sentinels of the Eye of Terror whilst maintaining operations against a wide range of enemies of the Imperium, the White Consuls have instigated a highly unusual policy. The Chapter is ruled not by a single Chapter Master, but by two. One of these oversees the defences of the Chapter’s home world and commands a standing force ready at a moment’s notice to respond to Chaos incursions through the Cadian Gate, while the other is responsible for the operations of the Chapter’s forces in war zones further afield. This equal division of command works well for the White Consuls, although it is doubtful whether it is sanctioned by any entry in the Codex Astartes. Perhaps the Chapter’s great separation from its Progenitor Legion means that it has not been challenged on the matter.
-
-56
 
 In addition to its home world, the Chapter also maintains sovereignty over several nearby systems, and its officers are expected to serve a term overseeing the administration of each world prior to their advancement to higher rank. White Consuls officers fighting on or near the world they are responsible for may be found in command of not only their own Battle-Brothers, but large numbers of local troops. In some ways, this state of affairs has led to the creation of smaller version of the Ultramarines’ Realm of Ultramar, countless thousands of light years from the White Consuls’ spiritual home. The White Consuls are known to have contributed a large contingent to the war in the Jericho Reach, amounting to around two companies plus support units. To date, the largest action this contingent has been involved in took place on the Death world of Polyphemnos, when the White Consuls answered a call from a Deathwatch Kill-team in need of emergency extraction. Though the Kill-team was rescued, the White Consuls lost an entire squad amongst the sporeglades, their bodies irrecoverably consumed by the raging Ogryn mutants of that world. Since they are so far from their home world, it is unlikely that the White Consuls in the Jericho Reach will be able to replace their loss, and will be forced to fight on depleted, or to join forces with those of another Chapter.
 
@@ -1607,8 +1497,6 @@ A Black Consuls player character hears word that a group of Word Bearers operati
 
 The Mortifactors are a Primogenitor Chapter that follows the dictates of the Codex Astartes closely, yet in outward appearance is very different indeed from other Ultramarines Successors. These differences are generally superficial however, and very much the product of the culture of the sole world that the Chapter recruits from: Posul. The Mortifactors’ Fortress-Monastery is a mighty starfort orbiting Posul named the Basilica Mortis. The halls of the Basilica Mortis are dressed in row upon row of intricately engraved skulls, each taken from the body of a fallen Battle-Brother. The monastery’s main chapel is similarly filled, but with the skulls of the Chapter’s many foes claimed in the aftermath of victory upon a thousand battlefields. The morbid funerary rites in which the Chapter engages are led by its Chaplains, who are recruited from amongst the priest class of Posul, and many of the details of the Chapter’s cult are drawn from their culture. Posul is populated by savage, cannibalistic feral tribes, who engage in ceaseless wars against one another. Their world is dark, the sun never penetrating its inky atmosphere, and the air choked with the stink of blood and smoke. The wars of Posul have resulted in a population supremely suited to become Space Marines, yet even after the Neophytes’ induction and indoctrination into the ways of the Adeptus Astartes and traditions of the Ultramarines’ Primarch, a great amount of the feral tribes’ culture remains. While the Mortifactors are as devoted as any other Primogenitor, these traditions have mingled with those of the natives of Posul, resulting in something quite unique, and at times quite disturbing.
 
-57
-
 <!-- page 59 -->
 
 #### CREATING A MORTIFACTORS CHARACTER
@@ -1618,8 +1506,6 @@ Character Creation: Mortifactors characters are created according to the rules g
 An entire Mortifactors squad has been lost to the Kroot whilst fighting on Ravacene, and reports suggest that their bodies were consumed by the carnivorous aliens. It is a matter of priority that this group of Kroot are eliminated, for the Magos Biologis fears what might happen should the Space Marines’ genetic inheritance mingle with that of the xenos. The Deathwatch plan to despatch a Killteam, and any Mortifacators PCs will be understandably keen to participate, leading an honour-hunt to avenge his fallen brothers and avert an even greater blasphemy.
 
 Amongst the many rites practised by the Mortifactors is the tradition of seeking, on the eve of battle, a trance-like state akin to death. The Mortifactors believe that in so doing they will commune with the Primarch and their ancestors, who will lend them great strength when battle commences. After the battle, the Mortifactors engage in a range of practices, often involving the drinking of the blood and the eating of the flesh of the enemy, and culminating in the severing of his head and the flensing of his skull. To outsiders, the Mortifactors appear to be verging on the heretical, yet they stand proudly alongside their brother Primogenitors and are counted amongst the most stalwart of the Imperium’s defenders. The Mortifactors Chapter has served in the Jericho Reach on three separate deployments amongst the ash-choked forests of Ravacene in the Greyhell Front. There, the Mortifactors took to smearing themselves in the volcanic ash that coats every surface, the better to stalk the haunted glades undetected. It is said that when the Mortifactors discovered the Kroot’s propensity for consuming the flesh of the fallen, they were enraged, viewing the aliens’ grisly practices as an insult to their own rites. Several Mortifactors have become adept in the ways of the Kroot and served in the Deathwatch, where their skills and knowledge can be put to the most effective use. Several of these Battle-Brothers have retained the habit of smearing themselves in volcanic ash taken from Ravacene, though they ordinarily limit this to just their faces, granting them a pale, ghostly aspect.
-
-58
 
 ## GENESIS CHAPTER
 
@@ -1643,8 +1529,6 @@ The Consecrators are an Unforgiven Chapter of a later founding, though exactly w
 
 One of the few existing descriptions of the Battle-Brothers of the Consecrators holds that they almost uniformly bear arms, armour and equipment of truly ancient patterns. More than any other Chapter, the Consecrators equip their warriors with wargear dating back millennia, perhaps even to the dark days of the Horus Heresy. Very little in the way of more recent marks was observed, and it was as if the positions proportion of old to new equipment was reversed compared to the norm. No marks of armour more recent than the Mark 6 “Corvus” suit was observed, with many older patterns than this in evidence. In addition to the bearing of such venerated patterns, the Consecrators are said to carry many weapons and other items that would ordinarily be considered relics. The author of the account observed that he believed the Consecrators may be the inheritors of much of the armoury of the original Dark Angels Legion, as if at the Chapter’s founding its members were equipped with ancient wargear taken directly from the darkest vaults of the Progenitors. The Consecrators’ involvement in the crusade has thus far been focused on a number of actions in and around the Slinnar Drift. On their initial deployment to the Jericho Reach in 801, the Consecrators’ 3rd Company, with support elements drawn from the Chapter’s 1st and 10th Companies, came under Ork attack en route for Shedu. The Consecrator’s strike cruiser, Heritor of Ages, was set upon by the Ork Kill Kroozer Growler, a vessel that according to Departmento Tacticae advisers should have been operating near the Jericho Reach. The Consecrators’ vessel was caught by surprise as it exited the warp on the outskirts of the Slinnar Drift to take a stellar reading and correct course, its sensors blinded to the entirely opportunistic and completely unpredictable ambush. Though it managed to escape after inflicting severe damage on the Growler, the Heritor of Ages was crippled and after a week, all hands were forced to abandon ship. It is believed that the 3rd Company is now operating in the Slinnar Drift, though if this is the case its time must surely be limited for there are not known to be any life-sustaining worlds there other than Shedu. How long the Consecrators can remain effective and operational in such conditions is a matter of conjecture, and several other Chapters have launched missions to locate them, thus far without success.
 
-59
-
 <!-- page 61 -->
 
 #### CREATING A CONSECRATORS CHARACTER
@@ -1656,8 +1540,6 @@ An Imperial Navy long-range patrol has reported detecting the Heritor of Ages on
 ## ANGELS OF REDEMPTION
 
 The Angels of Redemption are a Second Founding Dark Angels Successor Chapter, and their name is known across the length and breadth of the Imperium. The Chapter has taken part in numerous wars, earning laurels for themselves and by extension, their fellow Successors. But there exists a darker side to the Angels of Redemption. While all of the Unforgiven Chapters have been known to go “off mission” on occasion, leaving a war zone to pursue the spoor of the Fallen, the Angels of Redemption have done so to the great detriment of ongoing war efforts. Several wide-ranging conflicts have been entirely lost due to Chapter withdrawing its companies at the height of hostilities, most notoriously in the case of the Defence of Gatlinghive, which fell to an Ork horde when the Angels of Redemption abandoned it to its fate. Just as the Chapter’s glorious deeds are well known amongst the peoples of the Imperium, so their less valorous ones are known to other Imperial forces. On several occasions, such forces have declined aid from the Chapter, preferring, it would seem, to take their chances against a foe than risk abandonment at the height of a war. While normally most Chapters stay aloof of such considerations, even other Battle-Brothers are known to be suspicious of those of the Angels of Redemption, and such tensions have led to low-level conflict between the Chapter’s brethren and those of other Chapters.
-
-60
 
 #### CREATING AN ANGELS OF REDEMPTION CHARACTER
 
@@ -1681,15 +1563,11 @@ Character Creation: Angels of Absolution characters are created according to the
 
 The Kill-team is called upon to investigate a report from one of the Angels of Redemption frigates that a group of Consecrators has been sighted on the world of Credos. Ordinarily, the matter would be referred to conventional Space Marine forces, but Credos is a world targeted for Deathwatch intervention. When the Kill-team reaches Credos, the world is swarming with Tyranid creatures in the last stages of stripping its biomass away, sucking it up into the bloated bio-harvesters wallowing in orbit. Though no sign of the lost Battle-Brothers is found, the opportunity to study the process by which the Tyranids strip a world is too vital to miss. It may even be possible to poison the harvesters by inserting toxins into the oceans of rendered bio-gruel they are slurping into orbit via their horrific, questing feeder tubes.
 
-61
-
 <!-- page 63 -->
 
 ## Blood Angels Successors
 
 The Blood Angels Legion was known to have sired at least five Second Founding Successors—the Angels Encarmine, Angels Sanguine, Angels Vermilion, Blood Drinkers and Flesh Tearers. The division of the Legion was achieved largely according to the dictates of the Codex Astartes, for the Blood Angels were not too proud to follow the example set by their brother Legion, and in the aftermath of the loss of their Primarch considered there to be far greater issues to overcome than how the Chapters should be organised. In the immediate aftermath the Blood Angels and their Successors were afflicted with a great sense of loss, grieving for their fallen Primarch, but it was only later that the so-called “Flaw” began to make itself known. Over the following centuries, the instances of Battle-Brothers being overcome by visions of their Primarch’s death began to increase, until the Chapters were forced to address the problem through the ministrations of the Sanguinary Priests and the establishment of the Death Company. For a while, the Blood Angels and their Successors believed themselves rid of the Flaw, and although they would never entirely overcome their grief, they looked to the future for the first time in centuries. It was only much later, after subsequent foundings had been raised from the Blood Angels’ gene-stocks, that the full enormity of the Flaw became known. The later the founding, it appeared, the more severe the Flaw the Battle- Brothers exhibited. At least two laterfounding Blood Angels Successors —the Exsanguinators and the Flesh Eaters—are thought to have succumbed so utterly to it that they ceased to exist entirely. Even those Successors who have largely contained the Flaw stand on the verge of destruction, their Battle-Brothers lapsing into psychosis at the very slightest of provocation. Because of the tragic Flaw that the Blood Angels and their Successors share, the Chapters are linked to one another in a manner quite unlike other First Founding Chapters and their descendents. To the Blood Angels and their Successors, the death of the Primarch Sanguinius is not some distant legend, but a very real memory that lives on in the psyche of every one of his sons, and threatens to overwhelm him in times of great stress. This shared heritage bonds the Chapters to such a degree that an attack on one is regarded as an attack on all, a crime that every one of the Sons of Sanguinius will rally together to punish.
-
-62
 
 ## FLESH TEARERS
 
@@ -1715,8 +1593,6 @@ Character Creation: Lamenters characters are created according to the rules give
 
 Misfortune appears to follow in the wake of a Lamenters Chapter PC, and while the Kill-team is undertaking a mission, the vessel it is travelling on suffers a series of minor but disturbing warp drive disturbances. Other members start to fear that the fate that overtook the Lamenters at Falon’s Lament is rearing its head again. The Lamenters Battle-Brother will be forced to seek the spiritual guidance of the Chaplains, undertaking a series of redemptive deeds in order to cast off his evil fate. At the conclusion of the deeds, he is purified; perhaps earning a bonus Fate Point or shedding any Corruption Points he may have accrued, at the GM’s discretion.
 
-63
-
 <!-- page 65 -->
 
 #### DESIGNER’S NOTE
@@ -1726,8 +1602,6 @@ Players and GMs may note that the DEATHWATCH Rulebook contains two Chapters (the
 ## BLOOD DRINKERS
 
 The Blood Drinkers display all the outward signs of having overcome the worst aspects of the Flaw, and while the Chapter still maintains a Death Company it appears that far fewer of its Battle-Brothers fall to the so-called “Black Rage.” To all appearances, the noble brethren of the Blood Drinkers have attained a level of control and perfection exceeding even that of their Progenitor Legion. Appearances, however, are deceptive. The Blood Drinkers have attained their current level of control over the Red Thirst not by denying it or controlling it, but by surrendering themselves to it. Every one of the Chapter’s rituals and observances are based on the consumption of blood, and often in massive quantities. The source of the blood used in these ceremonies is unknown, as is the form the rituals take. It is probable that the blood is drawn from the Battle-Brothers’ own veins, or perhaps from slain predators whose qualities the brethren covet. In some quarters however, it is whispered that the blood is offered, unwillingly, by captives, fallen enemies or even by innocents. None have witnessed the Blood Drinkers’ sanguinary rites, not even their brethren amongst the other Blood Angels Successors, and they go to great lengths to conceal them from any and all outsiders. While the Blood Drinkers may appear to have attained control over the Flaw, it is just as likely that they have doomed themselves in other ways, and their future is just as uncertain as that of the remainder of the Blood Angels Successors. The Blood Drinkers came to the Jericho Reach at the close of 816.M41, mere months before the first tendrils of Hive Fleet Dagon struck the world of Castobel. Some say the Chapter was drawn to Castobel by the scent of blood, the two companies of Battle-Brothers taking up residence in the highest spire of Hive Ibellus and fortifying it as for a protracted siege. It was not long before the Tyranids struck, and when they did, the Blood Drinkers were waiting. Alone of all Castobel’s hives, Ibellus stood firm against the billionstrong horde, the noble, almost beatific Battle-Brothers manning the walls and setting such an example for the hive militias that it is said that men sang with joy as they fought, knowing that they could never fail. It was only later that
-
-64
 
 #### CREATING A BLOOD DRINKERS CHARACTER
 
@@ -1749,15 +1623,11 @@ Character Creation: Knights of Blood characters are created according to the rul
 
 The Kill-team is despatched to intercept a Traitor Legion force reportedly operating on the outskirts of the Magog system. When it arrives, it transpires that the force has been misidentified and is in fact a group from the Knights of Blood Chapter. Before the Killteam can decide how to respond to the situation, an archenemy force attacks a nearby Imperial outpost, and the Knights of Blood divert to aid the Imperials. The Kill-team is now faced with the choice of either aiding the outcast Space Marines against the Traitors, or in effect aiding the Traitors against their erstwhile Battle- Brothers. As if this situation weren’t fragile enough, what if one of the Kill-team’s Battle-Brothers was, unknown to his fellows, one of the Knights of Blood?
 
-65
-
 <!-- page 67 -->
 
 ## Imperial Fists Successors
 
 According to most versions of the Codex Astartes, the Imperial Fists Legion only sired two Second Founding Successors, although some versions claim that three or more were created from their gene-stock. The Imperial Fists Legion was never an especially numerous formation, and must have suffered huge losses during the calamitous battles of the Siege of Terra. Furthermore, the Battle of the Iron Cage, a world-siege fought against the Iron Warriors Traitor Legion soon after the Horus Heresy, accounted for many more. As a consequence, the Imperial Fists Legion could only be sub-divided three or four times, creating the Imperial Fists, Crimson Fists and Black Templars Chapters. Aside from the Legion’s low numbers, there is no known reason why the Imperial Fists should not have sired many more Successor Chapters. Perhaps due to its low numbers, it took the Adeptus Mechanicus geno-tithes far longer to build a viable stock from which future Successors could be built. It appears to be the case that relatively few Imperial Successors were created in the early foundings, with more appearing in later ones as stocks of viable gene-seed proliferated. While the gene-seed of some Chapters, notably the Blood Angels and the Space Wolves, has proven to be deficient in some manner (even when the deficiencies spell other benefits) the Imperial Fists’ gene-stock has remained free from mutation. While two of the Chapter’s zygotes have ceased to function, the remainder remain strong and pure, and a stable source for the founding of future Chapters. Unlike the Successors of many other Progenitors, the Imperial Fists and their Successors are in some cases quite different from one another, especially in the case of the two Second Founding Chapters. When the Legion was split into Chapters, Battle- Brothers of different viewpoints joined different Chapters. Those for whom loyalty to the Primarch was all formed the basis of the Imperial Fists Chapter; those unable to accept the constraints of the Codex Astartes became the Black Templars; and those who wished to embrace the codex and forge their own destiny became the Crimson Fists.
-
-66
 
 Subsequent Foundings of Imperial Fists Successors have been created according to one of these traditions, with the newly created Chapter venerating the Primarch Rogal Dorn, and following the example set by one of the three Second Founding Chapters. Which of the three Chapters’ traditions a newly created Successor will follow depends very much on the manner in which it was created. Sometimes new Chapters are led by a cadre of officers seconded from their Progenitor until such a time as they have established their own body of experienced leaders: if such leaders were drawn from the Black Templars for example, the newly created Successor might follow that Chapter’s traditions closely. Alternately, a new Chapter might be created using not the Progenitor’s gene-stocks, but those of another Successor. This process will stabilise some characteristics and eliminate others so that the essential characteristics of the source are transmitted to a new generation of Successors.
 
@@ -1779,8 +1649,6 @@ Having returned from duties reinforcing his home world’s already impregnable d
 
 The Hammers of Dorn are a later founding Successor Chapter sired from the gene-stocks of the Imperial Fists. Exactly which founding the Chapter was created in is not known for sure, though most signs point to a later one. The Chapter exhibits a veneration of Rogal Dorn that is quite different from that practiced by other Imperial Fists Successors, taking their pride in their Primarch way beyond the norm. The Chapter teachings of the Hammers of Dorn invest a great significance in what they perceive as the rivalry between their Primarch and that of the Ultramarines, even going so far as to extend this rivalry to the present day. The Chaplains of the Hammers of Dorn teach that their Primarch is especially favoured in the eyes of the Emperor, for he stood by his father’s side during the darkest days of the Horus Heresy. Guiliman and his descendents, these Chaplains preach, cannot lay claim to such a proud deed, for the Ultramarines were fighting against the Word Bearers Traitor Legion on the other side of the galaxy when the Siege of Terra reached its conclusion. The Hammers of Dorn therefore hold that their Primarch as the pre-eminent son of the Emperor, even going so far as to regard the Ultramarines and the Primogenitor Chapters as somehow lacking. For the most part, the Ultramarines maintain a stoic disregard for what they see as the Hammers of Dorns’ somewhat unbecoming, and undeserved self regard. To date, the two groups have not actually engaged in honorific combat, though tensions often simmer just below the surface when they encounter one another. While the Hammers of Dorn maintain a non-violent rivalry with the Ultramarines and their Successors, they hold a very real hatred for the Word Bearers Traitor Legion. By all accounts, this situation arose when the Hammers of Dorn took it upon themselves to prove their superiority to the sons of Guiliman by taking on their rivals’ ancient foes. Since then, the Hammers of Dorn have fought the Word Bearers on many occasions, to the extent that they have come to regard them as especially hated foes in their own right. The Hammers of Dorn maintain a combat doctrine not unlike their Progenitors, with a particular focus on heavy units. They make extensive use of Devastator and Terminator Squads, as well as Vindicator siege tanks and Dreadnoughts, eschewing speed and manoeuvrability in favour of firepower and protection. The Chapter’s involvement in the Achilus Crusade has focused on the worlds known as the Blood Trinity, where the Hammers of Dorn have pursued, without recourse to the crusade’s high command, a series of raids against the forces of the archenemy holding the region. In all probability, the Hammers of Dorn are seeking to ascertain the truth of the rumour that the Word Bearers Traitor Legion is active in the area, pursuing their well-known hatred of this particular enemy. The Chapter recently fought a void-duel against the notorious Carnage-Class Cruiser Black Grail, though they came off the worse in the engagement and were forced to withdraw, much to their chagrin. The Chapter’s forces are currently refitting Karlack, and are by all accounts nearly ready to head out in search of their foes once more.
 
-67
-
 <!-- page 69 -->
 
 #### CREATING A HAMMERS OF DORN CHARACTER
@@ -1796,8 +1664,6 @@ During a mission to combat the forces of the Ruinous Powers in the Cellebos Warz
 ## SUBJUGATORS
 
 The Subjugators are an Imperial Fists Successor Chapter thought to belong to the Twenty-third or Twenty-fourth Founding. The Chapter is based on the world of Xenax in Solar Segmentum, and has the honour of defending the eastern marches, guarding against enemy invasion towards Holy Terra. In addition, the Chapter has significant obligations with regards to the defence of the Cadian Gate, and so most of its duties are split between operations in these two regions and it is rarely encountered further afield. In temperament, the Battle-Brothers of the Subjugators are known to be unrelenting in their prosecution of the enemies of Mankind, always attacking with overwhelming force and eschewing many of the more subtle arts of war. Their methods are uncompromising, often resulting in not only the destruction of enemy forces but the total devastation of all resources and assets, ensuring that he may never return to plague the Imperium again. When called upon to deliver worlds captured by the enemy, the Subjugators have often taken such extreme methods that nothing of the worlds themselves remains to be liberated, and as such, even the most desperate of Imperial Commanders would hesitate to request their aid against an invader. On several occasions, the Subjugators have ousted an occupying force only to purge the formerly oppressed population, leaving little behind them to rebuild. The Subjugators follow the traditions of the Imperial Fists in many regards, especially in the veneration of Rogal Dorn, but in other ways they share a lot in common with the Black Templars. They exhibit a similar zeal to hunt down and destroy utterly all potential threats to the Imperium, although
-
-68
 
 Character Creation: Subjugators characters are created according to the rules given in the DEATHWATCH Rulebook, and those presented for Imperial Fists on page 48. In addition, the following points apply. Righteous Subjugation: The Subjugators exhibit a mixture of the martial prowess of the Imperial Fists and the righteous zeal of the Black Templars. They use the rules for Imperial Fists in all cases, with the exception that they use the Solo and Squad Mode Abilities of the Black Templars. SUBJUGATORS ADVENTURE SEED
 
@@ -1821,8 +1687,6 @@ DEATHWATCH characters are absolute monsters compared to the average Acolyte in t
 
 Because many of the Imperial Fists Successors are quite different from one another in temperament, and also because several are fleet-based formations with no permanent base of operations, centuries can go by without the various Chapters crossing paths. In order to maintain at least some links, the Imperial Fists and their Successors hold a semi-regular gathering called the Feast of Blades, in which each of the Chapters in attendance selects a champion, who competes in trials of arms against the champions of each of the others. The combat is a highly ritualised (and generally non-lethal) affair, and is fought according to ancient duelling traditions until, after many days, a single champion is declared the victor. Winning the Feast of Blades earns both the champion himself and his Chapter great honour, and many individual rivalries between champions have developed over the years. At least twelve Chapters are known to regularly attend the Feast of Blades, though on occasion war and other duties preclude more than a handful from the gathering.
 
-69
-
 <!-- page 71 -->
 
 concern that the vile xenos might infiltrate in ever greater numbers to the Calixis Sector and beyond by way of vessels passing through it. The Ordo Xenos petition the Deathwatch and a Battle-Brother is despatched to aid the Inquisitor’s servants in the investigation. •The Deathwatch discover that a senior servant of the Imperium has been compromised by contact with a xenos race, perhaps becoming infected by a Tyranid bio-form or even some previously unknown species. The target has returned to the Calixis Sector, and a single Battle-Brother has been despatched to hunt him down. The Battle- Brother must make contact with the Ordos Calixis, but may quickly become embroiled in the conspiracies and internecine conflicts that beset the sector.
@@ -1832,8 +1696,6 @@ concern that the vile xenos might infiltrate in ever greater numbers to the Cali
 The DEATHWATCH game has a ready-made way for integrating DARK HERESY characters, and that is the Tower of Brass at Watch Station Erioch. Here, the servants of the Inquisition reside, and the missions and agendas of the Deathwatch and Inquisition are coordinated. While most of the Deathwatch’s combat operations are simply too dangerous or specialised for non-Space Marines to take part in, DARK HERESY characters that have reached the level of the ASCENSION supplement are ideal, and can bring a whole new dimension to DEATHWATCH games. Introducing an ASCENSION-level PC into DEATHWATCH addresses a particular quirk of the setting—that of gender. Space Marines are highly archetypal figures, the warrior knights of the 41st Millennium, and although a vast range of character-types exists within their ranks, from the savage Space Wolf to the secretive Dark Angel, they are exclusively male. However, that is not to say that players wanting to play a female character should feel left out. Any of the ASCENSION- level characters can be female, and there are plenty of reasons one might be attached to a Deathwatch Kill-team, potentially for an extended series of missions. In particular, an Inquisitor could essentially lead a Kill-team on a number of missions, hunting down known xenos targets, slaying traitors, recovering xenos artefacts and all manner of similar tasks. Furthermore, the DARK HERESY supplement BLOOD
 
 OF MARTYRS contains the Adepta Sororitas career, allowing players to roleplay an archetype every bit as singular as the warrior-knight. Having a zealous Battle Sister assigned to serve alongside a Deathwatch Kill-team provides a huge range of roleplaying and interaction opportunities, and the sister has access to a range of abilities that the Space Marines do not. The Battle-Sisters and Battle-Brothers each have abilities that should compliment each other well.
-
-70
 
 ## BRINGING DEATHWATCH INTO ROGUE TRADER
 
@@ -1851,8 +1713,6 @@ DEATHWATCH AND DARK HERESY
 
 The psychic powers rules presented here offer an alternate interpretation to those found in DARK HERESY, but are intended to offer a complementary alternative rather than replace them. So how do the rules here work with DARK HERESY material if you wish to import one to the other? Psychic Techniques and Psychic Powers are considered the same for all purposes, meaning that Resistance (Psychic Powers) also functions against Psychic Techniques, and vice versa. Psy Rating is Psy Rating. The two crossover exactly. Anything that increases a power threshold in DARK HERESY, decreases Psy Rating in DEATHWATCH. A rough guideline is that for every 4 pts of increase in threshold, lower the psy rating by 1. Talents or other abilities that allow a bonus to Power Rolls (such as Discipline Focus) instead add to Focus Power Tests. Each +1 bonus to a Power Roll translates to +5 to the Focus Power Test. Those wishing to convert material over from the DARK HERESY line will find that any of the psychic powers found there can be represented by taking a themed psychic discipline and its ancillary powers as appropriate psychic techniques centred on it. •Untouchables: An Untouchable reduces the Psy Rating of any psyker (within 5 metres) by 5. All other rules for Untouchables are unchanged. •Sorcerers: The rules for Sorcery (see DISCIPLES OF THE DARK GODS) remain unchanged except that any use of a sorcery power add +5 per Psy Rating to any rolls on the Psychic Phenomena chart on an Unfettered Power, and +10 per Psy Rating to any rolls on the Psychic Phenomena chart on a Pushed Power. Sorcerers gain +4 Psy Rating rather than +3 when they Push. •Daemons & Warp Entities: Creatures with the Daemonic or Stuff of Nightmares Trait always use their powers at Unfettered level only, and whilst they may generate Psychic Phenomena from the powers they employ at the GM’s discretion, they are never adversely affected by them or suffer Perils of the Warp.
 
-71
-
 <!-- page 73 -->
 
 ## JOINT OPERATIONS IN YOUR CAMPAIGN
@@ -1868,8 +1728,6 @@ Andrea is playing an Ordo Xenos Inquisitor in a DEATHWATCH campaign. She has an 
 ## The Compact of Verronus
 
 The formation of the Hadex Anomaly in M40 wreaked warp-fuelled devastation across the Jericho Reach, and even the Deathwatch was not immune to the foul echoes of its birth. In the years that followed, the Ordo Malleus and the Deathwatch frequently allied as they struggled to avoid being consumed by the tide of Chaos spilling forth from the malignant Anomaly. Documented joint operations included the Belissar Suppression and the Hundred Nights Eclipse. Named for the capitol world swallowed by the Anomaly (and suspected of being its origin), The Compact of Verronus recognizes the severe taint of Chaos across the Reach. Under this agreement, the handful of Ordo Malleus Inquisitors in the Reach often provide advisors to the Deathwatch during Acheros Salient Missions.
-
-72
 
 <!-- page 74 -->
 
@@ -1890,8 +1748,6 @@ he DEATHWATCH Rulebook provides a solid foundation on which players can create i
 –Rogal Dorn, Primarch of the Imperial Fists T
 
 his section includes a variety of options to help flesh out your Space Marine character. Deeds are designed to show reasons why your Battle-Brother was selected to be in the Deathwatch. Each presents some background information on the past exploits of your character as well as potential “hooks” for the GM to use as they enter service in the Deathwatch. Unlike the Background Packages, however, not all of these options are based on the Chapter the character comes from. Although there are some Deeds based on the Chapter, others based on actions that Battle-Brothers from any chapter could accomplish, deeds of valour in battle, and even deeds that have partially ostracised or hindered the character’s life in the Chapter. Some of these mark pivotal moments in the life of the Space Marine and others are talents or gifts. Regardless, all of these will add depth to the character.
-
-74
 
 Along with background to use for the role-playing aspect of your character, these packages also grant the Space Marine abilities, characteristic upgrades, or skills. Some also grant the character bonuses during the character creation process, so it is recommend that a package be chosen as an early part of the creation process if one will be used. Not all of the packages come with simple bonuses, some have additional disadvantages in the form of characteristic reductions, modifiers to skills, and more. The 41st Millennium is a dark and dangerous place, even for the vaunted forces of the Space Marines.
 
@@ -1931,8 +1787,6 @@ Apply all of the following changes to your character: Skills: Gain Demolitions a
 
 Chapter: Dark Angels Cost: 300 xp When the Emperor left Terra in search of the Primarchs, the first he found was Lion El’Jonson, Primarch of the Dark Angels. From that day, the Dark Angels have held a sacred place in the history of the Imperium and in the vaunted ranks of the Space Marines. Though many mistrust the secrecy of the Chapter, none question the Dark Angel’s ability to fight the foes of the Emperor. Few Dark Angels know the truth of their Chapter’s dark secrets. The Battle-Brothers chosen for the Dark Angel’s elite 2nd Company are known as the Ravenwing, and they are granted some limited knowledge of their Chapter’s enigmatic past. To be chosen for the Ravenwing is a great honour, for only a trusted Dark Angel with great mental fortitude is selected to join their ranks. Occasionally, members of the Ravenwing are chosen to be seconded to the Deathwatch. Often, this is done specifically in order to widen the search for the Fallen, perhaps in response to rumours or hints that the Fallen are present in a region near to a particular Watch Fortress or Watch Station.
 
-75
-
 <!-- page 77 -->
 
 Those Dark Angels entrusted with these secrets and placed in a Deathwatch Kill-team must balance their solemn oaths to the Deathwatch with their special duty to their Chapter. On more than one occasion, a Dark Angel has taken leave of his Kill-team under mysterious circumstances. Some of these Dark Angels never come back, whilst others who do return to the Deathwatch are silent and haunted by what they have found.
@@ -1940,8 +1794,6 @@ Those Dark Angels entrusted with these secrets and placed in a Deathwatch Kill-t
 #### EFFECTS:
 
 Apply all of the following changes to your character: Characteristics: You gain +3 Willpower. Skills: You gain the Deceive and Forbidden Lore (Dark Angels) Skills as Advanced Skills. Talents: You gain the Rival (Inquisition) and Talented (Drive [Ground Vehicle] or [Skimmer/Hover]) Talents. Insanity Points: You gain d10 Insanity points as the knowledge that you are now Unforgiven shakes the foundations of your faith. Squad Mode: Should evidence of The Fallen come across your path, you must make a Difficult (–10) Willpower Test or immediately follow the lead even if it means leaving squad mode or leaving Kill-team members behind. If you are the leader of the Kill Team, the test is considered to be Challenging (+0) instead of Difficult.
-
-76
 
 #### USES FOR CHAPTER DEEDS
 
@@ -1983,8 +1835,6 @@ You opponent almos t had yo u pi nned when you manage d a su dden rever sa l and
 
 Wh en the duel be ga n, you charged your op pone nt and ove rwhe lmed him in a matter of mo me nts. You gai n the Ri val (Dark Ange ls or Spac e Wo lves) an d Sw ift Attack Tal en ts.
 
-5
-
 You have fought one of these duels against a member of the Dark Angels or Space Wolves. The traditional rules were used for your fight, and you were asked to take on one of their best fighters. Roll below for the result of your duel. You may add +1 to the die roll if you have the Assault Marine Speciality.
 
 #### EFFECTS:
@@ -1995,8 +1845,6 @@ Roll 1d5 and apply all of the corresponding changes to your character from Table
 
 CHAPTER: Storm Wardens Cost: 200 xp The Cleansing of Vigil is a grim tale of success among the Storm Wardens Chapter. It has proven to be a testament to their resolve and ability in purging the planet’s surface of the foul xenos race known as the Slaugth as well as a reminder of what happens when they fail to adhere to sound combat doctrine. Many Battle-Brothers of the Storm Wardens were lost in the bloody series of battles beneath the dead world’s surface, and though the majority were unranked Battle-Brothers, there were many veterans lost as well. Those that survived, rose up to take their place after some of the most intense close-range fighting the Chapter has dealt with in its history. Many of these veterans have scars to show and tales to share with new recruits and they are often revered as the Chapter “elders” who have been blessed with surviving that incident. Those who survived the Cleansing of Vigil carry the scars inflicted by the “Maggot Men.” The acidic fluids that ooze from the bodies of the Slaugth have done damage to both their bodies and armour, though in most cases Space Marine and Machine Spirit have come out stronger as a result. These survivors are ever-vigilant to any signs of the Slaugth and know how best to combat them. The knowledge gained by their encounters has been actively sought by the Deathwatch and the Machine Spirits of their armour seek retribution for the damage done to them.
 
-77
-
 <!-- page 79 -->
 
 #### EFFECTS:
@@ -2006,8 +1854,6 @@ Apply all of the following changes to your character: Skills: You gain a +10 bon
 ## KEEPER OF WAYS
 
 Chapter: Ultramarines Cost: 300 xp At the end of the Horus Heresy, the Imperium had been torn apart in the bloodiest fighting it had seen in its fledgling history. From the ashes of the rebellion emerged the beginnings of the Imperium in its present form and the reformation of the Space Marine Legions. Shifting from the monstrous size of the original Legions to more manageable Chapters to prevent the devastating acts of the Heresy from happening again, Roboute Guilliman presented the Codex Astartes to the Imperium and to the remaining Primarchs. Though some like Rogal Dorn initially rejected the highly dogmatic (and, in his view, somewhat inflexible) doctrines, they were eventually accepted by all the Legions.
-
-78
 
 The Codex provides the tactical basis for the Space Marines and to a great extent the rest of the military forces of the Imperium. The Codex Astartes has been the foundation of Space Marines tactics for ten millennia, and while not all the Chapters follow the Codex to the letter, they all acknowledge the sound principles it contains within its pages. As an inheritor of Guilliman’s gene-seed, the Codex resonates with Ultramarines at a level that only they and their successors can understand. It is as much a part of their daily existence as the air that they breathe or the armour that they wear. No matter what situation they are in, they are able to find an application of the Codex that helps them master the difficulties and prevail. It is noticeable, however, when another Chapter’s methods are being used that the genetics sons of Guilliman are reluctant to abandon the perfection of their Primarch’s work.
 
@@ -2043,8 +1889,6 @@ Cost: 500 xp Despite the xenos activity in the auxiliary salients, the Acheros S
 
 The Deathwatch has collected many reports of the lost souls on Vanity, owing to the large proportion of Space Marines serving on the cursed planet. One of the most-repeated cautionary tales dates to the first years of the Crusade, from Battle-Brother Kervael of the Raven Guard. His account describes recognizing his own voice issuing the cryptic warning: “The empire that was has come again.”
 
-79
-
 <!-- page 81 -->
 
 #### EFFECTS:
@@ -2058,8 +1902,6 @@ Cost: 300 xp The Tau Expansion on the coreward side of the Crusade has not yet s
 #### EFFECTS:
 
 Apply all of the following changes to your character: Talents: You gain the Talented (Silent Move) Talent. Missions: The Space Marine gains a bonus of +10 Kill Markers and +1 Renown for every completed assassination or stealth-based mission objective.
-
-80
 
 ## ORPHEUS SALIENT: GHOST SHIPS
 
@@ -2095,8 +1937,6 @@ Cost: Free In the course of duty as a Space Marine, it is inevitable to be wound
 
 Apply all of the following changes to your character: Gear: The character starts with two best-craftsmanship cybernetic implants. This may not be a Servo Arm, Servo Harness, MIU, or Augur Array. Fate Points: Reduce your starting number of Fate Points by 1 to reflect the horrible wounds you survived.
 
-81
-
 <!-- page 83 -->
 
 ## Valorous Deeds
@@ -2114,8 +1954,6 @@ Apply all of the following changes to your character: Skills: You gain Command a
 ## DEFENSIVE GENIUS
 
 Cost: 200 xp All Space Marines are fully versed in the art of war. From weapons training to basic squad tactics to battalion and largescale conflicts, every Battle-Brother is trained to be a warrior, a tactician, and a leader. While many strive to be as balanced as possible in their application of the Codex Astartes, some find that they are gifted with one aspect of it. Examples of this are even manifest in the Primarchs, with Rogal Dorn being known for his knowledge of fortifications and how to breach them and Jaghatai Khan for his extensive use of hit and run tactics.
-
-82
 
 Those who specialise bring an additional level of skill to specific mission objectives and are often assigned to spearhead operations aligning with their speciality. You are one such Space Marine, an expert in the methodologies of squad-based defence and tactics. You have the defensive measures of the Codex Astartes etched in your brain and are able to implement them quickly out on the battlefield. You also have a knack for learning new ways of conducting defensive measures and are able to implement those once learned. Your expertise has landed you in some of the toughest vanguard and rear guard operations of your Chapter and has always allowed you to emerge with victory. Battle-Brothers in the Deathwatch of the Jericho Reach who are recognized for their prowess at holding off enemy onslaughts frequently bear the numeral XV etched upon their armour. This mark honours the famous Fifteen of Midael, who died protecting the Watch Station from company of Chaos Space Marines.
 
@@ -2149,8 +1987,6 @@ Cost: 500 xp It is said that in order to improve, one must find others of greate
 
 Apply all of the following changes to your character: Characteristics: You gain +3 Weapon Skill. Talents: You gain the Counter-Attack Talent.
 
-83
-
 <!-- page 85 -->
 
 ## Speciality Deeds
@@ -2164,8 +2000,6 @@ Speciality: Apothecary Cost: 400 xp The passing of the gene-seed from the chapte
 #### EFFECTS:
 
 Apply all of the following changes to your character: Skills: You gain Scholastic Lore (Chymistry) as an Advanced Skill. If you already possess this skill, you may instead increase it by +10. Talents: You gain the Talented (Medicae) Talent. Kill Markers: If any Mission Objective involves the recovery or handling of Space Marine gene-seed, successful completion of this objective gains the Kill Team an addition +10 Kill Markers.
-
-84
 
 ## RIGHT PLACE, RIGHT TIME
 
@@ -2213,8 +2047,6 @@ Speciality: Techmarine Cost: 500 xp Due to ancient pacts between the Adeptus Mec
 
 Apply all of the following changes to your character: Talents: You gain the Electro-Graft Use Talent. Bionics: You gain one Common-craftsmanship bionic implant of choice.
 
-85
-
 <!-- page 87 -->
 
 ## Deeds of Disdain
@@ -2224,8 +2056,6 @@ It is rare that a Battle-Brother fails in his charged duties. When it does happe
 ## RECLAIMING THE LOST
 
 Cost:100 xp The Deathwatch is sometimes entrusted with great relics— ancient and revered weapons, armour, or other wargear. These relics are often linked to a specific Space Marine Chapter, either as an item forged by their artificers in the distant past or discovered during the Chapter’s long history. Relics such as these are only found in the hands of the most trusted and respected warriors, often forming an honour guard for the Chapter Master (or Watch Commander, in the case of the Deathwatch). Rarely, these relics can be lost during the bedlam of war. Some of these lost relics are simply hidden or locked away, awaiting to be found once more by the Adeptus Astartes. Worse, however, some of these relics are taken by the foes of the Imperium as trophies or placed into the hands of an enemy champion. Whatever the true fate of such a relic, it is a matter of great concern and dishonour for a Space Marine to have been involved with its loss. Often, the Space Marine is charged by his superiors with a sacred quest to recover the relic and reclaim his honour. The quest offers a possibility of redemption, though such quests are never easy; the Space Marine must perform great deeds of valour and courage, and will many times face incredible odds and extremely dangerous opponents along the way to his goal. Accomplishing the task of reclaiming the relic for his Chapter or the Deathwatch is worthy of legend, and much honour will be accrued to the Battle-Brother who succeeds in cleansing his shame.
-
-86
 
 #### CREATING A RELIC
 
@@ -2253,11 +2083,7 @@ Apply all of the following changes to your character: Characteristics: You suffe
 
 Cost: 300 xp Since the First Founding, the Space Marines have stood as the shining examples of the ideals of Humanity. The pure gene-seed gift bestowed on them by the Emperor enabled them to be seen for their amazing virtues and hold humans to that standard. Over the course of the last ten millennia following the Horus Heresy, subtle changes in the gene-seed have begun to emerge in some of the Chapters. Though some are subtle (such as the loss of the Betcher’s Glands in the Imperial Fists) and others are potentially devastating (such as the Red Thirst of the Blood Angels), most are not experienced by the entire chapter initially. Most changes slowly find their way into the gene-seed matrix. While the Apothecaries strive to keep the seed as pure as possible, it is a losing battle to keep them 100% pure as they are transferred from host to host. Following particularly brutal engagements with Renegade and xenos forces, Chapter Apothecaries make a routine screening of all the Battle-Brothers involved to ensure their gene-seed’s continued viability. When a mutation or alteration is found, the Chapter will often provide that Space Marine with an opportunity to help the Apothecarion’s research what can be done to reverse the process or at the very least stop its progress. As long as the Space Marine stays within his Chapter, his secret is safe. Should the knowledge of a mutation be made known outside the Chapter, it is possible that the entire Chapter could be brought under scrutiny.
 
-87
-
 <!-- page 89 -->
-
-88
 
 #### EFFECTS:
 
@@ -2297,8 +2123,6 @@ Damien’s character Palarius and his Kill-team have just saved the world of Ava
 
 Through role-playing and amassing great glory and renown, Jim’s character Sylarn (a Battle-Brother of the Dark Angels Chapter) has just been inducted into the Deathwing. As a reward for this achievement, entrance into the Dark Angel’s inner circle, the GM allows him to now take the Deathwing Distinction (combining the Master of Secrets, Chosen of the Chapter and Forbidden Lore Marks of Distinction).
 
-89
-
 <!-- page 91 -->
 
 #### DISTINCTIONS AND TALENTS
@@ -2312,8 +2136,6 @@ The GM can create a new Distinction by taking one or more of the Marks of Distin
 #### EXAMPLE
 
 The GM wants to create a Distinction for Andrew’s character Tartus as a reward for slaying a vile Greater Daemon of Slaanesh in single combat. The Distinction must have at least one Mark of Distinction but can have up to three. He chooses the Marks of Distinction Angel of Death (1000 xp), and Enduring Name (500 xp). Combining these he creates a new Distinction which he dubs Daemon Slayer for a cost of 1500 xp which Andrew can then buy for his character.
-
-90
 
 ## Marks of Distinction
 
@@ -2353,8 +2175,6 @@ Cost: 600 xp The Deathwatch and the Inquisition are inextricably intertwined and
 
 Cost: 400 xp Space Marines do not rule worlds or peoples in the way of kings and planetary lords, nor do they watch over such places if beyond the dominance of their Chapter. Sometimes, however, a Battle-Brother will earn an honorary title if he saves a world or aids a people, giving him unique rights and privileges. This Mark of Distinction is tied to specific world or group of people chosen by the GM when he creates the Distinction. Thereafter, whenever the Battle-Brother deals with these people or operates on this world he will be granted the deference of a great king. This is largely a role-playing effect, however, when appropriate the Battle-Brother can add +10 to any Tests in which his honorary title would give him an edge, as determined by the GM.
 
-91
-
 <!-- page 93 -->
 
 #### MIGHTY LINEAGE
@@ -2368,8 +2188,6 @@ Cost: 1000 xp Sometimes a Battle-Brother will achieve a deed so great that it be
 ## COMBAT MARKS
 
 These Marks of Distinction reflect the warrior spirit and skill at arms of the Adeptus Astartes covering their legendary feats of combat and their years of hard won battle experience. They are held by true champions of the Imperium, warriors with few peers and almost without equal on the battlefield; those that have mastered the art of killing and honed their abilities to superhuman levels.
-
-92
 
 #### ANGEL OF DEATH
 
@@ -2403,8 +2221,6 @@ Cost: 1000 xp The boltgun has a sacred role in the training and life of a Space 
 
 Cost: 1000 xp Space Marines are gifted warriors and excel in both ranged and melee combat in all its forms, but even among their exalted ranks there are those whose abilities are breath-taking to behold and verge on the preternatural. A Master of Blades is such an individual, having gained great distinction for themselves through countless feats of melee combat. They can do things with a blade, axe or bludgeon that few could even hope of aspiring to. When taking this Mark of Distinction the GM chooses a type of melee weapon for the Battle-Brother to excel at, either Chain, Power or Force (see DEATHWATCH page 154). He then chooses two weapons of that type (i.e., if he selected Power Weapons as the type, he could choose Astartes Power Sword and Astartes
 
-93
-
 <!-- page 95 -->
 
 Power Fist, for instance). Whenever the Battle-Brother wields a weapon from those chosen in his Mark of Distinction he can choose to change his fighting style each round and switch his weapon’s normal profile with that of the other chosen weapon (i.e., a Battle-Brother with the above chosen weapons could, when wielding an Astartes Power Sword, choose to count it as an Astartes Power Fist or visa versa at the start of any of his turns).
@@ -2416,8 +2232,6 @@ Cost: 1000 xp Space Marines train ceaselessly in many of the Imperium’s most p
 #### WEAKNESS AS STRENGTH
 
 Cost: 750 xp Battle-Brothers can fight on long after ordinary soldiers would have fallen in battle, their superhuman frames pushing them on to do the Emperor’s work even as fatigue, wounds or toxins work against them. When a Battle-Brother survives such trauma repeatedly he becomes even more hardened to it and can turn the weakness of blood loss or torn flesh into raw determination, driving him on against the foe. Whenever a Battle-Brother with this Mark of Distinction is reduced to 3 Wounds or less he adds +2 to both his Strength Bonus and his Toughness Bonus. In addition, while reduced to 3 Wounds or less, in any turn in which he suffers a level of Fatigue (regardless of its source) he may re-roll a single Weapon Skill, Ballistic Skill, Strength or Toughness Test (or Skill Tests based on these Characteristics). Both of these abilities last for as long as the character remains at 3 Wounds or less, or until they are slain.
-
-94
 
 ## DETERMINATION MARKS
 
@@ -2455,15 +2269,11 @@ Cost: 500 xp During their many missions and forays into enemy territory Battle-B
 
 Cost: 750 xp While most Battle-Brothers within the Deathwatch will only experience battle as part of a Kill-team, there are times when knowledge of larger combat tactics is required. Those that excel in such areas gain both greater experience and develop an intuitive understanding of the tides of war and how armies move and fight on the battlefield. A Battle- Brother with this Mark of Distinction has proven himself no only an able commander but to have an instinctive understanding of commanding and controlling combat formations and using combined arms tactics. He gains adds an additional 3 points to the Kill-team’s Cohesion and a +10 to any Command and Tactics Skill Tests when in the role of the squad leader. Perhaps of greater value is that when in command of the Kill-team he also provides excellent fire direction against their foes allowing every Battle-Brother under his command (including himself; Battle-Brothers must be in Squad Mode to benefit) to inflict an additional point of damage per attack against Hordes with either ranged or melee weapons.
 
-95
-
 <!-- page 97 -->
 
 #### UNSHAKABLE
 
 Cost: 600 xp Fear is largely a foreign emotion to the Adpetus Astartes, a weakness of lesser men that must be covered by what they see as courage and determination. For a Space Marine there is only duty, and the perils of combat or the horror of battle are but shadows straining against its blazing light. Some of the galaxy’s terrors, however, have the ability to bend even the minds of the Adeptus Astartes, their cursed warp-spawned forms cracking reality and battering the sanity of all mortal creatures. A Battle-Brother who faces these maddening foes will sometimes come away stripped of even these unnatural fears and become truly unshakable. A Battle-Brother with this Mark of Distinction suffers no ill effects from Fear at all (see page 277 in the DEATHWATCH Rulebook for details on Fear and its effects on Space Marines). In addition, the mindbreaking nature of his foes is also lessened and he is better equipped to deal with such horrors that defy reason. As such, whenever he would suffer Insanity Points (from any source) the total is halved (round down).
-
-96
 
 #### WATCHER
 
@@ -2501,8 +2311,6 @@ The Deathwing is the name of the First Company of the Dark Angel Chapter, and li
 
 The Storm Wardens have a history of proud heroes and mighty warriors, men who have proved themselves both in the challenging arenas and on the battlefield. These heroes are recorded in the great Lexicon Heroicia within the Chapter’s Librarium, which is carefully maintained by the Chief Librarian. A Storm Warden who can trace his lineage and his Gene-seed back to one of these heroes can, if he, too, proves himself, gain the mantle of Tempest Blade; skilled duellists and excellent melee combatants. If he can make a name for himself and prove his greatness a Tempest Blade may even earn a place in the Lexicon Heroicia, though usually only by the manner of his death. To earn this Distinction a Battle-Brother must be a member of the Storm Wardens Chapter and have won at least three single combat challenges against a foe more skilled or powerful than himself. Cost: 1500 xp Marks of Distinction: Master of Blades (Power Sword, Thunder Hammer), Mighty Lineage.
 
-97
-
 <!-- page 99 -->
 
 ## War on All F ron ts
@@ -2518,8 +2326,6 @@ As if t he sheer n umbers involved in the cru sade wer e not sta ggering c enoug
 Of cou rse, not a ll of the c rusade’s resources are draw n from t he Calixis to Sector, f an intol or to do erable dr so would ain. Indiv subject it idual reg iments ar e raised for servic e in the R Cad each from ia and Mo worlds rdia, rou as far ap ted throu art as gh the Je richo-Ma w Warp G ate and never hea from la rd from a sgun pow gain. Oth er packs er mater to orbita iel, l defence batteries , is produ ced acros im s dozens possibly of sector complex s accordi requisitio ng to an ning syst em involv ing an a rmy of s cribes alm In tr ost as la uth, the rge as th Imperium e crusade is so va itself. st, everyd ay existen ce so ha rsh and i ts power systems structure of admin s so strat istration ified and and prod its uction so convolute d that eve n plainly d evident f iscounted acts are w in favou ilfully ig r of obeyi nored or ng order s, doing o ne’s duty and not invoking the wrath of the ov erseers.
 
 Blessed is the slav e who lea rns to lov e the lash .
-
-98
 
 <!-- page 100 -->
 
@@ -2545,8 +2351,6 @@ It is likely that some of the advances a Battle-Brother receives as part of taki
 
 When a Battle-Brother takes an Advanced Specialisation he gains a special ability in the same way as he gains a special ability at Rank 1 when he chooses his normal specialisation. This special ability works like a talent or trait and adds a new special rule to the character, reflecting specialised training or some other perk of taking the Advanced Specialisation. Unlike standard Specialities, Advanced Specialities always provide the same special ability (rather than offering a choice), once again reflecting their specialised nature. Players do not pay a separate experience cost for these abilities as they are included in the cost of taking the Advanced Specialisation itself.
 
-99
-
 <!-- page 101 -->
 
 ## Deathwatch Black Shield
@@ -2556,8 +2360,6 @@ When a Battle-Brother takes an Advanced Specialisation he gains a special abilit
 –Excerpt from the Castigation of Mentheus, M36 (redacted) F
 
 or a Space Marine, the icon of their Chapter is more than just a marking on their armour and their banners. The Chapter icon is a sacred symbol of all that their Chapter stands for, a mark of all the proud history that can be traced back to the Chapter’s very founding. During the initiation of a Space Marine, the receipt of a shoulder guard decorated with the Chapter icon marks their formal acceptance into the Chapter and only is given amid the most binding and terrible oaths to protect the Chapter’s honour even unto death. To wear the Chapter icon is a subject of intense pride for a Space Marine, and to deface or obscure it is treated as a heinous crime. It is said by some that traitors prove themselves to the Ruinous Powers by spurning their Chapter Icon and the Imperial Eagle as evidence of their willingness to turn their back on their Primarch and the Immortal God-Emperor of Mankind. However, among the ranks of the Deathwatch there are warriors that bear no Chapter mark. Where the other Battle- Brothers proudly display their Chapter’s heraldry, the right pauldron of these warriors shows only featureless black. Only the silvered skull of the Deathwatch marks out the allegiance of these “Black Shields,” who shun the company of other Space Marines until the time of battle is nigh. Such warriors are unique to the Deathwatch and even there are regarded as figures of ill omen. By ancient tradition, a Space Marine with his heraldry obscured may present himself before a Watch Commander and petition for admittance to the Deathwatch. He may not be questioned or pressed to divulge anything about his origins, all such information having been ritually obliterated by the removal of his Chapter’s mark. The Black Shield is a Space Marine without a Chapter, an individual that has severed himself from the very things that defined him as a Battle-Brother of the Adeptus Astartes.
-
-100
 
 What little passes between the Watch Commander and the supplicant is kept forever secret between them, but it is uncommon for the Black Shield to reveal more than bare details of his name and basic training. The Watch Commander is fully within his rights to refuse entry, but will seldom do so. The Deathwatch is a Chapter open to all Chapters, and for those of no Chapter it offers a path to atonement for any willing to undertake it. A lifetime spent guarding the outer reaches against the alien threat will perhaps earn a Black Shield the right to be interred in the tombs of the fallen in a great Watch Fortress one day. In this way, in death at least, the Black Shield can reforge the bonds of brotherhood he once chose to sever. Black Shields are rare individuals; a Watch Commander will normally see only perhaps a handful in his lifetime. No two share the same motivation for taking up the Black Shield, and speculation as to their motives follows them wherever they go. One universal trait is clear among Black Shields: a fierce determination to expunge their past through service in the Deathwatch. They maintain a gruelling penitent’s regime of prayer and self-castigation between training exercises to harden themselves for the battles ahead. In battle they fight without consideration for their wounds or the perils of the battlefield to achieve the Kill-team’s goals. No Space Marine fights recklessly, always knowing their own worth in the great struggle against the enemies of mankind. When recklessness and even self-sacrifice are called for a Battle- Brother is without hesitation and has no fear of putting himself in harm’s way. A Black Shield will think nothing of placing himself as bait in a trap or drawing enemy fire. The Black Shield does not seek personal glory through his actions and will do nothing to imperil those around him, but he always stands ready to give his life if circumstances call upon him to do so. In his own mind he is already dead, and his life only has value in how it may best serve the Deathwatch. The origins of a Black Shield can vary greatly. Some may be the sole survivors of their Chapters with all of their Battle-Brothers lost to war, disaster or the irreversible deterioration of their gene-stock. With no other Chapter organization left the survivor joins the Deathwatch to mark his final years, the saga of his Chapter is over and now it only remains for him to fill his ending with purpose. To do so in the guise of a Black Shield is an act of pious humility
 
@@ -2575,15 +2377,11 @@ Requirements: Rank 1 Cost: Free
 
 Advance Cost Type Prerequisi tes Aw ar eness 800 S — Carouse 200 S — Clim b 40 0 S — Co nc ea lmen t 800 S — Co ncealm ent +10 800 S Concea lment Dr ive (any ) 800 S — Intimi date 400 S — Li tera cy 200 S — Lo re: Co mm on (Ad eptus Astart es) 400 S — Lo re: Co mm on (Impe rium) 400 S — Lo re : Co mmon (War) 400 S — Search 40 0 S — Si lent Mov e 800 S — Silent Mov e +10 800 S Silent Mov e Sp eak La ngua ge (an y) 20 0 S — Su rvival 800 S — Sw im 200 S — Trade (a ny ) 400 S — Am bi de xtrous 1000 T Ag 30 Astartes Weapo n Spec iali sation 1500 T Si gnat ur e Ge ar Sound Constitu tion (x3 ) 1000 T —
 
-101
-
 <!-- page 103 -->
 
 #### BLACK SHIELD SPECIAL ABILITY: UNKNOWN WARRIOR
 
 Black Shields are often grimly determined to work smoothly together with their Battle-Brothers in the Deathwatch. A Black Shield Space Marine gains the following benefits: The Black Shield Advances replace the Space Marine’s Chapter-specific advances. His normal Space Marine, Speciality, and Deathwatch Advance options remain unchanged. The Black Shield Space Marine may benefit from a Chapter-specific Squad Mode ability even if he is not of the Chapter in question. The Black Shield Space Marine possesses no Chapter Solo Mode ability. He may use Codex Solo Mode abilities (Feat of Strength, etc.) as normal. The Black Shield is from an unknown chapter, who may have a wide variety of Attack Patterns and Defensive Stances. To represent this, the Black Shield may choose any one Attack Pattern and any one Defensive Stance from any other chapter (or even two different chapters). He gains this Attack Pattern and Defensive Stance and may use both as if he is a part of the chapter to which they originally belonged. The Black Shield should choose a new name for both the Attack Pattern and the Defensive Stance, as these are the tactics of a different (and unknown chapter). For example, “Pack Tactics” may become “Brotherhood of Steel.” This is purely to aid roleplaying and represent the fact that the Black Shield is from a different chapter—the mechanics of both abilities remain unchanged.
-
-102
 
 #### EXAMPLE
 
@@ -2605,8 +2403,6 @@ When a Battle-Brother chooses to become a Black Shield he is abandoning his Chap
 
 Part of being a Black Shield means keeping your Chapter and your origins a secret. During character creation a player choosing to play a Black Shield should choose an existing Space Marine Chapter or create a new one. The player and the GM should then create and agree on that Chapter’s Demeanour and which Specialities are available to a character from that Chapter. The Battle-Brother’s true Chapter will only be known to the player and the GM, though through the course of roleplaying it is possible the Battle-Brother might share his origins with some of his Kill-team (though this is far from common). Once the Battle-Brother has completed his redemption and is ready to join his Chapter once more (this is always the result of completing some role-playing event or an in game development and always determined by both the player and the GM), he may revert to his true Chapter and his in-game abilities may change (depending on the source of his original Chapter). The GM is the final arbiter of which abilities are granted or changed based on the Black Shield’s true Chapter.
 
-103
-
 <!-- page 105 -->
 
 ## Deathwatch Champion
@@ -2616,8 +2412,6 @@ Part of being a Black Shield means keeping your Chapter and your origins a secre
 –Extract from the Apocrypha of Eons, Verse XVIII D
 
 eathwatch Champions are among the mightiest of the Emperor’s Chosen. A Deathwatch Champion fears no alien monstrosity or xenos death machine, his skills and armaments the equal of anything the foe can bring to bear. His coming is an inspiration to his Battle-Brothers and a terror to his enemies, he is an all-destroying comet blazing across the battlefield in an arc of glory. A Watch Fortress will often have several Champions operating with different Kill-teams in a range of missions, their presence fortifying and exhorting their fellow Space-Marines to greater efforts against even the most deadly foes. A Space Marine in the Deathwatch may be elevated to the status of Champion by several means. Most commonly it is bestowed by a Watch Captain in recognition of a mighty feat of arms in battle. However Champions are also elevated on the strength of their longstanding courage and steadfastness, by the turn of the Emperor’s Tarot or by a common acquiescence of their Battle-Brothers. A Deathwatch Champion might already be a hero of great renown, a Battle-Brother long noted as being destined for great things. He might just as easily be a newly arrived Space Marine just beginning his Vigil and virtually unknown among the Deathwatch until he performs a feat so daring it demands the recognition of his peers. The celebrated Deathwatch Champion Arrestus, for example, was so elevated after his very first Killteam mission when he killed a bull Vorasaur single-handed. The Emperor chooses his own, and it falls to the Deathwatch to arm and train their Champions for the confrontations ahead without prejudice. The deepest armoury-vaults are opened and the most sacred vestments of war are brought forth to garb a newly-raised Champion. The most finely crafted power
-
-104
 
 armour of ceramite and adamantium is fitted to their body and heavily laden with purity seals and inscriptions praising their ultimate progenitor—the Emperor. Weapons of the most illustrious heritage are proffered for the Champion’s selection, from ancient and deadly chain blades with glitter teeth of mica to flashing Thunder Hammers and power fists once wielded by great heroes of the past. How to fight is the choice of the Champion himself but almost without exception they train and arm themselves for close combat. Hypno-indoctrination is redoubled to instill a subconscious understanding of a host of different alien species and their specific vulnerabilities. The finest combat masters of the Deathwatch will dedicate themselves to a Champion’s tutelage and their intensive instruction will include techniques drawn from the deepest mysteries of the Watch. The Seven Paths of Opening, for example, were learned from Officio Assassinorum operatives long ago and are only taught to a select few in greatest secrecy. The Seven Paths are a series of devastating blows any one of which will cripple an opponent and leave them vulnerable to a follow-up attack. The Thirteen Ways of Ending is the result of centuries of study and teaches the Champion thirteen fatal points that will kill any even vaguely humanoid xenos in a single blow. A Deathwatch Champion fights in concert with a select Killteam commonly chosen from his comrades prior to his elevation. The Champion will seek out and destroy the strongest foes under the cover of his Kill-team, demoralizing the enemy with his deadly skills and dominating the battlefield. He will loudly proclaim his desire for the enemy to send their best to face him and will never refuse a challenge, no matter the odds. Few enemies can battle the Champion as an equal and lesser foes are dispatched with contemptuous ease. With their Champion before them Space Marines become nigh unstoppable and their combined fury will shatter all but the stoutest defences. They will give no thought to retreat until the battle is won A Deathwatch Champion may fight on for decades in that guise, or endure for only a single engagement. It may be a Champion’s destiny to participate in a righteous purgation of xenos races beneath a dozen alien suns or to eliminate a single mighty enemy of sufficient stature to change the course of a war. Few Champions survive to eventually rejoin the ranks of their Chapter and of those that do most bear terrible wounds. Even through their death a Deathwatch Champion can serve a higher purpose. The Deathwatch will avenge a fallen Champion with a cold and dreadful determination. However strong the force needs to be more Kill-teams will be dispatched to retrieve the Champion’s geneseed and his battle gear. Should a fallen Champion prove
 
@@ -2651,8 +2445,6 @@ to strike to cause lasting damage and the maximum amount of pain. To reflect thi
 
 The Battle-Brother is skilled in incensing his foes in combat and goading them into making reckless attacks. As a Half Action the Battle-Brother may attempt to Distract any foe which can both see and hear him. The Battle-Brother then makes an Opposed Intimidation Skill Test against the foe who resists, using its Willpower. If the Battle-Brother is successful, the foe must spend its next turn either moving closer to the Battle- Brother or making an attack against him, favouring melee if possible. If the foe makes an attack with a ranged weapon it suffers a –10 to hit. The effects of Distract last for a number of rounds equal to the Battle-Brother’s Fellowship bonus. A foe may not be affected by Distract more than once during an encounter, and a foe that resists Distract may not be targeted again in the same encounter. At the GM’s discretion, enemies with the Machine or From Beyond Trait are immune to this effect. When this effect is used against a Horde, the Horde is affected as above. In melee, the Horde devotes its attacks against the Champion, suffering a –20 penalty to any attacks against any other target.
 
-105
-
 <!-- page 107 -->
 
 ## Deathwatch Chaplain
@@ -2663,8 +2455,6 @@ The Battle-Brother is skilled in incensing his foes in combat and goading them i
 
 n ordinary Space Marine Chapters, if such a term may be applied to such unique and diverse organizations, Chaplains are those appointed to minister to the spiritual well being of their brother Space Marines. As befits the spiritual leaders of such mighty warriors in battle, Chaplains lead from the front as awe-inspiring warrior priests, fighting wherever the fight is fiercest and praising the Emperor through the destruction of his enemies. They rejoice in the glorious act of war and exhort their Battle-Brothers to ever-greater deeds of bravery and devotion. Their stern demeanour and critical eye watches over every action of a Battle-Brother from his initiation to his last breath in service to the Chapter, ever alert for signs of a slackening in zeal or any wavering in belief. Above all, Chaplains remind the Battle-Brothers to honour the Primarchs and keep their faith with the Emperor. Chaplains are treated with awed respect by their Battle-Brothers, and in many Chapters it falls to them to choose which supplicants will undertake training to become Space Marines. During the trials of new recruits the Chaplains are the ones who inculcate the culture and values of the Chapter into them, as well as weeding out the spiritually weak and faithless individuals they find unworthy to become a Space Marine. The development and guidance of such super-human warriors is only entrusted to the wisest and fiercest members of the Chapter, mighty heroes that have demonstrated their own enduring devotion and uncompromising zeal on countless occasions. Chaplains are renowned for their sense of duty and responsibility to their Battle-Brothers, knowing that only through unshakeable faith can a Space Marine stand firm against the darkness.
 
-106
-
 Deathwatch Chaplains act in a similar role to those of other Chapters by acting as the spiritual leaders of Battle-Brothers undertaking their Vigil with the Deathwatch. However, the challenges facing a Deathwatch Chaplain are unique. The rigours of serving in the Deathwatch can be sorely vexing for Space Marines accustomed to the rigidly ordered life of their own Chapters. Long periods of isolation and privation await them, only punctuated by chaotic, often-desperate combat against wildly diverse enemies. The need to work alongside Battle-Brothers of other Chapters in the Deathwatch can be challenging in itself, particularly among those from Chapters with long-running rivalries and past antagonisms. Most of all, Battle-Brothers in the Deathwatch are exposed to horrible truths about the true threat of the xenos lurking just beyond the circle of the Emperor’s light. They will witness sights that can shake their faith to its very foundations and yet are often asked only to watch and report back on what they have seen. The corrosive poison of seeming impotence and frustration can drive Space Marines to insane acts of self-sacrifice in a hopeless effort to overcome star-spanning evils. A Deathwatch Chaplain must always stand ready to renew a Battle-Brother’s devotion when he falters, and to remind him of his duty and his vows when hope seems lost. On the most difficult missions a Deathwatch Chaplain will lead his Battle-Brothers personally to ensure that their fervour is directed squarely towards victory even if it comes at the cost of the sacrifice of the entire Kill-team. The fierce dedication of a Chaplain to his own Chapter usually makes them unsuitable to become Deathwatch Chaplains, although examples of such broad-minded individuals do exist. More typically, Battle-Brothers find their calling through apprenticeship to an existing Deathwatch Chaplain that has noted their unflagging zeal in pursuit of the alien. Once a Deathwatch Chaplain takes his vows he will seldom see his old Chapter again, instead giving himself entirely to the Long Vigil and the duties of the Deathwatch. A Deathwatch Chaplain must study extensively during their training. He must know the beliefs and values of a thousand different Chapters and their sometimescontradictory legends of the Primarchs by heart. A Deathwatch Chaplain must become not only a righteous warrior but also a scholar of the Primarchs and of Chapter histories originating in the very birth of the Imperium. Thus, when a Deathwatch Battle- Brother stands at the brink of despair or impotent rage, the
 
 <!-- page 108 -->
@@ -2674,8 +2464,6 @@ Chaplain will know the right liturgies and catechisms to speak, and which Chapte
 service to the greater glory of the Emperor. But Chaplains also teach that the time for prayers and worship is not only within the ancient stones of the Reclusiam but also on the battlefield. Here, where the roar of bolters is the loudest and where the fires of righteous fury burn the brightest, Space Marines can exercise their most sacred duty and give praise to the Emperor with the slaughter of His enemies. Chaplains are sinister and forbidding figures in battle. They wear macabre skull masks depicting the face of the Emperor mordant and their black power armour is heavily bedecked with icons and symbols of death. They wield the deadly Crozius Arcanum, both a rod of office and a lethal combat weapon. This righteous and most holy instrument symbolizes the importance of battle to Space Marines. It normally takes the form a heavily adorned power maul often topped with an Imperial Eagle or winged skull. Chaplains are among the Chapter’s greatest heroes and are invariably armed and armoured with the very finest wargear available. Chaplains are often recipients of the treasured Rosarius, a symbolic gift from Ecclesiarchy to express spiritual unity in spite of deep differences in creed. The most common form of the Rosarius is a Crux Terminatus richly embellished with gemstones and precious metals. Concealed inside it is a potent personal shield generator that symbolically bestows the blessed prayers of protection from the faithful for their champions to triumph in the battle against evil.
 
 Ad va nc e Co st Type Prerequisites Comm an d 200 Skill — Co mmand +1 0 200 Skill Command De ceive 20 0 Skill — In timi date 200 Skill — Intimi date +10 400 Skill Intimidate Intimi date +20 400 Skill Intimidate +10 Interrogation 20 0 Skill — Interrogation +1 0 400 Skill Interrogation Interr ogation +2 0 400 Skill Interrogation +10 Lo re : Co mmon (Ec clesiarchy) 200 Skill — Lore: Fo rbidde n (Trait or Leg ions) 400 Skill — Lo re: Forb idden (T ra itor Leg ions ) +10 40 0 Skill Lore: Forbidden (Traitor Legions ) Lore: Fo rb id den (t he Pri marchs )† 400 Skill — Lo re: Fo rbidden (the Primarchs) +10† 400 Skill Lore: Forbidden (the Pri marchs) Lore: Forbidde n (the Primarchs ) +20† 400 Skill Lore: Forbidden (the Primarchs) +10 Lore: Sc ho lastic (Im peri al Creed) 20 0 Skill — Lore: Schola st ic (Lege nd s) 400 Skill — Lore: Scho last ic (Le gend s) +10 40 0 Skill Lore : Schola stic (Le ge nds) Ai r of Aut hori ty 800 Ta lent Fe l 30 Ca ll to Ve ngeance 80 0 Tale nt Fe l 40 Go od Reput at ion (Adeptus Astartes) 20 0 Talent Pe er (Astart es), Fel 50 Ha tred (Any) 500 Tale nt — Ic on of Du ty‡ 1500 Talent — Peer (As ta rtes) 500 Tale nt Fel 30 Sc ou rge of Heret ic s 1500 Tale nt — †New Ski ll Gro up ‡N ew Tal en t
-
-107
 
 <!-- page 109 -->
 
@@ -2693,8 +2481,6 @@ Deathwatch Chaplains gain a Crozius Arcanum, a Skull Helm, and a Rosarius as sta
 
 Erioch’s Reclusiam houses its most sacred relics in a depository known as the Sterling Reliquary. Its massive silver doors secure thousand of relics floating in illuminated stasis columns. Some of these items date back further than the Great Crusade, but each one’s history has been meticulously detailed and is displayed with it. Such artefacts include: •The Banner of Ho’Tsun: This golden heraldry was the personal standard of Balthazar Ho’Tsun, an early Master of the Watch on Erioch. The details of Ho’Tsun’s final Mission remain shrouded in mystery, but the strange patterns of scorch marks on his preserved banner are said to be from that confrontation. • The Shattered Pauldron: The iconography has been meticulously scoured from this shoulder plate, but its blank and fractured slate serves as a warning that no one is beyond corruption. The pauldron’s history scroll contains many sections blotted out in midnight ink, but the first line reads: “May this blank emblem serve as a reminder that a moment of weakness can erase millennia of valour.” •The Lightning Heart: This fractured crystal formation dates thousands of years before the Achilus Crusade. It is said that only a single Battle-Brother survived the encounter which felled the xenos terror whose dead core floats on display.
 
-108
-
 #### CHAPLAIN SPECIAL ABILITY: FEARSOME PRESENCE
 
 Space Marine Chaplains are a fearsome sight on the battlefield, their skull faced helmets proclaiming their rank and instilling fear in their foes. In many ways a Chaplain represents the heart and soul of a Space Marine Chapter and carries the indomitable will of the Adeptus Astartes with him so that he might strengthen the resolve of his Battle-Brothers while breaking the spirit of his enemies. The Chaplain adds a bonus point to the Kill-team’s Cohesion, and the Chaplain may perform a special Oath if he is the Kill-team’s leader. The Chaplain gains the following Talents: Fearless, Hatred (Choose one), and Litany of Hate.
@@ -2709,7 +2495,7 @@ Chaplains are the spiritual advisors of a Chapter as well as those responsible f
 
 <!-- page 110 -->
 
-109
+
 
 <!-- page 111 -->
 
@@ -2720,8 +2506,6 @@ Chaplains are the spiritual advisors of a Chapter as well as those responsible f
 –Extract from the Book of Armaments Verse IX A
 
 Space Marine Dreadnought is a towering engine of destruction; a lethal war machine equipped with devastating weaponry and powered limbs with the strength to literally tear opponents apart in close combat. They make deadly opponents combining the firepower of a battletank with the mobility of an armoured warrior. A Dreadnought is fully capable of striding through a veritable firestorm thanks to its thick adamantium armour and is often used to lead assaults or boarding parties with terrifying effect. Dreadnoughts excel in any kind of close, deadly fighting where their bulk, speed and power can demolish bulkheads or punch through obstacles to maintain momentum. Only truly monstrous opponents like Tyranid Carnifexes or Eldar Wraithlords can stand against a Dreadnought with any hope of success. Lesser foes can only flee or die before these fantastic, flame-gouting colossi of destruction. A Dreadnought is more than the sum of its weapons and armour thanks to the ferocity and fighting skills of the venerated Space Marine hero that pilots it. Each Dreadnought bears one of the Old Ones, a mighty Battle-Brother who has suffered grievous wounds in past battles and been saved by interment in a life-support sarcophagus. Within this armoured coffin the Old Ones’ flesh is preserved by amniotic fl u i d and his mind linked with mechanical senses that allow him to perceive the world around him. The decision to preserve a fallen Battle-Brother in this way is not lightly taken, and it is a great honour to be deemed worthy to continue the Emperor’s battles. The creation of a Dreadnought is a matter of great ceremony for the Chapter, marking the rebirth of the Old One into the Emperor’s
-
-110
 
 service once more as a fighting warrior, albeit with metal limbs and a fusion reactor for a heart. Dreadnoughts are among the most ancient technologies to be found on the battlefields of the 41st millennium, with revered examples dating back to the legendary days of the Great Crusade and the Imperium’s Founding. A Chapter’s Dreadnoughts are among its holiest relics of a bygone era, living links in the great chain of history that binds its members together and spans the millennia since its founding. They are walking icons for their Battle-Brothers who will fight more furiously than ever in their presence. Beyond this inspirational effect the wisdom and experience of an Old One is a mighty weapon in its own right. A Dreadnought has learned the enemies’ ways in countless previous engagements such that every trick and stratagem is laid bare. As an icon on the attack or a bulwark on the defence a Dreadnought is of incalculable value to any commander bold enough to heed the Old Ones advice and place it in the forefront of the action. Dreadnoughts are incredibly difficult to stop. Their armour is proof against most handheld weapons and the battle-cunning of the Old One pilot ensures they are seldom exposed to heavy weapons fire. Even the occasional lucky hit made with tankkilling power struggles to find purchase on the adamantium hide of a Dreadnought and normal tank-assault techniques are virtually suicidal. Normally, only complete destruction of the life-support sarcophagus will kill the pilot and bring the machine to a halt. If a Dreadnought should be laid low in combat it is considered a terrible stain on the honour of the Chapter for it not to recapture the wreckage so that the Dreadnought can be painstakingly reconstructed later.
 
@@ -2737,8 +2521,6 @@ It is a rare and valued Kill-team that is accompanied by a Deathwatch Dreadnough
 
 Requirements: 0 Fate Points, Renown 60+, Must have performed a great deed, may not be a Librarian Cost: 5000 xp
 
-111
-
 <!-- page 113 -->
 
 ## BECOMING A DREADNOUGHT
@@ -2752,8 +2534,6 @@ When a Battle-Brother becomes a Dreadnought, the following effects apply: The Sp
 #### DREADNOUGHT ARMOUR AND WEAPONS
 
 Dreadnoughts cannot use normal armour and weapons like other Battle-Brothers. When a Dreadnought is created it is sealed in armour plates that take the place of his power armour and each of his arms becomes a hard point which may mount a weapon. A Dreadnought character may choose a single weapon system for each of his arms from the following: Right Arm: Assault Cannon, Heavy Bolter, Twin-linked Lascannon, Multi-melta, Plasma Cannon or Missile Launcher Left Arm: Dreadnought Close Combat Weapon (comes with an under-slung Storm Bolter, Melta Gun, or Heavy Flamer) or Missile Launcher.
-
-112
 
 The GM may allow Dreadnought characters to mount different heavy or basic weapons and add additional armour plating in special circumstances or for special missions.
 
@@ -2789,8 +2569,6 @@ Having a Dreadnought in a party can be both a blessing and a curse for any Kill-
 
 The GM may also allow a player whose character has died to have his character come back as a Dreadnought while also making up a new Battle-Brother. In this way the player has both a Dreadnought character and a normal character and can choose which one to use before each session ensuring that he has a character appropriate to the mission and also that he doesn’t feel left out or limited in situations where a Dreadnought would be of little use. Dreadnoughts can also be useful plot devices for the GM and can be used to link campaigns together. For instance, if the Kill-team is completely destroyed and the players must all make new characters, the GM could have one of its members come back as a Dreadnought to join the new Kill-team, bringing with him knowledge and valuable links to existing plot lines. It is important to note that Dreadnoughts are highly valued and respected, and any Space Marine Chapter (including the Deathwatch) will go to great lengths to recover any Dreadnought (particularly the sarcophagus containing the warrior himself ) from the battlefield.
 
-113
-
 <!-- page 115 -->
 
 ## Deathwatch Epistolary
@@ -2800,8 +2578,6 @@ The GM may also allow a player whose character has died to have his character co
 –Deathwatch Epistolary Zoshan Firehand of the White Scars S
 
 pace Marine Chapters rigorously screen all their potential recruits for signs of mutation. One of the most important roles of Apothecaries is to test neophytes during their selection and the implantation of the organs that turn them into a Space Marine. The slightest physical deviation is grounds for termination, but the rare instances of psychic mutation mark a candidate as worthy of special attention. The Chapter’s Librarium is charged with the responsibility of monitoring and developing psychically active recruits. Psychic talent is both a great gift and terrible curse. Only a handful of those with talents survive their training and indoctrination. They must contend not only with the rigours undergone by all Space Marines but also a thousand invisible foes ready to feast on their soul. Every moment is spent walking at the edge of precipice where a single slip will send the recruit tumbling into damnation. A moment’s weakness can be all a daemon needs to slip in and possess a nascent psyker. The toughened flesh of a Space Marine makes him a highly desirable host, as it is capable of containing the ravening energies of a daemon for an extended time. Some Librarians encounter warp entities during their initiation that follow them for the rest of their lives like jackals, always alert for a chance to strike when the Librarian’s defences are down. Monstrous, warp-based parasites are also drawn to the bright light of a vulnerable soul until the recruit learns enough
-
-114
 
 to mask their presence. Some, like the insectile Psychneuein, use the psyker’s mind as a place to breed. Others, such as the dreaded Dominators, take over their victim’s own power and twist it to their ends with horrifying results. The focus and selfdiscipline necessary to overcome such terrors must be learned quickly or not at all as any member of the Librarium will not survive long unless they can protect themselves. Among psykers, as among the other recruits, the weak and vulnerable are mercilessly culled. To leave them alive would be to put everyone around them in the most dire peril imaginable. Should a recruit survive the many trials before him, he joins a small and very select band even among the elite Space Marines. The indomitable strength of will required to hold the horrors of the warp at bay and wield its power marks out a truly exceptional warrior amongst the Emperor’s Finest and those initiated into the Librarium are destined to win great renown. In most Chapters Librarians are keepers of the Chapter’s lore and its deepest mysteries, acting as advisors and visionaries to its Master and his Captains in any decision of import. The members of a Chapter’s Librarium, from the lowest ranked to the very highest, have skills as battlefield psykers mated to fearsome personal ability that make them resources of incomparable value to the Chapter. Increasing duties within the Chapter often constrain higherranking individuals from taking extended Vigils with the Deathwatch. Consequently those at the lowest rank of the Librarium—that of Lexicanium—most commonly complete Vigils. Nonetheless, it is rare but not unknown for individuals to unlock powers through their experiences during their Vigil that raise them to the rank of Codicier or even Epistolary while still in the watch. Others return to the Deathwatch later in their lives in response to a personal request from the Watch Commander, to finish some matter first unearthed in their formative years or simply because they have come to believe the threat of the alien deserves special attention. Such renowned individuals hold a high rank within the Deathwatch and are liable to be consulted on all major undertakings. Their powers of precognition offer an opportunity to rend the veil on potential outcomes and they have ways to uncover hidden knowledge that would be unreachable by the other means.
 
@@ -2819,8 +2595,6 @@ An Epistolary can overcome the most potent alien psyker coven or protect his Bat
 
 Ad vanc e Co st Type Prerequisites Command 400 S — Lore: Forbidde n (Xenos ) 400 S — Lo re: Forbid den (X enos) +1 0 400 S Lore: Fo rbidden (Xenos) Lore: Fo rbidden (Xenos ) +20 400 S Lo re: Forbidde n (Xenos ) +1 0 Lo re : Forb idde n (Mutants) 400 S — Lo re : Fo rb idde n (Mutants) +1 0 400 S Lo re: Forbidde n (Mut ants) Lo re : Forbidde n (Mut an ts ) +2 0 400 S Lore: Fo rbidden (Mutan ts ) +10 Lore: Forb idde n (B la ck Library ) 800 S — Ps yc hi c Powe r (x2) Va ries † T Vari es † Sound Co nsti tuti on (x2 ) 1000 T — †S ee Deathwatch Chapte r VI: Ps yc hic Powe rs; no te tha t these advances are the only way to gain the spec ial psyc hic po wers listed be lo w.
 
-115
-
 <!-- page 117 -->
 
 the operation and purpose of things made by alien hands (or their equivalent) even long past their extinction. On many occasions looking at past relics has prevented future disasters by correctly predicting the resurgence of an alien threat at a specific site or by revealing a key weakness that can be used to bring about their doom. Such prolonged exposure to xenos also places particularly stringent demands on an Epistolary. The gradual insinuation of alien thoughts and concepts into the Librarian’s mind is an ever-present peril that must be guarded against. Every piece of knowledge won can bring with it the seeds of potential destruction in the form of memetic trap or a psychic poison. Any psychic contact with an alien mind, living or dead, can bring with it a subtle corruption, a tiny chink in the Epistolary’s mental armour that opens him to further attack. Against these perils the Epistolary must match the power of his will and he must maintain a blinkered mind always closed to new concepts and alien designs. He must master his own mind and know it always to be his own, uninfluenced and pure to the end.
@@ -2837,8 +2611,6 @@ Deathwatch Epistolaries gain a force weapon and a psychic hood as standard issue
 
 Deathwatch Librarians excel at countering and combating xenos pykers and alien witches, subverting their powers and breaking their will with a single thought. By the time a Battle-Brother attains the rank of Epistolary he has become a true master of psychic warfare and has learnt well the strengths and weaknesses of the alien mind and how best to exploit them. This ability gives the Battle-Brother an edge whenever he uses his psychic powers against a xenos foe, be it a cursed Eldar, bloodthirsty Ork or hated Tau. This ‘edge’ equates to a bonus to all damage caused by psychic means (including damage inflicted by force weapons) equal to the Battle-Brother’s Willpower Bonus. This bonus damage is only ever added once, regardless of the amount of psychic damage caused or the number of dice rolled. In addition to this extra damage, the Battle-Brother is also more adept at defeating the alien will and so gains a +10 to all Opposed Willpower Tests to use psychic powers on xenos.
 
-116
-
 #### NEW PSYCHIC POWERS
 
 The following two new psychic powers are only available to Battle-Brothers who have taken the Epistolary advanced specialisation. They are Telepathy powers, though they do not require any prerequisites and can be purchased by an Epistolary character for the experience points indicated.
@@ -2853,7 +2625,7 @@ Cost: 1500 xp Action: Half Opposed: No Range: 5 metre radius x PR Sustained: Yes
 
 <!-- page 118 -->
 
-117
+
 
 <!-- page 119 -->
 
@@ -2864,8 +2636,6 @@ Cost: 1500 xp Action: Half Opposed: No Range: 5 metre radius x PR Sustained: Yes
 –Forge Master Ecuman on presenting the blade Bloodcry to Watch Captain Karmal A
 
 Techmarine who wins sufficient renown may eventually be raised to the honoured rank of Forge Master. A Forge Master oversees the manufacture and maintenance of Deathwatch armaments of all kinds in a particular Watch Fortress, from Kraken bolt rounds to planet destroying Killships. A Forge Master must also deal with all manner of xenotech captured by Kill-teams on their missions, studying, categorizing and determining its potential value or threat. A Forge Master is commonly a close confidant of the Watch Commander and acts as central cog to the functioning of the whole Watch Fortress and its associated Kill-teams. To achieve such heights, the Techmarine must have demonstrated tremendous skill in the arts of the forge as well as the arts of war. Not all Techmarines show a great asperity with alien technology; indeed many find it repugnant in the extreme. This is seen as no barrier to them becoming a Forge Master in its own right; many Forge Masters are trenchant conservatives that hate all things xenos. However, a Forge Master must grasp the tainted paths of alien technology on some level so that they can ultimately dispose of its malevolence successfully. Examples of xenotech might include anything from individual artefacts that can be returned to the Watch Fortress to monumental engines that must be examined in situ on some alien world or ship. By working closely with Inquisitorial representatives of the Ordo Xenos, it is the Forge Master’s lot to pass judgment on the artefacts he surveys. He must decide whether some element of the alien science he sees may be blessed by the Omnissiah despite its unfamiliar guise, or
-
-118
 
 whether the foul taint of the xenos is so perniciously woven into an artefact’s very fabric that it must be destroyed. The slow, often painstaking process of examination can take years of effort to determine the fate of a single artefact and its lessthan-certain results can be the subject of great argument between individual Forge Masters. Over the millennia several pieces of “rediscovered” technology derived from the study of xenotech have been incorporated into Deathwatch wargear and even into the munitions of the Imperium as a whole. However, some Forge Masters always remain sceptical and will only ever grudgingly accept any form of xenotech into their armouries. More radical Forge Masters are prepared to exploit new ideas without waiting for the results of a full investigation, incorporating xenotech into their own creations with little concern for the fears of others. Each Watch Fortress incorporates extensive manufactoria for the production of weapons and armour. Within sweltering, flame-lit halls a lone Forge Master controls potentially hundreds of mono-task servitors and artisan savants as they hammer relentlessly, shaping new weapons of war. Monstrous crucibles of molten metal swing silently overhead, ready to tip their glowing contents into moulds and formers. Sparks fly from electro-welders and grindstones as the work continues without cease. Not all Forge masters are bound to a single Fortress, and some travel endlessly between Watch Fortresses and stations dispensing their knowledge, learning what they can from their fellows and assisting Kill-teams in the field. Whether in a Watch Fortress or out on a mission, the Forge Master’s position is one of the gravest responsibility. Kill-teams rely on the quality of the Forge Master’s work in environments where a single dud bolt round or a faulty vox receiver can bring disaster. The maintenance and supplication of machine-spirits is a matter of the greatest import and the Forge Master maintains records of every piece of equipment under his charge, including the Techmarines assigned to maintain it and a history of past rituals undertaken to keep it functional. The greatest joy of a Forge Master is in the crafting of magnificent armour and weapons for the Deathwatch. While servitors can wield hammers and stoke furnaces, and Techmarines can attend to the maintenance of guns and ships, it takes the touch of a true master of the machine cult to build something anew. The chain blades made by a Forge Master will cleave through the toughest alien flesh and the unquenchable fires of their plasma weapons burn forever hot and true. The most famous Forge Masters are often sought out by the greatest heroes of the Deathwatch, who desire a weapon worthy to carve a legend.
 
@@ -2895,8 +2665,6 @@ The Battle-Brother is adept at manufacturing weapons, armour and countless other
 
 Advance Co st Type Prerequisites Trad e (Forge Master) † 400 S — Tr ade (F orge Maste r) +10† 400 S Trade (Forge Master) Tr ade (F orge Master) +20† 40 0 S Trade (Forge Master) +10 Ar mo ur-Monge r 50 0 Talent Techmarine El ectrical Succo ur 1000 Ta lent Techmarine Ener gy Cache 12 00 Talent Tech marine Fe rric Summons 12 00 Talent Ferric Lure, Techmarine Lumi nen Bl as t 10 00 Ta lent Techmari ne Ma chinator Array 1000 Talent Techmarine Soun d Consti tuti on (x2) 10 00 Ta lent — Ta lent ed (Te ch -use ) 50 0 Talent — Talent ed (Security) 50 0 Ta lent — Ta le nt ed (Lo re: Forbid de n) 500 Tale nt — Th e Fl esh is Wea k 4 1000 Talent Th e Flesh is Weak 3 †N ew Ski ll Gro up
 
-119
-
 <!-- page 121 -->
 
 ## Deathwatch Keeper
@@ -2906,8 +2674,6 @@ Advance Co st Type Prerequisites Trad e (Forge Master) † 400 S — Tr ade (F o
 –Excerpt from Watch Commander Rekin Vao’s questioning of a supplicant prior to their elevation to Keeper K
 
 eepers appear most prominently on Watch Fortresses where their imposing figures bar entry to areas placed off-limits to ordinary Battle-Brothers, and stand sentinel over the captured xenos imprisoned within their walls. Even an Inquisitor may not pass a Keeper without special remit from the Watch Commander. Keepers occupy positions of the most solemn trust as guardians of the holy and the most profane objects in the care of the Deathwatch. They fulfil sacred duties that in other Chapters would more commonly be undertaken by Librarians, Apothecaries or Techmarines, but among the ranks of the Deathwatch such specialists are too few and their tasks too many for this to be practical. Instead these burdens are undertaken by Battle-Brothers that have served the watch across many decades’ Vigils. Keepers are entrusted with all manner of things important to the Deathwatch—everything from alien prisoners to the space ships carrying Kill-teams across the void. A Deathwatch Keeper is first and foremost a veteran Space Marine, an extremely capable warrior with many long years of service. Within many Watch Fortresses, Keepers are equipped with ceremonial weapons and armour to make their status clear to all. They are often armed with tall powered glaives, double-handed chain blades or even incredibly ancient las-lances. Richly embroidered robes cover their armour, save for their helm and shoulder guards. Their helms bear the Imperial Eagle or the icon of the Deathwatch, cunningly wrought into their faceplates. Beneath their robes their power armour is of the earliest and most hallowed marks, hailing from the days of the Great Crusade. Their armour and weapons are heavily inscribed with esoteric sigils and catechisms in High Gothic.
-
-120
 
 The rank of Keeper is only offered to Battle-Brothers with a long and unblemished record in the Deathwatch. If accepted the supplicant Space Marine must undertake a lengthy period of prayer and fasting before they present themselves before the Watch Commander and his most trusted advisors to be put to the question. A long and gruelling trial ensues as the Watch Commander, with the assistance of his Librarians, drills deep into the psyche of the supplicant. Great temptation will come before a Keeper many times in his duties and the Watch Commander must determine that every last fibre of his being is totally loyal to the Emperor and the Deathwatch. Not all Space Marines pass the test. Some are destroyed by it and descend into madness. In a few cases the questioning reveals flaws so deep and pernicious that they must be destroyed before their hidden malice can spread to others. Others might show no hint of treachery in their character but lack the steely determination to give the Watch Commander certainty that it will always remain so. Only if the trial is passed and the Watch Commander thoroughly satisfied by the unshakeable loyalty of the supplicant will they be raised to the rank of Keeper. In a solemn ceremony the newly-appointed Keeper undertakes the most binding and terrible oaths to forever guard the secrets he has been entrusted with. Finally the Watch Commander locks a special piece of armour, a silvered vambrace known as a Clavis, around the right forearm of the new Keeper, symbolically and practically binding him to the additional duties he has pledged to undertake. A Clavis is a marvel of Dark Age Technology that links itself directly to the Space Marine’s nervous system and monitors his vital signs.
 
@@ -2920,8 +2686,6 @@ Ad va nc e Cost Type Pr erequi sites Charm 200 S — Ch arm +10 200 S Char m Cha
 The Clavis will only function for its selected bearer and no other while he still lives. At the point of death or removal the Clavis will shut down and become non-functional until it has been re-awoken by the correct abjurations from a Forge Master. Each Clavis is a unique and complex kind of key that has been attuned to the objects in the Keepers’ care. It speaks with an invisible light and an undetectable vibration that opens or reseals heavy magnetic locks and impenetrable shield barriers at the Keeper’s command. It also enables auto-defences to register the Keeper as a friend and stand down when he is in areas protected by their vigilance. Aboard a ship the Clavis will permit access to the command chapel and stir the machine spirits therein for the rites of activation. Though the Clavis is both a real and symbolic tool of the Keeper it is only a part of what defines him in his task. A Keeper must also learn many secret watchwords and hidden phrases of power; he must master the correct rites of opening and closing for the places under his guardianship and the proper supplications for the war-spirits in his care. A Keeper is inducted into many mysteries pertinent to the object of his duties and will come to know more of it than any other living Space Marine. He may often be called upon for counsel regarding what he has learned in later years and eventually it will fall to him to conduct the training of his own successor.
 
 Individual Keepers may carry out widely diverse duties. The most militant are often given over to the confinement and control of the alien prisoners kept at Watch Fortresses for interrogation and vivisection. They will learn special techniques for restraint and pain amplification from Apothecaries and Inquisitors to better dominate their charges, as well details on the care and feeding of them so that they will not expire prematurely. Keepers originating from Chapters known for their experience in ship combat and manoeuvring will more commonly be placed in charge of Deathwatch rapid-strike vessels and bend their studies to combat in the void. The Keepers of the ships have the grave responsibility of successfully delivering Kill-teams to their targets and extracting them afterwards. Such undertakings require a balance of subtlety and boldness that has made certain Keepers within the Deathwatch justly famous for their skills in this regard. Space Marines of a highly monastic or scholarly leaning will often be assigned to be Keepers in charge of data-crypts and logic engines containing restricted xenos lore. Such data may be felt too dangerous to be freely accessible but it is part of the Keeper’s role to glean a core understanding of what he guards in case such knowledge is ever needed.
-
-121
 
 <!-- page 123 -->
 
@@ -2938,8 +2702,6 @@ Requirements: Rank 5 or more, Fellowship 40+, Renown 50+ Cost: 3000 xp
 #### KEEPER SPECIAL ABILITY: OATH BOUND
 
 A Keeper holds a special place within the ranks of the Deathwatch and has direct control over some of its most valuable assets as well as access to some of its most sensitive secrets. Before he is even considered for such a role a Battle- Brother must have made a great name for himself and proven his unflagging loyalty to the Chapter. He must also have undergone an extensive process of oaths and trials so that he might never betray the secrets of the Deathwatch even unwillingly. This binding process has the following effects on all who hold the title of Keeper: •A Closed Book—the Keeper gains a +30 to resist all attempts to control his mind, such as from Telepathy powers. In addition if the Keeper would not normally be allowed a chance to resist a mind controlling effect he may spend a Fate point to be allowed a Challenging (+0) Willpower Test to ignore its effects.
-
-122
 
 •Alien Witchcraft—a Keeper is often required to deal with dangerous and subversive xenos and has had his mind hardened against their trickery. Whenever an alien foe uses a skill or ability which forces the Keeper to make an Opposed Willpower or Fellowship Test (excluding those from psychic powers) the Keeper automatically wins with one degree of success. •Beyond Reproach—those that recognise a Keeper will respect his position and favour him with their trust. When dealing with NPCs, the Keeper improves their Disposition (see page 276 in the DEATHWATCH Rulebook) by two degrees. This automatically applies when dealing with members of the Deathwatch and may apply to other organisations at the GM’s discretion.
 
@@ -2961,8 +2723,6 @@ Space Marines ordinarily live a cloistered existence in their fortress-monasteri
 
 In practical terms the greatest step a Kill-marine must take is to secure travel between the stars as Deathwatch vessels can rarely be spared for their direct deployment. Interstellar ships are such rare and precious things that even the word of a Space Marine will not turn one from its course. More militant Battle-Brothers have sometimes opted for the expedient of capturing a pirate vessel and forcing its crew to do their will, exterminating their unwilling hosts once they reach journey’s end. However many less drastic opportunities exist for a Killmarine that is prepared to think more broadly. He might travel aboard Imperial Navy warships and Rogue Trader vessels for example, or join the retinue of an Inquisitor for a time if it will serve his purposes. To do this the Kill-marine may have to use his natural humility to ask, and not demand, his passage by offering his assistance in trade for reaching his destination. Imperial authorities will usually welcome the opportunity to gain access the knowledge and experience of a Space Marine for their own purposes in some vexing matter. The singular skills a Kill-marine can bring to bear are liable to open whole realms of possibility that were previously out of reach to a Rogue Trader Captain or an Inquisitor. A previously unknown and potent player entering the game can be invaluable for their schemes. The guarantees of transportation to an undisclosed location that a Kill-marine may ask for are a small price to pay to secure his help.
 
-123
-
 <!-- page 125 -->
 
 #### Table 2– 10: De athwatch Kill-Ma rine Adv ances
@@ -2970,8 +2730,6 @@ In practical terms the greatest step a Kill-marine must take is to secure travel
 Advance Co st Type Prer equisi te s Concea lment 40 0 S — Co ncealment +10 40 0 S Conc ea lment Co nc ea lment +20 400 S Co ncealmen t +10 Deceive 40 0 S — Dece iv e +1 0 40 0 S Deceive Deceive +20 400 S Deceiv e +10 Inquir y 400 S — Inquiry +1 0 400 S In quiry Lore : Co mmon (An y) 400 S — Lore: Co mmon (Any) +10 400 S Lore: Comm on (Any) Lo re: Sc holastic (As tromancy) 400 S — Sh adow ing 400 S — Sh adowing +10 400 S Shadowing Silent Mov e 400 S — Silent Mov e +10 400 S Silent Move Silent Mov e +20 400 S Silent Move +10 Speak Langua ge (any) 200 S — Survival 400 S — Survival +10 400 S Survival Go od Repua tion (Any) 2000 T Fel 50 , Pe er (same group) Peer (Any) 1000 T Fel 30 Po lyglot 500 T Int 30, Fel 30 Sound Constitution (x2) 1000 T — Web of Peers† 3000 T Fe l 45, Peer (Any) †New Talent
 
 More cynical commentators have noted that the portrayal of the Kill-marine as some kind of diplomatic emissary is disingenuous at best and an outright lie at worst. A Killmarine is still a Space Marine, a super-humanly fast and strong warrior trained in the very highest arts of war. Some accuse Kill-marines of being spies and assassins operating at the behest of the Watch Commander, independent and unregulated agents of a shadowy organization with a reputation for exterminating entire worlds. The coming of a Kill-marine may be treated with great alarm by some, an unsubtle reminder that the harbingers of death are near. Kill-marines do often forego power armour and use nonstandard weaponry of a somewhat stealthier demeanour than the sacred boltgun and holy chainsword. They maintain that this practice is born of practicality when they are commonly moving through environments designed for an unarmoured man, and that employing more easily concealed weaponry only serves to soften their otherwise intimidating and warlike aspect. It is to be expected that such peerless warriors would adapt to their circumstances by honing their stealth and unarmed combat skills to exceptional levels so that they can slay quickly and quietly in case of trouble. However such paranoid accusations may have some foundation in reality. At times Kill-marines have turned on those apparently giving them aid, even unto slaying entire households from within on the pretext of uncovering corruption in their ranks. How often these events are rooted in coincidence and spontaneous action as opposed to the carefully considered orders of the Watch Commander is
-
-124
 
 impossible to say. The responses of the Deathwatch to those brave enough to level such charges are simply that those who have no truck with the alien have nothing to fear. It is true that Kill-marines are often sent on missions obscure to their Battle-Brothers in the Deathwatch and even to themselves. The Librarium and the Apothecarion can layer mental blocks and hypno-conditioning into a Space Marine’s mind to make it receptacle for the most sensitive knowledge. Secret orders or communiqués that a Watch Captain will not entrust to Astropathic communication may be buried deep in a Kill-marine’s subconscious for him to transport to another Watch Fortress. A Kill-marine may carry, knowingly or unknowingly, relics or other items of key importance for delivery into the hands of specified individual. They may be assigned to guard an individual while having pre-programmed assassination protocols in place to eliminate them if the call arises. Some whisper that these enigmatic figures have even dealt directly with aliens, a feat that would surely require extreme Hypno-indoctrination for a Deathwatch Space Marine to achieve.
 
@@ -2997,8 +2755,6 @@ Kill-marine Battle-Brothers are ideally suited to working alongside either Inqui
 
 Bersitor is located in what is now the Orpheus Salient. During the Crusade’s first contact with the planet, a lone Battle-Brother was dispatched to deal with an unknown xenos threat in the ruins of the planet’s primary hive. Recent speculation disagrees on whether the alien presence was in fact a vanguard of Hive Fleet Dagon, or some other un-documented xenoform. However, the deployed Kill-Marine was apparently able to single-handedly cleanse the hive ruins, as the Imperium began repopulation of the site only a few weeks after his departure.
 
-125
-
 <!-- page 127 -->
 
 ## Deathwatch Watch Captain
@@ -3008,8 +2764,6 @@ Bersitor is located in what is now the Orpheus Salient. During the Crusade’s f
 –Extract from the Apocrypha of Eons, Verse III A
 
 Space Marine Chapter normally comprises ten separate companies each commanded by its own Captain. Company Captains are superb leaders with a depth of experience excelled only by the Chapter Master himself. A Chapter’s Captains are inducted into the greatest secrets and mysteries of their order with the most binding and terrible oaths and when it is time for a new Chapter Master to be chosen he will most likely be elevated from among their ranks. As well as leading their Space marines in battle, each Captain holds titles and responsibilities in relation to the functioning of their Chapter and their homeworld such as master of the fleet or guardian of the temple. A Space Marine Captain has to be a remarkable individual. He must be a scholarly adept of the teachings of the Codex Astartes and show himself to be an astute tactician through the maelstrom of uncounted battles. He must be a diplomat and act as a representative of the Chapter to Imperial authorities. He must be charismatic hero able to win the confidence and respect of his Battle-Brothers in both triumph and adversity. Under their Captain’s command a company of Space Marines can defeat seemingly insurmountable odds, the individual prowess of the Battle-Brothers magnified a hundredfold when coordinated by the ferocious tactical acumen of their leader. It is a position of tremendous responsibility to command a hundred of the Emperor’s Space Marines. The hammer blow delivered by a Space Marine company can devastate a battle zone or strike with pinpoint accuracy, and this decision is also the responsibility of the Captain. Collateral damage may be inevitable, or even desirable; civilian casualties will often be unavoidable. Space Marines will not hesitate to sacrifice themselves in the cause of victory,
-
-126
 
 but it falls to the Captain to make the decision on when and where such sacrifices must be made. A moment’s hubris could bring about a disaster that decimates the company’s ranks but every campaign demands boldness and an aggressive fighting spirit. The Captain must weigh all of these factors as he plans for battle; the burden is his to bear alone. It takes a resolute and often ruthless commander to command a Space Marine company in battle. The unflinching zeal of the Battle-Brothers is one of their greatest weapons and must be exploited to the fullest. As the enemy tires, Space Marines must relentlessly attack with redoubled fury. Foes in retreat must be mercilessly crushed and put to flight before they can regroup, their strongpoints eliminated, their defences bypassed. A Space Marine Captain will seize the initiative and keep it, orchestrating a rising crescendo of mayhem that shatters the enemy force into bewildered fragments fleeing from the battlefield. A Space Marine Captain can win great glory for himself and his company, entering the annals of Chapter history as a celebrated hero. A Captain leads from the front, his words and deeds an inspiration to the mighty warriors at his command. Their individual prowess with blade and bolt gun is peerless, as it must be to command the respect of the Space Marines in their charge. Captains are often lionized by their Battle- Brothers in the company, and forge an unshakeable mutual bond of loyalty and trust across decades of war. Space Marine Captains are clear-eyed enough to understand the necessity of the Deathwatch. When the time comes they
 
@@ -3029,8 +2783,6 @@ Requirements: Rank 5 or more, Renown 60+, Command +20, Must have distinguished h
 
 Deathwatch Watch Captains gain a chainsword as standard issue wargear (see page 28 in the DEATHWATCH Rulebook). Additionally, if the Watch Captain has earned the Iron Halo honour (see page 208), he also gains the Iron Halo wargear as standard issue.
 
-127
-
 <!-- page 129 -->
 
 #### DEATHWATCH CAPTAIN SPECIAL ABILITY: COMMAND AND CONTROL
@@ -3043,8 +2795,6 @@ Space Marines are exceptional shock troops; highly trained and extremely organis
 
 Advance Cost Type Prer equisites Charm 200 Skill — Command 200 Skill — Comm an d +1 0 200 Skill Command Comm and +20 200 Skill Command +10 Lore: Fo rbid de n (Adeptus Astartes) 400 Skill — Lo re: Forbid de n (Adeptus Astartes) +10 400 Skill Lore: Fo rbidden (Adeptus Astar tes) Lore: Forbid den (Adeptus Astartes) +20 400 Skill Lore: Forbidden (Adept us Astar tes) +10 Lore : Forbidde n (Inq uisition) 400 Skill — Lore: Forbidden (Tra itor Legions) 400 Skill — Lore: Scholastic (Codex Astartes) 400 Skill — Lore: Scho lastic (Codex Astartes) +10 400 Skill Lore: Scholastic (Co de x Astartes) Lore: Scho lastic (Codex Astartes) +20 400 Skill Lore: Scholastic (Codex As tart es) +1 0 Lo re: Scho lastic (Ta ctica Imperi al is) 400 Skill — Lore: Scho lastic (Ta ct ica Im perialis) +1 0 400 Skil l Lore: Scho la stic (Tact ica Imperialis) Lore: Scho last ic (Tactica Impe rialis) +20 400 Skill Lore: Scholastic (Tactica Imperi alis) 10 Ta ctics (any ) 400 Skill — Ta ct ics (any) +10 40 0 Skill — Tact ics (any) +2 0 400 Skill — Ai r of Authority 1000 Talent Fel 30 Co mbat Sen se 500 Ta lent — Comman di ng Presence† 1500 Talen t — Ma ster Orator 50 0 Ta lent Fe l 30 Sound Consti tu tion (x2 ) 1000 Tale nt — †New Talent
 
-128
-
 <!-- page 130 -->
 
 #### NEW TALENT: COMMANDING PRESENCE
@@ -3055,8 +2805,6 @@ Some Space Marines are born for greatness and shine like beacons of leadership a
 
 When a character gains the Watch Captain Advanced Specialisation, it is presumed that he is the default choice for the Kill-team’s leader, unless an Inquisitor or the Watch Commander is personally taking charge. This means that most Kill-teams should limit themselves to only one Watch Captain each. The GM should consider this before giving permission for a character to take this Advanced Specialisation. Additionally, Watch Captains have many responsibilities and duties, including acting as a liaison to the Inquisition, briefing the Kill-team about an upcoming mission, and ensuring that each Battle-Brother is equipped with the correct wargear for the task at hand. Much like the role of a Leader (see page 228 in the Deathwatch Rulebook), taking on this Advanced Specialisation should be something cool and fun to add to your game; it should not be used as license to boss the other characters around!
 
-129
-
 <!-- page 131 -->
 
 ## First Company Veteran
@@ -3066,8 +2814,6 @@ When a character gains the Watch Captain Advanced Specialisation, it is presumed
 –Veteran Sergeant Morant of the Revilers Chapter at the third siege of Qancour T
 
 he Deathwatch is not formally divided into separate companies as are other Space Marine Chapters. The basic tactical unit of the Kill-team is the only set organization used and individual Kill-teams can often change their composition from mission to mission as ordered by the Watch Captain in command of them. A higher level of organization than this would be cumbersome and pointless with the members of the Deathwatch spread across the galaxy on a thousand unrelated missions. Nonetheless, there are First Company Veterans to be found in the ranks of the Deathwatch, expert warriors that have come to perform their vigil and bring their considerable prowess to the service of the Watch. More rarely a Space Marine will win such renown within the Deathwatch that he is accorded the rank and privileges of a First Company Veteran in re c og n i t i o n for his zeal and purity during his Vigil. When the Battle- Brother returns to his Chapter it is rare for his Chapter Master not to acknowledge this honour, inducting him into the First Company at the first opportunity. According to the precepts of the Codex Astartes, the First Company of a Space Marine Chapter is by ancient tradition the Veteran Company. It is made up of the most heroic, brave and trusted Battle- Brothers in the entire Chapter, seasoned veterans that have proved their mettle in hundreds of conflicts from squad-level
-
-130
 
 raids to full-blown Crusades. Most of the First Company is made up of Space Marine warriors that have already achieved the rank of Veteran Sergeant in their own company, but exceptional acts of courage can occasionally lead to younger recruits being inducted into the First Company to honour them. Such younglings must be driven indeed to match the deeds of the First Company Veterans, and will have to prove themselves many more times before they become fully accepted into their ranks. The Chapter Master and his senior officers will carefully consider each candidate and their acts of valour before granting their elevation. The members of the First Company will be entrusted with many precious mysteries hidden from the Chapter’s other Battle-Brothers, and holy artefacts of incomparable value. More than this, the First Company bears the honour of the Chapter before all others and in times of doubt and confusion it is to them the Battle-Brothers will look to for guidance. Chapter legends are littered with examples of a handful of First Company veterans expunging a stain on the Chapter’s honour despite the risks, or selflessly sacrificing themselves in the cause of victory. The Ultramarines’ First Company, for example, died to the last man defending their homeworld of Macragge in the first Tyrannic war and has only recently regained full strength after centuries of rebuilding. The Dark Angels’ First Company is known as the Deathwing and still wears bonewhite armour in remembrance of the self-sacrifice of their fellow veterans to safeguard the future of the Chapter long ago. Every recruit aspires to become part of the First Company one day and competition between them to prove themselves worthy to enter its ranks is always fierce. To join the First Company is to become a part of the annals of Chapter history and uphold the proud traditions of its greatest heroes. Veterans of the First Company are acknowledged as exceptionally skilled and zealous even among other Space Marines, and train relentlessly to hone their skills further with gun and blade. The First Company has the honour of being assigned the hardest missions against the toughest opponents and as such is always the most powerful Company in the Chapter. In the Deathwatch, as in all other Chapters, First Company Veterans are given access to the finest weapons and armour available: masterfully crafted plasma weaponry and power blades, relic armour of great renown,
 
@@ -3081,8 +2827,6 @@ seems able to access a few suits when needed, but larger numbers must be begged 
 
 Adva nce Cost Type Prerequisite s Co mm an d 20 0 Skill — Co mmand +10 300 Skill Co mmand Comm and +20 40 0 Skill Command +10 Co nc ealmen t 400 Sk ill — Co ncealment +1 0 500 Skill Concealment De mo lition 200 Skill — De molition +10 300 Skill Demolition Do dge 200 Skill — Dodge +1 0 30 0 Skill Dodge Dr ive (a ny ) 20 0 Skill — Dr ive (a ny) +10 300 Skill Drive (any) Lo re: Co mm on (Any) 200 Skill — Surv ival 200 Skill — Survival +10 300 Skill Su rvival Ta ctics (a ny) 400 Skill — Bo lt er Dri ll 1200 Talent Astartes Weapon Trai ning Co mbat Forma tion 10 00 Talent In t 40 Fo resi gh t 60 0 Talent Int 30 Ne rv es of Stee l 800 Talent — Sound Co ns ti tu tion (x2 ) 1000 Talent — Su rviv or † 15 00 Ta lent — Wi sdom of the An cien ts 80 0 Talent Int 40 †N ew Talent
 
-131
-
 <!-- page 133 -->
 
 Space Marines in Terminator armour excel in city assaults, boarding actions or any other kind of engagement where the fighting is close and vicious. The superb protection afforded by Terminator armour mated with its devastating close-range capability enables First Company veterans to wade into the battle with irresistible force. When they are protected by Tactical Dreadnought armour, Deathwatch Space Marines can fight toe-to-toe with the deadliest Tyranid creatures or the most monstrous Orks. No matter how heavily armoured or numerous the foe, Deathwatch Terminators can vanquish them with the devastating weaponry at their disposal.
@@ -3094,8 +2838,6 @@ Requirements: Rank 4+, Terminator Honours (the Crux Terminatus) Cost: 2000 xp
 #### FIRST COMPANY VETERAN SPECIAL ABILITY: BATTLE-HARDENED
 
 The veteran Battle-Brothers of the First Company have a wealth of battlefield experience and combat training. Through years of bloody campaigns and crusades they have learnt all manner of skills and techniques, facing the foe toe-to-toe and defeating him at every turn. This level of experience is a treasured commodity among the Space Marines, who value such proven ability highly and respect those who have earned glory for themselves in the name of the Emperor. To reflect this extensive combat experience, First Company Veterans may choose one of the following special abilities when embarking on a mission. The ability is chosen during the preparation stage the mission and once chosen it cannot be changed later. •Seen it All Before: The Veteran draws upon his worldweary nature and dogged determination to get the job done regardless of the horrors which may try and divert him from his task. For the duration of the mission the Veteran is unaffected by the rules for Fear (see page 277 in the DEATHWATCH Rulebook), the mind-bending terrors of the universe having little impact on his jaded mind. •A Familiar Foe: The mission has brought the Veteran into contact with a foe he has faced before and he recalls the best way to beat them as he has done numerous times before. For the duration of the mission, the Veteran may re-roll any damage rolls against a single xenos enemy type chosen at the outset of the mission (e.g., Tyranid Warrior, Tau Fire Warriors). •Old Scars: First Company Veterans have been wounded countless times and their bodies are a latticework of scars and marks. Sometimes these old wounds flare up and rather than weakening the Battle-Brother, they make him less vulnerable to pain and injury. For the duration of the mission the Veteran may re-roll a number of failed Toughness Tests equal to his Toughness Bonus.
-
-132
 
 •Flashback: The Veteran has been here before, done this exact same thing on some other mission on some other world and knows how best to complete the objective. Once during the course of the mission the Veteran may add 2d10 x his Intelligence Bonus in Kill Markers to a single objective, reflecting his past knowledge of how best to achieve it. •An Old Friend: A Veteran’s weapons are his oldest and most trusted friends and he keeps then in excellent condition. Sometimes he takes extra special care of them if he feels he requires a great service of them in a coming battle. For the duration of the mission the Veteran may re-roll a number of Ballistic Skill Test or Weapon Skill Tests (one or the other, chosen at the start of the mission) equal to his Rank. In addition he may ignore the first Jam result he suffers. Both of these benefits only apply when the Veteran is using his own weapons.
 
@@ -3128,8 +2870,6 @@ The Imperium’s military might is vast, from the Titan Legions of the Adeptus M
 ## BOLT WEAPONS
 
 Bolt weapons fire a mass-reactive, self-propelled shell that penetrates a target before exploding, destroying the opposition with lethal (and often messy) results.
-
-134
 
 #### HESH-PATTERN BOLTER
 
@@ -3183,8 +2923,6 @@ Not a flame weapon in the strictest sense, the Immolation rifle is an ancient, e
 
 Brutally effective against Orks and other xenos with natural regeneration, this flamer uses highly refined promethium fuel mixed with a number of radioactive compounds to both burn and irradiate foes. Only rarely deployed due to the collateral environmental damage it causes, balefire guns are used solely by the Deathwatch to cleanse particularly resilient xenos. They are particularly effective in controlling and eradicating Ork infestations.
 
-135
-
 <!-- page 137 -->
 
 ## SOLID PROJECTILE WEAPONS
@@ -3202,8 +2940,6 @@ This very broad category of weapons are designed to damage enemies in an area, o
 #### ASTARTES ANTI-PLANT GRENADES & MISSILES
 
 A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
-
-136
 
 #### CONCUSSION GRENADES & MISSILES
 
@@ -3253,8 +2989,6 @@ The atomizer cannon is a relic from the Dark Age of Technology. One of the more 
 
 Yet another field expedient modification made to an existing weapon by the Techmarines of Watch Station Erioch, the Deathwatch Graviton Cannon is a higher output and decidedly more deadly version of the more common graviton gun. Where the common graviton gun has but one setting that effects the gravity in a sizeable area, the Deathwatch version can also focus its energies into a continuous tight beam of incredibly dense gravity waves. When fired as a continuous focused beam, the graviton gun can pin one target up to Enormous size. On a successful attack, the target takes must make an Arduous (–40) Strength Test or be knocked down and pinned which deals 1d10 points of
 
-137
-
 <!-- page 139 -->
 
 Impact damage. Once pinned the target takes a further 1d10 points of Impact damage that ignores armour every round until the target escapes the beam or is crushed to death. When used in this mode, the graviton gun can maintain the gravity beam for 2d10 rounds until it runs out of energy and needs reloading. When used on its broad setting, everything caught in its area of effect is subject to extreme gravitational forces for 1d10 rounds and must make a Very Hard (–30) Strength Test or be knocked down and pinned. A being that fails its Strength Test and is thrown into a solid object or surface from a standing position takes 1d10 points of impact damage to their body. This damage may be increased at the GM’s discretion depending on the surface the being is thrown into (electrified, covered in spikes, has a sharp corner) or how far the being is thrown or falls. Moving or attempting any physical action while pinned by one of these weapons requires an Opposed Strength Test versus Strength 50 (Unnatural (x2)) for the broad setting and Strength 70 (Unnatural (x2)) for the focused beam setting. See page 136 of the DEATHWATCH Rulebook for more information regarding Unnatural Characteristics. The Deathwatch graviton blast may also shatter fragile objects, collapse weak floors or structures, jam machinery, damage vehicles, rupture storage tanks, or cause any other sort of mayhem as the GM sees fit.
@@ -3266,8 +3000,6 @@ Originally designed as a tool for use in mining and exploration, these seismic g
 #### TECHXORCISM GUN
 
 Brutally effective against highly technological xenos races like the Tau, these weapons are unique among other Deathwatch weapons in their ability to directly attack machine-spirits. Known colloquially as techxorcism guns, they fire crackling, bright blue bolts of energy that not only damage a machine’s body but can harm or even drive out its machine-spirit. These weapons can even stun living creatures if they hit exposed flesh, and all techxorcism weapons have the Shocking quality. Whenever a player causes critical damage to a target with a techxorcism gun, roll on Table 5–4: Haywire Field Effects on page 143 of the DEATHWATCH Rulebook.
-
-138
 
 It is unknown, even among the learned enginseers of the Deathwatch, whether these weapons are archeotech or of xenos origin. Whatever their provenance, they have proven to be a valuable anti-xenos tool, and are requisitioned by or assigned to kill-teams facing known technological threats. Techxorcism weapons affect the machine-spirits of nearly all known xenos races with one exception. Technology fielded by orks can be physically damaged by these weapons, but their machine-spirits seem to be immune to the special properties of the EP weapons. Research done by Deathwatch Techmarines has so far turned up no explanation for this phenomenon.
 
@@ -3307,8 +3039,6 @@ Another tool turned into an implement of war by the Techmarines of the Deathwatc
 
 Used for cutting through the thick deck plates and bulkheads of voidships, bulkhead shears can be used to lethal effect as both a breaching tool and a close combat weapon. Adapted by Deathwatch Techmarines from the Jericho Reach from an industrial tool used commonly in heavy manufactoria, these tools are smaller and more man portable than a chainfist, and can be deployed with Kill-teams without the support of Terminator Armour. Bulkhead shears are made up of two heavy, chisel-tipped adamantine blades that can be driven between hull or deck plates or in gaps between hatches and bulkheads and then forced apart by heavy-duty hydraulic systems. The tool is worn on a special harness with a built-in power system and wielded with both hands, but can also be mounted to a Techmarine’s servo harness. Used in combat, the blades of a set of bulkhead shears have no difficulty in tearing un-armoured targets to shreds, and they have even proven useful at separating reluctant Chaos Space Marines from their heretical power armour.
 
-139
-
 <!-- page 141 -->
 
 #### CROZIUS ARCANUM
@@ -3326,8 +3056,6 @@ These shells are packed with tiny explosive pellets and are used to breach doors
 #### IGNIS ROUNDS
 
 Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer. Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
-
-140
 
 #### PENETRATOR ROUNDS
 
@@ -3423,8 +3151,6 @@ Accurate, Felling (1) Toxic
 
 ** These weapo ns can not be requisiti on ed and are uniqu e to the Ultra marine s in servi ce to Deathwatch. Other Deathwatch Space Mar ines ma y on ly com e in to pos sessio n of one of thes e we apon s through role-playi ng.
 
-141
-
 <!-- page 143 -->
 
 ## ARMOUR
@@ -3434,8 +3160,6 @@ Armour in the Imperium ranges from simple and flexible bodygloves favoured by as
 #### DEATHWATCH SCOUT ARMOUR
 
 Based on the scout armour fielded by all Space Marine Chapters, Deathwatch Scout armour is a lightweight, nonpowered suit of armour modified by Erioch Deathwatch armourers specifically to suit the needs of their unique mission. Similar to the armour worn by sniper Scouts of chapters like the Raven Guard, Deathwatch Scout armour is composed of a hardened ceramite chestplate that covers the Space Marine’s torso, shoulders and groin area worn over a reinforced body glove. Armoured, elbow-length gauntlets protect the wearer’s hands, while heavily reinforced, ceramite-toed grox-hide boots keep his feet safe and dry. Since Deathwatch Scout armour is essentially a half-suit over a form-fitted body glove, and is made of light materials, it doesn’t hinder the wearer’s movement and allows him to retain his natural agility and stealthiness while still providing excellent protection. This armour is often worn in conjunction with cameleoline cloaks. Although it’s not environmentally sealed like Astartes power armour, the composition of the body glove and numerous built-in systems keep the wearer relatively safe from hazardous conditions. The body glove is impregnated with special fibres coated with powerful unguents that provide limited protection from atomic, chemical, and biological threats. It is also woven with small, gel-filled passages that allow the Space Marine wearing it to better withstand heat
-
-142
 
 and cold as it regulates his temperature. Mounted on the armour’s back is a heavy, hardened unit that contains, among other things, both drinking water and an oxygen supply. Water and air are delivered to the wearer through a dual-purpose rebreather/hydrator that acts as a gas mask and filters air from the surrounding atmosphere. He also wears an auto-injector glove beneath one of his gauntlets that functions much like the auto-injector system found in Astartes power armour. Along with the protective elements, there are a number of built-in systems designed to assist the Space Marine in his mission as the eyes and ears of his Deathwatch Battle- Brothers. In his back unit, the wearer carries an encrypted, long-range vox system that allows him to maintain contact with command, as well as communicate with airborne, armoured, and artillery units to act as a forward observer or fire-controller. The hard plates of the armour are painted with a special coating that makes it difficult to detect with autosense, auspex, and augur arrays. The combination of builtin systems and the inherent qualities of the armoured body glove and carapace make a Space Marine wearing this armour, while not as deadly as his power armoured Battle-Brothers, still an extremely formidable combatant. The different builtin systems and abilities of Infiltrator armour are as follows: Ceramite Plates: The chestplate and gauntlets provide AP 7 to the body and arms. Body Glove: The body glove worn under the Infiltrator’s ceramite plates provides respectable armour protection and does a decent job of protecting the wearer from hostile environs. It provides AP 5 to the legs, and grants +10 to any toughness tests to resist contact poisons, radiation, acids, or chemicals. Anointment of Obfuscation: The sacred unguents and special coatings worked into the armour’s hard plates and body glove make it incredibly hard to detect via technological means. Anyone trying to detect a Space Marine wearing infiltrator armour using auto-senses, auspex, or augur arrays suffers a –10 to any Tech-use or Scrutiny tests. Scout’s Vox: Each suit of Infiltrator armour carries a long-range, encrypted, multi-band vox system that allows the wearer to stay in constant contact with his unit. The transmitter is housed in the armour’s back mounted storage unit, and is heavily insulated from shock and damage. The unit is voice activated, and is operated via a headpiece featuring a headphone/microphone combo. It also allows the wearer to communicate with other units as well as any Deathwatch armour or aerospace units. The Scout’s Vox has a range of 35 kilometres, which can be stretched indefinitely with signal relays like other Scouts or vehicle and power armour mounted vox systems, and can transmit both voice and data. Interlocutor Beacon: An Infiltrator suit’s interlocutor beacon helps identify the wearer as an ally to all friendly forces he fights with. Broadcasting on a narrow-band, highly-encrypted frequency with a range often kilometres, the interlocutor beacon not only identifies the wearer as a Space Marine, but also acts as an emergency distress beacon if he becomes trapped or incapacitated. Each chapter has a unique frequency that all of their beacons broadcast on, and this frequency is constantly changed by the chapter’s Tech- Priests in the interests of security.
 
@@ -3459,8 +3183,6 @@ The items in this section follow the rules for Force Fields found on page 166 of
 
 More than a simply a field projector, a Rosarius is an icon of the Imperial Creed, and is often only entrusted to the highest officials in the Ecclesiarchy. Space Marine Chaplains are often entrusted with a Rosarius as a symbol of the link between the Ecclesiarchy and the role of a Chaplain. A Rosarius appears to be a square, stylised cross of adamantium or some other dense and durable metal, with a jewel or Ecclesiarchy symbol in the centre. It is worn around the neck or waist on a sash, a cord, or a string of prayer beads. However, within each is a powerful field mechanism. A Rosarius does not give off the same glow as a Refractor Field. However, they do convert some of the energy they observe into visible light, causing them to flash and spark when they are hit. Space Marine Chaplains are granted a Rosarius upon attaining that rank within the Chapter. Effect: The Rosarius is a force field (see page 166 in the DEATHWATCH Rulebook) with a rating of 50.
 
-143
-
 <!-- page 145 -->
 
 ## WEAPON UPGRADES
@@ -3482,8 +3204,6 @@ The equipment available uniquely to the Deathwatch is as varied as the worlds in
 #### ASTARTES COMBAT WEBBING
 
 Astartes combat webbing consists of a sturdy web belt and detachable load-bearing suspenders. The belt and load-bearing suspenders are five centimetres wide and adjustable to fit nearly every body size, as well as over standard Astartes Scout armour. The webbing is designed to carry hard and soft-sided pouches for equipment and ammunition that a scout needs readily at hand. These pouches come in a variety of sizes, and range in use from magazine pouches to medikits to holsters and drop pouches. The pouches connect to the belt and suspenders with a series of semi-permanent clips that can be undone with any flat-bladed tool. Common pouches include: Clip Pouch: Holds two weapon clips. These pouches come in different sizes depending on the kind of clip (Bolt, autopistol, charge pack, etc.). Medicae Pouch: Contains cataplasm patches, contraseptics, synthetic skin applicators, single-use injectors containing detox, pain suppressant, morpha, resuscitex, a few bandages and a tourniquet. Grants +20 to any Medicae Tests.
-
-144
 
 Vox Pouch: Holds one standard hand-held Astartes vox unit. Grenade Pouch: Carries four standard Krak or Frag grenades. Knife Sheath: Carries one Astartes Combat Knife. Shotgun Pouch: Carries eight rounds of Astartes shotgun ammunition. Sidearm Holster: Strapped to the thigh and attached to the belt via a quick-release strap, each holster is specifically tailored to fit a specific Deathwatch issue sidearm. Drop Pouch: Attached to the combat webbing belt like the sidearm holster, the drop pouch is useful for spent magazines or samples and has a draw-string opening (soft) or a magnetic lock (hard). Game Masters or players should feel free to come up with any other speciality pouches as they see fit.
 
@@ -3529,8 +3249,6 @@ Psyber-Raven 20 Fame d Force Fields Rosarius N/A — Weapon Upgrades Tripod 3 �
 
 On rare occasions, a mission requires a Kill-team to deploy on a planet where the Tyranid threat rages unabated. Although the Adeptus Astartes are mighty indeed, the odds are not in their favour against numberless swarms of Tyranids. A battlebrother would never shirk from such a mission, but his life is too valuable to squander. To solve this problem, Magos Genetus Iyrzek (attached to the Mechanicus forces of the Achilus Crusade in the Jericho Reach) synthesised Infiltriol, which takes advantage of the strong scent receptors common in most Tyranids. Infiltriol uses essential pheromones extracted from members of the gaunt genus to mask the bio-signature of the subject receiving an application of this substance. Infiltriol is formulated for the chem-receptors of Hive Fleet Dagon only. It is currently completely unknown how it could be created for other Hive Fleets. When a battle-brother’s power armour is treated with Infiltriol enamel, most Tyranid organisms do not recognise him as an enemy. This allows him to walk through areas teeming with brood relatively unimpeded. However, drawing too close to more intelligent and perceptive species such as synapse creatures or vanguard organisms risks revealing the deception and bringing down the Tyranid’s wrath upon the intruder.
 
-145
-
 <!-- page 147 -->
 
 A character must be inside an environmentally sealed unit (such as Astartes power armour) for the enamel to be effective. While bio-masked, a character does not warrant notice by members of the applicable Hive Fleet, remaining effectively “invisible” as long as he does not approach closer than 2 x Perception Bonus meters to a Tyranid creature. Once a character enters that range, any Tyranid creature the GM deems appropriate can make an Awareness Test to recognise the character as food. Such discovery by any Tyranid creature, or any attack on a member of the Hive Fleet, automatically reveals the character to all Tyranids in sight. An application of Infiltriol lasts 1d10+10 hours. Naturally, psyactive Tyranids (such as Hive Tyrants) are rarely fooled by such a deception, and thus gain a +20 bonus to their Awareness Test. Infiltriol reserves are most often dispensed by the mission authority separately from the other equipment Requisitioned for the Mission.
@@ -3550,8 +3268,6 @@ The siege auspex is a powerful scanner that can see through the densest material
 #### STALKER FLARES
 
 Invisible to the naked eye, these small chemical markers can only be detected through photo or preysense sights or by those using auto-sense goggles. They allow Space Marines to mark trails and landing zones in ways difficult or impossible to detect by enemy forces.
-
-146
 
 #### VIVISECTION GAGE
 
@@ -3611,9 +3327,9 @@ Table 3– 6: Armour
 
 | Name | Locations | AP | Wt | Req | Renown |
 |---|---|---|---|---|---|
-| De athwatchSco ut Arm our | Arms, Bo dy, Legs | 6 | 30 | N/A | — |
-| Fe nris Pat ternW olf He lm | Head | 8 | 4 | N/A | Respected |
-| Sk ul l Helm | He ad | 9 | 4 | N/A | — |
+| De athwatchSco ut Arm our | Arms, Bo dy, Legs | 6 | 30 kg | N/A | — |
+| Fe nris Pat ternW olf He lm | Head | 8 | 4 kg | N/A | Respected |
+| Sk ul l Helm | He ad | 9 | 4 kg | N/A | — |
 
 #### Psyber-raven Profile
 
@@ -3622,8 +3338,6 @@ Table 3– 6: Armour
 40 — 16 35 48 20 45 30 ––
 
 Movement: 2/4/6/12 Wounds: 5 Skills: Awareness (Per)+20, Concealment (Ag) +10, Dodge (Ag). Talents: Fearless, Swift Attack Traits: Bestial, Dark Sight, Flier 12, Natural Weapons (Claws), Size (Puny). Weapons: Claws (1d10+1 R; Pen 2)
-
-147
 
 <!-- page 149 -->
 
@@ -3654,8 +3368,6 @@ Bonded, layered power armour suit, ceramite sheath
 Ankle Gyro-stabiliser covers
 
 Mk4 “Maximus” Pattern Power Armour
-
-148
 
 Mk3 “Iron” Pattern Power Armour
 
@@ -3717,8 +3429,6 @@ Crusade Armour was not built for stealth. The wearer suffers an additional –10
 
 A new variant of power armour was created during the Emperor’s wars with the inhabitants of the worlds close to the galactic core. These high-gravity planets were home to an extensive industrial civilisation that put up stiff resistance to the Imperial Crusade. Mk3 armour was not a replacement for Mk2, rather an alternative, heavier suit, designed for combat in the close confines of spacecraft and mining complexes. It featured extra front armour, with lighter rear protection to compensate, and was considered ideal for full frontal assaults, despite being clumsy and awkward to wear. Mk3 is known as the Iron Suit or Armorum Ferrum in reference to its great strength.
 
-149
-
 <!-- page 151 -->
 
 #### Mk3 Rules
@@ -3740,8 +3450,6 @@ With the outbreak of rebellion, supply lines fell into turmoil and it became dif
 #### Mk5 Rules
 
 Mk5 “Heresy” armour carries resonances of the Imperium’s darkest hour and its greatest victory. Battle-Brothers will offer the wearer their solemn respect. However, members of the Inquisition are instinctively suspicious of any connection to the Horus Heresy. The wearer gains a +10 Fellowship bonus in any dealings with other Space Marines, but suffers a –10 penalty with Inquisitors and their agents.
-
-150
 
 #### USAGE OF THE DIFFERING MARKS
 
@@ -3821,8 +3529,6 @@ Ma rk Vo x Link
 
 Manual Dexterity Modifier
 
-151
-
 <!-- page 153 -->
 
 Table 3– 9: Stand ard Issue Powe r Armour Marks
@@ -3836,8 +3542,6 @@ When generating your Deathwatch character, he comes equipped with a suit of Asta
 ## GOING WITHOUT A HELMET
 
 It is fairly common to see a Space Marine fighting in battle without his helmet, especially among those of higher rank, and many Battle-Brothers prefer to remove their headgear when there is no immediate threat. Despite the added risk to their safety, or perhaps because of it, many see this practice as an act of courage and defiance of their enemies. The absence of a helmet does means the loss of the Auto-senses that are housed inside, so as a result, many who favour this practice utilize earpieces and ocular devices, either temporarily or grafted on as permanent bionics.
-
-152
 
 If a Space Marine is not wearing his helmet, the following effects apply, in addition to the loss of AP on the head: •Auto-senses do not function. •Rather obviously, the suit is no longer airtight and environmentally sealed. •The Vox Link works still, through systems built into the collar, but provides audio transmissions only. •The character gains +5 to Fellowship-based tests. •The character adds +5 when testing to prevent Cohesion Damage. •At the GM’s discretion, the character may also gain +1 bonus additional point of Renown whenever Renown is awarded. Of course, if the Kill-team does find itself in the middle of a fire-fight, the Space Marine in question may decide that the only prudent course of action is to put his helmet back on as fast as possible. While the proper rituals and battleprayers for donning a complete suit of power armour take a considerable time, it is possible to replace a helmet quickly if the need is urgent. While in combat, a character can put on his helmet (or take it off, if he really wants to) as a Half Action (subtype: miscellaneous). The Auto-senses and full Vox Link will not be available until the following turn, as it takes a few moments for the Machine Spirit to fully activate after its abrupt re-awakening. Furthermore, it is necessary to observe at least some of the correct rituals if a full environmental seal is required. In this case, it will take a Full Action to replace the helmet.
 
@@ -3883,8 +3587,6 @@ Pr istine Condi tion : Thi s suit of armo ur is gl ea mi ng and untar ni sh ed b
 
 9– 10
 
-153
-
 <!-- page 155 -->
 
 Table 3–12: Legends of War
@@ -3922,8 +3624,6 @@ Unknown Provenance: All records of the history of this suit have been lost, the 
 #### Older Armour in Your Games
 
 You will have noticed that power armour Marks 1 through 3 are not available when generating a Deathwatch character—these ancient suits are incredibly rare and are not in general use. They have been worn by many legendary heroes, and have been present at, and scarred by, some of the crucial turning points in the history of the Imperium. This is also why we have not simply given them a few extra rolls on the History Tables. Each of these suits is a unique relic, and has its own individual story. So if one is to appear in your game, the GM needs to come up with its own particular tale of epic deeds. Then, having created an armoured suit, the GM can work it into an adventure as an interesting side-mission or even the primary objective. The armour would be priceless as a Chapter relic or for its ancient technology. A Mk1 suit has a particular value, because it is contemporaneous with the Emperor himself when he walked the Earth. The armour would almost certainly have been in His presence, possibly touched by His hand, and its wearer strode the same battlefields. Should rumours of such a suit emerge, the Ecclesiarchy would be eager to claim it as a religious icon. However, the Adeptus Mechanicus might also desire its secrets, and the Successor Chapters to the suit’s Legion of origin would wish to reclaim this proud artefact of their past. Meanwhile, the forces of Chaos would want to defile and destroy such a powerful Imperial symbol. So what are the Killteam’s orders? Who will they side with? Or do they wish to claim the armour for themselves?
-
-154
 
 <!-- page 156 -->
 
@@ -3973,8 +3673,6 @@ Helm of Mo rdicus: This suit has been modified with the addition of a rare Mk2 h
 
 *R esul ts 7–1 0 are re ally just exam pl es of power armour suits that have unique elements crafted into them. Players should feel free to co me up with different names. You coul d even change the details entirely and ask your GM to devise suitable rules along similar lines to those here.
 
-155
-
 <!-- page 157 -->
 
 ## Relics
@@ -3996,8 +3694,6 @@ Most Black Templars use Devotion Chains to bind their weapons in their fists on 
 #### WITCHBANE (BLACK TEMPLARS)
 
 Black Templars Brother-Sergeant Navrell bore this chainsword into battle against Eldar pirates on the world of Scoth in the Ixaniad Sector. What started as a small skirmish escalated when a webway portal opened on a ridge above the fighting. Through it stepped a black-robed Farseer, and behind him, a stream of Eldar reinforcements. Navrell led three squads to eliminate the new threat. Crackling balefire and slicing shurikens decimated his men, but Navrell fought through to cut down the Farseer. The portal snapped shut, and Navrell’s chainsword slew many more Eldar that day. It was this deed that led to Navrell’s secondment to the Deathwatch, bringing his weapon, now named Witchbane, with him. Witchbane has an improved profile (see Table 3–14), and in addition, grants the bearer a +5 to any Willpower tests to resist the effects of psychic powers.
-
-156
 
 #### OCTAVIO’S BURDEN (BLOOD ANGELS)
 
@@ -4035,8 +3731,6 @@ When an Ork Waaagh ravaged the heavily colonised ice world of Geot, it was the S
 
 Skybolt is a unique power weapon crafted in the form of a heavy spear. While the Sacris Claymore is the weapon of choice among the tribesmen of the Storm Wardens’ home planet, spears are commonly used when fighting in larger battles, often in conjunction with a shield. This Relic was fashioned for an honoured Chapter Master from before the time of the Nemesis Incident, whose name is now lost. His weapon remains, a bold symbol to be wielded by a skilled warrior. Skybolt’s profile is given in Table 3–14. The bearer gains a +15 Fellowship bonus in any dealings with other Storm Wardens Space Marines.
 
-157
-
 <!-- page 159 -->
 
 Table 3– 14: Ch apter Re li cs
@@ -4071,8 +3765,6 @@ Jaw of Balanced, Melee — — 1d10+3 R 4 — N/A 10 30 Famed Bloodcharn Tearing
 
 Urion was an honoured member of the Ultramarines 1st Company, at the time of the invasion of Ultramar by Hive Fleet Behemoth. He was stationed at the Northern Polar Fortress during the defence of Macragge. He fought on the outer wall until it was overrun, his storm bolter reaping a heavy toll among the Tyranid horde. He defended the silo doors until they were breached, mowing down countless more bio-organisms. He battled in the catacombs as the surviving defenders fell back deeper and deeper. He fired burst after burst, each one finding its mark, until at last his ammunition was spent, when he charged into hand-to-hand combat and was overcome. Urion’s storm bolter was gifted to the Deathwatch, as a secret mark of respect and pledge of assistance. It grants the firer +15 Ballistic Skill when shooting at Tyranids.
 
-158
-
 #### JAW OF BLOODCHARN (ULTRAMARINES)
 
 The Jaw of Bloodcharn is the chainsword wielded by Tactical Squad Sergeant Kuriel during the war for a vital agri-world in the Ango sub-sector. Sudden attacks by dark-armoured Chaos Space Marines assassinated Kuriel’s Captain and the Sergeant stepped into his place to take command of the strike force. As the conflict escalated, Kuriel coordinated his efforts with allies from the Red Wolves and Sons of Orar Chapters, showing outstanding leadership ability. He was subsequently elevated to the 1st Company and his promotion to Captain was only prevented when he volunteered to join the Deathwatch. His weapon is the mark of a great commander. The Jaw of Bloodcharn adds +15 to Command Tests, and +10 when testing to prevent Cohesion Damage.
@@ -4102,8 +3794,6 @@ The Krixian Chainglaive combines the power of a long, curved, two-handed blade w
 #### PLASMA GUN 438
 
 The weapon denoted 438 in the Deathwatch armoury vaults is a plasma gun of ancient, pre-Heresy design. It has noticeably different muzzle casing than that of later patterns and exposed cooling ducts. While the gun is undeniably a powerful weapon, its provenance is entirely unknown. As such, many of the Deathwatch refuse to contemplate its use, for fear it has been in the hands of traitors, tainted with the blood of brethren. Plasma Gun 438’s bearer suffers a –20 penalty to Fellowship when dealing with other Space Marines, and imposes a –1 penalty on base Squad Cohesion.
-
-159
 
 <!-- page 161 -->
 
@@ -4143,8 +3833,6 @@ Skull of Bra nt or — — — — — — N/A — 3* 35 Di stin guis hed Trifla
 
 The Pleician Tome was created by a senior Tech-priest of the Adeptus Mechanicus, as a portable font of certain archives, templates and pieces of ancient lore. Even to a trained eye, the information is a seemingly random collection, with no easy means of navigation, and so it takes much study to glean anything relevant to a particular task. Indeed, only those with a wide knowledge of Machine Spirits and engine lore have any hope of understanding the information contained within. However, those with patience and the appropriate skills can find secrets of great use within the datacore. The Pleician Tome may only be requisitioned by Techmarines. The Techmarine gains an additional +10 bonus to Lore: Forbidden (Adeptus Mechanicus), and Tech Use +2d10 (roll each time).
 
-160
-
 #### REDEMPTION OF ST. SULECH
 
 A Deathwatch Kill-team posted to the isolated colony of St Sulech was caught up in the fighting when an Ork raiding force attacked. Delaying their extraction and the completion of their mission, the Space Marines chose to join the defence. Brother Frosius, a Devastator from the Imperial Fists Chapter, deployed in the highest tower of the Imperial shrine with his favoured heavy bolter, while the others remained below. Thanks to the devastating bursts of accurate fire from the tower, the Orks were defeated, but not without the loss of the rest of the Kill-team. Upon his return to Erioch, Frosius was severely censured for the decision to stay and fight. To this day, his heavy bolter remains a symbol of honour, but also a disregard for orders. The bearer of Redemption of St. Sulech may not be the Squad Leader. Whoever is the leader suffers a –10 penalty when testing to prevent Cohesion Damage.
@@ -4173,15 +3861,11 @@ The loss of a sacred Chapter Relic is a grievous occurrence, and the one who was
 
 This gauntlet was forged and first worn by a Techmarine serving in what is now the Orpheus Salient. The Deathwatch has long utilised shot selectors to deal with the unending diversity of aliens’ deviant designs. This forearm-mounted flamer embodies the same idea: a variable feed of dihydropromethium to a trifurcated ignition chamber allows versatility in how the rare fuel is expended. The Triflame Vambrace has three modes of fire: Concentrated, Wide, and Burst. In Concentrated mode, the incandescent blast ignites nearly anything with an inextinguishable flame. Agility Tests to avoid catching on fire, and to put out flames from the weapon, suffer a –20 penalty. Wide mode doubles the arc of the weapon to 60 degrees, doing an additional 1d5 Magnitude Damage to Hordes. In Burst mode, the weapon loses the Flame Quality, but inflicts massive damage while still forcing any target struck to take a Challenging (+0) Agility Test or catch fire as though caught in the blast of a Dragonfire Round.
 
-161
-
 <!-- page 163 -->
 
 ### The Shame of Keeper Lokhan
 
 Battle-Brother Lokhan was a Deathwatch Keeper during the infamous Feast of the Ascension incident on Erioch. It is said that Keeper Lokhan took personal responsibility for the incident that cost so many lives, and some whisper that he lost his Clavis during the event. He immediately embarked upon a Penance Quest, and has not sent a single communication to the Deathwatch since. However, as recently as 812 accounts exist of a lone Battle-Brother matching Lokhan’s description scouring the dead worlds along the Reach’s spinward edge for some unnamed foe.
-
-162
 
 <!-- page 164 -->
 
@@ -4202,8 +3886,6 @@ There are five basic vehicle types: ground vehicles, walkers, skimmers/hover veh
 –Brother-Sergeant Achero of the Black Consuls Chapter T
 
 here are a wide range of vehicles in the 41st millennium, from the average citizen’s ground vehicle and noble’s speeder, to the mighty tanks of the Imperial Guard, and the flyers and spacecraft soaring high over a planet. Vehicles make up an essential part of the Deathwatch armoury: drop pods, Rhino transports, and Thunderhawk gunships allow Space Marines to travel quickly, and strike suddenly and unexpectedly. On foot, a Space Marine is still highly dangerous, but only a localised threat, one that enemies can avoid and evade, or dispatch their most powerful forces against. With a vehicle, however, a Space Marine realises his true potential, and is able to strike locations at a time of his choosing, catching the enemy where he is weakest. Small wonder that when many think of the Space Marines, they envision a barrage of drop pods falling from the sky to smite the ground below.
-
-164
 
 <!-- page 166 -->
 
@@ -4239,8 +3921,6 @@ A Land Speeder is extremely fast and agile, able to perform complex manoeuvres a
 
 To drive or pilot a vehicle, a player must have the relevant Drive or Pilot Skill. Players may be able to drive a simple ground vehicle untrained at the GM’s discretion (with a suitable penalty to their Skill Tests, of course!) but driving a walker or piloting a flyer would be beyond them. When piloting or driving a vehicle, a player with the correct Skills will not have to make Skill Tests to perform routine driving or flying. The player is assumed to know how to take off, land, and obey local traffic laws. Skill Tests come in when the player is attempting something particularly challenging, or is trying to operate his vehicle during combat or another high stress situation. Ramming your vehicle into another vehicle during a high-speed chase would require a Skill Test, for example. High-speed evasive manoeuvring during an aerial dogfight may require several. These Skill Tests may be standard or opposed tests, depending on the situation. For example, both of the above situations would require an Opposed Test against the other drivers or pilots involved. Landing a shuttle during a thunderstorm or driving quickly on an icy road would require a standard Skill Test, modified due to circumstances. Table 4–1 sums up some of the different types of terrain a vehicle may travel through, and the penalties such terrain imposes on any Drive Tests. These penalties are cumulative with any other penalties the vehicle or driver may suffer.
 
-165
-
 <!-- page 167 -->
 
 Table 4– 1: Difficult Terra in and Other Hazard s
@@ -4260,8 +3940,6 @@ Players operating vehicles may take Actions during their Turns in a Combat Round
 #### VEHICLE ATTACKS
 
 Any Attack Actions a vehicle’s gunner or passenger may take are the same as those listed on Table 8–1: Combat Actions (see page 237 in the DEATHWATCH Rulebook), with the following restrictions. Any shooting from the vehicle suffers a –10 to hit if the vehicle moved its Tactical Speed in its previous turn. If the vehicle moved twice its Tactical Speed in its previous turn, shooting suffers a –20 instead. Gunners or passengers may take Full Attack Actions even if the vehicle has moved. A driver may take an Attack Action only if he has not used his entire Action to move the vehicle. A character with the appropriate Drive or Pilot Skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed that his expertise covers weapon use as well.
-
-166
 
 #### VEHICLE MOVEMENT
 
@@ -4303,8 +3981,6 @@ Although Combat rules could be used to represent high speed chases and pursuits,
 
 The basic move can be modified by various Manoeuvres available to the pilot. By adding difficulty to any Piloting Skill Tests, the pilot can perform more complicated Manoeuvres. Typically, only one Manoeuvre can be performed each turn. However, the pilot can choose to perform multiple Manoeuvres in a single Movement Action (unless the Manoeuvre specifically states otherwise). When a pilot combines Manoeuvres, he should determine the highest penalty to the required Piloting Test amongst all the Manoeuvres he wants to perform. Then, he should make that Piloting Test one degree more difficult for each additional Manoeuvre he adds. Then he makes the Piloting Test, and if the Test is successful, he gains the benefits of all the Manoeuvres he performed.
 
-167
-
 <!-- page 169 -->
 
 #### EXAMPLE
@@ -4328,8 +4004,6 @@ If a pilot wants to turn more quickly, he can make a Challenging (+0) Piloting T
 #### Sideslip
 
 Most flyers are equipped with vectored thrust engines, and can make small “sideslip” manoeuvres. To do this, a pilot must make a Difficult (–10) Piloting Test. On a success, and for each additional degree of success, he is able to move one Air Unit of his Tactical Speed directly to the left or right without changing the direction his flyer is facing, up to half
-
-168
 
 his Tactical Speed. The pilot may Sideslip before or after his remaining move, but the flyer must move its remaining Tactical Speed as normal.
 
@@ -4375,8 +4049,6 @@ RIGHT
 
 REAR
 
-169
-
 <!-- page 171 -->
 
 Table 4– 2: Vehicle Cri tical Hi t Chart
@@ -4419,8 +4091,6 @@ Expl odes: A direct hit to ammo stores, fuel tanks or another vital portion of t
 
 Repairing damaged vehicles is usually accomplished using the Tech-Use Skill. If a vehicle has suffered an Immobilised or Penetrating Hit critical, a character can spend 1d5 hours and make a Challenging (+0) Tech-Use Test to restore it to operational status (as long as he has the proper tools and supplies). Each additional success will reduce the repair time by one hour, to a minimum of one. Damaged weapons are also sometimes repairable as well. Before attempting to repair a damaged weapon, roll 1d10. On a 5 or lower, the weapon is too badly damaged to be repaired, and must be replaced. Repairing vehicles also restores half of their Integrity if the individual or individuals are working in a decently equipped repair shop and devote an additional 1d5 days to repairs. All of the vehicle’s Integrity can be repaired if the individuals devote an additional 2d5 days to repairs. Non-combat damage such as leaking fuel lines, cracked axles, or thrown treads can be repaired using the same system. Depending on the type of damage, however, the GM can decrease or increase the difficulty and time involved in the repairs. Replacing a tire shouldn’t take as long as rebuilding a skimmer’s thrusters, after all.
 
-170
-
 #### DROP POD
 
 While the Imperial Guard is rightfully called the Hammer of the Emperor, it is the Space Marines that are His lightning bolts. Their attacks rely on speed to deliver overwhelming force at the selected location, for despite their individual prowess it is very rare for a Space Marine assault force to outnumber its enemies. Once they arrive in orbit, the goal is to deliver Space Marines into combat with such swiftness and devastation that their foes cannot mount a defence, and nothing does this better than assault via drop pods. To hear the approach of a drop pod assault is to hear doom itself arriving, and to view them landing is to witness death from above. Often used by the Space Marines, drop pods are one-way planetary assault vehicles. Launched from orbiting starships, they scream through the planet’s atmosphere with oversized rocket thrusters boosting them far past terminal velocity. They use an on-board cogitator to guide themselves on a collision course to their targets. Even the most advanced air defence systems have difficulty locking on to a drop pod travelling at up to 12,000 kilometres per hour straight down. At the last moment, powerful retro-rockets around the base fire off, “slowing” the pod to a crushing, but survivable, landing.
@@ -4441,8 +4111,6 @@ Storm bolter (Facing All, Range 100m, S/2/4, 2d10+5 X, Pen 5, Clip 100, Reload 2
 
 Many of the Space Marine vehicles listed in this Chapter may be assigned to a Kill-team if their mission requires it. Each vehicle has a Renown requirement; ancient Land Raiders are only assigned to Battle-Brothers who have proven themselves worthy of such an honour! During the Preperation step for any Mission (see page 227 in the DEATHWATCH Rulebook), the Killteam leader may request a vehicle for his Kill-team. If the leader’s Renown is high enough and the GM agrees that the vehicle is appropriate for the mission, the Kill-team may have access to the vehicle. Under normal circumstances, the Kill-team acts as the vehicle’s crew. However, at the GM’s discretion, the vehicle may include additional crew to operate it; a Thunderhawk Gunship would have its own crew if the Kill-team needs it for extraction, as an example.
 
-171
-
 <!-- page 173 -->
 
 #### Special Rules
@@ -4452,8 +4120,6 @@ Drop Pod Assault: Drop pods are somewhat unique amongst vehicles, in that once t
 #### LAND RAIDER
 
 The STC design of the Land Raider pre-dates the Imperium by many thousands of years. Its original design was lost during the Age of Strife, and remained unknown for centuries before it was re-discovered by legendary Techno-Archaelogist Arkhan Land. Arguably the most advanced and powerful battle tank in current service with the Adeptus Astartes, the Land Raider contains many specialised and complex systems. The tank is hermetically sealed to allow it to operate in nearly any environment, from hard vacuum to underwater depths. Every Land Raider contains a high-functioning machinespirit and command and control equipment. Individual squad status screens allow a commander to observe his squad’s biostatus readouts, relayed through the tank’s communication dish. Land Raiders also contain holographic tactical displays and direct interfaces with the tank’s machine-spirit. These provide the vehicle’s commander with access to vast amounts of battlefield information, meaning that the Land Raider is well suited for a command and control hub in addition to being a front line fighting vehicle and transport. Additional features of the Land Raider include atmospheric sampling gear, rad-counters, ail filtration and purification, multispectral optic periscopes around the turret rings, gene-coded controls for security purposes and slaved remote targeting systems to control the sponson weapons. Protected by bonded ceramite and adamantium armour, the Land Raider is all but impervious to most destructive weaponry. These vehicles are considered blessed artefacts to the Techmarines who oversee its repair and maintenance, due in part to the strength of the tank’s machine-spirit. Many devotees of the Machine Cult believe that a substantial portion of the Omnissiah’s essence resides within the impenetrable adamantium hull of a Land Raider. In fact, there are many legends and stories of Land Raiders continuing to function and fight under the sole direction of their machine-spirits after the death or incapacitation of the crew. Type: Ground Vehicle Tactical Speed: 15 m Cruising Speed: 70 kph Manoeuvrability: +0 Structural Integrity: 95 Size: Enormous Armour: Front 50, Side 50, Rear 50 Crew: Driver, Commander
-
-172
 
 Carrying Capacity: 12 Space Marines or equivalent cargo. Renown: Distinguished
 
@@ -4485,8 +4151,6 @@ The Helios variant of Land Raider was created by the Red Scorpions Chapter as a 
 
 The origin of the Land Raider Prometheus design is an enigma that has yet to be solved, although some Tech-adepts of Mars believe that the Prometheus is a variant of the mysterious “Tartarus” pattern Land Raider (a theory that has never been proved). Others claim that it was developed on Nocturne by Space Marines of the Salamanders Chapter. The Land Raider Prometheus mounts two twin-linked heavy bolters in each sponson and it includes extensive communications and sensor equipment. All Land Raiders contain a tactical holosphere and squad status displays, but the Prometheus augments these systems with a long-range signals booster for improved communications at all levels. It also utilises secure multiband communications for co-ordination with allied forces, and transmission monitoring equipment for interception and decryption of enemy signals. In addition, the Prometheus features a multi-spectral ground surveillance auspex for locating and tracking enemy forces. This information can then be sent forward to other Imperial forces. The Land Raider Prometheus replaces the twin-linked lascannon sponsons with two twin-linked heavy bolters: Sponson-mounted twin-linked heavy bolters (Front/Side, Range 150m, Heavy, –/–/10, 2d10+10 X, Pen 6, Clip 400, Tearing, Twin-linked) The Land Raider Prometheus removes the top-mounted heavy bolters and replaces them with improved command and control gear.
 
-173
-
 <!-- page 175 -->
 
 Improved Command and Control: The special features of a Land Raider Prometheus allow a character using them to use his Command skill to affect a number of squads, units (such as a Thunderhawk or Predator Tank) or Kill-teams (in any combination) equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron Discipline, Master Orator, and the like. Any character using this equipment also gains a +20 bonus to Command Skill Tests and may re-roll any failed Command Skill Tests. These systems are often used to coordinate the actions of large forces, up to the size of a Space Marine Battle Company.
@@ -4498,8 +4162,6 @@ The Land Raider Redeemer is an evolution of the Land Raider Crusader design, int
 #### Land Raider Terminus Ultra
 
 The design of the Terminus Ultra pattern maximises its ability to destroy enemy armoured vehicles and threaten even the most powerful forces on the battlefield. The Terminus Ultra pattern sacrifices all of its transport capability to mount a trio of twin-linked lascannons supplemented by two additional sponson-mounted lascannons, granting it a formidable array of high-powered armament. However, these venerable war machines are only fielded in the most dire circumstances, for the huge power build-up generated when a Terminus Ultra fires can cause irrevocable damage to its systems. Carrying Capacity: None The Land Raider Terminus Ultra replaces all of its weapons with the following: Three twin-linked lascannons (Facing Front, Front/Right, and Front/Left, Range 300m, Heavy, S/–/–, 6d10+10 E, Pen 10, Clip 30, Twin-linked) Two lascannons (Facing Right, Left, Range 300m, Heavy, S/–/–, 6d10+10 E, Pen 10, Clip 30) Power Overload: If four or more results of 90–100 are rolled when firing the Terminus Ultra’s weapons, the vehicle automatically generates one roll on the vehicle critical hit chart against itself, unmodified by the Reinforced Hull rule.
-
-174
 
 #### LAND SPEEDER
 
@@ -4539,8 +4201,6 @@ Gunner-operated heavy bolter (Facing Front/Right, 150m, –/–/10, 3d10+1 X, Pe
 
 Skimmer: This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground.
 
-175
-
 <!-- page 177 -->
 
 Jamming Beacon: Auspexes, locator beacons, teleport homers, and similar wargear does not function within 15 meters of a Land Speeder Storm. The etheric interference caused by a Jamming Beacon also makes it difficult for other forms of teleportation, including summoning of daemons from the warp, within this radius. The GM should use his discretion as to whether or not a particular type of teleportation (such as those listed above) should function, and to what extent.
@@ -4548,8 +4208,6 @@ Jamming Beacon: Auspexes, locator beacons, teleport homers, and similar wargear 
 #### SPACE MARINE BIKE
 
 Many Space Marines find that the use of heavy motorbikes greatly enhances their ability to strike rapidly at an opponent’s weaknesses. Each of these combat bikes is huge, with reinforced frames to not only carry the immense weight of the power armoured rider but also to withstand the intense combat manoeuvring they must endure. Layers of armour plating run along the sides, protecting the oversized engine and fuel tank (the rider’s own power armour also adds protection to the bike as well). The tyres themselves can withstand most small arms fire, and contain bladders of pressurised foam to seal punctures. The overall impact of such a powerful vehicle moving at speed is enough to drive right through most enemy barricades, even penetrating rockcrete walls with little diminishment of velocity. Each bike also has built-in weaponry, commonly a pair of linked bolters mounted along the forward armour cowling, fixed to fire in the direction of travel. The sheer amount of
-
-176
 
 bolter shells that can be brought to bear at whatever xenos that might stand in the way of their charge is often enough to make the enemy break and run before the bikes have even reached them. Despite this potent firepower, many drivers also carry personal weapons, such as bolt pistols or even close combat weapons such as chainswords for greater flexibility. This is especially true once the bikes are in the midst of their foe, where selected pistol shots can bring down enemies to their sides and rear. A common upgrade is to add a sidecar, both to carry an extra Space Marine and to allow a separate gun mounting. A sidecar can carry a larger weapon for the passenger to fire, such as a heavy bolter or a multi-melta. These Attack Bikes are more akin to mobile heavy weapon platforms, combining the speed and flexibility of a bike unit with the firepower of a Devastator squad. Type: Ground Vehicle Tactical Speed: 20 m Cruising Speed: 110 kph Manoeuvrability: +15 Structural Integrity: 15 Size: Hulking Armour: Front 18, Side 14, Rear 14 Crew: Driver Carrying Capacity: Personal gear only Renown: Initiate
 
@@ -4577,15 +4235,11 @@ Predator Destructor: Turret-mounted Autocannon (Range 300m, Heavy, S/2/5, 4d10+5
 
 Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the results, rounding up. This does not affect rolls on the Critical Hit chart generated by Righteous Fury.
 
-177
-
 <!-- page 179 -->
 
 ## RHINO APC
 
 The Rhino is perhaps the most durable and versatile vehicle in the Imperium as well as one of the most ancient, predating even the Great Crusades. It is strong enough to withstand most standard firepower, allowing it to transport its cargo of Space Marines quickly and safely directly into intense warzones. The rugged yet simple design has also allowed it to serve as the basis for a host of other vehicles, ranging from main battle tanks to communications and command centres, and mobile heavy artillery. All these features and more have made it the main transport for the Adeptus Astartes. The Rhino began as the RH1-N–0 Tracked Exploration and Multi-Purpose Defence Vehicle, one of the legendary creations of the Standard Template Construct (STC) system designed to aid colonists as Humanity began its first conquest of the stars. These explorers needed a vehicle that could operate in unexpected types of terrain and environments, could be manufactured from differing materials depending on the planet, and could run on a wide variety of nativeproduced fuels. As the colonists began facing ever-morehostile xenos races, many began adapting the Rhino into more of a military role. By the end of the Dark Age of Technology, the Rhino had become the mainstay troop transport for all armed forces and had already been adapted into a multitude of variants, only some of which have remained in use or been rediscovered in current times.
-
-178
 
 During the Age of Strife, however, many of the secrets of the Rhino were lost and it was considered too valuable to entrust to lesser forces. With the rise of the Emperor and the Great Crusades, it was decided that only the Adeptus Astartes and selected other elite forces (such as the later Adepta Sororitas) would forthwith be allowed to operate them. There have been few major refinements over following millennia, a testament to the soundness of the original design. In all forms, Rhinos have two side hatches as well as a wide rear door and upper hatch, making movement in and out very simple. The crew consists of a single driver/tank commander. Overall it is a fitting transport for such warriors as the Adeptus Astartes, and each vehicle is as much a member of the Chapter as the Space Marines. Indeed, many have survived dozens of centuries, and should they have to be removed from active service they will stay on as honoured relics of the Chapter’s history. Like all Space Marine vehicles, the Rhino used by Adeptus Astartes Chapters is heavily armoured and ruggedly built. Type: Ground Vehicle Tactical Speed: 15 m Cruising Speed: 70 kph Manoeuvrability: +0 Structural Integrity: 25 Size: Enormous Armour: Front 31, Side 31, Rear 20 Crew: Driver Carrying Capacity: 10 Space Marines with wargear. Renown: Respected
 
@@ -4617,8 +4271,6 @@ Pintle-mounted storm bolter (Facing All, 100m, S/2/4, 2d10+5 X, Pen 5, Clip 100,
 
 Reliable: Any Tech-Use Test made to repair or restore this vehicle receives a +20 bonus Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the results, rounding up. This does not affect rolls on the Critical Hit chart generated by Righteous Fury. Improved Command and Control: The special features of a Damocles Command Rhino allow a character using them to use his Command skill to affect a number of squads, units (such as a Thunderhawk or Predator Tank) or Kill-teams (in any combination) equal to his Fellowship bonus. This effect combines with Fellowship-based Talents such as Iron
 
-179
-
 <!-- page 181 -->
 
 Discipline, Master Orator, and the like. Any character using this equipment also gains a +20 bonus to Command Skill Tests and may re-roll any failed Command Skill Tests. These systems are often used to coordinate the actions of large forces, up to the size of a Space Marine Battle Company.
@@ -4626,8 +4278,6 @@ Discipline, Master Orator, and the like. Any character using this equipment also
 #### SPACE MARINE DREADNOUGHT
 
 For some Space Marines, their duty does not end—even in death. When a truly valiant and lauded warrior of the Adeptus Astartes is finally laid low on the field of battle, his brother space marines may bring his body back when they return to their watch station, battle barge, or fortress monastery. Space Marines are notoriously difficult to slay, and so long as the barest hint of life remains in his shattered form, the chapter Techmarines can resurrect him. His body is interred within the complex life-support system of a specially-designed sarcophagus. Within this tomb he must remain, but even then he can still join his fellow Adeptus Astartes in battle. Standing three times the height of a Space Marine in power armour, the Dreadnought is a bipedal combat walker used exclusively by the Adeptus Astartes. The oversized torso carapaces, massive weapon arms, and squat, solid legs give the Dreadnought an awkward, ungainly appearance. In fact, nothing could be further from the truth. These war machines move with surprising speed and fury, capable of scything through hordes of opponents or destroying nearly any target with a fearsome arsenal of weaponry. This is as much due to the pilot as it is the marvel of the machine’s construction— for instead of a mere driver, each Dreadnought contains the sarcophagus of a great Space Marine hero, preserved at the brink of death. A Dreadnought is a treasured relic for any chapter, a true piece of living history. Often they are left to sleep in hallowed crypts below a chapter’s fortress monastery, only awakened in times of great need. At the same time, the sarcophagus can keep its occupant alive for millennia, or even longer. One of the oldest Dreadnoughts is Bjorn the Fel-Handed of the Space Wolves, who fought alongside his Primarch Leman Russ in the Horus Heresy—ten thousand years ago. A Dreadnought can remember—and may have even lived—the greatest events of a chapter’s history, and also possesses the distilled memories of the intervening millennia of war. For this they are revered and respected by their brothers, and their wise council is sought at the darkest times. Dreadnoughts are extremely resilient fighting machines, with massive armour plates protecting the torso, arms, and legs. They do have substantially less armour to the rear, but the Dreadnought’s exceptional manoeuvrability all but guarantees that getting behind one is a very difficult proposition. Their manoeuvrability and armour means Dreadnoughts excel at fighting in built-up areas, tight quarters such as underground tunnels, and even boarding actions aboard enemy starships. Other armoured vehicles and enemy infantry might possess long-ranged anti-armoured weaponry, meaning Dreadnoughts excel when they can close quickly with a foe to make the best use of their assault weaponry and closecombat power.
-
-180
 
 Most patterns of Dreadnoughts are also prized for their versatility. Their arms can be equipped with weapons for almost every battlefield role; close support with multi-meltas and heavy flamers, fire support with assault cannons and plasma cannons, and tank hunting with lascannons and missile launchers. The Dreadnought’s massive bulk allows for an extremely stable firing platform, and the Dreadnought is also well-equipped with targeters, recoil dampeners, massive ammunition stowage, and sophisticated liquid-nitrogen cooling systems. In addition to ranged weaponry, many Dreadnoughts carry a close-combat power weapon, a brutal fist incorporating magnacoil servos for vastly increased arm strength. A Dreadnought can tear through troops or vehicles with equal ease, and makes one a horrifying opponent to face in close combat. The Dreadnought is powered by a thermic reactor located in the core of the vehicle—next to the sarcophagus it is the most heavily protected aspect of the vehicle. All of these aspects make the Dreadnought the pinnacle of technology in the Imperium of Man. However, it is the fusion between the mechanical and biological that makes Dreadnoughts truly unique.
 
@@ -4663,8 +4313,6 @@ A Dreadnought may equip its left and right arms with any of the following option
 
 Walker: Walkers are able to ignore penalties for moving through difficult terrain, and negotiate obstacles such as rock slides, tank traps, fallen trees, and shattered buildings without penalty. Combat Walker: Dreadnoughts always have a Basic Melee Attack (representing their ability to charge, batter, and smash targets): (Melee, 1d10+14 I, Pen 0, Unwieldy) Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the results, rounding up. This does not affect rolls on the Critical Hit chart generated by Righteous Fury.
 
-181
-
 <!-- page 183 -->
 
 #### Dreadnought Special Rules
@@ -4674,8 +4322,6 @@ Dreadnoughts are a unique fusion of man and machine, and thus have aspects of bo
 #### IRONCLAD DREADNOUGHT
 
 Ironclad Dreadnoughts are an uncommon variant of Dreadnought, designed for brutal, close-combat assaults on fortifications and emplacements. When faced with fortified positions, these units are brought in to clear the way. Ironclads forgo the options for long-ranged weaponry in exchange for extremely heavy armour plating and incredibly destructive close-combat weapons. Massive chainfists can cut through adamantium armour, while a seismic hammer can pulverize an entire rockcrete bunker with a single blow. Type: Walker Tactical Speed: 8m Cruising Speed: 10 kph Manoeuvrability: — Structural Integrity: 35 Size: Enormous
-
-182
 
 Armour: Front: 43, Side 36, Rear 20 Carry Capacity: None Crew: One Space Marine Hero
 
@@ -4711,8 +4357,6 @@ Spacecraft: This vehicle may exit the atmosphere. While in the atmosphere it may
 
 The Stormraven gunship is a versatile and extremely potent strike craft, a smaller brother to the ubiquitous Thunderhawk. Primarily used by the Blood Angels Space Marines, the STC files for the Stormraven were discovered on Mars only a thousand years ago. After a thorough vetting process by the Adeptus Mechanicus, the gunship was given to select Space Marine Chapters for use. However, rumours abound that the Stormraven has served Humanity far longer than the “official” records suggest, particularly in the armouries of the secretive Grey Knights of Titan. There may be some truth to these rumours, because soon after the templates were unearthed, Stormravens became available to Watch Commanders in the Reach. The Stormraven is smaller than the Thunderhawk, but correspondingly more agile. It can serve either as a firesupport gunship or as a rapid-insertion strike vehicle equally well, with numerous egress-hatches. It is even designed to allow the aerial deployment of assault troops armed with jump packs. Type: Spacecraft Tactical Speed: 30 m / 30 AUs Cruising Speed: 3,000 kph Manoeuvrability: +35 Structural Integrity: 35 Size: Enormous Armour: Front 37, Side 37, Rear 37 Crew: Pilot
 
-183
-
 <!-- page 185 -->
 
 Weapons: Front-mounted twin-linked assault cannon (Facing Front, 150m, –/–/10, 3d10+6 I, Pen 6, Clip 300, Reload 3Full, Tearing, Twin-linked), Twin-linked Heavy Bolters (Range 150m, Heavy, –/–/10, 2d10+10 X, Pen 6, Clip 400, Tearing, Twin-linked), 4 Bloodstrike missiles (Facing Front, 750m, S/–/–, 4d10+6 X, Pen 14, each missile can only be fired once) Carrying Capacity: 12 Space Marines in power armour (or 6 with jump packs) and 1 Dreadnought or 12 tonnes of cargo carried by the rear cargo grapples
@@ -4724,8 +4368,6 @@ Spacecraft: This vehicle may exit the atmosphere of a planet. While in the atmos
 #### VINDICATOR
 
 A very old and highly prized variant on the Rhino chassis, the Vindicator is a siege tank for Space Marine assaults. The Vindicator mounts a massive demolisher cannon for breaching enemy walls and fortifications. The Vindicator is usually deployed to support Space Marines involved in fighting in dense terrain, such as jungles or street fighting in the depths of a ruined city. The design of the Vindicator has been upgraded numerous times over the millennia since the Horus Heresy, and the Vindicator has earned an honoured place at the forefront of any Space Marine assault. The Deathwatch occasionally fields Vindicators when Kill-teams require the support of the tank’s heavy armour, siege shield, or demolisher cannon to break open an enemy fortification. Type: Ground Vehicle Tactical Speed: 15 m Cruising Speed: 70 kph Manoeuvrability: +0 Structural Integrity: 45 Size: Enormous Armour: Front 42, Side 31, Rear 20 Crew: Driver, Gunner Carrying Capacity: None Renown: Distinguished
-
-184
 
 #### Weapons
 
@@ -4759,8 +4401,6 @@ Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, 
 
 Titans are massive walking war machines, the most powerful vehicles the Imperium can field—though to call them a mere “vehicle” is to belittle their sheer awe-inspiring power. Plated in thick adamantium armour, protected by crackling void shields, and mounting terrifyingly destructive weapons, Titans are more than simply fighting machines. They are the wrath of the Omnissiah present on the field of battle, and the tech-adepts of the Adeptus Mechanicus revere them as such. Titans are organised into Titan Legions, controlled by the Adeptus Titanicus—itself the military arm of the Adeptus Mechanicus. From their Forge worlds, the Mechancius dispatches its Titans throughout the galaxy to reinforce the fighting forces of the Imperium. To the Mechanicus, Titans are living relics, carefully tended with thousands of rituals and prayers. The loss of a Titan is a grievous blow, each mourned on the Titan’s Forge world as one might mourn the death of a great leader or peerless warrior. Thus, Titans are not sent forth needlessly, but only dispatched when their presence is the only possibility of changing the tide of battle. Titans are bipedal machines that tower over other vehicles on the battlefield. Most have two arms sporting weapons more powerful than anything carried by lesser vehicles, and the larger variants often have carapace-mounted weapons as well. They have heavily armoured chests containing massive and dangerously volatile plasma reactors, the burning heart of the Titan. The machine’s head is the command module, where the vehicle’s pilots and crew direct the Titan’s actions. The Warhound Titan is the smallest class of Imperial Titan, sometimes referred to as “Scout” Titans. Though it may seem ludicrous to think of these behemoths as scouts, compared to the larger Reavers, Warlords, and the monstrous Imperators, the Warhound is lightly armed and armoured. However, it is much faster and more agile, allowing it to outflank and outmanoeuvre larger Titans. For this reason, Warhounds often operate in pairs. The Warhound is crewed by devout members of the Adeptus Mechanicus. The commander of any Titan is known as a Princeps, and he communes directly with the Titan’s machine-spirit through mind-impulse controls. Two Moderati aid him in this task, one of whom serves as the steersman and navigator while the other functions as the gunnery commander and sensor operator. The forth member of the crew is a Tech-priest, who remains in the Titan’s engine room and controls the plasma reactor, constantly monitoring and balancing its power output to avoid catastrophic meltdown or a runaway reaction. Several mono-tasked servitors aid the crew in their operations. In battle, Warhounds often operate on the flanks of conflicts, seeking enemy tanks and infantry more often than other Titans. Their weapons—Vulcan Mega-bolters, Doublebarrelled Turbolaser Destructors, Inferno Guns, and Plasma Blastguns—are the lightest Titan weapons, better at taking out tanks and infantry than enemy machines.
 
-185
-
 <!-- page 187 -->
 
 In the Jericho Reach, the Titans of the Legio Venator have proven invaluable in the Crusade, as much so as the contributions of the Adeptus Astartes. While the Legion’s Warlords and Reavers earn much of the glory with their impressive contributions to decisive victories, the Warhounds of the two scout maniples sent through the Gate win just as many battles with accurate intelligence and crippling hit and fade strikes.
@@ -4773,8 +4413,6 @@ Lupus Tempestus is a renowned machine, a veteran Titan of the Legio Venator. In 
 
 The Lupus Tempestus is equipped with two arm-mounted weapons, a Plasma Blastgun and a Vulcan Mega-bolter. All of a Titan’s weapons may fire in a turn, as they are either being fired by the Moderati or the Princeps. Plasma Blastgun: the plasma blastgun has two firing modes. It may only be fired in one mode in any given turn: Regular: (Facing Front/Left/Right, Range 600m, Heavy, S/2/–, 2d10+20 E, Pen 8, Clip —, Reload —, Blast [12], Volatile) Maximal: (Facing Front/Left/Right, Range 800m, Heavy, S/–/–, 3d10+26 E, Pen 10, Clip —, Reload —, Blast [16] Volatile) Vulcan mega-bolter: (Facing Front/Left/Right, Range 400m, Heavy, –/–/15, 2d10+13 X, Pen 7, Clip 14000, Reload —, Inaccurate, Storm, Tearing) These are two additional weapons the Warhound is often equipped with: Double-barrelled Turbo-laser Destructor: (Facing Front/ Left/Right, Range 1000m, Heavy, S/–/–, 4d10+30 E, Pen 20, Clip —, Reload —, Blast [8], Felling [2], Twin-linked) Inferno Gun: (Facing Front/Left/Right, Range 50m, S/–/–, 2d10+15 E, Pen 8, Clip 200, Reload —, Flame, Reliable)
 
-186
-
 #### Special Rules
 
 Super-heavy Walker: Walkers are able to ignore penalties for moving through difficult terrain, and negotiate obstacles such as rock slides, tank traps, fallen trees, and shattered buildings without penalty. This walker is particularly large and powerful. It is 14 metres tall and can walk over obstacles 5 metres high, or simply bulldoze through walls, forests, or medium-sized buildings without suffering negative affects. Enhanced Auspex Arrays: Titans have powerful auspex arrays to aid in combat. The crew of this vehicle suffers no penalties for darkness, foul weather, or other effects that would normally obscure vision. In addition, they gain a +20 to all Awareness Tests, and may make Awareness Tests at ranges of up to 5 kilometres (at the GM’s discretion, the Auspex may function far further than that in certain circumstances, such as if the target is another Titan). Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit chart generated by Righteous Fury. Titanic Critical Hits: Titan and other extremely large vehicles use their own Critical Hit Chart, see page 188. Weapon Qualities: Titan-class weapons have certain unique characteristics based on their size: Vulcan Mega-bolter—Area Saturation: The Vulcan Megabolter is extremely inaccurate, and a Titan’s crew often simply saturate an area with fire to eliminate swaths of troops. When used in this manner, instead of firing normally designate a 20 metre by 20 metre area. The Titan then makes one Ballistic Skill Test against each target in the area—anything hit takes one hit from the Vulcan Mega-bolter, and can dodge as normal. Inferno Gun—Titanic Flame Weapon: When firing the Inferno Gun the Titan may pick any point with the weapon’s range as the point of origin for the spray. The spray extends for 40 metres past that point, following normal Flame rules. Void Shields: Titan generators can produce enough power to run massive void shields, protecting the vehicle in an invisible nimbus of energy. However, void shields can be overloaded by sustained fire. Void shields count as a barrier with 25 AP that surrounds a Titan in all directions at a 5 metre distance. To disable a void shield, attacks must deal 20 damage past the 25 AP. This damage is cumulative (to represent the void shield) slowly overloading, but a weapon’s Penetration has no effect on a void shield. Attacks from within the 5 metre projection distance ignore the void shields and directly affect the Titan. The Warhound has two void shields, each of which must be brought down before any ranged attacks outside the void shield radius can affect the Titan. Once a shield is brought down, the Tech-priest can attempt to restore them by making a Difficult (–10) Tech-Use Test. Success means one shield is restored in 1d5+5 Rounds. This time is reduced by one Round for every degree of success, to a minimum of one Round. Renown: Titans have no rating, as they are near-unique relics guarded zealously by the Adeptus Mechanicus and deployed only with their approval and scrutiny. One can only enlist a Titan’s aid at the GM’s discretion.
@@ -4786,8 +4424,6 @@ Super-heavy Walker: Walkers are able to ignore penalties for moving through diff
 Players can use the profile to represent any Warhound Titan, not just Lupus Tempestus. This is why a Warhound’s additional weapon options are included in the profile. Warhounds may be constructed with any two of the weapon options, and may even choose two of the same option. However, the most common weapon pairings are a Plasma Blastgun and Vulcan Mega-bolter, or a Double-barrelled Turbo-laser Destructor and Inferno Gun. This gives the Titan both anti-armour and anti-infantry capability. CHAOS TITANS
 
 This profile can also be used to represent a Chaos Warhound. During the Horus Heresy, schism split the Adeptus Mechanicus as well as the Imperium, and many of the Titan Legions fell to the service of Chaos. It is unknown just how many Titans serve the ruinous powers in the Jericho Reach, but the corrupted Forge World of Samech regularly deploys Warhound Scout Titans against the forces of the Imperium, including the Malificus Rex, Cerberus Valificant, Sentius Tartarian, and Anticident Pestilium. Rules-wise, a Chaos Warhound shares much of the same profile as an Imperial Warhound, therefore, to represent a Chaos Warhound, use the Imperial profile (choosing any two of the listed weapons) with the following modifications: Crew: The crew of many Chaos Warhounds are possessed and mutated by the warp, to the point where they are either dead or their bodies have fused completely with the machine. The Titan’s feral machine-spirit, merged with daemonic entities and the damned souls of its crew, run the machine. The Titan ignores the effects of all Critical Hit results of 1–4, and anything that affects the crew does nothing—they are already long dead. Dirge Caster: Massive speakers built into the Titan’s carapace boom out foul prayers and invocations to the Ruinous Powers, bolstering the morale of all worshippers of Chaos in the vicinity. Those who fight in the shadow of the machine do so with renewed vigour, knowing that the gaze of the Chaos Gods is upon them. All followers of Chaos within 100 metres gain the Fearless Talent.
-
-187
 
 <!-- page 189 -->
 
@@ -4827,8 +4463,6 @@ Co rpse of the God Machine: The Titan’s reactor flickers and dies, and the dea
 
 Ap oc alyptic Explosion!: The containment of the Titan’s plasma reactor breaches, resulting in a hor rific explos ion. Ro ll 2d1 0 and multiply the result by 10. This is the blast zone. Everything within the blast zone ta ke s 5d10+1 0 E damage , wi th a Pen of 10 (roll once for everyone). Reduce the rolled damage result by 2 for ev ery full 10 me tres the ta rget is from the explodi ng Titan. Where the Titan once stood are only a few charred pieces and a giant cra ter pl ated in molten glass.
 
-188
-
 <!-- page 190 -->
 
 ## CHAOS VEHICLES
@@ -4853,8 +4487,6 @@ The vehicles utilised by the servants of the Ruinous Powers often bear an uncann
 
 Land Raider: Chaos forces use Land Raiders as assault vehicles to deliver traitor forces into battle. The rules for the Chaos Land Raider are the same as the Imperial Land Raider, although Chaos forces normally have no access to any Land Raider variant. Predator Tank: Similar to the Loyal Space Marine Chapters, Chaos forces use the Predator as a battle tank. The rules for the Chaos Predator are the same as the Imperial Predator. Rhino APC: Chaos forces use the Rhino just as their Imperial foes do, as a ubiquitous transport vehicle. The rules for the Chaos Rhino are the same as an Imperial Rhino except for three differences: •Chaos Rhinos are armed with combi-bolters (an Astartes bolter with the Twin-linked Quality) rather than storm bolters. •At the GM’s discretion, a Chaos Rhino may be equipped with dirge-casters or other horrific devices designed to sap the will of those around them. These impose a –10 penalty to Willpower on all non-Chaos forces within 10 metres of the vehicle. •Chaos forces do not use the Razorback variant of the Rhino. Space Marine Bike: Chaos Space Marines use bikes in almost exactly the same way as their Imperial counterparts, though they usually adorn them with spikes and blades to make the impact of a charge more devastating. Chaos Space Marine bikes follow all the rules for Imperial bikes. Dreadclaw Drop Pod: Instead of the standard Space Marine drop pods, Chaos forces use the archaic Dreadclaw drop pod. The Dreadclaw is more than simply a drop pod—it has limited flight capabilities, allowing it to relocate and transport Chaos Space Marines from its initial drop zone. Dreadclaw drop pods differ from Deathwatch drop pods. Before they land, Dreadclaw drop pods use the Drop Pod Assault special rules, which do not apply after their initial landing. After they land, Dreadclaw drop pods gain the Skimmer rules, a Tactical Speed of 20 metres, and a Cruising Speed of 150 kph. They may take off and continue moving after they have landed.
 
-189
-
 <!-- page 191 -->
 
 #### CHAOS HELL BLADE FIGHTER
@@ -4876,8 +4508,6 @@ A larger cousin to the Hell Blade, the Hell Talon is a heavy craft designed for 
 #### Weapons
 
 Gunner-operated Autocannon (Facing Front, Range 300m, Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 200) Gunner-operated twin-linked lascannon (Facing Front, Range 300m, Heavy, S/–/–, 6d10+10 E, Pen 10, Clip 30, Twin-linked) Commander-operated Bomb Rack (Facing Down, Range 30m, S/–/–, 3d10+10 X, Pen 6, Clip 1, Blast [15])
-
-190
 
 #### Special Rules
 
@@ -4923,8 +4553,6 @@ Defilers are terrifying armoured machines, resembling sixlegged metal crabs with
 
 Two Crushing Claws (melee, 2d10+20 R, Pen 8, Tearing, Unwieldy) Reaper Autocannon (Range 300m, Heavy, S/3/6, 4d10+5 I, Pen 4, Clip 500, Twin-linked) Havoc Launcher (Range 100m, Heavy, S/2/–, 2d10 X, Pen 2, Clip 8, Blast (4), Devastating (2) )
 
-191
-
 <!-- page 193 -->
 
 Defiler Battle Cannon (Range 300m, Heavy, S/–/–, 3d10+5 X, Pen 8, Clip 50, Blast (8), Devastating (4) )
@@ -4932,8 +4560,6 @@ Defiler Battle Cannon (Range 300m, Heavy, S/–/–, 3d10+5 X, Pen 8, Clip 50, B
 #### Special Rules
 
 Walker: Walkers are able to ignore penalties for moving through difficult terrain, and negotiate obstacles such as rock slides, tank traps, fallen trees, and shattered buildings without penalty. Daemonic Possession: The Defiler may fire all of its weapons as part of the same Half Action each turn, and may do so even if in melee (though it must do so at different targets than those it is engaged with). If in melee, it may spend an additional Half Action to make one attack. A Defiler counts as having the Lightning Attack Talent. Nobody can ride within a Defiler. Finally, the Defiler ignores the Jarring Blow and Staggered Vehicle Critical Hits, and any other critical effects that might target a pilot—the daemon within simply does not care about such mundane concerns.
-
-192
 
 ## TAU VEHICLES
 
@@ -4967,8 +4593,6 @@ Driver-operated burst cannon (Facing Front, 60m, –/–/10, 2d10+2 E, Pen 4, Cl
 
 Skimmer: This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground. Decoy Launchers: Sophisticated electronic decoys combined with flares and chaff launchers make this vehicle harder to target. At any point during the pilot’s turn, he may activate the vehicle’s decoy launchers as a Free Action. Until the beginning of his next turn, anyone shooting receives no bonus to Ballistic Skill due to the vehicle’s size. Decoy launchers may be used three times before they must be refilled and replaced.
 
-193
-
 <!-- page 195 -->
 
 Drones: The Devilfish normally carries two Gun Drones (see page 367 in the DEATHWATCH Rulebook) attached to the front of the tank. These Drones may fire their weapons using their normal BS in addition to the vehicle’s weapon.
@@ -4980,8 +4604,6 @@ The Hammerhead gunship is the main battle tank of the Tau forces. Most of the in
 #### Weapons
 
 Two driver-operated burst cannons (Facing Front, 60m, –/– /10, 2d10+2 E, Pen 4, Clip 500) Turret-mounted Railgun (choose one of the following every round): •Armour Piercing Round (500m, S/–/–, 3d10+30, Pen 15, Clip 30, Reload 5 Full)
-
-194
 
 •Submunition Round (500m, S/–/–, 2d10+5, Pen 5, Clip 30, Reload 5 Full, Blast (6) )
 
@@ -5033,8 +4655,6 @@ Drone-operated twin-linked long-barrelled burst cannons (Facing Front, 120m, –
 
 Flyer: This aircraft uses aerodynamic principals to stay aloft. When airborne, it must move at least half its cruising speed at all times lest it crash to the ground. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes to the ground. Anti-Grav Engines: The Remora may count as a Skimmer (and follow all the rules for a Skimmer) for up to 10 minutes before it must return to counting as a Flyer. It may do this once every hour. Stealth Field Generator: The Remora’s Stealth Field Generator is always in one of two modes—Active or Passive. The mode may be changed as Free Action from one turn to the next.
 
-195
-
 <!-- page 197 -->
 
 In Passive Mode, all Tests of any sort to detect the Remora and any Ballistic Skill Tests to hit the Remora suffer a –10 penalty (senses other than sight are unaffected). In Active Mode, any sort of Test to detect the Remora and all Weapon Skill or Ballistic Skill Tests suffer a –30 penalty (this penalty applies to all senses, including those augmented by autosenses, scopes, and similar devices). Anyone attempting to locate a Remora may attempt an Awareness Test (keeping in mind the above penalties). Passing this test by one or more degrees of success will alert the character that his sensors are being interfered with by the Remora’s systems. If the test is passed by one or more Degrees of Success, the searcher will be aware of the Remora’s interference with his sensors, but otherwise he will not detect its effects.
@@ -5050,8 +4670,6 @@ Two driver-operated burst cannons (Facing Front, 60m, –/– /10, 2d10+2 E, Pen
 #### Special Rules
 
 Skimmer: This vehicle hovers over the battlefield, allowing it to ignore terrain that might otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground. Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the results, rounding up. This does not affect rolls on the Critical Hit chart generated by Righteous Fury.
-
-196
 
 #### TAU MARKERLIGHTS
 
@@ -5091,15 +4709,11 @@ Drone Racks: The Tiger Shark does not need to land in order to deploy its drones
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Common Lore (Tau Empire) (Int), Pilot (Flyers, Space Craft) +20, Speak Language (Tau) (Int).
 
-197
-
 <!-- page 199 -->
 
 ### The Lingering Reaper
 
 In 805.M41, a massive battle began between the forces of the Achilus Crusade and heretic raiders under the command of Modeus Altor, a favoured servant of the Ruinous Powers. The armies of Modeus boiled out from the Hadex Anomaly and engaged the Acheros Salient forces in a furious assault that lasted for eleven months. During these savage battles, one particular Hell Talon Æ ghter became infamous, its blood-red wings causing panic amongst Imperial Pilots whenever it was spotted. Dubbed “the Crimson Reaper” by Captain Hannin, one of the Crusade’s Æ nest Æ ghter commanders, the enemy craft claimed over 200 kills, although only about half were completely veriÆ ed by the Munitorum. No less than three times it was claimed that the Crimson Reaper had been destroyed in battle, but the Reaper’s hell Talon was spotted up until the last two months of the campaign. There have been some scattered reports that the Crimson Reaper escaped the destruction of Modeus’ army and remains at large in another Chaos warband within the Acheros Salient.
-
-198
 
 <!-- page 200 -->
 
@@ -5114,8 +4728,6 @@ In 805.M41, a massive battle began between the forces of the Achilus Crusade and
 –First lines of the Lexicon Heroicia T
 
 he glory a Battle-Brother earns in battle and the respect he garners from his peers comes in many forms and can in equal measures shape him into a great warrior or provide him with the unwavering trust and faith of his Chapter Master. While every Space Marine is expected to do their duty to the Emperor and bring honour and glory to the name of their Chapter, some are destined to be greater than others and will rise through the ranks to be remembered long after they are gone. These brave and noble few that do rise to greatness through their words and deeds will carry with them the name of the Adeptus Astartes wherever they go, personifying its mighty spirit and unflagging devotion to the Emperor as well as its fearsome reputation as the finest warriors in the galaxy. For those so honoured the Imperium offers many rewards and boons; from the Codex Astartes Honours to the deference and respect of their peers as well as the trust and faith to wield sacred relics, rare potent weapons, and call on the most fearsome assets in the Emperor’s arsenal. This chapter explores and expands on the rules for Renown, Honours, and Requisition and provides both players and GMs with new ways of using these systems within their games. All of these rules are linked directly to a Battle-Brother’s reputation, and represent the result of his performance in battle and how he acts when around his peers. Renown especially is a measure of this, and unlike Distinctions (see page 89) which represent special rules for single great achievements, or Deeds (see page 74) which are taken during Character Creation to reflect some past event in the character’s life, Renown is a characteristic which can be used in almost any kind of social or command situation where a Battle-Brother’s standing among his fellow Space Marines and the strength of his name carry weight. Honours in some respects are also an extension of this, and act as milestones or markers in a Battle-Brother’s rise to greatness and can also influence the reactions of peers and the support they might provide. Also closely linked to Renown is Requisition, the actual system via which a Battle-Brother calls on aid or draws arms and armour from the Deathwatch, or the greater Imperial war machine as needs require. More than merely a device for choosing to carry a plasma gun or heavy bolter into battle, Requisition encompasses all of the myriad of resources at the Kill-team team’s disposal, from the aid of powerful Imperial personnel like Master Tacticians or Temple Assassins to mighty weaponry like orbital strikes and Thunderhawk Gunships.
-
-200
 
 ## Renown
 
@@ -5159,8 +4771,6 @@ Th e Battle-Brother chooses to embark on a mi ssion with a very low chance of su
 
 +1 to +3: De pe nding on the power of the asset or ally not us ed and how much easier u si ng it wo uld have made completing the missi on
 
-201
-
 <!-- page 203 -->
 
 Table 5– 2: Ren own Pe nalt ies
@@ -5191,8 +4801,6 @@ The Battle-Brother surrenders to a foe; regardless of their power or any ex tenu
 
 There are a number of ways in which the GM can allow his players to use their Renown in DEATHWATCH, beyond simply selecting equipment. Presented here are three new ways for Battle-Brother’s to use their Renown both in combat situations and in narrative play. Each of these systems is intended to add another dimension to playing a Battle-Brother and provide players with some more options for dealing with challenges, interacting with NPCs and completing their missions. A Battle-Brother’s name can carry a great deal of weight, even when he deals with his peers or those outside the Adeptus Astartes. As his reputation increases through the successful completion of missions and the word of his deeds spreads, a Battle-Brother can then use his name to influence those around him and gain greater control over his allies. There are three ways in which a player-character can use his Renown to influence others: the first is Shock and Awe which covers impressing those in the presence of the Battle- Brother with his raw power and air of unleashed violence, the second is Favours and Boons which deals with using Renown to influence the decisions of others pertaining to the Battle-Brother even if he has never met them face to face, the third and final method is Strength and Support which involves granting favour to others and lending the strength of the Battle-Brother’s Renown to them so that it might influence the reaction of others to the favoured individual by the extension of the player-characters reputation.
 
-202
-
 #### SHOCK AND AWE
 
 At a certain point in the life of a Battle-Brother (should he live long enough), his deeds and achievements will become known to his peers and his name will begin to proceed him wherever he goes. In game terms, this time comes when a Battle-Brother’s Renown exceeds his Fellowship Characteristic. From this point on the GM may (if he feels an NPC would be aware of the Battle-Brother’s reputation) allow the player to use his Renown score in place of his Fellowship once per game session. This reflects the Battle-Brother having to choose when and where to use his reputation to influence others and knowing when the weight of his deeds will sway those around him. This use of Renown can only be used in non-combat situations, and so will not work on Command Skill Tests in the heat of battle or at other such times. Items, Talents, and other effects which increase a Battle-Brother’s Renown will also increase it for purposes of using it in this way.
@@ -5221,8 +4829,6 @@ When a Space Marine loses Renown, it is often seen by many players as a serious 
 
 he is putting into helping them. For each degree of Renown he sacrifices (in the same way as Favours and Boons) for them they will gain either a single re-roll on any Fellowship Test once per encounter when dealing with the Battle-Brother’s peers, or a +10 to all Fellowship Tests. The exact effect is chosen by the Battle-Brother when he bestows the support and must be one or the other (i.e., either re-rolls or a bonus). While he is offering his support, the Battle-Brother’s own Renown is reduced accordingly (by the amount he has spent) reflecting both his own time spent favouring the chosen individual and the fact that his peers will view any favour they grant to this individual as in fact favour granted to the Battle-Brother. The effects of this support last as long as the Battle-Brother chooses to grant them. However, they must remain in place for the duration of at least one Mission (even if the Battle-Brother chooses to withdraw his support before embarking on the Mission it will take time for his own favour to restore itself ). Once the effects have ended, the Battle-Brother recovers his lost Renown and may use its full value again as normal. Note that players cannot use Strength and Support on each other, their link through the Kill-team making them too closely related.
 
-203
-
 <!-- page 205 -->
 
 ## Honours
@@ -5236,8 +4842,6 @@ he Adeptus Astartes is one of the oldest institutions within the Imperium; a war
 ## WHAT ARE HONOURS?
 
 An Honour is a medal or badge or rank which denotes that the Battle-Brother wearing it has either completed some noteworthy achievement or gained a special rank within the Adeptus Astartes. Unlike Talents, Traits, Deeds, or Distinctions, an Honour is not paid for with for with experience points (or gained during character creation), nor can it be selected by the player provided it appears on his Advance Table. Equally ,an Honour does not provide a rules benefit like a Talent, Trait, Deed, or Distinction, which can be represented as a bonus to a roll, an extra Action or some similar game mechanic effect which will improve the Battle-Brothers abilities when making tests or engaging in combat. Instead, Honours are more of a role-playing device, or a metagame effect like Rank, representing a milestone for the player and a reward for achieving something special with his character beyond the normal Experience Point payout or Renown bonus gained through play. Honours also play a very important role within the game as a measure of a player character’s standing within both his Chapter, the Deathwatch, and the Adeptus Astartes as a whole. More so than any degree of combat prowess or exceptional skill, an Honour marks out a Battle-Brother as special among his peers and someone worthy of respect for their achievements in the Emperor’s name.
-
-204
 
 ## BESTOWING HONOURS
 
@@ -5265,8 +4869,6 @@ The Codex Astartes is a sacred text to many Space Marine Chapter,s and since the
 
 Honours are sacred medals of triumph and achievement for a Space Marine and are always awarded for some great deed. Honours are also usually age-old traditions taken from the Codex Astartes and represent the core structure of the Chapters and their systems of rank and command. However, with that said, it is possible for the GM to create his own Honours if he so chooses, and certainly given the scope and variety of Chapters found within the Adeptus Astartes it is possible. Before creating a new Honour, the GM should consider if it is something appropriate to the situation, remembering that Distinctions (see page 89) provide rules for dealing with special achievements and rewards for players who learn special abilities or complete noteworthy tasks. If the GM feels that an Honour best represents the reward he wishes to bestow, he should then also think about how it fits into the structure of the Adeptus Astartes, even if the Honour is only used by a single Chapter, it must be important and carry the weight of history with it to be considered an Honour in the first place. Honours are also purely role-playing awards and don’t include any rules systems, bonuses, or other similar benefits, and so the GM must decide just what it means to have the Honour and how it will affect the Battle-Brother in his daily existence.
 
-205
-
 <!-- page 207 -->
 
 #### AQUILA TOKEN
@@ -5284,8 +4886,6 @@ Wearing an Aquila Token marks out a Battle-Brother as a friend of the personage 
 #### ARMY BADGE
 
 This Honour is only awarded to those that have served with a specific Imperial Army Group or Space Marine Company on a specific campaign. Typically this will mean years of service and surviving until the army achieves victory over its enemies or completes its goals (i.e., reclaiming a star system or destroying an enemy fleet). However, in some instances, it can be awarded for surviving a notable battle (i.e., a brutal and bloody siege against massive odds or a daring planetary assault against a sector capital).
-
-206
 
 #### Description
 
@@ -5333,8 +4933,6 @@ The Imperialis Honour can be presented in a number of ways. Typically it is appe
 
 Those that wear the Imperialis have proven themselves of exceptional loyalty to their Chapter and to their Battle- Brothers and are favoured by their peers in matters of importance and trust. This is often the case when it comes to the corrupting influence of Chaos or xenos where even the Adeptus Astartes are not immune to the warping effects of exposure to such foes. As such, Battle-Brothers with this
 
-207
-
 <!-- page 209 -->
 
 Honour are often selected to hunt such deadly foes down (such as powerful Chaos sorcerers or xenos witches which might have the power to bend even the will of a Space Marine). Even when the chance of subversion is negligible, many Adeptus Astartes commanders choose such men as they have complete faith that they will complete their duty without question and without hesitation. Some of the more sinister of the Imperium’s foes also recognise the Imperialis, and it can mark a Battle-Brother for special treatment by those twisted by alien influences or the warp—these beings delight in attempting to break such men.
@@ -5350,8 +4948,6 @@ The Iron Halo appears as a spiked circle or half-circle of grey iron worn either
 #### Benefits
 
 As a sign of rank, the Iron Halo grants a Battle-Brother command privileges and responsibilities on the battlefield. His peers will look to him for leadership, and tactical decisions will often fall to him unless a more senior ranking Adeptus Astartes is present. Such rank, however, usually only applies within the Battle-Brother’s own Chapter. This means that while the Battle-Brother remains in the Deathwatch, his rank will be largely honorary, though other Space Marines and Imperial soldiers familiar with the Adeptus Astartes will usually react to it and respect his decisions. The rank may also play a part in the decisions of his commanders as he will represent a proven leader of men and an asset they may call upon in certain combat situations.
-
-208
 
 It is worth noting that this Honour means that the Space Marine is automatically granted the sacred protective wargear item of the same name (the Iron Halo) at no cost to the Killteam’s Requisition.
 
@@ -5395,8 +4991,6 @@ This Honour takes the form of a gold bolt shell casing, inscribed with the Battl
 
 The purpose of this Honour, as laid out in the Codex Astartes, is to identify skilled marksmen within the Chapter to their commanders so that they might be best utilised in battle. For a Battle-Brother, this means that he is often entrusted with rare and special weapons such as plasma guns, lascannons or missile launchers where his steady aim and skilled eye can put their ancient devices to the best possible use. In fact there are many unique weapons, such as rare masterwork boltguns or artificer plasma pistols so valuable to a Chapter that they will only ever be granted to those with the Marksman’s Honour. In game terms this does not affect the Battle-Brother’s Renown requirements to requisition ranged weapons. However, the GM may choose to have the artificers dig a little deeper or unveil special items, not available from the armoury lists, for those with this Honour. The other aspect of this Honour is that those that bear it are often given the privilege of engaging special targets; most notably enemy commanders or vital enemy weapons and vehicles. In fact, most Deathwatch search and destroy missions in the Jericho Reach with a high profile target, such as a xenos commander, will include at
 
-209
-
 <!-- page 211 -->
 
 least one Battle-Brother with the Marksman’s Honour to take the shot when the time comes. Finally the Battle-Brother’s demonstrated skill at arms also garners him a level of respect among the Adeptus Astartes, and those that understand what the Marksman Honour represents, as having achieved a unique level of martial prowess. The Battle-Brother can use this respect to gain influence in matters of war where his experience might give him greater leeway with his commanders.
@@ -5408,8 +5002,6 @@ This Honour is awarded to Apothecaries and is worn as a symbol of their skill an
 #### Description
 
 The Prime Helix appears as a winged helix design, the wings often coloured grey and the helix red (to represent the sacrifice Battle-Brothers must make for the Chapter and the Emperor). The helix is an ancient and potent symbol to the Adeptus Astartes as it stands for the sacred gene-seed which all Battle-Brothers carry and their connection to the Emperor and their Primarchs via its precious genetic history. The Prime Helix is most often worn on the shoulder pad. However, it can also be presented on the Battle-Brother’s power pack or his chest plate. Sometimes a ranking Apothecary will also have a personal back banner, in which case this too will bear the Prime Helix in addition to any other relevant Chapter Markings. Finally the Prime Helix is sometimes uses as a general symbol of the Apothacarion and can appear on their equipment or in chambers or areas controlled by them. Note however that this is only the case if there is at least one Apothecary present with this Honour, usually the medical Battle-Brother in command.
-
-210
 
 #### Benefits
 
@@ -5449,8 +5041,6 @@ The exact benefits of gaining this Honour depend entirely on just what great dee
 
 The Honours detailed here deal largely with those found within the Codex Astartes and have been used for centuries to mark out ranks and achievements within the Space Marine Chapters. However each Chapter also often creates its own honours, medals and badges to distinguish its Battle-Brothers. This is especially true of Chapters with significant variance from the Codex Astartes, such as the Black Templars and Space Wolves, and Battle-Brothers of these Chapters may bring with them their own traditions when coming to the Deathwatch. For instance, among the Black Templars, the Imperial Cross holds great importance and appears on the armour of all those who rise from the ranks of the neophytes; variations on its design of the cross and the inscriptions and litanies it bears are also very important, and to a Battle-Brother of the Black Templar Chapter, each of these slight variations can carry significant meaning about the Space Marine which wears it. The GM should feel free to create Honours specific to a Battle-Brother’s Chapter in place of, or in additional to, more ‘common’ Honours. These Chapter specific Honours can greatly increase the scope of gaining and bearing these kinds of Honours can also provide additional distinction between the members of the Kill-team.
 
-211
-
 <!-- page 213 -->
 
 ## Requisition
@@ -5464,8 +5054,6 @@ attle-Brothers do not hoard wealth or quibble over coin in the manner of lesser 
 ## MISSIONS AND ASSIGNING REQUISITION
 
 Requisition is closely tied to Missions and the difficulty of the Mission and its number of its Objectives directly influences the amount of Requisition the players are given to select their weapons and equipment (See Mission and Requisition on page 273 in the DEATHWATCH Rulebook). However, the GM ultimately decides how many Requisition points are available to the Kill-team and can adjust this total as he see fit, either reducing it to represent shortages in supply or logistical problems or increasing it to reflect an influx of material for the Imperial forces in that sector or perhaps as the precursor to a ‘big push.’ As a guideline, the GM should try not to reduce or increase the player’s combined Requisition by more than 50% either way, even in the most extreme circumstances, simply
-
-212
 
 because the Deathwatch will always have some resources for its Kill-teams, though also have faith in them to complete their given tasks without the need for excessive support or aid. The GM should also remember that Battle-Brothers always have certain items of gear (such as their favoured weapons and power armour) regardless of the Requisition situation or any other shortages their combat zone might be experiencing.
 
@@ -5501,8 +5089,6 @@ As a measure of resources, Requisition can be used by the Kill-team to buy favou
 
 Andrew wants to use some of his Requisition to influence an Imperial Navy Fleet Captain and use his aid to help complete one of his Mission objective. Choosing Favour and Boons, Andrew spends 40 Requisition Points on influence which counts as the equivalent of sacrificing two degrees of Renown. This means that he then gains 2d10+10 Kill Markers to apply one of his Mission objectives.
 
-213
-
 <!-- page 215 -->
 
 ## Imperial Assets
@@ -5512,8 +5098,6 @@ Andrew wants to use some of his Requisition to influence an Imperial Navy Fleet 
 –Admiral Alexrus Keel opening diplomatic relations with the world of Holasti W
 
 hile a Deathwatch Kill-team is trained to operate as an autonomous strike force, often far behind enemy lines or out of touch with allies for extended periods, they are of course part of a vast military organisation gathered together under the banner of the Emperor. This means that when they require it, the Battle-Brothers can call upon legions of troops, magnificent war machines, or deadly specialists to aid them in the completion of their missions. These additional resources and special allies are collectively known as Imperial Assets and can (if they are available and the Kill-team warrants their attention) be called upon to assist the players against the enemies of Mankind. Assets can be requisitioned in much the same way as normal weapons and equipment. Assets do, however, represent a benefit to the entire Kill-team and do not belong just to the Battle-Brother who requisitioned them, so it is usually
-
-214
 
 a good idea of the players to select them last (after personal equipment) from the group’s remaining points. Most Assets can be selected using either normal Requisition (during mission preparation) or with Reserve Requisition (during the course of the mission). Those that cannot be chosen using Reserve Requisition are noted in their individual descriptions.
 
@@ -5549,8 +5133,6 @@ For a less precise but more destructive aerial strike, the Battle- Brothers can 
 
 The Kill-team are able to call down a single lance strike from an Imperial Naval vessel in low orbit. Orbital strikes of any kind are hideously inaccurate but also fearsomely destructive. The advantage of a strike from orbit is also that unlike any kind of air support it is practically impossible to defend against. When the Kill-team chooses to use the Lance Strike, they must choose a point (which they need not be able to see) and then relay its co-ordinates to the orbiting cruiser. The character relaying the co-ordinates then makes a Challenging (+0) Ballistic Skill Test. He gains a +10 bonus if he can see the target point and has access to an auspex, auto-sense goggles, or other wargear that aids with determining position (the GM is the final arbiter for which wargear grants a bonus). If the Ballistic Skill Test is successful, the lance strike has hit its target to within 1 kilometre (a bull’s-eye by naval standards). If the Test is failed, the lance strike deviates from its target by a number of kilometres equal to the number of degrees of failure in a random direction (use the scatter diagram on page 248 of the DEATHWATCH Rulebook). Anything within 500 metres of the point of impact of a lance strike is utterly vaporised. Anything up to 1 kilometre beyond the point of impact suffers hideous wounds (5d10+10 E Damage; Pen 10). The GM has the final say on the exact effects of the strike and its degree of carnage, though it may be possible for heavily shielded targets or those deep underground to survive.
 
-215
-
 <!-- page 217 -->
 
 #### IMPERIAL ASSETS, DIFFICULTY, SKILL, AND YOU
@@ -5564,8 +5146,6 @@ The Kill-team has requisitioned the services of a Naval Tactical Liaison who can
 #### ORBITAL INSERTION/EXTRACTION
 
 The Kill-team has secured a method of orbital insertion and extraction, whether by heavy lander or some other means. This allows them to start their mission at any point they should choose (as long as it would normally be accessible from orbital drop) and also call for extraction at any time (though the extraction may require them to move to a safe landing zone accessible for their pick up). The speed and accuracy of the insertion means that the Kill-team will always land within a few hundred metres of their chosen LZ and will often be able to bypass outer defences. In special circumstance the GM may allow the Kill-team to be inserted or extracted by teleport, opening new options for them and allowing them to appear even underground or inside defended structures. Teleport assaults are dangerous, and the GM can have the players appear in unexpected surroundings.
-
-216
 
 #### ORBITAL SURVEILLANCE
 
@@ -5615,8 +5195,6 @@ take 5d10 E (+1 per degree of success on the Ballistic Skill Test) damage (with 
 
 Morale and discipline are just as vital to the fighting effectiveness of the Imperial Guard as the humble lasgun or the ubiquitous flak armour. A regiment that is not properly motivated to fight is no use at all and can often be as much a danger to its allies as to its enemies. To remedy this issue, the Imperial Guard uses Commissars, officers specially trained in the Imperial Creed, to keep both the rank and file and their commanders in line. The Kill-team has gained the use of a cohort of these political officers and can deploy them to shore up the morale of local troops or strengthen the resolve of other Imperial Assets. The Battle-Brothers may choose a single allied Imperial Guard formation (though this can be a PDF unit or even civilian militia) and have the Commissariat take control of it. For the duration of the mission, the Battle-Brothers will gain a +20 to all Command Tests when dealing with the unit, and the unit gains a +20 to all tests to resist Fear and Shock (see page 277 in the DEATHWATCH Rulebook for the effects of Fear on non-Space Marines). Furthermore, once during the course of the mission, should the unit fail a Command or Fear Test the players may choose to have their Commissars execute 1d5 members of the unit (or, if the unit is a Horde, the Commissars reduce the Horde’s Magnitude by 1) and re-roll the Test. This asset cannot be requisitioned using Reserve Requisition.
 
-217
-
 <!-- page 219 -->
 
 #### HEAVY WEAPONS COMPANY
@@ -5626,8 +5204,6 @@ The Imperial Guard are well known for their heavy weapons and the amount of fire
 #### IMPERIAL GUARD ARMOUR SUPPORT
 
 The Battle-Brothers have requested support from local Imperial Guard armoured units, such as a column of Leman Russ Battle Tanks or Demolisher Siege Tanks. Once during the course of the mission, the Kill-team can call in the tanks to help them against their foes, such as to breakthrough enemy lines, reduce an enemy position or engage enemy armour. 1d5+1 tanks will arrive within an hour of the request being sent (the GM may reduce or increase this time depending on how far behind the lines the Kill-team is an more importantly the kind of terrain the armour must cross to reach them). The tanks will then engage the enemy and try and follow the Kill-team’s orders to the best of their ability. After the action, any surviving tanks will then withdraw. Other books in the WARHAMMER 40,000 ROLEPLAY line will include detailed game statistics for these tanks, and the GM may use those rules if he wishes. However, given the scale of the firepower possessed by a group of Imperial Guard tanks, it is recommended that the GM play out the effects of the armour support in a narrative way. For example, the tanks can gun down entire enemy squads (eliminating one horde per tank, for example), or blast their way through defences to open the way for the Kill-team to progress.
-
-218
 
 #### IMPERIAL GUARD ARMOURED TRANSPORT
 
@@ -5667,8 +5243,6 @@ While the Adeptus Astartes and the Deathwatch have access to vast amounts of pot
 
 The Inquisition has far reaching powers and the ability to requisition almost everything and anything it might need in the course of its work. In simple terms, this means that if the Inquisition needs it, they can take it for as long as it is required or for as long as they choose to have it. This asset covers this vast plethora of things that the Kill-team could requisition given their ties to the Inquisition but which are not covered elsewhere. Typically, this will be things that are requisitioned during the course of a mission using Reserve Requisition, such as a local company of Enforcers, food and equipment for a group of survivors under the protection of the Kill-team, or the fire support of a ground defence battery against targets in low orbit. It is up to the GM to decide how much requisition is required for the Kill-team to gain or use the asset though he should use the other assets as a guideline.
 
-219
-
 <!-- page 221 -->
 
 (ranged or melee) carried by one of their Battle-Brothers. They may then either remove a single detrimental quality from the weapon (such as Unwieldy, Overheats, or Primitive, for example) or add a single beneficial quality from those listed on pages 142–144 of the DEATHWATCH Rulebook. The GM always has the final say, however, if a special weapon quality can be applied to a certain weapon, and some qualities may be restricted to either melee or ranged weapons depending on their descriptions. This asset cannot be requisitioned using Reserve Requisition. Normal Renown and Requisition limits apply to any gear from this asset.
@@ -5684,8 +5258,6 @@ The Inquisition has informants everywhere, often even beyond the boundaries of t
 #### INQUISITORIAL INVOLVEMENT
 
 It is likely that during the course of their time in the Deathwatch the Battle-Brothers will find themselves in the service of an Inquisitor. However, it is also possible that at certain times, they themselves might be able to call on the direct intervention by an Inquisitor to aid them on a specific mission. For this mission, the Kill-team will be accompanied by an Inquisitor (and possibly the Inquisitors own retinue), the abilities of which are decided by the GM depending on the nature of his campaign and which members of the Inquisition are in the area. The players should remember however that while an Inquisitor can make for a powerful ally, they have no direct command over such an individual and Inquisitors always have their own agendas... This asset cannot be requisitioned using Reserve Requisition.
-
-220
 
 Table 5– 5: Inq uisitori al Assets
 
@@ -5731,8 +5303,6 @@ toward completing the objective, which may complete the objective without the in
 
 The Adeptus Astartes maintains close ties with the Deathwatch, and rightly so given that its ranks are made up of Battle-Brothers from its many Chapters. Just as a Kill-team might find itself supporting a Space Marine strike force, so too will Adeptus Astartes Assets sometimes become available to members of the Deathwatch should their missions overlap with those of the Chapters. Players can use Table 5–6: Adeptus Astartes Assets to select support from the Adeptus Astartes for their Kill-team, selecting from its assets depending on their available Requisition and level of Renown. It is important to note that the Assets in this section do not come from the Deathwatch; rather, these assets are provided from a distinct, separate Space Marine Chapter. Also, the nature of Space Marine formations dictates that they are in high demand for a number of missions at any one time. It is recommended that each of these assets is one use only per campaign. The GM may use his discretion to allow more than one use of these assets if he wishes.
 
-221
-
 <!-- page 223 -->
 
 Table 5–6: Ade ptus Astartes Assets
@@ -5752,8 +5322,6 @@ Whir lwind Ba rrage 50 Respected
 #### ASSAULT STRIKE FORCE
 
 Space Marine assault troops, armed with jump packs and close combat weapons, are among the best shock troops in the galaxy, dropping in upon their foes from above with a fury born of righteous hatred. This asset places five Assault Marines at the Kill-team’s disposal, each armed with a jump pack, chainswords and bolt pistols, which can be called upon once during the course of their mission. The GM should count each of these Space Marines as a Rank 1 Battle-Brother of the Assault Marine Specialisation. The GM and players should also note that they are
-
-222
 
 not in command of these Space Marines, they are merely allies which will arrive to aid them against a common foe. This asset cannot normally be requisitioned with Reserve Requisition.
 
@@ -5791,8 +5359,6 @@ Space Marine Scout excel in covert warfare and battlefield recon, outshining man
 
 There are few finer troops available to support a Kill-team than members of the Adeptus Astartes and the Battle- Brothers can have faith that when they call upon their fellow Space Marines for assistance they can assured that the job will get done. With this asset the Kill-team can call upon the support of a fire team of five Space Marines, armed with
 
-223
-
 <!-- page 225 -->
 
 boltguns, once during the course of their mission. The GM should count each of these Space Marines as a Rank 1 Battle- Brother of the Tactical Marine Specialisation. The GM and players should also note that they are not in command of these Space Marines, they are merely allies which will arrive to aid them against a common foe. This asset cannot normally be requisitioned with Reserve Requisition.
@@ -5800,8 +5366,6 @@ boltguns, once during the course of their mission. The GM should count each of t
 #### THUNDERHAWK GUNSHIP
 
 The favoured transport of the Adeptus Astartes, the Thunderhawk Gunship is a powerful landing craft and can also do double duty as close support air support lending its heavy guns to ground operations. The Kill-team have been given the use of such a Gunship for the duration of their mission and can use it for insertion or extraction. The GM may also allow them to call upon the gunship during their mission to provide fire support from on high, though this support may be limited by fuel, ammunition as well as the difficulty of getting into a position (i.e., traversing hostile airspace). The profile and rules for the Thunderhawk Gunship can be found on page 183. This asset cannot normally be requisitioned with Reserve Requisition.
-
-224
 
 #### WHIRLWIND BARRAGE
 
@@ -5859,8 +5423,6 @@ Favoured Son Pass iv e
 
 Siege Master Active
 
-225
-
 <!-- page 227 -->
 
 #### FOSTERING TEAMWORK
@@ -5874,8 +5436,6 @@ Any member of the Kill-team may activate a Squad Mode ability— it does not hav
 #### EVOLVING AS A KILL-TEAM
 
 A Deathwatch Kill-team that serves together over a number of missions learns to overcome their differences, saving each other’s lives and working together to gain victory. At the GM’s discretion, a Space Marine may learn how to use and activate another Chapter’s Squad Mode Ability. To do so, the Space Marine should treat the Ability as an Elite Advance that costs 500 xp. Naturally, the Space Marine must learn the Chapter-specific ability from another Space Marine of that Chapter. It is important to note, however, that learning another Chapter’s way of battle is a high honour, granted only in extremely rare circumstances. A Space Marine wishing to take this Elite Advance should have a Renown of 40 or higher. In addition, a new Talent, Forging the Bond, is available to all Deathwatch Space Marines at Rank 2.
-
-226
 
 #### NEW TALENT: FORGING THE BOND
 
@@ -5898,8 +5458,6 @@ atch Fortress Erioch is a truly gigantic place constructed on a heroic scale. It
 ## ORIGINS & INTERIOR
 
 The empty, echoing halls of Watch Fortress Erioch hold many secrets even beyond the ultimate enigma of the Omega Vault at its core. It has been noted that the very fortress itself defies logical explanation. It is a millennia-old edifice situated in a place where no forge master or architect-savant of the Imperium could have travelled and where no materials for its construction could possibly exist. The explanation to this first mystery is deceptively simple, but reveals deeper layers of conspiracy lurking beneath the surface. Navy-minded Inquisition agents on their brief sojourns at Erioch have postulated that the fortress must have been brought there in some great and secret undertaking in the past. They point to subtle points of architecture still visible beneath centuries of accumulated restructuring that are reminiscent of a mighty Ramilles class star-fort. Such an edifice could be moved through warp space they insist, meaning that if they are correct, Watch Fortress Erioch could—potentially—be moved again. The Imperium’s scant supply of gigantic semi-mobile stations like the Ramilles are vital to the Imperial Navy as forward fleet bases. Each one is capable of shortening campaigns by decades through its deployment. That such a rare and precious commodity should have been risked in transport
-
-228
 
 all the way to distant Erioch and then left essentially unused speaks volumes to the perceived value of the location—and of the overpowering reach of those who caused the fortress to be established there. Surely locked away within this ancient fortress can be found knowledge of the most heinous alien lifeforms mankind has ever encountered.
 
@@ -5927,8 +5485,6 @@ Different rooms appointed for the examination and dissection of aliens are studd
 
 A number of Tau Caste members are being held prisoner in zone Magenta for behavioural studies by the Ordo Xenos. Most of the Tau prisoners have been seized from small colonies cleansed by the Deathwatch but a few are from ships intercepted in transit. A single Ethereal caste member is being held separately in great secrecy. How the Tau interact without their ruling caste to guide them is of equally great interest to both the Deathwatch and the Ordo Xenos. The Battle-Brothers recognize the strong social structure of the Tau as a long-term threat. Some feel the rigid caste system holds the key to the Tau’s undoing. Should the aliens be as reliant as they appear to be on the Ethereal caste to smooth out the endless quarrelling and rivalry between the castes, a targeted assassination campaign could be of great value in the future. A complex experiment has recently been set in motion by Inquisitor Adrielle Quist utilizing a handful of Fire Caste warriors taken from the forest world of Baraban. The Fire Caste Tau were afflicted by the so-called “Dream of Unity” by ancient xeno-tech traps on that world (for more on the
 
-229
-
 <!-- page 231 -->
 
 Deliruim Trellises of Baraban, see the Shadow of Madness adventure in the DEATHWATCH GAME MASTER’S KIT). This singular delusion has caused them to believe that anyone they encounter is a trusted member of the Tau Empire. Inquisitor Quist has taken full advantage of this to convince the Fire warriors of her status as an important Gue’la liason. Quist has convinced the Fire Warriors that the other Tau prisoners held at Erioch are dissidents that refuse to accept that there is now peace between the Tau Empire and the Imperium. Apparently she plans to find out how quickly and heavily the Fire Caste will resort to outright oppression to enforce their point of view. Such cat and mouse games have drawn criticism from some of the Deathwatch Battle-Brothers, but most have kept their silence thus far.
@@ -5940,8 +5496,6 @@ Zone Violet is locked under maximum security. Gun servitors are stationed in eve
 #### THE CATACOMBS
 
 The catacombs run throughout the lower reaches of the fortress, twisting runs of low, narrow tunnels that were perhaps once used for ducting and maintenance. Over the centuries they have been gradually converted into repositories for accumulated xenos lore. Here great tomes of dusty learning lie beside vivisected specimens and forbidden bestiaries, all sealed by eternal guards of adamantium and wards of stasis against the dark day when such foes might rise again. Over the centuries many Inquisitors have added their own burdens of dread knowledge to the musty passages beneath the fortress, leaving xenos artefacts and soul-shrivelling texts that they have decreed must be ever hidden from the gaze of man. Deathwatch Keepers bar access to the catacombs to anyone lacking permission from the Master of the Vigil, though such is rarely denied to a petitioner that can cite clear reasons. The catacombs represent a great storehouse of knowledge about the enemies of mankind, but finding any specific information amongst the teetering data stacks can be a challenge.
-
-230
 
 Stories persist of escaped xenos from the Bestiarium inhabiting the catacombs, but any member of the Deathwatch can dispel that myth. It’s true there have been a few unfortunate incidents in the past, including a nasty bore-worm outbreak and a Quozikian hatchling or two, but escapees from the Bestiarium never get as far as the catacombs. Unfortunately it does seem that certain xenos artefacts and alien young can be hard to tell apart sometimes.
 
@@ -5961,8 +5515,6 @@ Most Space Marines of the Deathwatch find the Great Ossuaries to be a deeply spi
 
 The Hunting Grounds have gradually grown to fill multiple levels of the fortress, forming an ever-more-important part of the Deathwatch training and devotion facilities at Erioch. Their construction was first begun some four centuries ago at the instigation of Watch Captain Prascus. Prascus had perceived a certain lack of readiness in Killteams being sent into the field because they lacked sufficient opportunity to train together in varied environments. By the nature of its work a Kill-team might find itself fighting in scorching deserts one day and reeking jungles the next. Equally they might have crushing gravity, hard vacuum, toxic atmospheres or a thousand other exotic environmental challenges to overcome with little preparation. The transitions were sometimes difficult for newly arrived Battle-Brothers working together for the first time, and clearly it incurred unnecessary difficulties and even casualties. It was a tricky matter to address among proud warriors of a dozen different backgrounds, each feeling they bore the honour of their own Chapter on their shoulders. Some Captains would have tackled the issue head-on and called upon the Battle-Brothers to remember their duty and their oaths to strive harder, but Prascus knew that such a course could sow the seeds of later acrimony. So Prascus decided it would impugn no-one’s honour for a lack of preparedness if he instead chose to celebrate the hunting traditions of some of his Battle-Brothers. He had a number of large bays converted into facsimiles of rugged planetary environments and took to leading hunts through them against dangerous xenos released from the Bestiarium. Thus, under the guise of sport and honour, Prascus trained his teams to hunt together with practiced zeal through frozen hells and fiery deserts, and high waters equally well. Long after Prascus’ tenure as Watch Captain had passed, the Hunting Grounds remained in operation, falling into disuse for a few decades at a time before being reopened again. Later Commanders have expanded the grounds further, sometimes with sections mimicking their own home worlds or, increasingly, depicting worlds from the Jericho Reach. Master Jarrax of the Black Templars ordered gigantic sealed vessels to be built so that the Battle-Brothers could practice their arts under every conceivable trial of the void. The towering vaults he created can be configured to mimic any environment from vacuum to the crushing pressure of a gas giant. Watch Captain Madsen caused several vessels to be modified by having ship corridors and xenos labyrinths painstakingly recreated for the exercise of Kill-team close assault tactics. Jarrax’s Eyrie, a 3800-metre vertical vessel, has so far been kept empty for the exercise of zero-G and terminal velocity combat techniques. Within the last century the Hunting Grounds have become fully integrated into Deathwatch training dogma at Erioch and expanded even further. Vast halls have been re-configured into exact replicas of the native environments of selected xenos species. Here Deathwatch Battle-Brothers stalk nightmarish aliens beneath holographic skies to learn of their tricks and traps in their native realms. In such places the Battle-Brothers can truly hone their skills as they await the call to battle.
 
-231
-
 <!-- page 233 -->
 
 #### THE INQUISITORIAL ENCLAVE
@@ -5979,8 +5531,6 @@ Chief among the servants in the Tower of Brass are the members of the family Lon
 
 Unfortunately the headstrong Inquisitor Barnabas met his demise before due prosecution took place. Fortunately for the Longsorrows subsequent À ndings completely exonerated them of any wrong doing. Although now theoretically free to go the Longsorrows could go nowhere, as they would not be allowed to leave the fortress alive. Instead the Longsorrows have gathered other masterless servants to their clan and settled into a kind of stewardship of the Tower of Brass. They are philosophical about their circumstances in moving from suspect to servant, and maintain a demeanour of subtly wounded pride that they should ever have stood accused in the À rst place.
 
-232
-
 <!-- page 234 -->
 
 #### THE SHRINE OF SAINT ARET
@@ -5990,8 +5540,6 @@ Hidden in a forgotten vestibule deep within the bowels of the fortress there lie
 #### USING THE FORTRESS IN YOUR CAMPAIGN
 
 Watch fortress Erioch is so massive that you can use it to set entire adventures within its walls, or to break up downtime between missions for the players. Some suggested areas to use: •The Catacombs: The players must retrieve an artefact or piece of knowledge that has a bearing on their current mission. The object of their search is hidden away deep in the catacombs inside a quarantine zone. •The Hunting Grounds: The players are ordered into the hunting Grounds to train for an upcoming mission against xenos opponents. All hunts are live-fire and kill-teams may find themselves surprisingly challenged as pitiless instructors pile on the pressure. Remember any environment and any conditions can be replicated in the Hunting Grounds, so toxic atmospheres and extreme climates are a must. •The Xenos Bestiarium: The players are called in to assist with a breakout by Tyranid vanguard organisms held in zone Violet. Genestealers, Lictors and Gaunts are loose and need to be terminated with extreme prejudice before they escape into the fortress. Of course once the dust settles all those dead organisms are going to need to be replaced as well… •The Great Ossuaries: The psychic anguish of restless alien spirits begins to manifest in evermore-powerful ways, culminating in attempted murders by bloody red phantoms. The source of the manifestation could be a xenos artefact secreted in a sepulchre or an unwitting, xenos-possessed psyker. • The Inquistorial Enclave: The simmering rivalries of the Inquisitors threaten to boil over into outright violence. The players must work with Inquisitor Carmillus to maintain order without upsetting the supposed self-governing status of the Inquisitorial Enclave.
-
-233
 
 <!-- page 235 -->
 
@@ -6010,8 +5558,6 @@ Richter is a scarred old Space Marine of the Black Templars Chapter that joined 
 #### ADVENTURE SEEDS
 
 •Richter was charged with training Neophytes for the Black Templars and was forced to take them into battle before he believed them ready. The Neophytes were massacred and Richter has blamed himself ever since. Chaplain Strome asks the players to add Richter to their Kill-team in hopes of dissuading him from taking the Black Shield or becoming an Kill-marine. •Richter is secretly searching for something in the catacombs, and possibly colluding with Strome to do so. He could be seeking the casket left by Captain Ramiel (see above) or some other xenos artefact. If he’s caught he’ll certainly fight it out rather than be put to the question. Alternately, Richter’s apparently suspicious activities may be an effort to restore his honour by rediscovering a lost relic so that he might rejoin his Chapter.
-
-234
 
 ## WATCH CAPTAIN BRAND
 
@@ -6043,8 +5589,6 @@ Goremann is a celebrated veteran of Crimson Fists Chapter that served honourably
 
 •Unbeknownst to the players, Goremann decides that they may need his help. He makes arrangements to follow their progress and remains waiting in the wings in case help is needed. Goremann’s thunderclap arrival in a drop pod or via teleportarium could swing a dangerous
 
-235
-
 <!-- page 237 -->
 
 encounter in the Kill-team’s favour. Unfortunately, his unexpected presence will also destroy any chances of a subtle approach. • Goremann requests that one of the players visit him in the reliquaries. He raises a matter of a threat he believes to have been overlooked and bids the player to petition the Mast of the Vigil for action. On the surface the threat looks credible, but it just so happens that Dreadnoughtlevel support would be needed…
@@ -6052,8 +5596,6 @@ encounter in the Kill-team’s favour. Unfortunately, his unexpected presence wi
 ## WATCH CAPTAIN RAMIEL
 
 Captain Ramiel of the Dark Angels first volunteered for the Deathwatch a little over sixty years ago. In truth, he had a hidden agenda in doing so, although his passion for smiting xenos was truly remarkable. Ramiel participated in the purging of a rebellious world called Tarabalus where, amidst the blazing ruins of the capital, he uncovered information about the Fallen so sensitive that it was taken directly to the inner circle of Dark Angel masters. An individual that could only be one of the Fallen had been employed by the oligarchs of Tarabalus to train their armies, though according to the survivors he had left before the first drop pods fell. It is said that before he departed, the Fallen donned armour “all of sable, unmarked save one pauldron of silver worked into a skull.” This inflamed Ramiel’s suspicions that at least one member of the Fallen had joined the Deathwatch under the guise of a Black Shield. For decades thereafter, Ramiel spent more time among the Deathwatch than members of his own Chapter. He spent years meticulously moving from fortress to fortress, secretly tracking down Black Shields and investigating their origins. On Watch Fortress Erioch, Ramiel formed suspicions about Deathwatch Chaplain Titus Strome, a former Black Shield of unknown provenance. The need for secrecy meant Ramiel could not confront Strome directly, so he was slowly piecing together clues and formulating a plan to test Strome’s geneseed. However, before the matter could be resolved, Captain Ramiel was called upon to lead a Kill-team on a special mission. Thirty years ago, Ramiel and his team were sent to re-establish contact with Watch Station Midael at the edge of the accursed Hadex Anomaly. At the time it was felt that data collected by the station could be vital to the Crusade and that a permanent presence should be established there for the immediate future. However, all contact with Ramiel and his team was lost after
-
-236
 
 they approached Midael, and no trace of them has been found since. Midael remains out of contact with the Deathwatch to this day and the secrets it might hold are still hidden.
 
@@ -6089,8 +5631,6 @@ Attulus Fellhand is another recent arrival to Watch Fortress Erioch. Attalus has
 
 • Attalus is assigned to the player’s Kill-team at the last moment. He’ll pretty quickly find a reason to fight or “practice” with everyone in the team to prove he’s the toughest and strongest. Under his brash exterior, Attalus really is desperate to learn, however, and anyone that can stick with him and drill some new ideas into his skull will gain a friend for life. • The player’s Kill-team is due to undertake a mission against Orks and Attalus virtually pleads with them to be taken along. A chance to slay some familiar enemies might give his flagging ego a boost and make him more tractable in the future.
 
-237
-
 <!-- page 239 -->
 
 ## INQUISTOR HOROSA BARNABAS, ORDO XENOS
@@ -6100,8 +5640,6 @@ The tales of Inquisitor Horosa Barnabas date back four centuries and none of the
 #### ADVENTURE SEEDS
 
 •Evidence comes to light that Inquisitor Barnabas was under some kind of alien influence, at least during the latter parts of his career. The players need to put together Barnabas’ movements so they can track down where he was turned, how, and—most importantly of all—who knew of it. Unfortunately, the reports, logs and journal entries they will need to analyze are sealed off in highlydangerous quarantine zones deep in the catacombs. • Something Barnabas left in the catacombs is threatening to create a new quarantine zone. The source of the threat might be an alien artefact building to overload, a swarm of hungry hatchlings, a deadly viral plague or even a temporary warpgate but it needs containment right now.
-
-238
 
 ## DEATHWATCH FORGE MASTER MAC ZI VEN
 
@@ -6129,8 +5667,6 @@ Only one thing brought Inquisitor Ezu Ghraile to the Jericho Reach—Tyranids. G
 
 •Desperate to show the threat posed by the Tyranids, Ghraile arranges for a breakout to occur in zone Violet where Tyranid Vanguard organisms are being held. She’ll be careful to cover her tracks but unrepentant if she’s found out; Ghraile is quite prepared to be martyred for her beliefs. •Ghraile wants to lead a scouting expedition into the Orpheus Salient to find out how bad things are for herself. She won’t be dissuaded but perhaps she can be protected.
 
-239
-
 <!-- page 241 -->
 
 ## Prisoners of the Deathwatch
@@ -6146,8 +5682,6 @@ atch-Fortress Erioch is a prison to some of the most dangerous aliens encountere
 #### THREAT LEVEL: INFRARED
 
 Aun’La is low-ranking Ethereal caste member that was captured by a Deathwatch Kill-team from a courier craft in transit. In an exceptionally tricky operation undertaken by Battle-Brother Pellas, the Gladius Class Frigate Thunder’s Word slipped deep into Tau-controlled space and intercepted the Aun’s craft as it passed through an uninhabited system. Precision weapons fire crippled the smaller ship’s drives and a boarding party easily overpowered the xenos inside. The courier craft was rigged to suffer a catastrophic drive failure and the Thunder’s Word disappeared into the void without sighting any other Tau ships. As far as is known, the Tau are unaware that the Aun has been captured and believe him to have been killed in the accidental explosion of his ship. Some have cast doubts about the operation, however. Everything went a little too smoothly for wary Inquisitors to entirely trust the prize that seems to have fallen into their laps. From the incautious transmissions that first alerted the Deathwatch, to the Ethereal’s route and the absence of Tau fleet units in the area when the attempt was made, they argue for a set-up. Tau are fanatically loyal to their ruling caste and to put even such a low ranking individual at risk seems an act of uncharacteristic negligence. Sensorium scanning and augury of the Aun’La have revealed no notable deviations from standard Tau morphology. There are no signs of extra cranial nodes that might implicate psychic control, no pheromone glands, no sub-sonic augmentations.
-
-240
 
 The conclusion being drawn is that the supposed “Ethereal caste member” is nothing of the sort and has been purposefully given up to misdirect the enemies of the Tau. All xenos are routinely examined down to a molecular level for concealed weapons and explosives before being brought to Erioch, and the Aun’La is thought to pose no threat at present. Nevertheless he is carefully watched at all times and kept fully quarantined from the other Tau prisoners of Magenta sector while the Chamber of Vigilance ponders his fate. Some are moving for a full vivisection to settle matters once and for all while others are content to watch and wait for any underlying Tau scheme to reveal itself. The matter stands unresolved.
 
@@ -6169,8 +5703,6 @@ Subject #696 is an unstable, previously unknown alien entity secured from the hu
 
 alien fiend. The Temporus Agitens was a master-crafted stasis bomb said to come from the hand of Magos Justinius Krenz himself, a fist-sized device able to stop time in a small radius for limited duration before expending itself. The beast of the Damnatio was engulfed by the stasis field in a brilliant flash and trapped like an insect in amber. Chaplain Strome briefly considered redirecting the stricken hulk into the heart of the nearest star but his duty to the Long Vigil stayed his hand. Such an apparently-unique specimen needed to be examined and identified so that it could be countered, especially as the grizzled Chaplain knew of no comparable beast from all his long years of service in the Deathwatch. The transfer back to Erioch was fraught with difficulties. Another death and several injuries were incurred before the thing was finally securely contained in the Xenos Bestiarium. To date, examinations of Subject #696 have been largely fruitless and frustrating. Early theories of it being a warpinduced mutation or a Tyranid organism have been disproved, even though it shares traits with both. No weapon or attack has been found that is fatal to it, although several have been discovered that considerably retard its extraordinary penchant for regeneration. It has been postulated that the entity may be manifestation of a being dwelling in another dimension with only limited ingress into our own—feeding tendrils pushed through a crack, in effect. How such a creature might be killed and whether it is truly unique remain riddles that have yet to be satisfactorily answered.
 
-241
-
 <!-- page 243 -->
 
 ## SILICATE ENTITY: “OATHKEEPER”
@@ -6178,8 +5710,6 @@ alien fiend. The Temporus Agitens was a master-crafted stasis bomb said to come 
 #### THREAT LEVEL: YELLOW (WHITE PENDING)
 
 The rare and secretive race of aliens known as Silicates are all but unknown on the eastern rim. It is believed that their home worlds lay far coreward, and that the disaster that overtook them has yet to push their surviving ships so far rimward. Nonetheless, a being purported to be one of their kind is held in the Xenos Bestiarium—an egg-shaped silicate pillar over two metres tall. On close inspection, the vaguest outlines of a humanoid shape can be determined on the surface. The xenos is only able to communicate telepathically and few choose to make a connection with its slow, alien thought processes. Most will not speak of the experience, and those that do seem deeply troubled by it. The being has declared itself as Oathkeeper of the Twenty Ninth Intercession to those that have deigned to commune with it. The Oathkeeper’s fractile, multi-layered meanings are hard to interpret but it appears to consider itself a hostage voluntarily given as surety for an agreement struck long ago. The Omega Vault appears to feature strongly in its thoughts, and secrets pertaining to its construction and ultimate purpose always seem to lurk just beyond reach. The Oathkeeper itself seems incapable of movement but it has been noted to tremble slightly before each opening of the Vault. Records show that on two occasions the Oathkeeper has mentally broadcast what appeared to be warnings in an unknown tongue with surprising power. The cell’s Hexagrammic wardings have been strengthened after each of these events. Precisely what agreement the Oathkeeper stands surety against is now lost in the mists of time, as is the date when it was first brought aboard the fortress. Data probes have been sent into the catacombs on several occasions and frequent cogitator searches have made but to date little has been found in relation to either Silicates or the Oathkeeper. Most intriguingly, an inventory of the Xenos Bestiarium dating from M39. lists a “Slow-moving Silicate being, 1m tall” in the holding cell now occupied by the Oathkeeper. Testing indicates the being is at least partly artificial and heavily engineered at a molecular level. Apothecary Winslas has postulated it to be a symbiotic grafting of a carbon-based lifeform with self-replicating silicate matrix, perhaps intended as an exotic form of data storage that gained its own sentience. Adepts believe that the being has been in a transitory state over the course of its incarceration, slowly accreting mass and only becoming entirely sessile over the last few centuries. Following the Jaxxon Principle, this will likely lead to an expansion of its mental powers and abilities over time. Certain resonant frequencies have been found to be capable of shattering samples taken from the silicate entity. A battery of high-powered harmonic emitters has been built into the walls of the cell containing the Oathkeeper so that it can be destroyed with the flick of a switch if the need arises.
-
-242
 
 ## VERIAN-HOLMS DELACRE: EX-GOVERNOR OF KAGGERAN
 
@@ -6207,8 +5737,6 @@ Another precursor to a Tyranid hive fleet’s arrival is the socalled “Mahir L
 
 One holding cell in the Xenos Bestiarium is apparently empty, supposedly occupied by an undetectable Tyranid organism of unknown type. The alleged occupant was caught in a stasis trap laid by a Kill-team investigating suspicious disappearances on Jove’s Descent in 814.M41. The trap registered something entering it but the Kill-team could detect no creature inside. As they were unable to find fault with the machine spirit of the device, the Kill-team transferred it, unopened, to the Xenos Bestiarium for further study. The creature is believed to be a variform of the Lictor or Genestealer genus with exceptional chameleonic powers. Some believe the powers must be psionic in origin, somehow preventing the human mind from registering the xenos presence even indirectly through augurs and sensors. Another possibility mooted is that the creature has somehow evolved an ability to shift out of phase with its environment, though this thesis raises the disturbing possibility that the being could also walk through walls. The stasis trap was allowed to fail of its own accord and whatever was held inside has so far failed to breach the containment of its holding cell. Autosense-directed weaponry has been deployed so that in the event of an escape the entity will be cut down even if personnel fail to recognise that it has gotten free. Consideration is being given to bombarding the entire holding cell with hard radiation in an effort to kill the beast, in the hopes its powers cease functioning after death. Several Battle-Brothers have also volunteered to bait the xenos into attacking them so that it can be studied. The Chamber of Vigilance is still weighing its options on the fate of the xenos, unwilling to take action while so little is known but needing to take action to find out more about this disturbing and unique new xenoform.
 
-243
-
 <!-- page 245 -->
 
 ## Erioch Operations T
@@ -6218,8 +5746,6 @@ he kind of operations undertaken from Watch-Fortress Erioch vary immensely but t
 ## WATCH DUTY
 
 In 798.M41 a Battle-Brother named Skorsa was detailed to spend his Vigil moving between the watch stations of Kabiri, Hestus, Cosel and Cressid, reporting his findings. Skorsa was carried aboard a Dark Hunter-class destroyer called Darkest Before Dawn, with a small crew of tech-slaves and servitors at his command. Over the course of the next half-decade, Skorsa made a wide loop through the watch stations he had been commanded to visit. At Kabiri the station was found to be intact and fully functional, and all data logs were collected without incident. Watch Station Hestus was found to have suffered structural damage due to seismic activity and was in danger of being compromised. Skorsa decided to remain and risk repairing
-
-244
 
 the station instead of destroying it. No enemy activity was detected as repairs were being made, indicating that Skorsa’s work went unnoticed. At Watch Station Cressid, Skorsa found a band of wellarmed human renegades attempting to overcome the station’s automated defences. The renegades believed that they had discovered a treasure vault of some kind and were persistently making progress despite suffering casualties. Skorsa destroyed the band single-handedly by pinning them against the watch station’s defences with accurate bolter fire. Records from inside the station show that the renegades had attempted to breach the station twice before, each time returning with more weapons and equipment. Skorsa estimated it likely that all those with knowledge of the station’s location had been killed on site. He had all damage repaired and left the station in operation after ensuring that its self-destruct mechanism would function properly in the event of a future breach. Upon reaching Watch Station Cosel, Skorsa made contact with a Kill-team marooned there by critical damage to their ship. Finding it impossible to repair the damage, Skorsa transported the team directly back to Watch Fortress Erioch, arriving in 803.M41.
 
@@ -6241,15 +5767,11 @@ In 436.M41, a Kill-team was dispatched with orders to assist Inquisitor Barnabas
 
 of the Kill-team, pointed out that such a search would cover tens of thousands of kilometres of beach and take many years to complete. Inquisitor Barnabas remained obstinate and Battle-Brother Engius and his men felt they had no choice but to obey their vows and do their duty until they received counter-orders releasing them from the Inquisitor’s mission. On the fifty-seventh day of the search a xenos beast of truly impressive stature rose from the ocean depths and attacked the Inquisitor’s retinue. In spite of the huge size of the beast now consuming his retinue, Inquisitor Barnabas refused permission to use Fiery Angel’s weaponry to perform an orbital strike. Instead the Battle-Brothers had to confront the creature with only bolter, chainblade and flamer. After a titanic struggle lasting the whole day, the Killteam finally succeeded in overcoming the monster by carving their way through one of its eye clusters and into its tiny brain. Inquisitor Barnabas was delighted and congratulated Brother Engius before leading his surviving retinue into the dying creature’s slack maw and down into the belly of the beast. The artefact Inquisitor Barnabas sought was finally retrieved from the creature’s third stomach after a stiff fight with intestinal parasites. Unfortunately, the device proved too degraded by digestive acids to be useful and was committed to the catacombs (cross ref. Bore-worm outbreak 436.M41).
 
-245
-
 <!-- page 247 -->
 
 ## EXTERMINATION
 
 In 758.M41 a Kill-team was selected for an extermination mission targeting the xenos leader Warlord Lugratz and his immediate retinue for death. The Warlord had succeeded in unifying several freebooter clans and had to be eliminated while the Orks would still fall to quarrelling among themselves rather than falling into line with a new leader (Cross ref: Ork “‘Ere we go” migration phase). Only the hardiest Battle- Brothers were chosen for the task, as they would be facing elite bodyguards in the heart of enemy forces. The Kill-team leader, Battle-Brother Methias of the Angels of Absolution, planned a silent running approach to the Ork stronghold with a standard drop pod insertion and Thunderhawk extraction. Unfortunately, the team’s ship, the Gladius-class Frigate Aquinas, was spotted during its approach and Lugratz rose to meet them in his own Kill-Kroozer Gunkilla Too. Heavily outgunned in a ship-to-ship fight and too heavily outnumbered for a boarding action, Battle- Brother Methias opted to use the Aquinas’ Teleportarium to launch a risky attack on the alien ship’s bridge. Methias and his Kill-team were teleported aboard the Gunkilla Too with divinely inspired accuracy before the Telportarium promptly went offline. The Battle-Brothers rapidly cleared the command deck of Ork Meks and their Grot slaves by using metal storm bolt rounds, leaving the ship-to-ship fight firmly in the hands of the Aquinas. Lugratz and his retinue counterattacked and were duly cut down
-
-246
 
 by Battle-Brothers that had been specially equipped for close combat. The Kill-team set charges and egressed via a breach in the Kill-Kroozer’s hull before being retrieved by a Thunderhawk gunship. The Aquinas heavily bombarded the uncontrolled alien ship’s stern quarter and set it ablaze as the Kill-team withdrew. Augurs picked up explosions before the Aquinas left the system, thought to be the Kill-Kroozer suffering catastrophic damage from either the fire or the Kill-team’s charges. Warlod Lugratz and his retinue were confirmed terminated by pictcapture and trophies returned by the Kill-Team.
 
@@ -6279,8 +5801,6 @@ Within the dread armouries of the Deathwatch rest examples of some of the most d
 
 Kill-ships are not designed to fight battles; their only purpose is to kill worlds. They rely on a combination of stealth with a sudden, high-speed approach to deliver their payloads of death before slingshotting around their doomed target and disappearing into the void. Kill-ships sometimes fall prey to system defences during an attack, but enough are assigned to overwhelm a protected target that some will inevitably get through, a practice sometimes referred to as Over-Kill. In the event of damage, Kill-ships are fitted with self-destruct protocols that trigger automatically to prevent capture. If the weapons and technology of a Kill-ship were to fall into enemy hands it would be a catastrophic loss with unthinkable consequences. Some whisper that Kill-ships verge on techno-heresy and that their crews are little more than puppets of the ship’s implacable war spirit. The Deathwatch cares little for such points of dogma and maintains large numbers of Kill-ships at its fortresses. At Watch Fortress Erioch, dozens of Killships are clustered along docking ledges on the underside of the bastion, steel-pinioned harbingers of death awaiting the call to war. Enough planet-shattering weaponry can be found concentrated here to wipe out every world in the Jericho Reach many times over, enough to cause wonder at what manner of target could ever warrant such a fleet being unleashed.
 
-247
-
 <!-- page 249 -->
 
 ## Artefacts of The Omega Vault
@@ -6290,8 +5810,6 @@ Kill-ships are not designed to fight battles; their only purpose is to kill worl
 –Inscription over the entrance to the Omega Vault A
 
 t the very heart of Watch Fortress Erioch lies the Omega Vault, secure inside kilometres tall interlocking cylinders of adamantium that span multiple levels of the fortress core. No human hand can decide when the vault will open for such is dictated by some unguessable matriculation of events and observations made by the vault itself. The Omega Vault has been part of Watch Fortress Erioch since records began, and many hold to the belief that is the reason for the Fortress’ existence. Certainly the greatest deeds and trials of the Deathwatch have been interlinked with the unlocking of different parts of the vault. No greater mystery lies in this great fortress so filled with secrets than the contents of the innermost recesses of the Omega vault.
-
-248
 
 ## GM GUIDANCE: USING THE OMEGA VAULT IN CAMPAIGNS
 
@@ -6325,8 +5843,6 @@ The vault opens to reveal the location of a great prize or a final confrontation
 
 The Omega Vault opens to reveal a deep and terrible truth about the Imperium itself. It might be a shattering revelation dating back to the very birth of the Imperium or the sundering of the Space Marine legions, or modern conspiracies reaching into the highest ranks of the Adeptus Terra. Whatever the truth is, it could have the impact to completely change the world-view of anyone exposed to it.
 
-249
-
 <!-- page 251 -->
 
 ## Beyond Erioch: Regions of the Jericho Reach
@@ -6344,8 +5860,6 @@ Dakinor is a gas giant surrounded by an orbiting shell of asteroids caught in it
 ## EXECUTION ETERNAL
 
 The Execution Eternal is an ancient Oberon-class Imperial battleship lost to a crew mutiny just under a year ago while on a mission to reinforce Imperial armies fighting on the Greyhell Front. The ship’s officers were murdered, but not before they could sabotage the warp drives, preventing the mutineers from fleeing with the ship. Tau forces learned of the ship’s plight and sent a Hunter cadre to capture it, but the Imperial Navy sent its own mission to recover it and the resulting battle raged through the countless decks of the starship. It is still going on, with the Tau holding the cavernous engine chambers and the Imperial Navy troops holding the bridge and crew decks.
-
-250
 
 Neither side can gain the upper hand. The city-sized ship is a void-bound battlefield, the two forces fighting a microcosm of a war through its body-strewn corridors. The capture of the Execution Eternal is now a matter of pride, the symbolic value of its capture far greater than the military value of the ship itself. The Imperial Navy considers this its own fight and refuses to allow Imperial Guard troops to join their security battalion troops on board. For more
 
@@ -6369,8 +5883,6 @@ The Angevin Line is drawn on stellar maps of the Canis Salient, beyond which no 
 
 The Tyranid assault on the Canis Salient did not hit the Velk’Han Sept head on, but the hive fleet’s advance is now threatening one flank of Tau space. This area, where the Tau and the Tyranids do battle, is gleefully known to Imperial officers as the Xenocide. Most battles here are fought in space, with Tau warships fighting fleet organisms. The ground battles are fought mainly by the Tau forces, but also include small armies raised from the Sept’s human populations. The soldiers on the ground are told that their sacrifice is essential for the Greater Good, but in truth they are merely buying time for the air caste captains to bring Tyranid fleet organisms to battle. A few rare Imperial officers have suggested that the Imperium might assist the Tau in the Xenocide, to force the Tyranids to fight on two equally costly fronts. Such suggestions are dangerously close to xenophilia and few voice them openly. Others take the opposite view, believing that the Imperium should sabotage the Tau forces in the Xenocide so that the hive fleet will run rampant through the Velk’Han Sept. Opponents of this view point out that the Imperium is unlikely to hold the Canis Salient against a Tyranid foe strengthened by the biomass it would reap from the Sept’s worlds. For now the Imperium is content to let two of its alien foes battle one another.
 
-251
-
 <!-- page 253 -->
 
 ## THE DESERTER’S COIL
@@ -6380,8 +5892,6 @@ The battles against the Tau and the Tyranids in the Canis Salient produce plenty
 #### MENISCUS
 
 The world on which the nation of Meniscus now lies is covered in life, from plains of head-high grass to waterfalls thick with microbial life and noisome swamps where new forms of predator and prey evolve daily. Here, among the hills that rise above a forest of spongy fungal trees, is an obscene nation built on the worship of dark gods.
-
-252
 
 #### THE HONOURED DEAD
 

@@ -45,8 +45,6 @@ Crawlers: Massive vehicles, weighing hundreds of tons, they are somewhat rarer t
 
 Termites: Termites is a catch-all category for any vehicle designed for burrowing through solid matter. These are generally rare and normally found only on industrial worlds and mining colonies.
 
-2
-
 Water Craft: Water craft are common throughout the Imperium and vary from the motor skiffs used to skim the surface of hive chem-pools to the mass harvesters that roam the seas of water bound agri-worlds.
 
 #### Walkers
@@ -115,8 +113,6 @@ Passengers: If the vehicle can accommodate passengers, the number it can carry i
 
 Access Points: This entry describes where a character can climb on board or exit an enclosed vehicle.
 
-3
-
 <!-- page 4 -->
 
 ## Movement in Narrative Time
@@ -146,8 +142,6 @@ The skill of a driver has an important implication for how quickly a vehicle res
 #### Movement in Combat
 
 When moving in combat, vehicles may move a number of meters per Round that is determined by the Speed that the vehicle is travelling at. There are six Speed Bands for vehicles: Stationary, Very Slow, Slow, Cruising, Fast and Very Fast. In a vehicle’s profile, Combat Speed is divided into
-
-4
 
 these Speed Bands: Very Slow/Slow/Cruising/Fast/Very Fast. Unless the vehicle’s controller takes an Accelerate or Decelerate Action (see Vehicle Actions on page @@ of this apocrypha) a vehicle will always move at the same Speed that it was moving in the previous Round.
 
@@ -267,8 +261,6 @@ An aircraft’s Speed determines how long it takes to move into another altitude
 
 Any vehicle that moves through the air must maintain a minimum speed equal to its Slow Speed unless that vehicle has the Anti-Grav vehicle trait. Dropping below this Speed causes the vehicle to stall and begin to lose altitude. To regain control over the vehicle, the operator must succeed on a Pilot Test with a cumulative –10 penalty for every two Rounds spent below the Slow Speed. Although gravity varies from world to world, to avoid ridiculous calculations, assume that every the vehicle drops one altitude band every 2 Rounds.
 
-5
-
 <!-- page 6 -->
 
 ## Vehicle Actions
@@ -298,8 +290,6 @@ With this manoeuvre, you move forward at half the vehicles movement and then tur
 #### Decelerate (Half)
 
 You may decrease the vehicles Speed by one band. If all you do this Round is decelerate, you may decrease the vehicles Speed by two bands.
-
-6
 
 #### Evade (Half)
 
@@ -335,8 +325,6 @@ Table 1–5: Structural Damage
 
 Roll Result 01–05 Rocked: The vehicle reduces its Speed by one band. 06–10 Armour Damage: Reduce the vehicles Armour Points on the Location struck by 1d5 points (minimum 0). 11–15 Tossed: The vehicle shakes with the impact. All crewmen and passengers must succeed on Agility Tests or take 1d10 I Damage. Anyone on the outside of the vehicle must pass a Strength Test or be thrown off and take 1d10 I damage. 16–20 Airborne: The impact sends the vehicle into the air and causes it to slam back to the ground. The results are as Tossed, but the Agility and Strength Tests are Difficult (–10). For sea, air or space vehicles, the vehicle shudders, tossing all crewmen and passengers about. 21–25 Damaged Sensors: The hit critically damages the sensors, imposing a –20 penalty to all Perception Tests made while in the vehicle. If there are no sensors, the attack reduces the vehicle’s Armour Points at the Location struck by 1d5 points. 26–30 Blown Tire/Tread/Leg: The attack destroys one of the vehicles wheels, treads or legs. In the case of tracked or wheeled vehicles, the vehicle immediately goes Out of Control, adding +30 to the roll on Table 1–3: Out of Control. The vehicles Speed is reduced by two bands every Round and once stationery may not move. In the case of a walker, the vehicle immediately crashes, injuring all occupants. Damage equals 1d10 plus 4 per Speed above stationary. If in a sea, air, or space vehicle, the attack reduces the vehicle’s Armour Points at the Location struck by 1d10 points. 31–35 Destroyed Sensors: The hit destroys all sensors, making vehicle Perception Tests impossible. If no sensors, treat as result 31–35. 36–40 Catch Fire: The vehicle catches fire. Each Round the occupants remain inside the vehicle they must Test Agility or catch fire. The fire can be extinguished through normal means. 41–45 Injured Crew or Passenger: A random occupant takes 1d10 Damage plus one-half of the Damage dealt to the vehicle. Bad news if this is the driver. 46–50 Weapon Damage: The attack destroys a random weapon mounted on the vehicle. If no weapons, a random hard point or anti-aircraft mount is destroyed. If the vehicle has no weapon mounts treat this result as result 46–50. 51–55 Traumatic Injuries: 1d5 random occupants take 1d10 Damage plus one-half of the Damage dealt to the vehicle. In addition, the vehicle reduces the Armour Points protecting the Location struck by 1d10 points. 54–60 Steering Damage: Vehicle becomes harder to control. Handling worsens by –10. In addition, operator must immediately pass a Drive or Pilot Test or go Out of Control (see Table 1–3: Out of Control). 61–65 System Damage: Vehicle suffers extensive damage to its electrical systems. Each Round, there’s a 50% chance the driver can make a Handling Test to control the vehicle. If not, the vehicle automatically slows its Speed by one band and wanders in a random forward direction. 66–70 Ammunition Damage: If the vehicle is carrying ammunition, it detonates dealing 2d10+8 X Damage to the vehicle and all occupants. Vehicle Damage is applied to the Location closest to where the ammunition was stored, which could result in another roll on this table. If the vehicle does not carry ammunition, treat this result as 61–65. 71–75 Out of Control: The vehicle spins Out of Control, reducing its Speed by three bands and moving in a random direction. All occupants must Test Toughness or become Stunned for 1 Round. 76–80 Smoking Engine: The engine overheats. The vehicle’s maximum Speed Band is reduced to Cruising. 81–85 Terrible Engine Noise: The engine sputters and coughs. You may no longer move faster than the vehicle’s Slow Speed Band. 86–90 Engine Death: The engine dies. Each Round, the vehicle reduces its Speed by one band until it is stationery. Once stationery it may not be restarted. 91–94 Engine Explosion: The engine explodes, dealing 2d10+10 X Damage to all occupants. An Agility Test halves Damage for occupants. Each Round, the flaming vehicle reduces its Speed by one band until it is stationary. Once stationary it may not be restarted. 95–00 Explosion: The vehicle explodes, sending jagged pieces of flaming death in all directions. All occupants are slain and all creatures within 1d10 metres/size above Average take 2d10+5 X, Pen 5, Damage.
 
-7
-
 <!-- page 8 -->
 
 ## Attacking Vehicles
@@ -354,8 +342,6 @@ As with other opponents, you can make Called Shots against vehicle Locations, su
 Vehicles that take Damage have a tendency to stop working. Whenever a vehicle is struck by a successful attack, roll Damage normally. If the Damage is equal to or less than the vehicle’s Armour for the Location, there is no effect. If the amount of Damage inflicted exceeds the vehicles Armour then the vehicle suffers Structural Damage (see page @@ of this apocrypha for more details). Note that the Penetration value of a weapon will reduce a vehicle’s Armour as normal. Each time the vehicle takes Damage the operator must make a Drive or Pilot Test to maintain control—modifying the Test by the vehicle’s Speed and Handling as normal.
 
 Massive Impact: If the Damage exceeds the vehicle’s Armour, the vehicle takes a hit. If an attack exceeds the vehicle’s Armour by more that double (i.e. a vehicle with Armour 10 took 30 points of Damage) the vehicle is automatically destroyed by the force of the attack and all
-
-8
 
 crew and passengers take Impact Damage equal to the amount that the Damage exceeded the vehicle’s Armour. Passengers and crew must also Test Agility to avoid catching fire.
 
@@ -427,8 +413,6 @@ The vehicle has had its armour stripped and the weight of its frame reduced for 
 
 The aircraft is sealed and equipped so that they can function in the cold harshness of space as well with an atmosphere.
 
-9
-
 <!-- page 10 -->
 
 ## SampleVehicles
@@ -455,8 +439,6 @@ Only the truly wealthy can afford to privately own speeder craft as the technolo
 
 Type: Hoverer Size: Hulking Armour: Hull 10 Traits: none, some may be Open. Narrative Speed: 80kmph/200kmph Combat Speed: 15/70/140/210/280 Handling Modifier (Drive (Hover)): +10 Armaments: None Crew: 1 (Driver) Passengers: 3 Access Points: Two side doors and rear hatch.
 
-10
-
 <!-- page 11 -->
 
 Macro-Hauler
@@ -476,8 +458,6 @@ Type: Civilian Craft Size: Average Armour: Hull 18 Traits: Interface Controls, O
 Quad or hex-wheeled ground cars built for speed and power, enforcer patrol cruisers maintain order on the arteria, by the barrel of a heavy stubber if need be. Heavy beasts with strong armour, sirens, loud hailers and weapon pods, patrol cruisers double as auxiliary riot suppression units, and the version presented here is the most common in the sector. Produced by Hax-Orthlack in Sibellus and Gunmetal City, it is found in service with enforcer units with local modifications across hive and Imperial worlds across the sector. Malfi, the hive world with perhaps the largest, most extensive, complex and dangerous arteria system in Calixis, also sees the use of the Scarab and dozens of other models by its enforcers and noble houses, the most infamous of these is the “Jack-Ripper” which features a shovel-prow studded with chain blades.
 
 Type: Ground Vehicle Size: Enormous Armour: Front 16, Hull 14, Top 12 Traits: Twin Weapon Mount Narrative Speed: 50kmph/100kmph Combat Speed: 10/35/70/105/140 Handling (Drive (Ground Vehicle)): 0 Armaments: Twin Heavy Stubber or Grenade Launcher in remotely operated turret Crew: 1 (Driver), 1 (Gunner) Passengers: 4 Access Points: Two side doors and top hatch.
-
-11
 
 <!-- page 12 -->
 
@@ -503,8 +483,6 @@ Common throughout the Imperium, these can range from adapted civilian models to 
 
 Type: Ground Vehicle Size: Average Armour: Hull 9 Traits: Open, Twin Mounted Weapons, some will have All-Terrain (decrease speed by 25%) Narrative Speed: 50 kmph/150 kmph Combat Speed: 15/50/100/150/200 Handling Modifier (Drive (Ground Vehicle)): 0 Armaments: Twin basic weapon mounts, fixed firing forward Crew: 1 (Driver) Passengers: 1 Access Points: A military bike is open-topped and can be boarded and disembarked from any point.
 
-12
-
 #### Bike Sidecar
 
 A common upgrade is to add a sidecar to a ground bike, both to carry an extra person and to also allow a separate gun mounting. Heavy combat versions carry larger weapons for the sidecar passenger to fire, such as heavy bolters, plasma cannons, and multi-meltas. Adding a sidecar to a bike increases its passenger limit by 1 as well as giving it a mounting for a heavy weapon (the extra passenger then acts as the weapon’s gunner).
@@ -523,8 +501,6 @@ Most senior staff officers maintain at least one vehicle for personal transporta
 
 Type: Ground Vehicle Size: Hulking Armour: Hull 14 Top 10, Rear 10 Traits: All-Terrain, Amphibious Narrative Speed: 50 kmph/140 kmph Combat Speed: 10/50/100/150/200 Handling Modifier (Drive (Ground Vehicle): 0 Armaments: May have one heavy weapon mounting Crew: 1 (Driver), 1 (Gunner) Passengers: 3-4 Access Points: Two doors each side.
 
-13
-
 <!-- page 14 -->
 
 #### Sentinel Recon Walker
@@ -541,8 +517,6 @@ The Chimera is a supremely durable tracked troop transport, with the ability to 
 
 Type: Ground Vehicle Size: Enormous Armour: Front 27, Hull 18, Rear 16 Traits: Amphibious Narrative Speed: 35 kmph/55 kmph Combat Speed: 5/20/40/60/80 Handling Modifier (Drive (Ground Vehicles)): 0 Armaments: Forward hull heavy weapon mounting, turret heavy weapon mounting, six (three each side) side hull basic weapon mountings. Crew: 1 (Driver), 2 (Gunner) Passengers: 12 Access Points: Top and rear hatches
 
-14
-
 <!-- page 15 -->
 
 #### Rhino Armoured Personnel Carrier
@@ -556,8 +530,6 @@ Type: Ground Vehicle Size: Enormous Armour: Hull 21, Top 18, Rear 18 Traits: non
 These are a unique class of aircraft, using regular engines plus large articulated wings to mimic avian flight. Often graceful and manoeuvrable beyond normal craft, they require more specialised training as they are prone to mishap in the hands of an inexperienced Pilot. Piloting such a vehicle is a sure sign of expert skills and an appreciation for style above the more brutish fashions displayed among other Imperial vehicles.
 
 Type: Civilian Craft Size: Hulking Armour: Hull 12, Wings 9 Traits: none Narrative Speed: 50 kmph/70 kmph Combat Speed: -/25/50/75/100 Handling Modifier (Pilot (Civilian Craft): -20 Armaments: None Crew: 1 (Pilot) Passengers: 1 Access Points: Ornithropters are open-topped so can be boarded or disembarked from any point.
-
-15
 
 <!-- page 16 -->
 
@@ -579,8 +551,6 @@ When a standard transport is needed for more common passengers and cargo, the Ar
 
 Type: Military Craft Size: Enormous Armour: Hull 18, Rear 16 Traits: Anti Grav, Void Capable Narrative Speed: 350 kmph/2200 kmph Combat Speed: 50/750/1500/2250/3000 Handling Modifier (Pilot (Military Craft)): 0 Armaments: None Crew: 1 (Pilot) Passengers: 12 Access Points: Side and top hatches as well as rear boarding ramp.
 
-16
-
 <!-- page 17 -->
 
 #### Guncutter
@@ -588,8 +558,6 @@ Type: Military Craft Size: Enormous Armour: Hull 18, Rear 16 Traits: Anti Grav, 
 Guncutters are custom-designed heavily armed shuttles and landers, often favoured by Rogue Traders, explorers, and less savoury elements. They are also serious firepower mounts, designed for space, though many can also make shuttle runs planetside as well. They are clearly combat-ready and usually covered with heavy weaponry. As such, they immediately project an intimidating appearance, and are often useful for dangerous negotiations and smuggling operations. Most can only carry a small crew and a limited number of passengers or hive value cargo, sacrificing capacity for speed, armament and protection.
 
 Type: Military Craft Size: Massive Armour: Front 30, Hull 25 Traits: Anti-Grav, Void Capable, some will have Interface Controls Narrative Speed: 500 kmph/2500 kmph Combat Speed: 50/850/1700/2550/3400 Handling Modifier (Pilot (Military Craft): 0 Armaments: Multiple heavy mounts (e.g. Prow mounted quad las-cannon, wing mounted missile launchers armed with krak and frag missiles etc.) Crew: 1 (Pilot), 1 (Gunner/Co-pilot) Passengers: 12 Access Points: Two forward hatches to cockpit and rear cargo/boarding hatch
-
-17
 
 <!-- page 18 -->
 
@@ -614,8 +582,6 @@ Riding a beast in to battle can provide distinct advantages over opponents that 
 #### Untrained Mounts
 
 On the first Turn of combat, you must succeed on a Difficult (–10) Wrangling Test as a Full Action to control a mount untrained in combat. If you fail, the mount flees away from the combat at top speed on your Turn. Each Round thereafter, you can Test using the Wrangling skill again, at the same Difficulty, to regain control. If you succeed on the Test, the mount comes back under your control for a number of Rounds equal to your Fellowship Bonus plus 1 Round for each degree of success. At the end of this time, you must
-
-18
 
 Test again to keep the animal under control. However, if at any time a projectile or energy weapon is fired within 10 metres of the mount or if your mount is injured, you must spend another Full Action to retain control. Finally, you gain none of the benefits of fighting while mounted and you take a –20 penalty to all Dodge Tests.
 
@@ -670,8 +636,6 @@ the so-called Scrag-Bear, is a native to the brutal feral world of Endrite but s
 #### WS BS S T Ag Int Per WP Fel 8 33 — 45 50 25 15 18 30 —
 
 Movement: 4/8/12/24 Wounds: 20 Skills: Awareness (Per), Climb (S) +10, Swim (S), Tracking (Int+10). Talents: Heightened Senses (smell), Sprint. Traits: Bestial, Hulking, Natural Weapons (Claws), Natural Armour (Fur and Hide), Unnatural Strength (x2), Quadruped. Armour: 2 Points All Locations (Primitive) Weapons: Claw (1d10+8 R; Primitive).
-
-19
 
 <!-- page 20 -->
 

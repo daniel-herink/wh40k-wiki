@@ -37,4 +37,6 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
 
 ## Table notes
 
+- † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 256)
 - † Weapon is Two-Handed. (DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47)

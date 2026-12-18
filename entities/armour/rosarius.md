@@ -34,4 +34,5 @@ _Source: OW Shield of Humanity, p. 131_
 
 ## Table notes
 
+- † See description. (DH1 The Inquisitor's Handbook, p. 190)
 - †† Ministorum Priests only. (OW Shield of Humanity, p. 131)

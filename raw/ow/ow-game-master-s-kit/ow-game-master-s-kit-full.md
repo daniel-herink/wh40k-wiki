@@ -65,8 +65,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2012. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Only War, the Game Master’s Kit, the foregoing marks’ respective logos, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Only War game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2012, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the Fantasy Flight Games logo are trademarks or registered trademarks of Fantasy Flight Publishing, Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-61661-533-8 Product Code: IG02 Print ID: 1520NOV12
 
 Printed in China
@@ -92,8 +90,6 @@ For more information about the Only War line, free downloads, answers to rule qu
 –Last Recorded Words of Lieutenant Uron Halle, 37th Maccabian Janissaries O
 
 ld Soldiers is a brief scenario designed to introduce new Imperial Guard Squads to the broad range of enemies and allies available to interact with in the Spinward Front. The scenario begins as the characters arrive at the Imperial Guard forward base of operations on the world of Virbius. From there, the players must manoeuvre far behind enemy lines to eliminate a particularly renowned Severan Dominate commander, but in the process they learn far more than they bargained for about the enemies of the Imperium. While the characters are dodging enemy patrols and formations and disrupting supply lines in pursuit of their target, they come across a far more vicious threat than originally anticipated: a kabal of Dark Eldar warriors. The characters need to use all the cunning, ingenuity, and determination they can muster to return to Imperial lines with their lives, and with vital information about this menace. This adventure tests the players’ resource management and tactical thinking skills, as they must navigate a fairly broad range of approaches
-
-4
 
 to the problems that arise during the course of the mission. It emphasises independence and tactical acumen when interacting with the various threats a Guardsman is likely to come across within the Spinward Front, and may also be used as the jumping-off point for a larger campaign.
 
@@ -121,8 +117,6 @@ the squads that have been sent before them, and they have a chance to take out s
 
 Virbius has been cut-off from the rest of the galaxy for the last few centuries by a violent Warp storm that made travel and communication to and from the planet impossible. After more than four hundred years of isolation, it was only a few short years ago that the Warp storms finally broke, opening Virbius up to the rest of the galaxy. The Warp storm that cut off Virbius came without warning, and the people of Virbius were hard-pressed to cope with being shut off from the Imperium as a whole. The Imperial government of the planet broke down a few short decades after the Warp storm appeared, and much of the population succumbed to infighting and mass starvation soon thereafter. The survivors lost their
 
-5
-
 <!-- page 6 -->
 
 ability to maintain the minor hives that dotted the planet and began living in Virbius’s wilderness. The surface of Virbius is mostly idyllic, long rolling plains with the occasional small mountain range or forest. The main complication of living on its surface is the immense lightning storms that slowly roll over the planet. Much of the flora native to Virbius is able to weather these storms and remain mostly intact, but the effect on people and technology is devastating. While the Virbians lost the vast majority of their technology during their diaspora, they did manage to hang on to a few STC templates for some simple vehicles. Originally used for scouting and inter-hive trade, these vehicles became the basis for the Virbians’ new society. They became a nomadic people, living in large tribe-caravans, with a few big transports surrounded by large contingents of their now-signature combat bikes. The tribes lived like this for centuries, ranging ahead of the largest lightning storms, fighting and trading with other tribe-caravans, and avoiding the now-derelict hives of the planet—until a year ago, with the arrival of the first Severan Dominate and Imperial exploratory forces.
@@ -130,8 +124,6 @@ ability to maintain the minor hives that dotted the planet and began living in V
 #### Planetary Resources
 
 The most important unexploited resource of Virbius, according to high command, is its native population. Because the natives practically live in their vehicles, there are those within the Departmento Munitorum that believe the Virbians can be converted into highly effective mechanised infantry with little training, so establishing a tithe on Virbius is a high priority. The derelict hives of Virbius also hold untapped resources. The legends the Virbians tell of them being chased out of the hives by a great enemy. They consider the hives to be forbidden and haunted, and so far no Imperial scouting parties have reported making contact with any hive-dwellers. Enginseers have noticed a few uncommon weapons and vehicles among the natives of Virbius, and believe that there are valuable STC templates likely to be found somewhere on the planet (the vehicles they use, especially, are particularly resilient), but so far campaign command has not authorized any in-depth exploration of the hives. The tribes also tell of legends that somewhere on the planet there exists a facility to harness Virbius’s huge lightning storms, for use as either a power source or a weapon, but so far no Imperial agents have been able to verify the veracity of these claims. Little record remains as to what Virbius provided the Imperium when it was still a thriving Imperial planet. The hives of Virbius are small by Imperial standards, and are unlikely to have contributed much in the way of manufacturing to the Imperial tithe. The current theory of some Departmento Munitorum officials is that the planet was likely an agriworld, or that they exported some type of valuable biological material. Requests have been made to the Administratum to discover what Virbius sent off world before it was cut off. A rush has been put on the retrieval of this information, and current estimates from the Adeptus Administratum suggest that Imperial Guard command should receive detailed records in twelve to twenty-four years.
-
-6
 
 #### The Lightning Squalls of Virbius
 
@@ -163,8 +155,6 @@ Colonel Raxe Garn is the grim commander of the 37th Maccabian Janissaries. In hi
 
 The Severan Dominate forces are relative newcomers to Virbius, having only established their first beachhead on the planet a little over a year ago. While there are some veteran squads amongst their ranks, most of the soldiers are newly pressed into service from throughout the Severan Dominate, and Virbius is their first warzone. Woefully outgunned and outnumbered, the Severan Dominate has endured only thanks to their Dark Eldar “allies.” The Dark Eldar often destroy entire squads or detachments, leaving the Dominate forces to pick over the wreckage for equipment and kill any soldiers the Dark Eldar have left behind. Dominate command has attributed the actions of the Dark Eldar on Virbius to the workings of a mysterious Dominate squad, which they have code-named the “Fists of Severus.” It is their hope that any captured Dominate soldiers are able to relay this deception to the Imperium, and so far their plan has worked. Only the Dominate’s most trusted officers and a handful of veteran squads know that the Dark Eldar fight alongside them, and most of the Dominate commanders that are aware of this alliance view their allies with extreme suspicion. Already, General Scarus believes that the Dark Eldar have attacked Dominate forces at least twice during lulls in the fighting. Whether they have done this because they cannot tell the difference between Imperial and Dominate forces, out of revenge for some perceived sleight, or purely out of ennui is unknown. If the alliance with the Dark Eldar became common knowledge, the effect on the Dominate rank and file would be devastating. Many Dominate troops believe that they are fighting for the Imperium, and that it is their foes who are the real traitors. Such incontrovertible proof to the contrary would cause mass panic and wide-scale defection and desertion among the Dominate’s ranks.
 
-7
-
 <!-- page 8 -->
 
 #### General Harvax Scarus
@@ -178,8 +168,6 @@ Virbius has been the perverted playground for the Dark Eldar of the Children of 
 #### Lord Kalkus Veth
 
 Cruel and arrogant, Lord Veth feels that his being on Virbius is a waste of time. It is only his passion for the mysterious Mother of Shadows and the far-fetched promise of locating the Mask of Vileth that keeps him on the planet. As a sybarite and a corsair, Veth has stalked the Calyx Expanse for over three hundred years, from Koronus to the Spinward Front. He has slain Arch-Militants and young Ordo Xenos initiates with ease, and sees no reason that he will fare any differently on Virbius.
-
-8
 
 ## Arrival and Assignment
 
@@ -217,8 +205,6 @@ The Colonel returns your salute with a snap. “You may be seated,” he bellows
 
 At this time, the Colonel will hand the players written orders that spell out the following Special Operation mission objectives: Primary Mission: Locate and capture or kill Dominate Commander Harvax Scarus. Secondary Mission: Disrupt Dominate supply lines and destroy any Dominate forces encountered. Tertiary Mission: Locate the most recent missing squad. General Orders: Maintain vox silence while behind enemy lines.
 
-9
-
 <!-- page 10 -->
 
 It should be made clear to the players in their briefing that stealth is of the utmost importance, and that maintaining vox silence and making sure that they are not spotted by the enemy is vital to the success of their mission. Colonel Garn answers most questions the players have to the best of his ability, but if he believes they are asking unnecessary or inane questions, or simply eating up too much of his time, he curtly dismisses them. Along with their orders, the players receive a tactical map of the front and a requisition form for their Mission Assignment Gear to deliver to the Outpost’s quartermaster.
@@ -226,8 +212,6 @@ It should be made clear to the players in their briefing that stealth is of the 
 ## Logistics
 
 The supply and requisition area of the camp is little more than a pair of supply trucks with a tent between them and some pallets and crates haphazardly placed on the ground near the rear of the Outpost. There, the bearded Maccabian quartermaster takes the Squad’s requisition form and hands them their Mission Assignment Gear (see sidebar). Have the players make a Mission Assignment Gear Logistics Test (see Mission Assignment Gear, page 165 of the Only War Core Rulebook). For the purposes of this Test, the War Condition on Virbius is “Violent Impasse,” and the Mission Importance is considered “Vital” (See Table 6–3: Mission Assignment Logistics Modifiers, page 165 of the Only War Core Rulebook, for further information). If the characters wish to requisition further equipment, have them make a standard Logistics Test (see Logistics, page 161 of the Only War Core Rulebook). For the purpose of
-
-10
 
 #### Mission Assignment Gear
 
@@ -257,8 +241,6 @@ These two biker-barbarians, Lightning-Hearted Karth and Lorak, Son of Kulk, are 
 
 Lorak is a determined warrior of the Kalanaris tribe. Like his combat-bike, he is pitted, scarred, and covered in grisly trophies. He is armed with a sword and chainmail, and has recently learned how to fire the lasgun that the Janissaries have equipped him with. As the mission progresses, Lorak may be willing to share with the Guardsmen some stories of his life on Virbius. He has seen many battles, both with rival caravan-tribes and alongside the Imperial Guard against the Severan dominate. Lorak has a wife and three young children who remain back with the caravan tribe. Use the Virbian Combat-Biker profile (see NPC and Vehicle Appendix, page 23) for Lorak, with the addition of an equipped Lasgun. Squad Bonus: As a scout for the Squad, Lorak provides a +20 bonus to Navigation (Surface) and Survival Tests while on Virbius.
 
-11
-
 <!-- page 12 -->
 
 ## Behind Enemy Lines
@@ -278,8 +260,6 @@ As the day breaks, the Forward Outpost springs to life. Companies and platoons s
 #### Vehicle Squadrons
 
 This scenario assumes that the characters belong to an infantry Regiment. If the characters are part of a vehicular squadron, a number of changes are necessary. Suggestions are included in sidebars, such as this one, to offer alternative approaches.
-
-12
 
 At appropriate times during this adventure, the PCs should be aware of the ongoing wider battles raging in the region, either close by or in the far distance. Although they would be sensible to steer well clear of the fighting, you can describe the sounds of gunfire and explosions echoing through the hills, aircraft and artillery shells screaming overhead, plumes of smoke and bright flashes in the night sky.
 
@@ -309,8 +289,6 @@ While the Squad receives a full month of rations at the beginning of this missio
 
 Terrain Type Navigate (Surface) Modifier Stealth Modifier Movement Modifier Grassland +20 –10 None Forest +10 +20 Movement Halved Mountain None None Movement Halved
 
-13
-
 <!-- page 14 -->
 
 Table 1-3: Dominate Alert Level
@@ -332,8 +310,6 @@ if they come near the main battle lines, they do run the risk of friendly fire. 
 ## Threat Levels
 
 If the characters are careless about maintaining a low profile, there are a variety of possible consequences. As the Squad’s activity becomes more obvious and damaging to the Severan Dominate in the region, Severan Dominate forces become more agitated (see Table 1–3: Dominate Alert Levels). Each time the characters break vox silence, or are spotted by a patrol that subsequently is able to escape or successfully communicate back to the Dominate base, the Severan Dominate forces register a hostile contact. It takes a number of contacts equal to the next threat rating to increase the threat level and trigger the resulting Dominate response. For every three days that the Squad succeeds in staying unseen and disengaged from Severan Dominate forces, the Alert Level decreases by one. If the squad continues to brazenly and openly take on Dominate Forces, and is somehow successful, the GM may wish to allow an alternate mission resolution. Once the Squad has wreaked enough havoc on the Severan Dominate to reach Threat Rating 4, the Dark Eldar attack en force, and the consequences of this battle may act as an unconventional conclusion to the adventure.
-
-14
 
 Air Support and Encircling Manoeuvres: Based on their last known location, the Severan Dominate sends Air Support and three to four Search and Destroy Patrols after the Squad, who work in concert in an attempt to encircle and eliminate them.
 
@@ -359,8 +335,6 @@ On the data-slate is The Supply Convoy’s estimated route (see the Terrain Map,
 
 One thing that the players do not receive from the data-slate is a schedule for the supply convoy. The characters do not know how long they need to lay in wait for the convoy; it may take weeks or months. This can be a good source of dramatic tension for the Squad, as they lie in wait for an appearance of the convoy while remaining hidden from Dominate forces in the area. The next scheduled arrival is, in fact, two weeks from the retrieval of mission logs, but if the GM and the players are enjoying the cat and mouse nature of interacting with Dominate forces, or if the GM wishes to give the players an additional challenge, the convoy can be delayed. Waiting for the supply convoy is a challenge all of its own (See Tracking and Navigation, page 12, Keeping a Low Profile, page 13, and Mission Complications, page 16, for more information). The characters are best served by utilising terrain and employing covert operations tactics to evade Severan Dominate forces while they hold for The Supply Convoy to arrive. There are a few tactical options the Squad may wish to consider when attacking The Supply Convoy: Ambush: An ambush requires the Squad to conceal itself along the convoy’s route and succeed at a Challenging (+0) Opposed Stealth Test. Successful ambush results in the supply convoy being Surprised (See Surprise, page 240 of the Only War Core Rulebook). Spotters: A small, mobile force can be employed to keep watch for the convoy, with the remainder of the Squad waiting behind in a safer location. Coordinating with the Squad while maintaining vox silence may be tricky, but with a little creativity the Squad should have little trouble setting up an unobtrusive signalling system. A Squad utilising such a tactical option is able to recon the supply convoy while still gaining the Stealth Test Bonus of the terrain where the larger portion of the Squad is hidden. Strategic Deception: If the Squad has captured Severan Dominate uniforms or vehicles, they may wish to approach the convoy disguised as a Severan Dominate patrol. This requires a successful Challenging (+0) Opposed Deception Test, with the players receiving a +15 bonus for the authenticity of their uniforms and vehicles.
 
-15
-
 <!-- page 16 -->
 
 Tracking and Shadowing: The Squad may wish to follow the convoy to its destination without engaging it. The Squad may make an Ordinary (+10) Survival Test to successfully follow it to the Dominate encampment, though the GM should adjust the encounters in The Dominate Encampment to reflect this. If the players are having difficulty coming up with tactics for taking on the supply convoy, the GM may allow one of the characters to make a Challenging (+0) Scholastic Lore (Tactica Imperialis) Test, and provide a brief hint or overview of a tactical option for every Degree of Success. The supply convoy itself is comprised of two Dominate supply trucks and ten Severan Dominate soldiers (see NPC and Vehicle Appendix, page 23 for supply truck and Severan Dominate soldier profiles). The Dominate troops take cover inside their vehicles and return fire as best as they are able. Once two-thirds of the enemy has been killed or wounded (i.e. suffered a critical wound), the remaining troops surrender. A Challenging (+0) Opposed Intimidation or Interrogation Test is all that is required to get the location of the General’s encampment from the Squad’s new captives.
@@ -376,8 +350,6 @@ Beyond the mandatory encounters above, there are a variety of optional Mission C
 #### Dominate Threats
 
 These optional encounters represent Severan Dominate movements on the front lines. While the Alert Level (see Table 1–3: Dominate Alert Level, page 14) is at 0 or 1, the characters are encountering Recon Patrols. When the Alert Level has reached 2 or above, Dominate command commences sending Search and Destroy Patrols after the Squad, which are slightly more difficult to evade. The Tests made to avoid these patrols are modified heavily by the bonuses and penalties explained in Tracking and Navigation (page 12) and Keeping a Low Profile (page 13), and interacting with these Dominate forces are the primary way of affecting the region’s Alert Level (see Threat Levels, page 14). Recon Patrols: Require a Challenging (+0) Opposed Stealth Test to successfully evade (keeping in mind the bonuses and penalties found in Tracking and Navigation, page 12, and Keeping a Low Profile, page 13). Search and Destroy Patrols: Require a Challenging (+0) Opposed Survival Test, in
-
-16
 
 Table 1-4: Mission Complications
 
@@ -435,13 +407,9 @@ his section marks the conclusion of the adventure. The characters have successfu
 
 General Scarus’s encampment is nestled near the peak of one of Virbius’s majestic mountains. It is a smallish affair, just a handful of buildings, but from this relatively humble headquarters General Scarus coordinates this entire front. The encampment is set on the ruins and remains of a far older base that pre-dates the fall of Virbius, which itself was built on top of a cave system that leads to the entrance of one of Virbius’s abandoned underground hives. At this hive entrance the Dark Eldar make their forbidding lair, ready to strike out at the enemies of the Severan Dominate in exchange for slaves and plunder. The Severan Dominate troops that inhabit the base easily outnumber the Squad, and so caution must be taken when infiltrating or assaulting it. There are a few tactical options the Squad may wish to consider when initially confronted with the Dominate encampment: Stealth: The Squad may wish to attempt to sneak into the encampment undetected. Guards are posted at the walls, and an infiltration requires a Challenging (+0) Opposed Stealth Test to move into position. If they can take out the guards before their first action (taking into account a surprise round) without too much noise, they are
 
-17
-
 <!-- page 18 -->
 
 able to enter the encampment undetected. If the Squad is operating under cover of darkness, they receive a +10 bonus to any Stealth Tests they make. The Squad may wish to climb down the mountainside to the relatively unguarded back of the encampment. This requires an Ordinary (+10) Athletics Test, and also places them at the entrance to the cavern that is the Dark Eldar lair. Infiltration by Disguise: The Squad may attempt to infiltrate the camp using trickery and guile. If the Supply Caravan is mostly intact, the Squad may attempt to enter the base disguised as the Supply Caravan. This requires a Challenging (+0) Deceive Test. As the Squad successfully enters the encampment disguised as members of the Supply Caravan, they are directed to deliver their cargo to the supply depot. While they are accompanied by two of the encampment’s guards while unloading at the depot, they automatically gain a surprise round if they choose to attack. As above, assuming the characters do not make too much noise, if the Squad is able to kill these guards before they act in a round of combat, they will not alert the rest of the base. Frontal Assault: It should be impressed on the players, from information gathered earlier in the adventure, that simply assaulting the base is remarkably foolhardy. If the players attack the base outright, the entire encampment rushes from the barracks and takes up defensive positions. After two Rounds of combat, General Scarus makes his way to the front lines, where he engages in the fighting personally (see Confronting General Scarus).
-
-18
 
 After five Rounds of combat, the Dark Eldar attack (see The Children of Thorns Attack, page 21). If the players are having difficulty coming up with tactics for infiltrating the Dominate encampment, the GM may allow one of the Squad members to make an Ordinary (+10) Scholastic Lore (Tactica Imperialis) Test, and provide a brief hint or overview of a tactical option for every Degree of Success. If the Squad has had trouble operating under the Severan Dominate’s radar on the way to the encampment, they have a more difficult time making it into the base unseen. Depending on the Alert Level the characters have triggered (see Keeping a Low Profile, page 13), the troops guarding the encampment receive bonuses to detecting the Squad’s attempts at infiltrating the base. The Severan Dominate forces at the encampment receive a +10 bonus to Awareness and Scrutiny Tests at Alert Levels 1-2, and a +20 bonus to Awareness and Scrutiny Tests at Alert Level 3 and above. If Lorak has accompanied the Squad, he hesitates as they approach the encampment. He warns the players against continuing, telling them that the mountains are a forbidden place, dangerous and vile, and that no good can come of proceeding any further. Unless one of the Squad succeeds at a Difficult (–10) Command Test, or a Hard (–20) Charm or Intimidate Test, Lorak refuses to accompany the characters to the encampment. He urges the Squad with all his might to turn back, with obvious quivering in this otherwise stalwart warrior’s voice.
 
@@ -483,8 +451,6 @@ The officers’ quarters is where General Scarus’s command staff makes its hom
 
 These are General Scarus’s personal quarters. The room is mostly barren, save for a bed, some half-eaten food on a desk, and various tactical manuals on shelves. Scarus spends about five or six hours a night sleeping in his quarters. The rest of his time is spent in the briefing room, or conferring with Lord Kalkus Veth on the rare occasions he is summoned to meet with the Dark Eldar.
 
-19
-
 <!-- page 20 -->
 
 #### The Cavern
@@ -498,8 +464,6 @@ The cave mouth is set into the mountain, and is 5 metres across. While it is at 
 #### Main Cavern
 
 A ten metre tunnel runs into a huge cavern, where the Children of Thorns house their troops, supplies, and vehicles. Unless the Dark Eldar are currently out harrying Imperial forces, the entirety of the Kabalite forces are present (see The Children of Thorns Attack, page 21, for Dark Eldar numbers and composition). The Dark Eldar spend most of their time fighting each other in ritualised duels, torturing captives, and eagerly awaiting their next foray into Virbius to slay, slave, and plunder.
-
-20
 
 #### Torture Chamber
 
@@ -545,8 +509,6 @@ For vehicle squadrons, arm the Kabalite Warriors on Reaver Jetbikes with Dark La
 
 The Dark Eldar are a far superior force, and in an open battle they should easily defeat the Player Characters. In order to escape the Children of Thorns with their lives, the PCs will need to consider the following tactical options: Stealth: The Squad may attempt to hide from the Dark Eldar, using whatever cover is available. The Kabalite Warriors have preternatural senses, however, and it is very difficult for the players to conceal themselves from this enemy. Also, the players receive no bonus for night time conditions, as the Dark Eldar can see perfectly well in the dark. Outmanoeuvre/Evade: The Dark Eldar hover-vehicles are extremely manoeuvrable, but they have one disadvantage. They have difficulty manoeuvring in the dense Virbian forests. If the PCs can make it past the treeline, or to the Imperial Guard forces fighting closest to the encampment, the Dark Eldar will give up the chase. The Dark Eldar vehicles will be hard to outrun, and will require an expert operator (see High Speed Chases, page 273 of the Only War Core Rulebook, for pursuit rules). Misdirection: If the players are wearing Severan Dominate uniforms, the Dark Eldar will have a great deal of difficulty distinguishing them from Severan Dominate troops. If the Severan Dominate Storm Troopers are fired on by the Dark Eldar, especially if General Scarus is dead or incapacitated, they do not hesitate to fire back on the Dark Eldar. The Squad may escape in the ensuing chaos. Scatter: Another effective tactic is for the Squad to split up. Lord Veth is arrogant and will not tolerate any insult, so he would undoubtedly follow anyone that taunts him instead of pursuing the Squad more tactically. While it is quite likely that the comrades or characters that divert the attention of the Dark Eldar will die or be captured, the rest of the Squad will be able to make it back to Imperial lines intact. Assault: Alternately, the players may simply try to stand and fight. The Eldar have superior numbers, and their technology and training is very effective, so it’s quite unlikely that the PCs can survive the encounter. See the Fall Back! sidebar for hints on how to warn your players that they may be overwhelmed.
 
-21
-
 <!-- page 22 -->
 
 Calling in Support: If the players were paying attention while receiving their orders at Forward Outpost Epsilon 12, they will have witnessed some of the arsenal at the 37th Maccabian Janissaries disposal (see Exploring the Outpost, page 11). At this point, the Squad may wish to break vox silence and coordinate with any Imperial troops in the vicinity, calling in an artillery strike or air support to even the odds, and coordinating with Janissary infantry on the ground to make their escape. As previously, if the players are having difficulty coming up with tactics for surviving their encounter with the Children of Thorns, the GM may allow one of the Squad members to make a Challenging (+0) Scholastic Lore (Tactica Imperialis) Test, and provide a brief hint or overview of a tactical option for every Degree of Success.
@@ -554,8 +516,6 @@ Calling in Support: If the players were paying attention while receiving their o
 #### Fall Back!
 
 There are numerous points in this adventure where the characters may be faced with an overwhelming force. At the GM’s discretion, allow a seriously outnumbered Squad to make a Routine (+20) Scholastic Lore (Tactica Imperialis) Test. A success on this Test will make them aware that they are facing losing odds, and the GM can urge them to attempt a full retreat or to fall back and regroup to the best of their ability.
-
-22
 
 #### Regrouping
 
@@ -591,8 +551,6 @@ WS BS S T Ag Int Per WP Fel
 
 Move: 3/6/9/18 Wounds: 10 Armour: Chainmail (Arms, Body, Legs 3) Total TB: 3 Skills: Athletics (S), Awareness (Per), Dodge (Ag), Linguistics (Low Gothic), Navigate (Surface), Operate (Ground) +10, Stealth (Ag), Survival (Per) +10. Talents: Iron Jaw. Weapons: Lance (1d10+3 R; Pen 0; Primitive [8]), Sword (1d10+3 R; Pen 0; Balanced). Gear: Virbian bombat bike (see page 24).
 
-23
-
 <!-- page 24 -->
 
 #### Future Hooks
@@ -614,8 +572,6 @@ WS BS S T Ag Int Per WP Fel
 30 30 35 35 35 28 31 25 25
 
 Move: 3/6/9/18 Wounds: 10 Armour: Flak Armour (4 All). Total TB: 3 Skills: Athletics (S), Awareness (Per), Common Lore (War) (Int), Dodge (Ag), Operate (Surface) (Ag), Linguistics (Low Gothic), Stealth (Ag), Survival (Per). Talents: Rapid Reload. Weapons: Lasgun (Basic; 100m; S/3/–; 1d10+3 E; Pen 0; Clip 60; Reload Full; Reliable), combat knife (1d5+3; Pen 0). Gear: Severan Dominate uniform, micro bead, 2 clips for lasgun.
-
-24
 
 Cowardly: If Severan Dominate Troops lose over half their number in a given engagement, each of the survivors must make a Challenging (+0) Willpower Test. Those that succeed fight on, but the remaining troops flee or surrender.
 
@@ -659,8 +615,6 @@ The canvas-covered Supply Trucks of the Severan Dominate are used to move crates
 
 Move: 9/18/27/54 Wounds: 21 Armour: Kabalite Armour (4 All). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag) +10, Intimidate (S) +20, Parry (WS) +10, Scrutiny (Per), Sleight of Hand (Ag), Stealth (Ag) +10. Talents: Blademaster, Combat Master, Hard Target, Leap Up, Lightning Reflexes, Paranoia. Traits: Dark-Sight, Unnatural Agility (+3). Weapons: Splinter rifle (Basic; 100m; S/3/5; 1d10+2 R; Pen 3; Clip 200; Reload 2 Full; Toxic [1]), poisoned blade (1d5+3 R; Pen 2; Toxic [1]). Gear: 4 clips for splinter rifle.
 
-25
-
 <!-- page 26 -->
 
 ## Imperial Guard Campaigns
@@ -670,8 +624,6 @@ Move: 9/18/27/54 Wounds: 21 Armour: Kabalite Armour (4 All). Total TB: 3 Skills:
 –Commissar Mardius Steen T
 
 he life of most Guardsmen is a brief one. All too often, these unwavering heroes of the Imperium are cut down in their prime. Sometimes, though, a Guardsman does, against all odds, survive the brutal battlefields of the 41st Millennium. A Squad may, time and time again, triumph over the hardships, dangers, and misfortunes that besets it. They complete harrowing missions by the skin of their teeth, use tactics and cunning to rip victory from certain defeat, and become the decisive lynchpin that turns a hopeless battle into a conquest for the Imperium. They rise through the ranks, from unsung unknowns to decorated heroes. Charting an Imperial Guard Squad’s path from new recruits to legendary heroes of the Imperium
-
-26
 
 is the function of an Only War campaign. While most gaming sessions cover standalone missions and conflicts, a full campaign ties these adventures and battles into one epic story. As such, running an Only War campaign requires special considerations that standalone scenarios do not. What follows are some tips for integrating these stories smoothly into one cohesive whole, to organically confer more power and responsibility to the characters, and to aid the GM in fleshing out the Squad and Regiment as gameplay progresses. Note, this section is intended for GMs, and though there is nothing secret that should necessarily be kept from players’ prying eyes, it is written from a GM’s perspective.
 
@@ -701,8 +653,6 @@ A standard overarching Only War campaign is comprised of a series of smaller mil
 
 While the basics of designing a campaign are laid out in the Only War Core Rulebook (see Campaigns, page 27), the following are some further considerations to keep in mind: Campaign Themes: When designing a campaign, the GM may wish to pick a broad theme to design the campaign around. If the theme of the campaign is betrayal, the characters may slowly unravel the machinations of a corrupted campaign commander or Rogue Trader. If the theme of the campaign is epic scale warfare, the missions and scenarios in the campaign will be based around titanic battles and millions strong armies. Beginning with a strong theme, or even multiple themes, can allow the GM to establish a cohesive storyline out of the disparate adventures and scenes that make up his campaign. Campaign Setting: Because of the military nature of an Only War campaign, the setting of a campaign has importance beyond just establishing the look and feel of missions. Tactical options based on the environment, such as day and night cycles, terrain features, and weather patterns, all deserve mechanical consideration in an Only War campaign. Troop movement, logistics, and disposition will be very different on an idyllic agri-world as opposed to an undeveloped feral world or the confines of a crowded hive. The topography and infrastructure of a given planet suddenly takes on a different level of importance compared to most other games in the Warhammer 40,000 Roleplay line.
 
-27
-
 <!-- page 28 -->
 
 Campaign Adversaries and Allies: The adversaries and allies of a given Imperial military venture will greatly impact the nature and feel of that campaign. The main adversaries of the Spinward Front—the Orks, Dark Eldar, Chaos Legions, and Severan Dominate—are all very well suited as campaign adversaries to the Imperial Guard, though each one changes the nature of the campaign considerably. The Orks, for example, fight in endless waves, and are a good test of the players’ logistical thinking as well as tactical skills. The Dark Eldar are an elite threat, and must be outwitted and outmanoeuvred. Each type of adversary has a very different approach to warfare, and that should be reflected in the planning of a campaign. Additionally, the allies and adversaries present within a campaign often work as different factions, and may sometimes give new political and tactical dimensions to an Only War story, as the characters must negotiate between different forces and power blocs with different ends and ambitions. If both Orks and Severan Dominate forces are present on a planet, which is not uncommon in the Spinward Front, the challenge of waging a three pronged battle, or the option of manoeuvring both foes to fight each other suddenly, becomes a consideration the Squad has to contend with. A contingent of Space Marines, an Inquisitor, or a Rogue Trader on the battlefield will change the nature of the campaign, as the players find themselves having to deal not only with the objectives of their chain-of-command, but also with a powerful third party that may have confusing, inconvenient, or inscrutable goals.
@@ -710,8 +660,6 @@ Campaign Adversaries and Allies: The adversaries and allies of a given Imperial 
 ## Running Comrades
 
 The Squad plays a vital role in an Only War campaign. It represents not only the character group, but also their place in the hierarchy of the Imperial Guard. As a campaign progresses, a Squad should begin forming its own reputation and habits, and the characters will start to take pride in being a part of it. One of the key factors that define a Squad is the Comrades, those NPCs seconded to the Player Characters to fill out the Squad. Comrades are vital to giving the players a sense of command and of being part of a larger whole, and epitomise the Only War themes of brotherhood and sacrifice. From the GM’s perspective, having Comrades present within the Squad has a variety of advantages, and they can play numerous roles beyond simply that of support to the PCs: Setting the Scene: Comrades can lend a great deal of weight to a given scene by responding appropriately to whatever it is the players have encountered. Comrade reaction can go a long way in setting the tone the GM wishes to create, whether the Comrade is reacting with pants-wetting terror or grim determination at the sight of a given foe or scene. Comrades can also lend a sense of urgency to an encounter. Instead of simply telling the players they are in peril, the PCs will take the shelling of their position very seriously indeed if their first inkling of danger is one of their Comrades being blown to bits. Moving the Story Forward: If a mission has begun to stall, the GM can have a Comrade attempt to get the scenario back on track. In fact, simply
-
-28
 
 portraying the Comrades as restless may be enough to get the players to continue onward. Comrades can also impart useful information to the PCs that they may have missed. If the players are stuck, or have overlooked a vital clue, the GM may wish to simply have a Comrade come along to point them in the right direction and get the adventure moving forward again. Character Development: Comrades also serve to cement a Squad’s bonds of brotherhood. A good Comrade is a reliable comrade-in-arms and aide-de-camp, a stalwart soldier and an indispensible companion. A character’s continued interactions with his Comrades, from building trenches to fighting sideby-side on the battlefield, all help further invoke the themes of fellowship and solidarity that are an important hallmark of an Only War campaign. Side-Plots: A Comrade may also be the focus of part of the story. A Comrade may have some important knowledge or connection to a planet that the characters must wring out of him. A favoured Comrade who is captured or left behind could become the tertiary objective of a mission as the squad tries to recover him. A traitorous former Comrade may also make an excellent adversary for the player characters, whether his turning on the Squad was a result of greed, malice, or the actions of the Player Characters themselves. Heroic Sacrifice: It is a Guardsman’s lot to die in service to the Emperor. Themes of loss and sacrifice are important to successfully evoking the feel of an Only War campaign, and having Comrades take the bulk of the death and injury allows the GM to showcase these themes without constantly killing and mutilating the Player Characters.
 
@@ -735,8 +683,6 @@ and root out corruption and heresy in a Squad, he will still feel the wrath of h
 
 The commander of a Regiment has extremely rigid control over the men under his authority. He has carte blanche to order them to do whatever he likes, and the players will have little to no recourse. Hierarchy is a very important theme within the Imperial Guard and Only War as a whole, but it is important to give the players some amount of freedom to pursue their objectives and come up with tactical solutions to problems as they arise. When portraying the commanding officer, the GM may represent him as authoritarian as he likes, but the players should never feel as if they have no control over their characters’ destinies. The reason that missions are structured with broad objectives is so that the players do not feel micro-managed, which does not lend itself to an enjoyable game.
 
-29
-
 <!-- page 30 -->
 
 #### Logistics and Command Responsibility
@@ -751,8 +697,6 @@ The Logistics Ratings and their corresponding ranks are detailed on Table: 6–1
 
 The ranks of Private through Sergeant are often referred to as non-commissioned officer ranks. An untested Squad defaults to the rank of Private, and from there moves on to Corporal, Sergeant, and Gunnery Sergeant. These ranks represent a squad’s level of importance and responsibility both within its Regiment and its platoon. This is the standard beginning level of Squad command, with the players responsible for their Comrades. An entire Only War campaign can be played from the standpoint of this level of command. If the GM and players do not want to assume further command responsibility, their Logistics Rating may be a reflection of the respect and admiration of their fellow Guardsmen instead of their place within the chain-of-command.
 
-30
-
 #### Regimental Command (Logistics Rating 30-90)
 
 At the regimental command level, the characters begin to take on responsibilities beyond the Squad itself. They will be expected to direct and coordinate multiple squads within their Regiment, sending orders to, and briefing and debriefing, those under their direct command. This opens up a variety of tactical options to the Player Characters, slowly allowing them to explore strategic solutions to their problems beyond the squad-level tactics they have grown used to, such as multi-squad feints and misdirection, economy of force, and maintenance of reserves. At the top tiers of regimental command, the players will be responsible for the lives of a multitude of Imperial Guardsmen, allowing for some truly epic battles as they command thousands from the front lines. Platoon Officers (Lieutenant): The first major command milestone that an Imperial Guard officer attains is that of Lieutenant. At Logistics Rating 30, the Squad leader may be commissioned as a junior officer, and the Squad will become the Command Squad for a full platoon of Guardsmen. A platoon is comprised of several squads, and it will be up to the Lieutenant and his men to make sure that they are coordinated efficiently and effectively. At this level of command, the players will have an opportunity to send squads to deal with problems within the mission as they come up. Instead of taking care of everything themselves, there will likely be times when the characters must assign objectives to other parts of their platoon, undertaking
@@ -766,8 +710,6 @@ large-scale missions or winning battles that could not have been won by the Squa
 These command ranks have the characters operating at the planetary, subsector, and sector-wide levels of power. They become powerful and famous figures within the Imperium, and this decidedly changes the nature of the game. At this level of play, the characters will have to deal with politicking and logistics as much as tactics, and at the salient and crusade command levels, the players have begun to stretch the limits of a basic Only War campaign entirely.
 
 Battle Zone Command (General): A battle zone commander has an entire war under his purview. While extremely large and complex fronts may require multiple battle zone commanders, most such commanders in the Spinward Front are tasked with waging a full campaign on a planetary scale. At this level of command, large-scale tactics come into play, and troop movement and disposition are more important than the feints and counter-feints of squad- and regiment-scale command. An Imperial Guard general must balance logistical considerations and the lives of his men against his objectives in the field, and his tactical gambits are made on a regimental scale. Salient and Crusade Command (Lord General/Lord Commander): Once a squad of Imperial Guardsmen have made it to a Logistics Rating of 100+, they are operating at a level that will have an impact on millions or billions of loyal citizens of the Imperium. Salient commanders are responsible for large swathes of a given crusade, and crusade commanders are responsible for the prosecution of war in an entire sector or subsector. At this level, the characters have been promoted to the highest echelons of Imperial Guard command. These hallowed and powerful ranks are rewarded after a long and illustrious career, and only an exceptional few ever make it to this level of command. At the highest levels, they are beholden to none but the High Lords of Terra themselves. At this point, the characters are beyond the level of regular Only War play. If the GM wishes to run a campaign at this scale of play, he may wish to employ mechanics from other Warhammer 40,000 Roleplay lines, such as the Influence mechanics in Dark Heresy: Ascension, to represent the level of power and prestige the players have earned.
-
-31
 
 <!-- page 32 -->
 
@@ -931,8 +873,6 @@ Only one-handed weapons. Either make a single attack with either weapon (–20 f
 | Sword | Melee | — | 1d10 R | 0 | Balanced |
 | Truncheon | Melee | — | 1d10 I | 0 | Ogryn-Proof, Primitive (7) |
 | Warhammer | Melee | — | 1d10+2 I | 1 | Ogryn-Proof, Primitive (8) |
-
-†† Provides Armour 2 to the Body and Arm wielding the Shield. type of Damage (Energy, Impact, Rending
 
 †† Provides Armour 2 to the Body and Arm wielding the Shield.
 

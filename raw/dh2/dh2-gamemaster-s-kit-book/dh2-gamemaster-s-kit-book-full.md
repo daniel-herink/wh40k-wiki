@@ -169,8 +169,6 @@ As Ferrue’s power has grown, so too have the fortunes of the Blessed Flesh, an
 
 Unfortunately for Ferrue, his brother Darnis has complicated matters by drawing the attention of the Sanctionaries. Much in the same way that Ferrue languished in the shadow of Tormus and the Callers of Sorrow, Darnis was jealous of his older brother’s power. So much was his desire for attention and power that he stole a piece of the xenos artefact and tried to animate the dead himself. The horrific results are what has drawn the Acolytes to the Gallowsway, providing the first glimpse into the danger Ferrue and the Blessed Flesh pose to Desoleum.
 
-4 Chapter I: Desolation of the Dead
-
 ### Using this Adventure with
 
 ### Dark Pursuits
@@ -231,8 +229,6 @@ The Gallowsway is a dank and forgotten place perched on the under-edges of Desol
 
 Each of the major Carrion Guild families of the Gallowsway maintains a house to store the dead before processing. They are given numerical designations rather than names, the faded numbers on their doors the only way to distinguish one rusted, corpse-filled building from another. The Fayne family maintains Charnel House 17, and it is likely the Acolytes’ first stop in the Gallowsway. It bears a crumbling façade of huge faces from old
 
-5 Chapter I: Desolation of the Dead
-
 <!-- page 6 -->
 
 signs and tarnished reliefs arranged in a failed attempt to resemble an Ecclesiarchy temple. Within the House is a single large entry chamber, designed as a place where the House can prepare or “welcome” the bodies that choke the threshold. Beyond this are a few cluttered offices, and deep halls lined with shelves for the dead. The bodies are painted in a preservative paste to retard decay, though this only replaces the stench of rotting flesh with a deeper and more vile chemical odour.
@@ -244,8 +240,6 @@ Even though the Gallowsway contains far more dead than living, the workers too n
 #### Scrap Market
 
 Where there are people, there is some semblance of trade and markets, even in the Gallowsway where most goods are discards from above. A thriving market in scrap and trash exists in the
-
-6 Chapter I: Desolation of the Dead
 
 shadow of the Drains, and there are avenues devoted to buying, selling, and trading rubbish of all kinds. Most of the items which make it to the scrap market are taken off the dead, the few possessions not already pilfered before they were sent down for disposal. As a result, the market deals mostly in small trinkets and tattered clothes, and these can perhaps be of use if the Acolytes wish to disguise themselves to a lesser state.
 
@@ -323,8 +317,6 @@ Shortly after receiving your orders to investigate a tip detailing the discovery
 
 The Acolytes are met by Oath-Captain Kaytian Nils (see Roleplaying Oath-Captain Nils on page 8 for more details), the officer in charge of the investigation. She clutches an oily extendible tarp, which she offers to the Acolytes to keep off the waters streaming down from the decrepit ceilings high above. While she is happy to take the Acolytes directly to the crime scene, this is a good point for the GM to use her to answer any questions about
 
-7 Chapter I: Desolation of the Dead
-
 <!-- page 8 -->
 
 the Gallowsway as they push their way through its reeking streets, oily water dripping down on their heads. The GM can provide the basics of the Charnel Houses and the region’s place within the lower sections of Desoleum City, referencing The Gallowsway on page 5. Nils is also able to provide some information on the local Purity Gate and the role of the Sanctionaries here, as well as her own suspicions that this might be the work of Underhivers. In either case, the journey from the primary conveyor to Charnel House 17 should paint a picture for the Acolytes of the despicable environment they have just wandered into and foreshadow some of the trials ahead.
@@ -338,8 +330,6 @@ They must now inspect the scene and discover what transpired and the ramificatio
 The dead man wearing the pendant is Darnis Fayne, Ferrue’s younger brother, though his identity is not immediately apparent as he has been badly disfigured in the fight. Likewise, many of the other bodies are members of his Carrion Guild, while the rest are the remains of its decaying residents. Examining the crime scene and the bodies, the Acolytes are able to learn the following clues:
 
 • Only some of the bodies wear oath-cogs linked to Charnel House 17. • The man wearing the pendant (Darnis Fayne) does not wear an oath-cog (it was torn off during the combat), but he does seem to be dressed in a manner similar (though of higher quality) to the other bodies with oath-cogs. • The pendant around Darnis’s neck is clearly not natural and is always cold to the touch. It feels prickly, as if covered in tiny invisible needles. A closer examination of the pendant with a Routine (+20) Awareness test reveals that it is not actually a pendant at all—there is no integrated chain nor an eyehole to thread; rather, it is looped up with twine—but looks more like a shard from some larger object.
-
-8 Chapter I: Desolation of the Dead
 
 ### Roleplaying Oath-Captain Nils
 
@@ -397,8 +387,6 @@ There is little of interest to the Acolytes in the Gallowsway scrapmarket, but i
 
 • Taking out a Rival: One of Lostok’s rivals is a Red Walk ganger called Facebiter, who brings up scrap from downhive. Facebiter and some of his friends are known to wander the area around the Drains, where Lostok thinks is best to take him out. This is a confrontation with a small group of Red Walk Gangers (see page 25), though it might cause problems later with Vornas Crimson, leader of the gang. • Lost in the Boneyard: Lostok wants some scrap recovered that he has heard is somewhere in the Boneyard. This requires a good day of searching (or 1d5 hours on a successful Challenging (+0) Awareness or Tech-Use test) and a possible encounter with bonepicker scavengers (see page 24) or a possible Blessed Flesh ambush (see page 23). • A Bit of Chirurgury: Lostok needs some work on his decaying body. This means either an Acolyte making a Hard (–20) Medicae test or donating blood and muscle (counting as one point of damage to the limb of their choice). Lostok can tell the Acolytes about the Faynes, but also that Tormus has long since departed and Ferrue seems to be into some illicit dealings. He knows something about the existence of a corpse trade, and would suggest that if records exist, they would be in the Mortuarius offices. Regarding the artefact, he does not know where it came from, but thinks that it is probably found in one of the Mortuarius Factorums, as these kinds of things are often taken off bodies.
 
-9 Chapter I: Desolation of the Dead
-
 <!-- page 10 -->
 
 ### A Blessing In Disguise
@@ -412,8 +400,6 @@ Once the agents have determined the Acolytes’ disposition and strength, as wel
 Hidden in Plain Sight: The cultists might attempt to attack in a crowded area at the Drains or the Scrap Market. Unless the Acolytes are especially vigilant, the cultists should be able to get close as they are dressed in common clothing. They do show subtle signs of corruption, though, and if the PCs make a Difficult (–10) Awareness test they can identify the cultists. If they achieve four or more DoS, the PCs can even surprise them before the attack starts. The GM can treat the crowded area as difficult terrain with abundant cover and imposing a –10 penalty on attack tests.
 
 Disguised Threat: The cultists disguise themselves as Sanctionaries to get close to the Acolytes. They might even try to split them up by leading some away from the others before they strike. If Oath-Captain Nils is present, she likely sees though the disguise, but otherwise it will be an Opposed test between the Acolytes’ Awareness and the cultists’ Stealth skills. The GM should only allow the Acolytes’ to make this test if the PCs are actively suspicious of the Sanctionaries, but even then they suffer a –10 penalty on their test unless any have a solid Desoleum background, and so would better recognise any false identities. If the situation presents itself, the GM could even have the cultists try to take the artefact without combat, trying their social skills to charm, deceive, or coerce it into their possession.
-
-10 Chapter I: Desolation of the Dead
 
 ### Running the Blessed Flesh Cult
 
@@ -463,8 +449,6 @@ Blending In: The cultist pauses in a crowd to hide. The Acolyte must make a Diff
 
 The wild chase, and any combats as part of it, can depress the warband’s Subtlety at the GM’s discretion. If an Acolyte catches a cultist, the GM can run a few quick rounds of combat (the cultists are fanatics and fight to the death if cornered), but should go easy on the Acolyte(s) and allow him to wrap it up fairly quickly. A dead cultist provides clues pointing to the Fayne Mortuarius, while a live one provides much of the details of Ferrue’s operations—though not his ultimate plans—if expertly questioned.
 
-11 Chapter I: Desolation of the Dead
-
 <!-- page 12 -->
 
 This is no small feat; while the upper levels of the Factorum have little in the way of security, the lower levels controlled by the cult are routinely patrolled. Here, the Acolytes should make Opposed tests against any cult patrols, using their their Deceive and Stealth skills against the cultists’ Awareness. The GM should assign difficulties to each test based on the warband’s preparation, the lateness of the hour, and if their Subtlety has dropped low enough that it is likely the cult is aware of them.
@@ -503,8 +487,6 @@ Ever since the Fayne brothers embraced the worship of the Dark Gods, their Mortu
 
 While the Acolytes are in the Mortuarius, the GM should consider anyone they encounter to be an enemy. While only a small number of these are actively hostile, the rest can raise the alarm if the Acolytes try to sneak in. There is no single area of the factorum where the cult keeps its weapons and supplies. These are hidden throughout the Mortuarius, in bolt-holes and service tunnels decked with shrines and profane graffiti. Apart from the obviously damning nature of these caches, the real information about Ferrue and his operations is locked in the Overseer’s Office. If the PCs have gained useful information beforehand, this should be the objective for their attack/infiltration. If the Acolytes pay no attention to it, however, the GM can have several cultists retreat there or call out for more defenders to that location.
 
-12 Chapter I: Desolation of the Dead
-
 <!-- page 13 -->
 
 #### A Miserable Place to Die
@@ -533,8 +515,6 @@ With the information found here (or tortured out of captured cultists), the Acol
 
 The GM should try to impress upon the players the differences between the Gallowsway and the lower areas beyond. Even though the Gallowsway languishes in the shadow of Desoleum City, mired in its filth and despair, it is still a place of life and order. By comparison, once the Acolytes pass though the pressure doors of the Purity Gate, leaving its fortified walls and autocannon defences behind, they enter a truly desolate realm. No clear path guides their way nor is there reliable air or light. Things are constantly glimpses in the dark, and the ground periodically shifts and shudders as the gigatonnes above them move and settle. The Acolytes have to cross a wasteland of broken tunnels and corridors, finding ways down, through and around endless fallen obstacles. The air itself tastes different, thick with the tang of rust and rot, when it is not nearly too thin to breathe or too chokingly thick. The Acolytes have left hive and Imperial law behind, something which should become more and more obvious the deeper they delve.
 
-13 Chapter I: Desolation of the Dead
-
 <!-- page 14 -->
 
 ## Part II: The Red Walk
@@ -562,8 +542,6 @@ Gantry hangs from an arch in the hive superstructure, a narrow strut of steel an
 #### Red Sky Ship
 
 Hanging from the very end of Gantry’s extension over the sump are the remains of a ship’s hull, though it is unclear whether it once plied water or void. It is painted in the Red Walk’s gaudy graffiti, and is both their base of operations as well as the residence of their leader, Vornas Crimson. It has been refitted with all the luxury that the Underhive can offer, from scavenged finery to (badly) handcrafted furniture, and it passes for a palace within the town. The underside of the ship has a functioning weapon pod with a heavy bolter, which the Red Walk uses to defend the pulleylifts connecting the town with the sump.
-
-14 Chapter I: Desolation of the Dead
 
 <!-- page 15 -->
 
@@ -599,8 +577,6 @@ Gantry only has one official drinking establishment, which also passes for a tra
 
 The Red Walk is a splinter gang of the Fleshcutters, a notoriously violent faction known for their love of blades and spilling blood. Vornas Crimson was a Fleshcutter and part of the Red Lions gang farther in-hive, before striking out on his own to create the Red Walk in Gantry. Taking out or absorbing the other gangs in the area, Vornas and the Red Walk have been masters of Gantry for only a few short years, though he has grand plans to extend his influence. This is, in part, why he has chosen to deal with Ferrue, even knowing that the cult leader is tainted in some way and that eventually they will turn on each other. Vornas is content for the time being to gather power selling bodies to Ferrue and providing protection for his cultists, hoping that when Ferrue makes his move on the Gallowsway, Vornas will be right beside him to extend his territory.
 
-15 Chapter I: Desolation of the Dead
-
 <!-- page 16 -->
 
 Recently, relations between the gang and the cult have weakened as Ferrue approaches the time of his ritual, knowing that soon he will not need the gang anymore. This has resulted in gang members and payments going missing, and payments to the gang coming late. Ferrue has also deliberately left a glut of bodies stored in Gantry as part of his plans to animate them and wipe out the town as part of his trial run for the Gallowsway. Vornas thinks he is dealing with just another rival gang, and fails to appreciate the terrible danger Ferrue represents to both him and his town. Entering Gantry
@@ -618,8 +594,6 @@ Once within Gantry, the gangers suggest they go to the Gallows if they want supp
 #### Bloody Games
 
 Vornas pays little mind to the Acolytes, unless they specifically seek him out or start trouble in his town. Talking to anyone reveals that Vornas and the Red Walk are in charge, and some details on the bloody nature of the gang and its leader. If the Acolytes start killing his men, or even an excessive number of average citizens, he sends a group to throw them out. Vornas himself, however, does not make an appearance unless things get really out of hand, such as wholesale slaughtering of his men. The most likely way whereby the Acolytes come into contact with Vornas is if they ask around
-
-16 Chapter I: Desolation of the Dead
 
 ### Surrender Your Arms!
 
@@ -697,8 +671,6 @@ Bondless Dealer (see page 386 of the
 
 Dark Heresy Core Rulebook).
 
-17 Chapter I: Desolation of the Dead
-
 <!-- page 18 -->
 
 ### Tormus Fayne in Gantry
@@ -706,8 +678,6 @@ Dark Heresy Core Rulebook).
 Tormus Fayne is Ferrue’s older brother and the most successful of the three Fayne Brothers. A prominent member of the Callers of Sorrow, he has his concerns over Ferrue’s dabbling in xenos items, as well as his brother’s lofty ideas about attacking the hive. The latter is a venture he believes is doomed to failure, until he himself leads the effort.
 
 While Tormus plays no direct role in this adventure, the GM can use him to foreshadow future adventures or other dealings with the Callers of Sorrow. The GM have him pose in Gantry as a merchant, where he may deal with the Acolytes, assessing their abilities and perhaps turning them to his own ends. If the Acolytes are not fully aware of Ferrue and his plans, or they have a falling out with Vornas and cannot get his information as to the location of the cult hideout, the GM can use Tormus to fill in the blanks. He is very intelligent and is careful never to place himself in harm’s way or incriminate himself, but is also arrogant enough to enjoy meeting with the Acolytes face to face. At the very least, the GM can place Tormus in Gantry, perhaps even having the Acolytes rescue him from some animated dead, so when he returns later they recall his face. If the GM desires Tormus to play a larger role here, use the Preceptor character from page 404 of the Dark Heresy Core Rulebook.
-
-18 Chapter I: Desolation of the Dead
 
 ### Dead Rising
 
@@ -757,8 +727,6 @@ Light Fingers: Many within Gantry, especially its youth, make their living by pi
 
 Rough Games: Corpse Cards, Pin-Finger, and Fire- Gut are all common games in Gantry, and the Acolytes can engage in gambling if they wish. The GM can use Opposed Logic tests to win scrip (good only in Gantry), trade goods, or even information. The GM should bear in mind the locals are not above cheating or starting a fight if they are losing.
 
-19 Chapter I: Desolation of the Dead
-
 <!-- page 20 -->
 
 ## Part III: A Pestilent Heart
@@ -791,8 +759,6 @@ As the PCs’ scrap-barge approaches the Blessed Flesh hideout, the GM can read 
 
 For hours, your scrap-barge has been drifting over the viscous black waters of the sump, surrounded by shadows and echoes. As you turn a corner, a colossal edifice in the sluggish water suddenly comes into view, covered in rust and decay. Even from this distance, you can make out shapes moving against feeble fires from within, and stab-lights sporadically combing the darkness. There is also something else at work here, an undefinable quality which fills you with dread even as you look up at the top reaches of the foreboding structure.
 
-20 Chapter I: Desolation of the Dead
-
 <!-- page 21 -->
 
 ### The Final Confrontation
@@ -822,8 +788,6 @@ Silent Infiltration: To sneak in, the Acolytes need to make Opposed Challenging 
 Deception and Lies: The Acolytes could try to bluff their way in, pretending to be cultists or merchants from Gantry. This does not work if Ferrue is present, but they might be able to dock and get inside if they can pass an Opposed Difficult (–10) Charm or Deceive test against the cultists. They can also try using Intimidate tests at a –20 penalty, as the cultists are more frightened of Ferrue than anything the Acolytes might do to them.
 
 Once within the hideout, the PCs can make their way to Ferrue, either fighting their way through or trying to slip past his cultists.
-
-21 Chapter I: Desolation of the Dead
 
 <!-- page 22 -->
 
@@ -860,8 +824,6 @@ The Trade Sable: The Acolytes find evidence among Ferrue’s personal effects wi
 The Callers of Sorrow: In addition to information on the Trade Sable, captured cultists and details from Ferrue’s notes indicate that the Blessed Flesh was only a splinter of a much larger cult. Even if the Acolytes do not fully realise the extent of this greater cult, the destruction of the Blessed Flesh draws the attention of the Callers of Sorrow, and it might begin actively targeting the Acolytes. Finally, the GM can include a holo-pict to be found on Ferrue’s person, showing him with his two brothers. The Acolytes easily recognise Tormus Fayne if they met him in Gantry, and he is certain to become a major threat in future adventures.
 
 Seeds of Rebellion: Even with the destruction of the Blessed Flesh, there is considerable discontent in the Gallowsway. The Red Walk continues to try to exert their influence uphive, and the Sanctionaries talk of leading an attack against what is left of Gantry. Something is sure to give, and either way there is a major battle coming. The Acolytes might attempt to broker some kind of peace, or lead one force against the other to settle things violently.
-
-22 Chapter I: Desolation of the Dead
 
 <!-- page 23 -->
 
@@ -1016,8 +978,6 @@ SB Rng — RoF — Dmg 1d5+3 (R)
 Pen 0 Clip — Rld — Wt 1 Kg Avl PL Special: —
 
 Traits: From Beyond, Fear (1) Gear: Tattered civilian garb
-
-23 Chapter I: Desolation of the Dead
 
 <!-- page 24 -->
 
@@ -1179,8 +1139,6 @@ Pen 5 Clip — Rld — Wt 3 Kg Avl VR
 
 Skills: Athletics (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Underworld) (Int) +20, Intimidate (S) +10 Talents: Blind Fighting, Combat Master, Halo of Command, Jaded, Precision Killer (Weapon Skill) Gear: Scavenged stylish clothing, mesh armour, countless blades Battlefield Coordination: Once per round, as a Half Action, the character can make an Ordinary (+10) Command test to coordinate the efforts of his allies around him. If he succeeds in the test, a number of allies up to his Intelligence bonus (3 for this NPC) in line of sight and earshot of the character can immediately make an out-of-turn Move action (taken as a Half Action).
 
-24 Chapter I: Desolation of the Dead
-
 <!-- page 25 -->
 
 #### Red Walk Gangers
@@ -1325,8 +1283,6 @@ Pen 0 Clip — Rld — Wt 18 kg Avl UN Special: Corrosive, Toxic (3)
 
 Skills: Athletics (Ag) +20, Psyniscience +20 Talents: Combat Master, Iron Jaw, Killing Strike, True Grit, Thunder Charge Traits: Baneful Presence (20), Daemonic (4), Fear (3), From † Beyond, Nauseating, Psyker (PR 5), Size (5), Touched by the Fates (2), Unnatural Strength (3), Unnatural Toughness (3), Unnatural Willpower (2) Psychic Powers: Enfeeble, Haemorrhage, Iron Arm, Life Leech, Nurgle’s Rot (see sidebar) Newly Summoned: Aynthrexes is fresh from the Warp, and so his power levels are lower than a fully-strengthened Herald. The GM should feel free to adjust his powers if desired to properly challenge the Acolytes and their allies. Embodiment of Decay: Mere exposure to Aynthrexes’ presence can rust and degrade even the strongest materials. While within 10 metres of the Herald, all equipment, weaponry, and armour functions as though it were Poor craftsmanship, regardless of its actual craftsmanship. †Nauseating: A character who fails a Fear test against Aynthrexes does not roll on Table 8–11: Shock. Instead, the character is Stunned for one round per degree of failure, as he doubles over and retches uncontrollably. The character still suffers all other effects of failing a Fear test, such as possibly gaining Insanity points. If the character succeeds on the Fear test, he suffers one level of Fatigue as he contends with the bile rising in his throat.
 
-25 Chapter I: Desolation of the Dead
-
 <!-- page 26 -->
 
 ## Nemeses M
@@ -1389,8 +1345,6 @@ methods may be, all daemonic
 
 Nemeses share a few traits.
 
-27 Chapter II: Nemeses
-
 <!-- page 28 -->
 
 The first and most important of these is that they are naturally creatures of the Warp, and cannot manifest in realspace without the aid of powerful rites or a weakening in the boundaries of reality. As such, direct confrontation with the Acolytes is nearly impossible, and should be saved for an important climax in the story, if it occurs at all. Instead, Daemons act through those mortals they are able to contact and manipulate. Typically such contact is only possible with psykers, or through profane artefacts and sorcerous rituals, but some Daemons can appear to the mad, the mutated, or other such lost souls. These proxies are used to enact the Nemesis’s plans, and may be powerful foes in their own right. However, prolonged communion with a powerful Daemon inevitably shreds their will and self-determination, reducing them to little more than husks for the Daemon’s indiscriminate use. This is a key distinction between a daemonic Nemesis with mortal pawns, and a heretic Nemesis with daemonic servants or even a daemonic master. Any Daemon powerful enough to serve as a Nemesis suffers no rule but his own, and the Chaos God of which he is a part.
@@ -1398,8 +1352,6 @@ The first and most important of these is that they are naturally creatures of th
 #### What does the Nemesis want?
 
 After the GM decides on the nature of the Nemesis for his campaign, he must determine its ultimate goals. Such motivations can vary widely, but should follow a few simple rules. The ambitions of the Nemesis should follow logically from its nature, such as a Daemon’s desire to corrupt or a master criminal’s avarice. Just as importantly, the aims should be something that the Acolytes inherently have a stake in opposing. This means the Nemesis’s intents must be significant enough in scope or implication to draw Inquisitorial attention, and inimical to Mankind, the Inquisition, or the Acolytes personally. Finally, the purposes should be designed so that they are not easily resolved one way or the other, to allow for ongoing plot involvement. A Nemesis who wants only to claim a specific dark relic is of no use if the relic is destroyed, and is of little more use if he acquires it. If the relic is one of many he seeks in order to enable his ascension to Daemonhood or to enact some profane rite, then the Nemesis remains a viable antagonist after his initial goal is met or thwarted.
-
-28 Chapter II: Nemeses
 
 #### Power
 
@@ -1435,8 +1387,6 @@ Some Nemeses co-opt those loyal to others and makes them their own tools by forc
 
 Although the longevity of a Nemesis can be extended significantly through maintaining the foe as an indirect or hidden threat, it is possible for a careful GM to make use of a Nemesis who is known to the Acolytes and willing to act directly to confront his enemies. Direct battles between the Nemesis and the Acolytes should remain rare even with this style of Nemesis, or they cease to feel like the climactic confrontation of a Nemesis (and the players may find each burnt point of his Fate threshold increasingly implausible after successive victories). However, the Acolytes may regularly encounter signs of his involvement, or uncover witnesses to his actions. A physically powerful or dangerous Nemesis might be tracked by the trail of bodies he leaves in his wake, or an elusive alien pirate might taunt the Acolytes by leaving messages for them recorded in the vox-net of each ship he plunders. When the Acolytes catch up with the Nemesis, the ensuing clash should be a major turning point in their conflict, leaving the Nemesis (or the Acolytes) with lasting wounds or a damaged powerbase.
 
-29 Chapter II: Nemeses
-
 <!-- page 30 -->
 
 ### Challenges and Challengers
@@ -1448,8 +1398,6 @@ All Nemeses are Master-level enemies as described on page 380 of the Dark Heresy
 The Nemesis’s characteristics should generally be at least equal to those of the Acolytes in the group, if not 10 to 20 points higher (except where it is appropriate for the Nemesis to be weak, such as with the Strength of a frail schemer). Even with enhanced characteristics, the GM should generally include minions from the Nemesis’s powerbase in direct conflicts, as the multiple turns of a group of Acolytes can often overpower a single potent enemy. A Nemesis is likely to have countless Troop NPCs in his retinue, as well as a selection of Elite lieutenants and possibly a Masterlevel ally or two. Adding several Troops (perhaps equal to twice the number of Acolytes), a few Elites (equal to or just under the number of Acolytes), or a single additional Master to the fight can serve to raise the stakes of an encounter quite a bit.
 
 A Nemesis should also grow as the Acolytes become more powerful. As the players use experience points to strengthen their characters, so should the Game Master do the same for the Nemesis with new skills, talents, and even traits. Additional weaponry, especially if a current plot concerns the Faceless Trade or Munitorum smuggling, would not be amiss. If the Nemesis was injured in a fight, the GM should look to equip him with bionics, heretek technologies, and even xenos augmentations between adventures. A visible reminder of the damage the players caused is an excellent way to keep a Nemesis memorable, and serves to grow his own unique backstory and motivations.
-
-30 Chapter II: Nemeses
 
 ## Sample Nemeses
 
@@ -1510,8 +1458,6 @@ Rumours swirl of Syndicate enforcers with grafts of longdead xenos flesh, and ot
 Although he is regularly found working as a mediator and diplomat in the highest courts of the Askellon Sector, Count Aleksander Marius holds no true loyalty to the Imperium. His work to stabilise Askellian trade routes and maintain planetary ties is a front through which he scouts out potential allies for a grander and more dangerous scheme. Count Marius hopes to lead a grand secession of the majority of the Askellon Sector into his own private fiefdom, or—as he puts it to his supporters—“free the Askellian worlds from the yoke of Imperial tithes.”
 
 Several prominent planetary governors and major Administratum officials are in on his scheme, and plan to support him once he is prepared to make his move. Some of his allies suspect he has further designs than simple secession, but they dare not question him when he orates on the “Askellian destiny of ascension” with a passionate fire in his eyes.
-
-31 Chapter II: Nemeses
 
 <!-- page 32 -->
 

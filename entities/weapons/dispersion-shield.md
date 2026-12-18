@@ -22,7 +22,3 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
-
-## Table notes
-
-- †††A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01–05. When a Dispersion Shield (BC Tome of Fate, p. 122)

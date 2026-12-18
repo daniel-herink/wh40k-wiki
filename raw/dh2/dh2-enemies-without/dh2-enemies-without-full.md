@@ -15,7 +15,7 @@ body_font_size: 10.0
 
 <!-- page 2 -->
 
-1
+
 
 <!-- page 3 -->
 
@@ -159,8 +159,6 @@ The Pacters whirled to face a pair of laspistols. “Our Inquisitor wishes words
 
 “Anathema relics, predating our species. Strixin had me investigate after his beacon-leech detected a landing. These two found them in a vault brought to the surface in a recent upheaval.” Her lenses spun like buzzing insects as she examined another of the glowing devices. “He is concerned items like these are becoming less rare and more dangerous. I share his worry, but the chance to study them and what else might be buried here is quite…exciting.”
 
-4
-
 She made to bind their stirring captives, but stopped. The music had slowed, the last notes fading to stillness like flies in sap.
 
 “M’olles.” Arlz’s voice was soft but insistent. “Look.” A garish, angular figure had emerged from the darkness at the far walls of the temple, drawing an elegant blade writhing with energy. It wore a smiling ivory mask, but its mocking gaze held no warmth.
@@ -285,8 +283,6 @@ The simple existence of such species is blight enough on the galaxy; that aliens
 
 Such threats are everywhere. Far to the galactic South, upstart alien empires send their ambassadors and traders to infiltrate the permeable borders of the Imperium, weakening the resolve of loyal citizens with soft words, decadent ideas, and beguiling technologies. Foul races flower along the Imperium’s most vital
 
-Chapter I: Xenos
-
 ### Bronislaw Czevak
 
 Czevak has becom e arguably the Imperi um’s foremost expert o n the Eldar, culminating a long lifetime’s study w ith an extended period living aboard a craftworld and becoming o ne of a handful of hum ans admitted to the Black Library by the enigmatic Harlequins . That achievement made hi m a target of the Chao s sorcerer Ahriman, wh o captured the agei ng Inquisitor to wring the Library’s location from him. Czevak’s fate is n ot known for sure, but tales are surfacing of a strangely rejuvenate d Czevak reappearing to his former Acolytes fr om the Eldar webwa y, which he can someho w navigate and from wh ich he continues his machin ations against Chaos an d Eldar both.
@@ -296,8 +292,6 @@ trade routes, slipping their contagions into the fleets that provide each sector
 The threat need not even be so active. Even the remnant of an alien presence can bring disaster. A tiny animal smuggled into human domains as a curiosity for a noble’s menagerie could bring plagues, contamination, or ecosystem-wrecking infestations. What a salvager takes for a harmless lamp could be a Necron transdimensional portal node, awaiting a final keystroke before plunging a world into unfathomable terrors.
 
 The xenos threat is ever-present, protean, and unrelenting. The duty of the Ordo Xenos is to be all of those things in return.
-
-7
 
 <!-- page 10 -->
 
@@ -322,8 +316,6 @@ The unbreakable will of a Daemonhunter makes no difference to an enemy that is b
 –Acolyte Benguarre Kess, during the Perikal Scouring
 
 The word Inquisitor tends to evoke two images in the popular imagination of the Imperium’s citizenry. There is the grand and terrifying incarnation of the Emperor’s merciless authority, enthroned above a column of Acolytes and soldiers while the flamers roar and the execution pyres blaze. There is also the silent, all-seeing eye in the shadows, whose gaze sees every wrong and marks sinners for punishment. Like his colleagues, every Ordo Xenos Inquisitor must be prepared to work as covertly or overtly as his mission requires.
-
-8 Chapter I: Xenos
 
 #### Leading in the Light
 
@@ -373,8 +365,6 @@ Some overconfident planetary lords think they can enlist a Kroot hunting pack or
 
 The most troubling of all human wrongdoing in the Ordo Xenos’ remit are xenophile cults and their heretical delusions. Simple material gain is no excuse to seek out alien contact, but it is a reason most Inquisitors can understand. But there is little understanding of what makes Emperor-fearing men and women seize on inhuman fantasy and elevate it above their fellow humans. The Ordo Xenos has stamped out cabals who thought they could follow the shadowy interstellar paths of some alien race on strange pilgrimages to transcendent knowledge, heretical cells that had built their own religions around a fleeting brush with Eldar raiders, and feral tribes who fought for possession of a wrecked Necron head that they believed would return to life when held by the chosen prophet.
 
-9 Chapter I: Xenos
-
 <!-- page 12 -->
 
 ### Inquisitor Kryptman
@@ -390,8 +380,6 @@ It is not unusual or shameful for Ordo Xenos Inquisitors to consider themselves 
 The researches of the Ordo Xenos are by no means an exercise in gentle scholarship, however. Observations about how aliens fight—and how they kill—must be carefully verified if they are to be of use. Weapons intended to kill the alien in turn must be tested and proven before they can be trusted to work in the most dreaded and critical of battles.
 
 On the Radical fringe there are Inquisitors who study the xenos by associating with them, willingly keeping their company, adopting their ways, and even becoming their students. Other Inquisitors would condemn such laxity, insistent that it can only lead to the softening of their determination to war upon the alien, and the intellectual drift into treachery against their own species. Such matters are maddeningly convoluted, and have opened deep schisms between Inquisitors within the Ordo Xenos itself.
-
-10 Chapter I: Xenos
 
 ### Puritans and Radicals
 
@@ -413,8 +401,6 @@ If the furthest outliers of Radicalism presume to treat sentient aliens like equ
 
 It is easy to dismiss such zealous Puritans as fanatics who dogmatically refuse any dealings in thought or deed with the alien, lest it contaminate their core humanity. But although they mostly admit, with varying degrees of grace, that there are greater dangers out in the dark and the banal uncleanliness beneath their feet may not have its turn under the flamer during their lifetimes, when their fanaticism goes unchecked they can be as dangerous as the most xenophilic Radical. The Ordo Xenos does not like to speak of the massacres, terrible famines, or demented extinction attempts carried out by Puritans from its ranks who finally crossed the line into the maddest and most uncompromising extreme of their calling, but it knows that such maniacal excess is not beyond its members, and it must be ever vigilant.
 
-11 Chapter I: Xenos
-
 <!-- page 14 -->
 
 ### Becoming an Acolyte
@@ -432,8 +418,6 @@ Like Inquisitors across the Ordos, those of the Ordo Xenos recruit Acolytes for 
 Just as Ordo Hereticus Inquisitors must collect Acolytes skilled in navigating the politics and subcultures of human worlds, the Ordo Xenos must recruit agents skilled in surviving alien ones. The Ordo Xenos provides plenty of work for hunters and rangers from feral or frontier worlds, ingrained with the particular resourcefulness that hostile planetary conditions require, and often talented at hunting and bringing down dangerous quarry, skills that an alien-hunting Inquisitor can readily adapt.
 
 The Tech-Priests and others sanctioned adepts from the Adeptus Mechanicus are often highly valued as Acolytes for Inquisitors of the Ordo Xenos. These Inquisitors are aware of the need to expand and refine humanity’s knowledge of its xenos enemies, and in this the devotees of the Machine God are their natural allies. The Adeptus Mechanicus has always held fiercely to its independence, though, and only brave or foolhardy Inquisitors would test the boundaries of the Machine Cult’s power by trying to simply dragoon a Tech-Priest into service. Typically, unless an emergency has thrown them together, such Acolytes must be recruited with diplomacy and more than a little guile. Canny Inquisitors can work to build up lasting alliances with the Cult Mechanicus all across their area of operations, so that they have that organisation’s unique skills to draw on at short notice.
-
-12 Chapter I: Xenos
 
 ### Emil Dark hammer
 
@@ -486,8 +470,6 @@ death sentence.
 ### The Pernicious Eldar
 
 Of the various strains of xenos active in the Askellon Sector, the Eldar and their various sub-strains are one of the most visible, to those who know where to look, at least. Many reasons have been posited as to why this might be so, with some of the most learned of savants committing their entire careers to further study into the matter. Over the millennia, a range of theories have risen to explain their continued presence and interest in the sector, with some theories being proved wrong or passing out of favour to be replaced with others as evidence shifts. Over recent years, much of the debate at the rarefied level of Inquisitorial circles has revolved around why the Eldar appear to have chosen to remain in a region of space so clearly and drastically afflicted by the Warp when, as a space-faring people, they need not do so. It has been noted again and again that the Eldar are, if anything, becoming ever more active in the region. As the Pandaemonium grows in turbulence, so the Eldar appear to grow more restless, even—so some have claimed—desperate, in their activities. These actions can vary greatly, but it has been noted how the Eldar frequently launch small, stealthy raids against key targets either just before, or just after, an increase in Warp storm activity. Sometimes they are clearly seeking to evacuate some object or some being, or to investigate what effects the Warp incursion might have inflicted on a world or region. Often, however, the Eldar have attacked seemingly at random, often with the apparent aim of dissuading human activity in an area they clearly regard as exclusive to themselves.
-
-14 Chapter I: Xenos
 
 There are several different types of Eldar active in Askellian space, perhaps most numerous of which are the forces of Craftworld Miandrothe. The existence of this gigantic, star-going ark is almost entirely unknown in the sector’s ranks of humanity, although its presence is suspected by a very small number of Inquisitors, in particular those of the Ordo Xenos. Only a handful of humans are aware of its actual existence, and many innocents have unwittingly gone to the grave to maintain this carefully guarded secret. Others, however, may yet have ascertained by study or observation that the Eldar maintain a strong and decisive presence in a region of space many humans would dearly love to abandon. What such agents intend to do with this information remains a mystery, and for many a deep cause for concern.
 
@@ -553,8 +535,6 @@ to contact certain adepts amongst Czevak’s extended
 
 retinue in the hope that they might travel to Askellon and offer their counsel. To date, neither Czevak’s agents nor the Eldar have responded to attempts to establish contact, though it is unlikely that the minds behind such schemes would set their ambitions aside.
 
-15 Chapter I: Xenos
-
 <!-- page 18 -->
 
 ### The Barbarous Orks
@@ -562,8 +542,6 @@ retinue in the hope that they might travel to Askellon and offer their counsel. 
 The xenos Orks are an omnipresent foe across the entire Imperium, and the Askellon Sector is far from immune to their periodic incursions, known in their own debased tongue as “Waaaghs!” No matter where they are to be found, Orks follow a broadly similar pattern of expansion and invasion. Initially divided into primitive warring tribes, Orks spend generation after generation fighting amongst themselves until a leader strong enough to defeat all rivals establishes a single empire. This stage invariably sees the Orks take to the stars upon passing Space Hulks or by the ramshackle warships they somehow contrive to construct despite their evidently primitive minds. When an Ork empire goes on the warpath in this way, it is looking not for territory to expand into, but foes to defeat, for the species is natural selection writ large, the strong growing ever more stronger with the defeat of each enemy.
 
 Inevitably, such invasions bring the Orks into Imperial space, triggering calamitous wars indeed. It is only at the expense of countless lives and immeasurable resources that such invasions are defeated, as they have been on numerous occasions throughout the history of the Askellon Sector. Yet the Orks as a species do not fear, or even truly understand, the notion of their own mortality, believing they can never truly be defeated. In this they are correct, for when Orks fight and die in great concentrations, they release many millions of spores, seeds by which future generations are spawned. The spores grow and eventually produce more Orks, and though it may be much later, these continue the war the previous generation began. Thus, once an Ork invasion touches a world, that planet is invariably doomed to incessant war as ever more spores are released, the cycle continuing for all time.
-
-16 Chapter I: Xenos
 
 The majority of the Ork invasions that have struck the Askellon Sector over the millennia have emanated from the unexplored Wilderness Space to the Trailing of the sector beyond the Rubicon and Thule Sub-Sectors. It has long been surmised that a substantial Ork empire must lie somewhere in the intersector void, for it is from that direction that many invasions have descended, following the very same Warp routes that Port Lokhart was established to protect. The Imperial Navy squadrons of the Askellon Station Command have struggled to hold back numerous Ork attacks in their history, from small raids to huge migrations, but when aided by the fleets of the Surena Dynasty, they have just about managed to do so. The smaller attacks are thought to represent individual Ork warleaders flexing their muscles or testing the sector’s defences. It has been suggested that the largest attacks actually represent Orks being displaced or even fleeing some foe that is feeding on them out in the darkness. If true, the scale and nature of that enemy cannot be imagined, and many amongst the Ordo Xenos dismiss such theories out of hand.
 
@@ -599,8 +577,6 @@ Such theories, of course, are far from rare in the Imperium, for Mankind is taug
 
 Of the alien threat itself, Durran has issued numerous warnings, none of which have yet been fully heeded. He claims that in cold tombs all across the sector and throughout the Wilderness Space beyond, lie the slumbering metal shells of what he calls the “Men of Iron.” Some mocked him for using this term, which to the initiated bears great weight and certain meanings relating to Mankind’s Dark Age of Technology, and which instil primal dread in any afflicted with knowledge of that epoch. These ancient beings represent the last of a species forced to enter an aeons-long hibernation, what guttering spark remained of their mortal souls quiescent deep within the cold metal of their bodies. When their rulers at last awake, Durran holds, they will take up weapons of unsurpassed destructive power and call forth the innumerable hordes of warriors entombed alongside them. When that happens, Durran warns, Mankind faces assault by yet another terrifying threat, one which might very well tip the balance and send humanity spiralling into the depths of extinction.
 
-Chapter I: Xenos
-
 And yet, for all his warnings of oncoming doom, Durran offers possibilities of hope. Deliverance, he theorises, might come from another source of woe. The tombs in which the Men of Iron slumber, so Durran claims, emanate some trans-dimensional resonance that appears to distort or even repel effects that draw upon the Immaterium. Passage along Warp routes has always been known to grow unpredictable about certain systems, with vessels becalmed without warning or suffering unpredictable temporal distortions. Durran claims that many such worlds are host to a tomb or other holding of the Men of Iron, and that as the time of their resurrection approaches, such effects grow ever stronger.
 
 Durran’s writings contain one last addendum. He claims that the awakening of the Men of Iron might throw back the Warp storms closing in around the Askellon Sector, or that conversely, if the Pandaemonium should prove too powerful, it might subsume the tomb worlds and thus suffocate the slumbering internees in the raw stuff of the Warp before they can fully awaken.
@@ -616,8 +592,6 @@ The worlds of the Imperium are as islands clustered together upon a raging ocean
 Beyond the storms, out in the deep void, are to be found not just riches, but numerous xenos strains, every one of them a potential doom to Askellon. Even within the sector’s borders, such as they are, there are to be found alien infiltrators. Some flee before the leading edge of the Pandaemonium, driven unknowingly into Imperial space, while others intend to insinuate themselves amongst Mankind’s stars and to prey upon the sector’s populations. Some may have existed in the cracks all along, for a sector is a huge volume of space within which only a small proportion of worlds are inhabited, or even catalogued.
 
 For many millennia, it was comparatively rare for xenos species to taint the stars of Askellon with their unholy presence. The Imperial Navy was highly effective in patrolling those borders left untouched by the storms, intercepting any alien fleets that sought to intrude upon human space. Perhaps once a generation a more serious threat arose, one previously unknown to the defenders of the region, and so xenos-war erupted across the stars. Imperial forces are well-versed in combating such foes as the barbarous Orks or the perfidious Eldar, and while these are ubiquitous threats across the galaxy, the void is host to an uncountable range of otherwise unknown strains, the capabilities of which may be entirely novel or unanticipated. Many such strains have sought to invade the sector’s worlds, plunging millions of the Emperor’s subjects into wars of survival against the most terrifying of enemies. Invariably, the invaders have been cast off, but rarely without heavy cost; even Juno, the sector capital, has been forced to defend itself from alien invasion. The annals of the Askellon Sector describe numerous Purgation Wars, vast conflicts that often consumed entire sub-sectors, sometimes the whole of Askellon, in which billions gave their lives to keep the abominations of the outer dark from tainting the sacred ground of the Emperor’s Domains with their presence. Species entirely unknown to the greater Imperium have thus found their extinction at Askellon, and it is said by some that the soil of the more fertile frontier agriworlds is made so by the uncounted bodies buried in it.
-
-18 Chapter I: Xenos
 
 The sector’s armies and fleets for many centuries were adept at holding the things of the void at bay, the numerous planetary hosts and navy squadrons possessed of countless battle honours. All was to change in the aftermath of the Vaxi Atrocity, when the armies of rival Inquisitors of the Ordo Hereticus made war upon one another in the Rubicon Sub-Sector, their masters split by wildly divergent factional beliefs. The Sector Praefect of the day, Lord Vhinjet Romonav VIIth, declared himself and his domain apart from the Imperium, and in so doing earned himself death at the hands of the agents of the Throne. The assembled armies of Askellon met their doom upon the hot ashes of Vaxi, an entire generation slaughtered for the sins of its lords and masters.
 
@@ -643,8 +617,6 @@ The greatest threat to any would-be plunderer of ancient alien tombs is that the
 
 Of particular interest to those steeped in the lore of Askellon is how the Pandaemonium might have affected other cultures. Many assume that only Mankind has been blighted by the Warp storms, a few even suspecting that something in the region or something about the earliest human settlers might have somehow brought it into being. A few have theorised that the storm might have waxed and waned in far older eras, possibly devastating alien empires before Mankind could first encounter them or opening new passages for others to flourish and menace humanity in future times. Such theories can never be proven, but they occupy entire cadres of xeno-savants and explorers, as well as others who have no business holding knowledge of such things.
 
-19
-
 <!-- page 22 -->
 
 ## The Faceless Trade
@@ -660,8 +632,6 @@ The market in xenos artefacts is an especially illicit one, for any caught engag
 ### The Cerulean Pact
 
 This smuggling group originated as an ancient agreement amongst several explorers who discovered a cache of items of possible xenos nature, all adorned in deep blue colours. Sensing profit, they gathered them for sale across the sector. Riches abounded, but within a generation all of those involved were mysteriously slain. By then, though, the group was well established in the Faceless Trade. As centuries passed, the original meaning was forgotten, and trade in any items deemed not just illegal but dangerously forbidden was often called a Cerulean Deal or “blue bartering.” Few, if any of those currently conducting such forbidden trading know of the origin of the name, but still dab dark blue marks inside their wrists as a way to identify each other.
-
-20 Chapter I: Xenos
 
 ### Lok Solomon
 
@@ -687,8 +657,6 @@ Rivalries between these groups is intense and bloody, with new territories and s
 
 It is not only nobles who covet such objects, although their wealth certainly grants them access to more than their share. Many walks of life host their own outcasts who would seek power in forbidden places and knowledge from hidden sources. From hereteks to fallen savants, many are the fools who would seek to gain possession of alien power, and who find that power possessing them.
 
-21
-
 <!-- page 24 -->
 
 ## The Vaxian Aftermath Wars
@@ -704,8 +672,6 @@ The most notable of the events that followed the terrible event are known in the
 ### Inquisito r Lichtenste in
 
 Lichtenstein’s deeds during the ferocious c ivil war between Inquistors on K aris Cephalon have seen him branded Excommunicate Traitor is, heretically Radical if not outright insane. An open seek er and user of daemon ic lore, Lichtenstein believes that only by utilising the tools of the Warp can he save humanity from the de ath-worshipping machin e-race whose rise he has long been st udying, and whose thre at he is convinced he alone understand s. Whether he will have the chance to confront this enemy before h e himself is destroyed by vengeful Witch Hunters remains to be seen.
-
-22
 
 ### The Portal Raids
 
@@ -729,8 +695,6 @@ Had the Askellon Sector’s military command been in any fit state, formalised p
 
 Inevitably, the defenders were overwhelmed. Across each of the affected worlds the beastly Orks rose up as one having reached a critical mass of numbers and raw, savage bloodthirst. The worlds fell in an orgy of death, a million and more defence force troops slaughtered by the primitive savages. It would be over a decade before the sector was able to mount an effective campaign of reconquest after having restored something of its previous strength, but by then those worlds had very little worth reclaiming, and the effort of scouring the soil of alien spores meant that any such campaign was judged highly unlikely to succeed.
 
-23 Chapter I: Xenos
-
 <!-- page 26 -->
 
 ### The Askellian Incursion
@@ -740,8 +704,6 @@ Like much of the Imperium, Askellon has ever been affected by the appearance of 
 Later in M41, at a time when the armies of Askellon were still reeling from the losses of the Vaxi genocides, not one but dozens Space Hulks appeared within its borders. This event coincided with a massive increase in Warp storm activity nearby, leading some Warp-seers to claim that the Pandaemonium was gorging itself on the souls of those slain during the genocides, though most dismissed such claims as the ravings of madmen. Regardless, the sector’s resources were so depleted that even a single Space Hulk would have been a challenge to deal with in the prescribed manner. As it became apparent that multiple systems were reporting their appearance, deep dread settled over the sector’s high commanders. Worse still, it was evident that the appearance did not follow some random pattern born of the ebbs and flows of the tides of the Sea of Souls. Rather, each of the reported Space Hulks had appeared along a Warp route that, if projected along known empyreal conduits, would see them converge in the sector’s core region. Clearly, some dark intellect or intent was at work. Across Askellon, every possible force that could be mustered was deployed in response.
 
 At the Ferrom system, an entire army group was raised from the massive worker population, issued las carbines drawn from emergency stocks many centuries old, and ferried in the cargo holds of bulk haulers to the Space Hulk that had appeared outsystem. Entire companies of these worker-soldiers were crammed into shuttles rated to hold a tenth of the number of passengers and fired across the void to board the vast hulk. For ten days, shuttle after shuttle deployed company after company until at length a hundred thousand and more soldiers were scouring the dark tunnels with orders to engage any enemy they encountered and to report any unusual finds as soon as they were made. No such reports were ever made, for as one, the vox-feeds and tacticae relays fell silent. Those remaining attempted frantically to raise the boarders, and while the links were determined to be functional, no data was being passed along them. Increasingly fearful, the overseers of the mission debated a dozen and more responses to the situation, but an hour later, the decision was made for
-
-24 Chapter I: Xenos
 
 them. With a burst of light of no hue known to sane minds, the Space Hulk was dragged back into the Empyrean. At the moment of translation, every soul on board cried out in such anguish that every psyker within several light years felt their pain, many suffering seizures, some even perishing. Of that hundred thousand strong army, not a trace was ever discovered.
 
@@ -792,8 +754,6 @@ eath worlds represent the harshest environments the Imperium has to offer that n
 #### Life on a Death World
 
 On paper, planets classified as death worlds should not be inhabited by humans. Often, however, something about these locations requires an ongoing physical presence even though life on the surface is not for the faint of heart or for the weak of body. Everyone must pull his own weight and support the larger population, or else all face imminent destruction.
-
-26 Chapter II: To Scorn the Alien
 
 ### Death World
 
@@ -851,8 +811,6 @@ As befits such hostile environments, death world natives also make excellent Arb
 
 Located midway between the Rubicon and Cyclopia Sub-Sectors, Kvaran IX is a strategic world as well as a source of high-grade promethium. While the planet appears suited for human life, all inhabitants must wear environmental suits when outside of the domed cities to protect against a still-undetected airborne threat. Unprotected respirations soon lead to brutal, unprovoked violence against anyone nearby, including their own flesh. The limited medicae facilities of the mining and refining camps have been utterly unable to isolate the cause, and desperate pleas for support from the Askellian Magi Biologis have so far been unsuccessful.
 
-27 Chapter II: To Scorn the Alien
-
 <!-- page 30 -->
 
 ### New Home World: Garden World
@@ -866,8 +824,6 @@ arden worlds hold a unique position within the Imperium, in that they are one of
 #### Life on a Garden World
 
 The vast majority of garden worlds are named for their unparalleled beauty and largely undeveloped surface. Though they have all the amenities the Imperium has to offer, they do not sacrifice the peaceful surroundings to accommodate more people. Many of these worlds are places of refuge and respite, while others are monasteries or training facilities.
-
-28 Chapter II: To Scorn the Alien
 
 ### Garden World Rules
 
@@ -927,8 +883,6 @@ With these skill sets, garden worlders make for exceptional military analysts, h
 
 Though the influence of the Jenin Rogue Trader Dynasty has waned, the legacy of its former greatness remains on Phanuel Tertius. Settled over two millennia ago and thought lost to the Pandaemonium, recent probes by Navigator Houses rediscovered the planet and established connection with the colony. Cut off from planned development, it has been redesignated as a healing and rejuvenation centre for Askellon’s most grievously wounded. Jenin’s forces have begun minor exploration efforts, though expeditions have been repeatedly lost in the spiralling mountains lining both polar regions.
 
-29 Chapter II: To Scorn the Alien
-
 <!-- page 32 -->
 
 ### New Home World: Research Station
@@ -942,8 +896,6 @@ he Imperium and the Adeptus Mechanicus have many research stations across the st
 #### Life at a Research Station
 
 Research stations are found throughout the Imperium in almost every situation, locale, or environment. Though many are on otherwise inhabited planets, they are invariably isolated or secluded from the general population, making contact only to restock supplies or take on replacement staff. Most social interactions at any given facility are bound with scripted and rote language, the original meanings of which might be long lost.
-
-30 Chapter II: To Scorn the Alien
 
 ### Research Station Rules
 
@@ -1001,8 +953,6 @@ While the Machine Cult and the Imperial Guard both have significant numbers on m
 
 Delta-Beta-Tau-3 is a mobile station located in the Thule Sub- Sector. Nominally, it is a jointly run facility of the Navis Nobilite and the Adeptus Astronomica, officially tasked with studying the Pandemonium and the Warp routes of Askellon. Since its inception, no one other than the Navigator houses and those of the Adeptus Astronomica have been allowed aboard, but numerous unmarked ships have been seen providing cargo of some sort to the station outside of the usual supply drops. Attempts to follow these craft have resulted in numerous missing ships and fatal accidents for the pursuers.
 
-31 Chapter II: To Scorn the Alien
-
 <!-- page 34 -->
 
 ### New Background: Heretek
@@ -1018,8 +968,6 @@ ot all roads to knowledge are illuminated by the Emperor’s Light or constructe
 Citizens of the Imperium are taught that any knowledge or technology from a source other than the blessed forges of the Adeptus Mechanicus is not to be trusted, or even acknowledged. A Heretek knows that this is a lie. There is a vast galaxy beyond the realm of humanity, one teeming with life and populated by untold other races, each with civilizations, achievements, and technology of its own. Even dead races leave a legacy in their ruins, awaiting discovery and use by those willing to uncover and study it. Mankind itself has riches from the Dark Age of Technology, unlawful under the dictates of the Machine Cult but filled with wonders impossible to imagine. To a Heretek, the temptation to uncover such hidden knowledge and devices is too great to ignore.
 
 The life of a Heretek is often short. Because he has a curious mind and a willingness to ignore the restraints of the dogma of the Imperium, such an explorer throws caution to the wind. He might book passage on ships of dubious provenance to the fringes of Imperial space, defile a sacred bolter pattern by attempting to improve its design, or enter forbidden caverns that legends say contain ancient evils. Particularly bold individuals attempt to break into secure vaults in order to secure some small bit of alien technology. Risk is the order of the day, for once a Heretek sets upon the path of discovery, little can dislodge him from it, and more often than not, those forbidden destinations do indeed contain ancient, and deadly, wonders.
-
-32 Chapter II: To Scorn the Alien
 
 ### Heretek Rules
 
@@ -1099,8 +1047,6 @@ attention of those seeking experts in
 
 such alien technologies.
 
-33 Chapter II: To Scorn the Alien
-
 <!-- page 36 -->
 
 ### New Background: Imperial Navy
@@ -1120,8 +1066,6 @@ Without the Imperial Navy, the Emperor’s domain would be impossible to maintai
 The ships of the Imperial Navy have a wide range of functions, from transporting supplies, munitions, and the armies of the Astra Militarum to acting as purely offensive warships capable of engaging and destroying entire enemy fleets. Mighty as their weapons and engines might be, the living heart of each vessel is its crew. The many officers, ratings, and labourers who fill these gargantuan vessels guide them to their destinations, keep them in good repair, deploy their thunderous armaments, and lead them to victory after victory in the name of the Emperor. As humans are a more easily acquired and replaceable resource than blessed technology, Imperial ships featured little or no automation. Even the smallest Naval vessels thus require crews numbering in the thousands, all needed to man the colossal weapons, engines, and other systems that keep their ships combat ready.
 
 Such ships truly are living cities, massive hives surrounded not only by enemy ships but the remorseless enemy of space itself. From ragged clans who live amidst the gigantic weapon batteries they hereditarily clean and load to proud officers commanding from gleaming bridges, those of the Imperial Navy are battle-ready, displaying hardened resolve forged on the anvil of conflict.
-
-34 Chapter II: To Scorn the Alien
 
 ### Imperial Navy Rules
 
@@ -1171,8 +1115,6 @@ Most members of the Imperial Navy are foremost combat veterans, though, having f
 
 Triumph of Juno This Sword-class frigate patrols the rimward fringes of the Stygies Cluster Sub-Sector, and has seen its fair share of combat with Eldar pirates and Ork raiders. Its armsmen are renowned throughout Battlefleet Askellon for their skills at repelling boarders, and it even carries a small complement of attack boats for offensive actions. Few speak, though, of the mysterious personage who comes aboard periodically to recruit men and women to her cause. Most suspect that their captain has some secretive connection to her organisation, or that the stern-faced individual was herself once part of the Triumph’s crew.
 
-35 Chapter II: To Scorn the Alien
-
 <!-- page 38 -->
 
 ### New Background: Rogue Trader Fleet
@@ -1190,8 +1132,6 @@ Rogue Traders are sanctioned operatives of the Imperium, granted rights to explo
 Rogue Traders, and thus their fleets, are unique and often idiosyncratic, and this can be reflected in those who serve under them. As such, they can often perform a variety of functions for Imperial agencies. Many feature impressive armaments and might operate in conjunction with Imperial Navy ships in defending against xenos invasions or pacifying rebellious worlds. Some fleets explore alongside the Adeptus Mechanicus to discover archaeotech and quest for fabled STC patterns.
 
 Others are constellations of floating cathedrals, with the crews more concerned with spreading salvation and converting the souls of those lost humans found under newly discovered stars than mere profit. These fleets often travel with devout contingents from the Missionarus Galaxia, and can even lend their fury in Wars of Faith against heretics and heathens. At any time, and for the proper payment, the ships can even act as transport for personages of importance, from mere system lords to Inquisitors—especially when discretion is necessary. Like the power their master wields due to his Warrant, there are few limits as to the roles a Rogue Trader’s crew can take on.
-
-36 Chapter II: To Scorn the Alien
 
 ### Rogue Trader
 
@@ -1265,8 +1205,6 @@ the Inquisition had a hand in
 
 arranging the ambush and the lifetime of debt she owes him.
 
-37 Chapter II: To Scorn the Alien
-
 <!-- page 40 -->
 
 ### New Role: Ace
@@ -1284,8 +1222,6 @@ Although there are many skilled pilots and drivers in the Imperium, Aces are tho
 The Ace has an innate skill for utilising vehicles and mounts, and hones these abilities over a lifetime in the saddle or cockpit. An Ace may constantly seek to push himself to his limits in order to further improve, braving terrain, weather, and other situations that appear impossible to others. As an Acolyte, an Ace receives many such opportunities, from swooping an Imperial Navy Valkyrie between the spires of a hive city in pursuit of heretics to racing through impenetrable jungle in a stolen Wildcat buggy in search of forgotten ruins. When an Inquisitor’s warband does require the use of vehicle, it is often in dangerous or extreme conditions, making the talents of an Ace invaluable.
 
 For an Ace, there are few situations that cannot be solved with the appropriate application of a vehicle. A sealed vehicle allows passage through dangerous locations or inhospitable environments, ensuring that the Acolytes can travel wherever necessary in the prosecution of their duties. A rapid vehicle makes certain that no heretic or alien escapes retribution, while heavy armour and weaponry mean no foe can stand against the warband in battle. With the right vehicle—and operator—no place is beyond the warband’s reach, and no enemy beyond its power.
-
-38 Chapter II: To Scorn the Alien
 
 ### Ace Special Rules
 
@@ -1338,8 +1274,6 @@ While transporting personnel and goods is an essential part of many piloting dut
 #### Recommended Advances:
 
 Characteristics: Agility, Perception, Strength Skills: Dodge, Navigate (Surface), Operate (Surface), Scholastic Lore (Beasts), Survival, Trade (Agri) Talents: Combat Master, Hard Target, Hull Down, Keen Intuition, Quick Draw, Skilled Rider
-
-39 Chapter II: To Scorn the Alien
 
 <!-- page 42 -->
 
@@ -1433,8 +1367,6 @@ Pen †† Clip — Rld — Wt 2 Kg Avl NU
 
 Special: Balanced, Felling (4), Proven (5)
 
-40 Chapter II: To Scorn the Alien
-
 Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +10, Security (Int) +20, Stealth (Ag) +20, Survival (Per) +10, Trade (Chymist) (Int) +20 Talents: Ambidextrous, Assassin Strike, Blademaster, Catfall, Combat Master, Constant Vigilance, Counter Attack, Cover-Up, Deathdealer (Melee), Deny the Witch, Exotic Weapon Training (Neural Shredder, Phase Sword), Face in a Crowd, Killing Strike, Temple Assassin, Two-Weapon Master (Melee, Ranged), Two- Weapon Wielder (Melee, Ranged), Unarmed Specialist Temple Assassin: A Callidus Assassin has supreme physical and martial training, allowing her to re-roll any Acrobatics or Athletics tests. Additionally, she has a number of additional Reactions each round equal to her Agility bonus (6) that can only be used to make Evasion tests. She can still only attempt to Evade a given attack once. At the GM’s discretion, this talent also allows her to attempt Evasion tests when they might not otherwise be possible, letting her Dodge massive explosions, a descending Warlord Titan’s foot, or an invisible psychic attack. Traits: From Beyond, Unnatural Strength (2), Unnatural Toughness (2) Gear: Callidus helmet (includes preysense goggles, micro-bead, rebreather, and respirator), 4 doses of polymorphine, 4 reloads for neural shredder, magnoculars, personal medi-kit, pict-recorder, synskin bodyglove, vox-caster Fate Points: 2
 
 <!-- page 43 -->
@@ -1475,8 +1407,6 @@ An Eldar Ranger reinforcement character uses the rules from the NPC profile on p
 
 A Rogue Trader reinforcement character uses the rules from the NPC profile on page 399 of the Dark Heresy Core Rulebook, and has 2 Fate points. Influence Minimum: 50 Influence Cost: 5 Peer (Rogue Traders) talent lowers Influence Cost by 2
 
-41 Chapter II: To Scorn the Alien
-
 <!-- page 44 -->
 
 ## Xenos Armoury
@@ -1498,8 +1428,6 @@ Inquisitors of the Ordo Xenos and their Acolytes utilise a plethora of peculiar 
 Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium.
 
 To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds).
-
-42 Chapter II: To Scorn the Alien
 
 ### Modifying and Repairing Xenos Equipment
 
@@ -1575,8 +1503,6 @@ When Acquired, the quillgun comes with one clip each of Ataractic and Venenum ro
 
 Coated with a rare variant of the peculiar substance used to make Vouxian mirrorcloth fabric, this elegant shield has a perfect mirror finish that turns away energy attacks in the same way that mirrorcloth reflects light. Its defensive qualities were discovered by accident, and analysis from many within the Askellian Tech-Priesthood has still not revealed how it achieves this without the aid of any actual field technology. Some of Vouxis Prime’s Ivory Guard modify their shields to incorporate small braziers, to better light their way when patrolling the endless tunnels beneath the surface.
 
-43 Chapter II: To Scorn the Alien
-
 <!-- page 46 -->
 
 ### Table 2–1: Armoury Imperialis
@@ -1603,8 +1529,6 @@ Coated with a rare variant of the peculiar substance used to make Vouxian mirror
 
 † These attributes and additional special qualities are dependent on ammunition type.
 
-†† Provides 4 AP to the Body and Arm wielding the shield (this is doubled to 8 AP against weapons that cause Energy damage), which
-
 † These attributes and additional special qualities are dependent on ammunition type.
 
 †† Provides 4 AP to the Body and Arm wielding the shield (this is doubled to 8 AP against weapons that cause Energy damage), which stacks with existing armour.
@@ -1612,8 +1536,6 @@ Coated with a rare variant of the peculiar substance used to make Vouxian mirror
 #### Stasis Cage
 
 The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters.
-
-44 Chapter II: To Scorn the Alien
 
 A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
 
@@ -1715,8 +1637,6 @@ The most powerful portable shuriken weapon, these cannons can rip apart light ar
 
 Relatively common for Eldar weaponry, many in the Faceless Trade carry one of these pistols to both impress and intimidate. Members of the Cerulean Pact especially admire shuriken pistols as a sign of their prowess in smuggling Eldar devices.
 
-45 Chapter II: To Scorn the Alien
-
 <!-- page 48 -->
 
 ### Table 2–2: Eldar Artistry
@@ -1756,8 +1676,6 @@ Large yet still relatively lightweight, splinter cannons can puncture personal a
 Often found with both sadistic Eldar slavers and those hunting them, these pistols are the smallest type of splinter weapon, but are still as cruel and deadly as any other. Firing slivers of poisoned crystals, they ensure painful deaths.
 
 Many splinter pistols have bladed attachments, and as such each counts as a knife with the Mono weapon modification when used in melee combat.
-
-46 Chapter II: To Scorn the Alien
 
 #### Splinter Rifle
 
@@ -1812,7 +1730,7 @@ The burna has two profiles (one for melee and one for ranged combat), and requir
 | Burna (Melee) | Melee | – | – | 1d10+5 E | 5 | – | – | Power Field, Unwieldy | 8kg | Very Rare |
 | Burna (Ranged) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | Flame, Spray, Unreliable† | 8kg | Very Rare |
 | Choppa | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1kg | Rare |
-| Rokkit Launcha | Basic | 150 | S/–/– | 2d10+5 X | 6 | 1 | Half | Blast (2), Inaccurate, Unreliable† | 6kg | Very Rare |
+| Rokkit Launcha | Basic | 150m | S/–/– | 2d10+5 X | 6 | 1 | Half | Blast (2), Inaccurate, Unreliable† | 6kg | Very Rare |
 | Shoota | Basic | 60m | S/3/– | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4kg | Rare |
 | Slugga | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable† | 2kg | Rare |
 | Stikkbomb | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | Blast (2), Unreliable† | 1kg | Rare |
@@ -1820,8 +1738,6 @@ The burna has two profiles (one for melee and one for ranged combat), and requir
 † When used by an Ork, this weapon loses the Unreliable special quality.
 
 † When used by an Ork, this weapon loses the Unreliable special quality.
-
-47 Chapter II: To Scorn the Alien
 
 <!-- page 50 -->
 
@@ -1838,8 +1754,6 @@ Little more than an oversized warhead stuck to a basic launching mechanism, thes
 #### Shoota
 
 Aside from the more specialised equipment such as burnas and rokkit launchas, the majority of Ork ranged weaponry encompasses a collection of solid projectile weapons referred to as shootas. Superficially similar to autoguns, shootas hurl heavy hand-made slugs capable of punching a fist-sized hole into a target. Luckily, Orks are anything but accurate, and they mostly enjoy the noise these weapons make when fired.
-
-48 Chapter II: To Scorn the Alien
 
 #### Slugga
 
@@ -1910,8 +1824,6 @@ The Askellian Machine Cult regard pulse weapons with disdain for their heretical
 
 † These attributes are dependent on ammunition type.
 
-49 Chapter II: To Scorn the Alien
-
 <!-- page 52 -->
 
 ### Xenos Weapons Cache D-216-98
@@ -1977,8 +1889,6 @@ When a character using a resonance arc rolls a 9 or 10 for damage, or kills a ta
 | Molecular Blade | Melee | – | – | 1d10 R | 5 | – | – | Corrosive, Razor Sharp, Tearing | 15kg | Near Unique |
 | Resonance Arc | Basic | 75m | S/–/– | 2d10+3 E | 3 | – | – | Shocking, Reliable | 20kg | Extremely Rare |
 
-50 Chapter II: To Scorn the Alien
-
 <!-- page 53 -->
 
 ### Artefacts of the Lost Races
@@ -2012,15 +1922,13 @@ Records indicate that the Kyaire left Askellian space only a few hundred years a
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Akvran Cutter | Thrown | 3xSB | S/–/– | 2d10 E | 6 | 1 | – | Blast (3), Concussive (3), Proven (4) | 1kg | Extremely Rare |
-| Guldaniri Bile Projector | Basic | 60 | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11kg | Very Rare |
+| Guldaniri Bile Projector | Basic | 60m | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11kg | Very Rare |
 | Havatian Ringblade (Melee) | Melee | – | – | 1d10+4 R | 3 | – | – | Razor Sharp | 1kg | Extremely Rare |
 | Havatian Ringblade (Ranged) | Thrown | 3xSB | S/–/– | 1d10+6 X | 6 | 1 | – | Blast (2), Corrosive | 1kg | Extremely Rare |
 | Kyaire Riveblade Grenade | Thrown | 3xSB | – | 1d10+6 R | 10 | – | – | Razor Sharp | 1kg | Very Rare |
 | Neural Catalyser | Pistol | 35m | S/–/– | 2d10 X | – | – | – | Concussive (3), Overheats | 3kg | Extremely Rare |
 | Talonblade | Melee | — | — | 1d10+3 R | 4 | — | — | Razor Sharp, Tearing | 1kg | Very Rare |
 | Xenarch Death-Arc | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 90 | Full | Inaccurate, Shocking | 10kg | Very Rare |
-
-51 Chapter II: To Scorn the Alien
 
 <!-- page 54 -->
 
@@ -2047,8 +1955,6 @@ Baffling creatures, the Jokaero often appear as docile apes but are actually int
 #### Using a Jokaero Weaponsmith
 
 A Jokaero is a Service as per page 178 of the Dark Heresy Core Rulebook, with an Availability of Extremely Rare and requiring an Influence of 50 or higher. An Acolyte can give a weapon to a Jokaero for modification, rolling up to four times on Table 2–7: Jokaero Modifications and applying all the results. The weapon’s owner can ignore or re-roll results inapplicable to that weapon (such as Fluid Action on a melee weapon). If one or more results come up as Aesthetic Alteration, however, discard the other results and reduce the warband’s Subtlety by 1d5 to represent the unearthly new appearance. Each weapon takes twenty-four hours to modify and the results are permanent (even if they are of no use). The Jokaero, for unknown reasons, refuse to modify the same weapon twice.
-
-52 Chapter II: To Scorn the Alien
 
 ### Table 2–7: Jokaero Modifications
 
@@ -2140,8 +2046,6 @@ Type: Half Action Subtype: Movement The pilot attempts to get behind his adversa
 
 Type: Full Action Subtype: Concentration, Movement As part of this action, the pilot makes a Challenging (+0) Operate test. The vehicle moves its Tactical Speed, following the standard combat movement restrictions. If he succeeds on the test, he may turn the vehicle make a 90° each time it moves its own length in distance (instead of only 45°) and may increase or decrease the flyer’s Altitude by one level.
 
-53 Chapter II: To Scorn the Alien
-
 <!-- page 56 -->
 
 #### Aelurus Heavy Trike
@@ -2167,8 +2071,6 @@ Rng 100m RoF S/3/10 Dmg 1d10 + 3 (I)
 Pen 0 Clip 150 Rld 2 Full Wt 10 Kg Avl SC
 
 #### Special: Twin-Linked
-
-54 Chapter II: To Scorn the Alien
 
 #### Aquila Lander
 
@@ -2284,8 +2186,6 @@ Pen 2 Clip 100 Rld 2 full Wt 35 Kg Avl VR
 
 #### Special: Reliable
 
-56 Chapter II: To Scorn the Alien
-
 Armoured Sentinel: Some Sentinels sacrifice speed in favour of an enclosed cockpit and heavier armaments. An Armoured Sentinel increases its Front armour to 25, loses the Enhanced Motive Systems vehicle trait, but gains the Enclosed vehicle trait. Powerlifter: A Sentinel equipped with a powerlifter is capable of carrying a considerable amount of equipment in a single load, up to 3,000kg at a time, and lift/tilt up to 6,000kg. Picking up or setting down objects requires a Full Action.
 
 <!-- page 59 -->
@@ -2370,8 +2270,6 @@ Special: Crippling (2), Tearing
 
 Shielded Cargo: Wildcat buggies in service to Faceless Traders often feature special hidden storage areas coated or glazed with a substance that confuses prying scanners. Anyone attempting to scan for shielded cargo suffers a –30 penalty to that test. A Wildcat with such a shielded cargo has an Availability of Very Rare (instead of Rare). Speed Booster: In addition to its already formidable speed, all Wildcats come equipped with a capacitor coil capable of overcharging the vehicle’s engine for a short period of time. As a Half Action, the driver may activate the booster. For the next six rounds (30 seconds), the Wildcat’s Cruising Speed and Tactical Speed increase to 120 kph and 15m, respectively, and the Wildcat’s Manoeuvrability becomes –20. After use, the capacitor takes 1 hour to recharge, during which time it cannot be used again.
 
-57 Chapter II: To Scorn the Alien
-
 <!-- page 60 -->
 
 ### Xenos Relics
@@ -2387,8 +2285,6 @@ The device known as the Ætheric Cube appears several times throughout Askellian
 Hunting for the Relic Numerous groups seek out the Ætheric Cube, for a variety of reasons. Many nobles yearn for the device because of its reported ability to create a perfect fantasy world, but just as many seek the cube in the hope of finding others thought lost within the device. The Sameen Cabal, a collection of Ordo Xenos Inquisitors with extreme Isstvanian leanings, also search for the device as they claim it took the life of their leader. More disturbing are the tales of Harlequin troupes, and the toll they reap on Faceless Traders for any information on the box’s whereabouts.
 
 Using the Relic Activating the Ætheric Cube transforms the device into a larger empty scaffold with open sides roughly three metres tall and wide. Stepping inside activates the device, instantly suspending the user a few feet off the ground in a golden energy field. The cube creates whatever soothing reality the user desires, and an Acolyte can use this to both remove Fatigue and heal from injury.
-
-58 Chapter II: To Scorn the Alien
 
 Each hour of use counts as 24 hours of complete rest. However, when the character attempts to leave the illusory field he must make a Willpower test, with a –10 penalty for each hour he spent inside (–10 for 1 hour, –20 for 2 hours, etc.). If the character fails, he gains 1d5 Insanity Points for every degree of failure. If he fails by 4 or more degrees of failure, the Ætheric Cube collapses with him still inside. Someone else can attempt to reactivate the cube in the hopes of finding the lost character, but must make a Willpower test in the same way to escape once he finds his comrade. The GM could also use the device as part of an Acolyte’s interrogation, or to allow characters to rapidly study some esoteric subject matter without disturbance.
 
@@ -2432,8 +2328,6 @@ Using the Relic The doorway appears to operate in the same manner as an Eldar we
 
 Once the doorway shuts down, all remaining connected psykers also suffer 2d10 Energy damage to the head location, ignoring armour and Toughness bonus. Stepping through the doorway sends the Acolyte to another doorway of similar design on a completely different planet, perhaps in a different sector, so players must be certain about stepping into the unknown. While the doorway is open, travel is possible in both directions. The GM may use the doorway to bring in adversaries, especially alien ones, or instead feature the doorway as something the Acolytes must fight to keep closed.
 
-59 Chapter II: To Scorn the Alien
-
 <!-- page 62 -->
 
 #### The Helm of Zachariah
@@ -2443,8 +2337,6 @@ A rare Inquisitor who made no secret of his affiliations or his power, Jedrek Za
 Hunting for the Relic Thanks to his reputation, many groups now seek the Helm of Zachariah, as well as any of the late Inquisitor’s living followers. Numerous members of the Askellian Ordo Hereticus seek the device in an effort to put the entire Zachariah affair behind them, and a number of forge worlds, including Core Theta, have expressed a theory that the device might be a rare type of alien psybernetic enhancement. Various criminal organisations across the sector also seek the device, and elements of the Faceless Trade offer a high price for any information that might lead to the helm’s origins or the hope that similar devices might exist.
 
 Using the Relic The Helm of Zachariah is a heavy and uncomfortable helmet not designed for human physiology, and features a series of twisted threads that extend out from the helmet to the interrogation subject. Once active, the user gains both the Telepathic Link and Terrify powers from the Telepathy discipline at an effective psy rating of 4, but the powers can only be used on the other person connected to the helm. Unfettered access to another being’s mind is unusual for even true psykers, and thus the user gains 1 Insanity point for every degree of success or failure on any Focus Power test made whilst using the helm. Use of the helm cannot trigger Psychic Phenomena or other Warp-based perils.
-
-60 Chapter II: To Scorn the Alien
 
 #### The Remains of Narwil V
 
@@ -2502,8 +2394,6 @@ The Ordo Xenos seeks the obelisk both because of the potential danger it represe
 
 Using the Relic The Zehnn Obelisk has no known function. Those that have encountered it mostly used it as a source of information on alien texts, but even several large-scale attempts to work out what all the text means has yielded few significant results. An Acolyte with the Linguistics (Xenos Markings), Scholastic Lore (Cryptology), Scholastic Lore (Numerology), Trade (Cryptographer), or Trade (Linguist) skills can use the stone to research alien languages that might aid in other investigations, but the text on the obelisk shifts without warning, making any tests to read the text Hard (–20). When the stone disappears, it sends a shockwave out 1d10 metres. Anyone within the radius must pass an Ordinary (+0) Agility test or vanish with only their clothing and gear left behind. Where they reappear, if at all, is up to the Game Master.
 
-61 Chapter II: To Scorn the Alien
-
 <!-- page 64 -->
 
 ## To Hunt the Alien
@@ -2529,8 +2419,6 @@ The character reduces any penalty to Interaction skill tests for dealing with xe
 Tier: 2 Prerequisite: Int 40 Aptitudes: Knowledge, Perception Whether through years of experience or specialised training, the Acolyte is a master of mining information from the Imperium’s countless archives. From delving into deep info-crypts to searching mouldering librarium stacks and deciphering ancient tech-slabs, the Acolyte can uncover knowledge thought long lost.
 
 When making a Scholastic Lore or Forbidden Lore test utilising sources of recorded information of any sort, such as cogitators, tomes, info-nets, and data-slates, the character can reroll a failed test once with a –10 penalty. In addition, tests to perform research or find information in these circumstances take half the usual time.
-
-62 Chapter II: To Scorn the Alien
 
 #### Field Vivisection
 
@@ -2592,8 +2480,6 @@ Tier: 2 Prerequisite: Rank 3 in Forbidden Lore (Xenos–Any) Aptitudes: Intellig
 
 The character can attempt any Forbidden Lore (Xenos) test in which he is not trained as an untrained skill test as if it were not a Specialist skill.
 
-63 Chapter II: To Scorn the Alien
-
 <!-- page 66 -->
 
 ## Explications
@@ -2611,8 +2497,6 @@ The rules for Explications are not limited to the study of xenos enemies. Acolyt
 In addition to the narrative implications of providing the information the Acolytes need to complete their investigation and prosecute the enemies of Mankind, Explications can provide tangible mechanical benefits when confronting their foes. Preparation
 
 There are several steps the Acolytes must take before beginning an Explication. Unlike a simple Lore test to determine what an Acolyte knows about a topic, or what he can discover by briefly consulting a source, an Explication represents involved, timeconsuming research drawing on numerous sources and with the intent of finding specific information to a specific end. Before beginning, the warband must narrow the subject of the Explication and decide on an objective, gather or determine what resources they plan to use, and nominate a lead researcher.
-
-64 Chapter II: To Scorn the Alien
 
 #### Select Subject and Objective
 
@@ -2676,8 +2560,6 @@ Formidable Eight months Arduous (–40) 7 Analyse the purpose of a damaged alien
 
 Labyrinthine One year Punishing (–50) 6 Translate the runic language of a dead species.
 
-65 Chapter II: To Scorn the Alien
-
 <!-- page 68 -->
 
 ### Conducting the Explication
@@ -2685,8 +2567,6 @@ Labyrinthine One year Punishing (–50) 6 Translate the runic language of a dead
 An Explication essentially consists of a number of skill tests by one or more Acolytes, with progress leading to Breakthroughs that, in turn, lead to the successful completion of the Explication. However, the GM and players should work together to describe the Acolytes’ research methods, using this as a roleplaying opportunity. Whereas one Acolyte might spend his time in the data-stacks of a Machine Cult temple, another might draft correspondence to his contacts across the sector, and another might consult the Emperor’s Tarot.
 
 Researching an Explication is a time-consuming affair, and time is a luxury seldom available to Acolytes with uncounted heresies to uncover and purge. Because of this, although an Explication can be the focus of the action during a game session, this is not necessary. Acolytes can pursue an Explication in periods of narrative time and downtime between encounters and events in a session, or even between sessions, with the players making any necessary rolls either at the end of the session or the very beginning of the next session. The length of downtime necessary to make progress on an Explication depends on the complexity and the GM’s discretion. The players should also make note of relevant activities their characters performed between sessions, as the GM can decide these may gain benefits to skill tests undertaken at later times.
-
-Chapter II: To Scorn the Alien
 
 #### Making Skill Tests
 
@@ -2744,8 +2624,6 @@ Explications can take a great deal of time, even when Acolytes focus their atten
 
 The lead researcher and any other Acolytes offering assistance in the research can voluntarily suffer one or more levels of Fatigue in order to reduce the time increment before the next skill test by one step per level of Fatigue, as shown on Table 2–8: Explication Complexity (see page 65). A time increment reduced below one day halves the time for each additional step, to a minimum
 
-Chapter II: To Scorn the Alien
-
 of six hours. For example, Acolytes working on an Explication of Convoluted complexity could suffer two levels of Fatigue in order to make the skill test after one day, rather than one month. Until after the next skill test (i.e., while they are researching), the Acolytes cannot recover Fatigue or damage by resting without losing this benefit. However, as long as the Acolytes continue to research consistently, they do not gain additional Fatigue between skill tests. In addition, the Acolytes suffer a –10 penalty to skill tests to advance the Explication for each step by which they reduce the time increment.
 
 Some research tasks simply require a certain amount of time, and the GM may set a minimum time increment.
@@ -2769,8 +2647,6 @@ The players and GM should work together to determine a benefit based on the narr
 Example
 
 After twelve more hours and two more skill tests, the Acolytes obtain an additional Breakthrough and—barely—enough degrees of success in total to complete the Explication. During the last Explication time increment, one of the Acolytes stops assisting in order to Requisition weapons with the Toxic quality for the group, making the final skill test a bit more difficult for Ophret. In the end, the Acolytes develop a potent toxin keyed to the biology of this new xenos threat. By introducing it into the main nutrient artery of the aliens’ nest, they hope to destroy the bulk of the creatures before they awaken. In addition, the group loads this toxin in their weapons with the Toxic quality, increasing its value by 2. Between this and the +10 bonus to attacks gained from two Breakthroughs, the Acolytes have a decided advantage against any active creatures they encounter in the nest!
-
-68 Chapter II: To Scorn the Alien
 
 ### Table 2–9: Explication Benefits
 
@@ -2844,8 +2720,6 @@ Table 2–10: Radical Tools lists a selection of services and Availability ratin
 
 In addition, the GM should modify the Requisition test based on the difficulty and scope of the task for which the services are desired. Acolytes can also attempt appropriate Forbidden Lore (Xenos) tests to determine how to find and acquire services, or how best to approach aliens and their associates, gaining a +10 bonus to the subsequent Requisition test for each degree of success.
 
-69 Chapter II: To Scorn the Alien
-
 <!-- page 72 -->
 
 #### A Selection of Xenos Offerings
@@ -2861,8 +2735,6 @@ Although the distinction is clear only to the most well-versed in such prohibite
 The Kabal of the Crimson Serpent can provide numerous services for those who can stomach dealing with them. The Kabal can deliver slaves of nearly any species from across the galaxy, attack a colony or other vulnerable target, or instil terror in the warband’s enemies. In exchange, the depraved aliens expect payment in living souls, which they might be willing to take from amongst their target, as long as the facilitator provides them with useful information or some other advantage. Dealing with the Kabal is dangerous, and at the GM’s discretion, if the Requisition test results in 4 or more degrees of failure, the Dark Eldar decide to mark the Acolytes for their cruel attentions instead.
 
 NPC profiles for Dark Eldar can be found one page 111.
-
-70 Chapter II: To Scorn the Alien
 
 #### Eldar Corsairs
 
@@ -2950,8 +2822,6 @@ Xenoarcanists are experts and scholars of Askellian xenos lore, learned in matte
 
 A xenoarcanist can provide the Acolytes with information about alien races, both living and dead. The GM should use the degrees of success on the Requisition test as a guide to how relevant and extensive the information is. If necessary, treat the xenoarcanist as having Intelligence 45 and three ranks in the relevant Forbidden Lore (Xenos) skill.
 
-71 Chapter II: To Scorn the Alien
-
 <!-- page 74 -->
 
 #### Xenologist
@@ -2959,8 +2829,6 @@ A xenoarcanist can provide the Acolytes with information about alien races, both
 Xenologists are experts in alien biology and related forbidden knowledge, from outlawed gene-sculptors, to blasphemous chirurgeons, to universariat anatomists. Although some operate within authorised parameters, the line between sanctioned study— the better to discover the alien’s vulnerabilities—and heresy is razor-thin. Some might go too far in their work, while others are blatant heretics, flouting Imperial law and Ecclesiarchy doctrine with blasphemous experiments conducted in concealed facilities. From genetic recombination to surgically grafted xenos-human hybrids, or other abominations, these profane acts undeniably require a sophisticated knowledge of the alien, one which can also be of great use to servants of the Throne.
 
 A xenologist can provide a number of services, from consultation on matters of alien physiology to chirurgical procedures. Acolytes might turn to a xenologist to tailor a poison for a particular alien, to develop an antidote for a xenos toxin or inoculation against an alien virus, or to remove a xenos parasite. A xenologist is equivalent to excellent medical care (see page 179 of the Dark Heresy Core Rulebook), with the addition of rank 3 in the relevant Forbidden Lore (Xenos) skills, Scholastic Lore (Chymistry), and Trade (Chymist).
-
-72 Chapter II: To Scorn the Alien
 
 #### Xenos Bounty Hunter
 
@@ -3024,8 +2892,6 @@ It is also possible that an Acolyte in an otherwise- Puritan warband might take 
 
 Subtlety is of great importance for Acolytes engaged in Radical actions. A high Subtlety score can help the warband ensure its illicit actions go unnoticed by more traditionally minded Imperial servants, whether by avoiding notice completely or even disguising themselves as members of a criminal or heretical group.
 
-Chapter II: To Scorn the Alien
-
 However, should their Radicalism be discovered, it should greatly reduce the warband’s Subtlety if they do not act quickly to contain the problem. Aliens and their devices are all but unseen amongst most worlds of the Imperium, and news of the presence of either is certain to spread quickly. Openly wielding xenos weapons or fighting alongside alien mercenaries cannot but draw attention to the Acolytes, and warbands that hope to preserve their Subtlety must take measures to conceal such tools and allies.
 
 As with other causes of Subtlety loss, the amount of the reduction for Radical actions is a random amount determined by the GM. Generally, flagrant use of xenos devices or cooperation with aliens should be worth a large amount, unless the Acolytes act quickly to reduce the impact. Such actions should reduce the warband’s Subtlety by 1d5 or 1d10, with a modifier if appropriate. Of course, this assumes witnesses or other ways for the information to spread, which is why Radical Inquisitors and Acolytes generally try to keep their actions hidden from sight. When the warband would already lose Subtlety for an event, the GM might simply increase the amount lost. For instance, if the GM determines that the warband would normally lose 1d5 Subtlety for a particular combat or occurrence, he might increase the loss by 3.
@@ -3076,8 +2942,6 @@ Game Masters can also introduce alien characters in more traditional Hereticus o
 
 Sometimes, actual alien presences are not necessary to create xenos-themed adventures. Alien devices alone can drive many investigations, from smugglers dealing in dangerous relics, to hereteks dabbling in unknown technologies, to powerful noble collectors of the outré and forbidden. While Askellon has its share of wars against alien invaders, many fear the perils from those species safely dead and buried are far greater. Even in death, the Enemy Without can still threaten Mankind from beyond the grave.
 
-75 Chapter III: The Promise of Xenocide
-
 <!-- page 78 -->
 
 ### Forraliss
@@ -3121,8 +2985,6 @@ Forty-five years ago, while travelling rimward at the edge of the Asphodel Depth
 The world the Rogue Trader found was unlike any he had ever set foot on in his century and a half of exploration. Pristine conditions, temperate climates, abundant water, and more covered the unclaimed planet. Maxellian Vor claimed Forraliss, named for his daughter Forra, in the name of the Emperor and the Imperium.
 
 Over the next decade, Vor kept Forraliss to himself, with only his crew privy to its whereabouts. The world became his personal retreat, a place for him and his trusted crewmembers to spend when they were not conducting the Emperor’s business. Vor explored areas of the planet when he had the opportunity, always intent on uncovering this paradise’s secrets. After a dozen expeditions did not yield anything of value, Vor then turned his attention towards colonisation.
-
-76 Chapter III: The Promise of Xenocide
 
 <!-- page 79 -->
 
@@ -3211,8 +3073,6 @@ SB Rng — RoF — Dmg 2d10+5 (R)
 Pen 0 Clip — Rld — Wt 8 Kg Avl RA Special: —
 
 Skills: None Talents: Thunder Charge Traits: Quadruped, Size (6), Unnatural Strength (1)
-
-Chapter III: The Promise of Xenocide
 
 <!-- page 80 -->
 
@@ -3316,8 +3176,6 @@ Ancient legends of the Eldar tell of a vast collection of Wraithguard slumbering
 
 Eldar spirit stones are used to trap the souls of the dead, saving them from eternal destruction at the hands of Slaanesh. At times, large stones are created to contain particularly powerful individuals upon their deaths. The Eye of Night was created to hold the soul of a Farseer of great strength, allowing him to live on after death. This great gem vanished thousands of years ago, a fact that distressed the Eldar greatly. Some believe the Dark Eldar, whose dark arts tortured and twisted the soul within, took it. Stories of a cursed gemstone, black as night, have circulated throughout the Askellon Sector for many centuries, and there are some who believe this to be the long lost spirit stone.
 
-78 Chapter III: The Promise of Xenocide
-
 <!-- page 81 -->
 
 #### Investigation Template: Disastrous Dealings
@@ -3368,8 +3226,6 @@ Possible Complications:
 
 • The loss of a number of alien artefacts could cost the smugglers in the sector greatly, earning the PCs their ire. Elements of the smuggler’s enterprise could look for retribution against the PCs. • If the Acolytes take possession of any of the artefacts, Eldar Corsairs or even the Dark Eldar could become aware of this, eager to reclaim the items for their own ends. • One of the devices in the collection could have an interaction with the buried webway portal on the planet, exposing the world to greater dangers from the damaged connections the portal has with the Warp. A series of chain reactions could begin that the PCs must stop before the entire planet is overtaken by horrible Warp entities.
 
-79 Chapter III: The Promise of Xenocide
-
 <!-- page 82 -->
 
 ### Dark Echo aka Research Station P3482XW
@@ -3413,8 +3269,6 @@ The final section is for equipment storage and consists of five warehouses. Larg
 The head of the Martian Priesthood's presence on P3482XW is Magos Kiralon Burla, a xenoarchaeologist based on Core Theta who has been studying lost civilisations for centuries. Burla has been responsible for uncovering secrets of many of the long-dead species littering Askellian space. When the first investigators set foot on the planet, the tales of the ruins spread quickly. Burla’s network of informants soon returned word of their findings to the Magos, and he had a full team dispatched toward the planet within a month.
 
 Burla quickly established the research station on the surface. The Magos left all of the details of the set-up of the base to his underlings and immediately entered the ruins to begin his analysis of the cryptic symbols and glyphs covering the ancient detritus. Not a day goes by without Burla venturing deep underground personally with a team of servitors to study the mysterious symbols. It has become more than a quest for knowledge to him; it is now an obsession.
-
-80 Chapter III: The Promise of Xenocide
 
 <!-- page 83 -->
 
@@ -3482,8 +3336,6 @@ GMs should consider the complex beneath the station (and the station itself) as 
 
 The ruins are alive with inhuman presence, as the hidden technology that preserves the trapped consciousnesses of the aliens amplifies and extends their energy. GMs should feel free to use visions and flashes of ancient beings and locations they have never seen to confound and place the players on edge as they explore Dark Echo.
 
-81 Chapter III: The Promise of Xenocide
-
 <!-- page 84 -->
 
 #### The Endless Ruins
@@ -3523,8 +3375,6 @@ Unbeknownst to all, something does indeed lurk deep in the ruins under the Dark 
 The aliens who once called this world home faded long ago, destroyed by probing too deeply into their planet. They unearthed a disaster upon their world that they could not contain, never understanding what they had unleashed but knowing it predated even their ancient civilisation. Some of the species made it offworld and to other systems, but whatever became of them or how they travelled is unknown. The majority chose to remain, working feverishly to find a way to preserve their history and culture as well as stave off the coming apocalypse.
 
 In the end, a select few had managed to unlock a form of transference that would allow them to place their consciousness into specially crafted items. Along with this intelligence, they were able to transfer the sum of their knowledge to these devices, serving as massive repositories of their achievements. However, the aliens were a proud and jealous species, not apt to share their knowledge with others. To them, this knowledge was theirs and theirs alone, and it would serve them in the future when they rose from the ashes. Only those who were part of their species, or were made into part of their species, could be permitted access to their guarded knowledge.
-
-82 Chapter III: The Promise of Xenocide
 
 <!-- page 85 -->
 
@@ -3608,8 +3458,6 @@ Pen 0 Clip — Rld — Wt — Avl — Special: Flexible, Snare (1)
 
 Skills: Athletics (S) +10 Talents: Iron Jaw Traits: Dark-sight, Natural Armour (1), Touched by the Fates (1), Unnatural Strength (2), Unnatural Toughness (2) Gear: Integral micro-bead, skinsuit remnants Apex Infector: Ix is the primordial source of the biomechanical plague spreading throughout Dark Echo, and so any character encountering him must follow the infection rules from the Fighting the Infected sidebar.
 
-83 Chapter III: The Promise of Xenocide
-
 <!-- page 86 -->
 
 #### Investigation Template: Lost Contact
@@ -3647,8 +3495,6 @@ Depending on how the battle is going, the GM can have other infected servitors a
 #### Possible Complications
 
 • Magos Burla has become secretly infected, and seeks to spread the contagion beyond Dark Echo. The Acolytes could find evidence of this alien corruption on other Askellian worlds or even the Magos himself in a new, more threatening form. • Ix has managed to take control of some of the defence systems in the station, and the Acolytes might return to find themselves under attack from a plethora of powerful mechanisms. • Another quake occurs during the exploration, trapping the group underground and forcing them to find new pathways. This could lead to discovering other relics from the alien species, or even clues as to the true cause of the horrid calamity that eradicated that species so long ago.
-
-84 Chapter III: The Promise of Xenocide
 
 <!-- page 87 -->
 
@@ -3695,8 +3541,6 @@ Within the ruined realm abutting the great crater lies a ramshackle collection o
 These aliens have had a presence here for as long as any human alive on the world can recall. The details of their arrival are lost to time, but ancient legends among the native Gregornians is that the Orks descended to the world in fire and smoke, bringing misery and death to all.
 
 Ork numbers on Gregorn can vary substantially. At any one time there are always a few hundred, but this changes rapidly as new warbands visit the world, travelling via a variety of vessels, tellyportas, and unreliable bubblefield-shielded Roks or asteroids. Currently, the greenskin population is dominated by the infamous Blood Axe clan, whose militaristic members plague Gregorn and its surrounding stars, raiding and killing across the sub-sector as the mood takes them. Under the leadership of the quixotic and unpredictable warlord Kaptin Gen’ral Kakkbad the ‘Eadbita, this portion of the wider Blood Axe clan has gone from strength to strength, absorbing and assimilating smaller Orkish settlements and tribes under its banner.
-
-85 Chapter III: The Promise of Xenocide
 
 <!-- page 88 -->
 
@@ -3781,8 +3625,6 @@ Skills: Athletics (S), Dodge (Ag), Intimidate (S) Talents: Crushing Blow Traits:
 Simply put, Ork weapons should not work. Poorly engineered, constructed of second rate, hastily scavenged materials, and built with no care whatsoever for user safety, they should jam or misfire every time. In fact, while certainly not paragons of reliability, they work well enough—when wielded by Orks. For millennia, Tech-Priests have been aware that Orkish weapons work far less reliably (if at all) when operated by non-Orks. Various theories have been advanced to explain this, including the suggestion that Orks somehow exude a low level psychic effect that renders their weaponry usable. This view is controversial, though, as no concrete evidence of the existence of such a phenomenon has been found.
 
 All normal Ork ranged weapons (and some melee ones as well) have the Unreliable quality. When such a weapon is used by an Ork, though, it loses this quality.
-
-86 Chapter III: The Promise of Xenocide
 
 <!-- page 89 -->
 
@@ -3950,8 +3792,6 @@ Pen 2 Clip — Rld — Wt 1 Kg Avl VR
 
 Skills: Athletics (S), Dodge (Ag), Intimidate (S) +10, Commerce (Int), Survival (Per) Talents: Crushing Blow, Technical Knock Traits: Unnatural Strength (1), Unnatural Toughness (1) Gear: Bosspole boasting his victories, looted armour, piratical garb, pouch full of bloody Ork teef, squig perched on shoulder
 
-87 Chapter III: The Promise of Xenocide
-
 <!-- page 90 -->
 
 #### A Savage Inheritance
@@ -4038,8 +3878,6 @@ Skills: Athletics (S), Dodge (Ag), Survival (Per) Talents: None Gear: Bone-helm,
 
 From birth, those born into these bloodlines are taught that they are inheritors of an ancient legacy, destined to defend the world and its people. This code requires nobles to employ certain, almost ritual, phrases of greeting for various castes, in order to acknowledge their lineage. Thus, royals and nobles alike are much given to courtly and formal modes of address, depending upon the perceived status and seniority of their interlocutors. Woe betide the traveller who inadvertently uses the wrong title for an individual. Offence given—even entirely unintentionally—is met with formal challenges to combat, which can be to first blood, maiming, or death according to the Gregornians’ bafflingly complex gradations of societal customs.
 
-88 Chapter III: The Promise of Xenocide
-
 <!-- page 91 -->
 
 Aside from these honour codes and formal rituals of etiquette, there are earthier and more colourful legends passed from storyteller to storyteller amongst the lower castes. There are dozens of these stories, but key among Gregornian myth-cycles is the tale of the Iron Kings, the legendary precursor rulers who founded the various royal families and tribes in ages past. This tale tells that in ancient days the ancient Kings walked the land in gigantic suits of iron armour, striding taller than trees. It is said that they were so mighty that they harnessed the power of the sun, casting spears of golden-white sunlight before them that could fell even the greatest giant carnidon with a single blow. The tale tells of great, epic battles fought between the various kings over slights real and imagined; of lost cities and castles within the deepest jungles where heroes once undertook great quests. The tale describes how the world was humbled before the might of the Iron Kings, and how they chose to populate the forests with beasts from among the stars so as to keep their blades keen. Packs of gulas—now regarded as so deadly that entire clans move miles to avoid them—were said to have been hunted for mere sport by these ancient lords.
@@ -4114,8 +3952,6 @@ Pen 2 Clip — Rld — Wt — Avl — Special: —
 
 Skills: None Talents: Sprint Traits: Brutal Charge (3), Deadly Natural Weapons, Quadruped, Size (6), Sturdy, Unnatural Strength (2), Unnatural Toughness (2)
 
-89
-
 <!-- page 92 -->
 
 #### Investigation Template: The Great Hunt
@@ -4157,8 +3993,6 @@ violent and explosive, as befits any clash with Orks, but the GM should ideally 
 Possible Complications:
 
 • The Acolytes discover evidence that Mascherari is far more than a simple crime lord. Perhaps he is a sinister cultist in thrall to the Ruinous Powers that lurk within the Warp, or is the slave of some subtle xenos race which seeks to eradicate humanity and Orks alike. Worse yet, he could be the agent of another Inquisitor, one whose agenda involves turning aliens against man for his own sinister purposes. • The Rogue Trader insists on payment in kind for his aid; once their time on Gregorn is over, the PCs must act as his bodyguards for a suitable duration. Their Inquisitor allows this service, and assigns the Acolytes to carefully gather information on the Trader’s suspicious activities. • Within the sweltering depths of Gregorn’s jungles, the Acolytes discover ancient technologies from before the Imperium’s arrival in Askellon. These cause acquisitive and brutal emissaries of the Adeptus Mechanicus to flock to the world like moths drawn to a flame.
-
-90 Chapter III: The Promise of Xenocide
 
 <!-- page 93 -->
 
@@ -4204,8 +4038,6 @@ Soon enough, the Vouxian leaders noticed how both invading armies were spreading
 
 Whilst the two warring species fought bitterly, the Vouxian population dug down and created a system of underground habitats. The world’s greatest artisans and sculptors turned their skills towards greater and greater living quarters, and the Vouxian Guard transformed themselves into a workforce that could carve out mass swaths of living space in very little time. Soon the underground cities rivalled the surface dwellings in both scale and beauty, and the world’s population all but abandoned the surface world. This last-ditch attempt at survival proved to be the act that saved Vouxis Prime, but also the one that destroyed it.
 
-91 Chapter III: The Promise of Xenocide
-
 <!-- page 94 -->
 
 As the War Above raged, traditional Vouxian society disappeared. The dim and dark network of underground passageways replaced the endless gardens and perfect weather. The master carvers and sculptors became the new ruling class as frightened citizens now relied on their expertise to maintain their subterranean dwellings. The world’s history fragmented, and the destruction of the War Above went unrecorded. Many who study these terrible events estimate that the war lasted 300 years, and that the resulting devastation turned the once-flourishing planet into a rocky wasteland. The two alien forces exhausted themselves and stripped the surface clean, in the end destroying one another in a series of cataclysmic battles that flattened the planet’s uninhabited surface cities. The war had left Vouxis Prime in ruins.
@@ -4219,8 +4051,6 @@ However, for the frightened and timid population none of that mattered. For deca
 #### A World Inverted
 
 Today, Vouxis Prime is closer to a hive world, only in reverse. Rather than massive hives with spires that stretch into the sky, the cities of Vouxis Prime head downwards far into the planet’s crust. The planet's leaders—the most skilled of all sculptors—reside at the bottom, living in the most opulent caverns and carved manors. The poorest live on the ruined surface in the continent spanning slums that rise scarcely more than a few stories from the dry and dusty ground.
-
-92 Chapter III: The Promise of Xenocide
 
 <!-- page 95 -->
 
@@ -4308,8 +4138,6 @@ Despite their newfound resolve, there is little doubt that Vouxis Prime’s deso
 
 However, not only did the people find their planet counted among the most important worlds in the sector, their closest Processional neighbour turned out to be Kalto, the sector’s most important agri-world. Vast food resources flooded in from Kalto, supplementing the miserable fungus farms and blindfluke schools that had sustained the population for generations. Some called it simple luck, or the whim of the Pandaemonium, but representatives of the Askellian Ecclesiarchy point to this event as proof of the Emperor’s Grace.
 
-93 Chapter III: The Promise of Xenocide
-
 <!-- page 96 -->
 
 #### Rising Up
@@ -4343,8 +4171,6 @@ When the Orks arrived on Vouxis Prime they brought not only their unrelenting de
 Nevertheless, Orks remain on the surface of Vouxis Prime to this very day. A notoriously hardy species capable of surviving catastrophes that might end lesser civilisations, the brutish aliens endured in tiny numbers, eking out an existence from the blasted ruins of Vouxis Prime’s former gardens. Their obsession with idols still consumes them, and they coat their green skin with coloured powders pounded from the broken rocks that make up the surface. They still raise their twisted effigies, and seem more focused on their blasphemous xenos religion than in conquering the planet.
 
 The Vouxian people do not refer to them as Orks, choosing the term “Misshapen,” as it best encapsulates their opinions of Ork idols. To the sculpture-focused society the Orks are nothing more than vandals who exist only to destroy their great works of statuary and hinder their progress towards sculpting the perfection of the human form. Clashes with the Misshapen only occur when the Ivory Order marches with instructions to tear down more Ork idols, but the aliens lack the numbers to truly fight back, often retreating to begin construction on more idols somewhere else.
-
-94 Chapter III: The Promise of Xenocide
 
 <!-- page 97 -->
 
@@ -4495,8 +4321,6 @@ Pen 2 Clip — Rld — Wt 1 Kg Avl RA
 #### Special: Unbalanced
 
 Skills: Athletics (S), Command (Fel) +10, Intimidate (S) +10, Survival (Per) Talents: Bulging Biceps, Crushing Blow, Devastating Assault, Hammer Blow, Hardy, Iron Jaw, Thunder Charge, True Grit Traits: Brutal Charge (2), Fear (1), Size (5), Sturdy, Unnatural Strength (2), Unnatural Toughness (2) Gear: Crude hammers and chisels, tattered armour plating, various fetishes to Gork (or possibly Mork)
-
-95 Chapter III: The Promise of Xenocide
 
 <!-- page 98 -->
 
@@ -4652,8 +4476,6 @@ Special: Toxic (2)
 
 Skills: Acrobatics (Ag), Athletics (S) +20, Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag) +30, Survival (Per) +20 Talents: Assassin Strike, Catfall, Combat Master, Devastating Assault, Hard Target, Leap Up, Lightning Attack, Preternatural Speed (included in Charge rate), Sprint, Step Aside, Swift Attack Traits: Dark-sight, Deadly Natural Weapons, Fear (2), From Beyond, Multiple Arms (4), Natural Armour (6), Size (6), Unnatural Agility (5), Unnatural Perception (4), Unnatural Senses (20), Unnatural Strength (6), Unnatural Toughness (6) Chameleonic Scales: Able to completely vanish, even when in the open, Shades can make Stealth tests even when in the open and when being observed. They also ignore the Size penalties to Stealth tests, and tests to detect them suffer a –30 penalty. Flesh Hooks: A Shade often launches hooked tendrils to grab at its prey from afar. As a Half Action, a Shade may make an Ordinary (+0) Weapon Skill test against a target within 10 metres. If the creature succeeds, it initiates and gains control of a grapple against the target (see page 221 of the Dark Heresy Core Rulebook). Whenever the Shade uses the Grapple action and wins the Opposed Strength test, it pulls the target 1 metre closer to itself per degree of success it scored on the test in addition to any other effects of the Grapple action. Memory Devourer: Many speak of the Shade’s ability to use its maw of wriggling tentacles to devour a person’s brain, thereby learning all his secrets. When a Shade devours the brain of an enemy, it gains access to all of the victim’s recent memories.
 
-96 Chapter III: The Promise of Xenocide
-
 <!-- page 99 -->
 
 #### Investigation Template: From the Shadows
@@ -4681,8 +4503,6 @@ There is little time for further searching as one or more Stalkers appear, carry
 #### Possible Complications
 
 • Unable to secure effective transport, the Acolytes are forced to make their way on foot to Antamyna but are soon assaulted by a mob of Misshapen Orks. • The Acolytes uncover evidence of a Faceless Trader searching or selling (supposed) Stalker chitin, claws, and ichor. • The Acolytes come across an Ivory Order squad under orders to find and capture a Shade alive, providing them with allies or a source of conflict when their missions conflict.
-
-Chapter III: The Promise of Xenocide
 
 <!-- page 100 -->
 
@@ -4790,8 +4610,6 @@ Pen 3 Clip — Rld — Wt — Avl — Special: Tearing
 
 Skills: Acrobatic (Ag) +10, Awareness (Per) +10, Dodge (Ag), Stealth (Ag) Talents: Crushing Blow Traits: Dark-sight, Deadly Natural Weapons, Natural Armour (4), Quadruped (6), Size (7), Unnatural Senses (20), Unnatural Strength (3)
 
-98 Chapter III: The Promise of Xenocide
-
 <!-- page 101 -->
 
 In addition to the renders, there are thousands of other deadly species that make their home on this death world. These range in size from no bigger than a bolter shell to monsters large enough to bat aside Chimera tanks with ease. The skies are also home to flying predators, and even the seas are filled with insects adapted to living below the deep ponds or gliding along the surfaces on striding limbs.
@@ -4879,8 +4697,6 @@ Traits: Deadly Natural Weapons, Flyer (4), Multiple
 Arms (4), Natural Armour (3 All), Quadruped
 
 (6), Size (5)
-
-99
 
 <!-- page 102 -->
 
@@ -4978,8 +4794,6 @@ This blood red root is part of the massive Absolla tree, and is found in the nor
 
 Growing only on the cliffs of the Windreth Falls, the bright purple vines are a beautiful sight to behold. They grow in geometric patterns across the sheer cliff face and resemble massive, intricate designs crafted by an artist. Seekers of the vines must contend with the plant’s unreachable nature as well as hives of envelopers, who nest and lay their eggs in tunnels behind the obscuring vines. The fluids within the vines can be extracted to create a potent elixir that melds ruined flesh, removing 1 point of Critical damage per degree of success on the application test.
 
-100 Chapter III: The Promise of Xenocide
-
 <!-- page 103 -->
 
 #### Hypoletta Seeds
@@ -5023,8 +4837,6 @@ He has met with various Imperial and alien agents, many of whom eagerly seek out
 for exploring Yanth, or even as mercenaries to fight elsewhere in Askellon. All of Ennuk’s followers return back to him eventually, though, sharing any newlygained genetic enhancements with their Shaper to
 
 continue the development of their people.
-
-101 Chapter III: The Promise of Xenocide
 
 <!-- page 104 -->
 
@@ -5208,8 +5020,6 @@ Special: Primitive (7)
 
 Skills: Acrobatics (Ag), Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30 Talents: Furious Assault, Leap Up, Sprint, Swift Attack Traits: Eater of the Dead, Hyperactive Nymune Organ, Kroot Leap, Natural Weapons (Beak), Unnatural Perception (2), Unnatural Strength (2) Gear: Bandolier of 30 pulse rounds and 4 sniper rounds, chunks of meat, totem pouch
 
-102 Chapter III: The Promise of Xenocide
-
 <!-- page 105 -->
 
 #### Investigation Template: Relics of the Past
@@ -5266,8 +5076,6 @@ Inside the ship, the PCs can find a variety of xenos technology and relics, most
 
 • The Acolytes’ ship is fired upon during descent by dusk leaf smugglers lurking on the planet, and the PCs must contend with hostile humans as well as alien menaces. The smugglers could also provide a means of escape from the planet through their Arvus Lighter and orbiting transport ship. • The Kroot are hostile and refuse to help the Acolytes, as similarly garbed humans betrayed or enslaved Kroot here not long ago. Skilful negotiations to gain the aliens’ assistance are required, but this can reveal a wider conspiracy of alien slavers across the sector. • The ship holds a secret—something lives within, perhaps another human who stumbled upon it long ago, or even a surviving alien of the ship’s crew. Yanth’s hyper-evolving life and the leaking ship’s energies have twisted it into a huge, insectoid creature that does not take kindly to intruders.
 
-103
-
 <!-- page 106 -->
 
 ## Xenos of the Webway
@@ -5285,8 +5093,6 @@ Only the Harlequins, enigmatic even by Eldar standards, might know the entirety 
 Much of the webway is now dark and crumbled, however. Many tunnels are lost, and along the outer reaches, barbed cities fester like cankers where the dark kin gather for cruelty and screams born of it. These Eldar are the cruel, sadistic half of that ancient species. Where other Eldar fight for the survival of their race, these crave only the pleasure of inflicting pain and suffering. These cruel creatures are slavers and torturers, thriving on the chaos and darkness they inflict. Long ago, they discovered that such actions were their only means of staving off the predations of Slaanesh, but for most this has become an ingrained part of their existence.
 
 Other creatures exist in the webway, be they ones who somehow evolved there or who were imported for sport, and now make it their hunting grounds. Most worrisome to the Eldar of both factions are growing instances of their ancient foes stirring in the webway. Creatures of metal, their eyes and weapons glowing with unearthly emerald energies, have been sighted. Though their armoured shells are layered with the patina of millions of years, it has not lessened their deadliness and implacable hatred of all that lives. It is only a matter of time before enough rise from their great sleep to threaten anew, something that would imperil not only the Eldar but all life in the galaxy.
-
-104 Chapter III: The Promise of Xenocide
 
 <!-- page 107 -->
 
@@ -5318,8 +5124,6 @@ The Eldar of Miandrothe are responsible for innumerable activities in Askellian 
 
 Miandrothe’s activities are not always in opposition to the Imperium. In a number of cases, the xenos have attacked malefic cults worshiping the Dark Gods or even the Pandaemonium, eliminating them before the Imperium even knew of the gestating threat. Similarly, the Eldar have increasingly targeted the Faceless Trade in xenos objects—and not only those smugglers dealing in Eldar artefacts, such as the Cerulean Pact. Certain other items, recovered from ancient tombs and alien ruins across the sector have stirred the Eldar into action. Their merciless purges include the Traders themselves, prospective customers, and anyone else unfortunate enough to be involved—leaving no witnesses and no survivors. Many of these events have gone unnoticed, while the Arbitrators continue to investigate others, and simply ascribe some to the actions of rival smugglers.
 
-105 Chapter III: The Promise of Xenocide
-
 <!-- page 108 -->
 
 Even as the rulers of Askellon’s worlds struggle to keep their psyker populations in check, they receive unexpected and unknown assistance from the Eldar, who strike at certain psykers for reasons of their own. Why the Eldar would risk discovery in order to eliminate a dozen psykers on a particular world, or a single witch on another, while leaving yet other planets to overflow with wyrds, none can say. Even stranger are Miandrothe’s dealings with nobility across the sector. Though few have any inkling of just who or what the visitors were, several houses have met with the Children of Isha under peaceful conditions. Others, however, have known only sudden and unexplained deaths and disappearances in their bloodlines, some spanning through the generations.
@@ -5349,8 +5153,6 @@ While the institutions of Askellon are ignorant of Miandrothe’s presence, this
 #### Striking Scorpion
 
 Striking Scorpions are amongst the most ferocious and canny of all Aspect Warriors, those Eldar immersed in the arts of war. They are masters of stealth; their psycho-reactive Aspect armour perfectly aligns with contours and movements, allowing Striking Scorpions to move with the stealth of an assassin in mere cloth. In their pursuit of the Path of the Warrior, Striking Scorpions hone their natural agility to move silently and unseen, just as they rely on the longevity and patience of the Eldar to lie in ambush for hours, days, weeks, or as long as it takes. These attributes leave Striking Scorpions as the obvious choice for missions to Imperial worlds, in which the craftworld must ensure that its deeds go unnoticed— or that there are no survivors.
-
-106 Chapter III: The Promise of Xenocide
 
 <!-- page 109 -->
 
@@ -5514,8 +5316,6 @@ Pen 1 Clip — Rld — Wt 3 Kg Avl VR
 
 Skills: Athletics (Ag) +30, Awareness (Per) +10, Dodge (Ag), Operate (Surface) (Ag) +20, Stealth (Ag) +20 Talents: Independent Targeting, Skilled Rider, Sprint Traits: Unnatural Agility (3), Unnatural Perception (1) Gear: Eldar jetbike, Eldar mesh armour, spirit stone Battle Focus: Once per round on his turn, a Windrider may move his Eldar Jetbike up to its Tactical Speed as a Free Action.
 
-107 Chapter III: The Promise of Xenocide
-
 <!-- page 110 -->
 
 #### Eldar Jetbike
@@ -5549,8 +5349,6 @@ Eldar Aerial Superiority: When the operator of an Eldar jetbike successfully use
 Like the Askellon Sector itself, Craftworld Miandrothe has fallen from its greatest days. Even before Miandrothe first arrived in Askellon, other Eldar whispered that the craftworld was accursed. Indeed, even then, the mighty corridors and halls of Miandrothe were largely silent and empty. The millennia it has endured in Askellon’s bounds have taken a further toll, despite the best prognostications of Mandr’thiel and the other Seers. As ancient enemies stir from their resting and hiding places across the sector, ever-bloodier battles face the craftworld, calling for ever-moredesperate measures. With each generation, more of the craftworld’s youth—already so few in number—take the Path of the Outcast, many never to return.
 
 Whether the Eldar of Miandrothe remain in Askellon by choice, or even because the raging Pandaemonium has cut off any avenue of escape, they continue to work toward their mysterious objectives across the sector. With the Eldar numbers dwindling even as their foes gather and grow in strength, Mandr’thiel must increasingly turn to the Spiritseers to rouse the craftworld’s dead from their place in the Infinity Circuit, calling them once more into battle in the form of Wraithguards and Wraithblades. These ominously silent, towering wraithbone golems bear little resemblance to the lithe Eldar they were in life, but their loyalty to the craftworld remains as strong as ever. For missions where heavy resistance and fighting is expected, the durability and tenacity of these ghost warriors is critical to success.
-
-108 Chapter III: The Promise of Xenocide
 
 <!-- page 111 -->
 
@@ -5704,8 +5502,6 @@ Special: Accurate, Balanced, Vengeful (8)
 
 Skills: Athletics (Ag) +20, Parry (WS) Talents: Ambidextrous, True Grit, Two-Weapon Wielder (Melee) Traits: Auto-Stabilised, Fear (1), Machine (4), Size (5), Undying, Unnatural Senses (30), Unnatural Strength (3), Unnatural Toughness (5) Gear: Spirit stone Wraithblind: A Wraithguard or Wraithblade rolls two dice for Initiative and discards the highest result. Wraithsight: While is within 100 metres of an Eldar psyker, a Wraithguard or Wraithblade increases the value of its Unnatural Senses trait to 75 and does not apply the effects of the Wraithblind ability.
 
-109 Chapter III: The Promise of Xenocide
-
 <!-- page 112 -->
 
 #### Investigation Template: The Enemy of My Enemy
@@ -5747,8 +5543,6 @@ If, however, the Acolytes were particularly helpful or showed an unexpected leve
 #### Possible Complications
 
 • Warlock Phea’andral believes no good can come of the humans’ interference, and leaves some of the Striking Scorpions behind to ambush the Acolytes while he and the others continue their search for the Ex Perfidia. • Heilos manages to reach the librarium before the Eldar, and with the Ex Perfidia he opens a portal to the Warp. The Acolytes arrive to find the Eldar engaged in a pitched battle with foul Daemons—and losing. • Farseer Mandr’thiel has foreseen that the Acolytes’ fate is somehow tied to Miandrothe. Until she ascertains more details, she orders Phea’andral and the Striking Scorpions to avoid harming the Acolytes, but also to avoid assisting them. The Eldar attempt to avoid the Acolytes entirely, even while working to complete the same mission.
-
-110 Chapter III: The Promise of Xenocide
 
 <!-- page 113 -->
 
@@ -5794,8 +5588,6 @@ access to these relics before they do, and have gone to great lengths to make th
 
 dark ones discover.
 
-111 Chapter III: The Promise of Xenocide
-
 <!-- page 114 -->
 
 #### The Lords of the Kabal
@@ -5833,8 +5625,6 @@ Dross is particularly keen to locate a long lost Eldar artefact known as the Sou
 #### Blood Dancer
 
 To keep his warriors in top fighting condition at all times, Kyre employs Blood Dancer’s skills. The Succubus is a master of all forms of combat, and her Wyches of the Cult of Sensational Pain are feared throughout Commorragh and hundreds of battlefields. Blood Dancer is also the consort of Archon Kyre and privy to many of his deepest, darkest plans and secrets. Her loyalty to the archon is absolute, a rarity among the Dark Eldar. Over the years, the Succubus has unearthed many traitors and threats to the Kabal, threats that were never heard from again.
-
-112 Chapter III: The Promise of Xenocide
 
 <!-- page 115 -->
 
@@ -5929,8 +5719,6 @@ Pen 8 Clip 1 Rld — Wt .5 Kg Avl VR
 Special: Blast (4), Shocking
 
 Skills: Acrobatics (Ag) +20, Awareness (Per) +30, Charm (Fel) +10, Command (Fel) +30, Deceive (Fel) +30, Dodge (Ag) +20, Interrogation (WP) +30, Intimidate (S) +30, Parry (WS) +20, Scrutiny (Per) +30, Stealth (Ag) +10, Tech-Use (Int) Talents: Ambidextrous, Blade Master, Blind Fighting, Combat Master, Disarm, Killing Strike, Lightning Attack, Strong Minded Traits: Dark-sight, Touched by the Fates (3), Unnatural Agility (3) Gear: Ghostplate armour, grisly trophies Ghostplate: The cunningly constructed armour favoured by many Archons includes an integrated force field, operating by principles beyond the grasp of the Adeptus Mechanicus. An individual wearing Ghostplate benefits from a force field with a Protection Rating of 20 that Overloads on a result of 1–5. Master of Pain: An Archon who scores three degrees of success or higher in a Ballistic or Weapon Skill test gains the Crippling (X) quality for the attack, with X equal to the number of degrees of success.
-
-113 Chapter III: The Promise of Xenocide
 
 <!-- page 116 -->
 
@@ -6049,8 +5837,6 @@ melee attacks the Vengeful (7) quality.
 Beneath the streets of Commorragh, there reside the laboratories and torture chambers of the Haemonculi. Known by many names—Flesh Shapers, Lords of Torment, Masters of Pain, and many more—these twisted individuals are masters of life and death, a fact that gives them great sway across Dark Eldar society. Their arcane sciences have saved many Archons from the grip of death, a fact the Haemonculi use to their advantage.
 
 The Wracks, Grotesques, and other horrific fabrications of the Haemonculus are valuable additions to the armies of the Kabals, and many of the dark ones barter their services in return for a steady stream of slaves and future test subjects. Warriors that displease an Archon often find themselves given to a Haemonculus for “reconditioning” to make them more useful subjects. At other times, certain Dark Eldar feel the call and give themselves over willingly, to achieve a new, higher form of power from pain. A Haemonculus sometimes travel with Dark Eldar raiding parties to claim slaves and subjects for these fiendish experiments, often trading his services and those of his wretched creations for first pick of those captured.
-
-114 Chapter III: The Promise of Xenocide
 
 <!-- page 117 -->
 
@@ -6198,8 +5984,6 @@ Special: Toxic (2)
 
 Skills: Athletics (S), Awareness (Per), Dodge (Ag) +10, Interrogation (WP) +10, Medicae (Int) +20, Parry (WS) Talents: Blind Fighting, Killing Strike, Frenzy, Hardy Traits: Dark-sight, Fear (1), Natural Armour (2), Unnatural Toughness (1) Gear: Tattered robes, hooks, scars Horrific Experiments: Wracks are each manifestations of the sick and twisted mind of their Haemonculus master. To reflect this insanity, GMs should include additional traits and even mutations as desired to customise these creatures for an adventure.
 
-115 Chapter III: The Promise of Xenocide
-
 <!-- page 118 -->
 
 #### Grotesques
@@ -6345,8 +6129,6 @@ Half 8 Full 16 Charge 24 Run 48 Threat 11 K l a i v e Class Melee
 12+SB Rng — RoF — Dmg 1d10+16 (E)
 
 Pen 8 Clip — Rld — Wt 8 Kg Avl ER Special: Power Field
-
-116 Chapter III: The Promise of Xenocide
 
 <!-- page 119 -->
 
@@ -6504,8 +6286,6 @@ Pen 3 Clip 180 Rld 2 Full Wt 2 Kg Avl ER Special: Toxic (2)
 
 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Command (Fel), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Parry (WS), Sleight of Hand (Ag), Stealth (Ag) Talents: Combat Master, Hard Target, Leap Up Traits: Dark-sight, Unnatural Agility (3) Gear: Trophies and totems, 4 clips for splinter rifle, xenos armour Power through Pain: At the end of any turn in which a Kabalite Warrior has inflicted damage on an opponent that is not mitigated by Toughness or protective devices, as a Free Action he can immediately move a number of metres equal to his Agility bonus.
 
-117 Chapter III: The Promise of Xenocide
-
 <!-- page 120 -->
 
 #### Raider Transport
@@ -6619,8 +6399,6 @@ H y d r a G a u n t l e t (P a i r) Class Melee 4+SB Rng — RoF — Dmg 1d10+9 
 Pen 0 Clip — Rld — Wt 2 Kg Avl VR
 
 #### Special: Tearing
-
-118 Chapter III: The Promise of Xenocide
 
 <!-- page 121 -->
 
@@ -6780,8 +6558,6 @@ Special: Toxic (2)
 
 Skills: Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10 Talents: Ambidextrous, Catfall Traits: Dark-sight, Unnatural Agility (3) Gear: Reaver Jetbike, xenos armour, assorted totems and trophies Screaming Death: A Reaver can choose to suffer 1 to 5 wounds (ignoring Toughness bonus and armour) to automatically succeed on an Operate test when using his jetbike, with a number of degrees of success on the test equal to the number of wounds he chose to suffer.
 
-119 Chapter III: The Promise of Xenocide
-
 <!-- page 122 -->
 
 #### Reaver Jetbike
@@ -6906,8 +6682,6 @@ Dodge (Ag) +10, Intimidate (S), Parry (WS)
 
 +10, Stealth (Ag) +10, Survival (Per) Talents: Ambidextrous, Combat Master, Die Hard, Jaded, Sprint, Two-Weapon Wielder (Melee, Ranged) Traits: Crawler, Multiple Arms (4), Natural Armour (2 All), Size (5) Gear: 2 ammo clips for each weapon, assorted totems and charms, xenos armour pieces Scent of Blood: Sslyth are excellent trackers, and after fighting an opponent in melee combat gain a +20 bonus to Perceptionbased tests to detect that opponent, as well as the Unnatural Senses (60) trait for the purposes of finding character.
 
-120 Chapter III: The Promise of Xenocide
-
 <!-- page 123 -->
 
 #### Investigation Template: Night’s Dark Masters
@@ -6950,8 +6724,6 @@ Possible Complications:
 
 • Astropath Kalinth is overcome by her visions, weakening her defences against the predations of the Warp. The Acolytes must now deal with a daemonic incursion before they can deal with the Dark Eldar. • Deep within the moon is an ancient webway portal, only revealed during the battle in Crylle’s laboratory as a section of rock is blasted away. Others Eldar are sure to try and claim it for themselves—and also ensure no human remains who might know of its existence. • Crylle set this entire raid as an elaborate trap. Perhaps one of the PCs has a hidden destiny that the Haemonculus is aware of and wants to twist to his own ends, or he seeks to use the Acolytes as bait to lure their Inquisitor into his alien clutches.
 
-121 Chapter III: The Promise of Xenocide
-
 <!-- page 124 -->
 
 ### Children of the Laughing God
@@ -6969,8 +6741,6 @@ Even to other Eldar, Harlequins are capricious and unknowable, serving some shro
 To Inquisitors operating in Askellon, Harlequins have proven both a hindrance and a help over the centuries. They are first mentioned in the Lay of Askellios as capricious “painted dancers,” who came to the aid of Valerius in a battle against Daemons of the Warp. The Harlequins and the saint would later come to blows over ownership of several scattered artefacts in the wake of the battle, fighting Valerius to a standstill before escaping with fully half the cache, leaving him to fire the remainder into the heart of a star and destroy them utterly.
 
 Many times since the Harlequins have returned, usually when Askellon has been in the grip of peril from the Ruinous Powers. Sometimes, troupes of Harlequins have fought alongside Askellian forces against gibbering hordes of Daemons or obscene cults. Other times, they have acted alone, ignoring warring factions on all sides whilst carrying out some purpose of their own. There are many records of Harlequins appearing alongside Eldar pirates, or even slavers, terrorising Imperial forces or merchant fleets. If they treat with humanity at all, it is in secret. Often it is through servants of the Inquisition, a select few of whom have even been allowed access to the Black Library over the millennia. Whether Harlequins can be called friend or foe to Mankind, however, is a matter for debate—to many, including even those Inquisitors who might deal with them, they are not to be trusted.
-
-122 Chapter III: The Promise of Xenocide
 
 <!-- page 125 -->
 
@@ -7142,8 +6912,6 @@ The flip belt, or geirgilath, allows the user to manipulate gravity, moving with
 
 The holo-suit generates a scintillating “domino field” (Eldar: dathedi), projecting multiple images of the user. This is treated as a Force Field with a protection rating of 35 that cannot be overloaded.
 
-123 Chapter III: The Promise of Xenocide
-
 <!-- page 126 -->
 
 #### Death Jester
@@ -7227,8 +6995,6 @@ Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Command (Fel)
 ### GM Guidance: Using Harlequins
 
 Harlequins are extremely deadly combatants, but they can act as much more for a Game Master looking to add additional elements of mystery and subtle dangers to his campaign. They should appear as majestic and capricious creatures, to be encountered singly, in troupes, or with other Eldar—or not at all, their presence only hinted through the remains of their victims. Their motivations might never be revealed; though they desire the restoration of their race, their ways are mysterious even to their fellow Eldar. To deal with Harlequins should be a tense and perilous encounter even when outside of combat, for these lithe dancers are full of guile and trickery, ever prepared to employ any devilish tactic in order to serve their goals. These goals can encompass elements of Ordo Hereticus or Ordo Malleus themes as well, for wherever there is the threat of Chaos, from those who worship the Ruinous Powers to the actual Daemons of the Warp, there is cause for Harlequins to act. When added to a campaign, they can strengthen elements of suspicion and mistrust as Acolytes can never be certain what guides these enigmatic aliens, and to what extent the Harlequins are secretly directing their actions—of the actions of the warband's Inquisitor.
-
-124 Chapter III: The Promise of Xenocide
 
 <!-- page 127 -->
 
@@ -7334,8 +7100,6 @@ Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Deceive (Fel)
 
 Action: Half Action Focus Power: Ordinary (+10) Willpower test Range: 10 metres x psy rating Sustained: Free Action Subtype: Concentration Effect: All characters, including the user, within range of the power count as being obscured by smoke: an enemy suffers a –20 penalty on his Ballistic skill test to fire at them, and they gain +10 on Stealth tests. Gear: Flip belt, Harlequin mask, holo-suit, colourful light Eldar mesh armour Face of Fear: Shadowseers use their mental powers to channel the images of a foe’s greatest nightmares onto their masks, causing their enemies to collapse in terror. While in melee combat with an opponent who can see him, a Shadowseer counts as having the Fear (2) trait against that character.
 
-125 Chapter III: The Promise of Xenocide
-
 <!-- page 128 -->
 
 #### Solitaire
@@ -7428,8 +7192,6 @@ Special: Felling (4), Tearing
 
 Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Charm (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Parry (WS) +20, Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20 Talents: Ambidextrous, Combat Master, Deny the Witch, Hard Target, Leap Up, Lightning Attack, Never Die, Preternatural Speed, Step Aside, Swift Attack, Two-Weapon Wielder (Melee, Ranged), Two-Weapon Master (Melee, Ranged) Traits: Resistance (Psyuchic Powers), Touched by the Fates (2), Unnatural Agility (3), Unnatural Perception (2) Gear: Flip belt, Harlequin mask, holo-suit, colourful light Eldar mesh armour Soulless Terror: In addition to his other talents, a Solitaire has the following talents from the Untouchable elite advance (see page 92 of the Dark Heresy Core Rulebook): Bane of the Daemon, Daemonic Anathema, Null Field, Psychic Null, Soulless Aura, Warp Disruption
 
-126 Chapter III: The Promise of Xenocide
-
 <!-- page 129 -->
 
 #### Investigation Template: Dance of Treachery
@@ -7478,8 +7240,6 @@ At the GM’s desire to best fit any ongoing campaign plans, the Silver Coryphé
 
 • One (or several) of the many recidivist cults or agents of Chaos operating on Juno learns of the Acolytes’ investigation and tries to thwart them—the artefact itself should prove a mighty offering to Slaanesh, while the thwarting of the Harlequins in and of itself is seen as a victory. • Eldar Corsairs step up attacks on Faceless Trading vessels in the system in order to find and retrieve the artefact. The Acolytes are forced to take sides, choosing between humans they know to be corrupt, and xenos they know to be murderous and untrustworthy. • The cardinals of the basilica learn of the Acolytes’ investigation and denounce them as heretics who are in league with the alien, unless they prove otherwise. This is seen by the Askellian Ecclesiarchy as further evidence that the Emperor has abandoned Askellon, and could prove catastrophic for future dealings on Juno.
 
-127 Chapter III: The Promise of Xenocide
-
 <!-- page 130 -->
 
 ## Running Xenos NPCs
@@ -7493,8 +7253,6 @@ he Ordo Xenos is devoted to protecting Mankind from the threats of the alien, bu
 #### Speaking With Aliens
 
 GMs can use xenos NPCs to provide new tools and opportunities to their players. An alliance of convenience with an Eldar Corsair might lead to information lost for millennia, or Kroot mercenaries might be able to provide backup against a threat that would be alerted by the mobilising of Imperial resources. Even as enemies, aliens are not always best confronted with boltgun and flamer. Non-combat interactions with xenos provide new depth to an investigation or adventure, but they can also be difficult for the GM to use without undermining the inherent danger of non-human species. Xenos NPCs are best when they strike a balance between the useful and the dangerous, providing new assets at a great cost or risk. Furthermore, there should be an air of uncertainty in dealings with other species, who do not think, feel, or value as humans do. The sections that follow provide recommendations on how to bring out the inhuman side of alien NPCs to best enhance the atmosphere of an adventure.
-
-128 Chapter III: The Promise of Xenocide
 
 <!-- page 131 -->
 
@@ -7519,8 +7277,6 @@ Adventures involving Eldar characters typically revolve around themes of decepti
 Even Eldar without such foresight are capable manipulators, thanks to their lifelong immersion in a culture which relies on layering meaning within meaning to even speak its native tongue. When one of their species speaks, even to deliver a verifiably true statement, it is usually a message couched within layers of metaphor, double meaning, or outright deception. This can be difficult for the GM to portray, but some preparation before scenes involving the Eldar can go a long way. A good technique could be to make a list of different facets of the conversation, such as what the Eldar wants from the PCs, what he is willing to reveal to them, and what he wants them not to learn. The GM can then focus on guiding the conversation with these principles in mind. If a little extra time to prepare a properly cryptic statement is needed, do not hesitate to pause—the Eldar are swift thinkers, but they also can spare the time to carefully consider their words.
 
 An important additional consideration for GMs portraying Eldar characters is that the ancient race does not draw divisions between things in the same way that the Imperium might. Not only might they fail to recognise the differences between “petty” human concerns that pass by them in a relative eyeblink, but they divide their own culture in ways that are completely arcane to outside observers. From the variable pronunciation of a word in their native tongue to the slight variations of shade in the colours of ritual garb, a world of meaning can be hidden in nuances that humans cannot hope to understand. The GM can use this to allow the Eldar to communicate ideas to each other secretly, or as a way to play up their seeming capriciousness when they act on reasoning that seems opaque to the Acolytes.
-
-129 Chapter III: The Promise of Xenocide
 
 <!-- page 132 -->
 
@@ -7580,8 +7336,6 @@ issue of Radicalism, or to prime the players to
 
 encounter more bizarre menaces.
 
-130 Chapter III: The Promise of Xenocide
-
 <!-- page 133 -->
 
 ### The Many Masks of the Xenos
@@ -7597,8 +7351,6 @@ Fortunately, for a Game Master interested in using a xenos threat, whether a new
 The ability to portray the alien nature of a character from another species is the key to effective use of xenos in adventures. For example, one of the key questions of writing a good antagonist is to determine the character’s motivation—something that may be radically different for an alien than for a human. A Kroot character’s behaviour should be heavily shaped by his need to feed on new flesh, while an Eldar is sure to keep the survival and supremacy of his own culture at the forefront of his mind at all times. Any actions they take should be shaped by these priorities.
 
 More overt methods of depicting their detachment from human norms are also possible, and can be effective tools, as well. A xenos character can be described across all the senses, from a rank or beguiling odour, to unusual posture, or body language that hints at unknowable moods. Negotiations with an Ork might be marred by the need to keep from gagging at its foul breath, or the seemingly innocuous words of an Eldar Ranger might be marred by the way he continually scans the distance, possibly searching for an unknown sign. By emphasising aspects of a character most people do not consciously address, the wrongness of a particular alien can be conveyed all the more effectively. These details are best used if the xenos do not seem to acknowledge them in any way—the Ork has presumably been unable to smell anything more pleasant over his own stench, while the Eldar might simply be engaging in a habit built over centuries of wandering. These behaviours might or might not be the result of conscious action or intention, but it becomes almost impossible for the outside observer to be certain at the critical moment.
-
-131 Chapter III: The Promise of Xenocide
 
 <!-- page 134 -->
 
@@ -7636,8 +7388,6 @@ Within nearby sub-sector 15–25 days 1–2 months 2–3 months 1d5 months
 
 The far side of the sector 30–40 days 2–4 months 4–7 months 2d5 months
 
-132 Chapter III: The Promise of Xenocide
-
 <!-- page 135 -->
 
 When the Acolytes travel to another system, they could be purchasing berths as normal passengers on a regularly scheduled crossing, or they could perhaps be actively planning and plotting out the journey’s route. If they choose to try the latter, such as if the captain is an ally or they need to travel outside of normal travel schedules, they can use a variety of skills to improve their voyage.
@@ -7655,8 +7405,6 @@ It would be a mistake to think of a spaceship as a mere vehicle, a simple convey
 For the GM, this means that a spacegoing vessel is a location rich in potential narrative uses, full of as many possible characters and stories as any planetary settlement. The concerns of a ship’s crew are likely to be different than their groundside counterparts, but even exotic concerns such as air quality, extremes of rationing, and the maintenance of arcane machinery are not unknown on many Imperial worlds. Perhaps the greatest difference between a ship’s crew and a city’s population is the former’s intimate familiarity with Warp travel—no small change, of course, and one that could easily draw an Inquisitor’s attention.
 
 The customs and characters of a space ship can be used either as an accent to or transition between planetbound adventures, or they can be made into an adventure in their own right. In the former case, the Acolytes might encounter new contacts, resources, or threats on their journey that they must harness or deal with before their destination. These encounters could also foreshadow future events on the planet to which the vessel travels. In the latter case, the Acolytes might have to board a ship with the intent of dealing with some circumstance on the vessel itself, and with the destination only a secondary concern. In this case, the journey might even act as a timer of sorts, requiring that the Acolytes complete their investigation before the ship makes port and discharges them.
-
-133 Chapter III: The Promise of Xenocide
 
 <!-- page 136 -->
 
@@ -7677,8 +7425,6 @@ However, the more overt a threat used by the GM, the more attention is necessary
 Travel though realspace to other planets or destinations within a system is often much more reliable than through the Warp, so long as the vessel’s plasma drives maintain thrust. Though durations can vary, typically voyaging from one planet to another is a matter of a few days, and venturing outwards to the far edges of a system (typically needed before a ship can safely translate from realspace into the Immaterium) can take roughly a week.
 
 While usually not as perilous as travel through the Warp, voyages within a system can offer threats of other natures. Though there are likely few dangers from daemonic incursions, attacks from pirates and xenos raiders are much more possible. Asteroids, comets, and other stellar debris can act as cover—from behind which all manner of enemies can lay in wait—and careful captains always keep an eye on their augur arrays for signs of predators.
-
-134 Chapter III: The Promise of Xenocide
 
 <!-- page 137 -->
 
@@ -7726,8 +7472,6 @@ Terror from the Past: Pick one of the tables, or roll twice and combine aspects 
 
 Once the remnant type has been determined, simply find the table that corresponds to that type and roll a d5 to work out the specifics. Most of the remnants detailed here are designed so that the Game Master may incorporate them into his scenario’s narrative as he sees fit, using his own NPCs as antagonists or allies. Each remnant is also accompanied by an example plot seed—a suggestion of how to incorporate the remnant into a scenario, or even to hinge a scenario around the remnant’s discovery. As always, the GM can simply pick out a specific xenos remnant rather than roll, especially if he does not feel that the generated remnant fits his adventure or there is a remnant that perfectly matches his campaign plans.
 
-135 Chapter III: The Promise of Xenocide
-
 <!-- page 138 -->
 
 ### Table 3–3: Ancient Ruins
@@ -7763,8 +7507,6 @@ The Sunken Bastion: A labyrinthine, fortified structure of black rock, sited dee
 Plot Seed: A penitent-labour crew dug up and accidentally activated a strange device resembling a shard of obsidian, triggering massive earthquakes and strange phenomena across the planet Aventine. When the Acolytes try to examine the artefact, it throbs with dark energy, and a black city of strange design rises from the ocean, forming a blasphemous island of alien secrets. Its massive walls are protected by automated xenos weaponry, and its halls are full of traps and strange, wraith-like shadows of a bygone era. Smugglers, pirates, and fortune-seekers take skiffs out to the strange island, while the Magi Xenobiologis try to hold back the tide and claim the discovery for their own.
 
 5
-
-136 Chapter III: The Promise of Xenocide
 
 <!-- page 139 -->
 
@@ -7802,8 +7544,6 @@ The Adseculae Secretion: Some aliens have managed to preserve the essence of the
 
 Plot Seed: In Desoleum’s Hive Suzzum, a noted smuggler’s henchman has gone berserk, killing dozens of people in a murderous spree and escaping off-world. The smuggler had come across an artefact of unknown design and used it on someone else to determine its true power (and value), with disastrous consequences. The artefact attached itself to the man, boosting his speed and strength, and gifting him psychic powers at a cost to his sanity. The man is being guided by a malign alien force, and must be apprehended before he can transform others in this way.
 
-137 Chapter III: The Promise of Xenocide
-
 <!-- page 140 -->
 
 ### Table 3–5: Xenobiology
@@ -7839,8 +7579,6 @@ The Church of Dracolith: The Dracolith are an alien species that few know much a
 5
 
 Plot Seed: A backwater colony world in the Rubicon Sub-Sector enjoys unprecedented bounty. The world was once a desert, but now verdant forests spring from a hidden valley, which is worshipped by a growing cult. Beneath the valley, in an ancient temple of alien design, a strange crystalline being sleeps. The presence of human settlers has awoken it and transformed the world. In exchange for its favour, the primitive settlers have begun to bring the creature tribute—but the alien surely has other plans for this world.
-
-138 Chapter III: The Promise of Xenocide
 
 <!-- page 141 -->
 
@@ -7878,8 +7616,6 @@ The Sulacus Chronodex: Bound in living chitin that continually festers, maturate
 
 Plot Seed: The Chronodex has found its way into the hands of a powerful psyker. It details secrets that no man was ever meant to know, supposedly changing as the paths of fate are altered by the actions of the reader. Last seen headed for Juno, it can only be surmised what would happen if the tome interacted with the untamed psychic energy surrounding the Bleak Pits. Now the race is on, as the Ordo Xenos, Ordo Hereticus, and mysterious servants of the Black Library all seek the book’s return or its destruction.
 
-139 Chapter III: The Promise of Xenocide
-
 <!-- page 142 -->
 
 ## Xenos Investigations
@@ -7905,8 +7641,6 @@ No two Inquisitors of the Ordo Xenos operate in quite the same fashion, and the 
 Perhaps of all the Ordos, Inquisitors and Acolytes of the Ordo Xenos are likely to encounter the widest variety of strange and unusual NPCs, both as enemies, allies, and simple curiosities. Aliens are— thankfully—rarely found on the worlds of the Imperium, unless an invasion has already begun. Even many scholars on the subject have never encountered a live xenos, or even a dead specimen. To find first-hand knowledge of xenos, Acolytes must turn to those individuals who travel beyond the bounds of the Imperium, from Adeptus Mechanicus Explorators to Rogue Traders and other such voyagers. Being removed from the wider Imperium for often years at a time—if not their entire lives—such NPCs are likely to hold highly eccentric and unorthodox views. Although some might seek to eradicate any xenos they encounter, many view such a course as putting themselves and their crew at unnecessary risk, a misuse of time and resources, or even a senseless waste of potential resources, trade, and knowledge. For Acolytes of a more Puritanical bent, dealing with such individuals might be a challenge, and some might even consider them heretics, just as worthy of cleansing fire as the xenos they tolerate.
 
 As well as humans who truck with non-humans, some Acolytes of the Ordo Xenos might find cause to meet or even ally with aliens. Although many xenos are just as hostile to the Imperium as it is to them—or more so—others have no qualms about working with humans, and even welcome the chance to broaden their horizons by meeting what are, to them, aliens. Such xenos contacts, sources, and allies could be almost anything the GM might conceive, from perfidious Eldar pursuing their own ends, to Kroot mercenaries, to sentient crystals that communicate through scent and colour. Whether the Acolytes see them as valuable allies, tools to be used and discarded, or inevitable traitors to watch closely is, of course, up to them.
-
-140 Chapter III: The Promise of Xenocide
 
 <!-- page 143 -->
 
@@ -7944,8 +7678,6 @@ The most horrible of all are those aliens that can corrupt and debase humans the
 
 It is the divine right of Mankind—and Mankind alone—to rule the galaxy uncontested. For nearly all Imperial citizens, this is a basic fact that goes without question, and this is true for most Acolytes. This theme can arise in two fundamental ways. Either the Acolytes face a clear alien threat they must cleanse, reinforcing this notion and making them part of Mankind’s eternal war for dominion of the stars, or they face the prospect of allowing aliens to live—or even allying with them—whether to avoid risking their own lives needlessly, to stop a greater threat, or for some other reason.
 
-141 Chapter III: The Promise of Xenocide
-
 <!-- page 144 -->
 
 #### Tools of the Alien Hunter
@@ -7971,8 +7703,6 @@ Acolytes might also specifically seek out the assistance or tools of aliens. The
 Inquisitors and their Acolytes are not the only servants of the Emperor who might enlist the aid of aliens for the good of the Imperium. Desperate planetary rulers and beleaguered Astra Militarum commanders might both enlist the aid of alien mercenaries in order to combat an insurmountable foe, either seeking special dispensation from the Adeptus Administratum or attempting to conceal their unwholesome deed. Rogue Traders are doubtless the most likely servants of the Throne to truck with aliens, as making contact with new species is an important part of the duties and responsibilities that come with their Warrant. Some Rogue Traders even include sanctioned xenos amongst their crews–aliens permitted to pass within the bounds of the Imperium by the Adeptus Administratum, so long as they remain under the watchful eye of the Rogue Trader.
 
 Although most citizens of the Imperium fear and hate xenos in equal measure, some might have contact with aliens. Colonists cut off from resupply might have no choice but to turn to xenos assistance, while it is not unknown for settlers of frontier worlds and on the edges of Wilderness Space to openly trade with aliens. Particularly in the Askellon Sector, when the waxing of the Pandaemonium can often cut off communication and Warp travel, some worlds might have no choice but to accept an offer of aid from alien species—though it might damn them in the process.
-
-142 Chapter III: The Promise of Xenocide
 
 <!-- page 145 -->
 
@@ -8020,8 +7750,6 @@ xenos physiology, goals, armaments, and technology can all
 
 be necessary to the successful prosecution of an investigation. Such clues range from ancient Imperial Guard battle reports, to proscribed bestiaries and the journals of heretics, to the binaric cants of a revered Magos Biologis. Acolytes might also discover new information on their own initiative. This is most likely to occur as a result of further scrutinising physical clues, such as inspecting the microscopic engravings on an artefact, or performing a necropsy on a xenos specimen.
 
-143 Chapter III: The Promise of Xenocide
-
 <!-- page 146 -->
 
 #### Listen Not Unto the Alien: Correlational Clues
@@ -8047,8 +7775,6 @@ Humans are not the only race vulnerable to the corruption of the Warp and the Da
 #### Unfathomable Technologies
 
 Although some might argue otherwise, the advanced technologies of some xenos races are so beyond human comprehension as to effectively be unnatural. Such devices can break the very laws of physics on a fundamental level, requiring Acolytes to approach an investigation in a similar way as they would one involving the psychic powers and the influence of the Warp. Indeed, Acolytes might initially mistake the reality-bending effects of alien technologies for Warpcraft. Once the influence of Chaos is ruled out, a warband can likely conclude that the foe can only be xenos in nature. Radical Inquisitors and Acolytes might find such clues useful for more than information, acquiring alien technologies to use for their own purposes. Using unfathomable scrying devices or other tools to obtain information is, itself, an unnatural clue.
-
-144 Chapter III: The Promise of Xenocide
 
 <!-- page 147 -->
 

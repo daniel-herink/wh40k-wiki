@@ -34,3 +34,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 99_
 A common fieldworker’s tool, scythes are also deadly in combat where their sharp blades and long reach make them effective in mowing flesh as well as grain. This is a twohanded melee weapon.
 
 _Source: BC Core Rulebook, p. 169_
+
+## Table notes
+
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 100)

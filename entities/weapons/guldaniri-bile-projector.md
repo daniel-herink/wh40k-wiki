@@ -17,7 +17,9 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DH2 Enemies Without | 53 | Basic | 60 | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11 kg | Very Rare |
+| DH2 Enemies Without | 53 | Basic | 60m ※ | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11 kg | Very Rare |
+
+_※ DH2 Enemies Without p. 53: Range printed as “60”, corrected to “60m” (printing error)._
 
 ## Description
 

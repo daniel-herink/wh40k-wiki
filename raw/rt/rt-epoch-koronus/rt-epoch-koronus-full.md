@@ -43,8 +43,6 @@ record s are p rone to inconsis tency, e mbellish ment, or outrigh t falsificati
 
 ## complete ness or accurac y of an y chron icle are best tr eated w ith susp icion.
 
-2
-
 <!-- page 3 -->
 
 #### M30-M31 The Great Crusade
@@ -67,8 +65,6 @@ The space hulk designated Cauldron of Savagery appears on the fringes of the Dru
 
 673.M40 The Cauldron of Savagery returns to blight the Drusus Marches, breaking forth from the Great Warp Storms during a period of unprecedented Ætheric turbulence which disrupts communication and passage within the sub-sector. A loose alliance of Rogue Trader vessels under the leadership of the infamous privateer Esme Chorda and a threadbare contingent of Battlefleet Calixis defenders confront the dread wanderer. The space hulk is bombarded and successfully driven into the primary star of the Pellucidan system before its nightmarish inhabitants can ravage Pellucida’s worlds. The Pellucian sun is said to be scarred for nearly three decades afterwards, vivid greenish stains burning upon its harsh white surface. The Rogue Trader line of Chorda is gifted freedom of the sub-sector in addition to its usual Warrant of Trade. Although repealed a century later for malfeasance, this benefice cements them as one of the most powerful Rogue Trader Houses operating out of the Calixis Sector.
 
-3
-
 <!-- page 4 -->
 
 917-924.M40 Port Wander is founded by the Imperial Navy: A large and heavily-armed space station designated Port Wander is built and equipped as staging ground to investigate the loss of many vessels and other incidents on the fringes of the Drusus Marches over the course of the preceding centuries. Using Port Wander as a base, Battle Group Trajan is assigned to carry out deep patrols beyond the bounds of the sub-sector. Nothing concrete is found and Navy ships are quickly removed to other duties owing to unrest in the sector core, leaving the station for the moment as little more than an oversized watchpost, heavily dependant on Rogue Trader traffic for its survival and protection.
@@ -89,8 +85,6 @@ to come, kept largely in check by natural attrition, and also serves to further 
 
 Calixis Sector politically.
 
-4
-
 <!-- page 5 -->
 
 101.M41 Kobras Aquairre passes through the Maw. Aquairre, a terrifying and merciless figure with a well-deserved reputation as a butcher of worlds, holds the nearly-unique position of possessing both a Greater Warrant as Rogue Trader and full Inquisitorial rank—a position of extraordinary power within the Imperium of Man. He will never again return to the Imperium and passes far into the depths of the Expanse at the head of a mighty fleet, tasked with rooting out those who have fled the God Emperor’s judgment and making war upon the xenos. His reports couriered back to Port Wander go to form the basis of much of what is known by the Imperium about the Koronus Expanse to this day, but it is believed that Aquairre reported far less than what he found to his masters. Even to this day, dead and ravaged worlds marked by his banner are still being rediscovered.
@@ -109,8 +103,6 @@ Calixis Sector politically.
 
 201.M41 Kobras Aquairre vanishes into the Rifts of Hecaton, a fact attested to by the last ship of his fleet, the frigate Elementis Vulpa, which returns to Port Wander later in this year. This small and already damaged vessel turned back on his order when the remainder of the fleet plunged into the depths of the rifts, with the expectation that they would meet their deaths within. Rumours in Port Wander begin to circulate of dead suns and lifeless darkness in the rifts, and that Aquairre sacrificed himself and his fleet willingly to prevent some terrifying threat they discovered to all human life. The Elementis Vulpa and her crew subsequently disappear, some say into the grip of the Ordo Xenos.
 
-5
-
 <!-- page 6 -->
 
 388.M41 Fenton Kail declares that he has discovered an intact Standard Template Construct on a dead moon circling twin red stars when he puts into dock at Port Wander, seeking backers and stating his intent to re-equip and hire mercenaries to exploit his find. A few days later, he is assassinated before he can mount his expedition and his ‘secret’ dies with him. His ship, the Malcontent, passes to the hands of his first mate by right of succession and is destroyed a few months later through the seemingly-accidental overloading of its plasma reactors. There are no known survivors of the ship, and Kail’s death ends his direct bloodline. The dead moon supposedly harbouring the STC described by Kail has never been discovered by other hands, although faked copies of ‘Kail’s map’ regularly appear on sale to the gullible in several ports.
@@ -118,8 +110,6 @@ Calixis Sector politically.
 397.M41 The Year of the Dreaming Depths: Quickly entering into whispered myth and legend among the voidfarers of the Expanse, in this year warp predations dramatically spike. A disproportionate number of vessels suffer incursions by warp entities during transit, and many ships—such as the ancient and justly famous battleship Duchess Iolanthe, long a cornerstone of the Winterscale fleet—are lost to the malice of the warp. Rogue Psyker activity on several worlds where the are those with the wit to know it for what it is increases and the entire fledging colony of Comenina on the edge of the Foundling Worlds dies in a single night.
 
 410.M41 Rogue Trader Parsimus Dewain founds Footfall: Possibly in search of a world on which to build a palace city, former Imperial Colonel turned Rogue Trader Dewain passes through the Maw with a small fleet of ships laden with stone, plasteel and iron. Becalmed on the far side of the Maw he orders the construction of ‘my grand palace in the stars.’ It is believed that some of his followers who question the sanity of such an order are put to death, sealed alive within the walls of the rapidly expanding void settlement.
-
-6
 
 <!-- page 7 -->
 
@@ -141,8 +131,6 @@ Calixis Sector politically.
 
 528.M41 An Explorator sub-fleet under Magos Solus Kanceme enters the Koronus Expanse and scatters far and wide, spurning xenos worlds in search of pre-Imperial artefacts sacred to the Omnissiah. Little is known of Kanceme’s final fate, but his fleet’s arrival marks the first major mission of the Mechanicus sub-cult the Disciples of Thule into the area.
 
-7
-
 <!-- page 8 -->
 
 540.M41 Travelling from the far reaches of Winterscale’s Realm, Rogue Trader Elbor Winterscale reports being stalked by a ‘ghostly xenos ship with tattered sails.’ Though unknown to Elbor and his crew, it is believed this is first recorded appearance of the phantom ship Whisper of Anaris.
@@ -158,8 +146,6 @@ Calixis Sector politically.
 717.M41 Ember Nostromo, Navigator and refugee from the brutal Haarlock purges, betrays her new master, the outlaw captain Buros Han, and takes command of his vessel, a pre-Angevin Crusade relic named the Monarch of Whispers. Turning pirate and gathering to herself a coterie of warp-witches and killers from the hated Saynay Clan, the Monarch becomes one of the most hated and hunted ships in the Expanse, a prize bounty of enormous price placed on her head by the Navis Nobilite for her treacherous perfidy.
 
 Of course, none explain how anything can be known of a place from which no one returns! This proves the danger of trusting in Rogue Traders.
-
-8
 
 <!-- page 9 -->
 
@@ -180,8 +166,6 @@ Of course, none explain how anything can be known of a place from which no one r
 747.M41 Hiram Sult rediscovers the lost colony of Sunerisle unexpectedly on the edge of the Accursed Demesne, finding the settlement rife with the taint of the Genestealer. Sult barely gets off world with his life, though many of his crew are not so lucky. Sult bombards the colony settlements from orbit with every plasma warhead in his arsenal, just to be sure.
 
 #### 750.M41-present The Time of Ending Begins
-
-9
 
 <!-- page 10 -->
 
@@ -207,8 +191,6 @@ Of course, none explain how anything can be known of a place from which no one r
 
 amongst the Demense to be hunted by ork Freebooterz.
 
-10
-
 <!-- page 11 -->
 
 803.M41 Covert forces of Ordo Xenos operating in the Koronus Expanse reveal themselves in force and burn Amphian Deed and his coterie for his role in the Halo of Darkness cult. Afterward rumours persist that scions of Deed yet remain unfound, and many who previously believed themselves to have been beyond the Imperium’s reach sleep less soundly than before. Much of Deed’s vast fortune in precious crystals and xeno-tech is thought to have been hidden somewhere in a secret cache near the Unbeholden Reaches, sparking a perilous scavenger hunt in the dangerous stars of the area by many lesser Rogue Traders willing to venture their luck.
@@ -225,8 +207,6 @@ amongst the Demense to be hunted by ork Freebooterz.
 
 813.M41 The Strangling: The Great Warp Storms swell and the Maw snaps shut for the first time in centuries. No ships can pass into the Expanse from the Calixis Sector and Footfall in particular finds itself starved of the wealth and vital supplies that come with the ships of passing explorers. Hardship and starvation grip Footfall more strongly with every passing day. Those that are able flee the slowly dying settlement and those that remain turn on one another in bloody civil war, and many old alliances are shattered and new vendettas birthed. Footfall is saved by a sudden easing of the Warp Storms near the turning of the year that allow craft to pass through the Maw once more, but the world’s population has been reduced by a full quarter in the intervening time.
 
-11
-
 <!-- page 12 -->
 
 815.M41 Relza Calzus claims to have sighted the Rift Hydra in the void of the Rune system. Few believe his claims, and instead remark that the Beggar Captain has so never so much as ventured beyond the void around Footfall.
@@ -234,8 +214,6 @@ amongst the Demense to be hunted by ork Freebooterz.
 816.M41 The space hulk Midnight’s Lair is sighted in the vicinity of the Heathen Stars. Several vessels also soon disappear in the area, and astropathic communication near the Heathen Stars becomes almost impossible.
 
 816.M41 Current date line and the events of Forsaken Bounty, Dark Frontier, Into the Maw, etc.
-
-12
 
 <!-- page 13 -->
 
@@ -316,5 +294,3 @@ For more information about the Rogue Trader line, free downloads, answers to
 rule queries, or just to pass on greetings, visit us online at
 
 #### www.FantasyFlightGames.com
-
-13

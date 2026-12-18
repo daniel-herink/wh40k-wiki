@@ -22,3 +22,7 @@ class: ["Heavy"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- ††† Varies with ammunition (DW Living Errata v1-1, p. 11)

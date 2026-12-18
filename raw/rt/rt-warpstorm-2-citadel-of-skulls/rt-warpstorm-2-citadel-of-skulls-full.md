@@ -71,8 +71,6 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2011. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Rogue Trader, Citadel of Skulls, the foregoing marks’ respective logos, Rogue Trader, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe and the Rogue Trader game setting are either ®, ™, and/or © Games Workshop Ltd 2000-2011, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. All rights reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise, without the prior permission of the publishers.
 
-2
-
 ISBN: 978-1-58994-798-6 Product Code: RT07 Print ID: 972APR11
 
 Printed in China
@@ -99,8 +97,6 @@ Escape and the Final Battle ................................................. 46
 
 Beasts and Daemons ............................................................ 62 Vehicles .................................................................................. 66 Ships of the Chaos Reavers ................................................ 67
 
-3
-
 <!-- page 5 -->
 
 ## Introduction
@@ -114,8 +110,6 @@ HE WARPSTORM TRILOGY is an epic series of adventures for the ROGUE TRADER ROLEPL
 ## GAME MASTER’S BACKGROUND
 
 A great beast has awakened from beyond the edges of the Koronus Expanse. This creature hungers and thirsts from its long torpor spent across the millennia, and it searches for sustenance and dark purpose. Rumours of colonies and settlements devoid of all life, as if the inhabitants simply vanished, now circulate throughout the Expanse—and they’re getting worse. In addition, xenos sightings on the fringes of human settlements are increasing, and rumours abound. Most of these sightings describe lithe figures wearing the tall crested helms associated with the enigmatic Eldar, yet some are reported to be members of the notorious Wolfpack—a group of pirate vessels loyal to the Reaver Lord, Karrad Vall. Reports of increased confrontations between Rogue Traders, vessels of the Battlefleet Koronus, and these mysterious raiders circulate amongst the crowded warrens of places such as Footfall and even Port Wander. While it’s
-
-4
 
 #### NOTES FOR RUNNING THE CITADEL OF SKULLS
 
@@ -135,7 +129,7 @@ THE CITADEL OF SKULLS is the second book in THE WARPSTORM TRILOGY, and while it 
 
 <!-- page 7 -->
 
-6
+
 
 <!-- page 8 -->
 
@@ -157,8 +151,6 @@ Thanks to the destruction wrought by the nova and consequent formation of the bl
 
 as they dissipate, causing shock waves of their own as they collapse and spew their gasses and planetary matter into an already-littered system. Thick swarms of molten meteors course erratically throughout the system, remnants of the shattered cores of dead gas giants, battering what few planets and moons remain into broken shards.
 
-7
-
 <!-- page 9 -->
 
 ## Iniquity
@@ -168,8 +160,6 @@ as they dissipate, causing shock waves of their own as they collapse and spew th
 –Martius Horvath, Rogue Trader I
 
 niquity is a ragged, rough-hewn, planet-sized moon orbiting one of the Dioskouri System’s disintegrating gas giants. It was once a pleasant world rich in resources. Thanks to its long exploitation, it is now a shell of its former self, a blasted world of vertiginous mountains and boiling, caustic seas. Settled aeons ago by a loose conglomerate of mining and Manufactorum guilds, Iniquity has long been an industrial world. While the long degradation of strip mining and industrial development did lasting damage to the planet’s surface, it was the deep, greedy shafts driven into the very bowels of the world that ultimately caused its undoing. In their haste for wealth, the original settlers unleashed an unnamed daemonic horror from deep within Iniquity’s core. As whatever evil they set free boiled to the surface, it brought with it choking brimstone, molten rock, and ores. The planet’s entire population was consumed in the space of hours, either killed, driven mad, or corrupted past recognition by both natural and daemonic forces. For millennia, Iniquity lay dead. Daemonic forces festered in the valleys and the echoing tombs of the hive-factories until the very stones of the planet were twisted by corruption. It is said that numerous expeditions were mounted to reclaim the mines and dormant industry by interested parties, but no records can be found, and they presumably met with the same fate as the initial settlers. So there Iniquity spun in its orbit while its sister worlds were crushed or pulled apart one by one. Then, drawn as though sharks to blood, bands of Chaos Reavers came calling to claim the damned planet as their own. Now fully in the grip of Chaos, Iniquity is a seething, bellowing, industrial hell. Its core is riddled with countless thousands of kilometres of mines and tunnels, and where the surface isn’t barren rock or sheer cliffs, it is littered with massive, hive-sized foundries and manufactoria where countless throngs of slaves toil and die to feed the voracious war machine of the Chaos Reavers. Thanks to both its natural atmospheric proclivities and the greater upheaval within the system, Iniquity rarely sees the light of its remaining sun. When it is not swathed in continent-spanning dust storms or thick, caustic mists, the planet is lashed by savage tempests that bring dangerous lightning and steaming sheets of acid rain. Iniquity has but one massive continent, tens of thousands of kilometres wide, that encircles its equator. The sprawling mountain ranges that cover the majority of the continent were plagued by over-active tectonic forces even before the system began to disintegrate. Now, massive earthquakes tumble mountains like dominoes, and long dormant peaks erupt in plumes of magma and ash as the planet suffers the brunt of the gravitational anomalies caused by the black hole. The planet has two great seas at either pole, long ago turned
-
-8
 
 into caustic, poisonous soup by pollution and the constant venting of sulphurous gasses from great rents in the sea floor caused by the coming of the daemons. Other smaller seas and lakes can be found on the continent, equally poisoned and ringed with scalding mud flats, gas vents, deadly marshes, and sulphurous springs. The planet’s natural flora and fauna, such as it is, is composed of small, hardy reptiles, venomous insects, and even hardier plant life that has evolved to survive not only the harsh environment but also the predations of the aforementioned reptiles. Despite the dying system and harsh conditions on the planet, Iniquity teems with untold millions of souls. Whether in the slave pits, the entertainment quarters, aboard the massive orbital shipyards, or within the darkly lavish halls of the Citadel of Skulls itself, one is never far from the press of humanity. The population of Iniquity is largely a transient one, composed of wandering Chaos Reavers and an ever-refreshed pool of slave labour. There is, however, a small permanent population made up of Vall’s retainers, the overseers of the mines and manufactoria, and the various entertainment providers that cater to the vile whims of the debauched pirates and followers of Chaos. Numerous factions vie for power, land, and resources here. Both the shipyards and the planet itself have been carved into fiefdoms with constantly-changing leadership and shifting borders. The most powerful of these is the fiefdom carved out by Karrad Vall and centred around his fortress—the Citadel of Skulls. The pirates and Chaos Lords who rule over these little kingdoms are, to a man, bloodthirsty killers and devoted adherents to the Dark Powers. While Vall persists in his attempt to bring all the rulers together under one banner, they remain fractious and resistant. Each wants only to rule over his lands and make war with his enemies, with no eye toward a larger vision. While no sane or pious person would ever visit this scabrous world, it is important for those foolhardy enough to attempt a landing to know where they’re going. The following are some locations of note on and around Iniquity.
 
@@ -197,8 +187,6 @@ Located near the centre of the city, the spaceport is a mirror image of the orbi
 
 Rising like a dark cathedral in the mountains far to the south of Skarrsdelve, Karrad Vall’s Citadel of Skulls is the dark heart of his empire. Burrowed deep into the side of a mountain and over two kilometres high, the face of the Citadel is made of an iridescent black stone shot through with a blue and green crystal native to Iniquity. The entirety of this grim edifice is covered in elaborate, gruesome bas reliefs depicting the events of the Horus Heresy and declaiming the glories of the Dark Gods. Leering gargoyles perch in corners and atop the numerous turrets and spires, and at the base of the fortress stands a heavily-guarded gate half a kilometre high made from the armoured bow plates of a voidship. Behind its grim façade, the Citadel is a warren of corridors, halls, armouries, and chambers dedicated to the worship of the Dark Gods. In vast librarium vaults, hundreds of retainers, scribes, and minor functionaries sift through ancient data, searching endlessly for clues to a mystery that not even the most learned among them understands. Richly appointed and dimly lit chambers are set aside as places for sorcerers dedicated to Slaanesh to gather for their debauchery, places constantly refreshed with esoteric pleasures of a thousand worlds. Weapons fill the munitoriums, and in secluded training halls, men are honed through training and augmetics into remorseless killing machines, loyal solely to Vall and the dream that burns in his mind. At the very tip of the highest spire, high above the toxic smog and the suffering of the city’s masses, Karrad Vall has placed his private sanctum. Vall’s chambers are filled with incredible finery, rare works of art, xenos artefacts, ancient
 
-9
-
 <!-- page 11 -->
 
 #### NOTABLE FACTIONS ON INIQUITY
@@ -213,8 +201,6 @@ The Covenant Outriders are, if such a thing exists, a typical pack of Chaos Reav
 
 sculptures, and the wealth of the entire Expanse. Indeed, so rich are the appointments of the Chaos Lord’s chambers that they beggar those in all but the wealthiest spires on glittering Scintilla. It is here that Vall conducts his business and plans his next mysterious moves, surrounded by servants and slaves and toadies of every kind. Here too does he worship his dark gods, attended by daemons and minions in a blasphemous chantry so large that the walls and ceiling disappear into long shadows. Deep in the bowels of the mountain, far from the dying light of Iniquity’s remaining star, lies a twisting labyrinth of tunnels, caverns, and torture chambers. Through these halls stalk feral psykers, powerful sorcerers, daemons from beyond the pale, and countless other dangers both of the material universe and the warp. Here, Vall’s daemonic torturers ply their trade on captives and slaves, using exquisite pain and excruciating pleasure to extract needed information for their master. Deeper still lies the blood-soaked Chambers of the Sacrificial Host where hundreds of slaves and captive psykers are slaughtered daily in an effort to keep Iniquity’s heretical imitation of the sacred Astronomican burning—an infernal beacon of passage for incoming ships. Past these bloody chambers, past the crematoria and the
 
-10
-
 ossuaries full of bones that give the Citadel its name, at the very heart of the mountain, lies the fabled resting place of the Casket of Secrets. Here, in a vault so secret and hidden that only a handful of Vall’s closest advisors know of its existence, are hidden the true treasures of Vall’s long career as a pirate and renegade. Priceless artefacts from the Dark Age of Technology rest here alongside dangerous artefacts from a hundred dead xenos races and librarium vaults full of texts so ancient and profane that it would drive a man mad just to glance at them. In these chambers, obsessively cataloguing her collection and combing through her ancient texts, lives the Archivist and her attendants, the Guardians of the Vault. It is sheer folly to venture here, and even Vall takes care when he descends to confer with the dangerous and deranged Archivist. Currently, Vall and his vast retinue are at large in the Expanse on an errand known only to him. Although their master is not at home, his spirit lingers, watching and ever judging his servants and slaves. So pure is the terror that the wrath of the Chaos Lord inspires that, even with him countless trillions of miles away in a different region of the Expanse, the men and women who toil in the Citadel do so with unmitigated zeal.
 
 #### SLAVE HABS
@@ -223,7 +209,7 @@ This filthy sprawl lies on the opposite side of the city from the Citadel and is
 
 <!-- page 12 -->
 
-11
+
 
 <!-- page 13 -->
 
@@ -234,8 +220,6 @@ Skarrsdelve’s industrial centre lies between the spaceport and the slave habs.
 #### THE BAZAAR
 
 The Bazaar is Iniquity’s primary commercial district. Wedged between the spaceport and the Manufactoria, its crooked streets are lined with all manner of outfitters, vendors, and kiosks catering to the esoteric tastes of the visiting pirates and Reavers. It is said among those who frequent the bazaar that with enough Thrones a man can find whatever his heart desires, from exquisite pleasure and rare artefacts to assassins and heresy of every stripe. At all hours, this sector is a cacophony of blaring klaxons, loud music, and the shrill voices of vendors hawking their wares. Thieves and killers stalk the streets along with press gangs from the orbiting voidships in search of fresh hands for their crews.
-
-12
 
 #### FROSTCLOUD FUNGUS
 
@@ -254,8 +238,6 @@ These bizarre and deadly fungi have grown in Iniquity’s mines as long as anyon
 –Writings found aboard the Gaunt Triumph, 796.M41 O
 
 ne of the most infamous and dreadful pirates in all the Koronus Expanse, Karrad Vall, the Chaos Reaver, strikes fear at just the mention of his name. His stronghold, thought to be on the world of Iniquity, is known as the Citadel of Skulls. It is not only a bastion of black–hearted men and women; it is also a temple to the Ruinous Powers. This chapter of THE WARPSTORM TRILOGY takes the Explorers to the heart of this domain—to the Citadel of Skulls itself. The Explorers take on this dangerous ordeal in order to discover what it is that threatens the Expanse, what is scouring whole worlds clean, and what Karrad Vall’s connection to this menace is. As mentioned previously, THE CITADEL OF SKULLS is designed to be run over several gaming sessions. Like the other instalments of THE WARPSTORM TRILOGY, it can also be run on its own, or integrated into an existing campaign with little adjustment by the GM.
-
-14
 
 ## Adventure Background T
 
@@ -279,8 +261,6 @@ Like the previous instalment of THE WARPSTORM TRILOGY, THE CITADEL OF SKULLS adv
 
 Plotting a course to the seat of Karrad Vall’s power—the moon of Iniquity—the Explorers face potential hazards crossing through the warp. Emerging from the Empyrean, the Explorers find themselves within a dying star system; one that’s being slowly ripped apart from within by a black hole at the system’s centre. Locating Iniquity within the swirling miasma of debris and planetary remains is a nigh–impossible task. Here Skar reveals one of the secrets of Iniquity—why all the Reavers loyal to Vall are able to find it, but those who dare intrude upon his realm perish: a psychic beacon. Generated from the hundreds of sacrifices to the Ruinous Powers, this beacon is only detectable by those who know what to look for. Casting his senses out into the warp, Skar helps direct the Explorers to their destination. However, the Dioskouri system is not without peril. Aside from the chunks of planetary debris and swirling gravity tides, raiders, slavers, and reavers come and go on various missions for their liege. Before the Explorers get too far into the system, such a ship accosts them: a slaver vessel called Gift of Despair. Eventually, the Explorers defeat the pirate vessel and continue on their journey. Making their way through the system, possibly encountering other hazards along the way, the Explorers finally find themselves orbiting the moon—disguised as pirate reavers who have come to join Vall’s crusades. Preparing provisions for an extended trek across the blasted, Chaos–touched moon, the Explorers are directed to land at the outskirts of a settlement known to Skar. It’s an aptly–named pirate settlement named Perdition. Here, the Explorers move on to the final leg of their journey.
 
-15
-
 <!-- page 17 -->
 
 #### ACT III: THE DAMNED WORLD
@@ -292,8 +272,6 @@ In Perdition, the Explorers must locate a guide who can take them across the bla
 THE CITADEL OF SKULLS begins on the mining world of Chorda’s Folly. The Explorers may have travelled here for several reasons, depending on whether they took part in the action of the previous adventure: THE FROZEN REACHES. These reasons may include the following: • If the Explorers participated in THE FROZEN REACHES, they may have arrived at Chorda’s Folly due to the clues discovered at the end. The records of the Ork warlord may have led them here, or they may have backtracked their trail of destruction across the Expanse. • The settlement of Chorda’s Folly has been out of contact for several months. No vox communications, no astropathic messages, nothing. It’s as if the planet went completely dark. While this may be due to something mundane, it bears investigation. • The Explorers, or one of their allies, has holdings here on Chorda’s Folly and they have come to investigate them. Within the last few months, there has been no profit, materials, or other items coming from the planet. Bulk tenders and transports have reported arriving in orbit and hearing nothing from the settlement. • The Explorers have come here to negotiate a trade compact RUMOUR MILL on their Household’s behalf for the various minerals and promethium that are pulled forth from the ground.
 
 While setting up for this adventure, the GM should consider adding in the following rumour: Groups of xenos have been reported outside many of the known settlements across the Expanse. These xenos “scouts” appear in all respects to be Eldar. Who or what they are searching for is still a mystery. The GM should present these rumours as messages sent across the void and as missives sent to the Explorers by their agents handling the Dynasty’s affairs abroad. Additionally, sightings of pirates and Imperial ships have also increased over the past few months.
-
-16
 
 <!-- page 18 -->
 
@@ -321,8 +299,6 @@ When the Explorers arrive at the port, read aloud or paraphrase the following:
 
 Stepping off your craft expecting to see the hustle and bustle of a working spaceport, you are surprised to see that not a single soul stirs about. Loaders, fuel pumps and hoses, and other bits of gear lay strewn about the ferrocrete. Several desiccated bodies of dead servitors can be seen—unmoving as the wind and dust blows over their still figures. It appears as though the workers simply dropped what they were doing and fled the scene.
 
-17
-
 <!-- page 19 -->
 
 Like many of the other locations (with the exception of the bunker) there are no signs of life, and no signs of battle or a struggle. Examining the remains of the servitors reveals that they simply dropped due to a lack of the proper maintenance rites performed on them. The GM is welcome to determine if there is anything of value at the spaceport, such as working fuel cells, spare parts, replacement ammunition for guncutter weapons, and so forth. Rail tracks leading to and from the spaceport, head out into the wastes, around the outer perimeter of the settlement towards the refinery. However, since the death of the settlement, they sit here awaiting trips to mass–conveyors that may never come. Canny Explorers may wish to salvage what they can from these carts. In this case, they will need a crew to come down from their vessel and begin loading it. This merits them additional bonus Achievement Points towards the adventure’s Endeavour (see page 50).
@@ -334,8 +310,6 @@ The refinery is where the ore from the nearby mines goes for processing for off�
 #### THE COMMERCIA DISTRICT
 
 When the settlement was occupied by the living, this district was the hub of commerce. All the stalls and stores now stand open, with creaking signs blowing in the wind. In some cases, Throne Gelt coins sit on counters and in till–boxes waiting for merchants that no longer exist. The main types of items found here are common tools and sundries such as dried foods, alcohol, and clothing. Only tools with a Common Availability or lower are here, and there is nothing in great abundance (1d10+5 of the more–common items may be found). No weapons or armour may be found here (Chorda didn’t want an armed rebellion on her hands).
-
-18
 
 #### WHAT HAPPENED HERE?
 
@@ -373,8 +347,6 @@ The GM should feel free to let the Explorers draw their own conclusions about wh
 
 When the colonists who settled Chorda’s Folly first came to this world, they lived out of a single massive fortification. When more permanent structures could be built to protect them from the elements and predators of the world, they eventually moved out and converted the original bunker– fortress into a state hall for formal functions and a place to shelter them in the event of an emergency. Outside the bunker, there are several heavy defence laser batteries pointed at the sky. In addition, massive vox masts and other types of communications and augur arrays are
 
-19
-
 <!-- page 21 -->
 
 mounted at the apex of the building. A set of beautiful white marble stairs ascends to the adamantium doors, although they are now covered in dust and debris from the months of exposure to the elements. The bunker itself is made of a heavy–duty alloy that could withstand several impacts from orbital assault. It also contains enough food, water, and other essentials to last out a year– long siege. However, whatever devastated this colony, the protection the bunker afforded was apparently not enough. When the Explorers attempt to enter this location, read aloud or paraphrase the following:
@@ -382,8 +354,6 @@ mounted at the apex of the building. A set of beautiful white marble stairs asce
 This thick metal structure is corroded from the centuries of exposure to the planet’s atmosphere and pollution. Thickset metal doors with no obvious method of opening bar the way; they appear to be sealed from the inside. There are no windows or other obvious means of entry from any other location except these massive doors.
 
 Each of the three doors have an AP 16 and can withstand up to 30 points of damage. Per the rules on page 246 of the ROGUE TRADER Rulebook, when damage exceeds the AP of the door, reduce the AP by 1 point as well as the amount of “wounds.” For every 10 points of damage each door suffers (after reducing for AP), a one-metre-wide hole is blasted through it. Once the Explorers manage to breach one of the doors and enter the Fortress, read aloud or paraphrase the following:
-
-20
 
 Entering the darkened bunker, your senses are immediately assaulted by the stench of death and decay. Making your way further into the bunker, you find the source of the odour. At least a dozen corpses lie strewn about the centre chamber. Each one appears to have a rictus grin on their face as if they died in agony. Several of the settlers appear to have killed each other with their bare hands.
 
@@ -417,8 +387,6 @@ As the Explorers close in on the entrance to the tent, their noses are assaulted
 
 As soon as the Explorers decide to speak with the man, he stops and then looks at the closest one to him (GM’s choice). He has a haunted and mad look to him. He goggles at the Explorer, as if he’s only seen him for the first time, and then he speaks. Read aloud or paraphrase the following:
 
-21
-
 <!-- page 23 -->
 
 At the sound of your voice, this strange castaway looks up at you with alcohol–reddened eyes, smiles with rotted teeth, and then speaks to you. His amasec–soured breath is vile. “Ah, the great whom–ever–you–are has arrived to rescue me from my plight. Is that it, eh?” He continues to stare at you for a moment longer cocking his eyebrows in expectation of a reply, and then sits down on a metal stool and gulps the sour concoction within his coveted bottle. “Well, out with it! I have no time for tomfoolery. There is no one alive on this planet; therefore if you’re not here to rescue me, then you’re not here. Just a figment of my imagination, really, or perhaps the ghosts of me ancestors come to torment me some more...’”
@@ -430,8 +398,6 @@ This man is Drexus Skar. He’s the former captain of a Wolfpack ship, and was a
 “Aye, my ship was the victim of a terrible mutiny. We were to meet with a downright vile monster of an Ork warlord named Snokgritz in an attempt to parley for his services, when the captain and a few of us had a change of heart. Pure folly, says I, to deal with the likes of an Ork. Well, as you can imagine, that didn’t sit too well with the rest of the crew—‘specially that treasonous First Mate! I can’t really fault the crew, but that dog Brakkus, he was following orders of Karrad Vall, he was. Needless to say, violence ensued and I found myself clambering aboard this here saviour pod and rocketed away to this wasteland of a planet with naught but the clothes on me back and the pistol on me hip. Fortunately, the locals had the good graces to brew up a generous supply of libations before expiring. Downright generous of them, says I.”
 
 Once it becomes apparent that Skar is a Chaos Reaver, pious Explorers may want to execute him. Skar’s overwhelming goal is to stay alive. He cooperates with the player characters towards that end and will do nearly anything they require. Skar knows quite a bit about the Orks he and his crew persuaded to attack Damaris (see WARPSTORM TRILOGY BOOK 1: THE FROZEN REACHES), and knows a little bit about Vall’s plans. He suspects there’s a connection between the missing people of Chorda’s Folly, and the power Vall seeks. Skar doesn’t mention the original reason he and his crew came to Chorda’s Folly. This is one of the things he holds back on unless absolutely necessary; even then, he won’t mention anything about the item Vall is searching for, as he believes it would bring about the doom of everyone. Should the Explorers attempt to press him on this issue,
-
-22
 
 Skar says that “Vall is scouring the Expanse for something big”—although he claims he has no idea what it really is. Skar actually knows that it’s some lost power and that there are several items that have taught Vall much about its identity (including the core cogitator found within the Vault of Secrets, see page 46) Should the Explorers continue to lean on him about this, he attempts to redirect their attention to the Vault of Secrets; stating that he’s heard of something within it that may have the answers the Explorers are seeking (see below). Listed below are the more common questions that the Explorers may ask of Skar, and his answers. However, no adventure is capable of predicting every single question asked. Thus, the GM can extrapolate the answers to questions not listed below based on Skar’s personality, history, and the information presented below. Do You Know What Happened Here?—“Ah, yes. You noticed that too, eh? See when we got here several months ago, Cap’n got himself the idea to try and contact the settlement. See if he could squeeze a bit o’ tribute out of that crone Chorda. When we tried to contact the people, all we got was static. While we was talkin’ to the Orks, Cap’n sent down a crew to try and stir things up. All we heard back was that the whole place was silent as the grave. Heh, they thought maybe the folks was hiding on them. Searched the whole place, they did. Nothing, and that’s damned disturbing. In the few days we waited for the Orks to make a decision, we learned that not a single person was around. All gone. Maybe Chorda came and took ‘em all to her Nephium mines, eh?” The Explorers can attempt to make an Opposed Scrutiny Test versus Skar’s Deceive Skill. Should the Explorers manage to succeed, they get the feeling that Skar is holding something back. Should the Explorers manage to score at least two Degrees of Success on the Test, then they know that not only is
 
@@ -453,8 +419,6 @@ No doubt, the Explorers have questions about the state of Chorda’s Folly—whe
 
 Contemplating your next move, Skar looks directly at you and speaks, “I know exactly how you feel, mate. You’re looking for answers, and it just so happens that I know where said answers can be found. The people of Chorda’s Folly, missing settlers from across the Expanse, the attack on Damaris—all of it. I know there’s a connection between these events and Karrad Vall; I feel it in me bones! I also know where Vall keeps his deep secrets, and darkest lore: the mythical Vault of Secrets. Oh, aye, tis real—not so mythical now, eh? What say you to that? I leads you to this Vault, you get your goodies, and I get my revenge. Who knows, may run into me ol’ pal Brakkus...”
 
-23
-
 <!-- page 25 -->
 
 Skar is telling the truth. Karrad Vall keeps much of his acquired lore and relics within his coveted Vault. There’s just one catch: the Vault is located deep within Vall’s infamous Citadel of Skulls. Skar is able to relate the following points of information to the Explorers. • The Vault of Secrets is a treasure vault rumoured to contain all manner of relics and lore. In fact, it’s somewhat of a mythical location spoken of in hushed whispers where spacers gather. No one knows for sure if it actually exists (at least those who aren’t close to Karrad Vall). • Skar’s offer and information are genuine; although he has his own reasons for wanting the Explorers to raid the Vault. He asks that in exchange for leading the Explorers to the vault, that the Explorers take him along with them. Being a member of Vall’s inner circle, Skar knows a great deal about the defences and layout of the Citadel. He also knows that Vall will be extremely livid when he learns of the theft. However, his wrath will be directed at the Explorers and not Skar (or so he hopes). • Skar knows that the Citadel of Skulls is located in the dying Dioskouri system, on the moon of Iniquity. He also knows how to navigate through the various hazards contained within the system (which is why none of the so–called “Crusades” against Karrad Vall have ever succeeded). Additionally, Skar knows that there are various ways to gain entry to the Citadel beyond the direct approach (vents, shafts, secondary bays, and such).
@@ -466,8 +430,6 @@ Since there’s no way to write an adventure that takes into account all differe
 #### Wealth
 
 Since most Rogue Traders are motivated by sheer greed and avarice, Skar quickly points out that there’s an extreme amount of wealth to be had within the Vault of Secrets, and more still if they should happen to lift anything from any of the other treasure vaults. Skar knows the Vault contains not just wealth, but esoteric items and arcane relics. While he doesn’t know the entire contents of the Vault, Skar knows that even if the Explorers manage to take only a fraction of what’s within, it’s enough to make them all very wealthy indeed. Skar wants the Explorers to raid the Vault, as this facilitates his scheme of revenge against Vall for ordering the mutiny that left him marooned on Chorda’s Folly. Working out the logistics of transporting the contents of the Vault takes time, but it’s not something that’s beyond the ability of any Rogue Trader. Should they manage to take even a few items from the Vault, the Explorers can raise their Profit Factor through the Achievement Points earned for this adventure (See page 50 for details).
-
-24
 
 #### WHAT HAPPENS IF THE EXPLORERS KILL SKAR?
 
@@ -495,8 +457,6 @@ At the completion of Act I, the GM should award the following Achievement Points
 
 he Explorers have made a deal with the marooned Reaver Drexus Skar. The basics of the deal are that he’s to lead them to the world of Iniquity, to the catacombs beneath the dreaded Citadel of Skulls. From within, the former Reaver is to take them on to the mysterious and fabled Vault of Secrets. To get there, however, they must first make their way through the Warp to the Dioskouri system. Once in the system, they then need to navigate through the planetary wreckage and reaver ships coming and going within this Chaos–touched region.
 
-25
-
 <!-- page 27 -->
 
 ## TRAVELLING
@@ -506,8 +466,6 @@ Once the Explorers are ready to move on to Iniquity, they need to make all the n
 #### SKAR’S PLAN
 
 Up to this point, Skar may not have yet revealed everything to the Explorers regarding the plan to raid the Vault of Secrets. If he has yet to do so, when the Explorers are preparing to make warp transit, he chooses to let them in on the rest of his plan. Of course, the Explorers are welcome to come up with their own plans for getting to the Citadel of Skulls—and Skar welcomes any other ideas. Once the Explorers translate to the edge of the Dioskouri System, Skar tells them that Iniquity doesn’t have any orbital defences that most “civilised” worlds have. Instead, Vall relies upon the system’s myriad of crushed worlds and debris to shield his moon from attack. His ships, often called the Wolfpack, come and go whenever they please, and there are often several vessels in orbit around Iniquity at any given time. As the Dioskouri System is blanketed in intense radiation from the black hole that is slowly destroying the system, long–range vox is impossible to use—likewise, it makes using techno–arcane devices like teleportariums difficult at best (see below). Ships’ augurs and weapons are similarly affected, as are less–protected systems. Skar insists that the best way to avoid detection once they get into the system is to pose as a pirate reaver ship and make for the gas giant around which Iniquity orbits. Once they secure a high orbit, they can slip in undetected in a guncutter or similar craft. As Skar has never been to the Citadel except by shuttle craft, he has only a general idea of the route they should take. This is a fact he reveals to the Explorers after they are underway. Skar suggests that the Explorers set down outside a settlement he knows of that caters to the likes of pirates and raiders. The settlement, known as “Perdition” is roughly three to four days on foot away from the dread Citadel. It is a den of villainy, and those who dare brave setting foot within had best be prepared to deal with such. Skar proposes that the Explorers try and locate a proper guide in Perdition—he knows that there were several the last time he visited the town, as they serve the local tribes crossing the blasted wastes of the moon. He seems to recall that one or two of the routes passed close to the Citadel of Skulls, and intends to use them. Iniquity is an unpleasant world that’s not only home to bands of blood–thirsty pirates, but also the broken and craggy terrain is difficult to navigate. Additionally, the lands are tainted by Chaos, and while not a true daemon–world, the moon is host to a wide variety of Chaos–bred creatures. Once they secure the entry to the Citadel and defeat any guards or creatures along
-
-26
 
 the way, Skar hopes to lead the Explorers to the location of the Vault of Secrets—a place he has only seen once in all his visits to the Citadel. Skar tells the Explorers that Vall has a hag who guards the Vault. Known as the “Archivist.” It is she who oversees and catalogues all the arcane knowledge and items within. Again, how much or how little of this information Skar chooses to share with the Explorers is up to the GM.
 
@@ -555,8 +513,6 @@ The moments tick by after your emergence from the warp. The various augurs of yo
 
 As mentioned previously, the moon of Iniquity is a world touched by Chaos. Vall sacrifices hundreds regularly to appease the capricious Chaos lords he is in league with. The psychic screams of all of these damned souls has created a unique phenomenon on Iniquity: a short– ranged (but potent) warp beacon. However, all of this psychic activity blots out the true Astronomican (if it can be found this far
 
-27
-
 <!-- page 29 -->
 
 #### EFFECTS OF THE DIOSKOURI SYSTEM
@@ -564,8 +520,6 @@ As mentioned previously, the moon of Iniquity is a world touched by Chaos. Vall 
 Aside from the debris swirling around the system ready to tear apart any ship at a moment’s notice, the Dioskouri System is virtually blanketed in radiation of one kind or another. Starship hulls, by design, are capable of blocking out the worst of the radiation. However, many of the vessel’s sensitive systems are affected. Additionally, anyone venturing out in anything less than a shuttle or guncutter risks severe radiation exposure and eventual death (armoured space suits may provide some protection, as determined by the GM). The radiation reduces the Detection Rating of all vessels by half their value (round up), and any Tests using the vessel’s augur arrays are two steps more difficult. Additionally, ranges for macrobatteries and lances are likewise reduced by half. Long–range vox transmissions are impossible (anything over 5 VUs) and teleportation will be difficult at best (see page 33 for using teleportariums in this adventure). Ships making a Silent Running Manoeuvre gain a +30 bonus to their Manoeuvre Tests.
 
 out into the Halo Stars) once a vessel is within the bounds of the Dioskouri System, making it difficult (if not impossible) to locate. The beacon itself helps those who are attuned to it to navigate through the treacherous system and damns those who are unable to sense its presence by blocking out the Astronomican’s signal. Navigating the Dioskouri System is perilous, due not only to the clouding of the Astronomican, but also because the system is literally swirling with so much debris and hidden hazards. Catastrophe is nearly assured—despite being able to lock on to the dread beacon of psychic screams. As they pass through the Dioskouri system, the Explorers see that most of the planets have been shattered; their debris being inexorably drawn into the waiting maw of the massive maelstrom at the centre of the system. The Dioskouri System also hosts several gas giants. However, all but one of them is distorted in one way or another due to the intense gravity of the black hole. The ones closest to the black hole appear lopsided and egg– shaped—the hungry maw beyond drawing off their gasses and vital atmospheres. Getting to Iniquity once the Explorers have arrived in the system is a huge undertaking, as the Explorers’ vessel braves gravity tides, radiation flares, spinning chunks of planetary remnants, asteroid swarms, and other celestial hazards. In addition, the intense gravity of the maelstrom disrupts most of the augur arrays, worsening the closer they get. Skar could provide some assistance in this regard. His knowledge of the system and its hazards far outstrips that of everyone else on board, and he states, “It is neither easy nor simple. But it can be done—provided you listen to me.”
-
-28
 
 #### NAVIGATING TO INIQUITY
 
@@ -607,8 +561,6 @@ Jets of ionised gas float through the Dioskouri System like ribbons or streamers
 
 Over the centuries since this system was corrupted by Chaos, numerous vessels have tried to make their way to Iniquity— either to present themselves to Karrad Vall or to attack him. Most fail in this endeavour, but a few manage to make it through. The remnants of those who have failed drift about the stellar void until they are either pummelled by the drifting debris, stripped for any useful components, or succumb to the maelstrom. The danger these space hulks present are left up to the GM. They could simply present a collision hazard, or they could be infested with something far worse. Sometimes they are volatile— their reactors waiting for the right moment to detonate. In some cases, they may have valuable components and supplies that may be crucial for the Explorers to conduct emergency repairs to their damaged vessel. The Explorers may discover survivors—and they aren’t entirely grateful at being “rescued.” Many have gone mad due to the trauma and conditions that they have endured; others may become hysterical or catatonic. Regardless, the GM should feel free to reward the Explorers with additional bonus Achievement Points for rescuing any survivors of these derelicts.
 
-29
-
 <!-- page 31 -->
 
 #### Ice Cloud
@@ -622,8 +574,6 @@ This encounter is mandatory, and occurs shortly after the Explorers enter the Di
 Your vessel has managed to gather what little information it can about the space surrounding it. Intense radiation blankets the entire region, preventing your augurs from scanning beyond a limited range. From what you can see the entire system is in tatters; chunks of rock and ice swirl about with debris from other vessels that made the attempt to enter this system. Suddenly, klaxons begin to wail. Servitors in their sockets begin to transmit data to the command plinth, generating a hololithic image of a vessel that has suddenly appeared in close range. Your vox officers indicate that the ship is hailing you, but augurs insist the vessel is armed with its weapons bays locked open.
 
 The Explorers have several options at this point: they can answer the hail, ignore it, beat to quarters, or conduct some other action. Skar (if available) states that he knows this vessel. He suggests if the Explorers don’t have a definite plan of action, that he respond to the hail disguised as the vessel’s master—and for the Explorers to follow his lead. Should the Explorers balk at this suggestion, Skar shrugs, unwilling to press the issue. Should the Explorers handle themselves well, he’ll be grudgingly impressed, although if they take significant
-
-30
 
 damage or suffer some other setback in a battle, he’ll be insufferably smug. If they agree to this course of action, read aloud or paraphrase the following:
 
@@ -653,8 +603,6 @@ As your vessel closes in on the gas giant harbouring your goal, you slowly begin
 
 Skar explains that Iniquity has several ramshackle shipyards orbiting the moon; this is where the pirate vessels come to re-arm, refuel, and repair. Forges filled with slaves on the moon below, work night and day to smelt down the raw ores from the
 
-31
-
 <!-- page 33 -->
 
 mines into munitions and parts for Vall’s ever–increasing fleet of raider ships. Skar also mentions that the Citadel itself is protected by an array of void shields and has several defence laser emplacements—making it a formidable target, able to strike back against any attackers who make it that far. Orbiting Iniquity is a shattered moonlet that was once a small satellite of the moon. The Explorers have several options open to them: they can proceed, acting as if they are pirates come to serve under Vall, or they can attempt to hide their vessel within the shattered remnants of Iniquity’s satellite (hoping to avoid detection).
@@ -666,8 +614,6 @@ Once the Explorers have entered orbit around the gas giant protecting the Chaos�
 Closing in on the baleful eye that is Iniquity you see before you a pale and sickly green orb streaked with wisps of thin clouds. Jagged peaks of basalt–black rock stretch up to the storm– wracked sky, and scouring sands shift and blow beneath. Seas of vitriol–green acid dot the landscape, and all around you can make out the played out and abandoned mines that were once the only reason anyone would ever come here. Plumes of thick, dark smoke stretch up to the sky all around, the product of the many forges Karrad Vall uses to build his war machine. However, as you pass into the atmosphere, you can detect something dark and menacing lives here now. Its presence can be felt all around, as if it is watching you. Following the coordinates given to you by the marooned Reaver Drexus Skar, you see that it leads you to a ragged settlement of makeshift buildings, shanties, and worse. Fortunately nothing has locked onto your approach, but you feel apprehensive about leaving your vessel in hiding, without the ability to vox you in an emergency. Your only lifeline to it now lies in the tenuous psychic connection between your Astropaths. Touching down on the packed earth ramp, you say a prayer to the God–Emperor, and make your way off the shuttle.
 
 Before they make their descent to the surface, the Explorers have a choice to make. It would be best if they went in disguised as Chaos pirates, newly vetted and sworn to Karrad Vall’s crusade. They may also decide that disguises are beneath them (or forgo them for some other reason) and choose to go in as who they are: a Rogue Trader and crew. They may devise a cover story for their visit, or they may not. The best course of action would be for the group to disguise themselves, as Skar suggests; the people of Perdition don’t take
-
-32
 
 #### IF SKAR ISN’T PRESENT
 
@@ -703,8 +649,6 @@ Skaarsdelve is where the Explorers can find many illicit and proscribed items an
 
 Using a teleportarium or similar means of transportation is difficult because of the interference of the radiation covering the system. Because a teleportarium is a device that can be easily abused (especially in this adventure), the GM should consider allowing the device to operate reliably only once during this adventure—either the Explorers can use it to get to the surface of Iniquity, or they can use it to get back to their ship. This and several other methods are discussed in more detail on page 150 of the supplement INTO THE STORM. However, the GM doesn’t require that supplement to run this adventure. Likewise, he should be cautious not to deny the Explorers the chance to use this device that they may have obtained in lieu of other options.
 
-33
-
 <!-- page 35 -->
 
 However, one of the best chances the Explorers have of going unnoticed is the shear anarchy of the city, and the teaming masses found there. So long as they are careful and do not draw attention to themselves, they may be able to pass through unnoticed.
@@ -720,8 +664,6 @@ The fighting pits are scattered across the Bazaar and the Manufactora. It is her
 #### The Sanctum of Sin
 
 Located within a cracked blast-bunker deep in the dark heart of the Bazaar, this is a pleasure den where one can find all manner of illicit drugs and company. Everything from obscura to pleasures of the flesh can be had here. A statue of an odd–looking androgynous brass creature that resembles an emaciated goat with large horns dominates the interior. Those who know of such things may make a Challenging (+0) Forbidden Lore (Daemonology) Test to realise that this is one of the many idols crafted in the image of the warp god Slaanesh, the Prince of Pleasure.
-
-34
 
 #### VALL’S DISCOVERY
 
@@ -757,8 +699,6 @@ Jadak is the barman. He’s a self–professed “chemical specialist” as well
 
 This hooded man has rough features and the look of a veteran of countless battles. There’s something about him that doesn’t sit right with you, but for now you’re willing to hear him out. “I understand you are looking for a guide to take you to the Citadel of Skulls, yes? I can take you there, but I wonder why you don’t fly there like the other Reavers do. Perhaps you are afraid, yes? Fear that Vall will wear your skins and eat your eyes, yes? I spit on Vall! My name is Fallon Marquese and I am many things. For you, I am guide and scout...if you can meet my price.”
 
-35
-
 <!-- page 37 -->
 
 #### Hiring Marquese
@@ -768,8 +708,6 @@ Before departing Iniquity, Marquese has one request: that he get his revenge upo
 ## CROSSING INIQUITY
 
 The terrain of Iniquity is very inhospitable. There are lakes of acid, harsh winds, pelting rain, and jagged mountains. On top of all of this, there are some incredibly vicious creatures roaming the countryside—many touched by Chaos. Making their way across the wilderness of Iniquity to the Citadel of Skulls requires the Explorers to make an Exploration Challenge to reach the Citadel. The Challenge is Involved (12), requiring 12 Degrees of Success. With Fallon, each Test the Explorers make to accomplish this challenge gains an additional +10 bonus, representing Fallon’s guidance. The journey should take close to a week in narrative time. If the Explorers are unable to complete the Challenge, failure does not present an insurmountable obstacle. However, it does create challenges and possibly life-threatening dangers. If they fail the Challenge, the GM should have them encounter something from the Iniquity Encounters table—the Explorers have gone astray and run afoul of some of Iniquity’s more dangerous denizens. Once they resolve the encounter, they must undertake a new Challenge, which should require half the previous Challenge’s number of successes to successfully complete (representing the Explorer’s forward progress, even in the face of setback). Should the new Challenge require two or less successes to complete, the GM should simply allow them to reach the Citadel (they’re close enough at that point). The GM should use this opportunity to narrate the scenery and describe the efforts the Explorers make as they trek across the inhospitable wastes of this Chaos–touched moon. As the Explorers make camp at night, he should describe the shadows as deep and taking on sinister shapes (such as claws or eyes), and the Explorers having strange and disturbing nightmares (especially those who have Corruption Points). In addition, even if the trip is going well and the Explorers succeed on their Exploration Challenge handily, the GM may want to throw an encounter at them to drive home the danger found on Iniquity. In this case, the GM might consider giving the Explorers an advantage in the fight.
-
-36
 
 Table 2–2: Iniquity Planet Encounters
 
@@ -797,8 +735,6 @@ The Citadel of Skulls is more than a simple bastion from which Karrad Vall sets 
 
 The Citadel of Skulls is a vast complex that extends high above the ground and deep beneath it. It would be impossible to map every single room and passage the Explorers could encounter. Rather than attempting such an arduous task, a series of encounters is provided to give the GM a toolkit to create his own version of the various levels of the Citadel that he feels are most appropriate for his campaign. Divided into levels, the Citadel encounters provided can be strung together as needed to create a map of the interior of the complex. The GM is also encouraged to create his own encounters as well; ones that are more customised to his group’s play style. A basic map is included in the Appendix to help the GM with visualising the layout of the lower levels to better aid creating the impression of the sprawling levels deep beneath the ground. There is also enough room for the GM to flesh out the more “common” areas of the map with such additions as extra rooms, passages, gantries, and other areas between the encounters. Each encounter has been marked with the appropriate level for which it is suited (from upper to lower levels): Citadel Level, Forge Level, Catacomb Level, and Crypt Level. These are to help guide the GM as to where the encounter is best suited. These encounters can be run in any order the GM feels works best, and should be arranged in the order of the path the Explorers choose to take. It can also be useful for the GM to create a “note-map” of where each encounter was used for reference. The Citadel of Skulls is a strange and twisted place that is the locus of Chaos power on this moon. It’s okay if the map doesn’t make sense to the players—the power of Chaos is unpredictable and ever-changing.
 
-37
-
 <!-- page 39 -->
 
 #### FINDING THE VAULT
@@ -812,8 +748,6 @@ Due to the sheer size and complexity of the Citadel of Skulls, the Explorers may
 #### THE ENCOUNTERS
 
 The possible encounters the Explorers may face are detailed below. These events are not arranged in any particular order, and the GM is free to rearrange them as he sees fit. The GM is welcome to insert “random” encounters that the Explorers may stumble upon as they progress through the Citadel. Keep in mind that the deeper the Explorers go within the Citadel, the less people they encounter. The Explorers find the Catacomb and Crypt Levels virtually devoid of Vall’s guards and minions. Several of these encounters and locations are marked as “mandatory.” These are key to the adventure’s progress and should be run in the order they appear.
-
-38
 
 #### The Access Vent (Special—Mandatory)
 
@@ -849,8 +783,6 @@ From outside the entrance you hear alluring music, soft chimes, and other pleasi
 
 This room is dedicated to the worship of Slaanesh, the Prince of Pleasure. The men and women who are prostrating and debasing themselves around the base of the evil idol are no longer in control of their will, senses, or souls. They have given themselves up to the eternal pleasuretorment of Slaanesh.
 
-39
-
 <!-- page 41 -->
 
 Explorers who enter this room and attempt to interact with the perverted creatures splayed out on the pillows and divans must make a Difficult (–10) Willpower Test. If the Explorer has the Talent Chem Geld or some other ability to resist seduction and/ or daemonic attacks, the Willpower Test automatically succeeds. If the Test fails, the Explorer suffers 1d5 points of Insanity for every Degree of Failure. Additionally, for every 10 Corruption Points the Explorer has, he suffers a –5 penalty to the Willpower Test. The leader of these cultists is a Warp Witch. She tries to seduce the Explorers into joining her perverted coterie of demented Slaanesh worshippers (the Explorers should know better, but if any of them do decide to join in, then they suffer 2d10 Corruption Points). Should the Explorers spurn her, the Warp Witch screams out in anger. Her shouts rally the languid worshippers into action and they attempt to make sacrifices out of the Explorers. In addition to the Warp Witch, there is one worshipper per Explorer, plus an additional 1d5 worshippers who join in. Fighting the worshippers and the Warp Witch has a chance of attracting the Iniquity Militants that guard this level (see above). There is a 30 percent chance of alerting a cadre of guards each round the combat continues. If an Explorer decides to participate in the worship, the Warp Witch may eventually discover their true identities. However, a more pressing issue might be what the Explorer’s fellows think of having an open Slaanesh worshipper in their midst. Aside from fighting off the worshippers and their crazy leader, the Explorers can also attempt to destroy or defile the obscene idol dominating the centre of the room. The idol is made of brass and has 15 Wounds and Armour of 5. Destroying it destroys the Warp Witch outright (if she isn’t already dead), but also alerts any Sisters of the Sybaritic Host (see Catacomb Level for more information)—who come looking to see what’s going on. Should the Explorers decide to wait around in the area after that event is triggered, then two Sisters arrive within 5 minutes to investigate the disturbance. The GM is also welcome to come up with other consequences for destroying the idol (i.e., the Explorers may have to face a Keeper of Secrets that materialises), but they will certainly gain favour with organisations such as the Ecclesiarchy and the Inquisition, once word of their deed becomes known. For the profile of the Warp Witch, see page 374 of the ROGUE TRADER Rulebook. For the worshippers, use the profile for the Slaves on page 59 of this adventure. The GM should arm them with whatever melee weapons he feels is appropriate. Profiles for the Sisters of the Sybaritic Host are on page 63 of this adventure. If the GM wishes, this encounter is an excellent opportunity to provide the group with directions to the Vault (see page 44).
@@ -858,8 +790,6 @@ Explorers who enter this room and attempt to interact with the perverted creatur
 #### Secondary Void Shield Station (Citadel Level)
 
 Protecting the Citadel of Skulls from attack is layer upon layer of void shields. Rooms such as this one control the raising and lowering of the Citadel’s shields. Filled with control and monitoring stations, this room acts as a backup control room in case the primary stations become overloaded or destroyed. Though this room is merely a secondary backup station, the void shields for part of the Citadel can be raised and adjusted from here. Combat servitors guard the sealed, steel pressure doors leading into this room.
-
-40
 
 #### SKAR CUTS LOOSE
 
@@ -885,8 +815,6 @@ This massive room rises up into the heart of the Citadel and forms the psychic b
 
 A strange sound like the tinkling of crystal and the far–off cry of pain draws you to this room. As you approach the open entrance, you can see that a pair of mute servitor guards flank the inside— their features hideously grotesque in nature. In addition, there is a shrill, desperate wailing that seems to permeate the air from the chamber beyond.
 
-41
-
 <!-- page 43 -->
 
 Should the Explorers decide to enter the chamber by defeating the mute servitor guards, read aloud or paraphrase the following:
@@ -894,8 +822,6 @@ Should the Explorers decide to enter the chamber by defeating the mute servitor 
 The expansive chamber echoes with the cries of the damned. As you look on in horror, you see that there are living people (though just barely) somehow pinned to the crystalline walls. The walls pulse in time—like a heartbeat pulsing in its own rhythm—and shafts of blue-black crystal jut out, separating each victim. You see that runnels have been carved into the walls to collect the vital fluids leaking down from the various cuts and incisions made in the hapless victims. This fluid runs into a cylindrical chamber beneath your feet, and flows to form the dreaded eight– pointed star of Chaos. In the centre of the star rests a plinth carved from the same living crystal, surrounded by a group of seven lithe female daemons with flowing black hair and eyes of solid blue. Clearly not mortal, these Daemonettes are adorned in black bodygloves that are marked with blasphemous symbols. From your vantage, they have yet to spot you, but it’s only a matter of time before they do.
 
 Within the Chamber, the Explorers (if they stay long enough) will be able to detect six of the daemonic Sisters of the Sybaritic Host (three are at the bottom with the altar and the rest are at various points throughout the Chamber), and almost a hundred mute servitor guards standing silent as statues until disturbed or called upon. Should the Explorers spend more than a few moments within the Chamber, they will bear witness to one of the most gruesome ceremonies within the Citadel of Skulls. A Sister comes forth to join the group, trailed by a hooded male caught in the iron grip of a pair of servitor guards. Her apron has blood spattered on it, and the male looks dazed and battered. The eight Sisters move to different positions and stand on one of the eight points of the star marked on the floor. They all begin to chant out some arcane ritual. At the climax of the ritual, the unfortunate male is exsanguinated and slain by vicious cuts from the Sisters’ claws, but those with the Psyniscience Skill (or who have psychic ability) will see the man’s screaming and tormented spirit rush up to join the others flitting about within the clouded ceiling. Regardless, witnessing this horrific ritual prompts a Fear (2) Test, and the Explorers gain 1d10 Corruption Points in addition to any other effects of failing the Test. The Explorers need to cross this room using stealth and guile if they are to avoid alerting the hundreds of guards and Sisters within this chamber. Each of the mute servitors is equipped with a nasty-looking chopping sword and a stubby, short-ranged weapon (to avoid damaging any of the sacrifices that are tacked to the walls). However, should the Explorers manage to engage more than one or two of them, there is a chance the attack alerts other guards, which in turn escalates and alerts the Sisters within. Crossing the Chamber, the Explorers need to make their way—via the various stairways carved into the sides of the Chamber—to the lower exits, just above the altar. To do this, each Explorer needs to make an Ordinary (+10) Silent Move Test. Failing the Test means that their actions have somehow alerted one
-
-42
 
 (or more) of the mute servitors. For every Degree of Failure, one servitor has been alerted to their presence. Should the Explorer score three or more Degrees of Failure, they alert one of the Sisters of the Sybaritic Host. Because of the layout of the Chamber and the positioning of the guards and Sisters, there’s a chance that the Explorers may finish off their assailants before others become aware of their intrusion. If an Explorer manages to alert a Sister, the GM should secretly begin tracking the number of combat rounds. On the fifth round of combat, another Sister arrives to deal with the interlopers, with a pair of mute servitor guards. There are many ways of getting through this encounter, even if the Explorers manage to alert the Sisters to their presence. The Daemonettes are arrogant and sure of themselves. They wish to see just how much punishment their victims can endure before putting them out of their misery. To that end, should the guards overwhelm the Explorers, the Sisters attempt to capture them rather than kill them. They drag them to a nearby antechamber, where they conduct all manner of horrific interrogations upon them. Additionally, the Explorers could manage to flee the combat and make a run for the doors leading out of the Chamber. By sealing off the doors, the Explorers create a barricade that takes some time for the Sisters and their guards to get through (depending on how they choose to seal off the doors). This encounter should be tense and present some stressful moments for the Explorers. If they alert the Sisters and their servitor guards, then they have to find a way of dealing with them. The Sisters won’t give up their quarry easily. Also, if the Explorers manage to kill any of the guards without alerting the Sisters, then it’s only a matter of time before their work is discovered and the Sisters set out to locate them. When (and if ) the Explorers are found is something the GM should work out. The profile for the Sisters of the Sybaritic Host are on page 63 of this adventure. For the mute servitor guards, use the profile for the Iniquity–pattern Combat Servitors on page 61 of this adventure, but with the following changes: Weapons: Mono-Greatsword (2d10 R; Pen 2; Unbalanced), Shotgun Pistol (10m; S/–/–; 1d10+4 I; Pen 0; Clip 2; Rld Full; Reliable, Scatter)
 
@@ -929,8 +855,6 @@ The stench of the nearby chamber nearly bowls you over with the reek of human mi
 
 There are additional items of torture within the chamber, but the Explorers may not have time to take it all in without risking the attentions of the tormentors within. It’s obvious after a few moments of study that this room is a torture chamber—and the implements that accompany such a place are scattered throughout the chamber.
 
-43
-
 <!-- page 45 -->
 
 Overseeing the torture are two Daemonettes—Sisters of the Sybaritic Host. Their current victim has expired, but there are several others restrained to the walls opposite the room’s only entrance. Freeing the victims will earn additional Achievement Points towards the adventure’s Endeavour (see page 49). Stats for the Sisters are on page 63.
@@ -946,8 +870,6 @@ This room consists of a single gantry over a virtually bottomless pit. Sitting i
 #### Tunnel Horror Attack (Catacomb Encounter)
 
 The GM can spring this encounter on the Explorers as they are making their way through the ancient and dark tunnels if the Catacomb Level. The Tunnel Horror lays in ambush within a disused drain. It has disguised its “trap door” to appear like the tiles and stones that make up the floor. Spotting the ambush site before it can attack, requires a Hard (–20) Awareness Test. Having additional light sources or a photo-visor adds a +10 bonus to the Test. Success means that the Explorer notices something odd about the floor above the creature’s trap door. However, unless they have some knowledge of how the Tunnel Horror attacks, they may not realise what the odd looking cover signifies. The profile for the Tunnel Horror can be found on page 64 of this adventure.
-
-44
 
 #### THE CRYPTS
 
@@ -971,8 +893,6 @@ This dark, powerful, and terrible creature is Euryale Ceto, better known to the 
 
 knows immediately that they don’t belong here (knowing that only herself, her minions, and Karrad Vall are allowed within). However, she is curious about these intruders; and (if given the chance) attempts to engage them in conversation. This is all a ruse designed to distract the Explorers while her minions move out and attempt to surround them. If allowed to speak with the Explorers, she will ask questions such as why they have come, what they are seeking, and other similar questions. As she is doing this, the Explorers can make a Difficult (–10) Awareness Test. If they succeed on the Test, then they notice that there are other things within the shadows beyond that are moving to surround them... The exact forces facing the Explorers depend on the size of their group. In addition to Ceto, the following forces are present within the Vault at the beginning of this scene: • Vault Guardians (1-2, depending on the number and Rank of the Explorers) • Sorcerers (1-2, depending on the number and Rank of the Explorers) • At the beginning of the second Turn of combat, a group of Khadem (4-6, depending on the number and Rank of the Explorers) arrives via a concealed lift in the rear of the Vault. • There is also an additional Sorcerer and Vault Guardian for every two Explorers in the group (not counting minions and other NPCs). If the Explorers’ group is exceptionally large, or the GM wishes to give the players a bigger challenge, he can bring in additional numbers of Khadem to join the fight.
 
-45
-
 <!-- page 47 -->
 
 When the battle begins, if the Archivist managed to distract the Explorers long enough for her minions to position themselves, the Explorers are facing enemies all around them. Ceto begins at the front of the group, roughly 10 metres away. Her minions all begin at least 10 metres away from the Explorers, with the Sorcerers flanking her (one on each side of the Explorers’ group), and the Vault Guardians coming up from behind the group. Should the Explorers manage to detect what’s going on and act appropriately, then the Sorcerers are within 10 metres of Ceto (one on either side of her) and the Vault Guardians are positioned 4 abreast, directly behind the Explorers. Once combat breaks out, read aloud or paraphrase the following:
@@ -980,8 +900,6 @@ When the battle begins, if the Archivist managed to distract the Explorers long 
 At the sudden hiss of your “host,” you realise that you have been flanked—dark figures can be seen in the gloom beyond. The stacks of artefacts and items within the Vault make it difficult to draw a line of fire without damaging the valuable treasures in the way. As you quickly begin to assess the situation, you hear a mumbled series of phrases come from the figures beside you. With a flash, a scintillating bolt of pink energy zips past your group only to ricochet harmlessly off of a support beam nearby.
 
 As mentioned previously, the stacks and piles make drawing line of sight difficult at best. Any attacks made at a range beyond 5 metres run the risk of hitting and possibly damaging the relics nearby. Any attack made beyond 5 metres imposes an additional –10 penalty to the attack roll. If the attack misses, it strikes one of the piles of items. This has several effects: First, it scatters debris into the air, imposing an additional –5 penalty to attacks made in that direction for the rest of the combat round. Second, it sends the Archivist into a seething frenzy as her carefully arranged treasures become scattered about. Should Ceto witness the destruction of her precious work, she is overcome with rage—imposing a –10 penalty to all of her attack rolls, and Tests that require patience, calm, and focus (such as her spells and powers). The Explorers can also make use of the various items in the Vault as cover and for use in swashbuckling actions as they dispatch their attackers. If the Explorers have brought along bodyguards or any additional troops, these NPCs should be busy taking on the more numerous enemies such as the Khadem. Ceto directs the Vault Guardians and Khadem to close with the Explorers (so as not to damage her precious inventory) while she and her sorcerers fall back to assault the group with soul-searing sorcery. If the Explorers clearly have the upper hand in this battle, Ceto is capable of summoning up additional help in the form of lesser daemons. However, she should only be able to do this once. Profiles for Euryale Ceto can be found on page 55 of this adventure (the profile for Sorcerers can be found on page 58, Vault Guardians can be found on page 57, and the profile for Khadem can be found on page 60 of this adventure).
-
-46
 
 #### CORE COGITATORS
 
@@ -1005,8 +923,6 @@ Clearing the orbital plane of Iniquity, your ship begins the process of securing
 
 Two pirate ships are making their way at full speed in an attempt to intercept the Explorers: the Debaser and the Dark Lancer. Both of these ships are part of Vall’s infamous Wolfpack. Both vessels possess dire reputations, and are not to be underestimated. The GM should give the Explorers time to make plans for their imminent engagement with these vessels. The combat begins with the enemy ships at 15 VUs. This is the final battle of the adventure, and it’s one that the Explorers should walk away from, but only just. The trio of vessels exchange fire across the vastness of space. In the event that it appears the Explorers are able to take on these two ships without much difficulty (if, for example, their ship
 
-47
-
 <!-- page 49 -->
 
 hopelessly outclasses the pirates), then the GM should feel free to introduce extra vessels. These can be identical to the ones the Explorers are already duelling with, or they can be different ones the GM pulls from one of the myriad ROGUE TRADER sourcebooks. If the Explorers’ ship is reduced to half its starting Hull Integrity, the GM should read aloud or paraphrase the following:
@@ -1014,8 +930,6 @@ hopelessly outclasses the pirates), then the GM should feel free to introduce ex
 Munitions fire rocks the command deck, and the grating under your feet sways. Gouts of flame and smoke billow out from destroyed consoles around you. Damage control parties struggle to extinguish the fires raging throughout the ship. The secondary officers manning the weapons consoles turn to shout out something, but then the entire bridge is swathed in darkness. All major systems have gone offline and within moments only emergency lighting comes on. You gaze out the vista panels beyond and see that your enemies are making turns that will put your vessel back into their sights within minutes.
 
 What exactly happens to the Explorers’ vessel is entirely dependent upon several factors. If they managed to secure the core cogitator from the Gaunt Triumph, then the damage they have suffered has damaged their own ship’s core cogitator. Although the core cogitator, the soul of their vessel, can be repaired by a Mechanicus Forge, such a feat is beyond their resources. However, they have another option available to them—the Gaunt Triumph’s core cogitator, which seems fully operational. They could temporarily hook up the core cogitator to their vessel and use it to pilot their vessel clear of Iniquity. However, it’s entirely possible that the Explorers decided to leave the core cogitator behind. If this is the case, then the GM has several choices: he can ignore the previous event of the core cogitator blowing out (or have the Explorers direct crews to attempt repairs), or devise some method of getting the core cogitator to the Explorers. Alternatively, if the Explorers have obtained the Cogitator but manage to escape the battle unscathed, the GM can have a lucky hit knock out their own ship’s core cogitator. However, although this may be useful to the final act of the adventure, it is not vital. Therefore, the GM can ignore having this happen if it would seem capricious or too much “GM fiat.” To be clear, the third part of this adventure trilogy can work whether the Explorers use the Gaunt Triumph’s Core Cogitator to escape or not. The goal here is to present them with a devil’s bargain, a risky measure they can undertake because they are desperate. When the battle resumes, the Explorers have their work cut out for them. They cannot manoeuvre, or even translate to warp without the ship’s core cogitator. However, their shields remain intact for the next Strategic Round (30 minutes). In order to connect the core cogitator, the Explorers need to direct the tech-crews. This requires a Difficult (–10) Command Test. The base time to connect the core cogitator and spin up the systems is 3 Strategic Rounds. For every two Degrees of Success scored on the Test, the Explorers can reduce that time by 1 Strategic Round, to a minimum of 1 Strategic Round. Once the Gaunt Triumph’s core cogitator
-
-48
 
 is connected and powered on, read aloud or paraphrase the following:
 
@@ -1039,8 +953,6 @@ OF SKULLS. The events of the adventure conclude with the final battle and explos
 
 At the completion of Act III, the GM should award the following Achievement Points (or subtract from the group’s total): • Hiring Fallon Marquese: –25 • Winning any gambling wager in Perdition: 10 • Succeed in Exploration Challenge to cross Iniquity: 75 • Getting inside Citadel of Skulls: 100 • Rescue any slaves while inside the Citadel: 20 • Set off alarms or otherwise alert Citadel to Explorers’ presence: –50 • Destroy idol of Slaanesh: 25 • Overload Secondary Void Shield Station and/or Genatorium: 100 • Rescue one (or more) victims of the Tormentum: 10 • Cross/Bypass Psychic Beacon Chamber: 50 • Defeat Sisters of Sybaritic Host (per Sister, max 5): 10 (50 max) • Rescue “sacrifice” inside Chamber: 10 • Defeat Vault of Secret’s minions and Archivist: 100 • Capture and retrieve the Gaunt Triumph’s core cogitator: 200 • Forge a Dark Pact, or otherwise ask for Skar’s assistance in final space battle: –100 • Completing adventure: 200
 
-49
-
 <!-- page 51 -->
 
 ## Conclusion T
@@ -1062,8 +974,6 @@ At this point, if he hasn’t already done so, the GM should award the players e
 #### FATE POINTS
 
 At the conclusion of the adventure, the GM should award 1 Fate Point to each of the surviving Explorers for facing such insurmountable odds.
-
-50
 
 #### EXPERIENCE AWARDS
 
@@ -1101,8 +1011,6 @@ OF SKULLS adventure, is a mysterious vault that contains some of the most sought
 
 he Vault is actually several standard cargo and storage modules like those found on many bulk transports and cargo ships. The doors can be set to hermitically seal the contents within, and each has its own separate life-sustainer functions: allowing the temperature, gravity, atmosphere, and a variety of other variables to be set within. However, since the modules have been connected to the Citadel’s power genatorium and machine-spirits for so long, the Vault may no longer have the ability to function on its own. Additionally, Vall and Ceto have modified the modules. Most of these modifications don’t affect the working of the containers. However, there are some—such as the addition of a cargo lift at the far end—that could greatly compromise the function of the Vault as a cargo container.
 
-51
-
 <!-- page 53 -->
 
 ## CONTENTS
@@ -1132,8 +1040,6 @@ There are hundreds, if not thousands of different weapons that can be found thro
 #### ARCHEOTECH ITEMS
 
 Located in different types of sealed storage containers, there are dozens of archeotech items to be found within the Vault. The exact nature of these items is left up to the GM to determine, but each is unique (something like a pair of archeotech pistols) and a fine example of lost and ancient technology.
-
-52
 
 #### FROZEN STASIS TUBE
 
@@ -1181,8 +1087,6 @@ Movement: 3/6/9/18 Wounds: 18 Fate Points: 3 Skills: Awareness (Per), Charm (Fel
 
 Abject Cruelty: Chaos Reaver captains keep their officers and crew in line more through violence and fear than through command and leadership. Aboard a ship under their command, or when directly leading their underlings in battle, a Reaver captain receives a +10 bonus to all Intimidate and Interrogation Tests used against his men. Mutations and Malignancies: Ill-Fortuned, witch-mark (Brand in the shape of the sigil of Slaanesh), baleful aura (see sidebar).
 
-54
-
 Talents: Air of Authority, Basic Weapon Training (Universal), Decadence, Disturbing Voice, Exotic Weapon Training (Ghost Sword), Jaded, Light Sleeper, Melee Weapon Training (Universal), Paranoia, Pistol Weapon Training (Universal), Psy Rating (4), Resistance (Fear), Peer (Criminals, Renegades, Chaos Reavers), Strong Minded, Swift Attack, Touched by the Fates. Disciplines: Telepathy, Telekinesis. Psychic Techniques: Compel, Delude, Dark Curse*, Dominate, Force Bolt, Force Shards, Mind Link, Mind Probe, Mind Scan, Psychic Scream, Sensory Deprivation, Storm of Force, Telekinetic Crush, Telekinetic Shield, Terrify, Tide of Lies*, Warpfire.* Armour: Ragged Hardened Void Suit (Arms 2; Body 2; Head 3; Legs 2). Weapons: Best Craftsmanship Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clp 8; Rld Full; Tearing), Good Craftsmanship Ghost Sword (1d10+7 E; Pen 6; Power Field, Balanced, Additional +5 to Parry). Gear: Respirator, Micro-bead, Dwindling Rations, Chaos Charm. * See the Psykana Malifica section on pages 82-84 of EDGE
 
 OF THE ABYSS.
@@ -1209,8 +1113,6 @@ The hideous mutant known as Euryale Ceto is the keeper of the treasure vaults be
 
 Movement: 4/8/12/24 Wounds: 26 Fate Points: 3 Skills: Awareness (Per), Ciphers (Occult) (Int), Common Lore (Imperium, Koronus Expanse) (Int), Command (Fel), Contortionist (Ag) +20, Deceive (Fel), Dodge (Ag) +20, Forbidden Lore (Cults, Daemonology, Heresy, Psykers, The Warp, Chaos) (Int), Intimidate (S) +20, Invocation (WP) +20, Psyniscience (Per), Scholastic Lore (Occult) (Int), Secret Tongue (Chaos Reavers) (Int), Speak Language (Low Gothic, High Gothic) (Int). Mutations and Malignancies: Fanged, Feels no Pain, Hellspawn, Multiple Arms, Venomous, Witch Mark (Brand in the shape of the sigil of Slaanesh), Worm. Traits: Crawler, Daemonic (TB 8), Fear (2), From Beyond, Dark Sight, Toxic (2d10; Ignores Armour), Improved Natural Weapons, Natural Armour (4), Natural Weapon. Talents: Blademaster, Dark Soul, Fearless, Iron Discipline, † Iron Jaw, Jaded, Lightning Attack, Master Sorcerer, Melee Weapon Training (Universal), Peer (Chaos Reavers), Pistol Weapon Training (Universal), Resistance (Fear, Psychic † Techniques), Sorcerer, Swift Attack, Touched by the Fates. †† Sorcerous Powers: Augury, Compel, Dark Curse , †† Delude, Dominate, Foreshadow, Flesh Warp , In Harm’s Way, Mental Bond, Mind Probe, Psychic Scream, Psycholocation, Psychometry, Puppet Master, Reprogram, †† Sensory Deprivation, Summon Daemon , Telekinetic Crush, †† †† Telekinetic Shield, Terrify, Tide of Lies , Warp Secrets , Walking the Path. Armour: By Natural Armour (Arms 4; Body 4; Legs 4) Weapons: Best Craftsmanship Fractal Blade (1d10+5 R; Pen 7; Power Field, Balanced), Best Craftsmanship Power Sword (1d10+9 E; Pen 5; Power Field, Balanced), Fangs (1d10+6 R; Pen 0). Gear: Sorcerous accoutrement, corrupted tarot. † If the GM has access to the supplement Edge of the Abyss, he can have Ceto possess the abilities of a sorcerer as a means of her accessing her psychic abilities. See the Sorcery section on pages 84-86 of EDGE OF THE ABYSS. If he does not have this supplement, he should treat Ceto as a psyker with a Psy Rating of 4. †† If the GM has access to the supplement EDGE OF THE ABYSS, he can give have Ceto possess the following abilities. See the Psykana Malifica section on pages 82-84 of EDGE OF THE ABYSS.
 
-55
-
 <!-- page 57 -->
 
 #### SLADE MORTIA
@@ -1228,8 +1130,6 @@ Captain of the dreaded cruiser Debaser, Slade Mortia is a man known throughout t
 45 52 40 37 44 40 35 40 37
 
 Movement: 4/8/12/24 Wounds: 18 Fate Points: 3
-
-56
 
 Skills: Awareness (Per), Barter (Fel), Carouse (T) +10, Ciphers (Underworld, Chaos Reaver) (Int), Command (Fel) +10, Common Lore (Imperium, Koronus Expanse, Merchant Underworld) (Int), Deceive (Fel) +10, Dodge (Ag), Forbidden Lore (Chaos, Heresy, Pirates), Intimidate (S) +20, Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +20, Pilot (Space Craft) (Ag) +20, Tech-Use (Int), Speak Language (Low Gothic, Void Cant). Talents: Air of Authority, Basic Weapon Training (Universal), Decadence, Die Hard, Jaded, Last Man Standing, Leap Up, Light Sleeper, Melee Weapon Training (Universal), Paranoia, Peer (Chaos Reavers), Pistol Weapon Training (Universal), Resistance (Fear), Swift Attack, Touched by the Fates. Armour: Best Craftsmanship Light Power Armour (Arms 8; Body 8; Head 8; Legs 8). Weapons: Best Craftsmanship Plasma Pistol (30m; S/2/– ;1d10+6 E; Pen 6; Clp 10; Rld 3 Full; Overheat), Good Craftsmanship Chain Sword (1d10+6 R; Pen 2; Tearing, Balanced), Crux Beam Gun (80m; S/3/–; 2d10+5 E; Pen 6; Clp 25; Rld 4 Full; Scatter). Gear: Chaos charm, corrupted almanac astrae divinitus, dataslate, auto-quill, combi-tool, defaced lord-captain’s baton, micro-bead.
 
@@ -1283,8 +1183,6 @@ These hideous beings are warp-possessed mutants who serve as the personal servan
 
 Movement: 12/24/36/72 Wounds: 30 Skills: Awareness (Per), Climb (S), Concealment (Ag) +10, Contortionist (Ag) +10, Dodge (Ag) +10, Scrutiny (Per), Search (Per), Silent Move (Ag) +20, Tracking (Int) +20. Traits: Crawler, Daemonic, Dark Sight, Fanged, Fear (1), From Beyond, Improved Natural Weapons, Multiple Arms, Natural Armour (5), Natural Weapon (Fangs 1d10+7* R), Unnatural Senses (20m), Unnatural Speed. Talents: Ambidextrous, Blademaster, Blind Fighting, Combat Master, Counter Attack, Double Team, Dual Strike, Fearless, Lightning Attack, Melee Weapon Training (universal), Precise Blow, Rapid Reaction, Swift Attack, True Grit, Two-Weapon Wielder, Wall of Steel. Armour: Natural Armour (Arms 5; Body 5; Head 5; Tail 5). Weapons: Matched set of Best Craftsmanship Daemon Swords (1d10+9 R; Pen 5; Balanced, Warp Weapon). Gear: Chaos charm.
 
-57
-
 <!-- page 59 -->
 
 #### CHAOS SORCERERS
@@ -1300,8 +1198,6 @@ Wholly dedicated both to their mistress Euryale and Slaanesh, these degenerate h
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Climb (S), Common Lore (Imperium, Koronus Expanse) (Int), Concealment (Ag) +10, Contortionist (Ag) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Chaos, Cults, Daemonology, Heresy, Sorcerers, The Warp) (Int) +10, Intimidate (S), Invocation (WP) +20, Psyniscience (Per) +10, Scrutiny (Per), Search (Per), Secret Tongue (Chaos Sorcerers), Silent Move (Ag) +10, Speak Language (High Gothic, Low Gothic). Mutations and Malignancies: Witch Mark (Brand in the shape of the sigil of Slaanesh). Talents: Blind Fighting, Catfall, Dark Soul, Decadence, Heightened Senses (Sight), Fearless, Jaded, Master Sorcerer*, Melee Weapon Training (Universal), Pistol Training (Universal), Peer (Chaos Sorcerers), Resistance (Fear, Psychic Techniques), Sorcerer*, Strong Minded, Swift Attack. Sorcerous Powers: Agonising Grasp**, Force Bolt, Force Shards, Psychic Scream, Telekinetic Crush, Telekinetic Shield, Terrify, Sensory Deprivaion, Storm of Force, Warp Fire**. Armour: By sorcerous power. Weapons: Good Craftsmanship Stub Automatic (30m; S/3/– ; 1d10+3 I; Pen 0; Clip 9; Rld Full), Good Craftsmanship Mono-sword (1d10+3 R; Pen 2; Balanced, Mono). Gear: Chaos Charm. * See the Sorcery section on pages 84-86 of EDGE OF THE ABYSS. ** See the Psykana Malifica section on pages 82-84 of EDGE
 
 OF THE ABYSS.
-
-58
 
 #### CHAOS REAVER
 
@@ -1357,8 +1253,6 @@ Iniquity’s labour force is composed of countless millions of slaves forcibly t
 
 Movement: 2/4/6/12 Wounds: 7 Skills: Awareness (Per), Barter (Fel), Chem-Use (Int), Concealment (Ag), Deceive (Fel), Secret Tongue (Slave Cant) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Labourer). Talents: Basic Weapon Traning (Universal), Jaded, Melee Weapon Training (Universal). Traits: Mutation (see sidebar).
 
-59
-
 <!-- page 61 -->
 
 Gear: Ragged clothing, tools for specific job, chains.
@@ -1378,8 +1272,6 @@ Movement: 3/6/9/18 Wounds: 13 Skills: Awareness (Per), Climb (S), Command (Fel),
 #### KHADEM
 
 The Khadem are those slaves who have been horribly mutated by exposure to the ever-present industrial pollution and radiation found on Iniquity. Thoroughly debased, these unfortunates have been cast out by their enslaved brethren and have regressed mentally to the point where they can do only the most menial of tasks. Khadem are found in the numerous slag heaps, scrap yards, and poison-filled chemical lagoons and holding ponds found around Iniquity’s industrial centres. They are put to work here separating garbage, scavenging, and wading among poisons and pollutants skimming for reclaimable compounds and ores. Physically, their mutations take many diverse forms, but all Khadem tend to have a number of common traits related to the cause of their plight. Thanks to the constant exposure to lethal chemicals, their skin has hardened, and they have grown resistant to most mundane poisons. Their blood has become a toxic soup, it glows green and hisses and steams when exposed to the open air. Their organs have liquefied or taken on other forms to better deal with their toxic blood, and they can vomit a corrosive cocktail of poisonous bile and caustic chemicals in close combat. Khadem are typically encountered in packs or family clans. They are shy and meek, almost childlike, around nonmutants and their overseers, but can be
-
-60
 
 goaded into fits of rage that make them dangerous to those unused to their ways.
 
@@ -1429,8 +1321,6 @@ Among the legion of Chaos followers on Iniquity are quite a few fallen members o
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Chem-Use (Int), Climb (S), Common Lore (Tech) (Int), Deceive (Fel), Evaluate (Int), Forbidden Lore (Adeptus Mechanicus, Archaeotech, Heresy) (Int), Intimidate (S), Medicae (Int) +10, Scholastic Lore (Chymistry, Judgement) (Int) +10, Secret Tongue (Tech) (Int), Speak Language (Low Gothic, Explorator Binary, Techna- Lingua), Tech-Use (Int) +20, Trade (Technomat, Armourer, or Explorator). Talents: Basic Weapon Training (Universal), Luminen Blast (10m; 1d10+3; Causes Fatigue), Master Chiurgeon, Master Enginseer, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Rite of Awe, Rite of Fear, Technical Knock, The Flesh is Weak. Traits: Machine (2). Armour: None (All 2).
 
-61
-
 <!-- page 63 -->
 
 Weapons: Archaeotech Laspistol (90m; S/3/–; 1d10+3 E; Pen 2; Clip 70; Rld Full; Accurate, Reliable), Mono-Knife (5m; 1d5+3 R; Pen 2). Gear: Micro-bead, Mechanicus implants, tattered robes, dataslate, auto-quill, two clips for weapon, corrupt servo-skull.
@@ -1456,8 +1346,6 @@ Movement: — Wounds: 15 Traits: Armour Plated, Auto-Stabilised, Darksight, Mach
 40 — 35 35 48 18 40 30 ––
 
 Movement: 2/4/6/12 Wounds: 8 Skills: Awareness (Per) +10, Dodge (Ag). Talents: Fearless, Swift Attack. Traits: Dark Sight, Flier 20, Improved Natural Weapons, Natural Armour (4), Natural Weapons (Dirty Claws), Size (Scrawny). Armour: Natural (All 4). Weapons: Dirty Claws (1d10+3 I, Toxic).
-
-62
 
 ## BEASTS AND DAEMONS
 
@@ -1495,8 +1383,6 @@ Skills: Awareness (Per) +20. Talents: None. Traits: Daemonic (TB 4), Fear (1), F
 
 The daemons known as the Sisters of the Sybaritic Host are yet another of the wondrous horrors of Slaanesh to be found in Vall’s sanctum. These Daemonettes serve the Faceless Lord as his personal torturers and interrogators, and the keepers of the Beacon of the Damned. The Sisters appear to be handsome young women with flowing black hair and eyes of solid blue. They use their daemonic powers of suggestion to lead pious men astray and cause them to offer up all that they have for the continuing attentions of a Sister. In their torture rooms and dark bowers, they wear tight bodygloves of blasphemous hides with numerous buckles and other ornamentation. Often they will wear a thick, blood-spattered apron as a mark of their position. Along with their wicked daemon blades, the Sisters are proficient with the lash and innumerable ways of extracting information from the recalcitrant.
 
-63
-
 <!-- page 65 -->
 
 #### Sister of the Sybaritic Host Profile
@@ -1518,8 +1404,6 @@ Thermodrakes are highly mutated native lizards that live in and around the poiso
 (8) (6) 35 30 45 50 35 15 40 30 ––
 
 Movement: 6/12/18/36 Wounds: 15 Skills: Awareness (Per) +20. Talents: Deadeye Shot, Fearless, Precise Blow, Sure Strike, Sprint. Mutations and Malignancies: Tox Blood, Corrosive Bile (Caustic Mucous). Traits: Bestial, Brutal Charge, Dark Sight, Improved Natural Weapons, Natural Armour (5), Natural Weapons (Teeth and Claws), Quadruped, Size (Average), Toxic, Unnatural Agility (x2), Unnatural Strength (x2), Unnatural Senses (Smell) (30m). Armour: Thick, squamous hide (5 all).
-
-64
 
 Weapons: Bite (1d10+8 R; Pen 1; Toxic), Claws (1d10+8 R), Caustic Mucous (10m; 1d10+2 E; Tearing). If a Thermodrake makes a successful called shot to a victim’s eyes with its caustic mucous, the victim is blinded for 1d5 rounds per the Blinded rules on page 260 of the ROGUE TRADER
 
@@ -1557,8 +1441,6 @@ These native serpents are one of the more common natural dangers of Iniquity. Co
 
 Movement: 3/6/9/18 Wounds: 35 Skills: Awareness (Per) +20, Concealment (Ag) +20. Traits: Bestial, Crawler, Dark Sight, Natural Armour (4), Improved Natural Weapons, Natural Weapons (Bite), Size (Hulking), Unnatural Strength (x2), Unnatural Senses (Smell) (15m). Armour: Scaly Hide (All 4). Weapons: Bite (1d10 +10 R; Tearing), Constriction (On a successful Grapple Test, the Strangler coils its body around its victim, immobilising and then crushing them to death. This deals 1d10+10 points of Impact damage per round which ignores armour. A victim can attempt to break free with a successful Difficult (–20) Strength Test).
 
-65
-
 <!-- page 67 -->
 
 ## VEHICLES
@@ -1578,8 +1460,6 @@ Spacecraft: This vehicle may exit the atmosphere. While in the atmosphere, it ma
 There are some Inquisitors of the Ordo Malleus who believe that the Chaos Hell Blade (among other designs) is a creation of renegade Tech-Priests upon a corrupted, Traitor Forge world within the Eye of Terror. This planet is named Xana II, and it is speculated that many of the war machines found amongst Chaos forces are produced there. The Chaos Hell Blade is a fast, agile, and well-armed fightercraft piloted by corrupted servitors, cursed souls that have been hard-wired into the cockpit for the rest of their miserable lives. Horrific wails and screams issue forth from the fighter’s narrow profile as it slices through the skies. Type: Flyer Tactical Speed: 30m/25 AUs Cruising Speed: 2,000 kph Manoeuvrability: +15 Structural Integrity: 20 Size: Enormous Armour: Front 20, Side 20, Rear 20 Crew: Pilot Carrying Capacity: None Weapons: Two Pilot-operated Twin-linked Autocannons (Range 300m, Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 200, Twin-linked)
 
 Special Rules Flyer: This aircraft uses aerodynamic principals to stay aloft. When airborne, it must move at
-
-66
 
 least half its cruising speed at all times lest it crash to the ground. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes to the ground. Vector Thrust Engines: The Hell Blade may count as a Skimmer (and follow all the rules for a Skimmer) for up to 2 minutes before it must return to counting as a Flyer. It may do this once every hour.
 
@@ -1617,8 +1497,6 @@ Cargo Hold and Lighter Bay, Augmented Retro-thrusters, Reinforced Interior Bulkh
 
 Hull: Raider Class: Hazeroth class Dimensions: 1.5 km long, 0.4 km abeam approx. Mass: 5.5 megatonnes approx. Crew: 24000 approx. Accel: 5 gravities max sustainable acceleration. Laid down as Precious Gift in M37, the Gift of Despair was initially designed as a fast escort for a powerful Rogue Trader house. A quick and nimble ship with lovely lines, she was taken by pirates within a year of her shakedown cruise and repurposed as a smuggler and blockade runner. She raided throughout the Expanse until purchased by her current captain, the ruthless slaver Captain Darexor. Darexor gutted her, installed slave pens and has used her to brutal effect ever since. It is of note that the Gift is well known to the Adeptus Mechanicus, and the representatives of the Priesthood of Mars have been instructed to keep a watchful eye on her thanks to her curious and ancient systems. Speed: 14 Manoeuvrability: +33 Detection: +22 Armour: 14 Void Shields: 1 Hull Integrity: 32 Morale: 85 Crew Population: 100 Crew Rating: Competent (30) Turret Rating: 1 Weapon Capacity: Dorsal 1, Prow 1
 
-67
-
 <!-- page 69 -->
 
 #### Essential Components
@@ -1649,8 +1527,6 @@ Compartmentalised Cargo Hold, Augmented Retro Thrusters, Micro Laser Defence Gri
 
 Rebellious, Xenophilous • When travelling on Silent Running, all Tests to detect Dark Lancer have their difficulty increased by two degrees • +10 to Emergency Repair Tests • Ignores Critical Hits on a roll of 8+ on 1d10
 
-68
-
 <!-- page 70 -->
 
 Vall, you must think us fools. Would we would just recover such a trinket and give it to you without recompense. Merely locating the Gaunt Triumph cost us far in excess of what your bargained our services for. Fighting through a horde of Ork Freebooterz to get to that region of space was alone enough to inflict costly damage on my vessel.
@@ -1664,8 +1540,6 @@ We have your precious core cogitator.
 Furthermore you owe me for the loss of our Tech-Savant. It’s hard enough keeping a ship in repair out here, with your grip on supplies. I’ve kept Grelorious’s mind and personal data-grafts in storage for you. I don’t know what he took off that piece of rubble, but whatever it was killed him when he interfaced and I’m sure you’re going to want what he knows too. However, the core cogitator seems safe enough once removed from its vessel. I must search his engineering decks to determine what else he might have brought over. If I find it, I’ll make it available to you as well.
 
 So there lies the price. Triple our original estimate. In addition, we require access to your orbital docks to make repairs, and access to the resources of the third moon. Once repairs are under way then we can discuss the hand off.
-
-69
 
 <!-- page 71 -->
 

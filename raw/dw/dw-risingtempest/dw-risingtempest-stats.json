@@ -1,8 +1,8 @@
 {
  "slug": "dw-risingtempest",
  "pages": 142,
- "chars": 628392,
- "avg_chars": 4425,
+ "chars": 627820,
+ "avg_chars": 4421,
  "empty_pages": [
   1,
   61,
@@ -13,8 +13,11 @@
  "glyphs": 674125,
  "dup_dropped": 52483,
  "rotated_dropped": 2405,
+ "table_dropped": 0,
+ "running_dropped": 136,
+ "tables_rendered": 0,
  "lig_joins": 63,
  "dup_ratio": 0.0779,
- "seconds": 82.0,
+ "seconds": 45.1,
  "error": null
 }

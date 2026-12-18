@@ -24,3 +24,7 @@ class: ["Exotic"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 100)

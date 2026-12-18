@@ -21,7 +21,9 @@ class: ["Basic", "Heavy"]
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT intothestorm | 144 | Basic | 120m | S/–/– | 3d10+5 | 6 | 1 | Half | Inaccurate, Unreliable | 15 kg | Very Rare/ Scarce |
 | BC Tome of Blood | 84 | Heavy | 100m | S/–/– | 3D10+3 X | 6 | 2 | 2 Full | Blast (2), Concussive (2), Overheats | 30 kg | Rare |
-| DH2 Enemies Without | 49 | Basic | 150 | S/–/– | 2d10+5 X | 6 | 1 | Half | Blast (2), Inaccurate, Unreliable† | 6 kg | Very Rare |
+| DH2 Enemies Without | 49 | Basic | 150m ※ | S/–/– | 2d10+5 X | 6 | 1 | Half | Blast (2), Inaccurate, Unreliable† | 6 kg | Very Rare |
+
+_※ DH2 Enemies Without p. 49: Range printed as “150”, corrected to “150m” (printing error)._
 
 ## Description
 

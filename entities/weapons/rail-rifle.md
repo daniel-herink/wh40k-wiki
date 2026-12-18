@@ -30,3 +30,5 @@ _No description in source._
 ## Category notes
 
 **Rail Weapons** (RT taucharacterguide, p. 29): Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl projectiles at incredible velocities. Numerous variants on this technology exist, but the two most common are the rail rifle, carried by Tau Pathfinders and sniper drones, and the heavy rail rifle mounted on Broadside Battlesuits. The rail rifle is deployed as a sniper weapon and is capable of killing even large creatures like Ogryns and Tyranid Warriors in a single shot.
+
+**Rail Weapons** (RT Twilight Crusade, p. 114): Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl a projectile at incredible velocities.

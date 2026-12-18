@@ -17,7 +17,9 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Basic | 60m | 1/3/5 | 1d10+5 E | 6 | 40 | 5 Full | Overheat | 20 kg | Extremely Rare |
+| RT intothestorm | 114 | Basic | 60m | S/3/5 ※ | 1d10+5 E | 6 | 40 | 5 Full | Overheat | 20 kg | Extremely Rare |
+
+_※ RT intothestorm p. 114: RoF printed as “1/3/5”, corrected to “S/3/5” (printing error)._
 
 ## Description
 

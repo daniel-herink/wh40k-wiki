@@ -1,8 +1,8 @@
 {
  "slug": "dh2-enemies-without-character-creation-supplement",
  "pages": 8,
- "chars": 19624,
- "avg_chars": 2453,
+ "chars": 19330,
+ "avg_chars": 2416,
  "empty_pages": [
   1
  ],
@@ -10,8 +10,11 @@
  "glyphs": 18849,
  "dup_dropped": 0,
  "rotated_dropped": 0,
+ "table_dropped": 0,
+ "running_dropped": 6,
+ "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.7,
+ "seconds": 2.1,
  "error": null
 }

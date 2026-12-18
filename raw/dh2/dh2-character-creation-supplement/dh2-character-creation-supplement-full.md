@@ -135,8 +135,6 @@ One 300 xp 450 xp 600 xp
 
 Zero 600 xp 900 xp 1,200 xp
 
-3 Character Creation Supplement
-
 <!-- page 4 -->
 
 ## Fleshing out an Acolyte
@@ -189,8 +187,6 @@ d100 Roll Description Male Female Description Male Female
 
 91–100 Abundant 1.65m/85kg 1.55/75kg Spindly 2.10m/75kg 1.95m/70kg
 
-4 Character Creation Supplement
-
 <!-- page 5 -->
 
 ### Age
@@ -216,8 +212,6 @@ Old One Mature Methuselah 71–80 Prime (30+1d10) Adult (25+1d10) Vital (25+1d10
 Old One Venerated Methuselah 81–90 Authority (40+1d10) Adult (25+1d10) Elder (50+1d10) (25+1d10) (45+1d10) (50+1d10)
 
 Old One Venerated Methuselah 91–100 Authority (40+1d10) Old Timer (35+1d10) Elder (50+1d10) (25+1d10) (45+1d10) (50+1d10)
-
-5 Character Creation Supplement
 
 <!-- page 6 -->
 
@@ -261,8 +255,6 @@ d100 Roll Skin Hair Eyes Skin Hair Eyes
 
 91–100 Freckled Russet Emerald Milky Auburn Violet
 
-6 Character Creation Supplement
-
 <!-- page 7 -->
 
 ### Physical Quirks
@@ -303,8 +295,6 @@ Discoloured Mismatched 91–96 Thick Jaw Slouched Gait Chemical Smell Broad Shou
 
 97–100 Roll twice on the chart, applying both results
 
-7 Character Creation Supplement
-
 <!-- page 8 -->
 
 ### Homeworld Superstitions
@@ -335,8 +325,6 @@ Living Record: Each victory must be recorded; scarred inscriptions and tattoos e
 
 Sacred Ground: Distance from the living earth upsets the natural balance; time spent not in contact with a world is 91–100 ill-omened and unnatural.
 
-8 Character Creation Supplement
-
 <!-- page 9 -->
 
 ### Forge World Cants
@@ -362,8 +350,6 @@ Tapping for Blessing: A machine spirit that is acknowledged is one that responds
 Honour the Metal: No machine should fall forgotten; whenever a stray part or shard is found left in the dirt, raise it 81–90 up and place it in a prominent spot to honour its service.
 
 Abhor the Natural: The flesh is best serviced with machine-blessed meals; avoid food and drink that have not been 91–100 properly rendered and processed.
-
-9 Character Creation Supplement
 
 <!-- page 10 -->
 
@@ -415,8 +401,6 @@ Hive and Skin: Make the hive part of the flesh, and honour its spirit; always ru
 
 Solitude is Golden: For the crowded masses, the smallest measure of privacy is priceless; seclusion should be 91–100 respected and honoured.
 
-10 Character Creation Supplement
-
 <!-- page 11 -->
 
 ### Shrine World Mores
@@ -466,8 +450,6 @@ Lucky Rub: If offered real meat, first rub it up and down twice against a wall o
 Knocking Shells: Before loading a weapon, bounce three shells off the ceiling. If all are caught in one hand, the clip 81–90 becomes lucky.
 
 Ebon Offerings: To remove poor fortune, venture to the under-decks and throw a day's rations into the darkness. If 91–100 no impact is heard, good luck is certain to return.
-
-11 Character Creation Supplement
 
 <!-- page 12 -->
 
@@ -521,8 +503,6 @@ d100 Roll Feral World Forge World Highborn
 
 96–100 Dried Frog Cracked Gunsight Vial of Blessed Water
 
-12 Character Creation Supplement
-
 <!-- page 13 -->
 
 ### Home World Mementos (continued)
@@ -568,8 +548,6 @@ d100 Roll Hive World Shrine World Voidborn
 91–95 Tube of Grease Fragment from Statue Polished Coral Icon
 
 96–100 Fancy Vest Carved Animal Tooth Whittling Knife
-
-13 Character Creation Supplement
 
 <!-- page 14 -->
 
@@ -623,8 +601,6 @@ d100 Roll Adeptus Administratum Adeptus Arbites Adeptus Astra Telepathica
 
 96–100 Blank Velum Folio Amasec Bottle Top Chipped Pearl
 
-14 Character Creation Supplement
-
 <!-- page 15 -->
 
 ### Background Mementos (continued)
@@ -670,5 +646,3 @@ Scorched Fragment 86–90 Fragment of Stained Glass Dented Belt Buckle Badly For
 Finger Bone Sliver of Silver in 91–95 Form 4111-JUN-555 Bag of Dust (possibly yours?) Plasteel Disc
 
 Burnt and Cracked 96–100 Metal Carbon Rod (3cm) Burned Feather Quill Plasteel Toothpick Commendation Medal
-
-15 Character Creation Supplement

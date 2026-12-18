@@ -26,3 +26,5 @@ class: ["Basic"]
 Based off the same plasma pulse generation technology as the pulse rifle and its associated variants, the burst cannon is a multi-barrel assault weapon capable of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the relatively short range of this gun is outweighed by its capacity to inflict massive casualties on lighter armoured troops.
 
 _Source: RT taucharacterguide, p. 37_
+
+Same text in: RT Twilight Crusade p. 77.

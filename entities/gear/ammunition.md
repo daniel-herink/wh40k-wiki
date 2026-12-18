@@ -984,7 +984,7 @@ _Source: RT faithandcoin, p. 94_
 
 ### Description
 
-Designed speciically for the Purgatus Crossbow, each handcrafted stake features runes and wards that afect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the Sanctiied quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
+Designed specifically for the Purgatus Crossbow, each handcrafted stake features runes and wards that affect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the Sanctified quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
@@ -1020,7 +1020,7 @@ _Source: RT faithandcoin, p. 94_
 
 ### Description
 
-This specialised ammunition covers a broad spectrum of types, often handmade. Examples include shells laced with psychoconductive ilaments, promethium puriied through blessings and infusions of sacred oils, and arrowheads covered in microscopic etchings of warding and devotion. Effect: A weapon using this type of fuel or ammunition gains the Sanctiied quality. Used With: Bows, Crossbows, Flame, Solid Projectile weapons.
+This specialised ammunition covers a broad spectrum of types, often handmade. Examples include shells laced with psychoconductive filaments, promethium purified through blessings and infusions of sacred oils, and arrowheads covered in microscopic etchings of warding and devotion. Effect: A weapon using this type of fuel or ammunition gains the Sanctified quality. Used With: Bows, Crossbows, Flame, Solid Projectile weapons.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
@@ -1087,7 +1087,7 @@ _Source: OW Shield of Humanity, p. 130_
 
 ### Description
 
-Not nearly as potent as Purgatus stakes, these bolts still make a mockery of those who gain strength from the Warp. Effect: A weapon using silver stakes gains the Sanctiied quality and inlicts an additional 1d10 damage against targets with the Daemonic or Psyker trait. Used With: Crossbows.
+Not nearly as potent as Purgatus stakes, these bolts still make a mockery of those who gain strength from the Warp. Effect: A weapon using silver stakes gains the Sanctified quality and inflicts an additional 1d10 damage against targets with the Daemonic or Psyker trait. Used With: Crossbows.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
@@ -1190,7 +1190,7 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
 ### Description
 
-Another attempt by the Tech-Adepts of Core Theta to marry more advanced technology with the primitive nature of crossbows, these bolts embed several micro-electrical capacitors within a tungsten tip, creating a non-lethal charge designed to incapacitate anything up to a grox in size. Effect: A weapon using shock bolts gains the Shocking quality. In addition, if the target fails its Toughness test from the Shocking efect by three or more degrees, it becomes Unconscious instead of Stunned for a number of rounds equal to his degrees of failure.. Used With: Crossbows.
+Another attempt by the Tech-Adepts of Core Theta to marry more advanced technology with the primitive nature of crossbows, these bolts embed several micro-electrical capacitors within a tungsten tip, creating a non-lethal charge designed to incapacitate anything up to a grox in size. Effect: A weapon using shock bolts gains the Shocking quality. In addition, if the target fails its Toughness test from the Shocking effect by three or more degrees, it becomes Unconscious instead of Stunned for a number of rounds equal to his degrees of failure.. Used With: Crossbows.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 
@@ -1272,7 +1272,7 @@ _No description in source._
 
 ### Description
 
-Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the inefectiveness of low-tech weapons against armour by itting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that sufer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
+Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the inefectiveness of low-tech weapons against armour by itting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that suffer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
 
@@ -1284,7 +1284,7 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
 
 ### Description
 
-A cruel device intended to cause maximum lingering damage, a shard bolt is made of a brittle metal that breaks apart after penetration. These shards twist further into the victim’s lesh and are excruciating to remove. Effect: A weapon using shard bolt ammunition gains the Crippling (2) quality. Used With: Crossbows.
+A cruel device intended to cause maximum lingering damage, a shard bolt is made of a brittle metal that breaks apart after penetration. These shards twist further into the victim’s flesh and are excruciating to remove. Effect: A weapon using shard bolt ammunition gains the Crippling (2) quality. Used With: Crossbows.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 

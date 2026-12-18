@@ -29,7 +29,7 @@ _Source: RT faithandcoin, p. 90_
 
 ### Dark Heresy (2nd ed.)
 
-Said to contain fragments of the Emperor’s armour, this highly ornate shield is unique to the Adepta Sororitas. It can turn aside even the greatest of blows and has saved the lives of many Sisters. The Praesidium Protectiva adds +4 AP to the body and the arm holding the device, and also acts as a force ield with a protection rating of 35. It is only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire this item.
+Said to contain fragments of the Emperor’s armour, this highly ornate shield is unique to the Adepta Sororitas. It can turn aside even the greatest of blows and has saved the lives of many Sisters. The Praesidium Protectiva adds +4 AP to the body and the arm holding the device, and also acts as a force field with a protection rating of 35. It is only available to Acolytes with the Adepta Sororitas background—those without it must provide a rationale to their GM when attempting to acquire this item.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
 

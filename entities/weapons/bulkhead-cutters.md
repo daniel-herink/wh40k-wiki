@@ -26,3 +26,8 @@ class: ["Melee"]
 Class: Exotic (Bulkhead Cutter) As the name suggests, these are designed to rip open tough metal bulkheads and deck plating. They consist of an elaborate harness with a huge row of mechanical teeth running along the forearm and extending roughly 30 centimetres outwards. Often a torso support is also worn to make operating this heavy and cumbersome device easier for extended durations. As one can imagine, they can serve as intimidating combat weapons as well.
 
 _Source: DH1 The Inquisitor's Handbook, p. 163_
+
+## Table notes
+
+- † Two hands required. (DH1 The Inquisitor's Handbook, p. 164)
+- † This weapon requires two hands to use. (DH1 The Inquisitor's Handbook, p. 255)

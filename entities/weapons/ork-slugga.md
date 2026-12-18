@@ -24,3 +24,7 @@ class: ["Pistol"]
 This is the standard Ork pistol weapon—a heavy calibre slugthrower. It is often also used as a melee weapon or even thrown at the enemy after running out of ammunition.
 
 _Source: RT Core Rulebook, p. 130_
+
+## Table notes
+
+- † For some unknown reason, this weapon is not Unreliable when fired by an Ork. (RT Core Rulebook, p. 129)

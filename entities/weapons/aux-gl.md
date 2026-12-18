@@ -24,3 +24,8 @@ class: ["Basic"]
 ## Description
 
 _No description in source._
+
+## Table notes
+
+- † Damage, Penetration, and Special Qualities are determined by the ammunition (e.g. the grenade or missile) fired. (DH1 The Inquisitor's Handbook, p. 178)
+- † Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired. (DH1 The Inquisitor's Handbook, p. 252)

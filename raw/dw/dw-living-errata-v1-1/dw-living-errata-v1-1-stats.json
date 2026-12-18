@@ -1,8 +1,8 @@
 {
  "slug": "dw-living-errata-v1-1",
  "pages": 14,
- "chars": 57282,
- "avg_chars": 4091,
+ "chars": 57670,
+ "avg_chars": 4119,
  "empty_pages": [
   1
  ],
@@ -10,10 +10,11 @@
  "glyphs": 50996,
  "dup_dropped": 0,
  "rotated_dropped": 312,
- "table_dropped": 7917,
+ "table_dropped": 7796,
+ "running_dropped": 13,
  "tables_rendered": 9,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 3.2,
+ "seconds": 2.6,
  "error": null
 }

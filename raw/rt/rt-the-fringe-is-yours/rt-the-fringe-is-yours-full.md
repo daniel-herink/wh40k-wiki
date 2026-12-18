@@ -43,8 +43,6 @@ Imperial Knights 84 Knight Equipment 101 Knight Questoris 102
 
 Custom Drone Creation 108 Alien Menagerie 112 Battle Automata 115 Esoteric Armaments 124 Custom Gear Creation 136 New Vehicles 141 Custom Vehicle Creation 151 New Ship Components 153 Custom Ship Creation 156
 
-1
-
 <!-- page 3 -->
 
 ## INTRODUCTION
@@ -67,11 +65,9 @@ The book continues with notes on the newest restoration to the 40k universe – 
 
 Finally, the book contains general features commonly requested, such as custom drone creation rules, and new bits of gear that will improve your Xenos experience.
 
-2
-
 <!-- page 4 -->
 
-3
+
 
 <!-- page 5 -->
 
@@ -101,8 +97,6 @@ This character is a member of an alien species that is viewed with a mixture of 
 
 The character suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos player characters aboard a ship reduces its Morale by 2.
 
-4
-
 <!-- page 6 -->
 
 ## The Harlequins
@@ -131,8 +125,6 @@ The Dance begins as nine troupers dance the part of the old race, while three Av
 
 Older reports state the dance ends unresolved, but newer ones show the Laughing God making a grand flourish upon Slaanesh. Slaanesh overpowers him, but behind him stands the dark lurking figure of Ynnead, the god of death, in the perfect position for a backstab. The dance then ends.
 
-5
-
 <!-- page 7 -->
 
 The Aeldari Harlequin was chosen by popular demand to feature in this book. Their presence on the battlefield heralds great fortune or woe, and it is a canny Rogue Trader who will adjust events in his favor to ensure a Harlequin that accompanies him brings the best luck possible. Between the shattered remnants of the Craftworld Kionash, to the many portals to the Dark City, it is relatively easy to fit your Harlequin into the Eastern Fringe.
@@ -156,8 +148,6 @@ Portraying cruel and macabre personalities, these villainous antagonists delight
 #### TWILIGHT
 
 Standing on the threshold between life and death, the Players of Twilight maintain the natural order, maintaining the cycle of transition. Guardians: The Harlequin improves ONE of the following Characteristic Bonuses by 5: Ballistic Skill, Toughness, Intelligence Twilight Falls: When the Harlequin performs the Charge action, or was the subject of a Charge action, he may perform an extra attack in melee combat, stacking with talents that grant additional attacks, during his subsequent round. At Rank 5 and above, the Harlequin retains this additional attack throughout the encounter, gaining an additional attack every time he charges or was charged during the round. Player of the Twilight: When an ally or opponent spends a Fate Point for any reason, roll 1d10. On a
-
-6
 
 <!-- page 8 -->
 
@@ -213,8 +203,6 @@ When performing any type of movement action or charge, Harlequins may move an ad
 
 CEGORACH’S JEST A Harlequin may make the Disengage Action as a
 
-7
-
 <!-- page 9 -->
 
 Half Action, and may perform a full move rather than a half move as part of the Action. If they spend a Fate Point as part of the action, they may then perform a Ranged Attack action of their choice, but only against the enemy they Disengaged from.
@@ -265,8 +253,6 @@ The Harlequin has reached the point where the influence of the Laughing God can 
 
 The Harlequin may use the Swift Attack and Lightning Attack actions as a Half Action, or as part of a Charge Action.
 
-8
-
 <!-- page 10 -->
 
 ## Aeldari Harlequin
@@ -293,8 +279,6 @@ Starting Gear: Holo-suit, Flip Belt, Best Craftsmanship Shuriken Pistol or commo
 
 Note: The Aeldari Harlequin starts with a flip belt. There are two versions – one that gives a +30 to all Agility based tests, and one that simply rerolls failed dodge tests. It is up to the GM which one they wish to allow.
 
-9
-
 <!-- page 11 -->
 
 ### Rank 1 Harlequin Advances
@@ -304,8 +288,6 @@ Advance Cost Type Prerequisites Common Lore (Your Sector Here) 100 Skill Literac
 ### Rank 2 Harlequin Advances
 
 Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Acrobatics +10 200 Skill Acrobatics Charm +10 200 Skill Charm Contortionist +10 200 Skill Contortionist Dodge +10 200 Skill Dodge Literacy +10 200 Skill Literacy Perform (Player’s Choice) +10 200 Skill Perform (Player’s Choice) Blather 200 Skill Gamble 200 Skill Deceive 200 Skill Inquiry 200 Skill Navigate (Webway) 200 Skill Double Team 200 Talent Rapid Reaction 200 Talent Ag 40 Sound Constitution 200 Talent Furious Assault 500 Talent Assassin Strike 500 Talent Ag 40, Acrobatics Basic Weapon Training (Universal) 500 Talent Cegorach’s Jest 500 Talent Murderous Spectacle 500 Talent
-
-10
 
 <!-- page 12 -->
 
@@ -317,8 +299,6 @@ Advance Cost Type Prerequisites Acrobatics +20 200 Skill Acrobatics +10 Awarenes
 
 Advance Cost Type Prerequisites Barter +20 200 Skill Barter +10 Blather +20 200 Skill Blather +10 Charm +20 200 Skill Charm +10 Forbidden Lore (Black Library) + 20 200 Skill Forbidden Lore (Black Library) + 10 Gamble +10 200 Skill Gamble Deceive +10 200 Skill Deceive Inquiry +10 200 Skill Inquiry Disguise 200 Skill Shadowing 200 Skill Silent Move 200 Skill Tech Use 200 Skill Combat Master 200 Talent Dual Strike 200 Talent Ag 40, Two Weapon Wielder Peer (Anhrathe Corsairs) 200 Talent Whispers 200 Talent Int 40, Fel 30 Sound Constitution 300 Talent Lightning Reflexes 500 Talent Sidearm 500 Talent Swift Attack 500 Talent Unnatural Fellowship x2 500 Talent Prismatic Blur 500 Talent
 
-11
-
 <!-- page 13 -->
 
 ### Rank 5 Harlequin Advances
@@ -329,8 +309,6 @@ Advance Cost Type Prerequisites Common Lore (Your Sector Here) +20 200 Skill Com
 
 Advance Cost Type Prerequisites Navigate (Webway) +20 200 Skill Navigate (Webway) +10 Shadowing +20 200 Skill Shadowing +10 Silent Move +20 200 Skill Silent Move +10 Carouse +10 200 Skill Carouse Concealment +10 200 Skill Concealment Pilot (Skimmer) +10 200 Skill Pilot (Skimmer) Sleight of Hand +10 200 Skill Sleight of Hand Command 200 Skill Intimidate 200 Skill Scrutiny 200 Skill Mimic 200 Talent Resistance (Psychic Powers) 200 Talent Sound Constitution 300 Talent Master Orator 500 Talent Fel 30 Crushing Blow 500 Talent S40 Lightning Attack 500 Talent Blademaster 500 Talent WS30, Melee Weapon Training Avatar 800 Talent Heroes’ Path 500 Talent
 
-12
-
 <!-- page 14 -->
 
 ### Rank 7 Harlequin Advances
@@ -340,8 +318,6 @@ Advance Cost Type Prerequisites Carouse +20 200 Skill Carouse +10 Concealment +2
 ### Rank 8 Harlequin Advances
 
 Advance Cost Type Prerequisites Command +20 200 Skill Command +10 Intimidate +20 200 Skill Intimidate +10 Scrutiny +20 200 Skill Scrutiny +10 Evaluate +10 200 Skill Evaluate Medicae +10 200 Skill Medicae Security +10 200 Skill Security Search 200 Skill Survival 200 Skill Sound Constitution 300 Talent Mighty Shot 500 Talent Good Reputation (Any) x2 500 Talent Strong Minded 500 Talent WP 30, Resistance (Psychic Techniques) Preternatural Speed 800 Talent The Laughing God’s Blessing 800 Talent Unnatural Agility x3 1000 Talent
-
-13
 
 <!-- page 15 -->
 
@@ -362,8 +338,6 @@ Vaul cannot fulfill the promises he made to Khaine to secure Isha's and Kurnous'
 ### dumb as shit.
 
 ### Man, fuck you, Dre.
-
-14
 
 <!-- page 16 -->
 
@@ -391,8 +365,6 @@ For an Slann to join a Rogue Trader is a rare occurrence. This Rogue Trader has 
 
 To create an Old Slann Explorer, first generate Characteristic Scores. Select a Sacred Spawning option, and then follow the appropriate Career Path. A Saurus Scar Veteran is a warrior and
 
-15
-
 <!-- page 17 -->
 
 defender, while a Skink Oracle is a psyker who calls upon ancient “magic” to destroy his foes.
@@ -414,8 +386,6 @@ Sacred Spawning of Huanchi Slann of Huanchi, the Predator, share his oncelegenda
 Sacred Spawning of Tepok Tepok, the Inscrutable, was known as a master of the Warp and its defenses during the terrible War in Heaven, as well as his feathered and outlandish style of dress. Slann spawned under his signs receive a measure of that protection. The character gains the Resistance (Psychic Techniques) and Strong Minded Talents, as well as a general aura of mysterious otherworldliness.
 
 Sacred Spawning of Itzl Itzl, the Beast Tamer, maintained a great menagerie of animals, and seeded many worlds with life long ago. Slann spawned of Itzl exude a natural musk that calms and enthralls lesser animals they often use as mounts. The character may reroll failed Wrangling tests when taming, controlling, and riding mounts. A mount tamed by the character will never leave or rebel against the character, and the character gains a +10 bonus to all Wrangling tests when controlling the mount.
-
-16
 
 <!-- page 18 -->
 
@@ -463,8 +433,6 @@ The Scar Veterans are slabs of muscle and scale, and fight until either they or 
 
 (Prerequisite: WS 30) The Scar Veteran’s battle frenzy comes to the fore in the most pitched of mortal combats. Whenever the character succeeds on a WS test with 4 or more Degrees of Success, he may immediately perform another attack in melee combat, stacking with talents that grant additional attacks. This attack may not
 
-17
-
 <!-- page 19 -->
 
 generate further attacks. However, to leave a melee combat, the character must make a Hard (-20) Willpower Test.
@@ -503,8 +471,6 @@ Very little can halt the Scar Veteran’s devotion to his allies and his duty, n
 
 (Prerequisite: WS 40, Duelist) The Martial Challenge is the purest form of expression. In single combat, enemies will know each other better than lovers, and nothing may break the bond of battle. When engaged in melee with only a single opponent who is not engaged in melee with anyone else, the character may reroll one failed WS test per round. If the character spends a fate point during combat with a single opponent who is not engaged in melee with anyone else, no other enemies may join that combat until either the enemy or the character is killed. Enemies may still attempt to fire into melee, however.
 
-18
-
 <!-- page 20 -->
 
 ## Saurus Scar
@@ -535,8 +501,6 @@ Starting Traits: Aquatic, Cold-Blooded, Hulking, Scaly Skin, Non-Imperial, Unnat
 
 Starting Gear: Best-Quality Club OR Good Quality Sword OR Common Quality Great Weapon, Good Quality Combat Shield, Common Quality Chainmail.
 
-19
-
 <!-- page 21 -->
 
 ### Rank 1 Scar Veteran Advances
@@ -546,8 +510,6 @@ Advance Cost Type Prerequisites Dodge 100 Skill Intimidate 100 Skill Literacy 10
 ### Rank 2 Scar Veteran Advances
 
 Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Intimidate +10 200 Skill Intimidate Navigate Surface +10 200 Skill Navigate Surface Survival +10 200 Skill Survival Swim +10 200 Skill Swim Wrangling +10 200 Skill Wrangling Barter 200 Skill Climb 200 Skill Search 200 Skill Silent Move 200 Skill Tracking 200 Skill Sound Constitution (x2) 200 Talent Hatred (Necrons) 300 Talent Hardy 300 Talent T40 Crushing Blow 500 Talent S40 Nerves of Steel 500 Talent Two Weapon Wielder (Melee) 500 Talent WS 35, Ag 35 Exotic Weapon Training (Choose One) 500 Talent Predatory Fighter 500 Talent WS 30
-
-20
 
 <!-- page 22 -->
 
@@ -559,8 +521,6 @@ Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Intimidate
 
 Advance Cost Type Prerequisites Climb +20 200 Skill Navigate (Surface) +20 200 Skill Navigate (Surface) +10 Search +20 200 Skill Barter +10 200 Skill Interrogate +10 200 Skill Silent Move +10 200 Skill Forbidden Lore (Xenos) 200 Skill Drive (Ground Vehicle) 200 Skill Medicae 200 Skill Scrutiny 200 Skill Tech Use 200 Skill Blind Fighting 200 Talent Per 30 Jaded 200 Talent WP 30 Swift Attack 200 Talent WS 35 Sure Strike 300 Talent WS 30 Blademaster 500 Talent WS 30 Exotic Weapon Training (Choose One) 500 Talent Pistol Weapon Training (Universal) 500 Talent Crippling Strike 500 Talent WS 50 Guiding Hand of Ulumak 500 Talent WS35, Predatory Fighter
 
-21
-
 <!-- page 23 -->
 
 ### Rank 5 Scar Veteran Advances
@@ -571,8 +531,6 @@ Advance Cost Type Prerequisites Barter +20 200 Skill Barter +10 Common Lore (War
 
 Advance Cost Type Prerequisites Forbidden Lore (Xenos) +20 200 Skill Forbidden Lore (Xenos) +10 Silent Move +20 200 Skill Silent Move +10 Tracking +20 200 Skill Tracking +10 Chem Use +10 200 Skill Chem Use Concealment +10 200 Skill Concealment Shadowing +10 200 Skill Shadowing Demolition 200 Skill Navigate (Webway) 200 Skill Security 200 Skill Battle Rage 200 Talent Frenzy Leap Up 200 Talent Ag 30 Rapid Reload 200 Talent Sound Constitution (x2) 300 Talent Duty Unto Death 500 Talent WP 45 Lightning Attack 500 Talent Swift Attack Unarmed Master 500 Talent WS 45, Ag 40, Unarmed Warrior Abiding Resilience 500 Talent T40 Duelist 500 Talent WS35, Sure Strike
 
-22
-
 <!-- page 24 -->
 
 ### Rank 7 Scar Veteran Advances
@@ -582,8 +540,6 @@ Advance Cost Type Prerequisites Medicae +20 200 Skill Medicae +10 Scrutiny +20 2
 ### Rank 8 Scar Veteran Advances
 
 Advance Cost Type Prerequisites Carouse +20 200 Skill Carouse +10 Concealment +20 200 Skill Concealment +10 Dodge +20 200 Skill Dodge +10 Security +20 200 Skill Security +10 Inquiry +10 200 Skill Inquiry Navigate (Webway) +10 200 Skill Navigate (Webway) Acrobatics 200 Skill Psyniscience 200 Skill Marksman 300 Talent Basic Weapon Training (Universal) 500 Talent Exotic Weapon Training (Choose One) 500 Talent Sprint 500 Talent Brutal Charge 800 Trait Regeneration (2) 800 Talent Eternity Warden 800 Talent WS40, Duelist
-
-23
 
 <!-- page 25 -->
 
@@ -631,8 +587,6 @@ Allied psykers within 100m may use the character (the Arcane Vassal) for the pur
 
 (Prerequisite: Wrangling +10) The Skink Oracle becomes more adept at controlling his mount, and recovering from mishaps. If the character would be thrown or forced off his mount for any reason, he may make an Ordinary (+10) Wrangling test. If he succeeds, he may either remain
 
-24
-
 <!-- page 26 -->
 
 on his Mount or fall safely to the ground, landing on his feet. Additionally, this character can mount or dismount as a Half Action.
@@ -665,8 +619,6 @@ Unfathomable Presence: The character gains a bonus of 5x Psy Rating to Willpower
 
 Higher State of Consciousness: The character may spend a fate point to gain the Phase trait for a number of rounds equal to his Psy Rating.
 
-25
-
 <!-- page 27 -->
 
 ## Skink Oracle
@@ -695,8 +647,6 @@ Starting Traits: Aquatic, Cold-Blooded, Scrawny, Scaly Skin, Contemplations, Non
 
 Starting Gear: Good-Quality Club OR Common Quality Sword, 3 Common Quality Javelin, Common Quality Quilted Vest, Divining Rod (Psy Focus)
 
-26
-
 <!-- page 28 -->
 
 ### Rank 1 Skink Oracle Advances
@@ -706,8 +656,6 @@ Advance Cost Type Prerequisites Awareness 100 Skill Common Lore (Your Sector Her
 ### Rank 2 Skink Oracle Advances
 
 Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Common Lore (Your Sector Here) +10 200 Skill Common Lore (Your Sector Here) Dodge +10 200 Skill Dodge Forbidden Lore (Psykers) +10 200 Skill Forbidden Lore (Psykers) Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Invocation +10 200 Skill Invocation Psyniscience +10 200 Skill Psyniscience Scholastic Lore ( Astromancy ) +10 200 Skill Scholastic Lore (Astromancy) Scrutiny 200 Skill Combat Sense 200 Skill Psychic Technique (x2) 300 Skill Dark Soul 200 Skill Foresight 200 Talent Sound Constitution 200 Talent Total Recall 200 Talent Psy Rating (3) 300 Talent Psy Rating 2 Resistance (Psychic Powers) 300 Talent Warp Affinity 500 Talent Psy Rating Arcane Vassal 500 Talent
-
-27
 
 <!-- page 29 -->
 
@@ -721,8 +669,6 @@ Scholastic Lore (Occult) +10 200 Skill Scholastic Lore (Occult) Scrutiny +10 200
 
 Advance Cost Type Prerequisites Dodge +20 200 Skill Dodge +20 Forbidden Lore (Xenos) +20 200 Skill Forbidden Lore (Xenos) +10 Wrangling +20 200 Skill Wrangling +10 Concealment +10 200 Skill Concealment Tracking +10 200 Skill Tracking Barter 200 Skill Blather 200 Skill Common Lore (Imperium) 200 Skill Navigate (Surface) 200 Skill Silent Move 200 Skill Armour of Contempt 200 Talent WP 40 Paranoia 200 Talent Hatred (Necrons) 200 Talent Heightened Senses (Hearing) 200 Talent Light Sleeper 200 Talent Per 30 Meditation 200 Talent Psychic Technique 300 Talent Sound Constitution 300 Talent Psy Rating 5 500 Talent Strong Minded 500 Talent WP 30, Resistance (Psychic Powers) Herald of Cosmic Events 500 Talent
 
-28
-
 <!-- page 30 -->
 
 ### Rank 5 Skink Oracle Advances
@@ -733,8 +679,6 @@ Advance Cost Type Prerequisites Concealment +20 200 Skill Concealment +10 Tracki
 
 Advance Cost Type Prerequisites Barter +20 200 Skill Barter +10 Navigate (Surface) +20 200 Skill Navigate (Surface) +10 Survival +20 200 Skill Survival +10 Charm +10 200 Skill Charm Logic +10 200 Skill Logic Scholastic Lore (Beasts) +10 200 Skill Scholastic Lore (Beasts) Scholastic Lore (Legends) +10 200 Skill Scholastic Lore (Legends) Evaluate 200 Skill Intimidate 200 Skill Shadowing 200 Skill Ambidextrous 200 Talent Ag 30 Heightened Senses (Smell) 200 Talent Jaded 200 Talent WP 30 Marksman 200 Talent BS 35 Psychic Technique (x2) 300 Talent Sound Constitution 300 Talent Bastion of Iron Will 500 Talent Psy Rating, Strong Minded, WP 40 Improved Warp Sense 500 Talent Exotic Weapon Training ( Choose One ) 500 Talent Prophet of the Old Ones 500 Talent
 
-29
-
 <!-- page 31 -->
 
 ### Rank 7 Skink Oracle Advances
@@ -744,8 +688,6 @@ Advance Cost Type Prerequisites Charm +20 200 Skill Charm +10 Logic +20 200 Skil
 ### Rank 8 Skink Oracle Advances
 
 Advance Cost Type Prerequisites Blather +20 200 Skill Scholastic Lore (Legends) +20 200 Skill Scholastic Lore (Legends) +10 Silent Move +20 200 Skill Silent Move +10 Evaluate +20 200 Skill Evaluate +10 Shadowing +20 200 Skill Shadowing +10 Command+10 200 Skill Command Deceive +10 200 Skill Deceive Tech Use 200 Skill Psychic Technique (x2) 500 Talent Duty Unto Death 500 Talent WP 45 Fearless 500 Talent Hard Target 500 Talent Ag 40 Last Man Standing 500 Talent Nerves of Steel Lightning Reflexes 500 Talent Telepathic Confabulation 800 Talent
-
-30
 
 <!-- page 32 -->
 
@@ -772,8 +714,6 @@ The High Psykana Discipline contains two Basic techniques – Drain Psykana and 
 #### Drain Psykana
 
 Value: Free (300 xp) Prerequisites: None Focus Power Time: Half Action Focus Power Test: Willpower (+0) Range: 5m x Psy Rating Sustained: No
-
-31
 
 <!-- page 33 -->
 
@@ -819,8 +759,6 @@ Alternatively, the psyker may choose to perform the Focus Power test at a -20 pe
 
 Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test: Willpower (+0) Range: 10m x Psy Rating Sustained: Yes
 
-32
-
 <!-- page 34 -->
 
 The Psyker makes a Focus Power test. If he succeeds, the psyker produces a swirling, smoky whirlwind. Tempest hits as long as the psyker passes his Focus Power test, and targets may Dodge as normal. The blast scatters as normal if the psyker "misses." The Tempest deals 1d10+Psy Rating E damage with a Pen of Psy Rating, and the Blast (Psy Rating) quality. If the target has the Flyer Trait, the damage increases to 2d10+Psy Rating E damage. Targets that take at least one wound from this power are at a -10 penalty to their Weapon Skill and Ballistic Skill tests until they leave the area of effect. Flame and Spray weapons firing into or out of the Tempest must roll 1d10 - on a 6+ the attack functions as normal, otherwise the attack is swept up into the Tempest and dissipated.
@@ -843,8 +781,6 @@ The Psyker makes a Focus Power test. If he succeeds, the psyker produces a ragin
 
 If the Psyker chooses to sustain this power, he may move the blast a number of meters up to his effective Psy Rating in a direction of his choosing. The final location is what is used for the purposes of dodging the attack.
 
-33
-
 <!-- page 35 -->
 
 ## The T’au
@@ -864,8 +800,6 @@ In the previous book, there was the Cadre Fireblade, exemplar of the Fire Caste,
 Nobody cares about Ethereals. Fuck those guys.
 
 To create a T’au Explorer, you have two options – you can use the generation method in the T’au Character Guide, or you can use the generation method here. Each has a separate method of doing things – Characteristics and Fate Points will be generated in different ways, and there is a choice between the condensed Classified Competencies or the Family Line / House Training options. For simplicity’s sake, the options from Fear and Loathing in the Eastern Fringe will be reposted here.
-
-34
 
 <!-- page 36 -->
 
@@ -903,8 +837,6 @@ The greatest center of learning and innovation in the Empire. Its inhabitants ar
 
 Characteristic Bonus: +5 Intelligence Talent: Infused Knowledge Superior Craftsmanship: The character's starting equipment is improved in quality by one step, and ranged weapons or Good-quality or higher gain a bonus to range equal to twice the character's Ballistic
 
-35
-
 <!-- page 37 -->
 
 Skill Bonus. Drones may be purchased at a 50% discount. Experimental Weaponry: The Character may spend a Fate Point. If he does so, ranged attacks ignore defensive fields until the start of the character's next turn.
@@ -924,8 +856,6 @@ It is, of course, quite possible that these septs do not fit one’s character. 
 SECTOR A TRAITS Characteristic Bonus: +5 Fellowship
 
 Strike Swiftly: During the first round of a combat encounter, after initiative has been rolled but before individual actions occur, the character may perform a Full Move action as a Free Action. Play Their Part: When the character pilots a Battlesuit that is size Enormous, damage taken after accounting for reactions, defensive fields, and talents, is reduced by 3. If the Battlesuit is size Massive or greater, damage is reduced by 5 instead. Adherents to the Teachings: The character adds their Intelligence bonus to the range of any abilities granted by talents, traits, and wargear. Calm Under Pressure: When firing Battlesuitmounted weapons at targets within 30m, their weapons gain the Felling (1) quality, or improve their Felling quality by 1 if the weapon already possesses the quality.
-
-36
 
 <!-- page 38 -->
 
@@ -950,8 +880,6 @@ Turbojets: Characters and Drones with a Fly Speed add their Agility Bonus to the
 #### CUSTOM SEPTS EXAMPLE
 
 My man Jeff decides to make a T’au character, but he doesn’t like any of the existing septs. He decides that he wants to make his character from Yo’vai, Fifth Sphere, a world unique for simply being a flat, circular disk. Since this does not exist as an option, he picks traits that he feels is best. He decides to pick Sector B to as a Primary Sector, gaining its Characteristic Bonus as a result, and the Fire Caste Marksman trait as a Primary trait. Since he has selected Sector B as his Primary Sector, he may only select a Secondary Trait from Sector A or C, as he cannot pick two traits from one Sector. He opts for Fire Saturation from Sector C, concluding the Custom Sept Creation process.
-
-37
 
 <!-- page 39 -->
 
@@ -997,8 +925,6 @@ When piloting a starship, the character may choose to perform a Maneuver Action 
 
 (Prerequisite: Void Tactician, Tank Hunter) The character grants voidship macrobatteries he fires the Penetrator Rounds (X) Quality, where X is equal to his Perception bonus. If the weapon already possesses the Penetrator Rounds quality, use the higher of the two.
 
-38
-
 <!-- page 40 -->
 
 #### REPAIR DRONES
@@ -1029,8 +955,6 @@ The character may make a Challenging (+0) Charm test, restoring 3 Morale, +3 Mor
 
 Prerequisites: Fel 40, Persuasive Charm Once per mission, before making an Acquisition Test of scale (Significant) or harder, the character can make a Hard (–20) Charm Test in an attempt to convince the business partner to assist the Explorers.
 
-39
-
 <!-- page 41 -->
 
 If he succeeds, the Explorer gains a +10 bonus on the Acquisition Test for every Degree of Success this character scores on the Charm Test, to a maximum of +30.
@@ -1044,8 +968,6 @@ WOULD YOU KINDLY... Prerequisite: The Right Word As a Full action, the character
 #### A NEW KIND OF BUSINESS
 
 Wars cost money to make money – nobody can dispute that. Even the best Ambassadors struggle to coordinate the networks that war needs. However, careful manipulation of these webs can result in immediate returns on investments, so the war can be entered without fear of loss. Warfare Endeavors no longer cost Profit Factor to start.
-
-40
 
 <!-- page 42 -->
 
@@ -1077,8 +999,6 @@ Starting Gear: T’au Recon Armor, Good Quality Pulse Pistol Void Suit, Rebreath
 
 NOTE: An Air Caste Sky Captain may field a maximum of ONE drone during missions.
 
-41
-
 <!-- page 43 -->
 
 ### Rank 1 Air Caste Sky Captain Advances
@@ -1088,8 +1008,6 @@ Advance Cost Type Prerequisites Common Lore (Imperial Navy) 100 Skill Dodge 100 
 ### Rank 2 Air Caste Sky Captain Advances
 
 Advance Cost Type Prerequisites Dodge +10 200 Skill Dodge Pilot (Flyers) +10 200 Skill Pilot (Flyers) Scrutiny +10 200 Skill Scrutiny Tech Use +10 200 Skill Tech Use Command 200 Skill Common Lore (Your Sector Here) 200 Skill Contortionist 200 Skill Forbidden Lore (Pirates) 200 Skill Die Hard 200 Talent Hatred (Pirates) 200 Talent Paranoia 200 Talent Quick Draw 200 Talent Sprint 200 Talent Sound Constitution 200 Talent Exotic Weapon Training (Choose One) 500 Talent Fighter Ace 500 Talent Pilot or Drive (Any) +10
-
-42
 
 <!-- page 44 -->
 
@@ -1101,8 +1019,6 @@ Advance Cost Type Prerequisites Dodge +20 200 Skill Dodge +10 Pilot (Flyers) +20
 
 Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Command +20 200 Skill Command +10 Tech Use +20 200 Skill Tech Use +10 Charm +10 200 Skill Charm Contortionist +10 200 Skill Contortionist Deceive +10 200 Skill Deceive Common Lore (Your Sector Here) +10 200 Skill Common Lore (Your Sector Here) Climb 200 Skill Pilot (Personal) 200 Skill Trade (Shipwright) 200 Skill Iron Discipline 200 Talent Jaded 200 Talent WP 30 Resistance (Fear) 200 Talent Talented (Choose One) 200 Talent Sound Constitution 300 Talent Hotshot Pilot 500 Talent Pilot (Any), Ag 40 Hip Shooting 500 Talent BS 40, Ag 40 Iron Jaw 500 Talent T 40 Logis Implant 500 Talent Thrown Weapon Training (Universal) 500 Talent Exotic Weapon Training (Choose One) 500 Talent Tank Hunter 500 Talent BS 40 Gravity Wave Projector 500 Talent
 
-43
-
 <!-- page 45 -->
 
 ### Rank 5 Air Caste Sky Captain Advances
@@ -1113,8 +1029,6 @@ Advance Cost Type Prerequisites Common Lore (Your Sector Here) +20 200 Skill Com
 
 Advance Cost Type Prerequisites Common Lore (Imperial Navy) +20 200 Skill Common Lore (Imperial Navy) +10 Common Lore (War) +20 200 Skill Common Lore (War) +10 Contortionist +20 200 Skill Contortionist +10 Deceive +20 200 Skill Deceive +10 Gamble +20 200 Skill Gamble +10 Scrutiny +20 200 Skill Scrutiny +10 Forbidden Lore (Pirates) +10 200 Skill Forbidden Lore (Pirates) Sleight of Hand +10 200 Skill Sleight of Hand Trade (Voidfarer) +10 200 Skill Trade (Voidfarer) Intimidate 200 Skill Wrangling 200 Skill Sound Constitution 300 Talent Crack Shot 200 Talent BS 40 Hard Target 200 Talent Ag 40 Into the Jaws of Hell 300 Talent Iron Discipline Lightning Reflexes 300 Talent Flame Weapon Training (Universal) 500 Talent Heavy Weapon Training (Choose One) 500 Talent Void Tactician 500 Talent Int 35 Repair Drones 500 Talent
 
-44
-
 <!-- page 46 -->
 
 ### Rank 7 Air Caste Sky Captain Advances
@@ -1124,8 +1038,6 @@ Advance Cost Type Prerequisites Charm +20 200 Skill Charm +10 Forbidden Lore (Pi
 ### Rank 8 Air Caste Sky Captain Advances
 
 Advance Cost Type Prerequisites Intimidate +20 200 Skill Intimidate +10 Pilot (Personal) +20 200 Skill Pilot (Personal) +10 Sleight of Hand +20 200 Skill Sleight of Hand +10 Trade (Shipwright) +20 200 Skill Trade (Shipwright) +10 Navigate (Surface) +10 200 Skill Navigate (Surface) Survival +10 200 Skill Survival Wrangling +10 200 Skill Wrangling Talented (Choose One) 200 Talent Sound Constitution 300 Talent Dual Shot 500 Talent Ag 40, TWW (Ballistic) Independent Targeting 500 Talent BS 40 Exotic Weapon Training (Choose One) 500 Talent Good Reputation (Select One) 500 Talent Peer (Select One), Fel 45 Voidship Hunter 500 Talent Void Tactician
-
-45
 
 <!-- page 47 -->
 
@@ -1155,8 +1067,6 @@ Starting Traits: Non-Imperial, Speak Not Unto The Alien
 
 Starting Gear: T’au Recon Armor, Good Quality Pulse Pistol, Autoquill, Dataslate, Chrono, DX-1 Translator Drone NOTE: A Water Caste Ambassador may field a maximum of ONE drone during missions.
 
-46
-
 <!-- page 48 -->
 
 ### Rank 1 Water Caste Ambassador Advances
@@ -1166,8 +1076,6 @@ Advance Cost Type Prerequisites Awareness 100 Skill Blather 100 Skill Common Lor
 ### Rank 2 Water Caste Ambassador Advances
 
 Advance Cost Type Prerequisites Awareness +10 200 Skill Awareness Barter +10 200 Skill Barter Charm +10 200 Skill Charm Commerce +10 200 Skill Commerce Forbidden Lore (Xenos) +10 200 Skill Forbidden Lore (Xenos) Tech Use +10 200 Skill Tech Use Common Lore (Your Sector Here) 200 Skill Concealment 200 Skill Gamble 200 Skill Interrogate 200 Skill Logic 200 Skill Scholastic Lore (Beasts) 200 Skill Scholastic Lore (Bureaucracy) 200 Skill Scholastic Lore (Legends) 200 Skill Scrutiny 200 Skill Shadowing 200 Skill Sleight of Hand 200 Skill Exotic Weapon Training (Choose One) 500 Talent Forceful Presence 500 Talent
-
-47
 
 <!-- page 49 -->
 
@@ -1179,8 +1087,6 @@ Advance Cost Type Prerequisites Barter +20 200 Skill Barter +10 Charm +20 200 Sk
 
 Advance Cost Type Prerequisites Common Lore (Your Sector Here) +20 200 Skill Common Lore (Your Sector Here) +10 Common Lore (Underworld) +10 200 Skill Common Lore (Underworld) Deceive +10 200 Skill Deceive Blather +10 200 Skill Blather Dodge +10 200 Skill Dodge Logic +10 200 Skill Logic Scholastic Lore (Beasts) +10 200 Skill Scholastic Lore (Beasts) Scholastic Lore (Bureaucracy) +10 200 Skill Scholastic Lore (Bureaucracy) Scholastic Lore (Legends) +10 200 Skill Scholastic Lore (Legends) Common Lore (War) 200 Skill Ciphers (Mercenary Cant) 200 Skill Ciphers (Rogue Trader) 200 Skill Drive (Skimmer) 200 Skill Scholastic Lore (Philosophy) 200 Skill Trade (Linguist) 200 Skill Decadence 300 Talent Talented (Charm) 500 Talent Quick Draw 500 Talent Infused Knowledge 500 Talent Int 40 Morale Reassessment Program 500 Talent
 
-48
-
 <!-- page 50 -->
 
 ### Rank 5 Water Caste Ambassador Advances
@@ -1191,8 +1097,6 @@ Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Deceive +2
 
 Advance Cost Type Prerequisites Concealment +20 200 Skill Concealment +10 Blather +20 200 Skill Blather +10 Scholastic Lore (Beasts) +20 200 Skill Scholastic Lore (Beasts) +10 Scholastic Lore (Bureaucracy) +20 200 Skill Scholastic Lore (Bureaucracy) +10 Scholastic Lore (Legends) +20 200 Skill Scholastic Lore (Legends) +10 Security +20 200 Skill Security +10 Disguise +10 200 Skill Disguise Scholastic Lore (Philosophy) +10 200 Skill Scholastic Lore (Philosophy) Common Lore (Adeptus Arbites) 200 Skill Pilot (Flyers) 200 Skill Scholastic Lore (Judgment) 200 Skill Quick Draw 200 Talent Marksman 200 Talent Leap Up 200 Talent Light Sleeper 200 Talent Ambidextrous 200 Talent Ag 30 Talented (Choose One) 200 Talent Nerves of Steel 200 Talent War Economy 500 Talent Mass Market Negotiations
 
-49
-
 <!-- page 51 -->
 
 ### Rank 7 Water Caste Ambassador Advances
@@ -1202,8 +1106,6 @@ Advance Cost Type Prerequisites Silent Move +20 200 Skill Logic +20 200 Skill Sc
 ### Rank 8 Water Caste Ambassador Advances
 
 Advance Cost Type Prerequisites Scholastic Lore (Philosophy) +20 200 Skill Scholastic Lore (Philosophy) +10 Search +20 200 Skill Search +10 Scrutiny +20 200 Skill Scrutiny +10 Sleight of Hand +20 200 Skill Sleight of Hand +10 Shadowing +20 200 Skill Shadowing +10 Medicae +10 200 Skill Medicae Navigate (Surface) +10 200 Skill Navigate (Surface) Forbidden Lore (Archeotech) 200 Skill Peer (Choose One) 200 Talent Fel 30 Talented (Choose One) 200 Talent Good Reputation (Underworld) 500 Talent Fel 45, Peer (Underworld) Gunslinger 500 Talent BS40, TWW (Ballistic) Hip Shooting 500 Talent BS40, Ag 40 Mighty Shot 500 Talent BS 40 Sharpshooter 500 Talent BS 40, Deadeye Shot A New Kind of Business 500 Talent
-
-50
 
 <!-- page 52 -->
 
@@ -1231,11 +1133,9 @@ Ace Style – The Air Caste Sky Captain may choose an Ace Style that defines him
 
 Persuasion and Diplomacy – The Water Caste can break down the willpower and resistance of his targets over many long hours of negotiation. The Water Caste Ambassador gains a +10 bonus to Fellowship-based tests against targets he has successfully interacted with in the past.
 
-51
-
 <!-- page 53 -->
 
-52
+
 
 <!-- page 54 -->
 
@@ -1257,8 +1157,6 @@ However, it is not just the Xenos that get good things this time. Agents of the 
 
 Players should discuss with their GMs any plans they have of taking Alternate Ranks, since they are not all as simple as “Yo ima replace Rank 4.” Some have separate requirements or tasks that must be performed before entry. Make sure that you fulfill all requirements of Alternate Ranks before embarking on them.
 
-53
-
 <!-- page 55 -->
 
 ## Shas’o High
@@ -1274,8 +1172,6 @@ Required Career: Cadre Fireblade (FnL) or Fire Warrior (TCG) Alternate Rank: 8 (
 ### Shas’o High Commander Advances
 
 Advance Cost Type Prerequisites Charm 200 Skill Charm +10 200 Skill Charm +20 200 Skill Scrutiny 200 Skill Scrutiny +10 200 Skill Scrutiny +20 200 Skill Logic 200 Skill Logic +10 200 Skill Scholastic Lore (Bureaucracy) 200 Skill Talented (Command) 200 Talent Hatred (Choose One) 200 Talent Foresight 500 Talent Int 30 Infused Knowledge 500 Talent Int 40 Inspire Wrath 500 Talent Fel 30 Versatile Shooter 500 Talent Sharpshooter Void Tactician 500 Talent Grand Stratagem x4 400 Order Int 35
-
-54
 
 <!-- page 56 -->
 
@@ -1305,8 +1201,6 @@ The character selects a number of allied units equal to his Intelligence bonus. 
 
 A character can have a maximum number of illusory units equal to his Intelligence bonus – no spamming illusions!
 
-55
-
 <!-- page 57 -->
 
 ## Kor’o Supreme
@@ -1322,8 +1216,6 @@ Required Career: Air Caste Sky Captain Alternate Rank: 8 (30,000 xp or higher)
 ### Kor’o Supreme Admiral Advances
 
 Advance Cost Type Prerequisites Logic 200 Skill Logic +10 200 Skill Logic Logic +20 200 Skill Logic +10 Navigate (Stellar) 200 Skill Navigate (Stellar) +10 200 Skill Navigate (Stellar) Navigate (Stellar) +20 200 Skill Navigate (Stellar) +10 Navigate (ZFR Hyperspace) 200 Skill Navigate (ZFR Hyperspace) +10 200 Skill Navigate (ZFR Hyperspace) Navigate (Webway) 200 Skill Air of Authority 200 Talent Fel 30 Talented (Pilot (Spacecraft)) 200 Talent Combat Formation 500 Talent Int 30 Foresight 500 Talent Int 30 Master and Commander 500 Talent Int 35, Fel 35 Voidship Hunter 500 Talent Void Tactician Good Reputation (Underworld) 500 Talent Fel 45, Peer (Underworld) Fleet Commands x4 400 Order
-
-56
 
 <!-- page 58 -->
 
@@ -1344,8 +1236,6 @@ Concentrated Fire The Supreme Admiral capitalizes on a momentary lapse of the en
 It’s a Trap! The Supreme Admiral would not have gotten to his current position without the occasional clever ruse. The Supreme Admiral selects a voidship in his fleet, which immediately powers down and drifts as if it was Hulked. In any following round, the Supreme Admiral may command this voidship to re-engage and attack any unsuspecting enemies nearby. The voidship inflicts an automatic critical hit (1d5) in addition to normal damage with each hit / salvo until the beginning of the next Space Combat Round.
 
 The Scouring Sometimes a stubborn enemy will not yield. It is not enough to strike their ship, a Supreme Admiral must burn down their hearts and minds. Until the beginning of the next Space Combat Round, all Crew Population and Morale damage dealt by allied voidships is doubled (after accounting for modifiers from components, abilities, Extended Actions, etc.).
-
-57
 
 <!-- page 59 -->
 
@@ -1368,8 +1258,6 @@ Advance Cost Type Prerequisites Concealment 200 Skill Concealment +10 200 Skill 
 The Firesight Controller is a lesser form of the Drone Controller used by the Earth Caste Drone Combat Engineers, able to maintain control over the bearer’s drones, but with greater effort on the user required.
 
 The bearer of a Firesight Controller may control a number of drones up to his unmodified Intelligence bonus. In addition, the drones use the bearer’s Ballistic Skill for the purposes of all shooting. The Firesight Controller grants the bearer’s drones each one Half action (in addition to the drone’s normal Reaction). These may be Move Actions, Attack Actions, etc, with the limitation that a maximum of two Attack actions may be performed between the bearer and their drones (for example, the bearer and one drone, or two drones). These actions are determined by the owner giving up his own half action to allow the drone to act. Aim Actions by the character may be applied to the drones.
-
-58
 
 <!-- page 60 -->
 
@@ -1396,8 +1284,6 @@ The Sapper may alter a weapon with the Blast or Smoke quality with a Challenging
 #### WRECKER
 
 The Sapper adds her Intelligence Bonus to the Penetration of weapons used against stationary structures and fortifications. If the target fortification is destroyed, the area is considered clear terrain for her allies.
-
-59
 
 <!-- page 61 -->
 
@@ -1427,8 +1313,6 @@ When an enemy dies to the Toxic Quality of a Shrieker Cannon’s Shrieker Ammuni
 
 After successfully resolving a ranged attack action against any kind against a target, that enemy cannot benefit from any rerolls to Willpower or Fellowship-based tests, or benefit from any talents or abilities that automatically pass Willpower or Fellowship-based tests, until the start of the Death Jester’s next round. If the enemy is forced to roll on the Shock table, a value equal to 5x the Death Jester’s Fellowship bonus is added to the roll.
 
-60
-
 <!-- page 62 -->
 
 ## Shadowseer
@@ -1442,8 +1326,6 @@ Required Career: Aeldari Harlequin Alternate Rank: 6 (21,000 xp or higher) Issue
 ### Shadowseer Advances
 
 Advance Cost Type Prerequisites Navigate (Webway) 200 Skill Navigate (Webway) +10 200 Skill Navigate (Webway) Navigate (Webway) +20 200 Skill Navigate (Webway) +10 Psyniscience 200 Skill Psyniscience +10 200 Skill Psyniscience Psyniscience +20 200 Skill Psyniscience +10 Invocation 200 Skill Invocation +10 200 Skill Invocation Invocation +20 200 Skill Invocation +10 Psy Rating +1 x8 200 Talent Favoured by the Warp 500 Talent WP 35 Improved Warp Sense 500 Talent Warp Sense Warp Sense 500 Talent Psy, Psyniscience, Per 30 Warp Conduit 500 Talent Telepathy Psychic Power x4 500 Talent Phantasmancy Psychic Power x4 500 Talent Unnatural Willpower x2 800 Trait
-
-61
 
 <!-- page 63 -->
 
@@ -1483,8 +1365,6 @@ Value: 300 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test
 
 The Psyker makes a Focus Power test. If she succeeds, all enemies in range of the power suffer a number of hits equal to the Psyker’s effective psy rating, dealing 1d10+5 energy damage with a Pen of 0 to the Body location. The attack may be dodged, but it is treated as a Blast, originating from the Psyker.
 
-62
-
 <!-- page 64 -->
 
 #### Shards of Light
@@ -1513,8 +1393,6 @@ Value: 500 xp Prerequisites: None Focus Power Time: Full Action Focus Power Test
 
 The Psyker makes a Focus Power test. If she succeeds, the Psyker targets an enemy, and makes an Opposed Willpower test. If the Psyker succeeds, the enemy immediately takes wounds equal to the power’s effective Psy Rating, ignoring armor and toughness, and must make another opposed Willpower Test. This pattern continues until the enemy is dead, or the Psyker loses the opposed Willpower test.
 
-63
-
 <!-- page 65 -->
 
 ## Solitaire
@@ -1532,8 +1410,6 @@ Advance Cost Type Prerequisites Intimidate 200 Skill Intimidate +10 200 Skill In
 #### UNTOUCHABLE
 
 The Untouchable trait can be found on p. 85 of the Navis Primer. The Solitaire automatically begins with the Untouchable Trait at Level 1, and may purchase up to 7 additional levels at 100 xp each. The trait functions exactly as detailed in the Navis Primer, with no changes that must be made except the fact that a poncy soulless spess elf may take it. It’s REALLY long, so forgive me for not reposting it here.
-
-64
 
 <!-- page 66 -->
 
@@ -1554,8 +1430,6 @@ Advance Cost Type Prerequisites Command 200 Skill Command +10 200 Skill Command 
 ANCIENT NEMESIS
 
 The vindictive Drukhari remembers every person who ever wronged him, and focuses that distilled hatred against those who stand in his way of power. At the start of a combat encounter, the Dracon can make a Challenging (+0) Intelligence test. If this test is successful, then for the rest of the encounter, the targets of the Dracon’s attacks inflict a penalty to the enemy’s Dodge and Parry tests, equal to 5 x Degrees of Success on the Dracon’s Ballistic Skill or Weapon Skill test, until the beginning of the Dracon’s next turn.
-
-65
 
 <!-- page 67 -->
 
@@ -1581,8 +1455,6 @@ PENETRATING BLADE
 
 By exploiting the weaknesses her enemies show, the Succubus proves she was the correct one in the argument. The Succubus adds her Perception bonus to Melee Weapon Penetration. This bonus is factored in AFTER any Razor Sharp or other penetration-altering effects.
 
-66
-
 <!-- page 68 -->
 
 ## Lhamaean
@@ -1603,8 +1475,6 @@ ARTISAN OF LHILITU Prerequisite: Disciple of Shiamesh
 
 A Lhamaean can kill with a single poisoned caress, resulting in a painful yet artistic death. The Lhamaean inflicts a penalty on Toughness tests from the Toxic quality equal to 5x the Lhamaean’s Intelligence Bonus. In addition, if the Lhamaean rolls a 10 on any d10 of damage from the Toxic quality, then the enemy must make a Challenging (+0) Toughness test or be slain instantly.
 
-67
-
 <!-- page 69 -->
 
 ## Scourge Solarite
@@ -1624,8 +1494,6 @@ Advance Cost Type Prerequisites Inquiry 200 Skill Inquiry +10 200 Skill Inquiry 
 SCOURGE AUGMENTATION
 
 The Scourge have ravaged their bodies, but gained new horrific abilities in return. The Scourge Solarite gains the Flyer (8) and Auto-Stabilized traits, along with a sick set of feathered wings. Dodge tests while flying gain a +10 bonus. However, the Scourge Solarite subtracts 5 from his Toughness score from the hollowing of bones, reassignment of body mass, and prioritization of Wing Day over Arm Day and Leg Day.
-
-68
 
 <!-- page 70 -->
 
@@ -1648,8 +1516,6 @@ SHAMANIC INSIGHTS
 The Beastmaster fluidly controls his charges in the midst of battle. He may control up to three (3) creatures that he has personally tamed with the Wrangling Skill. Each creature may make its own Full Action, which may include Move Actions, Attack Actions, etc, with the limitation that if a Beastmaster has his creatures attack, he himself may perform no Attack actions. In addition, the Beastmaster enhances his creatures with new abilities or qualities. Below are listed the baseline creatures a Beastmaster is expected to tame, but GMs and players are encouraged to come up with new abilities!
 
 Razorwing Flock: Razorwing Flock Wing and Beak/Claw attacks are treated as having Pen 6. Clawed Fiend: For every 10 wounds a Clawed Fiend loses, he may make an extra Standard Attack in melee, or make an additional attack as per the Swift and Lightning Attack talents. Khymera: The Khymera gains a PR45 force field that does not overload naturally, and its attacks gain the Warp Weapon quality.
-
-69
 
 <!-- page 71 -->
 
@@ -1674,8 +1540,6 @@ For one Round per combat encounter, a weapon personally wielded by the Flash Git
 #### GUN CRAZY SHOW-OFF
 
 The Flash Git may spend a Fate Point after performing a ranged attack action of any kind. If he does so, he may immediately perform another ranged attack action of any kind as a Free Action. This additional ranged attack must target the closest enemy unit the Flash Git is able to harm with his weapons.
-
-70
 
 <!-- page 72 -->
 
@@ -1705,8 +1569,6 @@ The Painboy doubles the amount of wounds healed via the First Aid action, and do
 
 Whenever an ally dies from Blood Loss or due to a failed Characteristic Test, the Painboy has a chance to bring the fallen ally back from the brink for a number of Rounds equal to his Intelligence Bonus. During this time, if he is close enough to treat his “dead” ally, this character may spend a Fate Point make a Very Hard (–30) Medicae Test in an attempt to revive him. This Test requires a Full Action, and he must spend a Fate Point each time he wishes to attempt it. If he succeeds on one of these Tests within a number of Rounds equal to his Intelligence Bonus, he manages to bring the fallen ally back from the edge. Resuscitating a character in this way does not reverse any other consequences of the injury that “killed” the character, such as lost limbs or Characteristic Damage.
 
-71
-
 <!-- page 73 -->
 
 ## Stormboy
@@ -1726,8 +1588,6 @@ Advance Cost Type Prerequisites Acrobatics 200 Skill Acrobatics +10 200 Skill Ac
 #### THUNDA-KRASH!
 
 Swooping in from on high, the Stormboy crashes into melee with thunderous force, ready to destroy whatever caught his eye. When the character makes a melee attack as part of a Charge Action, his attack gains the Felling Quality. The Felling Quality is improved by +1 for every four points of the Stormboy’s Weapon Skill bonus (For example, WS Bonus of 1-4 grants Felling, WS Bonus of 5-8 grants Felling (2), etc). In addition, once per encounter, he may overload his jump pack, dealing a number of additional d10 of damage equal to the tens place of the distance charged, with the Blast (X) quality, where X is equal to the tens place of the distance charged. Please note that the shortest possible distance between target and Stormboy should be used to calculate this distance.
-
-72
 
 <!-- page 74 -->
 
@@ -1752,8 +1612,6 @@ The Tankbusta may make ranged attacks with weapons with the Indirect Quality tar
 #### GLORY HOG
 
 When the Tankbusta destroys a vehicle, he gains the Fear (1) trait, or increases his Fear Rating by 1, until the end of his next Round.
-
-73
 
 <!-- page 75 -->
 
@@ -1782,8 +1640,6 @@ Sometimes, the scarier an opponent is, the more encouraging it is for an Ork to 
 #### ORKS IS NEVA BEATEN!
 
 The Warboss has led his boyz to the moment they ascend to legend, and nothing can stop the advance of da Orkz! As a Free Action, the Warboss may spend a Fate Point to grant himself and all allies within 5x the Strength bonus of the Warboss Unnatural Toughness x2, or increase the level of Unnatural Toughness by +1. This lasts for a number of rounds equal to the Warboss’s WP Bonus.
-
-74
 
 <!-- page 76 -->
 
@@ -1816,8 +1672,6 @@ Orks love a good upgrade just as anyone else. All of the Cybork’s cybernetics 
 CYBORK SUPREMACY
 
 The Ork has become so used to his cybernetics that they are just as ‘ard as he is. Any location covered by a bionic replacement gains a PR35 “shield” that does not overload, representing hits deflecting from heavily armored surfaces and materials.
-
-75
 
 <!-- page 77 -->
 
@@ -1853,8 +1707,6 @@ duty. Put him in a penal legion or
 
 something, I don’t care.
 
-76
-
 <!-- page 78 -->
 
 ## C’tand Master
@@ -1874,8 +1726,6 @@ The C’tan Shard offers a Necron a new way of fighting – he will not be able 
 The C’tan Shard lasts until released by the C’tand Master – it does not have a time limit. It may, however, be forcefully dispelled by attacking it or its controller, the C’tand dissipating when its controller reaches zero wounds. Any damage on the C’tand, after applying the shard’s armor and toughness, is applied to the C’tand Master.
 
 To generate a C’tan Shard, review the procedure on the following page. The procedure is by no means fully conclusive, and GMs are encouraged to work with their players to generate new and exciting abilities for their C’tands.
-
-77
 
 <!-- page 79 -->
 
@@ -1907,8 +1757,6 @@ The C’tan Shard contains a singular power from when it was once whole. It may 
 
 Will your shard be a fiery effigy of Nyaza’dratha, the Burning One? A scintillating burst of color and light that is Mephet’ran, the Deceiver? Perhaps you wish to bring the fear of death to your enemies with a shard of Aza’gorod, the Nightbringer? Maybe you will control the flow of time with Za’warudo, the Master of Time. Players and GMs are encouraged to make a truly unforgettable C’tan Shard.
 
-78
-
 <!-- page 80 -->
 
 ### Example C’tan Shard Powers
@@ -1916,8 +1764,6 @@ Will your shard be a fiery effigy of Nyaza’dratha, the Burning One? A scintill
 Power Effect Event Horizon The C’tan Shard is surrounded by a nebulous, pitch-black aura, which even the most sophisticated auspex or photo-visor is unable to penetrate. The C’tan Shard (and Master) are always treated as being in darkness, inflicting the normal penalties to hit, etc., regardless of its surroundings or any gear which normally aids in detection. The Master never suffers any penalties for darkness from this corona or any other source. Entropic Touch The C’tan Shard’s touch degrades the works of mortals, inflicting the decay of aeons in scant moments. The C’tan Shard’s natural weapons gain the Power Field Quality and can be used to Parry. Each time a character is hit by the C’tan Shard in melee, the AP of the location struck is permanently reduced by 1d5, whether or not any Damage is inflicted. Armour reduced to less than half of its original AP in any location loses any advantages from being environmentally sealed. Gaze of Death The C’tan Shard drains the very life force from its foes. As a Full Action, the C’tan Shard may force all living creatures within 15m to make a Challenging (+0) Willpower Test. A character that fails the test suffers 1d10 Strength and Toughness Damage, plus an additional 1d10 for each Degree of Failure. Grand Illusion Some C’tan Shards use their god-like abilities to cloud and delude the minds of mortals. As a Full Action the C’tan Shard may force all enemies within 20m to make a Difficult (– 10) Perception Test. Characters who fail the test perceive the battle’s progress completely divorced from reality—firing at non-existent targets, dodging phantasmal blows, and perhaps even responding to imagined injuries. For purposes of combat and similar activities, the enemy is effectively Blinded and Deafened. Lord of Fire Wreathed in flame, the C’tan Shard suffers half Damage from Flamers, plasma weapons, melta weapons, and weapons that similarly rely on fire or heat for their effect. All such weapons within 25m of the C’tan Shard count as having the Unreliable and Overheats Traits, suffering the full effects of these Traits regardless of a weapon’s craftsmanship. In addition, the C’tan Shard may fire a gout of flame with the following characteristics as a Half Action: 30m, S/-/-, 2d10+4E Pen 4, Flame, Spray, Melta Sentient Singularity
 
 The C’tan Shard’s very presence disrupts the most basic laws that govern the physical world, including that of gravity. All characters within 30m are treated as being on a high gravity world, and must pass a Challenging (+0) Toughness Test each round or suffer 1d5 Impact Damage with no reduction for Armour or Toughness. This gravity distortion may have additional effects depending on the surrounding environment. The World The C’tan Shard’s mastery of time and space proves the uselessness and futility of an opponent’s attacks. Once per encounter, the C’tan Shard stops time as a Free Action, allowing the Shard and C’tand Master to take two Full Actions in a single round. This may include two Combat Actions. However, the C’tan Shard and C’tand Master may take no actions the following round as the lost time catches up to him. This ability does not stack with anything that grants similar affects (such as a chronal energizer).
-
-79
 
 <!-- page 81 -->
 
@@ -1940,8 +1786,6 @@ CYBERTHEURGY
 The Magos Dominus can augment his Cybernetica in powerful but dangerous ways. To cast a Cybertheurgy power, the Magos Dominus targets a single Battle Automata under the effect of his Cortex Controller, and makes a Challenging (+0) Forbidden Lore (Cybernetica) test as a Half Action at the power’s listed bonus or penalty. This Half Action counts as an attack, but the Magos may still perform Move or other actions. Success means the power has successfully gone off, and lasts until the beginning of the Magos Dominus’s next turn. If the test is failed, the power fails to take effect. A result of dubs on the test (once sufficiently checked) means there was a mishap during the casting, though the power may still pass or fail depending on the result. In case of a mishap, roll 1d10 and consult the Cybernetic Mishap table. Mishaps also last until the start of the Magos Dominus’s next round, except for Malifica.
 
 Should have remembered that semicolon during compiling, you colossal fuck-up.
-
-80
 
 <!-- page 82 -->
 
@@ -1985,8 +1829,6 @@ Why is this power separated from the rest? Because this is the special power of 
 
 The Battle Automata may reroll failed Weapon Skill tests, and adds +10 to its Agility Score. At the end of the Battle Automata’s round, it must make a Very Hard (-30) Toughness test or suffer a number of wounds equal to its controller’s Intelligence bonus, ignoring armor and toughness.
 
-81
-
 <!-- page 83 -->
 
 ## Archmagos
@@ -2019,8 +1861,6 @@ Forbidden Lore (Choose One) +10
 
 500 Talent Peer (Adeptus Mechanicus), Fel 50 High Techno-Arcana 1000 Talent
 
-82
-
 <!-- page 84 -->
 
 #### NEW TALENTS
@@ -2043,11 +1883,9 @@ MACROTEK The Magi who keep the forges burning, the Macroteks can be said to be t
 
 STATARAGA Unlike the Malagra and Myrmidax who take a more personal approach to warfare, the Magos Stataraga masters the art of rapid charges for his supporting units. Vehicles with the Walker type and Battle Automata within 100m add the Magos Stataraga’s Intelligence Bonus to their charge distance.
 
-83
-
 <!-- page 85 -->
 
-84
+
 
 <!-- page 86 -->
 
@@ -2082,8 +1920,6 @@ Fear: The Knight possesses the Fear (4) Trait against all enemies, unless the en
 Strikedown: All ranged and close combat attacks by a Knight possess the Concussive Quality.
 
 Invincible Behemoth: The Knight is so heavily armored, with plenty of redundant systems, that conventional means of destruction fail to have an effect. Effects that would instantly destroy the Knight instead deal only an additional 1d10 Hull Integrity. In addition, attacks that permanently lower armor (such as Necron Entropic Fields) do not affect the Knight. In addition, the Pilot may fire all the Knight weapons
-
-85
 
 <!-- page 87 -->
 
@@ -2121,8 +1957,6 @@ An Acastus Frame acts as the supreme enforcer of a Knight House’s dominion. It
 
 Type: Walker Tactical Speed: 10m Cruising Speed: 40kph Manoeuvrability: -5 Structural Integrity: 80 Size: Immense Armour: Front 40, Side 35, Rear 30
 
-86
-
 <!-- page 88 -->
 
 Carrying Capacity: None Crew: One Noble
@@ -2155,8 +1989,6 @@ Ion Buckler: The Armiger Frame possesses a smaller, less power-hungry shield tha
 
 Longstride: The Pilot may fire all the Armiger weapons as a single attack action, at different targets if desired, even if the Armiger performed the Tactical Maneuver action as a Half or Full Action. In addition, as a Full Action, the Armiger may move up to six times its Tactical Speed. If it does so, the pilot may fire one of its ranged weapons at a -30 penalty.
 
-87
-
 <!-- page 89 -->
 
 #### MOIRAX FRAME
@@ -2182,8 +2014,6 @@ Construct Shield: An experimental attempt to create a miniature voidshield, the 
 Construct shields count as a barrier with 15 AP. To disable a void shield, attacks must deal 10 damage past the 15 AP. This damage is cumulative (to represent the construct shield slowly overloading), but a weapon’s Penetration has no effect on a void shield. Once a shield is brought down, it is down for good, and cannot be restored without replacing the construct shield unit.
 
 A Moirax Frame possesses two Construct Shields.
-
-88
 
 <!-- page 90 -->
 
@@ -2226,8 +2056,6 @@ Frame Type Questoris Frame
 #### KNIGHT WARDEN
 
 For when the rarer siege variants of Knight are unavailable, the Knight Warden is called in. Breaching walls with its Reaper Chainsword, the Knight Warden will incinerate the surroundings of infantry. Though it cannot clear as fast as the Castigator or Acheron, or bust down walls as well as the Magaera, its ability to mount additional weapons
-
-89
 
 <!-- page 91 -->
 
@@ -2280,8 +2108,6 @@ Ionic Flare Shield: The Ionic Flare shield acts as a normal Ion Shield. However,
 Another gift of the Mechanicum to the Knight Houses, the Knight Styrix sacrifices the defensive strengths of the Magaera for increased offensive power. The mighty Volkite Chieorovile it mounts is held in awe by enemy and ally alike.
 
 Frame Type Questoris Frame (Mechanicum)
-
-90
 
 <!-- page 92 -->
 
@@ -2351,8 +2177,6 @@ Ionic Flare Shield Blessed Autosimulacra Catastrophic Destruction: If the Knight
 
 Availability: Unique
 
-91
-
 <!-- page 93 -->
 
 #### KNIGHT PORPHYRION
@@ -2415,8 +2239,6 @@ Frame Type Armiger Frame
 
 Availability: Near Unique
 
-92
-
 <!-- page 94 -->
 
 #### ARMIGER HELVERIN
@@ -2444,8 +2266,6 @@ One Left-Arm weapon from the following list: Gyges Siege Claw with Irad Cleanser
 One Right-Arm weapon from the following list: Gyges Siege Claw with Irad Cleanser OR Lightning Lock OR Volkite Veuglaire OR Graviton Pulsar OR Moirax Conversion Beam Cannon
 
 Availability: Near Unique
-
-93
 
 <!-- page 95 -->
 
@@ -2593,8 +2413,6 @@ Unique
 
 Deflagrate
 
-94
-
 <!-- page 96 -->
 
 Name Class Range RoF Dam Pen Special Availability
@@ -2715,8 +2533,6 @@ Extremely Rare
 
 Razor Sharp, Wrecker
 
-95
-
 <!-- page 97 -->
 
 ### KNIGHT WEAPONS
@@ -2756,8 +2572,6 @@ The heavy weapon you know and love, this weapon is found on Acastus platforms th
 #### PHASED PLASMA FUSIL
 
 The Phased Plasma Fusil is the “sidearm” of the Knight Magaera, that can actually do damage to something.
-
-96
 
 <!-- page 98 -->
 
@@ -2811,8 +2625,6 @@ A massive Melta weapon that can put the Knights on equal footing with enemy vehi
 
 This baroque and ancient cannon fires an ionized lasbeam, reminiscent of lightning bolts, that carries a phased discharge of electromagnetic force that rips apart armor and flesh.
 
-97
-
 <!-- page 99 -->
 
 Tesla: If this weapon scores Righteous Fury, or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
@@ -2862,8 +2674,6 @@ The largest form of the chainsword possible, the Reaper Chainsword possesses a d
 #### THUNDERSTRIKE GAUNTLET
 
 A supersized, overcharged power fist for Knights, the Thunderstrike Gauntlet is meant for those unsubtle pilots who wish to do damage and maintain some dexterity, the better to toss their enemies at other enemies!
-
-98
 
 <!-- page 100 -->
 
@@ -2917,8 +2727,6 @@ A pattern of missile dedicated to anti-air duty, the Helios Defense Missile Pod 
 
 A short-ranged heavy ordnance weapon, the Las- Impulsor builds up charge in capacitor shrines, and
 
-99
-
 <!-- page 101 -->
 
 releases them as a lightning-fast volley of laser blasts. If focused on a single target, the las-beam will continue to grow in power, until it can burn through even enemy knight armor.
@@ -2967,8 +2775,6 @@ A downsized Reaper Chainsword that fits on the Armiger Chassis, the Reaper Chain
 
 SIEGEBREAKER CANNON A set of rapid-fire cannons, usually attached as turrets
 
-100
-
 <!-- page 102 -->
 
 to a Dominus-class Knight frame. Reminiscent of castle turrets, Siegebreaker Cannons lay down fire to support the Knight’s actual weapons.
@@ -2998,8 +2804,6 @@ Weapons older than most forms of Volkite, and beyond the ability of many Sacrist
 #### GYGES SIEGE CLAW
 
 The Hekaton Siege Claw miniaturized for the Moirax Frame, the Gyges Siege Claw loses none of its parent’s effectiveness against structures and fortifications.
-
-101
 
 <!-- page 103 -->
 
@@ -3063,8 +2867,6 @@ Mark of the
 
 Special
 
-102
-
 Omnissiah
 
 Core Drill Special
@@ -3092,8 +2894,6 @@ One does not simply “become” an Imperial Knight, but must be born into it. U
 Restrictions: Only Human, non-mutant, non-psykers can select this Elite Advance package. This must be selected at character generation (which may cause an XP deficit which must be paid off through play),
 
 Advance Cost Type Prerequisites Drive (Walker) +10 200 Skill Drive (Walker) Drive (Walker) +20 200 Skill Drive (Walker) +10 Tech Use 200 Skill Tech Use +10 200 Skill Tech Use Intimidate 200 Skill Intimidate +10 200 Skill Intimidate Command 200 Skill Command +10 200 Skill Command Scholastic Lore (Beasts) 200 Skill Scholastic Lore (Heraldry) 200 Skill Navigate (Surface) 200 Skill Resistance (Psychic Powers) 200 Talent Air of Authority 300 Talent Fel 30 Independent Targeting 300 Talent BS 40 Logis Implant 300 Talent Fearless 500 Talent Swift Attack 500 Talent WS 35 Lightning Attack 500 Talent Swift Attack Monster Hunter 500 Talent Good Reputation (Your Knightly House Here) 500 Talent Peer (Your Knightly House Here), Fel 50 Knight Questoris 600 Trait Knight Apparent, 1 victory in a Knight Master of the Hunt 600 Talent Knight Questoris Master of the Joust 600 Talent Knight Questoris Hell Rider 600 Talent Knight Questoris Favored of Mars 600 Talent Knight Questoris Knight Seneschal 800 Trait Knight Questoris, X victories in a Knight Indomitable 800 Talent Knight Seneschal
-
-103
 
 <!-- page 105 -->
 
@@ -3133,8 +2933,6 @@ Prerequisite: Knight Questoris So experienced is the character that the Magi of 
 
 Prerequisite: Knight Seneschal. The character will not die when there is duty to be done. At the end of the character’s turn, roll a 1d10. On a 7+, the character’s Knight recovers a number of lost structural integrity equal to the character’s unmodified Intelligence bonus.
 
-104
-
 <!-- page 106 -->
 
 #### HOUSEHOLD RANKS
@@ -3165,8 +2963,6 @@ Cost: 400 XP Masters of ranged combat, the Scions Arbalester take pride in being
 
 Cost: 600 XP The Siegemasters of the Knight Households, the Scions Implacable are linebreakers who revel in breaking down the fortress walls of their enemies. Scions Implacable gain the Wrecker talent, and gain a PR35 protective field against grenade and melta-bomb attacks. This field is close range, and does not protect against any other type of attacks.
 
-105
-
 <!-- page 107 -->
 
 FREEBLADE KNIGHTS?
@@ -3180,8 +2976,6 @@ Prerequisite: Freeblade Knight The character is alone in the galaxy, and must be
 CUSTOMIZING KNIGHTS
 
 What is a Knight Castigator? A Knight Magaera? If you take away a Lancer’s Shock Lance and Ion Gauntlet Shield, is it still a Lancer? Generally, it is possible, but frowned upon, to change the loadouts of one’s Knight armor. However, the needs of the battlefield and desires of the Noble are paramount, and impromptu changes may be required. It is possible to switch the weapons of a Knight – the Noble may choose what to address their Knight as. A Knight with a Volkite Chieorovile and a Shock Lance may choose to call itself a Lancer, Styrix, or even make up a new name. It is NOT possible, however, to apply chassis-specific upgrades to other chassis – no matter how much you try, a Knight Acheron’s frame cannot support a Magaera’s Ion Flare Shield.
-
-106
 
 <!-- page 108 -->
 
@@ -3207,11 +3001,9 @@ The inspection’s complete. Dre deemed them loyal, but me… something’s off 
 
 I’ll give’em a pass for now. But they’ll be reporting to us, too…
 
-107
-
 <!-- page 109 -->
 
-108
+
 
 <!-- page 110 -->
 
@@ -3244,8 +3036,6 @@ Light Drone Frames are the smallest frame available, and take up the least amoun
 A Light Frame has two Weapon Slots, which can be filled with any two identical Pistol or Basic weapons, becoming a single twin-linked weapon. The drone is considered to have three reloads within its disk. Alternatively, one weapon slot can hold one gear item of the Personal Item, Tools, or Cybernetics category. Thus, you can have two weapons (one twin-linked system), one weapon and one gear item, or two gear items.
 
 A Light Frame grants the drone a Strength Score of 20, a Toughness Score of 40, the Machine (5) trait, and 15 Wounds.
-
-109
 
 <!-- page 111 -->
 
@@ -3290,8 +3080,6 @@ Alternatively, it grants a Tactical Speed of 30m / 25 AU, a Cruising Speed of 18
 Instead of a propulsion system, the support struts and reinforced armor of this drone allow for a fixed sentry defense. The downside is the drone must be dropped by some sort of shuttle or lifter.
 
 An Immobile system grants the drone an Agility Score of 0, prevents the drone from moving once deployed, and grants an additional Machine (4) trait added to the drone’s current Machine Trait.
-
-110
 
 <!-- page 112 -->
 
@@ -3349,8 +3137,6 @@ The Custom Package may be programmed onto a Blank Package with an Arduous (-40) 
 
 A drone, once complete, might need customization. Drone Upgrades take up no slots, and are limited only by the size of the Engineer’s wallet. These upgrades are not limited to constructed drones, but can also be applied to issued drones over the course of one’s career. However, some upgrades can only be
 
-111
-
 <!-- page 113 -->
 
 applied to a drone once. GMs and players are encouraged to work together to make more upgrades!
@@ -3393,8 +3179,6 @@ She starts with a Light Frame, and adds a Basic Propulsion system. Not feeling m
 
 The Lance Drone is born! She decides to name it Lance, and promptly introduces it to Steve and Johnny.
 
-112
-
 <!-- page 114 -->
 
 ## Alien Menagerie
@@ -3425,8 +3209,6 @@ Spawned from psychic impressions of pain and born of nightmares, Khymerae cut wi
 
 Khymera WS BS S T Ag Int Per WP Fel 45 - 40 35 54 15 40 35 - Movement: 12/24/36/72 Wounds: 21 Armor: None. Total TB: 6 Skills: Awareness, Dodge, Tracking +20, Silent
 
-113
-
 <!-- page 115 -->
 
 Move Talents: Furious Assault, Hard Target, Heightened Senses (all), Swift Attack. Traits: Bestial, Daemonic (TB x2), Daemonic Presence†, Dark Sight, Fear (3), From Beyond, Multiple Arms, Natural Weapons, Phase, Quadruped, Size (Enormous), Unnatural Agility (x2), Warp Instability. †Daemonic Presence: All creatures within 20m take a –10 penalty to Willpower Tests. Weapons: Teeth and Claws (1d10+4 R; Pen 0; Tearing), Raptorial Arms (1d10+4 I, Pen 1; Tearing or Flexible). Availability: Near Unique
@@ -3455,8 +3237,6 @@ Cold One WS BS S T Ag Int Per WP Fel 35 - 35 40 40 05 25 20 05 Movement: 8/16/24
 
 The saurian form is remarkably common in the galaxy – the creatures often referred to as “dinosaurs” share the same traits of cold-blooded reptilian beasts of varying forms. Of these, the Carnosaur is the most dangerous. Consisting of multiple subspecies, the Carnosaur branch is bipedal, carnivorous, strong, and fast. Their jaws can break ceramite, and their hides can repel lasfire. Only the bravest of Scar Veterans attempt to tame them as mounts.
 
-114
-
 <!-- page 116 -->
 
 Carnosaur WS BS S T Ag Int Per WP Fel 45 - 59 55 35 16 40 36 - Movement: 6/12/18/36 Wounds: 75 Armor: Thick Scales (All 5) Total TB: 10 Skills: Awareness, Dodge Talents: Combat Master, Fearless, Heightened Senses (Smell), Swift Attack Traits: Blood Frenzy†, Improved Natural Weapons, Natural Armor (Thick Scales), Natural Weapons (Bloodied Claws and Massive Jaws†), Size (Massive), Unnatural Strength (x3), Unnatural Toughness (x2). Weapons: Bloodied Claws (1d10+15 R; Pen 3; Toxic), Massive Jaws (1d10+15 R; Pen 2; Tearing).
@@ -3474,8 +3254,6 @@ Troglodon WS BS S T Ag Int Per WP Fel 35 - 45 50 30 20 35 30 - Movement: 4/8/12/
 The carp is a freshwater fish that lives in peaceful swamps and rivers. It swims at a slow and even pace. It is perfectly harmless, and friendly and kind to all. Why the Squats fear them is unknown.
 
 Carp WS BS S T Ag Int Per WP Fel 40 - 50 50 40 30 20 30 40 Movement: 5/10/15/30 Wounds: 30 Armor: Armored Scales (All 8) Total TB: 15 Skills: Command +10, Dodge, Intimidate +20, Interrogate +10, Swim +20 Talents: Galvanizing Presence, Hunter of Aliens, Slayer of Daemons, Scourge of Heretics, Berserk Charge, Combat Master, Fearless, Killing Strike, Iron Jaw, Crushing Blow, Flesh Render, Swift Attack, Lightning Attack, Touched by the Fates (3). Traits: Brutal Charge, Improved Natural Weapons, Natural Armor (Armored Scales), Natural Weapons (Razor Maw), Size (Hulking), Unnatural Strength (x3), Unnatural Toughness (x2), Undying. Weapons: Razor Maw (1d10+18 R; Pen 6, Tearing, Razor Sharp, Latch On†) †Latch On: When the Carp successfully hits with at least one of its melee attacks, it may “latch on.” Enemies may shake off the carp with a Challenging +0) Agility Test. When latched on, the Carp’s melee attacks automatically hit. Availability: Unique
-
-115
 
 <!-- page 117 -->
 
@@ -3509,8 +3287,6 @@ When in range of a cortex controller, the Fire Protocols Attack is instead a Ful
 
 Reactor Blast: Upon reducing the Battle Automata to zero wounds, the Automata may make a Challenging (+0) Tech Use test. If successful, the Battle Automata’s Atomantic reactor explodes, dealing 1d10+9 Energy damage with Pen 0 to everything (ally or enemy) within 5m.
 
-116
-
 <!-- page 118 -->
 
 #### VORAX-CLASS BATTLE AUTOMATA
@@ -3532,8 +3308,6 @@ Castellax WS BS S T Ag Int Per WP Fel 35 45 55 50 30 25 30 35 - Movement: 5/10/1
 The Domitar is an evolution of the ancient Conquerer template, and built as an angry metal battering ram and linebreaker. Now limited to only the most intrepid and daring of Forge Worlds, the Domitar represents to the common man the terrible legacy of the Horus Heresy.
 
 Domitar WS BS S T Ag Int Per WP Fel 45 35 65 60 35 20 30 40 - Movement: 6/12/18/36 Wounds: 45 Armor: Machine (All 8) Total TB: 18 Atomantic Shielding (PR35 Field, PR20 when in Melee, does not Overload under normal circumstances) Skills: Awareness, Demolition, Dodge, Tech Use Talents: Fearless, Resistance (Psychic Powers), Berserk Charge ), Two Weapon Wielder (Melee) , Gunslinger, Sidearm, Blade Dancer Traits: Auto-Stabilized, Brutal Charge, Machine (8), Unnatural Strength (x3), Unnatural Toughness (x3), Size (Massive), Cybernetic Resilience, Programmed Behavior, Reactor Blast, Crusader† †Crusader: The Battle Automata may charge according to its Run distance, rather than its Charge distance. Weapons: Domitar Missile Launcher, Two Graviton Hammers Gear: None. Availability: Near Unique
-
-117
 
 <!-- page 119 -->
 
@@ -3563,8 +3337,6 @@ Thanatar-Cynis Siege Automata Perhaps it is best the origins of the Thanatar-Cyn
 
 Weapons: One Mauler Bolt Cannon, Two Cynis Pattern Plasma Ejectors, Two Big Fucking Fists (1d10+18I, Pen 12)
 
-118
-
 <!-- page 120 -->
 
 #### SCYLLAX-CLASS GUARDIAN AUTOMATA
@@ -3586,8 +3358,6 @@ The most widespread Stratos Automata pattern in use by the Legio Cybernetica, th
 In case you were wondering, this is the base frame that would eventually become the Nurgle Blight Drone, although the Blight Drone would be barely half the size of this thing.
 
 Vultarax WS BS S T Ag Int Per WP Fel 35 45 45 50 30 30 30 40 - Movement: 15/30/45/60 Wounds: 45 Armor: Machine (All 8) Total TB: 15 Skills: Awareness, Pilot (Aeronautica) +20, Dodge +10, Tech Use Talents: Fearless, Resistance (Psychic Powers), Two Weapon Wielder (Ballistic, Melee), Gunslinger, Sidearm, Blade Dancer Traits: Auto-Stabilized, Machine (12), Unnatural Strength (x2), Unnatural Toughness (x3), Size (Massive), Cybernetic Resilience, Programmed Behavior (Stratos Automata Augment)†, Reactor Blast, Dark-Sight, Flyer (15) †Programmed Behavior (Stratos-Automata Augment): The Vultarax Stratos Automata is capable of limited target selection and independent action. Limited. When outside of a cortex controller, the Programmed Behavior rule applies as normal. However, the Vultarax ignores the Methodical component of the rule, and may prioritize flying vehicles, flying creatures, or other enemies with the Flya trait rather over other targets as part of the Target Priority component of the rule. Weapons: Vultarax Arc Blaster, two Setheno-Pattern Havoc Launchers Gear: Flare Shield, Enhanced Targeting Array, Searchlight Availability: Near Unique
-
-119
 
 <!-- page 121 -->
 
@@ -3628,8 +3398,6 @@ Better understood during ages gone by, the Plasma Blaster is a design that dates
 #### GRAVITON GUN
 
 Graviton Weaponry was not meant to be a weapon in the first place. Its worth in the dark days of the Horus Heresy, however, meant the weapons would be refined and improved over the following 10,000 years. The weapon’s ability to crush enemies with the weight of their own armor quickly gave it a niche in armored combat. Graviton Wave: Everything caught in the gun’s blast area is violently pressed to the floor and must take a Very Hard (–30) Strength Test or be knocked down. Being thrown to a solid surface from a standing position and forced to the ground in this way is enough to inflict 1d5 I (Primitive) Damage—treat this as effecting the Body location—although what the character or object is thrown against and how far
-
-120
 
 <!-- page 122 -->
 
@@ -3685,8 +3453,6 @@ A lash-like weapon equipped with a multi-spectrum disruption field, this weapon 
 
 Taking the form of drills or energy borers, the Siege Wrecker is designed to destroy enemy bunkers and fortifications. When fielded with a Siege Wrecker, a Battle Automata has one singular job – open the gates. Structural Collapse: The wielder adds their Strength Bonus to the weapon’s Penetration against stationary
 
-121
-
 <!-- page 123 -->
 
 structures and fortifications. If the target fortification is destroyed, the area is considered clear terrain.
@@ -3730,8 +3496,6 @@ The Vultarax Arc Blaster is an Arc Weapon similar to the Heavy Arc Rifles used b
 The Precursor to the Cyclone Missile Launcher used by the Astartes, these cumbersome missile systems nonetheless contain bloodthirsty data-djinn that seek out and destroy enemies, no matter where they run.
 
 Setheno-Djinn: Successful Dodge tests taken against this weapon must be rerolled. The second result stands.
-
-122
 
 <!-- page 124 -->
 
@@ -3883,8 +3647,6 @@ Rare
 
 Djinn
 
-123
-
 <!-- page 125 -->
 
 ### BATTLE AUTOMATA EQUIPMENT
@@ -3914,8 +3676,6 @@ Near Unique
 Array
 
 Bio-Corrosive Rounds Extremely Rare
-
-124
 
 <!-- page 126 -->
 
@@ -3952,8 +3712,6 @@ Graviton: The value of the enemy’s Armor is added to damage the weapon deals. 
 #### IRAD PROJECTORS
 
 The Irad Projector class of weaponry are bulky projectors mounted to a bulky generator. They fire a blast of radiation that can boil a target alive, their bodies ripped apart at the cellular level. The unlucky few who survive will simply die later of radiation poisoning.
-
-125
 
 <!-- page 127 -->
 
@@ -3996,8 +3754,6 @@ A corrosive and incendiary compound that even the Imperium feels should have rem
 Phosphex Bombs inflict their base damage, ignoring armor and toughness, if the enemy fails a Hard (-20) Toughness test from the Toxic quality.
 
 Lingering Death: After resolving the Phosphex Bomb attack, make note of the blast’s final location.
-
-126
 
 <!-- page 128 -->
 
@@ -4042,8 +3798,6 @@ A battle-stave fit with shock charge generators, this weapon is most often seen 
 Two-handed weapons of perfectly aligned balance and durability, the offensive potential of a Paragon Blade is unmatched. Paragon Blades have diverse origins – some are ancient relics of the Dark Age of technology, others are Xenos prizes from beyond the Halo Stars. All are sought after by warriors supreme. Paragon Blades ALWAYS require two hands to use.
 
 Murderous Strike: When triggering Righteous Fury, the enemy must make a Challenging (+0) Toughness test or die like a bitch, unless they are immune to instant death in some way (Touched by the Fates, some sort of Eternal Warrior, etc).
-
-127
 
 <!-- page 129 -->
 
@@ -4157,8 +3911,6 @@ Haywire
 
 Unique
 
-128
-
 <!-- page 130 -->
 
 ### ARMOR AND EQUIPMENT OF THE IMPERIUM AND MECHANICUM
@@ -4205,8 +3957,6 @@ At the center of a vast web of information lies the Djinn Skein, allowing the be
 
 As a free action, at the start of the bearer’s turn, the bearer maymake a Challenging (+0) Tech Use test. If he succeeds, he may grant an ally within 15m a bonus of +10 to a Ballistic Skill test, or he may draw line of sight from an ally within 15m for firing Indirect weapons. A Djinn Skein cannot be used unless the user has the Mechanicus Implants trait.
 
-129
-
 <!-- page 131 -->
 
 #### GRAV WAVE GENERATOR
@@ -4236,8 +3986,6 @@ melee as the bearer of the Rad Furnace suffer -1 to their base Toughness Bonus. 
 In addition, the bearer of a Rad Furnace gains a +30 bonus to Toughness tests caused by weapons with the Toxic or Rad-Phage Qualities.
 
 Name Availability Void Armor Very Rare Mechanicum Protectiva Very Rare Iron Halo Very Rare Abeyant Near Unique Cyber Familiar Extremely Rare Djinn Skein Very Rare Grav Wave Generator Extremely Rare Psi Jammer Extremely Rare Rad Furnace Very Rare Cortex Controller Extremely Rare
-
-130
 
 <!-- page 132 -->
 
@@ -4297,8 +4045,6 @@ A psycho-crystalline weapon whose beams of energy can burn away nervous tissue, 
 
 Used by the Shadowseers to sow discord and confusion in enemy lines, the Hallucinogen Grenade Launcher fires airbursting containers of hallucinogenic gas that disrupts even the sT’aunchest of battle lines.
 
-131
-
 <!-- page 133 -->
 
 Name Class Range RoF Dam Pen Mag Rld Special Availability
@@ -4355,8 +4101,6 @@ Blast (3)
 
 Rare
 
-132
-
 <!-- page 134 -->
 
 ## Saedath Treasures
@@ -4378,8 +4122,6 @@ Some wargear is above and beyond what most will ever see – such relics have us
 Master-Crafted is a Craftsmanship level above Best, granting +2 damage to ranged and melee weapons in addition to the normal benefits from Best-Craftsmanship. Master-Crafted Armor reduces the Penetration of enemy weapons by 25%, rounding down. Master-Crafted gear may provide additional benefits if the GM decides so.
 
 Master-Crafted Wargear of any kind imposes a -50 Craftsmanship modifier to the Acquisition Test to acquire such hallowed items, and may never benefit from any kind of Scale bonus to the Acquisition Test. Penalties, however, remain in effect. However, an object MAY be upgraded from Best to Master-Crafted, if the GM deems there to be appropriate tools and resources. It is up to the GM to set the number of Degrees of Success for any Crafting tests, but it should be suitably high, and ideally performed in the presence of a true master of their craft!
-
-133
 
 <!-- page 135 -->
 
@@ -4443,8 +4185,6 @@ A pendant of rune-carved wraithbone, this artifact draws the watchful eye of Ceg
 
 When suffering damage from a Psychic attack or attack with the Warp Weapon quality, the bearer and allies within 15m may roll 1d10. On an 8+, that damage is ignored.
 
-134
-
 <!-- page 136 -->
 
 #### SHADOW STONE
@@ -4464,8 +4204,6 @@ The Ghoulmask grants the bearer the Fear (4) trait, which may only be resisted b
 A representation of the Tale of the Serpent’s Gift, this weapon illustrates the tale of Cegorach tricking a Cosmic Serpent for one fang in return for the light of the brightest star. When the star set, the serpent was enraged, but by then Cegorach was ready with a blade carved of the same fang. As battle lengthens, so does the thrusts of the blade. This relic may only be selected by a Harlequin of the Twilight Saedath.
 
 Serpent’s Gift: The bearer may perform X additional attacks in melee combat, stacking with talents that grant additional attacks, where X is equal to the turn number of the encounter. For example, attacking on Turn 2 of the encounter grants two additional attacks.
-
-135
 
 <!-- page 137 -->
 
@@ -4496,8 +4234,6 @@ Warscaper Drones allow the bearer and all allies within 10m to treat all difficu
 Seismic Fibrillator Node: A master of the battlefield can shape it to his liking. As a Full Action, the owner of the Warscaper Drone may make a Challenging (+0) Tech Use test. Success means all terrain within 150m becomes dangerous – enemy attempts to Move, Run, or Charge require a Hard (-20) Agility test. If this test is failed, then the enemy immediately falls prone and takes 1d5 wounds ignoring armour and toughness. This rapid terraforming may be maintained with a Difficult (-10) Tech Use test as a full action, the difficulty increasing by one step each turn (-10 becomes -20 the following round, and so on). Once the test is failed, the ground returns to normal, and the Seismic Fibrillator node cannot be used again unless maintained and recharged for a day somewhere safe (like the players’ ship). This field may be dismissed at any time by the drone’s owner.
 
 Name Availability DX-1 Translator Drone Scarce DX-W Warscaper Drone Extremely Rare
-
-136
 
 <!-- page 138 -->
 
@@ -4544,8 +4280,6 @@ Rifle 72” 600m 100m Railgun, Long-barrel
 Lascannon 108” 1000m 200m Turbo-Laser
 
 Destructor
-
-137
 
 <!-- page 139 -->
 
@@ -4615,8 +4349,6 @@ Speed
 
 Las/SP 2 Full 1 Lasgun Bolt 2 Full 1 Bolter Melta 2 Full 1 Meltagun Plasma 4 Full 1 Plasma Gun Flame 2 Full 1 Flamer Exotic Varies Varies Varies
 
-138
-
 <!-- page 140 -->
 
 #### SPECIAL QUALITIES
@@ -4661,8 +4393,6 @@ Weapon - 0 0 Sword 6 2 1 Chainsword 5 3 1 Big Choppa 4 4 1 Power Maul 3 6 2 Powe
 
 Special stuff the weapon can do. There are a number of special qualities, and it’s hard to know when specific ones will apply. The best thing to do is to use a known comparison, or read the quality’s flavor text and apply the trait. For example, if you are porting over a weapon described as a chain weapon, chances
 
-139
-
 <!-- page 141 -->
 
 are high it gets Tearing. Don’t apply too many – things will get stupid.
@@ -4703,8 +4433,6 @@ Engineer’s Guildmaster Velm realizes that, with the Squats’ future secure, i
 
 Many weeks of hard work and consecration, and the first new suit of exo-armor in hundreds of years is forged. Exo-Armor offers a 2+ save, so it has an armor value of 12 when properly sanctified, not to mention it’s environmentally sealed.
 
-140
-
 <!-- page 142 -->
 
 ### FORCE FIELDS
@@ -4734,8 +4462,6 @@ Special stuff the shield can do. There are a number of special qualities, and it
 Engineer’s Guildmaster Velm has not been able to sleep well – she feels something is off about the Exo-Armour she has wrought. The ancestors finally come to her, and Velm rushes to the forges in shock – she almost forgot the shield!
 
 Working nonstop to fix her grave error, she installs a shield to the Exo-Armour. Exo-Armor normally offers a 5++ save, so it has a PR field of 35, boosted within the 5 point margin to 40 thanks to Squattish ingenuity. Content she has brought honor to her ancestors, Velm returns to a good night’s sleep.
-
-141
 
 <!-- page 143 -->
 
@@ -4768,8 +4494,6 @@ Heavy Bolter (150m, -/-/6, 1d10+8X, Pen 5, Mag 120, Full, Tearing) Plasma Cannon
 #### Special Rules
 
 Skimmer: This vehicle hovers over the battlefield, allowing it to ignore terrain that would otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground. Armored Carriage: The pilot of a Scimitar Jetbike increases their effective Toughness Bonus by 2 for the purpose of damage soak.
-
-142
 
 <!-- page 144 -->
 
@@ -4808,8 +4532,6 @@ Turret-Mounted Volkite Demi-Culverin (280m, -/-/5, 3d10+8E, Pen 4, Deflagrate, T
 One Hull Mounted Weapon (Selected at purchase)
 
 Heavy Bolter (150m, -/-/6, 1d10+8X, Pen 5, Mag 120, Full, Tearing) Multi-Laser (150m, -/-/5, 2d10+10E, Pen 2, Mag 60, Full, Reliable) Lascannon (300m, S/–/–, 5d10+10 E, Pen 10, Mag 30, 2 Full, Proven (3))
-
-143
 
 <!-- page 145 -->
 
@@ -4851,8 +4573,6 @@ Particle cannons? Electromagnetic beams that flay the flesh and armor away? Spin
 
 Type: Ground Vehicle (Tracked) Tactical Speed: 12m
 
-144
-
 <!-- page 146 -->
 
 Cruising Speed: 35 kph Maneuverability: -10 Structural Integrity: 50 Size: Massive Armour: Front 36, Side 30, Rear 25 Crew: Driver Carrying Capacity: None.
@@ -4887,8 +4607,6 @@ Special Rules Galvanic Traction Drive Flare Shield Blessed Autosimulacra Environ
 
 Shock Ram: Employing an anbaric ram akin to a giant power weapon, the Shock Ram destroys all it comes in contact with. When executing the Ram Full Action, the Triaros counts its armor value as 50, and the Ram attack has the Haywire quality. When executing the Ram Full action against non-vehicle targets, the Shock Ram inflicts 1d5 hits (allocated to the closest enemy first, one hit per enemy) for 2d10+8E Pen 4 with the Shocking Quality.
 
-145
-
 <!-- page 147 -->
 
 Availability: Unique. If buying from a Forge World, the availability becomes Extremely Rare.
@@ -4920,8 +4638,6 @@ Servo Rig (8m, S/-/-, 3d10+10E, Pen 12)
 Power of the Machine Spirit: When firing the vehicle's weapons, the vehicle driver may fire one additional weapon system. That weapon's firing is directed by the pilot character, but uses the Machine Spirit's BS of 50. The attack does not benefit from any Talents or other attributes the driver possesses (in effect, it is being fired by the Machine Spirit).
 
 Availability: Unique. If buying from a Forge World, the availability becomes Near Unique.
-
-146
 
 <!-- page 148 -->
 
@@ -4968,8 +4684,6 @@ This upgrade may only be mounted on the Macrocarid Explorator, and reduces its t
 The Flare Shield is a special protective field that, instead of offering a protection rating, weakens enemy attacks before they reach the vehicle’s armor. Enemy ranged attacks against the vehicle’s Front
 
 Name Availability Anbaric Claw Extremely Rare Armored Ceramite Rare Auxiliary Drive Rare Blessed Autosimulacra Near Unique Explorator Adaptions Very Rare Explorator Augury Web Near Unique Flare Shield Near Unique Ramjet Diffraction Grid Near Unique
-
-147
 
 <!-- page 149 -->
 
@@ -5023,8 +4737,6 @@ Very Rare
 
 Haywire
 
-148
-
 <!-- page 150 -->
 
 #### KRAKEN PENETRATOR HEAVY MISSILE
@@ -5044,8 +4756,6 @@ So obviously the best thing to do is duct tape a bunch of them together, and dro
 The Electromagnetic Storm Charge is one of the Imperium’s few remaining Haywire weapons, a domain that has in recent years fallen to the specialization of Xenos. Able to disable all electronic systems and vehicles in a large radius, the Electromagnetic Storm Charge does little direct damage, but the sacred mystery of electromagnetism makes up for it.
 
 Rolls on the Haywire table are increased by 2 before applying the result. For example, a roll of 6 on the table is modified to 8 on the Haywire table.
-
-149
 
 <!-- page 151 -->
 
@@ -5085,8 +4795,6 @@ Two Pilot-operated Hull-Mounted Shuriken Cannon (110m, -/-/6, 2d10+6R, Pen 6, Ma
 
 Special Rules Skimmer Open-Topped Harlequin Holo-Fields Mirage Launchers
 
-150
-
 <!-- page 152 -->
 
 #### VOIDWEAVER JETBIKE
@@ -5112,8 +4820,6 @@ Prismatic Cannon (250m) Dispersed: (S/2/3, 2d10+3E Pen 10, Blast (4)) Lance (S/2
 Armorbane: Against Vehicles, Structures, and enemies with the Daemon Engine trait, the weapon's Penetration is doubled.
 
 Special Rules Skimmer Harlequin Holo-Fields Mirage Launchers
-
-151
 
 <!-- page 153 -->
 
@@ -5187,8 +4893,6 @@ Integrity
 
 3 30 20 Leman Russ 6 60 20 Knight 9 90 20 Baneblade 12 120 40 Plague Tower 30 300 50 Manta
 
-152
-
 <!-- page 154 -->
 
 #### SIZE
@@ -5227,8 +4931,6 @@ The vehicle is a Ground Vehicle, with an average tactical speed of 25m, 5m below
 
 Rockfist and Thexus give the tank one last look, before moving it aboard Catalyst station for transport.
 
-153
-
 <!-- page 155 -->
 
 ## New Ship Components
@@ -5265,8 +4967,6 @@ The peculiar mindset of the Squat allows for no slight to be forgotten. Individu
 
 No Grudge Unpunished: A Squat Hall of Grudges can be equipped to any class of Imperial voidship. Characters can spend one hour meditating on the
 
-154
-
 <!-- page 156 -->
 
 wrongs inflicted on them by any group they have encountered previously. Upon completion of the meditation, they gain the Hatred talent for that particular group, and may apply the Hatred bonus to shooting in Starship Combat. The effects last for one full day, at the end of which the character calms the fuck down, and may meditate anew, on a separate enemy if desired. Supplemental: This component is a Supplemental component. Power: 1 Space: 1 SP: +1
@@ -5295,8 +4995,6 @@ Deflagrate Macrobattery (Broadside) Ships: Light Cruisers, Cruisers, and above. 
 
 A scaled up version of the Photon weapons of the Mechanicum, the Photon Destructor fires a black lance of energy, its sustained beam capable of raking
 
-155
-
 <!-- page 157 -->
 
 across enemy hulls and inflicting inordinate damage before the beam must cool down. The Drukhari find it humorous.
@@ -5322,8 +5020,6 @@ During the Great Crusade, the threat of Phosphex to destroy a world or cleanse a
 is easily enough to deal a deathblow to an enemy vessel.
 
 Phosphex Bombardment: This weapon doubles the amount of Crew and Morale damage inflicted upon the target. Fire! Critical results that this weapon generates can only be put out by exposing the component to the void. If hit at least once in a barrage, the target reduces its Armor value by 1d5 after resolving all Phosphex Web-Projector hits. Core Architecture: This weapon Component is always revealed by successful Active Augury – it is too large to be concealed. Party Time: If this component is damaged, the vessel suffers one hit from the Phosphex Web- Projector, inflicting 2d5+3 hull integrity damage. If this component is destroyed, the vessel instead suffers 1d5 hits, and automatically inflicts a Fire! Critical result that can only be put out by exposing the component to the void. Nova Cannon Ships: Cruisers Power: 5 Space: 8 SP: 5 Str: 1d5 Dam: 2d5+3 Crit: 10 Range: 6-30
-
-156
 
 <!-- page 158 -->
 
@@ -5357,8 +5053,6 @@ BFG Class RPG Det. Margin Transport 7 3 Raider 15 5 Frigate 12 3 Lt. Cruiser 15 
 
 BFG Class RPG Hull Margin Transport 40 10 Raider 30 5 Frigate 35 5 Lt. Cruiser 60 5 Cruiser 65 5 Battlecruiser 70 5 Grand Cruiser 85 5 Battleship 100 5
 
-157
-
 <!-- page 159 -->
 
 #### ARMOR
@@ -5385,8 +5079,6 @@ When converting from BFG to the RPG, roughly every 5 points of Weapons Battery S
 
 Voidships may have special qualities that set them apart, such as the agility and dearth of crew of Aeldari voidships, or the ability to generate Ork upgrades on the Ork Voidship and Capital Upgrades of Battlefleet Koronus. Voidships are usually improved by some flavorful special qualities, but try not to go overboard!
 
-158
-
 <!-- page 160 -->
 
 ### EXAMPLE
@@ -5398,8 +5090,6 @@ The Iron Spire was primarily designed as a factory ship, so uses the Transport c
 As a Factory Ship, some of its internal power is drawn off towards the ever-burning forges (-5 Power Generation), but the forges within can be used to produce much of the Squat armory and weaponry at a paltry cost.
 
 Rockfist regards it as his second finest work, before returning to the paperwork on his FIRST finest work, the restoration of the Exelion-class Space Battleship looming outside…
-
-159
 
 <!-- page 161 -->
 
@@ -5419,8 +5109,6 @@ Have fun,
 
 Skullkrusher / The Shas’o / That Asshole / Like fuck am I putting my real name down
 
-160
-
 <!-- page 162 -->
 
 INT MAIN VOID; DATA RECORDING BATTLE AUTOMATA THETA-10-SIGMA STRING COGNOMEN: EXECUTOR THEXUS
@@ -5434,5 +5122,3 @@ OLD WEAPONS ARE ALREADY BRINGING NEW CRUELTIES HERE, AND IT IS GOOD – FEAR OF 
 FOREIGNERS LIKE THE HOUSE OF KORST’LA SELL GUNS TO ANY EXCERTUS IMPERIALIS WILLING TO BUY, AND FOREIGNERS LIKE ME TEACH THE LOCAL AUXILIA HOW TO USE THEM.
 
 THIS SECTOR IS A POWDER KEG. I GUESS I HAVE FOUND MYSELF A NEW HORUS HERESY…
-
-161
