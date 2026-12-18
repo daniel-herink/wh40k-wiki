@@ -5,6 +5,15 @@
   {
    "table": 0,
    "row": 0,
+   "name": "Integrated Weapon Components",
+   "kind": "gear",
+   "table_page": 59,
+   "section": ">VTYR_ZTf^\u0011 ERS]V\u0011# '+ HVRa`_\u0011FaXcRUVd",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
    "name": "Lathe-Laspistol",
    "kind": "weapon-ranged",
    "table_page": 61,
@@ -15,7 +24,7 @@
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 1,
    "name": "Lathe-Lasrifle",
    "kind": "weapon-ranged",
@@ -27,7 +36,7 @@
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 2,
    "name": "Lathe-Lasblaster",
    "kind": "weapon-ranged",
@@ -39,7 +48,7 @@
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 3,
    "name": "Phased Plasma Rifle",
    "kind": "weapon-ranged",
@@ -52,7 +61,7 @@
    "chars": 1088
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 4,
    "name": "Catalytic Mass Driver",
    "kind": "weapon-ranged",
@@ -65,7 +74,7 @@
    "chars": 846
   },
   {
-   "table": 0,
+   "table": 1,
    "row": 5,
    "name": "Heavy Catalytic Mass Driver",
    "kind": "weapon-ranged",
@@ -74,7 +83,7 @@
    "match": null
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 0,
    "name": "Coil-Whip",
    "kind": "weapon-thrown-or-grenade",
@@ -87,7 +96,7 @@
    "chars": 345
   },
   {
-   "table": 1,
+   "table": 2,
    "row": 1,
    "name": "Lathes Arc-Welder",
    "kind": "weapon-thrown-or-grenade",
@@ -103,7 +112,7 @@
    "category_text": "The Lathe Worlds are host to many astonishing weapon designs. As rare as they are deadly, these weapons sit high above the common small arms that permeate the Calixis Sector, and form the backbone of the Mechanicus’ military in the sector."
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 0,
    "name": "Percussion Mallet",
    "kind": "weapon-thrown-or-grenade",
@@ -112,7 +121,7 @@
    "match": null
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 1,
    "name": "Omnissian Rod ††",
    "kind": "weapon-thrown-or-grenade",
@@ -125,7 +134,7 @@
    "chars": 1531
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 2,
    "name": "Venator Blade Me",
    "kind": "weapon-thrown-or-grenade",
@@ -134,7 +143,7 @@
    "match": null
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 0,
    "name": "Haywire Grenade",
    "kind": "weapon-ranged",
@@ -150,7 +159,7 @@
    "category_text": "Despite their harmful effects upon machines, haywire devices are sanctioned by the Adeptus Mechanicus, and various patterns of Haywire Grenade are manufactured throughout the Calixis Sector."
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 1,
    "name": "Purity Round",
    "kind": "weapon-ranged",
@@ -163,7 +172,7 @@
    "chars": 485
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 2,
    "name": "Name Core-Gel — Scatter-Caster",
    "kind": "weapon-ranged",
@@ -172,7 +181,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 0,
    "name": "Alatus-Pattern Jump Pack",
    "kind": "gear",
@@ -185,7 +194,7 @@
    "chars": 1019
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 1,
    "name": "Enhanced Potentia Coil",
    "kind": "gear",
@@ -198,7 +207,7 @@
    "chars": 1415
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 2,
    "name": "Lathes Mechadendrite Stabilisers",
    "kind": "gear",
@@ -211,7 +220,7 @@
    "chars": 1128
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 3,
    "name": "Perinetus-Patt ern Servo-Ha rness",
    "kind": "gear",
@@ -220,7 +229,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 4,
    "name": "Servo-Claw",
    "kind": "gear",
@@ -233,7 +242,7 @@
    "chars": 1397
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 0,
    "name": "Spatha-Pattern Servitor",
    "kind": "gear",
@@ -242,7 +251,7 @@
    "match": null
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 1,
    "name": "Remidium-Pattern Servitor",
    "kind": "gear",
@@ -251,7 +260,7 @@
    "match": null
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 2,
    "name": "Velox-Pattern Servitor",
    "kind": "gear",
@@ -260,7 +269,7 @@
    "match": null
   },
   {
-   "table": 5,
+   "table": 6,
    "row": 3,
    "name": "C.A.T.",
    "kind": "gear",

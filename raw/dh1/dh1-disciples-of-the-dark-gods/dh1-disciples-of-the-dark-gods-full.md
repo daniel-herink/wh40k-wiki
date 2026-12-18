@@ -127,21 +127,9 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 #### INTRODUCTION
 
-
-
-
-
-
-
 3
 
 <!-- page 5 -->
-
-
-
-
-
-
 
 . d it down e swallowe cent as h h sweet s nose wit filled his mouth but r in his was bitte he poison he dais alice on t drained ch aced the and repl he thought he dead, T truly amongst t am Now I ne. e iron cro before th
 
@@ -1741,35 +1729,25 @@ Table 3-1: Xeno Weaponry
 
 Table 3-2: Xeno-Artefacts and Weapons
 
-#### Name Availability Cost
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Xeno Art
-
-Dubious Object Scarce 100+
-
-Provenanced Curio Rare 1,000+
-
-Unique Antiquity Very Rare 5,000+
-
-Crimson Bestiary Rare 275
-
-Deluvial Tincture (dose) Rare 300
-
-Nightweave Silk
-
-Gown Rare 1,000+
-
-Merchant’s Bolt Very Rare 5,000
-
-Zamarkand Rose Very Rare 15,000+
-
-Distilled Petals (dose) Very Rare 500
-
-Shuriken Pistol Very Rare 4,500
-
-Shuriken Catapult Very Rare 6,000
-
-Hrud Fusil Very Rare 12,000
+| Name | Availability | Cost |
+|---|---|---|
+| **Xeno Art** |  |  |
+| Dubious Object | Scarce | 100+ |
+| Provenanced Curio | Rare | 1,000+ |
+| Unique Antiquity | Very Rare | 5,000+ |
+| Crimson Bestiary | Rare | 275 |
+| Deluvial Tincture (dose) | Rare | 300 |
+| **Nightweave Silk** |  |  |
+| Gown | Rare | 1,000+ |
+| Merchant’s Bolt | Very Rare | 5,000 |
+| Zamarkand Rose | Very Rare | 15,000+ |
+| Distilled Petals (dose) | Very Rare | 500 |
+| Shuriken Pistol | Very Rare | 4,500 |
+| Shuriken Catapult | Very Rare | 6,000 |
+| Hrud Fusil | Very Rare | 12,000 |
+| Fra’al Glass Knife | Rare | 450 |
 
 Fra’al Glass Knife Rare 450
 
@@ -2859,9 +2837,16 @@ The creation of physical objects that sorcerers, occultists, and witches in orde
 
 Table 4-3: Unholy Artefacts
 
-#### Name Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Warp Amulet 7,000 Very Rare Parasite Doll 1,000 Rare Malefic Codex Lesser 5,000 Rare Greater 10,000+ Very Rare
+| Name | Cost | Availability |
+|---|---|---|
+| **Threshold: 22** |  |  |
+| Warp Amulet | 7,000 | Very Rare |
+| Parasite Doll | 1,000 | Rare |
+| **Malefic Codex** |  |  |
+| Lesser | 5,000 | Rare |
+| Greater | 10,000+ | Very Rare |
 
 #### Unholy Artefacts
 

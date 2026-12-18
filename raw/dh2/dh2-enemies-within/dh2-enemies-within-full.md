@@ -1320,25 +1320,19 @@ ChApter ii: fury And fire
 
 ### Table 2–4: Special Ammunition
 
-NAME AVAILABILITY
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-“Emperor’s Light” Thermal Bolts Rare
-
-“Emperor’s Wrath” Shard Bolts Scarce
-
-“Heretic’s Match” Incendiary Rounds Scarce
-
-Purgatus Stakes Extremely Rare
-
-Purity Bolts Very Rare
-
-Sanctified Ammunition Rare
-
-Silver Stakes Very Rare
-
-Theta-Pattern Concussion Bolts Very Rare
-
-Theta-Pattern Shock Bolts Very Rare
+| Name | Availability |
+|---|---|
+| “Emperor’s Light” Thermal Bolts | Rare |
+| “Emperor’s Wrath” Shard Bolts | Scarce |
+| “Heretic’s Match” Incendiary Rounds | Scarce |
+| Purgatus Stakes | Extremely Rare |
+| Purity Bolts | Very Rare |
+| Sanctified Ammunition | Rare |
+| Silver Stakes | Very Rare |
+| Theta-Pattern Concussion Bolts | Very Rare |
+| Theta-Pattern Shock Bolts | Very Rare |
 
 #### “emperor’s wrAth” shArd bolts
 
@@ -1452,16 +1446,11 @@ This upgrade uses powerful wards and a latticework of nullcircuitry to protect n
 |---|---|---|
 | **Used With: Any armour.** |  |  |
 | Adamantine Chainguard | +4 kg | Very Rare |
-
-Auto-Senses +2 kg Very Rare
-
-Brazier of Saint Roberto +10 kg Common
-
-Ceramite Plating +2 kg Rare
-
-Devotional Iconography +1 kg Common
-
-Hexagrammatic Wards — Extremely Rare
+| Auto-Senses | +2 kg | Very Rare |
+| Brazier of Saint Roberto | +10 kg | Common |
+| Ceramite Plating | +2 kg | Rare |
+| Devotional Iconography | +1 kg | Common |
+| Hexagrammatic Wards | — | Extremely Rare |
 
 49 ChApter ii: fury And fire
 

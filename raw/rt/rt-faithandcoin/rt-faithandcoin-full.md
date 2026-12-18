@@ -1680,11 +1680,16 @@ While most weapons are deadly by definition, many can be improved in some way to
 
 Table 3–6: Weapon Upgrades
 
-Name Wt Availability Adamantine 1 kg Rare Hilt Guard
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Blessed Edge — Very Rare Consecrated 1 kg Rare Filter Canister
-
-Discharge Pack 1 kg Scarce Psyocculum 1.5 kg Extremely Rare
+| Name | Wt | Availability |
+|---|---|---|
+| **one-handed weapon.** |  |  |
+| Adamantine Hilt Guard | 1 kg | Rare |
+| Blessed Edge | — | Very Rare |
+| Consecrated Filter Canister | 1 kg | Rare |
+| Discharge Pack | 1 kg | Scarce |
+| Psyocculum | 1.5 kg | Extremely Rare |
 
 #### Adamantine Hilt Guard
 
@@ -1716,9 +1721,19 @@ Some particularly pious warriors go into battle using consecrated or otherwise e
 
 Table 3–7: Unusual Ammunition
 
-Name Availability Blessed Ammunition Extremely Rare Capacitor Rounds Rare Dragonfire Bolts Very Rare Hellfire Bolts Extremely Rare High Explosive Rounds Scarce Kraken Rounds Extremely Rare Purgatus Stake-Bolts Extremely Rare Pyre Rounds Near Unique V R d V R
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-engeance ouns ery are
+| Name | Availability |
+|---|---|
+| Blessed Ammunition | Extremely Rare |
+| Capacitor Rounds | Rare |
+| Dragonfire Bolts | Very Rare |
+| Hellfire Bolts | Extremely Rare |
+| High Explosive Rounds | Scarce |
+| Kraken Rounds | Extremely Rare |
+| Purgatus Stake-Bolts | Extremely Rare |
+| Pyre Rounds | Near Unique |
+| V engeance ouns R d | V ery are R |
 
 92
 
@@ -1810,7 +1825,16 @@ Beyond the Maw, there are countless souls to be saved, untold treasures to be ha
 
 Table 3–9: Clothing and equipment
 
-Name Wt Availability Whisper Boots 1.5 kg Rare Scapular Incorruptus 1.5 kg Very Rare Djesset Talisman 0.1 kg Extremely Rare Eos Star Amulet 0.5 kg Extremely Rare Rosarius 1 kg Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| **emendous cost and effort. Still, the raw prestige of owning** |  |  |
+| Whisper Boots | 1.5 kg | Rare |
+| Scapular Incorruptus | 1.5 kg | Very Rare |
+| Djesset Talisman | 0.1 kg | Extremely Rare |
+| Eos Star Amulet | 0.5 kg | Extremely Rare |
+| Rosarius | 1 kg | Very Rare |
 
 <!-- page 96 -->
 
@@ -1898,21 +1922,33 @@ A clacking, wheezing contraption of brass, steel, and wood, the auto-ledger can 
 
 Bypass spikes are machine interfaces intended to circumvent electronic security systems. The complex matrices and algorithms embedded in the spike assail the machine spirit of any cogitator or electronic device it is connected to, seeking a weakness it can exploit. Once it passes through the electronic defences, the bypass spike provides limited access and control over a machine spirit, allowing the user to disable security systems or access data hidden behind techno-arcane barriers. An Explorer with a bypass spike gains a +20 bonus to Tech- Use Tests for the Security Systems Special Use of this Skill. If an Explorer succeeds on such a Test using a bypass spike, he reduces the time the Test requires by one minute per Degree of Success he scores on the Test (to a minimum of 10 seconds).
 
-Name Wt Availability Ashen Skull 1 kg Extremely Rare Auto-Ledger 90 kg Rare Bypass Spike 0.5 kg Rare Book of Saint Lucius 1.5 kg Average Catechism of 1 kg Scarce Saint Drusus
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Chirurgeon’s Tools 5 kg Rare Confessions of 1 kg Very Rare Kobras Aquairre
-
-Decryption Cogitator 200 kg Rare Digesta Emporia 1.5 kg Average Calixia
-
-Drusine Incense 0.5 kg Rare The Emperor’s Tarot 0.5 kg Very Rare Excruciator 2 kg Very Rare Krytron-plasma 0.5 kg Rare Detonator
-
-Laud Hailer 4 kg Rare Liber Heresius 1.5 kg Extremely Rare Maxims of Marquette 1 kg Scarce Notarikon of the 1 kg Rare Seven
-
-Saboteur’s Supplies 4 kg Rare Shock Collar 1.5 kg Scarce Thorian Missal 1 kg Average Uluméathi 2.5 kg Extremely Rare Plasma Syphon
-
-Van Heuring’s 2 kg Scarce Compendium
-
-Void Coffer 1000 kg Extremely Rare
+| Name | Wt | Availability |
+|---|---|---|
+| Ashen Skull | 1 kg | Extremely Rare |
+| Auto-Ledger | 90 kg | Rare |
+| Bypass Spike | 0.5 kg | Rare |
+| Book of Saint Lucius | 1.5 kg | Average |
+| Catechism of Saint Drusus | 1 kg | Scarce |
+| Chirurgeon’s Tools | 5 kg | Rare |
+| Confessions of Kobras Aquairre | 1 kg | Very Rare |
+| Decryption Cogitator | 200 kg | Rare |
+| Digesta Emporia Calixia | 1.5 kg | Average |
+| Drusine Incense | 0.5 kg | Rare |
+| The Emperor’s Tarot | 0.5 kg | Very Rare |
+| Excruciator | 2 kg | Very Rare |
+| Krytron-plasma Detonator | 0.5 kg | Rare |
+| Laud Hailer | 4 kg | Rare |
+| Liber Heresius | 1.5 kg | Extremely Rare |
+| Maxims of Marquette | 1 kg | Scarce |
+| Notarikon of the Seven | 1 kg | Rare |
+| Saboteur’s Supplies | 4 kg | Rare |
+| Shock Collar | 1.5 kg | Scarce |
+| Thorian Missal | 1 kg | Average |
+| Uluméathi Plasma Syphon | 2.5 kg | Extremely Rare |
+| Van Heuring’s Compendium | 2 kg | Scarce |
+| Void Coffer | 1000 kg | Extremely Rare |
 
 #### Book of Saint Lucius
 

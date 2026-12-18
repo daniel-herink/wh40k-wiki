@@ -2,5 +2,228 @@
  "source_path": "Dark Heresy - First Edition/Dark Heresy - Disciples of The Dark Gods.pdf",
  "slug": "dh1-disciples-of-the-dark-gods",
  "line": "dh1",
- "tables": []
+ "tables": [
+  {
+   "page": 74,
+   "header": [
+    "Name",
+    "Availability",
+    "Cost"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dubious Object",
+      "Availability": "Scarce",
+      "Cost": "100+"
+     },
+     "section": "Xeno Art",
+     "y": 111.5
+    },
+    {
+     "cells": {
+      "Name": "Provenanced Curio",
+      "Availability": "Rare",
+      "Cost": "1,000+"
+     },
+     "section": "Xeno Art",
+     "y": 127.0
+    },
+    {
+     "cells": {
+      "Name": "Unique Antiquity",
+      "Availability": "Very Rare",
+      "Cost": "5,000+"
+     },
+     "section": "Xeno Art",
+     "y": 142.0
+    },
+    {
+     "cells": {
+      "Name": "Crimson Bestiary",
+      "Availability": "Rare",
+      "Cost": "275"
+     },
+     "section": "Xeno Art",
+     "y": 157.5
+    },
+    {
+     "cells": {
+      "Name": "Deluvial Tincture (dose)",
+      "Availability": "Rare",
+      "Cost": "300"
+     },
+     "section": "Xeno Art",
+     "y": 173.0
+    },
+    {
+     "cells": {
+      "Name": "Gown",
+      "Availability": "Rare",
+      "Cost": "1,000+"
+     },
+     "section": "Nightweave Silk",
+     "y": 205.0
+    },
+    {
+     "cells": {
+      "Name": "Merchant’s Bolt",
+      "Availability": "Very Rare",
+      "Cost": "5,000"
+     },
+     "section": "Nightweave Silk",
+     "y": 219.5
+    },
+    {
+     "cells": {
+      "Name": "Zamarkand Rose",
+      "Availability": "Very Rare",
+      "Cost": "15,000+"
+     },
+     "section": "Nightweave Silk",
+     "y": 234.5
+    },
+    {
+     "cells": {
+      "Name": "Distilled Petals (dose)",
+      "Availability": "Very Rare",
+      "Cost": "500"
+     },
+     "section": "Nightweave Silk",
+     "y": 250.0
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Pistol",
+      "Availability": "Very Rare",
+      "Cost": "4,500"
+     },
+     "section": "Nightweave Silk",
+     "y": 265.0
+    },
+    {
+     "cells": {
+      "Name": "Shuriken Catapult",
+      "Availability": "Very Rare",
+      "Cost": "6,000"
+     },
+     "section": "Nightweave Silk",
+     "y": 281.0
+    },
+    {
+     "cells": {
+      "Name": "Hrud Fusil",
+      "Availability": "Very Rare",
+      "Cost": "12,000"
+     },
+     "section": "Nightweave Silk",
+     "y": 296.5
+    },
+    {
+     "cells": {
+      "Name": "Fra’al Glass Knife",
+      "Availability": "Rare",
+      "Cost": "450"
+     },
+     "section": "Nightweave Silk",
+     "y": 313.0
+    }
+   ],
+   "header_x": [
+    306.1,
+    409.9,
+    472.6
+   ],
+   "y": 78.5,
+   "zone": {
+    "x0": 298.1,
+    "x1": 603.8,
+    "baselines": [
+     78.5,
+     94.0,
+     111.5,
+     127.0,
+     142.0,
+     157.5,
+     173.0,
+     188.5,
+     205.0,
+     219.5,
+     234.5,
+     250.0,
+     265.0,
+     281.0,
+     296.5,
+     313.0
+    ]
+   }
+  },
+  {
+   "page": 120,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Warp Amulet",
+      "Cost": "7,000",
+      "Availability": "Very Rare"
+     },
+     "section": "Threshold: 22",
+     "y": 85.0
+    },
+    {
+     "cells": {
+      "Name": "Parasite Doll",
+      "Cost": "1,000",
+      "Availability": "Rare"
+     },
+     "section": "Threshold: 22",
+     "y": 100.0
+    },
+    {
+     "cells": {
+      "Name": "Lesser",
+      "Cost": "5,000",
+      "Availability": "Rare"
+     },
+     "section": "Malefic Codex",
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Greater",
+      "Cost": "10,000+",
+      "Availability": "Very Rare"
+     },
+     "section": "Malefic Codex",
+     "y": 143.0
+    }
+   ],
+   "header_x": [
+    306.1,
+    382.3,
+    436.2
+   ],
+   "y": 71.0,
+   "zone": {
+    "x0": 298.1,
+    "x1": 603.8,
+    "baselines": [
+     61.0,
+     71.0,
+     85.0,
+     100.0,
+     114.5,
+     128.5,
+     143.0
+    ]
+   }
+  }
+ ]
 }

@@ -261,6 +261,58 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Abyssal Bolts",
+   "kind": "gear",
+   "table_page": 45,
+   "section": null,
+   "match": "exact",
+   "page": 45,
+   "heading": "Abyssal Bolts",
+   "text": "A refinement of the crude Abyssal Charge grenade, and used by only fearless Radicals, Abyssal Bolts use embedded shards of corrupted metal to shred not just the flesh, but also the soul. Effect: A weapon using this ammunition gains the Crippling (2) and Tainted quality, but loses the Reliable and/or Sanctified qualities (if the weapon has them). Used With: Bolt weapons, crossbows.",
+   "chars": 383
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Nitidus Rounds",
+   "kind": "gear",
+   "table_page": 45,
+   "section": null,
+   "match": "exact",
+   "page": 45,
+   "heading": "Nitidus Rounds",
+   "text": "Made in secret by a number of Askellian Tech-Priests with hidden ties to the Ordo Malleus, these shotgun shells contain small, Warp-attuned crystals that burst into a bright sphere of light on impact, creating a psychic vacuum that is anathema to psykers and Daemons alike. Effect: When a psyker suffers damage from this weapon, he must make a Difficult (–10) Willpower test or be Stunned for a number of rounds equal to his degrees of failure. When a target with the Warp Instability trait suffers damage from this weapon, it must immediately test for Instability with a –10 penalty. Used With: Combat shotguns, shotguns.",
+   "chars": 622
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Psybolts",
+   "kind": "gear",
+   "table_page": 45,
+   "section": null,
+   "match": "exact",
+   "page": 45,
+   "heading": "Psybolts",
+   "text": "Psybolts lack the potency of true psycannon ammunition, but can still blast lesser Daemons to pieces with a few well-placed hits. Effect: The weapon using this ammunition gains the Daemonbane and Sanctified qualities, ignores all protective benefits granted by psychic powers, and inflicts +1 damage for every point of the user’s psy rating. Used With: Bolt weapons.",
+   "chars": 366
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Psyflame",
+   "kind": "gear",
+   "table_page": 45,
+   "section": null,
+   "match": "exact",
+   "page": 45,
+   "heading": "Psyflame",
+   "text": "Manufactured in a similar manner to the fuel that powers the Ordo Malleus incinerator, psyflame ammunition allows Daemon hunters to upgrade even basic flamers for anti-Daemon work. Effect: A weapon using this ammunition gains the Sanctified quality and ignores any protective benefits granted by psychic powers. Targets in its area of effect suffer a penalty to the Agility test to avoid it equal to 5 times the psyker’s psy rating. Used With: Flame weapons.",
+   "chars": 458
+  },
+  {
+   "table": 3,
+   "row": 0,
    "name": "Pentagramatic Wards",
    "kind": "gear",
    "table_page": 46,
@@ -272,7 +324,7 @@
    "chars": 867
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 1,
    "name": "Sacred Incense Burner",
    "kind": "gear",
@@ -285,7 +337,7 @@
    "chars": 578
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 2,
    "name": "Truesilver Filigree",
    "kind": "gear",
@@ -298,7 +350,7 @@
    "chars": 417
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 3,
    "name": "Truesilver Gilding",
    "kind": "gear",
@@ -311,7 +363,7 @@
    "chars": 439
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 4,
    "name": "Truesilver Weaving",
    "kind": "gear",
@@ -324,7 +376,7 @@
    "chars": 756
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 5,
    "name": "Unguents of Warding",
    "kind": "gear",
@@ -337,7 +389,7 @@
    "chars": 382
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 6,
    "name": "Warpleech Canister",
    "kind": "gear",
@@ -350,7 +402,7 @@
    "chars": 521
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 0,
    "name": "Heavy Power Armour",
    "kind": "armour",
@@ -366,7 +418,7 @@
    "category_text": "Granted to but a few outside of the elite Adeptus Astartes and the Adepta Sororitas, power armour has been a part of the Imperium since the Emperor’s conquest of Terra. Inquisitors, and sometimes their most honoured of Acolytes, are on occasion granted these ancient protective suits when facing the most powerful of foes. Heavy power armour grants the wearer the Auto-Stabilised and Unnatural Strength (1) trait, and increases the value of his Size (X) trait by 1. When used with the detachable helmet, it is environmentally sealed with its own oxygen supply and vox-"
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 1,
    "name": "Icon of the Just",
    "kind": "armour",
@@ -379,7 +431,7 @@
    "chars": 40
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 2,
    "name": "Obsidian Plate",
    "kind": "armour",
@@ -392,7 +444,7 @@
    "chars": 824
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 0,
    "name": "Banishing Rod",
    "kind": "gear",
@@ -405,7 +457,7 @@
    "chars": 866
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 1,
    "name": "Consecrated Scrolls",
    "kind": "gear",
@@ -418,7 +470,7 @@
    "chars": 500
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 2,
    "name": "Empyrean Brain Mine",
    "kind": "gear",
@@ -431,7 +483,7 @@
    "chars": 686
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 3,
    "name": "Psyocculum",
    "kind": "gear",

@@ -8,6 +8,7 @@ lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
+  - "dh1/dh1-game-master-s-kit p41"
   - "bc/bc-core-rulebook p175"
 ---
 
@@ -18,6 +19,7 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Body | 2 | 10 kg | 5 | Average |
+| DH1 Game Master's Kit | 41 | Body | 2 | — | — | — |
 | BC Core Rulebook | 175 | Body | 2 | 10.2 kg | — | Average |
 
 ## Description

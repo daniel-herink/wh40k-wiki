@@ -272,6 +272,64 @@
    }
   },
   {
+   "page": 48,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Death’s Grasp",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Enfeeble",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Festering Shroud",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 109.0
+    },
+    {
+     "cells": {
+      "Name": "Nurgle’s Breath",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 121.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    158.7
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 228.7,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     109.0,
+     121.0
+    ]
+   }
+  },
+  {
    "page": 56,
    "header": [
     "Name",

@@ -4104,7 +4104,20 @@ The backpack ammo/power pack is designed to supply the user with additional ammu
 
 Table 6–6: Gear
 
-Name Wt Availability Badge of Office — Near Unique Backpack Ammo / Power Pack 15 kg Common Cerebral Plug — Common Grav-chute 20 kg Scarce Sentinel Array 12 kg Near Unique Spoor Targeter — Very Rare Vindicare Spy Mask 2 kg Near Unique Vindicare Stealth Suit 5 kg Near Unique
+Cerebral Plug — Common
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Badge of Office | — | Near Unique |
+| Backpack Ammo / Power Pack | 15 kg | Common |
+| Cerebral Plug | — | Common |
+| Grav-chute | 20 kg | Scarce |
+| Sentinel Array | 12 kg | Near Unique |
+| Spoor Targeter | — | Very Rare |
+| Vindicare Spy Mask | 2 kg | Near Unique |
+| Vindicare Stealth Suit | 5 kg | Near Unique |
 
 145
 
@@ -4142,7 +4155,15 @@ This item of wargear appears as a matte-black bodyglove, specially fitted for th
 
 Table 6–7: Unusual Ammo
 
-Name Availability Executioner Shotgun Shells Very Rare Exitus Rounds Near Unique Exitus Hellfire Rounds Near Unique Exitus Shield-Breaker Rounds Unique Exitus Turbo-Penetrator Rounds Unique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Executioner Shotgun Shells | Very Rare |
+| Exitus Rounds | Near Unique |
+| Exitus Hellfire Rounds | Near Unique |
+| Exitus Shield-Breaker Rounds | Unique |
+| Exitus Turbo-Penetrator Rounds | Unique |
 
 ## Unusual Ammo
 

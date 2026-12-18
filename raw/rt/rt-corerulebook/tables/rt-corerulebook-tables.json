@@ -2376,6 +2376,479 @@
    }
   },
   {
+   "page": 134,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Compact",
+      "Wt": "x1/2",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Fire Selector",
+      "Wt": "+1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Forearm Weapon Mounting",
+      "Wt": "+1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 116.0
+    },
+    {
+     "cells": {
+      "Name": "Melee Attachment",
+      "Wt": "+2 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 134.0
+    },
+    {
+     "cells": {
+      "Name": "Mono",
+      "Wt": "+0 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 146.0
+    },
+    {
+     "cells": {
+      "Name": "Motion Predictor",
+      "Wt": "+0.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 158.5
+    },
+    {
+     "cells": {
+      "Name": "Photo-scope",
+      "Wt": "+0.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 171.0
+    },
+    {
+     "cells": {
+      "Name": "Preysense-scope",
+      "Wt": "+0.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 183.0
+    },
+    {
+     "cells": {
+      "Name": "Omni-scope",
+      "Wt": "+2 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 195.5
+    },
+    {
+     "cells": {
+      "Name": "Overcharge Pack",
+      "Wt": "+0.5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 208.0
+    },
+    {
+     "cells": {
+      "Name": "Red-Dot Laser Sight",
+      "Wt": "+0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 220.0
+    },
+    {
+     "cells": {
+      "Name": "Silencer",
+      "Wt": "+0.5 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 232.5
+    },
+    {
+     "cells": {
+      "Name": "Suspensors",
+      "Wt": "x1/2",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Telescopic Sight",
+      "Wt": "+1 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Vox Operated",
+      "Wt": "+0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 270.0
+    }
+   ],
+   "header_x": [
+    309.2,
+    400.7,
+    446.9
+   ],
+   "y": 73.5,
+   "zone": {
+    "x0": 301.2,
+    "x1": 614.1,
+    "baselines": [
+     73.5,
+     86.0,
+     98.5,
+     110.5,
+     116.0,
+     121.5,
+     134.0,
+     146.0,
+     158.5,
+     171.0,
+     183.0,
+     195.5,
+     208.0,
+     220.0,
+     232.5,
+     246.0,
+     258.0,
+     270.0
+    ]
+   }
+  },
+  {
+   "page": 136,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arrows/Quarrels",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Backpack Power Pack",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Shot",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 110.5
+    },
+    {
+     "cells": {
+      "Name": "Bullets",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 123.0
+    },
+    {
+     "cells": {
+      "Name": "Shells",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 135.5
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack (pistol)",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 147.5
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack (basic)",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 160.0
+    },
+    {
+     "cells": {
+      "Name": "Charge Pack (heavy)",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 172.5
+    },
+    {
+     "cells": {
+      "Name": "Fuel (pistol)",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 184.5
+    },
+    {
+     "cells": {
+      "Name": "Fuel (basic)",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 198.0
+    },
+    {
+     "cells": {
+      "Name": "Fuel (heavy)",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 210.0
+    },
+    {
+     "cells": {
+      "Name": "Bolt Shells",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 222.0
+    },
+    {
+     "cells": {
+      "Name": "Melta Canister (pistol)",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "Melta Canister (basic)",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 246.5
+    },
+    {
+     "cells": {
+      "Name": "Melta Canister (heavy)",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 259.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask (pistol)",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 271.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Flask (basic)",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 283.5
+    },
+    {
+     "cells": {
+      "Name": "Plasma aseavy Fl k (h )",
+      "Availability": "V ery are R"
+     },
+     "section": null,
+     "y": 296.0
+    },
+    {
+     "cells": {
+      "Name": "Exotic",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 308.0
+    }
+   ],
+   "header_x": [
+    309.2,
+    416.0
+   ],
+   "y": 73.5,
+   "zone": {
+    "x0": 301.2,
+    "x1": 614.1,
+    "baselines": [
+     73.5,
+     86.0,
+     98.5,
+     110.5,
+     123.0,
+     135.5,
+     147.5,
+     160.0,
+     172.5,
+     184.5,
+     198.0,
+     210.0,
+     222.0,
+     234.0,
+     246.5,
+     259.0,
+     271.0,
+     283.5,
+     296.0,
+     308.0
+    ]
+   }
+  },
+  {
+   "page": 136,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Amputator Shells",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 371.0
+    },
+    {
+     "cells": {
+      "Name": "Bleeder Rounds",
+      "Availability": "Rare"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 383.0
+    },
+    {
+     "cells": {
+      "Name": "Dumdum Bullets",
+      "Availability": "Scarce"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 395.5
+    },
+    {
+     "cells": {
+      "Name": "Expander Rounds",
+      "Availability": "Scarce"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 408.0
+    },
+    {
+     "cells": {
+      "Name": "Explosive Arrows/Quarrels",
+      "Availability": "Scarce"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 420.0
+    },
+    {
+     "cells": {
+      "Name": "Hot-Shot Charge Pack",
+      "Availability": "Scarce"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 432.5
+    },
+    {
+     "cells": {
+      "Name": "Inferno Shells",
+      "Availability": "Rare"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 445.0
+    },
+    {
+     "cells": {
+      "Name": "Man-stopper Bullets",
+      "Availability": "Scarce"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 457.0
+    },
+    {
+     "cells": {
+      "Name": "Tempest Bolt Shells",
+      "Availability": "Near Unique"
+     },
+     "section": "Table 5–11: Unusual Ammunition",
+     "y": 468.5
+    }
+   ],
+   "header_x": [
+    309.2,
+    460.1
+   ],
+   "y": 358.5,
+   "zone": {
+    "x0": 301.2,
+    "x1": 614.1,
+    "baselines": [
+     343.5,
+     358.5,
+     371.0,
+     383.0,
+     395.5,
+     408.0,
+     420.0,
+     432.5,
+     445.0,
+     457.0,
+     468.5
+    ]
+   }
+  },
+  {
    "page": 139,
    "header": [
     "Name",
@@ -2902,6 +3375,857 @@
      340.5,
      354.0,
      362.0
+    ]
+   }
+  },
+  {
+   "page": 143,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Amasec",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "De-tox",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Frenzon",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 110.5
+    },
+    {
+     "cells": {
+      "Name": "Injector",
+      "Wt": "—",
+      "Availability": "Plentiful"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 123.0
+    },
+    {
+     "cells": {
+      "Name": "Lho-sticks",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 135.5
+    },
+    {
+     "cells": {
+      "Name": "Medikit",
+      "Wt": "2 kg",
+      "Availability": "Common"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 147.5
+    },
+    {
+     "cells": {
+      "Name": "Medikit (Advanced)",
+      "Wt": "5 kg",
+      "Availability": "Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 160.0
+    },
+    {
+     "cells": {
+      "Name": "High Provender",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 172.5
+    },
+    {
+     "cells": {
+      "Name": "Obscura",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 184.5
+    },
+    {
+     "cells": {
+      "Name": "Ration Packs",
+      "Wt": "—",
+      "Availability": "Ubiquitous"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 196.5
+    },
+    {
+     "cells": {
+      "Name": "Recaf",
+      "Wt": "—",
+      "Availability": "Abundant"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 210.0
+    },
+    {
+     "cells": {
+      "Name": "Sacred Unguents",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 222.0
+    },
+    {
+     "cells": {
+      "Name": "Slaught",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "Stimm",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Thosophist’s Philtre",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 259.0
+    },
+    {
+     "cells": {
+      "Name": "Tranq",
+      "Wt": "—",
+      "Availability": "Abundant"
+     },
+     "section": "eXcessIVe dRug use",
+     "y": 271.0
+    }
+   ],
+   "header_x": [
+    343.2,
+    426.3,
+    467.9
+   ],
+   "y": 73.5,
+   "zone": {
+    "x0": 335.2,
+    "x1": 614.1,
+    "baselines": [
+     65.5,
+     73.5,
+     86.0,
+     98.5,
+     110.5,
+     123.0,
+     135.5,
+     147.5,
+     160.0,
+     172.5,
+     184.5,
+     196.5,
+     210.0,
+     222.0,
+     234.0,
+     246.0,
+     259.0,
+     271.0
+    ]
+   }
+  },
+  {
+   "page": 144,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Almanac Astrae Divinitus",
+      "Wt": "4",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Arms Coffer",
+      "Wt": "6",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Auspex/Scanner",
+      "Wt": "0.5",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 110.5
+    },
+    {
+     "cells": {
+      "Name": "Auto-quill",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 123.0
+    },
+    {
+     "cells": {
+      "Name": "Calculance Array",
+      "Wt": "120",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 135.5
+    },
+    {
+     "cells": {
+      "Name": "Combi-tool",
+      "Wt": "1",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 147.5
+    },
+    {
+     "cells": {
+      "Name": "Data-loom (Hadd-pattern)",
+      "Wt": "13",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 160.0
+    },
+    {
+     "cells": {
+      "Name": "Data-slate",
+      "Wt": "0.5",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 172.5
+    },
+    {
+     "cells": {
+      "Name": "Demolition Charge",
+      "Wt": "1",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 184.5
+    },
+    {
+     "cells": {
+      "Name": "Diagnostor",
+      "Wt": "4",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 198.0
+    },
+    {
+     "cells": {
+      "Name": "Glow-globe/Lamp Pack",
+      "Wt": "0.5",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 210.0
+    },
+    {
+     "cells": {
+      "Name": "Grapnel",
+      "Wt": "2",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 221.5
+    },
+    {
+     "cells": {
+      "Name": "Grapplehawk",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "Grav Chute",
+      "Wt": "15",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 246.5
+    },
+    {
+     "cells": {
+      "Name": "Jump Pack",
+      "Wt": "25",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Lord-Captain’s Baton",
+      "Wt": "1",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 270.0
+    },
+    {
+     "cells": {
+      "Name": "Magboots",
+      "Wt": "2",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 283.5
+    },
+    {
+     "cells": {
+      "Name": "Magnoculars",
+      "Wt": "0.5",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 296.0
+    },
+    {
+     "cells": {
+      "Name": "Manacles",
+      "Wt": "1",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 308.0
+    },
+    {
+     "cells": {
+      "Name": "Mefonte’s Orthodoxy",
+      "Wt": "2",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 320.5
+    },
+    {
+     "cells": {
+      "Name": "Melta-bomb",
+      "Wt": "12",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 333.0
+    },
+    {
+     "cells": {
+      "Name": "Micro-bead",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 345.0
+    },
+    {
+     "cells": {
+      "Name": "Multikey",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 357.5
+    },
+    {
+     "cells": {
+      "Name": "Multicompass",
+      "Wt": "4",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 370.0
+    },
+    {
+     "cells": {
+      "Name": "Navis Prima",
+      "Wt": "1",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 382.0
+    },
+    {
+     "cells": {
+      "Name": "Pict Recorder",
+      "Wt": "1",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 394.5
+    },
+    {
+     "cells": {
+      "Name": "Psy-focus",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 407.0
+    },
+    {
+     "cells": {
+      "Name": "Renumeration Engine",
+      "Wt": "7",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 419.0
+    },
+    {
+     "cells": {
+      "Name": "Shipboard Emergency Kit",
+      "Wt": "6",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 431.5
+    },
+    {
+     "cells": {
+      "Name": "Screamer",
+      "Wt": "1.5",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 444.0
+    },
+    {
+     "cells": {
+      "Name": "Servitor (Labor, Simple Monotask)",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 456.0
+    },
+    {
+     "cells": {
+      "Name": "Servitor (Combat)",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 468.5
+    },
+    {
+     "cells": {
+      "Name": "Servitor (Complex Multitask)",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 481.0
+    },
+    {
+     "cells": {
+      "Name": "Servo-Skull",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 493.0
+    },
+    {
+     "cells": {
+      "Name": "Stummer",
+      "Wt": "2",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 504.5
+    },
+    {
+     "cells": {
+      "Name": "Venom Ring",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 518.0
+    },
+    {
+     "cells": {
+      "Name": "Vox Caster",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 530.0
+    }
+   ],
+   "header_x": [
+    309.2,
+    436.5,
+    462.2
+   ],
+   "y": 73.5,
+   "zone": {
+    "x0": 301.2,
+    "x1": 614.1,
+    "baselines": [
+     73.5,
+     86.0,
+     98.5,
+     110.5,
+     123.0,
+     135.5,
+     147.5,
+     160.0,
+     172.5,
+     184.5,
+     198.0,
+     210.0,
+     221.5,
+     234.0,
+     246.5,
+     258.0,
+     270.0,
+     283.5,
+     296.0,
+     308.0,
+     320.5,
+     333.0,
+     345.0,
+     357.5,
+     370.0,
+     382.0,
+     394.5,
+     407.0,
+     419.0,
+     431.5,
+     444.0,
+     456.0,
+     468.5,
+     481.0,
+     493.0,
+     504.5,
+     518.0,
+     530.0
+    ]
+   }
+  },
+  {
+   "page": 153,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Augur Array",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Augmented Senses",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Baleful Eye",
+      "Availability": "Near Unique"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 110.5
+    },
+    {
+     "cells": {
+      "Name": "Ballistic Mechadendrite",
+      "Availability": "Very Rare†"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 123.0
+    },
+    {
+     "cells": {
+      "Name": "Bionic Limb",
+      "Availability": "Scarce"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 135.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Locomotion",
+      "Availability": "Scarce"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 147.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Respiratory System",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 160.0
+    },
+    {
+     "cells": {
+      "Name": "Bionic Heart",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 172.5
+    },
+    {
+     "cells": {
+      "Name": "Calculus Logi Upgrade",
+      "Availability": "Very Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 184.5
+    },
+    {
+     "cells": {
+      "Name": "Cortex Implants",
+      "Availability": "Very Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 197.0
+    },
+    {
+     "cells": {
+      "Name": "Cranial Armour",
+      "Availability": "Scarce"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 209.5
+    },
+    {
+     "cells": {
+      "Name": "Cybernetic Senses",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 221.5
+    },
+    {
+     "cells": {
+      "Name": "Locator Matrix",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "Manipulator Mechadendrite",
+      "Availability": "Very Rare†"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 246.5
+    },
+    {
+     "cells": {
+      "Name": "Medicae Mechadendrite",
+      "Availability": "Very Rare†"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 258.5
+    },
+    {
+     "cells": {
+      "Name": "Memorance Implant",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 271.0
+    },
+    {
+     "cells": {
+      "Name": "Mind Impulse Unit",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 283.5
+    },
+    {
+     "cells": {
+      "Name": "MIU Weapon Interface",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 296.0
+    },
+    {
+     "cells": {
+      "Name": "Optical Mechadendrite",
+      "Availability": "Very Rare†"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 308.0
+    },
+    {
+     "cells": {
+      "Name": "Respiratory Filter Implant",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 320.5
+    },
+    {
+     "cells": {
+      "Name": "Scribe-tines",
+      "Availability": "Scarce"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 333.0
+    },
+    {
+     "cells": {
+      "Name": "Subskin Armour",
+      "Availability": "Very Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 345.0
+    },
+    {
+     "cells": {
+      "Name": "Synthetic Muscle Grafts",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 357.5
+    },
+    {
+     "cells": {
+      "Name": "Utility Mechadendrite",
+      "Availability": "Very Rare†"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 370.0
+    },
+    {
+     "cells": {
+      "Name": "Voidskin",
+      "Availability": "Scarce"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 382.0
+    },
+    {
+     "cells": {
+      "Name": "Volitor Implant",
+      "Availability": "Rare"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 394.5
+    },
+    {
+     "cells": {
+      "Name": "Vox Implant†",
+      "Availability": "Scarce"
+     },
+     "section": "attachINg BIoNIcs aNd ImPlaNts",
+     "y": 407.0
+    }
+   ],
+   "header_x": [
+    343.2,
+    455.2
+   ],
+   "y": 73.5,
+   "zone": {
+    "x0": 335.2,
+    "x1": 614.1,
+    "baselines": [
+     65.5,
+     73.5,
+     86.0,
+     98.5,
+     110.5,
+     119.5,
+     123.0,
+     135.5,
+     147.5,
+     160.0,
+     172.5,
+     184.5,
+     197.0,
+     209.5,
+     221.5,
+     234.0,
+     243.5,
+     246.5,
+     255.5,
+     258.5,
+     271.0,
+     283.5,
+     296.0,
+     306.0,
+     308.0,
+     320.5,
+     333.0,
+     345.0,
+     357.5,
+     366.0,
+     370.0,
+     382.0,
+     394.5,
+     407.0,
+     416.0
     ]
    }
   }

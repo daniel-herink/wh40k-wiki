@@ -144,6 +144,58 @@
   {
    "table": 3,
    "row": 0,
+   "name": "Death’s Grasp",
+   "kind": "gear",
+   "table_page": 48,
+   "section": null,
+   "match": "exact",
+   "page": 47,
+   "heading": "Death’s Grasp",
+   "text": "Victim’s unfortunate to contract Death’s Grasp live a pathetic life at the very edge of death. Sapped of all energy, any task they perform might be their last. Effects: A character infected with this Disease cannot remove Levels of Fatigue. Whenever he gains a level of Fatigue, each other character within 1d10 metres is also exposed to the Disease (and must make the Test to resist it). If a character slips into Unconsciousness due to excessive levels of Fatigue while infected with this Disease, he perishes. Characters dedicated to Nurgle can carry this Disease, but can still remove levels of Fatigue as normal while infected. Treatment: Curing Death’s Grasp requires constant rest for at least a week, at the end of which the character may make a Routine (+20) Toughness Test; if he succeeds, he recovers, but if he fails, he remains infected and gains 1 level of Fatigue.",
+   "chars": 879
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Enfeeble",
+   "kind": "gear",
+   "table_page": 48,
+   "section": null,
+   "match": "exact",
+   "page": 47,
+   "heading": "Enfeeble",
+   "text": "Enfeeble is a brutal malady that slowly corrodes the victim’s bones into dust. Many of Nurgle’s most dedicated devotees inject themselves with the virulent plague, seeing death as the ultimate expression of devotion. Effects: A character infected by Enfeeble suffers 1d5 Agility Damage each time he takes a Full Action or two Half Actions during one of his Turns during Structured Time, or whenever he takes strenuous action during Narrative Time. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering,” instead revelling in the wracking affliction. Treatment: To be cured of Enfeeble, a character must remove all of the Agility Damage (see page 256 of the Black Crusade Core Rulebook) the disease has caused through rest or other means.",
+   "chars": 801
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Festering Shroud",
+   "kind": "gear",
+   "table_page": 48,
+   "section": null,
+   "match": "exact",
+   "page": 48,
+   "heading": "Festering Shroud",
+   "text": "Festering Shroud is an insidious blight first encountered by voidship crews entering the Lower Vortex. Exceptionally contagious, those that contract the disease find their bodies converted into chimneys of pestilence, spreading a vile miasma wherever they go. Effects: A character infected by Festering Shroud constantly emits an unnatural green fog that spreads around him in a 7-metre diameter cloud. At the end of each 24-hour period for which he has the disease, a character must make a Challenging (+0) Toughness Test; if he fails, his flesh putrefies, collapsing in on itself in a vile torrent. Roll 1d5 on a randomly determined Impact Critical Effect Table (see pages 252–253 of the Black Crusade Core Rulebook), adding +1 to the roll for every Degree of Failure he scored on the Test beyond the first and apply the result. Whenever another character enters the cloud, he must make a Routine (+20) Toughness Test or contract the Disease. Characters dedicated to Nurgle can carry this Disease but do not suffer the portions of any Critical Effect the Disease causes them that would cause them to suffer Blood Loss or die. Treatment: Curing Festering Shroud requires constant rest for at least a week and a successful Challenging (+0) Medicae Check on the part of the character or a healer.",
+   "chars": 1295
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Nurgle’s Breath",
+   "kind": "gear",
+   "table_page": 48,
+   "section": null,
+   "match": "exact",
+   "page": 48,
+   "heading": "Nurgle’s Breath",
+   "text": "Sometimes seen as a boon, Nurgle’s Breath is popular among many Plague Cults for its ability to propagate quickly. However, those who understand the infection know that death lurks around the corner each time the afflicted use this most contagious “gift.” Effects: A character infected by Nurgle’s Breath gains a new attack with the following profile: (Pistol; 10m; S/–/–; Dam 2d10 E; Pen 2; Corrosive, Spray, Toxic [2]). This attack cannot Jam, but if the character ever rolls two results of 7 on the Damage dice, he immediately explodes in a disgusting shower of pus and slimy gore. Obviously, he dies, and each character within 3d10 metres suffers an immediate hit from the weapon. Any character who fails a Toughness Test to resist the Toxic Quality from Nurgle’s Breath contracts the Disease. Characters dedicated to Nurgle suffer the effects of this Disease as normal, though they rarely view it as “suffering.” Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks and a successful Hard (–20) Medicae Check on the part of the character or a healer.",
+   "chars": 1078
+  },
+  {
+   "table": 4,
+   "row": 0,
    "name": "Butcher Scythes†",
    "kind": "weapon-ranged",
    "table_page": 56,
@@ -155,7 +207,7 @@
    "chars": 397
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 1,
    "name": "Devourer Lash",
    "kind": "weapon-ranged",
@@ -168,7 +220,7 @@
    "chars": 291
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 2,
    "name": "Dire Harpoon†",
    "kind": "weapon-ranged",
@@ -181,7 +233,7 @@
    "chars": 671
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 3,
    "name": "Flesh Cage†",
    "kind": "weapon-ranged",
@@ -194,7 +246,7 @@
    "chars": 401
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 4,
    "name": "Harvester†",
    "kind": "weapon-ranged",
@@ -207,7 +259,7 @@
    "chars": 358
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 5,
    "name": "Helmaw",
    "kind": "weapon-ranged",
@@ -220,7 +272,7 @@
    "chars": 265
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 6,
    "name": "Helram†",
    "kind": "weapon-ranged",
@@ -233,7 +285,7 @@
    "chars": 264
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 7,
    "name": "Pit of Despair†",
    "kind": "weapon-ranged",
@@ -246,7 +298,7 @@
    "chars": 830
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 8,
    "name": "Ray of Decomposition",
    "kind": "weapon-ranged",
@@ -259,7 +311,7 @@
    "chars": 272
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 9,
    "name": "Slaughterer Limb†",
    "kind": "weapon-ranged",
@@ -272,7 +324,7 @@
    "chars": 328
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 10,
    "name": "Star of Chaos† (Melee)",
    "kind": "weapon-ranged",
@@ -284,7 +336,7 @@
    "category_text": "Weapons blessed by Nurgle often appear as though ready to crumble or break. Their decrepit forms belie their true lethality, however. Even the slightest cut can bring death to thousands. Infused with plagues created within the depths of Nurgle’s Garden, the Fly Lord’s weapons dispense infections and maladies to all those who refuse the Plague Father’s gifts. Some of these weapons are Daemon Weapons, which are described on page 194 of the Black Crusade Core Rulebook."
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 11,
    "name": "Star of Chaos† (Ranged)",
    "kind": "weapon-ranged",
@@ -297,7 +349,7 @@
    "chars": 460
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 12,
    "name": "Warp Accelerator†",
    "kind": "weapon-ranged",
@@ -310,7 +362,7 @@
    "chars": 531
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 13,
    "name": "Warpflame Vents†",
    "kind": "weapon-ranged",
@@ -323,7 +375,7 @@
    "chars": 417
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 0,
    "name": "Hellfire Gaze†",
    "kind": "weapon-ranged",
@@ -336,7 +388,7 @@
    "chars": 249
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 1,
    "name": "Soul Shrive†",
    "kind": "weapon-ranged",
@@ -349,7 +401,7 @@
    "chars": 331
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 2,
    "name": "Death’s Hand†",
    "kind": "weapon-ranged",
@@ -362,7 +414,7 @@
    "chars": 333
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 3,
    "name": "Spectral Blade†",
    "kind": "weapon-ranged",

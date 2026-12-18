@@ -383,6 +383,177 @@
    }
   },
   {
+   "page": 146,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Badge of Office",
+      "Wt": "—",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 647.0
+    },
+    {
+     "cells": {
+      "Name": "Backpack Ammo / Power Pack",
+      "Wt": "15 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 659.5
+    },
+    {
+     "cells": {
+      "Name": "Cerebral Plug",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 673.0
+    },
+    {
+     "cells": {
+      "Name": "Grav-chute",
+      "Wt": "20 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 684.0
+    },
+    {
+     "cells": {
+      "Name": "Sentinel Array",
+      "Wt": "12 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 696.5
+    },
+    {
+     "cells": {
+      "Name": "Spoor Targeter",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 709.0
+    },
+    {
+     "cells": {
+      "Name": "Vindicare Spy Mask",
+      "Wt": "2 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 721.0
+    },
+    {
+     "cells": {
+      "Name": "Vindicare Stealth Suit",
+      "Wt": "5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 733.0
+    }
+   ],
+   "header_x": [
+    304.9,
+    418.6,
+    458.9
+   ],
+   "y": 634.5,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     634.5,
+     647.0,
+     659.5,
+     673.0,
+     684.0,
+     696.5,
+     709.0,
+     721.0,
+     733.0
+    ]
+   }
+  },
+  {
+   "page": 148,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Executioner Shotgun Shells",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Exitus Rounds",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Exitus Hellfire Rounds",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 106.0
+    },
+    {
+     "cells": {
+      "Name": "Exitus Shield-Breaker Rounds",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 118.5
+    },
+    {
+     "cells": {
+      "Name": "Exitus Turbo-Penetrator Rounds",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 131.0
+    }
+   ],
+   "header_x": [
+    304.9,
+    446.0
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.5,
+     94.0,
+     106.0,
+     118.5,
+     131.0
+    ]
+   }
+  },
+  {
    "page": 211,
    "header": [
     "Name",

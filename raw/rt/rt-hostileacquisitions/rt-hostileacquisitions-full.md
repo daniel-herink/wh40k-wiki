@@ -1423,7 +1423,21 @@ Rather than the conventional payload of dense metal shot, these shotgun shells i
 
 Table 2—15: Unusual Ammunition
 
-Name Availability Bolt Shells Rare Flechette Shells Rare Flechette Shells (Toxic) Very Rare Fyceline-tipped Rounds Very Rare Gas Rounds Special Micro-blast Needles Extremely Rare Incendiary Rounds Rare Shrieker Ammunition Unique Solid Slugs Common Stun Shells Scarce Toxin-saturated Promethium Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Bolt Shells | Rare |
+| Flechette Shells | Rare |
+| Flechette Shells (Toxic) | Very Rare |
+| Fyceline-tipped Rounds | Very Rare |
+| Gas Rounds | Special |
+| Micro-blast Needles | Extremely Rare |
+| Incendiary Rounds | Rare |
+| Shrieker Ammunition | Unique |
+| Solid Slugs | Common |
+| Stun Shells | Scarce |
+| Toxin-saturated Promethium | Rare |
 
 60
 
@@ -1716,7 +1730,17 @@ A simple skinplant, a thief ’s light is a simple luminescent panel housed in t
 
 Table 2—20: Cybernetics and Implants
 
-Name Availability Ætheric Wave-spars Very Rare Thief ’s Light Scarce Servo-limb Scarce Weapon Bracing Rare Interkeratic Implants Scarce Twitch-mask Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| **Cybernetics** |  |
+| Ætheric Wave-spars | Very Rare |
+| Thief ’s Light | Scarce |
+| Servo-limb | Scarce |
+| Weapon Bracing | Rare |
+| Interkeratic Implants | Scarce |
+| Twitch-mask | Very Rare |
 
 large amounts of light which would give the user’s presence away. The light is powered by the user’s own body heat, and the design is extremely simple and reliable.
 

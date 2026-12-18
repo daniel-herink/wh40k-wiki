@@ -6466,7 +6466,43 @@ Relatively easy to operate, these proximity alarms alert their users to incoming
 
 Table 5—16: Tools
 
-Name Wt Availability Auspex/Scanner 1 kg Scarce Cartograph 1 kg Rare Chrono — Average Combi-Tool 1 kg Rare Comm Leach 1 kg Very Rare Data-slate 0.5 kg Common Demolition Charge 1 kg Rare Demolitions Kit 8 kg Very Rare Disguise Kit 1 kg Rare Forgery Kit 1 kg Very Rare Glow-Globe/Lamp 0.5 kg Abundant Graffitio Paints 1 kg Plentiful Grapnel & Line 2 kg Average Injector 0.5 kg Average Lascutter 4 kg Scarce Laud Hailer 2 kg Rare Scrap Code Generator 3 kg Extremely Rare Magnoculars 0.5 kg Average Medi-kit 2 kg Common Micro-bead — Average Multikey — Scarce Null Rod 1 kg Near Unique Pict Recorder 1 kg Average Promethium 1 kg Average Psy-Focus — Average Rendering Apothecarium 20 kg Extremely Rare Screamer 2 kg Scarce Signal Jammer 2 kg Rare Static Generator 3 kg Very Rare Stummer 2 kg Average Torture Tools 2 kg Rare Unholy Icon 0.5 kg Extremely Rare Vox-Caster 4 kg Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Auspex/Scanner | 1 kg | Scarce |
+| Cartograph | 1 kg | Rare |
+| Chrono | — | Average |
+| Combi-Tool | 1 kg | Rare |
+| Comm Leach | 1 kg | Very Rare |
+| Data-slate | 0.5 kg | Common |
+| Demolition Charge | 1 kg | Rare |
+| Demolitions Kit | 8 kg | Very Rare |
+| Disguise Kit | 1 kg | Rare |
+| Forgery Kit | 1 kg | Very Rare |
+| Glow-Globe/Lamp | 0.5 kg | Abundant |
+| Graffitio Paints | 1 kg | Plentiful |
+| Grapnel & Line | 2 kg | Average |
+| Injector | 0.5 kg | Average |
+| Lascutter | 4 kg | Scarce |
+| Laud Hailer | 2 kg | Rare |
+| Scrap Code Generator | 3 kg | Extremely Rare |
+| Magnoculars | 0.5 kg | Average |
+| Medi-kit | 2 kg | Common |
+| Micro-bead | — | Average |
+| Multikey | — | Scarce |
+| Null Rod | 1 kg | Near Unique |
+| Pict Recorder | 1 kg | Average |
+| Promethium | 1 kg | Average |
+| Psy-Focus | — | Average |
+| Rendering Apothecarium | 20 kg | Extremely Rare |
+| Screamer | 2 kg | Scarce |
+| Signal Jammer | 2 kg | Rare |
+| Static Generator | 3 kg | Very Rare |
+| Stummer | 2 kg | Average |
+| Torture Tools | 2 kg | Rare |
+| Unholy Icon | 0.5 kg | Extremely Rare |
+| Vox-Caster | 4 kg | Scarce |
 
 To activate, the player must succeed on a Tech-Use Test, but the GM will roll this test in secret; players will not know how well the device is working until later on, if they are lucky! Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls and other barriers may reduce the alarm’s range. Simple models (Poor Craftsmanship) will only detect loud noises or fast movements nearby while more advanced models (Good Craftsmanship) can be programmed to specific sound, movement, or even odour ranges and can also have more subtle warning methods (such as screaming only into comm channels).
 

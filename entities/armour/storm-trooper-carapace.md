@@ -8,6 +8,7 @@ lines: [dh1, rt, ow]
 tags: [armour, line-dh1, line-rt, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p146"
+  - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
   - "ow/ow-core-rulebook p196"
   - "ow/ow-game-master-s-kit p40"
@@ -20,6 +21,7 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | All | 6 | 17 kg | 3,750 | Very Rare |
+| DH1 Game Master's Kit | 41 | All | 6 | — | — | — |
 | RT Core Rulebook | 139 | All | 6 | 15 kg | — | Very Rare |
 | OW Core Rulebook | 196 | All | 6 | 15 kg | — | Very Rare |
 | OW Game Master's Kit | 40 | All | 6 | — | — | — |

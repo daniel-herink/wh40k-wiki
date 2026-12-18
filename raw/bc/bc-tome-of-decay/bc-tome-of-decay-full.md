@@ -1375,7 +1375,14 @@ Treatment: To be cured of Enfeeble, a character must remove all of the Agility D
 
 Table 2–7: Diseases
 
-Name Availability Death’s Grasp Very Rare Enfeeble Rare Festering Shroud Rare Nurgle’s Breath Extremely Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Death’s Grasp | Very Rare |
+| Enfeeble | Rare |
+| Festering Shroud | Rare |
+| Nurgle’s Breath | Extremely Rare |
 
 #### Festering Shroud
 

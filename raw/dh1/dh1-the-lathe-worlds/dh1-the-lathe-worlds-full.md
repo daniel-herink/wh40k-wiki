@@ -1339,11 +1339,12 @@ Integrated Weapons are linked to and draw power directly from the Potentia Coil,
 
 &)
 
-ERS]V#'+ HVRa`_FaXcRUVd
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Name Weight Cost Availability Integrated Weapon 0 5 k 200 E l R
-
-+. g xtremey are Components
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| **>VTYR_ZTf^ ERS]V# '+ HVRa`_FaXcRUVd** |  |  |  |
+| Integrated Weapon Components | +0 5 k .g | 200 | Extremey are l R |
 
 connected to a Potentia Coil, Integrated Weapons have unlimited ammunition and do not need to be reloaded (unless otherwise noted). Integrated Weapons do not Jam; whenever an Integrated Weapon would suffer a Jam, the user instead takes 1 Level of Fatigue as the drain on their own Potentia Coil starts to wear them down. Integrated Weapons are always physically linked to their user, and cannot be dropped or discarded without first disconnecting them from the user’s Potentia Coil or other power source. Disconnecting or reconnecting an Integrated Weapon to a Potentia Coil requires an Ordinary (+10) Tech-Use Test and is a Half Action. Some Integrated Weapons take the place of limbs, or are mounted within the body such as at a shoulder or above the hip. In these instances, quick removal might be impossible and might require dedicated medical staff and the correct facilities before they can be disconnected. It is up to the GM to determine how difficult removing such a weapon would be, as well as whether it is possible to remove it in the first place.
 

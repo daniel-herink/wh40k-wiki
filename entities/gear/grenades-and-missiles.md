@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-within"
@@ -52,6 +53,7 @@ sources:
 | [Choke Grenade](#choke-grenade) | DH2 |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
 | [Deathspitter](#deathspitter) | DW |
+| [Det-Cord and Tape](#det-cord-and-tape) | DH1 |
 | [Devourer](#devourer) | DW |
 | [EMP Grenade](#emp-grenade) | DW |
 | [Filament](#filament) | RT |
@@ -61,6 +63,7 @@ sources:
 | [Frag Grenade](#frag-grenade) | DH1, DH2, RT, BC, OW |
 | [Frag Missile](#frag-missile) | DH2, RT, BC, OW |
 | [Frag Round](#frag-round) | OW |
+| [Fyceline](#fyceline) | DH1 |
 | [Geode](#geode) | RT |
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
@@ -76,8 +79,9 @@ sources:
 | [Legion Frag Grenade](#legion-frag-grenade) | BC |
 | [Legion Krak Grenade](#legion-krak-grenade) | BC |
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
+| [Limpet Mine](#limpet-mine) | DH1 |
 | [Maccabian Frag Grenade](#maccabian-frag-grenade) | OW |
-| [Melta Bomb](#melta-bomb) | DH2, OW |
+| [Melta Bomb](#melta-bomb) | DH1, DH2, RT, OW |
 | [Microgrenade (Frag)](#microgrenade-frag) | RT |
 | [Microgrenade (Krak)](#microgrenade-krak) | RT |
 | [Minefield Missile](#minefield-missile) | OW |
@@ -430,6 +434,16 @@ _Source: RT faithandcoin, p. 87_
 
 _No description in source._
 
+## Det-Cord and Tape
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | 1 kg | 20 | Common |
+
+### Description
+
+_No description in source._
+
 ## Devourer
 
 | Source | Page | Class | Range | Dam | Pen | Special |
@@ -588,6 +602,18 @@ _Source: DH2 Core Rulebook, p. 158_
 These explosives use a combustible charge and special fillers of shrapnel fragments. Imperial frag grenades are roughly the size of a clenched fist and covered with a heavily notched shell, both to increase the shrapnel produced and provide a more secure grip for throwing.
 
 _Source: OW Core Rulebook, p. 183 (described under “Frag”)_
+
+## Fyceline
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | 1 kg | 70 | Average |
+
+### Description
+
+A chemical used in many standard Imperial explosives, it is mined from rare ores and its production often becomes the primary tithe for many planets. Refined fyceline can be used to fashion crude explosives. Fyceline explosives inflict 1d10+5 X Damage for every kilogram used in their construction and have a blast radius of five times their weight in kilograms.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179_
 
 ## Geode
 
@@ -857,6 +883,16 @@ Containing advanced sensoriums and guidance cogitators that lock on their target
 
 _Source: RT faithandcoin, p. 87_
 
+## Limpet Mine
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | 3 kg | 55 | Scarce |
+
+### Description
+
+_No description in source._
+
 ## Maccabian Frag Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -871,12 +907,26 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ## Melta Bomb
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 202 | — | — | — | — | — | 12 kg | Very Rare |
-| DH2 Core Rulebook | 158 | — | — | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | Very Rare |
+| Source | Page | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | — | — | — | 4 kg | 100 | Rare |
+| RT Core Rulebook | 144 | — | — | — | 12 kg | — | Very Rare |
+| OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare |
+| DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare |
 
 ### Description
+
+Designed to be manually fixed to their target with mag-adhesives, melta bombs detonate with a charge of intense heat similar in effect to a melta weapon, and are ideal for destroying bulkheads, vehicle hulls and other heavily armoured targets. Imperial melta bombs are roughly domed in shape but heavy and unwieldy and not designed to be thrown. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179_
+
+#### Rogue Trader
+
+Melta bombs are affixed to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a melta-gun beam, and are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
+
+_Source: RT Core Rulebook, p. 146_
+
+#### Only War
 
 Perhaps the most powerful portable explosive in existence, melta bombs use magna-adhesives to adhere to metallic surfaces where they detonate with a lethal shaped charge of intense heat, similar in effect to a melta weapon. They are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. The common Imperial variety is roughly domed in shape but heavy and unwieldy. Handles on the casing allow the user to heft the bomb and slap it into place against the target surface, but it is not practical to throw (especially should the explosive side be facing the user when it detonates). A melta bomb explodes for 6d10 E Damage, Penetration 12, with a range of two metres and the Flame and Melta Qualities.
 

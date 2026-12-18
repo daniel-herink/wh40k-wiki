@@ -5487,11 +5487,30 @@ This heavy bracing allows a single ranged weapon to be mounted along the arm, wi
 
 Table 6-13: Weapon Upgrades
 
-Name Weight Availability Auxiliary Grenade +2.5kg Rare Launcher
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Compact x1/2 Average Exterminator +1kg Common Extra Grip x1/3 Common Forearm Weapon +1kg Scarce Mounting
-
-Melee Attachment +2kg Plentiful Mono +0kg Scarce Motion Predictor +0.5kg Very Rare Omni-Scope +2kg Near Unique Overcharge Pack +0.5kg Common Photo Sight +0.5kg Very Rare Preysense Sight +0.5kg Very Rare Red-Dot Laser Sight +0.5kg Scarce Silencer +0.5kg Plentiful Suspensors x1/2 Extremely Rare Targeter +1.5kg Rare Telescopic Sight +1kg Average Tox Dispenser +0.75kg Rare Tripod and Bipod +2kg Average Vox-Operated +0.5kg Rare
+| Name | Wt | Availability |
+|---|---|---|
+| Auxiliary Grenade Launcher | +2.5kg | Rare |
+| Compact | x1/2 | Average |
+| Exterminator | +1kg | Common |
+| Extra Grip | x1/3 | Common |
+| Forearm Weapon Mounting | +1kg | Scarce |
+| Melee Attachment | +2kg | Plentiful |
+| Mono | +0kg | Scarce |
+| Motion Predictor | +0.5kg | Very Rare |
+| Omni-Scope | +2kg | Near Unique |
+| Overcharge Pack | +0.5kg | Common |
+| Photo Sight | +0.5kg | Very Rare |
+| Preysense Sight | +0.5kg | Very Rare |
+| Red-Dot Laser Sight | +0.5kg | Scarce |
+| Silencer | +0.5kg | Plentiful |
+| Suspensors | x1/2 | Extremely Rare |
+| Targeter | +1.5kg | Rare |
+| Telescopic Sight | +1kg | Average |
+| Tox Dispenser | +0.75kg | Rare |
+| Tripod and Bipod | +2kg | Average |
+| Vox-Operated | +0.5kg | Rare |
 
 #### MELEE ATTACHMENT
 
@@ -5641,7 +5660,31 @@ A reason for the large number of las weapons in the Imperium is the relative abu
 
 Table 6–14: Ammunition
 
-Name Availability Arrows/Quarrels Common Shot Common Bullets Plentiful Cartridge Common Backpack Power Pack Rare Charge Cell Common Charge Pack (pistol) Common Charge Pack (basic) Common Charge Pack (heavy) Rare Fuel (pistol) Scarce Fuel (basic) Scarce Fuel (heavy) Scarce Bolt Shells Rare Melta Canister (pistol) Very Rare Melta Canister (basic) Very Rare Melta Canister (heavy) Very Rare Plasma Flask (pistol) Rare Plasma Flask (basic) Rare Plasma Flask (heavy) Very Rare Exotic Very Rare Artillery Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Arrows/Quarrels | Common |
+| Shot | Common |
+| Bullets | Plentiful |
+| Cartridge | Common |
+| Backpack Power Pack | Rare |
+| Charge Cell | Common |
+| Charge Pack (pistol) | Common |
+| Charge Pack (basic) | Common |
+| Charge Pack (heavy) | Rare |
+| Fuel (pistol) | Scarce |
+| Fuel (basic) | Scarce |
+| Fuel (heavy) | Scarce |
+| Bolt Shells | Rare |
+| Melta Canister (pistol) | Very Rare |
+| Melta Canister (basic) | Very Rare |
+| Melta Canister (heavy) | Very Rare |
+| Plasma Flask (pistol) | Rare |
+| Plasma Flask (basic) | Rare |
+| Plasma Flask (heavy) | Very Rare |
+| Exotic | Very Rare |
+| Artillery | Very Rare |
 
 #### BACKPACK AMMO PACK /POWER PACK
 
@@ -5683,7 +5726,19 @@ These massive shells are proprietary to the weapons with which they are associat
 
 Table 6–15: Unusual Ammunition
 
-Name Availability Amputator Shell Extremely Rare Bleeder Round Rare Dumdum Bullets Scarce Expander Rounds Scarce Explosive Arrows/Quarrels Scarce Hot-Shot Charge Pack Scarce Inferno Shell Rare Man-Stopper Bullets Scarce Tempest Bolt Shell Near Unique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Amputator Shell | Extremely Rare |
+| Bleeder Round | Rare |
+| Dumdum Bullets | Scarce |
+| Expander Rounds | Scarce |
+| Explosive Arrows/Quarrels | Scarce |
+| Hot-Shot Charge Pack | Scarce |
+| Inferno Shell | Rare |
+| Man-Stopper Bullets | Scarce |
+| Tempest Bolt Shell | Near Unique |
 
 ## UNUSUAL AMMUNITION
 
@@ -5898,8 +5953,17 @@ Table 6-20: Clothing and Worn Gear
 |---|---|---|
 | **Wargear** |  |  |
 | Chameleoline Cloak | 0.5 kg | Rare |
-
-Cli p/Drop Harness 2 kg Common Deadspace Earpiece – Very Rare Filtration Plugs – Common Photo-Visors/Contacts 0.5 kg Scarce Preysense Goggles 0.5 kg Very Rare Rebreather 1 kg Scarce Recoil Gloves 0.5 kg Common Respirator/Gas Mask 0.5 kg Average Survival Suit – Average Synskin 2 kg Very Rare Void Suit 8 kg Scarce
+| Cli /D prop arness H | 2 kg | Common |
+| Deadspace Earpiece | – | Very Rare |
+| Filtration Plugs | – | Common |
+| Photo-Visors/Contacts | 0.5 kg | Scarce |
+| Preysense Goggles | 0.5 kg | Very Rare |
+| Rebreather | 1 kg | Scarce |
+| Recoil Gloves | 0.5 kg | Common |
+| Respirator/Gas Mask | 0.5 kg | Average |
+| Survival Suit | – | Average |
+| Synskin | 2 kg | Very Rare |
+| Void Suit | 8 kg | Scarce |
 
 #### FILTRATION PLUGS
 
@@ -5961,13 +6025,21 @@ A generic name for a variety of combat drugs most often used with Penal Legions.
 
 Table 6-21: Drugs
 
-De-Tox – Rare Frenzon – Very Rare Lho-Sticks – Common Obscura – Rare Recaf – Abundant Sacred Unguents – Very Rare Slaught – Scarce Spook – Rare Stimm – Average Tranq – Abundant
-
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
 | Name | Wt | Availability |
 |---|---|---|
 | Amasec | – | Scarce |
+| De-Tox | – | Rare |
+| Frenzon | – | Very Rare |
+| Lho-Sticks | – | Common |
+| Obscura | – | Rare |
+| Recaf | – | Abundant |
+| Sacred Unguents | – | Very Rare |
+| Slaught | – | Scarce |
+| Spook | – | Rare |
+| Stimm | – | Average |
+| Tranq | – | Abundant |
 
 <!-- page 200 -->
 
@@ -6228,7 +6300,45 @@ Bionic replacement limbs are assumed to operate at the same level of strength an
 
 Table 6-24: Cybernetics
 
-Name Availability Augur Array Rare Autosanguine Very Rare Baleful Eye Near Unique Ballistic Mechadendrite Very Rare† Bionic Arm Scarce Bionic Legs Scarce Bionic Respiratory System Rare Bionic Heart Very Rare Calculus Logi Upgrade Very Rare Cerebral Implants Very Rare Cranial Armour Scarce Cybernetic Senses Rare Ferric Lure Implants Very Rare Interface Port Rare Internal Reservoir Rare Locator Matrix Rare Luminen Capacitor Very Rare Maglev Coils Very Rare Manipulator Mechadendrite Very Rare† Medicae Mechadendrite Very Rare† Memorance Implant Rare Mind Impulse Unit Rare MIU Weapon Interface Rare Optical Mechadendrite Very Rare† Respiratory Filter Implant Rare Subskin Armour Very Rare Synthmuscle Rare Utility Mechadendrite Very Rare† Vocal Implant Scarce Volitor Implant Rare † Some cybernetic systems are only provided to tech-adepts of the Adeptus Mechanicus, though it is possible that skilled hereteks might risk the Machine Cult’s wrath by implanting crude versions of these systems in anyone willing to pay their price.
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| **Cybernetics** |  |
+| Augur Array | Rare |
+| Autosanguine | Very Rare |
+| Baleful Eye | Near Unique |
+| Ballistic Mechadendrite | Very Rare† |
+| Bionic Arm | Scarce |
+| Bionic Legs | Scarce |
+| Bionic Respiratory System | Rare |
+| Bionic Heart | Very Rare |
+| Calculus Logi Upgrade | Very Rare |
+| Cerebral Implants | Very Rare |
+| Cranial Armour | Scarce |
+| Cybernetic Senses | Rare |
+| Ferric Lure Implants | Very Rare |
+| Interface Port | Rare |
+| Internal Reservoir | Rare |
+| Locator Matrix | Rare |
+| Luminen Capacitor | Very Rare |
+| Maglev Coils | Very Rare |
+| Manipulator Mechadendrite | Very Rare† |
+| Medicae Mechadendrite | Very Rare† |
+| Memorance Implant | Rare |
+| Mind Impulse Unit | Rare |
+| MIU Weapon Interface | Rare |
+| Optical Mechadendrite | Very Rare† |
+| Respiratory Filter Implant | Rare |
+| Subskin Armour | Very Rare |
+| Synthmuscle | Rare |
+| Utility Mechadendrite | Very Rare† |
+| Vocal Implant | Scarce |
+| Volitor Implant | Rare |
+
+† Some cybernetic systems are only provided to tech-adepts of the
+
+† Some cybernetic systems are only provided to tech-adepts of the Adeptus Mechanicus, though it is possible that skilled hereteks might risk the Machine Cult’s wrath by implanting crude versions of these systems in anyone willing to pay their price.
 
 #### BIONIC ARM
 

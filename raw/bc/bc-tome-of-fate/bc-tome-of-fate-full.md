@@ -774,9 +774,13 @@ Armour
 
 Locations Name Covered AP Wt Availability Magma Suit All 9 90kg Near Unique
 
-Force Field Name Protection Rating Wt Availability Prismatic 60 3kg Near Unique Amulet
+<!-- table: force-field (structured; see tables/*-tables.json) -->
 
-Shimmering Extremely Psy Rating x9 1kg Robes Rare
+| Name | Protection | Wt | Availability |
+|---|---|---|---|
+| **Force Field** |  |  |  |
+| Prismatic Amulet | 60 | 3kg | Near Unique |
+| Shimmering Robes | Psy Rating x9 | 1kg | Extremely Rare |
 
 ## Force Fields
 

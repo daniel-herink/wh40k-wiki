@@ -1383,6 +1383,127 @@
    }
   },
   {
+   "page": 61,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolt Shells",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 611.0
+    },
+    {
+     "cells": {
+      "Name": "Flechette Shells",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 623.0
+    },
+    {
+     "cells": {
+      "Name": "Flechette Shells (Toxic)",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 635.5
+    },
+    {
+     "cells": {
+      "Name": "Fyceline-tipped Rounds",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 648.0
+    },
+    {
+     "cells": {
+      "Name": "Gas Rounds",
+      "Availability": "Special"
+     },
+     "section": null,
+     "y": 660.0
+    },
+    {
+     "cells": {
+      "Name": "Micro-blast Needles",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 672.5
+    },
+    {
+     "cells": {
+      "Name": "Incendiary Rounds",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 685.0
+    },
+    {
+     "cells": {
+      "Name": "Shrieker Ammunition",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 697.0
+    },
+    {
+     "cells": {
+      "Name": "Solid Slugs",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 709.5
+    },
+    {
+     "cells": {
+      "Name": "Stun Shells",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 722.0
+    },
+    {
+     "cells": {
+      "Name": "Toxin-saturated Promethium",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 734.0
+    }
+   ],
+   "header_x": [
+    91.6,
+    216.0
+   ],
+   "y": 598.5,
+   "zone": {
+    "x0": 83.6,
+    "x1": 286.0,
+    "baselines": [
+     598.5,
+     611.0,
+     623.0,
+     635.5,
+     648.0,
+     660.0,
+     672.5,
+     685.0,
+     697.0,
+     709.5,
+     722.0,
+     734.0
+    ]
+   }
+  },
+  {
    "page": 63,
    "header": [
     "Name",
@@ -1571,6 +1692,83 @@
      160.5,
      173.5,
      186.5
+    ]
+   }
+  },
+  {
+   "page": 69,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ætheric Wave-spars",
+      "Availability": "Very Rare"
+     },
+     "section": "Cybernetics",
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Thief ’s Light",
+      "Availability": "Scarce"
+     },
+     "section": "Cybernetics",
+     "y": 94.5
+    },
+    {
+     "cells": {
+      "Name": "Servo-limb",
+      "Availability": "Scarce"
+     },
+     "section": "Cybernetics",
+     "y": 107.0
+    },
+    {
+     "cells": {
+      "Name": "Weapon Bracing",
+      "Availability": "Rare"
+     },
+     "section": "Cybernetics",
+     "y": 119.0
+    },
+    {
+     "cells": {
+      "Name": "Interkeratic Implants",
+      "Availability": "Scarce"
+     },
+     "section": "Cybernetics",
+     "y": 131.5
+    },
+    {
+     "cells": {
+      "Name": "Twitch-mask",
+      "Availability": "Very Rare"
+     },
+     "section": "Cybernetics",
+     "y": 144.0
+    }
+   ],
+   "header_x": [
+    339.6,
+    469.0
+   ],
+   "y": 70.0,
+   "zone": {
+    "x0": 331.6,
+    "x1": 610.3,
+    "baselines": [
+     58.5,
+     70.0,
+     82.0,
+     94.5,
+     107.0,
+     119.0,
+     131.5,
+     144.0
     ]
    }
   }

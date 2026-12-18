@@ -1,8 +1,8 @@
 {
  "slug": "rt-corerulebook",
  "pages": 402,
- "chars": 1690032,
- "avg_chars": 4204,
+ "chars": 1691455,
+ "avg_chars": 4207,
  "empty_pages": [
   1,
   17,
@@ -13,10 +13,10 @@
  "glyphs": 1737317,
  "dup_dropped": 85576,
  "rotated_dropped": 24578,
- "table_dropped": 8085,
- "tables_rendered": 17,
+ "table_dropped": 10995,
+ "tables_rendered": 23,
  "lig_joins": 1,
  "dup_ratio": 0.0493,
- "seconds": 82.4,
+ "seconds": 135.8,
  "error": null
 }

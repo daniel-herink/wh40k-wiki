@@ -173,6 +173,60 @@
    }
   },
   {
+   "page": 125,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Runes of Warding",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 622.5
+    },
+    {
+     "cells": {
+      "Name": "Runes of Witnessing",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 635.5
+    },
+    {
+     "cells": {
+      "Name": "Spirit Stone",
+      "Wt": "1 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 648.5
+    }
+   ],
+   "header_x": [
+    338.2,
+    436.4,
+    469.7
+   ],
+   "y": 609.5,
+   "zone": {
+    "x0": 330.2,
+    "x1": 601.5,
+    "baselines": [
+     609.5,
+     622.5,
+     635.5,
+     648.5
+    ]
+   }
+  },
+  {
    "page": 132,
    "header": [
     "Name",

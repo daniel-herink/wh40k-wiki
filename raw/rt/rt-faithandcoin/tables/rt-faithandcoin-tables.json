@@ -1462,6 +1462,188 @@
    }
   },
   {
+   "page": 92,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Adamantine Hilt Guard",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": "one-handed weapon.",
+     "y": 183.0
+    },
+    {
+     "cells": {
+      "Name": "Blessed Edge",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "one-handed weapon.",
+     "y": 202.0
+    },
+    {
+     "cells": {
+      "Name": "Consecrated Filter Canister",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": "one-handed weapon.",
+     "y": 221.0
+    },
+    {
+     "cells": {
+      "Name": "Discharge Pack",
+      "Wt": "1 kg",
+      "Availability": "Scarce"
+     },
+     "section": "one-handed weapon.",
+     "y": 241.0
+    },
+    {
+     "cells": {
+      "Name": "Psyocculum",
+      "Wt": "1.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "one-handed weapon.",
+     "y": 253.0
+    }
+   ],
+   "header_x": [
+    304.9,
+    384.6,
+    431.8
+   ],
+   "y": 164.0,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     154.0,
+     164.0,
+     177.0,
+     183.0,
+     189.0,
+     202.0,
+     215.0,
+     221.0,
+     227.0,
+     241.0,
+     253.0
+    ]
+   }
+  },
+  {
+   "page": 93,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blessed Ammunition",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 448.5
+    },
+    {
+     "cells": {
+      "Name": "Capacitor Rounds",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 460.5
+    },
+    {
+     "cells": {
+      "Name": "Dragonfire Bolts",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 474.0
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Bolts",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 487.0
+    },
+    {
+     "cells": {
+      "Name": "High Explosive Rounds",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 500.0
+    },
+    {
+     "cells": {
+      "Name": "Kraken Rounds",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 512.0
+    },
+    {
+     "cells": {
+      "Name": "Purgatus Stake-Bolts",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 526.0
+    },
+    {
+     "cells": {
+      "Name": "Pyre Rounds",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 539.0
+    },
+    {
+     "cells": {
+      "Name": "V engeance ouns R d",
+      "Availability": "V ery are R"
+     },
+     "section": null,
+     "y": 552.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    207.9
+   ],
+   "y": 434.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 277.8,
+    "baselines": [
+     434.5,
+     448.5,
+     460.5,
+     474.0,
+     487.0,
+     500.0,
+     512.0,
+     526.0,
+     539.0,
+     552.5
+    ]
+   }
+  },
+  {
    "page": 95,
    "header": [
     "Name",
@@ -1552,6 +1734,81 @@
    }
   },
   {
+   "page": 95,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Whisper Boots",
+      "Wt": "1.5 kg",
+      "Availability": "Rare"
+     },
+     "section": "emendous cost and effort. Still, the raw prestige of owning",
+     "y": 604.0
+    },
+    {
+     "cells": {
+      "Name": "Scapular Incorruptus",
+      "Wt": "1.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "emendous cost and effort. Still, the raw prestige of owning",
+     "y": 617.0
+    },
+    {
+     "cells": {
+      "Name": "Djesset Talisman",
+      "Wt": "0.1 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "emendous cost and effort. Still, the raw prestige of owning",
+     "y": 630.0
+    },
+    {
+     "cells": {
+      "Name": "Eos Star Amulet",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "emendous cost and effort. Still, the raw prestige of owning",
+     "y": 643.0
+    },
+    {
+     "cells": {
+      "Name": "Rosarius",
+      "Wt": "1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "emendous cost and effort. Still, the raw prestige of owning",
+     "y": 656.0
+    }
+   ],
+   "header_x": [
+    338.9,
+    428.9,
+    477.2
+   ],
+   "y": 590.5,
+   "zone": {
+    "x0": 330.9,
+    "x1": 603.8,
+    "baselines": [
+     585.5,
+     590.5,
+     604.0,
+     617.0,
+     630.0,
+     643.0,
+     656.0
+    ]
+   }
+  },
+  {
    "page": 97,
    "header": [
     "Name",
@@ -1622,6 +1879,274 @@
      195.0,
      208.0,
      221.0
+    ]
+   }
+  },
+  {
+   "page": 98,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ashen Skull",
+      "Wt": "1 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Auto-Ledger",
+      "Wt": "90 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Bypass Spike",
+      "Wt": "0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 108.5
+    },
+    {
+     "cells": {
+      "Name": "Book of Saint Lucius",
+      "Wt": "1.5 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 121.5
+    },
+    {
+     "cells": {
+      "Name": "Catechism of Saint Drusus",
+      "Wt": "1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 140.5
+    },
+    {
+     "cells": {
+      "Name": "Chirurgeon’s Tools",
+      "Wt": "5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 160.0
+    },
+    {
+     "cells": {
+      "Name": "Confessions of Kobras Aquairre",
+      "Wt": "1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 178.5
+    },
+    {
+     "cells": {
+      "Name": "Decryption Cogitator",
+      "Wt": "200 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 198.0
+    },
+    {
+     "cells": {
+      "Name": "Digesta Emporia Calixia",
+      "Wt": "1.5 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 217.0
+    },
+    {
+     "cells": {
+      "Name": "Drusine Incense",
+      "Wt": "0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 236.0
+    },
+    {
+     "cells": {
+      "Name": "The Emperor’s Tarot",
+      "Wt": "0.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 249.0
+    },
+    {
+     "cells": {
+      "Name": "Excruciator",
+      "Wt": "2 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 262.0
+    },
+    {
+     "cells": {
+      "Name": "Krytron-plasma Detonator",
+      "Wt": "0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 280.0
+    },
+    {
+     "cells": {
+      "Name": "Laud Hailer",
+      "Wt": "4 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 300.5
+    },
+    {
+     "cells": {
+      "Name": "Liber Heresius",
+      "Wt": "1.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 313.5
+    },
+    {
+     "cells": {
+      "Name": "Maxims of Marquette",
+      "Wt": "1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 326.5
+    },
+    {
+     "cells": {
+      "Name": "Notarikon of the Seven",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 345.5
+    },
+    {
+     "cells": {
+      "Name": "Saboteur’s Supplies",
+      "Wt": "4 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 364.5
+    },
+    {
+     "cells": {
+      "Name": "Shock Collar",
+      "Wt": "1.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 377.5
+    },
+    {
+     "cells": {
+      "Name": "Thorian Missal",
+      "Wt": "1 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 391.5
+    },
+    {
+     "cells": {
+      "Name": "Uluméathi Plasma Syphon",
+      "Wt": "2.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 410.0
+    },
+    {
+     "cells": {
+      "Name": "Van Heuring’s Compendium",
+      "Wt": "2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 435.0
+    },
+    {
+     "cells": {
+      "Name": "Void Coffer",
+      "Wt": "1000 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 454.0
+    }
+   ],
+   "header_x": [
+    304.9,
+    394.9,
+    438.2
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     108.5,
+     121.5,
+     134.5,
+     140.5,
+     146.5,
+     160.0,
+     172.0,
+     178.5,
+     184.0,
+     198.0,
+     211.0,
+     217.0,
+     223.0,
+     236.0,
+     249.0,
+     262.0,
+     275.0,
+     280.0,
+     287.0,
+     300.5,
+     313.5,
+     326.5,
+     339.5,
+     345.5,
+     351.5,
+     364.5,
+     377.5,
+     391.5,
+     403.5,
+     410.0,
+     415.5,
+     429.0,
+     435.0,
+     441.0,
+     454.0
     ]
    }
   },

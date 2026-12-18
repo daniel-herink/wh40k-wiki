@@ -5059,7 +5059,13 @@ A Magos Biologis attempts to graft the spider-like eyes of a Dusk Stalker onto a
 
 Table 6-3: Xenos Tools
 
-Name Wt Cost Availability Ork Pulsa-Mine 20 kg 2,000 Very Rare Q’Orl Mind Grub 1 kg Special Special Transgenic Grafting — 20,000 Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Ork Pulsa-Mine | 20 kg | 2,000 | Very Rare |
+| Q’Orl Mind Grub | 1 kg | Special | Special |
+| Transgenic Grafting | — | 20,000 | Very Rare |
 
 Failure on the Medicae Test indicates that the graft has not taken and deals 1d10 Damage to the victim (unmodified for armour or Toughness) and an additional 1d10 Insanity Points. Failure on the Forbidden Lore Test indicates that the graft has taken, but the surgeon’s knowledge of alien biology is flawed—instead of a trait or Talent, the victim instead gains a mutation (either random or chosen by the GM) as well as 1d10 Corruption Points. Failure on both indicates that the operation itself is an outright failure, and no additional penalties are incurred.
 

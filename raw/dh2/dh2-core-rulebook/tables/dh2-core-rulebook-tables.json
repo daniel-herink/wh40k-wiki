@@ -1502,6 +1502,320 @@
    }
   },
   {
+   "page": 165,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Auxiliary Grenade Launcher",
+      "Wt": "+2.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 92.5
+    },
+    {
+     "cells": {
+      "Name": "Backpack Ammo Supply",
+      "Wt": "+15kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 107.5
+    },
+    {
+     "cells": {
+      "Name": "Compact",
+      "Wt": "x1/2",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 122.5
+    },
+    {
+     "cells": {
+      "Name": "Custom Grip",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 137.5
+    },
+    {
+     "cells": {
+      "Name": "Deactivated Safety Features",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 152.5
+    },
+    {
+     "cells": {
+      "Name": "Expanded Magazine",
+      "Wt": "+1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 167.5
+    },
+    {
+     "cells": {
+      "Name": "Exterminator",
+      "Wt": "+1kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 182.0
+    },
+    {
+     "cells": {
+      "Name": "Fire Selector",
+      "Wt": "+1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 196.0
+    },
+    {
+     "cells": {
+      "Name": "Fluid Action",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 212.0
+    },
+    {
+     "cells": {
+      "Name": "Forearm Weapon Mounting",
+      "Wt": "+1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 227.0
+    },
+    {
+     "cells": {
+      "Name": "Melee Attachment",
+      "Wt": "+2kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 242.0
+    },
+    {
+     "cells": {
+      "Name": "Modified Stock",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Mono",
+      "Wt": "+0kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 271.5
+    },
+    {
+     "cells": {
+      "Name": "Motion Predictor",
+      "Wt": "+0.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 286.5
+    },
+    {
+     "cells": {
+      "Name": "Omni-Scope",
+      "Wt": "+2kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 301.5
+    },
+    {
+     "cells": {
+      "Name": "Photo Sight",
+      "Wt": "+0.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 316.5
+    },
+    {
+     "cells": {
+      "Name": "Pistol Grip",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 331.5
+    },
+    {
+     "cells": {
+      "Name": "Preysense Sight",
+      "Wt": "+0.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 346.5
+    },
+    {
+     "cells": {
+      "Name": "Quick-Release",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 361.5
+    },
+    {
+     "cells": {
+      "Name": "Red-Dot Laser Sight",
+      "Wt": "+0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 376.0
+    },
+    {
+     "cells": {
+      "Name": "Reinforced",
+      "Wt": "+20%",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 392.0
+    },
+    {
+     "cells": {
+      "Name": "Sacred Inscriptions",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 406.0
+    },
+    {
+     "cells": {
+      "Name": "Silencer",
+      "Wt": "+0.5kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 421.0
+    },
+    {
+     "cells": {
+      "Name": "Suspensors",
+      "Wt": "x1/2",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 436.0
+    },
+    {
+     "cells": {
+      "Name": "Targeter",
+      "Wt": "+1.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 451.0
+    },
+    {
+     "cells": {
+      "Name": "Telescopic Sight",
+      "Wt": "+1kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 465.5
+    },
+    {
+     "cells": {
+      "Name": "Tox Dispenser",
+      "Wt": "+0.75kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 480.5
+    },
+    {
+     "cells": {
+      "Name": "Tripod/Bipod",
+      "Wt": "+2kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 495.5
+    },
+    {
+     "cells": {
+      "Name": "Vox-Operated",
+      "Wt": "+0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 510.5
+    }
+   ],
+   "header_x": [
+    321.5,
+    432.1,
+    474.4
+   ],
+   "y": 76.5,
+   "zone": {
+    "x0": 313.5,
+    "x1": 603.0,
+    "baselines": [
+     76.5,
+     92.5,
+     107.5,
+     122.5,
+     137.5,
+     152.5,
+     167.5,
+     182.0,
+     196.0,
+     212.0,
+     227.0,
+     242.0,
+     258.0,
+     271.5,
+     286.5,
+     301.5,
+     316.5,
+     331.5,
+     346.5,
+     361.5,
+     376.0,
+     392.0,
+     406.0,
+     421.0,
+     436.0,
+     451.0,
+     465.5,
+     480.5,
+     495.5,
+     510.5
+    ]
+   }
+  },
+  {
    "page": 168,
    "header": [
     "Name",
@@ -2449,6 +2763,280 @@
      637.5,
      654.5,
      671.0
+    ]
+   }
+  },
+  {
+   "page": 183,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Augur Array",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Autosanguine†",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 115.5
+    },
+    {
+     "cells": {
+      "Name": "Baleful Eye",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 131.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Arm",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 148.0
+    },
+    {
+     "cells": {
+      "Name": "Bionic Legs",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 164.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Respiratory System",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 180.5
+    },
+    {
+     "cells": {
+      "Name": "Bionic Heart",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 196.0
+    },
+    {
+     "cells": {
+      "Name": "Bionic Senses",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 213.5
+    },
+    {
+     "cells": {
+      "Name": "Calculus Logi Upgrade",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 229.5
+    },
+    {
+     "cells": {
+      "Name": "Cerebral Implants",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Cranial Armour",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 262.5
+    },
+    {
+     "cells": {
+      "Name": "Ferric Lure Implants†",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 280.0
+    },
+    {
+     "cells": {
+      "Name": "Interface Port",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 295.0
+    },
+    {
+     "cells": {
+      "Name": "Internal Reservoir",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 311.5
+    },
+    {
+     "cells": {
+      "Name": "Locator Matrix",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 328.0
+    },
+    {
+     "cells": {
+      "Name": "Luminen Capacitor†",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 344.0
+    },
+    {
+     "cells": {
+      "Name": "Maglev Coils†",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 360.5
+    },
+    {
+     "cells": {
+      "Name": "Mechadendrite†",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 378.0
+    },
+    {
+     "cells": {
+      "Name": "Memorance Implant",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 393.0
+    },
+    {
+     "cells": {
+      "Name": "Mind Impulse Unit",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 409.5
+    },
+    {
+     "cells": {
+      "Name": "MIU Weapon Interface",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 425.0
+    },
+    {
+     "cells": {
+      "Name": "Respiratory Filter Implant",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 442.0
+    },
+    {
+     "cells": {
+      "Name": "Scribe-tines",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 458.5
+    },
+    {
+     "cells": {
+      "Name": "Subskin Armour",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 476.0
+    },
+    {
+     "cells": {
+      "Name": "Synthmuscle",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 491.0
+    },
+    {
+     "cells": {
+      "Name": "Vocal Implant",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 508.5
+    },
+    {
+     "cells": {
+      "Name": "Volitor Implant",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 526.0
+    }
+   ],
+   "header_x": [
+    68.6,
+    193.9
+   ],
+   "y": 82.0,
+   "footnotes": [
+    "† Some cybernetic systems are only provided to tech-adepts of the"
+   ],
+   "zone": {
+    "x0": 60.6,
+    "x1": 271.0,
+    "baselines": [
+     82.0,
+     98.5,
+     112.5,
+     115.5,
+     131.5,
+     148.0,
+     164.5,
+     180.5,
+     196.0,
+     213.5,
+     229.5,
+     246.0,
+     262.5,
+     276.0,
+     278.5,
+     280.0,
+     295.0,
+     311.5,
+     328.0,
+     341.0,
+     344.0,
+     357.5,
+     360.5,
+     374.0,
+     378.0,
+     393.0,
+     409.5,
+     425.0,
+     442.0,
+     458.5,
+     476.0,
+     491.0,
+     508.5,
+     526.0
     ]
    }
   }

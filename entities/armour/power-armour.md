@@ -8,6 +8,7 @@ lines: [dh1, rt, bc, ow]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p146"
+  - "dh1/dh1-game-master-s-kit p41"
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-shield-of-humanity p131"
@@ -20,6 +21,7 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | All | 8 | 65 kg | 15,000 | Very Rare |
+| DH1 Game Master's Kit | 41 | All | 8 | — | — | — |
 | RT Core Rulebook | 139 | All | 8 | 65 kg | — | Very Rare |
 | BC Core Rulebook | 175 | All | 8 | 65 kg | — | Extremely Rare |
 | OW Shield of Humanity | 131 | All | 8 | 65 kg | — | Near Unique† |

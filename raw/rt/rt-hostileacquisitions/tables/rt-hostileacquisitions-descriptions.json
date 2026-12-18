@@ -755,6 +755,152 @@
   {
    "table": 11,
    "row": 0,
+   "name": "Bolt Shells",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "munition",
+   "page": 51,
+   "heading": "Bolt WeAPons",
+   "text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "chars": 348
+  },
+  {
+   "table": 11,
+   "row": 1,
+   "name": "Flechette Shells",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 61,
+   "heading": "fleChette shells",
+   "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised",
+   "chars": 120
+  },
+  {
+   "table": 11,
+   "row": 2,
+   "name": "Flechette Shells (Toxic)",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "pattern-base",
+   "page": 61,
+   "heading": "fleChette shells",
+   "text": "Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised",
+   "chars": 120
+  },
+  {
+   "table": 11,
+   "row": 3,
+   "name": "Fyceline-tipped Rounds",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 61,
+   "heading": "fyCelIne-tIpped rounds",
+   "text": "Difficult to manufacture, these bullets contain a small quantity of Fyceline, an explosive commonly used by the Imperial Guard, and are designed to detonate upon impact with a target. On smaller weapons, the tiny quantities have only a minor effect, but on the largest weapons, the increased lethality is particularly noticeable. Effect: The weapon’s damage type is changed to Explosive, and the weapon gains a damage bonus determined by its Class. Pistol-class weapons gain no bonus, Basicclass weapons increase their damage by 1, and Heavy-class weapons increase their damage by 3. Used With: Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers.",
+   "chars": 698
+  },
+  {
+   "table": 11,
+   "row": 4,
+   "name": "Gas Rounds",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 61,
+   "heading": "gAs rounds",
+   "text": "Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas. Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate. Used With: Shotguns (all kinds).",
+   "chars": 775
+  },
+  {
+   "table": 11,
+   "row": 5,
+   "name": "Micro-blast Needles",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 61,
+   "heading": "MICro-blAst needles",
+   "text": "An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the Toxic quality, but increases its damage by 4, changes the damage type to Explosive, and gains the Tearing quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.",
+   "chars": 643
+  },
+  {
+   "table": 11,
+   "row": 6,
+   "name": "Incendiary Rounds",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 61,
+   "heading": "InCendIAry rounds",
+   "text": "These rounds are tipped with tiny quantities of hot-burning material that ignites as they fly towards the target. The heat can cause serious burns on a target, igniting flammable materials. Effect: When loaded with incendiary rounds, the weapon’s damage type changes to Energy. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.",
+   "chars": 362
+  },
+  {
+   "table": 11,
+   "row": 7,
+   "name": "Shrieker Ammunition",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 62,
+   "heading": "shrIeker AMMunItIon",
+   "text": "These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.",
+   "chars": 876,
+   "category_heading": "shrIeker AMMunItIon",
+   "category_page": 62,
+   "category_text": "These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons."
+  },
+  {
+   "table": 11,
+   "row": 8,
+   "name": "Solid Slugs",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 62,
+   "heading": "solId slugs",
+   "text": "Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the Scatter quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).",
+   "chars": 425
+  },
+  {
+   "table": 11,
+   "row": 9,
+   "name": "Stun Shells",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 62,
+   "heading": "stun shells",
+   "text": "Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the Scatter quality, but gain the Shocking quality. Used With: Shotguns (all kinds).",
+   "chars": 428
+  },
+  {
+   "table": 11,
+   "row": 10,
+   "name": "Toxin-saturated Promethium",
+   "kind": "gear",
+   "table_page": 61,
+   "section": null,
+   "match": "exact",
+   "page": 62,
+   "heading": "toxIn-sAturAted proMethIuM",
+   "text": "Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the Toxic quality. Used With: All Flame weapons.",
+   "chars": 524
+  },
+  {
+   "table": 12,
+   "row": 0,
    "name": "Augmetic Engine-Plate",
    "kind": "armour",
    "table_page": 63,
@@ -766,7 +912,7 @@
    "chars": 1327
   },
   {
-   "table": 11,
+   "table": 12,
    "row": 1,
    "name": "Mesh-Weave Clothing",
    "kind": "armour",
@@ -779,7 +925,7 @@
    "chars": 1046
   },
   {
-   "table": 11,
+   "table": 12,
    "row": 2,
    "name": "Pressure Carapace",
    "kind": "armour",
@@ -792,7 +938,7 @@
    "chars": 1132
   },
   {
-   "table": 11,
+   "table": 12,
    "row": 3,
    "name": "Voidsuit (Footfall)",
    "kind": "armour",
@@ -805,7 +951,7 @@
    "chars": 815
   },
   {
-   "table": 11,
+   "table": 12,
    "row": 4,
    "name": "Xenos Chitin Armour",
    "kind": "armour",
@@ -821,7 +967,7 @@
    "category_text": "Extremely rare and utterly blasphemous, this carefully-wrought armour is composed of pieces of the chitinous exoskeleton of Tyranid creatures. Given the scarcity of Tyranids within the Calixis Sector and Koronus Expanse, obtaining the materials is difficult, but the resilience of their carapace, and the chance to own something so rare and distinctive is often incentive enough for well-connected pirates and ne’er-dowells. Recently, however, this jet-black or dark blue armour has shown up more often, reportedly smuggled from distant locations by several Rogue Traders with ties to the Imperial Navy. The Inquisition is quite eager to find these individuals, and learn the source of these sales. Tyranid chitin is roughly as protective as flak or light carapace armour. Owning a suit of xenos chitin armour is considered to be a heresy, and consequently will attract unfavourable attention from the Inquisition, Adeptus Arbites, Ecclesiarchy and others besides. In the Calixis Sector, the Inquisition may take special, and likely fatal, interest in those who wear such armour."
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 0,
    "name": "Barrage",
    "kind": "gear",
@@ -837,7 +983,7 @@
    "category_text": "A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use. A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception."
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 1,
    "name": "Burnscour Rain",
    "kind": "gear",
@@ -846,7 +992,7 @@
    "match": null
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 2,
    "name": "Geist",
    "kind": "gear",
@@ -862,7 +1008,7 @@
    "category_text": "A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary"
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 3,
    "name": "Glimmer",
    "kind": "gear",
@@ -875,7 +1021,7 @@
    "chars": 1656
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 4,
    "name": "Haze",
    "kind": "gear",
@@ -891,7 +1037,7 @@
    "category_text": "Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours. A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours."
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 5,
    "name": "Silver Anathema",
    "kind": "gear",
@@ -900,7 +1046,7 @@
    "match": null
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 6,
    "name": "Spinebark Sap",
    "kind": "gear",
@@ -909,7 +1055,7 @@
    "match": null
   },
   {
-   "table": 12,
+   "table": 13,
    "row": 7,
    "name": "Tox-Mister",
    "kind": "gear",
@@ -920,6 +1066,87 @@
    "heading": "tox-MIster",
    "text": "A tiny device that vaguely resembles a hypo-spray unit, toxmisters convert liquid poisons into sprays of mist that quickly disperse and evaporate, making them effective tools for delivering a poison swiftly at close range and leaving little evidence behind. The small size and portability of the device makes it a valuable tool for assassins, and a useful last-ditch weapon for pirates and other ruthless criminals. A tox-mister contains a tiny replaceable reservoir that can be filled with any liquid; these reservoirs are sealed and easily interchangeable, allowing a would-be poisoner to switch quickly between payloads. A tox-mister can only deliver a poison up to a metre away, creating a tiny cloud of droplets that hang in the air momentarily. A tox-mister can be used to administer poisons even in close combat, requiring a Weapon Skill Test as normal for any attack performed at such a short range, though the spray from a tox-mister cannot be parried, only dodged. A creature caught within the spray must then test to resist the poison used.",
    "chars": 1051
+  },
+  {
+   "table": 14,
+   "row": 0,
+   "name": "Ætheric Wave-spars",
+   "kind": "gear",
+   "table_page": 69,
+   "section": "Cybernetics",
+   "match": "exact",
+   "page": 69,
+   "heading": "ÆtherIC wAVe-spArs",
+   "text": "Grafted to the spine and affixed by thick cables to heavy metal vambraces, these metre-long poles are designed to conduct psychic energy, allowing a psyker to channel more greedily and aggressively, bleeding away some of the excess power. Implants of this sort have been extensively tested by the Calixian Adeptus Astra Telepathica, but it has been found that the power and utility they provide is dangerously unstable, and they are now banned by the decree of none other than Lord Inquisitor Caiden. When a character with this implant Pushes a psychic power, he may add a +1 bonus to his total Psy Rating. Poor ætheric wave-spars also add a further +10 to all rolls on the Psychic Phenomena table. Good-craftsmanship ætheric wavespars instead reduce all rolls on the Psychic Phenomena table by –10, calculated after all other modifiers.",
+   "chars": 837
+  },
+  {
+   "table": 14,
+   "row": 1,
+   "name": "Thief ’s Light",
+   "kind": "gear",
+   "table_page": 69,
+   "section": "Cybernetics",
+   "match": "exact",
+   "page": 69,
+   "heading": "thIef’s lIght",
+   "text": "A simple skinplant, a thief ’s light is a simple luminescent panel housed in the palm of the hand, almost invisible until activated. When switched on, usually through squeezing the hand shut for a few moments, the panel glows with a soft light, enough to illuminate objects within a few centimetres clearly enough to perform intricate tasks without producing",
+   "chars": 358
+  },
+  {
+   "table": 14,
+   "row": 2,
+   "name": "Servo-limb",
+   "kind": "gear",
+   "table_page": 69,
+   "section": "Cybernetics",
+   "match": "plural",
+   "page": 69,
+   "heading": "serVo-lIMbs",
+   "text": "Crude bionic limbs fitted with heavy industrial tools are common in the depths of hive cities, forced upon heavy bond-labourers and other unfortunates for whom normal tools are insufficient. These tools are often repurposed into crude weapons and used in brutal pit-fights. A servo-limb is a bionic arm with no hand, and consequently cannot be used for fine manipulation or any task that requires holding an object with that hand (or, for that matter, both hands). The heavy tool—most commonly a buzz-saw, pneumo-hammer, rock-drill, a set of monoshears, a chainsaw or other dangerous object—is in all cases a melee weapon dealing 1d10+4 damage (damage type is Rending or Impact, as appropriate for the tool, chosen at the time of implantation), with a Pen of 2 and the Tearing and Unbalanced Qualities.",
+   "chars": 802
+  },
+  {
+   "table": 14,
+   "row": 3,
+   "name": "Weapon Bracing",
+   "kind": "gear",
+   "table_page": 69,
+   "section": "Cybernetics",
+   "match": "exact",
+   "page": 69,
+   "heading": "weApon brACIng",
+   "text": "An articulated, powered network of cables, hydraulic support struts and locking mechanisms are built up the recipient’s arm, beneath the skin and connecting between both muscle and bone all the way up to the shoulder and upper back. All the way along, but concentrated mostly on the forearms and hands, are magnetic clamps that push up beneath or even through the skin, and can affix to specially-altered weapons. The reinforcement spreads the weight of the gun along the arm and absorbs the shock of firing. The system requires no external power source—it runs off of the heat generated by the recipient’s own body—and can accommodate almost any rifle-sized weapon, though ones rebuilt to better fit the bracing (clamping the weapon to the forearm, and relocating the gun’s grip and trigger farther forward) can take better advantage of the structure. A character fitted with weapon bracing can spend a full action connecting a pistol or basic weapon to the external mounts. An affixed weapon can be used in one hand without any penalty that might normally apply, and gains a +20 bonus on all Weapon Skill Tests to resist being disarmed.",
+   "chars": 1138
+  },
+  {
+   "table": 14,
+   "row": 4,
+   "name": "Interkeratic Implants",
+   "kind": "gear",
+   "table_page": 69,
+   "section": "Cybernetics",
+   "match": "exact",
+   "page": 70,
+   "heading": "InterkerAtIC IMplAnts",
+   "text": "These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics. Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades.",
+   "chars": 701,
+   "category_heading": "InterkerAtIC IMplAnts",
+   "category_page": 70,
+   "category_text": "These implants consist of additional layers built into the cornea of the recipient, whether gene-altered organic matter just beneath the surface, or advanced photo-augur technology implanted over the surface of the eye. Regardless of the source, the implant enhances the vision of the recipient, allowing him to see in ways he would otherwise be unable to. Small and simple to implant, interkeratic implants tend not to be as obvious in appearance as true bionic eyes, and thus tend to be favoured by those who would prefer not to have their appearance marred by obvious augmetics. Characters with interkeratic implants gain the Dark Sight Trait and are immune to the effects of photon flash grenades."
+  },
+  {
+   "table": 14,
+   "row": 5,
+   "name": "Twitch-mask",
+   "kind": "gear",
+   "table_page": 69,
+   "section": "Cybernetics",
+   "match": "exact",
+   "page": 70,
+   "heading": "twItCh-MAsk",
+   "text": "A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests. Ship Upgrades “That, sir? Just a hold full of grox manure, 10,000 tonnes worth. Nothing to see in there.”",
+   "chars": 800
   }
  ]
 }

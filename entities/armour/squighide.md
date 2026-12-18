@@ -1,0 +1,25 @@
+---
+title: "Squighide"
+slug: squighide
+type: armour
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [armour, line-rt]
+sources:
+  - "rt/rt-intothestorm p146"
+---
+
+# Squighide
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|
+| RT intothestorm | 146 | Body. Arms, legs | 3 | 4 kg | Scarce/Plentiful |
+
+## Description
+
+Made from the tanned hides of the common squig, these heavy leathers are the most common type of Ork armor. Capable of being dyed, Orks often use the colour of their squighide to show allegiance to a particular Clan or Warboss. Squighide counts as Primitive, unless it is worn by an Ork.
+
+_Source: RT intothestorm, p. 146 (described under “Squighidecoat and Leggins”)_

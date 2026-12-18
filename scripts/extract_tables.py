@@ -204,6 +204,11 @@ def parse_header(words):
     # duplicate header words (two-up tables like RT's "Name Name Class Class") are split later
     if len(WEAPON_CORE & names) >= 3 or "AP" in names or "Protection" in names:
         return cols
+    # special-issue ammunition with its own damage profile but no Class/Range (OW Shield of Humanity p130
+    # "Name Dam Pen Special Wt. Availability": slugs, Manticore missiles, mortar shells)
+    if {"Dam", "Pen"} <= names and not names & {"Class", "Range", "RoF", "Clip"} and \
+            names & {"Availability", "Wt", "Cost", "Req"}:
+        return cols
     if names - {"Name"} <= {"Wt", "Availability", "Cost", "Req", "Renown", "Uses", "Effect"} and \
             names & {"Availability", "Wt", "Cost", "Req"}:
         return cols   # gear / ammunition / upgrade lists
@@ -228,8 +233,10 @@ def kind_of(cols):
         return "weapon-ranged"
     if names & {"Class", "Dam", "Pen"} and "Range" in names:
         return "weapon-thrown-or-grenade"
-    if names & {"Class", "Dam", "Pen"}:
+    if names & {"Class", "Dam", "Pen"} and "Class" in names:
         return "weapon-melee"
+    if {"Dam", "Pen"} <= names:
+        return "ammunition"   # damage profile without Class/Range: a special ammunition list
     return "gear"
 
 
@@ -473,12 +480,20 @@ def close_table(a: ActiveTable):
     # A baseline is a row's data line when it fills several columns. Keying on one column (e.g. Class)
     # fails when that cell spills into Name ("M34 Autocannon Heavy"), merging two weapons into one row.
     need = 2 if len(t["header"]) <= 4 else 3
+    if len(t["header"]) == 2:   # Name | Availability gear lists (OW Hammer of the Emperor p124, p127): one value
+        need = 1
     def substantive(v):
         return bool(v) and not re.fullmatch(r"[†‡*\s]+", v)
     def n_values(cells):
         # an AP cell that swallowed the Wt cell ("+1AP 2kg", BC Tome of Blood p44) holds two values
-        return sum(1 + bool(re.fullmatch(r"\S+\s+[\d.]+\s*kg", cells.get(c) or "")) for c in t["header"][1:]
-                   if substantive(cells.get(c)))
+        n = sum(1 + bool(re.fullmatch(r"\S+\s+[\d.]+\s*kg", cells.get(c) or "")) for c in t["header"][1:]
+                if substantive(cells.get(c)))
+        # a Wt glued to the Name cell ("Rendering Apothecarium 20 kg" + "" + "Extremely Rare", BC core p187
+        # Tools) is a value too, else the row joins the row above; repair() splits it off later
+        if "Wt" in t["header"] and not cells.get("Wt") and \
+                re.search(r"[A-Za-z)]\s+[+×]?[\d./]+\s*kg$", cells.get("Name") or ""):
+            n += 1
+        return n
     anchors = [y for y, cells, *_ in a.raw if n_values(cells) >= need]
     # two anchors closer than half a line are one visual row (baseline jitter) — keep the fuller one
     dedup = []
@@ -656,6 +671,11 @@ def extract_page_tables(page, page_no):
             close_all()
             active = []
             hdr_right = max(w[1] for w in words)
+            # a table whose Name column starts in the right half of the page sits in the right column; text
+            # left of it on the same baselines is the left column's prose, not the end of the table (OW Hammer
+            # of the Emperor p124/p125: "...such modifications do Tracer Rounds Common")
+            if left_cut is None and hdr[0][0] > width * 0.45:
+                left_cut = hdr[0][0] - 10
             for cols in split_two_up(hdr):
                 t = {"page": page_no, "header": [c for _, c in cols], "kind": kind_of(cols), "rows": [],
                      "header_x": [round(x, 1) for x, _ in cols], "y": round(y, 1)}

@@ -1,7 +1,7 @@
 {
  "slug": "bc-core-rulebook",
  "pages": 402,
- "chars": 1935265,
+ "chars": 1935612,
  "avg_chars": 4814,
  "empty_pages": [
   1,
@@ -11,10 +11,10 @@
  "glyphs": 1928308,
  "dup_dropped": 27681,
  "rotated_dropped": 67281,
- "table_dropped": 10832,
- "tables_rendered": 24,
+ "table_dropped": 11606,
+ "tables_rendered": 25,
  "lig_joins": 6,
  "dup_ratio": 0.0144,
- "seconds": 89.4,
+ "seconds": 162.4,
  "error": null
 }

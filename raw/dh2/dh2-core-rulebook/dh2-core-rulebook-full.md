@@ -5988,65 +5988,39 @@ Chapter V: armoury
 
 ### Table 5–9: Weapon Modifications
 
-NAME WEIGHT AVAILABILITY
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Auxiliary Grenade Launcher +2.5kg Rare
-
-Backpack Ammo Supply +15kg Scarce
-
-Compact x1/2 Average
-
-Custom Grip — Rare
-
-Deactivated Safety Features — Rare
-
-Expanded Magazine +1kg Scarce
-
-Exterminator +1kg Common
-
-Fire Selector +1kg Rare
-
-Fluid Action — Rare
-
-Forearm Weapon Mounting +1kg Scarce
-
-Melee Attachment +2kg Plentiful
-
-Modified Stock — Scarce
-
-Mono +0kg Scarce
-
-Motion Predictor +0.5kg Very Rare
-
-Omni-Scope +2kg Near Unique
-
-Photo Sight +0.5kg Very Rare
-
-Pistol Grip — Rare
-
-Preysense Sight +0.5kg Very Rare
-
-Quick-Release — Rare
-
-Red-Dot Laser Sight +0.5kg Scarce
-
-Reinforced +20% Scarce
-
-Sacred Inscriptions — Scarce
-
-Silencer +0.5kg Plentiful
-
-Suspensors x1/2 Extremely Rare
-
-Targeter +1.5kg Rare
-
-Telescopic Sight +1kg Average
-
-Tox Dispenser +0.75kg Rare
-
-Tripod/Bipod +2kg Average
-
-Vox-Operated +0.5kg Rare
+| Name | Wt | Availability |
+|---|---|---|
+| Auxiliary Grenade Launcher | +2.5kg | Rare |
+| Backpack Ammo Supply | +15kg | Scarce |
+| Compact | x1/2 | Average |
+| Custom Grip | — | Rare |
+| Deactivated Safety Features | — | Rare |
+| Expanded Magazine | +1kg | Scarce |
+| Exterminator | +1kg | Common |
+| Fire Selector | +1kg | Rare |
+| Fluid Action | — | Rare |
+| Forearm Weapon Mounting | +1kg | Scarce |
+| Melee Attachment | +2kg | Plentiful |
+| Modified Stock | — | Scarce |
+| Mono | +0kg | Scarce |
+| Motion Predictor | +0.5kg | Very Rare |
+| Omni-Scope | +2kg | Near Unique |
+| Photo Sight | +0.5kg | Very Rare |
+| Pistol Grip | — | Rare |
+| Preysense Sight | +0.5kg | Very Rare |
+| Quick-Release | — | Rare |
+| Red-Dot Laser Sight | +0.5kg | Scarce |
+| Reinforced | +20% | Scarce |
+| Sacred Inscriptions | — | Scarce |
+| Silencer | +0.5kg | Plentiful |
+| Suspensors | x1/2 | Extremely Rare |
+| Targeter | +1.5kg | Rare |
+| Telescopic Sight | +1kg | Average |
+| Tox Dispenser | +0.75kg | Rare |
+| Tripod/Bipod | +2kg | Average |
+| Vox-Operated | +0.5kg | Rare |
 
 #### silenCer
 
@@ -6947,61 +6921,43 @@ This ancient and blessed microscopic technology flows as a metallic liquid withi
 
 ### Table 5–21: Cybernetics
 
-NAME AVAILABILITY
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Augur Array Rare
+| Name | Availability |
+|---|---|
+| Augur Array | Rare |
+| Autosanguine† | Very Rare |
+| Baleful Eye | Near Unique |
+| Bionic Arm | Scarce |
+| Bionic Legs | Scarce |
+| Bionic Respiratory System | Rare |
+| Bionic Heart | Very Rare |
+| Bionic Senses | Rare |
+| Calculus Logi Upgrade | Very Rare |
+| Cerebral Implants | Very Rare |
+| Cranial Armour | Scarce |
+| Ferric Lure Implants† | Very Rare |
+| Interface Port | Rare |
+| Internal Reservoir | Rare |
+| Locator Matrix | Rare |
+| Luminen Capacitor† | Very Rare |
+| Maglev Coils† | Very Rare |
+| Mechadendrite† | Very Rare |
+| Memorance Implant | Rare |
+| Mind Impulse Unit | Rare |
+| MIU Weapon Interface | Rare |
+| Respiratory Filter Implant | Rare |
+| Scribe-tines | Rare |
+| Subskin Armour | Very Rare |
+| Synthmuscle | Rare |
+| Vocal Implant | Scarce |
+| Volitor Implant | Rare |
 
-† Autosanguine Very Rare
+† Some cybernetic systems are only provided to tech-adepts of the
 
-Baleful Eye Near Unique
-
-Bionic Arm Scarce
-
-Bionic Legs Scarce
-
-Bionic Respiratory System Rare
-
-Bionic Heart Very Rare
-
-Bionic Senses Rare
-
-Calculus Logi Upgrade Very Rare
-
-Cerebral Implants Very Rare
-
-Cranial Armour Scarce
-
-† Ferric Lure Implants Very Rare
-
-Interface Port Rare
-
-Internal Reservoir Rare
-
-Locator Matrix Rare
-
-† Luminen Capacitor Very Rare
-
-† Maglev Coils Very Rare
-
-† Mechadendrite Very Rare
-
-Memorance Implant Rare
-
-Mind Impulse Unit Rare
-
-MIU Weapon Interface Rare
-
-Respiratory Filter Implant Rare
-
-Scribe-tines Rare
+Mechadendrite Very Rare
 
 Subskin Armour Very Rare
-
-Synthmuscle Rare
-
-Vocal Implant Scarce
-
-Volitor Implant Rare
 
 † Some cybernetic systems are only provided to tech-adepts of the Adeptus Mechanicus. It is possible, though, that skilled hereteks might risk the wrath of the Machine Cult by implanting crude versions of these systems in anyone willing to pay their price.
 

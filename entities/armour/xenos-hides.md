@@ -8,6 +8,7 @@ lines: [dh1, bc]
 tags: [armour, line-dh1, line-bc]
 sources:
   - "dh1/dh1-core-rulebook p146"
+  - "dh1/dh1-game-master-s-kit p41"
   - "bc/bc-core-rulebook p175"
 aliases: ["Xeno Hides"]
 ---
@@ -19,6 +20,7 @@ aliases: ["Xeno Hides"]
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Xeno Hides”) | 146 | Body | 6 | 22 kg | 5,000 | Very Rare |
+| DH1 Game Master's Kit (as “Xeno Hides”) | 41 | Body | 6 | — | — | — |
 | BC Core Rulebook | 175 | Arms, Body | 6 | 9.5 kg | — | Rare |
 
 ## Description

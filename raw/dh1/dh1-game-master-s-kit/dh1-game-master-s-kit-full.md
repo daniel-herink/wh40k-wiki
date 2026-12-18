@@ -1069,25 +1069,21 @@ A caustic slime that is secreted by the carrion-eating Ash Slugs found in the wa
 
 Table 2-6: Calixian Poisons
 
-Name Cost† Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Black Janix Venom 800 Rare
+| Name | Cost | Availability |
+|---|---|---|
+| **toX-JAck** |  |  |
+| Black Janix Venom | 800 | Rare |
+| Morphia-V | 550 | Scarce |
+| Dusk Lotus | 1,000 | Rare |
+| Tox-Jack | 10 | Abundant |
+| Sump Vine Sap | 50 | Common |
+| Ars Imperialis Mortua 5,000 Powdered Maidensfoil | 200 | Very Rare Average |
+| Tyche’s Kiss | 450 | Rare |
+| Ash Slug Secretion | 55 | Average |
 
-Morphia-V 550 Scarce
-
-Dusk Lotus 1,000 Rare
-
-Tox-Jack 10 Abundant
-
-Sump Vine Sap 50 Common
-
-Ars Imperialis Mortua 5,000 Very Rare
-
-Powdered Maidensfoil 200 Average
-
-Tyche’s Kiss 450 Rare
-
-Ash Slug Secretion 55 Average
+† Cost indicates one dose.
 
 † Cost indicates one dose.
 
@@ -1108,10 +1104,6 @@ his lavish Game Master’s kit helps to keep all Inquisitorial secrets safe! Beh
 Dark Heresy: Game Master’s Kit DH02 ISBN: 978-1-58994-455-8
 
 TM
-
-
-
-
 
 <!-- page 34 -->
 
@@ -1327,15 +1319,43 @@ AB Half Move Full Move Charge Run 0 1/2 1 2 3 1 1 2 3 6 2 2 4 6 12 3 3 6 9 18 4 
 
 ### Armour
 
-Armour Type Location(s) Covered AP Primitive Armour Gang Leathers Arms, Body, Legs 1 Heavy Leathers Arms, Body, Legs 2 Quilted Vest Body 2 Beast Furs Body 2 Grox Hides Body 3 Chain Coat Arms, Body, Legs 3 Feudal Plate All 5 Xeno Hides Body 6
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Flak Armour Flak Helmet Head 2 Flak Gauntlets Arms 2 Light Flak Coat Arms, Body, Legs 2 Flak Vest Body 3 Flak Jacket Arms, Body, Legs 3 Flak Cloak Body 3 Guard Flak Armour All 4
-
-Mesh Armour Mesh Cowl Head 3 Mesh Gloves Arms 3 Xeno Mesh Arms, Body, Legs 4 Mesh Vest Body 4 Mesh Combat Cloak Arms, Body 4
-
-Carapace Armour Carapace Helm Head 4 Carapace Vambraces Arms 5 Carapace Greaves Legs 5 Enforcer Light Carapace Arms, Body, Legs 5 Carapace Chest Plate Body 6 Storm Trooper Carapace All 6
-
-Power Armour Light Power Armour All 7 Power Armour All 8
+| Name | Locations | AP |
+|---|---|---|
+| **Primitive Armour** |  |  |
+| Gang Leathers | Arms, Body, Legs | 1 |
+| Heavy Leathers | Arms, Body, Legs | 2 |
+| Quilted Vest | Body | 2 |
+| Beast Furs | Body | 2 |
+| Grox Hides | Body | 3 |
+| Chain Coat | Arms, Body, Legs | 3 |
+| Feudal Plate | All | 5 |
+| Xeno Hides | Body | 6 |
+| **Flak Armour** |  |  |
+| Flak Helmet | Head | 2 |
+| Flak Gauntlets | Arms | 2 |
+| Light Flak Coat | Arms, Body, Legs | 2 |
+| Flak Vest | Body | 3 |
+| Flak Jacket | Arms, Body, Legs | 3 |
+| Flak Cloak | Body | 3 |
+| Guard Flak Armour | All | 4 |
+| **Mesh Armour** |  |  |
+| Mesh Cowl | Head | 3 |
+| Mesh Gloves | Arms | 3 |
+| Xeno Mesh | Arms, Body, Legs | 4 |
+| Mesh Vest | Body | 4 |
+| Mesh Combat Cloak | Arms, Body | 4 |
+| **Carapace Armour** |  |  |
+| Carapace Helm | Head | 4 |
+| Carapace Vambraces | Arms | 5 |
+| Carapace Greaves | Legs | 5 |
+| Enforcer Light Carapace | Arms, Body, Legs | 5 |
+| Carapace Chest Plate | Body | 6 |
+| Storm Trooper Carapace | All | 6 |
+| **Power Armour** |  |  |
+| Light Power Armour | All | 7 |
+| Power Armour | All | 8 |
 
 2 1 3
 

@@ -590,6 +590,45 @@
    "category_heading": "Mecronid Armour",
    "category_page": 202,
    "category_text": "Discovered in the ruins of Molus, this unique set of armor has sparked much debate amongst the Ordo Xenos as to whether this device is truly an alien in its own right, a parasite of sort, or simply a device employed by its alien creators. Resembling naught so much as a pool of liquid metal, the device responds to external stimulation, although is resistant to auspex scans. When the metal comes into contact with human skin, it begins to coalesce, slithering over the skin to form a protective sheath much like armour. The metal is cool to the touch and responds to attacks by becoming momentarily super-dense, deflecting impacts or energy blasts across its surface. Using Mecronid armour does have its downsides, however. So long as the wearer remains conscious, the armour remains protective. As soon as the wearer loses consciousness, however, the parasitical armour attempts to slither inside the wearer, either consuming or taking control of him from within long enough to find a new host. Either way, it is often fatal for the wearer. If the wearer of the armour loses consciousness, he must make an immediate Willpower Test. Failure indicates that the armour is trying to crawl within him, suffocating him at a rate of 1d10 Damage per round, ignoring armour or Toughness Bonus. Death indicates that the armour has taken control of the victim, crudely manipulating his body into doing its bidding—normally, hunting down another unwitting target."
+  },
+  {
+   "table": 10,
+   "row": 0,
+   "name": "Ork Pulsa-Mine",
+   "kind": "gear",
+   "table_page": 204,
+   "section": null,
+   "match": "exact",
+   "page": 203,
+   "heading": "Ork Pulsa-Mine",
+   "text": "A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the Blast (10) and Unstable Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a Drive or Pilot Test or lose control of their vehicle.",
+   "chars": 1530
+  },
+  {
+   "table": 10,
+   "row": 1,
+   "name": "Q’Orl Mind Grub",
+   "kind": "gear",
+   "table_page": 204,
+   "section": null,
+   "match": "exact",
+   "page": 203,
+   "heading": "Q’Orl Mind Grub",
+   "text": "The Q’Orl are a particularly insidious insectoid race that infest several worlds on the rim of the Calixis Sector and beyond. Their true motivations are unknown, but they have been known to raid Imperial settlements for captives. It is speculated that the Q’Orl use captured psykers to pilot their vessels through the Warp, making up for their race’s own lack of psychically-active individuals. Whatever the reason, this Xenos race has a rather unpleasant way of controlling their captives—the Q’Orl Mind Grub. The Mind Grub resembles a fat larvae about the size of a little finger, but with a pulsating mass of writhing probes and antennae in place of a head. The grub wriggles into the head of its unwitting victim, burrowing into the base of the cranium from where it inserts its probes upwards into the brain. The grub makes a psyker easy to control, opening them up to suggestion, whether by pheromones or by vocal commands. Some Inquisitors attempt to make use of Mind Grubs to control otherwise dangerous psykers, either ensuring their loyalty through the threat of infestation, or actually dominating the psyker by allowing the Mind Grub to crawl inside the psyker’s brain. A Mind Grub is difficult to control, however, although crude replicated pheromones gifts a limited amount of control over the parasite and its host. Instead, the controller takes advantage of the heightened susceptibility and docility exhibited by an infested psyker, giving them instructions that they are powerless to resist. Sometimes deliberate infestation backfires on an Inquisitor, especially when the Inquisitor and his psychic ‘pet’ come into unwitting contact with the Q’Orl themselves. In such a case the Mind Grub and its host fall under the sway of the Q’Orl colony, often resulting in the infestation of the Inquisitor. A psyker infested with a Mind Grub has his Willpower halved for the purposes of resisting psychic powers or other commands. At the behest of the Mind Grub’s controller, the psyker can be placed under the effects of the Dominate psychic power for 1D10 rounds, attempting to resist as normal (in this case, the controller of the Mind Grub uses his Willpower to contest against the victim). Failure indicates that they are dominated, and are therefore entirely under the Mind Grub’s control. Infestation by a Mind Grub incurs 1D10 insanity points per day that the Mind Grub remains implanted within the victim’s brain.",
+   "chars": 2431
+  },
+  {
+   "table": 10,
+   "row": 2,
+   "name": "Transgenic Grafting",
+   "kind": "gear",
+   "table_page": 204,
+   "section": null,
+   "match": "exact",
+   "page": 204,
+   "heading": "Transgenic Grafting",
+   "text": "In the darkest corners of the Adeptus Mechanicus, certain heretek Magos Biologis practice transgenic grafting: the splicing of alien organs and biological matter into human subjects. Such a procedure is not only extremely dangerous, corrupting the mind as well as the spirit, but is also an act of extreme tech-heresy. A Magos Biologis found guilty of such tech-heresy is likely to be executed on the spot or whisked away to a black interrogation chamber for further questioning. Even attempting such a procedure grants the surgeon and the victim 1d10 Insanity Points. The procedure requires a Very Hard (–30) Forbidden Lore (Xenos) Test followed by a Very Hard (–30) Medicae Test. Success on both indicates that the splicing is successful, permanently giving the victim a Trait or Talent possessed by the alien.",
+   "chars": 812
   }
  ]
 }

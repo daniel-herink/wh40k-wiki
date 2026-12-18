@@ -212,6 +212,171 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Badge of Office",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 146,
+   "heading": "Badge of Office",
+   "text": "Though only Inquisitors can carry the Inquisitorial Rosette, the Calixian Conclave has made a habit of issuing trusted Inquisitorial Agents with a badge of office to identify them as working under the authority of the Holy Ordos. Depending on the need for secrecy and subtlety, this may take the form of an actual gene-coded badge with credentials, a concealable electoo on an arm or the torso, or even a message inscribed psychically in the Throne Agent’s mind. In any case, these symbols of authority are difficult to forge and even more difficult to refute. Whatever form a badge of office may take, it proves the bearer is an agent of the Holy Inquisition, with all the rights and responsibilities that entails. It is not, however, the Rosette of a full Inquisitor. When a Throne Agent procures his Badge of Office, he must choose which form it takes.",
+   "chars": 855
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Backpack Ammo / Power Pack",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 146,
+   "heading": "Backpack Ammo / Power Pack",
+   "text": "The backpack ammo/power pack is designed to supply the user with additional ammunition for his personal weapon when on extended missions (or in situations when he doesn’t want to spend time reloading). The backpack power pack",
+   "chars": 225
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Cerebral Plug",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 147,
+   "heading": "Cerebral Plug",
+   "text": "Cerebral plugs and similar devices are a common sight in the Imperium, where the use of technology to augment (or repair) the human form is commonplace. A cerebral plug is installed in the skull, and links into the brain via several-dozen wires and electrodes. The other end is the actual ‘plug,’ which can be attached to any number of devices. The cerebral plug allows an individual to link with devices that require a direct mind interface, providing no bonuses beyond this. Most electronic devices can be modified to work with cerebral plugs, allowing the user to use them while keeping his hands free (these are usually auspexes and other augury devices, cogitators, or extremely simple servitors).",
+   "chars": 702
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Grav-chute",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 147,
+   "heading": "Grav-chute",
+   "text": "Grav-chutes are the Imperial Guard’s preferred method of deploying elite troops during airborne assaults. Each ‘chute’ is actually a device worn in the same manner as a backpack, with two side-mounted counter-grav generators. Though these generators are not strong enough to fly with—unlike true jumppacks—they slow a person’s plummeting descent to a survivable speed—most of the time. Usually, a chute’s power reserves are exhausted after one jump, and must be recharged before being reused. Grav-chutes are pre-programmed to deploy at a certain distance above the ground, usually several hundred meters. When the grav-chute deploys, roll 1d10. On a result of 1, the chute failed to deploy. The wearer may make an Ordinary (+10) Agility Test to reach the emergency deployment drogue and activate the chute manually. During the time this test takes, the wearer falls an additional 100 metres. Once the chute is activated, the wearer falls to the ground relatively slowly, although he is a helpless target drifting in midair during that time. A grav-chute requires a minimum distance of 50 metres to deploy and slow the wearer to a survivable speed.",
+   "chars": 1148
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "Sentinel Array",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 147,
+   "heading": "Sentinel Array",
+   "text": "The Sentinel Array is a highly advanced sensor pack, combining motion trackers, heat sensors, and target acquisition systems. Through the miracles of ancient technologies, the device is only the size of a standard backpack, although it has several antennae and lens-viewers that extend above the bearer’s shoulders. The wealth of information provided by this incredible device cannot be displayed on a simple screen. Instead, it must be uploaded directly into the user’s brain via a cerebral plug. This has a very real danger of overloading the user’s mind with data. However, those who can master the Sentinel Array obtain a heightened awareness of their surroundings impossible to duplicate with mundane auspex devices, and are even able to track targets even through solid objects. The Sentinel Array must be worn on the back, and may only be used by individuals with a cerebral plug, MIU interface, or similar device that allows the Array to connect directly with the brain. When activated, the user must immediately make an Ordinary (+10) Willpower Test. Whether or not he succeeds, he may still use the Array, but failure means he suffers 1d5 levels of fatigue as well. The Sentinel Array’s power supply lasts for 10 hours. While connected to it, the user gains +30 to Awareness Tests, Unnatural Senses with a range of 50 metres, can ‘see’ in all directions, and may detect targets through walls, undergrowth, trees, or other obstructions. Solid walls at least one metre thick (and without openings) block the Array. The user may also use the array to ‘lock on’ to a specific target as a Half Action (or he may load a specific bio-metric readout into the Array beforehand, in which case the Array locks on automatically). The Array may track that target up to 100 metres away, and always distinguishes between it and other targets.",
+   "chars": 1837
+  },
+  {
+   "table": 2,
+   "row": 5,
+   "name": "Spoor Targeter",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 147,
+   "heading": "Spoor Targeter",
+   "text": "Highly rare and reserved for the Imperium’s elite forces, Spoor Targeters are gun-scopes that contain highly spore-sniffers and miniaturised cogitators linked directly to their attached weapon. These targeters inhibit their guns from firing when pointed directly at someone they recognise as an ally, making it literally impossible for their user to shoot his comrades in the swirling confusion of combat. A Spoor Targeter may be loaded with the profiles of up to 10 allies (a process that takes 10 minutes and a Routine (+20) Tech Use Test). Once an ally’s profile has been loaded into the targeter, the attached weapon cannot shoot that ally. Even if pointed directly at the ally, the weapon simply refuses to fire. This means the user may fire into a melee combat involving those allies and suffer no penalties to his BS Test. None of the weapon’s shots hit anyone who’s profile is loaded into the targeter. Spoor targeters are scopes, and only one scope may be attached to a weapon at a time. Any pistol, basic, or heavy weapon may be equipped with a Spoor Targeter, provided that weapon does not have the Flame, Blast, or similar qualities. Installing a Spoor Targeter requires some modifications to the weapon, in the form of wires, circuitry, one hour, and a Difficult (–10) Tech Use Test.",
+   "chars": 1296
+  },
+  {
+   "table": 2,
+   "row": 6,
+   "name": "Vindicare Spy Mask",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 148,
+   "heading": "Vindicare Spy Mask",
+   "text": "Issued to Imperial Assassins of the Vindicare Temple, this wargear’s systems are incredibly advanced and sophisticated. It is said that the design for the Spy Mask is little-understood even by the Tech-Priests of Mars. The spy mask contains cartridges of concentrated food and water for extended operations, and a multi-channel comm sensor (both vox and pict) for monitoring enemy communications. Its main feature is a wide-spectrum visor which can pick out heat and energy sources at tremendous distances. The mask includes a built-in auspex, advanced highquality magnoculars, good-quality photo-visor (granting the wearer the Dark Sight Trait and making him immune to the effects of photon flash grenades), pict-recorder, re-breather, and vox-caster. In addition, the wearer may re-roll any failed Perception-based Test, and does not suffer a change to the range bracket when firing a ranged weapon at a target protected by Cameleoline. It should be noted that the equipment of a Vindicare Assassin is often gene-coded to that individual and no other, and that it would take a great deal of effort—and a Very Hard (–30) Tech-Use and Medicae Test—to adjust the gene-coding for another user.",
+   "chars": 1191
+  },
+  {
+   "table": 2,
+   "row": 7,
+   "name": "Vindicare Stealth Suit",
+   "kind": "gear",
+   "table_page": 146,
+   "section": null,
+   "match": "exact",
+   "page": 148,
+   "heading": "Vindicare Stealth Suit",
+   "text": "This item of wargear appears as a matte-black bodyglove, specially fitted for the individual Assassin. The Vindicare Temple has a long-standing pact with the Adeptus Mechanicus to craft these exquisite suits, each one combining Cameleolinelaced materials with a complex version of “synskin.” This material bonds with the Assassin’s body, enhancing his reflexes and protecting him from poisons, gases, and other hazards of the battlefield. Each suit is supple and silent, allowing the Assassin to move with perfect freedom whilst still retaining its protective qualities. The Stealth Suit may not be worn under any form of armour. It provides 3 points of Armour to all locations and incorporates all the benefits of synskin. The Stealth Suit grants a +10 bonus to Dodge Tests and to Toughness tests to resist any form of toxin, and a +20 bonus to Concealment and Silent Move Tests. The wearer may attempt a Concealment Test as a Half Action instead of a Full Action, and may make the attempt even whilst being observed. If the wearer remains stationary, he counts as being one range bracket further away for all ranged attacks against him. The Stealth Suit makes the wearer invisible to the Dark Sight Trait, preysense, and infared sensors of all kinds. This item is manufactured at the Best craftsmanship level. It should be noted that the equipment of a Vindicare Assassin is often gene-coded to that individual and no other, and that it would take a great deal of effort—and a Very Hard (–30) Tech-Use and Medicae Test—to adjust the gene-coding for another user.",
+   "chars": 1564
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Executioner Shotgun Shells",
+   "kind": "gear",
+   "table_page": 148,
+   "section": null,
+   "match": "exact",
+   "page": 148,
+   "heading": "Executioner Shotgun Shells",
+   "text": "These rare and specialised shells (whose use is often limited to the upper echelons such as Judges and important members of the Castigators and Mortiurges of the Adeptus Arbites) contain miniaturised propulsion and stabilisation systems allowing the shell to lock on and track its target. The mechanisms that achieve this are little understood and extremely hard to replicate, and so remain within the purview of those Magos- Munitorium that provide the Arbites with their sanctioned and ordained arms. Effects: The weapon loses the Scatter Quality, but adds +4 to its base Damage and +1 to its base Penetration. Ballistic Skill Tests for shots that miss at short or standard range may be re-rolled, and the defensive value of any cover for your target is ignored. When firing Executioner rounds, the weapon may not be used for Semi-Automatic or Automatic fire. Weapons: Shotgun, Pump Action Shotgun, Combat Shotgun.",
+   "chars": 916
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Exitus Rounds",
+   "kind": "gear",
+   "table_page": 148,
+   "section": null,
+   "match": null,
+   "category_heading": "Exitus Ammunition",
+   "category_page": 148,
+   "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Exitus Hellfire Rounds",
+   "kind": "gear",
+   "table_page": 148,
+   "section": null,
+   "match": null,
+   "category_heading": "Exitus Ammunition",
+   "category_page": 148,
+   "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Exitus Shield-Breaker Rounds",
+   "kind": "gear",
+   "table_page": 148,
+   "section": null,
+   "match": null,
+   "category_heading": "Exitus Ammunition",
+   "category_page": 148,
+   "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+  },
+  {
+   "table": 3,
+   "row": 4,
+   "name": "Exitus Turbo-Penetrator Rounds",
+   "kind": "gear",
+   "table_page": 148,
+   "section": null,
+   "match": null,
+   "category_heading": "Exitus Ammunition",
+   "category_page": 148,
+   "category_text": "All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind."
+  },
+  {
+   "table": 4,
+   "row": 0,
    "name": "Necrotic Beam",
    "kind": "weapon-ranged",
    "table_page": 211,
@@ -219,7 +384,7 @@
    "match": null
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 1,
    "name": "Necrotic Lance (Ranged)",
    "kind": "weapon-ranged",
@@ -228,7 +393,7 @@
    "match": null
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 2,
    "name": "Ripper Autopistol",
    "kind": "weapon-ranged",
@@ -237,7 +402,7 @@
    "match": null
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 3,
    "name": "Diresword",
    "kind": "weapon-ranged",
@@ -246,7 +411,7 @@
    "match": null
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 4,
    "name": "Necrotic Lance (Melee)",
    "kind": "weapon-ranged",
@@ -255,7 +420,7 @@
    "match": null
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 5,
    "name": "Shroud Armour",
    "kind": "weapon-ranged",
@@ -267,7 +432,7 @@
    "category_text": "Gem-studded aspect armour (AP 7). Weapons: Avenger Shuriken Catapult (80m; S/3/10, 1d10+4 R; Pen 4, Clip 30, Reload Full; Reliable, Tearing) and one of the Diresword The diresword is both a weapon and a symbol of the rank and authority of a Dire Avenger Exarch. These wraithbone swords have a small spirit-stone embedded near in the blade near the hilt. When the weapon strikes an enemy, the stone sears their mind as the blade cuts their flesh. When the diresword deals damage to an opponent, that opponent must make a Challenging (+0) Willpower Test or take an additional 2d10 wounds, ignoring armour or Toughness. This weapon is always Best Quality, granting a +10 bonus to the weilder’s Weapon Skill and +1 damage (already included in the weapon’s profile). This weapon is immune to the effects of Power Fields. Shimmershield The eldar shimmershield is a small, innocuous wraithbone device worn on the arm. Used by Exarchs of the eldar Dire Avengers, this device is able to project a shimmering shield around both the individual wearing it, and any nearby, protecting them from both projectile weapons and psychic attacks. The shimmershield works in the same manner as a Field (see page 144) with several exceptions. The first is that due to the astonishing craftsmanship of the eldar, it does not overload. The field is projected over a circular area with a five metre radius, and provides its field save to everyone within it. The field only provides protection against shooting attacks and damage dealing psychic attacks originating outside the field. The Shimmershield has a protection rating of 30 and weighs 1.7 kg. †† following: Additional Avenger Shuriken Catapult, Powersword (1d10+8 E; Pen 5, Balanced, Powerfield) and Shimmershield (See above and page 210), or Diresword (see above and page 210). Bladestorm and Defend: During combat, the Dire Avenger Exarch may perform the following tactics as a Free Action. Each tactic benefits the Dire Avenger Exarch plus a number of Dire Avenger allies equal to twice his Intelligence Bonus. Each tactic may only be performed once per combat. • Bladestorm: Sensing weakness, the Dire Avenger Exarch orders his troops to disregard their usual calm reserve, and pour a hail of shuriken on their enemies. Until the beginning of the Dire Avenger Exarch’s next turn, any affected Dire Avengers firing their shuriken catapults or shuriken pistols on semi-automatic or full automatic who roll a successful Ballistic Skill Test add an additional two successes onto the total. • Defend: The Dire Avenger Exarch orders his troops to counter an enemy charge with swift, harassing strikes in close combat. Until the beginning of the Dire Avenger Exarch’s next turn, anyone who wants to attack an affected Dire Avenger in close combat suffers a –25 penalty to their Weapon Skill. † Dire Avenger Exarchs do not suffer penalties to Concealment and Silent Move when wearing their armour. †† Dire Avenger Exarchs may fire a Shuriken Catapult onehanded and only suffer a –10 penalty to their Ballistic Skill Tests."
   },
   {
-   "table": 2,
+   "table": 4,
    "row": 6,
    "name": "Shimmershield",
    "kind": "weapon-ranged",

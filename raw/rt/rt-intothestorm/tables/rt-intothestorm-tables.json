@@ -2306,6 +2306,109 @@
    }
   },
   {
+   "page": 129,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Acid Shells",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Airtorch Canister",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 93.0
+    },
+    {
+     "cells": {
+      "Name": "Microburst Flask",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 105.0
+    },
+    {
+     "cells": {
+      "Name": "Nephium Fuel Tank",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Organgrinder Rounds",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 127.5
+    },
+    {
+     "cells": {
+      "Name": "Snare Shells",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 140.5
+    },
+    {
+     "cells": {
+      "Name": "Toxic Shot",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 152.5
+    },
+    {
+     "cells": {
+      "Name": "Tracer Shells",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 164.5
+    },
+    {
+     "cells": {
+      "Name": "Void Rounds",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 176.5
+    }
+   ],
+   "header_x": [
+    338.9,
+    457.4
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 330.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.0,
+     93.0,
+     105.0,
+     117.0,
+     127.5,
+     140.5,
+     152.5,
+     164.5,
+     176.5
+    ]
+   }
+  },
+  {
    "page": 131,
    "header": [
     "Name",
@@ -2377,6 +2480,405 @@
      142.0,
      147.5,
      159.0
+    ]
+   }
+  },
+  {
+   "page": 135,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Attention Spanner",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Blush",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 93.0
+    },
+    {
+     "cells": {
+      "Name": "Cold Fire",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 105.0
+    },
+    {
+     "cells": {
+      "Name": "Ploin Juice",
+      "Wt": "—",
+      "Availability": "Ubiquitous"
+     },
+     "section": null,
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Raenka",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Spur",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 140.5
+    },
+    {
+     "cells": {
+      "Name": "Wideawake",
+      "Wt": "—",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 152.5
+    },
+    {
+     "cells": {
+      "Name": "White Void",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 164.5
+    }
+   ],
+   "header_x": [
+    338.5,
+    426.8,
+    480.6
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 330.5,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.0,
+     93.0,
+     105.0,
+     117.0,
+     128.5,
+     140.5,
+     152.5,
+     164.5
+    ]
+   }
+  },
+  {
+   "page": 139,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Aquila Magnificus",
+      "Wt": "25 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Bloodlock Bolt",
+      "Wt": "125 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 93.0
+    },
+    {
+     "cells": {
+      "Name": "Bomb Spray",
+      "Wt": ".02 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 105.0
+    },
+    {
+     "cells": {
+      "Name": "Concealed Holster",
+      "Wt": "2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Det-cord, Det-tape",
+      "Wt": "1 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Disguise Kit",
+      "Wt": "5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 140.5
+    },
+    {
+     "cells": {
+      "Name": "Emergency Hab",
+      "Wt": "10 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 152.5
+    },
+    {
+     "cells": {
+      "Name": "Firewater",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 164.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Spray",
+      "Wt": "4 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 176.5
+    },
+    {
+     "cells": {
+      "Name": "Flex Tent",
+      "Wt": "2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 188.0
+    },
+    {
+     "cells": {
+      "Name": "Flip-Belt",
+      "Wt": "2 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 200.0
+    },
+    {
+     "cells": {
+      "Name": "Glidewing",
+      "Wt": "25 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 212.0
+    },
+    {
+     "cells": {
+      "Name": "Gravity Generator",
+      "Wt": "500 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 224.0
+    },
+    {
+     "cells": {
+      "Name": "Hab Base",
+      "Wt": "not applicable",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 236.0
+    },
+    {
+     "cells": {
+      "Name": "Lingua-Vox Servitor",
+      "Wt": "2.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 249.0
+    },
+    {
+     "cells": {
+      "Name": "Long-Range Auspex",
+      "Wt": "175 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 261.5
+    },
+    {
+     "cells": {
+      "Name": "Nephitic Acid Perimeter System",
+      "Wt": "— 175 kg per pylon Very Rare",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 273.0
+    },
+    {
+     "cells": {
+      "Name": "Physik Kit",
+      "Wt": "2 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 297.0
+    },
+    {
+     "cells": {
+      "Name": "Plaguewort Venom",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 309.0
+    },
+    {
+     "cells": {
+      "Name": "Power Board",
+      "Wt": "15 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 321.0
+    },
+    {
+     "cells": {
+      "Name": "Promethium",
+      "Wt": "1 kg",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 332.5
+    },
+    {
+     "cells": {
+      "Name": "Psycrystal",
+      "Wt": ".3 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 344.5
+    },
+    {
+     "cells": {
+      "Name": "Skinplant",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 356.5
+    },
+    {
+     "cells": {
+      "Name": "Stasis Pod",
+      "Wt": "250 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 368.5
+    },
+    {
+     "cells": {
+      "Name": "Travel Survival Kit",
+      "Wt": "15 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 380.5
+    },
+    {
+     "cells": {
+      "Name": "Screaming Tourniquet",
+      "Wt": "2 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 392.0
+    },
+    {
+     "cells": {
+      "Name": "Strait-Cape",
+      "Wt": "4 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 404.0
+    }
+   ],
+   "header_x": [
+    338.9,
+    420.5,
+    484.5
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 330.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.0,
+     93.0,
+     105.0,
+     117.0,
+     128.5,
+     140.5,
+     152.5,
+     164.5,
+     176.5,
+     188.0,
+     200.0,
+     212.0,
+     224.0,
+     236.0,
+     249.0,
+     261.5,
+     273.0,
+     285.0,
+     297.0,
+     309.0,
+     321.0,
+     332.5,
+     344.5,
+     356.5,
+     368.5,
+     380.5,
+     392.0,
+     404.0
     ]
    }
   },
@@ -2482,6 +2984,83 @@
      153.0,
      165.5,
      177.5
+    ]
+   }
+  },
+  {
+   "page": 142,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blackbone Bracing",
+      "Availability": "Very Rare"
+     },
+     "section": "Bionics and",
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Gastral Bionics",
+      "Availability": "Scarce"
+     },
+     "section": "Bionics and",
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Internal Blade",
+      "Availability": "Very Rare"
+     },
+     "section": "Bionics and",
+     "y": 105.0
+    },
+    {
+     "cells": {
+      "Name": "Internal Power Cell",
+      "Availability": "Very Rare"
+     },
+     "section": "Bionics and",
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Pain Ward",
+      "Availability": "Rare"
+     },
+     "section": "Bionics and",
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Vitae Supplement",
+      "Availability": "Rare"
+     },
+     "section": "Bionics and",
+     "y": 140.5
+    }
+   ],
+   "header_x": [
+    304.9,
+    427.0
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     58.0,
+     69.0,
+     81.0,
+     94.0,
+     105.0,
+     117.0,
+     128.5,
+     140.5
     ]
    }
   },
@@ -2797,6 +3376,280 @@
      709.0,
      721.0,
      733.5
+    ]
+   }
+  },
+  {
+   "page": 146,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bigga Barrel",
+      "Wt": "+2.5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Bigga Klip",
+      "Wt": "x1 1/2",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Kombi-Shoota",
+      "Wt": "Per linked weapon",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 106.5
+    },
+    {
+     "cells": {
+      "Name": "Kustom Job",
+      "Wt": "+0 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 120.0
+    },
+    {
+     "cells": {
+      "Name": "Loudener",
+      "Wt": "+2 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 132.0
+    },
+    {
+     "cells": {
+      "Name": "More Shooty",
+      "Wt": "+3 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 144.0
+    },
+    {
+     "cells": {
+      "Name": "Red Light",
+      "Wt": "+1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 156.0
+    },
+    {
+     "cells": {
+      "Name": "Sparky Knobz",
+      "Wt": "+2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 168.0
+    },
+    {
+     "cells": {
+      "Name": "Spikey Bitz",
+      "Wt": "+4 kg",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 180.5
+    }
+   ],
+   "header_x": [
+    304.9,
+    375.8,
+    456.8
+   ],
+   "y": 69.5,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     69.5,
+     82.0,
+     94.0,
+     106.5,
+     120.0,
+     132.0,
+     144.0,
+     156.0,
+     168.0,
+     180.5
+    ]
+   }
+  },
+  {
+   "page": 146,
+   "header": [
+    "Name",
+    "Covered",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "‘Ard Hat",
+      "Covered": "Head",
+      "AP": "2",
+      "Wt": "3",
+      "Availability": "Scarce/Common"
+     },
+     "section": "Locations",
+     "y": 677.5
+    },
+    {
+     "cells": {
+      "Name": "Boss Pole",
+      "Covered": "Head",
+      "AP": "—",
+      "Wt": "5",
+      "Availability": "Very Rare/Rare"
+     },
+     "section": "Locations",
+     "y": 689.0
+    },
+    {
+     "cells": {
+      "Name": "‘Eavy Armor",
+      "Covered": "Body, Legs",
+      "AP": "4",
+      "Wt": "8",
+      "Availability": "Very Rare/Scarce"
+     },
+     "section": "Locations",
+     "y": 701.0
+    },
+    {
+     "cells": {
+      "Name": "Iron Gob",
+      "Covered": "Head",
+      "AP": "2",
+      "Wt": "5",
+      "Availability": "Very Rare/Scarce"
+     },
+     "section": "Locations",
+     "y": 712.5
+    },
+    {
+     "cells": {
+      "Name": "Squighide",
+      "Covered": "Body. Arms, legs",
+      "AP": "3",
+      "Wt": "4",
+      "Availability": "Scarce/Plentiful"
+     },
+     "section": "Locations",
+     "y": 729.0
+    }
+   ],
+   "header_x": [
+    304.9,
+    356.6,
+    408.5,
+    428.5,
+    446.1
+   ],
+   "y": 666.0,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     654.0,
+     666.0,
+     677.5,
+     689.0,
+     701.0,
+     712.5,
+     724.0,
+     729.0,
+     733.0
+    ]
+   }
+  },
+  {
+   "page": 147,
+   "header": [
+    "Name",
+    "Covered",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Fetish Pouch",
+      "Covered": "—",
+      "AP": "—",
+      "Wt": "2",
+      "Availability": "Extremely Rare/Very Rare"
+     },
+     "section": "Locations",
+     "y": 97.0
+    },
+    {
+     "cells": {
+      "Name": "Kroot Leathers",
+      "Covered": "All",
+      "AP": "2",
+      "Wt": "4",
+      "Availability": "Very Rare/Rare"
+     },
+     "section": "Locations",
+     "y": 114.0
+    },
+    {
+     "cells": {
+      "Name": "Totem",
+      "Covered": "—",
+      "AP": "—",
+      "Wt": "1",
+      "Availability": "Near Unique/ Extremely Rare"
+     },
+     "section": "Locations",
+     "y": 130.5
+    }
+   ],
+   "header_x": [
+    338.9,
+    390.7,
+    442.5,
+    462.5,
+    484.1
+   ],
+   "y": 81.0,
+   "zone": {
+    "x0": 330.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.0,
+     92.5,
+     97.0,
+     102.5,
+     114.0,
+     125.5,
+     130.5,
+     135.0
     ]
    }
   }

@@ -448,6 +448,64 @@
    }
   },
   {
+   "page": 45,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Abyssal Bolts",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 677.0
+    },
+    {
+     "cells": {
+      "Name": "Nitidus Rounds",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 695.5
+    },
+    {
+     "cells": {
+      "Name": "Psybolts",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 715.0
+    },
+    {
+     "cells": {
+      "Name": "Psyflame",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 732.5
+    }
+   ],
+   "header_x": [
+    68.3,
+    214.1
+   ],
+   "y": 658.5,
+   "zone": {
+    "x0": 60.3,
+    "x1": 291.2,
+    "baselines": [
+     658.5,
+     677.0,
+     695.5,
+     715.0,
+     732.5
+    ]
+   }
+  },
+  {
    "page": 46,
    "header": [
     "Name",

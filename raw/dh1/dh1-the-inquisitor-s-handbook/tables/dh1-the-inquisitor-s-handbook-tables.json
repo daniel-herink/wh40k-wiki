@@ -2887,6 +2887,86 @@
      },
      "section": "Cogitator",
      "y": 605.0
+    },
+    {
+     "cells": {
+      "Name": "Holo-Projector",
+      "Cost": "3,000",
+      "Wt": "40kg",
+      "Availability": "Scarce"
+     },
+     "section": "Cogitator",
+     "y": 618.5
+    },
+    {
+     "cells": {
+      "Name": "Hyper-Density Penetrators",
+      "Cost": "100ea",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": "Cogitator",
+     "y": 631.5
+    },
+    {
+     "cells": {
+      "Name": "Isotropic Fuel Rods",
+      "Cost": "5,000",
+      "Wt": "10kg",
+      "Availability": "Average"
+     },
+     "section": "Cogitator",
+     "y": 644.5
+    },
+    {
+     "cells": {
+      "Name": "Lathe Blade",
+      "Cost": "2,500+",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "Cogitator",
+     "y": 658.0
+    },
+    {
+     "cells": {
+      "Name": "Opus Machina",
+      "Cost": "1,500",
+      "Wt": "0.5kg",
+      "Availability": "Tech-Priest"
+     },
+     "section": "Cogitator",
+     "y": 671.0
+    },
+    {
+     "cells": {
+      "Name": "Greater",
+      "Cost": "12,000",
+      "Wt": "Only 0.5kg",
+      "Availability": "Tech-Priest"
+     },
+     "section": "Cogitator",
+     "y": 697.0
+    },
+    {
+     "cells": {
+      "Name": "Tempest Bolt Shells",
+      "Cost": "250ea",
+      "Wt": "Only —",
+      "Availability": "Very Rare"
+     },
+     "section": "Cogitator",
+     "y": 724.0
+    },
+    {
+     "cells": {
+      "Name": "The Tears of the Dragon",
+      "Cost": "6,000",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "Cogitator",
+     "y": 737.5
     }
    ],
    "header_x": [
@@ -2904,7 +2984,17 @@
      565.5,
      578.5,
      592.0,
-     605.0
+     605.0,
+     618.5,
+     631.5,
+     644.5,
+     658.0,
+     671.0,
+     685.0,
+     697.0,
+     711.0,
+     724.0,
+     737.5
     ]
    }
   },
@@ -4653,6 +4743,87 @@
    }
   },
   {
+   "page": 179,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Det-Cord and Tape",
+      "Cost": "20",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 227.5
+    },
+    {
+     "cells": {
+      "Name": "Fyceline",
+      "Cost": "70",
+      "Wt": "1kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Limpet Mine",
+      "Cost": "55",
+      "Wt": "3kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 265.0
+    },
+    {
+     "cells": {
+      "Name": "Melta Bomb",
+      "Cost": "100",
+      "Wt": "4kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 283.0
+    },
+    {
+     "cells": {
+      "Name": "Promethium",
+      "Cost": "60",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 301.5
+    }
+   ],
+   "header_x": [
+    337.1,
+    424.5,
+    467.8,
+    502.1
+   ],
+   "y": 209.5,
+   "zone": {
+    "x0": 329.1,
+    "x1": 603.8,
+    "baselines": [
+     209.5,
+     227.5,
+     246.0,
+     265.0,
+     283.0,
+     301.5
+    ]
+   }
+  },
+  {
    "page": 180,
    "header": [
     "Name",
@@ -5191,6 +5362,210 @@
    }
   },
   {
+   "page": 184,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Civilian Relief Rations",
+      "Cost": "2",
+      "Wt": "0.5kg",
+      "Availability": "Plentiful"
+     },
+     "section": "Weapon/Gear Storage",
+     "y": 487.5
+    },
+    {
+     "cells": {
+      "Name": "Combat Ration Pack",
+      "Cost": "2",
+      "Wt": "1kg",
+      "Availability": "Plentiful"
+     },
+     "section": "Weapon/Gear Storage",
+     "y": 510.0
+    },
+    {
+     "cells": {
+      "Name": "Daily Prayers",
+      "Cost": "1",
+      "Wt": "–",
+      "Availability": "Average"
+     },
+     "section": "Weapon/Gear Storage",
+     "y": 532.5
+    },
+    {
+     "cells": {
+      "Name": "Emergency Rations",
+      "Cost": "10",
+      "Wt": "1kg",
+      "Availability": "Average"
+     },
+     "section": "Weapon/Gear Storage",
+     "y": 555.0
+    },
+    {
+     "cells": {
+      "Name": "Long Duration Ration Pack",
+      "Cost": "5",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": "Weapon/Gear Storage",
+     "y": 577.5
+    }
+   ],
+   "header_x": [
+    303.1,
+    412.5,
+    444.8,
+    467.1
+   ],
+   "y": 465.5,
+   "zone": {
+    "x0": 295.1,
+    "x1": 603.8,
+    "baselines": [
+     451.0,
+     465.5,
+     487.5,
+     510.0,
+     532.5,
+     555.0,
+     577.5
+    ]
+   }
+  },
+  {
+   "page": 185,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cast Spray†",
+      "Cost": "55",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 599.5
+    },
+    {
+     "cells": {
+      "Name": "Counterseptic Drugs†",
+      "Cost": "25",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 616.5
+    },
+    {
+     "cells": {
+      "Name": "Ghostfire Extract†",
+      "Cost": "300",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 633.5
+    },
+    {
+     "cells": {
+      "Name": "Halo†",
+      "Cost": "100",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 650.5
+    },
+    {
+     "cells": {
+      "Name": "Kick†",
+      "Cost": "75",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 668.0
+    },
+    {
+     "cells": {
+      "Name": "Rainbow†",
+      "Cost": "75",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 685.0
+    },
+    {
+     "cells": {
+      "Name": "Synth-Skin†",
+      "Cost": "50",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 702.0
+    },
+    {
+     "cells": {
+      "Name": "Toxin Wands",
+      "Cost": "100",
+      "Wt": "0.2kg",
+      "Availability": "Scarce"
+     },
+     "section": "as he bleeds through his pores.",
+     "y": 719.0
+    }
+   ],
+   "header_x": [
+    337.1,
+    432.5,
+    470.8,
+    498.1
+   ],
+   "y": 582.5,
+   "zone": {
+    "x0": 329.1,
+    "x1": 603.8,
+    "baselines": [
+     565.0,
+     582.5,
+     595.0,
+     599.5,
+     613.0,
+     616.5,
+     630.5,
+     633.5,
+     647.5,
+     650.5,
+     664.5,
+     668.0,
+     681.5,
+     685.0,
+     698.5,
+     702.0,
+     719.0
+    ]
+   }
+  },
+  {
    "page": 188,
    "header": [
     "Name",
@@ -5623,6 +5998,111 @@
      712.0,
      724.0,
      736.5
+    ]
+   }
+  },
+  {
+   "page": 195,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Black Grimoire",
+      "Wt": "1kg",
+      "Cost": "2,500 (Ordo Xenos only)",
+      "Availability": "Very Rare"
+     },
+     "section": "judgement is at hand.",
+     "y": 579.0
+    },
+    {
+     "cells": {
+      "Name": "Cherubim",
+      "Wt": "—",
+      "Cost": "3,000",
+      "Availability": "Rare"
+     },
+     "section": "judgement is at hand.",
+     "y": 618.5
+    },
+    {
+     "cells": {
+      "Name": "Drusine Incense",
+      "Wt": "0.5kg 100ea",
+      "Cost": "",
+      "Availability": "Rare"
+     },
+     "section": "judgement is at hand.",
+     "y": 641.5
+    },
+    {
+     "cells": {
+      "Name": "Thurible",
+      "Wt": "5kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": "judgement is at hand.",
+     "y": 664.5
+    },
+    {
+     "cells": {
+      "Name": "Excruciator",
+      "Wt": "2kg",
+      "Cost": "10,000",
+      "Availability": "Rare"
+     },
+     "section": "judgement is at hand.",
+     "y": 687.5
+    },
+    {
+     "cells": {
+      "Name": "Icon of Holy Wrath",
+      "Wt": "10kg",
+      "Cost": "—",
+      "Availability": "Issued Only"
+     },
+     "section": "judgement is at hand.",
+     "y": 710.5
+    },
+    {
+     "cells": {
+      "Name": "Torpor (Drug)",
+      "Wt": "—",
+      "Cost": "500ea",
+      "Availability": "Very Rare"
+     },
+     "section": "judgement is at hand.",
+     "y": 733.5
+    }
+   ],
+   "header_x": [
+    337.0,
+    420.7,
+    450.4,
+    489.0
+   ],
+   "y": 550.0,
+   "zone": {
+    "x0": 329.0,
+    "x1": 603.8,
+    "baselines": [
+     541.0,
+     550.0,
+     579.0,
+     594.0,
+     618.5,
+     641.5,
+     664.5,
+     687.5,
+     710.5,
+     733.5
     ]
    }
   },

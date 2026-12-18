@@ -4,13 +4,18 @@ slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, dh2]
+lines: [dh1, rt, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-the-inquisitor-s-handbook"
+  - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "ow/ow-core-rulebook"
+  - "ow/ow-hammer-of-the-emperor"
+  - "rt/rt-corerulebook"
+  - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
 ---
@@ -20,41 +25,77 @@ sources:
 | Item | Lines |
 |---|---|
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
+| [Adamantine Hilt Guard](#adamantine-hilt-guard) | RT |
+| [Auto-Senses](#auto-senses) | DH2 |
+| [Auxiliary Grenade Launcher](#auxiliary-grenade-launcher) | DH2, OW |
+| [Auxiliary Shotgun](#auxiliary-shotgun) | OW |
+| [Backpack Ammo Supply](#backpack-ammo-supply) | DH2 |
+| [Blessed Edge](#blessed-edge) | RT |
+| [Brazier of Saint Roberto](#brazier-of-saint-roberto) | DH2 |
 | [Calamity Vent](#calamity-vent) | RT |
-| [Compact](#compact) | DH1 |
+| [Ceramite Plating](#ceramite-plating) | DH2 |
+| [Chain Attachment](#chain-attachment) | OW |
+| [Compact](#compact) | DH1, DH2, RT, OW |
+| [Consecrated Filter Canister](#consecrated-filter-canister) | RT |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
+| [Custom Grip](#custom-grip) | DH2 |
+| [Deactivated Safety Features](#deactivated-safety-features) | DH2 |
+| [Devotional Iconography](#devotional-iconography) | DH2 |
+| [Discharge Pack](#discharge-pack) | RT |
 | [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
-| [Exterminator](#exterminator) | DH1 |
+| [Expanded Magazine](#expanded-magazine) | DH2 |
+| [Extended Magazine](#extended-magazine) | OW |
+| [Exterminator](#exterminator) | DH1, DH2, OW |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
-| [Extra Grip](#extra-grip) | DH1 |
-| [Fire Selector](#fire-selector) | DH1 |
-| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1 |
+| [Extra Grip](#extra-grip) | DH1, OW |
+| [Fire Selector](#fire-selector) | DH1, DH2, RT |
+| [Fluid Action](#fluid-action) | DH2 |
+| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1, DH2, RT, OW |
+| [Grapnel Mounting](#grapnel-mounting) | OW |
+| [Gun Carriage](#gun-carriage) | OW |
+| [Gun Shield](#gun-shield) | OW |
 | [Hellgun Capacitor 50/full clip](#hellgun-capacitor-50-full-clip) | DH1 |
+| [Hexagrammatic Wards](#hexagrammatic-wards) | DH2 |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
 | [Loyalty Spirit (Vox)](#loyalty-spirit-vox) | RT |
 | [Maglev Impeller](#maglev-impeller) | RT |
-| [Melee Attachment](#melee-attachment) | DH1 |
+| [Melee Attachment](#melee-attachment) | DH1, DH2, RT, OW |
 | [Micro](#micro) | RT |
-| [Mono](#mono) | DH1 |
+| [Modified Stock](#modified-stock) | DH2 |
+| [Mono](#mono) | DH1, DH2, RT, OW |
 | [Mono-sight](#mono-sight) | RT |
-| [Overcharge Pack](#overcharge-pack) | DH1 |
+| [Motion Predictor](#motion-predictor) | DH2, RT, OW |
+| [Omni-Scope](#omni-scope) | DH2, RT, OW |
+| [Overcharge Pack](#overcharge-pack) | DH1, RT, OW |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
-| [Pistol Grip](#pistol-grip) | RT |
+| [Photo Sight](#photo-sight) | DH2, OW |
+| [Photo-scope](#photo-scope) | RT |
+| [Pistol Grip](#pistol-grip) | DH2, RT |
+| [Preysense Sight](#preysense-sight) | DH2, OW |
+| [Preysense-scope](#preysense-scope) | RT |
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
+| [Quick-Release](#quick-release) | DH2 |
 | [Rangefinder](#rangefinder) | RT |
-| [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1 |
-| [Silencer](#silencer) | DH1 |
+| [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1, DH2, RT, OW |
+| [Reinforced](#reinforced) | DH2 |
+| [Sacred Inscriptions](#sacred-inscriptions) | DH2 |
+| [Silencer](#silencer) | DH1, DH2, RT, OW |
 | [Stabiliser Harness](#stabiliser-harness) | RT |
 | [Starflare Vents](#starflare-vents) | RT |
-| [Targeter](#targeter) | DH1 |
-| [Telescopic Sight](#telescopic-sight) | DH1 |
-| [Tox Dispenser](#tox-dispenser) | RT |
+| [Suspensors](#suspensors) | DH2, RT, OW |
+| [Symbol of Sanctity](#symbol-of-sanctity) | OW |
+| [Targeter](#targeter) | DH1, DH2, OW |
+| [Telescopic Sight](#telescopic-sight) | DH1, DH2, RT, OW |
+| [Tox Dispenser](#tox-dispenser) | DH2, RT, OW |
+| [Tripod and Bipod](#tripod-and-bipod) | OW |
 | [Tripod and Bipods](#tripod-and-bipods) | DH1 |
+| [Tripod/Bipod](#tripod-bipod) | DH2 |
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
+| [Vox-Operated](#vox-operated) | DH2, RT, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
 | [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
 
@@ -70,6 +111,97 @@ Some devoted Imperial servants wrap their armour in heavy links, the added weigh
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
+## Adamantine Hilt Guard
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 92 | 1 kg | Rare |
+
+### Description
+
+More than a simple crossguards or quillons, some sword hilts provide significant protection to the hand that wields them. The best of these are basket-hilt guards crafted from adamantium alloys that effectively shield the whole hand. Some hilts are elaborately fashioned with intricate designs, effigies of Imperial saints, or even the noble visage of the Emperor Himself. Melee weapons with adamantine hilt guards grant an additional two Degrees of Success on successful Weapon Skill Tests when using the Disarm Talent and grant 2 additional Armour Points to the arm wielding the sword.
+
+_Source: RT faithandcoin, p. 92_
+
+## Auto-Senses
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +2 kg | Very Rare |
+
+### Description
+
+Consisting of a complicated array of sensors and scanners networked into the user’s helmet, Auto-Senses both aid in tracking targets and detecting ambushing foes. Effect: As long as the user wears the upgraded helmet, the wearer gains a +5 bonus to his Ballistic Skill and a +10 bonus to all Awareness tests based on Sight and Hearing. Used With: Power armour.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+
+## Auxiliary Grenade Launcher
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 189 | +2.5kg | Rare |
+| DH2 Core Rulebook | 165 | +2.5kg | Rare |
+
+### Description
+
+A small, single-shot version of the regular grenade launcher is fitted onto another ranged weapon such as a lasgun, allowing the user to fire a single grenade instead of firing as normal. The added weight and cumbersome nature means that most users rarely bother to reload the launcher once it is expended. An auxiliary grenade launcher adds 2.5 kg to the weight of its fitted weapon. A character using a weapon with an auxiliary grenade launcher can choose to either fire the launcher or the weapon it is attached to in their Turn but not both at once. (Basic; 45m; S/–/–; Damage As Grenade; Pen As Grenade; Clip 1; Reload Full) Upgrades: Any Basic Las, Solid Projectile, or Bolt weapon.
+
+_Source: OW Core Rulebook, p. 189_
+
+#### Dark Heresy (2nd ed.)
+
+A small, single-shot version of the regular grenade launcher is fitted onto another ranged weapon such as a lasgun, allowing the user to fire a single grenade instead of firing as normal, and adding 2.5 kg to the weapon’s weight. A character using a weapon with an auxiliary grenade launcher can choose to either fire the launcher or the weapon it is attached to in his turn, but not both at once. It has a range of 45 metres with damage and penetration as per the loaded grenade, and can be fired Indirectly. The device however is too cumbersome to be reloaded during combat; each new acquisition for the weapon reloads the launcher with one fresh round but does not require the modification to be reapplied. Upgrades: Any Las, Solid Projectile, or Bolt weapons of the Basic class can take this upgrade.
+
+_Source: DH2 Core Rulebook, p. 163_
+
+## Auxiliary Shotgun
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | +2.0 kg | Scarce |
+
+### Description
+
+A cut-down shotgun holding a single cartridge can be affixed to a lasgun or similar weapon, which the user can fire instead of the primary weapon. These upgrades are particularly favoured for city fighting, where the additional closerange stopping power is invaluable when encountering an unexpected enemy at close-quarters. The added weight and cumbersome nature of an auxiliary shotgun are considered well worth it in such conditions, where long-range fire fights are comparatively rare. The auxiliary shotgun can be fired instead of shooting with the weapon as normal (but both cannot be fired in the same turn), with the profile of a shotgun with a Clip of 1 (see page 174 of the Only War Core Rulebook). Upgrades: Any Basic Las, Solid Projectile, or Bolt Weapon.
+
+_Source: OW Hammer of The Emperor, p. 122_
+
+## Backpack Ammo Supply
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | +15kg | Scarce |
+
+### Description
+
+The weapon is fed from a backpack supply, which flows ammunition along fuel lines, power cables, or linked shells to the weapon. Though the user can now fire much longer, its more cumbersome form means reloading must wait until the combat is concluded. This increases the clip size of the weapon to five times its current clip size, but it cannot be reloaded in combat. To reload the weapon, the character must have the necessary amount of ammunition and spend five minutes reloading the backpack. If the weapon jams, it only loses one clip’s worth of ammunition and does not need to be reloaded. Upgrades: Any Bolt, Flame, Las, Melta, Plasma, and Solid Projectile weapon.
+
+_Source: DH2 Core Rulebook, p. 163_
+
+## Blessed Edge
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 92 | — | Very Rare |
+
+### Description
+
+A melee weapon can be consecrated, dipped in sacred oils and unguents or inscribed with tiny, immaculate marks of purity. It might even have the tooth of a martyred saint worked in an ornate reliquary on its hilt, or be wrapped in pages of scripture when not in use. Regardless of the methods the smiths and priests who labour over this weapon employ, the end result is a melee weapon meant to devastate the foes of humanity wherever they might lurk. A melee weapon with this upgrade gains the Sanctified Quality.
+
+_Source: RT faithandcoin, p. 92_
+
+## Brazier of Saint Roberto
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +10 kg | Common |
+
+### Description
+
+A common item among Ecclesiarchy priests, Sisters of Battle, and devoted Inquisitors of the Ordo Hereticus, braziers serve little practical purpose, but act as beacons of inspiration for the faithful. Most Askellian braziers include the iconography of Saint Roberto—a martyred priest said to have faced down an army of mutants with nothing but a knife and his faith—and feature either his holy seal or a representation of his blade. Effect: A brazier must be aixed to a backpack, helmet, or similarly worn item. Setting it alame requires a Half Action and it can burn for 2 hours. Whilst alight, it acts as a glow-globe and grants a +30 bonus to all Charm and Command tests, a +10 bonus to Intimidate tests, and a –40 penalty to all Stealth tests. If the wearer is ever knocked Prone while it is lit, he must pass an Ordinary (+10) Agility test to avoid setting himself on ire. Used With: Any armour, helmet, or backpack.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+
 ## Calamity Vent
 
 | Source | Page | Wt | Availability |
@@ -82,17 +214,74 @@ One attempt to compensate for the dangers of plasma weaponry (or other weapons t
 
 _Source: RT intothestorm, p. 128_
 
+## Ceramite Plating
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +2 kg | Rare |
+
+### Description
+
+Ceramite protects against heat-based attacks, granting the wearer greater levels of protection against those who would turn ire against him. Effect: Armour upgraded with ceramite plating provides an additional 3 Armour points of protection against attacks with the Flame or Melta qualities and other heat-based attacks. Used With: Carapace and power armour.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+
+## Chain Attachment
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | +3 kg | Scarce |
+
+### Description
+
+Many Imperial Guard regiments are trained to affix their standard issue combat knives to their lasguns as bayonets. Some veteran formations and particularly well-equipped regiments are able to mount chain-blades on their primary weapon, allowing them to be used in close combat with nearly the effectiveness of a chainsword, without requiring the user to switch weapons. This extra moment can make all the difference in desperate close-quarters combat. A weapon with a chain attachment can be used in close combat with the profile of a chain knife (see page 116). Upgrades: Any Basic weapon.
+
+_Source: OW Hammer of The Emperor, p. 122_
+
 ## Compact
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | ×1/2 | 50 | Average |
+| RT Core Rulebook | 134 | x1/2 | — | Average |
+| OW Core Rulebook | 189 | x1/2 | — | Average |
+| DH2 Core Rulebook | 165 | x1/2 | — | Average |
 
 ### Description
 
 Compact weapons are smaller versions of pistol and basic weapons that are favoured by those that prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
 _Source: DH1 Core Rulebook, p. 142_
+
+#### Rogue Trader
+
+Compact weapons are smaller versions of pistol and basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its
+
+_Source: RT Core Rulebook, p. 134_
+
+#### Only War
+
+Compact weapons are smaller versions of Pistol and Basic weapons favoured by those who prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its Clip Size and Range as well as reducing its Damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g., Awareness, Scrutiny). Upgrades: Any Pistol or any Basic Las, Solid Projectile, Flame, Bolt, or Plasma weapon.
+
+_Source: OW Core Rulebook, p. 189_
+
+#### Dark Heresy (2nd ed.)
+
+This upgrade is ideal in stealth missions, when concealing a weapon is more important than its lethality. This halves the weight of the weapon, but also halves its clip size and range as well as reducing the inflicted damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill test (e.g., Awareness, Scrutiny). If this upgrade is forcibly removed the weapon remains smaller, but its range and clip size are reduced by half again, and its damage is reduced by 2. Upgrades: Any Pistol or any Las, Solid Projectile, Flame, Bolt, or Plasma weapon of the Basic class.
+
+_Source: DH2 Core Rulebook, p. 163_
+
+## Consecrated Filter Canister
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 92 | 1 kg | Rare |
+
+### Description
+
+This small canister can be attached to almost any flamer and contains scared oils and blessed promethium consecrated by the Ecclesiarchy. A single shot from a flamer with this attachment can unleash a torrent of holy fire, searing not only the flesh, but the soul of its target as well. A character wielding a flamer equipped with a consecrated filter canister can use it to have the weapon gain the Cleansing Fire and Sanctified Qualities for 1d5 Rounds. Once used, the canister must be replaced before it can be fired again this way.
+
+_Source: RT faithandcoin, p. 92_
 
 ## Counterfeit Xenos Weapon
 
@@ -106,6 +295,54 @@ The work of aliens is looked upon by some with envy, rather than the scorn the I
 
 _Source: RT hostileacquisitions, p. 58_
 
+## Custom Grip
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | — | Rare |
+
+### Description
+
+Though minor, altering the weapon’s grip to perfectly match its owner’s hand can make the weapon feel like a literal extension of his arm. This alteration can be done for either the user’s actual hand, or to match a certain glove or armour he wears, or even a special gripping action that the owner has made part of his attack style. As a consequence of these changes, the character for whom the customisation was performed receives a +5 to Ballistic Skill or Weapon Skill when wielding the weapon. Other characters wielding the weapon suffer a –5 penalty, as the weapon feels slightly out of alignment when they attempt to use it. Upgrades: Any weapon.
+
+_Source: DH2 Core Rulebook, p. 163_
+
+## Deactivated Safety Features
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | — | Rare |
+
+### Description
+
+The weapon has been modified so that its volatile nature is always at the forefront, and is always ready to be fired or wielded in an instant. When using a Ready action to prepare a weapon with this modification, a character may Ready another weapon or draw another item as part of the same action. However, any time a character who is carrying a weapon with this modification suffers four or more degrees of failure on a Movement skill test, this weapon fires, activates, or cuts itself free as a result of the jostling. Upgrades: Any weapon.
+
+_Source: DH2 Core Rulebook, p. 163_
+
+## Devotional Iconography
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | +1 kg | Common |
+
+### Description
+
+Devotional iconography takes many forms, including sanctiied scrolls, purity seals, large metal halos, and even entire suits of armour covered in barely visible micro-etching. Effect: The wearer gains a +10 bonus to Command tests when dealing with those faithful to the Imperium, but sufers a –10 penalty to Fellowship tests when dealing with those not loyal to the Emperor. Used With: Any armour.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
+
+## Discharge Pack
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 92 | 1 kg | Scarce |
+
+### Description
+
+A relatively simply device that can be affixed to nearly any melee weapon, a discharge pack is little more than a primary cell and electrode. With a flip of a switch, the user can charge the weapon with a potentially lethal surge of electricity. A character wielding a melee weapon equipped with a discharge pack can use it to have the weapon gain the Shocking Quality for 1d5 Rounds. Once used, the discharge pack is drained and must be replaced or recharged (a process that takes a suitable power source or an ability such as the Luminen Charge Talent) before it can be used again.
+
+_Source: RT faithandcoin, p. 93_
+
 ## Duplus Ammo Clips
 
 | Source | Page | Wt | Cost | Availability |
@@ -116,17 +353,51 @@ _Source: RT hostileacquisitions, p. 58_
 
 _No description in source._
 
+## Expanded Magazine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | +1kg | Scarce |
+
+### Description
+
+The ammunition storage device, such as drum cartridge or plasma flask, is increased, thus lessening the need to reload during a battle. The clip size of the weapon increases by half its current clip size (rounded up), and thus must be reloaded using ammunition/energy from multiple standard clips to fully stock the larger magazine. Upgrades: Ranged weapons.
+
+_Source: DH2 Core Rulebook, p. 164_
+
+## Extended Magazine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | +3 kg | Scarce |
+
+### Description
+
+Preferred by some for their visceral recoil, intimidating sound, and ammunition options, solid projectile weapons are ever at a disadvantage to las weapons in the issue of ammunition capacity. This can be partially remedied by the use of an extended magazine, which, while increasing the weight and possibly throwing off the balance of a gun, requires the user to reload less frequently. Solid projectile weapons are already seldom issued to the Imperial Guard. As such, few regiments have cause to use extended magazines, and so, these deceptively basic upgrades are in fact quite amongst the forces of the Imperial Guard. A weapon with an extended magazine increases its Clip Size by half and increases its weight by one quarter. Upgrades: Autopistol, stub automatic, autogun, or shotgun.
+
+_Source: OW Hammer of The Emperor, p. 122_
+
 ## Exterminator
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +1 kg | 35 | Common |
+| OW Core Rulebook | 189 | +1kg | — | Common |
+| DH2 Core Rulebook | 165 | +1kg | — | Common |
 
 ### Description
 
 Many of the more zealous religious warriors of the Imperium use an exterminator cartridge on their regular weapons. This small device contains a small one-shot flamer weapon that shoots out a sheet of fire. Rather than firing the weapon as normal, the shooter may use the exterminator cartridge, working out the effects as if he was armed with a flamer. Exterminators are one-shot weapons and must be replaced once used. Upgrades: Any weapon.
 
 _Source: DH1 Core Rulebook, p. 142_
+
+Same text in: OW Core Rulebook p. 189.
+
+#### Dark Heresy (2nd ed.)
+
+Many of the more zealous religious warriors of the Imperium use an exterminator cartridge on their regular weapons. This small device contains a small one-shot device that shoots out a sheet of fire. Rather than firing the weapon as normal, the wielder may discharge the exterminator cartridge as a Half Action, resolving the effects as if he had made a Standard Attack action with a flamer. Upgrades: Any weapon except Pistol or Thrown.
+
+_Source: DH2 Core Rulebook, p. 164_
 
 ## Exterminator Cartridge
 
@@ -145,6 +416,7 @@ _Source: RT intothestorm, p. 128_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | ×1/3 | 25 | Plentiful |
+| OW Core Rulebook | 189 | x1/3 | — | Common |
 
 ### Description
 
@@ -152,11 +424,15 @@ Also known as a pistol grip, this allows the weapon to be wielded in one hand wi
 
 _Source: DH1 Core Rulebook, p. 142_
 
+Same text in: OW Core Rulebook p. 189.
+
 ## Fire Selector
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +0.5 kg | 25 | Scarce |
+| RT Core Rulebook | 134 | +1 kg | — | Scarce |
+| DH2 Core Rulebook | 165 | +1kg | — | Rare |
 
 ### Description
 
@@ -164,17 +440,94 @@ For weapons that can use differing ammunition rounds, a shot selector can be fit
 
 _Source: DH1 Core Rulebook, p. 143_
 
+Same text in: RT Core Rulebook p. 134.
+
+#### Dark Heresy (2nd ed.)
+
+An ideal upgrade for those using weapons that can take multiple types of ammunition, this device allows the user to swap types without needing to reload the weapon. The weapon can now have up to three different types of ammunition loaded (the total amount of shells not exceeding its clip size); at the start of his turn, the wielder can use the fire selector to select which type of ammunition he fires for his shooting that round. Upgrades: Any Bolt, Launcher, and Solid Projectile weapon of the Pistol or Basic class.
+
+_Source: DH2 Core Rulebook, p. 164_
+
+## Fluid Action
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | — | Rare |
+
+### Description
+
+The weapon’s internal mechanisms have been thoroughly lubricated and carefully maintained down to the finest detail. When the character uses the weapon as part of a successful Semi-Auto Burst action, he counts as scoring one additional degree of success for purposes of determining the number of rounds that hit the target. Weapons with this customisation are trickier to load, as the ammunition feed must be more carefully engaged, and so reload time is increased by an additional Half Action. Upgrades: Any ranged weapon capable of Semi-Automatic fire.
+
+_Source: DH2 Core Rulebook, p. 164_
+
 ## Forearm Weapon Mounting
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 180 | +1kg | 300 | Scarce |
+| RT Core Rulebook | 134 | +1 kg | — | Scarce |
+| OW Core Rulebook | 189 | +1kg | — | Scarce |
+| DH2 Core Rulebook | 165 | +1kg | — | Scarce |
 
 ### Description
 
 As the name suggests, these heavy gauntlets allow for a single ranged weapon to be mounted along the arm, with specific hand movement triggering the weapon. This upgrade allows the user to keep both hands free. A weapon in a forearm mount functions as listed except that its range is reduced by 30%. Upgrades: Any Primitive, Las, Solid Projectile, Bolt or Melta pistol. Forearm Weapon Mounting
 
 _Source: DH1 The Inquisitor's Handbook, p. 179_
+
+#### Rogue Trader
+
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free, and can have a strong visual impression on their foes as fire seems to appear from the user’s outstretched arms. This upgrade reduces the Weapon’s range by 30%. Upgrades: Primitive, Las, Solid Projectile, Bolt, or Melta pistol.
+
+_Source: RT Core Rulebook, p. 134_
+
+#### Only War
+
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free and can have a strong visual impression on their foes as fire seems to appear from the user’s outstretched arms. This upgrade reduces the Weapon’s range by one-third. Upgrades: Any Pistol Las, Low-Tech Solid Projectile, Bolt, or Melta weapon.
+
+_Source: OW Core Rulebook, p. 189_
+
+#### Dark Heresy (2nd ed.)
+
+This heavy bracing allows a single ranged weapon to be mounted along the arm, with specific hand movements triggering the weapon. It allows the user to keep both hands free and can have a strong visual impression on their foes, as fire seems to appear from the user’s outstretched arms. This upgrade reduces the weapon’s range by one-third. Upgrades: Any Las, Low-Tech, Solid Projectile, Bolt, or Melta weapon of the Pistol class.
+
+_Source: DH2 Core Rulebook, p. 164_
+
+## Grapnel Mounting
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | +2 kg | Scarce |
+
+### Description
+
+Grapnels are an incredibly useful tool, allowing soldiers to climb sheer surfaces or descend long drops safely, alongside countless other uses on the battlefield. Some Guardsmen take this to heart, even mounting them on their weapons so as not to have to carry a separate device. A weapon with a grapnel mounting counts as being a grapnel and line (see page 201 of the Only War Core Rulebook) in addition to being a weapon. Upgrades: Any Basic or Pistol weapon.
+
+_Source: OW Hammer of The Emperor, p. 122_
+
+## Gun Carriage
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | +25 kg | Common |
+
+### Description
+
+Usually paired with a gun shield, a gun carriage provides a wheeled platform for moving the weapon and stable bracing for firing. A character who has mounted a heavy weapon on a gun carriage need not heft it, allowing him to reposition it more easily. As a Half Action, a character can “lock” a Heavy weapon into a gun carriage (or remove it from the gun carriage). While it is “locked” in, it has a 45-degree firing arc and counts as being Braced. A Player Character or Comrade can move the gun carriage with him as part of any Full Move Action, but may not make Reactions in any Round in which he does so. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.
+
+_Source: OW Hammer of The Emperor, p. 122_
+
+## Gun Shield
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | +15 kg | Common |
+
+### Description
+
+Heavy weapons teams are often integral to a commander’s battle plans, as outside of battle tanks and artillery, only they have the firepower to threaten some of the vehicles and alien monstrosities faced by the Imperial Guard. Lacking the mobility of other infantry, some regiments defend their heavy weapons with heavy plasteel shields mounted atop and around their guns. Due to the added weight, the shield must be paired with a gun carriage in order for the heavy weapon team to have any mobility whatsoever. A gun shield provides 4 APs of Cover to the gunner and up to one other individual entrenched behind it. Upgrades: Any Heavy Las, Solid Projectile, Bolter, Melta, or Launcher weapon.
+
+_Source: OW Hammer of The Emperor, p. 122_
 
 ## Hellgun Capacitor 50/full clip
 
@@ -185,6 +538,18 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 ### Description
 
 _No description in source._
+
+## Hexagrammatic Wards
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 50 | — | Extremely Rare |
+
+### Description
+
+This upgrade uses powerful wards and a latticework of nullcircuitry to protect not just the wearer’s body, but also his soul. Effect: The wearer gains a +20 bonus to tests made to resist any psychic attack or manipulation directed at him. The upgraded armour’s Armour points are doubled against hits inlicted by psychic attacks. The Warp Weapon quality does not ignore the AP provided by this armour. Used With: Carapace and power armour.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
 ## Loyalty Spirit (Arcane)
 
@@ -251,12 +616,23 @@ _Source: RT hostileacquisitions, p. 58_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +2 kg | 25 | Plentiful |
+| RT Core Rulebook | 134 | +2 kg | — | Plentiful |
+| OW Core Rulebook | 189 | +2kg | — | Plentiful |
+| DH2 Core Rulebook | 165 | +2kg | — | Plentiful |
 
 ### Description
 
 Bayonets and chain blades and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat. Upgrades: Any Basic ranged weapon can have melee attachments.
 
 _Source: DH1 Core Rulebook, p. 143_
+
+Same text in: RT Core Rulebook p. 134; OW Core Rulebook p. 189.
+
+#### Dark Heresy (2nd ed.)
+
+Millennia of combat have shown the worth of a bayonet and other close combat attachments, as often foes can close before a more powerful melee weapon can be drawn. The ranged weapon counts as a spear when used in melee combat. Upgrades: Any Basic ranged weapon.
+
+_Source: DH2 Core Rulebook, p. 164_
 
 ## Micro
 
@@ -270,17 +646,50 @@ Extremely small examples of conventional weaponry, these devices are beyond the 
 
 _Source: RT hostileacquisitions, p. 59_
 
+## Modified Stock
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | — | Scarce |
+
+### Description
+
+When the character holds a weapon with a modified stock up to aim, its contours perfectly align to his form. As the character takes aim with the weapon, it feels like a natural extension of his arms. When a character takes an Aim action with weapons modified in this way, he receives an additional +2 bonus on a Half Action or an additional +4 bonus for a Full Action. This customisation is compatible with any other devices that modify Aim actions. It is most commonly applied to the stock of a Basic ranged weapon, but comparable changes can be made to virtually any weapon. Upgrades: Any weapon.
+
+_Source: DH2 Core Rulebook, p. 164_
+
 ## Mono
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | 0 kg | 40 | Scarce |
+| RT Core Rulebook | 134 | +0 kg | — | Scarce |
+| OW Core Rulebook | 189 | +0kg | — | Scarce |
+| DH2 Core Rulebook | 165 | +0kg | — | Scarce |
 
 ### Description
 
 Mono weapons have specially fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. Upgrades: Any close combat weapon.
 
 _Source: DH1 Core Rulebook, p. 143_
+
+#### Rogue Trader
+
+Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The Mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply. Note: The Mono upgrade may be applied to any primitive melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the Mono upgrade. For example, a hammer with the Mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any primitive close combat weapon.
+
+_Source: RT Core Rulebook, p. 135_
+
+#### Only War
+
+Mono weapons have specially fashioned blades with superfine edges that can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. The mono upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Note: The mono upgrade may be applied to any Low- Tech Melee weapon, but when applied to close-combat weapons that do not use an edge (e.g., hammers, mauls, etc.), it is treated differently. Game Masters are encouraged to come up with interesting definitions for non-edged weapons with the mono upgrade. For example, a hammer with the mono upgrade could be defined as having a pneumo-shock enhancement. The in-game effects remain the same. Upgrades: Any Low-Tech Melee weapon.
+
+_Source: OW Core Rulebook, p. 189_
+
+#### Dark Heresy (2nd ed.)
+
+Mono weapons have extraordinarily sharp edges, making each blade an even greater threat. Melee weapons without an actual edge, such as mauls or hammers, can also use this upgrade; for these weapons the effect can be due to pneumo-shocks, inertial multipliers, or some other more fitting enhancement. A weapon with this modification loses the Primitive quality (if it had it) and has its penetration increased by 2. This upgrade can be applied to a power weapon, but it has no effect whilst the power field is active. If the power field is ever lost or deactivated, the mono upgrade’s bonuses then apply. Upgrades: Any Low-Tech or Power Melee weapon.
+
+_Source: DH2 Core Rulebook, p. 164_
 
 ## Mono-sight
 
@@ -294,17 +703,63 @@ A mono-sight consists of an augmetic monocle connected by a thick cable to a pic
 
 _Source: RT hostileacquisitions, p. 59_
 
+## Motion Predictor
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 134 | +0.5 kg | Very Rare |
+| OW Core Rulebook | 189 | +0.5kg | Very Rare |
+| DH2 Core Rulebook | 165 | +0.5kg | Very Rare |
+
+### Description
+
+A complex target-tracking cogitator in this device is activated once the user has sighted the desired target. The Predictor then tracks the target, and when the trigger is pulled will chase the target with all the rounds in a clip in one long burst. A Motion Predictor adds a +10% bonus to Ballistic Skill Tests, but only functions when the weapon is fired on semi-automatic or fully automatic modes. Upgrades: Any non-primitive ranged weapon capable of Semi-Auto or Full Auto fire.
+
+_Source: RT Core Rulebook, p. 135_
+
+#### Only War
+
+A complex target-tracking cogitator in this device is activated once the user has sighted the desired target. The predictor then tracks the target and, when the trigger is pulled, chases the target with all the rounds in a clip in one long burst. A motion predictor adds a +10 to Ballistic Skill Tests, but only functions when the weapon is fired as part of a Semi-Auto Burst or Full-Auto Burst Action. Upgrades: Any non-Low-Tech ranged weapon capable of Semi-Auto or Full Auto fire.
+
+_Source: OW Core Rulebook, p. 190_
+
+#### Dark Heresy (2nd ed.)
+
+The powerful cogitator within this device processes movement, and when the weapon is fired the machine spirit uses this data to follow its prey with a long, accurate burst. A motion predictor adds a +10 bonus to any Ballistic Skill test made as part of a Semi-Auto Burst or Full Auto Burst action. Upgrades: Any ranged weapon (except Low-Tech) capable of Semi-Auto or Full Auto fire.
+
+_Source: DH2 Core Rulebook, p. 164_
+
+## Omni-Scope
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 134 | +2 kg | Near Unique |
+| OW Core Rulebook | 189 | +2kg | Near Unique |
+| DH2 Core Rulebook | 165 | +2kg | Near Unique |
+
+### Description
+
+A vastly expensive and rare device normally found only in the hands of legendary assassins or bounty hunters, the Omni-scope is a cluster of finely-tuned sensor wands linked to a precision lens. Some of these scopes plug directly into a bionic cranial port, allowing the user to shoot around corners without exposing himself—the scope becomes a “third eye.” The Omni-scope combines the benefits of a Preysense Sight, Red-Dot-Laser Sight, and Telescopic Sight. Upgrades: Any Basic-class Las, Solid Projectile, Bolt, Primitive or Plasma weapon. An Omni-scope counts as a sight and a gun may only have one sight.
+
+_Source: RT Core Rulebook, p. 135_
+
+Same text in: OW Core Rulebook p. 190; DH2 Core Rulebook p. 164.
+
 ## Overcharge Pack
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +0.5 kg | 15 | Common |
+| RT Core Rulebook | 134 | +0.5 kg | — | Common |
+| OW Core Rulebook | 189 | +0.5kg | — | Common |
 
 ### Description
 
 This is an enhanced power pack for a las weapon increasing the strength of its fire. An overcharge pack adds 1 to the weapon’s Damage. Unfortunately the increased output of damage reduces the number of shots and so the clip size is halved. Upgrades: Any Pistol (Las) or Basic weapon (Las).
 
 _Source: DH1 Core Rulebook, p. 143_
+
+Same text in: RT Core Rulebook p. 135; OW Core Rulebook p. 190.
 
 ## Pentagramatic Wards
 
@@ -318,17 +773,78 @@ One of the Ordo Malleus’s most closely guarded secrets, these wards come about
 
 _Source: DH2 Enemies Beyond, p. 45_
 
+## Photo Sight
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 189 | +0.5kg | Very Rare |
+| DH2 Core Rulebook | 165 | +0.5kg | Very Rare |
+
+### Description
+
+This is a weapon sight that enhances ambient light levels, improving the user’s vision and ability to see in the dark. A character using a photo sight suffers no penalties due to darkness. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low- Tech, or Plasma weapon. A gun may only have one sight.
+
+_Source: OW Core Rulebook, p. 190_
+
+#### Dark Heresy (2nd ed.)
+
+This sight reveals enemies lurking in the night, using wavelengths human eyes cannot detect. A character using a photo sight suffers no penalties due to darkness. Upgrades: Any ranged Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon of the Basic class. A gun can only have one sight.
+
+_Source: DH2 Core Rulebook, p. 164_
+
+## Photo-scope
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 134 | +0.5 kg | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Pistol Grip
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
 | RT hostileacquisitions | 58 | +.5 | Scarce |
+| DH2 Core Rulebook | 165 | — | Rare |
 
 ### Description
 
 A fairly ubiquitous upgrade, this simply modifies a weapon to add an extra (or ‘pistol’) grip to a Basic ranged weapon. This allows the weapon to be wielded in one hand without suffering the usual –20 penalty. However, when wielding a Basic weapon with a pistol grip one-handed, the weapon’s range is halved. Note that the weapon can still be wielded two-handed without the penalty. The GM has final say as to what weapons can benefit from a pistol grip. However, certain Basic weapons that are either particularly heavy (such as melta weapons and plasma weapons) or particularly unwieldy (such as a long-las or sniper rifle) are not able to be wielded one-handed even with a pistol grip, though they certainly may have one for aesthetic purposes.
 
 _Source: RT hostileacquisitions, p. 59_
+
+#### Dark Heresy (2nd ed.)
+
+This modified handle is designed for smoother usage, and allows the weapon to be wielded in one hand without the usual –20 penalty. However, it becomes more difficult to aim accurately and thus its range is halved. Upgrades: Any Basic ranged weapon.
+
+_Source: DH2 Core Rulebook, p. 165_
+
+## Preysense Sight
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 189 | +0.5kg | Very Rare |
+| DH2 Core Rulebook | 165 | +0.5kg | Very Rare |
+
+### Description
+
+This is a weapon sight that shows thermal images and reveals the hiding places of enemies who lurk in the darkness. A character using a preysense sight suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests in the dark. Upgrades: Any Basic ranged Las, Solid Projectile, Bolt, Low- Tech, or Plasma weapon. A gun can only have one sight.
+
+_Source: OW Core Rulebook, p. 190_
+
+Same text in: DH2 Core Rulebook p. 165.
+
+## Preysense-scope
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 134 | +0.5 kg | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Pyre-lance Nozzle
 
@@ -341,6 +857,18 @@ _Source: RT hostileacquisitions, p. 59_
 An adaptation to the nozzle of the weapon, this upgrade focuses and contains the blast of heat more tightly, allowing it to affect targets much farther away. However, the process is inefficient, requiring much more fuel to generate the same effect. The weapon gains +10 metres range, but halves its clip size. Upgrades: Any Melta weapon.
 
 _Source: RT hostileacquisitions, p. 59_
+
+## Quick-Release
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | — | Rare |
+
+### Description
+
+This customisation can encompass blessed lubricant oils, extra clips mounted along the stock, revered ejection springs recovered from ancient weapons, and more, all designed to create more time shooting and less time reloading. The weapon’s reload time is reduced by a Half Action, down to a minimum of a Half Action. For example, a weapon that normally took 2 Full Actions to reload can be reloaded with one Full Action and one Half Action. Upgrades: Any ranged weapon.
+
+_Source: DH2 Core Rulebook, p. 165_
 
 ## Rangefinder
 
@@ -359,6 +887,9 @@ _Source: RT hostileacquisitions, p. 59_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +0.5 kg | 50 | Scarce |
+| RT Core Rulebook | 134 | +0.5 kg | — | Scarce |
+| OW Core Rulebook | 189 | +0.5kg | — | Scarce |
+| DH2 Core Rulebook | 165 | +0.5kg | — | Scarce |
 
 ### Description
 
@@ -366,17 +897,72 @@ This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the 
 
 _Source: DH1 Core Rulebook, p. 143_
 
+Same text in: RT Core Rulebook p. 135.
+
+#### Only War
+
+This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. Upgrades: Any Pistol or Basic class Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon. A gun may only have one sight.
+
+_Source: OW Core Rulebook, p. 190_
+
+#### Dark Heresy (2nd ed.)
+
+This small, crimson laser sight is common on many guns, where it aids in both targeting and intimidating foe. It grants a +10 bonus to Ballistic Skill tests when firing a single shot. Upgrades: Any Las, Solid Projectile, Bolt, Low-Tech, or Plasma weapon of the Pistol or Basic class can take this upgrade. A gun may only have one sight.
+
+_Source: DH2 Core Rulebook, p. 165_
+
+## Reinforced
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | +20% | Scarce |
+
+### Description
+
+Most combat veterans know that no matter their ranged skill, there are always occasions where the enemy closes and there is no time to reload. A suitably modified gun can be a surprisingly effective weapon in these situations, and turn a charging heretic into the makings for new CS Rations. A weapon’s weight is increased by 20% when it becomes reinforced. If it is a ranged weapon, it receives an additional +1 bonus to damage when used as an improvised weapon. A melee weapon with this upgrade is only destroyed on a result of 41 or higher when Parried by a weapon with the Power Field quality. Upgrades: Any weapon.
+
+_Source: DH2 Core Rulebook, p. 165_
+
+## Sacred Inscriptions
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | — | Scarce |
+
+### Description
+
+The character inscribes a sacred script from the Imperial Creed upon the weapon. These inscriptions are generally etched into the weapon’s surface and might be lavishly illuminated with valuable metals, jewels, and embedded relics, medals, or talismans from members of the Ecclesiarchy. The constant reminder of his faith serves to instil additional courage in the weapon’s wielder when his courage is tested. A character who possesses one or more weapons with this modification gains a +10 bonus to Pinning tests. Upgrades: Any weapon.
+
+_Source: DH2 Core Rulebook, p. 165_
+
 ## Silencer
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +0.5 kg | 10 | Plentiful |
+| RT Core Rulebook | 134 | +0.5 kg | — | Plentiful |
+| OW Core Rulebook | 189 | +0.5kg | — | Plentiful |
+| DH2 Core Rulebook | 165 | +0.5kg | — | Plentiful |
 
 ### Description
 
 Silencers lower the noise (and flash to a degree) from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance for detecting gunshots. Upgrades: Stub revolver, stub automatic, hand cannon, autogun and hunting rifle.
 
 _Source: DH1 Core Rulebook, p. 143_
+
+Same text in: RT Core Rulebook p. 135.
+
+#### Only War
+
+Silencers lower the noise from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance. Upgrades: Autopistol, stub automatic, hand cannon, autogun, needle pistol, and needle rifle.
+
+_Source: OW Core Rulebook, p. 190_
+
+#### Dark Heresy (2nd ed.)
+
+These upgrades use sonic bafflers, blessed coolant oils, and other methods to muffle the weapon’s discharge noise, preventing detection from nearby foes. Awareness tests to hear shots made with a silenced weapon suffer an additional –20 penalty, and can only be attempted at half the normal distance. Upgrades: Any Solid Projectile weapon of the Basic or Pistol class.
+
+_Source: DH2 Core Rulebook, p. 165_
 
 ## Stabiliser Harness
 
@@ -402,11 +988,47 @@ These dangerous modifications alter the muzzles of plasma weapons, lessening the
 
 _Source: RT hostileacquisitions, p. 59_
 
+## Suspensors
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 134 | x1/2 | Extremely Rare |
+| OW Core Rulebook | 189 | x1/2 | Extremely Rare |
+| DH2 Core Rulebook | 165 | x1/2 | Extremely Rare |
+
+### Description
+
+These anti-grav plates and studs attach to a weapon or equipment, making the use of heavy or cumbersome devices much easier by offsetting some of their weight. They are often used by elite troops on their heavy weapons. Suspensors reduce the weight of a weapon by one-half. When firing a weapon with suspensors, the operator counts as having the Auto-stabilized Trait—he always counts as braced and may fire the weapon on semi- or full-automatic as a Half Action. Upgrade: Any Heavy weapon.
+
+_Source: RT Core Rulebook, p. 135_
+
+Same text in: OW Core Rulebook p. 190.
+
+#### Dark Heresy (2nd ed.)
+
+Suspensors are similar to the grav plating on voidships, but instead act to lighten loads. Weapons fitted with such a wondrous technology are much easier to operate, but are so valuable that often they are salvaged before the weapon itself. Suspensors reduce the weight of a weapon by one-half. When firing a weapon with suspensors, the operator counts as having the Auto-stabilised trait and so always counts as being braced. Upgrades: Any Heavy weapon.
+
+_Source: DH2 Core Rulebook, p. 165_
+
+## Symbol of Sanctity
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 122 | + 0.2 kg | Scarce |
+
+### Description
+
+This upgrade covers various adornments made to show deference to the Omnissiah, in the hopes that the weapon’s machine spirit might repay the respect it has been shown with its loyalty in times of need and darkness. These marks of reverence range from small, blinking devices to inscribed prayers to wax seals bearing the cogwheel of the Machine Cult. Some Enginseers in the Spinward Front give these to Guardsmen who frequently find themselves in conflict with their firearms, assuring them that the Omnissiah watches over the machine spirits of weapons with his mark. The first time that a weapon with a symbol of sanctity Jams during a game session, its wielder can immediately attempt to clear that Jam as a Free Action. Upgrades: Any ranged weapon.
+
+_Source: OW Hammer of The Emperor, p. 123_
+
 ## Targeter
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 180 | 2,250 +1.5kg | Rare |
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | — | 2,250 +1.5kg | Rare |
+| OW Core Rulebook | 189 | +1.5kg | — | Rare |
+| DH2 Core Rulebook | 165 | +1.5kg | — | Rare |
 
 ### Description
 
@@ -414,11 +1036,26 @@ Expensive, heavy and rarely used except by elite forces, a targeter uses a varie
 
 _Source: DH1 The Inquisitor's Handbook, p. 180_
 
+#### Only War
+
+Expensive, heavy, and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter reduces all penalties on Ballistic Skill Tests by ten. Thus, a Very Hard (–30) penalty to hit becomes Hard (–20). Upgrade: Any Las, Solid Projectile, Bolt, or Heavy weapon.
+
+_Source: OW Core Rulebook, p. 190_
+
+#### Dark Heresy (2nd ed.)
+
+Heavy and precious, targeters are highly valuable devices that use a combination of guidance cogitators and sensors to improve accuracy. They are often linked directly into a gun’s machine spirit, and allow a greater bond between wielder and weapon. If there is a final penalty to a Ballistic Skill test when using a weapon with a targeter, it is reduced by ten. Thus, a Very Hard (–30) final penalty to hit becomes Hard (–20) for example. Upgrades: Any Las, Solid Projectile, Bolt, or Heavy weapon.
+
+_Source: DH2 Core Rulebook, p. 166_
+
 ## Telescopic Sight
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 142 | +1 kg | 35 | Average |
+| RT Core Rulebook | 134 | +1 kg | — | Average |
+| OW Core Rulebook | 189 | +1kg | — | Average |
+| DH2 Core Rulebook | 165 | +1kg | — | Average |
 
 ### Description
 
@@ -426,17 +1063,53 @@ Telescopic sights magnify the target’s image, especially useful for long-range
 
 _Source: DH1 Core Rulebook, p. 143_
 
+Same text in: RT Core Rulebook p. 135.
+
+#### Only War
+
+Telescopic sights magnify the target’s image, making it easy to see. This is especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range, as long as the shooter takes a Full Action to Aim. Upgrades: Any Basic Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon. A gun can only have one sight.
+
+_Source: OW Core Rulebook, p. 190_
+
+#### Dark Heresy (2nd ed.)
+
+This sight magnifies images, allowing the user to better target enemies at greater distances, and is a common upgrade when precision shots are needed. A weapon with a telescopic sight ignores penalties for Long and Extreme range, as long as the shooter is benefitting from a Full Action to Aim. Upgrades: Any Las, Solid Projectile, Bolt, Low-Tech or Plasma weapon of the Basic class. A gun can only have one sight.
+
+_Source: DH2 Core Rulebook, p. 166_
+
 ## Tox Dispenser
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
 | RT intothestorm | 128 | .75 kg | Rare |
+| OW Core Rulebook | 189 | +0.75kg | Rare |
+| DH2 Core Rulebook | 165 | +0.75kg | Rare |
 
 ### Description
 
 The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a free action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic Quality for one Round. Most Tox Dispensers may be used 10 times before requiring refilling. This may be equipped to any Primitive or Chain melee weapon.
 
 _Source: RT intothestorm, p. 128_
+
+Same text in: OW Core Rulebook p. 190.
+
+#### Dark Heresy (2nd ed.)
+
+The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a Free Action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic (2) quality for one round. A tox dispenser can be used 10 times before requiring refilling; no Requisition test in needed as long as the character is in a location the ingredients would be available. Upgrades: Any Low-Tech or Chain melee weapon.
+
+_Source: DH2 Core Rulebook, p. 166_
+
+## Tripod and Bipod
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Core Rulebook | 189 | +2kg | Average |
+
+### Description
+
+These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc, while one on a tripod has a 180-degree arc. Upgrades: Any Basic or Heavy weapon.
+
+_Source: OW Core Rulebook, p. 191_
 
 ## Tripod and Bipods
 
@@ -449,6 +1122,18 @@ _Source: RT intothestorm, p. 128_
 These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc while one on a tripod has a 180-degree arc. Bracing with a tripod requires a Full Action. Bracing with a bipod requires a Half Action.
 
 _Source: DH1 The Inquisitor's Handbook, p. 180_
+
+## Tripod/Bipod
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Core Rulebook | 165 | +2kg | Average |
+
+### Description
+
+These attachments are for heavier weapons, or those using integral ammunition canisters rather than a backpack-mounted source (as plasma guns or meltaguns sometimes do). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90° fire arc, while one on a tripod has a 180° arc. Upgrades: Any Basic or Heavy weapon.
+
+_Source: DH2 Core Rulebook, p. 166_
 
 ## Truesilver Filigree
 
@@ -485,6 +1170,28 @@ _Source: DH2 Enemies Beyond, p. 46_
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
 
 _Source: DH2 Enemies Beyond, p. 46_
+
+## Vox-Operated
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 134 | +0.5 kg | Rare |
+| OW Core Rulebook | 189 | +0.5kg | Rare |
+| DH2 Core Rulebook | 165 | +0.5kg | Rare |
+
+### Description
+
+Specially coded vox receivers are integrated into the weapon’s trigger mechanisms, so that they user can operate it by voice if needed. Users can also operate the shot selector and switch firing modes where applicable merely by speaking the appropriate command. For security reasons each receiver is usually keyed to just one voice pattern. Additionally, if the weapon is equipped with a fire selector, the operation of that upgrade may also be controlled simply by speaking aloud. Upgrade: Any non-primitive Pistol, Basic, Grenade, or Heavy weapon.
+
+_Source: RT Core Rulebook, p. 136_
+
+Same text in: OW Core Rulebook p. 191.
+
+#### Dark Heresy (2nd ed.)
+
+Keyed into the user’s vocal signature, these vox receptors are linked into a weapon’s firing controls. With spoken commands, the operator can fire his gun, switch firing modes, and also change ammunition (should it be fitted with a fire selector). Upgrades: Any Pistol, Basic, Launcher, or Heavy weapon that is not of the Low-Tech type.
+
+_Source: DH2 Core Rulebook, p. 166_
 
 ## Warpleech Canister
 

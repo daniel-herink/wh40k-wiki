@@ -102,6 +102,45 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Runes of Warding",
+   "kind": "gear",
+   "table_page": 125,
+   "section": null,
+   "match": "exact",
+   "page": 125,
+   "heading": "RUNES OF WARDING",
+   "text": "Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception Characteristic in metres add +10 to all rolls they make on both",
+   "chars": 393
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Runes of Witnessing",
+   "kind": "gear",
+   "table_page": 125,
+   "section": null,
+   "match": "exact",
+   "page": 125,
+   "heading": "RUNES OF WITNESSING",
+   "text": "Farseers carry countless trinkets, esoteric devices, and runes to assist in their divinations and panoply of other rituals and powers. Runes of witnessing are designed to help lead the Farseer to the destinies he chooses, without becoming lost in the ineffable web of fate. Once per Round, a character with Runes of Witnessing may choose to reduce—or increase—the result of a roll that he has made on either",
+   "chars": 407
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Spirit Stone",
+   "kind": "gear",
+   "table_page": 125,
+   "section": null,
+   "match": "plural",
+   "page": 125,
+   "heading": "SPIRIT STONES",
+   "text": "Craftworld Eldar carry empty spirit stones to capture their spirits as their essence departs their bodies, snatching them from the thirsting maw of Slaanesh. These empty spirit stones have no effect besides providing this psychic assurance to the wearer. Farseers carry spirit stones that have taken on the spirits of their powerful predecessors into battle, so that they may call upon the psychic might of those who came before them in battle. Because spirit stones contain the essence of revered ancestors and represent the only way for an Eldar spirit to evade the incomprehensibly agonising embrace of Slaanesh, the Eldar value spirit stones in a way that most species cannot truly understand and do not hesitate to kill members of “lesser” species with the gall or bad fortune to come into possession of these treasured relics. Once per combat encounter, the wearer may tap into the power of his spirit stones during his Turn to use one of his Psychic Techniques as a Free Action.",
+   "chars": 985
+  },
+  {
+   "table": 3,
+   "row": 0,
    "name": "Copper Channelling Rod†",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
@@ -113,7 +152,7 @@
    "chars": 769
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 1,
    "name": "Tusk Squigknife†",
    "kind": "weapon-thrown-or-grenade",

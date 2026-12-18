@@ -1172,6 +1172,226 @@
    }
   },
   {
+   "page": 122,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Auxiliary Shotgun",
+      "Wt": "+2.0 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 79.0
+    },
+    {
+     "cells": {
+      "Name": "Chain Attachment",
+      "Wt": "+3 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 92.5
+    },
+    {
+     "cells": {
+      "Name": "Extended Magazine",
+      "Wt": "+3 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 105.5
+    },
+    {
+     "cells": {
+      "Name": "Gun Carriage",
+      "Wt": "+25 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 119.0
+    },
+    {
+     "cells": {
+      "Name": "Gun Shield",
+      "Wt": "+15 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 131.0
+    },
+    {
+     "cells": {
+      "Name": "Grapnel Mounting",
+      "Wt": "+2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 144.5
+    },
+    {
+     "cells": {
+      "Name": "Spoor Targeter",
+      "Wt": "+ 0.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 157.5
+    },
+    {
+     "cells": {
+      "Name": "Symbol of Sanctity",
+      "Wt": "+ 0.2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 171.0
+    }
+   ],
+   "header_x": [
+    296.4,
+    386.3,
+    441.8
+   ],
+   "y": 66.0,
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     66.0,
+     79.0,
+     92.5,
+     105.5,
+     119.0,
+     131.0,
+     144.5,
+     157.5,
+     171.0
+    ]
+   }
+  },
+  {
+   "page": 124,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Envenomed Ammunition",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Solid Slugs",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Tracer Rounds",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 109.0
+    }
+   ],
+   "header_x": [
+    296.4,
+    425.9
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     109.0
+    ]
+   }
+  },
+  {
+   "page": 125,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Adeptus Astartes Bolt Casing",
+      "Wt": "0.1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Wargear and",
+     "y": 88.0
+    },
+    {
+     "cells": {
+      "Name": "Explosive Collar",
+      "Wt": "0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Wargear and",
+     "y": 107.5
+    },
+    {
+     "cells": {
+      "Name": "Psychic Hood",
+      "Wt": "2 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Wargear and",
+     "y": 120.5
+    },
+    {
+     "cells": {
+      "Name": "Vid-Relay",
+      "Wt": "1 kg",
+      "Availability": "Average"
+     },
+     "section": "Wargear and",
+     "y": 132.5
+    }
+   ],
+   "header_x": [
+    347.4,
+    443.0,
+    490.4
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 339.4,
+    "x1": 603.8,
+    "baselines": [
+     58.0,
+     69.0,
+     82.0,
+     88.0,
+     94.0,
+     107.5,
+     120.5,
+     132.5
+    ]
+   }
+  },
+  {
    "page": 126,
    "header": [
     "Name",
@@ -1232,6 +1452,64 @@
      268.0,
      281.5,
      294.5
+    ]
+   }
+  },
+  {
+   "page": 127,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Inbuilt Blade",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 210.0
+    },
+    {
+     "cells": {
+      "Name": "Inbuilt Pistol",
+      "Availability": "Varies (see description)†"
+     },
+     "section": null,
+     "y": 222.5
+    },
+    {
+     "cells": {
+      "Name": "Ocular Sight",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 234.5
+    },
+    {
+     "cells": {
+      "Name": "Servo-Arm",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 247.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    206.2
+   ],
+   "y": 197.5,
+   "zone": {
+    "x0": 91.4,
+    "x1": 276.2,
+    "baselines": [
+     197.5,
+     210.0,
+     222.5,
+     234.5,
+     247.0
     ]
    }
   }

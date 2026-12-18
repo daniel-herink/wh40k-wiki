@@ -3448,6 +3448,360 @@
    }
   },
   {
+   "page": 187,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Auspex/Scanner",
+      "Wt": "1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 80.5
+    },
+    {
+     "cells": {
+      "Name": "Cartograph",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 92.5
+    },
+    {
+     "cells": {
+      "Name": "Chrono",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 104.0
+    },
+    {
+     "cells": {
+      "Name": "Combi-Tool",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 116.0
+    },
+    {
+     "cells": {
+      "Name": "Comm Leach",
+      "Wt": "1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 128.0
+    },
+    {
+     "cells": {
+      "Name": "Data-slate",
+      "Wt": "0.5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 139.5
+    },
+    {
+     "cells": {
+      "Name": "Demolition Charge",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 151.5
+    },
+    {
+     "cells": {
+      "Name": "Demolitions Kit",
+      "Wt": "8 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 163.5
+    },
+    {
+     "cells": {
+      "Name": "Disguise Kit",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 175.0
+    },
+    {
+     "cells": {
+      "Name": "Forgery Kit",
+      "Wt": "1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 187.0
+    },
+    {
+     "cells": {
+      "Name": "Glow-Globe/Lamp",
+      "Wt": "0.5 kg",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 199.0
+    },
+    {
+     "cells": {
+      "Name": "Graffitio Paints",
+      "Wt": "1 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 210.5
+    },
+    {
+     "cells": {
+      "Name": "Grapnel & Line",
+      "Wt": "2 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 222.5
+    },
+    {
+     "cells": {
+      "Name": "Injector",
+      "Wt": "0.5 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 234.5
+    },
+    {
+     "cells": {
+      "Name": "Lascutter",
+      "Wt": "4 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Laud Hailer",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Scrap Code Generator",
+      "Wt": "3 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 270.0
+    },
+    {
+     "cells": {
+      "Name": "Magnoculars",
+      "Wt": "0.5 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 282.0
+    },
+    {
+     "cells": {
+      "Name": "Medi-kit",
+      "Wt": "2 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 293.5
+    },
+    {
+     "cells": {
+      "Name": "Micro-bead",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 305.5
+    },
+    {
+     "cells": {
+      "Name": "Multikey",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 317.5
+    },
+    {
+     "cells": {
+      "Name": "Null Rod",
+      "Wt": "1 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 329.0
+    },
+    {
+     "cells": {
+      "Name": "Pict Recorder",
+      "Wt": "1 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 341.0
+    },
+    {
+     "cells": {
+      "Name": "Promethium",
+      "Wt": "1 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 353.0
+    },
+    {
+     "cells": {
+      "Name": "Psy-Focus",
+      "Wt": "—",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 364.5
+    },
+    {
+     "cells": {
+      "Name": "Rendering Apothecarium",
+      "Wt": "20 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 376.5
+    },
+    {
+     "cells": {
+      "Name": "Screamer",
+      "Wt": "2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 388.5
+    },
+    {
+     "cells": {
+      "Name": "Signal Jammer",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 400.0
+    },
+    {
+     "cells": {
+      "Name": "Static Generator",
+      "Wt": "3 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 412.0
+    },
+    {
+     "cells": {
+      "Name": "Stummer",
+      "Wt": "2 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 424.0
+    },
+    {
+     "cells": {
+      "Name": "Torture Tools",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 435.5
+    },
+    {
+     "cells": {
+      "Name": "Unholy Icon",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 447.5
+    },
+    {
+     "cells": {
+      "Name": "Vox-Caster",
+      "Wt": "4 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 459.5
+    }
+   ],
+   "header_x": [
+    347.4,
+    439.0,
+    493.1
+   ],
+   "y": 68.5,
+   "zone": {
+    "x0": 339.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     92.5,
+     104.0,
+     116.0,
+     128.0,
+     139.5,
+     151.5,
+     163.5,
+     175.0,
+     187.0,
+     199.0,
+     210.5,
+     222.5,
+     234.5,
+     246.0,
+     258.0,
+     270.0,
+     282.0,
+     293.5,
+     305.5,
+     317.5,
+     329.0,
+     341.0,
+     353.0,
+     364.5,
+     376.5,
+     388.5,
+     400.0,
+     412.0,
+     424.0,
+     435.5,
+     447.5,
+     459.5
+    ]
+   }
+  },
+  {
    "page": 203,
    "header": [
     "Name",

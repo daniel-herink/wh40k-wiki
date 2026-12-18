@@ -52,7 +52,7 @@ COLUMNS = {
                "Req", "Renown"],
     "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown"],
     "force-field": ["Protection", "Wt", "Cost", "Availability"],
-    "gear": ["Wt", "Cost", "Availability", "Req", "Renown"],
+    "gear": ["Dam", "Pen", "Special", "Wt", "Cost", "Availability", "Req", "Renown"],   # Dam/Pen/Special: special-issue ammunition (OW Shield of Humanity)
     "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability"],
 }
 
@@ -253,6 +253,9 @@ def order_key(a):
 
 def stats_table(item, book_meta, cols_all) -> list[str]:
     used = [c for c in cols_all if any(a["cells"].get(c) for a in item["appearances"])]
+    if cols_all is COLUMNS["gear"]:   # gear Dam/Pen/Special only when some row has a real value (not just dashes)
+        used = [c for c in used if c not in ("Dam", "Pen", "Special") or any(
+            not re.fullmatch(r"[–—\-\s]*", a["cells"].get(c) or "") for a in item["appearances"])]
     head = ["Source", "Page"] + used
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for a in sorted(item["appearances"], key=order_key):

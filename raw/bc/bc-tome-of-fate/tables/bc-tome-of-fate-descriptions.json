@@ -117,6 +117,32 @@
   {
    "table": 2,
    "row": 0,
+   "name": "Prismatic Amulet",
+   "kind": "force-field",
+   "table_page": 41,
+   "section": "Force Field",
+   "match": "exact",
+   "page": 41,
+   "heading": "Prismatic Amulet",
+   "text": "These mysterious prisms are worn around the neck or fastened to the chest. The amulet does more than simply break light apart though—it is capable of splitting reality itself. Those that attack the wielder often find their shots fractured and refracted, as they bend around the wielder and dissipate as though they never existed. It is said that to have a Prismatic Amulet is to have the favour of Tzeentch, and that those that challenge the wearer often find themselves at the mercy of the Lord of Magic. If the Prismatic Amulet ever overloads, the attacker responsible for causing the overload automatically suffers 2d10 Energy Damage (reduced by their Willpower Bonus, not Toughness Bonus or Armour) as the judgement of Tzeentch falls upon them. A Prismatic Amulet only functions when the owning character also possesses the Mark of Tzeentch.",
+   "chars": 845
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Shimmering Robes",
+   "kind": "force-field",
+   "table_page": 41,
+   "section": "Force Field",
+   "match": "exact",
+   "page": 41,
+   "heading": "Shimmering Robes",
+   "text": "Beautiful to behold, these finely woven robes are quite common among sorcerers, especially those that call Tzeentch their patron. Colours dance across their surface as they flutter on unseen winds and, despite their fragile appearance, they can stop the most powerful of blasts or turn aside the heaviest of blows. Should the favour of Tzeentch turn against a user grown too arrogant in his powers, however, they can just as easily become no more than useless fabric. A set of Shimmering Robes has a rating equal to the wearer’s Psy Rating multiplied by 9 (eg. Psy Rating 5 would give the Shimmering Robes a rating of 45). The overload rating on a set of robes is equal to the wearer’s Psy Rating (eg. a Psy Rating 7 would mean the overload is 1-7). If a set of Shimmering Robes ever overloads, the wearer must engage in devout meditation for an hour to reinvigorate its powers. If this is not done within a day, the robes fade to a dull grey and crumble to dust. Shimming Robes provide no protection to those without the Psyker Trait, although they are very attractive and other Heretics might desire them purely for their aesthetic appeal.",
+   "chars": 1141
+  },
+  {
+   "table": 3,
+   "row": 0,
    "name": "Castirian Soul Cage",
    "kind": "gear",
    "table_page": 42,
@@ -128,7 +154,7 @@
    "chars": 1133
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 1,
    "name": "Crown of Prospero",
    "kind": "gear",
@@ -141,7 +167,7 @@
    "chars": 725
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 2,
    "name": "Glimmerstone",
    "kind": "gear",
@@ -154,7 +180,7 @@
    "chars": 971
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 3,
    "name": "Golden Eye of Tzeentch",
    "kind": "gear",
@@ -167,7 +193,7 @@
    "chars": 613
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 4,
    "name": "Q’Sal Crystal Spire",
    "kind": "gear",
@@ -180,7 +206,7 @@
    "chars": 890
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 5,
    "name": "Talisman of Tzeentch",
    "kind": "gear",
@@ -193,7 +219,7 @@
    "chars": 659
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 6,
    "name": "Tarnor Mimic-Mask",
    "kind": "gear",
@@ -206,7 +232,7 @@
    "chars": 854
   },
   {
-   "table": 2,
+   "table": 3,
    "row": 7,
    "name": "Vortex Pendant",
    "kind": "gear",
@@ -219,7 +245,7 @@
    "chars": 1101
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 0,
    "name": "Gauntlet of Fire (Ranged)",
    "kind": "weapon-ranged",
@@ -232,7 +258,7 @@
    "chars": 585
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 1,
    "name": "Gauss Cannon",
    "kind": "weapon-ranged",
@@ -241,7 +267,7 @@
    "match": null
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 2,
    "name": "Heavy Gauss Cannon",
    "kind": "weapon-ranged",
@@ -250,7 +276,7 @@
    "match": null
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 3,
    "name": "Particle Beamer",
    "kind": "weapon-ranged",
@@ -262,7 +288,7 @@
    "category_text": "Another sign of the mastery the Necrons have over the material world, these weapons project incredibly small grains of antimatter at their targets which, being made of ordinary matter, explode with impressive results. Particle Beamers and Particle Casters are perhaps the most widely known of these weapons, but undoubtedly there are more awaiting emergence from the tombs."
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 4,
    "name": "Particle Caster",
    "kind": "weapon-ranged",
@@ -274,7 +300,7 @@
    "category_text": "Another sign of the mastery the Necrons have over the material world, these weapons project incredibly small grains of antimatter at their targets which, being made of ordinary matter, explode with impressive results. Particle Beamers and Particle Casters are perhaps the most widely known of these weapons, but undoubtedly there are more awaiting emergence from the tombs."
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 5,
    "name": "Rod of Covenant (Ranged)",
    "kind": "weapon-ranged",
@@ -287,7 +313,7 @@
    "chars": 154
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 6,
    "name": "Rod of Night",
    "kind": "weapon-ranged",
@@ -300,7 +326,7 @@
    "chars": 1181
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 7,
    "name": "Staff of Light (Ranged)",
    "kind": "weapon-ranged",
@@ -313,7 +339,7 @@
    "chars": 289
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 8,
    "name": "Tachyon Arrow",
    "kind": "weapon-ranged",
@@ -326,7 +352,7 @@
    "chars": 543
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 9,
    "name": "Tesla Carbine",
    "kind": "weapon-ranged",
@@ -339,7 +365,7 @@
    "chars": 727
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 0,
    "name": "Dispersion Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -348,7 +374,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 1,
    "name": "Gauntlet of Fire (Melee)",
    "kind": "weapon-thrown-or-grenade",
@@ -357,7 +383,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 2,
    "name": "Hyperphase Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -370,7 +396,7 @@
    "chars": 129
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 3,
    "name": "Rod of Covenant (Melee)",
    "kind": "weapon-thrown-or-grenade",
@@ -379,7 +405,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 4,
    "name": "Staff of Light (Melee)",
    "kind": "weapon-thrown-or-grenade",
@@ -388,7 +414,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 5,
    "name": "Void Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -397,7 +423,7 @@
    "match": null
   },
   {
-   "table": 4,
+   "table": 5,
    "row": 6,
    "name": "Warscythe",
    "kind": "weapon-thrown-or-grenade",

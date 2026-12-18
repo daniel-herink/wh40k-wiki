@@ -1626,15 +1626,14 @@ Manufactured in a similar manner to the fuel that powers the Ordo Malleus incine
 
 ### Table 2–3: Special Ammunition
 
-Name Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Abyssal Bolts Very Rare
-
-Nitidus Rounds Very Rare
-
-Psybolts Extremely Rare
-
-Psyflame Very Rare
+| Name | Availability |
+|---|---|
+| Abyssal Bolts | Very Rare |
+| Nitidus Rounds | Very Rare |
+| Psybolts | Extremely Rare |
+| Psyflame | Very Rare |
 
 44 Chapter II: The War for Souls
 

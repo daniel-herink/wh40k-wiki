@@ -473,19 +473,21 @@ This dense vat-grown muscle tissue is augmented with flakweave and once implante
 
 Table 1-4: Gear and Cybernetics
 
-Name Weight Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Cameleoline Varies † † Grid
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| **Cameleoline Grid** |  |  |  |
+| Cranial Armour | Varies — | 600† | Rare† |
+| Dark Mask | — | 450 | Very Rare |
+| Luma-Crete | — | 600 | Very Rare |
+| Synthmuscle Graft | — 20kg | 2000† | Very Rare† |
 
-Cranial — 600 Rare Armour
+†Item uses Archeotech special rules for Cost and Availability.
 
-Dark Mask — 450 Very Rare
+Cameleoline
 
-Luma-Crete — 600 Very Rare
-
-Synthmuscle — 2000 Very Rare Graft
-
-Voidbane 20kg † † Generator
+Voidbane Generator
 
 †Item uses Archeotech special rules for Cost and Availability.
 

@@ -1,8 +1,8 @@
 {
  "slug": "ow-shield-of-humanity",
  "pages": 145,
- "chars": 617786,
- "avg_chars": 4260,
+ "chars": 618332,
+ "avg_chars": 4264,
  "empty_pages": [
   1,
   4,
@@ -13,10 +13,10 @@
  "glyphs": 617544,
  "dup_dropped": 0,
  "rotated_dropped": 16119,
- "table_dropped": 1456,
- "tables_rendered": 3,
+ "table_dropped": 2225,
+ "tables_rendered": 6,
  "lig_joins": 8,
  "dup_ratio": 0.0,
- "seconds": 34.7,
+ "seconds": 50.2,
  "error": null
 }

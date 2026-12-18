@@ -4,6 +4,43 @@
  "line": "ow",
  "tables": [
   {
+   "page": 126,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Integrated Weapon Components",
+      "Wt": "+0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "coil starts to wear them down.",
+     "y": 727.5
+    }
+   ],
+   "header_x": [
+    296.4,
+    379.9,
+    424.3
+   ],
+   "y": 708.5,
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     701.0,
+     708.5,
+     721.5,
+     727.5,
+     733.5
+    ]
+   }
+  },
+  {
    "page": 127,
    "header": [
     "Name",
@@ -358,6 +395,182 @@
    }
   },
   {
+   "page": 130,
+   "header": [
+    "Name",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "ammunition",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Penetrator Slug",
+      "Dam": "1d10+3 I",
+      "Pen": "4",
+      "Special": "Proven (4), Razor Sharp",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Explosive Slug",
+      "Dam": "2d10 X",
+      "Pen": "0",
+      "Special": "Blast (2)",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Flash Slug†",
+      "Dam": "–",
+      "Pen": "–",
+      "Special": "Blast (5)",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 107.5
+    },
+    {
+     "cells": {
+      "Name": "Toxin Slug",
+      "Dam": "1d10+1",
+      "Pen": "2",
+      "Special": "Blast (1), Corrosive, Toxic (2)",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 120.5
+    },
+    {
+     "cells": {
+      "Name": "Manticore Missile",
+      "Dam": "4d10+12 X",
+      "Pen": "12",
+      "Special": "Blast (15+1d10), Concussive (5)",
+      "Wt": "4000kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 133.5
+    },
+    {
+     "cells": {
+      "Name": "Storm Eagle Rocket",
+      "Dam": "6d10 X",
+      "Pen": "4",
+      "Special": "Blast (10), Concussive (6)",
+      "Wt": "4500kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 146.5
+    },
+    {
+     "cells": {
+      "Name": "Sky Eagle Rocket",
+      "Dam": "4d10+12 X",
+      "Pen": "12",
+      "Special": "Proven (4)",
+      "Wt": "4000kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 159.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Frag Shell",
+      "Dam": "3d10 X",
+      "Pen": "5",
+      "Special": "Concussive (3), Blast (8)",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 172.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Minefield Shell",
+      "Dam": "2d10 X",
+      "Pen": "1",
+      "Special": "Blast (1)",
+      "Wt": "3kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 186.0
+    },
+    {
+     "cells": {
+      "Name": "Infernus Mortar Shell",
+      "Dam": "2d10+4 E",
+      "Pen": "2",
+      "Special": "Blast (8), Flame",
+      "Wt": "3kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 199.0
+    },
+    {
+     "cells": {
+      "Name": "Siege Shell †",
+      "Dam": "2d10+6 X",
+      "Pen": "10",
+      "Special": "Concussive (2), Blast (3)",
+      "Wt": "3kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 212.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    143.8,
+    211.3,
+    248.1,
+    388.0,
+    437.4
+   ],
+   "y": 68.0,
+   "footnotes": [
+    "† This ammunition has additional rules. See entry for details."
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     68.0,
+     81.0,
+     94.0,
+     107.5,
+     120.5,
+     133.5,
+     146.5,
+     159.5,
+     172.5,
+     186.0,
+     199.0,
+     212.0
+    ]
+   }
+  },
+  {
    "page": 131,
    "header": [
     "Name",
@@ -453,6 +666,46 @@
      108.5,
      121.5,
      134.5
+    ]
+   }
+  },
+  {
+   "page": 132,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Alatus-Pattern Jump Pack",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 188.0
+    },
+    {
+     "cells": {
+      "Name": "Servo-Claw",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 201.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    180.1
+   ],
+   "y": 175.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 250.1,
+    "baselines": [
+     175.0,
+     188.0,
+     201.0
     ]
    }
   }

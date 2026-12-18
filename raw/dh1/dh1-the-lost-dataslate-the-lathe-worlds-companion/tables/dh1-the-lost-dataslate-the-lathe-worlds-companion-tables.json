@@ -347,6 +347,86 @@
      721.0
     ]
    }
+  },
+  {
+   "page": 11,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cranial Armour",
+      "Wt": "Varies —",
+      "Cost": "600†",
+      "Availability": "Rare†"
+     },
+     "section": "Cameleoline Grid",
+     "y": 133.0
+    },
+    {
+     "cells": {
+      "Name": "Dark Mask",
+      "Wt": "—",
+      "Cost": "450",
+      "Availability": "Very Rare"
+     },
+     "section": "Cameleoline Grid",
+     "y": 157.0
+    },
+    {
+     "cells": {
+      "Name": "Luma-Crete",
+      "Wt": "—",
+      "Cost": "600",
+      "Availability": "Very Rare"
+     },
+     "section": "Cameleoline Grid",
+     "y": 176.5
+    },
+    {
+     "cells": {
+      "Name": "Synthmuscle Graft",
+      "Wt": "— 20kg",
+      "Cost": "2000†",
+      "Availability": "Very Rare†"
+     },
+     "section": "Cameleoline Grid",
+     "y": 201.5
+    }
+   ],
+   "header_x": [
+    307.7,
+    367.3,
+    407.1,
+    440.4
+   ],
+   "y": 77.5,
+   "footnotes": [
+    "†Item uses Archeotech special rules for Cost and Availability."
+   ],
+   "zone": {
+    "x0": 299.7,
+    "x1": 603.8,
+    "baselines": [
+     77.5,
+     102.5,
+     109.0,
+     127.0,
+     133.0,
+     139.0,
+     157.0,
+     176.5,
+     195.5,
+     201.5,
+     207.5,
+     232.0
+    ]
+   }
   }
  ]
 }

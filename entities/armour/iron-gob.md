@@ -1,0 +1,25 @@
+---
+title: "Iron Gob"
+slug: iron-gob
+type: armour
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [armour, line-rt]
+sources:
+  - "rt/rt-intothestorm p146"
+---
+
+# Iron Gob
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|
+| RT intothestorm | 146 | Head | 2 | 5 kg | Very Rare/Scarce |
+
+## Description
+
+These massive metal facial appliances are bolted onto an Ork’ lower jaw, exaggerating the already fearsome appearance of the hulking green brutes. An iron gob grants +2 AP to the Head Location and a +10 bonus to Intimidation Tests. The AP of an iron gob is cumulative with any other armour protecting the Head Location.
+
+_Source: RT intothestorm, p. 146_

@@ -4014,9 +4014,25 @@ Compact weapons are smaller versions of pistol and basic weapons favoured by tho
 
 Table 5-9: Weapon Upgrades
 
-Name Weight Availability Compact x1/2 Average Fire Selector +1 kg Scarce Forearm Weapon +1 kg Scarce Mounting
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Melee Attachment +2 kg Plentiful Mono +0 kg Scarce Motion Predictor +0.5 kg Very Rare Photo-scope +0.5 kg Very Rare Preysense-scope +0.5 kg Very Rare Omni-scope +2 kg Near Unique Overcharge Pack +0.5 kg Common Red-Dot Laser Sight +0.5 kg Scarce Silencer +0.5 kg Plentiful Suspensors x1/2 Extremely Rare Telescopic Sight +1 kg Average Vox Operated +0.5 kg Rare
+| Name | Wt | Availability |
+|---|---|---|
+| Compact | x1/2 | Average |
+| Fire Selector | +1 kg | Scarce |
+| Forearm Weapon Mounting | +1 kg | Scarce |
+| Melee Attachment | +2 kg | Plentiful |
+| Mono | +0 kg | Scarce |
+| Motion Predictor | +0.5 kg | Very Rare |
+| Photo-scope | +0.5 kg | Very Rare |
+| Preysense-scope | +0.5 kg | Very Rare |
+| Omni-scope | +2 kg | Near Unique |
+| Overcharge Pack | +0.5 kg | Common |
+| Red-Dot Laser Sight | +0.5 kg | Scarce |
+| Silencer | +0.5 kg | Plentiful |
+| Suspensors | x1/2 | Extremely Rare |
+| Telescopic Sight | +1 kg | Average |
+| Vox Operated | +0.5 kg | Rare |
 
 Damage by 1. Anyone attempting to find a concealed weapon with the Compact upgrade suffers a –20 penalty to any related Skill Test (e.g., Awareness, Search). Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
@@ -4106,11 +4122,44 @@ Many weapons require larger ammunition sources to function during large battles 
 
 Table 5–10: Ammo
 
-Name Availability Arrows/Quarrels Common Backpack Power Pack Rare Shot Common Bullets Plentiful Shells Common Charge Pack (pistol) Common Charge Pack (basic) Common Charge Pack (heavy) Rare Fuel (pistol) Scarce Fuel (basic) Scarce Fuel (heavy) Scarce Bolt Shells Rare Melta Canister (pistol) Very Rare Melta Canister (basic) Very Rare Melta Canister (heavy) Very Rare Plasma Flask (pistol) Rare Plasma Flask (basic) Rare Plasma Fl ask (heavy) Very Rare Exotic Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Table 5–11: Unusual Ammunition
+| Name | Availability |
+|---|---|
+| Arrows/Quarrels | Common |
+| Backpack Power Pack | Rare |
+| Shot | Common |
+| Bullets | Plentiful |
+| Shells | Common |
+| Charge Pack (pistol) | Common |
+| Charge Pack (basic) | Common |
+| Charge Pack (heavy) | Rare |
+| Fuel (pistol) | Scarce |
+| Fuel (basic) | Scarce |
+| Fuel (heavy) | Scarce |
+| Bolt Shells | Rare |
+| Melta Canister (pistol) | Very Rare |
+| Melta Canister (basic) | Very Rare |
+| Melta Canister (heavy) | Very Rare |
+| Plasma Flask (pistol) | Rare |
+| Plasma Flask (basic) | Rare |
+| Plasma aseavy Fl k (h ) | V ery are R |
+| Exotic | Very Rare |
 
-Name Availability Amputator Shells Extremely Rare Bleeder Rounds Rare Dumdum Bullets Scarce Expander Rounds Scarce Explosive Arrows/Quarrels Scarce Hot-Shot Charge Pack Scarce Inferno Shells Rare Man-stopper Bullets Scarce Tempest Bolt Shells Near Unique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| **Table 5–11: Unusual Ammunition** |  |
+| Amputator Shells | Extremely Rare |
+| Bleeder Rounds | Rare |
+| Dumdum Bullets | Scarce |
+| Expander Rounds | Scarce |
+| Explosive Arrows/Quarrels | Scarce |
+| Hot-Shot Charge Pack | Scarce |
+| Inferno Shells | Rare |
+| Man-stopper Bullets | Scarce |
+| Tempest Bolt Shells | Near Unique |
 
 #### Bullets
 
@@ -4464,7 +4513,27 @@ Prohibited and the subject of widespread crackdowns, obscura remains a widely us
 
 Table 5–14: Drugs and Consumables
 
-Name Weight Availability Amasec — Scarce De-tox — Rare Frenzon — Very Rare Injector — Plentiful Lho-sticks — Common Medikit 2 kg Common Medikit (Advanced) 5 kg Rare High Provender — Very Rare Obscura — Rare Ration Packs — Ubiquitous Recaf — Abundant Sacred Unguents — Very Rare Slaught — Scarce Stimm — Average Thosophist’s Philtre — Very Rare Tranq — Abundant
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| **eXcessIVe dRug use** |  |  |
+| Amasec | — | Scarce |
+| De-tox | — | Rare |
+| Frenzon | — | Very Rare |
+| Injector | — | Plentiful |
+| Lho-sticks | — | Common |
+| Medikit | 2 kg | Common |
+| Medikit (Advanced) | 5 kg | Rare |
+| High Provender | — | Very Rare |
+| Obscura | — | Rare |
+| Ration Packs | — | Ubiquitous |
+| Recaf | — | Abundant |
+| Sacred Unguents | — | Very Rare |
+| Slaught | — | Scarce |
+| Stimm | — | Average |
+| Thosophist’s Philtre | — | Very Rare |
+| Tranq | — | Abundant |
 
 Smugglers can make a good living importing and selling the drug to all classes of civilians and military personnel. Obscura users enter a dream-like state for 1d5 hours (if required to engage in combat consider them under the effects of a hallucinogen grenade). Then for 1d10 hours after the effects wear off, they enter a deep depression, unless another dose of obscura is taken.
 
@@ -4516,7 +4585,47 @@ These devices are used to detect energy emissions, motion, and biological life s
 
 Table 5–15: Tools
 
-Name kg Availability Almanac Astrae Divinitus 4 Extremely Rare Arms Coffer 6 Average Auspex/Scanner 0.5 Scarce Auto-quill — Scarce Calculance Array 120 Scarce Combi-tool 1 Rare Data-loom (Hadd-pattern) 13 Very Rare Data-slate 0.5 Common Demolition Charge 1 Scarce Diagnostor 4 Very Rare Glow-globe/Lamp Pack 0.5 Abundant Grapnel 2 Average Grapplehawk — Very Rare Grav Chute 15 Rare Jump Pack 25 Rare Lord-Captain’s Baton 1 Very Rare Magboots 2 Rare Magnoculars 0.5 Average Manacles 1 Plentiful Mefonte’s Orthodoxy 2 Scarce Melta-bomb 12 Very Rare Micro-bead — Average Multikey — Scarce Multicompass 4 Near Unique Navis Prima 1 Very Rare Pict Recorder 1 Common Psy-focus — Rare Renumeration Engine 7 Very Rare Shipboard Emergency Kit 6 Common Screamer 1.5 Average Servitor (Labor, Simple Monotask) — Scarce Servitor (Combat) — Rare Servitor (Complex Multitask) — Rare Servo-Skull — Scarce Stummer 2 Average Venom Ring — Very Rare Vox Caster — Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Almanac Astrae Divinitus | 4 | Extremely Rare |
+| Arms Coffer | 6 | Average |
+| Auspex/Scanner | 0.5 | Scarce |
+| Auto-quill | — | Scarce |
+| Calculance Array | 120 | Scarce |
+| Combi-tool | 1 | Rare |
+| Data-loom (Hadd-pattern) | 13 | Very Rare |
+| Data-slate | 0.5 | Common |
+| Demolition Charge | 1 | Scarce |
+| Diagnostor | 4 | Very Rare |
+| Glow-globe/Lamp Pack | 0.5 | Abundant |
+| Grapnel | 2 | Average |
+| Grapplehawk | — | Very Rare |
+| Grav Chute | 15 | Rare |
+| Jump Pack | 25 | Rare |
+| Lord-Captain’s Baton | 1 | Very Rare |
+| Magboots | 2 | Rare |
+| Magnoculars | 0.5 | Average |
+| Manacles | 1 | Plentiful |
+| Mefonte’s Orthodoxy | 2 | Scarce |
+| Melta-bomb | 12 | Very Rare |
+| Micro-bead | — | Average |
+| Multikey | — | Scarce |
+| Multicompass | 4 | Near Unique |
+| Navis Prima | 1 | Very Rare |
+| Pict Recorder | 1 | Common |
+| Psy-focus | — | Rare |
+| Renumeration Engine | 7 | Very Rare |
+| Shipboard Emergency Kit | 6 | Common |
+| Screamer | 1.5 | Average |
+| Servitor (Labor, Simple Monotask) | — | Scarce |
+| Servitor (Combat) | — | Rare |
+| Servitor (Complex Multitask) | — | Rare |
+| Servo-Skull | — | Scarce |
+| Stummer | 2 | Average |
+| Venom Ring | — | Very Rare |
+| Vox Caster | — | Scarce |
 
 a +20 bonus to Awareness Tests and may make a Tech-Use Test to spot things not normally detectable to human senses alone, such as invisible gases, nearby bio-signs, or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
 
@@ -4824,19 +4933,40 @@ The subject has cranial surgery to work in neural receptors and artificial nerve
 
 Table 5–16: Cybernetics
 
-Name Availability Augur Array Rare Augmented Senses Rare Baleful Eye Near Unique † Ballistic Mechadendrite Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Bionic Limb Scarce Bionic Locomotion Scarce Bionic Respiratory System Rare Bionic Heart Rare Calculus Logi Upgrade Very Rare Cortex Implants Very Rare Cranial Armour Scarce Cybernetic Senses Rare Locator Matrix Rare † Manipulator Mechadendrite Very Rare
+| Name | Availability |
+|---|---|
+| **attachINg BIoNIcs aNd ImPlaNts** |  |
+| Augur Array | Rare |
+| Augmented Senses | Rare |
+| Baleful Eye | Near Unique |
+| Ballistic Mechadendrite | Very Rare† |
+| Bionic Limb | Scarce |
+| Bionic Locomotion | Scarce |
+| Bionic Respiratory System | Rare |
+| Bionic Heart | Rare |
+| Calculus Logi Upgrade | Very Rare |
+| Cortex Implants | Very Rare |
+| Cranial Armour | Scarce |
+| Cybernetic Senses | Rare |
+| Locator Matrix | Rare |
+| Manipulator Mechadendrite | Very Rare† |
+| Medicae Mechadendrite | Very Rare† |
+| Memorance Implant | Rare |
+| Mind Impulse Unit | Rare |
+| MIU Weapon Interface | Rare |
+| Optical Mechadendrite | Very Rare† |
+| Respiratory Filter Implant | Rare |
+| Scribe-tines | Scarce |
+| Subskin Armour | Very Rare |
+| Synthetic Muscle Grafts | Rare |
+| Utility Mechadendrite | Very Rare† |
+| Voidskin | Scarce |
+| Volitor Implant | Rare |
+| Vox Implant† | Scarce |
 
-† Medicae Mechadendrite Very Rare
-
-Memorance Implant Rare Mind Impulse Unit Rare MIU Weapon Interface Rare † Optical Mechadendrite Very Rare
-
-Respiratory Filter Implant Rare Scribe-tines Scarce Subskin Armour Very Rare Synthetic Muscle Grafts Rare † Utility Mechadendrite Very Rare
-
-Voidskin Scarce Volitor Implant Rare Vox Implant Scarce
-
-† Some cybernetic systems are only provided to tech-tdepts of the
+Some cybernetic systems are only provided to tech-tdepts of the
 
 Adeptus Mechanicus—though it is possible that skilled hereteks might risk the Machine Cult’s wrath by implanting crude versions of these systems in anyone willing to pay their price.
 

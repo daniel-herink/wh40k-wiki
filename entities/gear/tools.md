@@ -4,9 +4,10 @@ slug: gear/tools
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, ow, dh2]
+lines: [dh1, rt, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
+  - "bc/bc-core-rulebook"
   - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-daemon-hunter"
@@ -16,6 +17,9 @@ sources:
   - "dh2/dh2-enemies-beyond"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
+  - "rt/rt-corerulebook"
+  - "rt/rt-faithandcoin"
+  - "rt/rt-intothestorm"
 ---
 
 # Tools
@@ -28,100 +32,154 @@ sources:
 | [6 Person](#6-person) | DH1 |
 | [9-70 Entrenching Tool](#9-70-entrenching-tool) | OW |
 | [Accordion Wire](#accordion-wire) | OW |
+| [Almanac Astrae Divinitus](#almanac-astrae-divinitus) | RT |
 | [Amulet](#amulet) | DH1 |
-| [Auspex/Scanner](#auspex-scanner) | DH1, DH2, OW |
-| [Auto Quill](#auto-quill) | DH1, DH2, OW |
-| [Blessed Ammunition](#blessed-ammunition) | DH1 |
+| [Aquila Magnificus](#aquila-magnificus) | RT |
+| [Arms Coffer](#arms-coffer) | RT |
+| [Auspex/Scanner](#auspex-scanner) | DH1, DH2, RT, BC, OW |
+| [Auto Quill](#auto-quill) | DH1, DH2, RT, OW |
+| [Blessed Ammunition](#blessed-ammunition) | DH1, RT |
+| [Bloodlock Bolt](#bloodlock-bolt) | RT |
+| [Bomb Spray](#bomb-spray) | RT |
+| [Calculance Array](#calculance-array) | RT |
 | [Calixian Infantryman's PCTD](#calixian-infantrymans-pctd) | OW |
 | [Calixis Survival Kit](#calixis-survival-kit) | DH1 |
 | [Camp Warders](#camp-warders) | DH1 |
+| [Cartograph](#cartograph) | BC |
 | [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1 |
+| [Chrono](#chrono) | DH1, RT, BC |
 | [Cilice](#cilice) | DH1 |
-| [Combi-tool](#combi-tool) | DH1, DH2, OW |
+| [Combi-Tool](#combi-tool) | DH1, DH2, RT, BC, OW |
+| [Comm Leach](#comm-leach) | BC |
 | [Comm Leech](#comm-leech) | DH2 |
+| [Concealed Holster](#concealed-holster) | RT |
 | [Consecrated Scrolls](#consecrated-scrolls) | DH1, DH2 |
 | [Cryptus Shotgun Shells](#cryptus-shotgun-shells) | DH1 |
 | [Data-conduit cable (5m)](#data-conduit-cable-5m) | DH1 |
-| [Data-slate](#data-slate) | DH1, DH2, OW |
-| [Demolition Charge](#demolition-charge) | DH1, OW |
+| [Data-loom (Hadd-pattern)](#data-loom-hadd-pattern) | RT |
+| [Data-slate](#data-slate) | DH1, DH2, RT, BC, OW |
+| [Demolition Charge](#demolition-charge) | DH1, RT, BC, OW |
 | [Demolition Kit](#demolition-kit) | DH2 |
-| [Diagnostor](#diagnostor) | DH2, OW |
+| [Demolitions Kit](#demolitions-kit) | BC |
+| [Det-cord, Det-tape](#det-cord-det-tape) | RT |
+| [Diagnostor](#diagnostor) | DH2, RT, OW |
 | [Dialogous Staff](#dialogous-staff) | DH1 |
-| [Disguise Kit](#disguise-kit) | DH2 |
+| [Disguise Kit](#disguise-kit) | DH2, RT, BC |
 | [Dreamjuice](#dreamjuice) | DH1 |
 | [Drop Canister](#drop-canister) | OW |
 | [Eikon](#eikon) | DH1 |
+| [Emergency Hab](#emergency-hab) | RT |
 | [Excruciator Kit](#excruciator-kit) | DH1, DH2 |
 | [Extra Armour](#extra-armour) | DH1 |
 | [Field Suture](#field-suture) | DH2, OW |
+| [Firewater](#firewater) | RT |
+| [Flak Spray](#flak-spray) | RT |
+| [Flex Tent](#flex-tent) | RT |
+| [Flip-Belt](#flip-belt) | RT |
+| [Forgery Kit](#forgery-kit) | BC |
 | [Fragment of the Tome of Ammicus Tole](#fragment-of-the-tome-of-ammicus-tole) | DH1 |
-| [Glow-globe/Lamp pack](#glow-globe-lamp-pack) | DH1, OW |
+| [Glidewing](#glidewing) | RT |
+| [Glow-Globe/Lamp](#glow-globe-lamp) | BC |
+| [Glow-globe/Lamp pack](#glow-globe-lamp-pack) | DH1, RT, OW |
 | [Glow-globe/Stablight](#glow-globe-stablight) | DH2 |
-| [Grapnel](#grapnel) | DH1 |
-| [Grapnel & Line](#grapnel-line) | DH2, OW |
-| [Grav Chute](#grav-chute) | DH2, OW |
+| [Graffitio Paints](#graffitio-paints) | BC |
+| [Grapnel](#grapnel) | DH1, RT |
+| [Grapnel & Line](#grapnel-line) | DH2, BC, OW |
+| [Grapplehawk](#grapplehawk) | RT |
+| [Gravity Generator](#gravity-generator) | RT |
 | [Grimoire of True Names](#grimoire-of-true-names) | DH1 |
+| [Hab Base](#hab-base) | RT |
 | [Hand-Held Targeter](#hand-held-targeter) | DH2, OW |
 | [Hospitaller Medicae Tools](#hospitaller-medicae-tools) | DH1 |
 | [Immateria Ward](#immateria-ward) | DH1 |
 | [Imperium's Fervour](#imperiums-fervour) | DH1 |
 | [Implant](#implant) | DH1 |
 | [Inhaler/Injector](#inhaler-injector) | DH2 |
-| [Lascutter](#lascutter) | DH1, DH2, OW |
-| [Laud Hailer](#laud-hailer) | DH2, OW |
-| [Liber Heresius](#liber-heresius) | DH1 |
+| [Injector](#injector) | DH1, RT, BC, OW |
+| [Lascutter](#lascutter) | DH1, DH2, BC, OW |
+| [Laud Hailer](#laud-hailer) | DH2, RT, BC, OW |
+| [Liber Heresius](#liber-heresius) | DH1, RT |
+| [Lingua-Vox Servitor](#lingua-vox-servitor) | RT |
 | [Litanies of Faith](#litanies-of-faith) | DH1 |
 | [Litany Micro-Beads](#litany-micro-beads) | DH1 |
-| [Magnoculars](#magnoculars) | DH1, DH2, OW |
+| [Long-Range Auspex](#long-range-auspex) | RT |
+| [Lord-Captain's Baton](#lord-captains-baton) | RT |
+| [Magnoculars](#magnoculars) | DH1, DH2, RT, BC, OW |
 | [Malygrisian Bioforging](#malygrisian-bioforging) | DH1 |
-| [Manacles](#manacles) | DH1, DH2, OW |
+| [Manacles](#manacles) | DH1, DH2, RT, OW |
 | [Mantrap](#mantrap) | OW |
-| [Micro-bead](#micro-bead) | DH1, DH2, OW |
+| [Medi-kit](#medi-kit) | DH1, DH2, RT, BC, OW |
+| [Mefonte's Orthodoxy](#mefontes-orthodoxy) | RT |
+| [Micro-bead](#micro-bead) | DH1, DH2, RT, BC, OW |
 | [Monotask Servo-Skull](#monotask-servo-skull) | DH2 |
-| [Multicompass](#multicompass) | DH2, OW |
-| [Multikey](#multikey) | DH1, DH2, OW |
+| [Multicompass](#multicompass) | DH2, RT, OW |
+| [Multikey](#multikey) | DH1, DH2, RT, BC, OW |
 | [Munitorum Manual](#munitorum-manual) | OW |
 | [Murder-Cogitator](#murder-cogitator) | DH1 |
 | [Narthecium](#narthecium) | OW |
+| [Nephitic Acid Perimeter System](#nephitic-acid-perimeter-system) | RT |
 | [Nephium (1 month supply)](#nephium-1-month-supply) | DH1 |
 | [Neural Scourge](#neural-scourge) | DH1 |
 | [Null Box](#null-box) | DH1 |
-| [Null Rod](#null-rod) | DH2 |
-| [Pict Recorder](#pict-recorder) | DH1, DH2, OW |
+| [Null Rod](#null-rod) | DH2, BC |
+| [Ork Pulsa-Mine](#ork-pulsa-mine) | DH1 |
+| [Physik Kit](#physik-kit) | RT |
+| [Pict Recorder](#pict-recorder) | DH1, DH2, RT, BC, OW |
 | [Pilgrim's Travel Staff](#pilgrims-travel-staff) | DH1 |
+| [Plaguewort Venom](#plaguewort-venom) | RT |
 | [Poi-Savant](#poi-savant) | DH1 |
+| [Power Board](#power-board) | RT |
 | [Prognosticaon](#prognosticaon) | DH1 |
-| [Psy-focus](#psy-focus) | DH1, DH2, OW |
+| [Promethium](#promethium) | DH1, RT, BC |
+| [Psy-Focus](#psy-focus) | DH1, DH2, RT, BC, OW |
 | [Psy-Tracker](#psy-tracker) | DH1 |
 | [Psybolt Ammunition](#psybolt-ammunition) | DH1 |
 | [Psycannon Bolts](#psycannon-bolts) | DH1 |
+| [Psycrystal](#psycrystal) | RT |
 | [Psyflame Ammunition](#psyflame-ammunition) | DH1 |
-| [Psyocculum](#psyocculum) | DH1, DH2 |
+| [Psyocculum](#psyocculum) | DH1, DH2, RT |
+| [Q'Orl Mind Grub](#qorl-mind-grub) | DH1 |
 | [Questing Pilgrim Badge](#questing-pilgrim-badge) | DH1 |
 | [Redole Re-breather](#redole-re-breather) | DH1 |
 | [Regicide Set](#regicide-set) | DH2 |
 | [Reliquary](#reliquary) | DH1 |
+| [Rendering Apothecarium](#rendering-apothecarium) | BC |
+| [Renumeration Engine](#renumeration-engine) | RT |
 | [Ring of Suffrage](#ring-of-suffrage) | DH1 |
 | [Rule of Sororitas](#rule-of-sororitas) | DH1 |
 | [Sacred Incense Burner](#sacred-incense-burner) | DH1, DH2 |
 | [Sanctified Weapon](#sanctified-weapon) | DH1 |
 | [Sarissa](#sarissa) | DH1 |
-| [Screamer](#screamer) | DH1, DH2, OW |
+| [Scrap Code Generator](#scrap-code-generator) | BC |
+| [Screamer](#screamer) | DH1, DH2, RT, BC, OW |
+| [Screaming Tourniquet](#screaming-tourniquet) | RT |
 | [Seraphim Jump Pack](#seraphim-jump-pack) | DH1 |
+| [Servitor (Combat)](#servitor-combat) | RT |
+| [Servitor (Complex Multitask)](#servitor-complex-multitask) | RT |
+| [Servitor (Labor, Simple Monotask)](#servitor-labor-simple-monotask) | RT |
+| [Servo-Skull](#servo-skull) | RT |
 | [Shade-Servitor](#shade-servitor) | DH1 |
-| [Signal Jammer](#signal-jammer) | DH2, OW |
+| [Shipboard Emergency Kit](#shipboard-emergency-kit) | RT |
+| [Signal Jammer](#signal-jammer) | DH2, BC, OW |
 | [Simulacrum Imperialis](#simulacrum-imperialis) | DH1 |
+| [Skinplant](#skinplant) | RT |
 | [Sky Eye](#sky-eye) | DH1 |
 | [Snare Mines](#snare-mines) | OW |
 | [Soubirous Power Pack](#soubirous-power-pack) | DH1 |
 | [Speculum Umbrae](#speculum-umbrae) | DH1 |
-| [Static Generator](#static-generator) | DH2, OW |
-| [Stummer](#stummer) | DH1, DH2, OW |
+| [Stasis Pod](#stasis-pod) | RT |
+| [Static Generator](#static-generator) | DH2, BC, OW |
+| [Stummer](#stummer) | DH1, DH2, RT, BC, OW |
 | [Thermal Gloves](#thermal-gloves) | DH1 |
+| [Torture Tools](#torture-tools) | BC |
+| [Transgenic Grafting](#transgenic-grafting) | DH1 |
+| [Travel Survival Kit](#travel-survival-kit) | RT |
 | [Ulumeathi Plasma Siphon](#ulumeathi-plasma-siphon) | DH1 |
 | [Unguents of Warding](#unguents-of-warding) | DH1, DH2 |
+| [Unholy Icon](#unholy-icon) | BC |
 | [Uplifting Primer](#uplifting-primer) | OW |
-| [Vox-caster](#vox-caster) | DH1, DH2, OW |
+| [Venom Ring](#venom-ring) | RT |
+| [Vox-Caster](#vox-caster) | DH1, DH2, RT, BC, OW |
 | [Witch Cage](#witch-cage) | DH1 |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
 
@@ -205,6 +263,18 @@ A staple of trench warfare, accordion wire comes in wickedly barbed metal spools
 
 _Source: OW Core Rulebook, p. 201_
 
+## Almanac Astrae Divinitus
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 4 kg | Extremely Rare |
+
+### Description
+
+A tech-device of the Divine Astrometricum, a Calixian faction of tech-priests concerned with cataloguing stars, nebulae, and distant events in the voids. Its clicking arrangement of spheres and hololithic projections form a catalogue of sorts, which is of use to those who make their way between stars. It can provide a +10 bonus to Navigation, Pilot, Scholastic Lore (Astromancy), or Trade (Astrographer) Tests where its information is directly relevant to the circumstances.
+
+_Source: RT Core Rulebook, p. 144_
+
 ## Amulet
 
 | Source | Page | Wt | Cost | Availability |
@@ -219,11 +289,37 @@ _No description in source._
 
 **Psy-Jammer** (DH1 The Inquisitor's Handbook, p. 191): Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them).
 
+## Aquila Magnificus
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 25 kg | Very Rare |
+
+### Description
+
+One of the sacred duties entrusted to all Rogue Trader expeditions into the unknown reaches beyond the Calixis Sector is to find the lost remnants of humanity and bring them back to the loving embrace of the Adeptus Ministorum, lest their souls be forever lost to the darkness. While this duty is undertaken with varying degrees of enthusiasm and diligence (often depending on how many Thrones will be gained in the process), those Explorers with close ties to the Ministorum often carry many of these impressive pylon-like apparatuses with them in their travels, as they cannot always tarry behind to see to these lost sheep. Each is planted into the ground using deep spike-anchors. They stand 10 meters tall, with the metallic symbol of the Imperium of Man perched at the top, illuminated day and night via internal batteries and solar cells. A variety of homing beacons, vox broadcasters, and recording auspex sensors operate inside the wide base to alert any passing Ministorum vessels that this flock is ready to receive its shepherds. Common Craftmanship versions will operate for five years without repairs, Good and Best Craftmanship versions operate two and three times as long, respectively.
+
+_Source: RT intothestorm, p. 136_
+
+## Arms Coffer
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 6 kg | Average |
+
+### Description
+
+A long protective case of many quick-release compartments and sockets for power packs designed to be slung over the back. It is intended to protect the diverse wargear of a professional militant from the environment and pilfering hands.
+
+_Source: RT Core Rulebook, p. 144_
+
 ## Auspex/Scanner
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 0.5 kg | 145 | Scarce |
+| RT Core Rulebook | 144 | 0.5 kg | — | Scarce |
+| BC Core Rulebook | 187 | 1 kg | — | Scarce |
 | OW Core Rulebook | 202 | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 179 | 0.5 kg | — | Scarce |
 
@@ -232,6 +328,18 @@ _No description in source._
 These devices are used to detect energy emissions, motion and biological life signs. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use Test to use an auspex to spot things not normally detectable to human senses alone, such as invisible gases, nearby biosigns or ambient radiation. The standard range for an auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner.
 
 _Source: DH1 Core Rulebook, p. 151_
+
+#### Rogue Trader
+
+These devices are used to detect energy emissions, motion, and biological life signs. A character using an auspex gains
+
+_Source: RT Core Rulebook, p. 144_
+
+#### Black Crusade
+
+The standard Imperial detection device, these are used to detect energy emissions, motion, biological life-signs, and other information. A character using an auspex gains a +20 bonus to Awareness Tests and may make a Tech-Use test to use it to spot things not normally possible to human senses such as invisible gases, nearby signs of life, non-visible radiation, or other things as specified. The standard range for an Auspex is 50m, though walls more than 50cm thick and certain shielding materials can block the scanner. Good Craftsmanship models increase the bonus to +30, but Poor Craftsmanship models can only penetrate 20cm of material.
+
+_Source: BC Core Rulebook, p. 185_
 
 #### Only War
 
@@ -250,6 +358,7 @@ _Source: DH2 Core Rulebook, p. 176_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | — | 55 | Scarce |
+| RT Core Rulebook | 144 | — | — | Scarce |
 | OW Core Rulebook | 202 | – | — | Scarce |
 | DH2 Core Rulebook | 179 | — | — | Scarce |
 
@@ -258,6 +367,8 @@ _Source: DH2 Core Rulebook, p. 176_
 These arcane-looking scribing devices allow the user to copy text at an impressive rate with great accuracy. A character with the Trade (Copyist) skill can use an auto quill to gain a +10 to their Skill Tests.
 
 _Source: DH1 Core Rulebook, p. 151_
+
+Same text in: RT Core Rulebook p. 144.
 
 #### Only War
 
@@ -276,12 +387,55 @@ _Source: DH2 Core Rulebook, p. 176_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 192 | — | 50ea | Very Rare |
+| RT faithandcoin | 93 | — | — | Extremely Rare |
 
 ### Description
 
 The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.
 
 _Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammunition and Sanctified Weapons”)_
+
+#### Rogue Trader
+
+The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the Sanctified Quality. Used With: Any ranged weapon that has ammunition that can be consecrated.
+
+_Source: RT faithandcoin, p. 93_
+
+## Bloodlock Bolt
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 125 kg | Extremely Rare |
+
+### Description
+
+Rogue Traders by their very nature deal with the extremely valuable and impossibly precious, items of irreplaceable worth beyond the dreams of mere planetary governors or Imperial warlords. Such things are of course to be guarded heavily, for between the time of taking possession to the time they are sold there could be many opportunities for others to steal them away. To keep such prizes safe, some explorers use the famed bloodlock bolt, a special chest combining stasis technology with sophisticated auspex medicae sensors. Once the chest is secured, the combination lock is set by dripping the user’ s blood into the lock portal which sequences not only the exact blood makeup and gene-patterns, but also any other chemicals in the blood such as alcohol levels, drug types, and the like. By carefully dosing himself with an exact set of liquids and chemicals, the user essentially sets the exact combination to open the chest back up—for it will take not only his exact blood but also the exact combination of drugs and consumables as well. The stasis field, set within the chest, ensures that until the lock is properly opened the contents remain safe—if the lock is simply blown apart, the field collapses and destroys the contents.
+
+_Source: RT intothestorm, p. 136_
+
+## Bomb Spray
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | .02 kg | Very Rare |
+
+### Description
+
+Also known as Dry Death, this concoction of several liquids can be sprayed as an aerosol or even simply poured directly onto almost any surface. As long as it stays liquid it is safe, but once dry it will react to any sudden impact (such as a bullet strike or even a thrown rock) with a violent detonation. While not as powerful as regular manufactured explosives, it is very useful for setting surprise attacks or ambushes, or sabotaging a vehicle. Bomb Spray explosives inflict 1d5+3 X Damage per kilogram used, and a blast radius of two metres per their weight in kilograms.
+
+_Source: RT intothestorm, p. 136_
+
+## Calculance Array
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 120 kg | Scarce |
+
+### Description
+
+Grand mercantile initiatives are attended by a swarm of scribes and ledgers, and the greatest can only thrive when supported by machines such as the calculance array. It is a noisy, man-sized stack of chugging, promethium-fueled rod-cogitators, often mounted upon a tracked platform. Its machine spirit accepts reams of figures, and other data, ordering them and spitting forth parchment summations and predictions upon command. It provides a +10 bonus to all Commerce Skill Tests.
+
+_Source: RT Core Rulebook, p. 145_
 
 ## Calixian Infantryman's PCTD
 
@@ -317,6 +471,18 @@ Travellers to the feral worlds of the sector often choose devices that encourage
 
 _Source: DH1 The Inquisitor's Handbook, p. 153_
 
+## Cartograph
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 1 kg | Rare |
+
+### Description
+
+Heretics often operate far from their normal locals, and cartographs are essential in allowing them to know exactly where they are so that their operations can unfold smoothly. Poor Craftsmanship models are no more than maps loaded onto a graphical data-slate, while advanced models can store entire worlds in multi-level modes and even link with orbital satellites to provide exact current location and heading. A standard Cartograph grants +5 to Navigation (Surface) Tests, while Good Craftsmanship versions grant +10.
+
+_Source: BC Core Rulebook, p. 185_
+
 ## Chaplet Ecclesiasticus
 
 | Source | Page | Wt | Cost | Availability |
@@ -328,6 +494,28 @@ _Source: DH1 The Inquisitor's Handbook, p. 153_
 Every member of the Adepta Sororitas carries a Chaplet Ecclesiasticus either around her neck or her waist. Each adamantium bead serves as a reminder of an act of penitence, but in the case of very experienced Sisters each bead could represent many more such acts. A Sister who openly displays her Chaplet Ecclesiasticus may re-roll any failed Charm Tests made against members of the Ecclesiarchy who are of equal or lower status (as determined by the GM).
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+## Chrono
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | — | 40 | Abundant |
+| RT Core Rulebook | 141 | — | — | Abundant |
+| BC Core Rulebook | 187 | — | — | Average |
+
+### Description
+
+Chronos are hand-held or wrist-worn timepieces, generally dependable and simple to use.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+Same text in: RT Core Rulebook p. 140.
+
+#### Black Crusade
+
+Chronos are hand-held or wrist-worn timepieces, generally dependable and simple to use. Most citizens of any means carry one, with fancy versions able to link into planetary datastreams for precision.
+
+_Source: BC Core Rulebook, p. 185_
 
 ## Cilice
 
@@ -341,11 +529,13 @@ These are garments and other accessories designed to cause a level of discomfort
 
 _Source: DH1 Blood of Martyrs, p. 120_
 
-## Combi-tool
+## Combi-Tool
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 1 kg | 200 | Rare |
+| RT Core Rulebook | 144 | 1 kg | — | Rare |
+| BC Core Rulebook | 187 | 1 kg | — | Rare |
 | OW Core Rulebook | 202 | 1 kg | — | Rare |
 | DH2 Core Rulebook | 179 | 1 kg | — | Rare |
 
@@ -355,13 +545,31 @@ Commonly found in the hands of member of the Adeptus Mechanicus, combi-tools are
 
 _Source: DH1 Core Rulebook, p. 151_
 
-Same text in: OW Core Rulebook p. 201.
+Same text in: RT Core Rulebook p. 145; OW Core Rulebook p. 201.
+
+#### Black Crusade
+
+Most combi-tools are small compact devices, filled with foldout and extending probes, blades, hooks, and socket-plugs ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. Using a combi-tool grants a +10 bonus to Tech-Use Tests.
+
+_Source: BC Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
 Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests.
 
 _Source: DH2 Core Rulebook, p. 176_
+
+## Comm Leach
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 1 kg | Very Rare |
+
+### Description
+
+A heretical item unless properly consecrated by Mechanicus lackeys, a comm leach allows a Heretic to tap into vox signals or data transmissions. Advanced versions can copy broadcasts, allowing them to be hidden for later retrieval.
+
+_Source: BC Core Rulebook, p. 185_
 
 ## Comm Leech
 
@@ -374,6 +582,18 @@ _Source: DH2 Core Rulebook, p. 176_
 A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
 
 _Source: DH2 Core Rulebook, p. 176_
+
+## Concealed Holster
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2 kg | Scarce |
+
+### Description
+
+It is a fact that very little can move faster than a deal gone bad, so many traders incorporate hidden holsters with fast-action draws to aid in the expeditious and favourable settlement of such negotiations. Basic models attach simply to the small of the back, ankle, or under robes or coat. Fancier models include mechanical rapid-access devices to quickly slam a pistol into the hand from a forearm or bicep mounting, granting a lightning-quick response to the situation. Such holsters can only be used with compact pistol weapons. A Common or Good Craftsmanship concealed holster imposes a –20 to all tests (Awareness, Scrutiny, or Search) to discover the weapon on the person. A Best Craftsmanship version also allows the wielder to draw the weapon in the holster as a Free Action.
+
+_Source: RT intothestorm, p. 136_
 
 ## Consecrated Scrolls
 
@@ -416,11 +636,25 @@ _Source: DH1 Daemon Hunter, p. 74_
 
 _No description in source._
 
+## Data-loom (Hadd-pattern)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 13 kg | Very Rare |
+
+### Description
+
+A limited data-engine and geometric display that has proven useful to those faced with challenging problems of logic or fragmentary information. It gives a +10 bonus to Logic skill Tests, and at the GM’s discretion may reduce the time taken for research or investigations, provided that the investigator has the Tech-Use skill.
+
+_Source: RT Core Rulebook, p. 145 (described under “Hadd-pattern Data-loom”)_
+
 ## Data-slate
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 0.5 kg | 25 | Common |
+| RT Core Rulebook | 144 | 0.5 kg | — | Common |
+| BC Core Rulebook | 187 | 0.5 kg | — | Common |
 | OW Core Rulebook | 202 | 0.5 kg | — | Common |
 | DH2 Core Rulebook (as “Dataslate”) | 179 | 0.5 kg | — | Common |
 
@@ -430,7 +664,13 @@ Data-slates are commonplace in the Imperium, as the primary means of storing and
 
 _Source: DH1 Core Rulebook, p. 151_
 
-Same text in: OW Core Rulebook p. 201.
+Same text in: RT Core Rulebook p. 145; OW Core Rulebook p. 201.
+
+#### Black Crusade
+
+Flat and rectangular, data-slates are widespread throughout Imperial space and are used to store text and other media. Cheap versions can only hold a single file and cannot be altered, while superior slates can be reconfigured with different information from manual input or machine transmission and even transmit the data to other devices. Since they are seen throughout the Imperium, most authorities would never think to closely examine what information was actually on a slate carried by a “loyal” citizen in their daily business.
+
+_Source: BC Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
@@ -443,6 +683,8 @@ _Source: DH2 Core Rulebook, p. 176_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 1 kg | 250 | Scarce |
+| RT Core Rulebook | 144 | 1 kg | — | Scarce |
+| BC Core Rulebook | 187 | 1 kg | — | Rare |
 | OW Core Rulebook | 202 | 1 kg | — | Scarce |
 
 ### Description
@@ -450,6 +692,18 @@ _Source: DH2 Core Rulebook, p. 176_
 A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching walls and destroying bridges. The cost and weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times 5 metres. For setting and defusing explosives see the Demolition skill in Chapter III: Skills, page 101.
 
 _Source: DH1 Core Rulebook, p. 151_
+
+#### Rogue Trader
+
+A demolition charge is a simple explosive device, commonly used for blowing open doors, breaching bulkheads, and destroying infrastructure. The listed weight for a demolition charge represents 1 kg of explosives, though it is possible to rig charges together—thus increasing their destructive potential. When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 2 points of Damage for every kilogram used. The blast radius of the charge is 5 metres for each kilogram used. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, page 80.
+
+_Source: RT Core Rulebook, p. 145_
+
+#### Black Crusade
+
+Such explosives are relatively easy to use, ideal for those whose devotion is greater than their technical expertise. They are frequently used in simple destruction against closed doors, obscuring walls, or valuable bridges or landing zones. The stats given represent a charge weighing 1kg (note that it is possible to rig multiple charges together, thus increasing their destructive capability). When a demolition charge explodes, anyone (or anything) caught within its blast radius takes 3d10 Explosive Damage plus an additional 1d10 Damage for every kilogram used. The blast radius of the charge is equal to the number of kilograms used times five metres. Demolition charges can even be thrown as an improvised (and risky) form of grenade. For setting and defusing explosives see the Demolition Skill in Chapter III: Skills, page 112.
+
+_Source: BC Core Rulebook, p. 185_
 
 #### Only War
 
@@ -469,20 +723,53 @@ Some investigations end with explosive results, and these kits are essential for
 
 _Source: DH2 Core Rulebook, p. 176_
 
+## Demolitions Kit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 8 kg | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Det-cord, Det-tape
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 1 kg | Common |
+
+### Description
+
+The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. Best Craftsmanship Detcord does 1d5+1 X damage, instead.
+
+_Source: RT intothestorm, p. 136_
+
 ## Diagnostor
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT Core Rulebook | 144 | 4 kg | Very Rare |
 | OW Core Rulebook | 202 | 4 kg | Rare |
 | DH2 Core Rulebook | 179 | 4 kg | Rare |
 
 ### Description
 
+The diagnostor is a sophisticated medical device used among high ranking planetary officials and other powerful individuals. It can detect and diagnose almost every ailment known to the Imperium, and can be incorporated into medical kits, servo-skulls, and other dedicated servitors. Rogue Traders who are often away from proper medical assistance feel that such devices are essential on their voyages. A Diagnostor provides +20 to Medicae or Perception Tests to determine an ailment. Any success indicates the proper medical countermeasures.
+
+_Source: RT Core Rulebook, p. 145_
+
+#### Only War
+
 The diagnostor is a sophisticated medical device used across the galaxy. It can detect and diagnose almost every ailment known to the Imperium, and can be incorporated into medical kits, servoskulls, and other dedicated servitors. Any individual trained in medical knowledge in the Imperial Guard understands its use. A diagnostor provides +20 to Medicae or Perception Tests to determine an ailment. A success indicates the proper treatment.
 
 _Source: OW Core Rulebook, p. 202_
 
-Same text in: DH2 Core Rulebook p. 176.
+#### Dark Heresy (2nd ed.)
+
+The diagnostor is a sophisticated medical device used across the galaxy. It can detect and diagnose almost every ailment known to the Imperium, and can be incorporated into medical kits, servoskulls, and other dedicated servitors. Any individual trained in medical knowledge in the Imperial Guard understands its use. A diagnostor provides +20 to Medicae or Perception tests to determine an ailment; success indicates the proper treatment to be used.
+
+_Source: DH2 Core Rulebook, p. 176_
 
 ## Dialogous Staff
 
@@ -500,9 +787,23 @@ _Source: DH1 Blood of Martyrs, p. 120_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT intothestorm | 139 | 5 kg | Rare |
+| BC Core Rulebook | 187 | 1 kg | Rare |
 | DH2 Core Rulebook | 179 | 2 kg | Very Rare |
 
 ### Description
+
+There are many times when an Explorer may wish to conceal his appearance or take on the guise of another. Several Rogue Traders have even established rumours of their own demise then surreptitiously returned from the Expanse, the better to smuggle highly illegal goods. Disguise kits range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmenters, and even false dermal layering to fool gene scanners. Disguise Kits grant a +20 bonus to use of the Disguise Skill, with Best Craftsmanship versions granting +30 instead.
+
+_Source: RT intothestorm, p. 136_
+
+#### Black Crusade
+
+For those attempting to overthrow the hated Imperium, the ability to obscure true identity is very valuable. A good disguise kit can ensure a Heretic does not attract the improper attention and perhaps even throws suspicions towards others. Contents can range from basic makeup and prosthetic flesh appliances to elaborate skin dyes, vocal augmentors, and even false dermal layering to fool gene scanners.
+
+_Source: BC Core Rulebook, p. 185_
+
+#### Dark Heresy (2nd ed.)
 
 Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following: • Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character. • Prosthetic appliances: Allow the character to impersonate individuals with different facial structures. • Skin dyes: Allow the character to impersonate individuals with different skin colours. • Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice. • Retina lenses: Allow the character to impersonate individuals with different eye colours. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
@@ -543,6 +844,18 @@ _Source: OW Hammer of The Emperor, p. 126_
 An eikon is a portrait, usually of the Emperor, but also of Saints and other notables of the Imperium. They come in a variety of sizes and styles, ranging from small cameos with locking covers to large triptychs meant to be openly displayed on tabletops and altars. Sold in great numbers throughout the Sector, eikons are most common among native militia, who often attach them to their weapons and vehicles.
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+## Emergency Hab
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 10 kg | Scarce |
+
+### Description
+
+This heavy cloth can be formed into a very durable shelter with the simple addition of water, either from the user or from nature. When exposed to water (or most liquids) one side of the material stiffens into rockcrete, while a layer of silicasheet on the inside acts to keep the hab dry. Most kits come with simple support rods to provide shape to the cloth as it sets, allowing users to form a variety of hab shapes as desired, with room for up to three people. Needless to say, the cloth is stored in a very water-proof container (which can then double as a water bag). Good and Best Craftsmanship versions can contain four and six people, respectively.
+
+_Source: RT intothestorm, p. 136_
 
 ## Excruciator Kit
 
@@ -592,6 +905,66 @@ _Source: OW Core Rulebook, p. 202_
 
 Same text in: DH2 Core Rulebook p. 177.
 
+## Firewater
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 1 kg | Rare |
+
+### Description
+
+Found primarily in the gas giants in systems near the Cauldron, this oily blue-green liquid is rather unremarkable except that it spontaneously bursts into a dark blue flame when exposed to oxygen. Rebel and recidivist strike forces sometimes use it in booby traps, or simply throw glass bottles of the liquid at their enemy. Firewater explosions inflict 1d10 E Damage per kilogram used, and a blast radius of two meters per the weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
+
+_Source: RT intothestorm, p. 137_
+
+## Flak Spray
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 4 kg | Very Rare |
+
+### Description
+
+This spay is often used by covert operatives, as it can be dispensed by a seemingly innocuous applicator. Sprayed onto regular fabric it bonds rapidly, turning it into impact armour strong enough to shield against most blows. The effects fade quickly, however, as body movement gradually breaks down the adhesion and the protection wears away. But for someone moving from a civilian event into a firefight (or taking a civilian into a fire-fight), it makes for a perfect accessory. Flak Spray makes any clothing act as Guard Flak Armour for 3d10 rounds.
+
+_Source: RT intothestorm, p. 136_
+
+## Flex Tent
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2 kg | Scarce |
+
+### Description
+
+This thin fabric turns utterly rigid when a small electrostatic charge is applied. It is part of many emergency shelter kits, as it is very light weight and needs no supports; users can simply unroll and activate to form a strong shelter against the elements. When the charge is deactivated, the fabric collapses and can be reused if needed, making it a popular item in long distance marches. Common Craftsmanship versions hold two people, Good and Best hold three and four people, respectively.
+
+_Source: RT intothestorm, p. 137_
+
+## Flip-Belt
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2 kg | Extremely Rare |
+
+### Description
+
+Anti-grav Flip-belts are used by the decadent Eldar of the socalled Harlequin cult, in a sheer affront to the laws of physics. They allow the user to partially negate the effects of gravity; the impossibly acrobatic movements allowed by the belt along with the wearer’s natural agility and skill make the taunting xenos extremely difficult targets to hit despite their outlandish costumes and coloration. A flip-belt grants the Hover trait (6) and +20 on all Agility-based Tests, and requires the Pilot (Personal) Skill to use. All Flip-belts are at least Good Craftsmanship.
+
+_Source: RT intothestorm, p. 137_
+
+## Forgery Kit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 1 kg | Very Rare |
+
+### Description
+
+The perfect accessory for a disguise kit, this can help get a Heretic through the most oppressive of Imperial security checks or be used to create “newly found” documents discrediting their simpering saints. They can be used to alter ident cards, create fake work orders, or even produce travel slates allowing transport across the Imperium on official business.
+
+_Source: BC Core Rulebook, p. 186_
+
 ## Fragment of the Tome of Ammicus Tole
 
 | Source | Page | Wt | Cost | Availability |
@@ -602,11 +975,36 @@ Same text in: DH2 Core Rulebook p. 177.
 
 _No description in source._
 
+## Glidewing
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 25 kg | Extremely Rare |
+
+### Description
+
+These large metallic folding wings are made of multiple flat plates resembling long feathers. Combined with suspensor fields, they allow the user to glide long distances and even fly for some time. When folded they are bulky and about half a metre thick on the user’s back; extended the wings are quite wide and very noticeable, especially when vain users adorn them with real feathers and colorful paint schemes. Glidewings grants the user the Flyer Trait (12), and require the Pilot (Personal) Skill to use. However the user must launch himself from an elevated position (at least 15 metres high) for them to be used. Best Craftsmanship Glidewings grant a +10 bonus to Skill Tests to use them.
+
+_Source: RT intothestorm, p. 137_
+
+## Glow-Globe/Lamp
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 0.5 kg | Abundant |
+
+### Description
+
+Sturdy and reliable, glow-globes illuminate many an Imperial paveway and cathedral. Most portable ones are roughly the size of a clenched fist and can shine strong, yellowish light a dozen or so meters in width, lasting roughly five hours before their power pack needs recharging or replacing.
+
+_Source: BC Core Rulebook, p. 186_
+
 ## Glow-globe/Lamp pack
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 0.5 kg | 15 | Abundant |
+| RT Core Rulebook | 144 | 0.5 kg | — | Abundant |
 | OW Core Rulebook | 202 | 0.5 kg | — | Abundant |
 
 ### Description
@@ -614,6 +1012,8 @@ _No description in source._
 A common source of light at night or in darkened areas, these handy devices can usually illuminate an area a dozen or more metres in diameter. A typical glow-globe or lamp pack lasts 1d5 hours before it needs to be recharged or have its power cell replaced.
 
 _Source: DH1 Core Rulebook, p. 151_
+
+Same text in: RT Core Rulebook p. 145.
 
 #### Only War
 
@@ -633,11 +1033,22 @@ Just as the Inquisition acts as a light against soul-devouring darkness, so thes
 
 _Source: DH2 Core Rulebook, p. 177_
 
+## Graffitio Paints
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 1 kg | Plentiful |
+
+### Description
+
+_No description in source._
+
 ## Grapnel
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 2 kg | 30 | Common |
+| RT Core Rulebook | 144 | 2 kg | — | Average |
 
 ### Description
 
@@ -645,14 +1056,23 @@ Grapnels use a small launcher or gun to fire a hooked or magnetic grapnel, conne
 
 _Source: DH1 Core Rulebook, p. 151_
 
+Same text in: RT Core Rulebook p. 145.
+
 ## Grapnel & Line
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| BC Core Rulebook | 187 | 2 kg | Average |
 | OW Core Rulebook | 202 | 2 kg | Common |
 | DH2 Core Rulebook | 179 | 2 kg | Common |
 
 ### Description
+
+Grapnels use a small launcher or gas-gun to fire a hooked or magnetic grapnel, connected to the launcher with a coiled 100m length of thin but strong line. Once the grapnel attaches to the desired spot such as a rooftop, a Heretic can manually climb the line or activate a powered winch. In an emergency it can also be used as a crude ranged weapon in the same manner as a single-shot crossbow. Common sets can hold 150kg, while Good or Best can support 200 kg.
+
+_Source: BC Core Rulebook, p. 186_
+
+#### Only War
 
 Grapnels use a small launcher or gas-gun to fire a hooked or magnetic grapnel, connected to the launcher with a coiled 100m length of thin but strong line. Once the grapnel attaches to the desired spot such as a rooftop, a Guardsman can manually climb the line or activate a powered winch. Common sets can hold 150kg, while Good or Best can support 200 kg.
 
@@ -664,24 +1084,29 @@ A combination of clip-harness and gas-powered pistol, this can fire a hook or ma
 
 _Source: DH2 Core Rulebook, p. 177_
 
-## Grav Chute
+## Grapplehawk
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| OW Core Rulebook | 202 | 15 kg | Rare |
-| DH2 Core Rulebook | 179 | 15 kg | Rare |
+| RT Core Rulebook | 144 | — | Very Rare |
 
 ### Description
 
-A smaller version of a jump pack, these rely on suspensor fields to counter gravity to slow descent. Two small jets on either side above the shoulders offer extra braking as well. Unlike a jetpack, Grav Chutes are designed only to allow the user to land safely from a long fall—such as combat drop from a transport—rather than leap into the air. If the character passes a Challenging (+0) Agility Test or Routine (+20) Operate (Aeronautica) Test, the grav chute allows for a safe, guided fall from any height, otherwise the character counts as having fallen two metres for each Degree of Failure (see Falling on page 267 in Chapter VIII: Combat).
+Aerial machines fashioned in the shape of avian predators, Grapplehawks are an unusual form of cyber-familiar used by some Adeptus Arbites squads and wealthy bounty-hunters (see page 375 for details). Once launched into the air a Grapplehawk glides in search of its target before swooping to strike with metallic claws and stunning electrical discharges. Potent internal suspensors provide enough lift for a Grapplehawk to carry a man’s weight through the air for short distances.
 
-_Source: OW Core Rulebook, p. 202_
+_Source: RT Core Rulebook, p. 145_
 
-#### Dark Heresy (2nd ed.)
+## Gravity Generator
 
-Used by the Imperial Guard to drop onto the battlefield from the air, grav chutes use anti-grav fields to slow a rapid fall into a controlled (and safe) descent, with small attitude jets allowing for extra braking and directional finesse. Unlike jump packs, grav chutes are only useful for safe landings and cannot be used for bounding or aerial leaps. If the character passes a Challenging (+0) Agility test or Routine (+20) Operate (Aeronautica) test, the grav chute allows for a safe, guided fall from any height; otherwise the character counts as having fallen two metres for each degree of failure (see Falling on page 243 in Chapter VII: Combat).
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 500 kg | Very Rare |
 
-_Source: DH2 Core Rulebook, p. 177_
+### Description
+
+Bulk versions of the standard grav plating found on all Imperial voidships and stations, gravity generators are huge squares of metal which can be laid out on the surface to replicate the feeling of Blessed Terra either by increasing or reducing the local gravity field. They are useful when operating in areas of much greater or lesser gravity than is the norm, for meeting with natives, negotiating trade accords, securing cargo, or other short-term dealings. They can also be used as portable restraining cells, keeping prisoners secure under very high gravitational restraint.
+
+_Source: RT intothestorm, p. 137_
 
 ## Grimoire of True Names
 
@@ -694,6 +1119,16 @@ _Source: DH2 Core Rulebook, p. 177_
 The Ordos Malleus rivals the Administratum in its exacting approach to record-keeping. However, while the Administratum has access to entire planets of cogitators, information concerning the Ruinous Powers is rarely entered into a machine for fear of corrupting the machine spirits. Over the millennia, Daemon hunters have recorded vast amounts of information concerning cults, sorcerers, and the daemons they have fought. Within the Calixis Sector, following the death of the Seventeen Holy Martyrs in 385.M41, Lord Inquisitor Heydrich Tarlemon ordered that the Ordo Malleus of the sector was to collate all records regarding the names and activities of any daemons they had encountered. Over the centuries since then, these records have grown to encompass thousands of tomes and, as a result, scribes serving the Holy Ordos have been forced to reduce the information down to accessible, portable versions of the complete Nomina Daemonica Tenemus found within the Tricorn Palace on Scintilla.
 
 _Source: DH1 Daemon Hunter, p. 75_
+
+## Hab Base
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | not applicable | Extremely Rare |
+
+### Description
+
+_No description in source._
 
 ## Hand-Held Targeter
 
@@ -772,11 +1207,41 @@ Many drugs require a device to administer a dose such as a syringe, spray-inject
 
 _Source: DH2 Core Rulebook, p. 177_
 
+## Injector
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 149 | — | 5 | Abundant |
+| RT Core Rulebook | 143 | — | — | Plentiful |
+| BC Core Rulebook | 187 | 0.5 kg | — | Average |
+| OW Core Rulebook | 202 | 0.5 kg | — | Common |
+
+### Description
+
+Injectors can take many forms from cheap low-tech disposable syringes up to sophisticated hypo-sprays and even bio-attuned skin patches. An injector can hold a single dose of any drug, which a character may administer as a Full Action.
+
+_Source: DH1 Core Rulebook, p. 149_
+
+Same text in: RT Core Rulebook p. 142.
+
+#### Black Crusade
+
+Most specialised drugs are not in easy-to-take pill form and require injectors; these can take many forms from cheap lowtech disposable syringes up to sophisticated hypo-sprays and even bio-attuned skin patches. An injector can hold one dose of any drug, which a character may administer as a Half Action.
+
+_Source: BC Core Rulebook, p. 186_
+
+#### Only War
+
+Most specialised drugs require injectors. These can take many forms, from low-tech, disposable syringes up to sophisticated hypo-sprays. An injector can hold one dose of any drug, which a character may administer as a Half Action.
+
+_Source: OW Core Rulebook, p. 202_
+
 ## Lascutter
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 4 kg | 65 | Average |
+| BC Core Rulebook | 187 | 4 kg | — | Scarce |
 | OW Core Rulebook | 202 | 4 kg | — | Average |
 | DH2 Core Rulebook | 179 | 4 kg | — | Average |
 
@@ -785,6 +1250,12 @@ _Source: DH2 Core Rulebook, p. 177_
 When a door (or more commonly a bulkhead) cannot be opened normally, a lascutter comes into play. Originally used by miners, these short-range devices emit an intense laser beam, which can knife through hard, dense materials such as rock, steel and even armour plate with relative ease. As a general rule, a lascutter can cut through, or weld shut, 10 cm of metal a Turn (this length of time can be adjusted up or down depending on the thickness of the material in question). Lascutters are too unwieldy to be used in combat.
 
 _Source: DH1 Core Rulebook, p. 151_
+
+#### Black Crusade
+
+Ideal for slicing open doors and bulkheads, lascutters were originally designed for mining where their short range but intense cutting beam could chop apart even the toughest rock. Most models can cut or weld around 10cm of metal depending on the thickness involved. They are large and cumbersome to use, however, precluding their effectiveness in combat situations. When needed they can be fired as a Melee weapon (Dam 4d10+10 E, Pen 10, Clip 5, Rld 2 Full) but only at stationary targets.
+
+_Source: BC Core Rulebook, p. 186_
 
 #### Only War
 
@@ -802,10 +1273,24 @@ _Source: DH2 Core Rulebook, p. 177_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT faithandcoin | 98 | 4 kg | Rare |
+| BC Core Rulebook | 187 | 2 kg | Rare |
 | OW Core Rulebook | 202 | 4 kg | Scarce |
 | DH2 Core Rulebook | 179 | 4 kg | Scarce |
 
 ### Description
+
+Often incorporated into mono-tasked servo-skulls, servitor drones, or other minor attendants, or mounted onto a vehicle, laud hailers loudly proclaim the greatness and divinity of the Emperor of Mankind. Startlingly loud and strident, the ear-splitting testament booms forth in a thunderous voice meant to cow the hated foes of the Imperium of Mankind. An Explorer wearing a laud hailer can activate it as a Half Action. He gains the Fear (1) Trait for 1d5 Rounds as it blasts hateful hymns and spills righteous vitriol forth upon the hated enemies of humanity. Any character—friend or foe, including the wearer— within 5 metres of the laud hailer when he activates it must make a Routine (+20) Toughness Test or be Deafened for 1d5 Rounds.
+
+_Source: RT faithandcoin, p. 100_
+
+#### Black Crusade
+
+Bringing the word of truth to the masses requires great volume, and a laud hailer is the perfect tool. Each can amplify normal speech levels such that many hundreds can hear easily despite the best efforts of their minders.
+
+_Source: BC Core Rulebook, p. 186_
+
+#### Only War
 
 Whether belting orders over the ferocious roar of combat or addressing a crowd of thousands of men, Imperial Commanders often require great volume, and a laud hailer is the perfect tool. A laud hailer can amplify normal speech levels such that an entire crowd can hear it clearly.
 
@@ -822,12 +1307,31 @@ _Source: DH2 Core Rulebook, p. 178_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Blood of Martyrs | 121 | 10 kg | — | Issued Only |
+| RT faithandcoin | 98 | 1.5 kg | — | Extremely Rare |
 
 ### Description
 
 Containing the collected writings, philosophies, musings, sayings, and wisdom of thousands of Witch Hunters of the Holy Ordos, the Liber Heresius is the def initive guide to heresy in all of its forms. It details the structure, activities, and nature of many infamous heretical cults, as well as how they were detected and destroyed. Treatises can be found on how to identify incipient heresy, the signs and symbols commonly used by heretics, and the various heretical creeds and mottos. As can be expected, the tome is a closely guarded secret among the Holy Ordos, who realise that not only is the Liber Heresius an excellent guide to the nature of heresy, it’s also the perfect primer on how to start a heretical cult and keep one hidden. The book is only issued to those Witch Hunters who have proved their loyalty and devotion and even then the owner may be called upon to surrender his copy at a moment’s notice. The Liber Heresius normally appears as a massive armoured book. The symbol of the Ministorum is set into the outer cover and contains a lock coded to the owner’s genetic structure. The Liber Heresius provides a +20 bonus on Research Tests involving Forbidden Lore (Cults, Heresy).
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+#### Rogue Trader
+
+Encompassing the wisdom of countless generations of Witch Hunters and Inquisitors, this tome provides priceless insight into the schemes and machinations of heretics, witches, psykers, and sorcerers. Armed with the knowledge contained in the pages of the Liber Heresius, those who seek to thwart the wicked are better prepared to expose and combat the devious servants of the Great Enemy. Of course, even possessing profane knowledge of such matters can erode all but the strongest of wills, and each glimpse of the terrible words engraved upon these pages grinds upon the soul itself. An Explorer in possession of a copy of the Liber Heresius gains a +30 bonus to Forbidden Lore (Daemonology, Heresy, Psykers, and The Warp) Tests. However, whenever an Explorer using the Liber Heresius fails one of these Tests by a number of Degrees of Failure greater than his Willpower Bonus, he gains 1 Corruption Point.
+
+_Source: RT faithandcoin, p. 101_
+
+## Lingua-Vox Servitor
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2.5 kg | Very Rare |
+
+### Description
+
+Useful to diplomats and explorers, a Lingua-Vox Servitor is a specially designed servo-skull equipped with an advanced linguistic cogitation engine. The Lingua-Vox hovers just over the shoulder of its master, aiding him in translating and understanding unfamiliar tongues. An Explorer with an active Lingui-Vox Servitor treats all Speak Language Skills as Basic Skills. Best Craftsmanship Li capable of deciphering Secret Tong
+
+_Source: RT intothestorm, p. 137_
 
 ## Litanies of Faith
 
@@ -853,11 +1357,35 @@ The corrupting songs of cults and the whispers of daemons are a constant threat 
 
 _Source: DH1 Daemon Hunter, p. 76 (described under “Litany Micro-beads & Vox Caster”)_
 
+## Long-Range Auspex
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 175 kg | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Lord-Captain's Baton
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 1 kg | Very Rare |
+
+### Description
+
+Many officers of the Imperial Navy carry one of these short rods as an insignia of rank and station. Most are highly engraved and ornamented with the heraldry of their ship and fleet. Underlings refer to them dismissively as “Calixian Crutches” or worse, seeing them only as another symbol of their oppression. What most do not know— and only find out too late—is that naval batons are often strongly reinforced and can easily shatter bones. Some even contain specialised micro-cogitators or datavaults—for exmaple, the bridge baton of the Rogue Trader ship Aigiarn contains the codeprayers for the bridge machine spirits. It is ceremoniously re-inserted into the main helm station as part of each shift change in an elaborate ceremony of phrases and counterphrases. Failure to properly perform this ritual results in the lockdown of all command systems—a means of preventing piracy or mutiny.
+
+_Source: RT Core Rulebook, p. 146_
+
 ## Magnoculars
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 0.5 kg | 55 | Average |
+| RT Core Rulebook | 144 | 0.5 kg | — | Average |
+| BC Core Rulebook | 187 | 0.5 kg | — | Average |
 | OW Core Rulebook | 202 | 0.5 kg | — | Average |
 | DH2 Core Rulebook | 179 | 0.5 kg | — | Average |
 
@@ -866,6 +1394,18 @@ _Source: DH1 Daemon Hunter, p. 76 (described under “Litany Micro-beads & Vox C
 These are powerful vision aids, which magnify distant objects. More advanced, higher-quality magnoculars can also do such things as give range read-outs, detect heat sources, calculate target location positioning and take image snapshots for later analysis.
 
 _Source: DH1 Core Rulebook, p. 151_
+
+#### Rogue Trader
+
+These are powerful vision aids that magnify distant objects. More advanced, high-quality magnoculars can also do such things as give range read-outs, detect heat sources, calculate target location positioning, and take pict-captures of a view for later analysis.
+
+_Source: RT Core Rulebook, p. 146_
+
+#### Black Crusade
+
+Even for those who see clearly amidst the smoke and lies of the Imperium, there are times for aids to vision. Magnoculars offer aid in long distance imaging, with advanced models also providing ranges, heat signatures, target positions, and even pic snapshots for later analysis.
+
+_Source: BC Core Rulebook, p. 186_
 
 #### Only War
 
@@ -896,6 +1436,7 @@ _Source: DH1 The Radical's Handbook, p. 193_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 1 kg | 35 | Plentiful |
+| RT Core Rulebook | 144 | 1 kg | — | Plentiful |
 | OW Core Rulebook | 202 | 1 kg | — | Plentiful |
 | DH2 Core Rulebook | 179 | 1 kg | — | Plentiful |
 
@@ -904,6 +1445,12 @@ _Source: DH1 The Radical's Handbook, p. 193_
 These are solid restraints often used by bounty hunters and enforcers, which can equally be found in the hands of more nefarious individuals for darker purposes.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+#### Rogue Trader
+
+These are solid restraints often used by bounty hunters and enforcers—and can also be found in the hands of more nefarious individuals or used for darker purposes.
+
+_Source: RT Core Rulebook, p. 146_
 
 #### Only War
 
@@ -929,11 +1476,65 @@ A portable hinged jaw device that has become popular in the Spinward Front, bein
 
 _Source: OW Core Rulebook, p. 203_
 
+## Medi-kit
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook (as “Medikit”) | 149 | 2 kg | 150 | Common |
+| RT Core Rulebook (as “Medikit”) | 143 | 2 kg | — | Common |
+| BC Core Rulebook | 187 | 2 kg | — | Common |
+| OW Core Rulebook | 202 | 2 kg | — | Common |
+| DH2 Core Rulebook | 179 | 2 kg | — | Common |
+
+### Description
+
+This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics and synthskin. A character that has a medikit at hand when using the Medicae skill gains a +20 bonus to their test. Medikits also come with 6 doses of stimm, which must be replaced separately when used.
+
+_Source: DH1 Core Rulebook, p. 149_
+
+#### Rogue Trader
+
+This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics, and synthetic skin applicators. A character who has a medikit at hand when using the Medicae skill gains a +20 bonus to their Test.
+
+_Source: RT Core Rulebook, p. 143_
+
+#### Black Crusade
+
+Small, compact, and reliable, medi-kits are an essential part of anyone operating outside of Imperial society or away from easy access to medicae support. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and will grant a +20 to those using it in conjunction with the Medicae Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These gain the +20 bonus even if not possessing the Medicae Skill, but weight +3 kg and are Rare instead of Common.
+
+_Source: BC Core Rulebook, p. 186_
+
+#### Only War
+
+Small, compact, and reliable, medi-kits are essential gear for every Imperial Guard Squad. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and grant a +20 to those using it in conjunction with the Medicae Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These grant the +20 bonus to the Medicae Test even if the user does not possess the Medicae Skill, but weight an extra 3 kg and are Rare instead of Common.
+
+_Source: OW Core Rulebook, p. 203_
+
+#### Dark Heresy (2nd ed.)
+
+Medi-kits contain synth-skin patches, antiseptics, self-sealing bandages, pressure tourniquets, and other medical aids. A standard kit grants a +10 bonus to Medicae tests so long as the user possesses the Medicae skill. Advanced versions also contain tox wands, synth-skin spray, diagnostic cogitators, and additional high-quality supplies. These grant a +20 bonus to Medicae tests (whether or not the user possesses the Medicae skill) but weight an extra 3kg and are of Rare Availability instead of Common.
+
+_Source: DH2 Core Rulebook, p. 177_
+
+## Mefonte's Orthodoxy
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 2 kg | Scarce |
+
+### Description
+
+A tome or data-slate containing a thrice-blessed collection of catechisms, castigations, and psalms first assembled by Pius Mefonte in the 4th century M41. These are some of the best-known verses of the Calixian Ministorum, and the work itself—ornamented, gilded, and set with flowing pennons of scripture—is a sign that he who owns it is holy and wellversed in the God-Emperor’s teachings. It grants a +10 bonus to Charm Tests involving religious oratory or inspiration and an Imperial audience.
+
+_Source: RT Core Rulebook, p. 146_
+
 ## Micro-bead
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | — | 20 | Average |
+| RT Core Rulebook | 144 | — | — | Average |
+| BC Core Rulebook | 187 | — | — | Average |
 | OW Core Rulebook | 202 | – | — | Average |
 | DH2 Core Rulebook | 179 | — | — | Average |
 
@@ -942,6 +1543,14 @@ _Source: OW Core Rulebook, p. 203_
 A micro-bead or comm-bead is a short-range communication device worn in the ear, good out to about one kilometre. Such things as bad weather, dense terrain and intervening rock or plasteel can greatly reduce this range, however.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+Same text in: RT Core Rulebook p. 146.
+
+#### Black Crusade
+
+The standard means for communication between a cohort of Heretics operating in the field, a micro-bead or commbead provides short-range communication out to about one kilometre (depending on weather conditions and intervening terrain however). Each fits discretely in the ear with higher Craftsmanship models nearly undetectable in casual inspection.
+
+_Source: BC Core Rulebook, p. 186_
 
 #### Only War
 
@@ -971,14 +1580,17 @@ _Source: DH2 Core Rulebook, p. 178_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT Core Rulebook | 144 | 4 kg | Near Unique |
 | OW Core Rulebook | 202 | 4 kg | Near Unique |
 | DH2 Core Rulebook | 179 | 4 kg | Near Unique |
 
 ### Description
 
-When exploring new worlds, a device of this ancient tech-pattern is indispensable—but few have the means or influence to acquire one. After a few seconds of analyzing planetary data, a multicompass can display directions, show topographical maps, point out compass bearings, indicate altitude, and much more. Even the Mechanicus Calixis do not fully understand all of the capabilities of such a rare and hallowed device. Possessing a multicompass adds a +20 bonus to all Survival and Navigation (Surface) Tests.
+When exploring new worlds, a device of this ancient tech-pattern is indispensable— but few have the means or influence to acquire one. After a few seconds of analysing planetary data, a multicompass can display directions, show topographical maps, point out compass bearings, indicate altitude, and much more. Even the Mechanicus Calixis do not fully understand all the capabilities of such a rare and hallowed device. Possessing a multicompass adds a +10 bonus to all Survival and Navigation (Land) Tests.
 
-_Source: OW Core Rulebook, p. 203_
+_Source: RT Core Rulebook, p. 147_
+
+Same text in: OW Core Rulebook p. 203.
 
 #### Dark Heresy (2nd ed.)
 
@@ -991,6 +1603,8 @@ _Source: DH2 Core Rulebook, p. 178_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | — | 150 | Scarce |
+| RT Core Rulebook | 144 | — | — | Scarce |
+| BC Core Rulebook | 187 | — | — | Scarce |
 | OW Core Rulebook | 202 | – | — | Scarce |
 | DH2 Core Rulebook | 179 | — | — | Scarce |
 
@@ -1000,7 +1614,13 @@ As it can open most standard Imperial locks, the multikey is not a standard item
 
 _Source: DH1 Core Rulebook, p. 152_
 
-Same text in: OW Core Rulebook p. 203.
+Same text in: RT Core Rulebook p. 146; OW Core Rulebook p. 203.
+
+#### Black Crusade
+
+A multikey is the perfect accompaniment for any Heretic seeking entrance to locked Imperial doors, the better to pry away the secrets hidden behind them. Multikeys can open almost all standard locks, making then illegal for most citizens to possess for understandable reasons and meaning most are carefully hidden away in boot heals or cloak padding. A Heretic using a multikey gains a +20 bonus to any Security Test when trying to open locks. There are no varying Craftsmanships of this item.
+
+_Source: BC Core Rulebook, p. 186_
 
 #### Dark Heresy (2nd ed.)
 
@@ -1044,6 +1664,20 @@ A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-inject
 
 _Source: OW Hammer of The Emperor, p. 126_
 
+## Nephitic Acid Perimeter System
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | — 175 kg per pylon Very Rare | Very Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Implant Systems** (RT intothestorm, p. 142): “If the human body is simply a machine, why not replace the defective parts?”
+
 ## Nephium (1 month supply)
 
 | Source | Page | Wt | Cost | Availability |
@@ -1082,19 +1716,52 @@ _Source: DH1 The Inquisitor's Handbook, p. 191_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| BC Core Rulebook | 187 | 1 kg | Near Unique |
 | DH2 Core Rulebook | 179 | 1 kg | Near Unique |
 
 ### Description
 
+Imperial psykers are perhaps the saddest examples of how the Imperium denigrates its slaves; beings who should be unfettered to best realise their powers are shackled and bound to become lapdogs for their lessers. Still, they represent a threat until they can be swayed to the true path, and a null rod allows those unblessed with psychic defences to keep their powers in check. Most often appearing as obsidian cylinders of roughly 30cm crawling with arcane energies, a null rod can negate the powers of any psykers within 2d10 meters, causing them to take all tests to use any psychic powers with a –30 Penalty. They also offer personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod also has such furious energy that it acts as a power weapon when used as a club or truncheon (use the profile for a power sword without the Balanced Quality).
+
+_Source: BC Core Rulebook, p. 186_
+
+#### Dark Heresy (2nd ed.)
+
 Few things invoke terror as much as a psyker calling on the unholy powers of the Warp to twist reality and rend souls. While faith in the Emperor is always essential, a null rod can also be effective in negating such threats. Most null rods appear as short obsidian cylinders, often crawling with arcane icons and glyphs. Each can dampen the powers of any psykers within 2d10 metres, causing them to take all tests to use any of their psychic powers with a –30 penalty. They also offer an Acolyte personal protection from psychic attacks by granting a +30 bonus to resist any psychic power that directly affects him. A null rod acts as a truncheon with the Power Field quality when used in close combat.
 
 _Source: DH2 Core Rulebook, p. 178_
+
+## Ork Pulsa-Mine
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 204 | 20 kg | 2,000 | Very Rare |
+
+### Description
+
+A pulsa-mine is a large, bulky device that the Orks consider ‘kunning’, using it to disrupt enemy movements long enough for them to spring their ambush. The spherical device looks something like a primitive naval mine, complete with spiky protrusions. Rather than acting as triggers for the device, these protrusions are transmitter arrays for the powerful force field emitter of unfathomable design nestled within. When triggered, the field activates, sending pulses of force radiating erratically out from the mine, knocking down personnel and unsecured objects and overturning vehicles. When triggered, a pulsa-mine initially detonates much like a grenade, affecting anyone within the blast radius as its force bubble expands outwards. However, unlike a grenade the pulsa-mine does not stop there, continuing to pulse every d10 Rounds as though triggered afresh each time. The detonation of a Pulsa-Mine inflicts 1d10 Energy Damage with the Blast (10) and Unstable Qualities. Each time it pulses, roll d100—on a 91 or more, the pulsa-mine stops abruptly. Each time Damage is rolled, roll for the unstable property as normal—should a 1 be rolled, the Damage of the pulsa-mine is permanently reduced by half, as it gradually loses power. A second roll of a 1 indicates that the mine has lost power and ceases to function. Anybody caught within the blast radius must make an Agility Test or be knocked to the ground. Drivers or pilots of vehicles within the radius must make a Drive or Pilot Test or lose control of their vehicle.
+
+_Source: DH1 The Radical's Handbook, p. 203_
+
+## Physik Kit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2 kg | Common |
+
+### Description
+
+Though indeed primitive, in skilled hands it can operate as effectively as any advanced medikit. Filled with basics such as needles, scalpels, bandages, antiseptics, gauze, pain-killers, synthetic flesh spray, wound glue, and more, it is ideal for most minor wounds suffered in combat. A Physik Kit grants +10 when using the Medicae skill for first-aid treatment. Best Craftsmanship versions grant +20 instead.
+
+_Source: RT intothestorm, p. 138_
 
 ## Pict Recorder
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 1 kg | 100 | Average |
+| RT Core Rulebook | 144 | 1 kg | — | Common |
+| BC Core Rulebook | 187 | 1 kg | — | Average |
 | OW Core Rulebook | 202 | 1 kg | — | Average |
 | DH2 Core Rulebook | 179 | 1 kg | — | Average |
 
@@ -1103,6 +1770,18 @@ _Source: DH2 Core Rulebook, p. 178_
 Pict recorders are relatively simple live-media recording devices, and some have holographic capabilities. Most also allow for playback as well as recording, and some are even built into special servitors so they can capture important archaeological tech-quests, weapons tests, alien interrogations and other possibly dangerous events.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+#### Rogue Trader
+
+Pict recorders (or simply picters) are relatively simple livemedia recording devices, and some have holographic capabilities. Most also allow for playback as well as recording, and some are even built into dedicated pict-servitors so they can capture important archaeological quests, weapons tests, alien interrogations, and other dangerous events.
+
+_Source: RT Core Rulebook, p. 147_
+
+#### Black Crusade
+
+Pict recorders can capture images into simple still images or holographic video imagery, depending on the model, with playback capability on large built-in screens.
+
+_Source: BC Core Rulebook, p. 187_
 
 #### Only War
 
@@ -1128,6 +1807,18 @@ Formed from any number of materials (such as wood on Feral Worlds, or extruded p
 
 _Source: DH1 Blood of Martyrs, p. 121_
 
+## Plaguewort Venom
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | — | Rare |
+
+### Description
+
+This deadly poison is extracted from the neurotoxic sap of the widespread Calixian plaguewort plant’s crushed leaves. Skin contact causes numbing, and if introduced into the bloodstream (for example by coating a bladed weapon or spear with the sweet smelling liquid) it can lead to paralysis and death. Any weapon coated with this venom gains the Toxic quality for 1d5 Rounds of combat. In addition to the Toxic damage, if the target fails its Toughness Test, it suffers 1d10 Agility damage. There is no Good or Best Craftsmanship version of this item.
+
+_Source: RT intothestorm, p. 138_
+
 ## Poi-Savant
 
 | Source | Page | Wt | Cost | Availability |
@@ -1139,6 +1830,18 @@ _Source: DH1 Blood of Martyrs, p. 121_
 Spending time in xeno environments means that sooner or later one will have to sample the “local” cuisine, which may not resemble anything one is used to. Indeed, some travellers try to opt for a plant or creature that has a “familiar” appearance, but this is no less dangerous—for the assumption that a given thing must be safe to eat based on resemblance is a foolhardy one. Enter the poi-savant. A hand-held cogitation device, the poi-savant measures various levels of bio-chemicals and searches for signs of a diverse number of dangerous toxins in any substance that it is used to analyse. Any substance the poi-savant clears as “edible” is safe for human consumption, though not necessarily appetizing. Originally developed on Malfi, where the noble houses even now use them at every meal, poi-savants tend to be remarkably accurate devices as they have had well over a thousand years of field-testing. Indeed, many Malfian nobles make a point of commissioning their own personally tailored poi-savant, generally by miniaturizing them into elegant wands or ornate rings that they can simply pass over their meals without appearing unduly concerned (or rude). Personal poi-savants must be updated regularly as new toxins are identified, leading to an ongoing race between their cogitators and the cunning of the countless assassins who constantly seek out new poisons in the hope that they will thwart their target’s poi-savant. Poi-savants were specifically designed to be easy to use; their operator need only make a Routine (+20) Tech-Use Test to employ them correctly. A failed Test gives inconclusive readings, while a failure by three or more degrees indicates that a blameless substance is toxic or vice versa (GM decision).
 
 _Source: DH1 The Inquisitor's Handbook, p. 154_
+
+## Power Board
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 15 kg | Near Unique |
+
+### Description
+
+Many still refuse to believe these featureless flat planks exist. Power Boards are very much real, most older than many a starship but still gleaming and unmarked. Each allows the user to glide through the air, using anti-grav engines of unknown design. Internal power cells recharge slowly after use, but each charge can last hours depending on the speed and distance desired. Users operate a board with their own body orientation, and most affix footholds to prevent falls. Most users also decorate their boards with bold and colourful patterns and sayings, the better to advertise their reckless nature, as riding a board well is truly the mark of a skilful individual. A Power Board grants the user the Flyer (15) Trait, but any user must have the Pilot (Personal) Skill to use one.
+
+_Source: RT intothestorm, p. 138_
 
 ## Prognosticaon
 
@@ -1152,11 +1855,39 @@ Amongst the many tech-perversions bestowed upon the Calixian Sector by the arch-
 
 _Source: DH1 The Radical's Handbook, p. 194_
 
-## Psy-focus
+## Promethium
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | 1 kg | 60 | Scarce |
+| RT intothestorm | 139 | 1 kg | — | Abundant |
+| BC Core Rulebook | 187 | 1 kg | — | Average |
+
+### Description
+
+Petrochem-based liquid fuel, promethium is the jelly-like substance used to power flamer weapons. It can also be used to create anti-personnel explosives and bombs as it is highly flammable. Promethium explosives inflict 2d10 E Damage for every kilogram used in their construction and have a blast radius of four times their weight in kilograms. In addition, anyone caught in the radius of a promethium explosion must make an Agility Test or catch on fire.
+
+_Source: DH1 The Inquisitor's Handbook, p. 179_
+
+#### Rogue Trader
+
+The common Imperial petrochemical-based liquid fuel, most often used to refer to the jelly-like chemical used to power most Imperial Flamer weapons. It can also be used to create anti- personnel explosives and bombs as it is often readily available in most war zones. Most voidships carry huge reserves as well, both to power many systems as well as for trading with local systems. Refined Promethium is valued across the stars, and is the basis for many bartering cultures. Promethium explosives inflict 1d10 Energy Damage per kilogram used, and a blast radius of four meters per their weight in kilograms. Those caught in the blast area must make an Agility Test or catch on fire. There is no Good or Best Craftsmanship version of this item.
+
+_Source: RT intothestorm, p. 138_
+
+#### Black Crusade
+
+Promethium is the common name for Imperial petrochemicalbased liquid fuel refined from a variety of raw minerals and ores. It is also the catchall brand for most the chemicals that make flamer weapons so deadly, as it will burn without oxygen and adheres to targets to excruciating burning effect. It can also be used to create improvised anti-personnel explosives and bombs, detonating with 1d10 E per kilogram used and a blast radius of four times the kilogram amount. Those caught in the blast must take an Agility Test or catch on fire.
+
+_Source: BC Core Rulebook, p. 187_
+
+## Psy-Focus
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | — | 100 | Rare |
+| RT Core Rulebook | 144 | — | — | Rare |
+| BC Core Rulebook | 187 | — | — | Average |
 | OW Core Rulebook | 202 | – | — | Average |
 | DH2 Core Rulebook | 179 | — | — | Average |
 
@@ -1165,6 +1896,18 @@ _Source: DH1 The Radical's Handbook, p. 194_
 Pyskers often use devices to help them focus their powers. A psy-focus could be sacred bones, carved wytch staves, blessed icons or crystals. When a Psyker with a Psy-focus makes an Invocation Test (see Chapter III: Skills, page 103) he gains a +10 bonus.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+#### Rogue Trader
+
+Pyskers often use devices to help them focus their powers. A psy-focus could be a sacred bone, carved wytch stave, blessed icon, or a chain of crystals. When a Psyker with a Psy-focus makes an Invocation Skill Test (see Chapter III: Skills, page 83) he gains a +10 bonus.
+
+_Source: RT Core Rulebook, p. 147_
+
+#### Black Crusade
+
+Also known as warp-totems or mind-eyes, a psy-focus allows those blessed with Warp powers to more easily channel their powers. It could be an ancestral bone, irradiated crystal, the twisted metal shrapnel fragment removed from a murdered spouse, or even an otherwise unremarkable object normally found anywhere. But in the hands of a psyker ready to use his powers against an Imperium that would sentence him to death or worse, the item is a mighty accessory. When a psyker with a psy-focus makes a Focus Power Test (see Chapter VI: Psychic Powers, page 208) he gains a +10 bonus.
+
+_Source: BC Core Rulebook, p. 187_
 
 #### Only War
 
@@ -1214,6 +1957,18 @@ A true psycannon is a highly advanced form of bolter weapon utilised by the lege
 
 _Source: DH1 The Inquisitor's Handbook, p. 192_
 
+## Psycrystal
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | .3 kg | Near Unique |
+
+### Description
+
+These small, rare quartz-like crystals emit a soft purple glow when psychic energy is being used nearby, with the intensity varying depending on the degree of power released. They are found mostly on barren worlds devoid of life, an unquietly common phenomenon in the Expanse. Psycrystals perform best when used by non-psykers, paradoxically enough, giving off false indications or even causing mental distress when held by those who can channel the warp. Each crystal glows if psychic powers are being used by an individual within a short distance, usually five metres, or are targeting an individual within the same radius. There is no Good or Best Craftsmanship version of this item.
+
+_Source: RT intothestorm, p. 138_
+
 ## Psyflame Ammunition
 
 | Source | Page | Wt | Cost | Availability |
@@ -1232,6 +1987,7 @@ _Source: DH1 Daemon Hunter, p. 76_
 |---|---|---|---|---|
 | DH1 Daemon Hunter | 75 | 1.5 kg | 1200 | Rare |
 | DH1 Blood of Martyrs | 121 | 2 kg | 3,000 | Very Rare |
+| RT faithandcoin | 92 | 1.5 kg | — | Extremely Rare |
 | DH2 Enemies Beyond | 48 | 1.5 kg | — | Rare |
 
 ### Description
@@ -1246,11 +2002,29 @@ A form of photo-visor, psyocculum are designed to enhance the emanations made by
 
 _Source: DH1 Blood of Martyrs, p. 121_
 
+#### Rogue Trader
+
+The psyocculum uses psycho-sensitive crystal lenses to allow the user to track targets with Warp signatures. These eyepieces are often linked to weapons, to enable the operator to track psykers even in pitch darkness. Weapons fitted with a psyocculum grant a +10 bonus to the user’s Ballistic Skills Tests made to hit psykers and Daemons. The wielder ignores all penalties from Darkness, Fog, Mist, Shadow, Smoke, and other effects that would obscure his vision when these foes with his attacks with this weapon.
+
+_Source: RT faithandcoin, p. 93_
+
 #### Dark Heresy (2nd ed.)
 
 An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul. The following new Services use the rules on page 178 of the Dark Heresy Core Rulebook. Like all Requisitions, the GM should determine the final Availability based on the warband’s current location and situation. Sanctification, for example, might even be more easily achievable on a serene shrine world than normal, but would likely be much more difficult to acquire in an uncivilised underhive during a mutant uprising.
 
 _Source: DH2 Enemies Beyond, p. 48_
+
+## Q'Orl Mind Grub
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 204 | 1 kg | Special | Special |
+
+### Description
+
+The Q’Orl are a particularly insidious insectoid race that infest several worlds on the rim of the Calixis Sector and beyond. Their true motivations are unknown, but they have been known to raid Imperial settlements for captives. It is speculated that the Q’Orl use captured psykers to pilot their vessels through the Warp, making up for their race’s own lack of psychically-active individuals. Whatever the reason, this Xenos race has a rather unpleasant way of controlling their captives—the Q’Orl Mind Grub. The Mind Grub resembles a fat larvae about the size of a little finger, but with a pulsating mass of writhing probes and antennae in place of a head. The grub wriggles into the head of its unwitting victim, burrowing into the base of the cranium from where it inserts its probes upwards into the brain. The grub makes a psyker easy to control, opening them up to suggestion, whether by pheromones or by vocal commands. Some Inquisitors attempt to make use of Mind Grubs to control otherwise dangerous psykers, either ensuring their loyalty through the threat of infestation, or actually dominating the psyker by allowing the Mind Grub to crawl inside the psyker’s brain. A Mind Grub is difficult to control, however, although crude replicated pheromones gifts a limited amount of control over the parasite and its host. Instead, the controller takes advantage of the heightened susceptibility and docility exhibited by an infested psyker, giving them instructions that they are powerless to resist. Sometimes deliberate infestation backfires on an Inquisitor, especially when the Inquisitor and his psychic ‘pet’ come into unwitting contact with the Q’Orl themselves. In such a case the Mind Grub and its host fall under the sway of the Q’Orl colony, often resulting in the infestation of the Inquisitor. A psyker infested with a Mind Grub has his Willpower halved for the purposes of resisting psychic powers or other commands. At the behest of the Mind Grub’s controller, the psyker can be placed under the effects of the Dominate psychic power for 1D10 rounds, attempting to resist as normal (in this case, the controller of the Mind Grub uses his Willpower to contest against the victim). Failure indicates that they are dominated, and are therefore entirely under the Mind Grub’s control. Infestation by a Mind Grub incurs 1D10 insanity points per day that the Mind Grub remains implanted within the victim’s brain.
+
+_Source: DH1 The Radical's Handbook, p. 203_
 
 ## Questing Pilgrim Badge
 
@@ -1299,6 +2073,28 @@ _Source: DH2 Core Rulebook, p. 178_
 Reliquaries come in a myriad of forms, such as boxes, caskets, and cases. They are used to contain relics (authentic or not), charms, or holographic images of actual relics. Quality and price are relative—the most common reliquaries are cheaply made and contain only a holo, model, or painting, while one designed to hold an authenticated holy relic can easily cost thousands of Thrones.
 
 _Source: DH1 Blood of Martyrs, p. 121_
+
+## Rendering Apothecarium
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 20 kg | Extremely Rare |
+
+### Description
+
+The human body contains a great many fluids and organic compounds that are valuable components for arcane rituals or other ceremonies. Most cultists who engage in such practices will construct or acquire a rendering apothecarium whereby a fallen comrade—or better still, the remains of a hated Imperial servant—can be broken apart into more useful substances such as tallow fat, sanctification oils, bonemeal, marrowjuice, and many more delights. One corpse can be rendered into materials that will grant a +20 to Focus Power Tests requiring sacrifice or profane symbols. Most are very large, but Best Craftsmanship constructions are no larger than a small footlocker.
+
+_Source: BC Core Rulebook, p. 187_
+
+## Renumeration Engine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 7 kg | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Ring of Suffrage
 
@@ -1362,11 +2158,25 @@ These are heavy spiked blades the Sororitas often attach to their bolters in ord
 
 _Source: DH1 Blood of Martyrs, p. 121_
 
+## Scrap Code Generator
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 3 kg | Extremely Rare |
+
+### Description
+
+Highly dangerous to possess, this mechanism is tech-heresy of the most wondrous kind. When coupled with most sanctified Imperial machine spirits, it will inflict electronic virus-patterns into the datacurrents, disrupting the currents and inducing electronic seizures. The shattered remnants of the machine spirit can be reformatted into a more pliable and useful configuration, with new loyalties and functions. This device requires a Hard (–20) Tech-Use Test, but if successful the machine operated on will give up its secrets and obey commands in the future with only a Simple (+40) Tech-Use Test.
+
+_Source: BC Core Rulebook, p. 187_
+
 ## Screamer
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook (as “Screamers”) | 151 | 2 kg | 140 | Scarce |
+| RT Core Rulebook | 144 | 1.5 kg | — | Average |
+| BC Core Rulebook | 187 | 2 kg | — | Scarce |
 | OW Core Rulebook | 202 | 2 kg | — | Scarce |
 | DH2 Core Rulebook | 179 | 2 kg | — | Scarce |
 
@@ -1375,6 +2185,14 @@ _Source: DH1 Blood of Martyrs, p. 121_
 Screamers are proximity alarms that detect motion or sound (depending on the model) and alert their users to incoming dangers by setting off a horrendous noise. To use a screamer, you must succeed on a Tech-Use Test. The GM rolls this test in secret so you are not sure of whether or not the device will work properly. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls and other barriers may reduce the alarm’s range.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+Same text in: RT Core Rulebook p. 147.
+
+#### Black Crusade
+
+Relatively easy to operate, these proximity alarms alert their users to incoming dangers by setting off a horrendous noise.
+
+_Source: BC Core Rulebook, p. 187_
 
 #### Only War
 
@@ -1388,6 +2206,18 @@ These proximity alarms set offa piercing wail when they detect intruders. Scream
 
 _Source: DH2 Core Rulebook, p. 178_
 
+## Screaming Tourniquet
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 2 kg | Very Rare |
+
+### Description
+
+This advanced item is a staple in many medikits. It uses sonic waves that penetrate deep into the flesh to staunch bleeding. Wrapped around a limb, it closes off arteries and can be tuned to stop bleeding without interfering with regular blood flow, thus preventing anoxia and possible loss of the limb. When used to stop blood loss, this device grants a +10 bonus to any Medicae Test. Good and Best Craftsmanship versions grant a +20 instead.
+
+_Source: RT intothestorm, p. 139_
+
 ## Seraphim Jump Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -1399,6 +2229,54 @@ _Source: DH2 Core Rulebook, p. 178_
 Requirements: Pilot (Jump Pack), Sororitas Power Armour. More streamlined and stylised, this jump pack is based off the same technology as those used by the Space Marines. The design has the added effect of giving the Adepta Sororitas the appearance of avenging angelic hosts. The aggressive use of them by the Sororitas has made that design work tremendously well. Aside from the normal usage, an alternate tactic, seen in the re-consecrating of Pilgrims’ Pause, was as a lateral boost to redeploy Seraphim strike teams while staying behind cover. A Jump Pack Requires the Pilot (Jump Pack) skill to operate effectively. A Seraphim Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow for the character to double her Base Movement action. She must land by the end of her Turn. Alternatively, the pack can use maximal thrust to duplicate the Flyer (12) trait for up to a minute before the turbines require a minute to cool.
 
 _Source: DH1 Blood of Martyrs, p. 122_
+
+## Servitor (Combat)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | — | Rare |
+
+### Description
+
+A servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from the aged bodies of honoured tech-priests or despised criminals whose punishment is to serve the Imperium in this fashion. The process of creating a servitor purges higher brain functions and psychic pattern of the subject, rendering him a blank slate for reprogramming. The most common forms of servitor are mindless labour drones, dedicated to a small selection of simple tasks, and fitted with devices necessary to this toil. Some are not even mobile, being built into the machinery they control. Examples familiar to voidfarers include bridge servitors, pilot servitors, and the hulking monotask servitors that transport cargo pallets in Imperial docking transepts. More complex or specialised servitors are less common, and have correspondingly more rare Availabilities—where the Mechanicus Calixis agree to provide them at all (see Page 374 for details).
+
+_Source: RT Core Rulebook, p. 147 (described under “Servitor”)_
+
+## Servitor (Complex Multitask)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | — | Rare |
+
+### Description
+
+A servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from the aged bodies of honoured tech-priests or despised criminals whose punishment is to serve the Imperium in this fashion. The process of creating a servitor purges higher brain functions and psychic pattern of the subject, rendering him a blank slate for reprogramming. The most common forms of servitor are mindless labour drones, dedicated to a small selection of simple tasks, and fitted with devices necessary to this toil. Some are not even mobile, being built into the machinery they control. Examples familiar to voidfarers include bridge servitors, pilot servitors, and the hulking monotask servitors that transport cargo pallets in Imperial docking transepts. More complex or specialised servitors are less common, and have correspondingly more rare Availabilities—where the Mechanicus Calixis agree to provide them at all (see Page 374 for details).
+
+_Source: RT Core Rulebook, p. 147 (described under “Servitor”)_
+
+## Servitor (Labor, Simple Monotask)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | — | Scarce |
+
+### Description
+
+A servitor is an automaton whose controlling components are organic and mostly human in origin. Some are grown in vats, while others are formed from the aged bodies of honoured tech-priests or despised criminals whose punishment is to serve the Imperium in this fashion. The process of creating a servitor purges higher brain functions and psychic pattern of the subject, rendering him a blank slate for reprogramming. The most common forms of servitor are mindless labour drones, dedicated to a small selection of simple tasks, and fitted with devices necessary to this toil. Some are not even mobile, being built into the machinery they control. Examples familiar to voidfarers include bridge servitors, pilot servitors, and the hulking monotask servitors that transport cargo pallets in Imperial docking transepts. More complex or specialised servitors are less common, and have correspondingly more rare Availabilities—where the Mechanicus Calixis agree to provide them at all (see Page 374 for details).
+
+_Source: RT Core Rulebook, p. 147 (described under “Servitor”)_
+
+## Servo-Skull
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | — | Scarce |
+
+### Description
+
+A human skull—often that of a favoured servant or lowly techadept—that has been fitted with a rudimentary machinespirit, support systems, and a suspensor device to allow it to float through the air. These limited constructs are devoted to a particular task and have the basic equipment to carry out their purpose. Their small size and manoeuvrability allows them to enter otherwise inaccessible spaces and act as eyes and ears for their masters. The servo-skull is synonymous with the Adeptus Mechanicus, whom these creations serve faithfully. Servo-skulls can also be found as cyber-familiars, weapon-bearing guardians, librarium functionaries, medical assistants, lumen-bearers, proclaimers, and scroll-carriers in the greater Imperium. Servo-skull equipment is usually one pair of simple manipulator pincers, a weapon, pict-capture device, surgical implements, stab-light, or loudhailer, but many other functions and servo-skull patterns exist (see page 375 for details).
+
+_Source: RT Core Rulebook, p. 148_
 
 ## Shade-Servitor
 
@@ -1412,20 +2290,39 @@ Hot environments are often doubly dangerous to travellers because they can compe
 
 _Source: DH1 The Inquisitor's Handbook, p. 154_
 
+## Shipboard Emergency Kit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | 6 kg | Common |
+
+### Description
+
+Even the most secure and reliable ship possesses emergency kits on most decks—though often decks can measure in the kilometres. Some work crews will also carry smaller versions in case of hull beaches or bulkhead failure. A standard kit weighs roughly 20kg and can include: Glowstick: Good for 1d5 hours of steady illumination. Universal Power Cell: Using either integral plugs or adaptor leads, it can power a glowstick or emergency vox for 1d5 hours or a laspistol for 5 shots. Ration pack and water canister: Contains enough to provide sustenance for roughly 1 day, because if rescue doesn’t come by then it probably won’t come at all. Emergency Vox: Usually pre-tuned to the ship’s vox, but advanced models are more versatile, and may also be capable of issuing automatic distress cants such as the standard “Voidfarer’s Prayer for Aid.” Air bottle & mask: Contains roughly 30 minutes of air, usually enough to get through toxic passageways. Anti-radiation tablets: Essential when exposed to plasma drive leaks or the raw energies of the void. Hull sealant spray-gel: This foul-smelling gel can be sprayed onto vents and bulkheads to seal against the void. Each tube can cover 20 or so small (10 sq cm) punctures.
+
+_Source: RT Core Rulebook, p. 147_
+
 ## Signal Jammer
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| BC Core Rulebook | 187 | 2 kg | Rare |
 | OW Core Rulebook | 202 | 2 kg | Rare |
 | DH2 Core Rulebook | 179 | 2 kg | Rare |
 
 ### Description
 
-As the name suggests, this device acts to overpower local vox, data, or other transmissions. Basic models are overt and obvious, such that the transmitting agencies know they are being jammed. Sophisticated versions emit precisely-tuned frequencies that dampen out transmissions without anyone detecting the action.
+As the name suggests, this device acts to overpower local vox, data or other transmissions so that outsiders cannot receive them. Basic models are overt and obvious, such that the transmitting agencies will know they are being jammed. Sophisticated versions will emit precisely-tuned frequencies that dampen out transmissions without anyone detecting the action.
 
-_Source: OW Core Rulebook, p. 204_
+_Source: BC Core Rulebook, p. 187_
 
-Same text in: DH2 Core Rulebook p. 179.
+Same text in: OW Core Rulebook p. 204.
+
+#### Dark Heresy (2nd ed.)
+
+As the name suggests, this device acts to overpower local vox, data, or other transmissions within a range of roughly 1km. Basic models are overt and obvious, such that the transmitting agencies know they are being jammed. Sophisticated versions emit precisely-tuned frequencies that dampen out transmissions without anyone detecting the action.
+
+_Source: DH2 Core Rulebook, p. 179_
 
 ## Simulacrum Imperialis
 
@@ -1438,6 +2335,18 @@ Same text in: DH2 Core Rulebook p. 179.
 Some of the most precious artefacts in the possession of the Holy Ordos, Simulacrum Imperialis are holy symbols of the Ecclesiarchy that were once borne by a Saint of the Imperium, or have been fashioned from the bones of a Saint. Brought out only rarely, usually when the forces of heresy and the warp are at their worst, a Simulacrum Imperialis is often carried at the forefront of an Adepta Sororitas battle group. Considered one of the purest symbols of the Ecclesiarchy and the might of faith in the God-Emperor, the mere sight of Simulacrum Imperialis is often suff icient to raise the spirit and fighting zeal of any nearby allies. Whenever a character spends a Fate Point within 20 metres of a Simulacrum Imperialis he will immediately recover it on a dice roll of 8, 9 or 10. Characters with more than 20 Corruption Points cannot benef it from this effect.
 
 _Source: DH1 Blood of Martyrs, p. 122_
+
+## Skinplant
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | — | Scarce |
+
+### Description
+
+Skinplants are a more sophisticated version of the electoo— entire devices can be built just under the skin using crystal technology provided by the Machine Cult. Users can replicate electronic ID systems, lamplights, chronos, and a host of other non-mechanical items. Highly fashionable, they adorn the arms and hands of many of the sector’s wealthiest and most stylish individuals. Good and Best Craftsmanship versions are usually more detailed designs or more complex devices (at the GM’s discretion).
+
+_Source: RT intothestorm, p. 139_
 
 ## Sky Eye
 
@@ -1485,26 +2394,39 @@ A speculum umbrae is an intricate crystalline device formed of layer upon layer 
 
 _Source: DH1 The Radical's Handbook, p. 195_
 
+## Stasis Pod
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 250 kg | Extremely Rare |
+
+### Description
+
+_No description in source._
+
 ## Static Generator
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| BC Core Rulebook | 187 | 3 kg | Very Rare |
 | OW Core Rulebook | 202 | 3 kg | Very Rare |
 | DH2 Core Rulebook | 179 | 3 kg | Very Rare |
 
 ### Description
 
-Simple but obvious, this emits a powerful sphere of white noise across commonly used transmission frequencies within 30 metres. Comm devices do not function, but it is also clear to all users that they are being disrupted and the device can be easily located. Still, when set on a timer and placed next to a transmission tower, they are effective for short-duration sabotage.
+Simple but obvious, this emits a powerful sphere of white noise across commonly used transmission frequencies within 30 metres. Comm devices will not function, but it will also be clear to all users that they are being disrupted and the device easily located. Still, when set on a timer and placed next to a transmission tower they are effective for short-duration sabotage.
 
-_Source: OW Core Rulebook, p. 204_
+_Source: BC Core Rulebook, p. 188_
 
-Same text in: DH2 Core Rulebook p. 179.
+Same text in: OW Core Rulebook p. 204; DH2 Core Rulebook p. 179.
 
 ## Stummer
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook (as “Stummers”) | 151 | 2 kg | 25 | Average |
+| RT Core Rulebook | 144 | 2 kg | — | Average |
+| BC Core Rulebook | 187 | 2 kg | — | Average |
 | OW Core Rulebook | 202 | 2 kg | — | Average |
 | DH2 Core Rulebook | 179 | 2 kg | — | Average |
 
@@ -1514,7 +2436,13 @@ The reverse of a screamer, stummers generate sound waves to cancel out ambient s
 
 _Source: DH1 Core Rulebook, p. 152_
 
-Same text in: OW Core Rulebook p. 204.
+Same text in: RT Core Rulebook p. 148; OW Core Rulebook p. 204.
+
+#### Black Crusade
+
+The reverse of a screamer but more advanced, these analyse nearby ambient sound, generate dampening waves to cancel out those same noises. An active stummer grants a +30 bonus to Silent Move Tests for about 20 minutes of continuous use before it needs recharging (taking about one hour).
+
+_Source: BC Core Rulebook, p. 188_
 
 #### Dark Heresy (2nd ed.)
 
@@ -1533,6 +2461,40 @@ _Source: DH2 Core Rulebook, p. 179_
 To coreward of the Adrantis sub-sector lies the unique mining colony world of Soryth, an icy satellite famous for its rare frozen gas deposits. While the miners of Soryth are a hardy lot, the precision required for their work with tools is impossible to achieve with ice-numbed hands. A single spark from a misplaced strike can be fatal (and costly) in the sub-zero gas mines; so thermal gloves are somewhat of a necessity. Thermal gloves are slender but sturdy gauntlets; thin enough to allow for delicate manipulation and lined with an assortment of circuitry that keeps them comfortably warm despite external weather. The power cells are incorporated into thin forearm shields in order to protect them from the elements. The energy in these cells can be used to power-up emergency ports on other equipment and, when doing so, provide a +10 bonus to Tech-Use Tests to restart generators, power up old data-slates and similar tasks. A full discharge from the generator cells can also be used to part-recharge a lasgun or laspstol clip as well, providing 1D5 shots of charge before draining the power cells entirely.
 
 _Source: DH1 The Inquisitor's Handbook, p. 155_
+
+## Torture Tools
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 2 kg | Rare |
+
+### Description
+
+Most Imperial servants are sadly recalcitrant when questioned and require persuading to give up information. A skilled questioner will call on his tools in cases such as these, blades of varying sharpness, needles of all sizes, chemicals and drugs, thermal drills, neural probes, and many other items to enhance the dialogue process. A character with a torture kit gains a +20 bonus to all Interrogation Tests.
+
+_Source: BC Core Rulebook, p. 188_
+
+## Transgenic Grafting
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 204 | — | 20,000 | Very Rare |
+
+### Description
+
+In the darkest corners of the Adeptus Mechanicus, certain heretek Magos Biologis practice transgenic grafting: the splicing of alien organs and biological matter into human subjects. Such a procedure is not only extremely dangerous, corrupting the mind as well as the spirit, but is also an act of extreme tech-heresy. A Magos Biologis found guilty of such tech-heresy is likely to be executed on the spot or whisked away to a black interrogation chamber for further questioning. Even attempting such a procedure grants the surgeon and the victim 1d10 Insanity Points. The procedure requires a Very Hard (–30) Forbidden Lore (Xenos) Test followed by a Very Hard (–30) Medicae Test. Success on both indicates that the splicing is successful, permanently giving the victim a Trait or Talent possessed by the alien.
+
+_Source: DH1 The Radical's Handbook, p. 204_
+
+## Travel Survival Kit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 139 | 15 kg | Rare |
+
+### Description
+
+_No description in source._
 
 ## Ulumeathi Plasma Siphon
 
@@ -1565,6 +2527,18 @@ Unguents of Warding grant the bearer robust protection against Warp entities and
 
 _Source: DH2 Enemies Beyond, p. 46_
 
+## Unholy Icon
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 187 | 0.5 kg | Extremely Rare |
+
+### Description
+
+These are very dangerous to possess in Imperial space, especially in the eyes of the Ministorum’s rabid lapdogs. Though they may take almost any form, each would be immediately recognisable as blasphemous to any loyal citizen, and may bring retribution or welcoming recognition depending on the true loyalty involved. This adds +20 to any Charm Tests to fellow Heretics. If found, it immediately triggers Hatred and Frenzy in any Imperial servants.
+
+_Source: BC Core Rulebook, p. 188_
+
 ## Uplifting Primer
 
 | Source | Page | Wt | Availability |
@@ -1577,11 +2551,25 @@ A staple piece of gear that Guardsmen are required to have on them at all times�
 
 _Source: OW Core Rulebook, p. 204_
 
-## Vox-caster
+## Venom Ring
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 144 | — | Very Rare |
+
+### Description
+
+A tool of assassins and dangerous nobility, the ring contains a small reservoir compartment that discretely opens with the right muscle movements of the finger bearing it. It gives a –20 penalty to any Test required to notice that the ring-wearer is introducing a substance into food or drink.
+
+_Source: RT Core Rulebook, p. 148_
+
+## Vox-Caster
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 151 | 4 kg | 300 | Scarce |
+| RT Core Rulebook | 144 | — | — | Scarce |
+| BC Core Rulebook | 187 | 4 kg | — | Scarce |
 | OW Core Rulebook | 202 | 4 kg | — | Scarce |
 | DH2 Core Rulebook | 179 | 4 kg | — | Scarce |
 
@@ -1590,6 +2578,14 @@ _Source: OW Core Rulebook, p. 204_
 A vox is a simple communication device that can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox to receive or transmit signals requires a successful Ordinary (+10) Tech-Use Test.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+Same text in: RT Core Rulebook p. 148.
+
+#### Black Crusade
+
+A vox is a standard and reliable communication device used to transmit over long distances, including to and from orbiting vessels. This allows communications with other who have vox-casters. Standard ranges are 100 kilometres, though higher Craftsmanship versions have longer ranges.
+
+_Source: BC Core Rulebook, p. 188_
 
 #### Only War
 

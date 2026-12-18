@@ -10,11 +10,14 @@ sources:
   - "bc/bc-tome-of-excess"
   - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "ow/ow-core-rulebook"
+  - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
+  - "rt/rt-intothestorm"
   - "rt/rt-the-soul-reaver"
 ---
 
@@ -24,16 +27,21 @@ sources:
 |---|---|
 | [Accelerai](#accelerai) | RT |
 | [Aletheias Root](#aletheias-root) | RT |
-| [Amasec](#amasec) | DH1, DH2, OW |
+| [Amasec](#amasec) | DH1, DH2, RT, OW |
+| [Attention Spanner](#attention-spanner) | RT |
 | [Azure Cap](#azure-cap) | RT |
 | [Barkweed Juice](#barkweed-juice) | BC |
 | [Barrage](#barrage) | RT, BC |
 | [Binary Agents](#binary-agents) | DH1 |
+| [Blush](#blush) | RT |
 | [Burnscour Rain](#burnscour-rain) | RT |
+| [Cast Spray](#cast-spray) | DH1 |
 | [Clear](#clear) | DH1 |
+| [Cold Fire](#cold-fire) | RT |
 | [Corpse Obmulen](#corpse-obmulen) | RT |
+| [Counterseptic Drugs](#counterseptic-drugs) | DH1 |
 | [Cursewine](#cursewine) | BC |
-| [De-Tox](#de-tox) | DH1, DH2 |
+| [De-Tox](#de-tox) | DH1, DH2, RT, OW |
 | [Deadfall](#deadfall) | RT |
 | [Desoleum Fungus](#desoleum-fungus) | DH2 |
 | [Eazille](#eazille) | DH1 |
@@ -42,33 +50,38 @@ sources:
 | [Explication Serum](#explication-serum) | DH1 |
 | [Final Breath](#final-breath) | RT |
 | [Final Kiss](#final-kiss) | BC |
-| [Frenzon](#frenzon) | DH1, DH2 |
+| [Frenzon](#frenzon) | DH1, DH2, RT, OW |
 | [Geist](#geist) | RT |
+| [Ghostfire Extract](#ghostfire-extract) | DH1 |
 | [Glimmer](#glimmer) | RT |
 | [Glimmerdust](#glimmerdust) | BC |
+| [Halo](#halo) | DH1 |
 | [Haze](#haze) | RT |
 | [Heartfire](#heartfire) | RT |
+| [High Provender](#high-provender) | RT |
 | [Holdfast](#holdfast) | DH1 |
 | [Hyperexia](#hyperexia) | DH1 |
-| [Injector](#injector) | DH1, OW |
 | [Karrikian Red-Eye](#karrikian-red-eye) | DH1 |
+| [Kick](#kick) | DH1 |
 | [Leatherwort](#leatherwort) | DH1 |
 | [Lho](#lho) | DH1 |
-| [Lho-sticks](#lho-sticks) | DH1, DH2 |
+| [Lho-sticks](#lho-sticks) | DH1, DH2, RT, OW |
 | [Liquid Agony](#liquid-agony) | RT |
 | [Manic](#manic) | BC |
-| [Medi-kit](#medi-kit) | DH1, DH2, OW |
 | [Medicus Ministorum](#medicus-ministorum) | RT |
+| [Medikit (Advanced)](#medikit-advanced) | RT |
 | [Murder's Boon](#murders-boon) | RT |
 | [Nightmare Philtre](#nightmare-philtre) | RT |
-| [Obscura](#obscura) | DH1, DH2 |
+| [Obscura](#obscura) | DH1, DH2, RT, OW |
 | [Phetamote](#phetamote) | DH1 |
-| [Ration Pack](#ration-pack) | DH1, DH2 |
-| [Recaf](#recaf) | DH1, DH2 |
+| [Raenka](#raenka) | RT |
+| [Rainbow](#rainbow) | DH1 |
+| [Ration Pack](#ration-pack) | DH1, DH2, RT |
+| [Recaf](#recaf) | DH1, DH2, RT, OW |
 | [Rhodopis Juice](#rhodopis-juice) | RT |
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
-| [Sacred Unguents](#sacred-unguents) | DH2 |
+| [Sacred Unguents](#sacred-unguents) | DH2, RT, OW |
 | [Sandstone](#sandstone) | DH1 |
 | [Sanguine Exodus](#sanguine-exodus) | RT |
 | [Satrophine](#satrophine) | BC |
@@ -77,17 +90,23 @@ sources:
 | [Shudderstep](#shudderstep) | RT |
 | [Silver Anathema](#silver-anathema) | RT |
 | [Sisk-Ash](#sisk-ash) | DH1 |
-| [Slaught](#slaught) | DH1, DH2 |
+| [Slaught](#slaught) | DH1, DH2, RT, OW |
 | [Soul Echo](#soul-echo) | RT |
 | [Spinebark Sap](#spinebark-sap) | RT |
-| [Spook](#spook) | DH1, DH2, BC |
-| [Stimm](#stimm) | DH1, DH2 |
+| [Spook](#spook) | DH1, DH2, BC, OW |
+| [Spur](#spur) | RT |
+| [Stimm](#stimm) | DH1, DH2, RT, OW |
 | [Sweep](#sweep) | BC |
 | [Sweetmeats](#sweetmeats) | BC |
+| [Synth-Skin](#synth-skin) | DH1 |
+| [Thosophist's Philtre](#thosophists-philtre) | RT |
 | [Tox-Mister](#tox-mister) | RT |
-| [Tranq](#tranq) | DH2 |
+| [Toxin Wands](#toxin-wands) | DH1 |
+| [Tranq](#tranq) | DH2, RT, OW |
 | [Truth Revealed](#truth-revealed) | DH1 |
 | [Vitae Rebellion](#vitae-rebellion) | RT |
+| [White Void](#white-void) | RT |
+| [Wideawake](#wideawake) | RT |
 | [Zumthorian Greyve](#zumthorian-greyve) | DH1 |
 
 ## Accelerai
@@ -119,6 +138,7 @@ _Source: RT faithandcoin, p. 97_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 50 | Scarce |
+| RT Core Rulebook | 143 | — | — | Scarce |
 | OW Core Rulebook | 199 | – | — | Scarce |
 | DH2 Core Rulebook | 174 | 1 kg | — | Average |
 
@@ -127,6 +147,8 @@ _Source: RT faithandcoin, p. 97_
 Amasec is a popular alcoholic drink distilled from wine. It can range from lesser brews barely fit for firebombs to wellaged and flavourful brands suitable for only the finest of the Emperor’s servants.
 
 _Source: DH1 Core Rulebook, p. 149_
+
+Same text in: RT Core Rulebook p. 142.
 
 #### Only War
 
@@ -145,6 +167,18 @@ _Source: DH2 Core Rulebook, p. 173_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+
+## Attention Spanner
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Very Rare |
+
+### Description
+
+This drug induces a state of near monomania, allowing the user to totally focus their concentration on a single subject. It is not to be used carelessly; if the mind wanders while the drug takes effect there is no telling what topic may become the fixation. Still, when a deadly puzzle must be solved or an ancient scroll deciphered it can literally become a lifesaver. Users taking the drug must first take a Difficult (-10) Willpower Test to see if they successfully focus on the desired topic. If they succeed, then they take all Intelligence-based tests at +30 bonus for 3d10 rounds. If they fail however, for the same period of time they take all tests at a -20 penalty, perhaps concentrating more on an attractive shipmate or the pattern or the stars through the glassteel void portals.
+
+_Source: RT intothestorm, p. 135_
 
 ## Azure Cap
 
@@ -205,6 +239,18 @@ Skilled Apothecaries can turn virtually any drug or poison into a binary agent, 
 
 _Source: DH1 The Radical's Handbook, p. 161_
 
+## Blush
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Rare |
+
+### Description
+
+This intoxicating drink is made from a rare small yellow fruit found on some worlds on the rimward edges of the Calixis Sector. Fermented properly in raw stone vats, it gives a very pleasant glowing feeling when imbibed. This glow is quite literal—as intoxication sets in, the drinker actually emits a soft reddish hue that diminishes as the effects fade and sobriety sets back in. Popular amongst debauched young nobles, it is a favourite drink at their parties, where they compete to see who can glow the brightest before passing out.
+
+_Source: RT intothestorm, p. 134_
+
 ## Burnscour Rain
 
 | Source | Page | Wt | Availability |
@@ -214,6 +260,18 @@ _Source: DH1 The Radical's Handbook, p. 161_
 ### Description
 
 _No description in source._
+
+## Cast Spray
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 55 | Scarce |
+
+### Description
+
+A variation of synth-skin, cast spray forms a tough rigid coating over broken limbs so the trooper can be more easily transported. The temporary cast has coagulants and counterseptic drugs laced into the material to help fight Blood Loss and infection (reduces Difficulty of Medicae Test to stop Blood Loss by one-step).
+
+_Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Clear
 
@@ -227,6 +285,18 @@ Seen in use at many underhive gatherings in the Drusus Marches, Clear allows a r
 
 _Source: DH1 Book of Judgement, p. 71_
 
+## Cold Fire
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Rare |
+
+### Description
+
+As long as Ghostfire has been used to produce Frenzon and many of the other combat stimulants in Calixis, there has been the refined extract commonly called Cold Fire. While Frenzon induces a near-suicidal state of aggression (which is fine for Penal Legionaries), Cold Fire allows for more self-control, although it is still illegal unless issued by regimental commanders. Users gain the Battle Rage Talent, lasting for 3d10 rounds per dose.
+
+_Source: RT intothestorm, p. 135_
+
 ## Corpse Obmulen
 
 | Source | Page | Wt | Availability |
@@ -238,6 +308,16 @@ _Source: DH1 Book of Judgement, p. 71_
 First found growing amidst the corpses of fallen warriors during the taking of the Nexus of Shadows, Corpse Obmulen appears to be a cousin of the better-known Dusk Lotus and seems, against all odds, to have been on the Gaelan Sphere longer than the Dark Eldar. Since their arrival, however, the blood-drinking plant has flourished, and covers many pits of discarded corpses with an ashen veil. Though inherently toxic, Corpse Obmulen is a popular additive to steroidal compounds that saturates muscle fibres and makes them superhumanly resistant to the stress and tension of use, allowing the warrior to exert himself to an extreme level for a protracted period of time. The character gains a +20 to Strength for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Difficult (–10) Strength Test or suffer 1d10 Strength Damage that lasts for a day or until he receives another dose of Corpse Obmulen.
 
 _Source: RT The Soul Reaver, p. 117_
+
+## Counterseptic Drugs
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 25 | Common |
+
+### Description
+
+_No description in source._
 
 ## Cursewine
 
@@ -256,6 +336,8 @@ _Source: BC Tome of Excess, p. 42_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 65 | Rare |
+| RT Core Rulebook | 143 | — | — | Rare |
+| OW Core Rulebook | 199 | – | — | Rare |
 | DH2 Core Rulebook | 174 | — | — | Rare |
 
 ### Description
@@ -263,6 +345,14 @@ _Source: BC Tome of Excess, p. 42_
 This drug can negate the effects of most dangerous gases and toxins if administered fast enough. A dose of de-tox immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them). Using de-tox, however, is both painful and debilitating, causing such unpleasant side effects as vomiting, nose bleeds and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects.
 
 _Source: DH1 Core Rulebook, p. 149_
+
+Same text in: RT Core Rulebook p. 142.
+
+#### Only War
+
+A common drug distributed by the Departmento Munitorum to squads likely to face chemical warfare, this drug can negate the effects of most dangerous gases and toxins if administered quickly enough. A dose of de-tox immediately ends the ongoing effects of both positive and negative drugs, toxins, or gases affecting the character (unless the description states that de-tox is not effective against them). Using de-tox, however, is both painful and debilitating, and can cause several unpleasant side effects such as vomiting, nose bleeds, and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects.
+
+_Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
@@ -375,6 +465,8 @@ _Source: BC Tome of Excess, p. 42_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 95 | Very Rare |
+| RT Core Rulebook | 143 | — | — | Very Rare |
+| OW Core Rulebook | 199 | – | — | Very Rare |
 | DH2 Core Rulebook | 174 | — | — | Very Rare |
 
 ### Description
@@ -382,6 +474,14 @@ _Source: BC Tome of Excess, p. 42_
 A generic name for a variety of combat drugs most often used within penal legion units. Once administered, the subject becomes fearless and fanatical in combat. A character using frenzon gains the Frenzy talent and also gains immunity to Fear. A single dose of frenzon lasts for 1d10 minutes.
 
 _Source: DH1 Core Rulebook, p. 149_
+
+Same text in: RT Core Rulebook p. 142.
+
+#### Only War
+
+A generic name for a variety of combat drugs most often used with Penal Legions. Once administered, the subject becomes fanatical and fearless. A character using Frenzon gains the Frenzy Talent and becomes immune to the effects of Fear for the duration of the drug. A single dose of Frenzon lasts for 1d10 minutes.
+
+_Source: OW Core Rulebook, p. 199_
 
 #### Dark Heresy (2nd ed.)
 
@@ -408,6 +508,16 @@ A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos 
 
 _Source: RT hostileacquisitions, p. 67_
 
+## Ghostfire Extract
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 300 | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Glimmer
 
 | Source | Page | Wt | Availability |
@@ -431,6 +541,18 @@ _Source: RT hostileacquisitions, p. 68_
 Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers. Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests. Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside.
 
 _Source: BC Tome of Excess, p. 42_
+
+## Halo
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 100 | Common |
+
+### Description
+
+Commonly given to Penal Legionnaries, Halo creates a compliant state suitable for combat prisoner indoctrination. Users can be better readied and even made enthusiastic to meet their coming fate on the battlefield. Other heavily stressed troopers use it to forcibly induce a calmer frame of mind. A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by -10, effects lasts for 1d10 hours.
+
+_Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Haze
 
@@ -456,6 +578,18 @@ Heartfire is a substance produced by the razor-spined fungi that inhabit certain
 
 _Source: RT The Soul Reaver, p. 119_
 
+## High Provender
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 143 | — | Very Rare |
+
+### Description
+
+The nobility of the Imperium dine upon such delicacies as real, unprocessed meat from strange beasts, fruits won from death worlds at the cost of many lives, and exotic grains from private hydroponic gardens. Some intricate delicacies are created solely for the purpose of demonstrating great wealth, but no self-respecting noble would sink so low as to eat and drink the same rations as their servants—or, Emperor forbid, the filth that serfs and mid-hivers consume.
+
+_Source: RT Core Rulebook, p. 143_
+
 ## Holdfast
 
 | Source | Page | Cost | Availability |
@@ -480,25 +614,6 @@ Also known as Glob in the common Penopass hive-slang, Hyperexia is a refined che
 
 _Source: DH1 Book of Judgement, p. 71_
 
-## Injector
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 149 | — | 5 | Abundant |
-| OW Core Rulebook | 202 | 0.5 kg | — | Common |
-
-### Description
-
-Injectors can take many forms from cheap low-tech disposable syringes up to sophisticated hypo-sprays and even bio-attuned skin patches. An injector can hold a single dose of any drug, which a character may administer as a Full Action.
-
-_Source: DH1 Core Rulebook, p. 149_
-
-#### Only War
-
-Most specialised drugs require injectors. These can take many forms, from low-tech, disposable syringes up to sophisticated hypo-sprays. An injector can hold one dose of any drug, which a character may administer as a Half Action.
-
-_Source: OW Core Rulebook, p. 202_
-
 ## Karrikian Red-Eye
 
 | Source | Page | Cost | Availability |
@@ -510,6 +625,18 @@ _Source: OW Core Rulebook, p. 202_
 Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to Awareness tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inf lict -20 to all vision-based tests for that day.
 
 _Source: DH1 Book of Judgement, p. 71_
+
+## Kick
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 75 | Average |
+
+### Description
+
+A potent combination of neural accelerants and stimulants, Kick makes the user feel supercharged with energy. It is ideal for short-term assaults as the effects burn off rapidly inducing profound fatigue and listlessness for the next several hours. A single dose of Kick removes all Fatigue levels and provides immunity to Fatigue for 2d10 Rounds. Once it wears off, the user takes 1d5 levels of Fatigue.
+
+_Source: DH1 The Inquisitor's Handbook, p. 185_
 
 ## Leatherwort
 
@@ -540,6 +667,8 @@ _Source: DH1 The Radical's Handbook, p. 161_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 10 | Common |
+| RT Core Rulebook | 143 | — | — | Common |
+| OW Core Rulebook | 199 | – | — | Common |
 | DH2 Core Rulebook | 174 | — | — | Common |
 
 ### Description
@@ -547,6 +676,8 @@ _Source: DH1 The Radical's Handbook, p. 161_
 Lho-sticks are common with Imperial Guard troopers and many menial workers. Each rolled paper tube contains a scented, mildly narcotic (and addictive) plant-derived substance, which is then lit and the resulting smoke inhaled through the tube.
 
 _Source: DH1 Core Rulebook, p. 149_
+
+Same text in: RT Core Rulebook p. 143; OW Core Rulebook p. 200.
 
 #### Dark Heresy (2nd ed.)
 
@@ -584,32 +715,6 @@ A favourite of depraved princelings, Manic induces exactly the emotional state i
 
 _Source: BC Tome of Excess, p. 42_
 
-## Medi-kit
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook (as “Medikit”) | 149 | 2 kg | 150 | Common |
-| OW Core Rulebook | 202 | 2 kg | — | Common |
-| DH2 Core Rulebook | 179 | 2 kg | — | Common |
-
-### Description
-
-This is vital bit of equipment for any medic. A typical medikit contains various cataplasm patches, contraseptics and synthskin. A character that has a medikit at hand when using the Medicae skill gains a +20 bonus to their test. Medikits also come with 6 doses of stimm, which must be replaced separately when used.
-
-_Source: DH1 Core Rulebook, p. 149_
-
-#### Only War
-
-Small, compact, and reliable, medi-kits are essential gear for every Imperial Guard Squad. Each has a diagnostic cogitator complete with bio-scanner and probes, along with chemicals, drugs, and other means to treat a variety of injuries and ailments and grant a +20 to those using it in conjunction with the Medicae Skill. Advanced models include such items as tox wands, synth-skin applicators, and other aids usually available only to the wealthiest of the Imperial elite. These grant the +20 bonus to the Medicae Test even if the user does not possess the Medicae Skill, but weight an extra 3 kg and are Rare instead of Common.
-
-_Source: OW Core Rulebook, p. 203_
-
-#### Dark Heresy (2nd ed.)
-
-Medi-kits contain synth-skin patches, antiseptics, self-sealing bandages, pressure tourniquets, and other medical aids. A standard kit grants a +10 bonus to Medicae tests so long as the user possesses the Medicae skill. Advanced versions also contain tox wands, synth-skin spray, diagnostic cogitators, and additional high-quality supplies. These grant a +20 bonus to Medicae tests (whether or not the user possesses the Medicae skill) but weight an extra 3kg and are of Rare Availability instead of Common.
-
-_Source: DH2 Core Rulebook, p. 177_
-
 ## Medicus Ministorum
 
 | Source | Page | Wt | Availability |
@@ -621,6 +726,18 @@ _Source: DH2 Core Rulebook, p. 177_
 Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful Medicae Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
 
 _Source: RT faithandcoin, p. 97_
+
+## Medikit (Advanced)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 143 | 5 kg | Rare |
+
+### Description
+
+A practical item for vessels with no properly trained medicae support, these kits can be used by almost anyone. Each contains essential items such as sythetic skin spray, counterseptics, cast spray, toxin wands, and more, all with easy to follow instructions and built-in cogitators for diagnostic advice. This item grants a +20 bonus to Medicae skill Tests and can be used even if user does not have the skill.
+
+_Source: RT Core Rulebook, p. 143_
 
 ## Murder's Boon
 
@@ -651,6 +768,8 @@ _Source: RT The Soul Reaver, p. 119_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 285 | Rare |
+| RT Core Rulebook | 143 | — | — | Rare |
+| OW Core Rulebook | 199 | – | — | Rare |
 | DH2 Core Rulebook | 174 | — | — | Rare |
 
 ### Description
@@ -658,6 +777,18 @@ _Source: RT The Soul Reaver, p. 119_
 While prohibited and the subject of widespread crackdowns, obscura remains a widely used narcotic among many Imperial subjects. Smugglers can often make a good living importing and selling the drug to all classes of civilians and military personnel. Those taking obscura enter a dream-like state for 1d5 hours (if required to engage in combat consider them under the effects of a hallucinogen grenade (see page 136). Then for 1d10 hours after the effects wear off, they enter a deep depression, unless another dose of obscura is taken.
 
 _Source: DH1 Core Rulebook, p. 149_
+
+#### Rogue Trader
+
+Prohibited and the subject of widespread crackdowns, obscura remains a widely used narcotic among Imperial subjects.
+
+_Source: RT Core Rulebook, p. 143_
+
+#### Only War
+
+Though this drug is prohibited and the subject of widespread crackdowns in the ranks of the Imperial Guard, obscura remains a widely used narcotic among Imperial subjects. Smugglers can make a good living importing and selling the drug to all classes of civilians and military personnel. Obscura-users enter a dreamlike state for 1d5 hours (if required to engage in combat, consider them under the effects of a hallucinogen grenade). For 1d10 hours after the effects wear off, they enter a deep depression, unless another dose of obscura is taken.
+
+_Source: OW Core Rulebook, p. 200_
 
 #### Dark Heresy (2nd ed.)
 
@@ -684,11 +815,36 @@ _Source: DH2 Core Rulebook, p. 174_
 
 _Source: DH1 The Radical's Handbook, p. 161_
 
+## Raenka
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Scarce |
+
+### Description
+
+Raenka is a highly prized brandy made from fermented Ploin juice and crafted through careful distillation in used amasec barrels. On several feudal worlds, it is a main export and secures a great percentage of yearly revenues. Prized for its rich dark yellow hue and subtle bouquet, raenka connoisseurs eagerly watch for news each season on the stages of ageing and which areas are releasing their vintages. Many traders make a small but tidy profit carrying barrels by special request from fermentation yards to impatient buyers willing to circumvent the normal flow of the liqueur.
+
+_Source: RT intothestorm, p. 135_
+
+## Rainbow
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 75 | Rare |
+
+### Description
+
+A somewhat dangerous all-in-one injection covering almost anything that can be wrong with someone. It includes an anti-bacterial serum, a blood clotting agent, an allergen, poison and radiation antidote broad-band immune booster, vitamins, a white cell stimulator and a sedative. This much stimulation to the body’s system can also cause massive shock, but when faced with a life or death situation against an unknown ailment some medicae take the gamble. An application of this drug allows the patient to immediately re-roll any failed Tests to resist disease or toxins and automatically stops Blood Loss. However, users must also immediately succeed on a Toughness Test or take 1d5 points of Damage ignoring Armour and Toughness Bonus.
+
+_Source: DH1 The Inquisitor's Handbook, p. 185_
+
 ## Ration Pack
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook (as “Ration Packs”) | 149 | — | 10 | Plentiful |
+| RT Core Rulebook (as “Ration Packs”) | 143 | — | — | Ubiquitous |
 | DH2 Core Rulebook | 174 | 2 kg | — | Plentiful |
 
 ### Description
@@ -696,6 +852,8 @@ _Source: DH1 The Radical's Handbook, p. 161_
 Most food in the Imperium is packaged, processed and usually completely unrecognisable as anything edible. The quality of ration packs varies widely, from simple and poor fare such as corpse starch (CS) rations and cultured algae up to flavoured strips of grox meat and finest nutrislurry.
 
 _Source: DH1 Core Rulebook, p. 150_
+
+Same text in: RT Core Rulebook p. 143.
 
 #### Dark Heresy (2nd ed.)
 
@@ -714,6 +872,8 @@ _Source: DH2 Core Rulebook, p. 174_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 5 | Abundant |
+| RT Core Rulebook | 143 | — | — | Abundant |
+| OW Core Rulebook | 199 | – | — | Abundant |
 | DH2 Core Rulebook | 174 | — | — | Abundant |
 
 ### Description
@@ -721,6 +881,18 @@ _Source: DH2 Core Rulebook, p. 174_
 Recaf is a popular hot beverage, made from crushed and brewed leaves. The composition can vary from planet to planet, but most blends have a stimulant such as caffeine as a basic release agent.
 
 _Source: DH1 Core Rulebook, p. 150_
+
+#### Rogue Trader
+
+Recaf is a popular hot beverage, made from crushed and brewed leaves. The composition can vary from planet to planet, but most blends incorporate some form of stimulant such as caffeine or detoxified pharamoxine compounds.
+
+_Source: RT Core Rulebook, p. 143_
+
+#### Only War
+
+Recaf is a popular hot beverage that is made from crushed and brewed leaves. The composition can vary from planet to planet, but most blends incorporate some form of stimulant such as caffeine or detoxified pharamoxine compounds. The perfect companion for a sentry’s long watch at night.
+
+_Source: OW Core Rulebook, p. 200_
 
 #### Dark Heresy (2nd ed.)
 
@@ -768,9 +940,23 @@ _Source: DH1 Core Rulebook, p. 150_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT Core Rulebook | 143 | — | Very Rare |
+| OW Core Rulebook | 199 | – | Very Rare |
 | DH2 Core Rulebook | 174 | — | Very Rare |
 
 ### Description
+
+Sacred unguents blessed by the Omnissiah are much sought after for their mystical properties when applied to machines. If applied to a weapon (a Full Action) it becomes immune to Jamming (see Chapter IX: Playing the Game, page 249) for a number of shots equal to its clip size. If the weapon is Jammed and the unguent is then applied, it immediately unjams, but there is no further effect.
+
+_Source: RT Core Rulebook, p. 143_
+
+#### Only War
+
+Sacred unguents blessed by the Omnissiah are much sought after for their mystical properties when applied to machines. If applied to a weapon—which requires a Full Action—the weapon becomes immune to jamming (see page 255) for a number of shots equal to its Clip Size. If the unguent is applied to an already jammed weapon, it immediately unjams, but there is no further effect.
+
+_Source: OW Core Rulebook, p. 200_
+
+#### Dark Heresy (2nd ed.)
 
 Holy lubricating oils that have received the blessings of the Omnissiah, these liquids are highly sought after for their calming effect on recalcitrant machine spirits. If applied to a weapon— which requires a Full Action—the weapon becomes immune to jamming (see page 224) for a number of shots equal to its clip size. If the unguent is applied to an already jammed weapon, the jam immediately clears, but there is no further effect.
 
@@ -875,6 +1061,8 @@ _Source: DH1 Book of Judgement, p. 72_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 75 | Scarce |
+| RT Core Rulebook | 143 | — | — | Scarce |
+| OW Core Rulebook | 199 | – | — | Scarce |
 | DH2 Core Rulebook | 174 | — | — | Scarce |
 
 ### Description
@@ -882,6 +1070,8 @@ _Source: DH1 Book of Judgement, p. 72_
 Also know as onslaught, this drug heightens awareness and improves reaction time, literally speeding up the user but causing Fatigue and neural damage with prolonged use. Taking a dose increases the user’s Agility Bonus and Perception Bonus by 3 for 2d10 minutes. When the drug runs its course, the user must Test Toughness or take a –20 penalty to Agility Tests and Perception Tests for 1d5 hours.
 
 _Source: DH1 Core Rulebook, p. 150_
+
+Same text in: RT Core Rulebook p. 143; OW Core Rulebook p. 200.
 
 #### Dark Heresy (2nd ed.)
 
@@ -924,6 +1114,7 @@ _No description in source._
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 395 | Rare |
 | BC Tome of Excess | 42 | – | — | Very Rare |
+| OW Core Rulebook | 199 | – | — | Rare |
 | DH2 Core Rulebook | 174 | — | — | Rare |
 
 ### Description
@@ -938,6 +1129,12 @@ Spook is one of the more illegal drugs in the Imperium, for it allows the user t
 
 _Source: BC Tome of Excess, p. 43_
 
+#### Only War
+
+This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook, he must successfully make a Challenging (+0) Willpower Test or gain 1d5 Insanity Points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a Psychic Power from Table 6–22: Spook Effects (see descriptions in the chapter on Psychic Powers). The power lasts for 1d5 hours and the user makes all Focus Power Tests as if he has a Psy Rating of 1. If a character with a Psy Rating of 1 or more uses spook, he must make a Challenging (+0) Willpower Test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his Psy Rating for the next hour. However, add +25 to any rolls made on Table 7–2: Psychic Phenomena. Saying that foreign drugs such as spook are frowned upon is a grave understatement. Anyone caught with this drug
+
+_Source: OW Core Rulebook, p. 200_
+
 #### Dark Heresy (2nd ed.)
 
 A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from Table 5–16: Spook Effects (see descriptions in Chapter VI: Psychic Powers). The power lasts for 1d5 hours, and the user makes all Focus Power tests during this time as if he had a psy rating of 1. If a character with a psy rating of 1 or more uses spook, he must make a Challenging (+0) Willpower test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his psy rating for the next hour. However, add +25 to rolls he makes on Table 6–2: Psychic Phenomena (see page 196). Spook is Addictive, and depending on the setting, its mere possession can incur intense and even lethal punishment from local authorities.
@@ -951,11 +1148,25 @@ _Source: DH2 Core Rulebook, p. 175_
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
+## Spur
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Scarce |
+
+### Description
+
+A common drug for those who live by the sword, spur infuses the user with boundless energy until he feels ready to tackle any situation. The powerful stimulant increases reaction times
+
+_Source: RT intothestorm, p. 135_
+
 ## Stimm
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 20 | Average |
+| RT Core Rulebook | 143 | — | — | Average |
+| OW Core Rulebook | 199 | – | — | Average |
 | DH2 Core Rulebook | 174 | — | — | Average |
 
 ### Description
@@ -963,6 +1174,8 @@ _Source: DH2 Core Rulebook, p. 175_
 Stimm is a powerful drug that works to mask pain and drive fighters on when their bodies would otherwise give up. A dose of stimm lasts 3d10 Rounds. During this time a character ignores any negative effects to their Characteristics from Damage or Critical Damage and cannot be Stunned. When the stimm wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour.
 
 _Source: DH1 Core Rulebook, p. 150_
+
+Same text in: RT Core Rulebook p. 144; OW Core Rulebook p. 201.
 
 #### Dark Heresy (2nd ed.)
 
@@ -1001,6 +1214,32 @@ Sweetmeats are made from the harvested progenoid glands of captured loyalist Spa
 
 _Source: BC Tome of Excess, p. 43_
 
+## Synth-Skin
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | — | 50 | Average |
+
+### Description
+
+A thin foam sprayed over burned flesh wounds to staunch bleeding and promote new skin regeneration, synth-skin is commonly issued to troopers for their own battlefield dressings. An application of synth-skin, a Full Action, stops Blood Loss.
+
+_Source: DH1 The Inquisitor's Handbook, p. 185_
+
+## Thosophist's Philtre
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 143 | — | Very Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Excessive Drug Use** (RT Core Rulebook, p. 143): When the same drug is used too often, especially in a short period of time, there is a chance for it to have no effect. This represents an Explorer’s body building an immunity. If you use more than one dose of a drug within a 24 hour period you must make a Toughness Test for each use after the first, with a cumulative –20 penalty. Should you fail, the drug has no effect and further doses do not affect you for a full 24 hours.
+
 ## Tox-Mister
 
 | Source | Page | Wt | Availability |
@@ -1013,13 +1252,35 @@ A tiny device that vaguely resembles a hypo-spray unit, toxmisters convert liqui
 
 _Source: RT hostileacquisitions, p. 68_
 
+## Toxin Wands
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 185 | 0.2 kg | 100 | Scarce |
+
+### Description
+
+Easy to use by untrained personnel, toxin wands work to detect poisons and recommend counter-agents and immunisers. A character can use a toxin wand to determine whether or not someone has been poisoned or not by succeeding at a Challenging (+0) Perception Test or a Routine (+20) Medicae Test. Success by two or more degrees also grants enough information to identify an antidote (if one exists).
+
+_Source: DH1 The Inquisitor's Handbook, p. 185_
+
 ## Tranq
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT Core Rulebook | 143 | — | Abundant |
+| OW Core Rulebook | 199 | – | Abundant |
 | DH2 Core Rulebook | 174 | 1 kg | Abundant |
 
 ### Description
+
+The term “tranq” covers an array of artificial, alcoholic chemdistillates made by the low-hive masses of the Golgenna Reach. The techniques for producing tranq have been carried throughout the Calixis Sector by crew-scum, criminals, and Guardsmen. Drinking tranq numbs the body and mind, a very different feeling to being drunk on rotgut, amasec or other spirits. Though similar in end result, the effects of tranq are unpleasant, depressive, and an acquired taste.
+
+_Source: RT Core Rulebook, p. 144_
+
+Same text in: OW Core Rulebook p. 201.
+
+#### Dark Heresy (2nd ed.)
 
 The drug tranq covers an array of artificial, alcoholic chemdistillates brewed by underhive scum, criminals, and even Guardsmen desperate for respite from their wretched lots. It numbs the body and mind, which provides a very different feeling than being drunk on amasec, rotgut, or other spirits. Though similar in the end result, the effects of tranq are unpleasant, depressive, and require an acquired taste.
 
@@ -1046,6 +1307,30 @@ _No description in source._
 A cruel and savage toxin, Vitae Rebellion is a genetic serum of incredible potency created in the laboratories of The Sutured Helix and sold to Dark Eldar nobles on the Nexus of Shadows who desire a certain explosive flair to their kills. Vitae Rebellion aggressively transforms the biochemistry of its victims, transmogrifying critical fluids into chemicals and compounds that react violently with one another. The end result is gruesome and spectacular, as the victim detonates in a shower of mutated gore. A failed Toughness Test to resist Vitae Rebellion causes the target to suffer 2d10 Explosive Damage that ignores Armour but is reduced by the target’s Toughness Bonus as normal.
 
 _Source: RT The Soul Reaver, p. 119_
+
+## White Void
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Rare |
+
+### Description
+
+An addictive and illegal drug mostly found amid front line units entrenched in seemingly endless combat, White Void creates a beatific feeling of well being. Common methods of usage involve either sprinkling the powder onto damp lho sticks, or immersing the sticks in dissolved powder then smoking them once dry. Long-term usage slowly removes coloration from the eye, eventually leaving a small black dot surrounded by white. Users gain +20 WP for 1d10 minutes per dose. If used more than twice in a week long period, the user must make a Hard (–20) Willpower Test or become addicted, unable to fight his cravings and ingesting the drug on a daily basis.
+
+_Source: RT intothestorm, p. 135_
+
+## Wideawake
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 135 | — | Plentiful |
+
+### Description
+
+A simple drug made in numerous styles from many different ingredients, Wideawake acts to ward off feelings of drowsiness and keeps the user alert for many hours beyond his normal limit. While multiple doses will keep the user awake even longer, once the effects wear off the resulting collapse will last much longer and lead to feelings of listlessness for several days. Wideawake allows the user to stay awake and alert, ignoring one level of Fatigue for 1d5 hours. Additional doses prolong the affect, but do not counteract more than one Fatigue level. fter the drug wears off the user suffers an additional level of Fatigue.
+
+_Source: RT intothestorm, p. 135_
 
 ## Zumthorian Greyve
 

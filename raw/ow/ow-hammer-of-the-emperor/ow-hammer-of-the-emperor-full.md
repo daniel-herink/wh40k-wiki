@@ -4221,7 +4221,18 @@ A weapon with an extended magazine increases its Clip Size by half and increases
 
 Table 3–16: Weapon Upgrades
 
-Name Weight Availability Auxiliary Shotgun +2.0 kg Scarce Chain Attachment +3 kg Scarce Extended Magazine +3 kg Scarce Gun Carriage +25 kg Common Gun Shield +15 kg Common Grapnel Mounting +2 kg Scarce Spoor Targeter + 0.5 kg Very Rare Symbol of Sanctity + 0.2 kg Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Auxiliary Shotgun | +2.0 kg | Scarce |
+| Chain Attachment | +3 kg | Scarce |
+| Extended Magazine | +3 kg | Scarce |
+| Gun Carriage | +25 kg | Common |
+| Gun Shield | +15 kg | Common |
+| Grapnel Mounting | +2 kg | Scarce |
+| Spoor Targeter | + 0.5 kg | Very Rare |
+| Symbol of Sanctity | + 0.2 kg | Scarce |
 
 #### Gun Carriage
 
@@ -4303,7 +4314,13 @@ Though the practice is not officially sanctioned by the Departmento Munitorum, s
 
 Table 3–17: Unusual Ammunition
 
-Name Availability Envenomed Ammunition Scarce Solid Slugs Common Tracer Rounds Common
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Envenomed Ammunition | Scarce |
+| Solid Slugs | Common |
+| Tracer Rounds | Common |
 
 #### Solid Slugs
 
@@ -4359,9 +4376,15 @@ three or more Degrees of Failure, the collar explodes.
 
 Table 3–18: Clothing and Worn Gear
 
-Name Weight Availability Adeptus Astartes 0.1 kg Very Rare Bolt Casing
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Explosive Collar 0.5 kg Scarce Psychic Hood 2 kg Extremely Rare Vid-Relay 1 kg Average
+| Name | Wt | Availability |
+|---|---|---|
+| **Wargear and** |  |  |
+| Adeptus Astartes Bolt Casing | 0.1 kg | Very Rare |
+| Explosive Collar | 0.5 kg | Scarce |
+| Psychic Hood | 2 kg | Extremely Rare |
+| Vid-Relay | 1 kg | Average |
 
 #### Psychic Hood
 
@@ -4434,7 +4457,14 @@ he prevalence of cybernetics in the Imperial Guard varies wildly. Such technolog
 
 Table 3–20: Cybernetics
 
-Name Availability Inbuilt Blade Scarce Inbuilt Pistol Varies (see description)† Ocular Sight Extremely Rare Servo-Arm Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Inbuilt Blade | Scarce |
+| Inbuilt Pistol | Varies (see description)† |
+| Ocular Sight | Extremely Rare |
+| Servo-Arm | Very Rare |
 
 ## IMPLANT SYSTEMS
 

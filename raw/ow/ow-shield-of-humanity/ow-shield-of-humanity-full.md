@@ -4247,7 +4247,12 @@ Once a disconnected integrated weapon has been reconnected to a potentia coil it
 
 Table 3-13: Weapon Upgrades
 
-Name Weight Availability Integrated Weapon +0.5 kg Extremely Rare Components
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| **coil starts to wear them down.** |  |  |
+| Integrated Weapon Components | +0.5 kg | Extremely Rare |
 
 125
 
@@ -4405,7 +4410,25 @@ Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to t
 
 Table 3-16: Special Issue Ammunition
 
-Name Dam Pen Special Wt. Availability Penetrator Slug 1d10+3 I 4 Proven (4), Razor Sharp – Very Rare Explosive Slug 2d10 X 0 Blast (2) – Very Rare Flash Slug† – – Blast (5) – Very Rare Toxin Slug 1d10+1 2 Blast (1), Corrosive, Toxic (2) – Extremely Rare Manticore Missile 4d10+12 X 12 Blast (15+1d10), Concussive (5) 4000kg Rare Storm Eagle Rocket 6d10 X 4 Blast (10), Concussive (6) 4500kg Very Rare Sky Eagle Rocket 4d10+12 X 12 Proven (4) 4000kg Very Rare Heavy Frag Shell 3d10 X 5 Concussive (3), Blast (8) 3kg Common Heavy Minefield Shell 2d10 X 1 Blast (1) 3kg Rare Infernus Mortar Shell 2d10+4 E 2 Blast (8), Flame 3kg Rare Siege Shell † 2d10+6 X 10 Concussive (2), Blast (3) 3kg Very Rare † This ammunition has additional rules. See entry for details.
+† This ammunition has additional rules. See entry for details.
+
+<!-- table: ammunition (structured; see tables/*-tables.json) -->
+
+| Name | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|
+| Penetrator Slug | 1d10+3 I | 4 | Proven (4), Razor Sharp | – | Very Rare |
+| Explosive Slug | 2d10 X | 0 | Blast (2) | – | Very Rare |
+| Flash Slug† | – | – | Blast (5) | – | Very Rare |
+| Toxin Slug | 1d10+1 | 2 | Blast (1), Corrosive, Toxic (2) | – | Extremely Rare |
+| Manticore Missile | 4d10+12 X | 12 | Blast (15+1d10), Concussive (5) | 4000kg | Rare |
+| Storm Eagle Rocket | 6d10 X | 4 | Blast (10), Concussive (6) | 4500kg | Very Rare |
+| Sky Eagle Rocket | 4d10+12 X | 12 | Proven (4) | 4000kg | Very Rare |
+| Heavy Frag Shell | 3d10 X | 5 | Concussive (3), Blast (8) | 3kg | Common |
+| Heavy Minefield Shell | 2d10 X | 1 | Blast (1) | 3kg | Rare |
+| Infernus Mortar Shell | 2d10+4 E | 2 | Blast (8), Flame | 3kg | Rare |
+| Siege Shell † | 2d10+6 X | 10 | Concussive (2), Blast (3) | 3kg | Very Rare |
+
+† This ammunition has additional rules. See entry for details.
 
 #### Manticore Ammunition
 
@@ -4507,7 +4530,12 @@ The Lathe Worlds supply the Spinward Front with endless streams of weapons, tank
 
 Table 3-18: Cybernetics
 
-Name Availability Alatus-Pattern Jump Pack Extremely Rare Servo-Claw Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Alatus-Pattern Jump Pack | Extremely Rare |
+| Servo-Claw | Very Rare |
 
 #### Alatus-Pattern Jump Pack
 

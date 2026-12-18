@@ -1,0 +1,1301 @@
+---
+title: "Ammunition"
+slug: gear/ammunition
+type: gear-category
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1, rt, ow, dh2]
+tags: [gear, ammunition] 
+sources:
+  - "dh1/dh1-ascension"
+  - "dh2/dh2-enemies-beyond"
+  - "dh2/dh2-enemies-within"
+  - "ow/ow-core-rulebook"
+  - "ow/ow-hammer-of-the-emperor"
+  - "ow/ow-shield-of-humanity"
+  - "rt/rt-corerulebook"
+  - "rt/rt-faithandcoin"
+  - "rt/rt-hostileacquisitions"
+  - "rt/rt-intothestorm"
+---
+
+# Ammunition
+
+| Item | Lines |
+|---|---|
+| [Abyssal Bolts](#abyssal-bolts) | DH2 |
+| [Acid Shells](#acid-shells) | RT |
+| [Airtorch Canister](#airtorch-canister) | RT |
+| [Amputator Shell](#amputator-shell) | OW |
+| [Amputator Shells](#amputator-shells) | RT |
+| [Arrows/Quarrels](#arrows-quarrels) | RT, OW |
+| [Artillery](#artillery) | OW |
+| [Backpack Power Pack](#backpack-power-pack) | RT, OW |
+| [Bleeder Round](#bleeder-round) | OW |
+| [Bleeder Rounds](#bleeder-rounds) | RT |
+| [Bolt Shells](#bolt-shells) | RT, OW |
+| [Bullets](#bullets) | RT, OW |
+| [Capacitor Rounds](#capacitor-rounds) | RT |
+| [Cartridge](#cartridge) | OW |
+| [Charge Cell](#charge-cell) | OW |
+| [Charge Pack (basic)](#charge-pack-basic) | RT, OW |
+| [Charge Pack (heavy)](#charge-pack-heavy) | RT, OW |
+| [Charge Pack (pistol)](#charge-pack-pistol) | RT, OW |
+| [Dragonfire Bolts](#dragonfire-bolts) | RT |
+| [Dumdum Bullets](#dumdum-bullets) | RT, OW |
+| [Envenomed Ammunition](#envenomed-ammunition) | OW |
+| [Executioner Shotgun Shells](#executioner-shotgun-shells) | DH1 |
+| [Exitus Hellfire Rounds](#exitus-hellfire-rounds) | DH1 |
+| [Exitus Rounds](#exitus-rounds) | DH1 |
+| [Exitus Shield-Breaker Rounds](#exitus-shield-breaker-rounds) | DH1 |
+| [Exitus Turbo-Penetrator Rounds](#exitus-turbo-penetrator-rounds) | DH1 |
+| [Exotic](#exotic) | RT, OW |
+| [Expander Rounds](#expander-rounds) | RT, OW |
+| [Explosive Arrows/Quarrels](#explosive-arrows-quarrels) | RT, OW |
+| [Explosive Slug](#explosive-slug) | OW |
+| [Flash Slug](#flash-slug) | OW |
+| [Flechette Shells](#flechette-shells) | RT |
+| [Flechette Shells (Toxic)](#flechette-shells-toxic) | RT |
+| [Fuel (basic)](#fuel-basic) | RT, OW |
+| [Fuel (heavy)](#fuel-heavy) | RT, OW |
+| [Fuel (pistol)](#fuel-pistol) | RT, OW |
+| [Fyceline-tipped Rounds](#fyceline-tipped-rounds) | RT |
+| [Gas Rounds](#gas-rounds) | RT |
+| [Heavy Frag Shell](#heavy-frag-shell) | OW |
+| [Heavy Minefield Shell](#heavy-minefield-shell) | OW |
+| [Hellfire Bolts](#hellfire-bolts) | RT |
+| [High Explosive Rounds](#high-explosive-rounds) | RT |
+| [Hot-Shot Charge Pack](#hot-shot-charge-pack) | RT, OW |
+| [Incendiary Rounds](#incendiary-rounds) | RT |
+| [Inferno Shell](#inferno-shell) | OW |
+| [Inferno Shells](#inferno-shells) | RT |
+| [Infernus Mortar Shell](#infernus-mortar-shell) | OW |
+| [Kraken Rounds](#kraken-rounds) | RT |
+| [Man-Stopper Bullets](#man-stopper-bullets) | RT, OW |
+| [Manticore Missile](#manticore-missile) | OW |
+| [Melta Canister (basic)](#melta-canister-basic) | RT, OW |
+| [Melta Canister (heavy)](#melta-canister-heavy) | RT, OW |
+| [Melta Canister (pistol)](#melta-canister-pistol) | RT, OW |
+| [Micro-blast Needles](#micro-blast-needles) | RT |
+| [Microburst Flask](#microburst-flask) | RT |
+| [Nephium Fuel Tank](#nephium-fuel-tank) | RT |
+| [Nitidus Rounds](#nitidus-rounds) | DH2 |
+| [Organgrinder Rounds](#organgrinder-rounds) | RT |
+| [Penetrator Slug](#penetrator-slug) | OW |
+| [Plasma aseavy Fl k (h )](#plasma-aseavy-fl-k-h) | RT |
+| [Plasma Flask (basic)](#plasma-flask-basic) | RT, OW |
+| [Plasma Flask (heavy)](#plasma-flask-heavy) | OW |
+| [Plasma Flask (pistol)](#plasma-flask-pistol) | RT, OW |
+| [Psybolts](#psybolts) | DH2 |
+| [Psyflame](#psyflame) | DH2 |
+| [Purgatus Stake-Bolts](#purgatus-stake-bolts) | RT |
+| [Purgatus Stakes](#purgatus-stakes) | DH2 |
+| [Purity Bolts](#purity-bolts) | DH2 |
+| [Pyre Rounds](#pyre-rounds) | RT |
+| [Sanctified Ammunition](#sanctified-ammunition) | DH2 |
+| [Shells](#shells) | RT |
+| [Shot](#shot) | RT, OW |
+| [Shrieker Ammunition](#shrieker-ammunition) | RT |
+| [Siege Shell](#siege-shell) | OW |
+| [Silver Stakes](#silver-stakes) | DH2 |
+| [Sky Eagle Rocket](#sky-eagle-rocket) | OW |
+| [Snare Shells](#snare-shells) | RT |
+| [Solid Slugs](#solid-slugs) | RT, OW |
+| [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
+| [Stun Shells](#stun-shells) | RT |
+| [Tempest Bolt Shell](#tempest-bolt-shell) | OW |
+| [Theta-Pattern Concussion Bolts](#theta-pattern-concussion-bolts) | DH2 |
+| [Theta-Pattern Shock Bolts](#theta-pattern-shock-bolts) | DH2 |
+| [Toxic Shot](#toxic-shot) | RT |
+| [Toxin Slug](#toxin-slug) | OW |
+| [Toxin-saturated Promethium](#toxin-saturated-promethium) | RT |
+| [Tracer Rounds](#tracer-rounds) | OW |
+| [Tracer Shells](#tracer-shells) | RT |
+| [V engeance ouns R d](#v-engeance-ouns-r-d) | RT |
+| [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts) | DH2 |
+| [“Emperor's Wrath” Shard Bolts](#emperors-wrath-shard-bolts) | DH2 |
+| [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds) | DH2 |
+
+## Abyssal Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Enemies Beyond | 45 | Very Rare |
+
+### Description
+
+A refinement of the crude Abyssal Charge grenade, and used by only fearless Radicals, Abyssal Bolts use embedded shards of corrupted metal to shred not just the flesh, but also the soul. Effect: A weapon using this ammunition gains the Crippling (2) and Tainted quality, but loses the Reliable and/or Sanctified qualities (if the weapon has them). Used With: Bolt weapons, crossbows.
+
+_Source: DH2 Enemies Beyond, p. 45_
+
+## Acid Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Very Rare |
+
+### Description
+
+As the name suggests, these specialised shells contain vials of powerful acids, strong enough to eat through almost any material. Against armours they can dissolve deep into casings, greatly reducing any protection they might provide. Against exposed flesh they can melt tissue down to the bone in moments. Only extremely large-bore weapons can use these shells. Effects: Acid Shells cause 2d10 E Damage, 0 Penetration. If the target takes damage it suffers the same effects as being set on Fire. Each hit against an armoured target will reduce its AP value by 1 (down to a minimum of 0); any armour damaged in this way must be repaired to regain its effectiveness. Used With: Shotguns, pump-action shotguns, shotgun pistols, shotcannons, bolt pistols, and bolters.
+
+_Source: RT intothestorm, p. 129_
+
+## Airtorch Canister
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Extremely Rare |
+
+### Description
+
+Whilst regular melta weapons are known for the tight focus of the superheated blasts they generate, Airtorch ammunition allows them to burn even hotter in a barely-controlled reaction that can almost set the air itself on fire. Indeed, the heat is so intense that it generally overwhelms the barrel allowing the blast to escape in a wide swath. Effects: Airtorch canisters fire in a wide swath and gain the Scatter quality, but cause the weapon to suffer from the Overheating quality, as the heat is more than most melta weapons can withstand safely. The more rapid dispersal halves the weapon’s Range as well. Used With: Inferno pistols and meltaguns.
+
+_Source: RT intothestorm, p. 129_
+
+## Amputator Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 194 | Extremely Rare |
+
+### Description
+
+Filled with explosive micro-shrapnel, these bullets are designed to shear flesh and shatter bone, causing limbs to be blown away. Effects: Amputator Shells add 2 to the weapon’s Damage. Used With: Stub revolvers, stub automatics, shotguns (all types), sniper rifles, hand cannons, autopistols, and autoguns.
+
+_Source: OW Core Rulebook, p. 194_
+
+## Amputator Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Extremely Rare |
+
+### Description
+
+Filled with explosive micro-shrapnel, these bullets are designed to shear flesh and shatter bone, causing limbs to be blown away. Effects: Amputator Shells add 2 to the weapon’s Damage. Used With: Stub revolvers, stub automatics, shotguns (all types), hand cannons, autopistols, and autoguns.
+
+_Source: RT Core Rulebook, p. 137_
+
+## Arrows/Quarrels
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Common |
+| OW Core Rulebook | 193 | Common |
+
+### Description
+
+Arrows and quarrels come in a variety of shapes, sizes and materials ranging from crude wooden shafts with flint tips to steel darts with razor-sharp points. Used With: Bows, crossbows and hand bows.
+
+_Source: RT Core Rulebook, p. 136_
+
+Same text in: OW Core Rulebook p. 193.
+
+## Artillery
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 193 | Very Rare |
+
+### Description
+
+These massive shells are proprietary to the weapons with which they are associated. Individual rounds weigh at least twenty kilograms and often substantially more than that. These volatile shells may be extremely unstable and require careful and expert handling when loading and transporting. Used With: Any Vehicle-class cannon.
+
+_Source: OW Core Rulebook, p. 194_
+
+## Backpack Power Pack
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+| OW Core Rulebook | 193 | Rare |
+
+### Description
+
+_No description in source._
+
+## Bleeder Round
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 194 | Rare |
+
+### Description
+
+This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly. Effect: If a target takes Damage from Bleeder Rounds, it begins to gush blood. All subsequent attacks against the target deal +2 Damage until the end of combat. This effect does not stack with other Bleeder Rounds, and does not affect targets with the Daemonic or Machine Traits. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+
+_Source: OW Core Rulebook, p. 194_
+
+## Bleeder Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+
+### Description
+
+This ammunition is treated with toxins to prevent coagulation and keep wounds bleeding freely. These shells are designed to burst on penetration and spread the anti-coagulants quickly. Effect: Bleeder rounds add 3 to the weapon’s Damage against living ‘biological’ targets (targets with the Daemonic or Machine Traits do not suffer the additional Damage). Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+
+_Source: RT Core Rulebook, p. 137_
+
+## Bolt Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+| RT hostileacquisitions | 61 | Rare |
+| OW Core Rulebook | 193 | Rare |
+
+### Description
+
+The mass-reactive explosive bolt shell is among the deadliest kind of round in the Imperial arsenal. However the difficulty and cost of its manufacture restricts its use to all but the most wealthy or well connected. Used With: Bolt pistols, bolters, and heavy bolters.
+
+_Source: RT Core Rulebook, p. 137_
+
+Same text in: OW Core Rulebook p. 194.
+
+#### Rogue Trader
+
+Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.
+
+_Source: RT hostileacquisitions, p. 51_
+
+## Bullets
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Plentiful |
+| OW Core Rulebook | 193 | Plentiful |
+
+### Description
+
+Hard rounds are common for many weapons within the Imperium and vary greatly in calibre and design. Bullets from one kind of firearm cannot be used in another unless they are very similar in make. So for example you could use bullets bought for a stub revolver in a stub automatic, but not in an autogun. Used With: Autopistols, stub revolvers, stub automatics, hand cannons, autoguns, hunting rifles and heavy stubbers.
+
+_Source: RT Core Rulebook, p. 136_
+
+Same text in: OW Core Rulebook p. 193.
+
+## Capacitor Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Rare |
+
+### Description
+
+Intended to incapacitate rather than kill, capacitor rounds send a high voltage shock through their target. Frequently used by enforcers to put down riots among workers deemed too valuable for lethal measures, capacitor rounds have also found use among bounty hunters who desire to capture rather than kill their targets. Effects: Capacitor rounds grant a weapon the Shocking Quality and reduce its Damage by 4. Used With: Shotguns, bolt pistols, and bolters.
+
+_Source: RT faithandcoin, p. 93_
+
+## Cartridge
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 193 | Common |
+
+### Description
+
+Cartridges contain dozens of tiny balls and are designed to scatter over a wide area when fired, making them ideal for close-in work where accuracy is less important. Used With: Any shotgun.
+
+_Source: OW Core Rulebook, p. 193_
+
+## Charge Cell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 193 | Common |
+
+### Description
+
+Not every world within the Imperium maintains the capacity to generate a charge pack capable of releasing a limited charge at a time. Some must make do with individual cells that expend their entire capacity in a single rapid burst. These have sufficient energy for a single las shot and must be changed after every firing. Used With: Laslocks
+
+_Source: OW Core Rulebook, p. 193_
+
+## Charge Pack (basic)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Common |
+| OW Core Rulebook | 193 | Common |
+
+### Description
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
+
+_Source: RT Core Rulebook, p. 136 (described under “Charge Pack”)_
+
+Same text in: OW Core Rulebook p. 193.
+
+## Charge Pack (heavy)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+| OW Core Rulebook | 193 | Rare |
+
+### Description
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
+
+_Source: RT Core Rulebook, p. 136 (described under “Charge Pack”)_
+
+Same text in: OW Core Rulebook p. 193.
+
+## Charge Pack (pistol)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Common |
+| OW Core Rulebook | 193 | Common |
+
+### Description
+
+Charge packs are powerful batteries used almost exclusively by las weapons. The cost of a charge pack varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Laspistols, lascarbines, lasguns, long-las, MP lascannons.
+
+_Source: RT Core Rulebook, p. 136 (described under “Charge Pack”)_
+
+Same text in: OW Core Rulebook p. 193.
+
+## Dragonfire Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Very Rare |
+
+### Description
+
+Filled with superheated gas that explodes in a gout of flame, cover offers little protection from bolters spewing dragonfire rounds. While they are manufactured on several forge worlds in the segmentum, these bolts are still a rare commodity, sought after by Rogue Traders, militias, renegades, and pirates alike throughout the Koronus Expanse. Effects: Dragonfire bolts grant the weapon the Blast (2) Quality and reduce its Damage by 1. Any creature struck by a dragonfire bolt must make a Routine (+20) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook). Used With: Bolt pistols, bolters, and heavy bolters.
+
+_Source: RT faithandcoin, p. 93_
+
+## Dumdum Bullets
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 194 | Scarce |
+
+### Description
+
+These heavy blunt bullets are designed to cause maximum tissue damage and can tear apart soft targets, though they are less effective against armour. Effect: Dumdum bullets add 2 to the weapon’s Damage, however Armour Points count double against them. Used With: Stub revolvers, stub automatics, and hand cannons.
+
+_Source: RT Core Rulebook, p. 137_
+
+## Envenomed Ammunition
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Hammer of The Emperor | 124 | Scarce |
+
+### Description
+
+Though the practice is not officially sanctioned by the Departmento Munitorum, some Imperial Guard regiments find it effective to apply toxins or poisons to their weapons. While generally reserved for melee weapons, some regiments from feral worlds or death worlds apply venom from flora or fauna native to their home world to the ranged weapons utilised by their culture. Even some more “civilised” regiments have found this tactic effective for covert operations, where an envenomed arrow can incapacitate an enemy with almost complete silence and invisibility. To prepare such projectiles generally requires some expertise in chymistry, although Guardsmen hailing from death worlds often consider the application of poison to be a basic life skill. When preparing or wielding envenomed ammunition, a Guardsman must take great care, lest he inadvertently poison himself. Effect: The weapon gains the Toxic (2) Quality. Used with: Any Low-Tech ranged weapon.
+
+_Source: OW Hammer of The Emperor, p. 124_
+
+## Executioner Shotgun Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| DH1 Ascension | 148 | Very Rare |
+
+### Description
+
+These rare and specialised shells (whose use is often limited to the upper echelons such as Judges and important members of the Castigators and Mortiurges of the Adeptus Arbites) contain miniaturised propulsion and stabilisation systems allowing the shell to lock on and track its target. The mechanisms that achieve this are little understood and extremely hard to replicate, and so remain within the purview of those Magos- Munitorium that provide the Arbites with their sanctioned and ordained arms. Effects: The weapon loses the Scatter Quality, but adds +4 to its base Damage and +1 to its base Penetration. Ballistic Skill Tests for shots that miss at short or standard range may be re-rolled, and the defensive value of any cover for your target is ignored. When firing Executioner rounds, the weapon may not be used for Semi-Automatic or Automatic fire. Weapons: Shotgun, Pump Action Shotgun, Combat Shotgun.
+
+_Source: DH1 Ascension, p. 148_
+
+## Exitus Hellfire Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH1 Ascension | 148 | Near Unique |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+## Exitus Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH1 Ascension | 148 | Near Unique |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+## Exitus Shield-Breaker Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH1 Ascension | 148 | Unique |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+## Exitus Turbo-Penetrator Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH1 Ascension | 148 | Unique |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Exitus Ammunition** (DH1 Ascension, p. 148): All Exitus ammunition (including all special rounds) contain miniaturised cogitator targeting-spirits that make them nearly impossible to avoid. Any attempt to Dodge an attack from an Exitus rifle or pistol suffers a –20 penalty. Exitus rounds can also be programmed to self-destruct. The rounds are disintegrated, consumed as if destroyed by a virus, and leave no trace behind.
+
+## Exotic
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Very Rare |
+| OW Core Rulebook | 193 | Very Rare |
+
+### Description
+
+There are many kinds of weapons in the Imperium that use unusual types of ammunition, from the viscous gel of a webber to the finely crafted darts of a needle pistol. Used With: Needle pistols, needle rifles, and any other exotic ranged weapons.
+
+_Source: RT Core Rulebook, p. 137_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Expander Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 194 | Scarce |
+
+### Description
+
+Vicious and outlawed on some worlds, these dense shells are designed to shred open after impact, creating huge exit wounds. Effect: Shots fired with these rounds add 1 to both Damage and Penetration. Used With: Stub revolvers, stub automatics, autopistols, and autoguns.
+
+_Source: RT Core Rulebook, p. 137_
+
+## Explosive Arrows/Quarrels
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 194 | Scarce |
+
+### Description
+
+Explosive arrows and quarrels might be crudely tipped with shells, or treated with one of a variety of unstable alchemical compounds. Effects: Attacks are made with a –10 penalty, the weapon’s Damage type becomes Explosive, and the weapon loses the Primitive quality. Used With: Bows, crossbows, and hand bows.
+
+_Source: RT Core Rulebook, p. 137 (described under “Explosive Arrows and Quarrels”)_
+
+## Explosive Slug
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 2d10 X | 0 | Blast (2) | – | Very Rare |
+
+### Description
+
+Designed to explode on impact, explosive slugs mimic the effects of frag grenades, but over a much longer distance.
+
+_Source: OW Shield of Humanity, p. 129_
+
+## Flash Slug
+
+| Source | Page | Special | Wt | Availability |
+|---|---|---|---|---|
+| OW Shield of Humanity | 130 | Blast (5) | – | Very Rare |
+
+### Description
+
+Based on a similar concept to the explosive slug, the flash slug sends out a short pulse of blinding light and sparks, disorientating foes from afar. Hits from a flash slug do no damage, but cause everyone within 5 metres of the impact to Test for Blindness in the same way as a photon flash grenade. (see page 183 of the Only War Core Rulebook).
+
+_Source: OW Shield of Humanity, p. 129_
+
+### Table notes
+
+- † This ammunition has additional rules. See entry for details. (OW Shield of Humanity, p. 130)
+
+## Flechette Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Rare |
+
+### Description
+
+Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
+
+_Source: RT hostileacquisitions, p. 61_
+
+## Flechette Shells (Toxic)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Very Rare |
+
+### Description
+
+Rather than the conventional payload of dense metal shot, these shotgun shells instead contain bundles of fin-stabilised
+
+_Source: RT hostileacquisitions, p. 61 (described under “Flechette Shells”)_
+
+## Fuel (basic)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 193 | Scarce |
+
+### Description
+
+Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Hand flamers, flamers, and heavy flamers.
+
+_Source: RT Core Rulebook, p. 137 (described under “Fuel”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Fuel (heavy)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 193 | Scarce |
+
+### Description
+
+Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Hand flamers, flamers, and heavy flamers.
+
+_Source: RT Core Rulebook, p. 137 (described under “Fuel”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Fuel (pistol)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 193 | Scarce |
+
+### Description
+
+Flame weapons use liquid fuel, which can vary greatly in composition and quality from purest promethium to crude flammable alcohols. The cost of fuel varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Hand flamers, flamers, and heavy flamers.
+
+_Source: RT Core Rulebook, p. 137 (described under “Fuel”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Fyceline-tipped Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Very Rare |
+
+### Description
+
+Difficult to manufacture, these bullets contain a small quantity of Fyceline, an explosive commonly used by the Imperial Guard, and are designed to detonate upon impact with a target. On smaller weapons, the tiny quantities have only a minor effect, but on the largest weapons, the increased lethality is particularly noticeable. Effect: The weapon’s damage type is changed to Explosive, and the weapon gains a damage bonus determined by its Class. Pistol-class weapons gain no bonus, Basicclass weapons increase their damage by 1, and Heavy-class weapons increase their damage by 3. Used With: Autoguns, autopistols, hand cannons, heavy stubbers, naval pistols, stub automatics and stub revolvers.
+
+_Source: RT hostileacquisitions, p. 61_
+
+## Gas Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Special |
+
+### Description
+
+Replacing the conventional payload with a small capsule of compressed gas, these shells are designed to replicate the effects of larger gas grenades, allowing shotgun users to deploy debilitating or obscuring clouds of vapour at a distance without the need for a grenade launcher. The resultant clouds are smaller, as the shells can only contain a small quantity of gas. Effect: Instead of dealing normal damage, the shell’s effects are identical to those of Blind, Hallucinogen, Bloodfire, Choke, Stunner, Toxin or Scare grenades, though they only affect the target hit. Rules for Bloodfire, Choke, Stunner and Toxin grenades can be found in InTo The SToRm. Gas Rounds have the same Availability as the grenades whose effects they replicate. Used With: Shotguns (all kinds).
+
+_Source: RT hostileacquisitions, p. 61_
+
+## Heavy Frag Shell
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 3d10 X | 5 | Concussive (3), Blast (8) | 3 kg | Common |
+
+### Description
+
+The standard shell of the heavy mortar, the heavy frag shell lacks the punch of the bigger Earthshaker shell, but covers a much wider area than the standard frag shells used by regular mortars.
+
+_Source: OW Shield of Humanity, p. 130_
+
+## Heavy Minefield Shell
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 2d10 X | 1 | Blast (1) | 3 kg | Rare |
+
+### Description
+
+Most often used to block enemy infantry movement, heavy minefield shells scatter multiple sub-munitions across a wide area. The mines are hard to see and easily catch the unwary underfoot with lethal consequences. A heavy minefield shell creates a minefield 1d10 metres in diameter. This minefield remains in place until ten mines have exploded, or if the area is cleared by a minesweeper. Mine detonations cannot be Dodged unless the victim is aware he is in a minefield.
+
+_Source: OW Shield of Humanity, p. 130_
+
+## Hellfire Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Extremely Rare |
+
+### Description
+
+Created to combat threats far from the Koronus Expanse, hellfire rounds have proven their deadly effect on countless battlefields across the galaxy. Hellfire rounds are specially modified to replace the standard explosive shell with an extremely potent bio-acid capable of eating through flesh and bone with frightening efficiency. Effects: Hellfire bolts grant the weapon the Toxic Quality and reduce its Penetration by 2. However, so virulent are the poisons and bio-acids in the shell that targets suffer an additional –30 penalty to their Toughness Test to resist the weapon’s Toxic Quality. Used With: Bolt pistols, bolters, and heavy bolters.
+
+_Source: RT faithandcoin, p. 93_
+
+## High Explosive Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Scarce |
+
+### Description
+
+Replacing normal solid shot ammunition in autocannons, these shells are filled with high explosives that detonate on impact with a target. While not quite as effective as bolter rounds, high explosive rounds pack a serious punch. Effects: High explosive rounds change an autocannon’s Damage Type to Explosive, grant it the Blast (1) Quality, and reduce the weapon’s Penetration by 2. Used With: Autocannons.
+
+_Source: RT faithandcoin, p. 93_
+
+## Hot-Shot Charge Pack
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 194 | Scarce |
+
+### Description
+
+This is a powerful charge pack for a las weapon, favoured by snipers in some Imperial Guard regiments. Each hot-shot charge pack is good for only a single shot. Effects: A weapon using a hot-shot charge adds 1 to its Damage, rolls two dice for its Damage and picks the highest, and gains a Penetration of 4. However the weapon loses its Reliable special quality, and its clip is reduced to 1. Used With: Laspistols, lascarbines, lasguns, and long-las.
+
+_Source: RT Core Rulebook, p. 137_
+
+Same text in: OW Core Rulebook p. 195.
+
+## Incendiary Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Rare |
+
+### Description
+
+These rounds are tipped with tiny quantities of hot-burning material that ignites as they fly towards the target. The heat can cause serious burns on a target, igniting flammable materials. Effect: When loaded with incendiary rounds, the weapon’s damage type changes to Energy. Used With: Stub revolvers, stub automatics, hand cannons, autopistols, and autoguns.
+
+_Source: RT hostileacquisitions, p. 61_
+
+## Inferno Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 194 | Rare |
+
+### Description
+
+These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A weapon using inferno shells gains the Flame Quality. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
+
+_Source: OW Core Rulebook, p. 195_
+
+## Inferno Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+
+### Description
+
+These shells contain a volatile, clinging gel that ignites on contact with the target. Effects: A target hit by an inferno shell must make an Agility Test or catch on fire, in addition to suffering damage as normal. Used With: Shotguns, pump-action shotguns, combat shotguns, and all bolt weapons.
+
+_Source: RT Core Rulebook, p. 138_
+
+## Infernus Mortar Shell
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 2d10+4 E | 2 | Blast (8), Flame | 3 kg | Rare |
+
+### Description
+
+Much like the heavy frag shell, the infernus mortar shell lacks the punch of standard sized infernus shells, but the roaring inferno that follows is no less dangerous to lightly armoured infantry.
+
+_Source: OW Shield of Humanity, p. 130_
+
+## Kraken Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Extremely Rare |
+
+### Description
+
+With improved propellants and solid adamantine cores, kraken rounds are the first choice to crack even the thickest armour or toughest hide. Kraken bolts and penetrator rounds are produced by several foundries in the Calixis Sector, and though their use is outlawed on most “civilised” worlds, they are in demand beyond the Maw. Effects: Kraken bolts and penetrator rounds increase the weapon’s Penetration by 4 but reduce its Damage by 1. Used With: Any Solid Projectile or Bolt weapon.
+
+_Source: RT faithandcoin, p. 94 (described under “Kraken Bolts and Penetrator Rounds”)_
+
+## Man-Stopper Bullets
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Scarce |
+| OW Core Rulebook | 194 | Scarce |
+
+### Description
+
+These densely tipped bullets are designed to punch through armour. Effects: A weapon using man-stopper rounds increases its Penetration to 3. Used With: Stub revolvers, stub automatics, hand cannons, hunting rifles, autopistols, and autoguns.
+
+_Source: RT Core Rulebook, p. 138_
+
+## Manticore Missile
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 4d10+12 X | 12 | Blast (15+1d10), Concussive (5) | 4000 kg | Rare |
+
+### Description
+
+Easily the most common type of warhead used by the Manticore, the standard manticore missile has an enormous blast radius and can tear infantry and heavy vehicles apart with ease.
+
+_Source: OW Shield of Humanity, p. 130_
+
+## Melta Canister (basic)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Very Rare |
+| OW Core Rulebook | 193 | Very Rare |
+
+### Description
+
+Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols, meltaguns, and multi-meltas.
+
+_Source: RT Core Rulebook, p. 137 (described under “Melta Canister”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Melta Canister (heavy)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Very Rare |
+| OW Core Rulebook | 193 | Very Rare |
+
+### Description
+
+Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols, meltaguns, and multi-meltas.
+
+_Source: RT Core Rulebook, p. 137 (described under “Melta Canister”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Melta Canister (pistol)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Very Rare |
+| OW Core Rulebook | 193 | Very Rare |
+
+### Description
+
+Meltaguns use specially refined chemicals injected into highly pressurised canisters. The cost of a melta canister varies depending on the class of the weapon. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Inferno pistols, meltaguns, and multi-meltas.
+
+_Source: RT Core Rulebook, p. 137 (described under “Melta Canister”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Micro-blast Needles
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Extremely Rare |
+
+### Description
+
+An exceedingly rare creation, these tiny needles contain miniature explosive charges, which detonate a split second after they embed themselves in the target’s flesh. Some assassins prefer the explosive impact of these needles to the toxic payload of conventional needles, particularly against more resilient targets that may not be as easily felled by envenomed darts. Effect: When loaded with micro-blast needles, a Dartcaster, Needle Pistol, or Needle Rifle loses the Toxic quality, but increases its damage by 4, changes the damage type to Explosive, and gains the Tearing quality. Used With: Dartcasters, Needle Pistols and Needle Rifles.
+
+_Source: RT hostileacquisitions, p. 61_
+
+## Microburst Flask
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Extremely Rare |
+
+### Description
+
+Filled with much higher concentrations of heavy ions, Microburst flasks allow a plasma weapon to fire smaller but denser bursts at farther ranges and with greater armour penetration. Microburst plasmas are cooler, however, but many users prefer it this way, given the normal thermal temperament of the weapon. Effects: Plasma weapons using Microburst ammo add -2 Damage, +2 Penetration and +10 metres to the weapon’s Range but cannot be fired in Maximal Mode. Using microburst ammo keeps the weapon from Overheating as well. Flasks add 1kg to the weapon weight. Used With: Plasma pistols and plasma guns.
+
+_Source: RT intothestorm, p. 129_
+
+## Nephium Fuel Tank
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Very Rare |
+
+### Description
+
+Flame weapons use liquid fuel, commonly promethium. When promethium is laced with encapsulated nephium motes, a potent secondary ignition takes place a few seconds after the promethium is lit. Few groups make use of this knowledge,
+
+_Source: RT intothestorm, p. 129_
+
+## Nitidus Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Enemies Beyond | 45 | Very Rare |
+
+### Description
+
+Made in secret by a number of Askellian Tech-Priests with hidden ties to the Ordo Malleus, these shotgun shells contain small, Warp-attuned crystals that burst into a bright sphere of light on impact, creating a psychic vacuum that is anathema to psykers and Daemons alike. Effect: When a psyker suffers damage from this weapon, he must make a Difficult (–10) Willpower test or be Stunned for a number of rounds equal to his degrees of failure. When a target with the Warp Instability trait suffers damage from this weapon, it must immediately test for Instability with a –10 penalty. Used With: Combat shotguns, shotguns.
+
+_Source: DH2 Enemies Beyond, p. 45_
+
+## Organgrinder Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Extremely Rare |
+
+### Description
+
+Where most ammunition types are designed to either kill or subdue, organgrinder shells are designed for a lingering, excruciatingly painful death. If the round penetrates into the flesh, spiralled ridges emerge and the shell slowly twists its way through the body, slicing tissue and bone in a pulp of viscera. There are rumours that this horrific ammunition was an attempt to recreate an actual xenos round, and those who have seen organgrinder shells in action know they are not in a hurry to meet anything that they might be patterned after. Effects: These shells do damage equal to the weapon’s regular damage. If the target takes Damage from this shell, after reduction for Armour and Toughness Bonus, he must make a Toughness Test with a -10 penalty for every point of Damage taken. Success means the shell has either failed or is not powerful enough to cause further injury. Failure deals an immediate 2d5 points of Rending Damage to the victim with no reduction from Armour or Toughness Bonus. Used With: Hand cannons, heavy stubbers, and any Bolt weapons.
+
+_Source: RT intothestorm, p. 129_
+
+## Penetrator Slug
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 1d10+3 I | 4 | Proven (4), Razor Sharp | – | Very Rare |
+
+### Description
+
+Designed to punch through personal armour with ease, penetrator slugs are perfect for taking out single targets of high value such as officers, artillery crew and specialist troops.
+
+_Source: OW Shield of Humanity, p. 129_
+
+## Plasma aseavy Fl k (h )
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | V ery are R |
+
+### Description
+
+_No description in source._
+
+## Plasma Flask (basic)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+| OW Core Rulebook | 193 | Rare |
+
+### Description
+
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+
+_Source: RT Core Rulebook, p. 137 (described under “Plasma flask”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Plasma Flask (heavy)
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 193 | Very Rare |
+
+### Description
+
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+
+_Source: OW Core Rulebook, p. 194 (described under “Plasma Flask”)_
+
+## Plasma Flask (pistol)
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Rare |
+| OW Core Rulebook | 193 | Rare |
+
+### Description
+
+Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
+
+_Source: RT Core Rulebook, p. 137 (described under “Plasma flask”)_
+
+Same text in: OW Core Rulebook p. 194.
+
+## Psybolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Enemies Beyond | 45 | Extremely Rare |
+
+### Description
+
+Psybolts lack the potency of true psycannon ammunition, but can still blast lesser Daemons to pieces with a few well-placed hits. Effect: The weapon using this ammunition gains the Daemonbane and Sanctified qualities, ignores all protective benefits granted by psychic powers, and inflicts +1 damage for every point of the user’s psy rating. Used With: Bolt weapons.
+
+_Source: DH2 Enemies Beyond, p. 45_
+
+## Psyflame
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Enemies Beyond | 45 | Very Rare |
+
+### Description
+
+Manufactured in a similar manner to the fuel that powers the Ordo Malleus incinerator, psyflame ammunition allows Daemon hunters to upgrade even basic flamers for anti-Daemon work. Effect: A weapon using this ammunition gains the Sanctified quality and ignores any protective benefits granted by psychic powers. Targets in its area of effect suffer a penalty to the Agility test to avoid it equal to 5 times the psyker’s psy rating. Used With: Flame weapons.
+
+_Source: DH2 Enemies Beyond, p. 45_
+
+## Purgatus Stake-Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Extremely Rare |
+
+### Description
+
+These long stakes are crafted from a silver-adamantium alloy and etched with prayers and invocations that are anathema to the witch and the Daemon alike. The barbed, diamantine tip of the stake breaks open upon impact and releases a well of holy water and sacred oils lethal to creatures bound to the Empyrean. Effects: Purgatus stake-bolts grant the weapon the Sanctified Quality. Further, whenever a Psyker or Warp entity is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower Test. If it fails, it immediately rolls on Table 6–3: Perils of the Warp and applies the result to itself (see page 161 of the ROGUE TRADER Core Rulebook). Used With: Crossbows.
+
+_Source: RT faithandcoin, p. 94_
+
+## Purgatus Stakes
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Extremely Rare |
+
+### Description
+
+Designed speciically for the Purgatus Crossbow, each handcrafted stake features runes and wards that afect the Immaterium on a fundamental level. Effect: A weapon using Purgatus stakes gains the Sanctiied quality. Further, whenever a target with eithe the Psyker or Daemon trait is struck by a Purgatus stake-bolt, it must make a Challenging (+0) Willpower test. If it fails, it must immediately roll on Table 6–2: Psychic Phenomena (see page 197 of the DARK HERESY Core Rulebook). Used With: Purgatus Crossbow only.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## Purity Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+
+### Description
+
+Peculiar and ornate crossbow bolts rumoured to originate outside the Askellon Sector, these arcane devices contain a small haywire generator that activates on impact. Effect: A weapon using purity bolts gains the Haywire (2) quality. Used With: Crossbows.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## Pyre Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | Near Unique |
+
+### Description
+
+Bullets with a core created from the powdered bones of a nameless saint and with casings inscribed with words of detestation and abjuration of the witch, pyre rounds are incredibly rare shells created expressly for killing psykers. When a pyre round strikes a Warp-dabbler, it immolates the target, burning it alive in the flames of its own heresy. Effects: Pyre rounds grant the weapon the Cleansing Fire and Sanctified Qualities. Further, whenever a psyker is struck by a shot from the weapon, the psyker automatically counts as failing the Willpower Test from its Cleansing Fire Quality to avoid catching fire with 1d5 Degrees of Failure. Whenever the psyker attempts to use a Psychic Technique while ignited this way, he suffers an additional 1d10 Energy Damage, ignoring Armour and Toughness Bonus. Used With: Any Solid Projectile weapon.
+
+_Source: RT faithandcoin, p. 94_
+
+## Sanctified Ammunition
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Rare |
+
+### Description
+
+This specialised ammunition covers a broad spectrum of types, often handmade. Examples include shells laced with psychoconductive ilaments, promethium puriied through blessings and infusions of sacred oils, and arrowheads covered in microscopic etchings of warding and devotion. Effect: A weapon using this type of fuel or ammunition gains the Sanctiied quality. Used With: Bows, Crossbows, Flame, Solid Projectile weapons.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Common |
+
+### Description
+
+Shells contain dozens of tiny balls and are designed to scatter over a wide area when fired, making them ideal for close-in work where accuracy is less important. Used With: Any shotgun.
+
+_Source: RT Core Rulebook, p. 136_
+
+## Shot
+
+| Source | Page | Availability |
+|---|---|---|
+| RT Core Rulebook | 136 | Common |
+| OW Core Rulebook | 193 | Common |
+
+### Description
+
+Shot is solid lead or stone balls and a powder charge used in primitive blackpowder weapons. Used With: Flintlock pistol and musket.
+
+_Source: RT Core Rulebook, p. 136_
+
+Same text in: OW Core Rulebook p. 193.
+
+## Shrieker Ammunition
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Unique |
+
+### Description
+
+These barbed crystalline discs are hollow and filled with a virulent genetic toxin that turns a victim’s biochemistry against itself explosively. The ammunition gets its name from the harrowing noise the discs produce as air is dragged into the poison reservoir to replace the toxin as it floods into the target’s body. The toxin subverts the victim’s genetics, defiling tissues and causing organs to fail spectacularly. The resultant damage often causes the victim to detonate, spraying tainted blood and viscera everywhere—something quite distressing for his allies. Effect: The shot is considered to have the Toxic quality, with the following change: if the Toughness Test is failed, the weapon deals 3d10 Explosive damage. When using Shrieker Ammunition, all RoFs of the weapon (except single shot) are halved (so RoF –/–/6 would become –/–/3) Used With: Shuriken Cannons.
+
+_Source: RT hostileacquisitions, p. 62_
+
+## Siege Shell
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 2d10+6 X | 10 | Concussive (2), Blast (3) | 3 kg | Very Rare |
+
+### Description
+
+A shell unique to the griffon, the siege shell contains a specialised fuse that detonates only after it has punctured the hard exterior of an enemy fortification or building. This makes the round excellent at destroying bunkers, but limits its use against standard targets. When fired at buildings or other fortifications the siege shell increases its Penetration to 20 and inflicts an extra 2d10 Damage.
+
+_Source: OW Shield of Humanity, p. 130_
+
+### Table notes
+
+- † This ammunition has additional rules. See entry for details. (OW Shield of Humanity, p. 130)
+
+## Silver Stakes
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+
+### Description
+
+Not nearly as potent as Purgatus stakes, these bolts still make a mockery of those who gain strength from the Warp. Effect: A weapon using silver stakes gains the Sanctiied quality and inlicts an additional 1d10 damage against targets with the Daemonic or Psyker trait. Used With: Crossbows.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## Sky Eagle Rocket
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 4d10+12 X | 12 | Proven (4) | 4000 kg | Very Rare |
+
+### Description
+
+Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the Indirect (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.
+
+_Source: OW Shield of Humanity, p. 130_
+
+## Snare Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Rare |
+
+### Description
+
+These shells contain a fluid similar to that used in webber weapons, and on impact explode in a mass of ensnaring sticky filaments. Contact with air causes them to solidify, making it almost impossible for the target to escape. While not as capable as a proper web gun, snare shells are a handy accessory for any shotgun user as no extra training is needed to use them. Effects: Snare Shells decrease the weapon’s base damage by 2, but give the weapon the Snare Quality. Used With: Shotguns, pump-action shotguns, shotgun pistols, and shotcannons.
+
+_Source: RT intothestorm, p. 129_
+
+## Solid Slugs
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Common |
+| OW Hammer of The Emperor | 124 | Common |
+
+### Description
+
+Perhaps the most common alternate form of shotgun ammunition, a solid slug is literally just a solid lump of dense metal. While not quite as devastating at extremely close ranges, the slugs pack a considerable punch and are more effective at longer ranges than the normal cloud of shot. Effect: Shotguns loaded with solid slugs lose the Scatter quality, and increase Damage by 1 and Pen by 2. Used With: Shotguns (all kinds).
+
+_Source: RT hostileacquisitions, p. 62_
+
+#### Only War
+
+Solid slug rounds replace the scattershot of standard shotgun cartridges with a solid lead round, giving up spread for improved damage against both armour and flesh. Effect: A shotgun loaded with slug rounds increases its Damage by +1 and Penetration by +2. It loses the Scatter Quality. Used with: Any shotgun.
+
+_Source: OW Hammer of The Emperor, p. 124_
+
+## Storm Eagle Rocket
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 6d10 X | 4 | Blast (10), Concussive (6) | 4500 kg | Very Rare |
+
+### Description
+
+A slightly longer rocket that is gaining popularity among Spinward Front artillery crews stationed on worlds with heavy Ork populations, the Storm Eagle Rocket deploys multiple smaller warheads that lack the penetrative capabilities of the standard missiles but more than make up for it with their explosive yield. Once the final hit location for a Storm Eagle rocket is determined, the Guardsman that fired it should scatter 1d5 additional hits 2d10 metres away from the initial hit. Once the location of every hit has been determined resolve Damage as normal.
+
+_Source: OW Shield of Humanity, p. 130_
+
+## Stun Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Scarce |
+
+### Description
+
+Used by some enforcers, Arbitrators, bounty hunters and game hunters to subdue targets rather than kill them, these shells contain a small, single-use shock generator connected to a collection of sharp metal prongs. The shell discharges into an enemy struck, expending its entire charge in one go. Effect: Shotguns loaded with stun shells lose the Scatter quality, but gain the Shocking quality. Used With: Shotguns (all kinds).
+
+_Source: RT hostileacquisitions, p. 62_
+
+## Tempest Bolt Shell
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Core Rulebook | 194 | Near Unique |
+
+### Description
+
+Tempest bolt shells are perhaps the rarest variety, manufactured only in the temples of Mars. They contain a powerful miniaturised plasma-shock generator that releases a pulse of electromagnetic and thermal energy as the shell detonates. They are particularly effective against machine targets, but obtaining them from the Machine Cult is a nigh-impossible task. Effect: Change the weapon’s Damage class to Energy and the weapon gains the Shock Quality. The weapon adds 3 Damage when used against a target with the Machine Trait. Used With: Bolt pistols, boltguns, and heavy bolters.
+
+_Source: OW Core Rulebook, p. 195_
+
+## Theta-Pattern Concussion Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+
+### Description
+
+Rediscovered by the eccentric and outspoken Tech-Priest Magos Dahnnic Rhom, these bolts contain a proximity sensor that explodes a fraction of a second before impact. This detonation creates a micro-singularity that sends a concussive wave of unrelenting force in all directions. Effect: A weapon using this ammunition gains the Blast (5) and Concussive (5) qualities. Additionally, anyone within the blast radius must pass a Hard (–20) Strength test or be thrown 1d5 metres away from the centre of the blast and knocked Prone. Used With: Crossbows.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## Theta-Pattern Shock Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Very Rare |
+
+### Description
+
+Another attempt by the Tech-Adepts of Core Theta to marry more advanced technology with the primitive nature of crossbows, these bolts embed several micro-electrical capacitors within a tungsten tip, creating a non-lethal charge designed to incapacitate anything up to a grox in size. Effect: A weapon using shock bolts gains the Shocking quality. In addition, if the target fails its Toughness test from the Shocking efect by three or more degrees, it becomes Unconscious instead of Stunned for a number of rounds equal to his degrees of failure.. Used With: Crossbows.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## Toxic Shot
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Scarce |
+
+### Description
+
+Some feudal cultures have the unpleasant habit of preparing sho t with vermin poison, de adly spores, or worse. Many travellers in the Expanse adopt this practice with more modern weaponry, with horrifying results. Of course, utilising such dangerous substances can be just as risky to the wielder. Effects: The weapon gains the Toxic special quality. If the weapon ever jams, the wielder takes 1d5 damage, ignoring Armour and Toughness. Used With: Any Solid Projectile and Flame Weapons.
+
+_Source: RT intothestorm, p. 129_
+
+## Toxin Slug
+
+| Source | Page | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| OW Shield of Humanity | 130 | 1d10+1 | 2 | Blast (1), Corrosive, Toxic (2) | – | Extremely Rare |
+
+### Description
+
+Hard to manufacture and even harder to aim, toxin slugs sacrifice range due to their heavy construction. However the brutal effects of even a single slug make the sacrifice worthwhile. Toxin slugs halve the range of the Longshot, and gain no benefit from the Accurate Quality.
+
+_Source: OW Shield of Humanity, p. 129_
+
+## Toxin-saturated Promethium
+
+| Source | Page | Availability |
+|---|---|---|
+| RT hostileacquisitions | 61 | Rare |
+
+### Description
+
+Dangerous toxic chemicals are mixed with weapons-grade promethium, intended to burn off and produce noxious fumes when a weapon filled with such fuel fires. These fumes are often as deadly as the flames themselves. Flamers loaded with this fuel are frequently used to scour the lower decks of starships of the vermin that often come to infest them, but they are commonly turned against enemies by ruthless armsmen and pirates. Effect: Flame weapons loaded with this fuel gain the Toxic quality. Used With: All Flame weapons.
+
+_Source: RT hostileacquisitions, p. 62_
+
+## Tracer Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| OW Hammer of The Emperor | 124 | Common |
+
+### Description
+
+Tracer rounds are anointed with a pyrotechnic alchemical compound during construction, so that they burn brightly and visibly in flight, to allow for aiming corrections. Tracer rounds are usually interspersed with regular ammo, with every fourth or fifth round being a tracer. As a side effect of its luminescence, a tracer round can ignite highly combustible materials, and so certain precautions should be observed when firing them. Effect: When making a Full-Auto Attack, the character scores an additional number of Degrees of Success equal to one half of the initial Degrees of Success, rounding up. If a Player Character’s Comrade is equipped with tracer rounds, he adds an additional +5 to Ballistic Skill Tests when using the Ranged Volley Order (for a total of +10). At Point Blank Range, tracer rounds gain the Flame Quality. At the GM’s discretion, tracers may have a chance of igniting inflammable materials at longer ranges, as well. Used with: Any Solid Projectile weapon.
+
+_Source: OW Hammer of The Emperor, p. 124_
+
+## Tracer Shells
+
+| Source | Page | Availability |
+|---|---|---|
+| RT intothestorm | 129 | Average |
+
+### Description
+
+Many heavy weapon teams favour special rounds designed to brightly flare once projected from their gun, the better to guide their aim when firing long, sustained bursts. Effects: The user gains a +5 to Ballistic Skill Tests when firing the weapon on Full Auto. On a turn where the user has fired Tracer Shells, all subsequent Ballistic Skill Tests made to hit the user in fog, mist, shadow, smoke, and darkness also gain a +5 as the user gives away his position. Used With: Any Solid Projectile and Bolt weapons.
+
+_Source: RT intothestorm, p. 130_
+
+## V engeance ouns R d
+
+| Source | Page | Availability |
+|---|---|---|
+| RT faithandcoin | 93 | V ery are R |
+
+### Description
+
+_No description in source._
+
+## “Emperor's Light” Thermal Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Rare |
+
+### Description
+
+Although rare on feudal worlds, armoured vehicles are common throughout the Imperium. This ammunition attempts to solve the inefectiveness of low-tech weapons against armour by itting small melta charges and magnetic clamps to the front of crossbow bolts. The results are dangerous anti-tank rounds, but ones that sufer from inaccuracy due to weight. Effect: A weapon using thermal bolts loses the Primitive and Accurate qualities (if it has them), but gains +1d10 Energy damage, penetration 6, and the Melta and Inaccurate qualities. These bolts weigh twice as much as regular crossbow bolts. Used With: Crossbows.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 47_
+
+## “Emperor's Wrath” Shard Bolts
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Scarce |
+
+### Description
+
+A cruel device intended to cause maximum lingering damage, a shard bolt is made of a brittle metal that breaks apart after penetration. These shards twist further into the victim’s lesh and are excruciating to remove. Effect: A weapon using shard bolt ammunition gains the Crippling (2) quality. Used With: Crossbows.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
+
+## “Heretic's Match” Incendiary Rounds
+
+| Source | Page | Availability |
+|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 48 | Scarce |
+
+### Description
+
+These ungainly shells and arrowheads are illed with promethium or other highly incendiary materials, and ignite with immolating ire on impact. Few heretics can withstand this fury of the righteous made manifest. Effect: A weapon using this ammunition gains the Flame and Unreliable qualities, and loses the Blast quality (if it had it). Used With: Bows, Crossbows, Shotguns.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_

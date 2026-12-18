@@ -5422,8 +5422,6 @@ The Adeptus Mechanicus makes extensive use of artificial psycho-viral infection 
 
 Table 5–6: Forge World Gear
 
-Holo-Projector 3,000 40kg Scarce Hyper-Density Penetrators 100ea — Rare Isotropic Fuel Rods 5,000 10kg Average Lathe Blade 2,500+ — Very Rare Opus Machina 1,500 0.5kg Tech-Priest Only Greater 12,000 0.5kg Tech-Priest Only Tempest Bolt Shells 250ea — Very Rare The Tears of the Dragon 6,000 — Very Rare
-
 <!-- table: gear (structured; see tables/*-tables.json) -->
 
 | Name | Cost | Wt | Availability |
@@ -5431,6 +5429,14 @@ Holo-Projector 3,000 40kg Scarce Hyper-Density Penetrators 100ea — Rare Isotro
 | **Cogitator** |  |  |  |
 | Emplaced 4,000+ 100kg+ Personal | 750 | 1.5kg | Average Average |
 | Grey Device | 500 | 3kg | Rare |
+| Holo-Projector | 3,000 | 40kg | Scarce |
+| Hyper-Density Penetrators | 100ea | — | Rare |
+| Isotropic Fuel Rods | 5,000 | 10kg | Average |
+| Lathe Blade | 2,500+ | — | Very Rare |
+| Opus Machina | 1,500 | 0.5kg | Tech-Priest |
+| Greater | 12,000 | Only 0.5kg | Tech-Priest |
+| Tempest Bolt Shells | 250ea | Only — | Very Rare |
+| The Tears of the Dragon | 6,000 | — | Very Rare |
 
 <!-- page 150 -->
 
@@ -6489,17 +6495,15 @@ Petrochem-based liquid fuel, promethium is the jelly-like substance used to powe
 
 Table 6–2: War Zone Explosives
 
-Name Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Det-Cord and Tape 20 1kg Common
-
-Fyceline 70 1kg Average
-
-Limpet Mine 55 3kg Scarce
-
-Melta Bomb 100 4kg Rare
-
-Promethium 60 1kg Scarce
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Det-Cord and Tape | 20 | 1kg | Common |
+| Fyceline | 70 | 1kg | Average |
+| Limpet Mine | 55 | 3kg | Scarce |
+| Melta Bomb | 100 | 4kg | Rare |
+| Promethium | 60 | 1kg | Scarce |
 
 ## Weapon Upgrades
 
@@ -6770,17 +6774,16 @@ Another civilian relief item, these parchments can be airdropped into cities or 
 
 Table 6–7: War Zone Battlefield Rations
 
-Name Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Civilian Relief Rations 2 0.5kg Plentiful
-
-Combat Ration Pack 2 1kg Plentiful
-
-Daily Prayers 1 – Average
-
-Emergency Rations 10 1kg Average
-
-Long Duration Ration Pack 5 1kg Common
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| **Weapon/Gear Storage** |  |  |  |
+| Civilian Relief Rations | 2 | 0.5kg | Plentiful |
+| Combat Ration Pack | 2 | 1kg | Plentiful |
+| Daily Prayers | 1 | – | Average |
+| Emergency Rations | 10 | 1kg | Average |
+| Long Duration Ration Pack | 5 | 1kg | Common |
 
 #### Emergency Rations
 
@@ -6840,23 +6843,19 @@ Table 6–8: War Zone Drugs &
 
 Medical Gear
 
-Name Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-† Cast Spray 55 — Scarce
-
-† Counterseptic Drugs 25 — Common
-
-† Ghostfire Extract 300 — Very Rare
-
-† Halo 100 — Common
-
-† Kick 75 — Average
-
-† Rainbow 75 — Rare
-
-† Synth-Skin 50 — Average
-
-Toxin Wands 100 0.2kg Scarce
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| **as he bleeds through his pores.** |  |  |  |
+| Cast Spray† | 55 | — | Scarce |
+| Counterseptic Drugs† | 25 | — | Common |
+| Ghostfire Extract† | 300 | — | Very Rare |
+| Halo† | 100 | — | Common |
+| Kick† | 75 | — | Average |
+| Rainbow† | 75 | — | Rare |
+| Synth-Skin† | 50 | — | Average |
+| Toxin Wands | 100 | 0.2kg | Scarce |
 
 † Cost indicates 1 dose for drugs.
 
@@ -7169,21 +7168,18 @@ Long used by the masters of the Black Ships to control their harvest of charges,
 
 Table 9–5: An Inquisitorial Miscellany
 
-Name Wt Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Black Grimoire 1kg 2,500 Very Rare (Ordo Xenos only)
-
-Cherubim — 3,000 Rare
-
-Drusine Incense 0.5kg 100ea Rare
-
-Thurible 5kg 500 Rare
-
-Excruciator 2kg 10,000 Rare
-
-Icon of Holy Wrath 10kg — Issued Only
-
-Torpor (Drug) — 500ea Very Rare
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| **judgement is at hand.** |  |  |  |
+| Black Grimoire | 1kg | 2,500 (Ordo Xenos only) | Very Rare |
+| Cherubim | — | 3,000 | Rare |
+| Drusine Incense | 0.5kg 100ea |  | Rare |
+| Thurible | 5kg | 500 | Rare |
+| Excruciator | 2kg | 10,000 | Rare |
+| Icon of Holy Wrath | 10kg | — | Issued Only |
+| Torpor (Drug) | — | 500ea | Very Rare |
 
 <!-- page 196 -->
 

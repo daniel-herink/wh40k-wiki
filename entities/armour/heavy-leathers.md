@@ -8,6 +8,7 @@ lines: [dh1, ow, dh2]
 tags: [armour, line-dh1, line-ow, line-dh2, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
+  - "dh1/dh1-game-master-s-kit p41"
   - "ow/ow-core-rulebook p196"
   - "dh2/dh2-core-rulebook p168"
 ---
@@ -19,6 +20,7 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Arms, Body, Legs | 2 | 7 kg | 100 | Common |
+| DH1 Game Master's Kit | 41 | Arms, Body, Legs | 2 | — | — | — |
 | OW Core Rulebook | 196 | Arms, Body | 1 | 5 kg | — | Common |
 | DH2 Core Rulebook | 168 | Arms, Body | 1 | 5 kg | — | Common |
 

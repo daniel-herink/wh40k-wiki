@@ -1269,6 +1269,97 @@
    "chars": 1252
   },
   {
+   "table": 21,
+   "row": 2,
+   "name": "Holo-Projector",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": "exact",
+   "page": 148,
+   "heading": "Holo-Projector",
+   "text": "Cased in brass, crawling with chrome-sheathed cables and hissing steam, a holo-projector is a feature common to the briefing rooms of the various arms of the Adepta. The rituals of constructing and maintaining these devices are some of the most ancient and sacred. The flickering cone of blue-tinged imagery it projects is the product of muttered prayers and burning tapers. A holo-projector can be linked to a cogitator or other data feed.",
+   "chars": 440
+  },
+  {
+   "table": 21,
+   "row": 3,
+   "name": "Hyper-Density Penetrators",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": null
+  },
+  {
+   "table": 21,
+   "row": 4,
+   "name": "Isotropic Fuel Rods",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": "exact",
+   "page": 148,
+   "heading": "Isotropic Fuel Rods",
+   "text": "A basic building block of Imperium technology, and truly a surviving wonder of the High Dark Age, these metre-long metal rods contain a concentrated liquid metal storage medium capable of holding vast quantities of energy. A single fully-charged rod is able to power a small settlement or entire hab-block for several weeks. The technology to create isotropic fuel rods is a jealously guarded Mechanicus secret, and the rods themselves are highly valuable commodities.",
+   "chars": 468
+  },
+  {
+   "table": 21,
+   "row": 5,
+   "name": "Lathe Blade",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": null,
+   "category_heading": "Lathe Blade (Weapon Upgrade)",
+   "category_page": 148,
+   "category_text": "The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons. 147"
+  },
+  {
+   "table": 21,
+   "row": 6,
+   "name": "Opus Machina",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": "exact",
+   "page": 149,
+   "heading": "Opus Machina",
+   "text": "One of the ancient names given to the skull and cog wheel symbol of the Adeptus Mechanicus, the Opus Machina is known throughout the Imperium and is as sacred to the servants of the Omnissiah as is the Aquila is to the Ecclesiarchy. The versions presented here are no simple symbols, but contain broadcasted code-ciphers and data-djinn to proclaim their master’s worth to those that are pure enough to hear. As long as the character knows how to employ it properly— that is, has the Common Lore (Machine Cult) skill—the bearer of this symbol gains a +10 bonus on all Fellowship Tests concerning tech-priests and followers of the Machine God.",
+   "chars": 641
+  },
+  {
+   "table": 21,
+   "row": 7,
+   "name": "Greater",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": null
+  },
+  {
+   "table": 21,
+   "row": 8,
+   "name": "Tempest Bolt Shells",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": null
+  },
+  {
+   "table": 21,
+   "row": 9,
+   "name": "The Tears of the Dragon",
+   "kind": "gear",
+   "table_page": 149,
+   "section": "Cogitator",
+   "match": "exact",
+   "page": 149,
+   "heading": "The Tears of the Dragon",
+   "text": "The Adeptus Mechanicus makes extensive use of artificial psycho-viral infection to condition the minds of their servants via the use of so-called meme-viruses. The Tears of the Dragon is the name of one such rare and hazardous agent, used most often on the elite Skitarii Centurions. Once infected, the subject falls into a deathly fever, and is confronted with pre-programmed visions and sense-recordings of the worst horrors the Mechanicus have encountered in its long history. Those that survive this meme-virus fever with their minds intact have conquered fear and the frailties of human sanity. After infection, the subject must succeed on a Difficult (–10) Willpower Test or gain 1d10+10 Insanity Points. A successful Test grants the character the Fearless talent but permanently reduces his Fellowship by 1d10 points.",
+   "chars": 824
+  },
+  {
    "table": 22,
    "row": 0,
    "name": "Environmental Body Glove",
@@ -2233,6 +2324,63 @@
   {
    "table": 35,
    "row": 0,
+   "name": "Det-Cord and Tape",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 35,
+   "row": 1,
+   "name": "Fyceline",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "page": 179,
+   "heading": "Fyceline",
+   "text": "A chemical used in many standard Imperial explosives, it is mined from rare ores and its production often becomes the primary tithe for many planets. Refined fyceline can be used to fashion crude explosives. Fyceline explosives inflict 1d10+5 X Damage for every kilogram used in their construction and have a blast radius of five times their weight in kilograms.",
+   "chars": 362
+  },
+  {
+   "table": 35,
+   "row": 2,
+   "name": "Limpet Mine",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 35,
+   "row": 3,
+   "name": "Melta Bomb",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "page": 179,
+   "heading": "Melta Bomb",
+   "text": "Designed to be manually fixed to their target with mag-adhesives, melta bombs detonate with a charge of intense heat similar in effect to a melta weapon, and are ideal for destroying bulkheads, vehicle hulls and other heavily armoured targets. Imperial melta bombs are roughly domed in shape but heavy and unwieldy and not designed to be thrown. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.",
+   "chars": 514
+  },
+  {
+   "table": 35,
+   "row": 4,
+   "name": "Promethium",
+   "kind": "gear",
+   "table_page": 179,
+   "section": null,
+   "match": "exact",
+   "page": 179,
+   "heading": "Promethium",
+   "text": "Petrochem-based liquid fuel, promethium is the jelly-like substance used to power flamer weapons. It can also be used to create anti-personnel explosives and bombs as it is highly flammable. Promethium explosives inflict 2d10 E Damage for every kilogram used in their construction and have a blast radius of four times their weight in kilograms. In addition, anyone caught in the radius of a promethium explosion must make an Agility Test or catch on fire.",
+   "chars": 456
+  },
+  {
+   "table": 36,
+   "row": 0,
    "name": "Duplus Ammo Clips",
    "kind": "gear",
    "table_page": 180,
@@ -2240,7 +2388,7 @@
    "match": null
   },
   {
-   "table": 35,
+   "table": 36,
    "row": 1,
    "name": "Forearm Weapon Mounting",
    "kind": "gear",
@@ -2253,7 +2401,7 @@
    "chars": 393
   },
   {
-   "table": 35,
+   "table": 36,
    "row": 2,
    "name": "Hellgun Capacitor 50/full clip",
    "kind": "gear",
@@ -2262,7 +2410,7 @@
    "match": null
   },
   {
-   "table": 35,
+   "table": 36,
    "row": 3,
    "name": "Targeter",
    "kind": "gear",
@@ -2275,7 +2423,7 @@
    "chars": 482
   },
   {
-   "table": 35,
+   "table": 36,
    "row": 4,
    "name": "Tripod and Bipods",
    "kind": "gear",
@@ -2288,7 +2436,7 @@
    "chars": 569
   },
   {
-   "table": 36,
+   "table": 37,
    "row": 0,
    "name": "Power Fist†",
    "kind": "weapon-thrown-or-grenade",
@@ -2301,7 +2449,7 @@
    "chars": 649
   },
   {
-   "table": 36,
+   "table": 37,
    "row": 1,
    "name": "Power Longsword††",
    "kind": "weapon-thrown-or-grenade",
@@ -2310,7 +2458,7 @@
    "match": null
   },
   {
-   "table": 37,
+   "table": 38,
    "row": 0,
    "name": "Combat Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -2323,7 +2471,7 @@
    "chars": 246
   },
   {
-   "table": 37,
+   "table": 38,
    "row": 1,
    "name": "Guard Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -2336,7 +2484,7 @@
    "chars": 538
   },
   {
-   "table": 37,
+   "table": 38,
    "row": 2,
    "name": "Trophy Knife†",
    "kind": "weapon-thrown-or-grenade",
@@ -2349,7 +2497,7 @@
    "chars": 352
   },
   {
-   "table": 38,
+   "table": 39,
    "row": 0,
    "name": "Windrider Carapace",
    "kind": "armour",
@@ -2362,7 +2510,7 @@
    "chars": 324
   },
   {
-   "table": 38,
+   "table": 39,
    "row": 1,
    "name": "Flak Greatcoat",
    "kind": "armour",
@@ -2375,7 +2523,7 @@
    "chars": 226
   },
   {
-   "table": 38,
+   "table": 39,
    "row": 2,
    "name": "Lidhl Power Armour",
    "kind": "armour",
@@ -2384,7 +2532,7 @@
    "match": null
   },
   {
-   "table": 38,
+   "table": 39,
    "row": 3,
    "name": "Refractor Field†",
    "kind": "armour",
@@ -2397,7 +2545,7 @@
    "chars": 544
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 0,
    "name": "The 9-70 Entrenching Tool",
    "kind": "gear",
@@ -2413,7 +2561,7 @@
    "category_text": "Used mostly to fill sandbags, this small folding shovel is durable and handy for a variety of other duties such as ditch and grave digging. It also serves as a nasty improvised weapon."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 1,
    "name": "Backpack or Field Sack",
    "kind": "gear",
@@ -2426,7 +2574,7 @@
    "chars": 174
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 2,
    "name": "Bedroll",
    "kind": "gear",
@@ -2439,7 +2587,7 @@
    "chars": 188
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 3,
    "name": "Compass/Orienting Device",
    "kind": "gear",
@@ -2452,7 +2600,7 @@
    "chars": 160
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 4,
    "name": "Dog Tags",
    "kind": "gear",
@@ -2465,7 +2613,7 @@
    "chars": 164
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 5,
    "name": "Hostile Weather Gear",
    "kind": "gear",
@@ -2481,7 +2629,7 @@
    "category_text": "Depending on the battlefield, additional items such as tent liners, heating bricks, sunscreen, extra blankets, insect repellent, heavy gloves, greatcoats or parkas, filtration plugs, rad pills and more can be issued."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 6,
    "name": "The Imperial Infantryman’s Uplifting Primer",
    "kind": "gear",
@@ -2494,7 +2642,7 @@
    "chars": 443
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 7,
    "name": "Infantry Lamp Pack",
    "kind": "gear",
@@ -2507,7 +2655,7 @@
    "chars": 287
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 8,
    "name": "Mess Kit",
    "kind": "gear",
@@ -2523,7 +2671,7 @@
    "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 9,
    "name": "Personal Grooming Kit",
    "kind": "gear",
@@ -2539,7 +2687,7 @@
    "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 10,
    "name": "Sandbags",
    "kind": "gear",
@@ -2552,7 +2700,7 @@
    "chars": 144
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 11,
    "name": "Tent",
    "kind": "gear",
@@ -2565,7 +2713,7 @@
    "chars": 147
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 12,
    "name": "Tool Kit",
    "kind": "gear",
@@ -2581,7 +2729,7 @@
    "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 13,
    "name": "Uniform",
    "kind": "gear",
@@ -2594,7 +2742,7 @@
    "chars": 671
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 14,
    "name": "Weapon/Gear Storage",
    "kind": "gear",
@@ -2610,7 +2758,7 @@
    "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 15,
    "name": "Weapon Maintenance Kit",
    "kind": "gear",
@@ -2622,7 +2770,7 @@
    "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
   },
   {
-   "table": 39,
+   "table": 40,
    "row": 16,
    "name": "Whistle",
    "kind": "gear",
@@ -2635,7 +2783,179 @@
    "chars": 294
   },
   {
-   "table": 40,
+   "table": 41,
+   "row": 0,
+   "name": "Civilian Relief Rations",
+   "kind": "gear",
+   "table_page": 184,
+   "section": "Weapon/Gear Storage",
+   "match": null,
+   "category_heading": "Weapon/Gear Storage",
+   "category_page": 184,
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+  },
+  {
+   "table": 41,
+   "row": 1,
+   "name": "Combat Ration Pack",
+   "kind": "gear",
+   "table_page": 184,
+   "section": "Weapon/Gear Storage",
+   "match": "exact",
+   "page": 184,
+   "heading": "Combat Ration Pack",
+   "text": "Each metallic pouch contains foodstuffs for one complete meal (including vitamin supplements) along with salt and water puri-tabs, a protein bar and minor medical supplies. No cooking is required but most troops either use open flames, squad hexamine stoves or their tank armour to heat them where possible. These packs are more or less sufficient to keep a soldier fighting, albeit flavourless (or worse bad tasting) and unappealing for extended use.",
+   "chars": 451,
+   "category_heading": "Weapon/Gear Storage",
+   "category_page": 184,
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+  },
+  {
+   "table": 41,
+   "row": 2,
+   "name": "Daily Prayers",
+   "kind": "gear",
+   "table_page": 184,
+   "section": "Weapon/Gear Storage",
+   "match": "exact",
+   "page": 184,
+   "heading": "Daily Prayers",
+   "text": "Another civilian relief item, these parchments can be airdropped into cities or even rolled up and fired from grenades or mortars. Each contains inspirational addresses to maintain spiritual wellbeing and morale. Each is also heavily imprinted with nutrients— chewed they can sustain physical well-being as well.",
+   "chars": 312,
+   "category_heading": "Weapon/Gear Storage",
+   "category_page": 184,
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+  },
+  {
+   "table": 41,
+   "row": 3,
+   "name": "Emergency Rations",
+   "kind": "gear",
+   "table_page": 184,
+   "section": "Weapon/Gear Storage",
+   "match": "exact",
+   "page": 184,
+   "heading": "Emergency Rations",
+   "text": "Just a step above relief rations, these are generally stowed in tanks or aircraft to supplement individual packs. When a unit must wait for relief or rescue, they can stretch daily packs into weeks of sustenance.",
+   "chars": 212,
+   "category_heading": "Weapon/Gear Storage",
+   "category_page": 184,
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+  },
+  {
+   "table": 41,
+   "row": 4,
+   "name": "Long Duration Ration Pack",
+   "kind": "gear",
+   "table_page": 184,
+   "section": "Weapon/Gear Storage",
+   "match": "exact",
+   "page": 184,
+   "heading": "Long Duration Ration Pack",
+   "text": "Much the same as a regular pack, but includes higher-energy items for troopers conducting forced marches or intense activities away from central command. 183",
+   "chars": 157,
+   "category_heading": "Weapon/Gear Storage",
+   "category_page": 184,
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+  },
+  {
+   "table": 42,
+   "row": 0,
+   "name": "Cast Spray†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": "exact",
+   "page": 185,
+   "heading": "Cast Spray",
+   "text": "A variation of synth-skin, cast spray forms a tough rigid coating over broken limbs so the trooper can be more easily transported. The temporary cast has coagulants and counterseptic drugs laced into the material to help fight Blood Loss and infection (reduces Difficulty of Medicae Test to stop Blood Loss by one-step).",
+   "chars": 320
+  },
+  {
+   "table": 42,
+   "row": 1,
+   "name": "Counterseptic Drugs†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": null
+  },
+  {
+   "table": 42,
+   "row": 2,
+   "name": "Ghostfire Extract†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": null
+  },
+  {
+   "table": 42,
+   "row": 3,
+   "name": "Halo†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": "exact",
+   "page": 185,
+   "heading": "Halo",
+   "text": "Commonly given to Penal Legionnaries, Halo creates a compliant state suitable for combat prisoner indoctrination. Users can be better readied and even made enthusiastic to meet their coming fate on the battlefield. Other heavily stressed troopers use it to forcibly induce a calmer frame of mind. A dose of Halo adds +10 on all tests to resist Fear and Pinning, but reduces Perception by -10, effects lasts for 1d10 hours.",
+   "chars": 422
+  },
+  {
+   "table": 42,
+   "row": 4,
+   "name": "Kick†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": "exact",
+   "page": 185,
+   "heading": "Kick",
+   "text": "A potent combination of neural accelerants and stimulants, Kick makes the user feel supercharged with energy. It is ideal for short-term assaults as the effects burn off rapidly inducing profound fatigue and listlessness for the next several hours. A single dose of Kick removes all Fatigue levels and provides immunity to Fatigue for 2d10 Rounds. Once it wears off, the user takes 1d5 levels of Fatigue.",
+   "chars": 404
+  },
+  {
+   "table": 42,
+   "row": 5,
+   "name": "Rainbow†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": "exact",
+   "page": 185,
+   "heading": "Rainbow",
+   "text": "A somewhat dangerous all-in-one injection covering almost anything that can be wrong with someone. It includes an anti-bacterial serum, a blood clotting agent, an allergen, poison and radiation antidote broad-band immune booster, vitamins, a white cell stimulator and a sedative. This much stimulation to the body’s system can also cause massive shock, but when faced with a life or death situation against an unknown ailment some medicae take the gamble. An application of this drug allows the patient to immediately re-roll any failed Tests to resist disease or toxins and automatically stops Blood Loss. However, users must also immediately succeed on a Toughness Test or take 1d5 points of Damage ignoring Armour and Toughness Bonus.",
+   "chars": 737
+  },
+  {
+   "table": 42,
+   "row": 6,
+   "name": "Synth-Skin†",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": "exact",
+   "page": 185,
+   "heading": "Synth-Skin",
+   "text": "A thin foam sprayed over burned flesh wounds to staunch bleeding and promote new skin regeneration, synth-skin is commonly issued to troopers for their own battlefield dressings. An application of synth-skin, a Full Action, stops Blood Loss.",
+   "chars": 241
+  },
+  {
+   "table": 42,
+   "row": 7,
+   "name": "Toxin Wands",
+   "kind": "gear",
+   "table_page": 185,
+   "section": "as he bleeds through his pores.",
+   "match": "exact",
+   "page": 185,
+   "heading": "Toxin Wands",
+   "text": "Easy to use by untrained personnel, toxin wands work to detect poisons and recommend counter-agents and immunisers. A character can use a toxin wand to determine whether or not someone has been poisoned or not by succeeding at a Challenging (+0) Perception Test or a Routine (+20) Medicae Test. Success by two or more degrees also grants enough information to identify an antidote (if one exists).",
+   "chars": 397
+  },
+  {
+   "table": 43,
    "row": 0,
    "name": "Catechist",
    "kind": "weapon-ranged",
@@ -2644,7 +2964,7 @@
    "match": null
   },
   {
-   "table": 40,
+   "table": 43,
    "row": 1,
    "name": "Sacristan Bolter",
    "kind": "weapon-ranged",
@@ -2653,7 +2973,7 @@
    "match": null
   },
   {
-   "table": 41,
+   "table": 44,
    "row": 0,
    "name": "Eviscerator†",
    "kind": "weapon-thrown-or-grenade",
@@ -2666,7 +2986,7 @@
    "chars": 855
   },
   {
-   "table": 42,
+   "table": 45,
    "row": 0,
    "name": "Witch Lance Melee or",
    "kind": "weapon-thrown-or-grenade",
@@ -2675,7 +2995,7 @@
    "match": null
   },
   {
-   "table": 43,
+   "table": 46,
    "row": 0,
    "name": "Force Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -2687,7 +3007,7 @@
    "category_text": "Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5."
   },
   {
-   "table": 43,
+   "table": 46,
    "row": 1,
    "name": "Force Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -2699,7 +3019,7 @@
    "category_text": "Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5."
   },
   {
-   "table": 43,
+   "table": 46,
    "row": 2,
    "name": "Force Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -2711,7 +3031,7 @@
    "category_text": "Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5."
   },
   {
-   "table": 44,
+   "table": 47,
    "row": 0,
    "name": "Hexagramatic Wards",
    "kind": "armour",
@@ -2724,7 +3044,7 @@
    "chars": 763
   },
   {
-   "table": 44,
+   "table": 47,
    "row": 1,
    "name": "Rosarius†",
    "kind": "armour",
@@ -2737,7 +3057,7 @@
    "chars": 604
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 0,
    "name": "Blessed Ammunition",
    "kind": "gear",
@@ -2750,7 +3070,7 @@
    "chars": 880
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 1,
    "name": "Null Box",
    "kind": "gear",
@@ -2763,7 +3083,7 @@
    "chars": 946
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 2,
    "name": "Amulet",
    "kind": "gear",
@@ -2775,7 +3095,7 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 3,
    "name": "Implant",
    "kind": "gear",
@@ -2787,7 +3107,7 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 4,
    "name": "Psy-Tracker",
    "kind": "gear",
@@ -2803,7 +3123,7 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 5,
    "name": "Psycannon Bolts",
    "kind": "gear",
@@ -2819,7 +3139,7 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 45,
+   "table": 48,
    "row": 6,
    "name": "Sanctified Weapon",
    "kind": "gear",
@@ -2835,7 +3155,90 @@
    "category_text": "Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them)."
   },
   {
-   "table": 46,
+   "table": 49,
+   "row": 0,
+   "name": "Black Grimoire",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": null
+  },
+  {
+   "table": 49,
+   "row": 1,
+   "name": "Cherubim",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": "exact",
+   "page": 193,
+   "heading": "Cherubim",
+   "text": "The bio-constructs known as Cherubim are of uncertain origin, but they are one of the few permitted examples of such biosculpted homunculi allowed within the Imperium. Taking the form most commonly resembling that of somewhat corpulent and unwholesome looking genderless children, they are also often implanted with augmetic feathery wings (and a grav generator) allowing limited flight. Cherubim are not truly alive at all and their synthesised, bloodless and waxen flesh needs neither to eat nor sleep and is fed from their internal power-cell. They are controlled by an augmented cortex and nervous system usually harvested from some lesser creature such as a simian, bird, swine or felid, and implanted with a set of programmed commands that allows them to perform some simple task such as copying text, fetching and carrying small items or tirelessly singing the Emperor’s praises with augmetic vocal cords. Outside the rarefied noble houses and Imperial hierarchy (most notably the Ecclesiarchy) where they are used, most citizens view Cherubim with a degree of distaste and superstitious fear. This is not entirely without cause as it is a matter of record that in rare instances Cherubim have been known to “devolve” allowing some corrupted and mangled version of their organic cortex to take over their behaviour with unpleasant consequences.",
+   "chars": 1351
+  },
+  {
+   "table": 49,
+   "row": 2,
+   "name": "Drusine Incense",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": "exact",
+   "page": 194,
+   "heading": "Drusine Incense",
+   "text": "Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes. 193",
+   "chars": 1018
+  },
+  {
+   "table": 49,
+   "row": 3,
+   "name": "Thurible",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": null
+  },
+  {
+   "table": 49,
+   "row": 4,
+   "name": "Excruciator",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": "exact",
+   "page": 195,
+   "heading": "Excruciator",
+   "text": "The contrary to popular reputation, the Inquisition frowns on crude physical coercion and torture, finding information extracted by such methods to be ultimately flawed and utterly unreliable, not to mention often entirely inadequate against those whose minds and bodies have been given over to dark forces. However, when direct interrogation is called for in extremis and more thorough methods (such as psychic probing) are unavailable, devices that induce mental discomfort, terror and illusory agonies though neural and chemical manipulation without uneedful injury are employed. The most common (and mobile) of these devices are known as excruciators, and consist of a variety of long monofilament induction needles and auto injectors linked to a control unit and a specially modified medicae auspex. Using such a device requires a about an hour to set up on a subject (who must be restrained) and can only be employed by a character with both the Medicae and Tech-Use skills. The use of an excruciator adds a +20 bonus to Interrogation Tests for the questioner and a -10 penalty to Deceive Tests for the subject. Individuals with the Fearless talent or From Beyond trait are immune to this device’s effects.",
+   "chars": 1212
+  },
+  {
+   "table": 49,
+   "row": 5,
+   "name": "Icon of Holy Wrath",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": "exact",
+   "page": 195,
+   "heading": "Icon of Holy Wrath",
+   "text": "There usually comes a time even in the most labyrinthine covert investigation, or ongoing deception by the Inquisition, when the facts have been gathered and the guilty identified. A time to punish and purify with all the awesome might and magisterial fury the Holy Ordos can muster. It is at these times that the Icon of Holy Wrath is displayed. Each icon differs, based on the traditions and tastes of the Inquisitors that own them. For some it will be an unfurled banner depicting the avenging visage of the Emperor himself, for others a sainted reliquary of martyr’s bones or even the simple uncompromising symbol of the Ordos itself held aloft in a suspensor field. Not all Inquisitors use these icons but those that do either carry them into battle themselves or entrust them to a prominent Acolyte to carry in the forefront of battle as a sign to the corrupt and the fallen that their judgement is at hand. The presence of the Icon of Holy Wrath enhances the character’s visibility for the purpose of certain talents (Into the Jaws of Hell, for example). Additionally they give the bearer and their allies within six metres a rating of Fear (1 Disturbing), to cultists, mutants, heretics and anybody else the GM deems appropriate. These icons cannot be bought, only fashioned appropriately by a full Inquisitor, and their use granted for a particular battle.",
+   "chars": 1365
+  },
+  {
+   "table": 49,
+   "row": 6,
+   "name": "Torpor (Drug)",
+   "kind": "gear",
+   "table_page": 195,
+   "section": "judgement is at hand.",
+   "match": "pattern-base",
+   "page": 195,
+   "heading": "Torpor",
+   "text": "Long used by the masters of the Black Ships to control their harvest of charges, torpor is a chemical cocktail of neural-inhibitors and narcotics deigned to render the subject docile and, more importantly, negate their ability to use Psychic Powers. Likewise the Holy Ordos maintains it own supplies of Torpor for prisoner control and other uses, while hereteks and some cults have been known to manufacture their somewhat unreliable version for their own dark purposes. A single dose of torpor lasts for 1d10 minus the subject’s Toughness Bonus in hours, during which time the subject is overcome by a grey anxiety-ridded haze in which he counts as Fatigued and must succeed in a Difficult (–20) Willpower Test to perform any Actions of his own volition. In addition, psychic characters have their Psy-Rating reduced by 4 while under this drug’s effects.",
+   "chars": 855
+  },
+  {
+   "table": 50,
    "row": 0,
    "name": "Angelus",
    "kind": "weapon-ranged",
@@ -2844,7 +3247,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 1,
    "name": "Boltgun",
    "kind": "weapon-ranged",
@@ -2853,7 +3256,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 2,
    "name": "Bolt Pistol",
    "kind": "weapon-ranged",
@@ -2862,7 +3265,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 3,
    "name": "Garm Pattern",
    "kind": "weapon-ranged",
@@ -2871,7 +3274,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 4,
    "name": "Heavy Bolter",
    "kind": "weapon-ranged",
@@ -2880,7 +3283,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 5,
    "name": "Mauler",
    "kind": "weapon-ranged",
@@ -2889,7 +3292,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 6,
    "name": "Sacristan Bolter",
    "kind": "weapon-ranged",
@@ -2898,7 +3301,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 7,
    "name": "Scourge Boltgun",
    "kind": "weapon-ranged",
@@ -2907,7 +3310,7 @@
    "match": null
   },
   {
-   "table": 46,
+   "table": 50,
    "row": 8,
    "name": "Spitfire",
    "kind": "weapon-ranged",
@@ -2916,7 +3319,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 0,
    "name": "Aegis-Redback",
    "kind": "weapon-ranged",
@@ -2925,7 +3328,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 1,
    "name": "Fedrid Razor Disk",
    "kind": "weapon-ranged",
@@ -2934,7 +3337,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 2,
    "name": "Galvian Needler",
    "kind": "weapon-ranged",
@@ -2943,7 +3346,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 3,
    "name": "Graviton Gun",
    "kind": "weapon-ranged",
@@ -2952,7 +3355,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 4,
    "name": "Hypo Pistol",
    "kind": "weapon-ranged",
@@ -2961,7 +3364,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 5,
    "name": "Needle Pistol",
    "kind": "weapon-ranged",
@@ -2970,7 +3373,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 6,
    "name": "Needle Rifle",
    "kind": "weapon-ranged",
@@ -2979,7 +3382,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 7,
    "name": "Rad-Cleanser",
    "kind": "weapon-ranged",
@@ -2988,7 +3391,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 8,
    "name": "Shock Blaster",
    "kind": "weapon-ranged",
@@ -2997,7 +3400,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 9,
    "name": "Volonx Thunderclap",
    "kind": "weapon-ranged",
@@ -3006,7 +3409,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 10,
    "name": "Web Pistol",
    "kind": "weapon-ranged",
@@ -3015,7 +3418,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 11,
    "name": "Webber",
    "kind": "weapon-ranged",
@@ -3024,7 +3427,7 @@
    "match": null
   },
   {
-   "table": 47,
+   "table": 51,
    "row": 12,
    "name": "Widower†",
    "kind": "weapon-ranged",
@@ -3033,7 +3436,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 0,
    "name": "Burst",
    "kind": "weapon-ranged",
@@ -3042,7 +3445,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 1,
    "name": "Destroyer",
    "kind": "weapon-ranged",
@@ -3051,7 +3454,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 2,
    "name": "Flamer",
    "kind": "weapon-ranged",
@@ -3060,7 +3463,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 3,
    "name": "Gas Torch",
    "kind": "weapon-ranged",
@@ -3069,7 +3472,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 4,
    "name": "Hand Flamer",
    "kind": "weapon-ranged",
@@ -3078,7 +3481,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 5,
    "name": "Heavy Flamer",
    "kind": "weapon-ranged",
@@ -3087,7 +3490,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 6,
    "name": "Stingray",
    "kind": "weapon-ranged",
@@ -3096,7 +3499,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 7,
    "name": "Tox Spray",
    "kind": "weapon-ranged",
@@ -3105,7 +3508,7 @@
    "match": null
   },
   {
-   "table": 48,
+   "table": 52,
    "row": 8,
    "name": "Voss Pattern",
    "kind": "weapon-ranged",
@@ -3114,7 +3517,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 0,
    "name": "Civitas",
    "kind": "weapon-ranged",
@@ -3123,7 +3526,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 1,
    "name": "Death Light",
    "kind": "weapon-ranged",
@@ -3132,7 +3535,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 2,
    "name": "D’laku Hellgun",
    "kind": "weapon-ranged",
@@ -3141,7 +3544,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 3,
    "name": "Drusus Prime",
    "kind": "weapon-ranged",
@@ -3150,7 +3553,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 4,
    "name": "Duelling Las",
    "kind": "weapon-ranged",
@@ -3159,7 +3562,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 5,
    "name": "Fury",
    "kind": "weapon-ranged",
@@ -3168,7 +3571,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 6,
    "name": "Hellgun",
    "kind": "weapon-ranged",
@@ -3177,7 +3580,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 7,
    "name": "Hellpistol",
    "kind": "weapon-ranged",
@@ -3186,7 +3589,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 8,
    "name": "Las Carbine",
    "kind": "weapon-ranged",
@@ -3195,7 +3598,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 9,
    "name": "Lasgun",
    "kind": "weapon-ranged",
@@ -3204,7 +3607,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 10,
    "name": "Laslock",
    "kind": "weapon-ranged",
@@ -3213,7 +3616,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 11,
    "name": "Laspistol",
    "kind": "weapon-ranged",
@@ -3222,7 +3625,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 12,
    "name": "Long Las",
    "kind": "weapon-ranged",
@@ -3231,7 +3634,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 13,
    "name": "Mark III",
    "kind": "weapon-ranged",
@@ -3240,7 +3643,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 14,
    "name": "Mark IV",
    "kind": "weapon-ranged",
@@ -3249,7 +3652,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 15,
    "name": "Minerva-Aegis",
    "kind": "weapon-ranged",
@@ -3258,7 +3661,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 16,
    "name": "MP Lascannon",
    "kind": "weapon-ranged",
@@ -3267,7 +3670,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 17,
    "name": "Multi-Laser",
    "kind": "weapon-ranged",
@@ -3276,7 +3679,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 18,
    "name": "Palantine",
    "kind": "weapon-ranged",
@@ -3285,7 +3688,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 19,
    "name": "Roth Pattern",
    "kind": "weapon-ranged",
@@ -3294,7 +3697,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 20,
    "name": "Series-S Venom",
    "kind": "weapon-ranged",
@@ -3303,7 +3706,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 21,
    "name": "Steel Burner",
    "kind": "weapon-ranged",
@@ -3312,7 +3715,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 22,
    "name": "Stormfront",
    "kind": "weapon-ranged",
@@ -3321,7 +3724,7 @@
    "match": null
   },
   {
-   "table": 49,
+   "table": 53,
    "row": 23,
    "name": "Twin Lasgun†",
    "kind": "weapon-ranged",
@@ -3330,7 +3733,7 @@
    "match": null
   },
   {
-   "table": 50,
+   "table": 54,
    "row": 0,
    "name": "Aux GL",
    "kind": "weapon-ranged",
@@ -3339,7 +3742,7 @@
    "match": null
   },
   {
-   "table": 50,
+   "table": 54,
    "row": 1,
    "name": "Gorge GL",
    "kind": "weapon-ranged",
@@ -3348,7 +3751,7 @@
    "match": null
   },
   {
-   "table": 50,
+   "table": 54,
    "row": 2,
    "name": "Grenade Launcher",
    "kind": "weapon-ranged",
@@ -3357,7 +3760,7 @@
    "match": null
   },
   {
-   "table": 50,
+   "table": 54,
    "row": 3,
    "name": "Disposable ML",
    "kind": "weapon-ranged",
@@ -3366,7 +3769,7 @@
    "match": null
   },
   {
-   "table": 50,
+   "table": 54,
    "row": 4,
    "name": "Missile Launcher",
    "kind": "weapon-ranged",
@@ -3375,7 +3778,7 @@
    "match": null
   },
   {
-   "table": 50,
+   "table": 54,
    "row": 5,
    "name": "RPG Launcher†",
    "kind": "weapon-ranged",
@@ -3384,7 +3787,7 @@
    "match": null
   },
   {
-   "table": 51,
+   "table": 55,
    "row": 0,
    "name": "Inferno Pistol",
    "kind": "weapon-ranged",
@@ -3393,7 +3796,7 @@
    "match": null
   },
   {
-   "table": 51,
+   "table": 55,
    "row": 1,
    "name": "Melta-Cutter",
    "kind": "weapon-ranged",
@@ -3402,7 +3805,7 @@
    "match": null
   },
   {
-   "table": 51,
+   "table": 55,
    "row": 2,
    "name": "Meltagun",
    "kind": "weapon-ranged",
@@ -3411,7 +3814,7 @@
    "match": null
   },
   {
-   "table": 51,
+   "table": 55,
    "row": 3,
    "name": "Ultimo",
    "kind": "weapon-ranged",
@@ -3420,7 +3823,7 @@
    "match": null
   },
   {
-   "table": 51,
+   "table": 55,
    "row": 4,
    "name": "Multi-Melta",
    "kind": "weapon-ranged",
@@ -3429,7 +3832,7 @@
    "match": null
   },
   {
-   "table": 51,
+   "table": 55,
    "row": 5,
    "name": "Thermal Lance†",
    "kind": "weapon-ranged",
@@ -3438,7 +3841,7 @@
    "match": null
   },
   {
-   "table": 52,
+   "table": 56,
    "row": 0,
    "name": "Kronos",
    "kind": "weapon-ranged",
@@ -3447,7 +3850,7 @@
    "match": null
   },
   {
-   "table": 52,
+   "table": 56,
    "row": 1,
    "name": "Mark III Sunfury",
    "kind": "weapon-ranged",
@@ -3456,7 +3859,7 @@
    "match": null
   },
   {
-   "table": 52,
+   "table": 56,
    "row": 2,
    "name": "Plasma Blaster",
    "kind": "weapon-ranged",
@@ -3465,7 +3868,7 @@
    "match": null
   },
   {
-   "table": 52,
+   "table": 56,
    "row": 3,
    "name": "Plasma Gun",
    "kind": "weapon-ranged",
@@ -3474,7 +3877,7 @@
    "match": null
   },
   {
-   "table": 52,
+   "table": 56,
    "row": 4,
    "name": "Plasma Cannon",
    "kind": "weapon-ranged",
@@ -3483,7 +3886,7 @@
    "match": null
   },
   {
-   "table": 52,
+   "table": 56,
    "row": 5,
    "name": "Plasma Pistol",
    "kind": "weapon-ranged",
@@ -3492,7 +3895,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 0,
    "name": "Bow",
    "kind": "weapon-ranged",
@@ -3501,7 +3904,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 1,
    "name": "Catechist",
    "kind": "weapon-ranged",
@@ -3510,7 +3913,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 2,
    "name": "Composite Bow",
    "kind": "weapon-ranged",
@@ -3519,7 +3922,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 3,
    "name": "Crossbow",
    "kind": "weapon-ranged",
@@ -3528,7 +3931,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 4,
    "name": "Drive Nailer",
    "kind": "weapon-ranged",
@@ -3537,7 +3940,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 5,
    "name": "Heavy Crossbow",
    "kind": "weapon-ranged",
@@ -3546,7 +3949,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 6,
    "name": "Iocanthos Blunderbuss",
    "kind": "weapon-ranged",
@@ -3555,7 +3958,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 7,
    "name": "Longbow",
    "kind": "weapon-ranged",
@@ -3564,7 +3967,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 8,
    "name": "Musket",
    "kind": "weapon-ranged",
@@ -3573,7 +3976,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 9,
    "name": "Siskan Musket",
    "kind": "weapon-ranged",
@@ -3582,7 +3985,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 10,
    "name": "Sling",
    "kind": "weapon-ranged",
@@ -3591,7 +3994,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 11,
    "name": "Impaler",
    "kind": "weapon-ranged",
@@ -3600,7 +4003,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 12,
    "name": "Scrap Cannon",
    "kind": "weapon-ranged",
@@ -3609,7 +4012,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 13,
    "name": "Deuce Pistol",
    "kind": "weapon-ranged",
@@ -3618,7 +4021,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 14,
    "name": "Flick Bow",
    "kind": "weapon-ranged",
@@ -3627,7 +4030,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 15,
    "name": "Flintlock Pistol",
    "kind": "weapon-ranged",
@@ -3636,7 +4039,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 16,
    "name": "Hand Bow",
    "kind": "weapon-ranged",
@@ -3645,7 +4048,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 17,
    "name": "Bolas",
    "kind": "weapon-ranged",
@@ -3654,7 +4057,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 18,
    "name": "Javelin",
    "kind": "weapon-ranged",
@@ -3663,7 +4066,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 19,
    "name": "Throwing Star",
    "kind": "weapon-ranged",
@@ -3672,7 +4075,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 20,
    "name": "Vibe Spear",
    "kind": "weapon-ranged",
@@ -3681,7 +4084,7 @@
    "match": null
   },
   {
-   "table": 53,
+   "table": 57,
    "row": 21,
    "name": "Volonx Bone Bolas",
    "kind": "weapon-ranged",
@@ -3690,7 +4093,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 0,
    "name": "Alcher Mark IV",
    "kind": "weapon-ranged",
@@ -3699,7 +4102,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 1,
    "name": "Armageddon",
    "kind": "weapon-ranged",
@@ -3708,7 +4111,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 2,
    "name": "Autogun",
    "kind": "weapon-ranged",
@@ -3717,7 +4120,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 3,
    "name": "Blackhammer",
    "kind": "weapon-ranged",
@@ -3726,7 +4129,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 4,
    "name": "Combat Shotgun",
    "kind": "weapon-ranged",
@@ -3735,7 +4138,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 5,
    "name": "Creed-9",
    "kind": "weapon-ranged",
@@ -3744,7 +4147,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 6,
    "name": "Hunting Rifle",
    "kind": "weapon-ranged",
@@ -3753,7 +4156,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 7,
    "name": "Ironclaw",
    "kind": "weapon-ranged",
@@ -3762,7 +4165,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 8,
    "name": "Meat Hammer",
    "kind": "weapon-ranged",
@@ -3771,7 +4174,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 9,
    "name": "Nomad",
    "kind": "weapon-ranged",
@@ -3780,7 +4183,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 10,
    "name": "Pump-action Shotgun",
    "kind": "weapon-ranged",
@@ -3789,7 +4192,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 11,
    "name": "Shotgun",
    "kind": "weapon-ranged",
@@ -3798,7 +4201,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 12,
    "name": "Slayer",
    "kind": "weapon-ranged",
@@ -3807,7 +4210,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 13,
    "name": "Spectre",
    "kind": "weapon-ranged",
@@ -3816,7 +4219,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 14,
    "name": "As shotgun",
    "kind": "weapon-ranged",
@@ -3825,7 +4228,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 15,
    "name": "Steadholder",
    "kind": "weapon-ranged",
@@ -3834,7 +4237,7 @@
    "match": null
   },
   {
-   "table": 54,
+   "table": 58,
    "row": 16,
    "name": "Vanaheim",
    "kind": "weapon-ranged",
@@ -3843,7 +4246,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 0,
    "name": "Assault Cannon",
    "kind": "weapon-ranged",
@@ -3852,7 +4255,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 1,
    "name": "Autocannon",
    "kind": "weapon-ranged",
@@ -3861,7 +4264,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 2,
    "name": "Heavy Stubber",
    "kind": "weapon-ranged",
@@ -3870,7 +4273,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 3,
    "name": "Shotcannon",
    "kind": "weapon-ranged",
@@ -3879,7 +4282,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 4,
    "name": "VI Crank Cannon",
    "kind": "weapon-ranged",
@@ -3888,7 +4291,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 5,
    "name": ".54 Tranter",
    "kind": "weapon-ranged",
@@ -3897,7 +4300,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 6,
    "name": "Autopistol",
    "kind": "weapon-ranged",
@@ -3906,7 +4309,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 7,
    "name": "Armsman-10",
    "kind": "weapon-ranged",
@@ -3915,7 +4318,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 8,
    "name": "Carnodon",
    "kind": "weapon-ranged",
@@ -3924,7 +4327,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 9,
    "name": "Dorcas Pattern",
    "kind": "weapon-ranged",
@@ -3933,7 +4336,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 10,
    "name": "Encarmine",
    "kind": "weapon-ranged",
@@ -3942,7 +4345,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 11,
    "name": "Fate Bringer",
    "kind": "weapon-ranged",
@@ -3951,7 +4354,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 12,
    "name": "Flametongue",
    "kind": "weapon-ranged",
@@ -3960,7 +4363,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 13,
    "name": "Hack Shotgun",
    "kind": "weapon-ranged",
@@ -3969,7 +4372,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 14,
    "name": "Hand Cannon",
    "kind": "weapon-ranged",
@@ -3978,7 +4381,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 15,
    "name": "Hecuter",
    "kind": "weapon-ranged",
@@ -3987,7 +4390,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 16,
    "name": "Irontalon",
    "kind": "weapon-ranged",
@@ -3996,7 +4399,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 17,
    "name": "Mariette",
    "kind": "weapon-ranged",
@@ -4005,7 +4408,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 18,
    "name": "Mercy Killer",
    "kind": "weapon-ranged",
@@ -4014,7 +4417,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 19,
    "name": "Orthlak Mark IV",
    "kind": "weapon-ranged",
@@ -4023,7 +4426,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 20,
    "name": "Panoptic",
    "kind": "weapon-ranged",
@@ -4032,7 +4435,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 21,
    "name": "Phobos Stubber",
    "kind": "weapon-ranged",
@@ -4041,7 +4444,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 22,
    "name": "Puritan-14",
    "kind": "weapon-ranged",
@@ -4050,7 +4453,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 23,
    "name": "As shotgun",
    "kind": "weapon-ranged",
@@ -4059,7 +4462,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 24,
    "name": "Ripper Clip",
    "kind": "weapon-ranged",
@@ -4068,7 +4471,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 25,
    "name": "Salvation",
    "kind": "weapon-ranged",
@@ -4077,7 +4480,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 26,
    "name": "Scalptaker",
    "kind": "weapon-ranged",
@@ -4086,7 +4489,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 27,
    "name": "Shotgun Pistol",
    "kind": "weapon-ranged",
@@ -4095,7 +4498,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 28,
    "name": "Stormchild",
    "kind": "weapon-ranged",
@@ -4104,7 +4507,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 29,
    "name": "Stub Automatic",
    "kind": "weapon-ranged",
@@ -4113,7 +4516,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 30,
    "name": "Stub Revolver",
    "kind": "weapon-ranged",
@@ -4122,7 +4525,7 @@
    "match": null
   },
   {
-   "table": 55,
+   "table": 59,
    "row": 31,
    "name": "Talon Mark III",
    "kind": "weapon-ranged",
@@ -4131,7 +4534,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 0,
    "name": "Blind",
    "kind": "weapon-ranged",
@@ -4140,7 +4543,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 1,
    "name": "Choke Gas",
    "kind": "weapon-ranged",
@@ -4149,7 +4552,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 2,
    "name": "Fire Bomb",
    "kind": "weapon-ranged",
@@ -4158,7 +4561,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 3,
    "name": "Frag",
    "kind": "weapon-ranged",
@@ -4167,7 +4570,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 4,
    "name": "Frag Missile",
    "kind": "weapon-ranged",
@@ -4176,7 +4579,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 5,
    "name": "Hallucinogen",
    "kind": "weapon-ranged",
@@ -4185,7 +4588,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 6,
    "name": "Krak",
    "kind": "weapon-ranged",
@@ -4194,7 +4597,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 7,
    "name": "Krak Missile",
    "kind": "weapon-ranged",
@@ -4203,7 +4606,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 8,
    "name": "Mark III FG",
    "kind": "weapon-ranged",
@@ -4212,7 +4615,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 9,
    "name": "Nail Bomb",
    "kind": "weapon-ranged",
@@ -4221,7 +4624,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 10,
    "name": "Photon Flash",
    "kind": "weapon-ranged",
@@ -4230,7 +4633,7 @@
    "match": null
   },
   {
-   "table": 56,
+   "table": 60,
    "row": 11,
    "name": "Stun",
    "kind": "weapon-ranged",
@@ -4239,7 +4642,7 @@
    "match": null
   },
   {
-   "table": 57,
+   "table": 61,
    "row": 0,
    "name": "Chain Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -4248,7 +4651,7 @@
    "match": null
   },
   {
-   "table": 57,
+   "table": 61,
    "row": 1,
    "name": "Chain Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -4257,7 +4660,7 @@
    "match": null
   },
   {
-   "table": 57,
+   "table": 61,
    "row": 2,
    "name": "Chain Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -4266,7 +4669,7 @@
    "match": null
   },
   {
-   "table": 57,
+   "table": 61,
    "row": 3,
    "name": "Eviscerator†",
    "kind": "weapon-thrown-or-grenade",
@@ -4275,7 +4678,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 0,
    "name": "Breacher",
    "kind": "weapon-thrown-or-grenade",
@@ -4284,7 +4687,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 1,
    "name": "Bulkhead Cutters†",
    "kind": "weapon-thrown-or-grenade",
@@ -4293,7 +4696,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 2,
    "name": "Chain-Stick",
    "kind": "weapon-thrown-or-grenade",
@@ -4302,7 +4705,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 3,
    "name": "Double Flail†",
    "kind": "weapon-thrown-or-grenade",
@@ -4311,7 +4714,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 4,
    "name": "Lightning Chain†",
    "kind": "weapon-thrown-or-grenade",
@@ -4320,7 +4723,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 5,
    "name": "Lightning Gauntlet",
    "kind": "weapon-thrown-or-grenade",
@@ -4329,7 +4732,7 @@
    "match": null
   },
   {
-   "table": 58,
+   "table": 62,
    "row": 6,
    "name": "Vivisector",
    "kind": "weapon-thrown-or-grenade",
@@ -4338,7 +4741,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 0,
    "name": "Energy Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -4347,7 +4750,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 1,
    "name": "Omnisian Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -4356,7 +4759,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 2,
    "name": "Power Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -4365,7 +4768,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 3,
    "name": "Power Fist††",
    "kind": "weapon-thrown-or-grenade",
@@ -4374,7 +4777,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 4,
    "name": "Power Longsword†",
    "kind": "weapon-thrown-or-grenade",
@@ -4383,7 +4786,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 5,
    "name": "Power Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -4392,7 +4795,7 @@
    "match": null
   },
   {
-   "table": 59,
+   "table": 63,
    "row": 6,
    "name": "Serpentine",
    "kind": "weapon-thrown-or-grenade",
@@ -4401,7 +4804,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 0,
    "name": "Armoured Gauntlet",
    "kind": "weapon-thrown-or-grenade",
@@ -4410,7 +4813,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 1,
    "name": "Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -4419,7 +4822,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 2,
    "name": "Bastard Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -4428,7 +4831,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 3,
    "name": "Boarding Pike†",
    "kind": "weapon-thrown-or-grenade",
@@ -4437,7 +4840,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 4,
    "name": "Bolo Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -4446,7 +4849,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 5,
    "name": "Brass Knuckles",
    "kind": "weapon-thrown-or-grenade",
@@ -4455,7 +4858,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 6,
    "name": "Buckler",
    "kind": "weapon-thrown-or-grenade",
@@ -4464,7 +4867,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 7,
    "name": "Chimera Pistol Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -4473,7 +4876,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 8,
    "name": "Club",
    "kind": "weapon-thrown-or-grenade",
@@ -4482,7 +4885,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 9,
    "name": "Combat Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -4491,7 +4894,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 10,
    "name": "Cutlass",
    "kind": "weapon-thrown-or-grenade",
@@ -4500,7 +4903,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 11,
    "name": "Devil’s Kiss",
    "kind": "weapon-thrown-or-grenade",
@@ -4509,7 +4912,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 12,
    "name": "Emperor’s Whisper",
    "kind": "weapon-thrown-or-grenade",
@@ -4518,7 +4921,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 13,
    "name": "Flail†",
    "kind": "weapon-thrown-or-grenade",
@@ -4527,7 +4930,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 14,
    "name": "Force Axe",
    "kind": "weapon-thrown-or-grenade",
@@ -4536,7 +4939,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 15,
    "name": "Force Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -4545,7 +4948,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 16,
    "name": "Force Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -4554,7 +4957,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 17,
    "name": "Great Weapon†",
    "kind": "weapon-thrown-or-grenade",
@@ -4563,7 +4966,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 18,
    "name": "Guard Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -4572,7 +4975,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 19,
    "name": "Hammer",
    "kind": "weapon-thrown-or-grenade",
@@ -4581,7 +4984,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 20,
    "name": "Improvised Weapon",
    "kind": "weapon-thrown-or-grenade",
@@ -4590,7 +4993,7 @@
    "match": null
   },
   {
-   "table": 60,
+   "table": 64,
    "row": 21,
    "name": "Knife",
    "kind": "weapon-thrown-or-grenade",
@@ -4599,7 +5002,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 0,
    "name": "Kraken Tooth Dagger",
    "kind": "weapon-thrown-or-grenade",
@@ -4608,7 +5011,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 1,
    "name": "Long-Sabre†",
    "kind": "weapon-thrown-or-grenade",
@@ -4617,7 +5020,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 2,
    "name": "Man-Catcher†",
    "kind": "weapon-thrown-or-grenade",
@@ -4626,7 +5029,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 3,
    "name": "Mirror Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -4635,7 +5038,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 4,
    "name": "Moon Blade",
    "kind": "weapon-thrown-or-grenade",
@@ -4644,7 +5047,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 5,
    "name": "Naval Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -4653,7 +5056,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 6,
    "name": "Punch Dagger",
    "kind": "weapon-thrown-or-grenade",
@@ -4662,7 +5065,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 7,
    "name": "Punisher Baton",
    "kind": "weapon-thrown-or-grenade",
@@ -4671,7 +5074,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 8,
    "name": "Render",
    "kind": "weapon-thrown-or-grenade",
@@ -4680,7 +5083,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 9,
    "name": "Sabre",
    "kind": "weapon-thrown-or-grenade",
@@ -4689,7 +5092,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 10,
    "name": "Scythe†",
    "kind": "weapon-thrown-or-grenade",
@@ -4698,7 +5101,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 11,
    "name": "Shield",
    "kind": "weapon-thrown-or-grenade",
@@ -4707,7 +5110,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 12,
    "name": "Short Sword",
    "kind": "weapon-thrown-or-grenade",
@@ -4716,7 +5119,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 13,
    "name": "Sigilite",
    "kind": "weapon-thrown-or-grenade",
@@ -4725,7 +5128,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 14,
    "name": "Spear†",
    "kind": "weapon-thrown-or-grenade",
@@ -4734,7 +5137,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 15,
    "name": "Spetum†",
    "kind": "weapon-thrown-or-grenade",
@@ -4743,7 +5146,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 16,
    "name": "Steam Drill†",
    "kind": "weapon-thrown-or-grenade",
@@ -4752,7 +5155,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 17,
    "name": "Stiletto",
    "kind": "weapon-thrown-or-grenade",
@@ -4761,7 +5164,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 18,
    "name": "Staff†",
    "kind": "weapon-thrown-or-grenade",
@@ -4770,7 +5173,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 19,
    "name": "Sword†",
    "kind": "weapon-thrown-or-grenade",
@@ -4779,7 +5182,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 20,
    "name": "Tower Shield (metal)",
    "kind": "weapon-thrown-or-grenade",
@@ -4788,7 +5191,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 21,
    "name": "Tower Shield (wood)",
    "kind": "weapon-thrown-or-grenade",
@@ -4797,7 +5200,7 @@
    "match": null
   },
   {
-   "table": 61,
+   "table": 65,
    "row": 22,
    "name": "Trophy Knife†",
    "kind": "weapon-thrown-or-grenade",
@@ -4806,7 +5209,7 @@
    "match": null
   },
   {
-   "table": 62,
+   "table": 66,
    "row": 0,
    "name": "Electro-Flail†",
    "kind": "weapon-thrown-or-grenade",
@@ -4815,7 +5218,7 @@
    "match": null
   },
   {
-   "table": 62,
+   "table": 66,
    "row": 1,
    "name": "Neural Whip",
    "kind": "weapon-thrown-or-grenade",
@@ -4824,7 +5227,7 @@
    "match": null
   },
   {
-   "table": 62,
+   "table": 66,
    "row": 2,
    "name": "Officer’s Cutlass",
    "kind": "weapon-thrown-or-grenade",
@@ -4833,7 +5236,7 @@
    "match": null
   },
   {
-   "table": 62,
+   "table": 66,
    "row": 3,
    "name": "Shock Maul",
    "kind": "weapon-thrown-or-grenade",
@@ -4842,7 +5245,7 @@
    "match": null
   },
   {
-   "table": 62,
+   "table": 66,
    "row": 4,
    "name": "Shock-Staff††",
    "kind": "weapon-thrown-or-grenade",

@@ -2,5 +2,425 @@
  "source_path": "Dark Heresy - First Edition/Dark Heresy - Game Master's Kit.pdf",
  "slug": "dh1-game-master-s-kit",
  "line": "dh1",
- "tables": []
+ "tables": [
+  {
+   "page": 32,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Black Janix Venom",
+      "Cost": "800",
+      "Availability": "Rare"
+     },
+     "section": "toX-JAck",
+     "y": 493.0
+    },
+    {
+     "cells": {
+      "Name": "Morphia-V",
+      "Cost": "550",
+      "Availability": "Scarce"
+     },
+     "section": "toX-JAck",
+     "y": 509.5
+    },
+    {
+     "cells": {
+      "Name": "Dusk Lotus",
+      "Cost": "1,000",
+      "Availability": "Rare"
+     },
+     "section": "toX-JAck",
+     "y": 526.0
+    },
+    {
+     "cells": {
+      "Name": "Tox-Jack",
+      "Cost": "10",
+      "Availability": "Abundant"
+     },
+     "section": "toX-JAck",
+     "y": 541.0
+    },
+    {
+     "cells": {
+      "Name": "Sump Vine Sap",
+      "Cost": "50",
+      "Availability": "Common"
+     },
+     "section": "toX-JAck",
+     "y": 558.5
+    },
+    {
+     "cells": {
+      "Name": "Ars Imperialis Mortua 5,000 Powdered Maidensfoil",
+      "Cost": "200",
+      "Availability": "Very Rare Average"
+     },
+     "section": "toX-JAck",
+     "y": 591.0
+    },
+    {
+     "cells": {
+      "Name": "Tyche’s Kiss",
+      "Cost": "450",
+      "Availability": "Rare"
+     },
+     "section": "toX-JAck",
+     "y": 607.5
+    },
+    {
+     "cells": {
+      "Name": "Ash Slug Secretion",
+      "Cost": "55",
+      "Availability": "Average"
+     },
+     "section": "toX-JAck",
+     "y": 625.0
+    }
+   ],
+   "header_x": [
+    302.1,
+    391.6,
+    448.1
+   ],
+   "y": 477.0,
+   "footnotes": [
+    "† Cost indicates one dose."
+   ],
+   "zone": {
+    "x0": 294.1,
+    "x1": 603.8,
+    "baselines": [
+     475.0,
+     477.0,
+     493.0,
+     509.5,
+     526.0,
+     541.0,
+     558.5,
+     575.0,
+     591.0,
+     607.5,
+     625.0
+    ]
+   }
+  },
+  {
+   "page": 41,
+   "header": [
+    "Name",
+    "Locations",
+    "AP"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Gang Leathers",
+      "Locations": "Arms, Body, Legs",
+      "AP": "1"
+     },
+     "section": "Primitive Armour",
+     "y": 88.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Leathers",
+      "Locations": "Arms, Body, Legs",
+      "AP": "2"
+     },
+     "section": "Primitive Armour",
+     "y": 102.5
+    },
+    {
+     "cells": {
+      "Name": "Quilted Vest",
+      "Locations": "Body",
+      "AP": "2"
+     },
+     "section": "Primitive Armour",
+     "y": 115.0
+    },
+    {
+     "cells": {
+      "Name": "Beast Furs",
+      "Locations": "Body",
+      "AP": "2"
+     },
+     "section": "Primitive Armour",
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Grox Hides",
+      "Locations": "Body",
+      "AP": "3"
+     },
+     "section": "Primitive Armour",
+     "y": 140.0
+    },
+    {
+     "cells": {
+      "Name": "Chain Coat",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3"
+     },
+     "section": "Primitive Armour",
+     "y": 153.0
+    },
+    {
+     "cells": {
+      "Name": "Feudal Plate",
+      "Locations": "All",
+      "AP": "5"
+     },
+     "section": "Primitive Armour",
+     "y": 165.5
+    },
+    {
+     "cells": {
+      "Name": "Xeno Hides",
+      "Locations": "Body",
+      "AP": "6"
+     },
+     "section": "Primitive Armour",
+     "y": 178.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Helmet",
+      "Locations": "Head",
+      "AP": "2"
+     },
+     "section": "Flak Armour",
+     "y": 212.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Gauntlets",
+      "Locations": "Arms",
+      "AP": "2"
+     },
+     "section": "Flak Armour",
+     "y": 225.5
+    },
+    {
+     "cells": {
+      "Name": "Light Flak Coat",
+      "Locations": "Arms, Body, Legs",
+      "AP": "2"
+     },
+     "section": "Flak Armour",
+     "y": 237.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Vest",
+      "Locations": "Body",
+      "AP": "3"
+     },
+     "section": "Flak Armour",
+     "y": 250.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Jacket",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3"
+     },
+     "section": "Flak Armour",
+     "y": 262.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Cloak",
+      "Locations": "Body",
+      "AP": "3"
+     },
+     "section": "Flak Armour",
+     "y": 275.0
+    },
+    {
+     "cells": {
+      "Name": "Guard Flak Armour",
+      "Locations": "All",
+      "AP": "4"
+     },
+     "section": "Flak Armour",
+     "y": 288.0
+    },
+    {
+     "cells": {
+      "Name": "Mesh Cowl",
+      "Locations": "Head",
+      "AP": "3"
+     },
+     "section": "Mesh Armour",
+     "y": 322.0
+    },
+    {
+     "cells": {
+      "Name": "Mesh Gloves",
+      "Locations": "Arms",
+      "AP": "3"
+     },
+     "section": "Mesh Armour",
+     "y": 333.5
+    },
+    {
+     "cells": {
+      "Name": "Xeno Mesh",
+      "Locations": "Arms, Body, Legs",
+      "AP": "4"
+     },
+     "section": "Mesh Armour",
+     "y": 347.0
+    },
+    {
+     "cells": {
+      "Name": "Mesh Vest",
+      "Locations": "Body",
+      "AP": "4"
+     },
+     "section": "Mesh Armour",
+     "y": 359.5
+    },
+    {
+     "cells": {
+      "Name": "Mesh Combat Cloak",
+      "Locations": "Arms, Body",
+      "AP": "4"
+     },
+     "section": "Mesh Armour",
+     "y": 372.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Helm",
+      "Locations": "Head",
+      "AP": "4"
+     },
+     "section": "Carapace Armour",
+     "y": 406.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Vambraces",
+      "Locations": "Arms",
+      "AP": "5"
+     },
+     "section": "Carapace Armour",
+     "y": 418.5
+    },
+    {
+     "cells": {
+      "Name": "Carapace Greaves",
+      "Locations": "Legs",
+      "AP": "5"
+     },
+     "section": "Carapace Armour",
+     "y": 431.5
+    },
+    {
+     "cells": {
+      "Name": "Enforcer Light Carapace",
+      "Locations": "Arms, Body, Legs",
+      "AP": "5"
+     },
+     "section": "Carapace Armour",
+     "y": 444.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Chest Plate",
+      "Locations": "Body",
+      "AP": "6"
+     },
+     "section": "Carapace Armour",
+     "y": 456.5
+    },
+    {
+     "cells": {
+      "Name": "Storm Trooper Carapace",
+      "Locations": "All",
+      "AP": "6"
+     },
+     "section": "Carapace Armour",
+     "y": 469.0
+    },
+    {
+     "cells": {
+      "Name": "Light Power Armour",
+      "Locations": "All",
+      "AP": "7"
+     },
+     "section": "Power Armour",
+     "y": 503.0
+    },
+    {
+     "cells": {
+      "Name": "Power Armour",
+      "Locations": "All",
+      "AP": "8"
+     },
+     "section": "Power Armour",
+     "y": 515.0
+    }
+   ],
+   "header_x": [
+    313.8,
+    434.1,
+    549.4
+   ],
+   "y": 64.5,
+   "zone": {
+    "x0": 305.8,
+    "x1": 600.6,
+    "baselines": [
+     49.0,
+     64.5,
+     77.0,
+     88.5,
+     102.5,
+     115.0,
+     128.5,
+     140.0,
+     153.0,
+     165.5,
+     178.0,
+     199.5,
+     212.0,
+     225.5,
+     237.0,
+     250.0,
+     262.5,
+     275.0,
+     288.0,
+     309.0,
+     322.0,
+     333.5,
+     347.0,
+     359.5,
+     372.0,
+     393.5,
+     406.0,
+     418.5,
+     431.5,
+     444.0,
+     456.5,
+     469.0,
+     490.5,
+     503.0,
+     515.0
+    ]
+   }
+  }
+ ]
 }

@@ -4,6 +4,46 @@
  "line": "dh1",
  "tables": [
   {
+   "page": 59,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Integrated Weapon Components",
+      "Wt": "+0 5 k .g",
+      "Cost": "200",
+      "Availability": "Extremey are l R"
+     },
+     "section": ">VTYR_ZTf^\u0011 ERS]V\u0011# '+ HVRa`_\u0011FaXcRUVd",
+     "y": 96.5
+    }
+   ],
+   "header_x": [
+    341.6,
+    421.0,
+    458.1,
+    486.0
+   ],
+   "y": 76.0,
+   "zone": {
+    "x0": 333.6,
+    "x1": 608.2,
+    "baselines": [
+     61.5,
+     76.0,
+     91.5,
+     96.5,
+     102.5
+    ]
+   }
+  },
+  {
    "page": 61,
    "header": [
     "Name",

@@ -5531,7 +5531,19 @@ place a few seconds after the promethium is lit. Few groups make use of this kno
 
 Table 3—7: Unusual Ammunition
 
-Name Availability Acid Shells Very Rare Airtorch Canister Extremely Rare Microburst Flask Extremely Rare Nephium Fuel Tank Very Rare Organgrinder Rounds Extremely Rare Snare Shells Rare Toxic Shot Scarce Tracer Shells Average Void Rounds Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| Acid Shells | Very Rare |
+| Airtorch Canister | Extremely Rare |
+| Microburst Flask | Extremely Rare |
+| Nephium Fuel Tank | Very Rare |
+| Organgrinder Rounds | Extremely Rare |
+| Snare Shells | Rare |
+| Toxic Shot | Scarce |
+| Tracer Shells | Average |
+| Void Rounds | Rare |
 
 for it greatly increases the chance of accidental ignition of flamer fuel stores, requiring expensive safeguards. Effect: Agility Tests made by targets to avoid Damage suffer a –10 penalty and the weapon’s base damage is increased by 2. Used With: Any Flame weapons.
 
@@ -5822,7 +5834,18 @@ powerful stimulant increases reaction times
 
 Table 3—12: Drugs and Consumables
 
-Name Weight Availability Attention Spanner — Very Rare Blush — Rare Cold Fire — Rare Ploin Juice — Ubiquitous Raenka — Scarce Spur — Scarce Wideawake — Plentiful White Void — Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Attention Spanner | — | Very Rare |
+| Blush | — | Rare |
+| Cold Fire | — | Rare |
+| Ploin Juice | — | Ubiquitous |
+| Raenka | — | Scarce |
+| Spur | — | Scarce |
+| Wideawake | — | Plentiful |
+| White Void | — | Rare |
 
 and overall stamina for a short period, with the inevitable crash of depression and weariness following soon after. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards, however, the character takes a -20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. If used more than five times in a week long period, the user must make a Hard (–20) Willpower Test, or ingest the drug daily as he becomes addicted.
 
@@ -6066,7 +6089,37 @@ coils, no matter what variety.
 
 Table 3—13: Tools
 
-Name Weight Availability Aquila Magnificus 25 kg Very Rare Bloodlock Bolt 125 kg Extremely Rare Bomb Spray .02 kg Very Rare Concealed Holster 2 kg Scarce Det-cord, Det-tape 1 kg Common Disguise Kit 5 kg Rare Emergency Hab 10 kg Scarce Firewater 1 kg Rare Flak Spray 4 kg Very Rare Flex Tent 2 kg Scarce Flip-Belt 2 kg Extremely Rare Glidewing 25 kg Extremely Rare Gravity Generator 500 kg Very Rare Hab Base not applicable Extremely Rare Lingua-Vox Servitor 2.5 kg Very Rare Long-Range Auspex 175 kg Very Rare Nephitic Acid — Very Rare Perimeter System 175 kg per pylon Very Rare Physik Kit 2 kg Common Plaguewort Venom — Rare Power Board 15 kg Near Unique Promethium 1 kg Abundant Psycrystal .3 kg Near Unique Skinplant — Scarce Stasis Pod 250 kg Extremely Rare Travel Survival Kit 15 kg Rare Screaming Tourniquet 2 kg Very Rare Strait-Cape 4 kg Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Aquila Magnificus | 25 kg | Very Rare |
+| Bloodlock Bolt | 125 kg | Extremely Rare |
+| Bomb Spray | .02 kg | Very Rare |
+| Concealed Holster | 2 kg | Scarce |
+| Det-cord, Det-tape | 1 kg | Common |
+| Disguise Kit | 5 kg | Rare |
+| Emergency Hab | 10 kg | Scarce |
+| Firewater | 1 kg | Rare |
+| Flak Spray | 4 kg | Very Rare |
+| Flex Tent | 2 kg | Scarce |
+| Flip-Belt | 2 kg | Extremely Rare |
+| Glidewing | 25 kg | Extremely Rare |
+| Gravity Generator | 500 kg | Very Rare |
+| Hab Base | not applicable | Extremely Rare |
+| Lingua-Vox Servitor | 2.5 kg | Very Rare |
+| Long-Range Auspex | 175 kg | Very Rare |
+| Nephitic Acid Perimeter System | — 175 kg per pylon Very Rare | Very Rare |
+| Physik Kit | 2 kg | Common |
+| Plaguewort Venom | — | Rare |
+| Power Board | 15 kg | Near Unique |
+| Promethium | 1 kg | Abundant |
+| Psycrystal | .3 kg | Near Unique |
+| Skinplant | — | Scarce |
+| Stasis Pod | 250 kg | Extremely Rare |
+| Travel Survival Kit | 15 kg | Rare |
+| Screaming Tourniquet | 2 kg | Very Rare |
+| Strait-Cape | 4 kg | Scarce |
 
 ## The Exotic and
 
@@ -6191,7 +6244,17 @@ Mounted inside the forearm is a long blade, which can spring from a skin vent al
 
 Table 3—15: Cybernetics
 
-Name Availability Blackbone Bracing Very Rare Gastral Bionics Scarce Internal Blade Very Rare Internal Power Cell Very Rare Pain Ward Rare Vitae Supplement Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Availability |
+|---|---|
+| **Bionics and** |  |
+| Blackbone Bracing | Very Rare |
+| Gastral Bionics | Scarce |
+| Internal Blade | Very Rare |
+| Internal Power Cell | Very Rare |
+| Pain Ward | Rare |
+| Vitae Supplement | Rare |
 
 #### INTE RNALPOWE R CELL
 
@@ -6403,7 +6466,19 @@ Made from a slab of metal beaten into a rough bowl shape and embellished with ri
 
 Table 3—19: Kustom Bitz
 
-Name Weight Availability Bigga Barrel +2.5 kg Common Bigga Klip x1 1/2 Abundant Kombi-Shoota Per linked weapon Very Rare Kustom Job +0 kg Very Rare Loudener +2 kg Average More Shooty +3 kg Common Red Light +1 kg Rare Sparky Knobz +2 kg Scarce Spikey Bitz +4 kg Abundant
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Bigga Barrel | +2.5 kg | Common |
+| Bigga Klip | x1 1/2 | Abundant |
+| Kombi-Shoota | Per linked weapon | Very Rare |
+| Kustom Job | +0 kg | Very Rare |
+| Loudener | +2 kg | Average |
+| More Shooty | +3 kg | Common |
+| Red Light | +1 kg | Rare |
+| Sparky Knobz | +2 kg | Scarce |
+| Spikey Bitz | +4 kg | Abundant |
 
 #### BOSS POLE
 
@@ -6423,11 +6498,16 @@ Made from the tanned hides of the common squig, these heavy leathers are the mos
 
 Table 3—20: Ork Armour
 
-Locations Covered AP kg Avail. ‘Ard Hat Head 2 3 Scarce/Common Boss Pole Head — 5 Very Rare/Rare ‘Eavy Armor Body, Legs 4 8 Very Rare/Scarce Iron Gob Head 2 5 Very Rare/Scarce
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Name
-
-Body. Arms, Squighide 3 4 Scarce/Plentiful legs
+| Name | Covered | AP | Wt | Availability |
+|---|---|---|---|---|
+| **Locations** |  |  |  |  |
+| ‘Ard Hat | Head | 2 | 3 | Scarce/Common |
+| Boss Pole | Head | — | 5 | Very Rare/Rare |
+| ‘Eavy Armor | Body, Legs | 4 | 8 | Very Rare/Scarce |
+| Iron Gob | Head | 2 | 5 | Very Rare/Scarce |
+| Squighide | Body. Arms, legs | 3 | 4 | Scarce/Plentiful |
 
 145
 
@@ -6455,13 +6535,14 @@ Table 3–21: Kroot Weapons
 
 Table 3—22: Kroot Gear
 
-Locations Covered AP Kg Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Name
-
-Extremely Rare/Very Fetish Pouch — — 2 Rare Kroot Leathers All 2 4 Very Rare/Rare
-
-Near Unique/ Totem — — 1 Extremely Rare
+| Name | Covered | AP | Wt | Availability |
+|---|---|---|---|---|
+| **Locations** |  |  |  |  |
+| Fetish Pouch | — | — | 2 | Extremely Rare/Very Rare |
+| Kroot Leathers | All | 2 | 4 | Very Rare/Rare |
+| Totem | — | — | 1 | Near Unique/ Extremely Rare |
 
 ## KROOT GEAR
 

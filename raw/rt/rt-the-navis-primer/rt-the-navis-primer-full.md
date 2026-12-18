@@ -3202,11 +3202,13 @@ Craftworld Eldar carry empty spirit stones to capture their spirits as their ess
 
 ERS]V&¶&+6]URcAdjTYZT6bfZa^
 
-Name Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Runes of Warding 0.5 kg Extremely Rare
-
-Runes of Witnessing 0.5 kg Extremely Rare Spirit Stone 1 kg Near Unique
+| Name | Wt | Availability |
+|---|---|---|
+| Runes of Warding | 0.5 kg | Extremely Rare |
+| Runes of Witnessing | 0.5 kg | Extremely Rare |
+| Spirit Stone | 1 kg | Near Unique |
 
 <!-- page 126 -->
 

@@ -730,6 +730,109 @@
    }
   },
   {
+   "page": 48,
+   "header": [
+    "Name",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "“Emperor’s Light” Thermal Bolts",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 96.0
+    },
+    {
+     "cells": {
+      "Name": "“Emperor’s Wrath” Shard Bolts",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 112.0
+    },
+    {
+     "cells": {
+      "Name": "“Heretic’s Match” Incendiary Rounds",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 127.5
+    },
+    {
+     "cells": {
+      "Name": "Purgatus Stakes",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 143.0
+    },
+    {
+     "cells": {
+      "Name": "Purity Bolts",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 158.5
+    },
+    {
+     "cells": {
+      "Name": "Sanctified Ammunition",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 174.5
+    },
+    {
+     "cells": {
+      "Name": "Silver Stakes",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 190.0
+    },
+    {
+     "cells": {
+      "Name": "Theta-Pattern Concussion Bolts",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 205.5
+    },
+    {
+     "cells": {
+      "Name": "Theta-Pattern Shock Bolts",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 221.5
+    }
+   ],
+   "header_x": [
+    68.8,
+    214.7
+   ],
+   "y": 79.0,
+   "zone": {
+    "x0": 60.8,
+    "x1": 291.8,
+    "baselines": [
+     79.0,
+     96.0,
+     112.0,
+     127.5,
+     143.0,
+     158.5,
+     174.5,
+     190.0,
+     205.5,
+     221.5
+    ]
+   }
+  },
+  {
    "page": 50,
    "header": [
     "Name",
@@ -746,6 +849,51 @@
      },
      "section": "Used With: Any armour.",
      "y": 644.0
+    },
+    {
+     "cells": {
+      "Name": "Auto-Senses",
+      "Wt": "+2 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Used With: Any armour.",
+     "y": 659.5
+    },
+    {
+     "cells": {
+      "Name": "Brazier of Saint Roberto",
+      "Wt": "+10 kg",
+      "Availability": "Common"
+     },
+     "section": "Used With: Any armour.",
+     "y": 675.0
+    },
+    {
+     "cells": {
+      "Name": "Ceramite Plating",
+      "Wt": "+2 kg",
+      "Availability": "Rare"
+     },
+     "section": "Used With: Any armour.",
+     "y": 691.0
+    },
+    {
+     "cells": {
+      "Name": "Devotional Iconography",
+      "Wt": "+1 kg",
+      "Availability": "Common"
+     },
+     "section": "Used With: Any armour.",
+     "y": 706.5
+    },
+    {
+     "cells": {
+      "Name": "Hexagrammatic Wards",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Used With: Any armour.",
+     "y": 721.0
     }
    ],
    "header_x": [
@@ -760,7 +908,12 @@
     "baselines": [
      625.5,
      627.0,
-     644.0
+     644.0,
+     659.5,
+     675.0,
+     691.0,
+     706.5,
+     721.0
     ]
    }
   }

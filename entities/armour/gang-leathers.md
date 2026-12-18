@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [armour, line-dh1, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
+  - "dh1/dh1-game-master-s-kit p41"
 ---
 
 # Gang Leathers
@@ -17,6 +18,7 @@ sources:
 | Source | Page | Locations | AP | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 146 | Arms, Body, Legs | 1 | 5 kg | 25 | Average |
+| DH1 Game Master's Kit | 41 | Arms, Body, Legs | 1 | — | — | — |
 
 ## Description
 

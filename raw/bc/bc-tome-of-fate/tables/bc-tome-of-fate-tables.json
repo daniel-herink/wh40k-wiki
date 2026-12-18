@@ -200,6 +200,59 @@
    }
   },
   {
+   "page": 41,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Prismatic Amulet",
+      "Protection": "60",
+      "Wt": "3kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Force Field",
+     "y": 153.0
+    },
+    {
+     "cells": {
+      "Name": "Shimmering Robes",
+      "Protection": "Psy Rating x9",
+      "Wt": "1kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Force Field",
+     "y": 174.5
+    }
+   ],
+   "header_x": [
+    347.4,
+    392.8,
+    485.7,
+    509.6
+   ],
+   "y": 136.0,
+   "zone": {
+    "x0": 339.4,
+    "x1": 603.8,
+    "baselines": [
+     123.0,
+     136.0,
+     147.5,
+     153.0,
+     158.5,
+     170.0,
+     174.5,
+     180.5
+    ]
+   }
+  },
+  {
    "page": 42,
    "header": [
     "Name",

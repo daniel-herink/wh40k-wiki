@@ -1059,6 +1059,65 @@
      89.5
     ]
    }
+  },
+  {
+   "page": 204,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ork Pulsa-Mine",
+      "Wt": "20 kg",
+      "Cost": "2,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 76.5
+    },
+    {
+     "cells": {
+      "Name": "Q’Orl Mind Grub",
+      "Wt": "1 kg",
+      "Cost": "Special",
+      "Availability": "Special"
+     },
+     "section": null,
+     "y": 89.5
+    },
+    {
+     "cells": {
+      "Name": "Transgenic Grafting",
+      "Wt": "—",
+      "Cost": "20,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 102.5
+    }
+   ],
+   "header_x": [
+    304.9,
+    393.3,
+    429.4,
+    467.0
+   ],
+   "y": 63.5,
+   "zone": {
+    "x0": 296.9,
+    "x1": 603.8,
+    "baselines": [
+     63.5,
+     76.5,
+     89.5,
+     102.5
+    ]
+   }
   }
  ]
 }
