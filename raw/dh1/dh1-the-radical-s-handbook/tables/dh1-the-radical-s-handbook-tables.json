@@ -835,39 +835,21 @@
     },
     {
      "cells": {
-      "Name": "Xenarch",
-      "Class": "",
-      "Range": "",
-      "RoF": "",
-      "Dam": "1d10+3",
-      "Pen": "",
-      "Clip": "",
-      "Rld": "",
-      "Special": "Inaccurate,",
-      "Wt": "10",
-      "Cost": "",
-      "Availability": ""
+      "Name": "Xenarch Death-Arc",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/6",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "100",
+      "Rld": "Full",
+      "Special": "Inaccurate, Shocking",
+      "Wt": "10 kg",
+      "Cost": "2,750",
+      "Availability": "Very Rare"
      },
      "section": "Ranged Weapons",
-     "y": 587.5
-    },
-    {
-     "cells": {
-      "Name": "Death-Arc",
-      "Class": "",
-      "Range": "",
-      "RoF": "",
-      "Dam": "E",
-      "Pen": "",
-      "Clip": "",
-      "Rld": "",
-      "Special": "Shocking",
-      "Wt": "kg",
-      "Cost": "",
-      "Availability": ""
-     },
-     "section": "Ranged Weapons",
-     "y": 599.5
+     "y": 593.5
     }
    ],
    "header_x": [
@@ -896,6 +878,7 @@
      568.5,
      574.5,
      587.5,
+     593.5,
      599.5
     ]
    }
@@ -930,8 +913,8 @@
       "Rld": "—",
       "Special": "Unwieldy",
       "Wt": "3.5 kg",
-      "Cost": "50,000 Very Rare",
-      "Availability": ""
+      "Cost": "50,000",
+      "Availability": "Very Rare"
      },
      "section": "Melee Weapons",
      "y": 645.0

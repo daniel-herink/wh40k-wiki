@@ -946,7 +946,7 @@ Table 2–2: Furioso Dreadnought Weapons
 | Bloodfist | Melee | – | – | 2d10+10 E | 6 | – | Power Field, Tearing |
 | Blood Talon | Melee | – | – | 2d10+5 E | 6 | – | Devastating (2), Power Field, Tearing |
 | Dreadnought Force Halberd | Melee | – | – | 2d10+2 R | 4 | – | Balanced, Special |
-| Frag Cannon | Mounted | 20m | S/2/– | 3d10+5 R A Furioso Dreadnought may only purchase new Skills and | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
+| Frag Cannon | Mounted | 20m | S/2/– | 3d10+5 R | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
 
 #### dreadnought force weapon
 
@@ -964,7 +964,7 @@ Mounted on the top of the Dreadnought’s chasis, the Magna-Grapple is fitted wi
 
 In addition to the Dreadnought-specific advance table above, Furioso Dreadnoughts can benefit from the Skills and Talents on Table 2–6: Applicable General Advances for Dreadnoughts on page 113 of Rites of Battle, with one addition: the unique armament of a Furioso Dreadnought and particular inclinations of the Blood Angels means that they can also benefit from the Flesh Render Talent. If a Dreadnought attempts to use a Skill (or Talent) that is not listed on the above-mentioned table, the Dreadnought automatically fails any associated Tests.
 
-Talents from Table 2–1: Furioso Dreadnought Advances, and may purchase advances from the General Space Marine Advances tables (pages 60-63 of the Deathwatch rulebook) provided they are on Table 2–6: Applicable General Advances for Dreadnoughts in Rites of Battle. In addition, he may purchase Characteristic Advances, except those for Strength, Toughness and Agility (which are only permissible at GM’s discretion on a case-by-case basis).
+A Furioso Dreadnought may only purchase new Skills and Talents from Table 2–1: Furioso Dreadnought Advances, and may purchase advances from the General Space Marine Advances tables (pages 60-63 of the Deathwatch rulebook) provided they are on Table 2–6: Applicable General Advances for Dreadnoughts in Rites of Battle. In addition, he may purchase Characteristic Advances, except those for Strength, Toughness and Agility (which are only permissible at GM’s discretion on a case-by-case basis).
 
 #### lIBrArIAn dreAdnoUgHts
 

@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | Melee | — | 1d10+4 I | 6 | Power Field | 3 kg | 9000 Very Rare | — |
+| DH1 Daemon Hunter | 71 | Melee | — | 1d10+4 I | 6 | Power Field | 3 kg | 9000 | Very Rare |
 | RT intothestorm | 124 | Melee | — | 1d10+5 E | 4 | Power Field | 3 kg | — | Near Unique |
 
 ## Description

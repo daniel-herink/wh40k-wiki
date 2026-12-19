@@ -462,7 +462,7 @@ Table 5–6: Grenades and Missiles
 | Astartes Frag Grenade | Thrown | SBx3 | S/–/– | 2d10+2 X | 0 | Blast (4) | 0.8 | 1† | – |
 | Astartes Frag Missile | – | – | – | 2d10 X | 4 | Blast (5), Devastating (1) | 2 | 5† | – |
 | Astartes Incendiary Grenade | Thrown | SBx3 | S/–/– | 1d10+4 E | 0 | Blast (3) | 1 | 15 | – |
-| Astartes Incendiary Missile – |  | – | – | 1d10+3 E | 0 | Blast (5) | 2 | 15 | – |
+| Astartes Incendiary Missile | – | – | – | 1d10+3 E | 0 | Blast (5) | 2 | 15 | – |
 | Astartes Krak Grenade | Thrown | SBx3 | S/–/– | 3d10+4 X | 6 | – | 0.8 | 1† | – |
 | Astartes Krak Missile | – | – | – | 3d10+10 X | 8 | Blast (1) | 2 | 5† | – |
 | Astartes Nova Grenade | Thrown | SBx3 | S/–/– | 1d10 E | 0 | Blast(3) | 0.8 | 15 | – |

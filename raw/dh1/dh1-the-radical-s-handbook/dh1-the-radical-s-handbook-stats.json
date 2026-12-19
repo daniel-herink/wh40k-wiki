@@ -1,7 +1,7 @@
 {
  "slug": "dh1-the-radical-s-handbook",
  "pages": 240,
- "chars": 881240,
+ "chars": 881196,
  "avg_chars": 3671,
  "empty_pages": [
   1,
@@ -21,12 +21,12 @@
  "glyphs": 891705,
  "dup_dropped": 0,
  "rotated_dropped": 4220,
- "table_dropped": 2814,
+ "table_dropped": 2850,
  "running_dropped": 228,
  "drop_caps": 26,
  "tables_rendered": 11,
  "lig_joins": 10,
  "dup_ratio": 0.0,
- "seconds": 11.3,
+ "seconds": 11.2,
  "error": null
 }

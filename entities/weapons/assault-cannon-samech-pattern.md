@@ -15,9 +15,9 @@ class: ["Mounted"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Special | Wt |
-|---|---|---|---|---|---|---|---|---|---|
-| DW emperorprotects | 121 | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† 2 Full† | Tearing | 70 kg |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorprotects | 121 | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† | 2 Full† | Tearing | 70 kg |
 
 ## Description
 

@@ -19,7 +19,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 Very Rare | — |
+| DH1 Daemon Hunter | 71 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 | Very Rare |
 | RT intothestorm | 124 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
 | DH2 Enemies Beyond | 43 | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | — | Very Rare |
 

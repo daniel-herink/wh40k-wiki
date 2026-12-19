@@ -17,7 +17,7 @@ class: ["Mounted"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Special |
 |---|---|---|---|---|---|---|---|---|
-| DW firstfounding | 43 | Mounted | 20m | S/2/– | 3d10+5 R A Furioso Dreadnought may only purchase new Skills and | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
+| DW firstfounding | 43 | Mounted | 20m | S/2/– | 3d10+5 R | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
 
 ## Description
 

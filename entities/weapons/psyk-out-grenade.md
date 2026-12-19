@@ -18,7 +18,7 @@ class: ["Thrown"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Thrown | SBx3m | S/–/– | 1d10 X† | 0 | 1 | — | Blast (3) | 1 kg | 5000 Very Rare | — |
+| DH1 Daemon Hunter | 68 | Thrown | SBx3m | S/–/– | 1d10 X† | 0 | 1 | — | Blast (3) | 1 kg | 5000 | Very Rare |
 | DH2 Enemies Beyond | 42 | Thrown | SBx3 | S/–/– | 1d10 X | 0 | 1 | — | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
 
 ## Description

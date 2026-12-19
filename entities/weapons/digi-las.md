@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special 0.1 kg | Extremely Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | 0.1 kg | Extremely Rare |
 
 ## Description
 

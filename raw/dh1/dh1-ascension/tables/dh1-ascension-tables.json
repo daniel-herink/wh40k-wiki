@@ -63,8 +63,8 @@
       "Dam": "2d5+5 E",
       "Pen": "5",
       "Clip": "1",
-      "Rld": "Special 0.1 kg",
-      "Wt": "",
+      "Rld": "Special",
+      "Wt": "0.1 kg",
       "Special": "",
       "Availability": "Extremely Rare"
      },
@@ -81,8 +81,8 @@
       "Pen": "5",
       "Clip": "",
       "Rld": "",
-      "Wt": "0.1 kg Blast (3)",
-      "Special": "",
+      "Wt": "0.1 kg",
+      "Special": "Blast (3)",
       "Availability": "Extremely Rare"
      },
      "section": "Exotic Weapons",
@@ -98,8 +98,8 @@
       "Pen": "2",
       "Clip": "5",
       "Rld": "2 Full",
-      "Wt": "6.5 kg Reliable, Sanctified",
-      "Special": "",
+      "Wt": "6.5 kg",
+      "Special": "Reliable, Sanctified",
       "Availability": "Very Rare"
      },
      "section": "Exotic Weapons",
@@ -115,8 +115,8 @@
       "Pen": "5",
       "Clip": "16",
       "Rld": "Full",
-      "Wt": "5.5 kg Tearing",
-      "Special": "",
+      "Wt": "5.5 kg",
+      "Special": "Tearing",
       "Availability": "Near Unique"
      },
      "section": "Exotic Weapons",
@@ -216,7 +216,7 @@
       "Dam": "1d10+7 E",
       "Pen": "7",
       "Clip": "40",
-      "Rld": "Rld 5 Full",
+      "Rld": "5 Full",
       "Wt": "9 kg",
       "Special": "Overheats",
       "Availability": "Very Rare"

@@ -65,7 +65,7 @@
       "Class": "Mounted",
       "Range": "20m",
       "RoF": "S/2/–",
-      "Dam": "3d10+5 R A Furioso Dreadnought may only purchase new Skills and",
+      "Dam": "3d10+5 R",
       "Pen": "4",
       "Clip": "40",
       "Special": "Blast (3), Razor-Sharp, Scatter"
@@ -95,8 +95,7 @@
      109.0,
      115.0,
      121.0,
-     134.0,
-     161.5
+     134.0
     ]
    }
   },

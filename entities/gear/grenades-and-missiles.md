@@ -39,7 +39,7 @@ sources:
 | [Astartes Frag Grenade](#astartes-frag-grenade) | DW |
 | [Astartes Frag Missile](#astartes-frag-missile) | DW |
 | [Astartes Incendiary Grenade](#astartes-incendiary-grenade) | DW |
-| [Astartes Incendiary Missile –](#astartes-incendiary-missile) | DW |
+| [Astartes Incendiary Missile](#astartes-incendiary-missile) | DW |
 | [Astartes Krak Grenade](#astartes-krak-grenade) | DW |
 | [Astartes Krak Missile](#astartes-krak-missile) | DW |
 | [Astartes Nova Grenade](#astartes-nova-grenade) | DW |
@@ -273,11 +273,11 @@ _No description in source._
 
 _No description in source._
 
-## Astartes Incendiary Missile –
+## Astartes Incendiary Missile
 
-| Source | Page | Range | Dam | Pen | Special | Wt |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | – | 1d10+3 E | 0 | Blast (5) | 2 kg |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | – | – | 1d10+3 E | 0 | Blast (5) | 2 kg |
 
 ### Description
 

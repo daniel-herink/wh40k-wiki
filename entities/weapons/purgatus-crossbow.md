@@ -18,7 +18,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | — | 6.5 kg Reliable, Sanctified | Very Rare |
+| DH1 Ascension | 138 | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | Reliable, Sanctified | 6.5 kg | Very Rare |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 50m | S/–/– | 1d10+5 I | 0 | 5 | 2 Full | Reliable | 16 kg | Rare |
 
 ## Description

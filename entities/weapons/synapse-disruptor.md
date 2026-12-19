@@ -15,9 +15,9 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Basic | 40m | S/–/– | Special | 0 | 10 | 2 Full | — | 5 kg | 3500 Very Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | Basic | 40m | S/–/– | Special | 0 | 10 | 2 Full | — | 5 kg | 3500 | Very Rare |
 
 ## Description
 

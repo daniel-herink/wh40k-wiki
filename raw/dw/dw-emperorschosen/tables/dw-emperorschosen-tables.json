@@ -177,7 +177,7 @@
       "Range": "150m",
       "RoF": "–/–/8",
       "Dam": "1d10+14 X",
-      "Pen": "7 this incident, but years later was returned by an unnamed",
+      "Pen": "7",
       "Clip": "60",
       "Rld": "Full",
       "Special": "Gyro-Stabilized, Tearing, Special",
@@ -224,8 +224,7 @@
      218.5,
      224.5,
      230.5,
-     242.5,
-     271.0
+     242.5
     ]
    }
   },

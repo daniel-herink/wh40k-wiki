@@ -18,7 +18,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 121 | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11 kg | 2,000 Very Rare | — |
+| DH1 The Inquisitor's Handbook | 121 | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11 kg | 2,000 | Very Rare |
 | DH1 The Inquisitor's Handbook | 251 | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11 kg | 2,000 | Very Rare |
 
 ## Description

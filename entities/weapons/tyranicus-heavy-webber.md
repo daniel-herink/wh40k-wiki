@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | Blast (4) Snare | 12 kg | 2500 Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | Blast (4) Snare | 12 kg | 2500 | Rare |
 
 ## Description
 

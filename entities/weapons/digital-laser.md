@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Cost |
-|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 68 | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special Reliable | 0.1 kg | 9000 Unique |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 kg | 9000 | Unique |
 
 ## Description
 

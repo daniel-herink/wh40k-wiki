@@ -211,6 +211,22 @@
    "category_text": "Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl projectiles at incredible velocities. Numerous variants on this technology exist, but the two most common are the rail rifle, carried by Tau Pathfinders and sniper drones, and the heavy rail rifle mounted on Broadside Battlesuits. The rail rifle is deployed as a sniper weapon and is capable of killing even large creatures like Ogryns and Tyranid Warriors in a single shot."
   },
   {
+   "table": 2,
+   "row": 7,
+   "name": "Tau Photon Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 29,
+   "section": null,
+   "match": "exact",
+   "page": 29,
+   "heading": "Tau Photon Grenade",
+   "text": "Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape. Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.",
+   "chars": 332,
+   "category_heading": "TAU WEAPONS",
+   "category_page": 29,
+   "category_text": "In the field of weapons research and construction, the Tau are extremely advanced, making good use of stable plasma generation and containment technology, as well as magnetic induction coils to propel solid slug munitions at supersonic speeds."
+  },
+  {
    "table": 3,
    "row": 0,
    "name": "Airbursting Fragmentation Projector",

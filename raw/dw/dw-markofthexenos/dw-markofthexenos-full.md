@@ -687,7 +687,7 @@ Table 1-2: Tyranid Weapons
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|
 | Spike Rifle | Basic | 80m | S/–/– | 1d10+4 R | 0 | — | — | — |
-| Spine Fist | Pistol | 25m | Special† 1d10 R |  | 4 | — | — | Twin-linked |
+| Spine Fist | Pistol | 25m | Special† | 1d10 R | 4 | — | — | Twin-linked |
 | Strangleweb | Basic | 30m | S/–/– | 1d10 I | — | — | — | Deadly Snare, Devastating (1) |
 
 † A Tyranid creature can fire only single shots from its Spine Fists unless it has the Swift Attack or Lightning Attack talents. Creatures

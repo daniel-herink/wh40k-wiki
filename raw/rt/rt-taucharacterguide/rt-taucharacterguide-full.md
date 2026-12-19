@@ -929,8 +929,6 @@ Photon grenades are defensive weapons, meant to blind attackers as they approach
 
 Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
 
-Tau Photon Grenade Thrown SBx3m S/–/– – – – – Blast (12) 0.5 Rare
-
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
@@ -942,6 +940,7 @@ Tau Photon Grenade Thrown SBx3m S/–/– – – – – Blast (12) 0.5 Rare
 | Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
 | Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
 | Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
+| Tau Photon Grenade | Thrown | SBx3m | S/–/– | – | – | – | – | Blast (12) | 0.5 kg | Rare |
 
 <!-- page 30 -->
 

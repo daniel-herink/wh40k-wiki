@@ -17,7 +17,7 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW emperorschosen | 42 | Heavy | 150m | –/–/8 | 1d10+14 X | 7 this incident, but years later was returned by an unnamed | 60 | Full | Gyro-Stabilized, Tearing, Special | 68 kg | 55 | Hero |
+| DW emperorschosen | 42 | Heavy | 150m | –/–/8 | 1d10+14 X | 7 | 60 | Full | Gyro-Stabilized, Tearing, Special | 68 kg | 55 | Hero |
 
 ## Description
 

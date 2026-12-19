@@ -979,8 +979,8 @@
     },
     {
      "cells": {
-      "Name": "Astartes Incendiary Missile –",
-      "Class": "",
+      "Name": "Astartes Incendiary Missile",
+      "Class": "–",
       "Range": "–",
       "RoF": "–",
       "Dam": "1d10+3 E",

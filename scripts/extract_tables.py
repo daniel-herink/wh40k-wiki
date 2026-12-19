@@ -375,9 +375,13 @@ def repair(cells):
     CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*(?:[,/]|or)\s*(?:Melee|Thrown))?[†‡*]*"
     RNG = r"(?:SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
     if "Class" in cells and not cells["Class"]:
-        m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?(?:\s+(\S+/\S*/\S*))?$", cells["Name"])
+        m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?(?:\s+(\S+/\S*/\S*))?(?:\s+([–—]))?$", cells["Name"])
+        if m and m.group(5) and not (m.group(4) and "Dam" in cells and not cells["Dam"]):
+            m = None
         if m and (not m.group(4) or (ROF_RE.match(m.group(4)) and m.group(3) and not cells.get("RoF", "x"))):
             cells["Name"], cells["Class"] = m.group(1), m.group(2)
+            if m.group(5):   # "Tau Photon Grenade Thrown SBx3m S/–/– –" (RT Tau Character Guide p29): Dam "–" too
+                cells["Dam"] = m.group(5)
             if m.group(3) and "Range" in cells and not cells["Range"]:
                 cells["Range"] = m.group(3)
             elif m.group(3) and "Range" in cells and "Dam" in cells and not cells["Dam"] and \
@@ -394,6 +398,12 @@ def repair(cells):
         m = re.match(r"^(.*?)\s+(Melee|Thrown|Pistol|Basic)\s+or$", cells["Name"])
         if m and re.fullmatch(r"(Melee|Thrown)?", cells["Class"]):
             cells["Name"], cells["Class"] = m.group(1), f"{m.group(2)} or {cells['Class'] or 'Thrown'}"
+    # Name | Class: a dash Class set close to a long name, one PDF cell ("Astartes Incendiary Missile –", DW Living
+    # Errata p12; the other missiles there print Class "–")
+    if "Class" in cells and not cells["Class"]:
+        m = re.match(r"^(.*\S)\s+([–—])$", cells["Name"])
+        if m:
+            cells["Name"], cells["Class"] = m.group(1), m.group(2)
     # Class | Dam: "Mounted 2d10 E" with Dam empty (DW GM Kit p34 Astartes Chainfist; melee table has no Range)
     if "Class" in cells and "Dam" in cells and not cells["Dam"]:
         m = re.match(r"^((?:Melee|Thrown|Pistol|Basic|Heavy|Mounted)[†‡*]*)\s+(\d*d\d+(?:\s*[+–-]\s*\d+)?\s*[IREX][†‡*]*)$",
@@ -457,6 +467,48 @@ def repair(cells):
         m = re.match(r"^(\d+|—|–)\s+(\d+\s*\(×\d+\)|\d+|N/A)\s+((?:\d\s*)?(?:Full|Half)(?:\s*\(each\))?)$", cells["Pen"])
         if m:
             cells["Pen"], cells["Clip"], cells["Rld"] = m.group(1), m.group(2), m.group(3)
+    # Clip | Rld glued in Clip: "200† 2 Full†" with Rld empty (DW Emperor Protects p121); and Clip "24 2Full" with
+    # Rld holding the next cells "Scatter, Unreliable 7kg" (DH1 Inquisitor's Handbook p162 Shotcannon)
+    if "Clip" in cells and "Rld" in cells:
+        m = re.match(r"^(\d+[†‡*]*)\s+(\d\s*Full[†‡*]*|Full[†‡*]*|Half)$", cells["Clip"])
+        if m:
+            rest = cells["Rld"]
+            cells["Clip"], cells["Rld"] = m.group(1), re.sub(r"^(\d)\s*Full", r"\1 Full", m.group(2))
+            if rest and "Special" in cells and not cells["Special"]:
+                mw = re.match(r"^(.*?)\s*([\d.]+\s*kg)$", rest)
+                if mw and "Wt" in cells and not cells["Wt"]:
+                    cells["Special"], cells["Wt"] = mw.group(1), mw.group(2)
+                else:
+                    cells["Special"] = rest
+    # Pen | Special: "0 Primitive, Snare," + "Unwieldy" (DH1 Inquisitor's Handbook p164 Man-Catcher: the wrapped
+    # quality list started in Pen)
+    if "Pen" in cells and "Special" in cells:
+        m = re.match(r"^(\d+|—|–)\s+([A-Z][A-Za-z ]+,.*)$", cells["Pen"])
+        if m:
+            cells["Pen"] = m.group(1)
+            cells["Special"] = (m.group(2) + " " + cells["Special"]).strip()
+    # Rld | Wt / Rld | Special: "Special 0.1 kg" (DH1 Ascension p138 Digi-las), "Special Reliable" (DH1 Daemon
+    # Hunter p68 Digital Laser), "Rld 5 Full" (Ascension p138 Ryza Plasma Gun: the header word "Rld" printed
+    # again inside the wrapped row)
+    if "Rld" in cells:
+        cells["Rld"] = re.sub(r"^Rld\s+(?=\d)", "", cells["Rld"])
+        m = re.match(r"^(Special|N/A|\d*\s*Full|Half|—|–)\s+([\d.]+\s*kg)$", cells["Rld"])
+        if m and "Wt" in cells and not cells["Wt"]:
+            cells["Rld"], cells["Wt"] = m.group(1), m.group(2)
+        m = re.match(r"^(Special|N/A)\s+([A-Z][A-Za-z ,()\d]+)$", cells["Rld"])
+        if m and "Special" in cells and not cells["Special"]:
+            cells["Rld"], cells["Special"] = m.group(1), m.group(2)
+    # Wt | Special: "0.1 kg Blast (3)" / "6.5 kg Reliable, Sanctified" with Special empty (DH1 Ascension p138:
+    # Wt precedes Special in that table)
+    if "Wt" in cells and "Special" in cells and not cells["Special"]:
+        m = re.match(r"^([\d.]+\s*kg|—)\s+([A-Z].*)$", cells["Wt"])
+        if m:
+            cells["Wt"], cells["Special"] = m.group(1), m.group(2)
+    # Class | Range: "Exotic 10m" with Range empty (DH1 Inquisitor's Handbook p96 Fedrid Razor Disk)
+    if "Class" in cells and "Range" in cells and not cells["Range"]:
+        m = re.match(r"^(Exotic|Melee|Thrown|Pistol|Basic|Heavy|Mounted)\s+(\d[\d,.]*\s*m|SB\s*[x×]\s*\d+m?)$", cells["Class"])
+        if m:
+            cells["Class"], cells["Range"] = m.group(1), m.group(2)
     # Range | RoF | Dam | Pen spilled leftwards into Range (DH1 Inquisitor's Handbook: "100m S/2/– 1d10+3 E" +
     # "" + "", or "120m –/–/10" + "3d10+5 I" + ""): the Range cell holds a two-slash RoF token, which a real Range
     # never does. Re-split the concatenated cells by value shape; only applied when the whole run parses.
@@ -487,6 +539,12 @@ def repair(cells):
     # RoF | Dam: "S/–/– 1" + "d10+4 E"  ->  "S/–/–" + "1d10+4 E"
     if "RoF" in cells and "Dam" in cells:
         rof, dam = cells["RoF"], cells["Dam"]
+        # "Special† 1d10 R" (DW Mark of the Xenos p35 Spine Fist), "S/3//– 1d10+3 I" (DH1 Inquisitor's Handbook
+        # p254 Stub Automatic, doubled slash as printed) with Dam empty
+        m = re.match(r"^(Special[†‡*]*|S/\d*/+[–\-\d]*)\s+(\d*d\d+.*)$", rof)
+        if m and not dam:
+            cells["RoF"], cells["Dam"] = m.group(1), m.group(2)
+            rof, dam = cells["RoF"], cells["Dam"]
         m = re.match(r"^(\S+/\S*/\S*)\s+(.+)$", rof)
         if m and ROF_RE.match(m.group(1)):
             cells["RoF"], cells["Dam"] = m.group(1), (m.group(2) + dam).strip()
@@ -512,7 +570,7 @@ def repair(cells):
             cells["Pen"] = m2.group(2)
     # Rld | Special: "2Full Prim" + "itive, Unreliable"
     if "Rld" in cells and "Special" in cells:
-        m = re.match(r"^(\d*\s?Full(?:\s*\(each\))?|Half|Free|—|–|-)\s*(\S.*)?$", cells["Rld"])
+        m = re.match(r"^(\d*\s?Full(?:\s*\(each\))?[†‡*]*|Half|Free|—|–|-)\s*(\S.*)?$", cells["Rld"])
         if m and m.group(2):
             cells["Rld"] = m.group(1)
             cells["Special"] = (m.group(2) + cells["Special"]).strip()
@@ -535,6 +593,10 @@ def repair(cells):
             cells[c] = re.sub(r"(?<=[A-Za-z])\s+\d{1,3}$", "", cells[c])
     # Cost | Availability: "1,20" + "0 Rare"
     if "Cost" in cells and "Availability" in cells:
+        # "9000 Unique" / "3500 Very Rare" in Cost with Availability empty (DH1 Daemon Hunter p68)
+        m = re.match(r"^([\d,]+|—|–)\s+(" + AVAIL_RE.pattern + r")$", cells["Cost"])
+        if m and not cells["Availability"]:
+            cells["Cost"], cells["Availability"] = m.group(1), m.group(2)
         m = re.match(r"^(\d+)\s+(.+)$", cells["Availability"])
         if m and re.match(r"^[\d,]+$", cells["Cost"]):
             cells["Cost"] += m.group(1)
@@ -640,6 +702,14 @@ def close_table(a: ActiveTable):
             continue
         dedup.append(y)
     anchors = dedup
+    # a row printed as one full data line with wrapped fragments just above and below it, close enough to be
+    # one visual row: "Xenarch" + "1d10+3" + "Inaccurate," + "10" / data line / "Death-Arc" + "E" + "Shocking" +
+    # "kg" (DH1 Radical's Handbook p202), "50–" / "Mole Mortar ... 50kg" / "200m" (OW core p185). The fragment
+    # lines fill enough columns to look like rows of their own, which split one weapon into three (two of them
+    # nameless and dropped). A line within 7.5pt of a much fuller line is a wrap of it, not a row.
+    nv = {y: n_values(cells) for y, cells, *_ in a.raw}
+    anchors = [y for y in anchors
+               if not any(0 < abs(y - o) <= 7.5 and nv.get(o, 0) >= nv.get(y, 0) + 3 for o in anchors)]
     # a row whose data is split over two close baselines, neither full enough alone (RT Into the Storm p131: "Heavy
     # Power" + "150" + "Extremely" on one line, "All" + "9" 6pt below, so Heavy Power Armour merged into its
     # neighbours as "Flexsteel Heavy Power" / "Armour Thermal" AP "9 3"). Two lines <= 7pt apart, filling disjoint
@@ -701,6 +771,14 @@ def close_table(a: ActiveTable):
         # Sacrifice row). Real wrapped names are a few words per line.
         # The prose line can spill past the Name column into Wt/Req, so count words over the whole line.
         if y not in rows and cells.get("Name") and sum(len(cells[c].split()) for c in filled) >= 9:
+            continue
+        # a long line that starts in a short stat column is prose beside the table, not a wrap: no Pen, Dam, Clip
+        # or Rld value runs to six words ("this incident, but years later was returned by an unnamed" in Pen, DW
+        # Emperor's Chosen p42; "A Furioso Dreadnought may only purchase new Skills and" in Dam, DW First
+        # Founding p43)
+        if y not in rows and len(filled) == 1 and filled[0] in ("Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld",
+                                                                "AP", "Wt", "Cost") \
+                and len(cells[filled[0]].split()) >= 6:
             continue
         # a sentence on a line of its own in a stat column is prose from a sidebar running beside the table
         # ("Early Warning Override: Once per Encounter, the Explorer" / "may make an Overwatch Action as a
@@ -782,7 +860,7 @@ def close_table(a: ActiveTable):
             if len(re.findall(r"\d*d\d+", r["cells"].get("Dam", ""))) > 1:
                 issues.append("two damage values: probably two rows merged")
             if len(re.findall(r"SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|\d+\s*m\b", r["cells"].get("Range", ""))) > 1 or \
-                    len(r["cells"].get("AP", "").split()) > 1:
+                    len(re.sub(r"\s*\((\d+ on \w+|\w+ \d+)\)$", "", r["cells"].get("AP", "")).split()) > 1:
                 issues.append("two ranges/AP values: probably two rows merged")
             if issues:
                 r["issues"] = issues

@@ -3185,7 +3185,7 @@ Table 3-1: Feral And Feudal Primitive And Exotic Ranged Weapons
 | Composite Bow | Basic | 40m | S/–/– | 1d10+2 R | 1 | 1 | Half | Accurate, Primitive | 3kg | 50 | Uncommon |
 | Crossbow, Heavy | Basic | 80m | S/–/– | 1d10+4 R | 2 | 1 | 4 Full | Primitive | 5 kg | 75 | Rare |
 | Deuce Pistol | Pistol | 15m | S/2/– | 1d10+2 I | 0 | 2 | 3 Full | Primitive, Unreliable | 2kg | 40 | Common |
-| Fedrid Razor Disk | Exotic 10m |  | S/–/– | 1d10 R† | 1 | 1 | — | Primitive | 0.5kg | 50 | Average |
+| Fedrid Razor Disk | Exotic | 10m | S/–/– | 1d10 R† | 1 | 1 | — | Primitive | 0.5kg | 50 | Average |
 | Flick Bow | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive, Special | 1kg | 30 | Scarce |
 | Javelin | Thrown | 18m | S/–/– | 1d10† R | 1 | 1 | — | Primitive | 1kg | 8 | Plentiful |
 | Longbow | Basic | 50m | S/–/– | 1d10+2 R | 2 | 1 | Half | Primitive | 3kg | 20 | Average |
@@ -4084,7 +4084,7 @@ Like most military autopistols, the Talon may also use an extended 30 round clip
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
-| Angelus | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11kg | 2,000 Very Rare |  |
+| Angelus | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11kg | 2,000 | Very Rare |
 | Mauler | Pistol | 30m | S/3/– | 1d10+5 X | 4 | 6 | Full | Reliable | 2.75kg | 375 | Very Rare |
 | Spitfire | Pistol | 20m | S/–/– | 1d10+3 X | 0 | 3 | Full | Unreliable | 3kg | 75 | Scarce |
 
@@ -5553,7 +5553,7 @@ Table 5-6: Void Ranged Weapons
 | Stingray | Basic | 15m | S/–/– | 1d10+3 E | 2 | 4 | Full | Flame | 3kg | 100 | Average |
 | **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
 | Ironclaw | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5kg | 80 | Scarce |
-| Shotcannon | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 2Full | Scatter, Unreliable 7kg |  |  | 700 | Scarce |
+| Shotcannon | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | Scatter, Unreliable | 7kg | 700 | Scarce |
 | Irontalon | Pistol | 20m | S/2/5 | 1d10+2 I | 0 | 15 | Full | Primitive. Reliable, | 2kg | 150 | Rare |
 | Shotgun Pistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, ScatterTearing | 1kg | 60 | Average |
 
@@ -5664,7 +5664,7 @@ Table 5-7: Void Melee Weapons
 | Boarding Pike† | Melee | — | 1d10+3 X | 2 | Primitive | 4kg | 30 | Common |
 | Chimera Pistol Sword* | Melee | — | 1d10+1 R | 2 | Primitive | 3.5kg | 130 | Scarce |
 | Kraken Tooth Dagger | Melee or Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4kg | 200 | Rare |
-| Man-Catcher† | Melee | — | 1d10 I | 0 Primitive, Snare, | Unwieldy | 8kg | 60 | Scarce |
+| Man-Catcher† | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8kg | 60 | Scarce |
 | Naval Shield | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 9kg | 75 | Average |
 | Short Sword | Melee | — | 1d10–1 R | 0 | Primitive | 1.5kg | 12 | Common |
 | **Shock Weapons** |  |  |  |  |  |  |  |  |
@@ -8915,7 +8915,7 @@ Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast
 | Scalptaker | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 2kg | 40 | Plentiful |
 | Shotgun Pistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, Scatter | 1kg | 60 | Average |
 | Stormchild | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
-| Stub Automatic | Pistol | 30m | S/3//– 1d10+3 I |  | 0 | 9 | Full | — | 1.5kg | 50 | Plentiful |
+| Stub Automatic | Pistol | 30m | S/3//– | 1d10+3 I | 0 | 9 | Full | — | 1.5kg | 50 | Plentiful |
 | Stub Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1kg | 40 | Plentiful |
 | Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — | 2.3kg | 70 | Common |
 

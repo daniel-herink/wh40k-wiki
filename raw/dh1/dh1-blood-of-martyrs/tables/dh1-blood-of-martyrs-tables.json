@@ -369,10 +369,7 @@
       "Availability": "Very Rare"
      },
      "section": null,
-     "y": 644.0,
-     "issues": [
-      "two ranges/AP values: probably two rows merged"
-     ]
+     "y": 644.0
     },
     {
      "cells": {
@@ -432,10 +429,7 @@
       "Availability": "Very Rare"
      },
      "section": null,
-     "y": 706.5,
-     "issues": [
-      "two ranges/AP values: probably two rows merged"
-     ]
+     "y": 706.5
     }
    ],
    "header_x": [

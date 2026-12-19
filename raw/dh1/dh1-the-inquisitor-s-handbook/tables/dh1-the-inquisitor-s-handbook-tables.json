@@ -96,8 +96,8 @@
     {
      "cells": {
       "Name": "Fedrid Razor Disk",
-      "Class": "Exotic 10m",
-      "Range": "",
+      "Class": "Exotic",
+      "Range": "10m",
       "RoF": "S/–/–",
       "Dam": "1d10 R†",
       "Pen": "1",
@@ -645,8 +645,8 @@
       "Rld": "3 Full",
       "Special": "Accurate",
       "Wt": "11kg",
-      "Cost": "2,000 Very Rare",
-      "Availability": ""
+      "Cost": "2,000",
+      "Availability": "Very Rare"
      },
      "section": "Bolt Weapons",
      "y": 240.5
@@ -3325,10 +3325,10 @@
       "RoF": "S/3/–",
       "Dam": "2d10 I",
       "Pen": "0",
-      "Clip": "24 2Full",
-      "Rld": "Scatter, Unreliable 7kg",
-      "Special": "",
-      "Wt": "",
+      "Clip": "24",
+      "Rld": "2 Full",
+      "Special": "Scatter, Unreliable",
+      "Wt": "7kg",
       "Cost": "700",
       "Availability": "Scarce"
      },
@@ -3500,8 +3500,8 @@
       "Class": "Melee",
       "Range": "—",
       "Dam": "1d10 I",
-      "Pen": "0 Primitive, Snare,",
-      "Special": "Unwieldy",
+      "Pen": "0",
+      "Special": "Primitive, Snare, Unwieldy",
       "Wt": "8kg",
       "Cost": "60",
       "Availability": "Scarce"
@@ -9246,8 +9246,8 @@
       "Name": "Stub Automatic",
       "Class": "Pistol",
       "Range": "30m",
-      "RoF": "S/3//– 1d10+3 I",
-      "Dam": "",
+      "RoF": "S/3//–",
+      "Dam": "1d10+3 I",
       "Pen": "0",
       "Clip": "9",
       "Rld": "Full",

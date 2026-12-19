@@ -30,11 +30,11 @@
       "Dam": "1d10+3 E",
       "Pen": "7",
       "Clip": "1",
-      "Rld": "Special Reliable",
-      "Special": "",
+      "Rld": "Special",
+      "Special": "Reliable",
       "Wt": "0.1",
-      "Cost": "9000 Unique",
-      "Availability": ""
+      "Cost": "9000",
+      "Availability": "Unique"
      },
      "section": "Las",
      "y": 484.0
@@ -51,8 +51,8 @@
       "Rld": "2 Full",
       "Special": "—",
       "Wt": "5kg",
-      "Cost": "3500 Very Rare",
-      "Availability": ""
+      "Cost": "3500",
+      "Availability": "Very Rare"
      },
      "section": "Las",
      "y": 496.5
@@ -159,8 +159,8 @@
       "Rld": "2 Full",
       "Special": "Blast (4) Snare",
       "Wt": "12kg",
-      "Cost": "2500 Rare",
-      "Availability": ""
+      "Cost": "2500",
+      "Availability": "Rare"
      },
      "section": "Exotic",
      "y": 639.0
@@ -177,8 +177,8 @@
       "Rld": "—",
       "Special": "Blast (3)",
       "Wt": "1kg",
-      "Cost": "5000 Very Rare",
-      "Availability": ""
+      "Cost": "5000",
+      "Availability": "Very Rare"
      },
      "section": "Grenade",
      "y": 670.0
@@ -338,8 +338,8 @@
       "Pen": "0",
       "Special": "Balanced",
       "Wt": "2kg",
-      "Cost": "1000 Rare",
-      "Availability": ""
+      "Cost": "1000",
+      "Availability": "Rare"
      },
      "section": "Primitive",
      "y": 584.0
@@ -352,8 +352,8 @@
       "Pen": "3",
       "Special": "Balanced, Sanctified",
       "Wt": "3kg",
-      "Cost": "3000 Very Rare",
-      "Availability": ""
+      "Cost": "3000",
+      "Availability": "Very Rare"
      },
      "section": "Primitive",
      "y": 596.5
@@ -366,8 +366,8 @@
       "Pen": "0",
       "Special": "Flexible, Sanctified",
       "Wt": "5kg",
-      "Cost": "3000 Very Rare",
-      "Availability": ""
+      "Cost": "3000",
+      "Availability": "Very Rare"
      },
      "section": "Primitive",
      "y": 609.0
@@ -380,8 +380,8 @@
       "Pen": "0",
       "Special": "Balanced, Sanctified",
       "Wt": "4kg",
-      "Cost": "2000 Very Rare",
-      "Availability": ""
+      "Cost": "2000",
+      "Availability": "Very Rare"
      },
      "section": "Primitive",
      "y": 621.5
@@ -394,8 +394,8 @@
       "Pen": "6",
       "Special": "Power Field",
       "Wt": "3kg",
-      "Cost": "9000 Very Rare",
-      "Availability": ""
+      "Cost": "9000",
+      "Availability": "Very Rare"
      },
      "section": "Power",
      "y": 646.5
@@ -408,8 +408,8 @@
       "Pen": "10",
       "Special": "Power Field, Unwieldly",
       "Wt": "18kg",
-      "Cost": "5000 Very Rare",
-      "Availability": ""
+      "Cost": "5000",
+      "Availability": "Very Rare"
      },
      "section": "Power",
      "y": 659.0

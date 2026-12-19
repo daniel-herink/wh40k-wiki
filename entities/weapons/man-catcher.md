@@ -19,7 +19,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10 I | 0 Primitive, Snare, | Unwieldy | 8 kg | 60 | Scarce |
+| DH1 The Inquisitor's Handbook | 164 | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8 kg | 60 | Scarce |
 | DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8 kg | 60 | Scarce |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | 2m | 1d10 I | 0 | Snare (4), Unwieldy | 8 kg | — | Scarce |
 

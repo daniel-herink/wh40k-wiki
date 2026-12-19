@@ -18,7 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 162 | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 2Full | Scatter, Unreliable 7kg | — | — | 700 | Scarce |
+| DH1 The Inquisitor's Handbook | 162 | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | Scatter, Unreliable | 7 kg | 700 | Scarce |
 | DH1 The Inquisitor's Handbook | 254 | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | Scatter, Unreliable | 12 kg | 700 | Scarce |
 
 ## Description

@@ -3108,7 +3108,7 @@ If, codex tactics to the contrary, the Battle-Brothers decide to make a frontal 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|
 | **SaMeCh pattern weaponS** |  |  |  |  |  |  |  |  |  |
-| Assault Cannon (Samech Pattern) | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† 2 Full† |  | Tearing | 70 kg |
+| Assault Cannon (Samech Pattern) | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† | 2 Full† | Tearing | 70 kg |
 | Missile Launcher (Samech Pattern)†† | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full |  | 40 kg |
 
 †Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively

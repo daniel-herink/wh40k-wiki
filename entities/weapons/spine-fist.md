@@ -15,9 +15,9 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Pen | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 35 | Pistol | 25m | Special† 1d10 R | 4 | — | — | Twin-linked |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 35 | Pistol | 25m | Special† | 1d10 R | 4 | — | — | Twin-linked |
 
 ## Description
 

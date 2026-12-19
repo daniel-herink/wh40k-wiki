@@ -4992,11 +4992,9 @@ Prized by snipers, the needle rifle offers the perfect combination of range, ste
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Mole Mortar | Heavy |  | S/–/– | 2d10+2 X | 2 | 1 | Full |  | 50kg |  |
+| Mole Mortar | Heavy | 50– 200m | S/–/– | 2d10+2 X | 2 | 1 | Full | Inaccurate, Indirect (2), Shocking, Blast (4) | 50kg | Extremely Rare |
 | Needle Pistol | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic (5), Felling (1) | 1.5kg | Very Rare |
 | Needle Rifle | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic (5), Felling (1) | 2kg | Very Rare |
-
-50– Inaccurate, Indirect (2), Extremely 200m Shocking, Blast (4) Rare
 
 <!-- page 186 -->
 

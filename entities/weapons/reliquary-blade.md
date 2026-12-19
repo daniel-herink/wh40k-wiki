@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special | Wt | Cost |
-|---|---|---|---|---|---|---|---|
-| DH1 Daemon Hunter | 71 | Melee | 1d10+2 R | 3 | Balanced, Sanctified | 3 kg | 3000 Very Rare |
+| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 71 | Melee | 1d10+2 R | 3 | Balanced, Sanctified | 3 kg | 3000 | Very Rare |
 
 ## Description
 

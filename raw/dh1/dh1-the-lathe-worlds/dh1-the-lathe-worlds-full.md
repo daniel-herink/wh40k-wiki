@@ -1419,10 +1419,9 @@ As connecting an Integrated Weapon to something other than a Potentia Coil is ta
 | Phased Plasma Rifle | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | 1200 | Very Rare |
 | Catalytic Mass Driver | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | — | 7kg | 600 | Very Rare |
 | Heavy Catalytic Mass Driver | Heavy | 150m | S/–/10 | 1d10+4 R | 12 | N/A | N/A | — | 16 kg | 2800 | Very Rare |
+| Graviton Pulse Launcher | Heavy | 20m | S/–/– | † | — | N/A | N/A | Blast (6), Inaccurate | 24 kg | 4700 | Extremely Rare |
 
 †See item entry for the details.
-
-Graviton Pulse Bl ast (6), Heavy 20m S/ –/– † — N/A N/A Launcher In accurate
 
 †See item entry for the details.
 
@@ -1435,8 +1434,6 @@ The Lathe-Lasblaster sits at the pinnacle of Lathe-based las technology. Issued 
 Once a technology that could have supplanted all other forms of offensive firepower, plasma technology is now all but lost to the Imperium. Very few forge worlds possess the knowledge to create plasma weapons, and most of those only manage to do so by following ancient sets of instructions created millennia ago. As one of the more dangerous special issue weapons within the Crimson Guard, the Phased Plasma Rifle does away with many of the drawbacks common to Imperial plasma weaponry, all but eliminating the need for recharging, and significantly reducing the excess heat that conventional plasma weapons tend to generate. This technology is guarded jealously, and since it was rediscovered the Tech-Priests of the Lathes have refused any attempts to adapt the technology for more general use. From their perspective, the Phased Plasma Rifle is a weapon of
 
 '!
-
-24 Extremely 4700 kg Rare
 
 purity, and to change it in any way would defile the machinespirits that drive each weapon. With the Adeptus Mechanicus’ glacial opinion unlikely to change, this weapon will remain only within the hands of the Crimson Guard.
 

@@ -1266,8 +1266,8 @@ Most commonly found throughout the Malfian Sub, Sting- Blunts are popular with M
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Las** |  |  |  |  |  |  |  |  |  |  |  |
-| Digital Laser | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special Reliable |  | 0.1 | 9000 Unique |  |
-| Synapse Disruptor | Basic | 40m | S/–/– | Special | 0 | 10 | 2 Full | — | 5kg | 3500 Very Rare |  |
+| Digital Laser | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special | Reliable | 0.1 | 9000 | Unique |
+| Synapse Disruptor | Basic | 40m | S/–/– | Special | 0 | 10 | 2 Full | — | 5kg | 3500 | Very Rare |
 | **Solid Projectile** |  |  |  |  |  |  |  |  |  |  |  |
 | Baraspian Palm Gun | Pistol | 5m | S/–/– | 1d10 R | 0 | 2 | Full | — | .5kg | 150 | Rare |
 | Hell Rifle | Basic | 300m | S/–/– | 2d10+4 R | 7 | — | — | Felling (2) | 10kg | — | Unique |
@@ -1275,9 +1275,9 @@ Most commonly found throughout the Malfian Sub, Sting- Blunts are popular with M
 | **Exotic** |  |  |  |  |  |  |  |  |  |  |  |
 | Conversion Beamer | Heavy | 100m | S/–/– | † | † | 4 | 2 Full | — | 85kg | — | Unique |
 | Empyrian Brain Mines | Exotic | SB x 3m | S/–/– | † | 0 | 1 | N/A | — | 1kg | 500 | Very Rare |
-| Tyranicus Heavy Webber | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | Blast (4) Snare | 12kg | 2500 Rare |  |
+| Tyranicus Heavy Webber | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | Blast (4) Snare | 12kg | 2500 | Rare |
 | **Grenade** |  |  |  |  |  |  |  |  |  |  |  |
-| Psyk-Out Grenade | Thrown | SBx3m | S/–/– | 1d10 X† | 0 | 1 | — | Blast (3) | 1kg | 5000 Very Rare |  |
+| Psyk-Out Grenade | Thrown | SBx3m | S/–/– | 1d10 X† | 0 | 1 | — | Blast (3) | 1kg | 5000 | Very Rare |
 | Psykotroke Grenades | Thrown | SBx3m | S/–/– | † | † | 1 | — | Blast (3) | 1kg | 500 | Rare |
 | Rad Grenades† | Thrown | SBx3m | S/–/– | 1d10 E | 0 | 1 | — | Blast (2) | 1kg | 500 | Rare |
 
@@ -1375,13 +1375,13 @@ True Names hold particular dread for daemons. To capitalize on this, the Ordo Ma
 | Blackwing Halberd | Melee | 1d10+3 R | 4 | Balanced | 5kg | 500 | Rare |
 | Great Hammer | Melee | 1d10+4 R | 2 | Unwieldly | 8kg | 70 | Common |
 | Daggered Vambracers | Melee | 1d10 R | 0 | Unwieldly | 1kg | 100 | Common |
-| Quicksilver Blade | Melee | 1d10+2 R | 0 | Balanced | 2kg | 1000 Rare |  |
-| Reliquary Blade | Melee | 1d10+2 R | 3 | Balanced, Sanctified | 3kg | 3000 Very Rare |  |
-| Sacred Incense | Melee | 1d10+2 I | 0 | Flexible, Sanctified | 5kg | 3000 Very Rare |  |
-| Truename Staff | Melee | 1d10 I | 0 | Balanced, Sanctified | 4kg | 2000 Very Rare |  |
+| Quicksilver Blade | Melee | 1d10+2 R | 0 | Balanced | 2kg | 1000 | Rare |
+| Reliquary Blade | Melee | 1d10+2 R | 3 | Balanced, Sanctified | 3kg | 3000 | Very Rare |
+| Sacred Incense | Melee | 1d10+2 I | 0 | Flexible, Sanctified | 5kg | 3000 | Very Rare |
+| Truename Staff | Melee | 1d10 I | 0 | Balanced, Sanctified | 4kg | 2000 | Very Rare |
 | **Power** |  |  |  |  |  |  |  |
-| Null Rod | Melee | 1d10+4 I | 6 | Power Field | 3kg | 9000 Very Rare |  |
-| Thunder Hammer | Melee | 2d10+4 E | 10 | Power Field, Unwieldly | 18kg | 5000 Very Rare |  |
+| Null Rod | Melee | 1d10+4 I | 6 | Power Field | 3kg | 9000 | Very Rare |
+| Thunder Hammer | Melee | 2d10+4 E | 10 | Power Field, Unwieldly | 18kg | 5000 | Very Rare |
 | **Shock** |  |  |  |  |  |  |  |
 | Concussion Mace | Melee | 1d10+3 I | 4 | Unwieldly, Volatile, Blast (1) | 15kg | 200 | Scarce |
 | Shock Staff | Melee | 1d10 I | 0 | Shocking | 4kg | 250 | Scarce |

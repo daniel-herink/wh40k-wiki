@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | Rld 5 Full | Overheats | 9 kg | Very Rare |
+| DH1 Ascension | 138 | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | Overheats | 9 kg | Very Rare |
 
 ## Description
 

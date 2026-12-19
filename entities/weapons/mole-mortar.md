@@ -21,7 +21,7 @@ class: ["Heavy"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Heavy | 50- 200m | S/–/– | † | † | 1 | Full | †, Indirect | 60 kg | 8000 | Very Rare |
 | RT intothestorm | 114 | Heavy | 50- 200m | S/-/- | 2d10+2 X | 2 | 1 | Full | Inaccurate, Shocking, Blast (4) | 50 kg | — | Extremely Rare |
-| OW Core Rulebook | 185 | Heavy | — | S/–/– | 2d10+2 X | 2 | 1 | Full | — | 50 kg | — | — |
+| OW Core Rulebook | 185 | Heavy | 50– 200m | S/–/– | 2d10+2 X | 2 | 1 | Full | Inaccurate, Indirect (2), Shocking, Blast (4) | 50 kg | — | Extremely Rare |
 
 ## Description
 

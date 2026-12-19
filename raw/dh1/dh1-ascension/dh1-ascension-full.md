@@ -3595,10 +3595,10 @@ A Twin-linked weapon represents two identical weapons connected together and lin
 | Hellgun | Basic | 50m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | 6 kg |  | Rare |
 | Hellpistol | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | 4 kg |  | Rare |
 | **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |
-| Digi-las | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special 0.1 kg |  |  | Extremely Rare |
-| Digital Explosive | Thrown | SBx3 | S/–/– | 3d10 X | 5 |  |  | 0.1 kg Blast (3) |  | Extremely Rare |
-| Purgatus Crossbow | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | 6.5 kg Reliable, Sanctified |  | Very Rare |
-| Executor Pistol (Bolt) | Pistol | 30m | S/2/– | 2d10+4 X | 5 | 16 | Full | 5.5 kg Tearing |  | Near Unique |
+| Digi-las | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special | 0.1 kg |  | Extremely Rare |
+| Digital Explosive | Thrown | SBx3 | S/–/– | 3d10 X | 5 |  |  | 0.1 kg | Blast (3) | Extremely Rare |
+| Purgatus Crossbow | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | 6.5 kg | Reliable, Sanctified | Very Rare |
+| Executor Pistol (Bolt) | Pistol | 30m | S/2/– | 2d10+4 X | 5 | 16 | Full | 5.5 kg | Tearing | Near Unique |
 | Executor Pistol (Needle) | Pistol | 30m | S/2/– | 1d10+5 R | 3 | 16 | Full | —† | Toxic | Near Unique |
 | Exitus Pistol | Pistol | 30m | S/3/– | 2d10+2 I | 9 | 5 | Full | 5 kg | Accurate | Near Unique |
 | Exitus Rifle | Basic | 200m | S/–/– | 2d10+2 I | 9 | 10 | Full | 9 kg | Accurate | Near Unique |
@@ -3606,7 +3606,7 @@ A Twin-linked weapon represents two identical weapons connected together and lin
 | Hellax Infernus | Pistol | 10m | S/–/– | 2d10+6 E | 14 | 5 | 2 Full | 2 kg | Sanctified | Unique |
 | **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Ryza-pattern Plasma Pistol | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | 4 kg | Overheats | Very Rare |
-| Ryza-pattern Plasma Gun | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | Rld 5 Full | 9 kg | Overheats | Very Rare |
+| Ryza-pattern Plasma Gun | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | 9 kg | Overheats | Very Rare |
 | **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Malleus Psycannon | Heavy | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | 20 kg | Tearing, Reliable, Sanctified | Extremely Rare |
 | Ryza-pattern Storm Bolter | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | 9 kg | Storm, Tearing | Extremely Rare |

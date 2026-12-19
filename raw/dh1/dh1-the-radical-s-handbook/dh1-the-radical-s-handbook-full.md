@@ -4626,17 +4626,14 @@ Discovered in the ruins of Molus, this unique set of armor has sparked much deba
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |  |
 | Morgauth Burn Caster | Basic | 20m | S/3/– | 1d10+4 E | 9 | 12 | 3 Full | Unstable | 4 kg | 2,750 | Scarce† |
-| Xenarch |  |  |  | 1d10+3 |  |  |  | Inaccurate, | 10 |  |  |
-| Death-Arc |  |  |  | E |  |  |  | Shocking | kg |  |  |
-
-Basic 100m S/3/6 0 100 Full 2,750 Very Rare
+| Xenarch Death-Arc | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 100 | Full | Inaccurate, Shocking | 10 kg | 2,750 | Very Rare |
 
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Melee Weapons** |  |  |  |  |  |  |  |  |  |  |  |
-| Aether Lance | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 Very Rare |  |
+| Aether Lance | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 | Very Rare |
 | Draethri Pain Gauntlet | Melee | — | — | 1d10+2 R | 0 | — | — | Shocking | 3 kg | 1,500 | Very Rare |
 | Scythian Fury Talon | Melee | — | — | 1d5+3 R | 3 | — | — | Toxic | 1 kg | 1,000 | Very Rare |
 

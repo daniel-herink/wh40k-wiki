@@ -15,9 +15,9 @@ class: ["Thrown"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| DH1 Ascension | 138 | Thrown | SBx3 | S/–/– | 3d10 X | 5 | 0.1 kg Blast (3) | Extremely Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | Thrown | SBx3 | S/–/– | 3d10 X | 5 | Blast (3) | 0.1 kg | Extremely Rare |
 
 ## Description
 

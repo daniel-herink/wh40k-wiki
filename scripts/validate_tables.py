@@ -17,17 +17,35 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-CLASSES = {"melee", "thrown", "pistol", "basic", "heavy", "mounted", "vehicle", "launcher", "exotic"}
+CLASSES = {"melee", "thrown", "pistol", "basic", "heavy", "mounted", "vehicle", "launcher", "exotic", "n/a",
+           "placed explosive"}
+# Values the books really print that the shape checks below would otherwise flag (all checked against the PDFs):
+#   Class "Melee (Force)" (DW Emperor's Chosen p42); Range "—/8m", "—/10m" melee/thrown (BC Binding Contacts,
+#   RT Faith and Coin), "3d10m" (RT Into the Storm Bomb Squig), "Psy Rating x 2m" (RT Navis Primer); Dam
+#   "special" / "… per round" / footnoted "1d10+5†E"; Clip "20 (×3)", "5 (×2)", "--"; Rld "Full (each)", "1/2"
+#   (DW Emperor Protects bow); AP "Varies", "5 (4 on Head)", "7 (Legs 5)", "20,000†" (the Refractor Field's
+#   Cost column mis-headed as AP in DH1 Inquisitor's Handbook p182 is a real printing quirk, left as printed).
 CHECKS = {
-    "Class": lambda v: v in ("—", "–") or v and all(p.strip().strip("†‡*").lower() in CLASSES for p in re.split(r"[,/]| or ", v) if p.strip()),
-    "Range": lambda v: re.fullmatch(r"(\d[\d,.]*\s*[–-]\s*\d[\d,.]*\s*k?m|\d[\d,.]*\s*k?m|SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|—|–|-|\*|†+|Special|\d+\s*m\s*/\s*\d+\s*m)\*?†*", v or ""),
-    "RoF": lambda v: re.fullmatch(r"(S|–|-|—)\s*/\s*(\d+|–|-|—)?\s*/\s*(\d+|–|-|—)?\*?†*|—|–|\*|†+", v or ""),
-    "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|Special|Var\.?|SB.*)\s*[IREX]?\*?†*"
-                                  r"(\s*\(.*\))?", v or ""),
-    "Pen": lambda v: re.fullmatch(r"\d+(\(\d+\))?\*?†*|—|–|-|\*|†+|Special|Var\.?|\d+\s*\(\d+\)", v or ""),
-    "Clip": lambda v: re.fullmatch(r"\d+\*?†*|—|–|-|∞|\*|†+|Special|N/A", v or ""),
-    "Rld": lambda v: re.fullmatch(r"(\d+\s*)?(Full|Half|Free)|—|–|-|\*|†+|Special|N/A", v or ""),
-    "AP": lambda v: re.fullmatch(r"\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*|—|–|†+", v or ""),
+    "Class": lambda v: v in ("—", "–", "n/a") or re.fullmatch(r"†+", v or "") or v and all(
+        p.strip().strip("†‡*").lower() in CLASSES for p in re.split(r"[,/]| or ", re.sub(r"\s*\(Force\)", "", v))
+        if p.strip()),
+    "Range": lambda v: re.fullmatch(r"(\d[\d,.]*\s*[–-]\s*\d[\d,.]*\s*k?m|\d[\d,.]*\s*k?m|SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|—|–|-|\*|†+|Special|\d+\s*m\s*/\s*\d+\s*m"
+                                    r"|[—–-]\s*/\s*\d+\s*m|\d*d\d+\s*m|Psy Rating\s*[x×]\s*\d+\s*m|\d+\s*[–-]\s+\d+\s*m)\*?†*", v or ""),
+    "RoF": lambda v: re.fullmatch(r"(S|–|-|—)\s*/+\s*(\d+|–|-|—)?\s*/\s*(\d+|–|-|—)?\*?†*|—|–|-|\*|†+|Special†*", v or ""),
+    "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|[Ss]pecial|Var\.?|SB.*)\s*†*\s*[IREX]?\s*\*?\s*†*"
+                                  r"(\s*\(.*\)|\s+per round)?", v or ""),
+    "Pen": lambda v: re.fullmatch(r"\d+(\(\d+\))?\*?†*|—|–|-|\*+|†+|Special|Var\.?|\d+\s*\(\d+\)|\d*d\d+", v or ""),
+    "Clip": lambda v: re.fullmatch(r"\d+\s*(\(×\d+\))?\*?†*|—|–|-|--|∞|\*|†+|Special|N/A", v or ""),
+    "Rld": lambda v: re.fullmatch(r"(\d+\s*)?(Full|Half|Free)(\s*\(each\))?†*|—|–|-|\*|†+|Special|N/A|\d/\d", v or "")
+    or (v or "").replace("\xad", "") in ("—", "–"),
+    "AP": lambda v: re.fullmatch(r"\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*(\s*\((\d+ on \w+|\w+ \d+)\))?|—|–|†+|Varies|[\d,]+†", v or ""),
+}
+
+
+PRINTED_BLANK = {
+    ("dh1-ascension", 138, "Digital Explosive"): ("Clip", "Rld"),
+    ("dw-outerreach", 125, "Harp of Dissonance"): ("Clip", "Rld"),
+    ("dh1-the-lost-dataslate-the-lathe-worlds-companion", 9, "EMP Torpedo"): ("Dam",),
 }
 
 
@@ -51,7 +69,14 @@ def main() -> int:
             for r in t["rows"]:
                 b_total += 1
                 cells = r["cells"]
-                failed = [c for c, ok in CHECKS.items() if c in t["header"] and not ok(cells.get(c, ""))]
+                # melee rows in a ranged-style table print no Range/RoF/Clip/Rld (DW Living Errata p12 Tyranid
+                # melee, DW Outer Reach p125); a few rows print a cell blank (checked: DH1 Ascension p138 Digital
+                # Explosive Clip/Rld, DW Outer Reach p125 Harp of Dissonance Clip/Rld, DH1 Lost Dataslate p9 EMP
+                # Torpedo Dam)
+                melee = (cells.get("Class") or "").lower().startswith("melee")
+                blank = PRINTED_BLANK.get((doc["slug"], t["page"], cells.get("Name")), ())
+                failed = [c for c, ok in CHECKS.items() if c in t["header"] and not ok(cells.get(c, ""))
+                          and not (not cells.get(c) and (c in blank or (melee and c in ("Range", "RoF", "Clip", "Rld"))))]
                 if r.get("issues"):
                     failed.append("issues")
                 if failed:

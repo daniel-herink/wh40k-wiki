@@ -168,6 +168,24 @@
      },
      "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 219.5
+    },
+    {
+     "cells": {
+      "Name": "Graviton Pulse Launcher",
+      "Class": "Heavy",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "—",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Blast (6), Inaccurate",
+      "Wt": "24 kg",
+      "Cost": "4700",
+      "Availability": "Extremely Rare"
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
+     "y": 252.5
     }
    ],
    "header_x": [
@@ -207,7 +225,10 @@
      196.5,
      213.5,
      219.5,
-     225.5
+     225.5,
+     246.5,
+     252.5,
+     258.5
     ]
    }
   },

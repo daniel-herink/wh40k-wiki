@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 202 | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 Very Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 202 | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 | Very Rare |
 
 ## Description
 
