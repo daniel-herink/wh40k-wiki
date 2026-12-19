@@ -1,6 +1,6 @@
 ---
-title: "Phased Ion Gun"
-slug: phased-ion-gun
+title: "Phased Ion Gun (Tau Battlesuit)"
+slug: phased-ion-gun-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -9,17 +9,25 @@ tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p93"
+aliases: ["Phased Ion Gun"]
 class: ["Heavy"]
 ---
 
-# Phased Ion Gun
+# Phased Ion Gun (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
-| RT Twilight Crusade | 93 | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
+| RT taucharacterguide (as “Phased Ion Gun”) | 36 | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 kg | Near Unique |
+| RT Twilight Crusade (as “Phased Ion Gun”) | 93 | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 kg | Near Unique |
+
+## Mounted on
+
+- [XV9 Hazard Battlesuit](../armour/xv9-hazard-battlesuit.md)
+- [XV9 Hazard Battlesuit (RT Twilight Crusade)](../armour/xv9-hazard-battlesuit.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

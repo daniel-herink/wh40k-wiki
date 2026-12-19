@@ -1,6 +1,6 @@
 ---
-title: "Fusion Blade"
-slug: fusion-blade
+title: "Fusion Blade (Tau Battlesuit)"
+slug: fusion-blade-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["Fusion Blade"]
 class: ["Melee"]
 ---
 
-# Fusion Blade
+# Fusion Blade (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
+| RT taucharacterguide (as “Fusion Blade”) | 36 | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 kg | Unique |
+
+## Mounted on
+
+_Not in any suit's recommended loadout._
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

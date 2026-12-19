@@ -1,6 +1,6 @@
 ---
-title: "Heavy Burst Cannon"
-slug: heavy-burst-cannon
+title: "Heavy Burst Cannon (Tau Battlesuit)"
+slug: heavy-burst-cannon-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["Heavy Burst Cannon"]
 class: ["Heavy"]
 ---
 
-# Heavy Burst Cannon
+# Heavy Burst Cannon (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 kg | Very Rare |
+| RT taucharacterguide (as “Heavy Burst Cannon”) | 36 | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 kg | Very Rare |
+
+## Mounted on
+
+- [XV104 Riptide](../armour/xv104-riptide.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

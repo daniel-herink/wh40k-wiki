@@ -1,6 +1,6 @@
 ---
-title: "Fusion Blaster"
-slug: fusion-blaster
+title: "Fusion Blaster (Tau Battlesuit)"
+slug: fusion-blaster-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,27 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["Fusion Blaster"]
 class: ["Basic"]
 ---
 
-# Fusion Blaster
+# Fusion Blaster (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | 7.5 kg | Very Rare |
+| RT taucharacterguide (as “Fusion Blaster”) | 36 | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full | 7.5 kg | Very Rare |
+
+## Mounted on
+
+- [XV25 Stealth Battlesuit](../armour/xv25-stealth-battlesuit.md)
+- [XV8 Crisis Battlesuit](../armour/xv8-crisis-battlesuit.md)
+- [XV8–05 “Enforcer” Crisis Battlesuit](../armour/xv8-05-enforcer-crisis-battlesuit.md)
+- [XV8–02 “Iridium” Crisis Battlesuit](../armour/xv8-02-iridium-crisis-battlesuit.md)
+- [XV104 Riptide](../armour/xv104-riptide.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

@@ -1,6 +1,6 @@
 ---
-title: "High Yield Missile Pod"
-slug: high-yield-missile-pod
+title: "High Yield Missile Pod (Tau Battlesuit)"
+slug: high-yield-missile-pod-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["High Yield Missile Pod"]
 class: ["Heavy"]
 ---
 
-# High Yield Missile Pod
+# High Yield Missile Pod (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 kg | Near Unique |
+| RT taucharacterguide (as “High Yield Missile Pod”) | 36 | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 kg | Near Unique |
+
+## Mounted on
+
+- [XV88 Broadside Battlesuit](../armour/xv88-broadside-battlesuit.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

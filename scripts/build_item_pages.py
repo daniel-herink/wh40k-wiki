@@ -140,22 +140,26 @@ def table_titles(md_path: Path) -> dict[int, list[str]]:
     return out
 
 
-def table_marker_titles(md_path: Path) -> dict[int, list[str | None]]:
-    """page -> for each written-back table on that page (in order), the last table title printed before its
-    marker on that page, or None. DW Living Errata p12 has Grenades, Table 13-2 Tau Weapons and Table 13-3
-    Tyranid Weapons on one page: the page's first title must not label all three."""
+def table_marker_titles(md_path: Path) -> dict[int, list[tuple[str | None, str | None]]]:
+    """page -> for each written-back table on that page (in order): (the last table title printed before its
+    marker on that page or None, the last "## " section heading before it anywhere in the book or None).
+    DW Living Errata p12 has Grenades, Table 13-2 Tau Weapons and Table 13-3 Tyranid Weapons on one page: the
+    page's first title must not label all three."""
     body = md_path.read_text(errors="replace").split("\n---\n", 1)[-1]
     parts = re.split(r"^<!-- page (\d+) -->$", body, flags=re.M)
     out = {}
+    h2 = None
     for i in range(1, len(parts), 2):
         last, seen = None, []
         # only a title on a line of its own counts (a caption); "(see Table 1-8: Melee Weapons, page 131)" in
         # running prose is a cross-reference (RT Into the Storm p144)
-        for m in re.finditer(rf"^({TITLE_RE.pattern})\s*$|^<!-- table: ", parts[i + 1], flags=re.M):
+        for m in re.finditer(rf"^({TITLE_RE.pattern})\s*$|^## (.+)$|^<!-- table: ", parts[i + 1], flags=re.M):
             if m.group(1):
                 last = re.sub(r"\s+", " ", m.group(1)).strip()
+            elif m.group(2):
+                h2 = m.group(2).strip()
             else:
-                seen.append(last)
+                seen.append((last, h2))
         out[int(parts[i])] = seen
     return out
 
@@ -170,6 +174,19 @@ def title_for(titles: dict, page: int) -> str:
 
 
 NO_STAT_COLS = {"Name", "Wt", "Availability", "Cost", "Req", "Renown", "Special"}
+
+# Weapons mounted on Tau battlesuits get their own pages (user decision 2026-12-18): "Burst Cannon (Tau
+# Battlesuit)", shared by every suit and book that prints it. A weapon row is a battlesuit weapon when its table
+# title or enclosing section is about battlesuits (RT Tau Character Guide "Table 1–7: Tau Battlesuit Weapons
+# Systems"; RT Twilight Crusade's XV8/XV88/XV9 sections) or it carries DW's battlesuit mounting quality
+# ("Arm Weapon Mounting": DW Living Errata Table 13-2, Mark of the Xenos p11).
+BATTLESUIT_SUFFIX = "(Tau Battlesuit)"
+BATTLESUIT_CONTEXT_RE = re.compile(r"battlesuit", re.I)
+
+
+def is_battlesuit_weapon(title: str | None, section_head: str | None, cells: dict) -> bool:
+    return bool(BATTLESUIT_CONTEXT_RE.search(title or "") or BATTLESUIT_CONTEXT_RE.search(section_head or "")
+                or re.search(r"\bArm Weapon Mounting\b", cells.get("Special") or ""))
 
 
 def has_stats(cells: dict) -> bool:
@@ -231,10 +248,12 @@ def collect(manifest, raw_dir: Path, only, aliases):
             k = page_seen[t["page"]]
             page_seen[t["page"]] += 1
             mt = marker_titles.get(t["page"], [])
+            aligned = len(mt) == page_counts[t["page"]]
             # several tables on one page: use the title printed just before this one, when the write-back markers
             # line up one-to-one with the extracted tables (otherwise keep the page-level title)
-            if page_counts[t["page"]] > 1 and len(mt) == page_counts[t["page"]] and mt[k]:
-                title = re.sub(r"\s*\((cont|continued)\)\s*$", "", mt[k], flags=re.I)
+            if page_counts[t["page"]] > 1 and aligned and mt[k][0]:
+                title = re.sub(r"\s*\((cont|continued)\)\s*$", "", mt[k][0], flags=re.I)
+            section_head = mt[k][1] if aligned else None
             for ri, r in enumerate(t["rows"]):
                 raw_name = r["cells"].get("Name", "")
                 name = clean_name(raw_name)
@@ -244,6 +263,8 @@ def collect(manifest, raw_dir: Path, only, aliases):
                 # a section label that is itself a table title ("Table 13–2: Tau Weapons", printed inside the
                 # table box on DW Living Errata p12) names this row's table better than the page-level guess
                 row_title = r.get("section") if TITLE_RE.fullmatch(r.get("section") or "") else title
+                if t["kind"].startswith("weapon") and is_battlesuit_weapon(row_title, section_head, r["cells"]):
+                    canon = f"{canon} {BATTLESUIT_SUFFIX}"
                 # classify on the canonical name too: DH1/RT list grenades as "Frag", "Krak" under a weapons table
                 kind = page_kind(t["kind"], canon, row_title, r["cells"])
                 key = (kind if kind in ("weapon", "armour", "force-field") else "gear", norm_key(canon))

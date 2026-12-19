@@ -1,6 +1,6 @@
 ---
-title: "Ion Accelerator"
-slug: ion-accelerator
+title: "Ion Accelerator (Tau Battlesuit)"
+slug: ion-accelerator-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["Ion Accelerator"]
 class: ["Heavy"]
 ---
 
-# Ion Accelerator
+# Ion Accelerator (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
+| RT taucharacterguide (as “Ion Accelerator”) | 36 | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 kg | Near Unique |
+
+## Mounted on
+
+- [XV104 Riptide](../armour/xv104-riptide.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

@@ -1,6 +1,6 @@
 ---
-title: "Twin-Linked Smart Missile System"
-slug: twin-linked-smart-missile-system
+title: "Twin-Linked Smart Missile System (Tau Battlesuit)"
+slug: twin-linked-smart-missile-system-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,25 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-twilight-crusade p78"
+aliases: ["Twin-Linked Smart Missile System"]
 class: ["Heavy"]
 ---
 
-# Twin-Linked Smart Missile System
+# Twin-Linked Smart Missile System (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade | 78 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
+| RT Twilight Crusade (as “Twin-Linked Smart Missile System”) | 78 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
+
+## Mounted on
+
+- [XV88 Broadside Battlesuit](../armour/xv88-broadside-battlesuit.md)
+- [XV88 Broadside Battlesuit (RT Twilight Crusade)](../armour/xv88-broadside-battlesuit.md)
+- [XV104 Riptide](../armour/xv104-riptide.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

@@ -1,6 +1,6 @@
 ---
-title: "Twin-Linked Heavy Rail Rifle"
-slug: twin-linked-heavy-rail-rifle
+title: "Twin-Linked Heavy Rail Rifle (Tau Battlesuit)"
+slug: twin-linked-heavy-rail-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,24 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-twilight-crusade p78"
+aliases: ["Twin-Linked Heavy Rail Rifle"]
 class: ["Heavy"]
 ---
 
-# Twin-Linked Heavy Rail Rifle
+# Twin-Linked Heavy Rail Rifle (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade | 78 | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
+| RT Twilight Crusade (as “Twin-Linked Heavy Rail Rifle”) | 78 | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
+
+## Mounted on
+
+- [XV88 Broadside Battlesuit](../armour/xv88-broadside-battlesuit.md)
+- [XV88 Broadside Battlesuit (RT Twilight Crusade)](../armour/xv88-broadside-battlesuit.md)
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

@@ -1,6 +1,6 @@
 ---
-title: "Airbursting Fragmentation Projector"
-slug: airbursting-fragmentation-projector
+title: "Airbursting Fragmentation Projector (Tau Battlesuit)"
+slug: airbursting-fragmentation-projector-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["Airbursting Fragmentation Projector"]
 class: ["Heavy"]
 ---
 
-# Airbursting Fragmentation Projector
+# Airbursting Fragmentation Projector (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
+| RT taucharacterguide (as “Airbursting Fragmentation Projector”) | 36 | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 kg | Near Unique |
+
+## Mounted on
+
+_Not in any suit's recommended loadout._
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

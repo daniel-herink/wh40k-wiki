@@ -1,6 +1,6 @@
 ---
-title: "Airbursting Fragmentation Launcher"
-slug: airbursting-fragmentation-launcher
+title: "Airbursting Fragmentation Launcher (Tau Battlesuit)"
+slug: airbursting-fragmentation-launcher-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [dw]
 tags: [weapon, line-dw]
 sources:
   - "dw/dw-markofthexenos p11"
+aliases: ["Airbursting Fragmentation Launcher"]
 class: ["Heavy"]
 ---
 
-# Airbursting Fragmentation Launcher
+# Airbursting Fragmentation Launcher (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW markofthexenos | 11 | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) |
+| DW markofthexenos (as “Airbursting Fragmentation Launcher”) | 11 | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) |
+
+## Mounted on
+
+_Not in any suit's recommended loadout._
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

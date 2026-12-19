@@ -27,7 +27,7 @@ t bash -c "$PY scripts/extract_prose.py --manifest $M --collection-dir $C --outp
 STAGE=descriptions
 t bash -c "$PY scripts/link_descriptions.py --manifest $M --raw-dir $OUT/raw --workers $W --report $OUT/logs/descriptions_report.txt | tail -1"
 STAGE=pages
-t bash -c "$PY scripts/build_item_pages.py --manifest $M --raw-dir $OUT/raw --out $OUT/entities --clean --review $OUT/logs/item_merge_review.txt > $OUT/logs/build_item_pages.txt; head -1 $OUT/logs/build_item_pages.txt"
+t bash -c "$PY scripts/build_item_pages.py --manifest $M --raw-dir $OUT/raw --out $OUT/entities --clean --review $OUT/logs/item_merge_review.txt > $OUT/logs/build_item_pages.txt; head -1 $OUT/logs/build_item_pages.txt; $PY scripts/build_battlesuit_pages.py --manifest $M --raw-dir $OUT/raw --out $OUT/entities"
 STAGE=lint+validate
 t bash -c "$PY scripts/lint_item_pages.py --entities $OUT/entities --bleed-report $OUT/logs/description_bleed_review.txt | head -1; $PY scripts/validate_tables.py --raw-dir $OUT/raw 2>&1 | grep TOTAL"
 echo "TOTAL ${SECONDS}s"

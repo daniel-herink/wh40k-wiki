@@ -1,6 +1,6 @@
 ---
-title: "Heavy Rail Rifle"
-slug: heavy-rail-rifle
+title: "Heavy Rail Rifle (Tau Battlesuit)"
+slug: heavy-rail-rifle-tau-battlesuit
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -8,16 +8,23 @@ lines: [rt]
 tags: [weapon, line-rt]
 sources:
   - "rt/rt-taucharacterguide p36"
+aliases: ["Heavy Rail Rifle"]
 class: ["Heavy"]
 ---
 
-# Heavy Rail Rifle
+# Heavy Rail Rifle (Tau Battlesuit)
 
 ## Stats by game line
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing | 60 kg | Near Unique |
+| RT taucharacterguide (as “Heavy Rail Rifle”) | 36 | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing | 60 kg | Near Unique |
+
+## Mounted on
+
+_Not in any suit's recommended loadout._
+
+Battlesuit weapon. Rules for mounting and Hard Points: [Tau Battlesuit Systems](../armour/tau-battlesuit-systems.md).
 
 ## Description
 

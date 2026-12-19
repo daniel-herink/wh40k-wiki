@@ -4,12 +4,11 @@ slug: flamer
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
-tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
+lines: [dh1, bc, ow, dh2]
+tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
   - "dh1/dh1-the-inquisitor-s-handbook p251"
-  - "rt/rt-twilight-crusade p77"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
@@ -24,7 +23,6 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
 | DH1 The Inquisitor's Handbook | 251 | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
-| RT Twilight Crusade | 77 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | — | — | — |
 | BC Core Rulebook | 156 | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
 | OW Core Rulebook | 176 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
 | DH2 Core Rulebook | 153 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |
@@ -34,12 +32,6 @@ class: ["Basic"]
 Flamers are terrifying and indiscriminate weapons ideal for attacking enemies in cover or confined spaces. As an alternative to using a flamer with an underslung canister, you may instead have a backpack and fuel hose, which doubles the clip size, adds 6 kg to the weight and adds 100 Thrones to the cost.
 
 _Source: DH1 Core Rulebook, p. 136_
-
-### Rogue Trader
-
-Whether by coincidence or the truth of its design, the flame-weapons used by the Tau Empire function similarly to the flame-weapons of the Imperium of Man. Essentially a simple mechanism for projecting an ignition fuel, this weapon is mostly used for close-order anti-personnel support.
-
-_Source: RT Twilight Crusade, p. 77_
 
 ### Black Crusade
 
