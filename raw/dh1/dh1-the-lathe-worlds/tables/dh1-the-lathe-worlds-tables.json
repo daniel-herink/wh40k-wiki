@@ -641,8 +641,8 @@
     {
      "cells": {
       "Name": "Alatus-Pattern Jump Pack",
-      "Cost": "3,000 Ad",
-      "Availability": "eptus Mechanicus"
+      "Cost": "3,000",
+      "Availability": "Adeptus Mechanicus"
      },
      "section": null,
      "y": 96.0
@@ -650,8 +650,8 @@
     {
      "cells": {
       "Name": "Enhanced Potentia Coil",
-      "Cost": "6,000 Ad",
-      "Availability": "eptus Mechanicus"
+      "Cost": "6,000",
+      "Availability": "Adeptus Mechanicus"
      },
      "section": null,
      "y": 120.0
@@ -845,7 +845,7 @@
       "Class": "Basic",
       "Range": "35m",
       "RoF": "S/–/–",
-      "Dam": "3d10R",
+      "Dam": "3d10 R",
       "Pen": "†",
       "Clip": "18",
       "Rld": "†",

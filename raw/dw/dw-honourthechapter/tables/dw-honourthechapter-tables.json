@@ -185,7 +185,7 @@
     },
     {
      "cells": {
-      "Name": "The Torch of theVigil",
+      "Name": "The Torch of the Vigil",
       "Class": "Heavy",
       "Range": "35m",
       "RoF": "S/–/–",
@@ -219,7 +219,7 @@
    "y": 70.0,
    "footnotes": [
     "† Gate Maker is a single weapon which can be ﬁred in two different modes. It is Requisitioned and carried as a single item",
-    "†† Se e reli c de scription"
+    "†† See relic description"
    ],
    "zone": {
     "x0": 92.0,
@@ -416,8 +416,8 @@
     {
      "cells": {
       "Name": "Lucian’s Rod",
-      "Class": "Melee –",
-      "Range": "",
+      "Class": "Melee",
+      "Range": "–",
       "RoF": "–",
       "Dam": "1d10+3 I",
       "Pen": "0",
@@ -434,8 +434,8 @@
     {
      "cells": {
       "Name": "Memor Nihilis",
-      "Class": "Melee –",
-      "Range": "",
+      "Class": "Melee",
+      "Range": "–",
       "RoF": "–",
       "Dam": "2d10+5 R",
       "Pen": "5",
@@ -488,8 +488,8 @@
     {
      "cells": {
       "Name": "Redemption’s Lament",
-      "Class": "Melee –",
-      "Range": "",
+      "Class": "Melee",
+      "Range": "–",
       "RoF": "–",
       "Dam": "1d10+8 E",
       "Pen": "6",
@@ -506,8 +506,8 @@
     {
      "cells": {
       "Name": "Remembrance",
-      "Class": "Melee –",
-      "Range": "",
+      "Class": "Melee",
+      "Range": "–",
       "RoF": "–",
       "Dam": "2d10+7 E",
       "Pen": "10",
@@ -647,7 +647,7 @@
    "y": 70.0,
    "footnotes": [
     "† Chainﬁsts and power ﬁsts double the wielder’s Strength bonus when adding to melee damage",
-    "†† Se e relic descri ption"
+    "†† See relic description"
    ],
    "zone": {
     "x0": 92.0,

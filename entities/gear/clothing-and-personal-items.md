@@ -25,8 +25,7 @@ sources:
 | [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
 | [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, DW, BC, OW |
 | [Charm](#charm) | DH1, RT |
-| [Cli/D prop arness H](#cli-d-prop-arness-h) | OW |
-| [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC |
+| [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC, OW |
 | [Clothing](#clothing) | DH1 |
 | [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
 | [Deadspace Earpiece](#deadspace-earpiece) | OW |
@@ -141,26 +140,13 @@ _Source: DH1 Core Rulebook, p. 147_
 
 Same text in: RT Core Rulebook p. 140.
 
-## Cli/D prop arness H
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Core Rulebook | 198 | 2 kg | Common |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Wargear** (OW Core Rulebook, p. 198): “Always prepare yourself for the worst. These foul Orks we fight? They are savage and highly unprepared. The Emperor shows us mercy for we are his children. Use what he has given us to succeed!”
-
 ## Clip/Drop Harness
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 147 | 2 kg | 25 | Common |
 | BC Core Rulebook | 182 | 2 kg | — | Common |
+| OW Core Rulebook | 198 | 2 kg | — | Common |
 | DH2 Core Rulebook | 179 | 2 kg | — | Common |
 
 ### Description
@@ -168,6 +154,12 @@ _No description in source._
 These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a
 
 _Source: BC Core Rulebook, p. 180_
+
+#### Only War
+
+These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a stout magnetic or hook fixture, all attached to a belt or torso harness. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.
+
+_Source: OW Core Rulebook, p. 198_
 
 #### Dark Heresy (2nd ed.)
 

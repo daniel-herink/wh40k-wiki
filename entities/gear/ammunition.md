@@ -117,7 +117,7 @@ sources:
 | [Toxin-saturated Promethium](#toxin-saturated-promethium) | RT |
 | [Tracer Rounds](#tracer-rounds) | OW |
 | [Tracer Shells](#tracer-shells) | RT |
-| [V engeance ouns R d](#v-engeance-ouns-r-d) | RT |
+| [Vengeance Rounds](#vengeance-rounds) | RT |
 | [“Emperor's Light” Thermal Bolts](#emperors-light-thermal-bolts) | DH2 |
 | [“Emperor's Wrath” Shard Bolts](#emperors-wrath-shard-bolts) | DH2 |
 | [“Heretic's Match” Incendiary Rounds](#heretics-match-incendiary-rounds) | DH2 |
@@ -1323,15 +1323,17 @@ Many heavy weapon teams favour special rounds designed to brightly flare once pr
 
 _Source: RT intothestorm, p. 130_
 
-## V engeance ouns R d
+## Vengeance Rounds
 
 | Source | Page | Availability |
 |---|---|---|
-| RT faithandcoin | 93 | V ery are R |
+| RT faithandcoin | 93 | Very Rare |
 
 ### Description
 
-_No description in source._
+Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the Unstable Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the Overheats Quality. Used With: Bolt pistols, bolters, and heavy bolters.
+
+_Source: RT faithandcoin, p. 94_
 
 ## “Emperor's Light” Thermal Bolts
 

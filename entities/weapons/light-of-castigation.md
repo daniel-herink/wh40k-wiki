@@ -25,4 +25,4 @@ _No description in source._
 
 ## Table notes
 
-- †† Se e reli c de scription (DW honourthechapter, p. 133)
+- †† See relic description (DW honourthechapter, p. 133)

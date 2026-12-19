@@ -3054,11 +3054,11 @@ Among the histories of Erioch is a curious tale regarding the blade cryptically 
 | Linebreaker | Basic | 30m | S/2/– | 1d10+12 I | 6 | 18 | 2 Full | Felling (1), Scatter, †† | 12 | 30 | Famed |
 | Radiant Arrow | Basic | 120m | S/2/– | 1d10+14 E | 10 | 24 | 4 Full | Volatile, †† | 27 | 50 | Hero |
 | Silent Cry | Basic | 250m | S/–/– | 1d10+12 X | 5 | 24 | Full | Accurate, Felling (2), Razor Sharp, Tearing, †† | 17 | 50 | Hero |
-| The Torch of theVigil | Heavy | 35m | S/–/– | 1d10+14 E | 6 | 10 | 2 Full | Flame, †† | 65 | 40 | Famed |
+| The Torch of the Vigil | Heavy | 35m | S/–/– | 1d10+14 E | 6 | 10 | 2 Full | Flame, †† | 65 | 40 | Famed |
 
 † Gate Maker is a single weapon which can be ﬁred in two different modes. It is Requisitioned and carried as a single item
 
-†† Se e reli c de scription
+†† See relic description
 
 † Gate Maker is a single weapon which can be fire d in two different mod es. It is Requisitione d and carried as a singl e item †† Se e reli c de scription
 
@@ -3121,12 +3121,12 @@ The origin and pattern of this highly advanced signum array is unknown, but reco
 | Gauntlet of Sabatine | Melee | – | – | 2d10+2 E†† | 9 | – | – | Power Field, Sanctified, Unwieldy, †† | 25 | 65 | Hero |
 | The Hand of Retribution | Melee | – | – | 2d10+2 E†† | 9 | – | – | Power Field, †† | 20 | 65 | Hero |
 | Lorgar’s Bane | Melee | – | – | 1d10+10 E | 8 | – | – | Felling (1), Sanctified, Unbalanced | 10 | 40 | Hero |
-| Lucian’s Rod | Melee – |  | – | 1d10+3 I | 0 | – | – | Balanced, †† | 5 | 65 | Hero |
-| Memor Nihilis | Melee – |  | – | 2d10+5 R | 5 | – | – | Tearing, Unwieldy | 22 | 35 | Hero |
+| Lucian’s Rod | Melee | – | – | 1d10+3 I | 0 | – | – | Balanced, †† | 5 | 65 | Hero |
+| Memor Nihilis | Melee | – | – | 2d10+5 R | 5 | – | – | Tearing, Unwieldy | 22 | 35 | Hero |
 | Primarch’s Edge | Melee | – | – | 1d10+2 R | 3 | – | – | Sanctified | 3 | 40 | Hero |
 | Red Dawn | Melee | – | – | 1d10+10 E | 10 | -- | - | -Power Field, Tearing, Unbalanced, Volatile, †† | 10 | 60 | Hero |
-| Redemption’s Lament | Melee – |  | – | 1d10+8 E | 6 | – | – | Balanced, Felling (1), Sanctified | 5 | 45 | Famed |
-| Remembrance | Melee – |  | – | 2d10+7 E | 10 | – | – | Devastating (2), Concussive, Power Field, Tearing, Unwieldy | 20 | 70 | Hero |
+| Redemption’s Lament | Melee | – | – | 1d10+8 E | 6 | – | – | Balanced, Felling (1), Sanctified | 5 | 45 | Famed |
+| Remembrance | Melee | – | – | 2d10+7 E | 10 | – | – | Devastating (2), Concussive, Power Field, Tearing, Unwieldy | 20 | 70 | Hero |
 | Scipio’s Regret | Melee | – | – | 1d10+5 R | 5 | – | – | Balanced, Razor Sharp, Tearing | 5 | 30 | Hero |
 | The Scyphus Vitae | Melee | – | – | 1d10+13 E | 8 | – | – | Devastating (1), Power Field, Unwieldy, †† | 18 | 50 | Famed |
 | Tears of the Scorpion | Melee | – | – | 1d10+7 E | 8 | – | – | Balanced, Power Field | 30 | 70 | Hero |
@@ -3136,7 +3136,7 @@ The origin and pattern of this highly advanced signum array is unknown, but reco
 
 † Chainﬁsts and power ﬁsts double the wielder’s Strength bonus when adding to melee damage
 
-†† Se e relic descri ption
+†† See relic description
 
 † Chai nfists and power fists double the wielder’s Strength bonus when adding to melee damage †† Se e relic descri ption
 

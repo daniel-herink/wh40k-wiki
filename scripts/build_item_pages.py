@@ -277,6 +277,24 @@ def stats_table(item, book_meta, cols_all) -> list[str]:
     return out
 
 
+RUNIN_LABEL_RE = re.compile(r"(?<=[.!?:])\s+((?:[A-Z][\w'’-]*\s){0,3}[A-Z][\w'’-]*):\s+(?=[A-Z])")
+
+
+def desc_lines(text: str) -> list[str]:
+    """Description paragraph -> markdown lines. A run-in list ("Common pouches include: Clip Pouch: Holds two…
+    Medicae Pouch: Contains…", DW Rites of Battle Astartes Combat Webbing) becomes a bullet list with bold labels,
+    so it reads as the book's list and isn't mistaken for another item's text. Needs an intro sentence ending in
+    ':' and at least three labels; anything else stays one paragraph, verbatim."""
+    ms = list(RUNIN_LABEL_RE.finditer(text))
+    if len(ms) < 3 or not text[:ms[0].start()].rstrip().endswith(":"):
+        return [text]
+    out = [text[:ms[0].start()].strip(), ""]
+    for m, nxt in zip(ms, ms[1:] + [None]):
+        body = text[m.end():nxt.start() if nxt else len(text)].strip()
+        out.append(f"- **{m.group(1)}:** {body}")
+    return out
+
+
 def description_block(item, book_meta, level="##") -> list[str]:
     apps = sorted(item["appearances"], key=order_key)
     with_text = [a for a in apps if a["desc"]]
@@ -285,7 +303,7 @@ def description_block(item, book_meta, level="##") -> list[str]:
         out += [f"{level} Description", "", "_No description in source._", ""]
     else:
         base = with_text[0]
-        out += [f"{level} Description", "", base["desc"], "",
+        out += [f"{level} Description", ""] + desc_lines(base["desc"]) + ["",
                 f"_Source: {source_label(base, book_meta)}, p. {base['desc_page']}"
                 + (f" (described under “{display_heading(base['desc_heading'])}”)"
                    if base["desc_match"] not in ("exact", "plural", "manual") else "")
@@ -304,7 +322,7 @@ def description_block(item, book_meta, level="##") -> list[str]:
                                                  for a, _ in same) + ".", ""]
         sub = "#" * (len(level) + 1)
         for a, sim in differs:
-            out += [f"{sub} {LINE_NAMES[a['line']]}", "", a["desc"], "",
+            out += [f"{sub} {LINE_NAMES[a['line']]}", ""] + desc_lines(a["desc"]) + ["",
                     f"_Source: {source_label(a, book_meta)}, p. {a['desc_page']}_", ""]
     cats = {}
     for a in apps:

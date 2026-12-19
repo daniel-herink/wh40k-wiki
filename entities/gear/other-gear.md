@@ -314,7 +314,11 @@ _Source: DH2 Enemies Without, p. 44_
 
 ### Description
 
-Most personal armour includes a helmet of some sort, and some provide sensory capabilities linked into them as well as standard cranial protection. The common catch-all term for these upgrades is auto-senses, and can cover many forms of auditory and visual aids, both ranging outside the spectrum of normal eyes and ears. Most helmets at the least include commlinks and microphones, the latter often linked to megaphone speakers for shouting over rioting crowds or battlefield noise. A Helmet may have any of the following upgrades: Communications: Inbuilt Microbead or Vox-caster. Auto-senses: Grants the user Heightened Senses (sight). Preysense: Grants the user the Dark Sight trait; at the best Craftsmanship level, also grants the user the ability to always make an Awareness roll against a hidden target as a free action.
+Most personal armour includes a helmet of some sort, and some provide sensory capabilities linked into them as well as standard cranial protection. The common catch-all term for these upgrades is auto-senses, and can cover many forms of auditory and visual aids, both ranging outside the spectrum of normal eyes and ears. Most helmets at the least include commlinks and microphones, the latter often linked to megaphone speakers for shouting over rioting crowds or battlefield noise. A Helmet may have any of the following upgrades:
+
+- **Communications:** Inbuilt Microbead or Vox-caster.
+- **Auto-senses:** Grants the user Heightened Senses (sight).
+- **Preysense:** Grants the user the Dark Sight trait; at the best Craftsmanship level, also grants the user the ability to always make an Awareness roll against a hidden target as a free action.
 
 _Source: RT Core Rulebook, p. 139_
 
@@ -322,7 +326,7 @@ _Source: RT Core Rulebook, p. 139_
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 67 | 3,000 Ad | eptus Mechanicus |
+| DH1 The Lathe Worlds | 67 | 3,000 | Adeptus Mechanicus |
 | OW Shield of Humanity | 132 | — | Extremely Rare |
 
 ### Description
@@ -1193,7 +1197,13 @@ _Source: DH1 Blood of Martyrs, p. 118_
 
 ### Description
 
-Most ships have emergency kits scattered about, and crewmen often carry around smaller versions. A full kit can include all of the following items: Glowstick: Good for 1d5 hours of steady illumination. Universal Power Cell: Using either integral plugs or adaptor leads, it can power a glowstick or emergency vox for 1d5 hours or a laspistol for 5 shots. Ration pack and water canister: Not much, but it will keep you from starving for an extra day. Hopefully your air is lasting that long. Emergency Vox: Adjustable for any of the shipboard comm frequencies or can broadcast a standard “Prayer for Aid” on emergency channels. Air bottle and Mask: Will keep you breathing for about 30 minutes. Anti-radiation Tabs: Good for what ails you, if you’ve been exposed to hard radiation. The kit includes five tablets, each staving off the effects of exposure to such things as plasma engines or solar flares. Hull Sealant Spray-Gel: A small tube of foul-smelling gel, it can be sprayed onto a hull breach. Enough is in each tube to cover twenty or so small (10 sq. cm) punctures. Be wary of any ship where you see most of the crew carrying a full kit all of the time, or where these kits cannot be located.
+Most ships have emergency kits scattered about, and crewmen often carry around smaller versions. A full kit can include all of the following items:
+
+- **Glowstick:** Good for 1d5 hours of steady illumination.
+- **Universal Power Cell:** Using either integral plugs or adaptor leads, it can power a glowstick or emergency vox for 1d5 hours or a laspistol for 5 shots. Ration pack and water canister: Not much, but it will keep you from starving for an extra day. Hopefully your air is lasting that long.
+- **Emergency Vox:** Adjustable for any of the shipboard comm frequencies or can broadcast a standard “Prayer for Aid” on emergency channels. Air bottle and Mask: Will keep you breathing for about 30 minutes.
+- **Anti-radiation Tabs:** Good for what ails you, if you’ve been exposed to hard radiation. The kit includes five tablets, each staving off the effects of exposure to such things as plasma engines or solar flares.
+- **Hull Sealant Spray-Gel:** A small tube of foul-smelling gel, it can be sprayed onto a hull breach. Enough is in each tube to cover twenty or so small (10 sq. cm) punctures. Be wary of any ship where you see most of the crew carrying a full kit all of the time, or where these kits cannot be located.
 
 _Source: DH1 The Inquisitor's Handbook, p. 165_
 
@@ -1259,7 +1269,7 @@ _Source: BC Tome of Decay, p. 47_
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 67 | 6,000 Ad | eptus Mechanicus |
+| DH1 The Lathe Worlds | 67 | 6,000 | Adeptus Mechanicus |
 
 ### Description
 

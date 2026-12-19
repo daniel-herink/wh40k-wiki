@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Special |
 |---|---|---|---|---|---|---|---|
-| DW outerreach | 125 | Basic | 700m | S/–/– | 2d10+3I | 0 | Concussive,Special |
+| DW outerreach | 125 | Basic | 700m | S/–/– | 2d10+3I | 0 | Concussive, Special |
 
 ## Description
 

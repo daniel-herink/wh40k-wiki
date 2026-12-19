@@ -314,7 +314,7 @@
       "Wt": "30 kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 189.0
     },
     {
@@ -331,7 +331,7 @@
       "Wt": "6 kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 207.0
     },
     {
@@ -348,7 +348,7 @@
       "Wt": "5 kg",
       "Availability": "Unique"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 219.5
     },
     {
@@ -365,7 +365,7 @@
       "Wt": "4 kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 237.5
     },
     {
@@ -382,7 +382,7 @@
       "Wt": "4 kg",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 261.5
     },
     {
@@ -399,7 +399,7 @@
       "Wt": "2 kg",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 285.0
     },
     {
@@ -416,7 +416,7 @@
       "Wt": "1 kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Other Exotic Ranged Weapons",
      "y": 309.0
     }
    ],
@@ -441,6 +441,7 @@
     "x0": 84.7,
     "x1": 612.0,
     "baselines": [
+     158.0,
      171.0,
      183.5,
      189.0,

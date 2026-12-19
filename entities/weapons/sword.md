@@ -26,7 +26,7 @@ class: ["Melee"]
 | DH1 Core Rulebook | 140 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
 | DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
 | RT Core Rulebook | 132 | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | — | Common |
-| BC Core Rulebook | 166 | Melee | — | 1d10R | 0 | Balanced | 3 kg | — | Common |
+| BC Core Rulebook | 166 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
 | OW Core Rulebook | 186 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |
 | OW Game Master's Kit | 39 | Melee | — | 1d10 R | 0 | Balanced | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10 R | 0 | Balanced | 3 kg | — | Common |

@@ -2438,11 +2438,15 @@
   {
    "table": 21,
    "row": 1,
-   "name": "Cli/D prop arness H",
+   "name": "Clip/Drop Harness",
    "kind": "gear",
    "table_page": 198,
    "section": "Wargear",
-   "match": null,
+   "match": "exact",
+   "page": 198,
+   "heading": "CLIP/DROP HARNESS",
+   "text": "These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a stout magnetic or hook fixture, all attached to a belt or torso harness. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.",
+   "chars": 403,
    "category_heading": "Wargear",
    "category_page": 198,
    "category_text": "“Always prepare yourself for the worst. These foul Orks we fight? They are savage and highly unprepared. The Emperor shows us mercy for we are his children. Use what he has given us to succeed!”"

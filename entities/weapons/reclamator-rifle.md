@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 71 | Basic | 35m | S/–/– | 3d10R | † | 18 | † | Special, Shocking, Toxic | 8 kg |
+| DH1 The Lathe Worlds | 71 | Basic | 35m | S/–/– | 3d10 R | † | 18 | † | Special, Shocking, Toxic | 8 kg |
 
 ## Description
 

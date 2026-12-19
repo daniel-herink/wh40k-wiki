@@ -8,16 +8,16 @@ lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
   - "dw/dw-honourthechapter p135"
-class: ["Melee \u2013"]
+class: ["Melee"]
 ---
 
 # Remembrance
 
 ## Stats by game line
 
-| Source | Page | Class | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 135 | Melee – | – | 2d10+7 E | 10 | – | – | Devastating (2), Concussive, Power Field, Tearing, Unwieldy | 20 kg | 70 | Hero |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | Melee | – | – | 2d10+7 E | 10 | – | – | Devastating (2), Concussive, Power Field, Tearing, Unwieldy | 20 kg | 70 | Hero |
 
 ## Description
 

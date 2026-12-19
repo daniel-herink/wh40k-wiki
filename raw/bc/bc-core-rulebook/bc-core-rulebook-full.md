@@ -5067,7 +5067,7 @@ Table 5–6: Melee Weapons (Cont)
 | Shield | Melee | — | 1d10 I | 0 | Primitive (6), Defensive | 3 kg | Common |
 | Spear | Melee | — | 1d10 R | 0 | Primitive (8), | 3 kg | Common |
 | Staff | Melee | — | 1d10 I | 0 | Primitive (7), Balanced | 3 kg | Plentiful |
-| Sword | Melee | — | 1d10R | 0 | Balanced | 3 kg | Common |
+| Sword | Melee | — | 1d10 R | 0 | Balanced | 3 kg | Common |
 
 #### POWER SCYTHE (HUMAN AND LEGION)
 

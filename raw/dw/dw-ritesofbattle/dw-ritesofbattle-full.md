@@ -3762,7 +3762,7 @@ Table 3– 14: Ch apter Re li cs
 | Blacksnow Charm | — | — | — | — | — | — | N/A | — | 0.1 | 10 | Distinguished |
 | Skybolt | Melee | — | — | 1d10+4 E | 8 | — | N/A | Power Field, Felling (2) | 15 | 50 | Hero |
 | Urion’s Doom | Basic | 120m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 | 35 | Famed |
-| Jawof Bloodcharn | Melee | — | — | 1d10+3 R | 4 | — | N/A | Balanced, Tearing | 10 | 30 | Famed |
+| Jaw of Bloodcharn | Melee | — | — | 1d10+3 R | 4 | — | N/A | Balanced, Tearing | 10 | 30 | Famed |
 
 #### URION’S DOOM (ULTRAMARINES)
 

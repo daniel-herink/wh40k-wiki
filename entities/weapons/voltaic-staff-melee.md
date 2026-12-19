@@ -17,7 +17,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special |
 |---|---|---|---|---|---|
-| DW outerreach | 125 | Melee | 1d10+5 E | 0 | Haywire (1),Shocking |
+| DW outerreach | 125 | Melee | 1d10+5 E | 0 | Haywire (1), Shocking |
 
 ## Description
 

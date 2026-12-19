@@ -3121,8 +3121,8 @@ Focus Power Time: Full Action Focus Power Test: Willpower Range: 20m x Psy Ratin
 |---|---|---|---|---|---|---|---|
 | **ERS]V&¶$+6]URc6i`eZT>V]VVHVRa`_d** |  |  |  |  |  |  |  |
 | Singing Spear† | Melee†† | — | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
-| Singing Spear† | Thrown†† | Psy Ratingx 2m | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
-| Void Sabre† | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2kg | Extremely Rare |
+| Singing Spear† | Thrown†† | Psy Rating x 2m | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
+| Void Sabre† | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
 | Witchblade | Melee | — | 1d10+5 R | 0 | Power Field, Balanced, Witch-Edge | 1.5 kg | Near Unique |
 
 †This weapon has additional rules included in its full entry.

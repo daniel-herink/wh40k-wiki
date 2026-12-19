@@ -2178,12 +2178,12 @@ Energy continuously crackles along the length of this heavy staff, arcing betwee
 | **Ranged Weapons** |  |  |  |  |  |  |  |  |
 | Abyssal Staff | Basic | 35m | S/–/– | Special | 0 | – | – | Special |
 | Eldritch Lance (Ranged) | Basic | 200m | S/–/– | 2d10+8 E | 8 | – | – | Accurate, Felling (1), Volatile |
-| Harp of Dissonance | Basic | 700m | S/–/– | 2d10+3I | 0 |  |  | Concussive,Special |
-| Voltaic Staff (Ranged) | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1),Shocking |
+| Harp of Dissonance | Basic | 700m | S/–/– | 2d10+3I | 0 |  |  | Concussive, Special |
+| Voltaic Staff (Ranged) | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1), Shocking |
 | **Melee Weapons** |  |  |  |  |  |  |  |  |
 | Aeonstave | Melee |  |  | 1d10+4 I | 0 |  |  | Special |
 | Eldritch Lance (Melee) | Melee |  |  | 1d10+4 E | 6 |  |  | Felling (1), Power Field |
-| Voltaic Staff (Melee) | Melee |  |  | 1d10+5 E | 0 |  |  | Haywire (1),Shocking |
+| Voltaic Staff (Melee) | Melee |  |  | 1d10+5 E | 0 |  |  | Haywire (1), Shocking |
 
 <!-- page 126 -->
 

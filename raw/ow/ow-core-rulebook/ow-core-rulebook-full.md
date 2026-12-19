@@ -5635,7 +5635,7 @@ Table 6-20: Clothing and Worn Gear
 |---|---|---|
 | **Wargear** |  |  |
 | Chameleoline Cloak | 0.5 kg | Rare |
-| Cli/D prop arness H | 2 kg | Common |
+| Clip/Drop Harness | 2 kg | Common |
 | Deadspace Earpiece | – | Very Rare |
 | Filtration Plugs | – | Common |
 | Photo-Visors/Contacts | 0.5 kg | Scarce |

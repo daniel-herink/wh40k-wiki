@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|---|
-| DW outerreach | 125 | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1),Shocking |
+| DW outerreach | 125 | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1), Shocking |
 
 ## Description
 

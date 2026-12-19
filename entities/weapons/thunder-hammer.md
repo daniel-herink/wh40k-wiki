@@ -35,6 +35,10 @@ Thunder hammers incorporate large capacitors that constantly build a charge that
 
 _Source: DH2 Enemies Beyond, p. 44_
 
+## Category notes
+
+**Power Weapons** (RT intothestorm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.
+
 ## Table notes
 
 - † Add the user’s SBx2 to the damage. (DH2 Enemies Beyond, p. 43)

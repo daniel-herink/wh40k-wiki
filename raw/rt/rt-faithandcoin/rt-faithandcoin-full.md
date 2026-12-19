@@ -1412,9 +1412,9 @@ Table 3–4: Melee Weapons
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | **Primitive Melee Weapons** |  |  |  |  |  |  |  |
-| Soul Blade | Melee | — | 2d10 R | 2 | Primitive, Unbalanced, Sanctified | 5.5kg | Near Unique |
+| Soul Blade | Melee | — | 2d10 R | 2 | Primitive, Unbalanced, Sanctified | 5.5 kg | Near Unique |
 | Flail of Chastisement | Melee | 5m | 2d10+3 R | 0 | Flexible, Primitive, Sanctified, Snare, Tearing | 4 kg | Extremely Rare |
-| Ntharian Falx | Melee | — | 1d10+4 R | 2 | Primitive, Tearing, Unbalanced | 6.5kg | Rare |
+| Ntharian Falx | Melee | — | 1d10+4 R | 2 | Primitive, Tearing, Unbalanced | 6.5 kg | Rare |
 | Apsis Shield† | Melee | — | 1d5+2 | 0 | Defensive, Primitive | 4 kg | Scarce |
 
 <!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
@@ -1422,19 +1422,19 @@ Table 3–4: Melee Weapons
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | **Chain Weapons** |  |  |  |  |  |  |  |
-| Chainfist | Melee | — | 2d10 R | 12 | Tearing, Unbalanced | 15kg | Very Rare |
-| Eviscerator | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12kg | Very Rare |
+| Chainfist | Melee | — | 2d10 R | 12 | Tearing, Unbalanced | 15 kg | Very Rare |
+| Eviscerator | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | Very Rare |
 
 <!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
 | **Power Weapons** |  |  |  |  |  |  |  |
-| Cognatine Hammer | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14kg | Very Rare |
-| Lightning Claws | Melee | — | 1d10+8 E | 8 | Power Field, Tearing | 12kg | Extremely Rare |
+| Cognatine Hammer | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14 kg | Very Rare |
+| Lightning Claws | Melee | — | 1d10+8 E | 8 | Power Field, Tearing | 12 kg | Extremely Rare |
 | Witch Lance | Melee/ Thrown | —/10m | 1d10+4 E | 6 | Cleansing Fire, Power Field, Sanctified | 5 kg | Very Rare |
 | Praesidium Protectiva† | Melee | — | 1d10 E | 0 | Defensive, Power Field, Sanctified | 7 kg | Unique |
-| Storm Shield† | Melee | — | 1d10+1 E | 0 | Defensive, Power Field, Shocking | 10kg | Extremely Rare |
+| Storm Shield† | Melee | — | 1d10+1 E | 0 | Defensive, Power Field, Shocking | 10 kg | Extremely Rare |
 
 <!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
@@ -1569,7 +1569,7 @@ Table 3–7: Unusual Ammunition
 | Kraken Rounds | Extremely Rare |
 | Purgatus Stake-Bolts | Extremely Rare |
 | Pyre Rounds | Near Unique |
-| V engeance ouns R d | V ery are R |
+| Vengeance Rounds | Very Rare |
 
 #### Blessed Ammunition
 

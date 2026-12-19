@@ -884,11 +884,15 @@
   {
    "table": 17,
    "row": 8,
-   "name": "V engeance ouns R d",
+   "name": "Vengeance Rounds",
    "kind": "gear",
    "table_page": 93,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 94,
+   "heading": "Vengeance Rounds",
+   "text": "Originally designed during the Great Scouring for use against Traitor Marines, Vengeance rounds are incredibly rare bolter shells that utilise unstable flux core technology. Inherently dangerous to discharge, they are nonetheless devastatingly effective at punching through armour and delivering gruesome injury to their target. Effects: A weapon using Vengeance Rounds gains the Unstable Quality and adds +3 to its Damage and Penetration. However, the weapon also gains the Overheats Quality. Used With: Bolt pistols, bolters, and heavy bolters.",
+   "chars": 546
   },
   {
    "table": 18,

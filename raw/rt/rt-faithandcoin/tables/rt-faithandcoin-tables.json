@@ -1032,7 +1032,7 @@
       "Dam": "2d10 R",
       "Pen": "2",
       "Special": "Primitive, Unbalanced, Sanctified",
-      "Wt": "5.5kg",
+      "Wt": "5.5 kg",
       "Availability": "Near Unique"
      },
      "section": "Primitive Melee Weapons",
@@ -1060,7 +1060,7 @@
       "Dam": "1d10+4 R",
       "Pen": "2",
       "Special": "Primitive, Tearing, Unbalanced",
-      "Wt": "6.5kg",
+      "Wt": "6.5 kg",
       "Availability": "Rare"
      },
      "section": "Primitive Melee Weapons",
@@ -1133,7 +1133,7 @@
       "Dam": "2d10 R",
       "Pen": "12",
       "Special": "Tearing, Unbalanced",
-      "Wt": "15kg",
+      "Wt": "15 kg",
       "Availability": "Very Rare"
      },
      "section": "Chain Weapons",
@@ -1147,7 +1147,7 @@
       "Dam": "2d10+3 R",
       "Pen": "5",
       "Special": "Tearing, Unwieldy",
-      "Wt": "12kg",
+      "Wt": "12 kg",
       "Availability": "Very Rare"
      },
      "section": "Chain Weapons",
@@ -1198,7 +1198,7 @@
       "Dam": "1d10+8 E",
       "Pen": "5",
       "Special": "Power Field, Unwieldy",
-      "Wt": "14kg",
+      "Wt": "14 kg",
       "Availability": "Very Rare"
      },
      "section": "Power Weapons",
@@ -1212,7 +1212,7 @@
       "Dam": "1d10+8 E",
       "Pen": "8",
       "Special": "Power Field, Tearing",
-      "Wt": "12kg",
+      "Wt": "12 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Power Weapons",
@@ -1254,7 +1254,7 @@
       "Dam": "1d10+1 E",
       "Pen": "0",
       "Special": "Defensive, Power Field, Shocking",
-      "Wt": "10kg",
+      "Wt": "10 kg",
       "Availability": "Extremely Rare"
      },
      "section": "Power Weapons",
@@ -1614,8 +1614,8 @@
     },
     {
      "cells": {
-      "Name": "V engeance ouns R d",
-      "Availability": "V ery are R"
+      "Name": "Vengeance Rounds",
+      "Availability": "Very Rare"
      },
      "section": null,
      "y": 552.5

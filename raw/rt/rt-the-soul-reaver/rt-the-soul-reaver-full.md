@@ -2041,12 +2041,11 @@ Table 4—3: Exotic Dark Eldar Ranged Weapons
 | Blaster | Basic | 60m | S/–/– | 2d10+10 X | 16 | 18 | 3 Full | Felling (1), Proven (3) | 4 kg | Rare |
 | Dark Lance | Heavy | 140m | S/–/– | 2d10+16 X | 16 | 36 | 4 Full | Felling (1), Proven (4) | 16 kg | Very Rare |
 
-#### Other Exotic Ranged Weapons
-
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
+| **Other Exotic Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Disintegrator Cannon | Heavy | 140m | –/–/5 | 1d10+12 E | 12 | 30 | 4 Full | – | 30 kg | Very Rare |
 | Heat Lance† | Basic | 50m | S/–/– | 1d10+15 E | 15 | 10 | 2 Full | Accurate | 6 kg | Very Rare |
 | Hexrifle† | Basic | 180m | S/–/– | 1d10+1 I | 2 | 1 | 3 Full | Accurate, Felling (2) | 5 kg | Unique |

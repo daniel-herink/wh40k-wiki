@@ -112,22 +112,23 @@ def glyph_rows(page):
     # Decided per row, not per page: DW Rites of Battle p146 ghosts its table but not the body text beside it.
     # Some rows only ghost a few letters ("Cameleoline Tarpaulin"), so a quarter of the glyphs is enough.
     for i, (y, gs) in enumerate(out):
-        if ghosts.get(y, 0) and ghosts[y] * 4 < sum(1 for g in gs if g["c"].strip()):
-            # lightly ghosted row: keep the PDF's cells, but drop space glyphs that sit on top of a letter -- the
-            # ghost copy's own space ("Perinetus-Pattt erern" -> "Perinetus-Pattern", DH1 Lathe Worlds p67)
-            ink = [g for g in gs if g["c"].strip()]
-            out[i] = (y, [g for g in gs if g["c"].strip() or not any(
-                min(g["x1"], h["x1"]) - max(g["x0"], h["x0"]) >= 0.8 * (g["x1"] - g["x0"]) for h in ink)])
+        if not ghosts.get(y, 0):
             continue
-        if ghosts.get(y, 0) * 4 < sum(1 for g in gs if g["c"].strip()):
-            continue
-        # only rebuild when the PDF's own cells really are broken: some cell boundary falls between two touching
-        # letters (mid-word). Ghosted prose lines whose layers are whole lines (DH1 Lathe Worlds p59) keep their
-        # PDF cells; justified prose has word gaps as wide as real column gaps, so geometry would split it.
-        ink0 = [g for g in gs if g["c"].strip()]
-        wide_space = any(not g["c"].strip() and g["x1"] - g["x0"] > 0.5 * g["size"] for g in gs)
+        # drop space glyphs that sit on top of a letter -- a ghost copy's own space ("Perinetus-Pattt erern",
+        # DH1 Lathe Worlds p67)
+        ink = [g for g in gs if g["c"].strip()]
+        gs = [g for g in gs if g["c"].strip() or not any(
+            min(g["x1"], h["x1"]) - max(g["x0"], h["x0"]) >= 0.8 * (g["x1"] - g["x0"]) for h in ink)]
+        out[i] = (y, gs)
+        # rebuild from geometry only when the PDF's own cells really are broken: some cell boundary falls between
+        # two touching letters (mid-word: OW core p198 "Cli /D" ghost + "Clip/Drop Harness" -> "Cli/D prop arness
+        # H"), or, on a heavily ghosted row, a space glyph is as wide as a column gap. Ghosted prose lines whose
+        # layers are whole lines (DH1 Lathe Worlds p59) keep their PDF cells; justified prose has word gaps as
+        # wide as real column gaps, so geometry would split it.
+        heavy = ghosts[y] * 4 >= len(ink)
+        wide_space = heavy and any(not g["c"].strip() and g["x1"] - g["x0"] > 0.5 * g["size"] for g in gs)
         if not wide_space and not any(a["cell"] != b["cell"] and b["x0"] - a["x1"] < 0.15 * b["size"]
-                                      and a["c"].isalnum() and b["c"].isalnum() for a, b in zip(ink0, ink0[1:])):
+                                      and a["c"].isalnum() and b["c"].isalnum() for a, b in zip(ink, ink[1:])):
             continue
         # a space glyph that doesn't overlap a letter is a real word space: a gap holding one is not a cell break
         # unless it is wider than 0.58 of the type size (justified prose on DH1 Lathe Worlds p59 has 5.5pt word
@@ -168,16 +169,20 @@ def clean_cell(text: str) -> str:
 
 
 def cells_of(glyphs):
-    """Group a row's glyphs into text cells [(x0, x1, text)] using the PDF's own cell ids."""
+    """Group a row's glyphs into text cells [(x0, x1, text, ends_in_space)] using the PDF's own cell ids."""
     by = {}
     for g in glyphs:
         by.setdefault(g["cell"], []).append(g)
     out = []
     for gs in by.values():
         gs.sort(key=lambda g: g["order"])
-        text = clean_cell("".join(g["c"] for g in gs))
+        raw = "".join(g["c"] for g in gs)
+        text = clean_cell(raw)
         if text:
-            out.append((min(g["x0"] for g in gs), max(g["x1"] for g in gs), text))
+            # a cell starting with a space glyph is a separate word too ("of the" + " Vigil", DW Honour the
+            # Chapter p133): flag it on the cell itself, assign_cells_by_cell checks either side
+            out.append((min(g["x0"] for g in gs), max(g["x1"] for g in gs), text,
+                        raw[-1:].isspace(), raw[:1].isspace()))
     out.sort()
     return out
 
@@ -187,8 +192,8 @@ def assign_cells_by_cell(row_cells, cols, right_edge):
     before the cell's left edge (+tolerance for numbers centred under a short header)."""
     starts = [x for x, _ in cols]
     cells = {c: "" for _, c in cols}
-    last_x1 = {}
-    for x0, x1, text in row_cells:
+    last_x1, last_space = {}, {}
+    for x0, x1, text, *rest in row_cells:
         if x0 < starts[0] - 8 or x0 > right_edge:
             continue
         centre = (x0 + x1) / 2
@@ -201,9 +206,13 @@ def assign_cells_by_cell(row_cells, cols, right_edge):
         if AVAIL_RE.fullmatch(text) and name != "Availability" and "Availability" in cells and \
                 idx >= len(cols) - 3:
             name = "Availability"
-        touching = name in last_x1 and abs(x0 - last_x1[name]) < 0.6
+        # cells that touch are one word split across PDF lines ("Fl" + "amer") -- unless the earlier one ended
+        # in a space glyph, which clean_cell strips ("Jaw " + "of", DW Rites of Battle p159)
+        touching = name in last_x1 and abs(x0 - last_x1[name]) < 0.6 and not last_space.get(name) \
+            and not (len(rest) > 1 and rest[1])
         cells[name] = (cells[name] + ("" if touching else " ") + text).strip()
         last_x1[name] = x1
+        last_space[name] = bool(rest and rest[0])
     return cells
 
 

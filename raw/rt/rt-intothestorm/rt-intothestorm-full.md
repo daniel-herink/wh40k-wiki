@@ -4424,7 +4424,7 @@ Table 3–1: Ranged Weapons
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Bolt Weaons p** |  |  |  |  |  |  |  |  |  |  |
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Bolter Cane | Pistol | 30m | S/–/– | 1d10+5 X | 4 | 1 | 2 Full | Tearing | 3 kg | Very Rare |
 | Solo Boltgun | Basic | 100m | S/–/– | 1d10+5 X | 4 | 8 | Full | Accurate, Tearing, Reliable | 7 kg | Very Rare |
 
@@ -4974,7 +4974,7 @@ Table 3—4: Melee Weapons
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| **Power Weaons p** |  |  |  |  |  |  |  |
+| **Power Weapons** |  |  |  |  |  |  |  |
 | Burning Blade | Melee | — | 1d10+5 E | 4 | Power Field, Balanced | 3 kg | Extremely Rare |
 | Loi Pattern Power Axe | Melee | — | 1d10+7 E | 9 | Power Field, Unbalanced | 9 kg | Extremely Rare |
 | Power Discus | Thrown | SBx4 | 1d10+4 E | 5 | Power Field | .2 kg | Extremely Rare |
@@ -4984,7 +4984,7 @@ Table 3—4: Melee Weapons
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| **Shock Weaons p** |  |  |  |  |  |  |  |
+| **Shock Weapons** |  |  |  |  |  |  |  |
 | Shock Knuckles | Melee | — | 1d10 I | 0 | Shocking | 1 kg | Scarce |
 | Neural Whip | Melee | 3m | 1d10+1 R | 0 | Flexible, Shocking | 4 kg | Rare |
 | Shock Stars | Thrown | SBx3 | 1d10 I | 0 | Shocking | .2 kg | Rare |
@@ -4994,7 +4994,7 @@ Table 3—4: Melee Weapons
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| **Exotic Melee Weaons p** |  |  |  |  |  |  |  |
+| **Exotic Melee Weapons** |  |  |  |  |  |  |  |
 | Agonizer | Melee | — | 1d10+3 E | 6 | Tearing, Shocking | 8 kg | Very Rare |
 | Egerian Shard Glaive | Melee | — | 1d10+4 R | 2 | Tearing, Toxic | 4 kg | Extremely Rare |
 | Eldar Powersword | Melee | — | 1d10+4 E | 8 | Power Field, Balanced | 2 kg | Near Unique |

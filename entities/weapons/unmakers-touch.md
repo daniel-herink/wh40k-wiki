@@ -26,4 +26,4 @@ _No description in source._
 ## Table notes
 
 - † Chainﬁsts and power ﬁsts double the wielder’s Strength bonus when adding to melee damage (DW honourthechapter, p. 135)
-- †† Se e relic descri ption (DW honourthechapter, p. 135)
+- †† See relic description (DW honourthechapter, p. 135)

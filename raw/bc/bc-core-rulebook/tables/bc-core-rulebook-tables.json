@@ -2623,7 +2623,7 @@
       "Name": "Sword",
       "Class": "Melee",
       "Range": "—",
-      "Dam": "1d10R",
+      "Dam": "1d10 R",
       "Pen": "0",
       "Special": "Balanced",
       "Wt": "3 kg",

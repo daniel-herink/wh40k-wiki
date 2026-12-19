@@ -132,7 +132,7 @@
    "name": "Bolter Cane",
    "kind": "weapon-ranged",
    "table_page": 114,
-   "section": "Bolt Weaons p",
+   "section": "Bolt Weapons",
    "match": null,
    "category_heading": "BOLT WEAPONS",
    "category_page": 113,
@@ -144,7 +144,7 @@
    "name": "Solo Boltgun",
    "kind": "weapon-ranged",
    "table_page": 114,
-   "section": "Bolt Weaons p",
+   "section": "Bolt Weapons",
    "match": null,
    "category_heading": "BOLT WEAPONS",
    "category_page": 113,
@@ -903,8 +903,11 @@
    "name": "Burning Blade",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Power Weaons p",
-   "match": null
+   "section": "Power Weapons",
+   "match": null,
+   "category_heading": "POWER WEAPONS",
+   "category_page": 125,
+   "category_text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon."
   },
   {
    "table": 14,
@@ -912,7 +915,7 @@
    "name": "Loi Pattern Power Axe",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Power Weaons p",
+   "section": "Power Weapons",
    "match": null,
    "category_heading": "POWER WEAPONS",
    "category_page": 125,
@@ -924,7 +927,7 @@
    "name": "Power Discus",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Power Weaons p",
+   "section": "Power Weapons",
    "match": "exact",
    "page": 125,
    "heading": "POWE R DISCUS",
@@ -940,8 +943,11 @@
    "name": "Thunder Hammer",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Power Weaons p",
-   "match": null
+   "section": "Power Weapons",
+   "match": null,
+   "category_heading": "POWER WEAPONS",
+   "category_page": 125,
+   "category_text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon."
   },
   {
    "table": 15,
@@ -949,7 +955,7 @@
    "name": "Shock Knuckles",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Shock Weaons p",
+   "section": "Shock Weapons",
    "match": null,
    "category_heading": "SHOCK WEAPONS",
    "category_page": 123,
@@ -961,12 +967,15 @@
    "name": "Neural Whip",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Shock Weaons p",
+   "section": "Shock Weapons",
    "match": "plural",
    "page": 123,
    "heading": "NEURAL WHIPS",
    "text": "The melding of a brutal steel whip with shock weapon technology, neural whips can stun or kill outright through the massive electrical surges they impart as their long metallic lashes hit flesh. At low settings they can be used to goad workers or slaves to increased productivity. At higher settings they become lethal, and even without the electrical discharge each blow from the whip can lacerate bare flesh with ease. Though not a ranged weapon, like most whips it can be used to strike victims up to three metres away.",
-   "chars": 522
+   "chars": 522,
+   "category_heading": "SHOCK WEAPONS",
+   "category_page": 123,
+   "category_text": "Shock weapons are melee and thrown weapons that have a powerful electrical charge running through them to shock and stun their targets. To use shock weapons the character must have the Melee Weapon Training (Shock) Talent, or the Thrown Weapon Training (Shock) Talent, depending on the weapon."
   },
   {
    "table": 15,
@@ -974,7 +983,7 @@
    "name": "Shock Stars",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Shock Weaons p",
+   "section": "Shock Weapons",
    "match": "exact",
    "page": 124,
    "heading": "SHOCK STA RS",
@@ -990,8 +999,11 @@
    "name": "Suppression Shield",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Shock Weaons p",
-   "match": null
+   "section": "Shock Weapons",
+   "match": null,
+   "category_heading": "SHOCK WEAPONS",
+   "category_page": 123,
+   "category_text": "Shock weapons are melee and thrown weapons that have a powerful electrical charge running through them to shock and stun their targets. To use shock weapons the character must have the Melee Weapon Training (Shock) Talent, or the Thrown Weapon Training (Shock) Talent, depending on the weapon."
   },
   {
    "table": 16,
@@ -999,12 +1011,15 @@
    "name": "Agonizer",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 125,
    "heading": "AGONIZER",
    "text": "One of the favoured melee weapons of the vicious Eldar pirates is the Agonizer, a deliberately cruel device often worn as a gauntlet or used as a whip. It acts similarly to a shock weapon, but the energy inflicted on the enemy can bleed through armour easily, causing even more intense pain and physical trauma. Even the mightiest of warriors can be brought low when in the grip of such a weapon.",
-   "chars": 396
+   "chars": 396,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 16,
@@ -1012,12 +1027,15 @@
    "name": "Egerian Shard Glaive",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 126,
    "heading": "EGERIAN SHARD GLAIVE",
    "text": "Another relic of the dead planets of the Egerian Domain, these appeared to Explorers to be long poles of black metal, tipped with the jagged crystalline growths which litter the empty maze-cities. It is unknown if they were first used in combat deliberately or in desperation, but it was soon discovered the impacted crystals could slice and splinter, leaving countless glasslike traces behind and causing intense pain as they twist through flesh. Removing the shards can take hours of work and many doses of pain-blocking medication (along with Wobble or other stiff drink). Careful examination and collection of the shards reveals that, like Egerian geode grenades, the mass of shards and the remaining crystal is greater than before the shattering, something the Adeptus Mechanicus still refuses to validate.",
-   "chars": 811
+   "chars": 811,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 16,
@@ -1025,7 +1043,7 @@
    "name": "Eldar Powersword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 125,
    "heading": "ELDAR POWE RSWO RD",
@@ -1041,7 +1059,7 @@
    "name": "Forearm Powerblade",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 126,
    "heading": "FOREARM POWE RBLADE",
@@ -1057,12 +1075,15 @@
    "name": "Galthite Lacerator",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "plural",
    "page": 126,
    "heading": "GALT HITE LACERA T O RS",
    "text": "These alien weapons are worn over the hand, each covered with a multitude of razor-sharp short blades. Each strike from a lacerator can slice open several deep ribbons of flesh as the blades cut into their target. As they are not designed for a human hand, the interior of each gauntlet is modified so that it can be worn more comfortably. True Galthite weapons can be discerned from counterfeits as the blades tarnish with a myriad of blue-green patterns when exposed to blood.",
-   "chars": 478
+   "chars": 478,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 16,
@@ -1070,12 +1091,15 @@
    "name": "Inertial Hammer",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 126,
    "heading": "INERTIAL HAMMER",
    "text": "Found mostly in the ruins o several ancient dead world surrounding the Cauldron, t so-called Inertial Hammers hav long haft, nearly shoulder high to believe the xenos race tha were taller than normal human a dead black colour, flaring in striking surface at one end. Th surrounded by what are though cables and the esoteric engin the device. When swung, the h gather inertial energy expone weapon seems lighter and swin the further it moves. On impa transformed into kinetic energ strike in a single arc with en force to rupture a tank hull. f s he e very (leaving some t created them s). The head is to a huge flat e other end is t to be power es that drive ead seems to ntially, so the gs more easily ct the inertia is y, allowing it to ough concussive If the user performs an Action with this weapon, the w additional 1d10+3 I damage total). This weapon requires tw All Out Attack eapon deals an (for 2d10+10 o hands to use.",
-   "chars": 927
+   "chars": 927,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 16,
@@ -1083,12 +1107,15 @@
    "name": "Macro Hammer",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 126,
    "heading": "MACRO-HAMMER",
    "text": "These puissant archeotech thought to date back to the Technology. However, thus only been discovered on a cache hidden amongst the ru world of Zayth. The Disciples weapons are Dark Ages of far they have long-lost city- ins of the war- of Thule seized the majority of the weapons, though a few have found their hands into other members of the Machine Cult in the Koronus Expanse. Glowing with circuit-runes, the ancient tech-relic mounts a suitably large hammer head covered with nano-sized warp portals which burst open on contact. The impact of the portals creates intense, localised warp disruptions, causing micro- explosions which devastate the enemy. Like many human designs, its visage is intended to intimidate and cower all who would stand before the righteous might of the Imperium and the Machine God. This weapon requires two hands to use.",
-   "chars": 850
+   "chars": 850,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 16,
@@ -1096,8 +1123,11 @@
    "name": "Null Rod",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
-   "match": null
+   "section": "Exotic Melee Weapons",
+   "match": null,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 16,
@@ -1105,12 +1135,15 @@
    "name": "Soft Sword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
-   "section": "Exotic Melee Weaons p",
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 126,
    "heading": "SOFT SWO RD",
    "text": "Also known as an assassin’s belt, these weapons are formed from a polymorphic material discovered on several planets near the Heathen Stars. Normally flexible like thick cloth, when stimulated by an electrical current the material will stiffen to the consistency of strong metal. Explorers who desire a more unassuming appearance (or a hidden weapon should all their obvious ones be removed) wear belts, sashes, bandoliers or other lengths of the material along with an activation grip. Once readied, the weapon can act as a staff or a short sword (if the material is honed to a sharpened edge). While it does offer the element of surprise, should the power cell in the haft fail, surprise quickly turns the other way.",
-   "chars": 718
+   "chars": 718,
+   "category_heading": "EXOTIC MELEE WEAPONS",
+   "category_page": 125,
+   "category_text": "All manner of strange an exotic weapons can be found in the far reaches of the Koronus Expanse. Some are developed by lost human cultures, while others are designed by strange and terrible xenos empires. Their rarity and exotic nature often makes them a prized possession for a Rogue Trader and his crew."
   },
   {
    "table": 17,

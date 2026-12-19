@@ -22,3 +22,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Category notes
+
+**Power Weapons** (RT intothestorm, p. 125): Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.

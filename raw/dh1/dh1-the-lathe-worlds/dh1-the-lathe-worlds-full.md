@@ -1675,8 +1675,8 @@ Only
 
 | Name | Cost | Availability |
 |---|---|---|
-| Alatus-Pattern Jump Pack | 3,000 Ad | eptus Mechanicus |
-| Enhanced Potentia Coil | 6,000 Ad | eptus Mechanicus |
+| Alatus-Pattern Jump Pack | 3,000 | Adeptus Mechanicus |
+| Enhanced Potentia Coil | 6,000 | Adeptus Mechanicus |
 | Lathes Mechadendrite Stabilisers | 300 | Adeptus Mechanicus |
 | Perinetus-Pattern Servo-Harness | 1,500 | Adeptus Mechanicus |
 | Servo-Claw | 600 | Adeptus Mechanicus |
@@ -1820,7 +1820,7 @@ The forge world of Midath is a lingering enigma for the Calixian Mechanicus. Som
 | Holo-Clone | — | — | — | — | — | — | — | † | 0.5kg |
 | Midath-Pattern Power Glove | Melee | — | — | 2d10 E | 7 | — | — | Special, Power Field | 3kg |
 | Psybernetics | — | — | — | — | — | — | — | † | N/A |
-| Reclamator Rifle | Basic | 35m | S/–/– | 3d10R | † | 18 | † | Special, Shocking, Toxic | 8kg |
+| Reclamator Rifle | Basic | 35m | S/–/– | 3d10 R | † | 18 | † | Special, Shocking, Toxic | 8kg |
 | Vision Cowl | — | — | — | — | — | — | — | † | 3kg |
 
 †See item entry for additional rules.

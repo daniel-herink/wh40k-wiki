@@ -8,16 +8,16 @@ lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
   - "dw/dw-honourthechapter p135"
-class: ["Melee \u2013"]
+class: ["Melee"]
 ---
 
 # Memor Nihilis
 
 ## Stats by game line
 
-| Source | Page | Class | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW honourthechapter | 135 | Melee – | – | 2d10+5 R | 5 | – | – | Tearing, Unwieldy | 22 kg | 35 | Hero |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | Melee | – | – | 2d10+5 R | 5 | – | – | Tearing, Unwieldy | 22 kg | 35 | Hero |
 
 ## Description
 
