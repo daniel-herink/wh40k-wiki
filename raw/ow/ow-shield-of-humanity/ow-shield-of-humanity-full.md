@@ -3479,7 +3479,9 @@ A Character can use this Order when he attempts to activate or operate a piece o
 
 Sweeping Orders are usually the purview of the Sergeant Speciality, but other Player Characters can sometimes get access to Sweeping Orders by various means, such as the Orders included in this section or various Advanced Specialities.
 
-Sweeping Orders affect all Comrades (both the character’s and those of other Player Characters) within communication range of the character giving the Order. Player Characters can only issue a single Sweeping Order per Turn. Attack Orders
+Sweeping Orders affect all Comrades (both the character’s and those of other Player Characters) within communication range of the character giving the Order. Player Characters can only issue a single Sweeping Order per Turn.
+
+#### Attack Orders
 
 Under most circumstances, Comrades do not have their attacks against the enemy directly represented with independent Attacks or Tests. Their limited capabilities mean that they rarely accomplish much more than assisting the more competent Player Characters, and the Orders system reflects this. However, in some rare cases, a Comrade possesses a unique capability that the controlling Player Character might not have on his own. This is most common with Servitor Comrades, who can have integrated heavy weapons systems capable of tremendous firepower.
 

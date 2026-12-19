@@ -347,7 +347,9 @@ unforgiving stars. You value single-minded pursuit of a goal above other conside
 
 90–00 Explorator Fleet: Assigned at a young age to the forces of an Explorator Magos, you have travelled to distant and
 
-unknown stars and set foot upon worlds aeons dead. You have seen wonders and horrors few even suspect exist. Your encounters have left you craving always to know more, witness more and rip open the galaxy’s secrets, one xenos body at a time if need be. Mind Cleansed
+unknown stars and set foot upon worlds aeons dead. You have seen wonders and horrors few even suspect exist. Your encounters have left you craving always to know more, witness more and rip open the galaxy’s secrets, one xenos body at a time if need be.
+
+#### Mind Cleansed
 
 ## Mind Cleansed
 
@@ -2041,9 +2043,13 @@ Sound Constitution 300 T —
 
 “Though doubts assail you, though the storms of war engulf you, though all your past certainties be proved empty lies, take strength and fear not. He is with us—the Emperor your God! Against Him no army shall stand, no tyrant shall endure, and no heresy shall go unpunished. Fear not because we stand with you—His daughters of cleansing fire and unyielding adamant, the bearers of His sacred wrath!” — Canoness Jocasta Vail’s Sermon Extremis, The Second Siege of Vaxanide.
 
-Just as the Sister-Superiors form the field officers of the Adepta Sororitas, so do the ascending ranks of Legatine, Palatine and Canoness form their high commanders. The most pursuant of warriors and greatest spiritual leaders the Sororitas possess, they inspire great devotion in those that follow them and are powers in their own right in the Imperium. The Power of Faith
+Just as the Sister-Superiors form the field officers of the Adepta Sororitas, so do the ascending ranks of Legatine, Palatine and Canoness form their high commanders. The most pursuant of warriors and greatest spiritual leaders the Sororitas possess, they inspire great devotion in those that follow them and are powers in their own right in the Imperium.
 
-† You may take this Talent up to two times at this Rank. The Power of Faith
+#### The Power of Faith
+
+† You may take this Talent up to two times at this Rank.
+
+#### The Power of Faith
 
 The Adepta Sororitas and certain other blessed individuals are not merely servants of the Emperor; they are embodiments of the purity of His faith. Their faith is of such an intensity and focus that it is more than mere belief; it is a power in itself, a power that can achieve great and terrible things. While many have faith in the Emperor, only a few have faith of sincerity, purity and, above all, focus that can manifest as miraculous effects. Such powerful faith is represented in Dark Heresy by a series of Talents that allow characters to produce amazing powers of divine will by spending or burning their Fate Points. Like many normal Talents, Faith Talents are interlinked and staged so a character may only take a Faith Talent if they meet that Talent’s prerequisites. The Talent forming the basis of all other Faith Talents is Pure Faith and a character must always have the Pure Faith talent to have or use any other Faith Talents. Note: In the descriptions of several Talents the phrase “warp creature” or “warp entity” is intended to refer to all Daemons and Daemonhosts, as well as such creatures as Astral Spectres, possessing entities and other beings of the warp.
 
@@ -3179,7 +3185,9 @@ Class: Thrown (Primitive) A bolas consists of two or three stone or metal weight
 
 A failed agri-world long ago regressed to a feral state and dominated by harsh, rolling steppe and windswept grasslands, Volonx has for centuries been the domain of nomadic tribes of scavengers. For generations these tribes have clashed and warred for water and salvage rights, but seldom for conquest. However, this has changed in recent times with the coming of Warlord Crowe. Having risen to prominence in his native tribe, the young and charismatic warrior seized leadership by killing his predecessor in an honour duel and set about training his warriors into a disciplined fighting force of a kind unknown on Volonx. In only a few short years he has wielded his army to great effect, conquering and unifying five other major tribes under his banner, and in turn forcing his enemies into rival alliances or supplication to survive. Some herald Crowe as a saviour, the “Sky- Emperor’s” chosen, but others call him a butcher in league with evil spirits. Regardless, there is no mistaking his ambition. The Volonx grasslands are vast and whilst it will be many years before Crowe will be able to claim full dominion over the entire world, none doubt that he will try.
 
-together by cords. When a thrown bolas strikes a target, the weights wind around the target’s extremities, tangling them up and preventing the target from escaping or getting any closer! Bolas can be found on many feral worlds in the Imperium. The Volonx version of this weapon works on a similar principal; the weights are made from bone and are embedded with Sand Shark teeth to make them deadlier than a traditional bolas. Some nomad tribes have also been known to coat the cords in a poison made from virulent skem plant stem. When it contacts the skin, it sends the unfortunate target into anaphylactic shock. Volonx Thunderclap
+together by cords. When a thrown bolas strikes a target, the weights wind around the target’s extremities, tangling them up and preventing the target from escaping or getting any closer! Bolas can be found on many feral worlds in the Imperium. The Volonx version of this weapon works on a similar principal; the weights are made from bone and are embedded with Sand Shark teeth to make them deadlier than a traditional bolas. Some nomad tribes have also been known to coat the cords in a poison made from virulent skem plant stem. When it contacts the skin, it sends the unfortunate target into anaphylactic shock.
+
+#### Volonx Thunderclap
 
 Class: Exotic (Thunderclap) The tribal warriors of Volonx are famed for their strange scavenged weapons. Perhaps the strangest (and most suicidal) employed by these innovative fighters is the thunderclap. A thrown weapon with a surprisingly good range, the thunderclap is a carved from a light piece of hollow wood with a 45 degree bend about a third of the way along its length. At each end, a fearsome piece of sharpened bone juts out, whilst the innards are packed with a primitive and volatile explosive that detonates when striking a hardened surface. When thrown, the weapon flies in a wide circular arc and returns to the thrower if it does not strike a target, who then may (if brave and nimble enough) catch it again without blowing themselves to pieces! Catching a missed thunderclap is a Challenging (+0) Agility Test. Failing this Test by three or more degrees will result in an Explosive Mishap (see page 137 of Dark Heresy).
 
@@ -3615,7 +3623,9 @@ Substance Cost Wt Availability † Belly-Churn 10 1kg Average † Spirit Tonic 1
 
 † Cost indicates 1 dose.
 
-Service Cost Availability Notes Guard 75* Average Fights for you Guide 15* Scarce +20 bonus on Navigation and Survival Tests Medicae, Feral 50 Scarce Int 40, Medicae, unpleasant herbs Medicae, Feudal 75 Scarce Int 40, Medicae, leeches Parasite Removal 20 Average Removes parasites Porter 10* Plentiful Carries gear Trophy Maker 50 Scarce Prepares and preserves trophies *Per standard week. Services
+Service Cost Availability Notes Guard 75* Average Fights for you Guide 15* Scarce +20 bonus on Navigation and Survival Tests Medicae, Feral 50 Scarce Int 40, Medicae, unpleasant herbs Medicae, Feudal 75 Scarce Int 40, Medicae, leeches Parasite Removal 20 Average Removes parasites Porter 10* Plentiful Carries gear Trophy Maker 50 Scarce Prepares and preserves trophies *Per standard week.
+
+#### Services
 
 ## Services
 
@@ -3933,7 +3943,9 @@ Class: Basic (Melta) Used to cut and weld sheet metal in macro construction faci
 
 Drive Nailer
 
-Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler
+Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon.
+
+#### Impaler
 
 Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler.
 
@@ -5840,7 +5852,9 @@ Movement: 3/6/9/18 Wounds: 8 Skills: Awareness (Per) +10, Climb (Str), Common Lo
 
 #### Bilge Grenade
 
-These are generally crude bombs containing a mix of poisonous fungi, chemical waste, and diseased flesh. The canisters burst open on impact, showering the area with caustic sludge and noxious vapours. While their effect is not very powerful, unprotected targets can be brought down by the toxins, if not by the sheer nauseating smell of the attack. Bilge grenades count as frag grenades with the Unreliable and Toxic qualities. Lumenmould
+These are generally crude bombs containing a mix of poisonous fungi, chemical waste, and diseased flesh. The canisters burst open on impact, showering the area with caustic sludge and noxious vapours. While their effect is not very powerful, unprotected targets can be brought down by the toxins, if not by the sheer nauseating smell of the attack. Bilge grenades count as frag grenades with the Unreliable and Toxic qualities.
+
+#### Lumenmould
 
 This phosphorescent fungus provides reliable lighting for most of the Black Holds, where it thrives in the toxic sludge lining most decks. By scraping the mould and sludge into clear containers, crude light sources can be created to offer this greenish-yellow glow in areas without other sources of illumination. Others simply use the slime as body paint, making their already unsettling forms even more terrifying. A patch of lumenmould lights an area dimly for five metres.
 
@@ -6510,7 +6524,9 @@ While many things are standardised in the Imperial Guard, uniforms are definitel
 
 #### Weapon/Gear Storage
 
-A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit
+A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.
+
+#### Weapon Maintenance Kit
 
 Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.
 
@@ -6710,7 +6726,7 @@ Table 7–2: Holy Ordos Melee Weapons
 | Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
 | **Power Weapons** |  |  |  |  |  |  |  |  |
-| Witch Lance Melee or | Thrown | 1d10+4 E |  | 6 | Power Field, Special | 5kg | 2,800 | Very Rare |
+| Witch Lance | Melee or Thrown | 10m | 1d10+4 E | 6 | Power Field, Special | 5kg | 2,800 | Very Rare |
 
 <!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
@@ -9044,7 +9060,7 @@ Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare
 | Power Longsword† | Melee | — | 1d10+6 E | 6 | Power Field | 4.5kg | 3,500 | Very Rare |
 | Power Sword | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5kg | 2,500 | Very Rare |
 | Serpentine | Melee | — | 1d10+2 E | 6 | Fast, Power Field | 1.5kg | 2,500 | Very Rare |
-| Witch Lance Melee or | Thrown | 1d10+4 E |  | 6 | Power Field, Special | 5kg | 2,800 | Very Rare |
+| Witch Lance | Melee or Thrown | 10m | 1d10+4 E | 6 | Power Field, Special | 5kg | 2,800 | Very Rare |
 
 † This weapon requires two hands to use.
 

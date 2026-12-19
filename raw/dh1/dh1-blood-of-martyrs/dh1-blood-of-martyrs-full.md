@@ -1273,7 +1273,9 @@ A strict adherence to the vengeful spirit of the Imperial Creed is the first ste
 
 #### tALENt: cHAIN WEAPON EXPERt
 
-Prerequisite: Melee Weapon Training (Chain) The character knows that fear is for the enemy, fear and wrath. When wielding a Chain Weapon that has a chance of striking the user, like an Eviscerator, the user deftly turns the blade to its side after the swing and only takes damage equal to his unmodif ied Strength Bonus in Impact damage rather than the weapon’s full damage when he hits himself. He reduces this damage as normal with armour and Toughness of the location. tALENt: fLAME WEAPON EXPERt
+Prerequisite: Melee Weapon Training (Chain) The character knows that fear is for the enemy, fear and wrath. When wielding a Chain Weapon that has a chance of striking the user, like an Eviscerator, the user deftly turns the blade to its side after the swing and only takes damage equal to his unmodif ied Strength Bonus in Impact damage rather than the weapon’s full damage when he hits himself. He reduces this damage as normal with armour and Toughness of the location.
+
+#### tALENt: fLAME WEAPON EXPERt
 
 Prerequisite: Basic Weapon Training (Flame) When wielding a Flame Weapon, the character knows exactly when to release the trigger to avoid jamming the weapon or when to push its functions in the glorious name of the God-Emperor. A character with this talent may treat all Flame weapons as reliable.
 

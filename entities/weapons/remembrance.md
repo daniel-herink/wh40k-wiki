@@ -1,0 +1,24 @@
+---
+title: "Remembrance"
+slug: remembrance
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dw]
+tags: [weapon, line-dw, no-description]
+sources:
+  - "dw/dw-honourthechapter p135"
+class: ["Melee \u2013"]
+---
+
+# Remembrance
+
+## Stats by game line
+
+| Source | Page | Class | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW honourthechapter | 135 | Melee – | – | 2d10+7 E | 10 | – | – | Devastating (2), Concussive, Power Field, Tearing, Unwieldy | 20 kg | 70 | Hero |
+
+## Description
+
+_No description in source._

@@ -195,7 +195,9 @@ These dangers also come from the very place each Daemon is birthed: the Realm of
 
 It is the duty of Inquisitors of the Ordo Malleus and their Acolytes to stand against these threats from beyond. Unlike the battles against human heretics or alien species, theirs is a war that must be waged in secrecy. Mankind uses the Warp both for travel and communication, but widespread knowledge of its true nature and the ravenous beings that dwell within would plunge systems into anarchy and surely destroy the Imperium. It is also a war that can never truly end, for these foes exist outside of time and rational existence. Even so, those who fight against such threats know their efforts are utterly essential not just for Mankind’s survival, but the survival of reality itself.
 
-Enemies Beyond reveals more of the secrets of the Ruinous Powers and their actions within the Askellon Sector, and is divided into three chapters: Chapter I: Malleus
+Enemies Beyond reveals more of the secrets of the Ruinous Powers and their actions within the Askellon Sector, and is divided into three chapters:
+
+#### Chapter I: Malleus
 
 The Warp and those who dwell within it have long been a part of Askellian history, dating to before Mankind arrived in this region of space, but growing ever more intertwined with the Pandaemonium’s raging fury across the millennia. In this chapter, players can learn more of the nature of Daemons and their realms, and how these creatures seek to devour all of reality. It also illuminates the activities of Ordo Malleus Inquisitors and their Acolytes within the sector, including the hidden quest to uncover the secrets that tie the origins of Askellon to the raging Warp Storm known as the Pandaemonium.
 
@@ -539,7 +541,9 @@ The driven and charismat ic Covenant is the foremost of a movement of young fire
 
 or almost all of the Inquisitors in the Askellon Sector, the Vaxi Atrocity was a horrible error. For those of the Ordo Malleus who secretly investigated the sector’s ruling families, though, it holds a special significance. For them, the great tragedy is that a renewed wave of blasphemy and abomination swept through the sector’s populations. By design, the bulk of their resources in the sector were committed to re-establishing their hidden networks and to infiltrating the Askellian aristocracy. With their resources thus devoted to what they considered their most important—yet distant—goal, however, their enemies established themselves as major powers in the sector.
 
-Thus, many of the Ordo Malleus Inquisitors in the Askellon Sector were visited by a tragedy known only to themselves, one dubbed by those that bore witness to it as the “Vaxian Sundering.” It was an age when much that they had achieved was undone, for while the undercover networks were built, the worship of Warp entities and the seeking after forbidden knowledge went all but unchallenged. Even more threatening, schisms within the Ordo Malleus itself emerged, and factions that would have once been eradicated immediately festered and grew. The Chialistica
+Thus, many of the Ordo Malleus Inquisitors in the Askellon Sector were visited by a tragedy known only to themselves, one dubbed by those that bore witness to it as the “Vaxian Sundering.” It was an age when much that they had achieved was undone, for while the undercover networks were built, the worship of Warp entities and the seeking after forbidden knowledge went all but unchallenged. Even more threatening, schisms within the Ordo Malleus itself emerged, and factions that would have once been eradicated immediately festered and grew.
+
+#### The Chialistica
 
 It was a mere year after the Vaxi Atrocity that a new and highlydivisive faction formed amongst Ordo Malleus Inquisitors active in the sector. Exactly what triggered the appearance of this group is not yet certain; some Inquisitors claim it represents nothing more than the rantings of broken men whose minds and souls were pushed beyond the limits of sanity by the terrible scope of the horrors they witnessed. Others, however, claim that the Chialistica, as it has come to be known, has existed in some manner since the very dawn of the sector’s formal establishment as part of the Imperium, and possibly even since the first settlers arrived in Askellian space.
 
@@ -1303,7 +1307,9 @@ Skills: Awareness (Per) +20, Deceive (Fel) +30, Forbidden Lore (Daemonology, Her
 
 hose that follow in the path of the Ordo Malleus know all too well that the weapons of man pale in comparison to the unnatural entities that spill into the material plane. From psycho-conductive ammunition and handcrafted wards, to gilded armour and mighty Daemon Hammers, such sanctified items shielded against the Warp’s machinations allow humanity’s protectors to stand a chance against the forces of Chaos.
 
-This section covers devices either used by or heavily associated with the Ordo Malleus. It also includes Daemonic Remnants: unknowable and corrupting items originating from the Warp itself. Ranged Weapons
+This section covers devices either used by or heavily associated with the Ordo Malleus. It also includes Daemonic Remnants: unknowable and corrupting items originating from the Warp itself.
+
+#### Ranged Weapons
 
 Often handcrafted to exacting levels of perfection, Daemonhunter ranged weapons seek not to damage foes, but to rip them from reality and return them to the nightmare realm whence they came.
 
@@ -1706,7 +1712,9 @@ A brain mine must be attached to an enemy through a successful Grapple action in
 
 An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light.
 
-As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity
+As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute.
+
+#### Rites of Sanctity
 
 When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul.
 
@@ -1840,7 +1848,9 @@ Daemon weapon is an instrument of warfare with a Daemon of the Warp bound within
 
 Most Daemon weapons contain minor Warp beasts or Lesser Daemons, yet they are nonetheless incredibly potent. The most powerful versions, those housing Heralds or mighty Daemon Princes, perhaps even Greater Daemons, are impossibly deadly and evince capabilities that beggar belief.
 
-The following rules govern the use and creation of Daemon weapons. Acolytes might find themselves facing such deadly weapons in the hands of dark cultists and Daemon-worshiping sorcerers, but those of a Radical nature might take up such weapons from defeated foes. The most resourceful and brazen of Radical Inquisitors and Acolytes might even engage in the creation of Daemon weapons, forging these tools to combat the heretic and Daemon, for Daemon weapons are amongst the most effective weapons with which to strike at the creatures of the Warp. Wielding Daemon Weapons
+The following rules govern the use and creation of Daemon weapons. Acolytes might find themselves facing such deadly weapons in the hands of dark cultists and Daemon-worshiping sorcerers, but those of a Radical nature might take up such weapons from defeated foes. The most resourceful and brazen of Radical Inquisitors and Acolytes might even engage in the creation of Daemon weapons, forging these tools to combat the heretic and Daemon, for Daemon weapons are amongst the most effective weapons with which to strike at the creatures of the Warp.
+
+#### Wielding Daemon Weapons
 
 Daemon weapons display an endless variety of forms, based both on the method of their construction and the nature of the entity within. However, all share certain aspects in common. Daemon weapons are highly dangerous, much more so than an ordinary weapon of their type, and unnaturally durable. The defining feature of all Daemon weapons is the malevolent entity trapped inside, one which desires nothing more than to be free of its prison to wreak havoc in the material universe.
 
@@ -1852,7 +1862,9 @@ Uncanny Resilience: Regardless of their appearance and apparent construction, Da
 
 The Beast Within: All Daemon weapons, by their nature, contain within them a bound and enslaved Warp entity, subjugated to the will of its wielder. In most Daemon weapons, this creature is relatively weak, incapable of anything but instinctive fury and unending bloodlust. However, more ambitious artisans have been known to bind more powerful Daemons into weapons, resulting in legendary and terrifying weapons. The more powerful the bound Daemon, the more potent the weapon, yet the greater the risk to the wielder.
 
-In order to wield a Daemon weapon, the user must first succeed in a Difficult (–10) Daemonic Mastery test (see page 59). The Daemon suffers a penalty to this Opposed test equal to –5 x the Binding Strength, determined when the weapon was created. Success cows the weapon into obedience. After this point, should the wielder’s concentration slip—should he be Stunned or forced Unconscious, or should his Willpower fall below that of the bound Daemon—then the entity again attempts to assert control, forcing another Daemon Mastery test. If, at any point, the wielder fails a Daemonic Mastery test, the Daemon takes control of the wielder. Once the Daemon enslaves him, he is under its control until the weapon is removed from his grasp. At the GM’s discretion, the controlled wielder may attempt a further Daemonic Mastery test when conditions change. If the character does break free of the Daemon’s control, he gains 1d5 Corruption points. Creating a Daemon Weapon
+In order to wield a Daemon weapon, the user must first succeed in a Difficult (–10) Daemonic Mastery test (see page 59). The Daemon suffers a penalty to this Opposed test equal to –5 x the Binding Strength, determined when the weapon was created. Success cows the weapon into obedience. After this point, should the wielder’s concentration slip—should he be Stunned or forced Unconscious, or should his Willpower fall below that of the bound Daemon—then the entity again attempts to assert control, forcing another Daemon Mastery test. If, at any point, the wielder fails a Daemonic Mastery test, the Daemon takes control of the wielder. Once the Daemon enslaves him, he is under its control until the weapon is removed from his grasp. At the GM’s discretion, the controlled wielder may attempt a further Daemonic Mastery test when conditions change. If the character does break free of the Daemon’s control, he gains 1d5 Corruption points.
+
+#### Creating a Daemon Weapon
 
 The act of creating a Daemon weapon is gruelling and dangerous, requiring forbidden knowledge that can damn even the purest of souls. Each stage in the process has its own perils, but those who successfully forge a Daemon weapon possess a uniquely deadly implement, one which can prove a great boon to the work of an Inquisitor or Acolyte who dares to wield it.
 
@@ -2386,7 +2398,9 @@ If the summoner wins the Opposed test, the Daemon is bound to serve him for one 
 
 o confront and banish the Daemon, an Inquisitor or Acolyte must be strong of faith and resolute of will. Of all the enemies of humanity, Daemons pose the greatest threat to both body and soul. Those who would hunt such creatures must possess distinct abilities to come through these trials with sanity and soul intact.
 
-The following new talents are available to all Acolytes who meet the prerequisites. Acolytes can select these new talents in exactly the same fashion as those in the Dark Heresy Core Rulebook, by paying the xp cost determined by the talent’s tier and the character’s number of matching aptitudes. Talent Descriptions
+The following new talents are available to all Acolytes who meet the prerequisites. Acolytes can select these new talents in exactly the same fashion as those in the Dark Heresy Core Rulebook, by paying the xp cost determined by the talent’s tier and the character’s number of matching aptitudes.
+
+#### Talent Descriptions
 
 The following presents each new talent, including its effects, prerequisites, and aptitudes.
 
@@ -2510,7 +2524,9 @@ The leanings of a warband’s Inquisitor are of great importance when introducin
 
 A Daemonhost can be one of the most powerful foes Acolytes might face, or amongst their strongest—and most duplicitous— allies. A Daemonhost could easily serve as a recurring Nemesis (as seen in the Dark Heresy Game Master’s Kit), or as the ultimate weapon in the warband’s arsenal. In either case, the presence of a Daemonhost in a campaign can have notable consequences, and Game Masters should carefully consider the results before introducing such a creature.
 
-The creation of a Daemonhost speaks to the resources of a cult, or the extreme Radicalism of an Inquisitor. If the Acolytes take it upon themselves to bind a Daemonhost, they must first possess damnable knowledge, the acquisition of which could form the basis for entire adventures. The creation of a Daemonhost marks the Acolytes as Radicals—heretics in the eyes of most—and the foul act is a turning point from which there is no coming back. Daemonhost Generation
+The creation of a Daemonhost speaks to the resources of a cult, or the extreme Radicalism of an Inquisitor. If the Acolytes take it upon themselves to bind a Daemonhost, they must first possess damnable knowledge, the acquisition of which could form the basis for entire adventures. The creation of a Daemonhost marks the Acolytes as Radicals—heretics in the eyes of most—and the foul act is a turning point from which there is no coming back.
+
+#### Daemonhost Generation
 
 The following rules allow Game Masters to create a Daemonhost for use as an NPC, or to represent the results of a binding ritual performed by the Acolytes (see page 66). To randomly generate a Daemonhost, complete the following steps: determine binding strength, generate characteristics, assign traits, assign skills and talents, determine special rules, and assign psychic powers. GMs should feel free to select a result rather than determine randomly wherever it seems appropriate or if a specific Daemonhost is desired for purposes of the campaign.
 
@@ -2808,7 +2824,9 @@ For guidelines for Influence minimum and cost for Daemonhosts created using the 
 
 –From the secret journals of Heriah DuClarke O
 
-ne of the greatest threats posed by the Enemy Beyond is possession. Entire worlds have fallen to ruin when a single important leader succumbed to daemonic possession. Possession is insidious, and a Daemon might lurk within a host for some time before the tell-tale signs reveal its presence, working its foul plans. Psykers are amongst the most vulnerable to daemonic possession—part of the reason the psyker cull each world owes to the Imperium is of such dire importance. A possessed psyker can be catastrophically powerful, and might be the precursor to a fullblown daemonic incursion. Possession in a Campaign
+ne of the greatest threats posed by the Enemy Beyond is possession. Entire worlds have fallen to ruin when a single important leader succumbed to daemonic possession. Possession is insidious, and a Daemon might lurk within a host for some time before the tell-tale signs reveal its presence, working its foul plans. Psykers are amongst the most vulnerable to daemonic possession—part of the reason the psyker cull each world owes to the Imperium is of such dire importance. A possessed psyker can be catastrophically powerful, and might be the precursor to a fullblown daemonic incursion.
+
+#### Possession in a Campaign
 
 As it poses such a dire threat, possession is a major concern for Acolytes serving an Ordo Malleus Inquisitor. Although it is inevitably a temporary state of affairs, a Daemon with a mortal body to work its evil can do immense damage during a short time if it goes undetected. Acolytes must learn the signs of possession and act decisively. Those who have encountered the possessed often develop paranoid tendencies, and might see hints of malefic influence where there are none.
 
@@ -2868,7 +2886,9 @@ A Daemon may reach out to a potential host in dreams or whisper to him in times 
 
 Rarely, malefic cults or even Radical servants of the Inquisition might purposefully invite a Daemon to possess a host. Such a dark deed requires involved and blasphemous rituals designed to coax an entity from the Warp to inhabit a vessel, willing or otherwise. Depending on the purpose and goals of the ritual, the process might take any number of forms. A cult might prepare a host for the Daemon it worships, so that it might walk amongst its followers. Some radical Inquisitors have been known to summon a Daemon to possess an Acolyte purely so that he can be exorcised, yielding an effective tool for future struggle against the daemonic—should he survive the process (see Surviving Possession on page 71).
 
-Possession might also come about as the result of a Dark Pact (see page 72). As one of the conditions of the pact, the Daemon might require the mortal petitioner to allow it to infuse him with part of its essence, sometimes taking control of the mortal like a puppet. Possessed Acolytes
+Possession might also come about as the result of a Dark Pact (see page 72). As one of the conditions of the pact, the Daemon might require the mortal petitioner to allow it to infuse him with part of its essence, sometimes taking control of the mortal like a puppet.
+
+#### Possessed Acolytes
 
 During the course of a Dark Heresy game, it is possible for an Acolyte to succumb to daemonic possession. Although this is most likely to happen as a result of a psyker causing the Perils of the Warp, it can also come about as a progression of the ongoing story. A daemonic Nemesis might target an Acolyte for possession, or a character who delves into tomes of forbidden knowledge might open his soul to daemonic intrusion. When a result on Table 6–3: Perils of the Warp from page 197 of the Dark Heresy Core Rulebook indicates daemonic possession or it arises as a result of the narrative, the player of the Acolyte and the GM can discuss whether the following rules to represent the daemonic possession for that character.
 
@@ -2902,7 +2922,9 @@ While unleashed, the Daemon has full control of the Acolyte. Depending on the ne
 
 #### Succumbing to the Daemon
 
-A possessed Acolyte is likely to be mercifully slain by his comrades or, if very fortunate, exorcised once his condition becomes apparent. However, if by some chance the Acolyte survives and his Corruption total reaches 100, he succumbs utterly to the Daemon within. In a blaze of Warp fire or a ripping and twisting of flesh, the Acolyte is destroyed and the Daemon emerges in his place, while the unfortunate Acolyte’s soul is consigned to eternal damnation. Exorcism
+A possessed Acolyte is likely to be mercifully slain by his comrades or, if very fortunate, exorcised once his condition becomes apparent. However, if by some chance the Acolyte survives and his Corruption total reaches 100, he succumbs utterly to the Daemon within. In a blaze of Warp fire or a ripping and twisting of flesh, the Acolyte is destroyed and the Daemon emerges in his place, while the unfortunate Acolyte’s soul is consigned to eternal damnation.
+
+#### Exorcism
 
 Although most mortals who succumb to Daemonic possession meet their fates heaped on the pyre or consumed by the Warp entity within, a rare and fortunate few undergo an exorcism—and survive the ordeal. In an exorcism, the possessing Daemon is driven out during an arduous ritual, leaving the exorcised individual free of possession but forever changed. An exorcism is a gruelling and dangerous process for all involved. An exorcism is likely to fail, enraging the Daemon and risking the souls of the exorcist and anyone else present. It is for these reasons that exorcisms are only attempted under exceptional circumstances.
 
@@ -2988,7 +3010,9 @@ A formerly possessed individual experiences several changes. He gains 3d10 Insan
 
 hroughout the Imperium’s history, Daemons have tempted men with offers of knowledge, strength, power, and other desires. It was the whispered promises of the Ruinous Powers that seduced Horus and tore the Imperium apart in its earliest days. Though all Daemons are liars, the energies of the Warp can fulfil such promises—yet the price is high. A man who enters into a bargain with a creature of the Warp damns himself and betrays Mankind.
 
-Inquisitors and their servants are not immune to the temptations of Daemons; as individuals of power and authority, they are prime targets—particularly those affiliated with the Ordo Malleus. An Acolyte seeking to banish a Daemon might receive whispered offers from a rival creature of the Warp, or an Inquisitor desperate for ancient lore could receive dreamlike messages of how he might gain such knowledge. Such deals are Dark Pacts, and they can serve as powerful additions to a campaign. Dealing with Darkness
+Inquisitors and their servants are not immune to the temptations of Daemons; as individuals of power and authority, they are prime targets—particularly those affiliated with the Ordo Malleus. An Acolyte seeking to banish a Daemon might receive whispered offers from a rival creature of the Warp, or an Inquisitor desperate for ancient lore could receive dreamlike messages of how he might gain such knowledge. Such deals are Dark Pacts, and they can serve as powerful additions to a campaign.
+
+#### Dealing with Darkness
 
 There are many reasons an Inquisitor or Acolyte might be tempted into a Dark Pact. For some, it could be a lust for vengeance or personal power. Others might view it as yet another tool in their arsenal, sacrificing their own souls to gain a Daemon’s aid against others of its kind, for the good of humanity. Some might be convinced that their own shrewdness or willpower is enough to deal with a Daemon and preserve their sanctity and sanity.
 
@@ -3030,7 +3054,9 @@ Bargaining with a Daemon can be played out much like any other social interactio
 
 with one, every Daemons hates and despises mortals, and are unlikely to do as they desire—especially if it should give the outward appearance of subservience or a desire to render aid. A Daemon’s Disposition begins at 15+ the character’s Corruption total. It is not necessary for the Daemon to pass a Disposition test in order to conclude the bargain, only for it to conclude the bargain in a way that (mostly) complies with the PC’s understanding of such.
 
-However helpful and agreeable a Warp denizen might appear, it can never be trusted. A Daemon readily grants a mortal his desires as per the bargain, but also twists them if at all possible, ensuring things come about in the worst possible way or to the greatest amusement of the creature. Pacts and Their Effects
+However helpful and agreeable a Warp denizen might appear, it can never be trusted. A Daemon readily grants a mortal his desires as per the bargain, but also twists them if at all possible, ensuring things come about in the worst possible way or to the greatest amusement of the creature.
+
+#### Pacts and Their Effects
 
 The possibilities for the effects of Dark Pacts are as endless as the tides of the Warp. Ultimately, it is up to the GM to determine what effects a pact has based on the requests of the PC. A number of factors impact the results of a Dark Pact, including how successfully the character deals with the Daemon, how carefully he words his terms, and the nature of the character and of the Daemon, including its patron Chaos God.
 
@@ -3146,7 +3172,9 @@ Familiar: The character’s patron Daemon bestows upon him a familiar, which mig
 
 Corruption Manifest: The character develops a mutation. Favoured of Tzeentch: When making a Focus Power test, the character generates Psychic Phenomena if either die result is a 9.
 
-Magister: The character sees the use of foul sorcery as the favoured solution to all of his problems, even when a more mundane action would suffice. Warp-Touched: Whenever the character would gain 1 or more Corruption points, he gains that amount plus 1 instead. Paying the Price
+Magister: The character sees the use of foul sorcery as the favoured solution to all of his problems, even when a more mundane action would suffice. Warp-Touched: Whenever the character would gain 1 or more Corruption points, he gains that amount plus 1 instead.
+
+#### Paying the Price
 
 In addition to the Banes that accompany all Dark Pacts, Daemons almost always expect additional payment for their services— although some treacherous Warp entities might present their bestowments as “gifts,” with the cost only becoming apparent later. The price for a Dark Pact should be tailored to the individual bargain and based on the Daemon and Acolyte. The pact can also alter the warband’s Subtlety. Word that a member is trafficking with Daemons might spread amongst others who deal in the dark arts or to Puritanical Witch Hunters, for example—possibly spread by the Daemon itself, for its own amusement. In other cases, the Boons of a pact might include improving a warband’s Subtlety, for many Daemons are adept at masking their interference from mortal eyes. Should a mortal seek to (or fully) renege on a Dark Pact, the GM of course should also feel free to create suitably terrible retribution for the mortal (and any around him) to suffer. No Daemon allows a mere mortal to escape its clutches, and an Acolyte might gain an ongoing Nemesis (see the Dark Heresy Game Master’s Kit) if he tries to trick his way out of payment.
 
@@ -4236,7 +4264,9 @@ The purpose of The Emperor’s Song is for its hosted Astropathic Choir to stren
 
 The many psykers stationed on the Song are members of the Choir, learning how to use their powers and discovering what a great gift their abilities are for the Imperium. A triumvirate of Chosen, members of the full Astronomican, aid and amplify the abilities of the psykers and oversee their day-to-day care. These specially selected individuals view this service as another step on their eventual path to serving on Terra in the Chamber of the Astronomican.
 
-### Home World: The Emperor's Song
+### Home World:
+
+#### The Emperor's Song
 
 Players can adopt The Emperor’s Song as their home world when creating a new Acolyte, especially as a replacement character while adventuring in that location. Characters from The Emperor’s Song follow the voidborn rules (see page 42 of the Dark Heresy Core Rulebook), but with the following new Home World Bonus instead of the usual one:
 
@@ -6490,7 +6520,9 @@ The Acolytes investigate the source of the incense, discovering that the deep va
 
 –From the prophecies of Ssayad the Ascended T
 
-he Daemon Princes of Chaos are among the most powerful foes a servant of the Imperium can face. They hold power directly granted to them by one of the Chaos Gods, power earned after a lifetime of glorious terror wrought in the name of their patron. This section details how to use a Daemon Prince in Dark Heresy games, including role-playing tips for how a mortal mind is warped by Daemonic ascension, as well as full rules for creating customisable Daemon Prince adversaries. Like No Other Foe
+he Daemon Princes of Chaos are among the most powerful foes a servant of the Imperium can face. They hold power directly granted to them by one of the Chaos Gods, power earned after a lifetime of glorious terror wrought in the name of their patron. This section details how to use a Daemon Prince in Dark Heresy games, including role-playing tips for how a mortal mind is warped by Daemonic ascension, as well as full rules for creating customisable Daemon Prince adversaries.
+
+#### Like No Other Foe
 
 Adding a Daemon Prince to a campaign can make for a memorable series of events, but the presence of such a powerful enemy should be placed into the mix carefully. The manifestation of a Daemon Prince from the Warp is an event that can lay low whole worlds, and its repercussions can shake sectors. The power of a Daemon Prince is evident enough when confronting it, but throwing Acolytes headlong at such a foe is more likely to result in losing Player Characters than a dramatic confrontation. Instead, the GM should provide setup for the arrival of the Daemon Prince, “selling” the threat well before the actual manifestation. The power of a Daemon Prince could grip the mind of its minions and drive them to maddened actions of devotion, and psykers or wyrds might be afflicted with visions of the horror to come. As whatever summoning ritual or unholy alignment of circumstances that can bring forth the Daemon Prince approaches, the touch of the Warp might bleed into reality, creating fearful omens visible to all, from plagues of mutation to temporary inversions of physical law.
 
@@ -6736,7 +6768,9 @@ The psy rating of a Daemon Prince with this Gift increases to 10, and it increas
 
 sing daemonic adversaries in Dark Heresy involves more than desperate battles, protective wards, and scourging away corruption. Including these enemies in the game’s narrative should also involve distinct goals and traits that influence their behaviour. Even if the PCs never directly encounter the Daemons outside of combat, a battle can become more meaningful if it has a framing device that sets up the stakes, such as a scheming cult's plot or a grand sacrifice set in motion. For more significant daemonic NPCs, such as the bound Daemonhost a Radical Inquisitor consults for its dark secrets, or the megalomaniacal Daemon Prince set on creating a new Daemon world, adding depth is even more essential.
 
-However, Daemons do not think like mortal beings. Daemonic minds operate to express a singular purpose, and view all things through their frame of reference, whether it is conflict, entropy, vanity, or scheming. As such, roleplaying advice on how to portray various kinds of Daemons also appears below. Daemons of Khorne
+However, Daemons do not think like mortal beings. Daemonic minds operate to express a singular purpose, and view all things through their frame of reference, whether it is conflict, entropy, vanity, or scheming. As such, roleplaying advice on how to portray various kinds of Daemons also appears below.
+
+#### Daemons of Khorne
 
 Khorne does not care whence blood flows, only that it flows. Daemons of the Lord of Skulls work first and foremost by this principle. They view all of reality and the Warp alike as a great conflict, and their goal is escalation, rather than victory.
 
@@ -6766,7 +6800,9 @@ The power of Nurgle lies in processes of decay and loss, but it ceases at their 
 
 The actions of Daemons of Nurgle follow the ebb and flow of Nurgle’s power. Where there is health and strength, they seek to spread corruption and putrescence, but where there is squalor and despair, they seek to preserve and expand it. An unchecked Daemon of Nurgle seeks to savour the slow death of worlds, tending them lovingly, and spreading diseases throughout the populace like thoughtful gifts for all they encounter.
 
-The good humour of these Daemons continues even when confronted with a true threat, such as when an Inquisitor steps in to cut out the rot they spread and purge the affliction with holy fire. Advancing forces are frequently greeted as long-lost friends, and as the Daemons strike at them with their slime-coated claws or rusty blades, they might laugh over each blow, or comment on the favour they do to their victim by sharing the gifts of Grandfather Nurgle. For all their cheer, the Daemons are no less deadly to those who oppose them, and they do not hesitate to end a life quickly if it means they can return to spreading their plagues more easily. However, they most often cannot resist toying with opponents. Some Daemons of Nurgle enjoy pretending to spare those who defy them, only to use them as vectors for a new contagion when their victim flees from his tormentor. Such poor souls find their respite only lasts long enough to spread a new plague, before the Daemon returns to recover its wayward “friend.” Daemons of Slaanesh
+The good humour of these Daemons continues even when confronted with a true threat, such as when an Inquisitor steps in to cut out the rot they spread and purge the affliction with holy fire. Advancing forces are frequently greeted as long-lost friends, and as the Daemons strike at them with their slime-coated claws or rusty blades, they might laugh over each blow, or comment on the favour they do to their victim by sharing the gifts of Grandfather Nurgle. For all their cheer, the Daemons are no less deadly to those who oppose them, and they do not hesitate to end a life quickly if it means they can return to spreading their plagues more easily. However, they most often cannot resist toying with opponents. Some Daemons of Nurgle enjoy pretending to spare those who defy them, only to use them as vectors for a new contagion when their victim flees from his tormentor. Such poor souls find their respite only lasts long enough to spread a new plague, before the Daemon returns to recover its wayward “friend.”
+
+#### Daemons of Slaanesh
 
 Unlike the servants of the other Ruinous Powers, the servants of Slaanesh do not act according to goals that extend the power of
 
@@ -6910,7 +6946,9 @@ he Warp is anathema to the physical universe. An alternate dimension of raw ener
 
 Though the Warp is inimical to realspace, the two can and do overlap. Thankfully, such breaches in the Warp are usually temporary—although mere moments of exposure to the Warp can permanently change the material world, with biological material being the most susceptible. The most infamous permanent Warp intrusion is the Eye of Terror, but others, such as the Maelstrom and the Storm of the Emperor’s Wrath, also exist. Such areas of overlap cover vast areas of space, and the planets found within defy description.
 
-Where the Warp bleeds into reality, Chaos holds sway. The very laws of physics are broken, and any strange phenomenon imaginable—and many beyond—is possible. The Warp is utterly corruptive, and creatures exposed to the raw stuff of the Immaterium face instantaneous mutation. Perhaps worst of all, breaches in the Warp allow Daemons into reality, and areas where Warp and realspace overlap sustain Daemons, who usually struggle to remain manifested in reality. The Thin Veil
+Where the Warp bleeds into reality, Chaos holds sway. The very laws of physics are broken, and any strange phenomenon imaginable—and many beyond—is possible. The Warp is utterly corruptive, and creatures exposed to the raw stuff of the Immaterium face instantaneous mutation. Perhaps worst of all, breaches in the Warp allow Daemons into reality, and areas where Warp and realspace overlap sustain Daemons, who usually struggle to remain manifested in reality.
+
+#### The Thin Veil
 
 The barrier between reality and the Warp is not equally strong across the galaxy. In some places, the veil is thin, allowing the influence of the Warp to leech through. Such areas might be permanent or temporary, and could be of nearly any size, the result of random chance or the intentional acts of malefic cults. Some are the result of experiments performed during the Dark Age of Technology, while others are a side effect of psychic activity or a great effusion of emotion or death. In the Askellon Sector, the unpredictable currents of the Pandaemonium batter the shores of reality, weakening the barrier between dimensions.
 
@@ -7010,7 +7048,9 @@ The above applies to Acolytes and other important characters. Minor NPCs cannot 
 
 exposure to a Warp incursion unscathed. Bystanders
 
-might collapse with their minds broken and sanity blasted, die of shock, or succumb to rampant mutation. Even allies of the PCs or the foes responsible for a Warp breach might be unprepared for the true mindrending terror of the Warp unleashed. When resolving Fear tests for such NPCs, the GM should make a single roll for each group of similar NPCs, with those who fail removed from the encounter in an appropriate way—raving uncontrollably, fleeing, or even transforming into a horrid Chaos Spawn. Daemonic Incursions
+might collapse with their minds broken and sanity blasted, die of shock, or succumb to rampant mutation. Even allies of the PCs or the foes responsible for a Warp breach might be unprepared for the true mindrending terror of the Warp unleashed. When resolving Fear tests for such NPCs, the GM should make a single roll for each group of similar NPCs, with those who fail removed from the encounter in an appropriate way—raving uncontrollably, fleeing, or even transforming into a horrid Chaos Spawn.
+
+#### Daemonic Incursions
 
 Daemons are walking manifestations of the Warp. Reality bends in their presence, for each is an intrusion of the Warp into realspace. Daemons often occupy areas where the veil is weak or arrive through Warp rifts. Even absent these other conditions, the presence of a Daemon can have similar effects, unnaturally twisting the environment around it or playing havoc with the senses of any mortals unfortunate enough to be nearby.
 

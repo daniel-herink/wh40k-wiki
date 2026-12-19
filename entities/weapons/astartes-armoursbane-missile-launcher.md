@@ -7,6 +7,7 @@ updated: 2026-12-18
 lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
+  - "dw/dw-ritesofbattle p142"
   - "dw/dw-living-errata-v1-1 p13"
 class: ["Heavy"]
 ---
@@ -17,6 +18,7 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | Heavy | 200 | S/–/– | ** | ** | 1 | 2 Full | – | 12 kg | 15 | — |
 | DW Living Errata v1-1 | 13 | Heavy | 200 | S/–/– | ††† | ††† | 1 | 2 Full | – | 12 kg | 15 | — |
 
 ## Description

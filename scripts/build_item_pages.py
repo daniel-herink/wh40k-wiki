@@ -287,7 +287,10 @@ def description_block(item, book_meta, level="##") -> list[str]:
         base = with_text[0]
         out += [f"{level} Description", "", base["desc"], "",
                 f"_Source: {source_label(base, book_meta)}, p. {base['desc_page']}"
-                + (f" (described under “{display_heading(base['desc_heading'])}”)" if base["desc_match"] not in ("exact", "plural") else "")
+                + (f" (described under “{display_heading(base['desc_heading'])}”)"
+                   if base["desc_match"] not in ("exact", "plural", "manual") else "")
+                + (" (from the surrounding text; the book gives this item no description of its own)"
+                   if base["desc_match"] == "manual" else "")
                 + "_", ""]
         same, differs, seen = [], [], {(base["slug"], base["desc_page"])}
         for a in with_text[1:]:

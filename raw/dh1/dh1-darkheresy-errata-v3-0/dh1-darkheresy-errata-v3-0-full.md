@@ -637,7 +637,9 @@ Bulkhead Cutters on pages 163 and 254 should have its Penetration value increase
 
 The Mars Pattern Mark IV Command Laspistol on page 177 and 251 should have its range increased to 70 and should have the Accurate quality.
 
-The Disposable Grenade Launcher on page 174 should have its entry replaced in full with the following: DISPOSABLE LAUNCHER
+The Disposable Grenade Launcher on page 174 should have its entry replaced in full with the following:
+
+#### DISPOSABLE LAUNCHER
 
 Class: Basic (Launcher) This weapon is popular with PDF forces as it is simple to use and requires no loading or reloading. These weapons normally come pre-loaded with a single frag or krak missile. Some disposable launchers come loaded with rocket-propelled frag or krak grenades instead—these versions are half the normal cost.
 

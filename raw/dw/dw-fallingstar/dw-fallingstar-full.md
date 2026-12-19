@@ -591,9 +591,13 @@ Movement: 5/10/15/30 Wounds: 30 Armour: Eldar Rune Armour† (All 6) Total TB: 4
 
 #### Eldar Psychic Powers
 
-The Farseer has access to the following Psychic Powers in addition to the powers she possesses from the Deathwatch Core Rulebook. Mind War
+The Farseer has access to the following Psychic Powers in addition to the powers she possesses from the Deathwatch Core Rulebook.
 
-Action: Half Action Opposed: No Range: 10 metres x PR Sustain: No Description: The Farseer must target a single creature within Range and line of sight. Both the target and the Farseer make an Opposed Challenging (+0) Willpower Test. If the target wins the Opposed Test, the power has no additional effect. If the Farseer wins the Opposed Test, the target suffers 1d10 Explosive Damage plus an additional 1d10 Explosive Damage for every Degree by which the Farseer won the Opposed Test. This Damage ignores Armour and is reduced by the target’s Willpower Bonus rather than by the target’s Toughness Bonus, as normal. Critical Effects from this power are always applied to the Head. Veil
+#### Mind War
+
+Action: Half Action Opposed: No Range: 10 metres x PR Sustain: No Description: The Farseer must target a single creature within Range and line of sight. Both the target and the Farseer make an Opposed Challenging (+0) Willpower Test. If the target wins the Opposed Test, the power has no additional effect. If the Farseer wins the Opposed Test, the target suffers 1d10 Explosive Damage plus an additional 1d10 Explosive Damage for every Degree by which the Farseer won the Opposed Test. This Damage ignores Armour and is reduced by the target’s Willpower Bonus rather than by the target’s Toughness Bonus, as normal. Critical Effects from this power are always applied to the Head.
+
+#### Veil
 
 Action: Half Action Opposed: No Range: 10 metres x PR Sustain: Sustained Description: The Farseer reaches into the senses of nearby foes, causing even their sight and hearing to betray them. Using this control, she can bend their vision around a target, rendering it all but invisible to their eyes. The Farseer nominates a number of targets equal to two times Psy Rating. These targets must be within range of the power and in line of sight of the Farseer (and can include the Farseer). For the duration of the power, the targets count as being Trained in the Concealment and Silent Moves Skills and gain a bonus to all such Tests equal to +5 times the Farseer’s Psy Rating. Additionally, all Ranged Attacks made against the targets suffer a penalty equal to –5 times the Farseer’s Psy Rating. Any target that moves out of the power’s Range loses all benefits of the power.
 

@@ -513,7 +513,9 @@ The guiding philosophy of Arch-Magos Paracelsus Thule is alive and well througho
 
 #### THE EXPLORATORS
 
-The Explorator fleets are not an uncommon visitor to Adeptus Mechanicus outposts throughout the Calixis Sector. The tempting presence of the nearby Koronus Passage, leading into the unexplored reaches of the Halo Stars, acts as a siren song for those Tech-Priests sworn to the Quest for Knowledge. Explorators have arrived in the Calixis Sector in great numbers, eager to explore the Koronus Expanse and claim any treasures or useful knowledge for the glory of the Machine God. Naturally, the overwhelming majority of these Explorators are members of the Disciples of Thule and venerate the teachings of its founder. Currently, an Explorator fleet under the command of Artisan Chaparral is forming in orbit over Lathe-Het, given the blessings of High Fabricator Castellar. The High Fabricator’s favour for the Explorators is in no small part responsible for the influx of support the group receives in the Calixis Sector. Chaparral has petitioned the High Fabricator for the right to add two Goliath-class factory ships to his fleet. The Artisan’s political manoeuvring is adroit, and it is rumoured that he may have secured a number of mass conveyors en route to the region from another forge world in a faraway sector, perhaps even Ryza or Gryphonne IV. There are some high-ranked Tech-Priests who have objected to Chaparral’s plan, amongst them Magos Juris Konstantyn Ambolic. Ambolic is concerned that the seemingly endemic techheresy of the Calixis Sector should not taint any expeditions into the Koronus Expanse. Caution, the Magos Juris insists, should be applied rigorously to ensure that expeditions into the Expanse are purely interested in the service of the Omnissiah. THE FIFTEENTH UNIVERSAL LAW
+The Explorator fleets are not an uncommon visitor to Adeptus Mechanicus outposts throughout the Calixis Sector. The tempting presence of the nearby Koronus Passage, leading into the unexplored reaches of the Halo Stars, acts as a siren song for those Tech-Priests sworn to the Quest for Knowledge. Explorators have arrived in the Calixis Sector in great numbers, eager to explore the Koronus Expanse and claim any treasures or useful knowledge for the glory of the Machine God. Naturally, the overwhelming majority of these Explorators are members of the Disciples of Thule and venerate the teachings of its founder. Currently, an Explorator fleet under the command of Artisan Chaparral is forming in orbit over Lathe-Het, given the blessings of High Fabricator Castellar. The High Fabricator’s favour for the Explorators is in no small part responsible for the influx of support the group receives in the Calixis Sector. Chaparral has petitioned the High Fabricator for the right to add two Goliath-class factory ships to his fleet. The Artisan’s political manoeuvring is adroit, and it is rumoured that he may have secured a number of mass conveyors en route to the region from another forge world in a faraway sector, perhaps even Ryza or Gryphonne IV. There are some high-ranked Tech-Priests who have objected to Chaparral’s plan, amongst them Magos Juris Konstantyn Ambolic. Ambolic is concerned that the seemingly endemic techheresy of the Calixis Sector should not taint any expeditions into the Koronus Expanse. Caution, the Magos Juris insists, should be applied rigorously to ensure that expeditions into the Expanse are purely interested in the service of the Omnissiah.
+
+#### THE FIFTEENTH UNIVERSAL LAW
 
 #### THE AUXILIA MYRMIDON
 
@@ -663,7 +665,9 @@ $!
 
 #### TALENT: COGS WITHIN COGS
 
-Prerequisites: Int 35 An Acuitor Mech-Assassin who interfaces with any machine may make a Challenging (+0) Tech-Use Test. If he succeeds, he may pre-set that machine to activate, deactivate, or follow another such simple protocol within its usual repertoire, at either a given time within the next 24 hours or upon his remote command, provided that he is within a number of kilometres equal to his Intelligence Bonus of the machine when he wishes to activate it. The Acuitor must choose the machine’s action upon making his Tech-Use Test, and makes any other necessary Tests (such as Security to bypass a guarded cogitator’s internal defences or Forbidden Lore (Archeotech) to decipher an ancient device’s function) while programming the action. TALENT: WHISPER OF SAMADHI
+Prerequisites: Int 35 An Acuitor Mech-Assassin who interfaces with any machine may make a Challenging (+0) Tech-Use Test. If he succeeds, he may pre-set that machine to activate, deactivate, or follow another such simple protocol within its usual repertoire, at either a given time within the next 24 hours or upon his remote command, provided that he is within a number of kilometres equal to his Intelligence Bonus of the machine when he wishes to activate it. The Acuitor must choose the machine’s action upon making his Tech-Use Test, and makes any other necessary Tests (such as Security to bypass a guarded cogitator’s internal defences or Forbidden Lore (Archeotech) to decipher an ancient device’s function) while programming the action.
+
+#### TALENT: WHISPER OF SAMADHI
 
 Prerequisites: Int 35, Mimic, Deceive Acuitor Mech-Assassins are consummate infiltrators, and while they have little trouble passing as normal Tech- Priests when dealing with commoners across the Sector, their targets are hardly limited to those outside of the Adeptus Mechanicus. Part of the ancient data tracks of Samadhi helps them to overcome this problem, however. When dealing with other Tech-Priests, an Acuitor may lace portions of the Secret Archive of Samadhi into his binaric cant, subtly scrambling the judgement of the listener. As such, when dealing with other Tech-Priests, Acuitor Mech-Assassins may use their Intelligence Characteristic instead of their Fellowship when using the Deceive Skill, and may use the Mimic Talent to copy the subtleties of the vocal codes and ciphers of any Tech-Priest they impersonate with it.
 
@@ -709,7 +713,9 @@ $%
 
 #### TALENT: ALL-SEEING EYE
 
-At some point during his service to the Lords Dragon, an Agent will be instructed in how to gain limited access to the Praecursator Grid. To access to the Praecursator Grid, the Acolyte should make a Hard (–20) Tech-Use Test. If he succeeds, the Acolyte gains the most recently recorded information, usually no more than a day old. If the Acolyte gains 3 or more Degrees of Success, he gains complete access to the Grid on that planet, and may look through any pict feed and access any archived data. Access to the Praecursator Grid must be gained personally, and the GM has final determination on whether the Acolyte can access the Grid, as well as whether the Grid is functioning within the requested area. TALENT: METAL FATIGUE
+At some point during his service to the Lords Dragon, an Agent will be instructed in how to gain limited access to the Praecursator Grid. To access to the Praecursator Grid, the Acolyte should make a Hard (–20) Tech-Use Test. If he succeeds, the Acolyte gains the most recently recorded information, usually no more than a day old. If the Acolyte gains 3 or more Degrees of Success, he gains complete access to the Grid on that planet, and may look through any pict feed and access any archived data. Access to the Praecursator Grid must be gained personally, and the GM has final determination on whether the Acolyte can access the Grid, as well as whether the Grid is functioning within the requested area.
+
+#### TALENT: METAL FATIGUE
 
 Tech-heresy is a grave matter, and one that the Mechanicus does not take lightly. Hereteks and others who would misuse the Omnissiah’s gifts are the greatest enemies of the Lords Dragon, and they have developed many ways to drive information from those they capture. One of the more insidious interrogation methods is that of Metal Fatigue, where a small bionic implant is used to slowly disintegrate the subject’s cybernetic components. This causes an excruciating pain that very few can resist, and those who do often die in agony, bereft of their bionics. The Acolyte can use Metal Fatigue by making an Opposed Tech-Use Test against the subject’s Toughness. For every Degree of Success the Acolyte gains, the subject takes 1 Damage and suffers a –10 penalty to the Interrogation Test that follows. If the subject takes Damage equal to his Toughness Bonus, he permanently loses one randomly chosen cybernetic. The subject of the interrogation must have at least one cybernetic implant for the Acolyte to use this Talent.
 
@@ -807,9 +813,13 @@ $)
 
 #### TALENT: THE POWER WITHIN
 
-The Malatek’s dangerous experiments with captured psykers lead him to believe that either true progress can be made by looking inwards to the emerging psychic race that is humanity, or that there is a technological means to stop the psychic downfall of Mankind. The Acolyte is treated as having the Resistance (Psychic Powers) Talent, takes all Fear Tests caused by psychic powers at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc), and once per session may automatically pass a Forbidden Lore (Psykers) or Forbidden Lore (Warp) Test with the Degrees of Success equal to his Intelligence Bonus. TALENT: THE POWER WITHOUT
+The Malatek’s dangerous experiments with captured psykers lead him to believe that either true progress can be made by looking inwards to the emerging psychic race that is humanity, or that there is a technological means to stop the psychic downfall of Mankind. The Acolyte is treated as having the Resistance (Psychic Powers) Talent, takes all Fear Tests caused by psychic powers at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc), and once per session may automatically pass a Forbidden Lore (Psykers) or Forbidden Lore (Warp) Test with the Degrees of Success equal to his Intelligence Bonus.
 
-The Malatek’s iconoclastic work with Cold Trade prizes lead him to believe that the lack of true divinity is what makes xenos technology so inferior, or that only by harnessing the power of xenos technology can the alien’s foul presence be vanquished from the Omnissiah’s domain. The Acolyte can use all xenos weapons and wargear with only a –10 penalty to their operation, takes all Fear Tests caused by xenos at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc), and once per session may automatically pass a Forbidden Lore (Archeotech) or Forbidden Lore (Xenos) Test with the Degrees of Success equal to his Intelligence Bonus. TALENT: THE POWER BEYOND
+#### TALENT: THE POWER WITHOUT
+
+The Malatek’s iconoclastic work with Cold Trade prizes lead him to believe that the lack of true divinity is what makes xenos technology so inferior, or that only by harnessing the power of xenos technology can the alien’s foul presence be vanquished from the Omnissiah’s domain. The Acolyte can use all xenos weapons and wargear with only a –10 penalty to their operation, takes all Fear Tests caused by xenos at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc), and once per session may automatically pass a Forbidden Lore (Archeotech) or Forbidden Lore (Xenos) Test with the Degrees of Success equal to his Intelligence Bonus.
+
+#### TALENT: THE POWER BEYOND
 
 The Malatek’s unsanctioned tests on captured heretek devices lead him to believe that the power of Chaos is something to be pitied, as it will never know the purity of the machine, or that harnessing the weapons of the Warp in conjunction with the blessings of the Omnissiah is the true path to defeating Chaos. The Acolyte can use all daemonic weapons and wargear, as well as any equipment deemed “corrupted” by the power of the Warp, with only a –10 penalty to their operation, takes all Fear Tests caused by Daemons at one level lower (Fear (2) becomes Fear (1), Fear (1) is ignored, etc.), and once per session may automatically pass a Forbidden Lore (Daemonology) or Forbidden Lore (Occult) Test with the Degrees of Success equal to his Intelligence Bonus.
 
@@ -831,7 +841,9 @@ $*
 
 #### TRAIT: HEART OF STEEL
 
-Not known for being warm or personable, the soldiers of the Crimson Guard are unforgiving, blunt, and at times quite harsh to those unfamiliar with the cold, logical way the Adeptus Mechanicus operates. The same things that make them difficult to relate to for others actually make them more trustworthy in the eyes of the Adeptus Mechanicus, and thus a Crimson Guard soldier may substitute their Intelligence Characteristic for their Fellowship Characteristic whenever interacting with other members of the Cult Mechanicus. TRAIT: SKIN OF IRON
+Not known for being warm or personable, the soldiers of the Crimson Guard are unforgiving, blunt, and at times quite harsh to those unfamiliar with the cold, logical way the Adeptus Mechanicus operates. The same things that make them difficult to relate to for others actually make them more trustworthy in the eyes of the Adeptus Mechanicus, and thus a Crimson Guard soldier may substitute their Intelligence Characteristic for their Fellowship Characteristic whenever interacting with other members of the Cult Mechanicus.
+
+#### TRAIT: SKIN OF IRON
 
 Mechanical augmentation and cybernetic replacements are not only common, but also expected for the Machine Cult. By the end of their careers, most Tech-Priests have very little of their original body remaining; their flesh, blood, and sometimes even parts of their brain replaced by pure synthetic and mechanical components. The Crimson Guard are no different in this respect, and as a Venatorius advances through the ranks he usually gains more and more enhancements. Upon selecting this Alternate Rank, the character must select one Common Quality cybernetic that their character automatically gains. Every two Ranks after this (so Ranks 3, 5, and 7) the Acolyte must either select an additional cybernetic, or upgrade one of his existing cybernetics to Good Quality.
 
@@ -975,7 +987,9 @@ The Cult of the Pure Form’s members differ from other Ministorum sects within 
 
 #### TALENT: GIFT OF PURITY
 
-The Acolyte has forsaken the cybernetic, cast out the desire for the bionic, and joined the ranks of the Untouched. Never will sacred flesh be sullied by the implantation of devices that rob the Acolyte of his purity. The character cannot, under any circumstances, choose or accept the implantation of cybernetics/bionics, even if the result of refusing them would be death. If the character finds himself implanted with cybernetics/ bionics against his will, then he must remove them as soon as possible, exchanging this Talent for the Purity of Flesh Talent. This Talent costs no xp to purchase, and is automatically granted to members of the Cult of the Pure Form who have no cybernetics/bionics when they take the alternate rank. TALENT: PURITY OF FLESH
+The Acolyte has forsaken the cybernetic, cast out the desire for the bionic, and joined the ranks of the Untouched. Never will sacred flesh be sullied by the implantation of devices that rob the Acolyte of his purity. The character cannot, under any circumstances, choose or accept the implantation of cybernetics/bionics, even if the result of refusing them would be death. If the character finds himself implanted with cybernetics/ bionics against his will, then he must remove them as soon as possible, exchanging this Talent for the Purity of Flesh Talent. This Talent costs no xp to purchase, and is automatically granted to members of the Cult of the Pure Form who have no cybernetics/bionics when they take the alternate rank.
+
+#### TALENT: PURITY OF FLESH
 
 The Acolyte has participated in the Purity of Flesh ritual and emerged alive. Taking his place amongst the Shriven, he has become truly blessed, and despite his missing limbs, eyes, and other organs, he feels more complete now than he ever did with his soulless metallic attachments. Truly the God-Emperor of Mankind is watching him! All cybernetics/bionics that the character had previously must be removed, including internal cybernetic implants. If doing so would normally result in the character’s death, such as in the case of a Bionic Respiratory System, the character instead permanently reduces his Toughness by 1d5 and Wounds by 1 (and the character must immediately take the Reformed Skin Talent to stop himself from dying). The effects of removing these cybernetic implants follow the rules for Critical Damage (see page 201, DARK HERESY Core Rulebook), and for implants that have additional effects (MIUs, Cranial Armour, etc.), these benefits are lost once the cybernetics have been removed. The character gains 1 additional Fate Point for every two bionics that he has removed (with the exception of Mechadendrites) and the character must remove all his cybernetics/bionics. This Talent costs no experience to purchase and is automatically granted to members of the Cult of the Pure Form who have cybernetics/bionics when they take the Alternate Rank. The character counts as having the Gift of Purity Talent for the purposes of refusing new cybernetics.
 
@@ -1059,7 +1073,9 @@ Fascinated with the Lathesmasters’ biological differences, the Divisio Genetor
 
 #### TALENT: RITE OF IGNITION
 
-The Adeptus Mechanicus has many rites and rituals associated with coaxing machine spirits to life, so many, in fact, that knowing all of them would be quite impossible. Lathesmasters tend to be more practical than their Tech-Priest masters, and often there are tense conditions when it is not always practical to chant a three hundred line Canticle of Initiation. Most have their own, self-taught “rite of ignition,” a form of prayer to the machine-spirit that involves striking the object in question several times, usually with sufficient force for activation. They tend not to enact this rite in the presence of Tech-Priests, as many would consider it heresy, but few can argue with its effectiveness. The Lathesmaster may substitute their Strength Characteristic for their Intelligence Characteristic when making a Tech-Use Test to start or activate machinery. More sophisticated or delicate machinery may not respond well to the Rite of Ignition, so GMs have the final say regarding which objects this Talent may be used upon. TALENT: STRENGTH OF THE LATHES
+The Adeptus Mechanicus has many rites and rituals associated with coaxing machine spirits to life, so many, in fact, that knowing all of them would be quite impossible. Lathesmasters tend to be more practical than their Tech-Priest masters, and often there are tense conditions when it is not always practical to chant a three hundred line Canticle of Initiation. Most have their own, self-taught “rite of ignition,” a form of prayer to the machine-spirit that involves striking the object in question several times, usually with sufficient force for activation. They tend not to enact this rite in the presence of Tech-Priests, as many would consider it heresy, but few can argue with its effectiveness. The Lathesmaster may substitute their Strength Characteristic for their Intelligence Characteristic when making a Tech-Use Test to start or activate machinery. More sophisticated or delicate machinery may not respond well to the Rite of Ignition, so GMs have the final say regarding which objects this Talent may be used upon.
+
+#### TALENT: STRENGTH OF THE LATHES
 
 Blistering heat, dense smog, toxic fumes, open flames, and exposed electrical conduits are all common sights on the forge worlds of the Calixis Sector. To most people this sort of environment would be a death sentence, but to the Lathesmasters it is home. After long years in such settings, these hardy workers never shy away from such conditions, and most even thrive in such dreadful environments. Any time a Lathesmaster would gain a level of Fatigue, except those caused by psychic powers, he may make a Challenging (+0) Toughness Test and if successful, he does not gain the level of Fatigue. Additionally, Lathesmasters take half as long to recover from Fatigue as normal.
 
@@ -1069,7 +1085,9 @@ A Lathesmaster is not something a citizen becomes, but is more something he is b
 
 #### TRAIT: GENETIC PANTROPY
 
-Lathesmasters are capable of withstanding more extreme environments than most humans, and have their own unique traits and abilities that make them such a hardy workforce. The Grinder Atrocities took this one step further, actively manipulating their genes in order to prepare them for varied environments, especially dangerous ones. In the years since these controversial experiments, most have undergone some level of genetic manipulation and are capable of surviving in very difficult conditions. A Lathesmaster may re-roll any Test that is the result of extreme environments, such as very hot or cold conditions, areas of low oxygen, or even toxic atmospheres. Additionally, he suffers no adverse effects in areas of slightly higher and lower gravity, and can move normally in them. TRAIT: LABOURER BUILD
+Lathesmasters are capable of withstanding more extreme environments than most humans, and have their own unique traits and abilities that make them such a hardy workforce. The Grinder Atrocities took this one step further, actively manipulating their genes in order to prepare them for varied environments, especially dangerous ones. In the years since these controversial experiments, most have undergone some level of genetic manipulation and are capable of surviving in very difficult conditions. A Lathesmaster may re-roll any Test that is the result of extreme environments, such as very hot or cold conditions, areas of low oxygen, or even toxic atmospheres. Additionally, he suffers no adverse effects in areas of slightly higher and lower gravity, and can move normally in them.
+
+#### TRAIT: LABOURER BUILD
 
 Whilst they are still very much human, Lathesmasters have certain physical aspects that mark them apart from what might be considered “normal.” They are thick and heavyset, with broad shoulders and large, tightly packed muscle groups. They are not quick on their feet, but make up for that with their endurance levels and aboveaverage strength. Lathesmasters do not use the Fit for Purpose Trait that is usually part of the Forge World Homeworld Origin. Instead, they gain +3 Strength and +3 Toughness upon creation, but start with –5 Agility.
 
@@ -1344,7 +1362,7 @@ Integrated Weapons are linked to and draw power directly from the Potentia Coil,
 | Name | Wt | Cost | Availability |
 |---|---|---|---|
 | **>VTYR_ZTf^ ERS]V# '+ HVRa`_FaXcRUVd** |  |  |  |
-| Integrated Weapon Components | +0 5 k .g | 200 | Extremey are l R |
+| Integrated Weapon Components | +0.5 kg | 200 | Extremely Rare |
 
 connected to a Potentia Coil, Integrated Weapons have unlimited ammunition and do not need to be reloaded (unless otherwise noted). Integrated Weapons do not Jam; whenever an Integrated Weapon would suffer a Jam, the user instead takes 1 Level of Fatigue as the drain on their own Potentia Coil starts to wear them down. Integrated Weapons are always physically linked to their user, and cannot be dropped or discarded without first disconnecting them from the user’s Potentia Coil or other power source. Disconnecting or reconnecting an Integrated Weapon to a Potentia Coil requires an Ordinary (+10) Tech-Use Test and is a Half Action. Some Integrated Weapons take the place of limbs, or are mounted within the body such as at a shoulder or above the hip. In these instances, quick removal might be impossible and might require dedicated medical staff and the correct facilities before they can be disconnected. It is up to the GM to determine how difficult removing such a weapon would be, as well as whether it is possible to remove it in the first place.
 
@@ -1376,9 +1394,13 @@ Originally derived from an ancient archeotech design, the Integrated Lathe-Lasri
 
 #### JURY RIGGING INTEGRATED WEAPON SYSTEMS
 
-The Potentia Coil is an arcane device that is, for the most part, simply unavailable to anyone outside the Cult of the Omnissiah. For that reason, integrated weapon systems are largely outside of the forces of the Mechanicus, as more conventional weapons are often more convenient than attempting to force an integrated weapon to work with a non-standard power source. That said, there are many who have tried to make captured or stolen integrated weapons operate without the need for a Potentia Coil. The results are often far from perfect, but at least the weapon can be used. NON-STANDARD POWER SOURCES
+The Potentia Coil is an arcane device that is, for the most part, simply unavailable to anyone outside the Cult of the Omnissiah. For that reason, integrated weapon systems are largely outside of the forces of the Mechanicus, as more conventional weapons are often more convenient than attempting to force an integrated weapon to work with a non-standard power source. That said, there are many who have tried to make captured or stolen integrated weapons operate without the need for a Potentia Coil. The results are often far from perfect, but at least the weapon can be used.
 
-Assuming the player has an external power source of some kind (Hellgun backpack, Isotropic Fuel Rod, etc.), it can be adapted for use with the Integrated Weapon by making either a Hard (–20) Tech-Use Test or a Hard (–20) Trade (Armourer) Test. If the Test is successful, the Integrated Weapon regains the benefits of being an Integrated Weapon, albeit with some disadvantages (see below). If the Test is failed, then the character has been unable to adapt this power source to the Integrated Weapon, but may try again with a different power source if he has one. If this Test is failed by two or more Degrees of Failure, something has gone horribly wrong, damaging the weapon and burning out the power source. Treat both items as destroyed. IT’S WORKING… JUST!
+#### NON-STANDARD POWER SOURCES
+
+Assuming the player has an external power source of some kind (Hellgun backpack, Isotropic Fuel Rod, etc.), it can be adapted for use with the Integrated Weapon by making either a Hard (–20) Tech-Use Test or a Hard (–20) Trade (Armourer) Test. If the Test is successful, the Integrated Weapon regains the benefits of being an Integrated Weapon, albeit with some disadvantages (see below). If the Test is failed, then the character has been unable to adapt this power source to the Integrated Weapon, but may try again with a different power source if he has one. If this Test is failed by two or more Degrees of Failure, something has gone horribly wrong, damaging the weapon and burning out the power source. Treat both items as destroyed.
+
+#### IT’S WORKING… JUST!
 
 As connecting an Integrated Weapon to something other than a Potentia Coil is tantamount to tech-heresy, it is unsurprising that the machine-spirits of these weapons would rebel against such an impure method of power generation, resulting in some significant drawbacks. As noted above, once connected to a non-standard power source the Integrated Weapon regains all its usual benefits. However, if the Integrated Weapon is a ranged weapon, it also gains the Unreliable Weapon Quality (and loses the Reliable Weapon Quality if it happened to have it), and any Jam results in a forced disconnection from the power source, requiring it to be reconnected as described above. If the integrated weapon is a Melee weapon, then the unusual and unregulated energy currents flowing through the weapon give it the Unbalanced Weapon Quality (and cause it to lose the Balanced Weapon Quality if it happened to have it). If the user ever fails a Weapon Skill Test to Parry an incoming attack, a roll of 91 or higher results in a forced disconnection from the power source, requiring it to be reconnected as described above.
 
@@ -1390,12 +1412,12 @@ As connecting an Integrated Weapon to something other than a Potentia Coil is ta
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **ERS]V# (+:_eVXcReVUCR _XVU HVRa`_d** |  |  |  |  |  |  |  |  |  |  |  |
+| **ERS]V# (+:_eVXcReVUCR_XVU HVRa`_d** |  |  |  |  |  |  |  |  |  |  |  |
 | Lathe-Laspistol | Pistol | 40m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 2kg | 150 | Very Rare |
-| Lathe-Lasrifle | Basic | 100m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 4. 5kg 200 |  | Very Rare |
-| Lathe-Lasblaster | Basic | 80 m | S/–/4 | 1d10+5 E | 8 | N/A | N/A | Tearing | 6kg | 950 | Extremely Rare |
-| Phased Plasma Rifle | Basic | 100m | S/2/4 | 2d10E | 6 | N/A | N/A | — | 12 kg | 1200 Very Rare |  |
-| Catalytic Mass Driver | Basic | 120m | S/–/5 | 1d10R | 12 | N/A | N/A | — | 7kg | 600 | Very Rare |
+| Lathe-Lasrifle | Basic | 100m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 4.5kg | 200 | Very Rare |
+| Lathe-Lasblaster | Basic | 80m | S/–/4 | 1d10+5 E | 8 | N/A | N/A | Tearing | 6kg | 950 | Extremely Rare |
+| Phased Plasma Rifle | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | 1200 | Very Rare |
+| Catalytic Mass Driver | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | — | 7kg | 600 | Very Rare |
 | Heavy Catalytic Mass Driver | Heavy | 150m | S/–/10 | 1d10+4 R | 12 | N/A | N/A | — | 16 kg | 2800 | Very Rare |
 
 †See item entry for the details.
@@ -1474,11 +1496,11 @@ A twin-linked weapon represents two identical weapons connected together and lin
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
-| **ERS]V# *+:_eVXcR eVU >V ]VVHVRa`_d** |  |  |  |  |  |  |  |  |
+| **ERS]V# *+:_eVXcReVU >V]VVHVRa`_d** |  |  |  |  |  |  |  |  |
 | Coil-Whip | Melee | — | 1d10+5 E | 4 | Flexible, Shocking | 3kg | 600 | Very Rare |
 | Lathes Arc-Welder | Melee | — | 1d10+5†E | 10 | Unwieldy | 2kg | 1,700 | Very Rare |
 
-†The User does not add his Strength Bonus to this wea pon’s Damage.
+†The User does not add his Strength Bonus to this weapon’s Damage.
 
 †The User does not add his Strength Bonus to this wea pon’s Damage.
 
@@ -1506,17 +1528,21 @@ Weapon Emplacements are stationary platforms that act as small-scale artillery p
 
 <!-- page 64 -->
 
-ERS]V#"!+HVRa`_ 6^a]RTV^V_ed
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Ra nge RoF Dam Pen Clip Rld Special Wt Cost Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **ERS]V# "!+HVRa`_ 6^a]RTV^V_ed** |  |  |  |  |  |  |  |  |  |  |  |
+| Rapier | Heavy | 200m | S/–/– | 6d10+12 E | 14 | 15 | 2 Full | Reliable, Proven (4) | 100kg | 15,000 | Very Rare |
+| Tarantula | Heavy | † | † | † | † | † | † | Linked | + †† | 1,100 | Very Rare |
 
-2 Rapier Heavy 200m S/–/– 6d10+12 E 14 15 Full
+†, Twin- 50kg
 
-†, Twin- Tarantula Heavy † † † † † † Linked
+††Plus the weight of both weapons.
 
-Reliable, 100kg 15,000 Very Rare Proven (4)
+†, Twin-
 
-50kg 1,100 Very Rare + ††
+50kg
 
 †The weapon or ammunition type being us ed determines Ra nge, RoF, Damage, Pe netr ation, Clip Size and additional Special Rules. ††Plus the weight of both weapons.
 
@@ -1549,13 +1575,13 @@ Never intended for combat, the Navitus-Pattern Percussion Mallet was designed to
 | Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|
 | **ERS]V#¶""+>V]VV HVRa`_d** |  |  |  |  |  |  |  |  |
-| Percussion Mallet | Melee, Throw | n 6m | 1d10+2† E | 5 | Unwi eldy | 4kg | 3000 | Rare |
+| Percussion Mallet | Melee, Thrown | 6m | 1d10+2† E | 5 | Unwieldy | 4kg | 3000 | Rare |
 | Omnissian Rod †† | Melee | — | 1d10+10 E | 7 | Balanced, Flexible, Power Field | 9kg | — | Adeptus Mechanicus Only |
-| Venator Blade Me | lee, Throw | n 3m | 1d5+3 R | 4 | Razor Sharp | 0.5kg | 2500 | Very Rare |
+| Venator Blade | Melee, Thrown | 3m | 1d5+3 R | 4 | Razor Sharp | 0.5kg | 2500 | Very Rare |
 
-†See item entry for additiona l rules.
+†See item entry for additional rules.
 
-††This weapon can al so be used as a Phased Plasma Riﬂe in Ranged comba t.
+††This weapon can also be used as a Phased Plasma Riﬂe in Ranged combat.
 
 †See item entry for additiona l rules. ††This weapon can al so be used as a Phased Plasma Rifle in Ranged comba t.
 
@@ -1587,7 +1613,12 @@ That warriors in the service of the Machine God require armoured protection is y
 
 Only issued to the Crimson Guard, this armour is in many ways a standard set of Storm Trooper carapace armour. Where it differs are both its weight, reduced significantly thanks to the extraordinary manufacturing techniques of the Lathes, and the internal systems built into the armour’s intimidating, skull-shaped mask.
 
-ERS]V#"#+2c^`fc Name Loca tion s Covere d AP Wt Cost Availability Crimson Armour All 6 6 kg 12,500 Extremely Rare
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **ERS]V# "#+2c^`fc** |  |  |  |  |  |
+| Crimson Armour | All | 6 | 6 kg | 12,500 | Extremely Rare |
 
 '%
 
@@ -1598,15 +1629,12 @@ ERS]V#"#+2c^`fc Name Loca tion s Covere d AP Wt Cost Availability Crimson Armour
 | Name | Class | Range | RoF | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | **ERS]V# "$+8cV_RUVdR_U 2^^f_ZeZ`_** |  |  |  |  |  |  |  |  |  |
-| Haywire Grenade | Thrown | SBx3 | S/–/– | — | 0 | Hayw ire (3) | 0.5kg | 200 | Very Rare |
+| Haywire Grenade | Thrown | SBx3 | S/–/– | — | 0 | Haywire (3) | 0.5kg | 200 | Very Rare |
 | Purity Round | — | — | — | — | — | Haywire (2) | — | 300 | Very Rare |
-| **ARGEAR AND EQUIPMENT** |  |  |  |  |  |  |  |  |  |
-| Core-Gel — | 500 | Rare |  |  | The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants |  |  |  |  |
-| Scatter-Caster | 10kg 450 | Rare |  |  | Trait are required to use an Alatus-pattern Jump Pack. |  |  |  |  |
 
-Crimson Armour comes equipped with a Good Quality photo-visor, granting the Dark Sight trait and an immunity to flash grenades. The armour also gives the user a +10 bonus to
+Crimson Armour comes equipped with a Good Quality photo-visor, granting the Dark Sight trait and an immunity to flash grenades. The armour also gives the user a +10 bonus to Intimidate Tests.
 
-W
+## WARGEAR AND EQUIPMENT
 
 Those operating within the inner circles of the Lathes avail themselves of more ancient and powerful devices, the better to ensure the continued glory of the Machine God, as well as their own successful acquisition of Knowledge.
 
@@ -1620,7 +1648,12 @@ The Scatter-Caster is an exceptionally heretical device, that the Tech-Priests o
 
 ERS]V#"%+HRcXVRcR_ U 6bfZa^V_e
 
-Name Weight Cost Av ai lability
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Core-Gel | — | 500 | Rare |
+| Scatter-Caster | 10kg | 450 | Rare |
 
 ## CYBERNETICS
 
@@ -1628,7 +1661,7 @@ Cybernetic augmentations are common throughout the Lathes; indeed, a Tech-Priest
 
 #### Alatus-Pattern Jump Pack
 
-Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests.
+Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack.
 
 '&
 
@@ -1642,11 +1675,11 @@ Only
 
 | Name | Cost | Availability |
 |---|---|---|
-| Alatus-Pattern Jump Pack | 3,000 Ad | eptus Me chanicus |
+| Alatus-Pattern Jump Pack | 3,000 Ad | eptus Mechanicus |
 | Enhanced Potentia Coil | 6,000 Ad | eptus Mechanicus |
-| Lathes Mechadendrite Stabilisers | 300 | Ad eptus Mechanicus |
-| Perinetus-Patt ern Servo-Ha rness | 1,500 Ad | eptus Mechanicus |
-| Servo-Claw | 600 | Ad eptus Mechanicus |
+| Lathes Mechadendrite Stabilisers | 300 | Adeptus Mechanicus |
+| Perinetus-Pattern Servo-Harness | 1,500 | Adeptus Mechanicus |
+| Servo-Claw | 600 | Adeptus Mechanicus |
 
 Only
 
@@ -1720,8 +1753,8 @@ ERS]V#"'+DVcgZe`cdR_ U5c`_Vd
 
 | Name | Cost | Availability |
 |---|---|---|
-| Spatha-Pattern Servitor | 25,000 | Ex tremely Rare |
-| Remidium-Pattern Servitor | 4,500 | Sc arce |
+| Spatha-Pattern Servitor | 25,000 | Extremely Rare |
+| Remidium-Pattern Servitor | 4,500 | Scarce |
 | Velox-Pattern Servitor | 18,000 | Rare |
 | C.A.T. | 3,000 | Rare |
 
@@ -1779,15 +1812,20 @@ The forge world of Midath is a lingering enigma for the Calixian Mechanicus. Som
 
 <!-- page 71 -->
 
-#### ERS]V#"'+2cTYV`eVTY
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rl d Special Wt. Holo-Clone — — — — — — — † 0.5kg Midath-Pattern Me lee — — 2d10 E 7 — — Special, Power Field 3kg Power Glove
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| **ERS]V# "'+2cTYV`eVTY** |  |  |  |  |  |  |  |  |  |
+| Holo-Clone | — | — | — | — | — | — | — | † | 0.5kg |
+| Midath-Pattern Power Glove | Melee | — | — | 2d10 E | 7 | — | — | Special, Power Field | 3kg |
+| Psybernetics | — | — | — | — | — | — | — | † | N/A |
+| Reclamator Rifle | Basic | 35m | S/–/– | 3d10R | † | 18 | † | Special, Shocking, Toxic | 8kg |
+| Vision Cowl | — | — | — | — | — | — | — | † | 3kg |
 
-Psybernetics — — — — — — — † N/A
+†See item entry for additional rules.
 
-Reclamator Rifle Basic 35m S/–/– 3d10 R † 18 † Special, Sho cking, Toxic 8kg
-
-Vision Cowl — — — — — — — † 3kg †See item entry for additiona l ru les.
+†See item entry for additiona l ru les.
 
 #### Psybernetics
 
@@ -2055,7 +2093,9 @@ In the earliest days of the Lathes, Lathe-Hadd was home to several enormous info
 
 #### AND WEAPON DAMAGE
 
-All NPCs presented are assumed to have the appropriate Weapon Training Talents for their weapons, unless otherwise noted. It is up to the GM to determine what other weapons the NPC might be capable of using if a special situation arises. Similarly, it is assumed these beings are also versed in the knowledge necessary to perform their livelihoods, and the GM may also deem that they have other knowledge or lore depending on the adventure. NPC PROFILE PRESENTATION
+All NPCs presented are assumed to have the appropriate Weapon Training Talents for their weapons, unless otherwise noted. It is up to the GM to determine what other weapons the NPC might be capable of using if a special situation arises. Similarly, it is assumed these beings are also versed in the knowledge necessary to perform their livelihoods, and the GM may also deem that they have other knowledge or lore depending on the adventure.
+
+#### NPC PROFILE PRESENTATION
 
 In all the entries presented in this book, the characteristics, movement values, and weapon damages have been presented with all modifications included. Weapon damages include the effects of the character’s Strength Bonus and Talents that always apply to Damage, such as the Crushing Blow Talent. Talents, Traits, and special rules that have a variable effect, or only apply in particular circumstances, have not been combined into the profiles presented here. It is also important to note that these creatures and NPCs are not necessarily bound to follow the same strictures for their profiles as Player Characters.
 

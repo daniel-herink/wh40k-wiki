@@ -5,8 +5,9 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-18
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
+  - "dw/dw-ritesofbattle p142"
   - "dw/dw-living-errata-v1-1 p13"
 class: ["Heavy"]
 ---
@@ -17,8 +18,11 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
 | DW Living Errata v1-1 | 13 | Heavy | 100m | S/2/– | 2d10+20 E | 14 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 kg | 65 | Distinguished |
 
 ## Description
 
-_No description in source._
+Created millennia ago by a forgotten Deathwatch Techmarine as a field modification of a damaged Maxima-pattern multimelta, firestorm multi-meltas trade higher energy consumption and shorter range for higher damage yield and the ability to fire short bursts. Although modifications of this kind are typically frowned upon by the Mechanicus, the Deathwatch Techmarines of Watch Station Erioch have received special dispensation to perform this operation on limited numbers of existing weapons. If an attack roll using a firestorm multimelta fails by five or more levels, the weapon flares out, dealing damage equal to the number of charges left in the fuel canister to an area equal to the weapon’s blast radius.
+
+_Source: DW ritesofbattle, p. 136_

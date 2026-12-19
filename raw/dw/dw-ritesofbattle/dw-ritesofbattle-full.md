@@ -1577,7 +1577,9 @@ A Second Founding Blood Angels Successor Chapter, the Flesh Tearers have served 
 
 #### CREATING A FLESH TEARERS CHARACTER
 
-Character Creation: Flesh Tearers characters are created according to the rules given in the DEATHWATCH Rulebook for Blood Angels. In addition, the following points apply. Attack is the Only Form of Defence: Flesh Tearers characters may use the Furious Charge Codex Attack Pattern (see page 221 of the Deathwatch Rulebook) at a reduced cost of only 1 Cohesion point. However, the Go To Ground Defensive Stance costs them 3 Cohesion points. Tearers of the Flesh: Flesh Tearers characters begin the game with the Flesh Render Talent. However, the character suffers –15 Fel. FLESH TEARERS ADVENTURE SEED
+Character Creation: Flesh Tearers characters are created according to the rules given in the DEATHWATCH Rulebook for Blood Angels. In addition, the following points apply. Attack is the Only Form of Defence: Flesh Tearers characters may use the Furious Charge Codex Attack Pattern (see page 221 of the Deathwatch Rulebook) at a reduced cost of only 1 Cohesion point. However, the Go To Ground Defensive Stance costs them 3 Cohesion points. Tearers of the Flesh: Flesh Tearers characters begin the game with the Flesh Render Talent. However, the character suffers –15 Fel.
+
+#### FLESH TEARERS ADVENTURE SEED
 
 A Flesh Tearers force operating on Eleusis has become embroiled in an unfortunate fratricidal incident, in which a battle-brother from another Space Marine Chapter was slain. It just so happens that the Kill-team contains a Battle-Brother of the same Chapter, and as word of the incident reaches Watch-Fortress Erioch, tensions between the two lead to outright confrontation. In truth, this story of fratricide is a lie, sown by dissident factions within the population of Eleusis, but until this fact is uncovered, perhaps while the Kill-team is operating on the world, its Cohesion will suffer.
 
@@ -1741,7 +1743,9 @@ The formation of the Hadex Anomaly in M40 wreaked warp-fuelled devastation acros
 
 –Captain Kor’sarro Khan of the White Scars T
 
-he DEATHWATCH Rulebook provides a solid foundation on which players can create interesting and unique characters. However, the Space Marines who are seconded to the Deathwatch are called to service from countless worlds, battle zones, and circumstances. RITES OF BATTLE expands upon the options available in the core rulebook and provides a player with a variety of opportunities to further personalise their Deathwatch Space Marine characters. Deeds
+he DEATHWATCH Rulebook provides a solid foundation on which players can create interesting and unique characters. However, the Space Marines who are seconded to the Deathwatch are called to service from countless worlds, battle zones, and circumstances. RITES OF BATTLE expands upon the options available in the core rulebook and provides a player with a variety of opportunities to further personalise their Deathwatch Space Marine characters.
+
+#### Deeds
 
 “For more than ten millennia, during which our enemies within and without have fallen, this Imperium has stood fast. Those who wished it to fall have failed and will continue to fail as long as we, the Emperor’s chosen sons, uphold our duty. Only by protecting Humanity can we truly honour the proudest monument to His great works. For the Emperor!”
 
@@ -3075,79 +3079,53 @@ A heavy, solid block of adamantine designed to deal massive damage and inflict a
 
 Table 3– 1: Spe ci al Issue Ammunition
 
-Name Req Re nown Brea ching Ro unds 8 Distinguished Ignis Roun ds 10 Fame d Penetr ator Round s 6 Distingu ished Razo rweb Ammo 6 Fame d Shredder Rou nd s 7 Di st ingu ished Slug Rounds 4 —
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Req | Renown |
+|---|---|---|
+| Breaching Rounds | 8 | Distinguished |
+| Ignis Rounds | 10 | Famed |
+| Penetrator Rounds | 6 | Distinguished |
+| Razorweb Ammo | 6 | Famed |
+| Shredder Rounds | 7 | Distinguished |
+| Slug Rounds | 4 | — |
 
 <!-- page 142 -->
 
-#### Ta bl e 3 –2 : Range d We apons
+Ta bl e 3 –2 : Range d We apons
 
-Name Cl ass Range RoF Dmg Pen Clip Rld Specia l Wt Req Renown Bo lt Wea po ns
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Bolter (Hesh ) Basi c 50 m S/2/4 2d 10+5 X 5 28 Full
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Bolter (Hesh) | Basic | 50m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing, Accurate, Reliable | 15 | Special** | Special** |
+| Guardian Bolt Pistol | Pistol | 30m | S/3/– | 2d10+5 X | 5 | 14 | Full | Tearing, Accurate, Reliable | 5.5 | Special | Distinguished |
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Barrage Plasma Gun | Basic | 120m | S/3/5 | 1d10+7 E | 8 | 30 | 4 Full | Overheats, Volatile | 30 | 28 | Distinguished |
+| Barrage Plasma Pistol | Pistol | 40m | S/3/– | 1d10+6 E | 8 | 9 | 3 Full | Overheats, Volatile | 7 | 32 | Famed |
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Conflagration Infernus Pistol | Pistol | 10m | S/–/– | 2d10+10 E | 15 | 2 | Full | – | 5 | 35 | Distinguished |
+| Conflagration Meltagun | Basic | 20m | S/–/– | 2d10+10 E | 15 | 4 | 2 Full | – | 14 | 35 | Distinguished |
+| Firestorm Multi-melta | Heavy | 100m | S/2/– | 5d10+5 E | 15 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 | 65 | Distinguished |
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Balefire Gun | Basic | 20m | S/–/– | 2d10+2 E | 3 | 6 | 2 Full | Flame, Toxic | 7 | 16 | Respected |
+| Immolation Rifle | Basic | 25m | S/–/– | 2d10+5 E * | 1 | 5 | Full | Flame | 5 | 15 | — |
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Assault Shotgun | Basic | 30m | S/3/5 | 2d10+4 I | 0 | 20 | Full | Reliable, Scatter | 10 | 7 | — |
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Armoursbane Missile-Launcher | Heavy | 200 | S/–/– | ** | ** | 1 | 2 Full | – | 12 | 15 | — |
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Webber | Basic | 80m | S/–/– | — | 0 | 5 | Full | Blast (5) Snare | 8 | 10 | Distinguished |
+| Atomizer Cannon | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 | 50 | Famed |
+| Deathwatch Graviton Cannon | Heavy | 45m | S/–/– | Special | – | 5 | 3 Full | Blast (5) | 65 | 45 | Distinguished |
+| Seismic Escalation Detonator | Heavy | 100m | S/–/– | 4d10+10 I per round | – | Special | 3 Full | Blast (10) | 40 | 40 | — |
+| Techxorcism Gun | Basic | 80m | S/3/– | 1d10+4 E | 4 | 30 | Full | Shocking, Special |  | 30 | Respected |
+| Mk.IX Ultra-Pattern Sharpshooter’s Rifle | Heavy | 250m | S/–/– | 1d10+2 R | 0 | 5 | Full | Accurate, Felling (1) Toxic | 4 | 25 | — |
 
-Gu ar dian Bolt Pi st ol 30m S/ 3/– 2d10+5 X 5 14 Fu ll Pi stol
-
-Tearing, Accurate, Reliable
-
-15 Spec ial** Spec ial* *
-
-Te aring, Accurate, Reliable
-
-5. 5 Special Dist inguishe d
-
-Plas ma Weapo ns Barr age Pl as ma Overheats, Basic 120m S/3/5 1d10+7 E 8 30 4 Full 30 28 Dist inguishe d Gun Volatile
-
-Barrage Plasma Overheats, Pistol 40m S/ 3/– 1d10+6 E 8 9 3 Full 7 32 Fa med Pi st ol Volatile
-
-Melta Weapons Co nflagratio n Pistol 10m S/–/ – 2d10+10 E 15 2 Full – 5 35 Di stinguished Infernus Pistol
-
-Conflagr atio n Basi c 20m S/–/– 2d10+10 E 15 4 2 Full – 14 35 Distinguished Me lt ag un
-
-Fire storm He avy 100m S/2/– 5d10+5 E 15 6 2 Full Mu lt i- melta
-
-Fl ame Weapons
-
-Blast (2), Recharge, Volatile
-
-70 65 Di stinguishe d
-
-Flame, Ba lefire Gun Basic 20m S/–/– 2d 10+2 E 3 6 2 Full 7 16 Respected Toxic
-
-Immolati on Basic 25 m S/–/– 2d 10+5 E * 1 5 Full Flame 5 15 — Rifle
-
-So lid Pr ojectile Weapons Astartes Ass au lt Reliable, Basic 30m S/3/ 5 2d 10+4 I 0 20 Full 10 7 — Sh ot gun Scatter
-
-Laun chers As tartes Ar mo ursbane Mi ssile- La unch er
-
-Heav y 200 S/–/– ** ** 1 2 Full – 12 15 —
-
-Ex ot ic Weapo ns As ta rt es Blast (5) Ba si c 80 m S/–/– — 0 5 Full 8 10 Di stinguis hed We bber Snare
-
-At omizer He avy 50m S/–/– 4d10+4 E 8 25 3 Full Ca nnon
-
-Deat hwatch Gr aviton Ca nn on
-
-Blast (5), Devastating (4) Volatile
-
-80 50 Famed
-
-Heavy 45m S/–/– Special – 5 3 Full Blast (5) 65 45 Distin gu ished
-
-Se is mi c Esca lation Deto na tor
-
-4d10+10 I He avy 10 0m S/ –/– – Special 3 Full Blast (10) 40 40 — per round
-
-Techxorc ism Shoc king, Ba sic 80m S/3/– 1d10+4 E 4 30 Full 30 Respected Gun Special
-
-Mk.I X Ul tr a- Pattern Shar pshooter’s Ri fle
-
-Heav y 250m S/ –/– 1d10+2 R 0 5 Full
+* To organic targets only. This weapon deals no damage to inorganic targets.
 
 * To organic targe ts only. This weapon deals no damage to inorgani c targ ets.
-
-Accurate, Felling (1) Toxic
-
-4 25 —
 
 ** These weapo ns can not be requisiti on ed and are uniqu e to the Ultra marine s in servi ce to Deathwatch. Other Deathwatch Space Mar ines ma y on ly com e in to pos sessio n of one of thes e we apon s through role-playi ng.
 
@@ -3239,11 +3217,41 @@ This small, hand-held device contains a number of technological diagnostic tools
 
 Table 3– 3: Tools and Equ ipment
 
-Na me Req Reno wn Astartes Combat We bb ing 3 — Astartes Grapnel 3 — Astart es Grav Chute 5 — Auto-sense Goggles 10 — Ca meleoline Cl oa k 20 — Came le oline Tarpaulin 5 –— Clavis —* Distingu ishe d Diagnosticator 25** Di stingu is hed Grav-flares 7 — Infiltriol Enamel 10 Distinguished Luminator Signal Flare 5 — Capsules
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Siege Auspex 13 — Stalker Flares 8 — Vivisection Gage 35*** Distinguis he d Cybernetics Bionic Hand 10 Di st inguis he d Psyber Familiars
+| Name | Req | Renown |
+|---|---|---|
+| Astartes Combat Webbing | 3 | — |
+| Astartes Grapnel | 3 | — |
+| Astartes Grav Chute | 5 | — |
+| Auto-sense Goggles | 10 | — |
+| Cameleoline Cloak | 20 | — |
+| Cameleoline Tarpaulin | 5 | –— |
+| Clavis | —* | Distinguished |
+| Diagnosticator | 25** | Distinguished |
+| Grav-flares | 7 | — |
+| Infiltriol Enamel | 10 | Distinguished |
+| Luminator Signal Flare Capsules | 5 | — |
+| Siege Auspex | 13 | — |
+| Stalker Flares | 8 | — |
+| Vivisection Gage | 35*** | Distinguished |
+| **Cybernetics** |  |  |
+| Bionic Hand | 10 | Distinguished |
+| **Psyber Familiars** |  |  |
+| Psyber-Raven | 20 | Famed |
+| **Force Fields** |  |  |
+| Rosarius | N/A | — |
+| **Weapon Upgrades** |  |  |
+| Tripod | 3 | — |
+| Vox-Operated | 5 | Distinguished |
 
-Psyber-Raven 20 Fame d Force Fields Rosarius N/A — Weapon Upgrades Tripod 3 — Vox-Operated 5 Distinguished *Only issued to Deathwatch Keepers **Only issued to Techmarines *** Only issued to Apothecaries
+*Only issued to Deathwatch Keepers
+
+**Only issued to Techmarines
+
+*** Only issued to Apothecaries
+
+*Only issued to Deathwatch Keepers **Only issued to Techmarines *** Only issued to Apothecaries
 
 #### INFILTRIOL ENAMEL
 
@@ -3293,43 +3301,47 @@ A psyber-raven is a common choice of familiar among the Adeptus Astartes, partic
 
 Table 3–4: Melee Weapons
 
-Na me Cl as s Dmg Pe n Special Wt Req Renown As tartes Execution er Axe Ma lee 2d10 +8 E 6 Power Fi el d, Unwieldy, Felling (1) 22 25 Famed
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Power Field, Unw ieldy, Astart es Power Cla ymor e Melee 2d10+6 E 6 18 15 Dist inguished Deva stating (1 )
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| Astartes Executioner Axe | Malee | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 | 25 | Famed |
+| Astartes Power Claymore | Melee | 2d10+6 E | 6 | Power Field, Unwieldy, Devastating (1) | 18 | 15 | Distinguished |
+| Astartes Power Falchion | Melee | 1d10+4 E | 5 | Power Field, Razor Sharp | 7 | 25 | Distinguished |
+| Astartes Power Spear | Melee | 1d10+6 E | 7 | Power Field | 8 | 15 | Distinguished |
+| Breaching Augur | Melee | 4d10+3 R | 7 | Tearing, Unwieldy, Power Field | 28 | 18 | – |
+| Bulkhead Shears | Melee | 4d10+5 R | 6 | Tearing, Unwieldy | 10 | 17 | – |
+| Crozius Arcanum | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 | — | — |
 
-As tartes Pow er Fal chion Me lee 1d10+4 E 5 Power Fi eld, Razor Sharp 7 25 Distingu is hed Astartes Power Spear Melee 1d10+6 E 7 Power Fiel d 8 15 Dist ingu ishe d Br ea ching Augu r Me lee 4d10+3 R 7 Tearing, Unwie ldy, Power Field 28 18 – Bulk he ad She ars Melee 4d10+5 R 6 Tearing, Unwieldy 10 17 – Cr ozius Arcanum Me lee 1d10 +7 E 7 Balanced, Power Field 10 — —
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Tabl e 3– 5: Mines , Grenades, and Missiles
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| **Table 3–5: Mines, Grenades, and Missiles** |  |  |  |  |  |  |  |  |  |
+| Astartes Anti-Plant Grenade | Thrown | SBx3 | S/–/– | 3d10 E* | 0 | Blast (3) | 0.5 | 18 | — |
+| Astartes Anti-Plant Missile | — | — | — | 5d10 E* | 0 | Blast (5) | 1 | 25 | — |
+| Concussion Grenade | Thrown | SBx3 | — | 4d10 I | 3 | Concussive, Blast (3) | 0.5 | 18 | — |
+| Concussion Missile | — | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 | 20 | — |
+| Cryo Grenade | Thrown | SBx3 | S/–/– | Special | 3 | Blast (3) | 0.5 | 18 | — |
+| Hopper Mine | Placed Explosive | 2m | S/–/– | 4d10+5 I | 3 | Blast | 2 | 5 | — |
+| Inhalation Grenade | Thrown | SBx3 | S/–/– | ** | 0 | Blast (5) | 2 | — | — |
+| Melta Bomb | Placed Explosive | 5m | S/–/– | 6d10+7 E | 15 | Blast (5) | 4 | 12 | — |
+| Monoball Grenade | Thrown | SBx3 | S/–/– | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 | 50 | Distinguished |
 
-Na me Clas s Range RoF Dmg Pen Special Wt Req Renown As tart es Anti- Thro wn SBx3 S/–/– 3d10 E* 0 Bl ast (3) 0.5 18 — Pl an t Gr en ade
+*Only vs. plant life
 
-Astart es Ant i- — — — 5d10 E* 0 Blast (5) 1 25 — Pl an t Mi ss ile
-
-Concus sion Co nc us sive, Thrown SBx3 — 4d 10 I 3 0. 5 18 — Gr enad e Blast (3)
-
-Concussi on Co nc ussive, — — — 6d10 I 5 1 20 — Miss ile Blas t (5)
-
-Cr yo Grenade Thrown SBx3 S/ –/– Sp ecial 3 Blast (3) 0. 5 18 —
-
-Plac ed Ho pp er Mine 2m S/–/– 4d10+5 I 3 Blast 2 5 — Explosive
-
-Inhalation Th rown SBx3 S/–/– ** 0 Blast (5) 2 — — Gren ade
-
-Plac ed Melta Bomb 5m S/–/– 6d10+7 E 15 Blast (5) 4 12 — Expl osive
-
-Mono ball Blast (3 ), Thrown SBx3 S/–/ – 5d10+5 R 6 0. 5 50 Di stinguis hed Grenade Te aring
+**The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate.
 
 *Onl y vs. plan t life ** The Inha lati on Grern ade can be loaded with any form of gas or toxin the GM feels is appropriate.
-
-Table 3– 6: Armour
 
 <!-- table: armour (structured; see tables/*-tables.json) -->
 
 | Name | Locations | AP | Wt | Req | Renown |
 |---|---|---|---|---|---|
-| De athwatchSco ut Arm our | Arms, Bo dy, Legs | 6 | 30 kg | N/A | — |
-| Fe nris Pat ternW olf He lm | Head | 8 | 4 kg | N/A | Respected |
-| Sk ul l Helm | He ad | 9 | 4 kg | N/A | — |
+| **Table 3–6: Armour** |  |  |  |  |  |
+| Deathwatch Scout Armour | Arms, Body, Legs | 6 | 30 kg | N/A | — |
+| Fenris Pattern Wolf Helm | Head | 8 | 4 kg | N/A | Respected |
+| Skull Helm | Head | 9 | 4 kg | N/A | — |
 
 #### Psyber-raven Profile
 
@@ -3735,31 +3747,22 @@ Skybolt is a unique power weapon crafted in the form of a heavy spear. While the
 
 Table 3– 14: Ch apter Re li cs
 
-Name Cl ass Range RoF Dmg Pen Clip Rld Sp ecial Wt Req Re nown Chai n of Zeal — — — — — — N/A — 3 20 Di st ingu ished
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Ba la nced , Witchb an e Me lee — — 1d 10+5 R 4 — N/A 8 10 Fa me d Te aring
-
-Oc tavi o’ s Ba si c 100m S/2/4 2d10 +5 X 5 28 Full Tearing 18 25 Distinguishe d Burden
-
-Wings of — — — — — — N/ A — 45 45 Hero Sarona th
-
-Furious Tearing, Basic 100m S/2/4 2d10+5 X 8 28 Full 18 25 He ro Ve ngea nc e Felling (1)
-
-Duty’s End — — — — — — N/ A — 12 60 Hero Strikers of — — — — — — N/A — 4 30 Fame d Al lerox
-
-Teet h of the 1d10+12 Melee — — 9 — N/A Blizzard E
-
-Bala nc ed, Power Field, Tearing
-
-10 75 Hero
-
-Bl acksnow — — — — — — N/A — 0.1 10 Distinguished Charm
-
-Power Field, Skybolt Melee — — 1d10+4 E 8 — N/A 15 50 Hero Felling (2)
-
-Storm, Ur io n’s Do om Basic 120m S/2/4 2d10+5 X 5 60 2 Full 26 35 Famed Tearing
-
-Jaw of Balanced, Melee — — 1d10+3 R 4 — N/A 10 30 Famed Bloodcharn Tearing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Chain of Zeal | — | — | — | — | — | — | N/A | — | 3 | 20 | Distinguished |
+| Witchbane | Melee | — | — | 1d10+5 R | 4 | — | N/A | Balanced, Tearing | 8 | 10 | Famed |
+| Octavio’s Burden | Basic | 100m | S/2/4 | 2d10+5 X | 5 | 28 | Full | Tearing | 18 | 25 | Distinguished |
+| Wings of Saronath | — | — | — | — | — | — | N/A | — | 45 | 45 | Hero |
+| Furious Vengeance | Basic | 100m | S/2/4 | 2d10+5 X | 8 | 28 | Full | Tearing, Felling (1) | 18 | 25 | Hero |
+| Duty’s End | — | — | — | — | — | — | N/A | — | 12 | 60 | Hero |
+| Strikers of Allerox | — | — | — | — | — | — | N/A | — | 4 | 30 | Famed |
+| Teeth of the Blizzard | Melee | — | — | 1d10+12 E | 9 | — | N/A | Balanced, Power Field, Tearing | 10 | 75 | Hero |
+| Blacksnow Charm | — | — | — | — | — | — | N/A | — | 0.1 | 10 | Distinguished |
+| Skybolt | Melee | — | — | 1d10+4 E | 8 | — | N/A | Power Field, Felling (2) | 15 | 50 | Hero |
+| Urion’s Doom | Basic | 120m | S/2/4 | 2d10+5 X | 5 | 60 | 2 Full | Storm, Tearing | 26 | 35 | Famed |
+| Jawof Bloodcharn | Melee | — | — | 1d10+3 R | 4 | — | N/A | Balanced, Tearing | 10 | 30 | Famed |
 
 #### URION’S DOOM (ULTRAMARINES)
 
@@ -3799,33 +3802,23 @@ The weapon denoted 438 in the Deathwatch armoury vaults is a plasma gun of ancie
 
 Table 3– 15: De athwatch Rel ics
 
-Name Cl as s Range RoF Dmg Pen Cl ip Rld Sp ecial Wt Req Re nown Augury Mal ifica — — — — — — N/A — 1 20 Hero
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-The Co rr oded Me lee — — 1d10+5 R 3 — N/A Falc hi on
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Augury Malifica | — | — | — | — | — | — | N/A | — | 1 | 20 | Hero |
+| The Corroded Falchion | Melee | — | — | 1d10+5 R | 3 | — | N/A | Balanced, Devastating (1), Toxic | 8 | 30 | Hero |
+| Fist of Dragos | Melee | — | — | 2d10+4 E | 9 | — | N/A | Power Field, Unwieldy | 25 | 35 | Famed |
+| The Krixian Chainglaive | Melee | — | — | 1d10+8 R | 4 | — | N/A | Tearing | 18 | 35 | Famed |
+| Plasma Gun 438 | Basic | 120m | S/2/– | 1d10+12 E | 9 | 40 | 4 Full | Volatile | 30 | 25 | Distinguished |
+| The Pleician Tome | — | — | — | — | — | — | N/A | — | 5 | 30 | Hero |
+| Redemption of St. Sulech | Heavy | 160m | –/–/12 | 2d10+12 X | 6 | 60 | Full | Tearing | 68 | 40 | Famed |
+| Remembrance Shield | — | — | — | — | — | — | N/A | — | 3 | 30 | Famed |
+| Salvation of Correus | Melee | — | — | 1d10+3 R | 2 | — | N/A | Devastating (2) | 2 | 40 | Hero |
+| Skull of Brantor | — | — | — | — | — | — | N/A | — | 3* | 35 | Distinguished |
+| Triflame Vambrace | Basic | 30m | S/–/– | 2d10+4 E | 5 | 12 | 3 Full | Flame | 13 | 45 | Famed |
 
-Balanced, De va stating (1 ), Toxic
-
-8 30 Hero
-
-Power Field, Fist of Dragos Melee — — 2d10+4 E 9 — N/A 25 35 Famed Unwieldy
-
-Th e Krix ian Ch aing la iv e
-
-Me lee — — 1d10+8 R 4 — N/ A Tearing 18 35 Fa med
-
-1d10+12 Plasma Gun 438 Ba si c 120m S/2/– 9 40 4 Full Volatile 30 25 Di stinguis hed E
-
-Th e Pl eician — — — — — — N/A — 5 30 Hero Tome
-
-Redemp tion of –/– He avy 160m St. Sulech /12
-
-2d10+12 6 60 Full Tearin g 68 40 Famed X
-
-Remembra nce — — — — — — N/A — 3 30 Famed Sh ield
-
-Salvation of Devastating Melee — — 1d10+3 R 2 — N/A 2 40 He ro Correus (2)
-
-Skull of Bra nt or — — — — — — N/A — 3* 35 Di stin guis hed Triflame Basic 30m S/–/– 2d10+4 E 5 12 3 Full Flame 13 45 Famed Va mb ra ce
+*Weight only applies if anti-grav unit is disabled.
 
 *Weight on ly applies if anti-grav unit is disabled.
 
@@ -5235,7 +5228,9 @@ Imperial Guard armoured units include some of the largest and most formidable wa
 
 ## INQUISITORIAL ASSETS
 
-The Inquisition often works hand in hand with the Deathwatch using their influence, agents and intelligence gathering operations to aid Kill-team’s where and when they can. As a source of more esoteric and unusual support the Battle- Brothers can call on the Inquisition to provide specialised assets or information which can prove invaluable both on and off the battlefield. Players can use Table 5–5: Inquisitorial Assets to select support from the Inquisition for their Killteam selecting from its assets depending on their available Requisition and level of Renown. ARCANE WEAPONRY
+The Inquisition often works hand in hand with the Deathwatch using their influence, agents and intelligence gathering operations to aid Kill-team’s where and when they can. As a source of more esoteric and unusual support the Battle- Brothers can call on the Inquisition to provide specialised assets or information which can prove invaluable both on and off the battlefield. Players can use Table 5–5: Inquisitorial Assets to select support from the Inquisition for their Killteam selecting from its assets depending on their available Requisition and level of Renown.
+
+#### ARCANE WEAPONRY
 
 While the Adeptus Astartes and the Deathwatch have access to vast amounts of potent and deadly weaponry it is the Inquisition which often keeps the most effective and ancient Imperial weapons. This asset allows the Kill-team to requisition a special weapon, type of ammunition or weapon component from the Inquisition for the duration of their mission. This has the effect of enhancing one of their weapons in some special way (though just for that mission), such as giving a boltgun’s rounds poisons or removing a plasma gun’s chance of overheating. The Kill-team must choose a single weapon
 

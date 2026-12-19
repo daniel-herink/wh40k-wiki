@@ -4,7 +4,7 @@ slug: gear/tools
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, tools] 
 sources:
   - "bc/bc-core-rulebook"
@@ -15,6 +15,7 @@ sources:
   - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
+  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -36,19 +37,26 @@ sources:
 | [Amulet](#amulet) | DH1 |
 | [Aquila Magnificus](#aquila-magnificus) | RT |
 | [Arms Coffer](#arms-coffer) | RT |
+| [Astartes Combat Webbing](#astartes-combat-webbing) | DW |
+| [Astartes Grapnel](#astartes-grapnel) | DW |
+| [Astartes Grav Chute](#astartes-grav-chute) | DW |
 | [Auspex/Scanner](#auspex-scanner) | DH1, DH2, RT, BC, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, RT, OW |
+| [Auto-sense Goggles](#auto-sense-goggles) | DW |
+| [Bionic Hand](#bionic-hand) | DW |
 | [Blessed Ammunition](#blessed-ammunition) | DH1, RT |
 | [Bloodlock Bolt](#bloodlock-bolt) | RT |
 | [Bomb Spray](#bomb-spray) | RT |
 | [Calculance Array](#calculance-array) | RT |
 | [Calixian Infantryman's PCTD](#calixian-infantrymans-pctd) | OW |
 | [Calixis Survival Kit](#calixis-survival-kit) | DH1 |
+| [Cameleoline Tarpaulin](#cameleoline-tarpaulin) | DW |
 | [Camp Warders](#camp-warders) | DH1 |
 | [Cartograph](#cartograph) | BC |
 | [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1 |
 | [Chrono](#chrono) | DH1, RT, BC |
 | [Cilice](#cilice) | DH1 |
+| [Clavis](#clavis) | DW |
 | [Combi-Tool](#combi-tool) | DH1, DH2, RT, BC, OW |
 | [Comm Leach](#comm-leach) | BC |
 | [Comm Leech](#comm-leech) | DH2 |
@@ -62,6 +70,7 @@ sources:
 | [Demolition Kit](#demolition-kit) | DH2 |
 | [Demolitions Kit](#demolitions-kit) | BC |
 | [Det-cord, Det-tape](#det-cord-det-tape) | RT |
+| [Diagnosticator](#diagnosticator) | DW |
 | [Diagnostor](#diagnostor) | DH2, RT, OW |
 | [Dialogous Staff](#dialogous-staff) | DH1 |
 | [Disguise Kit](#disguise-kit) | DH2, RT, BC |
@@ -86,6 +95,7 @@ sources:
 | [Grapnel](#grapnel) | DH1, RT |
 | [Grapnel & Line](#grapnel-line) | DH2, BC, OW |
 | [Grapplehawk](#grapplehawk) | RT |
+| [Grav-flares](#grav-flares) | DW |
 | [Gravity Generator](#gravity-generator) | RT |
 | [Grimoire of True Names](#grimoire-of-true-names) | DH1 |
 | [Hab Base](#hab-base) | RT |
@@ -94,6 +104,7 @@ sources:
 | [Immateria Ward](#immateria-ward) | DH1 |
 | [Imperium's Fervour](#imperiums-fervour) | DH1 |
 | [Implant](#implant) | DH1 |
+| [Infiltriol Enamel](#infiltriol-enamel) | DW |
 | [Inhaler/Injector](#inhaler-injector) | DH2 |
 | [Injector](#injector) | DH1, RT, BC, OW |
 | [Lascutter](#lascutter) | DH1, DH2, BC, OW |
@@ -104,6 +115,7 @@ sources:
 | [Litany Micro-Beads](#litany-micro-beads) | DH1 |
 | [Long-Range Auspex](#long-range-auspex) | RT |
 | [Lord-Captain's Baton](#lord-captains-baton) | RT |
+| [Luminator Signal Flare Capsules](#luminator-signal-flare-capsules) | DW |
 | [Magnoculars](#magnoculars) | DH1, DH2, RT, BC, OW |
 | [Malygrisian Bioforging](#malygrisian-bioforging) | DH1 |
 | [Manacles](#manacles) | DH1, DH2, RT, OW |
@@ -133,6 +145,7 @@ sources:
 | [Promethium](#promethium) | DH1, RT, BC |
 | [Psy-Focus](#psy-focus) | DH1, DH2, RT, BC, OW |
 | [Psy-Tracker](#psy-tracker) | DH1 |
+| [Psyber-Raven](#psyber-raven) | DW |
 | [Psybolt Ammunition](#psybolt-ammunition) | DH1 |
 | [Psycannon Bolts](#psycannon-bolts) | DH1 |
 | [Psycrystal](#psycrystal) | RT |
@@ -146,6 +159,7 @@ sources:
 | [Rendering Apothecarium](#rendering-apothecarium) | BC |
 | [Renumeration Engine](#renumeration-engine) | RT |
 | [Ring of Suffrage](#ring-of-suffrage) | DH1 |
+| [Rosarius](#rosarius) | RT, DW |
 | [Rule of Sororitas](#rule-of-sororitas) | DH1 |
 | [Sacred Incense Burner](#sacred-incense-burner) | DH1, DH2 |
 | [Sanctified Weapon](#sanctified-weapon) | DH1 |
@@ -160,6 +174,7 @@ sources:
 | [Servo-Skull](#servo-skull) | RT |
 | [Shade-Servitor](#shade-servitor) | DH1 |
 | [Shipboard Emergency Kit](#shipboard-emergency-kit) | RT |
+| [Siege Auspex](#siege-auspex) | DW |
 | [Signal Jammer](#signal-jammer) | DH2, BC, OW |
 | [Simulacrum Imperialis](#simulacrum-imperialis) | DH1 |
 | [Skinplant](#skinplant) | RT |
@@ -167,6 +182,7 @@ sources:
 | [Snare Mines](#snare-mines) | OW |
 | [Soubirous Power Pack](#soubirous-power-pack) | DH1 |
 | [Speculum Umbrae](#speculum-umbrae) | DH1 |
+| [Stalker Flares](#stalker-flares) | DW |
 | [Stasis Pod](#stasis-pod) | RT |
 | [Static Generator](#static-generator) | DH2, BC, OW |
 | [Stummer](#stummer) | DH1, DH2, RT, BC, OW |
@@ -174,11 +190,13 @@ sources:
 | [Torture Tools](#torture-tools) | BC |
 | [Transgenic Grafting](#transgenic-grafting) | DH1 |
 | [Travel Survival Kit](#travel-survival-kit) | RT |
+| [Tripod](#tripod) | DW |
 | [Ulumeathi Plasma Siphon](#ulumeathi-plasma-siphon) | DH1 |
 | [Unguents of Warding](#unguents-of-warding) | DH1, DH2 |
 | [Unholy Icon](#unholy-icon) | BC |
 | [Uplifting Primer](#uplifting-primer) | OW |
 | [Venom Ring](#venom-ring) | RT |
+| [Vivisection Gage](#vivisection-gage) | DW |
 | [Vox-Caster](#vox-caster) | DH1, DH2, RT, BC, OW |
 | [Witch Cage](#witch-cage) | DH1 |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
@@ -313,6 +331,42 @@ A long protective case of many quick-release compartments and sockets for power 
 
 _Source: RT Core Rulebook, p. 144_
 
+## Astartes Combat Webbing
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 3 | — |
+
+### Description
+
+Astartes combat webbing consists of a sturdy web belt and detachable load-bearing suspenders. The belt and load-bearing suspenders are five centimetres wide and adjustable to fit nearly every body size, as well as over standard Astartes Scout armour. The webbing is designed to carry hard and soft-sided pouches for equipment and ammunition that a scout needs readily at hand. These pouches come in a variety of sizes, and range in use from magazine pouches to medikits to holsters and drop pouches. The pouches connect to the belt and suspenders with a series of semi-permanent clips that can be undone with any flat-bladed tool. Common pouches include: Clip Pouch: Holds two weapon clips. These pouches come in different sizes depending on the kind of clip (Bolt, autopistol, charge pack, etc.). Medicae Pouch: Contains cataplasm patches, contraseptics, synthetic skin applicators, single-use injectors containing detox, pain suppressant, morpha, resuscitex, a few bandages and a tourniquet. Grants +20 to any Medicae Tests. Vox Pouch: Holds one standard hand-held Astartes vox unit. Grenade Pouch: Carries four standard Krak or Frag grenades. Knife Sheath: Carries one Astartes Combat Knife. Shotgun Pouch: Carries eight rounds of Astartes shotgun ammunition. Sidearm Holster: Strapped to the thigh and attached to the belt via a quick-release strap, each holster is specifically tailored to fit a specific Deathwatch issue sidearm. Drop Pouch: Attached to the combat webbing belt like the sidearm holster, the drop pouch is useful for spent magazines or samples and has a draw-string opening (soft) or a magnetic lock (hard). Game Masters or players should feel free to come up with any other speciality pouches as they see fit.
+
+_Source: DW ritesofbattle, p. 145_
+
+## Astartes Grapnel
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 3 | — |
+
+### Description
+
+Sometimes used by Space Marine Scout Squads in the field, a grapnel fires a hooked or magnetic grapnel from a bolt pistol, connected to the launcher with a thin but strong 100m wire. Once the grapnel attaches to the desired rock outcropping, gargoyle edifice or other anchor, the user can manually climb the line or activate a powered winch. In a pinch, a grapnel can also be used as a crude—and messy—projectile weapon, doing 1d10+2 R Damage with a Penetration of 2.
+
+_Source: DW ritesofbattle, p. 145_
+
+## Astartes Grav Chute
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 5 | — |
+
+### Description
+
+On occasion, Space Marine Scout Squads must deploy stealthily, unable to utilise more common methods like teleportation or drop pods. Under those unusual circumstances, the Scouts utilise an Astartes grav chute. Grav chutes rely on suspensor fields to counter gravity and slow descent. Unlike a jump pack, which allows the user to leap into the air, a grav chute’s lower power output only allows for a safe, guided fall such as a combat drop from a transport. It allows for a safe fall from any height.
+
+_Source: DW ritesofbattle, p. 145_
+
 ## Auspex/Scanner
 
 | Source | Page | Wt | Cost | Availability |
@@ -381,6 +435,30 @@ _Source: OW Core Rulebook, p. 201_
 Often elaborate devices of ink-stained brass and vat-grown or artificial quills, these devices allow a user to copy text or transcribe speech with impressive speed and accuracy. Many scribes carry portable units, suitable for recording interrogation sessions or xenos translations. A character with a relevant Trade skill can use it to gain a +10 to his tests involving this skill when recording data.
 
 _Source: DH2 Core Rulebook, p. 176_
+
+## Auto-sense Goggles
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 10 | — |
+
+### Description
+
+These bulky goggles (most often worn by Space Marine Scout snipers) provide the wearer with a number of vision enhancements. There are many models and variants of these goggles. Many of them combine the effects of photo-visors (no penalties due to darkness) and preysense (+20 to vision based Perception Tests at night or in the dark) sights, can detect and see a broad range of radioactivity frequencies, can record pict-captures, have a 5x optical enhancement, 5x micromagnification, and a number of coloured filters that can be flipped in and out of the view ports. These goggles also have an integral laser range finder that allows the wearer to act as a forward observer or fire controller for artillery and aerospace units by pinpointing targets, calculating firing solutions, and broadcasting the data to waiting units. When using the laser range finder to guide artillery or aerospace fire, the forward observer grants +20 to the allied unit’s Ballistic Skill Test.
+
+_Source: DW ritesofbattle, p. 145_
+
+## Bionic Hand
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 10 | Distinguished |
+
+### Description
+
+The hand is a frequent choice among Techmarines and other Adeptus Astartes who voluntarily give a part of themselves over to the Omnissiah. Common craftsmanship bionic hands function identically to the replaced appendage. Those of Exceptional craftsmanship provide the same +10 bonus to fine manipulation Tests as a bionic arm, but not the Strength bonus.
+
+_Source: DW ritesofbattle, p. 147_
 
 ## Blessed Ammunition
 
@@ -459,6 +537,18 @@ One of the most basic pieces of gear any traveller should have, a survival kit c
 
 _Source: DH1 The Inquisitor's Handbook, p. 153_
 
+## Cameleoline Tarpaulin
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 5 | –— |
+
+### Description
+
+These thin, resilient tarpaulins are made of sheets of photosensitive, colour-shifting fabric that can take on the appearance of their surroundings. Issued in five metre by five metre sheets, cameleoline tarps can be hooked together to hide anything from a land speeder to a rhino to an entire encampment. Use of cameleoline tarps to hide vehicles and emplacements grants the user a +30 to all Concealment Tests.
+
+_Source: DW ritesofbattle, p. 146_
+
 ## Camp Warders
 
 | Source | Page | Wt | Cost | Availability |
@@ -528,6 +618,22 @@ _Source: BC Core Rulebook, p. 185_
 These are garments and other accessories designed to cause a level of discomfort when worn. Examples include shirts made from rough and/or coarse cloth, lengths of heavy chain, belts of crude rope and unscraped hide or coarse cloth, or garters of metal links adorned with small hooks. Shirts are normally worn under regular clothing, while the other forms of cilice are strapped around the waist or limbs. The purpose of a cilice is to remind the wearer of the burdens he bears as a citizen of the Imperium, as well as the trials and tribulations endured by the Saints and the God-Emperor himself. A form of corporal mortification, wearing a cilice is meant to bring about a purif ication of the soul and serve as an act of penance. Cilice are common on Feral Worlds and, strangely enough among the nobility of many Hive Worlds, although the latter seem to consider wearing a cilice (usually in the form of a shirt) to be a point of pride and not humility. A cilice does however help to focus the character’s mind and remind him of his devotion to the God-Emperor. This has the effect of granting a +10 on Willpower Tests to resist Fear, Charm, Intimidation or other kinds of social manipulation. However, characters who adorn themselves with an excess of chains and hooks or wear their cilice for longer then the proscribed period of time (usually twice their Toughness Bonus in hours) must make a Toughness Test or suffer 1 Level of Fatigue.
 
 _Source: DH1 Blood of Martyrs, p. 120_
+
+## Clavis
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | —* | Distinguished |
+
+### Description
+
+A clavis is a special silvered vambrace, a piece of armour granted to Space Marines upon becoming a Deathwatch Keeper. Created during the Dark Age of Technology, the workings of the clavis are not fully understood by the Adeptus Mechanicus, but it is known that it interfaces with the Space Marine’s nervous system and monitors his vital signs. The clavis acts as a unique and complex key that contains a myriad of Inquisitional override codes and other, more arcane systems that allow it to bypass nearly any technological seal. The clavis communicates with light, vibration, and other, less-known means to unseal magnetic locks and shield barriers at the Keeper’s command. Servitors and other autodefences register the Keeper as a friend and stand down in his presence. The clavis is what allows a Keeper to walk his vigil undisturbed and reach nearly any secure zone. Effect: The clavis bypasses nearly any Imperial lock, seal, or automated defence system. If a roll is required, the clavis allows its wearer full use of the Security Skill even if he does not possess it, and in addition adds a +30 bonus to any Security Test. In addition, Medicae Tests used on the wearer of a clavis gain a +10 bonus due to the device’s ability to monitor its wearer’s vital information.
+
+_Source: DW ritesofbattle, p. 146_
+
+### Table notes
+
+- *Only issued to Deathwatch Keepers (DW ritesofbattle, p. 146)
 
 ## Combi-Tool
 
@@ -744,6 +850,22 @@ _No description in source._
 The two most common types of explosives timer used in the Imperial Guard due to their reliability and simplicity, often used in conjunction with tube-charges. The delay is set by either pealing back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency as well, inflicting 1d5 X Damage per kilogram used, and a blast radius of five metres per their weight in kilograms. Best Craftsmanship Detcord does 1d5+1 X damage, instead.
 
 _Source: RT intothestorm, p. 136_
+
+## Diagnosticator
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 25** | Distinguished |
+
+### Description
+
+This small, hand-held device contains a number of technological diagnostic tools and a small cogitator array that allows a Deathwatch Techmarine to diagnose what ails a machine’s spirit. It has a number of common plugs and adaptors that allow it to be plugged into nearly every machine of human manufacture, as well as sensors and scanners that can see through hulls and casings, detect microscopic cracks and material fatigue, and generally help the Techmarine in his daily obligations to the Omnissiah. A Techmarine using a machine-spirit Diagnostor gains a +20 bonus to all Tech-use Tests when diagnosing or repairing malfunctioning equipment.
+
+_Source: DW ritesofbattle, p. 146_
+
+### Table notes
+
+- **Only issued to Techmarines (DW ritesofbattle, p. 146)
 
 ## Diagnostor
 
@@ -1096,6 +1218,18 @@ Aerial machines fashioned in the shape of avian predators, Grapplehawks are an u
 
 _Source: RT Core Rulebook, p. 145_
 
+## Grav-flares
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 7 | — |
+
+### Description
+
+Fired from integral tube launchers, Grav-flares are used to light large swaths of terrain. With a small rocket motor to get it to altitude and a low-power grav-system similar to a grav plate to keep it there, these extremely high-intensity chemical flares can illuminate an area roughly ten kilometres across and lasts for 2d10 minutes. They come in red, white, green, gold, and blue.
+
+_Source: DW ritesofbattle, p. 147_
+
 ## Gravity Generator
 
 | Source | Page | Wt | Availability |
@@ -1194,6 +1328,18 @@ _No description in source._
 ### Category notes
 
 **Psy-Jammer** (DH1 The Inquisitor's Handbook, p. 191): Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them).
+
+## Infiltriol Enamel
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 10 | Distinguished |
+
+### Description
+
+On rare occasions, a mission requires a Kill-team to deploy on a planet where the Tyranid threat rages unabated. Although the Adeptus Astartes are mighty indeed, the odds are not in their favour against numberless swarms of Tyranids. A battlebrother would never shirk from such a mission, but his life is too valuable to squander. To solve this problem, Magos Genetus Iyrzek (attached to the Mechanicus forces of the Achilus Crusade in the Jericho Reach) synthesised Infiltriol, which takes advantage of the strong scent receptors common in most Tyranids. Infiltriol uses essential pheromones extracted from members of the gaunt genus to mask the bio-signature of the subject receiving an application of this substance. Infiltriol is formulated for the chem-receptors of Hive Fleet Dagon only. It is currently completely unknown how it could be created for other Hive Fleets. When a battle-brother’s power armour is treated with Infiltriol enamel, most Tyranid organisms do not recognise him as an enemy. This allows him to walk through areas teeming with brood relatively unimpeded. However, drawing too close to more intelligent and perceptive species such as synapse creatures or vanguard organisms risks revealing the deception and bringing down the Tyranid’s wrath upon the intruder. A character must be inside an environmentally sealed unit (such as Astartes power armour) for the enamel to be effective. While bio-masked, a character does not warrant notice by members of the applicable Hive Fleet, remaining effectively “invisible” as long as he does not approach closer than 2 x Perception Bonus meters to a Tyranid creature. Once a character enters that range, any Tyranid creature the GM deems appropriate can make an Awareness Test to recognise the character as food. Such discovery by any Tyranid creature, or any attack on a member of the Hive Fleet, automatically reveals the character to all Tyranids in sight. An application of Infiltriol lasts 1d10+10 hours. Naturally, psyactive Tyranids (such as Hive Tyrants) are rarely fooled by such a deception, and thus gain a +20 bonus to their Awareness Test. Infiltriol reserves are most often dispensed by the mission authority separately from the other equipment Requisitioned for the Mission.
+
+_Source: DW ritesofbattle, p. 146_
 
 ## Inhaler/Injector
 
@@ -1378,6 +1524,18 @@ _No description in source._
 Many officers of the Imperial Navy carry one of these short rods as an insignia of rank and station. Most are highly engraved and ornamented with the heraldry of their ship and fleet. Underlings refer to them dismissively as “Calixian Crutches” or worse, seeing them only as another symbol of their oppression. What most do not know— and only find out too late—is that naval batons are often strongly reinforced and can easily shatter bones. Some even contain specialised micro-cogitators or datavaults—for exmaple, the bridge baton of the Rogue Trader ship Aigiarn contains the codeprayers for the bridge machine spirits. It is ceremoniously re-inserted into the main helm station as part of each shift change in an elaborate ceremony of phrases and counterphrases. Failure to properly perform this ritual results in the lockdown of all command systems—a means of preventing piracy or mutiny.
 
 _Source: RT Core Rulebook, p. 146_
+
+## Luminator Signal Flare Capsules
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 5 | — |
+
+### Description
+
+Roughly half the size of a standard bolt round, these high intensity beacons have two operating modes, steady and stroboscopic. In steady mode they are used for marking and illuminating, and can light an area five metres in diameter. In stroboscopic mode the Luminator Flare flashes on and off hundreds of times per minute and is typically used as a distress beacon. Unlike lamp packs or glow globes, Luminator Flares are one-use only—simply discarded when they run out of power. Luminators last 1d10 hours in steady mode, and 1d5 hours in stroboscopic mode.
+
+_Source: DW ritesofbattle, p. 147_
 
 ## Magnoculars
 
@@ -1933,6 +2091,18 @@ Sometimes referred to as aetherscopes, these are a particular form of scanner de
 
 _Source: DH1 The Inquisitor's Handbook, p. 192_
 
+## Psyber-Raven
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 20 | Famed |
+
+### Description
+
+A psyber-raven is a common choice of familiar among the Adeptus Astartes, particularly with Librarians. These darkwinged creatures are excellent for scouting objectives, their keen eyes picking out enemy ambushes and relaying troop positions. The bird’s brooding appearance atop a shoulder pauldron and its occasional muttering of ominous phrases can be useful side effects as well.
+
+_Source: DW ritesofbattle, p. 147_
+
 ## Psybolt Ammunition
 
 | Source | Page | Wt | Cost | Availability |
@@ -2010,7 +2180,7 @@ _Source: RT faithandcoin, p. 93_
 
 #### Dark Heresy (2nd ed.)
 
-An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul. The following new Services use the rules on page 178 of the Dark Heresy Core Rulebook. Like all Requisitions, the GM should determine the final Availability based on the warband’s current location and situation. Sanctification, for example, might even be more easily achievable on a serene shrine world than normal, but would likely be much more difficult to acquire in an uncivilised underhive during a mutant uprising.
+An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute.
 
 _Source: DH2 Enemies Beyond, p. 48_
 
@@ -2107,6 +2277,25 @@ _No description in source._
 Designed to cause minor discomfort when twisted, the ring of suffrage is treated as a charm.
 
 _Source: DH1 Blood of Martyrs, p. 121_
+
+## Rosarius
+
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT faithandcoin | 95 | 1 kg | Very Rare | — | — |
+| DW ritesofbattle | 146 | — | — | N/A | — |
+
+### Description
+
+An almost universally recognised symbol of the authority of the Adeptus Ministorum, the Rosarius is a potent icon borne by the favoured agents of the Ecclesiarchy. Usually worn prominently at the neck or waist on a chain, a simple cord, or a string of prayer beads, the Rosarius garners the wearer immediate respect and fear from those who live by the Imperial Creed and strike terror into the hearts of those who defy it. A Rosarius has an inbuilt Force Field with a Protection Rating of 45 (see Force Fields on page 90). Displaying a Rosarius provides the wearer with a +10 bonus on all Interaction Skill Tests with followers of the Imperial Creed (whether they are true believers or simply fear its power and authority).
+
+_Source: RT faithandcoin, p. 96_
+
+#### Deathwatch
+
+More than a simply a field projector, a Rosarius is an icon of the Imperial Creed, and is often only entrusted to the highest officials in the Ecclesiarchy. Space Marine Chaplains are often entrusted with a Rosarius as a symbol of the link between the Ecclesiarchy and the role of a Chaplain. A Rosarius appears to be a square, stylised cross of adamantium or some other dense and durable metal, with a jewel or Ecclesiarchy symbol in the centre. It is worn around the neck or waist on a sash, a cord, or a string of prayer beads. However, within each is a powerful field mechanism. A Rosarius does not give off the same glow as a Refractor Field. However, they do convert some of the energy they observe into visible light, causing them to flash and spark when they are hit. Space Marine Chaplains are granted a Rosarius upon attaining that rank within the Chapter. Effect: The Rosarius is a force field (see page 166 in the DEATHWATCH Rulebook) with a rating of 50.
+
+_Source: DW ritesofbattle, p. 144_
 
 ## Rule of Sororitas
 
@@ -2302,6 +2491,18 @@ Even the most secure and reliable ship possesses emergency kits on most decks—
 
 _Source: RT Core Rulebook, p. 147_
 
+## Siege Auspex
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 13 | — |
+
+### Description
+
+The siege auspex is a powerful scanner that can see through the densest materials to find their weak points. These items are used for finding stress fractures, reinforced or up-armoured areas, hidden passages, power conduits, and the numerous other items of interest to a siege engineer. The machine-spirits of a siege auspex, while canny, can only see so far through solid objects and have a fixed range of about 20 metres. Things like energy fields, thick bulkheads, iron, stone, armaplas, and plasteel can reduce the range of the unit or blind it all together. GM’s should take into consideration the materials being scanned and adjust the siege auspex’s range accordingly.
+
+_Source: DW ritesofbattle, p. 147_
+
 ## Signal Jammer
 
 | Source | Page | Wt | Availability |
@@ -2393,6 +2594,18 @@ _Source: DH1 Daemon Hunter, p. 77_
 A speculum umbrae is an intricate crystalline device formed of layer upon layer of circuitry arrayed like the petals of a flower—a piece of barely understood archeotech infused with warp-knowledge of the heretek Mechanicus Calixis faction of the Empyric Engineers. A handbreadth wide, it is much heavier than it looks and consumes power prodigiously. The dead keep their secrets, but sometimes a Radical must have those secrets. At great risk to the soul, it is possible to summon shades of the dead via the dark arts of the Anima Mori; hereteks of the Empyric Engineers use the speculum umbrae device to achieve this end. When active, the speculum crackles with energy as it draws forth visions of madness and dead souls formed from particles of warp-matter. The sane heretek employs immateria wards and servitor labor-proxies to avoid direct exposure. Commoners upon most Calixian worlds believe in ghosts: that the dead sometimes linger where they died, seeking vengeance or trapped by unfilled desires. Hive-world Ecclesiarchs preach against these beliefs and call ghosts the evidence of foul witchcraft. It is Calixian orthodoxy that all souls go before the God-Emperor—He protects, and no-one is overlooked. In contrast, Empyric Engineers assert that the empyrean records echoes of tormented death-throes and the mind that made them, ripples in the warp that drift across time to exert their influence upon the Materium. Regardless, ghosts raised by the speculum umbrae are not who they were; they are hollow shells of souls, indistinctly A tarot once cast by my sole remaining vat-psyker designated Cyclopea as the Black Pit of Failings, the poison draft that brings default and decrepitude to all who sip its bitter dregs. This is no more than the truth, for the tarot will always tell truth to those who do not want to hear it. I did not wish to hear the tarot then, and the price for that foolishness was paid. So many of my pledged adepts have died upon Cyclopea across the decades—and for what? To suppress no more than a plague of boils: the inconsequent tech-heresy of tinker-witches that festers upon that eternally dying world, springing forth afresh after each purge of sword and fire. But hidden by the buzzing of tinker-witch flies is Ammicus Tole, former Savant, sorcerer and arch-heretek—and so I have returned time and again to that world of dry rot and dust. The death of Ammicus Tole was my task, assigned by the God-Emperor’s hand upon the workings of fate. Yet the arch-heretek has escaped me thrice, the tinker-witches prosper, and a cult of tech-heresy worms beneath the ruins – and this despite the sacrifice of Ephisian, Toqueme, Balthas, and so many more. That is my failure. That I have eviscerated tech-witches who reach across the void, trapping Tole and his adorants upon a decaying world – that is the heretek’s failure. That the mind-rusted Magi of Cyclopea do little but hide within their Machine Temples, too weak to slay the heretek, too weak to call Excommunication upon a world as good as dead… again, failure. We all, most saintly to most vile, will die with our regrets. No matter the power you wield, there is always a road to failure and the death of trusted friends. At the end of that road lies Cyclopea: it is a cursed world, and to journey there will blacken your soul and taint your actions. formed of glowing warp-motes and filled out by the tides and evils of the empyrean. They may have the answer that a Radical seeks, or they may be screaming, glowing phantasms that try to possess the living. Only the strong-willed can stand before moaning warp-ghosts and compel answers to their questions.
 
 _Source: DH1 The Radical's Handbook, p. 195_
+
+## Stalker Flares
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 8 | — |
+
+### Description
+
+Invisible to the naked eye, these small chemical markers can only be detected through photo or preysense sights or by those using auto-sense goggles. They allow Space Marines to mark trails and landing zones in ways difficult or impossible to detect by enemy forces.
+
+_Source: DW ritesofbattle, p. 147_
 
 ## Stasis Pod
 
@@ -2496,6 +2709,18 @@ _Source: DH1 The Radical's Handbook, p. 204_
 
 _No description in source._
 
+## Tripod
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 3 | — |
+
+### Description
+
+When suspensors are not available, the tactically inferior but widely-available mode of bracing a heavy weapon is still quite viable: a tripod. The three-legged stand provides a simple, stable platform for bracing a weapon on any relatively flat surface. However, the tripod requires remaining in a stationary position and fixes the weapon in a 180-degree arc of fire. Therefore, its usefulness is limited outside of objective defence or ambush scenarios. Upgrades: Any Heavy Weapon.
+
+_Source: DW ritesofbattle, p. 145_
+
 ## Ulumeathi Plasma Siphon
 
 | Source | Page | Wt | Cost | Availability |
@@ -2563,6 +2788,22 @@ A tool of assassins and dangerous nobility, the ring contains a small reservoir 
 
 _Source: RT Core Rulebook, p. 148_
 
+## Vivisection Gage
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 146 | 35*** | Distinguished |
+
+### Description
+
+Primarily a tool used by Deathwatch Techmarines and Apothecaries, especially those affiliated with the Magos Biologis, this wicked looking device is used mainly to maintain the ranks of Deathwatch servitors. Common in the forges and laboratories of the Techmarines in Watch Fortress Erioch, the vivisection gage is an elbow-length gauntlet composed of tightly interlocking plates of adamantine and ceramite. The hand itself contains augmentation similar to that of a cybernetic hand, and the fingers contain a number of laser cutters, bio-solvents, autoinjectors, shears and flensing instruments. While designed as a medical or scientific device, the vivisection gage can also be used as an extremely efficient interrogation device as well. When used by a Techmarine or Apothecary for the purposes of research or maintaining servitors, the vivsection gage grants the user a +10 bonus to all Medicae Tests. When pressed into service as an interrogation device, it grants the wearer +10 to Interrogation and Intimidation Tests, deals 1d5+5 R damage, and possesses the Tearing and Toxic Qualities.
+
+_Source: DW ritesofbattle, p. 147_
+
+### Table notes
+
+- *** Only issued to Apothecaries (DW ritesofbattle, p. 146)
+
 ## Vox-Caster
 
 | Source | Page | Wt | Cost | Availability |
@@ -2626,6 +2867,6 @@ _Source: DH1 Core Rulebook, p. 152_
 
 #### Dark Heresy (2nd ed.)
 
-Simple and basic, standard writing kits contain parchment, inks, and quills for Acolytes to transcribe confessions, diagram important finds, and leave messages for fellow Acolytes. serviCes
+Simple and basic, standard writing kits contain parchment, inks, and quills for Acolytes to transcribe confessions, diagram important finds, and leave messages for fellow Acolytes.
 
 _Source: DH2 Core Rulebook, p. 179_

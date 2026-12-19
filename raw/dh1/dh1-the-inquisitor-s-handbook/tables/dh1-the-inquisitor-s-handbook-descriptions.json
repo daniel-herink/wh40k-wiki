@@ -127,7 +127,11 @@
    "kind": "weapon-ranged",
    "table_page": 96,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 95,
+   "heading": "Volonx Thunderclap",
+   "text": "Class: Exotic (Thunderclap) The tribal warriors of Volonx are famed for their strange scavenged weapons. Perhaps the strangest (and most suicidal) employed by these innovative fighters is the thunderclap. A thrown weapon with a surprisingly good range, the thunderclap is a carved from a light piece of hollow wood with a 45 degree bend about a third of the way along its length. At each end, a fearsome piece of sharpened bone juts out, whilst the innards are packed with a primitive and volatile explosive that detonates when striking a hardened surface. When thrown, the weapon flies in a wide circular arc and returns to the thrower if it does not strike a target, who then may (if brave and nimble enough) catch it again without blowing themselves to pieces! Catching a missed thunderclap is a Challenging (+0) Agility Test. Failing this Test by three or more degrees will result in an Explosive Mishap (see page 137 of Dark Heresy).",
+   "chars": 938
   },
   {
    "table": 0,
@@ -578,7 +582,11 @@
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Primitive Weapons",
-   "match": null
+   "match": "exact",
+   "page": 114,
+   "heading": "Impaler",
+   "text": "Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler.",
+   "chars": 760
   },
   {
    "table": 8,
@@ -913,7 +921,7 @@
    "chars": 936,
    "category_heading": "Primitive",
    "category_page": 114,
-   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler."
+   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
    "table": 13,
@@ -925,7 +933,7 @@
    "match": null,
    "category_heading": "Primitive",
    "category_page": 114,
-   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler."
+   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
    "table": 13,
@@ -937,7 +945,7 @@
    "match": null,
    "category_heading": "Primitive",
    "category_page": 114,
-   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler."
+   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
    "table": 13,
@@ -949,7 +957,7 @@
    "match": null,
    "category_heading": "Primitive",
    "category_page": 114,
-   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler."
+   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
    "table": 13,
@@ -961,7 +969,7 @@
    "match": null,
    "category_heading": "Primitive",
    "category_page": 114,
-   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler."
+   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
    "table": 13,
@@ -973,7 +981,7 @@
    "match": null,
    "category_heading": "Primitive",
    "category_page": 114,
-   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon. Impaler Class: Heavy (Primitive) Carried by the most slab-muscled of gang heavies and other degenerate scum, Impalers (also known as the “harpoon cannon”), as primitive as they are, can still launch a spear of metal capable of punching straight through a human body with ease. Usually made by desperate and ill-equipped hive or mutant gangs from discarded industrial springs and hightensile cable, the harpoons used are often little more than a length of metal piping with its tip ground to a wicked point. Up-hive gunslingers and enforcers may scoff at the crudity of these weapons but sometimes find that it is much harder to laugh when pinned to a wall by a metre-long spear. A Strength Bonus of at least 4 is required to operate the mechanism to reload an Impaler."
+   "category_text": "Drive Nailer Class: Basic (Primitive) One of the first weapons to appear in the hands of heretics in a hive uprising, the drive nailer is simply a high-power nail or rivetdriving gun of the type common to the millions who toil in hive construction and reclamation crews across the Imperium. With its power setting turned up to maximum and its safety features disabled, the drive nailer can make a messy but effective weapon."
   },
   {
    "table": 14,
@@ -2771,11 +2779,11 @@
    "match": "exact",
    "page": 184,
    "heading": "Weapon/Gear Storage",
-   "text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.",
-   "chars": 993,
+   "text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.",
+   "chars": 485,
    "category_heading": "Weapon/Gear Storage",
    "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
   },
   {
    "table": 40,
@@ -2784,7 +2792,11 @@
    "kind": "gear",
    "table_page": 183,
    "section": null,
-   "match": null,
+   "match": "exact",
+   "page": 184,
+   "heading": "Weapon Maintenance Kit",
+   "text": "Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.",
+   "chars": 484,
    "category_heading": "Tool Kit",
    "category_page": 184,
    "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
@@ -2812,7 +2824,7 @@
    "match": null,
    "category_heading": "Weapon/Gear Storage",
    "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
   },
   {
    "table": 41,
@@ -2828,7 +2840,7 @@
    "chars": 451,
    "category_heading": "Weapon/Gear Storage",
    "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
   },
   {
    "table": 41,
@@ -2844,7 +2856,7 @@
    "chars": 312,
    "category_heading": "Weapon/Gear Storage",
    "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
   },
   {
    "table": 41,
@@ -2860,7 +2872,7 @@
    "chars": 212,
    "category_heading": "Weapon/Gear Storage",
    "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
   },
   {
    "table": 41,
@@ -2876,7 +2888,7 @@
    "chars": 157,
    "category_heading": "Weapon/Gear Storage",
    "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function."
+   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
   },
   {
    "table": 42,
@@ -3008,11 +3020,15 @@
   {
    "table": 45,
    "row": 0,
-   "name": "Witch Lance Melee or",
+   "name": "Witch Lance",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 189,
    "section": "Power Weapons",
-   "match": null
+   "match": "exact",
+   "page": 189,
+   "heading": "Witch Lance",
+   "text": "Class: Melee (Power) A potent weapon that is a mix of the techno-arcane and the sacred, the Witch Lance, sometimes also known as a “power stake” or “excoriator” is designed to destroy rogue psykers and witches utterly and without mercy. A heavily modified power weapon taking the form of a metre and a half long spear or stake of cold iron and adamantine, it contains at its heart a pressure-release reservoir of concentrated promethium mixed with sacred oils and anti-psy compounds. Should the lance successfully impale the victim’s body this mixture is explosively vented, consuming the victim utterly in a blast of holy fire. Whenever Righteous Fury results while fighting with a witch lance, the weapon deals an additional 2d10 E Holy Damage and sets the victim on fire in lieu of the normal results of Righteous Fury.",
+   "chars": 822
   },
   {
    "table": 46,
@@ -4826,7 +4842,7 @@
   {
    "table": 63,
    "row": 7,
-   "name": "Witch Lance Melee or",
+   "name": "Witch Lance",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 255,
    "section": "Power Weapons",

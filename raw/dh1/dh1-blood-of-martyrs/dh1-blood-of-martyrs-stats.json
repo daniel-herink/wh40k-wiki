@@ -1,7 +1,7 @@
 {
  "slug": "dh1-blood-of-martyrs",
  "pages": 145,
- "chars": 591463,
+ "chars": 591469,
  "avg_chars": 4079,
  "empty_pages": [
   1,
@@ -17,6 +17,6 @@
  "tables_rendered": 5,
  "lig_joins": 377,
  "dup_ratio": 0.0343,
- "seconds": 35.4,
+ "seconds": 9.2,
  "error": null
 }

@@ -69,7 +69,7 @@ sources:
 | [Blurshield](#blurshield) | RT |
 | [Boarding Armour](#boarding-armour) | DH1 |
 | [Book of Saint Lucius](#book-of-saint-lucius) | RT |
-| [Borro' s Final Sacrifice](#borro-s-final-sacrifice) | DW |
+| [Borro's Final Sacrifice](#borros-final-sacrifice) | DW |
 | [Bypass Spike](#bypass-spike) | RT |
 | [C.A.T.](#c-a-t) | DH1 |
 | [Caged Songbird](#caged-songbird) | RT |
@@ -92,6 +92,7 @@ sources:
 | [Compass/Orienting Device](#compass-orienting-device) | DH1 |
 | [Confessions of Kobras Aquairre](#confessions-of-kobras-aquairre) | RT |
 | [Contego-pattern Bomb Disposal Servitor](#contego-pattern-bomb-disposal-servitor) | DH1 |
+| [Core-Gel](#core-gel) | DH1 |
 | [Cortex (Skill Implant)](#cortex-skill-implant) | DH1 |
 | [Cortex (Talent Implant)](#cortex-talent-implant) | DH1 |
 | [Courier](#courier) | DH1 |
@@ -99,10 +100,10 @@ sources:
 | [Crown of Prospero](#crown-of-prospero) | BC |
 | [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
 | [Daily Prayers](#daily-prayers) | DH1 |
+| [Death Oath of the Fifteen](#death-oath-of-the-fifteen) | DW |
 | [Death's Grasp](#deaths-grasp) | BC |
 | [Decryption Cogitator](#decryption-cogitator) | RT |
 | [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
-| [Detah Oa th of the Fiftee n](#detah-oa-th-of-the-fiftee-n) | DW |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
 | [Distilled Petals (dose)](#distilled-petals-dose) | DH1 |
 | [Djesset Talisman](#djesset-talisman) | RT |
@@ -126,6 +127,7 @@ sources:
 | [Fetish Pouch](#fetish-pouch) | RT |
 | [Flare Shield](#flare-shield) | DH2 |
 | [Fra'al Glass Knife](#fraal-glass-knife) | DH1 |
+| [Frostheart's Brass Tears](#frosthearts-brass-tears) | DW |
 | [Gene Printer](#gene-printer) | DH1 |
 | [Gil Filter](#gil-filter) | DH1 |
 | [Glimmerstone](#glimmerstone) | BC |
@@ -137,6 +139,7 @@ sources:
 | [Grey Device](#grey-device) | DH1 |
 | [Harrier-Skull](#harrier-skull) | DH1 |
 | [Holo Visor](#holo-visor) | DH1 |
+| [Holo-Clone](#holo-clone) | DH1 |
 | [Holo-Projector](#holo-projector) | DH1 |
 | [Holo-Suit Stryxian Compact](#holo-suit-stryxian-compact) | RT |
 | [Hostile Weather Gear](#hostile-weather-gear) | DH1 |
@@ -189,7 +192,7 @@ sources:
 | [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
 | [Penitent Engine](#penitent-engine) | DH1 |
 | [Per Machine (+1)](#per-machine-1) | DH1 |
-| [Perinetus-Patt ern Servo-Ha rness](#perinetus-patt-ern-servo-ha-rness) | DH1 |
+| [Perinetus-Pattern Servo-Harness](#perinetus-pattern-servo-harness) | DH1 |
 | [Personal Grooming Kit](#personal-grooming-kit) | DH1 |
 | [Pict Fly](#pict-fly) | DH1 |
 | [Pinner](#pinner) | DH1 |
@@ -199,18 +202,19 @@ sources:
 | [Provenanced Curio](#provenanced-curio) | DH1 |
 | [Psyber-Creature Upgrade](#psyber-creature-upgrade) | DH1 |
 | [Psyber-Lure (Implant)](#psyber-lure-implant) | DH1 |
+| [Psybernetics](#psybernetics) | DH1 |
 | [Pulse Accelerator](#pulse-accelerator) | RT |
 | [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
 | [Rapturous Standard](#rapturous-standard) | BC |
 | [Red Light](#red-light) | RT |
 | [Remidium-Pattern Servitor](#remidium-pattern-servitor) | DH1 |
 | [Ritual Kit](#ritual-kit) | BC |
-| [Rosarius](#rosarius) | RT |
 | [Runes of Warding](#runes-of-warding) | RT |
 | [Runes of Witnessing](#runes-of-witnessing) | RT |
 | [Saboteur's Supplies](#saboteurs-supplies) | RT |
 | [Sandbags](#sandbags) | DH1 |
 | [Scapular Incorruptus](#scapular-incorruptus) | RT |
+| [Scatter-Caster](#scatter-caster) | DH1 |
 | [Scroll of Unutterable Names](#scroll-of-unutterable-names) | BC |
 | [Selenite Void Suit](#selenite-void-suit) | DH1 |
 | [Self-Flagellants](#self-flagellants) | DH1 |
@@ -270,6 +274,7 @@ sources:
 | [Vial of Aleynikov's Bane](#vial-of-aleynikovs-bane) | RT |
 | [Vindicare Spy Mask](#vindicare-spy-mask) | DH1 |
 | [Vindicare Stealth Suit](#vindicare-stealth-suit) | DH1 |
+| [Vision Cowl](#vision-cowl) | DH1 |
 | [Void Abacus](#void-abacus) | RT |
 | [Void Coffer](#void-coffer) | RT |
 | [Void Rounds](#void-rounds) | DH1, RT |
@@ -317,12 +322,12 @@ _Source: RT Core Rulebook, p. 139_
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 67 | 3,000 Ad | eptus Me chanicus |
+| DH1 The Lathe Worlds | 67 | 3,000 Ad | eptus Mechanicus |
 | OW Shield of Humanity | 132 | — | Extremely Rare |
 
 ### Description
 
-Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. '&
+Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack. '&
 
 _Source: DH1 The Lathe Worlds, p. 66_
 
@@ -632,7 +637,7 @@ Few orators in the history of the Imperium have equalled the fiery rhetoric of S
 
 _Source: RT faithandcoin, p. 98_
 
-## Borro' s Final Sacrifice
+## Borro's Final Sacrifice
 
 | Source | Page | Wt | Req | Renown |
 |---|---|---|---|---|
@@ -784,7 +789,7 @@ _No description in source._
 
 ### Category notes
 
-**Weapon/Gear Storage** (DH1 The Inquisitor's Handbook, p. 184): A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.
+**Weapon/Gear Storage** (DH1 The Inquisitor's Handbook, p. 184): A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.
 
 ## Clip Harness/Drop Harness
 
@@ -917,6 +922,18 @@ The Contego-Pattern servitor is optimised for the analysis and defusing of suspe
 
 _Source: DH1 Book of Judgement, p. 76_
 
+## Core-Gel
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Lathe Worlds | 66 | — | 500 | Rare |
+
+### Description
+
+Although the more stringent members of the Mechanicus Priesthood consider it heretical, this transparent material is fast becoming a necessary part of the day-to-day operations within the Lathe Worlds. Viscous and highly conductive, core-gel acts as a surrogate for Electoo-inducers and MIU links, giving those who lack these forms of implants access to cogitators and datacrypts. It is most often found on Lathe-Het, where the gel has become almost mandatory to access the older and more decrepit data-crypts with no longer supported interface technologies. A character can use an application of Core-Gel to access machinery that would otherwise require an Electro-Graft or MIU interface, even if he does not possess these implants. Core-Gel decays quickly, and must be cleaned away and reapplied every hour. Each canister of core-gel contains enough for two applications.
+
+_Source: DH1 The Lathe Worlds, p. 66_
+
 ## Cortex (Skill Implant)
 
 | Source | Page | Cost | Availability |
@@ -1005,6 +1022,16 @@ Another civilian relief item, these parchments can be airdropped into cities or 
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
+## Death Oath of the Fifteen
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 58 | 1 kg | 45 | Famed |
+
+### Description
+
+_No description in source._
+
 ## Death's Grasp
 
 | Source | Page | Availability |
@@ -1042,16 +1069,6 @@ _No description in source._
 ### Category notes
 
 **Deluvial Tincture (Drug)** (DH1 Disciples of The Dark Gods, p. 74): One of a number of supposedly alien elixirs promising everything from practical immortality to superhuman virility and sold by unscrupulous traders and hereteks, the so-called delulvial tincture is more dangerous than most. It contains proscribed ingredients including xenos retroviral suspensions believed by some Magos Biologis to be distilled from Eldar blood. The source of the drug is thought to lie somewhere in the Hazeroth Abyss, and it is rapidly gaining ground among those that can afford its dubious benefits. Once imbibed, the tincture immediately produces a feeling of euphoria and impairs the user’s judgement, while improving his focus and reaction time. Users gain a bonus of +10 to their Agility and Perception, although they suffer a –5 to their Willpower and Intelligence for the duration of the drug’s effects, which last for 1d5 Hours. Once the drug wears off, the user gains a level of Fatigue until rested. The substance is dangerous in large doses—if taken more than once in a 24 hour period, he must pass a Challenging (+0) Toughness Test or suffer 1d10 permanent Agility and 1d5 permanent Intelligence Damage.
-
-## Detah Oa th of the Fiftee n
-
-| Source | Page | Wt | Req | Renown |
-|---|---|---|---|---|
-| DW emperorschosen | 58 | 1k g | 45 | Famed |
-
-### Description
-
-_No description in source._
 
 ## Digesta Emporia Calixia
 
@@ -1337,6 +1354,18 @@ Rare 450
 
 _Source: DH1 Disciples of The Dark Gods, p. 74_
 
+## Frostheart's Brass Tears
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 49 | – | 50 | Hero |
+
+### Description
+
+Brother Frostheart is unusual in that he did not leave a single relic by which he is remembered, but many. As a Long Fang of the Space Wolves Chapter, Brother Frostheart was adept at providing overwhelming heavy weapon fire support for his Battle-Brothers, a role he continued throughout his vigil of the Long Watch. Brother Frostheart’s weapon of choice was a heavy bolter, but a very special one indeed. Frostheart’s weapon was created upon the Forge World of Tartarus Serial, a bastion of the Adeptus Mechanicus that fell to alien invasion at some point midway through M33. Very few examples of wargear created by the master weaponsmiths of Tartarus Serial exist, and it is believed that Brother Frostheart’s heavy bolter was the last remaining example of such a weapon hailing from that world. Sadly, Brother Frostheart’s weapon was lost with the Space Wolf himself, and another irreplaceable example of an ancient Standard Template Construct pattern was denied to mankind. With Brother Frostheart’s Tartarus Serial pattern heavy bolter gone, it is not the weapon itself that is hailed as a relic of its bearer, but the shell casings discarded across the blasted ground of the Andronicus Prime drop zone. When the battle site was scoured for any sign of Epistolary Sabazius and his companions in the aftermath of the defeat of the Darkling, hundreds of shell casings were recovered, later identified as coming from Brother Frostheart’s heavy bolter. In time, these items came to be regarded as small relics in themselves, tokens or charms of the memory of Brother Frostheart. To this day, the casings are utilised as symbols of honour granted to Battle-Brothers based at Watch Station Andronicus in recognition of some great deed fought against the unnamed things that lurk in the void and crave the doom of mankind. Around three hundred of the casings have been awarded over the millennia, and most of them have been returned upon the death of the recipient or upon his return to his parent Chapter. At least another three hundred more remain, held in a stasis-locked reliquary in the very core of the armouries of Watch Station Andronicus. Under normal circumstances, Frostheart’s Brass Tears function exactly like a Charm—see page 171 of the DEATHWATCH Core Rulebook—removing the Battle-Brother bearing one or more of them from the pool of characters when randomly determining the target of a negative event or circumstance. Furthermore, once per session, provided the Battle- Brother bearing Frostheart’s Brass Tears is filling a Defensive Role in an active Heroic Legacy, he can choose to ignore all damage and effects from any one attack against him. The Battle-Brother can choose to activate this ability as a Free Action, after the attack has been made, but before Damage is determined. When this ability is used, the attack is considered to have hit, but the Battle-Brother suffers no damage and no effect whatsoever.
+
+_Source: DW emperorschosen, p. 51_
+
 ## Gene Printer
 
 | Source | Page | Wt | Cost | Availability |
@@ -1493,6 +1522,22 @@ Whilst the red-dot laser sight can be invaluable for improving one’s aim, it c
 
 _Source: DH1 The Radical's Handbook, p. 158_
 
+## Holo-Clone
+
+| Source | Page | Special | Wt |
+|---|---|---|---|
+| DH1 The Lathe Worlds | 71 | † | 0.5 kg |
+
+### Description
+
+The Holo-Clone’s origins are a lingering Lathes mystery. Long ago, a work party of Lathesmasters discovered a cache of these ancient devices deep within one of Lathe-Het’s many subterranean vaults. Word of the discovery spread quickly, and the entire cache was sent to Forge Master Castellar as a gift. However, before the venerable Magos could receive them, they were stolen and whisked away from the planet, possibly an act of the radical Disciples of Thule. Holo-Clones still show up from time to time, and fetch a heavy price on the Calixian black market. A Holo-Clone creates a duplicate image of the user, and is used to fool attackers into thinking that the user is in two places at once. Anyone using a Holo-Clone gains a +30 bonus to all Dodge and Parry Tests that he is called to make for as long as the device is active. Attackers who pass a Very Hard (–30) Perception Test as a Half Action before making their attack can identify the holographic image, negating this bonus for that Round. Holo-Clones have enough power to last for 1d10+6 minutes, and take 1d5 hours to recharge. Each is small enough to be clipped on a belt, or worn about the neck.
+
+_Source: DH1 The Lathe Worlds, p. 70_
+
+### Table notes
+
+- †See item entry for additional rules. (DH1 The Lathe Worlds, p. 71)
+
 ## Holo-Projector
 
 | Source | Page | Wt | Cost | Availability |
@@ -1613,7 +1658,7 @@ _Source: DH1 The Inquisitor's Handbook, p. 183_
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
-| DH1 The Lathe Worlds | 59 | +0 5 k .g | 200 | Extremey are l R |
+| DH1 The Lathe Worlds | 59 | +0.5 kg | 200 | Extremely Rare |
 | OW Shield of Humanity | 126 | +0.5 kg | — | Extremely Rare |
 
 ### Description
@@ -1733,7 +1778,7 @@ _No description in source._
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 67 | 300 | Ad eptus Mechanicus |
+| DH1 The Lathe Worlds | 67 | 300 | Adeptus Mechanicus |
 
 ### Description
 
@@ -2137,15 +2182,17 @@ _Source: DH1 Blood of Martyrs, p. 125_
 
 _No description in source._
 
-## Perinetus-Patt ern Servo-Ha rness
+## Perinetus-Pattern Servo-Harness
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 67 | 1,500 Ad | eptus Mechanicus |
+| DH1 The Lathe Worlds | 67 | 1,500 | Adeptus Mechanicus |
 
 ### Description
 
-_No description in source._
+As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus- Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity. At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity. A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus- Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo- Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.
+
+_Source: DH1 The Lathe Worlds, p. 67_
 
 ## Personal Grooming Kit
 
@@ -2264,6 +2311,22 @@ _No description in source._
 
 _No description in source._
 
+## Psybernetics
+
+| Source | Page | Special | Wt |
+|---|---|---|---|
+| DH1 The Lathe Worlds | 71 | † | N/A |
+
+### Description
+
+Throughout the ages, many Tech-Priests have studied humanity’s disturbing ability to harness the Warp. Most of these studies have been conducted with a biological slant, as the Tech-Priests search for the root-causes of the mutations that grant these gifts. Some Tech-Priests have taken a different tact, looking for technologies that can harness the power of the Warp and, if implanted like a regular cybernetic, give the user psychic powers. Research into these “psybernetics” was deemed high tech-heresy millennia ago; within the Calixis Sector, any attempt to revive this technology is met with harsh sanctions from the Lords Dragon and the Inquisition. Nevertheless, this hasn’t stopped some radical Tech-Priests on remote and hidden research installations across the Lathe Worlds from attempting to comprehend such mysteries. Psybernetics are implanted within the user’s head, and follow the standard rules for cybernetic implantation (see page 153 of the DARK HERESY Core Rulebook). Once implanted, the user gains 2d10 Insanity and 1d10 Corruption Points as the ability to access the raw power of the Warp floods their psyche. Assuming he is not driven insane, the user automatically gains a Psy-Rating equal to half his Willpower Bonus (rounded up) and one randomly generated Minor Psychic Power for every point of Psy-Rating. He gains a new, randomly generated Minor Psychic Power every time his Psy-Rating increases, but cannot take Discipline Powers. Psybernetics are extremely heretical devices, and unauthorised possession is a highly dangerous affair. (!
+
+_Source: DH1 The Lathe Worlds, p. 71_
+
+### Table notes
+
+- †See item entry for additional rules. (DH1 The Lathe Worlds, p. 71)
+
 ## Pulse Accelerator
 
 | Source | Page | Wt | Availability |
@@ -2316,7 +2379,7 @@ _Source: RT intothestorm, p. 146_
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 69 | 4,500 | Sc arce |
+| DH1 The Lathe Worlds | 69 | 4,500 | Scarce |
 
 ### Description
 
@@ -2333,18 +2396,6 @@ _No description in source._
 Many of those who turn their backs on the False Emperor gather strength from the more attentive powers in the Warp. To call on such fickle beings often requires ceremonies that frequently require materials often difficult to find in many situations. These portable kits contain a plethora of useful exotic and profane items, such as carving knives, dried blood, skin parchment, and other blasphemous supplies. A Ritual Kit grants +20 to Focus Power Tests requiring profane symbols or the like, and a +10 to any Test required as part of a Ritual.
 
 _Source: BC Tome of Excess, p. 41_
-
-## Rosarius
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 1 kg | Very Rare |
-
-### Description
-
-An almost universally recognised symbol of the authority of the Adeptus Ministorum, the Rosarius is a potent icon borne by the favoured agents of the Ecclesiarchy. Usually worn prominently at the neck or waist on a chain, a simple cord, or a string of prayer beads, the Rosarius garners the wearer immediate respect and fear from those who live by the Imperial Creed and strike terror into the hearts of those who defy it. A Rosarius has an inbuilt Force Field with a Protection Rating of 45 (see Force Fields on page 90). Displaying a Rosarius provides the wearer with a +10 bonus on all Interaction Skill Tests with followers of the Imperial Creed (whether they are true believers or simply fear its power and authority).
-
-_Source: RT faithandcoin, p. 96_
 
 ## Runes of Warding
 
@@ -2406,6 +2457,18 @@ Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which han
 
 _Source: RT faithandcoin, p. 96_
 
+## Scatter-Caster
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Lathe Worlds | 66 | 10 kg | 450 | Rare |
+
+### Description
+
+The Scatter-Caster is an exceptionally heretical device, that the Tech-Priests of the Lathe Worlds despise for the way it disrupts their control over servitors and Servo-Skulls. Also known as binary bombs or cant grenades throughout the low echelons of Enginseers, these heavy generators pump out discordant frequencies, lingua technis gibberish, and invalid scrapcode, blanketing a wide area in disruptive white noise that sounds like static to most people, but is unbearable to those of the Mechanicum. A Scatter-Caster has a range of 25 metres, and anyone with Mechanicus Implants suffers a –10 to all Tests whilst they remain within this area. Giving orders to servitors, Servo-Skulls and other familiars becomes next to impossible, imposing a –50 penalty to all Tests to control them. Good Quality scatter-casters have a range of 50 metres, and Best- Quality scatter-casters have a range of 100 metres.
+
+_Source: DH1 The Lathe Worlds, p. 66_
+
 ## Scroll of Unutterable Names
 
 | Source | Page | Wt | Availability |
@@ -2456,7 +2519,7 @@ _Source: DH1 Ascension, p. 147_
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 67 | 600 | Ad eptus Mechanicus |
+| DH1 The Lathe Worlds | 67 | 600 | Adeptus Mechanicus |
 | OW Shield of Humanity | 132 | — | Very Rare |
 
 ### Description
@@ -2614,7 +2677,7 @@ _Source: RT intothestorm, p. 146_
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Lathe Worlds | 69 | 25,000 | Ex tremely Rare |
+| DH1 The Lathe Worlds | 69 | 25,000 | Extremely Rare |
 
 ### Description
 
@@ -3133,6 +3196,20 @@ This item of wargear appears as a matte-black bodyglove, specially fitted for th
 
 _Source: DH1 Ascension, p. 148_
 
+## Vision Cowl
+
+| Source | Page | Special | Wt |
+|---|---|---|---|
+| DH1 The Lathe Worlds | 71 | † | 3 kg |
+
+### Description
+
+_No description in source._
+
+### Table notes
+
+- †See item entry for additional rules. (DH1 The Lathe Worlds, p. 71)
+
 ## Void Abacus
 
 | Source | Page | Wt | Availability |
@@ -3294,11 +3371,9 @@ _No description in source._
 
 ### Description
 
-_No description in source._
+Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.
 
-### Category notes
-
-**Tool Kit** (DH1 The Inquisitor's Handbook, p. 184): A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well.
+_Source: DH1 The Inquisitor's Handbook, p. 184_
 
 ## Weapon/Gear Storage
 
@@ -3308,7 +3383,7 @@ _No description in source._
 
 ### Description
 
-A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items. Weapon Maintenance Kit Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.
+A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 

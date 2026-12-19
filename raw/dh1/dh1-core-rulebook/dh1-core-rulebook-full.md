@@ -1379,7 +1379,9 @@ With your basic information in place and recorded, it is time to spend your star
 
 ## QUICK PLAY CHARACTERS
 
-If you want to dive straight into the action, here are some starting Advance, Skill and Talent packages you can use, each worth 400 xp. Adept
+If you want to dive straight into the action, here are some starting Advance, Skill and Talent packages you can use, each worth 400 xp.
+
+#### Adept
 
 Intelligence Advance Simple (+5) 100 Drive (Ground Vehicle) 100 Common Lore (Administratum) 100 Sound Constitution 100 Arbitrator
 
@@ -5919,7 +5921,9 @@ Drake has the True Grit talent and is shot for 12 points of Damage. He has a TB 
 
 Choose any one of your Skills. You gain a +10 bonus to Tests when using this Skill.
 
-#### . Two-Weapon Wielder
+.
+
+#### Two-Weapon Wielder
 
 Prerequisites: Intelligence 30.
 
@@ -13502,7 +13506,9 @@ Soldevan’s beliefs run deeper than he would ever admit. He believes that the w
 
 Inquisitor Vownus Kaede is a noted scholar, philosopher and an optimist. He is also a skilled swordsman, irreverent scoundrel and a self-righteous reprobate. Named after the rogue hero of Catuldynus’s epic verse allegory The Once-Pure Hive, Kaede has spent most of his life living up to his namesake’s legacy. Originating somewhere, “East of Sol and West of Macragge”, Kaede signed on with a free captain at a young age and has never looked back. The details of his elevation to Inquisitor status are hazy and change every time he tells the story. The only point that remains consistent is that he was once a member of the Ordo Xenos, before finding his true calling as a Witch Hunter. Regardless of his chequered past, Inquisitor Kaede has been a respected member of the cabal for over a decade.
 
-Though he is nominally of Puritan leanings, Kaede is a skilled psyker who fanatically believes in the psychic future of the human race and is willing to casually commit almost any atrocity in order to safeguard it. He and the martially inclined acolyte bands he employs spend a great deal of time travelling between Calixis’s subsectors chasing down rumours of hidden witches. Kaede absolutely detests Rykehuss’s methods and takes a great deal of pleasure in spiriting promising young psykers out from under the Witch Finder’s pogroms. Inquisitor Kaede appears exactly the way Imperium citizens picture a Witch Hunter. From his wide-brimmed hat, to his Inferno Pistol, to the ancient short-bladed force sword named “Slight Jest” that he bears at his side, there is no mistaking his appearance and what it implies, which is exactly what Kaede wishes. To Kaede, the Tyrant Star prophecy is a delicious mystery to be unlocked. Inquisitor Al-Subaai, Ordo Xenos
+Though he is nominally of Puritan leanings, Kaede is a skilled psyker who fanatically believes in the psychic future of the human race and is willing to casually commit almost any atrocity in order to safeguard it. He and the martially inclined acolyte bands he employs spend a great deal of time travelling between Calixis’s subsectors chasing down rumours of hidden witches. Kaede absolutely detests Rykehuss’s methods and takes a great deal of pleasure in spiriting promising young psykers out from under the Witch Finder’s pogroms. Inquisitor Kaede appears exactly the way Imperium citizens picture a Witch Hunter. From his wide-brimmed hat, to his Inferno Pistol, to the ancient short-bladed force sword named “Slight Jest” that he bears at his side, there is no mistaking his appearance and what it implies, which is exactly what Kaede wishes. To Kaede, the Tyrant Star prophecy is a delicious mystery to be unlocked.
+
+#### Inquisitor Al-Subaai, Ordo Xenos
 
 Recently elevated to Inquisitor status after serving as an Interrogator in the service of Inquisitor Van Vuygens. While Van Vuygens combs the very edge of Imperial space for alien civilisations, Al-Subaai’s role is to search for alien influence in the populated worlds of the sector. Probably the youngest Inquisitor in the cabal, Al-Subaai is deeply pious, and he looks it, usually attending gatherings in a monastic habit worn over sturdy, practical carapace armour.
 
@@ -14258,7 +14264,9 @@ When the most privileged go bad, they go very bad indeed. With money and influen
 
 #### WS BS S T Ag Int Per WP Fel 25 25 30 30 30 35 30 35 35
 
-Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int), Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (any one). Talents: Melee Weapon Training (Power, Primitive, Shock), Pistol Training (Las, SP), Quick Draw, Street Fighting. Armour: Mesh combat cloak (Arms 4, Body 4). Weapons: Knife (3m, 1d5+2 R; Primitive), compact stub automatic (15m, S/3/–; 1d10+2 I; Pen 0; Clip 4; Reload Full), compact laspistol (15m, S/–/–; 1d10+1 E; Shots 15; Reload Full; Reliable), power sword (1d10+8 E; Pen 6; Balanced, Power Field). Gear: High-fashion clothes, jewellery worth 1d5×10 Throne Gelt, 3d10 Throne Gelt. Threat Rating: Hereticus Minima. Enforcer
+Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Blather (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int), Gamble (Int), Interrogation (WP), Literacy (Int), Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (any one). Talents: Melee Weapon Training (Power, Primitive, Shock), Pistol Training (Las, SP), Quick Draw, Street Fighting. Armour: Mesh combat cloak (Arms 4, Body 4). Weapons: Knife (3m, 1d5+2 R; Primitive), compact stub automatic (15m, S/3/–; 1d10+2 I; Pen 0; Clip 4; Reload Full), compact laspistol (15m, S/–/–; 1d10+1 E; Shots 15; Reload Full; Reliable), power sword (1d10+8 E; Pen 6; Balanced, Power Field). Gear: High-fashion clothes, jewellery worth 1d5×10 Throne Gelt, 3d10 Throne Gelt. Threat Rating: Hereticus Minima.
+
+#### Enforcer
 
 While the Adeptus Arbites are the vigilant guardians of Imperial law, everyday policing and enforcement of local laws falls to a planet’s own security forces. Variously called chasteners, prefects, watchmen or any other number of local titles on different worlds, such security forces are most commonly referred to as enforcers.
 

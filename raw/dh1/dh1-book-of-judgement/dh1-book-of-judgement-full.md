@@ -233,7 +233,9 @@ Calixian Underworld
 
 he Imperium of Man encompasses millions of worlds and countless souls. Planets entirely dedicated to agriculture deliver their crops to feed and fuel industrial worlds covered in bustling manufactorums and huge forge-complexes that pierce the atmosphere. The workers of the factories spend their entire lives constructing weapons of war—ammunition, guns, armour, tanks, and ships-that are in turn shipped to fortress worlds and the mighty f leets and armies of the Imperium, that they may defend the Emperor’s domain from its many enemies. One of the Imperium’s most plentiful resources is people. For most, their assigned task is to dig, hammer, operate some form of machinery, or otherwise toil to build, grow, or mend. Some are employed in the impossible, endless, gargantuan bureaucratic effort to record, collate and codify—for every transaction must be recorded and f iled, the correct tithe calculated and collected. Some are press-ganged into the crews of city-sized space vessels, destined to spend their days sweating and straining in some dank engine deck without ever seeing the stars. Many more are recruited into the regimen of the Imperial Guard, subjected to a short but harsh training regime before deployment to one of the thousands of deadly war zones where life expectancy is measured in hours and minutes. Yet for all its vast complexity and power, the Imperium’s million worlds are like specks of dust in the sea of stars that make up the galaxy. And it is not a calm sea. Raging Warpstorms tear ships apart as they attempt to traverse the void, or toss them wildly off course across the stars or even through time. Merciless foes assault the bastions of Mankind from all sides-brutal Orks that exist only to fight and conquer, insidious Eldar who would use and enslave humanity for their own ends, rapacious Tyranids that consume whole planets as their swarms spread, and even bitter traitors who strive only to tear down the Imperium from within. For an individual planet in the encroaching darkness, the Imperium may well seem a distant, abstract concept, whose existence must be taken on trust rather than evidence. An isolated outpost world might go years, decades, or even generations without receiving any communication or visit. Those ships that do arrive come for the tithes, paid in produce or people, and rarely offer anything in return. If aid is requested, military or otherwise, it may take years or never come at all. The Emperor himself is a distant myth, a halfforgotten deity whose worship has become diluted, twisted, and meaningless. And it follows that the Emperor’s law may seem like a harsh constraint with no real reason or authority. On such a world, the only evidence of the Imperium’s authority, if not the Imperium’s very existence, are the Adeptus Arbites. The stern, unshakeable men and women of this organisation serve as a stark reminder of the Emperor’s laws and the duties of every
 
-Imperial citizen. One glance at the stalwart shape of an Arbites’ armoured Precinct Fortress looming over the other buildings is enough to keep all but the most hardened criminal, rebellious activist, and heretical cultist from stepping out of line. Arbitrators
+Imperial citizen. One glance at the stalwart shape of an Arbites’ armoured Precinct Fortress looming over the other buildings is enough to keep all but the most hardened criminal, rebellious activist, and heretical cultist from stepping out of line.
+
+#### Arbitrators
 
 “By the Authority of Lord Marshal Goreman, Inquisitor Larker, you are hereby bound by law and ordered to stand down.”
 
@@ -795,7 +797,9 @@ the Acolytes of an Imperial Inquisitor form a trusted and capable cadre to be us
 
 #### TALENT: PACK HUNTER
 
-By relaying sensory data from multiple cybermastiffs to one another, the Handler is able to combine their efforts into a single hunting party far more capable than any individual within the group. For every cybermastiff controlled by the Handler participating in the hunt, the Handler receives a +10 bonus to Tracking Tests. In addition, he may gain bonuses from Heightened Senses talents or applicable gear possessed by one of his controlled hounds. TALENT: WOLF PACK TACTICS
+By relaying sensory data from multiple cybermastiffs to one another, the Handler is able to combine their efforts into a single hunting party far more capable than any individual within the group. For every cybermastiff controlled by the Handler participating in the hunt, the Handler receives a +10 bonus to Tracking Tests. In addition, he may gain bonuses from Heightened Senses talents or applicable gear possessed by one of his controlled hounds.
+
+#### TALENT: WOLF PACK TACTICS
 
 Some Cyber-mastiff Handlers are adept at working alongside their charges, even in the thick of battle. These front-line Handlers often fight beside their hounds as trusted and familiar allies. When ganging up on an opponent with his cyber-mastiff, a Cybermastiff Handler imposes a -20 penalty to all Dodge or Parry Skill Tests made by his target.
 
@@ -937,7 +941,9 @@ Verispex Adept Advances
 
 #### talent: unparalleled proFiCienCy
 
-The Adept has spent years studying a single subject, and knows minutia that would baff le even other scholars. So skilled is the Verispex Adepts at memorization of facts that he adds half his Unaugmented Intelligence Bonus (rounding up) to the Degrees of Success of any successful Scholastic Lore Test. talent: seen this BeFore
+The Adept has spent years studying a single subject, and knows minutia that would baff le even other scholars. So skilled is the Verispex Adepts at memorization of facts that he adds half his Unaugmented Intelligence Bonus (rounding up) to the Degrees of Success of any successful Scholastic Lore Test.
+
+#### talent: seen this BeFore
 
 The Adept has witnessed so many crime scenes that he begins to quickly identify. The Adept may make an Intelligence Test in place of any skill Test with the Investigation skill descriptor.
 

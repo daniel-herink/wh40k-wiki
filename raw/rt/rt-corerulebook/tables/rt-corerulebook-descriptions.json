@@ -1933,11 +1933,15 @@
   {
    "table": 16,
    "row": 17,
-   "name": "Plasma aseavy Fl k (h )",
+   "name": "Plasma Flask (heavy)",
    "kind": "gear",
    "table_page": 136,
    "section": null,
-   "match": null
+   "match": "pattern-base",
+   "page": 137,
+   "heading": "Plasma flask",
+   "text": "Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.",
+   "chars": 265
   },
   {
    "table": 16,

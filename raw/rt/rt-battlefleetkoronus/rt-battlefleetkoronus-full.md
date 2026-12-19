@@ -133,7 +133,9 @@ Torpedoes • ATTAck crAfT • NovA cANNoNs • compoNeNT crAfTsmANship • New 
 
 – Lieutenant Anshal Garott, Master of Ordnance aboard the Dictator-class cruiser Shadow of Wrath T
 
-he Imperium of Man has waged war amongst the stars for over a hundred centuries against countless and diverse foes. Across those millennia of warfare, uncountable masses of munitions have been expended in the pursuit of total human dominance of the galaxy. In victory and in defeat, this age of war has left its mark upon ancient ships, leaving scars upon the proud vessels of the Imperial Navy and wracking their machine spirits with bitter dreams. Thus, each vessel within the Imperial Navy is unique, distinguished not only by the vagaries of class and construction and the individual Components that fill their hulls and give them function, but by the damage they have endured and had repaired, and by the experiences they have faced under the command of countless generations of crew. This chapter provides the means to make such unique vessels, starting with new rules for weapon systems not included in the Rogue TRadeR core rulebook—such as torpedoes, launch bays and the deadly Nova cannon— followed by an array of new hulls, new Components both essential and supplemental, and additional rules detailing the installation and craftsmanship of starship Components of all kinds. Torpedoes
+he Imperium of Man has waged war amongst the stars for over a hundred centuries against countless and diverse foes. Across those millennia of warfare, uncountable masses of munitions have been expended in the pursuit of total human dominance of the galaxy. In victory and in defeat, this age of war has left its mark upon ancient ships, leaving scars upon the proud vessels of the Imperial Navy and wracking their machine spirits with bitter dreams. Thus, each vessel within the Imperial Navy is unique, distinguished not only by the vagaries of class and construction and the individual Components that fill their hulls and give them function, but by the damage they have endured and had repaired, and by the experiences they have faced under the command of countless generations of crew. This chapter provides the means to make such unique vessels, starting with new rules for weapon systems not included in the Rogue TRadeR core rulebook—such as torpedoes, launch bays and the deadly Nova cannon— followed by an array of new hulls, new Components both essential and supplemental, and additional rules detailing the installation and craftsmanship of starship Components of all kinds.
+
+#### Torpedoes
 
 “...the torpedo salvo plunged towards the Bale Childer, and in a moment what had been a tight formation of warships dissolved into a panicked mass, each ship evading as best it could.”
 
@@ -649,7 +651,9 @@ Dimensions: 3.8 km long, 0.5 km abeam at fins approx. Mass: 22 megatonnes approx
 
 Defiant-class Light Cruiser
 
-still remain in service with “Battlefleet Koronus.” A few of these craft have made it into the hands of some richer Rogue Trader dynasties, where they are often utilised as a versatile “second ship,” a supplementary support vessel used to fill gaps in the capabilities of the Trader’s primary flagship. Speed: 6 Manoeuvrability: +12 Detection: +15 Hull Integrity: 60 Armour: 20 Turret Rating: 2 Space: 55 SP: 58 Weapon Capacity: 1 Port, 1 Starboard, 1 Prow (of these slots, 1 port and 1 starboard slot pre-equipped with components) Carrier: The Defiant-class light cruiser comes pre-equipped with two Jovian-class Launch Bay Components, which may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide one Power to each launch bay Component (two in total). FrigaTe huLLs
+still remain in service with “Battlefleet Koronus.” A few of these craft have made it into the hands of some richer Rogue Trader dynasties, where they are often utilised as a versatile “second ship,” a supplementary support vessel used to fill gaps in the capabilities of the Trader’s primary flagship. Speed: 6 Manoeuvrability: +12 Detection: +15 Hull Integrity: 60 Armour: 20 Turret Rating: 2 Space: 55 SP: 58 Weapon Capacity: 1 Port, 1 Starboard, 1 Prow (of these slots, 1 port and 1 starboard slot pre-equipped with components) Carrier: The Defiant-class light cruiser comes pre-equipped with two Jovian-class Launch Bay Components, which may not be removed. The hull’s space has already been reduced to account for this; however, when the ship is constructed it must be able to provide one Power to each launch bay Component (two in total).
+
+#### FrigaTe huLLs
 
 Often overlooked as insignificant by technocratic senior officers obsessed with the raw firepower of true battleships
 
@@ -2885,7 +2889,9 @@ SquadronS • nPC StarShiPS • MuStering the Fleet • Waging War • ground Wa
 
 tarship combat is often a complex affair, involving several vessels. While the players may have little trouble commanding their starship, they have only one vessel to command between them. This is not true for the GM, who may have squadrons of frigates and raiders to contend with. This is true for any combat—the more numerous the NPCs, the less attention the GM can devote to each NPC and the less attention the GM can devote to the players. Within this section there are a number of optional rules, along with some advice, which GMs can use in order to speed up running starship combats, by simplifying how NPC vessels work compared to the necessarily more complex vessels controlled by the players.
 
-As already mentioned, the rules in this section are entirely optional; using them is entirely a matter of a GMs individual discretion. In some cases, where there are only a small number of NPC vessels, or where the additional detail is desirable, it may be preferable to use the normal rules from the rulebook. Squadrons
+As already mentioned, the rules in this section are entirely optional; using them is entirely a matter of a GMs individual discretion. In some cases, where there are only a small number of NPC vessels, or where the additional detail is desirable, it may be preferable to use the normal rules from the rulebook.
+
+#### Squadrons
 
 “Sabre squadron, this is Sabre actual; all ahead full.”
 
@@ -3149,7 +3155,9 @@ Sometimes it is more profitable to supply a war than it is to fight it. War prof
 
 <!-- page 122 -->
 
-Rogue Traders are adept at war profiteering. They are well placed to buy commodities low, ship them to willing war zones, and sell them for a tidy profit to all comers. In fact, the business of making war a business is many a dynasties’ core dealings. Ground Wars
+Rogue Traders are adept at war profiteering. They are well placed to buy commodities low, ship them to willing war zones, and sell them for a tidy profit to all comers. In fact, the business of making war a business is many a dynasties’ core dealings.
+
+#### Ground Wars
 
 “We, the unwilling, led by the unknowing, are doing the impossible for the ungrateful. We have done so much for so long with so little, that we are now qualified to do anything with nothing.”
 
@@ -3299,7 +3307,9 @@ craft or drop pods to ferry everything from orbit to the surface. Once on the su
 
 <!-- page 129 -->
 
-Endeavours, see InTo The sToRm. This allows the GM to create any appropriate complications that he sees fit, which may pave the way for other adventures or problems within the endeavour. For more information about war and background endeavours, see the Warfare Endeavours section on page 137. Dogs of War
+Endeavours, see InTo The sToRm. This allows the GM to create any appropriate complications that he sees fit, which may pave the way for other adventures or problems within the endeavour. For more information about war and background endeavours, see the Warfare Endeavours section on page 137.
+
+#### Dogs of War
 
 “To war, to death, and to the God-Emperor!”
 

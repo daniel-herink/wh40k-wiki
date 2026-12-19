@@ -24,15 +24,11 @@ sources:
 
 ## Description
 
-While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons and can defend entire vehicles or installations. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion, and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements, and are so large they cannot be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Tests requiring stealth to succeed. It also does not defend against ranged attacks made within 1 metre or attacks in melee. Gear “Strip the bodies. It amuses me to use their own devices against them.” – Khol the Despoiler I t takes more than just weapons to maintain the struggle against the dominating might of the corrupt Imperium; a Heretic hoping to live to fight another day needs a wide range of equipment, accessories, and other devices to not only pull off successful missions but also keep out of the attention of local Enforcers, Inquisitors, and other lackey agents. From prosaic items such as backpacks and chronos to the rarefied like null rods and grav chutes, everything has a place in the Long War that will one day see a throne emptied of its corpse-god.
+While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons and can defend entire vehicles or installations. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion, and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements, and are so large they cannot be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Tests requiring stealth to succeed. It also does not defend against ranged attacks made within 1 metre or attacks in melee.
 
 _Source: BC Core Rulebook, p. 180 (described under “Power Field”)_
 
-### Only War
-
-While most field devices are small enough to be easily disguised or concealed, power fields, though highly effective, are also the most obtrusive and overt. The smallest are heavy backpack-sized affairs, while larger models are the size of sentry weapons. The force wall they project can deflect away the strongest of attacks, but sustained use drains energy very quickly. Personal units can only be active for an hour before depletion and are so large that users are automatically Encumbered. Larger units can protect entire vehicles or emplacements and are too big to be carried. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth Tests. It also does not defend against ranged attacks made within 1 metre or attacks in melee.
-
-_Source: OW Core Rulebook, p. 197_
+Same text in: OW Core Rulebook p. 197.
 
 ### Dark Heresy (2nd ed.)
 

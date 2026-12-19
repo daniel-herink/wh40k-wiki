@@ -1,8 +1,8 @@
 {
  "slug": "rt-thegamemasterskit-sourcebook",
  "pages": 33,
- "chars": 110843,
- "avg_chars": 3358,
+ "chars": 110849,
+ "avg_chars": 3359,
  "empty_pages": [
   1,
   23,
@@ -17,6 +17,6 @@
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0088,
- "seconds": 7.7,
+ "seconds": 1.9,
  "error": null
 }

@@ -1,6 +1,6 @@
 ---
-title: "Sk ul l Helm"
-slug: sk-ul-l-helm
+title: "Skull Helm"
+slug: skull-helm
 type: armour
 created: 2026-12-18
 updated: 2026-12-18
@@ -10,13 +10,13 @@ sources:
   - "dw/dw-ritesofbattle p148"
 ---
 
-# Sk ul l Helm
+# Skull Helm
 
 ## Stats by game line
 
 | Source | Page | Locations | AP | Wt | Req | Renown |
 |---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | He ad | 9 | 4 kg | N/A | — |
+| DW ritesofbattle | 148 | Head | 9 | 4 kg | N/A | — |
 
 ## Description
 

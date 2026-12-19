@@ -1,5 +1,321 @@
 {
  "slug": "dw-honourthechapter",
  "line": "dw",
- "descriptions": []
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Anmael’s Reach",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Candau’s Doom",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Death of Steel",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Gate Maker (Boltgun) †",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 4,
+   "name": "Gate Maker (Melta) †",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 5,
+   "name": "Light of Castigation",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 6,
+   "name": "Linebreaker",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 7,
+   "name": "Radiant Arrow",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 8,
+   "name": "Silent Cry",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 9,
+   "name": "The Torch of theVigil",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "The Black Sword (One-handed)",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "The Black Sword (Two-handed)",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 2,
+   "name": "Chimeric Talons",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 3,
+   "name": "Eternal Vigilance",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 4,
+   "name": "The Everburning Brand",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 5,
+   "name": "Gauntlet of Sabatine",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 6,
+   "name": "The Hand of Retribution",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 7,
+   "name": "Lorgar’s Bane",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 8,
+   "name": "Lucian’s Rod",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 9,
+   "name": "Memor Nihilis",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 10,
+   "name": "Primarch’s Edge",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 11,
+   "name": "Red Dawn",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 12,
+   "name": "Redemption’s Lament",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 13,
+   "name": "Remembrance",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 14,
+   "name": "Scipio’s Regret",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 15,
+   "name": "The Scyphus Vitae",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 16,
+   "name": "Tears of the Scorpion",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 17,
+   "name": "Unmaker’s Touch",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 18,
+   "name": "Victory’s Price",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 19,
+   "name": "Weight of Duty",
+   "kind": "weapon-ranged",
+   "table_page": 135,
+   "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "The Armour of Faith",
+   "kind": "armour",
+   "table_page": 136,
+   "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Descent into Flames",
+   "kind": "armour",
+   "table_page": 136,
+   "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Fury Unrelenting",
+   "kind": "armour",
+   "table_page": 136,
+   "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Pinions of Ascanius",
+   "kind": "armour",
+   "table_page": 136,
+   "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "Shadow Mantle",
+   "kind": "armour",
+   "table_page": 136,
+   "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+   "match": null
+  }
+ ]
 }

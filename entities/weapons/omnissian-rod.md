@@ -27,4 +27,4 @@ _Source: DH1 The Lathe Worlds, p. 65_
 
 ## Table notes
 
-- ††This weapon can al so be used as a Phased Plasma Riﬂe in Ranged comba t. (DH1 The Lathe Worlds, p. 65)
+- ††This weapon can also be used as a Phased Plasma Riﬂe in Ranged combat. (DH1 The Lathe Worlds, p. 65)

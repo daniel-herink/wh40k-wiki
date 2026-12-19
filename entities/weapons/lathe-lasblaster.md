@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Basic | 80 m | S/–/4 | 1d10+5 E | 8 | N/A | N/A | Tearing | 6 kg | 950 | Extremely Rare |
+| DH1 The Lathe Worlds | 61 | Basic | 80m | S/–/4 | 1d10+5 E | 8 | N/A | N/A | Tearing | 6 kg | 950 | Extremely Rare |
 
 ## Description
 

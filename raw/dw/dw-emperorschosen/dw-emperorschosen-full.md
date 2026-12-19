@@ -461,15 +461,18 @@ This mighty weapon lies upon the high altar of the Chapel of Balthazar on Watch 
 
 <!-- page 35 -->
 
-Na me Locations Covered AP Wt Req Renown
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Ma ntle of the Silver Lion All 8/10 125kg 75 He ro
+| Name | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| Mantle of the Silver Lion | All | 8/10 | 125kg | 75 | Hero |
 
-Table 2–2: Weapons of the First Martyr
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Name Class Dmg Pen Special Wt Req Reno wn
-
-Power field, Concussive, Ha mm er of Balthazar Melee 2d10+7 E 9 19kg 65 Hero Unwieldy, Special
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| **Table 2–2: Weapons of the First Martyr** |  |  |  |  |  |  |  |
+| Hammer of Balthazar | Melee | 2d10+7 E | 9 | Power field, Concussive, Unwieldy, Special | 19kg | 65 | Hero |
 
 himself before his body was almost ripped in twain at the height of that campaign. It was the first weapon he took up when the Apothecaries declared him fit once more to serve, and with it he struck down foes too numerous to list. It is said that the hammer is possessed of a fearsome anima and that its power field doubles in intensity when its bearer is facing truly awesome foes defeated by Ho’Tsun in the past. Over the centuries since the First Martyr was lost, the Hammer of Balthazar has attained a reputation as a mighty weapon and a potent relic, a living reminder of all that Ho’Tsun stood for and that which the Deathwatch continues to pursue. It is entrusted only to the most renowned of the Deathwatch’s heroes, who are responsible not just for employing it wisely, but for setting it down upon its resting place, its face polished so that it remains unsullied by the xenos blood it has spilled, while laying before the Aquila. That the Hammer of Balthazar should ever be lost would be a tragedy too dark to ponder, and so far, each Battle-Brother to take it up has returned it, even when that act was his last due to mortal wounds sustained in the defence of the Jericho Reach. The Hammer of Balthazar is a unique Astartes Thunder Hammer. The Hammer of Balthazar uses the profile listed on Table 2–2: Weapons of the First Martyr during normal circumstances. However, when the wielder of the Hammer of Balthazar is filling an Offensive Role in an active Heroic Legacy and is using the Hammer to make an attack against a xenos adversary, the Hammer of Balthazar gains a number of benefits. When used in such circumstances, the Damage and Penetration are each
 
@@ -567,15 +570,14 @@ The relic that hailed the mission to Sovereign, the Broken Spear remains an enig
 
 Tabl e 2–3: Weapons of Sovereign-Sigma
 
-Name Cl ass Range RoF Dmg Pen Clip Rld Special Wt Re q Renown
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-B roken Spear Power Fi eld, Melee – – 1d10+8 E 7 – – 8kg 65 Hero (Melee) Special
-
-Broken Spear Power Field, Thrown SBx3m S/–/– 1d10+8 E 7 – – 8kg 65 Hero (Thrown) Special
-
-Croz ius of Melee – – 1d10+9 E 7 – – Nolasco
-
-Gl aucus’s Heavy 150m –/–/8 1d10+14 X 7 60 Full Heavy Bo lter
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Broken Spear (Melee) | Melee | – | – | 1d10+8 E | 7 | – | – | Power Field, Special | 8kg | 65 | Hero |
+| Broken Spear (Thrown) | Thrown | SBx3m | S/–/– | 1d10+8 E | 7 | – | – | Power Field, Special | 8kg | 65 | Hero |
+| Crozius of Nolasco | Melee | – | – | 1d10+9 E | 7 | – | – | Balanced, Concussive, Power Field, Special | 12kg | 55 | Hero |
+| Glaucus’s Heavy Bolter | Heavy | 150m | –/–/8 | 1d10+14 X | 7 this incident, but years later was returned by an unnamed | 60 | Full | Gyro-Stabilized, Tearing, Special | 68 | 55 | Hero |
 
 Table 2–4: Relics of Sovereign Sigma
 
@@ -591,15 +593,7 @@ attack with the Broken Spear loses the ability to pass through solid objects gra
 
 The Crozius Arcanum that Chaplain Nolasco carried into battle for his final mission was known to be an ancient weapon borne by numerous Chaplains before him. Strictly speaking, the Crozius belongs not to the Deathwatch but to the Chaplain’s parent Chapter—the Angels Sanguine, yet these sons of Sanguinius long ago granted the Deathwatch permission to retain it, so long as only those of their own bloodline would be allowed to bear it in the future. The reason for this stipulation was not forthcoming, but was not questioned, and Nolasco’s Crozius was interred within the Catacombs alongside the relics of the other members of Killteam Sovereign-Sigma. To date, the Crozius of Nolasco has been retrieved on only a handful of occasions, in each instance by a Chaplain of the Blood Angels or one of that Chapter’s Successors. The last time the Crozius was taken up, it was by a Deathwatch Chaplain originally of the Knights of Blood Chapter, only to be lost when he vanished somewhere in the vicinity of the Hadex Anomaly. The Crozius was thought lost following
 
-Balanced, Concussive, Power Field, Special
-
-12kg 55 Hero
-
-Gyro- Stabilized, Tearing, Special
-
-68 55 Hero
-
-this incident, but years later was returned by an unnamed Blackshield who served one vigil of the Long Watch before vanishing, himself, the unrecorded specifics of his Apocryphon Oath discharged. The Crozius of Nolasco is a unique Crozius Arcanum and as such can only be Requisitioned by Deathwatch Chaplains (see page 106 of the DEATHWATCH Supplement, RITES OF BATTLE). In addition, only members of the Blood Angels Chapter or one of their Successor Chapters may requisition this ancient weapon. This Crozius Arcanum draws its power from the rage and blood thirst of its wielder. When making an attack with the Crozius of Nolasco, the weapon gains a number of additional effects depending on how many levels of the Black Rage Primarch’s Curse the wielder is suffering. If the wielder is under the Level 1 effect, Bloodlust, the Crozius is treated as having the Tearing Quality. If the wielder is under the Level 2 effect, Close Quarters Killing, the Crozius is treated as having the Tearing and Proven (3) Qualities. If the wielder is under the Level 3 effect, Uncontrollable Thirst, the Crozius is treated as having the Tearing, Proven (3), and Felling (1) Qualities. In addition, whenever a Battle-Brother wielding the Crozius of Nolasco and filling a Defensive Role in an active Heroic Legacy is subject to Critical Damage, he temporarily gains one level of the Black Rage Primarch’s Curse. The Battle- Brother must still roll on the appropriate Critical Effect Table and note the result. The Battle-Brother wielding the Crozius of Nolasco may ignore the effects of the Critical Damage until the end of the Combat Encounter as determined by the Game Master. Levels of Black Rage gained from this effect of the Crozius of Nolasco are immediately lost at this time. Note that as these Levels of Primarch’s Curse are gained independently of the accumulation of Insanity Points, they do not progress the Battle-Brother down the Insanity Track and cannot cause the character to be removed from play, nor do they increase his Trauma Modifier. Those effects are still determined by the Battle-Brother’s accumulated Insanity Points.
+Blackshield who served one vigil of the Long Watch before vanishing, himself, the unrecorded specifics of his Apocryphon Oath discharged. The Crozius of Nolasco is a unique Crozius Arcanum and as such can only be Requisitioned by Deathwatch Chaplains (see page 106 of the DEATHWATCH Supplement, RITES OF BATTLE). In addition, only members of the Blood Angels Chapter or one of their Successor Chapters may requisition this ancient weapon. This Crozius Arcanum draws its power from the rage and blood thirst of its wielder. When making an attack with the Crozius of Nolasco, the weapon gains a number of additional effects depending on how many levels of the Black Rage Primarch’s Curse the wielder is suffering. If the wielder is under the Level 1 effect, Bloodlust, the Crozius is treated as having the Tearing Quality. If the wielder is under the Level 2 effect, Close Quarters Killing, the Crozius is treated as having the Tearing and Proven (3) Qualities. If the wielder is under the Level 3 effect, Uncontrollable Thirst, the Crozius is treated as having the Tearing, Proven (3), and Felling (1) Qualities. In addition, whenever a Battle-Brother wielding the Crozius of Nolasco and filling a Defensive Role in an active Heroic Legacy is subject to Critical Damage, he temporarily gains one level of the Black Rage Primarch’s Curse. The Battle- Brother must still roll on the appropriate Critical Effect Table and note the result. The Battle-Brother wielding the Crozius of Nolasco may ignore the effects of the Critical Damage until the end of the Combat Encounter as determined by the Game Master. Levels of Black Rage gained from this effect of the Crozius of Nolasco are immediately lost at this time. Note that as these Levels of Primarch’s Curse are gained independently of the accumulation of Insanity Points, they do not progress the Battle-Brother down the Insanity Track and cannot cause the character to be removed from play, nor do they increase his Trauma Modifier. Those effects are still determined by the Battle-Brother’s accumulated Insanity Points.
 
 <!-- page 43 -->
 
@@ -693,27 +687,22 @@ Like many Librarians, Epistolary Sabazius carried a force staff, as much a symbo
 
 Table 2–5: Relics of Andronicus Prime
 
-Name Wt Req Re nown
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Frostheart’s Brass Tears – 50 Hero
-
-Ta ble 2–6: Weapons of Andronicus Prime
+| Name | Wt | Req | Renown |
+|---|---|---|---|
+| Frostheart’s Brass Tears | – | 50 | Hero |
 
 however, the staff was found to be missing, and following an exhaustive search it was discovered in its original resting place, in the niche in its former owner’s cell. Since that time, the Serpent Staff of Sabazius has been carried into battle by numerous subsequent generations of Librarians. Several have fallen in battle while carrying it, and in at least three known instances the staff has somehow returned to its resting place even when its bearer’s body was unrecovered. The staff was even returned to the Exorcists Chapter itself at one time, yet a year later it was found back in its niche. As a result, the former cell of Epistolary Sabazius has been declared sacred ground, and it is maintained as a shrine to the fallen hero of the Scouring of Andronicus Prime. This curious Force Staff possesses a number of odd qualities. The first is the weapon’s refusal to be separated from the Librarian who has requisitioned it. During the mission for which the Serpent Staff of Sabazius has been requisitioned, should the Battle-Brother who requisitioned the weapon become separated from it, he can make an Easy (+10) Willpower Test as a Free Action. If successful, the Serpent Staff immediately appears in the hand of the Battle-Brother. Otherwise, even without a Willpower Test, the Serpent Staff returns to the Battle-Brother’s person after being separated for one hour. Similarly, an hour after the conclusion of the mission for which the relic was requisitioned, the Serpent Staff returns itself to its alcove in Epistolary Sabazius’ former cell. In addition, while the Librarian wielding the Serpent Staff fills an Offensive Role in an active Heroic Legacy, all damage dealt with his psychic powers count as having the Toxic Quality. The Toughness Test to resist the Toxic Damage suffers a –5 penalty per Psy Rating of the wielder, in addition to the usual penalty incurred by the damage dealt. Should the target fail this Toughness Test, the toxic attack deals 1d10 + an additional amount of damage equal to the wielder’s Psy Rating.
 
-Name Class Range RoF Dmg Pen Clip Rld Specia l Wt Req Renown
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Melee Balanced , – – 1d10+13 I 0 – – 5kg 55 Fame d (Force) Special
-
-Serpent Staff of Sabaz ius
-
-Wrathful Special, Basic 100m S/3/– 1d10+11 X 4 28 Full 18kg 60 Famed Au gment Tearing
-
-Orph an ed Bla de Me lee – – 1d10+7 E 7 – –
-
-Balanced, Powe r Field, Specia l
-
-4k g 65 He ro
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Table 2–6: Weapons of Andronicus Prime** |  |  |  |  |  |  |  |  |  |  |  |
+| Serpent Staff of Sabazius | Melee (Force) | – | – | 1d10+13 I | 0 | – | – | Balanced, Special | 5kg | 55 | Famed |
+| Wrathful Augment | Basic | 100m | S/3/– | 1d10+11 X | 4 | 28 | Full | Special, Tearing | 18kg | 60 | Famed |
+| Orphaned Blade | Melee | – | – | 1d10+7 E | 7 | – | – | Balanced, Power Field, Special | 4kg | 65 | Hero |
 
 <!-- page 50 -->
 
@@ -827,7 +816,7 @@ Table 2– 8: Weapons of the Fifteen of Midael
 
 | Name | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|
-| Na zartheth’s Talon | Melee | 1d10+7 E | 6 | Power Field, Special | 2kg | 35 | Famed |
+| Nazartheth’s Talon | Melee | 1d10+7 E | 6 | Power Field, Special | 2kg | 35 | Famed |
 
 #### THE MOURNFUL CLAVIS
 
@@ -845,8 +834,8 @@ Tabl e 2–9: Relics of the Fifteen of Midael
 
 | Name | Wt | Req | Renown |
 |---|---|---|---|
-| Detah Oa th of the Fiftee n | 1k g | 45 | Famed |
-| Borro’ s Final Sacrifice | 6kg | 40 | Distinguished |
+| Death Oath of the Fifteen | 1kg | 45 | Famed |
+| Borro’s Final Sacrifice | 6kg | 40 | Distinguished |
 
 #### BREACHER’S BANE
 
@@ -952,7 +941,7 @@ Tabl e 2–10 : Armour of the Martyred Hunters
 
 | Name | Locations | AP | Wt | Req | Renown |
 |---|---|---|---|---|---|
-| DefiledMantle of the Crusader | All | 8/10 | 150kg | 45 | Distinguished |
+| Defiled Mantle of the Crusader | All | 8/10 | 150kg | 45 | Distinguished |
 
 Tabl e 2– 11: Weapons of the Martyred Hunters
 

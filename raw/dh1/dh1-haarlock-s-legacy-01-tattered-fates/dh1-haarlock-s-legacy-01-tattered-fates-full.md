@@ -551,7 +551,9 @@ Drawn to Quaddis by the activities of Vulpa and the Beast House, Inquisitor Kark
 
 #### WS BS S T Ag
 
-### (10) Operator +10 — 50 40 20
+(10)
+
+#### Operator +10 — 50 40 20
 
 Move: 5/10/15/30 Wounds: 15 Traits: Machine (4), Unnatural Strength (x2). Arnour: None (All 4). Weapons: Loading claws (1d10+10 I, Unwieldy) When the Walker is destroyed, the character inside suffers 1d10 Explosive damage to his body location and is considered prone. The Walker’s power plant is too decrepit to operate for more than a few minutes, and it shuts down permanently after the battle here. It is obvious to any character with the Tech-Use skill that the Walker’s machine spirit is beyond repair. In addition, the Walker cannot fit through any of the passageways leading out of this area and must be left behind when the characters leave.
 

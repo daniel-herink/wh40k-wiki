@@ -2753,7 +2753,9 @@ One further detail marks the Chapter as unusual. While they appear to adhere clo
 
 ## STAR PHANTOMS
 
-Created during the so-called “Sentinel” Founding of early M38, the Star Phantoms were one of several Chapters whose mission was to take and hold various xenos-contested regions on the very borders of the Emperor’s domains. Many of the Chapter’s earliest campaigns were waged against now extinct xenos monstrosities, and the Star Phantoms frequently operated on their own and far from the support of other Imperial institutions. This situation is often cited as the main reason for the Chapter’s somewhat isolationist outlook, though others have advanced the notion that the cause is rooted in the Star Phantoms’ genetic heritage. Some suspect that the Star Phantoms were created from the gene-seed of the Dark Angels, which, if true, would be unusual, not only for not suffering any known mutations, but because the Dark Angels’ gene stock is rarely utilised for new Foundings. The Dark Angels themselves deny the lineage, while the Star Phantoms regard any such enquiries as impertinent. The Star Phantoms display a peculiarly idiosyncratic Chapter cult. The Chapter’s rites and traditions focus on death and martyrdom, the fallen being revered over and above the living. MINOTAURS CHARACTERS
+Created during the so-called “Sentinel” Founding of early M38, the Star Phantoms were one of several Chapters whose mission was to take and hold various xenos-contested regions on the very borders of the Emperor’s domains. Many of the Chapter’s earliest campaigns were waged against now extinct xenos monstrosities, and the Star Phantoms frequently operated on their own and far from the support of other Imperial institutions. This situation is often cited as the main reason for the Chapter’s somewhat isolationist outlook, though others have advanced the notion that the cause is rooted in the Star Phantoms’ genetic heritage. Some suspect that the Star Phantoms were created from the gene-seed of the Dark Angels, which, if true, would be unusual, not only for not suffering any known mutations, but because the Dark Angels’ gene stock is rarely utilised for new Foundings. The Dark Angels themselves deny the lineage, while the Star Phantoms regard any such enquiries as impertinent. The Star Phantoms display a peculiarly idiosyncratic Chapter cult. The Chapter’s rites and traditions focus on death and martyrdom, the fallen being revered over and above the living.
+
+#### MINOTAURS CHARACTERS
 
 Battle-Brothers drawn from the Minotaurs Chapter are created according to the Codex Battle-Brother rules presented on page 99. A Minotaurs Space Marine gains the following benefits: +5 Strength, +5 Toughness, +5 Willpower. Bonus Talent: Rival (all Adeptus Astartes not of the Minotaurs or Deathwatch), Enemy (all non-Adeptus Astartes Imperial bodies). MINOTAURS ADVENTURE SEED
 
@@ -3039,25 +3041,24 @@ Among the histories of Erioch is a curious tale regarding the blade cryptically 
 
 <!-- page 133 -->
 
-Name Class Range RoF Dmg Pen Cl ip Rld Special Wt Req Re nown Anma el’s Reach Basi c 11 0m S/4/– 1d10+11 X 5 60 2 Full Storm, Tearing, †† 26 50 Hero
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Accurate, Felling Ca ndau’s Doom Ba sic 120m S/–/– 1d10+10 E 6 100 3 Full 15 70 He ro (1), Razor Sha rp
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Anmael’s Reach | Basic | 110m | S/4/– | 1d10+11 X | 5 | 60 | 2 Full | Storm, Tearing, †† | 26 | 50 | Hero |
+| Candau’s Doom | Basic | 120m | S/–/– | 1d10+10 E | 6 | 100 | 3 Full | Accurate, Felling (1), Razor Sharp | 15 | 70 | Hero |
+| Death of Steel | Basic | 35m | S/–/– | 2d10+16 E | 14 | 6 | 2 Full | Blast (1), †† | 15 | 55 | Hero |
+| Gate Maker (Boltgun) † | Basic | 100m | S/3/– | 1d10+11 X | 4 | 28 | Full | Tearing | 25 | 40 | Hero |
+| Gate Maker (Melta) † | Basic | 30m | S/–/– | 2d10+16 E | 12 | 5 | 2 Full | Blast (3) | – | – | – |
+| Light of Castigation | Basic | 25m | S/–/– | 1d10+11 E | 4 | 6 | 2 Full | Flame, Sanctified, †† | 15 | 30 | Famed |
+| Linebreaker | Basic | 30m | S/2/– | 1d10+12 I | 6 | 18 | 2 Full | Felling (1), Scatter, †† | 12 | 30 | Famed |
+| Radiant Arrow | Basic | 120m | S/2/– | 1d10+14 E | 10 | 24 | 4 Full | Volatile, †† | 27 | 50 | Hero |
+| Silent Cry | Basic | 250m | S/–/– | 1d10+12 X | 5 | 24 | Full | Accurate, Felling (2), Razor Sharp, Tearing, †† | 17 | 50 | Hero |
+| The Torch of theVigil | Heavy | 35m | S/–/– | 1d10+14 E | 6 | 10 | 2 Full | Flame, †† | 65 | 40 | Famed |
 
-Death of Steel Basic 35m S/ –/– 2d10 +16 E 14 6 2 Full Blast (1), †† 15 55 Hero Gate Maker Basic 100m S/3/– 1d10+11 X 4 28 Full Tearing 25 40 He ro (Boltgun) †
+† Gate Maker is a single weapon which can be ﬁred in two different modes. It is Requisitioned and carried as a single item
 
-Gate Maker Ba sic 30m S/–/– 2d10+16 E 12 5 2 Full Blast (3) – – – (Melta) †
-
-Light of Ba sic 25m S/–/– 1d10+11 E 4 6 2 Full Flame, Sanctified, †† 15 30 Fame d Castigation
-
-Linebreake r Basic 30m S/2/– 1d10+12 I 6 18 2 Full Felling (1), Scatter, †† 12 30 Fa med Ra diant Arrow Basic 120m S/2/– 1d10+14 E 10 24 4 Full Volatile , †† 27 50 Hero
-
-Si le nt Cry Basic 250m S/–/– 1d10+12 X 5 24 Fu ll
-
-Accurate, Fell ing (2), Raz or Sha rp, Tearing, ††
-
-17 50 He ro
-
-Th e To rch Heavy 35m S/–/– 1d10+14 E 6 10 2 Full Flame, †† 65 40 Fa med of the Vigil
+†† Se e reli c de scription
 
 † Gate Maker is a single weapon which can be fire d in two different mod es. It is Requisitione d and carried as a singl e item †† Se e reli c de scription
 
@@ -3107,67 +3108,52 @@ The origin and pattern of this highly advanced signum array is unknown, but reco
 
 <!-- page 135 -->
 
-ER S]V $¶#+ >V]VV CV]ZT HVRa` _d
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Ra nge RoF Dmg Pe n Cl ip Rld Sp ecial Wt Req Renown The Black Sword Mele e – – 1d10+6 E 6 – – Balanced, Power Fiel d 7 35 Hero (One-handed)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **ERS]V$¶#+ >V]VV CV]ZT HVRa`_d** |  |  |  |  |  |  |  |  |  |  |  |
+| The Black Sword (One-handed) | Melee | – | – | 1d10+6 E | 6 | – | – | Balanced, Power Field | 7 | 35 | Hero |
+| The Black Sword (Two-handed) | Melee | – | – | 2d10+6 E | 6 | – | – | Balanced, Power Field | 7 | 35 | Hero |
+| Chimeric Talons | Melee | – | – | 1d10+8 E | 9 | – | – | Power Field, Proven (4), †† | 60 | 80 | Hero |
+| Eternal Vigilance | Melee | – | – | 2d10+5 R | 3 | – | – | Proven (3), Razor Sharp | 12 | 40 | Famed |
+| The Everburning Brand | Melee | – | – | 1d10+9 E | 7 | – | – | Power Field, Volatile, †† | 4 | 45 | Famed |
+| Gauntlet of Sabatine | Melee | – | – | 2d10+2 E†† | 9 | – | – | Power Field, Sanctified, Unwieldy, †† | 25 | 65 | Hero |
+| The Hand of Retribution | Melee | – | – | 2d10+2 E†† | 9 | – | – | Power Field, †† | 20 | 65 | Hero |
+| Lorgar’s Bane | Melee | – | – | 1d10+10 E | 8 | – | – | Felling (1), Sanctified, Unbalanced | 10 | 40 | Hero |
+| Lucian’s Rod | Melee – |  | – | 1d10+3 I | 0 | – | – | Balanced, †† | 5 | 65 | Hero |
+| Memor Nihilis | Melee – |  | – | 2d10+5 R | 5 | – | – | Tearing, Unwieldy | 22 | 35 | Hero |
+| Primarch’s Edge | Melee | – | – | 1d10+2 R | 3 | – | – | Sanctified | 3 | 40 | Hero |
+| Red Dawn | Melee | – | – | 1d10+10 E | 10 | -- | - | -Power Field, Tearing, Unbalanced, Volatile, †† | 10 | 60 | Hero |
+| Redemption’s Lament | Melee – |  | – | 1d10+8 E | 6 | – | – | Balanced, Felling (1), Sanctified | 5 | 45 | Famed |
+| Remembrance | Melee – |  | – | 2d10+7 E | 10 | – | – | Devastating (2), Concussive, Power Field, Tearing, Unwieldy | 20 | 70 | Hero |
+| Scipio’s Regret | Melee | – | – | 1d10+5 R | 5 | – | – | Balanced, Razor Sharp, Tearing | 5 | 30 | Hero |
+| The Scyphus Vitae | Melee | – | – | 1d10+13 E | 8 | – | – | Devastating (1), Power Field, Unwieldy, †† | 18 | 50 | Famed |
+| Tears of the Scorpion | Melee | – | – | 1d10+7 E | 8 | – | – | Balanced, Power Field | 30 | 70 | Hero |
+| Unmaker’s Touch | Melee | – | – | 2d10+2 R † | 10 | – | – | Power Field, Tearing, Unwieldy, †† | 48 | 80 | Famed |
+| Victory’s Price | Melee | – | – | 1d10+8 | 7 | – | – | Devastating (2), Felling (2), Power Field, Tearing | 7 | 70 | Hero |
+| Weight of Duty | Melee | – | – | 1d10+10 | 5 | – | – | Concussive, Power Field, Tearing, Unbalanced | 7 | 45 | Famed |
 
-The Black Sword Melee – – 2d10+6 E 6 – – Bala nced, Power Field 7 35 Hero (Two-hande d)
+† Chainﬁsts and power ﬁsts double the wielder’s Strength bonus when adding to melee damage
 
-Po wer Fi eld, Pro ven Chimeric Tal ons Melee – – 1d10+8 E 9 – – 60 80 He ro (4), ††
-
-Eternal Vigilance Me lee – – 2d10+5 R 3 – – Pr oven (3), Razor Sharp 12 40 Famed The Melee – – 1d10+9 E 7 – – Power Fi eld, Volatile, †† 4 45 Fame d Everburn in g Brand
-
-Gauntlet of Power Field, San ctified, Melee – – 2d10+2 E†† 9 – – 25 65 Hero Sa batine Unwieldy, ††
-
-Th e Hand of Melee – – 2d10+2 E†† 9 – – Power Field, †† 20 65 Hero Retribut ion
-
-Felling (1), Sanctified, Lorgar’s Bane Melee – – 1d10+10 E 8 – – 10 40 Hero Unbalanced
-
-Lucian’s Rod Melee – – 1d10+3 I 0 – – Balanced, †† 5 65 Hero Memo r Nihilis Melee – – 2d10+5 R 5 – – Tearing, Unwieldy 22 35 Hero Pr imarch ’s Edge Melee – – 1d10+2 R 3 – – Sanctified 3 40 Hero
-
-Power Field, Tearing, Red Dawn Melee – – 1d10+10 E 10 -- -- 10 60 Hero Unbalanced, Volatile, ††
-
-Re de mption’s Balanced, Felling (1), Melee – – 1d10+8 E 6 – – 5 45 Famed La ment Sanctified
-
-Remembrance Melee – – 2d10+7 E 10 – –
-
-Devastating (2), Concussive, Power Field, Tearing, Unwieldy
-
-20 70 He ro
-
-Balanced, Razor Scipio’s Regret Melee – – 1d10+5 R 5 – – 5 30 Hero Sharp, Tearing
-
-Th e Scyphus Vitae Melee – – 1d10+13 E 8 – –
-
-Devastating (1), Power Field, Unwieldy, ††
-
-18 50 Famed
-
-Tears of Melee – – 1d10+7 E 8 – – Balanced, Power Field 30 70 Hero the Scorpion
-
-Power Field, Tearing, Unmaker’s Touch Melee – – 2d10+2 R † 10 – – 48 80 Famed Unwieldy, ††
-
-Victory’s Pr ice Melee – – 1d10+8 7 – –
-
-We ight of Du ty Melee – – 1d10+10 5 – –
+†† Se e relic descri ption
 
 † Chai nfists and power fists double the wielder’s Strength bonus when adding to melee damage †† Se e relic descri ption
 
 "$%
 
-Devastating (2), Felling (2), Power Field, Tearing
-
-7 70 He ro
-
-Concussive, Power Field, Tearing, Unbalanced
-
-7 45 Fame d
-
 <!-- page 136 -->
 
-ERS]V $¶$+ CV] ZT 2c^`f c
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Name Locations Co vered AP Wt Req Renown The Armo ur of Faith All 12 100 60 Hero Descent into Flames All 12 100 70 Hero Fury Unr elenting Arms 12 – 30 Hero Pinions of Ascanius Arms 12 – 40 Hero Shadow Mantle Body, Arms, Legs 7 (Legs 5) 30 40 Fa med
+| Name | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| **ERS]V$¶$+ CV]ZT 2c^`fc** |  |  |  |  |  |
+| The Armour of Faith | All | 12 | 100 | 60 | Hero |
+| Descent into Flames | All | 12 | 100 | 70 | Hero |
+| Fury Unrelenting | Arms | 12 | – | 30 | Hero |
+| Pinions of Ascanius | Arms | 12 | – | 40 | Hero |
+| Shadow Mantle | Body, Arms, Legs | 7 (Legs 5) | 30 | 40 | Famed |
 
 #### TEARS OF THE SCORPION (RED SCORPIONS)
 

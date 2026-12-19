@@ -2153,7 +2153,9 @@ about, offering gifts of food and drink to each Explorer. Favourable: The rulers
 
 #### Rewards
 
-• 20 Achievement Points for each level above Indifferent the Explorers reach in their relationship with the natives. • –10 Achievement Points for each level below Indifferent the Explorers reach in their relationship with the natives. War Comes
+• 20 Achievement Points for each level above Indifferent the Explorers reach in their relationship with the natives. • –10 Achievement Points for each level below Indifferent the Explorers reach in their relationship with the natives.
+
+#### War Comes
 
 ## to Paradise
 

@@ -22,3 +22,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Category notes
+
+**Melee Weapons** (RT hostileacquisitions, p. 55): “The roar of a shotgun, the crack of a laspistol… these things are merely an accompaniment to the true battle. To face a foe blade-toblade, to look him in the eye in the moments where victory and defeat are determined…that is what battle really is.”

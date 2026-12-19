@@ -1583,9 +1583,13 @@ Characteristic Bonus: +5 Toughness. Starting Aptitudes: Ballistic Skill, Defence
 
 #### COMRADE ADVANCES
 
-These are Advances that may be purchased by the Heavy Gunner to enhance the abilities of his Comrade. LOADER
+These are Advances that may be purchased by the Heavy Gunner to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 250 xp Effect: As long as his Comrade is in Cohesion, the Heavy Gunner may use his Comrade’s Actions to reload his currently equipped weapon. These may be used in combination with the Heavy Gunner’s Actions. For example, to reload a gun that requires a Full Action to reload, the Heavy Gunner spends a Half Action Reload, and his Comrade performs a Half Action Reload, reloading the gun and leaving them both with a Half Action remaining. STABILISE
+#### LOADER
+
+Type: Passive Cost: 250 xp Effect: As long as his Comrade is in Cohesion, the Heavy Gunner may use his Comrade’s Actions to reload his currently equipped weapon. These may be used in combination with the Heavy Gunner’s Actions. For example, to reload a gun that requires a Full Action to reload, the Heavy Gunner spends a Half Action Reload, and his Comrade performs a Half Action Reload, reloading the gun and leaving them both with a Half Action remaining.
+
+#### STABILISE
 
 Type: Order (Full Action) Cost: 300 xp Effect: The Heavy Gunner’s Comrade helps brace the weapon for firing, keeping the recoil from throwing off the Heavy Gunner’s aim. Any Semi-Auto Burst or Full-Auto Burst Actions used by the Heavy Gunner this Turn are made with a +10 modifier to the Ballistic Skill Test instead of the modifier normally bestowed by the Action. This Order can only be issued to the Comrade if he is in Cohesion with the Player Character.
 
@@ -1613,9 +1617,13 @@ Characteristic Bonus: +5 Intelligence. Starting Aptitudes: Ballistic Skill, Fiel
 
 #### COMRADE ADVANCES
 
-These are Advances that may be purchased by the Medic to enhance the abilities of his Comrade. MEDICAE AUXILIA
+These are Advances that may be purchased by the Medic to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 250 xp Effect: The Comrade assists the Medic in treating his patients, quickly responding to any situation that arises. For Extended Care Medicae Tests, the Medic’s Comrade counts as an assistant trained in Medicae. Additionally, the Medic’s Medicae Test suffers no penalty for additional patients. FIELD TREATMENT
+#### MEDICAE AUXILIA
+
+Type: Passive Cost: 250 xp Effect: The Comrade assists the Medic in treating his patients, quickly responding to any situation that arises. For Extended Care Medicae Tests, the Medic’s Comrade counts as an assistant trained in Medicae. Additionally, the Medic’s Medicae Test suffers no penalty for additional patients.
+
+#### FIELD TREATMENT
 
 Type: Order (Half Action) Cost: 300 xp Effect: The Comrade acts as a natural extension of the Medic on the battlefield. The Medic relays him complex medical instructions, and the Comrade obeys with precision. As long as his Comrade is within range of communication, the Medic may perform Medicae Tests on any character next to the Comrade at a –10 penalty.
 
@@ -1643,9 +1651,13 @@ echnology in the 41st Millennia is an arcane science, dabbled in by a rare few, 
 
 #### COMRADE ADVANCES
 
-These are Advances that may be purchased by the Operator to enhance the abilities of his Comrade. GUNNER
+These are Advances that may be purchased by the Operator to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 250 xp Effect: When the Operator is driving a multi-passenger vehicle, his Comrade can jump in and man one of the guns, firing upon the Operator’s command. If the Operator spends his Turn driving a vehicle, he may also make a Ranged Attack Action using whatever gun his Comrade is manning, as if he were stationed at it himself. This uses the Comrade’s Full Action for the Turn. PUT THAT OUT!
+#### GUNNER
+
+Type: Passive Cost: 250 xp Effect: When the Operator is driving a multi-passenger vehicle, his Comrade can jump in and man one of the guns, firing upon the Operator’s command. If the Operator spends his Turn driving a vehicle, he may also make a Ranged Attack Action using whatever gun his Comrade is manning, as if he were stationed at it himself. This uses the Comrade’s Full Action for the Turn.
+
+#### PUT THAT OUT!
 
 Type: Order (Full Action) Cost: 300 xp Effect: If the Operator’s vehicle catches fire, the Operator’s Comrade jumps into action. If the Comrade is inside the affected vehicle, he spends a Full Action to end any Fire effect currently afflicting the vehicle.
 
@@ -1673,13 +1685,21 @@ Characteristic Bonus: +5 Fellowship. Starting Aptitudes: Defence, Fellowship, Le
 
 #### COMRADE ADVANCES
 
-Although he is still paired with a Comrade like the other members of his squad, the Sergeant’s time is dedicated to directing all of the men under his command. The Sergeant may purchase Sweeping Orders, which affect all Comrades in communication range of the Sergeant. However, the Sergeant can only issue a single Sweeping Order per Turn. VOX-TECH
+Although he is still paired with a Comrade like the other members of his squad, the Sergeant’s time is dedicated to directing all of the men under his command. The Sergeant may purchase Sweeping Orders, which affect all Comrades in communication range of the Sergeant. However, the Sergeant can only issue a single Sweeping Order per Turn.
 
-Type: Passive Cost: 250 xp Effect: The Sergeant is accompanied by a Vox-Tech who can relay orders out to his men over the din of battle. As long as his Comrade is in Cohesion with him, all of the Sergeant’s orders affect all Comrades within vox range. COVERING FIRE
+#### VOX-TECH
 
-Type: Sweeping Order (Free Action) Cost: 200 xp Effect: All Comrades in communications range fire wildly at the enemy, keeping them pinned down and protecting their fellows from retaliation. For the next Round, all Player Characters with their Comrade in Cohesion gain a +10 to all Dodge Tests. GET THEM!
+Type: Passive Cost: 250 xp Effect: The Sergeant is accompanied by a Vox-Tech who can relay orders out to his men over the din of battle. As long as his Comrade is in Cohesion with him, all of the Sergeant’s orders affect all Comrades within vox range.
 
-Type: Sweeping Order (Free Action) Cost: 200 xp Effect: As part of this order, the Sergeant must make a Challenging (+0) Command Test. If he succeeds, all Comrades in communications range become inspired by the Sergeant’s fervour, charging into battle with a renewed zeal. For the next Round, when performing the Ranged Volley or Close Quarters Orders, the Comrades grant their controlling Player Character an additional +4 Damage to the affected Melee or Ranged Attack. SNAP OUT OF IT!
+#### COVERING FIRE
+
+Type: Sweeping Order (Free Action) Cost: 200 xp Effect: All Comrades in communications range fire wildly at the enemy, keeping them pinned down and protecting their fellows from retaliation. For the next Round, all Player Characters with their Comrade in Cohesion gain a +10 to all Dodge Tests.
+
+#### GET THEM!
+
+Type: Sweeping Order (Free Action) Cost: 200 xp Effect: As part of this order, the Sergeant must make a Challenging (+0) Command Test. If he succeeds, all Comrades in communications range become inspired by the Sergeant’s fervour, charging into battle with a renewed zeal. For the next Round, when performing the Ranged Volley or Close Quarters Orders, the Comrades grant their controlling Player Character an additional +4 Damage to the affected Melee or Ranged Attack.
+
+#### SNAP OUT OF IT!
 
 Type: Sweeping Order (Free Action) Cost: 200 xp Effect: As part of this order, the Sergeant must make a Challenging (+0) Intimidate or Command Test. If he succeeds, all Comrades in communication range end any ongoing Fear or Pinning effects. They may act normally in subsequent Turns.
 
@@ -1711,9 +1731,13 @@ Characteristic Bonus: +5 Ballistic Skill or +5 Weapon Skill. Starting Aptitudes:
 
 #### COMRADE ADVANCES
 
-These are Advances that may be purchased by the Weapon Specialist to enhance the abilities of his Comrade. ARMSMAN
+These are Advances that may be purchased by the Weapon Specialist to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 250 xp Effect: The Weapons Specialist is a master in the use of many weapons, and often needs different ones for different situations. His Comrade carries all of the necessary weapons with him, keeping them ready for the Weapons Specialist when the time comes. As long as his Comrade is in Cohesion, the Weapon Specialist may switch to any of his weapons as a Free Action. HAIL OF FIRE
+#### ARMSMAN
+
+Type: Passive Cost: 250 xp Effect: The Weapons Specialist is a master in the use of many weapons, and often needs different ones for different situations. His Comrade carries all of the necessary weapons with him, keeping them ready for the Weapons Specialist when the time comes. As long as his Comrade is in Cohesion, the Weapon Specialist may switch to any of his weapons as a Free Action.
+
+#### HAIL OF FIRE
 
 Type: Order (Half Action) Cost: 300 xp Effect: With just a look, the Weapon Specialist signals his Comrade to lay down a coordinated hail of fire. If the Weapon Specialist’s Comrade is in Cohesion, all of the targets of the Weapon Specialist’s attacks this Turn must take a Challenging (+0) Pinning Test or become Pinned (see Pinning on page 254).
 
@@ -1741,9 +1765,13 @@ Characteristic Bonus: +5 Fellowship. Starting Aptitudes: Agility, Fellowship, Fi
 
 #### COMMISSAR ADVANCES
 
-The Commissar does not work alongside a Comrade like the other Player Characters in the squad. To instil the proper amount of fear and motivation into his men, he must act alone, in accordance with his Schola Progenium training. These Advances are gained by the Commissar and improve his ability to lead his men, properly motivating them to bring the Emperor’s will to the stars. GALVANISING PRESENCE
+The Commissar does not work alongside a Comrade like the other Player Characters in the squad. To instil the proper amount of fear and motivation into his men, he must act alone, in accordance with his Schola Progenium training. These Advances are gained by the Commissar and improve his ability to lead his men, properly motivating them to bring the Emperor’s will to the stars.
 
-Type: Passive Cost: 250 xp Effect: The members of the Squad feel the Commissar’s watchful eye upon them, keeping them in line with his strict justice. When employing the Terrify special use of the Command Skill, its effects apply to all members of his Squad, including Player Characters. Additionally, the Commissar counts as having Fear (2) for the purpose of all Terrify Tests. SUMMARY EXECUTION
+#### GALVANISING PRESENCE
+
+Type: Passive Cost: 250 xp Effect: The members of the Squad feel the Commissar’s watchful eye upon them, keeping them in line with his strict justice. When employing the Terrify special use of the Command Skill, its effects apply to all members of his Squad, including Player Characters. Additionally, the Commissar counts as having Fear (2) for the purpose of all Terrify Tests.
+
+#### SUMMARY EXECUTION
 
 Type: Half Action Cost: 300 xp Effect: The Commissar begins to see his men falter before their enemy, and must use his Bolt Pistol to reinforce the reason they fight. If a Player Character within range of the Commissar falls below 0 Wounds, the Commissar may perform a Summary Execution on that character’s Comrade. The Commissar makes a Challenging (+0) Ballistics Skill Test to fire on the Comrade. If he succeeds, he kills the Comrade, and properly motivates the Player Character to fight on. The Player Character ignores all Critical Effects until the end of combat, and regains 1d5 Wounds as he finds a new resolve.
 
@@ -1771,9 +1799,13 @@ Characteristic Bonus: +5 Fellowship. Starting Aptitudes: Fellowship, Leadership,
 
 #### COMRADE ADVANCES
 
-These are Advances that may be purchased by the Ministorum Priest to enhance the abilities of his Comrade. CURATE
+These are Advances that may be purchased by the Ministorum Priest to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 250 xp Effect: Whenever the Ministorum Priest triggers Righteous Fury on a Melee Attack, and his Comrade is in Cohesion, his Comrade may grant a temporary Fate Point to any Player Character within communications range. This temporary Fate Point may be spent as normal (see page 33), but may not be burnt. If the temporary Fate Point has not been spent by the end of the encounter, it is lost. RIGHTEOUS ORATION
+#### CURATE
+
+Type: Passive Cost: 250 xp Effect: Whenever the Ministorum Priest triggers Righteous Fury on a Melee Attack, and his Comrade is in Cohesion, his Comrade may grant a temporary Fate Point to any Player Character within communications range. This temporary Fate Point may be spent as normal (see page 33), but may not be burnt. If the temporary Fate Point has not been spent by the end of the encounter, it is lost.
+
+#### RIGHTEOUS ORATION
 
 Type: Order (Full Action) Cost: 300 xp Effect: The Ministorum Priest’s Comrade forcefully recites litanies, inspiring all those who can hear him. All Player Characters within communications range may re-roll all Damage rolls for the next Round. The Comrade pours so much fervour and energy into his Oration that afterwards, he is exhausted, and may not use Righteous Oration again for the duration of the encounter.
 
@@ -1801,13 +1833,21 @@ Characteristic Bonus: +10 Strength, +10 Toughness, –15 Intelligence, and –10
 
 #### BUT IT DARK IN DERE!
 
-Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined. CLUMSY
+Despite their fearsome and fearless nature, Ogryns are extremely claustrophobic. They will not enter caves, basements, ruins, infantry fighting vehicles like the Chimera, or even smaller than average buildings, of their own free will. Officers and Commissars can order them into such places, but suffer a –10 penalty to any Command Skill Tests to do so, and Ogryns suffer a –10 to all Skill Tests when so confined.
 
-Ogryn’s hands are not only much larger than those of a normal human, but also far stronger, and most Ogryn have a hard time using them to perform delicate, or even normal, tasks. Because of this, Ogryn cannot use most weapons made for humans, as they tend to break them when they try. Any weapon which doesn’t have the Ogryn-Proof Trait cannot be used by a character with the Clumsy Trait. COMRADE ADVANCES
+#### CLUMSY
 
-These are Advances that may be purchased by the Ogryn to enhance the abilities of his Comrade. LITTLE ‘UN
+Ogryn’s hands are not only much larger than those of a normal human, but also far stronger, and most Ogryn have a hard time using them to perform delicate, or even normal, tasks. Because of this, Ogryn cannot use most weapons made for humans, as they tend to break them when they try. Any weapon which doesn’t have the Ogryn-Proof Trait cannot be used by a character with the Clumsy Trait.
 
-Type: Passive Cost: 250 xp Effect: Those Guardsmen that choose to tolerate the presence of the Ogryn tend to be the ones of similar build. However, even the largest Guardsman is tiny in the eyes of an Ogryn, and gain the affectionate name “little ‘uns.” The Ogryn’s Comrade gains an extra Wound State. He can now be either Healthy, Lightly Wounded, Heavily Wounded, or Dead. FIERCE LOYALTY
+#### COMRADE ADVANCES
+
+These are Advances that may be purchased by the Ogryn to enhance the abilities of his Comrade.
+
+#### LITTLE ‘UN
+
+Type: Passive Cost: 250 xp Effect: Those Guardsmen that choose to tolerate the presence of the Ogryn tend to be the ones of similar build. However, even the largest Guardsman is tiny in the eyes of an Ogryn, and gain the affectionate name “little ‘uns.” The Ogryn’s Comrade gains an extra Wound State. He can now be either Healthy, Lightly Wounded, Heavily Wounded, or Dead.
+
+#### FIERCE LOYALTY
 
 Type: Passive Cost: 300 xp Effect: Ogryns become very attached to those around them, and can gain strong connections to their Comrades. If the Ogryn’s Comrade is not in Cohesion with the Ogryn, or is within 10 metres of another Player Character and engaged in melee with an enemy, the Ogryn becomes Frenzied (see page 144) and gains an additional +10 Strength and +10 Toughness until his Comrade is either safe or dead. If the Comrade dies, the Ogryn becomes inconsolable for hours.
 
@@ -1835,9 +1875,13 @@ ike their distant cousins the Ogryns, Ratlings are abhumans, humans who followed
 
 #### COMRADE ADVANCES
 
-These are Advances that may be purchased by the Ratling to enhance the abilities of his Comrade. SPOTTER
+These are Advances that may be purchased by the Ratling to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 250 xp Effect: The Ratling’s Comrade carries magnoculars and other tools to help line up the perfect sniper shot. If the Ratling is using an Accurate weapon, and his Comrade is in Cohesion, the Ratling may use his Comrade to make an Aim Action, and gain the benefits himself. SET-UP SHOT
+#### SPOTTER
+
+Type: Passive Cost: 250 xp Effect: The Ratling’s Comrade carries magnoculars and other tools to help line up the perfect sniper shot. If the Ratling is using an Accurate weapon, and his Comrade is in Cohesion, the Ratling may use his Comrade to make an Aim Action, and gain the benefits himself.
+
+#### SET-UP SHOT
 
 Type: Order (Half Action) Cost: 300 xp Effect: The Ratling’s Comrade fires off a shot that distracts the Ratling’s target from the real threat. The Ratling’s next Ranged Attack cannot be Dodged. The Ratling’s Comrade must be in Cohesion to enact this Order.
 
@@ -1865,13 +1909,21 @@ s feared by their allies as they are by their enemies, Psykers play a prominent 
 
 #### SPECIAL ABILITY: SANCTIONED PSYKER
 
-The character has undergone the Rite of Sanctioning, and wields the powers of the Warp. He begins play with the Psy Rating Trait, a Psy Rating of 2, and 1d5 Corruption Points. Additionally, the Sanctioned Psyker has access to an additional Advance, listed below: PSY RATING
+The character has undergone the Rite of Sanctioning, and wields the powers of the Warp. He begins play with the Psy Rating Trait, a Psy Rating of 2, and 1d5 Corruption Points. Additionally, the Sanctioned Psyker has access to an additional Advance, listed below:
 
-Cost: 200 xp x PR† The character is a psyker. In game terms, his power is rated on a scale of 1 to 10, where Psy Rating 1 is the lowest necessary to tap into the Warp, and a Rating of 10 represents one of the most powerful beings in existence. See Chapter VII: Psychic Powers for detailed rules on the game mechanics of this ability. Increasing a character’s Psy Rating represents that character unlocking more of his psychic potential, and becoming more and more powerful. A character may take this Advance multiple times. Each time this Advance is taken, the character’s Psy Rating increases by 1, to a maximum of 10. An increase in Psy Rating in ONLY WAR does not give additional Psychic Powers. †The farther along a Psyker progresses, the harder it becomes for him to strain his limits and grow in power. Each time the Psyker purchases the Psy Rating advance, the xp cost is equal to 200xp multiplied by the Psy Rating he is advancing to. So, if a Sanctioned Psyker with a Psy Rating of 2 wishes to purchase the Psy Rating Advance and increase his Psy Rating to 3, he must pay 3 x 200xp, a total of 600 Experience Points. COMRADE ADVANCES
+#### PSY RATING
 
-These are Advances that may be purchased by the Sanctioned Psyker to enhance the abilities of his Comrade. ULTIMATE SANCTION
+Cost: 200 xp x PR† The character is a psyker. In game terms, his power is rated on a scale of 1 to 10, where Psy Rating 1 is the lowest necessary to tap into the Warp, and a Rating of 10 represents one of the most powerful beings in existence. See Chapter VII: Psychic Powers for detailed rules on the game mechanics of this ability. Increasing a character’s Psy Rating represents that character unlocking more of his psychic potential, and becoming more and more powerful. A character may take this Advance multiple times. Each time this Advance is taken, the character’s Psy Rating increases by 1, to a maximum of 10. An increase in Psy Rating in ONLY WAR does not give additional Psychic Powers. †The farther along a Psyker progresses, the harder it becomes for him to strain his limits and grow in power. Each time the Psyker purchases the Psy Rating advance, the xp cost is equal to 200xp multiplied by the Psy Rating he is advancing to. So, if a Sanctioned Psyker with a Psy Rating of 2 wishes to purchase the Psy Rating Advance and increase his Psy Rating to 3, he must pay 3 x 200xp, a total of 600 Experience Points.
 
-Type: Passive Cost: 250 xp Effect: The Psyker’s Comrade carefully watches him for any signs that he might be losing control of his powers, ready to step in with any means necessary. As long as his Comrade is in Cohesion, the Sanctioned Psyker may take 1d5 Wounds, ignoring Armour and Toughness, to re-roll any result on Table 7–2: Psychic Phenomena (see page 227). OVERSEER
+#### COMRADE ADVANCES
+
+These are Advances that may be purchased by the Sanctioned Psyker to enhance the abilities of his Comrade.
+
+#### ULTIMATE SANCTION
+
+Type: Passive Cost: 250 xp Effect: The Psyker’s Comrade carefully watches him for any signs that he might be losing control of his powers, ready to step in with any means necessary. As long as his Comrade is in Cohesion, the Sanctioned Psyker may take 1d5 Wounds, ignoring Armour and Toughness, to re-roll any result on Table 7–2: Psychic Phenomena (see page 227).
+
+#### OVERSEER
 
 Type: Order (Full Action) Cost: 300 xp Effect: The Sanctioned Psyker’s Comrade keeps him in check, but he also keeps him protected. If given this Command, the Comrade steps forward, protecting the Sanctioned Psyker from any incoming attacks. For the next Round, as long as the Comrade is in Cohesion, he is struck with any attacks that would have normally hit the Psyker. However, if the Weapon Skill or Ballistic Skill Test on the Attack result was a double, the Attack hits the Psyker, and is resolved as a normal hit.
 
@@ -1899,9 +1951,13 @@ Characteristic Bonus: +5 Toughness. Starting Aptitudes: Agility, Ballistic Skill
 
 #### STORM TROOPER ADVANCES
 
-Like the Commissar, the Storm Trooper’s Schola Progenium training makes him somewhat of a loner while operating in a Squad of normal Guardsmen. Because of this, the Storm Trooper does not get a Comrade, but instead may gain these Advances to allow him to assist the rest of the Squad with his elite training. MENTOR
+Like the Commissar, the Storm Trooper’s Schola Progenium training makes him somewhat of a loner while operating in a Squad of normal Guardsmen. Because of this, the Storm Trooper does not get a Comrade, but instead may gain these Advances to allow him to assist the rest of the Squad with his elite training.
 
-Type: Full Action Cost: 300 xp Effect: The Storm Trooper has undergone extensive training in the Schola Progenium, and can often pass on small tricks to help the rest of the Squad thrive in the battlefield. Once per game session, the Storm Trooper may impart his training to his Squad. All Squad members in communications range (including Player Characters) may take all Skill Tests in a single Skill of the Storm Trooper’s choosing as if they had the Storm Trooper’s Skill Training. Once activated, this effect lasts until the end of the encounter, or ten minutes in narrative time. PROTECTOR
+#### MENTOR
+
+Type: Full Action Cost: 300 xp Effect: The Storm Trooper has undergone extensive training in the Schola Progenium, and can often pass on small tricks to help the rest of the Squad thrive in the battlefield. Once per game session, the Storm Trooper may impart his training to his Squad. All Squad members in communications range (including Player Characters) may take all Skill Tests in a single Skill of the Storm Trooper’s choosing as if they had the Storm Trooper’s Skill Training. Once activated, this effect lasts until the end of the encounter, or ten minutes in narrative time.
+
+#### PROTECTOR
 
 Type: Passive Cost: 300 xp Effect: The Storm Trooper keeps a watchful eye on the less trained members of his Squad, keeping them safe with his superior training. Whenever any Comrade within 10 metres of the Storm Trooper would take a hit that would kill him, the Storm Trooper may take the hit instead, rolling Damage as normal.
 
@@ -1933,11 +1989,17 @@ Characteristic Bonus: +5 Intelligence. Starting Aptitudes: Ballistic Skill, Inte
 
 #### MECHANICUS
 
-Tech-Priest Enginseers gain the Mechanicus Implants Trait, which can be found on page 156. Additionally, a Tech- Priest Enginseer character begins play with a Good Craftsmanship mind impulse unit and two additional Good Craftsmanship cybernetics of his choice. COMRADE ADVANCES
+Tech-Priest Enginseers gain the Mechanicus Implants Trait, which can be found on page 156. Additionally, a Tech- Priest Enginseer character begins play with a Good Craftsmanship mind impulse unit and two additional Good Craftsmanship cybernetics of his choice.
 
-After years of training with the Adeptus Mechanicus, and countless bionic surgeries and replacements, the Tech- Priest Enginseer no longer fits in with the rest of humanity. Instead of being paired with a Comrade, the Enginseer is accompanied by a Servitor that works with him on the battlefield. If anything ever happens to the Servitor that requires information from a profile, refer to the Servitor profile on page 372 of Chapter XI: NPCs & Adversaries. SERVO-ARM
+#### COMRADE ADVANCES
 
-Type: Passive Cost: 250 xp Effect: The Servitor assists in all repairs the Enginseer performs, acting as a natural extension of his will as he communes with vehicle machine spirits. When assisted by his Servitor, the Enginseer gains a +10 bonus to all Tech-Use Tests to make repairs, and halves the time any repair takes. FIELD REPAIRS
+After years of training with the Adeptus Mechanicus, and countless bionic surgeries and replacements, the Tech- Priest Enginseer no longer fits in with the rest of humanity. Instead of being paired with a Comrade, the Enginseer is accompanied by a Servitor that works with him on the battlefield. If anything ever happens to the Servitor that requires information from a profile, refer to the Servitor profile on page 372 of Chapter XI: NPCs & Adversaries.
+
+#### SERVO-ARM
+
+Type: Passive Cost: 250 xp Effect: The Servitor assists in all repairs the Enginseer performs, acting as a natural extension of his will as he communes with vehicle machine spirits. When assisted by his Servitor, the Enginseer gains a +10 bonus to all Tech-Use Tests to make repairs, and halves the time any repair takes.
+
+#### FIELD REPAIRS
 
 Type: Order (Full Action) Cost: 300 xp Effect: On the battlefield, the Enginseer links to his Servitor, relaying complex data and instructions, and the Servitor enacts those commands with precision. As long as his Servitor is within range of communication, the Enginseer may perform Tech-Use Tests on anything next to the Servitor at a –10 penalty.
 
@@ -2417,7 +2479,9 @@ When creating an item, a character must have access to the right materials, othe
 
 TIME
 
-Creating an item takes time and is always an Extended Test set by the GM. The length of the Extended Test and the time it takes depends on the complexity of the item. While both these factors are up to the GM, he can use Table 4-2: Crafting Items as a guideline. TABLE 4-2: CRAFTING ITEMS
+Creating an item takes time and is always an Extended Test set by the GM. The length of the Extended Test and the time it takes depends on the complexity of the item. While both these factors are up to the GM, he can use Table 4-2: Crafting Items as a guideline.
+
+#### TABLE 4-2: CRAFTING ITEMS
 
 Type of Item Time Extended Test Successes Chem-Use Items Natural Drugs/Poisons 1d5 hours 4 Synthetic Drugs/Poisons 2d10 hours 8 Survival Items Weapons 1d5 hours 5 Armour 1d10 hours 6 Gear 1d5 hours 3 Tech-Use Items† Weapons 1d5 days 8 Armour 1d10 days 12 Gear 1d5 days 8 †Note in the case of Tech-Use, characters cannot create items they do not have access to designs for.
 
@@ -5571,7 +5635,7 @@ Table 6-20: Clothing and Worn Gear
 |---|---|---|
 | **Wargear** |  |  |
 | Chameleoline Cloak | 0.5 kg | Rare |
-| Cli /D prop arness H | 2 kg | Common |
+| Cli/D prop arness H | 2 kg | Common |
 | Deadspace Earpiece | – | Very Rare |
 | Filtration Plugs | – | Common |
 | Photo-Visors/Contacts | 0.5 kg | Scarce |
@@ -8814,7 +8878,9 @@ As part of his role in bringing the setting to life and adjudicating the actions
 
 While every NPC will be different and can be played with his own unique style and flavour, there are a few guidelines that the GM should bear in mind. These are intended to help the GM in situations where he is unsure what an NPC would do or how he would react to the actions or words of the player characters. What are their motivations?: The most important aspect of running any NPC is knowing what motivates him. An Inquisitor working with the Imperial Guard will react very differently to the group’s actions if he is in fact an agent of the Ruinous Powers plotting their destruction. An Imperial commander, driven by his own lust for glory (at the cost of his men), may issue orders or make reckless decisions that could place the entire squad in peril. For most NPCs, motivations do not need to be too complex and usually centre on some selfish (or selfless) goal, such as personal wealth and glory or loyalty to allies or faith in the Emperor. The important thing is that it gives the GM a clear guide for how the NPC reacts when things get messy (as they always do). Not everyone wants to die: Just as in the real life, the majority of people in the 41st Millennium do not want to die. This means many foes run away (especially those without a great deal of combat
 
-expertise). Others refuse to fight to the death, surrendering to the characters’ mercy, or fleeing rather than face certain annihilation. Even foes who are committed to dying, such as fanatical followers of Chaos or alien thralls, may choose carefully when to sell their lives. Don’t steal the limelight from the PCs: While it may be important at times for an NPC to step in and save or help the Player Characters, in general the players should be the ones who determine the success of failure of their own missions. NPCs can play very important roles in the story as supporting characters, or they may occasionally act as saviours when the situation looks hopeless, but having a powerful NPC constantly bailing the PCs out usually leads to trouble. The players may begin to feel that their efforts are meaningless, or they may start to over-rely on such NPCs, calling in the cavalry every time the going gets tough. Players should feel that the achievements of their characters are a result of their own actions and choices. It is important to remember that the Player Characters are the stars of the story, not the NPCs. What’s in a name?: Finally having a list of generic names on hand can be a great help. Any gaming world is populated with scores of lesser NPCs that the players may come into contact with, and having a name handy can make all the difference in bringing these supporting characters to life. Rewards
+expertise). Others refuse to fight to the death, surrendering to the characters’ mercy, or fleeing rather than face certain annihilation. Even foes who are committed to dying, such as fanatical followers of Chaos or alien thralls, may choose carefully when to sell their lives. Don’t steal the limelight from the PCs: While it may be important at times for an NPC to step in and save or help the Player Characters, in general the players should be the ones who determine the success of failure of their own missions. NPCs can play very important roles in the story as supporting characters, or they may occasionally act as saviours when the situation looks hopeless, but having a powerful NPC constantly bailing the PCs out usually leads to trouble. The players may begin to feel that their efforts are meaningless, or they may start to over-rely on such NPCs, calling in the cavalry every time the going gets tough. Players should feel that the achievements of their characters are a result of their own actions and choices. It is important to remember that the Player Characters are the stars of the story, not the NPCs. What’s in a name?: Finally having a list of generic names on hand can be a great help. Any gaming world is populated with scores of lesser NPCs that the players may come into contact with, and having a name handy can make all the difference in bringing these supporting characters to life.
+
+#### Rewards
 
 “For those who lived. For those who died.”
 
@@ -9822,9 +9888,13 @@ hearsay. Beyond the furthest, unexplored systems are the Rifts of Hecaton, a vas
 
 #### ROGUE TRADERS
 
-It is the lot of the vast majority of the Emperor’s subjects to be born, to serve, and to die according to a brutally enforced regimen set down generations ago according to arcane and often obsolete quotas and predictions. Most never escape the fate assigned them at birth, except perhaps by falling through the cracks into recidivism or heresy. However, there is a special caste that enjoys all but unique freedom to travel beyond the borders of the Imperium, to treat with aliens, and to carve their names in the very stars. These are the space-faring merchant princes known as “Rogue Traders.” Those granted the Warrant of Trade are the scions of powerful merchant houses feted to conquer vast stretches of the void, pushing back the darkness and claiming all for the Emperor and humanity. Beyond the Imperium, the Rogue Traders are a law unto themselves, subject to no restrictions other than those imposed by their own conscience and the resources they have available. Such men and women are truly individual, and while some are masterful diplomats and merchants, others are psychopathic tyrants. In truth, the High Lords of Terra care not one iota how the Rogue Traders comport themselves in their duty, only that the Imperium’s holdings are ever expanded. This task is vital, not only to the continued existence of the most ancient of Rogue Trader lines, but that of the Imperium itself. So many worlds are lost each year to rebellion, alien invasion, or decay, that without constant expansion, the Imperium would surely wither away to nothing, beset upon all quarters by traitors, fiends, and voracious things from beyond. Rogue Traders wield the power to demand goods and services from almost any servant of the Imperium. Some even command entire armies of seconded Imperial Guardsmen, forces granted to them that they might better prosecute their duty. The Guardsmen themselves might be entirely ignorant that the wars they are engaged in are being fought far beyond the borders of the Imperium, for the glory of a Rogue Trader lord of whom they may never have heard. THE IMPERIAL NAVY
+It is the lot of the vast majority of the Emperor’s subjects to be born, to serve, and to die according to a brutally enforced regimen set down generations ago according to arcane and often obsolete quotas and predictions. Most never escape the fate assigned them at birth, except perhaps by falling through the cracks into recidivism or heresy. However, there is a special caste that enjoys all but unique freedom to travel beyond the borders of the Imperium, to treat with aliens, and to carve their names in the very stars. These are the space-faring merchant princes known as “Rogue Traders.” Those granted the Warrant of Trade are the scions of powerful merchant houses feted to conquer vast stretches of the void, pushing back the darkness and claiming all for the Emperor and humanity. Beyond the Imperium, the Rogue Traders are a law unto themselves, subject to no restrictions other than those imposed by their own conscience and the resources they have available. Such men and women are truly individual, and while some are masterful diplomats and merchants, others are psychopathic tyrants. In truth, the High Lords of Terra care not one iota how the Rogue Traders comport themselves in their duty, only that the Imperium’s holdings are ever expanded. This task is vital, not only to the continued existence of the most ancient of Rogue Trader lines, but that of the Imperium itself. So many worlds are lost each year to rebellion, alien invasion, or decay, that without constant expansion, the Imperium would surely wither away to nothing, beset upon all quarters by traitors, fiends, and voracious things from beyond. Rogue Traders wield the power to demand goods and services from almost any servant of the Imperium. Some even command entire armies of seconded Imperial Guardsmen, forces granted to them that they might better prosecute their duty. The Guardsmen themselves might be entirely ignorant that the wars they are engaged in are being fought far beyond the borders of the Imperium, for the glory of a Rogue Trader lord of whom they may never have heard.
 
-The Imperium of Man is a vast stellar realm, its systems scattered across the trackless void. Countless other species lurk in the black depths between human-held sectors, and it is only by the never-ending guardianship of the mighty and proud Imperial Navy that such horrors are kept at bay. Without the Imperial Navy, the Imperium would be nothing more than a scattered collection of lonely worlds, each easy prey to covetous xenos ambition. The vessels of the Imperial Navy are truly ancient, sometimes as old as the Imperium itself, and occasionally even older still. Even the smallest rely on crews hundreds strong, for automated systems have been proved fallible in the heat of battle, while human blood and toil, driven by faith in the God-Emperor of Mankind, never fails. The largest Imperial Navy war ships have crews numbering tens of thousands, stratified into tiers as diverse as any planet-bound society. Such warships carry the largest weapons ever wrought by human hands, guns capable of destroying entire cities, sinking continents, and shattering a planet’s crust with a single broadside. As powerful as the Imperial Navy is, it is comparatively rare for its warships to be gathered together into a single fleet. Instead, most are engaged in endless sweeps of hostile space or tenuously held borders. For many frontier planets, a once-in-a-generation layover by an Imperial Navy warship is the only contact its people will ever have with the Imperium at large. Only when a threat of a truly massive scale appears does the Imperial Navy muster its warships into fleets under the command of the lord admirals. When that occurs, the fate of the stars themselves is decided, and even the victor pays a butcher’s bill of many hundreds of thousands of souls. THE NAVIGATOR HOUSES
+#### THE IMPERIAL NAVY
+
+The Imperium of Man is a vast stellar realm, its systems scattered across the trackless void. Countless other species lurk in the black depths between human-held sectors, and it is only by the never-ending guardianship of the mighty and proud Imperial Navy that such horrors are kept at bay. Without the Imperial Navy, the Imperium would be nothing more than a scattered collection of lonely worlds, each easy prey to covetous xenos ambition. The vessels of the Imperial Navy are truly ancient, sometimes as old as the Imperium itself, and occasionally even older still. Even the smallest rely on crews hundreds strong, for automated systems have been proved fallible in the heat of battle, while human blood and toil, driven by faith in the God-Emperor of Mankind, never fails. The largest Imperial Navy war ships have crews numbering tens of thousands, stratified into tiers as diverse as any planet-bound society. Such warships carry the largest weapons ever wrought by human hands, guns capable of destroying entire cities, sinking continents, and shattering a planet’s crust with a single broadside. As powerful as the Imperial Navy is, it is comparatively rare for its warships to be gathered together into a single fleet. Instead, most are engaged in endless sweeps of hostile space or tenuously held borders. For many frontier planets, a once-in-a-generation layover by an Imperial Navy warship is the only contact its people will ever have with the Imperium at large. Only when a threat of a truly massive scale appears does the Imperial Navy muster its warships into fleets under the command of the lord admirals. When that occurs, the fate of the stars themselves is decided, and even the victor pays a butcher’s bill of many hundreds of thousands of souls.
+
+#### THE NAVIGATOR HOUSES
 
 Warp space, the extra-dimensional Sea of Souls through which vessels must voyage to travel between the stars, is all but impossible to traverse except under the guidance of a special strain of human called a “Navigator.” These individuals are blessed of a third eye and are often afflicted by numerous other, far less stable mutations. Through the third (or Warp) eye, the Navigators can look upon the surging, impossible depths of the Warp and, unlike all others, not be driven utterly insane by that which looks back at them. By reference to the ever-shining psychic beacon of the Astronomicon on Terra, Navigators plot their course between the stars and ride the unreal tides of the Empyrean. When crossing the Warp, a vessel’s captain battens down the Warp shutters, turns his ship over to his Navigator, and prays for the souls of every man on board. The Navigators are so essential to the existence of the Imperium that they form a highly influential power base amongst its most powerful institutions. Each of the highly clannish Navigator Houses is a powerful mercantile concern with interests from one end of the Imperium to the other. Navigators are bonded to the Imperial Navy, the Chartist Captains, and to Rogue Trader lines in return for wealth, power, and influence unheard of in any other quarter.
 
@@ -9844,9 +9914,13 @@ The Jericho Reach at the end of the 41st Millennium is a realm of total war. Upo
 
 #### THE ADEPTUS MECHANICUS
 
-Technology in the Imperium of Man is the exclusive preserve of the Cult Mechanicus—the Adepts of the Machine God, or the Omnissiah. The age when machines served mankind has long gone, all but forgotten in the fires of a galaxy-wide calamity when technology, so it is said, turned upon its creators. Following this age, many worlds were cast into the benighted depths of primitivism, men reduced to savages grubbing about for sustenance in the ruins of once-glittering cities. Since then, the recovery of lost technology has been the responsibility of the Adeptus Mechanicus, whose Tech-Priests seek out and examine ancient “archaeotech” and who maintain those machines the Imperium cannot exist without. Entire planets—called forge worlds—churn out everything from lasguns to super-heavy tanks and, without them, the guns of the Imperium’s armies would fall silent and the enemies of mankind would surely prevail. The Adeptus Mechanicus is connected to the Imperium by a complex web of fealty and obligation, providing Tech-Priests to all of the Imperium’s numerous institutions. When the Emperor’s generals have need of the most potent war machines ever created, it is to the Adeptus Mechanicus that they turn. The mightiest weapons available are the god machines of the Legio Titanicus and self-propelled ordnance of the Centurio Ordinatus. Each of these arcane war machines is capable of levelling whole cities. The average subject or soldier of the Imperium is almost entirely ignorant of the workings of technology. While some are gifted with the secrets of the operation and basic maintenance of crude machines, most are fearful of invoking the wrath of the spirits that animate technology. Tinkering with such devices is a crime punishable by death, especially in the Imperial Guard, where victory or defeat might turn upon the correct use of barely understood weaponry. THE MINISTORUM
+Technology in the Imperium of Man is the exclusive preserve of the Cult Mechanicus—the Adepts of the Machine God, or the Omnissiah. The age when machines served mankind has long gone, all but forgotten in the fires of a galaxy-wide calamity when technology, so it is said, turned upon its creators. Following this age, many worlds were cast into the benighted depths of primitivism, men reduced to savages grubbing about for sustenance in the ruins of once-glittering cities. Since then, the recovery of lost technology has been the responsibility of the Adeptus Mechanicus, whose Tech-Priests seek out and examine ancient “archaeotech” and who maintain those machines the Imperium cannot exist without. Entire planets—called forge worlds—churn out everything from lasguns to super-heavy tanks and, without them, the guns of the Imperium’s armies would fall silent and the enemies of mankind would surely prevail. The Adeptus Mechanicus is connected to the Imperium by a complex web of fealty and obligation, providing Tech-Priests to all of the Imperium’s numerous institutions. When the Emperor’s generals have need of the most potent war machines ever created, it is to the Adeptus Mechanicus that they turn. The mightiest weapons available are the god machines of the Legio Titanicus and self-propelled ordnance of the Centurio Ordinatus. Each of these arcane war machines is capable of levelling whole cities. The average subject or soldier of the Imperium is almost entirely ignorant of the workings of technology. While some are gifted with the secrets of the operation and basic maintenance of crude machines, most are fearful of invoking the wrath of the spirits that animate technology. Tinkering with such devices is a crime punishable by death, especially in the Imperial Guard, where victory or defeat might turn upon the correct use of barely understood weaponry.
 
-It was not always the case that the Emperor was worshipped as a god, and there are a few branches of the Imperium, such as the Space Marines, that recall a time when he was considered a man. The Emperor himself is said to have railed against superstition and irrationality, resisting attempts by the adoring masses to deify him. Yet, after his death, it was perhaps inevitable that he should come to be regarded in this light. For the first few millennia of the Imperium’s history, there was no central or common religion, with numerous cults and sects competing for dominance. Each world came to adore the Emperor in its own way, according to its own culture and beliefs, and this is still the case in the 41st Millennium. Yet, just as planetary governors rule their worlds however they see fit, but must abide by the dictates of the High Lords of Terra, so the countless religions are overseen by the Ministorum, the galaxy-spanning church of the Imperial Creed. The teachings of the Imperial Creed are many and varied, yet there are several key tenets that bind its worshippers together across the vastness of the Imperium. Notably, they the hold that Emperor is a god and that he and he alone is the deliverer of mankind. They hold that humanity is fated to rule the entire galaxy and that any species that opposes this manifest destiny must be cast down without mercy. THE SPACE MARINES OF THE ADEPTUS ASTARTES
+#### THE MINISTORUM
+
+It was not always the case that the Emperor was worshipped as a god, and there are a few branches of the Imperium, such as the Space Marines, that recall a time when he was considered a man. The Emperor himself is said to have railed against superstition and irrationality, resisting attempts by the adoring masses to deify him. Yet, after his death, it was perhaps inevitable that he should come to be regarded in this light. For the first few millennia of the Imperium’s history, there was no central or common religion, with numerous cults and sects competing for dominance. Each world came to adore the Emperor in its own way, according to its own culture and beliefs, and this is still the case in the 41st Millennium. Yet, just as planetary governors rule their worlds however they see fit, but must abide by the dictates of the High Lords of Terra, so the countless religions are overseen by the Ministorum, the galaxy-spanning church of the Imperial Creed. The teachings of the Imperial Creed are many and varied, yet there are several key tenets that bind its worshippers together across the vastness of the Imperium. Notably, they the hold that Emperor is a god and that he and he alone is the deliverer of mankind. They hold that humanity is fated to rule the entire galaxy and that any species that opposes this manifest destiny must be cast down without mercy.
+
+#### THE SPACE MARINES OF THE ADEPTUS ASTARTES
 
 At the very dawn of the Age of Imperium, the Emperor set into motion the greatest endeavour mankind had ever undertaken. For millennia, the worlds settled by humans in ages past had been scattered by war and isolated by galaxy-wide Warp storms, yet the Emperor was gifted of godlike prescience and knew that a time would come when the worlds of Man would be reunited. In preparation for his Great Crusade, the Emperor created twenty sons, wrought from his own prodigious heritage. Each of these “Primarchs” was as a god amongst men, gifted with powers of body and intellect that made them appear the supreme evolution of mankind. Each of the Primarchs was to lead a mighty Legion of Space Marines, yet the entire undertaking was almost undermined at the very outset when disaster struck and the infant Primarchs were scattered to the ends of the galaxy. It was only later, with the Great Crusade well and truly underway, that the Primarchs were reunited with their gene-father and with the Legions that bore their own inheritance. For a short span of years, the Emperor and his progeny fought side by side to reunify the worlds of man and to destroy utterly those that would oppose humanity’s fate. Yet, when calamity struck, it was not by the hand of some alien oppressor, but by treachery within the ranks. Warmaster Horus, greatest and most favoured son of the Emperor, had made compacts with the vile things of the Warp. Brother turned upon brother and the entire Imperium was cast to the fires of a galactic civil war that only ended when Horus was dead at his father’s hand, and the Emperor was so wounded that only his ascension to the life-sustaining Golden Throne would keep his death at bay. Gifted of the blood of the Primarchs, the Space Marines of the Adeptus Astartes are the very finest warriors humanity can field. They are utterly dedicated to the defence of mankind, surrendering much of their own humanity in the eternal war against the heretic, the alien, and the daemon. They are selected from the most warlike societies, notably the savages of barbarous Feral Worlds and the ultra-violent gangers of the hive city bottoms. Few survive the selection process, let alone the years of trials that follow. Bodies already fit beyond compare are implanted with gene-engineered organs that boost the recipient’s prowess immeasurably. Mind, body, and soul are developed to the very pinnacle of human capability and beyond, the result is a warrior capable of facing any threat imaginable in the defence of mankind. Blessed with the most destructive weaponry and protected by the best armour available, the Space Marines are the champions of mankind, without whom disaster would have befallen the Imperium countless times throughout the long, bloody millennia.
 
@@ -9866,9 +9940,13 @@ The Screaming Vortex long ago consumed a vast region of space and some say it wa
 
 #### THE ADEPTUS ARBITES
 
-All planetary governments maintain their own standing police forces, commonly referred to as Enforcers, though there are as many actual titles as there are planets in the Imperial fold. Above this level, however, there exists a higher body, called the Adeptus Arbites, responsible for enforcing the Emperor’s law the galaxy over. The Adeptus Arbites care nothing for local mores, regulations, or codes. Instead, they brutally enforce those codes that remain constant across the entire Imperium and, in the 41st Millennium, there are entire libraries, sometimes the size of continents, dedicated to maintaining this vast body of statute. The Adeptus Arbites maintain a presence on all but the most isolated worlds. In the teeming hive cities there may be many thousands of Adeptus Arbites personnel, ever watchful for sedition, recidivism, and other such crimes, while less populated worlds might be home to but a single bastion-precinct. Aside from ruthlessly enforcing the Pax Imperialis, the Adeptus Arbites often play one other crucial role. Should rebellion or invasion overtake a planet, it is not uncommon for the fortified precincts of the Adeptus Arbites to be the sole remaining outpost of order. As such, they are charged with holding out long enough for an astropathic transmission to be broadcast and aid called in. In all likelihood, none of these bold defenders will be alive when liberation finally arrives, but their sacrifice will never be forgotten. THE GREY KNIGHTS
+All planetary governments maintain their own standing police forces, commonly referred to as Enforcers, though there are as many actual titles as there are planets in the Imperial fold. Above this level, however, there exists a higher body, called the Adeptus Arbites, responsible for enforcing the Emperor’s law the galaxy over. The Adeptus Arbites care nothing for local mores, regulations, or codes. Instead, they brutally enforce those codes that remain constant across the entire Imperium and, in the 41st Millennium, there are entire libraries, sometimes the size of continents, dedicated to maintaining this vast body of statute. The Adeptus Arbites maintain a presence on all but the most isolated worlds. In the teeming hive cities there may be many thousands of Adeptus Arbites personnel, ever watchful for sedition, recidivism, and other such crimes, while less populated worlds might be home to but a single bastion-precinct. Aside from ruthlessly enforcing the Pax Imperialis, the Adeptus Arbites often play one other crucial role. Should rebellion or invasion overtake a planet, it is not uncommon for the fortified precincts of the Adeptus Arbites to be the sole remaining outpost of order. As such, they are charged with holding out long enough for an astropathic transmission to be broadcast and aid called in. In all likelihood, none of these bold defenders will be alive when liberation finally arrives, but their sacrifice will never be forgotten.
 
-The Grey Knights are the secret defenders of mankind against the denizens of the Warp. They are the unseen and unheralded champions who, unknown to the teeming masses, have averted disaster on a galactic scale on countless occasions. The Grey Knights are a highly specialised Chapter of the Adeptus Astartes, serving under the Daemonhunters of the Ordo Malleus. Each is a warrior-psyker of prodigious skill and potency and his faith is so strong that not a single Battle Brother has turned to the Ruinous Powers in the ten thousand years of the Chapter’s existence. Clad in armour inscribed with the mightiest sigils of warding and wielding arms of arcane, sometimes even alien manufacture, the Grey Knights face daemonic enemies that no others could, or would, stand against. DAEMON WORLDS AND MERCIFUL EXTERMINATUS
+#### THE GREY KNIGHTS
+
+The Grey Knights are the secret defenders of mankind against the denizens of the Warp. They are the unseen and unheralded champions who, unknown to the teeming masses, have averted disaster on a galactic scale on countless occasions. The Grey Knights are a highly specialised Chapter of the Adeptus Astartes, serving under the Daemonhunters of the Ordo Malleus. Each is a warrior-psyker of prodigious skill and potency and his faith is so strong that not a single Battle Brother has turned to the Ruinous Powers in the ten thousand years of the Chapter’s existence. Clad in armour inscribed with the mightiest sigils of warding and wielding arms of arcane, sometimes even alien manufacture, the Grey Knights face daemonic enemies that no others could, or would, stand against.
+
+#### DAEMON WORLDS AND MERCIFUL EXTERMINATUS
 
 Chaos is a threat to mankind not just in a military sense, but in a spiritual one too. Just the knowledge that beings of immense power exist but a thought away, feeding on and feeding back into the passions of mortals, is considered too dangerous for all but the most trusted to bear. The common subject of the Imperium lives in a perpetual state of fear, ignorance and subjugation that is imposed not out of cruelty, but for the good of the Imperium as a whole. Yet, it is unavoidable that the Imperial Guard and other fighting arms must face the servants of Chaos on the field of battle. When they do so, they are bolstered by numerous preachers and confessors, for faith in the God-Emperor is the only true armour against the diabolic truth of the enemy. Facing even the mortal followers of the Ruinous Powers is known to tax most Imperial Guard units to the point where morale and spiritual well-being are tragically degraded. When facing those beings of Chaos native to the Warp—Daemons and those who wield their gifts, even the boldest Imperial Guard veteran is likely to be driven insane or corrupted beyond salvation. When entire worlds are overrun by the Daemons of Chaos, all hope of ever reclaiming them must be abandoned. When the blood offered to the Ruinous Powers by the slaying of the Emperor’s servants seeps into the very bedrock, the taint of Chaos is so ingrained it may never be cleansed. The world becomes the domain of fiends and daemons and, in time, the stuff of reality may become so compromised that the planet is transformed into a daemon world. In such cases, the Inquisition or similarly placed authorities might have no option but to declare Exterminatus and destroy it utterly. Exterminatus is a term used to describe a range of sanctions that can be brought against a condemned world, but all of them have the same end result. Every trace of life is utterly scoured from the world, right down to the cellular level, so that it is reduced to a barren rock as if life had never existed there at all. Shorn of the anchor of living souls, the daemons must retreat back to the Warp, or so it is hoped. In truth, some worlds are never exorcised of the taint of the Warp and remain charnel houses dedicated to the eternal suffering of those souls who fell in the defence of the Emperor’s realms.
 
@@ -11074,7 +11152,9 @@ He then issues them a requisition form with their Mission Assignment Gear to del
 
 Travel through a death world’s jungles is a danger under even the most ideal of circumstances. Considering that the planet’s Ork infestation offers an additional threat, the Player Characters should not approach this trip lightly. While a Chimera’s armoured hull should offer adequate protection against most predators, it also offers a loud and tempting target to the xenos. The characters need to measure the risks and rewards every step along the way, while maintaining a constant state of preparedness for unanticipated dangers. Even with an armoured transport, travelling through Skrynne’s wilderness is treacherous. Because of the dense trees
 
-Primary Objective: Discover the fate of the promethium refinery, and clear out any hostile forces in the area. Primary Objective: Hold the refinery until Imperial reinforcements arrive. Secondary Objective: Re-establish contact with Imperial Forces in the region. MISSION ASSIGNMENT GEAR
+Primary Objective: Discover the fate of the promethium refinery, and clear out any hostile forces in the area. Primary Objective: Hold the refinery until Imperial reinforcements arrive. Secondary Objective: Re-establish contact with Imperial Forces in the region.
+
+#### MISSION ASSIGNMENT GEAR
 
 • Chimera Armoured Transport with long-range voxcaster • Heavy bolter and 300 rounds ammunition • Six demolition charges • Field rations for two weeks • Damp weather gear
 

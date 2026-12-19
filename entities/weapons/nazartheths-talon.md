@@ -1,6 +1,6 @@
 ---
-title: "Na zartheth's Talon"
-slug: na-zartheths-talon
+title: "Nazartheth's Talon"
+slug: nazartheths-talon
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -11,7 +11,7 @@ sources:
 class: ["Melee"]
 ---
 
-# Na zartheth's Talon
+# Nazartheth's Talon
 
 ## Stats by game line
 

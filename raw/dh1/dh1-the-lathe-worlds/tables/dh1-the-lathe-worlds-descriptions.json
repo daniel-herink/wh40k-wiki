@@ -17,7 +17,7 @@
    "name": "Lathe-Laspistol",
    "kind": "weapon-ranged",
    "table_page": 61,
-   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null,
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
@@ -29,7 +29,7 @@
    "name": "Lathe-Lasrifle",
    "kind": "weapon-ranged",
    "table_page": 61,
-   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null,
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
@@ -41,7 +41,7 @@
    "name": "Lathe-Lasblaster",
    "kind": "weapon-ranged",
    "table_page": 61,
-   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null,
    "category_heading": "WEAPONS OF THE LATHES",
    "category_page": 60,
@@ -53,7 +53,7 @@
    "name": "Phased Plasma Rifle",
    "kind": "weapon-ranged",
    "table_page": 61,
-   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": "exact",
    "page": 61,
    "heading": "Phased Plasma Rifle",
@@ -66,7 +66,7 @@
    "name": "Catalytic Mass Driver",
    "kind": "weapon-ranged",
    "table_page": 61,
-   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": "exact",
    "page": 61,
    "heading": "Catalytic Mass Driver",
@@ -79,7 +79,7 @@
    "name": "Heavy Catalytic Mass Driver",
    "kind": "weapon-ranged",
    "table_page": 61,
-   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+   "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
    "match": null
   },
   {
@@ -88,7 +88,7 @@
    "name": "Coil-Whip",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 63,
-   "section": "ERS]V\u0011# *+\u0011:_eVXcR eVU >V ]VV\u0011HVRa`_d",
+   "section": "ERS]V\u0011# *+\u0011:_eVXcReVU >V]VV\u0011HVRa`_d",
    "match": "exact",
    "page": 63,
    "heading": "Coil Whip",
@@ -101,7 +101,7 @@
    "name": "Lathes Arc-Welder",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 63,
-   "section": "ERS]V\u0011# *+\u0011:_eVXcR eVU >V ]VV\u0011HVRa`_d",
+   "section": "ERS]V\u0011# *+\u0011:_eVXcReVU >V]VV\u0011HVRa`_d",
    "match": "exact",
    "page": 63,
    "heading": "Lathes Arc-Welder",
@@ -114,6 +114,24 @@
   {
    "table": 3,
    "row": 0,
+   "name": "Rapier",
+   "kind": "weapon-ranged",
+   "table_page": 64,
+   "section": "ERS]V\u0011# \"!+\u0011HVRa`_ 6^a]RTV^V_ed",
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Tarantula",
+   "kind": "weapon-ranged",
+   "table_page": 64,
+   "section": "ERS]V\u0011# \"!+\u0011HVRa`_ 6^a]RTV^V_ed",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 0,
    "name": "Percussion Mallet",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 65,
@@ -121,7 +139,7 @@
    "match": null
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 1,
    "name": "Omnissian Rod ††",
    "kind": "weapon-thrown-or-grenade",
@@ -134,16 +152,36 @@
    "chars": 1531
   },
   {
-   "table": 3,
+   "table": 4,
    "row": 2,
-   "name": "Venator Blade Me",
+   "name": "Venator Blade",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 65,
    "section": "ERS]V\u0011#¶\"\"+\u0011>V]VV HVRa`_d",
-   "match": null
+   "match": "exact",
+   "page": 65,
+   "heading": "Venator Blade",
+   "text": "Only ever seen in the hands of the Crimson Guard, the Venator Blade is a long dagger of Lathe construction. Like other Lathe weapons, its exceptional craftsmanship makes it almost impossible to destroy, whilst dealing far more damage than normal. A Venator Blade grants its user a +15 to Weapon Skill Tests and cannot be destroyed by the effects of a Power Field. It counts as having an Armour value of 35 if directly attacked. Venator Blades are always considered Best Craftsmanship, and these bonuses are already included in their rules.",
+   "chars": 539
   },
   {
-   "table": 4,
+   "table": 5,
+   "row": 0,
+   "name": "Crimson Armour",
+   "kind": "armour",
+   "table_page": 65,
+   "section": "ERS]V\u0011# \"#+\u00112c^`fc",
+   "match": "exact",
+   "page": 65,
+   "heading": "Crimson Armour",
+   "text": "Only issued to the Crimson Guard, this armour is in many ways a standard set of Storm Trooper carapace armour. Where it differs are both its weight, reduced significantly thanks to the extraordinary manufacturing techniques of the Lathes, and the internal systems built into the armour’s intimidating, skull-shaped mask.",
+   "chars": 320,
+   "category_heading": "Crimson Armour",
+   "category_page": 65,
+   "category_text": "Only issued to the Crimson Guard, this armour is in many ways a standard set of Storm Trooper carapace armour. Where it differs are both its weight, reduced significantly thanks to the extraordinary manufacturing techniques of the Lathes, and the internal systems built into the armour’s intimidating, skull-shaped mask."
+  },
+  {
+   "table": 6,
    "row": 0,
    "name": "Haywire Grenade",
    "kind": "weapon-ranged",
@@ -159,7 +197,7 @@
    "category_text": "Despite their harmful effects upon machines, haywire devices are sanctioned by the Adeptus Mechanicus, and various patterns of Haywire Grenade are manufactured throughout the Calixis Sector."
   },
   {
-   "table": 4,
+   "table": 6,
    "row": 1,
    "name": "Purity Round",
    "kind": "weapon-ranged",
@@ -172,12 +210,12 @@
    "chars": 485
   },
   {
-   "table": 4,
-   "row": 2,
-   "name": "Core-Gel —",
-   "kind": "weapon-ranged",
+   "table": 7,
+   "row": 0,
+   "name": "Core-Gel",
+   "kind": "gear",
    "table_page": 66,
-   "section": "ARGEAR AND EQUIPMENT",
+   "section": null,
    "match": "exact",
    "page": 66,
    "heading": "Core-Gel",
@@ -185,12 +223,12 @@
    "chars": 873
   },
   {
-   "table": 4,
-   "row": 3,
+   "table": 7,
+   "row": 1,
    "name": "Scatter-Caster",
-   "kind": "weapon-ranged",
+   "kind": "gear",
    "table_page": 66,
-   "section": "ARGEAR AND EQUIPMENT",
+   "section": null,
    "match": "exact",
    "page": 66,
    "heading": "Scatter-Caster",
@@ -198,7 +236,7 @@
    "chars": 907
   },
   {
-   "table": 5,
+   "table": 8,
    "row": 0,
    "name": "Alatus-Pattern Jump Pack",
    "kind": "gear",
@@ -207,11 +245,11 @@
    "match": "exact",
    "page": 66,
    "heading": "Alatus-Pattern Jump Pack",
-   "text": "Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. '&",
-   "chars": 1080
+   "text": "Broad and baroque in design, the Alatus-pattern Jump Pack differs from other, similar, devices due to the way it is surgically attached to the user and draws its power internally from their Potentia Coil. Plugs and connections from the unit link directly into the user’s nervous system, allowing them to control the Jump Pack’s movements with the slightest thought. Often taking the form of a sweeping pair of mechanical wings, the Alatus-pattern Jump Pack is a common sight among the elite Celerii formations of the Crimson Guard—the personal bodyguards of the Venatorii commanders. The Alatus-pattern Jump Pack doubles the user’s base movement value, or can be used to gain the Flyer (12) Trait for up to one minute. Extended flights tend to drain Potentia Coils far quicker than short jumps, so the user must pass a Challenging (+0) Toughness Test after using the jump pack to gain the Flyer Trait or gain one level of Fatigue. The mechanical wings grant the user the Fear (1) Trait, and can be used to buffet the enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack. '&",
+   "chars": 1199
   },
   {
-   "table": 5,
+   "table": 8,
    "row": 1,
    "name": "Enhanced Potentia Coil",
    "kind": "gear",
@@ -224,7 +262,7 @@
    "chars": 1415
   },
   {
-   "table": 5,
+   "table": 8,
    "row": 2,
    "name": "Lathes Mechadendrite Stabilisers",
    "kind": "gear",
@@ -237,16 +275,20 @@
    "chars": 1128
   },
   {
-   "table": 5,
+   "table": 8,
    "row": 3,
-   "name": "Perinetus-Patt ern Servo-Ha rness",
+   "name": "Perinetus-Pattern Servo-Harness",
    "kind": "gear",
    "table_page": 67,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 67,
+   "heading": "Perinetus-Pattern Servo-Harness",
+   "text": "As one of the main voidship construction and repair facilities within the Calixis Sector, forge world Perinetus has developed numerous adaptive technologies to make working in zero-gravity environments easier and more efficient. One such device is the Perinetus- Pattern Servo-Harness, a large, backpack-like cybernetic that gives its user the ability to carry and use more tools simultaneously as they float around damaged and unfinished vessels. Additionally, small manoeuvring thrusters sprout from various points across the harness, allowing for greater control in environments without gravity. At a minimum, each Perinetus-Pattern Servo-Harness consists of one Manipulator Mechadendrite, one Utility Mechadendrite, a Combi-tool, a Fyceline Torch, and a Plasma Cutter. The torch is identical to a Flamer. The plasma cutter can burn through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster); it may also be used as a Plasma Pistol with a Range of 10m. A Perinetus-pattern Servo-Harness also has several manoeuvring thrusters, that grant the user the Flyer (6) Trait when used in areas with very low or no gravity. A character with Talents that allow him to make Multiple Attacks may use any weapon (or equivalent) on his Perinetus- Pattern Servo-Harness for any of the attacks he would normally be allowed, subject to all normal limitations including weapon Class. Additionally, the user may use his normal Reaction to make a single shot or strike with any one weapon on the harness. The attachments on the Perinetus-pattern Servo-Harness can be swapped out for other items, such as other forms of Mechadendrites, Bulkhead Cutters, and even full-sized Servo- Arms. The Talents Mechadendrite Use (Manipulator) and (Utility) are required in order to use a Perinetus-pattern Servo-Harness, and the user must possess the Mechanicus Implants Trait.",
+   "chars": 1911
   },
   {
-   "table": 5,
+   "table": 8,
    "row": 4,
    "name": "Servo-Claw",
    "kind": "gear",
@@ -259,7 +301,7 @@
    "chars": 1397
   },
   {
-   "table": 6,
+   "table": 9,
    "row": 0,
    "name": "Spatha-Pattern Servitor",
    "kind": "gear",
@@ -268,7 +310,7 @@
    "match": null
   },
   {
-   "table": 6,
+   "table": 9,
    "row": 1,
    "name": "Remidium-Pattern Servitor",
    "kind": "gear",
@@ -277,7 +319,7 @@
    "match": null
   },
   {
-   "table": 6,
+   "table": 9,
    "row": 2,
    "name": "Velox-Pattern Servitor",
    "kind": "gear",
@@ -286,12 +328,73 @@
    "match": null
   },
   {
-   "table": 6,
+   "table": 9,
    "row": 3,
    "name": "C.A.T.",
    "kind": "gear",
    "table_page": 69,
    "section": null,
+   "match": null
+  },
+  {
+   "table": 10,
+   "row": 0,
+   "name": "Holo-Clone",
+   "kind": "weapon-ranged",
+   "table_page": 71,
+   "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+   "match": "exact",
+   "page": 70,
+   "heading": "Holo-Clone",
+   "text": "The Holo-Clone’s origins are a lingering Lathes mystery. Long ago, a work party of Lathesmasters discovered a cache of these ancient devices deep within one of Lathe-Het’s many subterranean vaults. Word of the discovery spread quickly, and the entire cache was sent to Forge Master Castellar as a gift. However, before the venerable Magos could receive them, they were stolen and whisked away from the planet, possibly an act of the radical Disciples of Thule. Holo-Clones still show up from time to time, and fetch a heavy price on the Calixian black market. A Holo-Clone creates a duplicate image of the user, and is used to fool attackers into thinking that the user is in two places at once. Anyone using a Holo-Clone gains a +30 bonus to all Dodge and Parry Tests that he is called to make for as long as the device is active. Attackers who pass a Very Hard (–30) Perception Test as a Half Action before making their attack can identify the holographic image, negating this bonus for that Round. Holo-Clones have enough power to last for 1d10+6 minutes, and take 1d5 hours to recharge. Each is small enough to be clipped on a belt, or worn about the neck.",
+   "chars": 1160
+  },
+  {
+   "table": 10,
+   "row": 1,
+   "name": "Midath-Pattern Power Glove",
+   "kind": "weapon-ranged",
+   "table_page": 71,
+   "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+   "match": "exact",
+   "page": 70,
+   "heading": "Midath-Pattern Power Glove",
+   "text": "The forge world of Midath is a lingering enigma for the Calixian Mechanicus. Some of the Lathe’s earliest records speak of Midath as a grand forge world, capable of building superheavy vehicles, void-ships, and even Titan components. Such a forge world would be a wondrous boon to the Calixis Sector, if only it could be found. The forge world has been “missing” for as long as anyone can remember, to the point where some question whether it was ever real in the first place. There are many arguments for and against the existence of Midath, but one of the strongest proofs is an exceptionally rare melee weapon known as the Midath-pattern Power Glove. Consisting of a single sheath that extends all the way to the shoulder, the flexible golden material that makes up most of the glove is of a substance unknown to the Mechanicus. It bends and flexes without resistance, and never crinkles or ruffles, maintaining its smooth, reflective surface at all times. Once active, the glove acts much like a standard power fist, albeit a low-powered one, but as the power field surrounds the entire length of the user’s arm it can be used to parry quite effectively. Unfortunately, it is this same power field that tends to cause damage to the nervous system the longer the glove is activated, limiting its use in extended combat actions. Those who have studied the Midath glove determined that each glove was made to order, matching the specifications of their user in every way. Who these weapons once belonged to will likely never be known, and most of the remaining gloves sit in the private collections of high Calixian nobles A Midath-pattern Power Glove imposes a –10 penalty on all Weapon Skill Tests made when attacking, but a +10 bonus to Parry Tests. Every Round that a Midath-pattern Power Glove remains active, the user must take an Ordinary (+10) Toughness Test or suffer 1d10 Toxic Damage that ignores Armour and Toughness Bonus. '*",
+   "chars": 1939
+  },
+  {
+   "table": 10,
+   "row": 2,
+   "name": "Psybernetics",
+   "kind": "weapon-ranged",
+   "table_page": 71,
+   "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+   "match": "exact",
+   "page": 71,
+   "heading": "Psybernetics",
+   "text": "Throughout the ages, many Tech-Priests have studied humanity’s disturbing ability to harness the Warp. Most of these studies have been conducted with a biological slant, as the Tech-Priests search for the root-causes of the mutations that grant these gifts. Some Tech-Priests have taken a different tact, looking for technologies that can harness the power of the Warp and, if implanted like a regular cybernetic, give the user psychic powers. Research into these “psybernetics” was deemed high tech-heresy millennia ago; within the Calixis Sector, any attempt to revive this technology is met with harsh sanctions from the Lords Dragon and the Inquisition. Nevertheless, this hasn’t stopped some radical Tech-Priests on remote and hidden research installations across the Lathe Worlds from attempting to comprehend such mysteries. Psybernetics are implanted within the user’s head, and follow the standard rules for cybernetic implantation (see page 153 of the DARK HERESY Core Rulebook). Once implanted, the user gains 2d10 Insanity and 1d10 Corruption Points as the ability to access the raw power of the Warp floods their psyche. Assuming he is not driven insane, the user automatically gains a Psy-Rating equal to half his Willpower Bonus (rounded up) and one randomly generated Minor Psychic Power for every point of Psy-Rating. He gains a new, randomly generated Minor Psychic Power every time his Psy-Rating increases, but cannot take Discipline Powers. Psybernetics are extremely heretical devices, and unauthorised possession is a highly dangerous affair. (!",
+   "chars": 1568
+  },
+  {
+   "table": 10,
+   "row": 3,
+   "name": "Reclamator Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 71,
+   "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+   "match": "exact",
+   "page": 71,
+   "heading": "Reclamator Rifle",
+   "text": "The self-styled “Fabricator” of the Cyclopean Network, a man with no patience for the weaker minds of his peers and the impediments they caused to his research, eventually left the Calixis Sector in disgust. Various Lathes factions fell upon the abandoned stations in orbit of Cyclopea, hungry for the knowledge the Fabricator had left behind, and one small sect of Tech-Priests discovered a hidden data-core filled with research into lost forms of radiation weaponry. The first result of the Fabricator’s research appeared to be the proscribed Rad Cleanser, but it hinted at a more dangerous process that could reclaim implanted cybernetics from still-living targets without damaging them. The sect took the data to the Lathe System to create the first of these “Reclamators,” but the peculiar shifts in gravity made the process extremely difficult. To protect its fragile inner workings, they kept the incomplete Reclamator in stasis for long periods of the year, and the first prototype took over a decade to build. The results, however, were both remarkable and deadly, and the sect has since begun secretly manufacturing more of the rifles to fund their research into large scale “Reclamator Chambers,” one of the many other items hinted at in the Fabricator’s notes. The Reclamator Rifle completely ignores Armour and has no effect on technological items. Victims killed in this manner leave any weapons, armour, cybernetics, and any other nonliving items completely intact and undamaged. Reclamator Rifles require six hours and some sort of power source to recharge. They also take a very long time to construct, and tend to fail catastrophically in areas of high and low gravity, gaining the Inaccurate, Overheats, and Unreliable Weapon Qualities.",
+   "chars": 1755
+  },
+  {
+   "table": 10,
+   "row": 4,
+   "name": "Vision Cowl",
+   "kind": "weapon-ranged",
+   "table_page": 71,
+   "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
    "match": null
   }
  ]

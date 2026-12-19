@@ -1,7 +1,7 @@
 {
  "slug": "dh1-book-of-judgement",
  "pages": 146,
- "chars": 629790,
+ "chars": 629808,
  "avg_chars": 4313,
  "empty_pages": [
   1,
@@ -18,6 +18,6 @@
  "tables_rendered": 7,
  "lig_joins": 498,
  "dup_ratio": 0.0226,
- "seconds": 40.3,
+ "seconds": 10.8,
  "error": null
 }

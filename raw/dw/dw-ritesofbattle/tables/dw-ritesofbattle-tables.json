@@ -4,6 +4,1091 @@
  "line": "dw",
  "tables": [
   {
+   "page": 141,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Breaching Rounds",
+      "Req": "8",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 673.0
+    },
+    {
+     "cells": {
+      "Name": "Ignis Rounds",
+      "Req": "10",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 684.5
+    },
+    {
+     "cells": {
+      "Name": "Penetrator Rounds",
+      "Req": "6",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 696.5
+    },
+    {
+     "cells": {
+      "Name": "Razorweb Ammo",
+      "Req": "6",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 709.0
+    },
+    {
+     "cells": {
+      "Name": "Shredder Rounds",
+      "Req": "7",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 721.5
+    },
+    {
+     "cells": {
+      "Name": "Slug Rounds",
+      "Req": "4",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 733.5
+    }
+   ],
+   "header_x": [
+    351.0,
+    442.1,
+    474.3
+   ],
+   "y": 659.5,
+   "zone": {
+    "x0": 343.0,
+    "x1": 602.9,
+    "baselines": [
+     659.5,
+     673.0,
+     684.5,
+     696.5,
+     709.0,
+     721.5,
+     733.5
+    ]
+   }
+  },
+  {
+   "page": 142,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolter (Hesh)",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing, Accurate, Reliable",
+      "Wt": "15",
+      "Req": "Special**",
+      "Renown": "Special**"
+     },
+     "section": "Bolt Weapons",
+     "y": 100.0
+    },
+    {
+     "cells": {
+      "Name": "Guardian Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "14",
+      "Rld": "Full",
+      "Special": "Tearing, Accurate, Reliable",
+      "Wt": "5.5",
+      "Req": "Special",
+      "Renown": "Distinguished"
+     },
+     "section": "Bolt Weapons",
+     "y": 134.0
+    },
+    {
+     "cells": {
+      "Name": "Barrage Plasma Gun",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+7 E",
+      "Pen": "8",
+      "Clip": "30",
+      "Rld": "4 Full",
+      "Special": "Overheats, Volatile",
+      "Wt": "30",
+      "Req": "28",
+      "Renown": "Distinguished"
+     },
+     "section": "Plasma Weapons",
+     "y": 175.5
+    },
+    {
+     "cells": {
+      "Name": "Barrage Plasma Pistol",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+6 E",
+      "Pen": "8",
+      "Clip": "9",
+      "Rld": "3 Full",
+      "Special": "Overheats, Volatile",
+      "Wt": "7",
+      "Req": "32",
+      "Renown": "Famed"
+     },
+     "section": "Plasma Weapons",
+     "y": 198.5
+    },
+    {
+     "cells": {
+      "Name": "Conflagration Infernus Pistol",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "15",
+      "Clip": "2",
+      "Rld": "Full",
+      "Special": "–",
+      "Wt": "5",
+      "Req": "35",
+      "Renown": "Distinguished"
+     },
+     "section": "Melta Weapons",
+     "y": 235.0
+    },
+    {
+     "cells": {
+      "Name": "Conflagration Meltagun",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "15",
+      "Clip": "4",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "14",
+      "Req": "35",
+      "Renown": "Distinguished"
+     },
+     "section": "Melta Weapons",
+     "y": 258.0
+    },
+    {
+     "cells": {
+      "Name": "Firestorm Multi-melta",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "5d10+5 E",
+      "Pen": "15",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Blast (2), Recharge, Volatile",
+      "Wt": "70",
+      "Req": "65",
+      "Renown": "Distinguished"
+     },
+     "section": "Melta Weapons",
+     "y": 286.5
+    },
+    {
+     "cells": {
+      "Name": "Balefire Gun",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 E",
+      "Pen": "3",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame, Toxic",
+      "Wt": "7",
+      "Req": "16",
+      "Renown": "Respected"
+     },
+     "section": "Flame Weapons",
+     "y": 328.0
+    },
+    {
+     "cells": {
+      "Name": "Immolation Rifle",
+      "Class": "Basic",
+      "Range": "25m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+5 E *",
+      "Pen": "1",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Flame",
+      "Wt": "5",
+      "Req": "15",
+      "Renown": "—"
+     },
+     "section": "Flame Weapons",
+     "y": 351.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Assault Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/5",
+      "Dam": "2d10+4 I",
+      "Pen": "0",
+      "Clip": "20",
+      "Rld": "Full",
+      "Special": "Reliable, Scatter",
+      "Wt": "10",
+      "Req": "7",
+      "Renown": "—"
+     },
+     "section": "Solid Projectile Weapons",
+     "y": 387.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Armoursbane Missile-Launcher",
+      "Class": "Heavy",
+      "Range": "200",
+      "RoF": "S/–/–",
+      "Dam": "**",
+      "Pen": "**",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "–",
+      "Wt": "12",
+      "Req": "15",
+      "Renown": "—"
+     },
+     "section": "Launchers",
+     "y": 434.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Webber",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Blast (5) Snare",
+      "Wt": "8",
+      "Req": "10",
+      "Renown": "Distinguished"
+     },
+     "section": "Exotic Weapons",
+     "y": 481.5
+    },
+    {
+     "cells": {
+      "Name": "Atomizer Cannon",
+      "Class": "Heavy",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+4 E",
+      "Pen": "8",
+      "Clip": "25",
+      "Rld": "3 Full",
+      "Special": "Blast (5), Devastating (4) Volatile",
+      "Wt": "80",
+      "Req": "50",
+      "Renown": "Famed"
+     },
+     "section": "Exotic Weapons",
+     "y": 510.0
+    },
+    {
+     "cells": {
+      "Name": "Deathwatch Graviton Cannon",
+      "Class": "Heavy",
+      "Range": "45m",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "–",
+      "Clip": "5",
+      "Rld": "3 Full",
+      "Special": "Blast (5)",
+      "Wt": "65",
+      "Req": "45",
+      "Renown": "Distinguished"
+     },
+     "section": "Exotic Weapons",
+     "y": 544.0
+    },
+    {
+     "cells": {
+      "Name": "Seismic Escalation Detonator",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+10 I per round",
+      "Pen": "–",
+      "Clip": "Special",
+      "Rld": "3 Full",
+      "Special": "Blast (10)",
+      "Wt": "40",
+      "Req": "40",
+      "Renown": "—"
+     },
+     "section": "Exotic Weapons",
+     "y": 578.0
+    },
+    {
+     "cells": {
+      "Name": "Techxorcism Gun",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+4 E",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Shocking, Special",
+      "Wt": "",
+      "Req": "30",
+      "Renown": "Respected"
+     },
+     "section": "Exotic Weapons",
+     "y": 606.5
+    },
+    {
+     "cells": {
+      "Name": "Mk.IX Ultra-Pattern Sharpshooter’s Rifle",
+      "Class": "Heavy",
+      "Range": "250m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Accurate, Felling (1) Toxic",
+      "Wt": "4",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": "Exotic Weapons",
+     "y": 640.5
+    }
+   ],
+   "header_x": [
+    43.8,
+    104.2,
+    137.7,
+    172.2,
+    204.5,
+    257.0,
+    280.8,
+    313.3,
+    345.3,
+    391.8,
+    417.0,
+    456.5
+   ],
+   "y": 63.5,
+   "footnotes": [
+    "* To organic targets only. This weapon deals no damage to inorganic targets."
+   ],
+   "zone": {
+    "x0": 35.8,
+    "x1": 602.9,
+    "baselines": [
+     63.5,
+     77.0,
+     89.0,
+     100.0,
+     110.5,
+     123.0,
+     128.5,
+     134.0,
+     139.5,
+     144.5,
+     157.5,
+     170.0,
+     175.5,
+     181.0,
+     193.0,
+     198.5,
+     204.0,
+     217.0,
+     229.5,
+     235.0,
+     240.0,
+     252.5,
+     258.0,
+     263.5,
+     275.5,
+     281.0,
+     286.5,
+     292.0,
+     297.5,
+     310.5,
+     322.5,
+     328.0,
+     333.5,
+     346.0,
+     351.5,
+     356.5,
+     369.5,
+     382.0,
+     387.5,
+     393.0,
+     406.0,
+     418.5,
+     429.0,
+     434.5,
+     440.0,
+     450.5,
+     464.0,
+     476.0,
+     481.5,
+     487.0,
+     499.5,
+     504.5,
+     510.0,
+     515.5,
+     521.0,
+     533.0,
+     544.0,
+     555.0,
+     567.0,
+     572.5,
+     578.0,
+     583.5,
+     588.5,
+     601.0,
+     606.5,
+     612.0,
+     624.0,
+     629.5,
+     635.0,
+     640.5,
+     646.0,
+     651.0,
+     656.5
+    ]
+   }
+  },
+  {
+   "page": 146,
+   "header": [
+    "Name",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Combat Webbing",
+      "Req": "3",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Grapnel",
+      "Req": "3",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Grav Chute",
+      "Req": "5",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 106.5
+    },
+    {
+     "cells": {
+      "Name": "Auto-sense Goggles",
+      "Req": "10",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 118.5
+    },
+    {
+     "cells": {
+      "Name": "Cameleoline Cloak",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 131.0
+    },
+    {
+     "cells": {
+      "Name": "Cameleoline Tarpaulin",
+      "Req": "5",
+      "Renown": "–—"
+     },
+     "section": null,
+     "y": 143.5
+    },
+    {
+     "cells": {
+      "Name": "Clavis",
+      "Req": "—*",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 155.5
+    },
+    {
+     "cells": {
+      "Name": "Diagnosticator",
+      "Req": "25**",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 168.0
+    },
+    {
+     "cells": {
+      "Name": "Grav-flares",
+      "Req": "7",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 181.0
+    },
+    {
+     "cells": {
+      "Name": "Infiltriol Enamel",
+      "Req": "10",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 193.0
+    },
+    {
+     "cells": {
+      "Name": "Luminator Signal Flare Capsules",
+      "Req": "5",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 210.5
+    },
+    {
+     "cells": {
+      "Name": "Siege Auspex",
+      "Req": "13",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 229.0
+    },
+    {
+     "cells": {
+      "Name": "Stalker Flares",
+      "Req": "8",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 241.0
+    },
+    {
+     "cells": {
+      "Name": "Vivisection Gage",
+      "Req": "35***",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 253.0
+    },
+    {
+     "cells": {
+      "Name": "Bionic Hand",
+      "Req": "10",
+      "Renown": "Distinguished"
+     },
+     "section": "Cybernetics",
+     "y": 277.5
+    },
+    {
+     "cells": {
+      "Name": "Psyber-Raven",
+      "Req": "20",
+      "Renown": "Famed"
+     },
+     "section": "Psyber Familiars",
+     "y": 302.5
+    },
+    {
+     "cells": {
+      "Name": "Rosarius",
+      "Req": "N/A",
+      "Renown": "—"
+     },
+     "section": "Force Fields",
+     "y": 327.0
+    },
+    {
+     "cells": {
+      "Name": "Tripod",
+      "Req": "3",
+      "Renown": "—"
+     },
+     "section": "Weapon Upgrades",
+     "y": 351.5
+    },
+    {
+     "cells": {
+      "Name": "Vox-Operated",
+      "Req": "5",
+      "Renown": "Distinguished"
+     },
+     "section": "Weapon Upgrades",
+     "y": 364.0
+    }
+   ],
+   "header_x": [
+    291.8,
+    400.6,
+    447.8
+   ],
+   "y": 69.5,
+   "footnotes": [
+    "*Only issued to Deathwatch Keepers",
+    "**Only issued to Techmarines",
+    "*** Only issued to Apothecaries"
+   ],
+   "zone": {
+    "x0": 283.8,
+    "x1": 602.9,
+    "baselines": [
+     69.5,
+     81.5,
+     94.0,
+     106.5,
+     118.5,
+     131.0,
+     143.5,
+     155.5,
+     168.0,
+     181.0,
+     193.0,
+     205.0,
+     210.5,
+     217.0,
+     229.0,
+     241.0,
+     253.0,
+     265.0,
+     277.5,
+     290.0,
+     302.5,
+     314.5,
+     327.0,
+     339.5,
+     351.5,
+     364.0
+    ]
+   }
+  },
+  {
+   "page": 148,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Executioner Axe",
+      "Class": "Malee",
+      "Dam": "2d10+8 E",
+      "Pen": "6",
+      "Special": "Power Field, Unwieldy, Felling (1)",
+      "Wt": "22",
+      "Req": "25",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Claymore",
+      "Class": "Melee",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Special": "Power Field, Unwieldy, Devastating (1)",
+      "Wt": "18",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 99.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Falchion",
+      "Class": "Melee",
+      "Dam": "1d10+4 E",
+      "Pen": "5",
+      "Special": "Power Field, Razor Sharp",
+      "Wt": "7",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Spear",
+      "Class": "Melee",
+      "Dam": "1d10+6 E",
+      "Pen": "7",
+      "Special": "Power Field",
+      "Wt": "8",
+      "Req": "15",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 129.5
+    },
+    {
+     "cells": {
+      "Name": "Breaching Augur",
+      "Class": "Melee",
+      "Dam": "4d10+3 R",
+      "Pen": "7",
+      "Special": "Tearing, Unwieldy, Power Field",
+      "Wt": "28",
+      "Req": "18",
+      "Renown": "–"
+     },
+     "section": null,
+     "y": 142.0
+    },
+    {
+     "cells": {
+      "Name": "Bulkhead Shears",
+      "Class": "Melee",
+      "Dam": "4d10+5 R",
+      "Pen": "6",
+      "Special": "Tearing, Unwieldy",
+      "Wt": "10",
+      "Req": "17",
+      "Renown": "–"
+     },
+     "section": null,
+     "y": 154.0
+    },
+    {
+     "cells": {
+      "Name": "Crozius Arcanum",
+      "Class": "Melee",
+      "Dam": "1d10+7 E",
+      "Pen": "7",
+      "Special": "Balanced, Power Field",
+      "Wt": "10",
+      "Req": "—",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 166.5
+    }
+   ],
+   "header_x": [
+    43.8,
+    136.1,
+    175.5,
+    227.5,
+    253.2,
+    377.4,
+    404.5,
+    446.3
+   ],
+   "y": 69.5,
+   "zone": {
+    "x0": 35.8,
+    "x1": 602.9,
+    "baselines": [
+     69.5,
+     81.5,
+     94.0,
+     99.5,
+     105.0,
+     117.0,
+     129.5,
+     142.0,
+     154.0,
+     166.5
+    ]
+   }
+  },
+  {
+   "page": 148,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Anti-Plant Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10 E*",
+      "Pen": "0",
+      "Special": "Blast (3)",
+      "Wt": "0.5",
+      "Req": "18",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 237.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Anti-Plant Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "5d10 E*",
+      "Pen": "0",
+      "Special": "Blast (5)",
+      "Wt": "1",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 260.5
+    },
+    {
+     "cells": {
+      "Name": "Concussion Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "—",
+      "Dam": "4d10 I",
+      "Pen": "3",
+      "Special": "Concussive, Blast (3)",
+      "Wt": "0.5",
+      "Req": "18",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 284.0
+    },
+    {
+     "cells": {
+      "Name": "Concussion Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "6d10 I",
+      "Pen": "5",
+      "Special": "Concussive, Blast (5)",
+      "Wt": "1",
+      "Req": "20",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 307.0
+    },
+    {
+     "cells": {
+      "Name": "Cryo Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "3",
+      "Special": "Blast (3)",
+      "Wt": "0.5",
+      "Req": "18",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 324.5
+    },
+    {
+     "cells": {
+      "Name": "Hopper Mine",
+      "Class": "Placed Explosive",
+      "Range": "2m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+5 I",
+      "Pen": "3",
+      "Special": "Blast",
+      "Wt": "2",
+      "Req": "5",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 342.5
+    },
+    {
+     "cells": {
+      "Name": "Inhalation Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "**",
+      "Pen": "0",
+      "Special": "Blast (5)",
+      "Wt": "2",
+      "Req": "—",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 365.5
+    },
+    {
+     "cells": {
+      "Name": "Melta Bomb",
+      "Class": "Placed Explosive",
+      "Range": "5m",
+      "RoF": "S/–/–",
+      "Dam": "6d10+7 E",
+      "Pen": "15",
+      "Special": "Blast (5)",
+      "Wt": "4",
+      "Req": "12",
+      "Renown": "—"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 388.5
+    },
+    {
+     "cells": {
+      "Name": "Monoball Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "5d10+5 R",
+      "Pen": "6",
+      "Special": "Blast (3), Tearing",
+      "Wt": "0.5",
+      "Req": "50",
+      "Renown": "Distinguished"
+     },
+     "section": "Table 3–5: Mines, Grenades, and Missiles",
+     "y": 412.0
+    }
+   ],
+   "header_x": [
+    43.8,
+    103.4,
+    147.1,
+    189.6,
+    230.4,
+    276.5,
+    312.6,
+    358.7,
+    404.9,
+    440.3
+   ],
+   "y": 220.0,
+   "footnotes": [
+    "*Only vs. plant life",
+    "**The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate."
+   ],
+   "zone": {
+    "x0": 35.8,
+    "x1": 602.9,
+    "baselines": [
+     204.0,
+     220.0,
+     232.0,
+     237.5,
+     243.0,
+     255.5,
+     260.5,
+     266.0,
+     278.5,
+     284.0,
+     289.5,
+     301.5,
+     307.0,
+     312.5,
+     324.5,
+     337.0,
+     342.5,
+     348.0,
+     360.0,
+     365.5,
+     371.0,
+     383.5,
+     388.5,
+     394.0,
+     406.5,
+     412.0,
+     417.5
+    ]
+   }
+  },
+  {
    "page": 148,
    "header": [
     "Name",
@@ -17,38 +1102,38 @@
    "rows": [
     {
      "cells": {
-      "Name": "De athwatchSco ut Arm our",
-      "Locations": "Arms, Bo dy, Legs",
+      "Name": "Deathwatch Scout Armour",
+      "Locations": "Arms, Body, Legs",
       "AP": "6",
       "Wt": "30 kg",
       "Req": "N/A",
       "Renown": "—"
      },
-     "section": null,
+     "section": "Table 3–6: Armour",
      "y": 504.5
     },
     {
      "cells": {
-      "Name": "Fe nris Pat ternW olf He lm",
+      "Name": "Fenris Pattern Wolf Helm",
       "Locations": "Head",
       "AP": "8",
       "Wt": "4 kg",
       "Req": "N/A",
       "Renown": "Respected"
      },
-     "section": null,
+     "section": "Table 3–6: Armour",
      "y": 517.0
     },
     {
      "cells": {
-      "Name": "Sk ul l Helm",
-      "Locations": "He ad",
+      "Name": "Skull Helm",
+      "Locations": "Head",
       "AP": "9",
       "Wt": "4 kg",
       "Req": "N/A",
       "Renown": "—"
      },
-     "section": null,
+     "section": "Table 3–6: Armour",
      "y": 529.0
     }
    ],
@@ -66,10 +1151,577 @@
     "x0": 35.8,
     "x1": 602.9,
     "baselines": [
+     476.5,
      492.0,
      504.5,
      517.0,
      529.0
+    ]
+   }
+  },
+  {
+   "page": 159,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chain of Zeal",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "3",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Witchbane",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+5 R",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Balanced, Tearing",
+      "Wt": "8",
+      "Req": "10",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 99.5
+    },
+    {
+     "cells": {
+      "Name": "Octavio’s Burden",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "18",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 122.5
+    },
+    {
+     "cells": {
+      "Name": "Wings of Saronath",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "45",
+      "Req": "45",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 145.5
+    },
+    {
+     "cells": {
+      "Name": "Furious Vengeance",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "8",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing, Felling (1)",
+      "Wt": "18",
+      "Req": "25",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 169.0
+    },
+    {
+     "cells": {
+      "Name": "Duty’s End",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "12",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 186.5
+    },
+    {
+     "cells": {
+      "Name": "Strikers of Allerox",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "4",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 204.5
+    },
+    {
+     "cells": {
+      "Name": "Teeth of the Blizzard",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+12 E",
+      "Pen": "9",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Balanced, Power Field, Tearing",
+      "Wt": "10",
+      "Req": "75",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 233.0
+    },
+    {
+     "cells": {
+      "Name": "Blacksnow Charm",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "0.1",
+      "Req": "10",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 261.5
+    },
+    {
+     "cells": {
+      "Name": "Skybolt",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+4 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Power Field, Felling (2)",
+      "Wt": "15",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 284.5
+    },
+    {
+     "cells": {
+      "Name": "Urion’s Doom",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "Storm, Tearing",
+      "Wt": "26",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 307.5
+    },
+    {
+     "cells": {
+      "Name": "Jawof Bloodcharn",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+3 R",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Balanced, Tearing",
+      "Wt": "10",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 331.0
+    }
+   ],
+   "header_x": [
+    103.0,
+    157.7,
+    191.4,
+    230.9,
+    261.7,
+    306.5,
+    334.5,
+    364.6,
+    392.9,
+    441.6,
+    470.9,
+    500.1
+   ],
+   "y": 69.5,
+   "zone": {
+    "x0": 95.0,
+    "x1": 602.9,
+    "baselines": [
+     69.5,
+     81.5,
+     94.0,
+     99.5,
+     105.0,
+     117.0,
+     122.5,
+     128.0,
+     140.5,
+     145.5,
+     151.0,
+     163.5,
+     169.0,
+     174.5,
+     186.5,
+     199.0,
+     204.5,
+     209.5,
+     222.0,
+     227.5,
+     233.0,
+     238.5,
+     243.5,
+     256.0,
+     261.5,
+     267.0,
+     279.0,
+     284.5,
+     290.0,
+     302.5,
+     307.5,
+     313.0,
+     325.5,
+     331.0,
+     336.0
+    ]
+   }
+  },
+  {
+   "page": 161,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Augury Malifica",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "1",
+      "Req": "20",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "The Corroded Falchion",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+5 R",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Balanced, Devastating (1), Toxic",
+      "Wt": "8",
+      "Req": "30",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 105.0
+    },
+    {
+     "cells": {
+      "Name": "Fist of Dragos",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10+4 E",
+      "Pen": "9",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "25",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 133.5
+    },
+    {
+     "cells": {
+      "Name": "The Krixian Chainglaive",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+8 R",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Tearing",
+      "Wt": "18",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 156.5
+    },
+    {
+     "cells": {
+      "Name": "Plasma Gun 438",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+12 E",
+      "Pen": "9",
+      "Clip": "40",
+      "Rld": "4 Full",
+      "Special": "Volatile",
+      "Wt": "30",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 179.5
+    },
+    {
+     "cells": {
+      "Name": "The Pleician Tome",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "5",
+      "Req": "30",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 203.0
+    },
+    {
+     "cells": {
+      "Name": "Redemption of St. Sulech",
+      "Class": "Heavy",
+      "Range": "160m",
+      "RoF": "–/–/12",
+      "Dam": "2d10+12 X",
+      "Pen": "6",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "68",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 226.0
+    },
+    {
+     "cells": {
+      "Name": "Remembrance Shield",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "3",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 249.0
+    },
+    {
+     "cells": {
+      "Name": "Salvation of Correus",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+3 R",
+      "Pen": "2",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "Devastating (2)",
+      "Wt": "2",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 272.0
+    },
+    {
+     "cells": {
+      "Name": "Skull of Brantor",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "3*",
+      "Req": "35",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 290.0
+    },
+    {
+     "cells": {
+      "Name": "Triflame Vambrace",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+4 E",
+      "Pen": "5",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "Flame",
+      "Wt": "13",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 307.5
+    }
+   ],
+   "header_x": [
+    103.0,
+    168.0,
+    202.6,
+    238.4,
+    269.0,
+    313.5,
+    339.4,
+    367.4,
+    394.2,
+    450.5,
+    473.6,
+    500.5
+   ],
+   "y": 69.5,
+   "footnotes": [
+    "*Weight only applies if anti-grav unit is disabled."
+   ],
+   "zone": {
+    "x0": 95.0,
+    "x1": 602.9,
+    "baselines": [
+     69.5,
+     81.5,
+     94.0,
+     99.5,
+     105.0,
+     110.0,
+     115.5,
+     128.0,
+     133.5,
+     139.0,
+     151.0,
+     156.5,
+     162.0,
+     174.5,
+     179.5,
+     185.0,
+     197.5,
+     203.0,
+     208.0,
+     220.5,
+     226.0,
+     231.5,
+     243.5,
+     249.0,
+     254.5,
+     267.0,
+     272.0,
+     277.5,
+     290.0,
+     302.5,
+     307.5,
+     313.0
     ]
    }
   }

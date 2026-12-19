@@ -1,7 +1,7 @@
 {
  "slug": "dh1-ascension",
  "pages": 257,
- "chars": 1078005,
+ "chars": 1078023,
  "avg_chars": 4194,
  "empty_pages": [
   1,
@@ -18,6 +18,6 @@
  "tables_rendered": 5,
  "lig_joins": 7,
  "dup_ratio": 0.0,
- "seconds": 49.0,
+ "seconds": 14.4,
  "error": null
 }

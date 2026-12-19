@@ -16,9 +16,9 @@
     {
      "cells": {
       "Name": "Integrated Weapon Components",
-      "Wt": "+0 5 k .g",
+      "Wt": "+0.5 kg",
       "Cost": "200",
-      "Availability": "Extremey are l R"
+      "Availability": "Extremely Rare"
      },
      "section": ">VTYR_ZTf^\u0011 ERS]V\u0011# '+ HVRa`_\u0011FaXcRUVd",
      "y": 96.5
@@ -76,7 +76,7 @@
       "Cost": "150",
       "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 95.0
     },
     {
@@ -90,18 +90,18 @@
       "Clip": "N/A",
       "Rld": "N/A",
       "Special": "Tearing",
-      "Wt": "4. 5kg 200",
-      "Cost": "",
+      "Wt": "4.5kg",
+      "Cost": "200",
       "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 117.0
     },
     {
      "cells": {
       "Name": "Lathe-Lasblaster",
       "Class": "Basic",
-      "Range": "80 m",
+      "Range": "80m",
       "RoF": "S/–/4",
       "Dam": "1d10+5 E",
       "Pen": "8",
@@ -112,7 +112,7 @@
       "Cost": "950",
       "Availability": "Extremely Rare"
      },
-     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 140.5
     },
     {
@@ -121,16 +121,16 @@
       "Class": "Basic",
       "Range": "100m",
       "RoF": "S/2/4",
-      "Dam": "2d10E",
+      "Dam": "2d10 E",
       "Pen": "6",
       "Clip": "N/A",
       "Rld": "N/A",
       "Special": "—",
       "Wt": "12 kg",
-      "Cost": "1200 Very Rare",
-      "Availability": ""
+      "Cost": "1200",
+      "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 165.5
     },
     {
@@ -139,7 +139,7 @@
       "Class": "Basic",
       "Range": "120m",
       "RoF": "S/–/5",
-      "Dam": "1d10R",
+      "Dam": "1d10 R",
       "Pen": "12",
       "Clip": "N/A",
       "Rld": "N/A",
@@ -148,7 +148,7 @@
       "Cost": "600",
       "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 190.5
     },
     {
@@ -166,7 +166,7 @@
       "Cost": "2800",
       "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR_XVU HVRa`_d",
      "y": 219.5
     }
    ],
@@ -238,7 +238,7 @@
       "Cost": "600",
       "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# *+\u0011:_eVXcR eVU >V ]VV\u0011HVRa`_d",
+     "section": "ERS]V\u0011# *+\u0011:_eVXcReVU >V]VV\u0011HVRa`_d",
      "y": 90.5
     },
     {
@@ -253,7 +253,7 @@
       "Cost": "1,700",
       "Availability": "Very Rare"
      },
-     "section": "ERS]V\u0011# *+\u0011:_eVXcR eVU >V ]VV\u0011HVRa`_d",
+     "section": "ERS]V\u0011# *+\u0011:_eVXcReVU >V]VV\u0011HVRa`_d",
      "y": 111.5
     }
    ],
@@ -270,7 +270,7 @@
    ],
    "y": 73.0,
    "footnotes": [
-    "†The User does not add his Strength Bonus to this wea pon’s Damage."
+    "†The User does not add his Strength Bonus to this weapon’s Damage."
    ],
    "zone": {
     "x0": 85.5,
@@ -280,6 +280,94 @@
      73.0,
      90.5,
      111.5
+    ]
+   }
+  },
+  {
+   "page": 64,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Rapier",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "6d10+12 E",
+      "Pen": "14",
+      "Clip": "15",
+      "Rld": "2 Full",
+      "Special": "Reliable, Proven (4)",
+      "Wt": "100kg",
+      "Cost": "15,000",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# \"!+\u0011HVRa`_ 6^a]RTV^V_ed",
+     "y": 96.0
+    },
+    {
+     "cells": {
+      "Name": "Tarantula",
+      "Class": "Heavy",
+      "Range": "†",
+      "RoF": "†",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "†",
+      "Rld": "†",
+      "Special": "Linked",
+      "Wt": "+ ††",
+      "Cost": "1,100",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# \"!+\u0011HVRa`_ 6^a]RTV^V_ed",
+     "y": 121.0
+    }
+   ],
+   "header_x": [
+    59.5,
+    114.5,
+    152.2,
+    187.3,
+    225.7,
+    277.4,
+    300.0,
+    328.2,
+    352.1,
+    397.8,
+    430.7,
+    465.5
+   ],
+   "y": 76.5,
+   "footnotes": [
+    "†, Twin- 50kg",
+    "††Plus the weight of both weapons."
+   ],
+   "zone": {
+    "x0": 51.5,
+    "x1": 608.2,
+    "baselines": [
+     60.5,
+     76.5,
+     90.0,
+     96.0,
+     102.0,
+     121.0,
+     127.0
     ]
    }
   },
@@ -301,11 +389,11 @@
     {
      "cells": {
       "Name": "Percussion Mallet",
-      "Class": "Melee, Throw",
-      "Range": "n 6m",
+      "Class": "Melee, Thrown",
+      "Range": "6m",
       "Dam": "1d10+2† E",
       "Pen": "5",
-      "Special": "Unwi eldy",
+      "Special": "Unwieldy",
       "Wt": "4kg",
       "Cost": "3000",
       "Availability": "Rare"
@@ -330,9 +418,9 @@
     },
     {
      "cells": {
-      "Name": "Venator Blade Me",
-      "Class": "lee, Throw",
-      "Range": "n 3m",
+      "Name": "Venator Blade",
+      "Class": "Melee, Thrown",
+      "Range": "3m",
       "Dam": "1d5+3 R",
       "Pen": "4",
       "Special": "Razor Sharp",
@@ -357,8 +445,8 @@
    ],
    "y": 73.0,
    "footnotes": [
-    "†See item entry for additiona l rules.",
-    "††This weapon can al so be used as a Phased Plasma Riﬂe in Ranged comba t."
+    "†See item entry for additional rules.",
+    "††This weapon can also be used as a Phased Plasma Riﬂe in Ranged combat."
    ],
    "zone": {
     "x0": 85.5,
@@ -373,6 +461,50 @@
      120.0,
      126.0,
      146.0
+    ]
+   }
+  },
+  {
+   "page": 65,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Crimson Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "6 kg",
+      "Cost": "12,500",
+      "Availability": "Extremely Rare"
+     },
+     "section": "ERS]V\u0011# \"#+\u00112c^`fc",
+     "y": 736.0
+    }
+   ],
+   "header_x": [
+    93.5,
+    182.2,
+    288.6,
+    324.0,
+    369.7,
+    430.4
+   ],
+   "y": 721.5,
+   "zone": {
+    "x0": 85.5,
+    "x1": 608.2,
+    "baselines": [
+     708.5,
+     721.5,
+     736.0
     ]
    }
   },
@@ -400,7 +532,7 @@
       "RoF": "S/–/–",
       "Dam": "—",
       "Pen": "0",
-      "Special": "Hayw ire (3)",
+      "Special": "Haywire (3)",
       "Wt": "0.5kg",
       "Cost": "200",
       "Availability": "Very Rare"
@@ -423,38 +555,6 @@
      },
      "section": "ERS]V\u0011# \"$+\u00118cV_RUVd\u0011R_U 2^^f_ZeZ`_",
      "y": 112.5
-    },
-    {
-     "cells": {
-      "Name": "Core-Gel —",
-      "Class": "500",
-      "Range": "Rare",
-      "RoF": "",
-      "Dam": "",
-      "Pen": "The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants",
-      "Special": "",
-      "Wt": "",
-      "Cost": "",
-      "Availability": ""
-     },
-     "section": "ARGEAR AND EQUIPMENT",
-     "y": 705.5
-    },
-    {
-     "cells": {
-      "Name": "Scatter-Caster",
-      "Class": "10kg 450",
-      "Range": "Rare",
-      "RoF": "",
-      "Dam": "",
-      "Pen": "Trait are required to use an Alatus-pattern Jump Pack.",
-      "Special": "",
-      "Wt": "",
-      "Cost": "",
-      "Availability": ""
-     },
-     "section": "ARGEAR AND EQUIPMENT",
-     "y": 718.0
     }
    ],
    "header_x": [
@@ -477,13 +577,55 @@
      60.0,
      73.0,
      90.5,
-     112.5,
-     180.5,
-     209.5,
+     112.5
+    ]
+   }
+  },
+  {
+   "page": 66,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Core-Gel",
+      "Wt": "—",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 705.5
+    },
+    {
+     "cells": {
+      "Name": "Scatter-Caster",
+      "Wt": "10kg",
+      "Cost": "450",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 718.0
+    }
+   ],
+   "header_x": [
+    58.5,
+    126.9,
+    171.9,
+    216.8
+   ],
+   "y": 693.0,
+   "zone": {
+    "x0": 50.5,
+    "x1": 286.8,
+    "baselines": [
+     693.0,
      705.5,
-     707.5,
-     718.0,
-     719.5
+     718.0
     ]
    }
   },
@@ -500,7 +642,7 @@
      "cells": {
       "Name": "Alatus-Pattern Jump Pack",
       "Cost": "3,000 Ad",
-      "Availability": "eptus Me chanicus"
+      "Availability": "eptus Mechanicus"
      },
      "section": null,
      "y": 96.0
@@ -518,16 +660,16 @@
      "cells": {
       "Name": "Lathes Mechadendrite Stabilisers",
       "Cost": "300",
-      "Availability": "Ad eptus Mechanicus"
+      "Availability": "Adeptus Mechanicus"
      },
      "section": null,
      "y": 144.0
     },
     {
      "cells": {
-      "Name": "Perinetus-Patt ern Servo-Ha rness",
-      "Cost": "1,500 Ad",
-      "Availability": "eptus Mechanicus"
+      "Name": "Perinetus-Pattern Servo-Harness",
+      "Cost": "1,500",
+      "Availability": "Adeptus Mechanicus"
      },
      "section": null,
      "y": 168.0
@@ -536,7 +678,7 @@
      "cells": {
       "Name": "Servo-Claw",
       "Cost": "600",
-      "Availability": "Ad eptus Mechanicus"
+      "Availability": "Adeptus Mechanicus"
      },
      "section": null,
      "y": 188.5
@@ -582,7 +724,7 @@
      "cells": {
       "Name": "Spatha-Pattern Servitor",
       "Cost": "25,000",
-      "Availability": "Ex tremely Rare"
+      "Availability": "Extremely Rare"
      },
      "section": null,
      "y": 91.5
@@ -591,7 +733,7 @@
      "cells": {
       "Name": "Remidium-Pattern Servitor",
       "Cost": "4,500",
-      "Availability": "Sc arce"
+      "Availability": "Scarce"
      },
      "section": null,
      "y": 107.0
@@ -630,6 +772,135 @@
      107.0,
      121.5,
      138.0
+    ]
+   }
+  },
+  {
+   "page": 71,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Holo-Clone",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "†",
+      "Wt": "0.5kg"
+     },
+     "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+     "y": 87.0
+    },
+    {
+     "cells": {
+      "Name": "Midath-Pattern Power Glove",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 E",
+      "Pen": "7",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Special, Power Field",
+      "Wt": "3kg"
+     },
+     "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+     "y": 107.5
+    },
+    {
+     "cells": {
+      "Name": "Psybernetics",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "†",
+      "Wt": "N/A"
+     },
+     "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+     "y": 128.0
+    },
+    {
+     "cells": {
+      "Name": "Reclamator Rifle",
+      "Class": "Basic",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "3d10R",
+      "Pen": "†",
+      "Clip": "18",
+      "Rld": "†",
+      "Special": "Special, Shocking, Toxic",
+      "Wt": "8kg"
+     },
+     "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+     "y": 146.5
+    },
+    {
+     "cells": {
+      "Name": "Vision Cowl",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "†",
+      "Wt": "3kg"
+     },
+     "section": "ERS]V\u0011# \"'+\u00112cTYV`eVTY",
+     "y": 165.5
+    }
+   ],
+   "header_x": [
+    93.5,
+    182.4,
+    214.7,
+    255.1,
+    287.4,
+    327.7,
+    356.4,
+    387.0,
+    414.8,
+    516.2
+   ],
+   "y": 73.0,
+   "footnotes": [
+    "†See item entry for additional rules."
+   ],
+   "zone": {
+    "x0": 85.5,
+    "x1": 608.2,
+    "baselines": [
+     60.0,
+     73.0,
+     87.0,
+     101.5,
+     107.5,
+     113.5,
+     128.0,
+     146.5,
+     165.5
     ]
    }
   }

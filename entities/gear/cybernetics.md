@@ -997,7 +997,7 @@ _Source: RT hostileacquisitions, p. 69_
 
 ### Description
 
-A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests. Ship Upgrades “That, sir? Just a hold full of grox manure, 10,000 tonnes worth. Nothing to see in there.”
+A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.
 
 _Source: RT hostileacquisitions, p. 70_
 

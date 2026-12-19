@@ -120,6 +120,10 @@ def split_embedded(blk: str, known: set) -> list[str]:
     cuts = [0]
     for m in re.finditer(r"(?<=[.!?”\"])\s+(?=\S)", blk):
         start = m.end()
+        # a closing quote mid-sentence ('MkII “Crusade” pattern Power Armour uses ...', DW Emperor's Chosen p66) is
+        # followed by a lower-case word: not a sentence end, so no heading can start there
+        if blk[m.start() - 1] in "”\"" and blk[start:start + 1].islower():
+            continue
         toks = blk[start:].split(" ", 7)
         for n in range(min(6, len(toks) - 1), 0, -1):
             cand = " ".join(toks[:n])
@@ -299,19 +303,24 @@ RANK = {"exact": 0, "plural": 1, "paren-variant": 2, "pattern-base": 3, "multi":
 
 
 def usable(paras, i) -> bool:
+    # cached per paragraph: find_item/find_category ask about the same paragraphs for every table row
+    # (RT core: 231k calls, 50 of 66 s before caching)
     p = paras[i]
-    if not p["block"] and (looks_like_row(p["body"]) or is_cell_tail(p["body"]) or STAT_RE.search(p["body"][:60])):
-        return False
-    return bool(collect(paras, i).strip())
+    if "_usable" not in p:
+        if not p["block"] and (looks_like_row(p["body"]) or is_cell_tail(p["body"]) or STAT_RE.search(p["body"][:60])):
+            p["_usable"] = False
+        else:
+            p["_usable"] = bool(collect(paras, i).strip())
+    return p["_usable"]
 
 
 def find_item(paras, name, page, window):
     best = None
     for i, p in enumerate(paras):
-        if p.get("skip") or abs(p["page"] - page) > window or not usable(paras, i):
+        if p.get("skip") or abs(p["page"] - page) > window:
             continue
         lvl = item_level(name, p)
-        if lvl:
+        if lvl and usable(paras, i):
             key = (RANK[lvl], abs(p["page"] - page))
             if best is None or key < best[0]:
                 best = (key, i, lvl)
@@ -321,9 +330,9 @@ def find_item(paras, name, page, window):
 def find_category(paras, name, kind, section, page, window):
     best = None
     for i, p in enumerate(paras):
-        if p.get("skip") or abs(p["page"] - page) > window or not usable(paras, i):
+        if p.get("skip") or abs(p["page"] - page) > window:
             continue
-        if category_level(name, kind, section, p):
+        if category_level(name, kind, section, p) and usable(paras, i):
             key = abs(p["page"] - page)
             if best is None or key < best[0]:
                 best = (key, i)
@@ -358,7 +367,8 @@ def collect(paras, i):
     return text.strip()
 
 
-def link_book(rec, raw_dir: Path, window: int):
+def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None):
+    manual_links = manual_links or {}
     d = raw_dir / rec["line"] / rec["slug"]
     tj, md = d / "tables" / f"{rec['slug']}-tables.json", d / f"{rec['slug']}-full.md"
     if not tj.exists() or not md.exists():
@@ -389,6 +399,18 @@ def link_book(rec, raw_dir: Path, window: int):
                 i = cat[1]
                 e.update(category_heading=paras[i]["head"], category_page=paras[i]["page"],
                          category_text=collect(paras, i))
+            manual = manual_links.get((rec["slug"], compact(name.strip("†‡* "))))
+            if manual and not e["match"]:
+                # an item whose text sits in a lore paragraph with no heading of its own (data/manual_descriptions.json:
+                # each entry quotes the paragraph's opening words so the link is checked against the prose)
+                j = next((k for k, p in enumerate(paras) if p["page"] == manual["page"]
+                          and p["body"].lstrip().startswith(manual["starts_with"])), None)
+                if j is None:
+                    print(f"  WARNING manual description not found: {rec['slug']} {name!r}: "
+                          f"p{manual['page']} {manual['starts_with']!r}", file=sys.stderr)
+                else:
+                    text = collect(paras, j) if manual.get("follow") else paras[j]["body"].strip()
+                    e.update(match="manual", page=paras[j]["page"], heading=None, text=text, chars=len(text))
             out.append(e)
     (d / "tables" / f"{rec['slug']}-descriptions.json").write_text(
         json.dumps({"slug": rec["slug"], "line": rec["line"], "descriptions": out}, indent=1, ensure_ascii=False) + "\n")
@@ -402,13 +424,23 @@ def main() -> int:
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--window", type=int, default=12)
     ap.add_argument("--report", type=Path)
+    ap.add_argument("--workers", type=int, default=4, help="books linked in parallel")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args()
+    manual_links = {}
+    mp = args.manifest.parent / "manual_descriptions.json"
+    if mp.exists():
+        for m in json.loads(mp.read_text()):
+            manual_links[(m["slug"], compact(m["name"]))] = m
     lines, tot, tot_hit, tot_cov = [], 0, 0, 0
-    for rec in json.loads(args.manifest.read_text()):
-        if not rec["include"] or (args.only and rec["slug"] not in args.only):
-            continue
-        res = link_book(rec, args.raw_dir, args.window)
+    recs = [rec for rec in json.loads(args.manifest.read_text())
+            if rec["include"] and not (args.only and rec["slug"] not in args.only)]
+    # books are independent: link them in parallel (one process per book), report in manifest order
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor(max_workers=args.workers) as ex:
+        results = list(ex.map(link_book, recs, [args.raw_dir] * len(recs), [args.window] * len(recs),
+                              [manual_links] * len(recs)))
+    for rec, res in zip(recs, results):
         if res is None:
             continue
         hit = [e for e in res if e["match"]]

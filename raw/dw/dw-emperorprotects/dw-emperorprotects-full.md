@@ -2699,7 +2699,9 @@ As indicated on Table 3–1, if the Kill-team did not end the proscribed trading
 
 <!-- page 105 -->
 
-to continue the repairs. The ship’s crew recounts how they encountered the Tear by chance outside the Quarantined Worlds, and their cogitators reported it as a known violator of the sanctions against xeno-trafficking from Polyphemos. When they attempted to board the vessel to assess its purity, it opened fire. The Iron Pit
+to continue the repairs. The ship’s crew recounts how they encountered the Tear by chance outside the Quarantined Worlds, and their cogitators reported it as a known violator of the sanctions against xeno-trafficking from Polyphemos. When they attempted to board the vessel to assess its purity, it opened fire.
+
+#### The Iron Pit
 
 “These vile innovators have abandoned creed and loyalty, to force their own whims upon the Omnissiah’s perfect designs. The machine is not a slate to sign with your own crude hand. These betrayers will learn the gravity of their mistake.”
 

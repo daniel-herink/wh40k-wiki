@@ -4,7 +4,7 @@ slug: gear/weapon-upgrades
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, ow, dh2]
+lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
   - "dh1/dh1-core-rulebook"
@@ -12,6 +12,7 @@ sources:
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -95,7 +96,7 @@ sources:
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
-| [Vox-Operated](#vox-operated) | DH2, RT, OW |
+| [Vox-Operated](#vox-operated) | DH2, RT, DW, OW |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
 | [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
 
@@ -1173,11 +1174,12 @@ _Source: DH2 Enemies Beyond, p. 46_
 
 ## Vox-Operated
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT Core Rulebook | 134 | +0.5 kg | Rare |
-| OW Core Rulebook | 189 | +0.5kg | Rare |
-| DH2 Core Rulebook | 165 | +0.5kg | Rare |
+| Source | Page | Wt | Availability | Req | Renown |
+|---|---|---|---|---|---|
+| RT Core Rulebook | 134 | +0.5 kg | Rare | — | — |
+| DW ritesofbattle | 146 | — | — | 5 | Distinguished |
+| OW Core Rulebook | 189 | +0.5kg | Rare | — | — |
+| DH2 Core Rulebook | 165 | +0.5kg | Rare | — | — |
 
 ### Description
 
@@ -1186,6 +1188,12 @@ Specially coded vox receivers are integrated into the weapon’s trigger mechani
 _Source: RT Core Rulebook, p. 136_
 
 Same text in: OW Core Rulebook p. 191.
+
+#### Deathwatch
+
+This upgrade integrates specifically-coded vox receivers into the weapon’s trigger mechanisms, so that the user can operate it by voice if needed. Users can also operate the shot selector and switch firing modes if applicable merely by speaking the appropriate command. For security reasons each receiver is usually keyed to just one voice pattern. Additionally, if the weapon is equipped with a fire selector, the clip may also be selected simply by speaking aloud. Upgrades: Any Pistol, Basic, Grenade, or Heavy weapon.
+
+_Source: DW ritesofbattle, p. 145_
 
 #### Dark Heresy (2nd ed.)
 

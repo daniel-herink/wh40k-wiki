@@ -1,7 +1,7 @@
 {
  "slug": "dh1-purge-the-unclean",
  "pages": 142,
- "chars": 502638,
+ "chars": 502674,
  "avg_chars": 3539,
  "empty_pages": [
   21,
@@ -28,6 +28,6 @@
  "tables_rendered": 2,
  "lig_joins": 5,
  "dup_ratio": 0.0006,
- "seconds": 28.8,
+ "seconds": 6.3,
  "error": null
 }

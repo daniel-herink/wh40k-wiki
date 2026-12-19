@@ -26,4 +26,4 @@ _Source: RT The Navis Primer, p. 125_
 
 ## Table notes
 
-- †This armour has additiona l rules included in its full entry. (RT The Navis Primer, p. 125)
+- †This armour has additional rules included in its full entry. (RT The Navis Primer, p. 125)

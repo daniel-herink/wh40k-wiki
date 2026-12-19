@@ -27,4 +27,4 @@ _Source: DH1 The Lathe Worlds, p. 63_
 
 ## Table notes
 
-- †The User does not add his Strength Bonus to this wea pon’s Damage. (DH1 The Lathe Worlds, p. 63)
+- †The User does not add his Strength Bonus to this weapon’s Damage. (DH1 The Lathe Worlds, p. 63)

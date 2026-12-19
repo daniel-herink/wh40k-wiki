@@ -209,11 +209,15 @@ The austere marble edifice of the Medicae Centre rises above its squalid surroun
 
 #### Imperial Guard Assets
 
-The following are some of the assets the Imperial Guard has available on Saint Annard’s Penance. Guard Units
+The following are some of the assets the Imperial Guard has available on Saint Annard’s Penance.
+
+#### Guard Units
 
 The following troops make up the Imperial Guard presence on Saint Annard’s Penance. The 10,000 soldiers of the Guard actually come from three separate units, rotated to this relatively quiet duty to offer some time to rest and replenish their ranks before being fed into the meat grinder of the Imperium’s endless wars.
 
-• 81st Malfi Light Infantry: Hailing from the fractious hive world of Malfi, the 81st Light Infantry makes up the bulk of Imperial Guard forces stationed at Fort Saint Annard. Commanded by Major Barl Felthan, the 81st is a light, highly mobile infantry force specializing in skirmishing and urban combat. Guardsmen of the 81st use the Imperial Guardsman stats found on page 130. • Drusus’ Own Hussars: The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the altered Imperial Guardsman stats found on page 130. • 9th Canopus Engineers: The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the altered Imperial Guardsman stats found on page 130. Vehicles
+• 81st Malfi Light Infantry: Hailing from the fractious hive world of Malfi, the 81st Light Infantry makes up the bulk of Imperial Guard forces stationed at Fort Saint Annard. Commanded by Major Barl Felthan, the 81st is a light, highly mobile infantry force specializing in skirmishing and urban combat. Guardsmen of the 81st use the Imperial Guardsman stats found on page 130. • Drusus’ Own Hussars: The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the altered Imperial Guardsman stats found on page 130. • 9th Canopus Engineers: The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the altered Imperial Guardsman stats found on page 130.
+
+#### Vehicles
 
 The troopers of Drusus’ Own Hussars fight from a number of infantry fighting vehicles including the ubiquitous Chimera and its cousin, the Hellhound, that grant the unit mobility and heavy firepower. These vehicles are the lifeblood of the unit and are well cared for by the unit’s technomats. Along with their weapons, the Hussar’s vehicles grant them an incredible amount of protection from small-arms fire, and can even protect the troopers from attacks by light and medium support weapons like heavy bolters and plasma guns.
 
@@ -465,7 +469,9 @@ Most of those who undertake the tests are natives to Kurse. Many of the planet�
 
 Aside from the slaves and the recruiting groups, most other travellers are crewmembers of the docked vessels. Occasionally a crewmember might jump ship and stay behind, though life on Kurse and its habitats is unlikely to be any easier than that aboard a Chaos Reaver vessel. Others may come as warriors or wanderers, trying to make their luck in Kurse’s shattered ruins, or earn a meagre fortune selling trinkets and wares to others.
 
-What the Heretics are doing around Kurse is up to the GM and the party. If the group has already played through adventures such as False Prophets in the Black Crusade Core Rulebook, then they may already have assembled as a warband and be working towards certain common goals. An Opportunity
+What the Heretics are doing around Kurse is up to the GM and the party. If the group has already played through adventures such as False Prophets in the Black Crusade Core Rulebook, then they may already have assembled as a warband and be working towards certain common goals.
+
+#### An Opportunity
 
 ## for Infamy
 

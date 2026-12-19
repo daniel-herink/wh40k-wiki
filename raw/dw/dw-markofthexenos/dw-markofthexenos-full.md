@@ -296,7 +296,9 @@ The Ta’lissera is a sacred undertaking made by the members of a single team. T
 
 #### aIrburstIng FragMentatIon launCher
 
-This item of special issue equipment has been entrusted to a number of senior Fire Caste Commanders, and has undergone several improvements throughout its development. The weapon fires a proximity-fused explosive projectile, launched on a trajectory computed by an onboard drone intelligence. The warhead is fired at a high angle and explodes directly above the target, negating the effects of any cover the foe might be using. In Flamewing’s hands the weapon has proved effective against swarms of Tyranids because it can be fired over the centre of the horde where the targets are most densely packed. It has also proved useful against the more stealthy types of Tyranid construct, especially those that make intelligent use of cover and those gifted of chameleonic qualities that are hard to pinpoint. Another major advantage of the weapon is that it can be targeted on an enemy even if the user does not have a direct line of sight to it, because of its indirect fire trajectory. adVenture seeds
+This item of special issue equipment has been entrusted to a number of senior Fire Caste Commanders, and has undergone several improvements throughout its development. The weapon fires a proximity-fused explosive projectile, launched on a trajectory computed by an onboard drone intelligence. The warhead is fired at a high angle and explodes directly above the target, negating the effects of any cover the foe might be using. In Flamewing’s hands the weapon has proved effective against swarms of Tyranids because it can be fired over the centre of the horde where the targets are most densely packed. It has also proved useful against the more stealthy types of Tyranid construct, especially those that make intelligent use of cover and those gifted of chameleonic qualities that are hard to pinpoint. Another major advantage of the weapon is that it can be targeted on an enemy even if the user does not have a direct line of sight to it, because of its indirect fire trajectory.
+
+#### adVenture seeds
 
 equipped with a micro-bead or similar communication device. Experimental Battlesuit Shield Generator: Commander Flamewing has been issued with a special issue shield generator designed to offer enhanced protection to the bearer, especially when fighting enemies like the Tyranids that utilise overwhelming swarm tactics. The generator features enhanced power storage and output systems. Rather than emitting enough energy to counteract incoming attacks, it shunts additional power through the contact point, potentially
 
@@ -420,7 +422,9 @@ The Kroot’s nymune organs are hyperactive, storing great amounts of energy. Th
 
 The following Traits are common to all Kroot. kroot leap
 
-Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When making a Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 207 of the Deathwatch Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action against the target (see page 241 of the Deathwatch Rulebook) as a Free Action. kroot shaper traIts
+Kroot are adept at using their long legs to jump, hop, and leap long distances. The Kroot has learned to use this advantage whilst rushing an enemy in close combat. When making a Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 207 of the Deathwatch Rulebook). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for the Kroot to leap over the obstacles. For example, a wall that goes from floor to ceiling may not be leapt over, nor would something taller than the Kroot’s vertical jump distance. If the Kroot successfully strikes his target whilst using this Talent, the Kroot may make a Knock-Down Action against the target (see page 241 of the Deathwatch Rulebook) as a Free Action.
+
+#### kroot shaper traIts
 
 The following Traits are only for Kroot Shapers. InstInCtual understandIng (traIt)
 
@@ -1120,7 +1124,9 @@ Concerning the rise of the leadership caste and the presence of the Hive Mind co
 
 The Tyranid Warrior Prime is a good example of this concept, and proves that a creature developed from one of the more common Tyranid bio-templates can become very strong in the Hive Mind and rise up to a leadership position, just as a talented human or gifted soldier might in more traditional armies. Of course, such analogies are poor at best and do not fully capture the unique nature of the Tyranid Warrior Primes, which have in effect been bred for the specific role in which they are employed. Rather it would be more accurate to say that they have been selected, even before birth, to be a special receptacle of the Hive Mind and boost its presence on the battlefield while aiding in the direction and control of lesser Tyranid creatures.
 
-This final sentiment leads us full circle however, for if a Tyranid Warrior Prime contains and embodies the Hive Mind, in effect representing its presence in the material universe, then what chooses it to be so? Much in the same way as the ancient debate over what came first, the chicken or the egg, we are left to wonder whether or not the Hive Mind existed before the creation of the first Tyranid bio-form or whether it was spawned from the bio-forms themselves. -Codicier Taelon
+This final sentiment leads us full circle however, for if a Tyranid Warrior Prime contains and embodies the Hive Mind, in effect representing its presence in the material universe, then what chooses it to be so? Much in the same way as the ancient debate over what came first, the chicken or the egg, we are left to wonder whether or not the Hive Mind existed before the creation of the first Tyranid bio-form or whether it was spawned from the bio-forms themselves.
+
+#### -Codicier Taelon
 
 <!-- page 55 -->
 
@@ -2344,7 +2350,9 @@ Cult: Agents of the Inquisition have reported that a small cult of Obliterators 
 
 #### new traIt: the proteCtIon oF Chaos
 
-If the GM wishes, he may increase an Obliterator’s threat by adding the Protection of Chaos Trait: The Protection of Chaos is a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 35 that does not overload. an elIte eneMy
+If the GM wishes, he may increase an Obliterator’s threat by adding the Protection of Chaos Trait: The Protection of Chaos is a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 35 that does not overload.
+
+#### an elIte eneMy
 
 Because of their ability to create heavy weapons at a whim, Obliterators are more than a match for a single Battle-Brother. Additionally, because they need never worry about ammunition and they are encased in the equivalent of Terminator Armour, they are very difficult to take down unless the Kill-team works together. Thankfully, they are exceedingly rare to encounter.
 

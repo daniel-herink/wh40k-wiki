@@ -378,8 +378,13 @@ def render_block(b: dict, body_size: float, book_body_font: str | None = None,
                 cur_head += " " + ln
                 continue
         h = runin_heading(lead, ln, body_size, prev=prev)
+        # the last line of a block may be the next item's heading, its text in the following block (DH1
+        # Inquisitor's Handbook p184 "... 15 kg worth of small items." / "Weapon Maintenance Kit" at 16/11.2pt
+        # small caps): accept it only when set clearly at heading size
+        last_ok = i + 1 == len(lines) and i > 0 and maxes[i] >= body_size + 2.5
         if not h and maxes[i] >= body_size + 1.0 and own_line_heading(
-                ln, fonts[i] if i < len(fonts) else [], body_font, prev, lines[i + 1] if i + 1 < len(lines) else None):
+                ln, fonts[i] if i < len(fonts) else [], body_font, prev,
+                lines[i + 1] if i + 1 < len(lines) else ("" if last_ok else None)):
             h = ln
         if h:
             if cur or cur_head:

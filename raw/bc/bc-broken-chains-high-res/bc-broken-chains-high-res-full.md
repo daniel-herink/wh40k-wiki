@@ -635,7 +635,9 @@ The players’ characters have access to a number of Infamy Points equal to thei
 
 Infamy Points allow a Heretic to manipulate situations by mitigating bad results or turning a mishap into good fortune. A Heretic has a limited pool of Infamy Points, and when one is spent, that pool is reduced by one. Spent Infamy Points are restored at the beginning of the next gaming session, or possibly in the middle of a game session under special circumstances that the GM deems appropriate. In Black Crusade, there are a variety of ways to use Infamy Points. However, an abbreviated list is presented here. Spending one Infamy Point allows one of the following:
 
-• Re-roll a failed test once. The results of the re-roll are final. • Gain a +10 bonus to a test. This must be chosen before dice are rolled. • Add an extra degree of success to a test. This may be chosen after dice are rolled. • Count as having rolled a 10 for Initiative. • Instantly recover 1d5 Wounds. • Recover from being Stunned. • Recover all levels of Fatigue. Combat
+• Re-roll a failed test once. The results of the re-roll are final. • Gain a +10 bonus to a test. This must be chosen before dice are rolled. • Add an extra degree of success to a test. This may be chosen after dice are rolled. • Count as having rolled a 10 for Initiative. • Instantly recover 1d5 Wounds. • Recover from being Stunned. • Recover all levels of Fatigue.
+
+#### Combat
 
 Combat is usually resolved using structured time divided into Rounds, Turns, and Actions. Each character, including NPCs (non-player characters controlled by the GM), takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
 

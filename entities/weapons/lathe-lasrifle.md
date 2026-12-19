@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Basic | 100m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 4. 5kg 200 | Very Rare |
-| OW Shield of Humanity | 127 | Basic | 100m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 4.5 kg | Very Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 61 | Basic | 100m | S/2/– | 1d10+5 E | 2 | N/A | N/A | Tearing | 4.5 kg | 200 | Very Rare |
+| OW Shield of Humanity | 127 | Basic | 100m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 4.5 kg | — | Very Rare |
 
 ## Description
 

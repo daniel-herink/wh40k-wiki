@@ -913,11 +913,17 @@ Name Cost Type Prerequisites Awareness 100 Skill — Common Lore (Ecclesiarchy) 
 
 Required Career: Cleric Alternate Rank: Rank 1 or higher Starting Talents: A character who replaces Rank 1 with Banisher gains the Hatred (Daemons) Talent. Starting Gear: A character who replaces Rank 1 with Banisher replaces his starting equipment with a Best Quality Staff (with the Sanctified Trait) or a Stub Revolver with 6 Sanctified rounds, chain coat or flak vest, aquila necklace, Ecclesiarchy robes (Good Quality), charm (Skull) and a backpack. Income: The character's Income becomes Learned Class.
 
-The character is adept at rationalizing words and text and stripping them of their power over him. If called to make a Test against Fear, Insanity or Corruption as a result of reading or hearing forbidden words or language (such as from reading a corrupted tome), the character may reroll any failed Willpower Tests substituting his Intelligence for Willpower on the reroll. talent: sPeed reading
+The character is adept at rationalizing words and text and stripping them of their power over him. If called to make a Test against Fear, Insanity or Corruption as a result of reading or hearing forbidden words or language (such as from reading a corrupted tome), the character may reroll any failed Willpower Tests substituting his Intelligence for Willpower on the reroll.
 
-Through years of practice the character has developed the ability read text at an astonishing rate. The character may make a Challenging (+0) Literacy Test to read text at the rate of 20 pages per minute, plus an additional 5 pages per minute per degree of success. The character automatically passes any Total Recall Tests required of him to recall the information within the book. talent: aura oF FaitH
+#### talent: sPeed reading
 
-Daemonic entities reel from the Acolyte, their daemonic powers cleansed in his presence. Any Daemon within a radius equal to the Acolyte's Willpower Bonus in meters suffers 1d5 damage if it fails a Warp Instability Test plus an additional 1d5 damage per degree of failure. This damage is not affected by armour or Toughness Bonus. talent: rite oF BanisHMent
+Through years of practice the character has developed the ability read text at an astonishing rate. The character may make a Challenging (+0) Literacy Test to read text at the rate of 20 pages per minute, plus an additional 5 pages per minute per degree of success. The character automatically passes any Total Recall Tests required of him to recall the information within the book.
+
+#### talent: aura oF FaitH
+
+Daemonic entities reel from the Acolyte, their daemonic powers cleansed in his presence. Any Daemon within a radius equal to the Acolyte's Willpower Bonus in meters suffers 1d5 damage if it fails a Warp Instability Test plus an additional 1d5 damage per degree of failure. This damage is not affected by armour or Toughness Bonus.
+
+#### talent: rite oF BanisHMent
 
 This rite is closely guarded, written only in the most sacred texts and taught only to experienced Banishers. With this rite the Daemonic can be banished from the material world. The character chooses a single daemonic entity and spends three Rounds inscribing holy symbols into the floor in up to a 10m radius. The targetted daemon need not be present at the time of the inscribing. While in the area the chosen daemon does not benefit from the Daemonic Trait and may not enter or leave the area unless it passes a Very Hard (–30) Willpower Test.
 
@@ -1897,7 +1903,9 @@ Bizarre Visage: There is something terrifying and wrong about the Daemon’s hea
 
 #### DuPLicaTe resuLTs
 
-If a Daemonic Gift or Manifestation is rolled twice, simply give the Daemon a second version of the power or attribute rolled (i.e., the Daemon gains another pair of claws jutting out from its wrists or wields a second Hellblade). If the second trait is not appropriate for the Daemon (i.e., two instances of Daemonic Armour), pick one of the traits directly above or below it. sToryTeLLiNG maNifesTaTioNs
+If a Daemonic Gift or Manifestation is rolled twice, simply give the Daemon a second version of the power or attribute rolled (i.e., the Daemon gains another pair of claws jutting out from its wrists or wields a second Hellblade). If the second trait is not appropriate for the Daemon (i.e., two instances of Daemonic Armour), pick one of the traits directly above or below it.
+
+#### sToryTeLLiNG maNifesTaTioNs
 
 Some of the more powerful or bizarre Manifestations can become a signature of the Daemon. If the Acolytes are investigating a Daemonic cult that worships a Herald of Nurgle with the Sickening Secretion Greater Manifestation, they may find remnants of the pus the cult has used to make a contagion. The same Manifestation from a Herald of Khorne could be blood from a weeping wound. Medicae Tests would show that it is something Daemonic and ingesting it would send the victim into a frenzy. Even the Manifestations of Lesser Daemons can be used to tie them into a larger threat. When described vividly the appearance and abilities of a Daemon become a powerful visual clue for the players to spur a story forward.
 
@@ -2353,7 +2361,9 @@ The character makes another Challenging (+0) Toughness Test. If successful the c
 
 The character makes a final Challenging (+0) Toughness Test. If successful the character has fought off the disease and may begin to recover. If he fails he suffers a further 2d10 Characteristic Damage. The plague has now run its course. Assuming the character has survived, his Characteristic Damage is now permanent. meDicae aND coNTaGioN
 
-A character may attempt a Extended Care Medicae Test (see page 104 of the DARK HERESY Rulebook) to counter the effects of the infection once per stage. Any character that has prolonged exposure to an infected character should be required to make an Initial Contact Test (at the GM’s discretion). A character that has been infected with a disease cannot contract the same disease again. samPLe Diseases
+A character may attempt a Extended Care Medicae Test (see page 104 of the DARK HERESY Rulebook) to counter the effects of the infection once per stage. Any character that has prolonged exposure to an infected character should be required to make an Initial Contact Test (at the GM’s discretion). A character that has been infected with a disease cannot contract the same disease again.
+
+#### samPLe Diseases
 
 BONE AGUE
 
@@ -2671,7 +2681,9 @@ Grey Knights are larger than life characters whose dedication and service to the
 
 #### height anD weight
 
-Whilst wearing their power armour, an unarmed Grey Knight typically stands slightly over 2.1 metres tall and weighs between 500–1,000 kg. When you visualise your Grey Knight character, you should decide if he is taller or shorter, lighter or heavier. Generally speaking, Grey Knights rarely vary to a large degree in height or weight. Your character, however, may have been one of those unusual few who is the exception to the rule! hanDeDness
+Whilst wearing their power armour, an unarmed Grey Knight typically stands slightly over 2.1 metres tall and weighs between 500–1,000 kg. When you visualise your Grey Knight character, you should decide if he is taller or shorter, lighter or heavier. Generally speaking, Grey Knights rarely vary to a large degree in height or weight. Your character, however, may have been one of those unusual few who is the exception to the rule!
+
+#### hanDeDness
 
 Grey Knights are naturally ambidextrous, so it is not important to note which hand is dominant. You may, of course, choose that your Space Marine prefers to use one hand or the other if you wish.
 
@@ -2775,9 +2787,13 @@ Advance Cost Type Prerequisites Carouse 400 Skill — Drive (any) 500 Skill — 
 
 #### anD they shall KnOw nO fear...
 
-Space Marines do not deal with Fear as do other men. They are only marginally affected by fearsome foes and then only by those of truly mind-breaking terror. The Fear rules presented in the Dark Heresy Rulebook are intended to be used either on the Grey Knights’ allies (such as Imperial agents or citizens) or on their foes (it is quite possible for the Battle-Brothers to cause Fear themselves). For a Battle-Brother, Fear has the following effects, and then only when in the presence of Fear-causing foes: When facing a Fear-causing foe, a Battle-Brother must fight both its physical form as well as the horrifying nature of its presence. This additional effort imposes a –10 penalty to all Willpower Tests for each Degree of Fear the creature possesses (see page 329 in the Dark Heresy Rulebook). When facing multiple Fear-causing foes, the Battle-Brother only counts the highest (or most fearsome) source each Round. In all other respects, Fear does not apply to Battle-Brothers, and they may even find its effects hard to understand in their allies, as it is truly an alien emotion to them. DaemOn hunter
+Space Marines do not deal with Fear as do other men. They are only marginally affected by fearsome foes and then only by those of truly mind-breaking terror. The Fear rules presented in the Dark Heresy Rulebook are intended to be used either on the Grey Knights’ allies (such as Imperial agents or citizens) or on their foes (it is quite possible for the Battle-Brothers to cause Fear themselves). For a Battle-Brother, Fear has the following effects, and then only when in the presence of Fear-causing foes: When facing a Fear-causing foe, a Battle-Brother must fight both its physical form as well as the horrifying nature of its presence. This additional effort imposes a –10 penalty to all Willpower Tests for each Degree of Fear the creature possesses (see page 329 in the Dark Heresy Rulebook). When facing multiple Fear-causing foes, the Battle-Brother only counts the highest (or most fearsome) source each Round. In all other respects, Fear does not apply to Battle-Brothers, and they may even find its effects hard to understand in their allies, as it is truly an alien emotion to them.
 
-A Grey Knight’s training is almost entirely focused on destroying daemonic forces. Because of their intensive training, Grey Knights will always confirm Righteous Fury against a Daemon. In addition, a Grey Knight taking an All Out Attack Action against any target (not just Daemons) may spend a Fate Point to make the attack impossible to Dodge or Parry. hammer blOw
+#### DaemOn hunter
+
+A Grey Knight’s training is almost entirely focused on destroying daemonic forces. Because of their intensive training, Grey Knights will always confirm Righteous Fury against a Daemon. In addition, a Grey Knight taking an All Out Attack Action against any target (not just Daemons) may spend a Fate Point to make the attack impossible to Dodge or Parry.
+
+#### hammer blOw
 
 The character strikes a single blow with great focus and force. When the character makes an All Out Attack Action to make a single melee attack, he may add half his Strength Bonus to the weapon’s Armour Penetration. The attack also counts as having the Shocking Quality to represent the concussive force of the blow’s impact.
 
@@ -3633,7 +3649,9 @@ Table 5-3 Ranged Weapons
 
 #### new weapOn quality: prOVen
 
-Weapons with a Proven rating treat any damage die result lower than the Proven rating as if it were the Proven rating instead. Thusly a Proven 3 weapon would treat any die roll of 1 or 2 as a 3 for the purposes of calculating damage. psybOlt anD psyflame ammunitiOn
+Weapons with a Proven rating treat any damage die result lower than the Proven rating as if it were the Proven rating instead. Thusly a Proven 3 weapon would treat any die roll of 1 or 2 as a 3 for the purposes of calculating damage.
+
+#### psybOlt anD psyflame ammunitiOn
 
 Many Grey Knight weapons can be equipped (or come standard wth) Psybolt or Psyflame Ammunition. These are detailed on page 75.
 

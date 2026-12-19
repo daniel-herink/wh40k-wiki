@@ -18,7 +18,7 @@ class: ["Melee\u2020\u2020", "Thrown\u2020\u2020"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
 | RT The Navis Primer | 124 | Melee†† | — | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
-| RT The Navis Primer | 124 | Thrown†† | Psy Ratingx 2m | 1d10+5 R | 5 | Power Field, Witch- Edge | 3 kg | Near Unique |
+| RT The Navis Primer | 124 | Thrown†† | Psy Ratingx 2m | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
 
 ## Description
 

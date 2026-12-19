@@ -493,7 +493,9 @@ Perception describes how well your character perceives his surroundings. It refl
 
 #### KILL-TEAMS?
 
-The term “kill-team” is most often used for small, squadsized units of Space Marines sworn to the Deathwatch. For the purposes of the Deathwatch roleplaying game, kill-team refers to the player character group. HANDEDNESS
+The term “kill-team” is most often used for small, squadsized units of Space Marines sworn to the Deathwatch. For the purposes of the Deathwatch roleplaying game, kill-team refers to the player character group.
+
+#### HANDEDNESS
 
 Space Marines are naturally ambidextrous, so in Deathwatch, it is not important to note which hand is dominant. You may, of course, choose that your Space Marine prefers to use one hand or the other if you wish.
 
@@ -809,7 +811,9 @@ Central to each Black Templar’s dedication to the Emperor is the swearing of p
 
 #### BLACK TEMPLARS CHARACTERS
 
-Black Templars Space Marines perform an eternal Crusade across the galaxy, eliminating the enemies of man. This Chapter’s warriors possess both great skill at arms and mental fortitude. Black Templars Space Marines gain the following benefits: +5 Weapon Skill,, +5 Willpower, and the Righteous Zeal Solo Mode ability (see page 217). Restrictions: Black Templars Space Marines may not select the Deathwatch Devastator Marine or Deathwatch Librarian Specialities. Implants: Although Black Templars Space Marines possess both the Betcher’s gland and sus-an membrane implants, their zygotes are significantly deficient. Black Templar characters do not gain the benefits of either of these implants. ZEALOUS
+Black Templars Space Marines perform an eternal Crusade across the galaxy, eliminating the enemies of man. This Chapter’s warriors possess both great skill at arms and mental fortitude. Black Templars Space Marines gain the following benefits: +5 Weapon Skill,, +5 Willpower, and the Righteous Zeal Solo Mode ability (see page 217). Restrictions: Black Templars Space Marines may not select the Deathwatch Devastator Marine or Deathwatch Librarian Specialities. Implants: Although Black Templars Space Marines possess both the Betcher’s gland and sus-an membrane implants, their zygotes are significantly deficient. Black Templar characters do not gain the benefits of either of these implants.
+
+#### ZEALOUS
 
 Zealous is a Demeanour (see page 32) unique to Space Marines from the Black Templars Chapter. When not engaged in battle, the brethren of the Black Templars are invariably to be found preparing for it. They pass their time in prayer and meditation, or engaged in exacting training rituals. Those Initiates entrusted with the training of a Neophyte spend long hours passing on their knowledge to their young pupil and supervising endless drills, practice sessions, and trials. The brethren frequently impose upon themselves many hardships, foregoing all but the bare necessities in order to purify themselves in the eyes of the Emperor and their primarch, and to emulate the example of their founder Sigismund. When serving alongside the Battle-Brothers of other Space Marine Chapters, many Black Templars prepare themselves through long fasts and week-long vigils in order to tolerate the presence of Space Marine librarians. For those who serve in the Deathwatch, fighting alongside a brother Space Marine who wields psychic power is a particular hardship, a trial they must undergo in order to serve the Emperor more fully and to strike down the hated alien. For this reason, great care is undertaken when selecting a Black Templar for secondment to the Deathwatch, for only a brother able to contain his deep-seated intolerance will be able to fight to his full capacity. Despite this, even these individuals are likely to pass every hour not spent fighting in deep contemplation and prayer, often cloistering themselves away from their fellow Deathwatch Space Marines in a personal shrine to the Emperor, Dorn, and Sigismund.
 
@@ -855,7 +859,9 @@ The Blood Angels adhere closely to the organisation laid down in Roboute Guillim
 
 #### BLOOD ANGELS CHARACTERS
 
-The Blood Angels’ battle honours encompass millennia of victories, many purchased with ferocity in closequarters combat. Blood Angels Space Marines have developed great manual dexterity and coordination in the pursuit of art, due to their exceptionally long life spans. Blood Angels Space Marines gain the following benefits: +5 Weapon Skill, +5 Agility, and the Blood Frenzy Solo Mode ability (see page 217). THE RED THIRST
+The Blood Angels’ battle honours encompass millennia of victories, many purchased with ferocity in closequarters combat. Blood Angels Space Marines have developed great manual dexterity and coordination in the pursuit of art, due to their exceptionally long life spans. Blood Angels Space Marines gain the following benefits: +5 Weapon Skill, +5 Agility, and the Blood Frenzy Solo Mode ability (see page 217).
+
+#### THE RED THIRST
 
 The Red Thirst is a Demeanour (see page 32) unique to Space Marines from the Blood Angels Chapter. Deep within the psyche of every Blood Angel is a destructive yearning, a battle fury and blood hunger that must be held in abeyance in every waking moment. Few Battle-Brothers can hold the Red Thirst in check unceasingly—it is far from unknown for Blood Angels to temporarily succumb to its lure at the height of battle. The Red Thirst is the Blood Angels’ darkest secret and greatest curse, but it is also their greatest salvation—for it brings with it a humility and understanding of their own failings which make them truly the most noble of the Space Marines.
 
@@ -913,7 +919,9 @@ Although only the company’s highest ranked officers know it, the Ravenwing’s
 
 #### DARK ANGELS CHARACTERS
 
-The Space Marines of the Dark Angels Chapter are cunning warriors who often rely on the precise application of overwhelming firepower to defeat their foes. Dark Angels Space Marines gain the following benefits: +5 Ballistic Skill, +5 Intelligence, and the Stoic Defence Solo Mode ability (see page 217). SONS OF THE LION
+The Space Marines of the Dark Angels Chapter are cunning warriors who often rely on the precise application of overwhelming firepower to defeat their foes. Dark Angels Space Marines gain the following benefits: +5 Ballistic Skill, +5 Intelligence, and the Stoic Defence Solo Mode ability (see page 217).
+
+#### SONS OF THE LION
 
 Sons of The Lion is a Demeanour (see page 32) unique to Space Marines from the Dark Angels Chapter. Although only the upper echelons of the Chapter are aware of the awful truth of the Dark Angels’ past, even those newly recruited are possessed of a secretive, even introverted nature. The idea that outsiders are not to be trusted is drilled into the recruits from an early stage, and they are tested continuously to ensure their compliance until it becomes second nature. After all, a brother who cannot be entirely trusted to keep the Chapter’s secrets is unlikely to advance through its ranks. Although the Dark Angels have fought beside all of the branches of the Imperium’s vast military machine, they prefer to stand beside other Space Marines. Many, even brother Astartes, find the Dark Angels aloof and uncommunicative. The Dark Angels, for their part are impatient and unforgiving with strangers who pry into their affairs. In truth, those Dark Angels who are aware of the existence of the Fallen are ever watchful for any sign of their activity, and will abandon whatever mission they are about should they gain any clue that one is nearby. In theory, even a Dark Angel seconded to the Deathwatch could go “off mission” in this manner, although the annals of Watch Fortress Erioch do not relate any such incident taking place. The Dark Angels are also notoriously intolerant of non-humans and will often refuse to fight alongside armies that include abhuman warriors or alien races. They are highly suspicious of outsiders and often appear unreasonably aloof and intransigent. Indeed, there have been a number of occasions where Dark Angels have withdrawn suddenly and with no explanation from a warzone when confronted by an Inquisitor or missionary. Despite such incidents, many Dark Angels have served with distinction and honour in the Deathwatch. Their taciturn nature and stubborn refusal to accept anything other than total victory over their foes has served the Deathwatch well, and several noted Watch Commanders are drawn from the Chapter. These keep in close contact with one another, coordinating the efforts of the Deathwatch across entire sectors of the Imperium.
 
@@ -967,7 +975,9 @@ Over the course of the many battles of the Great Crusade and the subsequent Horu
 
 #### SPACE WOLVES CHARACTERS
 
-Space Wolves are renowned for their exceptionally sharp senses and their heroism in defence of all Imperial citizens, high or low. A Space Wolves Space Marine gains the following benefits: +5 Perception, +5 Fellowship, and the Wolf Senses Solo Mode Ability (see page 217). Bonus Talent: Space Wolves characters begin with the Heightened Senses (Smell) Talent. Restrictions: Space Wolves characters may not select the Deathwatch Apothecary Speciality. THE SONS OF RUSS
+Space Wolves are renowned for their exceptionally sharp senses and their heroism in defence of all Imperial citizens, high or low. A Space Wolves Space Marine gains the following benefits: +5 Perception, +5 Fellowship, and the Wolf Senses Solo Mode Ability (see page 217). Bonus Talent: Space Wolves characters begin with the Heightened Senses (Smell) Talent. Restrictions: Space Wolves characters may not select the Deathwatch Apothecary Speciality.
+
+#### THE SONS OF RUSS
 
 The Sons of Russ is a Demeanour (see page 32) unique to Space Marines from the Space Wolves Chapter. The Battle-Brothers of the Space Wolves are ferocious and aggressive warriors. Though far from mindless berserkers, they are certainly possessed of a feral exuberance for battle. They have an overriding sense of duty and honour, and are driven ever onwards by a strong desire to right the many wrongs that have befallen the Imperium of Man since the heady days of the Great Crusade. Space Wolves exhibit a fierce sense of loyalty to their comrades in arms and this is on occasion extended to their compatriots in other branches of the Imperium’s military. Although as devoted to the Emperor as any other Space Marine Chapter, the Space Wolves express their faith not in prayer and piety, but in feats of arms. While the Battle-Brothers of other Chapters may spend the night before battle in solemn meditation, the Space Wolves are more likely to mark the eve of battle in bawdy celebration, raising overflowing jacks of Fenrisian ale to brothers they may be mourning once battle is done. A Space Wolf will drink and make merry, for tomorrow, he may die. In temperament, most Space Wolves are blunt and plain speaking, even to the point of giving offence to those not used to their ways. They abhor pretension and despise politicking. They are honest to a fault, and expect the same quality in those they fight alongside. Space Wolves embrace their lot with an uncomplicated enthusiasm, from the headstrong, newly recruited Blood Claw to the grey haired and taciturn Long Fang. Each plays the role fate lays before him, knowing that a life spent in service to the Emperor is a life well lived. In the face of an enemy attack, the warrior bounds forward like a Fenrisian wolf on the hunt, a joyous song of war on his lips.
 
@@ -1009,7 +1019,9 @@ The traditions of the Chapter mirror those of the tribes of Sacris, with a stron
 
 #### STORM WARDENS CHARACTERS
 
-Storm Wardens value strength at arms and have battled for centuries against some of the most dangerous denizens beyond the Imperium’s borders. A Storm Wardens Space Marine gains the following benefits: +5 Strength, +2 Wounds, and the Thunder’s Call Solo Mode Ability (see page 218). Starting Gear: A Storm Wardens Space Marine may replace his combat knife with a Sacris claymore (see page 170). ASPIRE TO GLORY
+Storm Wardens value strength at arms and have battled for centuries against some of the most dangerous denizens beyond the Imperium’s borders. A Storm Wardens Space Marine gains the following benefits: +5 Strength, +2 Wounds, and the Thunder’s Call Solo Mode Ability (see page 218). Starting Gear: A Storm Wardens Space Marine may replace his combat knife with a Sacris claymore (see page 170).
+
+#### ASPIRE TO GLORY
 
 Aspire to Glory is a Demeanour (see page 32) that is part of the beliefs and traditions of the Storm Wardens Chapter. While fierce upon the field of battle, Storm Wardens are no less committed to the tenets of personal honour and obligation. Generally considered clannish and aloof even by other Space Marines, Storm Wardens prefer to remain distant from the Imperium at large. A Storm Warden is slow to make friends, but esteems and protects those who persevere to become companions. Amongst the Storm Wardens, one’s word is his bond, and honour is paramount. The night before battle is often spent in meticulous planning of tactics and strategy, sharing quiet camaraderie amongst their fellow warriors. Many of the most senior Battle-Brothers engage in ritualised duals, the victors gaining a coveted place in the vanguard. Most Storm Wardens enjoy debate and crafting points to support their arguments, although some outsiders see these tendencies as quarrelsome or insubordinate. However, once a course of action has been agreed upon, a Storm Warden will set aside any dispute and carry it out. Perhaps because of their fondness for debate or their own turbulent history, Storm Wardens have an interest in mysteries and engimas. This curiosity has led more than a few Battle-Brothers to volunteer for the Deathwatch. When battle begins, Storm Wardens fight with keen fervour, often seeking out an enemy champion or commander to test his skills against.
 
@@ -1051,7 +1063,9 @@ As befits the Chapter of Roboute Guilliman, the Ultramarines adhere rigidly to t
 
 #### ULTRAMARINES CHARACTERS
 
-The Ultramarines often serve as the standard against which all Space Marines are measured, and these qualities encompass a variety of strengths, from tactical skill to strategic genius. Ultramarines Space Marines gain the following benefits: +5 to two Characteristics of the players’s choice, and the Favoured Son Solo Mode ability (see page 218). HONOUR THE CODEX
+The Ultramarines often serve as the standard against which all Space Marines are measured, and these qualities encompass a variety of strengths, from tactical skill to strategic genius. Ultramarines Space Marines gain the following benefits: +5 to two Characteristics of the players’s choice, and the Favoured Son Solo Mode ability (see page 218).
+
+#### HONOUR THE CODEX
 
 Honour the Codex is a Demeanour (see page 32) unique to Space Marines from the Ultramarines Chapter. In all of their duties, from battle to study, the Ultramarines are thorough, analytical, and attentive to every detail. They are slow to anger and rarely make a rash decision. By constant recourse to the articles of faith enshrined within the Codex Astartes, the Ultramarines are able to face any eventuality with wellpractised battle drills and established doctrine. In their dealings with Battle-Brothers from other Chapters, Ultramarines often fulfil the role of facilitator and peacemaker. While the Battle-Brothers of some Chapters display extremes of character, from hotheaded to taciturn, the Ultramarines are balanced in their approach, and often able to broker agreements between wildly differing points of view. This is evidenced in the fact that a high proportion of Deathwatch leaders are drawn from the Ultramarines and their successors, a fact that has more to do with their outlook and character than it does with their numerical superiority. An Ultramarine is likely to turn to the vast tracts of the Codex Astartes that he has memorised for the solution to a problem.
 
@@ -1927,7 +1941,9 @@ Intelligence The character can tame, train, and potentially ride animals he enco
 
 –from an address to the 10th Company by Cadmus Gracchus, Imperial Fists Chaplain
 
-Talents are special abilities and proficiencies that a character possesses either through his intrinsic nature or through the application of well-practised experience. This is in contrast to Skills, which represent abilities gained by learning or training. A Talent is an ability that a character is either capable of or is not, whereas a Skill is something that he can be better at by degrees. When a Battle-Brother smites an enemy with a devastating blow with his thunder hammer heedless of the danger to himself, smashes aside dozens of lesser foes, and calls for vengeance for his fallen brother, he is using Talents. The battlefields of the 41st Millennium are unforgiving. From breaking a horde of Tyranids to sabotaging a Tau shield generator; a Battle-Brother will need every edge that his Talents provide him with. Talents differ from Skills in that a player need not use an Action or Test to utilise the ability. They are always in effect, and many Talents give bonuses to Tests or allow Actions not available to the common man. Planning out effective and flavourful combinations of Talents and Skills that match the character’s background can be an enjoyable process for the entire game group, and can provide interesting ideas for the GM or other players to further cement their relationships and adversaries. Gaining Talents
+Talents are special abilities and proficiencies that a character possesses either through his intrinsic nature or through the application of well-practised experience. This is in contrast to Skills, which represent abilities gained by learning or training. A Talent is an ability that a character is either capable of or is not, whereas a Skill is something that he can be better at by degrees. When a Battle-Brother smites an enemy with a devastating blow with his thunder hammer heedless of the danger to himself, smashes aside dozens of lesser foes, and calls for vengeance for his fallen brother, he is using Talents. The battlefields of the 41st Millennium are unforgiving. From breaking a horde of Tyranids to sabotaging a Tau shield generator; a Battle-Brother will need every edge that his Talents provide him with. Talents differ from Skills in that a player need not use an Action or Test to utilise the ability. They are always in effect, and many Talents give bonuses to Tests or allow Actions not available to the common man. Planning out effective and flavourful combinations of Talents and Skills that match the character’s background can be an enjoyable process for the entire game group, and can provide interesting ideas for the GM or other players to further cement their relationships and adversaries.
+
+#### Gaining Talents
 
 “Experience is the only true teacher, and experience without pain is meaningless.”
 
@@ -2937,7 +2953,9 @@ REQUISITION • RENOWN • CRAFTSMANSHIP • WEAPONS • ARMOUR • WARGEAR & RE
 
 ach Adeptus Astartes is a weapon unto himself, an instrument of war left behind to safeguard humanity in the God-Emperor’s stead. This sacred task is assailed from every corner of the galaxy by every manner of foe; a Battle-Brother faces threats so terrible that the mere knowledge of them can break mortal men. He could not hold back this abominable tide without weapons as carefully forged and time-tempered as his own gene-seed. The Space Marines are a remnant of the mighty Imperium that was, and their tools of war reflect this same might. Their arsenals include the finest weapons and armour in the Imperium—equipment worthy of the Adeptus Astartes’ legacy.
 
-The resources of the Deathwatch exceed those of any traditional Chapter. The wargear in a Watch Fortress’s armoury has many sources: equipment specialised to the purpose of fighting xenos forged by the Deathwatch’s own artificers, tithes from the Chapters sworn to the Deathwatch, Inquisitional support, caches revealed by the cryptic Omega Vault, and even technology captured during thousands of years at war with the alien. Requisition
+The resources of the Deathwatch exceed those of any traditional Chapter. The wargear in a Watch Fortress’s armoury has many sources: equipment specialised to the purpose of fighting xenos forged by the Deathwatch’s own artificers, tithes from the Chapters sworn to the Deathwatch, Inquisitional support, caches revealed by the cryptic Omega Vault, and even technology captured during thousands of years at war with the alien.
+
+#### Requisition
 
 Victory is just a prelude to the next battle.
 
@@ -4029,7 +4047,9 @@ Space Marines often use a teleportarium aboard one of their Strike Cruisers, Bat
 
 #### VOX-CASTER
 
-Short-range voxes (like those in power armour) lack the range to coordinate across an entire planet or reach spacecraft in orbit. A vox-caster can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox-caster to receive or transmit signals through interference or other unusual conditions requires a successful Tech-Use Test with a Difficulty commensurate to the adversity of the conditions. Cybernetics
+Short-range voxes (like those in power armour) lack the range to coordinate across an entire planet or reach spacecraft in orbit. A vox-caster can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox-caster to receive or transmit signals through interference or other unusual conditions requires a successful Tech-Use Test with a Difficulty commensurate to the adversity of the conditions.
+
+#### Cybernetics
 
 “This hand? Yes, it seems a fine instrument of vengeance. I trust it will help me repay the one who necessitated it in the first place.”
 
@@ -4699,7 +4719,9 @@ Sometimes a re-roll or an extra Degree of Success is not going to be enough to s
 
 #### GAINING ADDITIONAL FATE POINTS
 
-Battle-Brothers are awarded additional Fate Points (or allowed to replenish those that have been burnt) at the GM’s discretion. Such rewards can be given out as the main adventure reaches certain milestones, or for particular acts of heroism, cunning, or good roleplaying. Movement
+Battle-Brothers are awarded additional Fate Points (or allowed to replenish those that have been burnt) at the GM’s discretion. Such rewards can be given out as the main adventure reaches certain milestones, or for particular acts of heroism, cunning, or good roleplaying.
+
+#### Movement
 
 In many game situations, it is unnecessary to worry about how fast a character can run or how long it takes him to walk from the Emperor’s chapel to the proving ground. On the other hand, there are also many situations that come up during a game, such as a combat, where knowing how far a character can move over a given period of time becomes very important. During a combat Round, a character may take a specific Action to move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character travels per Round at these various speeds determined by his Agility Bonus, see Table 7–4: Structured Time Movement below for details. Traits can modify some or all movement speeds.
 
@@ -5409,7 +5431,9 @@ Sometimes the enemy’s intelligence is better than the Killteam’s, and they m
 
 #### UNEXPECTED ENEMIES
 
-Powerful foes can often lurk unseen and undetected within the ranks of their lesser brethren and escape the notice of Imperium intelligence. The GM should add an additional powerful foe to the enemies’ ranks for this Mission, hidden somewhere close to the Mission’s primary objective. Adversaries who are naturally hard to detect, such as Daemonhosts or Tyranid Lictors are good choices for this foe. Rewards
+Powerful foes can often lurk unseen and undetected within the ranks of their lesser brethren and escape the notice of Imperium intelligence. The GM should add an additional powerful foe to the enemies’ ranks for this Mission, hidden somewhere close to the Mission’s primary objective. Adversaries who are naturally hard to detect, such as Daemonhosts or Tyranid Lictors are good choices for this foe.
+
+#### Rewards
 
 “To die in battle and be remembered in glory is the greatest gift the Emperor ever gave.”
 
@@ -6233,7 +6257,9 @@ In DEATHWATCH, as in many roleplaying games, one of the players takes on the rol
 
 #### CHOOSING THE GM
 
-When organising a game of Deathwatch, one player needs to be nominated as the GM. It is always a good idea if the GM volunteers for the job, as the game will be better if the person running it is enthusiastic about what he is doing. Usually, however, the Game Master is decided before the players get together for their first session, as the role of the GM taken up by the person that has organised the game in the first place—probably also the person that bought this book. It is also common that over time several of the group’s players may take on the role of the GM, sharing the work and creating their own adventures. This allows players a chance to make their own stories and can be very rewarding as GMs tag-team adventures leading to plots and campaigns with more depth and detail. DELEGATING TO PLAYERS
+When organising a game of Deathwatch, one player needs to be nominated as the GM. It is always a good idea if the GM volunteers for the job, as the game will be better if the person running it is enthusiastic about what he is doing. Usually, however, the Game Master is decided before the players get together for their first session, as the role of the GM taken up by the person that has organised the game in the first place—probably also the person that bought this book. It is also common that over time several of the group’s players may take on the role of the GM, sharing the work and creating their own adventures. This allows players a chance to make their own stories and can be very rewarding as GMs tag-team adventures leading to plots and campaigns with more depth and detail.
+
+#### DELEGATING TO PLAYERS
 
 There is little doubt that the Game Master has the lion’s share of the work when it comes to running aroleplaying game. He does not need to do all the work, however, when it comes to organising the adventure and getting together all of the ingredients for a successful game. This is where some of the players can also help out, doing such things as bringing miniatures, dice, pencils and paper, or snacks. The most important contribution players can make to a game is in helping the GM to add detail and depth to his setting. For example, rather than the GM creating the details of the Battle of the Grey March, an important part of a PC’s background, he could ask the player to write up a little about it. This means that the player is adding to the world and the GM also has some extra detail that he can add into one of his plots later. These are also the kinds of tasks that players really enjoy. By allowing them to create these kinds of background details, the GM’s task is made easier and the group’s adventures made richer.
 
@@ -8701,7 +8727,9 @@ Scything Talons are razor-edged claws of fused chitin and serrated bone used to 
 
 Rending Claws are diamond hard growths of bone capable of crushing reinforced ceramite and ripping through the thickest of armour with frightening ease.
 
-The enemies presented in this chapter can, and should, be modified by a Game Master to create the types of enemies they require for their game. Some options and variations are presented as part of the enemy profiles but the possible variety of enemies far exceeds these, and a Games Master should feel free to make adjustments to them as they see fit. If, for example, a game requires a group of Renegade Militia armed with missile launchers they can be created by removing their autoguns, giving them missile launchers and the Heavy Weapon Training (Launcher) Talent. ENEMY PROFILE PRESENTATION
+The enemies presented in this chapter can, and should, be modified by a Game Master to create the types of enemies they require for their game. Some options and variations are presented as part of the enemy profiles but the possible variety of enemies far exceeds these, and a Games Master should feel free to make adjustments to them as they see fit. If, for example, a game requires a group of Renegade Militia armed with missile launchers they can be created by removing their autoguns, giving them missile launchers and the Heavy Weapon Training (Launcher) Talent.
+
+#### ENEMY PROFILE PRESENTATION
 
 In all the entries presented in this chapter the characteristics, movement values and weapon damages have been presented with all modifications included. For example, a Chaos Space Marine’s Strength includes the +20 increase from his Astartes Power Armour, and his Strength Bonus matches this and the effects of the Unnatural Strength Trait. Weapon damages include the effects of the enemy’s Strength Bonus and Talents that always apply to damage such as the Crushing Blow talent. Talents, Traits and Special rules that have a variable effect or will only apply in particular circumstances, such as the Hammer Blow Talent, have not been combined into the profiles presented here. It is also important to note that NPCs are not necessarily bound to follow the same strictures for their profiles as player characters.
 

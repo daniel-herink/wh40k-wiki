@@ -1,7 +1,7 @@
 {
  "slug": "bc-tome-of-fate",
  "pages": 146,
- "chars": 671920,
+ "chars": 671938,
  "avg_chars": 4602,
  "empty_pages": [
   4,
@@ -16,6 +16,6 @@
  "tables_rendered": 6,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 33.1,
+ "seconds": 8.3,
  "error": null
 }

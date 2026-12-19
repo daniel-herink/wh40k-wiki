@@ -1,8 +1,8 @@
 {
  "slug": "rt-taucharacterguide",
  "pages": 44,
- "chars": 141186,
- "avg_chars": 3208,
+ "chars": 141204,
+ "avg_chars": 3209,
  "empty_pages": [
   44
  ],
@@ -15,6 +15,6 @@
  "tables_rendered": 4,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 7.3,
+ "seconds": 1.7,
  "error": null
 }

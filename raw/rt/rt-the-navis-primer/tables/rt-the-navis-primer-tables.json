@@ -28,7 +28,7 @@
       "Wt": "3 kg",
       "Availability": "Near Unique"
      },
-     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011HVRa`_d",
      "y": 81.5
     },
     {
@@ -38,11 +38,11 @@
       "Range": "Psy Ratingx 2m",
       "Dam": "1d10+5 R",
       "Pen": "5",
-      "Special": "Power Field, Witch- Edge",
+      "Special": "Power Field, Witch-Edge",
       "Wt": "3 kg",
       "Availability": "Near Unique"
      },
-     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011HVRa`_d",
      "y": 94.0
     },
     {
@@ -56,7 +56,7 @@
       "Wt": "2kg",
       "Availability": "Extremely Rare"
      },
-     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011HVRa`_d",
      "y": 106.5
     },
     {
@@ -67,10 +67,10 @@
       "Dam": "1d10+5 R",
       "Pen": "0",
       "Special": "Power Field, Balanced, Witch-Edge",
-      "Wt": "1. 5 kg",
-      "Availability": "Ne ar Unique"
+      "Wt": "1.5 kg",
+      "Availability": "Near Unique"
      },
-     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011HVRa`_d",
      "y": 124.0
     }
    ],
@@ -158,7 +158,7 @@
    ],
    "y": 69.5,
    "footnotes": [
-    "†This armour has additiona l rules included in its full entry."
+    "†This armour has additional rules included in its full entry."
    ],
    "zone": {
     "x0": 83.1,
@@ -247,11 +247,11 @@
       "Range": "–",
       "Dam": "1d10+2 I",
       "Pen": "0",
-      "Special": "Pr imitive",
+      "Special": "Primitive",
       "Wt": "5 kg",
       "Availability": "Scarce"
      },
-     "section": "ERS]V\u0011&¶)+\u0011@c\\\u0011AcZ^ZeZ gV\u0011>V]VV\u0011HVRa`_d",
+     "section": "ERS]V\u0011&¶)+\u0011@c\\\u0011AcZ^ZeZgV\u0011>V]VV\u0011HVRa`_d",
      "y": 710.0
     },
     {
@@ -265,7 +265,7 @@
       "Wt": "2 kg",
       "Availability": "Rare"
      },
-     "section": "ERS]V\u0011&¶)+\u0011@c\\\u0011AcZ^ZeZ gV\u0011>V]VV\u0011HVRa`_d",
+     "section": "ERS]V\u0011&¶)+\u0011@c\\\u0011AcZ^ZeZgV\u0011>V]VV\u0011HVRa`_d",
      "y": 722.0
     }
    ],

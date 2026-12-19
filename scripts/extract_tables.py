@@ -63,9 +63,10 @@ def glyph_rows(page):
     A new cell starts at each new PDF line and after each tab, which is far more reliable than
     guessing boundaries from x-gaps (cells in touching columns sit < 1pt apart).
     """
-    seen = {}
+    seen: dict[tuple, list[tuple[float, float]]] = {}
     rows: dict[float, list[dict]] = {}
     cell = order = 0
+    ghosts: dict[float, int] = {}
     for b in page_rawdict(page, fitz.TEXTFLAGS_TEXT)["blocks"]:
         for l in b.get("lines", []):
             dx, dy = l["dir"]
@@ -78,17 +79,81 @@ def glyph_rows(page):
                         cell += 1
                         continue
                     x0, y0, x1, y1 = ch["bbox"]
-                    k = (ch["c"], round(x0 / DUP_TOL), round(y0 / DUP_TOL))
-                    if k in seen:
-                        continue
-                    seen[k] = 1
+                    # ghost copies: the same glyph overprinted at (nearly) the same spot. DW Rites of Battle /
+                    # Honour the Chapter / Emperor's Chosen draw every table glyph ~10 times, each copy shifted a
+                    # few tenths of a point (a shadow effect); copies straddling a rounding boundary used to survive
+                    # and split words ("At omizer Ca nnon"). A real repeat of a letter is at least a glyph width away.
+                    if ch["c"].strip():
+                        gx, gy = int(x0), int(y0)
+                        if any((ch["c"], gx + a, gy + b_) in seen and any(
+                                abs(x0 - px) < 1.0 and abs(y0 - py) < 1.0 for px, py in seen[(ch["c"], gx + a, gy + b_)])
+                               for a in (-1, 0, 1) for b_ in (-1, 0, 1)):
+                            base = round(ch["origin"][1] * 2) / 2
+                            gk = next((r for r in rows if abs(r - base) <= 1.2), base)
+                            ghosts[gk] = ghosts.get(gk, 0) + 1
+                            continue
+                        seen.setdefault((ch["c"], gx, gy), []).append((x0, y0))
+                    else:
+                        gx, gy = int(x0), int(ch["origin"][1])
+                        if any((" ", gx + a, gy + b_) in seen for a in (-1, 0, 1) for b_ in (-1, 0, 1)):
+                            continue      # ghost copy of a space
+                        seen[(" ", gx, gy)] = [(x0, y0)]
                     base = round(ch["origin"][1] * 2) / 2
                     key = next((r for r in rows if abs(r - base) <= 1.2), base)
                     order += 1
                     rows.setdefault(key, []).append({"c": ch["c"], "x0": x0, "x1": x1, "size": s["size"],
                                                      "cell": cell, "order": order,
                                                      "bold": "Bold" in s["font"] or bool(s["flags"] & 16)})
-    return [(y, sorted(g, key=lambda c: c["x0"])) for y, g in sorted(rows.items())]
+    out = [(y, sorted(g, key=lambda c: c["x0"])) for y, g in sorted(rows.items())]
+    # ghost-layered rows: each shadow layer is its own fragmentary PDF line, so the PDF's cell ids split words
+    # ("Fl" / "am" / "e We" / "ap") and other layers' space glyphs land inside words ("Astart es"). Rebuild from
+    # geometry: drop the spaces, read glyphs in x order, start a new cell at a gap wider than half the type size
+    # and a new word at a gap wider than 0.15 of it ("Flame" e ends 69.5, "Weapons" W starts 72.3 at 9pt).
+    # Decided per row, not per page: DW Rites of Battle p146 ghosts its table but not the body text beside it.
+    # Some rows only ghost a few letters ("Cameleoline Tarpaulin"), so a quarter of the glyphs is enough.
+    for i, (y, gs) in enumerate(out):
+        if ghosts.get(y, 0) and ghosts[y] * 4 < sum(1 for g in gs if g["c"].strip()):
+            # lightly ghosted row: keep the PDF's cells, but drop space glyphs that sit on top of a letter -- the
+            # ghost copy's own space ("Perinetus-Pattt erern" -> "Perinetus-Pattern", DH1 Lathe Worlds p67)
+            ink = [g for g in gs if g["c"].strip()]
+            out[i] = (y, [g for g in gs if g["c"].strip() or not any(
+                min(g["x1"], h["x1"]) - max(g["x0"], h["x0"]) >= 0.8 * (g["x1"] - g["x0"]) for h in ink)])
+            continue
+        if ghosts.get(y, 0) * 4 < sum(1 for g in gs if g["c"].strip()):
+            continue
+        # only rebuild when the PDF's own cells really are broken: some cell boundary falls between two touching
+        # letters (mid-word). Ghosted prose lines whose layers are whole lines (DH1 Lathe Worlds p59) keep their
+        # PDF cells; justified prose has word gaps as wide as real column gaps, so geometry would split it.
+        ink0 = [g for g in gs if g["c"].strip()]
+        wide_space = any(not g["c"].strip() and g["x1"] - g["x0"] > 0.5 * g["size"] for g in gs)
+        if not wide_space and not any(a["cell"] != b["cell"] and b["x0"] - a["x1"] < 0.15 * b["size"]
+                                      and a["c"].isalnum() and b["c"].isalnum() for a, b in zip(ink0, ink0[1:])):
+            continue
+        # a space glyph that doesn't overlap a letter is a real word space: a gap holding one is not a cell break
+        # unless it is wider than 0.58 of the type size (justified prose on DH1 Lathe Worlds p59 has 5.5pt word
+        # gaps at 10pt; the narrowest real cell gap seen is 6.0pt, Rapier "6d10+12 E" -> "14" on p64). Spaces
+        # overlapping a letter are other layers' strays ("Astart es"). A space glyph wider than half the type size
+        # is itself a column gap (DH1 Lathe Worlds p59: "+0.5 kg" and "200" share one PDF cell, 5.6pt space).
+        ink = [g for g in gs if g["c"].strip()]
+        spaces = [g for g in gs if not g["c"].strip() and g["x1"] - g["x0"] <= 0.5 * g["size"]
+                  and not any(h["x0"] < g["x1"] - 0.3 and g["x0"] + 0.3 < h["x1"] for h in ink)]
+        gs = ink
+        rebuilt, cid, last_x1 = [], None, None
+        for g in gs:
+            gap = g["x0"] - last_x1 if last_x1 is not None else None
+            spaced = (gap is not None and gap <= 0.58 * g["size"]
+                      and any(last_x1 - 0.5 <= sp["x0"] and sp["x1"] <= g["x0"] + 0.5 for sp in spaces))
+            if cid is None or (gap > 0.5 * g["size"] and not spaced):
+                cell += 1
+                cid = cell
+            elif spaced or gap > 0.15 * g["size"]:
+                rebuilt.append({**g, "c": " ", "x0": last_x1, "x1": g["x0"], "cell": cid})
+            rebuilt.append({**g, "cell": cid})
+            last_x1 = g["x1"] if last_x1 is None else max(last_x1, g["x1"])
+        for k, g in enumerate(rebuilt):
+            g["order"] = k
+        out[i] = (y, rebuilt)
+    return out
 
 
 LIGATURES = {"ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"}
@@ -191,6 +256,17 @@ def parse_header(words):
         if matched:
             continue
         col = COLUMN_ALIASES.get(words[i][2].lower().rstrip(":").rstrip("†‡*"))
+        if not col:
+            # a header word broken into fragments by doubled (fake-bold) glyphs with stray spaces (DH1 Lathe Worlds
+            # p66 "Av ai lability"): rejoin up to 4 following fragments when the result is a column name
+            for n in range(2, 5):
+                col = COLUMN_ALIASES.get("".join(w[2] for w in words[i:i + n]).lower())
+                if col:
+                    cols.append((words[i][0], col))
+                    i += n
+                    break
+            if col:
+                continue
         if col:
             cols.append((words[i][0], col))
         elif words[i][2].lower() not in {"of"}:
@@ -277,7 +353,7 @@ def repair(cells):
         if m:
             cells["Name"], cells["Class"] = m.group(1), m.group(2)
     # Name | Class | Range: "Haywire Grenade Thrown SBx3" / "Kraken Tooth Dagger Melee/Thrown" (Class empty)
-    CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*[,/]\s*(?:Melee|Thrown))?[†‡*]*"
+    CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*(?:[,/]|or)\s*(?:Melee|Thrown))?[†‡*]*"
     RNG = r"(?:SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
     if "Class" in cells and not cells["Class"]:
         m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?(?:\s+(\S+/\S*/\S*))?$", cells["Name"])
@@ -285,6 +361,11 @@ def repair(cells):
             cells["Name"], cells["Class"] = m.group(1), m.group(2)
             if m.group(3) and "Range" in cells and not cells["Range"]:
                 cells["Range"] = m.group(3)
+            elif m.group(3) and "Range" in cells and "Dam" in cells and not cells["Dam"] and \
+                    DAM_RE.match(cells["Range"]):
+                # "Melee or Thrown" is wider than the Class column, so the whole row shifted one column left (DH1
+                # Inquisitor's Handbook p255 Witch Lance: Name "Witch Lance Melee or Thrown 10m", Range "1d10+4 E")
+                cells["Range"], cells["Dam"] = m.group(3), cells["Range"]
             if m.group(4) and "RoF" in cells and not cells["RoF"]:   # "Psyk-Out Grenade Thrown SBx3m S/–/–"
                 cells["RoF"] = m.group(4)                               # (DH1 Daemon Hunter): RoF glued too
     # a Dam-shaped value sitting in RoF while Dam is empty, and Class|Range|RoF glued in Class

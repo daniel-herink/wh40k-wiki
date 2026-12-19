@@ -1329,7 +1329,9 @@ n this section, you will find the details for each of the prominent Non Player C
 
 #### WS BS S T Ag Int Per WP Fel 25 32 27 31 34 31 32 27 43
 
-Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Carouse (T), Common Lore (Imperial Creed) (Int), Common Knowledge (Imperium) (Int), Deceive (Fel), Dodge (Ag), Inquiry (Fel), Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int). Talents: Melee Weapon Training (Primitive), Pistol Training (Las, SP), Peer (Nobility). Armour: None. Weapons: Compact laspistol (15m; S/–/–; 1d10+1 E; Pen 0; Clip 15; Rld Full; Reliable), knife (3m; 1d5+2 R; Pen 0; Primitive). Gear: Best quality clothing, spare charge pack for the laspistol, assorted jewellery. Laurent Strophes
+Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Carouse (T), Common Lore (Imperial Creed) (Int), Common Knowledge (Imperium) (Int), Deceive (Fel), Dodge (Ag), Inquiry (Fel), Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int). Talents: Melee Weapon Training (Primitive), Pistol Training (Las, SP), Peer (Nobility). Armour: None. Weapons: Compact laspistol (15m; S/–/–; 1d10+1 E; Pen 0; Clip 15; Rld Full; Reliable), knife (3m; 1d5+2 R; Pen 0; Primitive). Gear: Best quality clothing, spare charge pack for the laspistol, assorted jewellery.
+
+#### Laurent Strophes
 
 #### Laurent Strophes Profile
 
@@ -2221,9 +2223,13 @@ A minute passes before the whine starts again, only this time it is deep and sha
 
 Haemonculi are foul and twisted beings, Dark Eldar who have abandoned all pursuits other than perfecting the affliction of pain and death, usually via complex forms of torture. Akirvas is no different from most of his kind, though he shows a great deal more willingness to work with other (lesser) species than most of his ilk. Akirvas acts as a raider for hire and has frequently assisted the Serrated Query. His strike force has come to the Twilight at the Query’s behest in order to acquire the Liber Daemonica for them. Akirvas has no intentions of dying this day and will certainly return to plague the Acolytes for years to come.
 
-Akirvas bears a vicious weapon known as a destructor. The destructor sprays blasts of a powerful acid capable of melting through most armour in seconds. He fights two handed with the destructor in one hand and a nasty looking blade in the other. Lithorg & Marbrosa
+Akirvas bears a vicious weapon known as a destructor. The destructor sprays blasts of a powerful acid capable of melting through most armour in seconds. He fights two handed with the destructor in one hand and a nasty looking blade in the other.
 
-These are hideous creatures created by Akirvas. Whatever they once were has long since been lost, as the Haemonculus has performed many experiements on them. They are effectively living killing machines, with little more sentience than a combat servitor. They feel no pain of any kind. Crimson Woe Raiders
+#### Lithorg & Marbrosa
+
+These are hideous creatures created by Akirvas. Whatever they once were has long since been lost, as the Haemonculus has performed many experiements on them. They are effectively living killing machines, with little more sentience than a combat servitor. They feel no pain of any kind.
+
+#### Crimson Woe Raiders
 
 These Dark Eldar foot troops are clad in light armour and wield splinter rifles. Their movements are swift and sure, though they have a distinct fear of dying that renders them less effective in combat than they could be. There will be a minimum of 10 and a maximum of 20 in Akirvas’ force (the number should be determined by the GM, based upon the number and level of experience of the Acolytes).
 
@@ -2546,7 +2552,9 @@ This is a brief rundown on what the various ordos know about the situation and t
 
 information may be available to the players depending on who their Inquisitor is and what their relationship is like with
 
-#### him or her. Ordo Malleus Involvement
+#### him or her.
+
+#### Ordo Malleus Involvement
 
 Assod Morirr has made pacts with Daemons, which is more than enough in itself to justify the interest of Ordo Malleus.
 
@@ -2556,7 +2564,9 @@ Harrow. It was at Morirr’s request that the Serrated Query hunt down occult te
 
 from the Shades On Twilight adventure was destined for (or presently in!) his library. In short, Morirr is indeed exactly what
 
-Ordo Malleus exists to fight against. Ordo Hereticus Involvement
+Ordo Malleus exists to fight against.
+
+#### Ordo Hereticus Involvement
 
 Ordo Hereticus is aware that unusual occurrences have been going on in the mines of the Harrow, nominally far away from
 
@@ -2568,7 +2578,9 @@ Chains are a dangerous militant group with access to corrupt unknown xenos techn
 
 state of affairs that Ordo Hereticus will not let stand. The Broken Chains’ ongoing success might give the mutant masses
 
-of Sepheris Secundus hope that armed rebellion could be successful—such hopes must be utterly crushed. Ordo Xenos Involvement
+of Sepheris Secundus hope that armed rebellion could be successful—such hopes must be utterly crushed.
+
+#### Ordo Xenos Involvement
 
 Ordo Xenos is particularly interested to discover the source and nature of the weapons being used by the Broken Chains.
 

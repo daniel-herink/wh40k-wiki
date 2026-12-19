@@ -3069,7 +3069,9 @@ WS BS S T Ag Int Per WP Fel
 
 44 –– 41 34 40 18 45 30 06
 
-Movement: 8/16/24/48 Wounds: 16 Armour: None. Total TB: 3 Skills: Athletics (S) +20, Awareness (Per) +20, Stealth (Ag) +20. Talents: Frenzy, Heightened Senses (Hearing, Smell), Sprint. Traits: Bestial (without its handler, a single Kroot Mercenary) Deadly Natural Weapons (Beak), Eater of the Dead, Hyperactive Nymune Organ, Kroot Leap, Natural Weapon (Beak), Quadruped. Weapons: Ripping beak (Melee; 1d10+8 R; Tearing). KROOT HOUND
+Movement: 8/16/24/48 Wounds: 16 Armour: None. Total TB: 3 Skills: Athletics (S) +20, Awareness (Per) +20, Stealth (Ag) +20. Talents: Frenzy, Heightened Senses (Hearing, Smell), Sprint. Traits: Bestial (without its handler, a single Kroot Mercenary) Deadly Natural Weapons (Beak), Eater of the Dead, Hyperactive Nymune Organ, Kroot Leap, Natural Weapon (Beak), Quadruped. Weapons: Ripping beak (Melee; 1d10+8 R; Tearing).
+
+#### KROOT HOUND
 
 “Oi! Wot’s dat howlin’? ‘Ave some of da ladz check it out.”
 

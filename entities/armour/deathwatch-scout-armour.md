@@ -1,6 +1,6 @@
 ---
-title: "De athwatchSco ut Arm our"
-slug: de-athwatchsco-ut-arm-our
+title: "Deathwatch Scout Armour"
+slug: deathwatch-scout-armour
 type: armour
 created: 2026-12-18
 updated: 2026-12-18
@@ -10,13 +10,13 @@ sources:
   - "dw/dw-ritesofbattle p148"
 ---
 
-# De athwatchSco ut Arm our
+# Deathwatch Scout Armour
 
 ## Stats by game line
 
 | Source | Page | Locations | AP | Wt | Req | Renown |
 |---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Arms, Bo dy, Legs | 6 | 30 kg | N/A | — |
+| DW ritesofbattle | 148 | Arms, Body, Legs | 6 | 30 kg | N/A | — |
 
 ## Description
 

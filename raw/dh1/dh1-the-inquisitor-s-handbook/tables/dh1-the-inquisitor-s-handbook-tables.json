@@ -5746,10 +5746,10 @@
    "rows": [
     {
      "cells": {
-      "Name": "Witch Lance Melee or",
-      "Class": "Thrown",
-      "Range": "1d10+4 E",
-      "Dam": "",
+      "Name": "Witch Lance",
+      "Class": "Melee or Thrown",
+      "Range": "10m",
+      "Dam": "1d10+4 E",
       "Pen": "6",
       "Special": "Power Field, Special",
       "Wt": "5kg",
@@ -10002,10 +10002,10 @@
     },
     {
      "cells": {
-      "Name": "Witch Lance Melee or",
-      "Class": "Thrown",
-      "Range": "1d10+4 E",
-      "Dam": "",
+      "Name": "Witch Lance",
+      "Class": "Melee or Thrown",
+      "Range": "10m",
+      "Dam": "1d10+4 E",
       "Pen": "6",
       "Special": "Power Field, Special",
       "Wt": "5kg",

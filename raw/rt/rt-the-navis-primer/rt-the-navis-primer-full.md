@@ -479,7 +479,9 @@ WARP TRAVEL s MAP OF THE KORONUS EXPANSE s WARP ROUTES OF THE EXPANSE s NAVIGATO
 
 –Navigator Mahiro Kovos of House Malaspina
 
-The Warp is anathema to the servants of the eternal Emperor, who strive to protect Mankind from its soul-tearing influence. Yet the very existence of the Imperium depends upon this swirling maelstrom of chaotic energy that boils beneath the surface of realspace. Travel across the unfathomable distances between Imperial worlds would normally be a practical impossibility. However, by entering the realm of the Immaterium, where time and space cease to exist as meaningful concepts, vessels can potentially travel between distant worlds in the blink of an eye. High technology and sanctioned sorcery combine to make Warp travel possible. The Warp engines that allow vessels to shift from real space into the madness of the void and back again are barely understood constructs from the Dark Age of Technology, as is the Gellar Field that protects a Warp-borne ship’s hull from being breached by the destructive essence of the æther. Machines alone, however, cannot ensure safe passage through the Warp. The mystical skill and psychic resilience of a Navigator is needed to pilot a ship through the æther and to deliver it safely to its destination. Without a Navigator’s third eye for guidance, a vessel might blunder unprotected into the many dangers that await those who traverse these nightmarish wastes. The Warp also influences communication between worlds spanning the Imperium and between vessels travelling between these worlds. This is the domain of the Astropaths, who stretch their minds deep into the Immaterium to connect with the psychic resonance of their own kind throughout the Imperium to pass information, messages, or warnings in an instant. Decades of training and the torment of the Soul Binding ritual strengthen the will of these psykers to withstand penetrating the terrors of the Warp. :_e`eYVeYVc
+The Warp is anathema to the servants of the eternal Emperor, who strive to protect Mankind from its soul-tearing influence. Yet the very existence of the Imperium depends upon this swirling maelstrom of chaotic energy that boils beneath the surface of realspace. Travel across the unfathomable distances between Imperial worlds would normally be a practical impossibility. However, by entering the realm of the Immaterium, where time and space cease to exist as meaningful concepts, vessels can potentially travel between distant worlds in the blink of an eye. High technology and sanctioned sorcery combine to make Warp travel possible. The Warp engines that allow vessels to shift from real space into the madness of the void and back again are barely understood constructs from the Dark Age of Technology, as is the Gellar Field that protects a Warp-borne ship’s hull from being breached by the destructive essence of the æther. Machines alone, however, cannot ensure safe passage through the Warp. The mystical skill and psychic resilience of a Navigator is needed to pilot a ship through the æther and to deliver it safely to its destination. Without a Navigator’s third eye for guidance, a vessel might blunder unprotected into the many dangers that await those who traverse these nightmarish wastes. The Warp also influences communication between worlds spanning the Imperium and between vessels travelling between these worlds. This is the domain of the Astropaths, who stretch their minds deep into the Immaterium to connect with the psychic resonance of their own kind throughout the Imperium to pass information, messages, or warnings in an instant. Decades of training and the torment of the Soul Binding ritual strengthen the will of these psykers to withstand penetrating the terrors of the Warp.
+
+#### :_e`eYVeYVc
 
 The order to enter Warp space is the most dangerous command a starship’s captain can give. Even a successful transition through the Warp can exact a horrific toll on the minds and bodies of the crew, and so a journey through the Warp is never undertaken lightly.
 
@@ -587,7 +589,9 @@ If the ship has translates into a Warp storm, it immediately suffers the effects
 
 #### THE NAVIGATOR’S SOLITUDE
 
-As soon as the captain gives the command for translation, the Navigator must be left alone (aside from the company of his kin), for he must open his third eye when navigating the Warp, and the baleful, green energy that washes from his forehead can kill a normal man. Any non-Navigator within 15 metres of a Navigator engaged with steering a vessel through the Warp counts as suffering the effects of his Lidless Stare power (see page 180 of the ROGUE TRADER Core Rulebook) each Strategic Round. THE NAVIGATION STATION
+As soon as the captain gives the command for translation, the Navigator must be left alone (aside from the company of his kin), for he must open his third eye when navigating the Warp, and the baleful, green energy that washes from his forehead can kill a normal man. Any non-Navigator within 15 metres of a Navigator engaged with steering a vessel through the Warp counts as suffering the effects of his Lidless Stare power (see page 180 of the ROGUE TRADER Core Rulebook) each Strategic Round.
+
+#### THE NAVIGATION STATION
 
 A navigation station is a highly sophisticated and little understood console of ancient tech. By plugging himself into this arcane throne via cybernetic implants in his skull or spine, a Navigator can meld his mind with the ship’s machine-spirit. This allows him to interface his psychic penetration of the Warp with the cogitators on the bridge, so that his mental commands can be translated into signals that the officers on the bridge can recognise. If a ship’s navigation station is damaged, a Navigator must communicate his orders to the helm verbally, which is difficult for him to do coherently when he is in the trance state required to penetrate the Warp, and he suffers a –20 penalty to his Navigation (Warp) Tests. If a ship does not possess a navigation station for any reason, he suffers a –40 penalty to these Tests.
 
@@ -3115,11 +3119,11 @@ Focus Power Time: Full Action Focus Power Test: Willpower Range: 20m x Psy Ratin
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| **ERS]V&¶$+6]URc6i`eZT>V]VV HVRa`_d** |  |  |  |  |  |  |  |
+| **ERS]V&¶$+6]URc6i`eZT>V]VVHVRa`_d** |  |  |  |  |  |  |  |
 | Singing Spear† | Melee†† | — | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
-| Singing Spear† | Thrown†† | Psy Ratingx 2m | 1d10+5 R | 5 | Power Field, Witch- Edge | 3 kg | Near Unique |
+| Singing Spear† | Thrown†† | Psy Ratingx 2m | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
 | Void Sabre† | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2kg | Extremely Rare |
-| Witchblade | Melee | — | 1d10+5 R | 0 | Power Field, Balanced, Witch-Edge | 1. 5 kg | Ne ar Unique |
+| Witchblade | Melee | — | 1d10+5 R | 0 | Power Field, Balanced, Witch-Edge | 1.5 kg | Near Unique |
 
 †This weapon has additional rules included in its full entry.
 
@@ -3166,7 +3170,7 @@ Witchblades are psychically attuned weapons that Eldar walking the Path of the S
 | Eldar Void Armour† | All | 4 | 12 kg | Very Rare |
 | Ghosthelm† | Head | 6 | 1 kg | Unique |
 
-†This armour has additiona l rules included in its full entry.
+†This armour has additional rules included in its full entry.
 
 †This armour has additiona l rules included in its full entry.
 
@@ -3400,8 +3404,8 @@ These odd double-sided blades, made from the teeth of wyrd squigs from the Ork-h
 
 | Name | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|
-| **ERS]V&¶)+@c\AcZ^ZeZ gV>V]VVHVRa`_d** |  |  |  |  |  |  |  |
-| Copper Channelling Rod† | Melee | – | 1d10+2 I | 0 | Pr imitive | 5 kg | Scarce |
+| **ERS]V&¶)+@c\AcZ^ZeZgV>V]VVHVRa`_d** |  |  |  |  |  |  |  |
+| Copper Channelling Rod† | Melee | – | 1d10+2 I | 0 | Primitive | 5 kg | Scarce |
 | Tusk Squigknife† | Melee | – | 1d5+1 R | 2 | Primitive, Tearing | 2 kg | Rare |
 
 †This weapon has additional rules included in its full entry.

@@ -1,8 +1,8 @@
 {
  "slug": "dh2-enemies-within",
  "pages": 146,
- "chars": 671139,
- "avg_chars": 4596,
+ "chars": 671199,
+ "avg_chars": 4597,
  "empty_pages": [
   1,
   2,
@@ -18,7 +18,7 @@
  "tables_rendered": 5,
  "lig_joins": 4,
  "dup_ratio": 0.0,
- "seconds": 32.9,
+ "seconds": 7.8,
  "error": null,
  "ligature_repairs": 1023
 }

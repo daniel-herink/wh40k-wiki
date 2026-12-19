@@ -328,7 +328,10 @@
    "kind": "weapon-ranged",
    "table_page": 54,
    "section": null,
-   "match": null
+   "match": null,
+   "category_heading": "Melee Weapons",
+   "category_page": 55,
+   "category_text": "“The roar of a shotgun, the crack of a laspistol… these things are merely an accompaniment to the true battle. To face a foe blade-toblade, to look him in the eye in the moments where victory and defeat are determined…that is what battle really is.”"
   },
   {
    "table": 6,
@@ -1145,8 +1148,8 @@
    "match": "exact",
    "page": 70,
    "heading": "twItCh-MAsk",
-   "text": "A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests. Ship Upgrades “That, sir? Just a hold full of grox manure, 10,000 tonnes worth. Nothing to see in there.”",
-   "chars": 800
+   "text": "A complex network of micro-servos and subskin synth-flesh dispensers, twitch-masks allow the user to adjust his facial features at will, altering shape and texture in a matter of moments. Rare and difficult to implant, they are nonetheless favoured by confidence tricksters and any others for whom being recognised is a liability. A character with a twitch-mask gains a +10 bonus on all Disguise Tests. Poor craftsmanship versions are painful and slow to use, causing a level of fatigue every time the character changes his appearance. Good quality versions incorporate pigment glands and vox-manipulators, allowing for more thorough changes, instead granting a +20 bonus on all Disguise Tests.",
+   "chars": 694
   }
  ]
 }

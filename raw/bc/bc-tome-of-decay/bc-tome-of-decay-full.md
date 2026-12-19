@@ -183,7 +183,9 @@ This adventure takes the Heretics through the challenge of gaining access to the
 
 #### NPC Profiles
 
-In the cases of all NPC profiles, the GM should assume that they are proficient in any weapon they are equipped with. In addition, all NPC weapon profiles have any damage bonuses from Talents, Strength Bonus, cybernetics, or other augmentations included. Infamy for NPCs
+In the cases of all NPC profiles, the GM should assume that they are proficient in any weapon they are equipped with. In addition, all NPC weapon profiles have any damage bonuses from Talents, Strength Bonus, cybernetics, or other augmentations included.
+
+#### Infamy for NPCs
 
 Certain dangerous and powerful NPCs possess Infamy, representing their particularly potent abilities and dread reputations. An NPC with Infamy has Infamy Points equal to his Infamy Bonus, that may be used as if they were Infamy Points at CP Level 2 (21-60 Corruption Points).
 

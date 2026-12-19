@@ -1,6 +1,6 @@
 ---
-title: "DefiledMantle of the Crusader"
-slug: defiledmantle-of-the-crusader
+title: "Defiled Mantle of the Crusader"
+slug: defiled-mantle-of-the-crusader
 type: armour
 created: 2026-12-18
 updated: 2026-12-18
@@ -10,7 +10,7 @@ sources:
   - "dw/dw-emperorschosen p65"
 ---
 
-# DefiledMantle of the Crusader
+# Defiled Mantle of the Crusader
 
 ## Stats by game line
 

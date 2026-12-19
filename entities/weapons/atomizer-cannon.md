@@ -5,8 +5,9 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-18
 lines: [dw]
-tags: [weapon, line-dw, no-description]
+tags: [weapon, line-dw]
 sources:
+  - "dw/dw-ritesofbattle p142"
   - "dw/dw-living-errata-v1-1 p13"
 class: ["Heavy"]
 ---
@@ -17,8 +18,11 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 142 | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 kg | 50 | Famed |
 | DW Living Errata v1-1 | 13 | Heavy | 50m | S/–/– | 2d10+14 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 kg | 50 | Famed |
 
 ## Description
 
-_No description in source._
+The atomizer cannon is a relic from the Dark Age of Technology. One of the more horrific weapons of war fielded by the Deathwatch Space Marines of the Jericho Reach, they resemble bulky multi-meltas with a heavily shielded backmounted power unit. The weapon fires a blast of heavily irradiated particles that effectively melts living creatures, blowing their individual cells apart and boiling them alive from the inside. Atomizer cannons have even been known to set fire to metals and ceramite momentarily before utterly disintegrating them. Only a handful of these frightening weapons exist among the Deathwatch, and their use against humans is heavily proscribed. Many chapters refuse to use them at all, claiming the technology used is deeply heretical and objecting on moral grounds. Along with their more obvious effects, atomizer cannons also irradiate everything in their blast area—this is reflected in the Toxic Special Quality as listed in the weapon’s profile.
+
+_Source: DW ritesofbattle, p. 138_

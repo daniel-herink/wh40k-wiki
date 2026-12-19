@@ -5,7 +5,7 @@ type: weapon
 created: 2026-12-18
 updated: 2026-12-18
 lines: [rt]
-tags: [weapon, line-rt, no-description]
+tags: [weapon, line-rt]
 sources:
   - "rt/rt-the-dark-kin-soul-reaver-companion p13"
 class: ["Melee"]
@@ -21,7 +21,9 @@ class: ["Melee"]
 
 ## Description
 
-_No description in source._
+Incubi traditionally wield great two-handed swords called klaives, which they see as the pinnacle of weaponry. Only the greatest among them, warriors who bear the rank of Klaivex, wield the deadly weapons known as demiklaives, paired versions of the klaive that can be joined together into a massive and devastating greatsword.
+
+_Source: RT The Dark Kin (Soul Reaver Companion), p. 12 (from the surrounding text; the book gives this item no description of its own)_
 
 ## Table notes
 

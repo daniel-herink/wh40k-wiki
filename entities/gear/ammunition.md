@@ -4,12 +4,13 @@ slug: gear/ammunition
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, ow, dh2]
+lines: [dh1, rt, dw, ow, dh2]
 tags: [gear, ammunition] 
 sources:
   - "dh1/dh1-ascension"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "ow/ow-shield-of-humanity"
@@ -34,6 +35,7 @@ sources:
 | [Bleeder Round](#bleeder-round) | OW |
 | [Bleeder Rounds](#bleeder-rounds) | RT |
 | [Bolt Shells](#bolt-shells) | RT, OW |
+| [Breaching Rounds](#breaching-rounds) | DW |
 | [Bullets](#bullets) | RT, OW |
 | [Capacitor Rounds](#capacitor-rounds) | RT |
 | [Cartridge](#cartridge) | OW |
@@ -66,6 +68,7 @@ sources:
 | [Hellfire Bolts](#hellfire-bolts) | RT |
 | [High Explosive Rounds](#high-explosive-rounds) | RT |
 | [Hot-Shot Charge Pack](#hot-shot-charge-pack) | RT, OW |
+| [Ignis Rounds](#ignis-rounds) | DW |
 | [Incendiary Rounds](#incendiary-rounds) | RT |
 | [Inferno Shell](#inferno-shell) | OW |
 | [Inferno Shells](#inferno-shells) | RT |
@@ -81,10 +84,10 @@ sources:
 | [Nephium Fuel Tank](#nephium-fuel-tank) | RT |
 | [Nitidus Rounds](#nitidus-rounds) | DH2 |
 | [Organgrinder Rounds](#organgrinder-rounds) | RT |
+| [Penetrator Rounds](#penetrator-rounds) | DW |
 | [Penetrator Slug](#penetrator-slug) | OW |
-| [Plasma aseavy Fl k (h )](#plasma-aseavy-fl-k-h) | RT |
 | [Plasma Flask (basic)](#plasma-flask-basic) | RT, OW |
-| [Plasma Flask (heavy)](#plasma-flask-heavy) | OW |
+| [Plasma Flask (heavy)](#plasma-flask-heavy) | RT, OW |
 | [Plasma Flask (pistol)](#plasma-flask-pistol) | RT, OW |
 | [Psybolts](#psybolts) | DH2 |
 | [Psyflame](#psyflame) | DH2 |
@@ -92,13 +95,16 @@ sources:
 | [Purgatus Stakes](#purgatus-stakes) | DH2 |
 | [Purity Bolts](#purity-bolts) | DH2 |
 | [Pyre Rounds](#pyre-rounds) | RT |
+| [Razorweb Ammo](#razorweb-ammo) | DW |
 | [Sanctified Ammunition](#sanctified-ammunition) | DH2 |
 | [Shells](#shells) | RT |
 | [Shot](#shot) | RT, OW |
+| [Shredder Rounds](#shredder-rounds) | DW |
 | [Shrieker Ammunition](#shrieker-ammunition) | RT |
 | [Siege Shell](#siege-shell) | OW |
 | [Silver Stakes](#silver-stakes) | DH2 |
 | [Sky Eagle Rocket](#sky-eagle-rocket) | OW |
+| [Slug Rounds](#slug-rounds) | DW |
 | [Snare Shells](#snare-shells) | RT |
 | [Solid Slugs](#solid-slugs) | RT, OW |
 | [Storm Eagle Rocket](#storm-eagle-rocket) | OW |
@@ -259,6 +265,18 @@ Same text in: OW Core Rulebook p. 194.
 Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.
 
 _Source: RT hostileacquisitions, p. 51_
+
+## Breaching Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 141 | 8 | Distinguished |
+
+### Description
+
+These shells are packed with tiny explosive pellets and are used to breach doors and hatches for hasty entry. They also make good (if short-ranged) anti-personnel rounds when fired into massed enemies. Effects: Changes the weapon’s damage type to Explosive (X) and reduces its range by half. Used With: Astartes Shotguns, Astartes Assault Shotguns.
+
+_Source: DW ritesofbattle, p. 141_
 
 ## Bullets
 
@@ -686,6 +704,18 @@ _Source: RT Core Rulebook, p. 137_
 
 Same text in: OW Core Rulebook p. 195.
 
+## Ignis Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 141 | 10 | Famed |
+
+### Description
+
+Filled with a sticky, viscous chemical that bursts into flame upon contact with a target, these rounds turn a weapon into an ersatz flamer. Effects: Changes the weapon’s damage type to Energy (E). A target hit with Ignis Rounds must make an Agility Test or be set ablaze in addition to suffering damage as normal. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
+
+_Source: DW ritesofbattle, p. 141_
+
 ## Incendiary Rounds
 
 | Source | Page | Availability |
@@ -876,6 +906,18 @@ Where most ammunition types are designed to either kill or subdue, organgrinder 
 
 _Source: RT intothestorm, p. 129_
 
+## Penetrator Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 141 | 6 | Distinguished |
+
+### Description
+
+Designed to punch through armour, these rounds feature a hardened-adamantine dart contained in a discarding sabot. Effects: Any weapon loaded with Penetrator Rounds increases its penetration by +5. Shotguns loaded with Penetrator Rounds lose their Scatter Quality. Used With: Autoguns, Autopistols, Astartes Shotguns, Astartes Assault Shotguns.
+
+_Source: DW ritesofbattle, p. 141_
+
 ## Penetrator Slug
 
 | Source | Page | Dam | Pen | Special | Wt | Availability |
@@ -887,16 +929,6 @@ _Source: RT intothestorm, p. 129_
 Designed to punch through personal armour with ease, penetrator slugs are perfect for taking out single targets of high value such as officers, artillery crew and specialist troops.
 
 _Source: OW Shield of Humanity, p. 129_
-
-## Plasma aseavy Fl k (h )
-
-| Source | Page | Availability |
-|---|---|---|
-| RT Core Rulebook | 136 | V ery are R |
-
-### Description
-
-_No description in source._
 
 ## Plasma Flask (basic)
 
@@ -917,13 +949,16 @@ Same text in: OW Core Rulebook p. 194.
 
 | Source | Page | Availability |
 |---|---|---|
+| RT Core Rulebook | 136 | Very Rare |
 | OW Core Rulebook | 193 | Very Rare |
 
 ### Description
 
 Raw plasma weapon fuel consists of highly dangerous and volatile photonic hydrogen, compressed and contained within reinforced flasks. In all cases, it provides shots equal to the weapon’s full clip value. Used With: Plasma pistols, plasma guns, and plasma cannons.
 
-_Source: OW Core Rulebook, p. 194 (described under “Plasma Flask”)_
+_Source: RT Core Rulebook, p. 137 (described under “Plasma flask”)_
+
+Same text in: OW Core Rulebook p. 194.
 
 ## Plasma Flask (pistol)
 
@@ -1012,6 +1047,16 @@ Bullets with a core created from the powdered bones of a nameless saint and with
 
 _Source: RT faithandcoin, p. 94_
 
+## Razorweb Ammo
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 141 | 6 | Famed |
+
+### Description
+
+_No description in source._
+
 ## Sanctified Ammunition
 
 | Source | Page | Availability |
@@ -1050,6 +1095,18 @@ Shot is solid lead or stone balls and a powder charge used in primitive blackpow
 _Source: RT Core Rulebook, p. 136_
 
 Same text in: OW Core Rulebook p. 193.
+
+## Shredder Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 141 | 7 | Distinguished |
+
+### Description
+
+These rounds are packed with shards of razor sharp adamantine and are designed to penetrate light armour and mangle massed hordes. Effects: A shotgun loaded with Shredder Rounds increases its penetration by +1 and gains the Tearing Quality. Used With: Astartes Shotguns, Astartes Assault Shotguns.
+
+_Source: DW ritesofbattle, p. 141_
 
 ## Shrieker Ammunition
 
@@ -1102,6 +1159,18 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 48_
 Sky Eagle rockets change the mission capabilities of the Manticore from heavy ground suppression to anti-air support. Sky Eagle Rockets are lethal weapons that track their targets with surprising accuracy, making them far more effective than most “spray and pray” anti-aircraft weapons. Sky Eagle rockets do not have the Indirect (4) Quality and may not be fired Indirectly. They can be fired directly at ground targets, but suffer a Ballistic Skill penalty of –30 when used in this manner.
 
 _Source: OW Shield of Humanity, p. 130_
+
+## Slug Rounds
+
+| Source | Page | Req | Renown |
+|---|---|---|---|
+| DW ritesofbattle | 141 | 4 | — |
+
+### Description
+
+A heavy, solid block of adamantine designed to deal massive damage and inflict as much trauma on a victim as possible. Slug rounds also make good close-range anti-materiel rounds. Effects: Shotguns loaded with Slug Rounds lose their Scatter Quality but gain both the Tearing and Felling (1) Qualities. Used With: Astartes Shotgun, Astartes Assault Shotguns.
+
+_Source: DW ritesofbattle, p. 141_
 
 ## Snare Shells
 

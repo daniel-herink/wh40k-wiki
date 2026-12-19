@@ -5,7 +5,108 @@
   {
    "table": 0,
    "row": 0,
-   "name": "Na zartheth’s Talon",
+   "name": "Mantle of the Silver Lion",
+   "kind": "armour",
+   "table_page": 35,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Hammer of Balthazar",
+   "kind": "weapon-melee",
+   "table_page": 35,
+   "section": "Table 2–2: Weapons of the First Martyr",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "Broken Spear (Melee)",
+   "kind": "weapon-ranged",
+   "table_page": 42,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Broken Spear (Thrown)",
+   "kind": "weapon-ranged",
+   "table_page": 42,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Crozius of Nolasco",
+   "kind": "weapon-ranged",
+   "table_page": 42,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Glaucus’s Heavy Bolter",
+   "kind": "weapon-ranged",
+   "table_page": 42,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Frostheart’s Brass Tears",
+   "kind": "gear",
+   "table_page": 49,
+   "section": null,
+   "match": "exact",
+   "page": 51,
+   "heading": "FROSTHEART’S BRASS TEARS",
+   "text": "Brother Frostheart is unusual in that he did not leave a single relic by which he is remembered, but many. As a Long Fang of the Space Wolves Chapter, Brother Frostheart was adept at providing overwhelming heavy weapon fire support for his Battle-Brothers, a role he continued throughout his vigil of the Long Watch. Brother Frostheart’s weapon of choice was a heavy bolter, but a very special one indeed. Frostheart’s weapon was created upon the Forge World of Tartarus Serial, a bastion of the Adeptus Mechanicus that fell to alien invasion at some point midway through M33. Very few examples of wargear created by the master weaponsmiths of Tartarus Serial exist, and it is believed that Brother Frostheart’s heavy bolter was the last remaining example of such a weapon hailing from that world. Sadly, Brother Frostheart’s weapon was lost with the Space Wolf himself, and another irreplaceable example of an ancient Standard Template Construct pattern was denied to mankind. With Brother Frostheart’s Tartarus Serial pattern heavy bolter gone, it is not the weapon itself that is hailed as a relic of its bearer, but the shell casings discarded across the blasted ground of the Andronicus Prime drop zone. When the battle site was scoured for any sign of Epistolary Sabazius and his companions in the aftermath of the defeat of the Darkling, hundreds of shell casings were recovered, later identified as coming from Brother Frostheart’s heavy bolter. In time, these items came to be regarded as small relics in themselves, tokens or charms of the memory of Brother Frostheart. To this day, the casings are utilised as symbols of honour granted to Battle-Brothers based at Watch Station Andronicus in recognition of some great deed fought against the unnamed things that lurk in the void and crave the doom of mankind. Around three hundred of the casings have been awarded over the millennia, and most of them have been returned upon the death of the recipient or upon his return to his parent Chapter. At least another three hundred more remain, held in a stasis-locked reliquary in the very core of the armouries of Watch Station Andronicus. Under normal circumstances, Frostheart’s Brass Tears function exactly like a Charm—see page 171 of the DEATHWATCH Core Rulebook—removing the Battle-Brother bearing one or more of them from the pool of characters when randomly determining the target of a negative event or circumstance. Furthermore, once per session, provided the Battle- Brother bearing Frostheart’s Brass Tears is filling a Defensive Role in an active Heroic Legacy, he can choose to ignore all damage and effects from any one attack against him. The Battle-Brother can choose to activate this ability as a Free Action, after the attack has been made, but before Damage is determined. When this ability is used, the attack is considered to have hit, but the Battle-Brother suffers no damage and no effect whatsoever.",
+   "chars": 2930
+  },
+  {
+   "table": 4,
+   "row": 0,
+   "name": "Serpent Staff of Sabazius",
+   "kind": "weapon-ranged",
+   "table_page": 49,
+   "section": "Table 2–6: Weapons of Andronicus Prime",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 1,
+   "name": "Wrathful Augment",
+   "kind": "weapon-ranged",
+   "table_page": 49,
+   "section": "Table 2–6: Weapons of Andronicus Prime",
+   "match": "exact",
+   "page": 50,
+   "heading": "WRATHFUL AUGMENT",
+   "text": "The bionic arm that once belonged to Brother Synfell remains the only bodily trace ever found of any of the heroes of the Scouring of Andronicus Prime. The arm’s mechanical fist clutches the bolter’s grip with such determination that the Techmarines of Watch Fortress Erioch actually came to believe that something of its former owner’s will lingers within it yet. It is almost as if, the Techmarines claimed, Brother Synfell himself clutches the bolter’s grip even from beyond death, determined that it should never be set down until his foes are defeated. A school of thought has emerged over the centuries that holds that Brother Synfell’s bionic arm will not release its grip until its very last foe—the so-called Darkling—has been slain once and for all. This is born out by another of the unique facets of this particular relic. When at first these remains of Brother Synfell were declared relics of the Deathwatch, they were treated as two separate items. The bolter was etched with the honours its former bearer had earned, its armoured cowling coated in molecular-bonded gold. The bionic arm was similarly honoured, and both in time were entrusted to new owners. It soon became evident that, when the bolter and the bionic arm of Brother Synfell were rendered to two separate Battle-Brothers, they would both suffer the most appalling of fates. Some came to believe the items somehow cursed, as if the Darkling was imposing its fell intent from beyond death. After much theosophical debate and no little cautious experimentation, a combined conclave of Deathwatch Librarians and Techmarines declared that, so long as the bionic arm always bore the bolter, all was well. Thus, these relics of Brother Synfell remain in use in the Deathwatch of the Jericho Reach, the bearer never able to set down the bolter whilst engaged upon a mission. This relic is unique among the items kept in the Sterling Reliquary, for it is actually two objects that appear in all respects to be little more than cursed remnants of onceglorious wargear. However, when wielded together, these two items possess a devastating potency. For that reason, they have only been dispensed as a combined whole rather than individual pieces. When this relic is requisitioned, the bionic arm portion of it is attached to the Battle-Brother, replacing either his natural arm or a bionic arm he already possesses. When the mission is completed and the Battle-Brothers must return their requisitioned relics to the Sterling Reliquary, the Wrathful Augment is replaced with a bionic arm of common quality or with the bionic arm the Battle-Brother possessed before the mission. So long as the two pieces are both equipped by the same Battle-Brother, they provide him with all the usual benefits of a master-crafted bionic arm and a master-crafted boltgun with the profile listed on Table 2–5: Relics of Andronicus Prime. In addition, when used together to make a Called Shot, the Wrathful Augment provides its wielder with a +20 bonus to the associated Weapon Skill or Ballistic Skull Test. Furthermore, while a Battle-Brother wielding both halves of the Wrathful Augment fills a Defensive Role in an active Heroic Legacy, he may use his Reaction when an enemy makes a Ranged Attack against him or his allies to make an Opposed Difficult (–10) Ballistic Skill Test opposed by the attacker’s Agility. If successful, the Battle-Brother disarms the attacker before the attack is made and the attacker drops his ranged weapon at his feet. A Battle-Brother can only perform this Reaction once per round of combat, regardless of Talents, Traits, or other sources that may provide him with extra Reactions. Should a Battle-Brother equip either the bionic arm or the boltgun independently, the consequences are dire. While doing so, the Battle-Brother cannot spend or burn Fate Points for any reason.",
+   "chars": 3860,
+   "issues": [
+    "very long description: may have run into following text"
+   ]
+  },
+  {
+   "table": 4,
+   "row": 2,
+   "name": "Orphaned Blade",
+   "kind": "weapon-ranged",
+   "table_page": 49,
+   "section": "Table 2–6: Weapons of Andronicus Prime",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 0,
+   "name": "Nazartheth’s Talon",
    "kind": "weapon-melee",
    "table_page": 57,
    "section": null,
@@ -16,18 +117,18 @@
    "chars": 1686
   },
   {
-   "table": 1,
+   "table": 6,
    "row": 0,
-   "name": "Detah Oa th of the Fiftee n",
+   "name": "Death Oath of the Fifteen",
    "kind": "gear",
    "table_page": 58,
    "section": null,
    "match": null
   },
   {
-   "table": 1,
+   "table": 6,
    "row": 1,
-   "name": "Borro’ s Final Sacrifice",
+   "name": "Borro’s Final Sacrifice",
    "kind": "gear",
    "table_page": 58,
    "section": null,
@@ -38,9 +139,9 @@
    "chars": 2613
   },
   {
-   "table": 2,
+   "table": 7,
    "row": 0,
-   "name": "DefiledMantle of the Crusader",
+   "name": "Defiled Mantle of the Crusader",
    "kind": "armour",
    "table_page": 65,
    "section": null,

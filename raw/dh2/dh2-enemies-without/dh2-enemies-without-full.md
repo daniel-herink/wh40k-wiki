@@ -203,7 +203,9 @@ Not all aliens could be eliminated, however, and many continue to threaten Manki
 
 It is a hostile galaxy in which Mankind faces inhuman enemies from all sides; in the Askellon Sector itself, the plague of the alien is ever-present despite countless Wars of Purgation. It falls to the Inquisitors of the Ordo Xenos and their Acolytes to stand against these enemies without, a threat that is perhaps the clearest danger to humanity and its dominance over the galaxy. Failure would mean consigning Mankind to become yet another species fallen and forgotten.
 
-Enemies Without explores these alien threats to Mankind within the Askellon Sector, and is divided into three chapters: Chapter I: Xenos
+Enemies Without explores these alien threats to Mankind within the Askellon Sector, and is divided into three chapters:
+
+#### Chapter I: Xenos
 
 Aliens have menaced Askellon with enslavement and conquest from the time of its first troubled settlements. This chapter delves into the histories of the aliens lurking within the sector and the actions of the Ordo Xenos in combatting their presence, as well as the often secretive nature of Inquisitors of this faction and the Acolytes chosen to serve them.
 
@@ -225,7 +227,9 @@ of Radical leanings, new assets including
 
 alien mercenaries are available to aid in
 
-defending Mankind. Chapter III:
+defending Mankind.
+
+#### Chapter III:
 
 ### The Promise
 
@@ -685,7 +689,9 @@ It was then that a dire realisation hit home, and Kybras ordered his fleet to ab
 
 The commodore knew his duty, and though his office required him to remain stoic, he knew he was showing mercy in issuing his next order. The squadron might have had insufficient crew to launch a defence of the city below, but it could certainly intervene, as well as granting a quick death to those who would otherwise not receive any such fate. Minutes later, the skies of Aventine were split by the black entry containers of a hundred orbital plasma warheads. Each detonated with the power of a star, burning to ashes every last alien within a hundred miles as well as the captives they were attempting to drag through their dimensional portals.
 
-That day, Commodore Kybras demonstrated that Mankind could be every bit as cold-hearted as the cruellest of Dark Eldar, if the Emperor so willed it. That it might have poisoned Aventine’s populace against the Imperium and lead to the rise of even greater threats would be a menace for another day. The Cyclopia Bush Wars
+That day, Commodore Kybras demonstrated that Mankind could be every bit as cold-hearted as the cruellest of Dark Eldar, if the Emperor so willed it. That it might have poisoned Aventine’s populace against the Imperium and lead to the rise of even greater threats would be a menace for another day.
+
+#### The Cyclopia Bush Wars
 
 Less than a year after the tragedy at Aventine, Imperial commanders across the Cyclopia Sub-Sector reported a heavy upsurge in Ork activity, each on a world that had come under attack by these barbarous aliens within the last century or so. In each of these original instances, the Ork attacks had been repulsed, but only at a high cost in lives to the Imperium and only after very heavy fighting indeed. With the vast bulk of planetary defence units redeployed to Vaxi (and now destroyed), only second line defence forces remained, and these were woefully understrength and outnumbered by the Ork invaders. Over the course of the next month, a vicious bush war developed across a dozen worlds in the sub-sector.
 
@@ -1419,7 +1425,9 @@ urrounded, outnumbered, and accosted from all angles throughout the galaxy, huma
 
 This section covers equipment used across the Askellon Sector by those within the Ordo Xenos and their agents, as well as a myriad of xenos technologies from all manner of alien races. Additionally, it contains rules for new vehicle types as well as Xenos Relics—ancient and alien devices that can date from the early days of the Askellon Sector.
 
-Unless specified otherwise, using each weapon in this section without penalty requires possession of its singular Exotic Weapon Training talent. Additionally, ammunition for alien weaponry such as Eldar shuriken catapults or Kroot rifles has an Availability the same as its weapon, rather than one level more Available as normal. At the GM’s discretion, openly displaying xenos weapons or gear can depress a warband’s Subtlety. Armoury Imperialis
+Unless specified otherwise, using each weapon in this section without penalty requires possession of its singular Exotic Weapon Training talent. Additionally, ammunition for alien weaponry such as Eldar shuriken catapults or Kroot rifles has an Availability the same as its weapon, rather than one level more Available as normal. At the GM’s discretion, openly displaying xenos weapons or gear can depress a warband’s Subtlety.
+
+#### Armoury Imperialis
 
 Inquisitors of the Ordo Xenos and their Acolytes utilise a plethora of peculiar devices to achieve their aims. Many are extremely dangerous, and often seen as bordering on the heretical.
 
@@ -2404,7 +2412,9 @@ Using the Relic The Zehnn Obelisk has no known function. Those that have encount
 
 o guard the Imperium against the predations of the alien, Inquisitors of the Ordo Xenos and their Acolytes must study their enemies, developing unique techniques to overcome them. Often, xenos utilise strange and deadly vehicles, requiring servants of the Emperor to make use of their own craft in order to combat them.
 
-The following new talents are available to all Acolytes who meet the prerequisites. Acolytes can select these new talents in exactly the same fashion as those in the Dark Heresy Core Rulebook, by paying the xp cost determined by the talent’s tier and the character’s number of matching aptitudes. Talent Descriptions
+The following new talents are available to all Acolytes who meet the prerequisites. Acolytes can select these new talents in exactly the same fashion as those in the Dark Heresy Core Rulebook, by paying the xp cost determined by the talent’s tier and the character’s number of matching aptitudes.
+
+#### Talent Descriptions
 
 The following presents each new talent, including its effects, prerequisites, and aptitudes.
 
@@ -2494,7 +2504,9 @@ Inquisitors of the Ordo Xenos and their Acolytes often undertake such focussed r
 
 The rules for Explications are not limited to the study of xenos enemies. Acolytes might conduct such focussed studies to identify the nature—or even the true name—of a Daemon, to uncover the secret history of an ancient cult, or to trace the buyers alien relics linked to outbreaks of violent uprisings.
 
-In addition to the narrative implications of providing the information the Acolytes need to complete their investigation and prosecute the enemies of Mankind, Explications can provide tangible mechanical benefits when confronting their foes. Preparation
+In addition to the narrative implications of providing the information the Acolytes need to complete their investigation and prosecute the enemies of Mankind, Explications can provide tangible mechanical benefits when confronting their foes.
+
+#### Preparation
 
 There are several steps the Acolytes must take before beginning an Explication. Unlike a simple Lore test to determine what an Acolyte knows about a topic, or what he can discover by briefly consulting a source, an Explication represents involved, timeconsuming research drawing on numerous sources and with the intent of finding specific information to a specific end. Before beginning, the warband must narrow the subject of the Explication and decide on an objective, gather or determine what resources they plan to use, and nominate a lead researcher.
 
@@ -2682,7 +2694,9 @@ Comprehension
 
 he Imperium teaches that the xenos is anathema to Mankind, that humans and aliens cannot share the galaxy, and that xenos must be exterminated at every turn. To most Imperial citizens, this is the holy truth, and they are content with it—and with the fact that they will never lay sight on an alien. Yet, for citizens on backwaters and frontier worlds, for Rogue Traders and Explorators—and for Inquisitors and Acolytes—things are not always so clear-cut. Although many xenos are ravening monstrosities beyond all reason, and others pledge nothing but death to Mankind, some can prove useful, both in the battle against these alien foes, and even against other threats to humanity.
 
-Some Inquisitors of the Ordo Xenos believe that not all aliens represent a threat to Mankind. Others accept that all aliens are competitors for humanity’s dominion over the stars, but maintain that lesser dangers can be useful tools in the wars—both overt and secret—against the hungry xenos that seek to tear down the Imperium. A wide spectrum of beliefs is evident amongst Inquisitors, and indeed amongst those worthies of the Imperium with the authority and power to dare contemplate such beliefs, from Arch-Magi of the Adeptus Mechanicus who study xenos technology to Rogue Traders who count aliens amongst their crew. Puritan Inquisitors decry them as Radicals—or heretics— and the common citizen would be shocked and horrified at such tolerance of blasphemous xenos. Yet the common masses cannot, and must not, understand the true gravity or necessities of the Inquisition’s work. Radical Approaches
+Some Inquisitors of the Ordo Xenos believe that not all aliens represent a threat to Mankind. Others accept that all aliens are competitors for humanity’s dominion over the stars, but maintain that lesser dangers can be useful tools in the wars—both overt and secret—against the hungry xenos that seek to tear down the Imperium. A wide spectrum of beliefs is evident amongst Inquisitors, and indeed amongst those worthies of the Imperium with the authority and power to dare contemplate such beliefs, from Arch-Magi of the Adeptus Mechanicus who study xenos technology to Rogue Traders who count aliens amongst their crew. Puritan Inquisitors decry them as Radicals—or heretics— and the common citizen would be shocked and horrified at such tolerance of blasphemous xenos. Yet the common masses cannot, and must not, understand the true gravity or necessities of the Inquisition’s work.
+
+#### Radical Approaches
 
 Inquisitors and Acolytes who recognise that the ends justify the means might turn to experts and specialists who study the xenos outside the strictures of the Imperium. Although aliens are universally hated and feared throughout the Imperium, these individuals are in a unique position of understanding the xenos— at least as much as any human mind can comprehend the alien. With this understanding, the fear lessens. For some Inquisitors and Acolytes, this simply means turning their hatred toward destruction, unburdened by fear. For others, without fear, the hatred is not so strong and pure as it might have been. For those able to tolerate them, xenos allies and related services can offer great benefits.
 
@@ -7434,7 +7448,9 @@ While usually not as perilous as travel through the Warp, voyages within a syste
 
 –Apollonia Flynne, Ordo Xenos Inquisitor
 
-Askellon was founded upon the backs of alien civilisations. Ancient ruins, dark monoliths, caches of strange tech, and even the bones of unidentified creatures litter its worlds. Before the eye of the Inquisition turned upon Askellon, the early colonists blithely made use of these wondrous technologies. Cities were built upon the solid foundations laid eons ago by mysterious beings. Psykers drew power from eldritch crystals, which were harvested from some worlds like crops. Enemies were slain with elegant weapons of alien design. Even now, the sector’s most important strategic base of the Imperial Navy, Port Lokhart, is a structure of unknown alien origin. Indeed, the Vaxian Aftermath has revealed to the Imperium that there are more aliens in the Askellon Sector than were previously dreamt of, both catalogued and unidentified. It was only a matter of time before Inquisitors of the Ordo Xenos began to make their way to Askellon in greater numbers, to discover the alien threats that the Imperium faces in this vast frontier and to destroy them. Generating Xenos Remnants
+Askellon was founded upon the backs of alien civilisations. Ancient ruins, dark monoliths, caches of strange tech, and even the bones of unidentified creatures litter its worlds. Before the eye of the Inquisition turned upon Askellon, the early colonists blithely made use of these wondrous technologies. Cities were built upon the solid foundations laid eons ago by mysterious beings. Psykers drew power from eldritch crystals, which were harvested from some worlds like crops. Enemies were slain with elegant weapons of alien design. Even now, the sector’s most important strategic base of the Imperial Navy, Port Lokhart, is a structure of unknown alien origin. Indeed, the Vaxian Aftermath has revealed to the Imperium that there are more aliens in the Askellon Sector than were previously dreamt of, both catalogued and unidentified. It was only a matter of time before Inquisitors of the Ordo Xenos began to make their way to Askellon in greater numbers, to discover the alien threats that the Imperium faces in this vast frontier and to destroy them.
+
+#### Generating Xenos Remnants
 
 This section is designed to enable the Game Master to generate mysterious xenos hooks, clues, artefacts, or trails “on the fly” during an adventure. It is particularly of use when crafting homebrew scenarios and campaigns, although often a GM may find that the Acolytes seem intent on pursuing an aspect of a pre-written scenario that has not been described in detail. When stuck for inspiration on how to facilitate the party’s investigation, the GM can turn to these rules to generate a new threat, reward, or avenue of investigation.
 

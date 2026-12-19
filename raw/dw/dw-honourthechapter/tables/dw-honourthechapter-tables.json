@@ -2,5 +2,814 @@
  "source_path": "Deathwatch/honourthechapter.pdf",
  "slug": "dw-honourthechapter",
  "line": "dw",
- "tables": []
+ "tables": [
+  {
+   "page": 133,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Anmael’s Reach",
+      "Class": "Basic",
+      "Range": "110m",
+      "RoF": "S/4/–",
+      "Dam": "1d10+11 X",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "2 Full",
+      "Special": "Storm, Tearing, ††",
+      "Wt": "26",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 83.0
+    },
+    {
+     "cells": {
+      "Name": "Candau’s Doom",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+10 E",
+      "Pen": "6",
+      "Clip": "100",
+      "Rld": "3 Full",
+      "Special": "Accurate, Felling (1), Razor Sharp",
+      "Wt": "15",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 102.0
+    },
+    {
+     "cells": {
+      "Name": "Death of Steel",
+      "Class": "Basic",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+16 E",
+      "Pen": "14",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Blast (1), ††",
+      "Wt": "15",
+      "Req": "55",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 121.0
+    },
+    {
+     "cells": {
+      "Name": "Gate Maker (Boltgun) †",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+11 X",
+      "Pen": "4",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "25",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 140.0
+    },
+    {
+     "cells": {
+      "Name": "Gate Maker (Melta) †",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+16 E",
+      "Pen": "12",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "Blast (3)",
+      "Wt": "–",
+      "Req": "–",
+      "Renown": "–"
+     },
+     "section": null,
+     "y": 165.0
+    },
+    {
+     "cells": {
+      "Name": "Light of Castigation",
+      "Class": "Basic",
+      "Range": "25m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+11 E",
+      "Pen": "4",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame, Sanctified, ††",
+      "Wt": "15",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 190.5
+    },
+    {
+     "cells": {
+      "Name": "Linebreaker",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+12 I",
+      "Pen": "6",
+      "Clip": "18",
+      "Rld": "2 Full",
+      "Special": "Felling (1), Scatter, ††",
+      "Wt": "12",
+      "Req": "30",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 209.5
+    },
+    {
+     "cells": {
+      "Name": "Radiant Arrow",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+14 E",
+      "Pen": "10",
+      "Clip": "24",
+      "Rld": "4 Full",
+      "Special": "Volatile, ††",
+      "Wt": "27",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 222.5
+    },
+    {
+     "cells": {
+      "Name": "Silent Cry",
+      "Class": "Basic",
+      "Range": "250m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 X",
+      "Pen": "5",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Accurate, Felling (2), Razor Sharp, Tearing, ††",
+      "Wt": "17",
+      "Req": "50",
+      "Renown": "Hero"
+     },
+     "section": null,
+     "y": 247.5
+    },
+    {
+     "cells": {
+      "Name": "The Torch of theVigil",
+      "Class": "Heavy",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+14 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame, ††",
+      "Wt": "65",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 278.5
+    }
+   ],
+   "header_x": [
+    100.0,
+    169.9,
+    200.2,
+    232.9,
+    265.0,
+    316.0,
+    337.8,
+    364.2,
+    393.3,
+    477.3,
+    496.3,
+    518.3
+   ],
+   "y": 70.0,
+   "footnotes": [
+    "† Gate Maker is a single weapon which can be ﬁred in two different modes. It is Requisitioned and carried as a single item",
+    "†† Se e reli c de scription"
+   ],
+   "zone": {
+    "x0": 92.0,
+    "x1": 605.0,
+    "baselines": [
+     70.0,
+     83.0,
+     96.0,
+     102.0,
+     108.0,
+     121.0,
+     134.0,
+     140.0,
+     146.0,
+     159.0,
+     165.0,
+     171.0,
+     184.5,
+     190.5,
+     196.5,
+     209.5,
+     222.5,
+     235.5,
+     247.5,
+     259.5,
+     272.5,
+     278.5,
+     284.5
+    ]
+   }
+  },
+  {
+   "page": 135,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Black Sword (One-handed)",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Power Field",
+      "Wt": "7",
+      "Req": "35",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 89.0
+    },
+    {
+     "cells": {
+      "Name": "The Black Sword (Two-handed)",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Power Field",
+      "Wt": "7",
+      "Req": "35",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 114.0
+    },
+    {
+     "cells": {
+      "Name": "Chimeric Talons",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+8 E",
+      "Pen": "9",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Proven (4), ††",
+      "Wt": "60",
+      "Req": "80",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 139.0
+    },
+    {
+     "cells": {
+      "Name": "Eternal Vigilance",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+5 R",
+      "Pen": "3",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Proven (3), Razor Sharp",
+      "Wt": "12",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 158.0
+    },
+    {
+     "cells": {
+      "Name": "The Everburning Brand",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+9 E",
+      "Pen": "7",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Volatile, ††",
+      "Wt": "4",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 177.0
+    },
+    {
+     "cells": {
+      "Name": "Gauntlet of Sabatine",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+2 E††",
+      "Pen": "9",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Sanctified, Unwieldy, ††",
+      "Wt": "25",
+      "Req": "65",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 202.5
+    },
+    {
+     "cells": {
+      "Name": "The Hand of Retribution",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+2 E††",
+      "Pen": "9",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, ††",
+      "Wt": "20",
+      "Req": "65",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 227.5
+    },
+    {
+     "cells": {
+      "Name": "Lorgar’s Bane",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+10 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Felling (1), Sanctified, Unbalanced",
+      "Wt": "10",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 252.5
+    },
+    {
+     "cells": {
+      "Name": "Lucian’s Rod",
+      "Class": "Melee –",
+      "Range": "",
+      "RoF": "–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, ††",
+      "Wt": "5",
+      "Req": "65",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 271.5
+    },
+    {
+     "cells": {
+      "Name": "Memor Nihilis",
+      "Class": "Melee –",
+      "Range": "",
+      "RoF": "–",
+      "Dam": "2d10+5 R",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Tearing, Unwieldy",
+      "Wt": "22",
+      "Req": "35",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 284.5
+    },
+    {
+     "cells": {
+      "Name": "Primarch’s Edge",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+2 R",
+      "Pen": "3",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Sanctified",
+      "Wt": "3",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 297.5
+    },
+    {
+     "cells": {
+      "Name": "Red Dawn",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+10 E",
+      "Pen": "10",
+      "Clip": "--",
+      "Rld": "-",
+      "Special": "-Power Field, Tearing, Unbalanced, Volatile, ††",
+      "Wt": "10",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 316.5
+    },
+    {
+     "cells": {
+      "Name": "Redemption’s Lament",
+      "Class": "Melee –",
+      "Range": "",
+      "RoF": "–",
+      "Dam": "1d10+8 E",
+      "Pen": "6",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Felling (1), Sanctified",
+      "Wt": "5",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 342.0
+    },
+    {
+     "cells": {
+      "Name": "Remembrance",
+      "Class": "Melee –",
+      "Range": "",
+      "RoF": "–",
+      "Dam": "2d10+7 E",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Devastating (2), Concussive, Power Field, Tearing, Unwieldy",
+      "Wt": "20",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 379.0
+    },
+    {
+     "cells": {
+      "Name": "Scipio’s Regret",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+5 R",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Razor Sharp, Tearing",
+      "Wt": "5",
+      "Req": "30",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 416.0
+    },
+    {
+     "cells": {
+      "Name": "The Scyphus Vitae",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+13 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Devastating (1), Power Field, Unwieldy, ††",
+      "Wt": "18",
+      "Req": "50",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 447.0
+    },
+    {
+     "cells": {
+      "Name": "Tears of the Scorpion",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+7 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Balanced, Power Field",
+      "Wt": "30",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 478.0
+    },
+    {
+     "cells": {
+      "Name": "Unmaker’s Touch",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+2 R †",
+      "Pen": "10",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Power Field, Tearing, Unwieldy, ††",
+      "Wt": "48",
+      "Req": "80",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 503.0
+    },
+    {
+     "cells": {
+      "Name": "Victory’s Price",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+8",
+      "Pen": "7",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Devastating (2), Felling (2), Power Field, Tearing",
+      "Wt": "7",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 534.5
+    },
+    {
+     "cells": {
+      "Name": "Weight of Duty",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+10",
+      "Pen": "5",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Concussive, Power Field, Tearing, Unbalanced",
+      "Wt": "7",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶#+ >V]VV CV]ZT HVRa`_d",
+     "y": 571.5
+    }
+   ],
+   "header_x": [
+    100.0,
+    173.7,
+    202.7,
+    236.0,
+    259.3,
+    316.4,
+    338.2,
+    362.7,
+    384.0,
+    479.9,
+    498.9,
+    520.9
+   ],
+   "y": 70.0,
+   "footnotes": [
+    "† Chainﬁsts and power ﬁsts double the wielder’s Strength bonus when adding to melee damage",
+    "†† Se e relic descri ption"
+   ],
+   "zone": {
+    "x0": 92.0,
+    "x1": 605.0,
+    "baselines": [
+     54.0,
+     70.0,
+     83.0,
+     89.0,
+     95.0,
+     108.0,
+     114.0,
+     120.0,
+     133.0,
+     139.0,
+     145.0,
+     158.0,
+     171.0,
+     177.0,
+     183.0,
+     196.5,
+     202.5,
+     208.5,
+     221.5,
+     227.5,
+     233.5,
+     246.5,
+     252.5,
+     258.5,
+     271.5,
+     284.5,
+     297.5,
+     310.5,
+     316.5,
+     322.5,
+     336.0,
+     342.0,
+     348.0,
+     361.0,
+     373.0,
+     379.0,
+     385.0,
+     397.0,
+     410.0,
+     416.0,
+     422.0,
+     435.0,
+     447.0,
+     459.0,
+     472.0,
+     478.0,
+     484.0,
+     497.0,
+     503.0,
+     509.0,
+     522.5,
+     534.5,
+     546.5,
+     559.5,
+     571.5,
+     583.5
+    ]
+   }
+  },
+  {
+   "page": 136,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Armour of Faith",
+      "Locations": "All",
+      "AP": "12",
+      "Wt": "100",
+      "Req": "60",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+     "y": 83.0
+    },
+    {
+     "cells": {
+      "Name": "Descent into Flames",
+      "Locations": "All",
+      "AP": "12",
+      "Wt": "100",
+      "Req": "70",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+     "y": 96.0
+    },
+    {
+     "cells": {
+      "Name": "Fury Unrelenting",
+      "Locations": "Arms",
+      "AP": "12",
+      "Wt": "–",
+      "Req": "30",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+     "y": 109.0
+    },
+    {
+     "cells": {
+      "Name": "Pinions of Ascanius",
+      "Locations": "Arms",
+      "AP": "12",
+      "Wt": "–",
+      "Req": "40",
+      "Renown": "Hero"
+     },
+     "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+     "y": 122.0
+    },
+    {
+     "cells": {
+      "Name": "Shadow Mantle",
+      "Locations": "Body, Arms, Legs",
+      "AP": "7 (Legs 5)",
+      "Wt": "30",
+      "Req": "40",
+      "Renown": "Famed"
+     },
+     "section": "ERS]V\u0011$¶$+ CV]ZT 2c^`fc",
+     "y": 135.0,
+     "issues": [
+      "two ranges/AP values: probably two rows merged"
+     ]
+    }
+   ],
+   "header_x": [
+    49.0,
+    144.2,
+    236.1,
+    304.9,
+    373.8,
+    442.9
+   ],
+   "y": 70.0,
+   "zone": {
+    "x0": 41.0,
+    "x1": 605.0,
+    "baselines": [
+     54.0,
+     70.0,
+     83.0,
+     96.0,
+     109.0,
+     122.0,
+     135.0
+    ]
+   }
+  }
+ ]
 }

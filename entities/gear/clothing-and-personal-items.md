@@ -4,12 +4,13 @@ slug: gear/clothing-and-personal-items
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, clothing-and-personal-items] 
 sources:
   - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
+  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -22,9 +23,9 @@ sources:
 | [Adeptus Astartes Bolt Casing](#adeptus-astartes-bolt-casing) | OW |
 | [Backpack](#backpack) | DH1, RT, BC |
 | [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
-| [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, BC, OW |
+| [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, DW, BC, OW |
 | [Charm](#charm) | DH1, RT |
-| [Cli /D prop arness H](#cli-d-prop-arness-h) | OW |
+| [Cli/D prop arness H](#cli-d-prop-arness-h) | OW |
 | [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC |
 | [Clothing](#clothing) | DH1 |
 | [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
@@ -93,12 +94,13 @@ _Source: BC Core Rulebook, p. 180_
 
 ## Cameleoline Cloak
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 500 | Rare |
-| RT Core Rulebook | 141 | 0.5 kg | — | Rare |
-| BC Core Rulebook | 182 | 1 kg | — | Rare |
-| OW Core Rulebook (as “Chameleoline Cloak”) | 198 | 0.5 kg | — | Rare |
+| Source | Page | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 0.5 kg | 500 | Rare | — | — |
+| RT Core Rulebook | 141 | 0.5 kg | — | Rare | — | — |
+| DW ritesofbattle | 146 | — | — | — | 20 | — |
+| BC Core Rulebook | 182 | 1 kg | — | Rare | — | — |
+| OW Core Rulebook (as “Chameleoline Cloak”) | 198 | 0.5 kg | — | Rare | — | — |
 
 ### Description
 
@@ -139,7 +141,7 @@ _Source: DH1 Core Rulebook, p. 147_
 
 Same text in: RT Core Rulebook p. 140.
 
-## Cli /D prop arness H
+## Cli/D prop arness H
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|

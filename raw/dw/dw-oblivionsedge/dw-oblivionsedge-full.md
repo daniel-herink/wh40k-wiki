@@ -315,7 +315,9 @@ The PCs can then hastily board the Valkyries and be carried to safety, leaving t
 
 If the GM wishes, the Last Stand on Avalos can be managed as a single encounter using the following method. Once the Kill-team has made their plans to defend the spaceport, ask each Space Marine to make a single Test relevant to that particular Space Marine’s intended actions. For example, if the Devastator Marine intends to open fire from an elevated position to cover one of the avenues of approach, ask him to make a single Ballistic Skill Test (adding in any relevant bonuses) and keep track of the degrees of success (or failure). Once each Space Marine has made a Test and the degrees of success have been counted, place the successes into a “pool” that the Kill-team may simply spend to eliminate a Tyranid horde or threat posed during the Tyranid assault. Each degree of success spent in this manner means that the Space Marine’s careful preparations have paid off and one Genestealer, Tyranid Warrior, or horde has been destroyed. The GM should try and narrate this process as cinematically as possible, describing the Space Marines’ actions as mowing down serried ranks of foes, blasting apart Genestealers or defeating a Tyranid Warrior face-to-face.
 
-them up into orbit. From their high altitude, the magnitude of the Tyranid invasion becomes apparent to them as they witness the entire northern horizon becoming dominated by the spore cloud. They can see it descending and spreading outwards, slowly but surely engulfing the entire world... Hit and Run
+them up into orbit. From their high altitude, the magnitude of the Tyranid invasion becomes apparent to them as they witness the entire northern horizon becoming dominated by the spore cloud. They can see it descending and spreading outwards, slowly but surely engulfing the entire world...
+
+#### Hit and Run
 
 “Tyranids don’t take prisoners, and neither shall we. Kill them all!”
 

@@ -689,7 +689,9 @@ Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Blather 100 Sk
 
 Prerequisites: Perception 35, Quick Draw One of the most foundational skills of any military commander is the elimination of the enemy in the most efficient and effective manner possible. Maintaining disciplined target priority allows a force to multiply its effective strength and minimise the power its enemies can project against it.
 
-Once per Round, as a Half Action or Reaction, this Explorer may have one Drone under his control immediately make an Attack Action against any foe within range as a Free Action. New Talent: Swarm Protocols
+Once per Round, as a Half Action or Reaction, this Explorer may have one Drone under his control immediately make an Attack Action against any foe within range as a Free Action.
+
+#### New Talent: Swarm Protocols
 
 Prerequisites: Intelligence 45, Trade (Technomat) A truly skilful Drone Controller can direct his charges with such finesse and keen perception that they appear to act on their own, reacting to their own battlefield conditions and circumstances, yet with a unity of purpose that transcends squads of even the most seasoned veterans.
 
@@ -769,7 +771,9 @@ the Fire caste. In the hands of their esteemed wielders, this equipment has beco
 
 Prerequisites: Agility 40, Pilot (Personal) +10 To a skilled pilot, a battlesuit is like a second skin, providing its wearer with incredible offensive capability and stout protection with little to no sacrifice in mobility and dexterity.
 
-This Explorer no longer grants a bonus to enemies attempting to hit him with attacks based on the Size Trait of any battlesuit he pilots. New Talent: Veteran’s Reflexes
+This Explorer no longer grants a bonus to enemies attempting to hit him with attacks based on the Size Trait of any battlesuit he pilots.
+
+#### New Talent: Veteran’s Reflexes
 
 Prerequisites: Agility 45, Talented (Pilot) The greatest Tau battlesuit pilots can use their battlesuits in ways few others can even imagine. Their control of the suit’s motive systems is so precise and their reflexes so sharp that while piloting the massive armour they can actually transcend the limitations of their flesh-and-blood bodies, reacting to the whirling chaos of battle with a grace that they could never achieve outside their battlesuit.
 
@@ -943,7 +947,9 @@ Tau Photon Grenade Thrown SBx3m S/–/– – – – – Blast (12) 0.5 Rare
 
 #### New Weapon Quality: Felling
 
-To kill powerful foes often requires fearsome weapons or special rounds with the ability to punch through even the toughest hides. When calculating Damage from Felling weapons, reduce the target’s Unnatural Toughness Bonus by one. Therefore Unnatural Toughness x3 would become x2, x2 would be removed completely, and so on. Felling only reduces Unnatural Toughness, not the target’s base Toughness Bonus. The reduction occurs for calculating Damage only and does not persist. New Weapon Quality: Proven (X)
+To kill powerful foes often requires fearsome weapons or special rounds with the ability to punch through even the toughest hides. When calculating Damage from Felling weapons, reduce the target’s Unnatural Toughness Bonus by one. Therefore Unnatural Toughness x3 would become x2, x2 would be removed completely, and so on. Felling only reduces Unnatural Toughness, not the target’s base Toughness Bonus. The reduction occurs for calculating Damage only and does not persist.
+
+#### New Weapon Quality: Proven (X)
 
 Weapons with a Proven Quality always inflict massive trauma and treat any Damage die result lower than the value of the Proven Quality (X) as if it were X instead. Thus, a Proven (3) weapon would treat any die result for Damage of 1 or 2 as a 3.
 

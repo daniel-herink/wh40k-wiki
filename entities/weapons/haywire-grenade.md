@@ -17,7 +17,7 @@ class: ["Thrown"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 66 | Thrown | SBx3 | S/–/– | — | 0 | Hayw ire (3) | 0.5 kg | 200 | Very Rare |
+| DH1 The Lathe Worlds | 66 | Thrown | SBx3 | S/–/– | — | 0 | Haywire (3) | 0.5 kg | 200 | Very Rare |
 
 ## Description
 

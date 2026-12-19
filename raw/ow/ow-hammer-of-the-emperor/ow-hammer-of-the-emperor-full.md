@@ -1001,11 +1001,15 @@ Guardsman, a Tanith cannot even dream of returning home some day, and must fight
 
 Despite the potential for despair at the loss of their home, this event proved more of a catalyst than a death knell. The Tanith hold an absolute conviction to make the most of their lives, and carry a burning desire for vengeance against Chaos that allows them to take on seemingly suicidal missions with hardly a second thought. Despite the pall of tragedy that always lies near a Tanith’s thought, they maintain a surprisingly jovial attitude when not in combat. The Ghosts also boast an incredibly clean record compared to most Imperial Guard regiments, and rarely merit serious disciplinary action. Although the usual collection of low-grade misconduct and misdemeanours can be found, its officers rarely need to enforce corporal or lethal punishment. Because of this peculiarity, some other regiments wrongly view the Tanith as primitive, unruly barbarians rather than the highly skilled special operations unit they truly are.
 
-Unlike the members of the First-and-Only who hail from Tanith, the Verghastite element of the Ghosts come from much more mixed stock and have few universal features, although many have adopted the traditional Tanith tattoos. Like the Tanith, they also share a burning hatred for Chaos. Although their world is rebuilding, they too bear the scars from seeing their home burn. Overall, the Verghastite elements have adopted Tanith practices and customs well, and although the Verghastite are less skilled at stealth-work than the original Tanith, they bring many skilled sharpshooters to the regiment. Creating the Verhastites
+Unlike the members of the First-and-Only who hail from Tanith, the Verghastite element of the Ghosts come from much more mixed stock and have few universal features, although many have adopted the traditional Tanith tattoos. Like the Tanith, they also share a burning hatred for Chaos. Although their world is rebuilding, they too bear the scars from seeing their home burn. Overall, the Verghastite elements have adopted Tanith practices and customs well, and although the Verghastite are less skilled at stealth-work than the original Tanith, they bring many skilled sharpshooters to the regiment.
+
+#### Creating the Verhastites
 
 The simplest mechanical option is to treat the Verghastite recruits to the Tanith First-and-Only as members of that regiment, using all of its rules. However, if the players and the Game Master wish to do so, they can instead treat the Verghastites as part of a Mixed Regiment (see page 48) with the Tanith First-and-Only and the Belladon 81st. In that case, the Tanith count as the Core Regiment and the Verhastites use the rules below: Home World: Hive World Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Sharpshooters Drawback: Lost Hive (Lost Home World) Total Cost: 11 The Belladon 81st Recon Regiment
 
-Unlike the other two elements of the Ghosts, the Belladon are not united by a shared loss of their home. They also claim a long and proud martial history, unlike the first-generation Tanith and Verghastite troops. Though they are an integrated part of the Tanith First-and-Only, the Belladon maintain a strong regimental identity, and put large emphasis on their previous commander, Colonel Wilder, who briefly commanded the combined regiment in its early days and gave his life to save it. The Belladon boast their own excellent scouts, and have exchanged techniques and practices that complement those of the native Tanith. Creating the Belladon
+Unlike the other two elements of the Ghosts, the Belladon are not united by a shared loss of their home. They also claim a long and proud martial history, unlike the first-generation Tanith and Verghastite troops. Though they are an integrated part of the Tanith First-and-Only, the Belladon maintain a strong regimental identity, and put large emphasis on their previous commander, Colonel Wilder, who briefly commanded the combined regiment in its early days and gave his life to save it. The Belladon boast their own excellent scouts, and have exchanged techniques and practices that complement those of the native Tanith.
+
+#### Creating the Belladon
 
 The simplest mechanical option is to treat members of the former Belladon 81st as members of the Tanith First-and- Only, using all of its rules. However, if the players and the Game Master wish to do so, they can instead treat the Belladon 81st as part of a Mixed Regiment (see page 48) with the Tanith First-and-Only and the Verhastites. In that case, the Tanith count as the Core Regiment and the Belladon use the rules below: Home World: Imperial World Commanding Officer: Maverick Regiment Type: Guerrilla Regiment Doctrines: Chameleoline, Survivalists (Forest) Drawback: Scarred of Loss Total Cost: 12
 
@@ -1687,9 +1691,13 @@ upon their hands.
 
 #### Comrade Advances
 
-These are the Advances that the Brawler can purchase to enhance the abilities of his Comrade. Two Against the Odds
+These are the Advances that the Brawler can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 400 xp Effect: The Brawler’s Comrade is used to fighting long odds with his partner. So long as the Brawler’s Comrade is within Cohesion, enemies gain no bonus for outnumbering the Brawler and the Brawler may React to Melee Attacks even if he is Unaware or Surprised. Watch My Back!
+#### Two Against the Odds
+
+Type: Passive Cost: 400 xp Effect: The Brawler’s Comrade is used to fighting long odds with his partner. So long as the Brawler’s Comrade is within Cohesion, enemies gain no bonus for outnumbering the Brawler and the Brawler may React to Melee Attacks even if he is Unaware or Surprised.
+
+#### Watch My Back!
 
 Type: Order (Half Action) Cost: 300 xp Effect: The Brawler shouts for his Comrade to step in, covering his blind spots as he moves to strike. Until the start of his next Turn, all enemies suffer a –10 penalty to Weapon Skill Tests to hit the Brawler. The Brawler may make one additional Dodge or Parry Reaction before the start of his next Turn. The Brawler’s Comrade must be within communication range for him to enact this Order.
 
@@ -1809,9 +1817,13 @@ fortified enemy positions.
 
 #### Comrade Advances
 
-These are the Advances that the Breacher can purchase to enhance the abilities of his Comrade. Steady Hand
+These are the Advances that the Breacher can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 300 xp Effect: So long as his Comrade is within Cohesion, the Breacher reduces his Degrees of Failure on any failed Tech-Use Test for the Demolitions Special Use by an amount equal to his own Agility Bonus (to a minimum of 1 Degree of Failure on a Failed Test). Volatile Surprise
+#### Steady Hand
+
+Type: Passive Cost: 300 xp Effect: So long as his Comrade is within Cohesion, the Breacher reduces his Degrees of Failure on any failed Tech-Use Test for the Demolitions Special Use by an amount equal to his own Agility Bonus (to a minimum of 1 Degree of Failure on a Failed Test).
+
+#### Volatile Surprise
 
 Type: Order (Half Action) Cost: 400 xp Effect: The Breacher can send his Comrade to plant explosives for him while he deals with other problems. As long as his Comrade is within range of communication, the Breacher may perform Tech-Use Tests for the Demolitions Special Use through him at a –10 penalty.
 
@@ -1935,13 +1947,21 @@ leadership in spirit and deed.
 
 #### Comrade Advances
 
-These are the Advances that the Commander can purchase to enhance the abilities of his Comrade. Born Leader
+These are the Advances that the Commander can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 400 xp Effect: The Commander gains an extra Comrade. He can select this Advance up to 4 times. Back Them Up!
+#### Born Leader
 
-Type: Sweeping Order (Free Action) Cost: 400 xp Effect: The Commander assigns any number of his Comrades to assist any number of Player Characters. Until the Commander reassigns these Comrades, each one behaves as though it was the Comrade of the chosen Player Character. For each Comrade assigned to a Player Character by this Order, that Players Character gains an additional +5 bonus to his Weapon Skill and Ballistic Skill when using a Ranged Volley or Close Quarters Order (in addition to the bonuses these Orders already grant). Dig In
+Type: Passive Cost: 400 xp Effect: The Commander gains an extra Comrade. He can select this Advance up to 4 times.
 
-Type: Sweeping Order (Free Action) Cost: 500 xp Effect: As part of this order, the Commander must make a Challenging (+0) Command Test. If he succeeds, Comrades scurry to pull makeshift fortifications into place by moving kit packs, sandbags, ration crates, or any other available resources. Until they leave the fortified position, each Player Character gains 2 additional APs of cover and a +10 bonus to Tests to resist the effects of Pinning for each Comrade he has in Cohesion and his Comrades count as benefitting from the Take Cover! Order (see page 271 of the Only War Core Rulebook). Flank Them!
+#### Back Them Up!
+
+Type: Sweeping Order (Free Action) Cost: 400 xp Effect: The Commander assigns any number of his Comrades to assist any number of Player Characters. Until the Commander reassigns these Comrades, each one behaves as though it was the Comrade of the chosen Player Character. For each Comrade assigned to a Player Character by this Order, that Players Character gains an additional +5 bonus to his Weapon Skill and Ballistic Skill when using a Ranged Volley or Close Quarters Order (in addition to the bonuses these Orders already grant).
+
+#### Dig In
+
+Type: Sweeping Order (Free Action) Cost: 500 xp Effect: As part of this order, the Commander must make a Challenging (+0) Command Test. If he succeeds, Comrades scurry to pull makeshift fortifications into place by moving kit packs, sandbags, ration crates, or any other available resources. Until they leave the fortified position, each Player Character gains 2 additional APs of cover and a +10 bonus to Tests to resist the effects of Pinning for each Comrade he has in Cohesion and his Comrades count as benefitting from the Take Cover! Order (see page 271 of the Only War Core Rulebook).
+
+#### Flank Them!
 
 Type: Sweeping Order (Free Action) Cost: 500 xp Effect: As part of this order, the Commander must make a Challenging (+0) Command Test. If he succeeds, Comrades swing wide to support their allies, firing from unexpected angles to pin down their targets in a crossfire. Until the end of the Round, each Player Character imposes a –10 penalty to Dodge and Parry Tests to avoid his attacks for each Comrade he has in Cohesion (to a maximum of –30).
 
@@ -2069,7 +2089,9 @@ line or a Lord General.
 
 #### Comrade Advances
 
-These are the Advances that the Field Chirurgeon can purchase to enhance the abilities of his Comrade. Rapid Intervention
+These are the Advances that the Field Chirurgeon can purchase to enhance the abilities of his Comrade.
+
+#### Rapid Intervention
 
 Type: Order (Half Action) Cost: 300 xp Effect: The Field Chirurgeon sends his Comrade to keep an individual stable until he can reach the patient. The Field Chirurgeon must make a Routine (+20) Medicae Test as a part of this Order. If he succeeds, so long as his Comrade remains with the patient and the patient does not move, take any strenuous actions, or suffer further harm, the patient need not roll for Blood Loss and his condition does not otherwise worsen. The Field Chirurgeon’s Comrade must be within communication range for him to enact this Order. It’s Not As Bad As All That...
 
@@ -2153,9 +2175,13 @@ New Aptitudes: Agility, Fellowship, Intelligence, Leadership, Offence, Perceptio
 
 #### Comrade Advances
 
-These are the Advances that the Master of Ordnance can purchase to enhance the abilities of his Comrade. Mortar Strike
+These are the Advances that the Master of Ordnance can purchase to enhance the abilities of his Comrade.
 
-Type: Order (Full Action) Cost: 300 xp Effect: The Master of Ordinance’s Comrade often waits just out of sight, bringing down deadly volleys of indirect fire at the locations he specifies. So long as his Comrade is equipped with a weapon with the Indirect Quality, the Master of Ordinance may have him fire this weapon. The Master of Ordinance makes a Challenging (+0) Command Test in place of a Ballistic Skill Test for the attack. The Master of Ordinance’s Comrade must be out of Cohesion to enact this Order. The Master of Ordinance cannot undertake any Actions with the Attack Subtype during any Turn in which he uses this Order. Artillery Signal
+#### Mortar Strike
+
+Type: Order (Full Action) Cost: 300 xp Effect: The Master of Ordinance’s Comrade often waits just out of sight, bringing down deadly volleys of indirect fire at the locations he specifies. So long as his Comrade is equipped with a weapon with the Indirect Quality, the Master of Ordinance may have him fire this weapon. The Master of Ordinance makes a Challenging (+0) Command Test in place of a Ballistic Skill Test for the attack. The Master of Ordinance’s Comrade must be out of Cohesion to enact this Order. The Master of Ordinance cannot undertake any Actions with the Attack Subtype during any Turn in which he uses this Order.
+
+#### Artillery Signal
 
 Type: Order (Full Action) Cost: 600 xp Effect: The Master of Ordinance can attempt to access ranged support fire from local artillery or even from mighty vessels in orbit, ordering his Comrade to fire a specific flare from his mortar to signal a strike. Once per encounter, so long as his Comrade is equipped with a weapon with the Indirect Quality and the Squad is in a place where an ordinance barrage is possible, the Master of Ordinance may have him fire one of these flares. The Master of Ordinance makes a Challenging (+0) Command Test in place of a Ballistic Skill Test for the attack. 1d5+5 Rounds later, minus one Round per Degree of Success he scored on the Command Test (to a minimum of 1 Round), an artillery strike with the following profile lands on the flare: 3d10+10 X; Pen 16; Blast (2d10+5), Concussive (3). The Master of Ordinance’s Comrade must be out of Cohesion to enact this Order. The Master of Ordinance cannot undertake any Actions with the Attack Subtype during any Turn in which he uses this Order.
 
@@ -2277,9 +2303,13 @@ as much as he can manage. After all, the effective stealth of the group depends 
 
 #### Comrade Advances
 
-These are the Advances that the Scout can purchase to enhance the abilities of his Comrade. Terrain Expert
+These are the Advances that the Scout can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 300 xp Effect: As long as the Scout’s Comrade is within Cohesion, the Scout gains a +10 bonus to Stealth and Survival Tests and imposes an additional –20 penalty on anyone attempting to use the Tracking Special Use of the Survival Skill to follow him. Silent Ambush
+#### Terrain Expert
+
+Type: Passive Cost: 300 xp Effect: As long as the Scout’s Comrade is within Cohesion, the Scout gains a +10 bonus to Stealth and Survival Tests and imposes an additional –20 penalty on anyone attempting to use the Tracking Special Use of the Survival Skill to follow him.
+
+#### Silent Ambush
 
 Type: Order (Half Action) Cost: 400 xp Effect: Striking together, the Scout and his Comrade can quickly eliminate almost any lone infantry target without rustling a single leaf or letting a single scream slip out. As long as the Scout’s Comrade is within Cohesion, the next time the Scout makes a Melee Attack against an Unaware target, the attack inflicts an additional 1d10 Damage and gains the Concussive (2) Quality.
 
@@ -2397,9 +2427,13 @@ that would watch it burn.
 
 #### Comrade Advances
 
-These are the Advances that the Sentry can purchase to enhance the abilities of his Comrade. Unblinking Watcher
+These are the Advances that the Sentry can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 400 xp Effect: As long as the Sentry’s Comrade is within Cohesion, the Sentry’s Overwatch and Suppressing Fire Actions cover a 90-degree arc to front of the him, instead of the usual 45-degree arc (see Overwatch on page 247 and Suppressing Fire on page 248 of the Only War Core Rulebook). Hammering Storm
+#### Unblinking Watcher
+
+Type: Passive Cost: 400 xp Effect: As long as the Sentry’s Comrade is within Cohesion, the Sentry’s Overwatch and Suppressing Fire Actions cover a 90-degree arc to front of the him, instead of the usual 45-degree arc (see Overwatch on page 247 and Suppressing Fire on page 248 of the Only War Core Rulebook).
+
+#### Hammering Storm
 
 Type: Order (Full Action) Cost: 500 xp Effect: Coordinating their shots to tear away at a specific piece of armour or cover, the Sentry and his Comrade can hew through even mighty defences through raw and unadulterated volume of fire. On his next Semi-Auto Burst or Full Auto Burst Action before the end of his next Turn, each consecutive hit after the first hit that the Sentry inflicts with his weapon gains 1 additional Penetration (to a maximum of +5 Penetration for the sixth hit and any hits thereafter). The Sentry can only give this Order so long as his Comrade is within Cohesion.
 
@@ -2487,9 +2521,13 @@ once and for all.
 
 #### Comrade Advances
 
-These are the Advances that the Sharpshooter can purchase to enhance the abilities of his Comrade. Spotter
+These are the Advances that the Sharpshooter can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 300 xp Effect: The Sharpshooter’s Comrade carries magnoculars and other tools to help line up the perfect sniper shot. If the Sharpshooter is using an Accurate weapon, and his Comrade is in Cohesion, the Sharpshooter may use his Comrade to make an Aim Action, and gain the benefits for himself. Pinpoint Guidance
+#### Spotter
+
+Type: Passive Cost: 300 xp Effect: The Sharpshooter’s Comrade carries magnoculars and other tools to help line up the perfect sniper shot. If the Sharpshooter is using an Accurate weapon, and his Comrade is in Cohesion, the Sharpshooter may use his Comrade to make an Aim Action, and gain the benefits for himself.
+
+#### Pinpoint Guidance
 
 Type: Order (Half Action) Cost: 500 xp Effect: The Sharpshooter’s Comrade uses his equipment and experience to help the Sharpshooter set up a deadly shot with any weapon a Sharpshooter might be assigned. For the Sharpshooter’s next single shot Ranged Attack, his weapon counts as having the Accurate Quality. The Sharpshooter’s Comrade must be in Cohesion to enact this Order. This Order cannot be used for weapons with the Blast, Haywire, Inaccurate, Indirect, Scatter, Spray, Storm, or Twin-Linked Qualities, and does not add Damage for weapons that do not normally deal Damage.
 
@@ -2663,9 +2701,13 @@ displayed proudly on their vehicles’ flanks or weapon barrels. Regardless of h
 
 #### Comrade Advances
 
-These are the Advances that the Tank Ace can purchase to enhance the abilities of his Comrade. Crack Manoeuvring
+These are the Advances that the Tank Ace can purchase to enhance the abilities of his Comrade.
 
-Type: Passive Cost: 400 xp Effect: The Tank Ace and his Comrade work together with the smooth ease of practice, one calling out incoming threats as the other moves to avoid them. As long as both the Tank Ace and his Comrade are in the same multi-passenger vehicle, the vehicle’s operator (who can be the Tank Ace) can make a Hard (–20) Operate Test in response to any incoming fire as a Free Action. If he succeeds, the incoming fire strikes the armour facing of the operator’s choice instead of the armour facing it would originally have hit. Line Up the Shot
+#### Crack Manoeuvring
+
+Type: Passive Cost: 400 xp Effect: The Tank Ace and his Comrade work together with the smooth ease of practice, one calling out incoming threats as the other moves to avoid them. As long as both the Tank Ace and his Comrade are in the same multi-passenger vehicle, the vehicle’s operator (who can be the Tank Ace) can make a Hard (–20) Operate Test in response to any incoming fire as a Free Action. If he succeeds, the incoming fire strikes the armour facing of the operator’s choice instead of the armour facing it would originally have hit.
+
+#### Line Up the Shot
 
 Type: Order (Half Action) Cost: 400 xp Effect: The Tank Ace and his Comrade bark updates back and forth, giving the driver key information to help him bring the vehicle into the perfect position for a gutting salvo against a single target. The Tank Ace chooses a single target, and as a Free Action, the driver (who can be the Tank Ace) makes a Challenging (+0) Operate Test. If the vehicle has undertaken any Movement Action other than Tactical Manoeuvring during this Round, this Test is Very Hard (–30) instead.
 

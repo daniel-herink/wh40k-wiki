@@ -18,7 +18,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Lathe Worlds | 61 | Basic | 100m | S/2/4 | 2d10E | 6 | N/A | N/A | — | 12 kg | 1200 Very Rare | — |
+| DH1 The Lathe Worlds | 61 | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | 1200 | Very Rare |
 | OW Shield of Humanity | 127 | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | — | Extremely Rare |
 
 ## Description

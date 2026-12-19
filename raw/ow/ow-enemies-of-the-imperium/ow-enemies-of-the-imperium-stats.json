@@ -1,7 +1,7 @@
 {
  "slug": "ow-enemies-of-the-imperium",
  "pages": 146,
- "chars": 633778,
+ "chars": 633784,
  "avg_chars": 4340,
  "empty_pages": [
   1,
@@ -17,6 +17,6 @@
  "tables_rendered": 0,
  "lig_joins": 4,
  "dup_ratio": 0.0,
- "seconds": 30.3,
+ "seconds": 7.4,
  "error": null
 }

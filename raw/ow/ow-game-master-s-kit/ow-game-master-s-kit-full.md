@@ -519,7 +519,9 @@ There are numerous points in this adventure where the characters may be faced wi
 
 #### Regrouping
 
-At this point there will be a few full companies of Maccabian Janissary forces that have penetrated deep into Severan Dominate territory that the Squad may regroup with. If the Squad arrives with the Dark Eldar hot on their heels, the Janissary company will form up and, after a brief skirmish, drive the Dark Eldar back. They will then offer the remaining squad-mates an escort to the Forward Outpost. Debriefing
+At this point there will be a few full companies of Maccabian Janissary forces that have penetrated deep into Severan Dominate territory that the Squad may regroup with. If the Squad arrives with the Dark Eldar hot on their heels, the Janissary company will form up and, after a brief skirmish, drive the Dark Eldar back. They will then offer the remaining squad-mates an escort to the Forward Outpost.
+
+#### Debriefing
 
 “I have to admit, I didn’t think any of you would make back alive.”
 

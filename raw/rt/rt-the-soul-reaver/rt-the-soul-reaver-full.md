@@ -1691,7 +1691,9 @@ DARK ELDAR EXPLORERS • DARK ELDAR ARMOURY • DENIZENS OF THE NEXUS OF SHADOWS
 
 –Relhadhar Antariel, Corsair D
 
-ark Eldar are swift, perceptive, cruel, and accustomed to violence. Each of them is a survivor, having endured an early life in a cut-throat environment where murder is endemic, and each seeks to dominate those around him through a combination of violence and subterfuge. This chapter contains information on creating Dark Eldar Kabalite Warrior Explorers, and also on the many Dark Eldar NPCs who inhabit the dreaded Nexus of Shadows. Dark Eldar
+ark Eldar are swift, perceptive, cruel, and accustomed to violence. Each of them is a survivor, having endured an early life in a cut-throat environment where murder is endemic, and each seeks to dominate those around him through a combination of violence and subterfuge. This chapter contains information on creating Dark Eldar Kabalite Warrior Explorers, and also on the many Dark Eldar NPCs who inhabit the dreaded Nexus of Shadows.
+
+#### Dark Eldar
 
 “We are the lords of despair, masters of terror. Dread and agony are our meat and wine, and they are plentiful indeed!”
 

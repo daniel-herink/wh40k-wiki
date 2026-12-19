@@ -111,7 +111,9 @@ The Mission handout includes several dates. Players not familiar with the Imperi
 
 #### THE JAVAR GATES
 
-The technology of the Ghanathaar is an unholy fusion of machine and the Warp, and the Javar Gates stand as a testament to their achievement. These ominous devices appear as a dark black metal archway, crackling with the energy of the warp. If activated, the arch would fill with energy, opening a gateway directly into the Empyrean, similar in many ways, to the webway gates of the Eldar. THE JAVAR WARDS
+The technology of the Ghanathaar is an unholy fusion of machine and the Warp, and the Javar Gates stand as a testament to their achievement. These ominous devices appear as a dark black metal archway, crackling with the energy of the warp. If activated, the arch would fill with energy, opening a gateway directly into the Empyrean, similar in many ways, to the webway gates of the Eldar.
+
+#### THE JAVAR WARDS
 
 After the Imperium discovered the Javar Gates and realised how dangerous they were to humanity, they ordered them sealed. The Inquisition put together teams of the best and most trustworthy members of the Adeptus Mechanicus and Imperial Guard to assist in the construction of giant mechanical devices to seal away the dangerous energies of the Gates from the populace of the Imperium. These devices were called Javar Wards.
 
@@ -3031,7 +3033,9 @@ When using their solo mode ability, Imperial Fists can reduce the Armour Points 
 
 When using this ability, all Battle-Brothers in support range gain the Bolter Drill Talent when firing any bolt weapons. If the Imperial Fist is of Rank 3 or higher, all Battle-Brothers in Support Range also gain +10 to BS Tests when firing bolt weapons. HOLD AT ALL COSTS
 
-When using this ability, the Imperial Fist character designates one specific terrain feature, fortification, or area up to ten metres in diameter. While the ability is in effect, the Imperial Fists character and all Battle-Brothers in Support Range of him within the nominated position are entirely immune to the effects of Fear. DREADNOUGHT ABILITIES
+When using this ability, the Imperial Fist character designates one specific terrain feature, fortification, or area up to ten metres in diameter. While the ability is in effect, the Imperial Fists character and all Battle-Brothers in Support Range of him within the nominated position are entirely immune to the effects of Fear.
+
+#### DREADNOUGHT ABILITIES
 
 The venerated Dreadnoughts of the Adeptus Astartes are precious and sacred relics of the Dark Age of Technology. A Battle-Brother entombed within one of these wondrous machines is a glorious hero, and both more and less than he was in life; revered for his wisdom and his experience as much as for his prowess in combat. The ancient Battle-Brother contained within the sarcophagus is gifted with incredible weaponry, making him a truly fearsome foe. As essentially a living machine, a Dreadnought enjoys a number of powerful benefits not shared by his Battle-Brothers. WEIGHT OF YEARS
 
