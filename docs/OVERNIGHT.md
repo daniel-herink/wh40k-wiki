@@ -28,6 +28,15 @@ Agreed scope and decision rules for unattended work. Progress is logged in STATU
 - Printing errors are corrected (data/source_corrections.json: book, page, item, column, printed, corrected); pages show the corrected value with a note of what was printed. Enemies Within missing ligatures: repair the prose.
 - Footnote text belonging to a table cell (e.g. "† varies with launcher") is carried onto the entity.
 
+## Decisions (user, 2026-12-18)
+
+- Tau battlesuit weapons: one page per weapon, shared by every suit that mounts it, named "<Weapon> (Tau Battlesuit)" (e.g. "Burst Cannon (Tau Battlesuit)"); identical-stat copies in other books become extra sources on that page. Twin-linked versions ("Twin-Linked Heavy Rail Rifle") get their own page, linking to the base weapon and to the Twin-linked quality (it is a standard RPG weapon quality in every line, RT core p118; the Tau books don't change it).
+- Battlesuit pages: every profile gets one (XV25 Stealth, XV8 Crisis, XV8-05 Enforcer, XV8-02 Iridium, XV9 Hazard, XV88 Broadside, XV104 Riptide). Enforcer and Iridium are XV8 variant pages, linked from XV8 as pattern variants are. Twilight Crusade's pre-fitted NPC XV8 / XV88 go in a section on the XV8 / XV88 pages, not new pages. Special rules may be split into more headings.
+- Witchblade (RT Lure of the Expanse p133 / Navis Primer p124): 40 kg as printed. Probably an error, but left as printed for now; not in source_corrections.json.
+- Core-Gel and Scatter-Caster (DH1 Lathe Worlds p66) are gear (user read the descriptions), on the Other Gear page.
+- Fan books (RT Fear and Loathing, The Fringe Is Yours, ...): not until all official books are done.
+- Full rebuilds run on LSF: `bsub -q long -n 16 -R "span[hosts=1] rusage[mem=8192]" env TABLE_WORKERS=16 scripts/run_pipeline.sh <out> 16` (~2.5 min; ~17 min on the login VM before the link_descriptions speed-up).
+
 5. (after 1-4) Family pages for pattern variants.
 6. (last, optional) Diagram touch-up: cropped images embedded in the prose markdown.
 
@@ -75,8 +84,10 @@ Agreed scope and decision rules for unattended work. Progress is logged in STATU
 (filled in during the night)
 
 - DW supplements validator flags open (23/206). Rites of Battle (254 pages) is letter-spaced with ghost layers: the text layer carries space glyphs inside words and none between them, so its 3 armour rows read "De athwatchSco ut Arm our" / "Fe nris PatternW olf He lm", and its other armoury tables (p142 ranged weapons, p148 Table 3-4 melee and 3-5 mines/grenades, p141/p146 gear) are not detected at all (header cells come out as "Na"/"me", "Cl"/"as"/"s"). Tried: rebuilding spaces from glyph geometry per cell (no effect, the fragments are separate PDF lines); reverted. Needs a geometry-based word rebuild for this book (8.7% of its space glyphs overlap their neighbours; only DH1 Edge of Darkness 6.6%, DW Rising Tempest 7.6%, Falling Star 5.9% are similar). Emperor's Chosen has the same symptom more mildly ("Detah Oa th of the Fiftee n", "DefiledMantle of the Crusader").
+  * FIXED 2026-12-18 (commits 5c3865b, 18f1058): ghost copies (same glyph overprinted within 1pt) are dropped per row, and broken cells are rebuilt from geometry where a PDF cell boundary falls mid-word. Rites of Battle, Honour the Chapter and Emperor's Chosen tables now extract with clean names (~75 new pages); the same fix cleared OW core "Clip/Drop Harness", RT core "Plasma Flask (heavy)", RT Faith and Coin "Vengeance Rounds", DH1 Lathe Worlds "Integrated Weapon Components", "Venator Blade", "Perinetus-Pattern Servo-Harness".
 - DW GM Kit p34: the weapon table shares its x-range with a rules-summary column (Multiple Hits, Jams, Overwatch text): 10 of its 14 melee rows carry that text in Special, and "Astartes Power Sword" + "Astartes Thunder Hammer" are merged into one row. It is a GM-screen summary; the same weapons are in Living Errata with clean stats. Candidate for exclusion rather than repair.
 - DW Living Errata p12 Tyranid melee rows (Bonesword etc.) have blank Range/RoF/Clip/Rld: printed blank (checked page image), validator flags 4 rows. p14 "Malee" (Executioner Axe) is a source typo. p11 "Auxiliary Grenade Launcher Varies with ammunition†††" has a footnote in the Name. DW Outer Reach p125 melee rows: printed dashes the extractor misses (4 rows).
 - DW core rulebook armoury (Table 5-5 etc.) still raster-only: OCR not run yet (surya on LSF).
 - Gear tables (06:00 run): the OW Hammer of the Emperor / Shield of Humanity gear tables listed above as "not yet checked" are now extracted. Three new gear rows have garbled text in the PDF's own cell (letters out of order in both reading order and x order): OW core p198 "Cli /D prop arness H" (Clip/Drop Harness), RT core p136 "Plasma aseavy Fl k (h )" / "V ery are R" (Plasma Flask (heavy), Very Rare), DH1 Lathe Worlds p59 "Integrated Weapon Components" Wt "+0 5 k .g" / "Extremey are l R". Not fixed. They show on the gear category pages under those garbled names.
+  * FIXED 2026-12-18: all three were ghost layers (see the DW entry above); they now read correctly.
 - OW Hammer of the Emperor p125 Clothing and Worn Gear rows get the section "Wargear and", which is part of the left column's 30pt chapter title "Wargear and Equipment". Cosmetic; not fixed.
