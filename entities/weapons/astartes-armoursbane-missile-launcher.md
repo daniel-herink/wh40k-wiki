@@ -18,8 +18,11 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 142 | Heavy | 200 | S/–/– | ** | ** | 1 | 2 Full | – | 12 kg | 15 | — |
-| DW Living Errata v1-1 | 13 | Heavy | 200 | S/–/– | ††† | ††† | 1 | 2 Full | – | 12 kg | 15 | — |
+| DW ritesofbattle | 142 | Heavy | 200m ※ | S/–/– | ** | ** | 1 | 2 Full | – | 12 kg | 15 | — |
+| DW Living Errata v1-1 | 13 | Heavy | 200m ※ | S/–/– | ††† | ††† | 1 | 2 Full | – | 12 kg | 15 | — |
+
+_※ DW ritesofbattle p. 142: Range printed as “200”, corrected to “200m” (printing error)._
+_※ DW Living Errata v1-1 p. 13: Range printed as “200”, corrected to “200m” (printing error)._
 
 ## Description
 

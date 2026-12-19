@@ -17,7 +17,9 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Radical's Handbook | 153 | Basic | 30m | 1/–/– | — | 0 | 1 | 1 Full | Snare | 3.5 kg | 100 | Scarce |
+| DH1 The Radical's Handbook | 153 | Basic | 30m | S/–/– ※ | — | 0 | 1 | 1 Full | Snare | 3.5 kg | 100 | Scarce |
+
+_※ DH1 The Radical's Handbook p. 153: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
 
 ## Description
 

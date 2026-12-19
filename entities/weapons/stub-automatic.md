@@ -23,11 +23,13 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | 50 | Plentiful |
-| DH1 The Inquisitor's Handbook | 254 | Pistol | 30m | S/3//– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | 50 | Plentiful |
+| DH1 The Inquisitor's Handbook | 254 | Pistol | 30m | S/3/– ※ | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | 50 | Plentiful |
 | RT Core Rulebook | 119 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | – | 1.5 kg | — | Plentiful |
 | BC Core Rulebook | 155 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
 | OW Core Rulebook | 175 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
 | DH2 Core Rulebook | 154 | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5 kg | — | Average |
+
+_※ DH1 The Inquisitor's Handbook p. 254: RoF printed as “S/3//–”, corrected to “S/3/–” (printing error)._
 
 ## Description
 

@@ -26,7 +26,7 @@
       "Name": "Haywire Rifle",
       "Class": "Basic",
       "Range": "10m",
-      "RoF": "1/–/–",
+      "RoF": "S/–/–",
       "Dam": "1d10+3 I",
       "Pen": "2*",
       "Clip": "6",
@@ -37,14 +37,17 @@
       "Availability": "Very Rare"
      },
      "section": "Ranged Weapons",
-     "y": 594.0
+     "y": 594.0,
+     "corrected": {
+      "RoF": "1/–/–"
+     }
     },
     {
      "cells": {
       "Name": "Snare Gun",
       "Class": "Basic",
       "Range": "30m",
-      "RoF": "1/–/–",
+      "RoF": "S/–/–",
       "Dam": "—",
       "Pen": "0",
       "Clip": "1",
@@ -55,7 +58,10 @@
       "Availability": "Scarce"
      },
      "section": "Ranged Weapons",
-     "y": 616.5
+     "y": 616.5,
+     "corrected": {
+      "RoF": "1/–/–"
+     }
     }
    ],
    "header_x": [

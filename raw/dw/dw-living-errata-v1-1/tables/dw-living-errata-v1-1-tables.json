@@ -1766,7 +1766,7 @@
      "cells": {
       "Name": "Astartes Armoursbane Missile-Launcher",
       "Class": "Heavy",
-      "Range": "200",
+      "Range": "200m",
       "RoF": "S/–/–",
       "Dam": "†††",
       "Pen": "†††",
@@ -1778,7 +1778,10 @@
       "Renown": "—"
      },
      "section": "Launchers",
-     "y": 460.5
+     "y": 460.5,
+     "corrected": {
+      "Range": "200"
+     }
     },
     {
      "cells": {
@@ -2007,7 +2010,7 @@
     {
      "cells": {
       "Name": "Astartes Executioner Axe",
-      "Class": "Malee",
+      "Class": "Melee",
       "Dam": "1d10+13 E",
       "Pen": "8",
       "Special": "Power Field, Unwieldy, Felling (1)",
@@ -2016,7 +2019,10 @@
       "Renown": "Famed"
      },
      "section": null,
-     "y": 81.5
+     "y": 81.5,
+     "corrected": {
+      "Class": "Malee"
+     }
     },
     {
      "cells": {

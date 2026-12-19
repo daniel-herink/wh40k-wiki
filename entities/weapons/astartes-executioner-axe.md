@@ -9,7 +9,7 @@ tags: [weapon, line-dw]
 sources:
   - "dw/dw-ritesofbattle p148"
   - "dw/dw-living-errata-v1-1 p14"
-class: ["Malee"]
+class: ["Melee"]
 ---
 
 # Astartes Executioner Axe
@@ -18,8 +18,11 @@ class: ["Malee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW ritesofbattle | 148 | Malee | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 kg | 25 | Famed |
-| DW Living Errata v1-1 | 14 | Malee | 1d10+13 E | 8 | Power Field, Unwieldy, Felling (1) | 22 kg | 25 | Famed |
+| DW ritesofbattle | 148 | Melee ※ | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 kg | 25 | Famed |
+| DW Living Errata v1-1 | 14 | Melee ※ | 1d10+13 E | 8 | Power Field, Unwieldy, Felling (1) | 22 kg | 25 | Famed |
+
+_※ DW ritesofbattle p. 148: Class printed as “Malee”, corrected to “Melee” (printing error)._
+_※ DW Living Errata v1-1 p. 14: Class printed as “Malee”, corrected to “Melee” (printing error)._
 
 ## Description
 

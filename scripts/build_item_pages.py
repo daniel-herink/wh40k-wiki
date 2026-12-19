@@ -208,6 +208,15 @@ def page_kind(table_kind: str, name: str, title: str, cells: dict | None = None)
             return "grenade"
         if table_kind == "weapon-thrown-or-grenade" and GRENADE_NAME_RE.search(name) and "Melee" not in name:
             return "grenade"
+        # a grenade or missile listed in a general ranged-weapons table (DH1 Inquisitor's Handbook p254 Frag / Krak
+        # Grenade, DW Final Sanction p20, DH2 Enemies Without p51 Photon Grenade, RT Tau Character Guide p29) is
+        # still a grenade: thrown, or a missile/ammunition row with no Class of its own. Kept out: launchers and
+        # other guns that fire them, alternate profiles "Pulse Carbine (Photon Grenade)" / "Kroot Rifle (Pulse
+        # Round)", and Heavy/Vehicle missiles with their own range (Hunter-Killer, Seeker), which are weapons.
+        cls = ((cells or {}).get("Class") or "").strip("†‡* ")
+        if GRENADE_NAME_RE.search(name) and not re.search(r"launcher|pod|system|gun|rifle|carbine|cannon|\(", name, re.I) \
+                and (re.fullmatch(r"Thrown", cls, re.I) or cls in ("", "—", "–", "-")):
+            return "grenade"
         return "weapon"
     return "gear"
 

@@ -8,14 +8,20 @@ lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
   - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-blood"
   - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-daemon-hunter"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
   - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
+  - "dh2/dh2-enemies-without"
+  - "dw/dw-finalsanction"
   - "dw/dw-living-errata-v1-1"
+  - "dw/dw-markofthexenos"
   - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
@@ -23,12 +29,16 @@ sources:
   - "rt/rt-faithandcoin"
   - "rt/rt-hostileacquisitions"
   - "rt/rt-intothestorm"
+  - "rt/rt-taucharacterguide"
+  - "rt/rt-the-soul-reaver"
+  - "rt/rt-twilight-crusade"
 ---
 
 # Grenades, Missiles and Explosives
 
 | Item | Lines |
 |---|---|
+| [Abyssal Charge](#abyssal-charge) | DH2 |
 | [Aetherflare](#aetherflare) | RT |
 | [Airburst Torpedo](#airburst-torpedo) | DH1 |
 | [Anti-Plant Grenade](#anti-plant-grenade) | RT, OW |
@@ -48,10 +58,12 @@ sources:
 | [Astartes Stasis Grenade](#astartes-stasis-grenade) | DW |
 | [Astartes Stun Grenade](#astartes-stun-grenade) | DW |
 | [Blight Grenade](#blight-grenade) | BC |
+| [Blight Grenades](#blight-grenades) | DW |
 | [Blind Grenade](#blind-grenade) | DH1, DH2, RT, OW |
 | [Blind Round](#blind-round) | OW |
 | [Bloodfire](#bloodfire) | RT |
 | [Bomb Squig](#bomb-squig) | RT |
+| [Buzza Bomb](#buzza-bomb) | BC |
 | [Cataclysmus Device](#cataclysmus-device) | DH1 |
 | [Choke](#choke) | RT |
 | [Choke Grenade](#choke-grenade) | DH2 |
@@ -60,19 +72,21 @@ sources:
 | [Cryo Grenade](#cryo-grenade) | DW |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
 | [Det-Cord and Tape](#det-cord-and-tape) | DH1 |
+| [Eldar Plasma Grenade](#eldar-plasma-grenade) | DH2, RT |
 | [EMP Grenade](#emp-grenade) | DW |
 | [EMP Torpedo](#emp-torpedo) | DH1 |
 | [Filament](#filament) | RT |
 | [Fire Bomb](#fire-bomb) | DH1, DH2, OW |
 | [Foulswarm Grenade](#foulswarm-grenade) | BC |
-| [Frag Grenade](#frag-grenade) | DH1, DH2, RT, BC, OW |
-| [Frag Missile](#frag-missile) | DH2, RT, BC, OW |
+| [Frag Grenade](#frag-grenade) | DH1, DH2, RT, DW, BC, OW |
+| [Frag Missile](#frag-missile) | DH1, DH2, RT, BC, OW |
 | [Frag Round](#frag-round) | OW |
 | [Fyceline](#fyceline) | DH1 |
 | [Geode](#geode) | RT |
+| [Graviton Grenade](#graviton-grenade) | DH2 |
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
-| [Haywire Grenade](#haywire-grenade) | DH2, BC |
+| [Haywire Grenade](#haywire-grenade) | DH1, DH2, BC |
 | [Hopper Mine](#hopper-mine) | DW |
 | [Howler](#howler) | RT |
 | [Incendiary Torpedo](#incendiary-torpedo) | DH1 |
@@ -80,8 +94,9 @@ sources:
 | [Inhalation Grenade](#inhalation-grenade) | DW |
 | [Iron-Eater Grenade](#iron-eater-grenade) | OW |
 | [Kinetic](#kinetic) | RT |
-| [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
-| [Krak Missile](#krak-missile) | DH2, RT, BC, OW |
+| [Krak Grenade](#krak-grenade) | DH1, DH2, RT, DW, BC, OW |
+| [Krak Missile](#krak-missile) | DH1, DH2, RT, BC, OW |
+| [Kyaire Riveblade Grenade](#kyaire-riveblade-grenade) | DH2 |
 | [Legion Frag Grenade](#legion-frag-grenade) | BC |
 | [Legion Krak Grenade](#legion-krak-grenade) | BC |
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
@@ -93,14 +108,18 @@ sources:
 | [Minefield Missile](#minefield-missile) | OW |
 | [Minefield Round](#minefield-round) | RT, OW |
 | [Monoball Grenade](#monoball-grenade) | DW |
+| [Nail Bomb](#nail-bomb) | DH1 |
 | [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
+| [Photon Grenade](#photon-grenade) | DH2 |
 | [Plasma Grenade](#plasma-grenade) | RT |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
-| [Psyk-Out Grenade](#psyk-out-grenade) | DH2, RT |
+| [Psyk-Out Grenade](#psyk-out-grenade) | DH1, DH2, RT |
+| [Psykotroke Grenades](#psykotroke-grenades) | DH1 |
 | [Purity Round](#purity-round) | DH1 |
 | [Rad](#rad) | RT |
 | [Rad Grenade](#rad-grenade) | DH2, RT, BC |
+| [Rad Grenades](#rad-grenades) | DH1 |
 | [Rad Missile](#rad-missile) | BC |
 | [Scare](#scare) | RT |
 | [Scatter Missile](#scatter-missile) | OW |
@@ -115,9 +134,10 @@ sources:
 | [Stasis Mine](#stasis-mine) | DH1 |
 | [Stikkbomb](#stikkbomb) | RT |
 | [Stinkbomb](#stinkbomb) | RT |
-| [Stun Grenade](#stun-grenade) | DH2, RT, BC, OW |
+| [Stun Grenade](#stun-grenade) | DH1, DH2, RT, BC, OW |
 | [Stunner](#stunner) | RT |
 | [Tanglefoot](#tanglefoot) | RT |
+| [Tau Photon Grenade](#tau-photon-grenade) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Toxin](#toxin) | RT |
 | [Tube Charge](#tube-charge) | OW |
@@ -128,6 +148,19 @@ sources:
 | [Web Missile](#web-missile) | RT |
 | [Whitefire Grenade](#whitefire-grenade) | DH2 |
 | [‘Sploding Squig](#sploding-squig) | RT |
+| [“Ironfaith” Incense Grenade](#ironfaith-incense-grenade) | DH2 |
+
+## Abyssal Charge
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | Thrown | SBx3 | 1d10+4 X | 4 | Blast (3), Crippling (2), Tainted | 0.5 kg | Extremely Rare |
+
+### Description
+
+An insidious device made from standard explosives and material touched by the daemonic, each abyssal charge retains a splinter of Warp energy, enough to corrupt that which it does not kill.
+
+_Source: DH2 Enemies Beyond, p. 41_
 
 ## Aetherflare
 
@@ -373,11 +406,24 @@ Most commonly created using radioactive or biological waste, a Blight Grenade is
 
 _Source: BC Core Rulebook, p. 160_
 
+## Blight Grenades
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW markofthexenos | 127 | Thrown | SBx3 | 3d10+5 I | 0 | Blast (), Devastating (3), Toxic† |
+
+### Description
+
+Bloated and swollen with disease, the Plague Marines long to share their pathogens with those who are hale and hearty. Cultivating these contagions into explosive devices designed to wound and infect over a large area, Blight grenades expose those who are injured by the corrupted pieces of plague-ridden shrapnel to the most deadly of toxins. These contagions can penetrate cracks in armour, cause flesh to boil and slough away, and fill the air with blinding spores, all the while keeping the victim alive until the very end—so they can better enjoy the gifts of the Lord of Decay. Some versions of Blight Grenades resemble maggot-filled shrunken heads.
+
+_Source: DW markofthexenos, p. 127_
+
 ## Blind Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Blind”) | 132 | Thrown | SB×3 | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
+| DH1 The Inquisitor's Handbook (as “Blind”) | 254 | Thrown | SB×3m | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
 | RT Core Rulebook (as “Blind”) | 128 | Thrown | SBx3 | — | 0 | Smoke | 0.5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | 2d10 E | 0 | Smoke (3) | 0.5 kg | — | Scarce |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Smoke (2) | 0.5 kg | — | Scarce |
@@ -441,6 +487,20 @@ _Source: RT intothestorm, p. 117_
 Bomb squigs are little more than common squigs with explosives strapped to their sides or gripped firmly in their teeth. When properly goaded, they run headlong at their master’s desired target, detonating their explosive payload when in close proximity. Bomb squigs can be fitted with any explosive (see ROGUE TRADER,
 
 _Source: RT intothestorm, p. 144_
+
+## Buzza Bomb
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Blood | 84 | Thrown | SBx3 | 1d10+5 R | 0 | Blast (4), Crippling (1), Devastating (1), Living Weapon††, Primitive (7) | 1 kg | Scarce |
+
+### Description
+
+_No description in source._
+
+### Table notes
+
+- ††Living Weapons inflict one additional hit for each Degree of Success on the attack roll. (BC Tome of Blood, p. 84)
 
 ## Cataclysmus Device
 
@@ -543,6 +603,25 @@ _Source: RT faithandcoin, p. 87_
 
 _No description in source._
 
+## Eldar Plasma Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 110 | Thrown | SBx3 | 1d10+6 E | 4 | Blast (4), Shocking | 0.5 kg | Common |
+| DH2 Enemies Without | 48 | Thrown | SBx3 | 1d10+8 E | 8 | Blast (4), Shocking | 0.5 kg | Very Rare |
+
+### Description
+
+The Eldar long ago refined the use of plasma in weaponry, creating devices that are stable and safe to use while still proving effective against the enemy. Their plasma grenades are a case in point— where human-made plasma warheads rely on the unstable and destructive nature of uncontained plasma, Eldar plasma grenades unleash a precise pulse of heat and electromagnetic force that not only burns, but also leaves foes disoriented.
+
+_Source: RT The Soul Reaver, p. 110_
+
+#### Dark Heresy (2nd ed.)
+
+Vastly superior to the crude and unstable designs of the Adeptus Mechanicus, these grenades deliver a focused blast of intense heat and electromagnetic interference that leaves surviving foes disoriented. A cache of these grenades is a rare find, and single grenades often go for extravagant prices in Faceless Trade dens.
+
+_Source: DH2 Enemies Without, p. 47_
+
 ## EMP Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt |
@@ -580,6 +659,7 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
+| DH1 The Inquisitor's Handbook | 254 | Thrown | SB×3m | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
 | OW Core Rulebook (as “Fire Bomb Grenade”) | 184 | Thrown | SBx3 | 1d10+3 E | 6 | Blast (3), Flame | 0.5 kg | — | Plentiful |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | 1d10+2 E | 0 | Blast (2), Flame | 0.5 kg | — | Plentiful |
 
@@ -622,7 +702,9 @@ _Source: BC Tome of Decay, p. 45_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Frag”) | 132 | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
+| DH1 The Inquisitor's Handbook (as “Frag”) | 254 | Thrown | SB×3m | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
 | RT Core Rulebook (as “Frag”) | 128 | Thrown | SBx3 | 2d10 X | 0 | Blast (4) | 0.5 kg | — | Common |
+| DW finalsanction | 20 | — | SB x 3 | 2d10 | 0 | Blast (5) | — | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | .5 kg | — | Common |
 | OW Core Rulebook | 184 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Ogryn-Proof | 0.5 kg | — | Common |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | 2d10 X | 0 | Blast (3) | 0.5 kg | — | Common |
@@ -641,6 +723,12 @@ Fragmentation or frag grenades and missiles are filled with shot, heavy wire, or
 
 _Source: RT Core Rulebook, p. 126_
 
+#### Deathwatch
+
+The Adeptus Astartes fill their large fragmentation (or frag) grenades with powerful explosives and aerodynamic metallic shards. The high velocity shrapnel created when they detonate is deadly against common infantry.
+
+_Source: DW finalsanction, p. 20_
+
 #### Black Crusade
 
 Fragmentation or Frag grenades and missiles are filled with shot, heavy wire, or metallic shards to create high-velocity shrapnel fragments when they explode, making them deadly when used against infantry.
@@ -655,20 +743,32 @@ _Source: DH2 Core Rulebook, p. 158_
 
 ## Frag Missile
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | — | — | 2d10 X | 4 | Blast (6) | 1 kg | Average |
-| BC Core Rulebook | 160 | — | — | 2d10+2 X | 2 | Blast (5), Devastating (1) | .5 kg | Average |
-| OW Core Rulebook | 184 | — | — | 2D10+2 X | 2 | Blast (5), | 0.5 kg | Average |
-| DH2 Core Rulebook | 158 | — | — | 2d10+2 X | 2 | Blast (5) | 1 kg | Average |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
+| DH1 The Inquisitor's Handbook | 254 | — | — | 2d10 X | 4 | Blast (6) | 0.5 kg | 75 | Average |
+| RT Core Rulebook | 128 | — | — | 2d10 X | 4 | Blast (6) | 1 kg | — | Average |
+| BC Core Rulebook | 160 | — | — | 2d10+2 X | 2 | Blast (5), Devastating (1) | .5 kg | — | Average |
+| OW Core Rulebook | 184 | — | — | 2D10+2 X | 2 | Blast (5), | 0.5 kg | — | Average |
+| DH2 Core Rulebook | 158 | — | — | 2d10+2 X | 2 | Blast (5) | 1 kg | — | Average |
 
 ### Description
 
+This is a heavier version of the frag grenade designed primarily as an anti-personnel weapon. Frag missiles can only be used in missile launchers.
+
+_Source: DH1 The Inquisitor's Handbook, p. 177_
+
+#### Rogue Trader
+
 Fragmentation or frag grenades and missiles are filled with shot, heavy wire, or metallic shards to create high velocity shrapnel fragments when they explode, making them deadly when used against infantry.
 
-_Source: RT Core Rulebook, p. 126 (described under “Frag”)_
+_Source: RT Core Rulebook, p. 126_
 
-Same text in: BC Core Rulebook p. 160.
+#### Black Crusade
+
+Fragmentation or Frag grenades and missiles are filled with shot, heavy wire, or metallic shards to create high-velocity shrapnel fragments when they explode, making them deadly when used against infantry.
+
+_Source: BC Core Rulebook, p. 160_
 
 #### Only War
 
@@ -716,11 +816,24 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 
 _No description in source._
 
+## Graviton Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | Thrown | SBx3 | 1d10+7 I | 7 | Blast (3), Concussive (3), Graviton | 1 kg | Near Unique |
+
+### Description
+
+Exceptionally rare, graviton grenades are often only used by elite Adeptus Mechanicus forces or powerful Inquisitors as a last resort to defeat both heavily armoured enemies and their vehicles.
+
+_Source: DH2 Enemies Without, p. 45_
+
 ## Hallucinogen Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Hallucinogen”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 40 | Rare |
+| DH1 The Inquisitor's Handbook (as “Hallucinogen”) | 254 | Thrown | SB×3m | Special | 0 | — | 0.5 kg | 40 | Rare |
 | RT Core Rulebook (as “Hallucinogen”) | 128 | Thrown | SBx3 | — | 0 | — | 0.5 kg | — | Rare |
 | BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | .5 kg | — | Scarce |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Hallucinogenic (2), Blast (6) | 0.5 kg | — | Scarce |
@@ -770,16 +883,23 @@ _Source: RT intothestorm, p. 117_
 
 ## Haywire Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Haywire (3) | .5 kg | Rare |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Haywire (2) | 0.5 kg | Very Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 66 | Thrown | SBx3 | — | 0 | Haywire (3) | 0.5 kg | 200 | Very Rare |
+| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Haywire (3) | .5 kg | — | Rare |
+| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Haywire (2) | 0.5 kg | — | Very Rare |
 
 ### Description
 
+Despite their harmful effects upon machines, haywire devices are sanctioned by the Adeptus Mechanicus, and various patterns of Haywire Grenade are manufactured throughout the Calixis Sector.
+
+_Source: DH1 The Lathe Worlds, p. 65_
+
+#### Black Crusade
+
 Designed to take out tech and vehicles, a well-placed haywire grenade shuts down electrical systems within its field of effect.
 
-_Source: BC Core Rulebook, p. 161 (described under “Haywire”)_
+_Source: BC Core Rulebook, p. 161_
 
 #### Dark Heresy (2nd ed.)
 
@@ -890,7 +1010,9 @@ _No description in source._
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Krak”) | 132 | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
+| DH1 The Inquisitor's Handbook (as “Krak”) | 254 | Thrown | SB×3m | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
 | RT Core Rulebook (as “Krak”) | 128 | Thrown | SBx3 | 2d10+4 X | 6 | — | 0.5 kg | — | Rare |
+| DW finalsanction | 20 | — | SB x 3 | 3d10+4 | 6 | — | — | — | — |
 | BC Core Rulebook | 160 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | 2d10+4 X | 6 | Concussive (0) | 0.5 kg | — | Rare |
@@ -900,6 +1022,53 @@ _No description in source._
 Krak grenades have powerful concentrated explosives designed to punch holes in armoured targets such as vehicles or bunkers. While stronger than frag grenades, krak detonations do not produce a Blast effect and their more focused explosion makes them impractical for use against people.
 
 _Source: DH1 Core Rulebook, p. 137_
+
+#### Rogue Trader
+
+Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or other moving targets.
+
+_Source: RT Core Rulebook, p. 126_
+
+#### Deathwatch
+
+Krak grenades use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect, however, making them impractical for use against most infantry or moving ta
+
+_Source: DW finalsanction, p. 20_
+
+#### Black Crusade
+
+Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The shaped warheads makes them impractical for anti-personnel work.
+
+_Source: BC Core Rulebook, p. 161_
+
+#### Only War
+
+Krak explosives have powerful concentrated explosives designed to punch holes in armoured targets such as vehicles or bunkers. While stronger than frag explosives, krak detonations do not produce a Blast effect and their more focused explosion makes them less practical for use against people. Krak explosives trigger Righteous Fury against vehicles on a roll of a 9 or a 10.
+
+_Source: OW Core Rulebook, p. 184_
+
+#### Dark Heresy (2nd ed.)
+
+Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the Vengeful (9) quality when used against vehicles.
+
+_Source: DH2 Core Rulebook, p. 158_
+
+## Krak Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
+| DH1 The Inquisitor's Handbook | 254 | — | — | 3d10+10 X | 10 | Blast (1) | 1.5 kg | 150 | Average |
+| RT Core Rulebook | 128 | — | — | 3d10+10 X | 10 | Blast (1) | 1 kg | — | Scarce |
+| BC Core Rulebook | 160 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | .5 kg | — | Scarce |
+| OW Core Rulebook | 184 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 0.5 kg | — | Scarce |
+| DH2 Core Rulebook | 158 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 1 kg | — | Scarce |
+
+### Description
+
+Used as tank-killers, there is little that can survive a direct hit from a krak missile. Krak missiles can only be used in missile launchers.
+
+_Source: DH1 The Inquisitor's Handbook, p. 177_
 
 #### Rogue Trader
 
@@ -925,38 +1094,17 @@ Designed more for armour penetration, these weapons focus their explosion into a
 
 _Source: DH2 Core Rulebook, p. 158_
 
-## Krak Missile
+## Kyaire Riveblade Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook | 128 | — | — | 3d10+10 X | 10 | Blast (1) | 1 kg | Scarce |
-| BC Core Rulebook | 160 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | .5 kg | Scarce |
-| OW Core Rulebook | 184 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 0.5 kg | Scarce |
-| DH2 Core Rulebook | 158 | — | — | 3d10+8 X | 8 | Concussive (3), Proven (2) | 1 kg | Scarce |
+| DH2 Enemies Without | 53 | Thrown | 3xSB | 1d10+6 R | 10 | Razor Sharp | 1 kg | Very Rare |
 
 ### Description
 
-Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect however, making them impractical for use against most infantry or other moving targets.
+Records indicate that the Kyaire left Askellian space only a few hundred years after the Imperium’s arrival during one of the grand Purgation Wars to cleanse the sector of aliens. Xenos tales hold that they relied on launcher-style weaponry that used a variety of highly potent rounds, some of which still survive to this day in concealed vaults along the Cyclopia Sub-Sector.
 
-_Source: RT Core Rulebook, p. 126 (described under “Krak”)_
-
-#### Black Crusade
-
-Krak grenades and missiles use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The shaped warheads makes them impractical for anti-personnel work.
-
-_Source: BC Core Rulebook, p. 161_
-
-#### Only War
-
-Krak explosives have powerful concentrated explosives designed to punch holes in armoured targets such as vehicles or bunkers. While stronger than frag explosives, krak detonations do not produce a Blast effect and their more focused explosion makes them less practical for use against people. Krak explosives trigger Righteous Fury against vehicles on a roll of a 9 or a 10.
-
-_Source: OW Core Rulebook, p. 184_
-
-#### Dark Heresy (2nd ed.)
-
-Designed more for armour penetration, these weapons focus their explosion into a concentrated effect that can punch holes in most tanks or bunker walls. Krak weapons gain the Vengeful (9) quality when used against vehicles.
-
-_Source: DH2 Core Rulebook, p. 158_
+_Source: DH2 Enemies Without, p. 53_
 
 ## Legion Frag Grenade
 
@@ -1125,11 +1273,22 @@ An ancient pattern anti-personnel grenade from deep within the Deathwatch vaults
 
 _Source: DW ritesofbattle, p. 138_
 
+## Nail Bomb
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 254 | Thrown | SB×3m | 1d10+1 X | 0 | Blast (2), Unreliable | 1 kg | 20 | Average |
+
+### Description
+
+_No description in source._
+
 ## Photon Flash Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook (as “Photon Flash”) | 132 | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce |
+| DH1 The Inquisitor's Handbook (as “Photon Flash”) | 254 | Thrown | SB×3m | Special | 0 | — | 0.5 kg | 60 | Scarce |
 | RT Core Rulebook (as “Photon Flash”) | 128 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | — | Rare |
 | BC Core Rulebook (as “Photon Flash”) | 160 | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare |
@@ -1178,6 +1337,18 @@ Photon flash explosives detonate like a small star, blinding anyone nearby and b
 
 _Source: OW Core Rulebook, p. 184 (described under “Photon Flash”)_
 
+## Photon Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 51 | Thrown | 3xSB | – | — | Blast (12) | 0.5 kg | Very Rare |
+
+### Description
+
+A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault.
+
+_Source: DH2 Enemies Without, p. 51_
+
 ## Plasma Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1204,12 +1375,20 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
 ## Psyk-Out Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3), Stun | 0.5 kg | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | Extremely Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | Thrown | SBx3m | 1d10 X† | 0 | Blast (3) | 1 kg | 5000 | Very Rare |
+| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3), Stun | 0.5 kg | — | Extremely Rare |
+| DH2 Enemies Beyond | 42 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | — | Extremely Rare |
 
 ### Description
+
+Terrifying to psykers, Psyk-Out grenades are extremely rare and controlled weapons, typically available only to the most fervent and loyal of the Imperium’s servants. Manufactured solely on Holy Terra, Psyk-Out grenades contain minute dust particles which are impregnated with negative psychic energies. The exact manufacture of these items is a secret to all but the highest powers of the Imperium, and the loss or battlefield theft of these weapons has been cause for entire Imperial Guard regiments to be dispatched to ensure they do not fall into the hands of xenos or heretical forces. Any Psyker within the blast radius of a psyk-out grenade when it explodes, or entering the dust field before it dissipates, must make a Very Hard (–30) Willpower Test. Psykers who fail the Test lose 1 Psy Rating for each degree of failure. Psy-Rating lost this way returns at the rate of 1 Psy Rating every six hours. In addition, a Psyker who loses two or more Psy Rating from the Psyk-Out grenade automatically suffers Psychic Phenomena when manifesting a psychic power for 10 rounds minus his Willpower Bonus after being affected by the grenade. The dust from the Psyk-Out grenade lingers in the area of the blast for five rounds after the explosion. Any Psyker who attempts to manifest a psychic power within the area of the blast before the dust has dispersed automatically fails.
+
+_Source: DH1 Daemon Hunter, p. 69_
+
+#### Rogue Trader
 
 A peculiar grenade often used by Witch Finders and Imperial agents tasked with hunting psykers and creatures of the Warp, psyk-out grenades are produced using extremely rare and secret components. On detonation, psyk-out grenades spew forth a cloud of psy-reactive particles that disrupt the invisible bonds between reality and the Warp. Psykers caught in the blast radius of the grenade must make a Difficult (–10) Willpower Test or be Stunned for 1d5+3 Rounds. Daemons and other Warp entities caught in the blast must make Challenging (+0) Willpower Test or suffer 3d10 Energy Damage and be Stunned for 1d5 Rounds.
 
@@ -1217,9 +1396,27 @@ _Source: RT faithandcoin, p. 86_
 
 #### Dark Heresy (2nd ed.)
 
+These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Whenever a character with the Psyker trait suffers a hit from this grenade, enters its smoke, or begins his turn within the smoke, he must make a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If the character fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
+
+_Source: DH2 Enemies Beyond, p. 42_
+
+#### Dark Heresy (2nd ed.)
+
 These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Psykotroke Grenades
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | Thrown | SBx3m | † | † | Blast (3) | 1 kg | 500 | Rare |
+
+### Description
+
+The nerve agent within these grenades is incredibly psychoreactive. The smallest amount can cause hallucinations or even a psychotic breakdown through its mere presence—there is no need to breathe it in. Thus, sealed suits are useless against it. Anyone in the blast radius of the grenade must pass a Hard (–20) Willpower Test or roll on the Hallucinogen Effect Table (see page 137 in the DARK HERESY rulebook). For every degree by which the victim fails the Willpower Test, add a +5 to the Hallucinogen Effect roll.
+
+_Source: DH1 Daemon Hunter, p. 69_
 
 ## Purity Round
 
@@ -1270,6 +1467,18 @@ _Source: BC Tome of Decay, p. 45_
 Difficult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term effects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he suffers damage), he must immediately make a Hard (–20) Toughness test or suffer 2d10 Toughness damage.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Rad Grenades
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 68 | Thrown | SBx3m | 1d10 E | 0 | Blast (2) | 1 kg | 500 | Rare |
+
+### Description
+
+The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only those in the initial blast radius are affected. In addition to the damage dealt by the blast of radiation, a victim hit by the blast must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
+
+_Source: DH1 Daemon Hunter, p. 69_
 
 ## Rad Missile
 
@@ -1479,12 +1688,14 @@ _No description in source._
 
 ## Stun Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT Core Rulebook (as “Stun”) | 128 | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | Scarce |
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | Common |
-| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | Common |
-| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | Common |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Stun”) | 178 | Thrown | SB×3m | special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
+| DH1 The Inquisitor's Handbook (as “Stun”) | 254 | Thrown | SB×3m | Special | 0 | Blast (3) | 0.2 kg | 40 | Scarce |
+| RT Core Rulebook (as “Stun”) | 128 | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | — | Scarce |
+| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | — | Common |
+| OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
+| DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | — | Common |
 
 ### Description
 
@@ -1510,6 +1721,10 @@ Using a combination of loud noise and brilliant light, these grenades can incapa
 
 _Source: DH2 Core Rulebook, p. 159_
 
+### Category notes
+
+**Grenades and Missiles** (DH1 The Inquisitor's Handbook, p. 177): “Throne, that’s a pretty sight. OK, prep for second det on my mark.” st — Lieutenant Mox Travellian, 1 Company th Demolitions Squad, 87 Aubin Grenadiers.
+
 ## Stunner
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1533,6 +1748,21 @@ _Source: RT intothestorm, p. 118_
 Grenades create concentrated fluctuations in the gravitational gradient at the detonation site much in the same way as a Graviton Gun. The area of disorientating gravity acts like a tripwire, dragging infantry prone to the ground and causing severe difficulty in movement. This grenade can only be thrown.
 
 _Source: RT intothestorm, p. 118_
+
+## Tau Photon Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 29 | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
+| RT Twilight Crusade | 114 | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
+
+### Description
+
+Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape. Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
+
+_Source: RT taucharacterguide, p. 29_
+
+Same text in: RT Twilight Crusade p. 114.
 
 ## Tears of the Emperor
 
@@ -1665,3 +1895,15 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) Wrangling Test, a force-fed ‘sploding squig gains Penetration 3.
 
 _Source: RT intothestorm, p. 144_
+
+## “Ironfaith” Incense Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 42 | Thrown | SBx3 | 1d10 X | 0 | Daemonbane, Sanctified, Smoke (3) | 0.5 kg | Rare |
+
+### Description
+
+Filled with vials of blessed waters and purified ashes of Askellon’s saints, these grenades burst open with thick clouds of fragrant incense. For the impure and tainted, the sanctified smoke tears at their unholy forms and burns their wretched souls. Whenever a character suffers a hit from this grenade, enters its smoke, or begins his turn within the smoke, he suffers Energy damage equal to his Corruption bonus or his Daemonic (X) trait (whichever is higher), ignoring armour and Toughness bonus.
+
+_Source: DH2 Enemies Beyond, p. 42_

@@ -3326,8 +3326,8 @@ Underhivers and low-life enforcers often refer to these gloves as the poor man�
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |  |
-| Haywire Rifle | Basic | 10m | 1/–/– | 1d10+3 I | 2* | 6 | 1 Full | - | 5 kg | 400 | Very Rare |
-| Snare Gun | Basic | 30m | 1/–/– | — | 0 | 1 | 1 Full | Snare | 3.5 kg | 100 | Scarce |
+| Haywire Rifle | Basic | 10m | S/–/– | 1d10+3 I | 2* | 6 | 1 Full | - | 5 kg | 400 | Very Rare |
+| Snare Gun | Basic | 30m | S/–/– | — | 0 | 1 | 1 Full | Snare | 3.5 kg | 100 | Scarce |
 
 <!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 

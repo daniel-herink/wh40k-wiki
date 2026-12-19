@@ -3114,7 +3114,7 @@ Ta bl e 3 –2 : Range d We apons
 | **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
 | Astartes Assault Shotgun | Basic | 30m | S/3/5 | 2d10+4 I | 0 | 20 | Full | Reliable, Scatter | 10 | 7 | — |
 | **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
-| Astartes Armoursbane Missile-Launcher | Heavy | 200 | S/–/– | ** | ** | 1 | 2 Full | – | 12 | 15 | — |
+| Astartes Armoursbane Missile-Launcher | Heavy | 200m | S/–/– | ** | ** | 1 | 2 Full | – | 12 | 15 | — |
 | **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |  |
 | Astartes Webber | Basic | 80m | S/–/– | — | 0 | 5 | Full | Blast (5) Snare | 8 | 10 | Distinguished |
 | Atomizer Cannon | Heavy | 50m | S/–/– | 4d10+4 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 | 50 | Famed |
@@ -3305,7 +3305,7 @@ Table 3–4: Melee Weapons
 
 | Name | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|
-| Astartes Executioner Axe | Malee | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 | 25 | Famed |
+| Astartes Executioner Axe | Melee | 2d10+8 E | 6 | Power Field, Unwieldy, Felling (1) | 22 | 25 | Famed |
 | Astartes Power Claymore | Melee | 2d10+6 E | 6 | Power Field, Unwieldy, Devastating (1) | 18 | 15 | Distinguished |
 | Astartes Power Falchion | Melee | 1d10+4 E | 5 | Power Field, Razor Sharp | 7 | 25 | Distinguished |
 | Astartes Power Spear | Melee | 1d10+6 E | 7 | Power Field | 8 | 15 | Distinguished |

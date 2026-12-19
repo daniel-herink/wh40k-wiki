@@ -1422,7 +1422,7 @@
       "Name": "Blackhammer",
       "Class": "Basic",
       "Range": "20m",
-      "RoF": "S–/–",
+      "RoF": "S/–/–",
       "Dam": "2d10 I",
       "Pen": "0",
       "Clip": "1",
@@ -1433,7 +1433,10 @@
       "Availability": "Rare"
      },
      "section": "SP Weapons",
-     "y": 280.0
+     "y": 280.0,
+     "corrected": {
+      "RoF": "S–/–"
+     }
     },
     {
      "cells": {
@@ -7040,7 +7043,7 @@
       "Class": "Basic",
       "Range": "60m",
       "RoF": "S/2/–",
-      "Dam": "1s10+2 E",
+      "Dam": "1d10+2 E",
       "Pen": "0",
       "Clip": "40",
       "Rld": "Full",
@@ -7050,7 +7053,10 @@
       "Availability": "Common"
      },
      "section": "Las Weapons",
-     "y": 154.5
+     "y": 154.5,
+     "corrected": {
+      "Dam": "1s10+2 E"
+     }
     },
     {
      "cells": {
@@ -9246,7 +9252,7 @@
       "Name": "Stub Automatic",
       "Class": "Pistol",
       "Range": "30m",
-      "RoF": "S/3//–",
+      "RoF": "S/3/–",
       "Dam": "1d10+3 I",
       "Pen": "0",
       "Clip": "9",
@@ -9257,7 +9263,10 @@
       "Availability": "Plentiful"
      },
      "section": "Solid Projectile Weapons",
-     "y": 392.5
+     "y": 392.5,
+     "corrected": {
+      "RoF": "S/3//–"
+     }
     },
     {
      "cells": {

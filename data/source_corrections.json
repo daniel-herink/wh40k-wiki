@@ -1,20 +1,164 @@
 [
-  {"slug": "dh2-enemies-without", "page": 49, "name": "Rokkit Launcha", "column": "Range", "printed": "150", "corrected": "150m",
-   "reason": "printing error: unit missing"},
-  {"slug": "dh2-enemies-without", "page": 53, "name": "Guldaniri Bile Projector", "column": "Range", "printed": "60", "corrected": "60m",
-   "reason": "printing error: unit missing"},
-  {"slug": "rt-intothestorm", "page": 114, "name": "Assault Lasgun", "column": "RoF", "printed": "1/–/5", "corrected": "S/–/5",
-   "reason": "printing error: '1' for 'S'"},
-  {"slug": "rt-intothestorm", "page": 114, "name": "Clovis Plasma Gun", "column": "RoF", "printed": "1/3/5", "corrected": "S/3/5",
-   "reason": "printing error: '1' for 'S'"},
-  {"slug": "rt-intothestorm", "page": 114, "name": "Wrath Plasma Pistol", "column": "RoF", "printed": "1/–/–", "corrected": "S/–/–",
-   "reason": "printing error: '1' for 'S'"},
-  {"slug": "rt-intothestorm", "page": 145, "name": "Grabba Stikk", "column": "Range", "printed": "2", "corrected": "2m",
-   "reason": "printing error: unit missing"},
-  {"slug": "rt-intothestorm", "page": 145, "name": "Grotwhip", "column": "Range", "printed": "3", "corrected": "3m",
-   "reason": "printing error: unit missing"},
-  {"slug": "rt-hostileacquisitions", "page": 50, "name": "Retribution", "column": "RoF", "printed": "S–/–", "corrected": "S/–/–",
-   "reason": "printing error: '/' missing"},
-  {"slug": "ow-hammer-of-the-emperor", "page": 120, "name": "Flail", "column": "Dam", "printed": "1d10 I+1", "corrected": "1d10+1 I",
-   "reason": "printing error: damage type printed before the bonus"}
+  {
+    "slug": "dh2-enemies-without",
+    "page": 49,
+    "name": "Rokkit Launcha",
+    "column": "Range",
+    "printed": "150",
+    "corrected": "150m",
+    "reason": "printing error: unit missing"
+  },
+  {
+    "slug": "dh2-enemies-without",
+    "page": 53,
+    "name": "Guldaniri Bile Projector",
+    "column": "Range",
+    "printed": "60",
+    "corrected": "60m",
+    "reason": "printing error: unit missing"
+  },
+  {
+    "slug": "rt-intothestorm",
+    "page": 114,
+    "name": "Assault Lasgun",
+    "column": "RoF",
+    "printed": "1/–/5",
+    "corrected": "S/–/5",
+    "reason": "printing error: '1' for 'S'"
+  },
+  {
+    "slug": "rt-intothestorm",
+    "page": 114,
+    "name": "Clovis Plasma Gun",
+    "column": "RoF",
+    "printed": "1/3/5",
+    "corrected": "S/3/5",
+    "reason": "printing error: '1' for 'S'"
+  },
+  {
+    "slug": "rt-intothestorm",
+    "page": 114,
+    "name": "Wrath Plasma Pistol",
+    "column": "RoF",
+    "printed": "1/–/–",
+    "corrected": "S/–/–",
+    "reason": "printing error: '1' for 'S'"
+  },
+  {
+    "slug": "rt-intothestorm",
+    "page": 145,
+    "name": "Grabba Stikk",
+    "column": "Range",
+    "printed": "2",
+    "corrected": "2m",
+    "reason": "printing error: unit missing"
+  },
+  {
+    "slug": "rt-intothestorm",
+    "page": 145,
+    "name": "Grotwhip",
+    "column": "Range",
+    "printed": "3",
+    "corrected": "3m",
+    "reason": "printing error: unit missing"
+  },
+  {
+    "slug": "rt-hostileacquisitions",
+    "page": 50,
+    "name": "Retribution",
+    "column": "RoF",
+    "printed": "S–/–",
+    "corrected": "S/–/–",
+    "reason": "printing error: '/' missing"
+  },
+  {
+    "slug": "ow-hammer-of-the-emperor",
+    "page": 120,
+    "name": "Flail",
+    "column": "Dam",
+    "printed": "1d10 I+1",
+    "corrected": "1d10+1 I",
+    "reason": "printing error: damage type printed before the bonus"
+  },
+  {
+    "slug": "dh1-the-inquisitor-s-handbook",
+    "page": 122,
+    "name": "Blackhammer",
+    "column": "RoF",
+    "printed": "S–/–",
+    "corrected": "S/–/–",
+    "reason": "printing error: first slash missing"
+  },
+  {
+    "slug": "dh1-the-inquisitor-s-handbook",
+    "page": 252,
+    "name": "Las Carbine",
+    "column": "Dam",
+    "printed": "1s10+2 E",
+    "corrected": "1d10+2 E",
+    "reason": "printing error: 's' for 'd' in the dice"
+  },
+  {
+    "slug": "dh1-the-inquisitor-s-handbook",
+    "page": 254,
+    "name": "Stub Automatic",
+    "column": "RoF",
+    "printed": "S/3//–",
+    "corrected": "S/3/–",
+    "reason": "printing error: doubled slash"
+  },
+  {
+    "slug": "dh1-the-radical-s-handbook",
+    "page": 153,
+    "name": "Haywire Rifle",
+    "column": "RoF",
+    "printed": "1/–/–",
+    "corrected": "S/–/–",
+    "reason": "printing error: '1' for 'S' (single shot)"
+  },
+  {
+    "slug": "dh1-the-radical-s-handbook",
+    "page": 153,
+    "name": "Snare Gun",
+    "column": "RoF",
+    "printed": "1/–/–",
+    "corrected": "S/–/–",
+    "reason": "printing error: '1' for 'S' (single shot)"
+  },
+  {
+    "slug": "dw-living-errata-v1-1",
+    "page": 13,
+    "name": "Astartes Armoursbane Missile-Launcher",
+    "column": "Range",
+    "printed": "200",
+    "corrected": "200m",
+    "reason": "printing error: unit missing"
+  },
+  {
+    "slug": "dw-ritesofbattle",
+    "page": 142,
+    "name": "Astartes Armoursbane Missile-Launcher",
+    "column": "Range",
+    "printed": "200",
+    "corrected": "200m",
+    "reason": "printing error: unit missing"
+  },
+  {
+    "slug": "dw-living-errata-v1-1",
+    "page": 14,
+    "name": "Astartes Executioner Axe",
+    "column": "Class",
+    "printed": "Malee",
+    "corrected": "Melee",
+    "reason": "printing error: misspelled class"
+  },
+  {
+    "slug": "dw-ritesofbattle",
+    "page": 148,
+    "name": "Astartes Executioner Axe",
+    "column": "Class",
+    "printed": "Malee",
+    "corrected": "Melee",
+    "reason": "printing error: misspelled class"
+  }
 ]

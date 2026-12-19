@@ -4173,7 +4173,7 @@ mechanically simple weapon to defend against Hive Volg’s many treacherous form
 | **SP Weapons** |  |  |  |  |  |  |  |  |  |  |  |
 | Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable | 8.5kg | 100 | Average |
 | Armsman-10 | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — | 1.5kg | 50 | Plentiful |
-| Blackhammer | Basic | 20m | S–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter | 4.7kg | 250 | Rare |
+| Blackhammer | Basic | 20m | S/–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter | 4.7kg | 250 | Rare |
 | Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate | 2.5kg | 200 | Scarce |
 | VI Crank Cannon | Heavy | 70m | –/–/5 | 1d10+5 I | 0 | 100 | 3 Full | Unreliable | 38kg | 500 | Average |
 | Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — | 3.6kg | 115 | Average |
@@ -8755,7 +8755,7 @@ This appendix collects and presents all the statistics for weaponry described in
 | Fury | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5kg | 100 | Scarce |
 | Hellgun | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
 | Hellpistol | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
-| Las Carbine | Basic | 60m | S/2/– | 1s10+2 E | 0 | 40 | Full | Reliable | 3kg | 75 | Common |
+| Las Carbine | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3kg | 75 | Common |
 | Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4kg | 75 | Common |
 | Laslock | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4kg | 40 | Plentiful |
 | Laspistol | Pistol | 60m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common |
@@ -8915,7 +8915,7 @@ Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast
 | Scalptaker | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 2kg | 40 | Plentiful |
 | Shotgun Pistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, Scatter | 1kg | 60 | Average |
 | Stormchild | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
-| Stub Automatic | Pistol | 30m | S/3//– | 1d10+3 I | 0 | 9 | Full | — | 1.5kg | 50 | Plentiful |
+| Stub Automatic | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5kg | 50 | Plentiful |
 | Stub Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1kg | 40 | Plentiful |
 | Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — | 2.3kg | 70 | Common |
 
