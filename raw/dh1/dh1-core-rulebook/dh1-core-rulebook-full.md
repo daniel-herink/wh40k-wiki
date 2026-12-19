@@ -7349,12 +7349,6 @@ Table 5-14: Drugs and Consumables
 | Spook† | — | 395 | Rare |
 | Stimm† | — | 20 | Average |
 
-† Frenzon (Drug)
-
-† A generic name for a variety of combat drugs most often used
-
-† within penal legion units. Once administered, the subject
-
 † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/
 
 † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ alcohol and lho-sticks.

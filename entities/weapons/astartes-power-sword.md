@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+6 E | 6 | a Full Action to attack with both weapons, but Balanced, Power Field | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 1d10+6 E | 6 | Balanced, Power Field | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 kg | 20 | Respected |
 
 ## Description

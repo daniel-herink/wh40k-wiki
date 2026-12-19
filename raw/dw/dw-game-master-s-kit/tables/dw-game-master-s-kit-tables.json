@@ -20,7 +20,7 @@
       "Class": "Melee",
       "Dam": "1d10+3 R",
       "Pen": "4",
-      "Special": "An unmodified roll of 96–00 weapon Jams. Full Multiple Hits Table (page 239), or can be allocated to another target within Action and BS Test to clear. Semi- and Full Auto Balanced, Tearing 2m. Result of 94–00 on BS test indicates weapon has Jammed. Fire Jams on a 94–00."
+      "Special": "Balanced, Tearing"
      },
      "section": "Chain Weapons",
      "y": 86.0
@@ -28,8 +28,8 @@
     {
      "cells": {
       "Name": "Astartes Chainfist",
-      "Class": "Mounted 2d10 E",
-      "Dam": "",
+      "Class": "Mounted",
+      "Dam": "2d10 E",
       "Pen": "10",
       "Special": "Power Field, Tearing"
      },
@@ -42,7 +42,7 @@
       "Class": "Melee",
       "Dam": "1d10+6 E",
       "Pen": "8",
-      "Special": "+20 BS, for every degree of success gain another hit, as indicated on Power Field, Special, Tearing Only one-handed weapons. Either make a single"
+      "Special": "Power Field, Special, Tearing"
      },
      "section": "Power Weapons",
      "y": 124.0
@@ -53,7 +53,7 @@
       "Class": "Melee",
       "Dam": "1d10+8 E",
       "Pen": "6",
-      "Special": "Multiple Hits Table (page 239), or can be allocated to another target within Power Field, Unbalanced attack with either weapon (–20 for off-hand), or if"
+      "Special": "Power Field, Unbalanced"
      },
      "section": "Power Weapons",
      "y": 136.5
@@ -64,7 +64,7 @@
       "Class": "Melee",
       "Dam": "2d10 E†",
       "Pen": "9",
-      "Special": "2m. Result of 94–00 on BS Test indicates weapon has Jammed. Power Field, Unwieldy you have the Two Weapon Wielder Talent, spend"
+      "Special": "Power Field, Unwieldy"
      },
      "section": "Power Weapons",
      "y": 148.0
@@ -75,7 +75,7 @@
       "Class": "Melee",
       "Dam": "1d10+6 E",
       "Pen": "6",
-      "Special": "a Full Action to attack with both weapons, but Balanced, Power Field"
+      "Special": "Balanced, Power Field"
      },
      "section": "Power Weapons",
      "y": 161.0
@@ -86,7 +86,7 @@
       "Class": "Melee",
       "Dam": "2d10+5 E",
       "Pen": "8",
-      "Special": "at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing Talent). If shooting with a gun in each hand, your Unwieldy"
+      "Special": "Power Field, Concussive, Unwieldy"
      },
      "section": "Power Weapons",
      "y": 178.5
@@ -97,7 +97,7 @@
       "Class": "Melee",
       "Dam": "2d10+6 E",
       "Pen": "6",
-      "Special": "and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or become Pinned. Overwatch may be maintained up to your WP Bonus in"
+      "Special": "Power Field, Unbalanced"
      },
      "section": "Power Weapons",
      "y": 202.5
@@ -108,7 +108,7 @@
       "Class": "Melee",
       "Dam": "1d10+2 R",
       "Pen": "2",
-      "Special": "the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to –"
+      "Special": "–"
      },
      "section": "Power Weapons",
      "y": 257.0
@@ -119,7 +119,7 @@
       "Class": "Melee",
       "Dam": "1d10+3 R",
       "Pen": "2",
-      "Special": "avoid being hit. Balanced Suppressive Fire"
+      "Special": "Balanced"
      },
      "section": "Power Weapons",
      "y": 268.5
@@ -130,7 +130,7 @@
       "Class": "Melee",
       "Dam": "2d10+2 R",
       "Pen": "2",
-      "Special": "Unbalanced You can suppress an area 45-degrees from your facing and up to half the"
+      "Special": "Unbalanced"
      },
      "section": "Power Weapons",
      "y": 282.5
@@ -141,9 +141,9 @@
       "Class": "Melee",
       "Dam": "1d10+1 I",
       "Pen": "0",
-      "Special": "WS to hit, inflicts 1d5–3 I+SB. Armour Points Willpower Test or become Pinned. Make a Hard (–20) Ballistic Skill Test to Balanced, Special count as double. In addition, inflicting damage"
+      "Special": "Balanced, Special"
      },
-     "section": "Power Weapons",
+     "section": "Force Weapons",
      "y": 307.5
     },
     {
@@ -152,9 +152,9 @@
       "Class": "Melee",
       "Dam": "1d10+2 R",
       "Pen": "2",
-      "Special": "Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on"
+      "Special": "Balanced, Special"
      },
-     "section": "Power Weapons",
+     "section": "Force Weapons",
      "y": 319.5
     },
     {
@@ -163,7 +163,7 @@
       "Class": "Melee",
       "Dam": "1d10 I",
       "Pen": "0",
-      "Special": "Bonus also inflicts 1 level of Fatigue. BS test indicates weapon has Jammed. Primitive"
+      "Special": "Primitive"
      },
      "section": "Other Melee Weapons",
      "y": 345.0
@@ -174,7 +174,7 @@
       "Class": "Melee",
       "Dam": "1d10–2 I",
       "Pen": "0",
-      "Special": "Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep"
+      "Special": "Primitive, Unbalanced"
      },
      "section": "Other Melee Weapons",
      "y": 357.5
@@ -189,69 +189,41 @@
    ],
    "y": 60.0,
    "footnotes": [
-    "† Full Automatic Weapons",
-    "† Using Weapons without Talent",
-    "†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes",
+    "†† Only Techmarines are entrusted with this weapon.",
     "††† See Page 170 for description"
    ],
    "zone": {
     "x0": 1239.4,
-    "x1": 2126.7,
+    "x1": 1600,
     "baselines": [
      60.0,
-     65.5,
      73.5,
-     75.0,
-     76.5,
      86.0,
-     88.0,
      98.5,
      111.5,
-     122.0,
      124.0,
-     125.5,
-     133.0,
      136.5,
-     144.0,
      146.5,
      148.0,
-     159.5,
      161.0,
-     171.0,
      172.5,
      178.5,
-     180.0,
-     182.5,
      184.0,
-     191.0,
      196.5,
      202.5,
      205.0,
      207.0,
-     213.5,
-     224.5,
-     236.0,
-     242.5,
-     253.5,
      257.0,
-     265.0,
      266.5,
      268.5,
      279.0,
      282.5,
-     302.5,
-     305.0,
+     294.0,
      307.5,
-     313.5,
      319.5,
-     325.0,
-     327.5,
      332.5,
-     336.5,
-     338.5,
      345.0,
-     357.5,
-     374.5
+     357.5
     ]
    }
   },
@@ -352,12 +324,6 @@
     2344.0
    ],
    "y": 60.0,
-   "footnotes": [
-    "† Full Automatic Weapons",
-    "† Using Weapons without Talent",
-    "†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes",
-    "††† See Page 170 for description"
-   ],
    "zone": {
     "x0": 2122.7,
     "x1": 2415.1,

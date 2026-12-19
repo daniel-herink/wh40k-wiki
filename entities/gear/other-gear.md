@@ -858,9 +858,7 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)
 
 ### Table notes
 
-- † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
-- † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)
-- † Clothing and Adornment may have any appropriate Availability. almost as well as in daylight with them. Characters wearing (RT Core Rulebook, p. 141)
+- † Clothing and Adornment may have any appropriate Availability. (RT Core Rulebook, p. 141)
 
 ## Combat Gun 2,000 (+weapons)
 

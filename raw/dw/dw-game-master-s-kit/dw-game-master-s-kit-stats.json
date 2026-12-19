@@ -1,8 +1,8 @@
 {
  "slug": "dw-game-master-s-kit",
  "pages": 34,
- "chars": 149692,
- "avg_chars": 4402,
+ "chars": 149422,
+ "avg_chars": 4394,
  "empty_pages": [
   1,
   33
@@ -11,7 +11,7 @@
  "glyphs": 147165,
  "dup_dropped": 0,
  "rotated_dropped": 428,
- "table_dropped": 2991,
+ "table_dropped": 1188,
  "running_dropped": 30,
  "drop_caps": 8,
  "tables_rendered": 2,

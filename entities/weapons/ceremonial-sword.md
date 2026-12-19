@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+3 R | 2 | avoid being hit. Balanced Suppressive Fire | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 1d10+3 R | 2 | Balanced | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10+3 R | 2 | Balanced | 5 kg | 3††† | — |
 
 ## Description

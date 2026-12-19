@@ -1148,29 +1148,26 @@ Weapon Jams
 | Name | Class | Dam | Pen | Special |
 |---|---|---|---|---|
 | **Chain Weapons** |  |  |  |  |
-| Astartes Chainsword | Melee | 1d10+3 R | 4 | An unmodified roll of 96–00 weapon Jams. Full Multiple Hits Table (page 239), or can be allocated to another target within Action and BS Test to clear. Semi- and Full Auto Balanced, Tearing 2m. Result of 94–00 on BS test indicates weapon has Jammed. Fire Jams on a 94–00. |
+| Astartes Chainsword | Melee | 1d10+3 R | 4 | Balanced, Tearing |
 | **Power Weapons** |  |  |  |  |
-| Astartes Chainfist | Mounted 2d10 E |  | 10 | Power Field, Tearing |
-| Astartes Lightning Claw | Melee | 1d10+6 E | 8 | +20 BS, for every degree of success gain another hit, as indicated on Power Field, Special, Tearing Only one-handed weapons. Either make a single |
-| Astartes Power Axe | Melee | 1d10+8 E | 6 | Multiple Hits Table (page 239), or can be allocated to another target within Power Field, Unbalanced attack with either weapon (–20 for off-hand), or if |
-| Astartes Power Fist | Melee | 2d10 E† | 9 | 2m. Result of 94–00 on BS Test indicates weapon has Jammed. Power Field, Unwieldy you have the Two Weapon Wielder Talent, spend |
-| Astartes Power Sword | Melee | 1d10+6 E | 6 | a Full Action to attack with both weapons, but Balanced, Power Field |
-| Astartes Thunder Hammer | Melee | 2d10+5 E | 8 | at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing Talent). If shooting with a gun in each hand, your Unwieldy |
-| Omnissian Axe (Astartes-Pattern)†† | Melee | 2d10+6 E | 6 | and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or become Pinned. Overwatch may be maintained up to your WP Bonus in |
-| Astartes Combat Knife | Melee | 1d10+2 R | 2 | the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to – |
-| Ceremonial Sword††† | Melee | 1d10+3 R | 2 | avoid being hit. Balanced Suppressive Fire |
-| Sacris Claymore††† | Melee | 2d10+2 R | 2 | Unbalanced You can suppress an area 45-degrees from your facing and up to half the |
-| Astartes Force Staff | Melee | 1d10+1 I | 0 | WS to hit, inflicts 1d5–3 I+SB. Armour Points Willpower Test or become Pinned. Make a Hard (–20) Ballistic Skill Test to Balanced, Special count as double. In addition, inflicting damage |
-| Astartes Force Sword | Melee | 1d10+2 R | 2 | Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on |
+| Astartes Chainfist | Mounted | 2d10 E | 10 | Power Field, Tearing |
+| Astartes Lightning Claw | Melee | 1d10+6 E | 8 | Power Field, Special, Tearing |
+| Astartes Power Axe | Melee | 1d10+8 E | 6 | Power Field, Unbalanced |
+| Astartes Power Fist | Melee | 2d10 E† | 9 | Power Field, Unwieldy |
+| Astartes Power Sword | Melee | 1d10+6 E | 6 | Balanced, Power Field |
+| Astartes Thunder Hammer | Melee | 2d10+5 E | 8 | Power Field, Concussive, Unwieldy |
+| Omnissian Axe (Astartes-Pattern)†† | Melee | 2d10+6 E | 6 | Power Field, Unbalanced |
+| Astartes Combat Knife | Melee | 1d10+2 R | 2 | – |
+| Ceremonial Sword††† | Melee | 1d10+3 R | 2 | Balanced |
+| Sacris Claymore††† | Melee | 2d10+2 R | 2 | Unbalanced |
+| **Force Weapons** |  |  |  |  |
+| Astartes Force Staff | Melee | 1d10+1 I | 0 | Balanced, Special |
+| Astartes Force Sword | Melee | 1d10+2 R | 2 | Balanced, Special |
 | **Other Melee Weapons** |  |  |  |  |
-| Primitive Weapons | Melee | 1d10 I | 0 | Bonus also inflicts 1 level of Fatigue. BS test indicates weapon has Jammed. Primitive |
-| Improvised | Melee | 1d10–2 I | 0 | Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep |
+| Primitive Weapons | Melee | 1d10 I | 0 | Primitive |
+| Improvised | Melee | 1d10–2 I | 0 | Primitive, Unbalanced |
 
-† Full Automatic Weapons
-
-† Using Weapons without Talent
-
-†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes
+†† Only Techmarines are entrusted with this weapon.
 
 ††† See Page 170 for description
 
@@ -1188,27 +1185,23 @@ Weapon Jams
 | Masking Screen | – | – |
 | Flak Armour | All | 4 |
 
-† Full Automatic Weapons
-
-† Using Weapons without Talent
-
-†† Only Techmarines are entrusted with this weapon. –20 penalty when using a weapon without Hordes
-
-††† See Page 170 for description
-
 †
 
-+10 BS, for every 2 degrees of success gain another hit, as indicated on
++10 BS, for every 2 degrees of success gain another hit, as indicated on Multiple Hits Table (page 239), or can be allocated to another target within 2m. Result of 94–00 on BS test indicates weapon has Jammed.
+
+An unmodified roll of 96–00 weapon Jams. Full Action and BS Test to clear. Semi- and Full Auto Fire Jams on a 94–00.
 
 ### Full Automatic Weapons
 
 Two-Weapon Fighting
 
-targets must be within 10m of each other.
++20 BS, for every degree of success gain another hit, as indicated on Multiple Hits Table (page 239), or can be allocated to another target within 2m. Result of 94–00 on BS Test indicates weapon has Jammed.
+
+Only one-handed weapons. Either make a single attack with either weapon (–20 for off-hand), or if you have the Two Weapon Wielder Talent, spend a Full Action to attack with both weapons, but at –20 to each (drops to –10 with Ambidextrous Talent). If shooting with a gun in each hand, your targets must be within 10m of each other.
 
 ### Overwatch
 
-hours, or until the Full Burst Action has been used.
+You take a Full Action to establish a kill zone 45-degrees from your facing and up to the Range of the weapon. You may spend subsequent Turns waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or become Pinned. Overwatch may be maintained up to your WP Bonus in hours, or until the Full Burst Action has been used.
 
 † Artificer armour is not available on a per-mission basis; it must be obtained as Signature Gear.
 
@@ -1218,19 +1211,23 @@ Using Weapons without Talent
 
 Hordes
 
-–20 penalty when using a weapon without
+–20 penalty when using a weapon without the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to avoid being hit.
 
 †† Only Techmarines are entrusted with this weapon.
 
-raditional Weapons Force Weapons
+raditional Weapons
 
 #### Attacking a Horde
 
+### Suppressive Fire
+
 A character can damage a Horde by shooting it with ranged weapons or attacking it in melee. These attacks are treated as if they are against a single creature even though they may represent mowing down ranks of enemies or scything through many foes.
 
-Range of the weapon. Targets within this area must make a Hard (–20) determine if anyone in area has been hit, GM assigns hit to random target.
+You can suppress an area 45-degrees from your facing and up to half the Range of the weapon. Targets within this area must make a Hard (–20) Willpower Test or become Pinned. Make a Hard (–20) Ballistic Skill Test to determine if anyone in area has been hit, GM assigns hit to random target. An extra hit is scored for every 2 degrees of success. Result of 94–00 on BS test indicates weapon has Jammed.
 
 Unarmed Combat
+
+WS to hit, inflicts 1d5–3 I+SB. Armour Points count as double. In addition, inflicting damage greater than or equal to your target’s Toughness Bonus also inflicts 1 level of Fatigue.
 
 Characters must still roll to hit a Horde, but the appropriate size bonus should apply to these tests based on the Horde’s Magnitude.
 
@@ -1240,7 +1237,7 @@ Weapons that can fire on full, or semi-auto will cause additional hits. These hi
 
 ††† See Page 170 for description Note: Characters using melee weapons add their SB to the Damage they inflict.
 
-cover between them and the shooter. Test Willpower to recover at the end of the Turn, +30 if not shot at. If engaged in melee, automatically escape.
+Pinned targets have Half Action only and suffer –20 BS and must keep cover between them and the shooter. Test Willpower to recover at the end of the Turn, +30 if not shot at. If engaged in melee, automatically escape.
 
 ### Damage
 

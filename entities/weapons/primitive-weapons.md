@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10 I | 0 | Bonus also inflicts 1 level of Fatigue. BS test indicates weapon has Jammed. Primitive | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 1d10 I | 0 | Primitive | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10 I | 0 | Primitive | – | N/A | – |
 
 ## Description

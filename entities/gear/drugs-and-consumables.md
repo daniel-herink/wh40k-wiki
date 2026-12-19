@@ -164,9 +164,6 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Attention Spanner
@@ -367,9 +364,6 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Deadfall
@@ -497,11 +491,8 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
-- † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+- † Drug is Addictive (DH2 Core Rulebook, p. 174)
 
 ## Geist
 
@@ -706,9 +697,6 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Liquid Agony
@@ -818,11 +806,8 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
-- † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+- † Drug is Addictive (DH2 Core Rulebook, p. 174)
 
 ## Phetamote
 
@@ -888,9 +873,6 @@ _Source: DH2 Core Rulebook, p. 174_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
 
 ## Recaf
@@ -1107,11 +1089,8 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
-- † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+- † Drug is Addictive (DH2 Core Rulebook, p. 174)
 
 ## Soul Echo
 
@@ -1170,11 +1149,8 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
-- † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+- † Drug is Addictive (DH2 Core Rulebook, p. 174)
 
 ## Spur
 
@@ -1213,11 +1189,8 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ### Table notes
 
-- † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
-- † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
-- † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ (DH1 Core Rulebook, p. 149)
-- † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+- † Drug is Addictive (DH2 Core Rulebook, p. 174)
 
 ## Sweep
 

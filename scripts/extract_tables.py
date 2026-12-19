@@ -394,6 +394,12 @@ def repair(cells):
         m = re.match(r"^(.*?)\s+(Melee|Thrown|Pistol|Basic)\s+or$", cells["Name"])
         if m and re.fullmatch(r"(Melee|Thrown)?", cells["Class"]):
             cells["Name"], cells["Class"] = m.group(1), f"{m.group(2)} or {cells['Class'] or 'Thrown'}"
+    # Class | Dam: "Mounted 2d10 E" with Dam empty (DW GM Kit p34 Astartes Chainfist; melee table has no Range)
+    if "Class" in cells and "Dam" in cells and not cells["Dam"]:
+        m = re.match(r"^((?:Melee|Thrown|Pistol|Basic|Heavy|Mounted)[†‡*]*)\s+(\d*d\d+(?:\s*[+–-]\s*\d+)?\s*[IREX][†‡*]*)$",
+                     cells["Class"])
+        if m:
+            cells["Class"], cells["Dam"] = m.group(1), m.group(2)
     # a Dam-shaped value sitting in RoF while Dam is empty, and Class|Range|RoF glued in Class
     # ("Thrown SB×3m S/–/–" + "" + "1d10+3 E" + "", DH1 Inquisitor's Handbook p254 grenades): shift Dam first
     if ("RoF" in cells and "Dam" in cells and not cells["Dam"] and "Range" in cells and not cells["Range"]
@@ -876,6 +882,26 @@ def extract_page_tables(page, page_no):
                 active.append(ActiveTable(cols, t, right, section=pending_section, left_cut=left_cut))
             for k in range(len(active) - 1):   # two-up: each sub-table ends where the next begins
                 active[k].right = active[k + 1].cols[0][0] - 4
+            # a trailing Special column must stop at a text column that runs beside it: on a landscape
+            # reference sheet (DW GM Kit p34) the "Weapon Jams" sidebar and the "Overwatch" column start 150 and
+            # 390pt right of Special's header, inside the region up to the next table, and their lines were
+            # read as Special text. Special wraps start at the column's own x; a left edge that recurs on 4+
+            # lines below the header, well right of the Special header, is another column.
+            for a in active:
+                if a.cols[-1][1] != "Special":
+                    continue
+                sx = a.cols[-1][0]
+                starts: dict[int, int] = {}
+                for y_, gs in rows:
+                    if not (y < y_ <= y + 320):
+                        continue
+                    for cx0, *_ in cells_of(gs):
+                        if not (sx + 60 < cx0 < a.right):
+                            continue
+                        starts[int(cx0)] = starts.get(int(cx0), 0) + 1
+                foreign = [x for x in starts if sum(n for x2, n in starts.items() if abs(x2 - x) <= 2) >= 4]
+                if foreign:
+                    a.right = min(a.right, min(foreign) - 4)
             pending_section, pending_y = None, None
             continue
         if not active:
@@ -890,9 +916,16 @@ def extract_page_tables(page, page_no):
             # together they are one footnote; the mark is not part of the row above (it used to be glued onto it:
             # "Ork Choppa††", "Widower†" - checked against the PDF, those names carry no mark).
             mark, footnote_mark = footnote_mark, None
-            if not FOOTNOTE_RE.match(line) and words[0][0] <= active[0].cols[0][0] + 12 and len(words) >= 2:
+            # only the part of the line inside the table's columns: on a landscape reference sheet the same
+            # baseline carries other columns' text (DW GM Kit p34 "† Full Automatic Weapons", "†† Hordes")
+            a0 = active[0]
+            inside = [w for w in words if a0.cols[0][0] - 8 <= w[0] <= a0.right]
+            sub = " ".join(w[2] for w in inside)
+            if inside and not FOOTNOTE_RE.match(sub) and inside[0][0] <= a0.cols[0][0] + 12 and len(inside) >= 2:
                 for a in active:
-                    a.table.setdefault("footnotes", []).append(f"{mark} {line}")
+                    mine = " ".join(w[2] for w in words if a.cols[0][0] - 8 <= w[0] <= a.right)
+                    if a is a0 or (mine and mine == sub):
+                        a.table.setdefault("footnotes", []).append(f"{mark} {sub}")
                 continue
         if re.fullmatch(r"[†‡*]+", line.strip()) and len(words) == 1 and \
                 abs(words[0][0] - active[0].cols[0][0]) <= 8 and active[0].raw:
@@ -905,7 +938,10 @@ def extract_page_tables(page, page_no):
             any(w[0] >= active[0].cols[1][0] - 4 and w[0] < active[0].cols[2][0] for w in words)
         if FOOTNOTE_RE.match(line) and not re.fullmatch(r"[†‡*\s]+", line) and not starts_row:
             for a in active:
-                a.table.setdefault("footnotes", []).append(line)
+                sub = " ".join(w[2] for w in words if a.cols[0][0] - 8 <= w[0] <= a.right)
+                # a page-wide line is cut to each table's span; a table with no footnote text there gets none
+                if sub and FOOTNOTE_RE.match(sub) and not re.fullmatch(r"[†‡*\s]+", sub):
+                    a.table.setdefault("footnotes", []).append(sub)
             continue
         # left the table: text starting far left of the Name column, or a large vertical gap
         if words[0][0] < active[0].cols[0][0] - 15 or (active[0].last_y is not None and y - active[0].last_y > 40):

@@ -107,7 +107,7 @@
    "name": "Astartes Force Staff",
    "kind": "weapon-melee",
    "table_page": 34,
-   "section": "Power Weapons",
+   "section": "Force Weapons",
    "match": null
   },
   {
@@ -116,7 +116,7 @@
    "name": "Astartes Force Sword",
    "kind": "weapon-melee",
    "table_page": 34,
-   "section": "Power Weapons",
+   "section": "Force Weapons",
    "match": null
   },
   {

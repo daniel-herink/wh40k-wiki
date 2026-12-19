@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req |
 |---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+6 E | 8 | +20 BS, for every degree of success gain another hit, as indicated on Power Field, Special, Tearing Only one-handed weapons. Either make a single | — | — |
+| DW Game Master's Kit | 34 | Melee | 1d10+6 E | 8 | Power Field, Special, Tearing | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10+6 E | 8 | Power Field, Proven (4) | 30 kg | 30/45 Distinguished |
 
 ## Description

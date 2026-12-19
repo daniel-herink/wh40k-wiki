@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 2d10+2 R | 2 | Unbalanced You can suppress an area 45-degrees from your facing and up to half the | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 2d10+2 R | 2 | Unbalanced | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 2d10+2 R | 2 | Unbalanced | 10 kg | 3††† | – |
 
 ## Description

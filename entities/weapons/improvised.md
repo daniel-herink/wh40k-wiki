@@ -26,7 +26,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
 | RT Core Rulebook | 132 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
-| DW Game Master's Kit | 34 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep | — | — | — | — | — |
+| DW Game Master's Kit | 34 | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — | — | — |
 | BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Unbalanced | Varies Plentiful | — | — | — | — |
 | OW Core Rulebook | 186 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |
 | OW Game Master's Kit | 39 | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced | — | — | — | — | — |

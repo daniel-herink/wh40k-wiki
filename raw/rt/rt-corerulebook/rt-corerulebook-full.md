@@ -4143,11 +4143,7 @@ Table 5–13: Gear
 | Void Suit | 8 kg | Plentiful |
 | Void Suit (Selenite-pattern) | 25 kg | Scarce |
 
-† Challenging (+0) Toughness Test or suffer a fatigue level
-
-† The cloak grants the user a +30 bonus to Concealment
-
-† Clothing and Adornment may have any appropriate Availability. almost as well as in daylight with them. Characters wearing
+† Clothing and Adornment may have any appropriate Availability.
 
 †
 

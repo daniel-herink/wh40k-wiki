@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+8 E | 6 | Multiple Hits Table (page 239), or can be allocated to another target within Power Field, Unbalanced attack with either weapon (–20 for off-hand), or if | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 1d10+8 E | 6 | Power Field, Unbalanced | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10+8 E | 7 | Power Field, Unbalanced | 10 kg | 20 | Respected |
 
 ## Description

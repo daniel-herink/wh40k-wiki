@@ -6052,7 +6052,7 @@ De-tox can negate most of the dangerous effects of other drugs or toxins. A dose
 | Stimm† | — | Average |
 | Tranq | 1 kg | Abundant |
 
-† Drug is Addictive Holy lubricating oils that have received the blessings of the
+† Drug is Addictive
 
 † Drug is Addictive
 
@@ -6334,8 +6334,6 @@ These proximity alarms set offa piercing wail when they detect intruders. Scream
 | Stummer | 2 kg | Average |
 | Vox-caster | 4 kg | Scarce |
 | Writing Kit | 2 kg | Plentiful |
-
-Note that some can, at the GM’s discretion, increase or decrease
 
 #### signal Jammer
 

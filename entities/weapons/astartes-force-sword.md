@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10+2 R | 2 | Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 1d10+2 R | 2 | Balanced, Special | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10+2 R | 2 | Balanced, Special | 5 kg | 25 | Respected |
 
 ## Description

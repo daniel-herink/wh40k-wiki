@@ -9,7 +9,7 @@ tags: [weapon, line-dw, no-description]
 sources:
   - "dw/dw-game-master-s-kit p34"
   - "dw/dw-living-errata-v1-1 p11"
-class: ["Mounted", "Mounted 2d10 E"]
+class: ["Mounted"]
 ---
 
 # Astartes Chainfist
@@ -18,7 +18,7 @@ class: ["Mounted", "Mounted 2d10 E"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Mounted 2d10 E | — | 10 | Power Field, Tearing | — | — | — |
+| DW Game Master's Kit | 34 | Mounted | 2d10 E | 10 | Power Field, Tearing | — | — | — |
 | DW Living Errata v1-1 | 11 | Mounted | 2d10 E† | 10 | Power Field, Tearing, Unwieldy | 48 kg | 40 | Famed |
 
 ## Description
