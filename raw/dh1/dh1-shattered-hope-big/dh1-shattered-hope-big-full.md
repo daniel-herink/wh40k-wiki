@@ -21,9 +21,9 @@ body_font_size: 9.0
 
 ## Shattered Hope
 
-### “Fear not death; the God-Emperor watches you”. I
+### “Fear not death; the God-Emperor watches you”.
 
-n February 2008, the Dark Heresy roleplaying game will be born in a hail of bolter fire and the cleansing pyres of the unclean. For the first time, the worlds of the tumultuous 41st Millennium will be made available for pen and paper roleplaying, where you can take up your force sword, strap on your bolter, and root out heretics, burn mutants with the liquid death of your flamer, and battle xenos as they seek to contaminate the worlds of mankind with their foul views and fouler natures. With so much in need of killing in this dark and grim future, there’s no reason to wait, and with this special preview, you have a taste of the darkness arrayed against you and a chance to do your part to keep the sprawling Imperium safe against its many and varied enemies. So take up your laspistol, make ready your chainsword, and say a quick prayer to the God-Emperor, for in the 41st Millennium, there is only war….
+In February 2008, the Dark Heresy roleplaying game will be born in a hail of bolter fire and the cleansing pyres of the unclean. For the first time, the worlds of the tumultuous 41st Millennium will be made available for pen and paper roleplaying, where you can take up your force sword, strap on your bolter, and root out heretics, burn mutants with the liquid death of your flamer, and battle xenos as they seek to contaminate the worlds of mankind with their foul views and fouler natures. With so much in need of killing in this dark and grim future, there’s no reason to wait, and with this special preview, you have a taste of the darkness arrayed against you and a chance to do your part to keep the sprawling Imperium safe against its many and varied enemies. So take up your laspistol, make ready your chainsword, and say a quick prayer to the God-Emperor, for in the 41st Millennium, there is only war….
 
 Writing Rob Schwalb Front Cover Adrian Smith Internal Illustration John Blanche, David Gallagher, Mark Gibbons, Karl Kopinskii, Stefan Kopinski and Adrian Smith Design & Layout Mark Raynor
 
@@ -81,17 +81,13 @@ To be a man in such times is to be one amongst untold billions. It is to live in
 
 D
 
-D
-
-ark Heresy is a roleplaying game, where the action and adventure takes place in the imaginations of those who participate. To play this game, one person should take the role of the Game Master (GM), while the rest of the group, preferably four people, are the players. If you’re selected to be the GM, read on, for you have the best job. If you’re a Player Character (PC), you should stop reading when you get to the Adventure Background lest you ruin your fun as you play through the scenario. To use Shattered Hope, you’ll need to make copies of the Character sheets and the Skills and Talents reference sheet (permission is given to photocopy these sheets for the players) found at the end of this booklet; at least two ten-sided dice, each of a different colour; pens; and scrap paper.
+Dark Heresy is a roleplaying game, where the action and adventure takes place in the imaginations of those who participate. To play this game, one person should take the role of the Game Master (GM), while the rest of the group, preferably four people, are the players. If you’re selected to be the GM, read on, for you have the best job. If you’re a Player Character (PC), you should stop reading when you get to the Adventure Background lest you ruin your fun as you play through the scenario. To use Shattered Hope, you’ll need to make copies of the Character sheets and the Skills and Talents reference sheet (permission is given to photocopy these sheets for the players) found at the end of this booklet; at least two ten-sided dice, each of a different colour; pens; and scrap paper.
 
 ## The Basics
 
 ## THE BASICS B
 
-B
-
-efore we get started with the adventure proper, it’s worth going over the core game concepts so you have an idea how certain things are handled in the game. Do note that the rules provided in this preview are simplified versions of those that appear in the full game, streamlined to whet your appetite for adventuring in the many worlds of Dark Heresy.
+Before we get started with the adventure proper, it’s worth going over the core game concepts so you have an idea how certain things are handled in the game. Do note that the rules provided in this preview are simplified versions of those that appear in the full game, streamlined to whet your appetite for adventuring in the many worlds of Dark Heresy.
 
 ### THE DICE
 
@@ -147,9 +143,9 @@ Talents offer slight advantages, reflecting special training and expanding on yo
 
 ## Adventure Background I
 
-## Adventure Background I
+## Adventure Background
 
-f you’re planning on playing through this scenario, stop reading and skip over to the characters found on page 28. Reading the rest of this booklet may ruin the fun of the adventure!
+If you’re planning on playing through this scenario, stop reading and skip over to the characters found on page 28. Reading the rest of this booklet may ruin the fun of the adventure!
 
 Years ago, the Inquisition uncovered and eradicated a sinister Chaos cult on Sepheris Secundus—a frozen mining world in the Calixis Sector. Largely consisting of disenfranchised serfs—those wretched workers who toil in the poisonous atmosphere of this world’s extensive mines—the cult offered escape from the oppressive labour and promised to free those nearly enslaved to the impossible demands of the God- Emperor’s Tithe. Escape they found, for when word of this insidious group reached the ears of the Inquisition, the response was swift, brutal, and final. To a man, the cultists were exposed, shot or burned, and their blasphemous text consigned to purifying fires. In the eyes of the Inquisition, it was a job done, subversives stamped out, and as a result, these protectors of the Imperium shifted their ponderous attention towards other whispers of fell deeds.
 
@@ -173,9 +169,7 @@ This is a terrible development indeed, for not only does this revelation reveal 
 
 S
 
-S
-
-hattered Hope is a straightforward scenario divided into three parts, each showcasing one of the key elements found in Dark Heresy.
+Shattered Hope is a straightforward scenario divided into three parts, each showcasing one of the key elements found in Dark Heresy.
 
 • Part One: The Acolytes arrive at the Imperial Guard encampment, where they have buckled down after fighting the Brotherhood of Malice. The characters have several opportunities to learn a bit about the Brotherhood, recent events, and what they can expect to find. This section culminates in a meeting with the Commissar, whose authority they need to enter into the Gorgonid Mines and from whom they acquire the map to the Shatters.
 
@@ -189,9 +183,7 @@ hattered Hope is a straightforward scenario divided into three parts, each showc
 
 ## Part One: Gorgonid Mine
 
-T
-
-he adventure begins with the PCs dropping through the atmosphere to land on the surface of Sepheris Secundus, a thriving world that exports raw ores and minerals from its rich mines. The lighter takes the PCs to the site of a battlefield near the entrance to the Gorgonid Mine, where they are to learn what they can of the rumours swirling about this place and search out any evidence of corruption in the area. This section is rather straightforward and serves to introduce the characters to the mission, the locals, and reveal a bit of the history of the place. This scene focuses on interaction with the non-player characters and lets the PCs use their skills and abilities to ferret out the area’s dark secrets.
+The adventure begins with the PCs dropping through the atmosphere to land on the surface of Sepheris Secundus, a thriving world that exports raw ores and minerals from its rich mines. The lighter takes the PCs to the site of a battlefield near the entrance to the Gorgonid Mine, where they are to learn what they can of the rumours swirling about this place and search out any evidence of corruption in the area. This section is rather straightforward and serves to introduce the characters to the mission, the locals, and reveal a bit of the history of the place. This scene focuses on interaction with the non-player characters and lets the PCs use their skills and abilities to ferret out the area’s dark secrets.
 
 ### ARRIVAL
 
@@ -353,9 +345,7 @@ Standing before the seal, dressed in his large black hat and matching trench coa
 
 ## Into the Darkness I
 
-I
-
-n this section, the Acolytes enter the Gorgonid Mines and follow the map provided to them by the Commissar so they can travel down into the bowels of the earth to reach the dangerous zone known as the Shatters. The Gorgonid Mines are quite extensive and without a map or extensive familiarity with the layout, a person could become forever lost in the depths. Rather than providing a physical map, this scenario assumes the Acolytes employ the map properly. However, their journey is not without peril and the characters will have to use their wits and their physical talents to overcome a number of potentially deadly obstacles.
+In this section, the Acolytes enter the Gorgonid Mines and follow the map provided to them by the Commissar so they can travel down into the bowels of the earth to reach the dangerous zone known as the Shatters. The Gorgonid Mines are quite extensive and without a map or extensive familiarity with the layout, a person could become forever lost in the depths. Rather than providing a physical map, this scenario assumes the Acolytes employ the map properly. However, their journey is not without peril and the characters will have to use their wits and their physical talents to overcome a number of potentially deadly obstacles.
 
 ## Obstacles
 
@@ -399,9 +389,7 @@ There are all sorts of opportunities for characters to die in Dark Heresy. One w
 
 ## The Shatters F
 
-F
-
-inally, the characters reach the Shatters. Refer to the Shatters Map for details. The characters can go anywhere they wish, exploring the various rooms and corridors in whichever order they like. Each number on the map corresponds to a description in the following pages. Since these tunnels are infested with horrible Mutants, this is the chance the players have been waiting for to shoot up some heretics. Since the characters may face these encounters in an order depending on which way they decide to go, basic combat rules are summarised here. If the characters find themselves embroiled in a fight, simply refer back to the Combat Summary that follows.
+Finally, the characters reach the Shatters. Refer to the Shatters Map for details. The characters can go anywhere they wish, exploring the various rooms and corridors in whichever order they like. Each number on the map corresponds to a description in the following pages. Since these tunnels are infested with horrible Mutants, this is the chance the players have been waiting for to shoot up some heretics. Since the characters may face these encounters in an order depending on which way they decide to go, basic combat rules are summarised here. If the characters find themselves embroiled in a fight, simply refer back to the Combat Summary that follows.
 
 ## Combat Summary
 

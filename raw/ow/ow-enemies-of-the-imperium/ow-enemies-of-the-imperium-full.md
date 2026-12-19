@@ -151,9 +151,9 @@ Introduction
 
 “Everything out there is trying to kill you, soldier. If you figure that out quickly enough, you might live long enough to pass it on to the next batch of fresh casualties-to-be.”
 
-–Private Mercito Grant E
+–Private Mercito Grant
 
-nemies of the Imperium is a supplement for Only War that gives deeper insight into the deadly foes of the Imperial Guard who lurk in the Spinward Front. It contains not only NPC profiles and guidance on how to deploy them in battle, but also provides considerable information on how these factions make war on the Imperium and each other. Further, it provides rules for managing Formations to facilitate squad-level combat and new resources for Guardsmen and Support Specialist characters who have cut their teeth against these deadly foes, surviving the worst that the Spinward Front can throw at them.
+Enemies of the Imperium is a supplement for Only War that gives deeper insight into the deadly foes of the Imperial Guard who lurk in the Spinward Front. It contains not only NPC profiles and guidance on how to deploy them in battle, but also provides considerable information on how these factions make war on the Imperium and each other. Further, it provides rules for managing Formations to facilitate squad-level combat and new resources for Guardsmen and Support Specialist characters who have cut their teeth against these deadly foes, surviving the worst that the Spinward Front can throw at them.
 
 ## WHAT’S IN THIS BOOK?
 
@@ -255,9 +255,9 @@ Whether they are damned or not, this part is definitely true.
 
 “The High Lords of Terra would bleed us dry for their purposes, at the same time that they refuse to help defend ourselves against the xenos. The time has come to withhold our tithe, so that we may use it for our defence.”
 
-–Duke Severus the Thirteenth, to the citizens of Lukius D
+–Duke Severus the Thirteenth, to the citizens of Lukius
 
-uke Severus the First was unquestionably a hero of the Angevin Crusade. Without the Rogue Trader’s influence and tactical acumen, the war to control the Calyx Expanse would have taken to complete. Some historians even argue that the revered Saint Drusus might not have completed his conquests without the successes of Severus. Of course, it was the Duke’s own failings that let Drusus surpass him. Severus’s greed his greatest limitation, as he chose to consolidate his holdings in Calixis rather than continue his task of expanding the Sector.
+Duke Severus the First was unquestionably a hero of the Angevin Crusade. Without the Rogue Trader’s influence and tactical acumen, the war to control the Calyx Expanse would have taken to complete. Some historians even argue that the revered Saint Drusus might not have completed his conquests without the successes of Severus. Of course, it was the Duke’s own failings that let Drusus surpass him. Severus’s greed his greatest limitation, as he chose to consolidate his holdings in Calixis rather than continue his task of expanding the Sector.
 
 For generations that followed, the heirs of the Severus family have trod a path based entirely upon lies and loathing. Their resentment built with each generation, as their desire for what was seen as their just reward went ever unfulfilled. Even across the centuries, this unjust fury had few consequences for the Imperium at large, as the descendants of the first Duke Severus descended into a family of marginal influence and power. Without their Warrant of Trade or the capacity to claim new domains and titles.
 
@@ -267,9 +267,9 @@ For generations that followed, the heirs of the Severus family have trod a path 
 
 –Commissar Bennett, Heresy and Retribution,
 
-Reflections on the Tactica Imperialis I
+Reflections on the Tactica Imperialis
 
-n 799.M41, the latest heir to the Severus lineage became Lord Subsector of the Periphery. Even as Lord Sector Hax granted him the title, he feared that there might be serious ramifications to the appointment. Hax’s hand, however, was forced in making the selection. Severus had spent his lifetime establishing a powerful network of allies throughout the Periphery. Key among his allies were a few ranking members of the Adeptus Arbites within the Calixis Sector. The Duke used these connections to eliminate any rivals, at the same time as he made certain that his own official records appeared spotless. Recent investigations have brought to light evidence that Severus may have planted witnesses, falsified records, and even sponsored assassinations among some of the most loyal families in the Subsector.
+In 799.M41, the latest heir to the Severus lineage became Lord Subsector of the Periphery. Even as Lord Sector Hax granted him the title, he feared that there might be serious ramifications to the appointment. Hax’s hand, however, was forced in making the selection. Severus had spent his lifetime establishing a powerful network of allies throughout the Periphery. Key among his allies were a few ranking members of the Adeptus Arbites within the Calixis Sector. The Duke used these connections to eliminate any rivals, at the same time as he made certain that his own official records appeared spotless. Recent investigations have brought to light evidence that Severus may have planted witnesses, falsified records, and even sponsored assassinations among some of the most loyal families in the Subsector.
 
 Unfortunately, none of these crimes came to light prior to the Duke’s ascension. With this authority in hand, he soon began reaching out to new connections, so that he might secure his holdings. In short order, he began to rapidly expand his holdings beyond the boundaries of the Periphery. Soon, he had influence over a significant number of worlds, yet he did not report his expanded control to Lord Hax. Instead, he reached out to the enemies of humanity, including the Children of Thorns, so that his rampant expansionism and influence might continue unabated.
 
@@ -339,9 +339,9 @@ Key among these was the presence of the Warp Conduit between the Calixis and Sca
 
 “Beyond the boundaries of the Imperium, there are yet worlds where humanity dwells without knowing the grace of the Immortal Emperor. It is our responsibility to shine his light upon them.”
 
-–Rogue Trader Bastille the Sixth T
+–Rogue Trader Bastille the Sixth
 
-he Spinward Front represents worlds near the very border of the galaxy. Some might assume that there would be far fewer stars and even fewer habitable planets than within the more central portions of the galaxy. As humanity explored the region, they found that belief to be sorely mistaken. Though the reasons remain unclear, the stars located within this region— particularly those under the control of the Severan Dominate— have a disproportionately high number of habitable worlds. Few are ideal for human habitation, but a surprisingly high percentage are capable of supporting self-sustaining colonies.
+The Spinward Front represents worlds near the very border of the galaxy. Some might assume that there would be far fewer stars and even fewer habitable planets than within the more central portions of the galaxy. As humanity explored the region, they found that belief to be sorely mistaken. Though the reasons remain unclear, the stars located within this region— particularly those under the control of the Severan Dominate— have a disproportionately high number of habitable worlds. Few are ideal for human habitation, but a surprisingly high percentage are capable of supporting self-sustaining colonies.
 
 ## STALYNTHIA
 
@@ -527,9 +527,9 @@ Movement: 7/14/21/42 Wounds: 95 Armour: Plated scales (All 6). Total TB: 10 Skil
 
 “Your grace, I beg you for reinforcements for our defensive efforts. The tools of the High Lords have us sorely outnumbered and outgunned. I do not know how much longer we can fight for our freedom.”
 
-–High Marshall Jacoby Knowles of Kokytos, final message to Duke Severus the Thirteenth W
+–High Marshall Jacoby Knowles of Kokytos, final message to Duke Severus the Thirteenth
 
-hen war erupted among the Spinward Front, the Severan Dominate was hardly ready for an extended conflict. Duke Severus the Thirteenth had invested many years preparing for secession, but Waaagh! Grimtoof arrived unexpectedly. In short order, a two-fronted war enveloped the secessionists. Now, the Duke continually scrambles in an effort to support his military, at the same time as he tries to preserve a tenuous alliance with the Children of Thorns. With every possible resource in short supply, it is unclear how long he can continue the war against overwhelming opposition. The only possible avenue for success seems to be leveraging his enemies to fight one another as he attempts to secure additional assets.
+When war erupted among the Spinward Front, the Severan Dominate was hardly ready for an extended conflict. Duke Severus the Thirteenth had invested many years preparing for secession, but Waaagh! Grimtoof arrived unexpectedly. In short order, a two-fronted war enveloped the secessionists. Now, the Duke continually scrambles in an effort to support his military, at the same time as he tries to preserve a tenuous alliance with the Children of Thorns. With every possible resource in short supply, it is unclear how long he can continue the war against overwhelming opposition. The only possible avenue for success seems to be leveraging his enemies to fight one another as he attempts to secure additional assets.
 
 The Severan Dominate’s consistent philosophy towards diplomacy is exactly the same as the Duke used in founding the fledgling nation. Every single measure is focused upon stalling an enemy advance through deception. No promise is too grandiose, nor is any lie too dishonourable. The secessionists realise that their backs are to the wall. All of their choices are made out of desperation; Severus and his followers believe that morality is of little concern at this stage in the conflict.
 
@@ -615,9 +615,9 @@ In the event that the Duke’s situation became more dire, however, his stance t
 
 “A soldier with a full stomach and a knife is far more lethal than one who starved while holding his lasgun.”
 
-–Maxim of the Adeptus Administratum T
+–Maxim of the Adeptus Administratum
 
-he act of declaring secession from the Imperium has proved far simpler than sustaining the state of separation. As he prepared to found his own discrete nation, Duke Severus the Thirteenth spent years currying the favour of numerous planetary officials. He built a vast storehouse of supplies by painstakingly diverting resources from worlds that had become dependent upon the imports. He oversaw the conversion of countless manufactorums from the production of materials necessary to sustain life, into forges required for the war effort. These efforts were monumental, as they completely changed the economies and focus of billions of lives on dozens of worlds.
+The act of declaring secession from the Imperium has proved far simpler than sustaining the state of separation. As he prepared to found his own discrete nation, Duke Severus the Thirteenth spent years currying the favour of numerous planetary officials. He built a vast storehouse of supplies by painstakingly diverting resources from worlds that had become dependent upon the imports. He oversaw the conversion of countless manufactorums from the production of materials necessary to sustain life, into forges required for the war effort. These efforts were monumental, as they completely changed the economies and focus of billions of lives on dozens of worlds.
 
 In spite of the years of effort, it was hardly enough to begin the process. Though his plans were carefully laid, Waaagh! Grimtoof ’s arrival quickly revealed their limitations. A significant portion of the reserves that had been so carefully diverted were expended fighting against the xenos assault. The Orks even managed to seize some of these supplies, so that they served the efforts of the invaders rather than the cause of the Severan Dominate.
 
@@ -723,9 +723,9 @@ The Duke’s last desperate ploy for goods has been a renewed focus upon explora
 
 “Captain, this manufactorum cannot fall. It is more important than you, your troops, or the population of this planet. Expend every available resource to keep it from the enemy.”
 
-–Planetary Overgovernor Worthington Derrymore T
+–Planetary Overgovernor Worthington Derrymore
 
-he Severan Dominate is a comparatively small domain under assault by two vast forces, in the form of the Imperium and Waaagh! Grimtoof. Other, smaller groups, including Chaos warbands and the Dominate’s ostensible allies, the Children of Thorns, have also targeted their assets. The secessionists were scarcely prepared for war when they split with the Imperium, and the ongoing depletion of their resources has not helped. Duke Severus is a canny and power-hungry individual, but he prefers to rely upon misdirection and deception rather than direct confrontation. This combination of desperation and lies is represented in the Severan Dominate battle strategy in the same way that it is clear in their political approach.
+The Severan Dominate is a comparatively small domain under assault by two vast forces, in the form of the Imperium and Waaagh! Grimtoof. Other, smaller groups, including Chaos warbands and the Dominate’s ostensible allies, the Children of Thorns, have also targeted their assets. The secessionists were scarcely prepared for war when they split with the Imperium, and the ongoing depletion of their resources has not helped. Duke Severus is a canny and power-hungry individual, but he prefers to rely upon misdirection and deception rather than direct confrontation. This combination of desperation and lies is represented in the Severan Dominate battle strategy in the same way that it is clear in their political approach.
 
 From one perspective, this is a perfectly reasonable and responsible approach. If the Severan Dominate is to survive, it can ill-afford significant losses. The conundrum is that exerting such a conservative effort provides the Severan Dominate with only minor gains from its victories. Using this approach, the best they can hope for is to minimise their losses against the inexorable advance of both the loyalist forces and Ork Waaagh!.
 
@@ -815,9 +815,9 @@ Comparable strikes against xenos supplies have been far more limited. This is la
 
 “God-Emperor, save us from your false servants!”
 
-–Rallying cry of the Ohmsworld Spireguard S
+–Rallying cry of the Ohmsworld Spireguard
 
-ome groups might decide that they would like to explore an Only War campaign using characters allied to the Severan Dominate faction. While these characters remain loyal to the Imperial Creed, they have denied the authority of the High Lords of Terra. This grants them the opportunity to use a different philosophical outlook than the Imperium, but it means that their supply strains are substantially constrained.
+Some groups might decide that they would like to explore an Only War campaign using characters allied to the Severan Dominate faction. While these characters remain loyal to the Imperial Creed, they have denied the authority of the High Lords of Terra. This grants them the opportunity to use a different philosophical outlook than the Imperium, but it means that their supply strains are substantially constrained.
 
 This section presents one of the many planetary regiments that serves the Severan Dominate—the Ohmsworld Spireguard—for use by the Game Master, to help create NPCs, or by the players to create Severan Dominate-aligned Player Characters. Other famous Severan Dominate regiments include the taciturn Kokytos Frozen Wind, the honourbound Caravasse Leigesworn, and the infamous Kulth 57th, “The Butchers.” These and countless other Severan Dominate regiments can be created with Regiment Creation rules in the Only War Core Rulebook and a few thematic tweaks as outlined in this section.
 
@@ -871,9 +871,9 @@ from their own system.
 
 –Duke Severus the Thirteenth, Proclaiming
 
-the Founding of the Severan Dominate S
+the Founding of the Severan Dominate
 
-oldiers devoted to the Severan Dominate are remarkably similar to those of the Imperial Guard. In large part, this is because the training techniques were designed by individuals who had learned the ways of war through the Tactica Imperialis. Deviations are largely connected to the philosophical differences between the secessionists and loyalist beliefs. Of course, some variation is common, as reflections of the home worlds for the forces in service.
+Soldiers devoted to the Severan Dominate are remarkably similar to those of the Imperial Guard. In large part, this is because the training techniques were designed by individuals who had learned the ways of war through the Tactica Imperialis. Deviations are largely connected to the philosophical differences between the secessionists and loyalist beliefs. Of course, some variation is common, as reflections of the home worlds for the forces in service.
 
 ## SEVERAN DOMINATE SOLDIER
 
@@ -1115,9 +1115,9 @@ Save your arm. Don’t touch it.
 
 “If the Orks fought us half as often as they fought each other, this whole crusade would be in serious trouble.”
 
-–Col. Christoff, 526th Valhallan Ice Warriors T
+–Col. Christoff, 526th Valhallan Ice Warriors
 
-he following chapter expands on information presented in the Only War Core Rulebook regarding the great Waaagh! led by Warlord Grimtoof the Git- Slaver. This chapter contains a list of some of the worlds currently under the thrall of the Git-Slaver, detailed outlines of the relations between the Greenskins and the various power factions within this region of the Periphery (all of them defined by violence), and a discussion of the long-term goals, strategies, and battlefield tactics used by the Waaagh! in this particular theatre of war. Waaagh! Grimtoof is one of the most dangerous foes for the Imperial Guard in the Spinward Front, and this chapter is designed to help the Game Master present the rampaging Greenskins in all their brutal glory.
+The following chapter expands on information presented in the Only War Core Rulebook regarding the great Waaagh! led by Warlord Grimtoof the Git- Slaver. This chapter contains a list of some of the worlds currently under the thrall of the Git-Slaver, detailed outlines of the relations between the Greenskins and the various power factions within this region of the Periphery (all of them defined by violence), and a discussion of the long-term goals, strategies, and battlefield tactics used by the Waaagh! in this particular theatre of war. Waaagh! Grimtoof is one of the most dangerous foes for the Imperial Guard in the Spinward Front, and this chapter is designed to help the Game Master present the rampaging Greenskins in all their brutal glory.
 
 At the end of the chapter is a list of new Ork NPCs, including the powerful Warboss and the mechanically gifted Mekboy, as well as a listing of the various Ork clans. This information is provided for Game Masters and players to add a further layer of detail to the dangerous region of space they inhabit, to flesh out worlds they might visit, and to give their enemies distinct traits and personalities.
 
@@ -1127,9 +1127,9 @@ At the end of the chapter is a list of new Ork NPCs, including the powerful Warb
 
 “Look at ‘dis, will ya’? Alla ‘dese worlds is mine, and ‘dose wot ain’t’ll be mine soon enuf. I’m gonna take evry’ting in ‘em ‘an no one can stop me. Not ‘da ‘umies, not ‘dem fancy gitz, and fer sure not any of ‘dem uvver Orks wot tink ‘dey can nose around in my galaxy!”
 
-–Grimtoof Git-Slaver, Warboss of Waaagh! Grimtoof C
+–Grimtoof Git-Slaver, Warboss of Waaagh! Grimtoof
 
-ountless human-inhabited worlds now lie firmly in the grasp of Warlord Grimtoof. These worlds have been transformed into slave labour camps, and private game preserves, and titanic foundries. The surviving inhabitants of these worlds live a life of quiet desperation, longing for rescue, or death, to free them from their bondage.
+Countless human-inhabited worlds now lie firmly in the grasp of Warlord Grimtoof. These worlds have been transformed into slave labour camps, and private game preserves, and titanic foundries. The surviving inhabitants of these worlds live a life of quiet desperation, longing for rescue, or death, to free them from their bondage.
 
 The following worlds are just a small selection of the hundreds of worlds currently occupied by the forces of Waaagh! Grimtoof, and Game Masters are encouraged to use these worlds as they see fit, to expand on the numerous adventure hooks and clues in the descriptions, or to simply create their own worlds for the Orks to exploit based on the ideas in this section. Thanks to their violent, sporadic meanderings, Greenskins can reasonably appear on almost any world in the Spinward Front, and seemingly straightforward battles against the forces of the Severan Dominate can quickly become desperate struggles for survival as the green tide unexpectedly surges forth.
 
@@ -1329,9 +1329,9 @@ Aside from the Severan Dominate, the Children of Thorns, and the insidious prese
 
 “Get ‘em!”
 
-–Gogr da Backbreaka’, Nob on Hervara T
+–Gogr da Backbreaka’, Nob on Hervara
 
-he following section is designed to give Game Masters and Players alike an idea of what their Guardsmen can expect when going up against the forces of Waaagh! Grimtoof. First is a discussion of the general strategies and long-term plans of Warlord Grimtoof, such as they exist at all, and what his final end-game may be. Second, a discussion of common Ork battlefield tactics is presented to give a better idea of how and why Orks fight, and how their various combat and support units are deployed.
+The following section is designed to give Game Masters and Players alike an idea of what their Guardsmen can expect when going up against the forces of Waaagh! Grimtoof. First is a discussion of the general strategies and long-term plans of Warlord Grimtoof, such as they exist at all, and what his final end-game may be. Second, a discussion of common Ork battlefield tactics is presented to give a better idea of how and why Orks fight, and how their various combat and support units are deployed.
 
 ## ORK STRATEGIES IN THE SPINWARD FRONT
 
@@ -1383,9 +1383,9 @@ Once the battle is joined, Orks typically fight until they win or are utterly de
 
 “Well, yer gots yer Boyz, ‘den you gots yer Oddboyz, see? ‘Dey’s called ‘dat ‘cause dey’s, well, a little off in ‘der head if you knows wot I mean. Dey can still loot an’ krump wit’ ‘da best uv ‘em, tho.”
 
-–Jezza, Blood Axe Stormboy, speaking to a clan yoof T
+–Jezza, Blood Axe Stormboy, speaking to a clan yoof
 
-he elite Ork warriors listed in this section are some of the most dangerous foes the Greenskins can throw at soldiers of the Imperial Guard. These powerful Orks can be used to lead the Ork forces found in Chapter XI: Adversaries and NPCs of the Only War Core Rulebook (see pages 363–371), or as powerful lone threats to any Squad.
+The elite Ork warriors listed in this section are some of the most dangerous foes the Greenskins can throw at soldiers of the Imperial Guard. These powerful Orks can be used to lead the Ork forces found in Chapter XI: Adversaries and NPCs of the Only War Core Rulebook (see pages 363–371), or as powerful lone threats to any Squad.
 
 ## WARBOSS
 
@@ -1759,9 +1759,9 @@ As they are simply fighting platforms strapped onto the beast and not actual veh
 
 “Each of der clans ‘as ‘dere own partic’lar fing, see? ‘Da Evil Sunz is fast an’ loves ‘dere trukks, ‘da Deathskulls is a bunch of filchas, Bad Moons is snobby an’ flash, ‘da Blood Axes is a pack of filty ‘umie luvvas, an’ ‘da Snakebites is jus’ weird. Us Goffs is ‘da biggest an’ ‘da greenest an’ ‘da meanest uv course, ‘dats wot makes us ‘da best bosses.”
 
-–Galthaza, Goff ‘Ard Boy A
+–Galthaza, Goff ‘Ard Boy
 
-mong Orkish society, such as it is, there are many different types of organization into which the Orks fit themselves and one another. The most basic Ork group is the Warband. This large mob of mixed, like-minded Orks is organised and led by particularly tough and brutal Orks called Warbosses. Warbands are further divided into mobs, which are smaller bands that are both social and fighting units, commonly grouped together by fighting style and led by the various Nobz and Bosses subservient to the Warboss. Warbands are typically part of a larger tribe, which can number in the hundreds, thousands, or even millions of Greenskins, and is led by a powerful Warlord. Cutting across such divisions, and informing much of Orkish thinking and “kulture,” are the clans.
+Among Orkish society, such as it is, there are many different types of organization into which the Orks fit themselves and one another. The most basic Ork group is the Warband. This large mob of mixed, like-minded Orks is organised and led by particularly tough and brutal Orks called Warbosses. Warbands are further divided into mobs, which are smaller bands that are both social and fighting units, commonly grouped together by fighting style and led by the various Nobz and Bosses subservient to the Warboss. Warbands are typically part of a larger tribe, which can number in the hundreds, thousands, or even millions of Greenskins, and is led by a powerful Warlord. Cutting across such divisions, and informing much of Orkish thinking and “kulture,” are the clans.
 
 There are six clans in the Galaxy: the Bad Moons, the Deathskulls, the Blood Axes, the Goffs, the Evil Sunz, and the Snakebites. Each one represents a particular philosophy, and purports to exemplify true “Orkiness” and the dominance of one set of Orky virtues over another. Members of each clan gravitate toward certain roles, dictated by proclivity and natural talent.
 
@@ -2011,9 +2011,9 @@ ard of the Spinw The worlds et riodically bes Front are pe e es who practic by E
 
 “The darkness is ours to stride. It is our domain, where the pale light sanity flickers and dies. Follow if you dare...”
 
-–Idris Cwn’Anwn, Commorite Raider T
+–Idris Cwn’Anwn, Commorite Raider
 
-hough the Spinward Front is dominated by the savage conflicts between the Imperial Guard, the Severan Dominate, and Waaagh! Grimtoof, there are more foes still lurking on the fringes of the larger confrontations. Some of these are opportunistic predators, striking at targets left vulnerable by the cataclysmic battles. Others have more sinister purposes, and seek to use the confusion brought on by constant warfare to reclaim ancient secrets of terrifying power, conduct unspeakable rituals, or undermine the Imperium’s grip on the Spinward Front.
+Though the Spinward Front is dominated by the savage conflicts between the Imperial Guard, the Severan Dominate, and Waaagh! Grimtoof, there are more foes still lurking on the fringes of the larger confrontations. Some of these are opportunistic predators, striking at targets left vulnerable by the cataclysmic battles. Others have more sinister purposes, and seek to use the confusion brought on by constant warfare to reclaim ancient secrets of terrifying power, conduct unspeakable rituals, or undermine the Imperium’s grip on the Spinward Front.
 
 This chapter contains cruel Dark Eldar raiders, carnivorous Kroot mercenaries, and wicked champions of Chaos, including Chaos Space Marines. The profiles, strategies, and tactics in this chapter can be used alongside the enemies in the Only War Core Rulebook (see Chapter XI: Adversaries and NPCs, starting on page 350), letting GMs wield the full might of these forces.
 
@@ -2021,9 +2021,9 @@ This chapter contains cruel Dark Eldar raiders, carnivorous Kroot mercenaries, a
 
 “There are powers in the galaxy that do not know virtue, mercy, or honest worth. They would tear down the Emperor’s light if they could, for no other reason than to see it go out. Men of the Guard! Remember that the Emperor’s light will never falter! Remember that no power in the galaxy rivals Him on Earth! Do not fear the threats and taunts of these marauders, for they utter them knowing the true fear that is the Emperor’s Wrath! No force can take this fortress whi–!”
 
-–Final words of Colonel Frederic Yorke of the 199th Argosi Heavy Infantry, at the Agony of Ironwall Garrison T
+–Final words of Colonel Frederic Yorke of the 199th Argosi Heavy Infantry, at the Agony of Ironwall Garrison
 
-he dreaded Dark Eldar comprise only a tiny sliver of the foes that the Imperium faces in the Spinward Front. Few troopers have the misfortune of encountering them on the fields of war, and fewer still live to tell the tale.
+The dreaded Dark Eldar comprise only a tiny sliver of the foes that the Imperium faces in the Spinward Front. Few troopers have the misfortune of encountering them on the fields of war, and fewer still live to tell the tale.
 
 The scarcity such unfortunates who have faced the Dark Eldar in battle only makes the prevalence of the dark rumours that haunt many Imperial Guard camps all the more disquieting. Stories of savage, slender killers appearing out of the shadow and flaying entire camps alive, tales of feathered horrors descending from the sky on wings of night, and whispers of things more terrible still pervade the Spinward Front. Despite the best efforts of the Commissariat, such pernicious rumours refuse to die, for something incomprehensibly awful does indeed lurk in the shadow fringes of the Spinward Front.
 
@@ -2269,9 +2269,9 @@ offended the Lords of Twilight.
 
 “These are not soldiers, nor warriors. This enemy is the act of murder given flesh, and they will not stop until terror is the only thing that lives.”
 
-–Captain Jefta Kull, executed for cowardice T
+–Captain Jefta Kull, executed for cowardice
 
-he Dark Eldar are terrifying adversaries for any Imperial Guard trooper to face. Even the lowest Kabalite Warrior can have centuries of experience in battle, and the elite of the Kabals and Wych Cults often boast millennia of practise at slaughter.
+The Dark Eldar are terrifying adversaries for any Imperial Guard trooper to face. Even the lowest Kabalite Warrior can have centuries of experience in battle, and the elite of the Kabals and Wych Cults often boast millennia of practise at slaughter.
 
 ## ARCHONS
 
@@ -2867,9 +2867,9 @@ If this advice is what stopped you from bombing your own position, you probably 
 
 “The galaxy is large, and full of many strong creatures. We admire their strength. We honour that strength as we consume their meat. You humans are not so strong, but you are tenacious, and your meat is more palatable than Orkflesh.”
 
-–Shaper Lok Ch’kreen of the Oathbreakers Kindred T
+–Shaper Lok Ch’kreen of the Oathbreakers Kindred
 
-he Kroot are a highly adaptable alien species hailing from the world of Pech in the Eastern Fringe, at the edge of the Tau Empire. Believed to have descended from an avian species that prowled the thick, evergreen jagga forests and tundra of their home world, the Kroot are warriors born, raptor-like predators preying on the other races of the galaxy. At some point in their evolution, the Kroot developed the peculiar ability to rapidly absorb the genetic information of the prey they consumed into their own bodies, and pass this on to their descendants. This rapid adaptation can be both a boon and curse to the Kroot, allowing them to literally shape their own evolution, but also threatening them with the very real danger of journeying down the path of an evolutionary dead end.
+The Kroot are a highly adaptable alien species hailing from the world of Pech in the Eastern Fringe, at the edge of the Tau Empire. Believed to have descended from an avian species that prowled the thick, evergreen jagga forests and tundra of their home world, the Kroot are warriors born, raptor-like predators preying on the other races of the galaxy. At some point in their evolution, the Kroot developed the peculiar ability to rapidly absorb the genetic information of the prey they consumed into their own bodies, and pass this on to their descendants. This rapid adaptation can be both a boon and curse to the Kroot, allowing them to literally shape their own evolution, but also threatening them with the very real danger of journeying down the path of an evolutionary dead end.
 
 Opportunists by their very nature, the Kroot are a naturally mercenary and adventurous race, willing to work for virtually anyone willing to pay them. While their home world of Pech is fully integrated into the Tau Empire, the Kroot Kindreds operating in the Periphery are far removed from the influence of the Greater Good, and are free to pursue their own ends. Exactly how the Kroot have come to be so far from their home world remains a mystery, but Imperial scholars speculate that they most likely entered the Koronus Expanse sometime prior to its rediscovery, through the Warp gateway known as the Well of Night.
 
@@ -2961,9 +2961,9 @@ Stranger still is the Kindred known as the Fleshtakers. Among the Kroot, it is c
 
 “They say they’ll eat anything. Me, I haven’t asked ‘em. Don’t want to find out too late that they’ve got a taste for Guardsmen who ask questions.”
 
-–Private Wouldrin Adevitr, 59th Brontian Longknives K
+–Private Wouldrin Adevitr, 59th Brontian Longknives
 
-root are a rare sight in the Spinward Front, but Imperial Guard High Command has nonetheless watched their emergence in this battlefield with considerable concern. Although few in number, the Kroot currently present in the Spinward Front have already had a sizeable impact in several warzones, such as on Lukius.
+Kroot are a rare sight in the Spinward Front, but Imperial Guard High Command has nonetheless watched their emergence in this battlefield with considerable concern. Although few in number, the Kroot currently present in the Spinward Front have already had a sizeable impact in several warzones, such as on Lukius.
 
 Further, the longer the conflict with the Severan Dominate drags on, the more mercenaries flock to the region to win their share from the fighting, whether that be paid in coin or in blood. Some in High Command even fear that if the Kroot are seeking out these combat zones, other xenos might have also begun to suspect the growing vulnerability of the Calixis Sector. As the number of Kroot mercenaries doing battle in the sector grows, such concerns—whether valid or not—begin to look all the more plausible.
 
@@ -3247,9 +3247,9 @@ e of Unsanctioned us bilities, psychic a y, and foul sorcer eresies other such h
 
 “Hear my warning, unbelievers, carried to your minds by the power of the Prince of Excess himself. We have raised altars in this land so that we may sacrifice you to our gods. Veterans often millennia of unholy war wait to grind you beneath the treads of their mighty boots. The chosen of Khorne hunger to add you to their bloody tally. The Blood God himself has marked this land, and will claim your skulls for his throne. There is no hope in opposing the inevitable. Put down your arms, unbelievers, and bow before the forces of Chaos.”
 
-–Dark Apostle Eliphas the Inheritor T
+–Dark Apostle Eliphas the Inheritor
 
-he Spinward Front plays host to a vast array of battles. From minor skirmishes to planetary invasions, world after world has felt the impact of war on a grand scale. In the shadows of these central conflicts lurk other forces. Not content with minor raids or flank attacks on the armies of the Orks, the Imperium, or the Severan Dominate, these heretic warbands have their own agenda. Unnoticed by many of the top commanders in the Spinward Front, the forces of Chaos have slowly grasped a piece of this hotly contested region for themselves.
+The Spinward Front plays host to a vast array of battles. From minor skirmishes to planetary invasions, world after world has felt the impact of war on a grand scale. In the shadows of these central conflicts lurk other forces. Not content with minor raids or flank attacks on the armies of the Orks, the Imperium, or the Severan Dominate, these heretic warbands have their own agenda. Unnoticed by many of the top commanders in the Spinward Front, the forces of Chaos have slowly grasped a piece of this hotly contested region for themselves.
 
 Centuries before the Spinward Front erupted into war, a Chaos Space Marine force took root in the mostly unexplored reaches of the Stygian Deeps. There, a powerful Chaos Lord named Cryth the Hellbringer ruled a sizable army, forged from many sources. The dregs of the Calixis Sector provided a nearly endless supply of cultists and heretics to serve as his foot soldiers, whilst the nearby Screaming Vortex contained no small number of Chaos Space Marines eager to prove themselves in the eyes of the Dark Gods. Over many decades, the Hellbringer vanquished all rivals to his sole claim of leadership, and had made detailed plans to attack and destroy several vital worlds in the Periphery. The Hellbringer had ambitious dreams of reaching deep into the Drusus Marches, and carving out a new realm to rule for his own.
 
@@ -3403,9 +3403,9 @@ effort to contain the infection before it spread.
 
 “As terrifying as a galaxy full of horrific xenos monsters and deadly new species might seem, there are things that chill me even more. The worst terrors are those we make of ourselves.”
 
-–Inquisitor Schuld T
+–Inquisitor Schuld
 
-he Imperium of Mankind’s intervention in the Spinward Front has created an incalculable array of opportunities for marauders to strike at unguarded targets, and the servants of Chaos have not been sitting idle during this time. A number of warbands have made their way to the Spinward Front seeking to uncover lost artefacts, pillage valuable supplies, ruin the works of the Imperium of Mankind, or simply spill blood in the name of their unspeakable gods.
+The Imperium of Mankind’s intervention in the Spinward Front has created an incalculable array of opportunities for marauders to strike at unguarded targets, and the servants of Chaos have not been sitting idle during this time. A number of warbands have made their way to the Spinward Front seeking to uncover lost artefacts, pillage valuable supplies, ruin the works of the Imperium of Mankind, or simply spill blood in the name of their unspeakable gods.
 
 ## DARK APOSTLES
 
@@ -3757,9 +3757,9 @@ This ascension takes 1d5 Rounds, during which time the character uses its new pr
 
 –Ruzkrak, Ork Nob, on the intricacies of the
 
-Imperial Guard command structure T
+Imperial Guard command structure
 
-he Spinward Front is full of deadly enemies for the stalwart men and women of the Imperial Guard, and the battles that take place in this small corner of the galaxy are still vast and brutal on an unfathomable scale.
+The Spinward Front is full of deadly enemies for the stalwart men and women of the Imperial Guard, and the battles that take place in this small corner of the galaxy are still vast and brutal on an unfathomable scale.
 
 This chapter adds new resources to reflect the savagery of the war in the Spinward Front. Formation rules streamline squadscale combat encounters, allowing the Game Master to control large groups of foes more easily. This chapter also contains new Medals and Honours, awards given to those Player Characters who survive the meat grinder long enough to distinguish themselves with impressive martial achievements against the many enemies of humanity that lurk in the Spinward Front.
 
@@ -3767,9 +3767,9 @@ This chapter adds new resources to reflect the savagery of the war in the Spinwa
 
 “These heretics are organised. Disciplined. They won’t just away after we kill a couple of them. With any luck, they will hold—that way, we won’t have to chase them down to deliver the Emperor’s justice!”
 
-–Commissar Morgulis T
+–Commissar Morgulis
 
-he battlefields of the Spinward Front are teeming with combatants from across the galaxy; ferocious Ork Warbosses pushing mobs of Boyz into the fray, Severan Dominate Sergeants leading squads of troopers into the hearts of raging battles, and cruel Dark Eldar Sybarites leading gangs of thrill-seeking Kabalite warriors on lightning raids. These are only a few of the terrors the soldiers of the Imperial Guard must face in the Spinward Front.
+The battlefields of the Spinward Front are teeming with combatants from across the galaxy; ferocious Ork Warbosses pushing mobs of Boyz into the fray, Severan Dominate Sergeants leading squads of troopers into the hearts of raging battles, and cruel Dark Eldar Sybarites leading gangs of thrill-seeking Kabalite warriors on lightning raids. These are only a few of the terrors the soldiers of the Imperial Guard must face in the Spinward Front.
 
 Instead of keeping track of each of these adversaries individually, discrete squads of enemy armies can be represented in a game of Only War using the Formation rules. A Formation allows one powerful NPC to command a number of subordinate NPCs in battle. In this way, a group of enemy NPCs can act as a cohesive whole, allowing for streamlined combats on a larger scale.
 
@@ -3915,9 +3915,9 @@ The Game Master is encouraged to apply any relevant status effects to Formations
 
 “Command is sending other people to die for you. That’s a simple fact. A leader’s job is to make sure that they die for reasons greater than his own foibles and miscalculations.”
 
-–Lord-General Covington Pasheen I
+–Lord-General Covington Pasheen
 
-nstead of taking Actions individually, NPCs comprising a Formation act simultaneously via the Commands given by the Formation’s Overseer. A Formation always acts at its Overseer’s Initiative.
+Instead of taking Actions individually, NPCs comprising a Formation act simultaneously via the Commands given by the Formation’s Overseer. A Formation always acts at its Overseer’s Initiative.
 
 At the start of a Formation’s Turn, the Overseer issues his Commands to the Formation. Except where explicitly stated, issuing a Command does not require a Test from the Overseer. Once the Overseer issues a given Commands, the Formation enacts it immediately, performing the Action that the Command dictates. Each Command has a corresponding Action cost and Subtype listed with it. A Formation can only undertake one Command with the Attack Subtype and one Command with the Concentration Subtype each Round.
 
@@ -4209,9 +4209,9 @@ As a part of this Command, after killing a particularly deadly enemy (or forcing
 
 –Sergeant Cato Kallus of “The Dregs,”
 
-12th Fenksworld Penal Regiment O
+12th Fenksworld Penal Regiment
 
-n the battlefields of the 41st Millennium, an Imperial Guard squad often finds itself beset on all sides by the enemy. Whether the foe is an Ork Waaagh!, a Dark Eldar Kabal, a Chaos Warband, a Kroot Kindred, or a Severan Dominate regiment matters little to a Guardsman’s duty, but it has a definite impact on the tactics and resources that a Squad needs to bring to bear in order to successfully mete out the Emperor’s justice, win their campaign, and survive.
+On the battlefields of the 41st Millennium, an Imperial Guard squad often finds itself beset on all sides by the enemy. Whether the foe is an Ork Waaagh!, a Dark Eldar Kabal, a Chaos Warband, a Kroot Kindred, or a Severan Dominate regiment matters little to a Guardsman’s duty, but it has a definite impact on the tactics and resources that a Squad needs to bring to bear in order to successfully mete out the Emperor’s justice, win their campaign, and survive.
 
 The Spinward Front is a Subsector torn by gruesome conflict, and only the staunchest or cleverest Guardsman has any hope of prolonged survival. As the Squad and its members forge their way through the battlefield, they earn skills, abilities, honours, and titles unavailable to untested troops. Though these vary by regiment and region, they all mark their bearers as soldiers of renown.
 
@@ -4233,9 +4233,9 @@ There are two types of Medals and Honours most common to the Spinward Front. Fir
 
 –Trooper Bjarki, to the new recruits
 
-of the Gautlend 81st Rifles I
+of the Gautlend 81st Rifles
 
-t is a harsh truth of Imperial service that many Guardsmen do not make it past their first battle, let alone their first campaign. The battlefields of the Spinward Front are littered with the corpses of fresh recruits, those newly-minted Guardsmen who lacked the cleverness, fortitude, or simple luck to survive the harsh realities of front line combat in the 41st Millennium. Then there are the Imperial Guard veterans, the combat-hardened, battle-practiced survivors of a dozen campaigns against the most deadly foes the galaxy can muster. Those who have survived the unforgiving battlefields of the Spinward Front time and time again, through a combination of natural talent, learned skills, and pure fortune.
+It is a harsh truth of Imperial service that many Guardsmen do not make it past their first battle, let alone their first campaign. The battlefields of the Spinward Front are littered with the corpses of fresh recruits, those newly-minted Guardsmen who lacked the cleverness, fortitude, or simple luck to survive the harsh realities of front line combat in the 41st Millennium. Then there are the Imperial Guard veterans, the combat-hardened, battle-practiced survivors of a dozen campaigns against the most deadly foes the galaxy can muster. Those who have survived the unforgiving battlefields of the Spinward Front time and time again, through a combination of natural talent, learned skills, and pure fortune.
 
 To reflect this level of expertise fighting the terrible and varied enemies of mankind, Enemies of the Imperium introduces Veteran Talents. Veteran Talents are optional Talents that reflect certain accomplishments against the deadly foes who threaten the Spinward Front. Thus, Veteran Talents can only be purchased by those Player Characters who have achieved the Battlefield Requirement associated with the particular Talent (in addition to the usual Prerequisites it carries) or another feat that the Game Master deems suitably impressive to merit such a Talent.
 
@@ -4369,9 +4369,9 @@ Whenever this character succeeds on an Opposed Willpower Test to resist the effe
 
 –Gunnery Sergeant Uruth Veilit, 212th Brontian
 
-Longknives, to a Strategic Command Officer E
+Longknives, to a Strategic Command Officer
 
-ach front of the Imperial war effort has its own, unique command structure, its own battlefield conditions and foes to fight. To reflect this, each Strategic High Command has been authorized to award Campaign- and Sector-specific awards for Imperial Guard troopers of particular skill, heroism, or stubborn tenacity.
+Each front of the Imperial war effort has its own, unique command structure, its own battlefield conditions and foes to fight. To reflect this, each Strategic High Command has been authorized to award Campaign- and Sector-specific awards for Imperial Guard troopers of particular skill, heroism, or stubborn tenacity.
 
 Included below are those commendations unique to the Spinward Front. These medals and honours are a tradition of the Subsector, and represent meritorious service against the main foes of the Spinward Front: the arrayed forces of the Severan Dominate, the Ork Horde of Waaagh! Grimtoof, the Dark Eldar cabals operating in the area, those Chaos Warbands that call the Spinward Front their home, and the Kroot mercenary Kindred active in the area.
 

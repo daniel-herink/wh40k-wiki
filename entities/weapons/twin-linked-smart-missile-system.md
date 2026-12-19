@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Clip | Rld | Special |
-|---|---|---|---|---|---|---|---|---|
-| RT Twilight Crusade | 78 | Heavy | 150m | S/–/6 | 2d10+4 X 4 Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction. | 48 | 2 Full | Twin-linked |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|---|
+| RT Twilight Crusade | 78 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
 
 ## Description
 

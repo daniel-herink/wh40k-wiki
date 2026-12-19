@@ -153,9 +153,9 @@ The Festival of Tattered Fate
 
 ## Chapter I: The Quaddis Gazetteer
 
-## The World of Quaddis C
+## The World of Quaddis
 
-onsidered by some that have heard of it to be little more than a myth, Quaddis is a strange world, and one unique in the Calixis Sector both in political structure and history. Quaddis is not a planet eaten up by agriculture or vast and hungry factories, but rather it is bound to the whims and caprices of the elite of many other worlds and is carved up into their private kingdoms. Quaddis is a world isolated and protected, a false paradise of captured wonders and of long buried secrets. Having only one city, the remainder of this pleasant and temperate world is given over to vast estates known as fiefs. Each fief is used for whatever diversion the owners wish, from cultivating rare vintages to hunting exotic creatures. A fief is the absolute realm of its owners, and within it, they are subject only to their own laws and the lore of the Throne, though “what the Emperor does not know,” they claim, “will not hurt him.” Quaddis’ star system is also unusual in two ways. The first way is the strange and erratic orbits of its many small planets,
+Considered by some that have heard of it to be little more than a myth, Quaddis is a strange world, and one unique in the Calixis Sector both in political structure and history. Quaddis is not a planet eaten up by agriculture or vast and hungry factories, but rather it is bound to the whims and caprices of the elite of many other worlds and is carved up into their private kingdoms. Quaddis is a world isolated and protected, a false paradise of captured wonders and of long buried secrets. Having only one city, the remainder of this pleasant and temperate world is given over to vast estates known as fiefs. Each fief is used for whatever diversion the owners wish, from cultivating rare vintages to hunting exotic creatures. A fief is the absolute realm of its owners, and within it, they are subject only to their own laws and the lore of the Throne, though “what the Emperor does not know,” they claim, “will not hurt him.” Quaddis’ star system is also unusual in two ways. The first way is the strange and erratic orbits of its many small planets,
 
 Planetary Data
 
@@ -317,9 +317,9 @@ The Dreadful Fate of
 
 <!-- page 15 -->
 
-## Chapter II: Red Cages T
+## Chapter II: Red Cages
 
-attered Fates sweeps the Acolytes up in the gathering storm of the Haarlock Legacy and sets them up as antagonists in an ongoing and deadly game to unlock the Legacy’s secrets. The first act of this deadly intrigue, Red Cages, is a literal battle for survival, and its opening is deliberately and shockingly abrupt, both in its situation and in the immediate risk in which it places the Acolytes. Should the Acolytes escape the bloody trap in which they have been caught, they will find themselves on the vaunted and corrupt pleasure world of Quaddis, and face more subtle dangers, but first they must survive the Red Cages and the not-so-tender mercies of their masters.
+Tattered Fates sweeps the Acolytes up in the gathering storm of the Haarlock Legacy and sets them up as antagonists in an ongoing and deadly game to unlock the Legacy’s secrets. The first act of this deadly intrigue, Red Cages, is a literal battle for survival, and its opening is deliberately and shockingly abrupt, both in its situation and in the immediate risk in which it places the Acolytes. Should the Acolytes escape the bloody trap in which they have been caught, they will find themselves on the vaunted and corrupt pleasure world of Quaddis, and face more subtle dangers, but first they must survive the Red Cages and the not-so-tender mercies of their masters.
 
 ## Structure
 
@@ -637,9 +637,9 @@ Bloody Murder in Xicarph
 
 <!-- page 31 -->
 
-## Chapter III: Carnival of Blood I
+## Chapter III: Carnival of Blood
 
-n this, the second part of the adventure, the Acolytes have fought their way to freedom and the surface, finding themselves in the strange and sinister city of Xicarph and the tumult of the Festival of Tattered Fate. Here, they must quickly overcome the shock of their surroundings and seek to uncover the dark plot that has brought them to this world before the shadowy forces moving through the carnival find them. If they are successful, ultimately they will discover that the unfolding events hinge on the ancient estate of Gabriel Chase at Xicarph’s heart and the striking of the Steel Clock, an event which may very well herald the end of this world.
+In this, the second part of the adventure, the Acolytes have fought their way to freedom and the surface, finding themselves in the strange and sinister city of Xicarph and the tumult of the Festival of Tattered Fate. Here, they must quickly overcome the shock of their surroundings and seek to uncover the dark plot that has brought them to this world before the shadowy forces moving through the carnival find them. If they are successful, ultimately they will discover that the unfolding events hinge on the ancient estate of Gabriel Chase at Xicarph’s heart and the striking of the Steel Clock, an event which may very well herald the end of this world.
 
 ## Structure
 
@@ -945,9 +945,9 @@ Aftermath
 
 <!-- page 43 -->
 
-## Chapter IV: The 13th Hour I
+## Chapter IV: The 13th Hour
 
-n the third and final act of Tattered Fates , the Acolytes race against the clock to discover everything possible about the Widower and the mysterious Erasmus Haarlock and prepare to face and defeat what is to come when the Steel Clock strikes 13. Should they perform well, they may defeat the Widower, survive the designs of the Pilgrims of Hayte, and discover vital information about the Haarlock Legacy. Should they fail, the darkness will only retreat from Xicarph once it is a charred ruin, and the Pilgrims of Hayte will be one step closer to the secret power of the Haarlock Legacy.
+In the third and final act of Tattered Fates , the Acolytes race against the clock to discover everything possible about the Widower and the mysterious Erasmus Haarlock and prepare to face and defeat what is to come when the Steel Clock strikes 13. Should they perform well, they may defeat the Widower, survive the designs of the Pilgrims of Hayte, and discover vital information about the Haarlock Legacy. Should they fail, the darkness will only retreat from Xicarph once it is a charred ruin, and the Pilgrims of Hayte will be one step closer to the secret power of the Haarlock Legacy.
 
 ## Structure
 
@@ -1619,9 +1619,9 @@ In Tattered Fates, certain stylistic themes have been employed that link it and 
 
 <!-- page 67 -->
 
-## Appendix II: The Haarlock Legacy Campaign A
+## Appendix II: The Haarlock Legacy Campaign
 
-lthough perfectly usable as a stand-alone adventure, Tattered Fates also forms part of the Haarlock Legacy campaign arc. The Legacy is an open plan, modular campaign whose parts, save for its conclusion, can be played (with some modification) in any order. The campaign’s individual adventures surround dark events centred on the Legacy and domains of a long vanished and infamous Rogue Trader, Erasmus Haarlock, and the dreadful power various factions hope to gain from his Legacy. By playing the adventures in the campaign, the Acolytes are drawn into a spiralling whirlpool of catastrophe and desperate struggle and begin to piece together the true horror of what is about to be unleashed on the Calixis Sector.
+Although perfectly usable as a stand-alone adventure, Tattered Fates also forms part of the Haarlock Legacy campaign arc. The Legacy is an open plan, modular campaign whose parts, save for its conclusion, can be played (with some modification) in any order. The campaign’s individual adventures surround dark events centred on the Legacy and domains of a long vanished and infamous Rogue Trader, Erasmus Haarlock, and the dreadful power various factions hope to gain from his Legacy. By playing the adventures in the campaign, the Acolytes are drawn into a spiralling whirlpool of catastrophe and desperate struggle and begin to piece together the true horror of what is about to be unleashed on the Calixis Sector.
 
 ## A Legacy of Terror
 

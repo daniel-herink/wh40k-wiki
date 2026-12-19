@@ -115,9 +115,9 @@ answers to rule queries, or just to pass on greetings, visit us online at
 
 “The universe itself twists like so many skeins of sinew in the hands of the Chaos Gods. They weave as they see fit, and their gift to me is that I see the threads. At this moment, all threads lead to Solace.”
 
-–Words of the Many-Eyed, Oracle of Chaos O
+–Words of the Many-Eyed, Oracle of Chaos
 
-riginally written for use at Gen Con Indy 2013, Binding Contracts is an adventure for Black Crusade. It is one of four linked scenarios that concern the fate of the Imperial world of Solace. While each adventure stands on its own as a complete module suitable for immediate play, a group that plays all four adventures will spot the connections between the events as they transpire around the hive world of Solace. This section includes a brief summary of each adventure to help the Game Master keep track of how they overlap if intending to run more than one of them.
+Originally written for use at Gen Con Indy 2013, Binding Contracts is an adventure for Black Crusade. It is one of four linked scenarios that concern the fate of the Imperial world of Solace. While each adventure stands on its own as a complete module suitable for immediate play, a group that plays all four adventures will spot the connections between the events as they transpire around the hive world of Solace. This section includes a brief summary of each adventure to help the Game Master keep track of how they overlap if intending to run more than one of them.
 
 ## BINDING CONTRACTS
 
@@ -157,9 +157,9 @@ Because these adventures were originally written for use at a convention, each o
 
 “Destiny is what we make of it. By this compact, in the name of the Ruinous Ones, the falsehood of calm ends today. Let waves of blood wash over this world as we tear that lie asunder!”
 
-–Kharthal, the Fist of Rage B
+–Kharthal, the Fist of Rage
 
-inding Contracts was originally designed for Heretics with an additional 2,000 xp (beyond their starting xp), but some of the foes within can still challenge more powerful Heretics. The GM should adjust the number of foes depending on how seasoned the group’s Heretics are, as well as on how many of them are Chaos Space Marines or humans dedicated to the Ruinous Powers. Players can use the premade characters found on pages 19–30 or create their own Heretics as described in the Black Crusade Core Rulebook.
+Binding Contracts was originally designed for Heretics with an additional 2,000 xp (beyond their starting xp), but some of the foes within can still challenge more powerful Heretics. The GM should adjust the number of foes depending on how seasoned the group’s Heretics are, as well as on how many of them are Chaos Space Marines or humans dedicated to the Ruinous Powers. Players can use the premade characters found on pages 19–30 or create their own Heretics as described in the Black Crusade Core Rulebook.
 
 ## Adventure
 
@@ -167,9 +167,9 @@ inding Contracts was originally designed for Heretics with an additional 2,000 x
 
 “This compact will end in everlasting infamy or in utter ruination. Either way, it should certainly be interesting.”
 
-–Gor-mok the Deceitful T
+–Gor-mok the Deceitful
 
-he Heretics are assembled because fate itself—speaking through the twisted mouth of a thrice-cursed oracle— has called them together. Their service is required to exploit a tremendous disaster in the proper way, and the rewards will be worth any effort. There is another sorcerer who would use the crisis in a way that serves himself rather than to glorify the will of the Ruinous Ones..
+The Heretics are assembled because fate itself—speaking through the twisted mouth of a thrice-cursed oracle— has called them together. Their service is required to exploit a tremendous disaster in the proper way, and the rewards will be worth any effort. There is another sorcerer who would use the crisis in a way that serves himself rather than to glorify the will of the Ruinous Ones..
 
 A long-lost Imperial voidcraft is fated to crash into Hive Solace. In a catastrophic instant, hundreds of thousands will die. Large portions of the massive structure will immediately collapse, sowing even greater death, fear, and confusion. Power, water, and ventilation systems shut down. Many who do not die will be trapped in a state of agony as they suffer with injuries induced by the crash or at the hands of their panicked fellows. Ravenous xenos will descend upon the desperate, causing even greater strife among the panicked mortals.
 
@@ -269,9 +269,9 @@ Currently, the Calixis Sector can ill afford a loss of this magnitude, but it al
 
 “Behold! Thy mind has seen the prophecy, and thou dost know the time and the place of his coming.”
 
-–Torestus 1:14 A
+–Torestus 1:14
 
-s the adventure opens, the Heretics are aboard a voidcraft devoted to the Ruinous Gods of the Warp. The vessel is under the command of an oracle of Chaos, known as “the Many-Eyed” (see Notable Persons). She recently had a vision of a terrible calamity that could be used to draw forth entities from the Warp into the physical realm. If a ritual is completed properly in the cataclysm’s wake, it could serve as a means to glorify the Ruinous Powers. Inspired by this vision, she has assembled the Heretics based on esoteric portents and intends to send them to disrupt Nereus’ plans by taking control of his ritual. After the players have had a chance to introduce their characters, Game Masters should read or paraphrase the following aloud:
+As the adventure opens, the Heretics are aboard a voidcraft devoted to the Ruinous Gods of the Warp. The vessel is under the command of an oracle of Chaos, known as “the Many-Eyed” (see Notable Persons). She recently had a vision of a terrible calamity that could be used to draw forth entities from the Warp into the physical realm. If a ritual is completed properly in the cataclysm’s wake, it could serve as a means to glorify the Ruinous Powers. Inspired by this vision, she has assembled the Heretics based on esoteric portents and intends to send them to disrupt Nereus’ plans by taking control of his ritual. After the players have had a chance to introduce their characters, Game Masters should read or paraphrase the following aloud:
 
 You’re still not entirely certain how you found yourself dragged into this mess. Yes, boarding this craft did get you out of a sticky situation, and yes, it is clear that you’re now working with someone who has the blessings of the unholy. However, the whole idea of another person having authority over you does not sit well. At all. For the moment, you’ve decided to let things play out. If the plan is worthwhile, then there should be an opportunity to seize it for your own purposes. Until then, well, if you play along, you might get the best chance to exploit things later. In the meantime, sitting in a smoky room, listening to this seer tell her story and scheme, well, maybe there could be something of value, eventually.
 
@@ -303,9 +303,9 @@ The infamous oracle is rumoured to have a strong connection to the entities that
 
 “This is not yet the time for action. Rather, it is the time to prepare the assembly so that they may know how to act when it comes in all its glory and dread.”
 
-–Torestus 2:37–38 T
+–Torestus 2:37–38
 
-his encounter involves the Heretics establishing contact with the community of Chaos mutants and malcontents that dwell in the lowest levels of Hive Solace. Many have suffered from the pollution and disease that both the world’s mines and its hives have created. Others became disenfranchised by the religious fanaticism that characterises Solace’s cultures and have turned to darker forms of worship. All of these represent potential allies for the Heretics. However, they must first establish contact and then persuade them of the value of their message. This begins after the characters reach the planet’s surface. Open the scene by reading or paraphrasing the following, taking into account anything the Heretics have done to alter the situation:
+This encounter involves the Heretics establishing contact with the community of Chaos mutants and malcontents that dwell in the lowest levels of Hive Solace. Many have suffered from the pollution and disease that both the world’s mines and its hives have created. Others became disenfranchised by the religious fanaticism that characterises Solace’s cultures and have turned to darker forms of worship. All of these represent potential allies for the Heretics. However, they must first establish contact and then persuade them of the value of their message. This begins after the characters reach the planet’s surface. Open the scene by reading or paraphrasing the following, taking into account anything the Heretics have done to alter the situation:
 
 Drop pod landings are always rattling, physically and mentally. There are countless legends of disastrous atmospheric entries and even more of landings in places that imprisoned the passengers. Fortunately, you encountered neither of those problems. The biggest excitement came from the fact that your drop pod hit the atmosphere under the cover of a meteor storm. Throughout the experience, you were concerned that a rogue meteor might penetrate the pod’s defences. Fortunately, the oracle’s foresight proved accurate, and you made it to the ground without incident. Now, you just need to find a ventilation duct for the mines, stumble through them in near-perfect darkness, and make contact with Solace’s population of renegades, all the while avoiding the notice of any of the world’s defenders, of course.
 
@@ -419,9 +419,9 @@ After the Heretics have assembled their followers, proceed to Ascension (see pag
 
 “Just as thy spirit has leapt to know the words of the Dark Gods, so too must thy body rise so that the working can be fully realised.”
 
-–Torestus 2:19 T
+–Torestus 2:19
 
-he oracle has already told the Heretics when to expect the arrival of the comet. Because of what has been foreseen, they are aware of exactly how much time they have to prepare for the impending catastrophe. The defenders of Hive Solace are certain to be caught unprepared, but the servants of the Ruinous Powers are prepared to fully exploit this moment of vulnerability. Working with their NPC allies, the characters have ample time to lay out their plan in exhaustive detail.
+The oracle has already told the Heretics when to expect the arrival of the comet. Because of what has been foreseen, they are aware of exactly how much time they have to prepare for the impending catastrophe. The defenders of Hive Solace are certain to be caught unprepared, but the servants of the Ruinous Powers are prepared to fully exploit this moment of vulnerability. Working with their NPC allies, the characters have ample time to lay out their plan in exhaustive detail.
 
 Game Masters are encouraged to be liberal in providing information regarding the specifics of the catastrophe. The Heretics can certainly know that the disaster is likely to cause millions of deaths, that it is certain to knock out power and basic services to the hive, and that a large portion of Hive Solace is fated to be utterly annihilated in the event. This combination of facts should make it clear that infiltrating the upper levels prior to the comet’s strike is largely pointless. In fact, such a strategy would be inexcusably dangerous. The characters should also realise that their plan must depend upon climbing through stairs, ladders, and maintenance shafts, or potentially even using climbing equipment to scale certain sections. Without power, the hive’s internal locomotion systems are effectively useless. Their plans must work around this additional challenge.
 
@@ -463,9 +463,9 @@ The GM should keep an eye on the clock at this stage, budgeting at least an hour
 
 “Take care whom you beseech. For not all the powers can respond in the same way. All seek immediate fulfilment, but a few sometimes remember those who have served them ably.”
 
-–Torestus 3:4–6 T
+–Torestus 3:4–6
 
-his portion of the adventure represents the final challenge for the Heretics. They must seize control of the Sorcerer Nereus’ scheme, lest they become some of its first victims. Before they can reach this stage, they must identify his location within the upper levels of the spire. After finding him, overpowering him is comparatively easy, as his focus is entirely devoted to maintaining the delicate ritual that he is conducting. Of course, if they do overpower him they must seize control of the ritual for themselves, for without guidance it will surely run wildly out of control.
+This portion of the adventure represents the final challenge for the Heretics. They must seize control of the Sorcerer Nereus’ scheme, lest they become some of its first victims. Before they can reach this stage, they must identify his location within the upper levels of the spire. After finding him, overpowering him is comparatively easy, as his focus is entirely devoted to maintaining the delicate ritual that he is conducting. Of course, if they do overpower him they must seize control of the ritual for themselves, for without guidance it will surely run wildly out of control.
 
 The defenders of the upper level of the spire are significantly better equipped and trained than those working the lower levels. However, they are more focused on protecting their benefactors than they are in attempting to secure Hive Solace. In essence, at this stage, all of the nobles who inhabit the most elite and secure spires of the hive are desperately attempting to escape its confines. As a consequence, the security forces are simply trying to escort their wards to freedom. They readily take token shots at the Heretics, but they try to avoid sustained firefights.
 
@@ -501,9 +501,9 @@ this shattered world.
 
 “Well, we destroyed the highest tower of our hated enemy, brought low the works of man, and shattered the very veneer of sanity smeared so tastelessly across this place. I only regret not having said anything witty when we cast down our rivals, but I suppose we can always claim that I did when we have our new minions engrave our unspeakable deeds into the monuments they build to us. Now, where are we headed next?”
 
-–Antiphon Gregor, Disciple of Whispered Perfection C
+–Antiphon Gregor, Disciple of Whispered Perfection
 
-haracters who successfully complete this scenario earn Infamy and Experience for their service. In addition to the rewards included here, Game Masters may choose to grant additional awards for excellent roleplaying as discussed on Black Crusade Core Rulebook page 266.
+Characters who successfully complete this scenario earn Infamy and Experience for their service. In addition to the rewards included here, Game Masters may choose to grant additional awards for excellent roleplaying as discussed on Black Crusade Core Rulebook page 266.
 
 ## EXPERIENCE REWARDS
 
@@ -540,9 +540,9 @@ Each Heretic who takes part in a successful attempt to secure the ritual from Ne
 
 “The Dark Gods wish us to slay these creatures! Why else would they have placed them so conveniently in our path? To the slaughter, brothers and sisters! For who are we to question the unfathomable desires of the Ruinous Ones?”
 
-–Goshi Kogen, Sorcerer of the Numberless Names T
+–Goshi Kogen, Sorcerer of the Numberless Names
 
-he following characters play a significant role in this scenario but are not present in the Black Crusade Core Rulebook.
+The following characters play a significant role in this scenario but are not present in the Black Crusade Core Rulebook.
 
 ## TERMAGANT
 

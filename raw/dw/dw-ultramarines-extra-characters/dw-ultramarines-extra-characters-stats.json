@@ -10,6 +10,7 @@
  "rotated_dropped": 36,
  "table_dropped": 140,
  "running_dropped": 2,
+ "drop_caps": 0,
  "tables_rendered": 1,
  "lig_joins": 0,
  "dup_ratio": 0.0,

@@ -71,9 +71,9 @@ step, and page references are included to refer back to the core rulebook. Howev
 
 <!-- page 4 -->
 
-## Starship Construction Summary T
+## Starship Construction Summary
 
-o begin constructing a ROGUE TRADER starship, follow these steps:
+To begin constructing a ROGUE TRADER starship, follow these steps:
 
 ## STEP 1: DETERMINE SHIP POINTS
 
@@ -147,9 +147,9 @@ Supplemental Components Appropriate Hull Types Power Space SP Macrobatteries Thu
 
 <!-- page 7 -->
 
-## Starship Combat Summary S
+## Starship Combat Summary
 
-tarship combat is conducted over a series of rounds, with each starship taking one turn during that round. In space combat, the rounds are referred to as Strategic Rounds, and the turns are referred to as Strategic Turns.
+Starship combat is conducted over a series of rounds, with each starship taking one turn during that round. In space combat, the rounds are referred to as Strategic Rounds, and the turns are referred to as Strategic Turns.
 
 ## COMBAT SEQUENCE
 

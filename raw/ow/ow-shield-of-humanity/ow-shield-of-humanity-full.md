@@ -157,9 +157,9 @@ Introduction
 
 “For every guardsman whose boots hit the ground, there is the sage that added his name to the tallies, the Enginseer that blessed his weapon, the priest that blessed his soul, and the countless others. It is these auxiliaries that will see him through to the completion of his holy duty.”
 
-–Lord Marshal Ghanzorik S
+–Lord Marshal Ghanzorik
 
-hield of Humanity is a supplement for Only War focused on the auxiliary forces that support the soldiers in the thick of the fighting on the battlefields throughout the galaxy of the 41st millennium. Bolstering the men and women of the Imperial Guard both on the front lines and behind, these specialists take up arms alongside their brethren, forge their engines of war, and fortify their souls against the darkness they face.
+Shield of Humanity is a supplement for Only War focused on the auxiliary forces that support the soldiers in the thick of the fighting on the battlefields throughout the galaxy of the 41st millennium. Bolstering the men and women of the Imperial Guard both on the front lines and behind, these specialists take up arms alongside their brethren, forge their engines of war, and fortify their souls against the darkness they face.
 
 #### WHAT’S IN THIS BOOK?
 
@@ -199,9 +199,9 @@ field of battle.
 
 <!-- page 6 -->
 
-## Auxiliary Forces in the Spinward Front T
+## Auxiliary Forces in the Spinward Front
 
-he Imperial Guard is a vast and sprawling organisation, encompassing not just regiments of guardsmen, formations of armoured fighting vehicles, and battalions of artillery, but also legions of support personnel. These are the men and women who provide the core regimental formations of Imperial forces in the Spinward Front with a variety of specialised skills and support, without which they could not hope to operate. Pitted against the Severan Dominate and the reckless aggression of the Ork hordes, it falls to these auxiliary units to take on the jobs that ordinary Imperial Guardsmen cannot accomplish; maintaining their battle tanks, tending to their morale, and providing specialist battlefield expertise in infiltration, fire support, or assault.
+The Imperial Guard is a vast and sprawling organisation, encompassing not just regiments of guardsmen, formations of armoured fighting vehicles, and battalions of artillery, but also legions of support personnel. These are the men and women who provide the core regimental formations of Imperial forces in the Spinward Front with a variety of specialised skills and support, without which they could not hope to operate. Pitted against the Severan Dominate and the reckless aggression of the Ork hordes, it falls to these auxiliary units to take on the jobs that ordinary Imperial Guardsmen cannot accomplish; maintaining their battle tanks, tending to their morale, and providing specialist battlefield expertise in infiltration, fire support, or assault.
 
 It is a great and glorious calling to go to war alongside the armies of the Imperium, and while myriad forces of soldiers and support are constantly at work both behind and on the front lines, each one knows that without its aid the Imperial Guard could not do its job. Unlike the various allied formations a regiment might find itself fighting alongside, ranging from barely trained local planetary defence force formations struggling to survive to shadowy Inquisitorial detachments consumed by their own agendas, these are dedicated support personnel integrated into the regiment. This permanent attachment creates a strange relationship between Guardsman and such forces, but one that often leads to mutual respect and admiration. The Guardsman knows that, without the Enginseer to bless his Chimera, the Confessor to absolve him of his sins, or the Ogryn to lead the assault, he may not long survive the rigours of war.
 
@@ -419,9 +419,9 @@ I have r arely had cause to pr aise our ab human alli es; the sma ll ones are no
 
 “A man can ask for no greater gift than a glorious death in the service of the Emperor and the protection of Mankind.”
 
-–Confessor Shiloh Norvus T
+–Confessor Shiloh Norvus
 
-he Only War Core Rulebook presents a number of renowned Regiments hailing from across the Imperium as well as in-depth rules for Regiment creation, affording players and GMs numerous options. This chapter expands on that content with three new Regiments and numerous options for Regiment creation, including new home worlds, training and equipment doctrines, and regimental drawbacks—detrimental options that grant additional Regiment Creation points to spend on doctrines. In addition to these extra points, drawbacks grant numerous opportunities to enhance roleplaying experiences and uniquely define a Regiment.
+The Only War Core Rulebook presents a number of renowned Regiments hailing from across the Imperium as well as in-depth rules for Regiment creation, affording players and GMs numerous options. This chapter expands on that content with three new Regiments and numerous options for Regiment creation, including new home worlds, training and equipment doctrines, and regimental drawbacks—detrimental options that grant additional Regiment Creation points to spend on doctrines. In addition to these extra points, drawbacks grant numerous opportunities to enhance roleplaying experiences and uniquely define a Regiment.
 
 The new Regiments in this chapter are drastically different from previous Regiments. Two consisting entirely of abhumans and a third, the Crimson Guard of the Lathe Worlds, that is not a true Imperial Guard force at all, but rather represents the militant might of the Adeptus Mechanicus’ sovereign domains. Choosing one of these Regiments promises a very different campaign than one that uses a more traditional Imperial Guard Regiment. While these Regiments excel in certain areas, they are also clearly limited in some ways. For groups that wish to have a more well-rounded squad, a discussion of variant group formations beginning on page 39 allow players to bring together characters from vastly different backgrounds to fight together in the name of the Emperor.
 
@@ -449,9 +449,9 @@ Finally, this chapter concludes with a discussion of the diverse backgrounds tha
 
 “Here’s a piece of advice if you’re going to be serving alongside those runts—watch your pockets.”
 
-–Lance-Corporal Holf Arven I
+–Lance-Corporal Holf Arven
 
-nstead of creating their characters’ regiment, players may choose one of the following. These present examples of what players can do with the new Regiment Creation options that follow later in the chapter. Each entry outlines a brief history of the regiment and its founding, its signature combat tactics and equipment, and the part it is currently playing in the Spinward Front. These Regiments were created using the Regiment Creation rules found on page 58 of the Only War Core Rulebook in combination with the new regimental options beginning on page 27 of this book.
+Instead of creating their characters’ regiment, players may choose one of the following. These present examples of what players can do with the new Regiment Creation options that follow later in the chapter. Each entry outlines a brief history of the regiment and its founding, its signature combat tactics and equipment, and the part it is currently playing in the Spinward Front. These Regiments were created using the Regiment Creation rules found on page 58 of the Only War Core Rulebook in combination with the new regimental options beginning on page 27 of this book.
 
 ## ABHUMANS IN THE IMPERIAL GUARD
 
@@ -477,9 +477,9 @@ While it is commonly professed that the Adeptus Mechanicus pays worship to the E
 
 “I think I speak for most of the boys when I say that we’re more worried about running out of rations than we are of running into the enemy.”
 
-–Sergeant Gip Hendersnoot C
+–Sergeant Gip Hendersnoot
 
-yprian’s Gate is a Ratling home world located in the Hazeroth Abyss Subsector of Calixis. This verdant world particularly stands out from the other planets of the Hazeroth Abyss, which has a reputation as a cold and desolate region. Classified as a pleasure world due to idyllic environs and lack of industrialisation or dangerous flora and fauna, it is a retreat for nobles from across the sector, from the spires of Scintilla to the manses of Malfi. The surface of Cyprian’s Gate is covered largely in temperate grasslands and forest, while a high mountain chain divides the main continent. Frozen caps cover both poles, and needless to say the native Ratlings avoid these inhospitable areas, preferring the rich farmland of the equatorial regions. Compared to many worlds in the sector, Cyprian’s Gate is distinctly lacking in exploitable natural resources, with no valuable ores, gases, or other compounds to speak of. It is also notably lacking an exploitable workforce, for Ratlings are ill-suited to manual labour even when pressed to the task. This, in combination with the desires of the Calixian nobility to maintain unspoilt regions for their own private sanctuary, explains the lack of industrialisation or other development of Cyprian’s Gate.
+Cyprian’s Gate is a Ratling home world located in the Hazeroth Abyss Subsector of Calixis. This verdant world particularly stands out from the other planets of the Hazeroth Abyss, which has a reputation as a cold and desolate region. Classified as a pleasure world due to idyllic environs and lack of industrialisation or dangerous flora and fauna, it is a retreat for nobles from across the sector, from the spires of Scintilla to the manses of Malfi. The surface of Cyprian’s Gate is covered largely in temperate grasslands and forest, while a high mountain chain divides the main continent. Frozen caps cover both poles, and needless to say the native Ratlings avoid these inhospitable areas, preferring the rich farmland of the equatorial regions. Compared to many worlds in the sector, Cyprian’s Gate is distinctly lacking in exploitable natural resources, with no valuable ores, gases, or other compounds to speak of. It is also notably lacking an exploitable workforce, for Ratlings are ill-suited to manual labour even when pressed to the task. This, in combination with the desires of the Calixian nobility to maintain unspoilt regions for their own private sanctuary, explains the lack of industrialisation or other development of Cyprian’s Gate.
 
 For generations, tensions have existed between the visiting nobility and the native Ratlings. While personable, the Ratlings lack the social decorum which the nobles expect, failing to show what the nobility consider due deference. In addition, the nobles regularly level accusations of theft at the natives. Of course, Ratlings are known for their light fingers with good reason, and there is doubtless some veracity to these claims. Despite these tensions, many Ratlings find employment as the personal chefs of nobles, or in other servile duties. However, many Ratlings resent the pompous attitudes of the nobility, and even those in their employ tend to be less than completely loyal. Those who do
 
@@ -593,9 +593,9 @@ dangerous tasks.
 
 “Emperor want us fight, so we fight. Krup want make Emperor happy.”
 
-–Krup, Bone ’ead of the Orcan 97th, 3rd platoon, 1st squad I
+–Krup, Bone ’ead of the Orcan 97th, 3rd platoon, 1st squad
 
-n the wake of the Angevin Crusade, the colonists and Administratum tithe assayers swept through the newly conquered worlds of the nascent Calixis Sector, cataloguing planets and determining their usefulness to the Imperium. The world designated Orcus was found to be unsuitable for colonisation due to its high gravity, yet, paradoxically, was already inhabited. Administratum census proctori and Adeptus Mechanicus genetors confirmed within one year that the human-descended denizens of Orcus were stable abhumans, classifying them as Ogryns. The representatives of the Priesthood of Earth began the task of bringing Orcus into the Imperial fold. He classified the planet, its native flora and fauna, and its abhuman inhabitants; but it would be many years before the Administratum found an appropriate purpose for the inhospitable world.
+In the wake of the Angevin Crusade, the colonists and Administratum tithe assayers swept through the newly conquered worlds of the nascent Calixis Sector, cataloguing planets and determining their usefulness to the Imperium. The world designated Orcus was found to be unsuitable for colonisation due to its high gravity, yet, paradoxically, was already inhabited. Administratum census proctori and Adeptus Mechanicus genetors confirmed within one year that the human-descended denizens of Orcus were stable abhumans, classifying them as Ogryns. The representatives of the Priesthood of Earth began the task of bringing Orcus into the Imperial fold. He classified the planet, its native flora and fauna, and its abhuman inhabitants; but it would be many years before the Administratum found an appropriate purpose for the inhospitable world.
 
 Orcus is a largely barren world of rocky crags and plateaus. The native animal life tends toward the large and dangerous, while the flora consists primarily of hardy grasses and mosses. Saltwater oceans cover approximately a quarter of Orcus’s surface, fed by freshwater streams that flow from the craggy mountain peaks. Orcus’ native inhabitants primarily live on the equatorial region’s rocky highlands and lowland planes, although smaller communities can be found in the mountains and even wandering the frozen tundra of its poles. The native Ogryns are hearty enough to survive almost anywhere on the world’s surface. The Ogryn inhabitants of Orcus live a primarily hunter-gatherer lifestyle,
 
@@ -737,9 +737,9 @@ The Orcan 97th is one of the regiments raised in the aftermath of the Imperium�
 
 “The enemy outnumber us approximately five to one. Based on available data I estimate our likelihood of victory at 96.7%.”
 
-–Venatorius Decani Solus Excarn, before the Third Battle of Jankyr Field I
+–Venatorius Decani Solus Excarn, before the Third Battle of Jankyr Field
 
-n the wake of the so-called War of Brass from 738 to 740.M41, the Skitarii legions of the Calixis Sector were in tatters, leaving the notoriously independent Lathe Worlds without a reliable defence force. It was at this time that the leaders of the Adeptus Mechanicus Calixis began discretely building a new fighting force, its original members drawn from military-minded Tech-Priests from across the sector. The force that would one day be known as the Crimson Guard was centuries in the making, built in secrecy at installations hidden across the Adeptus Mechanicus’s holdings. The end result was an elite force dubbed the Venatorii, which would remain separate from the still-recovering Skitarii legions, even once they resumed their full capacity.
+In the wake of the so-called War of Brass from 738 to 740.M41, the Skitarii legions of the Calixis Sector were in tatters, leaving the notoriously independent Lathe Worlds without a reliable defence force. It was at this time that the leaders of the Adeptus Mechanicus Calixis began discretely building a new fighting force, its original members drawn from military-minded Tech-Priests from across the sector. The force that would one day be known as the Crimson Guard was centuries in the making, built in secrecy at installations hidden across the Adeptus Mechanicus’s holdings. The end result was an elite force dubbed the Venatorii, which would remain separate from the still-recovering Skitarii legions, even once they resumed their full capacity.
 
 The Crimson Guard, known for their red carapace armour and robes, are elite even in comparison to the Skitarii. Heavily augmented and endowed with the same unique implants that mark out all members of the Tech- Priesthood, albeit enhanced for combat purposes, the Venatorii are nothing less than an elite formation of militant Tech- Priests. Each member of the Crimson Guard is clad in sophisticated and lightweight carapace armour, forged under the unique gravity conditions of the Lathe Worlds. Perhaps the most distinguishing aspect of the Venatorii’s equipment is the use of integrated weapons—rare patterns of energy weaponry that draw their power and ammunition
 
@@ -827,9 +827,9 @@ As with all matters on Lathe-Hadd, the deployment of the Crimson Guard has spark
 
 –Knight-Lieutenant Omar Kelleinos,
 
-101st Samosene Musketeers T
+101st Samosene Musketeers
 
-he following Regimental Options provide players and Game Masters with additional options for the creation of both player and NPC Imperial Guard Regiments from across the Calixis Sector and the wider Imperium. These options broaden the possibilities for Regiment Creation, while some individual options are more narrow than those included in the Only War Core Rulebook. Though some options might seem to overlap with existing ones, these new choices will allow players more leeway in constructing the kind of Regiment they want to play.
+The following Regimental Options provide players and Game Masters with additional options for the creation of both player and NPC Imperial Guard Regiments from across the Calixis Sector and the wider Imperium. These options broaden the possibilities for Regiment Creation, while some individual options are more narrow than those included in the Only War Core Rulebook. Though some options might seem to overlap with existing ones, these new choices will allow players more leeway in constructing the kind of Regiment they want to play.
 
 #### NEW HOME WORLDS
 
@@ -1151,9 +1151,9 @@ While Warp travel is the only method by which the forces of the Imperium can tra
 
 “The regiment must function as a properly anointed machine. For this to happen, all elements, including support elements to the regiment and representatives of the blessed Adeptus Mechanicus, most holy Adeptus Ministorum, and any brethren from the other Imperial Adeptus, must fight as one in the service of Mankind and the Immortal Emperor.”
 
-–Excerpt from the Tactica Imperialis T
+–Excerpt from the Tactica Imperialis
 
-he Imperial Guard forces on the Spinward Front include countless millions of ordinary men and women fighting against impossible odds with nothing but their training, flak armour, and lasguns. However, amongst these ordinary men and women are some individuals who are something more than ordinary, although their struggles are no less remarkable for this. Abhumans have their own struggles to deal with, fighting for an Imperium which largely sees them as inferiors or worse. And while abhumans have certain advantages that make them adept at specific roles in the Imperial Guard, they also have striking disadvantages compared to ordinary men and women, leaving them illsuited for many tasks. Ratlings are agile and have uncanny senses, but are physically weak and frail, leaving them unfit for prolonged firefights or close-quarters engagements. Their size is both an advantage and a hindrance, enhancing their stealth abilities and presenting a smaller profile in long-range engagements, but meaning that even their ordinary human foes amongst the Severan Dominate tower over them—let alone the Orks of Waaagh! Grimtoof. Ogryns, of course, are quite the opposite, being larger even than an Ork Warboss, with immense strength and physical fortitude. And while Ratlings are nimble and swift, Ogryns are slow and plodding, with thick and clumsy fingers suited only for the most basic and sturdy of weapons. Additionally, Ogryns possess an extremely limited intellect, requiring assistance to comply with any but the most basic orders.
+The Imperial Guard forces on the Spinward Front include countless millions of ordinary men and women fighting against impossible odds with nothing but their training, flak armour, and lasguns. However, amongst these ordinary men and women are some individuals who are something more than ordinary, although their struggles are no less remarkable for this. Abhumans have their own struggles to deal with, fighting for an Imperium which largely sees them as inferiors or worse. And while abhumans have certain advantages that make them adept at specific roles in the Imperial Guard, they also have striking disadvantages compared to ordinary men and women, leaving them illsuited for many tasks. Ratlings are agile and have uncanny senses, but are physically weak and frail, leaving them unfit for prolonged firefights or close-quarters engagements. Their size is both an advantage and a hindrance, enhancing their stealth abilities and presenting a smaller profile in long-range engagements, but meaning that even their ordinary human foes amongst the Severan Dominate tower over them—let alone the Orks of Waaagh! Grimtoof. Ogryns, of course, are quite the opposite, being larger even than an Ork Warboss, with immense strength and physical fortitude. And while Ratlings are nimble and swift, Ogryns are slow and plodding, with thick and clumsy fingers suited only for the most basic and sturdy of weapons. Additionally, Ogryns possess an extremely limited intellect, requiring assistance to comply with any but the most basic orders.
 
 These advantages and disadvantages mean that Only War games with a large number of abhumans require particular considerations. In a game in which all the Player Characters are members of an abhuman regiment, the Crimson Guard, or another supplementary force, the Squad might not be suitable for certain common mission types. With any regiment, the GM should consider the nature of the Squad when preparing missions and adventures, but this is particularly true for regiments of support specialists. However, this is not to say that the GM should necessarily avoid missions that challenge the PCs’ weaknesses. Such a mission, used sparingly, can make for an exciting and very different episode, and reflects the often cruel nature of both fate and the Departmento Munitorum general staff. For instance, a mission that requires a Ratling Squad to engage in vicious trenchfighting might seem inappropriate, but by highlighting
 
@@ -1215,9 +1215,9 @@ Auxiliaries allow plentiful opportunities for roleplaying and story development.
 
 –Arch Militant Hedro Covictus from his
 
-sermon, The Wages of Faith is Retribution T
+sermon, The Wages of Faith is Retribution
 
-he Only War Core Rulebook contains many support and auxiliary roles for players to choose from in addition to the broad specialist roles typically found within the numerous ranks of the Imperial Guard. Some, such as the enigmatic Enginseers of the Adeptus Mechanicus ensure that the vast legions that fight in the Emperor’s name do not grind to a halt in the midst of their monumental task. Others, such as the zealous servants of the Ecclesiarchy work tirelessly to uphold the faith of their charges in the face of the untold horrors of warfare in the 41st Millennium. Though rightly feared and often viewed with suspicion, the abilities and support of these individuals are vital to the herculean efforts of the Imperial war machine.
+The Only War Core Rulebook contains many support and auxiliary roles for players to choose from in addition to the broad specialist roles typically found within the numerous ranks of the Imperial Guard. Some, such as the enigmatic Enginseers of the Adeptus Mechanicus ensure that the vast legions that fight in the Emperor’s name do not grind to a halt in the midst of their monumental task. Others, such as the zealous servants of the Ecclesiarchy work tirelessly to uphold the faith of their charges in the face of the untold horrors of warfare in the 41st Millennium. Though rightly feared and often viewed with suspicion, the abilities and support of these individuals are vital to the herculean efforts of the Imperial war machine.
 
 #### Mixed Regiments
 
@@ -1305,9 +1305,9 @@ The inclusion of such auxiliary units into a regiment is rarely easy, and many o
 
 “By the will of the Omnissiah, I have restored this tank. Now it shall act as an extension of myself. Where my flesh is weak, this glorious machine shall not fail.”
 
-–Primordinate Daxos, Architectus Magna T
+–Primordinate Daxos, Architectus Magna
 
-he Imperial Guard crushes its enemies under the boots of its guardsmen and the treads of its massive tanks. Behind those massive war machines stride the Tech- Priests of Mars, Enginseers that keep those vehicles operating at peak efficiency and repair battle damage incurred by the enemies of the Imperium. However, even amongst that august order, there are some Enginseers who have a deeper rapport with the machine spirits of the Imperial Guard war vehicles, Tech-Priests who commune with the angry heart of a Leman Russ battle tank, or coax the failing power plant of a Valkyrie back to life. Many other Tech-Priests look upon these skilled Enginseers as blessed, currying particular favour with the Omnissiah and having a special bond with the machine spirits under their care.
+The Imperial Guard crushes its enemies under the boots of its guardsmen and the treads of its massive tanks. Behind those massive war machines stride the Tech- Priests of Mars, Enginseers that keep those vehicles operating at peak efficiency and repair battle damage incurred by the enemies of the Imperium. However, even amongst that august order, there are some Enginseers who have a deeper rapport with the machine spirits of the Imperial Guard war vehicles, Tech-Priests who commune with the angry heart of a Leman Russ battle tank, or coax the failing power plant of a Valkyrie back to life. Many other Tech-Priests look upon these skilled Enginseers as blessed, currying particular favour with the Omnissiah and having a special bond with the machine spirits under their care.
 
 In the Spinward Front, a Tech-Priest Enginseer who demonstrates such a level of mystical understanding with Imperial Guard tanks, transports, flyers and utility vehicles is sometimes given the title Architectus Magna. With the Imperial Guard forces stretched to the limit facing both Grimtoof ’s Ork hordes and the traitor regiments of the Severan Dominate, keeping the Imperium’s war machines functional is a high priority for Lord General Ghanzorik. Thus, it is no surprise that Tech-Priest Enginseers distinguishing themselves with the expertise of an Architectus Magna are in high demand. There is a rumour amongst the officer corps of the Spinward Front that a secret “list” of Architectus Magna is circulated amongst many Departmento Munitorum agents and clerks, directing
 
@@ -1455,9 +1455,9 @@ However they accomplish it, the Player Characters should eventually discover tha
 
 “You have abandoned the truth of the machine. You are blasphemy. Your excuses are not our concern. Your elimination is.”
 
-–Mortigol Caelix, Exemplar of the Lathes T
+–Mortigol Caelix, Exemplar of the Lathes
 
-he Lathe Worlds are a set of highly-developed strongholds of the Adeptus Mechanicus in the Calixis Sector, ruled over by a council of Archmagos and dedicated to protecting the secrets of the Machine Cult. Several centuries ago, a series of wars severely drained the Lathe Worlds’ military forces, prompting one Archmagos—Korvikal Quietus—to formulate a special plan to eliminate this vulnerability. Archmagos Quietus assembled a group of Tech-Priests highly trained in the arts of battle. This force was named the Venatorii, but—due to their unique organization and distinctive crimson armour—those few outside the Mechanicus aware of the group’s existence soon dubbed it the Crimson Guard.
+The Lathe Worlds are a set of highly-developed strongholds of the Adeptus Mechanicus in the Calixis Sector, ruled over by a council of Archmagos and dedicated to protecting the secrets of the Machine Cult. Several centuries ago, a series of wars severely drained the Lathe Worlds’ military forces, prompting one Archmagos—Korvikal Quietus—to formulate a special plan to eliminate this vulnerability. Archmagos Quietus assembled a group of Tech-Priests highly trained in the arts of battle. This force was named the Venatorii, but—due to their unique organization and distinctive crimson armour—those few outside the Mechanicus aware of the group’s existence soon dubbed it the Crimson Guard.
 
 The training, discipline, augmentation and wargear of the Crimson Guard set them apart as an elite fighting unit of the Lathe Worlds, and many of their number were dispatched into the Spinward Front to fend off any potential threats to the Adeptus Mechanicus in the Calixis Sector. Even amongst these celebrated warriors, there are some who stand out; Crimson Guard whose combat skills rival the most hardened veteran, with a familiarity
 
@@ -1605,9 +1605,9 @@ If the Player Characters can convince him of the necessity of their orders, Haga
 
 “It’s not the drones that give me chills, it’s their master. Too many eyes, that one. An’ I’m not talking about the seven he’s got in his head.”
 
-–Tannog Rhyd, Ratling sharpshooter W
+–Tannog Rhyd, Ratling sharpshooter
 
-hen the Imperial Guard goes to war, they are often accompanied by Tech-Priests of Mars, specialised Enginseers who are privy to the mystical secrets of the machine spirits of the regiment’s armoured vehicles. The presence of an Enginseer is vital for the regiment’s machines to function effectively on the battlefield, and it is they who effect field repairs to damaged equipment, either alone or aided by teams of servitors. In the midst of conflicts the size of the Spinward Front, some Enginseers distinguish themselves above and beyond, gaining significant experience as a veteran in dealing with nearly any damage that a war can inflict upon the sacred machine spirits of his charges. Such Enginseers gain a measure of seniority and authority in dealing with Adeptus Mechanicus operations in concert with the Imperial Guard, and it is often they who coordinate actions with other Enginseers in the same warzone to provide optimal efficiency in their tasks.
+When the Imperial Guard goes to war, they are often accompanied by Tech-Priests of Mars, specialised Enginseers who are privy to the mystical secrets of the machine spirits of the regiment’s armoured vehicles. The presence of an Enginseer is vital for the regiment’s machines to function effectively on the battlefield, and it is they who effect field repairs to damaged equipment, either alone or aided by teams of servitors. In the midst of conflicts the size of the Spinward Front, some Enginseers distinguish themselves above and beyond, gaining significant experience as a veteran in dealing with nearly any damage that a war can inflict upon the sacred machine spirits of his charges. Such Enginseers gain a measure of seniority and authority in dealing with Adeptus Mechanicus operations in concert with the Imperial Guard, and it is often they who coordinate actions with other Enginseers in the same warzone to provide optimal efficiency in their tasks.
 
 In the Spinward Front, an Enginseer with these skills is occasionally referred to as an “Enginseer Prime,” referring to their breadth of experience and steady performance under fire. Excelling at general battlefield mechanical tasks, an Enginseer Prime uses his skills, wargear, and augmetics to ensure that the
 
@@ -1749,9 +1749,9 @@ If the Player Characters succeed in the first part of the plan, all goes well—
 
 “So I asks meself, what would Colonel Straker do? Easy I says, e’d probably yell at me for bloody standin’ about and not smashin’ things with me mates. So that’s what I did. They even gave me this ere shiny medal when I was through.”
 
-–Specialist Nift, Bone ‘ead 1st class, speaking candidly about his promotion A
+–Specialist Nift, Bone ‘ead 1st class, speaking candidly about his promotion
 
-mong the dim-witted Ogryn species there exist certain rare individuals who, despite their primitive mind-set, exhibit a rare glimmer of intelligence, problem solving capabilities, memory, or natural drive. Such individuals quickly stand out among their brethren, making them ideal candidates for Biochemical Ogryn Neural Enhancement. Recipients of such procedures generally refer to themselves as Bone ’eads and possess enhanced cognitive capabilities well beyond those of an unaltered specimen. Many are able to remember their own names, count some of their fingers, or even make tactical decisions beyond hitting things— capabilities that quickly mark them as eligible for positions of limited authority.
+Among the dim-witted Ogryn species there exist certain rare individuals who, despite their primitive mind-set, exhibit a rare glimmer of intelligence, problem solving capabilities, memory, or natural drive. Such individuals quickly stand out among their brethren, making them ideal candidates for Biochemical Ogryn Neural Enhancement. Recipients of such procedures generally refer to themselves as Bone ’eads and possess enhanced cognitive capabilities well beyond those of an unaltered specimen. Many are able to remember their own names, count some of their fingers, or even make tactical decisions beyond hitting things— capabilities that quickly mark them as eligible for positions of limited authority.
 
 Bone ’eads are often the brains of their units, and other Ogryn look to them for leadership both on and off the battlefield. To other Ogryns, the fact that a Bone ’ead even holds his rank is often reason enough to obey, and most are content to trust that anyone who remembers as much as a Bone ’ead probably knows best anyway. As such, a Bone ’ead’s unit often has few disciplinary problems and a clearly established hierarchy, assuming everyone remembers what they are supposed to be doing at any given time.
 
@@ -1875,9 +1875,9 @@ Every unit within the Imperial Guard undergoes regular training in order to expe
 
 –Tug the Ogryn, before slaying an Ork Nob
 
-with his own “liberated” Power Klaw A
+with his own “liberated” Power Klaw
 
-n Ogryn’s primitive nature is the direct result of the harsh environment in which they develop; the cold, feral worlds of ice and death that the Ogryn species calls home providing little incentive for mental development. As such, an Ogryn embodies the most primitive aspects of humanity, though greatly enhanced and exaggerated due to their severe retrogression. Yet, in spite of their dimwittedness, they possess an underlying savagery and hardy physique that makes them incredibly useful on the battlefields of the 41st Millennium.
+An Ogryn’s primitive nature is the direct result of the harsh environment in which they develop; the cold, feral worlds of ice and death that the Ogryn species calls home providing little incentive for mental development. As such, an Ogryn embodies the most primitive aspects of humanity, though greatly enhanced and exaggerated due to their severe retrogression. Yet, in spite of their dimwittedness, they possess an underlying savagery and hardy physique that makes them incredibly useful on the battlefields of the 41st Millennium.
 
 The Imperium of Man often recruits these massive creatures as shock troops, arming them with crude and simple weapons before pointing them at the enemy and unleashing them on their foes. Ogryn are well suited to such tactics, their underdeveloped brains rarely registering pain and injury as they smash into the enemy’s lines. Though equipped with powerful Ripper Guns, every Ogryn is highly capable in close combat, their primitive brutality and massive physiques allowing them to crush their foes with a savagery few adversaries can match.
 
@@ -1999,9 +1999,9 @@ Bulwark’s are often used as blunt instruments in combat; weapons to be thrown 
 
 –Guardsman Leisse explaining the poor state of an Ogryn
 
-Specialist’s firearm to the Regimental Quartermaster A
+Specialist’s firearm to the Regimental Quartermaster
 
-n Ogryn’s ranged weapon proficiency may vary greatly from individual to individual; often coming down to the Ogryn’s individual dexterity and whether or not he is able remember how to operate the firearm in combat. Regardless, Ogryns are markedly uncoordinated as a rule, and any attempts at accuracy often produce results that are mixed at best. Even the most skilled Ogryn “marksman” rarely approaches the exacting degree of precision expected of the average Imperial Guardsman. However, there are many Ogryn who derive substantial enjoyment from the mere act of firing their weapon regardless of accuracy, instead revelling in the raw destructive power in their hands as they thoughtlessly expend countless rounds of ammunition downrange.
+An Ogryn’s ranged weapon proficiency may vary greatly from individual to individual; often coming down to the Ogryn’s individual dexterity and whether or not he is able remember how to operate the firearm in combat. Regardless, Ogryns are markedly uncoordinated as a rule, and any attempts at accuracy often produce results that are mixed at best. Even the most skilled Ogryn “marksman” rarely approaches the exacting degree of precision expected of the average Imperial Guardsman. However, there are many Ogryn who derive substantial enjoyment from the mere act of firing their weapon regardless of accuracy, instead revelling in the raw destructive power in their hands as they thoughtlessly expend countless rounds of ammunition downrange.
 
 Such Ogryns are usually are truly colossal creatures, whose bulging muscles and gigantic stature allow them to manipulate their oversized weapons as effortlessly as a normal man might wield a Lasgun while relying on their immense bulk to compensate for any recoil. Many are even large enough to fire their weapons on the move, acting like a sort of mobile fire support platform for their fellow soldiers while eagerly charging into the fray.
 
@@ -2115,9 +2115,9 @@ This Adventure Seed takes advantage of the Gun Lugger’s penchant for unleashin
 
 –Malgoy the Ratling, Acting Sergeant of the
 
-304th Cadian Auxiliary Rifles T
+304th Cadian Auxiliary Rifles
 
-he majority of humanity knows little to nothing of Ratling culture, the common citizen often raised with an unshakable belief in the purity of the sacred human form and having never ventured off of their birth world. This tends to hold true within the Imperial Guard as well, and those Guardsmen who are familiar with these diminutive humanoids generally only concern themselves with popular rumours and derisive legend. Yet to some Ratlings, the ties of culture, history, and shared ancestry with their human allies are indispensable.
+The majority of humanity knows little to nothing of Ratling culture, the common citizen often raised with an unshakable belief in the purity of the sacred human form and having never ventured off of their birth world. This tends to hold true within the Imperial Guard as well, and those Guardsmen who are familiar with these diminutive humanoids generally only concern themselves with popular rumours and derisive legend. Yet to some Ratlings, the ties of culture, history, and shared ancestry with their human allies are indispensable.
 
 Occasionally, a Ratling with a particular mind for leadership and a protective eye towards his fellow Ratlings, will take it upon himself to act as a mouthpiece for his squad when interacting with their comrades in the Imperial Guard. Of course, such Ratlings are still Ratlings, and their usual method of protection and advocacy is rather unfamiliar to most of their non-abhuman comrades. Using a combination of charm, guile, and sheer false-bravado, this sort of Ratling makes certain that the well-being of those he considers his charges is ensured, regulations and chain of command be damned. While this can mean a great deal of trouble for a supply officer unfortunate enough to stand between a Fixer and the materiel he intends to provide for his men, such actions earn the Ratling the undying devotion of his comrades. In time, as a squad of Ratlings becomes ever-more integrated within the regiment to which they are attached, the Fixer may broaden his notion of who falls under his protection, even going so far as to take human guardsmen under his personal purview. By this time, such a Ratling will likely earn himself a great deal of influence within the regiment.
 
@@ -2247,9 +2247,9 @@ Support specialists’ unique talents and skills often mark them as candidates f
 
 –Variation on the Litany of the Assassin common among
 
-Imperial Snipers in the Spinward Front T
+Imperial Snipers in the Spinward Front
 
-he numerous Ratlings that fight within the inexhaustible legions of the Imperial Guard are recruited first and foremost for their capabilities as marksmen, each able to their routinely hit their targets with natural ease. Due to these abilities such units are frequently deployed alongside the regiments of the Spinward Front, and many superior officers choose to tolerate their overly gregarious ways and seeming disregard for protocol in exchange for such valuable skills. Yet, whether or not they are willing to admit it, every soldier who serves beside these diminutive abhumans is grateful for the sharp retorts of their long rifles echoing across the battlefield.
+The numerous Ratlings that fight within the inexhaustible legions of the Imperial Guard are recruited first and foremost for their capabilities as marksmen, each able to their routinely hit their targets with natural ease. Due to these abilities such units are frequently deployed alongside the regiments of the Spinward Front, and many superior officers choose to tolerate their overly gregarious ways and seeming disregard for protocol in exchange for such valuable skills. Yet, whether or not they are willing to admit it, every soldier who serves beside these diminutive abhumans is grateful for the sharp retorts of their long rifles echoing across the battlefield.
 
 However, even among squads widely renowned for their exceptional accuracy, there are certain prominent individuals who demonstrate such a high degree of precision and skill that they easily surpass the other members of their unit. The accomplishments of these incredible marksmen are truly a marvel as they consistently make seemingly impossible shots despite every obstacle and battlefield condition imaginable. As a result of these prodigious skills, as well as the knack these Ratlings display for hitting their target no matter the odds, many soldiers often jokingly nickname such individuals “Longshooters.”
 
@@ -2377,9 +2377,9 @@ What’s more, the rival squad’s sniper has a special interest in the Longshoo
 
 –Captain Ianthros von Strat in response to tactical surveillance
 
-regarding his next battlefield objective A
+regarding his next battlefield objective
 
-ll Ratlings have a natural talent for stealth and infiltration, using their diminutive stature to their advantage in order to make their way undetected past enemy lines and sentries. These skills serve them well in their roles as snipers and sharpshooters, allowing them to select the optimum firing positions from which to complete their mission or eliminate their target. Yet there are times when achieving the optimum firing position or engaging the enemy is a rather complicated affair, requiring days of trekking through unknown wilderness, deadly terrain, or the numerous hazards of no man’s land.
+All Ratlings have a natural talent for stealth and infiltration, using their diminutive stature to their advantage in order to make their way undetected past enemy lines and sentries. These skills serve them well in their roles as snipers and sharpshooters, allowing them to select the optimum firing positions from which to complete their mission or eliminate their target. Yet there are times when achieving the optimum firing position or engaging the enemy is a rather complicated affair, requiring days of trekking through unknown wilderness, deadly terrain, or the numerous hazards of no man’s land.
 
 In such situations many units rely on the abilities of Trailblazers, highly skilled individuals are particularly adept at path finding and scouting. They excel at navigating through even the most difficult and dangerous environments, calling upon formidable abilities acquired through past experience, extensive training, or pure natural ability. Such specialists are also renowned for their stealth and
 
@@ -2503,9 +2503,9 @@ takedowns, elaborate ruses, and bait and switch schemes are all examples of poss
 
 –Inscription on the wall of the Temple of the
 
-Imperator Incendius on Voluptua T
+Imperator Incendius on Voluptua
 
-he cleansing purity of flame is closely tied to many elements of the Ecclesiarchy in the Calixis Sector, from candles and incense burners to flamers and incinerator cannons. Missionaries heading into the nearby Koronus Expanse are sometimes known as “Torchbearers,” while a special breed of experienced Imperial Guardsmen combine their faith with a fierce love of flame weapons to become warriors of the Inquisition known as “Pyroclasts.”
+The cleansing purity of flame is closely tied to many elements of the Ecclesiarchy in the Calixis Sector, from candles and incense burners to flamers and incinerator cannons. Missionaries heading into the nearby Koronus Expanse are sometimes known as “Torchbearers,” while a special breed of experienced Imperial Guardsmen combine their faith with a fierce love of flame weapons to become warriors of the Inquisition known as “Pyroclasts.”
 
 Firebrands in every sense of the word, these preachers are sometimes called “Incinerant Priests,” referring to their predilection for flamebased weapons and their ability to ignite a blazing centre of hatred in the hearts of their allies. These priests are often found on the front lines of the Spinward Front’s raging conflicts, wielding a flamer whilst exhorting the Imperial Guardsmen to greater efforts. The heavy combat in the Spinward Front causes several Imperial Guard units to suffer horrible losses or confront horrifying enemies—both traitor and alien—on the battlefield. Many Imperial Guard units that survive after taking heavy casualties have shaky morale, their courage faltering. These units need something that the Departmento Munitorum can’t ship in a container—they need inspirational leadership. Sometimes that inspiration comes from the strong example of a skilled officer or from the stern gaze of a Commissar. However, in the Spinward Front, another source has stepped forward to fill that role—the Incinerant Priests who can uplift men’s souls and efficiently focus their hatred upon the enemy.
 
@@ -2639,9 +2639,9 @@ The Emper or Protects,
 
 “It is with your toil and your labour that ye shall be redeemed. Through bloodshed ye shall know absolution! The blood that shall be shed shall be both that of your enemies and your own.”
 
-–Isaiah, Praecentor of the 289th Orcan Penal legion P
+–Isaiah, Praecentor of the 289th Orcan Penal legion
 
-riests of the Ministorum serve many vital roles in the Spinward Front, and some might say the most important is shepherding the spiritual health of the men and women involved in that conflict. The fires of war can bring out the worst in all men, and the preacher is often the last hope for a wayward soul led astray by desperate circumstances or the depths of despair. Some priests make it their mission to rescue such imperilled individuals, to take them under their wing and guide them back into the full glory of the Emperor’s light. There are many who crave spiritual leadership, who thrive only when shown the way through the example of the Imperial Creed—and within the Spinward Front, the preachers that answer that call are sometimes named Praecentors of Penance.
+Priests of the Ministorum serve many vital roles in the Spinward Front, and some might say the most important is shepherding the spiritual health of the men and women involved in that conflict. The fires of war can bring out the worst in all men, and the preacher is often the last hope for a wayward soul led astray by desperate circumstances or the depths of despair. Some priests make it their mission to rescue such imperilled individuals, to take them under their wing and guide them back into the full glory of the Emperor’s light. There are many who crave spiritual leadership, who thrive only when shown the way through the example of the Imperial Creed—and within the Spinward Front, the preachers that answer that call are sometimes named Praecentors of Penance.
 
 Praecentors are not just leaders and spiritual guides; they are agitators, able to stir the hearts and minds of Imperial citizens and Guardsmen alike. Many Praecentors are skilled orators, and several have successfully swayed the opinions of those men and women misguidedly obeying the demands of the Severan Dominate. Other Praecentors use rhetoric and passion to build and control mobs, to direct the hate, the anger, the frustration of common citizens towards an individual goal—most often, the eradication of heresy or those who have been found spiritually lacking in the light of the God-Emperor.
 
@@ -2769,9 +2769,9 @@ As to whether the guardsmen are truly acolytes of the Inquisition and whether th
 
 “The Emperor Protects... But only those who are worth his protection!“
 
-–Brother Edric, Prelate-at-Arms W
+–Brother Edric, Prelate-at-Arms
 
-arzones like the Spinward Front can bring out the fiercest warriors from unusual places; sometimes, these warriors are found amongst the ranks of the Ministorum rather than the Imperial Guardsman to whom they minister. The presence of a Priest can be critical when the Imperial Guard must face alien terrors or the dire moral threats of treachery and heresy, chanting prayers in the midst of the most furious conflict and bolstering the faith of the men. However, some priests go a step further to inspire fervour in the God-Emperor’s name; these priests find themselves compelled to close with the enemy in savage melee, clashing with the foe in close combat as the ultimate test of their faith. Those few preachers that emerge triumphant from such assaults are emboldened, their faith strengthened. Many continue to seek out similar opportunities to charge into the enemy ranks with a prayer upon their lips and a weapon in their hands.
+Warzones like the Spinward Front can bring out the fiercest warriors from unusual places; sometimes, these warriors are found amongst the ranks of the Ministorum rather than the Imperial Guardsman to whom they minister. The presence of a Priest can be critical when the Imperial Guard must face alien terrors or the dire moral threats of treachery and heresy, chanting prayers in the midst of the most furious conflict and bolstering the faith of the men. However, some priests go a step further to inspire fervour in the God-Emperor’s name; these priests find themselves compelled to close with the enemy in savage melee, clashing with the foe in close combat as the ultimate test of their faith. Those few preachers that emerge triumphant from such assaults are emboldened, their faith strengthened. Many continue to seek out similar opportunities to charge into the enemy ranks with a prayer upon their lips and a weapon in their hands.
 
 Some in the Spinward Front call priests such as these “Prelates-at-Arms,” referring to their singleminded pursuit of utterly eliminating a foe in handto-hand combat. Faith and fervour drive these Prelates-at- Arms nearly into a berserk state, defying any fear of death with a hearty determination to spill the enemy’s blood at all costs. Lasguns and other ranged weapons (aside from a sidearm, such as a laspistol) are generally eschewed, as striking down the enemy from afar garners the priest little satisfaction. Often, the Imperial Guardsmen serving alongside the preacher are often better marksmen in the first place, further
 
@@ -2917,9 +2917,9 @@ However, the Severan Dominate has patrols in the area as well, and the Player Ch
 
 –Father Jarvis, Rector Erudite attaché to Commander
 
-Karantine of the Maccabian 678th P
+Karantine of the Maccabian 678th
 
-riests of the Ministorum fill many roles in the Imperium; they are spiritual leaders, guiders of the citizenry, and often warriors in the God-Emperor’s name. Those that accompany the Imperial Guard into battle often fit into the latter category, but that is not to say that such preachers know only catechisms and chainswords. Instead, it is often true that such priests bring quite a bit of hardearned wisdom and knowledge collected by the Ecclesiarchy over the millennia. Such learned priests are valued by many Imperial Guard commanders to provide additional perspective on particular battlegrounds dealing with traitors, heresy, and other moral threats.
+Priests of the Ministorum fill many roles in the Imperium; they are spiritual leaders, guiders of the citizenry, and often warriors in the God-Emperor’s name. Those that accompany the Imperial Guard into battle often fit into the latter category, but that is not to say that such preachers know only catechisms and chainswords. Instead, it is often true that such priests bring quite a bit of hardearned wisdom and knowledge collected by the Ecclesiarchy over the millennia. Such learned priests are valued by many Imperial Guard commanders to provide additional perspective on particular battlegrounds dealing with traitors, heresy, and other moral threats.
 
 Priests that have this kind of knowledge can lend their influence to help Imperial Guard commanders cut through the red tape and bureaucracy of the Administratum. Additionally, many priests understand additional ciphers and traditions of the Ministorum that can be of advantage to a typical Imperial Guard regiment when requisitioning gear from pious Departmento Munitorum agents or delicately translating Imperial Guard orders into a “request” for assistance from the Adepta Sororitas.
 
@@ -3063,9 +3063,9 @@ The time limit on the attack should be used by the Game Master as a means to kee
 
 “Death is the great equaliser of all men. When faced with courage, it makes Ratlings tall, Ogryns wise, and common Guardsmen noble. Only in death shall the Emperor know his own.”
 
-–Attributed to General Angevin T
+–Attributed to General Angevin
 
-he Only War Core Rulebook provides a great number of character options suitable for all sorts of characters, as befits the all-encompassing organisation of the Imperial Guard. Shield of Humanity builds on that diversity with a tighter focus on specialised troop types such as Ogryns, Ratlings, and auxiliaries from the Adeptus Mechanicus and Adeptus Ministorum. New options are made available for these unique warriors appropriate to their origins and training.
+The Only War Core Rulebook provides a great number of character options suitable for all sorts of characters, as befits the all-encompassing organisation of the Imperial Guard. Shield of Humanity builds on that diversity with a tighter focus on specialised troop types such as Ogryns, Ratlings, and auxiliaries from the Adeptus Mechanicus and Adeptus Ministorum. New options are made available for these unique warriors appropriate to their origins and training.
 
 The first and second chapters of this volume offer new options for character and regiment creation, as well as new Advanced Specialities to add variant structures for character progression over the course of a campaign. Chapter III: Fires of Battle complements these rules by providing
 
@@ -3085,9 +3085,9 @@ Finally, this chapter includes an expanded armoury and a number of new vehicles 
 
 “Da Sergeant Major asked me what my job was, an’ I said it was to, uh, do what I was told. He said I was a genius and gave me another medal. I likes da Imperial Guard!”
 
-–Nork Deddog, Ogryn Bodyguard T
+–Nork Deddog, Ogryn Bodyguard
 
-he Talents and Orders presented in the Only War Core Rulebook cover a wide variety of abilities and training that Guardsmen can display. Unlike Skills, which each cover a broad range of applications and uses, Talents and Orders represent very specific abilities and functions. Given the incredible diversity of the Imperial Guard, even before factoring in unusual or exotic units such as abhuman or auxiliary regiments, it is of course impossible to cover all the different sorts of training and specialities that could be imparted unto a Guardsmen in a single list of Talents or set of Orders.
+The Talents and Orders presented in the Only War Core Rulebook cover a wide variety of abilities and training that Guardsmen can display. Unlike Skills, which each cover a broad range of applications and uses, Talents and Orders represent very specific abilities and functions. Given the incredible diversity of the Imperial Guard, even before factoring in unusual or exotic units such as abhuman or auxiliary regiments, it is of course impossible to cover all the different sorts of training and specialities that could be imparted unto a Guardsmen in a single list of Talents or set of Orders.
 
 Many of the Talents included in this section are intended to be taken by certain character types, such as the various Ogryn or Ratling specialities. Others are intended for use
 
@@ -4093,9 +4093,9 @@ The combat protocols of the Pugnis-class dictate close attack patterns as its so
 
 “I come here not to deliver the Emperor’s Word, only to deliver His justice!”
 
-–Priestess Corsinia Vey, moments before the burning of Camp 224-Y T
+–Priestess Corsinia Vey, moments before the burning of Camp 224-Y
 
-here is no end to the variety of weapons within the Imperial Guard. From the smallest of compact laspistols to the mightiest anti-Titan weapons, the Forge Worlds of the Adeptus Mechanicus push out an endless array of deadly munitions that the Imperial Guard uses every day to defend and restore the glory of the Imperium one blood-soaked step at a time.
+There is no end to the variety of weapons within the Imperial Guard. From the smallest of compact laspistols to the mightiest anti-Titan weapons, the Forge Worlds of the Adeptus Mechanicus push out an endless array of deadly munitions that the Imperial Guard uses every day to defend and restore the glory of the Imperium one blood-soaked step at a time.
 
 This section covers a number of weapons and technologies found in the hands of some of the of more specialised Imperial Guard forces within the Spinward Front, as well as an expansive list of vehicle mounted weapons, ordnance and upgrades common throughout the Imperium.
 
@@ -4525,9 +4525,9 @@ A vehicle with track guards gains +5 Armour against any hits that strike its Mot
 
 “What I cannot crush with words I will crush with the tanks of the Imperial Guard!”
 
-–Attributed to Lord Commander Solar Macharius N
+–Attributed to Lord Commander Solar Macharius
 
-o matter the conditions, the Imperial Guard always has something ready to tackle whatever the galaxy can throw at them. So vast is their armoured might that they posses a tank, transport, walker or artillery piece for any almost conceivable task or obstacle. Now the crushed bones of those heretics and aliens foolish enough to underestimate the fortitude of the Imperial Guard grind helplessly under endless lines of tank tracks.
+No matter the conditions, the Imperial Guard always has something ready to tackle whatever the galaxy can throw at them. So vast is their armoured might that they posses a tank, transport, walker or artillery piece for any almost conceivable task or obstacle. Now the crushed bones of those heretics and aliens foolish enough to underestimate the fortitude of the Imperial Guard grind helplessly under endless lines of tank tracks.
 
 This section contains a number of new Imperial Guard vehicles. Many of these vehicles have very specialised uses, including defensive platforms and even noncombat recovery and transport vehicles.
 

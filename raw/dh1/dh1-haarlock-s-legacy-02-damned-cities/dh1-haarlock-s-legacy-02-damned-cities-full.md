@@ -143,13 +143,13 @@ Major NPCs...........................................................58 Spectre 
 
 “The death of a wanted heretic is only the beginning of our holy task, not the end. For the heretic can be found, can be killed—but in his wake, he may scatter ten thousand seeds in the fertile soil of human weakness that grow to strangle the future.”
 
-–Lord Inquisitor Caidin, Eulogies Vol. VI D
+–Lord Inquisitor Caidin, Eulogies Vol. VI
 
-amned Cities is part of the Haarlock Legacy Campaign for the Dark Heresy roleplaying game. This adventure features a number of different game styles, from survival horror, to intrigue, to investigation and desperate action. Damned Cities can be played on its own without difficulty, but is intended to form the second installment of the modular Haarlock Legacy Campaign arc, and its use as part of this campaign should only serve to deepen and improve the experience both for players and the GM.
+Damned Cities is part of the Haarlock Legacy Campaign for the Dark Heresy roleplaying game. This adventure features a number of different game styles, from survival horror, to intrigue, to investigation and desperate action. Damned Cities can be played on its own without difficulty, but is intended to form the second installment of the modular Haarlock Legacy Campaign arc, and its use as part of this campaign should only serve to deepen and improve the experience both for players and the GM.
 
-#### Game Master’s Briefing D
+#### Game Master’s Briefing
 
-amned Cities is a murder-mystery adventure set against the darkness of the blighted world of Sinophia and in the decaying and corrupt city of Sinophia Magna amidst its viperous rivalries and festering hatreds. It brings the Acolytes face to face with murder, spite, greed, treachery, and warp-spawned horror, and ultimately reveals the lengths that the late Erasmus Haarlock was willing to go to achieve his terrible ends. In format, the adventure itself is not precisely linear, but rather unfolding events depend on the course the Acolytes take against a backdrop of a steady escalation of the intrigues transpiring on Sinophia. Set against an increasing civil unrest
+Damned Cities is a murder-mystery adventure set against the darkness of the blighted world of Sinophia and in the decaying and corrupt city of Sinophia Magna amidst its viperous rivalries and festering hatreds. It brings the Acolytes face to face with murder, spite, greed, treachery, and warp-spawned horror, and ultimately reveals the lengths that the late Erasmus Haarlock was willing to go to achieve his terrible ends. In format, the adventure itself is not precisely linear, but rather unfolding events depend on the course the Acolytes take against a backdrop of a steady escalation of the intrigues transpiring on Sinophia. Set against an increasing civil unrest
 
 and infighting caused by long-simmering tensions and brought almost to the boiling point by the very mysterious murders they are investigating, the Acolytes are free to pursue their own investigations based on the clues they uncover and the suspicions they form. Because of this fluid situation, the GM is required to respond to the players’ decisions and shape the unfolding story and its outcomes accordingly. Damned Cities in no small part has been designed with this in mind, and also features a detailed gazetteer of the city and world where the action is set, detailed background and character descriptions to help in this regard, as well as advice on running mysteries and open-ended investigations in your games.
 
@@ -195,9 +195,9 @@ Because Skarmen (the head of the Arbites) is in fact the culprit behind the kill
 
 “The universe is so consumed by darkness that seeing the greater shadow of pattern and cause is a gift given only to the mad.”
 
-–Inquisitor Lord Caidin, in conversation with Cassilda Cognos D
+–Inquisitor Lord Caidin, in conversation with Cassilda Cognos
 
-amned Cities is a mystery adventure in which the Acolytes work to discover the secret behind the murders that are occurring, eventually revealing the truth and confronting the hidden cause of events—hopefully averting a civil war in the process. This kind of adventure can be a challenge to a Game Master, particularly if he is relatively new to the twists and turns used in this kind of game, and so this brief section offers some advice about to handle mysteries in Dark Heresy in general and Damned Cities in particular.
+Damned Cities is a mystery adventure in which the Acolytes work to discover the secret behind the murders that are occurring, eventually revealing the truth and confronting the hidden cause of events—hopefully averting a civil war in the process. This kind of adventure can be a challenge to a Game Master, particularly if he is relatively new to the twists and turns used in this kind of game, and so this brief section offers some advice about to handle mysteries in Dark Heresy in general and Damned Cities in particular.
 
 ## The Path of the Adventure
 
@@ -283,9 +283,9 @@ Setting the Scene
 
 Population: No reliable estimate (estimated to be fewer than 150 Million, from a recorded previous height of 2 billion). Tithe Grade: Exactus Minoris (planet unable to maintain regular tithe and placed under special measures as of 017.M41) Geography/Demography: Temperate but unstable climate, remaining habitation centred on northern continent (Sinophia Magna: capital/starport, Karib City: lesser hive and industrial zone; population levels failing, Hive Argopolis: abandoned/unsafe). Sinophia also possesses extensive fertile wetlands and plains formerly cultivated but fallen to wilderness, lawlessness and widespread disuse. Sinophia’s southern continents are currently evidencing extensive volcanism and seismic activity, leading to a planetwide increase in precipitation over the last several centuries. Governmental Type: Oligarchy (Quorum of Noble Families) Planetary Governor: The Judiciary Evandus Idrani, Seventh of his Name Adept Presence: Adeptus Administratum, Adeptus Ministorum, Adeptus Arbites—All Minor (presence much reduced from former levels) Military: The Provost Defence Army (Organized as a PDF or Planetary Defence Force, low/medium, declining, not considered fit for purpose under most recent sector strategic review), private armed cadres of the noble houses (small/medium) Trade/Economy/Addendum: Legitimate off-world trade with Sinophia is limited. There is a long-standing boycott of the world by the Calixis Chartist Captains, although dealings with minor cartels and independents are frequent, if erratic. Thanks in part to its dwindling population, Sinophia is largely self-sufficient in terms of food and industry, particularly in scavenging resources of its former sizable infrastructure, although the heavy tax burden imposed on the population by the local government has led to rampant criminality and corruption, further undermining civil and economic stability.
 
-## Chapter I: The Sinophia Gazetteer A
+## Chapter I: The Sinophia Gazetteer
 
-n all but forgotten backwater on the fringes of the Calixis Sector, Sinophia is an ancient and mouldering world of deserted cities and faded grandeur, a shadow of its former glory as an important Imperial world. Robbed of its population and trapped in an economic downward spiral that has lasted centuries, the planet is rife with petty corruption, apathy, and slow decay. Its remaining inhabited areas are a wasteland of neglect and partial abandonment, ruled by a bickering, jaded aristocracy headed by the Judiciary, a planetary governor in little more than name. Its people labour under the heavy burden of the taxes imposed on them by their dissolute masters in order to pay the failing Imperial tithe. Shorn of hope and empty of purpose, Sinophia is a morally bankrupt and outcast world slowly dying alone.
+An all but forgotten backwater on the fringes of the Calixis Sector, Sinophia is an ancient and mouldering world of deserted cities and faded grandeur, a shadow of its former glory as an important Imperial world. Robbed of its population and trapped in an economic downward spiral that has lasted centuries, the planet is rife with petty corruption, apathy, and slow decay. Its remaining inhabited areas are a wasteland of neglect and partial abandonment, ruled by a bickering, jaded aristocracy headed by the Judiciary, a planetary governor in little more than name. Its people labour under the heavy burden of the taxes imposed on them by their dissolute masters in order to pay the failing Imperial tithe. Shorn of hope and empty of purpose, Sinophia is a morally bankrupt and outcast world slowly dying alone.
 
 ## Planetary History
 
@@ -343,9 +343,9 @@ Organised crime on Sinophia is widespread, pervasive, and organised, with its ma
 
 <!-- page 14 -->
 
-## Sinophia Magna P
+## Sinophia Magna
 
-lanetary capital and last bastion of the world’s faded glory, the city of Sinophia Magna was laid during the world’s settlement at the behest of High Captain Teresa Sinos to be her royal seat, and no expense was spared its creation. At the heart of a river confluence surrounded by fertile tidal wetlands, the rogue trader founded her city on deep-sunk black basalt foundations and crowned it with rose and white marble, sheerstone imported from far-distant Lys, and colonnades of statuary to echo the splendours of dimly remembered ages past. Inherent to its design was her own love of complex order and mechanism, and she laced it with intricate webs of canals and walkways, hidden plazas and winding labyrinths. Magna was built to appease her conqueror’s vanity and provide homes for her favoured followers’ families and their servants, whilst her imported population toiled elsewhere in her domain. Unfortunately, history had something else in store for this jewel of splendour. Today, Magna is little more than a stained and faded monument to past glory, where sedition and vice take centre stage. Now the poor and the underclass crowd tenements cobbled together from crumbling mansions and dilapidated forums, whilst galleries of idle pleasures have been converted to ramshackle industrial units needed to maintain what’s left of the planetary economy. Many of the noble families still exist, clinging mercilessly to their threadbare power and self-delusions behind guarded walls. Since ancient times, Sinophia Magna has been divided into a number of districts; those of particular character are detailed briefly here. Further on, the GM will also find some closer descriptions of places and people of note.
+Planetary capital and last bastion of the world’s faded glory, the city of Sinophia Magna was laid during the world’s settlement at the behest of High Captain Teresa Sinos to be her royal seat, and no expense was spared its creation. At the heart of a river confluence surrounded by fertile tidal wetlands, the rogue trader founded her city on deep-sunk black basalt foundations and crowned it with rose and white marble, sheerstone imported from far-distant Lys, and colonnades of statuary to echo the splendours of dimly remembered ages past. Inherent to its design was her own love of complex order and mechanism, and she laced it with intricate webs of canals and walkways, hidden plazas and winding labyrinths. Magna was built to appease her conqueror’s vanity and provide homes for her favoured followers’ families and their servants, whilst her imported population toiled elsewhere in her domain. Unfortunately, history had something else in store for this jewel of splendour. Today, Magna is little more than a stained and faded monument to past glory, where sedition and vice take centre stage. Now the poor and the underclass crowd tenements cobbled together from crumbling mansions and dilapidated forums, whilst galleries of idle pleasures have been converted to ramshackle industrial units needed to maintain what’s left of the planetary economy. Many of the noble families still exist, clinging mercilessly to their threadbare power and self-delusions behind guarded walls. Since ancient times, Sinophia Magna has been divided into a number of districts; those of particular character are detailed briefly here. Further on, the GM will also find some closer descriptions of places and people of note.
 
 ## District I (Prime)
 
@@ -471,9 +471,9 @@ Part III: Through the
 
 <!-- page 21 -->
 
-## Chapter II: Wicked City T
+## Chapter II: Wicked City
 
-he following section represents some in-depth background for the adventure and the factors and factions involved in it.
+The following section represents some in-depth background for the adventure and the factors and factions involved in it.
 
 ## Sinophia Magna
 
@@ -521,9 +521,9 @@ which destroyed the former Arbites Precinct House, and along with it many of the
 
 counted on the paranoia and suspicion of the Sinophians to look for easier answers as to the agency behind the attacks. So far, it has not been disappointed. However, as the plot has progressed, the daemon has grown ever more impatient and the attacks have grown bloodier. The rapidly worsening situation on Sinophia has drawn the attention, however reluctantly and belatedly, of the Holy Ordos of the Inquisition. Worse still for the daemon’s plans, the remaining targets are no easy marks, and even more bloody measures may soon be called for by an increasingly unstable Skarmen. The daemon thirsts for freedom and cares nothing for the consequences, for it is aware that time is running out.
 
-#### Key Dramatis Personae T
+#### Key Dramatis Personae
 
-he following section details some of the key personalities and motivations of important NPCs in Damned Cities. As with the Adventure Background and the Sinophia Gazetteer, these key personalities are covered here in considerable detail so that the GM can use them to elaborate further encounters, intrigues, and events for the adventure as he sees fit.
+The following section details some of the key personalities and motivations of important NPCs in Damned Cities. As with the Adventure Background and the Sinophia Gazetteer, these key personalities are covered here in considerable detail so that the GM can use them to elaborate further encounters, intrigues, and events for the adventure as he sees fit.
 
 ## Fihad Constantine— Arbitrator Adjutant
 
@@ -601,9 +601,9 @@ In the case of very experienced Acolyte teams playing this adventure, ones with 
 
 Cell 17 has been tasked with first observing, then if necessary, eliminating the Acolytes and anyone else who may be involved with the Collegium’s concern. In pursuit of these goals they will not be deterred, although they may wish to surreptitiously aid the Acolytes whilst their investigations are progressing if it serves their ultimate ends. Bound by oath and cerebral conditioning, the members of Spectre Cell 17 cannot be turned, bribed, or bargained with, though they may engage in discussion with the Acolytes to discover what they know before executing them. The individual members of this team are dealt with in the NPCs and Antagonists chapter on page 58.
 
-#### The Shattered Mirror T
+#### The Shattered Mirror
 
-he thirteen fragments of shattered mirror together make up the whole, and if re-assembled facing its twin, the artefact will free the daemon trapped there by Erasmus Haarlock. These thirteen fragments were taken from Haarlock’s Folly after the disappearance of Haarlock himself when the tower was looted at the behest of the Sinophian nobility. Valued for the “wondrous things they reflect,” these warp-touched fragments have changed hands amongst the criminal class and dissolute aristocracy of Sinophia for many years, and in some cases they are now merely regarded as precious and rare objects. Others treat them rightly as blasphemous artefacts, and hide them away f r o m prying eyes.
+The thirteen fragments of shattered mirror together make up the whole, and if re-assembled facing its twin, the artefact will free the daemon trapped there by Erasmus Haarlock. These thirteen fragments were taken from Haarlock’s Folly after the disappearance of Haarlock himself when the tower was looted at the behest of the Sinophian nobility. Valued for the “wondrous things they reflect,” these warp-touched fragments have changed hands amongst the criminal class and dissolute aristocracy of Sinophia for many years, and in some cases they are now merely regarded as precious and rare objects. Others treat them rightly as blasphemous artefacts, and hide them away f r o m prying eyes.
 
 ## Who Has the Mirror Fragments?
 
@@ -661,9 +661,9 @@ The viewer sees a terrible gaunt face with burning dark eyes raising his hand to
 
 “No matter how established, how stable or how pious, every fragmented part of our Imperium is separated from terror and anarchy by naught but a shadow’s width. And where one world falls, another may follow over the edge of the abyss as a drowning man might take another down with him in his desperate grasp.”
 
-–attributed to Sebastian Thor D
+–attributed to Sebastian Thor
 
-amned Cities is an adventure of mystery and horror set against the dark background of a city that is sliding from fear into calamity and bloodshed. As events progress, the nature of the city, its character, and the disposition of its citizens should change as the Acolytes interact with the city, just as Sinophia Magna’s general atmosphere of tension and mistrust slowly breaks down into fear-fuelled violence and disorder. Eventually, if the Acolytes through their investigations cannot avert it, the rising tide of repercussion and terror overwhelm the city, and Sinophia Magna erupts into all-out bloody civil war. The Acolytes’ actions may affect this slide into calamity either directly or indirectly, or shift its focus and emphasis. The changing mood of Sinophia Magna is primarily a means of injecting a sense of increasing danger and urgency into the adventure.
+Damned Cities is an adventure of mystery and horror set against the dark background of a city that is sliding from fear into calamity and bloodshed. As events progress, the nature of the city, its character, and the disposition of its citizens should change as the Acolytes interact with the city, just as Sinophia Magna’s general atmosphere of tension and mistrust slowly breaks down into fear-fuelled violence and disorder. Eventually, if the Acolytes through their investigations cannot avert it, the rising tide of repercussion and terror overwhelm the city, and Sinophia Magna erupts into all-out bloody civil war. The Acolytes’ actions may affect this slide into calamity either directly or indirectly, or shift its focus and emphasis. The changing mood of Sinophia Magna is primarily a means of injecting a sense of increasing danger and urgency into the adventure.
 
 ## The State of Turmoil
 
@@ -677,9 +677,9 @@ Whilst the Acolytes are carrying out their investigations, events continue to un
 
 <!-- page 33 -->
 
-## Adventure Prologue T
+## Adventure Prologue
 
-he Acolytes arrive in Sinophia and begin the adventure either because of their past involvement with the dark affair of the Haarlock Legacy, or as the beginning of their unwitting entanglement with the Rogue Trader’s inheritance. In either case, the Acolytes have been sent by the Holy Ordos to investigate the mysterious spate of murders in Sinophia. The resultant unrest from these murders threatens to destabilise an entire Imperial world.
+The Acolytes arrive in Sinophia and begin the adventure either because of their past involvement with the dark affair of the Haarlock Legacy, or as the beginning of their unwitting entanglement with the Rogue Trader’s inheritance. In either case, the Acolytes have been sent by the Holy Ordos to investigate the mysterious spate of murders in Sinophia. The resultant unrest from these murders threatens to destabilise an entire Imperial world.
 
 ## Death Begets Discord, Discord Begets Heresy
 
@@ -701,9 +701,9 @@ CLASSIFICATION: Void/Void/Void/ DATE: ERROR SUBJECT: Ref: Recent Occurrences in 
 
 <!-- page 34 -->
 
-## Part I: Death in Sinophia Magna T
+## Part I: Death in Sinophia Magna
 
-he first part of the adventure proper deals with the Acolytes’ arrival on Sinophia and initial investigations into the mysterious and troubling events there.
+The first part of the adventure proper deals with the Acolytes’ arrival on Sinophia and initial investigations into the mysterious and troubling events there.
 
 ## State of Turmoil for Part I—Rising Tension
 
@@ -719,9 +719,9 @@ Members of the general population are distrustful of strangers. Unless stated ot
 
 • “Several noble families have had their markers bought by the dreaded Iron Eye Syndicate, and the only way they can pay up now is to sell their workers into slavery.” • “The enforcers are trying to crack the Undertow: there have been two attempts in the last week by kill squads to eliminate two prominent Rag-Kings.” Those closer to the Undertow express the view that they not trying to take them down, they are trying to take them over.
 
-#### The Opening: A Rainy Arrival T
+#### The Opening: A Rainy Arrival
 
-he Acolytes arrive via atmospheric shuttle to the dilapidated Flavian Starport on the edge of Sinophia Magna (see page 14). It is dawn and raining heavily. To set the scene, read or paraphrase the following:
+The Acolytes arrive via atmospheric shuttle to the dilapidated Flavian Starport on the edge of Sinophia Magna (see page 14). It is dawn and raining heavily. To set the scene, read or paraphrase the following:
 
 The small shuttle bucks and vibrates as it descends through layers of gun-grey cloud cover. Through view ports smeared with thick runnels of rain, you catch glimpses of a soaked landscape revealed in the half-light of a cloud-shrouded dawn. You are the only passengers in the cramped cargo compartment, and the door to the cockpit swings back and forth with every shudder and roll, allowing you to hear the pilot’s curses and oaths. The shuttle banks sharply, sending stray equipment skittering across the floor. Through the viewports, you can glimpse the outline of a jaggedlooking city of greyish green buildings the colour of corpse flesh by an iron-black sea. With a series of jarring twists, the shuttle settles into a vertical landing on roaring thrusters, skidding in the air like a leaf on a storm wind. A sudden thump vibrates through the floor as the shuttle settles onto the ground. The pilot shouts something inaudible and the back hatch and ramp hiss open. A chill wind gusts in, and you feel the wet spray of rain on your skin. Out of the open and beckoning hatch you can see impression of low buildings beneath a solid layer of dark clouds: rain is falling in thick sheets. “Welcome to Sinophia Magna. May the Light of the Golden Throne shine on you!” sneers the voice of the pilot.
 
@@ -751,9 +751,9 @@ The Acolytes have the immediate option to either try to intervene in the attack,
 
 <!-- page 37 -->
 
-## Haarlock’s Folly H
+## Haarlock’s Folly
 
-aarlock’s Folly is a tall spire-topped tower that sits on the edge of the city of Sinophia Magna. Built by the infamous Haarlock Rogue Trader line, it has been deserted since Erasmus Haarlock disappeared. It has since been taken over by the Adeptus Arbites as a temporary headquarters following the destruction of the precinct fortress. It had previously been thoroughly looted, and its grand rooms, cellars, and internal spaces have been subject to conversion to the small Arbitrator force’s basic needs. Haarlock’s Folly is at the heart of all of the mysterious events that are taking place in Sinophia Magna and appears many times during the course of the adventure. The tower fulfills many roles as events progress. Should the Acolytes begin the adventure following the trail of Haarlock’s Legacy begun in adventures such as The House of Dust and Ash or Tattered Fates, then Haarlock’s Folly is likely one of the first locations that the Acolytes investigate, as it has the most obvious Haarlock association. Likewise, if this is their first adventure within the Haarlock’s Legacy adventure arc, they are likely to be drawn to Haarlock’s Folly, as it is the temporary precinct of the Adeptus Arbites. Thus, it is an obvious potential source of information and allies.
+Haarlock’s Folly is a tall spire-topped tower that sits on the edge of the city of Sinophia Magna. Built by the infamous Haarlock Rogue Trader line, it has been deserted since Erasmus Haarlock disappeared. It has since been taken over by the Adeptus Arbites as a temporary headquarters following the destruction of the precinct fortress. It had previously been thoroughly looted, and its grand rooms, cellars, and internal spaces have been subject to conversion to the small Arbitrator force’s basic needs. Haarlock’s Folly is at the heart of all of the mysterious events that are taking place in Sinophia Magna and appears many times during the course of the adventure. The tower fulfills many roles as events progress. Should the Acolytes begin the adventure following the trail of Haarlock’s Legacy begun in adventures such as The House of Dust and Ash or Tattered Fates, then Haarlock’s Folly is likely one of the first locations that the Acolytes investigate, as it has the most obvious Haarlock association. Likewise, if this is their first adventure within the Haarlock’s Legacy adventure arc, they are likely to be drawn to Haarlock’s Folly, as it is the temporary precinct of the Adeptus Arbites. Thus, it is an obvious potential source of information and allies.
 
 #### The Shadow of the Folly
 
@@ -1019,9 +1019,9 @@ With the risk of exposure high, Skarmen and the daemon have taken extra measures
 
 <!-- page 50 -->
 
-## Part II: Blind Enemies F
+## Part II: Blind Enemies
 
-rom this point on, the adventure enters its later stages, and the Acolytes—if they do not act by their own volition—are swept up in the deadly events that rapidly follow in sequence around them. The Acolytes may well have their own ideas of what’s really going on and their own suspicions to pursue, but time is now against them and worse is yet to come.
+From this point on, the adventure enters its later stages, and the Acolytes—if they do not act by their own volition—are swept up in the deadly events that rapidly follow in sequence around them. The Acolytes may well have their own ideas of what’s really going on and their own suspicions to pursue, but time is now against them and worse is yet to come.
 
 ## State of Turmoil— Boiling Point
 
@@ -1103,9 +1103,9 @@ Skarmen makes sure the Acolytes and the bulk of the Arbiters are distracted else
 
 The trickle of vox-traffic becomes a flood of contradictory reports on the Enforcer channels; some claim that the Undertow was responsible, whilst others say that the Adeptus Arbites themselves led the attack. Still others claim that the attackers are walking dead men. Shortly afterwards, loud explosions can be heard and plumes of smoke rise up from the Sinks and the Shadow Manses, whilst reports flood in of rioting, looting, and Enforcer teams going on berserk rampages among the people. A great storm gathers over the city, and baleful green lightning flickers overhead. A final “recall to base” code flashes on the Acolytes’ vox before all signals are drowned out by the what sounds like continuous, triumphant howling. Note: The storm raging over Sinphia Magna is an unnatural tempest that blocks all astro-telepathic signals and interferes with long-range vox communication. Essentially, the city is now cut off completely from any help.
 
-#### Part III: Through the Shattered Mirror W
+#### Part III: Through the Shattered Mirror
 
-ith anarchy blooming on the streets of Sinophia Magna, can the Acolytes stop Skarmen before he frees the Mirror Daemon?
+With anarchy blooming on the streets of Sinophia Magna, can the Acolytes stop Skarmen before he frees the Mirror Daemon?
 
 ## State of Turmoil— Mayhem
 
@@ -1545,9 +1545,9 @@ CLASSIFICATION: DARK OMEGA DATE: 5301815.M41 SUBJECT: Recent Occurrences in Sino
 
 <!-- page 71 -->
 
-## The Haarlock Legacy Campaign D
+## The Haarlock Legacy Campaign
 
-amned Cities is part of an arc of adventures which together forms the Haarlock Legacy campaign arc: an open, modular campaign whose parts, save for its conclusion, can be played (with some modification) in any order. The campaign’s individual adventures surround dark events and domains of a long-vanished and infamous Rogue Trader, Erasmus Haarlock, and the dreadful power various factions hope to gain from his Legacy. Other adventures in the Haarlock Legacy Campaign are The House of Dust and Ash (found in Disciples of the Dark Gods), Tattered Fates, and Dead Stars. By playing the adventures in the campaign, the Acolytes are drawn into a spiraling whirlpool of catastrophe and begin to piece together the true horror of what is about to be unleashed on the Calixis Sector. Whilst other adventures within the campaign yield information about Erasmus Haarlock’s motivations and tragic past, Damned Cities gives Acolytes pursuing the mystery of the Legacy the secret of what it was that he was seeking before he vanished.
+Damned Cities is part of an arc of adventures which together forms the Haarlock Legacy campaign arc: an open, modular campaign whose parts, save for its conclusion, can be played (with some modification) in any order. The campaign’s individual adventures surround dark events and domains of a long-vanished and infamous Rogue Trader, Erasmus Haarlock, and the dreadful power various factions hope to gain from his Legacy. Other adventures in the Haarlock Legacy Campaign are The House of Dust and Ash (found in Disciples of the Dark Gods), Tattered Fates, and Dead Stars. By playing the adventures in the campaign, the Acolytes are drawn into a spiraling whirlpool of catastrophe and begin to piece together the true horror of what is about to be unleashed on the Calixis Sector. Whilst other adventures within the campaign yield information about Erasmus Haarlock’s motivations and tragic past, Damned Cities gives Acolytes pursuing the mystery of the Legacy the secret of what it was that he was seeking before he vanished.
 
 ## A Legacy of Terror
 

@@ -1,7 +1,7 @@
 {
  "slug": "bc-tome-of-blood",
  "pages": 145,
- "chars": 665585,
+ "chars": 665557,
  "avg_chars": 4590,
  "empty_pages": [
   1,
@@ -14,9 +14,10 @@
  "rotated_dropped": 6648,
  "table_dropped": 3432,
  "running_dropped": 136,
+ "drop_caps": 28,
  "tables_rendered": 6,
  "lig_joins": 6,
  "dup_ratio": 0.0,
- "seconds": 8.5,
+ "seconds": 8.1,
  "error": null
 }

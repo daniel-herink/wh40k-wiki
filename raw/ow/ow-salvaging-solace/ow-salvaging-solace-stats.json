@@ -1,8 +1,8 @@
 {
  "slug": "ow-salvaging-solace",
  "pages": 32,
- "chars": 128481,
- "avg_chars": 4015,
+ "chars": 128473,
+ "avg_chars": 4014,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 126910,
@@ -10,6 +10,7 @@
  "rotated_dropped": 531,
  "table_dropped": 275,
  "running_dropped": 17,
+ "drop_caps": 8,
  "tables_rendered": 2,
  "lig_joins": 1,
  "dup_ratio": 0.0134,

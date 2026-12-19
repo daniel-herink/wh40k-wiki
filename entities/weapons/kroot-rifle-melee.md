@@ -24,3 +24,7 @@ class: ["Melee"]
 ## Description
 
 _No description in source._
+
+## Category notes
+
+**Melee Weapons** (RT Core Rulebook, p. 130): Despite the wide range of ways available to kill the enemy at a distance, there is always a demand for weapons designed for close and personal combat. For some it is a matter of honour to look their foe in the eye, others simply another way to ensure their safety in a dangerous galaxy. These kinds of weapons range from crude lengths of metal to exquisitely constructed artefacts from ages gone by, devices which could never be created again in this dark millennium.

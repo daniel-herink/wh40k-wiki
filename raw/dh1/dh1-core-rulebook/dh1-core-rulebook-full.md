@@ -225,9 +225,7 @@ Righteous Fury! 195 Combining Difficulties 197 The Effects of Gravity 213 Golden
 
 W
 
-W
-
-elcome to Dark Heresy, a roleplaying game full of danger, mystery and brutal violence, set in the decaying far future of Warhammer 40,000. You are about to embark on perilous adventures into the dark heart of the 41st Millennium. You stand on the front line of a great and secret war. As an Acolyte of the powerful Inquisition, you will root out threats to the Imperium of Man. You will engage in deadly combat against heretics, aliens and witches. You will face Daemonic possession, and battle for your very survival amidst a web of conspiracy and betrayal. But perhaps the biggest threat you face is your fellow man, for the human soul is such fertile ground for corruption. It is your duty to shepherd mankind from the manifold paths of damnation, with a smoking boltgun if necessary.
+Welcome to Dark Heresy, a roleplaying game full of danger, mystery and brutal violence, set in the decaying far future of Warhammer 40,000. You are about to embark on perilous adventures into the dark heart of the 41st Millennium. You stand on the front line of a great and secret war. As an Acolyte of the powerful Inquisition, you will root out threats to the Imperium of Man. You will engage in deadly combat against heretics, aliens and witches. You will face Daemonic possession, and battle for your very survival amidst a web of conspiracy and betrayal. But perhaps the biggest threat you face is your fellow man, for the human soul is such fertile ground for corruption. It is your duty to shepherd mankind from the manifold paths of damnation, with a smoking boltgun if necessary.
 
 Do not shrink from your noble calling, hard as it might be. Desperate times call for desperate measures, and these are the darkest times that humanity has ever known. The Imperium is beset by enemies, both from within and without. It is up to you to stand tall and make a difference.
 
@@ -391,9 +389,7 @@ Example: Steve’s character has been knocked unconscious for d5 hours. Steve ro
 
 ## OF LAY P I
 
-I
-
-f you are new to roleplaying, you may still be unclear on how it all works. What follows is an example of play. It doesn’t explain the rules of the game (that comes later), but it does show the basics of roleplaying and the Game Master’s job in setting the scene, relating what the players discover as they explore and interpreting the rules.
+If you are new to roleplaying, you may still be unclear on how it all works. What follows is an example of play. It doesn’t explain the rules of the game (that comes later), but it does show the basics of roleplaying and the Game Master’s job in setting the scene, relating what the players discover as they explore and interpreting the rules.
 
 In this example, Jez is the Game Master. Lyra is playing Amosis Tem, an assassin trained by one of the Imperium’s many noble houses. Rick is playing Vilmos Palvi, an Imperial Guardsman from Naval Security. Will is playing Sylus Ozdemir, an Adept from the Scrivener’s Star of Prol IX. Steve is playing Lazaro Uridar, an Adeptes Arbites Arbitrator. The four Player Characters are all Acolytes serving under Inquisitor Hastor Whitlocke of Ordo Xenos. They have been sent to a research station on the fringes of the Calixis Sector to investigate a bizarre astropathic communication that Inquisitor Whitlocke received from an agent (Tomas) on the station…
 
@@ -481,9 +477,9 @@ When you die, you will not be missed, but then mere glory never made heroes. You
 
 ## Acolyte I
 
-— Inquisitor Soldevan, Ordo Hereticus. I
+— Inquisitor Soldevan, Ordo Hereticus.
 
-n Dark Heresy, you take the role of an Acolyte, a trainee investigator in the service of a powerful Inquisitor. You, out of the countless billions, have been chosen to play a part in a war so great and terrible that ordinary men must never learn its secrets. Your master will task you with all manner of missions, in which you will encounter witches, aliens and even Daemons. You will be tempted with power and exposed to corruption. You, your allies or even your master may fall under the thrall of the Dark Gods. Should this happen, it will be your duty to purge with fire and righteousness, for the Ruinous Ones, the Chaos Powers, are insidious in their evil and would destroy you and all of mankind if they could.
+In Dark Heresy, you take the role of an Acolyte, a trainee investigator in the service of a powerful Inquisitor. You, out of the countless billions, have been chosen to play a part in a war so great and terrible that ordinary men must never learn its secrets. Your master will task you with all manner of missions, in which you will encounter witches, aliens and even Daemons. You will be tempted with power and exposed to corruption. You, your allies or even your master may fall under the thrall of the Dark Gods. Should this happen, it will be your duty to purge with fire and righteousness, for the Ruinous Ones, the Chaos Powers, are insidious in their evil and would destroy you and all of mankind if they could.
 
 You and your fellow Acolytes must struggle to hold back the many threats that face humanity. You must do this knowing that your name will never be recorded in the annals of history. Power, fame and grandeur shall never be yours— but you do not fight for these things. You fight because you must. You fight because failure will mean the destruction of the Imperium… the destruction of all mankind.
 
@@ -495,9 +491,7 @@ It’s not going to be easy. In the earliest stages, you are little better than 
 
 — Cadet Commissar, Jourian Eutar. T
 
-T
-
-o get started on your mission, you need to make your alter ego, known as a Player Character (PC). Creating your Player Character is a simple process that many people find fun in itself. As you move through this chapter, you will find the tools to construct an interesting persona with a history, motivations and a clear idea about what the future will hold. Be aware, there may be unfamiliar terms, places and concepts within this chapter, but have no fear— all will be explained as you explore the rest of this rulebook and learn of the Dark Heresy.
+To get started on your mission, you need to make your alter ego, known as a Player Character (PC). Creating your Player Character is a simple process that many people find fun in itself. As you move through this chapter, you will find the tools to construct an interesting persona with a history, motivations and a clear idea about what the future will hold. Be aware, there may be unfamiliar terms, places and concepts within this chapter, but have no fear— all will be explained as you explore the rest of this rulebook and learn of the Dark Heresy.
 
 Before you get started, you will need to gather some supplies. You will require two ten-sided dice (or 2d10 as they will be referred to throughout the rules), a character sheet, a pencil and an eraser. It is best to write everything in pencil to start with, as you may end up changing or adding to things as you go along. You may like to have some spare scraps of paper to make notes. It is also useful to get together with the group of people you’ll be playing with when you make your PC. Not only is it more fun to compare things as you go along, you will also be able to make sure that your characters all complement one another.
 
@@ -543,9 +537,7 @@ With all of this complete, you are now ready to play Dark Heresy!
 
 th — Catechism of the Founding, Gunmetallicus 104. Y
 
-Y
-
-our Dark Heresy character may work for the Inquisition now, but that was not always the case. The type of world a character grew up on affects many things about them, from their physical abilities, skills and temperament to their appearance and the Career Paths they may choose. If you have an idea about the type of character you would like to play, you may select a Home World from any of the types described on Table 1-1: Random Home World. Otherwise, feel free to roll the dice and see what the Emperor has chosen for you.
+Your Dark Heresy character may work for the Inquisition now, but that was not always the case. The type of world a character grew up on affects many things about them, from their physical abilities, skills and temperament to their appearance and the Career Paths they may choose. If you have an idea about the type of character you would like to play, you may select a Home World from any of the types described on Table 1-1: Random Home World. Otherwise, feel free to roll the dice and see what the Emperor has chosen for you.
 
 #### Table 1–1: Random Home World
 
@@ -939,9 +931,9 @@ Steve sits down to create his character. Since this is his first character for D
 
 C
 
-— Warmaster Slaydo. C
+— Warmaster Slaydo.
 
-haracteristics represent your character’s raw ability in a variety of physical and mental areas. Characteristics are rated on a scale of 0 to 100. Your character’s Characteristics are important for a variety of reasons, but principally, they reflect your ability to succeed at certain actions. Since you want to roll under your Characteristic when attempting to do something in the game that has dramatic consequences, the higher your Characteristic the better off you will be.
+Characteristics represent your character’s raw ability in a variety of physical and mental areas. Characteristics are rated on a scale of 0 to 100. Your character’s Characteristics are important for a variety of reasons, but principally, they reflect your ability to succeed at certain actions. Since you want to roll under your Characteristic when attempting to do something in the game that has dramatic consequences, the higher your Characteristic the better off you will be.
 
 #### Weapon Skill (WS)
 
@@ -1045,9 +1037,7 @@ we shall count his days in death as in life.”
 
 — Chant of Abrogation, The Books of Solace. A
 
-A
-
-fter generating your Home World and Characteristics, your next step is to determine your Career Path. A Career Path is a rough guideline to who you are, what you can do and your place in the Imperium. A Career Path helps guide your character’s development, determining your starting gear, Skills, Talents and a variety of other factors, helping to build a place for yourself within your party of Acolytes.
+After generating your Home World and Characteristics, your next step is to determine your Career Path. A Career Path is a rough guideline to who you are, what you can do and your place in the Imperium. A Career Path helps guide your character’s development, determining your starting gear, Skills, Talents and a variety of other factors, helping to build a place for yourself within your party of Acolytes.
 
 To determine your Career Path you may either choose from those available for your Home World or, if you wish to trust your fate to the Emperor, you can generate it randomly. If you choose the latter, roll a d100 and compare the result under your Home World column on the Table 1-4: Career Paths. Once you know which Career Path your character is on, copy down all of the relevant information onto your character sheet— starting Skills, Talents and Gear. In some cases you will need to make a choice between one thing or another. If in doubt over which to choose, ask your GM for advice. In addition, some Talents require prerequisites, such as having a certain score in a Characteristic; for the purposes of starting Talents characters may ignore these prerequisites.
 
@@ -1333,9 +1323,9 @@ Ag Bonus Half Move Full Move Charge Run 1 1 2 3 6 2 2 4 6 12 3 3 6 9 18 4 4 8 12
 
 ## Starting Wealth, Monthly Income & O Buying Equip&t
 
-— from The Rhyme of the Ancient Acolyte. O
+— from The Rhyme of the Ancient Acolyte.
 
-nce you have determined your Career Path, your next step is to note down your character’s Wounds, Fate Points, Movement and starting Wealth. Finally you spend your starting Experience Points by referencing the appropriate Rank Advances in Chapter II: Career Paths before moving onto Stage Five.
+Once you have determined your Career Path, your next step is to note down your character’s Wounds, Fate Points, Movement and starting Wealth. Finally you spend your starting Experience Points by referencing the appropriate Rank Advances in Chapter II: Career Paths before moving onto Stage Five.
 
 ## Wounds
 
@@ -1767,9 +1757,7 @@ Man is a superstitious creature, and rightly so, for the universe is filled with
 
 ## tage ix: S S lay the ame! P G W
 
-W
-
-ith your Dark Heresy character created, you are ready to play the game. Before you start throwing dice around and getting into all sorts of trouble, you should probably take a good look at Chapter VII: Playing the Game, which describes what all of these numbers mean, how to fight and move about the worlds of the 41st Millennium. Once you have a handle on gameplay, it won’t hurt to give a look at Chapter IX: Life in the Imperium, which explains the core setting concepts that define the world of Warhammer 40,000. Other than these two chapters, you are ready to embark on your new adventure into the darker corners of the Dark Heresy universe!
+With your Dark Heresy character created, you are ready to play the game. Before you start throwing dice around and getting into all sorts of trouble, you should probably take a good look at Chapter VII: Playing the Game, which describes what all of these numbers mean, how to fight and move about the worlds of the 41st Millennium. Once you have a handle on gameplay, it won’t hurt to give a look at Chapter IX: Life in the Imperium, which explains the core setting concepts that define the world of Warhammer 40,000. Other than these two chapters, you are ready to embark on your new adventure into the darker corners of the Dark Heresy universe!
 
 <!-- page 39 -->
 
@@ -1835,9 +1823,9 @@ Y A
 
 “There is no greater glory than a lifetime of dutiful service.”
 
-— Imperial adage. A
+— Imperial adage.
 
-s an Acolyte of the Inquisition, you are apart from everyone else in the Imperium of Man. Humanity toils and prays, forever ignorant of the great forces threatening to destroy the galaxy. Whilst they go about their lives, Acolytes like you wage a secret war against malefic beings whose names must never be spoken. Whilst the masses sleep at night, you are investigating secretive cults who meet in darkness to spill blood and pray to their obscene gods. As they slave in the manufactorum, you are bringing righteous fire to twisted mutants in the depths of a hive. As they peer fearfully at the blackness of space, you are plunging into the very darkness between the stars, uncovering ancient horrors upon planets long dead. You of all the teeming billions have been chosen to serve at the Emperor’s left hand. Yours is a weighty duty, yet a vital one.
+As an Acolyte of the Inquisition, you are apart from everyone else in the Imperium of Man. Humanity toils and prays, forever ignorant of the great forces threatening to destroy the galaxy. Whilst they go about their lives, Acolytes like you wage a secret war against malefic beings whose names must never be spoken. Whilst the masses sleep at night, you are investigating secretive cults who meet in darkness to spill blood and pray to their obscene gods. As they slave in the manufactorum, you are bringing righteous fire to twisted mutants in the depths of a hive. As they peer fearfully at the blackness of space, you are plunging into the very darkness between the stars, uncovering ancient horrors upon planets long dead. You of all the teeming billions have been chosen to serve at the Emperor’s left hand. Yours is a weighty duty, yet a vital one.
 
 Not all Acolytes serve the Inquisition in the same way. Sometimes an Inquisitor has need of capable Guardsmen who can purge a nest of xenos cultists or an Arbitrator who can wring the truth from a petty thief. Sometimes an Inquisitor will need the services of an Adept to translate an ancient tome of knowledge or perhaps he must resort to dealing with Scum to get what he needs.
 
@@ -1847,9 +1835,9 @@ Your Career Path represents your character’s abilities and potential—effecti
 
 “Serve the Emperor today, for tomorrow you may be dead!”
 
-— Lexiconum Moralis. Y
+— Lexiconum Moralis.
 
-our character’s Career Path is decided during the character creation process. Your choice of Home World will determine what paths are available to your character. You may decide to pick your Career Path for yourself, or to use the random tables in Chapter I: Character Creation to choose for you.
+Your character’s Career Path is decided during the character creation process. Your choice of Home World will determine what paths are available to your character. You may decide to pick your Career Path for yourself, or to use the random tables in Chapter I: Character Creation to choose for you.
 
 Each Career Path has its own dedicated section within this chapter. Once you know what path your character is following, take the time to have a good read through the appropriate section. This will tell you all the important things you need to know about playing your character, and how you can expect them to develop over time.
 
@@ -1891,9 +1879,7 @@ For each Rank within your Career Path you will find a table that shows you what 
 
 — The Gunmetallicus Primer. A
 
-A
-
-s you adventure through the 41st Millennium, your character will have plenty of opportunity to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make them unique.
+As you adventure through the 41st Millennium, your character will have plenty of opportunity to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make them unique.
 
 There are three types of improvement that can happen to your character:
 
@@ -2055,9 +2041,9 @@ dept A
 
 T
 
-— Scholar Gabel Troken, Librarium Centris, Scintilla. T
+— Scholar Gabel Troken, Librarium Centris, Scintilla.
 
-he Administratum is a vast, monolithic organisation and the largest, most powerful of all the divisions that make up the Adeptus Terra. It is said the Adeptus Terra is the cogs and gears that drive the Imperium, and the Administratum is the grease and oil that smooths and coats the machinery. Without the Administratum, the gears of the Adeptus Terra would grind to a halt and the Imperium would fail.
+The Administratum is a vast, monolithic organisation and the largest, most powerful of all the divisions that make up the Adeptus Terra. It is said the Adeptus Terra is the cogs and gears that drive the Imperium, and the Administratum is the grease and oil that smooths and coats the machinery. Without the Administratum, the gears of the Adeptus Terra would grind to a halt and the Imperium would fail.
 
 Billions staff the Administratum, the majority of which are adepts of varying grades and specialties. Many are in hereditary positions, the titles passed down from generation to generation. Such is the immense size of the Administratum, it has been known for whole departments to become lost in a sea of complex bureaucracy only to resurface centuries later. Entire divisions have been founded and dogmatically continue to exist, even after their original intent has long since expired.
 
@@ -2395,9 +2381,9 @@ rbitrator A
 
 T
 
-th — Regulator Hanz Rikennan, IV Precinct, Hive Tarsus. T
+th — Regulator Hanz Rikennan, IV Precinct, Hive Tarsus.
 
-hroughout the millions of worlds of the Imperium, crime is rife. Not just the petty crimes of individuals for personal gain, but organised crime on a scale never even considered in humanity’s past. Entire sub-sectors and planets have been in the thrall of illegal cartels and criminal organisations. There are even wayward planetary governors who shun the Imperium and treat the dominion as their own paltry fiefdom, claiming the planet’s natural resources, labour and riches for their own.
+Throughout the millions of worlds of the Imperium, crime is rife. Not just the petty crimes of individuals for personal gain, but organised crime on a scale never even considered in humanity’s past. Entire sub-sectors and planets have been in the thrall of illegal cartels and criminal organisations. There are even wayward planetary governors who shun the Imperium and treat the dominion as their own paltry fiefdom, claiming the planet’s natural resources, labour and riches for their own.
 
 In these dire situations it falls to the Adeptus Arbites to defend the Imperium’s rights and prevent whole sub-sectors going rogue for generations, or even permanently. The Adeptus Arbites is not a galactic police force; it has little interest in petty crimes such as theft, murder or tax evasion, for these fall under the responsibility of the local planetary forces. The Adeptus Arbites is there to keep order on a far greater scale, to root out corruption, maintain the Imperial tithe and to guard against witchery.
 
@@ -2729,9 +2715,7 @@ ssassin A
 
 — Lyra Trix, Malfian Noble House Assassin. I
 
-I
-
-n the Imperium assassination is a valued tool and it is used by all, from the agencies of the Adepta down to petty crime lords of the underhives—a professional killer is always in demand. Such individuals can range from freelancers, who are self-taught, to members of Assassin Orders and Guilds.
+In the Imperium assassination is a valued tool and it is used by all, from the agencies of the Adepta down to petty crime lords of the underhives—a professional killer is always in demand. Such individuals can range from freelancers, who are self-taught, to members of Assassin Orders and Guilds.
 
 Assassins come in all shapes and guises, and it is often the person a potential target least expects that is their killer. These can range from unsubtle brutes, who will crush every bone in the target’s body, to mundane-looking everymen who practise the use of potions and poisons, and are able to slip a deadly concoction into the unsuspecting target’s next meal.
 
@@ -3031,9 +3015,7 @@ Sound Constitution 300 T —
 
 — Preacher Silon Constantine, Fenksworld. T
 
-T
-
-he Adeptus Ministorum, or Ecclesiarchy, tends to the religious needs of the Imperium. It is completely separate from the Adeptus Terra, concerned with looking after mankind’s spiritual needs rather than maintaining a galaxy-spanning empire. Nevertheless, the Ecclesiarchy is a vast and powerful institution comprising of millions of clergymen and hundreds of thousands of dioceses spread across the far reaches of Imperial space. In the past this has led the Ecclesiarchy into abuses of power and outright civil war, such as the Age of Apostasy. Yet the Ministorum endures, guiding humanity in its superstitious and dogmatic worship of the Emperor.
+The Adeptus Ministorum, or Ecclesiarchy, tends to the religious needs of the Imperium. It is completely separate from the Adeptus Terra, concerned with looking after mankind’s spiritual needs rather than maintaining a galaxy-spanning empire. Nevertheless, the Ecclesiarchy is a vast and powerful institution comprising of millions of clergymen and hundreds of thousands of dioceses spread across the far reaches of Imperial space. In the past this has led the Ecclesiarchy into abuses of power and outright civil war, such as the Age of Apostasy. Yet the Ministorum endures, guiding humanity in its superstitious and dogmatic worship of the Emperor.
 
 At the forefront of this vast church are the clerics, preachers, confessors and missionaries. Unlike the cardinals and pontifex that scurry around the ancient corridors of the great cathedrals of Ancient Terra and Ophelia IV, the spiritual homes of the Ecclesiarchy, the clerics and other such clergy live and work amongst the population. It is here that they preach the word, spread the faith and shepherd the human race, for if they were negligent in such duties Chaos would take hold.
 
@@ -3191,9 +3173,9 @@ uardsman G
 
 N
 
-st — Eli Plex, Assault Veteran of the Secondus 21. N
+st — Eli Plex, Assault Veteran of the Secondus 21.
 
-o matter how subtle the Acolytes may go about their investigation, at some point talking, stealth, and the use of cunning cease and the need for sheer brute force will be called upon. This is the Guardsmen’s role. They are a tough, ruthless bunch, experts in field craft and various ranged weaponry—anything from the humble lasgun to the sophisticated sniper rifle.
+No matter how subtle the Acolytes may go about their investigation, at some point talking, stealth, and the use of cunning cease and the need for sheer brute force will be called upon. This is the Guardsmen’s role. They are a tough, ruthless bunch, experts in field craft and various ranged weaponry—anything from the humble lasgun to the sophisticated sniper rifle.
 
 Known as the Hammer of the Emperor, the Imperial Guard is the largest fighting force in the history of the galaxy. It is made up of billions upon billions of soldiers, all recruited from the many worlds of the Imperium. The Departmento Munitorum is tasked with supervising, supplying and sourcing the regiments of the Imperial Guard but even this organisation has no idea of exactly how many troops are under arms as the continuous toll of casualties and influx of recruits will run into millions in a single day. The Guard regiments come from many different planets and their native cultures, style of dress, technological background and warrior traditions are all different too. The Guard does not even try to impose a standard uniform, preferring to exploit the unique strength of each company, be it a tribal warrior clan, or a highly drilled and regimented unit of Cadians. To this end there is no formal training; each regiment is trusted to instruct their own troops in the war craft they have developed in their own culture. In fact, the only kind of unity within the Imperial Guard is the use of standard equipment such as the lasgun.
 
@@ -3581,9 +3563,7 @@ mperial I Pssyykkeerr P
 
 — Castus Lupa, Savant Adjunct. N
 
-N
-
-o one knows when the first human psykers appeared; that information has been lost to the ravages of time, but one thing is certain, their emergence changed the fate of mankind forever. Psykers are both the greatest boon and curse that has afflicted humanity. The Emperor Himself is the most powerful psyker the human race has ever seen. Even ten thousand years after the Emperor was inducted into His sarcophagus, psykers continue to fuel the Imperium. Each day, innumerable souls are shipped to Terra in the Black Ships of the Inquisition. Once there they have the honour of becoming one with the Emperor’s Golden Throne, thus allowing His light to spread across the galaxy that the Imperium may endure.
+No one knows when the first human psykers appeared; that information has been lost to the ravages of time, but one thing is certain, their emergence changed the fate of mankind forever. Psykers are both the greatest boon and curse that has afflicted humanity. The Emperor Himself is the most powerful psyker the human race has ever seen. Even ten thousand years after the Emperor was inducted into His sarcophagus, psykers continue to fuel the Imperium. Each day, innumerable souls are shipped to Terra in the Black Ships of the Inquisition. Once there they have the honour of becoming one with the Emperor’s Golden Throne, thus allowing His light to spread across the galaxy that the Imperium may endure.
 
 Despite the benefits they bring to the Imperium, an undiscovered or unsanctioned psyker can place entire populations and planets in danger. Psykers’ essences glow brightly in the warp, like bait on a line, and they draw malignant entities to that glow. Psykers weak in mind or untrained in protective arts can be easily tainted, and in the worst cases possessed by Daemonic entities and used as a gateway between realspace and the warp.
 
@@ -3783,9 +3763,7 @@ cum S
 
 — Reetheus Orl, Barking Saint, Hive Sibellius. A
 
-A
-
-s has always been the case, the flotsam and jetsam of humanity seems to attract each other and thrives in the darkest of places. The Imperium is a vast and unforgivably hard regime to subsist in, and so the unwanted and uncared for fester and even flourish in the most unlikely and inhospitable places. The underhives, deserted hab-blocks and even entire moons that are now robbed of any valuable resource, hold what the enforcers collectively call scum. They are mankind’s detritus, who have no place in Imperial society—even the Ecclesiarchy seems to have given up on them, although some missionaries persist in trying to save their souls, even if their intercession is not requested!
+As has always been the case, the flotsam and jetsam of humanity seems to attract each other and thrives in the darkest of places. The Imperium is a vast and unforgivably hard regime to subsist in, and so the unwanted and uncared for fester and even flourish in the most unlikely and inhospitable places. The underhives, deserted hab-blocks and even entire moons that are now robbed of any valuable resource, hold what the enforcers collectively call scum. They are mankind’s detritus, who have no place in Imperial society—even the Ecclesiarchy seems to have given up on them, although some missionaries persist in trying to save their souls, even if their intercession is not requested!
 
 Scum is a catch-all term that covers everything from thieves, Imperial Guard deserters, escaped penal convicts, confidence tricksters, fallen nobles, gangers, murderers, hab-rats and all manner of criminals and unsavoury characters. Despite the collective term, there are many who have skills Inquisitors find useful in their line of work. When an Inquisitor needs someone with low moral values, who will fire upon innocents when ordered or shoot someone in the back without a second thought, it is going to be the Acolyte who has spent his life on the fringes of the Imperial society.
 
@@ -4129,9 +4107,9 @@ ech- riest T P
 
 T
 
-— Quintass Delta III, Mech-Wright, The Lathes. T
+— Quintass Delta III, Mech-Wright, The Lathes.
 
-he Cult Mechanicus holds a virtual monopoly on technology. Its tenets and beliefs permeate through their rituals into the common superstition of Imperial citizens. The Adeptus Mechanicus is run by the Tech-Priests of Mars, an insular priesthood that worship the Machine God and whose goal is to harvest all the lost technology that has been missing since before the Age of Strife. The lowest ranks of Tech-Priests have mainly maintenance and construction duties, but as a Tech-adept progresses and acquires greater knowledge, he is relieved from the more trivial day-to-day tasks and allowed to study and learn of the greater mysterious and missing techniques that have prevented any kind of progressive development in the Imperium’s technological base.
+The Cult Mechanicus holds a virtual monopoly on technology. Its tenets and beliefs permeate through their rituals into the common superstition of Imperial citizens. The Adeptus Mechanicus is run by the Tech-Priests of Mars, an insular priesthood that worship the Machine God and whose goal is to harvest all the lost technology that has been missing since before the Age of Strife. The lowest ranks of Tech-Priests have mainly maintenance and construction duties, but as a Tech-adept progresses and acquires greater knowledge, he is relieved from the more trivial day-to-day tasks and allowed to study and learn of the greater mysterious and missing techniques that have prevented any kind of progressive development in the Imperium’s technological base.
 
 All Tech-Priests have an advanced grasp of how to maintain most of the standard technologies that are used throughout the Imperium. There are also many specialities a Tech-Priest can study, such as the biologius, xenology and the use of rediscovered weaponry to name but a few.
 
@@ -4403,9 +4381,9 @@ Advance Cost Type Prerequisites Ciphers (Underworld) 100 S — Common Lore (Adep
 
 “It is likely that I have forgotten more about the Imperium than you will ever know, acolyte.” — Kyos Veeble, Autosavant. P
 
-S P
+S
 
-art of the fun of Dark Heresy is deciding which Skills to develop and learn during the career of your character. This chapter contains all the detailed information you might need to help you use Skills to their full effect. See Chapter VII: Playing the Game on page 182, for details on Skill Tests, Characteristics and how they are made.
+Part of the fun of Dark Heresy is deciding which Skills to develop and learn during the career of your character. This chapter contains all the detailed information you might need to help you use Skills to their full effect. See Chapter VII: Playing the Game on page 182, for details on Skill Tests, Characteristics and how they are made.
 
 ## Gaining Skills
 
@@ -4415,9 +4393,9 @@ art of the fun of Dark Heresy is deciding which Skills to develop and learn duri
 
 W
 
-— Lexiconum Moralis. W
+— Lexiconum Moralis.
 
-hen you create your character you begin with a list of starting Skills based on your home world, as well as a selection of Skills from your Career Path. These Skills represent what you have learned in your life up to the point where you chose to serve the Inquisition. Over time, you will gain additional Experience, which you can spend to acquire new Skills or improve existing ones.
+When you create your character you begin with a list of starting Skills based on your home world, as well as a selection of Skills from your Career Path. These Skills represent what you have learned in your life up to the point where you chose to serve the Inquisition. Over time, you will gain additional Experience, which you can spend to acquire new Skills or improve existing ones.
 
 ## Skill Mastery
 
@@ -4433,9 +4411,9 @@ Mordechai has the Interrogation skill. At a later date his Arbitrator Career Pat
 
 “Even the lowest trade is blessed, if it is done in the Emperor’s name.”
 
-— Administratum Motto. S
+— Administratum Motto.
 
-kills are divided into two categories: Basic and Advanced. This distinction defines which Skills you can use without special training and which Skills you can’t.
+Skills are divided into two categories: Basic and Advanced. This distinction defines which Skills you can use without special training and which Skills you can’t.
 
 ## Basic Skills
 
@@ -5157,9 +5135,9 @@ Soothsayer: Used to give the appearance of telling the future.
 
 A
 
-— Catuldynus, The Once Pure Hive. A
+— Catuldynus, The Once Pure Hive.
 
-n Acolyte’s duties will see him performing all sorts of deeds in the name of the Inquisition. From fighting debased mutants to investigating ancient xenos ruins, Acolytes will need a wide array of abilities to survive in the 41st Millennium.
+An Acolyte’s duties will see him performing all sorts of deeds in the name of the Inquisition. From fighting debased mutants to investigating ancient xenos ruins, Acolytes will need a wide array of abilities to survive in the 41st Millennium.
 
 Just like Skills, Talents represent some of the things your character can do. These are often things your character has learnt through training, such as running faster or being able to shrug off near-fatal wounds. Sometimes they are special or unique powers, such as Psychic Talents, or miraculous Tech- Priest abilities. Unlike Skills, you usually don’t need to test against Talents to activate them. Most are always active. In fact, there are many Talents that will give you bonuses to your Skill Tests, or even allow you to use Skills in different ways.
 
@@ -5985,9 +5963,7 @@ You are able to shrug off wounds that would fell lesser men. Whenever you suffer
 
 — Mordechai Voght, High Marshall. T
 
-T
-
-he 41st Millennium is a dangerous place, rife with war and conflict, and if an Acolyte hopes to survive he must make sure that he is well armed and equipped. This chapter deals with some of the many types of weapons, armour and gear that exist within the Imperium. Equipment, especially weapons and armour, make up a vital part of an Acolyte’s resources and the difference between success and failure on a mission can often come down to having the right gear.
+The 41st Millennium is a dangerous place, rife with war and conflict, and if an Acolyte hopes to survive he must make sure that he is well armed and equipped. This chapter deals with some of the many types of weapons, armour and gear that exist within the Imperium. Equipment, especially weapons and armour, make up a vital part of an Acolyte’s resources and the difference between success and failure on a mission can often come down to having the right gear.
 
 #### A Dark Age of Technology
 
@@ -5999,9 +5975,9 @@ In the 41st Millennium most technology is a mystery to man and many of its secre
 
 A
 
-— Mistress Katrina Zaat, Rogue Trader. A
+— Mistress Katrina Zaat, Rogue Trader.
 
-s Acolytes quickly discover, money is an essential part of what makes the Imperium tick. From the simple street hawkers of a grubby feral world up to the most powerful Rogue Traders, the flow of cash is a vital part of life.
+As Acolytes quickly discover, money is an essential part of what makes the Imperium tick. From the simple street hawkers of a grubby feral world up to the most powerful Rogue Traders, the flow of cash is a vital part of life.
 
 #### Throne Gelt
 
@@ -6049,9 +6025,7 @@ As Acolytes prove their worth by successfully accomplishing missions and assignm
 
 — Greeb, Port Suffering Armourer. H
 
-H
-
-aving the money does not always guarantee the desired goods or services are at hand. Squalid medieval worlds are a lot less likely to have expensive goods than the marketplaces of a hive city. Moreover, finding a high-quality weapon on a backwater planet is far more difficult than locating such a weapon in a teeming metropolis. To reflect availability, each piece of equipment or service has an associated Availability, ranging from abundant to very rare. GMs can use the following guidelines as a starting point for determining whether a place has such an item or not.
+Having the money does not always guarantee the desired goods or services are at hand. Squalid medieval worlds are a lot less likely to have expensive goods than the marketplaces of a hive city. Moreover, finding a high-quality weapon on a backwater planet is far more difficult than locating such a weapon in a teeming metropolis. To reflect availability, each piece of equipment or service has an associated Availability, ranging from abundant to very rare. GMs can use the following guidelines as a starting point for determining whether a place has such an item or not.
 
 Characters searching for a particular item or service must make a successful Inquiry Test modified by the Availability of the item, Table 5-3: Consequences of Availability on page 126 provides a baseline modifier for Inquiry Tests to find an item in a community of 1,000 people or less. For communities larger than 1,000 people, reduce the Difficulty for finding an object by one step for communities of 10,000 or less, or two steps for communities of 10,000 or more. If the community has 100 people or less, increase the Difficulty by one step. Table 5-4: Availability by Population, page 126 shows how the Difficulty changes based on population size.
 
@@ -6097,9 +6071,9 @@ Some things are not just hard to find on certain worlds, but impossible. For ins
 
 “You will treasure this weapon, you will use it wisely in battle and you will honour its sacred spirit with prayer, for after you are long gone this weapon’s service to the Emperor will go on.”
 
-— Ergar Keer, Enginseer. N
+— Ergar Keer, Enginseer.
 
-ot all goods are of the same quality. In the vastness of the Imperium, and beyond, the craftsmanship of items can vary widely from crudely made, massproduced materials to handcrafted masterpieces.
+Not all goods are of the same quality. In the vastness of the Imperium, and beyond, the craftsmanship of items can vary widely from crudely made, massproduced materials to handcrafted masterpieces.
 
 Normally, Craftsmanship has little effect on game play for regular goods and services. As a general rule items of Poor Craftmanship are more prone to failure and breaking while Good and Best Craftsmanship are more durable, though it is up to the GM how and when these effects might enter play. In the case of weaponry and armour, there are effects on the item’s performance or weight (as detailed later), but in cases of general goods and services, differences of quality are merely descriptive. The GM may reduce the Difficulty of certain tests,
 
@@ -6133,9 +6107,9 @@ Drake realises he cannot afford a brand new lasgun, so he decides to settle for 
 
 W
 
-— Ancient (pre-Heresy) Proverb. W
+— Ancient (pre-Heresy) Proverb.
 
-eapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of Poor quality, all weapons come with the appropriate holster or carrying strap as part of their cost.
+Weapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of Poor quality, all weapons come with the appropriate holster or carrying strap as part of their cost.
 
 #### A Galaxy of Guns
 
@@ -7114,9 +7088,9 @@ RMOUR A
 
 G
 
-— Licensed Bounty Hunter, Elron Zaph. G
+— Licensed Bounty Hunter, Elron Zaph.
 
-iven the numerous weapons available in the 41st Millennium as well as their sheer lethality, it is no wonder that personal armour and protective energy fields are commonplace. Most important civilians always wear some sort of body armour when in public, and some of the more paranoid (or well prepared) also use them in private. Military personnel and Imperial agents are always equipped with some sort of armoured protection, ranging from cheap layered padding to highly sophisticated armoured shells built to withstand almost any attack.
+Given the numerous weapons available in the 41st Millennium as well as their sheer lethality, it is no wonder that personal armour and protective energy fields are commonplace. Most important civilians always wear some sort of body armour when in public, and some of the more paranoid (or well prepared) also use them in private. Military personnel and Imperial agents are always equipped with some sort of armoured protection, ranging from cheap layered padding to highly sophisticated armoured shells built to withstand almost any attack.
 
 Armour provides Armour Points (AP) to various locations on your body. In addition, some kinds of armour have special properties that are noted in their description.
 
@@ -7252,9 +7226,7 @@ EAR G
 
 – Imperial Guard proverb. I
 
-I
-
-n addition to weapons and armour there is a host of other equipment that Acolytes can make use of in the service of the Emperor.
+In addition to weapons and armour there is a host of other equipment that Acolytes can make use of in the service of the Emperor.
 
 ## Clothing
 
@@ -7619,9 +7591,7 @@ Excellent Int 60, (skilled physician) 500 Very Rare Medicae skill +20, Master Ch
 
 – Excerpt from the Mechanicus Rites of Bonding. B
 
-B
-
-ionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, and this cost is measured not simply in flesh but, it can be argued, in humanity and even sanity.
+Bionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, and this cost is measured not simply in flesh but, it can be argued, in humanity and even sanity.
 
 Thanks to superstition and the uneven level of technology across the Imperium, the sophistication and use of bionics varies widely (as does the reaction to those who display them). Each different kind of cybernetic grants the user different benefits (and sometimes penalties) depending on its craftsmanship (see Craftsmanship, page 126). The exception to this is Best quality cybernetics that provide no additional benefits beyond those of Good quality, but are more impressive in the construction and design. The cost and availability listed below represents Common cybernetics.
 
@@ -7814,9 +7784,9 @@ This two-metre long limb houses a variety of tools and attachments designed to a
 
 W
 
-— Inquisitor Kaede, Ordo Hereticus. W
+— Inquisitor Kaede, Ordo Hereticus.
 
-ithin the Imperium of man, some people are born different. Some fickle turn of fate or chance twist in the genome has seen them join the growing ranks of psychic individuals within the human race. These psykers labour under a blessing and a curse. They have the rare talent to draw power from the warp, the hidden dimension of Chaos that lurks beneath the fabric of reality, and shape it into all manner of strange and supernatural effects. Using such power, however, comes with a terrible risk.
+Within the Imperium of man, some people are born different. Some fickle turn of fate or chance twist in the genome has seen them join the growing ranks of psychic individuals within the human race. These psykers labour under a blessing and a curse. They have the rare talent to draw power from the warp, the hidden dimension of Chaos that lurks beneath the fabric of reality, and shape it into all manner of strange and supernatural effects. Using such power, however, comes with a terrible risk.
 
 Whether they know it or not, the mind of each psyker shines brightly within the otherworldly dimension of the warp, or immaterium as it is also known. This psychic realm is home to unspeakable beings, hungry predators that look upon such soulfires with great anticipation. The denizens of the immaterium— warp beasts, Daemons and worse—find great sport in weak and unprotected minds. An unwary psyker is easily attacked, consumed or used as a gateway from the warp to the physical realm.
 
@@ -7916,9 +7886,7 @@ Psy Rating Telekine Telepath/Diviner Biomancer Pyromancer
 
 — Scholastica Psykana aphorism. T
 
-T
-
-o use a Psychic Power, a Psyker directs his will into the sea of the immaterium, pulling forth power from the warp to create an effect in realspace. To do this, the Psyker must make a Focus Power Action. They then make a Power Roll by rolling a number of dice up to their Psy Rating (typically 1–6) and adding their Willpower Bonus. Compare the total of the roll to the Power’s Psychic Threshold (PT). If this number equals or exceeds the PT, the power takes effect. Otherwise, the Psyker has been unable to gather the necessary power, or perhaps they have been repelled by something in the warp and the power fails.
+To use a Psychic Power, a Psyker directs his will into the sea of the immaterium, pulling forth power from the warp to create an effect in realspace. To do this, the Psyker must make a Focus Power Action. They then make a Power Roll by rolling a number of dice up to their Psy Rating (typically 1–6) and adding their Willpower Bonus. Compare the total of the roll to the Power’s Psychic Threshold (PT). If this number equals or exceeds the PT, the power takes effect. Otherwise, the Psyker has been unable to gather the necessary power, or perhaps they have been repelled by something in the warp and the power fails.
 
 #### Example
 
@@ -8002,9 +7970,7 @@ All Psykers can, to a greater or lesser degree, feel the movements of the immate
 
 — Traditional meditation of the Scholastica Psykana. T
 
-T
-
-he remainder of this chapter presents an assortment of the most common Psychic Powers found in the Imperium. These are certainly not all of the powers that might be found, even within the specific Disciplines. The Imperium is a vast and strange place and nearly anything is possible.
+The remainder of this chapter presents an assortment of the most common Psychic Powers found in the Imperium. These are certainly not all of the powers that might be found, even within the specific Disciplines. The Imperium is a vast and strange place and nearly anything is possible.
 
 ## Minor Psychic Powers
 
@@ -8240,9 +8206,7 @@ Overbleed: For every 5 points by which you exceed the Threshold, you extend the 
 
 ## SYCHIC ISCIPLINES P D P
 
-P
-
-sychic Discipline reflect a deeper understanding of a Psyker’s capabilities and allow him to manifest some of the most destructive powers known to Man. A Psyker that has mastered one or more Disciplines is truly a horror to behold, capable of such things as reducing his enemies to ash, repairing torn flesh in the blink of an eye, and even defying the march of time itself.
+Psychic Discipline reflect a deeper understanding of a Psyker’s capabilities and allow him to manifest some of the most destructive powers known to Man. A Psyker that has mastered one or more Disciplines is truly a horror to behold, capable of such things as reducing his enemies to ash, repairing torn flesh in the blink of an eye, and even defying the march of time itself.
 
 ## Biomancy
 
@@ -8820,9 +8784,7 @@ Overbleed: For every 5 points by which you exceed the power’s Threshold, the t
 
 — Inquisitor Saffena Sengir, Ordo Xenos. I
 
-I
-
-n the service of the Holy Inquisition, Acolytes are called upon to perform all manner of tasks, such as rooting out heretics, travelling through the warp and combating the many foes of mankind. To achieve these things, characters need to draw upon all their skills and abilities. Having created your character, this chapter explores all the different sorts of things your Acolyte might have to do in the service of the God-Emperor.
+In the service of the Holy Inquisition, Acolytes are called upon to perform all manner of tasks, such as rooting out heretics, travelling through the warp and combating the many foes of mankind. To achieve these things, characters need to draw upon all their skills and abilities. Having created your character, this chapter explores all the different sorts of things your Acolyte might have to do in the service of the God-Emperor.
 
 ## Tests A
 
@@ -8830,9 +8792,9 @@ n the service of the Holy Inquisition, Acolytes are called upon to perform all m
 
 “There is nothing to fear but failure.”
 
-— Warmaster Slaydo. A
+— Warmaster Slaydo.
 
-s your Acolyte undertakes adventures, explores strange environments and exposes villainy, he will engage in all manner of actions. Shooting a lasgun, scaling a cliff wall, avoiding the power sword of a heretic: these are just a sample of the typical sorts of things your character might face in his service to an Inquisitor. While it might be sufficient to say that you can or cannot achieve these things, Dark Heresy uses a system for resolving the challenges that characters must overcome during game play.
+As your Acolyte undertakes adventures, explores strange environments and exposes villainy, he will engage in all manner of actions. Shooting a lasgun, scaling a cliff wall, avoiding the power sword of a heretic: these are just a sample of the typical sorts of things your character might face in his service to an Inquisitor. While it might be sufficient to say that you can or cannot achieve these things, Dark Heresy uses a system for resolving the challenges that characters must overcome during game play.
 
 The basic way of determining success or failure is determined by what is called a “Test”. Whenever the action, task or effort could have dramatic consequences—things that affect the story, your character’s health and so on—you must take a Test. To do so make a percentile dice roll. See Reading and Rolling the Dice on page 9 for more information on how to do this. Now compare the result rolled to the Characteristic that best describes the action you’re attempting. If you roll lower than or equal to the Characteristic, you succeed. If you roll higher than the Characteristic, you fail.
 
@@ -9006,9 +8968,7 @@ Note that you may burn a Fate Point even if you have already used all of your Fa
 
 th — Catechism of the Founding, Gunmetallicus 104. A
 
-A
-
-ll Player Characters begin play with a number of Fate Points. The number of Fate Points a character receives is decided during character creation. Fate Points are what separates Acolytes from the ordinary people of the Imperium. PCs have destinies and the Emperor has marked them for greater things. While their ultimate fate is a mystery, with no guarantees that it will be glorious, enriching or pleasant, they are a cut above the rest.
+All Player Characters begin play with a number of Fate Points. The number of Fate Points a character receives is decided during character creation. Fate Points are what separates Acolytes from the ordinary people of the Imperium. PCs have destinies and the Emperor has marked them for greater things. While their ultimate fate is a mystery, with no guarantees that it will be glorious, enriching or pleasant, they are a cut above the rest.
 
 ## GAINING ADDITIONAL FATE POINTS
 
@@ -9028,9 +8988,9 @@ puts his trust in the Emperor.”
 
 A
 
-— Ordos Hereticus maxim. A
+— Ordos Hereticus maxim.
 
-nother key element of Dark Heresy games is, of course, investigation. Over the course of an adventure, you are likely to spend a fair amount of time pouring through dusty libraries, searching through forbidden texts or chatting with the locals to uncover the heresy you seek. Chapter III: Skills offers a number of Investigation skills, such as Inquiry, Scholastic Lore, Forbidden Lore and so on, to help you through this process.
+Another key element of Dark Heresy games is, of course, investigation. Over the course of an adventure, you are likely to spend a fair amount of time pouring through dusty libraries, searching through forbidden texts or chatting with the locals to uncover the heresy you seek. Chapter III: Skills offers a number of Investigation skills, such as Inquiry, Scholastic Lore, Forbidden Lore and so on, to help you through this process.
 
 ## Using Investigation Skills
 
@@ -9050,9 +9010,7 @@ Investigation should never be used to replace roleplaying or participating in ad
 
 “Strike fast and suddenly. Attack without warning. Secure victory before the foe is aware of his danger. Remember always, a war is easily won if your enemy does not know he is fighting.” — Tactica Imperialis. M
 
-M
-
-ake no mistake: the Imperium is a dangerous place. Over the course of their investigations, explorations and travels, the characters are bound to encounter those who would see them dead. Unless the characters plan to spend their lives running away from their enemies, they will have to make a stand and fight. As a result, combat can form a key component in your Dark Heresy game. Being familiar with the ins and outs of battle can only improve your chances of survival.
+Make no mistake: the Imperium is a dangerous place. Over the course of their investigations, explorations and travels, the characters are bound to encounter those who would see them dead. Unless the characters plan to spend their lives running away from their enemies, they will have to make a stand and fight. As a result, combat can form a key component in your Dark Heresy game. Being familiar with the ins and outs of battle can only improve your chances of survival.
 
 ## Rounds, Turns & Time
 
@@ -9712,9 +9670,7 @@ Cover Type AP Light Wood, Armour-glas, Light Metal 4 Heavy Wood, Flakboard, Sand
 
 “Better crippled in body than corrupt in mind.” — Lexiconum Moralis. A
 
-A
-
-s a consequence of fighting, characters take Damage. A combatant can take Damage up to an amount equal to his Wounds. When the Damage equals the character’s Wounds, he is a bloodied mess barely clinging to consciousness. Further blows become Critical Damage, resulting in such things as permanent disability, the loss of limbs and of course, death.
+As a consequence of fighting, characters take Damage. A combatant can take Damage up to an amount equal to his Wounds. When the Damage equals the character’s Wounds, he is a bloodied mess barely clinging to consciousness. Further blows become Critical Damage, resulting in such things as permanent disability, the loss of limbs and of course, death.
 
 ## Becoming Stunned
 
@@ -10028,9 +9984,7 @@ If you are trapped in a gradually worsening atmosphere, you may survive unharmed
 
 “Success is measured in blood; yours or your enemy’s.” — Tactica Imperialis. A
 
-A
-
-s you accumulate Damage, you become more injured until finally, you suffer dreaded Critical Damage. How much Damage you have taken determines the severity of your injuries, describing whether you are Lightly, Heavily, or Critically Wounded. These states determine the time it takes to heal. You remove Damage at a fixed rate regardless of your level of activity. However, if you spend your time resting comfortably and not engaging in any strenuous activity (e.g. fighting, using Psychic Powers, herding Grox, etc.), you can remove Damage more quickly.
+As you accumulate Damage, you become more injured until finally, you suffer dreaded Critical Damage. How much Damage you have taken determines the severity of your injuries, describing whether you are Lightly, Heavily, or Critically Wounded. These states determine the time it takes to heal. You remove Damage at a fixed rate regardless of your level of activity. However, if you spend your time resting comfortably and not engaging in any strenuous activity (e.g. fighting, using Psychic Powers, herding Grox, etc.), you can remove Damage more quickly.
 
 #### Lightly Wounded
 
@@ -10076,9 +10030,7 @@ It is possible to restore lost limbs with bionic replacements; in fact, sometime
 
 “Hope is the first step on the road to disappointment.” — Concordium dogma. U
 
-U
-
-nder most circumstances, you need only say that you want your character to go somewhere and eventually he gets there. How fast the character moves rarely matters in ordinary situations, but when it comes to some things, the speed with which a character can move can become very important. A chase through the streets, a charge against a brutal Ork or any number of other factors can all mean the difference between life and death.
+Under most circumstances, you need only say that you want your character to go somewhere and eventually he gets there. How fast the character moves rarely matters in ordinary situations, but when it comes to some things, the speed with which a character can move can become very important. A chase through the streets, a charge against a brutal Ork or any number of other factors can all mean the difference between life and death.
 
 During a Round, characters may move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character may move in his Turn is determined by his Agility Bonus. Traits can modify some or all movement speeds. Details on these modes of movement can be found under Combat.
 
@@ -10228,9 +10180,7 @@ Prolonged swimming can be exhausting. You may swim for a number of hours equal t
 
 “The mortal burden carried dutifully to its destination is the Emperor’s greaTest praise.” — Lexconicum Moralis. N
 
-N
-
-ormally, you don’t need to keep track of how much of each item of your equipment you’re carrying. Characters in Dark Heresy are assumed to be able to shoulder their backpacks, carry their weapons and don armour without being too hampered. However, there are likely to be instances where it’s useful to know how much your character can reasonably lift.
+Normally, you don’t need to keep track of how much of each item of your equipment you’re carrying. Characters in Dark Heresy are assumed to be able to shoulder their backpacks, carry their weapons and don armour without being too hampered. However, there are likely to be instances where it’s useful to know how much your character can reasonably lift.
 
 The amount of weight a character can move depends on the sum of your character’s Strength Bonus and Toughness Bonus. Compare the total to Table 7-31: Carrying, Lifting, and Pushing to find out the limits of your might. Note that certain Traits may increase these values.
 
@@ -10314,9 +10264,9 @@ If you’re throwing such an object as an improvised weapon you must make a Ball
 
 “If you dare enter these dark times, enter.”
 
-— Ordos Hereticus Maxim. M
+— Ordos Hereticus Maxim.
 
-any adventures in Dark Heresy take place under the cover of night, in the shadowy depths of caves, or in the dank and foetid underhive. As a result, the oppressive darkness becomes a constant enemy, concealing countless terrors and monstrous threats in its depths. For these reasons, light sources are of paramount importance when exploring the dark places of the Imperium.
+Many adventures in Dark Heresy take place under the cover of night, in the shadowy depths of caves, or in the dank and foetid underhive. As a result, the oppressive darkness becomes a constant enemy, concealing countless terrors and monstrous threats in its depths. For these reasons, light sources are of paramount importance when exploring the dark places of the Imperium.
 
 For simplicity, Dark Heresy uses three levels of light: Bright, Shadow and Darkness. Bright light is any light that allows normal vision, such as sunlight or being within the radius of a torch, glo-lantern, candle and so on. Shadow occurs whenever a normal light source is obscured such as by fog, distance or some similar effect. Darkness, naturally enough, is the absence of light.
 
@@ -10328,9 +10278,9 @@ Aside from the obvious effects of Darkness and Shadow—being the inability to s
 
 “It is my belief that foreign travel narrows the mind wonderfully.”
 
-— Helem Boesch, Ordo Xenos. F
+— Helem Boesch, Ordo Xenos.
 
-lying is not a common occurrence for characters in Dark Heresy. Aside from certain rare pieces of tech, or managing to convince a flying creature to hold you, the odds are that the Acolytes will live and die with both feet on the ground. This said, there are plenty of creatures in the Warhammer 40,000 universe that do benefit from the ability to fly and when they attack it changes the character of the battlefield in challenging ways. The following rules provide an abstract system for dealing with flying.
+Flying is not a common occurrence for characters in Dark Heresy. Aside from certain rare pieces of tech, or managing to convince a flying creature to hold you, the odds are that the Acolytes will live and die with both feet on the ground. This said, there are plenty of creatures in the Warhammer 40,000 universe that do benefit from the ability to fly and when they attack it changes the character of the battlefield in challenging ways. The following rules provide an abstract system for dealing with flying.
 
 #### Altitude
 
@@ -10432,9 +10382,7 @@ The Dark Powers
 
 — Inquisitor Kaede, Ordo Hereticus. T
 
-T
-
-he Imperium of Man is vast beyond all mortal reckoning. A legion of Administratum scribes working their entire lives to produce a single accurate accounting of the God-Emperor’s realm would be doomed to failure before they had even started as the numbers exist only in a continuous flux. Worlds are constantly being found, lost, rediscovered and destroyed throughout the Imperium. Across this grand sweep of planets every conceivable culture, political system and ideal is somewhere represented. There are wonders and atrocities, saviours and lunatics, sinners and tyrants. There is courage that can break the heart and knowledge that can harrow the soul. All these worlds, as well as those teeming masses dwelling on and between them, are yours to define should you take up the mantle of Game Master. But remember, power corrupts they say, but it is those without it that most often speak thus…
+The Imperium of Man is vast beyond all mortal reckoning. A legion of Administratum scribes working their entire lives to produce a single accurate accounting of the God-Emperor’s realm would be doomed to failure before they had even started as the numbers exist only in a continuous flux. Worlds are constantly being found, lost, rediscovered and destroyed throughout the Imperium. Across this grand sweep of planets every conceivable culture, political system and ideal is somewhere represented. There are wonders and atrocities, saviours and lunatics, sinners and tyrants. There is courage that can break the heart and knowledge that can harrow the soul. All these worlds, as well as those teeming masses dwelling on and between them, are yours to define should you take up the mantle of Game Master. But remember, power corrupts they say, but it is those without it that most often speak thus…
 
 ## The GM’s Lot
 
@@ -10470,9 +10418,9 @@ Take on the role of the Non-Player Characters— Everyone and everything who is 
 
 ## Inquisition T
 
-## NQUISITION I T
+## NQUISITION I
 
-he central premise of Dark Heresy is that the PCs are Acolytes of an Inquisitor—exceptional individuals from other paths, whose unique personal attributes have brought them to the attention of a member of the Inquisition. The Acolytes have been recruited to serve their Inquisitor to the best of their ability. Inquisitors are few and scattered, for the Imperium of Man is vast and the its enemies are legion. The powerful Inquisitors have neither the time nor the resources to personally follow up every accusation of heresy that may come to their attention. This is where the players come in.
+The central premise of Dark Heresy is that the PCs are Acolytes of an Inquisitor—exceptional individuals from other paths, whose unique personal attributes have brought them to the attention of a member of the Inquisition. The Acolytes have been recruited to serve their Inquisitor to the best of their ability. Inquisitors are few and scattered, for the Imperium of Man is vast and the its enemies are legion. The powerful Inquisitors have neither the time nor the resources to personally follow up every accusation of heresy that may come to their attention. This is where the players come in.
 
 They are operatives of the Inquisition, empowered to investigate allegations of heresy and other charges of deviant behaviour on behalf of their Inquisitor. While the power of Acolytes is definitely limited compared to that of a full Bearer of the Seal, when the time comes for them to brandish their Inquisitorial Rosettes, few will take them lightly. Most of the time though, Acolytes work in disguise or from the shadows, as word of their presence or actual identities could alert their enemies, especially if the local authorities are the ones they’ve been sent to investigate.
 
@@ -10510,9 +10458,7 @@ Whatever sort of Inquisitor you end up choosing, remember it is the Acolytes who
 
 ## HEMES IN T ARK ERESY D H W
 
-W
-
-hether you intend to plot out a single adventure or lay the framework for an entire campaign, there are certain ideas that resonate throughout Dark Heresy. By planning adventures that help to evoke and further these themes, you will help to immerse your players into the dark distant future of the Imperium.
+Whether you intend to plot out a single adventure or lay the framework for an entire campaign, there are certain ideas that resonate throughout Dark Heresy. By planning adventures that help to evoke and further these themes, you will help to immerse your players into the dark distant future of the Imperium.
 
 ## One Minute to Midnight
 
@@ -10578,9 +10524,7 @@ That said, Inquisitors and those they tend to choose as Acolytes are notorious f
 
 ## FROM HE T OD MPEROR G -E S
 
-S
-
-o your players all have their Acolytes ready to uncover heresy, seek out corruption and purge the xenos threat. Time to summon the Daemon into the details. Time to discuss some plot elements you’ll need to help craft an adventure worthy of the name Dark Heresy.
+So your players all have their Acolytes ready to uncover heresy, seek out corruption and purge the xenos threat. Time to summon the Daemon into the details. Time to discuss some plot elements you’ll need to help craft an adventure worthy of the name Dark Heresy.
 
 ## Heroes, Heretics and Everyone inbetween
 
@@ -10708,9 +10652,7 @@ Trust is a luxury that Acolytes can seldom afford.
 
 ## OR AIN? G A
 
-A
-
-colytes join the Inquisition for many reasons, but few ever manage to retire. Learning the dark secrets of the galaxy is not conducive to keeping one’s sanity. Acolytes regularly face deadly foes, some of which are capable of rending not just bodies but souls as well. Why, then, do they walk into the darkness? Each answers for themselves alone. This section describes the rewards for PCs, as well as advice for how to hand them out.
+Acolytes join the Inquisition for many reasons, but few ever manage to retire. Learning the dark secrets of the galaxy is not conducive to keeping one’s sanity. Acolytes regularly face deadly foes, some of which are capable of rending not just bodies but souls as well. Why, then, do they walk into the darkness? Each answers for themselves alone. This section describes the rewards for PCs, as well as advice for how to hand them out.
 
 ## Experience Points
 
@@ -10778,9 +10720,9 @@ NTERACTION I
 
 M
 
-— Inscription within the Bastion Serpentis M
+— Inscription within the Bastion Serpentis
 
-uch of Dark Heresy centres on dealing with the many and varied peoples that inhabit the worlds of the Imperium. From the lax guards that monitor the entrances into the underhive, to the quartermasters that portion out vital gear, to witnesses, contacts and spies, knowing how to deal with the peoples of the 41st Millennium can give you a decided advantage in rooting out and burning the heretics.
+Much of Dark Heresy centres on dealing with the many and varied peoples that inhabit the worlds of the Imperium. From the lax guards that monitor the entrances into the underhive, to the quartermasters that portion out vital gear, to witnesses, contacts and spies, knowing how to deal with the peoples of the 41st Millennium can give you a decided advantage in rooting out and burning the heretics.
 
 ## Interaction Skills
 
@@ -10832,9 +10774,7 @@ When a player uses an Interaction skill against a group of individuals, he resol
 
 ## & AMNATION D T
 
-T
-
-he 41st Millennium is a dark and terrible place where mankind’s billions inhabit a universe filled with unnumbered horrors and countless dangers. Murderous aliens stalk the cold stars, rebellion and treachery fester within the shadow of the Imperium’s decaying might and nightmarish forces eternally claw at the very fabric of reality from beyond, seeking both to feast and to corrupt. The Acolytes must struggle against this backdrop of sinister menace, dark violence and entropy, and fear; horror, madness and the subtle taint of Chaos are fundamental aspects of the games you will play.
+The 41st Millennium is a dark and terrible place where mankind’s billions inhabit a universe filled with unnumbered horrors and countless dangers. Murderous aliens stalk the cold stars, rebellion and treachery fester within the shadow of the Imperium’s decaying might and nightmarish forces eternally claw at the very fabric of reality from beyond, seeking both to feast and to corrupt. The Acolytes must struggle against this backdrop of sinister menace, dark violence and entropy, and fear; horror, madness and the subtle taint of Chaos are fundamental aspects of the games you will play.
 
 The rules presented here reflect these many threats to the mind and soul, and how the player characters interact with them. They are separated into three distinct, interlinking sections: Fear covers a character’s immediate reaction to frightening events and creatures, Insanity details with the long-term effects of mental trauma on a character, while Corruption deals with the insidious influence of the warp and forbidden knowledge. During combat encounters, the only rules that will be used from this chapter are those for Fear. the effects of Insanity and Corruption are dealt with in the aftermath of a battle rather than during it.
 
@@ -10906,9 +10846,7 @@ Terrifying (–30) Experiencing a full-scale Daemonic incursion, discovering you
 
 ## Insane
 
-C
-
-haracters in Dark Heresy are at the centre of terrible events: battling indescribable horrors, uncovering shocking truths and engaging in desperate struggles where perhaps the lives and souls of countless innocents hang in the balance. Such are the stresses and terror involved that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Acolytes are no exception.
+Characters in Dark Heresy are at the centre of terrible events: battling indescribable horrors, uncovering shocking truths and engaging in desperate struggles where perhaps the lives and souls of countless innocents hang in the balance. Such are the stresses and terror involved that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Acolytes are no exception.
 
 In Dark Heresy these dangers are represented by Insanity Points. Insanity Points represent the strain put on a character’s mind by his experiences; the more Insanity Points a character has the more fragile his mind. The cumulative effects of gaining Insanity Points are divided into Traumas, which represent the short term after-effects of particularly terrible experiences, and Disorders, which are permanent mental afflictions that sign post a character’s slide into total madness.
 
@@ -11098,9 +11036,7 @@ Quinn Valentine has 21 Insanity Points and so will be unaffected by anything wit
 
 ORRUPTION C T
 
-T
-
-he most insidious threat facing Acolytes in Dark Heresy, and indeed the Imperium as a whole, is the corrupting taint of Chaos. Encounters with Daemons, dark rituals and even the knowledge that such things are possible are all paths to corruption. Quite aside from the malevolency and manipulation of Daemons and their mortal followers, there is immense danger in exposure to the substance of the warp itself. The swirling tempest of psychoactive energies and pseudo-matter that make up the fabric of warp space is more deadly than any radiation. It can instantly destroy, but it can also inflict hideous transformations on material, body and mind, far beyond anything found in a sane universe. To most, corruption is a doom to be avoided at all costs, but some, once they find themselves walking the path to damnation, will seek to embrace the darkness.
+The most insidious threat facing Acolytes in Dark Heresy, and indeed the Imperium as a whole, is the corrupting taint of Chaos. Encounters with Daemons, dark rituals and even the knowledge that such things are possible are all paths to corruption. Quite aside from the malevolency and manipulation of Daemons and their mortal followers, there is immense danger in exposure to the substance of the warp itself. The swirling tempest of psychoactive energies and pseudo-matter that make up the fabric of warp space is more deadly than any radiation. It can instantly destroy, but it can also inflict hideous transformations on material, body and mind, far beyond anything found in a sane universe. To most, corruption is a doom to be avoided at all costs, but some, once they find themselves walking the path to damnation, will seek to embrace the darkness.
 
 ## Corruption Points
 
@@ -11186,9 +11122,7 @@ Havelock has 31 Corruption Points and must make a Test to resist mutation. He ch
 
 — Navis Nobilite saying. B
 
-B
-
-eneath the fabric of reality lurks the warp, a realm of unspeakable horror and maddening Chaos—a realm inhabited by the Dark Powers. Since time immemorial, man has believed in the existence of spirits, gods and Daemons: otherworldly powers to be appeased, feared and bargained with. In the darkness of the 41st Millennium, such things are all too real and find fertile ground to prosper in the souls of men.
+Beneath the fabric of reality lurks the warp, a realm of unspeakable horror and maddening Chaos—a realm inhabited by the Dark Powers. Since time immemorial, man has believed in the existence of spirits, gods and Daemons: otherworldly powers to be appeased, feared and bargained with. In the darkness of the 41st Millennium, such things are all too real and find fertile ground to prosper in the souls of men.
 
 The true nature of these powers can only be guessed at, their dark names whispered by traitorous lips into heretical ears. Most of humanity knows nothing of these powers, nor would ever want to. However, their influence cannot be denied. Of all the Dark Powers, the four Chaos gods, Khorne, Tzeentch, Slaanesh and Nurgle, cast all others into shadow.
 
@@ -11504,9 +11438,9 @@ The Dusk Hag: On the accursed world of Dusk, a dark legend speaks of the Hag. Bl
 
 T
 
-— Liber Imperialis. T
+— Liber Imperialis.
 
-he Imperium of Man is a war-torn empire, teetering on the brink of collapse. For ten thousand years it has been ruled by the deathless Emperor, a being of incredible power, to whom thousands of souls are sacrificed daily. The peoples of the Imperium live in a place where Daemons are real, mutation is frequent and death is a constant companion. To be alive in the 41st Millennium is to know that the universe is a terrifying and hostile place. It is a place where you are but one amongst billions and, no matter how heroic your death, you will not be missed.
+The Imperium of Man is a war-torn empire, teetering on the brink of collapse. For ten thousand years it has been ruled by the deathless Emperor, a being of incredible power, to whom thousands of souls are sacrificed daily. The peoples of the Imperium live in a place where Daemons are real, mutation is frequent and death is a constant companion. To be alive in the 41st Millennium is to know that the universe is a terrifying and hostile place. It is a place where you are but one amongst billions and, no matter how heroic your death, you will not be missed.
 
 A truly vast domain, the Imperium is spread amongst the many stars of the galaxy. Its territories encompass untold millions of stars and countless more human lives. In its name, terrible wars are fought and desperate sacrifices made, yet even this river of carnage and blood is a small price to pay, for the Imperium is the guardian of mankind. Were it to pass into nothingness, so too would the human race, destroyed by enemies uncountable, to the laughter of the Dark gods.
 
@@ -11518,9 +11452,7 @@ A truly vast domain, the Imperium is spread amongst the many stars of the galaxy
 
 — Queen Coralie of Acreage. T
 
-T
-
-he Imperium covers a wide area of galactic space, sprawling over countless worlds. There are few universals amongst these varying planets. Culture, language and even the human form appear in seemingly infinite variation across the universe. One of the few constants (at least amongst those worlds of the Imperium that are aware of its existence) is the network of feudal obligation and responsibility.
+The Imperium covers a wide area of galactic space, sprawling over countless worlds. There are few universals amongst these varying planets. Culture, language and even the human form appear in seemingly infinite variation across the universe. One of the few constants (at least amongst those worlds of the Imperium that are aware of its existence) is the network of feudal obligation and responsibility.
 
 Each Imperial planet owes fealty to a planetary governor. This individual in turn renders to the Imperium’s priesthood a tithe of men, materials and loyalty. The governor is also expected to reject enemies of the Imperium, and to ensure that the psykers upon his planet do not fall into witchery or possession. In return, the governor can call upon the priesthood (or Adeptus Terra as they are properly known) in times of dire threat and request aid.
 
@@ -11654,9 +11586,9 @@ PLANETS OF THE IMPERIUM
 
 “True faith is blind and justified.”
 
-— Confessor Faust. T
+— Confessor Faust.
 
-he Imperium encompasses countless worlds. No one has ever been able to map them and no one can even say how many there are. Entire departments of the Adeptus Administratum are devoted to cataloguing the worlds in the Emperor’s domains, a never-ending task, for it is in a state of eternal flux.
+The Imperium encompasses countless worlds. No one has ever been able to map them and no one can even say how many there are. Entire departments of the Adeptus Administratum are devoted to cataloguing the worlds in the Emperor’s domains, a never-ending task, for it is in a state of eternal flux.
 
 Furthermore, the Adeptus Terra holds that the whole human race and the entire galaxy are under the Emperor’s rule—the Imperium has a manifest destiny to unite mankind, impose its laws on every human world and destroy all alien life. The true scope of the Imperium is, therefore, the entire galaxy, though this is far from actuality. The Imperium jealously guards its territory whenever it can but its sheer size means that it cannot react to every circumstance. Many planets live and die alone, with only the truly great threats commanding the attention of the Adeptus Terra. Worlds are frequently lost to aliens, rebellion or disasters, with news of their destruction sometimes taking centuries to reach Terra. The Imperium’s borders undergo constant change, with new worlds discovered, conquered or colonised and old ones lost.
 
@@ -11892,9 +11824,7 @@ Imperial Navy Imperial Guard Homeworld Forge World Daemon World
 
 — Edicts of the Navigator Guild Calixis. T
 
-T
-
-ravel between the worlds of the Imperium is rare and dangerous. The vast majority of civilians will never know the roaring tedium of shuttle flight, the sickening plummet of a drop pod or the unnerving silence of deep space. Given the huge size of the Imperium, it is impossible to cross it in the fleeting span of time given to ordinary men. Colonists, pilgrims and refugees spend many generations in the vastness of space, and many ships never survive the vagaries of travel to reach their destination. Some have theorised that the universe actively resists mankind’s crude attempts to explore its mysteries. The darkness between the stars keeps its secrets close and yields them to inquisitive humanity only rarely.
+Travel between the worlds of the Imperium is rare and dangerous. The vast majority of civilians will never know the roaring tedium of shuttle flight, the sickening plummet of a drop pod or the unnerving silence of deep space. Given the huge size of the Imperium, it is impossible to cross it in the fleeting span of time given to ordinary men. Colonists, pilgrims and refugees spend many generations in the vastness of space, and many ships never survive the vagaries of travel to reach their destination. Some have theorised that the universe actively resists mankind’s crude attempts to explore its mysteries. The darkness between the stars keeps its secrets close and yields them to inquisitive humanity only rarely.
 
 ## Slower Than Light Travel
 
@@ -12032,9 +11962,7 @@ AR W
 
 — Last words of Commissar Roth. I
 
-I
-
-n war humanity excels, and the Emperor’s armies are spread across the galaxy. The threat or effects of war are never far away, no matter where you go in the Imperium. Mankind seeks to purge the stars of its enemies, and the bloody carnage it wreaks in doing so shows no sign of abating. The Imperium’s military is at once mighty, glorious and terrible.
+In war humanity excels, and the Emperor’s armies are spread across the galaxy. The threat or effects of war are never far away, no matter where you go in the Imperium. Mankind seeks to purge the stars of its enemies, and the bloody carnage it wreaks in doing so shows no sign of abating. The Imperium’s military is at once mighty, glorious and terrible.
 
 ## Imperial Guard
 
@@ -12104,9 +12032,7 @@ Rumour has it that Ordo Xenos maintains a number of secret fortresses at the fri
 
 — Liber Imperialis. T
 
-T
-
-he weapons of war may do much to guard the Imperium from the threats that assail it. Yet the strongest armour is not forged from ceramite, it is formed of faith.
+The weapons of war may do much to guard the Imperium from the threats that assail it. Yet the strongest armour is not forged from ceramite, it is formed of faith.
 
 ## The Cult of the Emperor
 
@@ -12182,9 +12108,9 @@ Paradoxically, true machine intelligences are held to be anathema by the Tech-Pr
 
 A
 
-Calixian Conclave spire. A
+Calixian Conclave spire.
 
-colytes of the Inquisition work for a secretive and wide-ranging organisation, which is charged with a vital task. The Inquisition guards the soul of mankind, fending off Daemonic corruption, witchery and mutation lest humanity succumb to their blandishments and fall into darkness. The Inquisition is by necessity a clandestine and complicated organisation. Mystery and fear are essential tools in its mission and Acolytes soon learn to use them to their advantage. The common man fears the agents of the Inquisition as harbingers of woe who steal away loved ones or uncover horrific cults. Even planetary governors, Imperial nobles and military leaders blanch at the mention of an Inquisitor’s presence, as well they might, for all hide some guilty secret.
+Acolytes of the Inquisition work for a secretive and wide-ranging organisation, which is charged with a vital task. The Inquisition guards the soul of mankind, fending off Daemonic corruption, witchery and mutation lest humanity succumb to their blandishments and fall into darkness. The Inquisition is by necessity a clandestine and complicated organisation. Mystery and fear are essential tools in its mission and Acolytes soon learn to use them to their advantage. The common man fears the agents of the Inquisition as harbingers of woe who steal away loved ones or uncover horrific cults. Even planetary governors, Imperial nobles and military leaders blanch at the mention of an Inquisitor’s presence, as well they might, for all hide some guilty secret.
 
 ### The God-Emperor Conclaves
 
@@ -12226,9 +12152,9 @@ Common
 
 A
 
-— Stormtrooper Sergeant Havlock. A
+— Stormtrooper Sergeant Havlock.
 
-s with the other Adepta, the Inquistion is a confusing tangle of duty and power, secrecy and division. The highly autonomous and covert nature of most Inquisitors only serves to exacerbate the situation. There are wheels within wheels, and many hidden depths to the knowledge and power of the Inquisition. Many Acolytes are ignorant of all but the most fundamental structure of their organisation. Others still know nothing at all of the monolithic, byzantine order.
+As with the other Adepta, the Inquistion is a confusing tangle of duty and power, secrecy and division. The highly autonomous and covert nature of most Inquisitors only serves to exacerbate the situation. There are wheels within wheels, and many hidden depths to the knowledge and power of the Inquisition. Many Acolytes are ignorant of all but the most fundamental structure of their organisation. Others still know nothing at all of the monolithic, byzantine order.
 
 ## Overview
 
@@ -12248,9 +12174,9 @@ foulness and ensuring its destruction. There are countless types of Inquisitor, 
 
 Whilst the chain of command amongst the ranks of the Inquisitors is obscure at best, the ultimate expression of the group’s tremendous powers is the Inquisitorial Representative to the High Lords of Terra. The Representative’s role is to observe the workings of the Imperium and inform the High Lords of dire threats uncovered by the Inquisition. The means by which an Inquisitor is appointed as the Representative are very obscure and the Representative changes constantly, with the same Inquisitor rarely serving on the High Lords’ Council twice. He is not the leader of the Inquisition, because no one man could ever claim leadership over the wilful and scattered ranks of its Inquisitors. He is at best an advisor who can whisper in the ears of the High Lords and, through them, the Emperor Himself. Beyond this basic structure, the Inquisition is further organised into loose groups, roles and affiliations. Each of these serves to further muddy the treacherous waters of the organisation. These ordos, conclaves and factions are as diverse as those who make up their ranks. Whether it was these structures that have shaped the Inquisitors into the varied force that they are, or vice versa, is a matter of great debate.
 
-## Excom munica tion A
+## Excom munica tion
 
-n Inquisitor has the powe r to declare a n individual, o r sometimes a n organisatio n or whole planet, as “E xcommunica te Traitoris” . This declara tion excommunica tes the accuse d from the h uman race an d is
+An Inquisitor has the powe r to declare a n individual, o r sometimes a n organisatio n or whole planet, as “E xcommunica te Traitoris” . This declara tion excommunica tes the accuse d from the h uman race an d is
 
 an indicatio n to other In quisitors and Adepta tha t the
 
@@ -12394,9 +12320,7 @@ ethods M
 
 — High Justicar Prateus. T
 
-T
-
-he methods employed by an Inquisitor can often provide a clue as to their personal philosophies. Each Inquisitor works in a different way, as befits such highly individual beings. Some like to work alone, whilst others employ thousands. Some lean towards direct, personal action, whilst others like to puzzle things out from a sequestered retreat filled with comm-links and data-lines. Whatever the case, the modus operandi of each Inquisitor is unique.
+The methods employed by an Inquisitor can often provide a clue as to their personal philosophies. Each Inquisitor works in a different way, as befits such highly individual beings. Some like to work alone, whilst others employ thousands. Some lean towards direct, personal action, whilst others like to puzzle things out from a sequestered retreat filled with comm-links and data-lines. Whatever the case, the modus operandi of each Inquisitor is unique.
 
 ## AnInquisitor’s Cadre
 
@@ -12516,9 +12440,9 @@ Sometimes Acolytes will find themselves sent to perform tasks that they do not u
 
 O
 
-— Lady Olivia Ol’Wynn of Hive Sibellus. O
+— Lady Olivia Ol’Wynn of Hive Sibellus.
 
-ne of the few constants of the Inquisition is that there are no standard regulations, codes of practice or “correct” behaviour. Whilst the other Adepta follow dogma set down millennia ago, the Inquisition remains a flexible and unpredictable organisation. An Inquisitor is free to arrange his affairs in any manner that suits his needs and personality. However, humans being the creatures they are, the Inquisition does possess a certain level of tradition and custom within its various ordos and conclaves. The Calixian Conclave, for example, looks to the ancient wisdom of the Scintillan Dictates to guide it, inscribing and interpreting its principles until they have an almost liturgical quality to them.
+One of the few constants of the Inquisition is that there are no standard regulations, codes of practice or “correct” behaviour. Whilst the other Adepta follow dogma set down millennia ago, the Inquisition remains a flexible and unpredictable organisation. An Inquisitor is free to arrange his affairs in any manner that suits his needs and personality. However, humans being the creatures they are, the Inquisition does possess a certain level of tradition and custom within its various ordos and conclaves. The Calixian Conclave, for example, looks to the ancient wisdom of the Scintillan Dictates to guide it, inscribing and interpreting its principles until they have an almost liturgical quality to them.
 
 ## Symbols
 
@@ -12770,17 +12694,17 @@ Other Sector Worlds
 
 T T
 
-— Diviner Adept Harpious Mundis. T
+— Diviner Adept Harpious Mundis.
 
-he Calixis Sector is located in the Segmentum Obscurus, on the northern edge of the known galaxy, and represents a portion of the considerable territories conquered by the Imperial hero Lord Militant Angevin more than a thousand years ago. Its first governor was Drusus, one of Angevin’s most capable generals, a man now revered as an Imperial saint.
+The Calixis Sector is located in the Segmentum Obscurus, on the northern edge of the known galaxy, and represents a portion of the considerable territories conquered by the Imperial hero Lord Militant Angevin more than a thousand years ago. Its first governor was Drusus, one of Angevin’s most capable generals, a man now revered as an Imperial saint.
 
 This territory represents a vulnerable fraction of the Imperium, far from the millions-strong armies and mighty battlefleets that protect its most ancient and important worlds and defend its war-torn frontiers. The fate of the sector is tainted with disturbing prophecies and haunted by an inexplicable evil. Within its ill-portended bounds there are countless threats to keep the adepts of the Imperium stretched beyond capacity. It is up to a few extraordinary individuals to save the sector from being consumed by a dark future of corruption and suffering.
 
 ## Overview
 
-## VERVIEW O T
+## VERVIEW O
 
-he Calixis Sector has many heavily populated and important worlds, but it lies a great distance from the Imperium’s heartland and, like so much of the Imperium, it must ultimately fend for itself. Like all Imperial territories, the Calixis Sector is at risk from the chronic dangers facing humanity: war, mutation, xenos activity, the mark of Chaos, and so on. However, a singular threat lurks somewhere in the Calixis Sector, a mysterious,
+The Calixis Sector has many heavily populated and important worlds, but it lies a great distance from the Imperium’s heartland and, like so much of the Imperium, it must ultimately fend for itself. Like all Imperial territories, the Calixis Sector is at risk from the chronic dangers facing humanity: war, mutation, xenos activity, the mark of Chaos, and so on. However, a singular threat lurks somewhere in the Calixis Sector, a mysterious,
 
 <!-- page 288 -->
 
@@ -13232,9 +13156,7 @@ The barons of the Fathomsound are obliged by planetary law to live within the mi
 
 HE ISERICORD T M T
 
-T
-
-he Misericord is an example of the many Chartist spacecraft that ply the trade routes between Scintilla, Iocanthos and Sepheris Secundus and the other worlds of the sector. It is an ugly and enormous ship, resembling a barnacle-encrusted, spacefaring whale, from which jut haphazard clusters of engines and towers, and it trails a long tail of debris like a comet. The Misericord carries huge quantities of trade goods between the client worlds, along with many passengers. Buying passage on a ship like the Misericord is the most common method of travelling between planets. Its round trip—Scintilla/Iocanthus/Sepheris Secundus—a route laid down on the charter carried by its captains, takes well over a year. Ships like the Misericord are very common in the Calixis Sector and throughout the Imperium, plying a slow, thankless route across the stars. Without the Chartist ships, large swathes of the Imperium would be completely cut off and sector economies would fail. In spite of this, few have much regard for the Chartist ships, and their crews are stereotyped as rough, untrustworthy void born with few scruples and even fewer refinements. Each Chartist craft needs a charter that sets out its permitted trade routes and activities, and the Misericord’s charter was signed by one of the earliest generation of sector commanders.
+The Misericord is an example of the many Chartist spacecraft that ply the trade routes between Scintilla, Iocanthos and Sepheris Secundus and the other worlds of the sector. It is an ugly and enormous ship, resembling a barnacle-encrusted, spacefaring whale, from which jut haphazard clusters of engines and towers, and it trails a long tail of debris like a comet. The Misericord carries huge quantities of trade goods between the client worlds, along with many passengers. Buying passage on a ship like the Misericord is the most common method of travelling between planets. Its round trip—Scintilla/Iocanthus/Sepheris Secundus—a route laid down on the charter carried by its captains, takes well over a year. Ships like the Misericord are very common in the Calixis Sector and throughout the Imperium, plying a slow, thankless route across the stars. Without the Chartist ships, large swathes of the Imperium would be completely cut off and sector economies would fail. In spite of this, few have much regard for the Chartist ships, and their crews are stereotyped as rough, untrustworthy void born with few scruples and even fewer refinements. Each Chartist craft needs a charter that sets out its permitted trade routes and activities, and the Misericord’s charter was signed by one of the earliest generation of sector commanders.
 
 The Misericord is considered an ill-omen at any place it docks. There are many Chartist craft in the Calixis Sector but for some reason the Misericord has an especially evil reputation.
 
@@ -13274,9 +13196,7 @@ elaborate and foul-mouthed haggling rituals with customers, and make sham sacrif
 
 ## OWER ROUPS P G S
 
-S
-
-everal groups in the Calixis Sector hold power that is not restricted to one planet, but can be felt across the whole sector. These include the adepta of the Imperium, as well as the five Great Houses, which are as old as the Calixis Sector itself. Members of these groups can turn up on any of the sector’s worlds, and they all possess enough resources to make themselves major players in the sector’s complex tapestry of power.
+Several groups in the Calixis Sector hold power that is not restricted to one planet, but can be felt across the whole sector. These include the adepta of the Imperium, as well as the five Great Houses, which are as old as the Calixis Sector itself. Members of these groups can turn up on any of the sector’s worlds, and they all possess enough resources to make themselves major players in the sector’s complex tapestry of power.
 
 ## The Adeptus Terra
 
@@ -13386,9 +13306,9 @@ Members of Skaelen-Har are all required to give up a part of themselves to the C
 
 ## Conclave T
 
-## ONCLAVE C T
+## ONCLAVE C
 
-he branch of the Inquisition that watches the Calixis Sector is known as the Calixian Conclave. Overseen by Lord Inquisitor Caidin, its High Council and Officio are based in the Tricorn Palace on Scintilla. It has many sub-officios and a grim fortified outpost can be found on or near most major or highly populated planets. Sub-officio administrators are known by the rank Planetia Inquisitor and control local conclavium councils that resemble the High Council in miniature. The Calixian Conclave has troops, spacecraft and acolytes at its disposal, but its most valuable commodity is its Inquisitors themselves, who possess skills and authority beyond the imaginings of most Imperial citizens. The Calixian Conclave watches over the whole sector and there is no limit to its jurisdiction.
+The branch of the Inquisition that watches the Calixis Sector is known as the Calixian Conclave. Overseen by Lord Inquisitor Caidin, its High Council and Officio are based in the Tricorn Palace on Scintilla. It has many sub-officios and a grim fortified outpost can be found on or near most major or highly populated planets. Sub-officio administrators are known by the rank Planetia Inquisitor and control local conclavium councils that resemble the High Council in miniature. The Calixian Conclave has troops, spacecraft and acolytes at its disposal, but its most valuable commodity is its Inquisitors themselves, who possess skills and authority beyond the imaginings of most Imperial citizens. The Calixian Conclave watches over the whole sector and there is no limit to its jurisdiction.
 
 It should be noted that, despite the governing hand of Caidin and the High Council, the Inquisitors of the Calixian Conclave are not all of the same mind. They are independent souls, set on individual missions and enterprises. Each one has very strong ideas about the way the Inquisition should conduct itself and the length to which they must go to preserve the Imperium. Some become outright enemies and no two have exactly the same agenda. Should they ever pull together they would form by far the greatest power block in the area, eclipsing even the great noble families in the resources they can muster. Until that happens, the Inquisitors of the Calixian Conclave are their own worst enemies, scheming against one another or pursuing their goals in secret, using their acolytes as playing pieces in games of superiority. Some of the Calixian Inquisitors are noble and pious, exemplars of Imperial values, others are more free-thinking or, as a Puritan would put it, corrupt. Any one of them could be the Calixis Sector’s greatest saviour or its most notorious villain. Caidin and the High Council do their best to keep the scattered Inquisitors moving with a unified purpose, but sometimes they have to arbitrate disputes.
 
@@ -13398,9 +13318,7 @@ It should be noted that, despite the governing hand of Caidin and the High Counc
 
 ## ABAL C T
 
-T
-
-he Tyrantine Cabal was commissioned many years ago in response to the dread prophesy of the Tyrant Star. Its members are known as Tyrantites or Spectarians (or more dismissively as star gazers), for they are charged with investigating apparitions of the spectral sun and the influence of the baleful Tyrant Star. The Tyrantine Cabal is based at the Bastion Serpentis, a bleak fortress of age-polished black stone jutting from the surface of Scintilla’s moon Lachesis. The Bastion is typical of the Inquisition waystations and local fortresses peppered across the sector. The Spectarians were granted sole discretionary use of the Bastion Serpentis at the inception of their cabal. Lord Sector Hax, Chief Astropath Xiao and a few others know of its existence, and those who do not are kept away from the moon by dire warnings about geological instability. Lord Inquisitor Zerbe can normally be found at the Bastion and it is here in its grand audience chamber that he holds the semi-regular meetings with all the cabal’s Inquisitors, at which they report on their activities and share information. These gatherings are as much a venue for making allies and enemies as they are a forum for exchanging intelligence on the sector’s various threats and power groups.
+The Tyrantine Cabal was commissioned many years ago in response to the dread prophesy of the Tyrant Star. Its members are known as Tyrantites or Spectarians (or more dismissively as star gazers), for they are charged with investigating apparitions of the spectral sun and the influence of the baleful Tyrant Star. The Tyrantine Cabal is based at the Bastion Serpentis, a bleak fortress of age-polished black stone jutting from the surface of Scintilla’s moon Lachesis. The Bastion is typical of the Inquisition waystations and local fortresses peppered across the sector. The Spectarians were granted sole discretionary use of the Bastion Serpentis at the inception of their cabal. Lord Sector Hax, Chief Astropath Xiao and a few others know of its existence, and those who do not are kept away from the moon by dire warnings about geological instability. Lord Inquisitor Zerbe can normally be found at the Bastion and it is here in its grand audience chamber that he holds the semi-regular meetings with all the cabal’s Inquisitors, at which they report on their activities and share information. These gatherings are as much a venue for making allies and enemies as they are a forum for exchanging intelligence on the sector’s various threats and power groups.
 
 As the threat of the Tyrant Star is felt across the Calixis Sector, the membership of the cabal is not formally fixed. Some Inquisitors, those listed here, have stayed in the Calixis Sector for some time and accept Zerbe’s authority (although they do not all obey him by any means). Other Inquisitors might join on a temporary basis, especially if an investigation elsewhere brings them to the Calixis Sector in matters intersecting the Hereticus Tenebrae, while some simply come to lend their support while they tap the expertise of the cabal’s most experienced Inquisitors. The individuals listed here are confirmed Spectarians, but Inquisitors join and leave all the time, with Zerbe’s blessing.
 
@@ -13416,9 +13334,7 @@ As the threat of the Tyrant Star is felt across the Calixis Sector, the membersh
 
 The so-called Tyrant Star resists easy interpretation but certain key facts are evident. K
 
-K
-
-omus is described in a doom-laden vision which speaks in apocalyptic terms of a “darkness” that will engulf the worlds of man and ultimately devour human civilisation. The engulfing darkness will be preceded by signs and portents, so-called herald events, that will gradually transmute human minds and make them ready to embrace the darkness. Many believe this to be an obvious allusion to a rising of Chaos and the warp, though this explanation is far from universally agreed. There are many considerable threats in the galaxy. The prophecy could as much apply to the Tyranids (scholars note a repeated use of the word “devour” in the prophecy text) or the Eldar as to the warp. However, given the warp’s manifest ability to uncreate and mutate reality, much weight is given to this idea by the Tyrantian Conclave. The actual text of the prophecy is secured in the archives of the Bastion Serpentis, and Zerbe only allows a very favoured few to examine the complete transcript.
+Komus is described in a doom-laden vision which speaks in apocalyptic terms of a “darkness” that will engulf the worlds of man and ultimately devour human civilisation. The engulfing darkness will be preceded by signs and portents, so-called herald events, that will gradually transmute human minds and make them ready to embrace the darkness. Many believe this to be an obvious allusion to a rising of Chaos and the warp, though this explanation is far from universally agreed. There are many considerable threats in the galaxy. The prophecy could as much apply to the Tyranids (scholars note a repeated use of the word “devour” in the prophecy text) or the Eldar as to the warp. However, given the warp’s manifest ability to uncreate and mutate reality, much weight is given to this idea by the Tyrantian Conclave. The actual text of the prophecy is secured in the archives of the Bastion Serpentis, and Zerbe only allows a very favoured few to examine the complete transcript.
 
 In speaking of the herald events, the Propheticum Hereticus Tenebrae, as the manuscript is called, makes many references to “Komus” or the “Tyrant Star”. Komus is said to be the harbinger, a portent of the encroaching darkness. It is said to be a “black sun” or a “halo of black flame”. This preternatural harbinger is represented by an unholy rune, best described as a clawed bird’s foot. The rune has resisted specific translation and no previous occurrence of it has yet been found.
 
@@ -13524,9 +13440,7 @@ Al-Subaai believes that everything in the galaxy is connected and that the vario
 
 ## ORLDS W T
 
-T
-
-here are many worlds within the Calixis Sector. From the stretches of the Golgenna Reach to the dim coldness of the Hazeroth Abyss, there are many types of planet inhabited by man. Some, such as the Hives of Fenksworld, are well known to the Imperium, whilst others are all but lost, faded from Administratum maps or isolated by warp storms. All have the potential to harbour miscreants, heretics and other, darker forces. Unlike many folk in the 41st Millennium, acolytes may well find themselves ranging far and wide across the sector in the course of their duties.
+There are many worlds within the Calixis Sector. From the stretches of the Golgenna Reach to the dim coldness of the Hazeroth Abyss, there are many types of planet inhabited by man. Some, such as the Hives of Fenksworld, are well known to the Imperium, whilst others are all but lost, faded from Administratum maps or isolated by warp storms. All have the potential to harbour miscreants, heretics and other, darker forces. Unlike many folk in the 41st Millennium, acolytes may well find themselves ranging far and wide across the sector in the course of their duties.
 
 ## 41 Pry
 
@@ -13798,9 +13712,7 @@ rrayed against the Acolytes is a galaxy of adversaries, ranging from mortal foes
 
 ## RAITS T S
 
-S
-
-kills and Talents represent ability and knowledge gained over the course of a character’s life. Traits, then, are innate abilities gained by virtue of birth and racial circumstance. They may be gained through other means later in life, but they are almost never gained through choice. As indicated in Chapter I: Character Creation, Player Characters acquire certain Traits as a result of their birth world, their destiny as revealed to them by their Imperial Divination, and later as they acquire madness, corruption and potentially mutations. Other characters in the universe of Dark Heresy have Traits too, features inherited from their particular type of species or their environment.
+Skills and Talents represent ability and knowledge gained over the course of a character’s life. Traits, then, are innate abilities gained by virtue of birth and racial circumstance. They may be gained through other means later in life, but they are almost never gained through choice. As indicated in Chapter I: Character Creation, Player Characters acquire certain Traits as a result of their birth world, their destiny as revealed to them by their Imperial Divination, and later as they acquire madness, corruption and potentially mutations. Other characters in the universe of Dark Heresy have Traits too, features inherited from their particular type of species or their environment.
 
 #### Table 12–1: Traits
 
@@ -14060,9 +13972,7 @@ against these attacks normally.
 
 ## MuUtTAaTtIOioNnSs M O
 
-O
-
-ne of the most pervasive signs of corruption in the Imperium is the manifestation of mutations. These subtle, or not-so-subtle, changes in the flesh can result from exposure to toxic pollutants, alien biospheres, genetic engineering, radiation and other hazards, while others might result from exposure to the warp, Daemonic possession and other perils of the universe. The level of tolerance for mutants varies planet to planet. Subtle or cosmetic changes are accepted, and such beings are regarded as abhumans or subs, who in some worlds form an oppressed and exploited underclass. Truly horrific mutants are purged on sight wherever they are found.
+One of the most pervasive signs of corruption in the Imperium is the manifestation of mutations. These subtle, or not-so-subtle, changes in the flesh can result from exposure to toxic pollutants, alien biospheres, genetic engineering, radiation and other hazards, while others might result from exposure to the warp, Daemonic possession and other perils of the universe. The level of tolerance for mutants varies planet to planet. Subtle or cosmetic changes are accepted, and such beings are regarded as abhumans or subs, who in some worlds form an oppressed and exploited underclass. Truly horrific mutants are purged on sight wherever they are found.
 
 ## Gaining Mutations
 
@@ -14126,9 +14036,9 @@ Roll D100 Effect
 
 ## RAMATIS D ERSONAE P M
 
-## Persona M
+## Persona
 
-ost adversaries that Acolytes face are of the mundane sorts, being hardened thugs, twisted mutants, soldiers and political rivals. The following entries describe some common foes that the Player Characters are likely to encounter as they tear back the grim facade and stare deep into the abyss of corruption. Do note that weapons, armour and gear are typical for these characters, but are not necessarily consistent for all such characters. Modify an entry’s gear to suit your needs. Also note that in the instance of melee weapon Damage, SB has already been factored in.
+Most adversaries that Acolytes face are of the mundane sorts, being hardened thugs, twisted mutants, soldiers and political rivals. The following entries describe some common foes that the Player Characters are likely to encounter as they tear back the grim facade and stare deep into the abyss of corruption. Do note that weapons, armour and gear are typical for these characters, but are not necessarily consistent for all such characters. Modify an entry’s gear to suit your needs. Also note that in the instance of melee weapon Damage, SB has already been factored in.
 
 Arbitrator
 
@@ -14734,9 +14644,7 @@ mind wonderfully”
 
 ## FrRoOmM BEeYyOoNnDd F B B
 
-B
-
-eing a treatise on the manifold terrors of the warp and its foul denizens. Whilst to the average citizen, the terrors of the Ruinous Powers and their minions are little more than myth, those of the innermost ranks of the Inquisition know all too well the true nature of the ultimate threats to mankind’s future.
+Being a treatise on the manifold terrors of the warp and its foul denizens. Whilst to the average citizen, the terrors of the Ruinous Powers and their minions are little more than myth, those of the innermost ranks of the Inquisition know all too well the true nature of the ultimate threats to mankind’s future.
 
 #### Astral Spectre
 
@@ -15026,9 +14934,7 @@ NPCs & Creatures
 
 — Inquisitor Globus Vaarak, Ordo Hereticus. I
 
-I
-
-llumination is an introductory adventure designed to help novice Game Masters and players alike plunge into the grim and mysterious milieu of the Warhammer 40,000 universe. In it Player Characters (PCs) will be pitched into the midst of dark events and journey to a barren and barbaric world where ancient evils are stirring, and the lives, and indeed the souls, of many will depend on the Acolytes’ actions.
+Illumination is an introductory adventure designed to help novice Game Masters and players alike plunge into the grim and mysterious milieu of the Warhammer 40,000 universe. In it Player Characters (PCs) will be pitched into the midst of dark events and journey to a barren and barbaric world where ancient evils are stirring, and the lives, and indeed the souls, of many will depend on the Acolytes’ actions.
 
 #### A Note
 
@@ -15054,9 +14960,7 @@ If you’re a novice Game Master, take care to read the adventure through a few 
 
 ## ECTION S T
 
-T
-
-his adventure is intended for starting Acolytes and showcases many of the iconic perils that PCs will face in Dark Heresy. It’s also intended to serve as a good introduction to the game mechanics, and so a thorough reading of the rules for Tests, Fear & Insanity and, of course combat, is advised before play.
+This adventure is intended for starting Acolytes and showcases many of the iconic perils that PCs will face in Dark Heresy. It’s also intended to serve as a good introduction to the game mechanics, and so a thorough reading of the rules for Tests, Fear & Insanity and, of course combat, is advised before play.
 
 The adventure itself is divided up into five parts that should be played through in order, and the game itself may take four or more sessions of play to complete. For brevity and convenience, detailed statistics for noteworthy Non Player Characters (NPCs) are gathered together at the end of this chapter.
 
@@ -15292,9 +15196,9 @@ After what seems like an interminable amount of time, the shuddering slows and c
 
 ## Arrival
 
-## ARRIVAL I
+## ARRIVAL
 
-t takes thirty minutes for the lighter to punch through the atmosphere and settle on one of the landing pads inside Port Suffering. As the engines wind down, the pilot announces over the vox that they have arrived. The hatch-doors open and a wash of hot air and glaring light surges in, revealing the smoky landing field. Read or paraphrase the following text:
+It takes thirty minutes for the lighter to punch through the atmosphere and settle on one of the landing pads inside Port Suffering. As the engines wind down, the pilot announces over the vox that they have arrived. The hatch-doors open and a wash of hot air and glaring light surges in, revealing the smoky landing field. Read or paraphrase the following text:
 
 Through the hatch, you see a scorched landing field, broken ground blackened from innumerable shuttle and lighter engines. Encircling the landing area is a high wire fence and looming above that, the brooding metal-clad walls of the settlement of Port Suffering.
 
@@ -15520,9 +15424,9 @@ Table 13-2: Rumours From The Pits Test Result Information Standard “Aye, there
 
 ## ARREN B
 
-## ANDS L T
+## ANDS L
 
-he morning after the Acolytes arrive, they and Aristarchus set off on their journey. Beyond the shelter of the port’s massive walls is an arid, hostile world.
+The morning after the Acolytes arrive, they and Aristarchus set off on their journey. Beyond the shelter of the port’s massive walls is an arid, hostile world.
 
 ## Travelling the Barrens
 
@@ -15588,9 +15492,7 @@ Aristarchus knows this, but does not reveal it to the PCs. However, if any of th
 
 ## ARRIVAL AT STERN HOPE A
 
-A
-
-round nightfall on the day they encounter the strange sign on the road, the Acolytes will arrive in Stern Hope. Read out or paraphrase the following text:
+Around nightfall on the day they encounter the strange sign on the road, the Acolytes will arrive in Stern Hope. Read out or paraphrase the following text:
 
 As darkness begins to fall, the foothills rise to either side of the road and the path snakes around the increasingly mountainous terrain until at last you see lights glimmer ahead, growing brighter until you can make out some sort of settlement centred on a broad hill. You continue until your path is barred by a rough wall of crudely piled up stone and black flint. Watch fires burn along the top of the wall and you see numerous guns jutting out, silhouetted against the firelight. As you get closer, a pair of heavy wire-mesh and steel gates set into the wall swing open and a tall figure walks forward, wrapped in dark cloak with a rifle slung over his back. In his hand he carries an axe held high. He waves for your vehicle to stop and for you to dismount. Aristarchus orders you all to comply and adds that you should make no sudden moves.
 
@@ -15894,9 +15796,7 @@ Having the entire town fall under attack and scores of combatants on either side
 
 ## A RED MORNING T
 
-T
-
-he Ashleen rise before the sun, so Stern Hope is likely to be bustling by the time most of the Acolytes rouse themselves. The dawn seems to linger, hanging heavy and red while Shale Crows wheel silently in the skies.
+The Ashleen rise before the sun, so Stern Hope is likely to be bustling by the time most of the Acolytes rouse themselves. The dawn seems to linger, hanging heavy and red while Shale Crows wheel silently in the skies.
 
 Any character with Psyniscience may make a Routine (+20) Awareness Test. If they succeed, they are filled with a heavy air of foreboding and a sense of the warp drawing close.
 

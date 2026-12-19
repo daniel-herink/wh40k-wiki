@@ -117,9 +117,9 @@ to rule queries, or just to pass on greetings, visit us online at
 
 “Better to cross the Emperor than turn on your Lord-Captain.”
 
-–Ancient void-farer’s saying T
+–Ancient void-farer’s saying
 
-he Planet of Mutineers is the final leg of the Heathen Trail, where the Explorers gather the last piece of the coordinates leading them to the Dread Pearl’s location. However, the planet Sabrine is a dangerous place, and it is not just its mutinous inhabitants that seek to block the Explorers’ efforts. Quite apart from the mutineers and their treacherous ruler, the Explorers must face lethal swamps, mire-zombies, vengeful competitors and last but not least, the capricious Eldar, who go to almost any lengths to ensure that the Explorers never reach the Sabrine Nexus.
+The Planet of Mutineers is the final leg of the Heathen Trail, where the Explorers gather the last piece of the coordinates leading them to the Dread Pearl’s location. However, the planet Sabrine is a dangerous place, and it is not just its mutinous inhabitants that seek to block the Explorers’ efforts. Quite apart from the mutineers and their treacherous ruler, the Explorers must face lethal swamps, mire-zombies, vengeful competitors and last but not least, the capricious Eldar, who go to almost any lengths to ensure that the Explorers never reach the Sabrine Nexus.
 
 ## The Sabrine Gazetteer
 

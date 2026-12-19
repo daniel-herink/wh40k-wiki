@@ -153,9 +153,9 @@ Introduction
 
 “Through his blessings, death itself is stayed. In his embrace, there is only affection and love. Let us share his munificence with those still ignorant of our cherished Grandfather, lest they perish before knowing his generosity.”
 
-–Pox Magister Effluvias Plo, before the Putrefaction of Hive Kappax T
+–Pox Magister Effluvias Plo, before the Putrefaction of Hive Kappax
 
-o live is to eventually die, the inescapable fact of all mortal life. Almost all of those aware of their lives fear and dread this final end, which echoes the collapse of all order into disorder through remorseless entropy. Many strive to avoid such a fate, and are willing to perform any deed or suffer any woe to keep death from their door, if only for one more day. This is perhaps futile, but can attract the attention of one who represents both ruin and the struggle against it that typifies all life. For wherever there is life, there is decay—and where there is decay, there is Nurgle.
+To live is to eventually die, the inescapable fact of all mortal life. Almost all of those aware of their lives fear and dread this final end, which echoes the collapse of all order into disorder through remorseless entropy. Many strive to avoid such a fate, and are willing to perform any deed or suffer any woe to keep death from their door, if only for one more day. This is perhaps futile, but can attract the attention of one who represents both ruin and the struggle against it that typifies all life. For wherever there is life, there is decay—and where there is decay, there is Nurgle.
 
 Nurgle represents this seemingly contradictory state of both loathsome decay and energetic struggle. Despite embodying entropy and the foulest of appearances, he and his Daemons are filled with vitality. All enthusiastically offer their gifts of ruinous diseases to both the lowly and powerful, for Nurgle embraces all to his loathsome bosom. They delight in sharing these blessings to mortals, offering escape from the horrors of death but at the price of utter corruption to their flesh. None are beneath his notice, from the smallest of underhive hovels to the most lordly of sectors. Each new disease, each new mortal brought low, is carefully recorded in a never-ending tally of his loving beneficence. Nurgle exists everywhere, for all living things erode and fail, and with each fall his power grows.
 
@@ -205,9 +205,9 @@ Certain dangerous and powerful NPCs possess Infamy, representing their particula
 
 –The Daemon Prince Gal’furth, addressing the diseased
 
-inhabitants of the conquered city of Kulis VII I
+inhabitants of the conquered city of Kulis VII
 
-n every corner of a cold and uncaring galaxy, billions die each day. Wars consume entire systems, drowning civilisations in the blood of their own people. Conceit and avarice drain populations of their riches and their futures for the benefit of a few. Broken promises, deceit, and betrayal topple regimes, sacrificing the lives of those who served them so that the twisted plans of new rulers can come to fruition. In the wake of such tragedies, suffering, and misery, pain and disease touch the minds and bodies of the survivors and cause them to despair. These are the truths of existence in the mortal realm, and the breath that speaks these truths is the same breath that gives life to the malevolent inhabitants of another domain—the Realm of Chaos.
+In every corner of a cold and uncaring galaxy, billions die each day. Wars consume entire systems, drowning civilisations in the blood of their own people. Conceit and avarice drain populations of their riches and their futures for the benefit of a few. Broken promises, deceit, and betrayal topple regimes, sacrificing the lives of those who served them so that the twisted plans of new rulers can come to fruition. In the wake of such tragedies, suffering, and misery, pain and disease touch the minds and bodies of the survivors and cause them to despair. These are the truths of existence in the mortal realm, and the breath that speaks these truths is the same breath that gives life to the malevolent inhabitants of another domain—the Realm of Chaos.
 
 Of all the malign influences foisted upon the mortal realm, only one can be said to genuinely carry with it that singular commodity unlike any other in a bleak and forlorn existence—hope. Only the gifts of Nurgle, the Plaguefather, offer their recipients the chance to become greater in the face of unavoidable diminishment. Through Nurgle and his rancid visitations, a soul can find renewed purpose and the will to raise its face to the heavens, stare back into the void of dissolution and reclaim a life worth living. Endings are new beginnings, and Nurgle offers both in abundance.
 
@@ -217,9 +217,9 @@ Of all the malign influences foisted upon the mortal realm, only one can be said
 
 “Entropy is all-consuming, fed by all struggles against it. Thus, even to hope is to despair. So despair, and in your desperation, find purpose.”
 
-–Zlans the Wracked, Speaker of Rot T
+–Zlans the Wracked, Speaker of Rot
 
-here is nothing in all of creation that does not decay. No civilisation forever endures the machinations of its rivals. No king survives the plotting of his enemies. No life avoids decay. Not even the False Emperor, with all his deluded sacrificial supplicants and thousands of attending Tech-Priests, will elude the ravages of time and his eventual demise. The question is what happens when the end comes. Nurgle is the answer to that question.
+There is nothing in all of creation that does not decay. No civilisation forever endures the machinations of its rivals. No king survives the plotting of his enemies. No life avoids decay. Not even the False Emperor, with all his deluded sacrificial supplicants and thousands of attending Tech-Priests, will elude the ravages of time and his eventual demise. The question is what happens when the end comes. Nurgle is the answer to that question.
 
 Each inevitable ending brings with it an equally certain start to something new. When a Catachan Spiker traps and consumes a careless Guardsman, the life of the soldier ends and a new Spiker grows. Rotted flesh that sloughs from the arm of a diseased underhive ganger is left in the sewers to feed the plague-rats that scrape out a miserable existence in those dark, maggot-filled tunnels. Even a Rogue Trader whose contract is terminated must seek out new avenues for commerce. There is no ending that does not result in the hope of renewal.
 
@@ -271,9 +271,9 @@ the gifts of their caring master.
 
 “I gazed at his magnificence, my vision completely filled with his glorious girth. All around me was flesh and smiling flies. Within his bulk I spied lesser minions, suckling on his leaking entrails. At his feet pools of pus and other bodily fluids gathered, in which his children splashed and played with glee. It was a blessing to behold such glory and joy. It was with great sadness that I awoke into a world filled with Imperial dogma and admonitions. I knew then the path I must walk.”
 
-–Taken from the Journal of Ulbirna W
+–Taken from the Journal of Ulbirna
 
-hen it comes to understanding the glory that is the physical form of the Plaguefather, those who are privileged enough to be able to read about him in the pages of secret texts hidden away in the Black Library are on equal footing with the primitive warriors gathered around sooty bonfires within the wandering Kill Kroozer battleships of marauding Orks. Nurgle, like other Chaos gods, does not have one single form that can be recorded, shared, analysed, or conceived. His is majesty unfathomable by the mortal mind.
+When it comes to understanding the glory that is the physical form of the Plaguefather, those who are privileged enough to be able to read about him in the pages of secret texts hidden away in the Black Library are on equal footing with the primitive warriors gathered around sooty bonfires within the wandering Kill Kroozer battleships of marauding Orks. Nurgle, like other Chaos gods, does not have one single form that can be recorded, shared, analysed, or conceived. His is majesty unfathomable by the mortal mind.
 
 Still, if one were to delve into the comparative histories and galaxy-wide myths associated with Nurgle, certain commonalities would present themselves. Whereas
 
@@ -295,9 +295,9 @@ its grotesque apotheosis.
 
 “In this universe, all rots. In this universe, one must rot to survive.”
 
-–Excerpt from The Enlightenment of Korvede Kalthrax, Harbinger of Carrion T
+–Excerpt from The Enlightenment of Korvede Kalthrax, Harbinger of Carrion
 
-he four great Gods of Chaos can each claim dominion over many of the inhabited regions of the galaxy. These holdings can be as small as the camp of a tribal cult on a backward primitive planet or as large as entire worlds or systems. None of these domains, even if added all together, can compare to the size, scope and spectacle of the abode each of the Ruinous Powers claims for himself within the Realm of Chaos. In truth, a meaningful comparison of the sizes of the mortal realms to those in the Immaterium is impossible. Concepts such as time and space have nearly no relevance in the Warp. The Realm of Chaos is made of thoughts and dreams and reacts to the conflicts and emotions of those who pass through it. As the most powerful entities within the Warp, the Gods of Chaos exert the most control over the shape of this dark dimension. These gods have, therefore, created kingdoms that are not so much regions with borders as they are manifested states of being, and as such they are apt to expand or diminish according to the waxing and waning of the power of their lord. It is only when realms meet at what a mortal mind might loosely conceive of as their borders that any semblance of boundaries can be considered.
+The four great Gods of Chaos can each claim dominion over many of the inhabited regions of the galaxy. These holdings can be as small as the camp of a tribal cult on a backward primitive planet or as large as entire worlds or systems. None of these domains, even if added all together, can compare to the size, scope and spectacle of the abode each of the Ruinous Powers claims for himself within the Realm of Chaos. In truth, a meaningful comparison of the sizes of the mortal realms to those in the Immaterium is impossible. Concepts such as time and space have nearly no relevance in the Warp. The Realm of Chaos is made of thoughts and dreams and reacts to the conflicts and emotions of those who pass through it. As the most powerful entities within the Warp, the Gods of Chaos exert the most control over the shape of this dark dimension. These gods have, therefore, created kingdoms that are not so much regions with borders as they are manifested states of being, and as such they are apt to expand or diminish according to the waxing and waning of the power of their lord. It is only when realms meet at what a mortal mind might loosely conceive of as their borders that any semblance of boundaries can be considered.
 
 Khorne, Slaanesh, Tzeentch, and Nurgle each exert their particular influence over the space around them through their will, their actions, and the deeds of their minions. This results in vastly different domains for each god. The Blood God is grounded in war and conflict of all kinds, and thus his realm has many battlefields upon which his minions constantly fight. Slaanesh’s personal paradise is full of seductive wonders and bewildering beauty, where wanderers face temptation around each bend in the road. Tzeentch’s domain is a chaotic jumble of impossible structures, mazes, and constantly shifting landscapes. Nurgle has a garden.
 
@@ -407,9 +407,9 @@ Plaguebearers toss organs from the bodies of disease victims into sorting pools,
 
 “So many wondrous joys! So many hopes and dreams! Oh, Plaguefather, your gifts are boundless! Still, I will make an accounting of them.”
 
-–Pusmaw, Plaguebearer of Nurgle N
+–Pusmaw, Plaguebearer of Nurgle
 
-urgle’s Daemons and mortals alike smile at the thought of serving their god. Other masters are harsh and demanding, but the Lord of Flies only asks that his servants embrace each moment. Though they are rotting, diseased, and corrupted beyond redemption, Nurgle’s blessed minions are rewarded with a sense of peace and certitude about their ultimate purpose in the universe.
+Nurgle’s Daemons and mortals alike smile at the thought of serving their god. Other masters are harsh and demanding, but the Lord of Flies only asks that his servants embrace each moment. Though they are rotting, diseased, and corrupted beyond redemption, Nurgle’s blessed minions are rewarded with a sense of peace and certitude about their ultimate purpose in the universe.
 
 ## DAEMONS
 
@@ -521,9 +521,9 @@ These warbands can accomplish much that a plague cult or Legion of Chaos Space M
 
 “His enemies shall wither and die. His allies shall wither and die. The universe and all within it shall wither and die. And when the Great Corruption has settled over the land, and permeated the very foundations of reality itself, then shall the Lord of All rise from the rot and ruin, spread his arms wide to reclaim all his dutiful children...”
 
-–“The Victory of Rebirth,” from Litanies of Inevitability T
+–“The Victory of Rebirth,” from Litanies of Inevitability
 
-hough they strive to embrace each day of life left to them, to forestall the inevitable, those who serve Nurgle must accept their eventual death. They must also believe in the equal certainty of rebirth. This hope for something new and glorious is the great comfort that the Plaguefather has shared with them. It is a hope born from Nurgle’s own understanding of the workings of the universe. Just as his followers have accepted the teachings of their lord, Nurgle himself long ago accepted that decay brings an end to all things, but that through such decay life begins anew. Decay is the victor in all battles, the opposition to which there is no resistance. This is why Nurgle embraces decay as a weapon, as a tool, and as a means of instructing and guiding his followers. Decay is at the core of Nurgle’s philosophy and methods. Blessed with reshaped forms and renewed purpose, the minions of Nurgle become his instruments in the Great Corruption. As vessels and embodiments of decay, mortals and Daemons alike are effectively living fuel, powering the great cycle through their actions and, indeed, their simple rotting, infectious presence in the Realm of Chaos and the mortal plane.
+Though they strive to embrace each day of life left to them, to forestall the inevitable, those who serve Nurgle must accept their eventual death. They must also believe in the equal certainty of rebirth. This hope for something new and glorious is the great comfort that the Plaguefather has shared with them. It is a hope born from Nurgle’s own understanding of the workings of the universe. Just as his followers have accepted the teachings of their lord, Nurgle himself long ago accepted that decay brings an end to all things, but that through such decay life begins anew. Decay is the victor in all battles, the opposition to which there is no resistance. This is why Nurgle embraces decay as a weapon, as a tool, and as a means of instructing and guiding his followers. Decay is at the core of Nurgle’s philosophy and methods. Blessed with reshaped forms and renewed purpose, the minions of Nurgle become his instruments in the Great Corruption. As vessels and embodiments of decay, mortals and Daemons alike are effectively living fuel, powering the great cycle through their actions and, indeed, their simple rotting, infectious presence in the Realm of Chaos and the mortal plane.
 
 ## ROT, GLORIOUS ROT
 
@@ -571,9 +571,9 @@ Tzeentch, however, is another matter entirely. He refuses to give Nurgle his due
 
 “The Imperium drew its last breath long ago. We are merely awaiting its death rattle, and then entropy shall claim its long-awaited victory. We are patient. We have waited ten thousand years. We will wait ten thousand more, if necessary. But I do not think it will be.”
 
-–Lethrax the Blighted Hand F
+–Lethrax the Blighted Hand
 
-or a Plague Marine or other Chaos Space Marine in the service of Nurgle, the timeless nature of existence within the Warp is a gift beyond measure. Many of the lessons and experiences that lesser mortals are unable to fully appreciate, let alone comprehend in any significant way, are theirs to explore. It gives these warriors an eternity to ponder the grandeur of their master’s plan for ultimate corruption. The many diseases they have within them are given time to percolate and properly evolve into ever more deadly forms. Perhaps best of all, it may allow them to live long enough to see rot claim the body and soul of the False Emperor as he withers away to nothing on his Golden Throne. While the unfocused followers of Tzeentch waste time in futile attempts to find new ways to breach the Imperial Palace, the patient Chaos Space Marines of Nurgle know that inevitability is their ally. They have but to wait for the great victory, for nothing is eternal—not even the Emperor and his domain. For these enlightened and blighted warriors, the Long War does not seem as long as it does to others.
+For a Plague Marine or other Chaos Space Marine in the service of Nurgle, the timeless nature of existence within the Warp is a gift beyond measure. Many of the lessons and experiences that lesser mortals are unable to fully appreciate, let alone comprehend in any significant way, are theirs to explore. It gives these warriors an eternity to ponder the grandeur of their master’s plan for ultimate corruption. The many diseases they have within them are given time to percolate and properly evolve into ever more deadly forms. Perhaps best of all, it may allow them to live long enough to see rot claim the body and soul of the False Emperor as he withers away to nothing on his Golden Throne. While the unfocused followers of Tzeentch waste time in futile attempts to find new ways to breach the Imperial Palace, the patient Chaos Space Marines of Nurgle know that inevitability is their ally. They have but to wait for the great victory, for nothing is eternal—not even the Emperor and his domain. For these enlightened and blighted warriors, the Long War does not seem as long as it does to others.
 
 This is not to say they do not harbour the same righteous hatred for their former brothers that all Legions share. While they know they could simply wait for victory to come to them, they choose to follow the example of Nurgle himself and take a more active role in the downfall and renewal of the galaxy. Eternity offers them many ways to revel in the joy of living and to gain satisfaction from the death they can bring to their enemies. There are a thousand worlds ripe for virus bombing. Billions of souls wait to be tormented by plagues of the spirit. The flesh and bones of entire Space Marine chapters are there to be harvested and used as experimental subjects for Nurgle’s constantly mutating catalogue of diseases. It is the duty and privilege of the veterans of the Long War to see to it that no opportunity to further the great cycle through acts of vengeance upon the Emperor’s lapdogs passes by.
 
@@ -601,9 +601,9 @@ place. If the appetites of Slaanesh’s brain-addled devotees get lost in the pl
 
 “Why do you struggle so, little one, when even the very air you breathe holds the seeds of your eventual and everlasting destruction?”
 
-–Crier of the Hordes of Nymeronth O
+–Crier of the Hordes of Nymeronth
 
-fall the Chaos Gods, Nurgle is most involved with the plights of the mortal realm. He is the Lord of Disease and Decay, and every living thing endures his ministrations before ultimately falling to corruption and ruin. A noble few face this death bravely and stoically, yet many more cling frantically to life in their eagerness to escape their fate. To these desperate individuals, Nurgle offers salvation through eternal stagnation and entropy in the form of copious Warp-spawned contagions that ravage the body and corrupt the soul. In return, Nurgle’s diseased followers sing praises to the Plague God for his generous bounties while eagerly spreading their lord’s afflictions. As the numbers of dead multiply and entire worlds drown beneath tides of filth and pestilence, Nurgle’s power and influence grows until his daemonic servants burst forth into the material realm intent on spreading his plagues to every corner of the galaxy.
+Of all the Chaos Gods, Nurgle is most involved with the plights of the mortal realm. He is the Lord of Disease and Decay, and every living thing endures his ministrations before ultimately falling to corruption and ruin. A noble few face this death bravely and stoically, yet many more cling frantically to life in their eagerness to escape their fate. To these desperate individuals, Nurgle offers salvation through eternal stagnation and entropy in the form of copious Warp-spawned contagions that ravage the body and corrupt the soul. In return, Nurgle’s diseased followers sing praises to the Plague God for his generous bounties while eagerly spreading their lord’s afflictions. As the numbers of dead multiply and entire worlds drown beneath tides of filth and pestilence, Nurgle’s power and influence grows until his daemonic servants burst forth into the material realm intent on spreading his plagues to every corner of the galaxy.
 
 This Chapter of The Tome of Decay introduces new Traitor Legions to the abhorrent hordes that dwell within the Screaming Vortex as well as vile new human and Chaos Space Marine Archetypes. • Plague Marine: A warrior of Chaos whose foul afflictions aid him in spreading Nurgle’s blights. • Veteran of the Long War: A Chaos Space Marine that seeks only to destroy the hated Imperium. • Warpsmith: A profane Techmarine whose mechanoid mastery is put to devastating use on the battlefield. • Writhing World Sorcerer-King: A revolting sorcerer whose body is riddled with the same loathsome worms that infest his disturbing home world. • Death Priest of Mire: A ferocious warrior dedicated to propagating his profane beliefs of corruption and death. • Plaguemeister: A twisted apothecary whose unnatural obsession with disease makes him a deadly adversary.
 
@@ -623,9 +623,9 @@ The Chaos Space Marine Archetypes introduced in this chapter are roughly equival
 
 “We have shattered our chains of bondage and cast down their treacherous lies! Now we are free, my brothers, free to extract our vengeance from their flesh! Let us repay them a thousand fold!”
 
-–Khrengas the Spiteful, Grand Defiler of the Gore-Spattered Fist T
+–Khrengas the Spiteful, Grand Defiler of the Gore-Spattered Fist
 
-he Imperium of Man is the largest endeavour in humanity’s long and largely forgotten history, encompassing millions of worlds and untold billions of subjects. This massive realm was forged during the legendary Great Crusade, when the Immortal Emperor led his armies across the stars in an unprecedented campaign of conquest and exploration. Yet this age of enlightenment and discovery was not meant to be, for Horus, greatest of the Space Marine Primarchs, betrayed his oaths of allegiance and led half the Space Marine Legions in a terrible civil war that tore the Imperium asunder. Though the Emperor eventually cast down the traitorous Warmaster in single combat and scattered his Legions, the cost would ultimately prove catastrophic for the fledgling Imperium.
+The Imperium of Man is the largest endeavour in humanity’s long and largely forgotten history, encompassing millions of worlds and untold billions of subjects. This massive realm was forged during the legendary Great Crusade, when the Immortal Emperor led his armies across the stars in an unprecedented campaign of conquest and exploration. Yet this age of enlightenment and discovery was not meant to be, for Horus, greatest of the Space Marine Primarchs, betrayed his oaths of allegiance and led half the Space Marine Legions in a terrible civil war that tore the Imperium asunder. Though the Emperor eventually cast down the traitorous Warmaster in single combat and scattered his Legions, the cost would ultimately prove catastrophic for the fledgling Imperium.
 
 For 10,000 years since those dark days the Imperium of Man has endured, despite the efforts of innumerable heretics, renegades, and vile xenos who seek to erode its authority from without as well as within. However, beneath its mighty facade, the Imperium stands on the brink of collapse. Following his confrontation with Horus, the wounded Emperor was interred in an arcane device known as the Golden Throne where he remains to this day, a withered and lifeless husk. Meanwhile, corruption, hypocrisy, and stagnation are rampant throughout the Imperium, while only the herculean efforts of its defenders and their faith in the Emperor hold the forces that assail humanity at bay. The most dangerous of these are the remnants of the Traitor Space Marine Legions that very nearly toppled the Imperium those many centuries ago; including the undying Death Guard, the cunning Iron Warriors, and the renamed Black Legion. They are all determined and deadly warriors, utterly devoted to their cause and the inevitable downfall of the Corpse-God and his realm.
 
@@ -725,9 +725,9 @@ In addition to the numerous warriors beneath his command, Madrydon’s warband a
 
 “I have wandered amid the decomposing copses of my master’s Garden, and drank deep from the stagnant pools of corruption at his feet. Soon you shall see what true power means.”
 
-–Plague Captain Despoidiol, Champion of Grief T
+–Plague Captain Despoidiol, Champion of Grief
 
-he Lord of Decay has many servants that dwell within the swirling eddies of the Screaming Vortex. Among the greatest of these are the Plague Marines, warriors whose putrid appearance is matched only by their determination and unnatural resilience. While the Death Guard are the most notorious of these vile individuals, not every Traitor Marine that follows the path of decay owes his allegiance to that polluted lineage, for Nurgle’s corrupt abundance is available to all who prove worthy of his favour. Yet regardless of their origins, the denizens of the Vortex often give these grotesque brutes a wide berth, as each is always eager to share their bounty of disease and death.
+The Lord of Decay has many servants that dwell within the swirling eddies of the Screaming Vortex. Among the greatest of these are the Plague Marines, warriors whose putrid appearance is matched only by their determination and unnatural resilience. While the Death Guard are the most notorious of these vile individuals, not every Traitor Marine that follows the path of decay owes his allegiance to that polluted lineage, for Nurgle’s corrupt abundance is available to all who prove worthy of his favour. Yet regardless of their origins, the denizens of the Vortex often give these grotesque brutes a wide berth, as each is always eager to share their bounty of disease and death.
 
 #### Playing a Plague Marine
 
@@ -789,9 +789,9 @@ The following are examples of these repulsive Traitor Space Marines from within 
 
 –Gorgamnon the Blooded, at the commencement
 
-of the Hell Mouth Incursion S
+of the Hell Mouth Incursion
 
-ince the dark days of the Horus Heresy, the Imperium has endured innumerable attacks from the forces of the dreaded Chaos Space Marines. Yet among these Traitor Legions, there are those for whom the perpetual war to destroy the False Emperor’s realm has become an all-consuming madness. These are the most dangerous of the Imperium’s foes, many of whom eventually make their way to the turbulent Screaming Vortex, either as part of a grand design or due to the mysterious machinations of the Warp. Others are forged within the conflicts that smoulder ceaselessly within and around the Vortex itself, their singular hatred of their former masters driving them to lash out at both Imperial and Chaos devotees with equally savage aggression.
+Since the dark days of the Horus Heresy, the Imperium has endured innumerable attacks from the forces of the dreaded Chaos Space Marines. Yet among these Traitor Legions, there are those for whom the perpetual war to destroy the False Emperor’s realm has become an all-consuming madness. These are the most dangerous of the Imperium’s foes, many of whom eventually make their way to the turbulent Screaming Vortex, either as part of a grand design or due to the mysterious machinations of the Warp. Others are forged within the conflicts that smoulder ceaselessly within and around the Vortex itself, their singular hatred of their former masters driving them to lash out at both Imperial and Chaos devotees with equally savage aggression.
 
 #### Playing a Veteran of the Long War
 
@@ -831,9 +831,9 @@ The following are infamous examples of these exceptionally determined and darkly
 
 –Excerpt from the statement of Corporal Vegrandur,
 
-prior to his execution for Dereliction of Duty M
+prior to his execution for Dereliction of Duty
 
-any warbands make extensive use of the infamous Chaos Warpsmiths who labour ceaselessly within the scattered Warp Forges and towering Chaos Foundries of the Screaming Vortex. These macabre metallurgists have begun to surface in ever increasing numbers as the Vortex’s inhabitants grow ever more brazen in their wanton attacks against the Corpse-God’s domain. Yet these heartless individuals are not to be trusted, for the only remaining ambition within each of their mechanical minds is the extermination of the frailties of humanity.
+Many warbands make extensive use of the infamous Chaos Warpsmiths who labour ceaselessly within the scattered Warp Forges and towering Chaos Foundries of the Screaming Vortex. These macabre metallurgists have begun to surface in ever increasing numbers as the Vortex’s inhabitants grow ever more brazen in their wanton attacks against the Corpse-God’s domain. Yet these heartless individuals are not to be trusted, for the only remaining ambition within each of their mechanical minds is the extermination of the frailties of humanity.
 
 #### Playing a Warpsmith
 
@@ -869,9 +869,9 @@ The following are examples of the numerous technomancers that inhabit the Scream
 
 “Observe the squirming maggot. In its simplicity there is purpose; in filth, there is potential. What the ignorant call vermin are in fact the implacable heralds of inexorable decay.”
 
-–177th canto of the Forbidden Treatises of Memniyth O
+–177th canto of the Forbidden Treatises of Memniyth
 
-ne of the most disturbing locations within the Screaming Vortex is the Writhing World, a planet whose primitive human inhabitants wander amidst continent-sized tendrils of undulating flesh beneath the merciless rule of the great Biomancer Lords. The most powerful such denizens are the Sorcerer-Kings, potent psykers whose massive citadels scurry endlessly across the planet’s surface at their master’s bidding. Occasionally one of these powerful individuals will depart this decaying world, bartering passage among the various vessels that traverse the endless void. Though their reasons for these journeys are their own, their considerable power and arcane lore make them powerful allies despite the apparent danger of harbouring such vile wretches.
+One of the most disturbing locations within the Screaming Vortex is the Writhing World, a planet whose primitive human inhabitants wander amidst continent-sized tendrils of undulating flesh beneath the merciless rule of the great Biomancer Lords. The most powerful such denizens are the Sorcerer-Kings, potent psykers whose massive citadels scurry endlessly across the planet’s surface at their master’s bidding. Occasionally one of these powerful individuals will depart this decaying world, bartering passage among the various vessels that traverse the endless void. Though their reasons for these journeys are their own, their considerable power and arcane lore make them powerful allies despite the apparent danger of harbouring such vile wretches.
 
 #### Playing a Writhing World Sorcerer-King
 
@@ -931,9 +931,9 @@ The following are examples of Sorcerer-Kings whose cruelty and prodigious sorcer
 
 –General Mortswain’s personal account following the
 
-pacification of the Degradant Uprising O
+pacification of the Degradant Uprising
 
-f the various worlds within the Screaming Vortex that exhibit signs of Nurgle’s pestilent touch, few are as prominent as the barren and blighted planet of Mire. Here the squalid denizens forage aimlessly amidst endless foetid pools of festering muck and decaying vegetation, their diseased bodies enduring solely due to Nurgle’s unnatural ministrations. Perhaps the most dangerous of these are the socalled Death Priests who prey upon their fellow Mirens in order to perpetuate their disgusting adulation of the Plague God’s bountiful corruptions. These feculent warriors are highly prized within the debased warbands of the Screaming Vortex, and many opportunistic slavers exploit their infamous enthusiasm for slaughter by luring these voracious killers off-world with promises of fresh carcasses to consume.
+Of the various worlds within the Screaming Vortex that exhibit signs of Nurgle’s pestilent touch, few are as prominent as the barren and blighted planet of Mire. Here the squalid denizens forage aimlessly amidst endless foetid pools of festering muck and decaying vegetation, their diseased bodies enduring solely due to Nurgle’s unnatural ministrations. Perhaps the most dangerous of these are the socalled Death Priests who prey upon their fellow Mirens in order to perpetuate their disgusting adulation of the Plague God’s bountiful corruptions. These feculent warriors are highly prized within the debased warbands of the Screaming Vortex, and many opportunistic slavers exploit their infamous enthusiasm for slaughter by luring these voracious killers off-world with promises of fresh carcasses to consume.
 
 #### Playing a Death Priest of Mire
 
@@ -989,9 +989,9 @@ The following are vile examples of Death Priests whose abhorrent practices rank 
 
 “Every biological system is prone to failure and eventual cessation; such is the fate of all flesh. I, however, desire a much more intriguing conclusion from such unspoilt specimens.”
 
-–Sealed Data, from Observations of Kilpengur the Blighted T
+–Sealed Data, from Observations of Kilpengur the Blighted
 
-he infected hordes that spread Nurgle’s virulent worship are legion; however, few who venerate the Plague God are as fascinated with the intricacies of their lord’s ghastly benedictions as a Plaguemeister. These deranged individuals arise from a variety of backgrounds and origins, but many inevitably flock to the tortured region known as the Screaming Vortex. Here, Nurgle’s faithful regard them with reverent admiration, while others view them as dangerous and reckless sycophants whose foolish obsession will be the death of themselves and countless others.
+The infected hordes that spread Nurgle’s virulent worship are legion; however, few who venerate the Plague God are as fascinated with the intricacies of their lord’s ghastly benedictions as a Plaguemeister. These deranged individuals arise from a variety of backgrounds and origins, but many inevitably flock to the tortured region known as the Screaming Vortex. Here, Nurgle’s faithful regard them with reverent admiration, while others view them as dangerous and reckless sycophants whose foolish obsession will be the death of themselves and countless others.
 
 #### Playing a Plaguemeister
 
@@ -1045,9 +1045,9 @@ The following are examples of Plaguemeisters whose morbid interest in disease ha
 
 “Moments from now you will be little more than a puddle of slime. But worry not, for your death shall bring about the creation of many new and horrifying diseases.”
 
-–S’Thall, Blight Prince of Nurgle N
+–S’Thall, Blight Prince of Nurgle
 
-urgle weapons are terrifying to behold. Unlike the shimmering weapons of Tzeentch, the excessive beauty of Slaaneshi weapons or the simple brutality of Khornate arms, Nurgle’s blessed weapons are blighted and malformed implements of sheer horror. There is no mistaking their purpose: the spread of death and contagions in the name of the Plague Father. Their wielders are the reapers of a grim harvest, and put their patron god’s favoured instruments to use with an inexorable vigour.
+Nurgle weapons are terrifying to behold. Unlike the shimmering weapons of Tzeentch, the excessive beauty of Slaaneshi weapons or the simple brutality of Khornate arms, Nurgle’s blessed weapons are blighted and malformed implements of sheer horror. There is no mistaking their purpose: the spread of death and contagions in the name of the Plague Father. Their wielders are the reapers of a grim harvest, and put their patron god’s favoured instruments to use with an inexorable vigour.
 
 This section covers a number of technologies and objects corrupted and infused with the putrid power craved by Nurgle’s worshipers within the Vortex. Most of the weapons and wargear found within these pages relate in some way to the Chaos God Nurgle—the Lord of Decay—as well as the worlds within the Vortex where Nurgle holds the most sway.
 
@@ -1326,9 +1326,9 @@ Treatment: Curing Nurgle’s Rot requires constant rest for at least two weeks a
 
 “The ritual has succeeded! Wait... no, no! The Daemon is manifest! Flee!”
 
-–Deltoth the Wise, former Cult Master T
+–Deltoth the Wise, former Cult Master
 
-he Rites and Rituals presented in the Black Crusade Core Rulebook give a general overview of how both the GM and players can construct rituals to suit their own needs, the consequences of failure, and a number of example rituals used to summon the more iconic Chaos Daemons. This section contains Rituals for possessing living beings, updated rules for binding Daemons to Daemon Engines, and the most common Plaguebearer-summoning ritual within the Vortex.
+The Rites and Rituals presented in the Black Crusade Core Rulebook give a general overview of how both the GM and players can construct rituals to suit their own needs, the consequences of failure, and a number of example rituals used to summon the more iconic Chaos Daemons. This section contains Rituals for possessing living beings, updated rules for binding Daemons to Daemon Engines, and the most common Plaguebearer-summoning ritual within the Vortex.
 
 The Rituals listed below follow the same format as standard Rituals (see pages 228–229 of the Black Crusade Core Rulebook). GMs can insert these Rituals into an ongoing campaign as obstacles for the Heretics, or at the start of an adventure as part of their Compact. Players might wish to use one of these Rites and Rituals to enhance their own standing, punish their enemies, or simply to cause mayhem and destruction. In all cases it is up to the GM to determine the Ritual’s difficulty and whether the Ritual is possible at all.
 
@@ -1368,9 +1368,9 @@ Daemons commonly enter the material plane by possessing unfortunate humans again
 
 “Lord Mithros, the ritual is complete. The machines… they breathe!”
 
-–Takonin, Arch-Heretek A
+–Takonin, Arch-Heretek
 
-cross the vastness of the gulf between stars, wars rage on millions of worlds. Warriors and machines power forth to crushing victories and punishing defeats, each breakthrough fuelled by the deaths of thousands. Yet the forces of Chaos possess an advantage unmatched by mortal armies, unholy fusions of fire and steel that stalk battlefields killing everything in their path. Sorcery merged with technology, Daemon Engines represent the unfettered power of the Warp made manifest.
+Across the vastness of the gulf between stars, wars rage on millions of worlds. Warriors and machines power forth to crushing victories and punishing defeats, each breakthrough fuelled by the deaths of thousands. Yet the forces of Chaos possess an advantage unmatched by mortal armies, unholy fusions of fire and steel that stalk battlefields killing everything in their path. Sorcery merged with technology, Daemon Engines represent the unfettered power of the Warp made manifest.
 
 This section covers the creation of Daemon Engines, including new attributes and Chaotic weapons. This section also contains rules for Daemon Engine Minions (see page 55).
 
@@ -1695,9 +1695,9 @@ Most commanders unleash Daemon Engines, letting the enraged beasts slaughter wha
 
 “You cannot escape us; we have the scent of your soul.”
 
-–Brother Gholun, Possessed Chaos Space Marine D
+–Brother Gholun, Possessed Chaos Space Marine
 
-aemons are formed from the very stuff of the Warp; their presence in the material universe is beyond unnatural, it is anathema. Although a Daemon manifested in reality can appear to be formed of flesh and blood, this is but an illusion, for it is truly formed of the dark energy of the Immaterium, held together by the will of the gods. Consequently, a Daemon can only exist in reality for a relatively short time, and only as a result of a great effusion of eldritch energy, such as that brought on by a ritual, a powerful Warp storm, or Warp rift. In areas where the Sea of Souls spills into reality, such as the Eye of Terror and the Screaming Vortex, a Daemon might be able to exist semipermanently, but even here there are limitations. In the outer reaches of the Screaming Vortex, the Gloaming Worlds, the tides of the Warp are fickle, and Daemons can be cast back into its depths with little cause. For a Daemon to be assured of its stay in the material universe, it must have a living host.
+Daemons are formed from the very stuff of the Warp; their presence in the material universe is beyond unnatural, it is anathema. Although a Daemon manifested in reality can appear to be formed of flesh and blood, this is but an illusion, for it is truly formed of the dark energy of the Immaterium, held together by the will of the gods. Consequently, a Daemon can only exist in reality for a relatively short time, and only as a result of a great effusion of eldritch energy, such as that brought on by a ritual, a powerful Warp storm, or Warp rift. In areas where the Sea of Souls spills into reality, such as the Eye of Terror and the Screaming Vortex, a Daemon might be able to exist semipermanently, but even here there are limitations. In the outer reaches of the Screaming Vortex, the Gloaming Worlds, the tides of the Warp are fickle, and Daemons can be cast back into its depths with little cause. For a Daemon to be assured of its stay in the material universe, it must have a living host.
 
 For many servants of the Dark Gods, there is no higher act of devotion than to willingly become the vessel for a Daemon, acting as host for even an infinitesimally small portion of
 
@@ -1867,9 +1867,9 @@ Apotheosis • Dark Endowment • Launching a Black Crusade • The Pestilent Wo
 
 “You should feel honoured. Your death allows for my birth. Your mortality shall make me immortal!”
 
-–Lord Khanchorus Boul, upon his Apotheosis T
+–Lord Khanchorus Boul, upon his Apotheosis
 
-he Lord of Decay attracts many of his most devout worshipers from those seeking to avoid what awaits all mortals: the endless sleep of the grave. In welcoming his pestilent embrace, diseased tissue becomes inured to that which would fell untainted flesh, and unnaturally resilient forms keep death’s touch one small measure at bay. Some of his greatest champions might exist in such a putrefying grace for centuries and longer, corpse-like but not corpses. Skin might dry and peel away, corpulent organs leak vile liquids, buboes grow with pus and erupt, but eyes remain energetic in their devotion to Nurgle. They live but to serve their beloved Grandfather, and to share his love with others.
+The Lord of Decay attracts many of his most devout worshipers from those seeking to avoid what awaits all mortals: the endless sleep of the grave. In welcoming his pestilent embrace, diseased tissue becomes inured to that which would fell untainted flesh, and unnaturally resilient forms keep death’s touch one small measure at bay. Some of his greatest champions might exist in such a putrefying grace for centuries and longer, corpse-like but not corpses. Skin might dry and peel away, corpulent organs leak vile liquids, buboes grow with pus and erupt, but eyes remain energetic in their devotion to Nurgle. They live but to serve their beloved Grandfather, and to share his love with others.
 
 Yet for others, even this blessed state is not enough. To have witnessed the glories of Nurgle and his Daemons is to have seen legendary beings who have transcended mortality. For many, it is a taste that consumes all else, and their lives exist only to surpass life itself. Nurgle embraces such drives, for he embodies not only death, but rebirth as his
 
@@ -1891,9 +1891,9 @@ Ascendant Spiral, where the final challenges await all those who would dare risk
 
 –Mukarr’ath, the Severer of Souls,
 
-Lord of the Broken Spire F
+Lord of the Broken Spire
 
-or those who tread the path to glory, there is no higher goal than that of Apotheosis—attaining the mantle of a Daemon Prince. As a Heretic performs ever more acts in the name of his god, they become saturated with the energies of the Warp, expressed through physical mutation. For most of those who do not simply die on the battlefield or at the hands of an assassin, the gifts of the gods eventually prove too much, their mind and body shattered and reformed as a Chaos Spawn. A very rare few, however, are able to tolerate the touch of Chaos and win the favour of the gods. Those exceptional individuals transcend mortality, joining the host of Daemons for eternity.
+For those who tread the path to glory, there is no higher goal than that of Apotheosis—attaining the mantle of a Daemon Prince. As a Heretic performs ever more acts in the name of his god, they become saturated with the energies of the Warp, expressed through physical mutation. For most of those who do not simply die on the battlefield or at the hands of an assassin, the gifts of the gods eventually prove too much, their mind and body shattered and reformed as a Chaos Spawn. A very rare few, however, are able to tolerate the touch of Chaos and win the favour of the gods. Those exceptional individuals transcend mortality, joining the host of Daemons for eternity.
 
 Each Daemon Prince is a unique and terrifying entity, combining the guile, skill, and power of the mortal they once were with the overwhelming power of a Daemon. Those who attain such a goal are reborn, to begin a new existence as an immortal being of the Warp.
 
@@ -2151,9 +2151,9 @@ If a Daemon Prince does not have sufficient Infamy to sacrifice (the loss of Inf
 
 “The very fire of Chaos flows in my veins. Nothing can stop me now!”
 
-–Ar’xok the Bitter, Dark Apostle T
+–Ar’xok the Bitter, Dark Apostle
 
-o exist as a Daemon Prince is to live as a mortal made something more, and to embody the dark machinations of the Chaos Gods. The few infamous enough to rise to this rank have been given the Dark Gods’ ultimate gift, and the rewards for such service are great. This section covers Daemonic Gifts, powerful new abilities available only to Daemon Princes. Each Daemonic Gift can only be selected once unless noted.
+To exist as a Daemon Prince is to live as a mortal made something more, and to embody the dark machinations of the Chaos Gods. The few infamous enough to rise to this rank have been given the Dark Gods’ ultimate gift, and the rewards for such service are great. This section covers Daemonic Gifts, powerful new abilities available only to Daemon Princes. Each Daemonic Gift can only be selected once unless noted.
 
 ## UNALIGNED GIFTS
 
@@ -2364,9 +2364,9 @@ The Daemon Prince gains a Force Field with a Protection Rating equal to his curr
 
 “Let the galaxy burn.”
 
-–Attributed to Warmaster Horus T
+–Attributed to Warmaster Horus
 
-he Black Crusade Core Rulebook introduces the possibility of running a massive war effort against the Imperium as a suitable ending to a campaign for high-Infamy Heretics. Although such a war can be handled narratively through the rules already present in the game, some groups may want a more detailed way of tracking their armies and fleets as they tear down whole sectors in their very own Black Crusade. The rules in this section are designed to provide exactly that, from the gathering of a full invasion force to razing and corruption of Imperial worlds.
+The Black Crusade Core Rulebook introduces the possibility of running a massive war effort against the Imperium as a suitable ending to a campaign for high-Infamy Heretics. Although such a war can be handled narratively through the rules already present in the game, some groups may want a more detailed way of tracking their armies and fleets as they tear down whole sectors in their very own Black Crusade. The rules in this section are designed to provide exactly that, from the gathering of a full invasion force to razing and corruption of Imperial worlds.
 
 #### CHOOSE YOUR OWN APOCALYPSE
 
@@ -2722,9 +2722,9 @@ A Living Saint arises, inspiring the Imperium’s defenders with the Emperor’s
 
 “Your boasts are empty, little sorcerer. All eventually fall to the Grandfather, no matter how they might scheme or plot.”
 
-–Gullivox Arcul, Plaguemeister of the Burrowing Flies I
+–Gullivox Arcul, Plaguemeister of the Burrowing Flies
 
-t is easy to believe that the Screaming Vortex exists eternally, for here, time rarely flows in a coherent path. Cyclopean statuaries, carved with unfathomable runes that burn the soul, seem to predate the parched worlds of their residence. Ancient chests wrapped in chains, drifting between blind stars, contain scrolls depicting civilisations thriving beneath stars that are frozen clouds that have yet to ignite. There is only debate as to its beginning, and even the most powerful scryers have not foreseen its cessation. For those who follow the Pestilent Lord, though, such matters are of little concern. With their god there is the certainty that all things have an ending and rebirth, and in both there is only Nurgle.
+It is easy to believe that the Screaming Vortex exists eternally, for here, time rarely flows in a coherent path. Cyclopean statuaries, carved with unfathomable runes that burn the soul, seem to predate the parched worlds of their residence. Ancient chests wrapped in chains, drifting between blind stars, contain scrolls depicting civilisations thriving beneath stars that are frozen clouds that have yet to ignite. There is only debate as to its beginning, and even the most powerful scryers have not foreseen its cessation. For those who follow the Pestilent Lord, though, such matters are of little concern. With their god there is the certainty that all things have an ending and rebirth, and in both there is only Nurgle.
 
 His foetid influences are most readily felt in areas where the Vortex dips too deeply into the Warp and melds into insane foams of madness. No region is exempt, however, for wherever there is life and purpose there is decay and ruin. His chants echo across the stars, the graven tones thumping like the beating of some vast heart that pumps Nurgle’s essence across the Vortex. Tendrils of ætheric rot carry the pealing of his heavy, rusted bells, announcing new plagues for the glory of the God of
 
@@ -3576,9 +3576,9 @@ Movement: 1/2/3/6 Wounds: 21 Armour: Putrid Flesh (1 All) Total TB: 6 Skills: Aw
 
 “It’s here! It’s right before us! All we have fought for. All we have strived for. The beauty. The terror. The very essence of Chaos within our grasp. Brothers, to arms!”
 
-–Last received transmission of Mithros, Bloodslayer Lord T
+–Last received transmission of Mithros, Bloodslayer Lord
 
-he Lower Vortex defies logical explanation. The power of Chaos engulfs the entire region, leaving it adrift from such mortal concepts as time and space. Within this realm everything is possible and the power of the Chaos Gods is at its absolute zenith. The worlds trapped within the Lower Vortex are raw and seething, utterly untamed and impossible to inhabit by anything more than the most wretched of the lost and the damned. In this realm, Daemons rule and the screams of the pitiful invade the minds of anyone still sane enough to hear them. At the centre of this swirling nightmare lies the Frozen Heart, a world that exists as the literal eye of the storm. Legends surrounding the Daemon World vary more than any within the Vortex, and while records exist of various attempts to claim whatever prize may lie on its blasted surface, little proof exists that any returned.
+The Lower Vortex defies logical explanation. The power of Chaos engulfs the entire region, leaving it adrift from such mortal concepts as time and space. Within this realm everything is possible and the power of the Chaos Gods is at its absolute zenith. The worlds trapped within the Lower Vortex are raw and seething, utterly untamed and impossible to inhabit by anything more than the most wretched of the lost and the damned. In this realm, Daemons rule and the screams of the pitiful invade the minds of anyone still sane enough to hear them. At the centre of this swirling nightmare lies the Frozen Heart, a world that exists as the literal eye of the storm. Legends surrounding the Daemon World vary more than any within the Vortex, and while records exist of various attempts to claim whatever prize may lie on its blasted surface, little proof exists that any returned.
 
 #### Eye of the Storm
 
@@ -3790,9 +3790,9 @@ The Heretics that survive the experience gain 2d10 Infamy and the Hatred (The Im
 
 “All flows to this point, descending down the sides of this wretched whorl. Darkest bile, sallow pus, and rotting blood drip down the sides and mingle in the death pit. But something rises from the frozen mass, from the creeping heart of treachery. Is it bound by this eternal moment? Or can it see beyond the edge of the circle, the lie of life and illusion of death?“
 
-–Ahleir, Seer of Guelph T
+–Ahleir, Seer of Guelph
 
-he Heart of the Vortex is a Black Crusade adventure in which the Heretics travel to the planet of Mire and face the judgement of the Plague God Nurgle. The adventure explores the themes of decay, death, and rebirth—the essential essence of this particular Ruinous Power. In order to earn the Plague Father’s blessings and progress on the Path to Glory to the very heart of the Screaming Vortex, the Heretics must face their greatest challenge yet. They must confront and overcome their own mortality to be reborn into the full grandeur of Chaos.
+The Heart of the Vortex is a Black Crusade adventure in which the Heretics travel to the planet of Mire and face the judgement of the Plague God Nurgle. The adventure explores the themes of decay, death, and rebirth—the essential essence of this particular Ruinous Power. In order to earn the Plague Father’s blessings and progress on the Path to Glory to the very heart of the Screaming Vortex, the Heretics must face their greatest challenge yet. They must confront and overcome their own mortality to be reborn into the full grandeur of Chaos.
 
 The Heart of the Vortex presents the players with a particularly difficult challenge, one that they are unlikely to have faced before. For this reason, readers that might at some point in the future form part of a player group undertaking this mission should not read any further. This is, of course, true of all published adventures, but particularly so in The Heart of the Vortex, as Game Masters will discover within.
 
@@ -3800,9 +3800,9 @@ The Heart of the Vortex presents the players with a particularly difficult chall
 
 “Don’t think of it as dying and rotting! It is glorious fermentation! That is our purpose, children of the Plaguefather. Your end is countless beginnings and countless ends, circling each other eternally, watched by our blessed patron!”
 
-–Hovit, Lord of the Brackish Depths, before vanishing into the depths of Mire T
+–Hovit, Lord of the Brackish Depths, before vanishing into the depths of Mire
 
-his section of The Heart of the Vortex provides the Game Master with a summary of the story so far and an overview of the adventure’s plot. Using this information, the GM can provide as much or as little detail as he feels the players need to get started, and then plunge the Heretics straight into the climactic challenges they must face in on the putrid world of Mire.
+This section of The Heart of the Vortex provides the Game Master with a summary of the story so far and an overview of the adventure’s plot. Using this information, the GM can provide as much or as little detail as he feels the players need to get started, and then plunge the Heretics straight into the climactic challenges they must face in on the putrid world of Mire.
 
 Before reading this section it is recommended that the Game Master familiarises himself with the setting of Mire. This planet of decay and disease is introduced in the Black Crusade Core Rulebook, and further details of its history, themes, and masters is to be found on pages 111–116 of this volume. The Heart of the Vortex takes place on the wretched, filth-ridden surface of Mire, where the Priornites strive to create the most virulent concoctions to the greater glory of Nurgle. One of these Priornites is fated to facilitate the Heretics’ rise to power, but only if they can prove themselves worthy of the ultimate gifts.
 
@@ -3896,9 +3896,9 @@ reasons to undergo the trials beyond those presented in the adventure, his adher
 
 “I fear no danger, for mine is the hand of wrath! Still, I shall have to slay a great many foes to wash the stench of this place from my armour.”
 
-–Kharthal, the Fist of Rage W
+–Kharthal, the Fist of Rage
 
-hatever the exact circumstances of the Heretics’ arrival at Mire, they are immediately struck by the noisome nature of the place. Like all of the worlds of the Inner Ring of the Screaming Vortex, Mire exists in a strange hybrid state between reality and surreality. It is neither a true Daemon World nor a natural stellar body, and the very air and ground feels intensely wrong to the Heretics the moment they arrive. Mire has few permanent settlements and certainly no established port, and most of the natives are intensely fearful, or at least distrusting of outsiders. Those that do not display such reactions are the truly dangerous ones: either Priornites or their servants, or else the dread servants of Nurgle given temporary form by the taint in which the entire world is steeped.
+Whatever the exact circumstances of the Heretics’ arrival at Mire, they are immediately struck by the noisome nature of the place. Like all of the worlds of the Inner Ring of the Screaming Vortex, Mire exists in a strange hybrid state between reality and surreality. It is neither a true Daemon World nor a natural stellar body, and the very air and ground feels intensely wrong to the Heretics the moment they arrive. Mire has few permanent settlements and certainly no established port, and most of the natives are intensely fearful, or at least distrusting of outsiders. Those that do not display such reactions are the truly dangerous ones: either Priornites or their servants, or else the dread servants of Nurgle given temporary form by the taint in which the entire world is steeped.
 
 Because Mire has so few permanent settlements, the Heretics are assumed to arrive in a region that is typical of the surface. The following section presents a number of encounters that the Game Master can utilise as the Heretics explore the region in which they have arrived. The GM can use as many or as few of these encounters as he feels is appropriate, with the first part of the adventure concluding with the last, when the Heretics encounter the Priornite Thanator. At that point, the action moves on to the next part, potentially the climax of the entire campaign.
 
@@ -4034,9 +4034,9 @@ Assuming that the Heretics follow the Thanator, it is time to move on to the sec
 
 “Don’t you dare say you saw this coming, sorcerer. Your schemes will rot and wither before your eyes, for in the end, the Lord of All claims his toll.”
 
-–Death Priest Glug’frath, to Anoxon the Calculating I
+–Death Priest Glug’frath, to Anoxon the Calculating
 
-n Part II of The Heart of the Vortex, the Heretics engage with the Priornite Thanator, and are presented with the opportunity to attain in a single moment the power they have been seeking throughout their journey along the Path to Glory. The Thanator addresses them, informing them that he occupies a pivotal fulcrum in their fates, a vital junction in their journey. He acknowledges how far they have come along a path strewn with an
+In Part II of The Heart of the Vortex, the Heretics engage with the Priornite Thanator, and are presented with the opportunity to attain in a single moment the power they have been seeking throughout their journey along the Path to Glory. The Thanator addresses them, informing them that he occupies a pivotal fulcrum in their fates, a vital junction in their journey. He acknowledges how far they have come along a path strewn with an
 
 uncountable quantity of corpses left behind by others who have tried to travel the same route and fallen along the way. He warns them that further travel may only be undertaken at great cost, and that should they wish, they may turn around now and avoid that cost.
 
@@ -4212,9 +4212,9 @@ Should he wish, the Game Master can impose a brief moment of reflection for play
 
 “So as it ended, it begins. So as it began, it ends. The terminus completes the circle, and as I reach it, I seize eternity!”
 
-–Verg the Interminable, upon his ascension T
+–Verg the Interminable, upon his ascension
 
-he climax of the adventure begins with a read aloud section that describes how the Heretics, or their disembodied spirits, at least, pass through the Heart of the Vortex and hear the judgement of the very gods passed upon them. Having done so, they awaken, the Path to Glory having taken them as far through the Screaming Vortex as it may. The Heretics have proved themselves worthy of the blessings of the Ruinous Powers by giving their very lives to prove the scope of their vile ambitions. Read or paraphrase the following aloud:
+The climax of the adventure begins with a read aloud section that describes how the Heretics, or their disembodied spirits, at least, pass through the Heart of the Vortex and hear the judgement of the very gods passed upon them. Having done so, they awaken, the Path to Glory having taken them as far through the Screaming Vortex as it may. The Heretics have proved themselves worthy of the blessings of the Ruinous Powers by giving their very lives to prove the scope of their vile ambitions. Read or paraphrase the following aloud:
 
 As the last drop of blood spews forth, time slows unto nothing. All fades to black and your bodies become weightless. A sudden sense of motion grips your souls and you perceive what might be a gust against your skin, but might equally be the raging furnace of eternal damnation. The sensation lingers for an age, ever upon the verge of transcendence and abandon until, an instant later, the blackness erupts into violent colour.
 
@@ -4252,9 +4252,9 @@ Lastly, those Heretics who declared the ambition to gain less definable blessing
 
 “As it turns out, champion of humanity, wickedness has its rewards. Tremble, and behold the dread might that my sins have paid to me!”
 
-–Srur Rustweaver, Sorcerer of Nurgle A
+–Srur Rustweaver, Sorcerer of Nurgle
 
-s discussed at the beginning of the adventure, The Heart of the Vortex is one of four adventures published in this series of Black Crusade supplements, each dedicated to a specific Chaos God. It is likely that players have already completed the first three adventures and in doing so earned the blessings of Tzeentch in the Tome of Fate, Khorne in the Tome of Blood and Slaanesh in the Tome of Excess. Even if The Heart of the Vortex is not intended to form the climax of a campaign, the central themes of death and rebirth are central to the nature of Nurgle, the Plague God, and so it can be played at any time in the campaign should the Game Master wish to do so, albeit perhaps with some modification.
+As discussed at the beginning of the adventure, The Heart of the Vortex is one of four adventures published in this series of Black Crusade supplements, each dedicated to a specific Chaos God. It is likely that players have already completed the first three adventures and in doing so earned the blessings of Tzeentch in the Tome of Fate, Khorne in the Tome of Blood and Slaanesh in the Tome of Excess. Even if The Heart of the Vortex is not intended to form the climax of a campaign, the central themes of death and rebirth are central to the nature of Nurgle, the Plague God, and so it can be played at any time in the campaign should the Game Master wish to do so, albeit perhaps with some modification.
 
 If The Heart of the Vortex has been completed as the fourth and final god-specific challenge, and assuming the Game Master has run other adventures between those presented in these four supplements, the achievements gained in previous encounters should be considered if the action is to continue, in particular if the Heretics intend launching a Black Crusade out of the Screaming Vortex.
 

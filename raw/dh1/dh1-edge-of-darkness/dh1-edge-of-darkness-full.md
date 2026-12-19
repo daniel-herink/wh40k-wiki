@@ -65,9 +65,9 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 <!-- page 3 -->
 
-## The Edge of Darkness I
+## The Edge of Darkness
 
-t is the 41st Millennium. For more than a hundred centuries the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day, so that he may never truly die. Yet in his deathless state, the Emperor continues his eternal vigilance. Mighty battle fleets cross the Daemoninfested miasma of the Warp, the only route between distant stars, their way lit by the Astronomican, the psychic manifestation of the Emperor’s will. Vast armies give battle in his name on uncounted worlds. Greatest amongst his soldiers are the Adeptus Astartes, the Space Marines, bioengineered superwarriors. Their comrades in arms are legion: the Imperial Guard and countless planetary defence forces, the evervigilant Inquisition and the TechPriests of the Adeptus Mechanicus to name but a few. But for all their multitudes, they are barely enough to hold off the everpresent threat from aliens, heretics, mutants—and worse. To be a man is such times is to be one amongst untold billons. It is to live in the cruellest and most bloody regime imaginable. Forget the power of technology and science, for so much has
+It is the 41st Millennium. For more than a hundred centuries the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day, so that he may never truly die. Yet in his deathless state, the Emperor continues his eternal vigilance. Mighty battle fleets cross the Daemoninfested miasma of the Warp, the only route between distant stars, their way lit by the Astronomican, the psychic manifestation of the Emperor’s will. Vast armies give battle in his name on uncounted worlds. Greatest amongst his soldiers are the Adeptus Astartes, the Space Marines, bioengineered superwarriors. Their comrades in arms are legion: the Imperial Guard and countless planetary defence forces, the evervigilant Inquisition and the TechPriests of the Adeptus Mechanicus to name but a few. But for all their multitudes, they are barely enough to hold off the everpresent threat from aliens, heretics, mutants—and worse. To be a man is such times is to be one amongst untold billons. It is to live in the cruellest and most bloody regime imaginable. Forget the power of technology and science, for so much has
 
 been forgotten, never to be relearned. Forget the promise of progress and understanding, for in the grim darkness of the far future, there is only war. There is no peace amongst the stars, only an eternity of carnage and slaughter, and the laughter of the thirsting gods.
 
@@ -141,9 +141,9 @@ THE TRADESMAN’S ENTRANCE • SIZING UP THE SITUATION (AND AN INTRODUCTION TO T
 
 <!-- page 8 -->
 
-## Part I: Among the Missing T
+## Part I: Among the Missing
 
-he adventure begins with the summoning of the Acolytes to service for the first time as operatives of the Inquisition, and their briefing into the mysterious circumstances surrounding a death. If you haven’t played before, ensure that your players each have an Acolyte character to play and have familiarised themselves with the Quick Start Rules. Tell them that they are all fresh recruits to the service of the Imperial Inquisition and that they have been chosen to serve it as Acolytes— agents, experts and specialists. They are to become front line soldiers in the Imperium’s shadowy war against the forces of corruption within and the horrors without that wish to subvert and overthrow the rule of the Golden Throne of Terra. Having undergone initiation and testing they have been left waiting, concealed in plain sight among the teeming billions of Hive Sibellus on the world of Scintilla, capitol of the Calixis Sector, awaiting their new masters’ summons.
+The adventure begins with the summoning of the Acolytes to service for the first time as operatives of the Inquisition, and their briefing into the mysterious circumstances surrounding a death. If you haven’t played before, ensure that your players each have an Acolyte character to play and have familiarised themselves with the Quick Start Rules. Tell them that they are all fresh recruits to the service of the Imperial Inquisition and that they have been chosen to serve it as Acolytes— agents, experts and specialists. They are to become front line soldiers in the Imperium’s shadowy war against the forces of corruption within and the horrors without that wish to subvert and overthrow the rule of the Golden Throne of Terra. Having undergone initiation and testing they have been left waiting, concealed in plain sight among the teeming billions of Hive Sibellus on the world of Scintilla, capitol of the Calixis Sector, awaiting their new masters’ summons.
 
 ## THE TRADESMAN’S ENTRANCE
 
@@ -481,9 +481,9 @@ Evard’s story Also hiding out at the Templum is Evard Zed, one of Saul Arbest�
 
 <!-- page 28 -->
 
-## Part III: The Chamber of Horrors T
+## Part III: The Chamber of Horrors
 
-he third part of the adventure is focused around the secrets of the Alms House and it is here that the answers to the mystery of what happened to Saul Arbest can be found. It is also here that the key to the Acolytes’ continued survival lies.
+The third part of the adventure is focused around the secrets of the Alms House and it is here that the answers to the mystery of what happened to Saul Arbest can be found. It is also here that the key to the Acolytes’ continued survival lies.
 
 ## THE TURN OF EVENTS
 

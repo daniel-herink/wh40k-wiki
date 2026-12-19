@@ -12,6 +12,7 @@
  "rotated_dropped": 144,
  "table_dropped": 0,
  "running_dropped": 12,
+ "drop_caps": 0,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,

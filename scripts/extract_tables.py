@@ -667,6 +667,13 @@ def close_table(a: ActiveTable):
         # The prose line can spill past the Name column into Wt/Req, so count words over the whole line.
         if y not in rows and cells.get("Name") and sum(len(cells[c].split()) for c in filled) >= 9:
             continue
+        # a sentence on a line of its own in a stat column is prose from a sidebar running beside the table
+        # ("Early Warning Override: Once per Encounter, the Explorer" / "may make an Overwatch Action as a
+        # Reaction.", RT Twilight Crusade p78 beside the XV88 table), not a wrapped cell
+        if y not in rows and len(filled) == 1 and filled != ["Name"] and len(cells[filled[0]].split()) >= 5 and (
+                re.match(r"^(?:[A-Z][\w'’-]*\s){0,3}[A-Z][\w'’-]*:\s+[A-Z]", cells[filled[0]])
+                or re.fullmatch(r"[a-z][^()]*\.", cells[filled[0]])):
+            continue
         # a Name-only line more than ~2.5 type lines from every data line is not a wrapped name (FFG centres
         # wrapped names on the data line, so even a four-line name sits within 1.5 lines). Prose rows that spill
         # into stat columns can inflate the measured pitch enough to let body text join the last real row.

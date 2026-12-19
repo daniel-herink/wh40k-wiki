@@ -1,7 +1,7 @@
 {
  "slug": "rt-drydock",
  "pages": 7,
- "chars": 14990,
+ "chars": 14988,
  "avg_chars": 2141,
  "empty_pages": [],
  "body_font_size": 10.0,
@@ -10,6 +10,7 @@
  "rotated_dropped": 126,
  "table_dropped": 0,
  "running_dropped": 6,
+ "drop_caps": 2,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,

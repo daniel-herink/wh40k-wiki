@@ -17,9 +17,9 @@ body_font_size: 10.0
 
 ## Dark Heresy
 
-Special Thanks James Savage with Maxx Myers CORE RULEBOOK ERRATA T
+Special Thanks James Savage with Maxx Myers CORE RULEBOOK ERRATA
 
-his section includes official errata and clarifications for the Dark Heresy Core Rulebook. New additions to this version of the errata appear in red.
+This section includes official errata and clarifications for the Dark Heresy Core Rulebook. New additions to this version of the errata appear in red.
 
 The example on page 22 includes an error in the line “He rolls percentile dice (d100) and gets a 06.” It should instead read “...gets a 60.”
 
@@ -489,9 +489,9 @@ If you make the Charge action, you make a single melee attack at the end of the 
 
 <!-- page 13 -->
 
-#### THE INQUISITOR’S HANDBOOK ERRATA T
+#### THE INQUISITOR’S HANDBOOK ERRATA
 
-his section includes official errata and clarifications for the first printing of the InQuisitor’s Handbook. The forthcoming second printing of the book will incorporate these changes. New additions to this version of the errata appear in red.
+This section includes official errata and clarifications for the first printing of the InQuisitor’s Handbook. The forthcoming second printing of the book will incorporate these changes. New additions to this version of the errata appear in red.
 
 In Table 1-3: Shards of Memory on page 14, “The Throne of Blood” should occur on a d100 roll of 62-71.
 

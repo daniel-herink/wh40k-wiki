@@ -131,9 +131,7 @@ www.FantasyFlightGames.com
 
 <!-- page 5 -->
 
-Y
-
-ou are sure this is the room? Where the Daemon’s trail began?” Isen droned from the vox-grill covering his lower jaw. The Tech-Priest displayed a worn auspex showing nothing but the glowing emerald icons representing the three Acolytes, even as his primary mechadendrite continued to shine a wide-beam stablight around the dark interior.
+You are sure this is the room? Where the Daemon’s trail began?” Isen droned from the vox-grill covering his lower jaw. The Tech-Priest displayed a worn auspex showing nothing but the glowing emerald icons representing the three Acolytes, even as his primary mechadendrite continued to shine a wide-beam stablight around the dark interior.
 
 Nasi ignored him and the auspex. Her eyes followed the beam in search of targets, twin bolt pistols still smoking from the final clash that got them into Lord Kotromahn’s inner demesne.
 
@@ -185,9 +183,9 @@ The creature spat something that burned into the floor, its perfect face growing
 
 “They are beyond comprehension, beyond mortal flesh, beyond even time and mortality. They are beyond many things, but never my hate!”
 
-–Inquisitor Lias du Ortise, Ordo Malleus T
+–Inquisitor Lias du Ortise, Ordo Malleus
 
-here is perhaps no more horrid foe to humanity than the Daemon, for it is the bane of all that lives. The Daemon is not merely a heretic to be hunted and killed, or an alien to be captured and eradicated. Each is the creation of one of the four terrible Gods of Chaos, brought into existence to carry out the commands of its lord, though perhaps the worst are those who were once mortals and were elevated to daemonhood as the ultimate reward for their service. No matter the form it takes or the methods it uses, it is a creature of lies and pain, whose very existence is anathema to reality itself.
+There is perhaps no more horrid foe to humanity than the Daemon, for it is the bane of all that lives. The Daemon is not merely a heretic to be hunted and killed, or an alien to be captured and eradicated. Each is the creation of one of the four terrible Gods of Chaos, brought into existence to carry out the commands of its lord, though perhaps the worst are those who were once mortals and were elevated to daemonhood as the ultimate reward for their service. No matter the form it takes or the methods it uses, it is a creature of lies and pain, whose very existence is anathema to reality itself.
 
 Mortal minds cannot process the aberrance of a Daemon’s nature, for it is utterly unnatural. It reaches back to primordial nightmares that predate humanity’s sentience, a visceral response to something that should not share the same reality as living beings. Reason falls to madness when faced with such a creature, and even the staunchest of warriors collapses to trembling knees with sanity forever shattered.
 
@@ -213,9 +211,9 @@ The Ruinous Powers extend their foul touch upon worlds across Askellian space, a
 
 <!-- page 7 -->
 
-## Malleus I
+## Malleus
 
-f the Ordo Xenos guards the body of humanity from the invading threat of the alien, and the Ordo Hereticus guards humanity’s mind from its own false, weak, and seditious thoughts, then the Ordo Malleus has the hard and heavy task of defending the Imperium’s soul. A soul is a terrifyingly fragile thing to protect, and an elusive thing to fight over. Strengthen the body and educate the mind, yes, but fortifying the soul against damnation is no simple matter of exercising it like a muscle, schooling it in a new skill, or inuring it to a mundane toxin. No human has the strength to engage with the Warp and keep his soul intact, and the Inquisition has learned through bitter experience that allowing oneself to believe otherwise is one of the most dangerous forms of hubris. Charlatans, traitors, and deluded optimists claim otherwise, but their inevitable failures bring worse consequences than simple disappointment, exposing not only themselves but uncounted loyal Imperial subjects to catastrophe.
+If the Ordo Xenos guards the body of humanity from the invading threat of the alien, and the Ordo Hereticus guards humanity’s mind from its own false, weak, and seditious thoughts, then the Ordo Malleus has the hard and heavy task of defending the Imperium’s soul. A soul is a terrifyingly fragile thing to protect, and an elusive thing to fight over. Strengthen the body and educate the mind, yes, but fortifying the soul against damnation is no simple matter of exercising it like a muscle, schooling it in a new skill, or inuring it to a mundane toxin. No human has the strength to engage with the Warp and keep his soul intact, and the Inquisition has learned through bitter experience that allowing oneself to believe otherwise is one of the most dangerous forms of hubris. Charlatans, traitors, and deluded optimists claim otherwise, but their inevitable failures bring worse consequences than simple disappointment, exposing not only themselves but uncounted loyal Imperial subjects to catastrophe.
 
 The only way to keep humanity from the slide into damnation is to barricade any Warp contamination away, seal and quarantine it, and to burn away all trace of contact should the quarantine ever slip. Through battle, banishment, and destruction the Inquisitors of the Ordo Malleus and their Acolytes work to keep the Daemon at bay, and where it appears, their unflinching duty is to purify the point of contact and scour away any remaining spiritual pollution.
 
@@ -235,9 +233,9 @@ Every Inquisitor must find his own answer. Some take refuge in unthinking enactm
 
 “I can see you, you know. No, not that clammy plug of flesh you’re imprisoned in. I see you. The light that the meat can’t hide. I look at you and I see the moment it ignited and made you. I see the moment when it gutters out. And I will taste it, little thing, and I will adore it, and oh, are you weeping? What a dear little will-o-the-wisp you are!”
 
-–The Daemonhost Morthelio, during the shriving of the Black Ship Sharema Requii T
+–The Daemonhost Morthelio, during the shriving of the Black Ship Sharema Requii
 
-he psyker strain has grown stronger with every generation in the Imperium’s ten-thousand-year existence. The human soul glows in the Warp like a bonfire-spark, but the psyker burns bright as a star—or perhaps the beacon-light marking an open door. For the mind of a psyker pushes open a pinhole link into the Warp, offering the predators of the Realms of Chaos not only a vulnerable essence to feed on but a crack into reality through which they can manifest.
+The psyker strain has grown stronger with every generation in the Imperium’s ten-thousand-year existence. The human soul glows in the Warp like a bonfire-spark, but the psyker burns bright as a star—or perhaps the beacon-light marking an open door. For the mind of a psyker pushes open a pinhole link into the Warp, offering the predators of the Realms of Chaos not only a vulnerable essence to feed on but a crack into reality through which they can manifest.
 
 The Warp is an endless, blasting sea of power, entropy, will, contradiction, and emotion. Its extremes are marked by the four great god-storms known as the Ruinous Powers. These Chaos Gods—Khorne, Tzeentch, Nurgle, and Slaanesh—are locked in endless conflict throughout their timeless existences. They war on each other not only with their own essential natures and powers but through their servant creations, little bundles of coherent will and purpose tied off from their masters and sent out to do their bidding. At their crudest, these simple creations act on instincts barely more sophisticated than those of a plant turning toward the sun, or one amoeba enclosing another. At their most sophisticated, they are warlords and princes of their hellish dimension, imbued with intellect, knowledge, and raw power to match any hero or demigod of human mythology. These are the Daemons of Chaos.
 
@@ -275,9 +273,9 @@ Possession offers the Daemon a solid form, one which does not require an exhaust
 
 “My oath of service will be the death of me. If I do not give up my life in battle, then to become worthy I must become something that means the death of the man I am now. I have seen that change in my mistress, and it haunts me. And my fear of it is what shows me I am still unfit to carry on her work.”
 
-–Jerren Oberzin, Acolyte to Inquisitor Diala Endenvarr I
+–Jerren Oberzin, Acolyte to Inquisitor Diala Endenvarr
 
-n theory, the remit of the Ordo Malleus is simple. Wherever the Daemon seeks entry to reality, deny it; wherever the Daemon sets foot in reality, destroy it; wherever the Daemon leaves a trace of itself in reality, obliterate it. In practice, this war is maddening, thankless, and never-ending. Even its victories are often as cruel to the Imperial servants who win them as to the enemies they vanquish.
+In theory, the remit of the Ordo Malleus is simple. Wherever the Daemon seeks entry to reality, deny it; wherever the Daemon sets foot in reality, destroy it; wherever the Daemon leaves a trace of itself in reality, obliterate it. In practice, this war is maddening, thankless, and never-ending. Even its victories are often as cruel to the Imperial servants who win them as to the enemies they vanquish.
 
 The saying that knowledge is power has never been truer than of the daemonic. The other Ordos confront humans with different beliefs or aliens with different biology, but the Ordo Malleus battles an enemy from a different reality defined by utterly foreign and unnatural laws. Part of that difference is that knowledge of the daemonic is not a neutral thing: it is active, animate, and works on the minds and souls of those who study it. But while there are stories of staunchly Puritanical Inquisitors who try to maintain a safe ignorance by filtering knowledge of the enemy through data engines and expendable servants, the fact remains that without understanding the unique powers and weaknesses of the Enemy Beyond, the war against the Daemon is doomed to fail.
 
@@ -307,9 +305,9 @@ Valued assets such as Space Marines or Officio Assassinorum agents (or possibly 
 
 –Attributed to Inquisitor Gregor Eisenhorn
 
-(in his younger years) I
+(in his younger years)
 
-t is the oldest and most fundamental temptation of the Inquisitor: to harness the psyker, enslave the Daemon, use the power flowing from the Warp as a weapon against the very entities who manifest from that power. The feud between Puritan dogma and Radical experimentation has defined the Inquisition since its inception. Treatises and debates on the matter could fill a whole planet of libraries—indeed, somewhere in the Imperium it undoubtedly has.
+It is the oldest and most fundamental temptation of the Inquisitor: to harness the psyker, enslave the Daemon, use the power flowing from the Warp as a weapon against the very entities who manifest from that power. The feud between Puritan dogma and Radical experimentation has defined the Inquisition since its inception. Treatises and debates on the matter could fill a whole planet of libraries—indeed, somewhere in the Imperium it undoubtedly has.
 
 The work of the Ordo Malleus distils the temptation to Radicalism into an almost mythic clarity, making every aspect of it brighter and more vivid: the impossibly high stakes, the grandeur of the power and success it offers, the horror of the consequences of failure. All this comes during a lifelong war against an enemy whose merest touch is enough to taint human judgement and subtly distort the moral compass. Small wonder, then, that even Inquisitors who fiercely cling to the Puritan path can end up unbalanced at best, or obsessive and deranged extremists at worst.
 
@@ -349,9 +347,9 @@ Inquisitors easily rationalise the collection of a heretical library, or the add
 
 “I’ve seen Xenos and Hereticus emblems on those who come here to take away my best and bravest, and I square my shoulders and bid my students goodbye. But seeing the hammer sigil on that seal still chills my blood. Not because I’m sending them to die. They’ll all die. But I know what they will face before they die, and that is a cruel thing to know as I watch them walk out those doors.”
 
-–Mamzel Lynga Jehanne, Schola Progenium Mistress B
+–Mamzel Lynga Jehanne, Schola Progenium Mistress
 
-ecause the chosen enemies of the Ordo Malleus strike directly at the soul and the sanity, an Acolyte’s most vital weapon is not physical or mental but moral: an ironclad will, the determination to believe nothing but the received truths of his indoctrination, and to allow the seduction of the Warp no entry. Such a simple thing, such a profound thing, but those Inquisitors who act as Daemonhunters have argued and fought over this for thousands of years.
+Because the chosen enemies of the Ordo Malleus strike directly at the soul and the sanity, an Acolyte’s most vital weapon is not physical or mental but moral: an ironclad will, the determination to believe nothing but the received truths of his indoctrination, and to allow the seduction of the Warp no entry. Such a simple thing, such a profound thing, but those Inquisitors who act as Daemonhunters have argued and fought over this for thousands of years.
 
 Must faith be received as a blessing, or can it be earned? The debate is unending over whether it is best to recruit those with the requisite spiritual strength and impart the skills an Acolyte needs, or to recruit gifted experts and hammer their souls into the requisite hardness. The question might seem excruciatingly trivial, but how an Inquisitor answers it can reveal a great deal about the worldview that guides his work.
 
@@ -375,9 +373,9 @@ But even this is not the furthest extremity of Radicalism, for there is the thre
 
 “Calling forth the Daemon is a simple thing indeed. Casting it out is the true challenge.”
 
-–Farryn Kex, Exorcist to Lord Mylack O
+–Farryn Kex, Exorcist to Lord Mylack
 
-fall the many evils that bedevil the Askellon Sector, from cults and conspiracies to xenos infiltrations, the greatest, truly existential threat to every mortal soul residing upon its many worlds has always been Chaos. The taint of the Ruinous Powers is all-pervasive, ranging from forbidden knowledge and sorcery to the horrors that can befall a world as one rogue psyker brings about a daemonic incursion. Even these perils pale in comparison to the dire hazard for which the region was once well known, and which even now causes its name to often be erased from many Navigational archives—the Pandaemonium, the veil of the Abyss drawing across the void and swallowing the very stars with its passing. It is the gateway to the Immaterium, beyond which the four Great Gods of Chaos slaver for the very souls of humanity.
+Of all the many evils that bedevil the Askellon Sector, from cults and conspiracies to xenos infiltrations, the greatest, truly existential threat to every mortal soul residing upon its many worlds has always been Chaos. The taint of the Ruinous Powers is all-pervasive, ranging from forbidden knowledge and sorcery to the horrors that can befall a world as one rogue psyker brings about a daemonic incursion. Even these perils pale in comparison to the dire hazard for which the region was once well known, and which even now causes its name to often be erased from many Navigational archives—the Pandaemonium, the veil of the Abyss drawing across the void and swallowing the very stars with its passing. It is the gateway to the Immaterium, beyond which the four Great Gods of Chaos slaver for the very souls of humanity.
 
 It is against the anarchic, soul-consuming backdrop of the Pandaemonium that the doom of Askellon is acted out. The storm’s fell, flickering hell-light is cast across the light years and upon the surfaces of hundreds of worlds, and none can escape the taint of the beyond it brings. Regardless of the countless means by which the other enemies of Mankind would plot the sector’s downfall, the machinations of the Ruinous Powers remain the direst threat.
 
@@ -537,9 +535,9 @@ The driven and charismat ic Covenant is the foremost of a movement of young fire
 
 “Woe to he who hears the word of the Infernal Denizen of the Great Abyss, for his soul shall be tainted for all eternity. Better to die in eternal ignorance than to burn in the eternal fire.”
 
-–from The Apocrypha of the Seventh Seal F
+–from The Apocrypha of the Seventh Seal
 
-or almost all of the Inquisitors in the Askellon Sector, the Vaxi Atrocity was a horrible error. For those of the Ordo Malleus who secretly investigated the sector’s ruling families, though, it holds a special significance. For them, the great tragedy is that a renewed wave of blasphemy and abomination swept through the sector’s populations. By design, the bulk of their resources in the sector were committed to re-establishing their hidden networks and to infiltrating the Askellian aristocracy. With their resources thus devoted to what they considered their most important—yet distant—goal, however, their enemies established themselves as major powers in the sector.
+For almost all of the Inquisitors in the Askellon Sector, the Vaxi Atrocity was a horrible error. For those of the Ordo Malleus who secretly investigated the sector’s ruling families, though, it holds a special significance. For them, the great tragedy is that a renewed wave of blasphemy and abomination swept through the sector’s populations. By design, the bulk of their resources in the sector were committed to re-establishing their hidden networks and to infiltrating the Askellian aristocracy. With their resources thus devoted to what they considered their most important—yet distant—goal, however, their enemies established themselves as major powers in the sector.
 
 Thus, many of the Ordo Malleus Inquisitors in the Askellon Sector were visited by a tragedy known only to themselves, one dubbed by those that bore witness to it as the “Vaxian Sundering.” It was an age when much that they had achieved was undone, for while the undercover networks were built, the worship of Warp entities and the seeking after forbidden knowledge went all but unchallenged. Even more threatening, schisms within the Ordo Malleus itself emerged, and factions that would have once been eradicated immediately festered and grew.
 
@@ -683,9 +681,9 @@ In this section, players find new character creation options as their Acolytes b
 
 Dread secrets kept by the High Lords of Terra and the Inquisition; these worlds have bathed in the foul essence of the Warp, and are never trusted again. “To say that a planet that has been lost to the Warp is horrifying is a severe understatement. It is every sin, fear, and desire of the human psyche made real.”
 
-–Confessor Berenice Chartrand, Manifestations of the Fallen C
+–Confessor Berenice Chartrand, Manifestations of the Fallen
 
-itizens of the Imperium hail from all manner of dangerous planets and locations, but none rival the horrors of Daemon worlds. Chaos rules in these locations, and creatures of the Warp roam twisted landscapes made of nightmare and insanity. These hell-worlds are created by immersion in the Immaterium from Warp Storms. Some are even brought into life through deliberate machinations, the acts of those who keep the Left Hand of the Emperor ever watchful. Daemon worlds require investigation to seek the seeds of the Ruinous Powers’ evil harvest, so that it can be prevented elsewhere—for once a world has been steeped in the stuff of Chaos, it is never the same again. Regardless of their origins, these planets are twisted parodies of reality, where the improbable is often made manifest and corruption infuses the land. Those who live there are often reduced to amusing prey or tortured slaves for the Ruinous Powers, and survival is more than just staying alive—it is also a struggle to stay human.
+Citizens of the Imperium hail from all manner of dangerous planets and locations, but none rival the horrors of Daemon worlds. Chaos rules in these locations, and creatures of the Warp roam twisted landscapes made of nightmare and insanity. These hell-worlds are created by immersion in the Immaterium from Warp Storms. Some are even brought into life through deliberate machinations, the acts of those who keep the Left Hand of the Emperor ever watchful. Daemon worlds require investigation to seek the seeds of the Ruinous Powers’ evil harvest, so that it can be prevented elsewhere—for once a world has been steeped in the stuff of Chaos, it is never the same again. Regardless of their origins, these planets are twisted parodies of reality, where the improbable is often made manifest and corruption infuses the land. Those who live there are often reduced to amusing prey or tortured slaves for the Ruinous Powers, and survival is more than just staying alive—it is also a struggle to stay human.
 
 #### Life on a Daemon World
 
@@ -751,9 +749,9 @@ Infractus is a small planet close to the far Rimward edge of the Thule Sub-Secto
 
 Holding the dregs of society and the most dangerous of criminals; these planets serve as little more than holding pens for bitterness, hatred, and violence, but stand ready as future tools for the Imperium’s hands. “Welcome to Allegro! You are here because you have failed in the eyes of the Emperor. Any chance for redemption starts now!”
 
-–Warden Abel D’Arce’s announcement to new inmates W
+–Warden Abel D’Arce’s announcement to new inmates
 
-here most world classifications stem from the types of terrain or lifeforms found there, penal colonies are defined by strict Imperial Law. In every expansion, there are recidivists, looters, murderers, and thieves who appear in its wake. The most violent or persistent offenders, if not granted summary execution at the time of apprehension, may be shipped off-world to facilities designed to house them permanently. These purgatories made real are often ruined worlds left forgotten due to their lack of strategic importance or natural resources. Buildings are repurposed and retrofitted to accommodate massive numbers of inmates, and automated defences are brought in to keep the new residents in line. It is here that the lawbreakers are left to wither and die—though some survive to escape their sentence, and fight for the Emperor on other fronts.
+Where most world classifications stem from the types of terrain or lifeforms found there, penal colonies are defined by strict Imperial Law. In every expansion, there are recidivists, looters, murderers, and thieves who appear in its wake. The most violent or persistent offenders, if not granted summary execution at the time of apprehension, may be shipped off-world to facilities designed to house them permanently. These purgatories made real are often ruined worlds left forgotten due to their lack of strategic importance or natural resources. Buildings are repurposed and retrofitted to accommodate massive numbers of inmates, and automated defences are brought in to keep the new residents in line. It is here that the lawbreakers are left to wither and die—though some survive to escape their sentence, and fight for the Emperor on other fronts.
 
 #### Life on a Penal Colony
 
@@ -817,9 +815,9 @@ Toward the Spinward side of the Asphodel Depths lies the prison planet of Jubilu
 
 Condemned by Holy Imperial Writ and blockaded by the Imperial Navy, though possibly resource rich and habitable; any foot that has trod these mysterious surfaces is one marked for execution. “By decree of the Lords of Askellon and the most Holy Inquisition, this world is now deemed to be under Imperial Quarantine. Any who violate this edict are considered Perditious and their lives deemed forfeit.”
 
-–Final words of an Askellian Writ of Quarantine Q
+–Final words of an Askellian Writ of Quarantine
 
-uarantine worlds are marked as forbidden for visitation, settlement, or contact of any kind. Some might be seemingly benign verdant spheres, others might be foreboding rocks, but the Imperium has determined there is some terrible threat that outweighs any possible usefulness they might contain. Such threats range from biological agents to xenos species infiltration, and even to possible Warp-taint and other unholy threats. Whatever the catastrophe, potential or historical, it is viewed as a far greater risk than any reward it could bring.
+Quarantine worlds are marked as forbidden for visitation, settlement, or contact of any kind. Some might be seemingly benign verdant spheres, others might be foreboding rocks, but the Imperium has determined there is some terrible threat that outweighs any possible usefulness they might contain. Such threats range from biological agents to xenos species infiltration, and even to possible Warp-taint and other unholy threats. Whatever the catastrophe, potential or historical, it is viewed as a far greater risk than any reward it could bring.
 
 Once the edict is given, the Imperial Navy provides the military and defence systems the situation requires, from message buoys at the outskirts of the system to patrolling ships and orbiting weapons platforms. No unauthorised craft is allowed anywhere near the space and any found are generally destroyed without question. In case of extreme risk to the sector, the human population is often annihilated to prevent any potential escape attempts. Regardless of whether anyone survives this culling, no one is allowed to set foot on those planets without proper authorisation. To be discovered breaking a writ of quarantine is a death sentence.
 
@@ -887,9 +885,9 @@ In the middle of the main Warp corridor between Juno and Pellenne lies the Vapau
 
 Forever tainted in body and soul by their unholy experience; possessing unique knowledge of the Enemy Beyond, they make for excellent—if never fully trusted—servants of the Inquisition. “A Daemon once possessed your body and held sway over your soul, but no longer. Now both belong to me. Serve me and suffer for the sin of your weakness.”
 
-–Inquisitor Blithia, to her newest Acolyte E
+–Inquisitor Blithia, to her newest Acolyte
 
-ven in a galaxy where the natural order is routinely mocked by warping influences from beyond and rendered nearmeaningless to those who suffer each cruel twist of fate, some circumstances have outcomes that are seemingly immutable. Possession by a Daemon is such a doom, perhaps the most terrible of any imagined. Though possession nearly always results in the death and eternal damnation of the mortal who is dominated by the Daemon, it is not always the case. Some few—perhaps fortunately, perhaps not—are freed from their torment as the Daemon is cast out of them, only to face lifetimes of horrors remembered from the experience. These rare mortals are constant reminders of the terrors that await Mankind should the Ordo Malleus fail and Chaos triumph.
+Even in a galaxy where the natural order is routinely mocked by warping influences from beyond and rendered nearmeaningless to those who suffer each cruel twist of fate, some circumstances have outcomes that are seemingly immutable. Possession by a Daemon is such a doom, perhaps the most terrible of any imagined. Though possession nearly always results in the death and eternal damnation of the mortal who is dominated by the Daemon, it is not always the case. Some few—perhaps fortunately, perhaps not—are freed from their torment as the Daemon is cast out of them, only to face lifetimes of horrors remembered from the experience. These rare mortals are constant reminders of the terrors that await Mankind should the Ordo Malleus fail and Chaos triumph.
 
 #### Role within the Imperium
 
@@ -963,9 +961,9 @@ Its existence a hushed whisper within Askellian Ordo Malleus circles, this group
 
 Righteous warriors who battle the Daemon and heretic in single combat with blessed blade and power sword; they guard their allies with faith and shield, standing firm against the unholy tide. “The Emperor is my shield, and I am His sword.”
 
-–Brother Aegin Rorhst, before the Scouring of Fayrel A
+–Brother Aegin Rorhst, before the Scouring of Fayrel
 
-gainst the predations of the Daemon, faith is the ultimate bulwark. Crusaders are stalwart defenders against the denizens of the Warp, righteous warriors who battle against the unholy with sword and shield. Skilled as they are with a blade or hammer, it is their strength of will that allows Crusaders to stand against the Daemon where others falter. While hell-forged blades and wicked claws can rend flesh and end lives, the greatest threat the Daemon poses is to the soul. To enter the fray against the denizens of the Warp, Crusaders must have faith as unyielding as adamantium. Crusaders possess such faith and the strength to battle the unholy forces of the Archenemies of Mankind in heroic combat, inspiring their allies with their courage and skill at arms.
+Against the predations of the Daemon, faith is the ultimate bulwark. Crusaders are stalwart defenders against the denizens of the Warp, righteous warriors who battle against the unholy with sword and shield. Skilled as they are with a blade or hammer, it is their strength of will that allows Crusaders to stand against the Daemon where others falter. While hell-forged blades and wicked claws can rend flesh and end lives, the greatest threat the Daemon poses is to the soul. To enter the fray against the denizens of the Warp, Crusaders must have faith as unyielding as adamantium. Crusaders possess such faith and the strength to battle the unholy forces of the Archenemies of Mankind in heroic combat, inspiring their allies with their courage and skill at arms.
 
 #### The Role of the Crusader
 
@@ -1303,9 +1301,9 @@ Skills: Awareness (Per) +20, Deceive (Fel) +30, Forbidden Lore (Daemonology, Her
 
 “I have banished you six times in the past. What makes you think I cannot do it again?”
 
-–Inquisitor Dilantha Alwis T
+–Inquisitor Dilantha Alwis
 
-hose that follow in the path of the Ordo Malleus know all too well that the weapons of man pale in comparison to the unnatural entities that spill into the material plane. From psycho-conductive ammunition and handcrafted wards, to gilded armour and mighty Daemon Hammers, such sanctified items shielded against the Warp’s machinations allow humanity’s protectors to stand a chance against the forces of Chaos.
+Those that follow in the path of the Ordo Malleus know all too well that the weapons of man pale in comparison to the unnatural entities that spill into the material plane. From psycho-conductive ammunition and handcrafted wards, to gilded armour and mighty Daemon Hammers, such sanctified items shielded against the Warp’s machinations allow humanity’s protectors to stand a chance against the forces of Chaos.
 
 This section covers devices either used by or heavily associated with the Ordo Malleus. It also includes Daemonic Remnants: unknowable and corrupting items originating from the Warp itself.
 
@@ -2080,9 +2078,9 @@ Overbearing: Whenever the user would gain 1 or more Insanity points, he gains th
 
 “O mighty corrupter of mortals and slaughterer of worlds! I beseech thee, appear!”
 
-–From the Maleficum Auspicus T
+–From the Maleficum Auspicus
 
-he discipline of Daemonology is perhaps the most dangerous of all psychic disciplines, and certainly amongst the most specialised. Most psykers who wield such powers are already servants of the Ordo Malleus, for the sole purpose of Sanctic Daemonology is to combat the Daemon—a task to which only select psykers are suited.
+The discipline of Daemonology is perhaps the most dangerous of all psychic disciplines, and certainly amongst the most specialised. Most psykers who wield such powers are already servants of the Ordo Malleus, for the sole purpose of Sanctic Daemonology is to combat the Daemon—a task to which only select psykers are suited.
 
 The dark mirror to the Adeptus Astra Telepathica’s Sanctic Daemonology is Malefic Daemonology. This forbidden art is concerned with the summoning of Daemons and strengthening their unnatural forms. As such, it is the domain of heretics, as well as the most Radical of Inquisitors and their servants.
 
@@ -2394,9 +2392,9 @@ If the summoner wins the Opposed test, the Daemon is bound to serve him for one 
 
 “Have faith and fear not; the Emperor is with us.”
 
-–Preacher Esiar Kayne T
+–Preacher Esiar Kayne
 
-o confront and banish the Daemon, an Inquisitor or Acolyte must be strong of faith and resolute of will. Of all the enemies of humanity, Daemons pose the greatest threat to both body and soul. Those who would hunt such creatures must possess distinct abilities to come through these trials with sanity and soul intact.
+To confront and banish the Daemon, an Inquisitor or Acolyte must be strong of faith and resolute of will. Of all the enemies of humanity, Daemons pose the greatest threat to both body and soul. Those who would hunt such creatures must possess distinct abilities to come through these trials with sanity and soul intact.
 
 The following new talents are available to all Acolytes who meet the prerequisites. Acolytes can select these new talents in exactly the same fashion as those in the Dark Heresy Core Rulebook, by paying the xp cost determined by the talent’s tier and the character’s number of matching aptitudes.
 
@@ -2502,9 +2500,9 @@ The Acolyte is a master of the art of weapon-and-shield combat. Forgoing the off
 
 “Scream for me, ‘Master.’”
 
-–Zabrathiel, newly freed Daemonhost T
+–Zabrathiel, newly freed Daemonhost
 
-he Daemonhost is amongst the most terrible of entities an Acolyte might encounter during his time serving the Golden Throne. Yet, some Acolytes and Inquisitors seek to create such a foul creature as a tool to use in their battle against Chaos. A Daemonhost is a powerful Daemon ritually bound into the living flesh of a human. Although a Daemon can possess humans, particularly psykers, such occurrences happen of the Daemon’s choosing, and are temporary affairs. The Daemon within a Daemonhost is bound against its will, and the effects are permanent until the creature is destroyed, banishing the Daemon back into the Warp.
+The Daemonhost is amongst the most terrible of entities an Acolyte might encounter during his time serving the Golden Throne. Yet, some Acolytes and Inquisitors seek to create such a foul creature as a tool to use in their battle against Chaos. A Daemonhost is a powerful Daemon ritually bound into the living flesh of a human. Although a Daemon can possess humans, particularly psykers, such occurrences happen of the Daemon’s choosing, and are temporary affairs. The Daemon within a Daemonhost is bound against its will, and the effects are permanent until the creature is destroyed, banishing the Daemon back into the Warp.
 
 #### On the Nature of Daemonhosts
 
@@ -2822,9 +2820,9 @@ For guidelines for Influence minimum and cost for Daemonhosts created using the 
 
 “There is something inside me, getting stronger. It speaks to me in my dreams, of great and terrible things. I tried to end myself today, but it won’t let me die. It says it has plans for me.”
 
-–From the secret journals of Heriah DuClarke O
+–From the secret journals of Heriah DuClarke
 
-ne of the greatest threats posed by the Enemy Beyond is possession. Entire worlds have fallen to ruin when a single important leader succumbed to daemonic possession. Possession is insidious, and a Daemon might lurk within a host for some time before the tell-tale signs reveal its presence, working its foul plans. Psykers are amongst the most vulnerable to daemonic possession—part of the reason the psyker cull each world owes to the Imperium is of such dire importance. A possessed psyker can be catastrophically powerful, and might be the precursor to a fullblown daemonic incursion.
+One of the greatest threats posed by the Enemy Beyond is possession. Entire worlds have fallen to ruin when a single important leader succumbed to daemonic possession. Possession is insidious, and a Daemon might lurk within a host for some time before the tell-tale signs reveal its presence, working its foul plans. Psykers are amongst the most vulnerable to daemonic possession—part of the reason the psyker cull each world owes to the Imperium is of such dire importance. A possessed psyker can be catastrophically powerful, and might be the precursor to a fullblown daemonic incursion.
 
 #### Possession in a Campaign
 
@@ -3006,9 +3004,9 @@ A formerly possessed individual experiences several changes. He gains 3d10 Insan
 
 “I have gained power beyond measure, yet as the years go by I begin to doubt the cost. This thing which the One Beyond now commands me to do is almost too terrible to contemplate—yet what choice do I have?”
 
-–From the journal of Kamilan Vorhess T
+–From the journal of Kamilan Vorhess
 
-hroughout the Imperium’s history, Daemons have tempted men with offers of knowledge, strength, power, and other desires. It was the whispered promises of the Ruinous Powers that seduced Horus and tore the Imperium apart in its earliest days. Though all Daemons are liars, the energies of the Warp can fulfil such promises—yet the price is high. A man who enters into a bargain with a creature of the Warp damns himself and betrays Mankind.
+Throughout the Imperium’s history, Daemons have tempted men with offers of knowledge, strength, power, and other desires. It was the whispered promises of the Ruinous Powers that seduced Horus and tore the Imperium apart in its earliest days. Though all Daemons are liars, the energies of the Warp can fulfil such promises—yet the price is high. A man who enters into a bargain with a creature of the Warp damns himself and betrays Mankind.
 
 Inquisitors and their servants are not immune to the temptations of Daemons; as individuals of power and authority, they are prime targets—particularly those affiliated with the Ordo Malleus. An Acolyte seeking to banish a Daemon might receive whispered offers from a rival creature of the Warp, or an Inquisitor desperate for ancient lore could receive dreamlike messages of how he might gain such knowledge. Such deals are Dark Pacts, and they can serve as powerful additions to a campaign.
 
@@ -3198,9 +3196,9 @@ A character who enters into a Dark Pact is forever beyond the Emperor’s Light,
 
 <!-- page 77 -->
 
-## Chapter III: Terrors from the Immaterium T
+## Chapter III: Terrors from the Immaterium
 
-he Warp both sustains and poisons the Imperium, and is a constant source of tension for all who know of the Immaterium’s true nature. The Warp is a realm utterly abhorrent to living beings and rational thought, and is the home of entities that are anathema to Mankind, foes far more ravenous than any alien and more subversive than any cult. The denizens from beyond do not seek mere enslavement or conquest—they demand souls and the utter destruction of not just humanity, but all of reality. Yet the Imperium must rely on the Warp for its continued existence, for without it there could be no practical communications or travel between the stars. To deny the use of the Warp would see the Imperium collapse into a new Dark Age from which it might never recover.
+The Warp both sustains and poisons the Imperium, and is a constant source of tension for all who know of the Immaterium’s true nature. The Warp is a realm utterly abhorrent to living beings and rational thought, and is the home of entities that are anathema to Mankind, foes far more ravenous than any alien and more subversive than any cult. The denizens from beyond do not seek mere enslavement or conquest—they demand souls and the utter destruction of not just humanity, but all of reality. Yet the Imperium must rely on the Warp for its continued existence, for without it there could be no practical communications or travel between the stars. To deny the use of the Warp would see the Imperium collapse into a new Dark Age from which it might never recover.
 
 Askellon not only shares this terrible dependence but has been forever intertwined with the Sea of Souls since before Mankind ever knew of the Warp's existence. Alien races rose here aeons ago, leaving behind only ichor-stained dust, inhuman ruins, and ancient carvings denoting the horrid powers and duplicitous gods that led to their endings. As humans arrived, their terrible actions roiled and empowered the Immaterium and its denizens to new heights among these stars, the Warp becoming ever more terrible with the passing centuries. The Pandaemonium screams with the fury of a million million betrayed souls, and Daemons stalk tainted worlds. It is a sector permeated with Chaos, and only through the actions of the Ordo Malleus can its final fate be averted.
 
@@ -3216,9 +3214,9 @@ In this chapter, Game Masters gain investigation templates for developing new ad
 
 “Mortals name it Askellon. I name it my playground, and I am evereager to play there.”
 
-–Suvfaeras, Daemon Prince of Tzeentch T
+–Suvfaeras, Daemon Prince of Tzeentch
 
-he Warp is a pure distillation of the horrible fate that awaits Mankind should Inquisitors of the Ordo Malleus and their Acolytes fail in their duties. It is an eternal realm of madness and horror made real, where insane emotions congeal into nightmare forms. Whenever it spills into reality, even the smallest of drops can serve to reinforce the horrors of the Dark Heresy setting and help set the stage for enthralling adventures in st the 41 Millennium. As such, Game Masters should strive to weave elements of the Immaterium into games, even if the focus is not fully concerning the Enemies Beyond.
+The Warp is a pure distillation of the horrible fate that awaits Mankind should Inquisitors of the Ordo Malleus and their Acolytes fail in their duties. It is an eternal realm of madness and horror made real, where insane emotions congeal into nightmare forms. Whenever it spills into reality, even the smallest of drops can serve to reinforce the horrors of the Dark Heresy setting and help set the stage for enthralling adventures in st the 41 Millennium. As such, Game Masters should strive to weave elements of the Immaterium into games, even if the focus is not fully concerning the Enemies Beyond.
 
 The worlds, void stations, and other locations within Askellon are always fitting for such themes, as the Pandaemonium is an omnipresent concern no matter where the Acolytes might be investigating. Merely travelling to a new planet could offer the Game Master an opportunity to introduce threats from the Immaterium, when a flickering Gellar field or possessed Astropath turns a routine voyage into an adventure of its own. A GM can introduce these threats in almost any setting, though, as they can emerge anywhere. Daemons might claw open the fabric of space to possess emergent psykers or as forbidden tomes are read aloud. Other Warp entities might be entrapped within ancient weapons or other arcane relics, ravenous to emerge and make up for centuries of confinement. A GM could also run a campaign originally involving cult activity or xenos rituals, only for it to evolve into themes of Warp activity and daemonic invasion in which the Acolytes must hurriedly react to combat this unexpected threat.
 
@@ -3244,9 +3242,9 @@ An investigation template is a short adventure outline that features the inhabit
 
 “Warning, approaching vessel: this planet is quarantined and has been declared perditionem in aeternum by order of the Office of the Praefectrix, the Holy Askelline Synod, and the Ordos Askelline. You are entering a nominated exclusion zone and will be fired upon by vessels of Battlefleet Askellon if you continue on your current course. Turn about, say again, turn about…Warning, approaching vessel: this planet is quarantined… “
 
-–Automated warning signal from Kul Exclusion Zone Orbital XVIII K
+–Automated warning signal from Kul Exclusion Zone Orbital XVIII
 
-ul is an arid, empty desert world, haunted by sandstorms and dust devils that skitter across its crumbling surface. The planet is covered in rough sandstone; the deserted ruins of moderately sized frontier settlements and ghost towns dot its surface unevenly, their streets empty of all save the winds and the merciless light of Kul’s white-gold star. Kul idles at the end of a winding, fading cul-de-sac Warp route that branches away from a score of uninhabited systems. In the ordinary course of events, the world would have been left to its own devices, allowed to stagnate, been forgotten. However, in light of its tragic, eldritch, and horrific history, Kul has been soberly appraised as a clear and present danger to the moral and spiritual well-being of the entire sector.
+Kul is an arid, empty desert world, haunted by sandstorms and dust devils that skitter across its crumbling surface. The planet is covered in rough sandstone; the deserted ruins of moderately sized frontier settlements and ghost towns dot its surface unevenly, their streets empty of all save the winds and the merciless light of Kul’s white-gold star. Kul idles at the end of a winding, fading cul-de-sac Warp route that branches away from a score of uninhabited systems. In the ordinary course of events, the world would have been left to its own devices, allowed to stagnate, been forgotten. However, in light of its tragic, eldritch, and horrific history, Kul has been soberly appraised as a clear and present danger to the moral and spiritual well-being of the entire sector.
 
 As such, Kul has been quarantined and blockaded, locked away from the ordinary starfarers of the region by a number of orbiting defence platforms and the attentions of a small and increasingly strained Battlefleet Cyclopia taskforce. Now, the attentions of the sector’s most opportunistic recidivists turn to the dead world like moths to a flame by persistent rumours of Warpflotsam of incalculable value. These greediest and most rapacious practitioners of the Faceless Trade thoughtlessly dice not only with their own souls but with the souls of countless others across Askellon, for the taint that settled upon and destroyed Kul may yet claim other worlds.
 
@@ -3886,9 +3884,9 @@ The wardens might also care little for stopping the drug operation—perhaps get
 
 “Your Eminence, I have recovered a most peculiar note amongst the late bishop’s effects.”
 
-–Preacher Laine, shortly before his mysterious disappearance O
+–Preacher Laine, shortly before his mysterious disappearance
 
-ften considered the most holy place in all of the Thule Sub-Sector, and one of the holiest in all of Askellon, Ossuar is home both to the Ecclesiarchy’s Sub-Sector Synod and the remains of some of the sector’s greatest saints, such as Pavonar, Genthis, and that most trusted servant of Saint Valerius, Kesal. It is a world devoted to the Cult Imperialis, a planet entirely given over to the worship of the Emperor and the adoration of Askellon’s saints. Ossuar is a shining world, where the bright sunlight glints off of stained glass and marble statuary. It has been this way since the dawn of the Imperium, yet this sacred world hides dark secrets that, if revealed, could bring damnation upon it.
+Often considered the most holy place in all of the Thule Sub-Sector, and one of the holiest in all of Askellon, Ossuar is home both to the Ecclesiarchy’s Sub-Sector Synod and the remains of some of the sector’s greatest saints, such as Pavonar, Genthis, and that most trusted servant of Saint Valerius, Kesal. It is a world devoted to the Cult Imperialis, a planet entirely given over to the worship of the Emperor and the adoration of Askellon’s saints. Ossuar is a shining world, where the bright sunlight glints off of stained glass and marble statuary. It has been this way since the dawn of the Imperium, yet this sacred world hides dark secrets that, if revealed, could bring damnation upon it.
 
 Millennia ago, it was Lord Commander Valon Cordius who decreed that Ossuar would be the final resting place for the greatest heroes to meet their end during the dark days of the Horus Heresy. The decree, so he said, was based on a vision granted by the Emperor Himself. Many decades later, Saint Cordius would be laid to rest on Ossuar. In the following centuries, the world was entrusted to the nascent Adeptus Ministorum, which turned the planet’s already considerable resources toward the task of honouring the Emperor and the earliest Askellian saints.
 
@@ -4426,9 +4424,9 @@ After the Acolytes enter this area, the monk reappears and psychically imprints 
 
 “It was madness given form, where war never ended.”
 
-–Inquisitor Ronan Borel C
+–Inquisitor Ronan Borel
 
-enturies ago, the Tuchulcha system was wiped from the star charts. Cut off from the rest of the galaxy by the rages of the Pandaemonium, the system succumbed to the ravages of the Warp, becoming forever home to the forces of the Dark Gods. Like a world trapped behind glass, Tuchulcha appears to be stuck out of time and space. Orbital factories and space stations hang in orbit above the planet, rumoured to hold the riches plundered by the Rogue Trader houses that initially funded the expeditions to the worlds beyond this system. Foolish are those who dare pluck these treasures, though. The world roils and surges as the Dark Powers battle for dominance, but they eagerly pause to toy with mortal visitors. While many consider the planet unreachable, Tuchulcha is far from that. The Warp ebbs and flows around Tuchulcha and it is often thrust back into reality, a waiting house of horrors for any who dare to land there.
+Centuries ago, the Tuchulcha system was wiped from the star charts. Cut off from the rest of the galaxy by the rages of the Pandaemonium, the system succumbed to the ravages of the Warp, becoming forever home to the forces of the Dark Gods. Like a world trapped behind glass, Tuchulcha appears to be stuck out of time and space. Orbital factories and space stations hang in orbit above the planet, rumoured to hold the riches plundered by the Rogue Trader houses that initially funded the expeditions to the worlds beyond this system. Foolish are those who dare pluck these treasures, though. The world roils and surges as the Dark Powers battle for dominance, but they eagerly pause to toy with mortal visitors. While many consider the planet unreachable, Tuchulcha is far from that. The Warp ebbs and flows around Tuchulcha and it is often thrust back into reality, a waiting house of horrors for any who dare to land there.
 
 #### Eternal Damnation
 
@@ -4640,9 +4638,9 @@ unveils his true, horrid nature. The other survivors are also revealed as mortal
 
 “Do not attempt to understand the things that emerge from that foul realm, my Sisters. It is only necessary that you hate them.”
 
-–Canoness Challant, before the Purging of Ferrom T
+–Canoness Challant, before the Purging of Ferrom
 
-he region of space that encompasses the Askellon Sector has long been tied to the Warp. This is also true of those who live under Askellian stars, a link that the Pandaemonium’s unending cry for vengeance rails against with each surge of the Great Storm. Inquisitors of the Ordo Malleus and their Acolytes have made examining any relation of this nature, especially between the founders of Askellon and the Great Storm, a priority in their work within the sector. Though there are many suspicions, there are also countless layers of secrecy. The many centuries have turned any semblance of fact into mythical lore, and the ongoing efforts of the powerful to ensure their histories remain undisturbed, such that even Inquisitors have found themselves stymied when attempting to forcefully wield their authority. Unravelling any hidden connections has thus become a silent war, fought through deceit and cunning.
+The region of space that encompasses the Askellon Sector has long been tied to the Warp. This is also true of those who live under Askellian stars, a link that the Pandaemonium’s unending cry for vengeance rails against with each surge of the Great Storm. Inquisitors of the Ordo Malleus and their Acolytes have made examining any relation of this nature, especially between the founders of Askellon and the Great Storm, a priority in their work within the sector. Though there are many suspicions, there are also countless layers of secrecy. The many centuries have turned any semblance of fact into mythical lore, and the ongoing efforts of the powerful to ensure their histories remain undisturbed, such that even Inquisitors have found themselves stymied when attempting to forcefully wield their authority. Unravelling any hidden connections has thus become a silent war, fought through deceit and cunning.
 
 Perhaps this connection began even before humanity first encountered Askellian worlds, for the Lay of Askellios relates how the original settlers braved many Warp storms and other perils after departing Terra so many millennia ago. Unseen hands seemed to raise up eldritch barricades at every turn along their journey, and many were lost to horrors for which they had no comprehension or defences. Finally, after what seemed like ages of travel, the fleets found a serene area free of storms. It was far from their projected colonisation zone, but after so long in space, its peace projected a sense of welcome that few could refuse. Those who voiced any concerns that there might have been unknown influences guiding their journey were quickly silenced— through violence where necessary.
 
@@ -4656,9 +4654,9 @@ Inquisitors of the Ordo Malleus who operate within the sector see these tales as
 
 “Can’t you see the signs? The eight failed harvests on Cel! The eight blood moons over Rund? The final Incursion is upon us, and we will all drown in blood as the Pandaemonium laughs at us!”
 
-–Suppressed testimony of the heretic Vida Obradovic O
+–Suppressed testimony of the heretic Vida Obradovic
 
-fall the Dark Gods of Chaos, Khorne stands above the rest as the most directly powerful. His will is indomitable, his rage unending, and his hunger for slaughter unceasing. Khorne desires war and death above all else and grants power to those that kill in his name, taking the skulls of their enemies as his trophies. The Blood God’s followers are unsubtle and manic, choosing direct assaults, mass killings, and even genocide as their methods of worship. This extends to Khorne’s daemonic legions, as he imbues each of his creations with the essence of his fury and a fraction of his murderous intent.
+Of all the Dark Gods of Chaos, Khorne stands above the rest as the most directly powerful. His will is indomitable, his rage unending, and his hunger for slaughter unceasing. Khorne desires war and death above all else and grants power to those that kill in his name, taking the skulls of their enemies as his trophies. The Blood God’s followers are unsubtle and manic, choosing direct assaults, mass killings, and even genocide as their methods of worship. This extends to Khorne’s daemonic legions, as he imbues each of his creations with the essence of his fury and a fraction of his murderous intent.
 
 #### The Crimson Incursions
 
@@ -5202,9 +5200,9 @@ At the apex of the ritual, the stalking Flesh Hound emerges from the Warp, eager
 
 “Humans think that they are in control of their lives, their destinies. This is a great lie, perpetrated by the Grand Architect as he shapes all that transpires throughout the galaxy.”
 
-–Archmeister Aeckelvol of the Church of the Hidden Hand T
+–Archmeister Aeckelvol of the Church of the Hidden Hand
 
-he Daemons of Tzeentch are perhaps the strangest and most varied of all the Warp's terrible denizens. As Tzeentch is the lord of magic and the shifting change inherent throughout the universe, its Daemons are ephemeral and constantly mutating, their appearance never the same. The Great Architect’s servants transmute and twist the very fabric of reality where they appear, as magic and the Warp bleed into the universe with their passing.
+The Daemons of Tzeentch are perhaps the strangest and most varied of all the Warp's terrible denizens. As Tzeentch is the lord of magic and the shifting change inherent throughout the universe, its Daemons are ephemeral and constantly mutating, their appearance never the same. The Great Architect’s servants transmute and twist the very fabric of reality where they appear, as magic and the Warp bleed into the universe with their passing.
 
 #### Schemes across Askellon
 
@@ -5686,9 +5684,9 @@ They find that all the paths they travelled on have changed, though, and Tzeentc
 
 “Hurry, my children. We have gifts to share!”
 
-–The Great Unclean One Abscessas, during the Pustulance of Hive Kallin T
+–The Great Unclean One Abscessas, during the Pustulance of Hive Kallin
 
-he Ruinous Powers each bring madness and destruction to the mortal realm in their own way, yet none delight in their work quite like Nurgle, the Plague Father. For it, destruction is not an end, but merely a new beginning—the start of the next cycle of life. For the Lord of Flies, death and decay lead to rebirth and revitalisation.
+The Ruinous Powers each bring madness and destruction to the mortal realm in their own way, yet none delight in their work quite like Nurgle, the Plague Father. For it, destruction is not an end, but merely a new beginning—the start of the next cycle of life. For the Lord of Flies, death and decay lead to rebirth and revitalisation.
 
 Nurgle’s foul minions work tirelessly to bring their master’s grand plan to fruition. From the most corpulent Great Unclean One, to the tiniest mite of a Nurgling, all do their part. They are the soldiers of his armies, the deliverers of his plagues, and the recorders of his efforts. The cycle is eternal, and the plans to keep it churning ever forward are complex, but Nurgle has faith in his work, and his minions have faith in him.
 
@@ -6038,9 +6036,9 @@ The lair is on the other side of a toxic pool of bubbling pus; at least one Acol
 
 “There, the lands of Slaanesh stretched out below it, was a Fortress of whimsies and foibles. It was an unlovely thing, stained by war and victory.”
 
-– from The Liber Malefic S
+– from The Liber Malefic
 
-laanesh is the Lord of Pleasure, the Master of Excess in All Things. Of all the Dark Gods, Slaanesh is dedicated to the pursuit of earthly gratification, of forbidden pleasure, dangerous obsession, and the overthrow of decency. Called invariably the Dark Prince and She Who Thirsts, Slaanesh is neither male nor female, but a horrifying representation of hedonistic and perverse pleasure.
+Slaanesh is the Lord of Pleasure, the Master of Excess in All Things. Of all the Dark Gods, Slaanesh is dedicated to the pursuit of earthly gratification, of forbidden pleasure, dangerous obsession, and the overthrow of decency. Called invariably the Dark Prince and She Who Thirsts, Slaanesh is neither male nor female, but a horrifying representation of hedonistic and perverse pleasure.
 
 Slaanesh was given life by the hubris of the alien Eldar, whose mighty galaxy-spanning empire spiralled into decadence many millennia ago. The Fall of the Eldar was signalled by the birth-scream of Slaanesh, a tsunami of raw emotion heralding the arrival of a new god within the Realm of Chaos. In realspace, this violent birth was accompanied by an implosion of unimaginable power that sucked hundreds of worlds into the Warp, tearing the heart from the Eldar civilisation and killing billions of its subjects at a stroke. Such was the ferocity of this Warp-storm that it tore the veil between realspace and Immaterium forever, creating a vast Warp rift that me call the Eye of Terror.
 
@@ -6518,9 +6516,9 @@ The Acolytes investigate the source of the incense, discovering that the deep va
 
 “From the ashes of mortal flesh, a champion’s shadow ascends to the gods. A thousand times a thousand lifetimes shall pass in the mortal realm before the shadow returns, but with it comes spite unmatched: mortal’s cruelty and immortal’s arrogance, mingled in one vessel. Those passed over by the shadow shall come to yearn for simple suffering.”
 
-–From the prophecies of Ssayad the Ascended T
+–From the prophecies of Ssayad the Ascended
 
-he Daemon Princes of Chaos are among the most powerful foes a servant of the Imperium can face. They hold power directly granted to them by one of the Chaos Gods, power earned after a lifetime of glorious terror wrought in the name of their patron. This section details how to use a Daemon Prince in Dark Heresy games, including role-playing tips for how a mortal mind is warped by Daemonic ascension, as well as full rules for creating customisable Daemon Prince adversaries.
+The Daemon Princes of Chaos are among the most powerful foes a servant of the Imperium can face. They hold power directly granted to them by one of the Chaos Gods, power earned after a lifetime of glorious terror wrought in the name of their patron. This section details how to use a Daemon Prince in Dark Heresy games, including role-playing tips for how a mortal mind is warped by Daemonic ascension, as well as full rules for creating customisable Daemon Prince adversaries.
 
 #### Like No Other Foe
 
@@ -6764,9 +6762,9 @@ The psy rating of a Daemon Prince with this Gift increases to 10, and it increas
 
 “What is time but a foolish barrier mortals place before themselves as a shield against the unknown? What is flesh but a binding mortals wear to hold back their truest essence? I can teach you the true secrets of the Warp, little mortal. The only price is that you allow me to do so…”
 
-–a bound Horror of Tzeentch in service to the Nine-Eyes Cult U
+–a bound Horror of Tzeentch in service to the Nine-Eyes Cult
 
-sing daemonic adversaries in Dark Heresy involves more than desperate battles, protective wards, and scourging away corruption. Including these enemies in the game’s narrative should also involve distinct goals and traits that influence their behaviour. Even if the PCs never directly encounter the Daemons outside of combat, a battle can become more meaningful if it has a framing device that sets up the stakes, such as a scheming cult's plot or a grand sacrifice set in motion. For more significant daemonic NPCs, such as the bound Daemonhost a Radical Inquisitor consults for its dark secrets, or the megalomaniacal Daemon Prince set on creating a new Daemon world, adding depth is even more essential.
+Using daemonic adversaries in Dark Heresy involves more than desperate battles, protective wards, and scourging away corruption. Including these enemies in the game’s narrative should also involve distinct goals and traits that influence their behaviour. Even if the PCs never directly encounter the Daemons outside of combat, a battle can become more meaningful if it has a framing device that sets up the stakes, such as a scheming cult's plot or a grand sacrifice set in motion. For more significant daemonic NPCs, such as the bound Daemonhost a Radical Inquisitor consults for its dark secrets, or the megalomaniacal Daemon Prince set on creating a new Daemon world, adding depth is even more essential.
 
 However, Daemons do not think like mortal beings. Daemonic minds operate to express a singular purpose, and view all things through their frame of reference, whether it is conflict, entropy, vanity, or scheming. As such, roleplaying advice on how to portray various kinds of Daemons also appears below.
 
@@ -6940,9 +6938,9 @@ Sacred Number: 6 (and multiples of 6) Effect: Characters dedicated to the Dark P
 
 “I sense them strongly now. They are all around us, watching, listening—whispering. If you knew how little stands between us and the abyss, you would fall to your knees and weep.”
 
-–Dralen Tor, Desoleum Visionant T
+–Dralen Tor, Desoleum Visionant
 
-he Warp is anathema to the physical universe. An alternate dimension of raw energy and emotion, the Immaterium always seethes and roils just beyond the veil of reality. Although the Warp is necessary for interstellar communication and travel— and therefore for the Imperium’s survival—it is also a constant threat. Those voidships that traverse the Warp and Astropaths who transmit their messages through it expose themselves to the risks of the Immaterium. The risks are manifold, for the Warp is the Realm of Chaos, and it corrupts both physically and spiritually. To glimpse the Warp is to go mad, and to touch it is to invite mutation. A flicker of a ship’s Gellar Field or a momentary lapse in a psyker’s concentration is all it takes to unleash damnation.
+The Warp is anathema to the physical universe. An alternate dimension of raw energy and emotion, the Immaterium always seethes and roils just beyond the veil of reality. Although the Warp is necessary for interstellar communication and travel— and therefore for the Imperium’s survival—it is also a constant threat. Those voidships that traverse the Warp and Astropaths who transmit their messages through it expose themselves to the risks of the Immaterium. The risks are manifold, for the Warp is the Realm of Chaos, and it corrupts both physically and spiritually. To glimpse the Warp is to go mad, and to touch it is to invite mutation. A flicker of a ship’s Gellar Field or a momentary lapse in a psyker’s concentration is all it takes to unleash damnation.
 
 Though the Warp is inimical to realspace, the two can and do overlap. Thankfully, such breaches in the Warp are usually temporary—although mere moments of exposure to the Warp can permanently change the material world, with biological material being the most susceptible. The most infamous permanent Warp intrusion is the Eye of Terror, but others, such as the Maelstrom and the Storm of the Emperor’s Wrath, also exist. Such areas of overlap cover vast areas of space, and the planets found within defy description.
 
@@ -7070,9 +7068,9 @@ To better demonstrate the horror and unnaturalness of Daemons, GMs might describ
 
 “Daemons are lies given form. To cast out the Daemon, you must only carry the Emperor’s Truth, for against it, all lies crumble.”
 
-–Inquisitor Brand I
+–Inquisitor Brand
 
-nquisitors of the Ordo Malleus and their Acolytes face the greatest threat to humanity’s existence: Chaos and the Daemons of the Warp. The Dark Gods of Chaos are the Archenemies of Mankind; the Ruinous Powers and their Daemons seek to bring the veil crashing down and undo reality as we know it, plunging the galaxy into the madness of the Warp. Although insidious heretics seek to undermine the Imperium from within and alien abominations attack from without, the Daemons of the Immaterium whisper their lies from beyond the fabric of reality. Yet, when the veil is rent asunder, Daemons invade in a great tide, slaughtering and unleashing cataclysmic destruction. Few warriors can even face such a foe without succumbing to terror and madness, and even mere knowledge of such entities is restricted. Only the Inquisitors of the Ordo Malleus and their Acolytes possess the knowledge, strength of will, and tools to stand against the Daemon.
+Inquisitors of the Ordo Malleus and their Acolytes face the greatest threat to humanity’s existence: Chaos and the Daemons of the Warp. The Dark Gods of Chaos are the Archenemies of Mankind; the Ruinous Powers and their Daemons seek to bring the veil crashing down and undo reality as we know it, plunging the galaxy into the madness of the Warp. Although insidious heretics seek to undermine the Imperium from within and alien abominations attack from without, the Daemons of the Immaterium whisper their lies from beyond the fabric of reality. Yet, when the veil is rent asunder, Daemons invade in a great tide, slaughtering and unleashing cataclysmic destruction. Few warriors can even face such a foe without succumbing to terror and madness, and even mere knowledge of such entities is restricted. Only the Inquisitors of the Ordo Malleus and their Acolytes possess the knowledge, strength of will, and tools to stand against the Daemon.
 
 #### Designing Malleus Adventures
 

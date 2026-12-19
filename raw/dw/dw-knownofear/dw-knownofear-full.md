@@ -19,9 +19,9 @@ body_font_size: 10.0
 
 ‘We are the Imperium; we are a slave to our past. Our future is bound to things that are lost to memory and legend. This is our strength, our curse and our destiny. Ask me not of the future; ask me instead what fate is written in the deeds of the dead.’
 
-–Yoren Kipraus, Cardinal of Verronus, martyred 245.M36 T
+–Yoren Kipraus, Cardinal of Verronus, martyred 245.M36
 
-his document is a brief timeline of selected events pertaining to the history of the Jericho Reach, the wider events that have shaped it and those of the Deathwatch, whose tireless vigils have held sway there. Amidst upheaval and invasion, the Deathwatch have remained. Amidst crumbling foundations of the Imperium’s might and the return of ancient foes, the Deathwatch have remained. Amidst the conquests of the Achilus Crusade and the ravages of Hive Fleet Dagon, the Deathwatch have remained.
+This document is a brief timeline of selected events pertaining to the history of the Jericho Reach, the wider events that have shaped it and those of the Deathwatch, whose tireless vigils have held sway there. Amidst upheaval and invasion, the Deathwatch have remained. Amidst crumbling foundations of the Imperium’s might and the return of ancient foes, the Deathwatch have remained. Amidst the conquests of the Achilus Crusade and the ravages of Hive Fleet Dagon, the Deathwatch have remained.
 
 #### The Pre-History of the Jericho Reach
 

@@ -1,7 +1,7 @@
 {
  "slug": "rt-edgeoftheabyss",
  "pages": 147,
- "chars": 668225,
+ "chars": 668189,
  "avg_chars": 4545,
  "empty_pages": [
   1,
@@ -13,9 +13,10 @@
  "rotated_dropped": 13323,
  "table_dropped": 127,
  "running_dropped": 143,
+ "drop_caps": 37,
  "tables_rendered": 1,
- "lig_joins": 4,
+ "lig_joins": 3,
  "dup_ratio": 0.02,
- "seconds": 9.9,
+ "seconds": 9.7,
  "error": null
 }

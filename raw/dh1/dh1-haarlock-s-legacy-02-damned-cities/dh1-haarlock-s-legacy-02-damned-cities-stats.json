@@ -1,7 +1,7 @@
 {
  "slug": "dh1-haarlock-s-legacy-02-damned-cities",
  "pages": 72,
- "chars": 277523,
+ "chars": 277507,
  "avg_chars": 3854,
  "empty_pages": [
   15,
@@ -16,9 +16,10 @@
  "rotated_dropped": 967,
  "table_dropped": 0,
  "running_dropped": 66,
+ "drop_caps": 16,
  "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0118,
- "seconds": 3.1,
+ "seconds": 3.3,
  "error": null
 }

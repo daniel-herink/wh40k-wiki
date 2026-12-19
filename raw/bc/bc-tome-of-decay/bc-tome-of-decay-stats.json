@@ -1,7 +1,7 @@
 {
  "slug": "bc-tome-of-decay",
  "pages": 145,
- "chars": 624933,
+ "chars": 624902,
  "avg_chars": 4309,
  "empty_pages": [
   1,
@@ -13,9 +13,10 @@
  "rotated_dropped": 9453,
  "table_dropped": 2242,
  "running_dropped": 138,
+ "drop_caps": 32,
  "tables_rendered": 6,
- "lig_joins": 2,
+ "lig_joins": 1,
  "dup_ratio": 0.0,
- "seconds": 8.4,
+ "seconds": 8.0,
  "error": null
 }

@@ -161,9 +161,9 @@ rule queries, or just to pass on greetings, visit us online at
 
 “I stand now before you as a blessing from the God-Emperor. You have prayed to Him on Terra, and He has rewarded your faith with our arrival.”
 
-–Palatine Rosatia to the gathered nobles of Hive Perascus Y
+–Palatine Rosatia to the gathered nobles of Hive Perascus
 
-ou hold in your hands a companion to both the Blood of Martyrs and Ascension supplements for Dark Heresy. This booklet introduces a new Ascended Career specifically for Adepta Sororitas characters: the Palatine. This document begins with Transition Packages that take an Adepta Sororitas character into her Ascended Career.
+You hold in your hands a companion to both the Blood of Martyrs and Ascension supplements for Dark Heresy. This booklet introduces a new Ascended Career specifically for Adepta Sororitas characters: the Palatine. This document begins with Transition Packages that take an Adepta Sororitas character into her Ascended Career.
 
 As described in Ascension, it is important to note that the responsibilities and duties of a Throne Agent are commensurate with the power and authority she wields. Palatines are figures of passionate faith and objects of respect from much of the Adeptus Terra, with access to great resources within the Orders of the Adepta Sororitas. Many Palatines spend their entire lives serving alongside the Sisters of their Order, but there are some Palatines who work side-by-side with an Inquisitor in the course of his duties.
 
@@ -267,9 +267,9 @@ Faith Talents: Wrath of the Righteous, Hand of the Emperor, Divine Guidance, Div
 
 “Though doubts assail you, though the storms of war engulf you, though all your past certainties be proved empty lies, take strength and fear not. The Emperor is with us! Against Him, no army shall stand, no xenos shall endure, and no heresy shall go unpunished. Fear not, because we stand with you—His daughters of cleansing fire and unyielding adamant, the bearers of His sacred wrath!”
 
-–Canoness Vail’s Sermon Extremis, Second Siege of Vaxanide T
+–Canoness Vail’s Sermon Extremis, Second Siege of Vaxanide
 
-he Adepta Sororitas are the elite forces of the Ecclesiarchy, dispensing both the Emperor’s Vengeance to His foes and mercy to His subjects. When there is a need for new leadership in an Order, a battle-tested yet well-grounded Sororitas Sister will often be charged with the foundation of a Mission or to lead her fellow Sisters into conflict. These Palatines wield considerable influence and often work side by side with Inquisitors and Imperial Generals to defend humanity it its darkest hours.
+The Adepta Sororitas are the elite forces of the Ecclesiarchy, dispensing both the Emperor’s Vengeance to His foes and mercy to His subjects. When there is a need for new leadership in an Order, a battle-tested yet well-grounded Sororitas Sister will often be charged with the foundation of a Mission or to lead her fellow Sisters into conflict. These Palatines wield considerable influence and often work side by side with Inquisitors and Imperial Generals to defend humanity it its darkest hours.
 
 Though well-versed in scripture, the saints, and the daily devotions, the Palatine’s purpose is to lead her fellow Adepta Sororitas. Many Palatines remain predominantly militant and train both themselves and those in their charge as such.
 
@@ -389,9 +389,9 @@ The Throne Agent can call upon the Power of Faith when things look bleakest and 
 
 “That which looks away from the God-Emperor’s light shall earn the illumination of my Flame.”
 
-—Seraphim Belinara T
+—Seraphim Belinara
 
-he following weapons and armour are scarce in the Calixis Sector and are often available only to Throne Agents or Acolytes of exceptional skill.
+The following weapons and armour are scarce in the Calixis Sector and are often available only to Throne Agents or Acolytes of exceptional skill.
 
 ## Armour
 

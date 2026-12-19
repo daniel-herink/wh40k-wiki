@@ -153,9 +153,9 @@ Introduction
 
 –General Frederique Constantine, commander of
 
-the Severan forces aboard the Lycurgos Star Fort N
+the Severan forces aboard the Lycurgos Star Fort
 
-o Surrender is an extended, three-chapter adventure for Only War. Through the course of the scenarios within, the characters face situations, locales, and personalities their training could never have prepared them for. The entirety of this adventure centres around the Lycurgos star fort, a titanic orbital fortress used by the Severan Dominate in their war of secession from the Imperium of Man. This setting provides the Imperial Guard with unique challenges as they attempt to reclaim the ancient battle station.
+No Surrender is an extended, three-chapter adventure for Only War. Through the course of the scenarios within, the characters face situations, locales, and personalities their training could never have prepared them for. The entirety of this adventure centres around the Lycurgos star fort, a titanic orbital fortress used by the Severan Dominate in their war of secession from the Imperium of Man. This setting provides the Imperial Guard with unique challenges as they attempt to reclaim the ancient battle station.
 
 The circumstances change, however, when the Imperial Guard and the forces of the Severan Dominate find that they are no longer the greatest threat to one another aboard the star fort. A terror from the last days of the Horus Heresy, a Chaos Space Marine Warpsmith, is loose in the twisting corridors of the Lycurgos and seeks to twist the archaic fortress to his own ends.
 
@@ -191,9 +191,9 @@ To their horror, the Player Characters discover that the corruption runs much de
 
 “There can be no glory in the absence of the Emperor.”
 
-–Commissar Horace Barrgraves O
+–Commissar Horace Barrgraves
 
-riginally named Helena II, Warzone Epsilon was a moderately colonised world in the Periphery Sub- Sector. Initially discovered by St. Drusus during the Angevin Crusade, it remained largely forgotten for several centuries. During a period of Calixis expansionism in late M40, Helena II was colonised at the same time as several other highly regarded worlds within the Periphery. Administratum projections gave the colonisation effort a high probability of success due to its amenable agricultural conditions. Consequently, the Administratum sent a large initial wave of colonists. Additional supplies and the protection offered by a small Imperial Navy presence enabled the colonists to transform Helena II into a thriving agri-world in a remarkably short period of time.
+Originally named Helena II, Warzone Epsilon was a moderately colonised world in the Periphery Sub- Sector. Initially discovered by St. Drusus during the Angevin Crusade, it remained largely forgotten for several centuries. During a period of Calixis expansionism in late M40, Helena II was colonised at the same time as several other highly regarded worlds within the Periphery. Administratum projections gave the colonisation effort a high probability of success due to its amenable agricultural conditions. Consequently, the Administratum sent a large initial wave of colonists. Additional supplies and the protection offered by a small Imperial Navy presence enabled the colonists to transform Helena II into a thriving agri-world in a remarkably short period of time.
 
 Over the course of just a few centuries, the planet’s harvests began to provide adequate supplies for several of the Periphery’s worlds. Some even dared to hope that it could eventually become
 
@@ -261,9 +261,9 @@ This combination increased the value of the asset in Imperial eyes as well. Disr
 
 ## The Lycurgos
 
-## Star Fort I
+## Star Fort
 
-n the waning days of the Angevin Crusade, there were, at times, more Imperial assets available than ideal systems for continued expansion. On some occasions, the fleet was badly dispersed and some groups became uncertain about the prioritisation of remaining targets. The repeated successes enjoyed by St. Drusus and communications breakdowns led to situations where fleets arrived in systems that had already been conquered. At other times, poor strategic estimates sent entire armies to worlds that were later deprioritised.
+In the waning days of the Angevin Crusade, there were, at times, more Imperial assets available than ideal systems for continued expansion. On some occasions, the fleet was badly dispersed and some groups became uncertain about the prioritisation of remaining targets. The repeated successes enjoyed by St. Drusus and communications breakdowns led to situations where fleets arrived in systems that had already been conquered. At other times, poor strategic estimates sent entire armies to worlds that were later deprioritised.
 
 Some of the advance craft remained dutifully in these systems until they met with disaster, or were lost due to insufficient supplies as they waited patiently for contact from the fleet. Others returned to their launch site, where they were executed for treason for daring to abandon their assigned posts. The Lycurgos star fort is one example of a station that remained in the unexplored regions of the Periphery, waiting patiently for the advance of a crusade that had already ended. Dozens of Imperial Navy vessels had towed the enormous Ramilles-class star fort to the Helena II system, with the expectation that the crusade would eventually make use of it. Early plans intended for the system to be a critical junction for the next step in the crusade’s expansion.
 
@@ -405,9 +405,9 @@ If the Void Shrikes, the accompanying regiment, and the Imperial Navy successful
 
 “The men of distant Terra do not know us or care about us. We fight because they would destroy our world on a whim without recompense if it could satisfy the least of their desires.”
 
-–General Frederique Constantine C
+–General Frederique Constantine
 
-ontrol of Warzone Epsilon has been a conflict involving only humans—albeit millions of humans. The forces of the Severan Dominate continue to contest the system against soldiers who remain loyal to the Imperium of Man. The Orks, so active in other portions of the Spinward Front, have not yet penetrated this system. Duke Severus never brought his Dark Eldar allies to the world, as he could ill-afford to risk its bounty. To the outside observer, this has made the battle a veritable mirror’s image of similarly armed and equipped forces assaulting one another with comparable tactics. Both sides have a strategic background grounded in the ancient traditions of the Imperium of Man. They recognise the approaches that their opponents take, and they recognise the counter moves as well. The war has had few surprises, as each side brings to bear equipment and tactics that the opponent expected.
+Control of Warzone Epsilon has been a conflict involving only humans—albeit millions of humans. The forces of the Severan Dominate continue to contest the system against soldiers who remain loyal to the Imperium of Man. The Orks, so active in other portions of the Spinward Front, have not yet penetrated this system. Duke Severus never brought his Dark Eldar allies to the world, as he could ill-afford to risk its bounty. To the outside observer, this has made the battle a veritable mirror’s image of similarly armed and equipped forces assaulting one another with comparable tactics. Both sides have a strategic background grounded in the ancient traditions of the Imperium of Man. They recognise the approaches that their opponents take, and they recognise the counter moves as well. The war has had few surprises, as each side brings to bear equipment and tactics that the opponent expected.
 
 ## THE SEVERAN DOMINATE
 
@@ -627,9 +627,9 @@ Since their first engagement against Severan Dominate forces, the Void Shrikes h
 
 “We have come to retake what belongs to the Emperor from those who dared to turn against him. Know that you serve a just and divine cause. Your faith in Him shall shield you from any attack.”
 
-–Preacher Wyatt Dreeble W
+–Preacher Wyatt Dreeble
 
-arzone Epsilon is a critical lynchpin in the effort to retake the Spinward Front from the Severan Dominate. Without its resources, the traitors are likely to crumble before the Imperial forces. Key to their presence within the system is the incredible power contained within Lycurgos, a Ramilles-class star fort. To date, it has prevented the Imperial Guard from landing a sufficiently large force upon Helena II in order to retake the agri-world. The commanders of the Spinward Front recognised the necessity of securing the station prior to attempting another landing. They have committed a substantial task force of Imperial Navy vessels and Imperial Guard companies so that the station may be captured and restored as an Imperial fortification.
+Warzone Epsilon is a critical lynchpin in the effort to retake the Spinward Front from the Severan Dominate. Without its resources, the traitors are likely to crumble before the Imperial forces. Key to their presence within the system is the incredible power contained within Lycurgos, a Ramilles-class star fort. To date, it has prevented the Imperial Guard from landing a sufficiently large force upon Helena II in order to retake the agri-world. The commanders of the Spinward Front recognised the necessity of securing the station prior to attempting another landing. They have committed a substantial task force of Imperial Navy vessels and Imperial Guard companies so that the station may be captured and restored as an Imperial fortification.
 
 The Player Characters and their unit are members of this task force. The High Command of the Imperial forces in the Spinward Front is using them to supplement a sizeable company of Vostroyan Void Shrikes, who specialise in securing void-based targets. Their intended role is to work with the Vostroyan regiment, reinforcing them in whatever means they can. At various points in this adventure, the allied regiment is certain to take significant levels of casualties. When that occurs, the Player Characters’ regiment is expected to expand their role in the capture of the star fort.
 
@@ -661,9 +661,9 @@ Because of the sheer scale of the star fort, it is very possible for characters 
 
 “A Guardsman must be ready to engage any foe at any time in any environment at the whim of the Emperor. Preparedness is not something that happens before a mission. It is the core of service.”
 
-–Major Kreed Jaarkus, The Maccabian Janissaries 1322nd T
+–Major Kreed Jaarkus, The Maccabian Janissaries 1322nd
 
-he Player Characters begin the adventure aboard an Imperial Navy cruiser—Vox Belli. Their regiment has been reassigned to a new front, and all members of their company are aboard this enormous vessel. This includes the soldiers, officers, and support personnel. Their vehicles, wargear, and personal effects are also on board. Over the weeks that they have spent travelling through the Warp, portions of the cruiser have been transformed into a training camp. Barracks were constructed within one of the cargo bays when they arrived. Other portions were reconfigured into training fields and firing ranges. If their regiment makes extensive use of vehicles, a depot has been established so that the characters can periodically visit those for training purposes.
+The Player Characters begin the adventure aboard an Imperial Navy cruiser—Vox Belli. Their regiment has been reassigned to a new front, and all members of their company are aboard this enormous vessel. This includes the soldiers, officers, and support personnel. Their vehicles, wargear, and personal effects are also on board. Over the weeks that they have spent travelling through the Warp, portions of the cruiser have been transformed into a training camp. Barracks were constructed within one of the cargo bays when they arrived. Other portions were reconfigured into training fields and firing ranges. If their regiment makes extensive use of vehicles, a depot has been established so that the characters can periodically visit those for training purposes.
 
 To date, the company’s officers have not revealed any information about the upcoming assignment. This is, in part, because the nature of the next assignment has yet been revealed to these officers. An enormous cargo bay has been sealed
 
@@ -991,9 +991,9 @@ A competent young officer, Jorgens is far more devoted to the letter of the rule
 
 “Show the enemy no mercy, but know that if thou art overcome, the Emperor shalt remember thy sacrifice.”
 
-–Confessor Wyatt Dreeble T
+–Confessor Wyatt Dreeble
 
-hroughout this scene, the Guardsmen must cooperate with the Void Shrikes to overcome the Severan Dominate resistance in the docking arm where they have landed. The Void Shrikes had already established a minimal beachhead at the time the allied forces arrived. The additional support makes it possible for the combined units to overcome the resistance. Matters become far more complicated when Vox Belli’s plasma engines detonate adjacent to the station. The massive blast seriously damages the docking arm. The existing beachhead begins to crumple and vent atmosphere, forcing the Guardsmen to advance deeper into the station.
+Throughout this scene, the Guardsmen must cooperate with the Void Shrikes to overcome the Severan Dominate resistance in the docking arm where they have landed. The Void Shrikes had already established a minimal beachhead at the time the allied forces arrived. The additional support makes it possible for the combined units to overcome the resistance. Matters become far more complicated when Vox Belli’s plasma engines detonate adjacent to the station. The massive blast seriously damages the docking arm. The existing beachhead begins to crumple and vent atmosphere, forcing the Guardsmen to advance deeper into the station.
 
 ## FIRST IMPRESSIONS
 
@@ -1219,9 +1219,9 @@ that, he has seized command of the survivors, and through force of will assemble
 
 “The star fort’s gunners have all the skill of servitors. If we pilot into the landing bay at full acceleration, we can evade their defensive fire.”
 
-–Captain Seona Devvae, Imperial Navy pilot T
+–Captain Seona Devvae, Imperial Navy pilot
 
-he Imperial Guard have penetrated the station, but the docking bay arm is effectively destroyed. There is no way to land reinforcements through it. For the company’s mission to be considered a success, they must secure a different docking bay arm. This scene focuses on the battle around the perimeter of the star fort and down another arm. In the Player Characters’ favour, the defenders are prepared to fight attackers coming from the other direction. In spite of this, the Guardsmen are incredibly outnumbered.
+The Imperial Guard have penetrated the station, but the docking bay arm is effectively destroyed. There is no way to land reinforcements through it. For the company’s mission to be considered a success, they must secure a different docking bay arm. This scene focuses on the battle around the perimeter of the star fort and down another arm. In the Player Characters’ favour, the defenders are prepared to fight attackers coming from the other direction. In spite of this, the Guardsmen are incredibly outnumbered.
 
 Further, there can be no failure in this mission. The characters are functionally trapped within the star fort, as the Imperial Navy has no way to send shuttles to evacuate them. If they hope to survive, they must capture a bay and eliminate its defences, so that reinforcements can arrive. Only then can they hope to live long enough to secure the star fort for Imperial forces.
 
@@ -1423,9 +1423,9 @@ There are ample tasks to assign at this stage and many command decisions to make
 
 “Do not bandy words with the traitor. For, in hearing, you risk opening your mind to his perversions. Heed only the words of the Emperor and his servants.”
 
-–Commissar Bernadine Tophinke T
+–Commissar Bernadine Tophinke
 
-his scene covers a brief, but intensely focused period of time. Imperial forces have seized control of one of the star fort’s docking arms. They can use that secure location to land additional forces, without those units having to come under fire from the massive weapons of Lycurgos. Those units could be enough to finally turn the tide, letting the Imperium eliminate the secessionist threat on the station. A clear victory here could be enough to turn the tide against the Severan Dominate throughout the Spinward Front, for the loss of the star fort could cause the planet below to fall. Without those resources, a downward spiral towards doom seems inevitable.
+This scene covers a brief, but intensely focused period of time. Imperial forces have seized control of one of the star fort’s docking arms. They can use that secure location to land additional forces, without those units having to come under fire from the massive weapons of Lycurgos. Those units could be enough to finally turn the tide, letting the Imperium eliminate the secessionist threat on the station. A clear victory here could be enough to turn the tide against the Severan Dominate throughout the Spinward Front, for the loss of the star fort could cause the planet below to fall. Without those resources, a downward spiral towards doom seems inevitable.
 
 The secessionists recognise the danger they face, and realise that they must recapture those weapons at all cost. By rallying their reserves throughout the station, they launch an all out assault to cleanse the docking bay arm, and retake its weapons. If they can regain control of the ordnance in time, these could be used to substantially thin the incoming Imperial Navy shuttles. Additional forces could then be scrambled to hold off those who managed to land.
 
@@ -1585,9 +1585,9 @@ The lieutenant is anxious to incorporate the Void Shrikes and their unusual tech
 
 “The foes of the Imperium are legion, but so too are the Emperor’s adherents. Those who persevere in their faith shall ever receive succour from Him and His followers.”
 
-–Chaplain Vladislaw Bingham, Vostroyan 12th Regiment I
+–Chaplain Vladislaw Bingham, Vostroyan 12th Regiment
 
-f the Guardsmen have succeeded in repelling the Severan Dominate attacks, then the Imperial reserves eventually manage to dock with the external hatches present in the docking arm. The total number of soldiers and equipment that arrives is based upon the overall size of the Player Characters’ regiment. This should include at least one additional company, but it could easily include several. The key factor is that the number of units that arrive in this wave increases the total number of Imperial forces upon the station substantially.
+If the Guardsmen have succeeded in repelling the Severan Dominate attacks, then the Imperial reserves eventually manage to dock with the external hatches present in the docking arm. The total number of soldiers and equipment that arrives is based upon the overall size of the Player Characters’ regiment. This should include at least one additional company, but it could easily include several. The key factor is that the number of units that arrive in this wave increases the total number of Imperial forces upon the station substantially.
 
 The arrival of the reserves offers a brief respite for the Guardsmen. They have successfully completed their assigned mission to secure a landing zone. This does not complete their overall assignment within the theatre of war, but it does at least present them an opportunity to resupply. If the characters have a leadership role—or if they were forced into one because of casualties—their superior officers will need to debrief them. Reports must be filed, mission assignment gear must be returned and performance evaluations for exceptional courage or wanton cowardice may be necessary.
 
@@ -1721,9 +1721,9 @@ If the Player Characters deliberately focused on rescuing supplies from either V
 
 “There are no minor sins. The slightest deviation from the Imperial Creed leads to eternity spent outside the Emperor’s grace and light. Keep your minds as narrow as the path ahead.”
 
-–Preacher Wyatt Dreeble T
+–Preacher Wyatt Dreeble
 
-hrough the course of this chapter, the Imperial Guard begins to appreciate the true majesty of Lycurgos. Its construction incorporates long lost archeotech, making it a shrine to mysteries over which humanity once ruled. Both the Severan Dominate and Imperial forces recognise the tremendous value contained in these wonders, and strive to control it. Yet, as the battles continue, a terrible threat is revealed to lurk within the star fort. A servant of the Ruinous Powers has escaped imprisonment, and the unholy forces it serves have turned their dark vision upon the station, sealing its fate.
+Through the course of this chapter, the Imperial Guard begins to appreciate the true majesty of Lycurgos. Its construction incorporates long lost archeotech, making it a shrine to mysteries over which humanity once ruled. Both the Severan Dominate and Imperial forces recognise the tremendous value contained in these wonders, and strive to control it. Yet, as the battles continue, a terrible threat is revealed to lurk within the star fort. A servant of the Ruinous Powers has escaped imprisonment, and the unholy forces it serves have turned their dark vision upon the station, sealing its fate.
 
 In Chapter I, the Player Characters’ company managed to secure a landing zone upon the star fort. This later led to the arrival of the remaining soldiers in the regiment. This was a monumental feat, as the odds were stacked against the Imperial Guard. Of course, their success required the sacrifice of an ancient and massive Imperial Navy cruiser, along with the deaths of almost all on board.
 
@@ -1735,9 +1735,9 @@ The Imperial Guard doubtless found the challenge of gaining a foothold on the Ly
 
 “The traitors’ souls burn with the dark fury of their heretical overlords. Let your faith outshine their unjust ire, so that you can easily overcome their treachery.”
 
-–Commissar Horace Barrgraves T
+–Commissar Horace Barrgraves
 
-he Imperial Guard holds only a small portion of the massive star fort. The docking arm offers them a base of operations and the capacity to land additional supporting forces. As both of these elements are crucial for continued success, the Imperial forces must be careful to properly secure it before they expand their hold. This is partly completed in the early stages, as the regiment establishes additional fortifications and watch schedules. Those are only temporary measures. A longer-term solution requires the regiment to expand the scope of its construction and security.
+The Imperial Guard holds only a small portion of the massive star fort. The docking arm offers them a base of operations and the capacity to land additional supporting forces. As both of these elements are crucial for continued success, the Imperial forces must be careful to properly secure it before they expand their hold. This is partly completed in the early stages, as the regiment establishes additional fortifications and watch schedules. Those are only temporary measures. A longer-term solution requires the regiment to expand the scope of its construction and security.
 
 Two key aspects to this approach are reinforcing the arm’s physical security as well as making certain that it is capable of surviving—at least briefly—without the support of the remaining portion of Lycurgos. Adepts of the Machine Cult have devoted all of their current efforts to accomplishing this. The first stage is to bring in a powerful plasma generator and an atmospheric processing unit. These two enormous machines are intended to keep the atmosphere breathable, and the gravity and light within the arm functional. The devices remain aboard an Imperial cruiser, as they need a secure escort to reach the star fort. Upon arrival, extraordinary measures may be necessary to break down the huge machines so that they can pass through an airlock.
 
@@ -2021,9 +2021,9 @@ An officer of the Severan Dominate, the lieutenant is the leader of the forces t
 
 “Kill them all! Purge the heresy. If they deserve mercy, the Emperor can grant it in the afterlife.”
 
-–Sergeant Mikhail Nodens O
+–Sergeant Mikhail Nodens
 
-nce regimental command feels that the docking arm is reasonably secure, then the time of consolidation is completed, and the next stage in the invasion effort must begin. The regiment must begin the process of cleansing the secessionist presence from the star fort. As with the capture of the docking arm, they must be conservative in their violence. While they cannot allow the traitors to live, they must at least attempt to preserve the station. The Imperial forces recognise the incredible value inherent in the station.
+Once regimental command feels that the docking arm is reasonably secure, then the time of consolidation is completed, and the next stage in the invasion effort must begin. The regiment must begin the process of cleansing the secessionist presence from the star fort. As with the capture of the docking arm, they must be conservative in their violence. While they cannot allow the traitors to live, they must at least attempt to preserve the station. The Imperial forces recognise the incredible value inherent in the station.
 
 This section focuses on several different strategies that the regiment invokes in their effort to secure the station. Ultimate success requires a concerted effort that combines a range of tactical approach. For some of the challenges, direct assaults are the only possible solution. In other instances, covert actions taken from deep behind enemy lines can be a better tactic. Given the vast scale of the station and the sheer number of decks and interconnecting passages, the front lines of the conflict can become incredibly blurred. At times, squads may discover that they are functioning deep behind enemy lines only after they have attempted to re-establish contact with their superior officers. Similarly, a steady advance can be easily compromised if forces emerging from a previously unidentified maintenance passage cut off an advancing platoon.
 
@@ -2379,9 +2379,9 @@ Many of the scouting missions involve a close interaction with members of the Vo
 
 “Heresy is a hydra with ten thousand heads. Cutting off one is never enough to truly slay a beast that would turn from the Imperium of Man.”
 
-–Commissar Horace Barrgraves I
+–Commissar Horace Barrgraves
 
-ntelligence has confirmed that General Frederique Constantine remains aboard Lycurgos. If the Imperial Guard could successfully eliminate or even capture him, it could play a major turning point in the war for control of Warzone Epsilon. As the overall commander of all Severan Dominate forces in the system, he is extremely familiar with all of the enemy’s resources and their overall disposition. Even if he refuses to surrender that information, his loss could certainly disrupt all of the secessionists’ plans and strategies.
+Intelligence has confirmed that General Frederique Constantine remains aboard Lycurgos. If the Imperial Guard could successfully eliminate or even capture him, it could play a major turning point in the war for control of Warzone Epsilon. As the overall commander of all Severan Dominate forces in the system, he is extremely familiar with all of the enemy’s resources and their overall disposition. Even if he refuses to surrender that information, his loss could certainly disrupt all of the secessionists’ plans and strategies.
 
 Beyond the Lycurgos, the Severan Dominate have only limited orbital assets in the system. The Imperial Navy vessels currently have a significant upper hand. Imperial Navy command has committed several vessels and their wings of attack craft to establish a blockade against the star fort. While this is likely to have a significant cost in terms of both personnel and starships, the hope is that a quick strike could substantially decrease the time required to gain control of the star fort and the system. Currently, any craft that leave Lycurgos must pass through a hastily assembled embargo. Analysts for both the Imperial Navy and the Imperial Guard agree that the general is unlikely to personally risk travel through the embargoed regions. The Imperial forces aboard the star fort must now attempt to capture the general before he can bring in reinforcements from elsewhere.
 
@@ -2711,9 +2711,9 @@ If the Game Master is offering experience rewards at the completion of each chap
 
 “They sense our presence and seek us out. Beware their arrival! If they breach the barrier, there can be no future.”
 
-–Astropath Joachim Geordania, upon reaching the Warzone Epsilon System W
+–Astropath Joachim Geordania, upon reaching the Warzone Epsilon System
 
-arzone Epsilon has a new foe, and its arrival presents an unexpected threat to all who dwell within the Helena system. The forces on both the planet and the star fort were ill prepared for the arrival of the agents of Chaos. All of their defences were focused upon fending off the Imperium. To be caught so unawares and unprepared would, were the defenders still loyal to the Imperium, be tantamount to treason. As matters stand, their resources have been stretched so thinly that the crime is understandable, if not forgivable. Of course, the very fact that Severan Dominate high command allowed a Chaos Space Marine to live, with the intention of possibly finding an ally, is a damning act. If they were not already guilty of the heinous crime of secession, the fools would have consigned their souls to an eternity of torment.
+Warzone Epsilon has a new foe, and its arrival presents an unexpected threat to all who dwell within the Helena system. The forces on both the planet and the star fort were ill prepared for the arrival of the agents of Chaos. All of their defences were focused upon fending off the Imperium. To be caught so unawares and unprepared would, were the defenders still loyal to the Imperium, be tantamount to treason. As matters stand, their resources have been stretched so thinly that the crime is understandable, if not forgivable. Of course, the very fact that Severan Dominate high command allowed a Chaos Space Marine to live, with the intention of possibly finding an ally, is a damning act. If they were not already guilty of the heinous crime of secession, the fools would have consigned their souls to an eternity of torment.
 
 From the perspective of the Imperial Guard, the Chaos presence is simply another challenge to overcome. Those who lead the Imperial war effort in the Spinward Front seldom differentiate between the traitors who have devoted their souls to the Ruinous Powers and those who have allied with Duke Severus. Any who would turn from the Imperium have also turned away from the eternal light of the Emperor. This is but the first step on the path towards an allegiance to the entities of the Warp. All such traitors can only be considered enemies of Humanity, and they must be brought to justice.
 
@@ -2739,9 +2739,9 @@ Warpsmith and his minions pose a much more immediate threat. Through his heresie
 
 “We serve the Emperor by the instruction of those who know His will. They tell us how and what we should think. It is not your place to attempt to understand or think for yourself.”
 
-–Commissar Horace Barrgraves T
+–Commissar Horace Barrgraves
 
-he Warpsmith’s machinations have caused countless problems throughout Lycurgos. Many of these threaten the overall stability of the facility, leaving sections without power and lighting, while exposing others to entities that have been summoned forth from the Warp. A less immediate danger poses a significant complication for the Guardsmen as the act begins.
+The Warpsmith’s machinations have caused countless problems throughout Lycurgos. Many of these threaten the overall stability of the facility, leaving sections without power and lighting, while exposing others to entities that have been summoned forth from the Warp. A less immediate danger poses a significant complication for the Guardsmen as the act begins.
 
 The corruption sown throughout the facility has substantially contaminated the star fort’s internal communication systems. Its laud-hailers, which typically conveyed messages of the Emperor’s guidance, now emit strange gurgling noises, random shrieks, and forecasts of certain doom. None of the controls for these systems respond to any efforts, as they have been tainted to respond only to the Warpsmith and his followers.
 
@@ -2947,9 +2947,9 @@ former leader, the commander is certain that the effort to conquer the planet co
 
 “The stench of blasphemy is often cloaked by the false justifications of preservation, emancipation, or elucidation. Beware these sins, lest ye tread the path to damnation.”
 
-–Missionary Sarama Vitz A
+–Missionary Sarama Vitz
 
-s the Guardsmen who successfully reached the command deck and captured General Constantine, the Player Characters are some of the most knowledgeable Imperial Guard soldiers on the star fort. Not only have they spoken with the former leader of the enemy, they have also seen the facility used to control Lycurgos and encountered a number of the Chaos forces now active. Depending upon their actions at the command deck, they could have recovered the station’s schematics. Alternatively, they could have obtained this information—potentially along with the Severan Dominant force disposition and intended assignments—from the general.
+As the Guardsmen who successfully reached the command deck and captured General Constantine, the Player Characters are some of the most knowledgeable Imperial Guard soldiers on the star fort. Not only have they spoken with the former leader of the enemy, they have also seen the facility used to control Lycurgos and encountered a number of the Chaos forces now active. Depending upon their actions at the command deck, they could have recovered the station’s schematics. Alternatively, they could have obtained this information—potentially along with the Severan Dominant force disposition and intended assignments—from the general.
 
 This degree of familiarity makes them prime candidates to lead the actions against the Warpsmith and his forces. Evidence obtained from the General, his surviving officers, and even a few cultists who could be questioned are all in agreement about the Chaos Space Marine’s current location. He has seized control of the station’s enginarium. Located within the star fort’s central core, deep in its bowels, this facility controls nearly all of the facility’s systems. From this location, the Warpsmith can use his blasphemous knowledge to further his control over Lycurgos, turning its mechanical systems against any who would dare to oppose him.
 
@@ -3191,9 +3191,9 @@ Conversely, if the unit seems undaunted by the numbers of Daemon Engines, Game M
 
 <!-- page 105 -->
 
-## The Enginarium B
+## The Enginarium
 
-y the time the Guardsmen have fought their way to the enginarium, their company has most likely suffered serious losses. As the remaining Daemon Engines continue to circle the corridor outside of its entrance, they are likely to rush towards whatever protection the enginarium might offer from the remaining mechanical horrors. With the mounting casualties, if they are to still have enough surviving squads to overcome the Warpsmith, they must be prepared to act swiftly. Depending upon the amount of time since the beginning of this act, his ritual could be nearing completion (see Table 3–1: Warpsmith’s Timeline on page 92). If they are to prevent its fulfilment they must act quickly. If they have disastrously taken too long, then they must enter the enginarium in the hopes of finding some means to undo the foul act that the Chaos Space Marine has wrought.
+By the time the Guardsmen have fought their way to the enginarium, their company has most likely suffered serious losses. As the remaining Daemon Engines continue to circle the corridor outside of its entrance, they are likely to rush towards whatever protection the enginarium might offer from the remaining mechanical horrors. With the mounting casualties, if they are to still have enough surviving squads to overcome the Warpsmith, they must be prepared to act swiftly. Depending upon the amount of time since the beginning of this act, his ritual could be nearing completion (see Table 3–1: Warpsmith’s Timeline on page 92). If they are to prevent its fulfilment they must act quickly. If they have disastrously taken too long, then they must enter the enginarium in the hopes of finding some means to undo the foul act that the Chaos Space Marine has wrought.
 
 The entrance to the enginarium is free from any hindrances to passage. The single entrance is an enormous door more than ten metres in width, which that can recess more than twenty metres into the ceiling. A five-metre ramp slopes up a metre from the deck of the corridor to the slightly elevated lower deck level of the enginarium. A hatch is set within the larger enginarium door, designed for the passage of a single soldier. Opening the larger door requires activation from a signal located only within the gauntlet of the Warpsmith. Overriding this requires a character to take ten minutes and succeed at a Hard (–20) Tech-Use Test to open the massive door. Doing so, of course, alerts anyone inside, as the door is massive and moves loudly. The smaller hatch set within it is not locked, trapped, or further guarded. The Warpsmith is comfortable with the security measures he has already taken. He trusts that his agents should be adequate to repel any attack. Consequently, he sees no reason to impede his own passage in or out of the chamber with any further security. This is simply an act of convenience, for which the Guardsmen may be grateful. The larger door, however, is only needed when Daemon Engines, or large
 
@@ -3461,9 +3461,9 @@ Focused upon his dark ritual, the Chaos Space Marine believes that his victory o
 
 “It is not your place to decide the price of your life. That is the privilege of your commanding officer, given him by the Emperor himself. Know, however, that the lives of the enemies you face are worth less than the ammunition you expend to slay them.”
 
-–Commissar Horace Barrgraves M
+–Commissar Horace Barrgraves
 
-any of the units that had moved to support the Player Characters’ company during their advance were destroyed in the process. The ones who have survived have all fled, either at the directive of regimental command or on their own initiative. Consequently, when the company begins its trek back towards the docking area—or any other location—they must do so without that support. This scene presents several different options for escape, considering a few of the possible different scenarios.
+Many of the units that had moved to support the Player Characters’ company during their advance were destroyed in the process. The ones who have survived have all fled, either at the directive of regimental command or on their own initiative. Consequently, when the company begins its trek back towards the docking area—or any other location—they must do so without that support. This scene presents several different options for escape, considering a few of the possible different scenarios.
 
 The most dramatic option is if the Guardsmen have already begun a process that can only end with the complete annihilation of Lycurgos. In this case, the soldiers have thirty minutes to flee the star fort. Simply reaching the enginarium from the docking arm required hours of travel. Reversing that entire trip in the allocated time is almost certainly impossible. This requires the unit to find an alternative means of escape if they hope to survive.
 
@@ -3621,9 +3621,9 @@ The battle for Lycurgos was hard fought, with serious losses suffered by both si
 
 “I hate fighting on a star vessel. I can never shake the feeling that I’m in the guts of some huge metal creature.”
 
-–Corporal Janhuss T
+–Corporal Janhuss
 
-his Appendix details the Non-Player Characters whom the Guardsmen encounter and interact with during the course of No Surrender. Throughout the events of the adventure, players encounter numerous NPCs, from the skilful Void Shrikes to the deluded servants of the Ruinous Powers. Most NPCs play only a minor role in the adventure, such as the hundreds of soldiers in the Player Characters’ company and the Vostroyan Void Shrikes assisting them, or the masses of Severan Dominate troops who oppose them. Of course, in Only War, many of these NPCs are only “on camera” for a short time before meeting an honourable—or ignoble—death. There is no need to determine Characteristics and personalities individually for each of these minor NPCs, though it’s always helpful to have a list of names to hand in case the players decide to strike up an unexpected conversation (or interrogation). Other NPCs, such as Lieutenant Sava Nikishin of the Void Shrikes, play a large, even crucial, part in the adventure’s events. As such, these important NPCs receive individual profiles. If the GM were in need of a game profile for another Vostroyan lieutenant, he would simply use the Void Shrikes Lieutenant profile on page 127. Of course, the GM should feel free to add additional Skills, Talents, gear, or other details as the needs of the game dictate.
+This Appendix details the Non-Player Characters whom the Guardsmen encounter and interact with during the course of No Surrender. Throughout the events of the adventure, players encounter numerous NPCs, from the skilful Void Shrikes to the deluded servants of the Ruinous Powers. Most NPCs play only a minor role in the adventure, such as the hundreds of soldiers in the Player Characters’ company and the Vostroyan Void Shrikes assisting them, or the masses of Severan Dominate troops who oppose them. Of course, in Only War, many of these NPCs are only “on camera” for a short time before meeting an honourable—or ignoble—death. There is no need to determine Characteristics and personalities individually for each of these minor NPCs, though it’s always helpful to have a list of names to hand in case the players decide to strike up an unexpected conversation (or interrogation). Other NPCs, such as Lieutenant Sava Nikishin of the Void Shrikes, play a large, even crucial, part in the adventure’s events. As such, these important NPCs receive individual profiles. If the GM were in need of a game profile for another Vostroyan lieutenant, he would simply use the Void Shrikes Lieutenant profile on page 127. Of course, the GM should feel free to add additional Skills, Talents, gear, or other details as the needs of the game dictate.
 
 The first section of the Appendix details general NPCs, the second covers named NPCs—those who are important to the plot of the adventure—and the last explores the dread forces of Chaos at work aboard Lycurgos. Strength Bonus and Talents have already been factored into weapon Damage for all profiles. As always, NPCs are considered to be capable of using any weapons listed in their profile, regardless of Talents.
 
@@ -3641,9 +3641,9 @@ All of these factors make it impossible to provide any but the most perfunctory 
 
 “Sir, what does this blinking red light mean?”
 
-–Guardsman Horshentz, while examining his void suit I
+–Guardsman Horshentz, while examining his void suit
 
-n the action to retake Lycurgos, massed infantry plays a major role, just as it would in a planet-bound mission. Indeed, the large chambers and hangar bays of the station allow for very similar engagements, at least superficially. During the course of the adventure, the Player Characters can expect to fight alongside hundreds of their fellow Guardsmen, both of their own regiment and of the Vostroyan 1054th, in the battle against the masses of Severan Dominate traitors.
+In the action to retake Lycurgos, massed infantry plays a major role, just as it would in a planet-bound mission. Indeed, the large chambers and hangar bays of the station allow for very similar engagements, at least superficially. During the course of the adventure, the Player Characters can expect to fight alongside hundreds of their fellow Guardsmen, both of their own regiment and of the Vostroyan 1054th, in the battle against the masses of Severan Dominate traitors.
 
 ## SEVERAN DOMINATE
 
@@ -3903,9 +3903,9 @@ micro-bead, 6 shotgun reloads, 1kg demolition charge, Good Craftsmanship void su
 
 “Though it may be in the hands of traitors, we must not forget that this star fort is the rightful property of the Imperium. Its machine spirits long for a return to the Imperial fold; we need but offer assistance.”
 
-–Company Commander Grigory Kulikov D
+–Company Commander Grigory Kulikov
 
-uring the events of No Surrender, the Player Characters interact with potentially hundreds or more NPCs, from their squad-mates to the masses of Severan Dominate troops arrayed against them. While most of these NPCs can be treated as generic in nature for gameplay purposes, there are a number of NPCs who are central to the plot and the events of the adventure. These NPCs might prove staunch allies, rivals, or deadly foes, depending on the events of the adventure and the Player Characters’ own actions and choices.
+During the events of No Surrender, the Player Characters interact with potentially hundreds or more NPCs, from their squad-mates to the masses of Severan Dominate troops arrayed against them. While most of these NPCs can be treated as generic in nature for gameplay purposes, there are a number of NPCs who are central to the plot and the events of the adventure. These NPCs might prove staunch allies, rivals, or deadly foes, depending on the events of the adventure and the Player Characters’ own actions and choices.
 
 Many of the NPCs in this section possess the Touched by the Fates Trait—after all, they are important enough to be included here. GMs should not feel the need to keep an NPC alive just because they have Fate Points left, but rather allow the NPC to burn Fate Points if necessary to survive until their part has been played. Another key thing to remember about NPCs with Touched by the Fates is that they can spend Fate Points in the same ways the Player Characters can. Thus, even an NPC destined to die as part of the plot can spend Fate Points to remove Damage suffered or re-roll attacks or Evasion Tests, making for a more dramatic and exciting encounter. Used with care, Fate Points can enhance and support the dramatic action of the game, by ensuring dangerous foes survive to strike back, or that steadfast allies meet their end when the time is right.
 
@@ -4057,9 +4057,9 @@ Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Imperium
 
 “Fighting on a star fort isn’t really that different from fighting on land. But don’t try telling that to the earthshaker crew.”
 
-–Sergeant Kollern, Mortressan 42nd T
+–Sergeant Kollern, Mortressan 42nd
 
-anks are synonymous with the fighting forces of the Imperial Guard. Contrary to what some might assume, tanks and other vehicles are just as important to the battle aboard Lycurgos as any ground war. The star fort includes many massive corridors and chambers that readily accommodate even super-heavy battle tanks. Though many of the tactics which tank commanders employ during traditional cityfighting missions are applicable to the battle aboard Lycurgos, it does involve unique concerns. Combat vehicles sport powerful weaponry, which can damage important technological systems, and in some cases potentially breach the hull. Additionally, the massive amounts of smoke resulting from extensive vehicle combat can overwhelm ventilation systems and life sustainers, to the misfortune of the surrounding infantry. A discharge of a Hellhound’s inferno cannon can even scorch the lungs of infantry hundreds of metres away and past bulkheads due to the vagaries of ventilation.
+Tanks are synonymous with the fighting forces of the Imperial Guard. Contrary to what some might assume, tanks and other vehicles are just as important to the battle aboard Lycurgos as any ground war. The star fort includes many massive corridors and chambers that readily accommodate even super-heavy battle tanks. Though many of the tactics which tank commanders employ during traditional cityfighting missions are applicable to the battle aboard Lycurgos, it does involve unique concerns. Combat vehicles sport powerful weaponry, which can damage important technological systems, and in some cases potentially breach the hull. Additionally, the massive amounts of smoke resulting from extensive vehicle combat can overwhelm ventilation systems and life sustainers, to the misfortune of the surrounding infantry. A discharge of a Hellhound’s inferno cannon can even scorch the lungs of infantry hundreds of metres away and past bulkheads due to the vagaries of ventilation.
 
 #### Devil Dog
 

@@ -343,9 +343,9 @@ Question: Does the Kill-team recover one cohesion any time a member spends a Fat
 
 <!-- page 10 -->
 
-## Appendix I: Deathwatch Weapons T
+## Appendix I: Deathwatch Weapons
 
-his section presents a modified set of weapon statistics for Deathwatch, and is intended to offer Game Masters an option to speed up combat by reducing the number of dice rolled.
+This section presents a modified set of weapon statistics for Deathwatch, and is intended to offer Game Masters an option to speed up combat by reducing the number of dice rolled.
 
 ## Weapon Qualities
 

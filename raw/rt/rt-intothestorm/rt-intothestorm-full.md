@@ -153,9 +153,9 @@ The Guardian of the Maw ................................................234 In a
 
 “I only ask for two things in life. A stout ship, and the light of the Emperor to sail her by.”
 
-–Rogue Trader Elizabeth Orleans T
+–Rogue Trader Elizabeth Orleans
 
-he Koronus Expanse is a place of adventures and danger in equal measure. Xenos, pirates, heretics, and worshippers of Dark Gods await those who venture through the Maw, and ancient horrors lurk amongst countless lost and undiscovered worlds in the depths of the Expanse. Many brave and foolhardy Explorers have set off from Port Wander to try their luck and wrest their fortune from the Koronus Expanse with a stout ship and their Warrant of Trade. Few return.
+The Koronus Expanse is a place of adventures and danger in equal measure. Xenos, pirates, heretics, and worshippers of Dark Gods await those who venture through the Maw, and ancient horrors lurk amongst countless lost and undiscovered worlds in the depths of the Expanse. Many brave and foolhardy Explorers have set off from Port Wander to try their luck and wrest their fortune from the Koronus Expanse with a stout ship and their Warrant of Trade. Few return.
 
 INTO THE STORM is an essential guide to those who wish to make their fortune in the 41st Millennium and live to enjoy it. Functioning primarily as a rules expansion for Rogue Trader, this book examines and expands on all aspects of an Explorer, from the weapons he wields and ships he pilots, to the Endeavours he pursues and adventures he undertakes. With this book, an Explorer can ensure he is properly prepared to face the travails that await him in the grim darkness of the far future.
 
@@ -183,9 +183,9 @@ Finally, INTO THE STORM provides new rules for using Profit Factor, Endeavours, 
 
 “The stars call out to us, like the Siren’s songs of yore; they lure us to fortune...or calamity.”
 
-–Captain Zacharias du Kane, Rogue Trader I
+–Captain Zacharias du Kane, Rogue Trader
 
-n the ROGUE TRADER Core Rulebook, players are able to create and customise their characters through the choices made on the Origin Path. This chapter expands the Origin Path giving players more choices such as new Home Worlds and background options; it also introduces a set of new options for players to give to their Explorers: Lineages.
+In the ROGUE TRADER Core Rulebook, players are able to create and customise their characters through the choices made on the Origin Path. This chapter expands the Origin Path giving players more choices such as new Home Worlds and background options; it also introduces a set of new options for players to give to their Explorers: Lineages.
 
 In this chapter, there are six new Home Worlds from which Explorers can hail, and a new set of options called Lineages. In addition to the new Home Worlds and Lineages, the other lines on the Origin Path include new selections to choose from. These selections work just like the ones presented in ROGUE TRADER. Combined with those choices, these new possibilities can help flesh out the player’s Explorer and create distinct characters that are unique in the 41st Millennium and potentially possess specific ties to the Koronus Expanse.
 
@@ -211,9 +211,9 @@ ls about e ship
 
 “As we pass through this world, we leave behind more than we think. Each of us leaves behind a lasting legacy that casts its shadow upon all who follow.”
 
-–Solomon Haarlock T
+–Solomon Haarlock
 
-he ROGUE TRADER Core Rulebook introduces six Home Worlds for players to choose from. Each Home World selection provides the character with the necessary background and characteristics needed to represent where that Explorer came from—ranging from their culture and heritage to environmental factors that have molded the Explorer into the person they now are.
+The ROGUE TRADER Core Rulebook introduces six Home Worlds for players to choose from. Each Home World selection provides the character with the necessary background and characteristics needed to represent where that Explorer came from—ranging from their culture and heritage to environmental factors that have molded the Explorer into the person they now are.
 
 In INTO THE STORM, the players have six additional Home World options to choose from. Like the original six worlds, these new choices help to give definition to the character—a starting point from which the Explorer left his old life behind and began anew as a traveller amongst the stars. These new Home Worlds are additional options to give the player more choices on where their Explorer originated. On the Origin Path, each player may replace the current Home World options with these new options, effectively allowing 12 different Home World choices.
 
@@ -651,9 +651,9 @@ The new options presented here add another level of complication and detail to t
 
 Life is the Emperor’s currency. Spend it well.
 
-–Imperial Proverb T
+–Imperial Proverb
 
-he Imperium is a vast place, and within it there are countless thousands of life stories. For most, the life a person is born to will be the only one he ever knows. For some, however, this life is merely the beginning.
+The Imperium is a vast place, and within it there are countless thousands of life stories. For most, the life a person is born to will be the only one he ever knows. For some, however, this life is merely the beginning.
 
 Each of the new Birthrights in this section can be substituted for those from the Character Creation section in the ROGUE TRADER Core Rulebook, taking its place on the Origin Path. Unlike those in the core rulebook, these entries are more detailed and each contains three distinct options under a single broad heading, each of which has an xp cost associated with its benefits. When choosing one of the new entries, pick a single option from amongst those presented for that Birthright, and pay the listed amount of xp.
 
@@ -1011,9 +1011,9 @@ exhaust the possibilities of pleasure, and even the strictest taboos of your cul
 
 “Actually, I could not care less if you lived or died. My grandfather, however, felt differently.”
 
-–Kurai Yume, upon settling a blood-debt M
+–Kurai Yume, upon settling a blood-debt
 
-ost Warrants of Trade are ancient, dating back centuries or even millennia and often spanning generations. Similarly, the great houses of the Navis Nobilite have their origins in the dark and shrouded times before the founding of the Imperium. Commanders of great starships, devoted servants of the church and proud histories of martial prowess can all be found within in the bloodlines of powerful families. The continuation of great familial traditions is itself an age-honoured tradition within the Imperium, with every generation inheriting the skills and prestige of its predecessors and passing those on to the next generation in turn.
+Most Warrants of Trade are ancient, dating back centuries or even millennia and often spanning generations. Similarly, the great houses of the Navis Nobilite have their origins in the dark and shrouded times before the founding of the Imperium. Commanders of great starships, devoted servants of the church and proud histories of martial prowess can all be found within in the bloodlines of powerful families. The continuation of great familial traditions is itself an age-honoured tradition within the Imperium, with every generation inheriting the skills and prestige of its predecessors and passing those on to the next generation in turn.
 
 Such lineages are not necessarily limited to families. Within the fane-laboratories and temple-factories of the Adeptus Mechanicus, the covens and cabals of the Scholastica Psykana, the drill-abbeys of the Schola Progenium and the Military Academies at the great Segmentum Fortresses, educational fraternities provide a similar strength of legacy, each graduate given the benefit of ancient wisdom and lore and in turn given the chance to pass that on to those who succeed them.
 
@@ -1185,9 +1185,9 @@ Your family has long held a fascination with the warp, the witch, and the daemon
 
 “The Warrant of Trade and a starship to enforce it—these are the critical tools for a Rogue Trader. Without the former, he is merely a renegade. Without the latter, he is a forsaken drifter doomed to an anonymous death.”
 
-–Lord-Captain Laomyr of Battlefleet Calixis T
+–Lord-Captain Laomyr of Battlefleet Calixis
 
-he Ship and Warrant Path system uses a chart that generates a group’s starting Warrant of Trade and starship through a series of choices (This system works almost identically to the Origin Path used for creating a new character). These choices can either be made by the player group or by the Game Master. The choices made in the Ship and Warrant Path chart are structured to flow from top-to-bottom. The choices on the starting row at the top are completely open, but every choice after that one is limited by its placement on the chart. Each choice leads to the choice directly below it on the next row or adjacent to that choice. Selections on the very edge of each row are considered the extremes of that row’s theme, and thus have only two selections beneath them. The Ship and Warrant Path is also shaped to include some further extremes for the Acquirement, meaning that for Exile and Reward, there is only a single choice below that you can move to.
+The Ship and Warrant Path system uses a chart that generates a group’s starting Warrant of Trade and starship through a series of choices (This system works almost identically to the Origin Path used for creating a new character). These choices can either be made by the player group or by the Game Master. The choices made in the Ship and Warrant Path chart are structured to flow from top-to-bottom. The choices on the starting row at the top are completely open, but every choice after that one is limited by its placement on the chart. Each choice leads to the choice directly below it on the next row or adjacent to that choice. Selections on the very edge of each row are considered the extremes of that row’s theme, and thus have only two selections beneath them. The Ship and Warrant Path is also shaped to include some further extremes for the Acquirement, meaning that for Exile and Reward, there is only a single choice below that you can move to.
 
 #### EXAMPLE
 
@@ -1611,9 +1611,9 @@ Some Rogue Trader Dynasties are known for all the wrong reasons. A House purged 
 
 “Only when one flies beyond the bounds of the Imperium does she truly know herself.”
 
-–Captain Aoife Armenguarde T
+–Captain Aoife Armenguarde
 
-he ROGUE TRADER Core Rulebook provides an overview of the wide variety of people who might be found on a Rogue Trader’s starship. However, the Career options provided in Rogue Trader are deliberately general. Unlike the highly regimented facets of much of Imperial society, a Rogue Trader and his crew can be a disparate and varied lot. An Archmilitant could be anyone from a former soldier, to a bounty hunter, to an assassin for hire, and most other Careers offer an equal amount of variation.
+The ROGUE TRADER Core Rulebook provides an overview of the wide variety of people who might be found on a Rogue Trader’s starship. However, the Career options provided in Rogue Trader are deliberately general. Unlike the highly regimented facets of much of Imperial society, a Rogue Trader and his crew can be a disparate and varied lot. An Archmilitant could be anyone from a former soldier, to a bounty hunter, to an assassin for hire, and most other Careers offer an equal amount of variation.
 
 However, many players might prefer to give their characters a greater focus, possibly directing their evolution so that they emphasise a type of individual unique to the Expanse, or just markedly different from their broad character template. Much of this customisation is done through the process of roleplaying, and developing the character’s personality, opinions, and goals. To aid this, this chapter introduces Alternate Career Ranks, starting on page 70. These allow for extensive character customization, and can take Careers in very different directions than those presented in the ROGUE TRADER Core Rulebook. In addition to the Alternate Career Ranks, this chapter also contains two entirely new Careers, the Kroot Mercenary and the Ork Freebooter.
 
@@ -1649,9 +1649,9 @@ This creature counts all Fellowship-based tests as being two steps more difficul
 
 “You are strong. It will be good to have that strength.”
 
-–Awkrin Ghorank, Shaper of the Bloodhawk Kindred T
+–Awkrin Ghorank, Shaper of the Bloodhawk Kindred
 
-he Kroot homeworld of Pech lies within the Ultima
+The Kroot homeworld of Pech lies within the Ultima
 
 Segmentum, not far from the Tau Empire. On this
 
@@ -1927,9 +1927,9 @@ Advance Cost Type Prerequisites Ciphers (Mercenary Cant) +20 200 Skill Ciphers (
 
 “WAAAGH!”
 
-–Typical Ork Freebooter A
+–Typical Ork Freebooter
 
-longside humans, Orks are the most numerous species in the galaxy, and their kind can be found almost everywhere. Their prolific nature is made all the more perilous by their belligerence and inclination towards violence, for the Orks are a species who crave one thing above all else: war. It is no surprise, then, that mankind and the greenskins have come into violent conflict frequently since humanity first took to the stars tens of thousands of years ago—it is even rumoured that Orks were the first Xenos species ever encountered by mankind. Orks appear to have simply always been there, careening from world to world seemingly without aim or purpose other than the enthusiastic slaughter of everything they meet.
+Alongside humans, Orks are the most numerous species in the galaxy, and their kind can be found almost everywhere. Their prolific nature is made all the more perilous by their belligerence and inclination towards violence, for the Orks are a species who crave one thing above all else: war. It is no surprise, then, that mankind and the greenskins have come into violent conflict frequently since humanity first took to the stars tens of thousands of years ago—it is even rumoured that Orks were the first Xenos species ever encountered by mankind. Orks appear to have simply always been there, careening from world to world seemingly without aim or purpose other than the enthusiastic slaughter of everything they meet.
 
 That the Orks have not rallied together and swept aside all that stand before them is something many are thankful for, and it is the same predilection for violence that makes them a threat that also keeps them from uniting in such a terrifying manner. When there are no other adversaries immediately on hand, Orks will cheerfully make do with each other, engaging in anything from simple fist fights to all-out war, simply to satisfy their need for noise and mayhem. This in itself should be cause for relief, yet Orks revel in such warfare, and grow larger and stronger through constant battle.
 
@@ -2347,9 +2347,9 @@ Prerequisites: Ork Orks know from the moment they burst from the ground how to w
 
 “OI! Lissen ta me wen I’z talkin’ to ya! We’z gonna go on ‘dere ship, we’z gonna smash it up an’ kill anyfing dat gets in our way, an’ den we’z gonna get back on da boat an’ go home. Dat’ll show ‘em. Do you lot of ‘umie runts unnastand dat? Good. Now, wiv me: WAAAGH!”
 
-–Gorgal ‘edkicka T
+–Gorgal ‘edkicka
 
-he Orks are a matter of growing concern to explorers of the Koronus Expanse, and to the authorities of the nearby Calixis Sector. But some see the gathering hordes of Greenskins as an opportunity, for a great many of those Orks are Freebooterz, inclined to lend out their services as mercenaries to anyone and everyone for the right price. While Orks will often use teeth as currency, Freebooterz understand the actual value of objects and often demand their payment in equipment or other objects they might find useful.
+The Orks are a matter of growing concern to explorers of the Koronus Expanse, and to the authorities of the nearby Calixis Sector. But some see the gathering hordes of Greenskins as an opportunity, for a great many of those Orks are Freebooterz, inclined to lend out their services as mercenaries to anyone and everyone for the right price. While Orks will often use teeth as currency, Freebooterz understand the actual value of objects and often demand their payment in equipment or other objects they might find useful.
 
 In the service of humans, Freebooterz are often hired singly, the potential risk of gathering together a mob of Orks amongst humans being too great compared to the rewards, even for Rogue Traders not normally adverse to risk. Those who do employ Freebooterz are well advised to keep them busy, as a bored Ork aboard a starship can lead to dangerous complications. Line Freebooterz serve as brutal enforcers, combat specialists and terror weapons, the Orks themselves happy to do anything so long as they get their share of the profits and have ample opportunities for violence. There is also the issue of an Ork’s spores, and most Rogue Traders in the Koronus Expanse who have employed Ork Freebooterz note the beasts tend to be accompanied by gretchen and squigs as time goes on. If they do grow from Ork spores, the creatures seem to be limited to the smaller greenskins. Perhaps this is due to there only being one or two Orks aboard ship? Even so, some Rogue Traders who employ Orks have taken to purging the area around the greenskin’s quarters with flamers, “just to be sure.”
 
@@ -2453,9 +2453,9 @@ Advance Cost Type Prerequisites Climb +10 200 Skill Climb Swim +10 200 Skill Swi
 
 “Look sharp, you lot! You’re in the Expanse now, and there’s not a world here that won’t kill you in a blink!”
 
-–Bosun Stern, instructing a new cadre of armsmen A
+–Bosun Stern, instructing a new cadre of armsmen
 
-lternate Career Ranks represent diversions and differing branches to a character’s basic career path. These may be the result of a character’s exposure to new cultures or agencies in the Expanse, hidden secrets a character chooses to reveal to his fellow explorers, or the result of specialised training or equipment a character has gained in his travels. Note that these Alternate Ranks do not fundamentally change a character’s nature; if a character is following the Arch-Militant Career Path, then his path will stay focused on martial abilities and conflict. Rather, they signify a character’s experiences moving along a side path, learning new abilities and gaining new experiences along the way.
+Alternate Career Ranks represent diversions and differing branches to a character’s basic career path. These may be the result of a character’s exposure to new cultures or agencies in the Expanse, hidden secrets a character chooses to reveal to his fellow explorers, or the result of specialised training or equipment a character has gained in his travels. Note that these Alternate Ranks do not fundamentally change a character’s nature; if a character is following the Arch-Militant Career Path, then his path will stay focused on martial abilities and conflict. Rather, they signify a character’s experiences moving along a side path, learning new abilities and gaining new experiences along the way.
 
 Alternate Careers can let a player differentiate and personalise his character, especially in situations where several players have chosen the same career. Based on the new directions a player wishes his character to follow, he may find his character evolving into paths the player had not envisioned when creating him. Alternate Careers also allow a character to become even more firmly rooted into the setting of ROGUE TRADER, the Calixis Sector, and the Koronus Expanse. Each of these new paths offers a character new and exciting ways to interact with the rest their surroundings (such as looting them), and their surroundings (usually heavily armed) to interact with them.
 
@@ -2515,9 +2515,9 @@ Kantarine the Missionary, once Torchbearer, will be travelling to a developing h
 
 “Illegal? The black market is just another market. And as long as you have a supply, I will keep making demands.”
 
-–Pontius Forbrex, chief advisor to the Kelvin Dynasty E
+–Pontius Forbrex, chief advisor to the Kelvin Dynasty
 
-verything has a price. Of all a Rogue Trader’s allies, none understand this principal better than the Seneschal. While most weigh an item’s worth in terms of coinage, a rare few look beyond the limitations of money and legitimate commerce, measuring value in terms of blood, lies, and human lives. These rare Seneschals ascribe to the view that in the realm of business, the only sin is not to buy or sell. They become Acquisitionists, driven to ensure that their Rogue Trader has every advantage— political, financial, and material. Acquisitionists direct networks of spies, thugs, thieves, and assassins. What cannot be purchased with money, an Acquisitionist takes by deception and force. Less a factotum and more of an underworld kingpin, an Acquisitionist hides a criminal mind behind the face of a well- mannered businessman. When an Imperial authority needs to be bribed, an
+Everything has a price. Of all a Rogue Trader’s allies, none understand this principal better than the Seneschal. While most weigh an item’s worth in terms of coinage, a rare few look beyond the limitations of money and legitimate commerce, measuring value in terms of blood, lies, and human lives. These rare Seneschals ascribe to the view that in the realm of business, the only sin is not to buy or sell. They become Acquisitionists, driven to ensure that their Rogue Trader has every advantage— political, financial, and material. Acquisitionists direct networks of spies, thugs, thieves, and assassins. What cannot be purchased with money, an Acquisitionist takes by deception and force. Less a factotum and more of an underworld kingpin, an Acquisitionist hides a criminal mind behind the face of a well- mannered businessman. When an Imperial authority needs to be bribed, an
 
 Acquisitionist can quote his price down
 
@@ -2629,9 +2629,9 @@ Your devoted m other, Lord-Captain A oife Armengarde Bearer of the Ar mengarde W
 
 “Your body of flesh is utilitarian, crudely functional. But a body like mine, of plastic, wire, and steel, is a wonder of efficiency and grace. It makes me something more than human. I am a work of living art!”
 
-–Lady Sephia Trell, Lord Captain of the Axiom Imperial A
+–Lady Sephia Trell, Lord Captain of the Axiom Imperial
 
-ugmetic implants are ubiquitous throughout the Imperium. From the prosthetic limbs of Imperial Guard veterans, to the life-extending sanguinary actuators of ancient savants, to the multi-jointed mechadendrites of the Adeptus Mechanicus, one is hard pressed to find a resident of a civilised world who does not sport some form of bionic implant. Within the upper classes of Imperial society, where money is freely spent in service to status and fashion, the scions of nobility strut like peacocks displaying a plumage of coiling wire and ribbed augmetic tubing. But for some, bionic modification is more than a mark of status, age, or devotion to the Omnissiah. For some, it is an obsession. For these few, known as Augmenticists, there is no greater goal than physical and aesthetic perfection. It is through repeated bionic surgery that Augmenticists believe such a goal can be attained.
+Augmetic implants are ubiquitous throughout the Imperium. From the prosthetic limbs of Imperial Guard veterans, to the life-extending sanguinary actuators of ancient savants, to the multi-jointed mechadendrites of the Adeptus Mechanicus, one is hard pressed to find a resident of a civilised world who does not sport some form of bionic implant. Within the upper classes of Imperial society, where money is freely spent in service to status and fashion, the scions of nobility strut like peacocks displaying a plumage of coiling wire and ribbed augmetic tubing. But for some, bionic modification is more than a mark of status, age, or devotion to the Omnissiah. For some, it is an obsession. For these few, known as Augmenticists, there is no greater goal than physical and aesthetic perfection. It is through repeated bionic surgery that Augmenticists believe such a goal can be attained.
 
 There are as many reasons for becoming an Augmenticist as there are Augmenticists themselves. An ageing servant, driven by fervent devotion, replaces his failing organs one by one lest he die leaving some task incomplete. A warrior of exceptional skill nevertheless becomes frustrated with the limits of the human body, undertaking repeated muscle grafts and the implantation of evermore-lethal weapons in a quest to become death incarnate. The foppish merchant prince, a slave to youth and beauty, puts himself under the surgeon’s knife time and again until he has attained statuesque allure and an inhuman tolerance to even the most exotic intoxicants. It is not long before such burgeoning Augmenticists pass the point of no return, reasoning in their various ways that they are better off as beings of mechanical perfection than creatures of crude and ugly flesh. As they pursue their physical ideal, many Augmenticists declare their contempt for the flesh proudly, displaying each new implant with gleeful abandon, every graft moving them one more step above the ruck and run or humanity. Others hide their increasingly artificial bodies behind knowing smiles and tailored robes, content in the knowledge of their own physical superiority. However, an Augmenticist’s obsession rarely ends in the realm of the physical. What is the mind, they reason, but another organ to be improved upon
 
@@ -2739,9 +2739,9 @@ oted mother, Your dev engarde n Aoife Arm Lord-Captai ansidhe the cruiser B nd m
 
 “Lower your void shields, silence your guns, open your coffers, and be glad that I am as much a gentleman as I am a brigand.”
 
-–Festio Borealis, Lord-Captain of the corsair Falcon’s Grasp I
+–Festio Borealis, Lord-Captain of the corsair Falcon’s Grasp
 
-n the distant reaches of the Koronus Expanse, where Imperial authority is weak or non-existent, where the laws of the Empire hold no sway, there is often little distinction between the activities of legitimate merchants and brutal pirates, pioneers and the rapacious architects of pocket empires, explorers and smugglers of ill-gotten treasure. Thankfully, a Calixian Privateer knows where he stands on all counts, in both the eyes of his peers and the law. Bound to the power blocks of the Calixis Sector by special clauses, known as Letters of Marque, buried deep within the punctilious language of their Warrants of Trade, these select Rogue Traders are empowered to prey upon the interests and ventures of their patron’s rivals in the Expanse.
+In the distant reaches of the Koronus Expanse, where Imperial authority is weak or non-existent, where the laws of the Empire hold no sway, there is often little distinction between the activities of legitimate merchants and brutal pirates, pioneers and the rapacious architects of pocket empires, explorers and smugglers of ill-gotten treasure. Thankfully, a Calixian Privateer knows where he stands on all counts, in both the eyes of his peers and the law. Bound to the power blocks of the Calixis Sector by special clauses, known as Letters of Marque, buried deep within the punctilious language of their Warrants of Trade, these select Rogue Traders are empowered to prey upon the interests and ventures of their patron’s rivals in the Expanse.
 
 Calixian Privateers are not the snarling lapdogs of their patrons, and take any such assertion as a grave insult and a call to duel. Rather, Privateers protect their benefactors’ interests in the Expanse in exchange for a safe port of call, the political capital that comes from friends in high places, and a certain amount of legal dispensation for their more questionable activities. Officially, a Calixian Privateer’ s mission is to protect and defend. The trade routes, outposts, and colonies of the Expanse are all vulnerable to the predations of Freebooterz, pirate fleets, and unscrupulous merchants. However, most Privateers are loath to sit back and wait for these threats to strike. Instead, they forge deep into the Expanse, actively seeking out potential foes and destroying them wherever they are found. Any salvage and treasure claimed in these forays is carried back to the Privateer’s patron, registered as the spoils of war, and unloaded at a hefty profit. The fact that most Privateers consider the convoys and outposts of their patron’s rivals to be threats
 
@@ -2855,9 +2855,9 @@ Your Xuite satisfied mother, Lord-Captain Aoife Armengarde Bearer of the Armenga
 
 “Raise high the Drusian standard! Chant loudly the warrior’s prayer! Know well the Abenican prophesies! Take up the Saint’s crusade and do the God-Emperor’s work in the Expanse! To do less is to be damned.”
 
-—Domingus Quall, Lord-Captain of the Sanctus Vesica T
+—Domingus Quall, Lord-Captain of the Sanctus Vesica
 
-hroughout the Calixis Sector there is no figure, save the God-Emperor himself, more revered than Saint Drusus. A warrior without peer, Saint Drusus lead the Angevin Crusade to victory, bringing the Emperor’s light to the Calyx Expanse, transforming it into the Calixis Sector as men know it today. The Saint attracted many followers in his lifetime, and a sizeable Ministorum cult continues to venerate Drusus and his deeds. Among the faithful, there are those who believe the Saint’s mission ended in the year 384.M39, when the Angevin Crusade was officially called to a close. There are others who claim that the crusade can never end, for as long as there are worlds to conquer, the works of Saint Drusus remain unfinished. It is from this doctrinal schism that the first Drusian Dissidents were born. When the Koronus Passage opened, an event prophesied in Drusian chronicles by the seer Abenicus, the Dissidents gave rise to a new faction. The Drusian Adherents, as they came to be known, did not pore over musty tomes of saintly lore and engage in theosophical debate. Instead, they armed themselves and drove deep into the Expanse, eager to claim new worlds and tame wilderness space in the name of Saint Drusus.
+Throughout the Calixis Sector there is no figure, save the God-Emperor himself, more revered than Saint Drusus. A warrior without peer, Saint Drusus lead the Angevin Crusade to victory, bringing the Emperor’s light to the Calyx Expanse, transforming it into the Calixis Sector as men know it today. The Saint attracted many followers in his lifetime, and a sizeable Ministorum cult continues to venerate Drusus and his deeds. Among the faithful, there are those who believe the Saint’s mission ended in the year 384.M39, when the Angevin Crusade was officially called to a close. There are others who claim that the crusade can never end, for as long as there are worlds to conquer, the works of Saint Drusus remain unfinished. It is from this doctrinal schism that the first Drusian Dissidents were born. When the Koronus Passage opened, an event prophesied in Drusian chronicles by the seer Abenicus, the Dissidents gave rise to a new faction. The Drusian Adherents, as they came to be known, did not pore over musty tomes of saintly lore and engage in theosophical debate. Instead, they armed themselves and drove deep into the Expanse, eager to claim new worlds and tame wilderness space in the name of Saint Drusus.
 
 Drusian Adherents are driven by fanatical devotion to their patron Saint, and by the belief that every citizen has a sacred duty to push the borders of the Empire outward, braving hostile environments, indigenous xenos races, and uncultured heathens. For a Drusian, there is no respite from the Saint’s crusade. Every world, from looming gas giants to airless icy moons, must be touched by the God-Emperor’s light and claimed with the Drusian standard. With the Koronus Passage open, disparate Adherents gather at Port Wander, forming ramshackle armies eager to march into the Expanse and prove both their devotion and the
 
@@ -2949,9 +2949,9 @@ marches proudly into the fray, revelling in the act of physical confrontation, a
 
 “Greetings, recruits. Welcome to Third Wing. First, this isn’t the Navy or whatever mossy pee-dee-eff you came from. You’re now with the Phantoms, the finest group of fighting pilots in this hellhole of space, and I’m the finest fighting pilot amongst them. So when I give an order, you’d be wise to treat it as if it comes from the lips of the Emperor himself!”
 
-–Flight Marshal Shioban O’Neill, call-sign “Viper,” addressing new pilots of the 3rd Fury Interceptor Wing M
+–Flight Marshal Shioban O’Neill, call-sign “Viper,” addressing new pilots of the 3rd Fury Interceptor Wing
 
-any Void-masters start as pilots, rising through the ranks of their homeworld services from small atmospheric craft to system ship and then to mighty starships kilometres in length, such as the ones they serve on now. For some, though, there is no pull to move from graceful fighters to big, lumbering hulks. Instead they continue to pilot small craft—particularly deadly Imperial fighters— honing their skills to the edge of human endurance. For them, there is nothing as pure as a dogfight in the air or in the void, one on one until one is dead and the other victorious. Years of such combat breeds an unparalleled bravado. They are a breed apart, an elite corps like no others. The Flight Marshals who lead these pilots are even more so, for they must possess not only the flying skills to humble their charges, but also the leadership skills to make a group of daredevil individuals into a cohesive combat force. Whether in the cockpit, the briefing room, or the tavern, they have to be better than the best to ensure the continued loyalty and respect of their men. That continued drive for constant excellence sets the Flight Marshal apart.
+Many Void-masters start as pilots, rising through the ranks of their homeworld services from small atmospheric craft to system ship and then to mighty starships kilometres in length, such as the ones they serve on now. For some, though, there is no pull to move from graceful fighters to big, lumbering hulks. Instead they continue to pilot small craft—particularly deadly Imperial fighters— honing their skills to the edge of human endurance. For them, there is nothing as pure as a dogfight in the air or in the void, one on one until one is dead and the other victorious. Years of such combat breeds an unparalleled bravado. They are a breed apart, an elite corps like no others. The Flight Marshals who lead these pilots are even more so, for they must possess not only the flying skills to humble their charges, but also the leadership skills to make a group of daredevil individuals into a cohesive combat force. Whether in the cockpit, the briefing room, or the tavern, they have to be better than the best to ensure the continued loyalty and respect of their men. That continued drive for constant excellence sets the Flight Marshal apart.
 
 Many Flight Marshals got their start in the local PDF or the Imperial Navy. In the Imperium’s military, the Navy is responsible for any flying machines, even those limited to the atmosphere. These pilots hone their skills in atmospheric attack fighters such as the famous Thunderbolts or Lightnings. Within these powerful planes and among a company of other talented flyers, the true warriors begin to emerge, those who can not only out fly but out think their opponent while issuing commands and protecting their comrades. They learn to trust only their fellow flyers, and know them by the callsigns they earn in the air. Anyone not part of their fighter group is tolerated—or more often ignored. Indeed, many pilots have more respect for their opponents in the air than the ground troops on their own side.
 
@@ -2997,9 +2997,9 @@ Becoming a Flight Marshal is not often a role a leading pilot will actively seek
 
 –Genetor Aurelius Thoze, Adeptus Mechanicus
 
-Xenobiologist. G
+Xenobiologist.
 
-enetors are scholars into matters genetic and biological. Sometimes referred to as Magos Biologis, Genetors number alongside the Logis, Artisan and Magos ranks of the Adeptus Mechanicus as its ruling
+Genetors are scholars into matters genetic and biological. Sometimes referred to as Magos Biologis, Genetors number alongside the Logis, Artisan and Magos ranks of the Adeptus Mechanicus as its ruling
 
 Priesthood, possessing access to knowledge and resources far beyond that of the lesser Enginseers and Lexmechanics. A Genetor’s field of study makes him distinct from the majority of Tech-Priests, their professional obsession with organic life often making them seem strange to their more mechanicallyinclined brethren.
 
@@ -3047,9 +3047,9 @@ A particular and unusual disposition is required to become a Genetor; the tenden
 
 “The killing rush, it’s stronger than Slaught, hypes me better than Frenzon. I’d kill to taste it... even kill you to taste it.”
 
-–Ryant Gos, Gland Warrior Mercenary T
+–Ryant Gos, Gland Warrior Mercenary
 
-o act as an Arch-Militant means being one of the finest warriors humanity has to offer. Having risen through the ranks or up from the underhives, survived countless battles and killed endless foes, it would be easy to believe such a person is more than a match for any opponent. The longer spent fighting in the Expanse, however, the more one realises that being merely human isn’t always good enough. For some this means improved martial disciplines, mechanical augmentics, or superior weaponry. There is another path though, infamously rumoured through the undercircuit of mercenaries and pit fighters and all others who make their living by the bolter and chainsword—to submit to the flesh manipulations of the Adeptus Mechanicus and become a Gland Warrior.
+To act as an Arch-Militant means being one of the finest warriors humanity has to offer. Having risen through the ranks or up from the underhives, survived countless battles and killed endless foes, it would be easy to believe such a person is more than a match for any opponent. The longer spent fighting in the Expanse, however, the more one realises that being merely human isn’t always good enough. For some this means improved martial disciplines, mechanical augmentics, or superior weaponry. There is another path though, infamously rumoured through the undercircuit of mercenaries and pit fighters and all others who make their living by the bolter and chainsword—to submit to the flesh manipulations of the Adeptus Mechanicus and become a Gland Warrior.
 
 The quest of improving the human body as a fighting machine has been ongoing for millennia—the Holy Emperor’s favoured sons, the Adeptus Astartes, are living examples of this quest. The Adeptus Mechanicus favour a more direct approach, simply replacing troublesome flesh and blood with the purity of plasteel and circuitry in order to create forces like the Skittari Tech-Guard. However, the secrets of these processes are jealously guarded and often too time-consuming for the needs of the Imperium’s war machine, so other techniques have been explored. For many centuries the Genetors of the Adeptus Mechanicus strived to improve the flesh itself via series of operations and implantations which could be done in a relatively short period of time. Finally, on the forge worlds of Dantis III, they achieved success. An unexpected Tyranid invasion had caught the system unawares, and only the nearby Imperial Guard regiment on Lostok was able to offer any defence. Unfortunately, the heavily-polluted planet was already covered with vile Tyranid organisms, rendering combat outside the factory complexes nearly impossible. Several companies of the toughest guardsmen volunteered for experimental surgeries to allow them to fight effectively in the deadly environment. Implanted with series of new vat-grown organs and drug-secreting glands, those who lived through the process could now fight unprotected on the surface and counter the horrific creatures with an
 
@@ -3177,9 +3177,9 @@ A. ©A.
 
 “Sharpen your knives, my kin. I will strengthen you, and the Kindred that come after.”
 
-–Master Shaper Anghkor Prok S
+–Master Shaper Anghkor Prok
 
-hapers are leaders amongst the Kroot, often credited with ancient wisdom and shamanic powers of insight. A Shaper is usually an elder Kroot who has proven his ability to survive through battle and storm. Shapers are revered amongst Kroot culture, and few Kroot have the patience and inner strength required to achieve this lofty title.
+Shapers are leaders amongst the Kroot, often credited with ancient wisdom and shamanic powers of insight. A Shaper is usually an elder Kroot who has proven his ability to survive through battle and storm. Shapers are revered amongst Kroot culture, and few Kroot have the patience and inner strength required to achieve this lofty title.
 
 Shapers possess a unique ability to analyse the content of their stomach and extract from it characteristics that may be of use to the Kroot genetic code. This task is performed rapidly and intuitively, meaning that a Shaper will know whether or not a meal will be beneficial to his Kindred within a few bites. Once a characteristic of the prey is identified, the Shaper directs members of the kindred to consume this particular prey animal. Afterwards, the Kindred’s breeding is controlled to ensure that those who have absorbed the chosen genetic morsel fix it as part of their own DNA. This rapidly advanced evolutionary eugenics program ensures that the Kroot remain the dominant species of Pech and continue to advance—none are certain what the upper limits of such evolution are, or even if such limits exist.
 
@@ -3267,9 +3267,9 @@ One of the many roles of a Shaper within Kroot society is to act as a focus for 
 
 “I have walked upon a hundred foreign worlds beneath the light of a hundred strange stars. I have slain monsters the likes of which your foulest nightmares and darkest imaginings could not produce. I have made fortunes that could purchase this world from beneath your feet a dozen times. I am a visionary, a paragon of humanity, a slayer of worlds and forger of destinies. I am a legend, and you are merely a man. Who, then, are you to deny me?”
 
-–Sarvus Trask, Rogue Trader. F
+–Sarvus Trask, Rogue Trader.
 
-or an ambitious few, it is not enough to be wealthy. It is not sufficient to be powerful, respected and renowned; such individuals must be legendary, their names and reputations greater even than themselves, more enduring than anything of human artifice save the Imperium itself. Their names must inspire awe and dread and reverence in equal measure, the mere mention of them conjuring thoughts of Gods amongst men whose power is matched only by their ambition.
+For an ambitious few, it is not enough to be wealthy. It is not sufficient to be powerful, respected and renowned; such individuals must be legendary, their names and reputations greater even than themselves, more enduring than anything of human artifice save the Imperium itself. Their names must inspire awe and dread and reverence in equal measure, the mere mention of them conjuring thoughts of Gods amongst men whose power is matched only by their ambition.
 
 Such a lust for glory would be seen as madness in many, a fool’s dream as unattainable as an audience with the Emperor Himself. But for those with the means and the will to make it happen (or die trying!) it is the culmination of a lifetime’s efforts and travails. Few who aim to become so notorious a figure ever survive to see their legend realized, their lives extinguished and their reputations condemned to trivia at best and ignominy at worst. It is a risk felt to be worth the rewards, for no man can become legendary without overcoming such challenges, and none who cannot endure such trials is fit for such lofty status in any case.
 
@@ -3351,9 +3351,9 @@ Prerequisites: Awareness, Light Sleeper, Paranoia, Perception 40 You are constan
 
 “A pleasure to meet you, sir. Allow me to introduce myself. I am your charioteer, your gatekeeper to the stars. These trade conferences are such a bore, don’t you think? We have all week to discuss the trade routes of the Expanse. Would you care to join me in a glass of amasec? Wonderful! A toast—to our endeavours.”
 
-–Navigator Gadevillious Obrex, emissary of House Vor’cle N
+–Navigator Gadevillious Obrex, emissary of House Vor’cle
 
-avigators are a fortunate few born into privilege,
+Navigators are a fortunate few born into privilege,
 
 their politically affluent clans wellsprings of intrigue
 
@@ -3471,9 +3471,9 @@ Yours in mour ning, Lord-C aptain A oife A rmenga rde Bearer of the A rmenda rde
 
 –Snikskin, Ork Kommando, explaining a plan to a group of
 
-other Orks F
+other Orks
 
-ew people would ever think of Orks as a subtle species. Generally speaking, few Orks think of themselves as subtle. Kommandos are different, the exception that proves the rule. Rare enough that many Imperial Guard commanders refuse to believe in their existence, Kommandos are nevertheless an example of Orks breaking from the stereotype of witless, bestial monsters that most humans believe them to be.
+Few people would ever think of Orks as a subtle species. Generally speaking, few Orks think of themselves as subtle. Kommandos are different, the exception that proves the rule. Rare enough that many Imperial Guard commanders refuse to believe in their existence, Kommandos are nevertheless an example of Orks breaking from the stereotype of witless, bestial monsters that most humans believe them to be.
 
 Many Kommandos are Blood Axes in origin, having learnt from and adopted a range of human battlefield tactics, such as the use of camouflage, stealth and surprise. In spite of the generally boisterous and unsubtle inclinations of Orks, they are remarkably successful in their chosen role as infiltrators, guerrillas and masters of psychological warfare, turning the belief that Orks could never sneak up on someone to their advantage by doing just that. The shock of their success at closing on enemies unseen is a terrifying thing, for even a small Ork (small being a relative term) is a deadly combatant in its own right, more than capable of tearing apart enemies with only the most basic of weaponry. At close range, an Ork is at its deadliest, and its enemies have few opportunities to bring such a resilient beast down by the time it reaches melee. The notion of having such a creature in your midst without warning, then, is not one that any soldier wishes to contemplate.
 
@@ -3535,9 +3535,9 @@ As with many Ork “professions,” Kommandos are created by equal parts instinc
 
 “Da best shoota I eva made, dat iz. Loadza barrulz, so dat it’s ded shooty. ‘Sept dat wun, ‘cos dat’s da skorcha, dat’s burny insted. Yeah, good an’ propa. An’ da bullitz is ‘splosiv...dey goez boom inna fings wot you’z shootin.’ An’ dat button dere...dat’s da best bit. Wot it duz, see, iz...iz...oh, zog. Nah, its nuffin’ boss. Nah, you’z don’t need ta see wot dat button duz...‘onist. Don’t push it!”
 
-–Last words of renowned Ork Mekboy Nazdakka Boomsnik W
+–Last words of renowned Ork Mekboy Nazdakka Boomsnik
 
-ithout Mekboyz, Orks would be unable to voyage from world to world. They would have no guns but those they stole from enemies, no vehicles, no “bionik” upgrades to make Orks stronger or faster or able to breathe underwater. In short, it is because of Mekboyz that Orks are the threat they are, for from the minds and genetic instincts of Mekboyz, comes all Ork technology.
+Without Mekboyz, Orks would be unable to voyage from world to world. They would have no guns but those they stole from enemies, no vehicles, no “bionik” upgrades to make Orks stronger or faster or able to breathe underwater. In short, it is because of Mekboyz that Orks are the threat they are, for from the minds and genetic instincts of Mekboyz, comes all Ork technology.
 
 As with much of Ork knowledge, the technical skill possessed by Mekboyz is innate, found within their genetics, more an instinctive talent than a learned skill. In spite of this, or perhaps because of it, Ork technology at its peak—normally when Mekboyz are at their most inspired and erratic—is able to accomplish things that human science struggles to achieve. The ramshackle appearance and unstable mechanisms used in the most sophisticated of Ork devices—which are normally used by Mekboyz as well, as few other Orks have the patience or inclination to figure out how such things work—seem not to hinder their function, yet when examined by the Tech- Priests of the Adeptus Mechanicus, are built in such a way that while the science behind their creation is sound, the device should not function at all due to a variety of crucial flaws and defects.
 
@@ -3589,9 +3589,9 @@ Required Career: Ork Freebooter Alternate Rank: Rank 4 or Higher (13,000 xp) Oth
 
 “I have made the pilgrimage to Holy Terra. I have knelt at the foot of the Golden Throne. I have been made to look upon His divine countenance, and it struck me blind! The Soul-Bound are forever changed. Dare you claim to be holier than I?”
 
-–Tien Voor, senior Astropath of the merchantman Solis Lux A
+–Tien Voor, senior Astropath of the merchantman Solis Lux
 
-n Astropath’s life is a hard one. Taken from their home worlds at a tender age, kept in fetid cells aboard the Blackships of the Inquisition, subjected to rigourous testing and brutal conditioning by the Scholastica Psykana, then Soul-Bound to the God-Emperor in a punishing ritual that few survive and leaves all blind, only to spend their lives toiling in a profession that causes many of their number to “burn out” from mental and psychic fatigue, it’s a wonder that any Astropath enters service with his sanity intact. But there exist a rare few for whom the journey to Terra and back again is not a grinding mechanism to ensure the survival of the Empire, but a righteous trial rewarded with epiphany and spiritual transubstantiation. For such Astropaths, the loss of their eyes is an insignificant price to pay for a brief communion with the God-Emperor. If there was ever any doubt in their hearts about the divinity of The Master of Mankind, it is burned away by the crackling psychic fires of Soul-Binding. Perhaps it is the rather recent founding of the Calixis Sector by Holy Crusade, but such viewpoints are common in the Calixis Sector—and by extension, the Koronus Expanse. Though such individuals go by many names throughout the galaxy, the Calixian Conclave of the Holy Inquisition has taken to referring to these Astropaths as Transubstantial Initiates.
+An Astropath’s life is a hard one. Taken from their home worlds at a tender age, kept in fetid cells aboard the Blackships of the Inquisition, subjected to rigourous testing and brutal conditioning by the Scholastica Psykana, then Soul-Bound to the God-Emperor in a punishing ritual that few survive and leaves all blind, only to spend their lives toiling in a profession that causes many of their number to “burn out” from mental and psychic fatigue, it’s a wonder that any Astropath enters service with his sanity intact. But there exist a rare few for whom the journey to Terra and back again is not a grinding mechanism to ensure the survival of the Empire, but a righteous trial rewarded with epiphany and spiritual transubstantiation. For such Astropaths, the loss of their eyes is an insignificant price to pay for a brief communion with the God-Emperor. If there was ever any doubt in their hearts about the divinity of The Master of Mankind, it is burned away by the crackling psychic fires of Soul-Binding. Perhaps it is the rather recent founding of the Calixis Sector by Holy Crusade, but such viewpoints are common in the Calixis Sector—and by extension, the Koronus Expanse. Though such individuals go by many names throughout the galaxy, the Calixian Conclave of the Holy Inquisition has taken to referring to these Astropaths as Transubstantial Initiates.
 
 Not content to simply ferry the messages of the God-Emperor’s servants, Transubstantial Initiates dedicate their lives to serving the will of the God-Emperor of Mankind in a more direct role. They see their psychic powers as a blessing of the God-Emperor,
 
@@ -3735,9 +3735,9 @@ Talents) are in addition to starting Skills and Talents.
 
 –Lindesfarre Schaeln, Torchbearer to the lost tribes of the
 
-Red Wastelands T
+Red Wastelands
 
-he Missionaries operating in the Expanse are a breed apart from those who serve the Emperor’s Will in the civilised space of Calixis, for they encounter terrors and wonders undreamed of by their brethren ministering to the sector. Travelling from world to world in these lawless systems and bringing the Holy Creed to those who have lost the Emperor’s light is a Missionary’s sacred duty. However, some of the roughest and most dangerous worlds in the Expanse have primitive human cultures that predate the Imperium. These heathen worlds have never heard of the God-Emperor or the Imperium of Man, and are likely to violently resist the word of the Ministorum. In these cases, a typical Missionary has little chance of converting a populace, and the Ministorum relies on the talents of the Missionaries known very informally as Torchbearers.
+The Missionaries operating in the Expanse are a breed apart from those who serve the Emperor’s Will in the civilised space of Calixis, for they encounter terrors and wonders undreamed of by their brethren ministering to the sector. Travelling from world to world in these lawless systems and bringing the Holy Creed to those who have lost the Emperor’s light is a Missionary’s sacred duty. However, some of the roughest and most dangerous worlds in the Expanse have primitive human cultures that predate the Imperium. These heathen worlds have never heard of the God-Emperor or the Imperium of Man, and are likely to violently resist the word of the Ministorum. In these cases, a typical Missionary has little chance of converting a populace, and the Ministorum relies on the talents of the Missionaries known very informally as Torchbearers.
 
 Torchbearers are sent to human cultures far from the Emperor’s light, who may worship dark and savage gods. On these worlds, where feral nomads rule and primitive weapons are the height of development, it requires a strength of body and willingness to devote years or decades to the struggle to save the inhabitants’ souls from the shadows. Too few possess the fortitude to survive in such environments let alone carry on their blessed duties; to be a Torch-bearer is to bear aloft the fire of the Imperium with which to light the way, while the spirit of the God- Emperor burns within, sustaining the Missionary in his travails.
 
@@ -3815,9 +3815,9 @@ Few choose the path of Torchbearer, for it is a harsh life devoid of even the mo
 
 –Last words of Baron Choliz Balmonte, author of The Savage
 
-Noble: One Man’s Time Among The Kroot T
+Noble: One Man’s Time Among The Kroot
 
-he Imperial Creed instructs all citizens to speak not to the alien, learn not from the alien, trust not the alien, and above all, to ensure the extinction of the alien. Despite these prohibitions, there are many who seek out the forbidden lore of xenos races and covet artefacts of alien manufacture. Within the borders of the Imperium one can always find a handful of academics and eccentrics who are self-proclaimed experts in the realm of xenos lore. For some, it is not enough to cobble together fragments of legendary and gawk over relics of indeterminate history and purpose. For some, the alien is not something to be feared and exploited. For the Xenographer, the inhuman beings of the universe are to be sought out, understood, and harnessed. Far from the centres of Imperial authority, the Xenographer thrives, called to uncharted reaches such as the Koronus Expanse by the siren song of xenos lore to be gleaned from races both living and dead.
+The Imperial Creed instructs all citizens to speak not to the alien, learn not from the alien, trust not the alien, and above all, to ensure the extinction of the alien. Despite these prohibitions, there are many who seek out the forbidden lore of xenos races and covet artefacts of alien manufacture. Within the borders of the Imperium one can always find a handful of academics and eccentrics who are self-proclaimed experts in the realm of xenos lore. For some, it is not enough to cobble together fragments of legendary and gawk over relics of indeterminate history and purpose. For some, the alien is not something to be feared and exploited. For the Xenographer, the inhuman beings of the universe are to be sought out, understood, and harnessed. Far from the centres of Imperial authority, the Xenographer thrives, called to uncharted reaches such as the Koronus Expanse by the siren song of xenos lore to be gleaned from races both living and dead.
 
 Xenographers fancy themselves scholars and explorers, people of cunning and bravery with the mental fortitude needed to master alien secrets with their sanity intact. Within the Expanse, free from the dictates of Imperial law, Xenographers are found indexing the remains xenos ruins, disinterring the contents of alien tombs, and entreating extant xenos breeds to parley. It is this firsthand experience that separates a true Xenographer from the poseur students of xenoarcana that pollute the halls of academia with their petty conjectures.
 
@@ -4269,9 +4269,9 @@ You have been vouched for and deemed sufficiently valuable to the works and caus
 
 –From the Benediction of Chaplain Tersius Edwardo on the
 
-departure of Eternal Righteousness into the Expanse T
+departure of Eternal Righteousness into the Expanse
 
-he Expanse offers a great many opportunities for profit and glory for a Rogue Trader and his crew. It is also a place where archeotech devices buried for uncounted millennia wait to be discovered, where xenos items can be acquired with little or no Inquisitorial scrutiny, and strange and esoteric weapons and devices can be used far from the prying eyes of the Departmento Munitorum.
+The Expanse offers a great many opportunities for profit and glory for a Rogue Trader and his crew. It is also a place where archeotech devices buried for uncounted millennia wait to be discovered, where xenos items can be acquired with little or no Inquisitorial scrutiny, and strange and esoteric weapons and devices can be used far from the prying eyes of the Departmento Munitorum.
 
 This chapter covers just a few of the myriad weapons, armour, gear, and other devices available for a Rogue Trader and his crew. A great many of them are strange and exotic weapons, far beyond the reach of an average Imperial citizen. However, Rogue Traders are certainly no average citizens, and an enterpris ing Rogue Tr ader and his cadre may well find themselves with some of the items on these pages.
 
@@ -4281,9 +4281,9 @@ This chapter covers just a few of the myriad weapons, armour, gear, and other de
 
 “In my many years of negotiations, trade deals, ill-conceived quests, and outright wars in the Koronus Expanse, I have found one maxim that consistently holds true. My inferno pistol solves all problems.”
 
-–Kurai Yume, Seneschal to the Rogue Trader Sarvus Trask T
+–Kurai Yume, Seneschal to the Rogue Trader Sarvus Trask
 
-he Imperium is a galaxy of firearms, from the robust and reliable las-weaponry of the Imperial Guard, to the crude stub-guns of the Calixis Sector’s underhives, to the mighty bolters of the Adeptus Astartes. In the dangerous Koronus Expanse, it is a rare Rogue Trader who does not carry a gun.
+The Imperium is a galaxy of firearms, from the robust and reliable las-weaponry of the Imperial Guard, to the crude stub-guns of the Calixis Sector’s underhives, to the mighty bolters of the Adeptus Astartes. In the dangerous Koronus Expanse, it is a rare Rogue Trader who does not carry a gun.
 
 ## LAS WEAPONS
 
@@ -4879,9 +4879,9 @@ Flechette Blasters are terrifyingly effective xenos weapons of uncertain origin 
 
 “Though it is far more efficient to eliminate any opposition at range, those struck down with my axe I dispatch in the name of the Omnissiah.”
 
-–Explorator Orpheus M
+–Explorator Orpheus
 
-elee weapons are even more ubiquitous in the 41st Millennium than ranged weapons, from the simple utilitarian knives of hab residents to the power weapons carried by officers in the Imperial Guard and Imperial Navy. All melee weapons listed here require one hand to use unless stated otherwise.
+Melee weapons are even more ubiquitous in the 41st Millennium than ranged weapons, from the simple utilitarian knives of hab residents to the power weapons carried by officers in the Imperial Guard and Imperial Navy. All melee weapons listed here require one hand to use unless stated otherwise.
 
 ## PRIMITIVE WEAPONS
 
@@ -5333,9 +5333,9 @@ As most solid projectile weapons rely on a chemical detonation to provide thrust
 
 “Armour? Pah! Better to not get shot in the first place, I say.”
 
-–The late Torchbearer Volin Trel A
+–The late Torchbearer Volin Trel
 
-s long as there have been weapons, there have been ways to protect against them. Body armour in the Imperium ranges from the simple and flexible armoured bodygloves used by scouts and assassins, to the massive adamantine and ceramite plates of power armour.
+As long as there have been weapons, there have been ways to protect against them. Body armour in the Imperium ranges from the simple and flexible armoured bodygloves used by scouts and assassins, to the massive adamantine and ceramite plates of power armour.
 
 #### DELPHIS MARK II “IRONCLAD” HEAV Y POWE R ARMOUR
 
@@ -5375,9 +5375,9 @@ Frost Armour comes with a re-breather to protect against flame and smoke inhalat
 
 “Emperor’s teeth, why aren’t our lasguns hurting it?”
 
-–Armsman Rafialle LaForn D
+–Armsman Rafialle LaForn
 
-espite the protection offered by physical armour, many situations do not allow it to be worn in such an overt manner. Protective force fields have the benefit of being generally easy to conceal, as well as offering protection superior to all but the finest armoured systems. Each is a valuable tech-relic possibly centuries old, nearly impossible to recreate.
+Despite the protection offered by physical armour, many situations do not allow it to be worn in such an overt manner. Protective force fields have the benefit of being generally easy to conceal, as well as offering protection superior to all but the finest armoured systems. Each is a valuable tech-relic possibly centuries old, nearly impossible to recreate.
 
 A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack may have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast quality).
 
@@ -5511,9 +5511,9 @@ s, foe of mean hen fighting a of advice. W hter, a word My daug assume the tocra
 
 “The Expanse offers a million and one wonders, and I wish only to claim them all.”
 
-–Rogue Trader Lady Sun Lee T
+–Rogue Trader Lady Sun Lee
 
-he equipment a Rogue Trader has access to is as varied as the worlds in the Imperium, and can be used for any number of tasks. This chapter ranges from the clothing a Rogue Trader may wear, to gear he may need when stranded on a strange world.
+The equipment a Rogue Trader has access to is as varied as the worlds in the Imperium, and can be used for any number of tasks. This chapter ranges from the clothing a Rogue Trader may wear, to gear he may need when stranded on a strange world.
 
 ## CLOTHING
 
@@ -5961,9 +5961,9 @@ While the search for priceless archeotech is one of the most profitable endeavou
 
 “If the human body is simply a machine, why not replace the defective parts?”
 
-–Magos Biologis Kralor T
+–Magos Biologis Kralor
 
-he replacement and repair of the human form with machines is commonplace within the Imperium. Indeed, some groups amongst humanity, foremost the Adeptus Mechanicus, encourage it. Bionic eyes, limbs, cranial jacks, and other augmetics are a part of life for many Imperial citizens, though there are other, more radical bionics as well.
+The replacement and repair of the human form with machines is commonplace within the Imperium. Indeed, some groups amongst humanity, foremost the Adeptus Mechanicus, encourage it. Bionic eyes, limbs, cranial jacks, and other augmetics are a part of life for many Imperial citizens, though there are other, more radical bionics as well.
 
 #### BLACKBONE BRACING
 
@@ -6009,9 +6009,9 @@ This is simply an emergency life support system built into the chest and wired i
 
 “Well, ‘course dis one’s betta! It’s lotz ‘eavier, and gots dem spikey bitz on de ends.”
 
-–Anonymous Ork I
+–Anonymous Ork
 
-n a galaxy of guns and swords, Ork weapons stand apart. Ork weapon design is slavishly devoted to two principles— bigger is always better, and more is always better. Since players can choose to play Ork Explorers, the Ork Armoury has been separated in this book from other weapons for convenience. Orks tend to prefer their own weapons to those of other races, anyway! Throughout this armoury, most items have two different Availabilities listed. The first is for non-Ork Explorers, the second is for Ork Explorers.
+In a galaxy of guns and swords, Ork weapons stand apart. Ork weapon design is slavishly devoted to two principles— bigger is always better, and more is always better. Since players can choose to play Ork Explorers, the Ork Armoury has been separated in this book from other weapons for convenience. Orks tend to prefer their own weapons to those of other races, anyway! Throughout this armoury, most items have two different Availabilities listed. The first is for non-Ork Explorers, the second is for Ork Explorers.
 
 ## GUNZ
 
@@ -6242,9 +6242,9 @@ Table 3—20: Ork Armour
 
 “They may look like something you’d see on a muck-covered feral worlder, but their weapons are actually strangely advanced.”
 
-–Xenographer Klung L
+–Xenographer Klung
 
-ike the Orks, Kroot Explorers have their own armoury separated from the remainder of the book for their convenience. Unlike Ork Explorers, however, Kroot are perfectly willing to use other species equipment, which is why the Kroot Armoury is smaller.
+Like the Orks, Kroot Explorers have their own armoury separated from the remainder of the book for their convenience. Unlike Ork Explorers, however, Kroot are perfectly willing to use other species equipment, which is why the Kroot Armoury is smaller.
 
 Throughout this armoury, most items have two different Availabilities listed. The first is for non-Kroot Explorers, the second is for Kroot Explorers.
 
@@ -6301,9 +6301,9 @@ SERVING ABOA RD A STA RSHIP • NEW STA RSHIP HULLS • SHIP BACKGROUND PA CKA G
 
 “O Eternal God Emperor: be pleased to receive into thy protection the souls of thy servants of the Fleet: Preserve us from the dangers of the void and our foes: That we may be a bulwark unto our fellow man and a shield for those who pass through the void, And we may return in triumph to praise your holy name.
 
-–Common Ministorum prayer aboard Battlefleet Calixis T
+–Common Ministorum prayer aboard Battlefleet Calixis
 
-here are thousands of different types of starships in the Imperium, from the vast warships of the Imperial fleet and Mechanicus mass conveyors to tramp freighters and lean sprint traders. In addition, even two starships of the same “class” may be wildly different, based on the shipyards they were built in and centuries of service and repair. A Rogue Trader could possess any one of these myriad vessels, and upon doing so is likely to customise it even more, to suit his needs.
+There are thousands of different types of starships in the Imperium, from the vast warships of the Imperial fleet and Mechanicus mass conveyors to tramp freighters and lean sprint traders. In addition, even two starships of the same “class” may be wildly different, based on the shipyards they were built in and centuries of service and repair. A Rogue Trader could possess any one of these myriad vessels, and upon doing so is likely to customise it even more, to suit his needs.
 
 This chapter provides information about life aboard a starship, then details new starship hulls, ship background packages, and new essential and supplemental components. Finally it provides rules for Ship Upgrades, additional ways to customise a vessel. Lastly, it presents four example starships, pre-built and available for players who want to begin playing ROGUE TRADER immediately.
 
@@ -6385,9 +6385,9 @@ Many captains choose to ignore such activities unless they interfere with the pe
 
 ““Never trust an Orion-class ship; they’re all temperamental and flighty, but that’s better than the Jerichos, who are just lazy. The best ships are the Navy classes, Swords and Lunars. Dutiful. Honourbound. You can trust them.”
 
-- Bosun Bregan, apparently misunderstanding the question T
+- Bosun Bregan, apparently misunderstanding the question
 
-here are thousands (if not more) of different hull types in the Imperium alone, and many are used in some form or another by Rogue Traders. These hulls are all provided as additional options for players when they are building their starships. Most are the stripped down hulls of the Rogue Trader example starships found on page 211 of ROGUE TRADER and pages 165-168 of this book. This allows players to build variations of these famous vessels.
+There are thousands (if not more) of different hull types in the Imperium alone, and many are used in some form or another by Rogue Traders. These hulls are all provided as additional options for players when they are building their starships. Most are the stripped down hulls of the Rogue Trader example starships found on page 211 of ROGUE TRADER and pages 165-168 of this book. This allows players to build variations of these famous vessels.
 
 #### TRA NSPORTS
 
@@ -6483,9 +6483,9 @@ The cruiser is popular amongst Rogue Traders who can afford it, although they of
 
 “The people made the ornate building their palace, and shunned the catacombs beneath, never realizing both ‘palace’ and ‘catacombs’ were but aspects of the Wrath of Terra, buried on the planet three millenia before.”
 
-–A History of the Latter Calixian Crusades E
+–A History of the Latter Calixian Crusades
 
-very voidship has a history. Every voidship also has a personality, quirks of machine-spirit that make each ship unique. However, this in no way makes all ships’ spirits equal. Where some are bold, others are timid, and while some are diligent and dutiful, others are flighty and disloyal. This can be affected by a variety of factors, from the yards where the starship was constructed, to the worlds it has visited, to the battles it has fought. Some captains study these factors, trying to determine what factors will craft a ship that will best suit their needs. They then may spend vast sums of time and resources to find a ship that they think fits these factors, in the hopes that it will indeed serve them in the way they desire. Sometimes, they’re even right. Ship background packages provide a way for Explorers to select their ship background, rather than rolling for it randomly. Instead of rolling on the Complications Tables, the Explorers can exchange some of their Ship Points to select a background package for their ship.
+Every voidship has a history. Every voidship also has a personality, quirks of machine-spirit that make each ship unique. However, this in no way makes all ships’ spirits equal. Where some are bold, others are timid, and while some are diligent and dutiful, others are flighty and disloyal. This can be affected by a variety of factors, from the yards where the starship was constructed, to the worlds it has visited, to the battles it has fought. Some captains study these factors, trying to determine what factors will craft a ship that will best suit their needs. They then may spend vast sums of time and resources to find a ship that they think fits these factors, in the hopes that it will indeed serve them in the way they desire. Sometimes, they’re even right. Ship background packages provide a way for Explorers to select their ship background, rather than rolling for it randomly. Instead of rolling on the Complications Tables, the Explorers can exchange some of their Ship Points to select a background package for their ship.
 
 #### THULIAN EXPLORA TORVE SSEL
 
@@ -6537,9 +6537,9 @@ For most of these ships, the flight to the surface proves to be their last. Crip
 
 <!-- page 157 -->
 
-## Additional Components T
+## Additional Components
 
-he following is a list of starship Components designed to supplement the Component lists found on pages 199- 208 of ROGUE TRADER. The following Components may be used to construct the Explorers’—or an NPC—starship as normal, following all the restrictions found in the core rules.
+The following is a list of starship Components designed to supplement the Component lists found on pages 199- 208 of ROGUE TRADER. The following Components may be used to construct the Explorers’—or an NPC—starship as normal, following all the restrictions found in the core rules.
 
 ## ESSENTIAL COMPONENTS
 
@@ -6943,9 +6943,9 @@ Component follows all rules for Lances.
 
 “I find them so much more reliable than a regular crew. Not only will they throw themselves to certain destruction at a word, but there is infinitely less complaining when they do so.”
 
-–Lord-captain Honorus Vax, on the virtues of servitors O
+–Lord-captain Honorus Vax, on the virtues of servitors
 
-ne of the reasons few Imperial starships are alike, even when built from the same basic template, is that over the centuries a starship is in service it undergoes innumerable customisations and modifications. This holds doubly true for a Rogue Trader’s vessel. Not only has the ship likely been passed down through generations of captains, but it is also flown to the far reaches of the galaxy, where regular and reliable maintenance is impossible to come by. Repairs can be ‘unconventional’ at best. In addition, a wise Rogue Trader knows when and how to customise his vessel to suit his needs.
+One of the reasons few Imperial starships are alike, even when built from the same basic template, is that over the centuries a starship is in service it undergoes innumerable customisations and modifications. This holds doubly true for a Rogue Trader’s vessel. Not only has the ship likely been passed down through generations of captains, but it is also flown to the far reaches of the galaxy, where regular and reliable maintenance is impossible to come by. Repairs can be ‘unconventional’ at best. In addition, a wise Rogue Trader knows when and how to customise his vessel to suit his needs.
 
 Upgrades to ships, their supplies, and crews offer affluent Explorers additional means to improve their ship without acquiring or replacing Components or obtaining a new hull. Instead, upgrades augment a ship’s existing Components. They can be anything from longer range macrocannons to an extensive stock of starcharts.
 
@@ -7273,9 +7273,9 @@ Emissary of the Imperator, Martial Hubris
 
 “What I cannot crush with words, I will crush with the tanks of the Imperial Guard!”
 
-–Lord Solar Macharius T
+–Lord Solar Macharius
 
-here is a wide range of vehicles in the 41st millennium, from an average citizen’s ground vehicle and noble’s speeder, to the mighty tanks of the Imperial Guard, to the flyers and spacecraft soaring high over a planet. For a Rogue Trader, vehicles are essential tools. Heavy landers and lifters are used to transport trade goods from orbiting starships to a planet’s surface, and crewmembers and supplies up from the planet to the starships above. The Rogue Trader’s representatives use armoured speeders or luxury ground transports to travel to essential meetings with dignitaries, potential partners, and future rivals. And, when the Rogue Trader must go to war, his soldiers are accompanied by a host of tanks, transports, and armoured flyers and landing craft.
+There is a wide range of vehicles in the 41st millennium, from an average citizen’s ground vehicle and noble’s speeder, to the mighty tanks of the Imperial Guard, to the flyers and spacecraft soaring high over a planet. For a Rogue Trader, vehicles are essential tools. Heavy landers and lifters are used to transport trade goods from orbiting starships to a planet’s surface, and crewmembers and supplies up from the planet to the starships above. The Rogue Trader’s representatives use armoured speeders or luxury ground transports to travel to essential meetings with dignitaries, potential partners, and future rivals. And, when the Rogue Trader must go to war, his soldiers are accompanied by a host of tanks, transports, and armoured flyers and landing craft.
 
 impassable to anything with tyres or treads, as well as climb steep inclines, making them extremely useful on frontier worlds and military situations.
 
@@ -7393,9 +7393,9 @@ Flowing water approximately 1 metre deep, rocky and unstable terrain, thick fore
 
 “Fire! Fire until they see the glow of our barrels!”
 
-–Tank-master Roke, the Third Invasion of Lucin’s Breath P
+–Tank-master Roke, the Third Invasion of Lucin’s Breath
 
-layers operating vehicles may take Actions during their Turns in a Combat Round. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories, Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions.
+Players operating vehicles may take Actions during their Turns in a Combat Round. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories, Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions.
 
 Some vehicles have multiple crew members. In this case, the driver’s Initiative roll will determine the Initiative of the remaining crew. The order of Initiative should be rearranged so the crewmember who rolled highest Initiative takes his turn immediately after the driver, then the crewmember with the next highest Initiative, and so-forth. Each crewmember may take a different Action. For example, a driver may move the vehicle, while the gunners spray their targets with shots. Each crew may only take up to one full Action, however, and some Actions may be precluded by others. If two potential Actions conflict, the driver’s Action has priority.
 
@@ -7487,9 +7487,9 @@ skimmer an extra boost of power to fly over a deep chasm.
 
 “When on a primitive world, never underestimate the impact a flyer has on the local population.”
 
-–Lady Sun Lee A
+–Lady Sun Lee
 
-erial combat is unique in warfare. Swift flyers cross vast distances in minutes, lumbering bombers pummel targets on the ground from high above, and 2,000 metres in the air, sleek fighter craft duel at supersonic speeds.
+Aerial combat is unique in warfare. Swift flyers cross vast distances in minutes, lumbering bombers pummel targets on the ground from high above, and 2,000 metres in the air, sleek fighter craft duel at supersonic speeds.
 
 Aerial combat in Rogue Trader is represented in a similar fashion to regular and space combat, but with several key differences to both. When fighting in the air, position and manoeuvre is the key. An attacker tries to acquire his target’s tail and stay on it, while the target desperately tries to break away and escape—or perhaps loop around and end up on his attacker’s tail in turn. Aerial combat is a true duel, decided less by the performance of the machines involved and more by the raw skill of the pilots.
 
@@ -8029,9 +8029,9 @@ NEW NAVIGATOR POWERS • NEW ASTROPATH POWERS • THEOSOPHAMY • ASTROPATHS AND
 
 –Attributed to Alenna Term’L, Head Navigator of the Aquila
 
-Ascending, presumed lost in the Koronus Expanse 635.M41 N
+Ascending, presumed lost in the Koronus Expanse 635.M41
 
-avigators and Astropaths are a necessity on board any
+Navigators and Astropaths are a necessity on board any
 
 vessel capable of travelling through the Immaterium.
 
@@ -8071,9 +8071,9 @@ This chapter expands upon the rules, powers, and information on psychic powers a
 
 –Navigator Veech Yeshar, prior to his execution for heresy
 
-by the Ordo Calixis in M40. N
+by the Ordo Calixis in M40.
 
-avigators have the ability to sense the ebb and flow
+Navigators have the ability to sense the ebb and flow
 
 of the currents of the mysterious realm of the warp.
 
@@ -8299,9 +8299,9 @@ Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Telepathy Beacon 
 
 –Excerpt from the Catechisms of Soul-binding, Calixian
 
-Edition T
+Edition
 
-he psychic discipline of Theosophamy is a rare and esoteric art that focuses, and concentrates upon, the manipulation of the Warp and its interaction on the real universe. This discipline is focused more upon ritual and control instead of unleashing the raw power of the Warp, as it is primarily used to disrupt or seal breaches in the barrier between the real world and the empyrean, as opposed to simply opening them and directing that power.
+The psychic discipline of Theosophamy is a rare and esoteric art that focuses, and concentrates upon, the manipulation of the Warp and its interaction on the real universe. This discipline is focused more upon ritual and control instead of unleashing the raw power of the Warp, as it is primarily used to disrupt or seal breaches in the barrier between the real world and the empyrean, as opposed to simply opening them and directing that power.
 
 Astropaths can make use of Theosophamy through their soul–bond with the God–Emperor. In a sense, the Astropath is considered to be ‘holy,’ granting greater power over the Warp and the ability to banish the daemonic. By tapping into their soul–bond, the Astropath can perform amazing psychic feats that an average sanctioned psyker wouldn’t normally be able to do. This is where the true power of the Astropath’s bond with the Emperor lies.
 
@@ -8437,9 +8437,9 @@ a single melee weapon with this energy. This energy only lasts for a short amoun
 
 “Our voices sing out as one to the cosmos.”
 
-–Mistress Oghanna, Mind-Speaker of the Bansidhe A
+–Mistress Oghanna, Mind-Speaker of the Bansidhe
 
-n Astropathic Choir can provide ships with muchneeded range and extended abilities that wouldn’t normally be possible with a single Astropath. The most common use of the Astropathic Choir is to boost astropathic signals across space. This might be done in order for a message to be able to reach a far-off Astropathic Relay, or to send a clearer, more complex message.
+An Astropathic Choir can provide ships with muchneeded range and extended abilities that wouldn’t normally be possible with a single Astropath. The most common use of the Astropathic Choir is to boost astropathic signals across space. This might be done in order for a message to be able to reach a far-off Astropathic Relay, or to send a clearer, more complex message.
 
 To form an Astropathic Choir, there needs to be at least two Astropaths—however, this is an extreme minimum and only provides a minimal boost to the Choir Leader’s abilities. The Adeptus Astra Telepathica of the Calixis Sector considers an optimal Astropathic Choir to consist of at least five Astropaths in addition to the Choir Leader. On worlds like sector capitals, an Astropathic Choir would consist of dozens if not hundreds of Astropaths. Many of these choir members are weaker psykers who can only function effectively within a choir—these souls are usually the first to have their minds fracture and suffer burn-out.
 
@@ -8465,9 +8465,9 @@ For those wishing to make use of Astropathic Choirs, it might be important to kn
 
 “There is no nobler endeavour than the pursuit of war.”
 
-—Attributed to Lord Militant Angevin O
+—Attributed to Lord Militant Angevin
 
-ne should never underestimate the resourcefulness and abilities of the ship’s Astropaths and Navigators in times of combat. This is doubly true in the heat of starship combat. Aside from the various powers and abilities that can assist with starship combat, below is a list of actions that can be accomplished by both Navigators and Astropaths during combat in space. These actions follow the rules for starship actions listed in ROGUE TRADER.
+One should never underestimate the resourcefulness and abilities of the ship’s Astropaths and Navigators in times of combat. This is doubly true in the heat of starship combat. Aside from the various powers and abilities that can assist with starship combat, below is a list of actions that can be accomplished by both Navigators and Astropaths during combat in space. These actions follow the rules for starship actions listed in ROGUE TRADER.
 
 #### ASTROPATH ACTIONS
 
@@ -8601,9 +8601,9 @@ CHALLENGES • META AND BACKGROUND ENDEAVOURS • SAMPLE META ENDEAVOUR • EXPA
 
 “Fascinating. I did not expect your proposed ‘hostile takeover’ of this venture to be quite so...hostile.”
 
-–Magos Kell, to Rogue Trader Aspyce Chorda T
+–Magos Kell, to Rogue Trader Aspyce Chorda
 
-he ROGUE TRADER Core Rulebook presents the basic mechanics behind gameplay in Chapter 9: Playing the Game. In this chapter, several aspects of gameplay are expanded, to create a more versatile ruleset and richer game experience.
+The ROGUE TRADER Core Rulebook presents the basic mechanics behind gameplay in Chapter 9: Playing the Game. In this chapter, several aspects of gameplay are expanded, to create a more versatile ruleset and richer game experience.
 
 The four primary focuses for this chapter are Social interaction Challenges, Meta and Background Endeavours, Expanded Acquisition Rules, and rules covering Ship Roles. Of these, the Meta and Background Endeavours and Expanded Acquisition Rules are expanded developments on existing rules, while social interaction Challenges and Ship Roles are new (however, social interaction Challenges are very similar to Exploration and Investigation Challenges).
 
@@ -8613,9 +8613,9 @@ The four primary focuses for this chapter are Social interaction Challenges, Met
 
 “Negotiate? Hah! Just how much of a threat do you expect these primitives to pose?”
 
-–The late Chartist Captain Aozl Scane W
+–The late Chartist Captain Aozl Scane
 
-hile martial and exploration skills are important in executing a Warrant of Trade, so too are interaction Skills. A Rogue Trader’s wit and charm can open more doors than any key, and his guile can kill just as easily as a well-aimed bolter. The following section will give players and Game Masters alike some guidelines on how to use both interaction and knowledge Skills to improve the quality of their gaming experience.
+While martial and exploration skills are important in executing a Warrant of Trade, so too are interaction Skills. A Rogue Trader’s wit and charm can open more doors than any key, and his guile can kill just as easily as a well-aimed bolter. The following section will give players and Game Masters alike some guidelines on how to use both interaction and knowledge Skills to improve the quality of their gaming experience.
 
 The use of interaction and knowledge Skills to achieve goals is an excellent role-playing opportunity for both the players and the GM. The following rules for using these skills create a handy way to measure the success, or lack thereof, of the players’ interactions with NPCs within a game. That being said, social interaction rules should not be a substitute for good role playing. Instead, they should be used in complement with role playing a scene, with successes and failures simulating the give and take of a conversation with someone who may or may not have the players’ best interests in mind.
 
@@ -8687,9 +8687,9 @@ The difficulty of each individual test is set by the GM on a case by case basis,
 
 “My dear sir. The Imperium is not interested in your planet’s resources. For the Imperium of Man, your planet is a resource.”
 
-–Administratum Quaestor Soal D’lok M
+–Administratum Quaestor Soal D’lok
 
-eta and Background Endeavours are new Endeavours designed to give players and Game Masters more tools with which to flesh out their part of the Rogue Trader setting.
+Meta and Background Endeavours are new Endeavours designed to give players and Game Masters more tools with which to flesh out their part of the Rogue Trader setting.
 
 Meta Endeavours seek to expand the scope of Common Endeavours by creating campaign-scale Endeavours for the Explorers to take part in. While Common Endeavours as described in Rogue Trader are indeed grand and far reaching, they are, at their heart, one-off adventures. Even the Grandest of Common Endeavours are designed to be part of a larger campaign, and are therefore short-lived by nature. Meta Endeavours allow Common Endeavours to be strung together into large, involved story arcs and even whole campaigns.
 
@@ -9131,9 +9131,9 @@ Themes: Criminal, Trade With the help of their Tech Priest accomplice, the Explo
 
 –Rogue Trader Lidiah Yefremova, captain of the Trade
 
-Frigate Litvyak A
+Frigate Litvyak
 
-s befits the spirit of a Rogue Trader game, Explorers are commonly the holders of incredible amounts of wealth and power, and are constantly looking for ways to acquire more. As stated in ROGUE TRADER page 270, this wealth isn’t simply hard currency, although there is plenty of that. A Rogue Trader’s wealth, and that of his select officers, also comes from his ship, residuals from trade routes, standing in Imperial society, investments on a hundred worlds, and countless other sources. This seemingly endless supply of wealth tends to engender a rather imprudent attitude among Explorers, wherein they take Profit Factor for granted. They get to believing that every problem can be solved by throwing money at it, and that everything is theirs for the asking, or the taking. The expanded Acquisition rules presented here are designed as a way for Game Masters to help curb this by applying consequences to an Explorers’ tendency toward unbridled spending. This spending can put undue strain on their finances and reputation, as well as attract the attention of thieves, con-men and other undesirables.
+As befits the spirit of a Rogue Trader game, Explorers are commonly the holders of incredible amounts of wealth and power, and are constantly looking for ways to acquire more. As stated in ROGUE TRADER page 270, this wealth isn’t simply hard currency, although there is plenty of that. A Rogue Trader’s wealth, and that of his select officers, also comes from his ship, residuals from trade routes, standing in Imperial society, investments on a hundred worlds, and countless other sources. This seemingly endless supply of wealth tends to engender a rather imprudent attitude among Explorers, wherein they take Profit Factor for granted. They get to believing that every problem can be solved by throwing money at it, and that everything is theirs for the asking, or the taking. The expanded Acquisition rules presented here are designed as a way for Game Masters to help curb this by applying consequences to an Explorers’ tendency toward unbridled spending. This spending can put undue strain on their finances and reputation, as well as attract the attention of thieves, con-men and other undesirables.
 
 While it’s true that one has to spend money to make money, and that all influence ultimately flows from wealth, it’s always a dangerous thing to take one’s wealth for granted. Assuming that the Thrones or the influence or the favours will be there every time all the time has been the death of more than one over-confident Rogue Trader. Amongst the labyrinthine Imperial bureaucracy and decentralised and sometimes incompatible banking systems of interstellar commerce, sometimes a Rogue Trader’s access to his wealth can be inconsistent. Lines of credit can suddenly dry up, contacts disappear, banking houses go bankrupt, investments fail, liens can be put on resources or one can find his wealth several star systems away with no means of reaching it. Commonplace mishaps like these should, and often do, make Rogue Traders and their companions careful with their money. They see money, power and influence as a strategic resource to be carefully husbanded and used in such a way that it is always there and provides the maximum benefit. Those that don’t, those who take it for granted and don’t pay their wealth the attention it deserves, can easily end up debt-ridden, confined to an enforcers’ gaol, pressed into servitude, or worse.
 
@@ -9771,9 +9771,9 @@ THEGUARDIAN OF THE MAW • IN AND AROUND PORT WANDER • NOTABLE PERSONS OF PORT
 
 “Home? Nay, for my home is where my heart truly lies, and that is my true love, my Tremi. She is more my mistress, for I may only tarry a short while before I must be off, and her eye does indeed Wander to others when I am away.”
 
-–Rogue Trader Alton Keller, captain of the Lux Extremis L
+–Rogue Trader Alton Keller, captain of the Lux Extremis
 
-as one of the more impressive or honoured installations of the Imperial Navy and Battlefleet Calixis. Though technically a Navy station, Port Wander would not exist without the support and trade of various Imperial Adeptus, chartist captains, and Rogue Traders, a point that rankles many prideful Naval officers. Those assigned there frequently view their posting as a punishment or an attempt by enemies in the service to drydock their careers, and typically serve with resentment bordering on bitterness. In addition, the station is filled with swaggering civilian captains, merchants fat of purse and jowl, and interfering factions of every sort, from supercilious Administratum functionaries to scheming Inquisitorial acolytes. Port Wander is far more than a simple military base.
+Las one of the more impressive or honoured installations of the Imperial Navy and Battlefleet Calixis. Though technically a Navy station, Port Wander would not exist without the support and trade of various Imperial Adeptus, chartist captains, and Rogue Traders, a point that rankles many prideful Naval officers. Those assigned there frequently view their posting as a punishment or an attempt by enemies in the service to drydock their careers, and typically serve with resentment bordering on bitterness. In addition, the station is filled with swaggering civilian captains, merchants fat of purse and jowl, and interfering factions of every sort, from supercilious Administratum functionaries to scheming Inquisitorial acolytes. Port Wander is far more than a simple military base.
 
 ocated at the very fringes of the sector, Port Wander is often
 
@@ -10307,9 +10307,9 @@ Port Wander hosts the Honourable Representative Pultarch Norn, representing Hous
 
 ## The Law on the
 
-## Port A
+## Port
 
-s an Imperial Naval installation, law enforcement nominally falls under the jurisdiction of the station’s Naval Provost authorities and the Navy branch of the Commissariat. Normally this would be sufficient to ensure law and order. However, the majority of Port Wander’s population is not Navy personnel, which creates problems.
+As an Imperial Naval installation, law enforcement nominally falls under the jurisdiction of the station’s Naval Provost authorities and the Navy branch of the Commissariat. Normally this would be sufficient to ensure law and order. However, the majority of Port Wander’s population is not Navy personnel, which creates problems.
 
 Under the terms of the Grand Alignment, the Imperial Navy officially handles the enforcement of Imperial Law on Port Wander, though the Provost and Commissariat retain a solid presence on the station. However, their activities are directed towards ensuring Naval personnel obey station and shipboard conduct regulations, or at least keep civilian disruptions to a minimum. Violators are dealt with harshly, keeping the stockyards busy across all watches. Civilians found guilty in Naval courts often find themselves sent directly to the pressment centres, where they are offloaded onto the next warship. That said, Naval enforcement does not often concern itself with civilian matters, unless it directly effects the Navy’s operations.
 

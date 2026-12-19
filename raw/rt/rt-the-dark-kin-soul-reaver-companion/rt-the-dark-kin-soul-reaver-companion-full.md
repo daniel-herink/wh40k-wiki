@@ -19,9 +19,9 @@ body_font_size: 10.0
 
 “Power is available to anyone with the ambition to do whatever is necessary to grasp it, but only the cunning can survive it. What depths will you tread for power? How long do you think you can walk amidst its venomed barbs before reaching the end of your path?”
 
-–Archon Salaine Morn T
+–Archon Salaine Morn
 
-his web-exclusive supplement to The Soul Reaver provides new options for Dark Eldar Explorers that players and Game Masters alike can use alongside the Kabalite Warrior Career Path featured in the main volume to explore new facets of the insidious Dark Eldar. This supplement requires a copy of the Rogue Trader Core Rulebook for use.
+This web-exclusive supplement to The Soul Reaver provides new options for Dark Eldar Explorers that players and Game Masters alike can use alongside the Kabalite Warrior Career Path featured in the main volume to explore new facets of the insidious Dark Eldar. This supplement requires a copy of the Rogue Trader Core Rulebook for use.
 
 ### FANTASY
 
@@ -59,9 +59,9 @@ to rule queries, or just to pass on greetings, visit us online at
 
 “Anything less than perfection is waste.”
 
-–Anyalra, Succubus of the Cult of the Withered Blade T
+–Anyalra, Succubus of the Cult of the Withered Blade
 
-hough the high towers of the Kabals may be the centres of political power in Dark Eldar society, the arenas of the Wych cults are the beating, bloody hearts
+Though the high towers of the Kabals may be the centres of political power in Dark Eldar society, the arenas of the Wych cults are the beating, bloody hearts
 
 of their settlements. As
 
@@ -155,9 +155,9 @@ Advance Cost Type Prerequisites Trade (Chymist) +20 100 Skill Trade (Chymist) +1
 
 “Kill in a single pass, without slowing, without hesitation. Relish knowing that your foe is dead before he does.”
 
-–Idris Cwn’Anwn, Dark Eldar Mercenary T
+–Idris Cwn’Anwn, Dark Eldar Mercenary
 
-he Eldar claim to have mastered the subtle nuances of gravity long before humanity mastered bipedal motion. Regardless of any truth or falsehood behind this assertion, the Eldar have danced on the wind since before their empire collapsed in a horrific pit of its own decadence.
+The Eldar claim to have mastered the subtle nuances of gravity long before humanity mastered bipedal motion. Regardless of any truth or falsehood behind this assertion, the Eldar have danced on the wind since before their empire collapsed in a horrific pit of its own decadence.
 
 The Dark Kin of Commorragh turn their mastery of gravity to the wickedest of ends, much as they do with all of their eldritch knowledge, twisting this apparent miracle for their sadistic purposes until sheer terror overshadows any awe it might inspire in onlookers.
 
@@ -223,9 +223,9 @@ The Explorer may make a melee Called Shot Attack Action in place of the Standard
 
 “Knowledge is valuable, yes, but you can’t teach inspiration. You have to find it yourself. You have to tear it out, bloody and thrashing. And once you do—once it’s in your grip—you can start to create something truly worthwhile.”
 
-–Haemonculus Anasta Skaein T
+–Haemonculus Anasta Skaein
 
-he Dark Eldar see the art of manipulating as they see everything else; it is a thing to be mastered utterly, so that it can be used in the most depraved ways imaginable to assuage the Prince of Excess’ eternal gnawing at their haggard and worn souls. The body is ultimately disposable to the Dark Eldar—the Haemonculi in their shadowy pits long-ago conquered death. But nothing in their power can overcome the grip of Slaanesh upon their immortal essence. Nor is it the pain of the body that they crave in others, for such corporeal torment is shallow and unsatisfying. Nothing less than wracking the very soul of another brings the Dark Eldar a modicum of relief.
+The Dark Eldar see the art of manipulating as they see everything else; it is a thing to be mastered utterly, so that it can be used in the most depraved ways imaginable to assuage the Prince of Excess’ eternal gnawing at their haggard and worn souls. The body is ultimately disposable to the Dark Eldar—the Haemonculi in their shadowy pits long-ago conquered death. But nothing in their power can overcome the grip of Slaanesh upon their immortal essence. Nor is it the pain of the body that they crave in others, for such corporeal torment is shallow and unsatisfying. Nothing less than wracking the very soul of another brings the Dark Eldar a modicum of relief.
 
 Still, the soul is most easily reached through the body, and so the Dark Eldar have turned aeons of knowledge, from before the Fall of the Eldar and beyond it, towards their deplorable studies. Physiology is a plaything to these creatures, to be manipulated, twisted, and subverted as they see fit.
 
@@ -269,9 +269,9 @@ The Explorer gains the Natural Armour (2) Trait, the Toxic Trait, becomes immune
 
 “Why do I fight? A foolish question. Over centuries of battle, I have flensed away all but conflict itself. I fight because war is all that I am.”
 
-–Incubus Valstran Doomblade I
+–Incubus Valstran Doomblade
 
-ncubi are warriors first, last, and only, killers who dedicate themselves to this side of violence so thoroughly that they eschew the intrigues and politics of their dark brethren. Under the Hierarchs who rule the temples at which they train, Incubi lead lives of brutal asceticism, denying themselves all else as they sharpen their skills and their discipline. It is said that alone amongst the Dark Eldar, the Incubi can be trusted to keep their word to the end, so bound are they by their unrelenting code.
+Incubi are warriors first, last, and only, killers who dedicate themselves to this side of violence so thoroughly that they eschew the intrigues and politics of their dark brethren. Under the Hierarchs who rule the temples at which they train, Incubi lead lives of brutal asceticism, denying themselves all else as they sharpen their skills and their discipline. It is said that alone amongst the Dark Eldar, the Incubi can be trusted to keep their word to the end, so bound are they by their unrelenting code.
 
 Though an outsider might mistake the utter devotion of the Incubi for piety or a moral centre, these cold-hearted killers spurn such things as much as any of their kind. Their honour is heartless, and they feel no compassion nor respect for the foes they butcher so skillfully in their endless quest for perfection. They, as much as any scheming Archon or depraved Haemonculus, are truly Dark Eldar, and the blood of those who have forgotten this fact flows freely across the pages of history.
 

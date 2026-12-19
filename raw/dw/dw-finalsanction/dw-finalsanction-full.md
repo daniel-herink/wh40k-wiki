@@ -65,9 +65,9 @@ Head of Intellectual Property Alan Merrett
 
 <!-- page 3 -->
 
-## It is the 41st Millennium F
+## It is the 41st Millennium
 
-or more than a hundred centuries, the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day so that he may never truly die. Yet in his deathless state, the Emperor continues his eternal vigilance. Mighty battlefleets cross the Daemon-infested miasma of the warp, the only route between distant stars, their way lit by the Astronomicon, the psychic manifestation of the Emperor’s will. Vast armies give battle in his name on uncounted worlds, but for all their multitudes, they are barely enough to hold off the ever-present threat from aliens, heretics, mutants, and worse. To be a man in such times is be one amongst untold billions. It is to live in the cruellest and most bloody regime imaginable. Yet you are not just any individual—you are a warrior in the fabled Adeptus Astartes, a soldier in the front lines of the Imperium’s never ending war of survival against those that would see it burn. You are one of the Emperor’s Finest: a warrior born from a lost age to face humanity’s greatest enemies in its time of greatest need.
+For more than a hundred centuries, the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day so that he may never truly die. Yet in his deathless state, the Emperor continues his eternal vigilance. Mighty battlefleets cross the Daemon-infested miasma of the warp, the only route between distant stars, their way lit by the Astronomicon, the psychic manifestation of the Emperor’s will. Vast armies give battle in his name on uncounted worlds, but for all their multitudes, they are barely enough to hold off the ever-present threat from aliens, heretics, mutants, and worse. To be a man in such times is be one amongst untold billions. It is to live in the cruellest and most bloody regime imaginable. Yet you are not just any individual—you are a warrior in the fabled Adeptus Astartes, a soldier in the front lines of the Imperium’s never ending war of survival against those that would see it burn. You are one of the Emperor’s Finest: a warrior born from a lost age to face humanity’s greatest enemies in its time of greatest need.
 
 ## What is Deathwatch?
 
@@ -235,9 +235,9 @@ In all of their duties, from battle to study, the Ultramarines are thorough, ana
 
 <!-- page 8 -->
 
-## Deathwatch Rules Summary T
+## Deathwatch Rules Summary
 
-he following pages summarise some of the most important rules in the Deathwatch game, especially those needed to play through the preview adventure, Final Sanction.
+The following pages summarise some of the most important rules in the Deathwatch game, especially those needed to play through the preview adventure, Final Sanction.
 
 ## Character Anatomy
 
@@ -353,9 +353,9 @@ Type: Advanced Governing Characteristic: Intelligence A character can use Tech-U
 
 <!-- page 10 -->
 
-## Tests T
+## Tests
 
-ests are the basic way of determining successor failure in a game of Deathwatch. When a Battle- Brother performs any task that could have dramatic consequences—affecting the story, a character’s health, a leader’s reputation, the safety of the Kill-team, and so on—a Test should be performed.
+Tests are the basic way of determining successor failure in a game of Deathwatch. When a Battle- Brother performs any task that could have dramatic consequences—affecting the story, a character’s health, a leader’s reputation, the safety of the Kill-team, and so on—a Test should be performed.
 
 ## The Core Mechanic
 
@@ -397,9 +397,9 @@ Fate Points allow a Battle-Brother to manipulate situations by mitigating bad re
 
 <!-- page 11 -->
 
-Spending one Fate Point allows for one of the following: • Re-roll a failed test once. The results of the re-roll are final •Gain a +10 bonus to a test. This must be chosen before dice are rolled •Add an extra degree of success to a test. This may be chosen after dice are rolled, and only if the test was already successful •Count as having rolled a 10 for Initiative •Instantly recover 1d5 Wounds Combat M
+Spending one Fate Point allows for one of the following: • Re-roll a failed test once. The results of the re-roll are final •Gain a +10 bonus to a test. This must be chosen before dice are rolled •Add an extra degree of success to a test. This may be chosen after dice are rolled, and only if the test was already successful •Count as having rolled a 10 for Initiative •Instantly recover 1d5 Wounds Combat
 
-ost non-combat actions happen in “narrative time”, where the precise passage of time does not need to be marked—e.g., a drive across a city might take about an hour. Combat, however, is usually resolved using “structured time” divided into Rounds, Turns, and Actions. Each character, including NPCs, takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
+Most non-combat actions happen in “narrative time”, where the precise passage of time does not need to be marked—e.g., a drive across a city might take about an hour. Combat, however, is usually resolved using “structured time” divided into Rounds, Turns, and Actions. Each character, including NPCs, takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
 
 ## Combat Overview
 
@@ -621,9 +621,9 @@ The injury rules in this booklet have been simplified due to space restrictions.
 
 <!-- page 16 -->
 
-## Hordes T
+## Hordes
 
-he enemies of Mankind can attack in vast numbers; howling heretics, skittering tides of aliens, or ranked warriors. Alone, such enemies would stand no chance against the might of the Adeptus Astartes. Together in large groups, however, they can pose an overwhelming threat. Hordes have the potential to defeat the Emperor’s finest by sheer weight of fire and numbers. The rules presented here are intended to help Game Masters reflect these massed forces that the Deathwatch may face in battle.
+The enemies of Mankind can attack in vast numbers; howling heretics, skittering tides of aliens, or ranked warriors. Alone, such enemies would stand no chance against the might of the Adeptus Astartes. Together in large groups, however, they can pose an overwhelming threat. Hordes have the potential to defeat the Emperor’s finest by sheer weight of fire and numbers. The rules presented here are intended to help Game Masters reflect these massed forces that the Deathwatch may face in battle.
 
 ## Using a Horde
 
@@ -673,9 +673,9 @@ Any attack from a Horde that hits has the damage it causes increased by a number
 
 <!-- page 18 -->
 
-## Demeanours D
+## Demeanours
 
-emeanours are specific traits associated with a Space Marine. Some Demeanours are linked to the Space Marine’s home Chapter—the Chapter’s beliefs, traditions, or even specific flaws in their gene-seed— whilst others are unique to that individual Space Marine’s personality. The purpose of Demeanours is to highlight what makes each Chapter—and each Space Marine—different. They exist in Deathwatch as a narrative prompt, meaning that they present options and reasons for a Space Marine player character to act a certain way or respond in a particular manner to any given circumstance. Demeanours are not a straightjacket; they do not force a character to take action. Rather, Demeanours present the player with ideas and opportunities for his roleplaying to have an impact on the mechanics of the game.
+Demeanours are specific traits associated with a Space Marine. Some Demeanours are linked to the Space Marine’s home Chapter—the Chapter’s beliefs, traditions, or even specific flaws in their gene-seed— whilst others are unique to that individual Space Marine’s personality. The purpose of Demeanours is to highlight what makes each Chapter—and each Space Marine—different. They exist in Deathwatch as a narrative prompt, meaning that they present options and reasons for a Space Marine player character to act a certain way or respond in a particular manner to any given circumstance. Demeanours are not a straightjacket; they do not force a character to take action. Rather, Demeanours present the player with ideas and opportunities for his roleplaying to have an impact on the mechanics of the game.
 
 ## Using Demeanours
 
@@ -695,9 +695,9 @@ In addition, the benefits of triggering the Demeanour may be enhanced if the Spa
 
 The intention behind a Space Marine’s Demeanour is to provide an opportunity for the Space Marine to gain a dramatic and highly memorable moment (a “divine moment of blessed fury”) once per session. The opportunity provided by the Demeanour is inextricably linked to the Space Marine’s Chapter and his own unique strength of personality—it is his chance to put the spotlight on just how his Chapter is different from those of his Kill-team Battle-Brothers, or (just as significant) how that particular Space Marine’s personality is expressed. It is recommended to the GM that triggering a Demeanour should always have something extremely impressive occur in-game, even if the Space Marine player’s dice utterly desert him. A Triggered Demeanour that results in an attack that hits and fails to do damage, for example, could still knock down the enemy—or (should the enemy escape) leave him with a distinctive scar forevermore. It is left to the GM’s discretion for the exact effects of this, but it should be suitably epic and reward the Space Marine for roleplaying his Demeanour.
 
-## Space Marine Weapons and Wargear T
+## Space Marine Weapons and Wargear
 
-he Space Marines are armed with some of the finest and deadliest weapons produced within the Imperium.
+The Space Marines are armed with some of the finest and deadliest weapons produced within the Imperium.
 
 ## Melee Weapons
 
@@ -805,9 +805,9 @@ Astartes power armour is the high standard against which other forms of Imperial
 
 “There is an alien shadow falling across the stars; it swallows worlds and leaves only bone and ash to mark its passing. I fear if unchecked this shadow will consume humanity and cast us into an endless night from which we may never see the dawn.”
 
-–Elsharna, Astropath Ascendant in Lordsholm F
+–Elsharna, Astropath Ascendant in Lordsholm
 
-inal Sanction is an introductory adventure designed to give both players and GMs a chance to experience the Deathwatch Roleplaying Game. The adventure places the players in the roles of members of a Deathwatch Killteam, hardened elite warriors of the famed Adeptus Astartes, and hurls them into the action against overwhelming odds and fearsome foes. It is their task to win glory for their Chapter, vanquish the foes of the Imperium and survive to complete their sacred duty to the Emperor. This adventure can also act as a starting point for GMs to run further adventures and missions in the war-torn worlds of the 41st millennium.
+Final Sanction is an introductory adventure designed to give both players and GMs a chance to experience the Deathwatch Roleplaying Game. The adventure places the players in the roles of members of a Deathwatch Killteam, hardened elite warriors of the famed Adeptus Astartes, and hurls them into the action against overwhelming odds and fearsome foes. It is their task to win glory for their Chapter, vanquish the foes of the Imperium and survive to complete their sacred duty to the Emperor. This adventure can also act as a starting point for GMs to run further adventures and missions in the war-torn worlds of the 41st millennium.
 
 ## Getting Started
 
@@ -1001,9 +1001,9 @@ Movement: 6/12/24/36 Wounds: 80 Skills: Awareness (Per), Climb (S), Swim (S). Tr
 
 “Emperor’s blood! Look at the size of those... TEETH!”
 
-–Last words of Galrite Haltreme, Captain of the Valiant T
+–Last words of Galrite Haltreme, Captain of the Valiant
 
-his first part of the adventure sees the players crashing down upon Avalos into the midst of a battle. In short order, they must hold their ground, assess the situation, and then formulate a plan of attack to put down the xenos-fuelled uprising. With luck and determination, this section should finish with the players having established their mission parameters and setting off into the burning city to complete their objectives and bring death to the enemies of the Imperium.
+This first part of the adventure sees the players crashing down upon Avalos into the midst of a battle. In short order, they must hold their ground, assess the situation, and then formulate a plan of attack to put down the xenos-fuelled uprising. With luck and determination, this section should finish with the players having established their mission parameters and setting off into the burning city to complete their objectives and bring death to the enemies of the Imperium.
 
 ## The Story So Far...
 
@@ -1049,9 +1049,9 @@ At this point Syndalla outlines the Mission Objectives (see sidebar) and answers
 
 “It’s like everyone just got up one day and decided to burn the whole Emperor-damned city to the ground; not that I blame them, but they could have waited until I’d left!”
 
-–Karn Plock, Keeper of the Blind Saint T
+–Karn Plock, Keeper of the Blind Saint
 
-he second part of the adventure focus on the characters’ journey through the shattered city and their efforts to turn the tide of the uprising, contact the astropath, and ultimately find the location of the Broodlord. This section has been intentionally been designed as an open collection of locations, encounters, and Objectives so that the players might choose their own path and their own style of play. This section can also be as long or as short as the GM desires and he can drag out the journey through burning streets with running gun battles, booby traps, and ambushes or fortified positions which need to be destroyed or bypassed. In addition to the collection of Objectives outlined for the players, the GM can also use the presence of the ‘ticking clock’ to motivate the Kill-team. He can remind them that the city is set to fall and they have perhaps only hours before all hope is lost. This time scale is abstract, however, and exists as a dramatic tool for the GM to add to the feeling of a doomed world in its last moments of life. The GM can stretch out the night for as long as he wants, either ignoring it when things are moving at a good pace or having the players get a warning
+The second part of the adventure focus on the characters’ journey through the shattered city and their efforts to turn the tide of the uprising, contact the astropath, and ultimately find the location of the Broodlord. This section has been intentionally been designed as an open collection of locations, encounters, and Objectives so that the players might choose their own path and their own style of play. This section can also be as long or as short as the GM desires and he can drag out the journey through burning streets with running gun battles, booby traps, and ambushes or fortified positions which need to be destroyed or bypassed. In addition to the collection of Objectives outlined for the players, the GM can also use the presence of the ‘ticking clock’ to motivate the Kill-team. He can remind them that the city is set to fall and they have perhaps only hours before all hope is lost. This time scale is abstract, however, and exists as a dramatic tool for the GM to add to the feeling of a doomed world in its last moments of life. The GM can stretch out the night for as long as he wants, either ignoring it when things are moving at a good pace or having the players get a warning
 
 #### GM Guidance: Demeanours
 

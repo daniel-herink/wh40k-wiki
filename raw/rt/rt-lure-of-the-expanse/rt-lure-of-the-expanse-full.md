@@ -125,9 +125,9 @@ Eye of the Needle • Gazetteer: Footfall • Arrival at Footfall • The Fortel
 
 “The Expanse is a fine place to turn a profit, but a bad place to make a living, if you know what I mean…”
 
-—Kaldros, Writmaster of the Halos Docks W
+—Kaldros, Writmaster of the Halos Docks
 
-elcome to the first of the adventures presented in Lure of the Expanse. This adventure is all about competition and rivalry, risking it all for a chance at glory, and then striving to hold on to that chance even as your enemies take every opportunity they can to steal it away from you!
+Welcome to the first of the adventures presented in Lure of the Expanse. This adventure is all about competition and rivalry, risking it all for a chance at glory, and then striving to hold on to that chance even as your enemies take every opportunity they can to steal it away from you!
 
 ## Overview
 
@@ -161,9 +161,9 @@ Alternatively, if the GM wishes to string out the adventure or insert his own en
 
 “Footfall is a fine place to do business and conduct trade—far from the pointless rules and needless taxes of more ‘civilised’ ports.”
 
-–Hadarak Fel, Lord Captain of the Fel Hand E
+–Hadarak Fel, Lord Captain of the Fel Hand
 
-stablished in 410.M41 by the Rogue Trader Parsimus Dewain, Footfall is a void-port located on the far end of the Maw, the vast warp-passage linking the Calixis Sector with the Koronus Expanse. It orbits the immense star Furibundus, a collection of haphazard structures built into a clutch of asteroids, and protected from the star’s fury by layers of void shields. It is a rough and uncivilized locale, where the mighty rule by force of arms and the weak scrabble to survive. However, it is also the beginning of uncountable adventures into the Expanse. Footfall is a big place, and much larger than the scope of this adventure. Regardless, the GM should feel free to flesh out the Explorers’ time here if he so desires or introduce them to the variety of nefarious characters and organisations that call this remote, forsaken waypoint home. Presented here is a brief overview of the major locales and
+Established in 410.M41 by the Rogue Trader Parsimus Dewain, Footfall is a void-port located on the far end of the Maw, the vast warp-passage linking the Calixis Sector with the Koronus Expanse. It orbits the immense star Furibundus, a collection of haphazard structures built into a clutch of asteroids, and protected from the star’s fury by layers of void shields. It is a rough and uncivilized locale, where the mighty rule by force of arms and the weak scrabble to survive. However, it is also the beginning of uncountable adventures into the Expanse. Footfall is a big place, and much larger than the scope of this adventure. Regardless, the GM should feel free to flesh out the Explorers’ time here if he so desires or introduce them to the variety of nefarious characters and organisations that call this remote, forsaken waypoint home. Presented here is a brief overview of the major locales and
 
 inhabitants of Footfall—though far from exhaustive, it should provide the players with a sense of the squalor and grandeur of this most unusual of ports.
 
@@ -305,9 +305,9 @@ The Provisor is a member of the sinister slavers known as the Tutors. The Provis
 
 “Every Imperial port has its own special charm and appeal— Footfall’s seems to be its complete lack of either.”
 
-–Hress Gort, Deckmaster on the Emperor’s Truth T
+–Hress Gort, Deckmaster on the Emperor’s Truth
 
-he adventure begins with the Explorers arriving at Footfall. The GM can start the action at any point, from the Explorers’ vessel arriving in-system to the docking itself, drawing on the skills of various Explorers engaging in activities from convincing Footfall’s corrupt and trigger-happy gunnery crews not to fire upon their vessel to the tricky docking manoeuvre itself. However, the most cinematic introduction to Footfall (and the most engaging way to kick off the adventure) is to describe the sight the Explorers are greeted with as they haul open the airlock and step onto the docking plates. If the GM wants to start things off like this, read aloud or paraphrase the following:
+The adventure begins with the Explorers arriving at Footfall. The GM can start the action at any point, from the Explorers’ vessel arriving in-system to the docking itself, drawing on the skills of various Explorers engaging in activities from convincing Footfall’s corrupt and trigger-happy gunnery crews not to fire upon their vessel to the tricky docking manoeuvre itself. However, the most cinematic introduction to Footfall (and the most engaging way to kick off the adventure) is to describe the sight the Explorers are greeted with as they haul open the airlock and step onto the docking plates. If the GM wants to start things off like this, read aloud or paraphrase the following:
 
 With an angry burst of venting gases, the armoured airlock portal swings outwards. As the swirling miasma clears, a thousand sights, sounds and smells assault your senses simultaneously. Stepping through, you find yourself in a huge, vaulted space, the walls made of roughly-hewn stone dripping with the corruption of ages. This is the Footfall longshore, and it is crowded with hundreds of void-farers, labourers, servitors, merchants, and scum—all swearing, grunting or calling out the values of their wares. If you expected a welcoming party, you’re disappointed— this is Footfall, where money and blood are the only currency. Are you ready to make your fortune?
 
@@ -359,9 +359,9 @@ This event should occur shortly after the Explorers’ arrival at Footfall and i
 
 “Lies, slander, and more damn lies. No one wants the truth, my friend, the truth is boring, and usually turns out to be a lie anyway…”
 
-–Petre, Footfall Blathermonger H
+–Petre, Footfall Blathermonger
 
-aving introduced the Explorers to Footfall, it will soon be time for them to go about the serious business of pursuing their fortune—that’s why they’re here after all! The Explorers are following up on the rumour of the Foretelling that has brought them to Footfall, an event they know has the potential to make them all very rich indeed. Hopefully, the players will know better than to simply blunder about asking unsubtle questions (if they don’t know better than to simply blunder about asking unsubtle questions, have a dozen or so Scum beset them, wanting to know why they’re sticking their noses in other peoples’ business). After all, they know that the Foretelling is a rare opportunity, and they won’t want to blab about it to potential rivals. Objective: Learn the location and time of the Fortelling. Themes: Criminal.
+Having introduced the Explorers to Footfall, it will soon be time for them to go about the serious business of pursuing their fortune—that’s why they’re here after all! The Explorers are following up on the rumour of the Foretelling that has brought them to Footfall, an event they know has the potential to make them all very rich indeed. Hopefully, the players will know better than to simply blunder about asking unsubtle questions (if they don’t know better than to simply blunder about asking unsubtle questions, have a dozen or so Scum beset them, wanting to know why they’re sticking their noses in other peoples’ business). After all, they know that the Foretelling is a rare opportunity, and they won’t want to blab about it to potential rivals. Objective: Learn the location and time of the Fortelling. Themes: Criminal.
 
 ## Rumourmongering
 
@@ -463,9 +463,9 @@ The following are the Achievement Points awarded for discovering the location of
 
 “Everything has a price in Footfall, but if you have to ask you probably can’t afford it.”
 
-–Wesla Graves, Curiosopher and Merchanteer O
+–Wesla Graves, Curiosopher and Merchanteer
 
-nce the Explorers have discovered that the Foretelling is an invitation-only event, they’ll need to get one. This is achieved by way of an auction—but this is no ordinary sale. The stakes are much higher than mere Thrones… There are ten places available at the Foretelling, and these will go to the ten highest bidders. Dozens of bidders are present at the auction, and each will call out their bid to a mysterious and frankly bizarre individual called the Intercessor, one of the heads of the mysterious Obsidian Emporial. As each bid is called, the Intercessor will determine its relative worth, and accept or reject the bid accordingly. An unsuccessful bidder will be escorted from the Obsidian Emporial by armed guards, while a successful bid will be indicated by the hammering of the Intercessor’s gavel on his lectern. Each individual will only be able to make one bid! The ten bids the Intercessor judges most valuable will determine the ten winners awarded a place at the Foretelling. The game mechanics for bidding are described later on in this section, on page 21. The twist is that it is entirely up to the Intercessor to decide the value of any given bid. If the Explorers have any sense, they will sit back and watch to see what other bidders are prepared to offer before making an offer themselves. They will soon realise that some of the bids appear somewhat bizarre, and have very little in the way of monetary value. This is because the Intercessor is working on the behalf of the Seven Witches, who we will meet in the Foretelling itself. The Seven Witches judge the value of things differently than others, as the Explorers will soon discover. Passing a Challenging (+0) Commerce Test or a Difficult (–10) Intelligence Test near the beginning of proceedings will reveal this. Make the test easier if it is taken later on in proceedings, or allow it to be retaken at an easier level later on. Objective: Win one of the invitations to the upcoming Foretelling Themes: Criminal, Trade
+Once the Explorers have discovered that the Foretelling is an invitation-only event, they’ll need to get one. This is achieved by way of an auction—but this is no ordinary sale. The stakes are much higher than mere Thrones… There are ten places available at the Foretelling, and these will go to the ten highest bidders. Dozens of bidders are present at the auction, and each will call out their bid to a mysterious and frankly bizarre individual called the Intercessor, one of the heads of the mysterious Obsidian Emporial. As each bid is called, the Intercessor will determine its relative worth, and accept or reject the bid accordingly. An unsuccessful bidder will be escorted from the Obsidian Emporial by armed guards, while a successful bid will be indicated by the hammering of the Intercessor’s gavel on his lectern. Each individual will only be able to make one bid! The ten bids the Intercessor judges most valuable will determine the ten winners awarded a place at the Foretelling. The game mechanics for bidding are described later on in this section, on page 21. The twist is that it is entirely up to the Intercessor to decide the value of any given bid. If the Explorers have any sense, they will sit back and watch to see what other bidders are prepared to offer before making an offer themselves. They will soon realise that some of the bids appear somewhat bizarre, and have very little in the way of monetary value. This is because the Intercessor is working on the behalf of the Seven Witches, who we will meet in the Foretelling itself. The Seven Witches judge the value of things differently than others, as the Explorers will soon discover. Passing a Challenging (+0) Commerce Test or a Difficult (–10) Intelligence Test near the beginning of proceedings will reveal this. Make the test easier if it is taken later on in proceedings, or allow it to be retaken at an easier level later on. Objective: Win one of the invitations to the upcoming Foretelling Themes: Criminal, Trade
 
 ## The Obsidian Emporial
 
@@ -505,9 +505,9 @@ There is a chance that the players will throw a spanner in the works, whether th
 
 “Seven mouths with one voice—that’s the Witches. And if you are lucky enough to hear them speak—be it for good or ill—you had best be listening.”
 
-–Tabar, Dockshadow of the Kasballica Mission H
+–Tabar, Dockshadow of the Kasballica Mission
 
-aving successfully bid for a place at the Foretelling, the Explorers must now go before the Seven Witches and bear witness to their prophecy. But this is no simple reading of the Emperor’s Tarot, as the Explorers will soon find out.
+Having successfully bid for a place at the Foretelling, the Explorers must now go before the Seven Witches and bear witness to their prophecy. But this is no simple reading of the Emperor’s Tarot, as the Explorers will soon find out.
 
 ## The Appointed Hour
 
@@ -541,9 +541,9 @@ The following are the Achievement Points awarded for viewing the Foretelling: �
 
 “An ally is just a rival who has yet to cross you.”
 
-–Voidfarers’ Proverb W
+–Voidfarers’ Proverb
 
-ith the Foretelling over, the Explorers may wish to take stock, and perhaps spend some time recovering from the trauma of the vision they were granted. However, The Explorers are not the only group that witnessed the Foretelling. The other witnesses shared the same vision and are therefore in the grip of the same desire to find what the Seven Witches referred to as the Dread Pearl. Worse, they are in possession of the same knowledge regarding its location. On these next few pages are presented details of the other characters that bore witness to the Foretelling. The GM can introduce the players to these characters in any way that seems appropriate, and it is certainly worth dropping in a few chance encounters with them. Although each of these characters will at first appear as a rival to the possession of the Dread Pearl, canny players will hopefully realise that some might make better allies. Should the players express a wish to seek out any of these characters then this is to be encouraged, and could well have interesting consequences later on.
+With the Foretelling over, the Explorers may wish to take stock, and perhaps spend some time recovering from the trauma of the vision they were granted. However, The Explorers are not the only group that witnessed the Foretelling. The other witnesses shared the same vision and are therefore in the grip of the same desire to find what the Seven Witches referred to as the Dread Pearl. Worse, they are in possession of the same knowledge regarding its location. On these next few pages are presented details of the other characters that bore witness to the Foretelling. The GM can introduce the players to these characters in any way that seems appropriate, and it is certainly worth dropping in a few chance encounters with them. Although each of these characters will at first appear as a rival to the possession of the Dread Pearl, canny players will hopefully realise that some might make better allies. Should the players express a wish to seek out any of these characters then this is to be encouraged, and could well have interesting consequences later on.
 
 ## Abel Gerrit
 
@@ -639,9 +639,9 @@ As previously mentioned, the GM should feel free to invent new rivals, or reintr
 
 “A Rogue Trader never looks back, but always forward to fortune, glory and adventure.”
 
-–Rogue Trader saying T
+–Rogue Trader saying
 
-he time has now come for the Explorers to take their leave of Footfall, and head off into the Koronus Expanse in search of their fortune. As already established, they don’t know the exact coordinates of the Dread Pearl, but an abstract idea of it was seeded in their mind during the Foretelling. With rivals for that fortune all around, the Explorers must return to their ship, set sail and make good their departure from Footfall, then set course for the Dread Pearl. Objective: Leave Footfall and set course for the Dread Pearl. Themes: Military, Criminal
+The time has now come for the Explorers to take their leave of Footfall, and head off into the Koronus Expanse in search of their fortune. As already established, they don’t know the exact coordinates of the Dread Pearl, but an abstract idea of it was seeded in their mind during the Foretelling. With rivals for that fortune all around, the Explorers must return to their ship, set sail and make good their departure from Footfall, then set course for the Dread Pearl. Objective: Leave Footfall and set course for the Dread Pearl. Themes: Military, Criminal
 
 ## The Administratum Oeconomica Returns!
 
@@ -661,9 +661,9 @@ Once clear of Footfall, switch to narrative time to describe the short journey t
 
 “The Expanse calls to those who care to listen.”
 
-–Jeremiah Blitz A
+–Jeremiah Blitz
 
-fter several days sublight travel, and whatever mischief the GM decides to throw their way, the Explorers’ vessel will arrive at the periphery of the Footfall system, from which point it can enter the warp. Before they can do so, however, they will need to plot a course to the Dread Pearl. This is achieved by way of a Ritual of Astro-Navigation, which must be conducted by the vessel’s Navigator.
+After several days sublight travel, and whatever mischief the GM decides to throw their way, the Explorers’ vessel will arrive at the periphery of the Footfall system, from which point it can enter the warp. Before they can do so, however, they will need to plot a course to the Dread Pearl. This is achieved by way of a Ritual of Astro-Navigation, which must be conducted by the vessel’s Navigator.
 
 ## Where Next?
 
@@ -695,9 +695,9 @@ The following are the Achievement Points awarded for leaving the Footfall System
 
 “Finding a new world is like turning over a stone. You can never be sure what you’ll find crawling across its surface.”
 
-–Master Explorator Hybros Kora H
+–Master Explorator Hybros Kora
 
-aving determined the coordinates of the Dread Pearl and made the jump to warp, the Explorers might imagine that their fortune is guaranteed. Any who countenanced such a foolish thought are about to be taught a lesson in the true nature of the Koronus Expense. The journey to the Dread Pearl will see the Explorers traverse a great stretch of the Expanse, for their destination lies near the dark and mysterious Heathen Stars, beyond which lies the utter unknown. Needless to say, such a journey is not to be undertaken lightly, and is unlikely to pass without incident. What the Explorers do not know (and the GM should not tell them) is that they are not actually headed to the Dread Pearl. Their destination is merely the first step in a larger quest that will see them travel across the Koronus Expanse. The voyage from Footfall to their destination is a long one, and the GM should instil this fact in the players, using narrative time and plenty of description. During such a voyage, the Explorers will not be sitting idly about playing regicide, as the demands placed on the vessel and its crew by the prevailing warp conditions will place a constant strain on all involved. On top of this background level of adversity, a number of specific events will occur, acting as high points in the long, arduous voyage. Over the next few pages are a number of events that can be used throughout this, or indeed any warp voyage across the Koronus Expanse. If the GM wants to get the voyage done in a single gaming session, then only a couple of these might be used, but more could conceivably play out, really giving the impression that the journey is long and fraught with peril. The last event should be used however, as it describes the end of the voyage and the arrival at the Explorers’ destination. Objective: Reach what the Explorers think is the Dread Pearl (actually Quppa-Psi-12, see page 39). Themes: Exploration (the GM may add other themes to individual events where appropriate)
+Having determined the coordinates of the Dread Pearl and made the jump to warp, the Explorers might imagine that their fortune is guaranteed. Any who countenanced such a foolish thought are about to be taught a lesson in the true nature of the Koronus Expense. The journey to the Dread Pearl will see the Explorers traverse a great stretch of the Expanse, for their destination lies near the dark and mysterious Heathen Stars, beyond which lies the utter unknown. Needless to say, such a journey is not to be undertaken lightly, and is unlikely to pass without incident. What the Explorers do not know (and the GM should not tell them) is that they are not actually headed to the Dread Pearl. Their destination is merely the first step in a larger quest that will see them travel across the Koronus Expanse. The voyage from Footfall to their destination is a long one, and the GM should instil this fact in the players, using narrative time and plenty of description. During such a voyage, the Explorers will not be sitting idly about playing regicide, as the demands placed on the vessel and its crew by the prevailing warp conditions will place a constant strain on all involved. On top of this background level of adversity, a number of specific events will occur, acting as high points in the long, arduous voyage. Over the next few pages are a number of events that can be used throughout this, or indeed any warp voyage across the Koronus Expanse. If the GM wants to get the voyage done in a single gaming session, then only a couple of these might be used, but more could conceivably play out, really giving the impression that the journey is long and fraught with peril. The last event should be used however, as it describes the end of the voyage and the arrival at the Explorers’ destination. Objective: Reach what the Explorers think is the Dread Pearl (actually Quppa-Psi-12, see page 39). Themes: Exploration (the GM may add other themes to individual events where appropriate)
 
 ## The Events
 
@@ -803,9 +803,9 @@ The following are the Achievement Points awarded for arriving at Quppa-Psi-12: �
 
 “Humans have such limited vision; to them, a world is mud, rock, and sky. To the Eldar, a world is everything it once was and everything it will ever be.”
 
-–Aldarch, Craftworld Kaelor Pathfinder T
+–Aldarch, Craftworld Kaelor Pathfinder
 
-he Explorers have reached their destination, but the world around which their vessel is now orbiting is clearly not the planet they were expecting. According to the stellar archives, this star is catalogued by the abbreviated astrographical reference Quppa-Psi. The world is the twelfth of twenty-one major stellar bodies orbiting the star, and is therefore referred to as Quppa-Psi-12. The following is an overview of this planet, which the GM can refer to throughout the next phase of the adventure.
+The Explorers have reached their destination, but the world around which their vessel is now orbiting is clearly not the planet they were expecting. According to the stellar archives, this star is catalogued by the abbreviated astrographical reference Quppa-Psi. The world is the twelfth of twenty-one major stellar bodies orbiting the star, and is therefore referred to as Quppa-Psi-12. The following is an overview of this planet, which the GM can refer to throughout the next phase of the adventure.
 
 ## Geography
 
@@ -843,9 +843,9 @@ The shuttle makes a rough landing—or the Explorers teleport—10 kilometres fr
 
 Aside from the many lesser structures dotted across its surface, Quppa-Psi-12 is host to a far larger feature of Eldar construction. This is a mighty, ancient temple, largely intact, and the setting for the concluding scene of this adventure. The temple was constructed countless millennia ago by the enigmatic Eldar as a setting for their arcane rituals. It occupies the Nexus Point at which all of the region’s celestial energies converge, allowing the seers to draw upon vast power. When the Eldar civilisation collapsed, these energies were thrown wildly out of alignment, psychic feedback fusing many of the lesser structures and damaging the finely-tuned construction of the Temple of Farseeing such that it could not be repaired without significant investment of resources. As the Eldar civilisation was in turmoil, those resources were unavailable, and the structure was abandoned to its fate. Even in its current state, the Temple of Farseeing is an impressive sight, with sail-like veins arching high into the air. These are overgrown with vines and ferns, making the temple look almost like a very large tree (and hard to identify from orbit). At the apex of the structure is a wide, round platform, its overgrown surface engraved with a myriad of complex runes and sigils. This is the site where the rituals of farseeing were performed, and the engraving represents a complex map of the surrounding area of space. It is referred to as a star map, but this is no ordinary celestial chart, for its impossibly complex features describe far more than the positions of stellar bodies. Instead, the very fates of those worlds are plotted, and the interplays of impossible dimensions predicted. Each of the worlds nearby is represented by a single gem, but unfortunately many of these are missing, the sockets in which they were once located blackened and scorched by witchfire. At the centre of the feature is a single heavily scorched and empty socket.
 
-## Exploring Quppa-Psi-12 H
+## Exploring Quppa-Psi-12
 
-aving reached Quppa-Psi-12, the Explorers will no doubt wish to investigate further. Although this place is evidently not the Dread Pearl, if they recheck their charts and coordinates, they are obviously in the location provided by the Fortelling. Unless they were completely misled (which is not the case), something about this planet is related to the Dread Pearl. However, a planet is a big place, and it is likely the Explorers will be unsure of where to begin their explorations. A Difficult (–10) Detection+Scrutiny Test using the ship’s augur arrays will detect the remnants of Wraithbone buildings in a region of roughly 100 square kilometres. In addition, any psyker aboard the ship should make a Challenging (+0) Psyniscience Test, with success revealing a psychic resonance in roughly the same area. The test will reveal nothing else, just that the region is psychically active. In the first stage, the Explorers goal is to affect a safe landing, unless their vessel is blessed with a Teleportarium. Objective: Reach the Temple of Farseeing, learn the true location of the Dread Pearl. Themes: Exploration, Military
+Having reached Quppa-Psi-12, the Explorers will no doubt wish to investigate further. Although this place is evidently not the Dread Pearl, if they recheck their charts and coordinates, they are obviously in the location provided by the Fortelling. Unless they were completely misled (which is not the case), something about this planet is related to the Dread Pearl. However, a planet is a big place, and it is likely the Explorers will be unsure of where to begin their explorations. A Difficult (–10) Detection+Scrutiny Test using the ship’s augur arrays will detect the remnants of Wraithbone buildings in a region of roughly 100 square kilometres. In addition, any psyker aboard the ship should make a Challenging (+0) Psyniscience Test, with success revealing a psychic resonance in roughly the same area. The test will reveal nothing else, just that the region is psychically active. In the first stage, the Explorers goal is to affect a safe landing, unless their vessel is blessed with a Teleportarium. Objective: Reach the Temple of Farseeing, learn the true location of the Dread Pearl. Themes: Exploration, Military
 
 ## Landing on Quppa-Psi-12 via Shuttle
 
@@ -923,9 +923,9 @@ Baron Djanko Scourge: Ten slaver-troops (count as Scum, see page 371 in the Rogu
 
 “The galaxy is a river of stars whose waters never sleep.”
 
-–Eldar Inscription A
+–Eldar Inscription
 
-s the confrontation between the Explorers and their competitors reaches its climax, the entire Temple of Farseeing trembles with ancient, arcane power. A psychic shockwave explodes outwards from the platform atop the structure, striking all around it to the ground and shaking the fern forests to their core. Have the Explorers make an Ordinary (+10) Willpower Test. Any that fail will fall unconscious for a period of time equal to one minute for each degree the test was failed by. The competitors should make the same test, but if there are large numbers of lesser NPCs present (such as armsmen, mercenaries, goons and the like) then make a single test for each group using its average Willpower characteristic. If any Explorers see this as an opportunity to eliminate a rival, the GM can have a few trusted retainers stay conscious and protect or drag them to safety. All those unconscious re-experience the vision of the Seven Witches. Read aloud or paraphrase the following:
+As the confrontation between the Explorers and their competitors reaches its climax, the entire Temple of Farseeing trembles with ancient, arcane power. A psychic shockwave explodes outwards from the platform atop the structure, striking all around it to the ground and shaking the fern forests to their core. Have the Explorers make an Ordinary (+10) Willpower Test. Any that fail will fall unconscious for a period of time equal to one minute for each degree the test was failed by. The competitors should make the same test, but if there are large numbers of lesser NPCs present (such as armsmen, mercenaries, goons and the like) then make a single test for each group using its average Willpower characteristic. If any Explorers see this as an opportunity to eliminate a rival, the GM can have a few trusted retainers stay conscious and protect or drag them to safety. All those unconscious re-experience the vision of the Seven Witches. Read aloud or paraphrase the following:
 
 You are adrift in cold night, uncaring alien stars glaring malevolently from the impossible depths of interstellar space. Across the black vista sweeps a line of celestial force, a thread perhaps of the very fabric that binds the universe together. Your mind’s eye follows that etheric strand as it describes the weft and weave of reality, converging on a single star lost to the depths of night. The star is blazing so brightly it nigh blinds you, yet you meet its celestial gaze without blinking. Across its seething face passes a small, black orb, which in a moment more has expanded to fill your entire field of vision. Upon the surface of the orb, now revealed to be a verdant world beloved of the ancients, lies a rune. It is a thing of utter beauty, yet it shatters even as you watch, shards splitting off as if in slow motion to careen across space. Each shard of the broken rune comes to rest far away, each upon the surface of a different world to lie, undiscovered, for eons. With a start, you awaken.
 
@@ -969,9 +969,9 @@ The star chart originally showed the location of the Dread Pearl in the Koronus 
 
 <!-- page 49 -->
 
-## Aftermath I
+## Aftermath
 
-n the immediate aftermath of the battle at the Temple of Farseeing, the Explorers may have to fight their way clear of vengeful competitors, or broker deals with potential allies. Each of the competitors present will seek to capture an image of the star map, an easy enough task using servoskulls, ocular augmetics, or portable sensor equipment, and the Explorers would be well advised to do likewise. None of the competitors will be especially keen to tarry at the Temple however, as each will be well aware that the race to follow the strands of fate and thereby locate the Dread Pearl has already started. None know what might await them at the confluence of each strand, but each is prepared to face anything to complete their quest. If they arrived on Quppa-Psi-12 by shuttle, there is probably little need to play out the Explorers’ return to the landing site, although the GM could certainly describe it if the journey was a long one. Alternatively, the defeat of the Eldar can result in the wards protecting the site shutting down, allowing for a quick rescue by the Explorers’ lander. The Explorers may find that their lander requires some repair, depending on the landing, but again, this can be affected by dispatching repair crews from the Explorers’ vessel and need not be played out in any detail.
+In the immediate aftermath of the battle at the Temple of Farseeing, the Explorers may have to fight their way clear of vengeful competitors, or broker deals with potential allies. Each of the competitors present will seek to capture an image of the star map, an easy enough task using servoskulls, ocular augmetics, or portable sensor equipment, and the Explorers would be well advised to do likewise. None of the competitors will be especially keen to tarry at the Temple however, as each will be well aware that the race to follow the strands of fate and thereby locate the Dread Pearl has already started. None know what might await them at the confluence of each strand, but each is prepared to face anything to complete their quest. If they arrived on Quppa-Psi-12 by shuttle, there is probably little need to play out the Explorers’ return to the landing site, although the GM could certainly describe it if the journey was a long one. Alternatively, the defeat of the Eldar can result in the wards protecting the site shutting down, allowing for a quick rescue by the Explorers’ lander. The Explorers may find that their lander requires some repair, depending on the landing, but again, this can be affected by dispatching repair crews from the Explorers’ vessel and need not be played out in any detail.
 
 ## Rewards
 
@@ -999,9 +999,9 @@ Heathen Stars Gazetteer • War Without End • A Priest-King’s Ransom • Ark
 
 Beyond the heart of Winter’s dream, The ghosts of lost and damned men scream. From whence man’s distant cousins hail, begins in blood the Heathen Trail.
 
-—Excerpt from the Rhyme of the Ancient Pilgrim T
+—Excerpt from the Rhyme of the Ancient Pilgrim
 
-his adventure sees the Explorers travelling on from one location in the Expanse to the next, and engaging in a series of potentially highly profitable Endeavours at each port of call. The locations are not random, however, as each correlates to one of the ‘strands of fate’ engraved upon the ancient Eldar star map encountered at the end of the first adventure—Eye of the Needle. Only by following each of these celestial strands to its termination can the final location of the Dread Pearl be ascertained. Having followed a strand to the ‘nexus’ marked on the star map, the Explorers’ Navigator will be able to take a reading of its celestial and empyreal coordinates. Once a certain number of readings have been taken, the coordinates of the Dread Pearl are revealed.
+This adventure sees the Explorers travelling on from one location in the Expanse to the next, and engaging in a series of potentially highly profitable Endeavours at each port of call. The locations are not random, however, as each correlates to one of the ‘strands of fate’ engraved upon the ancient Eldar star map encountered at the end of the first adventure—Eye of the Needle. Only by following each of these celestial strands to its termination can the final location of the Dread Pearl be ascertained. Having followed a strand to the ‘nexus’ marked on the star map, the Explorers’ Navigator will be able to take a reading of its celestial and empyreal coordinates. Once a certain number of readings have been taken, the coordinates of the Dread Pearl are revealed.
 
 ## The Star Map Nexus Points
 
@@ -1081,9 +1081,9 @@ The Heathen Stars are home to more than mere worlds, and stories abound of uniqu
 
 “A prize isn’t worth anything unless at least one other captain wants it!”
 
-–Captain Abel Gerrit T
+–Captain Abel Gerrit
 
-hroughout the Heathen Trail, the Explorers’ competitors are trying just as hard to locate the Dread Pearl. Each goes about doing so in a manner appropriate to their character, situation, and the resources at their disposal. Rather than impose a rigidly-scripted description of exactly what each competitor is doing as the Explorers go about their quest, a set of guidelines is provided, allowing the GM to include the competitors as and when needed. The following is a set of ideas as to what each competitor might be up to, but bear in mind that the actions of the Explorers at the end of the first adventure—Eye of the Needle—may have changed things considerably. It’s entirely possible that one or more of the competitors might actually be dead, of course! The other thing to bear in mind is that there may be other means of locating the Dread Pearl, which the Explorers do not know about. Although they are following the socalled strands of fate, other competitors might have entirely different ways of fulfilling their quest. Exactly what these other methods are isn’t important, and they are certainly beyond the scope of this adventure and not something the PCs are in a position to affect, but it won’t hurt for them to know that such methods exist and are actively being pursued. Still other competitors may be following the Explorers or other competitors, waiting for the perfect moment to strike.
+Throughout the Heathen Trail, the Explorers’ competitors are trying just as hard to locate the Dread Pearl. Each goes about doing so in a manner appropriate to their character, situation, and the resources at their disposal. Rather than impose a rigidly-scripted description of exactly what each competitor is doing as the Explorers go about their quest, a set of guidelines is provided, allowing the GM to include the competitors as and when needed. The following is a set of ideas as to what each competitor might be up to, but bear in mind that the actions of the Explorers at the end of the first adventure—Eye of the Needle—may have changed things considerably. It’s entirely possible that one or more of the competitors might actually be dead, of course! The other thing to bear in mind is that there may be other means of locating the Dread Pearl, which the Explorers do not know about. Although they are following the socalled strands of fate, other competitors might have entirely different ways of fulfilling their quest. Exactly what these other methods are isn’t important, and they are certainly beyond the scope of this adventure and not something the PCs are in a position to affect, but it won’t hurt for them to know that such methods exist and are actively being pursued. Still other competitors may be following the Explorers or other competitors, waiting for the perfect moment to strike.
 
 ## Crossing Paths
 
@@ -1143,9 +1143,9 @@ Throughout this adventure, the Eldar make every effort to foil the Explorers’ 
 
 “Nothing makes profit like the blood of men.”
 
-–Sabal Eyth, Voidmaster of the Far Horizon W
+–Sabal Eyth, Voidmaster of the Far Horizon
 
-ar Without End sees the Explorers arrive in orbit above the war-torn planet of Zayth. Following the strand of fate, the Explorers’ Navigator soon discovers that the nexus is located upon the world’s surface, and a landing party must be assembled, so that the reading can be carried out. The world of Zayth is not a place where strangers venture lightly, for its many warring factions do not welcome intruders to their world, unless those intruders can offer them some advantage in their ceaseless conflict. The Explorers also encounter a crashed shuttle of an Imperial pattern, and within it discover the corpse of a follower of the Machine Cult, an emissary to the Gun- Masters of one of Zayth’s gargantuan land-ships. Grasped in the hand of the desiccated corpse is a data-arc, containing the details of a covert meeting this emissary of the Adeptus Mechanicus was in the course of attending. An opportunity for profit is revealed, if the Explorers can turn this situation to their advantage. But there are others that do not welcome the interference of outsiders, and the Explorers must be bold to escape Zayth with their profits, and their lives.
+War Without End sees the Explorers arrive in orbit above the war-torn planet of Zayth. Following the strand of fate, the Explorers’ Navigator soon discovers that the nexus is located upon the world’s surface, and a landing party must be assembled, so that the reading can be carried out. The world of Zayth is not a place where strangers venture lightly, for its many warring factions do not welcome intruders to their world, unless those intruders can offer them some advantage in their ceaseless conflict. The Explorers also encounter a crashed shuttle of an Imperial pattern, and within it discover the corpse of a follower of the Machine Cult, an emissary to the Gun- Masters of one of Zayth’s gargantuan land-ships. Grasped in the hand of the desiccated corpse is a data-arc, containing the details of a covert meeting this emissary of the Adeptus Mechanicus was in the course of attending. An opportunity for profit is revealed, if the Explorers can turn this situation to their advantage. But there are others that do not welcome the interference of outsiders, and the Explorers must be bold to escape Zayth with their profits, and their lives.
 
 ## Zayth Gazetteer
 
@@ -1285,9 +1285,9 @@ batteries. The Explorers’ vessel must enter low orbit (well within 10,000 km o
 
 “Water is the lifeblood of any world, it flows through the veins of the earth feeding the righteous and drowning the wicked. So it has always been, so it will always be.”
 
-–Kalmera Vors, Keeper of the Winds of Atar V
+–Kalmera Vors, Keeper of the Winds of Atar
 
-aporius is a primitive and dangerous world of dry desert sands. It is also the location of another of the clues leading the Explorers ever on toward their final destination. To find the Vaporius nexus and extract its vital information, they must brave the arid wastes, deal with petty tyrants and even risk their own free will against of the waters of death.
+Vaporius is a primitive and dangerous world of dry desert sands. It is also the location of another of the clues leading the Explorers ever on toward their final destination. To find the Vaporius nexus and extract its vital information, they must brave the arid wastes, deal with petty tyrants and even risk their own free will against of the waters of death.
 
 ## Vaporius Gazetteer
 
@@ -1399,9 +1399,9 @@ The immediate outcome of this Endeavour is that the Explorers should have establ
 
 “The light of Terra ends at the edge of the Emperor’s reach.”
 
-–Voidfarers’ Proverb T
+–Voidfarers’ Proverb
 
-he third Nexus Point is located in the cold depths of interstellar space, its position marked by a lonely Eldar structure floating in the void in orbit around an unnamed gas giant—itself orbiting an unremarkable star. Marking as it does the confluence of mighty channels of celestial power—the strands of fate engraved upon the Eldar star map—other things are drawn to the point as well. While some of this flotsam is merely the ghosts of vessels long lost to the warp, something else has drifted towards the Nexus, something long since lost to the Imperium, but still clinging hard to life. That something is the legendary vessel the Light of Terra, a mighty warship from the time of Saint Drusus himself. Though it disappeared centuries ago, the vessel now returns, and the Explorers are presented with an opportunity for tremendous profit, if they are bold enough to risk the attentions of the savage descendants of the Light’s original crew.
+The third Nexus Point is located in the cold depths of interstellar space, its position marked by a lonely Eldar structure floating in the void in orbit around an unnamed gas giant—itself orbiting an unremarkable star. Marking as it does the confluence of mighty channels of celestial power—the strands of fate engraved upon the Eldar star map—other things are drawn to the point as well. While some of this flotsam is merely the ghosts of vessels long lost to the warp, something else has drifted towards the Nexus, something long since lost to the Imperium, but still clinging hard to life. That something is the legendary vessel the Light of Terra, a mighty warship from the time of Saint Drusus himself. Though it disappeared centuries ago, the vessel now returns, and the Explorers are presented with an opportunity for tremendous profit, if they are bold enough to risk the attentions of the savage descendants of the Light’s original crew.
 
 ## The Light of Terra Gazetteer
 
@@ -1603,9 +1603,9 @@ dearly to have it returned and be in the Explorer’s debt. In addition, the Exp
 
 “A more backward place than Dross I have yet to find.”
 
-–Tarak Hippal, Pilgrim of the Red Walk L
+–Tarak Hippal, Pilgrim of the Red Walk
 
-and of the Sky-Father sees the Explorers travel to the world of Dross, a planet only known to have been visited once in all the history of the Imperium’s exploration of the Koronus Expanse. Having pierced the deadly storms surrounding the world, the Explorers find a land strewn with the wrecks of past expeditions. Although the wrecks offer countless rich pickings, the Explorers must contend with vengeful natives to whom each wreck is a sacred site, and find a way to escape the planet.
+Land of the Sky-Father sees the Explorers travel to the world of Dross, a planet only known to have been visited once in all the history of the Imperium’s exploration of the Koronus Expanse. Having pierced the deadly storms surrounding the world, the Explorers find a land strewn with the wrecks of past expeditions. Although the wrecks offer countless rich pickings, the Explorers must contend with vengeful natives to whom each wreck is a sacred site, and find a way to escape the planet.
 
 ## Dross Gazetteer
 
@@ -1719,9 +1719,9 @@ If the Explorers establish themselves as emissaries of the Sky- Father—and sub
 
 “Death has a face. I have seen it in the stars; I have seen it in the dark; I have seen it in the damned.”
 
-–Orlis Siber, sole survivor of the Vagabond’s Will F
+–Orlis Siber, sole survivor of the Vagabond’s Will
 
-ar beyond the Heathen Stars, accessible only by way of a warp portal known as the Gateway of the Damned, is the vast, system-wide celestial graveyard legend has dubbed the Processional of the Damned. Whilst taking the next reading of the star map nexus, the Explorers encounter a group of hunted, haunted men and women wishing to flee the Processional once and for all. But this damned place is home to other groups, who would see the Explorers and their vessel join the sea of blasted wrecks.
+Far beyond the Heathen Stars, accessible only by way of a warp portal known as the Gateway of the Damned, is the vast, system-wide celestial graveyard legend has dubbed the Processional of the Damned. Whilst taking the next reading of the star map nexus, the Explorers encounter a group of hunted, haunted men and women wishing to flee the Processional once and for all. But this damned place is home to other groups, who would see the Explorers and their vessel join the sea of blasted wrecks.
 
 ## Processional of the Damned Gazetteer
 
@@ -1959,9 +1959,9 @@ engagement if they are too badly damaged, while some may bypass it altogether in
 
 “No mere human could ever understand what this world means to us—their tiny minds only see forests to fell and mountains to mine— while we see its true worth...”
 
-–Amon Har, Captain of the Shard of Dawn A
+–Amon Har, Captain of the Shard of Dawn
 
-s the Explorers descend upon the Dread Pearl, they catch their first glimpse of its outstanding natural beauty. From orbit, the world is a shimmering blue jewel, just as was revealed to the witnesses of the Foretelling of the Seven Witches. Wispy and graceful clouds dance across the surface high above, forming patterns reminiscent of arcane runes across the orb of the Dread Pearl. Below the thin cloud layer the surface is dominated by a single world ocean, the light of its sun casting shimmering, dancing motes across the seas. As the ship descends further, the Explorers make out thousands of tiny green islands, arranged, as if by the hand of a puissant artist, in gracefully-curved chains. Many of these islands are little more than a few metres across, while others are several dozen kilometres from end to end. Soon, more of the islands’ features can be discerned. Each is wreathed in dense vegetation, and bordered by a bright halo of golden sand.
+As the Explorers descend upon the Dread Pearl, they catch their first glimpse of its outstanding natural beauty. From orbit, the world is a shimmering blue jewel, just as was revealed to the witnesses of the Foretelling of the Seven Witches. Wispy and graceful clouds dance across the surface high above, forming patterns reminiscent of arcane runes across the orb of the Dread Pearl. Below the thin cloud layer the surface is dominated by a single world ocean, the light of its sun casting shimmering, dancing motes across the seas. As the ship descends further, the Explorers make out thousands of tiny green islands, arranged, as if by the hand of a puissant artist, in gracefully-curved chains. Many of these islands are little more than a few metres across, while others are several dozen kilometres from end to end. Soon, more of the islands’ features can be discerned. Each is wreathed in dense vegetation, and bordered by a bright halo of golden sand.
 
 ## The Seas of Fionnadh
 
@@ -1997,9 +1997,9 @@ The human population of Fionnadh call their world Solar Fides in reference to th
 
 <!-- page 105 -->
 
-## Paradise for the Taking O
+## Paradise for the Taking
 
-nce the Explorers have arrived safely upon the surface of the Dread Pearl, they have an opportunity to take in their surroundings and glean something of the nature of the paradise in which they find themselves. Were it not for the fact that so many others seek possession of the world, the Explorers would be able to explore it at their leisure, gathering riches and no doubt planning a life of such indolent luxury as to make a sector governor turn green with envy. The next few pages cover the Explorers’ initial time on the Dread Pearl. A number of locations near their landing place are described, as are a number of events that can take place. These are intended to communicate the character of the world, and although the GM need not play through them all, he should impress on the players the scale of the riches found. As the Explorers discover more of the Dread Pearl, they begin to get some idea of its true nature. Even if the Explorers themselves do not recognise the planet as an Eldar Maiden World, it is quite probable that your players will. Keep in mind, such knowledge is uncommon in the Imperium, and it takes at least a Hard (–20) Forbidden Lore (Xenos) Test to reveal any information about such worlds. At some point, the Explorers will want to make a landing on one of the islands. Lacking any other information, they might choose one at random. If they spot any Eldar ruins or Sanctarch coracles or settlements on their approach, they will almost certainly choose to land on an island with one of those features. If not, it’s likely they’ll select their island based on convenience—the largest island they can find with the best landing zone for their shuttle. The villages of the Sanctarchs are fairly small, and set amongst large, tropical trees. They also have no evidence of modern technology, and can only be spotted from the air with an Arduous (–40) Awareness Test. However they come to the surface of the Dread Pearl, once the Explorers have set foot upon its rich soil, read aloud or paraphrase the following:
+Once the Explorers have arrived safely upon the surface of the Dread Pearl, they have an opportunity to take in their surroundings and glean something of the nature of the paradise in which they find themselves. Were it not for the fact that so many others seek possession of the world, the Explorers would be able to explore it at their leisure, gathering riches and no doubt planning a life of such indolent luxury as to make a sector governor turn green with envy. The next few pages cover the Explorers’ initial time on the Dread Pearl. A number of locations near their landing place are described, as are a number of events that can take place. These are intended to communicate the character of the world, and although the GM need not play through them all, he should impress on the players the scale of the riches found. As the Explorers discover more of the Dread Pearl, they begin to get some idea of its true nature. Even if the Explorers themselves do not recognise the planet as an Eldar Maiden World, it is quite probable that your players will. Keep in mind, such knowledge is uncommon in the Imperium, and it takes at least a Hard (–20) Forbidden Lore (Xenos) Test to reveal any information about such worlds. At some point, the Explorers will want to make a landing on one of the islands. Lacking any other information, they might choose one at random. If they spot any Eldar ruins or Sanctarch coracles or settlements on their approach, they will almost certainly choose to land on an island with one of those features. If not, it’s likely they’ll select their island based on convenience—the largest island they can find with the best landing zone for their shuttle. The villages of the Sanctarchs are fairly small, and set amongst large, tropical trees. They also have no evidence of modern technology, and can only be spotted from the air with an Arduous (–40) Awareness Test. However they come to the surface of the Dread Pearl, once the Explorers have set foot upon its rich soil, read aloud or paraphrase the following:
 
 After so long in the claustrophobic environs of your starship, breathing air recycled a thousand times and drinking water of dubious origins, you feel somehow released the instant you set foot upon the surface of this world you have known only as the Dread Pearl. Even those of you void-born, for whom the planets of the galaxy normally offer no more than squalor and stifling imprisonment feel somehow…different about this place.
 
@@ -2161,9 +2161,9 @@ about, offering gifts of food and drink to each Explorer. Favourable: The rulers
 
 “Indigenous natives, you say? Run out the forward batteries, Commander Mieland, and let’s show them how the Imperial Navy negotiates.”
 
-–Lord-Admiral Bastille W
+–Lord-Admiral Bastille
 
-hatever the result of the first contact with the Sanctarchs, war comes the Maiden World of Fionnadh. As the meeting with the delegation draws to a conclusion (whatever that conclusion might be), the Explorers’ competitors take a hand in matters. Some desire to take the world by force, while others may still form or adhere to alliances. Below are described the actions of each of the competitors. The GM should feel free to change or expand on any of these. Also bear in mind that some of the competitors may have been slain in previous encounters and should therefore be ignored, or the actions should be carried out by a successor. What began as an opportunity to seize the prize of the Dread Pearl is rapidly turning into a deadly situation. As chaos erupts all around them, the Explorers are faced with the problem of rescuing what profits they can. The GM should allow the players to react, using the descriptions below as a guide, before moving on to introduce the Eldar in the next chapter.
+Whatever the result of the first contact with the Sanctarchs, war comes the Maiden World of Fionnadh. As the meeting with the delegation draws to a conclusion (whatever that conclusion might be), the Explorers’ competitors take a hand in matters. Some desire to take the world by force, while others may still form or adhere to alliances. Below are described the actions of each of the competitors. The GM should feel free to change or expand on any of these. Also bear in mind that some of the competitors may have been slain in previous encounters and should therefore be ignored, or the actions should be carried out by a successor. What began as an opportunity to seize the prize of the Dread Pearl is rapidly turning into a deadly situation. As chaos erupts all around them, the Explorers are faced with the problem of rescuing what profits they can. The GM should allow the players to react, using the descriptions below as a guide, before moving on to introduce the Eldar in the next chapter.
 
 #### Hadarak Fel
 
@@ -2331,9 +2331,9 @@ In addition to the regular amount of experience points for completing each sessi
 
 <!-- page 123 -->
 
-## Profit and Achievement T
+## Profit and Achievement
 
-he Explorers are forced to flee the Dread Pearl without permanently claiming its riches. However, the treasures garnered from the Dread Pearl are Eldar artefacts and gems, and their extreme rarity amongst the Imperium means that a single gemstone may be worth more than one of the Explorers’ landers. Even though the amount gathered is not likely to even be noticed amongst the cargo holds of the Explorers’ vessel, their rarity is such that each artefact and gem can be sold for staggering sums. In addition, there is the matter of any Sanctarchs the Explorers rescued. Like the gems and artefacts, the Sanctarchs prove valuable by their rarity (and unique body chemistry). The Explorers may bring them to ancient archaeo-researchers or scholars of xenos, who will be fascinated to learn more about their culture and the world they lived on. The Mechanicus and Ordo Xenos would also like to learn more about the Sanctarchs, though it is unlikely the Sanctarchs would enjoy the experience. Finally, the Explorers can sell them as slaves, dump them somewhere in the Expanse, or even help them set up a new colony. All of these help contribute to the Explorers’ Profit Factor. In addition, if the Explorers have made the most of the opportunities they were presented with as they strove to find the Dread Pearl, they will find they are much better off than they first thought. Once the Explorers have had some time to take stock of what they have recovered (and what they have done during their quest to find the Dread Pearl), the GM should check through his records and tally up how many Achievement Points the Explorers earned—and lost. Then, compare the total to the Grand Endeavour they were participating in:
+The Explorers are forced to flee the Dread Pearl without permanently claiming its riches. However, the treasures garnered from the Dread Pearl are Eldar artefacts and gems, and their extreme rarity amongst the Imperium means that a single gemstone may be worth more than one of the Explorers’ landers. Even though the amount gathered is not likely to even be noticed amongst the cargo holds of the Explorers’ vessel, their rarity is such that each artefact and gem can be sold for staggering sums. In addition, there is the matter of any Sanctarchs the Explorers rescued. Like the gems and artefacts, the Sanctarchs prove valuable by their rarity (and unique body chemistry). The Explorers may bring them to ancient archaeo-researchers or scholars of xenos, who will be fascinated to learn more about their culture and the world they lived on. The Mechanicus and Ordo Xenos would also like to learn more about the Sanctarchs, though it is unlikely the Sanctarchs would enjoy the experience. Finally, the Explorers can sell them as slaves, dump them somewhere in the Expanse, or even help them set up a new colony. All of these help contribute to the Explorers’ Profit Factor. In addition, if the Explorers have made the most of the opportunities they were presented with as they strove to find the Dread Pearl, they will find they are much better off than they first thought. Once the Explorers have had some time to take stock of what they have recovered (and what they have done during their quest to find the Dread Pearl), the GM should check through his records and tally up how many Achievement Points the Explorers earned—and lost. Then, compare the total to the Grand Endeavour they were participating in:
 
 #### Conquering the Dread Pearl
 
@@ -2343,9 +2343,9 @@ However, if the Explorers accumulate enough Achievement Points to equal the 3,00
 
 <!-- page 124 -->
 
-## Appendix: NPCs P
+## Appendix: NPCs
 
-resented here are the profiles for the key non-player characters, adversaries, minions, and creatures as they appear in Lure of the Expanse. These NPCs are arranged by broad type (all the Rogue Traders in one section, for example), then alphabetically. Note that all NPC weapons have any appropriate bonuses added into the profile (such as damage bonuses for Strength with melee weapons, or damage bonuses from various Talents). It is also important to note that NPC’s are not necessarily bound to follow the same strictures for their profiles as player characters.
+Presented here are the profiles for the key non-player characters, adversaries, minions, and creatures as they appear in Lure of the Expanse. These NPCs are arranged by broad type (all the Rogue Traders in one section, for example), then alphabetically. Note that all NPC weapons have any appropriate bonuses added into the profile (such as damage bonuses for Strength with melee weapons, or damage bonuses from various Talents). It is also important to note that NPC’s are not necessarily bound to follow the same strictures for their profiles as player characters.
 
 ## Rogue Traders
 

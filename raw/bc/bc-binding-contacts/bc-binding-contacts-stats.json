@@ -1,7 +1,7 @@
 {
  "slug": "bc-binding-contacts",
  "pages": 30,
- "chars": 130645,
+ "chars": 130636,
  "avg_chars": 4354,
  "empty_pages": [],
  "body_font_size": 10.0,
@@ -10,9 +10,10 @@
  "rotated_dropped": 788,
  "table_dropped": 314,
  "running_dropped": 17,
+ "drop_caps": 9,
  "tables_rendered": 1,
  "lig_joins": 2,
  "dup_ratio": 0.0,
- "seconds": 1.5,
+ "seconds": 1.4,
  "error": null
 }

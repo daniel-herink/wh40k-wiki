@@ -155,9 +155,9 @@ Introduction
 
 –Unknown Imperial Guard Sergeant,
 
-before the battle of Garhive H
+before the battle of Garhive
 
-ammer of the Emperor is a supplement for Only War focused on the soldiers of the line who protect the Imperium of Mankind from the countless threats posed by the unrelenting galaxy of the 41st Millennium. These heroes are men and women hailing from worlds across the galaxy, fighting with the resources they have been given and seizing victory through their wits and their determination. Imperial Guardsmen often fight and die unsung, their valour and their failures known only by their surviving squad mates or by none at all. But despite the odds, they serve, for such is the duty of the Imperial Guard.
+Hammer of the Emperor is a supplement for Only War focused on the soldiers of the line who protect the Imperium of Mankind from the countless threats posed by the unrelenting galaxy of the 41st Millennium. These heroes are men and women hailing from worlds across the galaxy, fighting with the resources they have been given and seizing victory through their wits and their determination. Imperial Guardsmen often fight and die unsung, their valour and their failures known only by their surviving squad mates or by none at all. But despite the odds, they serve, for such is the duty of the Imperial Guard.
 
 ## WHAT’S IN THIS BOOK?
 
@@ -199,9 +199,9 @@ The third chapter introduces new options for all characters, including a wide ar
 
 “Sacrifice is the nature of service to the God-Emperor. Labourers offer up their toil, priests pledge of their faith, and Guardsmen give their lives.”
 
-–Scrivener Cellivar Gehan I
+–Scrivener Cellivar Gehan
 
-n the Only War Core Rulebook, a number of pregenerated Imperial Guard regiments are presented for use by Players and Game Masters both. These are some of the most famous and well-respected regiments in the galaxy, such as the Death Korps of Krieg, the Mordian Iron Guard, and the vaunted Cadians. Along with these regiments, a comprehensive, point-based regiment construction system is included that allows for the construction of custom regiments to fill the needs and desires of Players and Game Masters alike. This chapter expands on both the pre-generated regiments and the available options for regiment creation, as well as introducing new rules for creating Mixed Regiments.
+In the Only War Core Rulebook, a number of pregenerated Imperial Guard regiments are presented for use by Players and Game Masters both. These are some of the most famous and well-respected regiments in the galaxy, such as the Death Korps of Krieg, the Mordian Iron Guard, and the vaunted Cadians. Along with these regiments, a comprehensive, point-based regiment construction system is included that allows for the construction of custom regiments to fill the needs and desires of Players and Game Masters alike. This chapter expands on both the pre-generated regiments and the available options for regiment creation, as well as introducing new rules for creating Mixed Regiments.
 
 The new pre-generated regiments include Rough Rider regiments, fast-striking units mounted on sturdy beasts, and represented by the savage Attilan Rough Riders and the implacable Death Riders of Krieg. These regiments (and the option to build your own Rough Rider regiments) are complemented by the rules for Mounted Combat presented in Chapter III: Rules of War (see page 132). Other noteworthy regiments and organisations introduced in this volume include the Armageddon Steel Legion, the Valhallan Ice Warriors, the Tanith First-and-Only, the “Last Chancers,” and the elite of Cadia, the Kasrkin. Finally, it contains two regiments local to the Calixis Sector serving in the Spinward Front: the Brontian Longknives, renowned for their deadly skill with the blade and harsh code of honour, and the Scintillan Fusiliers, an elite regiment from the Calixis Sector’s major hive world, who first appeared in the adventure supplement Eleventh Hour.
 
@@ -217,9 +217,9 @@ Finally, this chapter contains rules for creating Mixed Regiment formations, all
 
 “The regiment is the basic building block of the Imperial Guard. It is its primary force projection vector and its standard formation for every type of unit from reconnaissance to heavy armour. The regimental structure defines both the mission and the man carrying out that mission, and it is in the regiment that the Imperial Guardsman finds his strength.”
 
-–From the Tactica Imperialis T
+–From the Tactica Imperialis
 
-he following regiments are presented here to add extra depth and more options to Players and Game Masters of Only War. Each entry outlines the important history of the regiment and its founding, if such information is known, along with standard equipment and training and a brief discussion of the regiment’s current mission in the Spinward Front. These regiments were created using the Regiment Creation Rules found on page 16–35 of the Only War Core Rulebook along with new regimental options that can be found starting on page 36 of this volume.
+The following regiments are presented here to add extra depth and more options to Players and Game Masters of Only War. Each entry outlines the important history of the regiment and its founding, if such information is known, along with standard equipment and training and a brief discussion of the regiment’s current mission in the Spinward Front. These regiments were created using the Regiment Creation Rules found on page 16–35 of the Only War Core Rulebook along with new regimental options that can be found starting on page 36 of this volume.
 
 ## Daily Investigation Data-Log (Inscribed) I
 
@@ -235,9 +235,9 @@ Today, I have been greatly honoured by the Departmento Munitorum. I have been pr
 
 “Heroes of Armageddon! You have withstood the evil savagery of the Orks, and they have left nothing for you to fear. So raise high the black banners of vengeance—now is our time.”
 
-–Commissar Yarrick during the Third War for Armageddon R
+–Commissar Yarrick during the Third War for Armageddon
 
-egiments of the Imperial Guard vary widely from one world to the next. Civilization, training, and technology levels are wildly varied from one culture to the next within the Imperium, resulting in forces mounted on horseback and carrying spears next to elite troops bearing advanced grav-chutes deploying from Valkyrie Assault Carriers. Within these parameters, large formations of mechanised infantry are very uncommon within the Imperial Guard.
+Regiments of the Imperial Guard vary widely from one world to the next. Civilization, training, and technology levels are wildly varied from one culture to the next within the Imperium, resulting in forces mounted on horseback and carrying spears next to elite troops bearing advanced grav-chutes deploying from Valkyrie Assault Carriers. Within these parameters, large formations of mechanised infantry are very uncommon within the Imperial Guard.
 
 The reason for this rarity is because the resources required to equip and maintain vast numbers of armoured vehicles are difficult to acquire, even for such personages as Imperial Commanders and Planetary Governors. Typically, gathering so many war machines also requires a pact or agreement with the Adeptus Mechanicus, for it is the Tech- Priests and Enginseers of Mars who ensure that these vehicles can operate (and be repaired should they suffer damage) in the heat of battle.
 
@@ -363,9 +363,9 @@ The 808th recently saw action in a bizarre engagement on the planet of Sisk. Ori
 
 “A soldier afoot is no soldier at all.”
 
-–Common saying among the Attilan Rough Riders H
+–Common saying among the Attilan Rough Riders
 
-ailing from the feudal world of Attila, an ancient colony located in Ultima Segmentum, the Attilan Rough Riders are one of the most famous Imperial Guard regiments, alongside the likes of the doughty Cadians, the intractable Valhallans, and the stoic Krieg. Attila’s society was once composed of fractured, scattered nomadic tribes who spent their lives herding their animals and warring with one another for food, land, horses, and dominance. For centuries they existed like this, perfecting both their ways of war and the breeding of their unique horses, until the Imperium rediscovered them and began bringing them back into the Emperor’s fold.
+Hailing from the feudal world of Attila, an ancient colony located in Ultima Segmentum, the Attilan Rough Riders are one of the most famous Imperial Guard regiments, alongside the likes of the doughty Cadians, the intractable Valhallans, and the stoic Krieg. Attila’s society was once composed of fractured, scattered nomadic tribes who spent their lives herding their animals and warring with one another for food, land, horses, and dominance. For centuries they existed like this, perfecting both their ways of war and the breeding of their unique horses, until the Imperium rediscovered them and began bringing them back into the Emperor’s fold.
 
 Attila is a rugged and striking world, slightly smaller than Terra, dominated by broad, arid steppes. Its single continent spans nearly half of the planet, with the rest being deep, impenetrable seas. At the centre of Attila’s single continent is a vast desert. Brutally extreme in its temperature variations and weather patterns, it is a baking desert during the summer season and a howling, icy expanse of sand, snow, and wind in the winter. The steppes and savannah for which the planet is known ring this central desert, and are home to nearly all of the planet’s population.
 
@@ -443,9 +443,9 @@ ke mistakes.” Munitorum does not ma “The Departmento of oment that the rough
 
 “Call that a blade? I’d sooner march before an Ork horde naked than trust my life to so insignificant a shard of steel.”
 
-–Sergeant Uan Shaill, 5th Brontian Longknives T
+–Sergeant Uan Shaill, 5th Brontian Longknives
 
-he hive world of Bront, located within the Golgenna Reach sub-sector, is known to be a particularly violent place, yet possesses a level of order and discipline not found in many other hive worlds. One of the younger hive worlds in the Calixis Sector, Bront was founded almost a decade after the end of the Angevin Crusade, a reward to the 33rd Army Group, the last of the Crusade’s forces to be demobilized as the sector established itself. While not originally a hive world, Bront was swiftly industrialised, and was reclassified as a hive world within a mere thousand years of its founding.
+The hive world of Bront, located within the Golgenna Reach sub-sector, is known to be a particularly violent place, yet possesses a level of order and discipline not found in many other hive worlds. One of the younger hive worlds in the Calixis Sector, Bront was founded almost a decade after the end of the Angevin Crusade, a reward to the 33rd Army Group, the last of the Crusade’s forces to be demobilized as the sector established itself. While not originally a hive world, Bront was swiftly industrialised, and was reclassified as a hive world within a mere thousand years of its founding.
 
 Bront’s populace was formed from the descendants of countless thousands of Imperial Guardsmen and their families from dozens of worlds, who had been brought together by the shared experience of conflict. As such, the population of Bront have strong traditions of military discipline and ancestral ties, with old regimental affiliations forming a system of clan-houses. These clans form the heart of Brontian society, maintaining ancient traditions from distant worlds and instilling a deep sense of loyalty and duty in its people. However, the military tradition that defines Brontian culture also ensures that the clans work tirelessly to be ready to defend the Imperium as their ancestors once did. Disputes between clans are resolved through ritualised mass battles, favouring an assortment of blades over pistols, rifles,
 
@@ -531,9 +531,9 @@ The rules listed for the Brontian Longknives 5th “Scar-Sowers” have been cre
 
 “Onward they came, silent save for the clatter of talons. No warcry on their lips, no cheers or taunts. Without mercy or jubilation, they solemnly slaughtered until nothing remained but silence.”
 
-–Scrivener Cellivar Gehan T
+–Scrivener Cellivar Gehan
 
-he Death Riders of Krieg are a famous and unique formation within the Death Korps of Krieg. As the hugely destructive war raged across the face of Krieg, it became increasingly more difficult for the loyalists and their traitorous enemies to field tanks and fighting vehicles. Supplies of parts and fuel quickly became scarce, the knowledge and manpower needed to pilot the vehicles and keep them operational dwindled as the war deaths mounted, and the very land itself became so blasted and broken that not even tracked vehicles could cross it with any ease. As vehicles succumbed to supply shortages, battle damage, and lack of crewmen, the loyalist Krieg turned to the ancient tactics of mounted cavalry to give them a competitive edge over their enemies. Breeding and genetically modifying the hardy local equines as warhorses and raising specially trained cavalry companies to ride them into battle, the loyalist forces unleashed these new mounted warriors on their unsuspecting foes with great results.
+The Death Riders of Krieg are a famous and unique formation within the Death Korps of Krieg. As the hugely destructive war raged across the face of Krieg, it became increasingly more difficult for the loyalists and their traitorous enemies to field tanks and fighting vehicles. Supplies of parts and fuel quickly became scarce, the knowledge and manpower needed to pilot the vehicles and keep them operational dwindled as the war deaths mounted, and the very land itself became so blasted and broken that not even tracked vehicles could cross it with any ease. As vehicles succumbed to supply shortages, battle damage, and lack of crewmen, the loyalist Krieg turned to the ancient tactics of mounted cavalry to give them a competitive edge over their enemies. Breeding and genetically modifying the hardy local equines as warhorses and raising specially trained cavalry companies to ride them into battle, the loyalist forces unleashed these new mounted warriors on their unsuspecting foes with great results.
 
 For nearly three centuries the Death Riders have been a staple of first the loyalist forces and then, once the rebellion was finally quashed and Krieg was brought back into the Imperial fold, of the Death Korps. Despite the fact that the Death Korps is now equipped with Leman Russ tanks, Chimeras in all of their variety, and sufficient fuel, parts, and ammunition, the Death Riders still make up an important part of Krieg’s tithe to the Imperial Guard. Every bit as dour and fatalistic as their infantry brethren, the Death Riders are, if anything, more eager to sacrifice themselves for the God-Emperor and the greater good of his Imperium. Faceless and nameless like the rest of the Death Korps—even their Krieg Steeds wear heavy armoured respirators over their eyes and mouths, obscuring their strange equine faces—the Death Riders throw themselves and their mounts into the midst of their enemies without a thought, typically at the culmination of a thunderous charge with fixed hunting lances. The grim solace they take in riding down the God-Emperor’s enemies, along with the typical Krieg martyrdom complex, makes the Death Riders a very effective and dangerous unit.
 
@@ -609,9 +609,9 @@ The rules listed for the Death Riders of Krieg 9th “Uhlans” have been create
 
 “When veteran Guardsmen flee, the Kasrkin stand. When victory is near, the Kasrkin seize it. When the Archenemy attacks, the Kasrkin Elite are the rock upon which traitors shall break.”
 
-–General Sturnn, commander of the Cadian 412th T
+–General Sturnn, commander of the Cadian 412th
 
-he Kasrkin is a formation of Imperial Guard renowned for their veteran warriors, superior training, and advanced wargear. Founded upon the Fortress World of Cadia, Kasrkin commonly draw their recruits from the Cadian Shock Troops (see Cadian Shock Troops on page 18 of the Only War Core Rulebook). Kasrkin get their name from the title of the fortress cities of Cadia, called “Kasrs” in the native Cadian dialect of Low Gothic. The heavy armour and improved weapons carried by Kasrkin into battle have also earned them another title—some formations are named “Grenadiers” in recognition of their achievements on the front lines of war.
+The Kasrkin is a formation of Imperial Guard renowned for their veteran warriors, superior training, and advanced wargear. Founded upon the Fortress World of Cadia, Kasrkin commonly draw their recruits from the Cadian Shock Troops (see Cadian Shock Troops on page 18 of the Only War Core Rulebook). Kasrkin get their name from the title of the fortress cities of Cadia, called “Kasrs” in the native Cadian dialect of Low Gothic. The heavy armour and improved weapons carried by Kasrkin into battle have also earned them another title—some formations are named “Grenadiers” in recognition of their achievements on the front lines of war.
 
 The Cadian Shock Troops are already known throughout the Imperium as a highly skilled and disciplined force, so the ranks of the Kasrkin are truly amongst the best of the best. Many potential recruits for the Kasrkin are chosen at a young age when they are still serving as Whiteshields in the Cadian Youth Army. Those who are chosen must first prove themselves in the Shock Troops and become hardened veterans before they are guided to the Kasrkin. Punishing regimes of additional training in the harshest warzones tempers each Kasrkin into a hardened fighter who is capable of facing the horrors of battle in the 41st Millennium.
 
@@ -701,9 +701,9 @@ The rules listed for the Kasrkin have been created using the Regiment Creation r
 
 “You are all here because you are scum, but you’re the God-Emperor’s scum. You have skills that are useful to Him and whether you wish it or no, they will be made use of.”
 
-–Colonel Schaeffer, commander of the 13th Penal Legion M
+–Colonel Schaeffer, commander of the 13th Penal Legion
 
-ost Imperial Guard Penal Legions are vast hordes of scum dredged from the bottom of the Imperium, turned loose from Imperial prisons, given the cheapest equipment, and used as cannon fodder ahead of more valuable and accomplished units. The condemned soldiers who populate these regiments fight knowing that death is their only escape, and fight savagely to seize their last chance at redemption.
+Most Imperial Guard Penal Legions are vast hordes of scum dredged from the bottom of the Imperium, turned loose from Imperial prisons, given the cheapest equipment, and used as cannon fodder ahead of more valuable and accomplished units. The condemned soldiers who populate these regiments fight knowing that death is their only escape, and fight savagely to seize their last chance at redemption.
 
 However, there are other regiments that have been similarly condemned but are two valuable to simply discard—at least, not without making sure that their lives are sold at a heavy cost in the blood of the Imperium’s foes. Some regiments also carry this practice out on a squad level, sending those who have disgraced themselves in the eyes of the Emperor on critical but nonetheless suicidal missions. Sometimes, multiple regiments sharing a field of operations even expunge all of their “undesirable” elements and form these condemned soldiers into a savage (if short-lived) battle group capable of wreaking terrible damage upon their foes.
 
@@ -809,9 +809,9 @@ Upon accepting Schaeffer’s offer, each new recruit is whisked off to a private
 
 –Commander-General Pailus, on the
 
-Scintillan Fusiliers 17th T
+Scintillan Fusiliers 17th
 
-he Scintillan Fusiliers is the name given to the combined arms groups hailing from the capitol world of Scintilla. Composed largely of mechanised and line infantry regiments with a handful of armoured formations and Grenadier units, the men and women of the Scintillan Fusiliers are drawn from the best and brightest that the Scintillan nobility has to offer. The Scintillan 17th, called the “Spireborn” for obvious reasons, are a particularly famous regiment, largely for being the chosen regiment of the powerful Commander-General Pailus of the Scintillan 4th Army Group. Favoured by the Commander-General thanks to their shared heritage as scions of powerful Scintillan noble houses and the political and business ties the Commander-General maintains among the Scintillan nobility, the 17th Regiment is known throughout the Imperial Guard regiments operating in the Calixis Sector
+The Scintillan Fusiliers is the name given to the combined arms groups hailing from the capitol world of Scintilla. Composed largely of mechanised and line infantry regiments with a handful of armoured formations and Grenadier units, the men and women of the Scintillan Fusiliers are drawn from the best and brightest that the Scintillan nobility has to offer. The Scintillan 17th, called the “Spireborn” for obvious reasons, are a particularly famous regiment, largely for being the chosen regiment of the powerful Commander-General Pailus of the Scintillan 4th Army Group. Favoured by the Commander-General thanks to their shared heritage as scions of powerful Scintillan noble houses and the political and business ties the Commander-General maintains among the Scintillan nobility, the 17th Regiment is known throughout the Imperial Guard regiments operating in the Calixis Sector
 
 as a “Golden Regiment.”
 
@@ -909,9 +909,9 @@ Despite their reputation for avoiding the most brutal of conflicts in favour of 
 
 “As the Emperor protects, so must we.”
 
-–Colonel-Commissar Ibram Gaunt I
+–Colonel-Commissar Ibram Gaunt
 
-f the Imperial Guard is the so-called “Hammer of the Emperor,” the infamous regiment known as “Gaunt’s Ghosts” finds more in common with the medical scalpel: small, fragile, but incredibly deadly when employed correctly. Its Founding coincides with the complete destruction of the forest-world of Tanith, and this single regiment and its men contain the last living memories and traces of their world. Highly skilled in special operations, the Tanith First-and- Only display exemplary small-unit tactics, brilliant leadership, precise marksmanship, and uncanny stealth skills. All of these abilities were integral to their many achievements during their time of service as part of the Sabbat Crusade, a hard-fought effort to reclaim the worlds that bear that Saint’s name from the forces of Chaos.
+If the Imperial Guard is the so-called “Hammer of the Emperor,” the infamous regiment known as “Gaunt’s Ghosts” finds more in common with the medical scalpel: small, fragile, but incredibly deadly when employed correctly. Its Founding coincides with the complete destruction of the forest-world of Tanith, and this single regiment and its men contain the last living memories and traces of their world. Highly skilled in special operations, the Tanith First-and- Only display exemplary small-unit tactics, brilliant leadership, precise marksmanship, and uncanny stealth skills. All of these abilities were integral to their many achievements during their time of service as part of the Sabbat Crusade, a hard-fought effort to reclaim the worlds that bear that Saint’s name from the forces of Chaos.
 
 Until the events that forged the Tanith First-and- Only, the forest-world of Tanith most notably exported the exceptional “nalwood,” and otherwise went unnoticed amongst the numberless planets of the Imperium. Colonel-Commissar Gaunt arrived to take charge of his troops just in time for disaster to strike Tanith. A splinter Chaos fleet, fleeing from an Imperial victory, descended upon Tanith. Faced with a horrible choice of deploying his unseasoned troops in a hopeless defence of their home world or salvaging what he could, Gaunt chose to withdraw, and the new regiment escaped with just enough time to watch the Chaos ships utterly annihilate their planet.
 
@@ -1019,9 +1019,9 @@ The simplest mechanical option is to treat members of the former Belladon 81st a
 
 “As inexorable as the winter cold, as ruthless as the bitter frost, as certain as death—the Valhallans fight only for victory and the Emperor. All else is but a prelude.”
 
-–Colonel Kasteen of the 597th Valhallan Ice Warriors Regiment T
+–Colonel Kasteen of the 597th Valhallan Ice Warriors Regiment
 
-he desolate Ice World of Valhalla is the birthplace of the famously valiant Imperial Guard regiments known as the Valhallan Ice Warriors. Located in the Segmentum Ultima, Valhalla was once a verdant paradise. However, the planet’s destiny was a harsh one—not long before the end of the Age of Strife, a rogue comet entered into a collision course with Valhalla’s surface. Although the planet’s defence lasers blasted the comet again and again, the target was simply too dense and too massive to be deterred. The comet impacted across Valhalla’s surface, wreaking havoc upon the planet’s weather patterns. The collision was on such a scale that Valhalla’s planetary orbit was shifted further away from its sun. Temperatures plummeted, wiping out nearly every trace of life and covering the world’s formerly lush plains with glaciers.
+The desolate Ice World of Valhalla is the birthplace of the famously valiant Imperial Guard regiments known as the Valhallan Ice Warriors. Located in the Segmentum Ultima, Valhalla was once a verdant paradise. However, the planet’s destiny was a harsh one—not long before the end of the Age of Strife, a rogue comet entered into a collision course with Valhalla’s surface. Although the planet’s defence lasers blasted the comet again and again, the target was simply too dense and too massive to be deterred. The comet impacted across Valhalla’s surface, wreaking havoc upon the planet’s weather patterns. The collision was on such a scale that Valhalla’s planetary orbit was shifted further away from its sun. Temperatures plummeted, wiping out nearly every trace of life and covering the world’s formerly lush plains with glaciers.
 
 The aftermath of the cometary collision changed Valhalla forever, reshaping the entire world into an icy wasteland. The indigenous population of Imperial citizens struggled to survive, battling the elements until finally carving out new homes in enormous subterranean caverns deep beneath the permafrost and ice. Only far below the surface and close to the planetary core was there any form of heat, forcing the survivors to adapt to life underground.
 
@@ -1121,9 +1121,9 @@ The Valhallans relished the opportunity to spill the blood their ancient foes, b
 
 “I’ve served Him on Earth for thirty-five years now. I’ve given the best years of my life to Him, the Imperial Guard, and my comrades. I haven’t seen Obdura since I left, and I never will again. This regiment is my home and I wouldn’t have it any other way.”
 
-–Cale Ithix, Sergeant, 91st Obdura Siege Infantry T
+–Cale Ithix, Sergeant, 91st Obdura Siege Infantry
 
-he following new Regimental Options are designed to give players and Game Masters alike broader options for the creation of both player and NPC Imperial Guard regiments from across the vast span of the galaxy.
+The following new Regimental Options are designed to give players and Game Masters alike broader options for the creation of both player and NPC Imperial Guard regiments from across the vast span of the galaxy.
 
 ## NEW HOME WORLDS
 
@@ -1419,9 +1419,9 @@ This regiment is surprisingly small, whether because of its specialist doctrines
 
 “This is war… a war with everything on the line. No matter the world of your birth, you stand here to defend all worlds from the myriad threats that beset humanity from all sides. No matter the regiment from which you hail, it is your duty to stand at the front lines of this perpetual conflict against a galaxy that would see us perish. To falter in this duty is blasphemy against Him-on-Terra and a betrayal of your species.”
 
-–Arch-Confessor Theobard Maltis, Proselytiser-Militant of the Spinward Front T
+–Arch-Confessor Theobard Maltis, Proselytiser-Militant of the Spinward Front
 
-hough the overwhelming majority of regiments within the Imperial Guard are internally uniform—every squad, platoon, and company interchangeable with the others within the regiment—there are a few who differ for one reason or another. There are two particularly common reasons for this difference. The first is because of some fundamental cultural divide upon the regiment’s home world—often a difference between the commoners and the noble rulers, or between hive-dwellers and the techno-barbarian nomads from the wastelands beyond, or a similarly odd dynamic.
+Though the overwhelming majority of regiments within the Imperial Guard are internally uniform—every squad, platoon, and company interchangeable with the others within the regiment—there are a few who differ for one reason or another. There are two particularly common reasons for this difference. The first is because of some fundamental cultural divide upon the regiment’s home world—often a difference between the commoners and the noble rulers, or between hive-dwellers and the techno-barbarian nomads from the wastelands beyond, or a similarly odd dynamic.
 
 The other common reason is simple attrition: few regiments are reinforced from their home worlds, but depleted regiments are often merged when they fall below a useful fighting strength. While it is generally preferred to merge two regiments of the same home world and of similar types, this is not always possible or practical, and the resultant combinations can be quite unusual. This merging of regiments can occur many times during protracted campaigns, leaving a handful of ragged and eclectic veteran forces where once dozens of fresh regiments once existed.
 
@@ -1541,9 +1541,9 @@ wars of oop movements throughout the enerable logs recording the tr of them many
 
 “Imperial Guardsmen, you are the last line of defence against the alien hordes that threaten our Imperium. Each one of you brave warriors is part of a vast fighting force that will be called upon to serve in the eternal war. You will fight on countless battlefields on a thousand different worlds across the galaxy. And, whether you fight in our great crusading armies or serve with the smallest garrison, you must be proud to sacrifice your life to save humanity from its enemies.”
 
-–Commissar Yarrick, addressing new recruits T
+–Commissar Yarrick, addressing new recruits
 
-he Only War Core Rulebook provides the players with a number of Specialities—particular roles within a squad that their characters can fulfil. For the most part, these are broadly defined roles that no regiment in the Imperial Guard would do without. Hammer of the Emperor takes this idea further by presenting a number of Advanced Specialities. These are additional, specialised roles that guardsmen can perform within their unit, roles that often require additional training and equipment. Advanced Specialities allow players to further develop their characters’ abilities and perform additional duties on the battlefield, honing skills they already have or adding new abilities to their repertoires. In this way, a Guardsman can develop an extremely diverse set of skills and become a highly versatile asset.
+The Only War Core Rulebook provides the players with a number of Specialities—particular roles within a squad that their characters can fulfil. For the most part, these are broadly defined roles that no regiment in the Imperial Guard would do without. Hammer of the Emperor takes this idea further by presenting a number of Advanced Specialities. These are additional, specialised roles that guardsmen can perform within their unit, roles that often require additional training and equipment. Advanced Specialities allow players to further develop their characters’ abilities and perform additional duties on the battlefield, honing skills they already have or adding new abilities to their repertoires. In this way, a Guardsman can develop an extremely diverse set of skills and become a highly versatile asset.
 
 ## TRAINING
 
@@ -1625,9 +1625,9 @@ Cepyrsk 81st on of Krieg th Riders and Dea ers 264th
 
 “There we were, the biggest Ork was coming straight towards us, killing everything in its path. Though we’d have been Emperor-cursed cowards for doing it, we were about to run. Suddenly, trooper Bjarki gave a snarl, jumped on the beast’s back, and set himself to work, laying about with his knife and his teeth and his bare hands. By the time he passed out from fatigue, he’d broken half of the creature’s teeth, put some bloody holes in its chest, ripped its arm clean off, and struck it a great blow with the severed limb. ‘Course it’s true—I saw it all myself!”
 
-–Trooper Hjalti of the Gautlend 81st Rifles M
+–Trooper Hjalti of the Gautlend 81st Rifles
 
-any squads seem to have amongst their ranks one individual who is significantly bigger, tougher, or more foul-tempered than any of the other members of the unit. Often he is the one that starts fights with rival groups when off duty. Sometimes, he is the one that breaks them up. He is invariably held in great esteem by his squad mates, not least because he is capable banging heads together should the need arise. But aside from his effect on morale while away from the field of battle, the brawler has a significant role to play when the las bolts and shoota rounds are flying thickest. The brawler is the individual who is invariably tasked with leading the charge against the enemy and of engaging the largest, most unpleasant foe he can. In the warzones of the Spinward Front this often means duking it out with the meanest Orks of Waaagh! Grimtoof and so any brawler who has survived even one such encounter is likely to be a giant amongst men and to have very little capacity to feel pain or to accept when he is beaten. These Ork-like qualities serve the units fighting on the Spinward Front well, and so many have amongst their ranks individuals who could be considered brawlers by dint of surviving such conflicts through savage force of arms.
+Many squads seem to have amongst their ranks one individual who is significantly bigger, tougher, or more foul-tempered than any of the other members of the unit. Often he is the one that starts fights with rival groups when off duty. Sometimes, he is the one that breaks them up. He is invariably held in great esteem by his squad mates, not least because he is capable banging heads together should the need arise. But aside from his effect on morale while away from the field of battle, the brawler has a significant role to play when the las bolts and shoota rounds are flying thickest. The brawler is the individual who is invariably tasked with leading the charge against the enemy and of engaging the largest, most unpleasant foe he can. In the warzones of the Spinward Front this often means duking it out with the meanest Orks of Waaagh! Grimtoof and so any brawler who has survived even one such encounter is likely to be a giant amongst men and to have very little capacity to feel pain or to accept when he is beaten. These Ork-like qualities serve the units fighting on the Spinward Front well, and so many have amongst their ranks individuals who could be considered brawlers by dint of surviving such conflicts through savage force of arms.
 
 Some regiments make specific use of troopers who prove to be especially gifted at melee combat with additional training and equipment and designate them as close combat specialists. In battle, such warriors might perform as line troopers for most of the time, but
 
@@ -1765,9 +1765,9 @@ Many Tallarn regiments are known to make use of skilled melee fighters. For the 
 
 “Am I good with explosives? If I was bad with high-impact explosives, I wouldn’t be here to explain it to you!”
 
-–Trooper Bandro, 34th Elysian Drop Troopers B
+–Trooper Bandro, 34th Elysian Drop Troopers
 
-reachers are troopers with a particularly valuable (and volatile) set of skills ranging from using demolition charges to breach enemy fortifications to supervising the fortification of the unit’s own positions. Such individuals are vital when a regiment fielding any vehicle heavier than a Sentinel armoured walker must pass through especially dense terrain where there are no roads, ranging ahead of the main force and demolishing any impediments to the unit’s progress. They are also incredibly useful and effective when facing the enemy, though some troopers find the obvious enjoyment that many of these soldiers take from high-impact explosives off-putting at best and terrifying at worst.
+Breachers are troopers with a particularly valuable (and volatile) set of skills ranging from using demolition charges to breach enemy fortifications to supervising the fortification of the unit’s own positions. Such individuals are vital when a regiment fielding any vehicle heavier than a Sentinel armoured walker must pass through especially dense terrain where there are no roads, ranging ahead of the main force and demolishing any impediments to the unit’s progress. They are also incredibly useful and effective when facing the enemy, though some troopers find the obvious enjoyment that many of these soldiers take from high-impact explosives off-putting at best and terrifying at worst.
 
 These troopers are frequently to be found leading the charge against enemy positions, an explosive clutched in each hand and a terrifying grimace on their faces. Such soldiers often have a particular knack for locating and bypassing booby traps, cutting through razorwire, fording ditches, climbing over high obstacles and blowing holes in walls, doors, fortifications, and enemy soldiers unfortunate enough to be in their path. To this end, these troopers often carry a range of specialised equipment to assist with any such tasks they might be assigned. Depending on the equipment available, these can range from the most basic tools such as axes, wire cutters, and collapsible ladders to hand held scanners, helmet-mounted hazard-sense prognosticators and null-vox jammers that disable command operated mines, point defences, and other security measures.
 
@@ -1891,9 +1891,9 @@ The Scintillan Fusiliers also make significant use of soldiers trained in demoli
 
 “I don’t care if these things have adapted to resist our lasguns. If we can’t kill them with our rifles, then we’ll kill them with heavy bolters. If we can’t kill them with heavy weapons, we’ll use grenades. And if grenades don’t work, then we’ll fight them with our swords and our knives and our bare hands. We’ll drown them in our blood. That’s what it means to be a soldier in the Imperial Guard. Now follow me! Charge!”
 
-–Sergeant Lee, 78th Catachan Jungle Fighters T
+–Sergeant Lee, 78th Catachan Jungle Fighters
 
-rue leaders are not recruited or designated. They are instead created by circumstance, indelible spirits
+True leaders are not recruited or designated. They are instead created by circumstance, indelible spirits
 
 tempered by loss and hardship upon the fields of war. The presence of a beloved regimental leader at the forefront can mean the difference between a unit standing firm or collapsing, the troopers fighting to emulate him or simply to protect him from the enemy’s attentions. The downside is that, should such an exemplar fall, a regiment’s morale might be drastically affected. For this reason, the regiment’s commanding officers must balance the need to take advantage of the leadership figure’s abilities with the risks of that individual being slain. Often, such unlooked-for leaders as are much a thorn in the sides of ranking officers as useful tools of war in and of themselves. Some of these individuals resent the attention they receive from the their comrades and their superiors, preferring to continue their duties unnoticed, though others to the role fate casts them in and go on to become legends that generations of recruits will admire.
 
@@ -2159,9 +2159,9 @@ Far closer to standard practice—at least as far as such a thing can be defined
 
 “I know those coordinates are only forty metres from my position and I sincerely thank you for your concern, but the enemy is closer— bring it down now, all of it!”
 
-–Trooper Vandell, 34th Cadian U
+–Trooper Vandell, 34th Cadian
 
-nlike many of the Imperial Guard’s numerous roles that Guardsmen can fill over the course of their careers, the position of Master of Ordnance is almost exclusively a highly formalised position. The individual is responsible for calling in timely and accurate artillery fire to support the action of his unit and any further down the chain of command. While some regiments allow any officer equipped with a vox link or accompanied by a vox operator to request artillery fire, the Master of Ordnance has the command authority to order such bombardments, which can light the field ablaze, shatter defensive lines, or cripple a charging wave of foes before they can strike.
+Unlike many of the Imperial Guard’s numerous roles that Guardsmen can fill over the course of their careers, the position of Master of Ordnance is almost exclusively a highly formalised position. The individual is responsible for calling in timely and accurate artillery fire to support the action of his unit and any further down the chain of command. While some regiments allow any officer equipped with a vox link or accompanied by a vox operator to request artillery fire, the Master of Ordnance has the command authority to order such bombardments, which can light the field ablaze, shatter defensive lines, or cripple a charging wave of foes before they can strike.
 
 The role of the Master of Ordnance is an unusual one in that unlike many others, it relies on the individual interacting with units outside of his regiment on a regular basis. After all, most Imperial Guard regiments consist almost entirely of the same general type of sub units. If an infantry regiment requires artillery support it must obtain it from an artillery regiment, which itself may be positioned many miles behind the front lines. Communication between regiments can be very difficult, and facilitating this communication is the role of the Master of Ordnance.
 
@@ -2243,9 +2243,9 @@ Cadian Shock Trooper regiments make extensive use of Masters of Ordnance. So mil
 
 “Whoever said the jungle is neutral ain’t never been where I’m from…”
 
-–Trooper Larro, Catachan 93rd Jungle Fighters Regiment A
+–Trooper Larro, Catachan 93rd Jungle Fighters Regiment
 
-lmost every regiment in the Imperial Guard has amongst its ranks men and women blessed with a nigh-preternatural empathy with the environment. Perhaps they were hunters before the regiment was founded and spent much of their lives alone in the wilderness. Perhaps they were rangers, responsible for guarding their master’s lands from intruders. Maybe they were something far darker such as bounty hunters or even slavers, and learned to master the land and its ways to their own fell ends.
+Almost every regiment in the Imperial Guard has amongst its ranks men and women blessed with a nigh-preternatural empathy with the environment. Perhaps they were hunters before the regiment was founded and spent much of their lives alone in the wilderness. Perhaps they were rangers, responsible for guarding their master’s lands from intruders. Maybe they were something far darker such as bounty hunters or even slavers, and learned to master the land and its ways to their own fell ends.
 
 The primary role of a scout is to lead the way through arduous or hostile terrain, and to advise his comrades how best to do so too. Blessed as they are with keen eyes and an innate sense for the lie of the land, the scout is capable of finding a path through terrain others may have written off as impenetrable. He can direct his comrades as to which flora and fauna might be safe to eat. Most importantly, the scout can use all of his skills to detect enemy ambushes, taking his cue from anything from an abnormal silence in the environment to an alien scent carried faintly on the breeze. Accomplished scouts can direct their commanders to counter such tactics, launching a counterambush from an entirely unanticipated quarter. Thus, in matters relating to the exploitation of terrain, any commander who does not consider the advice of such individuals is a fool for not taking advantage of the knowledge and the unique insight they can provide about the field.
 
@@ -2381,9 +2381,9 @@ Regardless of the terrain in which they were raised, scouts are primarily expert
 
 “There comes a time when the fire is so thick that it ceases to matter exactly how many shots you dispatch. Cover offers no protection from the pounding storm. The enemy does not even have time to accept his death, and nothing remains but shattered armour and tatters of flesh.”
 
-–Gunnery Master Charun of the Scintillan Fusiliers N
+–Gunnery Master Charun of the Scintillan Fusiliers
 
-early all regiments post sentries to guard their camps, cover their advances, and defend their flanks as they reposition, but some soldiers truly excel at these tasks, their gazes unblinking and their nerves cool as steel. Capable of holding a target in their gaze across a blood-soaked, burning field of war, the soldiers who are truly gifted at using defensive fire to suppress enemy snipers and shatter charging hordes before they can gain momentum are invaluable to their comrades in arms and feared (or at least respected) by those foes with the good sense not to have already died in an unrelenting hail of munitions.
+Nearly all regiments post sentries to guard their camps, cover their advances, and defend their flanks as they reposition, but some soldiers truly excel at these tasks, their gazes unblinking and their nerves cool as steel. Capable of holding a target in their gaze across a blood-soaked, burning field of war, the soldiers who are truly gifted at using defensive fire to suppress enemy snipers and shatter charging hordes before they can gain momentum are invaluable to their comrades in arms and feared (or at least respected) by those foes with the good sense not to have already died in an unrelenting hail of munitions.
 
 Masters of strategic fire, some of these troopers are silent killers who respond to their comrades with only the subtle movements of their eyes; others are calmly affable or even boisterous, heaving massive weapons about without tripods and slamming squad mates into the ground with overly enthusiastic claps on the back. But regardless of their sundry personalities, all of these soldiers share a common spark—an innate awareness of their surroundings that transcends circumstance and situation, allowing them to select targets methodically even from behind the roar of an autocannon, as it discharges its massive shells at breakneck pace and tears massive clods of dirt from the ground, launching its hapless targets into the air.
 
@@ -2487,9 +2487,9 @@ Finally, the Maccabian Janissaries frequently use soldiers with this unique set 
 
 “One shot, delivered by a skilled marksman, is often worth a thousand heavy bolter rounds.”
 
-–Trooper Kol, Catachan 203rd Jungle Fighters Regiment S
+–Trooper Kol, Catachan 203rd Jungle Fighters Regiment
 
-harpshooters, also referred to as marksmen, hawkeyes, scopes, reapers, and dozens of other terms both official and informal, are experts with single shot weapons. Such troopers are generally identified during basic training, but just as often are singled out during operations as their natural talents become obvious. Having been identified as an exceptional shot, the trooper is labelled as his unit’s best shot and while he continues to perform the same combat duties he did before, he takes on an additional and highly specialised responsibility.
+Sharpshooters, also referred to as marksmen, hawkeyes, scopes, reapers, and dozens of other terms both official and informal, are experts with single shot weapons. Such troopers are generally identified during basic training, but just as often are singled out during operations as their natural talents become obvious. Having been identified as an exceptional shot, the trooper is labelled as his unit’s best shot and while he continues to perform the same combat duties he did before, he takes on an additional and highly specialised responsibility.
 
 In battle, the sharpshooter operates as part of his squad or platoon, serving as a line trooper according to the specific doctrines of his regiment. In many cases the presence of a sharpshooter in a unit is not at all obvious, especially where the designation is an informal one. In other cases the sharpshooter might wear some form of badge or other insignia, though generally in such a manner that enemy snipers cannot pick him out from his peers. The only other outward clue that the trooper has these skills is likely to be the weapon he carries.
 
@@ -2641,9 +2641,9 @@ Sharpshooters provide critical support in regiments of all sorts. Some are issue
 
 “This tank is my home, my garrison, my bunker, my trench, and by the Emperor, she’ll be my coffin!”
 
-–Trooper Malech, 67th Tallarn Desert raiders A
+–Trooper Malech, 67th Tallarn Desert raiders
 
-ce is a largely colloquial term used in the Imperial Guard to describe any trooper that is especially skilled in the operation of land vehicles, the most common of which are the numerous types of tank. Some regiments have a specific title they apply to troopers who have earned a specific honour as vehicle pilots, while other regiments simply afford them more responsibility and respect in their existing position. Thus, a tank ace in an Imperial Guard armoured regiment might be entrusted with driving the lead vehicle, the Colonel’s life very much in the driver’s hands. The term need not apply simply specifically to the driver, for it might be used to describe any crewman recognised by his fellows for his high levels of skill or technical ability. A tank ace might be a gunner capable of laying his weapon faster than any other trooper in his squadron, or a commander who has mastered every tactic of armoured warfare. He might even be a loader, signaller, technician, or any other trooper, so long as he is held above the bulk of his peers by his abilities.
+Ace is a largely colloquial term used in the Imperial Guard to describe any trooper that is especially skilled in the operation of land vehicles, the most common of which are the numerous types of tank. Some regiments have a specific title they apply to troopers who have earned a specific honour as vehicle pilots, while other regiments simply afford them more responsibility and respect in their existing position. Thus, a tank ace in an Imperial Guard armoured regiment might be entrusted with driving the lead vehicle, the Colonel’s life very much in the driver’s hands. The term need not apply simply specifically to the driver, for it might be used to describe any crewman recognised by his fellows for his high levels of skill or technical ability. A tank ace might be a gunner capable of laying his weapon faster than any other trooper in his squadron, or a commander who has mastered every tactic of armoured warfare. He might even be a loader, signaller, technician, or any other trooper, so long as he is held above the bulk of his peers by his abilities.
 
 Regardless of what they are called, tank aces exist throughout the Imperial Guard, as the armies of the Emperor employ so many forms of armoured war machine and rely so heavily upon them to bring down the numberless horrors that threaten the Imperium. Tanks range in size from super-heavy behemoths like the Baneblade to battle tanks such
 
@@ -2805,9 +2805,9 @@ But there are more important tasks at hand. I have been asked to chronicle the r
 
 few hours alive, you better do exactly as I say and exactly as I do.”
 
-–Sergeant Rince Klebb, Baraspian 3rd Rifles, shortly before being devoured by a xenos horror T
+–Sergeant Rince Klebb, Baraspian 3rd Rifles, shortly before being devoured by a xenos horror
 
-he Only War Core Rulebook provides a wealth of character options. From an array of possible Home Worlds, to twelve available Specialities, to an extensive list of equipment, players have large variety of options for making their characters and regiment unique. Hammer of the Emperor introduces even more options for players and Game Masters, reflecting the dizzying diversity seen amongst the countless and highly varied regiments of the Imperial Guard.
+The Only War Core Rulebook provides a wealth of character options. From an array of possible Home Worlds, to twelve available Specialities, to an extensive list of equipment, players have large variety of options for making their characters and regiment unique. Hammer of the Emperor introduces even more options for players and Game Masters, reflecting the dizzying diversity seen amongst the countless and highly varied regiments of the Imperial Guard.
 
 The first and second chapters of this volume provide players with many new options for character creation, including new Regiment Types and Specialities. Chapter III: Rules of War complements these rules by providing new options for character progression and for outfitting the Squad. As such, the majority
 
@@ -2829,9 +2829,9 @@ Finally this chapter includes rules for cavalry and mounted combat, which add an
 
 “That’s right, I’m the best shot in the platoon. I could shoot the pipe from an officer’s mouth at 300 metres. Don’t believe me?”
 
-–Guardsman Varrant, six minutes before his execution T
+–Guardsman Varrant, six minutes before his execution
 
-he Talents and Orders presented in the Only War Core Rulebook cover a wide variety of abilities that Guardsmen can display. Unlike Skills, which each cover a broad range of applications and uses, Talents and Orders represent very specific abilities and functions. The galaxy is an unfathomably large and diverse place, and the training regiments of different worlds, combined with the inherent abilities of different planetary populations, give rise to an almost-limitless variety of potential Talents and Orders. As such, no list of Talents can ever be truly all-encompassing, and no list of Orders can cover every way in which a Player Character might coordinate with his Comrade or Comrades.
+The Talents and Orders presented in the Only War Core Rulebook cover a wide variety of abilities that Guardsmen can display. Unlike Skills, which each cover a broad range of applications and uses, Talents and Orders represent very specific abilities and functions. The galaxy is an unfathomably large and diverse place, and the training regiments of different worlds, combined with the inherent abilities of different planetary populations, give rise to an almost-limitless variety of potential Talents and Orders. As such, no list of Talents can ever be truly all-encompassing, and no list of Orders can cover every way in which a Player Character might coordinate with his Comrade or Comrades.
 
 Table 3-1: New Tier 1 Talents
 
@@ -3003,9 +3003,9 @@ Character Speciality with at One Comrade grants extra bonuses Veteran Comrade Ge
 
 “The Imperial Guard might teach you to fight, but it doesn’t teach you to survive. That you have to figure out on your own. The good news is that you’re already doing it by the time you figure it out. And if you don’t, well, you probably didn’t live long enough to regret it.”
 
-–Private Mercito Grant T
+–Private Mercito Grant
 
-his section of Hammer of the Emperor introduces new Talents for Only War Characters. As with the Talents included in the Only War Core Rulebook, each Talent presented here lists two Aptitudes and might have Prerequisites, which a character must meet before selecting the Talent. The new Talents presented in this chapter are purchased just as those in the Only War Core Rulebook (see page 136 of that volume).
+This section of Hammer of the Emperor introduces new Talents for Only War Characters. As with the Talents included in the Only War Core Rulebook, each Talent presented here lists two Aptitudes and might have Prerequisites, which a character must meet before selecting the Talent. The new Talents presented in this chapter are purchased just as those in the Only War Core Rulebook (see page 136 of that volume).
 
 #### Abiding Resilience
 
@@ -3373,9 +3373,9 @@ The character use his Athletics Skill in place of his Strength Characteristic fo
 
 “High Command sent the retreat signal. Our commander crumpled the message, loudly declared ‘Disengaging is easiest after a decisive victory,’ and informed us that the withdrawal would commence immediately—directly through the Ork Warboss’ headquarters.”
 
-–Guardsman Pieter Eden O
+–Guardsman Pieter Eden
 
-ver the course of a campaign, soldiers inevitably develop new tricks to survive the harsh battlefields of the 41st Millennium. Imperial Guardsmen in particular must rely on their wits and the resources at hand, since many of them face the horrors of the galaxy with little more than a lasgun and an unyielding sense of duty to the God-Emperor. The new Orders contained in this volume are those issued by a soldier to comrades in a trench, or by a Sergeant to a squad. Tactical rather than strategic, these Orders are solutions to overcome specific situations and turn a desperate scenario into a more survivable one.
+Over the course of a campaign, soldiers inevitably develop new tricks to survive the harsh battlefields of the 41st Millennium. Imperial Guardsmen in particular must rely on their wits and the resources at hand, since many of them face the horrors of the galaxy with little more than a lasgun and an unyielding sense of duty to the God-Emperor. The new Orders contained in this volume are those issued by a soldier to comrades in a trench, or by a Sergeant to a squad. Tactical rather than strategic, these Orders are solutions to overcome specific situations and turn a desperate scenario into a more survivable one.
 
 Table 3-4: Order Costs
 
@@ -3525,9 +3525,9 @@ As part of this Order, the character issuing it must make a Challenging (+0) Com
 
 “Will you look at that? Five million rounds of large-calibre ammunition, five-hundred thousand Munitorum-standard charge cells, and one tonne of M38 Hett-pattern frag grenades. Truly, blessed are the gunmakers.”
 
-–Quartermaster Skarven Nethien T
+–Quartermaster Skarven Nethien
 
-he innumerable regiments of the Imperial Guard employ a staggering array of weapons and other equipment. Despite the Departmento Munitorum’s best efforts to enforce standardisation, the sheer size of the fighting forces it must equip, combined with pattern deviations amongst the forge worlds and hive manufactorums that fabricate the tools of war, inevitably result in considerable variation, even amongst the ubiquitous lasgun. Chapter VI: Armoury of the Only War Core Rulebook provides a wealth of options with which the player characters can equip themselves, or which may be found in the hands of their enemies. This section provides new equipment options for players and GMs, covering both equipment used by famous regiments and weapons local to the Spinward Front.
+The innumerable regiments of the Imperial Guard employ a staggering array of weapons and other equipment. Despite the Departmento Munitorum’s best efforts to enforce standardisation, the sheer size of the fighting forces it must equip, combined with pattern deviations amongst the forge worlds and hive manufactorums that fabricate the tools of war, inevitably result in considerable variation, even amongst the ubiquitous lasgun. Chapter VI: Armoury of the Only War Core Rulebook provides a wealth of options with which the player characters can equip themselves, or which may be found in the hands of their enemies. This section provides new equipment options for players and GMs, covering both equipment used by famous regiments and weapons local to the Spinward Front.
 
 The following gear can be used alongside the rules for Pattern Generation on page 127 of this book, and might serve as a source of inspiration for players designing unique patterns of equipment for their own regiment.
 
@@ -3545,9 +3545,9 @@ Items in this chapter can be requisitioned by Player Characters or issued as Mis
 
 “I’ve seen an Ork pull a man apart with one hand, and even worse xenos monsters tear a man to shreds faster than you can blink. The officers and Commissars can keep their chainswords and power fists, just give me a gun. Preferably, one with a long range and a high rate of fire.”
 
-–Guardsman Fleinn, 6th Hredrin Infantry F
+–Guardsman Fleinn, 6th Hredrin Infantry
 
-rom the humble lasgun to the immensely destructive macro shell, the Imperial Guard wields a massive array of ranged weapons against the enemies of the Imperium. Though a human lacks the brute might of an Ork or the deadly grace of an Eldar, as the saying goes, there is no arguing with the barrel of a gun.
+From the humble lasgun to the immensely destructive macro shell, the Imperial Guard wields a massive array of ranged weapons against the enemies of the Imperium. Though a human lacks the brute might of an Ork or the deadly grace of an Eldar, as the saying goes, there is no arguing with the barrel of a gun.
 
 ## LAS WEAPONS
 
@@ -4249,9 +4249,9 @@ Detecting a planted snare mine (before triggering it) requires a Challenging (+0
 
 “Harmonise, spirits of steel and mechanisms of flesh, blood, and bone! Make strong what was broken! Join your voices in a chorus to the Omnissiah!”
 
-–Enginseer Delar Velun T
+–Enginseer Delar Velun
 
-he prevalence of cybernetics in the Imperial Guard varies wildly. Such technology may be all but unavailable to some regiments and standard issue for lost limbs for others.
+The prevalence of cybernetics in the Imperial Guard varies wildly. Such technology may be all but unavailable to some regiments and standard issue for lost limbs for others.
 
 Table 3–20: Cybernetics
 
@@ -4326,9 +4326,9 @@ The Availability of an inbuilt pistol is the same as that of the normal version 
 
 “Ah, the noble Hesh-pattern heavy hand cannon. This looks to be an M38 Mk IX variant, likely produced between 883 and 889, based on the wave pattern in its robust frame. It is incredibly potent, but its machine spirit is notoriously surly. I strongly recommend no less than three blessings of cartridge consecration before any attempt to discharge it, but reciting the litany only twice upon every third chamber cycle would be acceptable if time is of the essence.“
 
-–Tech-Priest Daret Felliron T
+–Tech-Priest Daret Felliron
 
-he Imperium of Man spans more than a million worlds and has been in existence for more than ten thousand years. Throughout the ages, its technology has been carefully shepherded by the Adeptus Mechanicus, using the wonders of Standard Template Constructs (STCs). Unfortunately, despite their incredible value and power, the vast majority of STC patterns vanished after the Dark Age of Technology, their secrets hidden away in ancient ruins or captured by the enemies of the Imperium. With all these invaluable resources lost to the Imperium and the Adeptus Mechanicus, their agents will go to any length to reaquire even the most “minor” STC. Entire crusades have been waged across the stars to recover a single STC fragment from the clutches of the enemy, and the merest rumour of their existence can spur the Adeptus Mechanicus to deploy incalculable quantities of resources to investigate the matter.
+The Imperium of Man spans more than a million worlds and has been in existence for more than ten thousand years. Throughout the ages, its technology has been carefully shepherded by the Adeptus Mechanicus, using the wonders of Standard Template Constructs (STCs). Unfortunately, despite their incredible value and power, the vast majority of STC patterns vanished after the Dark Age of Technology, their secrets hidden away in ancient ruins or captured by the enemies of the Imperium. With all these invaluable resources lost to the Imperium and the Adeptus Mechanicus, their agents will go to any length to reaquire even the most “minor” STC. Entire crusades have been waged across the stars to recover a single STC fragment from the clutches of the enemy, and the merest rumour of their existence can spur the Adeptus Mechanicus to deploy incalculable quantities of resources to investigate the matter.
 
 Specific forge worlds often have variations on these venerable designs, and each one seeks to discover new patterns, that it might restore some merest faction of the knowledge lost long ago. Successful patterns not only provide forge worlds with prestige and power, but the most ubiquitous of these sometimes even become the most common version of a device found throughout a given region of the galaxy. The Lathe Worlds of the Calixis Sector, for instance, create many objects used across the Calixis Sector, and thus by the Guardsmen serving in the Spinward Front. Such consistency offers a tremendous asset for the Imperium, as it means that components are more easily replaced and overall performance specifications may be measured in a consistent fashion.
 
@@ -4512,9 +4512,9 @@ Brittle: Whenever the attacker fails a Weapon Skill Test by a number of Degrees 
 
 “Sound the charge! These traitors are in for a surprise.”
 
-–Captain Yonast d’Lancier, 77th Mordian Light Patrol S
+–Captain Yonast d’Lancier, 77th Mordian Light Patrol
 
-ince the days of ancient Terra, the cavalry charge has been one of the most impressive displays of battlefield power available to humankind. Be they oddly armed mercenaries on barely trained horses, or ranks of gleaming knights atop sturdy thoroughbreds, the ancient warriors of old could smash through infantry like a melta charge through hull plating, and the sheer psychological effect of such a charge could end battles as quickly as the damage it inflicted. In the endless wars of the 41st Millennium, where tanks and God- Machines stride the battlefield and ships with thousands of crew hang in orbit unleashing megatons of explosive death, the cavalryman and his trusted steed still have a vital role to play.
+Since the days of ancient Terra, the cavalry charge has been one of the most impressive displays of battlefield power available to humankind. Be they oddly armed mercenaries on barely trained horses, or ranks of gleaming knights atop sturdy thoroughbreds, the ancient warriors of old could smash through infantry like a melta charge through hull plating, and the sheer psychological effect of such a charge could end battles as quickly as the damage it inflicted. In the endless wars of the 41st Millennium, where tanks and God- Machines stride the battlefield and ships with thousands of crew hang in orbit unleashing megatons of explosive death, the cavalryman and his trusted steed still have a vital role to play.
 
 ## RIDING UNTO BATTLE
 
@@ -4770,9 +4770,9 @@ Thin-limbed and nimble, the steed is mostly made up of tightly bound muscle grou
 
 “What is it like to ride into glorious battle atop a noble, loyal steed? If I ever find out, I’ll tell you.”
 
-–Gellen Kegn, Luggnum Sewer Rats 83rd Aethexe Cavalry T
+–Gellen Kegn, Luggnum Sewer Rats 83rd Aethexe Cavalry
 
-he following are just a small selection of some of the varied and exotic steeds that have found their place upon the battlefields of the Spinward Front.
+The following are just a small selection of some of the varied and exotic steeds that have found their place upon the battlefields of the Spinward Front.
 
 ## AETHEXE
 

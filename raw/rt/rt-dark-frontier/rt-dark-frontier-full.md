@@ -67,9 +67,9 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 
 “You think man is the only race to dabble in the darkness of the warp? No my friend, there are creatures far older and evil than us out there among the cold stars—aliens whose worship of the warp makes humanity seem as naughty children screaming at the sky.”
 
-–Interrogator Milos Helacania, Lost to the Warp 673M40 T
+–Interrogator Milos Helacania, Lost to the Warp 673M40
 
-his adventure follows the events detailed in Forsaken Bounty. After facing off against malign influence of the Psycharus Worm, the Explorers find themselves in possession of both the Emperor’s Bounty and the fell Halo Device that led to its demise. Unfortunately for them, their actions have had more far reaching consequences than they could imagine, and in defeating the thralls of the Worm, they have stirred up dark forces and ancient alien powers. In this adventure, the Explorers will learn of the true power of the Worm and catch a terrifying glimpse into the legacy of its creators. Their vessel and crew will be subverted by the power of a terrible xenos race known as the Yu’vath—an evil thought by most to have been long since extinguished from the galaxy—and they will be drawn into an ancient trap from which they must find a way to escape or become lost forever.
+This adventure follows the events detailed in Forsaken Bounty. After facing off against malign influence of the Psycharus Worm, the Explorers find themselves in possession of both the Emperor’s Bounty and the fell Halo Device that led to its demise. Unfortunately for them, their actions have had more far reaching consequences than they could imagine, and in defeating the thralls of the Worm, they have stirred up dark forces and ancient alien powers. In this adventure, the Explorers will learn of the true power of the Worm and catch a terrifying glimpse into the legacy of its creators. Their vessel and crew will be subverted by the power of a terrible xenos race known as the Yu’vath—an evil thought by most to have been long since extinguished from the galaxy—and they will be drawn into an ancient trap from which they must find a way to escape or become lost forever.
 
 #### Running the Adventure
 

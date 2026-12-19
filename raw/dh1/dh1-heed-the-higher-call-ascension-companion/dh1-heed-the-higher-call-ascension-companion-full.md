@@ -69,9 +69,9 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 “I’ve seen uncounted visions that would make you babble. The trick is showing you something that makes you babble the information I find most useful.”
 
-–Interrogator Klasser Y
+–Interrogator Klasser
 
-ou hold in your hands a companion to Ascension, a Dark Heresy supplement. Ascension allows you to take your characters into the highest halls of power and influence. This companion is designed to give players and gamemasters more perspective on characters and new options for character creation.
+You hold in your hands a companion to Ascension, a Dark Heresy supplement. Ascension allows you to take your characters into the highest halls of power and influence. This companion is designed to give players and gamemasters more perspective on characters and new options for character creation.
 
 An account of the ascension of Inquisitor Starkh gives players and gamemasters a sample Ascension character. This provides a reference for the stories that can be told through Throne Agents as they begin their new journeys into the grim darkness of the 41st millennium. When preparing characters for an Ascension campaign a player must give thought to the background, skills, talents and history for a person who has become a Throne Agent. The Ascension book presents two character creation options. This companion gives a third that is designed for faster character generation, allowing players to jump into a game quickly. Lastly this companion presents a discussion on the process of mind cleansing. Presented in The Inquisitor’s Handbook, mind cleansing is a powerful player and GM tool for telling deep stories that unfold over time. This section presents additional information on how the mind cleansed are viewed by the Inquisition.
 

@@ -509,6 +509,40 @@ def own_line_heading(line: str, fonts: list[str], body_font: str | None, prev: s
     return True
 
 
+def fix_drop_caps(ordered: list[dict], body_size: float, vocab: set[str] | None = None) -> int:
+    """Re-attach drop caps. FFG sets a chapter's first letter at ~4x body size; MuPDF puts it on whatever line
+    shares its baseline (the epigraph attribution: "–Shas'o Haid'ur (Commander Blindside) T") or alone, and
+    the paragraph starts "he Tau philosophy...". A trailing single capital on a line whose largest glyph is
+    >= 2.5x body, followed (in reading order) by a body-size line starting lower-case, is moved onto that line
+    -- only when cap + first word is a word the book uses elsewhere ("he" -> "The"; never "the" -> "Fthe" on
+    an already scrambled BC page, or a decorative heading initial onto the heading: DH1 "Sof Mankind")."""
+    n = 0
+    flat = [(bi, li) for bi, b in enumerate(ordered) for li in range(len(b.get("lines", [])))]
+    for k, (bi, li) in enumerate(flat):
+        b = ordered[bi]
+        line = b["lines"][li]
+        m = re.search(r"(?:^|\s)([A-Z])$", line)
+        if not m or not b.get("line_max") or b["line_max"][li] < 2.5 * body_size:
+            continue
+        for bj, lj in flat[k + 1:k + 4]:
+            nxt = ordered[bj]["lines"][lj]
+            if nxt.strip():
+                # the paragraph must sit beside the cap: its block starts within the cap block's height and
+                # near its left edge (DH2 core fiction pages: reading order can put another paragraph's
+                # lower-case line next, which gave "Bhey paused" for "They paused")
+                cb, nb = b["bbox"], ordered[bj]["bbox"]
+                beside = cb[1] - 6 <= nb[1] <= cb[3] + 6 and abs(nb[0] - cb[0]) <= 60
+                body_line = (ordered[bj].get("line_max") or [0.0] * (lj + 1))[lj] < body_size + 2.5
+                w = re.match(r"[a-z’']+", nxt)
+                word_ok = vocab is None or (w is not None and (m.group(1) + w.group(0)).lower() in vocab)
+                if nxt[:1].islower() and beside and body_line and word_ok:
+                    ordered[bj]["lines"][lj] = m.group(1) + nxt
+                    b["lines"][li] = line[:m.start()].rstrip()
+                    n += 1
+                break
+    return n
+
+
 def extract_book(job: dict) -> dict:
     import fitz
     src, out_md, rel = Path(job["src"]), Path(job["out_md"]), job["rel"]
@@ -549,8 +583,24 @@ def extract_book(job: dict) -> dict:
         dropped_running = drop_running_heads(all_blocks)
         totals["running_dropped"] = dropped_running
         page_texts = []
+        totals["drop_caps"] = 0
+        wc: dict[str, int] = {}
+        for _, blocks, _ in all_blocks:
+            for b in blocks:
+                for ln in b.get("lines", []):
+                    for w in re.findall(r"[A-Za-z’']+", ln):
+                        wc[w.lower()] = wc.get(w.lower(), 0) + 1
+        vocab = {w for w, c in wc.items() if c >= 3}
         for i, (p, blocks, page_tables) in enumerate(all_blocks, 1):
             ordered = reading_order(blocks, p.rect.width)
+            totals["drop_caps"] += fix_drop_caps(ordered, body, vocab)
+            for b in ordered:       # a drop cap alone on its line leaves an empty line behind
+                if b.get("lines") and any(not ln for ln in b["lines"]):
+                    keep = [j for j, ln in enumerate(b["lines"]) if ln]
+                    for key in ("lines", "line_sizes", "line_leads", "line_fonts", "line_max"):
+                        if key in b:
+                            b[key] = [b[key][j] for j in keep]
+            ordered = [b for b in ordered if "table" in b or b.get("lines")]
             page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
                                           if x))
         totals["tables_rendered"] = sum(len(v) for v in tables_by_page.values())

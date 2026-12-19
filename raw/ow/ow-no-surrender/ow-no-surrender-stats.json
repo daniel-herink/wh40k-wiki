@@ -1,7 +1,7 @@
 {
  "slug": "ow-no-surrender",
  "pages": 146,
- "chars": 663013,
+ "chars": 662990,
  "avg_chars": 4541,
  "empty_pages": [
   1,
@@ -16,9 +16,10 @@
  "rotated_dropped": 6364,
  "table_dropped": 0,
  "running_dropped": 138,
+ "drop_caps": 23,
  "tables_rendered": 0,
  "lig_joins": 9,
  "dup_ratio": 0.0,
- "seconds": 9.0,
+ "seconds": 8.8,
  "error": null
 }

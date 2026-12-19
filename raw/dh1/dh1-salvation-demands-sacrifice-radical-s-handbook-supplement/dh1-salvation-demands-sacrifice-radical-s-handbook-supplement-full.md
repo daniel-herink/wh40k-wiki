@@ -91,9 +91,9 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 <!-- page 3 -->
 
-## What’s All This, Then? T
+## What’s All This, Then?
 
-he Radical’s Handbook is a labour of love, first beginning from the fertile imagination of Alan Bligh and John French in mid-2008. It is a resource for all those interested in the details of the Inquisition, particularly for those who enjoy learning more about how that labyrinthine organisation deals with heretics, aliens, and daemons. Salvation Demands Sacrifice presents three alternate Radical Career Ranks—the Demagogue, the Infil-traitor, and the Saboteur. For rules on how to use these Radical Career Ranks, see pages 40-41 in The Radical’s Handbook. Each of these Radical Careers is a method for an Acolyte to experience the darker side of the Inquisition, existing as part of the shadow war waged by the agents of the Golden Throne against the myriad enemies of Mankind—the Enemy Within, the Enemy Without, and the Enemy Beyond. A copy of the Dark Heresy Rulebook and The Radical’s Handbook are both necessary to utilize this booklet.
+The Radical’s Handbook is a labour of love, first beginning from the fertile imagination of Alan Bligh and John French in mid-2008. It is a resource for all those interested in the details of the Inquisition, particularly for those who enjoy learning more about how that labyrinthine organisation deals with heretics, aliens, and daemons. Salvation Demands Sacrifice presents three alternate Radical Career Ranks—the Demagogue, the Infil-traitor, and the Saboteur. For rules on how to use these Radical Career Ranks, see pages 40-41 in The Radical’s Handbook. Each of these Radical Careers is a method for an Acolyte to experience the darker side of the Inquisition, existing as part of the shadow war waged by the agents of the Golden Throne against the myriad enemies of Mankind—the Enemy Within, the Enemy Without, and the Enemy Beyond. A copy of the Dark Heresy Rulebook and The Radical’s Handbook are both necessary to utilize this booklet.
 
 <!-- page 4 -->
 

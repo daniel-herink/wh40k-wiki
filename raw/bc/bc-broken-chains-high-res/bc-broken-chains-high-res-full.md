@@ -463,9 +463,9 @@ Name: Luminen Capacitor Node Class: Melee Damage: 1d10+2 Pen: 10 Special Rules: 
 
 <!-- page 8 -->
 
-## Rules Summary T
+## Rules Summary
 
-he following pages summarise some of the most important rules in the Black Crusade game, especially those needed to play through the preview adventure: Broken Chains.
+The following pages summarise some of the most important rules in the Black Crusade game, especially those needed to play through the preview adventure: Broken Chains.
 
 ## Character Anatomy
 
@@ -579,9 +579,9 @@ Governing Characteristic: Agility Stealth is the ability to remain unseen or hid
 
 Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
 
-## Tests T
+## Tests
 
-ests are the basic way of determining success or failure in a game of Black Crusade. When a Heretic performs any task that could have dramatic consequences—affecting the story, a character’s health, a delicate negotiation, the safety of the group, and so on—a test should be performed.
+Tests are the basic way of determining success or failure in a game of Black Crusade. When a Heretic performs any task that could have dramatic consequences—affecting the story, a character’s health, a delicate negotiation, the safety of the group, and so on—a test should be performed.
 
 ## The Core Mechanic
 
@@ -865,9 +865,9 @@ Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e., Surp
 
 “Heresy: such a simple word for such a complex idea. And like so many of the titles bestowed by the followers of the Corpse-God, utterly meaningless.”
 
-—Karnak Zul B
+—Karnak Zul
 
-roken Chains is an introductory adventure intended to give players a chance to experience the Black Crusade roleplaying game. In this adventure the players take on the role of Heretics, outcasts from the Imperium of Man who have dedicated their lives and their fates to a path of rebellion, personal glory, and the worship of the Dark Gods. Theirs is an existence fraught with peril as they must battle against both constant persecution by the Imperium and the capricious nature of the Ruinous Powers themselves. For those that survive, however, great rewards await. Everlasting glory is one such reward, as is the chance of apotheosis—elevation to daemonhood. Those who can triumph against both the Imperium and rival followers of the Ruinous Powers may even grasp the power needed to lead their own Black Crusade against the Imperium of Man.
+Broken Chains is an introductory adventure intended to give players a chance to experience the Black Crusade roleplaying game. In this adventure the players take on the role of Heretics, outcasts from the Imperium of Man who have dedicated their lives and their fates to a path of rebellion, personal glory, and the worship of the Dark Gods. Theirs is an existence fraught with peril as they must battle against both constant persecution by the Imperium and the capricious nature of the Ruinous Powers themselves. For those that survive, however, great rewards await. Everlasting glory is one such reward, as is the chance of apotheosis—elevation to daemonhood. Those who can triumph against both the Imperium and rival followers of the Ruinous Powers may even grasp the power needed to lead their own Black Crusade against the Imperium of Man.
 
 This adventure can serve as a jumping off point for games of Black Crusade and further adventures for the Heretics in the chaos and carnage of the 41st Millennium.
 
@@ -1001,9 +1001,9 @@ The player characters are Heretics condemned for crimes against the God-Emperor.
 
 ## Part I: Belly of
 
-## the Beast T
+## the Beast
 
-he adventure begins as the player characters awaken from 200 years in stasis. Their knowledge at this point is going to be very limited and restricted to events preceding their entry into the stasis crypt. At this point in the adventure, the players’ characters do not have any of their weapons or armour, and are clad only in simple sack-cloth robes.
+The adventure begins as the player characters awaken from 200 years in stasis. Their knowledge at this point is going to be very limited and restricted to events preceding their entry into the stasis crypt. At this point in the adventure, the players’ characters do not have any of their weapons or armour, and are clad only in simple sack-cloth robes.
 
 Once the players have had a chance to familiarise themselves with their characters, the GM can read or paraphrase the following to the group, bringing them up to speed:
 
@@ -1145,9 +1145,9 @@ Inquisition ever could. The GM can use this opportunity as a chance for the play
 
 ## Part II: Labyrinth of
 
-## Chains O
+## Chains
 
-nce past the Sanctum Gate, the characters can begin the climb into the Upper Decks. This is not an instant transition and they need to work their way through numerous collapsed sections of the ship where decks have fallen down from above, creating a nightmare of twisted bulkheads and warped corridors. The GM should make it clear to the players that the Upper Decks are a mess and have suffered massive structural damage, and as they press on the chaos will get steadily worst. Before they emerge into the living quarters, the GM can, if he chooses, roll once on Table 1-3: Upper Deck Hazards to generate some form of damage the Heretics encounter in their climb.
+Once past the Sanctum Gate, the characters can begin the climb into the Upper Decks. This is not an instant transition and they need to work their way through numerous collapsed sections of the ship where decks have fallen down from above, creating a nightmare of twisted bulkheads and warped corridors. The GM should make it clear to the players that the Upper Decks are a mess and have suffered massive structural damage, and as they press on the chaos will get steadily worst. Before they emerge into the living quarters, the GM can, if he chooses, roll once on Table 1-3: Upper Deck Hazards to generate some form of damage the Heretics encounter in their climb.
 
 Queen of Scraps and Shards The climb from the Sanctum Station lead the Heretics directly
 
@@ -1239,9 +1239,9 @@ Having dealt with both the Carrion Queen and the daemonhost, the Heretics are no
 
 ## Part III: A Path
 
-## to Glory T
+## to Glory
 
-he final part of the adventure focuses on the Heretics battle to take control of the Chains of Judgement and defeat Interrogator Crane. Should they be successful, they will then be able to guide the vessel out of the warp and find safe harbour far from the clutches of the Inquisition.
+The final part of the adventure focuses on the Heretics battle to take control of the Chains of Judgement and defeat Interrogator Crane. Should they be successful, they will then be able to guide the vessel out of the warp and find safe harbour far from the clutches of the Inquisition.
 
 ## Battle for the Chains
 

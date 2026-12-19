@@ -1,8 +1,8 @@
 {
  "slug": "rt-shedding-light",
  "pages": 32,
- "chars": 121828,
- "avg_chars": 3807,
+ "chars": 121820,
+ "avg_chars": 3806,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 121461,
@@ -10,6 +10,7 @@
  "rotated_dropped": 812,
  "table_dropped": 0,
  "running_dropped": 29,
+ "drop_caps": 8,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,

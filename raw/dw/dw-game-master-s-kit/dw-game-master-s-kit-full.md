@@ -149,9 +149,9 @@ to rule queries, or just to pass on greetings, visit us online at
 
 “It is merciful to let me be mad. Pity the man who can remain heartlessly sane.”
 
-–Writings of an ancient Terran prophet T
+–Writings of an ancient Terran prophet
 
-he Jericho Reach seethes with xenos secrets and mysteries from before the Age of Shadow. One enigma amongst many is Baraban, a forested planet where “ghosts” haunt Imperial Guardsmen and their Tau enemies alike. the ShaDow
+The Jericho Reach seethes with xenos secrets and mysteries from before the Age of Shadow. One enigma amongst many is Baraban, a forested planet where “ghosts” haunt Imperial Guardsmen and their Tau enemies alike. the ShaDow
 
 ss explores what unfathomed forces may have cursed the planet, and raises questions about their connection to the unknown purpose of the waiting Omega Vault.
 
@@ -177,9 +177,9 @@ The Vault reacted to news of the Trellis on Baraban by revealing a trio of arche
 
 –rumoured to be Epistolary Axineton’s first words upon
 
-embarking Watch Fortress Erioch T
+embarking Watch Fortress Erioch
 
-he massive labyrinth of Watch Fortress Erioch can be a place of calm repose or frigid isolation, depending on the occupant’s nature. The Game Master should encourage the players to detail what their characters do while waiting for their next (or first) Mission, providing the opportunity to consider dimensions of the Battle-Brother beyond his martial prowess.
+The massive labyrinth of Watch Fortress Erioch can be a place of calm repose or frigid isolation, depending on the occupant’s nature. The Game Master should encourage the players to detail what their characters do while waiting for their next (or first) Mission, providing the opportunity to consider dimensions of the Battle-Brother beyond his martial prowess.
 
 The Fortress’s secrets guard themselves, and little is restricted to a Battle-Brother. He has access to training grounds, chapels for prayer and meditation, libraries replete with tomes that lesser men have been put to death for opening. Should he choose to stray into the echoing, ancient expanses that delve towards the station’s heart, no hand will stop him. A Battle-Brother also has frequent opportunities to interact with the other Space Marines serving on Erioch. His ascetic cell is as likely to neighbour that of a Watch Captain as one of his Kill-team fellows, and the entirety of the Fortress’s Deathwatch membership assembles for meals in one corner of a cavernous hall that could hold ten times their number. For ideas on various NPC’s of the Watch Fortress, see the Appendix on page 24.
 
@@ -281,9 +281,9 @@ The war-torn Jericho Reach needs the Spear of Fury far too greatly for it to idl
 
 –Deposition of Guardsman Lars Ibsen
 
-before his execution for desertion T
+before his execution for desertion
 
-he thick forests of Baraban hide the war that wages beneath them, making the planet deceptively serene on approach. Read or paraphrase the following as the Kill-team descends through the atmosphere.
+The thick forests of Baraban hide the war that wages beneath them, making the planet deceptively serene on approach. Read or paraphrase the following as the Kill-team descends through the atmosphere.
 
 It is hardly your first time inside a Thunderhawk, although the interiors of these familiar gunships always seem cavernous when holding a handful of Battle-Brothers like your Kill-team.— instead of several times this number of your Chapter Brothers. The holo-projectors at the troop transport station activate as you start to descend. Clamps affix your Land Speeder to the gunship, and one aerofoil cuts into the three dimensional projection as clouds give way to the northeast continent. In a universe of climbing hives and battle-ravaged rockscapes, Baraban appears strikingly untouched, despite the millions of soldiers you know to be warring beneath its canopy. You catch a glimpse of rippling blue ocean bordering the landmass’s collage of red and gold. Then the blanket of autumn colours surrounds you as the gunship drops lower.
 
@@ -457,9 +457,9 @@ Faithspyre Station is the smallest of the four major installations. Built into t
 
 ## The Towering
 
-## Glades T
+## Glades
 
-he oldest and tallest trees on Baraban fill the western part of the northeast continent. The Delirium Trellis located here is in a contested piece of territory that switches hands between Imperial and Vespid forces on a daily basis. All available information indicates the Battle-Brothers should expect a fight to reach their objective. However, unbeknownst to them, this location was already investigated by the Tau strike team, who accidentally activated the device in their attempts to recover it. Although Shas’El Keyl and most of his team managed to retain their minds long enough to withdraw, the Vespid were not so fortunate. The local
+The oldest and tallest trees on Baraban fill the western part of the northeast continent. The Delirium Trellis located here is in a contested piece of territory that switches hands between Imperial and Vespid forces on a daily basis. All available information indicates the Battle-Brothers should expect a fight to reach their objective. However, unbeknownst to them, this location was already investigated by the Tau strike team, who accidentally activated the device in their attempts to recover it. Although Shas’El Keyl and most of his team managed to retain their minds long enough to withdraw, the Vespid were not so fortunate. The local
 
 <!-- page 15 -->
 
@@ -503,9 +503,9 @@ Opening the locker requires a Routine (+10) Security Test. Inside lies a stock o
 
 ## Behind Enemy
 
-## Lines T
+## Lines
 
-he southeast continent is similar in ecology to the northeast, but the trees are the dark green of summer. The Tau and their allies also have the strongest hold on this landmass. The Delirium Trellis here is located towards the centre of the continent, less than two hundred kilometres from one of the planet’s largest Tau installations. The Killteam must be cautious and alert once they reach the thick, verdant woodlands. The stealthy Kroot are at home in this arboreal locale, and far more numerous than on the other continents. If the Kill-team does not lay out at least some plan for avoiding detection as they travel towards their objective, they are interrupted several times by Kroot attacks (some or all of which the GM may wish to summarise to avoid monotony). This has the additional side effect of revealing their presence to the Tau if it had not happened already.
+The southeast continent is similar in ecology to the northeast, but the trees are the dark green of summer. The Tau and their allies also have the strongest hold on this landmass. The Delirium Trellis here is located towards the centre of the continent, less than two hundred kilometres from one of the planet’s largest Tau installations. The Killteam must be cautious and alert once they reach the thick, verdant woodlands. The stealthy Kroot are at home in this arboreal locale, and far more numerous than on the other continents. If the Kill-team does not lay out at least some plan for avoiding detection as they travel towards their objective, they are interrupted several times by Kroot attacks (some or all of which the GM may wish to summarise to avoid monotony). This has the additional side effect of revealing their presence to the Tau if it had not happened already.
 
 A constant sense of being watched lingers over the journey, as movement constantly rustles through the thick tree canopy, and visibility is poor. Maintaining top speed despite the thick undergrowth and masses of vines requires a Routine (+10) Drive (Skimmer) Test. Failure adds additional time to the trip.
 
@@ -563,9 +563,9 @@ Even though I doubt these words will ever be found, I feel compelled to lay down
 
 ## The Western
 
-## Continent T
+## Continent
 
-he Delirium Trellis on the mountainous western continent resides on the Imperial side of the battle lines. Unfortunately, the local Imperial Guard Company has completely lost their sanity to the ghosts of Baraban, and they have possession of the device. This unit of the Iocanthan 39’th deserted several months ago, killing their Captain and Commissar in a terror-induced frenzy. Some of the men’s minds remain irreparably shattered from the experience, while those that partially recovered are no more inclined to return. Insanity would be scarcely more of an excuse than cowardice for their treasonous actions, and they know themselves marked with a death sentence. The Company shelters in Old Hollow, a mountain full of caverns and tunnels bored decades ago by Vespid before Imperial forces claimed the surrounding territory. The Delirium Trellis slept atop the mountain before even the Vespid set up residence. The guardsmen would never have known it was there, had the Tau not recently located and come to recover it. The Tau were woefully unprepared for the crazed, armed men living inside the mountain. Before they perished, they did manage to un-phase the Trellis, revealing it to the deserter company.
+The Delirium Trellis on the mountainous western continent resides on the Imperial side of the battle lines. Unfortunately, the local Imperial Guard Company has completely lost their sanity to the ghosts of Baraban, and they have possession of the device. This unit of the Iocanthan 39’th deserted several months ago, killing their Captain and Commissar in a terror-induced frenzy. Some of the men’s minds remain irreparably shattered from the experience, while those that partially recovered are no more inclined to return. Insanity would be scarcely more of an excuse than cowardice for their treasonous actions, and they know themselves marked with a death sentence. The Company shelters in Old Hollow, a mountain full of caverns and tunnels bored decades ago by Vespid before Imperial forces claimed the surrounding territory. The Delirium Trellis slept atop the mountain before even the Vespid set up residence. The guardsmen would never have known it was there, had the Tau not recently located and come to recover it. The Tau were woefully unprepared for the crazed, armed men living inside the mountain. Before they perished, they did manage to un-phase the Trellis, revealing it to the deserter company.
 
 The Kill-team’s Land Speeder can negotiate the steep mountains to reach Old Hollow, although at times the vehicle goes nearly vertical to do so. The native life—large felines and shaggy rams—shows little fear of the Space Marines or their vehicle as they pass through the snow-laden conifers. Whatever means the Kill-team used to locate the Trellis here, the closest they can get to its suspected location is a cliff approximately one third of the way up Mount Hollow. Several circular tunnels in the stone empty out to the rock shelf, where a large circle of cleared earth stands.
 
@@ -763,9 +763,9 @@ Movement: 4/8/16/32 Wounds: 15 Skills: Acrobatics (Ag), Awareness (Per), Dodge (
 
 <!-- page 24 -->
 
-## Appendix T
+## Appendix
 
-he Non-Player Characters (NPCs) presented in this section represent a selection of prominent individuals who frequent Watch Fortress Erioch. They provide a starting suite of characters who may serve as leaders, allies, or rivals for a Kill-team. Each NPC description also contains ideas for how they may initiate Missions or otherwise play a role in your campaign.
+The Non-Player Characters (NPCs) presented in this section represent a selection of prominent individuals who frequent Watch Fortress Erioch. They provide a starting suite of characters who may serve as leaders, allies, or rivals for a Kill-team. Each NPC description also contains ideas for how they may initiate Missions or otherwise play a role in your campaign.
 
 ## waTCh CaPTain Tarran Cearr
 
@@ -917,9 +917,9 @@ In truth, Lan is quite tired of his position, though he masks it well. He had co
 
 “No one man, however exalted or base, is more important than the mission.”
 
-–Commissar Holt T
+–Commissar Holt
 
-he Deathwatch Rulebook lists several Mission Archetypes for Kill-teams. This section expands on a framework for building missions that resonate with your players and allow them to experience a compelling variety of roleplaying and combat opportunities. Most Game Masters eventually establish a framework for creating adventures, and a single “correct” interpretation does not exist. However, if you are new to the role of GM or to the Deathwatch game, you may find this starter’s guide useful. This model breaks a Mission down into the following:
+The Deathwatch Rulebook lists several Mission Archetypes for Kill-teams. This section expands on a framework for building missions that resonate with your players and allow them to experience a compelling variety of roleplaying and combat opportunities. Most Game Masters eventually establish a framework for creating adventures, and a single “correct” interpretation does not exist. However, if you are new to the role of GM or to the Deathwatch game, you may find this starter’s guide useful. This model breaks a Mission down into the following:
 
 • Locations: The physical environment or environments in which the Mission takes place • Objectives: The tasks the Kill-team must complete to call the Mission a success • Enemies: Foes who directly oppose the Kill-team, usually with the threat of violence • Assets: Conditions that help the Kill-tem achieve their objectives • Obstacles: Hindrances to the Kill-team’s success that are less overt than enemy forces • Choices: Decisions the Kill-team must make in the course of the Mission Each of these components serves as a tool in constructing Missions, and each has a distinct effect on the feel of the story you create with your players. The text below discusses effective use of these components, and presents a menu of starter options to fill your toolbox. When you go to build your own Missions, you can reach into that box and select from these tools, combining them with elements of your own devising into Missions that fit your players and campaign.
 
@@ -1156,12 +1156,12 @@ Weapon Jams
 | Astartes Power Fist | Melee | 2d10 E† | 9 | 2m. Result of 94–00 on BS Test indicates weapon has Jammed. Power Field, Unwieldy you have the Two Weapon Wielder Talent, spend |
 | Astartes Power Sword | Melee | 1d10+6 E | 6 | a Full Action to attack with both weapons, but Balanced, Power Field |
 | Astartes Thunder Hammer | Melee | 2d10+5 E | 8 | at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing Talent). If shooting with a gun in each hand, your Unwieldy |
-| Omnissian Axe (Astartes-Pattern)†† | Melee | 2d10+6 E | 6 | and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or |
-| Astartes Combat Knife | Melee | 1d10+2 R | 2 | become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to – |
+| Omnissian Axe (Astartes-Pattern)†† | Melee | 2d10+6 E | 6 | and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or |
+| Astartes Combat Knife | Melee | 1d10+2 R | 2 | become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to – |
 | Ceremonial Sword††† | Melee | 1d10+3 R | 2 | avoid being hit. Balanced Suppressive Fire |
 | Sacris Claymore††† | Melee | 2d10+2 R | 2 | Unbalanced You can suppress an area 45-degrees from your facing and up to half the |
 | Astartes Force Staff | Melee | 1d10+1 I | 0 | WS to hit, inflicts 1d5–3 I+SB. Armour Points Willpower Test or become Pinned. Make a Hard (–20) Ballistic Skill Test to Balanced, Special count as double. In addition, inflicting damage |
-| Astartes Force Sword | Melee | 1d10+2 R | 2 | determine if anyone in area has been hit, GM assigns hit to random target. Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on |
+| Astartes Force Sword | Melee | 1d10+2 R | 2 | Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on |
 | **Other Melee Weapons** |  |  |  |  |
 | Primitive Weapons | Melee | 1d10 I | 0 | Bonus also inflicts 1 level of Fatigue. BS test indicates weapon has Jammed. Primitive |
 | Improvised | Melee | 1d10–2 I | 0 | Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep |
@@ -1204,7 +1204,11 @@ Weapon Jams
 
 Two-Weapon Fighting
 
+targets must be within 10m of each other.
+
 ### Overwatch
+
+hours, or until the Full Burst Action has been used.
 
 † Artificer armour is not available on a per-mission basis; it must be obtained as Signature Gear.
 
@@ -1224,7 +1228,7 @@ raditional Weapons Force Weapons
 
 A character can damage a Horde by shooting it with ranged weapons or attacking it in melee. These attacks are treated as if they are against a single creature even though they may represent mowing down ranks of enemies or scything through many foes.
 
-Range of the weapon. Targets within this area must make a Hard (–20)
+Range of the weapon. Targets within this area must make a Hard (–20) determine if anyone in area has been hit, GM assigns hit to random target.
 
 Unarmed Combat
 

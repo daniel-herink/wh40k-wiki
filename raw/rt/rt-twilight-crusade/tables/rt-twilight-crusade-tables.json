@@ -123,8 +123,8 @@
       "Class": "Heavy",
       "Range": "150m",
       "RoF": "S/–/6",
-      "Dam": "2d10+4 X 4 Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction.",
-      "Pen": "",
+      "Dam": "2d10+4 X",
+      "Pen": "4",
       "Clip": "48",
       "Rld": "2 Full",
       "Special": "Twin-linked"
@@ -155,9 +155,7 @@
      185.5,
      198.5,
      204.5,
-     210.5,
-     231.0,
-     243.0
+     210.5
     ]
    }
   },

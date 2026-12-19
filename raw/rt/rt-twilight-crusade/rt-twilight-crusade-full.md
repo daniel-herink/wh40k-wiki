@@ -133,9 +133,9 @@ Introduction
 
 “It shall all be mine”
 
-–Rogue Trader Vir Modren A
+–Rogue Trader Vir Modren
 
-mbition is the greatest strength of a Rogue Trader. It is his ambition that drives his ever-outward exploration and expansion of the Imperium of Man. Granted nearly limitless authority and scope by their Warrant of Trade, such men and women ever seek the next horizon, drawn towards new worlds and reaches of the galaxy yet swathed in the darkness beyond the light of mankind’s great Imperium. They bring with them illumination, as each new world is brought to light and brought under the rightful control of the Rogue Trader and the Imperium he serves.
+Ambition is the greatest strength of a Rogue Trader. It is his ambition that drives his ever-outward exploration and expansion of the Imperium of Man. Granted nearly limitless authority and scope by their Warrant of Trade, such men and women ever seek the next horizon, drawn towards new worlds and reaches of the galaxy yet swathed in the darkness beyond the light of mankind’s great Imperium. They bring with them illumination, as each new world is brought to light and brought under the rightful control of the Rogue Trader and the Imperium he serves.
 
 Yet there are those Rogue Traders whose ambition cannot be satisfied within the extraordinary bounds afforded his kind. Dominion over entire planetary systems in the name of the Emperor is too small an honour to sate the lust for power, glory, and profit possessed by some Rogue Traders.
 
@@ -203,9 +203,9 @@ With his allies defeated and his Warp-creations destroyed, Vir Modren’s power 
 
 “The unknown is simply that which I have not yet conquered.”
 
-–Rogue Trader Vir Modren I
+–Rogue Trader Vir Modren
 
-n the first chapter of Twilight Crusade, the Explorers find themselves pulled into a quest to stop the renegade Rogue Trader Vir Modren from unlocking the secrets of the xenos species known as the Tau and end his ambitions to conquer the Koronus Expanse and beyond. The adventure opens with the Explorers thrust into an ongoing battle between dangerous reavers and a vessel of the Imperial Navy. Regardless of the battle’s outcome, the Explorers receive a proposition they cannot turn down from a mysterious and influential man who identifies himself as Silberthorne. After this opening scene of desperate ship-to-ship combat, the Explorers have some time to catch their breath as they learn more details from Silberthorne and meet his allies—a Tau Hunter Cadre. Meeting aliens from the far side of the galaxy is a momentous event for most Explorers in itself. How this meeting plays out depends very much on the attitudes of the Explorers, and GMs must bear this in mind. In the remainder of the chapter, the Explorers make their way to the realm of the renegade Rogue Trader Vir Modren, guided by the Tau. Along the way, the Explorers encounter several challenges, from pirates in the service of Modren to marauding xenos. In addition to these potential combat encounters, however, the Explorers must overcome strange mysteries, tense negotiations, and even a bit of horror.
+In the first chapter of Twilight Crusade, the Explorers find themselves pulled into a quest to stop the renegade Rogue Trader Vir Modren from unlocking the secrets of the xenos species known as the Tau and end his ambitions to conquer the Koronus Expanse and beyond. The adventure opens with the Explorers thrust into an ongoing battle between dangerous reavers and a vessel of the Imperial Navy. Regardless of the battle’s outcome, the Explorers receive a proposition they cannot turn down from a mysterious and influential man who identifies himself as Silberthorne. After this opening scene of desperate ship-to-ship combat, the Explorers have some time to catch their breath as they learn more details from Silberthorne and meet his allies—a Tau Hunter Cadre. Meeting aliens from the far side of the galaxy is a momentous event for most Explorers in itself. How this meeting plays out depends very much on the attitudes of the Explorers, and GMs must bear this in mind. In the remainder of the chapter, the Explorers make their way to the realm of the renegade Rogue Trader Vir Modren, guided by the Tau. Along the way, the Explorers encounter several challenges, from pirates in the service of Modren to marauding xenos. In addition to these potential combat encounters, however, the Explorers must overcome strange mysteries, tense negotiations, and even a bit of horror.
 
 ## ADVENTURE BACKGROUND
 
@@ -239,9 +239,9 @@ For more information on Modren’s realm, see page 29; for details on the wicked
 
 “Out here, in the Expanse, you cannot expect anyone to come to your aid. You must rely solely on your own strength.”
 
-–Rogue Trader Vir Modren T
+–Rogue Trader Vir Modren
 
-wilight Crusade begins with the Explorers unexpectedly encountering Silberthorne. The Inquisitor’s quest to find and stop the outcast Rogue Trader Vir Modren faces the threat of an abrupt ending under the guns of a number of piratical renegade vessels. The impact of this scene, and those to follow, is at its highest if the Explorers (and players) are caught by surprise. For this reason, it is recommended that the GM insert this encounter into a journey related to his ongoing campaign. This could be a routine trip to visit a colony or other holding of the Explorers’ dynasty, or even in the midst of an unrelated adventure or Endeavour. Assuming that the GM intends for the Explorers to return to their original plan later, it’s best to use an encounter that isn’t time sensitive, lest the players resist abandoning their original plan in order to aid Silberthorne.
+Twilight Crusade begins with the Explorers unexpectedly encountering Silberthorne. The Inquisitor’s quest to find and stop the outcast Rogue Trader Vir Modren faces the threat of an abrupt ending under the guns of a number of piratical renegade vessels. The impact of this scene, and those to follow, is at its highest if the Explorers (and players) are caught by surprise. For this reason, it is recommended that the GM insert this encounter into a journey related to his ongoing campaign. This could be a routine trip to visit a colony or other holding of the Explorers’ dynasty, or even in the midst of an unrelated adventure or Endeavour. Assuming that the GM intends for the Explorers to return to their original plan later, it’s best to use an encounter that isn’t time sensitive, lest the players resist abandoning their original plan in order to aid Silberthorne.
 
 #### GM Guidance: Roleplaying Inquisitor Silberthorne
 
@@ -415,9 +415,9 @@ possible. For this reason, the vast majority of the crew are unaware of the Inqu
 
 “While I find the Tau’s philosophy troubling, I cannot but agree with certain facets. Perhaps most notably, the maxim that the needs of the many outweigh the needs of the few. After all, must not sacrifices be made every day that humanity might live?”
 
-–The Private Journals of Inquisitor Silberthorne O
+–The Private Journals of Inquisitor Silberthorne
 
-nce the Explorers have driven off or destroyed the renegade ships (or once the rebels have destroyed the Valorous Charge), Silberthorne contacts the Explorers to arrange a meeting to discuss the particulars of the business proposition he has for them. The Explorers might understandably suspect that there is much more to the situation than Silberthorne is letting on. An Explorer can pass a Difficult (–10) Scrutiny Test to detect that Silberthorne is, indeed, hiding something but that he is also sincere in his promise to reward the Explorers well for their aid. Silberthorne is amenable to meeting the Explorers on their own vessel or on the Valorous Charge if it is still intact.
+Once the Explorers have driven off or destroyed the renegade ships (or once the rebels have destroyed the Valorous Charge), Silberthorne contacts the Explorers to arrange a meeting to discuss the particulars of the business proposition he has for them. The Explorers might understandably suspect that there is much more to the situation than Silberthorne is letting on. An Explorer can pass a Difficult (–10) Scrutiny Test to detect that Silberthorne is, indeed, hiding something but that he is also sincere in his promise to reward the Explorers well for their aid. Silberthorne is amenable to meeting the Explorers on their own vessel or on the Valorous Charge if it is still intact.
 
 In truth, commandeering a Navy vessel is far afield of Silberthorne’s typical operations, but he had few choices for passing through the Jericho-Maw Warp Gate and pursuing his quarry across the vastness of the Koronus Expanse. In fact, although he does not say it, obtaining the assistance of the Explorers is a great boon in Silberthorne’s eyes, for unlike a Navy ship-of-the-line, a Rogue Trader has the potential to enter
 
@@ -545,9 +545,9 @@ Shas’o Ja’Vra is an experienced commander of the Tau Fire Caste, having led 
 
 “To attempt a journey without reliable charts is to invite death. Or worse.”
 
-–Navigator Tolius Benetek H
+–Navigator Tolius Benetek
 
-aving accepted Silberthorne’s offer and met their new Tau allies, the Explorers must set off on a long and dangerous journey through uncharted territory to reach Modren’s domain beyond the Koronus Expanse. Without any charts to guide them or clues as to its location, other than that it lies to the galactic South of the Koronus Expanse, the Explorers must rely on the guidance of the Tau. Even for Explorers with a tolerance of xenos, trusting aliens they have just met to guide them in such a way is likely to be an uncomfortable idea. Potentially compounding this unease is the fact that the Tau are either unwilling or unable to explain how they know the location of Modren’s realm. Silberthorne eases any doubts the Explorers might have with a reminder that the Tau are their only way of finding Modren’s domain—though this might be slim comfort.
+Having accepted Silberthorne’s offer and met their new Tau allies, the Explorers must set off on a long and dangerous journey through uncharted territory to reach Modren’s domain beyond the Koronus Expanse. Without any charts to guide them or clues as to its location, other than that it lies to the galactic South of the Koronus Expanse, the Explorers must rely on the guidance of the Tau. Even for Explorers with a tolerance of xenos, trusting aliens they have just met to guide them in such a way is likely to be an uncomfortable idea. Potentially compounding this unease is the fact that the Tau are either unwilling or unable to explain how they know the location of Modren’s realm. Silberthorne eases any doubts the Explorers might have with a reminder that the Tau are their only way of finding Modren’s domain—though this might be slim comfort.
 
 With the Tau’s guidance, the Explorers begin the journey to Modren’s realm. The distance is considerable, and there is no stable Warp route available to them. Making matters even more complicated is the fact that the Explorers must exit the Warp frequently in order to allow the Tau to observe the ship’s position in realspace and confirm they are on the right course, or make adjustments, as necessary. The process can be lengthy, leaving the Explorers waiting. Fortunately, or not, depending on the Explorer’s view, several of these stopovers find them in the vicinity of either a potential hazard or potential source of profit. The GM can use these encounters in any order, as well as take the opportunity to drop in encounters of his own devising.
 
@@ -739,9 +739,9 @@ Orthos Korrell is a pirate of the worst kind, a slave to the Dark Gods, maraudin
 
 “Within the bounds of this domain, there is no law save that which I decree.”
 
-–Rogue Trader Vir Modren A
+–Rogue Trader Vir Modren
 
-fter many months of travel and overcoming numerous perils and enemies, the Explorers finally reach the star system that Modren has claimed as his domain. Using their esoteric methods of navigation, the Tau are able to tell when the Explorers’ vessel is drawing near once they are a few realspace layovers away. When the Explorers finally reach the system, they exit the Warp just beyond its outskirts, and the Tau proclaim that they are at the destination. From here, the Explorers must enter the system using their plasma engines.
+After many months of travel and overcoming numerous perils and enemies, the Explorers finally reach the star system that Modren has claimed as his domain. Using their esoteric methods of navigation, the Tau are able to tell when the Explorers’ vessel is drawing near once they are a few realspace layovers away. When the Explorers finally reach the system, they exit the Warp just beyond its outskirts, and the Tau proclaim that they are at the destination. From here, the Explorers must enter the system using their plasma engines.
 
 Entering Modren’s system has its own difficulties. Modren knows that there are many pirates and xenos raiders who threaten his domain and, while he thinks himself beyond the Imperium’s reach, he knows that some other Rogue Trader might even seek to usurp him some day. Consequently, Modren has gone to great lengths to secure his domain and ensure that none can enter it undetected. The Explorers must either find a way to evade these security measures or announce their presence. If they choose the latter, the Explorers should first meet with Silberthorne and ensure that they have a solid plan and have made the necessary preparations. For more information and advice on formulating a plan, see Silberthorne’s Plan, on page 36.
 
@@ -791,9 +791,9 @@ The Explorers have gone through a great deal to reach Modren’s realm, and they
 
 –From a heretical tract circulated amongst
 
-the spire nobility of Scintilla I
+the spire nobility of Scintilla
 
-n the second chapter of Twilight Crusade, the Explorers enter the star system that the heretical Rogue Trader Vir Modren has claimed as his sovereign domain. In order to accomplish their mission of dealing with Modren and retrieving the Tau Ethereal, the Explorers must present themselves as wouldbe vassals and win their way into Modren’s good graces, to ensure both the opportunity to end the heretic’s life and to determine the location of the Ethereal. In order to accomplish this feat, they must navigate the political stage of Modren’s realm, jockeying for position alongside heretics, renegades, and xenos simply to gain a personal audience with the self-proclaimed lord. The Explorers must deal with the most dangerous threats to themselves and their success, in the form of Modren’s most trusted and powerful retainers. To do so, they must dispatch these rivals or else turn them against Modren, winning them to the Explorers’ cause.
+In the second chapter of Twilight Crusade, the Explorers enter the star system that the heretical Rogue Trader Vir Modren has claimed as his sovereign domain. In order to accomplish their mission of dealing with Modren and retrieving the Tau Ethereal, the Explorers must present themselves as wouldbe vassals and win their way into Modren’s good graces, to ensure both the opportunity to end the heretic’s life and to determine the location of the Ethereal. In order to accomplish this feat, they must navigate the political stage of Modren’s realm, jockeying for position alongside heretics, renegades, and xenos simply to gain a personal audience with the self-proclaimed lord. The Explorers must deal with the most dangerous threats to themselves and their success, in the form of Modren’s most trusted and powerful retainers. To do so, they must dispatch these rivals or else turn them against Modren, winning them to the Explorers’ cause.
 
 ## GM’S BRIEFING AND CHAPTER SYNOPSIS
 
@@ -829,9 +829,7 @@ Further complicating matters is the involvement of the fanatically puritanical I
 
 from the hab-domes of Elysiar
 
-T
-
-he realm that Vir Modren has claimed as his own currently consists of a single star system, found on no charts known to the Imperium. After fleeing the bounds of the Imperium, Modren travelled for many months to find a suitable system for his ambition. The system he selected is perhaps not ideal—many of its worlds are inhospitable or completely uninhabitable for human life— but none of his vassals would dare voice such concerns in his presence, or anywhere that concealed vox-snoopers might pick up such musings. Despite its flaws, though, the system has relatively plentiful resources, and is home to ancient ruins that have formed a ready basis for Modren’s own settlements. In the vision of the apostate Rogue Trader, this single system is only the beginning of his sovereign domain, which he has dubbed Modrennia. In time, Vir Modren intends to expand beyond the bounds of this system, claiming others nearby, or accessible by as-yet uncharted Warp routes.
+The realm that Vir Modren has claimed as his own currently consists of a single star system, found on no charts known to the Imperium. After fleeing the bounds of the Imperium, Modren travelled for many months to find a suitable system for his ambition. The system he selected is perhaps not ideal—many of its worlds are inhospitable or completely uninhabitable for human life— but none of his vassals would dare voice such concerns in his presence, or anywhere that concealed vox-snoopers might pick up such musings. Despite its flaws, though, the system has relatively plentiful resources, and is home to ancient ruins that have formed a ready basis for Modren’s own settlements. In the vision of the apostate Rogue Trader, this single system is only the beginning of his sovereign domain, which he has dubbed Modrennia. In time, Vir Modren intends to expand beyond the bounds of this system, claiming others nearby, or accessible by as-yet uncharted Warp routes.
 
 From the relatively small number of colonists and servants aboard his original fleet that claimed the system, outcasts from the Imperium, heathens from beyond the Astronomican’s light, stranded voidsmen, and even xenos have swelled the numbers of Modrennia’s population. Some have come to it by chance, washed there by the tides of the Empyrean. Others have made contact with Modren’s agents on Footfall and beyond, guided there with secret charts prepared at great cost and risk by renegade Navigators in Modren’s service. For some of them, an oath of loyalty to Modren represents their only chance of survival in the dangerous void after fleeing from the Imperium’s justice, while others see it as an avenue to follow their own ambitions. Within this realm, exiled nobles, heathen warlords, and xenos corsairs rub elbows at Modren’s
 
@@ -899,9 +897,7 @@ A frozen ball of rock on the very outskirts of the system, tentative probing has
 
 –Fleet Mistress Sabina Alsunet
 
-H
-
-aving followed the Tau’s route for many weeks or months, the Explorers finally arrive in the realm of the apostate Rogue Trader Vir Modren. Depending on whether or not the sensoria buoys surrounding the system detected them or not, the Explorers might have entered the domain unknown to Modren’s forces, or might have already encountered a patrol ship. If the Explorers entered the system undetected it affords them the opportunity, should they choose to take it, to potentially learn more information about Modren and his domain before revealing themselves. In order to accomplish their mission to end Modren’s dark ambitions and retrieve the Tau Ethereal, however, the Explorers must eventually reveal themselves to Modren, and even gain a modicum of his trust. Without doing so, they stand no chance of infiltrating his fortress world of Scathe and divining the Ethereal’s location (see Silberthorne’s Plan, below).
+Having followed the Tau’s route for many weeks or months, the Explorers finally arrive in the realm of the apostate Rogue Trader Vir Modren. Depending on whether or not the sensoria buoys surrounding the system detected them or not, the Explorers might have entered the domain unknown to Modren’s forces, or might have already encountered a patrol ship. If the Explorers entered the system undetected it affords them the opportunity, should they choose to take it, to potentially learn more information about Modren and his domain before revealing themselves. In order to accomplish their mission to end Modren’s dark ambitions and retrieve the Tau Ethereal, however, the Explorers must eventually reveal themselves to Modren, and even gain a modicum of his trust. Without doing so, they stand no chance of infiltrating his fortress world of Scathe and divining the Ethereal’s location (see Silberthorne’s Plan, below).
 
 If the Explorers encountered a patrol prior to defining their plan, it could require some quick thinking and action to establish and maintain the ruse. Any story they provide to the patrol captain, they can expand on in order to provide a believable cover for entering Modren’s realm. If the Explorers destroyed a patrol ship, the GM should assume that the Explorers acted quickly enough to prevent the ship from reporting its findings. Modren (or his subordinates) are likely to find the timing of the ship’s destruction suspicious, which could present additional difficulty for the Explorers.
 
@@ -1011,9 +1007,9 @@ When it comes time to approach the five rivals, it certainly pays off if the Exp
 
 “I care not what title you bore in the Imperium, or on your world of birth. I only care that you get results, and that you are loyal to my cause.”
 
-–Rogue Trader Vir Modren H
+–Rogue Trader Vir Modren
 
-aving been accepted, at least tentatively, into Modren’s domain, the Explorers must prove their worth as potential vassals. While this is par for the course in the cutthroat world of Modrennian politics, the Explorers, of course, have true goals that are far more than simply earning the recognition of the outcast Rogue Trader. In order to set the stage for their eventual assault on Modren, the Explorers must take pains not only to earn his trust but also to weaken his own power base. In addition to removing his most powerful supporters from the picture, the Explorers can even turn some against him. If the Explorers succeed in swaying any of their would-be rivals to their cause, it can greatly aid them in the final confrontation when they put Silberthorne’s plan to the test. The Explorers must either defeat, ally with, or otherwise overcome at least three of these rivals if they are to have a chance at succeeding in their mission and escaping with their lives.
+Having been accepted, at least tentatively, into Modren’s domain, the Explorers must prove their worth as potential vassals. While this is par for the course in the cutthroat world of Modrennian politics, the Explorers, of course, have true goals that are far more than simply earning the recognition of the outcast Rogue Trader. In order to set the stage for their eventual assault on Modren, the Explorers must take pains not only to earn his trust but also to weaken his own power base. In addition to removing his most powerful supporters from the picture, the Explorers can even turn some against him. If the Explorers succeed in swaying any of their would-be rivals to their cause, it can greatly aid them in the final confrontation when they put Silberthorne’s plan to the test. The Explorers must either defeat, ally with, or otherwise overcome at least three of these rivals if they are to have a chance at succeeding in their mission and escaping with their lives.
 
 How the Explorers go about laying the groundwork for their final attack on Modren is very much left to their own discretion. Of the many hundreds of lesser lords and nobles who pay fealty to Modren, there are five who pose the most threat to the Explorers. Like the Explorers, these individuals command great power in the form of armed voidships and thousands of crew, retainers, and armsmen or other fighters. It is these individuals with whom the Explorers should concern themselves, both for practical reasons and to hold up their cover story. Were the Explorers truly hoping to live out their lives in Modren’s realm, it is these powerful individuals who would be their chief rivals. Consequently, in order to convince Modren, and his servants, of their intentions, they must compete with these de-facto rivals. Whether the Explorers replace, disgrace, destroy, or even recruit these powerful players, each victory further diminishes Modren’s ability to call on support once the Explorers move against
 
@@ -1617,9 +1613,9 @@ Surviving Modren’s court is no small task, and the Explorers have likely learn
 
 “I have achieved what no other man has, save the Emperor himself— immortality. So long as this domain that I have established endures, I will live on. And hear me well, it will endure.”
 
-–Rogue Trader Vir Modren I
+–Rogue Trader Vir Modren
 
-n the final chapter of Twilight Crusade, the Explorers finally make their way to the seat of Vir Modren’s power, his fortress-palace on the world of Scathe. Here, the Explorers are invited to join Modren’s court of aliens, traitors, and heretics. Using the groundwork they have laid previously, and drawing on any new allies from amongst Modren’s vassals, the Explorers launch the final stages of their plan. They must either fight or sneak their way into the depths of Modren’s palace, confronting the arch-heretek Magos Forcyz and discovering the true extent of his heresies, in order to rescue the Tau Ethereal Aun’Roh and halt Forcyz and Modren’s dark designs. The Explorers must then escape Forcyz’s blasphemous army, reconvene with their vessel, and defeat Vir Modren.
+In the final chapter of Twilight Crusade, the Explorers finally make their way to the seat of Vir Modren’s power, his fortress-palace on the world of Scathe. Here, the Explorers are invited to join Modren’s court of aliens, traitors, and heretics. Using the groundwork they have laid previously, and drawing on any new allies from amongst Modren’s vassals, the Explorers launch the final stages of their plan. They must either fight or sneak their way into the depths of Modren’s palace, confronting the arch-heretek Magos Forcyz and discovering the true extent of his heresies, in order to rescue the Tau Ethereal Aun’Roh and halt Forcyz and Modren’s dark designs. The Explorers must then escape Forcyz’s blasphemous army, reconvene with their vessel, and defeat Vir Modren.
 
 ## GM’S BRIEFING AND CHAPTER SYNOPSIS
 
@@ -1633,9 +1629,9 @@ After rescuing the Ethereal and slaying the arch-heretek Forcyz, the Explorers m
 
 “Keep your allies close, and your enemies within striking distance.”
 
-–Ancient Terran maxim O
+–Ancient Terran maxim
 
-nce the Explorers have received the opportunity to deal with their rivals, they must await an invitation to Modren’s court. Depending on how successful they have been, and what other actions they have taken to impress Modren, this wait could be days. When it finally arrives, it comes in the form of a vox-courier that travels to the Explorers’ ship. Once the Explorers have let the voxcourier aboard, read aloud or paraphrase the following:
+Once the Explorers have received the opportunity to deal with their rivals, they must await an invitation to Modren’s court. Depending on how successful they have been, and what other actions they have taken to impress Modren, this wait could be days. When it finally arrives, it comes in the form of a vox-courier that travels to the Explorers’ ship. Once the Explorers have let the voxcourier aboard, read aloud or paraphrase the following:
 
 Before you stands a servant of Vir Modren, clad in finely tailored servant’s clothing in the colours of the Modren Dynasty. The man’s mouth has been replaced with a vox-grille, and numerous cranial plugs, wires, and cables trail down from his scalp to an assortment of blocky technical devices arrayed about his person. The courier bows to you and, with a click, begins playback of a vox message. From the courier’s vox-grille, the voice of another issues forth, a voice that can only be that of Vir Modren. “Honoured newcomers, I welcome you to my realm and regret that I have been unable to meet you personally as of yet. To remedy this unfortunate situation, I invite you to visit my court this evening, on Scathe. I look forward to welcoming you properly.” The recording ends and the courier patiently awaits your reply.
 
@@ -1753,9 +1749,9 @@ Rogue Trader Vir Modren is a traitor and a heretic, and the selfproclaimed maste
 
 “Future generations will consider this sacred ground, the stone where the legendary Vir Modren first set foot on this world and claimed it as his own.”
 
-–Rogue Trader Vir Modren E
+–Rogue Trader Vir Modren
 
-ventually, the Explorers must leave Modren’s throne room in order to pursue their mission (quite soon, if the invitation was a trap). If the Explorers have not already obtained the information, this entails discovering the location of the captured Ethereal. Depending on whether or not the Explorers know their destination and how to get there, this scene might entail a swift journey directly to Forcyz’s lab-forge, or could instead see the Explorers fighting their way throughout the corridors of Modren’s palace-citadel, blindly searching for the imprisoned Ethereal while surrounded on all sides by foes.
+Eventually, the Explorers must leave Modren’s throne room in order to pursue their mission (quite soon, if the invitation was a trap). If the Explorers have not already obtained the information, this entails discovering the location of the captured Ethereal. Depending on whether or not the Explorers know their destination and how to get there, this scene might entail a swift journey directly to Forcyz’s lab-forge, or could instead see the Explorers fighting their way throughout the corridors of Modren’s palace-citadel, blindly searching for the imprisoned Ethereal while surrounded on all sides by foes.
 
 Within Modren’s palace-citadel winds a veritable maze of intersecting corridors, chambers, and great halls. With ample time, it is not greatly challenging to familiarise oneself with the layout of the palace. However, the Explorers are likely to be rushing through the corridors, either because Modren’s guards are in pursuit, or because they hope to find the forge before Modren realises what they are up to. Once the Explorers leave the gathering at Modren’s court, it is only a matter of time before the apostate Rogue Trader grows suspicious.
 
@@ -1847,9 +1843,9 @@ His contempt for Rogue Trader Modren ensures that the Eldar Alasiel Belanir sets
 
 “The difference between creation and destruction is merely one of perspective, but the view afforded us by the Warp renders such distinctions meaningless.”
 
-–Magos Forcyz A
+–Magos Forcyz
 
-fter either fighting their way past Modren’s guard or sneaking through the palace, the Explorers eventually reach the sub-levels that house Magos Forcyz’s heretical forges and laboratoria. It is here that the Explorers find the prize the Tau Hunter Cadre has travelled so far to retrieve—the Ethereal known as Aun’Roh. Shas’o Ja’Vra is only satisfied with the outcome of the Explorers’ excursion if they successfully rescue Aun’Roh. However, Silberthorne’s primary concern is only that they halt Forcyz’s dark research; the Ethereal’s survival is a secondary concern. Before the Explorers can rescue the captive Ethereal, however, they must face down the heretek Magos Forcyz, who fights to the death to protect his research and the all-important Ethereal. Should the Explorers defeat Forcyz, they face an even greater threat, as the dying heretek unleashes his deadliest weapons—Daemon Engines.
+After either fighting their way past Modren’s guard or sneaking through the palace, the Explorers eventually reach the sub-levels that house Magos Forcyz’s heretical forges and laboratoria. It is here that the Explorers find the prize the Tau Hunter Cadre has travelled so far to retrieve—the Ethereal known as Aun’Roh. Shas’o Ja’Vra is only satisfied with the outcome of the Explorers’ excursion if they successfully rescue Aun’Roh. However, Silberthorne’s primary concern is only that they halt Forcyz’s dark research; the Ethereal’s survival is a secondary concern. Before the Explorers can rescue the captive Ethereal, however, they must face down the heretek Magos Forcyz, who fights to the death to protect his research and the all-important Ethereal. Should the Explorers defeat Forcyz, they face an even greater threat, as the dying heretek unleashes his deadliest weapons—Daemon Engines.
 
 #### Calling in the Cavalry
 
@@ -2012,7 +2008,7 @@ incredibly durable, and can shrug off all but the most piercing shots with their
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
 |---|---|---|---|---|---|---|---|---|
 | Twin-Linked Heavy Rail Rifle | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
-| Twin-Linked Smart Missile System | Heavy | 150m | S/–/6 | 2d10+4 X 4 Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction. |  | 48 | 2 Full | Twin-linked |
+| Twin-Linked Smart Missile System | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | Twin-linked |
 
 #### Weapon Systems
 
@@ -2024,7 +2020,7 @@ So long as an Explorer wielding a Smart Missile System knows his opponent’s lo
 
 While piloting a XV88 Broadside Battlesuit an Explorer gains the following benefits: Blacksun Filtration Systems: This system gives the Explorer the benefits of a blacksun filter (see page 112). Enhanced Motive Systems: While piloting the battlesuit, an Explorer’s Strength Characteristic counts as 65 and he gains the Size (Enormous) Trait and the Auto-Stabilised Trait. If for any reason this Primary System becomes disabled, the battlesuit cannot move until it is repaired. Environmental Seal: So long as the suit’s power source is viable and the seal remains intact, the XV88 Broadside Battlesuit provides the Explorer piloting it with breathable air and full protection from the elements.
 
-Multi-tracker: The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.
+Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction. Multi-tracker: The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.
 
 <!-- page 79 -->
 
@@ -2090,9 +2086,9 @@ Whether the Explorers previously realised it or not, the Ethereal known as Aun�
 
 “None shall speak against my glory and right to rule.”
 
-–Rogue Trader Vir Modren A
+–Rogue Trader Vir Modren
 
-ccepting that they stand no chance at defeating the many Daemon Engines released by Forcyz, the Explorers must flee the forges and laboratoria and seek to escape Scathe’s surface. They soon realise, however, that they are unable to contact their ship, the only reliable method they have to destroy the Daemon Engines. In order to reestablish contact so that they can request extraction or a bombardment of the Daemon Engines, the Explorers must locate and deactivate the vox-shield emitter that is preventing them from communicating with their ship. All the while, they must contend with the ravening Daemon Engines pursuing them.
+Accepting that they stand no chance at defeating the many Daemon Engines released by Forcyz, the Explorers must flee the forges and laboratoria and seek to escape Scathe’s surface. They soon realise, however, that they are unable to contact their ship, the only reliable method they have to destroy the Daemon Engines. In order to reestablish contact so that they can request extraction or a bombardment of the Daemon Engines, the Explorers must locate and deactivate the vox-shield emitter that is preventing them from communicating with their ship. All the while, they must contend with the ravening Daemon Engines pursuing them.
 
 ## FROM BAD TO WORSE
 
@@ -2152,9 +2148,9 @@ With the Daemon Engines destroyed, or at least left behind, the Explorers have o
 
 “I find there is no surer way to gain the measure of a man than to face him in combat.”
 
-–Rogue Trader Vir Modren I
+–Rogue Trader Vir Modren
 
-n the final act of Twilight Crusade, the Explorers must halt the Ardent Bane before it flees the system and Modren escapes justice. The Explorers have two primary options for doing so. The Explorers can return to their ship and intercept the Ardent Bane, leading to a space battle, or they can return to Modren’s palace-fortress and use the teleportarium there to teleport directly aboard the Ardent Bane, facing the heretical Rogue Trader blade-to-blade. Meanwhile, events unfold across the system in keeping with the Explorers’ actions in Chapter II. Depending on the Explorers’ savvy and success, this might mean Modren’s forces are faced with overwhelming firepower as the forces of the Eldar Corsair Alasiel Belanir and the pirate captain Makara De’Soth engage the disorganised remnants of Modren’s fleet, and Gargoff ‘Eadbreaka’s Orks rain destruction upon Scathe and the other worlds using the Roks they have constructed. Or, it might mean that the Explorers face overwhelming force as their bitter rivals all seek to personally destroy them, leaving the Explorers with little hope of escaping the system alive unless they hatch a clever plan.
+In the final act of Twilight Crusade, the Explorers must halt the Ardent Bane before it flees the system and Modren escapes justice. The Explorers have two primary options for doing so. The Explorers can return to their ship and intercept the Ardent Bane, leading to a space battle, or they can return to Modren’s palace-fortress and use the teleportarium there to teleport directly aboard the Ardent Bane, facing the heretical Rogue Trader blade-to-blade. Meanwhile, events unfold across the system in keeping with the Explorers’ actions in Chapter II. Depending on the Explorers’ savvy and success, this might mean Modren’s forces are faced with overwhelming firepower as the forces of the Eldar Corsair Alasiel Belanir and the pirate captain Makara De’Soth engage the disorganised remnants of Modren’s fleet, and Gargoff ‘Eadbreaka’s Orks rain destruction upon Scathe and the other worlds using the Roks they have constructed. Or, it might mean that the Explorers face overwhelming force as their bitter rivals all seek to personally destroy them, leaving the Explorers with little hope of escaping the system alive unless they hatch a clever plan.
 
 If the Explorers show any hesitation to engage the Ardent Bane, the GM should remind the players (perhaps through an appropriate NPC), that unless they rescue Silberthorne from Modren’s ship, they will not receive the rewards he previously promised.
 
@@ -2288,9 +2284,9 @@ If the Explorers have survived the events of Twilight Crusade, they have likely 
 
 “The greatest strength an Inquisitor can ever possess is knowledge of his enemy.”
 
-–Inquisitor Silberthorne T
+–Inquisitor Silberthorne
 
-his section contains a number of the important characters who appear within the adventure. Some act as allies to the Explorers, though they may have their own motives. Others are dangerous foes who must be overcome, lest they threaten the Explorers’ wealth and wellbeing. Of course, some may be both, depending on the actions taken by the Explorers throughout the adventure.
+This section contains a number of the important characters who appear within the adventure. Some act as allies to the Explorers, though they may have their own motives. Others are dangerous foes who must be overcome, lest they threaten the Explorers’ wealth and wellbeing. Of course, some may be both, depending on the actions taken by the Explorers throughout the adventure.
 
 ## DRAMATIS PERSONAE
 

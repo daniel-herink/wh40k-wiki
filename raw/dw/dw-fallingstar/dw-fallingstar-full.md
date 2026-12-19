@@ -87,9 +87,9 @@ Alan Merrett
 
 “Our task is solemn, and our purpose final. This is no matter of raucous glory, but of duty alone.”
 
-–Watch-Captain Hrolth Fangtaker O
+–Watch-Captain Hrolth Fangtaker
 
-riginally written for Gen Con Indy 2013, Falling Star is a scenario for Deathwatch. It is one of four linked scenarios that concern the fate of the Imperial world of Solace. While each adventure stands on its own as a complete module suitable for immediate play, a group that plays all four adventures will spot the connections between the events as they transpire around the hive world of Solace. This section includes a brief summary of each adventure to help the Game Master keep track of how they overlap if intending to run more than one of them.
+Originally written for Gen Con Indy 2013, Falling Star is a scenario for Deathwatch. It is one of four linked scenarios that concern the fate of the Imperial world of Solace. While each adventure stands on its own as a complete module suitable for immediate play, a group that plays all four adventures will spot the connections between the events as they transpire around the hive world of Solace. This section includes a brief summary of each adventure to help the Game Master keep track of how they overlap if intending to run more than one of them.
 
 ## BINDING CONTRACTS
 
@@ -129,9 +129,9 @@ Because these adventures were originally written for use at a convention, each o
 
 “With the orbit’s current rate of decay, I prognosticate that the machine spirits of the engines succumb within only a few hours. Suboptimal, but still within acceptable constraints.”
 
-–Brother Ceros, Techmarine F
+–Brother Ceros, Techmarine
 
-alling Star was originally designed for Battle-Brothers with an additional 5,000 xp (beyond their starting xp). The players can use the premade characters found on pages 19–36 or create Battle-Brothers of their own as described in the Deathwatch Core Rulebook.
+Falling Star was originally designed for Battle-Brothers with an additional 5,000 xp (beyond their starting xp). The players can use the premade characters found on pages 19–36 or create Battle-Brothers of their own as described in the Deathwatch Core Rulebook.
 
 ## Adventure
 
@@ -139,9 +139,9 @@ alling Star was originally designed for Battle-Brothers with an additional 5,000
 
 “The details of our mission change nothing. Our purpose here is singular and pure: bring swift death to the enemies of humanity. No matter how the circumstances change, this is the only truth that matters.”
 
-–Brother Orvendr I
+–Brother Orvendr
 
-n this scenario, the Kill-team is assigned to recover a lost Deathwatch artefact from an Imperial voidcraft that has been lost in the Warp for centuries. Its return has been foretold by Astropaths, and its arrival is destined to spell disaster for humanity in the subsector. The precise nature of the disaster is unclear, but the Kill-team is tasked with preventing it.
+In this scenario, the Kill-team is assigned to recover a lost Deathwatch artefact from an Imperial voidcraft that has been lost in the Warp for centuries. Its return has been foretold by Astropaths, and its arrival is destined to spell disaster for humanity in the subsector. The precise nature of the disaster is unclear, but the Kill-team is tasked with preventing it.
 
 After completing a briefing and requisition, the Battle- Brothers travel without mishap to the Solace system. Shortly after they arrive, their target—Ardent Crown—exits the Warp, heading in-system. As they approach the craft aboard their boarding torpedo, the Battle-Brothers witness the arrival of an Eldar vessel, headed directly for the Ardent Crown. Unable to engage the enemy craft, the Space Marines must proceed with their mission as well as they are able.
 
@@ -153,9 +153,9 @@ In truth, the Eldar seek the same artefact as the Battle- Brothers, while the Ty
 
 “This ship is an ill omen that we cannot ignore. We must act now.”
 
-–Inquisitor Reykholt T
+–Inquisitor Reykholt
 
-he Ardent Crown is a vessel cast adrift in the sea of time, and it represents a link to the valorous history of the Deathwatch. Recovering the sacred relics aboard this craft is not merely a matter of preventing the scheming Eldar from furthering their schemes. The honour of the Deathwatch rides on the shoulders of the Battle-Brothers, and they must uphold that weighty legacy in the face of the deadly secrets the Ardent Crown conceals.
+The Ardent Crown is a vessel cast adrift in the sea of time, and it represents a link to the valorous history of the Deathwatch. Recovering the sacred relics aboard this craft is not merely a matter of preventing the scheming Eldar from furthering their schemes. The honour of the Deathwatch rides on the shoulders of the Battle-Brothers, and they must uphold that weighty legacy in the face of the deadly secrets the Ardent Crown conceals.
 
 Each Battle-Brother knows full well the importance of the task before him. The fate of the sector could well ride on the outcome of this mission, but for the warriors of the Adeptus Astartes, such dire stakes accompany every battle. Turning from the foe is not an option, and so the only path is to annihilate the enemy utterly.
 
@@ -165,9 +165,9 @@ Each Battle-Brother knows full well the importance of the task before him. The f
 
 “Solace’s fate has been written. We are not here to change it. Our task is to see that its fall does not herald the doom of the sector.”
 
-–Watch-Captain Hrolth Fangtaker C
+–Watch-Captain Hrolth Fangtaker
 
-olonists began to settle Solace even before the Angevin Crusade had completed. Preliminary auguries and portents confirmed that the world could not wait for the end of the interminable conflict, and so colonists deemed “suitable” for this rough, unshaped world—including an exceptionally high percentage of penal colonists—were dispatched to Solace. This first wave of colonists worked under the direct supervision of Adeptus Mechanicus elements from the crusading forces. Hardy individuals were tithed from harsh worlds across what would become the Calixis Sector and Koronus Expanse and relocated to Solace; these new arrivals were promptly put to work extracting the phenomenal mineral wealth that rested beneath the world’s surface.
+Colonists began to settle Solace even before the Angevin Crusade had completed. Preliminary auguries and portents confirmed that the world could not wait for the end of the interminable conflict, and so colonists deemed “suitable” for this rough, unshaped world—including an exceptionally high percentage of penal colonists—were dispatched to Solace. This first wave of colonists worked under the direct supervision of Adeptus Mechanicus elements from the crusading forces. Hardy individuals were tithed from harsh worlds across what would become the Calixis Sector and Koronus Expanse and relocated to Solace; these new arrivals were promptly put to work extracting the phenomenal mineral wealth that rested beneath the world’s surface.
 
 During these early days on Solace, countless small vessels flitted back and forth between the mines and much larger craft in orbit, creating a glittering flow of lights in Solace’s sky that blotted out even the stars. From orbit, the massive ships transported the fruits of their labour to forge worlds, where the ore and other materials were forged into the equipment necessary to continue the crusade to conquer the Calyx Expanse. Some religious scholars on Solace claim that, were it not for the wealth extracted from their world and the many who shed their blood to get it, the crusade might have run out of raw materials and faltered.
 
@@ -255,9 +255,9 @@ Meanwhile, aboard the remains of the Ardent Crown, another threat silently waits
 
 “The future is ever in flux. Our faith in the Emperor and his blessings must be enough to insure the fate that humanity deserves.”
 
-–Deathwatch Chaplain Antieus T
+–Deathwatch Chaplain Antieus
 
-he adventure opens as the Battle-Brothers are called into a briefing session with their Watch-Captain (see Watch-Captain Hrolth Fangtaker on page 9). He growls at them for taking so long to arrive at the meeting and then begins to describe the task at hand. Read aloud or paraphrase the following, adjusting as necessary to suit the composition of the Kill-team present:
+The adventure opens as the Battle-Brothers are called into a briefing session with their Watch-Captain (see Watch-Captain Hrolth Fangtaker on page 9). He growls at them for taking so long to arrive at the meeting and then begins to describe the task at hand. Read aloud or paraphrase the following, adjusting as necessary to suit the composition of the Kill-team present:
 
 Inquisitor Reykholt has recently passed word to us about some information that he intercepted. The pompous fool expects us to heel and obey his every whim, but this time he might have a point. It seems a Choir of Astropaths has foreseen a grave disaster striking the world of Solace. More importantly, this disaster involves xenos—possibly multiple breeds of the foul creatures. The good news, though, is that if we can recover the Halo of Providence, it may be enough to stop the disaster. That artefact is aboard a lost Imperial ship, the Ardent Crown. The divination also indicates that the vessel is going to arrive in the Solace system shortly—after hundreds of years trapped in the Warp. You confront the xenos and stop whatever tragic fate they intend for Solace.
 
@@ -283,9 +283,9 @@ This artefact was originally the psychic hood used by an Inquisitor millennia ag
 
 “Trust not the xenos. Its every machination is a trap to destroy you or betray your faith in the Emperor.”
 
-–Watch-Captain Aurelius Morganstern T
+–Watch-Captain Aurelius Morganstern
 
-ravelling from their Watch Fortress to the Solace system is uneventful. The two-week trip offers the Battle- Brothers ample opportunity to discuss their strategies, review their briefing information, and calmly meditate upon their objectives. It is otherwise without incident. Give the players an opportunity to describe anything of particular interest that they wish to discuss. If they prompt for roleplay opportunities with the vessel’s limited crew or one another, this is a perfect opportunity—provided Game Masters track time closely. Give the players a chance to have fun, but remember that this is only the beginning of the adventure.
+Travelling from their Watch Fortress to the Solace system is uneventful. The two-week trip offers the Battle- Brothers ample opportunity to discuss their strategies, review their briefing information, and calmly meditate upon their objectives. It is otherwise without incident. Give the players an opportunity to describe anything of particular interest that they wish to discuss. If they prompt for roleplay opportunities with the vessel’s limited crew or one another, this is a perfect opportunity—provided Game Masters track time closely. Give the players a chance to have fun, but remember that this is only the beginning of the adventure.
 
 A few days after their destroyer exits the Warp, Ardent Crown arrives in-system. After the Battle-Brothers have completed their preparations and arrived in the system, read aloud or paraphrase the following:
 
@@ -375,9 +375,9 @@ At this point, the Battle-Brothers are likely to wish to orient themselves withi
 
 “Beware the darkness and the shadows, for they are filled with those who cower before the might of the Emperor’s wrath.”
 
-–Deathwatch Chaplain Antieus T
+–Deathwatch Chaplain Antieus
 
-hroughout this scene, the Battle-Brothers search for the missing Halo of Providence. Though the ship’s abused condition suggests that the vessel holds no survivors, their mission objectives obligate them to at least keep an eye out for any who might have survived against the odds. Further, at this time, the Battle-Brothers are likely interested in uncovering if anything else might have happened to the vessel. Game Masters should grant the Kill-team sufficient time to investigate and piece together the different clues about what happened to the vessel.
+Throughout this scene, the Battle-Brothers search for the missing Halo of Providence. Though the ship’s abused condition suggests that the vessel holds no survivors, their mission objectives obligate them to at least keep an eye out for any who might have survived against the odds. Further, at this time, the Battle-Brothers are likely interested in uncovering if anything else might have happened to the vessel. Game Masters should grant the Kill-team sufficient time to investigate and piece together the different clues about what happened to the vessel.
 
 Before delving into this material, it is important for the Game Master to make certain that he is familiar with the strategy that the Battle-Brothers are taking to search the ship. Some groups might prefer to take a stealthy approach, while others choose to be very straightforward and unguarded about their presence. The Game Master must verify how the Kill-team has chosen to investigate the abandoned ship. At this point, the GM should encourage the Kill-team to stay together, as splitting the group would be particularly disruptive to the progress of the session. The players’ desire to split the group might be rather strong. They might view it as the best way to more quickly search a broader area. It is up to the Game Master to decide whether splitting the group is a workable situation, given the time frame of the event. Both their approach and cohesion play major factors throughout this scene. The encounters presented in this module assume that the Kill-team has remained together. If they split up, the Game Master can decide to decrease the number of xenos involved in the encounter so as to avoid immediately overwhelming an isolated Space Marine.
 
@@ -423,9 +423,9 @@ This is an encounter with significant plot ramifications, and the GM should not 
 
 “We are beset by enemies on all sides. Rejoice, brothers! Every bolter shell is certain to strike a foe.”
 
-–Deathwatch Chaplain Antieus D
+–Deathwatch Chaplain Antieus
 
-uring this scene, the Battle-Brothers uncover the final resting place of the fallen Kill-team, as well as the lost artefact. The nature of the encounter and the foes faced are dependent upon how the Battle-Brothers have previously interacted with the Eldar. The Tyranid presence, however, is a given and unlikely to change. It takes place in the Ardent Crown’s fore weapons bay, so the craft’s torpedo tubes—and its decaying torpedoes—present an important backdrop. It also represents the climactic battle that offers the signature conflict to this adventure. Each Battle-Brother should have an opportunity to dramatically contribute to the adventure’s final outcome.
+During this scene, the Battle-Brothers uncover the final resting place of the fallen Kill-team, as well as the lost artefact. The nature of the encounter and the foes faced are dependent upon how the Battle-Brothers have previously interacted with the Eldar. The Tyranid presence, however, is a given and unlikely to change. It takes place in the Ardent Crown’s fore weapons bay, so the craft’s torpedo tubes—and its decaying torpedoes—present an important backdrop. It also represents the climactic battle that offers the signature conflict to this adventure. Each Battle-Brother should have an opportunity to dramatically contribute to the adventure’s final outcome.
 
 ## THE FORE WEAPONS BAY
 
@@ -503,9 +503,9 @@ At this point, any surviving Eldar become desperate to obtain the soulstone and 
 
 “Mission successful. All evidence of our intrusion will vanish when the ship burns in the atmosphere. By the time of its collision with the surface, none will know we walked here.”
 
-–Brother Ceinlys I
+–Brother Ceinlys
 
-f the Battle-Brothers successfully recovered the artefact, then the Deathwatch is grateful. If the Battle-Brothers also found a way to destroy the Ardent Crown and exterminate the Tyranids aboard, then they have gone far above and beyond the call of duty. If the Eldar obtained the soulstone, the long-term consequences could haunt the Battle-Brothers in future adventures.
+If the Battle-Brothers successfully recovered the artefact, then the Deathwatch is grateful. If the Battle-Brothers also found a way to destroy the Ardent Crown and exterminate the Tyranids aboard, then they have gone far above and beyond the call of duty. If the Eldar obtained the soulstone, the long-term consequences could haunt the Battle-Brothers in future adventures.
 
 ## EXPERIENCE REWARDS
 
@@ -531,9 +531,9 @@ If the Battle-Brothers distinguish themselves in the battle, bring death to the 
 
 “Our foes today are the deadliest the galaxy has to offer, and we must face them in close quarters, where our bolters cannot fell them from afar. Good. I prefer to strike down my enemies as the Primarchs once did—brutally!”
 
-–Brother Taros, Black Shield of the Deathwatch T
+–Brother Taros, Black Shield of the Deathwatch
 
-he following Non-Player Characters and adversaries play a significant role in this scenario but are not present in the Deathwatch Core Rulebook.
+The following Non-Player Characters and adversaries play a significant role in this scenario but are not present in the Deathwatch Core Rulebook.
 
 ## GENESTEALER
 

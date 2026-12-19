@@ -185,9 +185,9 @@ best accommodate his particular group and schedule.
 
 “The enemies of humanity descend on us from all sides. This could be the fall of Solace. Or it could be its finest hour! Soldiers, follow me, and we’ll find out if this is Solace’s end or the start of a new saga of glory!”
 
-–Corporal Etheni of the Castus Levy T
+–Corporal Etheni of the Castus Levy
 
-he Guardsmen of the Cadian 99th Mechanised Infantry, Eighth Battalion, are having a profoundly bad day. Of course, so are all of the other residents of Hive Solace, which is in the midst of being afflicted by disaster after world-shaking disaster. What should be a relatively low-effort assignment for the Eighth Battalion turns into an unmitigated disaster when a crashing Imperial cruiser (filled with Tyranids) strikes the hive. A small army of heretics and Chaos mutants, who have foreseen this event and wish to exploit the catastrophe in a powerful ritual, provides a further layer of opposition for the redoubtable troopers of the Cadian 99th.
+The Guardsmen of the Cadian 99th Mechanised Infantry, Eighth Battalion, are having a profoundly bad day. Of course, so are all of the other residents of Hive Solace, which is in the midst of being afflicted by disaster after world-shaking disaster. What should be a relatively low-effort assignment for the Eighth Battalion turns into an unmitigated disaster when a crashing Imperial cruiser (filled with Tyranids) strikes the hive. A small army of heretics and Chaos mutants, who have foreseen this event and wish to exploit the catastrophe in a powerful ritual, provides a further layer of opposition for the redoubtable troopers of the Cadian 99th.
 
 The adventure begins as another grinding day of running a new batch of troopers through a simple training exercise. These recruits, newly raised from the world of Solace and merged into the veteran Cadian 99th by an errant stroke on a Deparmento Munitorum form, have kept the Player Characters busy with such exercises for the last several weeks. The relative calm ends abruptly when a tremendous explosion of a cruiser striking the hive hurls the PCs from their feet
 
@@ -203,9 +203,9 @@ Sadly, the rug is soon pulled out from under them between waves of the mutant at
 
 “For its valorous service in the Spinward Front, the 49th Company is assigned a provisional reprieve from patrols and the honour of initiating the prospective recruits from the Castus Levy.”
 
-–Colonel Arkat of the Cadian 99th T
+–Colonel Arkat of the Cadian 99th
 
-he 49th Company of the Cadian 99th Mechanised Infantry were recently recalled from the Spinward Front. The company had suffered serious casualties during particularly brutal fighting against an Ork assault. More than 70 per cent of the soldiers sustained incapacitating or lethal wounds. The Deparmento Munitorum responded to these losses by merging the regiment with the 19th Solace Castus Guard. Unfortunately, due to an errant stroke of an autoquill on the part of a clerk, this regiment did not exist yet. Thus, the Cadian 99th found itself rerouted to Solace to integrate the new recruits into its own forces.
+The 49th Company of the Cadian 99th Mechanised Infantry were recently recalled from the Spinward Front. The company had suffered serious casualties during particularly brutal fighting against an Ork assault. More than 70 per cent of the soldiers sustained incapacitating or lethal wounds. The Deparmento Munitorum responded to these losses by merging the regiment with the 19th Solace Castus Guard. Unfortunately, due to an errant stroke of an autoquill on the part of a clerk, this regiment did not exist yet. Thus, the Cadian 99th found itself rerouted to Solace to integrate the new recruits into its own forces.
 
 Meanwhile, a new threat was emerging in the Solace system of the Calixis Sector. Even as doom approached, the planet’s citizens remained utterly oblivious to its danger. Decades earlier, a choir of Astropaths had prophesied a xenos-spurred disaster for Solace. The sector’s officials largely ignored the warning. That vessel—the Ardent Crown—emerged from the Warp as prophesied and, hours later, its course changed. Unfortunately, that alteration in trajectory was just enough so that the vessel now travels directly toward Solace.
 
@@ -313,9 +313,9 @@ As word spreads of this manufacturing and storage capacity, it is likely that el
 
 “Discipline and blind obedience are the only ways to serve the Emperor. Your sole duty is to follow the orders you are given.”
 
-–Lord Commissar Salieri A
+–Lord Commissar Salieri
 
-s the adventure opens, the Player Characters have little reason to suspect any significant danger (the players themselves, of course, will likely be on their guard for this very reason). Their current deployment is a chore, but it is not a terribly onerous one by the standards of the 41st Millennium. Sent to the loyal world of Solace on the edge of the Calixis Sector, the troopers are here to aid in training replacement forces for their regiment. While live-fire exercises and the irritation of dealing with new recruits cause some friction, Solace is still far more pleasant than any of the regiment’s past deployments in the Calixis Sector.
+As the adventure opens, the Player Characters have little reason to suspect any significant danger (the players themselves, of course, will likely be on their guard for this very reason). Their current deployment is a chore, but it is not a terribly onerous one by the standards of the 41st Millennium. Sent to the loyal world of Solace on the edge of the Calixis Sector, the troopers are here to aid in training replacement forces for their regiment. While live-fire exercises and the irritation of dealing with new recruits cause some friction, Solace is still far more pleasant than any of the regiment’s past deployments in the Calixis Sector.
 
 Prior to their arrival, the Player Characters’ company suffered greater than seventy percent casualties in the Spinward Front. The survivors were reassigned to Solace. The healthy soldiers assigned to assist in the integration of the Solace 19th number less than a full platoon. With an unusually high mixture of officers and support personnel, the grouping is hardly what could constitute a typical set of Guardsmen. The chain of command has been disrupted, and squad mates are unlikely to know each other as would normally be expected of a group that had served together in an active front. However, they do have a shared history and a general sense of shared camaraderie. The Cadian 99th has won the right to be proud, for the blood it heroically spilled on the worlds of the Spinward Front and on battlefields older still.
 
@@ -349,9 +349,9 @@ Game Masters should allow this scene to play out for around thirty to forty-five
 
 “Do not view this challenge as a crisis. Consider it an opportunity to demonstrate your faith in the Emperor!”
 
-–Lord Commissar Salieri T
+–Lord Commissar Salieri
 
-his scene should begin with an extremely sharp transition from the prior scene. In fact, it may even be appropriate to make it part way through a combat round, perhaps even by stopping midsentence in a description. The transition is intended to be extraordinarily abrupt, taking the players by surprise in much the same way that it shocks the Player Characters.
+This scene should begin with an extremely sharp transition from the prior scene. In fact, it may even be appropriate to make it part way through a combat round, perhaps even by stopping midsentence in a description. The transition is intended to be extraordinarily abrupt, taking the players by surprise in much the same way that it shocks the Player Characters.
 
 Signal the transition with an abrupt and sharp noise. This could come from dropping a stack of books on the table (make sure it’s stable first) or other appropriate punctuation. Shaking the table or even just making an ominous, unexpected rumbling noise could also work. The goal is to turn every head toward the Game Master. Immediately launch into the following text, reading or paraphrasing as appropriate:
 
@@ -381,9 +381,9 @@ If the Player Characters show little initiative or are more focused on their own
 
 “Perimeter patrol might be boring, but if you’ve got any sense at all, you pray to the Emperor that it stays that way.”
 
-–Trooper Akto Vern A
+–Trooper Akto Vern
 
-fter beginning to rally their company and some of the recruits back into a functional unit, this encounter challenges the Guardsmen to actually exploit their training. The planetary commanders as well as their own officers begin working with the unit to try to exploit its abilities, given the current disaster. At the same time, a swarm of heretics and mutants emerge from the depths of the hive. Their goal is to exploit this disaster for their own purposes. The Player Characters are not the primary targets of this group, but they can ill afford to ignore one another. Some of their already thinly stretched resources must be used to divert catastrophe. As this scene begins, Game Masters should read aloud or paraphrase the following:
+After beginning to rally their company and some of the recruits back into a functional unit, this encounter challenges the Guardsmen to actually exploit their training. The planetary commanders as well as their own officers begin working with the unit to try to exploit its abilities, given the current disaster. At the same time, a swarm of heretics and mutants emerge from the depths of the hive. Their goal is to exploit this disaster for their own purposes. The Player Characters are not the primary targets of this group, but they can ill afford to ignore one another. Some of their already thinly stretched resources must be used to divert catastrophe. As this scene begins, Game Masters should read aloud or paraphrase the following:
 
 After what seems like hours of desperation and static, the vox suddenly springs to life. Colonel Arkat’s crisp, unyielding voice cuts through the static: “As you have no doubt noticed, we have entered a crisis situation. Intelligence reports say that a large object fell from orbit and struck the hive, inflicting considerable damage upon its structure. A riot has begun within the hive, but local authorities say that it is surely nothing but panicking scum from the underhive. I am not willing to assume as much. We may well be the only functioning military force on this planet, and the Emperor has called us to defend this world as we have countless others. Your orders are to quickly establish a secure perimeter and maintain security within the city. Notify your unit leaders if you encounter anything out of the ordinary. Be vigilant, and let the Emperor guide your way. We shall show Solace how Cadia faces the enemies of humanity.”
 
@@ -413,9 +413,9 @@ The swarm facing the characters is not the sole opposition. In fact, other membe
 
 “Get in there and crush them! I don’t care if you fear these abominations—you should fear me far more!”
 
-–Commissar Connya Rhaegg T
+–Commissar Connya Rhaegg
 
-he Guardsmen have already encountered a disastrous situation, but things are about to become significantly worse. Their residence has been shattered and they have fallen under assault. Their next command requires them to perform actions that are of inhuman difficulty. If Hive Solace is to have any slim hope of survival, their company— without any outside support—must strike deep into enemy territory and repair a complex piece of technology that is in danger of meltdown. Begin this scene by reading or paraphrasing the following aloud:
+The Guardsmen have already encountered a disastrous situation, but things are about to become significantly worse. Their residence has been shattered and they have fallen under assault. Their next command requires them to perform actions that are of inhuman difficulty. If Hive Solace is to have any slim hope of survival, their company— without any outside support—must strike deep into enemy territory and repair a complex piece of technology that is in danger of meltdown. Begin this scene by reading or paraphrasing the following aloud:
 
 You can still hear the awkward gait and the inhuman moaning of the mutants echoing through the walls when the vox springs to life once more. The voice of Colonel Arkat once again cuts across the vox. “Squad Epsilon, D Platoon. Are you still alive? Report.”
 
@@ -451,9 +451,9 @@ The Player Characters might well perish in their heroic assault on the reactor; 
 
 “Survival is its own reward. I’ve met people who disagreed, but they’re all dead these days.”
 
-–Gavit Sharpeye, Ratling Sniper T
+–Gavit Sharpeye, Ratling Sniper
 
-he adventure is intended to conclude after the characters shut down the plasma engines (or die trying). If they somehow manage to shut down the engines successfully and there is time remaining, Game Masters might choose to play through their escape from the shattered cruiser. This is entirely at their discretion, and could involve evacuating through a life pod, sliding out a torpedo tube, finding a working airlock, or even fighting back to Hive Solace and possibly using the Chimera (if they retrieved it) to escape. In any case, it is certain to involve more encounters with Tyranids.
+The adventure is intended to conclude after the characters shut down the plasma engines (or die trying). If they somehow manage to shut down the engines successfully and there is time remaining, Game Masters might choose to play through their escape from the shattered cruiser. This is entirely at their discretion, and could involve evacuating through a life pod, sliding out a torpedo tube, finding a working airlock, or even fighting back to Hive Solace and possibly using the Chimera (if they retrieved it) to escape. In any case, it is certain to involve more encounters with Tyranids.
 
 When all is concluded, proceed to Rewards for any surviving characters.
 
@@ -501,9 +501,9 @@ If the PCs manage to save Solace, they are honoured by Colonel Arkat with an hei
 
 “When you’re on a voidship, watch the ceilings. Always watch the ceilings. They’ll come from the ceilings. Keep your eyes on the floors, too. The walls aren’t safe, either.”
 
-–Private Mercito Grant T
+–Private Mercito Grant
 
-he following characters play a significant role in this scenario, but are not present in the Only War Core Rulebook. Note that Tyranids are extremely deadly when pitted against the soldiers of the Imperial Guard, and the Game Master should use his best judgement when deploying them against his Player Characters.
+The following characters play a significant role in this scenario, but are not present in the Only War Core Rulebook. Note that Tyranids are extremely deadly when pitted against the soldiers of the Imperial Guard, and the Game Master should use his best judgement when deploying them against his Player Characters.
 
 ## TERMAGANT
 

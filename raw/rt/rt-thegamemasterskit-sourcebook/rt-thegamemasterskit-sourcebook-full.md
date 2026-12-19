@@ -135,9 +135,9 @@ The adventure concludes with the rise of the Whisperers and the awakening of the
 
 “Never argue with a Nova Cannon.”
 
-–Ursa Fel, Lord-Captain of the Broken Promise T
+–Ursa Fel, Lord-Captain of the Broken Promise
 
-he adventure begins with the Explorers encountering Captain Keel and the Hand of Redemption, either near a system or station or in deep space between transitions into the warp. As written, the adventure assumes that this encounter will take place somewhere on the edge of Winterscale’s Realm in the Expanse, perhaps whilst the Explorers are on their way to or from Footfall. The GM should feel free to place this encounter wherever he chooses to best suit his campaign, as its exact location and the location of the system where the core of the scenario takes place are not vital to the plot. One suggestion is to place Svard on the trailing side of Foulstone (see the map on pages 338-339 of the ROGUE TRADER Rulebook).
+The adventure begins with the Explorers encountering Captain Keel and the Hand of Redemption, either near a system or station or in deep space between transitions into the warp. As written, the adventure assumes that this encounter will take place somewhere on the edge of Winterscale’s Realm in the Expanse, perhaps whilst the Explorers are on their way to or from Footfall. The GM should feel free to place this encounter wherever he chooses to best suit his campaign, as its exact location and the location of the system where the core of the scenario takes place are not vital to the plot. One suggestion is to place Svard on the trailing side of Foulstone (see the map on pages 338-339 of the ROGUE TRADER Rulebook).
 
 Read or paraphrase the following:
 
@@ -381,9 +381,9 @@ The chaos of the storm means that the penalties for firing at long range for any
 
 <!-- page 14 -->
 
-## Dgacd: TYe :Te >oon T
+## Dgacd: TYe :Te >oon
 
-he namesake of the system, and the gas giant’s largest moon, Svard is the primary settlement within the system. From here, the Crystal Council (so named for the ice hive from which they rule) commandst he rest of the moons and maintains a tenuous tie to the Imperium. It is a cold and inhospitable place where survival on the surface is practically impossible, the moon’s thin atmosphere trapping precious little heat. As a result, the original settlers built vast domes of snow and ice, creating entire cities sheltered from the harsh elements. Over time, these domes grew until they became frozen hives clustered across the moon’s surface like icy stalagmites. With a population in the millions, Svard was once hugely prosperous, reaping the resources of the other moons and the fuel rich liquids of the gas giant below. Ruled over by the Crystal Council and protected by thousands of well trained and equipped PDF troopers, Svard was a picture of thriving Imperial power.
+The namesake of the system, and the gas giant’s largest moon, Svard is the primary settlement within the system. From here, the Crystal Council (so named for the ice hive from which they rule) commandst he rest of the moons and maintains a tenuous tie to the Imperium. It is a cold and inhospitable place where survival on the surface is practically impossible, the moon’s thin atmosphere trapping precious little heat. As a result, the original settlers built vast domes of snow and ice, creating entire cities sheltered from the harsh elements. Over time, these domes grew until they became frozen hives clustered across the moon’s surface like icy stalagmites. With a population in the millions, Svard was once hugely prosperous, reaping the resources of the other moons and the fuel rich liquids of the gas giant below. Ruled over by the Crystal Council and protected by thousands of well trained and equipped PDF troopers, Svard was a picture of thriving Imperial power.
 
 Now, however, the rise of the Whisperers and their crippling effect on the population’s morale and infrastructure has dealt
 
@@ -725,9 +725,9 @@ If the Explorers have defeated the Whisperer and reclaimed Svard, then they have
 
 <!-- page 26 -->
 
-## DYips oW tYe Dgacd Djstem T
+## DYips oW tYe Dgacd Djstem
 
-he following are some of the starshipsc ommonly found in the Svard System, belonging to the Crystal Council, the Imperium, the Whisperers, and the Yu’vath.
+The following are some of the starshipsc ommonly found in the Svard System, belonging to the Crystal Council, the Imperium, the Whisperers, and the Yu’vath.
 
 #### THE HAND OF RE DEMPTION
 
@@ -825,9 +825,9 @@ Warp Munitions: Whenever these weapon’s hits are blocked by void shields, roll
 
 “I’ve seen things you wouldn’t believe. Worlds of pure energy alight against the blackness of space, creatures so alien that they would break your mind to look upon them, and riches so grand as to turn even the most pious of men mad with greed.”
 
-–Helix Gnaris, sole survivor of the Divine Truth T
+–Helix Gnaris, sole survivor of the Divine Truth
 
-he Imperium is a vast and diverse place, filled with almost anything that can be imagined. It is this epic stage upon which a Rogue Trader treads, traversing the void in search of wealth, power and the unknown. It is the Game Master’s role to shape and populate this vast universe for his players to explore. Presented in this section are a number of tables and charts designed to aid the GM in fleshing out the void.
+The Imperium is a vast and diverse place, filled with almost anything that can be imagined. It is this epic stage upon which a Rogue Trader treads, traversing the void in search of wealth, power and the unknown. It is the Game Master’s role to shape and populate this vast universe for his players to explore. Presented in this section are a number of tables and charts designed to aid the GM in fleshing out the void.
 
 ## STAR SYSTEM GENERATION
 

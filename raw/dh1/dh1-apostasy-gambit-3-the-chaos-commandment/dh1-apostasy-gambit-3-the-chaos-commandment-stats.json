@@ -1,7 +1,7 @@
 {
  "slug": "dh1-apostasy-gambit-3-the-chaos-commandment",
  "pages": 72,
- "chars": 306159,
+ "chars": 306151,
  "avg_chars": 4252,
  "empty_pages": [
   1,
@@ -14,9 +14,10 @@
  "rotated_dropped": 1100,
  "table_dropped": 0,
  "running_dropped": 65,
+ "drop_caps": 8,
  "tables_rendered": 0,
  "lig_joins": 3,
  "dup_ratio": 0.0071,
- "seconds": 3.6,
+ "seconds": 3.5,
  "error": null
 }

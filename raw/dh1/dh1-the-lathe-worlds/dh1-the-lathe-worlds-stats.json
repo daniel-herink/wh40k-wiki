@@ -12,9 +12,10 @@
  "rotated_dropped": 3652,
  "table_dropped": 2353,
  "running_dropped": 0,
+ "drop_caps": 0,
  "tables_rendered": 11,
  "lig_joins": 0,
  "dup_ratio": 0.2586,
- "seconds": 14.1,
+ "seconds": 13.6,
  "error": null
 }

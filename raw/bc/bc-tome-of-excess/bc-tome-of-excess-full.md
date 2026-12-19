@@ -157,9 +157,9 @@ Introduction
 
 “You believe there are limits to existence. My god shows me otherwise, and in his service I have known realms where indescribable pleasure and pain become as one. Come, let me show you...”
 
-–Lascivoux the Devourer, Sensati Extremis of the Barbed League A
+–Lascivoux the Devourer, Sensati Extremis of the Barbed League
 
-ll beings require sensation to know their surroundings, but the truly aware realise that life without sensation is worse than death. For those who exist for sensation, the normal limits of life become meaningless in the pursuit of greater and greater stimuli. The caress of silk becomes an obsession with touch, such that the slightest whisper of dust motes is a ganglionic symphony. Appreciation of fine amasec leads from one savoury morsel to another, and on to quests for unspeakable gastronomic appetites requiring entire populations to provide the rendered ingredients. Slowly an ear for a well-tuned violone is no longer enough, and as devotion to auditory experiences grows then only harmonics that shatter reality can suffice. As excesses are breached, nothing can sate these heavier appetites for long, however, and soon nothing exists except the quest for further sensation. Lives such as these are bound, either knowingly or unknowingly, in the service of the Chaos God Slaanesh.
+All beings require sensation to know their surroundings, but the truly aware realise that life without sensation is worse than death. For those who exist for sensation, the normal limits of life become meaningless in the pursuit of greater and greater stimuli. The caress of silk becomes an obsession with touch, such that the slightest whisper of dust motes is a ganglionic symphony. Appreciation of fine amasec leads from one savoury morsel to another, and on to quests for unspeakable gastronomic appetites requiring entire populations to provide the rendered ingredients. Slowly an ear for a well-tuned violone is no longer enough, and as devotion to auditory experiences grows then only harmonics that shatter reality can suffice. As excesses are breached, nothing can sate these heavier appetites for long, however, and soon nothing exists except the quest for further sensation. Lives such as these are bound, either knowingly or unknowingly, in the service of the Chaos God Slaanesh.
 
 Slaanesh is the personification of excess. In his name, hosts degrade entire worlds with unspeakable rites and warlords seduce systems with honeyed promises of unimaginable essences. His own appearance is beyond limits, existing as both male and female, always the epitome of impossible beauty and desire no matter who gazes upon his form. His followers exist only to seek out new perfections of sensation, and to make themselves perfect to better achieve such sensations. The more perfect the artist, the better he can fully admire unnatural colours that cause eyes to boil and shrivel. Only the finest of assassins can appreciate the tortured gasps of a betrayed noble as the knife slowly twists. None but a devoted master of the blade knows the bliss as flesh slices apart under his exquisite riposte. All these and more are mere steps along a path that requires more and more with each sensory attainment. To know ultimates is to realise there are no ultimates, only increasing tiers of perception and the search of perfection to fully appreciate them. Their frantic journeys can have no end except for that which lays waiting them within the Warp: Slaanesh.
 
@@ -207,15 +207,15 @@ The Birth of Sublime Torment • The Path of Temptation • Servants of Sensatio
 
 –Translated Eldar glyphs found amidst the ruins of the
 
-Shrine of Celestial Grandeur E
+Shrine of Celestial Grandeur
 
-xistence for most beings across the galaxy is harsh and merciless. Each hopeless day is dominated by others seeking power, conquest, or mere survival. There is another world, though, beyond the grasp of most mortals. It is the Realm of Chaos, and the foul gods who rule it have plans for the mortals upon whom they cast their acquisitive gazes. Such inhuman plans far outreach those of the smallminded warlords and emperors of the mortal world. For Slaanesh, those plans are filled with temptation, obsession, and delight—all in glorious excess.
+Existence for most beings across the galaxy is harsh and merciless. Each hopeless day is dominated by others seeking power, conquest, or mere survival. There is another world, though, beyond the grasp of most mortals. It is the Realm of Chaos, and the foul gods who rule it have plans for the mortals upon whom they cast their acquisitive gazes. Such inhuman plans far outreach those of the smallminded warlords and emperors of the mortal world. For Slaanesh, those plans are filled with temptation, obsession, and delight—all in glorious excess.
 
 ## The Birth of Sublime
 
-## Torment I
+## Torment
 
-t is said that a civilisation creates its gods in the image of its people. Often these gods are nothing more than inventions of the mind, more placeholders for ideas than actual beings of power and influence. This cannot be said of the Dark Gods of Chaos. As horrifying as they are powerful, the Ruinous Powers are real, a truth made apparent thousands of times each day as their actions manifest in the material world.
+It is said that a civilisation creates its gods in the image of its people. Often these gods are nothing more than inventions of the mind, more placeholders for ideas than actual beings of power and influence. This cannot be said of the Dark Gods of Chaos. As horrifying as they are powerful, the Ruinous Powers are real, a truth made apparent thousands of times each day as their actions manifest in the material world.
 
 These monstrous gods reside in an ever-changing realm of pure Warp energy, where time, distance, and scale have no meaning. It is a place where the whims of gods along with the dreams and nightmares of mortals run together and bring form to the formless. From raw Chaos, creations otherwise unimaginable are routinely given substance. Entire worlds coalesce in an instant. Formless desires that once inhabited only the subconscious of a shattered mind spring into being and consume the body and soul of the broken mortal whose tormented visions gave them life. Then, just as quickly, these worlds and beings dissolve back into the swirling energies from which they came. For most manifested creations, this is the usual nature of existence in the Realm of Chaos.
 
@@ -245,9 +245,9 @@ The powers of Chaos hold sway over so many not because they represent some esote
 
 “Well of course my people love me. Only the insane would consider otherwise! Accelerate work on the Grand Hall of Statuary, so all may adore me even when I am not with them.”
 
-–Walash Prixetti, Governor of Prixetti VII S
+–Walash Prixetti, Governor of Prixetti VII
 
-laanesh can see his hand at work across the galaxy in countless ways. The joy a parent feels when a child is born, the pride a commodore feels when his fleet executes a cunning battle plan, the stirring of a lover’s heart when in the embrace of a paramour, the heady rush of relief that reminds a soldier how good it feels to be alive after an unexpected skirmish—all of these sensations, on some small level, are pleasing to the Master of Delights. They are not enough. Though the decimation of the Eldar and his pursuit of the remaining few of their race is a source of great joy to Slaanesh, he has much, much grander desires to fulfil.
+Slaanesh can see his hand at work across the galaxy in countless ways. The joy a parent feels when a child is born, the pride a commodore feels when his fleet executes a cunning battle plan, the stirring of a lover’s heart when in the embrace of a paramour, the heady rush of relief that reminds a soldier how good it feels to be alive after an unexpected skirmish—all of these sensations, on some small level, are pleasing to the Master of Delights. They are not enough. Though the decimation of the Eldar and his pursuit of the remaining few of their race is a source of great joy to Slaanesh, he has much, much grander desires to fulfil.
 
 Every breath is an opportunity to take in a new scent. Each glass raised is a chance to savour a new flavour. On every battlefield, each chainsword blow can elicit a never before heard pain-filled scream. From his glittering palace, the Lord of Excess revels in each new sensation discovered. He guides and directs the inhabitants of the galaxy to push ever onwards
 
@@ -263,9 +263,9 @@ Those who choose to serve him emulate him as best as they can, limited as they a
 
 “I prepared to enter his realm, expecting to encounter guardians who would seek to tear into me with talons and fangs. At the least I assumed I would find bastions to bar my progress. I found none. The land before me was open and pristine. Its fields shimmered like gold and its forests bore fruits of sapphires and emeralds. I took a step into this place and instantly knew I was lost just as surely as if I had been impaled on a debtor’s spike.”
 
-–From the heretical tome The Confessions of Cardinal Wogalta T
+–From the heretical tome The Confessions of Cardinal Wogalta
 
-he Ruinous Powers each have their own domains within the Realm of Chaos, wherein they plot the downfall of the mortal world and their rise to power over their brothers. Vast armies protect most of these empires from invasion, for not only do the gods constantly try to gain an upper hand on each other, but sometimes mortals are insane enough to attempt intrusion as well.
+The Ruinous Powers each have their own domains within the Realm of Chaos, wherein they plot the downfall of the mortal world and their rise to power over their brothers. Vast armies protect most of these empires from invasion, for not only do the gods constantly try to gain an upper hand on each other, but sometimes mortals are insane enough to attempt intrusion as well.
 
 Slaanesh is unique among his brother-gods. He does not try to keep others out. He invites them in. Through a series of tests, he defends his gleaming palace against assault. Tales such as that of the Heretic Cardinal describe this Palace of Pleasure as sitting at the centre of the Pain Master’s empire, surrounded by six other domains arranged in concentric rings. Each ring holds different temptations for those who wander through it, imploring them to succumb to the pleasures it offers.
 
@@ -363,9 +363,9 @@ It may be that the only inhabitant of the Palace of Pleasure is Slaanesh himself
 
 “Can we play with him, master? He seems so unhappy. Let us help him smile. Please? Or at least let us carve one on his face when he stops screaming.”
 
-–Azeila, Alluress of Slaanesh T
+–Azeila, Alluress of Slaanesh
 
-he Master of Excess is a young god, though concepts such as age or duration are difficult to apply to a being who exists outside of linear time. Still, this youth has not impeded his efforts to swell the ranks of his mortal followers and daemonic minions, nor has it limited the numbers who have given themselves over to him completely. The forbidden experiences he offers and the secret desires he grants permission to explore have an appeal that countless billions find irresistible. Mortal followers can never become one with Slaanesh in the same way his Daemons can, still they throw themselves into his arms as willing servants, jealously seeking that which Daemons come by naturally—perfect unity. The eddies of the Warp and the winds that blow across the planets of realspace carry the dark promises of debased joy from the glistening lips of the Lord of Delight to the quivering ears of those all too eager to listen and obey. Repressed mortal souls and enthusiastically lusty Daemons alike hear his perfect voice and yearn to serve him, embracing both pain and pleasure out of the desire to be bound to the service of Slaanesh, and at the same time revel in a freedom previously unknown.
+The Master of Excess is a young god, though concepts such as age or duration are difficult to apply to a being who exists outside of linear time. Still, this youth has not impeded his efforts to swell the ranks of his mortal followers and daemonic minions, nor has it limited the numbers who have given themselves over to him completely. The forbidden experiences he offers and the secret desires he grants permission to explore have an appeal that countless billions find irresistible. Mortal followers can never become one with Slaanesh in the same way his Daemons can, still they throw themselves into his arms as willing servants, jealously seeking that which Daemons come by naturally—perfect unity. The eddies of the Warp and the winds that blow across the planets of realspace carry the dark promises of debased joy from the glistening lips of the Lord of Delight to the quivering ears of those all too eager to listen and obey. Repressed mortal souls and enthusiastically lusty Daemons alike hear his perfect voice and yearn to serve him, embracing both pain and pleasure out of the desire to be bound to the service of Slaanesh, and at the same time revel in a freedom previously unknown.
 
 s were vox recording The following scene. the crime uncovered at are of confirms they Voiceprint destroyed esident of the Kellum Lim, r
 
@@ -507,9 +507,9 @@ tlings of 4: I have it. The ra Entry D243, H17.3 tion from . They kept the infor
 
 –Gilliax Soundwarden, Warpsmith
 
-to the Emperor’s Children M
+to the Emperor’s Children
 
-any of the factions of the Adeptus Ministorum and Adeptus Terra embody restraint and denial of base enjoyments. Knowing that the easiest path to corruption for most Imperial citizens is freedom, they impose harsh rules and ultimately a harsher existence on their people within the Imperium. For the greater good and the defence of all the Emperor has created, they dictate that each moment of a citizen’s waking life be filled with labour, prayer, and punishment. They believe that a mind left to reflect on anything else is liable to wander toward selfish thoughts and desires. To guard against the influence of the Ruinous Powers, this cannot be allowed. There is a risk in this approach to order, for from it Chaos is easily born. The merciless attentions of Adepts, the harsh laws of planetary governors, and other agents of Imperial laws have turned many who would otherwise never have embraced Slaanesh. A mind overwhelmed with hardship and unrelenting burden has no time for thoughts of sin, but when a moment does come, fleeting though it may be, it stands out against the darkness of life as a burning candle of possibility. For many who stray, sin is not an act undertaken for the sake of rebelliousness, but rather as a way to find relief—relief from constant struggle, relief from dogmatic rules, relief from restraint. It is this relief that Slaanesh offers in over-generous amounts.
+Many of the factions of the Adeptus Ministorum and Adeptus Terra embody restraint and denial of base enjoyments. Knowing that the easiest path to corruption for most Imperial citizens is freedom, they impose harsh rules and ultimately a harsher existence on their people within the Imperium. For the greater good and the defence of all the Emperor has created, they dictate that each moment of a citizen’s waking life be filled with labour, prayer, and punishment. They believe that a mind left to reflect on anything else is liable to wander toward selfish thoughts and desires. To guard against the influence of the Ruinous Powers, this cannot be allowed. There is a risk in this approach to order, for from it Chaos is easily born. The merciless attentions of Adepts, the harsh laws of planetary governors, and other agents of Imperial laws have turned many who would otherwise never have embraced Slaanesh. A mind overwhelmed with hardship and unrelenting burden has no time for thoughts of sin, but when a moment does come, fleeting though it may be, it stands out against the darkness of life as a burning candle of possibility. For many who stray, sin is not an act undertaken for the sake of rebelliousness, but rather as a way to find relief—relief from constant struggle, relief from dogmatic rules, relief from restraint. It is this relief that Slaanesh offers in over-generous amounts.
 
 It is not just the downtrodden people of the Imperium who feel the crush of hardship in a bleak and foreboding galaxy. War is a constant presence across the stars. Limitless numbers of beings compete for limited resources, creating conflict and strife everywhere. There are even men who exist on the fringes of Imperial rule for whom life is little better than if they were fully under its yoke. The harshness of life in the Imperial centre is overwhelming, but it does at least offer a modicum of safety compared to frontier existence. Life is hard and cruel everywhere in the galaxy, and any chance to feel some comfort is very difficult to resist, a fact the Dark Prince exploits to his advantage at every opportunity. A bit of kindness, a moment of joy, is often all it takes to set a soul on the path of damnation.
 
@@ -571,9 +571,9 @@ One day this uneasy brotherhood may break. Should it happen, it is likely the in
 
 –Delorial Eum of the Emperor’s Children, prior to the
 
-Unspeakable Acts at the Shrine of Saint Killian P
+Unspeakable Acts at the Shrine of Saint Killian
 
-erfection is normally an impossible goal to achieve. Life is finite, and there is only so much that can be done through its course. Time pushes ever onward, stealing opportunities and exchanging them for failures and regrets. This is the truth of existence for all creatures in the mortal realm. There are, however, places where the rules that govern reality are suspended, where time can be slowed, stopped, or even reversed. Warp storms such as the Eye of Terror and the Screaming Vortex are such places. Within these treacherous domains, the ancient veterans of the Long War experience time differently than those who fear to enter. Time is theirs to do with as they please. They can spend it honing their skills, plotting vengeance, and practicing their deadly arts—and as it is said, practice makes perfect.
+Perfection is normally an impossible goal to achieve. Life is finite, and there is only so much that can be done through its course. Time pushes ever onward, stealing opportunities and exchanging them for failures and regrets. This is the truth of existence for all creatures in the mortal realm. There are, however, places where the rules that govern reality are suspended, where time can be slowed, stopped, or even reversed. Warp storms such as the Eye of Terror and the Screaming Vortex are such places. Within these treacherous domains, the ancient veterans of the Long War experience time differently than those who fear to enter. Time is theirs to do with as they please. They can spend it honing their skills, plotting vengeance, and practicing their deadly arts—and as it is said, practice makes perfect.
 
 The Emperor’s Children and other Space Marines whom the Dark Prince released from the shackles of Imperial dogma have had thousands of years to revel in their freedom. Like all the warriors who fought the Emperor’s tyranny, these Chaos Space Marines have a burning hatred of the Emperor and his simple minions smouldering within them. Unlike those others, they have found pleasure in the intensity of this hatred, and this has shown them the value of an existence in the borders between realspace and the Realm of Chaos. There they are free to linger over an emotion, to savour the sensations of the passions they feel. They can expose themselves to delightful torments, immerse themselves in debauched distractions, and experiment with new and gratifying ways to pursue their desire for revenge. Let Khorne be content with simply killing, or Tzeentch with his black schemes. A warrior of Slaanesh has much more interesting things to do to his enemies than merely ending their lives, and within the timeless realms he and his subjects can experience and experiment with them all.
 
@@ -605,9 +605,9 @@ of Chaos • New Player Archetypes • Excessive Armoury • Living Mounts • E
 
 –Guild Trader Horvats deGarce, shortly before the
 
-Inversion of Hive Crucious O
+Inversion of Hive Crucious
 
-fall the corrupting influences of the Chaos Gods, few are more insidious than the subtle whispers of Slaanesh. The Prince of Pleasure entices countless mortals into his service with promises of endless indulgence and lavish excess, perverting the hidden cravings of even the most influential and pious of the Emperor’s servants. However, obsessive desires and unquenchable thirsts are just as intoxicating to the poor and the downtrodden as to the bored and the powerful.
+Of all the corrupting influences of the Chaos Gods, few are more insidious than the subtle whispers of Slaanesh. The Prince of Pleasure entices countless mortals into his service with promises of endless indulgence and lavish excess, perverting the hidden cravings of even the most influential and pious of the Emperor’s servants. However, obsessive desires and unquenchable thirsts are just as intoxicating to the poor and the downtrodden as to the bored and the powerful.
 
 The path of excess might begin simply as a longing for luxury, a desire to eat more appetising foods, or merely to spend one’s days lazing in the shade. From these lowly beginnings, the tendrils of Slaanesh’s power slowly and irrevocably worm their way into the hearts and minds of his potential servants, exposing their deepest and darkest desires for him to exploit and corrupt. All too quickly a faithful retainer’s craving for the tender sweetmeats and delicacies of his master’s table can rapidly consume him until he can think of nothing else. Finally, as the corruption of Slaanesh fully takes hold, the miserable wretch goes to any lengths to satiate his unbearable cravings, even sacrificing his former master to slake his unnatural hunger. As with all of Slaanesh’s temptations, each new indulgence exceeds the one before it in breadth and severity, while the sensations and experiences once savoured quickly pale in comparison.
 
@@ -633,9 +633,9 @@ The Chaos Space Marine veterans introduced in this chapter are roughly equivalen
 
 “Your whimpering pleas are pathetic. My ears have known songs that have made the air weep sweet blood, such was the bliss. Clearly you need greater encouragement to improve your voice.”
 
-–Draknus Fellbane, Anointed of the Majestic Host T
+–Draknus Fellbane, Anointed of the Majestic Host
 
-housands of years ago, the mighty armies of the Emperor of Mankind embarked on a Great Crusade to unite the galaxy in an unprecedented surge of exploration and conquest. This was a time of great discovery and enlightenment, when legendary heroes strode the battlefields of old and vast swathes of space fell before the Emperor’s might.
+Thousands of years ago, the mighty armies of the Emperor of Mankind embarked on a Great Crusade to unite the galaxy in an unprecedented surge of exploration and conquest. This was a time of great discovery and enlightenment, when legendary heroes strode the battlefields of old and vast swathes of space fell before the Emperor’s might.
 
 Yet, there were other forces at work in the galaxy, powerful beings that tempted the hearts and minds of the Emperor’s servants and thus began to slowly spread their corruption throughout his armies. Even Horus—greatest among the Emperor’s generals—heeded the promises of these Dark Gods and led half the Space Marine Legions against their Emperor in a terrible and bloody civil war. Two of these Legions have since fallen far from the glorious ideals they once embodied, and now their members seek only to further their devious designs. These are the Emperor’s Children and the Word Bearers, Traitor Legions whose names are synonymous with vile desecration and devotion to their malevolent patrons.
 
@@ -719,9 +719,9 @@ As the Cardinal brought his sermon to a close, the great wooden doors slammed sh
 
 “Slaughter them all! Let the air ring with the snapping of bone and the squeals of the dying!”
 
-–Carmine, Auditorix of the Emperor’s Children T
+–Carmine, Auditorix of the Emperor’s Children
 
-he Emperor’s Children are perhaps the most depraved of the Traitor Legions to venture into the Screaming Vortex. Many journey to this turbulent realm to sample firsthand the unique worlds and vile delights of its denizens, while others harbour unspeakably cruel designs for those wayward souls who fail to escape them. These deranged warriors undertake such despicable pursuits with complete disregard for the Vortex’s many dangers and eagerly brave all manner of foes in their unending quest for excessive indulgence.
+The Emperor’s Children are perhaps the most depraved of the Traitor Legions to venture into the Screaming Vortex. Many journey to this turbulent realm to sample firsthand the unique worlds and vile delights of its denizens, while others harbour unspeakably cruel designs for those wayward souls who fail to escape them. These deranged warriors undertake such despicable pursuits with complete disregard for the Vortex’s many dangers and eagerly brave all manner of foes in their unending quest for excessive indulgence.
 
 Though small groups of Emperor’s Children are not uncommon when it suits their purposes, lone members of this abhorrent Legion are generally the norm. The most common of these are Noise Marines, whose insane yearning for the deafening clamour of battle leads the slightly saner denizens of the Vortex to avoid dealings with them if at all possible. Chaos Space Marines from other Legions have also attuned themselves to similar auditory excesses, equally as devout in their pursuit of Slaanesh’s gift of song and equally as deadly. Often such encounters end violently or—if the victim is particularly unlucky—the Noise Marine might instead take the miserable wretch alive. The destructive power of these fallen Space Marines cannot be denied, and many deem the benefits of harbouring them well worth the risks.
 
@@ -769,9 +769,9 @@ Choir of Aberrance: These cruel Noise Marines demand tribute in the form of slav
 
 “From the fires of betrayal. Unto the blood of revenge. We bring the word of Lorgar, the Bearer of the Word.”
 
-–Excerpt from the 341st Book of the Epistles of Lorgar I
+–Excerpt from the 341st Book of the Epistles of Lorgar
 
-t is only natural that a den of potent heresy and sorcery such as the Screaming Vortex would attract the likes of a Dark Apostle. These treacherous warriors of Chaos stop at nothing to spread their terrible faith, and the Vortex often serves as either a worthy place to gather converts or a pilgrimage on their path of worship. Many journey to all the worlds within the realm, observing the numerous manifestations of Chaos among its foul inhabitants and recruiting those whom they deem most useful for their cause. Consequently, many powerful Warlords seek out these influential champions, drawn from the Word Bearers and other Chaos Space Marine Legions, for both the many blessings they convey and the legions of fanatical followers who hang on their every word.
+It is only natural that a den of potent heresy and sorcery such as the Screaming Vortex would attract the likes of a Dark Apostle. These treacherous warriors of Chaos stop at nothing to spread their terrible faith, and the Vortex often serves as either a worthy place to gather converts or a pilgrimage on their path of worship. Many journey to all the worlds within the realm, observing the numerous manifestations of Chaos among its foul inhabitants and recruiting those whom they deem most useful for their cause. Consequently, many powerful Warlords seek out these influential champions, drawn from the Word Bearers and other Chaos Space Marine Legions, for both the many blessings they convey and the legions of fanatical followers who hang on their every word.
 
 #### Playing a Dark Apostle
 
@@ -821,9 +821,9 @@ Malefic Consul: Knowledge is power to the servants of Chaos, and a Malefic Consu
 
 “Bring us about! Their death is a delight to be relished, and I intend to whet my thirst before the hour is done.”
 
-–Gorman the Thirsting, Dread Pirate of the Ravenous Throng P
+–Gorman the Thirsting, Dread Pirate of the Ravenous Throng
 
-irate Princes hail from the treacherous Ragged Helix, a vast chain of asteroids that lies at the bleeding edge of the Inner Ring of the Screaming Vortex. These asteroids vary radically in size and population, and many host mighty fortresses or harbour enormous pirate fleets and ships of war. It is among these and other hazards that these infamous raiders dwell, and the preposterous tales of their extravagances and recklessness are unmatched.
+Pirate Princes hail from the treacherous Ragged Helix, a vast chain of asteroids that lies at the bleeding edge of the Inner Ring of the Screaming Vortex. These asteroids vary radically in size and population, and many host mighty fortresses or harbour enormous pirate fleets and ships of war. It is among these and other hazards that these infamous raiders dwell, and the preposterous tales of their extravagances and recklessness are unmatched.
 
 These heretics are true masters of their domains and enjoy unparalleled freedom from all save their own dark desires. Sallying forth from decadent fortresses and personal fiefs, the dread ships of these powerful individuals raid and pillage with reckless impunity. Though frequently at odds with the many warlords of the Screaming Vortex, they occasionally ally with such leaders in order to achieve their own ends. However, the capricious whims of these deviant raiders often guarantee that such alliances are fleeting at best.
 
@@ -901,9 +901,9 @@ Lord Vitallias: Many Pirate Princes enjoy dining on delectable delicacies and pa
 
 –Overheard in the Visceral Theatre
 
-of Zazeras the Maleficent M
+of Zazeras the Maleficent
 
-elancholia is a bleak and miserable world within the inner ring of the Screaming Vortex. The wretched occupants of this dismal orb subsist in a state of constant misery and privation, and yet, despite their outward appearance, each secretly burns with desires to rival those of Slaanesh’s most devoted servants. Among the Evoked of the world live the Flesh Shapers, so named for their mysterious power to mould and warp flesh as easily as a potter might shape soft clay. These individuals occasionally escape their dreary existence in the fabled chariot of their god Shornaal and are notoriously reluctant to speak of the reasons for their selection.
+Melancholia is a bleak and miserable world within the inner ring of the Screaming Vortex. The wretched occupants of this dismal orb subsist in a state of constant misery and privation, and yet, despite their outward appearance, each secretly burns with desires to rival those of Slaanesh’s most devoted servants. Among the Evoked of the world live the Flesh Shapers, so named for their mysterious power to mould and warp flesh as easily as a potter might shape soft clay. These individuals occasionally escape their dreary existence in the fabled chariot of their god Shornaal and are notoriously reluctant to speak of the reasons for their selection.
 
 Those who ascend quickly find themselves adrift in a sea of irresistible temptations and unimagined excesses within the realms of the Vortex. Soon, their long-repressed urges and emotions overwhelm them, and the Flesh Shaper begins to indulge in the many cravings long denied him. These devious heretics often find the intoxicating whispers of Slaanesh all too tempting, while their formidable skills make them valued—if rather deranged—assets within the Vortex itself.
 
@@ -953,9 +953,9 @@ Ebullience Lush: The abundant variety of chemical stimulants, hormones, and neur
 
 “Yes, now slice into his arm. Feel how I run along the bone? See how I flense away his flesh? You can taste his fear in the air, can’t you? He’s dropped his sword, so now strike his other arm. It will be equally exquisite, trust me.”
 
-–Deii’Sh’thuhl, the Whispering Blade, to its current master S
+–Deii’Sh’thuhl, the Whispering Blade, to its current master
 
-laanesh weapons are usually more esoteric than the crude implements of the other Chaos Gods, and those that call Slaanesh their patron often revel in the pure extremes of combat. Many of these designs stretch the very laws of nature as they drive both their users and victims towards endless forms of torment that defy description. Slaanesh has a far more insidious side as well, and his followers indulge in all manner of narcotics, poisons and other equally extreme concoctions, each one refined to produce the most acute and piercing sensations.
+Slaanesh weapons are usually more esoteric than the crude implements of the other Chaos Gods, and those that call Slaanesh their patron often revel in the pure extremes of combat. Many of these designs stretch the very laws of nature as they drive both their users and victims towards endless forms of torment that defy description. Slaanesh has a far more insidious side as well, and his followers indulge in all manner of narcotics, poisons and other equally extreme concoctions, each one refined to produce the most acute and piercing sensations.
 
 ## RANGED WEAPONS
 
@@ -1537,9 +1537,9 @@ Movement: 10/20/30/60 Wounds: 12 Armour: Jutting Spines (All 1) Total TB: 3 Skil
 
 “I worship the gods, and by their favour, I am worshipped in turn.”
 
-–Havastien the Beautiful T
+–Havastien the Beautiful
 
-o launch a Black Crusade, Heretics must acquire truly substantial resources, not the least of which are followers. There is a distinction, however, between the masses of faceless soldiers, mercenaries, and servants that a Heretic may amass, and his Minions. Minions, as explained in the Black Crusade Core Rulebook, are close and trusted companions— at least as trusted as any follower of the Dark Gods can allow. The three Minion of Chaos Talents and accompanying rules presented in the Black Crusade Core Rulebook include a variety of options, allowing players to create a staggering array of Minions with varying levels of power. The following pages introduce new options and rules for Minions, granting even greater versatility. These rules also allow for more powerful Minions, the likes of which accompany the truly great Champions of Chaos, and GMs should consider which options are appropriate for their campaign. As always, the GM must give final approval for any Minion.
+To launch a Black Crusade, Heretics must acquire truly substantial resources, not the least of which are followers. There is a distinction, however, between the masses of faceless soldiers, mercenaries, and servants that a Heretic may amass, and his Minions. Minions, as explained in the Black Crusade Core Rulebook, are close and trusted companions— at least as trusted as any follower of the Dark Gods can allow. The three Minion of Chaos Talents and accompanying rules presented in the Black Crusade Core Rulebook include a variety of options, allowing players to create a staggering array of Minions with varying levels of power. The following pages introduce new options and rules for Minions, granting even greater versatility. These rules also allow for more powerful Minions, the likes of which accompany the truly great Champions of Chaos, and GMs should consider which options are appropriate for their campaign. As always, the GM must give final approval for any Minion.
 
 Of all the servants of Chaos, it is perhaps those dedicated to Slaanesh who are most likely to surround themselves with a court of dedicated servants, whether simply to feed the Heretic’s ego, or to aid him in pursuing the debauched pleasures to be found in the Screaming Vortex. As a disciple of the Prince of Excess draws closer to perfection, it is only proper that lesser creatures flock to him, latching themselves to his rising star.
 
@@ -1779,9 +1779,9 @@ Tier: 2 Prerequisite: Any Minion of Chaos Talent, Fellowship 35 Alignment: Unali
 
 “May his eyes see only enemies, may his mind know only fear, and may his soul see nothing but the oblivion of torment that awaits it!”
 
-—Master Vrouk, High-Elicitor of the Fourteen Seals T
+—Master Vrouk, High-Elicitor of the Fourteen Seals
 
-he Rites and Rituals presented in the Black Crusade Core Rulebook give a general overview of how both the GM and players can construct rituals to suit their own needs, the consequences of failure, and a number of example rituals used to summon the more iconic Chaos Daemons.
+The Rites and Rituals presented in the Black Crusade Core Rulebook give a general overview of how both the GM and players can construct rituals to suit their own needs, the consequences of failure, and a number of example rituals used to summon the more iconic Chaos Daemons.
 
 This section contains several examples of Rites and Rituals that can be used for a myriad of dark designs, such as how to summon the dregs of the Warp, how to mould flesh, and a range of new Curses to directly affect the minds, bodies, and souls of those that would stand in Slaanesh’s way. Heretics can also expand Rites and Rituals through Dark Patronage and the use of Sacred Numbers, and use the expanded list of Ritual Modifiers and a simple generator for creating Daemonic True Names to strengthen their profane ceremonies.
 
@@ -2015,9 +2015,9 @@ Social Encounters • Expanded Infamy Rules • Realms Beyond Sensation • Dark
 
 “I find your dishes tedious. My tastes demand more; improve your offerings or find yourself on the menu.”
 
-–Salacion Tal, Epicuriarch of the Purple Graces I
+–Salacion Tal, Epicuriarch of the Purple Graces
 
-t is perhaps not to be unexpected that a region of space so named for the wailing of the damned would attract those devoted to the worship of the God of Sensation. For a true follower of Slaanesh, these screams are, of course, a cacophony of delight, a rapturous symphony of taloned nails along the fragile glass of reality. The Screaming Vortex offers much to those who live only to sate their endless desires, and across its Warp-infested space there are many delights for those ready to appreciate them properly.
+It is perhaps not to be unexpected that a region of space so named for the wailing of the damned would attract those devoted to the worship of the God of Sensation. For a true follower of Slaanesh, these screams are, of course, a cacophony of delight, a rapturous symphony of taloned nails along the fragile glass of reality. The Screaming Vortex offers much to those who live only to sate their endless desires, and across its Warp-infested space there are many delights for those ready to appreciate them properly.
 
 Not only are the delights plentiful, but they are also more exquisite here as well. Sensations within the Vortex feel even more extreme than elsewhere in a galaxy filled with the dross and mundane. Blade edges feel sharper as they run along the flesh, leaving scarlet filaments that almost glow in melancholy darkness. Morsels explode with flavour with each bite that rends flesh from bone. Senses roam beyond the body almost like predatory animals. It is a realm where there are no limits to the extremes of sensation, or so many who follow the Prince of Pleasure believe. In the Screaming Vortex, belief is more crucial than mere facts, especially to those seeking to sate their impossible desires.
 
@@ -2029,9 +2029,9 @@ It also reveals new locations for the Heretics to explore and master. These worl
 
 “Why should I deign to acknowledge you, a former lackey of a shrivelled corpse who comes begging to my master because of some pathetic tantrum? No, you are nothing to me, as insignificant as a raindrop in a storm.”
 
-–Prince Darcentile VI, Paragon of Slaanesh C
+–Prince Darcentile VI, Paragon of Slaanesh
 
-onflict is key in any drama. It is the same for roleplaying games like Black Crusade. Without adversity, Heretics would rampage through any plot the Game Master came up with, making for a sterile and unpleasant experience. Many view conflict as combat—the physical act of fighting and shooting—and in most cases this is true. Conflict, however, can be far more than physical combat. Every interaction, whether it is between the Heretics in the Compact or the many NPCs they encounter, is a potential conflict. In this scenario words, body language, and status are the weapons and can be as devastating as a shell from a bolter.
+Conflict is key in any drama. It is the same for roleplaying games like Black Crusade. Without adversity, Heretics would rampage through any plot the Game Master came up with, making for a sterile and unpleasant experience. Many view conflict as combat—the physical act of fighting and shooting—and in most cases this is true. Conflict, however, can be far more than physical combat. Every interaction, whether it is between the Heretics in the Compact or the many NPCs they encounter, is a potential conflict. In this scenario words, body language, and status are the weapons and can be as devastating as a shell from a bolter.
 
 Those dedicated to the Chaos Gods Slaanesh and Tzeentch excel in these situations, where the goal is not to slay the foe, but to seduce, persuade, deceive, or manipulate the target into performing an even greater deed—whether knowingly or not—in service to the Ruinous Powers.
 
@@ -2323,9 +2323,9 @@ An optional rule when swaying crowds is to allow for hecklers and supporters. To
 
 “They have named suns after me, raised monuments to my greatness on a hundred worlds, carved my sigil into mountain ranges, and the mere mention of my name will start an exodus. And yet, you claim to have not heard of me?”
 
-–Mograior, Dark Apostle of the Word Bearers I
+–Mograior, Dark Apostle of the Word Bearers
 
-nfamy is a vital characteristic in Black Crusade. In the broadest sense, it is a measure of a Heretic’s standing amongst his peers and enemies, and a snapshot of his legendary (or not) status. Abaddon the Despoiler’s Infamy is off the scale, while a hab-worker who has recently fallen from the Emperor’s light certainly does not warrant the attention of the Dark Powers. The Heretics fighting in the Screaming Vortex belong somewhere between these two great extremes.
+Infamy is a vital characteristic in Black Crusade. In the broadest sense, it is a measure of a Heretic’s standing amongst his peers and enemies, and a snapshot of his legendary (or not) status. Abaddon the Despoiler’s Infamy is off the scale, while a hab-worker who has recently fallen from the Emperor’s light certainly does not warrant the attention of the Dark Powers. The Heretics fighting in the Screaming Vortex belong somewhere between these two great extremes.
 
 The following rules introduce additional ways to use Infamy for personal gain, power, and spreading the taint of the Ruinous Powers. This section includes Glorifying Acts, the most depraved and all-consuming dedications to the Chaos Gods. There are also details on using Infamy to seduce others to their cause, as well as offering a wealth of extra services and objects a player can acquire with his Infamy, ensuring a character has all the accoutrements of power expected of an infamous Heretic.
 
@@ -2579,9 +2579,9 @@ Availability: Rare Craftmanship: Best The Heretic has acquired the skull of an I
 
 “It failed to amuse me.”
 
-–Kallow the Tame, after ordering the destruction of Brendine II T
+–Kallow the Tame, after ordering the destruction of Brendine II
 
-hough all of the Ruinous Powers claim the Screaming Vortex as their own personal fiefdom, it is Slaanesh who perhaps can best justify this boast. There are certainly more tales that connect the creation of this twisted realm to that of the Pleasure Lord, and thus probably more who believe them to be true than any of the other origin myths. In this Warp-infested location, belief defines reality, so it is entirely possible that now the origin is tied to the downfall of the decadent and prideful Eldar, no matter what once happened. One day, the rise of other beliefs might change its origin to another tale, which would be as true then as the current one is now. Such is the insane nature of the Screaming Vortex.
+Though all of the Ruinous Powers claim the Screaming Vortex as their own personal fiefdom, it is Slaanesh who perhaps can best justify this boast. There are certainly more tales that connect the creation of this twisted realm to that of the Pleasure Lord, and thus probably more who believe them to be true than any of the other origin myths. In this Warp-infested location, belief defines reality, so it is entirely possible that now the origin is tied to the downfall of the decadent and prideful Eldar, no matter what once happened. One day, the rise of other beliefs might change its origin to another tale, which would be as true then as the current one is now. Such is the insane nature of the Screaming Vortex.
 
 To journey across the Vortex is to see this madness reflected in the excesses and hedonistic pursuits that drive mortals and Daemons alike. Here entire planets are devoted to the pleasures offered through unshackled desires in Slaanesh’s name, either shouted in glorious, ecstatic exclamations or whispered in honeyed, seductive tones. Ships drift across shoals of nebulae like beautiful flowers floating on oiled waters, filled with indolent voyagers entirely consumed with fully assimilating the perfumed breezes wafting in arterial paths across the redolent chambers. Asteroids are hollowed and unhallowed as devotees
 
@@ -3141,9 +3141,9 @@ The vast majority of Dark Eldar found within the Screaming Vortex operate from t
 
 “You have not tasted perversity until you have visited Mammon, and witnessed first hand the glorious, unquestioned faith with which its inhabitants strive to prove their worth… there is no better proof of the Corpse-God’s impotence than these poor wretches, ever-striving in his name, who are driven to live, fight, and die for generations, never to know reward or relief. It truly is exquisite.”
 
-–Belia Dustari, Violatrix of Estaba F
+–Belia Dustari, Violatrix of Estaba
 
-rom orbit, the planet Mammon appears to be a duncoloured, lifeless rock marred with huge, circular scars of craters, some of which stretch across entire continents. This is not due to natural occurrences, but instead the work of its natives. War dominates life on Mammon, and has for as long as living memory within the Screaming Vortex. Ancient wars heated the planet very nearly beyond human endurance, boiling off the oceans, killing most plant-life, and leaving instead a barren desert that stretches from pole to pole and all the way around the girdle of the world. What water remains is polluted beyond use from forge run-offs to become foetid morasses of effluvia and concentrated poisons.
+From orbit, the planet Mammon appears to be a duncoloured, lifeless rock marred with huge, circular scars of craters, some of which stretch across entire continents. This is not due to natural occurrences, but instead the work of its natives. War dominates life on Mammon, and has for as long as living memory within the Screaming Vortex. Ancient wars heated the planet very nearly beyond human endurance, boiling off the oceans, killing most plant-life, and leaving instead a barren desert that stretches from pole to pole and all the way around the girdle of the world. What water remains is polluted beyond use from forge run-offs to become foetid morasses of effluvia and concentrated poisons.
 
 Two factions have battled their way across the planet for thousands upon thousands of years, knowing only warfare and strife, with no interruption to the violence and the acrimony. They are bitter rivals made even more violent and intractable through the iron will of complete righteous indignation and unshakeable faith. For upon the cursed world of Mammon the cruellest of all celestial caprices is being played out in bloody earnest every day.
 
@@ -3831,17 +3831,17 @@ The assorted clientele of the Dionaea can be represented using any of the Hereti
 
 “The only death one should dread is the death of sensation, for with it dies all desire.”
 
-–Verse 6, Chapter 6, The Book of Carpathius A
+–Verse 6, Chapter 6, The Book of Carpathius
 
-t the Edge is a Black Crusade adventure that plunges the Heretics into the court of one of the decadent pirate princes of the Ragged Helix. Those Heretics used to achieving their goals through violence or strategy are likely to find the hedonistic excesses of the court a far greater challenge than they can possibly imagine. In order to progress as champions of Chaos, the Heretics must prove that they are able to master the most extreme of pursuits and not fall prey to the glamours of the Prince of Pleasure. Countless souls are entrapped within the six circles of Slaanesh’s vices, but only those able to master and overcome, instead of resist and escape, those vices are truly worthy of treading the Path to Glory.
+At the Edge is a Black Crusade adventure that plunges the Heretics into the court of one of the decadent pirate princes of the Ragged Helix. Those Heretics used to achieving their goals through violence or strategy are likely to find the hedonistic excesses of the court a far greater challenge than they can possibly imagine. In order to progress as champions of Chaos, the Heretics must prove that they are able to master the most extreme of pursuits and not fall prey to the glamours of the Prince of Pleasure. Countless souls are entrapped within the six circles of Slaanesh’s vices, but only those able to master and overcome, instead of resist and escape, those vices are truly worthy of treading the Path to Glory.
 
 The Heretics have come to the attention of one of the most powerful and degenerate pirate princes of the Ragged Helix—Prince Pseudanor the Liberator. This grand epicure’s self-gifted epithet is doubly applicable, for while he has liberated countless cargoes from the groaning holds of his preys’ star ships, his true passion is the unleashing of excess to the glory of Slaanesh. Pseudanor’s very being compels him to test and challenge others, to liberate them from their own, self-imposed limitations. Most prove too weak to master the Six Delights of Slaanesh and are consumed by their ordeal. Others prove the equal of Pseudanor’s games, and these he must destroy lest they become his rivals. A select few prove such masters of the vices of Slaanesh that Pseudanor recognises them as equals, or perhaps even as superiors. These he ensures regard him as an ally, at least until he finds some way of defeating them and proving that he and he alone is worthy of the favours of the Prince of Chaos.
 
 It is into the court of Pseudanor the Liberator, a court seething with excess and cruel intrigue, that the Heretics are plunged in At the Edge. Should they survive the Liberator’s trials, they can forge a powerful alliance with which to continue their journey along the Path to Glory. Should they fail, then death might seem a deliverance compared to the eternity of servitude that awaits.
 
-## The GM’s Brief T
+## The GM’s Brief
 
-his section of At the Edge provides the Game Master with a summary of the story so far and an overview of the adventure’s plot. Using this information, the GM can provide as much or as little detail as he feels the players need in order to get started, and plunge them straight into the decadence and intrigue.
+This section of At the Edge provides the Game Master with a summary of the story so far and an overview of the adventure’s plot. Using this information, the GM can provide as much or as little detail as he feels the players need in order to get started, and plunge them straight into the decadence and intrigue.
 
 Before reading this section, it is recommended that the Game Master familiarises himself with the Ragged Helix. This setting is introduced in the Black Crusade Core Rulebook and further, more specific details of its locations and the characters that live in them are provided on pages 115-120. At the Edge takes place in the fief of one of the numerous pirate princes of the Ragged Helix, extensive details of which are provided in this chapter.
 
@@ -3919,9 +3919,9 @@ Personal Goal: A Heretic dedicated to Nurgle earns an additional 100 Experience 
 
 ## Part I: Kneel Before
 
-## Pseudanor A
+## Pseudanor
 
-t the beginning of At the Edge, the Heretics arrive at the court of Pseudanor the Liberator and are introduced to some of its inhabitants and hazards. There are several ways in which the Heretics might arrive at the fief of the Liberator and it may or not be important to the Game Master to keep this in mind, especially should the group need to make a hasty exit later on. One way for them to travel there is in a vessel they themselves either own or have chartered, in which case the arrival point might be the Primary Docking Mouth described below. Another way would be to travel from one island to the next using the impossible voidspanning bridges for which the Ragged Helix is well known, crossing into the fief via one of the points shown on the map (see page 143). Of course, given the nature of the Screaming Vortex and the Heretics themselves, other means of arriving at the fief of the Liberator might come into play. Perhaps the Heretics make use of some arcane portal or example of forbidden technology or employ some manner of pact or ritual to transport them from one part of the vortex to the next. In such cases, the Game Master should determine a point on the map and have the Heretics begin there. This could be a busy location and cause numerous guards to come running as soon as the intrusion is detected, or it might be a quiet corner of the fief, calling for the Heretics to travel across several bridges and to allowing them to insinuate themselves in to the pirate hordes should they wish. The choice is left up to the GM and depends very much on the sort of encounter he has in mind.
+At the beginning of At the Edge, the Heretics arrive at the court of Pseudanor the Liberator and are introduced to some of its inhabitants and hazards. There are several ways in which the Heretics might arrive at the fief of the Liberator and it may or not be important to the Game Master to keep this in mind, especially should the group need to make a hasty exit later on. One way for them to travel there is in a vessel they themselves either own or have chartered, in which case the arrival point might be the Primary Docking Mouth described below. Another way would be to travel from one island to the next using the impossible voidspanning bridges for which the Ragged Helix is well known, crossing into the fief via one of the points shown on the map (see page 143). Of course, given the nature of the Screaming Vortex and the Heretics themselves, other means of arriving at the fief of the Liberator might come into play. Perhaps the Heretics make use of some arcane portal or example of forbidden technology or employ some manner of pact or ritual to transport them from one part of the vortex to the next. In such cases, the Game Master should determine a point on the map and have the Heretics begin there. This could be a busy location and cause numerous guards to come running as soon as the intrusion is detected, or it might be a quiet corner of the fief, calling for the Heretics to travel across several bridges and to allowing them to insinuate themselves in to the pirate hordes should they wish. The choice is left up to the GM and depends very much on the sort of encounter he has in mind.
 
 Exactly what occurs upon the Heretics’ arrival at the fief of the Liberator depends on several factors. The most important of these is the type of game the Game Master intends to run. It might be, for example, that the Heretics are greeted with suspicion or disdain. They might be treated as interlopers or invaders and challenged by every pirate they encounter. Alternatively, the followers of the Liberator might be so distracted by their own pursuits that they all but ignore the Heretics, allowing the Player Characters to explore the setting as much or as little as the players and the GM wish. The Heretics, though, must sooner or later find themselves in the Court of the Liberator. This could come about as a direct consequence of an encounter, or the Liberator’s officers learning of the arrival of the Heretics and ordering them brought before their master to account for themselves. Equally, the Heretics might decide to present themselves at the court directly, in which case the action can proceed to the events described in the second part of the adventure as soon as the Game Master is ready.
 
@@ -4059,9 +4059,9 @@ In most instances, Heretics should be allowed to cross the bridges without undue
 
 ## Delights of
 
-## Slaanesh I
+## Slaanesh
 
-n the main part of At the Edge, the Heretics come before the court of Pseudanor the Liberator and must prove themselves in the eyes of the ravenous pirate prince and his followers. The action begins with the Liberator challenging the Heretics to face six trials, each of which will prove them masters of one of the Six Delights of Slaanesh, or see them fall in the attempt.
+In the main part of At the Edge, the Heretics come before the court of Pseudanor the Liberator and must prove themselves in the eyes of the ravenous pirate prince and his followers. The action begins with the Liberator challenging the Heretics to face six trials, each of which will prove them masters of one of the Six Delights of Slaanesh, or see them fall in the attempt.
 
 The exact circumstances leading to the arrival of the Heretics at the court of the Liberator depend on how they came to his fief and whether any of the optional encounters presented earlier were used. Regardless of how and why the Heretics come to the court, when they do, read aloud or paraphrase the following description:
 
@@ -4253,9 +4253,9 @@ The entire court of the Liberator now stands in silence, the courtiers at once s
 
 As an alternative to the mechanics used in the trials presented, the Game Master could allow the Heretics to subvert the Liberator’s court by using the Seduction rules presented on page 73. Instead of competing against a named courtier, the Heretics’ champion must turn the individual using the rules presented. Doing so counts as mastering the sin in question and passing the associated trial.
 
-## Part III: Confrontation! O
+## Part III: Confrontation!
 
-nly when the Heretics have attempted each of the Six Delights of Slaanesh (whether or not they succeed in each), are they ready to submit to the judgement of Pseudanor the Liberator. Should the pirate prince judge the Heretics his equal, he may offer them an alliance, and in so doing greatly bolster their power amongst the warlords of the Screaming Vortex. Should they be revealed as weak and unworthy, they are likely to laughed from his court and from the Ragged Helix, their chances of ever gaining the power they crave set back immeasurably. In truth, the vast majority of those foolish enough to be entrapped by the Liberator’s trials are subject to this grand jest, so few come anywhere near to equally him in damnation. Should they have proved themselves the Liberator’s superior, he is moved to act against them now, before they are able to usurp his position as one of the most decadent and depraved servants of Lord of Dark Delights.
+Only when the Heretics have attempted each of the Six Delights of Slaanesh (whether or not they succeed in each), are they ready to submit to the judgement of Pseudanor the Liberator. Should the pirate prince judge the Heretics his equal, he may offer them an alliance, and in so doing greatly bolster their power amongst the warlords of the Screaming Vortex. Should they be revealed as weak and unworthy, they are likely to laughed from his court and from the Ragged Helix, their chances of ever gaining the power they crave set back immeasurably. In truth, the vast majority of those foolish enough to be entrapped by the Liberator’s trials are subject to this grand jest, so few come anywhere near to equally him in damnation. Should they have proved themselves the Liberator’s superior, he is moved to act against them now, before they are able to usurp his position as one of the most decadent and depraved servants of Lord of Dark Delights.
 
 There are three possible endings to At the Edge, depending on how many of the Six Delights of Slaanesh the Heretics mastered. Whichever is to be used, the Heretics are to receive the Liberator’s judgement in his throne room in the Palace of the Liberated, attended by a vast throng of courtiers. To set the scene, read aloud or paraphrase the following:
 
@@ -4315,9 +4315,9 @@ Furthermore, the Liberator’s power over his fief proves to have been so total 
 
 Caught in such a situation, the Heretics have no option but to fight their way clear, though in so doing they should be afforded the opportunity to gain something from their efforts. They might desire a side trip to one of the Liberator’s treasure vaults, or capture groups of slaves, or simply to pry as many precious gems from his disturbing throne before running for their lives. They can try to use various means to seduce or sway members of the court to their side, especially if the Heretics had been attempting Seductions during the adventure, but the riotous nature of the asteroid’s collapse should impose penalties of at least –20 on any attempts.
 
-## Consequences D
+## Consequences
 
-epending on which of the possible endings the Heretics’ deeds brought them to, the fief of the Liberator is either a staunch ally in their rise to power, a pit of bitter memories, or else it lies in ashes following Pseudanor’s death.
+Depending on which of the possible endings the Heretics’ deeds brought them to, the fief of the Liberator is either a staunch ally in their rise to power, a pit of bitter memories, or else it lies in ashes following Pseudanor’s death.
 
 In addition to any experience points the GM should award using the abstract or detailed methods (see page 266 of the Black Crusade Core Rulebook), the adventure offers specific rewards and consequences based on their actions within the Liberators’ asteroid domains.
 
@@ -4329,9 +4329,9 @@ If the adventure ended with the fief of the Liberator in ruins following his dea
 
 <!-- page 142 -->
 
-## NPC Appendix T
+## NPC Appendix
 
-he following is an Appendix of notable NPCs and Adversaries featured in At the Edge. GMs are encouraged to add other NPCs depending on the desired length of the adventure in their own games.
+The following is an Appendix of notable NPCs and Adversaries featured in At the Edge. GMs are encouraged to add other NPCs depending on the desired length of the adventure in their own games.
 
 ## PIRATE PRINCE PSEUDANOR THE LIBERATOR
 

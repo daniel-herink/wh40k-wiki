@@ -1,7 +1,7 @@
 {
  "slug": "rt-forsaken-bounty",
  "pages": 24,
- "chars": 82965,
+ "chars": 82964,
  "avg_chars": 3456,
  "empty_pages": [
   1,
@@ -13,6 +13,7 @@
  "rotated_dropped": 60,
  "table_dropped": 0,
  "running_dropped": 20,
+ "drop_caps": 1,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0026,

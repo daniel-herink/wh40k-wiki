@@ -311,9 +311,9 @@ Movement: 3/6/9/18 Wounds: 8 Armour: None Skills: Dodge (Ag), Navigation (Interp
 
 ## Expanded Mechanicum
 
-## Armoury T
+## Armoury
 
-here are those who would call the Mechanicum’s reliance on technology a weakness, and that the role the machine plays for them is a crutch that only lesser men would require. The Adeptus Mechanicus believes otherwise of course, holding that only through metallic union with the machine can man become more than mere flesh and become one with the Omnissiah. The technological might and arcane devices that the Cult of the Machine wields in combat perhaps are the ultimate proof that their beliefs are correct, and certainly few facing them in battle would argue otherwise as mole mortar torpedoes erupt from the ground and Cataclysmus Devices bathe wide areas in nuclear fury.
+There are those who would call the Mechanicum’s reliance on technology a weakness, and that the role the machine plays for them is a crutch that only lesser men would require. The Adeptus Mechanicus believes otherwise of course, holding that only through metallic union with the machine can man become more than mere flesh and become one with the Omnissiah. The technological might and arcane devices that the Cult of the Machine wields in combat perhaps are the ultimate proof that their beliefs are correct, and certainly few facing them in battle would argue otherwise as mole mortar torpedoes erupt from the ground and Cataclysmus Devices bathe wide areas in nuclear fury.
 
 ## Techxorcism Weapons
 

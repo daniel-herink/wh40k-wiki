@@ -195,9 +195,9 @@ Arlz laughed and took a pull from a flask of aralesque. “The Emperor always gi
 
 “There is no end to the abomination of the alien. Do not allow any guise of sentience to stay your hand—there can be no hesitation when the survival of humanity as a species is at stake.”
 
-–Inquisitor Kartize, Ordo Xenos O
+–Inquisitor Kartize, Ordo Xenos
 
-ne of the first, terrible truths humans discovered when they ventured beyond Terra and into the stars is that they were not alone. Wherever Mankind went, it encountered the alien. Some civilisations were long dead, having fallen to selfdestructive hubris, natural disasters, internecine wars, or external predations. Others, though, were very much alive, and myths from the Dark Age of Technology speak of the terrifying first encounters with alien races. As humanity th resurged into the galaxy in the 30 Millennium, the Emperor led His armies across the galaxy to reconquer the stars against the alien—perhaps the first and greatest danger to the nascent Imperium. Endless blood and ichor were shed in eradicating species after species.
+One of the first, terrible truths humans discovered when they ventured beyond Terra and into the stars is that they were not alone. Wherever Mankind went, it encountered the alien. Some civilisations were long dead, having fallen to selfdestructive hubris, natural disasters, internecine wars, or external predations. Others, though, were very much alive, and myths from the Dark Age of Technology speak of the terrifying first encounters with alien races. As humanity th resurged into the galaxy in the 30 Millennium, the Emperor led His armies across the galaxy to reconquer the stars against the alien—perhaps the first and greatest danger to the nascent Imperium. Endless blood and ichor were shed in eradicating species after species.
 
 Not all aliens could be eliminated, however, and many continue to threaten Mankind over the millennia. The brutal Orks, enigmatic Eldar, and others have resisted the Emperor’s decree that humanity must rule the stars. New alien races are discovered each day as well, several of which have become new, worrisome threats to the Imperium. The relics and arcane devices of long-extinct species can also still contaminate humanity. Even worse, some foolishly dare to employ alien services or use inhuman technology, despite the dangers of giving aid to the Imperium’s sworn foes.
 
@@ -253,9 +253,9 @@ the Eldar. Game Masters gain investigation templates to craft new adventures inv
 
 <!-- page 8 -->
 
-## Xenos T
+## Xenos
 
-he Imperium rules over a dominion spanning millions of worlds. This claim is not without contention, for there are innumerable other species seeking its destruction and the enslavement or eradication of humanity. Some alien races might only wish to peaceably co-exist with Mankind, or merely occupy their handful of worlds. For the Imperium, there can be no peace with the alien. War is constant across its borders and within its systems against inhuman raiders and xenos conquerers. For thousands of years, though, it has survived and only become more firmly enthroned in its galactic supremacy.
+The Imperium rules over a dominion spanning millions of worlds. This claim is not without contention, for there are innumerable other species seeking its destruction and the enslavement or eradication of humanity. Some alien races might only wish to peaceably co-exist with Mankind, or merely occupy their handful of worlds. For the Imperium, there can be no peace with the alien. War is constant across its borders and within its systems against inhuman raiders and xenos conquerers. For thousands of years, though, it has survived and only become more firmly enthroned in its galactic supremacy.
 
 Despite its self-proclaimed manifested destiny to rule over the galaxy, humanity has seen horrifying glimmers that it is perhaps only a lesser player on the galactic stage. Scholars of forbidden histories and those who dare learn of xenos lore have found evidence of civilisations that could have crushed the Imperium with a thought, and wars in the heavens so titanic that the fabled Great Heresy was but a minor skirmish in comparison. Of many such races there are only shattered ruins, burnt out stars, and planetary debris to indicate they existed, with some galactic scars so vast that they have always been assumed to be disasters of unknown but natural origin. Only a very few know better, and have the strength of will to understand the full nature of the alien threat and the power to fight to see that humanity does not join the list of races consigned to extinction. They are the Inquisitors of the Ordo Xenos.
 
@@ -273,9 +273,9 @@ This chapter examines the Ordo Xenos and its activities within the Askellon Sect
 
 “If you can confront the xenos, look upon the xenos, even think upon the xenos, without revulsion, then you are as damned as they.”
 
-–Inquisitor Loffengar, Ordo Xenos T
+–Inquisitor Loffengar, Ordo Xenos
 
-he alien is everywhere. In those reaches of the galaxy where humanity has yet to push its frontiers, the alien lurks in wait to destroy it. Where the Imperium has torn worlds from the grip of the alien and made them its own, its enemies move to avenge themselves and take those planets back. Even in the Imperium’s heartlands, the subtle touch of inhuman infiltrators can end lives and doom worlds that thought they were safe beneath the Emperor’s Light.
+The alien is everywhere. In those reaches of the galaxy where humanity has yet to push its frontiers, the alien lurks in wait to destroy it. Where the Imperium has torn worlds from the grip of the alien and made them its own, its enemies move to avenge themselves and take those planets back. Even in the Imperium’s heartlands, the subtle touch of inhuman infiltrators can end lives and doom worlds that thought they were safe beneath the Emperor’s Light.
 
 To some, this has been a secret whose revelation comes as a terrible shock. Some have guessed it for themselves, and some have been taught it by bitter, scarring experience. It is a truth that Imperial propagandists bury under an avalanche of comforting misinformation. The sermons, lesson-books, sanctioned pict-shows, and carefully planted street-corner tales create a picture of a galaxy under unshakeable Imperial control, quaking from the thunderous tread of a human race in the final stages of its march to divinelyordained domination. Out beyond the Imperium’s borders are tiny pockets of misshapen and contemptible things barely worth dignifying with the word “enemy,” still in existence only through the blind good fortune of being low on the Imperium’s list of upstart vermin to be exterminated.
 
@@ -441,9 +441,9 @@ Some Radicals go even further, recruiting confirmed hereteks and xenophiles who 
 
 “There are no strangers here, only enemies we have not slain yet.”
 
-–Inquisitor Sarrow Gorn, the Scourge of Abhoth V T
+–Inquisitor Sarrow Gorn, the Scourge of Abhoth V
 
-he Imperium of Mankind is beset at every quarter by xenos strains that would deny the Emperor’s right to dominion over the stars, and this fact is as true in the cursed Askellon Sector as it is anywhere else. The alien is a threat to the very soul of humanity, which the preachers of the Imperial Creed never allow their flocks to grow complacent about. The sermons and teachings of the confessors and saints warn that contact with the non-human is amongst the very worst kinds of blasphemy, and to deliberately seek out and consort with the alien is to invite death or excommunication from the bosom of Mankind and the eternal damnation of the soul.
+The Imperium of Mankind is beset at every quarter by xenos strains that would deny the Emperor’s right to dominion over the stars, and this fact is as true in the cursed Askellon Sector as it is anywhere else. The alien is a threat to the very soul of humanity, which the preachers of the Imperial Creed never allow their flocks to grow complacent about. The sermons and teachings of the confessors and saints warn that contact with the non-human is amongst the very worst kinds of blasphemy, and to deliberately seek out and consort with the alien is to invite death or excommunication from the bosom of Mankind and the eternal damnation of the soul.
 
 Despite what the preachers tell the masses, however, contact between humanity and various alien species does in fact occur, and on a far larger scale than most would give credit for. There are Inquisitors in Askellon who would seek out the knowledge of ancient alien civilisations, in particular the Eldar, determined that the Imperium avoid mistakes that have damned entire galactic empires. Rogue Traders are granted specific writ to have truck with alien races, at least so long as they are beyond the borders of the Imperium. Many such men and women consider the Askellon Sector to be such a place, if not in name then in fact, and so openly deal with aliens such as the mercenary Kroot. Many Rogue Traders have also sought out writs of trade to operate within the sector as well, seeking out riches in the many still-unexplored regions between established systems.
 
@@ -627,9 +627,9 @@ Of particular interest to those steeped in the lore of Askellon is how the Panda
 
 “A fool and his sanity are soon parted, so I’ve often said...”
 
-–Margrave Khoraliz, Faceless Trader and former Chartist Captain T
+–Margrave Khoraliz, Faceless Trader and former Chartist Captain
 
-hroughout the length and breadth of the Imperium are men and women who would possess that which is most forbidden to them, and there are men and women likewise determined to avail them of such items. While some collectors content themselves with objets d’art from Mankind’s distant antiquity, or tomes of ancient and often outlawed philosophies, others seek out items of spiritual significance. A few crave items wrought by the hands of heretics and blasphemers, while others desire the relics of long-lost alien empires. The more singular the artefact, the higher the price it can command, and the higher the risk in trading and possessing it, for to do so is to transgress against the most fundamental laws of the Imperium. In the Askellon Sector, there are many willing to break such laws, for the ruling families making up the Lords of Askellon have long considered themselves a class apart from the Imperium at large and only loosely subject to its laws. As the Pandaemonium closes ever tighter about the sector and the Adeptus Terra appear to abandon Askellon to its fate, even these ties grow ever less binding. It is perhaps an irony of the cruellest kind that even as the region’s damnation grows ever closer, its rulers seek to abandon themselves to ever greater transgression, as if deliberately averting their attentions from the horrifying fate closing inexorably around them.
+Throughout the length and breadth of the Imperium are men and women who would possess that which is most forbidden to them, and there are men and women likewise determined to avail them of such items. While some collectors content themselves with objets d’art from Mankind’s distant antiquity, or tomes of ancient and often outlawed philosophies, others seek out items of spiritual significance. A few crave items wrought by the hands of heretics and blasphemers, while others desire the relics of long-lost alien empires. The more singular the artefact, the higher the price it can command, and the higher the risk in trading and possessing it, for to do so is to transgress against the most fundamental laws of the Imperium. In the Askellon Sector, there are many willing to break such laws, for the ruling families making up the Lords of Askellon have long considered themselves a class apart from the Imperium at large and only loosely subject to its laws. As the Pandaemonium closes ever tighter about the sector and the Adeptus Terra appear to abandon Askellon to its fate, even these ties grow ever less binding. It is perhaps an irony of the cruellest kind that even as the region’s damnation grows ever closer, its rulers seek to abandon themselves to ever greater transgression, as if deliberately averting their attentions from the horrifying fate closing inexorably around them.
 
 The market in xenos artefacts is an especially illicit one, for any caught engaged in it in any capacity at all, whether buyer, seller, supplier, or broker, is guilty of a crime usually punishable by death or worse. The trade in these and other proscribed items is rarely spoken of openly, and so is known by a thousand euphemistic titles the galaxy over. In the Askellon Sector, it is known as the Faceless Trade, a reference to the fact that none ever admit to engaging in it, yet it continues nonetheless. The scale of the trade varies enormously, and Ordo Xenos Inquisitors have long suspected that the sector lies at the heart of a network that stretches far out into the trackless Wilderness Space surrounding it, exploiting stellar charts that may even pre-date the Imperium.
 
@@ -667,9 +667,9 @@ It is not only nobles who covet such objects, although their wealth certainly gr
 
 “Do not welcome the stranger, for many who have done so have given succour to abomination.”
 
-–from The Apocrypha of Saint Talon I
+–from The Apocrypha of Saint Talon
 
-n the annals of the Inquisition, the Vaxi Atrocity stands as a cautionary tale of the doom that can befall a region when the most highly-ranked servants of the Emperor set aside their mutual duties and allow hubris to dictate their actions. The Atrocity itself has been debated endlessly in such Askellian circles, its causes analysed over and over so they might never occur again. Some savants have even gone so far as to suggest the entire calamity might have been engineered by hidden xenos intellects, seeing the far-reaching influence of the Eldar in the still-unfolding events of the Atrocity. Most such theories are dismissed as fanciful musing at best, or the death-rants of fallen traitors at worst, yet still they refuse to fade away. Certainly, Inquisitors of the Ordo Xenos have known for generations that the Eldar are capable of engineering events far into the future for their own sakes, their Farseers able to unravel the twisted threads of unfolding future and to re-knit them according to their own unknowable schemes. Might the Atrocity have been intended to weaken the sector in order to turn the attentions of some hungering void-born horror away from the Eldar and towards Mankind? Arguments rage endlessly over the these and other myriad forces—perhaps even from within the Inquisition itself—that might have had a hidden hand in launching the terrible event, or guided it to results that few can fully understand. In truth, no sane mortal can say, though many still make such claims. Many savants have dedicated themselves to studying the ebb and flow of cause and effect in the wake of the Atrocity, for it was to affect the region for many years to come.
+In the annals of the Inquisition, the Vaxi Atrocity stands as a cautionary tale of the doom that can befall a region when the most highly-ranked servants of the Emperor set aside their mutual duties and allow hubris to dictate their actions. The Atrocity itself has been debated endlessly in such Askellian circles, its causes analysed over and over so they might never occur again. Some savants have even gone so far as to suggest the entire calamity might have been engineered by hidden xenos intellects, seeing the far-reaching influence of the Eldar in the still-unfolding events of the Atrocity. Most such theories are dismissed as fanciful musing at best, or the death-rants of fallen traitors at worst, yet still they refuse to fade away. Certainly, Inquisitors of the Ordo Xenos have known for generations that the Eldar are capable of engineering events far into the future for their own sakes, their Farseers able to unravel the twisted threads of unfolding future and to re-knit them according to their own unknowable schemes. Might the Atrocity have been intended to weaken the sector in order to turn the attentions of some hungering void-born horror away from the Eldar and towards Mankind? Arguments rage endlessly over the these and other myriad forces—perhaps even from within the Inquisition itself—that might have had a hidden hand in launching the terrible event, or guided it to results that few can fully understand. In truth, no sane mortal can say, though many still make such claims. Many savants have dedicated themselves to studying the ebb and flow of cause and effect in the wake of the Atrocity, for it was to affect the region for many years to come.
 
 The most notable of the events that followed the terrible event are known in the circles of the Inquisition as the Aftermath Wars. As a great many of these wars were fought against various xenos strains and factions, they are of particular note to those Inquisitors of the Ordo Xenos operating in the Askellon Sector, many of whom stand guard for more such ramifications, even many years after the event.
 
@@ -753,9 +753,9 @@ In this section, players find new character creation options to counter this thr
 
 Natives from worlds where there can be no respite from predatory flora and fauna; here only the most wary live for another day, often breeding survivors unparalleled in the Imperium. “Throw your gear over there. You know how to shoot, right? Head over to the East Wall and help them repel the leech hawks. Oh yeah, welcome to Kurn.”
 
-–Malachi Quarry, Kurn Campboss D
+–Malachi Quarry, Kurn Campboss
 
-eath worlds represent the harshest environments the Imperium has to offer that nevertheless require human occupation. Though the kinds of threats to the natives vary greatly, all of these planets share one important characteristic: human life is often short. Those who live on and survive these planets are some of the grittiest and, in some cases, battle-hardened citizens of the Imperium. Death worlds are not strictly limited to having deadly flora and fauna; in some cases the danger lies in unpredictable weather or stellar phenomena that render the planet horribly unsuited for normal habitation. Therein lies the difficulty for its inhabitants, for these worlds might contain essential resources or occupy a strategic location, and thus the Imperium has deemed that no sacrifice is too great to maintain a hold on them.
+Death worlds represent the harshest environments the Imperium has to offer that nevertheless require human occupation. Though the kinds of threats to the natives vary greatly, all of these planets share one important characteristic: human life is often short. Those who live on and survive these planets are some of the grittiest and, in some cases, battle-hardened citizens of the Imperium. Death worlds are not strictly limited to having deadly flora and fauna; in some cases the danger lies in unpredictable weather or stellar phenomena that render the planet horribly unsuited for normal habitation. Therein lies the difficulty for its inhabitants, for these worlds might contain essential resources or occupy a strategic location, and thus the Imperium has deemed that no sacrifice is too great to maintain a hold on them.
 
 #### Life on a Death World
 
@@ -823,9 +823,9 @@ Located midway between the Rubicon and Cyclopia Sub-Sectors, Kvaran IX is a stra
 
 Living amidst natural splendour where brutal industry is largely absent; those who live on these planets often mirror the serenity and calm surrounding them. “It was a world so utterly peaceful and calm, that after they replaced my eyes I was eager for combat again.”
 
-–Colonel Isimo Francon, concerning the recovery camps on Ardruin G
+–Colonel Isimo Francon, concerning the recovery camps on Ardruin
 
-arden worlds hold a unique position within the Imperium, in that they are one of the few kinds of planets with minimal technological development. Tithes from these planets are often lower than usual or are entirely non-existent, as many are lightly populated and may have no readily available resources. Instead, garden worlds offer the Imperium a multitude of idyllic settings, ranging from recuperative locales to private estates, in exchange for protection. They are tranquil environments, though worrisome considerations still dangle like loose threads on a beautiful tapestry. Some are rumoured to have been ancient terraforming experiments from the Dark Age of Technology, and could be unstable. Others are believed rediscovered after abating Warp storms, and so could disappear again without warning. Still more are thought to be the lost homes of alien species, and woe to any living there should the xenos return or reawaken.
+Garden worlds hold a unique position within the Imperium, in that they are one of the few kinds of planets with minimal technological development. Tithes from these planets are often lower than usual or are entirely non-existent, as many are lightly populated and may have no readily available resources. Instead, garden worlds offer the Imperium a multitude of idyllic settings, ranging from recuperative locales to private estates, in exchange for protection. They are tranquil environments, though worrisome considerations still dangle like loose threads on a beautiful tapestry. Some are rumoured to have been ancient terraforming experiments from the Dark Age of Technology, and could be unstable. Others are believed rediscovered after abating Warp storms, and so could disappear again without warning. Still more are thought to be the lost homes of alien species, and woe to any living there should the xenos return or reawaken.
 
 #### Life on a Garden World
 
@@ -895,9 +895,9 @@ Though the influence of the Jenin Rogue Trader Dynasty has waned, the legacy of 
 
 Labourers who spend generations devoted to study and gathering data; they shed little light upon the ignorance that dominates the Imperium, but still aid in its survival. “Send the last tonnages of recordings from batch four to Adept Gaffner for transcription, reconsecrate and re-anoint the scanners, and then begin recording batch five immediately.”
 
-–Subaltern Hieronymous Molg, Datascribe T
+–Subaltern Hieronymous Molg, Datascribe
 
-he Imperium and the Adeptus Mechanicus have many research stations across the stars to collect data in an often vain attempt to better control Mankind’s surroundings. The aims of such stations vary, with researchers studying planetary storm patterns, dissecting captured xenos corpses, charting the stability of Warp entry locations, or probing the remains of ancient civilisations. Research stations provide a stable base of operations to Tech-Priests, scribes, adepts, servitors, and the small armies sometimes necessary to support them in these often remote locations. Most researchers never live to see any conclusive results. Once committed to a station, few ever leave, and their tasks are passed on through generations without end. Useful results might never occur, or be lost in the impossible depths of Imperial bureaucracies, but sometimes glimmers do emerge and catch the eye of those looking for aids in defending Mankind.
+The Imperium and the Adeptus Mechanicus have many research stations across the stars to collect data in an often vain attempt to better control Mankind’s surroundings. The aims of such stations vary, with researchers studying planetary storm patterns, dissecting captured xenos corpses, charting the stability of Warp entry locations, or probing the remains of ancient civilisations. Research stations provide a stable base of operations to Tech-Priests, scribes, adepts, servitors, and the small armies sometimes necessary to support them in these often remote locations. Most researchers never live to see any conclusive results. Once committed to a station, few ever leave, and their tasks are passed on through generations without end. Useful results might never occur, or be lost in the impossible depths of Imperial bureaucracies, but sometimes glimmers do emerge and catch the eye of those looking for aids in defending Mankind.
 
 #### Life at a Research Station
 
@@ -965,9 +965,9 @@ Delta-Beta-Tau-3 is a mobile station located in the Thule Sub- Sector. Nominally
 
 Questers in a galaxy dominated by rote dogma and superstitious ignorance; unconcerned with permission, sanction, or personal safety, they rabidly seek knowledge regardless of the means or dangers involved. “These primitive greenskinned beasts seem to be able to recover from even the most grievous of wounds. I simply must obtain a live sample for further study.”
 
-–From the journals of Heretek Reylan Arn (deceased) N
+–From the journals of Heretek Reylan Arn (deceased)
 
-ot all roads to knowledge are illuminated by the Emperor’s Light or constructed by the Tech-Priests of the Adeptus Mechanicus. Despite the many laws that forbid it, there are those who travel alternate avenues to enlightenment. They do not heed the warnings that faith and obedience, not alien knowledge or foreign technology, can save them from doom. For Hereteks, the potential rewards of fashioning unconsecrated technologies, reading from ancient and forbidden texts, of tracing the secret designs of older races, and of studying the bizarre creations of alien minds far outweigh any risks. Their galaxy is a series of treasure chests, and they eagerly seek to pick locks and lift lids to discover the marvels and terrors found within.
+Not all roads to knowledge are illuminated by the Emperor’s Light or constructed by the Tech-Priests of the Adeptus Mechanicus. Despite the many laws that forbid it, there are those who travel alternate avenues to enlightenment. They do not heed the warnings that faith and obedience, not alien knowledge or foreign technology, can save them from doom. For Hereteks, the potential rewards of fashioning unconsecrated technologies, reading from ancient and forbidden texts, of tracing the secret designs of older races, and of studying the bizarre creations of alien minds far outweigh any risks. Their galaxy is a series of treasure chests, and they eagerly seek to pick locks and lift lids to discover the marvels and terrors found within.
 
 #### Role Within the Imperium
 
@@ -1061,9 +1061,9 @@ Carrying the Emperor’s Divine Will across the stars; they are the officers, pi
 
 –Master of Ordnance Quinlan Falkirk,
 
-during the scouring of Brynlan III T
+during the scouring of Brynlan III
 
-he Imperium is made of untold of worlds across a vast galaxy, each separated by more space than it would seem possible to defend; in truth, it is impossible. It is the job of the Imperial Navy to fly in the face of this impossibility and carry the Emperor’s Truth, and His troops, to where they are needed most. For all living aboard the vessels of the Navy, life is a neverending series of wars, broken up only by the horrors of travelling through the Warp to the next battlezone. Though brutal, it is a life of duty, filled with a sense of purpose that comparatively few humans in the galaxy ever have the privilege to know.
+The Imperium is made of untold of worlds across a vast galaxy, each separated by more space than it would seem possible to defend; in truth, it is impossible. It is the job of the Imperial Navy to fly in the face of this impossibility and carry the Emperor’s Truth, and His troops, to where they are needed most. For all living aboard the vessels of the Navy, life is a neverending series of wars, broken up only by the horrors of travelling through the Warp to the next battlezone. Though brutal, it is a life of duty, filled with a sense of purpose that comparatively few humans in the galaxy ever have the privilege to know.
 
 #### Role Within the Imperium
 
@@ -1127,9 +1127,9 @@ Triumph of Juno This Sword-class frigate patrols the rimward fringes of the Styg
 
 Explorers and privateers under the command of a legendary Rogue Trader; venturing into uncharted reaches to claim new worlds in search of profit and glory, they also face new terrors and dangers. “This fleet has travelled all over this galaxy, and I’ve seen things I can’t describe—alien things that lead to nightmares and death. But you know what else they lead to? Riches, mate, riches.”
 
-–Perrin Fisk, Cargo Master of the Rogue Trader vessel Golden Nebula A
+–Perrin Fisk, Cargo Master of the Rogue Trader vessel Golden Nebula
 
-rmed with their prized Warrant of Trade, Rogue Traders command starships throughout the Imperium and—most importantly—outside its borders into Wilderness Space. Those serving aboard these fleets have lives unimaginable for even those who also travel the void. Where others might crave the comforting drudgery of forging munitions or assembling ration packs, these men and women journey to distant and unexplored worlds with no protection or law other than what they bring with them. Some might desire only to spread the Emperor’s Light into these dark reaches, or are obsessed over the violent extermination of alien races wherever they may be found, but for most, exploiting the riches from newly discovered planets and ancient civilisations dominates all else. Many die unknown and unmourned in these efforts, but through them Mankind expands even further across an ever-hostile galaxy.
+Armed with their prized Warrant of Trade, Rogue Traders command starships throughout the Imperium and—most importantly—outside its borders into Wilderness Space. Those serving aboard these fleets have lives unimaginable for even those who also travel the void. Where others might crave the comforting drudgery of forging munitions or assembling ration packs, these men and women journey to distant and unexplored worlds with no protection or law other than what they bring with them. Some might desire only to spread the Emperor’s Light into these dark reaches, or are obsessed over the violent extermination of alien races wherever they may be found, but for most, exploiting the riches from newly discovered planets and ancient civilisations dominates all else. Many die unknown and unmourned in these efforts, but through them Mankind expands even further across an ever-hostile galaxy.
 
 #### Role Within the Imperium
 
@@ -1217,9 +1217,9 @@ arranging the ambush and the lifetime of debt she owes him.
 
 Expert drivers, pilots, and operators, skilled at communing with the machine spirits of vehicles of all kinds; utilising their craft like an extension of their own bodies, they push the machine beyond normal limits to ensure no heretic or alien escapes proper retribution. “Don’t worry—that gap has a good five centimetres of clearance.”
 
-–Peria Streihoff, during a speeder-carriage pursuit I
+–Peria Streihoff, during a speeder-carriage pursuit
 
-n the Imperium, vehicles—like all machines—are much more than simple utilitarian devices to serve humans. Each is a sacred artefact of the Machine God, imbued with a spirit and a purpose. Those who excel in the operation of vehicles must understand this. To obtain the best results from any vehicle, the operator must honour and placate its spirit, and always treat it with the due respect. The difference between a merely skilled driver and a true Ace is a nigh-preternatural ability to commune with the spirit of a vehicle, allowing it to almost predict his actions, rather than respond to them. Some say such an ability cannot be taught, but is a gift from the Omnissiah.
+In the Imperium, vehicles—like all machines—are much more than simple utilitarian devices to serve humans. Each is a sacred artefact of the Machine God, imbued with a spirit and a purpose. Those who excel in the operation of vehicles must understand this. To obtain the best results from any vehicle, the operator must honour and placate its spirit, and always treat it with the due respect. The difference between a merely skilled driver and a true Ace is a nigh-preternatural ability to commune with the spirit of a vehicle, allowing it to almost predict his actions, rather than respond to them. Some say such an ability cannot be taught, but is a gift from the Omnissiah.
 
 Although there are many skilled pilots and drivers in the Imperium, Aces are those of singular aptitude, whose seemingly impossible feats of manoeuvring set them apart. Such skills are in high demand across the Imperium, from Lightning Strike Fighter pilots of the Imperial Navy, to Imperial Guardsmen racing their Leman Russ tanks into the heart of enemy forces, to bike-mounted gangers in the depths of hive cities, to noble feudal warriors mounted atop reptilian beasts barded in plate. What these disparate individuals have in common is a peerless affinity for operating vehicles, one which—quite understandably—often lends itself to an air of bravado.
 
@@ -1419,9 +1419,9 @@ A Rogue Trader reinforcement character uses the rules from the NPC profile on pa
 
 “You need to stop worrying. I know exactly how this thing works.”
 
-–Last words of Aken Linz, Faceless Trade smuggler S
+–Last words of Aken Linz, Faceless Trade smuggler
 
-urrounded, outnumbered, and accosted from all angles throughout the galaxy, humanity exists on a knife’s edge in the face of the alien menace. Be they brutish Orks, secretive Eldar, evasive Kroot, or the remnants of numerous unknown, extinct alien civilisations, the Askellon Sector has long had to face a plethora of non-human threats. The Ordo Xenos stands against these dangers, all of its Inquisitors and their Acolytes well versed in the strange and terrible technology the alien uses to tear down the works of Mankind.
+Surrounded, outnumbered, and accosted from all angles throughout the galaxy, humanity exists on a knife’s edge in the face of the alien menace. Be they brutish Orks, secretive Eldar, evasive Kroot, or the remnants of numerous unknown, extinct alien civilisations, the Askellon Sector has long had to face a plethora of non-human threats. The Ordo Xenos stands against these dangers, all of its Inquisitors and their Acolytes well versed in the strange and terrible technology the alien uses to tear down the works of Mankind.
 
 This section covers equipment used across the Askellon Sector by those within the Ordo Xenos and their agents, as well as a myriad of xenos technologies from all manner of alien races. Additionally, it contains rules for new vehicle types as well as Xenos Relics—ancient and alien devices that can date from the early days of the Askellon Sector.
 
@@ -2408,9 +2408,9 @@ Using the Relic The Zehnn Obelisk has no known function. Those that have encount
 
 “Aim for the heart—no, the other heart!”
 
-–Graythan Khoress, Ordo Xenos Battle-Savant T
+–Graythan Khoress, Ordo Xenos Battle-Savant
 
-o guard the Imperium against the predations of the alien, Inquisitors of the Ordo Xenos and their Acolytes must study their enemies, developing unique techniques to overcome them. Often, xenos utilise strange and deadly vehicles, requiring servants of the Emperor to make use of their own craft in order to combat them.
+To guard the Imperium against the predations of the alien, Inquisitors of the Ordo Xenos and their Acolytes must study their enemies, developing unique techniques to overcome them. Often, xenos utilise strange and deadly vehicles, requiring servants of the Emperor to make use of their own craft in order to combat them.
 
 The following new talents are available to all Acolytes who meet the prerequisites. Acolytes can select these new talents in exactly the same fashion as those in the Dark Heresy Core Rulebook, by paying the xp cost determined by the talent’s tier and the character’s number of matching aptitudes.
 
@@ -2496,9 +2496,9 @@ The character can attempt any Forbidden Lore (Xenos) test in which he is not tra
 
 “This specimen is certain to advance our research by years. Our comrades gave their lives in the cause of important work—the Emperor knows this.”
 
-–Adept Ichabod Xherin, after the Yanth Massacres I
+–Adept Ichabod Xherin, after the Yanth Massacres
 
-n Dark Heresy, Acolytes must often conduct research in order to further their investigations, from unearthing a noble’s tainted bloodline to discerning the planet of origin of an unsettling xenos statuette. Under most circumstances, a simple skill test of the appropriate Scholastic—or sometimes Forbidden—Lore is sufficient to uncover such information. This might represent a brief referral to a tome in the Acolyte’s possession, a few hours in the mouldering stacks of a great librarium, or even consultation with other experts. However, some research tasks require a consistent, concerted effort. This might be a single Acolyte spending many days, even weeks poring over Administratum records, or an entire warband working together to comb the data-stacks of a restricted info-tomb. These focussed, long-term research tasks are called Explications, and serve to illuminate the nature of a particular threat facing humanity and how best to combat it.
+In Dark Heresy, Acolytes must often conduct research in order to further their investigations, from unearthing a noble’s tainted bloodline to discerning the planet of origin of an unsettling xenos statuette. Under most circumstances, a simple skill test of the appropriate Scholastic—or sometimes Forbidden—Lore is sufficient to uncover such information. This might represent a brief referral to a tome in the Acolyte’s possession, a few hours in the mouldering stacks of a great librarium, or even consultation with other experts. However, some research tasks require a consistent, concerted effort. This might be a single Acolyte spending many days, even weeks poring over Administratum records, or an entire warband working together to comb the data-stacks of a restricted info-tomb. These focussed, long-term research tasks are called Explications, and serve to illuminate the nature of a particular threat facing humanity and how best to combat it.
 
 Inquisitors of the Ordo Xenos and their Acolytes often undertake such focussed research in order to better understand the nature of an alien foe. Although such knowledge is undoubtedly dangerous, it can prove necessary. Some xenos monstrosities are all but immune to ordinary weapons, and only by uncovering the weaknesses of a creature’s particular blasphemous biology can the warband hope to defeat it. In other cases, an alien foe might conceal itself from sight, manipulating humans or otherwise enacting its plots through psychic, chemical, or other means. Only by discerning the alien’s true nature can the Acolytes root it out and destroy it.
 
@@ -2690,9 +2690,9 @@ Comprehension
 
 “Of course I believe in Mankind’s absolute right to rule the galaxy. But just as the grox and other lesser beasts can find useful service, so can the xenos. And just as the canid that bites its master’s hand must be put down, the xenos that opposes Man must be exterminated.”
 
-–Imperial Commander Ionca Haryn T
+–Imperial Commander Ionca Haryn
 
-he Imperium teaches that the xenos is anathema to Mankind, that humans and aliens cannot share the galaxy, and that xenos must be exterminated at every turn. To most Imperial citizens, this is the holy truth, and they are content with it—and with the fact that they will never lay sight on an alien. Yet, for citizens on backwaters and frontier worlds, for Rogue Traders and Explorators—and for Inquisitors and Acolytes—things are not always so clear-cut. Although many xenos are ravening monstrosities beyond all reason, and others pledge nothing but death to Mankind, some can prove useful, both in the battle against these alien foes, and even against other threats to humanity.
+The Imperium teaches that the xenos is anathema to Mankind, that humans and aliens cannot share the galaxy, and that xenos must be exterminated at every turn. To most Imperial citizens, this is the holy truth, and they are content with it—and with the fact that they will never lay sight on an alien. Yet, for citizens on backwaters and frontier worlds, for Rogue Traders and Explorators—and for Inquisitors and Acolytes—things are not always so clear-cut. Although many xenos are ravening monstrosities beyond all reason, and others pledge nothing but death to Mankind, some can prove useful, both in the battle against these alien foes, and even against other threats to humanity.
 
 Some Inquisitors of the Ordo Xenos believe that not all aliens represent a threat to Mankind. Others accept that all aliens are competitors for humanity’s dominion over the stars, but maintain that lesser dangers can be useful tools in the wars—both overt and secret—against the hungry xenos that seek to tear down the Imperium. A wide spectrum of beliefs is evident amongst Inquisitors, and indeed amongst those worthies of the Imperium with the authority and power to dare contemplate such beliefs, from Arch-Magi of the Adeptus Mechanicus who study xenos technology to Rogue Traders who count aliens amongst their crew. Puritan Inquisitors decry them as Radicals—or heretics— and the common citizen would be shocked and horrified at such tolerance of blasphemous xenos. Yet the common masses cannot, and must not, understand the true gravity or necessities of the Inquisition’s work.
 
@@ -2912,9 +2912,9 @@ As with other causes of Subtlety loss, the amount of the reduction for Radical a
 
 <!-- page 76 -->
 
-## Chapter III: The Promise of Xenocide F
+## Chapter III: The Promise of Xenocide
 
-or as long as humanity has existed in Askellian space, it has contended with the presence of alien races. Many of these were long dead before the first colony ships arrived during the Dark Age of Technology, leaving only irradiated glass or toppled ruins to mark whatever greatness they once had. Others were eradicated as the colonists spread across the region, and with the rise of the Imperium and establishment of the sector, this became an ongoing crusade to purge the taint of the alien from Askellon. Alien species were destroyed one after another, many before even leaving their own world.
+For as long as humanity has existed in Askellian space, it has contended with the presence of alien races. Many of these were long dead before the first colony ships arrived during the Dark Age of Technology, leaving only irradiated glass or toppled ruins to mark whatever greatness they once had. Others were eradicated as the colonists spread across the region, and with the rise of the Imperium and establishment of the sector, this became an ongoing crusade to purge the taint of the alien from Askellon. Alien species were destroyed one after another, many before even leaving their own world.
 
 Yet this righteous quest could never be fully achieved. Several species withdrew rather than face the Emperor’s mighty armies, returning to other systems only to shirk away when challenged again. Others, such as the brutal Orks or wily Eldar, have proven themselves puissant and have withstood repeated wars of extermination. A few have insinuated themselves into human society as mercenaries for hire. Even those thought extinct millennia ago still poison the sector through the relics and weaponry they left behind. Man is ever weak, and the temptations of these artefacts— as well as devices from species still living—are enough to drive thriving trade in such blasphemous goods across Askellon. Even on worlds where all are certain no alien taint exists, such items can spread xenos corruption as surely as a full scale invasion. It falls to the Ordo Xenos to face these threats, and ensure Mankind does not become yet another species fallen to xenocide.
 
@@ -2930,9 +2930,9 @@ Game Masters gain investigation templates for developing new adventures and camp
 
 “To know the alien is to know it must be exterminated from our worlds. The only good alien species is one made extinct.”
 
-–Magos Biologis Quarnso Beta G
+–Magos Biologis Quarnso Beta
 
-ame Masters can use aliens to offer a wide variety of challenges and opportunities for Acolytes in Dark Heresy adventures, allowing for investigations and plots that can stretch gameplay into new directions. With non-human enemies, Acolytes face opponents with unfathomable motivations, terrible weaponry, and possibly entire armies and fleets to call upon. Unlike secretive heretics, xenos characters might be arrogantly sure in their power or care so little for mere humans that the Acolytes might be caught in clashes so mysterious or large in scale that they only glimpse a portion of the grand events unfolding around them.
+Game Masters can use aliens to offer a wide variety of challenges and opportunities for Acolytes in Dark Heresy adventures, allowing for investigations and plots that can stretch gameplay into new directions. With non-human enemies, Acolytes face opponents with unfathomable motivations, terrible weaponry, and possibly entire armies and fleets to call upon. Unlike secretive heretics, xenos characters might be arrogantly sure in their power or care so little for mere humans that the Acolytes might be caught in clashes so mysterious or large in scale that they only glimpse a portion of the grand events unfolding around them.
 
 ### The Worlds of Askellon
 
@@ -2962,9 +2962,9 @@ Sometimes, actual alien presences are not necessary to create xenos-themed adven
 
 “The air was the cleanest I had ever breathed, and I knew at that moment I had found a planet unlike any other I had ever set foot upon. And it would be mine for the taking.”
 
-–Rogue Trader Maxellian Vor R
+–Rogue Trader Maxellian Vor
 
-ecently discovered by humans, Forraliss is quickly becoming a destination for the Imperial elite in the Askellon Sector. An immaculate garden world, it hides a deep secret beneath its pristine surface and is home to far more than the recent colonists who have come to call it home.
+Recently discovered by humans, Forraliss is quickly becoming a destination for the Imperial elite in the Askellon Sector. An immaculate garden world, it hides a deep secret beneath its pristine surface and is home to far more than the recent colonists who have come to call it home.
 
 With its perfectly blue skies, vast untouched forests, crystal clear lakes, majestic mountains, and year-round temperate climate, Forraliss is a world of beauty crafted as if from the mind of an artist. Many are awestruck upon first laying eyes on this gem, unable to speak as they search for words to describe what they are witnessing. Painters and authors sponsored by wealthy patrons flock to the planet, inspired by its grandeur, to compose their works. Master sculptors from Vouxis Prime have used the beauty of the world to inspire their works on many occasions, when they could gain access to the world. The faithful of the Imperial Cult believe this to be a paradise, given to them by the Emperor’s guiding hand while the unscrupulous and undesirable see the planet as an untapped resource, waiting for exploitation.
 
@@ -3246,9 +3246,9 @@ Possible Complications:
 
 “The past holds many answers to conquering the future.”
 
-–Magos Kiralon Burla, Administator of P3482XW T
+–Magos Kiralon Burla, Administator of P3482XW
 
-he world known to the Cult Mechanicus as P3482XW is a recently revealed, volcanic planet in the Thule Sub-Sector. Cut off from discovery by localised Warp storms for some time, the planet’s sudden reintroduction to the sector just under a century ago has caused a stir amongst Rogue Traders, Explorator Fleets, and others who seek out riches amongst Askellon’s uncharted reaches. This world is not sought after for any known life or resources, but for the lack of such things. P3482XW, commonly known as Dark Echo, is a barren world—home only to sprawling ruins of a long-lost, unknown, and utterly alien civilisation.
+The world known to the Cult Mechanicus as P3482XW is a recently revealed, volcanic planet in the Thule Sub-Sector. Cut off from discovery by localised Warp storms for some time, the planet’s sudden reintroduction to the sector just under a century ago has caused a stir amongst Rogue Traders, Explorator Fleets, and others who seek out riches amongst Askellon’s uncharted reaches. This world is not sought after for any known life or resources, but for the lack of such things. P3482XW, commonly known as Dark Echo, is a barren world—home only to sprawling ruins of a long-lost, unknown, and utterly alien civilisation.
 
 The planet has only the barest traces of an atmosphere, barely breathable for humans. Tectonic shifts produce daily quakes ranging in scale from slight tremors to long upheavals that topple features across an area. Magma flows and other volcanic activity are also present, as the world undergoes changes reminiscent of a planet in the final throes of life.
 
@@ -3516,9 +3516,9 @@ Depending on how the battle is going, the GM can have other infected servitors a
 
 “S’a good place. Lotsa fings tryin’ ta kill you, lotsa fings ta kill. Big fings dere. Like, really big. Umies dere to fight, too. Dey got no dakka—not any more, anyways. Just stickas. Back when, dey wuz s’posed to have mega dakka, but da Orks put a stop ta dat, hur hur hur.”
 
-–Septikk da Blagga, Blood Axe Nob G
+–Septikk da Blagga, Blood Axe Nob
 
-regorn is a savage, feral planet, a world replete with steaming jungles, colossal beasts, and volcanic activity on a vast scale. Its proud, peculiarly mannered, and primitive human population clings grimly to the planet’s ever-shifting tectonic plates like fleas embedded in the hide of a raging beast, beset on all sides by warlike rival tribes, bizarre megafauna, and the depredations of brutal and cunning xenos mercenaries.
+Gregorn is a savage, feral planet, a world replete with steaming jungles, colossal beasts, and volcanic activity on a vast scale. Its proud, peculiarly mannered, and primitive human population clings grimly to the planet’s ever-shifting tectonic plates like fleas embedded in the hide of a raging beast, beset on all sides by warlike rival tribes, bizarre megafauna, and the depredations of brutal and cunning xenos mercenaries.
 
 The world swings pugnaciously through a tight orbit around its middle aged yellow star, in a manner resembling an apex predator pacing tirelessly within a cage. It is one of the lesser known worlds of the Cyclopia Sub-Sector, a primitive and little regarded outcast in a region which seeks to portray itself as a mercantile and manufacturing hub in Askellon. While the planet has a formal tithe rating based upon the theoretical export of timber and foodstuffs, it has no actual planetary governor or Adeptus Administratum presence. No sub-sector commander has seen fit to allocate resources to collect its tithe for millennia; this is largely due to adverse local Warp conditions which impede reliable shipping. As such, Gregorn sees little interaction with the rest of Askellon. Indeed, it is suspected to be one of a number of potential bases for rampaging xenos pirates in recent decades, though the Askellian Navy has notably failed to bring these miscreants to battle.
 
@@ -4014,9 +4014,9 @@ Possible Complications:
 
 “On this day of remembrance we raise another 300 statues, one for each year of suffering. May they stand tall until our bones are but dust!”
 
-–Lapidariax Aeliana Septima IX V
+–Lapidariax Aeliana Septima IX
 
-ouxis Prime is a world as much a benefactor as it is a victim of the unpredictable Pandaemonium. Now sitting along the Grand Processional, it has become a valuable location for many of the passages between the Rubicon and Cyclopia Sub- Sectors. Most know it, though, for the massive statuary; its surface is covered with towering sculptures, while its people live in endless subterranean cities that cut deeper into the crust with each passing generation. Famed across Askellon and beyond for the exquisite craftsmanship of its people, it is a world that saw terrible conflicts and devastation mould its populace.
+Vouxis Prime is a world as much a benefactor as it is a victim of the unpredictable Pandaemonium. Now sitting along the Grand Processional, it has become a valuable location for many of the passages between the Rubicon and Cyclopia Sub- Sectors. Most know it, though, for the massive statuary; its surface is covered with towering sculptures, while its people live in endless subterranean cities that cut deeper into the crust with each passing generation. Famed across Askellon and beyond for the exquisite craftsmanship of its people, it is a world that saw terrible conflicts and devastation mould its populace.
 
 #### A Minor Beauty
 
@@ -4524,9 +4524,9 @@ There is little time for further searching as one or more Stalkers appear, carry
 
 “The insects were gigantic; one of them batted a Chimera over like it was nothing. We hid under a tree to try and avoid them, and then the tree ate Jones!”
 
-th –Sgt Kellin Areis, Cadian 478 L
+th –Sgt Kellin Areis, Cadian 478
 
-ocated in the Stygies Cluster, Yanth is a world where nearly everything living on it is utterly hostile. A standing Imperial warning beacon is in place near the world, warning anyone who approaches to stay away. In the past, many gave Yanth a wide berth, valuing their own lives more than any exploration of the planet. However, recent discoveries on the world have made it a much more appealing destination, danger or not.
+Located in the Stygies Cluster, Yanth is a world where nearly everything living on it is utterly hostile. A standing Imperial warning beacon is in place near the world, warning anyone who approaches to stay away. In the past, many gave Yanth a wide berth, valuing their own lives more than any exploration of the planet. However, recent discoveries on the world have made it a much more appealing destination, danger or not.
 
 #### Deadly Beauty
 
@@ -5096,9 +5096,9 @@ Inside the ship, the PCs can find a variety of xenos technology and relics, most
 
 “They travel the stars without the horrible necessities of the Immaterium. I would sacrifice half of Askellon to hold that secret in my hands.”
 
-–Kakistin Dostern, Heretek Lord of the Brass League T
+–Kakistin Dostern, Heretek Lord of the Brass League
 
-here exists a shadowy realm between the harsh dimensions of realspace and the roiling madness of the Warp. This is the webway, a series of labyrinthine passageways used for both travel and existence. The Eldar currently control and inhabit most of this domain, though their legends hold that it was created and bequeathed to them aeons ago by a race they called the Old Ones. The Eldar use it to travel from star to star and world to world, via portals—some so small they barely fit a single figure, others so large that entire starships pass through comfortably.
+There exists a shadowy realm between the harsh dimensions of realspace and the roiling madness of the Warp. This is the webway, a series of labyrinthine passageways used for both travel and existence. The Eldar currently control and inhabit most of this domain, though their legends hold that it was created and bequeathed to them aeons ago by a race they called the Old Ones. The Eldar use it to travel from star to star and world to world, via portals—some so small they barely fit a single figure, others so large that entire starships pass through comfortably.
 
 Webway travel even allows emergence directly onto planetary surfaces, allowing Eldar to rapidly appear and leave anywhere a portal exists. The system once intertwined the galaxy, but when the prideful Eldar fell and Slaanesh was born, the Warp-eruption shattered many of the passages. Eldar still rely on it for interstellar voyages; they could travel through the Warp, but to do so would be to invite the attention of She Who Thirsts. Thus the Eldar and the webway are co-dependent, and perhaps each can only exist with the support of the other.
 
@@ -5114,9 +5114,9 @@ Other creatures exist in the webway, be they ones who somehow evolved there or w
 
 “Our path is clear, yet the way is shadowed.”
 
-–Farseer Mandr’thiel D
+–Farseer Mandr’thiel
 
-rifting silently through the void, Craftworld Miandrothe haunts the Askellon Sector, striking without warning and leaving no trace. While the Askellian authorities know all too well of the Eldar Corsairs that plague shipping and outposts across the sector, the presence of a mighty craftworld within Askellon’s bounds remains unknown to the Imperium. However, with each passing year, Miandrothe becomes more active, striking at targets across the sector for reasons known perhaps only to Farseer Mandr’thiel. If this continues, it is inevitable that Askellon realises it has more to worry about than Eldar raiders and pirates.
+Drifting silently through the void, Craftworld Miandrothe haunts the Askellon Sector, striking without warning and leaving no trace. While the Askellian authorities know all too well of the Eldar Corsairs that plague shipping and outposts across the sector, the presence of a mighty craftworld within Askellon’s bounds remains unknown to the Imperium. However, with each passing year, Miandrothe becomes more active, striking at targets across the sector for reasons known perhaps only to Farseer Mandr’thiel. If this continues, it is inevitable that Askellon realises it has more to worry about than Eldar raiders and pirates.
 
 Miandrothe is an awesome sight—though only a handful of humans have ever seen it. Many kilometres long, it is much more a city than a vessel. The elegant, swooping architecture supports a chain of vast domes and spires of wraithbone. Within, thousands of chambers provide everything the inhabitants might need in their long lives, entire cities of splendid, techno-organic architecture, with psychic Bonesingers ever shaping and adding to the living ship-state as needed.
 
@@ -5566,9 +5566,9 @@ If, however, the Acolytes were particularly helpful or showed an unexpected leve
 
 –Jessen Ral, one of the few survivors
 
-of the Massacre on Harron’s Hold T
+of the Massacre on Harron’s Hold
 
-he first rumblings of Dark Eldar involvement in Askellon came from the far off world of Harron’s Hold, a minor colony on the very edge of Askellian space. This planet had little direct contact with the Imperium, only visited every few decades by the agents of the Adeptus Administratum to collect tithes. On their last routine outing to Harron’s Hold, they found the colony almost devoid of all life. The buildings and other structures were untouched, with food still on the table in many locations. After searching for hours, the team was finally able to locate a family hidden deep within a cellar, terrified beyond belief. They spoke of nightmarish forms arriving in the middle of the night, taking the townsfolk and disappearing as quickly as they came. A more detailed search revealed small amounts of blood and other signs of fighting, along with a few barbed shards that appeared to be a form of splinter ammunition common to the Dark Eldar. The family was relocated under the orders of a grim, nameless individual for further interrogation and examination concerning their encounter, while the colony was abandoned and “cleansed” from orbit out of precaution.
+The first rumblings of Dark Eldar involvement in Askellon came from the far off world of Harron’s Hold, a minor colony on the very edge of Askellian space. This planet had little direct contact with the Imperium, only visited every few decades by the agents of the Adeptus Administratum to collect tithes. On their last routine outing to Harron’s Hold, they found the colony almost devoid of all life. The buildings and other structures were untouched, with food still on the table in many locations. After searching for hours, the team was finally able to locate a family hidden deep within a cellar, terrified beyond belief. They spoke of nightmarish forms arriving in the middle of the night, taking the townsfolk and disappearing as quickly as they came. A more detailed search revealed small amounts of blood and other signs of fighting, along with a few barbed shards that appeared to be a form of splinter ammunition common to the Dark Eldar. The family was relocated under the orders of a grim, nameless individual for further interrogation and examination concerning their encounter, while the colony was abandoned and “cleansed” from orbit out of precaution.
 
 After the incident at Harron’s Hold, there were no confirmed Dark Eldar sightings or incidents for some time, leading most to believe that the loss of the colony was an isolated incident. Other populations, such as Kalto’s, had vanished throughout Askellon’s history, though, and there have been other incidents since Harron’s Hold, leaving many now to believe the Dark Eldar have been more active than previously believed.
 
@@ -6744,9 +6744,9 @@ Possible Complications:
 
 “They might wear the garb of jesters, but trust me—when they are around, no one is laughing.”
 
-–Rogue Trader Lady-Captain Hesiah Luftius T
+–Rogue Trader Lady-Captain Hesiah Luftius
 
-he Eldar Harlequins are followers of the Eldar trickster deity Cegorach, the Laughing God. They serve no single faction of Eldar, but instead dwell in the shattered corners of the webway, wandering from world to world through the interspacial tunnels, visiting craftworlds, Exodite worlds, and even the Dark Eldar’s mirror realm of Commorragh as they will. Such freedom to roam is a symbol of the great importance placed on the Harlequins’ role in Eldar society—they emerge from the webway unbidden, staging spellbinding artistic performances and treating with their kin on the eve of terrible battles or other momentous events. They are guardians of ancient knowledge, stored within the vast repository of terrible lore known as the Black Library—the location of which is one of the most closely guarded secrets in the galaxy. The Harlequins embody an age-old enigma that has haunted the Eldar since the fall, for they alone know how to deny Slaanesh, and keep their souls burning bright.
+The Eldar Harlequins are followers of the Eldar trickster deity Cegorach, the Laughing God. They serve no single faction of Eldar, but instead dwell in the shattered corners of the webway, wandering from world to world through the interspacial tunnels, visiting craftworlds, Exodite worlds, and even the Dark Eldar’s mirror realm of Commorragh as they will. Such freedom to roam is a symbol of the great importance placed on the Harlequins’ role in Eldar society—they emerge from the webway unbidden, staging spellbinding artistic performances and treating with their kin on the eve of terrible battles or other momentous events. They are guardians of ancient knowledge, stored within the vast repository of terrible lore known as the Black Library—the location of which is one of the most closely guarded secrets in the galaxy. The Harlequins embody an age-old enigma that has haunted the Eldar since the fall, for they alone know how to deny Slaanesh, and keep their souls burning bright.
 
 Harlequins form travelling bands of warrior-troubadours, whose carefully constructed masques and impressive displays of ritualised mime and acrobatics tell the many strange stories of Eldar mythology. They dress in exotic, multi-coloured costumes, brightly patterned to represent figures from Eldar mythic cycles. They never reveal their faces, but instead conceal them beneath shifting masks known as the agaith, or “false face,” which can assume myriad images at the will of the wearer. In battle, Harlequins draw no delineation between art and war—each pinpoint thrust of a blade, each somersault to avoid an enemy blow, and each whipcord kick to the throat is an act of worship to the Trickster God. It is said that Harlequins’ masks reflect their enemy’s worst nightmares, causing all who oppose them to quail in terror.
 
@@ -7260,9 +7260,9 @@ At the GM’s desire to best fit any ongoing campaign plans, the Silver Coryphé
 
 “Aliens must be eradicated from our worlds, purged from the galaxy, destroyed wherever they appear. However, on occasion, they can be a useful tool…”
 
-–Inquisitor Taarn T
+–Inquisitor Taarn
 
-he Ordo Xenos is devoted to protecting Mankind from the threats of the alien, but situations are rarely simple enough to be reduced to destroying a single target or fighting an obvious enemy. Sometimes, for an Inquisitor to oppose a menace from another species, he needs information or aid that can only come from within the ranks of their foes.
+The Ordo Xenos is devoted to protecting Mankind from the threats of the alien, but situations are rarely simple enough to be reduced to destroying a single target or fighting an obvious enemy. Sometimes, for an Inquisitor to oppose a menace from another species, he needs information or aid that can only come from within the ranks of their foes.
 
 #### Speaking With Aliens
 
@@ -7640,9 +7640,9 @@ Plot Seed: The Chronodex has found its way into the hands of a powerful psyker. 
 
 –Inquisitor Vardin, following the Treaty of Ghallex,
 
-and prior to the Ghallex Massacre O
+and prior to the Ghallex Massacre
 
-fall the Ordos, it is perhaps the function of the Ordo Xenos that has the greatest antiquity, for surely the alien hunters have served humanity for ages untold. While the threat of Chaos was revealed in the dark days of the Horus Heresy, leading to the stewardship of the Ordo Malleus, and the Age of Apostasy spawned the Ordo Hereticus, aliens have been constant foes since man first stepped beyond the solar system of his birth.
+Of all the Ordos, it is perhaps the function of the Ordo Xenos that has the greatest antiquity, for surely the alien hunters have served humanity for ages untold. While the threat of Chaos was revealed in the dark days of the Horus Heresy, leading to the stewardship of the Ordo Malleus, and the Age of Apostasy spawned the Ordo Hereticus, aliens have been constant foes since man first stepped beyond the solar system of his birth.
 
 The following pages provide additional tips for GMs in devising adventures involving Ordo Xenos themes, including insight into the kinds of clues Acolytes could uncover, tools they might employ, and some of the major themes of such investigations.
 

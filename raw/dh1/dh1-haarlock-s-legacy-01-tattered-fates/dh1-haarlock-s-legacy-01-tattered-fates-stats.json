@@ -1,7 +1,7 @@
 {
  "slug": "dh1-haarlock-s-legacy-01-tattered-fates",
  "pages": 71,
- "chars": 263872,
+ "chars": 263867,
  "avg_chars": 3716,
  "empty_pages": [
   4,
@@ -16,9 +16,10 @@
  "rotated_dropped": 1421,
  "table_dropped": 0,
  "running_dropped": 63,
+ "drop_caps": 5,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 3.1,
+ "seconds": 3.0,
  "error": null
 }

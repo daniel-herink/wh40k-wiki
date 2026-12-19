@@ -97,7 +97,7 @@
       "Class": "Melee",
       "Dam": "2d10+6 E",
       "Pen": "6",
-      "Special": "and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or"
+      "Special": "and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or"
      },
      "section": "Power Weapons",
      "y": 202.5
@@ -108,7 +108,7 @@
       "Class": "Melee",
       "Dam": "1d10+2 R",
       "Pen": "2",
-      "Special": "become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to –"
+      "Special": "become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to –"
      },
      "section": "Power Weapons",
      "y": 257.0
@@ -152,7 +152,7 @@
       "Class": "Melee",
       "Dam": "1d10+2 R",
       "Pen": "2",
-      "Special": "determine if anyone in area has been hit, GM assigns hit to random target. Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on"
+      "Special": "Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on"
      },
      "section": "Power Weapons",
      "y": 319.5
@@ -224,7 +224,6 @@
      182.5,
      184.0,
      191.0,
-     193.5,
      196.5,
      202.5,
      205.0,
@@ -233,7 +232,6 @@
      224.5,
      236.0,
      242.5,
-     247.0,
      253.5,
      257.0,
      265.0,
@@ -245,7 +243,6 @@
      305.0,
      307.5,
      313.5,
-     316.0,
      319.5,
      325.0,
      327.5,

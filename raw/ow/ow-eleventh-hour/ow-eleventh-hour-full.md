@@ -85,9 +85,9 @@ For more information about the Only War line, free downloads, answers to rule qu
 
 <!-- page 3 -->
 
-## It is the 41st Millennium F
+## It is the 41st Millennium
 
-or more than a hundred centuries, the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day so that He may never truly die. Yet in His deathless state, the Emperor continues His eternal vigilance. Mighty battlefleets cross the daemon-infested miasma of the Warp, the only route between distant stars, their way lit by the Astronomican, the psychic manifestation of the Emperor’s will. Vast armies engage in battle in His name on uncounted worlds, but for all their multitudes, they are barely enough to hold off the ever-present threat from aliens, heretics, mutants, and worse. To be a man in such times is be one amongst untold billions. It is to live in the cruellest and most bloody regime imaginable. Yet you are not just any individual— you are a Guardsman, called from the masses of humanity to fight the God-Emperor’s wars on the front lines of the galaxy. Glory and honour can be yours as you wage a crusade against the ravening xenos and depraved corruption that threaten the Imperium from all sides.
+For more than a hundred centuries, the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day so that He may never truly die. Yet in His deathless state, the Emperor continues His eternal vigilance. Mighty battlefleets cross the daemon-infested miasma of the Warp, the only route between distant stars, their way lit by the Astronomican, the psychic manifestation of the Emperor’s will. Vast armies engage in battle in His name on uncounted worlds, but for all their multitudes, they are barely enough to hold off the ever-present threat from aliens, heretics, mutants, and worse. To be a man in such times is be one amongst untold billions. It is to live in the cruellest and most bloody regime imaginable. Yet you are not just any individual— you are a Guardsman, called from the masses of humanity to fight the God-Emperor’s wars on the front lines of the galaxy. Glory and honour can be yours as you wage a crusade against the ravening xenos and depraved corruption that threaten the Imperium from all sides.
 
 ## What is Only War?
 
@@ -279,9 +279,9 @@ Name: Frag Grenade Class: Thrown Damage: 2d10 Pen: 0 Range: 18m RoF: S/–/– C
 
 <!-- page 8 -->
 
-## Only War Rules Summary T
+## Only War Rules Summary
 
-he following pages summarise some of the most important rules in the Only War game, especially those needed to play through the preview adventure, Eleventh Hour.
+The following pages summarise some of the most important rules in the Only War game, especially those needed to play through the preview adventure, Eleventh Hour.
 
 ## Character Anatomy
 
@@ -389,9 +389,9 @@ Governing Characteristic: Intelligence A character can employ Tech-Use to repair
 
 <!-- page 10 -->
 
-## Tests T
+## Tests
 
-ests are the basic way of determining success or failure in a game of Only War. When a Player Character performs any task that could have dramatic consequences—affecting the story, a character’s health, a delicate negotiation, the safety of the group, and so on—he should perform a Test.
+Tests are the basic way of determining success or failure in a game of Only War. When a Player Character performs any task that could have dramatic consequences—affecting the story, a character’s health, a delicate negotiation, the safety of the group, and so on—he should perform a Test.
 
 ## The Core Mechanic
 
@@ -427,17 +427,17 @@ There will be instances in which multiple factors make performing a particular a
 
 <!-- page 11 -->
 
-## The Role of Fate T
+## The Role of Fate
 
-he Player Characters in Only War are men and women of promise and skill, who stand out among the teeming masses of the Imperial Guard, and have survived the most hellish of warzones and come through victorious. The role of Fate in a Player Character’s life is what separates him from the countless ranks that he serves alongside. All PCs begin play with a number Fate Points, which is determined at character creation. For some, these Fate Points represent destiny, a sign that the God-Emperor has marked them for greatness. For others, Fate represents simple luck.
+The Player Characters in Only War are men and women of promise and skill, who stand out among the teeming masses of the Imperial Guard, and have survived the most hellish of warzones and come through victorious. The role of Fate in a Player Character’s life is what separates him from the countless ranks that he serves alongside. All PCs begin play with a number Fate Points, which is determined at character creation. For some, these Fate Points represent destiny, a sign that the God-Emperor has marked them for greatness. For others, Fate represents simple luck.
 
 ## Using Fate Points
 
 Fate Points allow a Player Character to manipulate situations by mitigating bad results or turning a mishap into fortune. A Player Character has a limited pool of Fate Points, and when a Fate Point is spent, that pool is reduced by one. Spent Fate Points are restored at the beginning of the next game session, or possibly under special circumstances in the middle of a game session if the GM deems it appropriate. Spending one Fate Point allows for one of the following: • Re-roll a failed Test once. The results of the re-roll are final. • Gain a +10 bonus to a Test. This must be chosen before dice are rolled. • Add an extra Degree of Success to a Test. This may bechosen after dice are rolled. • Count as having rolled a 10 for Initiative. • Instantly remove 1d10 Damage (this cannot affect Critical Damage). • Recover from being Stunned. • Recover all levels of Fatigue.
 
-#### Combat C
+#### Combat
 
-ombat is usually resolved using “structured time,” divided into Rounds, Turns, and Actions. Each character, including Non-Player Characters (NPCs), takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
+Combat is usually resolved using “structured time,” divided into Rounds, Turns, and Actions. Each character, including Non-Player Characters (NPCs), takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
 
 ## Combat Overview
 
@@ -657,9 +657,9 @@ Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e. Surpr
 
 “I can assure you that almost all units of the Scintillan 17th have been withdrawn from the target zones and we will be ready to commence orbital strikes on the Ork vanguard shortly. I also realise that significant elements of the Catachan 223rd have not reached the safe zone. This was always an anticipated risk, and I think I speak for many here when I say: really, who will miss them?”
 
-–Commander-General Pailus, Scintillan 4th Army Group E
+–Commander-General Pailus, Scintillan 4th Army Group
 
-leventh Hour is an introductory adventure intended to give players a chance to experience the Only War Roleplaying Game. In this adventure, the players take on the role of Imperial Guardsmen in one of the God-Emperor’s wars for dominance of the galaxy, pushing back the tides of heretic, mutant, and alien scum which threaten mankind’s very existence. They must face the worst the enemies of the Imperium can throw at them and keep fighting, knowing that they are the thin line that separates the rule of man from chaos, carnage, and death. It is a thankless job and a bloody one, from which there will be no retirement, no respite, and no rest; only in death does duty end for a Guardsman. This adventure can serve as a jumping off point for games of Only War and further adventures for the Player Characters in the endless conflict and war of the 41st Millennium.
+Eleventh Hour is an introductory adventure intended to give players a chance to experience the Only War Roleplaying Game. In this adventure, the players take on the role of Imperial Guardsmen in one of the God-Emperor’s wars for dominance of the galaxy, pushing back the tides of heretic, mutant, and alien scum which threaten mankind’s very existence. They must face the worst the enemies of the Imperium can throw at them and keep fighting, knowing that they are the thin line that separates the rule of man from chaos, carnage, and death. It is a thankless job and a bloody one, from which there will be no retirement, no respite, and no rest; only in death does duty end for a Guardsman. This adventure can serve as a jumping off point for games of Only War and further adventures for the Player Characters in the endless conflict and war of the 41st Millennium.
 
 ## Getting Started
 
@@ -673,9 +673,9 @@ The adventure follows the PCs’ efforts to escape an imminent orbital bombardme
 
 “I’ve seen some miserable balls of dirt in my time, but this place really is a boil on the arse of the Emperor-damned universe. I mean, an 11 hour day and a three hour night: hardly any time to get anything done at all.”
 
-–Sergeant Dryak, 14th Recon, Catachan 233rd T
+–Sergeant Dryak, 14th Recon, Catachan 233rd
 
-he adventure takes place on the moon of Aeyras, orbiting the gas-giant Horon in the Karacallia system, which has become a focal point for Imperial efforts against the Orks in the Spinward Front warzone. The PCs have been deployed to the jungle moon as part of Operation Hammerstrike, in an effort to destroy a vital base for Warboss Grimtoof and his destructive Waaagh! currently raging through the sector. It is a plan that has gone horribly wrong for the Imperial forces, and their sudden strike has fallen into a trap set by one of Grimtoof ’s lieutenants, Thorgoz Foerender of the Bonespite clan. Aeyras is an inhospitable jungle moon, its small green sphere wrapped in a tangled web of carnivorous plants and mindless predators. Only a handful of areas were ever cleared by the first colonists, and these had to be constantly maintained against the assault of the fast-growing flora. When the Severan Dominate established itself, the few human inhabitants of Aeyras were indifferent, eking out their miserable lives in their small, walled towns, with a constant suspicious eye on the nearby, looming jungle trees. Only when the Imperium arrived and began hunting down those loyal to the traitor Severus did Aeyras become important, a place to hide for those fleeing Imperial justice, even if it meant entering the perilous green hell. Then the Orks came, and what few human settlements that survived on Aeyras were put to the torch, their inhabitants killed or fleeing into the jungle. For the Orks, the moon was an ideal base; the harsh jungle was well suited to their physiology and a perfect place to build their strongholds. Almost too late, the Imperium recognised how deeply the Orks were taking root on Aeyras and finally moved against them to deny them this refuge. During their deployment on Aeyras, the Player Characters cross some of its most inhospitable terrain and face some of its most vile predators, not counting the Orks and humans they have to deal with. The journey, which starts at the Teeming, deep in the heart of the Ork-held jungle, and leads back to their landing zone across the Fallow River, is known as the Hard Road; it is
+The adventure takes place on the moon of Aeyras, orbiting the gas-giant Horon in the Karacallia system, which has become a focal point for Imperial efforts against the Orks in the Spinward Front warzone. The PCs have been deployed to the jungle moon as part of Operation Hammerstrike, in an effort to destroy a vital base for Warboss Grimtoof and his destructive Waaagh! currently raging through the sector. It is a plan that has gone horribly wrong for the Imperial forces, and their sudden strike has fallen into a trap set by one of Grimtoof ’s lieutenants, Thorgoz Foerender of the Bonespite clan. Aeyras is an inhospitable jungle moon, its small green sphere wrapped in a tangled web of carnivorous plants and mindless predators. Only a handful of areas were ever cleared by the first colonists, and these had to be constantly maintained against the assault of the fast-growing flora. When the Severan Dominate established itself, the few human inhabitants of Aeyras were indifferent, eking out their miserable lives in their small, walled towns, with a constant suspicious eye on the nearby, looming jungle trees. Only when the Imperium arrived and began hunting down those loyal to the traitor Severus did Aeyras become important, a place to hide for those fleeing Imperial justice, even if it meant entering the perilous green hell. Then the Orks came, and what few human settlements that survived on Aeyras were put to the torch, their inhabitants killed or fleeing into the jungle. For the Orks, the moon was an ideal base; the harsh jungle was well suited to their physiology and a perfect place to build their strongholds. Almost too late, the Imperium recognised how deeply the Orks were taking root on Aeyras and finally moved against them to deny them this refuge. During their deployment on Aeyras, the Player Characters cross some of its most inhospitable terrain and face some of its most vile predators, not counting the Orks and humans they have to deal with. The journey, which starts at the Teeming, deep in the heart of the Ork-held jungle, and leads back to their landing zone across the Fallow River, is known as the Hard Road; it is
 
 #### GM Guidance
 
@@ -749,9 +749,9 @@ Among the only surviving structures in Highbridge, and the only permanent way ac
 
 “Emperor’s teeth, give me Orks any day over these Navy cowards and their orbital bombardments... I can fight Orks.”
 
-–Captain Vanus, Catachan 14th Recon Company T
+–Captain Vanus, Catachan 14th Recon Company
 
-he adventure begins with the Player Characters and their squad entrenched on the rim of the Teeming after weeks of hard fighting up out of the highlands and into the outer Ork fortresses. The GM should read or paraphrase the following to set the scene for the PCs:
+The adventure begins with the Player Characters and their squad entrenched on the rim of the Teeming after weeks of hard fighting up out of the highlands and into the outer Ork fortresses. The GM should read or paraphrase the following to set the scene for the PCs:
 
 It has been several weeks since your company landed on Aeyras as part of Operation Hammerstrike. Members of the Catachan 14th Recon, you have been at the forefront of the fighting for all that time, pushing deeper and deeper into Ork held territory. After several hard battles supporting the forces of the Scintillan 17th, your company has finally reached the Teeming, a vast jungle crater where the Orks have made their primary strongpoint. After a particularly bloody night, your squad has become separated from the rest of your company. You are now holed up in the ruins of an Ork fort, with only your platoon sergeant Dryak and a handful of wounded men. The task of re-joining your platoon greets you with the dawn.
 
@@ -841,9 +841,9 @@ Halbast is a coward and exists to get the PCs into trouble and cause them proble
 
 “Humies know nuffin about dis here filth-water, splashing about like stuck grox when they fink they’s being all quiet-like, when we be watching ‘em, waiting to sink in the knife and lay in the boot.”
 
-–Nezgit Slymoon, Ork Kommando A
+–Nezgit Slymoon, Ork Kommando
 
-t the base of the Switchback the Player Characters reach the Highlands. The GM can read or paraphrase the following:
+At the base of the Switchback the Player Characters reach the Highlands. The GM can read or paraphrase the following:
 
 You see a vast swamp stretching out before your squad in all directions, a heavy fog hanging over it in the hazy light of the afternoon; this is the Hellfen Highlands. Your memories of the weeks of fighting in its fetid waters is still fresh in your mind, a green hell different from your beloved Catachan, but just as dangerous.
 
@@ -961,9 +961,9 @@ Orks are Kommandos, plus there are 3 more in each encounter, while the orbital b
 
 <!-- page 30 -->
 
-## Appendix: Allies and Antagonists T
+## Appendix: Allies and Antagonists
 
-hroughout the adventure there are a number of key NPCs the Players Characters encounter—some may support the Imperium while others seek to destroy it.
+Throughout the adventure there are a number of key NPCs the Players Characters encounter—some may support the Imperium while others seek to destroy it.
 
 #### Bonespite Ork Boyz
 

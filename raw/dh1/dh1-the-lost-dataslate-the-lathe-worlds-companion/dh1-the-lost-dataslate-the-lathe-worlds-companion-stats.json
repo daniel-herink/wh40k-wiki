@@ -1,7 +1,7 @@
 {
  "slug": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
  "pages": 13,
- "chars": 48638,
+ "chars": 48637,
  "avg_chars": 3741,
  "empty_pages": [
   1,
@@ -13,6 +13,7 @@
  "rotated_dropped": 1752,
  "table_dropped": 1018,
  "running_dropped": 12,
+ "drop_caps": 1,
  "tables_rendered": 4,
  "lig_joins": 0,
  "dup_ratio": 0.0,

@@ -1,7 +1,7 @@
 {
  "slug": "dh1-salvation-demands-sacrifice-radical-s-handbook-supplement",
  "pages": 8,
- "chars": 15271,
+ "chars": 15270,
  "avg_chars": 1908,
  "empty_pages": [],
  "body_font_size": 10.0,
@@ -10,6 +10,7 @@
  "rotated_dropped": 216,
  "table_dropped": 0,
  "running_dropped": 7,
+ "drop_caps": 1,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,

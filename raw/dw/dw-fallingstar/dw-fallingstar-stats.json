@@ -1,8 +1,8 @@
 {
  "slug": "dw-fallingstar",
  "pages": 36,
- "chars": 133670,
- "avg_chars": 3713,
+ "chars": 133659,
+ "avg_chars": 3712,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 130901,
@@ -10,6 +10,7 @@
  "rotated_dropped": 7041,
  "table_dropped": 0,
  "running_dropped": 38,
+ "drop_caps": 11,
  "tables_rendered": 0,
  "lig_joins": 1,
  "dup_ratio": 0.0,

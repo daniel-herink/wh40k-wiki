@@ -185,9 +185,9 @@ Rogue Trader Core Rulebook.
 
 “In darkness, we find the truth as it really is. Not the truth as we see it, gilded by our misconceptions, but the desperate truth unadulterated by light. Not the truth that we wish to see, but the truth that we must see.”
 
-–Astropath Tokorin Scathacha T
+–Astropath Tokorin Scathacha
 
-he adventure begins as the Explorers reach the Solace system. Their recent Warp journey went without incident, and they are carrying a massive cargo of raw materials and war materiel for the planet’s orbiting warehouses. These goods are ultimately destined for the Spinward Front, after they have been properly prepared and sorted by the dutiful labourers of Solace. However, from the perspective of the Explorers, this unremarkable cargo shipment is little more than a cover story.
+The adventure begins as the Explorers reach the Solace system. Their recent Warp journey went without incident, and they are carrying a massive cargo of raw materials and war materiel for the planet’s orbiting warehouses. These goods are ultimately destined for the Spinward Front, after they have been properly prepared and sorted by the dutiful labourers of Solace. However, from the perspective of the Explorers, this unremarkable cargo shipment is little more than a cover story.
 
 The Explorers have travelled from the Jericho Reach to the Calixis Sector following an unspeakably ancient and alien map. Though the destination has become clear to the Explorers, the purpose of the map is still unknown. Some legends claim that the map leads to unimaginable riches, while other, darker tales whisper that its only terminus is the grave of any foolish enough to follow it. Regardless of the truth, the Explorers have set forth to solve its mysteries (and expand their wealth astronomically in the process).
 
@@ -203,9 +203,9 @@ The supposed cache is actually a Necron tomb—a remnant of that forgotten civil
 
 “Some mysteries are too tempting for humans to ignore but too subtle for us to grasp. Thus, fools rush to their deaths, greedily digging up treasures they do not understand well enough to fear.”
 
-–Aristide de Balafrer, Exiled Navigator D
+–Aristide de Balafrer, Exiled Navigator
 
-uring their travels through the Jericho Reach, the characters uncovered a star map, which was clearly of xenos origin. Based upon the circumstances of its recovery, they have reason to believe that it is real. In addition, they suspect it could lead them to powerful xenos artefacts, which could potentially be extremely valuable. Analysing the map revealed a significant complication. The world that they believe holds the xenos cache is within the Calixis Sector of the Imperium, where their Warrant would grant little authority. Worse yet, it seems that planet is already inhabited. The map points to Solace, an Imperial hive world, with strong ties to the Ecclesiarchy (see Gazetteer: Solace on page 6). Even if they were to recover the goods, they would need to pay at least a substantial finder’s fee to the planetary authorities.
+During their travels through the Jericho Reach, the characters uncovered a star map, which was clearly of xenos origin. Based upon the circumstances of its recovery, they have reason to believe that it is real. In addition, they suspect it could lead them to powerful xenos artefacts, which could potentially be extremely valuable. Analysing the map revealed a significant complication. The world that they believe holds the xenos cache is within the Calixis Sector of the Imperium, where their Warrant would grant little authority. Worse yet, it seems that planet is already inhabited. The map points to Solace, an Imperial hive world, with strong ties to the Ecclesiarchy (see Gazetteer: Solace on page 6). Even if they were to recover the goods, they would need to pay at least a substantial finder’s fee to the planetary authorities.
 
 As neither of these seemed like good options, the group recognised they needed to create an alternative plan. Key to any plan would be a legitimate reason to visit Solace. The most obvious—particularly for a Rogue Trader vessel equipped with plenty of cargo capacity—was shuttling raw materials plundered in the Koronus Expanse to support the ongoing war in the Spinward Front. With its manufacturing capacity, Solace was already serving as a prime distribution hub. This could easily serve as a solid justification for visiting the planet. The Explorers quickly— and cheaply—assembled a cargo of materials and set about delivering them to Solace.
 
@@ -331,9 +331,9 @@ As word spreads of this manufacturing and storage capacity, it is likely that el
 
 “It’s not about exploration. It’s not about faith. It’s not even about glory. It’s about profit. Never forget that.”
 
-–Rogue Trader Sun Lee T
+–Rogue Trader Sun Lee
 
-his scene sets the stage for the adventure, offering a bit of backstory to the situation and providing the characters with a framework for the adventure that lies ahead. This begins by imparting a significant amount of information to the players. The adventure begins part way through the story, which is necessary given the constraints of the time available to run it. Game Masters should begin the scene by reading the following aloud, modifying the text as necessary based upon the composition of the party and personalities gleaned from the character introductions:
+This scene sets the stage for the adventure, offering a bit of backstory to the situation and providing the characters with a framework for the adventure that lies ahead. This begins by imparting a significant amount of information to the players. The adventure begins part way through the story, which is necessary given the constraints of the time available to run it. Game Masters should begin the scene by reading the following aloud, modifying the text as necessary based upon the composition of the party and personalities gleaned from the character introductions:
 
 It has taken far longer than you would have hoped, but your vessel has finally transited out of the Warp, entering the Solace system. The ancient map you recovered deep in the Jericho Reach clearly points toward this world as the home to a cache of xenotech. It even specifies the location on the planet and the necessary landmarks. However, humanity long ago colonised this part of the Calixis Sector, and you needed a good cover story to make landfall. Your ship’s cargo hulls are filled with materiel destined for the planet’s orbiting warehouses, before it is sent on to the Spinward Marches. In the meantime, you just hope you can manage to turn some additional profit from those same warehouses while you try to quietly make your way to the surface to investigate the map—and recover whatever might be stored there.
 
@@ -359,9 +359,9 @@ When the Explorers decide to dock with a warehouse to begin transferring cargo o
 
 “Value is not inherent in an object. Value comes from understanding desires and fulfilling them.”
 
-–Rogue Trader Sun Lee T
+–Rogue Trader Sun Lee
 
-he characters have two primary objectives to accomplish through this scene. The first is to find something profitable to take from the system so that they are not travelling away with empty cargo holds. The system is full of goods, but most of them are already on Imperial manifests destined for the Spinward Front. The second is to make their way to the planet so that they can take advantage of the mysterious and ancient map. Travel to the surface could be permissible, but visiting the barren wastelands is likely to draw the attention of the planetary government—which is certain to want a cut. The characters must consider both of these dangers and respond appropriately.
+The characters have two primary objectives to accomplish through this scene. The first is to find something profitable to take from the system so that they are not travelling away with empty cargo holds. The system is full of goods, but most of them are already on Imperial manifests destined for the Spinward Front. The second is to make their way to the planet so that they can take advantage of the mysterious and ancient map. Travel to the surface could be permissible, but visiting the barren wastelands is likely to draw the attention of the planetary government—which is certain to want a cut. The characters must consider both of these dangers and respond appropriately.
 
 ## SCANNING SOLACE
 
@@ -395,9 +395,9 @@ The warehouse representative is Evaine Litmoss. She presents herself as a rigid 
 
 “There are unimaginable profits to be found within the galaxy. Learn to recognise them before anyone else does.”
 
-—Rogue Trader Sun Lee W
+—Rogue Trader Sun Lee
 
-hen the Explorers reach the surface, they encounter a whole new world of complications. Solace’s barren surface is not well suited to sustaining human life. The Explorers need to use breathing filtration just to avoid inhaling the dust and sand particles that are constantly blown across the surface near their target destination. Sometimes the visibility stretches for miles, revealing a stark and uncaring vista. Other times visibility is completely limited by clouds of blowing sand and dust. Naturally, the entrance to the underground facility that their map points out is buried beneath silt that has piled up over hundreds of millennia.
+When the Explorers reach the surface, they encounter a whole new world of complications. Solace’s barren surface is not well suited to sustaining human life. The Explorers need to use breathing filtration just to avoid inhaling the dust and sand particles that are constantly blown across the surface near their target destination. Sometimes the visibility stretches for miles, revealing a stark and uncaring vista. Other times visibility is completely limited by clouds of blowing sand and dust. Naturally, the entrance to the underground facility that their map points out is buried beneath silt that has piled up over hundreds of millennia.
 
 Digging in the wrong place for days or weeks does not lead to an interesting narrative. So, it is assumed that the characters are able to find the correct location relatively quickly. The GM can have the Explorers make a Simple (three Degrees of Success) Exploration Skill Challenge to find the
 
@@ -461,9 +461,9 @@ Once the Scarabs and Warriors are dead, the Explorers might decide to press on i
 
 “Always have your dynasty’s succession in place. Otherwise, if you vanish unexpectedly, all of your work could be for naught as your heirs squabble it away.”
 
-–Rogue Trader Sun Lee T
+–Rogue Trader Sun Lee
 
-he nature of the following scenes should be based upon how much time remains in the adventure, as well as the relative condition of the Explorers. If time is short or the Explorers are already badly injured, then this should be a relatively brief sequence of events. If there is a significant amount of time available or if the characters remain quite healthy, then this can be stretched out further.
+The nature of the following scenes should be based upon how much time remains in the adventure, as well as the relative condition of the Explorers. If time is short or the Explorers are already badly injured, then this should be a relatively brief sequence of events. If there is a significant amount of time available or if the characters remain quite healthy, then this can be stretched out further.
 
 In essence, the xenos cache is the surviving portion of a significant Necron Tomb World. Not all of the sleeping Necron bodies are accessible, but there are some pieces of wargear and cultural artefacts that can be found. Of course, the entire facility has been in a deep sleep for hundreds of thousands of years. Almost none of the equipment is powered up, nor can it be quickly activated. Further, the surviving defensive measures are entirely focused on eliminating any living threats that have entered the complex. Consequently, this portion of the adventure revolves around the Explorers running through dark passages, never knowing the correct way to travel, concerned about how long their torches might last, while pursued by seemingly unbeatable xenos who are focused on their destruction.
 
@@ -611,9 +611,9 @@ Of course, such a strike is certain to draw an immediate inquiry from the planet
 
 “We should depart, Captain. You can hardly squander this newfound wealth on your usual frivolous pursuits if you perish before we make our exit.”
 
-–Idris Cwn’anwn, Bodyguard to Captain Abedare Tigh Hunson O
+–Idris Cwn’anwn, Bodyguard to Captain Abedare Tigh Hunson
 
-nce the Explorers have escaped the Necron tomb, they can decide how to proceed. Particularly generous individuals might wish to do something to aid the stricken Hive Solace. More pragmatic ones could instead focus on escaping before they are assigned duties to do so. A few, particularly those who informed the planetary authorities about the risks, might be interested in obtaining an agreement to provide necessary weapons to fight against the xenos. In any case, they might have a cargo that needs to be transported elsewhere, and they have absolutely gained further insight into the nature of the ancient map they recovered. If time is available, Game Masters can choose to pursue any of these different paths.
+Once the Explorers have escaped the Necron tomb, they can decide how to proceed. Particularly generous individuals might wish to do something to aid the stricken Hive Solace. More pragmatic ones could instead focus on escaping before they are assigned duties to do so. A few, particularly those who informed the planetary authorities about the risks, might be interested in obtaining an agreement to provide necessary weapons to fight against the xenos. In any case, they might have a cargo that needs to be transported elsewhere, and they have absolutely gained further insight into the nature of the ancient map they recovered. If time is available, Game Masters can choose to pursue any of these different paths.
 
 ## PROFIT FACTOR REWARDS
 
@@ -637,9 +637,9 @@ Each Explorer who manages to escape the tomb should receive one of the following
 
 “Dese shiny gitz is tough, but I’z tougher. Kaptin, ya always seems ta find da best fights! Crush ‘em and loot ‘em, boyz! WAAAGH!”
 
-–Dabork, Ork Freebooter T
+–Dabork, Ork Freebooter
 
-he following additional characters play significant roles throughout this scenario, but are not present in the Rogue Trader Core Rulebook.
+The following additional characters play significant roles throughout this scenario, but are not present in the Rogue Trader Core Rulebook.
 
 ## SCARAB SWARM
 

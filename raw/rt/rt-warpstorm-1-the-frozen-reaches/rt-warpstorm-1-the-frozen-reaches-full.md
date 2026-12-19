@@ -105,9 +105,9 @@ The Orks .......................................................................
 
 “Warpstorm (n.): A massive uprising of the Immaterium that bleeds over into reality causing disruption, chaos, and cessation of warp–travel; often a herald of doom.”
 
-—Lexicon Calixia, 35th edition, M39 T
+—Lexicon Calixia, 35th edition, M39
 
-he WARPSTORM TRILOGY is an epic series of adventures, spanning several books, which centres on the exploits of the Explorers as they uncover a great mystery that is hidden within the depths of the Hecaton Rifts and threatens the entire Expanse: a source of tremendous power, that will spell doom for the inhabitants of the Koronus Expanse and the nearby Calixis Sector should it fall into the wrong hands. The series continues in THE CITADEL OF SKULLS, and concludes in THE FALLEN SUN.
+The WARPSTORM TRILOGY is an epic series of adventures, spanning several books, which centres on the exploits of the Explorers as they uncover a great mystery that is hidden within the depths of the Hecaton Rifts and threatens the entire Expanse: a source of tremendous power, that will spell doom for the inhabitants of the Koronus Expanse and the nearby Calixis Sector should it fall into the wrong hands. The series continues in THE CITADEL OF SKULLS, and concludes in THE FALLEN SUN.
 
 ## GAME MASTER’S BACKGROUND
 
@@ -135,9 +135,9 @@ The Forsellis System
 
 “By the Throne, would you look at this! Barely a stone to fly around, no xenos, no grav-tides, nothing. There’s money to be made here, lads. Easy money.”
 
-—Rogue Trader Markus Forsellis N
+—Rogue Trader Markus Forsellis
 
-ear the Coreward end of the God-Emperor’s Scourge, bathed in the faint, flickering, bruisecoloured light of the distant Void Dancer’s Roil, lies the small and unassuming Forsellis system. Centred on the star Forsellis, a brilliant blue giant of immense size and power, it was first charted by the Rogue Trader Markus Forsellis nearly one thousand years ago. It is sparsely inhabited for its size, has little in the way of resources, and no known archaeological or anthropological sites of interest. Its one habitable planet, Damaris, lies halfway between the star and the vast ice fields at the edge of the system and is home to a relatively young and burgeoning Imperial colony. The rest of the system consists mainly of gas giants, barren rocks with trace atmospheres and the aforementioned ice fields, a treacherous, ever-shifting expanse of ice asteroids the size of moons that ring the system like a wall. Beyond this wall lies a wide-open space free of serious navigation hazards like asteroid fields or heavy gravity tides, meaning the system is quite easy to navigate once clear of the ice fields. This easy navigation has turned the system into something of a trading hub, which has allowed Damaris a higher standard of living than would otherwise be possible in such a backwater. While the inner system has been exhaustively charted, and the planets close to Damaris surveyed for any available resources, the system does still hold secrets. The ice fields, known colloquially as The Frozen Reaches, remain largely unexplored due to their treacherous gravity tides and the ever-shifting ice. What little is known about them revolves around the super-massive gas giant Skadi that broods at the outer limits of the Reaches, holding close any secrets it may possess. Sadly, the peace and quiet enjoyed for generations of Damarans is about to be brutally shattered. Savage Orks have massed on the borders of the system, banding together in the wilderness of the Reaches for an assault on Damaris. Calls for help from the Planetary Government have gone largely unanswered, and rumours are that even the Imperium has abandoned the people of Damaris to their ugly fate at the hands of the greenskins.
+Near the Coreward end of the God-Emperor’s Scourge, bathed in the faint, flickering, bruisecoloured light of the distant Void Dancer’s Roil, lies the small and unassuming Forsellis system. Centred on the star Forsellis, a brilliant blue giant of immense size and power, it was first charted by the Rogue Trader Markus Forsellis nearly one thousand years ago. It is sparsely inhabited for its size, has little in the way of resources, and no known archaeological or anthropological sites of interest. Its one habitable planet, Damaris, lies halfway between the star and the vast ice fields at the edge of the system and is home to a relatively young and burgeoning Imperial colony. The rest of the system consists mainly of gas giants, barren rocks with trace atmospheres and the aforementioned ice fields, a treacherous, ever-shifting expanse of ice asteroids the size of moons that ring the system like a wall. Beyond this wall lies a wide-open space free of serious navigation hazards like asteroid fields or heavy gravity tides, meaning the system is quite easy to navigate once clear of the ice fields. This easy navigation has turned the system into something of a trading hub, which has allowed Damaris a higher standard of living than would otherwise be possible in such a backwater. While the inner system has been exhaustively charted, and the planets close to Damaris surveyed for any available resources, the system does still hold secrets. The ice fields, known colloquially as The Frozen Reaches, remain largely unexplored due to their treacherous gravity tides and the ever-shifting ice. What little is known about them revolves around the super-massive gas giant Skadi that broods at the outer limits of the Reaches, holding close any secrets it may possess. Sadly, the peace and quiet enjoyed for generations of Damarans is about to be brutally shattered. Savage Orks have massed on the borders of the system, banding together in the wilderness of the Reaches for an assault on Damaris. Calls for help from the Planetary Government have gone largely unanswered, and rumours are that even the Imperium has abandoned the people of Damaris to their ugly fate at the hands of the greenskins.
 
 ## Damaris
 
@@ -277,9 +277,9 @@ Here are a few tips to help the GM with running this adventure: • Be firm but 
 
 “It is in the crucible of war, the seething cauldron of death and woe, that one finds glory and the measure of his fellow man.”
 
-—Attributed to Lord Solar Macharius A
+—Attributed to Lord Solar Macharius
 
-s the world of Damaris prepares for the threat of invasion from the greenskins of Warlord Snokgritz, the planet has sent out an Astropathic plea for help. Act I consists of heavy roleplaying and intrigue as the Explorers navigate Damaris’ political climate to rally members of the planetary Defence Council to cooperate in the planet’s defence. This allows the Explorers to begin planning for the Ork invasion, which rapidly approaches.
+As the world of Damaris prepares for the threat of invasion from the greenskins of Warlord Snokgritz, the planet has sent out an Astropathic plea for help. Act I consists of heavy roleplaying and intrigue as the Explorers navigate Damaris’ political climate to rally members of the planetary Defence Council to cooperate in the planet’s defence. This allows the Explorers to begin planning for the Ork invasion, which rapidly approaches.
 
 ## THE PLEA FOR AID
 
@@ -543,9 +543,9 @@ Act 1’s objectives may involve the Criminal, Trade, and Creed themes, at the G
 
 “Only in war do you truly get a sense for a person’s worth.”
 
-—Rogue Trader Zacharias deKane D
+—Rogue Trader Zacharias deKane
 
-amaris and the Explorers now prepare for the greenskin onslaught. To assist them in this endeavour, they have (hopefully) managed to persuade at least two of the major NPCs to allow them to lead their forces. Now comes the time to prepare. Once the determined number of days has passed the Ork Warlord Snokgritz begins his attack against what he perceives to be a near–defenceless planet. Act II is where the action of the adventure really begins. Throughout this section, the invasion has been rendered abstractly. The GM can choose to run various battles and
+Damaris and the Explorers now prepare for the greenskin onslaught. To assist them in this endeavour, they have (hopefully) managed to persuade at least two of the major NPCs to allow them to lead their forces. Now comes the time to prepare. Once the determined number of days has passed the Ork Warlord Snokgritz begins his attack against what he perceives to be a near–defenceless planet. Act II is where the action of the adventure really begins. Throughout this section, the invasion has been rendered abstractly. The GM can choose to run various battles and
 
 encounters as he sees fit, making use of the mass–combat rules found in ROGUE TRADER; along with several narrative interludes. Meanwhile, the main invasion runs through a scripted series of events.
 
@@ -857,9 +857,9 @@ There’s a chance that the Explorers were unable to get the support of the NPCs
 
 “Fire! Fire on my position! We’re being overrun! Do it now–”
 
-—Final Transmission of Outer Bunker 22-B W
+—Final Transmission of Outer Bunker 22-B
 
-arlord Snokgritz and his Ork horde are on their way to the planet Damaris, as the Explorers arrive to render aid. Consulting some of his sneakier boyz, the Ork Kommandos, Snokgritz has sent out a vanguard of sorts. The purpose of this force is to establish a beachhead within the outer region of the system called the Frozen Reaches—a dense area filled with all manner of asteroids useful for producing Ork Roks. By setting up a production facility on one of the smaller moons orbiting the mysterious gas giant Skadi, the Orks have a head start in producing enough Roks to invade Damaris. From the time the Explorers arrive, they have 14 days to prepare before the invasion begins. On the day Snokgritz arrives, the invasion begins. This is considered to be Invasion Day 1, and is marked as such on Table 2–6: Invasion Timeline. GMs should use this table to track the invasion as there are events on the table that are to occur on the day indicated. Each one of these events corresponds to either a mission from the Space Mission list of the Ground Mission list (these are described in detail below). As the invasion continues, the players can tell how well they are doing by what areas have been destroyed by the Orks and what areas are still intact. On the fourteenth day after their arrival on Damaris, the Explorers receive a message from the Bulwark. The station’s powerful auspex arrays have detected the arrival of the Orks in force. They should be in range of the stations’ guns in roughly four days. At this point, the Explorers should begin their final preparations for the coming battle.
+Warlord Snokgritz and his Ork horde are on their way to the planet Damaris, as the Explorers arrive to render aid. Consulting some of his sneakier boyz, the Ork Kommandos, Snokgritz has sent out a vanguard of sorts. The purpose of this force is to establish a beachhead within the outer region of the system called the Frozen Reaches—a dense area filled with all manner of asteroids useful for producing Ork Roks. By setting up a production facility on one of the smaller moons orbiting the mysterious gas giant Skadi, the Orks have a head start in producing enough Roks to invade Damaris. From the time the Explorers arrive, they have 14 days to prepare before the invasion begins. On the day Snokgritz arrives, the invasion begins. This is considered to be Invasion Day 1, and is marked as such on Table 2–6: Invasion Timeline. GMs should use this table to track the invasion as there are events on the table that are to occur on the day indicated. Each one of these events corresponds to either a mission from the Space Mission list of the Ground Mission list (these are described in detail below). As the invasion continues, the players can tell how well they are doing by what areas have been destroyed by the Orks and what areas are still intact. On the fourteenth day after their arrival on Damaris, the Explorers receive a message from the Bulwark. The station’s powerful auspex arrays have detected the arrival of the Orks in force. They should be in range of the stations’ guns in roughly four days. At this point, the Explorers should begin their final preparations for the coming battle.
 
 ## MISSIONS
 
@@ -1065,9 +1065,9 @@ The Objectives for Act II all involve the Military theme, but it is possible tha
 
 “Through the strength of our guns and the might of our engines, we will prevail and drive that fiend Snokgritz back to the Undred– undred Teef!”
 
-—Sylvia Locke, Lord-Captain of the Aegis A
+—Sylvia Locke, Lord-Captain of the Aegis
 
-t a critical point in the war, the enigmatic Eldar contact the Explorers. The aloof xenos have come with information that may save the planet and the Explorers with it. They have already contacted the Explorers with an invitation to meet with them, and sent coordinates for the meeting, on the planet below. The climatic act of the adventure has the Explorers gaining help from the Eldar, who know where the Orks have established their Rok production yard. Formulating a plan to get past the deadly asteroid field and destroy the Orks once and for all tests the resources the Explorers have at their disposal. They will either break the backs of the invading Orks, or find themselves fleeing for their lives.
+At a critical point in the war, the enigmatic Eldar contact the Explorers. The aloof xenos have come with information that may save the planet and the Explorers with it. They have already contacted the Explorers with an invitation to meet with them, and sent coordinates for the meeting, on the planet below. The climatic act of the adventure has the Explorers gaining help from the Eldar, who know where the Orks have established their Rok production yard. Formulating a plan to get past the deadly asteroid field and destroy the Orks once and for all tests the resources the Explorers have at their disposal. They will either break the backs of the invading Orks, or find themselves fleeing for their lives.
 
 ## MEETING THE ELDAR
 
@@ -1215,9 +1215,9 @@ The packet of information recovered reveals that Warlord Snokgritz may have been
 
 <!-- page 59 -->
 
-## Aftermath of the Invasion W
+## Aftermath of the Invasion
 
-ith the death of Snokgritz and the end of the Ork attack, Damaris no longer has to worry about greenskin invasion. Of course, Ork spores mean that the planet will always be troubled by small pockets of Orks, although they likely won’t grow to the size necessary to be a real threat. Meanwhile, the citizens of the planet can begin rebuilding their world. The Explorers are now armed with some valuable information, and they have the relic. According to the information they received from the Ork Kroozer, the relic is of some value to Karrad Vall. What purpose it serves can be found in the remainder of the WARPSTORM TRILOGY.
+With the death of Snokgritz and the end of the Ork attack, Damaris no longer has to worry about greenskin invasion. Of course, Ork spores mean that the planet will always be troubled by small pockets of Orks, although they likely won’t grow to the size necessary to be a real threat. Meanwhile, the citizens of the planet can begin rebuilding their world. The Explorers are now armed with some valuable information, and they have the relic. According to the information they received from the Ork Kroozer, the relic is of some value to Karrad Vall. What purpose it serves can be found in the remainder of the WARPSTORM TRILOGY.
 
 The Explorers also have a mystery to solve. Something on the world of Chorda’s Folly caused the Orks to suddenly change course towards Damaris. This is dealt with in the WARPSTORM TRILOGY: THE CITADEL OF SKULLS. Elizabeth Orleans and Jeremiah Blitz both gain a measure of respect for the Explorers. Every one of the Rogue Traders profits greatly from this event, and bonds have been formed that could lead to future adventures. Orleans’ relationship with Damaris depends on whether the planet severed its ties from the Imperium. If it did, she becomes a powerful influence in its affairs in years to come—but if not Orleans continues to maintain a sizeable investment in the world. If she did not obey her orders in the first place, Lord-Captain Locke departs from Damaris to finally report to her superiors. She finds Battlefleet Calixis Sector Command very displeased with her decision to disobey orders, though this is mitigated somewhat by her success (and any favourable reports from DuRanes, see page 44). In the end, Sector Command formally censures her for disobeying orders, but allows her to keep command of Aegis. She is, however, quietly informed that she will never receive promotion or a better command—something that disappoints Locke, but she finds she can live with it as she is at peace with her own honour. In addition, she is permanently transferred to the command of Admiral Horne of Passage Watch 27-Est. The Explorers may likely see more of Locke in the future. It will be some time before General Dante manages to move into a position where he can initiate his coup d’état (if he didn’t try during the invasion). Rest assured that he will be contacting the Explorers when that time arrives—they have a promise to keep. In the end, Damarin politics are shaped greatly by the Explorers’ actions—if they backed Dante he eventually becomes the new Governor of Damaris, if they helped break Damaris free of the Imperium Kapak becomes a puppet for Orleans, and if they supported Kapak he becomes a much stronger and wiser ruler of his planet.
 
@@ -1257,9 +1257,9 @@ THE ORKS • DEFENDERS OF DAMARIS • NAMED CHARACTERS • VEHICLES • STARSHIP
 
 “For every one of you who flees, a home burns at the xenos’ hands!”
 
-—Anonymous Damaris Levy Sergeant T
+—Anonymous Damaris Levy Sergeant
 
-his section contains the rules and stat blocks for the various Non-player Characters—both allies and adversaries— appearing in this adventure. Please note that any weapon profiles factor in any damage bonuses these NPCs may possess, including their Strength bonus in the case of melee weapons.
+This section contains the rules and stat blocks for the various Non-player Characters—both allies and adversaries— appearing in this adventure. Please note that any weapon profiles factor in any damage bonuses these NPCs may possess, including their Strength bonus in the case of melee weapons.
 
 ## THE ORKS
 

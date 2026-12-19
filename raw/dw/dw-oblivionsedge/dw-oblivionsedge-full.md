@@ -69,9 +69,9 @@ Head of Intellectual Property Alan Merrett
 
 “I have seen oblivion’s long curved talons and leathery wings; I have seen it in the soulless eyes of a million ravening beasts and the keening wail of a predator that shall never be sated. And now I see its shadow falling upon this world...”
 
-–Syndalla, Throne Agent of the Ordo Xenos T
+–Syndalla, Throne Agent of the Ordo Xenos
 
-here are few things as utterly terrifying as a full-scale Tyranid invasion of a world. Trapped on the surface as the air fills with alien spores and bio-spawned horrors drop from the sky to devour everything in their path, there is nowhere to run and nowhere to hide. Though a valiant defence or a formidable fortress may buy you a few hours more of life, once begun, a Tyranid invasion becomes as inevitable as the tide, rising slowly but surely to engulf a world and pick it clean of all life. It is a tragic helplessness that hundreds of worlds before Avalos have endured, and hundreds more will endure after, as the Great Devourer darkens skies and extinguishes all hope of salvation in a cloud of marauding bio-constructs and deadly toxins. This is the horror that faces the Battle-Brothers trapped on Avalos in the aftermath of the Lordsholm uprising. Without means of rescue and without the knowledge that help is on the way, they must prepare themselves for the worst. As the glory of their victory over the Broodlord and his nest fades, they must face the realisation that it was a success that came too little too late, and that the fate of Avalos and its millions of citizens was sealed even before the Kill-team’s boots hit the ground. Now, as Hive Fleet Dagon approaches and its fearsome living ships descend on the helpless world, the Battle-Brothers can only ready once more for battle and hope to sell their lives well in the name of the Emperor.
+There are few things as utterly terrifying as a full-scale Tyranid invasion of a world. Trapped on the surface as the air fills with alien spores and bio-spawned horrors drop from the sky to devour everything in their path, there is nowhere to run and nowhere to hide. Though a valiant defence or a formidable fortress may buy you a few hours more of life, once begun, a Tyranid invasion becomes as inevitable as the tide, rising slowly but surely to engulf a world and pick it clean of all life. It is a tragic helplessness that hundreds of worlds before Avalos have endured, and hundreds more will endure after, as the Great Devourer darkens skies and extinguishes all hope of salvation in a cloud of marauding bio-constructs and deadly toxins. This is the horror that faces the Battle-Brothers trapped on Avalos in the aftermath of the Lordsholm uprising. Without means of rescue and without the knowledge that help is on the way, they must prepare themselves for the worst. As the glory of their victory over the Broodlord and his nest fades, they must face the realisation that it was a success that came too little too late, and that the fate of Avalos and its millions of citizens was sealed even before the Kill-team’s boots hit the ground. Now, as Hive Fleet Dagon approaches and its fearsome living ships descend on the helpless world, the Battle-Brothers can only ready once more for battle and hope to sell their lives well in the name of the Emperor.
 
 ## Getting Started
 
@@ -211,9 +211,9 @@ As with the profiles for the Genestealers and the Broodlord from Final Sanction,
 
 “First murderers, renegades, and rebels trying to tear the city apart, now alien horrors raining from the sky! I didn’t sign up for this...”
 
-–Sergeant Gorpan, 117th Lordsholm PDF O
+–Sergeant Gorpan, 117th Lordsholm PDF
 
-blivion’s Edge picks up directly after the events of Final Sanction, carrying on the Tyranid invasion of Avalos and the Battle-Brothers’ role in trying to defeat it. Having dealt with the Broodlord and quelled the rebel uprising (one way or another), the PCs will be recovering from their wounds, restocking their supplies, and generally taking stock of the situation before deciding what to do next. They may also be in the process of dealing with the needs and demands of any surviving notable NPCs, such as Governor Thorsholt or Syndalla.
+Oblivion’s Edge picks up directly after the events of Final Sanction, carrying on the Tyranid invasion of Avalos and the Battle-Brothers’ role in trying to defeat it. Having dealt with the Broodlord and quelled the rebel uprising (one way or another), the PCs will be recovering from their wounds, restocking their supplies, and generally taking stock of the situation before deciding what to do next. They may also be in the process of dealing with the needs and demands of any surviving notable NPCs, such as Governor Thorsholt or Syndalla.
 
 ## Shadow of the Hive Mind
 
@@ -321,9 +321,9 @@ them up into orbit. From their high altitude, the magnitude of the Tyranid invas
 
 “Tyranids don’t take prisoners, and neither shall we. Kill them all!”
 
-–Sergeant Ricanis, 2nd Platoon, Storm Trooper Company O
+–Sergeant Ricanis, 2nd Platoon, Storm Trooper Company
 
-nce they are clear of the city, the Kill-team is flown south for several hours, the peaceful Avalos countryside, farms, and orchards rolling away below them yet to be ravaged by the swarm. Then, after landing at a forward Imperial landing site, they board a shuttle and are ferried into orbit. Holding position on the far side of the planet from the swarm is Cobb’s battle group. As the PCs approach, they see frantic activity around the cruisers as Fury starfighters fly close support and transport shuttles ferry troops and ordinance between the ships. As soon as they arrive on the Emperor’s Wrath they are invited to join with the Fleet Captain in his control chambers. The GM should read or paraphrase the following:
+Once they are clear of the city, the Kill-team is flown south for several hours, the peaceful Avalos countryside, farms, and orchards rolling away below them yet to be ravaged by the swarm. Then, after landing at a forward Imperial landing site, they board a shuttle and are ferried into orbit. Holding position on the far side of the planet from the swarm is Cobb’s battle group. As the PCs approach, they see frantic activity around the cruisers as Fury starfighters fly close support and transport shuttles ferry troops and ordinance between the ships. As soon as they arrive on the Emperor’s Wrath they are invited to join with the Fleet Captain in his control chambers. The GM should read or paraphrase the following:
 
 <!-- page 15 -->
 
@@ -383,9 +383,9 @@ Once the PCs have completed their mission and the swarm has been weakened to the
 
 “Emperor’s blood! Look at the size of that thing!”
 
-–Lieutenant Weyer, 5th Fury Squadron, Emperor’s Wrath T
+–Lieutenant Weyer, 5th Fury Squadron, Emperor’s Wrath
 
-he time has come. Cobb is ready to commit his vessels into open battle with the swarm and the Kill-team must face its final challenge—destroy the hive ship. There are a number of ways in which the PCs can complete this final goal. Unless they want to watch the action from the vista-ports of the Emperor’s Wrath, this is going to mean them boarding the hive ship. The GM shouldn’t push them into this, however, and ideally the daring and dangerous idea of a hit and run attack on the hive ship should come from the players—though of course both Hadros and Cobb can make suggestions concerning the massive tactical advantage should they be able to disable the hive ship’s synapse node and thus disrupt its ability to transmit the hive mind to the rest of the swarm. Before the assault begins, the GM can have the Battle- Brothers join Cobb, Hadros, and their other advisors in the battle cruiser’s command chamber to formulate a plan and lay out the parameters of the mission.
+The time has come. Cobb is ready to commit his vessels into open battle with the swarm and the Kill-team must face its final challenge—destroy the hive ship. There are a number of ways in which the PCs can complete this final goal. Unless they want to watch the action from the vista-ports of the Emperor’s Wrath, this is going to mean them boarding the hive ship. The GM shouldn’t push them into this, however, and ideally the daring and dangerous idea of a hit and run attack on the hive ship should come from the players—though of course both Hadros and Cobb can make suggestions concerning the massive tactical advantage should they be able to disable the hive ship’s synapse node and thus disrupt its ability to transmit the hive mind to the rest of the swarm. Before the assault begins, the GM can have the Battle- Brothers join Cobb, Hadros, and their other advisors in the battle cruiser’s command chamber to formulate a plan and lay out the parameters of the mission.
 
 ## Imperial Assault
 

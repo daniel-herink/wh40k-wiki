@@ -1,7 +1,7 @@
 {
  "slug": "rt-lure-of-the-expanse-traitor-s-nexus",
  "pages": 9,
- "chars": 33208,
+ "chars": 33207,
  "avg_chars": 3689,
  "empty_pages": [],
  "body_font_size": 10.0,
@@ -10,9 +10,10 @@
  "rotated_dropped": 304,
  "table_dropped": 0,
  "running_dropped": 8,
+ "drop_caps": 1,
  "tables_rendered": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 0.4,
+ "seconds": 0.5,
  "error": null
 }

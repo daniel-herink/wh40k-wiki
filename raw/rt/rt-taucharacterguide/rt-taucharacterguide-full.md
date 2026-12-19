@@ -187,9 +187,9 @@ Like most sentient species, Tau can become increasingly unhinged due to the psyc
 
 “Though I stride across strange stars, I trust that my actions are for the Greater Good.”
 
-–Orm’shen, Tau Explorer. T
+–Orm’shen, Tau Explorer.
 
-au believe in the tenets of the Greater Good, their guiding philosophy and the foundation of their budding empire. Tau Explorers might be warriors who wish to spread this philosophy to the stars of the Koronus Expanse, or might be outsiders who have other reasons to have passed through the Jericho Warp-gate. The adventure Twilight Crusade offers GMs with an opportunity to introduce Tau Explorers into the party organically, as Commander Skyroar’s hunter cadre and the Explorers share a common interest—finding the domain of the despicable renegade Vir Modren and seeing that he is vanquished.
+Tau believe in the tenets of the Greater Good, their guiding philosophy and the foundation of their budding empire. Tau Explorers might be warriors who wish to spread this philosophy to the stars of the Koronus Expanse, or might be outsiders who have other reasons to have passed through the Jericho Warp-gate. The adventure Twilight Crusade offers GMs with an opportunity to introduce Tau Explorers into the party organically, as Commander Skyroar’s hunter cadre and the Explorers share a common interest—finding the domain of the despicable renegade Vir Modren and seeing that he is vanquished.
 
 The rules included in this supplement allow players to create their own Tau Explorers, and replace the usual rules for character creation in the Rogue Trader Core Rulebook. When building a Tau Explorer, a player first selects his character’s Classified Competence, a special ability granted to the character that defines how he serves the fire caste. Then, the player generates the Characteristics that define the Explorer’s personal attributes (see page 9). Finally, the player can proceed to spending starting xp. This process is described on page 30 of the Rogue Trader Core Rulebook, and uses the Advancement Tables of the Tau Fire Warrior Career (see page 12).
 
@@ -277,9 +277,9 @@ Table 1–1: Tau Characteristics
 
 Characteristic 2d10+ Weapon Skill 20 Ballistic Skill 25 Strength 20 Toughness 25 Agility 30 Intelligence 30 Perception 25 Willpower 25 Fellowship 25
 
-## Tau Skills T
+## Tau Skills
 
-au Explorers bring with them a wealth of knowledge and experience. Indeed, in the far-flung reaches of the Koronus Expanse, the very existence of the Tau is all but a mystery. As such, Tau Explorers have access to the following new Skills:
+Tau Explorers bring with them a wealth of knowledge and experience. Indeed, in the far-flung reaches of the Koronus Expanse, the very existence of the Tau is all but a mystery. As such, Tau Explorers have access to the following new Skills:
 
 #### Common Lore (Advanced, Investigation)
 
@@ -297,9 +297,9 @@ Intelligence, Groups: Tau Tau: The language of the Tau shares little with most h
 
 “You show great progress, warrior of the Greater Good.”
 
-–Aun’kor, Ethereal Caste. T
+–Aun’kor, Ethereal Caste.
 
-he Tau are a culture truly alien to the citizens of the Imperium. Their ways of war are as mysterious as their day to day lives. As such, Tau Explorers have access to the following new Talents.
+The Tau are a culture truly alien to the citizens of the Imperium. Their ways of war are as mysterious as their day to day lives. As such, Tau Explorers have access to the following new Talents.
 
 #### Blessing of the Ethereals
 
@@ -463,9 +463,9 @@ An Explorer with this Talent may spend a Fate Point and make a Challenging (+0) 
 
 –Commander Blindside to new initiates prior to the
 
-Ta’lissera ritual T
+Ta’lissera ritual
 
-he Fire caste is the military of the Tau Empire, and wages wars with the tools of tactical flexibility and superior weaponry. Those born into the Fire caste have a single destiny: to become warriors in the name of the Greater Good, and to spend their entire lives engaged in the single goal of honing their martial skills. Fire Warriors often grow up solely among others of their kind, and have little to compare their experiences to while young. Their childhood groups, if such a term can be applied to such a rigorously militaristic youth, often continue into service, either as officially bonded teams (La’rua) or serving within the same Hunter Cadre (Kau’ui). The Fire caste’s structure is not too dissimilar to that of other species. Teams are composed of basic warriors, known as Shas’la, led by a team leader, named a Shas’ui. Particularly successful veterans are rewarded with the title of Shas’vre and allowed to pilot the vaunted battlesuits. Fire Warriors awarded their own command are known as Shas’el, whereas the highest level of command carries the weighty honorific of Shas’o.
+The Fire caste is the military of the Tau Empire, and wages wars with the tools of tactical flexibility and superior weaponry. Those born into the Fire caste have a single destiny: to become warriors in the name of the Greater Good, and to spend their entire lives engaged in the single goal of honing their martial skills. Fire Warriors often grow up solely among others of their kind, and have little to compare their experiences to while young. Their childhood groups, if such a term can be applied to such a rigorously militaristic youth, often continue into service, either as officially bonded teams (La’rua) or serving within the same Hunter Cadre (Kau’ui). The Fire caste’s structure is not too dissimilar to that of other species. Teams are composed of basic warriors, known as Shas’la, led by a team leader, named a Shas’ui. Particularly successful veterans are rewarded with the title of Shas’vre and allowed to pilot the vaunted battlesuits. Fire Warriors awarded their own command are known as Shas’el, whereas the highest level of command carries the weighty honorific of Shas’o.
 
 While individual teams rarely shift their composition, barring losses and casualties, the idea of the Cadre is quite flexible and its make-up varies depending on the needs of the battlefield and the war at large. Teams of Fire Warriors always make up the core of a Cadre, but find support from Pathfinders, Crisis Suit teams, Kroot auxiliaries, drone
 
@@ -577,9 +577,9 @@ Advance Cost Type Prerequisites Climb +20 200 Skill Climb +10 Interrogation +20 
 
 “The Greater Good, you say? Greater for who, exactly?”
 
-–Rogue Trader Kalos Norne A
+–Rogue Trader Kalos Norne
 
-lternate Career Ranks represent diversions and differing branches to a character’s basic Career Path. These might be the result of exposure to new cultures or agencies in the Expanse, hidden secrets a character chooses to reveal to his fellow Explorers, or the result of specialised training or equipment a character has gained in his travels. Note that these Alternate Career Ranks do not fundamentally change a character’s nature; if a character is following the Arch-militant Career Path, then his path stays focused on martial abilities and conflict. Rather, they signify a character’s experiences moving along a side path, learning new abilities and gaining new experiences along the way.
+Alternate Career Ranks represent diversions and differing branches to a character’s basic Career Path. These might be the result of exposure to new cultures or agencies in the Expanse, hidden secrets a character chooses to reveal to his fellow Explorers, or the result of specialised training or equipment a character has gained in his travels. Note that these Alternate Career Ranks do not fundamentally change a character’s nature; if a character is following the Arch-militant Career Path, then his path stays focused on martial abilities and conflict. Rather, they signify a character’s experiences moving along a side path, learning new abilities and gaining new experiences along the way.
 
 Alternate Career Ranks can let a player differentiate and personalise his character, especially in situations where several players have chosen the same Career. Based on the new directions a player wishes his Explorer to follow, he might find his character evolving in ways the player had not initially anticipated when creating him.
 
@@ -625,9 +625,9 @@ After a particularly hard-won battle against the Rak’Gol, Bah’tho the Battle
 
 “I am the tip of the Spear.”
 
-–Pathfinder Shas’ui Moh’re T
+–Pathfinder Shas’ui Moh’re
 
-hough the Tau Empire relies on technology for many battlefield tasks, including surveillance and reconnaissance, there are some tasks that even the most advanced drones and sophisticated sensors cannot be trusted to handle alone. To this end, the Fire Caste employs Pathfinders, who act as its eyes on the fields of battle. These warrior-scouts stalk ahead of the main force, acting covertly even before battle is joined to ensure the ultimate victory of the Tau Empire. Typically armoured in light reconnaissance armour, Pathfinders reconnoitre behind enemy lines, using their marker lights to illuminate high-value targets for heavier ordnance or eliminating sentries with deadly precision weaponry.
+Though the Tau Empire relies on technology for many battlefield tasks, including surveillance and reconnaissance, there are some tasks that even the most advanced drones and sophisticated sensors cannot be trusted to handle alone. To this end, the Fire Caste employs Pathfinders, who act as its eyes on the fields of battle. These warrior-scouts stalk ahead of the main force, acting covertly even before battle is joined to ensure the ultimate victory of the Tau Empire. Typically armoured in light reconnaissance armour, Pathfinders reconnoitre behind enemy lines, using their marker lights to illuminate high-value targets for heavier ordnance or eliminating sentries with deadly precision weaponry.
 
 Members of the Fire caste chosen for this advance battlefield role are usually adept at the art of stealth, able to use the environment to their advantage and move between enemy patrols without attracting attention. This can be to gather intelligence, or to place and activate homing beacons, positional relays, or other equipment that helps their force to gain a crucial edge when the battle begins in earnest. Once the shots begin to fly, Pathfinders are frequently tasked with suppressing or identifying specific enemy forces for obliteration by Crisis Teams or Broadsides, or eliminating infantry targets with their pulse carbines. Some Pathfinders are entrusted with the newly developed ion rifle instead, a deadly but unstable weapon that gives Pathfinder teams the ability to bring down heavier foes, including armoured infantry and light vehicles. Though operating this weapon can be extremely dangerous, it is a risk most Pathfinders are happy to take in the name of the Greater Good. Such is the way of the guiding philosophy of the Tau Empire, and thus the way of its Pathfinders.
 
@@ -667,9 +667,9 @@ Whenever this Explorer succeeds on a Dodge or Parry Test to avoid an attack made
 
 “I guide the Empire’s fury.”
 
-–Tahm’eo, Firesight Marksman T
+–Tahm’eo, Firesight Marksman
 
-he Tau way of war hinges upon using technology to its utmost, and it is the many sophisticated machines the Tau Empire wields that have allowed it to spread across the stars so rapidly. Drones are automated combat support units and are an integral part of the Tau Empire’s strategy for conquest. These combat automatons house artificial intelligences capable of independent initiative and problem solving. However, despite the undeniable effectiveness of drones acting alone on the battlefield, a Fire caste warrior skilled in directing them can make drones much, much deadlier. In addition to improving their accuracy, a warrior guiding drones can ensure that they fight both tactically and strategically, making critical judgements on which targets are truly the most important and when to hold steadfast or make tactical retreats.
+The Tau way of war hinges upon using technology to its utmost, and it is the many sophisticated machines the Tau Empire wields that have allowed it to spread across the stars so rapidly. Drones are automated combat support units and are an integral part of the Tau Empire’s strategy for conquest. These combat automatons house artificial intelligences capable of independent initiative and problem solving. However, despite the undeniable effectiveness of drones acting alone on the battlefield, a Fire caste warrior skilled in directing them can make drones much, much deadlier. In addition to improving their accuracy, a warrior guiding drones can ensure that they fight both tactically and strategically, making critical judgements on which targets are truly the most important and when to hold steadfast or make tactical retreats.
 
 Some members of the Fire caste with a particular aptitude for technology are assigned to closely manage drones, as a firesight marksman directing a team of sniper drones or as a Shas’ui equipped with a drone controller system. Though drones possess sufficiently complex artificial intelligences to act upon their own initiative, they are designed to be most effective when working in concert with a skilled Fire caste operator. Under the control of such a warrior, drones become incredibly formidable, ripping apart their foes with tightly-placed bursts of fire or moving in perfect tandem with the rest of the squad. When fighting alongside a squad of Fire Warriors or Pathfinders, drones act in a supporting role, augmenting the squad’s firepower or performing specialised tasks that a Tau warrior could not undertake alone. A warrior controlling drones often continues to fight even as he guides his mechanical aides, giving the drones just enough guidance to maximise their automated lethality while placing careful shots of his own.
 
@@ -725,9 +725,9 @@ Incomprehensibly, they show a strong preference toward more recently produced ar
 
 “Long ago, when I was a Shas’la, I fought at the Scouring of Nomolos. My squad was pinned, and our numbers badly diminished. It seemed as though the time of our final sacrifice had come, and we stood before the horde of gue’la, ready for our end. Defeat was certain, and we intended to die well for the Greater Good. But then, I looked up and saw the Commander, blazing by like a crimson meteor, his weapons alight. He plunged into the enemy ranks, one warrior against an army, and yet he fought with the utmost certainty of his victory. A cheer went up through the ranks, and it became a roar as we surged forward for the glory of the Fire caste and the Tau Empire.”
 
-–Sub-Commander Starspear, on the Seonn Expedition T
+–Sub-Commander Starspear, on the Seonn Expedition
 
-he greatest heroes of the Fire caste are those who stride to war in mighty, armoured battlesuits. The pride of the Fire caste rests upon its pilots, for battlesuits are among the most important symbols of the Tau Empire. In these machines, members of the Fire caste can watch ingenuity triumph over savagery and ambition vanquish complacency. A battlesuit pilot ensconced in a one of these machines can weather some of the harshest conditions the elements can muster, glide through the void, and annihilate foes he could never hope to vanquish otherwise.
+The greatest heroes of the Fire caste are those who stride to war in mighty, armoured battlesuits. The pride of the Fire caste rests upon its pilots, for battlesuits are among the most important symbols of the Tau Empire. In these machines, members of the Fire caste can watch ingenuity triumph over savagery and ambition vanquish complacency. A battlesuit pilot ensconced in a one of these machines can weather some of the harshest conditions the elements can muster, glide through the void, and annihilate foes he could never hope to vanquish otherwise.
 
 Battlesuits range considerably in size and power, and different pilots configure their weapons platforms in radically different ways. While the XV8 Crisis battlesuit is the most widely used battlesuit, there are many different variants in use across the Tau Empire, and thus individual battlesuit pilots often have their own machines retrofitted or modified to the exact needs of their cadre. Some pilots are best suited to agile XV25 Stealth Suits, while others have a greater aptitude for the operation of XV88 Broadside Batlesuits based on the incredible firepower these
 
@@ -785,9 +785,9 @@ This Explorer may use his Pilot (Personal) Skill in place of his Acrobatics, Dod
 
 “Strive always to place yourself where your enemy cannot attack and to attack where your enemy cannot defend.”
 
-–The Tau Doctrine of War T
+–The Tau Doctrine of War
 
-he Tau are an extremely advanced technological species. Many of their weapon and equipment designs far exceed those of the Imperium or a great many other species in the galaxy. Many Explorers and Rogue Traders eagerly pursue any and all clues pertaining to their existence in the Koronus Expanse. Given the distance between the Expanse and the Tau Empire, these occurrences are exceedingly rare.
+The Tau are an extremely advanced technological species. Many of their weapon and equipment designs far exceed those of the Imperium or a great many other species in the galaxy. Many Explorers and Rogue Traders eagerly pursue any and all clues pertaining to their existence in the Koronus Expanse. Given the distance between the Expanse and the Tau Empire, these occurrences are exceedingly rare.
 
 ## TAU EQUIPMENT
 
@@ -985,9 +985,9 @@ Movement: 6/12/18/36 Wounds: 12 Armour: Machine (4 all) Total TB: 4 Skills: Awar
 
 “Your strike should land before your quarry realises that it has been launched. Kill your foe before he knows you exist and he can never pose a threat to you.”
 
-–Shas’o Haid’ur (Commander Blindside) T
+–Shas’o Haid’ur (Commander Blindside)
 
-he Tau philosophy of warfare might revolve around ancient, timeless principles, but its practice is firmly rooted in recent innovations. The most striking and iconic of these creations is the battlesuit, and it is these humanoid machines that levels the battlefield between the Tau and the other species of the brutal 41st Millennium. The Tau might lack the brute force of the Orks, the grace of the Eldar, or humanity’s savage tendency towards the overzealous application of power, but a battlesuit can allow a single warrior to compensate for these disadvantages and overcome physically superior foes through the power of technological innovation.
+The Tau philosophy of warfare might revolve around ancient, timeless principles, but its practice is firmly rooted in recent innovations. The most striking and iconic of these creations is the battlesuit, and it is these humanoid machines that levels the battlefield between the Tau and the other species of the brutal 41st Millennium. The Tau might lack the brute force of the Orks, the grace of the Eldar, or humanity’s savage tendency towards the overzealous application of power, but a battlesuit can allow a single warrior to compensate for these disadvantages and overcome physically superior foes through the power of technological innovation.
 
 The Tau first began developing battlesuit technology during the First Sphere Expansion. The first generations of battlesuits, the T-series, saw use during this period of explosive growth of the Tau Empire. Though lumbering and inefficient when compared to their descendants, the T-series allowed the Fire caste to engage foes otherwise beyond their abilities—and also gave the Earth caste a critical opportunity to pioneer and field test many technologies that would be crucial to the development of later models.
 
@@ -1307,9 +1307,9 @@ An onager gauntlet cannot be used for a Swift Attack or Lightning Attack Action.
 
 <!-- page 39 -->
 
-## Tau Battlesuit Profiles T
+## Tau Battlesuit Profiles
 
-hese profiles detail the battlesuits available to Tau Explorers. Each profile includes a number of specifications and available systems, presented as follows: Armour Points: How many Armour Points the battlesuit provides for the locations listed. This functions in exactly the same manner as Armour Points detailed on page 137 of the Rogue Trader Core Rulebook.
+These profiles detail the battlesuits available to Tau Explorers. Each profile includes a number of specifications and available systems, presented as follows: Armour Points: How many Armour Points the battlesuit provides for the locations listed. This functions in exactly the same manner as Armour Points detailed on page 137 of the Rogue Trader Core Rulebook.
 
 Hard Points: The number of Hard Points available to the battlesuit for Support and Weapon Systems (see Hard Points on page 28).
 
