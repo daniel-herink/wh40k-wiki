@@ -127,14 +127,36 @@ def norm_cells(cells: dict, header: list[str]) -> dict:
     return c
 
 
+TITLE_RE = re.compile(r"Table \d+\s*[–—-]\s*\d+:?\s*[A-Z][\w &,'’()/-]{2,60}")
+
+
 def table_titles(md_path: Path) -> dict[int, list[str]]:
     """page -> ["Table 5–16: Tools", ...] from the prose extraction."""
     body = md_path.read_text(errors="replace").split("\n---\n", 1)[-1]
     parts = re.split(r"^<!-- page (\d+) -->$", body, flags=re.M)
     out = {}
     for i in range(1, len(parts), 2):
-        out[int(parts[i])] = [re.sub(r"\s+", " ", t).strip() for t in
-                              re.findall(r"Table \d+\s*[–—-]\s*\d+:?\s*[A-Z][\w &,'’()/-]{2,60}", parts[i + 1])]
+        out[int(parts[i])] = [re.sub(r"\s+", " ", t).strip() for t in TITLE_RE.findall(parts[i + 1])]
+    return out
+
+
+def table_marker_titles(md_path: Path) -> dict[int, list[str | None]]:
+    """page -> for each written-back table on that page (in order), the last table title printed before its
+    marker on that page, or None. DW Living Errata p12 has Grenades, Table 13-2 Tau Weapons and Table 13-3
+    Tyranid Weapons on one page: the page's first title must not label all three."""
+    body = md_path.read_text(errors="replace").split("\n---\n", 1)[-1]
+    parts = re.split(r"^<!-- page (\d+) -->$", body, flags=re.M)
+    out = {}
+    for i in range(1, len(parts), 2):
+        last, seen = None, []
+        # only a title on a line of its own counts (a caption); "(see Table 1-8: Melee Weapons, page 131)" in
+        # running prose is a cross-reference (RT Into the Storm p144)
+        for m in re.finditer(rf"^({TITLE_RE.pattern})\s*$|^<!-- table: ", parts[i + 1], flags=re.M):
+            if m.group(1):
+                last = re.sub(r"\s+", " ", m.group(1)).strip()
+            else:
+                seen.append(last)
+        out[int(parts[i])] = seen
     return out
 
 
@@ -199,18 +221,33 @@ def collect(manifest, raw_dir: Path, only, aliases):
         tables = json.loads(tj.read_text())["tables"]
         descs = {(e["table"], e["row"]): e for e in json.loads(dj.read_text())["descriptions"]}
         titles = table_titles(md)
+        marker_titles = table_marker_titles(md)
+        page_counts = defaultdict(int)
+        for t in tables:
+            page_counts[t["page"]] += 1
+        page_seen = defaultdict(int)
         for ti, t in enumerate(tables):
             title = title_for(titles, t["page"])
+            k = page_seen[t["page"]]
+            page_seen[t["page"]] += 1
+            mt = marker_titles.get(t["page"], [])
+            # several tables on one page: use the title printed just before this one, when the write-back markers
+            # line up one-to-one with the extracted tables (otherwise keep the page-level title)
+            if page_counts[t["page"]] > 1 and len(mt) == page_counts[t["page"]] and mt[k]:
+                title = re.sub(r"\s*\((cont|continued)\)\s*$", "", mt[k], flags=re.I)
             for ri, r in enumerate(t["rows"]):
                 raw_name = r["cells"].get("Name", "")
                 name = clean_name(raw_name)
                 if not name or len(name) > 70:
                     continue
                 canon = aliases.get(name, aliases.get(norm_key(name), name))
+                # a section label that is itself a table title ("Table 13–2: Tau Weapons", printed inside the
+                # table box on DW Living Errata p12) names this row's table better than the page-level guess
+                row_title = r.get("section") if TITLE_RE.fullmatch(r.get("section") or "") else title
                 # classify on the canonical name too: DH1/RT list grenades as "Frag", "Krak" under a weapons table
-                kind = page_kind(t["kind"], canon, title, r["cells"])
+                kind = page_kind(t["kind"], canon, row_title, r["cells"])
                 key = (kind if kind in ("weapon", "armour", "force-field") else "gear", norm_key(canon))
-                cat = gear_category(title, name, kind) if key[0] == "gear" else None
+                cat = gear_category(row_title, name, kind) if key[0] == "gear" else None
                 it = items.setdefault(key, {"name": canon, "kind": kind, "category": cat, "appearances": [],
                                             "names_seen": set()})
                 it["names_seen"].add(name)
@@ -220,7 +257,7 @@ def collect(manifest, raw_dir: Path, only, aliases):
                 it["appearances"].append({
                     "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
                     "priority": rec["priority"], "book_type": rec["book_type"], "page": t["page"],
-                    "table_title": title, "section": r.get("section"), "cells": norm_cells(r["cells"], t["header"]),
+                    "table_title": row_title, "section": r.get("section"), "cells": norm_cells(r["cells"], t["header"]),
                     "name_in_book": name, "footnotes": t.get("footnotes", []), "corrected": r.get("corrected", {}),
                     "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
                     "desc_match": e.get("match"), "desc_heading": e.get("heading"),

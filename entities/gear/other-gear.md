@@ -19,7 +19,6 @@ sources:
   - "dh1/dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
-  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
@@ -106,7 +105,6 @@ sources:
 | [Deluvial Tincture (dose)](#deluvial-tincture-dose) | DH1 |
 | [Digesta Emporia Calixia](#digesta-emporia-calixia) | RT |
 | [Distilled Petals (dose)](#distilled-petals-dose) | DH1 |
-| [Djesset Talisman](#djesset-talisman) | RT |
 | [Dog Tags](#dog-tags) | DH1 |
 | [Drone Controller](#drone-controller) | RT |
 | [Drusine Incense](#drusine-incense) | DH1, RT |
@@ -115,12 +113,10 @@ sources:
 | [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
 | [Emergency Kit](#emergency-kit) | DH1 |
 | [Emergency Rations](#emergency-rations) | DH1 |
-| [EMP Torpedo](#emp-torpedo) | DH1 |
 | [Emplaced 4,000+ 100kg+ Personal](#emplaced-4-000-100kg-personal) | DH1 |
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Enfeeble](#enfeeble) | BC |
 | [Enhanced Potentia Coil](#enhanced-potentia-coil) | DH1 |
-| [Eos Star Amulet](#eos-star-amulet) | RT |
 | [Excruciator](#excruciator) | DH1, RT |
 | [Fearless](#fearless) | DH1 |
 | [Festering Shroud](#festering-shroud) | BC |
@@ -213,7 +209,6 @@ sources:
 | [Runes of Witnessing](#runes-of-witnessing) | RT |
 | [Saboteur's Supplies](#saboteurs-supplies) | RT |
 | [Sandbags](#sandbags) | DH1 |
-| [Scapular Incorruptus](#scapular-incorruptus) | RT |
 | [Scatter-Caster](#scatter-caster) | DH1 |
 | [Scroll of Unutterable Names](#scroll-of-unutterable-names) | BC |
 | [Selenite Void Suit](#selenite-void-suit) | DH1 |
@@ -289,7 +284,6 @@ sources:
 | [Warp Jump Pack](#warp-jump-pack) | RT |
 | [Weapon Maintenance Kit](#weapon-maintenance-kit) | DH1 |
 | [Weapon/Gear Storage](#weapon-gear-storage) | DH1 |
-| [Whisper Boots](#whisper-boots) | RT |
 | [Whistle](#whistle) | DH1 |
 | [with Impellor](#with-impellor) | DH1 |
 | [Zamarkand Rose](#zamarkand-rose) | DH1 |
@@ -1100,18 +1094,6 @@ _No description in source._
 
 **Nightweave Silk** (DH1 Disciples of The Dark Gods, p. 75): This silk is an opulent fabric woven from a crystalline material that shimmers with a spectrum of soft inner light when worn in twilight or darkness, producing almost hypnotic fascination in onlookers. Nightweave silk is valued for its effect, great beauty, and rarity by the high lords and ladies of the sector, and is sold only by traders who operate on the Halo Stars’ margins (who remain tight-lipped about its origins). Despite its favour in numerous courts, it is considered ill-omened by many void born, and some psykers claim to detect the faintest echo of suffering and something inhuman in the silk, likewise shunning it.
 
-## Djesset Talisman
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 0.1 kg | Extremely Rare |
-
-### Description
-
-Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the Psyniscience Skill.
-
-_Source: RT faithandcoin, p. 96_
-
 ## Dog Tags
 
 | Source | Page | Wt | Cost | Availability |
@@ -1219,18 +1201,6 @@ Just a step above relief rations, these are generally stowed in tanks or aircraf
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
-## EMP Torpedo
-
-| Source | Page | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|
-| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Haywire (6) | 5 kg | 1150 | Very Rare |
-
-### Description
-
-Activating the moment they reach the surface, EMP torpedoes do not directly damage their targets but instead send wave upon wave of electromagnetic radiation in all directions until the torpedo’s small generator burns out.
-
-_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
-
 ## Emplaced 4,000+ 100kg+ Personal
 
 | Source | Page | Wt | Cost | Availability |
@@ -1276,18 +1246,6 @@ _Source: BC Tome of Decay, p. 47_
 Designed as a more heavy-duty replacement for standard internal power units, the Enhanced Potentia Coil can be taxed at a far greater level in order to enhance the many abilities common to members of the Machine Cult. Installation of an Enhanced Potentia Coil involves difficult and invasive surgery, and thus the time taken to add the Enhanced Potentia Coil is 1d5+1 weeks. Poor- Quality Enhanced Potentia Coils leave the user with a noticeably hunched form, permanently reducing their Agility by 1d10. An Enhanced Potentia Coil can be used for all of the following benefits: •Luminen Blast/Luminen Flare: Gain +1d10 Damage, a Penetration value equal to the user’s Willpower Bonus, and the Shocking Quality. •Luminen Shock/Luminen Surge: Gain a Penetration value equal to the user’s Willpower Bonus as well as the Shocking and Tearing Qualities. •Luminen Shield/Luminen Barrier: Can be activated as a Reaction. •Luminen Charge: Tests are 2 steps easier (i.e. Hard (–20) Test becomes a Challenging (+0) Test). •Maglev Grace/Maglev Transcendence: Maintaining these abilities becomes a Free Action. Maglev Grace can be performed once every 6 hours. Maglev Transcendence can be performed twice every 6 hours. •Electrical Succour: Takes half a minute to conduct and becomes an Easy (+30) Toughness Test. •Ferric Lure/Ferric Summons: Become Free Actions. •Integrated Weapon: The weapon gains the Reliable Weapon Quality.
 
 _Source: DH1 The Lathe Worlds, p. 67_
-
-## Eos Star Amulet
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 0.5 kg | Extremely Rare |
-
-### Description
-
-Made from phosphorescent crystals gathered from the remnants of a small comet that struck Asandre just prior to the arrival of Jollus Marquette, Eos shards are highly valued among the people of Asandre. The Eos star, as the comet was later named, is said to have heralded a new dawn for the whole world. Folk belief holds that wearing one of these golden, glowing shards against the bare skin grants one the golden tongue of the Marquette. Whether or not this is true, of course, is up to debate, but many individuals of wealth and influence on Asandre choose to carry these amulets nonetheless. An Explorer wearing an Eos star amulet may re-roll one failed Interaction Skill Test per game session.
-
-_Source: RT faithandcoin, p. 96_
 
 ## Excruciator
 
@@ -2455,18 +2413,6 @@ Doubly useful in the field as they can be filled with earth or sand to provide p
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
-## Scapular Incorruptus
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 1.5 kg | Very Rare |
-
-### Description
-
-Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a Fate Point to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
-
-_Source: RT faithandcoin, p. 96_
-
 ## Scatter-Caster
 
 | Source | Page | Wt | Cost | Availability |
@@ -3396,18 +3342,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
-
-## Whisper Boots
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| RT faithandcoin | 95 | 1.5 kg | Rare |
-
-### Description
-
-Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful Silent Move Tests.
-
-_Source: RT faithandcoin, p. 96_
 
 ## Whistle
 

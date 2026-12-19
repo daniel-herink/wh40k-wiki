@@ -4,11 +4,12 @@ slug: missile-pod
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
-class: ["Heavy"]
+  - "dw/dw-living-errata-v1-1 p12"
+class: ["Basic", "Heavy"]
 ---
 
 # Missile Pod
@@ -18,6 +19,7 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT taucharacterguide | 36 | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 kg | Extremely Rare |
+| DW Living Errata v1-1 | 12 | Basic | 90m | S/2/– | 3d10+8 X | 6 | — | — | Arm Weapon Mounting | — | — |
 
 ## Description
 

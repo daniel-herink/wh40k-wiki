@@ -14,6 +14,7 @@ sources:
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
+  - "rt/rt-faithandcoin"
 ---
 
 # Clothing and Personal Items
@@ -29,6 +30,8 @@ sources:
 | [Clothing](#clothing) | DH1 |
 | [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
 | [Deadspace Earpiece](#deadspace-earpiece) | OW |
+| [Djesset Talisman](#djesset-talisman) | RT |
+| [Eos Star Amulet](#eos-star-amulet) | RT |
 | [Explosive collar](#explosive-collar) | DH1, OW |
 | [Explosive Collar & Controller](#explosive-collar-controller) | BC |
 | [Filtration Plugs](#filtration-plugs) | DH1, RT, BC, OW |
@@ -39,11 +42,13 @@ sources:
 | [Re-Breather](#re-breather) | DH1, RT, BC, OW |
 | [Recoil Glove](#recoil-glove) | DH1, RT, BC, OW |
 | [Respirator/Gas Mask](#respirator-gas-mask) | DH1, RT, BC, OW |
+| [Scapular Incorruptus](#scapular-incorruptus) | RT |
 | [Survival Suit](#survival-suit) | RT, BC, OW |
 | [Synskin](#synskin) | DH1, RT, BC, OW |
 | [Trophy Rack](#trophy-rack) | BC |
 | [Vid-Relay](#vid-relay) | OW |
 | [Void Suit](#void-suit) | DH1, RT, BC, OW |
+| [Whisper Boots](#whisper-boots) | RT |
 
 ## Adeptus Astartes Bolt Casing
 
@@ -200,6 +205,30 @@ _No description in source._
 Each of these devices can limit high-volume sonic disturbances such as explosions by automatically detecting and dampening the excessive noise down to a tolerable level. Users make any Toughness Tests against sonic effects or against the auditory effects of a Concussive weapon with a +20 bonus.
 
 _Source: OW Core Rulebook, p. 198_
+
+## Djesset Talisman
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 95 | 0.1 kg | Extremely Rare |
+
+### Description
+
+Traditionally given to the aristocratic youth of Nazhdureyah at the age of maturity, the Djesset is a talisman that was worn by that world’s psychic nobility. Taking the form of a single stylised eye, most often inlaid with precious rubies or carnelian, the Djesset was the outward symbol of the supremacy of psykers. The precise origins of the talisman are unclear, but it seems to represent the all-seeing eye of their Crimson God, through whom the ruling class of Nazhdureyah claimed to derive their supernatural powers. Though a hated symbol of tyranny on Nazhdureyah, Djesset talismans are occasionally seen elsewhere as objects of curiosity, and it is rumoured that the few surviving psykers of the ancient Nazhdureyah nobility still wear the Djesset in secret. Djesset talismans act as a psy-focus (see page 146 of the ROGUE TRADER Core Rulebook). Further, its wearer counts as being trained in the Psyniscience Skill.
+
+_Source: RT faithandcoin, p. 96_
+
+## Eos Star Amulet
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 95 | 0.5 kg | Extremely Rare |
+
+### Description
+
+Made from phosphorescent crystals gathered from the remnants of a small comet that struck Asandre just prior to the arrival of Jollus Marquette, Eos shards are highly valued among the people of Asandre. The Eos star, as the comet was later named, is said to have heralded a new dawn for the whole world. Folk belief holds that wearing one of these golden, glowing shards against the bare skin grants one the golden tongue of the Marquette. Whether or not this is true, of course, is up to debate, but many individuals of wealth and influence on Asandre choose to carry these amulets nonetheless. An Explorer wearing an Eos star amulet may re-roll one failed Interaction Skill Test per game session.
+
+_Source: RT faithandcoin, p. 96_
 
 ## Explosive collar
 
@@ -423,6 +452,18 @@ A simple breathing mask that covers the nose and mouth or entire face, these off
 
 _Source: OW Core Rulebook, p. 199_
 
+## Scapular Incorruptus
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 95 | 1.5 kg | Very Rare |
+
+### Description
+
+Worn by the self-titled Adherents of Aleynikov, these symbolic aprons, which hang front and back from the shoulders, outwardly represent the wearer’s commitment to that missionary’s cause. They were adopted by the Adherents of Aleynikov within a century after her untimely demise. Embroidered with sacred symbols of the Imperial Cult and a badge that represents Aleynikov—a burning reed—the Scapular Incorruptus is believed to provide potent proof against disease. Whether this is actually the case or whether faith alone sustains Aleynikov’s followers, her disciples do seem to have an unnatural resistance to the illnesses that plague the rest of humanity. Any Explorer with the Pure Faith Talent who wears a Scapular Incorruptus may spend a Fate Point to automatically pass any single Test to resist the effects of a poison, disease, or radiation with 1d5 Degrees of Success.
+
+_Source: RT faithandcoin, p. 96_
+
 ## Survival Suit
 
 | Source | Page | Wt | Availability |
@@ -538,3 +579,15 @@ _Source: BC Core Rulebook, p. 182_
 Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
 
 _Source: OW Core Rulebook, p. 199_
+
+## Whisper Boots
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 95 | 1.5 kg | Rare |
+
+### Description
+
+Frequently worn by thieves and assassins, whisper boots contain sound dampeners in their soles, which hush the wearer’s footsteps. Though regulated on several planets in the Calixis Sector, whisper boots are popular in the Expanse among those who prefer not to attract too much attention. Whisper boots grant their wearer an additional two Degrees of Success on successful Silent Move Tests.
+
+_Source: RT faithandcoin, p. 96_

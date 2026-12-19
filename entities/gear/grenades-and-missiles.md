@@ -12,9 +12,11 @@ sources:
   - "dh1/dh1-core-rulebook"
   - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh1/dh1-the-lathe-worlds"
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-within"
   - "dw/dw-living-errata-v1-1"
+  - "dw/dw-ritesofbattle"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -28,8 +30,11 @@ sources:
 | Item | Lines |
 |---|---|
 | [Aetherflare](#aetherflare) | RT |
+| [Airburst Torpedo](#airburst-torpedo) | DH1 |
 | [Anti-Plant Grenade](#anti-plant-grenade) | RT, OW |
 | [Anti-Plant Round](#anti-plant-round) | OW |
+| [Astartes Anti-Plant Grenade](#astartes-anti-plant-grenade) | DW |
+| [Astartes Anti-Plant Missile](#astartes-anti-plant-missile) | DW |
 | [Astartes Blind Grenade](#astartes-blind-grenade) | DW |
 | [Astartes Frag Grenade](#astartes-frag-grenade) | DW |
 | [Astartes Frag Missile](#astartes-frag-missile) | DW |
@@ -42,23 +47,23 @@ sources:
 | [Astartes Plasma Missile](#astartes-plasma-missile) | DW |
 | [Astartes Stasis Grenade](#astartes-stasis-grenade) | DW |
 | [Astartes Stun Grenade](#astartes-stun-grenade) | DW |
-| [Barbed Strangler](#barbed-strangler) | DW |
 | [Blight Grenade](#blight-grenade) | BC |
 | [Blind Grenade](#blind-grenade) | DH1, DH2, RT, OW |
 | [Blind Round](#blind-round) | OW |
 | [Bloodfire](#bloodfire) | RT |
-| [Bonesword](#bonesword) | DW |
-| [Burst Cannon](#burst-cannon) | DW |
+| [Bomb Squig](#bomb-squig) | RT |
+| [Cataclysmus Device](#cataclysmus-device) | DH1 |
 | [Choke](#choke) | RT |
 | [Choke Grenade](#choke-grenade) | DH2 |
+| [Concussion Grenade](#concussion-grenade) | DW |
+| [Concussion Missile](#concussion-missile) | DW |
+| [Cryo Grenade](#cryo-grenade) | DW |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
-| [Deathspitter](#deathspitter) | DW |
 | [Det-Cord and Tape](#det-cord-and-tape) | DH1 |
-| [Devourer](#devourer) | DW |
 | [EMP Grenade](#emp-grenade) | DW |
+| [EMP Torpedo](#emp-torpedo) | DH1 |
 | [Filament](#filament) | RT |
 | [Fire Bomb](#fire-bomb) | DH1, DH2, OW |
-| [Fleshborer](#fleshborer) | DW |
 | [Foulswarm Grenade](#foulswarm-grenade) | BC |
 | [Frag Grenade](#frag-grenade) | DH1, DH2, RT, BC, OW |
 | [Frag Missile](#frag-missile) | DH2, RT, BC, OW |
@@ -68,62 +73,61 @@ sources:
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
 | [Haywire Grenade](#haywire-grenade) | DH2, BC |
-| [Heavy Venom Cannon](#heavy-venom-cannon) | DW |
+| [Hopper Mine](#hopper-mine) | DW |
 | [Howler](#howler) | RT |
+| [Incendiary Torpedo](#incendiary-torpedo) | DH1 |
 | [Inferno](#inferno) | RT |
+| [Inhalation Grenade](#inhalation-grenade) | DW |
 | [Iron-Eater Grenade](#iron-eater-grenade) | OW |
 | [Kinetic](#kinetic) | RT |
 | [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
 | [Krak Missile](#krak-missile) | DH2, RT, BC, OW |
-| [Lash Whip](#lash-whip) | DW |
 | [Legion Frag Grenade](#legion-frag-grenade) | BC |
 | [Legion Krak Grenade](#legion-krak-grenade) | BC |
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
 | [Limpet Mine](#limpet-mine) | DH1 |
 | [Maccabian Frag Grenade](#maccabian-frag-grenade) | OW |
-| [Melta Bomb](#melta-bomb) | DH1, DH2, RT, OW |
+| [Melta Bomb](#melta-bomb) | DH1, DH2, RT, DW, OW |
 | [Microgrenade (Frag)](#microgrenade-frag) | RT |
 | [Microgrenade (Krak)](#microgrenade-krak) | RT |
 | [Minefield Missile](#minefield-missile) | OW |
 | [Minefield Round](#minefield-round) | RT, OW |
-| [Missile Pod](#missile-pod) | DW |
+| [Monoball Grenade](#monoball-grenade) | DW |
 | [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Plasma Grenade](#plasma-grenade) | RT |
-| [Plasma Rifle](#plasma-rifle) | DW |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
 | [Psyk-Out Grenade](#psyk-out-grenade) | DH2, RT |
-| [Pulse Carbine](#pulse-carbine) | DW |
-| [Pulse Pistol](#pulse-pistol) | DW |
-| [Pulse Rifle](#pulse-rifle) | DW |
 | [Purity Round](#purity-round) | DH1 |
 | [Rad](#rad) | RT |
 | [Rad Grenade](#rad-grenade) | DH2, RT, BC |
 | [Rad Missile](#rad-missile) | BC |
-| [Rending Claws](#rending-claws) | DW |
 | [Scare](#scare) | RT |
 | [Scatter Missile](#scatter-missile) | OW |
 | [Scatter Round](#scatter-round) | RT, OW |
-| [Scything Talons](#scything-talons) | DW |
 | [Smoke Grenade](#smoke-grenade) | DH2, RT, BC, OW |
 | [Smoke Round](#smoke-round) | OW |
 | [Spore Bomb](#spore-bomb) | DH2 |
+| [Standard Torpedo](#standard-torpedo) | DH1 |
 | [Starflare](#starflare) | RT |
 | [Starflare Round](#starflare-round) | OW |
-| [Stranglethorn Cannon](#stranglethorn-cannon) | DW |
+| [Stasis Grenade](#stasis-grenade) | DH1 |
+| [Stasis Mine](#stasis-mine) | DH1 |
+| [Stikkbomb](#stikkbomb) | RT |
+| [Stinkbomb](#stinkbomb) | RT |
 | [Stun Grenade](#stun-grenade) | DH2, RT, BC, OW |
 | [Stunner](#stunner) | RT |
 | [Tanglefoot](#tanglefoot) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Toxin](#toxin) | RT |
 | [Tube Charge](#tube-charge) | OW |
-| [Venom Cannon](#venom-cannon) | DW |
 | [Virus](#virus) | RT |
 | [Vortex Grenade](#vortex-grenade) | RT, DW |
 | [Web](#web) | RT |
 | [Web Grenade](#web-grenade) | DH2, BC |
 | [Web Missile](#web-missile) | RT |
 | [Whitefire Grenade](#whitefire-grenade) | DH2 |
+| [‘Sploding Squig](#sploding-squig) | RT |
 
 ## Aetherflare
 
@@ -134,6 +138,22 @@ sources:
 ### Description
 
 _No description in source._
+
+## Airburst Torpedo
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | 1d10+2 X | 0 | Blast (8), Tearing, † | 3 kg | 200 | Rare |
+
+### Description
+
+Timed to explode a fraction of a second after vaulting from the earth, airburst torpedoes send razor-sharp shrapnel in all directions. Airburst torpedoes reduce any Armour Points the target is receiving from cover by half, rounding up.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
+
+### Table notes
+
+- †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
 
 ## Anti-Plant Grenade
 
@@ -170,6 +190,40 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 ### Table notes
 
 - † Damage only effects ﬂora and has no other effect. (OW Core Rulebook, p. 184)
+
+## Astartes Anti-Plant Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | 3d10 E* | 0 | Blast (3) | 0.5 kg |
+| DW Living Errata v1-1 | 14 | Thrown | SBx3 | 3d10 E† | 0 | Blast (3) | 0.5 kg |
+
+### Description
+
+A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
+
+_Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenades & Missiles”)_
+
+### Table notes
+
+- *Only vs. plant life (DW ritesofbattle, p. 148)
+
+## Astartes Anti-Plant Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | — | — | 5d10 E* | 0 | Blast (5) | 1 kg |
+| DW Living Errata v1-1 | 14 | — | — | 5d10 E† | 0 | Blast (5) | 1 kg |
+
+### Description
+
+A more lethal version of the common anti-plant munitions used elsewhere in the Imperium, these grenades and missiles are popular amongst the Deathwatch Scouts of the Jericho Reach. Like their more common cousins, Astartes anti-plant grenades and missiles release a vicious cocktail of toxins, viral agents, defoliants, and anti-fungal agents on detonation that reduce even the heartiest flora to a foul-smelling muck in minutes. Typically used to deny cover and to clear landing zones and fortification sites, the Techmarines of Watch Station Erioch have recently discovered a pleasant and heretofore unknown benefit of using these weapons. Among the numerous and terrible xenos that the Deathwatch has battled over the millennia, some have been more plant than animal. When used against xenos who have plant-like features or are, in fact, sentient plants, these munitions deal Toughness Damage to their targets that ignores any armour or other damage reducing bonuses.
+
+_Source: DW ritesofbattle, p. 137 (described under “Astartes Anti-plant Grenades & Missiles”)_
+
+### Table notes
+
+- *Only vs. plant life (DW ritesofbattle, p. 148)
 
 ## Astartes Blind Grenade
 
@@ -307,16 +361,6 @@ _No description in source._
 
 _No description in source._
 
-## Barbed Strangler
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Heavy | 80m | 1d10+5 I | 3 | Blast (10), Deadly Snare, Devastating (2) Tearing, Living Ammunition |
-
-### Description
-
-_No description in source._
-
 ## Blight Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -386,25 +430,33 @@ This poisonous gas attacks the nervous system, causing terrible burning sensatio
 
 _Source: RT intothestorm, p. 117_
 
-## Bonesword
+## Bomb Squig
 
-| Source | Page | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Melee | 1d10 R | 6 | Drain Life |
-
-### Description
-
-_No description in source._
-
-## Burst Cannon
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 60m | 1d10+12 E | 4 | Arm Weapon Mounting |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | Thrown | 3d10m | 4d10+5 | 0 | Accurate, Blast (1d5) | 5 kg | Extremely Rare/Rare |
 
 ### Description
 
-_No description in source._
+Bomb squigs are little more than common squigs with explosives strapped to their sides or gripped firmly in their teeth. When properly goaded, they run headlong at their master’s desired target, detonating their explosive payload when in close proximity. Bomb squigs can be fitted with any explosive (see ROGUE TRADER,
+
+_Source: RT intothestorm, p. 144_
+
+## Cataclysmus Device
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Thrown | SBx3 | 4d10+20 X | 12 | Blast (12), † | 1 kg | 1000 | Near Unqiue |
+
+### Description
+
+Cast from the surface of Lathe-Hadd for being “insufficiently respectful of the past”, a small sub-cult of the Mechanicus fled from the Lathe Worlds to continue their dangerous experiments elsewhere. Rumours that they ran to the dark world of Lacuna remain unconfirmed, but what is known is that they succeeded in reviving a piece of technology long dismissed by the Adeptus Mechanicus as too wasteful and inefficient, namely the ancient and widely-proscribed method of heavy material micro-fission. However unlike capital-class devices of similar design this sect sought to create a handheld device that could be used in close-ranged fire fights. Anyone caught within the blast radius of a Cataclysmus Device must take a Very Hard (–30) Strength Test or be knocked prone. Any character that survives the blast from a Cataclysmus Device must make a Difficult (–10) Toughness Test, and suffer one point of permanent Toughness Damage for every Degree of Failure. Affected characters must repeat this Test every hour until they receive anti-radiation treatment. Cataclysmus Devices detonate too easily to be fired from grenade launchers, and can only be thrown.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
+
+### Table notes
+
+- †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
 
 ## Choke
 
@@ -430,6 +482,45 @@ Designed primarily for combatting riots, a choke grenade’s foul gases can redu
 
 _Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
 
+## Concussion Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg |
+| DW Living Errata v1-1 | 14 | Thrown | SBx3 | 4d10 I | 3 | Concussive, Blast (3) | 0.5 kg |
+
+### Description
+
+These are grenades and missiles packed with volatile highexplosives that create a powerful shock wave and an incredible, deafening din upon impact. Concussion grenades have proven especially lethal in close quarters like ships’ compartments and inside buildings. Concussion missiles are very effective at breaking up fortifications, and are much beloved by the Battle-Brothers of the Imperial Fists garrisoned at Watch Station Erioch.
+
+_Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Missiles”)_
+
+## Concussion Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg |
+| DW Living Errata v1-1 | 14 | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 kg |
+
+### Description
+
+These are grenades and missiles packed with volatile highexplosives that create a powerful shock wave and an incredible, deafening din upon impact. Concussion grenades have proven especially lethal in close quarters like ships’ compartments and inside buildings. Concussion missiles are very effective at breaking up fortifications, and are much beloved by the Battle-Brothers of the Imperial Fists garrisoned at Watch Station Erioch.
+
+_Source: DW ritesofbattle, p. 137 (described under “Concussion Grenades & Missiles”)_
+
+## Cryo Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg |
+| DW Living Errata v1-1 | 14 | Thrown | SBx3 | Special | 3 | Blast (3) | 0.5 kg |
+
+### Description
+
+Found only in the armoury of Watch Fortress Erioch, these grenades are packed with a chemical gel that freezes solid upon exposure to air. Cryo grenades flash-freeze enemies when they detonate and are deadly against enemies who are susceptible to cold. When a cryo grenade detonates, it immediately deals 4d10+6 points of energy damage to everything in its blast radius. Any enemy that suffers damage from the attack must make an Arduous (–40) Toughness Test to resist the searing pain as they are splashed with the freezing chemical gel. Those who pass their Toughness Test weather the attack, and receive no further damage. Those who fail continue to take 2d10 Toughness Damage for 1d5 rounds as the gel slowly loses its potency and eventually becomes inert. If a being is reduced to 0 Toughness by a cryo grenade, they are killed and their corpse is frozen solid. Any further damage to the corpse causes it to shatter into dozens of bloody shards.
+
+_Source: DW ritesofbattle, p. 137_
+
 ## Cyclonic Missile
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -442,31 +533,11 @@ Cyclonic missiles operate on a principle similar to their much larger cousins, t
 
 _Source: RT faithandcoin, p. 87_
 
-## Deathspitter
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 40m | 1d10+12 E | 4 | Living Ammunition, Tearing |
-
-### Description
-
-_No description in source._
-
 ## Det-Cord and Tape
 
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 179 | 1 kg | 20 | Common |
-
-### Description
-
-_No description in source._
-
-## Devourer
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 30m | 1d10+9 R | 0 | Living Ammunition, Storm, Tearing |
 
 ### Description
 
@@ -481,6 +552,18 @@ _No description in source._
 ### Description
 
 _No description in source._
+
+## EMP Torpedo
+
+| Source | Page | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Haywire (6) | 5 kg | 1150 | Very Rare |
+
+### Description
+
+Activating the moment they reach the surface, EMP torpedoes do not directly damage their targets but instead send wave upon wave of electromagnetic radiation in all directions until the torpedo’s small generator burns out.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
 
 ## Filament
 
@@ -517,16 +600,6 @@ _Source: OW Core Rulebook, p. 183_
 A relatively primitive explosive, the fire bomb is normally a breakable canister of flammable liquid with a fuse made from cloth or other material that the liquid can soak into. Once the fuse is set aflame, the bomb is hurled at the enemy; the canister breaks open on impact to release the now burning liquid. Fire bombs take a Half Action to ready before use, and cannot be loaded into launcher weapons.
 
 _Source: DH2 Core Rulebook, p. 158_
-
-## Fleshborer
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 20m | 1d10+9 R | 3 | Living Ammunition, Tearing |
-
-### Description
-
-_No description in source._
 
 ## Foulswarm Grenade
 
@@ -714,11 +787,12 @@ Haywire grenades ignore the flesh and instead seek to injure machine spirits and
 
 _Source: DH2 Core Rulebook, p. 158_
 
-## Heavy Venom Cannon
+## Hopper Mine
 
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Heavy | 100m | 4d10+10 I | 6 | Blast (5), Living Ammunition, Proven (3) Toxic (1d10) |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Placed Explosive | 2m | 4d10+5 I | 3 | Blast | 2 kg |
+| DW Living Errata v1-1 | 14 | Placed Explosive | 2m | 3d10+9 I | 3 | Blast | 2 kg |
 
 ### Description
 
@@ -738,6 +812,22 @@ _No description in source._
 
 **Howler Grenade** (RT intothestorm, p. 117): These grenades are designed to explode with a sustained burst of sonic energy lasting 1d5 rounds, intended more to deafen and disorientate than wound. They generally cause no actual harm except for loss of hearing and are used more for incapacitating enemies, though the piercing noise can also be extremely painful and debilitating. Anyone within 10 metres of the weapon is deafened, and must pass a Challenging (+0) Toughness Test or be Stunned while the grenade is active. This grenade may be thrown, or fired from a grenade launcher.
 
+## Incendiary Torpedo
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | 2d10 E | 0 | Blast (4), † | 3 kg | 300 | Very Rare |
+
+### Description
+
+Like airburst torpedoes, incendiary torpedoes explode just after leaving the ground. However, rather than shrapnel, they instead unleash a splash of promethium in all directions. Anyone hit by an incendiary torpedo must make a Difficult (–10) Agility Test or be set on fire.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
+
+### Table notes
+
+- †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
+
 ## Inferno
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -751,6 +841,23 @@ _No description in source._
 ### Category notes
 
 **Inferno Grenade** (RT intothestorm, p. 117): These thermal devices use a powerful incendiary fuel designed to violently melt their outer casing, causing an explosion of liquefied metal shards to fill the blast area. While they are not as powerful as standard melta-bomb technology and can only be used to destroy smaller barricades or doorways, they offer a wider area of destruction and can easily ignite enclosed areas into blazing conflagrations. This grenade may be thrown, or fired from a grenade launcher.
+
+## Inhalation Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | ** | 0 | Blast (5) | 2 kg |
+| DW Living Errata v1-1 | 14 | Thrown | SBx3 | †† | 0 | Blast (5) | 2 kg |
+
+### Description
+
+Unloaded, an inhalation grenade is nothing more than an impact-activated canister of pressurized air. However, each of these innocuous devices contains a venting core that can be filled with a chemical of the user’s choice, allowing it to deliver substances as harmless as signal smoke or as deadly as genophage toxin. An inhalation grenade affects everyone in its Blast radius (not protected by environmentally sealed gear) with its payload. However, the dispersive nature of this delivery method reduces the effectiveness of the contents, granting affected targets a +10 bonus to any resistance Tests they would normally make.
+
+_Source: DW ritesofbattle, p. 137_
+
+### Table notes
+
+- **The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate. (DW ritesofbattle, p. 148)
 
 ## Iron-Eater Grenade
 
@@ -851,16 +958,6 @@ Designed more for armour penetration, these weapons focus their explosion into a
 
 _Source: DH2 Core Rulebook, p. 158_
 
-## Lash Whip
-
-| Source | Page | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Melee | 1d10+3 R | 3 | Flexible, Snare |
-
-### Description
-
-_No description in source._
-
 ## Legion Frag Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -925,12 +1022,14 @@ _Source: OW Hammer of The Emperor, p. 116_
 
 ## Melta Bomb
 
-| Source | Page | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 179 | — | — | — | 4 kg | 100 | Rare |
-| RT Core Rulebook | 144 | — | — | — | 12 kg | — | Very Rare |
-| OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare |
-| DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare |
+| Source | Page | Dam | Pen | Special | Wt | Cost | Availability | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 179 | — | — | — | 4 kg | 100 | Rare | — | — |
+| RT Core Rulebook | 144 | — | — | — | 12 kg | — | Very Rare | — | — |
+| DW ritesofbattle | 148 | 6d10+7 E | 15 | Blast (5) | 4 kg | — | — | 12 | — |
+| OW Core Rulebook | 202 | — | — | — | 12 kg | — | Very Rare | — | — |
+| DH2 Core Rulebook | 158 | 6d10 E | 12 | Blast (2), Flame, Melta | 12 kg | — | Very Rare | — | — |
+| DW Living Errata v1-1 | 14 | 5d10+7 E | 12 | Blast (5) | 4 kg | — | — | 12 | — |
 
 ### Description
 
@@ -943,6 +1042,12 @@ _Source: DH1 The Inquisitor's Handbook, p. 179_
 Melta bombs are affixed to their target with mag-adhesives designed to quickly adhere to metallic surfaces. They detonate with a powerful shaped charge of intense heat akin to a melta-gun beam, and are ideal for destroying bulkheads, vehicle hulls, and other heavily armoured targets. Melta bombs are typically unwieldy and not designed to be thrown, only placed in contact with their target material to ensure the charge explodes to maximum effect. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
 
 _Source: RT Core Rulebook, p. 146_
+
+#### Deathwatch
+
+Used to breach ships’ hulls and heavily armoured vehicles and emplacements. Melta bombs are used by attaching them to a wall, hull, or bulkhead where they emit a furious, highintensity melta beam that instantly cuts through even the thickest armour. While they’re not designed as anti-personnel mines, anyone unfortunate enough to be on the other side of a surface that a melta bomb is attached to takes half damage as the melta beam blasts through into the room or compartment. Melta bombs come with an integral timer that can be set for one hour. If the Demolition Test used to set the melta bomb fails by more than four degrees, the bomb immediately discharges, dealing full damage to everyone in its blast radius.
+
+_Source: DW ritesofbattle, p. 138_
 
 #### Only War
 
@@ -1007,15 +1112,18 @@ Same text in: OW Core Rulebook p. 184.
 
 - † Varies with Launcher used (RT intothestorm, p. 118)
 
-## Missile Pod
+## Monoball Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 90m | 3d10+8 X | 6 | Arm Weapon Mounting |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW ritesofbattle | 148 | Thrown | SBx3 | 5d10+5 R | 6 | Blast (3), Tearing | 0.5 kg |
+| DW Living Errata v1-1 | 14 | Thrown | SBx3 | 4d10+8 R | 8 | Blast (3), Tearing | 0.5 kg |
 
 ### Description
 
-_No description in source._
+An ancient pattern anti-personnel grenade from deep within the Deathwatch vaults, these vicious grenades bear a passing resemblance to heretical Eldar technology. Little more than dozens of metres of monofilament wrapped tightly around a small explosive charge, these weapons are designed much like leaper mines to destroy massed enemy formations. Instead of killing with explosive force, upon detonation the grenade dissolves into an expanding cloud of fast-moving monofilament guaranteed to shred un-armoured and lightly armoured enemies. Lethal in the extreme, these grenades are unfortunately in finite supply and are guarded jealously by Deathwatch Tech-Priests.
+
+_Source: DW ritesofbattle, p. 138_
 
 ## Photon Flash Grenade
 
@@ -1082,16 +1190,6 @@ These use a deliberate plasma containment failure, causing a blast of heat and l
 
 _Source: RT Core Rulebook, p. 127_
 
-## Plasma Rifle
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 90m | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing |
-
-### Description
-
-_No description in source._
-
 ## Psychotroke Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1122,36 +1220,6 @@ _Source: RT faithandcoin, p. 86_
 These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
-
-## Pulse Carbine
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 60m | 1d10+12 E | 4 | Devastating (1), Gyrostabilised |
-
-### Description
-
-_No description in source._
-
-## Pulse Pistol
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Pistol | 30m | 1d10+12 E | 4 | — |
-
-### Description
-
-_No description in source._
-
-## Pulse Rifle
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Basic | 150m | 1d10+12 E | 4 | Gyro-stabilised |
-
-### Description
-
-_No description in source._
 
 ## Purity Round
 
@@ -1215,16 +1283,6 @@ Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider are
 
 _Source: BC Tome of Decay, p. 45_
 
-## Rending Claws
-
-| Source | Page | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Melee | 1d10 R | 5 | Razor Sharp |
-
-### Description
-
-_No description in source._
-
 ## Scare
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1267,16 +1325,6 @@ Same text in: OW Core Rulebook p. 184.
 ### Table notes
 
 - † Varies with Launcher used (RT intothestorm, p. 118)
-
-## Scything Talons
-
-| Source | Page | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Melee | 1d10+2 R | 3 | — |
-
-### Description
-
-_No description in source._
 
 ## Smoke Grenade
 
@@ -1339,6 +1387,22 @@ A terror weapon available only in Askellon’s most illicit of black markets, th
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
+## Standard Torpedo
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | 1d10+12 I | 4 | Blast (2), † | 3 kg | 150 | Rare |
+
+### Description
+
+This high explosive charge detonates moments before reaching the surface, sending a concentrated blast directly upwards. Anyone hit by a standard torpedo must take a Difficult (–10) Strength Test or be knocked prone. The blast area is considered difficult ground from that point onwards.
+
+_Source: DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 10_
+
+### Table notes
+
+- †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
+
 ## Starflare
 
 | Source | Page | Class | Range | Dam | Pen | Wt | Availability |
@@ -1365,11 +1429,49 @@ These are fired high into the air via mortar, where they burst into a multitude 
 
 _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
 
-## Stranglethorn Cannon
+## Stasis Grenade
 
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Heavy | 80m | 2d10+10 I | 3 | Blast (10), Deadly Snare, Devastating (2) Tearing, Living Ammunition |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Thrown | SBx3 | † | † | Indirect, † | 0.5 kg | 8000 | Very Rare |
+
+### Description
+
+_No description in source._
+
+### Table notes
+
+- †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
+
+## Stasis Mine
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | — | — | † | † | Blast (6), † | 20 kg | 19000 | Very Rare |
+
+### Description
+
+_No description in source._
+
+### Table notes
+
+- †See item entry for special rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)
+
+## Stikkbomb
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | Thrown | SBx3 | 2d10+5 X | 2 | Blast (1) | 1 kg | Scarce/Common |
+
+### Description
+
+_No description in source._
+
+## Stinkbomb
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | Thrown | SBx3 | Special | 0 | Smoke | 1.5 kg | Rare/Average |
 
 ### Description
 
@@ -1468,16 +1570,6 @@ More powerful than a frag grenade and better suited for combat use than the bulk
 
 _Source: OW Hammer of The Emperor, p. 116_
 
-## Venom Cannon
-
-| Source | Page | Class | Range | Dam | Pen | Special |
-|---|---|---|---|---|---|---|
-| DW Living Errata v1-1 | 12 | Heavy | 100m | 2d10+10 I | 6 | Blast (5), Living Ammunition, Toxic (1d10) |
-
-### Description
-
-_No description in source._
-
 ## Virus
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1561,3 +1653,15 @@ _Source: RT hostileacquisitions, p. 53 (described under “Web”)_
 Whiteire is a terrifying substance that burns exposed flesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he suffers a single automatic hit that inflicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for suffocation (see page 243 of the DARK HERESY Core Rulebook).
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## ‘Sploding Squig
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | Thrown | SBx3 | 2d10 R | 0 | Blast (2) | 1 kg | Extremely Rare/Rare |
+
+### Description
+
+This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) Wrangling Test, a force-fed ‘sploding squig gains Penetration 3.
+
+_Source: RT intothestorm, p. 144_

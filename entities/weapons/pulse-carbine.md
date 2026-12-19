@@ -4,13 +4,14 @@ slug: pulse-carbine
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt, dh2]
-tags: [weapon, line-rt, line-dh2]
+lines: [rt, dw, dh2]
+tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
   - "rt/rt-taucharacterguide p29"
   - "rt/rt-intothestorm p121"
   - "rt/rt-twilight-crusade p114"
   - "dh2/dh2-enemies-without p51"
+  - "dw/dw-living-errata-v1-1 p12"
 class: ["Basic"]
 ---
 
@@ -24,6 +25,7 @@ class: ["Basic"]
 | RT intothestorm | 121 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
 | RT Twilight Crusade | 114 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
 | DH2 Enemies Without | 51 | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | — | 6 kg | Extremely Rare |
+| DW Living Errata v1-1 | 12 | Basic | 60m | S/–/– | 1d10+12 E | 4 | 24 | Full | Devastating (1), Gyrostabilised | — | — |
 
 ## Description
 

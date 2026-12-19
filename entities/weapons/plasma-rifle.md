@@ -4,22 +4,24 @@ slug: plasma-rifle
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
-class: ["Heavy"]
+  - "dw/dw-living-errata-v1-1 p12"
+class: ["Basic", "Heavy"]
 ---
 
 # Plasma Rifle
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | 15 kg | Extremely Rare |
-| RT Twilight Crusade | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 36 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | 15 kg | Extremely Rare |
+| RT Twilight Crusade | 77 | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full | — | — | — |
+| DW Living Errata v1-1 | 12 | Basic | 90m | S/2/– | 2d10+9 E | 10 | — | — | Arm Weapon Mounting, Tearing | — | — |
 
 ## Description
 

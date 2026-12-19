@@ -4,11 +4,12 @@ slug: burst-cannon
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
   - "rt/rt-twilight-crusade p77"
+  - "dw/dw-living-errata-v1-1 p12"
 class: ["Basic"]
 ---
 
@@ -16,10 +17,11 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | 15 kg | Very Rare |
-| RT Twilight Crusade | 77 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 36 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | 15 kg | Very Rare |
+| RT Twilight Crusade | 77 | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full | — | — | — |
+| DW Living Errata v1-1 | 12 | Basic | 60m | –/–/10 | 1d10+12 E | 4 | — | — | Arm Weapon Mounting | — | — |
 
 ## Description
 
