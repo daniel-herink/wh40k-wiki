@@ -381,10 +381,6 @@ _Source: DH1 Blood of Martyrs, p. 123_
 
 _No description in source._
 
-### Category notes
-
-**Tox-jack** (DH1 Game Master's Kit, p. 32): (Instant/–10/Necrotic (1d10)) This is the standard “load” for many of the needle pistols and rifles to be found in the Calixis Sector. The reason that toxjack is so prevalent is its ease of availability as it is derived from the standard industrial coolant used in factorums and hives across the sector. Sump vine SAp (Slow/–/Lethal) A straightforward naturally occurring poison, usually consumed by drinking water contaminated with the sap of the Sump Vine (found on the agri-world of Dreath). There is a lucrative black market trade in exporting Sump Vine sap off-world.
-
 ## Ash Slug Secretion
 
 | Source | Page | Cost | Availability |
@@ -394,10 +390,6 @@ _No description in source._
 ### Description
 
 _No description in source._
-
-### Category notes
-
-**Tox-jack** (DH1 Game Master's Kit, p. 32): (Instant/–10/Necrotic (1d10)) This is the standard “load” for many of the needle pistols and rifles to be found in the Calixis Sector. The reason that toxjack is so prevalent is its ease of availability as it is derived from the standard industrial coolant used in factorums and hives across the sector. Sump vine SAp (Slow/–/Lethal) A straightforward naturally occurring poison, usually consumed by drinking water contaminated with the sap of the Sump Vine (found on the agri-world of Dreath). There is a lucrative black market trade in exporting Sump Vine sap off-world.
 
 ## Ashen Skull
 
@@ -784,10 +776,6 @@ _Source: RT intothestorm, p. 140_
 ### Description
 
 _No description in source._
-
-### Category notes
-
-**Weapon/Gear Storage** (DH1 The Inquisitor's Handbook, p. 184): A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items.
 
 ## Clip Harness/Drop Harness
 
@@ -2768,10 +2756,6 @@ _Source: DH1 Book of Judgement, p. 74_
 ### Description
 
 _No description in source._
-
-### Category notes
-
-**Tox-jack** (DH1 Game Master's Kit, p. 32): (Instant/–10/Necrotic (1d10)) This is the standard “load” for many of the needle pistols and rifles to be found in the Calixis Sector. The reason that toxjack is so prevalent is its ease of availability as it is derived from the standard industrial coolant used in factorums and hives across the sector. Sump vine SAp (Slow/–/Lethal) A straightforward naturally occurring poison, usually consumed by drinking water contaminated with the sap of the Sump Vine (found on the agri-world of Dreath). There is a lucrative black market trade in exporting Sump Vine sap off-world.
 
 ## Talisman of Tzeentch
 

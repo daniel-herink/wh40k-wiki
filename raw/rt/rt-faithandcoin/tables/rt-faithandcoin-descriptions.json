@@ -730,10 +730,7 @@
    "page": 92,
    "heading": "Blessed Edge",
    "text": "A melee weapon can be consecrated, dipped in sacred oils and unguents or inscribed with tiny, immaculate marks of purity. It might even have the tooth of a martyred saint worked in an ornate reliquary on its hilt, or be wrapped in pages of scripture when not in use. Regardless of the methods the smiths and priests who labour over this weapon employ, the end result is a melee weapon meant to devastate the foes of humanity wherever they might lurk. A melee weapon with this upgrade gains the Sanctified Quality.",
-   "chars": 513,
-   "category_heading": "Blessed Ammunition",
-   "category_page": 93,
-   "category_text": "The prayers and blessings of those with true faith in the Emperor of Mankind, coupled with the ancient lore of Ecclesiastic alchemistry, can turn mere mundane bullets into sacred rounds capable of harming the foul denizens of the Warp. Some rounds are forged from relics of ancient saints, tempered in the spilt blood of martyrs, or wrought with prayers to the Emperor to banish His foes. Effects: Blessed ammunition grants any weapon that fires it the Sanctified Quality. Used With: Any ranged weapon that has ammunition that can be consecrated."
+   "chars": 513
   },
   {
    "table": 16,

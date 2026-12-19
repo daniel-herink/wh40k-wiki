@@ -2697,10 +2697,7 @@
    "page": 183,
    "heading": "Mess Kit",
    "text": "A mess kit contains a combination spoon and fork, knife and collapsible mug, all fitting into a clamshell container that doubles as tray. Often a meal is simply placed in the container, closed tightly, and dropped into an open fire for rapid cooking.",
-   "chars": 250,
-   "category_heading": "Tool Kit",
-   "category_page": 184,
-   "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
+   "chars": 250
   },
   {
    "table": 40,
@@ -2713,10 +2710,7 @@
    "page": 183,
    "heading": "Personal Grooming Kit",
    "text": "These kits include shaving gear, soap, dental care items and other things as deemed appropriate by the regimental commander, such as anti-fungal and parasite powders.",
-   "chars": 166,
-   "category_heading": "Tool Kit",
-   "category_page": 184,
-   "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
+   "chars": 166
   },
   {
    "table": 40,
@@ -2800,10 +2794,7 @@
    "page": 184,
    "heading": "Weapon Maintenance Kit",
    "text": "Most commonly designed around the ubiquitous lasgun, each kit includes items such as blessed oils and lubricants, swabbing cloths, cleaning gels, weapon-specific tools and spare parts such as a spare stock and barrel. As standard, these kits are calibrated to Calixis-patterns, but generally work on all Munitorum-issued lasguns. Bear in mind, without the proper litanies and invocations, however, even the finest efforts will not ensure that the weapon maintains its proper function.",
-   "chars": 484,
-   "category_heading": "Tool Kit",
-   "category_page": 184,
-   "category_text": "A small set of screwdrivers, wrenches, wire and other items for maintenance and routine repairs, tool kits often contain rolls of “mud tape” (named as it sticks to everything and never comes off ) and a small multi-purpose axe as well."
+   "chars": 484
   },
   {
    "table": 40,
@@ -2825,10 +2816,7 @@
    "kind": "gear",
    "table_page": 184,
    "section": "Weapon/Gear Storage",
-   "match": null,
-   "category_heading": "Weapon/Gear Storage",
-   "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
+   "match": null
   },
   {
    "table": 41,
@@ -2841,10 +2829,7 @@
    "page": 184,
    "heading": "Combat Ration Pack",
    "text": "Each metallic pouch contains foodstuffs for one complete meal (including vitamin supplements) along with salt and water puri-tabs, a protein bar and minor medical supplies. No cooking is required but most troops either use open flames, squad hexamine stoves or their tank armour to heat them where possible. These packs are more or less sufficient to keep a soldier fighting, albeit flavourless (or worse bad tasting) and unappealing for extended use.",
-   "chars": 451,
-   "category_heading": "Weapon/Gear Storage",
-   "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
+   "chars": 451
   },
   {
    "table": 41,
@@ -2857,10 +2842,7 @@
    "page": 184,
    "heading": "Daily Prayers",
    "text": "Another civilian relief item, these parchments can be airdropped into cities or even rolled up and fired from grenades or mortars. Each contains inspirational addresses to maintain spiritual wellbeing and morale. Each is also heavily imprinted with nutrients— chewed they can sustain physical well-being as well.",
-   "chars": 312,
-   "category_heading": "Weapon/Gear Storage",
-   "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
+   "chars": 312
   },
   {
    "table": 41,
@@ -2873,10 +2855,7 @@
    "page": 184,
    "heading": "Emergency Rations",
    "text": "Just a step above relief rations, these are generally stowed in tanks or aircraft to supplement individual packs. When a unit must wait for relief or rescue, they can stretch daily packs into weeks of sustenance.",
-   "chars": 212,
-   "category_heading": "Weapon/Gear Storage",
-   "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
+   "chars": 212
   },
   {
    "table": 41,
@@ -2889,10 +2868,7 @@
    "page": 184,
    "heading": "Long Duration Ration Pack",
    "text": "Much the same as a regular pack, but includes higher-energy items for troopers conducting forced marches or intense activities away from central command. 183",
-   "chars": 157,
-   "category_heading": "Weapon/Gear Storage",
-   "category_page": 184,
-   "category_text": "A variety of durable lightweight items used to store items such as ammunition packs, sidearm weapons and grenades. Common forms are hip packs, holsters, bandoliers and vests. Worn over armour, they allow easy storage while keeping the arms free for fighting. Most items a soldier needs quickly are carried in them, especially ammunition clips, grenades and a sidearm. Like uniforms these can vary from regiment to regiment. The harness can hold a maximum of 15 kg worth of small items."
+   "chars": 157
   },
   {
    "table": 42,

@@ -3309,10 +3309,7 @@
    "page": 148,
    "heading": "VoX-casteR",
    "text": "A vox-caster is a simple communication device that can be used to send signals over great distances, up to and including ships in orbit from a planet’s surface. Using a vox to receive or transmit signals through interference or other unusual conditions requires a successful Ordinary (+10) Tech-Use Test.",
-   "chars": 304,
-   "category_heading": "VoX ImPlaNt",
-   "category_page": 153,
-   "category_text": "This implant is a built in micro-bead, often hardwired to a ship’s vox frequencies."
+   "chars": 304
   },
   {
    "table": 22,

@@ -108,8 +108,10 @@ def find_bleed(entities: Path) -> list[str]:
     names = item_titles(entities)
     alt = "|".join(re.escape(n) for n in names)
     # name matched case-insensitively (DH2 small caps: "shield", "Choke"); the following word must be a real
-    # capitalised sentence start, so the lookahead is case-sensitive
-    rx = re.compile(rf"(?<=[.!?”\"]\s)({alt})\s+(?=(?-i:[A-Z][a-z]))", re.I)
+    # capitalised sentence start, so the lookahead is case-sensitive. A name followed by "Test(s)" is a skill
+    # test in the rules text ("Medicae Tests to heal Damage...", BC Tome of Excess p39 membrane dagger), not a
+    # run-in heading.
+    rx = re.compile(rf"(?<=[.!?”\"]\s)({alt})\s+(?=(?-i:(?!Tests?\b)[A-Z][a-z]))", re.I)
     out = []
     for f in sorted(entities.rglob("*.md")):
         rel = f.relative_to(entities)

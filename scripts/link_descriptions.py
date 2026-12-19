@@ -379,6 +379,7 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
     known |= {compact(r["section"]) for t in tables for r in t["rows"] if r.get("section")}
     known |= {compact(re.sub(r"\s*\(.*\)$", "", r["cells"]["Name"])) for t in tables for r in t["rows"] if r["cells"].get("Name")}
     paras = load_paragraphs(md, lowercase_heads_ok=rec["line"] == "dh2", known=known)
+    item_names = {compact(r["cells"]["Name"].strip("†‡* ")) for t in tables for r in t["rows"] if r["cells"].get("Name")}
     out = []
     for ti, t in enumerate(tables):
         for ri, r in enumerate(t["rows"]):
@@ -395,6 +396,15 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
                 elif len(text) > 3500:
                     e["issues"] = ["very long description: may have run into following text"]
             cat = find_category(paras, name, t["kind"], r.get("section"), t["page"], window)
+            # a "category" heading that is itself an item in this book's tables is that item's description, not
+            # a category note for its neighbours (DH1 Inquisitor's Handbook p184: the left column's "Weapon/Gear
+            # Storage" heading sat above the rations table; DH1 GM Kit p32 "Tox-jack" on the other poisons). Kept
+            # when the item's own name contains it: "Power Armour" is the real category of Light Power Armour.
+            if cat:
+                hc = paras[cat[1]]["hc"]
+                own = compact(name.strip("†‡* "))
+                if hc in item_names and hc not in own:
+                    cat = None
             if cat:
                 i = cat[1]
                 e.update(category_heading=paras[i]["head"], category_page=paras[i]["page"],

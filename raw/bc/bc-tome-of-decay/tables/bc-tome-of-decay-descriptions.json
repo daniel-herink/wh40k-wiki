@@ -110,10 +110,7 @@
    "page": 45,
    "heading": "Rad Missile",
    "text": "Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider area.",
-   "chars": 82,
-   "category_heading": "Rad Grenade",
-   "category_page": 45,
-   "category_text": "Difficult to find and manufacture, Rad Grenades contain tiny radioactive particles that blink out of existence within a second of exposure to air. Despite the short duration effects, the cellular ruination they cause is often enough to leave the toughest of foes gasping as radiation saps their vitality."
+   "chars": 82
   },
   {
    "table": 2,
