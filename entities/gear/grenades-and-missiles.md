@@ -111,7 +111,7 @@ sources:
 | [Nail Bomb](#nail-bomb) | DH1 |
 | [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
-| [Photon Grenade](#photon-grenade) | DH2 |
+| [Photon Grenade](#photon-grenade) | DH2, RT |
 | [Plasma Grenade](#plasma-grenade) | RT |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
 | [Psyk-Out Grenade](#psyk-out-grenade) | DH1, DH2, RT |
@@ -137,7 +137,6 @@ sources:
 | [Stun Grenade](#stun-grenade) | DH1, DH2, RT, BC, OW |
 | [Stunner](#stunner) | RT |
 | [Tanglefoot](#tanglefoot) | RT |
-| [Tau Photon Grenade](#tau-photon-grenade) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Toxin](#toxin) | RT |
 | [Tube Charge](#tube-charge) | OW |
@@ -1341,9 +1340,19 @@ _Source: OW Core Rulebook, p. 184 (described under “Photon Flash”)_
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide (as “Tau Photon Grenade”) | 29 | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
+| RT Twilight Crusade (as “Tau Photon Grenade”) | 114 | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
 | DH2 Enemies Without | 51 | Thrown | 3xSB | – | — | Blast (12) | 0.5 kg | Very Rare |
 
 ### Description
+
+Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape. Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
+
+_Source: RT taucharacterguide, p. 29_
+
+Same text in: RT Twilight Crusade p. 114.
+
+#### Dark Heresy (2nd ed.)
 
 A more efficient type of Imperial photon flash grenade, the Kroot use photon grenades to overwhelm their enemies. Combined with the grenades’ shrill screeching, the blast blinds opponents and leaves them easy victims for assault.
 
@@ -1748,21 +1757,6 @@ _Source: RT intothestorm, p. 118_
 Grenades create concentrated fluctuations in the gravitational gradient at the detonation site much in the same way as a Graviton Gun. The area of disorientating gravity acts like a tripwire, dragging infantry prone to the ground and causing severe difficulty in movement. This grenade can only be thrown.
 
 _Source: RT intothestorm, p. 118_
-
-## Tau Photon Grenade
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 29 | Thrown | SBx3m | – | – | Blast (12) | 0.5 kg | Rare |
-| RT Twilight Crusade | 114 | Thrown | SBx3m | — | — | Blast (12) | 0.5 kg | Rare |
-
-### Description
-
-Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape. Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
-
-_Source: RT taucharacterguide, p. 29_
-
-Same text in: RT Twilight Crusade p. 114.
 
 ## Tears of the Emperor
 
