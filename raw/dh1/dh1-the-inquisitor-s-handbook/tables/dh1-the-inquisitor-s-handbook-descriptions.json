@@ -249,7 +249,7 @@
   {
    "table": 1,
    "row": 9,
-   "name": "Moon Blade Melee or",
+   "name": "Moon Blade",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 100,
    "section": null,
@@ -765,7 +765,7 @@
   {
    "table": 9,
    "row": 17,
-   "name": "As shotgun 15m",
+   "name": "Puritan-14 (Shotgun)",
    "kind": "weapon-ranged",
    "table_page": 122,
    "section": "SP Weapons",
@@ -826,7 +826,7 @@
   {
    "table": 9,
    "row": 23,
-   "name": "As shotgun 30m",
+   "name": "Spectre (Shotgun)",
    "kind": "weapon-ranged",
    "table_page": 122,
    "section": "SP Weapons",
@@ -938,7 +938,7 @@
   {
    "table": 13,
    "row": 2,
-   "name": "Emperor’s Whisper Melee or",
+   "name": "Emperor’s Whisper",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 125,
    "section": "Primitive",
@@ -1722,11 +1722,15 @@
   {
    "table": 25,
    "row": 4,
-   "name": "Kraken Tooth Dagger Melee or",
+   "name": "Kraken Tooth Dagger",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 164,
    "section": "Primitive Weapons",
-   "match": null
+   "match": "exact",
+   "page": 163,
+   "heading": "Kraken Tooth Dagger",
+   "text": "Class: Melee (Primitive) Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms. Kraken Tooth Dagger",
+   "chars": 525
   },
   {
    "table": 25,
@@ -4257,7 +4261,7 @@
   {
    "table": 58,
    "row": 14,
-   "name": "As shotgun",
+   "name": "Spectre (Shotgun)",
    "kind": "weapon-ranged",
    "table_page": 253,
    "section": "Solid Projectile Weapons",
@@ -4491,7 +4495,7 @@
   {
    "table": 59,
    "row": 23,
-   "name": "As shotgun",
+   "name": "Puritan-14 (Shotgun)",
    "kind": "weapon-ranged",
    "table_page": 254,
    "section": "Solid Projectile Weapons",

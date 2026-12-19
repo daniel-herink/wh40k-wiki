@@ -1,6 +1,6 @@
 ---
-title: "Sanctifi ed Chain Coat"
-slug: sanctifi-ed-chain-coat
+title: "Sanctified Chain Coat"
+slug: sanctified-chain-coat
 type: armour
 created: 2026-12-18
 updated: 2026-12-18
@@ -10,7 +10,7 @@ sources:
   - "dh1/dh1-blood-of-martyrs p119"
 ---
 
-# Sanctifi ed Chain Coat
+# Sanctified Chain Coat
 
 ## Stats by game line
 

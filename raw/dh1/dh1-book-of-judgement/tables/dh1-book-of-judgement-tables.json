@@ -307,7 +307,7 @@
     },
     {
      "cells": {
-      "Name": "Raffi r Ringleader Pistol",
+      "Name": "Raffir Ringleader Pistol",
       "Class": "Pistol",
       "Range": "30m",
       "RoF": "S/-/-",
@@ -325,7 +325,7 @@
     },
     {
      "cells": {
-      "Name": "Raffi r ‘Pax Factorem’ Rifl e",
+      "Name": "Raffir ‘Pax Factorem’ Rifle",
       "Class": "Basic",
       "Range": "150m",
       "RoF": "S/2/-",
@@ -939,7 +939,7 @@
     },
     {
      "cells": {
-      "Name": "Malfi -Pattern Eliminator-Mastiff",
+      "Name": "Malfi-Pattern Eliminator-Mastiff",
       "Cost": "7,500",
       "Availability": "Very Rare"
      },

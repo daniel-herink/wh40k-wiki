@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Basic | 20m | S–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter4.7kg | 250 kg | Rare |
-| DH1 The Inquisitor's Handbook | 253 | Basic | 20m | S/–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter4.7kg | 250 kg | Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | Basic | 20m | S–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter | 4.7 kg | 250 | Rare |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 20m | S/–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter | 4.7 kg | 250 | Rare |
 
 ## Description
 

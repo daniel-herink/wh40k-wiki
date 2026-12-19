@@ -1,6 +1,6 @@
 ---
-title: "Sanctifi ed Carapace"
-slug: sanctifi-ed-carapace
+title: "Sanctified Carapace"
+slug: sanctified-carapace
 type: armour
 created: 2026-12-18
 updated: 2026-12-18
@@ -10,7 +10,7 @@ sources:
   - "dh1/dh1-blood-of-martyrs p119"
 ---
 
-# Sanctifi ed Carapace
+# Sanctified Carapace
 
 ## Stats by game line
 

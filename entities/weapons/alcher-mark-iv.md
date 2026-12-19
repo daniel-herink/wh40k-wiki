@@ -19,7 +19,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 178 | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — | 3.5 kg | 95 | Average |
-| DH1 The Inquisitor's Handbook | 253 | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — 3.5kg | 95 kg | — | Average |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — | 3.5 kg | 95 | Average |
 
 ## Description
 

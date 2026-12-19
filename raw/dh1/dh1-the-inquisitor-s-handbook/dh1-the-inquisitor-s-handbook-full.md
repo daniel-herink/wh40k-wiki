@@ -3377,8 +3377,8 @@ Tower Shield
 | Lightning Chain† | Exotic | — | 1d10+1 I | 0 | Flexible, Primitive, Shocking | 4kg | 100 | Very Rare |
 | Long-Sabre† | Melee | — | 1d10+2 R | 2 | Balanced, Primitive | 3kg | 70 | Very Rare |
 | Mirror Shield | Melee | — | 1d5–1 I | 0 | Defensive, Primitive | 3kg | 60 | Rare |
-| Moon Blade Melee or |  | 5m | 1d10 R | 0 | Fast, Primitive, Unwieldy | 3kg | 25 | Rare |
-| Punch Dagger | Thrown Melee | — | 1d5+1 R | 2 | Primitive | 0.5kg | 4 | Plentiful |
+| Moon Blade | Melee or Thrown | 5m | 1d10 R | 0 | Fast, Primitive, Unwieldy | 3kg | 25 | Rare |
+| Punch Dagger | Melee | — | 1d5+1 R | 2 | Primitive | 0.5kg | 4 | Plentiful |
 | Sabre | Melee | — | 1d10 R | 0 | Balanced, Primitive | 2kg | 15 | Common |
 | Scythe† | Melee | — | 1d10+2 R | 0 | Primitive, Unwieldy | 5kg | 12 | Uncommon |
 | Spetum† | Melee | — | 1d10 R | 2 | Primitive, Unbalanced | 6kg | 45 | Rare |
@@ -4171,30 +4171,30 @@ mechanically simple weapon to defend against Hive Volg’s many treacherous form
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **SP Weapons** |  |  |  |  |  |  |  |  |  |  |  |
-| Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable 8.5kg | 100 |  | Average |
+| Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable | 8.5kg | 100 | Average |
 | Armsman-10 | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — | 1.5kg | 50 | Plentiful |
-| Blackhammer | Basic | 20m | S–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter4.7kg | 250 |  | Rare |
-| Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate 2.5kg | 200 |  | Scarce |
+| Blackhammer | Basic | 20m | S–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter | 4.7kg | 250 | Rare |
+| Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate | 2.5kg | 200 | Scarce |
 | VI Crank Cannon | Heavy | 70m | –/–/5 | 1d10+5 I | 0 | 100 | 3 Full | Unreliable | 38kg | 500 | Average |
-| Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — 3.6kg | 115 |  | Average |
+| Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — | 3.6kg | 115 | Average |
 | Encarmine | Pistol | 20m | S/3/8 | 1d10 I | 0 | 24 | Full | — | 2kg | 90 | Average |
-| Fate Bringer | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable1.6kg | 200 |  | Rare |
+| Fate Bringer | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable | 1.6kg | 200 | Rare |
 | Flametongue | Pistol | 20m | S/–/– | 1d10+6 I | 0 | 2 | 2 Full | Primitive, Reliable | 2kg | 140 | Rare |
 | Hack Shotgun | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | 2 Full | Inaccurate, Scatter,Tearing | 3kg | 60 | Common |
 | Hecuter | Pistol | 30m | S/3/6 | 1d10+3 I | 0 | 15 | Full | Reliable | 2kg | 175 | Average |
-| Mariette | Pistol | 20m | S/–/– | 2d5+3 I | 0 | 1 | 2 Full | — 0.5kg | 400 |  | Rare |
+| Mariette | Pistol | 20m | S/–/– | 2d5+3 I | 0 | 1 | 2 Full | — | 0.5kg | 400 | Rare |
 | Mercy Killer | Pistol | 20m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Unreliable | 1kg | 10 | Plentiful |
 | Meat Hammer | Basic | 30m | S/–/– | 2d5+6 I | 0 | 1 | 3 Full | Scatter, Tearing | 5kg | 80 | Scarce |
 | Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg 2,000 Very Rare |  |  |
 | Phobos Stubber | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.3kg | 50 | Plentiful |
-| Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — 1.7kg | 100 |  | Scarce |
-| As shotgun 15m |  |  | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
+| Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — | 1.7kg | 100 | Scarce |
+| Puritan-14 (Shotgun) | Pistol | 15m | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
 | Ripper Clip | Pistol | 20m | –/–/6 | 1d10+2 I | 0 | 12 | Full | Inaccurate, Unreliable | 3kg | 40 | Scarce |
 | Salvation | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — | 0.7kg | 80 | Common |
 | Scalptaker | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 2kg | 40 | Plentiful |
 | Slayer | Basic | 30m | S/–/– | 1d10+4 I | 0 | 6 | 3 Full | Scatter | 3.5kg | 70 | Average |
-| Spectre | Basic | 80m S/3/10 1d10+3 I |  |  | 0 20(×3) Full (each) |  |  | – 6.5kg | 375 |  | Rare |
-| As shotgun 30m |  |  | S/–/– | 1d10+4 I | 0 | 4 | 2 Full | Scatter |  |  |  |
+| Spectre | Basic | 80m | S/3/10 | 1d10+3 I | 0 | 20(×3) | Full (each) | – | 6.5kg | 375 | Rare |
+| Spectre (Shotgun) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 4 | 2 Full | Scatter |  |  |  |
 | Steadholder | Basic | 100m | S/–/– | 1d10+4 I | 0 | 6 | Full | — | 5kg | 60 | Plentiful |
 | Stormchild | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
 | Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — | 2.3kg | 70 | Common |
@@ -4326,7 +4326,7 @@ Table 4–2: Hive World Melee Weapons
 | **Primitive** |  |  |  |  |  |  |  |  |
 | Bolo Knife | Melee | — | 2d5 R | 2 | — | 2kg | 50 | Rare |
 | Devil’s Kiss | Melee | — | 1d5 R | 3 | Fast, Primitive | 0.3kg | 55 | Rare |
-| Emperor’s Whisper Melee or | Thrown | 5m | 1d5+1 R | 2 | Balanced | 0.5kg | 150 | Very Rare |
+| Emperor’s Whisper | Melee or Thrown | 5m | 1d5+1 R | 2 | Balanced | 0.5kg | 150 | Very Rare |
 | Punisher Baton | Melee | — | 1d10 I | 0 | — | 3kg | 50 | Average |
 | Render | Melee | — | 1d5+1 R | 0 | Primitive, Tearing | 1.2kg | 50 | Rare |
 | Sigilite | Melee | — | 1d5 R | 3 | Defensive | 0.75kg | 85 | Rare |
@@ -5663,7 +5663,7 @@ Table 5-7: Void Melee Weapons
 | Armoured Gauntlet | Melee | — | 1d5 I | 0 | Primitive | 0.5kg | 35 | Common |
 | Boarding Pike† | Melee | — | 1d10+3 X | 2 | Primitive | 4kg | 30 | Common |
 | Chimera Pistol Sword* | Melee | — | 1d10+1 R | 2 | Primitive | 3.5kg | 130 | Scarce |
-| Kraken Tooth Dagger Melee or | Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4kg | 200 | Rare |
+| Kraken Tooth Dagger | Melee or Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4kg | 200 | Rare |
 | Man-Catcher† | Melee | — | 1d10 I | 0 Primitive, Snare, | Unwieldy | 8kg | 60 | Scarce |
 | Naval Shield | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 9kg | 75 | Average |
 | Short Sword | Melee | — | 1d10–1 R | 0 | Primitive | 1.5kg | 12 | Common |
@@ -6660,7 +6660,7 @@ Class: Melee (Primitive) Made from the rarest materials and interlaced with psyc
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Catechist | Basic | 40m | S/–/– | 1d10+4 R | 3 | 5 | 2 Full | Special | 4kg | 750 | Rare |
-| Sacristan Bolter | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | — 3.3kg | 380 |  | Rare |
+| Sacristan Bolter | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | — | 3.3kg | 380 | Rare |
 
 <!-- page 189 -->
 
@@ -8861,21 +8861,21 @@ Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
-| Alcher Mark IV | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — 3.5kg | 95 |  | Average |
-| Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable 8.5kg | 100 |  | Average |
-| Autogun | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — 3.5kg | 100 |  | Average |
-| Blackhammer | Basic | 20m | S/–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter4.7kg | 250 |  | Rare |
-| Combat Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter 6.5kg | 150 |  | Scarce |
-| Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — 3.6kg | 115 |  | Average |
+| Alcher Mark IV | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — | 3.5kg | 95 | Average |
+| Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable | 8.5kg | 100 | Average |
+| Autogun | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5kg | 100 | Average |
+| Blackhammer | Basic | 20m | S/–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter | 4.7kg | 250 | Rare |
+| Combat Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5kg | 150 | Scarce |
+| Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — | 3.6kg | 115 | Average |
 | Hunting Rifle | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5kg | 100 | Scarce |
-| Ironclaw | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter6.5kg | 80 |  | Scarce |
+| Ironclaw | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5kg | 80 | Scarce |
 | Meat Hammer | Basic | 30m | S/–/– | 2d5+6 I | 0 | 1 | 3 Full | Scatter, Tearing | 5kg | 80 | Scarce |
 | Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg 2,000 Very Rare |  |  |
 | Pump-action Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5kg | 75 | Average |
 | Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Reliable, Scatter | 5kg | 60 | Common |
-| Slayer | Basic | 30m | S/–/– | 1d10+4 I | 0 | 6 | 3 Full | Scatter 3.5kg | 70 |  | Average |
-| Spectre | Basic | 80m | S/3/10 | 1d10+3 I | 0 20 (×3) Full (each) |  |  | — 6.5kg | 375 |  | Rare |
-| As shotgun |  | 30m | S/–/– | 1d10+4 I | 0 | 4 | 2 Full | Scatter |  |  |  |
+| Slayer | Basic | 30m | S/–/– | 1d10+4 I | 0 | 6 | 3 Full | Scatter | 3.5kg | 70 | Average |
+| Spectre | Basic | 80m | S/3/10 | 1d10+3 I | 0 | 20 (×3) | Full (each) | — | 6.5kg | 375 | Rare |
+| Spectre (Shotgun) | Basic | 30m | S/–/– | 1d10+4 I | 0 | 4 | 2 Full | Scatter |  |  |  |
 | Steadholder | Basic | 100m | S/–/– | 1d10+4 I | 0 | 6 | Full | — | 5kg | 60 | Plentiful |
 | Vanaheim | Basic | 40m | S/3/6 | 1d10+4 I | 0 | 15 | Full | Scatter | 8kg | 300 | Average |
 
@@ -8891,33 +8891,33 @@ Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast
 | Heavy Stubber | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35kg | 750 | Scarce |
 | Shotcannon | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | Scatter, Unreliable | 12kg | 700 | Scarce |
 | VI Crank Cannon | Heavy | 70m | –/–/5 | 1d10+5 I | 0 | 100 | 3 Full | Unreliable | 38kg | 500 | Average |
-| .54 Tranter | Pistol | 30m | S/2/– | 1d10+5 I | 2 | 7 | Full | Unreliable3.5kg | 95 |  | Common |
-| Autopistol | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — 2.5kg | 75 |  | Common |
-| Armsman-10 | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — 1.5kg | 50 |  | Plentiful |
-| Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate 2.5kg | 200 |  | Scarce |
-| Dorcas Pattern | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — 1.5kg | 150 |  | Rare |
+| .54 Tranter | Pistol | 30m | S/2/– | 1d10+5 I | 2 | 7 | Full | Unreliable | 3.5kg | 95 | Common |
+| Autopistol | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5kg | 75 | Common |
+| Armsman-10 | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — | 1.5kg | 50 | Plentiful |
+| Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate | 2.5kg | 200 | Scarce |
+| Dorcas Pattern | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — | 1.5kg | 150 | Rare |
 | Encarmine | Pistol | 20m | S/3/8 | 1d10 I | 0 | 24 | Full | — | 2kg | 90 | Average |
-| Fate Bringer | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable1.6kg | 200 |  | Rare |
+| Fate Bringer | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable | 1.6kg | 200 | Rare |
 | Flametongue | Pistol | 20m | S/–/– | 1d10+6 I | 0 | 2 | 2 Full | Primitive, Reliable | 2kg | 140 | Rare |
 | Hack Shotgun | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | 2 Full | Inaccurate, Scatter,Tearing | 3kg | 60 | Common |
 | Hand Cannon | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
 | Hecuter | Pistol | 30m | S/3/6 | 1d10+3 I | 0 | 15 | Full | Reliable | 2kg | 175 | Average |
 | Irontalon | Pistol | 20m | S/2/5 | 1d10+2 I | 0 | 15 | Full | Primitive Reliable, Tearing | 2kg | 150 | Rare |
-| Mariette | Pistol | 20m | S/2/– | 2d5+3 I | 0 | 1 | 2 Full | — 0.5kg | 400 |  | Rare |
+| Mariette | Pistol | 20m | S/2/– | 2d5+3 I | 0 | 1 | 2 Full | — | 0.5kg | 400 | Rare |
 | Mercy Killer | Pistol | 20m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Unreliable | 1kg | 10 | Plentiful |
-| Orthlak Mark IV | Pistol | 30m | S/–/6 | 1d10+4 I | 0 | 12 | Full | — 2.5kg | 75 |  | Scarce |
+| Orthlak Mark IV | Pistol | 30m | S/–/6 | 1d10+4 I | 0 | 12 | Full | — | 2.5kg | 75 | Scarce |
 | Panoptic | Pistol | 35m | S/2/– | 1d10+3 I | 0 | 5(×2) | 2 Full | Reliable | 2kg | 225 | Rare |
-| Phobos Stubber | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — 1.3kg | 50 |  | Plentiful |
-| Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — 1.7kg | 100 |  | Scarce |
-| As shotgun |  | 15m | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
+| Phobos Stubber | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.3kg | 50 | Plentiful |
+| Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — | 1.7kg | 100 | Scarce |
+| Puritan-14 (Shotgun) | Pistol | 15m | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
 | Ripper Clip | Pistol | 20m | –/–/6 | 1d10+2 I | 0 | 12 | Full | Inaccurate, Unreliable | 3kg | 40 | Scarce |
-| Salvation | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — 0.7kg | 80 |  | Common |
+| Salvation | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — | 0.7kg | 80 | Common |
 | Scalptaker | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 2kg | 40 | Plentiful |
 | Shotgun Pistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, Scatter | 1kg | 60 | Average |
 | Stormchild | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
-| Stub Automatic | Pistol | 30m | S/3//– 1d10+3 I |  | 0 | 9 | Full | — 1.5kg | 50 |  | Plentiful |
+| Stub Automatic | Pistol | 30m | S/3//– 1d10+3 I |  | 0 | 9 | Full | — | 1.5kg | 50 | Plentiful |
 | Stub Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1kg | 40 | Plentiful |
-| Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — 2.3kg | 70 |  | Common |
+| Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — | 2.3kg | 70 | Common |
 
 Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare
 

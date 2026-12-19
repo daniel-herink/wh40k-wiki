@@ -74,11 +74,21 @@ def glyph_rows(page):
                 continue
             cell += 1
             for s in l["spans"]:
+                prev_ch = None
                 for ch in s["chars"]:
                     if ch["c"] == "\t":
                         cell += 1
                         continue
                     x0, y0, x1, y1 = ch["bbox"]
+                    # ligature glyphs in ColumbusMT (DH1 Book of Judgement): "ffi" is drawn as f, f, then a
+                    # zero-width "i" and a space glyph that starts back inside the previous letter ("Raffi r
+                    # Ringleader", "Rifl e" for Raffir / Rifle). A space starting before the previous glyph's end,
+                    # right after a zero-width letter, is part of the ligature, not a word space.
+                    if not ch["c"].strip() and prev_ch is not None and prev_ch["c"].strip() and \
+                            prev_ch["bbox"][2] - prev_ch["bbox"][0] < 0.05 and x0 < prev_ch["bbox"][2] - 0.5:
+                        prev_ch = ch
+                        continue
+                    prev_ch = ch
                     # ghost copies: the same glyph overprinted at (nearly) the same spot. DW Rites of Battle /
                     # Honour the Chapter / Emperor's Chosen draw every table glyph ~10 times, each copy shifted a
                     # few tenths of a point (a shadow effect); copies straddling a rounding boundary used to survive
@@ -377,6 +387,13 @@ def repair(cells):
                 cells["Range"], cells["Dam"] = m.group(3), cells["Range"]
             if m.group(4) and "RoF" in cells and not cells["RoF"]:   # "Psyk-Out Grenade Thrown SBx3m S/–/–"
                 cells["RoF"] = m.group(4)                               # (DH1 Daemon Hunter): RoF glued too
+    # "Melee or Thrown" split between Name and Class -- the cell is wider than the Class column ("Emperor's
+    # Whisper Melee or" + "Thrown", DH1 Inquisitor's Handbook p125/p164) or wrapped onto two lines ("Moon Blade
+    # Melee or" + "Thrown" on the next line, p100; Class empty when the wrap went to the next row)
+    if "Class" in cells:
+        m = re.match(r"^(.*?)\s+(Melee|Thrown|Pistol|Basic)\s+or$", cells["Name"])
+        if m and re.fullmatch(r"(Melee|Thrown)?", cells["Class"]):
+            cells["Name"], cells["Class"] = m.group(1), f"{m.group(2)} or {cells['Class'] or 'Thrown'}"
     # a Dam-shaped value sitting in RoF while Dam is empty, and Class|Range|RoF glued in Class
     # ("Thrown SB×3m S/–/–" + "" + "1d10+3 E" + "", DH1 Inquisitor's Handbook p254 grenades): shift Dam first
     if ("RoF" in cells and "Dam" in cells and not cells["Dam"] and "Range" in cells and not cells["Range"]
@@ -413,6 +430,12 @@ def repair(cells):
             cells["Dam"], cells["Pen"] = m.group(1), m.group(2)
     # Wt | Cost: "2.5kg 30" / ".75kg 1,500" with Cost empty (DH1 Book of Judgement: the folio-less cost sits on
     # the weight's baseline closer than the column gap)
+    # Special | Wt | Cost shifted one column left: Special "— 1.7kg 100", Wt and Cost empty (DH1 Inquisitor's
+    # Handbook p122/p253: the "1.7kg 100" cell starts 4pt left of the Wt header, so it filed under Special)
+    if all(c in cells for c in ("Special", "Wt", "Cost")) and not cells["Wt"] and not cells["Cost"]:
+        m = re.match(r"^(.*?)\s*([\d.]*\d\s*kg)\s+([\d,]+)$", cells["Special"])
+        if m:
+            cells["Special"], cells["Wt"], cells["Cost"] = m.group(1), m.group(2), m.group(3)
     if "Wt" in cells and "Cost" in cells and not cells["Cost"]:
         m = re.match(r"^([\d.]*\d\s*kg)\s+([\d,]+|—|–|-)$", cells["Wt"])
         if m:
@@ -422,6 +445,12 @@ def repair(cells):
         m = re.match(r"^([\d.]+\s*(?:kg)?|—)\s+([A-Z].+)$", cells["Wt"])
         if m:
             cells["Wt"], cells["Availability"] = m.group(1), m.group(2)
+    # Pen | Clip | Rld glued in Pen with Clip and Rld empty: "0 20(×3) Full (each)" (DH1 Inquisitor's Handbook p122
+    # / p253 Spectre)
+    if all(c in cells for c in ("Pen", "Clip", "Rld")) and not cells["Clip"] and not cells["Rld"]:
+        m = re.match(r"^(\d+|—|–)\s+(\d+\s*\(×\d+\)|\d+|N/A)\s+((?:\d\s*)?(?:Full|Half)(?:\s*\(each\))?)$", cells["Pen"])
+        if m:
+            cells["Pen"], cells["Clip"], cells["Rld"] = m.group(1), m.group(2), m.group(3)
     # Range | RoF | Dam | Pen spilled leftwards into Range (DH1 Inquisitor's Handbook: "100m S/2/– 1d10+3 E" +
     # "" + "", or "120m –/–/10" + "3d10+5 I" + ""): the Range cell holds a two-slash RoF token, which a real Range
     # never does. Re-split the concatenated cells by value shape; only applied when the whole run parses.
@@ -477,7 +506,7 @@ def repair(cells):
             cells["Pen"] = m2.group(2)
     # Rld | Special: "2Full Prim" + "itive, Unreliable"
     if "Rld" in cells and "Special" in cells:
-        m = re.match(r"^(\d*\s?Full|Half|Free|—|–|-)\s*(\S.*)?$", cells["Rld"])
+        m = re.match(r"^(\d*\s?Full(?:\s*\(each\))?|Half|Free|—|–|-)\s*(\S.*)?$", cells["Rld"])
         if m and m.group(2):
             cells["Rld"] = m.group(1)
             cells["Special"] = (m.group(2) + cells["Special"]).strip()
@@ -693,7 +722,15 @@ def close_table(a: ActiveTable):
                 target = min(below) if below else nearest
                 rows[target]["cells"][c].append((y, cells[c]))
             else:
-                rows[nearest]["cells"][c].append((y, cells[c]))
+                target = nearest
+                # a line finishing an "or" in the row above ("Melee or" / "Thrown", DH1 Inquisitor's Handbook
+                # p100 Moon Blade) belongs to that row even when the next row's data line is as close
+                above = [ay for ay in anchors if ay < y]
+                if above and target > y:
+                    pr = rows[max(above)]["cells"]
+                    if any(pr.get(col) and re.search(r"\bor$", sorted(pr[col])[-1][1]) for col in {c, "Name"}):
+                        target = max(above)
+                rows[target]["cells"][c].append((y, cells[c]))
     for ay in anchors:
         section = max(((sy, tt) for sy, tt in sec_at if sy < ay), default=(None, a.section))[1]
         r = rows[ay]
@@ -722,6 +759,19 @@ def close_table(a: ActiveTable):
         if t.get("wt_unit_in_header") and re.fullmatch(r"[\d.]+", r["cells"].get("Wt") or ""):
             r["cells"]["Wt"] += " kg"
         if row_is_valid(r["cells"], t["kind"]):
+            # an alternate fire mode printed as an unnamed sub-row under its weapon: "As shotgun 15m ..." under
+            # Puritan-14 (DH1 Inquisitor's Handbook p122/p254, Spectre likewise). Name it after the parent the way
+            # RT core names "Kroot Rifle (Melee)", and inherit the parent's Class; the range may have been read
+            # into the name.
+            m = re.match(r"^As (?:an? )?([a-z][\w-]*(?: [a-z][\w-]*)?)(?:\s+(\d+\s*m))?$", r["cells"].get("Name", ""))
+            if m and t["rows"]:
+                parent = t["rows"][-1]["cells"]
+                r["cells"]["Name"] = f"{parent['Name'].rstrip('†‡*')} ({m.group(1).title()})"
+                if m.group(2) and "Range" in r["cells"] and not r["cells"]["Range"]:
+                    r["cells"]["Range"] = m.group(2).replace(" ", "")
+                if "Class" in r["cells"] and not r["cells"]["Class"]:
+                    r["cells"]["Class"] = parent.get("Class", "")
+                r["alt_profile_of"] = parent["Name"]
             issues = []
             if len(re.findall(r"\d*d\d+", r["cells"].get("Dam", ""))) > 1:
                 issues.append("two damage values: probably two rows merged")

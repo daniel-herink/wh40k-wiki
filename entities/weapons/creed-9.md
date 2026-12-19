@@ -16,10 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — 3.6kg | 115 kg | Average |
-| DH1 The Inquisitor's Handbook | 253 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — 3.6kg | 115 kg | Average |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — | 3.6 kg | 115 | Average |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — | 3.6 kg | 115 | Average |
 
 ## Description
 

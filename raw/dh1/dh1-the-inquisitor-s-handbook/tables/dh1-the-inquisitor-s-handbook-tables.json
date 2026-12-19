@@ -433,8 +433,8 @@
     },
     {
      "cells": {
-      "Name": "Moon Blade Melee or",
-      "Class": "",
+      "Name": "Moon Blade",
+      "Class": "Melee or Thrown",
       "Range": "5m",
       "Dam": "1d10 R",
       "Pen": "0",
@@ -449,7 +449,7 @@
     {
      "cells": {
       "Name": "Punch Dagger",
-      "Class": "Thrown Melee",
+      "Class": "Melee",
       "Range": "—",
       "Dam": "1d5+1 R",
       "Pen": "2",
@@ -1391,9 +1391,9 @@
       "Pen": "0",
       "Clip": "15",
       "Rld": "Full",
-      "Special": "Reliable 8.5kg",
-      "Wt": "100",
-      "Cost": "",
+      "Special": "Reliable",
+      "Wt": "8.5kg",
+      "Cost": "100",
       "Availability": "Average"
      },
      "section": "SP Weapons",
@@ -1427,9 +1427,9 @@
       "Pen": "0",
       "Clip": "1",
       "Rld": "2 Full",
-      "Special": "Inaccurate, Scatter4.7kg",
-      "Wt": "250",
-      "Cost": "",
+      "Special": "Inaccurate, Scatter",
+      "Wt": "4.7kg",
+      "Cost": "250",
       "Availability": "Rare"
      },
      "section": "SP Weapons",
@@ -1445,9 +1445,9 @@
       "Pen": "2",
       "Clip": "6",
       "Rld": "Full",
-      "Special": "Accurate 2.5kg",
-      "Wt": "200",
-      "Cost": "",
+      "Special": "Accurate",
+      "Wt": "2.5kg",
+      "Cost": "200",
       "Availability": "Scarce"
      },
      "section": "SP Weapons",
@@ -1481,9 +1481,9 @@
       "Pen": "0",
       "Clip": "35",
       "Rld": "Full",
-      "Special": "— 3.6kg",
-      "Wt": "115",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "3.6kg",
+      "Cost": "115",
       "Availability": "Average"
      },
      "section": "SP Weapons",
@@ -1517,9 +1517,9 @@
       "Pen": "2",
       "Clip": "5",
       "Rld": "2 Full",
-      "Special": "Accurate, Reliable1.6kg",
-      "Wt": "200",
-      "Cost": "",
+      "Special": "Accurate, Reliable",
+      "Wt": "1.6kg",
+      "Cost": "200",
       "Availability": "Rare"
      },
      "section": "SP Weapons",
@@ -1589,9 +1589,9 @@
       "Pen": "0",
       "Clip": "1",
       "Rld": "2 Full",
-      "Special": "— 0.5kg",
-      "Wt": "400",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "0.5kg",
+      "Cost": "400",
       "Availability": "Rare"
      },
      "section": "SP Weapons",
@@ -1679,9 +1679,9 @@
       "Pen": "0",
       "Clip": "14",
       "Rld": "Full",
-      "Special": "— 1.7kg",
-      "Wt": "100",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "1.7kg",
+      "Cost": "100",
       "Availability": "Scarce"
      },
      "section": "SP Weapons",
@@ -1689,9 +1689,9 @@
     },
     {
      "cells": {
-      "Name": "As shotgun 15m",
-      "Class": "",
-      "Range": "",
+      "Name": "Puritan-14 (Shotgun)",
+      "Class": "Pistol",
+      "Range": "15m",
       "RoF": "S/–/–",
       "Dam": "1d10+4 I",
       "Pen": "0",
@@ -1703,7 +1703,8 @@
       "Availability": ""
      },
      "section": "SP Weapons",
-     "y": 522.5
+     "y": 522.5,
+     "alt_profile_of": "Puritan-14"
     },
     {
      "cells": {
@@ -1781,15 +1782,15 @@
      "cells": {
       "Name": "Spectre",
       "Class": "Basic",
-      "Range": "80m S/3/10 1d10+3 I",
-      "RoF": "",
-      "Dam": "",
-      "Pen": "0 20(×3) Full (each)",
-      "Clip": "",
-      "Rld": "",
-      "Special": "– 6.5kg",
-      "Wt": "375",
-      "Cost": "",
+      "Range": "80m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "20(×3)",
+      "Rld": "Full (each)",
+      "Special": "–",
+      "Wt": "6.5kg",
+      "Cost": "375",
       "Availability": "Rare"
      },
      "section": "SP Weapons",
@@ -1797,9 +1798,9 @@
     },
     {
      "cells": {
-      "Name": "As shotgun 30m",
-      "Class": "",
-      "Range": "",
+      "Name": "Spectre (Shotgun)",
+      "Class": "Basic",
+      "Range": "30m",
       "RoF": "S/–/–",
       "Dam": "1d10+4 I",
       "Pen": "0",
@@ -1811,7 +1812,8 @@
       "Availability": ""
      },
      "section": "SP Weapons",
-     "y": 610.0
+     "y": 610.0,
+     "alt_profile_of": "Spectre"
     },
     {
      "cells": {
@@ -2154,8 +2156,8 @@
     },
     {
      "cells": {
-      "Name": "Emperor’s Whisper Melee or",
-      "Class": "Thrown",
+      "Name": "Emperor’s Whisper",
+      "Class": "Melee or Thrown",
       "Range": "5m",
       "Dam": "1d5+1 R",
       "Pen": "2",
@@ -3479,8 +3481,8 @@
     },
     {
      "cells": {
-      "Name": "Kraken Tooth Dagger Melee or",
-      "Class": "Thrown",
+      "Name": "Kraken Tooth Dagger",
+      "Class": "Melee or Thrown",
       "Range": "5m",
       "Dam": "1d5+1 R",
       "Pen": "1",
@@ -5641,9 +5643,9 @@
       "Pen": "4",
       "Clip": "6",
       "Rld": "Full",
-      "Special": "— 3.3kg",
-      "Wt": "380",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "3.3kg",
+      "Cost": "380",
       "Availability": "Rare"
      },
      "section": null,
@@ -8359,9 +8361,9 @@
       "Pen": "0",
       "Clip": "40",
       "Rld": "Full",
-      "Special": "— 3.5kg",
-      "Wt": "95",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "3.5kg",
+      "Cost": "95",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -8377,9 +8379,9 @@
       "Pen": "0",
       "Clip": "15",
       "Rld": "Full",
-      "Special": "Reliable 8.5kg",
-      "Wt": "100",
-      "Cost": "",
+      "Special": "Reliable",
+      "Wt": "8.5kg",
+      "Cost": "100",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -8395,9 +8397,9 @@
       "Pen": "0",
       "Clip": "30",
       "Rld": "Full",
-      "Special": "— 3.5kg",
-      "Wt": "100",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "3.5kg",
+      "Cost": "100",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -8413,9 +8415,9 @@
       "Pen": "0",
       "Clip": "1",
       "Rld": "2 Full",
-      "Special": "Inaccurate, Scatter4.7kg",
-      "Wt": "250",
-      "Cost": "",
+      "Special": "Inaccurate, Scatter",
+      "Wt": "4.7kg",
+      "Cost": "250",
       "Availability": "Rare"
      },
      "section": "Solid Projectile Weapons",
@@ -8431,9 +8433,9 @@
       "Pen": "0",
       "Clip": "18",
       "Rld": "Full",
-      "Special": "Scatter 6.5kg",
-      "Wt": "150",
-      "Cost": "",
+      "Special": "Scatter",
+      "Wt": "6.5kg",
+      "Cost": "150",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -8449,9 +8451,9 @@
       "Pen": "0",
       "Clip": "35",
       "Rld": "Full",
-      "Special": "— 3.6kg",
-      "Wt": "115",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "3.6kg",
+      "Cost": "115",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -8485,9 +8487,9 @@
       "Pen": "0",
       "Clip": "12",
       "Rld": "Full",
-      "Special": "Reliable, Scatter6.5kg",
-      "Wt": "80",
-      "Cost": "",
+      "Special": "Reliable, Scatter",
+      "Wt": "6.5kg",
+      "Cost": "80",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -8575,9 +8577,9 @@
       "Pen": "0",
       "Clip": "6",
       "Rld": "3 Full",
-      "Special": "Scatter 3.5kg",
-      "Wt": "70",
-      "Cost": "",
+      "Special": "Scatter",
+      "Wt": "3.5kg",
+      "Cost": "70",
       "Availability": "Average"
      },
      "section": "Solid Projectile Weapons",
@@ -8590,12 +8592,12 @@
       "Range": "80m",
       "RoF": "S/3/10",
       "Dam": "1d10+3 I",
-      "Pen": "0 20 (×3) Full (each)",
-      "Clip": "",
-      "Rld": "",
-      "Special": "— 6.5kg",
-      "Wt": "375",
-      "Cost": "",
+      "Pen": "0",
+      "Clip": "20 (×3)",
+      "Rld": "Full (each)",
+      "Special": "—",
+      "Wt": "6.5kg",
+      "Cost": "375",
       "Availability": "Rare"
      },
      "section": "Solid Projectile Weapons",
@@ -8603,8 +8605,8 @@
     },
     {
      "cells": {
-      "Name": "As shotgun",
-      "Class": "",
+      "Name": "Spectre (Shotgun)",
+      "Class": "Basic",
       "Range": "30m",
       "RoF": "S/–/–",
       "Dam": "1d10+4 I",
@@ -8617,7 +8619,8 @@
       "Availability": ""
      },
      "section": "Solid Projectile Weapons",
-     "y": 580.0
+     "y": 580.0,
+     "alt_profile_of": "Spectre"
     },
     {
      "cells": {
@@ -8815,9 +8818,9 @@
       "Pen": "2",
       "Clip": "7",
       "Rld": "Full",
-      "Special": "Unreliable3.5kg",
-      "Wt": "95",
-      "Cost": "",
+      "Special": "Unreliable",
+      "Wt": "3.5kg",
+      "Cost": "95",
       "Availability": "Common"
      },
      "section": "Solid Projectile Weapons",
@@ -8833,9 +8836,9 @@
       "Pen": "0",
       "Clip": "18",
       "Rld": "Full",
-      "Special": "— 2.5kg",
-      "Wt": "75",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "2.5kg",
+      "Cost": "75",
       "Availability": "Common"
      },
      "section": "Solid Projectile Weapons",
@@ -8851,9 +8854,9 @@
       "Pen": "0",
       "Clip": "13",
       "Rld": "Full",
-      "Special": "— 1.5kg",
-      "Wt": "50",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "1.5kg",
+      "Cost": "50",
       "Availability": "Plentiful"
      },
      "section": "Solid Projectile Weapons",
@@ -8869,9 +8872,9 @@
       "Pen": "2",
       "Clip": "6",
       "Rld": "Full",
-      "Special": "Accurate 2.5kg",
-      "Wt": "200",
-      "Cost": "",
+      "Special": "Accurate",
+      "Wt": "2.5kg",
+      "Cost": "200",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -8887,9 +8890,9 @@
       "Pen": "0",
       "Clip": "9",
       "Rld": "Half",
-      "Special": "— 1.5kg",
-      "Wt": "150",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "1.5kg",
+      "Cost": "150",
       "Availability": "Rare"
      },
      "section": "Solid Projectile Weapons",
@@ -8923,9 +8926,9 @@
       "Pen": "2",
       "Clip": "5",
       "Rld": "2 Full",
-      "Special": "Accurate, Reliable1.6kg",
-      "Wt": "200",
-      "Cost": "",
+      "Special": "Accurate, Reliable",
+      "Wt": "1.6kg",
+      "Cost": "200",
       "Availability": "Rare"
      },
      "section": "Solid Projectile Weapons",
@@ -9031,9 +9034,9 @@
       "Pen": "0",
       "Clip": "1",
       "Rld": "2 Full",
-      "Special": "— 0.5kg",
-      "Wt": "400",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "0.5kg",
+      "Cost": "400",
       "Availability": "Rare"
      },
      "section": "Solid Projectile Weapons",
@@ -9067,9 +9070,9 @@
       "Pen": "0",
       "Clip": "12",
       "Rld": "Full",
-      "Special": "— 2.5kg",
-      "Wt": "75",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "2.5kg",
+      "Cost": "75",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -9103,9 +9106,9 @@
       "Pen": "0",
       "Clip": "9",
       "Rld": "Full",
-      "Special": "— 1.3kg",
-      "Wt": "50",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "1.3kg",
+      "Cost": "50",
       "Availability": "Plentiful"
      },
      "section": "Solid Projectile Weapons",
@@ -9121,9 +9124,9 @@
       "Pen": "0",
       "Clip": "14",
       "Rld": "Full",
-      "Special": "— 1.7kg",
-      "Wt": "100",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "1.7kg",
+      "Cost": "100",
       "Availability": "Scarce"
      },
      "section": "Solid Projectile Weapons",
@@ -9131,8 +9134,8 @@
     },
     {
      "cells": {
-      "Name": "As shotgun",
-      "Class": "",
+      "Name": "Puritan-14 (Shotgun)",
+      "Class": "Pistol",
       "Range": "15m",
       "RoF": "S/–/–",
       "Dam": "1d10+4 I",
@@ -9145,7 +9148,8 @@
       "Availability": ""
      },
      "section": "Solid Projectile Weapons",
-     "y": 328.0
+     "y": 328.0,
+     "alt_profile_of": "Puritan-14"
     },
     {
      "cells": {
@@ -9175,9 +9179,9 @@
       "Pen": "0",
       "Clip": "7",
       "Rld": "—",
-      "Special": "— 0.7kg",
-      "Wt": "80",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "0.7kg",
+      "Cost": "80",
       "Availability": "Common"
      },
      "section": "Solid Projectile Weapons",
@@ -9247,9 +9251,9 @@
       "Pen": "0",
       "Clip": "9",
       "Rld": "Full",
-      "Special": "— 1.5kg",
-      "Wt": "50",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "1.5kg",
+      "Cost": "50",
       "Availability": "Plentiful"
      },
      "section": "Solid Projectile Weapons",
@@ -9283,9 +9287,9 @@
       "Pen": "0",
       "Clip": "18",
       "Rld": "Full",
-      "Special": "— 2.3kg",
-      "Wt": "70",
-      "Cost": "",
+      "Special": "—",
+      "Wt": "2.3kg",
+      "Cost": "70",
       "Availability": "Common"
      },
      "section": "Solid Projectile Weapons",

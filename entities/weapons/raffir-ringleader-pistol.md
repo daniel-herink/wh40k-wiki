@@ -1,6 +1,6 @@
 ---
-title: "Raffi r Ringleader Pistol"
-slug: raffi-r-ringleader-pistol
+title: "Raffir Ringleader Pistol"
+slug: raffir-ringleader-pistol
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
@@ -11,7 +11,7 @@ sources:
 class: ["Pistol"]
 ---
 
-# Raffi r Ringleader Pistol
+# Raffir Ringleader Pistol
 
 ## Stats by game line
 

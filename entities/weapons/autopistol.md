@@ -24,7 +24,7 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — |
-| DH1 The Inquisitor's Handbook | 254 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — 2.5kg | 75 kg | — | Common | — |
+| DH1 The Inquisitor's Handbook | 254 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5 kg | 75 | Common | — |
 | RT Core Rulebook | 119 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | – | 2.5 kg | — | Common | — |
 | BC Core Rulebook | 155 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — |
 | OW Core Rulebook | 175 | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 1.5 kg | — | Average | — |

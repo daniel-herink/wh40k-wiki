@@ -19,7 +19,7 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 122 | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — | 0.7 kg | 80 | Common |
-| DH1 The Inquisitor's Handbook | 254 | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — 0.7kg | 80 kg | — | Common |
+| DH1 The Inquisitor's Handbook | 254 | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — | 0.7 kg | 80 | Common |
 
 ## Description
 

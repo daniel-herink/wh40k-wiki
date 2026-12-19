@@ -200,7 +200,7 @@
   {
    "table": 1,
    "row": 2,
-   "name": "Raffi r Ringleader Pistol",
+   "name": "Raffir Ringleader Pistol",
    "kind": "weapon-ranged",
    "table_page": 64,
    "section": "Solid Projectile",
@@ -213,15 +213,15 @@
   {
    "table": 1,
    "row": 3,
-   "name": "Raffi r ‘Pax Factorem’ Rifl e",
+   "name": "Raffir ‘Pax Factorem’ Rifle",
    "kind": "weapon-ranged",
    "table_page": 64,
    "section": "Solid Projectile",
    "match": "exact",
    "page": 64,
    "heading": "raFFir ‘pax FaCtorem’ riFle",
-   "text": "Both Assassins and the Enforcers in Gunmetal city make use of sharpshooter teams, snipers who ensconce themselves among the gargoyles, heating ducts, and gantries of the great hives, the better to watch over every aspect of the lives of the fearful citizens below, and, when needed, to bring death. A variety of local-pattern sniper rif les are used for this purpose, including long-las and needler weapons. However, many skilled rif lemen rely upon more traditional solid projectile weapons, such as the Raffir ‘Pax Factorem’, a large calibre semi-automatic rif le of sturdy construction common amongst the weapons made in Gunmetal City.",
-   "chars": 638
+   "text": "Both Assassins and the Enforcers in Gunmetal city make use of sharpshooter teams, snipers who ensconce themselves among the gargoyles, heating ducts, and gantries of the great hives, the better to watch over every aspect of the lives of the fearful citizens below, and, when needed, to bring death. A variety of local-pattern sniper rif les are used for this purpose, including long-las and needler weapons. However, many skilled rif lemen rely upon more traditional solid projectile weapons, such as the Raffir ‘Pax Factorem’, a large calibre semi-automatic rifle of sturdy construction common amongst the weapons made in Gunmetal City.",
+   "chars": 637
   },
   {
    "table": 1,
@@ -717,7 +717,7 @@
   {
    "table": 6,
    "row": 3,
-   "name": "Malfi -Pattern Eliminator-Mastiff",
+   "name": "Malfi-Pattern Eliminator-Mastiff",
    "kind": "gear",
    "table_page": 74,
    "section": null,

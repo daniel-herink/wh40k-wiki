@@ -19,7 +19,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 The Inquisitor's Handbook | 162 | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5 kg | 80 | Scarce |
-| DH1 The Inquisitor's Handbook | 253 | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter6.5kg | 80 kg | — | Scarce |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5 kg | 80 | Scarce |
 
 ## Description
 

@@ -18,7 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 2d10+6 E | 6 | and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or | — | — | — |
+| DW Game Master's Kit | 34 | Melee | 2d10+6 E | 6 | and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or become Pinned. Overwatch may be maintained up to your WP Bonus in | — | — | — |
 | DW Living Errata v1-1 | 11 | Melee | 1d10+11 E | 6 | Power Field, Unbalanced | 14 kg | 30†† | Distinguished |
 
 ## Description

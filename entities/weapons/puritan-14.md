@@ -16,10 +16,10 @@ class: ["Pistol"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 122 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — 1.7kg | 100 kg | Scarce |
-| DH1 The Inquisitor's Handbook | 254 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — 1.7kg | 100 kg | Scarce |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 122 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — | 1.7 kg | 100 | Scarce |
+| DH1 The Inquisitor's Handbook | 254 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — | 1.7 kg | 100 | Scarce |
 
 ## Description
 

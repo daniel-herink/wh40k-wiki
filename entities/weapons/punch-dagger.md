@@ -9,7 +9,7 @@ tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p100"
   - "dh1/dh1-the-inquisitor-s-handbook p256"
-class: ["Melee", "Thrown Melee"]
+class: ["Melee"]
 ---
 
 # Punch Dagger
@@ -18,7 +18,7 @@ class: ["Melee", "Thrown Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 100 | Thrown Melee | — | 1d5+1 R | 2 | Primitive | 0.5 kg | 4 | Plentiful |
+| DH1 The Inquisitor's Handbook | 100 | Melee | — | 1d5+1 R | 2 | Primitive | 0.5 kg | 4 | Plentiful |
 | DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d5+1 R | 2 | Primitive | 0.5 kg | 4 | Plentiful |
 
 ## Description

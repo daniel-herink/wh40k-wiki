@@ -24,7 +24,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability | Req |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — |
-| DH1 The Inquisitor's Handbook | 253 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — 3.5kg | 100 kg | — | Average | — |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average | — |
 | RT Core Rulebook | 119 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average | — |
 | BC Core Rulebook | 155 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — |
 | OW Core Rulebook | 175 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average | — |

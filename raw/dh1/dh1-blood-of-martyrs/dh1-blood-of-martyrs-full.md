@@ -2354,8 +2354,8 @@ Unpowered: The suit completely shuts down. All benef its granted by the armour (
 | Ecclesiarchy Overlay | — | — | +2 kg | +1,000 | Rare |
 | Hospitaller Carapace | All | 5 (4 on Head) | 20 kg | 10,000 | Very Rare |
 | Praesidium Protectiva† | See Text | 8 | 14 kg | 7,500 | Very Rare |
-| Sanctifi ed Carapace | All | 6 | 18 kg | 6,000 | Very Rare |
-| Sanctifi ed Chain Coat | Arms, Body | 4 | 15 kg | 750 | Rare |
+| Sanctified Carapace | All | 6 | 18 kg | 6,000 | Very Rare |
+| Sanctified Chain Coat | Arms, Body | 4 | 15 kg | 750 | Rare |
 | Shield Robes | Arms, Legs, Body | 3 | 2 kg | 5,000 | Very Rare |
 | Sororitas Powered Armour | All (w/helmet) | 7 (8 on Body) | 35 kg | 20,000 | Very Rare |
 

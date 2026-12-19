@@ -167,7 +167,7 @@ sources:
 | [Magboots](#magboots) | DH1, DH2, RT, OW |
 | [Magnacles](#magnacles) | DH1 |
 | [Magnetic Harness](#magnetic-harness) | DH1 |
-| [Malfi -Pattern Eliminator-Mastiff](#malfi-pattern-eliminator-mastiff) | DH1 |
+| [Malfi-Pattern Eliminator-Mastiff](#malfi-pattern-eliminator-mastiff) | DH1 |
 | [Mantle of Ophelia](#mantle-of-ophelia) | DH1 |
 | [Markerlight](#markerlight) | RT |
 | [Masking Screen](#masking-screen) | DW |
@@ -1897,7 +1897,7 @@ The Magnetic Harness f inds use on many Calixian worlds where Hive structures an
 
 _Source: DH1 Book of Judgement, p. 69_
 
-## Malfi -Pattern Eliminator-Mastiff
+## Malfi-Pattern Eliminator-Mastiff
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|

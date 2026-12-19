@@ -97,7 +97,7 @@
       "Class": "Melee",
       "Dam": "2d10+6 E",
       "Pen": "6",
-      "Special": "and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or"
+      "Special": "and up to the Range of the weapon. You may spend subsequent Turns Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets entering the zone, targets must make a Hard (–20) Willpower Test or become Pinned. Overwatch may be maintained up to your WP Bonus in"
      },
      "section": "Power Weapons",
      "y": 202.5
@@ -108,7 +108,7 @@
       "Class": "Melee",
       "Dam": "1d10+2 R",
       "Pen": "2",
-      "Special": "become Pinned. Overwatch may be maintained up to your WP Bonus in the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to –"
+      "Special": "the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to –"
      },
      "section": "Power Weapons",
      "y": 257.0

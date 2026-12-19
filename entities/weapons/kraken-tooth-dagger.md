@@ -7,9 +7,10 @@ updated: 2026-12-18
 lines: [dh1, rt]
 tags: [weapon, line-dh1, line-rt]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p164"
   - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-corerulebook p132"
-class: ["Melee", "Melee/Thrown"]
+class: ["Melee", "Melee or Thrown", "Melee/Thrown"]
 ---
 
 # Kraken Tooth Dagger
@@ -18,10 +19,17 @@ class: ["Melee", "Melee/Thrown"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 164 | Melee or Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4 kg | 200 | Rare |
 | DH1 The Inquisitor's Handbook | 256 | Melee | 5m | 1d5+1 R | 1 | – | 0.4 kg | 200 | Rare |
 | RT Core Rulebook | 132 | Melee/Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4 kg | — | Extremely Rare |
 
 ## Description
+
+Class: Melee (Primitive) Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms. Kraken Tooth Dagger
+
+_Source: DH1 The Inquisitor's Handbook, p. 163_
+
+### Rogue Trader
 
 Though dismissed as legend or myth, those who spend their lives in the void know that krakens do indeed exist, travelling from system to system the slow way, possibly living for millennia. No one claims to have seen a kraken, but the huge teeth found embedding in wrecked ships indicate something indeed exists to prey on ships and their crews. Each tooth is upwards of a metre long, and the pearlescent material can be carved into elegant daggers or short swords. Veteran void-farers often inscribe the blades with intricate drawings depicting mighty krakens, hoping this will appease their beast-spirits and keep them safely away.
 
