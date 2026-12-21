@@ -8,6 +8,7 @@ lines: [dw]
 tags: [weapon, line-dw, no-description]
 sources:
   - "dw/dw-game-master-s-kit p34"
+  - "dw/dw-living-errata-v1-1 p11"
 class: ["Melee"]
 ---
 
@@ -15,9 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Dam | Pen | Special |
-|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | 1d10 I | 0 | Primitive |
+| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DW Game Master's Kit | 34 | Melee | 1d10 I | 0 | Primitive | — | — | — |
+| DW Living Errata v1-1 | 11 | Melee | 1d10 I | 0 | Primitive | – | N/A | – |
 
 ## Description
 

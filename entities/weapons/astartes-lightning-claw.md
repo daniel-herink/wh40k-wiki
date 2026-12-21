@@ -4,10 +4,9 @@ slug: astartes-lightning-claw
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dw, bc]
-tags: [weapon, line-dw, line-bc]
+lines: [bc]
+tags: [weapon, line-bc]
 sources:
-  - "dw/dw-game-master-s-kit p34"
   - "bc/bc-core-rulebook p165"
 aliases: ["Lightning Claw"]
 class: ["Melee"]
@@ -19,7 +18,6 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| DW Game Master's Kit | 34 | Melee | — | 1d10+6 E | 8 | Power Field, Special, Tearing | — | — |
 | BC Core Rulebook (as “Lightning Claw”) | 165 | Melee | — | 1d10+6 E | 8 | Power Field, Proven (4), Special | 30 kg | Extremely Rare |
 
 ## Description

@@ -1,0 +1,21 @@
+{
+  "_comment": "Items that share one page (user decision): each member keeps its own section and stats table. Names are canonical names (after data/aliases.json).",
+  "groups": [
+    {
+      "title": "Flak Armour",
+      "group": "armour",
+      "members": [
+        "Imperial Guard Flak Armour",
+        "Flak Cloak",
+        "Flak Coat",
+        "Flak Gauntlets",
+        "Flak Greatcoat",
+        "Flak Helmet",
+        "Flak Jacket",
+        "Flak Vest",
+        "Light Flak Cloak",
+        "Light Flak Coat"
+      ]
+    }
+  ]
+}

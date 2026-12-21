@@ -387,11 +387,26 @@ def desc_lines(text: str) -> list[str]:
     return out
 
 
-def description_block(item, book_meta, level="##") -> list[str]:
+def category_notes(apps, book_meta) -> list[str]:
+    cats = {}
+    for a in apps:
+        if a["cat_text"] and not a["desc"]:
+            cats.setdefault((a["slug"], a["cat_page"]), a)
+    out = []
+    for a in cats.values():
+        out += [f"**{display_heading(a['cat_heading'])}** "
+                f"({source_label(a, book_meta)}, p. {a['cat_page']}): {a['cat_text']}", ""]
+    return out
+
+
+def description_block(item, book_meta, level="##", grouped=False) -> list[str]:
+    """grouped: the item is one section of a shared page, which prints the category text once at the top."""
     apps = sorted(item["appearances"], key=order_key)
     with_text = [a for a in apps if a["desc"]]
     out = []
-    if not with_text:
+    if not with_text and grouped:
+        pass
+    elif not with_text:
         out += [f"{level} Description", "", "_No description in source._", ""]
     else:
         base = with_text[0]
@@ -416,15 +431,9 @@ def description_block(item, book_meta, level="##") -> list[str]:
         for a, sim in differs:
             out += [f"{sub} {LINE_NAMES[a['line']]}", ""] + desc_lines(a["desc"]) + ["",
                     f"_Source: {source_label(a, book_meta)}, p. {a['desc_page']}_", ""]
-    cats = {}
-    for a in apps:
-        if a["cat_text"] and not a["desc"]:
-            cats.setdefault((a["slug"], a["cat_page"]), a)
+    cats = [] if grouped else category_notes(apps, book_meta)
     if cats:
-        out += [f"{level} Category notes", ""]
-        for a in cats.values():
-            out += [f"**{display_heading(a['cat_heading'])}** "
-                    f"({source_label(a, book_meta)}, p. {a['cat_page']}): {a['cat_text']}", ""]
+        out += [f"{level} Category notes", ""] + cats
     notes, seen_txt = [], []
     for a in apps:
         for fn in a["footnotes"]:
@@ -483,6 +492,20 @@ def render_item_page(item, slug, page_type, book_meta, today) -> str:
     return "\n".join(out).rstrip() + "\n"
 
 
+def render_group_page(title, members, slug, page_type, book_meta, today) -> str:
+    """Several items on one page (data/page_groups.json): shared category text, then a section per item."""
+    apps = sorted((a for it in members for a in it["appearances"]), key=order_key)
+    whole = {"name": title, "appearances": apps,
+             "names_seen": {n for it in members for n in it["names_seen"] | {it["name"]}}}
+    out = frontmatter(whole, slug, page_type, book_meta, today) + ["", f"# {title}", ""]
+    shared = category_notes(apps, book_meta)
+    out += ["## Description", ""] + (shared or ["_No shared description in source._", ""])
+    for it in members:
+        out += [f"## {it['name']}", ""] + stats_table(it, book_meta, COLUMNS[it["kind"]]) + [""]
+        out += description_block(it, book_meta, level="###", grouped=True)
+    return "\n".join(out).rstrip() + "\n"
+
+
 def render_category_page(cat_slug, label, members, book_meta, today) -> str:
     srcs = sorted({f"{a['line']}/{a['slug']}" for it in members for a in it["appearances"]})
     lines = sorted({a["line"] for it in members for a in it["appearances"]},
@@ -511,6 +534,7 @@ def main() -> int:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--aliases", type=Path, default=Path("data/aliases.json"))
     ap.add_argument("--reprint-pages", type=Path, default=Path("data/reprint_pages.json"))
+    ap.add_argument("--page-groups", type=Path, default=Path("data/page_groups.json"))
     ap.add_argument("--not-duplicates", type=Path, default=Path("data/not_duplicates.json"))
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--clean", action="store_true", help="delete generated dirs first")
@@ -545,8 +569,27 @@ def main() -> int:
     group_order = {"weapon": 0, "armour": 1, "force-field": 2, "gear": 3}   # name clash: weapon keeps the plain slug
     # on a name clash the item with more source appearances keeps the plain slug (so an established multi-book page
     # isn't renamed when one more book adds a same-named row of another kind); ties fall back to group order
+    pg = json.loads(args.page_groups.read_text())["groups"] if args.page_groups.exists() else []
+    grouped_keys = set()
+    for g in pg:
+        keys = [(g["group"], norm_key(n)) for n in g["members"]]
+        missing = [n for n, k in zip(g["members"], keys) if k not in items]
+        if missing and not args.only:
+            sys.exit(f"page_groups.json: {g['title']}: no such item: {missing}")
+        keys = [k for k in keys if k in items]
+        if not keys:
+            continue
+        slug = slugify(g["title"])
+        slugs_used[slug] = (g["group"], "group:" + slug)
+        grouped_keys.update(keys)
+        path = args.out / dirs[g["group"]] / f"{slug}.md"
+        write_page(path, render_group_page(g["title"], [items[k] for k in keys], slug, g["group"], book_meta, today),
+                   previous.get(path))
+        counts[g["group"]] += 1
     for (group, key), it in sorted(items.items(), key=lambda kv: (kv[1]["name"].lower(), -len(kv[1]["appearances"]),
                                                                   group_order[kv[0][0]])):
+        if (group, key) in grouped_keys:
+            continue
         if group == "gear":
             by_cat[it["category"]].append(it)
             continue
