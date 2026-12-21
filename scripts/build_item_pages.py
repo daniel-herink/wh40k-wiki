@@ -41,6 +41,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from link_descriptions import text_between, text_under  # noqa: E402
 from page_io import snapshot, write_page  # noqa: E402
 
 LINE_ORDER = ["dh1", "rt", "dw", "bc", "ow", "dh2"]          # publication order of the core lines
@@ -221,7 +222,7 @@ def page_kind(table_kind: str, name: str, title: str, cells: dict | None = None)
         # other guns that fire them, alternate profiles "Pulse Carbine (Photon Grenade)" / "Kroot Rifle (Pulse
         # Round)", and Heavy/Vehicle missiles with their own range (Hunter-Killer, Seeker), which are weapons.
         cls = ((cells or {}).get("Class") or "").strip("†‡* ")
-        if GRENADE_NAME_RE.search(name) and not re.search(r"launcher|pod|system|gun|rifle|carbine|cannon|\(", name, re.I) \
+        if GRENADE_NAME_RE.search(name) and not re.search(r"launcher|pod|system|gun(?!metal)|rifle|carbine|cannon|\(", name, re.I) \
                 and (re.fullmatch(r"Thrown", cls, re.I) or cls in ("", "—", "–", "-")):
             return "grenade"
         return "weapon"
@@ -239,7 +240,15 @@ def gear_category(title: str, name: str, kind: str) -> tuple[str, str]:
 
 # ─── collect ────────────────────────────────────────────────────────────────────────────────────────────────
 
-def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None):
+def expand_rows(slug: str, page: int, rows: list[dict], overrides: dict):
+    """(row index, row, override) for each item; data/row_overrides.json renames or splits listed rows."""
+    listed = overrides.get(slug, {}).get(str(page), {})
+    for ri, r in enumerate(rows):
+        for o in listed.get(r["cells"].get("Name", ""), [None]):
+            yield ri, ({**r, "cells": {"Name": r["cells"]["Name"], **o["cells"]}} if o and "cells" in o else r), o or {}
+
+
+def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None, overrides=None):
     skip_pages = skip_pages or {}
     items: dict[tuple[str, str], dict] = {}
     book_meta = {}
@@ -278,13 +287,14 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None):
                 title = re.sub(r"\s*\((cont|continued)\)\s*$", "", mt[k][0], flags=re.I)
             section_head = mt[k][1] if aligned else None
             title = t.get("title") or title   # transcribed tables carry their own
-            for ri, r in enumerate(t["rows"]):
+            for ri, r, override in expand_rows(rec["slug"], t["page"], t["rows"], overrides or {}):
                 raw_name = r["cells"].get("Name", "")
                 name = clean_name(raw_name)
                 if not name or len(name) > 70:
                     continue
                 printed = " ".join(re.sub(r"[†‡*]+", "", raw_name).replace("’", "'").split()).strip(" ,;")
-                canon = aliases.get(name, aliases.get(norm_key(name), name))
+                printed = override.get("printed", printed)
+                canon = override.get("name") or aliases.get(name, aliases.get(norm_key(name), name))
                 # a section label that is itself a table title ("Table 13–2: Tau Weapons", printed inside the
                 # table box on DW Living Errata p12) names this row's table better than the page-level guess
                 row_title = r.get("section") if TITLE_RE.fullmatch(r.get("section") or "") else title
@@ -294,12 +304,22 @@ def collect(manifest, raw_dir: Path, only, aliases, skip_pages=None):
                 kind = page_kind(t["kind"], canon, row_title, r["cells"])
                 key = (kind if kind in ("weapon", "armour", "force-field") else "gear", norm_key(canon))
                 cat = gear_category(row_title, name, kind) if key[0] == "gear" else None
+                if override.get("category"):
+                    cat = next((s, l) for _, s, l in GEAR_CATEGORIES if s == override["category"])
                 it = items.setdefault(key, {"name": canon, "kind": kind, "category": cat, "appearances": [],
                                             "names_seen": set()})
                 it["names_seen"].add(printed)
                 if cat and not it["category"]:
                     it["category"] = cat
                 e = descs.get((ti, ri), {})
+                if override.get("desc"):
+                    d = override["desc"]
+                    text = text_under(md, d["page"], d["heading"]) if "heading" in d else \
+                        text_between(md, d["page"], *d["between"])
+                    if not text:
+                        sys.exit(f"row_overrides.json: text not found for {canon} ({rec['slug']} p{d['page']})")
+                    e = {"match": "linked" if "heading" in d else "exact", "text": text, "page": d["page"],
+                         "heading": d.get("heading")}
                 it["appearances"].append({
                     "reprint": errata or t["page"] in skip_pages.get(rec["slug"], ()),
                     "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
@@ -401,13 +421,16 @@ def category_notes(apps, book_meta) -> list[str]:
     return out
 
 
-def description_block(item, book_meta, level="##", grouped=False) -> list[str]:
+def description_block(item, book_meta, level="##", grouped=False, seen_text=None) -> list[str]:
     """grouped: the item is one section of a shared page, which prints the category text once at the top."""
     apps = sorted(item["appearances"], key=order_key)
     with_text = [a for a in apps if a["desc"]]
     out = []
     if not with_text and grouped:
         pass
+    elif seen_text and all(a["desc"] in seen_text for a in with_text):
+        first = seen_text[with_text[0]["desc"]]
+        out += [f"{level} Description", "", f"Same text as [{first}](#{slugify(first)}).", ""]
     elif not with_text:
         out += [f"{level} Description", "", "_No description in source._", ""]
     else:
@@ -494,17 +517,25 @@ def render_item_page(item, slug, page_type, book_meta, today) -> str:
     return "\n".join(out).rstrip() + "\n"
 
 
-def render_group_page(title, members, slug, page_type, book_meta, today) -> str:
+def render_group_page(title, members, slug, page_type, book_meta, today, rules=()) -> str:
     """Several items on one page (data/page_groups.json): shared category text, then a section per item."""
     apps = sorted((a for it in members for a in it["appearances"]), key=order_key)
     whole = {"name": title, "appearances": apps,
              "names_seen": {n for it in members for n in it["names_seen"] | {it["name"]}}}
     out = frontmatter(whole, slug, page_type, book_meta, today) + ["", f"# {title}", ""]
     shared = category_notes(apps, book_meta)
-    out += ["## Description", ""] + (shared or ["_No shared description in source._", ""])
+    if shared:
+        out += ["## Description", ""] + shared
+    for r in rules:
+        out += [f"## {r['heading']}", "", f"Applies to: {r['applies_to']}.", "", r["text"], "",
+                f"_Source: {source_label(r, book_meta)}, p. {r['page']}_", ""]
+    seen_text: dict[str, str] = {}
     for it in members:
         out += [f"## {it['name']}", ""] + stats_table(it, book_meta, COLUMNS[it["kind"]]) + [""]
-        out += description_block(it, book_meta, level="###", grouped=True)
+        out += description_block(it, book_meta, level="###", grouped=True, seen_text=seen_text)
+        for a in it["appearances"]:
+            if a["desc"]:
+                seen_text.setdefault(a["desc"], it["name"])
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -524,6 +555,8 @@ def render_category_page(cat_slug, label, members, book_meta, today) -> str:
         cols = COLUMNS["grenade" if it["kind"] == "grenade" else "gear"]
         out += [f"## {it['name']}", ""] + stats_table(it, book_meta, cols) + [""]
         out += description_block(it, book_meta, level="###")
+        if it.get("see_also"):
+            out += ["See also: " + ", ".join(f"[{n}]({link})" for n, link in it["see_also"]) + ".", ""]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -550,13 +583,24 @@ def main() -> int:
     manifest = json.loads(args.manifest.read_text())
     rp = json.loads(args.reprint_pages.read_text()) if args.reprint_pages.exists() else {}
     skip_pages = {k: set(v["pages"]) for k, v in rp.items() if not k.startswith("_")}
-    items, book_meta, reprint_only = collect(manifest, args.raw_dir, args.only, aliases, skip_pages)
+    ro = args.aliases.parent / "row_overrides.json"
+    overrides = json.loads(ro.read_text()) if ro.exists() else {}
+    items, book_meta, reprint_only = collect(manifest, args.raw_dir, args.only, aliases, skip_pages, overrides)
     args.review.parent.mkdir(parents=True, exist_ok=True)
     (args.review.parent / "reprint_only_items.txt").write_text(
         "Items found only on reprint pages (data/reprint_pages.json) or only in errata documents. Kept as\n"
         "entities; check they are real.\n\n"
         + "\n".join(sorted(reprint_only)) + "\n")
     today = dt.date.today().isoformat()
+    sa = args.aliases.parent / "see_also.json"
+    for src, targets in (json.loads(sa.read_text()) if sa.exists() else {}).items():
+        it = items.get(("gear", norm_key(src)))
+        if it and not src.startswith("_"):
+            it["see_also"] = []
+            for n in targets:
+                to = items[("gear", norm_key(n))]
+                page = "" if to["category"] == it["category"] else f"{to['category'][0]}.md"
+                it["see_also"].append((n, f"{page}#{slugify(n)}"))
 
     dirs = {"weapon": "weapons", "armour": "armour", "force-field": "force-fields"}
     # keep each page's created/updated dates across rebuilds (scripts/page_io.py); read before --clean wipes them
@@ -584,8 +628,16 @@ def main() -> int:
         slug = slugify(g["title"])
         slugs_used[slug] = (g["group"], "group:" + slug)
         grouped_keys.update(keys)
+        rules = []
+        for r in g.get("rules", []):
+            rec = book_meta[r["slug"]]
+            text = text_under(args.raw_dir / rec["line"] / r["slug"] / f"{r['slug']}-full.md", r["page"], r["heading"])
+            if not text:
+                sys.exit(f"page_groups.json: {g['title']}: rules text not found: {r['heading']}")
+            rules.append({**r, "line": rec["line"], "text": text})
         path = args.out / dirs[g["group"]] / f"{slug}.md"
-        write_page(path, render_group_page(g["title"], [items[k] for k in keys], slug, g["group"], book_meta, today),
+        write_page(path, render_group_page(g["title"], [items[k] for k in keys], slug, g["group"], book_meta, today,
+                                           rules),
                    previous.get(path))
         counts[g["group"]] += 1
     for (group, key), it in sorted(items.items(), key=lambda kv: (kv[1]["name"].lower(), -len(kv[1]["appearances"]),

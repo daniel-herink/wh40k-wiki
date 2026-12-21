@@ -26,5 +26,231 @@
   "page": 80,
   "starts_with": "Often confused with the elegance of Eldar technology",
   "note": "the 'Æther Blades' section describes both Stryxis weapons in the p80 table (user review: the lance's description is in RT Edge of the Abyss)"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Garm Pattern",
+  "page": 172,
+  "heading": "Garm Pattern Service Bolt Pistol"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Voss Pattern",
+  "page": 173,
+  "heading": "Voss Pattern Nightfire Flamer"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Fury",
+  "page": 173,
+  "heading": "Triplex Pattern “Fury” Assault Laspistol"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Mark III",
+  "page": 174,
+  "heading": "Mars Pattern Mark III Short Lasgun"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Mark IV",
+  "page": 174,
+  "heading": "Mars Pattern Mark IV Command Laspistol"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Roth Pattern",
+  "page": 174,
+  "heading": "Roth Pattern Lightning Lasgun"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Ultimo",
+  "page": 175,
+  "heading": "Voss Pattern Mark III Ultimo Meltagun"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Mark III Sunfury",
+  "page": 175,
+  "heading": "Mars Pattern Mark III Sunfury Assault Plasma Gun"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Alcher Mark IV",
+  "page": 176,
+  "heading": "Alcher Mark IV Combat Autogun"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Dorcas Pattern",
+  "page": 176,
+  "heading": "Dorcas Pattern Trophy Stub Automatic"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Orthlak Mark IV",
+  "page": 176,
+  "heading": "Orthlack Mark IV Thollos Autopistol"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Mark III FG",
+  "page": 177,
+  "heading": "Gunmetal Solid Mark III Frag Grenade"
+ },
+ {
+  "slug": "rt-taucharacterguide",
+  "name": "Combat Armour",
+  "page": 28,
+  "heading": "Tau Combat Armour"
+ },
+ {
+  "slug": "rt-taucharacterguide",
+  "name": "Recon Armour",
+  "page": 28,
+  "heading": "Tau Recon Armour"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Mark IV “Dervish”",
+  "page": 111,
+  "heading": "MARK IV “DERVISH” LASPISTOL"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Ryza-pattern Plasma Pistol",
+  "page": 141,
+  "heading": "Ryza-pattern Military Plasma Weapons"
+ },
+ {
+  "slug": "dh1-ascension",
+  "name": "Ryza-pattern Plasma Gun",
+  "page": 141,
+  "heading": "Ryza-pattern Military Plasma Weapons"
+ },
+ {
+  "slug": "ow-hammer-of-the-emperor",
+  "name": "Accatran-pattern MkII Heavy Laspistol",
+  "page": 112,
+  "heading": "Accatran-pattern Mk II Laspistol"
+ },
+ {
+  "slug": "ow-hammer-of-the-emperor",
+  "name": "Lucius-pattern Lasgun",
+  "page": 112,
+  "heading": "Lucius-pattern No. 98 Lasgun"
+ },
+ {
+  "slug": "ow-hammer-of-the-emperor",
+  "name": "Hades Assault Flamer",
+  "page": 114,
+  "heading": "Hades-pattern MkIII Assault Flamer"
+ },
+ {
+  "slug": "ow-hammer-of-the-emperor",
+  "name": "Accatran Automatic Mortar",
+  "page": 115,
+  "heading": "Accatran MkIX Automatic Mortar"
+ },
+ {
+  "slug": "ow-hammer-of-the-emperor",
+  "name": "Voss Automatic Grenade Launcher",
+  "page": 115,
+  "heading": "Voss MkV Automatic Grenade Launcher"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Augur",
+  "page": 146,
+  "between": [
+   "Auger: The skull",
+   " Courier: This skull"
+  ]
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Loud Hailer",
+  "page": 146,
+  "between": [
+   "Loud Hailer: The skull",
+   " Medicae-Skull:"
+  ]
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Medicae",
+  "page": 146,
+  "between": [
+   "Medicae-Skull: The skull",
+   " Utility: The skull"
+  ]
+ },
+ {
+  "slug": "rt-hostileacquisitions",
+  "name": "Shotgun (Persecutor)",
+  "page": 51,
+  "heading": "perseCutor CoMbAt shotgun",
+  "display": "Persecutor Combat Shotgun"
+ },
+ {
+  "slug": "rt-hostileacquisitions",
+  "name": "Bolt Pistol (Footfall)",
+  "page": 51,
+  "heading": "bolt weApons (footfAll)",
+  "display": "Bolt Weapons (Footfall)"
+ },
+ {
+  "slug": "rt-hostileacquisitions",
+  "name": "Boltgun (Footfall)",
+  "page": 51,
+  "heading": "bolt weApons (footfAll)",
+  "display": "Bolt Weapons (Footfall)"
+ },
+ {
+  "slug": "rt-hostileacquisitions",
+  "name": "Boltgun (Archeotech)",
+  "page": 51,
+  "heading": "relIC-boltgun",
+  "display": "Relic-Boltgun"
+ },
+ {
+  "slug": "rt-faithandcoin",
+  "name": "Lucius Shotgun",
+  "page": 82,
+  "heading": "Lucius-pattern Mk22c Shotgun"
+ },
+ {
+  "slug": "rt-faithandcoin",
+  "name": "Footfall Hand Flamer",
+  "page": 85,
+  "heading": "Footfall “Repentance” Hand Flamer"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Wrath Plasma Pistol",
+  "page": 115,
+  "heading": "RYZA-PATTE RN “WR A T H” PLASMA PISTOL",
+  "display": "Ryza-pattern “Wrath” Plasma Pistol"
+ },
+ {
+  "slug": "rt-intothestorm",
+  "name": "Loi Pattern Power Axe",
+  "page": 125,
+  "heading": "LOI-PATTE RN POWE R AXE",
+  "display": "Loi-pattern Power Axe"
+ },
+ {
+  "slug": "ow-core-rulebook",
+  "name": "Triplex Pattern Lasgun",
+  "page": 177,
+  "heading": "TRIPLEX PATTERN",
+  "display": "Triplex Pattern"
+ },
+ {
+  "slug": "dh1-the-inquisitor-s-handbook",
+  "name": "Scourge Boltgun",
+  "page": 172,
+  "heading": "Mars Pattern MarkII Scourge Boltgun"
  }
 ]

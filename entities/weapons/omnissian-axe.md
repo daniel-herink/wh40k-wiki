@@ -4,20 +4,25 @@ slug: omnissian-axe
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, ow, dh2]
-tags: [weapon, line-dh1, line-ow, line-dh2]
+lines: [dh1, rt, dw, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-dw, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p136"
+  - "rt/rt-corerulebook p132"
+  - "dw/dw-corerulebook p155"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
-aliases: ["Omnisian Axe"]
-class: ["Melee"]
+aliases: ["Omnisian Axe", "Omnissian Axe (Astartes-Pattern)", "Omnissian Axe (Sollex)"]
 ---
 
 # Omnissian Axe
 
-## Stats by game line
+## Description
+
+**Power Weapons** (DW Core Rulebook, p. 155): Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. In theory, any weapon can be upgraded to a power weapon given the necessary technology, though in practice there is a traditional array in use by the Adeptus Astartes. The sight of an angel of vengeance charging into battle is intimidating in its own right. When his weapon or fist itself suddenly flares to life in a halo of electricity, it becomes truly inspiring—or terrifying—depending on which side of the charge you are on. A power weapon can still be used as an ordinary weapon should its power source become inhibited or damaged.
+
+## Omnissian Axe
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
@@ -26,24 +31,46 @@ class: ["Melee"]
 | OW Game Master's Kit | 39 | Melee | — | 1d10 +4 E | 6 | Power Field, Unbalanced | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 8 kg | — | Extremely Rare |
 
-## Description
+### Description
 
 Class: Melee (Power) A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war. Omnisian Axe
 
 _Source: DH1 The Inquisitor's Handbook, p. 137_
 
-### Only War
+#### Only War
 
 Granted to suitably devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Covered with inscribed circuitry designs indicating the sacred nature of the weapon, many a foe has realised far too late that what appeared to be a religious walking staff was really a deadly weapon. The Omnissian axe also functions as a combi-tool. This a two-handed melee weapon.
 
 _Source: OW Core Rulebook, p. 187_
 
-### Dark Heresy (2nd ed.)
+#### Dark Heresy (2nd ed.)
 
 Granted to suitably-devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade, and is sheathed in a power field. Covered with inscribed circuitry designs indicating its sacred nature, many a foe has realised far too late that what appeared to be a religious walking staffwas really a deadly weapon. An Omnissian axe also functions as a combi-tool and is a two-handed melee weapon.
 
 _Source: DH2 Core Rulebook, p. 162_
 
-## Table notes
+### Table notes
 
 - † Weapon is Two-Handed (DH2 Core Rulebook, p. 160)
+
+## Omnissian Axe (Astartes-Pattern)
+
+| Source | Page | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|
+| DW Core Rulebook | 155 | Melee | 2d10+6 E | 6 | Power Field, Unbalanced | 14 kg | 30†† | Distinguished |
+
+### Table notes
+
+- †† Only Techmarines are entrusted with this weapon. (DW Core Rulebook, p. 155)
+
+## Omnissian Axe (Sollex)
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | Melee | — | 2d10+4 E | 6 | Power Field, Unbalanced | 8 kg | Extremely Rare |
+
+### Description
+
+Granted to suitably devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Covered with inscribed circuitry designs indicating the sacred nature of the weapon, many a foe has realised far too late that what appeared to be a religious walking staff was really a deadly weapon. The Omnissian axe also functions as a combi-tool.
+
+_Source: RT Core Rulebook, p. 131_

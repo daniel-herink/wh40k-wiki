@@ -89,10 +89,14 @@
    "kind": "weapon-ranged",
    "table_page": 175,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "LAS WEAPONS",
    "category_page": 176,
-   "category_text": "Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach."
+   "category_text": "Laser or “las” weapons are the most numerous weapons found in the Imperium. Based on reliable technology, they are cheap to manufacture and easy to maintain. Las weapons work by emitting short, sharp pulses of laser energy from high-storage fast-discharge capacitors with a flash of light and a distinctive snap like the cracking of a whip. To use the various classes of las weapons, a character must have the Weapon Training (Las) Talent. In almost all cases, a las weapon is included as part of the Standard Regimental Kit. Virtually all members of the Imperial Guard are well versed in the operation of these armaments. Many soldiers develop a personal relationship with their weapons, as they spend every moment of every day with their trusted rifle in easy reach.",
+   "page": 177,
+   "heading": "Triplex Pattern",
+   "text": "A highly refined variant of the standard lasgun, the triplex offers alternative firing modes that make the weapon more versatile on the battlefield. When fired in standard mode, the weapon uses the Rate of Fire, Range, and Damage listed. When fired in precision mode, the Rate of Fire is changed to S/–/–, the Range is changed to 150m, and the weapon gains the Accurate Quality. When fired in burst mode, the Rate of Fire is changed to S/–/–, the Range is changed to 50m, and the weapon gains Proven (5) and Felling (4).",
+   "chars": 520
   },
   {
    "table": 0,

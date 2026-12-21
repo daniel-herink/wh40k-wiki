@@ -45,10 +45,14 @@
    "kind": "weapon-ranged",
    "table_page": 82,
    "section": "Solid Projectile Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "SOLID PROJECTILE WEAPONS",
    "category_page": 82,
-   "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful."
+   "category_text": "Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.",
+   "page": 82,
+   "heading": "Lucius-pattern Mk22c Shotgun",
+   "text": "Produced on the forge world of Lucius for use by the Death Korps of Krieg, the Mk22c shotgun features an unusual 8-shell cylinder magazine and gas-operated, self-loading firing mechanism. Though the action on the revolver mechanism is prone to mechanical failure, the shotgun’s large gauge and high rate of fire make it deadly in close combat and a favourite among the Krieg Engineers Korps, as well as among Explorers in the Expanse who appreciate the weapon’s stopping power.",
+   "chars": 477
   },
   {
    "table": 1,
@@ -217,10 +221,14 @@
    "kind": "weapon-ranged",
    "table_page": 84,
    "section": "Flame Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "FLAME WEAPONS",
    "category_page": 85,
-   "category_text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive."
+   "category_text": "Many faithful fanatics of the Imperial Creed wield flame weapons. The more reflective amongst these individuals might see the fires as a symbol of their all-consuming piety; others simply enjoy watching their foes burn alive.",
+   "page": 85,
+   "heading": "Footfall “Repentance” Hand Flamer",
+   "text": "Manufactured in Footfall by some of the unsavoury inhabitants of that unruly place these small flamers are weapons of terror, designed for definitively settling disputes and making an example of anyone who stands in the user’s way. Using a blend of refined promethium and toxic chemicals, this flamer not only burns its target but also fills the air with noxious fumes, leaving any survivors of the flames gasping for breath as the poison fills their lungs. Though he himself never wielded one, Jollus Marquette’s guards were known for carrying these vicious weapons to bring down the Emperor’s wrath upon their leader’s foes. Some members of organisations still devoted to Marquette, such as the Choir of the Betrayed on Humility, still maintain these weapons to this day. The versions that Marquette’s associates carried are identical to standard Good Craftsmanship Footfall “Repentance” Hand Flamers, but inflict 1d5 Willpower Damage to any target that suffers Damage (after reductions from Armour and Toughness Bonus) from their Flame Quality.",
+   "chars": 1047
   },
   {
    "table": 6,

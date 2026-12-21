@@ -9,10 +9,14 @@
    "kind": "weapon-ranged",
    "table_page": 112,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "LAS WEAPONS",
    "category_page": 112,
-   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
+   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.",
+   "page": 112,
+   "heading": "Accatran-pattern Mk II Laspistol",
+   "text": "Favoured by officers of the Elysian Drop Troop regiments, the Accatran MkII emits a more powerful discharge than other laspistol models. In order to meet the needs of the powerhungry sidearm, the MkII is designed to accept standard Departmento Munitorum lasgun power packs. As such, the weapon is heavier than most las pistols, but its destructive power can make all the difference in a close-quarters encounter. The Accatran MkII benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook).",
+   "chars": 523
   },
   {
    "table": 0,
@@ -37,10 +41,14 @@
    "kind": "weapon-ranged",
    "table_page": 112,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "LAS WEAPONS",
    "category_page": 112,
-   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent."
+   "category_text": "Las weaponry varies enormously across the galaxy, from the reliable and efficient lasgun to the mighty lascannons mounted on vehicles. The ammunition efficiency of the lasgun is particularly renowned, allowing the soldiers of the Imperial Guard to fight without the frequent interruption of reloading and thus letting them grind their foes to dust with an unhalting hail of fire. To use the various las weapons listed here, a character must have the Weapon Training (Las) Talent.",
+   "page": 112,
+   "heading": "Lucius-pattern No. 98 Lasgun",
+   "text": "The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun operates in the 21 megathoule range, but is designed to draw from a standard Munitorum-issue power pack. Consequently, the Lucius lasgun discharges a more powerful shot, but drains the power pack at a correspondingly increased rate. This also puts a great strain on the weapon, limiting the rate of fire and requiring such features as additional heat sink rings lining the exterior of the barrel. Even with such considerations, an over-taxed Lucius lasgun can quickly overheat. The added danger of the weapon overheating does not perturb the famously stoic Krieg. A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the Unreliable Quality. Further, it gains the Overheats and Unreliable Qualities when fired in overload mode.",
+   "chars": 920
   },
   {
    "table": 1,
@@ -97,10 +105,14 @@
    "kind": "weapon-ranged",
    "table_page": 113,
    "section": "Flame Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "FLAME WEAPONS",
    "category_page": 114,
-   "category_text": "Nothing quite expresses one’s fanatical piety to the God- Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent."
+   "category_text": "Nothing quite expresses one’s fanatical piety to the God- Emperor of Mankind quite like bathing his foes in ignited prometheum, their echoing screams the last penance they can pay for their transgressions. As such, many representatives of the Adeptus Ministorum, including the Priests who serve alongside some regiments of the Imperial Guard, make frequent use of these weapons. Flame weapons are also particularly valuable for combat in close quarters, such as in dense jungles and urban environments. To use the flame weapon listed here, a character must have the Weapon Training (Flame) Talent.",
+   "page": 114,
+   "heading": "Hades-pattern MkIII Assault Flamer",
+   "text": "The Hades-pattern features a long, narrow barrel and nozzle connected by a sturdy cable to a fuel canister worn on the user’s back. This design grants an increased fuel reserve, while keeping the weapon itself light. This makes the Hades a perfect choice for squads requiring high mobility. The Hades’ simple construction has earned it a reputation for reliability and efficiency, and it is a favourite of many light infantry regiments that prefer the speed it allows to raw killing power.",
+   "chars": 489
   },
   {
    "table": 4,
@@ -169,7 +181,11 @@
    "kind": "weapon-ranged",
    "table_page": 115,
    "section": "Launcher Weapons",
-   "match": null
+   "match": "linked",
+   "page": 115,
+   "heading": "Accatran MkIX Automatic Mortar",
+   "text": "The Accatran-pattern MkIX Automatic Mortar holds a fiveround integral magazine, which can be emptied in a single salvo. Designed for close-range fire support, after setup the MkIX is fired by a remote activation unit with a range of approximately 100 metres, although this can vary based on local conditions and vox interference. One benefit of this mechanism is that the firer can effectively act as his own spotter. When triggered, the user can choose to fire single rounds, as he would with most mortars, or to fire all five rounds in rapid succession, providing an effective, concentrated barrage from a single source.",
+   "chars": 622
   },
   {
    "table": 5,
@@ -178,7 +194,11 @@
    "kind": "weapon-ranged",
    "table_page": 115,
    "section": "Launcher Weapons",
-   "match": null
+   "match": "linked",
+   "page": 115,
+   "heading": "Voss MkV Automatic Grenade Launcher",
+   "text": "Though disliked by some troopers due to its poor accuracy, there is little denying the raw destruction that can be dealt by a Vosspattern MkV. Though similar in appearance to other patterns of grenade launcher incorporating a drum magazine, the Vosspattern revolves much faster, and is capable of firing almost as quickly as the user can pull the trigger. The high rate of fire of the Voss MkV suits it well to drop infantry and other elite regiments, who often lack the numbers of traditional infantry regiments.",
+   "chars": 513
   },
   {
    "table": 5,

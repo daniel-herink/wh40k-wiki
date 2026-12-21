@@ -4,19 +4,31 @@ slug: plasma-gun
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, bc, ow, dh2]
-tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-ascension p138"
+  - "dh1/dh1-the-inquisitor-s-handbook p178"
+  - "rt/rt-corerulebook p119"
+  - "rt/rt-faithandcoin p84"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-class: ["Basic"]
+aliases: ["Asandre Plasma Gun", "Mark III Sunfury", "Mars-pattern Mark III Sunfury Assault Plasma Gun", "Plasma Gun (Mezoa)", "Ryza-pattern Plasma Gun"]
 ---
 
 # Plasma Gun
 
-## Stats by game line
+## Firing Military Plasma Weapons
+
+Applies to: Ryza-pattern plasma weapons.
+
+Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the Blast Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the Recharge Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
+
+_Source: DH1 Ascension, p. 141_
+
+## Plasma Gun
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -25,26 +37,74 @@ class: ["Basic"]
 | OW Core Rulebook | 175 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheat | 18 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Maximal, Overheats | 18 kg | — | Very Rare |
 
-## Description
+### Description
 
 An uncommon weapon, even in the ranks of the Imperial Guard or illustrious Space Marine forces, most extant plasma guns are hundreds if not thousands of years old. However, as a testament to their design, they remain as deadly today as they were on the day of their fabrication. As an alternative to using a plasma gun with attached plasma flasks, you may instead have a backpack and feed line, which doubles the clip size, adds 6 kg to the weight and increases the cost by 100 Thrones.
 
 _Source: DH1 Core Rulebook, p. 135_
 
-### Black Crusade
+#### Black Crusade
 
 The plasma gun is potent weapon capable of punching a glowing hole in almost any target, though they are dangerous to use and difficult to find. The ravaging energies held in check by the magnetic containment fields sometimes burst from their restraints and pour out of the weapon’s specialised cooling vents. Though the weapon itself remains intact, the unfortunate wielding it often does not prove as lucky. However, plasma weapons are so rare and valued it’s often better that the weapon survive than the wielder.
 
 _Source: BC Core Rulebook, p. 159_
 
-### Only War
+#### Only War
 
 This is a squadsupport weapon intended for use by Imperial Guardsmen. Most extant plasma guns are hundreds if not thousands of years old. However, as a testament to their design, they remain as deadly today as they were on the day of their fabrication. Through their sturdy construction, even in the event of an overheat, the weapon is likely to survive, though the wielder is often less fortunate.
 
 _Source: OW Core Rulebook, p. 181_
 
-### Dark Heresy (2nd ed.)
+#### Dark Heresy (2nd ed.)
 
 Many plasma guns date back centuries or even millennia, and it is common for an ally to recover one rather than rescue its fallen user if there is no time for both. Despite the hazards a plasma gun can pose, those who carry one know it is a special honour few others can comprehend.
 
 _Source: DH2 Core Rulebook, p. 156_
+
+## Plasma Gun (Mezoa)
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat | 18 kg | Very Rare |
+
+### Description
+
+This is a squad-support weapon intended for use by battlefleet armsmen, which has subsequently found extensive use in the private cadres of many Rogue Traders and with renegades and pirates wealthy or fortunate enough to acquire them.
+
+_Source: RT Core Rulebook, p. 124_
+
+## Mars-pattern Mark III Sunfury Assault Plasma Gun
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Mark III Sunfury”) | 178 | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | Overheats, Recharge | 12 kg | 3,000 | Very Rare |
+
+### Description
+
+Class: Basic (Plasma) A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.
+
+_Source: DH1 The Inquisitor's Handbook, p. 175 (described under “Mars Pattern Mark III Sunfury Assault Plasma Gun”)_
+
+## Ryza-pattern Plasma Gun
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | 5 Full | Overheats | 9 kg | Very Rare |
+
+### Description
+
+The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
+
+_Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma Weapons”)_
+
+## Asandre Plasma Gun
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
+
+### Description
+
+Following its acceptance of the Imperial Creed, the world of Asandre underwent a period of radical technological advancement as Jollus Marquette brought the planet into the fold of the Imperium of Man. With the help of adepts of the Mechanicus, Asandre’s already burgeoning industrial capacity was vastly improved and turned to manufacturing arms and military equipment. Among the weapons manufactured on Asandre are plasma guns modelled on the venerable Mezoa-pattern. Unfortunately, some defect in the plans and schematics provided by the Tech-Priests resulted in unforeseen fluctuations in the weapon’s power output, resulting in somewhat irregular blasts. The defect has been noted by the adepts assigned to Asandre, but the manufactorums continue to produce these plasma guns nevertheless.
+
+_Source: RT faithandcoin, p. 84_

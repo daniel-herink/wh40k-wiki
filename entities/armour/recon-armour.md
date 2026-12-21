@@ -3,9 +3,9 @@ title: "Recon Armour"
 slug: recon-armour
 type: armour
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 lines: [rt]
-tags: [armour, line-rt, no-description]
+tags: [armour, line-rt]
 sources:
   - "rt/rt-taucharacterguide p28"
 ---
@@ -20,4 +20,6 @@ sources:
 
 ## Description
 
-_No description in source._
+Recon amrour is a lighter version of the combat armour. The reduced weight diminishes the protection it provides, but the increased mobility it allows has proven popular with Tau Pathfinder teams. A comprehensive sensor suite mounted in the helmet allows for similar upgrades to the combat armour, and each helmet is fitted with a micro-bead. A character wearing Tau recon armour gains a +10 bonus to Concealment and Silent Move Tests.
+
+_Source: RT taucharacterguide, p. 28 (described under “Tau Recon Armour”)_

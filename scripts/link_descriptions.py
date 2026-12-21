@@ -367,7 +367,44 @@ def trim_trailer(text: str) -> str:
     text = re.sub(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\(see)\s+\bTable \d+\s*[–—-]\s*\d+\s*:.*$", "",
                   " " + text).strip()
     text = re.sub(r"\s*\b\d{0,3}\s*Chapter [IVXL]+\s*:\s*\w+\s*\d{0,3}\s*$", "", text)
+    text = re.sub(r"(?<=[.!?”])\s+\d{2,3}$", "", text.strip())   # the page number printed below the column
     return text.strip()
+
+
+def page_text(md: Path, page: int) -> str:
+    parts = PAGE_RE.split(md.read_text(errors="replace").split("\n---\n", 1)[-1])[1:]
+    return next((parts[i + 1] for i in range(0, len(parts), 2) if int(parts[i]) == page), "")
+
+
+def text_under(md: Path, page: int, heading: str) -> str:
+    """Prose under an exact heading line (with or without #), up to the next heading, table or other caption."""
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", page_text(md, page)) if b.strip()]
+    same = lambda b: " ".join(b.lstrip("# ").split()).lower() == heading.lower()
+    for i in range(len(blocks)):
+        out = []
+        if same(blocks[i]):
+            for b in blocks[i + 1:]:
+                if same(b) and not out:
+                    continue
+                if b.startswith(("#", "|", "<!--")) or len(b) < 60:
+                    break
+                out.append(b)
+        if out:
+            # an entry cut off by the page break goes on at the top of the next page, in lower case
+            if out[-1] == blocks[-1] and not re.search(r"[.!?”\")]\s*$", out[-1]):
+                top = page_text(md, page + 1).strip().split("\n\n")[0].strip()
+                if top[:1].islower():
+                    out.append(top)
+            return trim_trailer(" ".join(" ".join(out).split()))
+    return ""
+
+
+def text_between(md: Path, page: int, start: str, end: str) -> str:
+    """One entry of a run-in list: from after the label in `start` ("Augur: The skull") up to `end`."""
+    t = " ".join(page_text(md, page).split())
+    i = t.find(start)
+    j = t.find(end, i + 1) if i >= 0 else -1
+    return t[i:j].split(": ", 1)[1].strip() if j > 0 else ""
 
 
 def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None):
@@ -413,7 +450,18 @@ def link_book(rec, raw_dir: Path, window: int, manual_links: dict | None = None)
                 e.update(category_heading=paras[i]["head"], category_page=paras[i]["page"],
                          category_text=collect(paras, i))
             manual = manual_links.get((rec["slug"], compact(name.strip("†‡* "))))
-            if manual and not e["match"]:
+            if manual and ("heading" in manual or "between" in manual):
+                # hand-checked link by heading or list label; replaces any automatic match
+                text = text_under(md, manual["page"], manual["heading"]) if "heading" in manual \
+                    else text_between(md, manual["page"], *manual["between"])
+                if text:
+                    e.pop("issues", None)
+                    e.update(match="linked" if "heading" in manual else "exact", page=manual["page"],
+                             heading=manual.get("display") or manual.get("heading"), text=text, chars=len(text))
+                else:
+                    print(f"  WARNING manual description not found: {rec['slug']} {name!r} p{manual['page']}",
+                          file=sys.stderr)
+            elif manual and not e["match"]:
                 # an item whose text sits in a lore paragraph with no heading of its own (data/manual_descriptions.json:
                 # each entry quotes the paragraph's opening words so the link is checked against the prose)
                 j = next((k for k, p in enumerate(paras) if p["page"] == manual["page"]

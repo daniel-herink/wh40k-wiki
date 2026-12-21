@@ -28,11 +28,9 @@ sources:
 
 | Item | Lines |
 |---|---|
-| [3 Person](#3-person) | DH1 |
-| [4 line](#4-line) | DH1 |
-| [6 line](#6-line) | DH1 |
-| [6 Person](#6-person) | DH1 |
 | [Accordion Wire](#accordion-wire) | OW |
+| [Aerial Pinions (4 line)](#aerial-pinions-4-line) | DH1 |
+| [Aerial Pinions (6 line)](#aerial-pinions-6-line) | DH1 |
 | [Almanac Astrae Divinitus](#almanac-astrae-divinitus) | RT |
 | [Amulet](#amulet) | DH1 |
 | [Aquila Magnificus](#aquila-magnificus) | RT |
@@ -48,6 +46,9 @@ sources:
 | [Auspex/Scanner](#auspex-scanner) | DH1, DH2, RT, BC, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, RT, OW |
 | [Auto-sense Goggles](#auto-sense-goggles) | DW |
+| [Beetle Tent (3 Person)](#beetle-tent-3-person) | DH1 |
+| [Beetle Tent (6 Person)](#beetle-tent-6-person) | DH1 |
+| [Beetle Tent (Extra Armour)](#beetle-tent-extra-armour) | DH1 |
 | [Bionic Hand](#bionic-hand) | DW |
 | [Blessed Ammunition](#blessed-ammunition) | DH1, RT |
 | [Bloodlock Bolt](#bloodlock-bolt) | RT |
@@ -83,7 +84,6 @@ sources:
 | [Elucidator](#elucidator) | DW |
 | [Emergency Hab](#emergency-hab) | RT |
 | [Excruciator Kit](#excruciator-kit) | DH1, DH2 |
-| [Extra Armour](#extra-armour) | DH1 |
 | [Field Suture](#field-suture) | DH2, OW |
 | [Firewater](#firewater) | RT |
 | [Flak Spray](#flak-spray) | RT |
@@ -102,6 +102,8 @@ sources:
 | [Grav-flares](#grav-flares) | DW |
 | [Gravity Generator](#gravity-generator) | RT |
 | [Grimoire of True Names](#grimoire-of-true-names) | DH1 |
+| [Guardian Servo-Skull (Combat)](#guardian-servo-skull-combat) | DH1 |
+| [Guardian Servo-Skull (Gun)](#guardian-servo-skull-gun) | DH1 |
 | [Hab Base](#hab-base) | RT |
 | [Hand-Held Targeter](#hand-held-targeter) | DH2, OW |
 | [Hospitaller Medicae Tools](#hospitaller-medicae-tools) | DH1 |
@@ -130,6 +132,12 @@ sources:
 | [Mefonte's Orthodoxy](#mefontes-orthodoxy) | RT |
 | [Micro-bead](#micro-bead) | DH1, DH2, RT, BC, OW |
 | [Monotask Servo-Skull](#monotask-servo-skull) | DH2 |
+| [Monotask Servo-Skull (Augur)](#monotask-servo-skull-augur) | DH1 |
+| [Monotask Servo-Skull (Courier)](#monotask-servo-skull-courier) | DH1 |
+| [Monotask Servo-Skull (Illuminator)](#monotask-servo-skull-illuminator) | DH1 |
+| [Monotask Servo-Skull (Loud Hailer)](#monotask-servo-skull-loud-hailer) | DH1 |
+| [Monotask Servo-Skull (Medicae)](#monotask-servo-skull-medicae) | DH1 |
+| [Monotask Servo-Skull (Utility)](#monotask-servo-skull-utility) | DH1 |
 | [Multicompass](#multicompass) | DH2, RT, OW |
 | [Multikey](#multikey) | DH1, DH2, RT, DW, BC, OW |
 | [Munitorum Manual](#munitorum-manual) | OW |
@@ -208,62 +216,6 @@ sources:
 | [Witch Cage](#witch-cage) | DH1 |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
 
-## 3 Person
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 155 | 5 kg | 60 | Common |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
-
-## 4 line
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 155 | 10 kg | 300 | Scarce |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Aerial Pinions** (DH1 The Inquisitor's Handbook, p. 153): A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
-
-## 6 line
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 155 | 15 kg | 500 | Rare |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Aerial Pinions** (DH1 The Inquisitor's Handbook, p. 153): A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
-
-## 6 Person
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 155 | 10 kg | 100 | Scarce |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
-
 ## Accordion Wire
 
 | Source | Page | Wt | Availability |
@@ -275,6 +227,30 @@ _No description in source._
 A staple of trench warfare, accordion wire comes in wickedly barbed metal spools that can be quickly stretched out and deployed to defend trenches or buildings from an infantry assault. Any character attempting to cross deployed accordion wire must make a Hard (–20) Acrobatics Test or suffer 1d5 Rending Damage plus 1 extra Damage for each Degree of Failure on the Test.
 
 _Source: OW Core Rulebook, p. 201_
+
+## Aerial Pinions (4 line)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “4 line”) | 155 | 10 kg | 300 | Scarce |
+
+### Description
+
+A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinions”)_
+
+## Aerial Pinions (6 line)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “6 line”) | 155 | 15 kg | 500 | Rare |
+
+### Description
+
+A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Aerial Pinions”)_
 
 ## Almanac Astrae Divinitus
 
@@ -513,6 +489,42 @@ _Source: DH2 Core Rulebook, p. 176_
 These bulky goggles (most often worn by Space Marine Scout snipers) provide the wearer with a number of vision enhancements. There are many models and variants of these goggles. Many of them combine the effects of photo-visors (no penalties due to darkness) and preysense (+20 to vision based Perception Tests at night or in the dark) sights, can detect and see a broad range of radioactivity frequencies, can record pict-captures, have a 5x optical enhancement, 5x micromagnification, and a number of coloured filters that can be flipped in and out of the view ports. These goggles also have an integral laser range finder that allows the wearer to act as a forward observer or fire controller for artillery and aerospace units by pinpointing targets, calculating firing solutions, and broadcasting the data to waiting units. When using the laser range finder to guide artillery or aerospace fire, the forward observer grants +20 to the allied unit’s Ballistic Skill Test.
 
 _Source: DW ritesofbattle, p. 145_
+
+## Beetle Tent (3 Person)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “3 Person”) | 155 | 5 kg | 60 | Common |
+
+### Description
+
+The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Beetle Tent”)_
+
+## Beetle Tent (6 Person)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “6 Person”) | 155 | 10 kg | 100 | Scarce |
+
+### Description
+
+The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Beetle Tent”)_
+
+## Beetle Tent (Extra Armour)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Extra Armour”) | 155 | +8kg | 80 | Rare |
+
+### Description
+
+The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153 (described under “Beetle Tent”)_
 
 ## Bionic Hand
 
@@ -1091,20 +1103,6 @@ While all such kits are used in the gathering of information from the unwilling 
 
 _Source: DH2 Core Rulebook, p. 177_
 
-## Extra Armour
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 155 | +8kg | 80 | Rare |
-
-### Description
-
-_No description in source._
-
-### Category notes
-
-**Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
-
 ## Field Suture
 
 | Source | Page | Wt | Availability |
@@ -1347,6 +1345,30 @@ The Ordos Malleus rivals the Administratum in its exacting approach to record-ke
 
 _Source: DH1 Daemon Hunter, p. 75_
 
+## Guardian Servo-Skull (Combat)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Combat”) | 146 | 1,750 | Rare |
+
+### Description
+
+Articulated limbs tipped with mono-edged blades dangle from the combat-skull. At their master’s word, the combat algorithms embedded in the skull’s circuits can be activated and it becomes a murderous device of whirling and slicing razor edges and mono-blades. The skull’s usual natural attack is replaced with one that inflicts 1d5+2 Damage, Pen 2. The skull may not Parry with its mono-blades. Occasionally, combat-skulls are fashioned with other more potent weapons such as electro-flails and chain knives, but these are rarer and more costly.
+
+_Source: DH1 The Inquisitor's Handbook, p. 145_
+
+## Guardian Servo-Skull (Gun)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Gun”) | 146 | 2,000 (+weapons) | Rare |
+
+### Description
+
+A gun-skull is fitted with a single ranged weapon, such as an autocarbine or las carbine, although conceivably any Pistol or compact Basic weapon could be fitted—this might obviously increase the purchase cost and availability. The skull’s gun is also fitted with a red-dot laser sight.
+
+_Source: DH1 The Inquisitor's Handbook, p. 145_
+
 ## Hab Base
 
 | Source | Page | Wt | Availability |
@@ -1559,6 +1581,8 @@ _Source: OW Core Rulebook, p. 202_
 The servo-skull incorporates a laud-hailer, which can play recorded speech or amplify its master’s speech as directed. • Medicae: The skull is fitted with a medicae scanner and tools. The character gains the benefits of a standard medi-kit as long as the servo-skull is within 2 metres and active. • Utility: The skull is equipped with probes, plugs, and tools to aid in technical tasks. The character gains the benefits of a combi-tool as long as the servo-skull is nearby and active.
 
 _Source: DH2 Core Rulebook, p. 178_
+
+See also: [Monotask Servo-Skull (Loud Hailer)](#monotask-servo-skull-loud-hailer).
 
 ## Liber Heresius
 
@@ -1864,6 +1888,78 @@ _Source: DH2 Core Rulebook, p. 178_
 Servo-skulls represent the honoured remains of valued Imperial servants and Tech-Priests who continue their service even after death. The skull is carefully cleansed and engraved, then fitted with a machine spirit to guide its actions, and tiny grav platings to sustain it in flight. Monotask models are dedicated to a single, basic function and are a common sight on many worlds. Each responds to basic verbal commands, and unless otherwise commanded, always hovers near its master. The types below represent only a fraction of the countless patterns found across the sector. • Augur: The skull carries a scanner and vox-data systems to relay its findings. The character gains the benefits of an auspex as long as the servo-skull is within 10 metres and active. • Illumination: The skull is fitted with a glow-globe or burning brazier to light an area 20 metres in radius.
 
 _Source: DH2 Core Rulebook, p. 178_
+
+## Monotask Servo-Skull (Augur)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Augur”) | 146 | 1,500 | Rare |
+
+### Description
+
+The skull is fitted with an auspex and vox-data system to relay its findings.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
+
+## Monotask Servo-Skull (Courier)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Courier”) | 146 | 1,800 | Rare |
+
+### Description
+
+This skull is used as a messenger and comes fitted with a specialised identity scanner as well as extensive programmed maps of the local area and the like. The skull may simply carry a physical message such as a scroll or dataslate, or replay a recording from an internal holo-system.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
+
+## Monotask Servo-Skull (Illuminator)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Illuminator”) | 146 | 950 | Scarce |
+
+### Description
+
+The skull is fitted with a powerful lamppack or glow-globe, or indeed a burning brazier of coals (a particular favourite with the Ecclesiarchy).
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
+
+## Monotask Servo-Skull (Loud Hailer)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Loud Hailer”) | 146 | 1,000 | Scarce |
+
+### Description
+
+The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
+
+## Monotask Servo-Skull (Medicae)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Medicae”) | 146 | 2,500 | Rare |
+
+### Description
+
+The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
+
+## Monotask Servo-Skull (Utility)
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Utility”) | 146 | 1,500 | Scarce |
+
+### Description
+
+The skull is fitted with a multi-tool, and while it can perform simple programmed maintenance tasks, its real use is via its master operating the skull remotely as an extra pair of hands and to reach areas he could not otherwise access.
+
+_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Multicompass
 
@@ -2714,13 +2810,13 @@ _Source: RT intothestorm, p. 139_
 
 ## Sky Eye
 
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 155 | 1,500 4kg case | Very Rare |
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 4kg case | 1,500 | Very Rare |
 
 ### Description
 
-A techno-arcane device of great sophistication, a sky eye incorporates a small hovering sphere slightly less than two fingers wide with an elegant docking station containing a variety of holo-display modules. The sphere scouts out a chosen area within 15 kilometres of the docking station, a process that can take anywhere from a few minutes to several hours depending on the distances involved and the level of stealth asked of the sphere component. Upon the eye’s return, the docking station produces perfect three-dimensional holomaps of the scouted area that can be downloaded to standard data-slates. Within the Calixis Sector, only the Adeptus Mechanicus brethren of the Lathes are known to be capable of producing such devices. Rumour has it the Inquisition has access to ultra-quiet sky eyes that incorporate camouflaging materials, which they use to scout out the interiors of rooms and buildings before entering. The sky eye drone is a Minuscule object that can sustain only a single point of Damage before it is destroyed. It has the Flyer (8) trait. Attempts to detect the sky eye either by sight or hearing are at a –30 penalty. 153
+A techno-arcane device of great sophistication, a sky eye incorporates a small hovering sphere slightly less than two fingers wide with an elegant docking station containing a variety of holo-display modules. The sphere scouts out a chosen area within 15 kilometres of the docking station, a process that can take anywhere from a few minutes to several hours depending on the distances involved and the level of stealth asked of the sphere component. Upon the eye’s return, the docking station produces perfect three-dimensional holomaps of the scouted area that can be downloaded to standard data-slates. Within the Calixis Sector, only the Adeptus Mechanicus brethren of the Lathes are known to be capable of producing such devices. Rumour has it the Inquisition has access to ultra-quiet sky eyes that incorporate camouflaging materials, which they use to scout out the interiors of rooms and buildings before entering. The sky eye drone is a Minuscule object that can sustain only a single point of Damage before it is destroyed. It has the Flyer (8) trait. Attempts to detect the sky eye either by sight or hearing are at a –30 penalty.
 
 _Source: DH1 The Inquisitor's Handbook, p. 154_
 

@@ -134,7 +134,11 @@
    "kind": "weapon-ranged",
    "table_page": 138,
    "section": "Plasma Weapons",
-   "match": null
+   "match": "linked",
+   "page": 141,
+   "heading": "Ryza-pattern Military Plasma Weapons",
+   "text": "The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.",
+   "chars": 1007
   },
   {
    "table": 0,
@@ -143,7 +147,11 @@
    "kind": "weapon-ranged",
    "table_page": 138,
    "section": "Plasma Weapons",
-   "match": null
+   "match": "linked",
+   "page": 141,
+   "heading": "Ryza-pattern Military Plasma Weapons",
+   "text": "The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.",
+   "chars": 1007
   },
   {
    "table": 0,

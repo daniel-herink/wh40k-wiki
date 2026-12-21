@@ -121,10 +121,14 @@
    "kind": "weapon-ranged",
    "table_page": 50,
    "section": "Solid Projectile Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "solid ProjeCtile WeAPons",
    "category_page": 49,
-   "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective."
+   "category_text": "Simple to manufacture with few complex components, solid projectile weapons are abundantly common amongst criminals. Given their ease of production, a wide variety of such weapons exist, covering the full range from cheap and unreliable, to precision devices capable of striking down a target from great distances. One of their largest drawbacks is perhaps weight and bulk, with the most potent projectile weapons requiring heavy ammunition and heavy construction to be effective.",
+   "page": 51,
+   "heading": "Persecutor Combat Shotgun",
+   "text": "Favoured by Arbitrators sent to space-born postings such as voidstations within the Calixis Sector, particularly those expecting close quarters combat, the Persecutor Combat Shotgun is a solid, reliable weapon, designed to withstand the rigours of battle. To better support the needs of an Arbitrator in combat, there is a retractable shock-prod mounted beneath the muzzle, allowing some of the utility of a shock maul without needing to stow the shotgun. A Persecution-pattern Combat Shotgun may be used as a Shock Staff in close combat. Persecutor-pattern Combat Shotguns may use any special shotgun ammunition.",
+   "chars": 613
   },
   {
    "table": 2,
@@ -149,10 +153,14 @@
    "kind": "weapon-ranged",
    "table_page": 50,
    "section": "Bolt Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Bolt WeAPons",
    "category_page": 51,
-   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "page": 51,
+   "heading": "Bolt Weapons (Footfall)",
+   "text": "The moniker ‘Footfall-pattern’ is applied mockingly at best, said only with a straight face by arms dealers in the Expanse trying to fleece their customers with a false air of legitimacy. Comparatively crude and inefficient, these counterfeit weapons fail regularly due to insufficiently strict manufacturing tolerances, but the inconveniences of owning such a weapon are outweighed by their lethality, for those who cannot obtain a true bolter. Footfall-pattern bolt weapons may not be used with any special ammunition.",
+   "chars": 520
   },
   {
    "table": 2,
@@ -161,10 +169,14 @@
    "kind": "weapon-ranged",
    "table_page": 50,
    "section": "Bolt Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Bolt WeAPons",
    "category_page": 51,
-   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "page": 51,
+   "heading": "Bolt Weapons (Footfall)",
+   "text": "The moniker ‘Footfall-pattern’ is applied mockingly at best, said only with a straight face by arms dealers in the Expanse trying to fleece their customers with a false air of legitimacy. Comparatively crude and inefficient, these counterfeit weapons fail regularly due to insufficiently strict manufacturing tolerances, but the inconveniences of owning such a weapon are outweighed by their lethality, for those who cannot obtain a true bolter. Footfall-pattern bolt weapons may not be used with any special ammunition.",
+   "chars": 520
   },
   {
    "table": 2,
@@ -173,10 +185,14 @@
    "kind": "weapon-ranged",
    "table_page": 50,
    "section": "Bolt Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Bolt WeAPons",
    "category_page": 51,
-   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation."
+   "category_text": "Bolt weapons have long had a legendary reputation amongst the peoples of the Imperium, echoing back to the ancient days of the Great Crusade. For this reason, alongside the loud and brutal effects of the weapon, Bolt weapons are highly prized and imitations of this holy design command a hefty price, in spite of their lessthan-glorious reputation.",
+   "page": 51,
+   "heading": "Relic-Boltgun",
+   "text": "Within the Calixis Sector, there may only be a handful of these extraordinarily rare and ancient devices. Bulky beyond the means of most men to wield, these weapons may once have been wielded by the Emperor’s warriors during the earliest days of the Imperium, and bear the eagle’s claw and thunderbolt symbols common to that distant age. More than merely fine examples of ancient Bolters, these weapons are holy relics, imbued with a tiny fragment of the Emperor’s wrath. Consequently all damage dealt by an Archeotech Boltgun is Holy and will deal greater damage to daemons and similar warp entities, though any character with any Malignancies suffers a –10 penalty to Ballistic Skill when attempting to use this weapon. The scarcity and historical significance of these weapons make them extremely sought-after, prized as relics of a more glorious age by the Ecclesiarchy and the Adeptus Mechanicus both. Any who bear such a device are likely to attract a great deal of unpleasant attention, their very ownership often deemed a minor heresy by ambitious Cardinals and Magi. Utilising powerful shells akin to those employed by the Adeptus Astartes, these bolters are extremely bulky, requiring a Strength Bonus of 6 to wield or they count as Heavy weapons, and expensive to maintain, requiring frequent Upkeep tests in order to remain supplied with ammunition. An archeotech bolter may be used with any special bolter ammunition, but acquisition tests to obtain special bolter ammunition compatible with this weapon suffers an additional –10 penalty.",
+   "chars": 1551
   },
   {
    "table": 3,

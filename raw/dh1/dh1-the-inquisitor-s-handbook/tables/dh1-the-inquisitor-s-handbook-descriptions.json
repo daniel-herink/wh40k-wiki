@@ -466,8 +466,8 @@
    "match": "exact",
    "page": 112,
    "heading": "Tox Spray",
-   "text": "Class: Basic (Flame) The tox spray is a terrifying weapon found in the hands of the worst kind of gang scum in the most polluted hive sumps. The weapon uses an unholy mixture of highly corrosive industrial residue and toxic waste contained under high pressure, unleashed through a jury-rigged spray gun. The effects of the mixture on flesh are truly horrific and all but the best armour is little protection from the burning poison. Notoriously, the tox spray is used by the gangers of Hive Volg on Fenksworld to execute traitors and informants in the most gruesome manner possible—and without doubt there are few worse ways to die. If the tox spray suffers a Jam (on a roll of 94–00), the weapon ruptures explosively, inflicting the weapon’s damage as a two metre blast with double rolled Damage to the user. 111",
-   "chars": 813
+   "text": "Class: Basic (Flame) The tox spray is a terrifying weapon found in the hands of the worst kind of gang scum in the most polluted hive sumps. The weapon uses an unholy mixture of highly corrosive industrial residue and toxic waste contained under high pressure, unleashed through a jury-rigged spray gun. The effects of the mixture on flesh are truly horrific and all but the best armour is little protection from the burning poison. Notoriously, the tox spray is used by the gangers of Hive Volg on Fenksworld to execute traitors and informants in the most gruesome manner possible—and without doubt there are few worse ways to die. If the tox spray suffers a Jam (on a roll of 94–00), the weapon ruptures explosively, inflicting the weapon’s damage as a two metre blast with double rolled Damage to the user.",
+   "chars": 809
   },
   {
    "table": 5,
@@ -598,8 +598,8 @@
    "match": "exact",
    "page": 114,
    "heading": "Scrap Cannon",
-   "text": "Class: Heavy (Primitive) For underhive gangs who cannot steal or buy more effective heavy armament, the best they can bring to a turf war is a scrap cannon. Made from a crudely reinforced length of pipe packed with black powder and rammed with nails, bolts and anything else nasty scraped from the underhive floor. Scrap cannons are hugely unwieldy and not actually very lethal. However, they look scary and make an impressively enormous bang and pyrotechnic blast when fired, added to which the ammo is more or less free! Individuals successfully hit with a scrap cannon must Test for Pinning. Scrap cannon are Very Rare items outside of the Underhive, and have Average availability in their depths. 113",
-   "chars": 704
+   "text": "Class: Heavy (Primitive) For underhive gangs who cannot steal or buy more effective heavy armament, the best they can bring to a turf war is a scrap cannon. Made from a crudely reinforced length of pipe packed with black powder and rammed with nails, bolts and anything else nasty scraped from the underhive floor. Scrap cannons are hugely unwieldy and not actually very lethal. However, they look scary and make an impressively enormous bang and pyrotechnic blast when fired, added to which the ammo is more or less free! Individuals successfully hit with a scrap cannon must Test for Pinning. Scrap cannon are Very Rare items outside of the Underhive, and have Average availability in their depths.",
+   "chars": 700
   },
   {
    "table": 9,
@@ -1211,7 +1211,11 @@
    "kind": "gear",
    "table_page": 146,
    "section": "Monotask Servo-Skull",
-   "match": null
+   "match": "exact",
+   "page": 146,
+   "heading": null,
+   "text": "The skull is fitted with an auspex and vox-data system to relay its findings.",
+   "chars": 77
   },
   {
    "table": 20,
@@ -1248,9 +1252,9 @@
    "section": "Monotask Servo-Skull",
    "match": "exact",
    "page": 146,
-   "heading": "Loud Hailer",
-   "text": "The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it. Medicae-Skull: The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction.",
-   "chars": 318
+   "heading": null,
+   "text": "The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it.",
+   "chars": 138
   },
   {
    "table": 20,
@@ -1259,7 +1263,11 @@
    "kind": "gear",
    "table_page": 146,
    "section": "Monotask Servo-Skull",
-   "match": null
+   "match": "exact",
+   "page": 146,
+   "heading": null,
+   "text": "The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction.",
+   "chars": 164
   },
   {
    "table": 20,
@@ -1341,7 +1349,7 @@
    "match": null,
    "category_heading": "Lathe Blade (Weapon Upgrade)",
    "category_page": 148,
-   "category_text": "The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons. 147"
+   "category_text": "The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons."
   },
   {
    "table": 21,
@@ -1579,8 +1587,8 @@
    "match": "exact",
    "page": 154,
    "heading": "Sky Eye",
-   "text": "A techno-arcane device of great sophistication, a sky eye incorporates a small hovering sphere slightly less than two fingers wide with an elegant docking station containing a variety of holo-display modules. The sphere scouts out a chosen area within 15 kilometres of the docking station, a process that can take anywhere from a few minutes to several hours depending on the distances involved and the level of stealth asked of the sphere component. Upon the eye’s return, the docking station produces perfect three-dimensional holomaps of the scouted area that can be downloaded to standard data-slates. Within the Calixis Sector, only the Adeptus Mechanicus brethren of the Lathes are known to be capable of producing such devices. Rumour has it the Inquisition has access to ultra-quiet sky eyes that incorporate camouflaging materials, which they use to scout out the interiors of rooms and buildings before entering. The sky eye drone is a Minuscule object that can sustain only a single point of Damage before it is destroyed. It has the Flyer (8) trait. Attempts to detect the sky eye either by sight or hearing are at a –30 penalty. 153",
-   "chars": 1145,
+   "text": "A techno-arcane device of great sophistication, a sky eye incorporates a small hovering sphere slightly less than two fingers wide with an elegant docking station containing a variety of holo-display modules. The sphere scouts out a chosen area within 15 kilometres of the docking station, a process that can take anywhere from a few minutes to several hours depending on the distances involved and the level of stealth asked of the sphere component. Upon the eye’s return, the docking station produces perfect three-dimensional holomaps of the scouted area that can be downloaded to standard data-slates. Within the Calixis Sector, only the Adeptus Mechanicus brethren of the Lathes are known to be capable of producing such devices. Rumour has it the Inquisition has access to ultra-quiet sky eyes that incorporate camouflaging materials, which they use to scout out the interiors of rooms and buildings before entering. The sky eye drone is a Minuscule object that can sustain only a single point of Damage before it is destroyed. It has the Flyer (8) trait. Attempts to detect the sky eye either by sight or hearing are at a –30 penalty.",
+   "chars": 1141,
    "category_heading": "Beetle Tent",
    "category_page": 153,
    "category_text": "The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12."
@@ -1944,11 +1952,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Bolters",
-   "match": "exact",
+   "match": "linked",
    "page": 172,
-   "heading": "Garm Pattern",
-   "text": "Service Bolt Pistol Class: Pistol (Bolt) Often brandished by Commissars, these large and intimidating weapons are designed to be carried unholstered and in easy sight of their charges. All Guardsmen, regardless of rank, know that their Commissar is watching their actions and is ready to grant summary execution to those found wanting in the Emperor’s eyes. Service pistols are a constant reminder of what awaits them if they fail in their duty.",
-   "chars": 445
+   "heading": "Garm Pattern Service Bolt Pistol",
+   "text": "Class: Pistol (Bolt) Often brandished by Commissars, these large and intimidating weapons are designed to be carried unholstered and in easy sight of their charges. All Guardsmen, regardless of rank, know that their Commissar is watching their actions and is ready to grant summary execution to those found wanting in the Emperor’s eyes. Service pistols are a constant reminder of what awaits them if they fail in their duty.",
+   "chars": 425
   },
   {
    "table": 27,
@@ -1957,7 +1965,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Bolters",
-   "match": null
+   "match": "linked",
+   "page": 172,
+   "heading": "Mars Pattern MarkII Scourge Boltgun",
+   "text": "Class: Basic (Bolt) Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet fixture. The sharp spiked attachment can easily rip open any heretic in the hands of a power-armoured Adepta Sororitas fighter. When used in close combat, a Mars Pattern boltgun counts as a monoaxe.",
+   "chars": 375
   },
   {
    "table": 28,
@@ -1975,14 +1987,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Flamers",
-   "match": "exact",
+   "match": "linked",
    "page": 173,
-   "heading": "Voss Pattern",
-   "text": "Nightfire Flamer",
-   "chars": 16,
-   "issues": [
-    "very short description"
-   ]
+   "heading": "Voss Pattern Nightfire Flamer",
+   "text": "Class: Basic (Flamer) Purely a terror weapon, the Nightfire uses refined promethium blended with toxic chemicals. Used only by specialist assault troops in full protective gear, it not only burns but also poisons the surrounding air with noxious smoke. Foes who manage to survive the initial flames find themselves gasping for air once the toxins reach their lungs.",
+   "chars": 365
   },
   {
    "table": 29,
@@ -1991,10 +2000,14 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Las Weapons",
    "category_page": 173,
-   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade."
+   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade.",
+   "page": 173,
+   "heading": "Triplex Pattern “Fury” Assault Laspistol",
+   "text": "Class: Pistol (Las) This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.",
+   "chars": 233
   },
   {
    "table": 29,
@@ -2051,10 +2064,14 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Las Weapons",
    "category_page": 173,
-   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade."
+   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade.",
+   "page": 174,
+   "heading": "Mars Pattern Mark III Short Lasgun",
+   "text": "Class: Basic (Las) Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfiand is the standard armament of most Calixian Guard regiments.",
+   "chars": 546
   },
   {
    "table": 29,
@@ -2063,10 +2080,14 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Las Weapons",
    "category_page": 173,
-   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade."
+   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade.",
+   "page": 174,
+   "heading": "Mars Pattern Mark IV Command Laspistol",
+   "text": "Class: Pistol (Las) Presented to officers when they attain company commands, these are high-powered weapons designed for carefully placed shots at longer ranges. They have an extended barrel and are slightly heavier than standard service pistols.",
+   "chars": 246
   },
   {
    "table": 29,
@@ -2091,10 +2112,14 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "Las Weapons",
    "category_page": 173,
-   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade."
+   "category_text": "“Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade.",
+   "page": 174,
+   "heading": "Roth Pattern Lightning Lasgun",
+   "text": "Class: Basic (Las) An unusual pattern, the Roth “Lightning” has its ammunition plug set behind the trigger grip, allowing for a extended collimation barrel which provides greater ranges without increasing the overall size. Owing to their relative rarity, these weapons are often restricted to “sharpshooter” light infantry regiments and many are further modified into long las sniper rifles.",
+   "chars": 391
   },
   {
    "table": 29,
@@ -2178,7 +2203,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Melta Weapons",
-   "match": null
+   "match": "linked",
+   "page": 175,
+   "heading": "Voss Pattern Mark III Ultimo Meltagun",
+   "text": "Class: Basic (Melta) Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.",
+   "chars": 234
   },
   {
    "table": 31,
@@ -2226,7 +2255,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Plasma Weapons",
-   "match": null
+   "match": "linked",
+   "page": 175,
+   "heading": "Mars Pattern Mark III Sunfury Assault Plasma Gun",
+   "text": "Class: Basic (Plasma) A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.",
+   "chars": 452
   },
   {
    "table": 33,
@@ -2235,11 +2268,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Solid Projectile Weapons",
-   "match": "exact",
+   "match": "linked",
    "page": 176,
-   "heading": "Alcher Mark IV",
-   "text": "Combat Autogun Class: Basic (SP) This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.",
-   "chars": 276
+   "heading": "Alcher Mark IV Combat Autogun",
+   "text": "Class: Basic (SP) This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.",
+   "chars": 261
   },
   {
    "table": 33,
@@ -2274,7 +2307,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": "linked",
+   "page": 176,
+   "heading": "Dorcas Pattern Trophy Stub Automatic",
+   "text": "Class: Pistol (SP) Awarded by many Calixian regiments as a commendation for the lower ranks, pistols of this type were first taken as battlefield trophies during the Second Insurrection of Cantus centuries ago. Relics from that fabled war are highly valued, but most Guard veterans are content with a more modern copy, awarded as they are for valour in the face of the foe.",
+   "chars": 373
   },
   {
    "table": 33,
@@ -2283,7 +2320,11 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": "linked",
+   "page": 176,
+   "heading": "Orthlack Mark IV Thollos Autopistol",
+   "text": "Class: Pistol (SP) Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission.",
+   "chars": 438
   },
   {
    "table": 34,
@@ -2336,10 +2377,14 @@
    "kind": "weapon-ranged",
    "table_page": 178,
    "section": "Grenades and Missiles",
-   "match": null,
+   "match": "linked",
    "category_heading": "Grenades and Missiles",
    "category_page": 177,
-   "category_text": "“Throne, that’s a pretty sight. OK, prep for second det on my mark.” st — Lieutenant Mox Travellian, 1 Company th Demolitions Squad, 87 Aubin Grenadiers."
+   "category_text": "“Throne, that’s a pretty sight. OK, prep for second det on my mark.” st — Lieutenant Mox Travellian, 1 Company th Demolitions Squad, 87 Aubin Grenadiers.",
+   "page": 177,
+   "heading": "Gunmetal Solid Mark III Frag Grenade",
+   "text": "Gunmetal is known for producing a slightly heavier version grenade, ideal where a larger blast is needed. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers.",
+   "chars": 204
   },
   {
    "table": 34,
@@ -2867,8 +2912,8 @@
    "match": "exact",
    "page": 184,
    "heading": "Long Duration Ration Pack",
-   "text": "Much the same as a regular pack, but includes higher-energy items for troopers conducting forced marches or intense activities away from central command. 183",
-   "chars": 157
+   "text": "Much the same as a regular pack, but includes higher-energy items for troopers conducting forced marches or intense activities away from central command.",
+   "chars": 153
   },
   {
    "table": 42,
@@ -3202,8 +3247,8 @@
    "match": "exact",
    "page": 194,
    "heading": "Drusine Incense",
-   "text": "Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes. 193",
-   "chars": 1018
+   "text": "Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes.",
+   "chars": 1014
   },
   {
    "table": 49,
@@ -3287,7 +3332,11 @@
    "kind": "weapon-ranged",
    "table_page": 251,
    "section": "Bolt Weapons",
-   "match": null
+   "match": "linked",
+   "page": 172,
+   "heading": "Garm Pattern Service Bolt Pistol",
+   "text": "Class: Pistol (Bolt) Often brandished by Commissars, these large and intimidating weapons are designed to be carried unholstered and in easy sight of their charges. All Guardsmen, regardless of rank, know that their Commissar is watching their actions and is ready to grant summary execution to those found wanting in the Emperor’s eyes. Service pistols are a constant reminder of what awaits them if they fail in their duty.",
+   "chars": 425
   },
   {
    "table": 50,
@@ -3323,7 +3372,11 @@
    "kind": "weapon-ranged",
    "table_page": 251,
    "section": "Bolt Weapons",
-   "match": null
+   "match": "linked",
+   "page": 172,
+   "heading": "Mars Pattern MarkII Scourge Boltgun",
+   "text": "Class: Basic (Bolt) Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet fixture. The sharp spiked attachment can easily rip open any heretic in the hands of a power-armoured Adepta Sororitas fighter. When used in close combat, a Mars Pattern boltgun counts as a monoaxe.",
+   "chars": 375
   },
   {
    "table": 50,
@@ -3530,7 +3583,11 @@
    "kind": "weapon-ranged",
    "table_page": 251,
    "section": "Flame Weapons",
-   "match": null
+   "match": "linked",
+   "page": 173,
+   "heading": "Voss Pattern Nightfire Flamer",
+   "text": "Class: Basic (Flamer) Purely a terror weapon, the Nightfire uses refined promethium blended with toxic chemicals. Used only by specialist assault troops in full protective gear, it not only burns but also poisons the surrounding air with noxious smoke. Foes who manage to survive the initial flames find themselves gasping for air once the toxins reach their lungs.",
+   "chars": 365
   },
   {
    "table": 53,
@@ -3584,7 +3641,11 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Las Weapons",
-   "match": null
+   "match": "linked",
+   "page": 173,
+   "heading": "Triplex Pattern “Fury” Assault Laspistol",
+   "text": "Class: Pistol (Las) This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.",
+   "chars": 233
   },
   {
    "table": 53,
@@ -3656,7 +3717,11 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Las Weapons",
-   "match": null
+   "match": "linked",
+   "page": 174,
+   "heading": "Mars Pattern Mark III Short Lasgun",
+   "text": "Class: Basic (Las) Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfiand is the standard armament of most Calixian Guard regiments.",
+   "chars": 546
   },
   {
    "table": 53,
@@ -3665,7 +3730,11 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Las Weapons",
-   "match": null
+   "match": "linked",
+   "page": 174,
+   "heading": "Mars Pattern Mark IV Command Laspistol",
+   "text": "Class: Pistol (Las) Presented to officers when they attain company commands, these are high-powered weapons designed for carefully placed shots at longer ranges. They have an extended barrel and are slightly heavier than standard service pistols.",
+   "chars": 246
   },
   {
    "table": 53,
@@ -3710,7 +3779,11 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Las Weapons",
-   "match": null
+   "match": "linked",
+   "page": 174,
+   "heading": "Roth Pattern Lightning Lasgun",
+   "text": "Class: Basic (Las) An unusual pattern, the Roth “Lightning” has its ammunition plug set behind the trigger grip, allowing for a extended collimation barrel which provides greater ranges without increasing the overall size. Owing to their relative rarity, these weapons are often restricted to “sharpshooter” light infantry regiments and many are further modified into long las sniper rifles.",
+   "chars": 391
   },
   {
    "table": 53,
@@ -3836,7 +3909,11 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Meltas",
-   "match": null
+   "match": "linked",
+   "page": 175,
+   "heading": "Voss Pattern Mark III Ultimo Meltagun",
+   "text": "Class: Basic (Melta) Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.",
+   "chars": 234
   },
   {
    "table": 55,
@@ -3872,7 +3949,11 @@
    "kind": "weapon-ranged",
    "table_page": 252,
    "section": "Plasma Weapons",
-   "match": null
+   "match": "linked",
+   "page": 175,
+   "heading": "Mars Pattern Mark III Sunfury Assault Plasma Gun",
+   "text": "Class: Basic (Plasma) A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.",
+   "chars": 452
   },
   {
    "table": 56,
@@ -4115,7 +4196,11 @@
    "kind": "weapon-ranged",
    "table_page": 253,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": "linked",
+   "page": 176,
+   "heading": "Alcher Mark IV Combat Autogun",
+   "text": "Class: Basic (SP) This weapon is popular with PDF forces across the sector, where the simple setting (one shot or full automatic) fits better with the generally less well-trained soldiers. The larger magazine size helps keep up with the higher rate of shooting.",
+   "chars": 261
   },
   {
    "table": 58,
@@ -4349,7 +4434,11 @@
    "kind": "weapon-ranged",
    "table_page": 254,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": "linked",
+   "page": 176,
+   "heading": "Dorcas Pattern Trophy Stub Automatic",
+   "text": "Class: Pistol (SP) Awarded by many Calixian regiments as a commendation for the lower ranks, pistols of this type were first taken as battlefield trophies during the Second Insurrection of Cantus centuries ago. Relics from that fabled war are highly valued, but most Guard veterans are content with a more modern copy, awarded as they are for valour in the face of the foe.",
+   "chars": 373
   },
   {
    "table": 59,
@@ -4439,7 +4528,11 @@
    "kind": "weapon-ranged",
    "table_page": 254,
    "section": "Solid Projectile Weapons",
-   "match": null
+   "match": "linked",
+   "page": 176,
+   "heading": "Orthlack Mark IV Thollos Autopistol",
+   "text": "Class: Pistol (SP) Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission.",
+   "chars": 438
   },
   {
    "table": 59,
@@ -4628,7 +4721,11 @@
    "kind": "weapon-ranged",
    "table_page": 254,
    "section": "Grenades and Missiles",
-   "match": null
+   "match": "linked",
+   "page": 177,
+   "heading": "Gunmetal Solid Mark III Frag Grenade",
+   "text": "Gunmetal is known for producing a slightly heavier version grenade, ideal where a larger blast is needed. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers.",
+   "chars": 204
   },
   {
    "table": 60,

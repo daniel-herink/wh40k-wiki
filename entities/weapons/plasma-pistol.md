@@ -4,19 +4,30 @@ slug: plasma-pistol
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, bc, ow, dh2]
-tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
+lines: [dh1, rt, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-ascension p138"
+  - "rt/rt-corerulebook p119"
+  - "rt/rt-intothestorm p114"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-class: ["Pistol"]
+aliases: ["Plasma Pistol (Ryza)", "Ryza-pattern Plasma Pistol", "Wrath Plasma Pistol"]
 ---
 
 # Plasma Pistol
 
-## Stats by game line
+## Firing Military Plasma Weapons
+
+Applies to: Ryza-pattern plasma weapons.
+
+Military plasma weapons can be fired on two modes, normal or maximal fire. The second fires a highertemperature burst of plasma over a greater distance, effectively doing far more damage at longer ranges. The drawback, however, is that firing a plasma weapon on maximal setting temporarily depletes the plasma reserves, necessitating a short recharge time to return the reserves to firing levels. A military plasma weapon’s firing settings may be switched between Normal and Maximal Mode once per turn as a free action. On Normal, the weapon operates per its given profile. On Maximal, the weapon gains +10 metres to range, +1d10 to Damage, and +2 to Penetration. If the weapon has the Blast Quality, it also gains +2 to the Blast. However, each Maximal shot takes 3 rounds of ammunition, and the weapon gains the Recharge Quality whenever fired on Maximal. (Note: once the weapon has been fired on Maximal, it must spend the next turn recharging, even if reset to Normal).
+
+_Source: DH1 Ascension, p. 141_
+
+## Plasma Pistol
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -25,26 +36,64 @@ class: ["Pistol"]
 | OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
 
-## Description
+### Description
 
 Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range.
 
 _Source: DH1 Core Rulebook, p. 135_
 
-### Black Crusade
+#### Black Crusade
 
 The plasma pistol packs most of the power of a plasma gun into a smaller package, making it an extremely deadly sidearm. Often a sign of status and carried by powerful warlords or high-ranking commanders, few weapons of its size pack as much firepower.
 
 _Source: BC Core Rulebook, p. 159_
 
-### Only War
+#### Only War
 
 Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range. Plasma pistols are a favourite weapon of Imperial officers, who view it as a status symbol to be entrusted with such a valuable and venerated weapon. The pistol variant can only hold smaller hydrogen flasks (or sometimes only a single flask) and thus can only fire a handful of shots. They are dangerous to use on board a vessel, as a single shot can penetrate several bulkheads.
 
 _Source: OW Core Rulebook, p. 181_
 
-### Dark Heresy (2nd ed.)
+#### Dark Heresy (2nd ed.)
 
 Each of these small weapons contains the fury of a burning star. A hit can rip apart even heavily armoured enemies in a single incandescent blast, as if the Emperor had turned His gaze upon the foes.
 
 _Source: DH2 Core Rulebook, p. 156_
+
+## Plasma Pistol (Ryza)
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 119 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheat | 4 kg | Very Rare |
+
+### Description
+
+Few pistols are deadlier than the plasma pistol, and those willing to take the risk of using one possess a weapon capable of taking down almost any foe at close range. Plasma pistols are a favourite weapon of Imperial officers, who view it as a status symbol to be entrusted with such a valuable and venerated weapon. It can only hold smaller hydrogen flasks (or sometimes only a single flask) and thus can only fire a handful of shots. They are dangerous to use on board a vessel, as a single shot can penetrate several bulkheads.
+
+_Source: RT Core Rulebook, p. 124_
+
+## Ryza-pattern Plasma Pistol
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Ascension | 138 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Overheats | 4 kg | Very Rare |
+
+### Description
+
+The plasma weapons produced for the Imperium’s militant forces by the Ryza Forge World are of a much higher quality than those made for noble dilettantes, chartist captains, and other ‘civilians.’ The Ryza-pattern weapons are designed to hold larger hydrogen flasks, and a reinforced containment system allows the weapon to be fired more rapidly. Perhaps more importantly, Ryza incorporates a ‘maximal’ setting into its weapons. The Ryza-pattern plasma pistol is prized amongst the Imperium’s various militant orders. It is often carried by mid and high-ranking officers of the Imperial Guard and Adeptus Astartes, though Ryza plasma pistols are, on occasion, issued to elite units that need heavy firepower in a portable form. Ryza-pattern plasma guns are rare and valued weapons, and Imperial Guard Storm Troopers are among the only forces that can reliably requisition them. Amongst those units they are prized as a man-portable weapon that can destroy armoured opponents and light vehicles equally well.
+
+_Source: DH1 Ascension, p. 141 (described under “Ryza-pattern Military Plasma Weapons”)_
+
+## Wrath Plasma Pistol
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | Pistol | 40m | S/–/– ※ | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
+
+_※ RT intothestorm p. 114: RoF printed as “1/–/–”, corrected to “S/–/–” (printing error)._
+
+### Description
+
+The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingl y rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.
+
+_Source: RT intothestorm, p. 115 (described under “Ryza-pattern “Wrath” Plasma Pistol”)_

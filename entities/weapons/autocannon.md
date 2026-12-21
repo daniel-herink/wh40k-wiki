@@ -4,18 +4,24 @@ slug: autocannon
 type: weapon
 created: 2026-12-18
 updated: 2026-12-21
-lines: [dh1, rt, dh2]
-tags: [weapon, line-dh1, line-rt, line-dh2]
+lines: [dh1, rt, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-the-inquisitor-s-handbook p178"
   - "rt/rt-faithandcoin p82"
+  - "bc/bc-core-rulebook p155"
+  - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-class: ["Heavy"]
+aliases: ["M34 Autocannon"]
 ---
 
 # Autocannon
 
-## Stats by game line
+## Description
+
+**Solid Projectile Weapons** (RT faithandcoin, p. 82): Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.
+
+## Autocannon
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -23,18 +29,29 @@ class: ["Heavy"]
 | RT faithandcoin | 82 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 24 | 2 Full | Reliable | 40 kg | — | Very Rare |
 
-## Description
+### Description
 
 Class: Heavy (SP) An autocannon is a very brutal weapon, noisy and hard to control in action, and requires a team of two operators (firer and loader) for effective use. Autocannons use cased, explosive shells fired at a high rate to destroy their target. On the battlefield they provide excellent infantry support.
 
 _Source: DH1 The Inquisitor's Handbook, p. 176_
 
-### Dark Heresy (2nd ed.)
+#### Dark Heresy (2nd ed.)
 
 Autocannons are heavy, powerful weapons that can devastate light vehicles and armoured foes alike with long ranged firepower. They are commonly mounted on tanks or crewed with infantry teams in Imperial armies, but can also be found in the unclean hands of insurrectionists and heretical forces.
 
 _Source: DH2 Core Rulebook, p. 156_
 
-## Category notes
+## M34 Autocannon
 
-**Solid Projectile Weapons** (RT faithandcoin, p. 82): Beyond the bounds of the Imperium, ammunition can be an extraordinarily precious resource, and to a missionary travelling alone on a lost world, such scarcity can be a pressing factor indeed. While some individuals prefer to carry lasweapons when travelling on the fringes for their much larger ammunition capacities, others prefer the flexibility of solid projectile weapons. What they lack in clip size, these weapons can often more than compensate for in deadliness. Some solid projectile weapons can even fire rare consecrated rounds designed to destroy the witch and horrors even more dreadful.
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 155 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | Very Rare |
+| OW Core Rulebook | 175 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable | 40 kg | Very Rare |
+
+### Description
+
+An autocannon is a crew-served heavy weapon, a selfloading high calibre cannon that uses dense solid shells to punch through armour. Though unable to fully penetrate the ceramite of Space Marine power armour, they decimate light to medium vehicles and see widespread use in the Imperial Guard and many renegade armies. The M34 autocannon is an older version of a common Imperial Guard pattern in the Jericho Reach, and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move and set up.
+
+_Source: BC Core Rulebook, p. 157_
+
+Same text in: OW Core Rulebook p. 179.

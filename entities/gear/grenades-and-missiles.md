@@ -83,6 +83,7 @@ sources:
 | [Fyceline](#fyceline) | DH1 |
 | [Geode](#geode) | RT |
 | [Graviton Grenade](#graviton-grenade) | DH2 |
+| [Gunmetal Solid Mark III Frag Grenade](#gunmetal-solid-mark-iii-frag-grenade) | DH1 |
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
 | [Haywire Grenade](#haywire-grenade) | DH1, DH2, BC |
@@ -838,6 +839,18 @@ _No description in source._
 Exceptionally rare, graviton grenades are often only used by elite Adeptus Mechanicus forces or powerful Inquisitors as a last resort to defeat both heavily armoured enemies and their vehicles.
 
 _Source: DH2 Enemies Without, p. 45_
+
+## Gunmetal Solid Mark III Frag Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook (as “Mark III FG”) | 178 | Thrown | SB×3m | 2d10 X | 0 | Blast (5) | 0.8 kg | 10 | Scarce |
+
+### Description
+
+Gunmetal is known for producing a slightly heavier version grenade, ideal where a larger blast is needed. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers.
+
+_Source: DH1 The Inquisitor's Handbook, p. 177 (described under “Gunmetal Solid Mark III Frag Grenade”)_
 
 ## Hallucinogen Grenade
 

@@ -21,10 +21,14 @@
    "kind": "weapon-ranged",
    "table_page": 114,
    "section": "Las Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "LAS WEAPONS",
    "category_page": 111,
-   "category_text": "Las weapons are common within the Imperium, due to their simple, reliable mechanisms, and the ease with which they can be supplied with ammunition. Many las weapons can be recharged from almost any power source, some even from the sun’s light or fire’s warmth."
+   "category_text": "Las weapons are common within the Imperium, due to their simple, reliable mechanisms, and the ease with which they can be supplied with ammunition. Many las weapons can be recharged from almost any power source, some even from the sun’s light or fire’s warmth.",
+   "page": 111,
+   "heading": "MARK IV “DERVISH” LASPISTOL",
+   "text": "The Dervis h laspistol was orig inally created by the Hox Conglomerate in the Calixis Sector as viable las-weapon alternative to the cheap and reliable slug-weapons produced in Gunmetal City on Scintilla. Although the weapon never truly caught on amongst the criminal underclasses, it did find a market amongst those travelling to Frontier worlds or unexplored locations. The Dervish offers them a combination of reliability and power that is appealing to those who do not have access to a steady supply of bullets.",
+   "chars": 515
   },
   {
    "table": 0,
@@ -181,10 +185,14 @@
    "kind": "weapon-ranged",
    "table_page": 114,
    "section": "Plasma Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "PLASMA WEAPONS",
    "category_page": 115,
-   "category_text": "Superheated bolts of starstuff make for an extremely dangerous weapon, for both the target and the wielder."
+   "category_text": "Superheated bolts of starstuff make for an extremely dangerous weapon, for both the target and the wielder.",
+   "page": 115,
+   "heading": "Ryza-pattern “Wrath” Plasma Pistol",
+   "text": "The Wrath is a duellist’s plasma pistol, made in limited numbers in the Calixis Sector and popular amongst the nobility there. Finely crafted (and correspondingl y rare) these weapons are longer-ranged and higher-powered than Ryza’s typical plasma pistols. The lack of a semi-automatic fire setting is regarded as unimportant—a proper duellist is expected to drop his target with his first shot. This weapon may be equipped with any plasma pistol ammo.",
+   "chars": 452
   },
   {
    "table": 5,
@@ -916,10 +924,14 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 124,
    "section": "Power Weapons",
-   "match": null,
+   "match": "linked",
    "category_heading": "POWER WEAPONS",
    "category_page": 125,
-   "category_text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon."
+   "category_text": "Power weapons surround their blades in a disruptive field of crackling energy, amplifying their destructive force far beyond what a simple melee weapon can do. To use power weapons the character must have the Melee Weapon Training (Power) Talent, or the Thrown Weapon Training (Power) Talent, depending on the weapon.",
+   "page": 125,
+   "heading": "Loi-pattern Power Axe",
+   "text": "Unlike the more common Mezoa power axe with its broad blade, the Loi model sacrifices some cutting edge length for a longer haft, thus keeping the weight roughly the same. As it can be swung in a longer arc, it can strike with greater penetration. Each is almost a 1.5 meters in length, and some users modify the top of the axe in order to fashion a very intimidating walking stick. This weapon requires two hands to use.",
+   "chars": 421
   },
   {
    "table": 14,

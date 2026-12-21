@@ -16,6 +16,371 @@
         "Light Flak Cloak",
         "Light Flak Coat"
       ]
+    },
+    {
+      "title": "Lasgun",
+      "group": "weapon",
+      "members": [
+        "Lasgun",
+        "M36 Lasgun",
+        "Accatran-pattern MkIV Lasgun",
+        "Lucius-pattern Lasgun",
+        "Mars-pattern Mark III Short Lasgun",
+        "Roth-pattern Lightning Lasgun",
+        "Triplex Pattern Lasgun"
+      ]
+    },
+    {
+      "title": "Laspistol",
+      "group": "weapon",
+      "members": [
+        "Laspistol",
+        "Accatran-pattern MkII Heavy Laspistol",
+        "Mark IV “Dervish” Laspistol",
+        "Mars-pattern Mark IV Command Laspistol",
+        "Triplex-pattern Fury Assault Laspistol"
+      ]
+    },
+    {
+      "title": "Las Carbine",
+      "group": "weapon",
+      "members": [
+        "Las Carbine",
+        "Lascarbine (Locke)"
+      ]
+    },
+    {
+      "title": "Hellgun",
+      "group": "weapon",
+      "members": [
+        "Hellgun",
+        "Hellgun (Lucius)"
+      ]
+    },
+    {
+      "title": "Hellpistol",
+      "group": "weapon",
+      "members": [
+        "Hellpistol",
+        "Hellpistol (Lucius)"
+      ]
+    },
+    {
+      "title": "Multi-Laser",
+      "group": "weapon",
+      "members": [
+        "Multi-Laser",
+        "M41 Multi-laser"
+      ]
+    },
+    {
+      "title": "Bolt Pistol",
+      "group": "weapon",
+      "members": [
+        "Bolt Pistol",
+        "Bolt Pistol (Ceres)",
+        "Bolt Pistol (Footfall)",
+        "Garm-pattern Service Bolt Pistol",
+        "Godwyn-De'az Bolt Pistol",
+        "Hesh-pattern M38 MkII Bolt Pistol"
+      ]
+    },
+    {
+      "title": "Boltgun",
+      "group": "weapon",
+      "members": [
+        "Boltgun",
+        "Boltgun (Archeotech)",
+        "Boltgun (Footfall)",
+        "Boltgun (Locke)",
+        "Godwyn-De'az Pattern Bolter",
+        "Scourge Boltgun"
+      ]
+    },
+    {
+      "title": "Heavy Bolter",
+      "group": "weapon",
+      "members": [
+        "Heavy Bolter",
+        "Heavy Bolter (Solar)",
+        "Godwyn-De'az Heavy Bolter"
+      ]
+    },
+    {
+      "title": "Storm Bolter",
+      "group": "weapon",
+      "members": [
+        "Storm Bolter",
+        "Storm Bolter (Mars)",
+        "Godwyn-De'az Storm Bolter",
+        "Ryza-pattern Storm Bolter"
+      ]
+    },
+    {
+      "title": "Plasma Pistol",
+      "group": "weapon",
+      "members": [
+        "Plasma Pistol",
+        "Plasma Pistol (Ryza)",
+        "Ryza-pattern Plasma Pistol",
+        "Wrath Plasma Pistol"
+      ],
+      "rules": [
+        {
+          "slug": "dh1-ascension",
+          "page": 141,
+          "heading": "Firing Military Plasma Weapons",
+          "applies_to": "Ryza-pattern plasma weapons"
+        }
+      ]
+    },
+    {
+      "title": "Plasma Gun",
+      "group": "weapon",
+      "members": [
+        "Plasma Gun",
+        "Plasma Gun (Mezoa)",
+        "Mars-pattern Mark III Sunfury Assault Plasma Gun",
+        "Ryza-pattern Plasma Gun",
+        "Asandre Plasma Gun"
+      ],
+      "rules": [
+        {
+          "slug": "dh1-ascension",
+          "page": 141,
+          "heading": "Firing Military Plasma Weapons",
+          "applies_to": "Ryza-pattern plasma weapons"
+        }
+      ]
+    },
+    {
+      "title": "Plasma Cannon",
+      "group": "weapon",
+      "members": [
+        "Plasma Cannon",
+        "Plasma Cannon (Ryza)"
+      ]
+    },
+    {
+      "title": "Meltagun",
+      "group": "weapon",
+      "members": [
+        "Meltagun",
+        "Meltagun (Mars)",
+        "Meltagun (Mezoa)",
+        "Voss-pattern Mark III Ultimo Meltagun"
+      ]
+    },
+    {
+      "title": "Multi-melta",
+      "group": "weapon",
+      "members": [
+        "Multi-melta",
+        "Multi-Melta (Mars)"
+      ]
+    },
+    {
+      "title": "Inferno Pistol",
+      "group": "weapon",
+      "members": [
+        "Inferno Pistol",
+        "Inferno Pistol (Mars)"
+      ]
+    },
+    {
+      "title": "Thermal Lance",
+      "group": "weapon",
+      "members": [
+        "Thermal Lance",
+        "Thermal Lance (Mars)"
+      ]
+    },
+    {
+      "title": "Flamer",
+      "group": "weapon",
+      "members": [
+        "Flamer",
+        "Flamer (Mezoa)",
+        "Hades Assault Flamer",
+        "Voss-pattern Nightfire Flamer"
+      ]
+    },
+    {
+      "title": "Hand Flamer",
+      "group": "weapon",
+      "members": [
+        "Hand Flamer",
+        "Hand Flamer (Mezoa)",
+        "Footfall Hand Flamer"
+      ]
+    },
+    {
+      "title": "Heavy Flamer",
+      "group": "weapon",
+      "members": [
+        "Heavy Flamer",
+        "Heavy Flamer (Locke)"
+      ]
+    },
+    {
+      "title": "Grenade Launcher",
+      "group": "weapon",
+      "members": [
+        "Grenade Launcher",
+        "Grenade Launcher (Mezoa)",
+        "Grenade Launcher (Voss)",
+        "Voss Automatic Grenade Launcher"
+      ]
+    },
+    {
+      "title": "Missile Launcher",
+      "group": "weapon",
+      "members": [
+        "Missile Launcher",
+        "Missile Launcher (Locke)",
+        "Missile Launcher (Retobi)",
+        "Missile Launcher (Samech Pattern)"
+      ]
+    },
+    {
+      "title": "Mortar",
+      "group": "weapon",
+      "members": [
+        "Mortar",
+        "Mortar (Locke)",
+        "Mortar (Voss)",
+        "Accatran Automatic Mortar"
+      ]
+    },
+    {
+      "title": "Heavy Stubber",
+      "group": "weapon",
+      "members": [
+        "Heavy Stubber",
+        "Heavy Stubber (Orthlack)",
+        "Heavy Stubber (Ursid)"
+      ]
+    },
+    {
+      "title": "Assault Cannon",
+      "group": "weapon",
+      "members": [
+        "Assault Cannon",
+        "Assault Cannon (Samech Pattern)"
+      ]
+    },
+    {
+      "title": "Autocannon",
+      "group": "weapon",
+      "members": [
+        "Autocannon",
+        "M34 Autocannon"
+      ]
+    },
+    {
+      "title": "Autogun",
+      "group": "weapon",
+      "members": [
+        "Autogun",
+        "Alcher Mark IV Combat Autogun"
+      ]
+    },
+    {
+      "title": "Autopistol",
+      "group": "weapon",
+      "members": [
+        "Autopistol",
+        "Orthlack Mark IV Thollos Autopistol"
+      ]
+    },
+    {
+      "title": "Naval Pistol",
+      "group": "weapon",
+      "members": [
+        "Naval Pistol",
+        "Naval Pistol (Mars)"
+      ]
+    },
+    {
+      "title": "Stub Automatic",
+      "group": "weapon",
+      "members": [
+        "Stub Automatic",
+        "Dorcas-pattern Trophy Stub Automatic"
+      ]
+    },
+    {
+      "title": "Combat Shotgun",
+      "group": "weapon",
+      "members": [
+        "Combat Shotgun",
+        "Shotgun (Persecutor)",
+        "Vox Legi-pattern Arbites Combat Shotgun"
+      ]
+    },
+    {
+      "title": "Power Maul",
+      "group": "weapon",
+      "members": [
+        "Power Maul (Low)",
+        "Power Maul (High)",
+        "Agni-pattern Power Maul (Low power)",
+        "Agni-pattern Power Maul (High power)",
+        "Cyclopea-pattern Power Maul",
+        "Lathe-pattern Power Maul (Low power)",
+        "Lathe-pattern Power Maul (High power)"
+      ]
+    },
+    {
+      "title": "Power Axe",
+      "group": "weapon",
+      "members": [
+        "Power Axe",
+        "Power Axe (Mezoa)",
+        "Loi Pattern Power Axe"
+      ]
+    },
+    {
+      "title": "Power Fist",
+      "group": "weapon",
+      "members": [
+        "Power Fist",
+        "Power Fist (Mezoa)"
+      ]
+    },
+    {
+      "title": "Power Sword",
+      "group": "weapon",
+      "members": [
+        "Power Sword",
+        "Power Sword (Mordian)"
+      ]
+    },
+    {
+      "title": "Chainsword",
+      "group": "weapon",
+      "members": [
+        "Chainsword",
+        "Chainsword (Hecate)",
+        "Chainsword (Hydraphur)"
+      ]
+    },
+    {
+      "title": "Omnissian Axe",
+      "group": "weapon",
+      "members": [
+        "Omnissian Axe",
+        "Omnissian Axe (Astartes-Pattern)",
+        "Omnissian Axe (Sollex)"
+      ]
+    },
+    {
+      "title": "Shotgun",
+      "group": "weapon",
+      "members": [
+        "Shotgun",
+        "Lucius Shotgun"
+      ]
     }
   ]
 }

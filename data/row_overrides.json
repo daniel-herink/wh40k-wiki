@@ -1,0 +1,160 @@
+{
+  "_comment": "Table rows whose printed name only makes sense under its sub-heading, or that the extractor joined into one row. Each printed row becomes the listed item(s); optional cells replace the row's stats, category overrides the gear page. Checked against the PDF. printed = the row's own printed name when several were joined; desc = where its text is.",
+  "dh1-the-inquisitor-s-handbook": {
+    "146": {
+      "Augur": [
+        {
+          "name": "Monotask Servo-Skull (Augur)",
+          "category": "tools"
+        }
+      ],
+      "Courier": [
+        {
+          "name": "Monotask Servo-Skull (Courier)",
+          "category": "tools"
+        }
+      ],
+      "Illuminator": [
+        {
+          "name": "Monotask Servo-Skull (Illuminator)",
+          "category": "tools"
+        }
+      ],
+      "Loud Hailer": [
+        {
+          "name": "Monotask Servo-Skull (Loud Hailer)",
+          "category": "tools"
+        }
+      ],
+      "Medicae": [
+        {
+          "name": "Monotask Servo-Skull (Medicae)",
+          "category": "tools"
+        }
+      ],
+      "Utility": [
+        {
+          "name": "Monotask Servo-Skull (Utility)",
+          "category": "tools"
+        }
+      ],
+      "Combat Gun 2,000 (+weapons)": [
+        {
+          "name": "Guardian Servo-Skull (Combat)",
+          "category": "tools",
+          "cells": {
+            "Cost": "1,750",
+            "Availability": "Rare"
+          },
+          "printed": "Combat",
+          "desc": {
+            "page": 145,
+            "between": [
+              "Combat- or Dissector-Skull: Articulated",
+              " Gun-Skull:"
+            ]
+          }
+        },
+        {
+          "name": "Guardian Servo-Skull (Gun)",
+          "category": "tools",
+          "cells": {
+            "Cost": "2,000 (+weapons)",
+            "Availability": "Rare"
+          },
+          "printed": "Gun",
+          "desc": {
+            "page": 145,
+            "between": [
+              "Gun-Skull: A gun-skull",
+              " #### SPECIAL RULES"
+            ]
+          }
+        }
+      ],
+      "Janus Simulacra Praetorian 35,000 (+weapons)": [
+        {
+          "name": "Janus Simulacra",
+          "cells": {
+            "Cost": "20,000",
+            "Availability": "Very Rare"
+          },
+          "printed": "Janus Simulacra",
+          "desc": {
+            "page": 142,
+            "heading": "The Janus Simulacra"
+          }
+        },
+        {
+          "name": "Praetorian",
+          "cells": {
+            "Cost": "35,000 (+weapons)",
+            "Availability": "Magos Only"
+          },
+          "printed": "Praetorian",
+          "desc": {
+            "page": 142,
+            "heading": "Praetorian Battle-Servitor"
+          }
+        }
+      ]
+    },
+    "155": {
+      "3 Person": [
+        {
+          "name": "Beetle Tent (3 Person)",
+          "desc": {
+            "page": 153,
+            "heading": "Beetle Tent"
+          }
+        }
+      ],
+      "6 Person": [
+        {
+          "name": "Beetle Tent (6 Person)",
+          "desc": {
+            "page": 153,
+            "heading": "Beetle Tent"
+          }
+        }
+      ],
+      "Extra Armour": [
+        {
+          "name": "Beetle Tent (Extra Armour)",
+          "desc": {
+            "page": 153,
+            "heading": "Beetle Tent"
+          }
+        }
+      ],
+      "4 line": [
+        {
+          "name": "Aerial Pinions (4 line)",
+          "desc": {
+            "page": 153,
+            "heading": "Aerial Pinions"
+          }
+        }
+      ],
+      "6 line": [
+        {
+          "name": "Aerial Pinions (6 line)",
+          "desc": {
+            "page": 153,
+            "heading": "Aerial Pinions"
+          }
+        }
+      ],
+      "Sky Eye": [
+        {
+          "name": "Sky Eye",
+          "cells": {
+            "Cost": "1,500",
+            "Wt": "4kg case",
+            "Availability": "Very Rare"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -56,7 +56,6 @@ sources:
 | [Astartes Jump Pack](#astartes-jump-pack) | DW |
 | [Astartes Magboots](#astartes-magboots) | DW |
 | [Astartes Psychic Hood](#astartes-psychic-hood) | DW |
-| [Augur](#augur) | DH1 |
 | [Augury Malifica](#augury-malifica) | DW |
 | [Auto-Ledger](#auto-ledger) | RT |
 | [Back Banner](#back-banner) | DW |
@@ -98,7 +97,6 @@ sources:
 | [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
 | [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
-| [Combat Gun 2,000 (+weapons)](#combat-gun-2-000-weapons) | DH1 |
 | [Combat Ration Pack](#combat-ration-pack) | DH1 |
 | [Compass/Orienting Device](#compass-orienting-device) | DH1 |
 | [Confessions of Kobras Aquairre](#confessions-of-kobras-aquairre) | RT |
@@ -106,7 +104,6 @@ sources:
 | [Core-Gel](#core-gel) | DH1 |
 | [Cortex (Skill Implant)](#cortex-skill-implant) | DH1 |
 | [Cortex (Talent Implant)](#cortex-talent-implant) | DH1 |
-| [Courier](#courier) | DH1 |
 | [Crimson Bestiary](#crimson-bestiary) | DH1 |
 | [Crown of Prospero](#crown-of-prospero) | BC |
 | [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
@@ -159,12 +156,11 @@ sources:
 | [Icon of Holy Wrath](#icon-of-holy-wrath) | DH1 |
 | [Icon of Seeping Decay](#icon-of-seeping-decay) | BC |
 | [Icon of Silence](#icon-of-silence) | BC |
-| [Illuminator](#illuminator) | DH1 |
 | [Infantry Lamp Pack](#infantry-lamp-pack) | DH1 |
 | [Integrated Weapon Components](#integrated-weapon-components) | DH1, OW |
 | [Intrusion Spirit](#intrusion-spirit) | DH1 |
 | [Isotropic Fuel Rods](#isotropic-fuel-rods) | DH1 |
-| [Janus Simulacra Praetorian 35,000 (+weapons)](#janus-simulacra-praetorian-35-000-weapons) | DH1 |
+| [Janus Simulacra](#janus-simulacra) | DH1 |
 | [Jump Pack](#jump-pack) | DH1, RT |
 | [Kombi-Shoota](#kombi-shoota) | RT |
 | [Kroot Sniper Rounds](#kroot-sniper-rounds) | RT |
@@ -177,7 +173,6 @@ sources:
 | [Lock-Punch](#lock-punch) | DH1 |
 | [Long Duration Ration Pack](#long-duration-ration-pack) | DH1 |
 | [Lord Marshal Goreman's Carta Sanguine](#lord-marshal-goremans-carta-sanguine) | DH1 |
-| [Loud Hailer](#loud-hailer) | DH1 |
 | [Loudener](#loudener) | RT |
 | [Magboots](#magboots) | DH1, DH2, RT, OW |
 | [Magnacles](#magnacles) | DH1 |
@@ -187,7 +182,6 @@ sources:
 | [Markerlight](#markerlight) | RT |
 | [Masking Screen](#masking-screen) | DW |
 | [Maxims of Marquette](#maxims-of-marquette) | RT |
-| [Medicae](#medicae) | DH1 |
 | [Melta Gel](#melta-gel) | DH1 |
 | [Merchant's Bolt](#merchants-bolt) | DH1 |
 | [Mess Kit](#mess-kit) | DH1 |
@@ -209,6 +203,7 @@ sources:
 | [Pinner](#pinner) | DH1 |
 | [Ploin Juice](#ploin-juice) | DH1, RT |
 | [Positional Relay](#positional-relay) | RT |
+| [Praetorian](#praetorian) | DH1 |
 | [Privacy Field](#privacy-field) | DH1 |
 | [Provenanced Curio](#provenanced-curio) | DH1 |
 | [Psyber-Creature Upgrade](#psyber-creature-upgrade) | DH1 |
@@ -283,7 +278,6 @@ sources:
 | [Undead Heart](#undead-heart) | BC |
 | [Uniform](#uniform) | DH1 |
 | [Unique Antiquity](#unique-antiquity) | DH1 |
-| [Utility](#utility) | DH1 |
 | [Van Heuring's Compendium](#van-heurings-compendium) | RT |
 | [Velox-Pattern Servitor](#velox-pattern-servitor) | DH1 |
 | [Vertical Spindle Set](#vertical-spindle-set) | DH1 |
@@ -503,16 +497,6 @@ _Source: DW Core Rulebook, p. 172_
 The arcane devices known as psychic hoods are lined with psienhancing crystals that amplify the wearer’s psychic powers. Some would say more importantly, they render the wearer capable of nullifying the effects that other psykers have on the warp nearby. A character equipped with a psychic hood may spend his Reaction to attempt to nullify a psychic technique being used by another psyker within a number of metres equal to the character’s Willpower. This attempt should be declared before the enemy psyker makes his Focus Power roll. The psychic hood’s wearer first makes a Focus Power (Willpower) Test. Every degree of success imposes a –10 penalty on the enemy’s Focus Power Test. Alternatively, the wearer may attempt to nullify the effects of a Psychic Technique on himself only, regardless of Range. To do this, the character takes a Focus Power (Willpower) Test. If he succeeds, he is unaffected by the Psychic Technique, but any other targets or areas are affected normally. A nullification Test may trigger psychic phenomena based on Psychic Strength as normal. Additionally, the psychic hood grants the wearer a +5 bonus to all Focus Power Tests, including nullification attempts.
 
 _Source: DW Core Rulebook, p. 172_
-
-## Augur
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 1,500 | Rare |
-
-### Description
-
-_No description in source._
 
 ## Augury Malifica
 
@@ -1009,16 +993,6 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)
 
 - † Clothing and Adornment may have any appropriate Availability. (RT Core Rulebook, p. 141)
 
-## Combat Gun 2,000 (+weapons)
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 1,750 | Rare Rare |
-
-### Description
-
-_No description in source._
-
 ## Combat Ration Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -1106,18 +1080,6 @@ _No description in source._
 ### Table notes
 
 - †† Only appropriate Basic Skills and Talents can be installed in cyber (DH1 The Inquisitor's Handbook, p. 146)
-
-## Courier
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 1,800 | Rare |
-
-### Description
-
-This skull is used as a messenger and comes fitted with a specialised identity scanner as well as extensive programmed maps of the local area and the like. The skull may simply carry a physical message such as a scroll or dataslate, or replay a recording from an internal holo-system.
-
-_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Crimson Bestiary
 
@@ -1286,7 +1248,7 @@ _Source: RT taucharacterguide, p. 27_
 
 ### Description
 
-Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes. 193
+Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes.
 
 _Source: DH1 The Inquisitor's Handbook, p. 194_
 
@@ -1781,18 +1743,6 @@ Not all of Slaanesh’s followers delight in sound; some seek the perfection of 
 
 _Source: BC Tome of Excess, p. 41_
 
-## Illuminator
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 950 | Scarce |
-
-### Description
-
-The skull is fitted with a powerful lamppack or glow-globe, or indeed a burning brazier of coals (a particular favourite with the Ecclesiarchy).
-
-_Source: DH1 The Inquisitor's Handbook, p. 146_
-
 ## Infantry Lamp Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -1840,15 +1790,17 @@ A basic building block of Imperium technology, and truly a surviving wonder of t
 
 _Source: DH1 The Inquisitor's Handbook, p. 148_
 
-## Janus Simulacra Praetorian 35,000 (+weapons)
+## Janus Simulacra
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 20,000 | Very Rare Magos Only |
+| DH1 The Inquisitor's Handbook | 146 | 20,000 | Very Rare |
 
 ### Description
 
-_No description in source._
+These human-form servers are advanced indeed, often containing only the barest minimum of living tissue. They skirt the edge of the direst techno-heresy with their cogitator-assisted cortex functions and seeming parody of human responses. Playthings of the most fantastically wealthy, simulacra are often fashioned in the shape of gilded works of art—human-sized dolls come to life or seemingly animate statuary. But beneath their resplendent finery lives a clockwork heart and hydraulic-fed piston limbs slaved to a harvested living cortex and splicedin nerve ganglia. Despite the wonder and sophistication of these creations, only the most depraved or foolhardy would attempt the sin of passing one as human or aping sentience too closely, for to do so would provoke the unbridled wrath of the Cult Mechanicus, and entire worlds have burned for this transgression in the past.
+
+_Source: DH1 The Inquisitor's Handbook, p. 142 (described under “The Janus Simulacra”)_
 
 ## Jump Pack
 
@@ -1923,7 +1875,7 @@ _No description in source._
 
 ### Category notes
 
-**Lathe Blade (Weapon Upgrade)** (DH1 The Inquisitor's Handbook, p. 148): The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons. 147
+**Lathe Blade (Weapon Upgrade)** (DH1 The Inquisitor's Handbook, p. 148): The astronomical and gravitic alignment of the Lathe worlds creates the conditions for the production of metal alloys of rare and singular properties. Such a strange metal is used to fashion the legendary Lathe blade. So phenomenal is their strength and structure that they can have paper thin edges yet be flexible enough for the blade to resist breaking under the impact of the most powerful blows, and can even be unaffected by the devastating action of a power field. Some, including Lord Hax himself, favour a Lathe-forged blade over a power weapon such is their quality and repute. Effects: A Lathe-bladed weapon loses the Primitive quality. Increase the weapon’s Damage by 2 and its Penetration by +3. Wielders of these weapons gain a +10 bonus on Weapon Skill Tests. A Lathe blade cannot be destroyed by the effects of a power field and counts as having an Armour value of 25 if directly attacked. A Lathe blade is automatically of the Best Craftsmanship (the effects of this have already been included in these rules). This upgrade cannot be combined with the Mono upgrade. Weapons: Knives, throwing knives, swords, axes and great weapons.
 
 ## Lathes Mechadendrite Stabilisers
 
@@ -1983,7 +1935,7 @@ _Source: DH1 Book of Judgement, p. 68_
 
 ### Description
 
-Much the same as a regular pack, but includes higher-energy items for troopers conducting forced marches or intense activities away from central command. 183
+Much the same as a regular pack, but includes higher-energy items for troopers conducting forced marches or intense activities away from central command.
 
 _Source: DH1 The Inquisitor's Handbook, p. 184_
 
@@ -1998,18 +1950,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 These are bounties placed on the head of notorious criminals by Lord Marshal Goreman himself. Although such documents are unpopular with the Arbites, they recognise that even they, from time to time, need assistance in tracking down particularly elusive criminals. The introduction of these cartas has created a vast class of interplanetary bounty hunters, who travel from world to world in search of the Imperium’s foes. These warrants can be a Calixian Judge’s nightmare, so complex are the conf licting jurisdictions involved. However, on rugged frontier worlds, they are the readiest form of justice available. The right to pursue Calixan Cartas Sanguine can be purchased on certain worlds. The bearer of such a carta is permitted under Imperial law to travel from world to world in pursuit of the individual named in the document, and to carry such weapons as are locally permitted on any Imperial world to facilitate his capture. The precise cost, terms, and effect of each carta, together with the details of the issuing authority, should be determined by the GM. Cartas Sanguine have an availability of Rare on most worlds, and should cost at least 100 Thrones, even for a simple bounty. Once the terms of the Calixian Carta are met, however, the hunter is entitled to redeem the carta for ten times its original value. The Lord Marshal’s Carta Sanguine serve as a “Calixian Most Wanted” for many bounty hunters. The list (and attendant crimes) fills nearly four thousand pages of carefully illuminated text. These books are available for reference on many worlds, but the distribution of such is left to the local authorities.
 
 _Source: DH1 Book of Judgement, p. 68_
-
-## Loud Hailer
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 1,000 | Scarce |
-
-### Description
-
-The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it. Medicae-Skull: The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction.
-
-_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Loudener
 
@@ -2139,16 +2079,6 @@ _Source: DW Core Rulebook, p. 166_
 Penned during his passage through the Maw aboard the destroyer Boundless Valour, Jollus Marquette’s journals were published posthumously and provide deep insight into the missionary’s philosophies and methods. Combined with some of his later writings, these journals have come to be known as the Maxims of Marquette, in reference to the many sagely aphorisms scattered throughout. Though many of Marquette’s ideas were not entirely original, he eschewed the normal devotional platitudes common to most missionaries and provided subtle advice and counsel in methods to influence others and sway them to a cause. An Explorer in possession of this item gains a +10 bonus to Barter and Charm Tests made to the faithful of the Imperial Creed. Additionally Jollus Marquette seeded various hints about the true extent of his operations into this volume— including the arcane code-words that organisations such as the Choir of the Betrayed on Humility still use.
 
 _Source: RT faithandcoin, p. 101_
-
-## Medicae
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 2,500 | Rare |
-
-### Description
-
-_No description in source._
 
 ## Melta Gel
 
@@ -2417,6 +2347,18 @@ _Source: RT intothestorm, p. 135_
 The Tau use these bulky devices to transmit sensitive information to and from warzones. Using a heavily encrypted tight burst radio signal, an operator can relay vital intelligence to reserve forces from deep within a fire zone or other hot spot. The encryption protocols and narrow signal combine to make listening in or tapping the radio signals very difficult. The positional relay acts as a long-range vox, allowing Explorers equipped with them to communicate by voice at a distance of up to 10km. Due to the complex nature and security of the relay, any attempt to subvert the signal or use a vox thief to listen in suffers a –30 penalty.
 
 _Source: RT taucharacterguide, p. 28_
+
+## Praetorian
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 146 | 35,000 (+weapons) | Magos Only |
+
+### Description
+
+While the more commonly encountered basic models of gun- and combat-servitors serve as powerful guardians and foot soldiers, the Praetorian class represents another order of power entirely. Massive in stature they are heavily armed and armoured, mounted on a tracked or otherwise augmented chassis for stability and possessed of wrathful and destructive machine-spirits.
+
+_Source: DH1 The Inquisitor's Handbook, p. 142 (described under “Praetorian Battle-Servitor”)_
 
 ## Privacy Field
 
@@ -3326,18 +3268,6 @@ _Source: DH1 The Inquisitor's Handbook, p. 184_
 ### Description
 
 _No description in source._
-
-## Utility
-
-| Source | Page | Cost | Availability |
-|---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 1,500 | Scarce |
-
-### Description
-
-The skull is fitted with a multi-tool, and while it can perform simple programmed maintenance tasks, its real use is via its master operating the skull remotely as an extra pair of hands and to reach areas he could not otherwise access.
-
-_Source: DH1 The Inquisitor's Handbook, p. 146_
 
 ## Van Heuring's Compendium
 

@@ -9,15 +9,16 @@ tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
   - "rt/rt-corerulebook p119"
+  - "rt/rt-faithandcoin p82"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
-class: ["Basic"]
+aliases: ["Lucius Shotgun"]
 ---
 
 # Shotgun
 
-## Stats by game line
+## Shotgun
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,32 +28,44 @@ class: ["Basic"]
 | OW Core Rulebook | 175 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Average |
 | DH2 Core Rulebook | 154 | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5 kg | — | Average |
 
-## Description
+### Description
 
 Even the lowest-tech factories can produce these weapons, making them a common sight in the galaxy. Favoured for urban and shipboard combat, where their short-range stopping power comes into play, shotguns have found their way into the arsenal of many Imperial organisations.
 
 _Source: DH1 Core Rulebook, p. 134_
 
-### Rogue Trader
+#### Rogue Trader
 
 Even low-tech manufactories can produce these basic weapons in great quantities, and their ability to hit several targets with a single shot make shotguns appealing to those with little actual skill in shooting. Their relatively short range and low shot velocity makes them appealing for shipboard use as well, as they have little risk of causing hull breaches.
 
 _Source: RT Core Rulebook, p. 122_
 
-### Black Crusade
+#### Black Crusade
 
 Shotguns fire a smoothbore cartridge full of pellets (though some Heretics prefer to fill the cartridge with wire twists or even glass shards for particularly painful wounds), so one shot fires a high-speed cloud of lead. These robust and practical weapons are popular amongst pirate raiders and underhive enforcers, as they can wreak havoc in close quarters. Some shotguns are specifically designed to be used by Space Marines, although most of these were originally possessed by the Space Marine Scouts of loyalist Chapters and “requisitioned” by the Traitor Legionnaires.
 
 _Source: BC Core Rulebook, p. 157_
 
-### Only War
+#### Only War
 
 Even low-tech manufactorums can produce these basic weapons in great quantities, and their ability to hit several targets with a single shot make shotguns appealing to those with little actual skill in shooting. Their relatively short range and low shot velocity makes them appealing for shipboard use as well, as they have little risk of causing hull breaches.
 
 _Source: OW Core Rulebook, p. 178_
 
-### Dark Heresy (2nd ed.)
+#### Dark Heresy (2nd ed.)
 
 Shotguns are relatively easy to produce, and their wide area of effect makes them appealing for those unskilled in ranged combat. Their short range and low shot velocity can be detrimental in larger conflicts, but these qualities make them the perfect weapons for shipboard combat. The standardised shell construction also allows them to take a wide variety of specialised ammunition.
 
 _Source: DH2 Core Rulebook, p. 157_
+
+## Lucius Shotgun
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 82 | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | Scatter, Unreliable | 5.5 kg | Scarce |
+
+### Description
+
+Produced on the forge world of Lucius for use by the Death Korps of Krieg, the Mk22c shotgun features an unusual 8-shell cylinder magazine and gas-operated, self-loading firing mechanism. Though the action on the revolver mechanism is prone to mechanical failure, the shotgun’s large gauge and high rate of fire make it deadly in close combat and a favourite among the Krieg Engineers Korps, as well as among Explorers in the Expanse who appreciate the weapon’s stopping power.
+
+_Source: RT faithandcoin, p. 82 (described under “Lucius-pattern Mk22c Shotgun”)_
